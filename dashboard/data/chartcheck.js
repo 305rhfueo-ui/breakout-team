@@ -1,5 +1,5 @@
 window.CHARTCHECK_DATA = {
-  "generated": "2026-11-28",
+  "generated": "2026-11-29",
   "items": [
     {
       "ticker": "MHK",

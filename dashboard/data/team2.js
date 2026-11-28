@@ -1,5 +1,5 @@
 window.TEAM2_DATA = {
-  "generated": "2026-11-28",
+  "generated": "2026-11-29",
   "stats": {
     "universe": 1109,
     "byPeriod": {
@@ -589,7 +589,7 @@ window.TEAM2_DATA = {
       "nameKo": "앱러빈",
       "nameEn": "APPLOVIN CORP",
       "detail": {
-        "fetchedAt": "2026-11-28",
+        "fetchedAt": "2026-11-29",
         "nameKo": "앱러빈",
         "nameEn": "APPLOVIN CORP",
         "infomaxCode": "NAS:APP",
@@ -673,9 +673,117 @@ window.TEAM2_DATA = {
         "news": {
           "ok": true,
           "ticker": "APP",
-          "items": [],
-          "directCount": 0,
-          "total": 0,
+          "items": [
+            {
+              "title": "AppLovin vs. Magnite: Which Technology Stock Is a Better Buy for 2027?",
+              "url": "https://www.nasdaq.com/articles/applovin-vs-magnite-which-technology-stock-better-buy-2027",
+              "date": "2026-11-27",
+              "desc": "Key PointsAppLovin has achieved significant revenue growth and high profitability through its AI-powered mobile advertising platform.",
+              "publisher": "The Motley Fool",
+              "tier1": false,
+              "direct": true,
+              "tickers": [
+                "APP",
+                "APP",
+                "MGNI"
+              ]
+            },
+            {
+              "title": "Why AppLovin (APP) is a Top Growth Stock for the Long-Term",
+              "url": "https://www.nasdaq.com/articles/why-applovin-app-top-growth-stock-long-term",
+              "date": "2026-11-24",
+              "desc": "Wondering how to pick strong, market-beating stocks for your investment portfolio? Look no further than the Zacks Style Scores.",
+              "publisher": "Zacks",
+              "tier1": false,
+              "direct": true,
+              "tickers": [
+                "APP"
+              ]
+            },
+            {
+              "title": "AppLovin Q3 Beat & Q4 Guidance Put AI Growth & Margins to the Test",
+              "url": "https://www.nasdaq.com/articles/applovin-q3-beat-q4-guidance-put-ai-growth-margins-test",
+              "date": "2026-11-23",
+              "desc": "APP's Q3 earnings beat, 55% y/y revenue growth and robust Q4 guidance highlight AI-driven momentum, but model deployment risks could challenge sustained growth.",
+              "publisher": "Zacks",
+              "tier1": false,
+              "direct": true,
+              "tickers": [
+                "APP",
+                "TTD",
+                "U"
+              ]
+            },
+            {
+              "title": "APP Falls 14.9% in One Week as Growth Strength Meets Execution Risk",
+              "url": "https://www.nasdaq.com/articles/app-falls-149-one-week-growth-strength-meets-execution-risk",
+              "date": "2026-11-23",
+              "desc": "AppLovin shares plunged 14.9% in a week despite strong earnings & AI-driven growth. Does the pullback signal a buying opportunity or do risks warrant caution?",
+              "publisher": "Zacks",
+              "tier1": false,
+              "direct": true,
+              "tickers": [
+                "APP",
+                "TTD",
+                "MGNI"
+              ]
+            },
+            {
+              "title": "Investors Heavily Search AppLovin Corporation (APP): Here is What You Need to Know",
+              "url": "https://www.nasdaq.com/articles/investors-heavily-search-applovin-corporation-app-here-what-you-need-know-0",
+              "date": "2026-11-23",
+              "desc": "Recently, Zacks.com users have been paying close attention to AppLovin (APP). This makes it worthwhile to examine what the stock has in store.",
+              "publisher": "Zacks",
+              "tier1": false,
+              "direct": true,
+              "tickers": [
+                "APP"
+              ]
+            },
+            {
+              "title": "AppLovin vs. Reddit: Which Technology Stock Is a Better Buy for 2027?",
+              "url": "https://www.nasdaq.com/articles/applovin-vs-reddit-which-technology-stock-better-buy-2027",
+              "date": "2026-11-21",
+              "desc": "Key PointsAppLovin maintains a highly profitable ad-tech ecosystem with a net margin of approximately 66%.",
+              "publisher": "The Motley Fool",
+              "tier1": false,
+              "direct": true,
+              "tickers": [
+                "APP",
+                "APP",
+                "RDDT"
+              ]
+            },
+            {
+              "title": "AppLovin Stock Is Up 39% in a Month: Is The Stock Still a Buy?",
+              "url": "https://www.nasdaq.com/articles/applovin-stock-39-month-stock-still-buy",
+              "date": "2026-11-20",
+              "desc": "AppLovin (NASDAQ:APP) just delivered record revenue, a 66% net income margin, and approximately $1.42 billion in free cash flow. And yet, although the stock is up over the past month, it's still about 47% below its 52-week high. Can these exceptional results support a sustained s",
+              "publisher": "The Motley Fool",
+              "tier1": false,
+              "direct": true,
+              "tickers": [
+                "APP",
+                "APP"
+              ]
+            },
+            {
+              "title": "AppLovin's Q3 Revenues Jump 55%: Can This Growth Momentum Continue?",
+              "url": "https://www.nasdaq.com/articles/applovins-q3-revenues-jump-55-can-growth-momentum-continue",
+              "date": "2026-11-17",
+              "desc": "APP's Q3 revenues surge 55% on stronger AI-powered advertising demand and monetization. Can its robust outlook sustain growth despite mounting challenges?",
+              "publisher": "Zacks",
+              "tier1": false,
+              "direct": true,
+              "tickers": [
+                "APP",
+                "TTD",
+                "PUBM"
+              ]
+            }
+          ],
+          "directCount": 10,
+          "total": 12,
           "note": "Nasdaq RSS · <nasdaq:tickers> 3개 이하만. 제목에 종목명이 없는 항목은 동종업계 언급일 수 있어 \"관련\"으로 표시합니다. 발행처가 Zacks·Motley Fool 등 애그리게이터일 수 있으니 원문 링크로 확인하세요."
         },
         "filings": [
@@ -809,6 +917,13 @@ window.TEAM2_DATA = {
       },
       "cnbc": [
         {
+          "title": "Jefferies says this dip is a rare tech buying opportunity. 5 stocks to pick up",
+          "url": "https://www.cnbc.com/2026/11/28/jefferies-says-this-dip-is-a-rare-tech-buying-opportunity-5-stocks-to-pick-up-now-.html",
+          "date": "2026-11-28",
+          "publisher": "CNBC",
+          "kind": "article"
+        },
+        {
           "title": "This tech stock has been nearly cut in half this year. I think Wall Street is getting it wrong",
           "url": "https://www.cnbc.com/2026/11/19/applovin-app-paul-meeks-buying.html",
           "date": "2026-11-19",
@@ -853,13 +968,6 @@ window.TEAM2_DATA = {
         {
           "title": "Stocks making big moves midday: UWM Holdings, Honeywell Aerospace, Peloton",
           "url": "https://www.cnbc.com/2026/08/06/stocks-making-the-biggest-moves-midday-umwc-hona-mtsi-pton.html",
-          "date": "2026-08-06",
-          "publisher": "CNBC",
-          "kind": "article"
-        },
-        {
-          "title": "AppLovin stock tanks on Q2 revenue miss",
-          "url": "https://www.cnbc.com/2026/08/06/applovin-stock-q2-earnings-revenue.html",
           "date": "2026-08-06",
           "publisher": "CNBC",
           "kind": "article"
@@ -4410,7 +4518,7 @@ window.TEAM2_DATA = {
       "nameKo": "인스메드",
       "nameEn": "INSMED INC",
       "detail": {
-        "fetchedAt": "2026-11-28",
+        "fetchedAt": "2026-11-29",
         "nameKo": "인스메드",
         "nameEn": "INSMED INC",
         "infomaxCode": "NAS:INSM",
@@ -5671,7 +5779,7 @@ window.TEAM2_DATA = {
       "nameKo": "키메라 테라퓨틱스",
       "nameEn": "KYMERA THERAPEUTICS INC",
       "detail": {
-        "fetchedAt": "2026-11-28",
+        "fetchedAt": "2026-11-29",
         "nameKo": "키메라 테라퓨틱스",
         "nameEn": "KYMERA THERAPEUTICS INC",
         "infomaxCode": "NAS:KYMR",
@@ -5757,6 +5865,18 @@ window.TEAM2_DATA = {
           "ticker": "KYMR",
           "items": [
             {
+              "title": "Kymera Therapeutics’ Oral Eczema Drug Meets Phase 2b Goal, Setting Up Phase 3 Push",
+              "url": "https://www.nasdaq.com/articles/kymera-therapeutics-oral-eczema-drug-meets-phase-2b-goal-setting-phase-3-push",
+              "date": "2026-11-27",
+              "desc": "Why Pfizer's $330 Million Deal Could Matter More Than Its Price TagKymera Therapeutics (NASDAQ:KYMR) said its experimental once-daily oral treatment KT-621 met the primary endpoint in a Phase 2b trial for moderate to severe atopic dermatitis, with all three doses producing statis",
+              "publisher": "MarketBeat",
+              "tier1": false,
+              "direct": true,
+              "tickers": [
+                "KYMR"
+              ]
+            },
+            {
               "title": "Kymera Therapeutics, Inc. Enters into Underwriting Agreement for Common Stock Offering",
               "url": "https://www.nasdaq.com/articles/kymera-therapeutics-inc-enters-underwriting-agreement-common-stock-offering",
               "date": "2026-11-25",
@@ -5839,19 +5959,6 @@ window.TEAM2_DATA = {
               "tier1": false,
               "direct": true,
               "tickers": [
-                "KYMR"
-              ]
-            },
-            {
-              "title": "Kymera (KYMR) Q3 2026 Earnings Call Transcript",
-              "url": "https://www.nasdaq.com/articles/kymera-kymr-q3-2026-earnings-call-transcript",
-              "date": "2026-10-29",
-              "desc": "@media (max-width: 768px) { .image-container { width: 100% !important; float: none !important; margin: 0 0 1rem 0 !important; } } Image source: The Mo",
-              "publisher": "The Motley Fool",
-              "tier1": false,
-              "direct": true,
-              "tickers": [
-                "KYMR",
                 "KYMR"
               ]
             }
@@ -6913,7 +7020,7 @@ window.TEAM2_DATA = {
       "nameKo": "트랜스메딕스 그룹",
       "nameEn": "TRANSMEDICS GROUP INC",
       "detail": {
-        "fetchedAt": "2026-11-28",
+        "fetchedAt": "2026-11-29",
         "nameKo": "트랜스메딕스 그룹",
         "nameEn": "TRANSMEDICS GROUP INC",
         "infomaxCode": "NAS:TMDX",
@@ -9291,7 +9398,7 @@ window.TEAM2_DATA = {
       "nameKo": "메가 포춘",
       "nameEn": "MEGA FORTUNE COMPANY LIMITED",
       "detail": {
-        "fetchedAt": "2026-11-28",
+        "fetchedAt": "2026-11-29",
         "nameKo": "메가 포춘",
         "nameEn": "MEGA FORTUNE COMPANY LIMITED",
         "infomaxCode": "NAS:MGRT",
@@ -11228,7 +11335,7 @@ window.TEAM2_DATA = {
       "nameKo": "차터 커뮤니케이션스",
       "nameEn": "CHARTER COMMUNICATIONS INC",
       "detail": {
-        "fetchedAt": "2026-11-28",
+        "fetchedAt": "2026-11-29",
         "nameKo": "차터 커뮤니케이션스",
         "nameEn": "CHARTER COMMUNICATIONS INC",
         "infomaxCode": "NAS:CHTR",
@@ -13845,7 +13952,7 @@ window.TEAM2_DATA = {
       "nameKo": "에이비스 버짓 그룹",
       "nameEn": "AVIS BUDGET GROUP INC",
       "detail": {
-        "fetchedAt": "2026-11-28",
+        "fetchedAt": "2026-11-29",
         "nameKo": "에이비스 버짓 그룹",
         "nameEn": "AVIS BUDGET GROUP INC",
         "infomaxCode": "NAS:CAR",
@@ -16154,7 +16261,7 @@ window.TEAM2_DATA = {
       "nameKo": "얼리전트 트래블",
       "nameEn": "ALLEGIANT TRAVEL COMPANY",
       "detail": {
-        "fetchedAt": "2026-11-28",
+        "fetchedAt": "2026-11-29",
         "nameKo": "얼리전트 트래블",
         "nameEn": "ALLEGIANT TRAVEL COMPANY",
         "infomaxCode": "NAS:ALGT",
@@ -17395,7 +17502,7 @@ window.TEAM2_DATA = {
       "nameKo": "이팸 시스템스",
       "nameEn": "EPAM SYS INC",
       "detail": {
-        "fetchedAt": "2026-11-28",
+        "fetchedAt": "2026-11-29",
         "nameKo": "이팸 시스템스",
         "nameEn": "EPAM SYS INC",
         "infomaxCode": "NYS:EPAM",
@@ -20883,7 +20990,7 @@ window.TEAM2_DATA = {
       "nameKo": "리듬 파머슈티컬스",
       "nameEn": "RHYTHM PHARMACEUTICALS INC",
       "detail": {
-        "fetchedAt": "2026-11-28",
+        "fetchedAt": "2026-11-29",
         "nameKo": "리듬 파머슈티컬스",
         "nameEn": "RHYTHM PHARMACEUTICALS INC",
         "infomaxCode": "NAS:RYTM",
@@ -24362,7 +24469,7 @@ window.TEAM2_DATA = {
       "nameKo": "미럼 파머슈티컬스",
       "nameEn": "MIRUM PHARMACEUTICALS INC",
       "detail": {
-        "fetchedAt": "2026-11-28",
+        "fetchedAt": "2026-11-29",
         "nameKo": "미럼 파머슈티컬스",
         "nameEn": "MIRUM PHARMACEUTICALS INC",
         "infomaxCode": "NAS:MIRM",
@@ -27727,7 +27834,7 @@ window.TEAM2_DATA = {
       "nameKo": "프락시스 프리시전 메디신",
       "nameEn": "PRAXIS PRECISION MEDICINES INC",
       "detail": {
-        "fetchedAt": "2026-11-28",
+        "fetchedAt": "2026-11-29",
         "nameKo": "프락시스 프리시전 메디신",
         "nameEn": "PRAXIS PRECISION MEDICINES INC",
         "infomaxCode": "NAS:PRAX",
@@ -30565,7 +30672,7 @@ window.TEAM2_DATA = {
       "nameKo": "브링크스",
       "nameEn": "BRINK S COMPANY",
       "detail": {
-        "fetchedAt": "2026-11-28",
+        "fetchedAt": "2026-11-29",
         "nameKo": "브링크스",
         "nameEn": "BRINK S COMPANY",
         "infomaxCode": "NYS:BCO",
@@ -33382,7 +33489,7 @@ window.TEAM2_DATA = {
       "nameKo": "챔피언 홈스",
       "nameEn": "CHAMPION HOMES INC",
       "detail": {
-        "fetchedAt": "2026-11-28",
+        "fetchedAt": "2026-11-29",
         "nameKo": "챔피언 홈스",
         "nameEn": "CHAMPION HOMES INC",
         "infomaxCode": "NYS:SKY",
@@ -35430,7 +35537,7 @@ window.TEAM2_DATA = {
       "nameKo": "다이앤서스 테라퓨틱스",
       "nameEn": "DIANTHUS THERAPEUTICS INC",
       "detail": {
-        "fetchedAt": "2026-11-28",
+        "fetchedAt": "2026-11-29",
         "nameKo": "다이앤서스 테라퓨틱스",
         "nameEn": "DIANTHUS THERAPEUTICS INC",
         "infomaxCode": "NAS:DNTH",
@@ -37371,7 +37478,7 @@ window.TEAM2_DATA = {
       "nameKo": "마이크론 테크놀로지",
       "nameEn": "MICRON TECHNOLOGY INC",
       "detail": {
-        "fetchedAt": "2026-11-28",
+        "fetchedAt": "2026-11-29",
         "nameKo": "마이크론 테크놀로지",
         "nameEn": "MICRON TECHNOLOGY INC",
         "infomaxCode": "NAS:MU",
@@ -38399,7 +38506,7 @@ window.TEAM2_DATA = {
       "nameKo": "테슬라",
       "nameEn": "TESLA INC",
       "detail": {
-        "fetchedAt": "2026-11-28",
+        "fetchedAt": "2026-11-29",
         "nameKo": "테슬라",
         "nameEn": "TESLA INC",
         "infomaxCode": "NAS:TSLA",
@@ -38485,6 +38592,33 @@ window.TEAM2_DATA = {
           "ticker": "TSLA",
           "items": [
             {
+              "title": "Stellantis vs. Tesla: Which Automaker Giant Stock Is a Better Buy for 2027?",
+              "url": "https://www.nasdaq.com/articles/stellantis-vs-tesla-which-automaker-giant-stock-better-buy-2027",
+              "date": "2026-11-28",
+              "desc": "Key PointsStellantis operates a massive global footprint with 14 iconic vehicle brands across more than 130 markets.",
+              "publisher": "The Motley Fool",
+              "tier1": false,
+              "direct": true,
+              "tickers": [
+                "STLA",
+                "STLA",
+                "TSLA"
+              ]
+            },
+            {
+              "title": "History Says What Tesla Stock Does After Its Annual Meeting. This Year's Is Dec. 3.",
+              "url": "https://www.nasdaq.com/articles/history-says-what-tesla-stock-does-after-its-annual-meeting-years-dec-3",
+              "date": "2026-11-28",
+              "desc": "Key PointsTesla shares dropped the next trading day after six of the past nine annual meetings.",
+              "publisher": "The Motley Fool",
+              "tier1": false,
+              "direct": true,
+              "tickers": [
+                "TSLA",
+                "TSLA"
+              ]
+            },
+            {
               "title": "Tesla Reportedly Plans To Acquire German Manufacturing Systems Supplier EMAG",
               "url": "https://www.nasdaq.com/articles/tesla-reportedly-plans-acquire-german-manufacturing-systems-supplier-emag",
               "date": "2026-11-27",
@@ -38560,35 +38694,10 @@ window.TEAM2_DATA = {
                 "F",
                 "TSLA"
               ]
-            },
-            {
-              "title": "Jensen Huang's Return Could Make a Tesla/SpaceX Merger More Likely",
-              "url": "https://www.nasdaq.com/articles/jensen-huangs-return-could-make-tesla-spacex-merger-more-likely",
-              "date": "2026-11-25",
-              "desc": "Key PointsSpaceX and Tesla and appointed committees to negotiate a merger and hired investment banks.",
-              "publisher": "The Motley Fool",
-              "tier1": false,
-              "direct": true,
-              "tickers": [
-                "TSLA",
-                "TSLA"
-              ]
-            },
-            {
-              "title": "Seaport Global Initiates Coverage of Tesla with Buy",
-              "url": "https://www.nasdaq.com/articles/seaport-global-initiates-coverage-tesla-buy",
-              "date": "2026-11-25",
-              "desc": "Fintel reports that on November 24, 2026, Seaport Global initiated coverage of Tesla (NASDAQGS:TSLA) (WBAG:TSLA) with a Buy recommendation. The pre-action close for the stock was recorded at $385.88 on November 23, 2026. Tesla, Inc., based in the United States, operates primarily",
-              "publisher": "Fintel",
-              "tier1": false,
-              "direct": true,
-              "tickers": [
-                "TSLA"
-              ]
             }
           ],
           "directCount": 8,
-          "total": 11,
+          "total": 12,
           "note": "Nasdaq RSS · <nasdaq:tickers> 3개 이하만. 제목에 종목명이 없는 항목은 동종업계 언급일 수 있어 \"관련\"으로 표시합니다. 발행처가 Zacks·Motley Fool 등 애그리게이터일 수 있으니 원문 링크로 확인하세요."
         },
         "filings": [
@@ -39427,7 +39536,7 @@ window.TEAM2_DATA = {
       "nameKo": "인텔",
       "nameEn": "INTEL CORP",
       "detail": {
-        "fetchedAt": "2026-11-28",
+        "fetchedAt": "2026-11-29",
         "nameKo": "인텔",
         "nameEn": "INTEL CORP",
         "infomaxCode": "NAS:INTC",
@@ -39513,6 +39622,20 @@ window.TEAM2_DATA = {
           "ticker": "INTC",
           "items": [
             {
+              "title": "Broadcom vs. Intel: Which Technology Stock Is a Better Buy for 2027?",
+              "url": "https://www.nasdaq.com/articles/broadcom-vs-intel-which-technology-stock-better-buy-2027",
+              "date": "2026-11-28",
+              "desc": "Key PointsBroadcom maintains strong profitability through its dominant position in networking chips and infrastructure software.",
+              "publisher": "The Motley Fool",
+              "tier1": false,
+              "direct": true,
+              "tickers": [
+                "AVGO",
+                "AVGO",
+                "INTC"
+              ]
+            },
+            {
               "title": "The Zacks Analyst Blog Highlights Apple, Philip Morris, Intel and Crimson Wine",
               "url": "https://www.nasdaq.com/articles/zacks-analyst-blog-highlights-apple-philip-morris-intel-and-crimson-wine",
               "date": "2026-11-25",
@@ -39595,8 +39718,8 @@ window.TEAM2_DATA = {
               ]
             }
           ],
-          "directCount": 2,
-          "total": 6,
+          "directCount": 3,
+          "total": 7,
           "note": "Nasdaq RSS · <nasdaq:tickers> 3개 이하만. 제목에 종목명이 없는 항목은 동종업계 언급일 수 있어 \"관련\"으로 표시합니다. 발행처가 Zacks·Motley Fool 등 애그리게이터일 수 있으니 원문 링크로 확인하세요."
         },
         "filings": [
@@ -40431,7 +40554,7 @@ window.TEAM2_DATA = {
       "nameKo": "델 테크놀로지스",
       "nameEn": "DELL TECHNOLOGIES INC",
       "detail": {
-        "fetchedAt": "2026-11-28",
+        "fetchedAt": "2026-11-29",
         "nameKo": "델 테크놀로지스",
         "nameEn": "DELL TECHNOLOGIES INC",
         "infomaxCode": "NYS:DELL",
@@ -41427,7 +41550,7 @@ window.TEAM2_DATA = {
       "nameKo": "팔란티어 테크",
       "nameEn": "PALANTIR TECH INC",
       "detail": {
-        "fetchedAt": "2026-11-28",
+        "fetchedAt": "2026-11-29",
         "nameKo": "팔란티어 테크",
         "nameEn": "PALANTIR TECH INC",
         "infomaxCode": "NAS:PLTR",
@@ -41512,6 +41635,20 @@ window.TEAM2_DATA = {
           "ok": true,
           "ticker": "PLTR",
           "items": [
+            {
+              "title": "Prediction: Palantir and Nvidia Will Be Worth This Much by Year-end 2027 (Hint: Only 1 Is a Buy)",
+              "url": "https://www.nasdaq.com/articles/prediction-palantir-and-nvidia-will-be-worth-much-year-end-2027-hint-only-1-buy",
+              "date": "2026-11-28",
+              "desc": "Key PointsNvidia and Palantir have been growing at solid rates due to the growing demand for their AI hardware and software offerings.",
+              "publisher": "The Motley Fool",
+              "tier1": false,
+              "direct": true,
+              "tickers": [
+                "NVDA",
+                "NVDA",
+                "PLTR"
+              ]
+            },
             {
               "title": "Why Palantir Popped on Friday",
               "url": "https://www.nasdaq.com/articles/why-palantir-popped-friday",
@@ -41603,23 +41740,9 @@ window.TEAM2_DATA = {
                 "AXON",
                 "PLTR"
               ]
-            },
-            {
-              "title": "'Big Short' Investor Michael Burry Just Closed His Bet Against the Nasdaq. Here's What Investors Should Do Now",
-              "url": "https://www.nasdaq.com/articles/big-short-investor-michael-burry-just-closed-his-bet-against-nasdaq-heres-what-investors",
-              "date": "2026-11-25",
-              "desc": "Key PointsMichael Burry sold the rest of his Nasdaq-100 put options this week and says his portfolio is now almost entirely long.",
-              "publisher": "The Motley Fool",
-              "tier1": false,
-              "direct": false,
-              "tickers": [
-                "PLTR",
-                "PLTR",
-                "MET"
-              ]
             }
           ],
-          "directCount": 7,
+          "directCount": 8,
           "total": 9,
           "note": "Nasdaq RSS · <nasdaq:tickers> 3개 이하만. 제목에 종목명이 없는 항목은 동종업계 언급일 수 있어 \"관련\"으로 표시합니다. 발행처가 Zacks·Motley Fool 등 애그리게이터일 수 있으니 원문 링크로 확인하세요."
         },
@@ -42463,7 +42586,7 @@ window.TEAM2_DATA = {
       "nameKo": "마벨 테크놀로지 그룹",
       "nameEn": "MARVELL TECHNOLOGY INC",
       "detail": {
-        "fetchedAt": "2026-11-28",
+        "fetchedAt": "2026-11-29",
         "nameKo": "마벨 테크놀로지 그룹",
         "nameEn": "MARVELL TECHNOLOGY INC",
         "infomaxCode": "NAS:MRVL",
@@ -43424,7 +43547,7 @@ window.TEAM2_DATA = {
       "nameKo": "SK하이닉스(ADR)",
       "nameEn": "SK HYNIX INC SPON ADS EACH REP 0.1 SHS",
       "detail": {
-        "fetchedAt": "2026-11-28",
+        "fetchedAt": "2026-11-29",
         "nameKo": "SK하이닉스(ADR)",
         "nameEn": "SK HYNIX INC SPON ADS EACH REP 0.1 SHS",
         "infomaxCode": "NAS:SKHY",
@@ -44020,7 +44143,7 @@ window.TEAM2_DATA = {
       "nameKo": "네비우스 그룹",
       "nameEn": "NEBIUS GROUP N V",
       "detail": {
-        "fetchedAt": "2026-11-28",
+        "fetchedAt": "2026-11-29",
         "nameKo": "네비우스 그룹",
         "nameEn": "NEBIUS GROUP N V",
         "infomaxCode": "NAS:NBIS",
@@ -44811,7 +44934,7 @@ window.TEAM2_DATA = {
       "nameKo": "퀄컴",
       "nameEn": "QUALCOMM INC",
       "detail": {
-        "fetchedAt": "2026-11-28",
+        "fetchedAt": "2026-11-29",
         "nameKo": "퀄컴",
         "nameEn": "QUALCOMM INC",
         "infomaxCode": "NAS:QCOM",
@@ -45736,7 +45859,7 @@ window.TEAM2_DATA = {
       "nameKo": "블룸 에너지",
       "nameEn": "BLOOM ENERGY CORPORATION",
       "detail": {
-        "fetchedAt": "2026-11-28",
+        "fetchedAt": "2026-11-29",
         "nameKo": "블룸 에너지",
         "nameEn": "BLOOM ENERGY CORPORATION",
         "infomaxCode": "NYS:BE",
@@ -46773,7 +46896,7 @@ window.TEAM2_DATA = {
       "nameKo": "코히어런트",
       "nameEn": "COHERENT CORP",
       "detail": {
-        "fetchedAt": "2026-11-28",
+        "fetchedAt": "2026-11-29",
         "nameKo": "코히어런트",
         "nameEn": "COHERENT CORP",
         "infomaxCode": "NYS:COHR",
@@ -47732,7 +47855,7 @@ window.TEAM2_DATA = {
       "nameKo": "웨스턴 디지털",
       "nameEn": "WESTERN DIGITAL CORP",
       "detail": {
-        "fetchedAt": "2026-11-28",
+        "fetchedAt": "2026-11-29",
         "nameKo": "웨스턴 디지털",
         "nameEn": "WESTERN DIGITAL CORP",
         "infomaxCode": "NAS:WDC",
@@ -48618,7 +48741,7 @@ window.TEAM2_DATA = {
       "nameKo": "루멘텀 홀딩스",
       "nameEn": "LUMENTUM HLDGS INC",
       "detail": {
-        "fetchedAt": "2026-11-28",
+        "fetchedAt": "2026-11-29",
         "nameKo": "루멘텀 홀딩스",
         "nameEn": "LUMENTUM HLDGS INC",
         "infomaxCode": "NAS:LITE",
@@ -49604,7 +49727,7 @@ window.TEAM2_DATA = {
       "nameKo": "시게이트 테크놀로지 홀딩스",
       "nameEn": "SEAGATE TECHNOLOGY HOLDINGS PLC",
       "detail": {
-        "fetchedAt": "2026-11-28",
+        "fetchedAt": "2026-11-29",
         "nameKo": "시게이트 테크놀로지 홀딩스",
         "nameEn": "SEAGATE TECHNOLOGY HOLDINGS PLC",
         "infomaxCode": "NAS:STX",
@@ -50518,7 +50641,7 @@ window.TEAM2_DATA = {
       "nameKo": "쇼피파이",
       "nameEn": "SHOPIFY INC",
       "detail": {
-        "fetchedAt": "2026-11-28",
+        "fetchedAt": "2026-11-29",
         "nameKo": "쇼피파이",
         "nameEn": "SHOPIFY INC",
         "infomaxCode": "NAS:SHOP",
@@ -50604,6 +50727,33 @@ window.TEAM2_DATA = {
           "ticker": "SHOP",
           "items": [
             {
+              "title": "Advance Auto Parts vs. Shopify: Which Retail Stock Is a Better Buy for 2027?",
+              "url": "https://www.nasdaq.com/articles/advance-auto-parts-vs-shopify-which-retail-stock-better-buy-2027",
+              "date": "2026-11-28",
+              "desc": "Key PointsAdvance Auto Parts maintains a strong market position by serving both professional installers and do-it-yourself customers.",
+              "publisher": "The Motley Fool",
+              "tier1": false,
+              "direct": true,
+              "tickers": [
+                "AAP",
+                "AAP",
+                "SHOP"
+              ]
+            },
+            {
+              "title": "Shopify Stock Is Down About 12% in 2026. Its Last Down Year Was 2022. History Says What Came Next.",
+              "url": "https://www.nasdaq.com/articles/shopify-stock-down-about-12-2026-its-last-down-year-was-2022-history-says-what-came-next",
+              "date": "2026-11-28",
+              "desc": "Key PointsShopify's free cash flow swung from a loss in 2022 to $905 million in 2023.",
+              "publisher": "The Motley Fool",
+              "tier1": false,
+              "direct": true,
+              "tickers": [
+                "SHOP",
+                "SHOP"
+              ]
+            },
+            {
               "title": "Shopify vs. Wix.com: Which E-Commerce Stock Has an Edge Right Now?",
               "url": "https://www.nasdaq.com/articles/shopify-vs-wixcom-which-e-commerce-stock-has-edge-right-now",
               "date": "2026-11-27",
@@ -50680,33 +50830,6 @@ window.TEAM2_DATA = {
                 "SHOP",
                 "SHOP",
                 "UBER"
-              ]
-            },
-            {
-              "title": "Is Shopify Stock Too Expensive to Buy for the Next 10 Years?",
-              "url": "https://www.nasdaq.com/articles/shopify-stock-too-expensive-buy-next-10-years",
-              "date": "2026-11-21",
-              "desc": "Key PointsShopify's revenue increased 32% year over year in the third quarter despite high inflation.",
-              "publisher": "The Motley Fool",
-              "tier1": false,
-              "direct": true,
-              "tickers": [
-                "SHOP",
-                "SHOP",
-                "PYPL"
-              ]
-            },
-            {
-              "title": "Black Friday Is Nov. 27. Here's What Shopify Stock Did the Week After in Each of the Last 11 Years.",
-              "url": "https://www.nasdaq.com/articles/black-friday-nov-27-heres-what-shopify-stock-did-week-after-each-last-11-years",
-              "date": "2026-11-19",
-              "desc": "Key PointsShopify stock rose in the week after Black Friday in eight of the last 11 years.",
-              "publisher": "The Motley Fool",
-              "tier1": false,
-              "direct": true,
-              "tickers": [
-                "SHOP",
-                "SHOP"
               ]
             }
           ],
@@ -51449,7 +51572,7 @@ window.TEAM2_DATA = {
       "nameKo": "아리스타 네트웍스",
       "nameEn": "ARISTA NETWORKS INC",
       "detail": {
-        "fetchedAt": "2026-11-28",
+        "fetchedAt": "2026-11-29",
         "nameKo": "아리스타 네트웍스",
         "nameEn": "ARISTA NETWORKS INC",
         "infomaxCode": "NYS:ANET",
@@ -52383,7 +52506,7 @@ window.TEAM2_DATA = {
       "nameKo": "모놀리식 파워 시스템",
       "nameEn": "MONOLITHIC POWER SYSTEM INC",
       "detail": {
-        "fetchedAt": "2026-11-28",
+        "fetchedAt": "2026-11-29",
         "nameKo": "모놀리식 파워 시스템",
         "nameEn": "MONOLITHIC POWER SYSTEM INC",
         "infomaxCode": "NAS:MPWR",
@@ -53214,7 +53337,7 @@ window.TEAM2_DATA = {
       "nameKo": "아스테라 랩스",
       "nameEn": "ASTERA LABS INC",
       "detail": {
-        "fetchedAt": "2026-11-28",
+        "fetchedAt": "2026-11-29",
         "nameKo": "아스테라 랩스",
         "nameEn": "ASTERA LABS INC",
         "infomaxCode": "NAS:ALAB",
@@ -54115,7 +54238,7 @@ window.TEAM2_DATA = {
       "nameKo": "테라다인",
       "nameEn": "TERADYNE INC",
       "detail": {
-        "fetchedAt": "2026-11-28",
+        "fetchedAt": "2026-11-29",
         "nameKo": "테라다인",
         "nameEn": "TERADYNE INC",
         "infomaxCode": "NAS:TER",
@@ -55288,7 +55411,7 @@ window.TEAM2_DATA = {
       "nameKo": "카브코 인더스트리스",
       "nameEn": "CAVCO INDUSTRIES",
       "detail": {
-        "fetchedAt": "2026-11-28",
+        "fetchedAt": "2026-11-29",
         "nameKo": "카브코 인더스트리스",
         "nameEn": "CAVCO INDUSTRIES",
         "infomaxCode": "NAS:CVCO",
@@ -56373,7 +56496,7 @@ window.TEAM2_DATA = {
       "nameKo": "넥스타 미디어 그룹",
       "nameEn": "NEXSTAR MEDIA GROUP INC",
       "detail": {
-        "fetchedAt": "2026-11-28",
+        "fetchedAt": "2026-11-29",
         "nameKo": "넥스타 미디어 그룹",
         "nameEn": "NEXSTAR MEDIA GROUP INC",
         "infomaxCode": "NAS:NXST",
@@ -57155,7 +57278,7 @@ window.TEAM2_DATA = {
       "nameKo": "크로락스",
       "nameEn": "CLOROX CO",
       "detail": {
-        "fetchedAt": "2026-11-28",
+        "fetchedAt": "2026-11-29",
         "nameKo": "크로락스",
         "nameEn": "CLOROX CO",
         "infomaxCode": "NYS:CLX",
@@ -58332,7 +58455,7 @@ window.TEAM2_DATA = {
       "nameKo": "아이덱스 래버러토리스",
       "nameEn": "IDEXX LABORATORIES INC",
       "detail": {
-        "fetchedAt": "2026-11-28",
+        "fetchedAt": "2026-11-29",
         "nameKo": "아이덱스 래버러토리스",
         "nameEn": "IDEXX LABORATORIES INC",
         "infomaxCode": "NAS:IDXX",
@@ -59064,7 +59187,7 @@ window.TEAM2_DATA = {
       "nameKo": "인터파퓸스",
       "nameEn": "INTERPARFUMS INC",
       "detail": {
-        "fetchedAt": "2026-11-28",
+        "fetchedAt": "2026-11-29",
         "nameKo": "인터파퓸스",
         "nameEn": "INTERPARFUMS INC",
         "infomaxCode": "NAS:IPAR",
@@ -60172,7 +60295,7 @@ window.TEAM2_DATA = {
       "nameKo": "팔로마 홀딩스",
       "nameEn": "PALOMAR HOLDINGS INC",
       "detail": {
-        "fetchedAt": "2026-11-27",
+        "fetchedAt": "2026-11-29",
         "nameKo": "팔로마 홀딩스",
         "nameEn": "PALOMAR HOLDINGS INC",
         "infomaxCode": "NAS:PLMR",
@@ -76337,360 +76460,6 @@ window.TEAM2_DATA = {
         }
       ],
       "asOf": "2026-11-27"
-    },
-    "llmCarried": {
-      "lists": [
-        {
-          "key": "dollar",
-          "commonIndustries": [
-            {
-              "industry": "Semiconductors",
-              "tickers": [
-                "ADI",
-                "SMTC"
-              ],
-              "why": "두 회사 모두 최근 실적 발표 뒤 데이터센터·생산능력 이야기가 나왔습니다. 오늘 상승 자체의 직접 이유는 확인 안 됨."
-            },
-            {
-              "industry": "Aerospace & Defense",
-              "tickers": [
-                "AXON",
-                "NPK"
-              ],
-              "why": "이유 확인 안 됨"
-            },
-            {
-              "industry": "Biotechnology",
-              "tickers": [
-                "ABVX",
-                "CELC"
-              ],
-              "why": "이유 확인 안 됨"
-            }
-          ],
-          "themes": [
-            {
-              "name": "반도체 실적 후 데이터센터·증설 기대",
-              "plainKo": "ADI와 셈텍이 실적 발표 뒤 데이터센터 수요와 생산능력 확대가 거론되며 함께 올랐을 가능성이 있습니다.",
-              "why": "셈텍은 3분기 실적 콜에서 데이터센터 매출 규모가 언급됐습니다. ADI는 실적 콜에서 증설과 공급 병목이 다뤄졌고, 발표 직후 급락한 뒤 반등한 흐름입니다.",
-              "tickers": [
-                "ADI",
-                "SMTC"
-              ],
-              "sources": [
-                {
-                  "title": "Semtech Q3 Earnings Call Points to $1 Billion in Data Center Sales",
-                  "publisher": "Zacks",
-                  "url": "https://www.nasdaq.com/articles/semtech-q3-earnings-call-points-1-billion-data-center-sales",
-                  "date": "2026-11-24",
-                  "quote": "Semtech Q3 Earnings Call Points to $1 Billion in Data Center Sales",
-                  "verified": "ok",
-                  "httpStatus": 200
-                },
-                {
-                  "title": "ADI Q4 Earnings Call Points Capacity Push and Supply Bottlenecks",
-                  "publisher": "Zacks",
-                  "url": "https://www.nasdaq.com/articles/adi-q4-earnings-call-points-capacity-push-and-supply-bottlenecks",
-                  "date": "2026-11-25",
-                  "quote": "ADI Q4 Earnings Call Points Capacity Push and Supply Bottlenecks",
-                  "verified": "ok",
-                  "httpStatus": 200
-                }
-              ]
-            }
-          ],
-          "unexplained": [
-            "CHTR",
-            "AXON",
-            "EXE",
-            "ANF",
-            "WPM",
-            "CDW",
-            "ABVX",
-            "OC",
-            "FLUT",
-            "RH",
-            "CAR",
-            "CELC",
-            "NOVT",
-            "AMR",
-            "NPK",
-            "LB"
-          ],
-          "narrative": "거래대금 상위 18종목은 업종이 흩어져 있고 2종목 이상 모인 곳은 반도체·방산·바이오뿐입니다. 이 가운데 반도체(ADI, 셈텍)만 실적 콜에서 데이터센터와 증설 이야기가 확인됩니다. 나머지는 오늘 오른 이유를 뉴스 제목만으로 확인하지 못했습니다. 반도체 흐름은 다른 데이터센터 관련주로 번지는지 보면 맞는지 틀린지 가려집니다.",
-          "label": "거래대금 상위",
-          "factcheck": {
-            "verdict": "pass",
-            "removed": 0
-          }
-        },
-        {
-          "key": "m1",
-          "commonIndustries": [
-            {
-              "industry": "Biotechnology",
-              "tickers": [
-                "INSM",
-                "KYMR",
-                "RYTM",
-                "MIRM"
-              ],
-              "why": "같은 업종이지만 이유는 제각각이다. INSM은 인수 소식, KYMR은 임상 결과, MIRM은 3상 성공이 재료다."
-            },
-            {
-              "industry": "Medical Devices",
-              "tickers": [
-                "GKOS",
-                "TMDX"
-              ],
-              "why": "이유 확인 안 됨"
-            },
-            {
-              "industry": "Residential Construction",
-              "tickers": [
-                "CVCO",
-                "SKY"
-              ],
-              "why": "두 회사 모두 공장에서 짓는 조립식 주택 업체다. 가격 부담이 덜한 주택 수요가 거론된다."
-            },
-            {
-              "industry": "Household & Personal Products",
-              "tickers": [
-                "CLX",
-                "IPAR"
-              ],
-              "why": "이유 확인 안 됨"
-            }
-          ],
-          "themes": [
-            {
-              "name": "조립식 주택 저가 주택 수요",
-              "plainKo": "CVCO와 SKY는 공장에서 짓는 값싼 주택 수요 기대로 같이 강하다. 두 회사 모두 11월 초 분기 실적 발표 뒤 관심이 붙었다.",
-              "why": "SKY는 주택 가격 부담 속 대안 주택(affordability play)으로 소개됐다. CVCO는 분기 실적 발표 뒤 일주일 새 크게 올랐다는 기사가 나왔다.",
-              "tickers": [
-                "CVCO",
-                "SKY"
-              ],
-              "sources": [
-                {
-                  "title": "Champion Homes: The Affordability Play Hiding in Plain Sight",
-                  "publisher": "MarketBeat",
-                  "url": "https://www.nasdaq.com/articles/champion-homes-affordability-play-hiding-plain-sight",
-                  "date": "2026-11-23",
-                  "quote": "Champion Homes: The Affordability Play Hiding in Plain Sight",
-                  "verified": "ok",
-                  "httpStatus": 200
-                },
-                {
-                  "title": "Cavco (CVCO) Is Up 15.86% in One Week: What You Should Know",
-                  "publisher": "Zacks",
-                  "url": "https://www.nasdaq.com/articles/cavco-cvco-1586-one-week-what-you-should-know",
-                  "date": "2026-11-04",
-                  "quote": "Cavco (CVCO) Is Up 15.86% in One Week: What You Should Know",
-                  "verified": "ok",
-                  "httpStatus": 200
-                }
-              ]
-            }
-          ],
-          "unexplained": [
-            "GKOS",
-            "CROX",
-            "CLX",
-            "IPAR",
-            "BCO",
-            "FWONA",
-            "NFEGP"
-          ],
-          "narrative": "이번 목록은 22종목이 바이오·의료기기·주택·소비재 등으로 흩어져 있고, 뚜렷한 공통 흐름은 약하다. 바이오는 4종목이 모였지만 인수(INSM), 임상 성공(KYMR·MIRM), 신제품 매출(RYTM)로 이유가 각각 다르다. 상당수가 11월 초 3분기 실적 발표 뒤 올랐다. 조립식 주택(CVCO·SKY)만 같은 수요 이야기로 묶인다. 인수 거래 마무리와 임상 후속 소식이 나오는지가 앞으로 이 흐름을 가르는 확인점이다.",
-          "label": "RS(1MO)",
-          "factcheck": {
-            "verdict": "pass",
-            "removed": 0
-          }
-        },
-        {
-          "key": "m3",
-          "commonIndustries": [
-            {
-              "industry": "Biotechnology",
-              "tickers": [
-                "KOD",
-                "KYMR",
-                "MRNA",
-                "INSM",
-                "MANE"
-              ],
-              "why": "KOD·KYMR·MRNA·INSM은 임상 결과나 인수 소식 같은 종목별 재료로 올랐습니다. MANE은 이유를 확인하지 못했습니다."
-            },
-            {
-              "industry": "Information Technology Services",
-              "tickers": [
-                "EPAM",
-                "ACN"
-              ],
-              "why": "EPAM은 실적 발표와 자사주 매입 계획이 재료였습니다. ACN은 이유 확인 안 됨."
-            },
-            {
-              "industry": "Consulting Services",
-              "tickers": [
-                "FCN",
-                "CRAI"
-              ],
-              "why": "두 회사 모두 3분기 실적이 증권사 예상을 웃돌았습니다. 소송·구조조정·규제 자문 수요가 이어진 것으로 보입니다."
-            },
-            {
-              "industry": "Diagnostics & Research",
-              "tickers": [
-                "GRAL",
-                "IDXX"
-              ],
-              "why": "GRAL은 암 검사 FDA 승인 기대, IDXX는 실적 호조 뒤 추세 전환이 이유로 서로 다릅니다."
-            }
-          ],
-          "themes": [],
-          "unexplained": [
-            "CROX",
-            "MANE",
-            "OLLI",
-            "ACN",
-            "PVH",
-            "GKOS",
-            "WING"
-          ],
-          "narrative": "3개월 강세 22종목은 바이오 5종목에 가장 많이 몰렸지만 이유는 종목마다 다릅니다. 임상 결과와 인수 소식이 각자 재료였습니다. 컨설팅·자문 업체(FCN·CRAI·EXPO)는 3분기 실적 호조로 묶이고, INSM·ZS는 대형 인수 발표가 공통입니다. 다음 실적 발표에서 자문 수요가 이어지는지, 인수 거래가 규제 승인을 통과하는지가 이 흐름의 확인 조건입니다.",
-          "label": "RS(3MO)",
-          "factcheck": {
-            "verdict": "partial",
-            "removed": 2
-          }
-        },
-        {
-          "key": "m6",
-          "commonIndustries": [
-            {
-              "industry": "Biotechnology",
-              "tickers": [
-                "MRNA",
-                "KOD",
-                "KYMR",
-                "INSM",
-                "ORKA"
-              ],
-              "why": "종목마다 이유가 다르다. 임상 결과(KYMR·ORKA·MRNA)와 대형 인수 발표(INSM)가 각각 주가를 끌어올렸다."
-            },
-            {
-              "industry": "Software - Application",
-              "tickers": [
-                "PAYC",
-                "DOCU",
-                "MANH"
-              ],
-              "why": "이유 확인 안 됨"
-            },
-            {
-              "industry": "Medical Devices",
-              "tickers": [
-                "GKOS",
-                "TXG"
-              ],
-              "why": "이유 확인 안 됨. TXG는 3분기 실적 호조와 전망 상향이 있었다."
-            },
-            {
-              "industry": "Diagnostics & Research",
-              "tickers": [
-                "CRL",
-                "GRAL"
-              ],
-              "why": "이유 확인 안 됨. 두 회사의 상승 재료는 서로 다르다."
-            },
-            {
-              "industry": "Software - Infrastructure",
-              "tickers": [
-                "QLYS",
-                "ZS"
-              ],
-              "why": "둘 다 보안 소프트웨어지만 계기는 다르다. ZS는 인수 발표, QLYS는 실적 호조와 전망 상향이다."
-            }
-          ],
-          "themes": [
-            {
-              "name": "대형 인수 발표로 인수가에 수렴",
-              "plainKo": "INSM과 ZS는 다른 업종이지만 모두 인수 발표가 주가를 끌어올렸다. 사업 실적과는 무관한 이벤트성 상승이다.",
-              "why": "INSM은 사노피가 인수하기로 했다고 발표했다. ZS는 크라우드스트라이크가 인수하기로 했다고 발표했다. 인수가가 주가의 기준선이 된다.",
-              "tickers": [
-                "INSM",
-                "ZS"
-              ],
-              "sources": []
-            },
-            {
-              "name": "신약 임상 데이터 호조",
-              "plainKo": "KYMR과 ORKA는 임상 결과가 좋게 나오며 올랐다. 면역·피부 질환 신약에 대한 기대가 주가를 받쳤다.",
-              "why": "KYMR은 아토피피부염 약물의 긍정적 데이터가 나왔다. ORKA는 건선 임상 2상에서 피부 개선 효과를 보였고 다음 데이터와 3상 일정이 잡혔다.",
-              "tickers": [
-                "KYMR",
-                "ORKA"
-              ],
-              "sources": []
-            },
-            {
-              "name": "3분기 실적 호조와 연간 전망 상향",
-              "plainKo": "TXG, MRNA 등은 3분기 실적이 좋았고 회사가 연간 전망을 올렸다. 업종은 달라도 실적 개선이 같은 원인이다.",
-              "why": "TXG는 3분기 실적과 함께 연간 매출 전망을 올렸다. MRNA는 예상을 웃도는 분기 실적을 내고 연간 매출 성장 전망을 올렸다.",
-              "tickers": [
-                "TXG",
-                "MRNA"
-              ],
-              "sources": [
-                {
-                  "title": "Moderna hikes 2026 sales growth outlook, smashes quarterly estimates",
-                  "publisher": "CNBC",
-                  "url": "https://www.cnbc.com/2026/11/06/moderna-mrna-earnings-q3-2026.html",
-                  "date": "2026-11-06",
-                  "quote": "Moderna hikes 2026 sales growth outlook, smashes quarterly estimates",
-                  "verified": "ok",
-                  "httpStatus": 200
-                }
-              ]
-            }
-          ],
-          "unexplained": [
-            "PAYC",
-            "DOCU",
-            "MANH",
-            "MGRT",
-            "GKOS"
-          ],
-          "narrative": "6개월 상대강도 상위 목록 22종목 중 바이오텍이 5종목으로 가장 많이 몰렸다. 이유는 임상 결과(KYMR·ORKA)와 대형 인수 발표(INSM)로 제각각이다. 업종을 가로지르는 공통점은 인수 발표(INSM·ZS)와 3분기 실적·전망 상향(TXG·MRNA)이다. 응용 소프트웨어 3종목과 MGRT·GKOS는 근거를 찾지 못했다. 인수 종목은 인수가에 수렴하는 성격이라 이후 흐름은 승인 일정으로 확인해야 한다.",
-          "label": "RS(6MO)",
-          "factcheck": {
-            "verdict": "pass",
-            "removed": 0
-          }
-        },
-        {
-          "key": "all",
-          "commonIndustries": [
-            {
-              "industry": "Biotechnology",
-              "tickers": [
-                "KYMR",
-                "INSM"
-              ],
-              "why": "두 종목은 같은 업종이지만 오르는 이유가 다릅니다. KYMR은 아토피 피부염 신약의 긍정적 임상 결과, INSM은 사노피의 인수 합의 때문입니다."
-            }
-          ],
-          "themes": [],
-          "unexplained": [
-            "GKOS"
-          ],
-          "narrative": "이번 목록은 3종목으로, 바이오 2종목과 의료기기 1종목입니다. 바이오 두 종목은 같은 이유로 오르지 않았습니다. KYMR은 아토피 피부염 신약 임상 결과가 좋아 올랐고, INSM은 사노피 인수 소식에 올랐습니다. GKOS는 최근 분기 실적이 좋아졌다는 점만 확인될 뿐 상승 이유를 직접 다룬 자료는 없습니다. 공통 테마로 묶기는 어렵고, KYMR은 대규모 증자 이후 주가 흐름이, INSM은 인수 거래 종결 여부가 확인할 점입니다.",
-          "label": "RS(1~6MO)"
-        }
-      ],
-      "researchedOn": "2026-11-27",
-      "sanitized": null
     }
   },
   "fs_coverage": {

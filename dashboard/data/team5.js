@@ -1,5 +1,5 @@
 window.TEAM5_DATA = {
-  "generated": "2026-11-28",
+  "generated": "2026-11-29",
   "siteUpdated": "2026-11-28 03:49:59 UTC",
   "degraded": false,
   "d25": "2026-11-03",
