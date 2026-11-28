@@ -1,5 +1,5 @@
 window.HOLDINGS_DATA = {
-  "updated": "2026-11-28T13:00:06.417Z",
+  "updated": "2026-11-28T22:10:13.525Z",
   "source": "trades.json",
   "sourceUrl": "https://305rhfueo-ui.github.io/trading-journal/",
   "holdings": [
@@ -7,6 +7,21 @@ window.HOLDINGS_DATA = {
       "ticker": "PLTR",
       "side": "long",
       "items": [
+        {
+          "type": "news",
+          "title": "Prediction: Palantir and Nvidia Will Be Worth This Much by Year-end 2027 (Hint: Only 1 Is a Buy)",
+          "url": "https://www.nasdaq.com/articles/prediction-palantir-and-nvidia-will-be-worth-much-year-end-2027-hint-only-1-buy",
+          "date": "2026-11-28",
+          "publisher": "The Motley Fool",
+          "ko": null,
+          "tone": null,
+          "isNew": true,
+          "headline": null,
+          "easy": null,
+          "whyMatters": null,
+          "quote": null,
+          "read": false
+        },
         {
           "type": "news",
           "title": "Why Palantir Popped on Friday",
@@ -90,7 +105,7 @@ window.HOLDINGS_DATA = {
           "publisher": "한화증권 신승윤",
           "ko": null,
           "tone": null,
-          "isNew": true,
+          "isNew": false,
           "headline": null,
           "easy": null,
           "whyMatters": null,
