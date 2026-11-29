@@ -1,5 +1,5 @@
 window.TEAM4_DATA = {
-  "generated": "2026-11-29",
+  "generated": "2026-11-30",
   "filter": {
     "volXMin": 2,
     "volSurgeWkMin": 2,

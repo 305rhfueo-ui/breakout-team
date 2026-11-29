@@ -1,5 +1,5 @@
 window.PAPER_DATA = {
-  "generated": "2026-11-28T22:13:07.328Z",
+  "generated": "2026-11-29T22:16:52.167Z",
   "rulesVersion": "0.3",
   "slipPct": 0.2,
   "minSample": 30,

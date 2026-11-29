@@ -1,8 +1,8 @@
 window.TEAM5_DATA = {
-  "generated": "2026-11-29",
-  "siteUpdated": "2026-11-28 03:49:59 UTC",
+  "generated": "2026-11-30",
+  "siteUpdated": "2026-11-29 03:41:59 UTC",
   "degraded": false,
-  "d25": "2026-11-03",
+  "d25": "2026-11-04",
   "method": "사이트 Sector/Industry WRS 화면과 같은 계산 (Final WRS 내림차순 = FRANK, 25일 변화 = 사이트 25번째 과거 파일 기준)",
   "industries": [
     {
@@ -10,8 +10,8 @@ window.TEAM5_DATA = {
       "sector": "Healthcare",
       "industry": "Biotechnology",
       "frank": 1,
-      "frank25dChg": 10,
-      "finalWrs": 0.5774,
+      "frank25dChg": 9,
+      "finalWrs": 0.584,
       "count": 38,
       "winRate": 81.6,
       "members": [
@@ -26,7 +26,7 @@ window.TEAM5_DATA = {
           "ret1d": 3.53,
           "high52": 81.42,
           "dollarVolM": 927.8,
-          "marketCap": "89.36B",
+          "marketCap": "92.51B",
           "name": "모더나"
         },
         {
@@ -40,7 +40,7 @@ window.TEAM5_DATA = {
           "ret1d": 1.02,
           "high52": 96.2,
           "dollarVolM": 42.7,
-          "marketCap": "7.22B",
+          "marketCap": "7.29B",
           "name": "코디악 사이언시스"
         },
         {
@@ -54,7 +54,7 @@ window.TEAM5_DATA = {
           "ret1d": 1.01,
           "high52": 97.52,
           "dollarVolM": 152.4,
-          "marketCap": "14.83B",
+          "marketCap": "17.33B",
           "name": "키메라 테라퓨틱스"
         },
         {
@@ -68,7 +68,7 @@ window.TEAM5_DATA = {
           "ret1d": 0.08,
           "high52": 80.11,
           "dollarVolM": 1052,
-          "marketCap": "37.43B",
+          "marketCap": "37.45B",
           "name": "인스메드"
         },
         {
@@ -82,7 +82,7 @@ window.TEAM5_DATA = {
           "ret1d": 3.34,
           "high52": 94.83,
           "dollarVolM": 40.2,
-          "marketCap": "7.19B",
+          "marketCap": "7.43B",
           "name": "오루카 테라퓨틱스"
         },
         {
@@ -96,7 +96,7 @@ window.TEAM5_DATA = {
           "ret1d": 1.05,
           "high52": 99.96,
           "dollarVolM": 483.8,
-          "marketCap": "101.57B",
+          "marketCap": "102.63B",
           "name": "리제네론 파머슈티컬스"
         },
         {
@@ -110,7 +110,7 @@ window.TEAM5_DATA = {
           "ret1d": 2.67,
           "high52": 90.58,
           "dollarVolM": 14.8,
-          "marketCap": "2.32B",
+          "marketCap": "2.38B",
           "name": "팔벨라 테라퓨틱스"
         },
         {
@@ -124,7 +124,7 @@ window.TEAM5_DATA = {
           "ret1d": 1.08,
           "high52": 98.72,
           "dollarVolM": 77.5,
-          "marketCap": "47.38B",
+          "marketCap": "47.89B",
           "name": "비원 메디신(ADR)"
         },
         {
@@ -138,7 +138,7 @@ window.TEAM5_DATA = {
           "ret1d": 2.21,
           "high52": 94.56,
           "dollarVolM": 57.1,
-          "marketCap": "9.72B",
+          "marketCap": "9.94B",
           "name": "스파이어 테라퓨틱스"
         },
         {
@@ -152,7 +152,7 @@ window.TEAM5_DATA = {
           "ret1d": 3.44,
           "high52": 83.24,
           "dollarVolM": 40.3,
-          "marketCap": "5.32B",
+          "marketCap": "5.50B",
           "name": "VERADERMICS INC"
         },
         {
@@ -166,7 +166,7 @@ window.TEAM5_DATA = {
           "ret1d": 3.62,
           "high52": 91.58,
           "dollarVolM": 95.3,
-          "marketCap": "9.70B",
+          "marketCap": "10.05B",
           "name": "프락시스 프리시전 메디신"
         },
         {
@@ -180,7 +180,7 @@ window.TEAM5_DATA = {
           "ret1d": 0.73,
           "high52": 98.39,
           "dollarVolM": 57,
-          "marketCap": "8.28B",
+          "marketCap": "8.34B",
           "name": "리듬 파머슈티컬스"
         },
         {
@@ -208,7 +208,7 @@ window.TEAM5_DATA = {
           "ret1d": 2.67,
           "high52": 67.11,
           "dollarVolM": 6.4,
-          "marketCap": "0.55B",
+          "marketCap": "0.57B",
           "name": null
         },
         {
@@ -222,7 +222,7 @@ window.TEAM5_DATA = {
           "ret1d": 1.36,
           "high52": 83.7,
           "dollarVolM": 31.4,
-          "marketCap": "8.67B",
+          "marketCap": "8.79B",
           "name": null
         },
         {
@@ -250,7 +250,7 @@ window.TEAM5_DATA = {
           "ret1d": 0.97,
           "high52": 99.05,
           "dollarVolM": 50.4,
-          "marketCap": "18.16B",
+          "marketCap": "18.33B",
           "name": null
         },
         {
@@ -264,7 +264,7 @@ window.TEAM5_DATA = {
           "ret1d": -0.33,
           "high52": 70.75,
           "dollarVolM": 47.5,
-          "marketCap": "10.84B",
+          "marketCap": "10.81B",
           "name": null
         },
         {
@@ -292,7 +292,7 @@ window.TEAM5_DATA = {
           "ret1d": 2.54,
           "high52": 96.57,
           "dollarVolM": 36.4,
-          "marketCap": "6.15B",
+          "marketCap": "6.31B",
           "name": null
         },
         {
@@ -306,7 +306,7 @@ window.TEAM5_DATA = {
           "ret1d": 2.26,
           "high52": 85.89,
           "dollarVolM": 35.1,
-          "marketCap": "5.58B",
+          "marketCap": "5.70B",
           "name": null
         },
         {
@@ -320,7 +320,7 @@ window.TEAM5_DATA = {
           "ret1d": 0.23,
           "high52": 92.48,
           "dollarVolM": 87.3,
-          "marketCap": "24.94B",
+          "marketCap": "25.00B",
           "name": null
         },
         {
@@ -334,7 +334,7 @@ window.TEAM5_DATA = {
           "ret1d": -5.24,
           "high52": 93.5,
           "dollarVolM": 1139.1,
-          "marketCap": "143.03B",
+          "marketCap": "135.53B",
           "name": null
         },
         {
@@ -348,7 +348,7 @@ window.TEAM5_DATA = {
           "ret1d": -0.96,
           "high52": 77.56,
           "dollarVolM": 144.6,
-          "marketCap": "38.00B",
+          "marketCap": "37.63B",
           "name": null
         },
         {
@@ -362,7 +362,7 @@ window.TEAM5_DATA = {
           "ret1d": 0.32,
           "high52": 84.22,
           "dollarVolM": 37.6,
-          "marketCap": "7.12B",
+          "marketCap": "7.15B",
           "name": null
         },
         {
@@ -376,7 +376,7 @@ window.TEAM5_DATA = {
           "ret1d": 0.94,
           "high52": 91.1,
           "dollarVolM": 34.4,
-          "marketCap": "10.23B",
+          "marketCap": "10.33B",
           "name": null
         },
         {
@@ -390,7 +390,7 @@ window.TEAM5_DATA = {
           "ret1d": 1.38,
           "high52": 92.71,
           "dollarVolM": 220.5,
-          "marketCap": "61.69B",
+          "marketCap": "62.54B",
           "name": null
         },
         {
@@ -404,7 +404,7 @@ window.TEAM5_DATA = {
           "ret1d": 0.39,
           "high52": 92.44,
           "dollarVolM": 44,
-          "marketCap": "15.74B",
+          "marketCap": "15.81B",
           "name": null
         },
         {
@@ -418,7 +418,7 @@ window.TEAM5_DATA = {
           "ret1d": -1.96,
           "high52": 71.49,
           "dollarVolM": 48.3,
-          "marketCap": "22.42B",
+          "marketCap": "21.98B",
           "name": null
         },
         {
@@ -432,7 +432,7 @@ window.TEAM5_DATA = {
           "ret1d": 0.91,
           "high52": 69.8,
           "dollarVolM": 15.6,
-          "marketCap": "5.62B",
+          "marketCap": "5.67B",
           "name": null
         },
         {
@@ -446,7 +446,7 @@ window.TEAM5_DATA = {
           "ret1d": 0.3,
           "high52": 70.09,
           "dollarVolM": 40.2,
-          "marketCap": "9.98B",
+          "marketCap": "10.01B",
           "name": null
         },
         {
@@ -460,7 +460,7 @@ window.TEAM5_DATA = {
           "ret1d": 0.65,
           "high52": 52.52,
           "dollarVolM": 14.8,
-          "marketCap": "7.22B",
+          "marketCap": "7.26B",
           "name": null
         },
         {
@@ -488,7 +488,7 @@ window.TEAM5_DATA = {
           "ret1d": -1.8,
           "high52": 55.46,
           "dollarVolM": 73.7,
-          "marketCap": "7.36B",
+          "marketCap": "7.23B",
           "name": null
         },
         {
@@ -502,7 +502,7 @@ window.TEAM5_DATA = {
           "ret1d": -1.13,
           "high52": 46.97,
           "dollarVolM": 35.7,
-          "marketCap": "3.51B",
+          "marketCap": "3.48B",
           "name": null
         },
         {
@@ -530,7 +530,7 @@ window.TEAM5_DATA = {
           "ret1d": -0.27,
           "high52": 56.85,
           "dollarVolM": 36.2,
-          "marketCap": "7.80B",
+          "marketCap": "7.78B",
           "name": null
         },
         {
@@ -544,7 +544,7 @@ window.TEAM5_DATA = {
           "ret1d": -1.23,
           "high52": 33.91,
           "dollarVolM": 158.2,
-          "marketCap": "22.06B",
+          "marketCap": "21.79B",
           "name": null
         }
       ],
@@ -783,7 +783,7 @@ window.TEAM5_DATA = {
       "industry": "Diagnostics & Research",
       "frank": 2,
       "frank25dChg": 2,
-      "finalWrs": 0.4428,
+      "finalWrs": 0.4427,
       "count": 21,
       "winRate": 100,
       "members": [
@@ -798,7 +798,7 @@ window.TEAM5_DATA = {
           "ret1d": 1.6,
           "high52": 88.87,
           "dollarVolM": 94.5,
-          "marketCap": "15.91B",
+          "marketCap": "16.17B",
           "name": "찰스 리버 래브러토리스 인터내셔널"
         },
         {
@@ -812,7 +812,7 @@ window.TEAM5_DATA = {
           "ret1d": 2.46,
           "high52": 64,
           "dollarVolM": 22,
-          "marketCap": "4.68B",
+          "marketCap": "4.79B",
           "name": "그레일"
         },
         {
@@ -826,7 +826,7 @@ window.TEAM5_DATA = {
           "ret1d": 1.67,
           "high52": 50.01,
           "dollarVolM": 69.2,
-          "marketCap": "7.37B",
+          "marketCap": "7.49B",
           "name": "트위스트 바이오사이언스"
         },
         {
@@ -840,7 +840,7 @@ window.TEAM5_DATA = {
           "ret1d": 0.3,
           "high52": 88.08,
           "dollarVolM": 43.2,
-          "marketCap": "16.84B",
+          "marketCap": "16.89B",
           "name": "레비티"
         },
         {
@@ -854,7 +854,7 @@ window.TEAM5_DATA = {
           "ret1d": 0.96,
           "high52": 93.02,
           "dollarVolM": 94.6,
-          "marketCap": "33.11B",
+          "marketCap": "33.43B",
           "name": "메틀러 톨레도 인터내셔널"
         },
         {
@@ -868,7 +868,7 @@ window.TEAM5_DATA = {
           "ret1d": -0.36,
           "high52": 93.88,
           "dollarVolM": 684.3,
-          "marketCap": "254.00B",
+          "marketCap": "253.08B",
           "name": "써모 피셔 사이언티픽"
         },
         {
@@ -882,21 +882,21 @@ window.TEAM5_DATA = {
           "ret1d": 0.9,
           "high52": 69.51,
           "dollarVolM": 583.6,
-          "marketCap": "43.69B",
+          "marketCap": "44.09B",
           "name": "나테라"
         },
         {
           "ticker": "LH",
           "rs1": 0.09804410882739996,
           "rs3": 0.20020303573907083,
-          "rs6": 0.5084749689818394,
+          "rs6": 0.5084748029661182,
           "rnk1": 39.63,
           "rnk3": 17.9,
           "rnk6": 6.45,
           "ret1d": 0.4,
           "high52": 97.77,
           "dollarVolM": 72.1,
-          "marketCap": "29.96B",
+          "marketCap": "30.08B",
           "name": "랩코프"
         },
         {
@@ -910,7 +910,7 @@ window.TEAM5_DATA = {
           "ret1d": 0.9,
           "high52": 95.27,
           "dollarVolM": 166.9,
-          "marketCap": "50.29B",
+          "marketCap": "50.75B",
           "name": "애질런트 테크놀로지스"
         },
         {
@@ -924,7 +924,7 @@ window.TEAM5_DATA = {
           "ret1d": -0.69,
           "high52": 87.66,
           "dollarVolM": 243.8,
-          "marketCap": "41.38B",
+          "marketCap": "41.10B",
           "name": "아이큐비아 홀딩스"
         },
         {
@@ -952,7 +952,7 @@ window.TEAM5_DATA = {
           "ret1d": -0.88,
           "high52": 98.11,
           "dollarVolM": 107.7,
-          "marketCap": "29.23B",
+          "marketCap": "28.97B",
           "name": "퀘스트 다이어그노스틱스"
         },
         {
@@ -966,7 +966,7 @@ window.TEAM5_DATA = {
           "ret1d": 1.55,
           "high52": 92.16,
           "dollarVolM": 86.9,
-          "marketCap": "14.89B",
+          "marketCap": "15.12B",
           "name": null
         },
         {
@@ -980,7 +980,7 @@ window.TEAM5_DATA = {
           "ret1d": -0.6,
           "high52": 87.03,
           "dollarVolM": 58.3,
-          "marketCap": "17.00B",
+          "marketCap": "16.89B",
           "name": null
         },
         {
@@ -994,7 +994,7 @@ window.TEAM5_DATA = {
           "ret1d": 2.67,
           "high52": 66.51,
           "dollarVolM": 164.6,
-          "marketCap": "30.30B",
+          "marketCap": "31.11B",
           "name": null
         },
         {
@@ -1008,7 +1008,7 @@ window.TEAM5_DATA = {
           "ret1d": 1.38,
           "high52": 94.98,
           "dollarVolM": 193.4,
-          "marketCap": "55.90B",
+          "marketCap": "56.67B",
           "name": null
         },
         {
@@ -1022,7 +1022,7 @@ window.TEAM5_DATA = {
           "ret1d": 1.31,
           "high52": 95.36,
           "dollarVolM": 280.4,
-          "marketCap": "89.41B",
+          "marketCap": "90.58B",
           "name": null
         },
         {
@@ -1036,7 +1036,7 @@ window.TEAM5_DATA = {
           "ret1d": 0.68,
           "high52": 94.84,
           "dollarVolM": 422.7,
-          "marketCap": "159.95B",
+          "marketCap": "161.03B",
           "name": null
         },
         {
@@ -1050,7 +1050,7 @@ window.TEAM5_DATA = {
           "ret1d": 1.75,
           "high52": 81.67,
           "dollarVolM": 85.6,
-          "marketCap": "20.75B",
+          "marketCap": "21.11B",
           "name": null
         },
         {
@@ -1064,7 +1064,7 @@ window.TEAM5_DATA = {
           "ret1d": 2.38,
           "high52": 64.07,
           "dollarVolM": 18.5,
-          "marketCap": "4.50B",
+          "marketCap": "4.61B",
           "name": null
         },
         {
@@ -1343,8 +1343,8 @@ window.TEAM5_DATA = {
       "sector": "Healthcare",
       "industry": "Medical Care Facilities",
       "frank": 3,
-      "frank25dChg": 14,
-      "finalWrs": 0.3552,
+      "frank25dChg": 15,
+      "finalWrs": 0.3554,
       "count": 12,
       "winRate": 83.3,
       "members": [
@@ -1359,7 +1359,7 @@ window.TEAM5_DATA = {
           "ret1d": 2.01,
           "high52": 94.97,
           "dollarVolM": 71,
-          "marketCap": "22.34B",
+          "marketCap": "22.79B",
           "name": "테넷 헬스케어"
         },
         {
@@ -1373,21 +1373,21 @@ window.TEAM5_DATA = {
           "ret1d": 2.82,
           "high52": 99.6,
           "dollarVolM": 10.4,
-          "marketCap": "1.47B",
+          "marketCap": "1.51B",
           "name": "US 피지컬 테라피"
         },
         {
           "ticker": "HCA",
           "rs1": 0.13783631900458315,
           "rs3": 0.3294791960434762,
-          "rs6": 0.48077734723562193,
+          "rs6": 0.48077746524508547,
           "rnk1": 26.19,
           "rnk3": 3.74,
           "rnk6": 7.53,
           "ret1d": 2.03,
           "high52": 90.5,
           "dollarVolM": 364.3,
-          "marketCap": "102.57B",
+          "marketCap": "104.65B",
           "name": "HCA 헬스케어"
         },
         {
@@ -1401,7 +1401,7 @@ window.TEAM5_DATA = {
           "ret1d": 1.13,
           "high52": 96.75,
           "dollarVolM": 34.5,
-          "marketCap": "13.51B",
+          "marketCap": "13.66B",
           "name": "인컴퍼스 헬스"
         },
         {
@@ -1415,7 +1415,7 @@ window.TEAM5_DATA = {
           "ret1d": 0.86,
           "high52": 93.91,
           "dollarVolM": 8.8,
-          "marketCap": "2.28B",
+          "marketCap": "2.30B",
           "name": "아듀스 홈케어"
         },
         {
@@ -1429,7 +1429,7 @@ window.TEAM5_DATA = {
           "ret1d": 1.25,
           "high52": 78.78,
           "dollarVolM": 39,
-          "marketCap": "10.99B",
+          "marketCap": "11.12B",
           "name": "유니버설 헬스 서비시스"
         },
         {
@@ -1443,7 +1443,7 @@ window.TEAM5_DATA = {
           "ret1d": 0.14,
           "high52": 99.52,
           "dollarVolM": 36.9,
-          "marketCap": "7.30B",
+          "marketCap": "7.31B",
           "name": "케미드"
         },
         {
@@ -1457,7 +1457,7 @@ window.TEAM5_DATA = {
           "ret1d": 2.23,
           "high52": 75.01,
           "dollarVolM": 8.6,
-          "marketCap": "1.14B",
+          "marketCap": "1.16B",
           "name": "뉴텍스 헬스"
         },
         {
@@ -1471,7 +1471,7 @@ window.TEAM5_DATA = {
           "ret1d": 1.77,
           "high52": 85.07,
           "dollarVolM": 25.7,
-          "marketCap": "10.62B",
+          "marketCap": "10.81B",
           "name": "엔사인 그룹"
         },
         {
@@ -1485,7 +1485,7 @@ window.TEAM5_DATA = {
           "ret1d": -0.73,
           "high52": 77.91,
           "dollarVolM": 8.8,
-          "marketCap": "3.05B",
+          "marketCap": "3.03B",
           "name": "내셔널 헬스 케어"
         },
         {
@@ -1499,7 +1499,7 @@ window.TEAM5_DATA = {
           "ret1d": -2.06,
           "high52": 64.45,
           "dollarVolM": 9.8,
-          "marketCap": "1.47B",
+          "marketCap": "1.44B",
           "name": "애질론 헬스"
         },
         {
@@ -1513,7 +1513,7 @@ window.TEAM5_DATA = {
           "ret1d": 1.06,
           "high52": 66.46,
           "dollarVolM": 37.6,
-          "marketCap": "10.24B",
+          "marketCap": "10.35B",
           "name": "다비타"
         }
       ],
@@ -1592,8 +1592,8 @@ window.TEAM5_DATA = {
       "sector": "Healthcare",
       "industry": "Medical Devices",
       "frank": 4,
-      "frank25dChg": 6,
-      "finalWrs": 0.3466,
+      "frank25dChg": 8,
+      "finalWrs": 0.3467,
       "count": 22,
       "winRate": 90.9,
       "members": [
@@ -1608,7 +1608,7 @@ window.TEAM5_DATA = {
           "ret1d": 1.6,
           "high52": 99.58,
           "dollarVolM": 81.4,
-          "marketCap": "15.39B",
+          "marketCap": "15.63B",
           "name": "글라우코스"
         },
         {
@@ -1622,7 +1622,7 @@ window.TEAM5_DATA = {
           "ret1d": 1.53,
           "high52": 54.98,
           "dollarVolM": 62.1,
-          "marketCap": "7.32B",
+          "marketCap": "7.44B",
           "name": "10X 지노믹스"
         },
         {
@@ -1636,7 +1636,7 @@ window.TEAM5_DATA = {
           "ret1d": 0.37,
           "high52": 91.58,
           "dollarVolM": 19.4,
-          "marketCap": "5.48B",
+          "marketCap": "5.50B",
           "name": "헤모네틱스"
         },
         {
@@ -1650,7 +1650,7 @@ window.TEAM5_DATA = {
           "ret1d": 2.44,
           "high52": 91.33,
           "dollarVolM": 12.1,
-          "marketCap": "2.36B",
+          "marketCap": "2.42B",
           "name": "UFP 테크놀로지스"
         },
         {
@@ -1664,7 +1664,7 @@ window.TEAM5_DATA = {
           "ret1d": 1.93,
           "high52": 61.65,
           "dollarVolM": 44.6,
-          "marketCap": "3.28B",
+          "marketCap": "3.34B",
           "name": "트랜스메딕스 그룹"
         },
         {
@@ -1706,7 +1706,7 @@ window.TEAM5_DATA = {
           "ret1d": 0.34,
           "high52": 98.12,
           "dollarVolM": 95.1,
-          "marketCap": "20.83B",
+          "marketCap": "20.90B",
           "name": "짐머 바이오멧 홀딩스"
         },
         {
@@ -1720,14 +1720,14 @@ window.TEAM5_DATA = {
           "ret1d": 1.08,
           "high52": 95.67,
           "dollarVolM": 21.5,
-          "marketCap": "5.18B",
+          "marketCap": "5.24B",
           "name": "리바노바"
         },
         {
           "ticker": "STE",
           "rs1": 0.21811252796458722,
           "rs3": 0.22156453642530946,
-          "rs6": 0.3396591552146322,
+          "rs6": 0.33965906383106687,
           "rnk1": 6.63,
           "rnk3": 14.02,
           "rnk6": 20.15,
@@ -1748,7 +1748,7 @@ window.TEAM5_DATA = {
           "ret1d": -0.88,
           "high52": 91.4,
           "dollarVolM": 21.8,
-          "marketCap": "9.83B",
+          "marketCap": "9.74B",
           "name": "바이오 래드 래브러토리스"
         },
         {
@@ -1762,7 +1762,7 @@ window.TEAM5_DATA = {
           "ret1d": -0.34,
           "high52": 98.15,
           "dollarVolM": 178.7,
-          "marketCap": "61.16B",
+          "marketCap": "60.95B",
           "name": "에드워즈 라이프사이언시스"
         },
         {
@@ -1776,7 +1776,7 @@ window.TEAM5_DATA = {
           "ret1d": 0.06,
           "high52": 85.3,
           "dollarVolM": 353.5,
-          "marketCap": "187.05B",
+          "marketCap": "187.17B",
           "name": null
         },
         {
@@ -1790,7 +1790,7 @@ window.TEAM5_DATA = {
           "ret1d": -0.68,
           "high52": 89.84,
           "dollarVolM": 434.9,
-          "marketCap": "122.87B",
+          "marketCap": "122.04B",
           "name": null
         },
         {
@@ -1804,7 +1804,7 @@ window.TEAM5_DATA = {
           "ret1d": 0.41,
           "high52": 86.59,
           "dollarVolM": 326.9,
-          "marketCap": "126.73B",
+          "marketCap": "127.25B",
           "name": null
         },
         {
@@ -1818,7 +1818,7 @@ window.TEAM5_DATA = {
           "ret1d": 0.37,
           "high52": 91.96,
           "dollarVolM": 104.6,
-          "marketCap": "31.64B",
+          "marketCap": "31.76B",
           "name": null
         },
         {
@@ -1832,7 +1832,7 @@ window.TEAM5_DATA = {
           "ret1d": -0.3,
           "high52": 89.01,
           "dollarVolM": 35.6,
-          "marketCap": "12.75B",
+          "marketCap": "12.71B",
           "name": null
         },
         {
@@ -1846,7 +1846,7 @@ window.TEAM5_DATA = {
           "ret1d": 0.93,
           "high52": 71.84,
           "dollarVolM": 34.7,
-          "marketCap": "9.56B",
+          "marketCap": "9.65B",
           "name": null
         },
         {
@@ -1860,7 +1860,7 @@ window.TEAM5_DATA = {
           "ret1d": 0.39,
           "high52": 51.71,
           "dollarVolM": 24.7,
-          "marketCap": "3.31B",
+          "marketCap": "3.33B",
           "name": null
         },
         {
@@ -1874,7 +1874,7 @@ window.TEAM5_DATA = {
           "ret1d": -2.65,
           "high52": 42.31,
           "dollarVolM": 84.1,
-          "marketCap": "9.90B",
+          "marketCap": "9.64B",
           "name": null
         },
         {
@@ -1895,14 +1895,14 @@ window.TEAM5_DATA = {
           "ticker": "IRMD",
           "rs1": 0.08973741216808644,
           "rs3": 0.07596479556659587,
-          "rs6": -0.0008144680630254031,
+          "rs6": -0.0008143941464541088,
           "rnk1": 42.88,
           "rnk3": 46.21,
           "rnk6": 72.9,
           "ret1d": 1.06,
           "high52": 79.97,
           "dollarVolM": 2.8,
-          "marketCap": "1.08B",
+          "marketCap": "1.09B",
           "name": null
         }
       ],
@@ -2168,7 +2168,7 @@ window.TEAM5_DATA = {
           "ret1d": -0.11,
           "high52": 98.82,
           "dollarVolM": 36.3,
-          "marketCap": "9.38B",
+          "marketCap": "9.37B",
           "name": "킨세일 캐피털 그룹"
         },
         {
@@ -2182,7 +2182,7 @@ window.TEAM5_DATA = {
           "ret1d": 0.11,
           "high52": 97.44,
           "dollarVolM": 198.9,
-          "marketCap": "83.38B",
+          "marketCap": "83.47B",
           "name": "트래블러스 컴퍼니스"
         },
         {
@@ -2196,7 +2196,7 @@ window.TEAM5_DATA = {
           "ret1d": 0.75,
           "high52": 99.75,
           "dollarVolM": 47.8,
-          "marketCap": "15.98B",
+          "marketCap": "16.10B",
           "name": "어슈런트"
         },
         {
@@ -2210,21 +2210,21 @@ window.TEAM5_DATA = {
           "ret1d": -0.37,
           "high52": 96.18,
           "dollarVolM": 21.3,
-          "marketCap": "8.52B",
+          "marketCap": "8.49B",
           "name": "하노버 인슈어런스 그룹"
         },
         {
           "ticker": "AFG",
           "rs1": 0.16619204651578912,
           "rs3": 0.24440222435662978,
-          "rs6": 0.36243308394959595,
+          "rs6": 0.3624329304254402,
           "rnk1": 16.19,
           "rnk3": 10.69,
           "rnk6": 16.73,
           "ret1d": 0.27,
           "high52": 99.56,
           "dollarVolM": 92.6,
-          "marketCap": "13.30B",
+          "marketCap": "13.34B",
           "name": "아메리칸 파이낸셜 그룹"
         },
         {
@@ -2238,7 +2238,7 @@ window.TEAM5_DATA = {
           "ret1d": 0.41,
           "high52": 96.94,
           "dollarVolM": 197.5,
-          "marketCap": "67.16B",
+          "marketCap": "67.43B",
           "name": "올스테이트"
         },
         {
@@ -2252,7 +2252,7 @@ window.TEAM5_DATA = {
           "ret1d": -0.27,
           "high52": 88.85,
           "dollarVolM": 11.8,
-          "marketCap": "2.31B",
+          "marketCap": "2.30B",
           "name": "HCI 그룹"
         },
         {
@@ -2280,7 +2280,7 @@ window.TEAM5_DATA = {
           "ret1d": 0.42,
           "high52": 98.67,
           "dollarVolM": 37.7,
-          "marketCap": "29.52B",
+          "marketCap": "29.65B",
           "name": "신시내티 파이낸셜"
         },
         {
@@ -2308,7 +2308,7 @@ window.TEAM5_DATA = {
           "ret1d": 0.18,
           "high52": 99.22,
           "dollarVolM": 234.4,
-          "marketCap": "137.90B",
+          "marketCap": "138.15B",
           "name": null
         },
         {
@@ -2322,7 +2322,7 @@ window.TEAM5_DATA = {
           "ret1d": 0.13,
           "high52": 99.16,
           "dollarVolM": 233.6,
-          "marketCap": "145.38B",
+          "marketCap": "145.58B",
           "name": null
         },
         {
@@ -2336,7 +2336,7 @@ window.TEAM5_DATA = {
           "ret1d": 0.36,
           "high52": 89.99,
           "dollarVolM": 64.4,
-          "marketCap": "24.21B",
+          "marketCap": "24.29B",
           "name": null
         },
         {
@@ -2350,7 +2350,7 @@ window.TEAM5_DATA = {
           "ret1d": -0.14,
           "high52": 95.98,
           "dollarVolM": 81.8,
-          "marketCap": "37.38B",
+          "marketCap": "37.33B",
           "name": null
         },
         {
@@ -2364,7 +2364,7 @@ window.TEAM5_DATA = {
           "ret1d": -0.46,
           "high52": 92.6,
           "dollarVolM": 14.3,
-          "marketCap": "5.28B",
+          "marketCap": "5.26B",
           "name": null
         },
         {
@@ -2378,7 +2378,7 @@ window.TEAM5_DATA = {
           "ret1d": 0.2,
           "high52": 92.11,
           "dollarVolM": 50,
-          "marketCap": "22.47B",
+          "marketCap": "22.52B",
           "name": null
         },
         {
@@ -2582,7 +2582,7 @@ window.TEAM5_DATA = {
       "industry": "Software - Application",
       "frank": 6,
       "frank25dChg": -1,
-      "finalWrs": 0.3295,
+      "finalWrs": 0.3296,
       "count": 47,
       "winRate": 85.1,
       "members": [
@@ -2590,14 +2590,14 @@ window.TEAM5_DATA = {
           "ticker": "PAYC",
           "rs1": 0.03345321821277575,
           "rs3": 0.12215424986375895,
-          "rs6": 0.9042281093458833,
+          "rs6": 0.904228314118763,
           "rnk1": 61.81,
           "rnk3": 35.75,
           "rnk6": 1.22,
           "ret1d": -0.78,
           "high52": 89.36,
           "dollarVolM": 59.3,
-          "marketCap": "11.15B",
+          "marketCap": "11.06B",
           "name": "페이컴 소프트웨어"
         },
         {
@@ -2611,7 +2611,7 @@ window.TEAM5_DATA = {
           "ret1d": 0.32,
           "high52": 72.83,
           "dollarVolM": 36.8,
-          "marketCap": "6.00B",
+          "marketCap": "6.02B",
           "name": "링센트럴"
         },
         {
@@ -2639,7 +2639,7 @@ window.TEAM5_DATA = {
           "ret1d": 0.55,
           "high52": 96.16,
           "dollarVolM": 44.7,
-          "marketCap": "14.63B",
+          "marketCap": "14.71B",
           "name": "맨해튼 어소시에이츠"
         },
         {
@@ -2653,7 +2653,7 @@ window.TEAM5_DATA = {
           "ret1d": 0.95,
           "high52": 97.37,
           "dollarVolM": 39.4,
-          "marketCap": "9.32B",
+          "marketCap": "9.41B",
           "name": "페일로시티 홀딩"
         },
         {
@@ -2667,7 +2667,7 @@ window.TEAM5_DATA = {
           "ret1d": 1.08,
           "high52": 63.47,
           "dollarVolM": 198,
-          "marketCap": "36.37B",
+          "marketCap": "36.76B",
           "name": "아틀라시언"
         },
         {
@@ -2681,7 +2681,7 @@ window.TEAM5_DATA = {
           "ret1d": 0.85,
           "high52": 84.69,
           "dollarVolM": 6.5,
-          "marketCap": "2.87B",
+          "marketCap": "2.90B",
           "name": "SPS 커머스"
         },
         {
@@ -2695,7 +2695,7 @@ window.TEAM5_DATA = {
           "ret1d": 0.28,
           "high52": 95.51,
           "dollarVolM": 161,
-          "marketCap": "47.84B",
+          "marketCap": "47.98B",
           "name": "로퍼 테크놀로지스"
         },
         {
@@ -2709,7 +2709,7 @@ window.TEAM5_DATA = {
           "ret1d": 0.43,
           "high52": 99.88,
           "dollarVolM": 143.2,
-          "marketCap": "21.37B",
+          "marketCap": "21.46B",
           "name": "PTC"
         },
         {
@@ -2737,7 +2737,7 @@ window.TEAM5_DATA = {
           "ret1d": 0.86,
           "high52": 99.85,
           "dollarVolM": 296.8,
-          "marketCap": "125.03B",
+          "marketCap": "126.10B",
           "name": "오토매틱 데이터 프로세싱"
         },
         {
@@ -2751,7 +2751,7 @@ window.TEAM5_DATA = {
           "ret1d": 0.52,
           "high52": 89.51,
           "dollarVolM": 88.7,
-          "marketCap": "16.71B",
+          "marketCap": "16.80B",
           "name": "타일러 테크놀로지스"
         },
         {
@@ -2765,7 +2765,7 @@ window.TEAM5_DATA = {
           "ret1d": 1.62,
           "high52": 78.04,
           "dollarVolM": 74.9,
-          "marketCap": "8.77B",
+          "marketCap": "8.91B",
           "name": null
         },
         {
@@ -2779,7 +2779,7 @@ window.TEAM5_DATA = {
           "ret1d": 2.41,
           "high52": 93.3,
           "dollarVolM": 11,
-          "marketCap": "3.32B",
+          "marketCap": "3.40B",
           "name": null
         },
         {
@@ -2793,7 +2793,7 @@ window.TEAM5_DATA = {
           "ret1d": 4.87,
           "high52": 94.57,
           "dollarVolM": 46.3,
-          "marketCap": "6.43B",
+          "marketCap": "6.74B",
           "name": null
         },
         {
@@ -2807,7 +2807,7 @@ window.TEAM5_DATA = {
           "ret1d": 2.34,
           "high52": 85.15,
           "dollarVolM": 2.9,
-          "marketCap": "1.11B",
+          "marketCap": "1.14B",
           "name": null
         },
         {
@@ -2821,7 +2821,7 @@ window.TEAM5_DATA = {
           "ret1d": 1.23,
           "high52": 72.8,
           "dollarVolM": 46.5,
-          "marketCap": "7.24B",
+          "marketCap": "7.33B",
           "name": null
         },
         {
@@ -2835,7 +2835,7 @@ window.TEAM5_DATA = {
           "ret1d": 1.48,
           "high52": 89.3,
           "dollarVolM": 28.9,
-          "marketCap": "7.53B",
+          "marketCap": "7.65B",
           "name": null
         },
         {
@@ -2849,7 +2849,7 @@ window.TEAM5_DATA = {
           "ret1d": 6.36,
           "high52": 91.52,
           "dollarVolM": 80.2,
-          "marketCap": "13.07B",
+          "marketCap": "13.90B",
           "name": null
         },
         {
@@ -2863,7 +2863,7 @@ window.TEAM5_DATA = {
           "ret1d": 6.28,
           "high52": 78.38,
           "dollarVolM": 882.4,
-          "marketCap": "171.62B",
+          "marketCap": "182.40B",
           "name": null
         },
         {
@@ -2877,7 +2877,7 @@ window.TEAM5_DATA = {
           "ret1d": 0.83,
           "high52": 79.97,
           "dollarVolM": 231.5,
-          "marketCap": "43.49B",
+          "marketCap": "43.30B",
           "name": null
         },
         {
@@ -2891,21 +2891,21 @@ window.TEAM5_DATA = {
           "ret1d": 0.4,
           "high52": 95.33,
           "dollarVolM": 17.4,
-          "marketCap": "7.86B",
+          "marketCap": "7.89B",
           "name": null
         },
         {
           "ticker": "PAYX",
           "rs1": 0.17005230877976107,
           "rs3": 0.043536880204717514,
-          "rs6": 0.3078574423401274,
+          "rs6": 0.3078573463823627,
           "rnk1": 15.1,
           "rnk3": 54.33,
           "rnk6": 23.4,
           "ret1d": -0.3,
           "high52": 93.24,
           "dollarVolM": 105.4,
-          "marketCap": "42.18B",
+          "marketCap": "42.05B",
           "name": null
         },
         {
@@ -2919,7 +2919,7 @@ window.TEAM5_DATA = {
           "ret1d": 0.86,
           "high52": 98.96,
           "dollarVolM": 10.7,
-          "marketCap": "2.54B",
+          "marketCap": "2.56B",
           "name": null
         },
         {
@@ -2933,7 +2933,7 @@ window.TEAM5_DATA = {
           "ret1d": 1.51,
           "high52": 65.57,
           "dollarVolM": 55.1,
-          "marketCap": "12.27B",
+          "marketCap": "12.45B",
           "name": null
         },
         {
@@ -2947,7 +2947,7 @@ window.TEAM5_DATA = {
           "ret1d": 2.04,
           "high52": 84.94,
           "dollarVolM": 237.4,
-          "marketCap": "241.66B",
+          "marketCap": "246.60B",
           "name": null
         },
         {
@@ -2961,7 +2961,7 @@ window.TEAM5_DATA = {
           "ret1d": -0.22,
           "high52": 87.54,
           "dollarVolM": 65.7,
-          "marketCap": "18.50B",
+          "marketCap": "18.46B",
           "name": null
         },
         {
@@ -2975,7 +2975,7 @@ window.TEAM5_DATA = {
           "ret1d": 3.2,
           "high52": 71.85,
           "dollarVolM": 776.9,
-          "marketCap": "94.45B",
+          "marketCap": "97.48B",
           "name": null
         },
         {
@@ -2989,7 +2989,7 @@ window.TEAM5_DATA = {
           "ret1d": 2.06,
           "high52": 80.57,
           "dollarVolM": 262.6,
-          "marketCap": "51.58B",
+          "marketCap": "52.39B",
           "name": null
         },
         {
@@ -3003,7 +3003,7 @@ window.TEAM5_DATA = {
           "ret1d": 0.51,
           "high52": 74.01,
           "dollarVolM": 498.6,
-          "marketCap": "162.30B",
+          "marketCap": "163.13B",
           "name": null
         },
         {
@@ -3031,7 +3031,7 @@ window.TEAM5_DATA = {
           "ret1d": 1.03,
           "high52": 78.41,
           "dollarVolM": 14.4,
-          "marketCap": "0.74B",
+          "marketCap": "0.75B",
           "name": null
         },
         {
@@ -3045,7 +3045,7 @@ window.TEAM5_DATA = {
           "ret1d": 2.28,
           "high52": 67.53,
           "dollarVolM": 21,
-          "marketCap": "6.55B",
+          "marketCap": "6.70B",
           "name": null
         },
         {
@@ -3059,7 +3059,7 @@ window.TEAM5_DATA = {
           "ret1d": -1.31,
           "high52": 50.98,
           "dollarVolM": 123,
-          "marketCap": "10.27B",
+          "marketCap": "10.13B",
           "name": null
         },
         {
@@ -3087,7 +3087,7 @@ window.TEAM5_DATA = {
           "ret1d": -1.99,
           "high52": 66.63,
           "dollarVolM": 27.8,
-          "marketCap": "5.29B",
+          "marketCap": "5.18B",
           "name": null
         },
         {
@@ -3101,7 +3101,7 @@ window.TEAM5_DATA = {
           "ret1d": 0.84,
           "high52": 64.73,
           "dollarVolM": 406.8,
-          "marketCap": "90.62B",
+          "marketCap": "91.38B",
           "name": null
         },
         {
@@ -3129,7 +3129,7 @@ window.TEAM5_DATA = {
           "ret1d": -0.43,
           "high52": 46.64,
           "dollarVolM": 18.2,
-          "marketCap": "3.26B",
+          "marketCap": "3.24B",
           "name": null
         },
         {
@@ -3143,7 +3143,7 @@ window.TEAM5_DATA = {
           "ret1d": 4.63,
           "high52": 53.76,
           "dollarVolM": 25.9,
-          "marketCap": "3.01B",
+          "marketCap": "3.15B",
           "name": null
         },
         {
@@ -3157,7 +3157,7 @@ window.TEAM5_DATA = {
           "ret1d": 0.08,
           "high52": 40.48,
           "dollarVolM": 453.1,
-          "marketCap": "71.74B",
+          "marketCap": "71.65B",
           "name": null
         },
         {
@@ -3171,7 +3171,7 @@ window.TEAM5_DATA = {
           "ret1d": 0.99,
           "high52": 77.95,
           "dollarVolM": 228.1,
-          "marketCap": "25.84B",
+          "marketCap": "25.90B",
           "name": null
         },
         {
@@ -3185,7 +3185,7 @@ window.TEAM5_DATA = {
           "ret1d": 0.69,
           "high52": 53.03,
           "dollarVolM": 660.4,
-          "marketCap": "95.65B",
+          "marketCap": "96.32B",
           "name": null
         },
         {
@@ -3199,7 +3199,7 @@ window.TEAM5_DATA = {
           "ret1d": 3.06,
           "high52": 72.93,
           "dollarVolM": 282.5,
-          "marketCap": "80.91B",
+          "marketCap": "83.39B",
           "name": null
         },
         {
@@ -3213,7 +3213,7 @@ window.TEAM5_DATA = {
           "ret1d": 4.74,
           "high52": 55.13,
           "dollarVolM": 332.7,
-          "marketCap": "57.13B",
+          "marketCap": "59.84B",
           "name": null
         },
         {
@@ -3227,7 +3227,7 @@ window.TEAM5_DATA = {
           "ret1d": 2.08,
           "high52": 41.14,
           "dollarVolM": 1347.4,
-          "marketCap": "34.02B",
+          "marketCap": "34.73B",
           "name": null
         },
         {
@@ -3241,7 +3241,7 @@ window.TEAM5_DATA = {
           "ret1d": 1.25,
           "high52": 38.12,
           "dollarVolM": 154.1,
-          "marketCap": "14.96B",
+          "marketCap": "15.15B",
           "name": null
         }
       ],
@@ -3511,7 +3511,7 @@ window.TEAM5_DATA = {
       "industry": "Medical Instruments & Supplies",
       "frank": 7,
       "frank25dChg": 25,
-      "finalWrs": 0.3016,
+      "finalWrs": 0.3012,
       "count": 13,
       "winRate": 92.3,
       "members": [
@@ -3519,14 +3519,14 @@ window.TEAM5_DATA = {
           "ticker": "BDX",
           "rs1": 0.1959369253900763,
           "rs3": 0.2578674679979358,
-          "rs6": 0.5704307802548854,
+          "rs6": 0.5704309329277923,
           "rnk1": 9.96,
           "rnk3": 9.06,
           "rnk6": 4.37,
           "ret1d": -0.85,
           "high52": 98.46,
           "dollarVolM": 174.9,
-          "marketCap": "60.26B",
+          "marketCap": "59.47B",
           "name": "벡턴 디킨슨"
         },
         {
@@ -3540,7 +3540,7 @@ window.TEAM5_DATA = {
           "ret1d": 0.4,
           "high52": 84.88,
           "dollarVolM": 39.1,
-          "marketCap": "10.75B",
+          "marketCap": "10.79B",
           "name": "레플리젠"
         },
         {
@@ -3554,7 +3554,7 @@ window.TEAM5_DATA = {
           "ret1d": 0.6,
           "high52": 98.81,
           "dollarVolM": 47,
-          "marketCap": "9.22B",
+          "marketCap": "9.28B",
           "name": "앱타그룹"
         },
         {
@@ -3582,7 +3582,7 @@ window.TEAM5_DATA = {
           "ret1d": -0.23,
           "high52": 92.36,
           "dollarVolM": 13.2,
-          "marketCap": "4.46B",
+          "marketCap": "4.45B",
           "name": "ICU 메디컬"
         },
         {
@@ -3596,7 +3596,7 @@ window.TEAM5_DATA = {
           "ret1d": 0.02,
           "high52": 99.35,
           "dollarVolM": 67.8,
-          "marketCap": "6.67B",
+          "marketCap": "6.68B",
           "name": "텔레플렉스"
         },
         {
@@ -3610,7 +3610,7 @@ window.TEAM5_DATA = {
           "ret1d": -1.13,
           "high52": 88.45,
           "dollarVolM": 150.3,
-          "marketCap": "34.56B",
+          "marketCap": "34.17B",
           "name": "레즈메드"
         },
         {
@@ -3624,7 +3624,7 @@ window.TEAM5_DATA = {
           "ret1d": -1.82,
           "high52": 83.6,
           "dollarVolM": 198.1,
-          "marketCap": "25.98B",
+          "marketCap": "25.51B",
           "name": "웨스트 파마슈티컬 서비시즈"
         },
         {
@@ -3638,7 +3638,7 @@ window.TEAM5_DATA = {
           "ret1d": 0.16,
           "high52": 92.71,
           "dollarVolM": 30.9,
-          "marketCap": "14.81B",
+          "marketCap": "14.84B",
           "name": "솔벤텀"
         },
         {
@@ -3666,7 +3666,7 @@ window.TEAM5_DATA = {
           "ret1d": 0.7,
           "high52": 71.24,
           "dollarVolM": 354.9,
-          "marketCap": "148.08B",
+          "marketCap": "149.12B",
           "name": "인튜이티브 서지컬"
         },
         {
@@ -3680,7 +3680,7 @@ window.TEAM5_DATA = {
           "ret1d": 0.34,
           "high52": 82.8,
           "dollarVolM": 35.9,
-          "marketCap": "11.66B",
+          "marketCap": "11.70B",
           "name": "얼라인 테크놀로지"
         },
         {
@@ -3694,7 +3694,7 @@ window.TEAM5_DATA = {
           "ret1d": -1.12,
           "high52": 64.66,
           "dollarVolM": 4.8,
-          "marketCap": "1.75B",
+          "marketCap": "1.73B",
           "name": null
         }
       ],
@@ -3879,8 +3879,8 @@ window.TEAM5_DATA = {
       "sector": "Technology",
       "industry": "Software - Infrastructure",
       "frank": 8,
-      "frank25dChg": 6,
-      "finalWrs": 0.2932,
+      "frank25dChg": 5,
+      "finalWrs": 0.2931,
       "count": 29,
       "winRate": 69,
       "members": [
@@ -3895,7 +3895,7 @@ window.TEAM5_DATA = {
           "ret1d": 5.07,
           "high52": 87.59,
           "dollarVolM": 55.5,
-          "marketCap": "6.86B",
+          "marketCap": "7.20B",
           "name": "퀄리스"
         },
         {
@@ -3909,7 +3909,7 @@ window.TEAM5_DATA = {
           "ret1d": 3.74,
           "high52": 89.4,
           "dollarVolM": 549.3,
-          "marketCap": "37.89B",
+          "marketCap": "39.31B",
           "name": "지스케일러"
         },
         {
@@ -3923,7 +3923,7 @@ window.TEAM5_DATA = {
           "ret1d": 2.82,
           "high52": 88.28,
           "dollarVolM": 298.4,
-          "marketCap": "35.27B",
+          "marketCap": "36.27B",
           "name": "옥타"
         },
         {
@@ -3937,7 +3937,7 @@ window.TEAM5_DATA = {
           "ret1d": 4.56,
           "high52": 80.68,
           "dollarVolM": 247.5,
-          "marketCap": "22.38B",
+          "marketCap": "23.40B",
           "name": "루브릭"
         },
         {
@@ -3951,8 +3951,8 @@ window.TEAM5_DATA = {
           "ret1d": 2.98,
           "high52": 84.83,
           "dollarVolM": 1955,
-          "marketCap": "292.39B",
-          "name": "팰로 앨토 네트웍스"
+          "marketCap": "301.11B",
+          "name": "팔로 알토 네트웍스"
         },
         {
           "ticker": "WIX",
@@ -3965,7 +3965,7 @@ window.TEAM5_DATA = {
           "ret1d": -3.79,
           "high52": 60.03,
           "dollarVolM": 30.1,
-          "marketCap": "2.91B",
+          "marketCap": "2.80B",
           "name": "윅스닷컴"
         },
         {
@@ -3979,7 +3979,7 @@ window.TEAM5_DATA = {
           "ret1d": 3.77,
           "high52": 75.68,
           "dollarVolM": 1944.6,
-          "marketCap": "215.70B",
+          "marketCap": "223.85B",
           "name": "크라우드스트라이크 홀딩스"
         },
         {
@@ -3993,7 +3993,7 @@ window.TEAM5_DATA = {
           "ret1d": 0.87,
           "high52": 95.57,
           "dollarVolM": 67.3,
-          "marketCap": "29.06B",
+          "marketCap": "29.32B",
           "name": "코페이"
         },
         {
@@ -4007,7 +4007,7 @@ window.TEAM5_DATA = {
           "ret1d": 2.93,
           "high52": 84.33,
           "dollarVolM": 146.5,
-          "marketCap": "16.72B",
+          "marketCap": "17.21B",
           "name": "체크 포인트 소프트웨어 테크놀로지스"
         },
         {
@@ -4021,7 +4021,7 @@ window.TEAM5_DATA = {
           "ret1d": -1.97,
           "high52": 78.24,
           "dollarVolM": 110.4,
-          "marketCap": "12.75B",
+          "marketCap": "12.50B",
           "name": "고대디"
         },
         {
@@ -4035,7 +4035,7 @@ window.TEAM5_DATA = {
           "ret1d": 5.24,
           "high52": 80.85,
           "dollarVolM": 2591.9,
-          "marketCap": "394.17B",
+          "marketCap": "414.84B",
           "name": "팔란티어 테크"
         },
         {
@@ -4049,7 +4049,7 @@ window.TEAM5_DATA = {
           "ret1d": 0.54,
           "high52": 90.84,
           "dollarVolM": 32,
-          "marketCap": "6.06B",
+          "marketCap": "6.09B",
           "name": "웩스"
         },
         {
@@ -4063,7 +4063,7 @@ window.TEAM5_DATA = {
           "ret1d": 0.6,
           "high52": 88.31,
           "dollarVolM": 6155.4,
-          "marketCap": "3638.32B",
+          "marketCap": "3660.00B",
           "name": null
         },
         {
@@ -4077,7 +4077,7 @@ window.TEAM5_DATA = {
           "ret1d": 4.76,
           "high52": 80.14,
           "dollarVolM": 459.5,
-          "marketCap": "101.53B",
+          "marketCap": "106.37B",
           "name": null
         },
         {
@@ -4091,7 +4091,7 @@ window.TEAM5_DATA = {
           "ret1d": 1.76,
           "high52": 84.15,
           "dollarVolM": 24.5,
-          "marketCap": "16.90B",
+          "marketCap": "17.20B",
           "name": null
         },
         {
@@ -4105,7 +4105,7 @@ window.TEAM5_DATA = {
           "ret1d": 0.23,
           "high52": 98.72,
           "dollarVolM": 474.3,
-          "marketCap": "28.66B",
+          "marketCap": "28.72B",
           "name": null
         },
         {
@@ -4119,7 +4119,7 @@ window.TEAM5_DATA = {
           "ret1d": 2.08,
           "high52": 86.9,
           "dollarVolM": 173.6,
-          "marketCap": "46.00B",
+          "marketCap": "46.96B",
           "name": null
         },
         {
@@ -4133,7 +4133,7 @@ window.TEAM5_DATA = {
           "ret1d": 4.65,
           "high52": 71.69,
           "dollarVolM": 145.9,
-          "marketCap": "32.41B",
+          "marketCap": "33.92B",
           "name": null
         },
         {
@@ -4147,7 +4147,7 @@ window.TEAM5_DATA = {
           "ret1d": 3.35,
           "high52": 70.76,
           "dollarVolM": 285.7,
-          "marketCap": "99.16B",
+          "marketCap": "102.48B",
           "name": null
         },
         {
@@ -4161,7 +4161,7 @@ window.TEAM5_DATA = {
           "ret1d": 2.24,
           "high52": 68.42,
           "dollarVolM": 125.7,
-          "marketCap": "20.52B",
+          "marketCap": "20.98B",
           "name": null
         },
         {
@@ -4175,7 +4175,7 @@ window.TEAM5_DATA = {
           "ret1d": 2.1,
           "high52": 67.66,
           "dollarVolM": 203.2,
-          "marketCap": "25.22B",
+          "marketCap": "25.79B",
           "name": null
         },
         {
@@ -4189,7 +4189,7 @@ window.TEAM5_DATA = {
           "ret1d": 0.43,
           "high52": 61.2,
           "dollarVolM": 168.8,
-          "marketCap": "12.63B",
+          "marketCap": "12.68B",
           "name": null
         },
         {
@@ -4203,7 +4203,7 @@ window.TEAM5_DATA = {
           "ret1d": 3.7,
           "high52": 77.87,
           "dollarVolM": 452.4,
-          "marketCap": "77.63B",
+          "marketCap": "80.50B",
           "name": null
         },
         {
@@ -4217,7 +4217,7 @@ window.TEAM5_DATA = {
           "ret1d": 2.67,
           "high52": 60.18,
           "dollarVolM": 121.8,
-          "marketCap": "27.97B",
+          "marketCap": "28.72B",
           "name": null
         },
         {
@@ -4231,7 +4231,7 @@ window.TEAM5_DATA = {
           "ret1d": 1.83,
           "high52": 66.8,
           "dollarVolM": 74.8,
-          "marketCap": "18.01B",
+          "marketCap": "18.34B",
           "name": null
         },
         {
@@ -4245,7 +4245,7 @@ window.TEAM5_DATA = {
           "ret1d": 2.21,
           "high52": 54.77,
           "dollarVolM": 150,
-          "marketCap": "12.79B",
+          "marketCap": "13.07B",
           "name": null
         },
         {
@@ -4259,7 +4259,7 @@ window.TEAM5_DATA = {
           "ret1d": 3.13,
           "high52": 43.12,
           "dollarVolM": 1661.4,
-          "marketCap": "323.87B",
+          "marketCap": "334.00B",
           "name": null
         },
         {
@@ -4273,7 +4273,7 @@ window.TEAM5_DATA = {
           "ret1d": 2.45,
           "high52": 39.19,
           "dollarVolM": 52.3,
-          "marketCap": "8.46B",
+          "marketCap": "8.67B",
           "name": null
         },
         {
@@ -4287,7 +4287,7 @@ window.TEAM5_DATA = {
           "ret1d": 3.71,
           "high52": 31.93,
           "dollarVolM": 1842.3,
-          "marketCap": "23.67B",
+          "marketCap": "24.55B",
           "name": null
         }
       ],
@@ -4298,8 +4298,8 @@ window.TEAM5_DATA = {
       "sector": "Technology",
       "industry": "Information Technology Services",
       "frank": 9,
-      "frank25dChg": -1,
-      "finalWrs": 0.2903,
+      "frank25dChg": -2,
+      "finalWrs": 0.29,
       "count": 14,
       "winRate": 85.7,
       "members": [
@@ -4314,7 +4314,7 @@ window.TEAM5_DATA = {
           "ret1d": 15.67,
           "high52": 91.1,
           "dollarVolM": 0.1,
-          "marketCap": "1.84B",
+          "marketCap": "2.13B",
           "name": "메가 포춘"
         },
         {
@@ -4328,7 +4328,7 @@ window.TEAM5_DATA = {
           "ret1d": -0.49,
           "high52": 73.62,
           "dollarVolM": 54.8,
-          "marketCap": "8.40B",
+          "marketCap": "8.36B",
           "name": "이팸 시스템스"
         },
         {
@@ -4342,7 +4342,7 @@ window.TEAM5_DATA = {
           "ret1d": -0.02,
           "high52": 95.24,
           "dollarVolM": 45.7,
-          "marketCap": "12.68B",
+          "marketCap": "12.67B",
           "name": "헨리 잭 앤드 어소시에이츠"
         },
         {
@@ -4356,21 +4356,21 @@ window.TEAM5_DATA = {
           "ret1d": 0.56,
           "high52": 85.47,
           "dollarVolM": 401,
-          "marketCap": "142.07B",
+          "marketCap": "142.86B",
           "name": "액센추어"
         },
         {
           "ticker": "SAIC",
           "rs1": 0.09241000613750132,
           "rs3": 0.2735985186170301,
-          "rs6": 0.43298561553318393,
+          "rs6": 0.4329855243929036,
           "rnk1": 41.34,
           "rnk3": 7.26,
           "rnk6": 11.14,
           "ret1d": 1.9,
           "high52": 97.49,
           "dollarVolM": 28.2,
-          "marketCap": "6.22B",
+          "marketCap": "6.39B",
           "name": "사이언스 애플리케이션 인터내셔널"
         },
         {
@@ -4384,7 +4384,7 @@ window.TEAM5_DATA = {
           "ret1d": 2.36,
           "high52": 99.26,
           "dollarVolM": 126.9,
-          "marketCap": "21.84B",
+          "marketCap": "22.35B",
           "name": "CDW"
         },
         {
@@ -4398,7 +4398,7 @@ window.TEAM5_DATA = {
           "ret1d": -0.19,
           "high52": 81.69,
           "dollarVolM": 63.2,
-          "marketCap": "21.17B",
+          "marketCap": "21.13B",
           "name": "브로드리지 파이낸셜 솔루션"
         },
         {
@@ -4426,7 +4426,7 @@ window.TEAM5_DATA = {
           "ret1d": 1.97,
           "high52": 90.97,
           "dollarVolM": 43.2,
-          "marketCap": "13.75B",
+          "marketCap": "14.02B",
           "name": "CACI 인터내셔널"
         },
         {
@@ -4440,7 +4440,7 @@ window.TEAM5_DATA = {
           "ret1d": 0.95,
           "high52": 72.62,
           "dollarVolM": 59.6,
-          "marketCap": "11.66B",
+          "marketCap": "11.77B",
           "name": "가트너"
         },
         {
@@ -4454,7 +4454,7 @@ window.TEAM5_DATA = {
           "ret1d": 0.89,
           "high52": 64.88,
           "dollarVolM": 52.7,
-          "marketCap": "15.93B",
+          "marketCap": "16.08B",
           "name": "레이도스 홀딩스"
         },
         {
@@ -4468,7 +4468,7 @@ window.TEAM5_DATA = {
           "ret1d": 4.21,
           "high52": 68.34,
           "dollarVolM": 0.1,
-          "marketCap": "1.71B",
+          "marketCap": "1.79B",
           "name": "포뮬러 시스템스 1985(ADR)"
         },
         {
@@ -4482,7 +4482,7 @@ window.TEAM5_DATA = {
           "ret1d": 1.89,
           "high52": 75.67,
           "dollarVolM": 749.7,
-          "marketCap": "230.11B",
+          "marketCap": "234.47B",
           "name": null
         },
         {
@@ -4496,7 +4496,7 @@ window.TEAM5_DATA = {
           "ret1d": 6.27,
           "high52": 43.79,
           "dollarVolM": 47.3,
-          "marketCap": "2.24B",
+          "marketCap": "2.39B",
           "name": null
         }
       ],
@@ -4508,7 +4508,7 @@ window.TEAM5_DATA = {
       "industry": "Furnishings, Fixtures & Appliances",
       "frank": 10,
       "frank25dChg": -8,
-      "finalWrs": 0.2893,
+      "finalWrs": 0.2894,
       "count": 3,
       "winRate": 100,
       "members": [
@@ -4523,7 +4523,7 @@ window.TEAM5_DATA = {
           "ret1d": 1.93,
           "high52": 99.7,
           "dollarVolM": 151.2,
-          "marketCap": "32.76B",
+          "marketCap": "33.39B",
           "name": "샤크닌자"
         },
         {
@@ -4537,7 +4537,7 @@ window.TEAM5_DATA = {
           "ret1d": 1.35,
           "high52": 97.13,
           "dollarVolM": 68.7,
-          "marketCap": "8.85B",
+          "marketCap": "8.97B",
           "name": "모호크 인더스트리스"
         },
         {
