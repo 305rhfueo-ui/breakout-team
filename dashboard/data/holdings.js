@@ -1,5 +1,5 @@
 window.HOLDINGS_DATA = {
-  "updated": "2026-11-29T13:00:05.906Z",
+  "updated": "2026-11-29T22:10:02.783Z",
   "source": "trades.json",
   "sourceUrl": "https://305rhfueo-ui.github.io/trading-journal/",
   "holdings": [
@@ -15,7 +15,7 @@ window.HOLDINGS_DATA = {
           "publisher": "The Motley Fool",
           "ko": null,
           "tone": null,
-          "isNew": true,
+          "isNew": false,
           "headline": null,
           "easy": null,
           "whyMatters": null,
