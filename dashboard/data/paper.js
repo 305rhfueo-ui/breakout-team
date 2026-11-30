@@ -1,5 +1,5 @@
 window.PAPER_DATA = {
-  "generated": "2026-11-29T22:16:52.167Z",
+  "generated": "2026-11-30T21:00:20.080Z",
   "rulesVersion": "0.3",
   "slipPct": 0.2,
   "minSample": 30,
@@ -285,6 +285,10 @@ window.PAPER_DATA = {
     {
       "date": "2026-11-27",
       "pct": -1.04
+    },
+    {
+      "date": "2026-11-30",
+      "pct": -1.04
     }
   ],
   "positions": [],
@@ -387,9 +391,9 @@ window.PAPER_DATA = {
     }
   ],
   "health": {
-    "at": "2026-11-27T18:00:20.067Z",
-    "atKst": "2026-11-28 03:00 KST",
-    "atEt": "2026-11-27 1300",
+    "at": "2026-11-30T21:00:20.064Z",
+    "atKst": "2026-12-01 06:00 KST",
+    "atEt": "2026-11-30 1600",
     "phase": "post",
     "source": "kis",
     "status": "정상",
