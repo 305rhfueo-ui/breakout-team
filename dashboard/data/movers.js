@@ -1,34 +1,20 @@
 window.MOVERS_DATA = {
-  "updated": "2026-11-30T15:33:53.929Z",
-  "basis": "11/30 10:30 ET 기준",
+  "updated": "2026-12-01T15:33:15.191Z",
+  "basis": "12/01 10:30 ET 기준",
   "exact": true,
   "amtMinK": 30000,
   "themes": [
     {
-      "name": "AI 관련주 반등",
-      "why": "지난주 큰 매도 뒤 기술 업종이 반등하며 AI 관련 종목으로 자금이 돌아왔다.",
+      "name": "AI 데이터센터 인프라 수요",
+      "why": "허트 8의 72억 달러 AI 데이터센터 임대 계약과 블룸 에너지의 데이터센터용 연료전지 공급 계약이 나왔다. 두 기업 모두 AI 데이터센터 수요 확대와 관련된 소식으로 올랐다.",
       "members": [
         {
-          "ticker": "MU",
-          "n": 5
+          "ticker": "HUT",
+          "n": 2
         },
         {
-          "ticker": "STX",
-          "n": 1
-        }
-      ]
-    },
-    {
-      "name": "애스켄브레너 펀드 서한",
-      "why": "헤지펀드 서한이 앤트로픽 매출 전망과 SK하이닉스를 긍정적으로 언급했다.",
-      "members": [
-        {
-          "ticker": "ANT",
-          "n": 4
-        },
-        {
-          "ticker": "SKHY",
-          "n": 0
+          "ticker": "BE",
+          "n": 2
         }
       ]
     }
@@ -38,428 +24,44 @@ window.MOVERS_DATA = {
       "industry": "Software - Infrastructure",
       "ko": "인프라 소프트웨어",
       "tickers": [
-        "CRWV",
-        "PANW",
-        "CRWD",
-        "OKTA"
+        "PLTR",
+        "XYZ"
       ]
     },
     {
-      "industry": "Semiconductors",
-      "ko": "반도체",
+      "industry": "Capital Markets",
+      "ko": "증권·자본시장",
       "tickers": [
-        "MU",
-        "SKHY"
-      ]
-    },
-    {
-      "industry": "Computer Hardware",
-      "ko": "컴퓨터 하드웨어",
-      "tickers": [
-        "STX",
-        "WDC"
+        "HOOD",
+        "HUT"
       ]
     }
   ],
   "items": [
     {
-      "ticker": "MU",
-      "nameKo": "마이크론 테크놀로지",
-      "nameEn": "MICRON TECHNOLOGY INC",
-      "ratePct": 5.51,
-      "price": 682.5794,
-      "amountUsd": 5571217158,
-      "industry": "Semiconductors",
-      "industryKo": "반도체",
-      "story": {
-        "headline": "기술주 반등과 AI 관련주 순환매 속에 동반 상승",
-        "detail": "감산·급락 뒤 기술 업종이 이번 주 초 큰 매도에서 반등하면서 마이크론도 5% 넘게 올랐다. 금요일 단축 거래에서 퀄컴·루멘텀·테슬라도 5% 넘게 올랐고, 샌디스크는 15.96% 급등했다. 투자자들이 AI 관련 종목으로 다시 돌아온 흐름이다. 다만 마이크론 고유 호재를 직접 설명한 기사는 없고, 업종 반등 영향이 크다.",
-        "quote": "Other tech-related stocks, including Micron , Qualcomm , Lumentum and Tesla all gained over 5% on Friday as the sector rebounded from a heavy sell-off earlier this week.",
-        "quoteFrom": 5,
-        "others": [],
-        "refs": [
-          5,
-          3,
-          4
-        ]
-      },
-      "news": [
-        {
-          "title": "What Drove Friday's Move In Micron Stock?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/drove-fridays-move-micron-stock-144344253.html",
-          "date": "2026-11-30",
-          "publisher": "Trefis"
-        },
-        {
-          "title": "Memory Costs Hand Apple 57% of U.S. Smartphone Shipments. That’s a Problem for Qualcomm",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/memory-costs-hand-apple-57-140831385.html",
-          "date": "2026-11-30",
-          "publisher": "TIKR"
-        },
-        {
-          "title": "Nvidia Soared on Monday, but Micron Could Outperform It in 2027",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-soared-monday-micron-could-140502517.html",
-          "date": "2026-11-30",
-          "publisher": "Motley Fool"
-        },
-        {
-          "title": "Micron Is Down 46% From Its Peak. History Says This Is What Happens Next.",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/micron-down-46-peak-history-135301791.html",
-          "date": "2026-11-30",
-          "publisher": "Motley Fool"
-        },
-        {
-          "title": "Micron Craters 30% in Three Months: Price Predicted to Quadruple Within a Year By This Major Covering Firm",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/micron-craters-30-three-months-134543943.html",
-          "date": "2026-11-30",
-          "publisher": "24/7 Wall St."
-        },
-        {
-          "title": "SpaceX shares jump 4% as Musk to expand on Trump Account share giving",
-          "url": "https://www.cnbc.com/2026/11/27/spacex-shares-musk-donations.html",
-          "date": "2026-11-27",
-          "publisher": "CNBC"
-        }
-      ]
-    },
-    {
-      "ticker": "ANT",
-      "nameKo": "앤트로픽",
-      "nameEn": "ANTHROPIC PBC",
-      "ratePct": 7.03,
-      "price": 98.34,
-      "amountUsd": 4587301087,
-      "industry": null,
-      "industryKo": null,
-      "story": {
-        "headline": "애스켄브레너 헤지펀드의 매출 전망에 8% 급등",
-        "detail": "서한은 앤트로픽이 컴퓨팅 파워 대가로 스페이스X에 60% 더 지불하기로 했다고도 밝혔다. 또 다른 기사는 AI 관련주 반등 속에 IPO 가격 아래에서 거래된다고 전한다. 다만 전망은 한 펀드의 추정이고, 차기 모델 출시를 안전 문제로 늦춘다는 소식도 있다.",
-        "quote": "Anthropic shares jumped 8% after Leopold Aschenbrenner's hedge fund wrote that its revenue run rate could be \"plausibly approaching $1T\" by the end of 2027.",
-        "quoteFrom": 4,
-        "others": [],
-        "refs": [
-          4,
-          1,
-          0
-        ]
-      },
-      "news": [
-        {
-          "title": "Anthropic's IPO Was Supposed to Boost the AI Trade. Nvidia's Rebound Did Instead. Here's What I'm Doing With ANT.",
-          "url": "https://www.nasdaq.com/articles/anthropics-ipo-was-supposed-boost-ai-trade-nvidias-rebound-did-instead-heres-what-im-doing",
-          "date": "2026-11-30",
-          "publisher": "The Motley Fool"
-        },
-        {
-          "title": "Anthropic CEO Says AI Giant Delaying Next Model To Improve Safety",
-          "url": "https://finance.yahoo.com/m/f3e620be-f226-37a7-bb05-2841622e4ec3/anthropic-ceo-says-ai-giant.html",
-          "date": "2026-11-30",
-          "publisher": "Investor's Business Daily"
-        },
-        {
-          "title": "Anthropic's Revenue Is Growing 1,206%. Here's the Stock Price That Justifies It.",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/anthropics-revenue-growing-1-206-151502123.html",
-          "date": "2026-11-30",
-          "publisher": "Motley Fool"
-        },
-        {
-          "title": "Brookfield Closes 10% Stake in $3.5B Hudson Square Portfolio",
-          "url": "https://finance.yahoo.com/real-estate/articles/brookfield-closes-10-stake-3-145610650.html",
-          "date": "2026-11-30",
-          "publisher": "CRE Daily"
-        },
-        {
-          "title": "Anthropic Soars 8% as Aschenbrenner’s Hedge Fund Sees Revenue “Plausibly Approaching $1T”",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-soars-8-aschenbrenner-hedge-145113749.html",
-          "date": "2026-11-30",
-          "publisher": "TIKR"
-        },
-        {
-          "title": "Anthropic Delays Its Next Model to Tighten Security",
-          "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-delays-next-model-tighten-145112025.html",
-          "date": "2026-11-30",
-          "publisher": "GuruFocus.com"
-        },
-        {
-          "title": "Cramer: Why Friday's rally, which even lifted Nvidia, looks like a turning point",
-          "url": "https://www.cnbc.com/investingclub/2026/11/29/jim-cramer-why-fridays-market-rally-which-even-lifted-nvidia-looks-like-a-turning-point.html",
-          "date": "2026-11-29",
-          "publisher": "CNBC"
-        },
-        {
-          "title": "Africa’s richest man is taking his mega-refinery public in a blockbuster IPO",
-          "url": "https://www.cnbc.com/2026/11/28/dangote-refinery-oil-ipo-nigeria-africa-energy.html",
-          "date": "2026-11-28",
-          "publisher": "CNBC"
-        }
-      ]
-    },
-    {
-      "ticker": "NBIS",
-      "nameKo": "네비우스 그룹",
-      "nameEn": "NEBIUS GROUP N V",
-      "ratePct": 6.03,
-      "price": 94.855,
-      "amountUsd": 807508583,
-      "industry": "Internet Content & Information",
-      "industryKo": "인터넷 콘텐츠",
-      "story": {
-        "headline": "젠슨 황 엔비디아 CEO 복귀 이후 AI 인프라주 반등",
-        "detail": "네비우스와 코어위브가 젠슨 황의 엔비디아 CEO 복귀 뒤 급등했다는 기사가 나왔다. 아이렌의 GPU 가격 상승 등 AI 클라우드 수요 소식도 업종 분위기를 거들었다. 한편 두 종목이 AI 매도 이후 나스닥100 지수에서 제외될 위험이 있다는 기사도 있다. 구체적 상승 이유는 기사로 단정하기 어렵다.",
-        "quote": "",
-        "quoteFrom": -1,
-        "others": [],
-        "refs": [
-          2,
-          1,
-          0
-        ]
-      },
-      "news": [
-        {
-          "title": "IREN's GPU Pricing Rises: Can Strong Demand Sustain Gains?",
-          "url": "https://finance.yahoo.com/technology/ai/articles/irens-gpu-pricing-rises-strong-133200720.html",
-          "date": "2026-11-30",
-          "publisher": "Zacks"
-        },
-        {
-          "title": "Nebius, CoreWeave Risk Nasdaq-100 Removal After AI Selloff",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/nebius-coreweave-risk-nasdaq-100-115510339.html",
-          "date": "2026-11-30",
-          "publisher": "GuruFocus.com"
-        },
-        {
-          "title": "Nebius and CoreWeave Soared After Jensen Huang Was Reinstated as Nvidia CEO. Here’s Why.",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/nebius-coreweave-soared-jensen-huang-090502119.html",
-          "date": "2026-11-30",
-          "publisher": "Motley Fool"
-        }
-      ]
-    },
-    {
-      "ticker": "CRWV",
-      "nameKo": "코어위브",
-      "nameEn": "COREWEAVE INC",
-      "ratePct": 5.62,
-      "price": 46.6299,
-      "amountUsd": 752258447,
-      "industry": "Software - Infrastructure",
-      "industryKo": "인프라 소프트웨어",
-      "story": {
-        "headline": "메타 계약 담보 43억 달러 대출 추진 소식",
-        "detail": "코어위브가 메타와의 계약에 따라 배치한 AI 칩을 담보로 43억 달러 규모, 6년 만기 담보대출을 추진한다고 전해졌다. 메타 계약 이행을 위한 GPU 인프라 자금 조달이라 사업 확장 기대가 반영된 것으로 보인다. 다만 시장 소문 단계이고, 빚으로 설비를 늘리는 구조라 부담도 따른다.",
-        "quote": "",
-        "quoteFrom": -1,
-        "others": [
-          {
-            "n": 2,
-            "line": "아이렌의 GPU 가격 상승 등 AI 클라우드 수요 기사."
-          }
-        ],
-        "refs": [
-          0,
-          1,
-          3,
-          4
-        ]
-      },
-      "news": [
-        {
-          "title": "Market Chatter: CoreWeave to Raise $4.3 Billion Through Loan Backed by Meta Contract",
-          "url": "https://finance.yahoo.com/technology/ai/articles/market-chatter-coreweave-raise-4-135734612.html",
-          "date": "2026-11-30",
-          "publisher": "MT Newswires"
-        },
-        {
-          "title": "CoreWeave seeks $4.3 billion loan tied to Meta contract",
-          "url": "https://finance.yahoo.com/markets/article/coreweave-seeks-43-billion-loan-tied-to-meta-contract-133814476.html",
-          "date": "2026-11-30",
-          "publisher": "Yahoo Finance"
-        },
-        {
-          "title": "IREN's GPU Pricing Rises: Can Strong Demand Sustain Gains?",
-          "url": "https://finance.yahoo.com/technology/ai/articles/irens-gpu-pricing-rises-strong-133200720.html",
-          "date": "2026-11-30",
-          "publisher": "Zacks"
-        },
-        {
-          "title": "CoreWeave Seeks $4.3 Billion Loan to Finance AI Infrastructure Supporting Meta Computing Contract",
-          "url": "https://finance.yahoo.com/technology/ai/articles/coreweave-seeks-4-3-billion-132518155.html",
-          "date": "2026-11-30",
-          "publisher": "InvestorsHub"
-        },
-        {
-          "title": "CoreWeave seeks $4.3 billion loan to finance GPU infrastructure for Meta contract",
-          "url": "https://finance.yahoo.com/technology/ai/articles/coreweave-seeks-4-3-billion-132322211.html",
-          "date": "2026-11-30",
-          "publisher": "Investing.com"
-        }
-      ]
-    },
-    {
-      "ticker": "SKHY",
-      "nameKo": "SK하이닉스(ADR)",
-      "nameEn": "SK HYNIX INC SPON ADS EACH REP 0.1 SHS",
-      "ratePct": 6.1,
-      "price": 126.795,
-      "amountUsd": 679125051,
-      "industry": "Semiconductors",
-      "industryKo": "반도체",
-      "story": {
-        "headline": "AI 반등과 애스켄브레너 펀드의 SK하이닉스 지지",
-        "detail": "애스켄브레너 헤지펀드의 서한이 SK하이닉스를 지지했다고 알려졌고, 같은 서한 영향으로 앤트로픽이 8% 올랐다. 기술주는 개장 전부터 상승세였다. 반면 엔비디아 루빈의 HBM4 문제로 SK하이닉스가 가장 큰 패자일 수 있다는 기사도 있어 주의가 필요하다.",
-        "quote": "Anthropic shares jumped 8% after Leopold Aschenbrenner's hedge fund wrote that its revenue run rate could be \"plausibly approaching $1T\" by the end of 2027. The letter backs SK hynix and says Anthropic agreed to pay SpaceX 60% more for computing power.",
-        "quoteFrom": 0,
-        "others": [],
-        "refs": [
-          0,
-          1,
-          2
-        ]
-      },
-      "news": [
-        {
-          "title": "Anthropic Soars 8% as Aschenbrenner’s Hedge Fund Sees Revenue “Plausibly Approaching $1T”",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-soars-8-aschenbrenner-hedge-145113749.html",
-          "date": "2026-11-30",
-          "publisher": "TIKR"
-        },
-        {
-          "title": "Sector Update: Tech",
-          "url": "https://finance.yahoo.com/technology/articles/sector-tech-135720652.html",
-          "date": "2026-11-30",
-          "publisher": "MT Newswires"
-        },
-        {
-          "title": "SK Hynix Is the Real Loser in Nvidia’s Rubin Slip on “HBM4 Issues”",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/sk-hynix-real-loser-nvidia-133913410.html",
-          "date": "2026-11-30",
-          "publisher": "TIKR"
-        },
-        {
-          "title": "K-beauty’s global boom draws investors — but can the growth last?",
-          "url": "https://www.cnbc.com/2026/11/29/k-beauty-south-korea-us-investors.html",
-          "date": "2026-11-29",
-          "publisher": "CNBC"
-        }
-      ]
-    },
-    {
-      "ticker": "PANW",
-      "nameKo": "팔로 알토 네트웍스",
-      "nameEn": "PALO ALTO NETWORKS INC",
-      "ratePct": 8.25,
-      "price": 397.025,
-      "amountUsd": 632782415,
-      "industry": "Software - Infrastructure",
-      "industryKo": "인프라 소프트웨어",
-      "story": {
-        "headline": "",
-        "detail": "기사로는 이유를 찾지 못했다",
-        "quote": "",
-        "quoteFrom": -1,
-        "others": [],
-        "refs": []
-      },
-      "news": [
-        {
-          "title": "Your Palo Alto Networks Thesis Has One Loose End",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/palo-alto-networks-thesis-one-204630643.html",
-          "date": "2026-11-27",
-          "publisher": "Trefis"
-        },
-        {
-          "title": "Palo Alto Networks hit with fraud claims after blowout quarter",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/palo-alto-networks-hit-fraud-174700567.html",
-          "date": "2026-11-27",
-          "publisher": "TheStreet"
-        },
-        {
-          "title": "Palo Alto Networks (PANW) Stock Looks Fully Valued Despite Firewall Patch News",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/palo-alto-networks-panw-stock-151152236.html",
-          "date": "2026-11-27",
-          "publisher": "Simply Wall St."
-        }
-      ]
-    },
-    {
-      "ticker": "CRWD",
-      "nameKo": "크라우드스트라이크 홀딩스",
-      "nameEn": "CROWDSTRIKE HOLDINGS INC",
-      "ratePct": 5.29,
-      "price": 228.69,
-      "amountUsd": 534791794,
-      "industry": "Software - Infrastructure",
-      "industryKo": "인프라 소프트웨어",
-      "story": {
-        "headline": "",
-        "detail": "기사로는 이유를 찾지 못했다",
-        "quote": "",
-        "quoteFrom": -1,
-        "others": [],
-        "refs": []
-      },
-      "news": [
-        {
-          "title": "How Hard Has It Been To Hold CrowdStrike Stock?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/hard-hold-crowdstrike-stock-143056573.html",
-          "date": "2026-11-30",
-          "publisher": "Trefis"
-        },
-        {
-          "title": "CrowdStrike Releases AI Cloud Security Updates",
-          "url": "https://finance.yahoo.com/technology/ai/articles/crowdstrike-releases-ai-cloud-security-140249917.html",
-          "date": "2026-11-30",
-          "publisher": "MT Newswires"
-        },
-        {
-          "title": "CrowdStrike Cloud Security Surpasses $1 Billion Ending ARR, Introduces New Innovations to Secure AI Across the Cloud",
-          "url": "https://finance.yahoo.com/technology/ai/articles/crowdstrike-cloud-security-surpasses-1-130400239.html",
-          "date": "2026-11-30",
-          "publisher": "Business Wire"
-        },
-        {
-          "title": "CrowdStrike Just Agreed to Buy Zscaler for $44 Billion. Is the Stock a Buy?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/crowdstrike-just-agreed-buy-zscaler-113202103.html",
-          "date": "2026-11-30",
-          "publisher": "Motley Fool"
-        },
-        {
-          "title": "CrowdStrike CEO Dismisses Dilution, Integration Concerns Over $44 Billion Zscaler Deal, Says It Will Boost Cash Flow: 'Immediately Accretive'",
-          "url": "https://finance.yahoo.com/technology/articles/crowdstrike-ceo-dismisses-dilution-integration-003000085.html",
-          "date": "2026-11-30",
-          "publisher": "Benzinga"
-        },
-        {
-          "title": "CrowdStrike (CRWD) Is a Trending Stock: Facts to Know Before Betting on It",
-          "url": "https://www.nasdaq.com/articles/crowdstrike-crwd-trending-stock-facts-know-betting-it-1",
-          "date": "2026-11-27",
-          "publisher": "Zacks"
-        },
-        {
-          "title": "Jensen Huang's return did little to ease AI jitters. We used the weakness to buy",
-          "url": "https://www.cnbc.com/investingclub/2026/11/27/jensen-huangs-return-did-little-to-ease-ai-jitters-we-bought-on-weakness.html",
-          "date": "2026-11-27",
-          "publisher": "CNBC"
-        }
-      ]
-    },
-    {
       "ticker": "BE",
       "nameKo": "블룸 에너지",
       "nameEn": "BLOOM ENERGY CORPORATION",
-      "ratePct": 6.6,
-      "price": 173.78,
-      "amountUsd": 506616837,
+      "ratePct": 15.73,
+      "price": 222.6784,
+      "amountUsd": 2611700538,
       "industry": "Electrical Equipment & Parts",
       "industryKo": "전기장비·부품",
       "story": {
-        "headline": "",
-        "detail": "기사로는 이유를 찾지 못했다",
-        "quote": "",
-        "quoteFrom": -1,
-        "others": [],
-        "refs": []
+        "headline": "데이터센터용 연료전지 3.67억 달러 공급 계약 부각",
+        "detail": "블룸 에너지가 Quanta Computer의 미국 법인과 연료전지 마이크로그리드(소규모 독립 전력망) 공급 계약을 맺었다. Quanta가 다시 고객으로 돌아왔다는 점이 AI 데이터센터 전력 수요 기대를 키운 것으로 보인다. 다만 최고점 대비 53% 하락했다는 기사도 있어 변동성이 크다. 오늘 상승을 직접 설명한 기사는 없다.",
+        "quote": "Bloom Energy (NYSE:BE) agreed a US$367 million supply deal with Quanta Computer's U.S. unit for fuel cell microgrids.",
+        "quoteFrom": 2,
+        "others": [
+          {
+            "n": 3,
+            "line": "GE 베르노바가 데이터센터 우려로 한 달간 18% 하락했다는 기사."
+          }
+        ],
+        "refs": [
+          2,
+          1
+        ]
       },
       "news": [
         {
@@ -485,33 +87,165 @@ window.MOVERS_DATA = {
           "url": "https://finance.yahoo.com/markets/stocks/articles/ge-vernova-just-dropped-18-103408562.html",
           "date": "2026-11-28",
           "publisher": "TIKR"
-        },
-        {
-          "title": "Is Bloom Energy Stock A Buy At Today's Price?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/bloom-energy-stock-buy-todays-195425312.html",
-          "date": "2026-11-27",
-          "publisher": "Trefis"
-        },
-        {
-          "title": "Target $140 Entries, $240 Exits After Ken Griffin and Citadel’s Distressed Bloom Energy Buy",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/target-140-entries-240-exits-174502367.html",
-          "date": "2026-11-27",
-          "publisher": "24/7 Wall St."
         }
       ]
     },
     {
-      "ticker": "STX",
-      "nameKo": "시게이트 테크놀로지 홀딩스",
-      "nameEn": "SEAGATE TECHNOLOGY HOLDINGS PLC",
-      "ratePct": 9.04,
-      "price": 555.7325,
-      "amountUsd": 471496791,
-      "industry": "Computer Hardware",
-      "industryKo": "컴퓨터 하드웨어",
+      "ticker": "CBRS",
+      "nameKo": "세레브라스 시스템스",
+      "nameEn": "CEREBRAS SYSTEMS INC",
+      "ratePct": 25.51,
+      "price": 124.96,
+      "amountUsd": 1259041603,
+      "industry": "Semiconductors",
+      "industryKo": "반도체",
       "story": {
-        "headline": "AI 관련주 반등 속 저장장치주 동반 강세",
-        "detail": "AI 관련주가 반등하면서 앤트로픽이 IPO 가격 위로 복귀했다는 기사가 나왔고, 시게이트도 이 흐름 속에서 올랐을 가능성이 있다. 다만 시게이트 상승을 직접 설명한 기사는 없다.",
+        "headline": "엔비디아와 다년간 AI 추론 협력 발표",
+        "detail": "세레브라스가 엔비디아와 통합 AI 추론 인프라를 개발하는 다년 협력을 발표했다. 엔비디아의 가속 컴퓨팅 하드웨어·소프트웨어와 세레브라스 시스템을 결합해 분리형 추론(프롬프트 처리와 응답 생성을 나누는 방식)을 지원한다. 발표 직후 프리마켓에서 약 22% 올랐고, 경쟁 관계로 여겨졌던 엔비디아와의 협력이라는 점이 시장에 충격을 준 것으로 보인다. 구체적 계약 규모는 기사에 나오지 않는다.",
+        "quote": "Cerebras Systems (NASDAQ:CBRS) shares rose nearly 22% in premarket trading on Tuesday after the artificial intelligence chipmaker announced a multiyear collaboration with Nvidia (NASDAQ:NVDA) to develop integrated AI inference infrastructure.",
+        "quoteFrom": 0,
+        "others": [],
+        "refs": [
+          0,
+          1,
+          2
+        ]
+      },
+      "news": [
+        {
+          "title": "Cerebras Shares Rise Nearly 22% After Announcing Multiyear AI Inference Collaboration with Nvidia",
+          "url": "https://finance.yahoo.com/technology/ai/articles/cerebras-shares-rise-nearly-22-133347418.html",
+          "date": "2026-12-01",
+          "publisher": "InvestorsHub"
+        },
+        {
+          "title": "Cerebras stock soars 20% on news of team-up with Nvidia",
+          "url": "https://finance.yahoo.com/technology/article/cerebras-stock-soars-20-on-news-of-team-up-with-nvidia-131325797.html",
+          "date": "2026-12-01",
+          "publisher": "Yahoo Finance"
+        },
+        {
+          "title": "Cerebras Stock Jumps 22% After Shock Nvidia Announcement",
+          "url": "https://finance.yahoo.com/m/633179d8-efb1-36f4-9d31-0b00f76a335b/cerebras-stock-jumps-22%25.html",
+          "date": "2026-12-01",
+          "publisher": "Barrons.com"
+        }
+      ]
+    },
+    {
+      "ticker": "PLTR",
+      "nameKo": "팔란티어 테크",
+      "nameEn": "PALANTIR TECH INC",
+      "ratePct": 5.48,
+      "price": 177.61,
+      "amountUsd": 841834457,
+      "industry": "Software - Infrastructure",
+      "industryKo": "인프라 소프트웨어",
+      "story": {
+        "headline": "번스타인 매수 의견 개시, 목표 상향 여력 60% 제시",
+        "detail": "번스타인이 팔란티어를 매수(Buy)로 새로 평가하기 시작했다. 기업용 AI 플랫폼이 성장을 이끌 것이며, 연간 반복 매출(ARR) 1,000억 달러 이상으로 가는 길이 보인다고 했다. CNBC는 번스타인이 60% 상승 여력을 본다고 전했다. 또 이탈리아 제약 원료 업체 FIS와 다년 파트너십도 발표했다. 상승 폭의 주된 이유는 애널리스트 평가로 보이며, 밸류에이션 부담은 유의해야 한다.",
+        "quote": "",
+        "quoteFrom": -1,
+        "others": [],
+        "refs": [
+          2,
+          4,
+          6,
+          0
+        ]
+      },
+      "news": [
+        {
+          "title": "Palantir and FIS Transform Pharmaceutical Manufacturing with AI-Powered Intelligence",
+          "url": "https://finance.yahoo.com/healthcare/articles/palantir-fis-transform-pharmaceutical-manufacturing-150800672.html",
+          "date": "2026-12-01",
+          "publisher": "Business Wire"
+        },
+        {
+          "title": "Snowflake Trades on Sales, Which Bill Gurley Calls Idiotic. Its December 2 Report Must Show Cash Flow",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/snowflake-trades-sales-bill-gurley-134004430.html",
+          "date": "2026-12-01",
+          "publisher": "TIKR"
+        },
+        {
+          "title": "Bernstein Initiates Palantir Stock At Buy. AI Platform To Fuel Enterprise Growth.",
+          "url": "https://finance.yahoo.com/m/83f7788f-5dfc-38c2-a209-d70167dbd82d/bernstein-initiates-palantir.html",
+          "date": "2026-12-01",
+          "publisher": "Investor's Business Daily"
+        },
+        {
+          "title": "Palantir Technologies Inc. (PLTR) Is a Trending Stock: Facts to Know Before Betting on It",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/palantir-technologies-inc-pltr-trending-130004241.html",
+          "date": "2026-12-01",
+          "publisher": "Zacks"
+        },
+        {
+          "title": "Bernstein gets bullish on Palantir, sees path to $100B+ in ARR",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/bernstein-gets-bullish-palantir-sees-123118440.html",
+          "date": "2026-12-01",
+          "publisher": "Investing.com"
+        },
+        {
+          "title": "Surf Air Mobility Signs OperatorOS Contract with QuikCharter",
+          "url": "https://finance.yahoo.com/technology/articles/surf-air-mobility-signs-operatoros-113000887.html",
+          "date": "2026-12-01",
+          "publisher": "Business Wire"
+        },
+        {
+          "title": "Bernstein says Palantir is primed to jump 60%. Here's why",
+          "url": "https://www.cnbc.com/2026/12/01/palantir-bernstein-price-target.html",
+          "date": "2026-12-01",
+          "publisher": "CNBC"
+        }
+      ]
+    },
+    {
+      "ticker": "NBIS",
+      "nameKo": "네비우스 그룹",
+      "nameEn": "NEBIUS GROUP NV",
+      "ratePct": 8.65,
+      "price": 103.58,
+      "amountUsd": 818431052,
+      "industry": "Internet Content & Information",
+      "industryKo": "인터넷 콘텐츠",
+      "story": {
+        "headline": "AI 인프라 확장과 파트너 네트워크 확대 소식",
+        "detail": "네비우스는 2027년 2월 ARR(연간 반복 매출)이 70억 달러를 넘을 것으로 기대한다고 한다. 자체 데이터센터 진척과 고객 자금 조달이 AI 인프라 확장을 뒷받침한다는 내용이다. 글로벌 파트너 네트워크도 확대한다. 오늘 상승을 직접 설명한 기사는 없다.",
+        "quote": "NBIS expects ARR to exceed $7 billion in February 2027 as progress at owned data centers and strong customer funding fuel its AI infrastructure expansion.",
+        "quoteFrom": 0,
+        "others": [],
+        "refs": [
+          0,
+          1
+        ]
+      },
+      "news": [
+        {
+          "title": "Nebius' $7B-Plus ARR Ambition: Is Capacity Expansion on Track?",
+          "url": "https://finance.yahoo.com/technology/ai/articles/nebius-7b-plus-arr-ambition-125000146.html",
+          "date": "2026-12-01",
+          "publisher": "Zacks"
+        },
+        {
+          "title": "Nebius Group Expands Global Partner Network",
+          "url": "https://finance.yahoo.com/technology/ai/articles/nebius-group-expands-global-partner-105546741.html",
+          "date": "2026-12-01",
+          "publisher": "MT Newswires"
+        }
+      ]
+    },
+    {
+      "ticker": "MSTR",
+      "nameKo": "스트래티지",
+      "nameEn": "STRATEGY INC",
+      "ratePct": 8.48,
+      "price": 86.295,
+      "amountUsd": 500908043,
+      "industry": "Software - Application",
+      "industryKo": "응용 소프트웨어",
+      "story": {
+        "headline": "MSCI 제외 우려를 딛고 프리마켓 약 9~10% 반등",
+        "detail": "스트래티지 주가가 MSCI 지수 제외 이후에도 프리마켓에서 약 9% 올랐고, 기사 제목은 10% 상승이라고 전했다. 시장이 악재를 이미 반영했다는 해석과 애널리스트·옵션 거래자 전망이 다뤄졌다. 구체적인 상승 이유는 본문 없이 확인되지 않는다. 직접 설명한 기사는 없다.",
         "quote": "",
         "quoteFrom": -1,
         "others": [],
@@ -521,63 +255,105 @@ window.MOVERS_DATA = {
       },
       "news": [
         {
-          "title": "Can Seagate Stock Repeat Its Five-Year Run?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/seagate-stock-repeat-five-run-143726690.html",
+          "title": "Accelerated Revenue Growth and Margin Expansion Drove Veeva Systems (VEEV) in Q3",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/accelerated-revenue-growth-margin-expansion-150948184.html",
+          "date": "2026-12-01",
+          "publisher": "Insider Monkey"
+        },
+        {
+          "title": "MicroStrategy Stock Shrugs Off MSCI Exit With 10% Gain. Here's What the Market Saw",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/microstrategy-stock-shrugs-off-msci-132944515.html",
+          "date": "2026-12-01",
+          "publisher": "BeInCrypto"
+        }
+      ]
+    },
+    {
+      "ticker": "IREN",
+      "nameKo": "아이렌",
+      "nameEn": "IREN LIMITED",
+      "ratePct": 9.94,
+      "price": 16.37,
+      "amountUsd": 383414817,
+      "industry": null,
+      "industryKo": null,
+      "story": {
+        "headline": "AI 인프라 업종 매수세와 컴퓨팅 임대료 상승",
+        "detail": "아이렌은 11월 30일 9.4% 오른 14.89달러에 마감했다. AI 인프라 업종 전반에 매수세가 붙었고 AI 컴퓨팅 임대료가 오른 점이 거론됐다. GPU 가격 상승과 매출 증가가 성장을 이끌지만 자금 조달과 실행 위험이 남아 있다는 지적이다.",
+        "quote": "",
+        "quoteFrom": -1,
+        "others": [],
+        "refs": [
+          0,
+          1
+        ]
+      },
+      "news": [
+        {
+          "title": "Stock Market Today, Nov. 30: Iren Jumps 9.4% on Sector-Wide AI Infrastructure Bid and Rising Compute Rental Rates",
+          "url": "https://www.nasdaq.com/articles/stock-market-today-nov-30-iren-jumps-94-sector-wide-ai-infrastructure-bid-and-rising",
           "date": "2026-11-30",
-          "publisher": "Trefis"
+          "publisher": "The Motley Fool"
         },
         {
-          "title": "Anthropic Jumps Back Above Its IPO Price As AI Stocks Rebound",
-          "url": "https://finance.yahoo.com/m/dbedc11e-6aeb-3d91-9dd5-1e1027e44b33/anthropic-jumps-back-above.html",
-          "date": "2026-11-27",
-          "publisher": "Investor's Business Daily"
+          "title": "IREN's GPU Pricing Rises: Can Strong Demand Sustain Gains?",
+          "url": "https://www.nasdaq.com/articles/irens-gpu-pricing-rises-can-strong-demand-sustain-gains",
+          "date": "2026-11-30",
+          "publisher": "Zacks"
         },
         {
-          "title": "3 AI Stocks With Revenue Growth Up To 34%",
-          "url": "https://finance.yahoo.com/technology/ai/articles/3-ai-stocks-revenue-growth-141014567.html",
-          "date": "2026-11-27",
+          "title": "Iren (BIT:IRE) Stock May Be 11% Below Fair Value Today",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/iren-bit-ire-stock-may-061116224.html",
+          "date": "2026-11-29",
           "publisher": "Simply Wall St."
         }
       ]
     },
     {
-      "ticker": "WDC",
-      "nameKo": "웨스턴 디지털",
-      "nameEn": "WESTERN DIGITAL CORP",
-      "ratePct": 8.55,
-      "price": 317.0772,
-      "amountUsd": 458920100,
-      "industry": "Computer Hardware",
-      "industryKo": "컴퓨터 하드웨어",
+      "ticker": "HOOD",
+      "nameKo": "로빈후드",
+      "nameEn": "ROBINHOOD MARKETS INC",
+      "ratePct": 7.29,
+      "price": 74.36,
+      "amountUsd": 368082223,
+      "industry": "Capital Markets",
+      "industryKo": "증권·자본시장",
       "story": {
-        "headline": "AI 저장장치 수요 기대와 저평가 부각",
-        "detail": "웨스턴디지털이 AI 저장장치 수요에 힘입어 오르고 있다는 기사와, 최근 AI 매도 뒤 저평가 종목으로 꼽혔다는 기사가 있다. 다만 오늘 상승을 직접 설명한 기사는 없다.",
-        "quote": "",
-        "quoteFrom": -1,
+        "headline": "2027년 1월부터 주말 주식 거래 도입 발표",
+        "detail": "로빈후드가 2027년 1월부터 일부 주식과 ETF(상장지수펀드)의 주말 거래를 도입한다고 밝혔다. 대체거래소 Bruce Markets와 협력하며, 발표 후 초반 거래에서 7.5% 올랐다. 거래 접근성이 넓어져 경쟁력이 높아질 것이란 기대가 반영된 것으로 보인다. 웹불도 비슷한 주말 거래 계획을 내놓아 경쟁이 심해질 수 있다.",
+        "quote": "Robinhood Markets Inc (NASDAQ:HOOD) shares climbed 7.5% in early trading after the brokerage announced plans to introduce weekend trading for selected stocks and exchange-traded funds (ETFs) from January 2027.",
+        "quoteFrom": 1,
         "others": [],
         "refs": [
           1,
+          0,
           2
         ]
       },
       "news": [
         {
-          "title": "Micron Craters 30% in Three Months: Price Predicted to Quadruple Within a Year By This Major Covering Firm",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/micron-craters-30-three-months-134543943.html",
-          "date": "2026-11-30",
-          "publisher": "24/7 Wall St."
+          "title": "Why Is BULL Stock Rising Today?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/why-bull-stock-rising-today-152050872.html",
+          "date": "2026-12-01",
+          "publisher": "Stocktwits"
         },
         {
-          "title": "Western Digital Corporation (NASDAQ:WDC): Strong AI Storage Demand Meets an Attractive Valuation",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/western-digital-corporation-nasdaq-wdc-131744411.html",
-          "date": "2026-11-29",
-          "publisher": "Insider Monkey"
+          "title": "Robinhood shares jump as broker prepares to introduce weekend stock trading",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/robinhood-shares-jump-broker-prepares-142900392.html",
+          "date": "2026-12-01",
+          "publisher": "Proactive"
         },
         {
-          "title": "Western Digital Stock Gets A Lift From AI Storage Demand",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/western-digital-stock-gets-lift-211601592.html",
-          "date": "2026-11-27",
-          "publisher": "Simply Wall St."
+          "title": "Robinhood Expands Trading Access: Can It Gain an Edge Over Peers?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/robinhood-expands-trading-access-gain-125300647.html",
+          "date": "2026-12-01",
+          "publisher": "Zacks"
+        },
+        {
+          "title": "Robinhood Aims to Open Weekend Stock Trading in January",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/robinhood-aims-open-weekend-stock-120919270.html",
+          "date": "2026-12-01",
+          "publisher": "GuruFocus.com"
         }
       ]
     },
@@ -585,9 +361,9 @@ window.MOVERS_DATA = {
       "ticker": "COHR",
       "nameKo": "코히어런트",
       "nameEn": "COHERENT CORP",
-      "ratePct": 5.23,
-      "price": 235.485,
-      "amountUsd": 401423508,
+      "ratePct": 6.09,
+      "price": 257.41,
+      "amountUsd": 364281741,
       "industry": "Scientific & Technical Instruments",
       "industryKo": "과학·기술 측정기기",
       "story": {
@@ -595,7 +371,12 @@ window.MOVERS_DATA = {
         "detail": "기사로는 이유를 찾지 못했다",
         "quote": "",
         "quoteFrom": -1,
-        "others": [],
+        "others": [
+          {
+            "n": 1,
+            "line": "마벨이 11월에 28% 하락해 12월 1일 실적 발표를 앞두고 광통신 업종에 부담이 됐다는 기사."
+          }
+        ],
         "refs": []
       },
       "news": [
@@ -616,79 +397,219 @@ window.MOVERS_DATA = {
           "url": "https://finance.yahoo.com/markets/stocks/articles/coherent-corp-cohr-pulls-off-062107786.html",
           "date": "2026-11-28",
           "publisher": "Insider Monkey"
-        },
-        {
-          "title": "Coherent Targets $250 Million in Quarterly PhotonLink Sales. Can Capacity Keep Up?",
-          "url": "https://finance.yahoo.com/technology/articles/coherent-targets-250-million-quarterly-040735182.html",
-          "date": "2026-11-27",
-          "publisher": "Insider Monkey"
         }
       ]
     },
     {
-      "ticker": "IREN",
-      "nameKo": "아이렌",
-      "nameEn": "IREN LIMITED",
-      "ratePct": 7.5,
-      "price": 14.6314,
-      "amountUsd": 348903188,
-      "industry": null,
-      "industryKo": null,
+      "ticker": "XYZ",
+      "nameKo": "블록",
+      "nameEn": "BLOCK INC",
+      "ratePct": 5.04,
+      "price": 80.92,
+      "amountUsd": 275829010,
+      "industry": "Software - Infrastructure",
+      "industryKo": "인프라 소프트웨어",
       "story": {
-        "headline": "AI 클라우드 GPU 가격 상승과 수요 기대",
-        "detail": "아이렌의 AI 클라우드 가격 상승, 매출 급증, GPU 배치 확대가 성장을 이끈다는 기사가 나왔다. 수주잔고는 203억 달러로 늘었다. 다만 자금 조달과 실행 위험이 남아 있다.",
-        "quote": "",
-        "quoteFrom": -1,
+        "headline": "구겐하임 매수 개시와 신용등급 상향",
+        "detail": "구겐하임이 블록을 매수 의견, 목표주가 95달러로 평가를 시작했다. 피치는 블록의 신용등급을 BBB-에서 BBB로 올렸다. 블록은 20억 달러 선순위 채권과 8억 7,000만 달러 전환사채를 발행했고, 총 28억 7,000만 달러를 재융자·성장·자사주 매입에 쓸 계획이다. 부채 증가는 유의할 점이다.",
+        "quote": "Fitch Ratings upgraded Block Inc'd (NYSE:XYZ) Long-Term Issuer Default Rating (IDR) to 'BBB' from 'BBB-' with a Stable outlook on Monday, reflecting improved earnings momentum and lower leverage across more than $10 billion in pro forma debt.",
+        "quoteFrom": 5,
         "others": [],
         "refs": [
-          0,
-          2
+          1,
+          5,
+          0
         ]
       },
       "news": [
         {
-          "title": "IREN's GPU Pricing Rises: Can Strong Demand Sustain Gains?",
-          "url": "https://finance.yahoo.com/technology/ai/articles/irens-gpu-pricing-rises-strong-133200720.html",
+          "title": "Block To Raise $2.87 Billion Via Debt To Fund Refinance, Growth and Buyback",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/block-raise-2-87-billion-104912442.html",
+          "date": "2026-12-01",
+          "publisher": "Benzinga"
+        },
+        {
+          "title": "Guggenheim Initiates Block at Buy With $95 Price Target",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/guggenheim-initiates-block-buy-95-103427232.html",
+          "date": "2026-12-01",
+          "publisher": "MT Newswires"
+        },
+        {
+          "title": "Block Prices $2 Billion Senior Notes Offering, $870 Million Convertible Notes Sale",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/block-prices-2-billion-senior-084544962.html",
+          "date": "2026-12-01",
+          "publisher": "MT Newswires"
+        },
+        {
+          "title": "Block, Inc. Announces Pricing of $870.0 Million Convertible Notes Offering",
+          "url": "https://finance.yahoo.com/markets/options/articles/block-inc-announces-pricing-870-073800279.html",
+          "date": "2026-12-01",
+          "publisher": "Business Wire"
+        },
+        {
+          "title": "Block, Inc. Announces Pricing of $2.0 Billion Offering of Senior Notes",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/block-inc-announces-pricing-2-073600788.html",
+          "date": "2026-12-01",
+          "publisher": "Business Wire"
+        },
+        {
+          "title": "Fitch upgrades Block to ’BBB’ on stronger earnings and lower leverage",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/fitch-upgrades-block-bbb-stronger-163908882.html",
           "date": "2026-11-30",
-          "publisher": "Zacks"
+          "publisher": "Investing.com"
         },
         {
-          "title": "Iren (BIT:IRE) Stock May Be 11% Below Fair Value Today",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/iren-bit-ire-stock-may-061116224.html",
-          "date": "2026-11-29",
-          "publisher": "Simply Wall St."
+          "title": "Block to Offer $2.87 Billion Notes in Private Placements",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/block-offer-2-87-billion-125206079.html",
+          "date": "2026-11-30",
+          "publisher": "MT Newswires"
         },
         {
-          "title": "IREN Ramps Up AI Cloud: Can It Capitalize on Rising Demand?",
-          "url": "https://www.nasdaq.com/articles/iren-ramps-ai-cloud-can-it-capitalize-rising-demand",
-          "date": "2026-11-27",
-          "publisher": "Zacks"
+          "title": "Block, Inc. Announces $870.0 Million Convertible Notes Offering",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/block-inc-announces-870-0-120600202.html",
+          "date": "2026-11-30",
+          "publisher": "Business Wire"
         }
       ]
+    },
+    {
+      "ticker": "COIN",
+      "nameKo": "코인베이스 글로벌",
+      "nameEn": "COINBASE GLOBAL INC",
+      "ratePct": 8.4,
+      "price": 112.64,
+      "amountUsd": 218935777,
+      "industry": "Financial Data & Stock Exchanges",
+      "industryKo": "금융데이터·거래소",
+      "story": {
+        "headline": "",
+        "detail": "기사로는 이유를 찾지 못했다",
+        "quote": "",
+        "quoteFrom": -1,
+        "others": [],
+        "refs": []
+      },
+      "news": [
+        {
+          "title": "Monday's biggest analyst calls: Nvidia, Tesla, SpaceX, Broadcom, Goldman Sachs",
+          "url": "https://www.cnbc.com/2026/11/30/big-monday-wall-street-analyst-calls-like-spacex.html",
+          "date": "2026-11-30",
+          "publisher": "CNBC"
+        }
+      ]
+    },
+    {
+      "ticker": "SMCI",
+      "nameKo": "슈퍼 마이크로 컴퓨터",
+      "nameEn": "SUPER MICRO COMPUTER INC",
+      "ratePct": 5.85,
+      "price": 25.1714,
+      "amountUsd": 156245173,
+      "industry": null,
+      "industryKo": null,
+      "story": {
+        "headline": "AI 데이터센터 제품군 확대와 본격 양산 발표",
+        "detail": "슈퍼마이크로가 VAST Data와 공동 설계한 1U 올플래시 스토리지 서버를 내놨다. 원시 용량은 약 3PB다. 데이터센터 구성 솔루션(DCBBS) 포트폴리오도 넓히고 대량 생산·공급을 시작했다고 밝혔다. 신제품 소식이 매수세를 불렀을 수 있으나 상승을 직접 설명한 기사는 없다.",
+        "quote": "Supermicro, Inc. (NASDAQ: SMCI), an AI, Enterprise, Storage, and 5G/Edge Total IT Solution Provider featuring Data Center Building Block Solutions® (DCBBS), today announced a new high-density storage server co-designed with VAST Data.",
+        "quoteFrom": 1,
+        "others": [
+          {
+            "n": 5,
+            "line": "DCBBS 아키텍처가 AI 기반 소프트웨어로 인프라와 운영을 통합."
+          }
+        ],
+        "refs": [
+          1,
+          2,
+          3
+        ]
+      },
+      "news": [
+        {
+          "title": "Super Micro Computer, Inc. (SMCI) Is a Trending Stock: Facts to Know Before Betting on It",
+          "url": "https://www.nasdaq.com/articles/super-micro-computer-inc-smci-trending-stock-facts-know-betting-it-1",
+          "date": "2026-12-01",
+          "publisher": "Zacks"
+        },
+        {
+          "title": "Supermicro Launches 1U All-Flash DBox Built to Run the VAST AI OS, Delivering Nearly 3PB of High-Performance Storage for Large-Scale AI and Enterprise Workloads",
+          "url": "https://finance.yahoo.com/technology/ai/articles/supermicro-launches-1u-flash-dbox-140500949.html",
+          "date": "2026-12-01",
+          "publisher": "PR Newswire"
+        },
+        {
+          "title": "Super Micro Computer Expands Data Center Building Block Solutions Portfolio",
+          "url": "https://finance.yahoo.com/technology/articles/super-micro-computer-expands-data-114340854.html",
+          "date": "2026-12-01",
+          "publisher": "MT Newswires"
+        },
+        {
+          "title": "Supermicro Begins High-Volume Production and Delivery of Expanded AI Data Centre Infrastructure Portfolio",
+          "url": "https://finance.yahoo.com/technology/ai/articles/supermicro-begins-high-volume-production-111140187.html",
+          "date": "2026-12-01",
+          "publisher": "InvestorsHub"
+        },
+        {
+          "title": "Scott Galloway: Nvidia’s Board “May Go Down as the Second Worst Board in History.” Here’s What It Missed",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/scott-galloway-nvidia-board-may-064123108.html",
+          "date": "2026-12-01",
+          "publisher": "TIKR"
+        },
+        {
+          "title": "Supermicro's DCBBS Architecture Unifies Data Center Infrastructure and Operations with AI-Driven Software and Service Solutions",
+          "url": "https://finance.yahoo.com/technology/ai/articles/supermicros-dcbbs-architecture-unifies-data-052000506.html",
+          "date": "2026-12-01",
+          "publisher": "PR Newswire"
+        }
+      ]
+    },
+    {
+      "ticker": "JEM",
+      "nameKo": "707 케이맨 홀딩스",
+      "nameEn": "707 CAYMAN HOLDINGS LIMITED",
+      "ratePct": 199.46,
+      "price": 5.5401,
+      "amountUsd": 141779940,
+      "industry": null,
+      "industryKo": null,
+      "story": {
+        "headline": "",
+        "detail": "기사로는 이유를 찾지 못했다",
+        "quote": "",
+        "quoteFrom": -1,
+        "others": [],
+        "refs": []
+      },
+      "news": []
     },
     {
       "ticker": "SMMT",
       "nameKo": "서밋 테라퓨틱스",
       "nameEn": "SUMMIT THERAPEUTICS INC",
-      "ratePct": 78.36,
-      "price": 18.96,
-      "amountUsd": 281587512,
+      "ratePct": 8.61,
+      "price": 22.168,
+      "amountUsd": 112893178,
       "industry": null,
       "industryKo": null,
       "story": {
-        "headline": "폐암 신약이 머크 키트루다 상대 임상 3상 성공",
-        "detail": "서밋의 이보네스시맙이 화학요법과 병용해 글로벌 3상 HARMONi-3의 편평세포 코호트에서 1차 평가변수를 충족했다. 폐암 진행 위험을 30% 낮췄고, 머크 키트루다 기반 치료를 이겼다고 전해졌다. 장 전에는 80.6%까지 올랐다. 이미 급등해 변동성이 크다.",
+        "headline": "폐암 신약 3상 성공, 키트루다 대비 우위",
+        "detail": "서밋의 이보네시맙과 항암화학요법 병용이 편평 폐암 코호트(환자군)를 대상으로 한 글로벌 3상 HARMONi-3에서 1차 평가변수를 충족했다. 전날 프리마켓에서 80.6% 급등했고, 머크의 키트루다 기반 치료를 이겼다는 평가가 나왔다. 다만 진행성 환자에서 사망이 더 많았다는 보고도 있어 주의가 필요하다.",
         "quote": "Summit Therapeutics (NASDAQ:SMMT) shares surged 80. 6% in pre-market trading on Monday after the biotechnology company announced that ivonescimab combined with chemotherapy met the primary endpoint in the squamous cohort of its global Phase III HARMONi-3 clinical trial.",
-        "quoteFrom": 6,
+        "quoteFrom": 7,
         "others": [],
         "refs": [
-          6,
           7,
           0,
-          3
+          1
         ]
       },
       "news": [
+        {
+          "title": "Summit (SMMT) Soars Over 80% On Phase 3 Data For Ivonescimab In NSCLC; Plans Marketing Applications",
+          "url": "https://www.nasdaq.com/articles/summit-smmt-soars-over-80-phase-3-data-ivonescimab-nsclc-plans-marketing-applications",
+          "date": "2026-11-30",
+          "publisher": "RTTNews"
+        },
         {
           "title": "Summit Therapeutics stock soars on lung cancer drug trial results",
           "url": "https://finance.yahoo.com/markets/stocks/article/summit-therapeutics-stock-soars-on-lung-cancer-drug-trial-results-150545687.html",
@@ -730,111 +651,121 @@ window.MOVERS_DATA = {
           "url": "https://finance.yahoo.com/healthcare/articles/summit-therapeutics-shares-surge-80-134546012.html",
           "date": "2026-11-30",
           "publisher": "InvestorsHub"
-        },
-        {
-          "title": "Summit Therapeutics Ivonescimab Reduces Lung Cancer Progression Risk by 30%",
-          "url": "https://finance.yahoo.com/healthcare/articles/summit-therapeutics-ivonescimab-reduces-lung-130025117.html",
-          "date": "2026-11-30",
-          "publisher": "MT Newswires"
         }
       ]
     },
     {
-      "ticker": "LIND",
-      "nameKo": "린드블라드 익스페디션스 홀딩스",
-      "nameEn": "LINDBLAD EXPEDITIONS HLDGS INC",
-      "ratePct": 24.19,
-      "price": 40.35,
-      "amountUsd": 253192901,
-      "industry": null,
-      "industryKo": null,
+      "ticker": "HUT",
+      "nameKo": "허트 8",
+      "nameEn": "HUT 8 CORP",
+      "ratePct": 13.19,
+      "price": 63.78,
+      "amountUsd": 108780681,
+      "industry": "Capital Markets",
+      "industryKo": "증권·자본시장",
       "story": {
-        "headline": "어드밴스가 주당 41달러 현금에 인수",
-        "detail": "린드블라드가 비상장 가족기업 어드밴스에 주당 41달러 전액 현금으로 인수된다고 발표했다. 거래 규모는 약 32억 달러이고, 장 전 거래에서 25% 올랐다. 인수가격 부근에 주가가 수렴하는 경향이 있어 추가 상승 여력은 제한적일 수 있다.",
-        "quote": "",
-        "quoteFrom": -1,
+        "headline": "72억 달러 규모 18년 AI 데이터센터 임대 계약",
+        "detail": "허트 8이 익명의 최첨단 AI 모델 개발사와 18년, 72억 달러 데이터센터 임대 계약을 체결했다. 자체 인력으로 첫 사내 AI 데이터센터 건설도 시작한다. 계약 기간 기준 계약 가치는 354억 달러로 늘었다. 콤패스 포인트가 매수 의견으로 평가를 시작한 점도 호재다. 고객사가 공개되지 않은 점은 유의해야 한다.",
+        "quote": "Investing.com -- Shares of Hut 8 Corp (NASDAQ:HUT) surged nearly 8% in premarket trading Tuesday after the energy infrastructure platform announced an 18-year, $7.2 billion data center lease with an unnamed developer of frontier artificial intelligence models.",
+        "quoteFrom": 2,
         "others": [],
         "refs": [
           1,
+          2,
           3,
-          0,
-          4
+          0
         ]
       },
       "news": [
         {
-          "title": "Cruise Operator Lindblad Soars 25% On Deal With Conde Nast Parent",
-          "url": "https://finance.yahoo.com/m/c9f77a61-1b8d-36da-b014-01c9ce42126d/cruise-operator-lindblad.html",
-          "date": "2026-11-30",
-          "publisher": "Investor's Business Daily"
+          "title": "Compass Point Initiates Coverage of Hut 8 with Buy",
+          "url": "https://www.nasdaq.com/articles/compass-point-initiates-coverage-hut-8-buy",
+          "date": "2026-12-01",
+          "publisher": "Fintel"
         },
         {
-          "title": "Lindblad Expeditions stock surges on $41-per-share buyout by Advance",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/lindblad-expeditions-stock-surges-41-140009228.html",
-          "date": "2026-11-30",
+          "title": "Hut 8 shares jump 13% on $7.2 billion AI infrastructure deal",
+          "url": "https://finance.yahoo.com/technology/ai/articles/hut-8-shares-jump-13-151100262.html",
+          "date": "2026-12-01",
+          "publisher": "Proactive"
+        },
+        {
+          "title": "Hut 8 shares surge after signing 18-year, $7.2 billion frontier AI lease",
+          "url": "https://finance.yahoo.com/technology/ai/articles/hut-8-shares-surge-signing-140525504.html",
+          "date": "2026-12-01",
           "publisher": "Investing.com"
         },
         {
-          "title": "Sector Update: Consumer",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-135640760.html",
-          "date": "2026-11-30",
+          "title": "Hut 8 Signs $7.2 Billion, 18-Year AI Data Centre Lease, Increasing Contracted Base-Term Value to $35.4 Billion",
+          "url": "https://finance.yahoo.com/technology/ai/articles/hut-8-signs-7-2-133954810.html",
+          "date": "2026-12-01",
+          "publisher": "InvestorsHub"
+        },
+        {
+          "title": "Could Cipher Digital Actually Climb 201%? Or Is Rosenblatt Totally Wrong?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/could-cipher-digital-actually-climb-133524628.html",
+          "date": "2026-12-01",
+          "publisher": "TIKR"
+        },
+        {
+          "title": "HUT Stock Jumps On $7.2B AI Deal, Trump Brothers-Backed ABTC Also Rallies On $460M Payout",
+          "url": "https://finance.yahoo.com/technology/ai/articles/hut-stock-jumps-7-2b-131748917.html",
+          "date": "2026-12-01",
+          "publisher": "Stocktwits"
+        },
+        {
+          "title": "Hut 8 Signs $7.2 Billion Data Center Lease Deal With Frontier AI Model Developer",
+          "url": "https://finance.yahoo.com/technology/ai/articles/hut-8-signs-7-2-121643026.html",
+          "date": "2026-12-01",
           "publisher": "MT Newswires"
         },
         {
-          "title": "Lindblad Expeditions Agrees to Be Acquired by Advance in All-Cash Deal; Shares Rise Pre-Bell",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/lindblad-expeditions-agrees-acquired-advance-124802175.html",
-          "date": "2026-11-30",
-          "publisher": "MT Newswires"
-        },
-        {
-          "title": "Condé Nast Owner Strikes $2.7 Billion Deal for Cruise Operator Lindblad",
-          "url": "https://finance.yahoo.com/m/e8b06b04-6474-3f0a-be9a-662afd9bc180/cond%C3%A9-nast-owner-strikes-%242.7.html",
-          "date": "2026-11-30",
-          "publisher": "The Wall Street Journal"
-        },
-        {
-          "title": "Lindblad Expeditions Announces Agreement to be Acquired by Advance",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/lindblad-expeditions-announces-agreement-acquired-120000384.html",
-          "date": "2026-11-30",
+          "title": "Hut 8 Signs 18-Year, $7.2 Billion Lease with a Developer of Frontier AI Models and Launches Its First In-House AI Data Center Build-Out",
+          "url": "https://finance.yahoo.com/technology/ai/articles/hut-8-signs-18-7-113000763.html",
+          "date": "2026-12-01",
           "publisher": "PR Newswire"
         }
       ]
     },
     {
-      "ticker": "OKTA",
-      "nameKo": "옥타",
-      "nameEn": "OKTA INC",
-      "ratePct": 5.35,
-      "price": 218.55,
-      "amountUsd": 189195457,
-      "industry": "Software - Infrastructure",
-      "industryKo": "인프라 소프트웨어",
+      "ticker": "TEM",
+      "nameKo": "템퍼스 AI",
+      "nameEn": "TEMPUS AI INC",
+      "ratePct": 5.68,
+      "price": 63.27,
+      "amountUsd": 106933450,
+      "industry": "Health Information Services",
+      "industryKo": "헬스케어 정보서비스",
       "story": {
-        "headline": "",
-        "detail": "기사로는 이유를 찾지 못했다",
-        "quote": "",
-        "quoteFrom": -1,
+        "headline": "스티펠 매수 상향과 퍼스널리스 인수 완료",
+        "detail": "스티펠이 템퍼스 AI를 보유에서 매수로 올리고 목표주가는 80달러를 제시했다. 템퍼스는 종양 맞춤형 잔존암(MRD) 검사 업체 퍼스널리스 인수도 마쳤다. 투자의견 상향이 직접적인 상승 이유로 보인다. 평균 목표가는 89.56달러로 제시됐다.",
+        "quote": "CHICAGO, December 01, 2026--Tempus AI, Inc. (NASDAQ: TEM) today announced it has completed its acquisition of Personalis, Inc. (formerly NASDAQ: PSNL), a recognized leader in tumor-informed minimal residual disease (MRD) testing.",
+        "quoteFrom": 0,
         "others": [],
-        "refs": []
+        "refs": [
+          2,
+          1,
+          0
+        ]
       },
       "news": [
         {
-          "title": "Okta Stock Is Up 140% This Year. Time to Take Profits Before Earnings?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/okta-stock-140-time-profits-152827169.html",
-          "date": "2026-11-30",
-          "publisher": "24/7 Wall St."
+          "title": "Tempus Completes Acquisition of Personalis",
+          "url": "https://finance.yahoo.com/healthcare/articles/tempus-completes-acquisition-personalis-133500132.html",
+          "date": "2026-12-01",
+          "publisher": "Business Wire"
         },
         {
-          "title": "What To Expect In Markets This Week: MRVL, OKTA, MDB, CRM, AI Earnings, Jobs Report And More",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/expect-markets-week-mrvl-okta-084135657.html",
-          "date": "2026-11-29",
-          "publisher": "Stocktwits"
+          "title": "This AI stock is ’rebound ready’: Stifel",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/ai-stock-rebound-ready-stifel-131139517.html",
+          "date": "2026-12-01",
+          "publisher": "Investing.com"
         },
         {
-          "title": "Management Raised the Bar For Okta Stock; Does The Chart Agree?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/management-raised-bar-okta-stock-121156010.html",
-          "date": "2026-11-27",
-          "publisher": "Trefis"
+          "title": "Stifel Upgrades Tempus AI to Buy From Hold, Price Target is $80",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/stifel-upgrades-tempus-ai-buy-121742322.html",
+          "date": "2026-12-01",
+          "publisher": "MT Newswires"
         }
       ]
     }
