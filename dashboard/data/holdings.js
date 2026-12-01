@@ -1,5 +1,5 @@
 window.HOLDINGS_DATA = {
-  "updated": "2026-12-01T13:00:10.677Z",
+  "updated": "2026-12-01T22:10:15.071Z",
   "source": "trades.json",
   "sourceUrl": "https://305rhfueo-ui.github.io/trading-journal/",
   "holdings": [
@@ -8,6 +8,51 @@ window.HOLDINGS_DATA = {
       "side": "long",
       "items": [
         {
+          "type": "news",
+          "title": "Why Palantir Stock Just Popped",
+          "url": "https://www.nasdaq.com/articles/why-palantir-stock-just-popped",
+          "date": "2026-12-01",
+          "publisher": "The Motley Fool",
+          "ko": "번스타인, 팔란티어 매수 의견·목표가 274달러로 분석 개시",
+          "tone": "good",
+          "isNew": true,
+          "headline": "번스타인, 팔란티어 매수 의견·목표가 274달러로 분석 개시",
+          "easy": "투자은행 번스타인이 팔란티어에 대한 분석을 새로 시작하며 매수 의견과 목표주가 274달러를 제시했다. 이 소식에 주가가 오른 것으로 제목에 나온다. 기사 본문은 확인하지 못해 자세한 근거는 알 수 없다.",
+          "whyMatters": "가격이 오르면 이익인 보유 포지션에는 긍정적인 소식이다. 다만 목표가는 증권사 의견일 뿐 주가를 보장하지 않는다.",
+          "quote": null,
+          "read": false
+        },
+        {
+          "type": "news",
+          "title": "Palantir Technologies Inc. (PLTR) Is a Trending Stock: Facts to Know Before Betting on It",
+          "url": "https://www.nasdaq.com/articles/palantir-technologies-inc-pltr-trending-stock-facts-know-betting-it-0",
+          "date": "2026-12-01",
+          "publisher": "Zacks",
+          "ko": "팔란티어, 지켜보는 투자자가 늘어 주목 종목으로 소개",
+          "tone": "neutral",
+          "isNew": true,
+          "headline": "팔란티어, 지켜보는 투자자가 늘어 주목 종목으로 소개",
+          "easy": "투자정보 사이트 Zacks에서 팔란티어가 이용자 관심을 많이 받고 있다는 내용이다. 주가 전망에 영향을 줄 사실들을 알아두라는 취지로 보인다. 기사 본문은 확인하지 못해 구체적인 내용은 기사에 안 나왔다.",
+          "whyMatters": "새로운 사건이라기보다 관심도를 알려주는 글이라 보유 포지션에 미치는 영향은 중립적이다.",
+          "quote": null,
+          "read": false
+        },
+        {
+          "type": "cnbc",
+          "title": "Tuesday's big analyst calls: SpaceX, Tesla, Anthropic, Meta, Teva, Palantir & more",
+          "url": "https://www.cnbc.com/2026/12/01/biggest-analyst-calls-tuesday-from-stocks-like-spacex.html",
+          "date": "2026-12-01",
+          "publisher": "CNBC",
+          "ko": "CNBC, 화요일 주요 애널리스트 의견에 팔란티어 포함",
+          "tone": "neutral",
+          "isNew": true,
+          "headline": "CNBC, 화요일 주요 애널리스트 의견에 팔란티어 포함",
+          "easy": "CNBC가 SpaceX, 테슬라, 메타 등과 함께 팔란티어를 화요일의 주요 애널리스트 의견 종목으로 묶어 소개했다. 제공된 내용에는 팔란티어에 대한 구체적인 의견이나 목표가가 없다.",
+          "whyMatters": "팔란티어가 애널리스트 평가 대상에 올랐다는 사실만 확인된다. 방향성은 알 수 없어 보유 포지션에는 중립적이다.",
+          "quote": null,
+          "read": false
+        },
+        {
           "type": "cnbc",
           "title": "Bernstein says Palantir is primed to jump 60%. Here's why",
           "url": "https://www.cnbc.com/2026/12/01/palantir-bernstein-price-target.html",
@@ -15,7 +60,7 @@ window.HOLDINGS_DATA = {
           "publisher": "CNBC",
           "ko": "번스타인의 팔란티어 60% 상승 전망, 본문은 못 읽음",
           "tone": "neutral",
-          "isNew": true,
+          "isNew": false,
           "headline": "번스타인의 팔란티어 60% 상승 전망, 본문은 못 읽음",
           "easy": "제목에 따르면 번스타인이 팔란티어가 60% 오를 수 있다고 봤다. 하지만 기사 본문에는 저작권 문구만 있어 근거나 목표 시점은 기사에 안 나왔다.",
           "whyMatters": "보유 중인 입장에서 증권사의 낙관적 전망이라는 점은 참고할 만하다. 다만 근거를 확인할 수 없어 판단 자료로 쓰기엔 부족하다.",
@@ -141,21 +186,6 @@ window.HOLDINGS_DATA = {
           "whyMatters": "보유자에게는 실적이 시장 예상을 웃돌고 가이던스도 제시됐다는 점이 유리한 소식이다. 다만 주가 반응은 이 요약에 나오지 않았다.",
           "quote": null,
           "read": false
-        },
-        {
-          "type": "cnbc",
-          "title": "Trump bought Nvidia, Palantir, SpaceX as federal deals, White House ties grew",
-          "url": "https://www.cnbc.com/2026/11/19/trump-nvidia-spacex-palantir-stock-trades-september.html",
-          "date": "2026-11-19",
-          "publisher": "CNBC",
-          "ko": "트럼프 계좌, 팔란티어 계약 직전 주식 매수 공시",
-          "tone": "neutral",
-          "isNew": false,
-          "headline": "트럼프 계좌, 팔란티어 계약 직전 주식 매수 공시",
-          "easy": "백악관은 독립 운용역이 모든 결정을 내리며 대통령이나 가족은 관여하지 않는다고 밝혔고, 트럼프가 거래를 지시했다는 증거는 없다고 기사는 전한다.",
-          "whyMatters": "팔란티어가 연방 정부 계약에 크게 기대는 회사라는 점과, 이해충돌 논란이 정치적 주목을 받을 수 있다는 점이 드러난 기사다. 다만 기사는 위법 증거가 없다고 밝히며, 매수 금액도 소액 범위다.",
-          "quote": "There is no evidence Trump directed the transactions or that his managers knew government decisions in advance.",
-          "read": true
         }
       ]
     }
