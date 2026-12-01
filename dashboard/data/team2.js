@@ -1,5 +1,5 @@
 window.TEAM2_DATA = {
-  "generated": "2026-11-30",
+  "generated": "2026-12-01",
   "stats": {
     "universe": 1109,
     "byPeriod": {
@@ -97,7 +97,7 @@ window.TEAM2_DATA = {
       "epsNy": 27.59,
       "bbCenterBrk5d": false,
       "newHigh52": false,
-      "apiCalled": true,
+      "apiCalled": false,
       "siteRankPct6": 89.09,
       "fs": {
         "sale": [
@@ -127,12 +127,12 @@ window.TEAM2_DATA = {
         "m3": 0,
         "m6": 0
       },
-      "ma150Slope": -2.19,
+      "ma150Slope": -2.02,
       "ta": {
-        "price": 399.21,
-        "resistance": 417.64,
+        "price": 408.9,
+        "resistance": 418.77,
         "support": 385.19,
-        "contraction": 0.93,
+        "contraction": 0.92,
         "trend": "mixed"
       },
       "top2Gaps": {
@@ -589,7 +589,7 @@ window.TEAM2_DATA = {
       "nameKo": "앱러빈",
       "nameEn": "APPLOVIN CORP",
       "detail": {
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "nameKo": "앱러빈",
         "nameEn": "APPLOVIN CORP",
         "infomaxCode": "NAS:APP",
@@ -896,8 +896,8 @@ window.TEAM2_DATA = {
               "date": "2026-02-12",
               "summary": "- 앱러빈의 FY 4Q25 매출액은 16.6억 달러(YoY +20.8%), EPS는 3.24 달러(YoY +87.3%)를 기록해 컨센서스를 각각 3.2%, 9.8% 상회했다. 매출총이익률은 88.9%(YoY +12.2%p), 영업이익률은 76.9%(YoY +32.6%p)였다.- 앱러빈은 연말 쇼핑 시즌 광고 수요로 인해 1분기가 4분기보다 약세인 계절성이 있으며 1분기 영업일수가 더 적음에도 불구하고, FY 1Q26 매출액 가이던스를 중간값 기준 17.6억 달러(YoY +18.6%, QoQ +6.2%, vs. 컨센서스 17억 달러)로 제시했다.- 조정 EBITDA는 14.8억 달러(YoY +47.3%, vs. 컨센서스 14억 달러), 조정 EBITDA 마진은 최 고치였던 4분기 수준(84%)을 유지할 것으로 예상했다",
               "pages": "5",
-              "secureId": "eqqcllkqleeicqxgcgxeeic",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqqcllkqleeicqxgcgxeeic.pdf",
+              "secureId": "eqqcllkqleeicqxgcgxegce",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqqcllkqleeicqxgcgxegce.pdf",
               "opinion": null
             },
             {
@@ -907,8 +907,8 @@ window.TEAM2_DATA = {
               "date": "2026-02-12",
               "summary": "- Signal: 산업 우려, 경쟁 진입 등으로 2026년 주가 급락- Key: Rule of 40상 120점 이상, 여전히 강한 Moat- Step: 그러나 Meta 시장 진입 우려 해소에는 시간 필요",
               "pages": "2",
-              "secureId": "eqqclxmqixzcmxzgcgxeeic",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqqclxmqixzcmxzgcgxeeic.pdf",
+              "secureId": "eqqclxmqixzcmxzgcgxegce",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqqclxmqixzcmxzgcgxegce.pdf",
               "opinion": null
             }
           ],
@@ -966,29 +966,29 @@ window.TEAM2_DATA = {
           "kind": "article"
         },
         {
-          "title": "Stocks making big moves midday: UWM Holdings, Honeywell Aerospace, Peloton",
-          "url": "https://www.cnbc.com/2026/08/06/stocks-making-the-biggest-moves-midday-umwc-hona-mtsi-pton.html",
-          "date": "2026-08-06",
+          "title": "November was a rough one for stocks, says Jim Cramer",
+          "url": "https://www.cnbc.com/investingclub/video/2026/11/30/november-was-a-rough-one-for-stocks-says-jim-cramer.html",
+          "date": "2026-11-30",
           "publisher": "CNBC",
-          "kind": "article"
+          "kind": "video"
         }
       ],
       "kis": {
         "ticker": "APP",
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "source": "한국투자증권 Open API",
-        "per": 26.87,
-        "pbr": 40.1,
+        "per": 27.52,
+        "pbr": 41.07,
         "eps": 14.86,
         "bps": 9.96,
         "shares": 301258000,
-        "marketCapM": 120265,
+        "marketCapM": 123184,
         "high52": 738.01,
         "high52Date": "2025-12-22",
         "low52": 225.1901,
         "low52Date": "2026-10-30",
-        "last": 399.21,
-        "prevClose": 378.95,
+        "last": 408.9,
+        "prevClose": 399.21,
         "nameKo": "앱러빈",
         "nameEn": "APPLOVIN CORP",
         "listedOn": "2021-04-14",
@@ -998,7 +998,7 @@ window.TEAM2_DATA = {
       "estimates": {
         "ticker": "APP",
         "url": "https://finance.yahoo.com/quote/APP/analysis/",
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "source": "Yahoo Finance",
         "periods": [
           {
@@ -1160,8 +1160,8 @@ window.TEAM2_DATA = {
           "downgrades": 0,
           "initiations": 0,
           "ptRaised": 11,
-          "ptLowered": 12,
-          "total": 26,
+          "ptLowered": 11,
+          "total": 25,
           "recent": [
             {
               "date": "2026-11-24",
@@ -1272,39 +1272,15 @@ window.TEAM2_DATA = {
         }
       },
       "setup": {
-        "state": "pre",
-        "grade": "B",
-        "asOf": "2026-11-27",
-        "pivot": 418.77,
-        "stop": 392.08,
-        "adrPct": 6.68,
-        "distToPivotPct": -4.67,
-        "distToPivotAdr": -0.7,
-        "riskPerSharePct": 6.37,
-        "extensionAdr": 0.44,
+        "state": "none",
+        "grade": null,
+        "asOf": "2026-11-30",
+        "adrPct": 6.61,
+        "extensionAdr": 0.79,
         "breakDate": null,
-        "metrics": {
-          "baseBars": 15,
-          "baseWeeks": 3,
-          "depthPct": 19.1,
-          "priorMovePct": 86,
-          "higherLows": 1,
-          "contraction": 0.93,
-          "closeRange10Adr": 2.5,
-          "surf10": 0.44,
-          "surf20": 1.47,
-          "slope20": 8.81,
-          "baseLow": 338.88,
-          "lastSwingLow": 346.17
-        },
+        "metrics": null,
         "reasons": [
-          "선행 상승 +86%",
-          "베이스 3주",
-          "깊이 19.1%",
-          "저점 상승 1회",
-          "✗ 진폭 0.93배 · 10일 종가폭 2.5 ADR",
-          "10일선 +0.4 ADR · 20일선 +1.5 ADR",
-          "20일선 기울기 +8.81%"
+          "쉬는 구간 없음"
         ]
       },
       "checks": {
@@ -1312,52 +1288,52 @@ window.TEAM2_DATA = {
           {
             "item": "선행 상승",
             "status": "충족",
-            "evidence": "선행 상승 86% · 기준 30%↑"
+            "evidence": "3개월 최대상승 86% · 기준 30%↑"
           },
           {
             "item": "횡보 길이",
-            "status": "충족",
-            "evidence": "베이스 3주 · 기준 2~8주"
+            "status": "확인 불가",
+            "evidence": "쉬는 구간(베이스)이 없다"
           },
           {
             "item": "저점 높아짐",
-            "status": "충족",
-            "evidence": "저점 상승 1회 · 진폭 0.93배(1 미만이면 좁아짐)"
+            "status": "확인 불가",
+            "evidence": "쉬는 구간(베이스)이 없다"
           },
           {
             "item": "깊이",
-            "status": "충족",
-            "evidence": "베이스 깊이 19.1% · ADR 6.68%의 2.9배 · 선행 상승의 절반 43%"
+            "status": "확인 불가",
+            "evidence": "쉬는 구간(베이스)이 없다"
           },
           {
             "item": "이평선 위",
             "status": "충족",
-            "evidence": "종가 399.21 · 20일선 360.03 · 50일선 313.65"
+            "evidence": "종가 408.9 · 20일선 369.05 · 50일선 315.66"
           },
           {
             "item": "거래량 마름",
-            "status": "충족",
-            "evidence": "최근 5일 거래량 = 20일 평균의 0.63배 · 기준 0.7 이하"
+            "status": "미충족",
+            "evidence": "최근 5일 거래량 = 20일 평균의 0.75배 (보통) · 기준 0.7 이하"
           },
           {
             "item": "돌파 거래량",
             "status": "확인 불가",
-            "evidence": "아직 돌파 전 — 돌파일에 20일 평균 2배가 실리는지 본다"
+            "evidence": "쉬는 구간(베이스)이 없다"
           },
           {
             "item": "피벗 거리",
-            "status": "충족",
-            "evidence": "피벗 418.77까지 -4.67% (-0.7 ADR) · 기준 1 ADR 이내"
+            "status": "확인 불가",
+            "evidence": "쉬는 구간(베이스)이 없다"
           },
           {
             "item": "손절 폭",
-            "status": "충족",
-            "evidence": "예비 손절 폭 6.37% · ADR 6.68%"
+            "status": "확인 불가",
+            "evidence": "쉬는 구간(베이스)이 없다"
           },
           {
             "item": "10일선 이격",
             "status": "충족",
-            "evidence": "10일선 위 0.4 ADR · 기준 2 ADR 이하"
+            "evidence": "10일선 위 0.8 ADR · 기준 2 ADR 이하"
           },
           {
             "item": "시장",
@@ -1383,8 +1359,8 @@ window.TEAM2_DATA = {
           },
           {
             "item": "S 수급",
-            "status": "충족",
-            "evidence": "최근 5일 거래량 0.63배(20일 평균 대비) · 오늘 거래대금 0.44배(상승일) · 상장주식 301M주(한국투자증권) · 유통주식은 확인 불가"
+            "status": "미충족",
+            "evidence": "최근 5일 거래량 0.75배(20일 평균 대비) · 오늘 거래대금 0.44배(상승일) · 상장주식 301M주(한국투자증권) · 유통주식은 확인 불가"
           },
           {
             "item": "L 주도주",
@@ -1472,7 +1448,7 @@ window.TEAM2_DATA = {
       "epsNy": -39.02,
       "bbCenterBrk5d": true,
       "newHigh52": false,
-      "apiCalled": true,
+      "apiCalled": false,
       "siteRankPct6": 0.09,
       "fs": {
         "sale": [
@@ -1502,12 +1478,12 @@ window.TEAM2_DATA = {
         "m3": 7,
         "m6": 70
       },
-      "ma150Slope": 23.89,
+      "ma150Slope": 23.77,
       "ta": {
-        "price": 228.64,
+        "price": 243.8,
         "resistance": 254.48,
         "support": 189.98,
-        "contraction": 0.71,
+        "contraction": 0.76,
         "trend": "up"
       },
       "top2Gaps": {
@@ -2416,20 +2392,20 @@ window.TEAM2_DATA = {
       ],
       "kis": {
         "ticker": "MRNA",
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "source": "한국투자증권 Open API",
-        "per": 32.24,
-        "pbr": 13.51,
+        "per": 34.37,
+        "pbr": 14.41,
         "eps": 7.09,
         "bps": 16.92,
         "shares": 404621000,
-        "marketCapM": 92513,
+        "marketCapM": 98647,
         "high52": 280.8,
         "high52Date": "2026-11-09",
         "low52": 23.92,
         "low52Date": "2025-12-02",
-        "last": 228.64,
-        "prevClose": 220.84,
+        "last": 243.8,
+        "prevClose": 228.64,
         "nameKo": "모더나",
         "nameEn": "MODERNA INC",
         "listedOn": "2018-12-06",
@@ -2439,7 +2415,7 @@ window.TEAM2_DATA = {
       "estimates": {
         "ticker": "MRNA",
         "url": "https://finance.yahoo.com/quote/MRNA/analysis/",
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "source": "Yahoo Finance",
         "periods": [
           {
@@ -2715,37 +2691,37 @@ window.TEAM2_DATA = {
       "setup": {
         "state": "pre",
         "grade": "C",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "pivot": 280.8,
-        "stop": 263.35,
-        "adrPct": 7.63,
-        "distToPivotPct": -18.58,
-        "distToPivotAdr": -2.43,
-        "riskPerSharePct": 6.21,
-        "extensionAdr": 0.92,
+        "stop": 261.81,
+        "adrPct": 7.79,
+        "distToPivotPct": -13.18,
+        "distToPivotAdr": -1.69,
+        "riskPerSharePct": 6.76,
+        "extensionAdr": 1.54,
         "breakDate": null,
         "metrics": {
-          "baseBars": 16,
-          "baseWeeks": 3.2,
+          "baseBars": 17,
+          "baseWeeks": 3.4,
           "depthPct": 32.3,
           "priorMovePct": 379.2,
           "higherLows": 0,
-          "contraction": 0.71,
-          "closeRange10Adr": 1.9,
-          "surf10": 0.92,
-          "surf20": 0.06,
-          "slope20": 0.89,
+          "contraction": 0.76,
+          "closeRange10Adr": 2.6,
+          "surf10": 1.54,
+          "surf20": 0.8,
+          "slope20": 1.49,
           "baseLow": 189.98,
           "lastSwingLow": 189.98
         },
         "reasons": [
           "선행 상승 +379%",
-          "베이스 3.2주",
+          "베이스 3.4주",
           "✗ 깊이 32.3%",
           "✗ 저점 상승 0회",
-          "진폭 0.71배 · 10일 종가폭 1.9 ADR",
-          "10일선 +0.9 ADR · 20일선 +0.1 ADR",
-          "20일선 기울기 +0.89%"
+          "진폭 0.76배 · 10일 종가폭 2.6 ADR",
+          "10일선 +1.5 ADR · 20일선 +0.8 ADR",
+          "20일선 기울기 +1.49%"
         ]
       },
       "checks": {
@@ -2758,27 +2734,27 @@ window.TEAM2_DATA = {
           {
             "item": "횡보 길이",
             "status": "충족",
-            "evidence": "베이스 3.2주 · 기준 2~8주"
+            "evidence": "베이스 3.4주 · 기준 2~8주"
           },
           {
             "item": "저점 높아짐",
             "status": "미충족",
-            "evidence": "저점 상승 0회 · 진폭 0.71배(1 미만이면 좁아짐)"
+            "evidence": "저점 상승 0회 · 진폭 0.76배(1 미만이면 좁아짐)"
           },
           {
             "item": "깊이",
             "status": "충족",
-            "evidence": "베이스 깊이 32.3% · ADR 7.63%의 4.2배 · 선행 상승의 절반 190%"
+            "evidence": "베이스 깊이 32.3% · ADR 7.79%의 4.1배 · 선행 상승의 절반 190%"
           },
           {
             "item": "이평선 위",
             "status": "충족",
-            "evidence": "종가 228.64 · 20일선 227.52 · 50일선 213.78"
+            "evidence": "종가 243.8 · 20일선 228.62 · 50일선 215.58"
           },
           {
             "item": "거래량 마름",
             "status": "미충족",
-            "evidence": "최근 5일 거래량 = 20일 평균의 0.83배 (보통) · 기준 0.7 이하"
+            "evidence": "최근 5일 거래량 = 20일 평균의 1.23배 · 기준 0.7 이하"
           },
           {
             "item": "돌파 거래량",
@@ -2788,17 +2764,17 @@ window.TEAM2_DATA = {
           {
             "item": "피벗 거리",
             "status": "미충족",
-            "evidence": "피벗 280.8까지 -18.58% (-2.43 ADR) · 기준 1 ADR 이내"
+            "evidence": "피벗 280.8까지 -13.18% (-1.69 ADR) · 기준 1 ADR 이내"
           },
           {
             "item": "손절 폭",
             "status": "충족",
-            "evidence": "예비 손절 폭 6.21% · ADR 7.63%"
+            "evidence": "예비 손절 폭 6.76% · ADR 7.79%"
           },
           {
             "item": "10일선 이격",
             "status": "충족",
-            "evidence": "10일선 위 0.9 ADR · 기준 2 ADR 이하"
+            "evidence": "10일선 위 1.5 ADR · 기준 2 ADR 이하"
           },
           {
             "item": "시장",
@@ -2825,7 +2801,7 @@ window.TEAM2_DATA = {
           {
             "item": "S 수급",
             "status": "미충족",
-            "evidence": "최근 5일 거래량 0.83배(20일 평균 대비) · 오늘 거래대금 0.43배(상승일) · 상장주식 405M주(한국투자증권) · 유통주식은 확인 불가"
+            "evidence": "최근 5일 거래량 1.23배(20일 평균 대비) · 오늘 거래대금 0.43배(상승일) · 상장주식 405M주(한국투자증권) · 유통주식은 확인 불가"
           },
           {
             "item": "L 주도주",
@@ -2913,7 +2889,7 @@ window.TEAM2_DATA = {
       "epsNy": -12.58,
       "bbCenterBrk5d": true,
       "newHigh52": false,
-      "apiCalled": true,
+      "apiCalled": false,
       "siteRankPct6": 0.18,
       "fs": null,
       "top2Since": {
@@ -2926,12 +2902,12 @@ window.TEAM2_DATA = {
         "m3": 35,
         "m6": 23
       },
-      "ma150Slope": 17.18,
+      "ma150Slope": 17.19,
       "ta": {
-        "price": 111.51,
-        "resistance": 112.79,
+        "price": 118.26,
+        "resistance": null,
         "support": 94.62,
-        "contraction": 1.21,
+        "contraction": 1.11,
         "trend": "up"
       },
       "top2Gaps": {
@@ -3597,20 +3573,20 @@ window.TEAM2_DATA = {
       "cnbc": [],
       "kis": {
         "ticker": "KOD",
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "source": "한국투자증권 Open API",
-        "per": 27.31,
-        "pbr": 570.38,
+        "per": 28.97,
+        "pbr": 604.91,
         "eps": 4.08,
         "bps": 0.2,
         "shares": 65395600,
-        "marketCapM": 7292,
-        "high52": 115.9099,
-        "high52Date": "2026-11-24",
+        "marketCapM": 7734,
+        "high52": 118.47,
+        "high52Date": "2026-11-30",
         "low52": 20.88,
         "low52Date": "2026-02-05",
-        "last": 111.51,
-        "prevClose": 110.38,
+        "last": 118.26,
+        "prevClose": 111.51,
         "nameKo": "코디악 사이언시스",
         "nameEn": "KODIAK SCIENCES INC",
         "listedOn": "2018-10-03",
@@ -3620,7 +3596,7 @@ window.TEAM2_DATA = {
       "estimates": {
         "ticker": "KOD",
         "url": "https://finance.yahoo.com/quote/KOD/analysis/",
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "source": "Yahoo Finance",
         "periods": [
           {
@@ -3858,22 +3834,22 @@ window.TEAM2_DATA = {
           ]
         },
         "nextEarnings": {
-          "date": "2026-11-12",
-          "upcoming": false,
-          "estimated": false
+          "date": "2027-03-30",
+          "upcoming": true,
+          "estimated": true
         }
       },
       "setup": {
         "state": "post",
         "grade": "A",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "pivot": 112.79,
         "stop": 105.67,
-        "adrPct": 6.68,
-        "distToPivotPct": -1.13,
-        "distToPivotAdr": -0.17,
+        "adrPct": 6.91,
+        "distToPivotPct": 4.85,
+        "distToPivotAdr": 0.7,
         "riskPerSharePct": 6.32,
-        "extensionAdr": 0.96,
+        "extensionAdr": 1.61,
         "breakDate": "2026-11-24",
         "metrics": {
           "baseBars": 11,
@@ -3919,17 +3895,17 @@ window.TEAM2_DATA = {
           {
             "item": "깊이",
             "status": "충족",
-            "evidence": "베이스 깊이 19.3% · ADR 6.68%의 2.9배 · 선행 상승의 절반 139%"
+            "evidence": "베이스 깊이 19.3% · ADR 6.91%의 2.8배 · 선행 상승의 절반 139%"
           },
           {
             "item": "이평선 위",
             "status": "충족",
-            "evidence": "종가 111.51 · 20일선 103.05 · 50일선 89.34"
+            "evidence": "종가 118.26 · 20일선 104 · 50일선 91.05"
           },
           {
             "item": "거래량 마름",
             "status": "미충족",
-            "evidence": "최근 5일 거래량 = 20일 평균의 1배 (보통) · 기준 0.7 이하"
+            "evidence": "최근 5일 거래량 = 20일 평균의 1.02배 · 기준 0.7 이하"
           },
           {
             "item": "돌파 거래량",
@@ -3944,12 +3920,12 @@ window.TEAM2_DATA = {
           {
             "item": "손절 폭",
             "status": "충족",
-            "evidence": "예비 손절 폭 6.32% · ADR 6.68%"
+            "evidence": "예비 손절 폭 6.32% · ADR 6.91%"
           },
           {
             "item": "10일선 이격",
             "status": "충족",
-            "evidence": "10일선 위 1 ADR · 기준 2 ADR 이하"
+            "evidence": "10일선 위 1.6 ADR · 기준 2 ADR 이하"
           },
           {
             "item": "시장",
@@ -3976,7 +3952,7 @@ window.TEAM2_DATA = {
           {
             "item": "S 수급",
             "status": "미충족",
-            "evidence": "최근 5일 거래량 1배(20일 평균 대비) · 오늘 거래대금 0.51배(상승일) · 상장주식 65M주(한국투자증권) · 유통주식은 확인 불가"
+            "evidence": "최근 5일 거래량 1.02배(20일 평균 대비) · 오늘 거래대금 0.51배(상승일) · 상장주식 65M주(한국투자증권) · 유통주식은 확인 불가"
           },
           {
             "item": "L 주도주",
@@ -4065,7 +4041,7 @@ window.TEAM2_DATA = {
       "epsNy": -141.3,
       "bbCenterBrk5d": false,
       "newHigh52": false,
-      "apiCalled": true,
+      "apiCalled": false,
       "siteRankPct6": 1.35,
       "fs": {
         "sale": [
@@ -4095,12 +4071,12 @@ window.TEAM2_DATA = {
         "m3": 5,
         "m6": 3
       },
-      "ma150Slope": -2.68,
+      "ma150Slope": -2.3,
       "ta": {
-        "price": 170.44,
+        "price": 170.55,
         "resistance": 179.44,
         "support": 161.02,
-        "contraction": 1.29,
+        "contraction": 1.21,
         "trend": "mixed"
       },
       "top2Gaps": {
@@ -4518,7 +4494,7 @@ window.TEAM2_DATA = {
       "nameKo": "인스메드",
       "nameEn": "INSMED INC",
       "detail": {
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "nameKo": "인스메드",
         "nameEn": "INSMED INC",
         "infomaxCode": "NAS:INSM",
@@ -4604,6 +4580,19 @@ window.TEAM2_DATA = {
           "ticker": "INSM",
           "items": [
             {
+              "title": "Insmed: 3 Key Takeaways for Long-Term Investors",
+              "url": "https://www.nasdaq.com/articles/insmed-3-key-takeaways-long-term-investors",
+              "date": "2026-11-30",
+              "desc": "Key PointsBRINSUPRI generated over $1 billion in its first four launch quarters.",
+              "publisher": "The Motley Fool",
+              "tier1": false,
+              "direct": true,
+              "tickers": [
+                "INSM",
+                "INSM"
+              ]
+            },
+            {
               "title": "AGIO Stock Rises 8.4%: Is a Buyout on the Cards Post SNY/INSM Deal?",
               "url": "https://www.nasdaq.com/articles/agio-stock-rises-84-buyout-cards-post-sny-insm-deal",
               "date": "2026-11-25",
@@ -4684,8 +4673,8 @@ window.TEAM2_DATA = {
               ]
             }
           ],
-          "directCount": 5,
-          "total": 6,
+          "directCount": 6,
+          "total": 7,
           "note": "Nasdaq RSS · <nasdaq:tickers> 3개 이하만. 제목에 종목명이 없는 항목은 동종업계 언급일 수 있어 \"관련\"으로 표시합니다. 발행처가 Zacks·Motley Fool 등 애그리게이터일 수 있으니 원문 링크로 확인하세요."
         },
         "filings": [
@@ -4858,30 +4847,30 @@ window.TEAM2_DATA = {
       ],
       "kis": {
         "ticker": "INSM",
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "source": "한국투자증권 Open API",
-        "per": 60.52,
-        "pbr": 51.47,
+        "per": 60.56,
+        "pbr": 51.51,
         "eps": 2.82,
         "bps": 3.31,
-        "shares": 219380000,
-        "marketCapM": 37391,
+        "shares": 219751000,
+        "marketCapM": 37479,
         "high52": 212.75,
         "high52Date": "2025-12-02",
         "low52": 90.39,
         "low52Date": "2026-06-10",
-        "last": 170.44,
-        "prevClose": 170.31,
+        "last": 170.55,
+        "prevClose": 170.44,
         "nameKo": "인스메드",
         "nameEn": "INSMED INC",
         "listedOn": null,
         "exchange": "나스닥",
-        "listedShares": 219380000
+        "listedShares": 219751000
       },
       "estimates": {
         "ticker": "INSM",
         "url": "https://finance.yahoo.com/quote/INSM/analysis/",
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "source": "Yahoo Finance",
         "periods": [
           {
@@ -5151,15 +5140,15 @@ window.TEAM2_DATA = {
         "nextEarnings": {
           "date": "2027-02-18",
           "upcoming": true,
-          "estimated": true
+          "estimated": false
         }
       },
       "setup": {
         "state": "none",
         "grade": null,
-        "asOf": "2026-11-27",
-        "adrPct": 4.97,
-        "extensionAdr": 3.22,
+        "asOf": "2026-11-30",
+        "adrPct": 4.78,
+        "extensionAdr": 2.76,
         "breakDate": null,
         "metrics": null,
         "reasons": [
@@ -5191,12 +5180,12 @@ window.TEAM2_DATA = {
           {
             "item": "이평선 위",
             "status": "충족",
-            "evidence": "종가 170.44 · 20일선 128.27 · 50일선 114.46"
+            "evidence": "종가 170.55 · 20일선 131.17 · 50일선 115.47"
           },
           {
             "item": "거래량 마름",
             "status": "미충족",
-            "evidence": "최근 5일 거래량 = 20일 평균의 2.73배 · 기준 0.7 이하"
+            "evidence": "최근 5일 거래량 = 20일 평균의 2.74배 · 기준 0.7 이하"
           },
           {
             "item": "돌파 거래량",
@@ -5216,7 +5205,7 @@ window.TEAM2_DATA = {
           {
             "item": "10일선 이격",
             "status": "미충족",
-            "evidence": "10일선 위 3.2 ADR — 이미 떠 있다 · 기준 2 ADR 이하"
+            "evidence": "10일선 위 2.8 ADR · 기준 2 ADR 이하"
           },
           {
             "item": "시장",
@@ -5243,7 +5232,7 @@ window.TEAM2_DATA = {
           {
             "item": "S 수급",
             "status": "미충족",
-            "evidence": "최근 5일 거래량 2.73배(20일 평균 대비) · 오늘 거래대금 0.74배(상승일) · 상장주식 219M주(한국투자증권) · 유통주식은 확인 불가"
+            "evidence": "최근 5일 거래량 2.74배(20일 평균 대비) · 오늘 거래대금 0.74배(상승일) · 상장주식 220M주(한국투자증권) · 유통주식은 확인 불가"
           },
           {
             "item": "L 주도주",
@@ -5332,7 +5321,7 @@ window.TEAM2_DATA = {
       "epsNy": 28.91,
       "bbCenterBrk5d": true,
       "newHigh52": false,
-      "apiCalled": true,
+      "apiCalled": false,
       "siteRankPct6": 0.27,
       "fs": {
         "sale": [
@@ -5362,12 +5351,12 @@ window.TEAM2_DATA = {
         "m3": 5,
         "m6": 6
       },
-      "ma150Slope": 6.57,
+      "ma150Slope": 6.8,
       "ta": {
-        "price": 175.53,
+        "price": 173,
         "resistance": null,
-        "support": 112.77,
-        "contraction": 1.22,
+        "support": 114.39,
+        "contraction": 1.45,
         "trend": "up"
       },
       "top2Gaps": {
@@ -5779,7 +5768,7 @@ window.TEAM2_DATA = {
       "nameKo": "키메라 테라퓨틱스",
       "nameEn": "KYMERA THERAPEUTICS INC",
       "detail": {
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "nameKo": "키메라 테라퓨틱스",
         "nameEn": "KYMERA THERAPEUTICS INC",
         "infomaxCode": "NAS:KYMR",
@@ -6077,23 +6066,31 @@ window.TEAM2_DATA = {
           "note": "연합인포맥스 Global Market Monitor 피드 · 미래에셋·한국투자·삼성·NH 자사 리포트는 미포함"
         }
       },
-      "cnbc": [],
+      "cnbc": [
+        {
+          "title": "Eczema pill could rival Dupixent, says Kymera Therapeutics CEO Nello Mainolfi",
+          "url": "https://www.cnbc.com/video/2026/11/30/eczema-pill-could-rival-dupixent-says-kymera-therapeutics-ceo-nello-mainolfi.html",
+          "date": "2026-11-30",
+          "publisher": "CNBC",
+          "kind": "video"
+        }
+      ],
       "kis": {
         "ticker": "KYMR",
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "source": "한국투자증권 Open API",
-        "per": 48.5,
-        "pbr": 9.28,
+        "per": 47.8,
+        "pbr": 9.14,
         "eps": 3.62,
         "bps": 18.92,
         "shares": 85371400,
-        "marketCapM": 14985,
+        "marketCapM": 14769,
         "high52": 180,
-        "high52Date": "2026-11-24",
+        "high52Date": "2026-11-30",
         "low52": 63.69,
         "low52Date": "2025-12-02",
-        "last": 175.53,
-        "prevClose": 173.77,
+        "last": 173,
+        "prevClose": 175.53,
         "nameKo": "키메라 테라퓨틱스",
         "nameEn": "KYMERA THERAPEUTICS INC",
         "listedOn": "2020-08-19",
@@ -6103,7 +6100,7 @@ window.TEAM2_DATA = {
       "estimates": {
         "ticker": "KYMR",
         "url": "https://finance.yahoo.com/quote/KYMR/analysis/",
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "source": "Yahoo Finance",
         "periods": [
           {
@@ -6371,22 +6368,22 @@ window.TEAM2_DATA = {
           ]
         },
         "nextEarnings": {
-          "date": "2026-10-29",
-          "upcoming": false,
+          "date": "2027-02-25",
+          "upcoming": true,
           "estimated": false
         }
       },
       "setup": {
         "state": "post",
         "grade": "C",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "pivot": 142.92,
         "stop": 136.01,
-        "adrPct": 6.75,
-        "distToPivotPct": 22.82,
-        "distToPivotAdr": 3.38,
+        "adrPct": 6.81,
+        "distToPivotPct": 21.05,
+        "distToPivotAdr": 3.09,
         "riskPerSharePct": 4.83,
-        "extensionAdr": 2.96,
+        "extensionAdr": 2.38,
         "breakDate": "2026-11-23",
         "metrics": {
           "baseBars": 15,
@@ -6432,17 +6429,17 @@ window.TEAM2_DATA = {
           {
             "item": "깊이",
             "status": "충족",
-            "evidence": "베이스 깊이 20% · ADR 6.75%의 3배 · 선행 상승의 절반 20%"
+            "evidence": "베이스 깊이 20% · ADR 6.81%의 2.9배 · 선행 상승의 절반 20%"
           },
           {
             "item": "이평선 위",
             "status": "충족",
-            "evidence": "종가 175.53 · 20일선 135.96 · 50일선 121.79"
+            "evidence": "종가 173 · 20일선 138.28 · 50일선 122.89"
           },
           {
             "item": "거래량 마름",
             "status": "미충족",
-            "evidence": "최근 5일 거래량 = 20일 평균의 2.28배 · 기준 0.7 이하"
+            "evidence": "최근 5일 거래량 = 20일 평균의 2.38배 · 기준 0.7 이하"
           },
           {
             "item": "돌파 거래량",
@@ -6457,12 +6454,12 @@ window.TEAM2_DATA = {
           {
             "item": "손절 폭",
             "status": "충족",
-            "evidence": "예비 손절 폭 4.83% · ADR 6.75%"
+            "evidence": "예비 손절 폭 4.83% · ADR 6.81%"
           },
           {
             "item": "10일선 이격",
             "status": "미충족",
-            "evidence": "10일선 위 3 ADR · 기준 2 ADR 이하"
+            "evidence": "10일선 위 2.4 ADR · 기준 2 ADR 이하"
           },
           {
             "item": "시장",
@@ -6489,7 +6486,7 @@ window.TEAM2_DATA = {
           {
             "item": "S 수급",
             "status": "미충족",
-            "evidence": "최근 5일 거래량 2.28배(20일 평균 대비) · 오늘 거래대금 0.55배(상승일) · 상장주식 85M주(한국투자증권) · 유통주식은 확인 불가"
+            "evidence": "최근 5일 거래량 2.38배(20일 평균 대비) · 오늘 거래대금 0.55배(상승일) · 상장주식 85M주(한국투자증권) · 유통주식은 확인 불가"
           },
           {
             "item": "L 주도주",
@@ -6576,7 +6573,7 @@ window.TEAM2_DATA = {
       "epsNy": 48.8,
       "bbCenterBrk5d": false,
       "newHigh52": false,
-      "apiCalled": true,
+      "apiCalled": false,
       "siteRankPct6": 10.55,
       "fs": {
         "sale": [
@@ -6606,12 +6603,12 @@ window.TEAM2_DATA = {
         "m3": 0,
         "m6": 0
       },
-      "ma150Slope": -3.56,
+      "ma150Slope": -3.4,
       "ta": {
-        "price": 96.18,
+        "price": 95.97,
         "resistance": 97.56,
         "support": 93.08,
-        "contraction": 0.8,
+        "contraction": 0.79,
         "trend": "mixed"
       },
       "top2Gaps": {
@@ -7020,7 +7017,7 @@ window.TEAM2_DATA = {
       "nameKo": "트랜스메딕스 그룹",
       "nameEn": "TRANSMEDICS GROUP INC",
       "detail": {
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "nameKo": "트랜스메딕스 그룹",
         "nameEn": "TRANSMEDICS GROUP INC",
         "infomaxCode": "NAS:TMDX",
@@ -7317,20 +7314,20 @@ window.TEAM2_DATA = {
       "cnbc": [],
       "kis": {
         "ticker": "TMDX",
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "source": "한국투자증권 Open API",
-        "per": 26.37,
-        "pbr": 6.06,
+        "per": 26.31,
+        "pbr": 6.05,
         "eps": 3.65,
         "bps": 15.86,
         "shares": 34733900,
-        "marketCapM": 3341,
+        "marketCapM": 3333,
         "high52": 156,
         "high52Date": "2025-12-02",
         "low52": 60.105,
         "low52Date": "2026-05-13",
-        "last": 96.18,
-        "prevClose": 94.36,
+        "last": 95.97,
+        "prevClose": 96.18,
         "nameKo": "트랜스메딕스 그룹",
         "nameEn": "TRANSMEDICS GROUP INC",
         "listedOn": "2019-05-01",
@@ -7340,7 +7337,7 @@ window.TEAM2_DATA = {
       "estimates": {
         "ticker": "TMDX",
         "url": "https://finance.yahoo.com/quote/TMDX/analysis/",
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "source": "Yahoo Finance",
         "periods": [
           {
@@ -7588,45 +7585,45 @@ window.TEAM2_DATA = {
           ]
         },
         "nextEarnings": {
-          "date": "2026-11-05",
-          "upcoming": false,
+          "date": "2027-03-01",
+          "upcoming": true,
           "estimated": false
         }
       },
       "setup": {
         "state": "pre",
         "grade": "B",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "pivot": 98.78,
-        "stop": 92.71,
-        "adrPct": 6.32,
-        "distToPivotPct": -2.63,
-        "distToPivotAdr": -0.42,
-        "riskPerSharePct": 6.15,
-        "extensionAdr": 0.53,
+        "stop": 92.81,
+        "adrPct": 6.22,
+        "distToPivotPct": -2.84,
+        "distToPivotAdr": -0.46,
+        "riskPerSharePct": 6.04,
+        "extensionAdr": 0.42,
         "breakDate": null,
         "metrics": {
-          "baseBars": 14,
-          "baseWeeks": 2.8,
+          "baseBars": 15,
+          "baseWeeks": 3,
           "depthPct": 22.6,
           "priorMovePct": 52.8,
           "higherLows": 0,
-          "contraction": 0.8,
-          "closeRange10Adr": 1.8,
-          "surf10": 0.53,
-          "surf20": 1.6,
-          "slope20": 7.25,
+          "contraction": 0.79,
+          "closeRange10Adr": 1.9,
+          "surf10": 0.42,
+          "surf20": 1.35,
+          "slope20": 8.13,
           "baseLow": 76.5,
           "lastSwingLow": 83.89
         },
         "reasons": [
           "선행 상승 +53%",
-          "베이스 2.8주",
+          "베이스 3주",
           "깊이 22.6%",
           "✗ 저점 상승 0회",
-          "진폭 0.8배 · 10일 종가폭 1.8 ADR",
-          "10일선 +0.5 ADR · 20일선 +1.6 ADR",
-          "20일선 기울기 +7.25%"
+          "진폭 0.79배 · 10일 종가폭 1.9 ADR",
+          "10일선 +0.4 ADR · 20일선 +1.3 ADR",
+          "20일선 기울기 +8.13%"
         ]
       },
       "checks": {
@@ -7639,27 +7636,27 @@ window.TEAM2_DATA = {
           {
             "item": "횡보 길이",
             "status": "충족",
-            "evidence": "베이스 2.8주 · 기준 2~8주"
+            "evidence": "베이스 3주 · 기준 2~8주"
           },
           {
             "item": "저점 높아짐",
             "status": "미충족",
-            "evidence": "저점 상승 0회 · 진폭 0.8배(1 미만이면 좁아짐)"
+            "evidence": "저점 상승 0회 · 진폭 0.79배(1 미만이면 좁아짐)"
           },
           {
             "item": "깊이",
             "status": "충족",
-            "evidence": "베이스 깊이 22.6% · ADR 6.32%의 3.6배 · 선행 상승의 절반 26%"
+            "evidence": "베이스 깊이 22.6% · ADR 6.22%의 3.6배 · 선행 상승의 절반 26%"
           },
           {
             "item": "이평선 위",
             "status": "충족",
-            "evidence": "종가 96.18 · 20일선 86.43 · 50일선 81.45"
+            "evidence": "종가 95.97 · 20일선 87.93 · 50일선 81.64"
           },
           {
             "item": "거래량 마름",
             "status": "충족",
-            "evidence": "최근 5일 거래량 = 20일 평균의 0.68배 · 기준 0.7 이하"
+            "evidence": "최근 5일 거래량 = 20일 평균의 0.55배 · 기준 0.7 이하"
           },
           {
             "item": "돌파 거래량",
@@ -7669,17 +7666,17 @@ window.TEAM2_DATA = {
           {
             "item": "피벗 거리",
             "status": "충족",
-            "evidence": "피벗 98.78까지 -2.63% (-0.42 ADR) · 기준 1 ADR 이내"
+            "evidence": "피벗 98.78까지 -2.84% (-0.46 ADR) · 기준 1 ADR 이내"
           },
           {
             "item": "손절 폭",
             "status": "충족",
-            "evidence": "예비 손절 폭 6.15% · ADR 6.32%"
+            "evidence": "예비 손절 폭 6.04% · ADR 6.22%"
           },
           {
             "item": "10일선 이격",
             "status": "충족",
-            "evidence": "10일선 위 0.5 ADR · 기준 2 ADR 이하"
+            "evidence": "10일선 위 0.4 ADR · 기준 2 ADR 이하"
           },
           {
             "item": "시장",
@@ -7706,7 +7703,7 @@ window.TEAM2_DATA = {
           {
             "item": "S 수급",
             "status": "충족",
-            "evidence": "최근 5일 거래량 0.68배(20일 평균 대비) · 오늘 거래대금 0.42배(상승일) · 상장주식 35M주(한국투자증권) · 유통주식은 확인 불가"
+            "evidence": "최근 5일 거래량 0.55배(20일 평균 대비) · 오늘 거래대금 0.42배(상승일) · 상장주식 35M주(한국투자증권) · 유통주식은 확인 불가"
           },
           {
             "item": "L 주도주",
@@ -7794,7 +7791,7 @@ window.TEAM2_DATA = {
       "epsNy": -0.04,
       "bbCenterBrk5d": true,
       "newHigh52": false,
-      "apiCalled": true,
+      "apiCalled": false,
       "siteRankPct6": 0.36,
       "fs": {
         "sale": [
@@ -7824,9 +7821,9 @@ window.TEAM2_DATA = {
         "m3": 1,
         "m6": 25
       },
-      "ma150Slope": 7.58,
+      "ma150Slope": 7.69,
       "ta": {
-        "price": 184.43,
+        "price": 186.12,
         "resistance": null,
         "support": 146.94,
         "contraction": 1.28,
@@ -8530,6 +8527,13 @@ window.TEAM2_DATA = {
       },
       "cnbc": [
         {
+          "title": "Jim Cramer's top 10 things to watch in the stock market Monday",
+          "url": "https://www.cnbc.com/investingclub/2026/11/30/jim-cramers-top-10-things-to-watch-in-the-stock-market-monday.html",
+          "date": "2026-11-30",
+          "publisher": "CNBC",
+          "kind": "article"
+        },
+        {
           "title": "Cramer sizes up 6 retail stocks after earnings — names his 2 favorites",
           "url": "https://www.cnbc.com/2026/11/24/jim-cramer-retail-stocks-earnings.html",
           "date": "2026-11-24",
@@ -8551,6 +8555,13 @@ window.TEAM2_DATA = {
           "kind": "article"
         },
         {
+          "title": "Consumers are looking for the right time to buy, says Mastercard's Michelle Meyer",
+          "url": "https://www.cnbc.com/video/2026/11/30/consumers-are-looking-for-the-right-time-to-buy-says-mastercards-michelle-meyer.html",
+          "date": "2026-11-30",
+          "publisher": "CNBC",
+          "kind": "video"
+        },
+        {
           "title": "Black Friday discounts are real but rarer, says SW Retail Advisors' Stacey Widlitz",
           "url": "https://www.cnbc.com/video/2026/11/27/black-friday-discounts-are-real-but-rarer-says-sw-retail-advisors-stacey-widlitz.html",
           "date": "2026-11-27",
@@ -8570,38 +8581,24 @@ window.TEAM2_DATA = {
           "date": "2026-11-24",
           "publisher": "CNBC",
           "kind": "video"
-        },
-        {
-          "title": "TD Cowen's Jonna Kim talks what is behind the rebound in retail names",
-          "url": "https://www.cnbc.com/video/2026/11/24/td-cowens-jonna-kim-talks-what-is-behind-the-rebound-in-retail-names.html",
-          "date": "2026-11-24",
-          "publisher": "CNBC",
-          "kind": "video"
-        },
-        {
-          "title": "Why low quality clothing is so expensive",
-          "url": "https://www.cnbc.com/video/2026/11/20/why-low-quality-clothing-is-so-expensive.html",
-          "date": "2026-11-20",
-          "publisher": "CNBC",
-          "kind": "video"
         }
       ],
       "kis": {
         "ticker": "ANF",
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "source": "한국투자증권 Open API",
-        "per": 14.04,
-        "pbr": 5.78,
+        "per": 14.17,
+        "pbr": 5.83,
         "eps": 13.14,
         "bps": 31.92,
         "shares": 42434400,
-        "marketCapM": 7826,
-        "high52": 185.81,
-        "high52Date": "2026-11-27",
+        "marketCapM": 7898,
+        "high52": 190.71,
+        "high52Date": "2026-11-30",
         "low52": 69.68,
         "low52Date": "2026-05-20",
-        "last": 184.43,
-        "prevClose": 176.96,
+        "last": 186.12,
+        "prevClose": 184.43,
         "nameKo": "애버크롬비 앤드 피치",
         "nameEn": "ABERCROMBIE & FITCH CO",
         "listedOn": null,
@@ -8611,7 +8608,7 @@ window.TEAM2_DATA = {
       "estimates": {
         "ticker": "ANF",
         "url": "https://finance.yahoo.com/quote/ANF/analysis/",
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "source": "Yahoo Finance",
         "periods": [
           {
@@ -8624,7 +8621,7 @@ window.TEAM2_DATA = {
             "epsAnalysts": 6,
             "epsGrowth": 25.7,
             "epsCur": "USD",
-            "rev": 1793830440,
+            "rev": 1793930440,
             "revAnalysts": 10,
             "revYearAgo": 1669802000,
             "revGrowth": 7.4,
@@ -8640,10 +8637,10 @@ window.TEAM2_DATA = {
             "epsAnalysts": 5,
             "epsGrowth": 15.8,
             "epsCur": "USD",
-            "rev": 1179598170,
+            "rev": 1180764830,
             "revAnalysts": 6,
             "revYearAgo": 1113821000,
-            "revGrowth": 5.9,
+            "revGrowth": 6,
             "revCur": "USD"
           },
           {
@@ -8656,8 +8653,8 @@ window.TEAM2_DATA = {
             "epsAnalysts": 7,
             "epsGrowth": 30.3,
             "epsCur": "USD",
-            "rev": 5607550550,
-            "revAnalysts": 11,
+            "rev": 5607504670,
+            "revAnalysts": 12,
             "revYearAgo": 5266292000,
             "revGrowth": 6.5,
             "revCur": "USD"
@@ -8672,10 +8669,10 @@ window.TEAM2_DATA = {
             "epsAnalysts": 7,
             "epsGrowth": 0,
             "epsCur": "USD",
-            "rev": 5890028590,
+            "rev": 5897601320,
             "revAnalysts": 11,
-            "revYearAgo": 5607550550,
-            "revGrowth": 5,
+            "revYearAgo": 5607504670,
+            "revGrowth": 5.2,
             "revCur": "USD"
           }
         ],
@@ -8770,12 +8767,22 @@ window.TEAM2_DATA = {
         "beats": 4,
         "ratings": {
           "upgrades": 0,
-          "downgrades": 1,
+          "downgrades": 2,
           "initiations": 2,
-          "ptRaised": 7,
+          "ptRaised": 8,
           "ptLowered": 0,
-          "total": 10,
+          "total": 11,
           "recent": [
+            {
+              "date": "2026-11-30",
+              "firm": "Jefferies",
+              "action": "down",
+              "from": "Buy",
+              "to": "Hold",
+              "ptAction": "Raises",
+              "pt": 185,
+              "ptPrior": 175
+            },
             {
               "date": "2026-11-27",
               "firm": "Morgan Stanley",
@@ -8865,16 +8872,6 @@ window.TEAM2_DATA = {
               "ptAction": "Maintains",
               "pt": 175,
               "ptPrior": 175
-            },
-            {
-              "date": "2026-09-09",
-              "firm": "BMO Capital",
-              "action": "init",
-              "from": null,
-              "to": "Outperform",
-              "ptAction": "Announces",
-              "pt": 170,
-              "ptPrior": null
             }
           ]
         },
@@ -8887,9 +8884,9 @@ window.TEAM2_DATA = {
       "setup": {
         "state": "none",
         "grade": null,
-        "asOf": "2026-11-27",
-        "adrPct": 5.77,
-        "extensionAdr": 2.95,
+        "asOf": "2026-11-30",
+        "adrPct": 5.82,
+        "extensionAdr": 2.71,
         "breakDate": null,
         "metrics": null,
         "reasons": [
@@ -8921,12 +8918,12 @@ window.TEAM2_DATA = {
           {
             "item": "이평선 위",
             "status": "충족",
-            "evidence": "종가 184.43 · 20일선 155.18 · 50일선 150.1"
+            "evidence": "종가 186.12 · 20일선 156.26 · 50일선 151.11"
           },
           {
             "item": "거래량 마름",
             "status": "미충족",
-            "evidence": "최근 5일 거래량 = 20일 평균의 1.78배 · 기준 0.7 이하"
+            "evidence": "최근 5일 거래량 = 20일 평균의 1.83배 · 기준 0.7 이하"
           },
           {
             "item": "돌파 거래량",
@@ -8946,7 +8943,7 @@ window.TEAM2_DATA = {
           {
             "item": "10일선 이격",
             "status": "미충족",
-            "evidence": "10일선 위 3 ADR · 기준 2 ADR 이하"
+            "evidence": "10일선 위 2.7 ADR · 기준 2 ADR 이하"
           },
           {
             "item": "시장",
@@ -8973,7 +8970,7 @@ window.TEAM2_DATA = {
           {
             "item": "S 수급",
             "status": "미충족",
-            "evidence": "최근 5일 거래량 1.78배(20일 평균 대비) · 오늘 거래대금 1.27배(상승일) · 상장주식 42M주(한국투자증권) · 유통주식은 확인 불가"
+            "evidence": "최근 5일 거래량 1.83배(20일 평균 대비) · 오늘 거래대금 1.27배(상승일) · 상장주식 42M주(한국투자증권) · 유통주식은 확인 불가"
           },
           {
             "item": "L 주도주",
@@ -9062,7 +9059,7 @@ window.TEAM2_DATA = {
       "epsNy": null,
       "bbCenterBrk5d": false,
       "newHigh52": false,
-      "apiCalled": true,
+      "apiCalled": false,
       "siteRankPct6": 0.72,
       "fs": {
         "sale": [
@@ -9088,12 +9085,12 @@ window.TEAM2_DATA = {
         "m3": 1,
         "m6": 8
       },
-      "ma150Slope": 8.13,
+      "ma150Slope": 7.41,
       "ta": {
         "price": 154.87,
         "resistance": 155.86,
         "support": 116.99,
-        "contraction": 2.14,
+        "contraction": 2.2,
         "trend": "up"
       },
       "top2Gaps": {
@@ -9398,7 +9395,7 @@ window.TEAM2_DATA = {
       "nameKo": "메가 포춘",
       "nameEn": "MEGA FORTUNE COMPANY LIMITED",
       "detail": {
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "nameKo": "메가 포춘",
         "nameEn": "MEGA FORTUNE COMPANY LIMITED",
         "infomaxCode": "NAS:MGRT",
@@ -9459,7 +9456,7 @@ window.TEAM2_DATA = {
       "cnbc": [],
       "kis": {
         "ticker": "MGRT",
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "source": "한국투자증권 Open API",
         "per": 6534.6,
         "pbr": 1384,
@@ -9472,7 +9469,7 @@ window.TEAM2_DATA = {
         "low52": 4.04,
         "low52Date": "2025-12-15",
         "last": 154.87,
-        "prevClose": 133.89,
+        "prevClose": 154.87,
         "nameKo": "메가 포춘",
         "nameEn": "MEGA FORTUNE COMPANY LIMITED",
         "listedOn": "2025-07-16",
@@ -9482,7 +9479,7 @@ window.TEAM2_DATA = {
       "estimates": {
         "ticker": "MGRT",
         "url": "https://finance.yahoo.com/quote/MGRT/analysis/",
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "source": "Yahoo Finance",
         "periods": [
           {
@@ -9624,37 +9621,37 @@ window.TEAM2_DATA = {
       "setup": {
         "state": "pre",
         "grade": "C",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "pivot": 155.86,
-        "stop": 149.11,
-        "adrPct": 4.36,
+        "stop": 149.26,
+        "adrPct": 4.26,
         "distToPivotPct": -0.64,
         "distToPivotAdr": -0.15,
-        "riskPerSharePct": 4.33,
-        "extensionAdr": 3.12,
+        "riskPerSharePct": 4.23,
+        "extensionAdr": 2.63,
         "breakDate": null,
         "metrics": {
-          "baseBars": 7,
-          "baseWeeks": 1.4,
+          "baseBars": 8,
+          "baseWeeks": 1.6,
           "depthPct": 19.8,
           "priorMovePct": 68.3,
           "higherLows": 1,
-          "contraction": 2.14,
-          "closeRange10Adr": 5.5,
-          "surf10": 3.12,
-          "surf20": 4.25,
-          "slope20": 4.03,
+          "contraction": 2.2,
+          "closeRange10Adr": 4.2,
+          "surf10": 2.63,
+          "surf20": 4.07,
+          "slope20": 4.83,
           "baseLow": 125.03,
           "lastSwingLow": 125.03
         },
         "reasons": [
           "선행 상승 +68%",
-          "✗ 베이스 1.4주",
+          "✗ 베이스 1.6주",
           "깊이 19.8%",
           "저점 상승 1회",
-          "✗ 진폭 2.14배 · 10일 종가폭 5.5 ADR",
-          "✗ 10일선 +3.1 ADR · 20일선 +4.2 ADR",
-          "20일선 기울기 +4.03%"
+          "✗ 진폭 2.2배 · 10일 종가폭 4.2 ADR",
+          "✗ 10일선 +2.6 ADR · 20일선 +4.1 ADR",
+          "20일선 기울기 +4.83%"
         ]
       },
       "checks": {
@@ -9667,27 +9664,27 @@ window.TEAM2_DATA = {
           {
             "item": "횡보 길이",
             "status": "미충족",
-            "evidence": "베이스 1.4주 — 너무 짧음 · 기준 2~8주"
+            "evidence": "베이스 1.6주 — 너무 짧음 · 기준 2~8주"
           },
           {
             "item": "저점 높아짐",
             "status": "미충족",
-            "evidence": "저점 상승 1회 · 진폭 2.14배(1 미만이면 좁아짐)"
+            "evidence": "저점 상승 1회 · 진폭 2.2배(1 미만이면 좁아짐)"
           },
           {
             "item": "깊이",
             "status": "충족",
-            "evidence": "베이스 깊이 19.8% · ADR 4.36%의 4.5배 · 선행 상승의 절반 34%"
+            "evidence": "베이스 깊이 19.8% · ADR 4.26%의 4.6배 · 선행 상승의 절반 34%"
           },
           {
             "item": "이평선 위",
             "status": "충족",
-            "evidence": "종가 154.87 · 20일선 126.21 · 50일선 117.29"
+            "evidence": "종가 154.87 · 20일선 128.02 · 50일선 117.94"
           },
           {
             "item": "거래량 마름",
             "status": "충족",
-            "evidence": "최근 5일 거래량 = 20일 평균의 0.23배 · 기준 0.7 이하"
+            "evidence": "최근 5일 거래량 = 20일 평균의 0.16배 · 기준 0.7 이하"
           },
           {
             "item": "돌파 거래량",
@@ -9702,12 +9699,12 @@ window.TEAM2_DATA = {
           {
             "item": "손절 폭",
             "status": "충족",
-            "evidence": "예비 손절 폭 4.33% · ADR 4.36%"
+            "evidence": "예비 손절 폭 4.23% · ADR 4.26%"
           },
           {
             "item": "10일선 이격",
             "status": "미충족",
-            "evidence": "10일선 위 3.1 ADR — 이미 떠 있다 · 기준 2 ADR 이하"
+            "evidence": "10일선 위 2.6 ADR · 기준 2 ADR 이하"
           },
           {
             "item": "시장",
@@ -9734,7 +9731,7 @@ window.TEAM2_DATA = {
           {
             "item": "S 수급",
             "status": "충족",
-            "evidence": "최근 5일 거래량 0.23배(20일 평균 대비) · 오늘 거래대금 0.13배(상승일) · 상장주식 14M주(한국투자증권) · 유통주식은 확인 불가"
+            "evidence": "최근 5일 거래량 0.16배(20일 평균 대비) · 오늘 거래대금 0.13배(상승일) · 상장주식 14M주(한국투자증권) · 유통주식은 확인 불가"
           },
           {
             "item": "L 주도주",
@@ -9822,7 +9819,7 @@ window.TEAM2_DATA = {
       "epsNy": 120.14,
       "bbCenterBrk5d": false,
       "newHigh52": false,
-      "apiCalled": true,
+      "apiCalled": false,
       "siteRankPct6": 0.45,
       "fs": {
         "sale": [
@@ -9852,12 +9849,12 @@ window.TEAM2_DATA = {
         "m3": 13,
         "m6": 12
       },
-      "ma150Slope": 11.09,
+      "ma150Slope": 11.05,
       "ta": {
-        "price": 264.06,
+        "price": 262.21,
         "resistance": null,
         "support": 231.61,
-        "contraction": 0.73,
+        "contraction": 0.79,
         "trend": "up"
       },
       "top2Gaps": {
@@ -10408,20 +10405,20 @@ window.TEAM2_DATA = {
       "cnbc": [],
       "kis": {
         "ticker": "GKOS",
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "source": "한국투자증권 Open API",
-        "per": 89.67,
-        "pbr": 21.78,
+        "per": 89.04,
+        "pbr": 21.63,
         "eps": 2.94,
         "bps": 12.12,
         "shares": 59196900,
-        "marketCapM": 15632,
-        "high52": 265.175,
-        "high52Date": "2026-11-27",
+        "marketCapM": 15522,
+        "high52": 266.82,
+        "high52Date": "2026-11-30",
         "low52": 93.96,
         "low52Date": "2026-01-14",
-        "last": 264.06,
-        "prevClose": 259.9,
+        "last": 262.21,
+        "prevClose": 264.06,
         "nameKo": "글라우코스",
         "nameEn": "GLAUKOS CORPORATION",
         "listedOn": null,
@@ -10431,7 +10428,7 @@ window.TEAM2_DATA = {
       "estimates": {
         "ticker": "GKOS",
         "url": "https://finance.yahoo.com/quote/GKOS/analysis/",
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "source": "Yahoo Finance",
         "periods": [
           {
@@ -10701,20 +10698,20 @@ window.TEAM2_DATA = {
         "nextEarnings": {
           "date": "2027-02-16",
           "upcoming": true,
-          "estimated": true
+          "estimated": false
         }
       },
       "setup": {
         "state": "post",
         "grade": "A",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "pivot": 255.18,
         "stop": 240.67,
-        "adrPct": 4.93,
-        "distToPivotPct": 3.48,
-        "distToPivotAdr": 0.71,
+        "adrPct": 4.87,
+        "distToPivotPct": 2.75,
+        "distToPivotAdr": 0.57,
         "riskPerSharePct": 5.69,
-        "extensionAdr": 1.29,
+        "extensionAdr": 1.04,
         "breakDate": "2026-11-24",
         "metrics": {
           "baseBars": 17,
@@ -10760,12 +10757,12 @@ window.TEAM2_DATA = {
           {
             "item": "깊이",
             "status": "충족",
-            "evidence": "베이스 깊이 18.7% · ADR 4.93%의 3.8배 · 선행 상승의 절반 37%"
+            "evidence": "베이스 깊이 18.7% · ADR 4.87%의 3.8배 · 선행 상승의 절반 37%"
           },
           {
             "item": "이평선 위",
             "status": "충족",
-            "evidence": "종가 264.06 · 20일선 242.07 · 50일선 198.21"
+            "evidence": "종가 262.21 · 20일선 243.3 · 50일선 200.17"
           },
           {
             "item": "거래량 마름",
@@ -10785,12 +10782,12 @@ window.TEAM2_DATA = {
           {
             "item": "손절 폭",
             "status": "미충족",
-            "evidence": "예비 손절 폭 5.69% · ADR 4.93%"
+            "evidence": "예비 손절 폭 5.69% · ADR 4.87%"
           },
           {
             "item": "10일선 이격",
             "status": "충족",
-            "evidence": "10일선 위 1.3 ADR · 기준 2 ADR 이하"
+            "evidence": "10일선 위 1 ADR · 기준 2 ADR 이하"
           },
           {
             "item": "시장",
@@ -10904,7 +10901,7 @@ window.TEAM2_DATA = {
       "epsNy": 148.48,
       "bbCenterBrk5d": false,
       "newHigh52": false,
-      "apiCalled": true,
+      "apiCalled": false,
       "siteRankPct6": 30.66,
       "fs": {
         "sale": [
@@ -10934,12 +10931,12 @@ window.TEAM2_DATA = {
         "m3": 0,
         "m6": 0
       },
-      "ma150Slope": -8.45,
+      "ma150Slope": -8.12,
       "ta": {
-        "price": 153.87,
+        "price": 150.23,
         "resistance": 159.29,
         "support": 143.97,
-        "contraction": 0.95,
+        "contraction": 0.88,
         "trend": "mixed"
       },
       "top2Gaps": {
@@ -11335,7 +11332,7 @@ window.TEAM2_DATA = {
       "nameKo": "차터 커뮤니케이션스",
       "nameEn": "CHARTER COMMUNICATIONS INC",
       "detail": {
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "nameKo": "차터 커뮤니케이션스",
         "nameEn": "CHARTER COMMUNICATIONS INC",
         "infomaxCode": "NAS:CHTR",
@@ -11639,20 +11636,20 @@ window.TEAM2_DATA = {
       ],
       "kis": {
         "ticker": "CHTR",
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "source": "한국투자증권 Open API",
-        "per": 15.93,
-        "pbr": 1.81,
+        "per": 15.55,
+        "pbr": 1.76,
         "eps": 9.66,
         "bps": 85.17,
         "shares": 160611000,
-        "marketCapM": 24713,
+        "marketCapM": 24129,
         "high52": 254.11,
         "high52Date": "2026-04-23",
         "low52": 101.11,
         "low52Date": "2026-10-26",
-        "last": 153.87,
-        "prevClose": 147.27,
+        "last": 150.23,
+        "prevClose": 153.87,
         "nameKo": "차터 커뮤니케이션스",
         "nameEn": "CHARTER COMMUNICATIONS INC",
         "listedOn": null,
@@ -11662,7 +11659,7 @@ window.TEAM2_DATA = {
       "estimates": {
         "ticker": "CHTR",
         "url": "https://finance.yahoo.com/quote/CHTR/analysis/",
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "source": "Yahoo Finance",
         "periods": [
           {
@@ -11723,8 +11720,8 @@ window.TEAM2_DATA = {
             "epsAnalysts": 9,
             "epsGrowth": 148.5,
             "epsCur": "USD",
-            "rev": 64593456730,
-            "revAnalysts": 18,
+            "rev": 64551116900,
+            "revAnalysts": 19,
             "revYearAgo": 58491184010,
             "revGrowth": 10.4,
             "revCur": "USD"
@@ -11902,20 +11899,20 @@ window.TEAM2_DATA = {
         "nextEarnings": {
           "date": "2027-01-29",
           "upcoming": true,
-          "estimated": false
+          "estimated": true
         }
       },
       "setup": {
         "state": "post",
         "grade": "A",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "pivot": 142.6,
         "stop": 135.16,
-        "adrPct": 6.03,
-        "distToPivotPct": 7.9,
-        "distToPivotAdr": 1.31,
+        "adrPct": 6.07,
+        "distToPivotPct": 5.35,
+        "distToPivotAdr": 0.88,
         "riskPerSharePct": 5.22,
-        "extensionAdr": 1.69,
+        "extensionAdr": 1.19,
         "breakDate": "2026-11-25",
         "metrics": {
           "baseBars": 10,
@@ -11961,17 +11958,17 @@ window.TEAM2_DATA = {
           {
             "item": "깊이",
             "status": "충족",
-            "evidence": "베이스 깊이 17.5% · ADR 6.03%의 2.9배 · 선행 상승의 절반 21%"
+            "evidence": "베이스 깊이 17.5% · ADR 6.07%의 2.9배 · 선행 상승의 절반 21%"
           },
           {
             "item": "이평선 위",
             "status": "충족",
-            "evidence": "종가 153.87 · 20일선 130.55 · 50일선 118.39"
+            "evidence": "종가 150.23 · 20일선 132.49 · 50일선 118.83"
           },
           {
             "item": "거래량 마름",
             "status": "미충족",
-            "evidence": "최근 5일 거래량 = 20일 평균의 0.95배 (보통) · 기준 0.7 이하"
+            "evidence": "최근 5일 거래량 = 20일 평균의 1.28배 · 기준 0.7 이하"
           },
           {
             "item": "돌파 거래량",
@@ -11986,12 +11983,12 @@ window.TEAM2_DATA = {
           {
             "item": "손절 폭",
             "status": "충족",
-            "evidence": "예비 손절 폭 5.22% · ADR 6.03%"
+            "evidence": "예비 손절 폭 5.22% · ADR 6.07%"
           },
           {
             "item": "10일선 이격",
             "status": "충족",
-            "evidence": "10일선 위 1.7 ADR · 기준 2 ADR 이하"
+            "evidence": "10일선 위 1.2 ADR · 기준 2 ADR 이하"
           },
           {
             "item": "시장",
@@ -12018,7 +12015,7 @@ window.TEAM2_DATA = {
           {
             "item": "S 수급",
             "status": "미충족",
-            "evidence": "최근 5일 거래량 0.95배(20일 평균 대비) · 오늘 거래대금 1.01배(상승일) · 상장주식 161M주(한국투자증권) · 유통주식은 확인 불가"
+            "evidence": "최근 5일 거래량 1.28배(20일 평균 대비) · 오늘 거래대금 1.01배(상승일) · 상장주식 161M주(한국투자증권) · 유통주식은 확인 불가"
           },
           {
             "item": "L 주도주",
@@ -12105,7 +12102,7 @@ window.TEAM2_DATA = {
       "epsNy": 7.48,
       "bbCenterBrk5d": true,
       "newHigh52": false,
-      "apiCalled": true,
+      "apiCalled": false,
       "siteRankPct6": 0.54,
       "fs": {
         "sale": [
@@ -12135,12 +12132,12 @@ window.TEAM2_DATA = {
         "m3": 0,
         "m6": 21
       },
-      "ma150Slope": 7.91,
+      "ma150Slope": 7.89,
       "ta": {
-        "price": 112.98,
+        "price": 115.72,
         "resistance": 118.29,
-        "support": 109.68,
-        "contraction": 0.84,
+        "support": 112.42,
+        "contraction": 0.81,
         "trend": "up"
       },
       "top2Gaps": {
@@ -13039,20 +13036,20 @@ window.TEAM2_DATA = {
       ],
       "kis": {
         "ticker": "ELF",
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "source": "한국투자증권 Open API",
-        "per": 78.83,
-        "pbr": 5.45,
+        "per": 80.74,
+        "pbr": 5.58,
         "eps": 1.43,
         "bps": 20.74,
         "shares": 59147600,
-        "marketCapM": 6682,
+        "marketCapM": 6845,
         "high52": 123.13,
         "high52Date": "2026-11-05",
         "low52": 48.82,
         "low52Date": "2026-06-05",
-        "last": 112.98,
-        "prevClose": 108.93,
+        "last": 115.72,
+        "prevClose": 112.98,
         "nameKo": "엘프 뷰티",
         "nameEn": "E L F BEAUTY INC",
         "listedOn": "2016-09-22",
@@ -13062,7 +13059,7 @@ window.TEAM2_DATA = {
       "estimates": {
         "ticker": "ELF",
         "url": "https://finance.yahoo.com/quote/ELF/analysis/",
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "source": "Yahoo Finance",
         "periods": [
           {
@@ -13338,37 +13335,37 @@ window.TEAM2_DATA = {
       "setup": {
         "state": "pre",
         "grade": "C",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "pivot": 123.13,
-        "stop": 117.03,
-        "adrPct": 5.4,
-        "distToPivotPct": -8.24,
-        "distToPivotAdr": -1.53,
-        "riskPerSharePct": 4.96,
-        "extensionAdr": 0.34,
+        "stop": 116.72,
+        "adrPct": 5.54,
+        "distToPivotPct": -6.02,
+        "distToPivotAdr": -1.09,
+        "riskPerSharePct": 5.21,
+        "extensionAdr": 0.79,
         "breakDate": null,
         "metrics": {
-          "baseBars": 34,
-          "baseWeeks": 6.8,
+          "baseBars": 35,
+          "baseWeeks": 7,
           "depthPct": 18.7,
           "priorMovePct": 70.6,
           "higherLows": 0,
-          "contraction": 0.84,
-          "closeRange10Adr": 2.4,
-          "surf10": 0.34,
-          "surf20": 0.06,
-          "slope20": -1.21,
+          "contraction": 0.81,
+          "closeRange10Adr": 1.9,
+          "surf10": 0.79,
+          "surf20": 0.45,
+          "slope20": -0.56,
           "baseLow": 100.16,
           "lastSwingLow": 105.36
         },
         "reasons": [
           "선행 상승 +71%",
-          "베이스 6.8주",
+          "베이스 7주",
           "깊이 18.7%",
           "✗ 저점 상승 0회",
-          "진폭 0.84배 · 10일 종가폭 2.4 ADR",
-          "10일선 +0.3 ADR · 20일선 +0.1 ADR",
-          "✗ 20일선 기울기 -1.21%"
+          "진폭 0.81배 · 10일 종가폭 1.9 ADR",
+          "10일선 +0.8 ADR · 20일선 +0.5 ADR",
+          "✗ 20일선 기울기 -0.56%"
         ]
       },
       "checks": {
@@ -13381,27 +13378,27 @@ window.TEAM2_DATA = {
           {
             "item": "횡보 길이",
             "status": "충족",
-            "evidence": "베이스 6.8주 · 기준 2~8주"
+            "evidence": "베이스 7주 · 기준 2~8주"
           },
           {
             "item": "저점 높아짐",
             "status": "미충족",
-            "evidence": "저점 상승 0회 · 진폭 0.84배(1 미만이면 좁아짐)"
+            "evidence": "저점 상승 0회 · 진폭 0.81배(1 미만이면 좁아짐)"
           },
           {
             "item": "깊이",
             "status": "충족",
-            "evidence": "베이스 깊이 18.7% · ADR 5.4%의 3.5배 · 선행 상승의 절반 35%"
+            "evidence": "베이스 깊이 18.7% · ADR 5.54%의 3.4배 · 선행 상승의 절반 35%"
           },
           {
             "item": "이평선 위",
             "status": "충족",
-            "evidence": "종가 112.98 · 20일선 112.61 · 50일선 109.42"
+            "evidence": "종가 115.72 · 20일선 112.82 · 50일선 109.81"
           },
           {
             "item": "거래량 마름",
             "status": "미충족",
-            "evidence": "최근 5일 거래량 = 20일 평균의 0.87배 (보통) · 기준 0.7 이하"
+            "evidence": "최근 5일 거래량 = 20일 평균의 0.81배 (보통) · 기준 0.7 이하"
           },
           {
             "item": "돌파 거래량",
@@ -13411,17 +13408,17 @@ window.TEAM2_DATA = {
           {
             "item": "피벗 거리",
             "status": "미충족",
-            "evidence": "피벗 123.13까지 -8.24% (-1.53 ADR) · 기준 1 ADR 이내"
+            "evidence": "피벗 123.13까지 -6.02% (-1.09 ADR) · 기준 1 ADR 이내"
           },
           {
             "item": "손절 폭",
             "status": "충족",
-            "evidence": "예비 손절 폭 4.96% · ADR 5.4%"
+            "evidence": "예비 손절 폭 5.21% · ADR 5.54%"
           },
           {
             "item": "10일선 이격",
             "status": "충족",
-            "evidence": "10일선 위 0.3 ADR · 기준 2 ADR 이하"
+            "evidence": "10일선 위 0.8 ADR · 기준 2 ADR 이하"
           },
           {
             "item": "시장",
@@ -13448,7 +13445,7 @@ window.TEAM2_DATA = {
           {
             "item": "S 수급",
             "status": "미충족",
-            "evidence": "최근 5일 거래량 0.87배(20일 평균 대비) · 오늘 거래대금 0.4배(상승일) · 상장주식 59M주(한국투자증권) · 유통주식은 확인 불가"
+            "evidence": "최근 5일 거래량 0.81배(20일 평균 대비) · 오늘 거래대금 0.4배(상승일) · 상장주식 59M주(한국투자증권) · 유통주식은 확인 불가"
           },
           {
             "item": "L 주도주",
@@ -13535,7 +13532,7 @@ window.TEAM2_DATA = {
       "epsNy": 118.27,
       "bbCenterBrk5d": false,
       "newHigh52": false,
-      "apiCalled": true,
+      "apiCalled": false,
       "siteRankPct6": 82.96,
       "fs": {
         "sale": [
@@ -13565,12 +13562,12 @@ window.TEAM2_DATA = {
         "m3": 0,
         "m6": 0
       },
-      "ma150Slope": -15.69,
+      "ma150Slope": -15.74,
       "ta": {
-        "price": 144.54,
+        "price": 141.5,
         "resistance": 147.55,
         "support": 140.44,
-        "contraction": 1.16,
+        "contraction": 1.19,
         "trend": "mixed"
       },
       "top2Gaps": {
@@ -13952,7 +13949,7 @@ window.TEAM2_DATA = {
       "nameKo": "에이비스 버짓 그룹",
       "nameEn": "AVIS BUDGET GROUP INC",
       "detail": {
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "nameKo": "에이비스 버짓 그룹",
         "nameEn": "AVIS BUDGET GROUP INC",
         "infomaxCode": "NAS:CAR",
@@ -14245,20 +14242,20 @@ window.TEAM2_DATA = {
       "cnbc": [],
       "kis": {
         "ticker": "CAR",
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "source": "한국투자증권 Open API",
-        "per": 6.25,
+        "per": 6.12,
         "pbr": 0,
         "eps": 23.12,
         "bps": 0,
         "shares": 35337800,
-        "marketCapM": 5108,
+        "marketCapM": 5000,
         "high52": 847.6999,
         "high52Date": "2026-04-22",
         "low52": 85.96,
         "low52Date": "2026-02-24",
-        "last": 144.54,
-        "prevClose": 141.82,
+        "last": 141.5,
+        "prevClose": 144.54,
         "nameKo": "에이비스 버짓 그룹",
         "nameEn": "AVIS BUDGET GROUP INC",
         "listedOn": null,
@@ -14268,7 +14265,7 @@ window.TEAM2_DATA = {
       "estimates": {
         "ticker": "CAR",
         "url": "https://finance.yahoo.com/quote/CAR/analysis/",
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "source": "Yahoo Finance",
         "periods": [
           {
@@ -14281,10 +14278,10 @@ window.TEAM2_DATA = {
             "epsAnalysts": 3,
             "epsGrowth": 122.2,
             "epsCur": "USD",
-            "rev": 2703492750,
-            "revAnalysts": 4,
+            "rev": 2693042780,
+            "revAnalysts": 5,
             "revYearAgo": 2664000000,
-            "revGrowth": 1.5,
+            "revGrowth": 1.1,
             "revCur": "USD"
           },
           {
@@ -14313,10 +14310,10 @@ window.TEAM2_DATA = {
             "epsAnalysts": 5,
             "epsGrowth": 110.5,
             "epsCur": "USD",
-            "rev": 11662022630,
-            "revAnalysts": 5,
+            "rev": 11645500690,
+            "revAnalysts": 6,
             "revYearAgo": 11652000000,
-            "revGrowth": 0.1,
+            "revGrowth": -0.1,
             "revCur": "USD"
           },
           {
@@ -14331,8 +14328,8 @@ window.TEAM2_DATA = {
             "epsCur": "USD",
             "rev": 11824258120,
             "revAnalysts": 7,
-            "revYearAgo": 11662022630,
-            "revGrowth": 1.4,
+            "revYearAgo": 11645500690,
+            "revGrowth": 1.5,
             "revCur": "USD"
           }
         ],
@@ -14342,7 +14339,7 @@ window.TEAM2_DATA = {
             "endDate": "2026-12-31",
             "cur": "USD",
             "now": 4.71,
-            "d7": 546.1,
+            "d7": 0,
             "d30": 546.1,
             "d90": 538.5,
             "ago90": -1.07,
@@ -14370,7 +14367,7 @@ window.TEAM2_DATA = {
             "endDate": "2026-12-31",
             "cur": "USD",
             "now": 2.65,
-            "d7": 103.6,
+            "d7": 0,
             "d30": 103.6,
             "d90": 222.9,
             "ago90": 0.82,
@@ -14384,7 +14381,7 @@ window.TEAM2_DATA = {
             "endDate": "2027-12-31",
             "cur": "USD",
             "now": 5.77,
-            "d7": -8,
+            "d7": 0,
             "d30": -8,
             "d90": -8.2,
             "ago90": 6.29,
@@ -14504,9 +14501,9 @@ window.TEAM2_DATA = {
       "setup": {
         "state": "none",
         "grade": null,
-        "asOf": "2026-11-27",
-        "adrPct": 6.4,
-        "extensionAdr": 1.75,
+        "asOf": "2026-11-30",
+        "adrPct": 6.64,
+        "extensionAdr": 1.23,
         "breakDate": null,
         "metrics": null,
         "reasons": [
@@ -14538,12 +14535,12 @@ window.TEAM2_DATA = {
           {
             "item": "이평선 위",
             "status": "충족",
-            "evidence": "종가 144.54 · 20일선 123.81 · 50일선 113.42"
+            "evidence": "종가 141.5 · 20일선 125.49 · 50일선 113.9"
           },
           {
             "item": "거래량 마름",
             "status": "미충족",
-            "evidence": "최근 5일 거래량 = 20일 평균의 1.02배 · 기준 0.7 이하"
+            "evidence": "최근 5일 거래량 = 20일 평균의 1.07배 · 기준 0.7 이하"
           },
           {
             "item": "돌파 거래량",
@@ -14563,7 +14560,7 @@ window.TEAM2_DATA = {
           {
             "item": "10일선 이격",
             "status": "충족",
-            "evidence": "10일선 위 1.8 ADR · 기준 2 ADR 이하"
+            "evidence": "10일선 위 1.2 ADR · 기준 2 ADR 이하"
           },
           {
             "item": "시장",
@@ -14590,7 +14587,7 @@ window.TEAM2_DATA = {
           {
             "item": "S 수급",
             "status": "미충족",
-            "evidence": "최근 5일 거래량 1.02배(20일 평균 대비) · 오늘 거래대금 0.76배(상승일) · 상장주식 35M주(한국투자증권) · 유통주식은 확인 불가"
+            "evidence": "최근 5일 거래량 1.07배(20일 평균 대비) · 오늘 거래대금 0.76배(상승일) · 상장주식 35M주(한국투자증권) · 유통주식은 확인 불가"
           },
           {
             "item": "L 주도주",
@@ -14677,7 +14674,7 @@ window.TEAM2_DATA = {
       "epsNy": 36.73,
       "bbCenterBrk5d": false,
       "newHigh52": false,
-      "apiCalled": true,
+      "apiCalled": false,
       "siteRankPct6": 0.63,
       "fs": {
         "sale": [
@@ -14707,12 +14704,12 @@ window.TEAM2_DATA = {
         "m3": 0,
         "m6": 12
       },
-      "ma150Slope": 10.18,
+      "ma150Slope": 10.26,
       "ta": {
-        "price": 103.22,
+        "price": 102.2,
         "resistance": null,
-        "support": 87.3,
-        "contraction": 0.67,
+        "support": 92.68,
+        "contraction": 0.8,
         "trend": "up"
       },
       "top2Gaps": {
@@ -15396,20 +15393,20 @@ window.TEAM2_DATA = {
       "cnbc": [],
       "kis": {
         "ticker": "KNSA",
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "source": "한국투자증권 Open API",
-        "per": 78.76,
-        "pbr": 11.41,
+        "per": 77.97,
+        "pbr": 11.29,
         "eps": 1.31,
         "bps": 9.05,
         "shares": 48837000,
-        "marketCapM": 5041,
-        "high52": 103.65,
-        "high52Date": "2026-11-27",
+        "marketCapM": 4991,
+        "high52": 105,
+        "high52Date": "2026-11-30",
         "low52": 37.02,
         "low52Date": "2026-01-15",
-        "last": 103.225,
-        "prevClose": 100.985,
+        "last": 102.2,
+        "prevClose": 103.225,
         "nameKo": "키닉사 파머슈티컬스 인터내셔널",
         "nameEn": "KINIKSA PHARMACEUTICALS INTERNATION",
         "listedOn": "2018-05-23",
@@ -15419,7 +15416,7 @@ window.TEAM2_DATA = {
       "estimates": {
         "ticker": "KNSA",
         "url": "https://finance.yahoo.com/quote/KNSA/analysis/",
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "source": "Yahoo Finance",
         "periods": [
           {
@@ -15464,7 +15461,7 @@ window.TEAM2_DATA = {
             "epsAnalysts": 4,
             "epsGrowth": 96,
             "epsCur": "USD",
-            "rev": 1048882180,
+            "rev": 1048878390,
             "revAnalysts": 7,
             "revYearAgo": 677564000,
             "revGrowth": 54.8,
@@ -15480,9 +15477,9 @@ window.TEAM2_DATA = {
             "epsAnalysts": 4,
             "epsGrowth": 36.7,
             "epsCur": "USD",
-            "rev": 1353476440,
+            "rev": 1353428040,
             "revAnalysts": 7,
-            "revYearAgo": 1048882180,
+            "revYearAgo": 1048878390,
             "revGrowth": 29,
             "revCur": "USD"
           }
@@ -15522,7 +15519,7 @@ window.TEAM2_DATA = {
             "cur": "USD",
             "now": 1.47,
             "d7": -0.2,
-            "d30": -5.8,
+            "d30": -1.7,
             "d90": 27,
             "ago90": 1.16,
             "up7": 1,
@@ -15536,7 +15533,7 @@ window.TEAM2_DATA = {
             "cur": "USD",
             "now": 2.01,
             "d7": -1.7,
-            "d30": -7.3,
+            "d30": -7.9,
             "d90": 24.3,
             "ago90": 1.62,
             "up7": 2,
@@ -15639,15 +15636,15 @@ window.TEAM2_DATA = {
         "nextEarnings": {
           "date": "2027-02-23",
           "upcoming": true,
-          "estimated": false
+          "estimated": true
         }
       },
       "setup": {
         "state": "none",
         "grade": null,
-        "asOf": "2026-11-27",
-        "adrPct": 4.45,
-        "extensionAdr": 1.27,
+        "asOf": "2026-11-30",
+        "adrPct": 4.28,
+        "extensionAdr": 0.97,
         "breakDate": null,
         "metrics": null,
         "reasons": [
@@ -15679,12 +15676,12 @@ window.TEAM2_DATA = {
           {
             "item": "이평선 위",
             "status": "충족",
-            "evidence": "종가 103.22 · 20일선 95.71 · 50일선 85.83"
+            "evidence": "종가 102.2 · 20일선 96.21 · 50일선 86.33"
           },
           {
             "item": "거래량 마름",
             "status": "미충족",
-            "evidence": "최근 5일 거래량 = 20일 평균의 0.86배 (보통) · 기준 0.7 이하"
+            "evidence": "최근 5일 거래량 = 20일 평균의 0.92배 (보통) · 기준 0.7 이하"
           },
           {
             "item": "돌파 거래량",
@@ -15704,7 +15701,7 @@ window.TEAM2_DATA = {
           {
             "item": "10일선 이격",
             "status": "충족",
-            "evidence": "10일선 위 1.3 ADR · 기준 2 ADR 이하"
+            "evidence": "10일선 위 1 ADR · 기준 2 ADR 이하"
           },
           {
             "item": "시장",
@@ -15731,7 +15728,7 @@ window.TEAM2_DATA = {
           {
             "item": "S 수급",
             "status": "미충족",
-            "evidence": "최근 5일 거래량 0.86배(20일 평균 대비) · 오늘 거래대금 0.47배(상승일) · 상장주식 49M주(한국투자증권) · 유통주식은 확인 불가"
+            "evidence": "최근 5일 거래량 0.92배(20일 평균 대비) · 오늘 거래대금 0.47배(상승일) · 상장주식 49M주(한국투자증권) · 유통주식은 확인 불가"
           },
           {
             "item": "L 주도주",
@@ -15818,7 +15815,7 @@ window.TEAM2_DATA = {
       "epsNy": 59.57,
       "bbCenterBrk5d": false,
       "newHigh52": false,
-      "apiCalled": true,
+      "apiCalled": false,
       "siteRankPct6": 31.92,
       "fs": {
         "sale": [
@@ -15848,12 +15845,12 @@ window.TEAM2_DATA = {
         "m3": 0,
         "m6": 0
       },
-      "ma150Slope": 0.99,
+      "ma150Slope": 1.18,
       "ta": {
-        "price": 95.08,
-        "resistance": 95.72,
+        "price": 95.65,
+        "resistance": 96.89,
         "support": 90.71,
-        "contraction": 1.09,
+        "contraction": 1.12,
         "trend": "mixed"
       },
       "top2Gaps": {
@@ -16261,7 +16258,7 @@ window.TEAM2_DATA = {
       "nameKo": "얼리전트 트래블",
       "nameEn": "ALLEGIANT TRAVEL COMPANY",
       "detail": {
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "nameKo": "얼리전트 트래블",
         "nameEn": "ALLEGIANT TRAVEL COMPANY",
         "infomaxCode": "NAS:ALGT",
@@ -16559,20 +16556,20 @@ window.TEAM2_DATA = {
       "cnbc": [],
       "kis": {
         "ticker": "ALGT",
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "source": "한국투자증권 Open API",
-        "per": 29.18,
-        "pbr": 1.47,
+        "per": 29.35,
+        "pbr": 1.48,
         "eps": 3.26,
         "bps": 64.62,
         "shares": 27307500,
-        "marketCapM": 2596,
+        "marketCapM": 2612,
         "high52": 123.63,
         "high52Date": "2026-07-02",
         "low52": 65.12,
         "low52Date": "2026-10-20",
-        "last": 95.08,
-        "prevClose": 91.77,
+        "last": 95.65,
+        "prevClose": 95.08,
         "nameKo": "얼리전트 트래블",
         "nameEn": "ALLEGIANT TRAVEL COMPANY",
         "listedOn": null,
@@ -16582,7 +16579,7 @@ window.TEAM2_DATA = {
       "estimates": {
         "ticker": "ALGT",
         "url": "https://finance.yahoo.com/quote/ALGT/analysis/",
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "source": "Yahoo Finance",
         "periods": [
           {
@@ -16818,37 +16815,37 @@ window.TEAM2_DATA = {
       "setup": {
         "state": "pre",
         "grade": "A",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "pivot": 98.7,
-        "stop": 92.93,
-        "adrPct": 6.07,
-        "distToPivotPct": -3.67,
-        "distToPivotAdr": -0.6,
-        "riskPerSharePct": 5.85,
-        "extensionAdr": 0.18,
+        "stop": 92.92,
+        "adrPct": 6.05,
+        "distToPivotPct": -3.09,
+        "distToPivotAdr": -0.51,
+        "riskPerSharePct": 5.86,
+        "extensionAdr": 0.22,
         "breakDate": null,
         "metrics": {
-          "baseBars": 15,
-          "baseWeeks": 3,
+          "baseBars": 16,
+          "baseWeeks": 3.2,
           "depthPct": 16.3,
           "priorMovePct": 51.6,
           "higherLows": 1,
-          "contraction": 1.09,
+          "contraction": 1.12,
           "closeRange10Adr": 1.1,
-          "surf10": 0.18,
-          "surf20": 0.84,
-          "slope20": 6.84,
+          "surf10": 0.22,
+          "surf20": 0.73,
+          "slope20": 6.79,
           "baseLow": 82.66,
           "lastSwingLow": 89.01
         },
         "reasons": [
           "선행 상승 +52%",
-          "베이스 3주",
+          "베이스 3.2주",
           "깊이 16.3%",
           "저점 상승 1회",
-          "진폭 1.09배 · 10일 종가폭 1.1 ADR",
-          "10일선 +0.2 ADR · 20일선 +0.8 ADR",
-          "20일선 기울기 +6.84%"
+          "진폭 1.12배 · 10일 종가폭 1.1 ADR",
+          "10일선 +0.2 ADR · 20일선 +0.7 ADR",
+          "20일선 기울기 +6.79%"
         ]
       },
       "checks": {
@@ -16861,22 +16858,22 @@ window.TEAM2_DATA = {
           {
             "item": "횡보 길이",
             "status": "충족",
-            "evidence": "베이스 3주 · 기준 2~8주"
+            "evidence": "베이스 3.2주 · 기준 2~8주"
           },
           {
             "item": "저점 높아짐",
             "status": "미충족",
-            "evidence": "저점 상승 1회 · 진폭 1.09배(1 미만이면 좁아짐)"
+            "evidence": "저점 상승 1회 · 진폭 1.12배(1 미만이면 좁아짐)"
           },
           {
             "item": "깊이",
             "status": "충족",
-            "evidence": "베이스 깊이 16.3% · ADR 6.07%의 2.7배 · 선행 상승의 절반 26%"
+            "evidence": "베이스 깊이 16.3% · ADR 6.05%의 2.7배 · 선행 상승의 절반 26%"
           },
           {
             "item": "이평선 위",
             "status": "충족",
-            "evidence": "종가 95.08 · 20일선 90.23 · 50일선 80.48"
+            "evidence": "종가 95.65 · 20일선 91.44 · 50일선 80.83"
           },
           {
             "item": "거래량 마름",
@@ -16891,12 +16888,12 @@ window.TEAM2_DATA = {
           {
             "item": "피벗 거리",
             "status": "충족",
-            "evidence": "피벗 98.7까지 -3.67% (-0.6 ADR) · 기준 1 ADR 이내"
+            "evidence": "피벗 98.7까지 -3.09% (-0.51 ADR) · 기준 1 ADR 이내"
           },
           {
             "item": "손절 폭",
             "status": "충족",
-            "evidence": "예비 손절 폭 5.85% · ADR 6.07%"
+            "evidence": "예비 손절 폭 5.86% · ADR 6.05%"
           },
           {
             "item": "10일선 이격",
@@ -17016,7 +17013,7 @@ window.TEAM2_DATA = {
       "epsNy": 7.8,
       "bbCenterBrk5d": false,
       "newHigh52": false,
-      "apiCalled": true,
+      "apiCalled": false,
       "siteRankPct6": 2.25,
       "fs": {
         "sale": [
@@ -17046,12 +17043,12 @@ window.TEAM2_DATA = {
         "m3": 21,
         "m6": 0
       },
-      "ma150Slope": 3.21,
+      "ma150Slope": 3.47,
       "ta": {
-        "price": 163.83,
+        "price": 164.06,
         "resistance": 165.27,
         "support": 162.46,
-        "contraction": 0.76,
+        "contraction": 0.74,
         "trend": "up"
       },
       "top2Gaps": {
@@ -17502,7 +17499,7 @@ window.TEAM2_DATA = {
       "nameKo": "이팸 시스템스",
       "nameEn": "EPAM SYS INC",
       "detail": {
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "nameKo": "이팸 시스템스",
         "nameEn": "EPAM SYS INC",
         "infomaxCode": "NYS:EPAM",
@@ -17802,20 +17799,20 @@ window.TEAM2_DATA = {
       "cnbc": [],
       "kis": {
         "ticker": "EPAM",
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "source": "한국투자증권 Open API",
-        "per": 20.48,
+        "per": 20.5,
         "pbr": 2.32,
         "eps": 8,
         "bps": 70.64,
         "shares": 51023300,
-        "marketCapM": 8359,
+        "marketCapM": 8371,
         "high52": 222.53,
         "high52Date": "2026-01-15",
         "low52": 73.055,
         "low52Date": "2026-06-22",
-        "last": 163.83,
-        "prevClose": 164.63,
+        "last": 164.06,
+        "prevClose": 163.83,
         "nameKo": "이팸 시스템스",
         "nameEn": "EPAM SYS INC",
         "listedOn": null,
@@ -17825,7 +17822,7 @@ window.TEAM2_DATA = {
       "estimates": {
         "ticker": "EPAM",
         "url": "https://finance.yahoo.com/quote/EPAM/analysis/",
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "source": "Yahoo Finance",
         "periods": [
           {
@@ -18095,43 +18092,43 @@ window.TEAM2_DATA = {
         "nextEarnings": {
           "date": "2027-02-18",
           "upcoming": true,
-          "estimated": true
+          "estimated": false
         }
       },
       "setup": {
         "state": "pre",
         "grade": "B",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "pivot": 168.56,
-        "stop": 161.42,
-        "adrPct": 4.36,
-        "distToPivotPct": -2.81,
-        "distToPivotAdr": -0.64,
-        "riskPerSharePct": 4.24,
-        "extensionAdr": 0.75,
+        "stop": 161.46,
+        "adrPct": 4.33,
+        "distToPivotPct": -2.67,
+        "distToPivotAdr": -0.62,
+        "riskPerSharePct": 4.21,
+        "extensionAdr": 0.78,
         "breakDate": null,
         "metrics": {
-          "baseBars": 15,
-          "baseWeeks": 3,
+          "baseBars": 16,
+          "baseWeeks": 3.2,
           "depthPct": 11.1,
           "priorMovePct": 75.1,
           "higherLows": 0,
-          "contraction": 0.76,
+          "contraction": 0.74,
           "closeRange10Adr": 2,
-          "surf10": 0.75,
-          "surf20": 1.12,
-          "slope20": 4.1,
+          "surf10": 0.78,
+          "surf20": 0.99,
+          "slope20": 4.29,
           "baseLow": 149.89,
           "lastSwingLow": 149.89
         },
         "reasons": [
           "선행 상승 +75%",
-          "베이스 3주",
+          "베이스 3.2주",
           "깊이 11.1%",
           "✗ 저점 상승 0회",
-          "진폭 0.76배 · 10일 종가폭 2 ADR",
-          "10일선 +0.8 ADR · 20일선 +1.1 ADR",
-          "20일선 기울기 +4.1%"
+          "진폭 0.74배 · 10일 종가폭 2 ADR",
+          "10일선 +0.8 ADR · 20일선 +1 ADR",
+          "20일선 기울기 +4.29%"
         ]
       },
       "checks": {
@@ -18144,27 +18141,27 @@ window.TEAM2_DATA = {
           {
             "item": "횡보 길이",
             "status": "충족",
-            "evidence": "베이스 3주 · 기준 2~8주"
+            "evidence": "베이스 3.2주 · 기준 2~8주"
           },
           {
             "item": "저점 높아짐",
             "status": "미충족",
-            "evidence": "저점 상승 0회 · 진폭 0.76배(1 미만이면 좁아짐)"
+            "evidence": "저점 상승 0회 · 진폭 0.74배(1 미만이면 좁아짐)"
           },
           {
             "item": "깊이",
             "status": "충족",
-            "evidence": "베이스 깊이 11.1% · ADR 4.36%의 2.5배 · 선행 상승의 절반 38%"
+            "evidence": "베이스 깊이 11.1% · ADR 4.33%의 2.6배 · 선행 상승의 절반 38%"
           },
           {
             "item": "이평선 위",
             "status": "충족",
-            "evidence": "종가 163.83 · 20일선 155.85 · 50일선 133.56"
+            "evidence": "종가 164.06 · 20일선 157.03 · 50일선 134.56"
           },
           {
             "item": "거래량 마름",
             "status": "충족",
-            "evidence": "최근 5일 거래량 = 20일 평균의 0.65배 · 기준 0.7 이하"
+            "evidence": "최근 5일 거래량 = 20일 평균의 0.62배 · 기준 0.7 이하"
           },
           {
             "item": "돌파 거래량",
@@ -18174,12 +18171,12 @@ window.TEAM2_DATA = {
           {
             "item": "피벗 거리",
             "status": "충족",
-            "evidence": "피벗 168.56까지 -2.81% (-0.64 ADR) · 기준 1 ADR 이내"
+            "evidence": "피벗 168.56까지 -2.67% (-0.62 ADR) · 기준 1 ADR 이내"
           },
           {
             "item": "손절 폭",
             "status": "충족",
-            "evidence": "예비 손절 폭 4.24% · ADR 4.36%"
+            "evidence": "예비 손절 폭 4.21% · ADR 4.33%"
           },
           {
             "item": "10일선 이격",
@@ -18211,7 +18208,7 @@ window.TEAM2_DATA = {
           {
             "item": "S 수급",
             "status": "충족",
-            "evidence": "최근 5일 거래량 0.65배(20일 평균 대비) · 오늘 거래대금 0.24배 · 상장주식 51M주(한국투자증권) · 유통주식은 확인 불가"
+            "evidence": "최근 5일 거래량 0.62배(20일 평균 대비) · 오늘 거래대금 0.24배 · 상장주식 51M주(한국투자증권) · 유통주식은 확인 불가"
           },
           {
             "item": "L 주도주",
@@ -18248,7 +18245,7 @@ window.TEAM2_DATA = {
           "pct": 99.23354373309287
         },
         "m6": {
-          "v": 0.18710356022209462,
+          "v": 0.18710344282741617,
           "pct": 58.746618575293056
         }
       },
@@ -18298,7 +18295,7 @@ window.TEAM2_DATA = {
       "epsNy": 20.91,
       "bbCenterBrk5d": false,
       "newHigh52": false,
-      "apiCalled": true,
+      "apiCalled": false,
       "siteRankPct6": 41.3,
       "fs": {
         "sale": [
@@ -18328,12 +18325,12 @@ window.TEAM2_DATA = {
         "m3": 20,
         "m6": 0
       },
-      "ma150Slope": -1.74,
+      "ma150Slope": -1.79,
       "ta": {
-        "price": 156.75,
-        "resistance": 162.38,
+        "price": 162.94,
+        "resistance": 172.74,
         "support": 142.24,
-        "contraction": 1.09,
+        "contraction": 1.12,
         "trend": "mixed"
       },
       "top2Gaps": {
@@ -18350,7 +18347,7 @@ window.TEAM2_DATA = {
       "wrs": {
         "m1": 0.1628,
         "m3": 0.1428,
-        "m6": 0.2038,
+        "m6": 0.2039,
         "rankPct6": 39.1,
         "count": 14
       },
@@ -19071,13 +19068,6 @@ window.TEAM2_DATA = {
       },
       "cnbc": [
         {
-          "title": "Monday's biggest analyst calls: SpaceX, Nvidia, Tesla, Applied Materials, Circle, GE Vernova",
-          "url": "https://www.cnbc.com/2026/08/03/mondays-wall-street-analyst-calls-include-spacex.html",
-          "date": "2026-08-03",
-          "publisher": "CNBC",
-          "kind": "article"
-        },
-        {
           "title": "Off the Charts: Investing opportunities in restaurant stocks",
           "url": "https://www.cnbc.com/investingclub/video/2026/11/11/off-the-charts-investing-opportunities-in-restaurant-stocks.html",
           "date": "2026-11-11",
@@ -19087,20 +19077,20 @@ window.TEAM2_DATA = {
       ],
       "kis": {
         "ticker": "WING",
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "source": "한국투자증권 Open API",
-        "per": 36.74,
+        "per": 38.19,
         "pbr": 0,
         "eps": 4.27,
         "bps": 0,
         "shares": 27053100,
-        "marketCapM": 4241,
+        "marketCapM": 4408,
         "high52": 300.5373,
         "high52Date": "2026-02-18",
         "low52": 95.6215,
         "low52Date": "2026-09-25",
-        "last": 156.75,
-        "prevClose": 148.82,
+        "last": 162.94,
+        "prevClose": 156.75,
         "nameKo": "윙스톱",
         "nameEn": "WINGSTOP INC",
         "listedOn": null,
@@ -19110,7 +19100,7 @@ window.TEAM2_DATA = {
       "estimates": {
         "ticker": "WING",
         "url": "https://finance.yahoo.com/quote/WING/analysis/",
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "source": "Yahoo Finance",
         "periods": [
           {
@@ -19380,43 +19370,43 @@ window.TEAM2_DATA = {
         "nextEarnings": {
           "date": "2027-02-17",
           "upcoming": true,
-          "estimated": false
+          "estimated": true
         }
       },
       "setup": {
         "state": "pre",
-        "grade": "C",
-        "asOf": "2026-11-27",
+        "grade": "B",
+        "asOf": "2026-11-30",
         "pivot": 179.09,
-        "stop": 169.17,
-        "adrPct": 6.33,
-        "distToPivotPct": -12.47,
-        "distToPivotAdr": -1.97,
-        "riskPerSharePct": 5.54,
-        "extensionAdr": 0.4,
+        "stop": 168.55,
+        "adrPct": 6.47,
+        "distToPivotPct": -9.02,
+        "distToPivotAdr": -1.39,
+        "riskPerSharePct": 5.88,
+        "extensionAdr": 0.93,
         "breakDate": null,
         "metrics": {
-          "baseBars": 18,
-          "baseWeeks": 3.6,
+          "baseBars": 19,
+          "baseWeeks": 3.8,
           "depthPct": 21.1,
           "priorMovePct": 86.9,
           "higherLows": 0,
-          "contraction": 1.09,
-          "closeRange10Adr": 1.3,
-          "surf10": 0.4,
-          "surf20": -0.18,
-          "slope20": 3.53,
+          "contraction": 1.12,
+          "closeRange10Adr": 1.6,
+          "surf10": 0.93,
+          "surf20": 0.35,
+          "slope20": 2.88,
           "baseLow": 141.3,
           "lastSwingLow": 141.3
         },
         "reasons": [
           "선행 상승 +87%",
-          "베이스 3.6주",
+          "베이스 3.8주",
           "깊이 21.1%",
           "✗ 저점 상승 0회",
-          "진폭 1.09배 · 10일 종가폭 1.3 ADR",
-          "✗ 10일선 +0.4 ADR · 20일선 -0.2 ADR",
-          "20일선 기울기 +3.53%"
+          "진폭 1.12배 · 10일 종가폭 1.6 ADR",
+          "10일선 +0.9 ADR · 20일선 +0.4 ADR",
+          "20일선 기울기 +2.88%"
         ]
       },
       "checks": {
@@ -19429,27 +19419,27 @@ window.TEAM2_DATA = {
           {
             "item": "횡보 길이",
             "status": "충족",
-            "evidence": "베이스 3.6주 · 기준 2~8주"
+            "evidence": "베이스 3.8주 · 기준 2~8주"
           },
           {
             "item": "저점 높아짐",
             "status": "미충족",
-            "evidence": "저점 상승 0회 · 진폭 1.09배(1 미만이면 좁아짐)"
+            "evidence": "저점 상승 0회 · 진폭 1.12배(1 미만이면 좁아짐)"
           },
           {
             "item": "깊이",
             "status": "충족",
-            "evidence": "베이스 깊이 21.1% · ADR 6.33%의 3.3배 · 선행 상승의 절반 43%"
+            "evidence": "베이스 깊이 21.1% · ADR 6.47%의 3.3배 · 선행 상승의 절반 43%"
           },
           {
             "item": "이평선 위",
-            "status": "미충족",
-            "evidence": "종가 156.75 · 20일선 158.57 · 50일선 133.49"
+            "status": "충족",
+            "evidence": "종가 162.94 · 20일선 159.23 · 50일선 134.67"
           },
           {
             "item": "거래량 마름",
-            "status": "충족",
-            "evidence": "최근 5일 거래량 = 20일 평균의 0.59배 · 기준 0.7 이하"
+            "status": "미충족",
+            "evidence": "최근 5일 거래량 = 20일 평균의 0.7배 (보통) · 기준 0.7 이하"
           },
           {
             "item": "돌파 거래량",
@@ -19459,17 +19449,17 @@ window.TEAM2_DATA = {
           {
             "item": "피벗 거리",
             "status": "미충족",
-            "evidence": "피벗 179.09까지 -12.47% (-1.97 ADR) · 기준 1 ADR 이내"
+            "evidence": "피벗 179.09까지 -9.02% (-1.39 ADR) · 기준 1 ADR 이내"
           },
           {
             "item": "손절 폭",
             "status": "충족",
-            "evidence": "예비 손절 폭 5.54% · ADR 6.33%"
+            "evidence": "예비 손절 폭 5.88% · ADR 6.47%"
           },
           {
             "item": "10일선 이격",
             "status": "충족",
-            "evidence": "10일선 위 0.4 ADR · 기준 2 ADR 이하"
+            "evidence": "10일선 위 0.9 ADR · 기준 2 ADR 이하"
           },
           {
             "item": "시장",
@@ -19495,8 +19485,8 @@ window.TEAM2_DATA = {
           },
           {
             "item": "S 수급",
-            "status": "충족",
-            "evidence": "최근 5일 거래량 0.59배(20일 평균 대비) · 오늘 거래대금 0.42배(상승일) · 상장주식 27M주(한국투자증권) · 유통주식은 확인 불가"
+            "status": "미충족",
+            "evidence": "최근 5일 거래량 0.7배(20일 평균 대비) · 오늘 거래대금 0.42배(상승일) · 상장주식 27M주(한국투자증권) · 유통주식은 확인 불가"
           },
           {
             "item": "L 주도주",
@@ -19583,7 +19573,7 @@ window.TEAM2_DATA = {
       "epsNy": -55.48,
       "bbCenterBrk5d": true,
       "newHigh52": false,
-      "apiCalled": true,
+      "apiCalled": false,
       "siteRankPct6": 0.81,
       "fs": {
         "sale": [
@@ -19613,12 +19603,12 @@ window.TEAM2_DATA = {
         "m3": 0,
         "m6": 12
       },
-      "ma150Slope": 7.27,
+      "ma150Slope": 7,
       "ta": {
-        "price": 81.12,
+        "price": 83.38,
         "resistance": 87.31,
         "support": 78.5,
-        "contraction": 0.68,
+        "contraction": 0.67,
         "trend": "mixed"
       },
       "top2Gaps": {
@@ -20169,20 +20159,20 @@ window.TEAM2_DATA = {
       ],
       "kis": {
         "ticker": "ECO",
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "source": "한국투자증권 Open API",
-        "per": 4.6,
-        "pbr": 3.26,
+        "per": 4.72,
+        "pbr": 3.35,
         "eps": 17.65,
         "bps": 24.9,
         "shares": 39044655,
-        "marketCapM": 3167,
+        "marketCapM": 3256,
         "high52": 94.097,
         "high52Date": "2026-10-29",
         "low52": 24.9664,
         "low52Date": "2026-01-02",
-        "last": 81.12,
-        "prevClose": 81.59,
+        "last": 83.38,
+        "prevClose": 81.12,
         "nameKo": "오케아니스 에코 탱커스",
         "nameEn": "OKEANIS ECO TANKERS CORP",
         "listedOn": "2023-12-11",
@@ -20192,7 +20182,7 @@ window.TEAM2_DATA = {
       "estimates": {
         "ticker": "ECO",
         "url": "https://finance.yahoo.com/quote/ECO/analysis/",
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "source": "Yahoo Finance",
         "periods": [
           {
@@ -20375,43 +20365,43 @@ window.TEAM2_DATA = {
         "nextEarnings": {
           "date": "2027-02-17",
           "upcoming": true,
-          "estimated": false
+          "estimated": true
         }
       },
       "setup": {
         "state": "pre",
         "grade": "C",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "pivot": 102.56,
-        "stop": 98.79,
-        "adrPct": 4.65,
-        "distToPivotPct": -20.9,
-        "distToPivotAdr": -4.5,
-        "riskPerSharePct": 3.68,
-        "extensionAdr": -0.52,
+        "stop": 98.69,
+        "adrPct": 4.64,
+        "distToPivotPct": -18.7,
+        "distToPivotAdr": -4.03,
+        "riskPerSharePct": 3.77,
+        "extensionAdr": 0.22,
         "breakDate": null,
         "metrics": {
-          "baseBars": 21,
-          "baseWeeks": 4.2,
+          "baseBars": 25,
+          "baseWeeks": 5,
           "depthPct": 23.8,
-          "priorMovePct": 73.2,
+          "priorMovePct": 77.6,
           "higherLows": 0,
-          "contraction": 0.68,
-          "closeRange10Adr": 2.7,
-          "surf10": -0.52,
-          "surf20": -1.07,
-          "slope20": -4.42,
+          "contraction": 0.67,
+          "closeRange10Adr": 1.6,
+          "surf10": 0.22,
+          "surf20": -0.23,
+          "slope20": -4.9,
           "baseLow": 78.13,
           "lastSwingLow": 78.13
         },
         "reasons": [
-          "선행 상승 +73%",
-          "베이스 4.2주",
+          "선행 상승 +78%",
+          "베이스 5주",
           "깊이 23.8%",
           "✗ 저점 상승 0회",
-          "진폭 0.68배 · 10일 종가폭 2.7 ADR",
-          "✗ 10일선 -0.5 ADR · 20일선 -1.1 ADR",
-          "✗ 20일선 기울기 -4.42%"
+          "진폭 0.67배 · 10일 종가폭 1.6 ADR",
+          "✗ 10일선 +0.2 ADR · 20일선 -0.2 ADR",
+          "✗ 20일선 기울기 -4.9%"
         ]
       },
       "checks": {
@@ -20419,32 +20409,32 @@ window.TEAM2_DATA = {
           {
             "item": "선행 상승",
             "status": "충족",
-            "evidence": "선행 상승 73% · 기준 30%↑"
+            "evidence": "선행 상승 78% · 기준 30%↑"
           },
           {
             "item": "횡보 길이",
             "status": "충족",
-            "evidence": "베이스 4.2주 · 기준 2~8주"
+            "evidence": "베이스 5주 · 기준 2~8주"
           },
           {
             "item": "저점 높아짐",
             "status": "미충족",
-            "evidence": "저점 상승 0회 · 진폭 0.68배(1 미만이면 좁아짐)"
+            "evidence": "저점 상승 0회 · 진폭 0.67배(1 미만이면 좁아짐)"
           },
           {
             "item": "깊이",
             "status": "충족",
-            "evidence": "베이스 깊이 23.8% · ADR 4.65%의 5.1배 · 선행 상승의 절반 37%"
+            "evidence": "베이스 깊이 23.8% · ADR 4.64%의 5.1배 · 선행 상승의 절반 39%"
           },
           {
             "item": "이평선 위",
             "status": "미충족",
-            "evidence": "종가 81.12 · 20일선 85.17 · 50일선 87.26 — 50일선 아래(원문: 사지 않음)"
+            "evidence": "종가 83.38 · 20일선 84.27 · 50일선 87.23 — 50일선 아래(원문: 사지 않음)"
           },
           {
             "item": "거래량 마름",
             "status": "충족",
-            "evidence": "최근 5일 거래량 = 20일 평균의 0.68배 · 기준 0.7 이하"
+            "evidence": "최근 5일 거래량 = 20일 평균의 0.65배 · 기준 0.7 이하"
           },
           {
             "item": "돌파 거래량",
@@ -20454,17 +20444,17 @@ window.TEAM2_DATA = {
           {
             "item": "피벗 거리",
             "status": "미충족",
-            "evidence": "피벗 102.56까지 -20.9% (-4.5 ADR) · 기준 1 ADR 이내"
+            "evidence": "피벗 102.56까지 -18.7% (-4.03 ADR) · 기준 1 ADR 이내"
           },
           {
             "item": "손절 폭",
             "status": "충족",
-            "evidence": "예비 손절 폭 3.68% · ADR 4.65%"
+            "evidence": "예비 손절 폭 3.77% · ADR 4.64%"
           },
           {
             "item": "10일선 이격",
             "status": "충족",
-            "evidence": "10일선 위 -0.5 ADR · 기준 2 ADR 이하"
+            "evidence": "10일선 위 0.2 ADR · 기준 2 ADR 이하"
           },
           {
             "item": "시장",
@@ -20491,7 +20481,7 @@ window.TEAM2_DATA = {
           {
             "item": "S 수급",
             "status": "충족",
-            "evidence": "최근 5일 거래량 0.68배(20일 평균 대비) · 오늘 거래대금 0.33배 · 상장주식 39M주(한국투자증권) · 유통주식은 확인 불가"
+            "evidence": "최근 5일 거래량 0.65배(20일 평균 대비) · 오늘 거래대금 0.33배 · 상장주식 39M주(한국투자증권) · 유통주식은 확인 불가"
           },
           {
             "item": "L 주도주",
@@ -20578,7 +20568,7 @@ window.TEAM2_DATA = {
       "epsNy": -73.7,
       "bbCenterBrk5d": false,
       "newHigh52": false,
-      "apiCalled": true,
+      "apiCalled": false,
       "siteRankPct6": 7.3,
       "fs": {
         "sale": [
@@ -20608,12 +20598,12 @@ window.TEAM2_DATA = {
         "m3": 0,
         "m6": 0
       },
-      "ma150Slope": 3.41,
+      "ma150Slope": 3.52,
       "ta": {
-        "price": 120.23,
-        "resistance": 122.2,
+        "price": 117.8,
+        "resistance": 119.75,
         "support": 106.58,
-        "contraction": 0.96,
+        "contraction": 0.84,
         "trend": "up"
       },
       "top2Gaps": {
@@ -20990,7 +20980,7 @@ window.TEAM2_DATA = {
       "nameKo": "리듬 파머슈티컬스",
       "nameEn": "RHYTHM PHARMACEUTICALS INC",
       "detail": {
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "nameKo": "리듬 파머슈티컬스",
         "nameEn": "RHYTHM PHARMACEUTICALS INC",
         "infomaxCode": "NAS:RYTM",
@@ -21294,20 +21284,20 @@ window.TEAM2_DATA = {
       "cnbc": [],
       "kis": {
         "ticker": "RYTM",
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "source": "한국투자증권 Open API",
-        "per": 41.28,
-        "pbr": 94.74,
+        "per": 40.44,
+        "pbr": 92.82,
         "eps": 2.91,
         "bps": 1.27,
         "shares": 69330900,
-        "marketCapM": 8336,
+        "marketCapM": 8167,
         "high52": 122.2,
         "high52Date": "2025-12-11",
         "low52": 74.5,
         "low52Date": "2026-03-30",
-        "last": 120.23,
-        "prevClose": 119.36,
+        "last": 117.8,
+        "prevClose": 120.23,
         "nameKo": "리듬 파머슈티컬스",
         "nameEn": "RHYTHM PHARMACEUTICALS INC",
         "listedOn": "2017-10-04",
@@ -21317,7 +21307,7 @@ window.TEAM2_DATA = {
       "estimates": {
         "ticker": "RYTM",
         "url": "https://finance.yahoo.com/quote/RYTM/analysis/",
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "source": "Yahoo Finance",
         "periods": [
           {
@@ -21575,17 +21565,17 @@ window.TEAM2_DATA = {
           ]
         },
         "nextEarnings": {
-          "date": "2026-11-03",
-          "upcoming": false,
-          "estimated": false
+          "date": "2027-02-25",
+          "upcoming": true,
+          "estimated": true
         }
       },
       "setup": {
         "state": "none",
         "grade": null,
-        "asOf": "2026-11-27",
-        "adrPct": 6.83,
-        "extensionAdr": 0.54,
+        "asOf": "2026-11-30",
+        "adrPct": 6.87,
+        "extensionAdr": 0.21,
         "breakDate": null,
         "metrics": null,
         "reasons": [
@@ -21617,12 +21607,12 @@ window.TEAM2_DATA = {
           {
             "item": "이평선 위",
             "status": "충족",
-            "evidence": "종가 120.23 · 20일선 110.42 · 50일선 99.57"
+            "evidence": "종가 117.8 · 20일선 111.68 · 50일선 99.97"
           },
           {
             "item": "거래량 마름",
             "status": "충족",
-            "evidence": "최근 5일 거래량 = 20일 평균의 0.55배 · 기준 0.7 이하"
+            "evidence": "최근 5일 거래량 = 20일 평균의 0.5배 · 기준 0.7 이하"
           },
           {
             "item": "돌파 거래량",
@@ -21642,7 +21632,7 @@ window.TEAM2_DATA = {
           {
             "item": "10일선 이격",
             "status": "충족",
-            "evidence": "10일선 위 0.5 ADR · 기준 2 ADR 이하"
+            "evidence": "10일선 위 0.2 ADR · 기준 2 ADR 이하"
           },
           {
             "item": "시장",
@@ -21669,7 +21659,7 @@ window.TEAM2_DATA = {
           {
             "item": "S 수급",
             "status": "충족",
-            "evidence": "최근 5일 거래량 0.55배(20일 평균 대비) · 오늘 거래대금 0.24배(상승일) · 상장주식 69M주(한국투자증권) · 유통주식은 확인 불가"
+            "evidence": "최근 5일 거래량 0.5배(20일 평균 대비) · 오늘 거래대금 0.24배(상승일) · 상장주식 69M주(한국투자증권) · 유통주식은 확인 불가"
           },
           {
             "item": "L 주도주",
@@ -21757,7 +21747,7 @@ window.TEAM2_DATA = {
       "epsNy": 14.47,
       "bbCenterBrk5d": true,
       "newHigh52": false,
-      "apiCalled": true,
+      "apiCalled": false,
       "siteRankPct6": 1.17,
       "fs": {
         "sale": [
@@ -21787,12 +21777,12 @@ window.TEAM2_DATA = {
         "m3": 3,
         "m6": 5
       },
-      "ma150Slope": 6.13,
+      "ma150Slope": 6.19,
       "ta": {
-        "price": 239.49,
-        "resistance": 249.64,
+        "price": 260.46,
+        "resistance": 267.87,
         "support": 237.77,
-        "contraction": 1.24,
+        "contraction": 1.38,
         "trend": "up"
       },
       "top2Gaps": {
@@ -22598,20 +22588,20 @@ window.TEAM2_DATA = {
       ],
       "kis": {
         "ticker": "ZS",
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "source": "한국투자증권 Open API",
-        "per": 488.56,
-        "pbr": 15.03,
+        "per": 531.33,
+        "pbr": 16.35,
         "eps": 0.49,
         "bps": 15.93,
         "shares": 164128000,
-        "marketCapM": 39307,
+        "marketCapM": 42749,
         "high52": 267.8706,
         "high52Date": "2026-10-27",
         "low52": 114.625,
         "low52Date": "2026-04-10",
-        "last": 239.49,
-        "prevClose": 230.86,
+        "last": 260.46,
+        "prevClose": 239.49,
         "nameKo": "지스케일러",
         "nameEn": "ZSCALER INC",
         "listedOn": "2018-03-15",
@@ -22621,7 +22611,7 @@ window.TEAM2_DATA = {
       "estimates": {
         "ticker": "ZS",
         "url": "https://finance.yahoo.com/quote/ZS/analysis/",
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "source": "Yahoo Finance",
         "periods": [
           {
@@ -22631,7 +22621,7 @@ window.TEAM2_DATA = {
             "epsLow": 1.09,
             "epsHigh": 1.33,
             "epsYearAgo": 1.01,
-            "epsAnalysts": 39,
+            "epsAnalysts": 38,
             "epsGrowth": 18.6,
             "epsCur": "USD",
             "rev": 961353600,
@@ -22647,8 +22637,8 @@ window.TEAM2_DATA = {
             "epsLow": 1.1,
             "epsHigh": 1.36,
             "epsYearAgo": 1.08,
-            "epsAnalysts": 39,
-            "epsGrowth": 14.6,
+            "epsAnalysts": 38,
+            "epsGrowth": 14.7,
             "epsCur": "USD",
             "rev": 995662310,
             "revAnalysts": 39,
@@ -22663,11 +22653,11 @@ window.TEAM2_DATA = {
             "epsLow": 4.57,
             "epsHigh": 5.41,
             "epsYearAgo": 4.21,
-            "epsAnalysts": 43,
+            "epsAnalysts": 42,
             "epsGrowth": 18,
             "epsCur": "USD",
-            "rev": 3945109310,
-            "revAnalysts": 44,
+            "rev": 3944884660,
+            "revAnalysts": 45,
             "revYearAgo": 3352523000,
             "revGrowth": 17.7,
             "revCur": "USD"
@@ -22679,12 +22669,12 @@ window.TEAM2_DATA = {
             "epsLow": 4.68,
             "epsHigh": 6.74,
             "epsYearAgo": 4.97,
-            "epsAnalysts": 42,
+            "epsAnalysts": 41,
             "epsGrowth": 14.5,
             "epsCur": "USD",
-            "rev": 4596607130,
-            "revAnalysts": 41,
-            "revYearAgo": 3945109310,
+            "rev": 4595854580,
+            "revAnalysts": 42,
+            "revYearAgo": 3944884660,
             "revGrowth": 16.5,
             "revCur": "USD"
           }
@@ -22695,7 +22685,7 @@ window.TEAM2_DATA = {
             "endDate": "2027-01-31",
             "cur": "USD",
             "now": 1.2,
-            "d7": 1.1,
+            "d7": 1.2,
             "d30": 1.1,
             "d90": 7.6,
             "ago90": 1.11,
@@ -22709,9 +22699,9 @@ window.TEAM2_DATA = {
             "endDate": "2027-04-30",
             "cur": "USD",
             "now": 1.24,
-            "d7": 0.4,
+            "d7": 0.7,
             "d30": 0.4,
-            "d90": 7.1,
+            "d90": 7.2,
             "ago90": 1.16,
             "up7": 2,
             "up30": 1,
@@ -22723,7 +22713,7 @@ window.TEAM2_DATA = {
             "endDate": "2027-07-31",
             "cur": "USD",
             "now": 4.97,
-            "d7": 1.2,
+            "d7": 1.4,
             "d30": 1.2,
             "d90": 8,
             "ago90": 4.6,
@@ -22738,8 +22728,8 @@ window.TEAM2_DATA = {
             "cur": "USD",
             "now": 5.69,
             "d7": 1,
-            "d30": 1.1,
-            "d90": 4.9,
+            "d30": 1.2,
+            "d90": 5,
             "ago90": 5.42,
             "up7": 11,
             "up30": 12,
@@ -22889,45 +22879,45 @@ window.TEAM2_DATA = {
           ]
         },
         "nextEarnings": {
-          "date": "2026-11-23",
-          "upcoming": false,
-          "estimated": false
+          "date": "2027-02-25",
+          "upcoming": true,
+          "estimated": true
         }
       },
       "setup": {
         "state": "pre",
         "grade": "C",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "pivot": 267.87,
-        "stop": 252.47,
-        "adrPct": 6.43,
-        "distToPivotPct": -10.6,
-        "distToPivotAdr": -1.65,
-        "riskPerSharePct": 5.75,
-        "extensionAdr": 1.93,
+        "stop": 251.14,
+        "adrPct": 6.42,
+        "distToPivotPct": -2.77,
+        "distToPivotAdr": -0.43,
+        "riskPerSharePct": 6.25,
+        "extensionAdr": 2.62,
         "breakDate": null,
         "metrics": {
-          "baseBars": 26,
-          "baseWeeks": 5.2,
+          "baseBars": 27,
+          "baseWeeks": 5.4,
           "depthPct": 32.6,
           "priorMovePct": 87.7,
           "higherLows": 0,
-          "contraction": 1.24,
-          "closeRange10Adr": 3.5,
-          "surf10": 1.93,
-          "surf20": 1.94,
-          "slope20": -3.53,
+          "contraction": 1.38,
+          "closeRange10Adr": 4.5,
+          "surf10": 2.62,
+          "surf20": 2.97,
+          "slope20": -1.64,
           "baseLow": 180.47,
           "lastSwingLow": 180.47
         },
         "reasons": [
           "선행 상승 +88%",
-          "베이스 5.2주",
+          "베이스 5.4주",
           "✗ 깊이 32.6%",
           "✗ 저점 상승 0회",
-          "✗ 진폭 1.24배 · 10일 종가폭 3.5 ADR",
-          "✗ 10일선 +1.9 ADR · 20일선 +1.9 ADR",
-          "✗ 20일선 기울기 -3.53%"
+          "✗ 진폭 1.38배 · 10일 종가폭 4.5 ADR",
+          "✗ 10일선 +2.6 ADR · 20일선 +3 ADR",
+          "✗ 20일선 기울기 -1.64%"
         ]
       },
       "checks": {
@@ -22940,22 +22930,22 @@ window.TEAM2_DATA = {
           {
             "item": "횡보 길이",
             "status": "충족",
-            "evidence": "베이스 5.2주 · 기준 2~8주"
+            "evidence": "베이스 5.4주 · 기준 2~8주"
           },
           {
             "item": "저점 높아짐",
             "status": "미충족",
-            "evidence": "저점 상승 0회 · 진폭 1.24배(1 미만이면 좁아짐)"
+            "evidence": "저점 상승 0회 · 진폭 1.38배(1 미만이면 좁아짐)"
           },
           {
             "item": "깊이",
             "status": "충족",
-            "evidence": "베이스 깊이 32.6% · ADR 6.43%의 5.1배 · 선행 상승의 절반 44%"
+            "evidence": "베이스 깊이 32.6% · ADR 6.42%의 5.1배 · 선행 상승의 절반 44%"
           },
           {
             "item": "이평선 위",
             "status": "충족",
-            "evidence": "종가 239.49 · 20일선 209.59 · 50일선 215.55"
+            "evidence": "종가 260.46 · 20일선 210.72 · 50일선 216.82"
           },
           {
             "item": "거래량 마름",
@@ -22969,18 +22959,18 @@ window.TEAM2_DATA = {
           },
           {
             "item": "피벗 거리",
-            "status": "미충족",
-            "evidence": "피벗 267.87까지 -10.6% (-1.65 ADR) · 기준 1 ADR 이내"
+            "status": "충족",
+            "evidence": "피벗 267.87까지 -2.77% (-0.43 ADR) · 기준 1 ADR 이내"
           },
           {
             "item": "손절 폭",
             "status": "충족",
-            "evidence": "예비 손절 폭 5.75% · ADR 6.43%"
+            "evidence": "예비 손절 폭 6.25% · ADR 6.42%"
           },
           {
             "item": "10일선 이격",
-            "status": "충족",
-            "evidence": "10일선 위 1.9 ADR · 기준 2 ADR 이하"
+            "status": "미충족",
+            "evidence": "10일선 위 2.6 ADR · 기준 2 ADR 이하"
           },
           {
             "item": "시장",
@@ -23095,7 +23085,7 @@ window.TEAM2_DATA = {
       "epsNy": 16.72,
       "bbCenterBrk5d": true,
       "newHigh52": false,
-      "apiCalled": true,
+      "apiCalled": false,
       "siteRankPct6": 0.9,
       "fs": {
         "sale": [
@@ -23125,11 +23115,11 @@ window.TEAM2_DATA = {
         "m3": 3,
         "m6": 21
       },
-      "ma150Slope": 9.78,
+      "ma150Slope": 9.8,
       "ta": {
-        "price": 236.98,
+        "price": 235.7,
         "resistance": null,
-        "support": 177.51,
+        "support": 211.74,
         "contraction": 1.18,
         "trend": "up"
       },
@@ -23964,20 +23954,20 @@ window.TEAM2_DATA = {
       ],
       "kis": {
         "ticker": "SN",
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "source": "한국투자증권 Open API",
-        "per": 39.78,
-        "pbr": 10.56,
+        "per": 39.57,
+        "pbr": 10.5,
         "eps": 5.96,
         "bps": 22.44,
         "shares": 140911500,
-        "marketCapM": 33393,
-        "high52": 237.69,
-        "high52Date": "2026-11-27",
+        "marketCapM": 33213,
+        "high52": 238.9899,
+        "high52Date": "2026-11-30",
         "low52": 94.94,
         "low52Date": "2025-12-01",
-        "last": 236.98,
-        "prevClose": 232.5,
+        "last": 235.7,
+        "prevClose": 236.98,
         "nameKo": "샤크닌자",
         "nameEn": "SHARKNINJA INC",
         "listedOn": null,
@@ -23987,7 +23977,7 @@ window.TEAM2_DATA = {
       "estimates": {
         "ticker": "SN",
         "url": "https://finance.yahoo.com/quote/SN/analysis/",
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "source": "Yahoo Finance",
         "periods": [
           {
@@ -24233,9 +24223,9 @@ window.TEAM2_DATA = {
       "setup": {
         "state": "none",
         "grade": null,
-        "asOf": "2026-11-27",
-        "adrPct": 4.29,
-        "extensionAdr": 1.15,
+        "asOf": "2026-11-30",
+        "adrPct": 4.28,
+        "extensionAdr": 0.94,
         "breakDate": null,
         "metrics": null,
         "reasons": [
@@ -24267,12 +24257,12 @@ window.TEAM2_DATA = {
           {
             "item": "이평선 위",
             "status": "충족",
-            "evidence": "종가 236.98 · 20일선 222.37 · 50일선 200.63"
+            "evidence": "종가 235.7 · 20일선 223.75 · 50일선 202.03"
           },
           {
             "item": "거래량 마름",
             "status": "미충족",
-            "evidence": "최근 5일 거래량 = 20일 평균의 0.83배 (보통) · 기준 0.7 이하"
+            "evidence": "최근 5일 거래량 = 20일 평균의 0.84배 (보통) · 기준 0.7 이하"
           },
           {
             "item": "돌파 거래량",
@@ -24292,7 +24282,7 @@ window.TEAM2_DATA = {
           {
             "item": "10일선 이격",
             "status": "충족",
-            "evidence": "10일선 위 1.2 ADR · 기준 2 ADR 이하"
+            "evidence": "10일선 위 0.9 ADR · 기준 2 ADR 이하"
           },
           {
             "item": "시장",
@@ -24319,7 +24309,7 @@ window.TEAM2_DATA = {
           {
             "item": "S 수급",
             "status": "미충족",
-            "evidence": "최근 5일 거래량 0.83배(20일 평균 대비) · 오늘 거래대금 0.42배(상승일) · 상장주식 141M주(한국투자증권) · 유통주식은 확인 불가"
+            "evidence": "최근 5일 거래량 0.84배(20일 평균 대비) · 오늘 거래대금 0.42배(상승일) · 상장주식 141M주(한국투자증권) · 유통주식은 확인 불가"
           },
           {
             "item": "L 주도주",
@@ -24406,7 +24396,7 @@ window.TEAM2_DATA = {
       "epsNy": -102.04,
       "bbCenterBrk5d": false,
       "newHigh52": false,
-      "apiCalled": true,
+      "apiCalled": false,
       "siteRankPct6": 29.85,
       "fs": {
         "sale": [
@@ -24436,12 +24426,12 @@ window.TEAM2_DATA = {
         "m3": 0,
         "m6": 0
       },
-      "ma150Slope": 0.1,
+      "ma150Slope": 0.22,
       "ta": {
-        "price": 109.49,
-        "resistance": 114.99,
+        "price": 108.08,
+        "resistance": 109.28,
         "support": 97.49,
-        "contraction": 0.9,
+        "contraction": 0.99,
         "trend": "mixed"
       },
       "top2Gaps": {
@@ -24454,7 +24444,7 @@ window.TEAM2_DATA = {
         "m3": false,
         "m6": false
       },
-      "ma150SlopeDir": "flat",
+      "ma150SlopeDir": "up",
       "wrs": {
         "m1": 0.1769,
         "m3": 0.1735,
@@ -24469,7 +24459,7 @@ window.TEAM2_DATA = {
       "nameKo": "미럼 파머슈티컬스",
       "nameEn": "MIRUM PHARMACEUTICALS INC",
       "detail": {
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "nameKo": "미럼 파머슈티컬스",
         "nameEn": "MIRUM PHARMACEUTICALS INC",
         "infomaxCode": "NAS:MIRM",
@@ -24755,20 +24745,20 @@ window.TEAM2_DATA = {
       "cnbc": [],
       "kis": {
         "ticker": "MIRM",
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "source": "한국투자증권 Open API",
-        "per": 7.19,
+        "per": 7.1,
         "pbr": 0,
         "eps": 15.22,
         "bps": 0,
         "shares": 65282000,
-        "marketCapM": 7148,
+        "marketCapM": 7056,
         "high52": 130,
         "high52Date": "2026-07-09",
         "low52": 63.232,
         "low52Date": "2025-12-15",
-        "last": 109.49,
-        "prevClose": 109.14,
+        "last": 108.08,
+        "prevClose": 109.49,
         "nameKo": "미럼 파머슈티컬스",
         "nameEn": "MIRUM PHARMACEUTICALS INC",
         "listedOn": "2019-07-17",
@@ -24778,7 +24768,7 @@ window.TEAM2_DATA = {
       "estimates": {
         "ticker": "MIRM",
         "url": "https://finance.yahoo.com/quote/MIRM/analysis/",
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "source": "Yahoo Finance",
         "periods": [
           {
@@ -25046,17 +25036,17 @@ window.TEAM2_DATA = {
           ]
         },
         "nextEarnings": {
-          "date": "2026-11-03",
-          "upcoming": false,
+          "date": "2027-02-24",
+          "upcoming": true,
           "estimated": false
         }
       },
       "setup": {
         "state": "none",
         "grade": null,
-        "asOf": "2026-11-27",
-        "adrPct": 4.74,
-        "extensionAdr": 2.05,
+        "asOf": "2026-11-30",
+        "adrPct": 4.86,
+        "extensionAdr": 1.49,
         "breakDate": null,
         "metrics": null,
         "reasons": [
@@ -25088,7 +25078,7 @@ window.TEAM2_DATA = {
           {
             "item": "이평선 위",
             "status": "충족",
-            "evidence": "종가 109.49 · 20일선 95.31 · 50일선 88.99"
+            "evidence": "종가 108.08 · 20일선 96.46 · 50일선 89.32"
           },
           {
             "item": "거래량 마름",
@@ -25112,8 +25102,8 @@ window.TEAM2_DATA = {
           },
           {
             "item": "10일선 이격",
-            "status": "미충족",
-            "evidence": "10일선 위 2.1 ADR · 기준 2 ADR 이하"
+            "status": "충족",
+            "evidence": "10일선 위 1.5 ADR · 기준 2 ADR 이하"
           },
           {
             "item": "시장",
@@ -25227,7 +25217,7 @@ window.TEAM2_DATA = {
       "epsNy": 36.85,
       "bbCenterBrk5d": false,
       "newHigh52": false,
-      "apiCalled": true,
+      "apiCalled": false,
       "siteRankPct6": 0.99,
       "fs": null,
       "top2Since": {
@@ -25240,12 +25230,12 @@ window.TEAM2_DATA = {
         "m3": 0,
         "m6": 35
       },
-      "ma150Slope": 10.44,
+      "ma150Slope": 10.16,
       "ta": {
-        "price": 56.53,
+        "price": 58.21,
         "resistance": 60.69,
         "support": 55.25,
-        "contraction": 0.57,
+        "contraction": 0.62,
         "trend": "mixed"
       },
       "top2Gaps": {
@@ -26021,20 +26011,20 @@ window.TEAM2_DATA = {
       ],
       "kis": {
         "ticker": "TXG",
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "source": "한국투자증권 Open API",
-        "per": 108.86,
-        "pbr": 8.87,
+        "per": 112.09,
+        "pbr": 9.13,
         "eps": 0.52,
         "bps": 6.37,
         "shares": 121455000,
-        "marketCapM": 6866,
+        "marketCapM": 7070,
         "high52": 102.81,
         "high52Date": "2026-10-06",
         "low52": 15.18,
         "low52Date": "2025-12-15",
-        "last": 56.53,
-        "prevClose": 55.68,
+        "last": 58.21,
+        "prevClose": 56.53,
         "nameKo": "10X 지노믹스",
         "nameEn": "10X GENOMICS INC",
         "listedOn": "2019-09-11",
@@ -26044,53 +26034,53 @@ window.TEAM2_DATA = {
       "estimates": {
         "ticker": "TXG",
         "url": "https://finance.yahoo.com/quote/TXG/analysis/",
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "source": "Yahoo Finance",
         "periods": [
           {
             "period": "0q",
             "endDate": "2026-12-31",
-            "eps": -0.04,
+            "eps": 0.1,
             "epsLow": -0.04,
-            "epsHigh": -0.04,
+            "epsHigh": 0.23,
             "epsYearAgo": 0.07,
-            "epsAnalysts": 1,
-            "epsGrowth": -156.7,
+            "epsAnalysts": 2,
+            "epsGrowth": 34.8,
             "epsCur": "USD",
-            "rev": 178642050,
-            "revAnalysts": 13,
+            "rev": 178731910,
+            "revAnalysts": 14,
             "revYearAgo": 166030000,
-            "revGrowth": 7.6,
+            "revGrowth": 7.7,
             "revCur": "USD"
           },
           {
             "period": "+1q",
             "endDate": "2027-03-31",
-            "eps": -0.03,
-            "epsLow": -0.03,
-            "epsHigh": -0.03,
+            "eps": 0.09,
+            "epsLow": 0.09,
+            "epsHigh": 0.09,
             "epsYearAgo": 0.07,
             "epsAnalysts": 1,
-            "epsGrowth": -142,
+            "epsGrowth": 25.9,
             "epsCur": "USD",
-            "rev": 167333690,
+            "rev": 167783690,
             "revAnalysts": 10,
             "revYearAgo": 150843000,
-            "revGrowth": 10.9,
+            "revGrowth": 11.2,
             "revCur": "USD"
           },
           {
             "period": "0y",
             "endDate": "2026-12-31",
-            "eps": 0.06,
-            "epsLow": -0.1,
-            "epsHigh": 0.18,
+            "eps": 0.25,
+            "epsLow": 0.11,
+            "epsHigh": 0.39,
             "epsYearAgo": 0.12,
-            "epsAnalysts": 3,
-            "epsGrowth": -48.5,
+            "epsAnalysts": 2,
+            "epsGrowth": 103.1,
             "epsCur": "USD",
-            "rev": 631037520,
-            "revAnalysts": 14,
+            "rev": 631128350,
+            "revAnalysts": 15,
             "revYearAgo": 642823000,
             "revGrowth": -1.8,
             "revCur": "USD"
@@ -26098,17 +26088,17 @@ window.TEAM2_DATA = {
           {
             "period": "+1y",
             "endDate": "2027-12-31",
-            "eps": 0.09,
+            "eps": 0.25,
             "epsLow": 0.01,
-            "epsHigh": 0.2,
-            "epsYearAgo": 0.06,
+            "epsHigh": 0.55,
+            "epsYearAgo": 0.25,
             "epsAnalysts": 3,
-            "epsGrowth": 36.9,
+            "epsGrowth": 1.3,
             "epsCur": "USD",
-            "rev": 704995310,
+            "rev": 706788640,
             "revAnalysts": 15,
-            "revYearAgo": 631037520,
-            "revGrowth": 11.7,
+            "revYearAgo": 631128350,
+            "revGrowth": 12,
             "revCur": "USD"
           }
         ],
@@ -26117,10 +26107,10 @@ window.TEAM2_DATA = {
             "period": "0q",
             "endDate": "2026-12-31",
             "cur": "USD",
-            "now": -0.04,
-            "d7": -700,
-            "d30": -700,
-            "d90": -1101.2,
+            "now": 0.1,
+            "d7": 337.5,
+            "d30": 2000,
+            "d90": 2952.9,
             "ago90": 0,
             "up7": 0,
             "up30": 0,
@@ -26131,11 +26121,11 @@ window.TEAM2_DATA = {
             "period": "+1q",
             "endDate": "2027-03-31",
             "cur": "USD",
-            "now": -0.03,
-            "d7": 0,
-            "d30": -250,
-            "d90": -400,
-            "ago90": 0.01,
+            "now": 0.09,
+            "d7": 400,
+            "d30": 400,
+            "d90": 350,
+            "ago90": 0.02,
             "up7": 0,
             "up30": 1,
             "down7": 1,
@@ -26145,11 +26135,11 @@ window.TEAM2_DATA = {
             "period": "0y",
             "endDate": "2026-12-31",
             "cur": "USD",
-            "now": 0.06,
-            "d7": 72.7,
-            "d30": 72.7,
-            "d90": -36.7,
-            "ago90": 0.1,
+            "now": 0.25,
+            "d7": 294.8,
+            "d30": 581.8,
+            "d90": 138.1,
+            "ago90": 0.11,
             "up7": 0,
             "up30": 0,
             "down7": 0,
@@ -26159,10 +26149,10 @@ window.TEAM2_DATA = {
             "period": "+1y",
             "endDate": "2027-12-31",
             "cur": "USD",
-            "now": 0.09,
-            "d7": 13,
-            "d30": 13,
-            "d90": -57.4,
+            "now": 0.25,
+            "d7": 192.3,
+            "d30": 230.4,
+            "d90": 24.6,
             "ago90": 0.2,
             "up7": 0,
             "up30": 0,
@@ -26204,10 +26194,10 @@ window.TEAM2_DATA = {
         "ratings": {
           "upgrades": 0,
           "downgrades": 0,
-          "initiations": 2,
+          "initiations": 1,
           "ptRaised": 9,
           "ptLowered": 3,
-          "total": 14,
+          "total": 13,
           "recent": [
             {
               "date": "2026-11-09",
@@ -26314,43 +26304,43 @@ window.TEAM2_DATA = {
         "nextEarnings": {
           "date": "2027-02-11",
           "upcoming": true,
-          "estimated": false
+          "estimated": true
         }
       },
       "setup": {
         "state": "pre",
         "grade": "C",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "pivot": 102.81,
-        "stop": 97.71,
-        "adrPct": 9.02,
-        "distToPivotPct": -45.02,
-        "distToPivotAdr": -4.99,
-        "riskPerSharePct": 4.96,
-        "extensionAdr": 0.05,
+        "stop": 97.76,
+        "adrPct": 8.67,
+        "distToPivotPct": -43.38,
+        "distToPivotAdr": -5,
+        "riskPerSharePct": 4.91,
+        "extensionAdr": 0.38,
         "breakDate": null,
         "metrics": {
-          "baseBars": 39,
-          "baseWeeks": 7.8,
+          "baseBars": 40,
+          "baseWeeks": 8,
           "depthPct": 50.1,
           "priorMovePct": 168.2,
           "higherLows": 0,
-          "contraction": 0.57,
+          "contraction": 0.62,
           "closeRange10Adr": 1.3,
-          "surf10": 0.05,
-          "surf20": -0.62,
-          "slope20": -8.35,
+          "surf10": 0.38,
+          "surf20": -0.18,
+          "slope20": -7.87,
           "baseLow": 51.3,
           "lastSwingLow": 51.3
         },
         "reasons": [
           "선행 상승 +168%",
-          "베이스 7.8주",
+          "베이스 8주",
           "✗ 깊이 50.1%",
           "✗ 저점 상승 0회",
-          "진폭 0.57배 · 10일 종가폭 1.3 ADR",
-          "✗ 10일선 +0 ADR · 20일선 -0.6 ADR",
-          "✗ 20일선 기울기 -8.35%"
+          "진폭 0.62배 · 10일 종가폭 1.3 ADR",
+          "✗ 10일선 +0.4 ADR · 20일선 -0.2 ADR",
+          "✗ 20일선 기울기 -7.87%"
         ]
       },
       "checks": {
@@ -26363,27 +26353,27 @@ window.TEAM2_DATA = {
           {
             "item": "횡보 길이",
             "status": "충족",
-            "evidence": "베이스 7.8주 · 기준 2~8주"
+            "evidence": "베이스 8주 · 기준 2~8주"
           },
           {
             "item": "저점 높아짐",
             "status": "미충족",
-            "evidence": "저점 상승 0회 · 진폭 0.57배(1 미만이면 좁아짐)"
+            "evidence": "저점 상승 0회 · 진폭 0.62배(1 미만이면 좁아짐)"
           },
           {
             "item": "깊이",
             "status": "충족",
-            "evidence": "베이스 깊이 50.1% · ADR 9.02%의 5.6배 · 선행 상승의 절반 84%"
+            "evidence": "베이스 깊이 50.1% · ADR 8.67%의 5.8배 · 선행 상승의 절반 84%"
           },
           {
             "item": "이평선 위",
             "status": "미충족",
-            "evidence": "종가 56.53 · 20일선 59.69 · 50일선 71.52 — 50일선 아래(원문: 사지 않음)"
+            "evidence": "종가 58.21 · 20일선 59.1 · 50일선 71.15 — 50일선 아래(원문: 사지 않음)"
           },
           {
             "item": "거래량 마름",
             "status": "미충족",
-            "evidence": "최근 5일 거래량 = 20일 평균의 0.8배 (보통) · 기준 0.7 이하"
+            "evidence": "최근 5일 거래량 = 20일 평균의 0.75배 (보통) · 기준 0.7 이하"
           },
           {
             "item": "돌파 거래량",
@@ -26393,17 +26383,17 @@ window.TEAM2_DATA = {
           {
             "item": "피벗 거리",
             "status": "미충족",
-            "evidence": "피벗 102.81까지 -45.02% (-4.99 ADR) · 기준 1 ADR 이내"
+            "evidence": "피벗 102.81까지 -43.38% (-5 ADR) · 기준 1 ADR 이내"
           },
           {
             "item": "손절 폭",
             "status": "충족",
-            "evidence": "예비 손절 폭 4.96% · ADR 9.02%"
+            "evidence": "예비 손절 폭 4.91% · ADR 8.67%"
           },
           {
             "item": "10일선 이격",
             "status": "충족",
-            "evidence": "10일선 위 0.1 ADR · 기준 2 ADR 이하"
+            "evidence": "10일선 위 0.4 ADR · 기준 2 ADR 이하"
           },
           {
             "item": "시장",
@@ -26430,7 +26420,7 @@ window.TEAM2_DATA = {
           {
             "item": "S 수급",
             "status": "미충족",
-            "evidence": "최근 5일 거래량 0.8배(20일 평균 대비) · 오늘 거래대금 0.34배(상승일) · 상장주식 121M주(한국투자증권) · 유통주식은 확인 불가"
+            "evidence": "최근 5일 거래량 0.75배(20일 평균 대비) · 오늘 거래대금 0.34배(상승일) · 상장주식 121M주(한국투자증권) · 유통주식은 확인 불가"
           },
           {
             "item": "L 주도주",
@@ -26517,7 +26507,7 @@ window.TEAM2_DATA = {
       "epsNy": 7.66,
       "bbCenterBrk5d": true,
       "newHigh52": false,
-      "apiCalled": true,
+      "apiCalled": false,
       "siteRankPct6": 1.08,
       "fs": {
         "sale": [
@@ -26547,12 +26537,12 @@ window.TEAM2_DATA = {
         "m3": 0,
         "m6": 9
       },
-      "ma150Slope": 10.19,
+      "ma150Slope": 10.06,
       "ta": {
-        "price": 206.33,
-        "resistance": 209.1,
+        "price": 210.51,
+        "resistance": 235.55,
         "support": 177.57,
-        "contraction": 0.99,
+        "contraction": 1.02,
         "trend": "up"
       },
       "top2Gaps": {
@@ -27296,20 +27286,20 @@ window.TEAM2_DATA = {
       ],
       "kis": {
         "ticker": "QLYS",
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "source": "한국투자증권 Open API",
-        "per": 34.36,
-        "pbr": 11.14,
+        "per": 35.06,
+        "pbr": 11.37,
         "eps": 6,
         "bps": 18.52,
         "shares": 34909400,
-        "marketCapM": 7203,
+        "marketCapM": 7349,
         "high52": 235.545,
         "high52Date": "2026-10-30",
         "low52": 74.51,
         "low52Date": "2026-04-09",
-        "last": 206.33,
-        "prevClose": 196.38,
+        "last": 210.51,
+        "prevClose": 206.33,
         "nameKo": "퀄리스",
         "nameEn": "QUALYS INC",
         "listedOn": null,
@@ -27319,7 +27309,7 @@ window.TEAM2_DATA = {
       "estimates": {
         "ticker": "QLYS",
         "url": "https://finance.yahoo.com/quote/QLYS/analysis/",
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "source": "Yahoo Finance",
         "periods": [
           {
@@ -27578,37 +27568,37 @@ window.TEAM2_DATA = {
       "setup": {
         "state": "pre",
         "grade": "C",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "pivot": 235.55,
-        "stop": 220.15,
-        "adrPct": 7.46,
-        "distToPivotPct": -12.41,
-        "distToPivotAdr": -1.66,
-        "riskPerSharePct": 6.54,
-        "extensionAdr": 1.07,
+        "stop": 219.95,
+        "adrPct": 7.41,
+        "distToPivotPct": -10.63,
+        "distToPivotAdr": -1.43,
+        "riskPerSharePct": 6.62,
+        "extensionAdr": 1.09,
         "breakDate": null,
         "metrics": {
-          "baseBars": 25,
-          "baseWeeks": 5,
+          "baseBars": 27,
+          "baseWeeks": 5.4,
           "depthPct": 30.1,
           "priorMovePct": 79.8,
           "higherLows": 0,
-          "contraction": 0.99,
-          "closeRange10Adr": 2.2,
-          "surf10": 1.07,
-          "surf20": 0.82,
-          "slope20": -3.61,
+          "contraction": 1.02,
+          "closeRange10Adr": 2.3,
+          "surf10": 1.09,
+          "surf20": 1.12,
+          "slope20": -3.21,
           "baseLow": 164.68,
           "lastSwingLow": 164.68
         },
         "reasons": [
           "선행 상승 +80%",
-          "베이스 5주",
+          "베이스 5.4주",
           "✗ 깊이 30.1%",
           "✗ 저점 상승 0회",
-          "진폭 0.99배 · 10일 종가폭 2.2 ADR",
-          "10일선 +1.1 ADR · 20일선 +0.8 ADR",
-          "✗ 20일선 기울기 -3.61%"
+          "진폭 1.02배 · 10일 종가폭 2.3 ADR",
+          "10일선 +1.1 ADR · 20일선 +1.1 ADR",
+          "✗ 20일선 기울기 -3.21%"
         ]
       },
       "checks": {
@@ -27621,27 +27611,27 @@ window.TEAM2_DATA = {
           {
             "item": "횡보 길이",
             "status": "충족",
-            "evidence": "베이스 5주 · 기준 2~8주"
+            "evidence": "베이스 5.4주 · 기준 2~8주"
           },
           {
             "item": "저점 높아짐",
             "status": "미충족",
-            "evidence": "저점 상승 0회 · 진폭 0.99배(1 미만이면 좁아짐)"
+            "evidence": "저점 상승 0회 · 진폭 1.02배(1 미만이면 좁아짐)"
           },
           {
             "item": "깊이",
             "status": "충족",
-            "evidence": "베이스 깊이 30.1% · ADR 7.46%의 4배 · 선행 상승의 절반 40%"
+            "evidence": "베이스 깊이 30.1% · ADR 7.41%의 4.1배 · 선행 상승의 절반 40%"
           },
           {
             "item": "이평선 위",
             "status": "충족",
-            "evidence": "종가 206.33 · 20일선 193.72 · 50일선 194.61"
+            "evidence": "종가 210.51 · 20일선 193.04 · 50일선 195.32"
           },
           {
             "item": "거래량 마름",
             "status": "충족",
-            "evidence": "최근 5일 거래량 = 20일 평균의 0.65배 · 기준 0.7 이하"
+            "evidence": "최근 5일 거래량 = 20일 평균의 0.68배 · 기준 0.7 이하"
           },
           {
             "item": "돌파 거래량",
@@ -27651,12 +27641,12 @@ window.TEAM2_DATA = {
           {
             "item": "피벗 거리",
             "status": "미충족",
-            "evidence": "피벗 235.55까지 -12.41% (-1.66 ADR) · 기준 1 ADR 이내"
+            "evidence": "피벗 235.55까지 -10.63% (-1.43 ADR) · 기준 1 ADR 이내"
           },
           {
             "item": "손절 폭",
             "status": "충족",
-            "evidence": "예비 손절 폭 6.54% · ADR 7.46%"
+            "evidence": "예비 손절 폭 6.62% · ADR 7.41%"
           },
           {
             "item": "10일선 이격",
@@ -27688,7 +27678,7 @@ window.TEAM2_DATA = {
           {
             "item": "S 수급",
             "status": "충족",
-            "evidence": "최근 5일 거래량 0.65배(20일 평균 대비) · 오늘 거래대금 0.32배(상승일) · 상장주식 35M주(한국투자증권) · 유통주식은 확인 불가"
+            "evidence": "최근 5일 거래량 0.68배(20일 평균 대비) · 오늘 거래대금 0.32배(상승일) · 상장주식 35M주(한국투자증권) · 유통주식은 확인 불가"
           },
           {
             "item": "L 주도주",
@@ -27775,7 +27765,7 @@ window.TEAM2_DATA = {
       "epsNy": -22.11,
       "bbCenterBrk5d": false,
       "newHigh52": false,
-      "apiCalled": true,
+      "apiCalled": false,
       "siteRankPct6": 6.4,
       "fs": {
         "sale": [
@@ -27801,12 +27791,12 @@ window.TEAM2_DATA = {
         "m3": 0,
         "m6": 0
       },
-      "ma150Slope": -0.48,
+      "ma150Slope": -0.39,
       "ta": {
-        "price": 359.64,
-        "resistance": 366.52,
+        "price": 369.48,
+        "resistance": 392.7,
         "support": 333.46,
-        "contraction": 0.9,
+        "contraction": 0.89,
         "trend": "mixed"
       },
       "top2Gaps": {
@@ -27834,7 +27824,7 @@ window.TEAM2_DATA = {
       "nameKo": "프락시스 프리시전 메디신",
       "nameEn": "PRAXIS PRECISION MEDICINES INC",
       "detail": {
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "nameKo": "프락시스 프리시전 메디신",
         "nameEn": "PRAXIS PRECISION MEDICINES INC",
         "infomaxCode": "NAS:PRAX",
@@ -28128,20 +28118,20 @@ window.TEAM2_DATA = {
       "cnbc": [],
       "kis": {
         "ticker": "PRAX",
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "source": "한국투자증권 Open API",
-        "per": 28.08,
-        "pbr": 7.98,
+        "per": 28.85,
+        "pbr": 8.2,
         "eps": 12.81,
         "bps": 45.07,
         "shares": 27951600,
-        "marketCapM": 10053,
+        "marketCapM": 10328,
         "high52": 392.7,
         "high52Date": "2026-08-20",
         "low52": 171.2,
         "low52Date": "2025-12-02",
-        "last": 359.64,
-        "prevClose": 347.09,
+        "last": 369.48,
+        "prevClose": 359.64,
         "nameKo": "프락시스 프리시전 메디신",
         "nameEn": "PRAXIS PRECISION MEDICINES INC",
         "listedOn": "2020-10-15",
@@ -28151,7 +28141,7 @@ window.TEAM2_DATA = {
       "estimates": {
         "ticker": "PRAX",
         "url": "https://finance.yahoo.com/quote/PRAX/analysis/",
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "source": "Yahoo Finance",
         "periods": [
           {
@@ -28420,14 +28410,14 @@ window.TEAM2_DATA = {
       "setup": {
         "state": "post",
         "grade": "A",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "pivot": 351.64,
         "stop": 328.23,
-        "adrPct": 6.81,
-        "distToPivotPct": 2.28,
-        "distToPivotAdr": 0.33,
+        "adrPct": 6.82,
+        "distToPivotPct": 5.07,
+        "distToPivotAdr": 0.74,
         "riskPerSharePct": 6.66,
-        "extensionAdr": 1.54,
+        "extensionAdr": 1.73,
         "breakDate": "2026-11-27",
         "metrics": {
           "baseBars": 12,
@@ -28473,17 +28463,17 @@ window.TEAM2_DATA = {
           {
             "item": "깊이",
             "status": "충족",
-            "evidence": "베이스 깊이 20.6% · ADR 6.81%의 3배 · 선행 상승의 절반 24%"
+            "evidence": "베이스 깊이 20.6% · ADR 6.82%의 3배 · 선행 상승의 절반 24%"
           },
           {
             "item": "이평선 위",
             "status": "충족",
-            "evidence": "종가 359.64 · 20일선 311.26 · 50일선 287.99"
+            "evidence": "종가 369.48 · 20일선 315.44 · 50일선 289.4"
           },
           {
             "item": "거래량 마름",
             "status": "미충족",
-            "evidence": "최근 5일 거래량 = 20일 평균의 1.05배 · 기준 0.7 이하"
+            "evidence": "최근 5일 거래량 = 20일 평균의 0.98배 (보통) · 기준 0.7 이하"
           },
           {
             "item": "돌파 거래량",
@@ -28498,12 +28488,12 @@ window.TEAM2_DATA = {
           {
             "item": "손절 폭",
             "status": "충족",
-            "evidence": "예비 손절 폭 6.66% · ADR 6.81%"
+            "evidence": "예비 손절 폭 6.66% · ADR 6.82%"
           },
           {
             "item": "10일선 이격",
             "status": "충족",
-            "evidence": "10일선 위 1.5 ADR · 기준 2 ADR 이하"
+            "evidence": "10일선 위 1.7 ADR · 기준 2 ADR 이하"
           },
           {
             "item": "시장",
@@ -28530,7 +28520,7 @@ window.TEAM2_DATA = {
           {
             "item": "S 수급",
             "status": "미충족",
-            "evidence": "최근 5일 거래량 1.05배(20일 평균 대비) · 오늘 거래대금 0.57배(상승일) · 상장주식 28M주(한국투자증권) · 유통주식은 확인 불가"
+            "evidence": "최근 5일 거래량 0.98배(20일 평균 대비) · 오늘 거래대금 0.57배(상승일) · 상장주식 28M주(한국투자증권) · 유통주식은 확인 불가"
           },
           {
             "item": "L 주도주",
@@ -28617,7 +28607,7 @@ window.TEAM2_DATA = {
       "epsNy": 13.05,
       "bbCenterBrk5d": true,
       "newHigh52": false,
-      "apiCalled": true,
+      "apiCalled": false,
       "siteRankPct6": 1.44,
       "fs": {
         "sale": [
@@ -28647,12 +28637,12 @@ window.TEAM2_DATA = {
         "m3": 0,
         "m6": 23
       },
-      "ma150Slope": 9.23,
+      "ma150Slope": 9.11,
       "ta": {
-        "price": 337.39,
+        "price": 346.64,
         "resistance": 379.63,
         "support": 311.68,
-        "contraction": 0.63,
+        "contraction": 0.68,
         "trend": "up"
       },
       "top2Gaps": {
@@ -29432,20 +29422,20 @@ window.TEAM2_DATA = {
       ],
       "kis": {
         "ticker": "CRL",
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "source": "한국투자증권 Open API",
-        "per": 373.96,
-        "pbr": 5.01,
+        "per": 384.22,
+        "pbr": 5.14,
         "eps": 0.9,
         "bps": 67.4,
         "shares": 47917500,
-        "marketCapM": 16167,
+        "marketCapM": 16610,
         "high52": 379.63,
         "high52Date": "2026-10-29",
         "low52": 146.195,
         "low52Date": "2026-05-19",
-        "last": 337.39,
-        "prevClose": 332.08,
+        "last": 346.64,
+        "prevClose": 337.39,
         "nameKo": "찰스 리버 래브러토리스 인터내셔널",
         "nameEn": "CHARLES RIVER LABORATORIES",
         "listedOn": null,
@@ -29455,7 +29445,7 @@ window.TEAM2_DATA = {
       "estimates": {
         "ticker": "CRL",
         "url": "https://finance.yahoo.com/quote/CRL/analysis/",
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "source": "Yahoo Finance",
         "periods": [
           {
@@ -29731,37 +29721,37 @@ window.TEAM2_DATA = {
       "setup": {
         "state": "pre",
         "grade": "C",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "pivot": 379.63,
-        "stop": 362.82,
-        "adrPct": 4.98,
-        "distToPivotPct": -11.13,
-        "distToPivotAdr": -2.23,
-        "riskPerSharePct": 4.43,
-        "extensionAdr": 0.29,
+        "stop": 362.87,
+        "adrPct": 4.83,
+        "distToPivotPct": -8.69,
+        "distToPivotAdr": -1.8,
+        "riskPerSharePct": 4.41,
+        "extensionAdr": 0.79,
         "breakDate": null,
         "metrics": {
-          "baseBars": 26,
-          "baseWeeks": 5.2,
+          "baseBars": 27,
+          "baseWeeks": 5.4,
           "depthPct": 18.2,
           "priorMovePct": 67,
           "higherLows": 0,
-          "contraction": 0.63,
-          "closeRange10Adr": 1.4,
-          "surf10": 0.29,
-          "surf20": 0.04,
-          "slope20": -2.23,
+          "contraction": 0.68,
+          "closeRange10Adr": 1.9,
+          "surf10": 0.79,
+          "surf20": 0.63,
+          "slope20": -1.97,
           "baseLow": 310.52,
           "lastSwingLow": 310.52
         },
         "reasons": [
           "선행 상승 +67%",
-          "베이스 5.2주",
+          "베이스 5.4주",
           "깊이 18.2%",
           "✗ 저점 상승 0회",
-          "진폭 0.63배 · 10일 종가폭 1.4 ADR",
-          "10일선 +0.3 ADR · 20일선 +0 ADR",
-          "✗ 20일선 기울기 -2.23%"
+          "진폭 0.68배 · 10일 종가폭 1.9 ADR",
+          "10일선 +0.8 ADR · 20일선 +0.6 ADR",
+          "✗ 20일선 기울기 -1.97%"
         ]
       },
       "checks": {
@@ -29774,27 +29764,27 @@ window.TEAM2_DATA = {
           {
             "item": "횡보 길이",
             "status": "충족",
-            "evidence": "베이스 5.2주 · 기준 2~8주"
+            "evidence": "베이스 5.4주 · 기준 2~8주"
           },
           {
             "item": "저점 높아짐",
             "status": "미충족",
-            "evidence": "저점 상승 0회 · 진폭 0.63배(1 미만이면 좁아짐)"
+            "evidence": "저점 상승 0회 · 진폭 0.68배(1 미만이면 좁아짐)"
           },
           {
             "item": "깊이",
             "status": "충족",
-            "evidence": "베이스 깊이 18.2% · ADR 4.98%의 3.7배 · 선행 상승의 절반 34%"
+            "evidence": "베이스 깊이 18.2% · ADR 4.83%의 3.8배 · 선행 상승의 절반 34%"
           },
           {
             "item": "이평선 위",
             "status": "충족",
-            "evidence": "종가 337.39 · 20일선 336.71 · 50일선 320.81"
+            "evidence": "종가 346.64 · 20일선 336.08 · 50일선 322.18"
           },
           {
             "item": "거래량 마름",
             "status": "미충족",
-            "evidence": "최근 5일 거래량 = 20일 평균의 0.81배 (보통) · 기준 0.7 이하"
+            "evidence": "최근 5일 거래량 = 20일 평균의 0.77배 (보통) · 기준 0.7 이하"
           },
           {
             "item": "돌파 거래량",
@@ -29804,17 +29794,17 @@ window.TEAM2_DATA = {
           {
             "item": "피벗 거리",
             "status": "미충족",
-            "evidence": "피벗 379.63까지 -11.13% (-2.23 ADR) · 기준 1 ADR 이내"
+            "evidence": "피벗 379.63까지 -8.69% (-1.8 ADR) · 기준 1 ADR 이내"
           },
           {
             "item": "손절 폭",
             "status": "충족",
-            "evidence": "예비 손절 폭 4.43% · ADR 4.98%"
+            "evidence": "예비 손절 폭 4.41% · ADR 4.83%"
           },
           {
             "item": "10일선 이격",
             "status": "충족",
-            "evidence": "10일선 위 0.3 ADR · 기준 2 ADR 이하"
+            "evidence": "10일선 위 0.8 ADR · 기준 2 ADR 이하"
           },
           {
             "item": "시장",
@@ -29841,7 +29831,7 @@ window.TEAM2_DATA = {
           {
             "item": "S 수급",
             "status": "미충족",
-            "evidence": "최근 5일 거래량 0.81배(20일 평균 대비) · 오늘 거래대금 0.28배(상승일) · 상장주식 48M주(한국투자증권) · 유통주식은 확인 불가"
+            "evidence": "최근 5일 거래량 0.77배(20일 평균 대비) · 오늘 거래대금 0.28배(상승일) · 상장주식 48M주(한국투자증권) · 유통주식은 확인 불가"
           },
           {
             "item": "L 주도주",
@@ -29928,7 +29918,7 @@ window.TEAM2_DATA = {
       "epsNy": 11.5,
       "bbCenterBrk5d": true,
       "newHigh52": false,
-      "apiCalled": true,
+      "apiCalled": false,
       "siteRankPct6": 1.53,
       "fs": {
         "sale": [
@@ -29958,12 +29948,12 @@ window.TEAM2_DATA = {
         "m3": 0,
         "m6": 1
       },
-      "ma150Slope": 11.12,
+      "ma150Slope": 11.07,
       "ta": {
-        "price": 207.46,
-        "resistance": 214.89,
+        "price": 216.2,
+        "resistance": 228.72,
         "support": 183.6,
-        "contraction": 0.93,
+        "contraction": 1,
         "trend": "up"
       },
       "top2Gaps": {
@@ -30050,20 +30040,20 @@ window.TEAM2_DATA = {
       ],
       "kis": {
         "ticker": "OKTA",
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "source": "한국투자증권 Open API",
-        "per": 125.33,
-        "pbr": 5.2,
+        "per": 130.61,
+        "pbr": 5.42,
         "eps": 1.66,
         "bps": 39.89,
         "shares": 167140000,
-        "marketCapM": 34675,
+        "marketCapM": 36136,
         "high52": 235,
         "high52Date": "2026-10-12",
         "low52": 62.66,
         "low52Date": "2026-04-10",
-        "last": 207.46,
-        "prevClose": 201.77,
+        "last": 216.2,
+        "prevClose": 207.46,
         "nameKo": "옥타",
         "nameEn": "OKTA INC",
         "listedOn": "2017-04-04",
@@ -30073,7 +30063,7 @@ window.TEAM2_DATA = {
       "estimates": {
         "ticker": "OKTA",
         "url": "https://finance.yahoo.com/quote/OKTA/analysis/",
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "source": "Yahoo Finance",
         "periods": [
           {
@@ -30086,7 +30076,7 @@ window.TEAM2_DATA = {
             "epsAnalysts": 41,
             "epsGrowth": 14,
             "epsCur": "USD",
-            "rev": 816171110,
+            "rev": 816170660,
             "revAnalysts": 40,
             "revYearAgo": 742000000,
             "revGrowth": 10,
@@ -30102,7 +30092,7 @@ window.TEAM2_DATA = {
             "epsAnalysts": 41,
             "epsGrowth": 14.3,
             "epsCur": "USD",
-            "rev": 837872590,
+            "rev": 837873640,
             "revAnalysts": 39,
             "revYearAgo": 761000000,
             "revGrowth": 10.1,
@@ -30118,7 +30108,7 @@ window.TEAM2_DATA = {
             "epsAnalysts": 43,
             "epsGrowth": 12.3,
             "epsCur": "USD",
-            "rev": 3223983250,
+            "rev": 3223983780,
             "revAnalysts": 42,
             "revYearAgo": 2919000000,
             "revGrowth": 10.4,
@@ -30134,9 +30124,9 @@ window.TEAM2_DATA = {
             "epsAnalysts": 42,
             "epsGrowth": 11.5,
             "epsCur": "USD",
-            "rev": 3550287860,
+            "rev": 3550286910,
             "revAnalysts": 41,
-            "revYearAgo": 3223983250,
+            "revYearAgo": 3223983780,
             "revGrowth": 10.1,
             "revCur": "USD"
           }
@@ -30163,7 +30153,7 @@ window.TEAM2_DATA = {
             "now": 1.03,
             "d7": 0,
             "d30": 0,
-            "d90": -0.2,
+            "d90": 0,
             "ago90": 1.03,
             "up7": 16,
             "up30": 15,
@@ -30349,14 +30339,14 @@ window.TEAM2_DATA = {
       "setup": {
         "state": "pre",
         "grade": "C",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "pivot": 235,
-        "stop": 219.35,
-        "adrPct": 7.54,
-        "distToPivotPct": -11.72,
-        "distToPivotAdr": -1.55,
-        "riskPerSharePct": 6.66,
-        "extensionAdr": 0.84,
+        "stop": 219.08,
+        "adrPct": 7.36,
+        "distToPivotPct": -8,
+        "distToPivotAdr": -1.09,
+        "riskPerSharePct": 6.77,
+        "extensionAdr": 1.17,
         "breakDate": null,
         "metrics": {
           "baseBars": 40,
@@ -30364,11 +30354,11 @@ window.TEAM2_DATA = {
           "depthPct": 30.1,
           "priorMovePct": 84.2,
           "higherLows": 1,
-          "contraction": 0.93,
-          "closeRange10Adr": 2.1,
-          "surf10": 0.84,
-          "surf20": 1.19,
-          "slope20": -2.54,
+          "contraction": 1,
+          "closeRange10Adr": 2.6,
+          "surf10": 1.17,
+          "surf20": 1.69,
+          "slope20": -1.79,
           "baseLow": 164.18,
           "lastSwingLow": 166.8
         },
@@ -30377,9 +30367,9 @@ window.TEAM2_DATA = {
           "베이스 8주",
           "✗ 깊이 30.1%",
           "저점 상승 1회",
-          "진폭 0.93배 · 10일 종가폭 2.1 ADR",
-          "10일선 +0.8 ADR · 20일선 +1.2 ADR",
-          "✗ 20일선 기울기 -2.54%"
+          "✗ 진폭 1배 · 10일 종가폭 2.6 ADR",
+          "10일선 +1.2 ADR · 20일선 +1.7 ADR",
+          "✗ 20일선 기울기 -1.79%"
         ]
       },
       "checks": {
@@ -30396,23 +30386,23 @@ window.TEAM2_DATA = {
           },
           {
             "item": "저점 높아짐",
-            "status": "충족",
-            "evidence": "저점 상승 1회 · 진폭 0.93배(1 미만이면 좁아짐)"
+            "status": "미충족",
+            "evidence": "저점 상승 1회 · 진폭 1배(1 미만이면 좁아짐)"
           },
           {
             "item": "깊이",
             "status": "충족",
-            "evidence": "베이스 깊이 30.1% · ADR 7.54%의 4배 · 선행 상승의 절반 42%"
+            "evidence": "베이스 깊이 30.1% · ADR 7.36%의 4.1배 · 선행 상승의 절반 42%"
           },
           {
             "item": "이평선 위",
             "status": "충족",
-            "evidence": "종가 207.46 · 20일선 188.88 · 50일선 201.23"
+            "evidence": "종가 216.2 · 20일선 189.28 · 50일선 201.91"
           },
           {
             "item": "거래량 마름",
             "status": "충족",
-            "evidence": "최근 5일 거래량 = 20일 평균의 0.54배 · 기준 0.7 이하"
+            "evidence": "최근 5일 거래량 = 20일 평균의 0.64배 · 기준 0.7 이하"
           },
           {
             "item": "돌파 거래량",
@@ -30422,17 +30412,17 @@ window.TEAM2_DATA = {
           {
             "item": "피벗 거리",
             "status": "미충족",
-            "evidence": "피벗 235까지 -11.72% (-1.55 ADR) · 기준 1 ADR 이내"
+            "evidence": "피벗 235까지 -8% (-1.09 ADR) · 기준 1 ADR 이내"
           },
           {
             "item": "손절 폭",
             "status": "충족",
-            "evidence": "예비 손절 폭 6.66% · ADR 7.54%"
+            "evidence": "예비 손절 폭 6.77% · ADR 7.36%"
           },
           {
             "item": "10일선 이격",
             "status": "충족",
-            "evidence": "10일선 위 0.8 ADR · 기준 2 ADR 이하"
+            "evidence": "10일선 위 1.2 ADR · 기준 2 ADR 이하"
           },
           {
             "item": "시장",
@@ -30459,7 +30449,7 @@ window.TEAM2_DATA = {
           {
             "item": "S 수급",
             "status": "충족",
-            "evidence": "최근 5일 거래량 0.54배(20일 평균 대비) · 오늘 거래대금 0.31배(상승일) · 상장주식 167M주(한국투자증권) · 유통주식은 확인 불가"
+            "evidence": "최근 5일 거래량 0.64배(20일 평균 대비) · 오늘 거래대금 0.31배(상승일) · 상장주식 167M주(한국투자증권) · 유통주식은 확인 불가"
           },
           {
             "item": "L 주도주",
@@ -30496,7 +30486,7 @@ window.TEAM2_DATA = {
           "pct": 90.03606853020739
         },
         "m6": {
-          "v": 0.330349165219903,
+          "v": 0.3303490713312287,
           "pct": 79.03516681695221
         }
       },
@@ -30546,7 +30536,7 @@ window.TEAM2_DATA = {
       "epsNy": 8.77,
       "bbCenterBrk5d": false,
       "newHigh52": false,
-      "apiCalled": true,
+      "apiCalled": false,
       "siteRankPct6": 21.01,
       "fs": {
         "sale": [
@@ -30576,12 +30566,12 @@ window.TEAM2_DATA = {
         "m3": 0,
         "m6": 0
       },
-      "ma150Slope": 0.95,
+      "ma150Slope": 1.05,
       "ta": {
-        "price": 125.23,
+        "price": 125.04,
         "resistance": 126.87,
         "support": 123.28,
-        "contraction": 0.7,
+        "contraction": 0.71,
         "trend": "mixed"
       },
       "top2Gaps": {
@@ -30672,7 +30662,7 @@ window.TEAM2_DATA = {
       "nameKo": "브링크스",
       "nameEn": "BRINK S COMPANY",
       "detail": {
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "nameKo": "브링크스",
         "nameEn": "BRINK S COMPANY",
         "infomaxCode": "NYS:BCO",
@@ -30758,6 +30748,18 @@ window.TEAM2_DATA = {
           "ticker": "BCO",
           "items": [
             {
+              "title": "The Brink's Company Launches Senior Notes Offering to Fund NCR Atleos Acquisition",
+              "url": "https://www.nasdaq.com/articles/brinks-company-launches-senior-notes-offering-fund-ncr-atleos-acquisition",
+              "date": "2026-11-30",
+              "desc": "The Brink's Company announced that on November 30, 2026, it launched a private offering of three series of senior notes due 2029, 2031 and 2033. Brink's intends to use the net proceeds from the offering, together with borrowings under its senior secured credit facility, to fund t",
+              "publisher": "Fintel",
+              "tier1": false,
+              "direct": true,
+              "tickers": [
+                "BCO"
+              ]
+            },
+            {
               "title": "Brink's (BCO) Reliance on International Sales: What Investors Need to Know",
               "url": "https://www.nasdaq.com/articles/brinks-bco-reliance-international-sales-what-investors-need-know",
               "date": "2026-11-09",
@@ -30842,19 +30844,6 @@ window.TEAM2_DATA = {
               "tickers": [
                 "BCO"
               ]
-            },
-            {
-              "title": "Brink's (BCO) Q2 2026 Earnings Call Transcript",
-              "url": "https://www.nasdaq.com/articles/brinks-bco-q2-2026-earnings-call-transcript",
-              "date": "2026-08-12",
-              "desc": "@media (max-width: 768px) { .image-container { width: 100% !important; float: none !important; margin: 0 0 1rem 0 !important; } } Image source: The Mo",
-              "publisher": "The Motley Fool",
-              "tier1": false,
-              "direct": true,
-              "tickers": [
-                "BCO",
-                "BCO"
-              ]
             }
           ],
           "directCount": 13,
@@ -30862,6 +30851,24 @@ window.TEAM2_DATA = {
           "note": "Nasdaq RSS · <nasdaq:tickers> 3개 이하만. 제목에 종목명이 없는 항목은 동종업계 언급일 수 있어 \"관련\"으로 표시합니다. 발행처가 Zacks·Motley Fool 등 애그리게이터일 수 있으니 원문 링크로 확인하세요."
         },
         "filings": [
+          {
+            "form": "8-K",
+            "filingDate": "2026-11-30",
+            "reportDate": "2026-11-30",
+            "items": [
+              "7.01",
+              "8.01",
+              "9.01"
+            ],
+            "itemsKo": [
+              "Reg FD 공시",
+              "기타 중요사건",
+              "재무제표·첨부"
+            ],
+            "isEarnings": false,
+            "url": "https://www.sec.gov/Archives/edgar/data/78890/000114036126045956/ef20086222_8k.htm",
+            "description": "8-K"
+          },
           {
             "form": "8-K",
             "filingDate": "2026-11-04",
@@ -30943,24 +30950,6 @@ window.TEAM2_DATA = {
             "isEarnings": false,
             "url": "https://www.sec.gov/Archives/edgar/data/78890/000007889026000048/bco-20260724.htm",
             "description": "8-K"
-          },
-          {
-            "form": "8-K",
-            "filingDate": "2026-06-30",
-            "reportDate": "2026-06-30",
-            "items": [
-              "5.07",
-              "7.01",
-              "9.01"
-            ],
-            "itemsKo": [
-              "주주총회 표결",
-              "Reg FD 공시",
-              "재무제표·첨부"
-            ],
-            "isEarnings": false,
-            "url": "https://www.sec.gov/Archives/edgar/data/78890/000114036126026938/ef20077039_8k.htm",
-            "description": "8-K"
           }
         ],
         "krReports": {
@@ -30972,20 +30961,20 @@ window.TEAM2_DATA = {
       "cnbc": [],
       "kis": {
         "ticker": "BCO",
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "source": "한국투자증권 Open API",
-        "per": 32.87,
-        "pbr": 17.24,
+        "per": 32.82,
+        "pbr": 17.21,
         "eps": 3.81,
         "bps": 7.26,
         "shares": 41200800,
-        "marketCapM": 5160,
+        "marketCapM": 5152,
         "high52": 135.4136,
         "high52Date": "2026-02-26",
         "low52": 90.6341,
         "low52Date": "2026-06-29",
-        "last": 125.23,
-        "prevClose": 123.21,
+        "last": 125.04,
+        "prevClose": 125.23,
         "nameKo": "브링크스",
         "nameEn": "BRINK S COMPANY",
         "listedOn": null,
@@ -30995,7 +30984,7 @@ window.TEAM2_DATA = {
       "estimates": {
         "ticker": "BCO",
         "url": "https://finance.yahoo.com/quote/BCO/analysis/",
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "source": "Yahoo Finance",
         "periods": [
           {
@@ -31162,17 +31151,17 @@ window.TEAM2_DATA = {
           "recent": []
         },
         "nextEarnings": {
-          "date": "2026-11-04",
-          "upcoming": false,
-          "estimated": false
+          "date": "2027-02-24",
+          "upcoming": true,
+          "estimated": true
         }
       },
       "setup": {
         "state": "none",
         "grade": null,
-        "asOf": "2026-11-27",
-        "adrPct": 4.06,
-        "extensionAdr": 1.47,
+        "asOf": "2026-11-30",
+        "adrPct": 4.05,
+        "extensionAdr": 1.28,
         "breakDate": null,
         "metrics": null,
         "reasons": [
@@ -31204,12 +31193,12 @@ window.TEAM2_DATA = {
           {
             "item": "이평선 위",
             "status": "충족",
-            "evidence": "종가 125.23 · 20일선 114.69 · 50일선 108.73"
+            "evidence": "종가 125.04 · 20일선 115.8 · 50일선 109.1"
           },
           {
             "item": "거래량 마름",
             "status": "미충족",
-            "evidence": "최근 5일 거래량 = 20일 평균의 0.82배 (보통) · 기준 0.7 이하"
+            "evidence": "최근 5일 거래량 = 20일 평균의 0.9배 (보통) · 기준 0.7 이하"
           },
           {
             "item": "돌파 거래량",
@@ -31229,7 +31218,7 @@ window.TEAM2_DATA = {
           {
             "item": "10일선 이격",
             "status": "충족",
-            "evidence": "10일선 위 1.5 ADR · 기준 2 ADR 이하"
+            "evidence": "10일선 위 1.3 ADR · 기준 2 ADR 이하"
           },
           {
             "item": "시장",
@@ -31256,7 +31245,7 @@ window.TEAM2_DATA = {
           {
             "item": "S 수급",
             "status": "미충족",
-            "evidence": "최근 5일 거래량 0.82배(20일 평균 대비) · 오늘 거래대금 0.58배(상승일) · 상장주식 41M주(한국투자증권) · 유통주식은 확인 불가"
+            "evidence": "최근 5일 거래량 0.9배(20일 평균 대비) · 오늘 거래대금 0.58배(상승일) · 상장주식 41M주(한국투자증권) · 유통주식은 확인 불가"
           },
           {
             "item": "L 주도주",
@@ -31343,7 +31332,7 @@ window.TEAM2_DATA = {
       "epsNy": -12.02,
       "bbCenterBrk5d": false,
       "newHigh52": false,
-      "apiCalled": true,
+      "apiCalled": false,
       "siteRankPct6": 5.68,
       "fs": {
         "sale": [
@@ -31369,12 +31358,12 @@ window.TEAM2_DATA = {
         "m3": 5,
         "m6": 0
       },
-      "ma150Slope": 8.38,
+      "ma150Slope": 8.06,
       "ta": {
-        "price": 130.38,
-        "resistance": 131.24,
+        "price": 131.22,
+        "resistance": 136.72,
         "support": 125.34,
-        "contraction": 0.59,
+        "contraction": 0.55,
         "trend": "up"
       },
       "top2Gaps": {
@@ -31639,20 +31628,20 @@ window.TEAM2_DATA = {
       "cnbc": [],
       "kis": {
         "ticker": "MANE",
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "source": "한국투자증권 Open API",
-        "per": 49.77,
-        "pbr": 6.91,
+        "per": 50.1,
+        "pbr": 6.95,
         "eps": 2.62,
         "bps": 18.88,
         "shares": 42195473,
-        "marketCapM": 5501,
+        "marketCapM": 5537,
         "high52": 156.63,
         "high52Date": "2026-11-11",
         "low52": 32,
         "low52Date": "2026-02-04",
-        "last": 130.38,
-        "prevClose": 126.04,
+        "last": 131.22,
+        "prevClose": 130.38,
         "nameKo": "VERADERMICS INC",
         "nameEn": "VERADERMICS INC",
         "listedOn": "2026-02-04",
@@ -31662,7 +31651,7 @@ window.TEAM2_DATA = {
       "estimates": {
         "ticker": "MANE",
         "url": "https://finance.yahoo.com/quote/MANE/analysis/",
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "source": "Yahoo Finance",
         "periods": [
           {
@@ -31873,45 +31862,45 @@ window.TEAM2_DATA = {
           ]
         },
         "nextEarnings": {
-          "date": "2026-11-10",
-          "upcoming": false,
-          "estimated": false
+          "date": "2027-03-29",
+          "upcoming": true,
+          "estimated": true
         }
       },
       "setup": {
         "state": "pre",
         "grade": "C",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "pivot": 156.63,
         "stop": 148.42,
-        "adrPct": 6.3,
-        "distToPivotPct": -16.76,
-        "distToPivotAdr": -2.66,
+        "adrPct": 6.26,
+        "distToPivotPct": -16.22,
+        "distToPivotAdr": -2.59,
         "riskPerSharePct": 5.24,
-        "extensionAdr": 0.41,
+        "extensionAdr": 0.49,
         "breakDate": null,
         "metrics": {
-          "baseBars": 14,
-          "baseWeeks": 2.8,
+          "baseBars": 15,
+          "baseWeeks": 3,
           "depthPct": 24,
           "priorMovePct": 67,
           "higherLows": 0,
-          "contraction": 0.59,
+          "contraction": 0.55,
           "closeRange10Adr": 1.7,
-          "surf10": 0.41,
-          "surf20": -0.33,
-          "slope20": -2.45,
+          "surf10": 0.49,
+          "surf20": -0.17,
+          "slope20": -2.07,
           "baseLow": 118.99,
           "lastSwingLow": 118.99
         },
         "reasons": [
           "선행 상승 +67%",
-          "베이스 2.8주",
+          "베이스 3주",
           "깊이 24%",
           "✗ 저점 상승 0회",
-          "진폭 0.59배 · 10일 종가폭 1.7 ADR",
-          "✗ 10일선 +0.4 ADR · 20일선 -0.3 ADR",
-          "✗ 20일선 기울기 -2.45%"
+          "진폭 0.55배 · 10일 종가폭 1.7 ADR",
+          "✗ 10일선 +0.5 ADR · 20일선 -0.2 ADR",
+          "✗ 20일선 기울기 -2.07%"
         ]
       },
       "checks": {
@@ -31924,27 +31913,27 @@ window.TEAM2_DATA = {
           {
             "item": "횡보 길이",
             "status": "충족",
-            "evidence": "베이스 2.8주 · 기준 2~8주"
+            "evidence": "베이스 3주 · 기준 2~8주"
           },
           {
             "item": "저점 높아짐",
             "status": "미충족",
-            "evidence": "저점 상승 0회 · 진폭 0.59배(1 미만이면 좁아짐)"
+            "evidence": "저점 상승 0회 · 진폭 0.55배(1 미만이면 좁아짐)"
           },
           {
             "item": "깊이",
             "status": "충족",
-            "evidence": "베이스 깊이 24% · ADR 6.3%의 3.8배 · 선행 상승의 절반 34%"
+            "evidence": "베이스 깊이 24% · ADR 6.26%의 3.8배 · 선행 상승의 절반 34%"
           },
           {
             "item": "이평선 위",
             "status": "미충족",
-            "evidence": "종가 130.38 · 20일선 133.07 · 50일선 126.73"
+            "evidence": "종가 131.22 · 20일선 132.65 · 50일선 127.22"
           },
           {
             "item": "거래량 마름",
             "status": "미충족",
-            "evidence": "최근 5일 거래량 = 20일 평균의 0.71배 (보통) · 기준 0.7 이하"
+            "evidence": "최근 5일 거래량 = 20일 평균의 0.73배 (보통) · 기준 0.7 이하"
           },
           {
             "item": "돌파 거래량",
@@ -31954,17 +31943,17 @@ window.TEAM2_DATA = {
           {
             "item": "피벗 거리",
             "status": "미충족",
-            "evidence": "피벗 156.63까지 -16.76% (-2.66 ADR) · 기준 1 ADR 이내"
+            "evidence": "피벗 156.63까지 -16.22% (-2.59 ADR) · 기준 1 ADR 이내"
           },
           {
             "item": "손절 폭",
             "status": "충족",
-            "evidence": "예비 손절 폭 5.24% · ADR 6.3%"
+            "evidence": "예비 손절 폭 5.24% · ADR 6.26%"
           },
           {
             "item": "10일선 이격",
             "status": "충족",
-            "evidence": "10일선 위 0.4 ADR · 기준 2 ADR 이하"
+            "evidence": "10일선 위 0.5 ADR · 기준 2 ADR 이하"
           },
           {
             "item": "시장",
@@ -31991,7 +31980,7 @@ window.TEAM2_DATA = {
           {
             "item": "S 수급",
             "status": "미충족",
-            "evidence": "최근 5일 거래량 0.71배(20일 평균 대비) · 오늘 거래대금 0.49배(상승일) · 상장주식 42M주(한국투자증권) · 유통주식은 확인 불가"
+            "evidence": "최근 5일 거래량 0.73배(20일 평균 대비) · 오늘 거래대금 0.49배(상승일) · 상장주식 42M주(한국투자증권) · 유통주식은 확인 불가"
           },
           {
             "item": "L 주도주",
@@ -32078,7 +32067,7 @@ window.TEAM2_DATA = {
       "epsNy": 26.82,
       "bbCenterBrk5d": false,
       "newHigh52": false,
-      "apiCalled": true,
+      "apiCalled": false,
       "siteRankPct6": 1.62,
       "fs": {
         "sale": [
@@ -32108,12 +32097,12 @@ window.TEAM2_DATA = {
         "m3": 0,
         "m6": 55
       },
-      "ma150Slope": 13.32,
+      "ma150Slope": 13.11,
       "ta": {
-        "price": 111.17,
+        "price": 108.54,
         "resistance": 126.4,
         "support": 97.44,
-        "contraction": 1,
+        "contraction": 0.91,
         "trend": "up"
       },
       "top2Gaps": {
@@ -32128,9 +32117,9 @@ window.TEAM2_DATA = {
       },
       "ma150SlopeDir": "up",
       "wrs": {
-        "m1": 0.0434,
-        "m3": 0.1446,
-        "m6": 0.5341,
+        "m1": 0.0437,
+        "m3": 0.145,
+        "m6": 0.5328,
         "rankPct6": 2.26,
         "count": 6
       },
@@ -32848,20 +32837,20 @@ window.TEAM2_DATA = {
       ],
       "kis": {
         "ticker": "HNGE",
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "source": "한국투자증권 Open API",
-        "per": 55.99,
-        "pbr": 30.16,
+        "per": 54.67,
+        "pbr": 29.44,
         "eps": 1.99,
         "bps": 3.69,
         "shares": 68485050,
-        "marketCapM": 7613,
+        "marketCapM": 7433,
         "high52": 126.4,
         "high52Date": "2026-11-11",
         "low52": 30.08,
         "low52Date": "2026-02-09",
-        "last": 111.17,
-        "prevClose": 109.06,
+        "last": 108.54,
+        "prevClose": 111.17,
         "nameKo": "힌지 헬스",
         "nameEn": "HINGE HEALTH INC",
         "listedOn": "2025-05-22",
@@ -32871,7 +32860,7 @@ window.TEAM2_DATA = {
       "estimates": {
         "ticker": "HNGE",
         "url": "https://finance.yahoo.com/quote/HNGE/analysis/",
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "source": "Yahoo Finance",
         "periods": [
           {
@@ -33147,37 +33136,37 @@ window.TEAM2_DATA = {
       "setup": {
         "state": "pre",
         "grade": "C",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "pivot": 126.4,
-        "stop": 120.38,
-        "adrPct": 5.41,
-        "distToPivotPct": -12.05,
-        "distToPivotAdr": -2.23,
-        "riskPerSharePct": 4.76,
-        "extensionAdr": -0.13,
+        "stop": 120.4,
+        "adrPct": 5.53,
+        "distToPivotPct": -14.13,
+        "distToPivotAdr": -2.56,
+        "riskPerSharePct": 4.75,
+        "extensionAdr": -0.45,
         "breakDate": null,
         "metrics": {
-          "baseBars": 24,
-          "baseWeeks": 4.8,
+          "baseBars": 25,
+          "baseWeeks": 5,
           "depthPct": 18.5,
           "priorMovePct": 74.2,
           "higherLows": 1,
-          "contraction": 1,
+          "contraction": 0.91,
           "closeRange10Adr": 2.6,
-          "surf10": -0.13,
-          "surf20": -0.69,
-          "slope20": -1.01,
+          "surf10": -0.45,
+          "surf20": -1.09,
+          "slope20": -1.02,
           "baseLow": 103.07,
           "lastSwingLow": 112.8
         },
         "reasons": [
           "선행 상승 +74%",
-          "베이스 4.8주",
+          "베이스 5주",
           "깊이 18.5%",
           "저점 상승 1회",
-          "✗ 진폭 1배 · 10일 종가폭 2.6 ADR",
-          "✗ 10일선 -0.1 ADR · 20일선 -0.7 ADR",
-          "✗ 20일선 기울기 -1.01%"
+          "✗ 진폭 0.91배 · 10일 종가폭 2.6 ADR",
+          "✗ 10일선 -0.5 ADR · 20일선 -1.1 ADR",
+          "✗ 20일선 기울기 -1.02%"
         ]
       },
       "checks": {
@@ -33190,27 +33179,27 @@ window.TEAM2_DATA = {
           {
             "item": "횡보 길이",
             "status": "충족",
-            "evidence": "베이스 4.8주 · 기준 2~8주"
+            "evidence": "베이스 5주 · 기준 2~8주"
           },
           {
             "item": "저점 높아짐",
-            "status": "미충족",
-            "evidence": "저점 상승 1회 · 진폭 1배(1 미만이면 좁아짐)"
+            "status": "충족",
+            "evidence": "저점 상승 1회 · 진폭 0.91배(1 미만이면 좁아짐)"
           },
           {
             "item": "깊이",
             "status": "충족",
-            "evidence": "베이스 깊이 18.5% · ADR 5.41%의 3.4배 · 선행 상승의 절반 37%"
+            "evidence": "베이스 깊이 18.5% · ADR 5.53%의 3.3배 · 선행 상승의 절반 37%"
           },
           {
             "item": "이평선 위",
             "status": "미충족",
-            "evidence": "종가 111.17 · 20일선 115.34 · 50일선 107.36"
+            "evidence": "종가 108.54 · 20일선 115.05 · 50일선 107.63"
           },
           {
             "item": "거래량 마름",
             "status": "충족",
-            "evidence": "최근 5일 거래량 = 20일 평균의 0.56배 · 기준 0.7 이하"
+            "evidence": "최근 5일 거래량 = 20일 평균의 0.55배 · 기준 0.7 이하"
           },
           {
             "item": "돌파 거래량",
@@ -33220,17 +33209,17 @@ window.TEAM2_DATA = {
           {
             "item": "피벗 거리",
             "status": "미충족",
-            "evidence": "피벗 126.4까지 -12.05% (-2.23 ADR) · 기준 1 ADR 이내"
+            "evidence": "피벗 126.4까지 -14.13% (-2.56 ADR) · 기준 1 ADR 이내"
           },
           {
             "item": "손절 폭",
             "status": "충족",
-            "evidence": "예비 손절 폭 4.76% · ADR 5.41%"
+            "evidence": "예비 손절 폭 4.75% · ADR 5.53%"
           },
           {
             "item": "10일선 이격",
             "status": "충족",
-            "evidence": "10일선 위 -0.1 ADR · 기준 2 ADR 이하"
+            "evidence": "10일선 위 -0.4 ADR · 기준 2 ADR 이하"
           },
           {
             "item": "시장",
@@ -33257,7 +33246,7 @@ window.TEAM2_DATA = {
           {
             "item": "S 수급",
             "status": "충족",
-            "evidence": "최근 5일 거래량 0.56배(20일 평균 대비) · 오늘 거래대금 0.18배(상승일) · 상장주식 68M주(한국투자증권) · 유통주식은 확인 불가"
+            "evidence": "최근 5일 거래량 0.55배(20일 평균 대비) · 오늘 거래대금 0.18배(상승일) · 상장주식 68M주(한국투자증권) · 유통주식은 확인 불가"
           },
           {
             "item": "L 주도주",
@@ -33344,7 +33333,7 @@ window.TEAM2_DATA = {
       "epsNy": 23.6,
       "bbCenterBrk5d": false,
       "newHigh52": false,
-      "apiCalled": true,
+      "apiCalled": false,
       "siteRankPct6": 12.71,
       "fs": {
         "sale": [
@@ -33374,12 +33363,12 @@ window.TEAM2_DATA = {
         "m3": 0,
         "m6": 0
       },
-      "ma150Slope": 2.45,
+      "ma150Slope": 2.49,
       "ta": {
-        "price": 99.38,
-        "resistance": 110,
+        "price": 98.22,
+        "resistance": 98.92,
         "support": 90.83,
-        "contraction": 0.76,
+        "contraction": 0.82,
         "trend": "up"
       },
       "top2Gaps": {
@@ -33489,7 +33478,7 @@ window.TEAM2_DATA = {
       "nameKo": "챔피언 홈스",
       "nameEn": "CHAMPION HOMES INC",
       "detail": {
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "nameKo": "챔피언 홈스",
         "nameEn": "CHAMPION HOMES INC",
         "infomaxCode": "NYS:SKY",
@@ -33506,6 +33495,21 @@ window.TEAM2_DATA = {
             "netIncome": "NetIncomeLoss"
           },
           "quarters": [
+            {
+              "periodStart": "2026-06-28",
+              "periodEnd": "2026-09-26",
+              "derived": false,
+              "revenue": 727032000,
+              "profit": 65783000,
+              "netIncome": 52661000,
+              "margin": 9,
+              "yoy": {
+                "revenue": 6.2,
+                "profit": -12.1,
+                "netIncome": -9.5,
+                "priorEnd": "2025-09-27"
+              }
+            },
             {
               "periodStart": "2026-03-29",
               "periodEnd": "2026-06-27",
@@ -33549,21 +33553,6 @@ window.TEAM2_DATA = {
                 "profit": -14.2,
                 "netIncome": -11.7,
                 "priorEnd": "2024-12-28"
-              }
-            },
-            {
-              "periodStart": "2025-06-29",
-              "periodEnd": "2025-09-27",
-              "derived": false,
-              "revenue": 684429000,
-              "profit": 74815000,
-              "netIncome": 58199000,
-              "margin": 10.9,
-              "yoy": {
-                "revenue": 11,
-                "profit": 12.2,
-                "netIncome": 6.3,
-                "priorEnd": "2024-09-28"
               }
             }
           ],
@@ -33789,20 +33778,20 @@ window.TEAM2_DATA = {
       "cnbc": [],
       "kis": {
         "ticker": "SKY",
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "source": "한국투자증권 Open API",
-        "per": 29.61,
-        "pbr": 3.38,
+        "per": 29.26,
+        "pbr": 3.34,
         "eps": 3.36,
         "bps": 29.37,
         "shares": 53762100,
-        "marketCapM": 5343,
+        "marketCapM": 5281,
         "high52": 99.51,
         "high52Date": "2026-11-27",
         "low52": 63.865,
         "low52Date": "2026-05-19",
-        "last": 99.38,
-        "prevClose": 97.76,
+        "last": 98.22,
+        "prevClose": 99.38,
         "nameKo": "챔피언 홈스",
         "nameEn": "CHAMPION HOMES INC",
         "listedOn": null,
@@ -33812,7 +33801,7 @@ window.TEAM2_DATA = {
       "estimates": {
         "ticker": "SKY",
         "url": "https://finance.yahoo.com/quote/SKY/analysis/",
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "source": "Yahoo Finance",
         "periods": [
           {
@@ -34028,14 +34017,14 @@ window.TEAM2_DATA = {
       "setup": {
         "state": "post",
         "grade": "A",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "pivot": 97.56,
         "stop": 93.55,
-        "adrPct": 4.24,
-        "distToPivotPct": 1.87,
-        "distToPivotAdr": 0.44,
+        "adrPct": 3.97,
+        "distToPivotPct": 0.68,
+        "distToPivotAdr": 0.17,
         "riskPerSharePct": 4.11,
-        "extensionAdr": 1.36,
+        "extensionAdr": 1.02,
         "breakDate": "2026-11-25",
         "metrics": {
           "baseBars": 14,
@@ -34081,17 +34070,17 @@ window.TEAM2_DATA = {
           {
             "item": "깊이",
             "status": "충족",
-            "evidence": "베이스 깊이 10.4% · ADR 4.24%의 2.5배 · 선행 상승의 절반 16%"
+            "evidence": "베이스 깊이 10.4% · ADR 3.97%의 2.6배 · 선행 상승의 절반 16%"
           },
           {
             "item": "이평선 위",
             "status": "충족",
-            "evidence": "종가 99.38 · 20일선 92.58 · 50일선 86.3"
+            "evidence": "종가 98.22 · 20일선 93.26 · 50일선 86.57"
           },
           {
             "item": "거래량 마름",
             "status": "미충족",
-            "evidence": "최근 5일 거래량 = 20일 평균의 0.79배 (보통) · 기준 0.7 이하"
+            "evidence": "최근 5일 거래량 = 20일 평균의 0.85배 (보통) · 기준 0.7 이하"
           },
           {
             "item": "돌파 거래량",
@@ -34105,13 +34094,13 @@ window.TEAM2_DATA = {
           },
           {
             "item": "손절 폭",
-            "status": "충족",
-            "evidence": "예비 손절 폭 4.11% · ADR 4.24%"
+            "status": "미충족",
+            "evidence": "예비 손절 폭 4.11% · ADR 3.97%"
           },
           {
             "item": "10일선 이격",
             "status": "충족",
-            "evidence": "10일선 위 1.4 ADR · 기준 2 ADR 이하"
+            "evidence": "10일선 위 1 ADR · 기준 2 ADR 이하"
           },
           {
             "item": "시장",
@@ -34138,7 +34127,7 @@ window.TEAM2_DATA = {
           {
             "item": "S 수급",
             "status": "미충족",
-            "evidence": "최근 5일 거래량 0.79배(20일 평균 대비) · 오늘 거래대금 0.35배(상승일) · 상장주식 54M주(한국투자증권) · 유통주식은 확인 불가"
+            "evidence": "최근 5일 거래량 0.85배(20일 평균 대비) · 오늘 거래대금 0.35배(상승일) · 상장주식 54M주(한국투자증권) · 유통주식은 확인 불가"
           },
           {
             "item": "L 주도주",
@@ -34226,7 +34215,7 @@ window.TEAM2_DATA = {
       "epsNy": 41.66,
       "bbCenterBrk5d": false,
       "newHigh52": false,
-      "apiCalled": true,
+      "apiCalled": false,
       "siteRankPct6": 1.98,
       "fs": {
         "sale": [
@@ -34256,11 +34245,11 @@ window.TEAM2_DATA = {
         "m3": 7,
         "m6": 3
       },
-      "ma150Slope": 11.39,
+      "ma150Slope": 10.97,
       "ta": {
-        "price": 106.54,
-        "resistance": 108.93,
-        "support": 93,
+        "price": 110.68,
+        "resistance": 115.76,
+        "support": 98.36,
         "contraction": 0.68,
         "trend": "mixed"
       },
@@ -34978,20 +34967,20 @@ window.TEAM2_DATA = {
       ],
       "kis": {
         "ticker": "GRAL",
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "source": "한국투자증권 Open API",
-        "per": 11.22,
-        "pbr": 1.94,
+        "per": 11.65,
+        "pbr": 2.02,
         "eps": 9.5,
         "bps": 54.82,
         "shares": 44962170,
-        "marketCapM": 4790,
+        "marketCapM": 4976,
         "high52": 166.475,
         "high52Date": "2026-10-06",
         "low52": 41.5,
         "low52Date": "2026-02-23",
-        "last": 106.54,
-        "prevClose": 103.98,
+        "last": 110.675,
+        "prevClose": 106.54,
         "nameKo": "그레일",
         "nameEn": "GRAIL INC",
         "listedOn": "2024-06-25",
@@ -35001,7 +34990,7 @@ window.TEAM2_DATA = {
       "estimates": {
         "ticker": "GRAL",
         "url": "https://finance.yahoo.com/quote/GRAL/analysis/",
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "source": "Yahoo Finance",
         "periods": [
           {
@@ -35277,37 +35266,37 @@ window.TEAM2_DATA = {
       "setup": {
         "state": "pre",
         "grade": "C",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "pivot": 166.48,
-        "stop": 157.88,
-        "adrPct": 8.07,
-        "distToPivotPct": -36,
-        "distToPivotAdr": -4.46,
-        "riskPerSharePct": 5.16,
-        "extensionAdr": 0.14,
+        "stop": 157.9,
+        "adrPct": 7.75,
+        "distToPivotPct": -33.52,
+        "distToPivotAdr": -4.33,
+        "riskPerSharePct": 5.15,
+        "extensionAdr": 0.69,
         "breakDate": null,
         "metrics": {
-          "baseBars": 38,
-          "baseWeeks": 7.6,
+          "baseBars": 39,
+          "baseWeeks": 7.8,
           "depthPct": 40.9,
           "priorMovePct": 174,
           "higherLows": 0,
           "contraction": 0.68,
-          "closeRange10Adr": 1.9,
-          "surf10": 0.14,
-          "surf20": -1.3,
-          "slope20": -8.59,
+          "closeRange10Adr": 1.3,
+          "surf10": 0.69,
+          "surf20": -0.63,
+          "slope20": -8.68,
           "baseLow": 98.36,
           "lastSwingLow": 98.36
         },
         "reasons": [
           "선행 상승 +174%",
-          "베이스 7.6주",
+          "베이스 7.8주",
           "✗ 깊이 40.9%",
           "✗ 저점 상승 0회",
-          "진폭 0.68배 · 10일 종가폭 1.9 ADR",
-          "✗ 10일선 +0.1 ADR · 20일선 -1.3 ADR",
-          "✗ 20일선 기울기 -8.59%"
+          "진폭 0.68배 · 10일 종가폭 1.3 ADR",
+          "✗ 10일선 +0.7 ADR · 20일선 -0.6 ADR",
+          "✗ 20일선 기울기 -8.68%"
         ]
       },
       "checks": {
@@ -35320,7 +35309,7 @@ window.TEAM2_DATA = {
           {
             "item": "횡보 길이",
             "status": "충족",
-            "evidence": "베이스 7.6주 · 기준 2~8주"
+            "evidence": "베이스 7.8주 · 기준 2~8주"
           },
           {
             "item": "저점 높아짐",
@@ -35330,17 +35319,17 @@ window.TEAM2_DATA = {
           {
             "item": "깊이",
             "status": "충족",
-            "evidence": "베이스 깊이 40.9% · ADR 8.07%의 5.1배 · 선행 상승의 절반 87%"
+            "evidence": "베이스 깊이 40.9% · ADR 7.75%의 5.3배 · 선행 상승의 절반 87%"
           },
           {
             "item": "이평선 위",
             "status": "미충족",
-            "evidence": "종가 106.54 · 20일선 117.69 · 50일선 126.23 — 50일선 아래(원문: 사지 않음)"
+            "evidence": "종가 110.68 · 20일선 116.05 · 50일선 126.83 — 50일선 아래(원문: 사지 않음)"
           },
           {
             "item": "거래량 마름",
-            "status": "미충족",
-            "evidence": "최근 5일 거래량 = 20일 평균의 0.75배 (보통) · 기준 0.7 이하"
+            "status": "충족",
+            "evidence": "최근 5일 거래량 = 20일 평균의 0.69배 · 기준 0.7 이하"
           },
           {
             "item": "돌파 거래량",
@@ -35350,17 +35339,17 @@ window.TEAM2_DATA = {
           {
             "item": "피벗 거리",
             "status": "미충족",
-            "evidence": "피벗 166.48까지 -36% (-4.46 ADR) · 기준 1 ADR 이내"
+            "evidence": "피벗 166.48까지 -33.52% (-4.33 ADR) · 기준 1 ADR 이내"
           },
           {
             "item": "손절 폭",
             "status": "충족",
-            "evidence": "예비 손절 폭 5.16% · ADR 8.07%"
+            "evidence": "예비 손절 폭 5.15% · ADR 7.75%"
           },
           {
             "item": "10일선 이격",
             "status": "충족",
-            "evidence": "10일선 위 0.1 ADR · 기준 2 ADR 이하"
+            "evidence": "10일선 위 0.7 ADR · 기준 2 ADR 이하"
           },
           {
             "item": "시장",
@@ -35386,8 +35375,8 @@ window.TEAM2_DATA = {
           },
           {
             "item": "S 수급",
-            "status": "미충족",
-            "evidence": "최근 5일 거래량 0.75배(20일 평균 대비) · 오늘 거래대금 0.23배(상승일) · 상장주식 45M주(한국투자증권) · 유통주식은 확인 불가"
+            "status": "충족",
+            "evidence": "최근 5일 거래량 0.69배(20일 평균 대비) · 오늘 거래대금 0.23배(상승일) · 상장주식 45M주(한국투자증권) · 유통주식은 확인 불가"
           },
           {
             "item": "L 주도주",
@@ -35474,7 +35463,7 @@ window.TEAM2_DATA = {
       "epsNy": 20.21,
       "bbCenterBrk5d": true,
       "newHigh52": false,
-      "apiCalled": true,
+      "apiCalled": false,
       "siteRankPct6": 20.47,
       "fs": {
         "sale": [
@@ -35504,12 +35493,12 @@ window.TEAM2_DATA = {
         "m3": 0,
         "m6": 0
       },
-      "ma150Slope": 0.03,
+      "ma150Slope": 0.11,
       "ta": {
-        "price": 101.25,
+        "price": 99.88,
         "resistance": 107.99,
-        "support": 100,
-        "contraction": 1.04,
+        "support": 91.01,
+        "contraction": 1.11,
         "trend": "mixed"
       },
       "top2Gaps": {
@@ -35830,20 +35819,20 @@ window.TEAM2_DATA = {
       "cnbc": [],
       "kis": {
         "ticker": "DNTH",
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "source": "한국투자증권 Open API",
-        "per": 25.36,
-        "pbr": 4.59,
+        "per": 25.02,
+        "pbr": 4.53,
         "eps": 3.99,
         "bps": 22.05,
         "shares": 56312700,
-        "marketCapM": 5702,
+        "marketCapM": 5625,
         "high52": 117.875,
         "high52Date": "2026-08-19",
         "low52": 35.84,
         "low52Date": "2026-01-06",
-        "last": 101.25,
-        "prevClose": 99.01,
+        "last": 99.88,
+        "prevClose": 101.25,
         "nameKo": "다이앤서스 테라퓨틱스",
         "nameEn": "DIANTHUS THERAPEUTICS INC",
         "listedOn": "2023-09-12",
@@ -35853,7 +35842,7 @@ window.TEAM2_DATA = {
       "estimates": {
         "ticker": "DNTH",
         "url": "https://finance.yahoo.com/quote/DNTH/analysis/",
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "source": "Yahoo Finance",
         "periods": [
           {
@@ -36061,22 +36050,22 @@ window.TEAM2_DATA = {
           ]
         },
         "nextEarnings": {
-          "date": "2026-11-04",
-          "upcoming": false,
-          "estimated": false
+          "date": "2027-03-09",
+          "upcoming": true,
+          "estimated": true
         }
       },
       "setup": {
         "state": "post",
         "grade": "A",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "pivot": 93.81,
         "stop": 88.78,
-        "adrPct": 5.76,
-        "distToPivotPct": 7.93,
-        "distToPivotAdr": 1.38,
+        "adrPct": 5.97,
+        "distToPivotPct": 6.47,
+        "distToPivotAdr": 1.08,
         "riskPerSharePct": 5.36,
-        "extensionAdr": 1.68,
+        "extensionAdr": 1.27,
         "breakDate": "2026-11-24",
         "metrics": {
           "baseBars": 18,
@@ -36122,17 +36111,17 @@ window.TEAM2_DATA = {
           {
             "item": "깊이",
             "status": "미충족",
-            "evidence": "베이스 깊이 17.6% · ADR 5.76%의 3.1배 · 선행 상승의 절반 18%"
+            "evidence": "베이스 깊이 17.6% · ADR 5.97%의 2.9배 · 선행 상승의 절반 18%"
           },
           {
             "item": "이평선 위",
             "status": "충족",
-            "evidence": "종가 101.25 · 20일선 88.88 · 50일선 85.91"
+            "evidence": "종가 99.88 · 20일선 89.75 · 50일선 85.97"
           },
           {
             "item": "거래량 마름",
             "status": "미충족",
-            "evidence": "최근 5일 거래량 = 20일 평균의 0.9배 (보통) · 기준 0.7 이하"
+            "evidence": "최근 5일 거래량 = 20일 평균의 0.91배 (보통) · 기준 0.7 이하"
           },
           {
             "item": "돌파 거래량",
@@ -36147,12 +36136,12 @@ window.TEAM2_DATA = {
           {
             "item": "손절 폭",
             "status": "충족",
-            "evidence": "예비 손절 폭 5.36% · ADR 5.76%"
+            "evidence": "예비 손절 폭 5.36% · ADR 5.97%"
           },
           {
             "item": "10일선 이격",
             "status": "충족",
-            "evidence": "10일선 위 1.7 ADR · 기준 2 ADR 이하"
+            "evidence": "10일선 위 1.3 ADR · 기준 2 ADR 이하"
           },
           {
             "item": "시장",
@@ -36179,7 +36168,7 @@ window.TEAM2_DATA = {
           {
             "item": "S 수급",
             "status": "미충족",
-            "evidence": "최근 5일 거래량 0.9배(20일 평균 대비) · 오늘 거래대금 0.48배(상승일) · 상장주식 56M주(한국투자증권) · 유통주식은 확인 불가"
+            "evidence": "최근 5일 거래량 0.91배(20일 평균 대비) · 오늘 거래대금 0.48배(상승일) · 상장주식 56M주(한국투자증권) · 유통주식은 확인 불가"
           },
           {
             "item": "L 주도주",
@@ -36266,7 +36255,7 @@ window.TEAM2_DATA = {
       "epsNy": 8.44,
       "bbCenterBrk5d": false,
       "newHigh52": false,
-      "apiCalled": true,
+      "apiCalled": false,
       "siteRankPct6": 1.8,
       "fs": null,
       "top2Since": {
@@ -36279,12 +36268,12 @@ window.TEAM2_DATA = {
         "m3": 0,
         "m6": 1
       },
-      "ma150Slope": 8.58,
+      "ma150Slope": 8.33,
       "ta": {
-        "price": 71.36,
+        "price": 69.84,
         "resistance": 77.36,
-        "support": 70.61,
-        "contraction": 0.9,
+        "support": 67.97,
+        "contraction": 0.92,
         "trend": "mixed"
       },
       "top2Gaps": {
@@ -36299,7 +36288,7 @@ window.TEAM2_DATA = {
       },
       "ma150SlopeDir": "up",
       "wrs": {
-        "m1": 0.0042,
+        "m1": 0.0043,
         "m3": 0.0148,
         "m6": 0.2128,
         "rankPct6": 36.09,
@@ -36329,20 +36318,20 @@ window.TEAM2_DATA = {
       ],
       "kis": {
         "ticker": "RNG",
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "source": "한국투자증권 Open API",
-        "per": 9.51,
+        "per": 9.31,
         "pbr": 0,
         "eps": 7.5,
         "bps": 0,
         "shares": 74700800,
-        "marketCapM": 5331,
+        "marketCapM": 5217,
         "high52": 97.9749,
         "high52Date": "2026-10-23",
         "low52": 23.9708,
         "low52Date": "2026-02-03",
-        "last": 71.36,
-        "prevClose": 71.13,
+        "last": 69.84,
+        "prevClose": 71.36,
         "nameKo": "링센트럴",
         "nameEn": "RINGCENTRAL INC",
         "listedOn": null,
@@ -36352,7 +36341,7 @@ window.TEAM2_DATA = {
       "estimates": {
         "ticker": "RNG",
         "url": "https://finance.yahoo.com/quote/RNG/analysis/",
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "source": "Yahoo Finance",
         "periods": [
           {
@@ -36513,9 +36502,9 @@ window.TEAM2_DATA = {
           "upgrades": 0,
           "downgrades": 0,
           "initiations": 1,
-          "ptRaised": 10,
+          "ptRaised": 9,
           "ptLowered": 0,
-          "total": 11,
+          "total": 10,
           "recent": [
             {
               "date": "2026-10-26",
@@ -36628,37 +36617,37 @@ window.TEAM2_DATA = {
       "setup": {
         "state": "pre",
         "grade": "C",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "pivot": 98.14,
-        "stop": 94.85,
-        "adrPct": 4.61,
-        "distToPivotPct": -27.29,
-        "distToPivotAdr": -5.92,
-        "riskPerSharePct": 3.35,
-        "extensionAdr": 0.16,
+        "stop": 94.97,
+        "adrPct": 4.54,
+        "distToPivotPct": -28.84,
+        "distToPivotAdr": -6.35,
+        "riskPerSharePct": 3.23,
+        "extensionAdr": -0.14,
         "breakDate": null,
         "metrics": {
-          "baseBars": 24,
-          "baseWeeks": 4.8,
+          "baseBars": 25,
+          "baseWeeks": 5,
           "depthPct": 33.1,
           "priorMovePct": 86.5,
           "higherLows": 0,
-          "contraction": 0.9,
-          "closeRange10Adr": 2.7,
-          "surf10": 0.16,
-          "surf20": -0.61,
-          "slope20": -4.99,
+          "contraction": 0.92,
+          "closeRange10Adr": 2.4,
+          "surf10": -0.14,
+          "surf20": -0.93,
+          "slope20": -4.7,
           "baseLow": 65.62,
           "lastSwingLow": 65.62
         },
         "reasons": [
           "선행 상승 +87%",
-          "베이스 4.8주",
+          "베이스 5주",
           "✗ 깊이 33.1%",
           "✗ 저점 상승 0회",
-          "✗ 진폭 0.9배 · 10일 종가폭 2.7 ADR",
-          "✗ 10일선 +0.2 ADR · 20일선 -0.6 ADR",
-          "✗ 20일선 기울기 -4.99%"
+          "진폭 0.92배 · 10일 종가폭 2.4 ADR",
+          "✗ 10일선 -0.1 ADR · 20일선 -0.9 ADR",
+          "✗ 20일선 기울기 -4.7%"
         ]
       },
       "checks": {
@@ -36671,27 +36660,27 @@ window.TEAM2_DATA = {
           {
             "item": "횡보 길이",
             "status": "충족",
-            "evidence": "베이스 4.8주 · 기준 2~8주"
+            "evidence": "베이스 5주 · 기준 2~8주"
           },
           {
             "item": "저점 높아짐",
             "status": "미충족",
-            "evidence": "저점 상승 0회 · 진폭 0.9배(1 미만이면 좁아짐)"
+            "evidence": "저점 상승 0회 · 진폭 0.92배(1 미만이면 좁아짐)"
           },
           {
             "item": "깊이",
             "status": "충족",
-            "evidence": "베이스 깊이 33.1% · ADR 4.61%의 7.2배 · 선행 상승의 절반 43%"
+            "evidence": "베이스 깊이 33.1% · ADR 4.54%의 7.3배 · 선행 상승의 절반 43%"
           },
           {
             "item": "이평선 위",
             "status": "미충족",
-            "evidence": "종가 71.36 · 20일선 73.36 · 50일선 76.78 — 50일선 아래(원문: 사지 않음)"
+            "evidence": "종가 69.84 · 20일선 72.78 · 50일선 76.74 — 50일선 아래(원문: 사지 않음)"
           },
           {
             "item": "거래량 마름",
             "status": "미충족",
-            "evidence": "최근 5일 거래량 = 20일 평균의 1.04배 · 기준 0.7 이하"
+            "evidence": "최근 5일 거래량 = 20일 평균의 0.95배 (보통) · 기준 0.7 이하"
           },
           {
             "item": "돌파 거래량",
@@ -36701,17 +36690,17 @@ window.TEAM2_DATA = {
           {
             "item": "피벗 거리",
             "status": "미충족",
-            "evidence": "피벗 98.14까지 -27.29% (-5.92 ADR) · 기준 1 ADR 이내"
+            "evidence": "피벗 98.14까지 -28.84% (-6.35 ADR) · 기준 1 ADR 이내"
           },
           {
             "item": "손절 폭",
             "status": "충족",
-            "evidence": "예비 손절 폭 3.35% · ADR 4.61%"
+            "evidence": "예비 손절 폭 3.23% · ADR 4.54%"
           },
           {
             "item": "10일선 이격",
             "status": "충족",
-            "evidence": "10일선 위 0.2 ADR · 기준 2 ADR 이하"
+            "evidence": "10일선 위 -0.1 ADR · 기준 2 ADR 이하"
           },
           {
             "item": "시장",
@@ -36738,7 +36727,7 @@ window.TEAM2_DATA = {
           {
             "item": "S 수급",
             "status": "미충족",
-            "evidence": "최근 5일 거래량 1.04배(20일 평균 대비) · 오늘 거래대금 0.35배(상승일) · 상장주식 75M주(한국투자증권) · 유통주식은 확인 불가"
+            "evidence": "최근 5일 거래량 0.95배(20일 평균 대비) · 오늘 거래대금 0.35배(상승일) · 상장주식 75M주(한국투자증권) · 유통주식은 확인 불가"
           },
           {
             "item": "L 주도주",
@@ -36775,7 +36764,7 @@ window.TEAM2_DATA = {
           "pct": 98.06131650135256
         },
         "m6": {
-          "v": 0.3521280805299936,
+          "v": 0.35212796576902955,
           "pct": 81.83047790802524
         }
       },
@@ -36825,7 +36814,7 @@ window.TEAM2_DATA = {
       "epsNy": 16.93,
       "bbCenterBrk5d": false,
       "newHigh52": false,
-      "apiCalled": true,
+      "apiCalled": false,
       "siteRankPct6": 18.21,
       "fs": {
         "sale": [
@@ -36855,13 +36844,13 @@ window.TEAM2_DATA = {
         "m3": 1,
         "m6": 0
       },
-      "ma150Slope": 3.31,
+      "ma150Slope": 3.24,
       "ta": {
-        "price": 106.08,
-        "resistance": 107.29,
+        "price": 113.3,
+        "resistance": 122.64,
         "support": 95.19,
-        "contraction": 1.31,
-        "trend": "mixed"
+        "contraction": 1.35,
+        "trend": "up"
       },
       "top2Gaps": {
         "m1": 0,
@@ -36919,20 +36908,20 @@ window.TEAM2_DATA = {
       ],
       "kis": {
         "ticker": "SIG",
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "source": "한국투자증권 Open API",
-        "per": 12.22,
-        "pbr": 2.24,
+        "per": 13.06,
+        "pbr": 2.39,
         "eps": 8.68,
         "bps": 47.43,
         "shares": 37294200,
-        "marketCapM": 3956,
+        "marketCapM": 4225,
         "high52": 129.2571,
         "high52Date": "2026-11-05",
         "low52": 71.122,
         "low52Date": "2026-05-19",
-        "last": 106.08,
-        "prevClose": 104.35,
+        "last": 113.3,
+        "prevClose": 106.08,
         "nameKo": "시그넷 주얼러스",
         "nameEn": "SIGNET JEWELERS LTD",
         "listedOn": null,
@@ -36942,7 +36931,7 @@ window.TEAM2_DATA = {
       "estimates": {
         "ticker": "SIG",
         "url": "https://finance.yahoo.com/quote/SIG/analysis/",
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "source": "Yahoo Finance",
         "periods": [
           {
@@ -36955,39 +36944,39 @@ window.TEAM2_DATA = {
             "epsAnalysts": 9,
             "epsGrowth": 34.5,
             "epsCur": "USD",
-            "rev": 1398227220,
+            "rev": 1399893890,
             "revAnalysts": 9,
             "revYearAgo": 1391800000,
-            "revGrowth": 0.5,
+            "revGrowth": 0.6,
             "revCur": "USD"
           },
           {
             "period": "+1q",
             "endDate": "2027-01-31",
-            "eps": 7.21,
+            "eps": 7.2,
             "epsLow": 6.73,
             "epsHigh": 7.59,
             "epsYearAgo": 6.25,
             "epsAnalysts": 9,
-            "epsGrowth": 15.4,
+            "epsGrowth": 15.3,
             "epsCur": "USD",
-            "rev": 2379228780,
+            "rev": 2381562110,
             "revAnalysts": 9,
             "revYearAgo": 2345100000,
-            "revGrowth": 1.5,
+            "revGrowth": 1.6,
             "revCur": "USD"
           },
           {
             "period": "0y",
             "endDate": "2027-01-31",
-            "eps": 11.68,
+            "eps": 11.67,
             "epsLow": 11,
             "epsHigh": 12.15,
             "epsYearAgo": 9.6,
             "epsAnalysts": 10,
             "epsGrowth": 21.6,
             "epsCur": "USD",
-            "rev": 6860710400,
+            "rev": 6864310400,
             "revAnalysts": 10,
             "revYearAgo": 6813600000,
             "revGrowth": 0.7,
@@ -36996,17 +36985,17 @@ window.TEAM2_DATA = {
           {
             "period": "+1y",
             "endDate": "2028-01-31",
-            "eps": 13.65,
+            "eps": 13.7,
             "epsLow": 11.98,
             "epsHigh": 16,
-            "epsYearAgo": 11.68,
+            "epsYearAgo": 11.67,
             "epsAnalysts": 10,
-            "epsGrowth": 16.9,
+            "epsGrowth": 17.4,
             "epsCur": "USD",
-            "rev": 6990711340,
+            "rev": 7000111340,
             "revAnalysts": 10,
-            "revYearAgo": 6860710400,
-            "revGrowth": 1.9,
+            "revYearAgo": 6864310400,
+            "revGrowth": 2,
             "revCur": "USD"
           }
         ],
@@ -37016,7 +37005,7 @@ window.TEAM2_DATA = {
             "endDate": "2026-10-31",
             "cur": "USD",
             "now": 0.85,
-            "d7": -2.6,
+            "d7": 0,
             "d30": -2.6,
             "d90": 13.4,
             "ago90": 0.75,
@@ -37029,10 +37018,10 @@ window.TEAM2_DATA = {
             "period": "+1q",
             "endDate": "2027-01-31",
             "cur": "USD",
-            "now": 7.21,
-            "d7": 0.1,
-            "d30": 0.1,
-            "d90": 5,
+            "now": 7.2,
+            "d7": -0.1,
+            "d30": 0,
+            "d90": 4.9,
             "ago90": 6.87,
             "up7": 1,
             "up30": 1,
@@ -37043,10 +37032,10 @@ window.TEAM2_DATA = {
             "period": "0y",
             "endDate": "2027-01-31",
             "cur": "USD",
-            "now": 11.68,
-            "d7": -0.2,
+            "now": 11.67,
+            "d7": -0.1,
             "d30": -0.2,
-            "d90": 8,
+            "d90": 7.9,
             "ago90": 10.82,
             "up7": 1,
             "up30": 11,
@@ -37057,10 +37046,10 @@ window.TEAM2_DATA = {
             "period": "+1y",
             "endDate": "2028-01-31",
             "cur": "USD",
-            "now": 13.65,
-            "d7": 0,
-            "d30": 0,
-            "d90": 10.9,
+            "now": 13.7,
+            "d7": 0.3,
+            "d30": 0.3,
+            "d90": 11.2,
             "ago90": 12.32,
             "up7": 1,
             "up30": 10,
@@ -37218,37 +37207,37 @@ window.TEAM2_DATA = {
       "setup": {
         "state": "pre",
         "grade": "C",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "pivot": 129.26,
-        "stop": 124.04,
-        "adrPct": 4.92,
-        "distToPivotPct": -17.93,
-        "distToPivotAdr": -3.65,
-        "riskPerSharePct": 4.04,
-        "extensionAdr": 0.11,
+        "stop": 123.45,
+        "adrPct": 5.13,
+        "distToPivotPct": -12.35,
+        "distToPivotAdr": -2.41,
+        "riskPerSharePct": 4.49,
+        "extensionAdr": 1.35,
         "breakDate": null,
         "metrics": {
-          "baseBars": 20,
-          "baseWeeks": 4,
+          "baseBars": 31,
+          "baseWeeks": 6.2,
           "depthPct": 25.2,
           "priorMovePct": 63.6,
           "higherLows": 0,
-          "contraction": 1.31,
-          "closeRange10Adr": 3,
-          "surf10": 0.11,
-          "surf20": -1.3,
-          "slope20": -2.82,
+          "contraction": 1.35,
+          "closeRange10Adr": 2.6,
+          "surf10": 1.35,
+          "surf20": 0.12,
+          "slope20": -2.21,
           "baseLow": 96.64,
           "lastSwingLow": 96.64
         },
         "reasons": [
           "선행 상승 +64%",
-          "베이스 4주",
+          "베이스 6.2주",
           "✗ 깊이 25.2%",
           "✗ 저점 상승 0회",
-          "✗ 진폭 1.31배 · 10일 종가폭 3 ADR",
-          "✗ 10일선 +0.1 ADR · 20일선 -1.3 ADR",
-          "✗ 20일선 기울기 -2.82%"
+          "✗ 진폭 1.35배 · 10일 종가폭 2.6 ADR",
+          "10일선 +1.4 ADR · 20일선 +0.1 ADR",
+          "✗ 20일선 기울기 -2.21%"
         ]
       },
       "checks": {
@@ -37261,27 +37250,27 @@ window.TEAM2_DATA = {
           {
             "item": "횡보 길이",
             "status": "충족",
-            "evidence": "베이스 4주 · 기준 2~8주"
+            "evidence": "베이스 6.2주 · 기준 2~8주"
           },
           {
             "item": "저점 높아짐",
             "status": "미충족",
-            "evidence": "저점 상승 0회 · 진폭 1.31배(1 미만이면 좁아짐)"
+            "evidence": "저점 상승 0회 · 진폭 1.35배(1 미만이면 좁아짐)"
           },
           {
             "item": "깊이",
             "status": "충족",
-            "evidence": "베이스 깊이 25.2% · ADR 4.92%의 5.1배 · 선행 상승의 절반 32%"
+            "evidence": "베이스 깊이 25.2% · ADR 5.13%의 4.9배 · 선행 상승의 절반 32%"
           },
           {
             "item": "이평선 위",
-            "status": "미충족",
-            "evidence": "종가 106.08 · 20일선 112.85 · 50일선 109.92 — 50일선 아래(원문: 사지 않음)"
+            "status": "충족",
+            "evidence": "종가 113.3 · 20일선 112.63 · 50일선 110.18"
           },
           {
             "item": "거래량 마름",
             "status": "미충족",
-            "evidence": "최근 5일 거래량 = 20일 평균의 1.09배 · 기준 0.7 이하"
+            "evidence": "최근 5일 거래량 = 20일 평균의 1.06배 · 기준 0.7 이하"
           },
           {
             "item": "돌파 거래량",
@@ -37291,17 +37280,17 @@ window.TEAM2_DATA = {
           {
             "item": "피벗 거리",
             "status": "미충족",
-            "evidence": "피벗 129.26까지 -17.93% (-3.65 ADR) · 기준 1 ADR 이내"
+            "evidence": "피벗 129.26까지 -12.35% (-2.41 ADR) · 기준 1 ADR 이내"
           },
           {
             "item": "손절 폭",
             "status": "충족",
-            "evidence": "예비 손절 폭 4.04% · ADR 4.92%"
+            "evidence": "예비 손절 폭 4.49% · ADR 5.13%"
           },
           {
             "item": "10일선 이격",
             "status": "충족",
-            "evidence": "10일선 위 0.1 ADR · 기준 2 ADR 이하"
+            "evidence": "10일선 위 1.4 ADR · 기준 2 ADR 이하"
           },
           {
             "item": "시장",
@@ -37328,7 +37317,7 @@ window.TEAM2_DATA = {
           {
             "item": "S 수급",
             "status": "미충족",
-            "evidence": "최근 5일 거래량 1.09배(20일 평균 대비) · 오늘 거래대금 0.34배(상승일) · 상장주식 37M주(한국투자증권) · 유통주식은 확인 불가"
+            "evidence": "최근 5일 거래량 1.06배(20일 평균 대비) · 오늘 거래대금 0.34배(상승일) · 상장주식 37M주(한국투자증권) · 유통주식은 확인 불가"
           },
           {
             "item": "L 주도주",
@@ -37367,7 +37356,7 @@ window.TEAM2_DATA = {
           "pct": 5.09467989179441
         },
         "m6": {
-          "v": -0.22933380507687007,
+          "v": -0.22933376123063026,
           "pct": 9.783588818755636
         }
       },
@@ -37415,7 +37404,7 @@ window.TEAM2_DATA = {
       "epsNy": 17.08,
       "bbCenterBrk5d": false,
       "newHigh52": false,
-      "apiCalled": true,
+      "apiCalled": false,
       "siteRankPct6": 90.26,
       "fs": {
         "sale": [
@@ -37445,12 +37434,12 @@ window.TEAM2_DATA = {
         "m3": 0,
         "m6": 0
       },
-      "ma150Slope": 4.81,
+      "ma150Slope": 4.51,
       "ta": {
-        "price": 646.95,
+        "price": 690.46,
         "resistance": 818.67,
-        "support": 363.9,
-        "contraction": 0.93,
+        "support": 652.21,
+        "contraction": 0.91,
         "trend": "down"
       },
       "top2Gaps": {
@@ -37478,7 +37467,7 @@ window.TEAM2_DATA = {
       "nameKo": "마이크론 테크놀로지",
       "nameEn": "MICRON TECHNOLOGY INC",
       "detail": {
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "nameKo": "마이크론 테크놀로지",
         "nameEn": "MICRON TECHNOLOGY INC",
         "infomaxCode": "NAS:MU",
@@ -37564,10 +37553,24 @@ window.TEAM2_DATA = {
           "ticker": "MU",
           "items": [
             {
-              "title": "Micron and SK Hynix Post the Same 80% Margins. Why Is One So Much Cheaper?",
-              "url": "https://www.nasdaq.com/articles/micron-and-sk-hynix-post-same-80-margins-why-one-so-much-cheaper",
-              "date": "2026-11-29",
-              "desc": "Key PointsMicron and SK Hynix both posted roughly 80% margins last quarter, driven by the same AI memory shortage.",
+              "title": "Applied Materials vs. Micron Technology: Which Stock Is a Better Buy for 2027?",
+              "url": "https://www.nasdaq.com/articles/applied-materials-vs-micron-technology-which-stock-better-buy-2027",
+              "date": "2026-11-30",
+              "desc": "Key PointsApplied Materials provides the critical engineering equipment and software used by nearly every major chipmaker in the world.",
+              "publisher": "The Motley Fool",
+              "tier1": false,
+              "direct": true,
+              "tickers": [
+                "AMAT",
+                "AMAT",
+                "MU"
+              ]
+            },
+            {
+              "title": "This Is Bad News for Micron Technology's Stock",
+              "url": "https://www.nasdaq.com/articles/bad-news-micron-technologys-stock",
+              "date": "2026-11-30",
+              "desc": "Key PointsAccording to a report from Trendforce, memory prices could be coming down as early as next year.",
               "publisher": "The Motley Fool",
               "tier1": false,
               "direct": true,
@@ -37577,10 +37580,10 @@ window.TEAM2_DATA = {
               ]
             },
             {
-              "title": "Micron Stock Has Fallen About 47% Since June. Here's My Price Target for the End of 2030.",
-              "url": "https://www.nasdaq.com/articles/micron-stock-has-fallen-about-47-june-heres-my-price-target-end-2030",
-              "date": "2026-11-29",
-              "desc": "Key PointsMicron's adjusted earnings per share grew around ninefold in fiscal 2026.",
+              "title": "Why Micron Stock Moved on Monday",
+              "url": "https://www.nasdaq.com/articles/why-micron-stock-moved-monday",
+              "date": "2026-11-30",
+              "desc": "Key PointsCitigroup just reiterated its buy rating on Sandisk.",
               "publisher": "The Motley Fool",
               "tier1": false,
               "direct": true,
@@ -37590,87 +37593,75 @@ window.TEAM2_DATA = {
               ]
             },
             {
-              "title": "Micron's Dec. 17 Report Matters Less Than Its Forecast for the Next Quarter",
-              "url": "https://www.nasdaq.com/articles/microns-dec-17-report-matters-less-its-forecast-next-quarter",
-              "date": "2026-11-29",
-              "desc": "Key PointsMicron reports fiscal first-quarter results on Dec. 17 after guiding to $61.5 billion in revenue.",
-              "publisher": "The Motley Fool",
-              "tier1": false,
-              "direct": true,
-              "tickers": [
-                "MU",
-                "MU"
-              ]
-            },
-            {
-              "title": "Why Micron Investors Are Giving Thanks After Thanksgiving",
-              "url": "https://www.nasdaq.com/articles/why-micron-investors-are-giving-thanks-after-thanksgiving",
-              "date": "2026-11-27",
-              "desc": "Key PointsMarket pundits say memory stocks got \"oversold.\"",
-              "publisher": "The Motley Fool",
-              "tier1": false,
-              "direct": true,
-              "tickers": [
-                "MU",
-                "MU"
-              ]
-            },
-            {
-              "title": "Here's Why Micron (MU) is a Strong Growth Stock",
-              "url": "https://www.nasdaq.com/articles/heres-why-micron-mu-strong-growth-stock-1",
-              "date": "2026-11-27",
-              "desc": "Wondering how to pick strong, market-beating stocks for your investment portfolio? Look no further than the Zacks Style Scores.",
+              "title": "Micron & 2 Profitable AI Stocks With Huge Upside Potential",
+              "url": "https://www.nasdaq.com/articles/micron-2-profitable-ai-stocks-huge-upside-potential",
+              "date": "2026-11-30",
+              "desc": "Micron, NVIDIA and Microsoft stand out as profitable AI stocks, backed by strong net profit margins and solid projected earnings growth.",
               "publisher": "Zacks",
               "tier1": false,
               "direct": true,
               "tickers": [
-                "MU"
+                "MSFT",
+                "MU",
+                "NVDA"
               ]
             },
             {
-              "title": "Micron's Higher FY27 CapEx: Can Supply Security Boost Its Growth Further?",
-              "url": "https://www.nasdaq.com/articles/microns-higher-fy27-capex-can-supply-security-boost-its-growth-further",
-              "date": "2026-11-27",
-              "desc": "MU ramps up fiscal 2027 CapEx to expand memory production amid booming AI demand, but can tighter supply conditions and new fabs fuel long-term growth?",
-              "publisher": "Zacks",
+              "title": "Micron (MU) Turned $1,000 Into About $33,300 in 10 Years. Then Came a 48% Drop.",
+              "url": "https://www.nasdaq.com/articles/micron-mu-turned-1000-about-33300-10-years-then-came-48-drop",
+              "date": "2026-11-30",
+              "desc": "Key PointsA $1,000 investment in Micron 10 years ago is worth about $33,300, versus about $3,300 for the S&amp;P 500.",
+              "publisher": "The Motley Fool",
               "tier1": false,
               "direct": true,
               "tickers": [
                 "MU",
-                "SNDK"
+                "MU"
               ]
             },
             {
-              "title": "Is Micron Stock a Buy After HPE Said Memory Will Stay Scarce Into 2028?",
-              "url": "https://www.nasdaq.com/articles/micron-stock-buy-after-hpe-said-memory-will-stay-scarce-2028",
-              "date": "2026-11-26",
-              "desc": "Key PointsHPE expects memory supply to stay tight until at least the second half of calendar 2028.",
+              "title": "If You'd Put $10,000 Into Micron on Jan. 1, Here's What You'd Have Now",
+              "url": "https://www.nasdaq.com/articles/if-youd-put-10000-micron-jan-1-heres-what-youd-have-now",
+              "date": "2026-11-30",
+              "desc": "In this video, I will cover how much $10,000 invested in the biggest chip stocks on January 1, 2026, would be worth now, which ones are still winning after the crash, and how cheap stocks like Micron(NASDAQ:MU), Nvidia, Alphabet, and SoFi look today. Watch the short video to lear",
+              "publisher": "The Motley Fool",
+              "tier1": false,
+              "direct": true,
+              "tickers": [
+                "MU",
+                "MU"
+              ]
+            },
+            {
+              "title": "Why Micron Stock Is Gaining Today",
+              "url": "https://www.nasdaq.com/articles/why-micron-stock-gaining-today",
+              "date": "2026-11-30",
+              "desc": "Key PointsMicron stock is up as a rally in South Korea, where regulators and financial firms agreed to expand and start paying into a market stabilization fund, lifted memory chipmakers.",
+              "publisher": "The Motley Fool",
+              "tier1": false,
+              "direct": true,
+              "tickers": [
+                "MU",
+                "MU"
+              ]
+            },
+            {
+              "title": "Nvidia Soared on Monday, but Micron Could Outperform It in 2027",
+              "url": "https://www.nasdaq.com/articles/nvidia-soared-monday-micron-could-outperform-it-2027",
+              "date": "2026-11-30",
+              "desc": "Key PointsMicron is cheaply valued for its growth.",
               "publisher": "The Motley Fool",
               "tier1": false,
               "direct": true,
               "tickers": [
                 "MU",
                 "MU",
-                "HPE"
-              ]
-            },
-            {
-              "title": "Stock Market News for Nov 27, 2026",
-              "url": "https://www.nasdaq.com/articles/stock-market-news-nov-27-2026",
-              "date": "2026-11-27",
-              "desc": "U.S. stock markets closed mixed on Wednesday after a highly choppy session.",
-              "publisher": "Zacks",
-              "tier1": false,
-              "direct": false,
-              "tickers": [
-                "MU",
-                "NVDA",
-                "ORCL"
+                "NVDA"
               ]
             }
           ],
-          "directCount": 7,
-          "total": 9,
+          "directCount": 9,
+          "total": 11,
           "note": "Nasdaq RSS · <nasdaq:tickers> 3개 이하만. 제목에 종목명이 없는 항목은 동종업계 언급일 수 있어 \"관련\"으로 표시합니다. 발행처가 Zacks·Motley Fool 등 애그리게이터일 수 있으니 원문 링크로 확인하세요."
         },
         "filings": [
@@ -37781,8 +37772,8 @@ window.TEAM2_DATA = {
               "date": "2026-11-12",
               "summary": "- '78년 설립된 미국의 IDM(종합 반도체 업체)로 DRAM과 NAND를 포함한 메모리 반도체 생산. 한국의 삼성전자, SK하이닉스와 DRAM 업계 3강 구도 구축- FY26 매출 1,332억달러 중 DRAM 1,007억달러(76%), NAND 318억달러(24%). Al 서버용 HBM, 고용량 DRAM과 SSD가 성장을 주도- 판가 주도 성장. DRAM 397.7억달러(B/G +5%, ASP +19%), NAND 141억달러(B/G +10%, ASP +30%). SSD가 NAND 매출의 70%를 넘어 믹스 개선 효과",
               "pages": "1",
-              "secureId": "eqmkkxgilxmizelgcgxeeic",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmkkxgilxmizelgcgxeeic.pdf",
+              "secureId": "eqmkkxgilxmizelgcgxegce",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmkkxgilxmizelgcgxegce.pdf",
               "opinion": null
             },
             {
@@ -37792,8 +37783,8 @@ window.TEAM2_DATA = {
               "date": "2026-10-30",
               "summary": "- AI 인프라 투자 가속과 공급 후행으로 메모리 공급부족 심화, FY2027·2028 수급 더 타이트해질 전망- FY4Q26 콜에서 Take-or-pay 계약 26건 체결, 2030년 예상 매출액 35% 이상 커버로 SCA 장기화·가시성 제고- 실적 상향 지속과 FY1Q27 주주환원 본격화 전망, 12MF P/E 5.4X로 다운턴 선반영 상태",
               "pages": "5",
-              "secureId": "eqmiiekqxezeeicgcgxeeic",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmiiekqxezeeicgcgxeeic.pdf",
+              "secureId": "eqmiiekqxezeeicgcgxegce",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmiiekqxezeeicgcgxegce.pdf",
               "opinion": null
             },
             {
@@ -37803,8 +37794,8 @@ window.TEAM2_DATA = {
               "date": "2026-10-06",
               "summary": "- Netlist와 특허소송 6억달러 합의, 20개 분기 분할지급- ITC 수입금지 리스크로 이어졌던 소송 해소- 영향 미미, 가이던스·밸류에이션 변수 아님",
               "pages": "5",
-              "secureId": "eqmeiglzlkzqqiegcgxeeic",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmeiglzlkzqqiegcgxeeic.pdf",
+              "secureId": "eqmeiglzlkzqqiegcgxegce",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmeiglzlkzqqiegcgxegce.pdf",
               "opinion": null
             },
             {
@@ -37814,8 +37805,8 @@ window.TEAM2_DATA = {
               "date": "2026-10-02",
               "summary": "- 마이크론의 FY 4Q26 매출액은 542억 달러(YoY +379%), EPS는 33.42달러(YoY +1,003%)로 최고 실적을 경신했다. 각각 컨센서스를 5.3%, 5% 상회했다. 영업이익은 446억 달러(YoY +1,029%)로, 예상치 대비 4.4% 견조했다. 매출총이익률은 87.0%(YoY +41.3%p), 영업이 익률은 82.3%(YoY +47.3%p)를 기록했다. DRAM과 NAND ASP가 전분기 대비 각각 10%대 후반, 약 30% 상승하며 실적 개선을 견인했 다. 분기 영업현금흐름 440억 달러(YoY +667%), 잉여현금흐름 332억 달러(YoY +4,034%), 기말 순현금 683억 달러(흑자 전환)로 확대됐다. 분기 배당금은 주당 0.15달러로 유지했고, 4분기 신용평가사 2곳의 등 급 상향으로 주요 3사 모두 BBB+ 또는 이에 상응하는 신용등급을 확 보했다- 마이크론은 FY 1Q27 가이던스로 중간값 기준 매출액 615억 달러 (YoY +351%, vs. 컨센서스 568억 달러), EPS 38.15 달러(YoY +698%, vs. 컨센서스 36.02 달러)를 제시했다. FY 2027에는 매 분기 매출 증가 와 연간 최고 실적 경신을 전망했다. 매출총이익률은 약 86.25%로, 성 과급·신규 시설 가동 비용 영향으로 1분기 저점 이후 개선될 것으로 예상했다. 메모리 수급은 더욱 타이트해질 전망이며, FY2027 출하 예 정 물량의 75% 이상에 대한 고객 구매 약정을 확보했다. CAPEX는 FY 1Q27 약 115억 달러, 상반기 약 250억 달러이며 하반기에 더욱 확대할 계획이다. 증액분은 주로 CY 2028년 말 이후 클린룸 공간 확 보를 앞당기기 위한 건설에 투입하며, 싱가포르 신규 NAND 팹은 CY 2028년 하반기 초기 생산을 예상했다",
               "pages": "7",
-              "secureId": "eqmclmxlxmgqlqzgcgxeeic",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmclmxlxmgqlqzgcgxeeic.pdf",
+              "secureId": "eqmclmxlxmgqlqzgcgxegce",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmclmxlxmgqlqzgcgxegce.pdf",
               "opinion": null
             },
             {
@@ -37825,8 +37816,8 @@ window.TEAM2_DATA = {
               "date": "2026-10-01",
               "summary": "- 3~5년 단위의 SCA(Strategic Customer Agreement, 장기계약) 26건으로 전 분기대비 10건 추가. 2030년까지 전체 매출의 35% 이상이 다년 계약 기 반으로 창출 예상. 전체 물량의 1/4는 시장가격 반영하며 기존 방식의 주 기적 협상 구조 유지될 전망- FY4Q26 매출 542.3억달러(+30.8%, 이하 전분기대비), EPS 33.42달러로 컨센서스(513.3억달러, 31.72달러) 각각 5.6%, 5.4% 상회. 제품별 매출은 DRAM 397.7억달러(B/G +5%%, ASP +19%). NAND 141억달러(B/G +10%, ASP +30%), 기타 3.6억달러.- 2027~2028년 DRAM/NAND 연간 B/G 가이던스 각각 20%대 초반/중 반. FY2026 최종 CapEx 274억달러 기록. FY2027 CapEx 추가 확대 계획 (상반기 250억달러, 하반기 250억달러 이상). FY2027 CapEx 증가율 최소 80%를 상회하나 초기 비용은 인프라 비중 높아 제한적 공급 환경 지속 전망",
               "pages": "4",
-              "secureId": "eqmclkiieqxiceigcgxeeic",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmclkiieqxiceigcgxeeic.pdf",
+              "secureId": "eqmclkiieqxiceigcgxegce",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmclkiieqxiceigcgxegce.pdf",
               "opinion": null
             },
             {
@@ -37836,8 +37827,8 @@ window.TEAM2_DATA = {
               "date": "2026-10-01",
               "summary": "- 3Q26CY, 4Q26CY 실적 모두 시장 컨센서스 상회. 당사 전망에는 대체로 부합- SCA 26개, RPO $150B, 재무적 약정 금액 $32B로 당사의 시장 전망치에 부합- 단기 실적보다는 '28~'29년에도 메모리 호황이 이어질지 여부에 더 관심 가질 필요",
               "pages": "6",
-              "secureId": "eqmclelkeqxzexmgcgxeeic",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmclelkeqxzexmgcgxeeic.pdf",
+              "secureId": "eqmclelkeqxzexmgcgxegce",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmclelkeqxzexmgcgxegce.pdf",
               "opinion": null
             },
             {
@@ -37847,8 +37838,8 @@ window.TEAM2_DATA = {
               "date": "2026-10-01",
               "summary": "- 마이크론은 FY4Q26 실적 컨퍼런스 (=CY3Q26)를 통해 시장 기대치를 큰폭으로 능가하는 실적과 차분기 가이던스를 발표. 메모리 업황에 대한 높은 기대감으로 실적 눈높이 역시 크게 상향되어 왔음에도, 분기 실적과 가이던스는 서프라이즈 수준으로 제시됨. 다만, 국내 메모리 업체들의 실적 성과급 반영 결정과 마찬가지 로, 동사 역시 차분기 성과급 지급을 위한 비용반영을 결정하며 CY4Q26을 이익률 개선이 정체된 후 내년말까지 지속 상승할 것으로 전망함. 이에 기반해 긍정적인 실적 및 산업 전망에도 불구하고 동사 주가는 시간외 강보합 수준에 머무르는 중- 동사는 지난분기부터 SCA(구속력 있는 장기공급계약, Strategic Customer Agreement)의 구체적인 내용을 공개하며 업사이클 장기화 및 메모리 산업의 구 조적 변화를 선제적으로 주장함. 금번 설명회에서는 SCA 내용이 더욱 긍정적으로 변모함. 지난분기 공개했던 16건의 SCA 계약은 26개로 증가했으며, 일부 기존 계 약은 기간이 연장되고 더 우호적인 조건으로 변모했음. 또한 총 SCA 계약으로 인 한 선수금은 320억달러에 달하며 대부분 현금 납입 보증금 형태임",
               "pages": "8",
-              "secureId": "eqmclegmzkeiixkgcgxeeic",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmclegmzkeiixkgcgxeeic.pdf",
+              "secureId": "eqmclegmzkeiixkgcgxegce",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmclegmzkeiixkgcgxegce.pdf",
               "opinion": null
             },
             {
@@ -37858,8 +37849,8 @@ window.TEAM2_DATA = {
               "date": "2026-09-01",
               "summary": "- 대만 노조 80%, 파업 찬성 설문 결과 공개- 영업이익 15% 분기 배분 신제도 요구- HBM4 핵심 거점, 파업 시 로드맵 변수",
               "pages": "5",
-              "secureId": "eqllicxlicgcexmgcgxeeic",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqllicxlicgcexmgcgxeeic.pdf",
+              "secureId": "eqllicxlicgcexmgcgxegce",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqllicxlicgcexmgcgxegce.pdf",
               "opinion": null
             },
             {
@@ -37869,8 +37860,8 @@ window.TEAM2_DATA = {
               "date": "2026-06-26",
               "summary": "- 마이크론은 FY3Q26 실적 컨퍼런스 (=CY2Q26)를 통해 시장 기대치를 큰폭으로 능가하는 실적과 차분기 가이던스를 발표. 메모리 업황에 대한 높은 기대감으로 실적 눈높이 역시 크게 상향되어 왔음에도 실적과 가이던스는 그를 능가하는 서 프라이즈 수준. 아울러, 지난분기 공개된 SCA(Strategic Customer Agreement)의 구체적인 내용이 공개되면서, 장기 계약 기반의 업황 장기화 및 메모리 산업의 구 조적 변화를 선언- 동사는 이번 실적 설명회에서는 SCA의 구체적 내용을 소개하는 것에 중점. 과거 메모리 업체들이 체결했던 LTA(Long-Term Agreement)는 고객사들의 공급 우선 권을 부여하는 고객사의 입장을 대변했다면, SCA는 공급사 중심의 예수금 (Deposit)과 가격 밴드(Floor/Ceiling Price) 등을 포함한 강한 구속력을 가진 계 약이라는 것이 특징- 특히, SCA를 통해 메모리 공급사들에 제기되는 우려 요인(현수준의 실적 유지 가 능 여부와 공격적인 Capex 확대) 을 잠재우는 실적 발표회로 평가. SCA는 1) 장 기공급 물량 가시성과 매출 안정성을 확보하는 동시에, 2) Capex 투자 가시성을 제공하며, 3) 가격 밴드를 통한 수익성 안정화 장치의 역할을 할 뿐 아니라 4) 예 수금 정책을 통한 고객과의 기술 및 협력 강화 유도 장치로서 기능함을 강조",
               "pages": "8",
-              "secureId": "eqlgkzqzclxzmeggcgxeeic",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlgkzqzclxzmeggcgxeeic.pdf",
+              "secureId": "eqlgkzqzclxzmeggcgxegce",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlgkzqzclxzmeggcgxegce.pdf",
               "opinion": null
             },
             {
@@ -37880,8 +37871,8 @@ window.TEAM2_DATA = {
               "date": "2026-06-26",
               "summary": "- 2Q26CY 실적 및 3Q26CY 가이던스 모두 시장 컨센서스 크게 상회- 다만, 당사 예상치에는 대체로 부합했음- 메모리 반도체는 사이클 정점 부근에서, SCA 계약 비중 증가세",
               "pages": "6",
-              "secureId": "eqlgkgqkeqmeexmgcgxeeic",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlgkgqkeqmeexmgcgxeeic.pdf",
+              "secureId": "eqlgkgqkeqmeexmgcgxegce",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlgkgqkeqmeexmgcgxegce.pdf",
               "opinion": null
             }
           ],
@@ -37911,11 +37902,11 @@ window.TEAM2_DATA = {
           "kind": "article"
         },
         {
-          "title": "Stocks making the biggest moves midday: Nvidia, Moderna, IonQ, Airbnb & more",
-          "url": "https://www.cnbc.com/2026/11/06/stocks-making-the-biggest-moves-midday-nvda-mrna-ionq-abnb-fly.html",
-          "date": "2026-11-06",
+          "title": "The Investment Committee debates the next leg of the AI trade",
+          "url": "https://www.cnbc.com/video/2026/11/30/the-investment-committee-debates-the-next-leg-of-the-ai-trade.html",
+          "date": "2026-11-30",
           "publisher": "CNBC",
-          "kind": "article"
+          "kind": "video"
         },
         {
           "title": "Short-term earnings will be good from the chipmakers, says Trivariate's Adam Parker",
@@ -37948,30 +37939,30 @@ window.TEAM2_DATA = {
       ],
       "kis": {
         "ticker": "MU",
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "source": "한국투자증권 Open API",
-        "per": 8.72,
-        "pbr": 5.29,
+        "per": 9.3,
+        "pbr": 5.64,
         "eps": 74.21,
         "bps": 122.35,
-        "shares": 1132750000,
-        "marketCapM": 732833,
+        "shares": 1280930000,
+        "marketCapM": 884431,
         "high52": 1254.6097,
         "high52Date": "2026-06-25",
         "low52": 221.4385,
         "low52Date": "2025-12-17",
-        "last": 646.95,
-        "prevClose": 601.25,
+        "last": 690.46,
+        "prevClose": 646.95,
         "nameKo": "마이크론 테크놀로지",
         "nameEn": "MICRON TECHNOLOGY INC",
         "listedOn": null,
         "exchange": "나스닥",
-        "listedShares": 1132750000
+        "listedShares": 1280930000
       },
       "estimates": {
         "ticker": "MU",
         "url": "https://finance.yahoo.com/quote/MU/analysis/",
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "source": "Yahoo Finance",
         "periods": [
           {
@@ -37981,11 +37972,11 @@ window.TEAM2_DATA = {
             "epsLow": 35.85,
             "epsHigh": 40.2,
             "epsYearAgo": 4.78,
-            "epsAnalysts": 29,
+            "epsAnalysts": 28,
             "epsGrowth": "n/m",
             "epsCur": "USD",
-            "rev": 61756168190,
-            "revAnalysts": 34,
+            "rev": 61757870260,
+            "revAnalysts": 33,
             "revYearAgo": 13643000000,
             "revGrowth": 352.7,
             "revCur": "USD"
@@ -37997,11 +37988,11 @@ window.TEAM2_DATA = {
             "epsLow": 39.3,
             "epsHigh": 49.79,
             "epsYearAgo": 12.2,
-            "epsAnalysts": 28,
+            "epsAnalysts": 27,
             "epsGrowth": 244.7,
             "epsCur": "USD",
-            "rev": 66859296140,
-            "revAnalysts": 32,
+            "rev": 66863112140,
+            "revAnalysts": 31,
             "revYearAgo": 23860000000,
             "revGrowth": 180.2,
             "revCur": "USD"
@@ -38009,33 +38000,33 @@ window.TEAM2_DATA = {
           {
             "period": "0y",
             "endDate": "2027-08-31",
-            "eps": 175.08,
+            "eps": 174.84,
             "epsLow": 155.51,
             "epsHigh": 208.07,
             "epsYearAgo": 75.52,
             "epsAnalysts": 35,
-            "epsGrowth": 131.8,
+            "epsGrowth": 131.5,
             "epsCur": "USD",
-            "rev": 275314170530,
+            "rev": 275037147280,
             "revAnalysts": 43,
             "revYearAgo": 133188000000,
-            "revGrowth": 106.7,
+            "revGrowth": 106.5,
             "revCur": "USD"
           },
           {
             "period": "+1y",
             "endDate": "2028-08-31",
-            "eps": 204.99,
+            "eps": 203.99,
             "epsLow": 128.49,
             "epsHigh": 335.5,
-            "epsYearAgo": 175.08,
+            "epsYearAgo": 174.84,
             "epsAnalysts": 36,
-            "epsGrowth": 17.1,
+            "epsGrowth": 16.7,
             "epsCur": "USD",
-            "rev": 316395708050,
+            "rev": 315437303290,
             "revAnalysts": 42,
-            "revYearAgo": 275314170530,
-            "revGrowth": 14.9,
+            "revYearAgo": 275037147280,
+            "revGrowth": 14.7,
             "revCur": "USD"
           }
         ],
@@ -38045,7 +38036,7 @@ window.TEAM2_DATA = {
             "endDate": "2026-11-30",
             "cur": "USD",
             "now": 38.25,
-            "d7": -0.1,
+            "d7": 0.1,
             "d30": -0.1,
             "d90": 9.6,
             "ago90": 34.89,
@@ -38059,8 +38050,8 @@ window.TEAM2_DATA = {
             "endDate": "2027-02-28",
             "cur": "USD",
             "now": 42.06,
-            "d7": -0.5,
-            "d30": -0.5,
+            "d7": -0.1,
+            "d30": -0.4,
             "d90": 11.4,
             "ago90": 37.77,
             "up7": 23,
@@ -38072,10 +38063,10 @@ window.TEAM2_DATA = {
             "period": "0y",
             "endDate": "2027-08-31",
             "cur": "USD",
-            "now": 175.08,
-            "d7": -0.2,
-            "d30": -0.2,
-            "d90": 12.1,
+            "now": 174.84,
+            "d7": -0.4,
+            "d30": -0.3,
+            "d90": 11.9,
             "ago90": 156.25,
             "up7": 0,
             "up30": 1,
@@ -38086,10 +38077,10 @@ window.TEAM2_DATA = {
             "period": "+1y",
             "endDate": "2028-08-31",
             "cur": "USD",
-            "now": 204.99,
-            "d7": -1.3,
-            "d30": -0.9,
-            "d90": 19.9,
+            "now": 203.99,
+            "d7": -2.3,
+            "d30": -1.8,
+            "d90": 19.3,
             "ago90": 171.02,
             "up7": 1,
             "up30": 3,
@@ -38247,37 +38238,37 @@ window.TEAM2_DATA = {
       "setup": {
         "state": "pre",
         "grade": "C",
-        "asOf": "2026-11-27",
-        "pivot": 1108,
-        "stop": 1056.45,
-        "adrPct": 7.97,
-        "distToPivotPct": -41.61,
-        "distToPivotAdr": -5.22,
-        "riskPerSharePct": 4.65,
-        "extensionAdr": -0.61,
+        "asOf": "2026-11-30",
+        "pivot": 1089.22,
+        "stop": 1034.27,
+        "adrPct": 7.96,
+        "distToPivotPct": -36.61,
+        "distToPivotAdr": -4.6,
+        "riskPerSharePct": 5.05,
+        "extensionAdr": 0.38,
         "breakDate": null,
         "metrics": {
-          "baseBars": 40,
-          "baseWeeks": 8,
-          "depthPct": 50.5,
-          "priorMovePct": 50.2,
+          "baseBars": 39,
+          "baseWeeks": 7.8,
+          "depthPct": 49.7,
+          "priorMovePct": 47.6,
           "higherLows": 0,
-          "contraction": 0.93,
-          "closeRange10Adr": 3.6,
-          "surf10": -0.61,
-          "surf20": -1.58,
-          "slope20": -9.04,
+          "contraction": 0.91,
+          "closeRange10Adr": 2.3,
+          "surf10": 0.38,
+          "surf20": -0.51,
+          "slope20": -8.64,
           "baseLow": 548.13,
           "lastSwingLow": 650
         },
         "reasons": [
-          "선행 상승 +50%",
-          "베이스 8주",
-          "✗ 깊이 50.5%",
+          "선행 상승 +48%",
+          "베이스 7.8주",
+          "✗ 깊이 49.7%",
           "✗ 저점 상승 0회",
-          "✗ 진폭 0.93배 · 10일 종가폭 3.6 ADR",
-          "✗ 10일선 -0.6 ADR · 20일선 -1.6 ADR",
-          "✗ 20일선 기울기 -9.04%"
+          "진폭 0.91배 · 10일 종가폭 2.3 ADR",
+          "✗ 10일선 +0.4 ADR · 20일선 -0.5 ADR",
+          "✗ 20일선 기울기 -8.64%"
         ]
       },
       "checks": {
@@ -38285,32 +38276,32 @@ window.TEAM2_DATA = {
           {
             "item": "선행 상승",
             "status": "충족",
-            "evidence": "선행 상승 50% · 기준 30%↑"
+            "evidence": "선행 상승 48% · 기준 30%↑"
           },
           {
             "item": "횡보 길이",
             "status": "충족",
-            "evidence": "베이스 8주 · 기준 2~8주"
+            "evidence": "베이스 7.8주 · 기준 2~8주"
           },
           {
             "item": "저점 높아짐",
             "status": "미충족",
-            "evidence": "저점 상승 0회 · 진폭 0.93배(1 미만이면 좁아짐)"
+            "evidence": "저점 상승 0회 · 진폭 0.91배(1 미만이면 좁아짐)"
           },
           {
             "item": "깊이",
             "status": "미충족",
-            "evidence": "베이스 깊이 50.5% · ADR 7.97%의 6.3배 · 선행 상승의 절반 25%"
+            "evidence": "베이스 깊이 49.7% · ADR 7.96%의 6.2배 · 선행 상승의 절반 24%"
           },
           {
             "item": "이평선 위",
             "status": "미충족",
-            "evidence": "종가 646.95 · 20일선 728.44 · 50일선 888.86 — 50일선 아래(원문: 사지 않음)"
+            "evidence": "종가 690.46 · 20일선 718.72 · 50일선 882.36 — 50일선 아래(원문: 사지 않음)"
           },
           {
             "item": "거래량 마름",
             "status": "미충족",
-            "evidence": "최근 5일 거래량 = 20일 평균의 1.23배 · 기준 0.7 이하"
+            "evidence": "최근 5일 거래량 = 20일 평균의 1.11배 · 기준 0.7 이하"
           },
           {
             "item": "돌파 거래량",
@@ -38320,17 +38311,17 @@ window.TEAM2_DATA = {
           {
             "item": "피벗 거리",
             "status": "미충족",
-            "evidence": "피벗 1108까지 -41.61% (-5.22 ADR) · 기준 1 ADR 이내"
+            "evidence": "피벗 1089.22까지 -36.61% (-4.6 ADR) · 기준 1 ADR 이내"
           },
           {
             "item": "손절 폭",
             "status": "충족",
-            "evidence": "예비 손절 폭 4.65% · ADR 7.97%"
+            "evidence": "예비 손절 폭 5.05% · ADR 7.96%"
           },
           {
             "item": "10일선 이격",
             "status": "충족",
-            "evidence": "10일선 위 -0.6 ADR · 기준 2 ADR 이하"
+            "evidence": "10일선 위 0.4 ADR · 기준 2 ADR 이하"
           },
           {
             "item": "시장",
@@ -38357,7 +38348,7 @@ window.TEAM2_DATA = {
           {
             "item": "S 수급",
             "status": "미충족",
-            "evidence": "최근 5일 거래량 1.23배(20일 평균 대비) · 오늘 거래대금 0.66배(상승일) · 상장주식 1133M주(한국투자증권) · 유통주식은 확인 불가"
+            "evidence": "최근 5일 거래량 1.11배(20일 평균 대비) · 오늘 거래대금 0.66배(상승일) · 상장주식 1281M주(한국투자증권) · 유통주식은 확인 불가"
           },
           {
             "item": "L 주도주",
@@ -38442,7 +38433,7 @@ window.TEAM2_DATA = {
       "epsNy": 25.17,
       "bbCenterBrk5d": true,
       "newHigh52": false,
-      "apiCalled": true,
+      "apiCalled": false,
       "siteRankPct6": 62.22,
       "fs": {
         "sale": [
@@ -38474,10 +38465,10 @@ window.TEAM2_DATA = {
       },
       "ma150Slope": 0.45,
       "ta": {
-        "price": 400,
-        "resistance": 404.4,
-        "support": 393.63,
-        "contraction": 1.09,
+        "price": 413.73,
+        "resistance": 416.38,
+        "support": 411.45,
+        "contraction": 1.04,
         "trend": "mixed"
       },
       "top2Gaps": {
@@ -38505,7 +38496,7 @@ window.TEAM2_DATA = {
       "nameKo": "테슬라",
       "nameEn": "TESLA INC",
       "detail": {
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "nameKo": "테슬라",
         "nameEn": "TESLA INC",
         "infomaxCode": "NAS:TSLA",
@@ -38591,79 +38582,11 @@ window.TEAM2_DATA = {
           "ticker": "TSLA",
           "items": [
             {
-              "title": "Elon Musk Just Delivered a 5-Word Verdict on Jensen Huang's Return. Tesla and SpaceX Investors Should Pay Attention.",
-              "url": "https://www.nasdaq.com/articles/elon-musk-just-delivered-5-word-verdict-jensen-huangs-return-tesla-and-spacex-investors",
-              "date": "2026-11-29",
-              "desc": "Key PointsMusk warned on Nov. 14 that some of Nvidia's manufacturing arrangements may rest on informal agreements with Huang rather than written contracts.",
-              "publisher": "The Motley Fool",
-              "tier1": false,
-              "direct": true,
-              "tickers": [
-                "TSLA",
-                "TSLA",
-                "NVDA"
-              ]
-            },
-            {
-              "title": "Great News for Tesla Investors (and Why Its Robotaxi Service Could Hugely Scale Up in 2027)",
-              "url": "https://www.nasdaq.com/articles/great-news-tesla-investors-and-why-its-robotaxi-service-could-hugely-scale-2027",
-              "date": "2026-11-29",
-              "desc": "Key PointsTesla's management has previously claimed that the release of v15 is a precondition for moving to large-scale robotaxi deployment.",
-              "publisher": "The Motley Fool",
-              "tier1": false,
-              "direct": true,
-              "tickers": [
-                "TSLA",
-                "TSLA"
-              ]
-            },
-            {
-              "title": "Stellantis vs. Tesla: Which Automaker Giant Stock Is a Better Buy for 2027?",
-              "url": "https://www.nasdaq.com/articles/stellantis-vs-tesla-which-automaker-giant-stock-better-buy-2027",
-              "date": "2026-11-28",
-              "desc": "Key PointsStellantis operates a massive global footprint with 14 iconic vehicle brands across more than 130 markets.",
-              "publisher": "The Motley Fool",
-              "tier1": false,
-              "direct": true,
-              "tickers": [
-                "STLA",
-                "STLA",
-                "TSLA"
-              ]
-            },
-            {
-              "title": "Tesla Is Making Quiet Gains in Europe—But the Bigger Payoff Could Take Years",
-              "url": "https://www.nasdaq.com/articles/tesla-making-quiet-gains-europe-bigger-payoff-could-take-years",
-              "date": "2026-11-28",
-              "desc": "While most investors are focused on other growth levers within Tesla Inc. (NASDAQ: TSLA), the electric vehicle king has quietly been making progress in Europe. It recently won provisional approval for its Full Self-Driving software in Italy and plans to invest about $3 billion",
-              "publisher": "MarketBeat",
-              "tier1": false,
-              "direct": true,
-              "tickers": [
-                "TSLA",
-                "TSLA",
-                "GOOGL"
-              ]
-            },
-            {
-              "title": "History Says What Tesla Stock Does After Its Annual Meeting. This Year's Is Dec. 3.",
-              "url": "https://www.nasdaq.com/articles/history-says-what-tesla-stock-does-after-its-annual-meeting-years-dec-3",
-              "date": "2026-11-28",
-              "desc": "Key PointsTesla shares dropped the next trading day after six of the past nine annual meetings.",
-              "publisher": "The Motley Fool",
-              "tier1": false,
-              "direct": true,
-              "tickers": [
-                "TSLA",
-                "TSLA"
-              ]
-            },
-            {
-              "title": "Tesla Reportedly Plans To Acquire German Manufacturing Systems Supplier EMAG",
-              "url": "https://www.nasdaq.com/articles/tesla-reportedly-plans-acquire-german-manufacturing-systems-supplier-emag",
-              "date": "2026-11-27",
-              "desc": "(RTTNews) - Tesla, Inc. (TSLA) has submitted plans to acquire German manufacturing systems supplier EMAG, according to a filing with Germany's antitrust authority, as reported by multiple media outlets.",
-              "publisher": "RTTNews",
+              "title": "CLSA Upgrades Tesla to Outperform from Hold",
+              "url": "https://www.nasdaq.com/articles/clsa-upgrades-tesla-outperform-hold",
+              "date": "2026-12-01",
+              "desc": "Fintel reports that on November 30, 2026, CLSA upgraded their outlook for Tesla (NASDAQGS:TSLA) (WBAG:TSLA) from Hold to Outperform.",
+              "publisher": "Fintel",
               "tier1": false,
               "direct": true,
               "tickers": [
@@ -38671,10 +38594,58 @@ window.TEAM2_DATA = {
               ]
             },
             {
-              "title": "Should You Buy Tesla Stock Before December?",
-              "url": "https://www.nasdaq.com/articles/should-you-buy-tesla-stock-december",
-              "date": "2026-11-26",
-              "desc": "Key PointsSpaceX and Tesla committees are reportedly weighing a merger.",
+              "title": "SpaceX Stock Is Falling and a Merger With Tesla Is on the Horizon. Is Now the Time to Buy?",
+              "url": "https://www.nasdaq.com/articles/spacex-stock-falling-and-merger-tesla-horizon-now-time-buy",
+              "date": "2026-11-30",
+              "desc": "Key PointsSpaceX and Tesla have formed committees to review a potential merger involving their businesses.",
+              "publisher": "The Motley Fool",
+              "tier1": false,
+              "direct": true,
+              "tickers": [
+                "TSLA"
+              ]
+            },
+            {
+              "title": "BYD Outsells Tesla at a Fraction of the Valuation. So Why Did Warren Buffett's Berkshire Sell Every Share?",
+              "url": "https://www.nasdaq.com/articles/byd-outsells-tesla-fraction-valuation-so-why-did-warren-buffetts-berkshire-sell-every",
+              "date": "2026-11-30",
+              "desc": "Key PointsBerkshire's BYD investment grew more than 20-fold before it began selling.",
+              "publisher": "The Motley Fool",
+              "tier1": false,
+              "direct": true,
+              "tickers": [
+                "TSLA"
+              ]
+            },
+            {
+              "title": "The SpaceX-Tesla Merger Could Happen This Year. 4 Questions Investors Need Answered.",
+              "url": "https://www.nasdaq.com/articles/spacex-tesla-merger-could-happen-year-4-questions-investors-need-answered",
+              "date": "2026-11-30",
+              "desc": "Team Hidden Gems",
+              "publisher": "The Motley Fool",
+              "tier1": false,
+              "direct": true,
+              "tickers": [
+                "TSLA"
+              ]
+            },
+            {
+              "title": "Here is What to Know Beyond Why Tesla, Inc. (TSLA) is a Trending Stock",
+              "url": "https://www.nasdaq.com/articles/here-what-know-beyond-why-tesla-inc-tsla-trending-stock-0",
+              "date": "2026-11-30",
+              "desc": "Recently, Zacks.com users have been paying close attention to Tesla (TSLA). This makes it worthwhile to examine what the stock has in store.",
+              "publisher": "Zacks",
+              "tier1": false,
+              "direct": true,
+              "tickers": [
+                "TSLA"
+              ]
+            },
+            {
+              "title": "Elon Musk Says Tesla's AI5 Chips Are Headed for Optimus. That's a Bigger Deal for Shareholders Than It Sounds.",
+              "url": "https://www.nasdaq.com/articles/elon-musk-says-teslas-ai5-chips-are-headed-optimus-thats-bigger-deal-shareholders-it",
+              "date": "2026-11-30",
+              "desc": "Key PointsAI5 chipsets could significantly expand Optimus' commercial capabilities.",
               "publisher": "The Motley Fool",
               "tier1": false,
               "direct": true,
@@ -38684,11 +38655,23 @@ window.TEAM2_DATA = {
               ]
             },
             {
-              "title": "EU Delays Vote On Tesla's Assisted Driving System To December 15: Reports",
-              "url": "https://www.nasdaq.com/articles/eu-delays-vote-teslas-assisted-driving-system-december-15-reports",
-              "date": "2026-11-26",
-              "desc": "(RTTNews) - The European Union has reportedly postponed a meeting to consider bloc-wide approval of Tesla Inc.'s (TSLA) Assisted Driving system until December 15, extending the wait for the automaker to expand the technology's rollout across Europe.",
-              "publisher": "RTTNews",
+              "title": "If SpaceX Absorbs Tesla, What Happens to Your Tesla Shares?",
+              "url": "https://www.nasdaq.com/articles/if-spacex-absorbs-tesla-what-happens-your-tesla-shares",
+              "date": "2026-11-30",
+              "desc": "Key PointsSpecial committees at SpaceX and Tesla are negotiating a merger valued at about $3.2 trillion, with a year-end deadline in sight.",
+              "publisher": "The Motley Fool",
+              "tier1": false,
+              "direct": true,
+              "tickers": [
+                "TSLA"
+              ]
+            },
+            {
+              "title": "If SpaceX Buys Tesla at a 30% Premium, a $10,000 Tesla Stake Would Turn Into This Many SpaceX Shares",
+              "url": "https://www.nasdaq.com/articles/if-spacex-buys-tesla-30-premium-10000-tesla-stake-would-turn-many-spacex-shares",
+              "date": "2026-11-30",
+              "desc": "Key PointsA 30% premium at current prices would result in Tesla shareholders owning the majority of the new company.",
+              "publisher": "The Motley Fool",
               "tier1": false,
               "direct": true,
               "tickers": [
@@ -38812,8 +38795,8 @@ window.TEAM2_DATA = {
               "date": "2026-11-23",
               "summary": "- FSD V15 초기 배포 시작, 공통 비전 인코더를 FSD·로보택시·옵티머스가 공유- Reality View를 AI4 가속기 절반 연산량으로 구동, 중대 개입률 25배 개선 주장- AI5 칩은 옵티머스 우선 적용 전망, 온디바이스 추론 효율의 성능·원가 연결이 관건",
               "pages": "13",
-              "secureId": "eqmzimlglliiielgcgxeeic",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmzimlglliiielgcgxeeic.pdf",
+              "secureId": "eqmzimlglliiielgcgxegce",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmzimlglliiielgcgxegce.pdf",
               "opinion": null
             },
             {
@@ -38823,8 +38806,8 @@ window.TEAM2_DATA = {
               "date": "2026-10-23",
               "summary": "- 자금 조달과 현금흐름 우려 상존하지만 FSD 확산과 로보택시 수익화로 우려는 점차 완화될 것. 27년 하반기부터 본격적인 성장 모멘텀 반영 기대- 3분기 매출액 280억달러(-0.2%, 이하 YoY), GPM +19.6%(+1.6%p), Adj-EPS 0.48달러(-4%)로 컨센대비 각각 -0.3%, +1.9%p, +10% 달성- [자동차] 매출액 206억달러(-3%), 크레딧 제외 GPM +18.1%(+2.7%p) 기록. 차량 판매량 48.7만대(3Q25 49.7만대, 2Q26 48.0만대) 기록. APAC 지역 판매 증가와 FSD 구독 매출 증가로 마진율 방어",
               "pages": "4",
-              "secureId": "eqmgqcmzzexexiqgcgxeeic",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmgqcmzzexexiqgcgxeeic.pdf",
+              "secureId": "eqmgqcmzzexexiqgcgxegce",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmgqcmzzexexiqgcgxegce.pdf",
               "opinion": null
             },
             {
@@ -38834,8 +38817,8 @@ window.TEAM2_DATA = {
               "date": "2026-10-23",
               "summary": "- ① Automotive: 매출액 매출액 205.6억달러 (-3.0% YoY) 실적 기록. 26.3Q 차량 인도 대수는 486,532대 (-2.1% YoY, +1.3% QoQ)로 2개 분기 연속 48만대를 상회했으나, 탄소 규제 크레딧 매출이 1.13억달러로 전년 동기 4.17억달러 대비 72.9% 급감- ② Energy Generation & Storage: 매출액 28.8억달러 (-15.6% YoY) 실적 기록. 26.3Q 설치용량은 13.7GWh (+9.6% YoY)로 역대 두번째 수준이었으나, 관세 관련 고객 환불이 매출에서 차감되며 외형은 감소- ③ Service and Others: 매출액 46.1억달러 (+32.5% YoY) 실적 기록. 동사업부 매출총이익은 7.3억달러로 사상 최대를 기록했고, GPM은 15.9%로 직전 분기 14.1% 대비 1.8%p 개선",
               "pages": "9",
-              "secureId": "eqmgqclqkqmggzlgcgxeeic",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmgqclqkqmggzlgcgxeeic.pdf",
+              "secureId": "eqmgqclqkqmggzlgcgxegce",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmgqclqkqmggzlgcgxegce.pdf",
               "opinion": null
             },
             {
@@ -38845,8 +38828,8 @@ window.TEAM2_DATA = {
               "date": "2026-10-22",
               "summary": "- 차량 판매 예상 상회했지만 매출은 전년 수준에 정체- 로보택시·옵티머스·테라팹 실행계획 구체화. 향후 수익화가 핵심- 스페이스X와의 합병 공식 검토 시작, 두 기업 간 AI 역할 분담 가능성",
               "pages": "13",
-              "secureId": "eqmgqeexelcgikxgcgxeeic",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmgqeexelcgikxgcgxeeic.pdf",
+              "secureId": "eqmgqeexelcgikxgcgxegce",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmgqeexelcgikxgcgxegce.pdf",
               "opinion": null
             },
             {
@@ -38856,8 +38839,8 @@ window.TEAM2_DATA = {
               "date": "2026-10-22",
               "summary": "- 테슬라는 전기차를 기반으로 FSD·로보택시·ESS·로봇 사업을 확장하는 기업- FY3Q26은 크레딧 감소에도 마진이 개선됐으나 에너지 매출이 부진- 투자와 주요 일정이 2027년으로 넘어간 만큼 규제 승인과 합병 조건 확인이 필요",
               "pages": "7",
-              "secureId": "eqmgqcqcqqgzzzggcgxeeic",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmgqcqcqqgzzzggcgxeeic.pdf",
+              "secureId": "eqmgqcqcqqgzzzggcgxegce",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmgqcqcqqgzzzggcgxegce.pdf",
               "opinion": null
             },
             {
@@ -38867,8 +38850,8 @@ window.TEAM2_DATA = {
               "date": "2026-10-22",
               "summary": "- 매출액 280억 달러(YoY -0.2%), 조정 EPS 0.48달러(YoY -4%)로 예상치 0.3% 하회, 9.6% 상회- *FSD 유료 가입·구매 고객 174만 명(YoY +67%). 북미 신규 인도 차량의 75% 이상이 출고 시 FSD 유료 구독 신청- AI·로보틱스 투자비 증가에 따른 수익성 악화와 CAPEX 가이던스 하향에 따른 성장 둔화 우려로 시간 외 -3.3%",
               "pages": "1",
-              "secureId": "eqmgxzclgmckxkqgcgxeeic",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmgxzclgmckxkqgcgxeeic.pdf",
+              "secureId": "eqmgxzclgmckxkqgcgxegce",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmgxzclgmckxkqgcgxegce.pdf",
               "opinion": null
             },
             {
@@ -38878,8 +38861,8 @@ window.TEAM2_DATA = {
               "date": "2026-10-22",
               "summary": "- 3Q26 실적: 판매 -2% (YoY), 매출액 flat, EPS $0.48(vs. 컨센서스 $0.44)- 실적 발표의 내용: 자동차는 증설 목표 구체화, 로보택시는 확장, 옵티머스는 속도 조절- 시사점: 마진은 바닥 통과, 주가는 당분간 자율주행/합병 이슈에 연동",
               "pages": "8",
-              "secureId": "eqmgxkzkgmqlkqkgcgxeeic",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmgxkzkgmqlkqkgcgxeeic.pdf",
+              "secureId": "eqmgxkzkgmqlkqkgcgxegce",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmgxkzkgmqlkqkgcgxegce.pdf",
               "opinion": null
             },
             {
@@ -38889,8 +38872,8 @@ window.TEAM2_DATA = {
               "date": "2026-10-22",
               "summary": "- 매출 $280억(전년동기 대비 -0.2%), 영업이익 $7.2억(-56%), 영업이익률 2.6%- 북미 FSD 채택률이 75%(2Q 대비 약 +20%P), 로봇택시는 2027년 기대- 2027년 기대 요인: 로보택시 확대와 Optimus 외부 판매 개시",
               "pages": "5",
-              "secureId": "eqmgxkkiekilzkzgcgxeeic",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmgxkkiekilzkzgcgxeeic.pdf",
+              "secureId": "eqmgxkkiekilzkzgcgxegce",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmgxkkiekilzkzgcgxegce.pdf",
               "opinion": null
             },
             {
@@ -38900,8 +38883,8 @@ window.TEAM2_DATA = {
               "date": "2026-10-21",
               "summary": "- 조정 EPS 0.48달러로 컨센 0.44 상회- FCF 15.3억 흑자, IBES -49억 추정 반전- CapEx 가이던스 250억→200억 첫 하향",
               "pages": "10",
-              "secureId": "eqmgxigmgzgzkelgcgxeeic",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmgxigmgzgzkelgcgxeeic.pdf",
+              "secureId": "eqmgxigmgzgzkelgcgxegce",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmgxigmgzgzkelgcgxegce.pdf",
               "opinion": null
             },
             {
@@ -38911,8 +38894,8 @@ window.TEAM2_DATA = {
               "date": "2026-10-21",
               "summary": "- 머스크, 스페이스X·테슬라 합병 논의용 특별위원회 구성 공개- 합병 비율·조건 등 구체 내용은 미공개, 논의 공식화 단계- 슬라 CapEx 급증·FCF 적자 국면과 맞물려 자본부담 우려 가능",
               "pages": "5",
-              "secureId": "eqmgzkgkikimlmggcgxeeic",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmgzkgkikimlmggcgxeeic.pdf",
+              "secureId": "eqmgzkgkikimlmggcgxegce",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmgzkgkikimlmggcgxegce.pdf",
               "opinion": null
             }
           ],
@@ -38920,6 +38903,34 @@ window.TEAM2_DATA = {
         }
       },
       "cnbc": [
+        {
+          "title": "Tesla-SpaceX merger talks: 3 key questions for investors",
+          "url": "https://www.cnbc.com/2026/11/30/tesla-spacex-merger-investors.html",
+          "date": "2026-11-30",
+          "publisher": "CNBC",
+          "kind": "article"
+        },
+        {
+          "title": "Monday's biggest analyst calls: Nvidia, Tesla, SpaceX, Broadcom, Goldman Sachs",
+          "url": "https://www.cnbc.com/2026/11/30/big-monday-wall-street-analyst-calls-like-spacex.html",
+          "date": "2026-11-30",
+          "publisher": "CNBC",
+          "kind": "article"
+        },
+        {
+          "title": "Tesla could command premium in merger with SpaceX, making stock a buy, CLSA says",
+          "url": "https://www.cnbc.com/2026/11/30/tesla-spacex-merger-clsa-upgrade.html",
+          "date": "2026-11-30",
+          "publisher": "CNBC",
+          "kind": "article"
+        },
+        {
+          "title": "Stocks making the biggest moves Monday: Bloom Energy, Anthropic, CrowdStrike, Netlist and more",
+          "url": "https://www.cnbc.com/2026/11/30/stocks-moving-the-most-today-live-updates.html",
+          "date": "2026-11-30",
+          "publisher": "CNBC",
+          "kind": "article"
+        },
         {
           "title": "U.S.-China trade, Taiwan and tech tensions unresolved after Trump's APEC visit",
           "url": "https://www.cnbc.com/2026/11/20/apec-summit-trump-xi-china-trade-taiwan.html",
@@ -38935,64 +38946,36 @@ window.TEAM2_DATA = {
           "kind": "article"
         },
         {
-          "title": "Prediction market odds for Tesla-SpaceX merger by April 2027 top 60%",
-          "url": "https://www.cnbc.com/2026/11/16/prediction-market-odds-for-tesla-spacex-merger-by-april-2027-top-60percent.html",
-          "date": "2026-11-16",
-          "publisher": "CNBC",
-          "kind": "article"
-        },
-        {
-          "title": "Cathie Wood on ARK's Anthropic position: Our confidence has grown with time",
-          "url": "https://www.cnbc.com/video/2026/11/20/cathie-wood-on-arks-anthropic-position-our-confidence-has-grown-with-time.html",
-          "date": "2026-11-20",
+          "title": "News Update – Late Morning",
+          "url": "https://www.cnbc.com/video/2026/11/30/the-late-morning-rundown-november-30-2026.html",
+          "date": "2026-11-30",
           "publisher": "CNBC",
           "kind": "video"
         },
         {
-          "title": "Elon Musk highlights from the NYT DealBook Summit",
-          "url": "https://www.cnbc.com/video/2026/11/19/elon-musk-highlights-from-the-nyt-dealbook-summit.html",
-          "date": "2026-11-19",
-          "publisher": "CNBC",
-          "kind": "video"
-        },
-        {
-          "title": "Elon Musk on his compensation if Tesla were to merge with SpaceX",
-          "url": "https://www.cnbc.com/video/2026/11/18/elon-musk-on-his-compensation-if-tesla-were-to-merge-with-spacex.html",
-          "date": "2026-11-18",
-          "publisher": "CNBC",
-          "kind": "video"
-        },
-        {
-          "title": "Elon Musk: More areas of overlap between SpaceX and Tesla than before",
-          "url": "https://www.cnbc.com/video/2026/11/18/elon-musk-more-areas-of-overlap-between-spacex-and-tesla-than-before.html",
-          "date": "2026-11-18",
-          "publisher": "CNBC",
-          "kind": "video"
-        },
-        {
-          "title": "Fuel price volatility pushing consumers toward EVs: AC Mobility CEO",
-          "url": "https://www.cnbc.com/video/2026/11/17/fuel-price-volatility-pushes-consumers-toward-steadier-evs.html",
-          "date": "2026-11-17",
+          "title": "Opening Bell: November 30, 2026",
+          "url": "https://www.cnbc.com/video/2026/11/30/opening-bell-november-30-2026.html",
+          "date": "2026-11-30",
           "publisher": "CNBC",
           "kind": "video"
         }
       ],
       "kis": {
         "ticker": "TSLA",
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "source": "한국투자증권 Open API",
-        "per": 440,
-        "pbr": 17.71,
+        "per": 455.1,
+        "pbr": 18.32,
         "eps": 0.91,
         "bps": 22.59,
         "shares": 3952760000,
-        "marketCapM": 1581104,
+        "marketCapM": 1635375,
         "high52": 498.83,
         "high52Date": "2025-12-22",
         "low52": 297.38,
         "low52Date": "2026-07-29",
-        "last": 400,
-        "prevClose": 380.14,
+        "last": 413.73,
+        "prevClose": 400,
         "nameKo": "테슬라",
         "nameEn": "TESLA INC",
         "listedOn": null,
@@ -39002,7 +38985,7 @@ window.TEAM2_DATA = {
       "estimates": {
         "ticker": "TSLA",
         "url": "https://finance.yahoo.com/quote/TSLA/analysis/",
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "source": "Yahoo Finance",
         "periods": [
           {
@@ -39015,10 +38998,10 @@ window.TEAM2_DATA = {
             "epsAnalysts": 28,
             "epsGrowth": 1,
             "epsCur": "USD",
-            "rev": 29284898640,
+            "rev": 29096946060,
             "revAnalysts": 29,
             "revYearAgo": 24901000000,
-            "revGrowth": 17.6,
+            "revGrowth": 16.9,
             "revCur": "USD"
           },
           {
@@ -39031,10 +39014,10 @@ window.TEAM2_DATA = {
             "epsAnalysts": 14,
             "epsGrowth": 11.3,
             "epsCur": "USD",
-            "rev": 26407840390,
+            "rev": 26226466790,
             "revAnalysts": 16,
             "revYearAgo": 22387000000,
-            "revGrowth": 18,
+            "revGrowth": 17.2,
             "revCur": "USD"
           },
           {
@@ -39047,10 +39030,10 @@ window.TEAM2_DATA = {
             "epsAnalysts": 33,
             "epsGrowth": 4.1,
             "epsCur": "USD",
-            "rev": 107830119250,
-            "revAnalysts": 44,
+            "rev": 107157760660,
+            "revAnalysts": 41,
             "revYearAgo": 94827000000,
-            "revGrowth": 13.7,
+            "revGrowth": 13,
             "revCur": "USD"
           },
           {
@@ -39063,10 +39046,10 @@ window.TEAM2_DATA = {
             "epsAnalysts": 33,
             "epsGrowth": 25.2,
             "epsCur": "USD",
-            "rev": 122315408100,
+            "rev": 122306271740,
             "revAnalysts": 44,
-            "revYearAgo": 107830119250,
-            "revGrowth": 13.4,
+            "revYearAgo": 107157760660,
+            "revGrowth": 14.1,
             "revCur": "USD"
           }
         ],
@@ -39077,7 +39060,7 @@ window.TEAM2_DATA = {
             "cur": "USD",
             "now": 0.5,
             "d7": 1.2,
-            "d30": 0.8,
+            "d30": 0.9,
             "d90": 3.4,
             "ago90": 0.49,
             "up7": 10,
@@ -39160,13 +39143,23 @@ window.TEAM2_DATA = {
         ],
         "beats": 3,
         "ratings": {
-          "upgrades": 4,
+          "upgrades": 5,
           "downgrades": 0,
           "initiations": 1,
-          "ptRaised": 13,
+          "ptRaised": 14,
           "ptLowered": 1,
-          "total": 30,
+          "total": 31,
           "recent": [
+            {
+              "date": "2026-11-30",
+              "firm": "CLSA",
+              "action": "up",
+              "from": "Hold",
+              "to": "Outperform",
+              "ptAction": "Raises",
+              "pt": 520,
+              "ptPrior": 400
+            },
             {
               "date": "2026-11-24",
               "firm": "UBS",
@@ -39256,112 +39249,78 @@ window.TEAM2_DATA = {
               "ptAction": "Raises",
               "pt": 442,
               "ptPrior": 410
-            },
-            {
-              "date": "2026-10-22",
-              "firm": "Morgan Stanley",
-              "action": "main",
-              "from": "Equal-Weight",
-              "to": "Equal-Weight",
-              "ptAction": "Raises",
-              "pt": 410,
-              "ptPrior": 400
             }
           ]
         },
         "nextEarnings": {
           "date": "2027-01-27",
           "upcoming": true,
-          "estimated": true
+          "estimated": false
         }
       },
       "setup": {
-        "state": "pre",
-        "grade": "C",
-        "asOf": "2026-11-27",
-        "pivot": 414.23,
-        "stop": 395.05,
-        "adrPct": 4.8,
-        "distToPivotPct": -3.44,
-        "distToPivotAdr": -0.72,
-        "riskPerSharePct": 4.63,
-        "extensionAdr": 1.02,
+        "state": "none",
+        "grade": null,
+        "asOf": "2026-11-30",
+        "adrPct": 4.74,
+        "extensionAdr": 1.58,
         "breakDate": null,
-        "metrics": {
-          "baseBars": 28,
-          "baseWeeks": 5.6,
-          "depthPct": 18.4,
-          "priorMovePct": 39.3,
-          "higherLows": 1,
-          "contraction": 1.09,
-          "closeRange10Adr": 2.8,
-          "surf10": 1.02,
-          "surf20": 0.94,
-          "slope20": -1.07,
-          "baseLow": 338.15,
-          "lastSwingLow": 344.33
-        },
+        "metrics": null,
         "reasons": [
-          "선행 상승 +39%",
-          "베이스 5.6주",
-          "깊이 18.4%",
-          "저점 상승 1회",
-          "✗ 진폭 1.09배 · 10일 종가폭 2.8 ADR",
-          "10일선 +1 ADR · 20일선 +0.9 ADR",
-          "✗ 20일선 기울기 -1.07%"
+          "쉬는 구간 없음"
         ]
       },
       "checks": {
         "qm": [
           {
             "item": "선행 상승",
-            "status": "충족",
-            "evidence": "선행 상승 39% · 기준 30%↑"
+            "status": "미충족",
+            "evidence": "3개월 최대상승 23% (약함) · 기준 30%↑"
           },
           {
             "item": "횡보 길이",
-            "status": "충족",
-            "evidence": "베이스 5.6주 · 기준 2~8주"
+            "status": "확인 불가",
+            "evidence": "쉬는 구간(베이스)이 없다"
           },
           {
             "item": "저점 높아짐",
-            "status": "미충족",
-            "evidence": "저점 상승 1회 · 진폭 1.09배(1 미만이면 좁아짐)"
+            "status": "확인 불가",
+            "evidence": "쉬는 구간(베이스)이 없다"
           },
           {
             "item": "깊이",
-            "status": "충족",
-            "evidence": "베이스 깊이 18.4% · ADR 4.8%의 3.8배 · 선행 상승의 절반 20%"
+            "status": "확인 불가",
+            "evidence": "쉬는 구간(베이스)이 없다"
           },
           {
             "item": "이평선 위",
             "status": "충족",
-            "evidence": "종가 400 · 20일선 381.98 · 50일선 377.84"
+            "evidence": "종가 413.73 · 20일선 382.68 · 50일선 378.83"
           },
           {
             "item": "거래량 마름",
             "status": "미충족",
-            "evidence": "최근 5일 거래량 = 20일 평균의 1.03배 · 기준 0.7 이하"
+            "evidence": "최근 5일 거래량 = 20일 평균의 1.02배 · 기준 0.7 이하"
           },
           {
             "item": "돌파 거래량",
             "status": "확인 불가",
-            "evidence": "아직 돌파 전 — 돌파일에 20일 평균 2배가 실리는지 본다"
+            "evidence": "쉬는 구간(베이스)이 없다"
           },
           {
             "item": "피벗 거리",
-            "status": "충족",
-            "evidence": "피벗 414.23까지 -3.44% (-0.72 ADR) · 기준 1 ADR 이내"
+            "status": "확인 불가",
+            "evidence": "쉬는 구간(베이스)이 없다"
           },
           {
             "item": "손절 폭",
-            "status": "충족",
-            "evidence": "예비 손절 폭 4.63% · ADR 4.8%"
+            "status": "확인 불가",
+            "evidence": "쉬는 구간(베이스)이 없다"
           },
           {
             "item": "10일선 이격",
             "status": "충족",
-            "evidence": "10일선 위 1 ADR · 기준 2 ADR 이하"
+            "evidence": "10일선 위 1.6 ADR · 기준 2 ADR 이하"
           },
           {
             "item": "시장",
@@ -39388,7 +39347,7 @@ window.TEAM2_DATA = {
           {
             "item": "S 수급",
             "status": "미충족",
-            "evidence": "최근 5일 거래량 1.03배(20일 평균 대비) · 오늘 거래대금 0.79배(상승일) · 상장주식 3953M주(한국투자증권) · 유통주식은 확인 불가"
+            "evidence": "최근 5일 거래량 1.02배(20일 평균 대비) · 오늘 거래대금 0.79배(상승일) · 상장주식 3953M주(한국투자증권) · 유통주식은 확인 불가"
           },
           {
             "item": "L 주도주",
@@ -39473,7 +39432,7 @@ window.TEAM2_DATA = {
       "epsNy": 20.37,
       "bbCenterBrk5d": false,
       "newHigh52": false,
-      "apiCalled": true,
+      "apiCalled": false,
       "siteRankPct6": 97.2,
       "fs": {
         "sale": [
@@ -39503,12 +39462,12 @@ window.TEAM2_DATA = {
         "m3": 0,
         "m6": 0
       },
-      "ma150Slope": -0.26,
+      "ma150Slope": -0.58,
       "ta": {
-        "price": 57.4,
+        "price": 59.2,
         "resistance": 64.06,
         "support": 51.51,
-        "contraction": 0.96,
+        "contraction": 0.93,
         "trend": "down"
       },
       "top2Gaps": {
@@ -39536,7 +39495,7 @@ window.TEAM2_DATA = {
       "nameKo": "인텔",
       "nameEn": "INTEL CORP",
       "detail": {
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "nameKo": "인텔",
         "nameEn": "INTEL CORP",
         "infomaxCode": "NAS:INTC",
@@ -39689,24 +39648,10 @@ window.TEAM2_DATA = {
                 "INTC",
                 "AMKR"
               ]
-            },
-            {
-              "title": "AMD Sees Server Revenues Doubling in 2027: Will the Momentum Last?",
-              "url": "https://www.nasdaq.com/articles/amd-sees-server-revenues-doubling-2027-will-momentum-last",
-              "date": "2026-11-25",
-              "desc": "AMD expects server revenues to double in 2027, fueled by strong EPYC demand, upcoming Venice processors and expanding AI workloads. Can AMD sustain the momentum?",
-              "publisher": "Zacks",
-              "tier1": false,
-              "direct": false,
-              "tickers": [
-                "AMD",
-                "INTC",
-                "NVDA"
-              ]
             }
           ],
           "directCount": 2,
-          "total": 6,
+          "total": 5,
           "note": "Nasdaq RSS · <nasdaq:tickers> 3개 이하만. 제목에 종목명이 없는 항목은 동종업계 언급일 수 있어 \"관련\"으로 표시합니다. 발행처가 Zacks·Motley Fool 등 애그리게이터일 수 있으니 원문 링크로 확인하세요."
         },
         "filings": [
@@ -39817,8 +39762,8 @@ window.TEAM2_DATA = {
               "date": "2026-10-30",
               "summary": "- 매출액 165.1억 달러(YoY +20.9%)로 예상치 0.2% 하회. 영업이익 32.3억 달러(YoY +111.2%), 조정 EPS 0.52달러 (YoY +126.1%)로 각각 예상치 11.2%, 22.9% 상회- 파운드리 부문 영업손실 19억 달러로 전분기 대비 2.4억 달러 축소. 수율·가동률 개선에 따른 웨이퍼 원가 하락이 원인- PC 수요 부진과 이스라엘 공장 사고에 따른 공급 차질, CPU 출하량 확대 제한 소식에 시간 외 23% 하락",
               "pages": "1",
-              "secureId": "eqmiikxeiczlgqigcgxeeic",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmiikxeiczlgqigcgxeeic.pdf",
+              "secureId": "eqmiikxeiczlgqigcgxegce",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmiikxeiczlgqigcgxegce.pdf",
               "opinion": null
             },
             {
@@ -39828,8 +39773,8 @@ window.TEAM2_DATA = {
               "date": "2026-10-30",
               "summary": "- 인텔의 3분기 실적은 매출 165.1억달러(+20.9% yoy), GPM 44.1%, EPS 0.52달러로 컨센서스를 상회. AI 에이전트 확산에 따른 CPU 수요 강세가 이어지며 DCAI 매출은 73.2억달러(+77.8% yoy), OPM은 41.5%까지 개 선. 파운드리 매출도 CPU 출하량 증가와 수율 개선에 힘입어 67억달러 (+58% yoy)를 기록했고, OPM은 -27.7%로 전분기 대비 8.6%p 개선. Intel 3, 18A, EMIB의 진전을 확인한 점도 긍정적.- EMIB 채택 확대가 더욱 가시화되는 점은 긍정적. 구글 TPU v9에 이어 아 마존 Trainium, 마이크로소프트 Maia, 퀄컴 서버 CPU까지 EMIB-T 채택 을 검토 중인 것으로 파악. CoWoS 병목이 심화되면서 대체재인 EMIB의 로드맵이 빠르게 확대되는 추세. 다만 EMIB용 하이엔드 기판 병목과 브릿 지 삽입에 따른 수율 관리는 여전히 해결 과제.- 2026년 캐팩스 200억달러 가이던스를 유지했으며, 2027년에도 유의미한 확대 기조를 이어갈 방침. 클린룸 증설이 상당 부분 마무리돼 향후 지출은 장비 중심이 될 전망. 다만 2027년에도 FCF 적자가 지속될 것으로 예상되 며, AI 밸류체인 전반에서 자금 조달력과 재무건전성에 대한 시장의 잣대가 높아진 만큼 부담 요인.",
               "pages": "6",
-              "secureId": "eqmiikklzxgkmqmgcgxeeic",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmiikklzxgkmqmgcgxeeic.pdf",
+              "secureId": "eqmiikklzxgkmqmgcgxegce",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmiikklzxgkmqmgcgxegce.pdf",
               "opinion": null
             },
             {
@@ -39839,8 +39784,8 @@ window.TEAM2_DATA = {
               "date": "2026-10-29",
               "summary": "- 투자의견을 직전 적극 매수에서 중립으로 하향(확신도 중간)- 3분기 매출은 165.1억달러로 21.0% 늘었고, 조정 주당순이익은 0.52달러로 컨센서스를 26.8% 상회- 성장을 이끄는 사업부가 클라이언트에서 데이터센터로 바뀌었음",
               "pages": "10",
-              "secureId": "eqmizxqczkzkxmxgcgxeeic",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmizxqczkzkxmxgcgxeeic.pdf",
+              "secureId": "eqmizxqczkzkxmxgcgxegce",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmizxqczkzkxmxgcgxegce.pdf",
               "opinion": null
             },
             {
@@ -39850,8 +39795,8 @@ window.TEAM2_DATA = {
               "date": "2026-10-28",
               "summary": "- 3분기 서버 CPU 중심의 실적 서프라이즈 기대- 실적 개선 기대에도 추가적인 경쟁력 회복 확인이 필요- 4분기 가이던스 및 2027년 사업 전망에 주목",
               "pages": "9",
-              "secureId": "eqmiggemqxklceqgcgxeeic",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmiggemqxklceqgcgxeeic.pdf",
+              "secureId": "eqmiggemqxklceqgcgxegce",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmiggemqxklceqgcgxegce.pdf",
               "opinion": null
             },
             {
@@ -39861,8 +39806,8 @@ window.TEAM2_DATA = {
               "date": "2026-10-28",
               "summary": "- 인텔, Classiq 약 23억달러 인수(블룸버그 보도, 금액 미공식)- 하드웨어·소프트웨어 모두 갖춘 풀스택 퀀텀 사업자로 확장- 2027년 상반기 종료 예정, 현금흐름 부담 가중 요인",
               "pages": "4",
-              "secureId": "eqmieklgzcggilqgcgxeeic",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmieklgzcggilqgcgxeeic.pdf",
+              "secureId": "eqmieklgzcggilqgcgxegce",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmieklgzcggilqgcgxegce.pdf",
               "opinion": null
             },
             {
@@ -39872,8 +39817,8 @@ window.TEAM2_DATA = {
               "date": "2026-10-21",
               "summary": "- 이번 실적은 매출 가이던스 163억달러 수준 달성과 데이터센터 성장 지속 여부가 핵심- DCAI 고성장과 Xeon 6+ 출시가 성장세를 뒷받침하지만 데이터센터 성장률 둔화 여부 확인 필요- 주가와 멀티플이 이미 크게 올라 EPS 둔화 시 이익 모멘텀 우려가 확대될 수 있음",
               "pages": "5",
-              "secureId": "eqmgzkglxckklikgcgxeeic",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmgzkglxckklikgcgxeeic.pdf",
+              "secureId": "eqmgzkglxckklikgcgxegce",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmgzkglxckklikgcgxegce.pdf",
               "opinion": null
             },
             {
@@ -39883,8 +39828,8 @@ window.TEAM2_DATA = {
               "date": "2026-09-16",
               "summary": "- SK하이닉스, 인텔과 美 메모리 생산 협상 진행- 오하이오 공장 임대 또는 합작법인 두 시나리오 거론- 파운드리 외부고객 리스크 완화 신호, 확정은 아직",
               "pages": "5",
-              "secureId": "eqlmxcqqmzicmgzgcgxeeic",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlmxcqqmzicmgzgcgxeeic.pdf",
+              "secureId": "eqlmxcqqmzicmgzgcgxegce",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlmxcqqmzicmgzgcgxegce.pdf",
               "opinion": null
             },
             {
@@ -39894,8 +39839,8 @@ window.TEAM2_DATA = {
               "date": "2026-08-10",
               "summary": "- 인텔, 150억 달러 보통주 발행 계획 발표- 용처·발행가 미공개, 파운드리 투자 자금 조달 추정- 고밸류 국면의 자본 확충, 희석 부담 상존",
               "pages": "5",
-              "secureId": "eqlximmexkxglmqgcgxeeic",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlximmexkxglmqgcgxeeic.pdf",
+              "secureId": "eqlximmexkxglmqgcgxegce",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlximmexkxglmqgcgxegce.pdf",
               "opinion": null
             },
             {
@@ -39905,8 +39850,8 @@ window.TEAM2_DATA = {
               "date": "2026-07-24",
               "summary": "- 전례없는 컴퓨팅 수요 확인. CPU, ASIC, EMIB, 파운드리 전반에서 수혜 기대되나, 반등을 위해 CPU 점유율과 구체적인 파운드리 고객 정보 필요- 2Q26 매출액 161억달러(YoY+25.4%, 이하 전년동기대비), 영업이익 28 억달러(흑자전환, OPM 17.2%)로 컨센서스를 각각 11.7%, 73% 상회. 부문 별 매출은 CCPG 89억달러(+13%), DCAI 63억달러(+59%), 파운드리 58 억달러(+31%) 기록- 파운드리도 팬서 레이크 일부 제품에 High NA-EUV 도입으로 대량 양산 예정. 18A 기반 서버급 제품 Xeon 6+ 출시. 18A-P도 시범 생산에 진입. 14A PDK 0.5 완료, 26년 10월 PDK 0.9 제공. 27년 하반기 시범 생산 목표",
               "pages": "5",
-              "secureId": "eqlzckxxkigglkggcgxeeic",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlzckxxkigglkggcgxeeic.pdf",
+              "secureId": "eqlzckxxkigglkggcgxegce",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlzckxxkigglkggcgxegce.pdf",
               "opinion": null
             },
             {
@@ -39916,8 +39861,8 @@ window.TEAM2_DATA = {
               "date": "2026-07-24",
               "summary": "- 인텔의 2분기 실적은 매출 161.2억달러(+25.4% yoy), GPM 41.8%, EPS 0.42달러를 기록하며 컨센서스를 상회. AI Agent 확산에 따른 서버 CPU 수요 강세로 DCAI 매출은 62.6억달러(+59% yoy)를 기록했으며, CPU ASP 상승과 고사양 제품 중심의 믹스 개선이 동시에 나타나며 DCAI OPM 도 39.5%로 시장 예상치를 크게 상회- 3분기 가이던스도 매출 163억달러, GPM 42%, EPS 0.38달러로 컨센서스 를 상회. 고객 수요 강세에 대응하기 위해 2026년 연간 CAPEX 가이던스 를 200억달러로 상향 조정했으며, 대부분의 투자는 장비 확보에 사용될 예 정- 18A 공정의 수율 및 원가 개선이 예상보다 빠르게 진행되는 것으로 파악. 18A가 적용되는 Panther Lake의 생산비용은 연초 대비 약 50% 절감됐 으며, 연말까지 추가로 약 20%의 비용 절감이 가능할 것으로 언급",
               "pages": "5",
-              "secureId": "eqlzckkmkeilzizgcgxeeic",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlzckkmkeilzizgcgxeeic.pdf",
+              "secureId": "eqlzckkmkeilzizgcgxegce",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlzckkmkeilzizgcgxegce.pdf",
               "opinion": null
             }
           ],
@@ -39984,20 +39929,20 @@ window.TEAM2_DATA = {
       ],
       "kis": {
         "ticker": "INTC",
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "source": "한국투자증권 Open API",
-        "per": 24,
-        "pbr": 2.65,
+        "per": 24.76,
+        "pbr": 2.74,
         "eps": 2.39,
         "bps": 21.64,
         "shares": 5315000000,
-        "marketCapM": 305081,
+        "marketCapM": 314648,
         "high52": 142.35,
         "high52Date": "2026-06-30",
         "low52": 34.95,
         "low52Date": "2025-12-24",
-        "last": 57.4,
-        "prevClose": 54.47,
+        "last": 59.2,
+        "prevClose": 57.4,
         "nameKo": "인텔",
         "nameEn": "INTEL CORP",
         "listedOn": null,
@@ -40007,7 +39952,7 @@ window.TEAM2_DATA = {
       "estimates": {
         "ticker": "INTC",
         "url": "https://finance.yahoo.com/quote/INTC/analysis/",
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "source": "Yahoo Finance",
         "periods": [
           {
@@ -40068,7 +40013,7 @@ window.TEAM2_DATA = {
             "epsAnalysts": 46,
             "epsGrowth": 20.4,
             "epsCur": "USD",
-            "rev": 69075302740,
+            "rev": 69075196360,
             "revAnalysts": 47,
             "revYearAgo": 61721308040,
             "revGrowth": 11.9,
@@ -40124,7 +40069,7 @@ window.TEAM2_DATA = {
             "cur": "USD",
             "now": 1.79,
             "d7": -0.1,
-            "d30": -17.8,
+            "d30": -0.7,
             "d90": -12.1,
             "ago90": 2.04,
             "up7": 2,
@@ -40277,43 +40222,43 @@ window.TEAM2_DATA = {
         "nextEarnings": {
           "date": "2027-01-28",
           "upcoming": true,
-          "estimated": true
+          "estimated": false
         }
       },
       "setup": {
         "state": "pre",
         "grade": "C",
-        "asOf": "2026-11-27",
-        "pivot": 126,
-        "stop": 121.9,
-        "adrPct": 7.15,
-        "distToPivotPct": -54.44,
-        "distToPivotAdr": -7.62,
-        "riskPerSharePct": 3.26,
-        "extensionAdr": 0.38,
+        "asOf": "2026-11-30",
+        "pivot": 118.2,
+        "stop": 114.12,
+        "adrPct": 6.88,
+        "distToPivotPct": -49.92,
+        "distToPivotAdr": -7.25,
+        "riskPerSharePct": 3.45,
+        "extensionAdr": 0.84,
         "breakDate": null,
         "metrics": {
-          "baseBars": 40,
-          "baseWeeks": 8,
-          "depthPct": 61,
-          "priorMovePct": 54.1,
+          "baseBars": 39,
+          "baseWeeks": 7.8,
+          "depthPct": 58.4,
+          "priorMovePct": 44.5,
           "higherLows": 0,
-          "contraction": 0.96,
-          "closeRange10Adr": 2,
-          "surf10": 0.38,
-          "surf20": -0.06,
-          "slope20": -13.58,
+          "contraction": 0.93,
+          "closeRange10Adr": 2.1,
+          "surf10": 0.84,
+          "surf20": 0.47,
+          "slope20": -11.71,
           "baseLow": 49.16,
           "lastSwingLow": 51.51
         },
         "reasons": [
-          "선행 상승 +54%",
-          "베이스 8주",
-          "✗ 깊이 61%",
+          "선행 상승 +45%",
+          "베이스 7.8주",
+          "✗ 깊이 58.4%",
           "✗ 저점 상승 0회",
-          "진폭 0.96배 · 10일 종가폭 2 ADR",
-          "✗ 10일선 +0.4 ADR · 20일선 -0.1 ADR",
-          "✗ 20일선 기울기 -13.58%"
+          "진폭 0.93배 · 10일 종가폭 2.1 ADR",
+          "10일선 +0.8 ADR · 20일선 +0.5 ADR",
+          "✗ 20일선 기울기 -11.71%"
         ]
       },
       "checks": {
@@ -40321,32 +40266,32 @@ window.TEAM2_DATA = {
           {
             "item": "선행 상승",
             "status": "충족",
-            "evidence": "선행 상승 54% · 기준 30%↑"
+            "evidence": "선행 상승 45% · 기준 30%↑"
           },
           {
             "item": "횡보 길이",
             "status": "충족",
-            "evidence": "베이스 8주 · 기준 2~8주"
+            "evidence": "베이스 7.8주 · 기준 2~8주"
           },
           {
             "item": "저점 높아짐",
             "status": "미충족",
-            "evidence": "저점 상승 0회 · 진폭 0.96배(1 미만이면 좁아짐)"
+            "evidence": "저점 상승 0회 · 진폭 0.93배(1 미만이면 좁아짐)"
           },
           {
             "item": "깊이",
             "status": "미충족",
-            "evidence": "베이스 깊이 61% · ADR 7.15%의 8.5배 · 선행 상승의 절반 27%"
+            "evidence": "베이스 깊이 58.4% · ADR 6.88%의 8.5배 · 선행 상승의 절반 22%"
           },
           {
             "item": "이평선 위",
             "status": "미충족",
-            "evidence": "종가 57.4 · 20일선 57.63 · 50일선 86.67 — 50일선 아래(원문: 사지 않음)"
+            "evidence": "종가 59.2 · 20일선 57.3 · 50일선 85.68 — 50일선 아래(원문: 사지 않음)"
           },
           {
             "item": "거래량 마름",
             "status": "미충족",
-            "evidence": "최근 5일 거래량 = 20일 평균의 0.9배 (보통) · 기준 0.7 이하"
+            "evidence": "최근 5일 거래량 = 20일 평균의 0.89배 (보통) · 기준 0.7 이하"
           },
           {
             "item": "돌파 거래량",
@@ -40356,17 +40301,17 @@ window.TEAM2_DATA = {
           {
             "item": "피벗 거리",
             "status": "미충족",
-            "evidence": "피벗 126까지 -54.44% (-7.62 ADR) · 기준 1 ADR 이내"
+            "evidence": "피벗 118.2까지 -49.92% (-7.25 ADR) · 기준 1 ADR 이내"
           },
           {
             "item": "손절 폭",
             "status": "충족",
-            "evidence": "예비 손절 폭 3.26% · ADR 7.15%"
+            "evidence": "예비 손절 폭 3.45% · ADR 6.88%"
           },
           {
             "item": "10일선 이격",
             "status": "충족",
-            "evidence": "10일선 위 0.4 ADR · 기준 2 ADR 이하"
+            "evidence": "10일선 위 0.8 ADR · 기준 2 ADR 이하"
           },
           {
             "item": "시장",
@@ -40393,7 +40338,7 @@ window.TEAM2_DATA = {
           {
             "item": "S 수급",
             "status": "미충족",
-            "evidence": "최근 5일 거래량 0.9배(20일 평균 대비) · 오늘 거래대금 0.48배(상승일) · 상장주식 5315M주(한국투자증권) · 유통주식은 확인 불가"
+            "evidence": "최근 5일 거래량 0.89배(20일 평균 대비) · 오늘 거래대금 0.48배(상승일) · 상장주식 5315M주(한국투자증권) · 유통주식은 확인 불가"
           },
           {
             "item": "L 주도주",
@@ -40478,7 +40423,7 @@ window.TEAM2_DATA = {
       "epsNy": 2.09,
       "bbCenterBrk5d": false,
       "newHigh52": false,
-      "apiCalled": true,
+      "apiCalled": false,
       "siteRankPct6": 84.22,
       "fs": {
         "sale": [
@@ -40508,12 +40453,12 @@ window.TEAM2_DATA = {
         "m3": 0,
         "m6": 0
       },
-      "ma150Slope": 5.17,
+      "ma150Slope": 4.91,
       "ta": {
-        "price": 316.96,
+        "price": 328.4,
         "resistance": 444,
         "support": 315,
-        "contraction": 0.99,
+        "contraction": 0.83,
         "trend": "down"
       },
       "top2Gaps": {
@@ -40541,7 +40486,7 @@ window.TEAM2_DATA = {
       "nameKo": "델 테크놀로지스",
       "nameEn": "DELL TECHNOLOGIES INC",
       "detail": {
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "nameKo": "델 테크놀로지스",
         "nameEn": "DELL TECHNOLOGIES INC",
         "infomaxCode": "NYS:DELL",
@@ -40626,6 +40571,18 @@ window.TEAM2_DATA = {
           "ok": true,
           "ticker": "DELL",
           "items": [
+            {
+              "title": "Dell Technologies Inc. (DELL) Is a Trending Stock: Facts to Know Before Betting on It",
+              "url": "https://www.nasdaq.com/articles/dell-technologies-inc-dell-trending-stock-facts-know-betting-it-0",
+              "date": "2026-11-30",
+              "desc": "Dell Technologies (DELL) has received quite a bit of attention from Zacks.com users lately. Therefore, it is wise to be aware of the facts that can impact the stock's prospects.",
+              "publisher": "Zacks",
+              "tier1": false,
+              "direct": true,
+              "tickers": [
+                "DELL"
+              ]
+            },
             {
               "title": "DELL's AI Server Sales Surge: Can the Growth Momentum Continue?",
               "url": "https://www.nasdaq.com/articles/dells-ai-server-sales-surge-can-growth-momentum-continue",
@@ -40718,21 +40675,9 @@ window.TEAM2_DATA = {
                 "DELL",
                 "DELL"
               ]
-            },
-            {
-              "title": "Dell Technologies Q3 Earnings Call Highlights",
-              "url": "https://www.nasdaq.com/articles/dell-technologies-q3-earnings-call-highlights",
-              "date": "2026-11-25",
-              "desc": "Silicon Shock: Intel's 25% Valuation ResetDell Technologies (NYSE:DELL) reported record fiscal third-quarter revenue and earnings as demand for artificial intelligence infrastructure and traditional servers drove growth in its infrastructure business. The company also raised its",
-              "publisher": "MarketBeat",
-              "tier1": false,
-              "direct": true,
-              "tickers": [
-                "DELL"
-              ]
             }
           ],
-          "directCount": 10,
+          "directCount": 9,
           "total": 13,
           "note": "Nasdaq RSS · <nasdaq:tickers> 3개 이하만. 제목에 종목명이 없는 항목은 동종업계 언급일 수 있어 \"관련\"으로 표시합니다. 발행처가 Zacks·Motley Fool 등 애그리게이터일 수 있으니 원문 링크로 확인하세요."
         },
@@ -40846,8 +40791,8 @@ window.TEAM2_DATA = {
               "date": "2026-11-26",
               "summary": "- 매출 +103%, EPS $9.45로 컨센서스 43% 상회. AI 수주잔고 $132.3B- 이익은 P에서 나왔고 AI 수주는 2개 분기째 제자리. 4Q EPS 가이던스 QoQ -11%- 마진 정점은 가이던스·컨센서스에 기반영, 이익 정점은 메모리 가격이 결정",
               "pages": "4",
-              "secureId": "eqmzqiemlzggcqigcgxeeic",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmzqiemlzggcqigcgxeeic.pdf",
+              "secureId": "eqmzqiemlzggcqigcgxegce",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmzqiemlzggcqigcgxegce.pdf",
               "opinion": null
             },
             {
@@ -40857,8 +40802,8 @@ window.TEAM2_DATA = {
               "date": "2026-09-07",
               "summary": "- 델의  2분기  매출은  470억달러(+58%yoy), GPM 21.1%, OPM 12.6%, EPS 7.04로 컨센을 상회. AI 서버발 탑라인 성장으로 인한 영업 레버리지, 스토리지 믹스 개선으로 수익성 개선이 두드러짐. 3분기 가이던스도 매출 490억달러(+81%yoy), EPS 6.5달러를 제시하며 컨센을 상회했으며, F27 연간 가이던스는 매출 1,920억달러, EPS 25.5달러로 상향 조정- AI 서버 매출은 164억달러(+100%yoy)를 기록하며 탑라인 성장을 견인. 전방위적 AI 수요 강세로 인해 델이 강점을 가진 네오클라우드·엔터프라이 즈·소버린이 가파르게 성장 중. AI 서버 주문은 609억달러로 전분기 대비 150% 증가하며 역대 최고치를 달성했고, 분기말 AI 서버 백로그는 950억 달러로 전년비 7배 이상 증가- 델의 12M Fwd PER은 18.6배 수준으로 경쟁사(HPE, SMCI 등) 대비 높은 밸류에이션을 받고 있음. 델 역시 서버 ODM의 고질적 리스크인 메모리 인 플레이션으로 인한 잠재적 마진 부담, 백로그 이행 속도 등에서 자유롭지는 못함. 다만 견조한 대형 AI 고객사의 캐팩스 투자와 더불어 엔터프라이즈향 오픈웨이트 모델 확산 수혜에 가장 크게 노출되어 있다고 판단하며, 리스크 에도 불구하고 가장 높은 성장 포텐셜을 보유하였다고 판단.",
               "pages": "6",
-              "secureId": "eqllqiqlqlgmmxqgcgxeeic",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqllqiqlqlgmmxqgcgxeeic.pdf",
+              "secureId": "eqllqiqlqlgmmxqgcgxegce",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqllqiqlqlgmmxqgcgxegce.pdf",
               "opinion": null
             },
             {
@@ -40868,8 +40813,8 @@ window.TEAM2_DATA = {
               "date": "2026-09-04",
               "summary": "- Non-AI가 견인한 실적 서프라이즈와 GPM 개선으로 마진 희석 우려 해소- 연간 가이던스 상향 및 이익 급증으로 주가 급등에도 밸류에이션 매력 지속- 풍부한 AI 수주잔고 속 하반기 영업현금흐름 정상화와 마진 지속성이 핵심- 리스크 요인: 부품가 사이클 변동성, 수주 이행력, 그리고 현금흐름의 질",
               "pages": "6",
-              "secureId": "eqllkqkqezillqegcgxeeic",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqllkqkqezillqegcgxeeic.pdf",
+              "secureId": "eqllkqkqezillqegcgxegce",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqllkqkqezillqegcgxegce.pdf",
               "opinion": null
             },
             {
@@ -40879,8 +40824,8 @@ window.TEAM2_DATA = {
               "date": "2026-06-02",
               "summary": "- 매출 $43.8B(+88%), EPS $4.86(+214%)로 컨센서스 60% 이상 상회- AI 수요의 전통 IT 전방 확산 및 Agentic AI발 CPU TAM 구조적 확장- 주가 급등에도 Fwd P/E 22.8배로 업종(26.0배) 하회, 대규모 주주환원 안전판",
               "pages": "6",
-              "secureId": "eqlciziegxilkkggcgxeeic",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlciziegxilkkggcgxeeic.pdf",
+              "secureId": "eqlciziegxilkkggcgxegce",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlciziegxilkkggcgxegce.pdf",
               "opinion": null
             },
             {
@@ -40890,8 +40835,8 @@ window.TEAM2_DATA = {
               "date": "2026-05-29",
               "summary": "- 실적발표 이후 40% 주가 상승. 단순 AI 서버 OEM에서 플랫폼 기업으로 확장. 기대를 서프라이즈 실적으로 증명. 커버리지 내 최선호주 제시- FY1Q27 매출액 438억달러(YoY+87.5%, 이하 전년동기대비), 영업이익 42억달러(+154.2%, OPM 9.7%)로 컨센서스를 각각 23.4%, 52.8% 상회. AI 서버 매출은 161억달러(+757%) 기록. 1분기 AI 서버 주문 244억달러, 백로그 513억달러 달성. FY27 AI 서버 매출 가이던스 600억달러로 상향- 전통 서버 매출도 85억달러(+92%) 기록. Agentic AI 확산으로 전통 서버 의 AI 추론 및 내부 워크로드 처리 역할 확대. 14세대 이하 서버 설치 기 반이 여전히 큰 상황에서, 18세대 서버는 14세대 13대 통합 효과 제공. 평 균단가 상승에도 비용 절감 효과가 커서 교체 수요 기반 매출 확대 전망. CSG 부문(+17%)도 점유율과 수익성 개선(+2.6%p)으로 하방을 뒷받침",
               "pages": "5",
-              "secureId": "eqlcciqxcilleikgcgxeeic",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlcciqxcilleikgcgxeeic.pdf",
+              "secureId": "eqlcciqxcilleikgcgxegce",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlcciqxcilleikgcgxegce.pdf",
               "opinion": null
             },
             {
@@ -40901,8 +40846,8 @@ window.TEAM2_DATA = {
               "date": "2026-04-27",
               "summary": "- 시장은 델을 AI 인프라 기업으로 바라보기 시작- PC와 전통 서버 판매에 AI가 더해졌다- 전통 PC OEM에서 AI 인프라 기업으로 멀티플 확장 국면 진입",
               "pages": "22",
-              "secureId": "eqqqglcgmceemikgcgxeeic",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqqqglcgmceemikgcgxeeic.pdf",
+              "secureId": "eqqqglcgmceemikgcgxegce",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqqqglcgmceemikgcgxegce.pdf",
               "opinion": null
             },
             {
@@ -40912,8 +40857,8 @@ window.TEAM2_DATA = {
               "date": "2026-02-27",
               "summary": "- 델의 FY 4Q26 매출액은 334억 달러(YoY +39.5%), EPS는 3.89 달러 (YoY +45.1%)를 기록해 컨센서스를 각각 5.2%, 10.5% 상회했다. 각 각 가이던스 상단(320억 달러, 3.50 달러)을 초과했다.- 델은 FY 1Q27 가이던스를 중간값 기준 매출액 352억 달러(YoY +50.6%, vs. 컨센서스 293억 달러), EPS 2.9 달러(YoY +87.1%, vs. 컨 센서스 2.4 달러)로 제시했다- 2027 연간으로는 매출액 1,400억 달러 (YoY +23.3%, vs. 컨센서스 1,263억 달러), EPS 12.90 달러(YoY +25.2%, vs. 컨센서스 11.56 달러)를 기록할 것으로 예상했다. 현재 AI 서버 수주잔고는 엔비디아 그레이스 블랙웰 제품 비중이 압도적이며, 차세대 베라루빈 아키텍처는 회계연도 하반기 출하가 예정돼 있다",
               "pages": "7",
-              "secureId": "eqqgeligkiqmcgqgcgxeeic",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqqgeligkiqmcgqgcgxeeic.pdf",
+              "secureId": "eqqgeligkiqmcgqgcgxegce",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqqgeligkiqmcgqgcgxegce.pdf",
               "opinion": null
             }
           ],
@@ -40980,20 +40925,20 @@ window.TEAM2_DATA = {
       ],
       "kis": {
         "ticker": "DELL",
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "source": "한국투자증권 Open API",
-        "per": 13.33,
+        "per": 13.82,
         "pbr": 0,
         "eps": 23.77,
         "bps": 0,
         "shares": 315433000,
-        "marketCapM": 99980,
+        "marketCapM": 103588,
         "high52": 594.6864,
         "high52Date": "2026-09-18",
         "low52": 109.547,
         "low52Date": "2026-01-21",
-        "last": 316.96,
-        "prevClose": 297.06,
+        "last": 328.4,
+        "prevClose": 316.96,
         "nameKo": "델 테크놀로지스",
         "nameEn": "DELL TECHNOLOGIES INC",
         "listedOn": "2018-12-28",
@@ -41003,7 +40948,7 @@ window.TEAM2_DATA = {
       "estimates": {
         "ticker": "DELL",
         "url": "https://finance.yahoo.com/quote/DELL/analysis/",
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "source": "Yahoo Finance",
         "periods": [
           {
@@ -41048,7 +40993,7 @@ window.TEAM2_DATA = {
             "epsAnalysts": 24,
             "epsGrowth": 190,
             "epsCur": "USD",
-            "rev": 202886616840,
+            "rev": 202886525930,
             "revAnalysts": 22,
             "revYearAgo": 113538000000,
             "revGrowth": 78.7,
@@ -41064,9 +41009,9 @@ window.TEAM2_DATA = {
             "epsAnalysts": 8,
             "epsGrowth": 7.6,
             "epsCur": "USD",
-            "rev": 245963109290,
+            "rev": 245962955440,
             "revAnalysts": 26,
-            "revYearAgo": 202886616840,
+            "revYearAgo": 202886525930,
             "revGrowth": 21.2,
             "revCur": "USD"
           }
@@ -41077,10 +41022,10 @@ window.TEAM2_DATA = {
             "endDate": "2027-01-31",
             "cur": "USD",
             "now": 8.58,
-            "d7": 16.2,
+            "d7": 15.9,
             "d30": 15.3,
-            "d90": 81.6,
-            "ago90": 4.73,
+            "d90": 79.5,
+            "ago90": 4.78,
             "up7": 1,
             "up30": 22,
             "down7": 0,
@@ -41107,8 +41052,8 @@ window.TEAM2_DATA = {
             "now": 29.87,
             "d7": 15.5,
             "d30": 15.3,
-            "d90": 58.7,
-            "ago90": 18.82,
+            "d90": 58.3,
+            "ago90": 18.86,
             "up7": 0,
             "up30": 0,
             "down7": 0,
@@ -41120,9 +41065,9 @@ window.TEAM2_DATA = {
             "cur": "USD",
             "now": 30.49,
             "d7": 7,
-            "d30": 13.7,
-            "d90": 51.3,
-            "ago90": 20.16,
+            "d30": 8.1,
+            "d90": 51.4,
+            "ago90": 20.14,
             "up7": 1,
             "up30": 1,
             "down7": 0,
@@ -41163,10 +41108,10 @@ window.TEAM2_DATA = {
         "ratings": {
           "upgrades": 0,
           "downgrades": 1,
-          "initiations": 2,
+          "initiations": 1,
           "ptRaised": 20,
           "ptLowered": 13,
-          "total": 35,
+          "total": 34,
           "recent": [
             {
               "date": "2026-11-25",
@@ -41273,20 +41218,20 @@ window.TEAM2_DATA = {
         "nextEarnings": {
           "date": "2027-02-25",
           "upcoming": true,
-          "estimated": true
+          "estimated": false
         }
       },
       "setup": {
         "state": "pre",
         "grade": "C",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "pivot": 595.06,
-        "stop": 566.09,
-        "adrPct": 9.14,
-        "distToPivotPct": -46.73,
-        "distToPivotAdr": -5.11,
-        "riskPerSharePct": 4.87,
-        "extensionAdr": 0.12,
+        "stop": 565.52,
+        "adrPct": 9,
+        "distToPivotPct": -44.81,
+        "distToPivotAdr": -4.98,
+        "riskPerSharePct": 4.96,
+        "extensionAdr": 0.56,
         "breakDate": null,
         "metrics": {
           "baseBars": 40,
@@ -41294,11 +41239,11 @@ window.TEAM2_DATA = {
           "depthPct": 55.5,
           "priorMovePct": 65.8,
           "higherLows": 0,
-          "contraction": 0.99,
-          "closeRange10Adr": 2.3,
-          "surf10": 0.12,
-          "surf20": -0.8,
-          "slope20": -11.37,
+          "contraction": 0.83,
+          "closeRange10Adr": 1.9,
+          "surf10": 0.56,
+          "surf20": -0.24,
+          "slope20": -10.54,
           "baseLow": 265,
           "lastSwingLow": 315
         },
@@ -41307,9 +41252,9 @@ window.TEAM2_DATA = {
           "베이스 8주",
           "✗ 깊이 55.5%",
           "✗ 저점 상승 0회",
-          "진폭 0.99배 · 10일 종가폭 2.3 ADR",
-          "✗ 10일선 +0.1 ADR · 20일선 -0.8 ADR",
-          "✗ 20일선 기울기 -11.37%"
+          "진폭 0.83배 · 10일 종가폭 1.9 ADR",
+          "✗ 10일선 +0.6 ADR · 20일선 -0.2 ADR",
+          "✗ 20일선 기울기 -10.54%"
         ]
       },
       "checks": {
@@ -41327,22 +41272,22 @@ window.TEAM2_DATA = {
           {
             "item": "저점 높아짐",
             "status": "미충족",
-            "evidence": "저점 상승 0회 · 진폭 0.99배(1 미만이면 좁아짐)"
+            "evidence": "저점 상승 0회 · 진폭 0.83배(1 미만이면 좁아짐)"
           },
           {
             "item": "깊이",
             "status": "미충족",
-            "evidence": "베이스 깊이 55.5% · ADR 9.14%의 6.1배 · 선행 상승의 절반 33%"
+            "evidence": "베이스 깊이 55.5% · ADR 9%의 6.2배 · 선행 상승의 절반 33%"
           },
           {
             "item": "이평선 위",
             "status": "미충족",
-            "evidence": "종가 316.96 · 20일선 340.23 · 50일선 451.39 — 50일선 아래(원문: 사지 않음)"
+            "evidence": "종가 328.4 · 20일선 335.43 · 50일선 446.6 — 50일선 아래(원문: 사지 않음)"
           },
           {
             "item": "거래량 마름",
             "status": "미충족",
-            "evidence": "최근 5일 거래량 = 20일 평균의 1.63배 · 기준 0.7 이하"
+            "evidence": "최근 5일 거래량 = 20일 평균의 1.59배 · 기준 0.7 이하"
           },
           {
             "item": "돌파 거래량",
@@ -41352,17 +41297,17 @@ window.TEAM2_DATA = {
           {
             "item": "피벗 거리",
             "status": "미충족",
-            "evidence": "피벗 595.06까지 -46.73% (-5.11 ADR) · 기준 1 ADR 이내"
+            "evidence": "피벗 595.06까지 -44.81% (-4.98 ADR) · 기준 1 ADR 이내"
           },
           {
             "item": "손절 폭",
             "status": "충족",
-            "evidence": "예비 손절 폭 4.87% · ADR 9.14%"
+            "evidence": "예비 손절 폭 4.96% · ADR 9%"
           },
           {
             "item": "10일선 이격",
             "status": "충족",
-            "evidence": "10일선 위 0.1 ADR · 기준 2 ADR 이하"
+            "evidence": "10일선 위 0.6 ADR · 기준 2 ADR 이하"
           },
           {
             "item": "시장",
@@ -41389,7 +41334,7 @@ window.TEAM2_DATA = {
           {
             "item": "S 수급",
             "status": "미충족",
-            "evidence": "최근 5일 거래량 1.63배(20일 평균 대비) · 오늘 거래대금 0.83배(상승일) · 상장주식 315M주(한국투자증권) · 유통주식은 확인 불가"
+            "evidence": "최근 5일 거래량 1.59배(20일 평균 대비) · 오늘 거래대금 0.83배(상승일) · 상장주식 315M주(한국투자증권) · 유통주식은 확인 불가"
           },
           {
             "item": "L 주도주",
@@ -41474,7 +41419,7 @@ window.TEAM2_DATA = {
       "epsNy": 49.29,
       "bbCenterBrk5d": true,
       "newHigh52": false,
-      "apiCalled": true,
+      "apiCalled": false,
       "siteRankPct6": 18.49,
       "fs": {
         "sale": [
@@ -41504,12 +41449,12 @@ window.TEAM2_DATA = {
         "m3": 0,
         "m6": 0
       },
-      "ma150Slope": 1.96,
+      "ma150Slope": 1.89,
       "ta": {
-        "price": 172.17,
+        "price": 168.39,
         "resistance": 185.75,
-        "support": 170.82,
-        "contraction": 0.93,
+        "support": 166.35,
+        "contraction": 0.97,
         "trend": "mixed"
       },
       "top2Gaps": {
@@ -41537,7 +41482,7 @@ window.TEAM2_DATA = {
       "nameKo": "팔란티어 테크",
       "nameEn": "PALANTIR TECH INC",
       "detail": {
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "nameKo": "팔란티어 테크",
         "nameEn": "PALANTIR TECH INC",
         "infomaxCode": "NAS:PLTR",
@@ -41623,6 +41568,46 @@ window.TEAM2_DATA = {
           "ticker": "PLTR",
           "items": [
             {
+              "title": "Palantir Technologies Stock: Is It a Buy at Less Than $175?",
+              "url": "https://www.nasdaq.com/articles/palantir-technologies-stock-it-buy-less-175",
+              "date": "2026-11-30",
+              "desc": "Key PointsPalantir's growth rate has been accelerating in recent quarters.",
+              "publisher": "The Motley Fool",
+              "tier1": false,
+              "direct": true,
+              "tickers": [
+                "PLTR",
+                "PLTR"
+              ]
+            },
+            {
+              "title": "Billionaire Stanley Druckenmiller Sold Nvidia and Palantir Stock Earlier in the AI Boom. He Just Bought 1 of Them Back.",
+              "url": "https://www.nasdaq.com/articles/billionaire-stanley-druckenmiller-sold-nvidia-and-palantir-stock-earlier-ai-boom-he-just",
+              "date": "2026-11-30",
+              "desc": "Key PointsNvidia was once one of Stanley Druckenmiller&rsquo;s biggest holdings.",
+              "publisher": "The Motley Fool",
+              "tier1": false,
+              "direct": true,
+              "tickers": [
+                "PLTR",
+                "PLTR",
+                "NVDA"
+              ]
+            },
+            {
+              "title": "Palantir's Sales Multiple Has Nearly Halved This Year. Revenue, Not the Stock, Did the Work.",
+              "url": "https://www.nasdaq.com/articles/palantirs-sales-multiple-has-nearly-halved-year-revenue-not-stock-did-work",
+              "date": "2026-11-30",
+              "desc": "Key PointsPalantir's price-to-sales ratio is down from about 110 to 60.75 this year.",
+              "publisher": "The Motley Fool",
+              "tier1": false,
+              "direct": true,
+              "tickers": [
+                "PLTR",
+                "PLTR"
+              ]
+            },
+            {
               "title": "Is Palantir Stock a Buy After Poland Signed a Deal to Use Its AI Software Across Its Military?",
               "url": "https://www.nasdaq.com/articles/palantir-stock-buy-after-poland-signed-deal-use-its-ai-software-across-its-military",
               "date": "2026-11-28",
@@ -41676,60 +41661,22 @@ window.TEAM2_DATA = {
               ]
             },
             {
-              "title": "Palantir Is Down 25% From Its High. Is It a Bargain or Still Overvalued?",
-              "url": "https://www.nasdaq.com/articles/palantir-down-25-its-high-it-bargain-or-still-overvalued",
+              "title": "'Big Short' Investor Michael Burry Just Closed His Bet Against the Nasdaq. Here's What Investors Should Do Now",
+              "url": "https://www.nasdaq.com/articles/big-short-investor-michael-burry-just-closed-his-bet-against-nasdaq-heres-what-investors",
               "date": "2026-11-25",
-              "desc": "Key PointsPalantir's stock has slid about 25% from its October record, yet it still trades at more than 100 times earnings.",
+              "desc": "Key PointsMichael Burry sold the rest of his Nasdaq-100 put options this week and says his portfolio is now almost entirely long.",
               "publisher": "The Motley Fool",
               "tier1": false,
-              "direct": true,
-              "tickers": [
-                "PLTR",
-                "PLTR"
-              ]
-            },
-            {
-              "title": "Wednesday 11/25 Insider Buying Report: PLTR, COHR",
-              "url": "https://www.nasdaq.com/articles/wednesday-11-25-insider-buying-report-pltr-cohr",
-              "date": "2026-11-25",
-              "desc": "Bargain hunters are wise to pay careful attention to insider buying, because although there are many various reasons for an insider to sell a stock, presumably the only reason they would use their hard-earned dollars to make a purchase, is that they expect to make money. Today",
-              "publisher": "BNK Invest",
-              "tier1": false,
-              "direct": true,
+              "direct": false,
               "tickers": [
                 "PLTR",
                 "PLTR",
-                "COHR"
-              ]
-            },
-            {
-              "title": "Here's Why Palantir Technologies Inc. (PLTR) is a Strong Growth Stock",
-              "url": "https://www.nasdaq.com/articles/heres-why-palantir-technologies-inc-pltr-strong-growth-stock",
-              "date": "2026-11-25",
-              "desc": "Wondering how to pick strong, market-beating stocks for your investment portfolio? Look no further than the Zacks Style Scores.",
-              "publisher": "Zacks",
-              "tier1": false,
-              "direct": true,
-              "tickers": [
-                "PLTR"
-              ]
-            },
-            {
-              "title": "Where Will Palantir Stock Be at the End of 2030?",
-              "url": "https://www.nasdaq.com/articles/where-will-palantir-stock-be-end-2030",
-              "date": "2026-11-25",
-              "desc": "Key PointsPalantir looks on track to earn almost three times as much per share in 2026 as it did in 2025.",
-              "publisher": "The Motley Fool",
-              "tier1": false,
-              "direct": true,
-              "tickers": [
-                "PLTR",
-                "PLTR"
+                "MET"
               ]
             }
           ],
-          "directCount": 8,
-          "total": 9,
+          "directCount": 7,
+          "total": 8,
           "note": "Nasdaq RSS · <nasdaq:tickers> 3개 이하만. 제목에 종목명이 없는 항목은 동종업계 언급일 수 있어 \"관련\"으로 표시합니다. 발행처가 Zacks·Motley Fool 등 애그리게이터일 수 있으니 원문 링크로 확인하세요."
         },
         "filings": [
@@ -41848,8 +41795,8 @@ window.TEAM2_DATA = {
               "date": "2026-11-23",
               "summary": "- 매출액 23.1억 달러(YoY +95.9%, 컨센서스 21.7억 달러), 조정 EPS 0.44달러(YoY +110%, 컨센서스 0.41달러)- 사업부별 매출액: 상업 부문 11.7억 달러(YoY +113.3%), 정부 부문 11.5억 달러(YoY +81.7%)- 가이던스(중간값 기준): 4Q26 매출 26.5억 달러. 2026년 연간 매출액 85.3억 달러, FCF 49억 달러",
               "pages": "1",
-              "secureId": "eqmzimgzlgkgeglgcgxeeic",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmzimgzlgkgeglgcgxeeic.pdf",
+              "secureId": "eqmzimgzlgkgeglgcgxegce",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmzimgzlgkgeglgcgxegce.pdf",
               "opinion": null
             },
             {
@@ -41859,8 +41806,8 @@ window.TEAM2_DATA = {
               "date": "2026-11-12",
               "summary": "- 27년의 데이터 산업은 AI 또는 AI 에이전트 산업과 얼마나 잘 연계될 수 있는지가 관건. 데이터 산업 관점에서 팔란티어는 의미 및 결정 지점과 관련되며 AI랩 엔터프라이즈 에이전트와 데이터 플랫폼 시멘틱 계층의 상향 침투라는 강점 존재- 특히 소버린 AI에 대해 워크플로우가 기업의 기본 단위이며 AIP는 그 사이를 잇는 레이어고, 폐쇄 모델을 애플리케이선층 없이 쓰는 위험을 교육 중이라고 강조하는 등 오픈웨이트 시대에 맞는 데이터 관리 주권을 강조. 프론티어 모델과도 상호 보완적 관계- 연간 가이던스 상향 근거로 1) 소버린 AI 수요의 US 민간 기여, 2) 파일럿에서 생산 단계로 넘어가는 기간이 짧아지고 계약 확장 속도가 빨라짐, 3) 3Q 실적의 강세를 제시",
               "pages": "1",
-              "secureId": "eqmkkxgxcxicmizgcgxeeic",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmkkxgxcxicmizgcgxeeic.pdf",
+              "secureId": "eqmkkxgxcxicmizgcgxegce",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmkkxgxcxicmizgcgxegce.pdf",
               "opinion": null
             },
             {
@@ -41870,8 +41817,8 @@ window.TEAM2_DATA = {
               "date": "2026-11-03",
               "summary": "- 또 다시 역대 최고 수준 실적을 경신- 3Q26 Review: 향후 계약 기간과 규모 증대 여부가 관건- 파일럿에서 대형 ACV로의 빠른 전환 속도에는 소버린 AI가 주효",
               "pages": "7",
-              "secureId": "eqmixmgmqzieeqzgcgxeeic",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmixmgmqzieeqzgcgxeeic.pdf",
+              "secureId": "eqmixmgmqzieeqzgcgxegce",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmixmgmqzieeqzgcgxegce.pdf",
               "opinion": null
             },
             {
@@ -41881,8 +41828,8 @@ window.TEAM2_DATA = {
               "date": "2026-11-03",
               "summary": "- 매출액 23.1억 달러(YoY +95.9%), 영업이익 14.3억 달러(YoY +137.6%), 조정 EPS 0.44달러(YoY +109.5%)로 각각 예상치 6.6%, 9.7%, 7.1% 상회- 분기 중 29.2억 달러 규모 신규 계약 체결(YoY +5.7%). 3분기 말 기준 RPO 48.8억 달러(YoY +87.7%, QoQ -0.4%). 단기 RPO 21.4억 달러로 전분기 대비 2.4% 증가했지만, 장기 RPO 27.4억 달러로 전분기 대비 2.5% 감소한 영향- 실적 호조와 연간 가이던스 상향에도 신규 계약 성장률 둔화(YoY +48.6% → +5.7%)로 시간 외 -3%",
               "pages": "1",
-              "secureId": "eqmixlqqiielqzigcgxeeic",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmixlqqiielqzigcgxeeic.pdf",
+              "secureId": "eqmixlqqiielqzigcgxegce",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmixlqqiielqzigcgxegce.pdf",
               "opinion": null
             },
             {
@@ -41892,8 +41839,8 @@ window.TEAM2_DATA = {
               "date": "2026-10-26",
               "summary": "- 14분기 연속 가이던스 초과 패턴이 이어지는지가 첫 확인 사항- 미국 상업 부문의 재가속이 성장의 축이고 해외는 정체 구간- 이익 기준 밸류에이션은 이미 압축됐고 이익의 질이 다음 쟁점",
               "pages": "5",
-              "secureId": "eqmicxccmckmmglgcgxeeic",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmicxccmckmmglgcgxeeic.pdf",
+              "secureId": "eqmicxccmckmmglgcgxegce",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmicxccmckmmglgcgxegce.pdf",
               "opinion": null
             },
             {
@@ -41903,8 +41850,8 @@ window.TEAM2_DATA = {
               "date": "2026-09-15",
               "summary": "- 동사는 K-LLM 기반 AIP 확장 및 미국 중심 소버린 전략을 지속 피력 중- 프런티어 업체와 데이터 플랫폼 업체 제휴를 통한 구독경제 확장성이 변수- 동사 내재가치 시뮬레이션 결과치로 4,152억달러 제시, 단기 잠재력은 상존",
               "pages": "5",
-              "secureId": "eqlmkgxmexgzzgzgcgxeeic",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlmkgxmexgzzgzgcgxeeic.pdf",
+              "secureId": "eqlmkgxmexgzzgzgcgxegce",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlmkgxmexgzzgzgcgxegce.pdf",
               "opinion": null
             },
             {
@@ -41914,8 +41861,8 @@ window.TEAM2_DATA = {
               "date": "2026-08-04",
               "summary": "- 팔란티어는 2Q26에도 전 지표에서 기대를 상회하고 다시 한번 연간 가이 던스를 큰 폭으로 상향하며 주가 급등. Rule of 40(매출 성장+영업이익률) 이 155%, 기존 고객 유지율이 157%로 재차 확대- AI랩 대비 팔란티어의 경쟁력에 대해, 1) 토큰 과금 모델은 랩에게는 유효 하나 구매자에게는 그렇지 않다는 구조(AI Slop과 관련), 2) 기업이 프론티 어 모델에 노출하는 것은 원 데이터 및 그보다 가치가 큰 ‘알파’(메타데이 터, 추론 궤적, 사용 패턴 등)인데, 기업에는 이를 통제할 메커니즘이 아직 없다는 설명, 3) 모델 종속 및 단절 리스크(팔란티어는 계약 구조 자체가 모델 교체를 전제로 설계), 4) 벤치마크와 실무의 불일치 등이 폭넓게 제시- 특히 기업들도 소버린(주권) 개념 하에 자사의 데이터, 로직, 액션, 보안에 대한 완전한 소유권을 요구하는 경우가 증가. 따라서 고객 보안 내에서 실 행되고, 학습 재료가 운영 텔레메트리며, 산출물인 가중치의 소유권이 고 객인 경우가 더욱 중요해지기에 AIP와 FDE가 경쟁력을 갖는다는 설명",
               "pages": "7",
-              "secureId": "eqlzlglixmzeiezgcgxeeic",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlzlglixmzeiezgcgxeeic.pdf",
+              "secureId": "eqlzlglixmzeiezgcgxegce",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlzlglixmzeiezgcgxegce.pdf",
               "opinion": null
             },
             {
@@ -41925,8 +41872,8 @@ window.TEAM2_DATA = {
               "date": "2026-08-04",
               "summary": "- 미국 커머셜 149%, 전체 매출 성장 93%로 가속화, Rule of 40 155pt (컨센 138)- 2026년 가이던스 매출 성장 82%, 조정 OPM 60%로 상향조정- 미국 사업 모멘텀 지속 기대하는 이유",
               "pages": "7",
-              "secureId": "eqlzlggzkgcmkzxgcgxeeic",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlzlggzkgcmkzxgcgxeeic.pdf",
+              "secureId": "eqlzlggzkgcmkzxgcgxegce",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlzlggzkgcmkzxgcgxegce.pdf",
               "opinion": null
             },
             {
@@ -41936,8 +41883,8 @@ window.TEAM2_DATA = {
               "date": "2026-08-04",
               "summary": "- 매출액 19.4억 달러(YoY +92.8%), 조정 EPS 0.41달러(YoY +156.3%)로 각각 예상치 7.0%, 18.2% 상회- 1,000만 달러 이상 계약 73건, 500만 달러 이상 계약 98건, 100만 달러 이상 계약 220건 체결- 어닝 서프라이즈와 연간 가이던스 상향으로 시간외 14.9% 상승",
               "pages": "1",
-              "secureId": "eqlzlelqxmzkilmgcgxeeic",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlzlelqxmzkilmgcgxeeic.pdf",
+              "secureId": "eqlzlelqxmzkilmgcgxegce",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlzlelqxmzkilmgcgxegce.pdf",
               "opinion": null
             },
             {
@@ -41947,8 +41894,8 @@ window.TEAM2_DATA = {
               "date": "2026-08-03",
               "summary": "- 매출 $1,935M(+93% YoY), 14분기 연속 가이던스 상회- FY26 가이던스 $8.15B로 $500M 상향, 컨센 5.5% 위- NTM PE 67.5x, 5년 중간값 첫 하회 — bullish/high",
               "pages": "7",
-              "secureId": "eqlzqmmclkkkkizgcgxeeic",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlzqmmclkkkkizgcgxeeic.pdf",
+              "secureId": "eqlzqmmclkkkkizgcgxegce",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlzqmmclkkkkizgcgxegce.pdf",
               "opinion": null
             }
           ],
@@ -42015,20 +41962,20 @@ window.TEAM2_DATA = {
       ],
       "kis": {
         "ticker": "PLTR",
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "source": "한국투자증권 Open API",
-        "per": 120.67,
-        "pbr": 36.94,
+        "per": 118.02,
+        "pbr": 36.13,
         "eps": 1.43,
         "bps": 4.66,
         "shares": 2306710000,
-        "marketCapM": 397146,
+        "marketCapM": 388427,
         "high52": 212.9399,
         "high52Date": "2026-10-12",
         "low52": 106.37,
         "low52Date": "2026-06-25",
-        "last": 172.17,
-        "prevClose": 163.59,
+        "last": 168.39,
+        "prevClose": 172.17,
         "nameKo": "팔란티어 테크",
         "nameEn": "PALANTIR TECH INC",
         "listedOn": "2024-11-26",
@@ -42038,7 +41985,7 @@ window.TEAM2_DATA = {
       "estimates": {
         "ticker": "PLTR",
         "url": "https://finance.yahoo.com/quote/PLTR/analysis/",
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "source": "Yahoo Finance",
         "periods": [
           {
@@ -42112,9 +42059,9 @@ window.TEAM2_DATA = {
             "endDate": "2026-12-31",
             "cur": "USD",
             "now": 0.52,
-            "d7": 13.3,
-            "d30": 12.2,
-            "d90": 13.1,
+            "d7": 0,
+            "d30": 13.2,
+            "d90": 12,
             "ago90": 0.46,
             "up7": 19,
             "up30": 17,
@@ -42155,7 +42102,7 @@ window.TEAM2_DATA = {
             "cur": "USD",
             "now": 2.54,
             "d7": 0.2,
-            "d30": 8.9,
+            "d30": 8.3,
             "d90": 10,
             "ago90": 2.31,
             "up7": 20,
@@ -42198,11 +42145,21 @@ window.TEAM2_DATA = {
         "ratings": {
           "upgrades": 1,
           "downgrades": 0,
-          "initiations": 2,
+          "initiations": 3,
           "ptRaised": 14,
           "ptLowered": 0,
-          "total": 22,
+          "total": 23,
           "recent": [
+            {
+              "date": "2026-11-30",
+              "firm": "Bernstein",
+              "action": "init",
+              "from": null,
+              "to": "Outperform",
+              "ptAction": "Announces",
+              "pt": 274,
+              "ptPrior": null
+            },
             {
               "date": "2026-11-04",
               "firm": "Barclays",
@@ -42292,36 +42249,26 @@ window.TEAM2_DATA = {
               "ptAction": "Raises",
               "pt": 235,
               "ptPrior": 231
-            },
-            {
-              "date": "2026-11-02",
-              "firm": "Cantor Fitzgerald",
-              "action": "main",
-              "from": "Neutral",
-              "to": "Neutral",
-              "ptAction": "Raises",
-              "pt": 207,
-              "ptPrior": 156
             }
           ]
         },
         "nextEarnings": {
           "date": "2027-02-01",
           "upcoming": true,
-          "estimated": false
+          "estimated": true
         }
       },
       "setup": {
         "state": "pre",
         "grade": "C",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "pivot": 212.94,
-        "stop": 203.27,
-        "adrPct": 5.62,
-        "distToPivotPct": -19.15,
-        "distToPivotAdr": -3.41,
-        "riskPerSharePct": 4.54,
-        "extensionAdr": 1.31,
+        "stop": 203.8,
+        "adrPct": 5.43,
+        "distToPivotPct": -20.92,
+        "distToPivotAdr": -3.85,
+        "riskPerSharePct": 4.29,
+        "extensionAdr": 0.97,
         "breakDate": null,
         "metrics": {
           "baseBars": 38,
@@ -42329,11 +42276,11 @@ window.TEAM2_DATA = {
           "depthPct": 33.2,
           "priorMovePct": 80.6,
           "higherLows": 0,
-          "contraction": 0.93,
-          "closeRange10Adr": 3,
-          "surf10": 1.31,
-          "surf20": 0.73,
-          "slope20": -5.38,
+          "contraction": 0.97,
+          "closeRange10Adr": 3.1,
+          "surf10": 0.97,
+          "surf20": 0.45,
+          "slope20": -4.37,
           "baseLow": 142.28,
           "lastSwingLow": 142.28
         },
@@ -42342,9 +42289,9 @@ window.TEAM2_DATA = {
           "베이스 7.6주",
           "✗ 깊이 33.2%",
           "✗ 저점 상승 0회",
-          "✗ 진폭 0.93배 · 10일 종가폭 3 ADR",
-          "10일선 +1.3 ADR · 20일선 +0.7 ADR",
-          "✗ 20일선 기울기 -5.38%"
+          "✗ 진폭 0.97배 · 10일 종가폭 3.1 ADR",
+          "10일선 +1 ADR · 20일선 +0.4 ADR",
+          "✗ 20일선 기울기 -4.37%"
         ]
       },
       "checks": {
@@ -42362,22 +42309,22 @@ window.TEAM2_DATA = {
           {
             "item": "저점 높아짐",
             "status": "미충족",
-            "evidence": "저점 상승 0회 · 진폭 0.93배(1 미만이면 좁아짐)"
+            "evidence": "저점 상승 0회 · 진폭 0.97배(1 미만이면 좁아짐)"
           },
           {
             "item": "깊이",
             "status": "충족",
-            "evidence": "베이스 깊이 33.2% · ADR 5.62%의 5.9배 · 선행 상승의 절반 40%"
+            "evidence": "베이스 깊이 33.2% · ADR 5.43%의 6.1배 · 선행 상승의 절반 40%"
           },
           {
             "item": "이평선 위",
             "status": "미충족",
-            "evidence": "종가 172.17 · 20일선 165.1 · 50일선 182.46 — 50일선 아래(원문: 사지 않음)"
+            "evidence": "종가 168.39 · 20일선 164.31 · 50일선 182.27 — 50일선 아래(원문: 사지 않음)"
           },
           {
             "item": "거래량 마름",
             "status": "미충족",
-            "evidence": "최근 5일 거래량 = 20일 평균의 0.98배 (보통) · 기준 0.7 이하"
+            "evidence": "최근 5일 거래량 = 20일 평균의 0.93배 (보통) · 기준 0.7 이하"
           },
           {
             "item": "돌파 거래량",
@@ -42387,17 +42334,17 @@ window.TEAM2_DATA = {
           {
             "item": "피벗 거리",
             "status": "미충족",
-            "evidence": "피벗 212.94까지 -19.15% (-3.41 ADR) · 기준 1 ADR 이내"
+            "evidence": "피벗 212.94까지 -20.92% (-3.85 ADR) · 기준 1 ADR 이내"
           },
           {
             "item": "손절 폭",
             "status": "충족",
-            "evidence": "예비 손절 폭 4.54% · ADR 5.62%"
+            "evidence": "예비 손절 폭 4.29% · ADR 5.43%"
           },
           {
             "item": "10일선 이격",
             "status": "충족",
-            "evidence": "10일선 위 1.3 ADR · 기준 2 ADR 이하"
+            "evidence": "10일선 위 1 ADR · 기준 2 ADR 이하"
           },
           {
             "item": "시장",
@@ -42424,7 +42371,7 @@ window.TEAM2_DATA = {
           {
             "item": "S 수급",
             "status": "미충족",
-            "evidence": "최근 5일 거래량 0.98배(20일 평균 대비) · 오늘 거래대금 0.61배(상승일) · 상장주식 2307M주(한국투자증권) · 유통주식은 확인 불가"
+            "evidence": "최근 5일 거래량 0.93배(20일 평균 대비) · 오늘 거래대금 0.61배(상승일) · 상장주식 2307M주(한국투자증권) · 유통주식은 확인 불가"
           },
           {
             "item": "L 주도주",
@@ -42509,7 +42456,7 @@ window.TEAM2_DATA = {
       "epsNy": 75.26,
       "bbCenterBrk5d": false,
       "newHigh52": false,
-      "apiCalled": true,
+      "apiCalled": false,
       "siteRankPct6": 97.93,
       "fs": {
         "sale": [
@@ -42539,12 +42486,12 @@ window.TEAM2_DATA = {
         "m3": 0,
         "m6": 0
       },
-      "ma150Slope": 1.5,
+      "ma150Slope": 1.14,
       "ta": {
-        "price": 140.54,
+        "price": 144.93,
         "resistance": 170.84,
         "support": 132.54,
-        "contraction": 0.8,
+        "contraction": 0.75,
         "trend": "down"
       },
       "top2Gaps": {
@@ -42572,7 +42519,7 @@ window.TEAM2_DATA = {
       "nameKo": "마벨 테크놀로지 그룹",
       "nameEn": "MARVELL TECHNOLOGY INC",
       "detail": {
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "nameKo": "마벨 테크놀로지 그룹",
         "nameEn": "MARVELL TECHNOLOGY INC",
         "infomaxCode": "NAS:MRVL",
@@ -42658,6 +42605,20 @@ window.TEAM2_DATA = {
           "ticker": "MRVL",
           "items": [
             {
+              "title": "Marvell vs. Credo Technology: Is Either AI Stock a Buy as Earnings Approach?",
+              "url": "https://www.nasdaq.com/articles/marvell-vs-credo-technology-either-ai-stock-buy-earnings-approach",
+              "date": "2026-11-30",
+              "desc": "Marvell and Credo stock are trading more than 50% below their 52-week highs. Could Tuesday's earnings make either AI stock worth buying on the dip?",
+              "publisher": "Zacks",
+              "tier1": false,
+              "direct": true,
+              "tickers": [
+                "MRVL",
+                "CRDO",
+                "LITE"
+              ]
+            },
+            {
               "title": "Marvell Technology, Inc. (MRVL) is Attracting Investor Attention: Here is What You Should Know",
               "url": "https://www.nasdaq.com/articles/marvell-technology-inc-mrvl-attracting-investor-attention-here-what-you-should-know-3",
               "date": "2026-11-26",
@@ -42666,6 +42627,34 @@ window.TEAM2_DATA = {
               "tier1": false,
               "direct": true,
               "tickers": [
+                "MRVL"
+              ]
+            },
+            {
+              "title": "Will Coherent's PhotonLink Ramp Open a New AI Optics Growth Engine?",
+              "url": "https://www.nasdaq.com/articles/will-coherents-photonlink-ramp-open-new-ai-optics-growth-engine",
+              "date": "2026-11-30",
+              "desc": "COHR's PhotonLink targets quarterly revenues above $250 million by 2027-end as AI optics demand grows, but capacity expansion remains key to unlocking growth.",
+              "publisher": "Zacks",
+              "tier1": false,
+              "direct": false,
+              "tickers": [
+                "COHR",
+                "MRVL",
+                "LITE"
+              ]
+            },
+            {
+              "title": "Can Broadcom Sustain Its AI Semiconductor Revenue Momentum Now?",
+              "url": "https://www.nasdaq.com/articles/can-broadcom-sustain-its-ai-semiconductor-revenue-momentum-now",
+              "date": "2026-11-30",
+              "desc": "AVGO's AI semiconductor revenue growth is accelerating, but supply constraints, rising XPU mix and intensifying competition could test its momentum.",
+              "publisher": "Zacks",
+              "tier1": false,
+              "direct": false,
+              "tickers": [
+                "AVGO",
+                "NVDA",
                 "MRVL"
               ]
             },
@@ -42682,38 +42671,10 @@ window.TEAM2_DATA = {
                 "MRVL",
                 "MTSI"
               ]
-            },
-            {
-              "title": "Not Micron. Not Broadcom. This Is My Top Oversold Artificial Intelligence (AI) Stock to Buy in December",
-              "url": "https://www.nasdaq.com/articles/not-micron-not-broadcom-my-top-oversold-artificial-intelligence-ai-stock-buy-december",
-              "date": "2026-11-25",
-              "desc": "Key PointsMarvell Technology has seen a big slide in its stock price over the past three months, which is why it trades at an attractive valuation.",
-              "publisher": "The Motley Fool",
-              "tier1": false,
-              "direct": false,
-              "tickers": [
-                "MRVL",
-                "MRVL",
-                "LITE"
-              ]
-            },
-            {
-              "title": "Can MXL's AI Data Center Business Sustain Its Strong Growth Momentum?",
-              "url": "https://www.nasdaq.com/articles/can-mxls-ai-data-center-business-sustain-its-strong-growth-momentum",
-              "date": "2026-11-25",
-              "desc": "MaxLinear's AI data center business is gaining momentum on strong optical demand, expanding customer engagements and new products despite supply constraints.",
-              "publisher": "Zacks",
-              "tier1": false,
-              "direct": false,
-              "tickers": [
-                "MXL",
-                "MRVL",
-                "AVGO"
-              ]
             }
           ],
-          "directCount": 1,
-          "total": 4,
+          "directCount": 2,
+          "total": 5,
           "note": "Nasdaq RSS · <nasdaq:tickers> 3개 이하만. 제목에 종목명이 없는 항목은 동종업계 언급일 수 있어 \"관련\"으로 표시합니다. 발행처가 Zacks·Motley Fool 등 애그리게이터일 수 있으니 원문 링크로 확인하세요."
         },
         "filings": [
@@ -42826,8 +42787,8 @@ window.TEAM2_DATA = {
               "date": "2026-11-17",
               "summary": "- 11월 26일 발표, 실적보다 하향된 목표주가와의 괴리를 확인할 시점- 데이터센터 60% 성장 경로의 하반기 가속 이행이 첫 번째 확인 사항- 상회 폭과 4분기 가이던스가 주가 방향을 좌우할 전망",
               "pages": "5",
-              "secureId": "eqmklqzzqqkqqlmgcgxeeic",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmklqzzqqkqqlmgcgxeeic.pdf",
+              "secureId": "eqmklqzzqqkqqlmgcgxegce",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmklqzzqqkqqlmgcgxegce.pdf",
               "opinion": null
             },
             {
@@ -42837,8 +42798,8 @@ window.TEAM2_DATA = {
               "date": "2026-11-03",
               "summary": "- 마벨, 루멘텀 전액주식 인수(로이터 1150억·WSJ 800억 달러)- 광학부품+커스텀칩 결합, 데이터센터 의존 분산 시도- 중국 규제·2028년 종결 지연 가능성이 변수",
               "pages": "4",
-              "secureId": "eqmiqimxmcekmkegcgxeeic",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmiqimxmcekmkegcgxeeic.pdf",
+              "secureId": "eqmiqimxmcekmkegcgxegce",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmiqimxmcekmkegcgxegce.pdf",
               "opinion": null
             },
             {
@@ -42848,8 +42809,8 @@ window.TEAM2_DATA = {
               "date": "2026-10-29",
               "summary": "- 마벨, 루멘텀 인수 두고 막판 협상 (블룸버그)- 보도 이후 마벨 주가 하락 반응- 다음 주 발표 가능성, 거래 조건 미공개",
               "pages": "4",
-              "secureId": "eqmiicqkkxzxxxigcgxeeic",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmiicqkkxzxxxigcgxeeic.pdf",
+              "secureId": "eqmiicqkkxzxxxigcgxegce",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmiicqkkxzxxxigcgxegce.pdf",
               "opinion": null
             },
             {
@@ -42859,8 +42820,8 @@ window.TEAM2_DATA = {
               "date": "2026-08-28",
               "summary": "- 단기 주가 약세 가능성. 10월 투자자의 날 행사가 중요- 컨센서스 상회한 FY 2Q27 실적- 시장 예상보다 강한 FY 3Q27 가이던스. 연간 매출 가이던스 상향",
               "pages": "6",
-              "secureId": "eqlqlmzgqimxqkcgcgxeeic",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlqlmzgqimxqkcgcgxeeic.pdf",
+              "secureId": "eqlqlmzgqimxqkcgcgxegce",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlqlmzgqimxqkcgcgxegce.pdf",
               "opinion": null
             },
             {
@@ -42870,8 +42831,8 @@ window.TEAM2_DATA = {
               "date": "2026-08-27",
               "summary": "- 매출 27.39억달러, DC +46%로 순차 13.3% 가속- FY27 120억·FY28 180억달러, 다섯 번째 상향- 3분기 총마진 58.0% 가이던스로 90bp 후퇴",
               "pages": "7",
-              "secureId": "eqlqlqkllqllkqxgcgxeeic",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlqlqkllqllkqxgcgxeeic.pdf",
+              "secureId": "eqlqlqkllqllkqxgcgxegce",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlqlqkllqllkqxgcgxegce.pdf",
               "opinion": null
             },
             {
@@ -42881,8 +42842,8 @@ window.TEAM2_DATA = {
               "date": "2026-08-19",
               "summary": "- 구글과 7월29일 커스텀 반도체 상업계약 체결- 워런트 최대 5,897만주, 행사가 206.58달러- 1년 확정베스팅 544만주뿐, 잔여조건 미공개",
               "pages": "5",
-              "secureId": "eqlqeqmkggkqgezgcgxeeic",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlqeqmkggkqgezgcgxeeic.pdf",
+              "secureId": "eqlqeqmkggkqgezgcgxegce",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlqeqmkggkqgezgcgxegce.pdf",
               "opinion": null
             },
             {
@@ -42892,8 +42853,8 @@ window.TEAM2_DATA = {
               "date": "2026-08-19",
               "summary": "- 마벨 8월 28일 실적, 핵심은 매출보다 성장 재가속 속도 확인- 이번 분기 매출 가이던스 27억달러로 전분기 대비 12% 성장, 성장 재가속 지속 여부가 핵심- 데이터센터 비중 75.7%, 인터커넥트 성장 목표 70% 이상으로 상향, 하반기 30억달러 매출의 선행 신호",
               "pages": "5",
-              "secureId": "eqlqcmizcxigmeggcgxeeic",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlqcmizcxigmeggcgxeeic.pdf",
+              "secureId": "eqlqcmizcxigmeggcgxegce",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlqcmizcxigmeggcgxegce.pdf",
               "opinion": null
             },
             {
@@ -42903,8 +42864,8 @@ window.TEAM2_DATA = {
               "date": "2026-05-28",
               "summary": "- 단순 광 DSP 업체를 넘어, 광연결-스위칭-XPU를 결합한 AI 인프라 연결 플랫폼으로 진화. 12MF P/E 43배의 멀티플을 실적을 통해 입증할 전망- FY1Q27 매출액 24.2억(YoY+27.6%, 이하 전년동기대비), Non-GAAP 영업이익 8.5억달러(+30.8%)를 기록하며 컨센서스에 부합. 데이터센터향 매출이 18.3억달러(+27.2%)로 전체의 76%를 기록- AI 데이터센터 연결 병목 해결을 위해 핵심 기술들을 확보. 2월 Celestial AI 인수로 광 기반 포토닉 패브릭과 Scale-up 광연결 역량 확보. XConn 인수는 PCIe, *CXL 스위치와 UALink 스케일업 스위칭 로드맵 보강",
               "pages": "5",
-              "secureId": "eqqmmzqxzcxkqgcgcgxeeic",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqqmmzqxzcxkqgcgcgxeeic.pdf",
+              "secureId": "eqqmmzqxzcxkqgcgcgxegce",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqqmmzqxzcxkqgcgcgxegce.pdf",
               "opinion": null
             },
             {
@@ -42914,8 +42875,8 @@ window.TEAM2_DATA = {
               "date": "2025-12-05",
               "summary": "- 3Q25CY 실적 기대치 부합, 4Q25CY 가이던스 역시 장 컨센서스 부합- 다만 커스텀 부문의 성장세가 가속화되며, 2027년 2배 수준의 성장을 보일 전망- ASIC 시장 성장과 함께, Marvell의 실적 성장 및 주가 상승세 이어질 것으로 판단",
               "pages": "6",
-              "secureId": "eqxkmekziimlmgxgcgxeeic",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqxkmekziimlmgxgcgxeeic.pdf",
+              "secureId": "eqxkmekziimlmgxgcgxegce",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqxkmekziimlmgxgcgxegce.pdf",
               "opinion": null
             },
             {
@@ -42925,8 +42886,8 @@ window.TEAM2_DATA = {
               "date": "2025-12-03",
               "summary": "- 단기 실적 기대감은 높지 않겠으나 미래 성장 동력에 주목- FY3Q26 Review: 실적은 예상 부합, 중장기 사업 계획이 서프라이즈- 2023~28년 연평균성장률 +50% 언급. 데이터센터 애플리케이션 강화",
               "pages": "4",
-              "secureId": "eqxkqzqzckqcgzqgcgxeeic",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqxkqzqzckqcgzqgcgxeeic.pdf",
+              "secureId": "eqxkqzqzckqcgzqgcgxegce",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqxkqzqzckqcgzqgcgxegce.pdf",
               "opinion": null
             }
           ],
@@ -42934,6 +42895,13 @@ window.TEAM2_DATA = {
         }
       },
       "cnbc": [
+        {
+          "title": "This chip stock could grow revenue to $90 billion by 2031. I'm buying it on sale",
+          "url": "https://www.cnbc.com/2026/11/30/this-chip-stock-could-grow-revenue-to-90-billion-by-2031-im-buying-it-on-sale.html",
+          "date": "2026-11-30",
+          "publisher": "CNBC",
+          "kind": "article"
+        },
         {
           "title": "SpaceX shares jump 4% as Musk to expand on Trump Account share giving",
           "url": "https://www.cnbc.com/2026/11/27/spacex-shares-musk-donations.html",
@@ -42956,6 +42924,13 @@ window.TEAM2_DATA = {
           "kind": "article"
         },
         {
+          "title": "Stephanie Link explains why she favors this semiconductor company",
+          "url": "https://www.cnbc.com/video/2026/11/30/stephanie-link-explains-why-she-favors-this-semiconductor-company.html",
+          "date": "2026-11-30",
+          "publisher": "CNBC",
+          "kind": "video"
+        },
+        {
           "title": "Trade Tracker: Stephanie Link buys more Marvell",
           "url": "https://www.cnbc.com/video/2026/11/24/trade-tracker-stephanie-link-buys-more-marvell.html",
           "date": "2026-11-24",
@@ -42975,48 +42950,34 @@ window.TEAM2_DATA = {
           "date": "2026-11-19",
           "publisher": "CNBC",
           "kind": "video"
-        },
-        {
-          "title": "Watch CNBC’s full discussion with the ‘Squawk on the Street’ crew on Nvidia and Anthropic",
-          "url": "https://www.cnbc.com/video/2026/11/17/watch-cnbcs-full-discussion-with-the-squawk-on-the-street-crew-on-nvidia-and-anthropic.html",
-          "date": "2026-11-17",
-          "publisher": "CNBC",
-          "kind": "video"
-        },
-        {
-          "title": "Lightning Round: I like Cloudflare more than Akamai, says Jim Cramer",
-          "url": "https://www.cnbc.com/video/2026/11/09/lightning-round-i-like-cloudflare-more-than-akamai-says-jim-cramer.html",
-          "date": "2026-11-09",
-          "publisher": "CNBC",
-          "kind": "video"
         }
       ],
       "kis": {
         "ticker": "MRVL",
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "source": "한국투자증권 Open API",
-        "per": 46.28,
-        "pbr": 6.65,
+        "per": 47.72,
+        "pbr": 6.86,
         "eps": 3.04,
         "bps": 21.14,
-        "shares": 876900000,
-        "marketCapM": 123240,
+        "shares": 877988000,
+        "marketCapM": 127247,
         "high52": 329.7266,
         "high52Date": "2026-06-18",
         "low52": 70.6168,
         "low52Date": "2026-02-05",
-        "last": 140.54,
-        "prevClose": 130.93,
+        "last": 144.93,
+        "prevClose": 140.54,
         "nameKo": "마벨 테크놀로지 그룹",
         "nameEn": "MARVELL TECHNOLOGY INC",
         "listedOn": null,
         "exchange": "나스닥",
-        "listedShares": 876900000
+        "listedShares": 877988000
       },
       "estimates": {
         "ticker": "MRVL",
         "url": "https://finance.yahoo.com/quote/MRVL/analysis/",
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "source": "Yahoo Finance",
         "periods": [
           {
@@ -43061,7 +43022,7 @@ window.TEAM2_DATA = {
             "epsAnalysts": 41,
             "epsGrowth": 48.6,
             "epsCur": "USD",
-            "rev": 12071264970,
+            "rev": 12072364970,
             "revAnalysts": 40,
             "revYearAgo": 8194600000,
             "revGrowth": 47.3,
@@ -43070,17 +43031,17 @@ window.TEAM2_DATA = {
           {
             "period": "+1y",
             "endDate": "2028-01-31",
-            "eps": 7.39,
+            "eps": 7.38,
             "epsLow": 6.27,
             "epsHigh": 8.23,
             "epsYearAgo": 4.22,
             "epsAnalysts": 41,
-            "epsGrowth": 75.3,
+            "epsGrowth": 74.8,
             "epsCur": "USD",
-            "rev": 19825598500,
+            "rev": 19784612010,
             "revAnalysts": 37,
-            "revYearAgo": 12071264970,
-            "revGrowth": 64.2,
+            "revYearAgo": 12072364970,
+            "revGrowth": 63.9,
             "revCur": "USD"
           }
         ],
@@ -43092,8 +43053,8 @@ window.TEAM2_DATA = {
             "now": 1.1,
             "d7": 0,
             "d30": 0,
-            "d90": 2.1,
-            "ago90": 1.08,
+            "d90": 0,
+            "ago90": 1.1,
             "up7": 0,
             "up30": 2,
             "down7": 0,
@@ -43106,8 +43067,8 @@ window.TEAM2_DATA = {
             "now": 1.36,
             "d7": 0,
             "d30": -0.3,
-            "d90": 8.5,
-            "ago90": 1.25,
+            "d90": 0.1,
+            "ago90": 1.36,
             "up7": 0,
             "up30": 7,
             "down7": 0,
@@ -43120,8 +43081,8 @@ window.TEAM2_DATA = {
             "now": 4.22,
             "d7": 0,
             "d30": -0.1,
-            "d90": 0.3,
-            "ago90": 4.21,
+            "d90": 0.5,
+            "ago90": 4.2,
             "up7": 0,
             "up30": 7,
             "down7": 0,
@@ -43131,11 +43092,11 @@ window.TEAM2_DATA = {
             "period": "+1y",
             "endDate": "2028-01-31",
             "cur": "USD",
-            "now": 7.39,
-            "d7": -0.1,
-            "d30": 0.9,
-            "d90": 11,
-            "ago90": 6.66,
+            "now": 7.38,
+            "d7": -0.3,
+            "d30": 0.7,
+            "d90": 10,
+            "ago90": 6.7,
             "up7": 0,
             "up30": 26,
             "down7": 0,
@@ -43178,9 +43139,29 @@ window.TEAM2_DATA = {
           "downgrades": 2,
           "initiations": 2,
           "ptRaised": 18,
-          "ptLowered": 12,
-          "total": 33,
+          "ptLowered": 14,
+          "total": 35,
           "recent": [
+            {
+              "date": "2026-11-30",
+              "firm": "Morgan Stanley",
+              "action": "main",
+              "from": "Equal-Weight",
+              "to": "Equal-Weight",
+              "ptAction": "Lowers",
+              "pt": 196,
+              "ptPrior": 300
+            },
+            {
+              "date": "2026-11-30",
+              "firm": "Cantor Fitzgerald",
+              "action": "main",
+              "from": "Neutral",
+              "to": "Neutral",
+              "ptAction": "Lowers",
+              "pt": 200,
+              "ptPrior": 225
+            },
             {
               "date": "2026-11-24",
               "firm": "Oppenheimer",
@@ -43260,26 +43241,6 @@ window.TEAM2_DATA = {
               "ptAction": "Lowers",
               "pt": 250,
               "ptPrior": 425
-            },
-            {
-              "date": "2026-11-03",
-              "firm": "Susquehanna",
-              "action": "main",
-              "from": "Positive",
-              "to": "Positive",
-              "ptAction": "Lowers",
-              "pt": 300,
-              "ptPrior": 340
-            },
-            {
-              "date": "2026-11-03",
-              "firm": "Rosenblatt",
-              "action": "main",
-              "from": "Buy",
-              "to": "Buy",
-              "ptAction": "Maintains",
-              "pt": 300,
-              "ptPrior": 300
             }
           ]
         },
@@ -43292,37 +43253,37 @@ window.TEAM2_DATA = {
       "setup": {
         "state": "pre",
         "grade": "C",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "pivot": 301.27,
-        "stop": 288.6,
-        "adrPct": 9.01,
-        "distToPivotPct": -53.35,
-        "distToPivotAdr": -5.92,
-        "riskPerSharePct": 4.21,
-        "extensionAdr": 0,
+        "stop": 288.54,
+        "adrPct": 8.78,
+        "distToPivotPct": -51.89,
+        "distToPivotAdr": -5.91,
+        "riskPerSharePct": 4.23,
+        "extensionAdr": 0.44,
         "breakDate": null,
         "metrics": {
-          "baseBars": 39,
-          "baseWeeks": 7.8,
+          "baseBars": 40,
+          "baseWeeks": 8,
           "depthPct": 60.9,
           "priorMovePct": 84.9,
           "higherLows": 0,
-          "contraction": 0.8,
-          "closeRange10Adr": 2.7,
-          "surf10": 0,
-          "surf20": -0.83,
-          "slope20": -14.34,
+          "contraction": 0.75,
+          "closeRange10Adr": 2.1,
+          "surf10": 0.44,
+          "surf20": -0.28,
+          "slope20": -13.18,
           "baseLow": 117.8,
           "lastSwingLow": 132.54
         },
         "reasons": [
           "선행 상승 +85%",
-          "베이스 7.8주",
+          "베이스 8주",
           "✗ 깊이 60.9%",
           "✗ 저점 상승 0회",
-          "진폭 0.8배 · 10일 종가폭 2.7 ADR",
-          "✗ 10일선 +0 ADR · 20일선 -0.8 ADR",
-          "✗ 20일선 기울기 -14.34%"
+          "진폭 0.75배 · 10일 종가폭 2.1 ADR",
+          "✗ 10일선 +0.4 ADR · 20일선 -0.3 ADR",
+          "✗ 20일선 기울기 -13.18%"
         ]
       },
       "checks": {
@@ -43335,27 +43296,27 @@ window.TEAM2_DATA = {
           {
             "item": "횡보 길이",
             "status": "충족",
-            "evidence": "베이스 7.8주 · 기준 2~8주"
+            "evidence": "베이스 8주 · 기준 2~8주"
           },
           {
             "item": "저점 높아짐",
             "status": "미충족",
-            "evidence": "저점 상승 0회 · 진폭 0.8배(1 미만이면 좁아짐)"
+            "evidence": "저점 상승 0회 · 진폭 0.75배(1 미만이면 좁아짐)"
           },
           {
             "item": "깊이",
             "status": "미충족",
-            "evidence": "베이스 깊이 60.9% · ADR 9.01%의 6.8배 · 선행 상승의 절반 42%"
+            "evidence": "베이스 깊이 60.9% · ADR 8.78%의 6.9배 · 선행 상승의 절반 42%"
           },
           {
             "item": "이평선 위",
             "status": "미충족",
-            "evidence": "종가 140.54 · 20일선 151.07 · 50일선 213.01 — 50일선 아래(원문: 사지 않음)"
+            "evidence": "종가 144.93 · 20일선 148.5 · 50일선 211.02 — 50일선 아래(원문: 사지 않음)"
           },
           {
             "item": "거래량 마름",
             "status": "미충족",
-            "evidence": "최근 5일 거래량 = 20일 평균의 0.9배 (보통) · 기준 0.7 이하"
+            "evidence": "최근 5일 거래량 = 20일 평균의 0.87배 (보통) · 기준 0.7 이하"
           },
           {
             "item": "돌파 거래량",
@@ -43365,17 +43326,17 @@ window.TEAM2_DATA = {
           {
             "item": "피벗 거리",
             "status": "미충족",
-            "evidence": "피벗 301.27까지 -53.35% (-5.92 ADR) · 기준 1 ADR 이내"
+            "evidence": "피벗 301.27까지 -51.89% (-5.91 ADR) · 기준 1 ADR 이내"
           },
           {
             "item": "손절 폭",
             "status": "충족",
-            "evidence": "예비 손절 폭 4.21% · ADR 9.01%"
+            "evidence": "예비 손절 폭 4.23% · ADR 8.78%"
           },
           {
             "item": "10일선 이격",
             "status": "충족",
-            "evidence": "10일선 위 0 ADR · 기준 2 ADR 이하"
+            "evidence": "10일선 위 0.4 ADR · 기준 2 ADR 이하"
           },
           {
             "item": "시장",
@@ -43402,7 +43363,7 @@ window.TEAM2_DATA = {
           {
             "item": "S 수급",
             "status": "미충족",
-            "evidence": "최근 5일 거래량 0.9배(20일 평균 대비) · 오늘 거래대금 0.5배(상승일) · 상장주식 877M주(한국투자증권) · 유통주식은 확인 불가"
+            "evidence": "최근 5일 거래량 0.87배(20일 평균 대비) · 오늘 거래대금 0.5배(상승일) · 상장주식 878M주(한국투자증권) · 유통주식은 확인 불가"
           },
           {
             "item": "L 주도주",
@@ -43487,7 +43448,7 @@ window.TEAM2_DATA = {
       "epsNy": 51.83,
       "bbCenterBrk5d": false,
       "newHigh52": false,
-      "apiCalled": true,
+      "apiCalled": false,
       "siteRankPct6": 71.42,
       "fs": null,
       "top2Since": {
@@ -43502,9 +43463,9 @@ window.TEAM2_DATA = {
       },
       "ma150Slope": null,
       "ta": {
-        "price": 119.5,
+        "price": 127.46,
         "resistance": 166.06,
-        "support": null,
+        "support": 124.8,
         "contraction": 1,
         "trend": null
       },
@@ -43533,7 +43494,7 @@ window.TEAM2_DATA = {
       "nameKo": "SK하이닉스(ADR)",
       "nameEn": "SK HYNIX INC SPON ADS EACH REP 0.1 SHS",
       "detail": {
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "nameKo": "SK하이닉스(ADR)",
         "nameEn": "SK HYNIX INC SPON ADS EACH REP 0.1 SHS",
         "infomaxCode": "NAS:SKHY",
@@ -43626,20 +43587,20 @@ window.TEAM2_DATA = {
       ],
       "kis": {
         "ticker": "SKHY",
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "source": "한국투자증권 Open API",
-        "per": 6.61,
-        "pbr": 3.73,
+        "per": 7.05,
+        "pbr": 3.98,
         "eps": 18.07,
         "bps": 32.05,
         "shares": 6874232310,
-        "marketCapM": 821471,
+        "marketCapM": 876190,
         "high52": 199.865,
         "high52Date": "2026-09-09",
         "low52": 101.91,
         "low52Date": "2026-11-25",
-        "last": 119.5,
-        "prevClose": 111.14,
+        "last": 127.46,
+        "prevClose": 119.5,
         "nameKo": "SK하이닉스(ADR)",
         "nameEn": "SK HYNIX INC SPON ADS EACH REP 0.1 SHS",
         "listedOn": null,
@@ -43649,7 +43610,7 @@ window.TEAM2_DATA = {
       "estimates": {
         "ticker": "SKHY",
         "url": "https://finance.yahoo.com/quote/SKHY/analysis/",
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "source": "Yahoo Finance",
         "periods": [
           {
@@ -43662,10 +43623,10 @@ window.TEAM2_DATA = {
             "epsAnalysts": 3,
             "epsGrowth": null,
             "epsCur": "USD",
-            "rev": 130774074240000,
+            "rev": 130747788530000,
             "revAnalysts": 28,
             "revYearAgo": 32826654000000,
-            "revGrowth": 298.4,
+            "revGrowth": 298.3,
             "revCur": "KRW"
           },
           {
@@ -43678,7 +43639,7 @@ window.TEAM2_DATA = {
             "epsAnalysts": 2,
             "epsGrowth": null,
             "epsCur": "USD",
-            "rev": 132815880540000,
+            "rev": 132818811569999,
             "revAnalysts": 29,
             "revYearAgo": 52576287000000,
             "revGrowth": 152.6,
@@ -43694,10 +43655,10 @@ window.TEAM2_DATA = {
             "epsAnalysts": 5,
             "epsGrowth": null,
             "epsCur": "USD",
-            "rev": 370199373180000,
+            "rev": 364957316240000,
             "revAnalysts": 40,
             "revYearAgo": 97146675000000,
-            "revGrowth": 281.1,
+            "revGrowth": 275.7,
             "revCur": "KRW"
           },
           {
@@ -43710,10 +43671,10 @@ window.TEAM2_DATA = {
             "epsAnalysts": 5,
             "epsGrowth": 51.8,
             "epsCur": "USD",
-            "rev": 588829546120000,
+            "rev": 586295334130000,
             "revAnalysts": 46,
-            "revYearAgo": 370199373180000,
-            "revGrowth": 59.1,
+            "revYearAgo": 364957316240000,
+            "revGrowth": 60.7,
             "revCur": "KRW"
           }
         ],
@@ -43865,20 +43826,20 @@ window.TEAM2_DATA = {
         "nextEarnings": {
           "date": "2027-01-27",
           "upcoming": true,
-          "estimated": true
+          "estimated": false
         }
       },
       "setup": {
         "state": "pre",
         "grade": "C",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "pivot": 195.97,
-        "stop": 187.71,
-        "adrPct": 6.91,
-        "distToPivotPct": -39.02,
-        "distToPivotAdr": -5.65,
-        "riskPerSharePct": 4.21,
-        "extensionAdr": 0.08,
+        "stop": 187.27,
+        "adrPct": 6.83,
+        "distToPivotPct": -34.96,
+        "distToPivotAdr": -5.12,
+        "riskPerSharePct": 4.44,
+        "extensionAdr": 1.04,
         "breakDate": null,
         "metrics": {
           "baseBars": 40,
@@ -43887,10 +43848,10 @@ window.TEAM2_DATA = {
           "priorMovePct": 57,
           "higherLows": 0,
           "contraction": 1,
-          "closeRange10Adr": 3.4,
-          "surf10": 0.08,
-          "surf20": -1.12,
-          "slope20": -6.58,
+          "closeRange10Adr": 2.7,
+          "surf10": 1.04,
+          "surf20": -0.02,
+          "slope20": -6.23,
           "baseLow": 101.91,
           "lastSwingLow": 122.2
         },
@@ -43899,9 +43860,9 @@ window.TEAM2_DATA = {
           "베이스 8주",
           "✗ 깊이 48%",
           "✗ 저점 상승 0회",
-          "✗ 진폭 1배 · 10일 종가폭 3.4 ADR",
-          "✗ 10일선 +0.1 ADR · 20일선 -1.1 ADR",
-          "✗ 20일선 기울기 -6.58%"
+          "✗ 진폭 1배 · 10일 종가폭 2.7 ADR",
+          "✗ 10일선 +1 ADR · 20일선 0 ADR",
+          "✗ 20일선 기울기 -6.23%"
         ]
       },
       "checks": {
@@ -43924,17 +43885,17 @@ window.TEAM2_DATA = {
           {
             "item": "깊이",
             "status": "미충족",
-            "evidence": "베이스 깊이 48% · ADR 6.91%의 6.9배 · 선행 상승의 절반 29%"
+            "evidence": "베이스 깊이 48% · ADR 6.83%의 7배 · 선행 상승의 절반 29%"
           },
           {
             "item": "이평선 위",
             "status": "미충족",
-            "evidence": "종가 119.5 · 20일선 128.74 · 50일선 152.18 — 50일선 아래(원문: 사지 않음)"
+            "evidence": "종가 127.46 · 20일선 127.65 · 50일선 150.98 — 50일선 아래(원문: 사지 않음)"
           },
           {
             "item": "거래량 마름",
             "status": "미충족",
-            "evidence": "최근 5일 거래량 = 20일 평균의 1.17배 · 기준 0.7 이하"
+            "evidence": "최근 5일 거래량 = 20일 평균의 1.08배 · 기준 0.7 이하"
           },
           {
             "item": "돌파 거래량",
@@ -43944,17 +43905,17 @@ window.TEAM2_DATA = {
           {
             "item": "피벗 거리",
             "status": "미충족",
-            "evidence": "피벗 195.97까지 -39.02% (-5.65 ADR) · 기준 1 ADR 이내"
+            "evidence": "피벗 195.97까지 -34.96% (-5.12 ADR) · 기준 1 ADR 이내"
           },
           {
             "item": "손절 폭",
             "status": "충족",
-            "evidence": "예비 손절 폭 4.21% · ADR 6.91%"
+            "evidence": "예비 손절 폭 4.44% · ADR 6.83%"
           },
           {
             "item": "10일선 이격",
             "status": "충족",
-            "evidence": "10일선 위 0.1 ADR · 기준 2 ADR 이하"
+            "evidence": "10일선 위 1 ADR · 기준 2 ADR 이하"
           },
           {
             "item": "시장",
@@ -43981,7 +43942,7 @@ window.TEAM2_DATA = {
           {
             "item": "S 수급",
             "status": "미충족",
-            "evidence": "최근 5일 거래량 1.17배(20일 평균 대비) · 오늘 거래대금 0.69배(상승일) · 상장주식 6874M주(한국투자증권) · 유통주식은 확인 불가"
+            "evidence": "최근 5일 거래량 1.08배(20일 평균 대비) · 오늘 거래대금 0.69배(상승일) · 상장주식 6874M주(한국투자증권) · 유통주식은 확인 불가"
           },
           {
             "item": "L 주도주",
@@ -44066,7 +44027,7 @@ window.TEAM2_DATA = {
       "epsNy": 1706.28,
       "bbCenterBrk5d": false,
       "newHigh52": false,
-      "apiCalled": true,
+      "apiCalled": false,
       "siteRankPct6": 99.19,
       "fs": {
         "sale": [
@@ -44096,12 +44057,12 @@ window.TEAM2_DATA = {
         "m3": 0,
         "m6": 0
       },
-      "ma150Slope": -1.16,
+      "ma150Slope": -1.5,
       "ta": {
-        "price": 89.46,
+        "price": 95.33,
         "resistance": 95.9,
-        "support": 83.53,
-        "contraction": 0.82,
+        "support": 94.63,
+        "contraction": 0.77,
         "trend": "down"
       },
       "top2Gaps": {
@@ -44129,7 +44090,7 @@ window.TEAM2_DATA = {
       "nameKo": "네비우스 그룹",
       "nameEn": "NEBIUS GROUP N V",
       "detail": {
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "nameKo": "네비우스 그룹",
         "nameEn": "NEBIUS GROUP N V",
         "infomaxCode": "NAS:NBIS",
@@ -44138,6 +44099,20 @@ window.TEAM2_DATA = {
           "ok": true,
           "ticker": "NBIS",
           "items": [
+            {
+              "title": "IonQ vs. Nebius: Is the Quantum Computing or Artificial Intelligence Stock the Better Buy for 2027?",
+              "url": "https://www.nasdaq.com/articles/ionq-vs-nebius-quantum-computing-or-artificial-intelligence-stock-better-buy-2027",
+              "date": "2026-11-30",
+              "desc": "Key PointsIonQ is advancing trapped-ion quantum computing through a growing network of partnerships with major cloud providers and government distributors.",
+              "publisher": "The Motley Fool",
+              "tier1": false,
+              "direct": true,
+              "tickers": [
+                "IONQ",
+                "IONQ",
+                "NBIS"
+              ]
+            },
             {
               "title": "Can Nebius Reach $500 per Share by 2030?",
               "url": "https://www.nasdaq.com/articles/can-nebius-reach-500-share-2030",
@@ -44152,41 +44127,16 @@ window.TEAM2_DATA = {
               ]
             },
             {
-              "title": "Nebius Stock Fell Despite 571% Revenue Growth. Here's Why.",
-              "url": "https://www.nasdaq.com/articles/nebius-stock-fell-despite-571-revenue-growth-heres-why",
-              "date": "2026-11-25",
-              "desc": "Nebius (NASDAQ:NBIS) delivered 571% revenue growth, yet its stock fell as management raised planned 2026 capital expenditures to about $27 billion and trimmed revenue guidance. Data center delays have pushed some capacity into 2027, while major customer contracts and substantial",
-              "publisher": "The Motley Fool",
-              "tier1": false,
-              "direct": true,
-              "tickers": [
-                "NBIS",
-                "NBIS"
-              ]
-            },
-            {
-              "title": "Cloud Cover: How Nebius Group Is Filling the Gaps Left by Hyperscalers",
-              "url": "https://www.nasdaq.com/articles/cloud-cover-how-nebius-group-filling-gaps-left-hyperscalers",
-              "date": "2026-11-25",
-              "desc": "The race to build artificial intelligence models requires an unprecedented volume of computing power. Major cloud providers are currently directing most of their advanced semiconductor allocations to their largest enterprise clients. This dynamic leaves thousands of smaller tech",
-              "publisher": "MarketBeat",
-              "tier1": false,
-              "direct": true,
-              "tickers": [
-                "NBIS"
-              ]
-            },
-            {
-              "title": "Can AI Cloud Expansion Anchor NBIS' Ambitious 2027 Growth Expectation?",
-              "url": "https://www.nasdaq.com/articles/can-ai-cloud-expansion-anchor-nbis-ambitious-2027-growth-expectation",
-              "date": "2026-11-24",
-              "desc": "Nebius bets big on AI infrastructure, targeting fourfold revenue growth in 2027 as rising customer demand and data center expansion fuel its ambitious plans.",
+              "title": "IREN's GPU Pricing Rises: Can Strong Demand Sustain Gains?",
+              "url": "https://www.nasdaq.com/articles/irens-gpu-pricing-rises-can-strong-demand-sustain-gains",
+              "date": "2026-11-30",
+              "desc": "IREN's AI Cloud pricing gains, surging revenues and GPU deployment momentum fuel growth, but funding and execution challenges remain.",
               "publisher": "Zacks",
               "tier1": false,
-              "direct": true,
+              "direct": false,
               "tickers": [
+                "IREN",
                 "NBIS",
-                "MSFT",
                 "CRWV"
               ]
             },
@@ -44205,8 +44155,8 @@ window.TEAM2_DATA = {
               ]
             }
           ],
-          "directCount": 4,
-          "total": 5,
+          "directCount": 2,
+          "total": 4,
           "note": "Nasdaq RSS · <nasdaq:tickers> 3개 이하만. 제목에 종목명이 없는 항목은 동종업계 언급일 수 있어 \"관련\"으로 표시합니다. 발행처가 Zacks·Motley Fool 등 애그리게이터일 수 있으니 원문 링크로 확인하세요."
         },
         "filings": [],
@@ -44220,8 +44170,8 @@ window.TEAM2_DATA = {
               "date": "2026-11-16",
               "summary": "- 일회성 수익 제외 3Q 실질 실적은 부진, 납기 지연 여파로 연간 가이던스 하향- 선수금 확대에도 매출채권 급증으로 영업현금흐름 적자 전환, 외부 조달 부담 가중- FY27 고성장 가이던스도 회계적 착시 존재, 현금 회수와 납기 정상화 입증이 관건",
               "pages": "6",
-              "secureId": "eqmklxlillezmixgcgxeeic",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmklxlillezmixgcgxeeic.pdf",
+              "secureId": "eqmklxlillezmixgcgxegce",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmklxlillezmixgcgxegce.pdf",
               "opinion": null
             },
             {
@@ -44231,8 +44181,8 @@ window.TEAM2_DATA = {
               "date": "2026-11-16",
               "summary": "- 네비우스의 3분기 매출은 9.81억달러(+571%yoy), 9월 말 기준 ARR은 64억달러(+1,062%yoy)를 기록. 다만 Asset Light 모델향 일회성 매출 3.3억달러가 포함된 만큼 ARR이 과대 계상되었을 가능성 존재. EBITDA는 4.66억달러, EBITDA 마진은 47%로 전분기 대비 약 7%p 개선.- 마이크로소프트향 Vineland 사이트 지연으로 2026년 매출 가이던스는 31 억달러(+485%yoy)로 하향 조정되었으며, ARR 70억달러 목표 시점도 2026년 말에서 2027년 2월로 변경. Vineland는 지역사회 반대로 블룸에 너지 연료전지를 발주했으나, 연료전지 배치 이전에 임시 발전이 조기 종료 되며 공백 기간이 발생한 것으로 파악. 특히 네비우스의 신규 사이트들과 달 리 코로케이션 업체에 의존하는 구조인 만큼 불확실성에 노출.- 중단기 계약과 Token Factory 등 고마진 사업 믹스와 Asset Light 모델이 시사하는 플랫폼 가치를 감안하면 네비우스는 여전히 네오클라우드 업종 내 가장 유리한 사업자이며, 투자포인트 훼손은 제한적으로 판단.",
               "pages": "5",
-              "secureId": "eqmkqlzecigimmkgcgxeeic",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmkqlzecigimmkgcgxeeic.pdf",
+              "secureId": "eqmkqlzecigimmkgcgxegce",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmkqlzecigimmkgcgxegce.pdf",
               "opinion": null
             },
             {
@@ -44242,8 +44192,8 @@ window.TEAM2_DATA = {
               "date": "2026-10-28",
               "summary": "- GPU 클라우드와 추론 플랫폼을 파는 독립 AI클라우드, 매출의 약 98%가 AI 클라우드- 신규 계약 단가는 상승 중, 선수금이 설비투자의 50~60%를 먼저 채움- 계약 잔고·선수금은 상대 우위. 센티 회복 시 남겨둔 2027년 용량 부각",
               "pages": "6",
-              "secureId": "eqmielgcilkiegmgcgxeeic",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmielgcilkiegmgcgxeeic.pdf",
+              "secureId": "eqmielgcilkiegmgcgxegce",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmielgcilkiegmgcgxegce.pdf",
               "opinion": null
             },
             {
@@ -44253,8 +44203,8 @@ window.TEAM2_DATA = {
               "date": "2026-10-26",
               "summary": "- Yandex에서 분사해 암스테르담에 본사를 둔 엔비디아 GPU 기반 네오클라우드 기업. 2Q26 매출 5.82억달러(+454% yoy), ARR 30억달러, RPO 400억달러, EBITDA 마진 41%를 기록했으며, 계 약용량 가이던스는 4GW에서 5GW로 상향- 선수금 기반의 건강한 B/S: 2Q 체결 계약의 약 70%에 선수금 조건 이 포함되며, 2026년 선수금은 90억달러(캐팩스 가이던스 225억 달러의 약 40%)로 예상. 잔여분은 대부분 전환사채·외부 투자·영업 현금흐름으로 충당해, 담보대출 중심인 경쟁사 대비 금리 민감도가 낮은 재무 구조를 확보- 계약 믹스 전환의 레버리지: 중단기 계약 도입으로 MW당 ACV(연 간 계약 가치)는 5년 계약 1,200만달러 대비 중기(1~3년) 최대 2,500만달러, 단기(~6개월) 최대 4,500만달러로 상승. 조달 부담 이 낮아 공격적인 믹스 전환이 가능하며, 증분 캐파 비중이 높아 2027년부터 실적 레버리지가 본격화될 전망",
               "pages": "2",
-              "secureId": "eqmgmqeekcqxeligcgxeeic",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmgmqeekcqxeligcgxeeic.pdf",
+              "secureId": "eqmgmqeekcqxeligcgxegce",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmgmqeekcqxeligcgxegce.pdf",
               "opinion": null
             },
             {
@@ -44264,8 +44214,8 @@ window.TEAM2_DATA = {
               "date": "2026-09-07",
               "summary": "- 고객 선수금 비중도 사상 최고치를 기록. 2분기 체결 계약의 약 70%에 선 수금 조건이 포함되었으며, 2026년 전체 선수금은 90억달러(연간 캐팩스 가이던스의 40% 수준)로 예상. 비중 높은 선수금 기반의 캐팩스 투자로 상 대적으로 안정적인 재무상태를 유지한다는 점이 네비우스가 받는 밸류에이 션 프리미엄의 핵심 근거- 2분기에는 10억달러 이상 규모 계약을 네 건 체결. 1~3년 단위 중기계약 ACV는 MW 당 2,000~2,500만달러 수준으로 장기계약 단가(1,200만달 러)   대비   70%   가까이   상승.  6개월   이내   단기   계약   ACV는   최대 4,000~5,000만달러까지 상승했으며 해당 단가로 첫 계약을 체결. 상당수 계약이 연말 가동 예정 용량에 배정되어 2027년부터 본격적인 실적 모멘텀 으로 이어질 전망- 급증하는 AI 컴퓨팅 수요로 GPU 렌탈가 상승세가 지속되고 있으나, 기존 5 년 단위 장기계약 구조에서는 가격 상승분 반영에 구조적 한계가 존재. 다만 최근 네오클라우드 업체들이 계약 형태를 다양화하며 MW 당 ACV 산정 기 준 자체가 구조적으로 재편되는 국면. ① 엄격한 선수금 전략으로 재무 건전 성을 확보하고 있고, ② 기존 캐파 대비 증분 캐파 비중이 높아 계약 믹스 전환의 레버리지 강도가 크며, ③ 모델 중립성과 Token Factory를 통해 오 픈웨이트 확산 수혜를 직접 수취할 수 있는 네비우스를 네오클라우드 업종 내 최선호주로 제시",
               "pages": "6",
-              "secureId": "eqllqiqlqgzelkzgcgxeeic",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqllqiqlqgzelkzgcgxeeic.pdf",
+              "secureId": "eqllqiqlqgzelkzgcgxegce",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqllqiqlqgzelkzgcgxegce.pdf",
               "opinion": null
             },
             {
@@ -44275,8 +44225,8 @@ window.TEAM2_DATA = {
               "date": "2026-08-18",
               "summary": "- 단가 2배 급등 및 EBITDA 컨센서스 +35% 상회로 증명된 공급자 우위- 분기 OCF +$2.2B와 연 $9B+ 선수금 유입, 차입 피어 대비 압도적 건전성- 5GW 전력망과 $40B+ 백로그 확보, 고성장에 따른 가파른 멀티플 정상화",
               "pages": "10",
-              "secureId": "eqlqcegqcmezgxegcgxeeic",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlqcegqcmezgxegcgxeeic.pdf",
+              "secureId": "eqlqcegqcmezgxegcgxegce",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlqcegqcmezgxegcgxegce.pdf",
               "opinion": null
             },
             {
@@ -44286,8 +44236,8 @@ window.TEAM2_DATA = {
               "date": "2026-08-13",
               "summary": "- 매출액 5.8억 달러(YoY +454%), 영업이익 -1.8억 달러(YoY -58.2%), 조정 EPS -0.12 달러(YoY +69.1%)로 각각 예상치 4.5%, 8.1%, 82.8% 상회- 컴퓨팅 용량 확보 경쟁 심화로, 선수금 지급이 표준적인 계약조건으로 자리 잡아 체결 계약의 약 70%에 선수금이 포함- 용량 경매를 통해 확인된 컴퓨팅 수요, 유상증자가 아닌 선수금을 통한 CAPEX 자금 총당 계획이 맞물려 34.1% 상승",
               "pages": "1",
-              "secureId": "eqlxxcikklglkgqgcgxeeic",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlxxcikklglkgqgcgxeeic.pdf",
+              "secureId": "eqlxxcikklglkgqgcgxegce",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlxxcikklglkgqgcgxegce.pdf",
               "opinion": null
             },
             {
@@ -44297,8 +44247,8 @@ window.TEAM2_DATA = {
               "date": "2026-08-13",
               "summary": "- 네비우스의 2분기 그룹 매출은 5.82억달러(+454%yoy), AI Cloud 매출은 5.75억달러(+514%yoy)를 기록하며 컨센을 상회. AI 클라우드 수요 강세에 힘입어 ARR은 6월 말 기준 30억달러(+598%yoy)를 달성했으며, RPO는 400억달러를 기록.- 연간 가이던스는 그룹 매출 32억달러(+504%yoy), ARR 80억달러, EBITDA 마진 40%로 유지. 최근 바인랜드(Vineland) 데이터센터 지연 관 련 우려에도 가이던스 달성 의지를 재확인 점이 긍정적. 연간 계약용량 가이 던스는 전분기 실적발표 기준 4GW에서 5GW로 상향조정했으며, 연간 활 성용량 가이던스는 0.8~1GW 범위를 재확인. 연간 캐팩스 가이던스도 225 억달러로 유지- 고객 선수금 비중도 사상 최고치를 기록. 2분기 체결된 계약의 약 70%가 선수금 조건이 포함되었으며, 2026년 전체 선수금은 90억달러(연간 캐팩스 가이던스의 40% 수준)으로 예상. 선수금과 영업활동 현금흐름 기반의 캐팩 스 투자로, 상대적으로 안정적인 재무상태를 유지한다는 점이 네비우스가 받는 밸류에이션 프리미엄의 핵심 근거 중 하나로 판단",
               "pages": "4",
-              "secureId": "eqlxzlzeeccixmxgcgxeeic",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlxzlzeeccixmxgcgxeeic.pdf",
+              "secureId": "eqlxzlzeeccixmxgcgxegce",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlxzlzeeccixmxgcgxegce.pdf",
               "opinion": null
             },
             {
@@ -44308,8 +44258,8 @@ window.TEAM2_DATA = {
               "date": "2026-05-14",
               "summary": "- 네비우스의 1분기 실적은 매출 3.99억달러(+684% yoy), AI Cloud 매출은 3.90억달러(+841% yoy)로 전체 매출의 98%를 차지. 높은 가동률과 가격 책정 효과로 GPM은 74%로 개선되었으며, 조정 EBITDA는 1.3억달러로 안정적인 흑자를 기록하며 모든 주요 지표에서 컨센을 상회- 네비우스는 Meta와 5년간 최대 270억달러 규모의 AI 인프라 공급 계약을 체결했으며, 해당 계약에는 엔비디아 Vera Rubin 플랫폼의 대규모 컴퓨팅 공급이 포함- 다만 공격적인 AI 캐팩스 투자로 인한 재무 부담은 여전히 리스크 요인. 1분 기 GAAP 순이익은 ClickHouse 지분가치 재평가에 따른 비현금성 이익이 반영된 수치이며, 조정 순손실은 1억달러를 기록",
               "pages": "4",
-              "secureId": "eqqlqexxxkizkgigcgxeeic",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqqlqexxxkizkgigcgxeeic.pdf",
+              "secureId": "eqqlqexxxkizkgigcgxegce",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqqlqexxxkizkgigcgxegce.pdf",
               "opinion": null
             }
           ],
@@ -44360,36 +44310,36 @@ window.TEAM2_DATA = {
           "kind": "article"
         },
         {
-          "title": "Options Action: Neoclouds selling off",
-          "url": "https://www.cnbc.com/video/2026/11/20/options-action-neoclouds-selling-off.html",
-          "date": "2026-11-20",
+          "title": "Monday, November 30, 2026: Cramer sees Nvidia climbing despite Jensen Huang's upcoming Congressional hearings",
+          "url": "https://www.cnbc.com/investingclub/video/2026/11/30/monday-november-30-2026-cramer-sees-nvidia-climbing-despite-jensen-huangs-upcoming-congressional-hearings.html",
+          "date": "2026-11-30",
           "publisher": "CNBC",
           "kind": "video"
         },
         {
-          "title": "Nebius sinks on weak forecast",
-          "url": "https://www.cnbc.com/video/2026/11/12/nebius-sinks-on-weak-forecast.html",
-          "date": "2026-11-12",
+          "title": "Options Action: Neoclouds selling off",
+          "url": "https://www.cnbc.com/video/2026/11/20/options-action-neoclouds-selling-off.html",
+          "date": "2026-11-20",
           "publisher": "CNBC",
           "kind": "video"
         }
       ],
       "kis": {
         "ticker": "NBIS",
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "source": "한국투자증권 Open API",
-        "per": 145.8,
-        "pbr": 2.13,
+        "per": 155.36,
+        "pbr": 2.27,
         "eps": 0.61,
         "bps": 41.99,
         "shares": 259597000,
-        "marketCapM": 23224,
+        "marketCapM": 24747,
         "high52": 299.86,
         "high52Date": "2026-06-22",
         "low52": 73.52,
         "low52Date": "2026-02-05",
-        "last": 89.46,
-        "prevClose": 84.99,
+        "last": 95.33,
+        "prevClose": 89.46,
         "nameKo": "네비우스 그룹",
         "nameEn": "NEBIUS GROUP N V",
         "listedOn": "2024-08-21",
@@ -44399,7 +44349,7 @@ window.TEAM2_DATA = {
       "estimates": {
         "ticker": "NBIS",
         "url": "https://finance.yahoo.com/quote/NBIS/analysis/",
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "source": "Yahoo Finance",
         "periods": [
           {
@@ -44675,14 +44625,14 @@ window.TEAM2_DATA = {
       "setup": {
         "state": "pre",
         "grade": "C",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "pivot": 255.1,
-        "stop": 244.66,
-        "adrPct": 11.67,
-        "distToPivotPct": -64.93,
-        "distToPivotAdr": -5.56,
-        "riskPerSharePct": 4.09,
-        "extensionAdr": -0.76,
+        "stop": 243.79,
+        "adrPct": 11.87,
+        "distToPivotPct": -62.63,
+        "distToPivotAdr": -5.28,
+        "riskPerSharePct": 4.43,
+        "extensionAdr": 0,
         "breakDate": null,
         "metrics": {
           "baseBars": 40,
@@ -44690,11 +44640,11 @@ window.TEAM2_DATA = {
           "depthPct": 70.4,
           "priorMovePct": 75,
           "higherLows": 0,
-          "contraction": 0.82,
-          "closeRange10Adr": 3.3,
-          "surf10": -0.76,
-          "surf20": -2.79,
-          "slope20": -14.31,
+          "contraction": 0.77,
+          "closeRange10Adr": 2.3,
+          "surf10": 0,
+          "surf20": -1.79,
+          "slope20": -14.03,
           "baseLow": 75.6,
           "lastSwingLow": 113.3
         },
@@ -44703,9 +44653,9 @@ window.TEAM2_DATA = {
           "베이스 8주",
           "✗ 깊이 70.4%",
           "✗ 저점 상승 0회",
-          "진폭 0.82배 · 10일 종가폭 3.3 ADR",
-          "✗ 10일선 -0.8 ADR · 20일선 -2.8 ADR",
-          "✗ 20일선 기울기 -14.31%"
+          "진폭 0.77배 · 10일 종가폭 2.3 ADR",
+          "✗ 10일선 +0 ADR · 20일선 -1.8 ADR",
+          "✗ 20일선 기울기 -14.03%"
         ]
       },
       "checks": {
@@ -44723,22 +44673,22 @@ window.TEAM2_DATA = {
           {
             "item": "저점 높아짐",
             "status": "미충족",
-            "evidence": "저점 상승 0회 · 진폭 0.82배(1 미만이면 좁아짐)"
+            "evidence": "저점 상승 0회 · 진폭 0.77배(1 미만이면 좁아짐)"
           },
           {
             "item": "깊이",
             "status": "미충족",
-            "evidence": "베이스 깊이 70.4% · ADR 11.67%의 6배 · 선행 상승의 절반 38%"
+            "evidence": "베이스 깊이 70.4% · ADR 11.87%의 5.9배 · 선행 상승의 절반 38%"
           },
           {
             "item": "이평선 위",
             "status": "미충족",
-            "evidence": "종가 89.46 · 20일선 118.56 · 50일선 171.55 — 50일선 아래(원문: 사지 않음)"
+            "evidence": "종가 95.33 · 20일선 115.62 · 50일선 168.99 — 50일선 아래(원문: 사지 않음)"
           },
           {
             "item": "거래량 마름",
             "status": "미충족",
-            "evidence": "최근 5일 거래량 = 20일 평균의 1.14배 · 기준 0.7 이하"
+            "evidence": "최근 5일 거래량 = 20일 평균의 1.01배 · 기준 0.7 이하"
           },
           {
             "item": "돌파 거래량",
@@ -44748,17 +44698,17 @@ window.TEAM2_DATA = {
           {
             "item": "피벗 거리",
             "status": "미충족",
-            "evidence": "피벗 255.1까지 -64.93% (-5.56 ADR) · 기준 1 ADR 이내"
+            "evidence": "피벗 255.1까지 -62.63% (-5.28 ADR) · 기준 1 ADR 이내"
           },
           {
             "item": "손절 폭",
             "status": "충족",
-            "evidence": "예비 손절 폭 4.09% · ADR 11.67%"
+            "evidence": "예비 손절 폭 4.43% · ADR 11.87%"
           },
           {
             "item": "10일선 이격",
             "status": "충족",
-            "evidence": "10일선 위 -0.8 ADR · 기준 2 ADR 이하"
+            "evidence": "10일선 위 0 ADR · 기준 2 ADR 이하"
           },
           {
             "item": "시장",
@@ -44785,7 +44735,7 @@ window.TEAM2_DATA = {
           {
             "item": "S 수급",
             "status": "미충족",
-            "evidence": "최근 5일 거래량 1.14배(20일 평균 대비) · 오늘 거래대금 0.47배(상승일) · 상장주식 260M주(한국투자증권) · 유통주식은 확인 불가"
+            "evidence": "최근 5일 거래량 1.01배(20일 평균 대비) · 오늘 거래대금 0.47배(상승일) · 상장주식 260M주(한국투자증권) · 유통주식은 확인 불가"
           },
           {
             "item": "L 주도주",
@@ -44870,7 +44820,7 @@ window.TEAM2_DATA = {
       "epsNy": 26.58,
       "bbCenterBrk5d": true,
       "newHigh52": false,
-      "apiCalled": true,
+      "apiCalled": false,
       "siteRankPct6": 81.51,
       "fs": {
         "sale": [
@@ -44900,13 +44850,13 @@ window.TEAM2_DATA = {
         "m3": 0,
         "m6": 0
       },
-      "ma150Slope": 2.66,
+      "ma150Slope": 2.59,
       "ta": {
-        "price": 179.27,
-        "resistance": 183.4,
-        "support": 172.12,
-        "contraction": 0.94,
-        "trend": "up"
+        "price": 170.73,
+        "resistance": 171.98,
+        "support": 168.84,
+        "contraction": 0.99,
+        "trend": "down"
       },
       "top2Gaps": {
         "m1": 0,
@@ -44933,7 +44883,7 @@ window.TEAM2_DATA = {
       "nameKo": "퀄컴",
       "nameEn": "QUALCOMM INC",
       "detail": {
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "nameKo": "퀄컴",
         "nameEn": "QUALCOMM INC",
         "infomaxCode": "NAS:QCOM",
@@ -45211,8 +45161,8 @@ window.TEAM2_DATA = {
               "date": "2026-11-05",
               "summary": "- 매출액 104억 달러(YoY -7.9%), EPS 2.17달러(YOY -38.2%)로 예상치 각각 3.2%, 0.6% 상회. 매출총이익률 52.4% (-3.7%p), 영업이익률 26.5%(-7.3%p)로 수익성 악화- 4분기 영업현금흐름 27.4억 달러(YoY -31.4%), CAPEX 9.2억 달러(YoY +125%)로 증가하며 잉여현금흐름 18.2억 달러(YoY -49.2%)로 감소. 총 20억 달러 주주환원(자사주 매입 10.1억 달러, 배당 9.9억 달러)- 호실적에도 스마트폰 사업 부진과 메모리 가격 상승에 따른 수익성 악화, 가이던스의 시장 예상치 하회로 시간 외 -7.1%",
               "pages": "1",
-              "secureId": "eqmilxcqcgqqiqqgcgxeeic",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmilxcqcgqqiqqgcgxeeic.pdf",
+              "secureId": "eqmilxcqcgqqiqqgcgxegce",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmilxcqcgqqiqqgcgxegce.pdf",
               "opinion": null
             },
             {
@@ -45222,8 +45172,8 @@ window.TEAM2_DATA = {
               "date": "2026-07-31",
               "summary": "- Investor Day를 통한 FY27~FY29 방향성 확인. 초기 데이터센터 수익성 방어와 단계별 매출화 검증을 확인하며 접근할 필요가 있다고 판단- FY3Q26 매출액 99.5억달러(YoY-4%, 이하 전년동기대비), 영업이익 27.8억달러(-22.4%, OPM 27.9%)을 기록해 컨센서스를 각각 3.4%, 1.4% 상회. 부문별 매출은 QCT(칩) 85억달러(-5.4%), QTL(라이선스) 12.7억달 러(-3%) 달성. 세전이익률은 QCT 26%(-4%p), QTL 69%(-2%p) 기록- 중국향 QCT 핸드셋 매출이 당분기 바닥을 형성했고, 4분기 이후 두 자릿 수 순차적 성장 언급. 반면, 애플 모뎀 점유율 전망치 하락과 투입원가 상 승분의 반영 시차로 향후 수익성 약화 우려. 전장(+61%)부문 성장은 긍정 적. BMW, Stellantis 등과 다년 계약 확대. 디지털 콕핏부터 ADAS, 자율주 행용 주요 컴퓨트 실리콘 공급 및 소프트웨어 스택까지 매출 부문 확장",
               "pages": "7",
-              "secureId": "eqlzkzieciqgixegcgxeeic",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlzkzieciqgixegcgxeeic.pdf",
+              "secureId": "eqlzkzieciqgixegcgxegce",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlzkzieciqgixegcgxegce.pdf",
               "opinion": null
             },
             {
@@ -45233,8 +45183,8 @@ window.TEAM2_DATA = {
               "date": "2026-04-30",
               "summary": "- 밸류에이션 리레이팅 요소가 가득했던 실적발표. 데이터센터향 기대감은 긍정적이나 구체적인 정보와 숫자로 증명 전까지는 보수적 접근 권고- FY2Q26 매출액 106억달러(YoY-2.2%, 이하 전년동기대비), 영업이익 32.4억달러(-12%, OPM 30.6%)을 기록해 컨센서스에 부합. 부문별 매출 은 QCT(칩) 90.8억달러(-4.2%), QTL(라이선스) 13.8억달러(+4.8%) 기록. 세전이익률은 QCT 27%, QTL 72%로 전분기대비 4%p, 5%p 축소- QCT 응용처별 매출은 핸드셋 60.2억달러(-13.1%) 기록. 메모리 공급 제 약과 가격 상승으로 인한 고객 수요 감소가 주요 원인. 전장 부문은 13.3 억달러(+38.3%)로 디지털 콕핏 ADAS/자율주행으로 콘텐츠 대폭 증가 및 SiP 모듈 판매 전환으로 단가 상승 효과. IoT는 17.3억달러(+2.7%) 기록",
               "pages": "5",
-              "secureId": "eqqqlegzqqqegqigcgxeeic",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqqqlegzqqqegqigcgxeeic.pdf",
+              "secureId": "eqqqlegzqqqegqigcgxegce",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqqqlegzqqqegqigcgxegce.pdf",
               "opinion": null
             }
           ],
@@ -45301,20 +45251,20 @@ window.TEAM2_DATA = {
       ],
       "kis": {
         "ticker": "QCOM",
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "source": "한국투자증권 Open API",
-        "per": 14.12,
-        "pbr": 6.32,
+        "per": 13.45,
+        "pbr": 6.02,
         "eps": 12.7,
         "bps": 28.36,
         "shares": 1070000000,
-        "marketCapM": 191819,
+        "marketCapM": 182681,
         "high52": 257.5617,
         "high52Date": "2026-05-29",
         "low52": 120.8832,
         "low52Date": "2026-04-07",
-        "last": 179.27,
-        "prevClose": 168.66,
+        "last": 170.73,
+        "prevClose": 179.27,
         "nameKo": "퀄컴",
         "nameEn": "QUALCOMM INC",
         "listedOn": null,
@@ -45324,7 +45274,7 @@ window.TEAM2_DATA = {
       "estimates": {
         "ticker": "QCOM",
         "url": "https://finance.yahoo.com/quote/QCOM/analysis/",
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "source": "Yahoo Finance",
         "periods": [
           {
@@ -45594,76 +45544,76 @@ window.TEAM2_DATA = {
         "nextEarnings": {
           "date": "2027-02-03",
           "upcoming": true,
-          "estimated": false
+          "estimated": true
         }
       },
       "setup": {
         "state": "pre",
         "grade": "C",
-        "asOf": "2026-11-27",
-        "pivot": 188.95,
-        "stop": 178.43,
-        "adrPct": 5.87,
-        "distToPivotPct": -5.12,
-        "distToPivotAdr": -0.87,
-        "riskPerSharePct": 5.57,
-        "extensionAdr": 1.28,
+        "asOf": "2026-11-30",
+        "pivot": 185.59,
+        "stop": 175.79,
+        "adrPct": 5.74,
+        "distToPivotPct": -8.01,
+        "distToPivotAdr": -1.39,
+        "riskPerSharePct": 5.28,
+        "extensionAdr": 0.52,
         "breakDate": null,
         "metrics": {
-          "baseBars": 40,
-          "baseWeeks": 8,
-          "depthPct": 21.5,
-          "priorMovePct": 32.2,
+          "baseBars": 39,
+          "baseWeeks": 7.8,
+          "depthPct": 20.1,
+          "priorMovePct": 29.9,
           "higherLows": 1,
-          "contraction": 0.94,
-          "closeRange10Adr": 2.8,
-          "surf10": 1.28,
-          "surf20": 1.15,
-          "slope20": -2.33,
+          "contraction": 0.99,
+          "closeRange10Adr": 3,
+          "surf10": 0.52,
+          "surf20": 0.33,
+          "slope20": -1.41,
           "baseLow": 148.25,
           "lastSwingLow": 149.13
         },
         "reasons": [
-          "선행 상승 +32%",
-          "베이스 8주",
-          "깊이 21.5%",
+          "✗ 선행 상승 +30%",
+          "베이스 7.8주",
+          "깊이 20.1%",
           "저점 상승 1회",
-          "✗ 진폭 0.94배 · 10일 종가폭 2.8 ADR",
-          "10일선 +1.3 ADR · 20일선 +1.2 ADR",
-          "✗ 20일선 기울기 -2.33%"
+          "✗ 진폭 0.99배 · 10일 종가폭 3 ADR",
+          "10일선 +0.5 ADR · 20일선 +0.3 ADR",
+          "✗ 20일선 기울기 -1.41%"
         ]
       },
       "checks": {
         "qm": [
           {
             "item": "선행 상승",
-            "status": "충족",
-            "evidence": "선행 상승 32% · 기준 30%↑"
+            "status": "미충족",
+            "evidence": "선행 상승 30% (약함) · 기준 30%↑"
           },
           {
             "item": "횡보 길이",
             "status": "충족",
-            "evidence": "베이스 8주 · 기준 2~8주"
+            "evidence": "베이스 7.8주 · 기준 2~8주"
           },
           {
             "item": "저점 높아짐",
             "status": "충족",
-            "evidence": "저점 상승 1회 · 진폭 0.94배(1 미만이면 좁아짐)"
+            "evidence": "저점 상승 1회 · 진폭 0.99배(1 미만이면 좁아짐)"
           },
           {
             "item": "깊이",
             "status": "미충족",
-            "evidence": "베이스 깊이 21.5% · ADR 5.87%의 3.7배 · 선행 상승의 절반 16%"
+            "evidence": "베이스 깊이 20.1% · ADR 5.74%의 3.5배 · 선행 상승의 절반 15%"
           },
           {
             "item": "이평선 위",
-            "status": "충족",
-            "evidence": "종가 179.27 · 20일선 167.15 · 50일선 176.05"
+            "status": "미충족",
+            "evidence": "종가 170.73 · 20일선 167.45 · 50일선 175.91 — 50일선 아래(원문: 사지 않음)"
           },
           {
             "item": "거래량 마름",
             "status": "미충족",
-            "evidence": "최근 5일 거래량 = 20일 평균의 1.02배 · 기준 0.7 이하"
+            "evidence": "최근 5일 거래량 = 20일 평균의 1.03배 · 기준 0.7 이하"
           },
           {
             "item": "돌파 거래량",
@@ -45672,18 +45622,18 @@ window.TEAM2_DATA = {
           },
           {
             "item": "피벗 거리",
-            "status": "충족",
-            "evidence": "피벗 188.95까지 -5.12% (-0.87 ADR) · 기준 1 ADR 이내"
+            "status": "미충족",
+            "evidence": "피벗 185.59까지 -8.01% (-1.39 ADR) · 기준 1 ADR 이내"
           },
           {
             "item": "손절 폭",
             "status": "충족",
-            "evidence": "예비 손절 폭 5.57% · ADR 5.87%"
+            "evidence": "예비 손절 폭 5.28% · ADR 5.74%"
           },
           {
             "item": "10일선 이격",
             "status": "충족",
-            "evidence": "10일선 위 1.3 ADR · 기준 2 ADR 이하"
+            "evidence": "10일선 위 0.5 ADR · 기준 2 ADR 이하"
           },
           {
             "item": "시장",
@@ -45710,7 +45660,7 @@ window.TEAM2_DATA = {
           {
             "item": "S 수급",
             "status": "미충족",
-            "evidence": "최근 5일 거래량 1.02배(20일 평균 대비) · 오늘 거래대금 0.67배(상승일) · 상장주식 1070M주(한국투자증권) · 유통주식은 확인 불가"
+            "evidence": "최근 5일 거래량 1.03배(20일 평균 대비) · 오늘 거래대금 0.67배(상승일) · 상장주식 1070M주(한국투자증권) · 유통주식은 확인 불가"
           },
           {
             "item": "L 주도주",
@@ -45795,7 +45745,7 @@ window.TEAM2_DATA = {
       "epsNy": 63.8,
       "bbCenterBrk5d": false,
       "newHigh52": false,
-      "apiCalled": true,
+      "apiCalled": false,
       "siteRankPct6": 91.88,
       "fs": {
         "sale": [
@@ -45825,12 +45775,12 @@ window.TEAM2_DATA = {
         "m3": 0,
         "m6": 0
       },
-      "ma150Slope": 0.12,
+      "ma150Slope": -0.19,
       "ta": {
-        "price": 163.02,
-        "resistance": 169.09,
-        "support": 157.33,
-        "contraction": 0.84,
+        "price": 192.42,
+        "resistance": 217.85,
+        "support": 189,
+        "contraction": 0.87,
         "trend": "down"
       },
       "top2Gaps": {
@@ -45843,7 +45793,7 @@ window.TEAM2_DATA = {
         "m3": false,
         "m6": false
       },
-      "ma150SlopeDir": "flat",
+      "ma150SlopeDir": "down",
       "wrs": {
         "m1": -0.1148,
         "m3": -0.1448,
@@ -45858,7 +45808,7 @@ window.TEAM2_DATA = {
       "nameKo": "블룸 에너지",
       "nameEn": "BLOOM ENERGY CORPORATION",
       "detail": {
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "nameKo": "블룸 에너지",
         "nameEn": "BLOOM ENERGY CORPORATION",
         "infomaxCode": "NYS:BE",
@@ -45944,6 +45894,19 @@ window.TEAM2_DATA = {
           "ticker": "BE",
           "items": [
             {
+              "title": "Why Bloom Energy Stock Popped Today",
+              "url": "https://www.nasdaq.com/articles/why-bloom-energy-stock-popped-today-0",
+              "date": "2026-11-30",
+              "desc": "Key PointsUBS analyst Manav Gupta reiterated his buy rating on Bloom Energy stock.",
+              "publisher": "The Motley Fool",
+              "tier1": false,
+              "direct": true,
+              "tickers": [
+                "BE",
+                "BE"
+              ]
+            },
+            {
               "title": "BE vs. FCEL: Which Fuel Cell Stock Has Stronger Long-Term Potential?",
               "url": "https://www.nasdaq.com/articles/be-vs-fcel-which-fuel-cell-stock-has-stronger-long-term-potential",
               "date": "2026-11-27",
@@ -45998,16 +45961,17 @@ window.TEAM2_DATA = {
               ]
             },
             {
-              "title": "Bloom Energy Stock Has Crashed Nearly 60%. Is It a Once-in-a-Decade Opportunity at $145, or Should You Keep Waiting for a Bigger Drop?",
-              "url": "https://www.nasdaq.com/articles/bloom-energy-stock-has-crashed-nearly-60-it-once-decade-opportunity-145-or-should-you-keep",
-              "date": "2026-11-22",
-              "desc": "Key PointsRevenue rose 138% to $1.2 billion in the third quarter, and management raised full-year guidance for the third time this year.",
+              "title": "Meet the Industrial Stock That Soared 18% the Day Jensen Huang Returned",
+              "url": "https://www.nasdaq.com/articles/meet-industrial-stock-soared-18-day-jensen-huang-returned",
+              "date": "2026-11-29",
+              "desc": "Key PointsNvidia stock surged 31% on the day following Jensen Huang&rsquo;s reinstatement, while Bloom Energy shares jumped 18%.",
               "publisher": "The Motley Fool",
               "tier1": false,
-              "direct": true,
+              "direct": false,
               "tickers": [
                 "BE",
-                "BE"
+                "BE",
+                "NVDA"
               ]
             },
             {
@@ -46037,24 +46001,10 @@ window.TEAM2_DATA = {
                 "BE",
                 "GEV"
               ]
-            },
-            {
-              "title": "This AI Power Stock More Than Doubled Its Revenue and Still Burned Cash. Which Number Matters More?",
-              "url": "https://www.nasdaq.com/articles/ai-power-stock-more-doubled-its-revenue-and-still-burned-cash-which-number-matters-more",
-              "date": "2026-11-25",
-              "desc": "Key PointsSurging power demand helped Bloom Energy&rsquo;s third-quarter revenue jump 138% to $1.2 billion.",
-              "publisher": "The Motley Fool",
-              "tier1": false,
-              "direct": false,
-              "tickers": [
-                "BE",
-                "BE",
-                "GEV"
-              ]
             }
           ],
           "directCount": 5,
-          "total": 10,
+          "total": 11,
           "note": "Nasdaq RSS · <nasdaq:tickers> 3개 이하만. 제목에 종목명이 없는 항목은 동종업계 언급일 수 있어 \"관련\"으로 표시합니다. 발행처가 Zacks·Motley Fool 등 애그리게이터일 수 있으니 원문 링크로 확인하세요."
         },
         "filings": [
@@ -46171,8 +46121,8 @@ window.TEAM2_DATA = {
               "date": "2026-11-24",
               "summary": "- Bloom Energy의 증설 속도가 예상보다 가파른 것으로 보인다. 2025년 말 1GW, 2026년 말 2GW 생산 CAPA 달성이 예상된다- 매출 성장률 컨센서스 2027E +62.2%, 2028E +45.7%는 증설 속도를 충분히 반영하지 못한 것으로 보인다- 2027E 32배의 PER은 2028년 이후의 매출 성장에 대한 기대감이 반영되지 않은 수치다. 필라델피아 반도체 지수와 연동된 최근의 주가 하락은 AI 데이터 센터 건설 지연에 대한 우려만 반영했다.",
               "pages": "2",
-              "secureId": "eqmzkqxkclgkegigcgxeeic",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmzkqxkclgkegigcgxeeic.pdf",
+              "secureId": "eqmzkqxkclgkegigcgxegce",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmzkqxkclgkegigcgxegce.pdf",
               "opinion": null
             },
             {
@@ -46182,8 +46132,8 @@ window.TEAM2_DATA = {
               "date": "2026-11-23",
               "summary": "- GPU 확보 뿐 아니라 전력 공급 시점이 데이터센터 매출 발생 시점 좌우. 연료 전지는 계통 접속 대기를 보완하기에 주목- Oracle과 최대 2.8GW 프레임워크 계약(확정 1.2GW), Brookfield 금융 프레임워크 250억 달러로 확대- 기존 하이퍼스케일러에 집중된 수요가 다른 시장으로 확산 중이라는 경영진의 가이던스",
               "pages": "1",
-              "secureId": "eqmzimgqxxqmiqmgcgxeeic",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmzimgqxxqmiqmgcgxeeic.pdf",
+              "secureId": "eqmzimgqxxqmiqmgcgxegce",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmzimgqxxqmiqmgcgxegce.pdf",
               "opinion": null
             },
             {
@@ -46193,8 +46143,8 @@ window.TEAM2_DATA = {
               "date": "2026-11-12",
               "summary": "- 블룸에너지는 수소 연료전지 제조사로 01년에 설립된 후 10년부터 투자자금 유치를 하며 성장. 기존 제품 대비 높은 발전 효율이 특징인 SOFC 방식의 선도 주자- 연료전지는 수소를 연료로 전력을 생산하기 위해 개발된 발전기. 블룸의 제품은 고온에서 작동하기 때문에 천연가스 등 다른 연료로 가동 가능해 경쟁 수소 기업과 차별화- 수주잔고는 4분기 실적발표에만 공개하며, 26년 잔고는 10GW 이상 될 것으로 추정. 1GW 당 가능 매출액은 36억달러 수준으로 외형 성장 지속될 전망",
               "pages": "1",
-              "secureId": "eqmkkxgxzzxcemegcgxeeic",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmkkxgxzzxcemegcgxeeic.pdf",
+              "secureId": "eqmkkxgxzzxcemegcgxegce",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmkkxgxzzxcemegcgxegce.pdf",
               "opinion": null
             },
             {
@@ -46204,8 +46154,8 @@ window.TEAM2_DATA = {
               "date": "2026-10-23",
               "summary": "- 3연속 가이던스 상향 및 호실적에도 영업현금흐름 적자로 주가 조정- 수요처 다변화로 TAM은 확장됐으나 전사 마진 정체와 수주잔고 미공개가 한계- 리레이팅의 조건은 4Q 현금흐름 흑자 전환과 FY27 가이던스가 반등 조건",
               "pages": "10",
-              "secureId": "eqmglqklmeqecmqgcgxeeic",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmglqklmeqecmqgcgxeeic.pdf",
+              "secureId": "eqmglqklmeqecmqgcgxegce",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmglqklmeqecmqgcgxegce.pdf",
               "opinion": null
             },
             {
@@ -46215,8 +46165,8 @@ window.TEAM2_DATA = {
               "date": "2026-10-23",
               "summary": "- 수주잔고가 매출보다 빠르게 증가 중이라 언급. 구매약정을 통해 중장기 수요도 확보 중인 것으로 추정. 10GW Capa로 가는 길목에 있다 판단하 며, 4분기 호실적과 긍정적인 수주잔고 기대- SO 방식의 연료전지 제조사인 블룸에너지의 3분기 실적은 매출액 12.4억 달러(+138 YoY, 이하 YoY), Adj-OPM +23.1%(+14.2%p), Adj-EPS 0.94 달러(+527%)로 컨센대비 각각 +14%, +2.3%p, +38% 기록- 분기 보고서에 기존에 없던 구매약정 수치 공개. 향후 예상 수요를 고려해 부품 공급사와 맺는 계약으로, 계약 기간이 12개월을 초과하는 약정 총액 은 58억달러",
               "pages": "3",
-              "secureId": "eqmgqkzellxglekgcgxeeic",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmgqkzellxglekgcgxeeic.pdf",
+              "secureId": "eqmgqkzellxglekgcgxegce",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmgqkzellxglekgcgxegce.pdf",
               "opinion": null
             },
             {
@@ -46226,8 +46176,8 @@ window.TEAM2_DATA = {
               "date": "2026-10-15",
               "summary": "- 사상 첫 10억 달러 분기 다음에 오는 숫자를 확인하는 자리- 상향된 연간 가이던스가 요구하는 하반기 숫자는 생각보다 완만- 마진 34%대 중반 진입이 이번 분기의 실질임- 주가는 이미 한 차례 되돌림을 지났고 시장은 양방향을 열어뒀음",
               "pages": "5",
-              "secureId": "eqmgcgelkmgqmkigcgxeeic",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmgcgelkmgqmkigcgxeeic.pdf",
+              "secureId": "eqmgcgelkmgqmkigcgxegce",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmgcgelkmgqmkigcgxegce.pdf",
               "opinion": null
             },
             {
@@ -46237,8 +46187,8 @@ window.TEAM2_DATA = {
               "date": "2026-08-18",
               "summary": "- 2Q26 호실적과 가이던스 상향으로 입증된 강력한 외형 성장 및 영업 레버리지- Time-to-Power 경쟁우위와 $25B 금융 셸프 기반의 안정적 수주 전환- 공매도 노이즈 완화 및 밸류에이션 부담 축소 속 어닝 리비전 지속",
               "pages": "10",
-              "secureId": "eqlqcclmezzxzmegcgxeeic",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlqcclmezzxzmegcgxeeic.pdf",
+              "secureId": "eqlqcclmezzxzmegcgxegce",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlqcclmezzxzmegcgxegce.pdf",
               "opinion": null
             },
             {
@@ -46248,8 +46198,8 @@ window.TEAM2_DATA = {
               "date": "2026-07-30",
               "summary": "- 27년까지 30~40GW의 신규 데이터센터 가동 예정이지만 지난 3년간 미 국의 연평균 신규 발전소 설치량은 10GW(24시간 가동 기준) 수준. 데이 터센터 사업자들의 블룸 의존도는 더욱 높아질 것이며, 블룸 생산능력 확 장은 가속화될 전망. 주가 하락에도 중장기 방향성에 집중할 필요- SO 방식의 연료전지 제조사인 블룸에너지의 2분기 실적은 매출액 10.6억 달러(+166 YoY, 이하 YoY), Adj-OPM +22.5%(+15.4%p), Adj-EPS 0.78 달러(+680%)로 컨센대비 각각 +27%, +6.8%p, +94% 기록- 주요 고객사인 Oracle의 2.5GW 데이터센터 프로젝트 지연으로 블룸 주가 는 낙폭을 확대. 하지만 금번 컨콜에서 미국 모든 주요 하이퍼스케일러, 12 곳 이상의 네오클라우드 등으로 고객사 확대됐다 언급",
               "pages": "3",
-              "secureId": "eqlzixzgxlzxgzxgcgxeeic",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlzixzgxlzxgzxgcgxeeic.pdf",
+              "secureId": "eqlzixzgxlzxgzxgcgxegce",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlzixzgxlzxgzxgcgxegce.pdf",
               "opinion": null
             },
             {
@@ -46259,8 +46209,8 @@ window.TEAM2_DATA = {
               "date": "2026-07-29",
               "summary": "- 매출액 10.7억 달러(YoY +165.5%), 조정 EPS 0.78달러(YoY +680%)로 각각 예상치 27%, 94% 상회.- 사업부별 매출액: 1제품 부문은 9.4억 달러(YoY +215.4%)로 전체 매출의 88% 차지하며 성장 주도- 어닝 서프라이즈와 연간 가이던스 대폭 상향으로 시간의 12%대 급등",
               "pages": "1",
-              "secureId": "eqlziezcigimigkgcgxeeic",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlziezcigimigkgcgxeeic.pdf",
+              "secureId": "eqlziezcigimigkgcgxegce",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlziezcigimigkgcgxegce.pdf",
               "opinion": null
             },
             {
@@ -46270,8 +46220,8 @@ window.TEAM2_DATA = {
               "date": "2026-07-29",
               "summary": "- 2Q26 매출 10.7억달러(+166% YoY)로 컨센서스(8.4억달러) 대폭 상회. GPM 33.4%(+604bp YoY), 영업이익 2.4억달러(OPM 22.5%, vs 컨센서스 1.3억 달러) 기록하며 레버리지 효과 본격화. non-GAAP EPS $0.78(컨센서스 $0.48).- 매출 구조(엔드 커스터머 오프테이크 계약 → 파이낸서(Brookfield 등)가 장비 구 매·소유 → Bloom 매출 인식)를 명확히 공개. 이 구조하에서 프로젝트 지연 시 파 이낸서는 Bloom으로부터의 장비 인도 의무를 부담. Oracle Project Jupiter 파이프 라인 인허가 반려에도 단기 매출 영향이 제한적일 전망. 동사는 1)Fungibility(사 이트 간 재배치 용이성), 2)고객사 다변화를 콜 전반에 걸쳐 강조. 특히 모든 미국 하이퍼스케일러 및 12개 이상의 네오클라우드 코로케이션 사업자가 Bloom 솔루 션 승인을 완료했다는 코멘트가 인상적. Nebius는 오프테이커 중 하나로 공개",
               "pages": "3",
-              "secureId": "eqlzglzmizcizmqgcgxeeic",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlzglzmizcizmqgcgxeeic.pdf",
+              "secureId": "eqlzglzmizcizmqgcgxegce",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlzglzmizcizmqgcgxegce.pdf",
               "opinion": null
             }
           ],
@@ -46301,6 +46251,13 @@ window.TEAM2_DATA = {
           "kind": "article"
         },
         {
+          "title": "Cramer’s Stop Trading: Bloom Energy",
+          "url": "https://www.cnbc.com/video/2026/11/30/crameras-stop-trading-bloom-energy.html",
+          "date": "2026-11-30",
+          "publisher": "CNBC",
+          "kind": "video"
+        },
+        {
           "title": "Thursday, November 19, 2026: Cramer says investors shouldn't wait for this beverage stock to dip",
           "url": "https://www.cnbc.com/investingclub/video/2026/11/19/thursday-november-19-2026-cramer-says-investors-shouldnt-wait-for-this-beverage-stock-to-dip.html",
           "date": "2026-11-19",
@@ -46327,31 +46284,24 @@ window.TEAM2_DATA = {
           "date": "2026-09-30",
           "publisher": "CNBC",
           "kind": "video"
-        },
-        {
-          "title": "News Update – Late Morning",
-          "url": "https://www.cnbc.com/video/2026/09/29/the-late-morning-rundown-september-29-2026.html",
-          "date": "2026-09-29",
-          "publisher": "CNBC",
-          "kind": "video"
         }
       ],
       "kis": {
         "ticker": "BE",
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "source": "한국투자증권 Open API",
-        "per": 100.95,
-        "pbr": 24.93,
+        "per": 119.15,
+        "pbr": 29.42,
         "eps": 1.61,
         "bps": 6.54,
         "shares": 295657000,
-        "marketCapM": 48198,
+        "marketCapM": 56890,
         "high52": 351.28,
         "high52Date": "2026-06-25",
         "low52": 75.7,
         "low52Date": "2025-12-17",
-        "last": 163.02,
-        "prevClose": 152.89,
+        "last": 192.42,
+        "prevClose": 163.02,
         "nameKo": "블룸 에너지",
         "nameEn": "BLOOM ENERGY CORPORATION",
         "listedOn": "2018-07-24",
@@ -46361,7 +46311,7 @@ window.TEAM2_DATA = {
       "estimates": {
         "ticker": "BE",
         "url": "https://finance.yahoo.com/quote/BE/analysis/",
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "source": "Yahoo Finance",
         "periods": [
           {
@@ -46464,9 +46414,9 @@ window.TEAM2_DATA = {
             "cur": "USD",
             "now": 3.27,
             "d7": -0.1,
-            "d30": 0.1,
-            "d90": 20.6,
-            "ago90": 2.71,
+            "d30": 1.6,
+            "d90": 21.4,
+            "ago90": 2.69,
             "up7": 1,
             "up30": 21,
             "down7": 0,
@@ -46637,14 +46587,14 @@ window.TEAM2_DATA = {
       "setup": {
         "state": "pre",
         "grade": "C",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "pivot": 300.8,
-        "stop": 284.09,
-        "adrPct": 10.25,
-        "distToPivotPct": -45.8,
-        "distToPivotAdr": -4.47,
-        "riskPerSharePct": 5.55,
-        "extensionAdr": -0.21,
+        "stop": 280.54,
+        "adrPct": 10.53,
+        "distToPivotPct": -36.03,
+        "distToPivotAdr": -3.42,
+        "riskPerSharePct": 6.73,
+        "extensionAdr": 1.28,
         "breakDate": null,
         "metrics": {
           "baseBars": 40,
@@ -46652,11 +46602,11 @@ window.TEAM2_DATA = {
           "depthPct": 54.5,
           "priorMovePct": 91.2,
           "higherLows": 0,
-          "contraction": 0.84,
-          "closeRange10Adr": 3,
-          "surf10": -0.21,
-          "surf20": -1.05,
-          "slope20": -7.28,
+          "contraction": 0.87,
+          "closeRange10Adr": 2.5,
+          "surf10": 1.28,
+          "surf20": 0.62,
+          "slope20": -6.33,
           "baseLow": 136.88,
           "lastSwingLow": 156
         },
@@ -46665,9 +46615,9 @@ window.TEAM2_DATA = {
           "베이스 8주",
           "✗ 깊이 54.5%",
           "✗ 저점 상승 0회",
-          "진폭 0.84배 · 10일 종가폭 3 ADR",
-          "✗ 10일선 -0.2 ADR · 20일선 -1 ADR",
-          "✗ 20일선 기울기 -7.28%"
+          "진폭 0.87배 · 10일 종가폭 2.5 ADR",
+          "10일선 +1.3 ADR · 20일선 +0.6 ADR",
+          "✗ 20일선 기울기 -6.33%"
         ]
       },
       "checks": {
@@ -46685,22 +46635,22 @@ window.TEAM2_DATA = {
           {
             "item": "저점 높아짐",
             "status": "미충족",
-            "evidence": "저점 상승 0회 · 진폭 0.84배(1 미만이면 좁아짐)"
+            "evidence": "저점 상승 0회 · 진폭 0.87배(1 미만이면 좁아짐)"
           },
           {
             "item": "깊이",
             "status": "미충족",
-            "evidence": "베이스 깊이 54.5% · ADR 10.25%의 5.3배 · 선행 상승의 절반 46%"
+            "evidence": "베이스 깊이 54.5% · ADR 10.53%의 5.2배 · 선행 상승의 절반 46%"
           },
           {
             "item": "이평선 위",
             "status": "미충족",
-            "evidence": "종가 163.02 · 20일선 180.5 · 50일선 225.49 — 50일선 아래(원문: 사지 않음)"
+            "evidence": "종가 192.42 · 20일선 179.96 · 50일선 224.02 — 50일선 아래(원문: 사지 않음)"
           },
           {
             "item": "거래량 마름",
             "status": "미충족",
-            "evidence": "최근 5일 거래량 = 20일 평균의 1.04배 · 기준 0.7 이하"
+            "evidence": "최근 5일 거래량 = 20일 평균의 0.99배 (보통) · 기준 0.7 이하"
           },
           {
             "item": "돌파 거래량",
@@ -46710,17 +46660,17 @@ window.TEAM2_DATA = {
           {
             "item": "피벗 거리",
             "status": "미충족",
-            "evidence": "피벗 300.8까지 -45.8% (-4.47 ADR) · 기준 1 ADR 이내"
+            "evidence": "피벗 300.8까지 -36.03% (-3.42 ADR) · 기준 1 ADR 이내"
           },
           {
             "item": "손절 폭",
             "status": "충족",
-            "evidence": "예비 손절 폭 5.55% · ADR 10.25%"
+            "evidence": "예비 손절 폭 6.73% · ADR 10.53%"
           },
           {
             "item": "10일선 이격",
             "status": "충족",
-            "evidence": "10일선 위 -0.2 ADR · 기준 2 ADR 이하"
+            "evidence": "10일선 위 1.3 ADR · 기준 2 ADR 이하"
           },
           {
             "item": "시장",
@@ -46747,7 +46697,7 @@ window.TEAM2_DATA = {
           {
             "item": "S 수급",
             "status": "미충족",
-            "evidence": "최근 5일 거래량 1.04배(20일 평균 대비) · 오늘 거래대금 0.51배(상승일) · 상장주식 296M주(한국투자증권) · 유통주식은 확인 불가"
+            "evidence": "최근 5일 거래량 0.99배(20일 평균 대비) · 오늘 거래대금 0.51배(상승일) · 상장주식 296M주(한국투자증권) · 유통주식은 확인 불가"
           },
           {
             "item": "L 주도주",
@@ -46832,7 +46782,7 @@ window.TEAM2_DATA = {
       "epsNy": 51.85,
       "bbCenterBrk5d": true,
       "newHigh52": false,
-      "apiCalled": true,
+      "apiCalled": false,
       "siteRankPct6": 95.67,
       "fs": {
         "sale": [
@@ -46862,12 +46812,12 @@ window.TEAM2_DATA = {
         "m3": 0,
         "m6": 0
       },
-      "ma150Slope": -3.68,
+      "ma150Slope": -3.77,
       "ta": {
-        "price": 223.79,
+        "price": 242.64,
         "resistance": 245.73,
-        "support": 220.68,
-        "contraction": 0.96,
+        "support": 230.2,
+        "contraction": 0.89,
         "trend": "down"
       },
       "top2Gaps": {
@@ -46883,7 +46833,7 @@ window.TEAM2_DATA = {
       "ma150SlopeDir": "down",
       "wrs": {
         "m1": 0.0327,
-        "m3": 0.0208,
+        "m3": 0.0207,
         "m6": 0.0038,
         "rankPct6": 77.44,
         "count": 11
@@ -46895,7 +46845,7 @@ window.TEAM2_DATA = {
       "nameKo": "코히어런트",
       "nameEn": "COHERENT CORP",
       "detail": {
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "nameKo": "코히어런트",
         "nameEn": "COHERENT CORP",
         "infomaxCode": "NYS:COHR",
@@ -47187,8 +47137,19 @@ window.TEAM2_DATA = {
           }
         ],
         "krReports": {
-          "total": 4,
+          "total": 5,
           "reports": [
+            {
+              "title": "[코히어런트 (NYS:COHR)] 멀티플을 결정하는 것은 수요가 아닌 금리와 현금",
+              "broker": "키움증권",
+              "analyst": "박기현",
+              "date": "2026-11-30",
+              "summary": "- 매출 +50%, EPS $2.09로 컨센 4% 상회. 대형 AI 고객사와 ~$20B/5년 LITA 체결- FCF −$868M, 순차입금 $2.25B로 확대. 고금리 국면의 현금 유출은 할인 요인- GPM 개선은 판가 효과에 기인. 리레이팅은 금리 고점·설비투자 정점 확인 이후",
+              "pages": "7",
+              "secureId": "eqmxcqqzmcgexgggcgxegce",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmxcqqzmcgexgggcgxegce.pdf",
+              "opinion": null
+            },
             {
               "title": "[코히어런트 (NYS:COHR)] 공급이 곧 매출, 다음 목표는 분기 $3.0B",
               "broker": "키움증권",
@@ -47196,8 +47157,8 @@ window.TEAM2_DATA = {
               "date": "2026-08-19",
               "summary": "- 사상 최대 실적 달성, InP 증설과 함께 분기 매출 $3.0B 목표 가시화- NVIDIA 3중 동맹 구축 및 광 밸류체인 전 계층 커버리지로 구조적 수혜- 피어 대비 15.5% 저평가, 체질 개선 및 디레버리징 기반 리레이팅 전망",
               "pages": "5",
-              "secureId": "eqlqezeqxcmzxizgcgxeeic",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlqezeqxcmzxizgcgxeeic.pdf",
+              "secureId": "eqlqezeqxcmzxizgcgxegce",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlqezeqxcmzxizgcgxegce.pdf",
               "opinion": null
             },
             {
@@ -47207,8 +47168,8 @@ window.TEAM2_DATA = {
               "date": "2026-05-14",
               "summary": "- AI 인프라 수요가 견인한 '어닝 서프라이즈'와 시장 예상을 뛰어넘는 1.6T 보급 속도- 6인치 InP 공정 전환 및 부품 내재화를 통한 원가 절감과 수익성 개선 레버리지- 엔비디아 파트너십 기반의 CPO 시장 선점과 LTA를 통한 중장기 실적 가시성 확보",
               "pages": "4",
-              "secureId": "eqqlqkeiezxeigggcgxeeic",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqqlqkeiezxeigggcgxeeic.pdf",
+              "secureId": "eqqlqkeiezxeigggcgxegce",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqqlqkeiezxeigggcgxegce.pdf",
               "opinion": null
             },
             {
@@ -47218,8 +47179,8 @@ window.TEAM2_DATA = {
               "date": "2026-03-23",
               "summary": "- 데이터센터 전력 소비 증가와 구리 인터커넥트의 구조적 한계로 인해 Scale-Out 연결부터 연산은 전자가 전송은 빛이 담당하는 광학 인터커넥트 방식 확대 시작 + 동시에 데이터센터 내 효율성 극대화를 위해 Scale-Out용 광트랜시버는 400G -> 800G -> 1.6T 등 고사양 광학 제품으로의 업그레이드 사이클에 진입- 2027년 출시되는 Vera Rubin Ultra 아키텍처부터 Kyber 랙을 통해 Scale-up에서도구리와 Optics를 동시에 지원하는 하이브리드 구조 도입이 예상되며, 2028년 이후 서버랙 내부 인터커넥트가 Lane당 400G를 상회할 경우 구리 케이블은 물리적 한계에 직면하기 때문에 랙 내부로의 CPO 적용 확대가 본격화될 전망",
               "pages": "3",
-              "secureId": "eqqkggzkikxmemigcgxeeic",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqqkggzkikxmemigcgxeeic.pdf",
+              "secureId": "eqqkggzkikxmemigcgxegce",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqqkggzkikxmemigcgxegce.pdf",
               "opinion": null
             },
             {
@@ -47229,8 +47190,8 @@ window.TEAM2_DATA = {
               "date": "2026-03-05",
               "summary": "- 1.6T 시장 선점 및 CPO/열관리 솔루션 기반의 차세대 AI 인프라 기술 리더십 확보- 압도적 수주 가시성을 바탕으로 한 가파른 EPS 성장 및 밸류에이션 정당화- 비핵심 자산 매각 및 수직 계열화 강화를 통한 운영 효율화와 중장기 마진 개선",
               "pages": "4",
-              "secureId": "eqqgxxzegxggklmgcgxeeic",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqqgxxzegxggklmgcgxeeic.pdf",
+              "secureId": "eqqgxxzegxggklmgcgxegce",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqqgxxzegxggklmgcgxegce.pdf",
               "opinion": null
             }
           ],
@@ -47297,20 +47258,20 @@ window.TEAM2_DATA = {
       ],
       "kis": {
         "ticker": "COHR",
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "source": "한국투자증권 Open API",
-        "per": 46.34,
-        "pbr": 3.89,
+        "per": 50.24,
+        "pbr": 4.22,
         "eps": 4.83,
         "bps": 57.53,
         "shares": 196959000,
-        "marketCapM": 44077,
+        "marketCapM": 47790,
         "high52": 440,
         "high52Date": "2026-06-03",
-        "low52": 156.28,
-        "low52Date": "2025-11-28",
-        "last": 223.79,
-        "prevClose": 196.19,
+        "low52": 158.2101,
+        "low52Date": "2025-12-03",
+        "last": 242.64,
+        "prevClose": 223.79,
         "nameKo": "코히어런트",
         "nameEn": "COHERENT CORP",
         "listedOn": "2023-02-23",
@@ -47320,7 +47281,7 @@ window.TEAM2_DATA = {
       "estimates": {
         "ticker": "COHR",
         "url": "https://finance.yahoo.com/quote/COHR/analysis/",
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "source": "Yahoo Finance",
         "periods": [
           {
@@ -47480,10 +47441,10 @@ window.TEAM2_DATA = {
         "ratings": {
           "upgrades": 0,
           "downgrades": 0,
-          "initiations": 3,
+          "initiations": 2,
           "ptRaised": 1,
           "ptLowered": 8,
-          "total": 14,
+          "total": 13,
           "recent": [
             {
               "date": "2026-11-06",
@@ -47596,14 +47557,14 @@ window.TEAM2_DATA = {
       "setup": {
         "state": "pre",
         "grade": "C",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "pivot": 341.76,
-        "stop": 317,
-        "adrPct": 11.06,
-        "distToPivotPct": -34.52,
-        "distToPivotAdr": -3.12,
-        "riskPerSharePct": 7.24,
-        "extensionAdr": 0.64,
+        "stop": 315.14,
+        "adrPct": 10.97,
+        "distToPivotPct": -29,
+        "distToPivotAdr": -2.64,
+        "riskPerSharePct": 7.79,
+        "extensionAdr": 1.21,
         "breakDate": null,
         "metrics": {
           "baseBars": 40,
@@ -47611,11 +47572,11 @@ window.TEAM2_DATA = {
           "depthPct": 53.1,
           "priorMovePct": 54.9,
           "higherLows": 1,
-          "contraction": 0.96,
-          "closeRange10Adr": 1.5,
-          "surf10": 0.64,
-          "surf20": 0.64,
-          "slope20": -2.9,
+          "contraction": 0.89,
+          "closeRange10Adr": 2.1,
+          "surf10": 1.21,
+          "surf20": 1.24,
+          "slope20": -1.64,
           "baseLow": 160.23,
           "lastSwingLow": 196.12
         },
@@ -47624,9 +47585,9 @@ window.TEAM2_DATA = {
           "베이스 8주",
           "✗ 깊이 53.1%",
           "저점 상승 1회",
-          "진폭 0.96배 · 10일 종가폭 1.5 ADR",
-          "10일선 +0.6 ADR · 20일선 +0.6 ADR",
-          "✗ 20일선 기울기 -2.9%"
+          "진폭 0.89배 · 10일 종가폭 2.1 ADR",
+          "10일선 +1.2 ADR · 20일선 +1.2 ADR",
+          "✗ 20일선 기울기 -1.64%"
         ]
       },
       "checks": {
@@ -47644,22 +47605,22 @@ window.TEAM2_DATA = {
           {
             "item": "저점 높아짐",
             "status": "충족",
-            "evidence": "저점 상승 1회 · 진폭 0.96배(1 미만이면 좁아짐)"
+            "evidence": "저점 상승 1회 · 진폭 0.89배(1 미만이면 좁아짐)"
           },
           {
             "item": "깊이",
             "status": "미충족",
-            "evidence": "베이스 깊이 53.1% · ADR 11.06%의 4.8배 · 선행 상승의 절반 27%"
+            "evidence": "베이스 깊이 53.1% · ADR 10.97%의 4.8배 · 선행 상승의 절반 27%"
           },
           {
             "item": "이평선 위",
             "status": "미충족",
-            "evidence": "종가 223.79 · 20일선 208.07 · 50일선 250.3 — 50일선 아래(원문: 사지 않음)"
+            "evidence": "종가 242.64 · 20일선 209.68 · 50일선 248.81 — 50일선 아래(원문: 사지 않음)"
           },
           {
             "item": "거래량 마름",
             "status": "미충족",
-            "evidence": "최근 5일 거래량 = 20일 평균의 0.92배 (보통) · 기준 0.7 이하"
+            "evidence": "최근 5일 거래량 = 20일 평균의 0.89배 (보통) · 기준 0.7 이하"
           },
           {
             "item": "돌파 거래량",
@@ -47669,17 +47630,17 @@ window.TEAM2_DATA = {
           {
             "item": "피벗 거리",
             "status": "미충족",
-            "evidence": "피벗 341.76까지 -34.52% (-3.12 ADR) · 기준 1 ADR 이내"
+            "evidence": "피벗 341.76까지 -29% (-2.64 ADR) · 기준 1 ADR 이내"
           },
           {
             "item": "손절 폭",
             "status": "충족",
-            "evidence": "예비 손절 폭 7.24% · ADR 11.06%"
+            "evidence": "예비 손절 폭 7.79% · ADR 10.97%"
           },
           {
             "item": "10일선 이격",
             "status": "충족",
-            "evidence": "10일선 위 0.6 ADR · 기준 2 ADR 이하"
+            "evidence": "10일선 위 1.2 ADR · 기준 2 ADR 이하"
           },
           {
             "item": "시장",
@@ -47706,7 +47667,7 @@ window.TEAM2_DATA = {
           {
             "item": "S 수급",
             "status": "미충족",
-            "evidence": "최근 5일 거래량 0.92배(20일 평균 대비) · 오늘 거래대금 0.72배(상승일) · 상장주식 197M주(한국투자증권) · 유통주식은 확인 불가"
+            "evidence": "최근 5일 거래량 0.89배(20일 평균 대비) · 오늘 거래대금 0.72배(상승일) · 상장주식 197M주(한국투자증권) · 유통주식은 확인 불가"
           },
           {
             "item": "L 주도주",
@@ -47791,7 +47752,7 @@ window.TEAM2_DATA = {
       "epsNy": 61.25,
       "bbCenterBrk5d": false,
       "newHigh52": false,
-      "apiCalled": true,
+      "apiCalled": false,
       "siteRankPct6": 95.94,
       "fs": {
         "sale": [
@@ -47821,12 +47782,12 @@ window.TEAM2_DATA = {
         "m3": 0,
         "m6": 0
       },
-      "ma150Slope": -1.2,
+      "ma150Slope": -1.44,
       "ta": {
-        "price": 292.11,
-        "resistance": 296.5,
+        "price": 321.63,
+        "resistance": 402.23,
         "support": 258.61,
-        "contraction": 0.84,
+        "contraction": 0.78,
         "trend": "down"
       },
       "top2Gaps": {
@@ -47854,7 +47815,7 @@ window.TEAM2_DATA = {
       "nameKo": "웨스턴 디지털",
       "nameEn": "WESTERN DIGITAL CORP",
       "detail": {
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "nameKo": "웨스턴 디지털",
         "nameEn": "WESTERN DIGITAL CORP",
         "infomaxCode": "NAS:WDC",
@@ -47966,23 +47927,10 @@ window.TEAM2_DATA = {
                 "SNDK",
                 "WDC"
               ]
-            },
-            {
-              "title": "NVIDIA Stock Plunges 46%: Why WDC Could Be a Better Buy for 2027",
-              "url": "https://www.nasdaq.com/articles/nvidia-stock-plunges-46-why-wdc-could-be-better-buy-2027",
-              "date": "2026-11-23",
-              "desc": "Western Digital could outshine NVIDIA in 2027 as rising AI infrastructure demand, strong earnings growth and leadership stability boost its investment appeal.",
-              "publisher": "Zacks",
-              "tier1": false,
-              "direct": true,
-              "tickers": [
-                "WDC",
-                "NVDA"
-              ]
             }
           ],
-          "directCount": 3,
-          "total": 3,
+          "directCount": 2,
+          "total": 2,
           "note": "Nasdaq RSS · <nasdaq:tickers> 3개 이하만. 제목에 종목명이 없는 항목은 동종업계 언급일 수 있어 \"관련\"으로 표시합니다. 발행처가 Zacks·Motley Fool 등 애그리게이터일 수 있으니 원문 링크로 확인하세요."
         },
         "filings": [
@@ -48093,8 +48041,8 @@ window.TEAM2_DATA = {
               "date": "2026-10-23",
               "summary": "- 매출액 43.8억 달러(YoY +55.5%), 조정 EPS 4.64달러(YoY +161%)로 예상치 5.6%, 13.1% 상회- 잉여현금흐름(FCF) 13.8억 달러(YoY +130%)로 CAPEX 증가(QoQ+110%)에도 FCF 마진 31.4% 달성. 분기 중 자사주 매입 및 배당으로 11억 달러 주주환원- 호실적 및 강한 가이던스 발표에도 원가 상승·CAPEX 확대 부담 부각되며 시간 외 -6.4%",
               "pages": "1",
-              "secureId": "eqmgqixxixgcexegcgxeeic",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmgqixxixgcexegcgxeeic.pdf",
+              "secureId": "eqmgqixxixgcexegcgxegce",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmgqixxixgcexegcgxegce.pdf",
               "opinion": null
             },
             {
@@ -48104,8 +48052,8 @@ window.TEAM2_DATA = {
               "date": "2026-08-06",
               "summary": "- 실적발표 이후 11% 하락. 매출 성장분의 80% 이상을 매출총이익으로 전 환. TB당 판가 상승과 원가 하락이 동시에 나타나며 수익 구조 개선 확인. *HAMR 정보, 마진 개선 등 구체적 내용 부재가 투심에 부정적 영향- FY4Q26 매출액 37.5억달러(YoY+43.8%, 이하 전년동기대비), 영업이익 16.6억달러(+126.1%, OPM 44.2%)로 컨센서스를 각각 1.7%, 8.5% 상회. 총 출하용량은 231EB(+21.6%)으로 컨센서스를 4.5% 하회했으나 제품 믹 스와 구매 시점 인식 차이가 일시적 원인. FY27 25% 이상의 성장 목표 재 확인. 40TB ePMR 본격 출하와 UltraSMR 비중 확대로 가격/TB는 전년대 비 10% 후반 상승, 원가/TB는 8% 하락해 GPM 54.4%(+13.1%p) 달성- FY1Q27 가이던스는 중간값 기준 매출액 41억달러, GPM 55.5%, EPS 4.0 달러로 제시. 경쟁사 대비 마진 상승 속도가 느린 것을 시장은 우려. 다만 기술력의 구조적 열위가 아닌 LTA 가격 재설정과 40TB ePMR 램프 시점 차이가 원인. FY27 ePMR, UltraSMR 비중 확대로 마진 격차 축소 전망",
               "pages": "5",
-              "secureId": "eqlxccxikccqqelgcgxeeic",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlxccxikccqqelgcgxeeic.pdf",
+              "secureId": "eqlxccxikccqqelgcgxegce",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlxccxikccqqelgcgxegce.pdf",
               "opinion": null
             },
             {
@@ -48115,8 +48063,8 @@ window.TEAM2_DATA = {
               "date": "2026-06-24",
               "summary": "- YTD 주가수익률 +325.3%, 12MF PER 53배에도 업사이드 여력 충분. AI 패러다임 전환 속 공급량(Q) 통제로 스토리지 병목에서 재평가 가능- FY3Q26 매출액 33.4억달러(YoY+45.5%, 이하 전년대비), 영업이익 12.9 억달러(+115.9%, OPM 38.6%)로 컨센서스를 각각 3.4%, 12.1% 상회- FY4Q26 가이던스는 중간값 기준 매출액 36.5억달러, GPM 51.5%, EPS 3.25달러로 제시. 수익성 개선이 일회성이 아닌 장기간 지속될 전망. 26년 주문이 매진되었고 일부 하이퍼스케일러와 29년까지의 장기공급계약 확보",
               "pages": "4",
-              "secureId": "eqlggzmlxecilzkgcgxeeic",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlggzmlxecilzkgcgxeeic.pdf",
+              "secureId": "eqlggzmlxecilzkgcgxegce",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlggzmlxecilzkgcgxegce.pdf",
               "opinion": null
             }
           ],
@@ -48183,20 +48131,20 @@ window.TEAM2_DATA = {
       ],
       "kis": {
         "ticker": "WDC",
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "source": "한국투자증권 Open API",
-        "per": 11.35,
-        "pbr": 11.69,
+        "per": 12.5,
+        "pbr": 12.87,
         "eps": 25.74,
         "bps": 24.99,
         "shares": 374323000,
-        "marketCapM": 109343,
+        "marketCapM": 120394,
         "high52": 799.6132,
         "high52Date": "2026-06-18",
         "low52": 151.1381,
         "low52Date": "2025-12-03",
-        "last": 292.11,
-        "prevClose": 272.45,
+        "last": 321.63,
+        "prevClose": 292.11,
         "nameKo": "웨스턴 디지털",
         "nameEn": "WESTERN DIGITAL CORP",
         "listedOn": null,
@@ -48206,7 +48154,7 @@ window.TEAM2_DATA = {
       "estimates": {
         "ticker": "WDC",
         "url": "https://finance.yahoo.com/quote/WDC/analysis/",
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "source": "Yahoo Finance",
         "periods": [
           {
@@ -48251,7 +48199,7 @@ window.TEAM2_DATA = {
             "epsAnalysts": 23,
             "epsGrowth": 141.6,
             "epsCur": "USD",
-            "rev": 21295435750,
+            "rev": 21297163020,
             "revAnalysts": 22,
             "revYearAgo": 12919000000,
             "revGrowth": 64.8,
@@ -48260,17 +48208,17 @@ window.TEAM2_DATA = {
           {
             "period": "+1y",
             "endDate": "2028-06-30",
-            "eps": 39.81,
+            "eps": 39.7,
             "epsLow": 27.3,
             "epsHigh": 50.83,
             "epsYearAgo": 24.69,
             "epsAnalysts": 23,
-            "epsGrowth": 61.3,
+            "epsGrowth": 60.8,
             "epsCur": "USD",
-            "rev": 29674438910,
+            "rev": 29623960650,
             "revAnalysts": 23,
-            "revYearAgo": 21295435750,
-            "revGrowth": 39.3,
+            "revYearAgo": 21297163020,
+            "revGrowth": 39.1,
             "revCur": "USD"
           }
         ],
@@ -48309,7 +48257,7 @@ window.TEAM2_DATA = {
             "cur": "USD",
             "now": 24.69,
             "d7": -0.2,
-            "d30": -0.7,
+            "d30": -0.2,
             "d90": 22.9,
             "ago90": 20.09,
             "up7": 22,
@@ -48321,10 +48269,10 @@ window.TEAM2_DATA = {
             "period": "+1y",
             "endDate": "2028-06-30",
             "cur": "USD",
-            "now": 39.81,
-            "d7": -1.5,
-            "d30": 0.6,
-            "d90": 25.4,
+            "now": 39.7,
+            "d7": -1.8,
+            "d30": -1.8,
+            "d90": 25,
             "ago90": 31.75,
             "up7": 21,
             "up30": 19,
@@ -48476,43 +48424,43 @@ window.TEAM2_DATA = {
         "nextEarnings": {
           "date": "2027-01-28",
           "upcoming": true,
-          "estimated": false
+          "estimated": true
         }
       },
       "setup": {
         "state": "pre",
         "grade": "C",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "pivot": 447.71,
-        "stop": 424.46,
-        "adrPct": 7.96,
-        "distToPivotPct": -34.75,
-        "distToPivotAdr": -4.37,
-        "riskPerSharePct": 5.19,
-        "extensionAdr": 0.34,
+        "stop": 422,
+        "adrPct": 7.99,
+        "distToPivotPct": -28.16,
+        "distToPivotAdr": -3.52,
+        "riskPerSharePct": 5.74,
+        "extensionAdr": 1.36,
         "breakDate": null,
         "metrics": {
-          "baseBars": 39,
-          "baseWeeks": 7.8,
+          "baseBars": 40,
+          "baseWeeks": 8,
           "depthPct": 45.3,
           "priorMovePct": 12.9,
           "higherLows": 0,
-          "contraction": 0.84,
-          "closeRange10Adr": 1.6,
-          "surf10": 0.34,
-          "surf20": -0.24,
-          "slope20": -7.4,
+          "contraction": 0.78,
+          "closeRange10Adr": 2.4,
+          "surf10": 1.36,
+          "surf20": 1.02,
+          "slope20": -6.9,
           "baseLow": 244.77,
           "lastSwingLow": 258.61
         },
         "reasons": [
           "✗ 선행 상승 +13%",
-          "베이스 7.8주",
+          "베이스 8주",
           "✗ 깊이 45.3%",
           "✗ 저점 상승 0회",
-          "진폭 0.84배 · 10일 종가폭 1.6 ADR",
-          "✗ 10일선 +0.3 ADR · 20일선 -0.2 ADR",
-          "✗ 20일선 기울기 -7.4%"
+          "진폭 0.78배 · 10일 종가폭 2.4 ADR",
+          "10일선 +1.4 ADR · 20일선 +1 ADR",
+          "✗ 20일선 기울기 -6.9%"
         ]
       },
       "checks": {
@@ -48525,27 +48473,27 @@ window.TEAM2_DATA = {
           {
             "item": "횡보 길이",
             "status": "충족",
-            "evidence": "베이스 7.8주 · 기준 2~8주"
+            "evidence": "베이스 8주 · 기준 2~8주"
           },
           {
             "item": "저점 높아짐",
             "status": "미충족",
-            "evidence": "저점 상승 0회 · 진폭 0.84배(1 미만이면 좁아짐)"
+            "evidence": "저점 상승 0회 · 진폭 0.78배(1 미만이면 좁아짐)"
           },
           {
             "item": "깊이",
             "status": "미충족",
-            "evidence": "베이스 깊이 45.3% · ADR 7.96%의 5.7배 · 선행 상승의 절반 6%"
+            "evidence": "베이스 깊이 45.3% · ADR 7.99%의 5.7배 · 선행 상승의 절반 6%"
           },
           {
             "item": "이평선 위",
             "status": "미충족",
-            "evidence": "종가 292.11 · 20일선 297.63 · 50일선 362.34 — 50일선 아래(원문: 사지 않음)"
+            "evidence": "종가 321.63 · 20일선 295.4 · 50일선 359.95 — 50일선 아래(원문: 사지 않음)"
           },
           {
             "item": "거래량 마름",
             "status": "미충족",
-            "evidence": "최근 5일 거래량 = 20일 평균의 0.97배 (보통) · 기준 0.7 이하"
+            "evidence": "최근 5일 거래량 = 20일 평균의 1.04배 · 기준 0.7 이하"
           },
           {
             "item": "돌파 거래량",
@@ -48555,17 +48503,17 @@ window.TEAM2_DATA = {
           {
             "item": "피벗 거리",
             "status": "미충족",
-            "evidence": "피벗 447.71까지 -34.75% (-4.37 ADR) · 기준 1 ADR 이내"
+            "evidence": "피벗 447.71까지 -28.16% (-3.52 ADR) · 기준 1 ADR 이내"
           },
           {
             "item": "손절 폭",
             "status": "충족",
-            "evidence": "예비 손절 폭 5.19% · ADR 7.96%"
+            "evidence": "예비 손절 폭 5.74% · ADR 7.99%"
           },
           {
             "item": "10일선 이격",
             "status": "충족",
-            "evidence": "10일선 위 0.3 ADR · 기준 2 ADR 이하"
+            "evidence": "10일선 위 1.4 ADR · 기준 2 ADR 이하"
           },
           {
             "item": "시장",
@@ -48592,7 +48540,7 @@ window.TEAM2_DATA = {
           {
             "item": "S 수급",
             "status": "미충족",
-            "evidence": "최근 5일 거래량 0.97배(20일 평균 대비) · 오늘 거래대금 0.6배(상승일) · 상장주식 374M주(한국투자증권) · 유통주식은 확인 불가"
+            "evidence": "최근 5일 거래량 1.04배(20일 평균 대비) · 오늘 거래대금 0.6배(상승일) · 상장주식 374M주(한국투자증권) · 유통주식은 확인 불가"
           },
           {
             "item": "L 주도주",
@@ -48677,7 +48625,7 @@ window.TEAM2_DATA = {
       "epsNy": 60.38,
       "bbCenterBrk5d": false,
       "newHigh52": false,
-      "apiCalled": true,
+      "apiCalled": false,
       "siteRankPct6": 95.04,
       "fs": {
         "sale": [
@@ -48707,12 +48655,12 @@ window.TEAM2_DATA = {
         "m3": 0,
         "m6": 0
       },
-      "ma150Slope": -3.8,
+      "ma150Slope": -4.14,
       "ta": {
-        "price": 514.63,
+        "price": 550.74,
         "resistance": 678.67,
-        "support": 506.69,
-        "contraction": 0.69,
+        "support": 528.01,
+        "contraction": 0.67,
         "trend": "down"
       },
       "top2Gaps": {
@@ -48727,8 +48675,8 @@ window.TEAM2_DATA = {
       },
       "ma150SlopeDir": "down",
       "wrs": {
-        "m1": -0.0249,
-        "m3": -0.0189,
+        "m1": -0.0255,
+        "m3": -0.0191,
         "m6": -0.0349,
         "rankPct6": 84.21,
         "count": 13
@@ -48740,7 +48688,7 @@ window.TEAM2_DATA = {
       "nameKo": "루멘텀 홀딩스",
       "nameEn": "LUMENTUM HLDGS INC",
       "detail": {
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "nameKo": "루멘텀 홀딩스",
         "nameEn": "LUMENTUM HLDGS INC",
         "infomaxCode": "NAS:LITE",
@@ -48826,40 +48774,58 @@ window.TEAM2_DATA = {
           "ticker": "LITE",
           "items": [
             {
-              "title": "AAOI vs. Lumentum: Which Optical Networking Stock Has an Edge Now?",
-              "url": "https://www.nasdaq.com/articles/aaoi-vs-lumentum-which-optical-networking-stock-has-edge-now",
-              "date": "2026-11-24",
-              "desc": "Applied Optoelectronics benefits from strong AI-driven transceiver demand, but LITE has an edge with superior stock performance, improving profitability, and rising earnings estimates.",
+              "title": "Marvell vs. Credo Technology: Is Either AI Stock a Buy as Earnings Approach?",
+              "url": "https://www.nasdaq.com/articles/marvell-vs-credo-technology-either-ai-stock-buy-earnings-approach",
+              "date": "2026-11-30",
+              "desc": "Marvell and Credo stock are trading more than 50% below their 52-week highs. Could Tuesday's earnings make either AI stock worth buying on the dip?",
               "publisher": "Zacks",
               "tier1": false,
-              "direct": true,
+              "direct": false,
               "tickers": [
-                "AAOI",
+                "MRVL",
+                "CRDO",
                 "LITE"
               ]
             },
             {
-              "title": "Lumentum Holdings Inc. Reports Voting Results from 2026 Annual Meeting",
-              "url": "https://www.nasdaq.com/articles/lumentum-holdings-inc-reports-voting-results-2026-annual-meeting",
-              "date": "2026-11-23",
-              "desc": "On November 18, 2026, Lumentum Holdings Inc. held its 2026 Annual Meeting of Stockholders. As of the record date of September 24, 2026, there were 93,459,271 shares issued, outstanding and entitled to vote, with 74,261,337 shares represented at the meeting, constituting 79.46% of",
-              "publisher": "Fintel",
+              "title": "Should You Buy COHR as AI Growth Surges Despite Premium Valuation?",
+              "url": "https://www.nasdaq.com/articles/should-you-buy-cohr-ai-growth-surges-despite-premium-valuation",
+              "date": "2026-11-30",
+              "desc": "Coherent Corp.'s AI-driven earnings growth and rising margins strengthen its investment case, but premium valuation and cash-flow pressure complicate the buy decision.",
+              "publisher": "Zacks",
               "tier1": false,
-              "direct": true,
+              "direct": false,
               "tickers": [
+                "COHR",
+                "FN",
                 "LITE"
               ]
             },
             {
-              "title": "Why Lumentum Holdings Stock Trounced the Market Today",
-              "url": "https://www.nasdaq.com/articles/why-lumentum-holdings-stock-trounced-market-today",
-              "date": "2026-11-23",
-              "desc": "Key PointsThat partner is Nvidia, whose recently ousted chief was reinstated.",
-              "publisher": "The Motley Fool",
+              "title": "Will Coherent's PhotonLink Ramp Open a New AI Optics Growth Engine?",
+              "url": "https://www.nasdaq.com/articles/will-coherents-photonlink-ramp-open-new-ai-optics-growth-engine",
+              "date": "2026-11-30",
+              "desc": "COHR's PhotonLink targets quarterly revenues above $250 million by 2027-end as AI optics demand grows, but capacity expansion remains key to unlocking growth.",
+              "publisher": "Zacks",
               "tier1": false,
-              "direct": true,
+              "direct": false,
               "tickers": [
-                "LITE",
+                "COHR",
+                "MRVL",
+                "LITE"
+              ]
+            },
+            {
+              "title": "COHR Gains 19.5% in 1 Week as AI Optics Demand Visibility Improves",
+              "url": "https://www.nasdaq.com/articles/cohr-gains-195-1-week-ai-optics-demand-visibility-improves",
+              "date": "2026-11-30",
+              "desc": "Coherent Corp. jumps 19.5% in a week as stronger earnings estimates, booked AI optics demand and expanding capacity fuel growth optimism despite valuation concerns.",
+              "publisher": "Zacks",
+              "tier1": false,
+              "direct": false,
+              "tickers": [
+                "COHR",
+                "FN",
                 "LITE"
               ]
             },
@@ -48876,23 +48842,9 @@ window.TEAM2_DATA = {
                 "MRVL",
                 "LITE"
               ]
-            },
-            {
-              "title": "Marvell Stock Fell Almost 12% in a Single Day. I'd Consider Buying Shares Now.",
-              "url": "https://www.nasdaq.com/articles/marvell-stock-fell-almost-12-single-day-id-consider-buying-shares-now",
-              "date": "2026-11-24",
-              "desc": "Key PointsMarvell shares hadn't closed as low as Nov. 20's $122.28 since April.",
-              "publisher": "The Motley Fool",
-              "tier1": false,
-              "direct": false,
-              "tickers": [
-                "MRVL",
-                "MRVL",
-                "LITE"
-              ]
             }
           ],
-          "directCount": 3,
+          "directCount": 0,
           "total": 5,
           "note": "Nasdaq RSS · <nasdaq:tickers> 3개 이하만. 제목에 종목명이 없는 항목은 동종업계 언급일 수 있어 \"관련\"으로 표시합니다. 발행처가 Zacks·Motley Fool 등 애그리게이터일 수 있으니 원문 링크로 확인하세요."
         },
@@ -48993,8 +48945,19 @@ window.TEAM2_DATA = {
           }
         ],
         "krReports": {
-          "total": 11,
+          "total": 12,
           "reports": [
+            {
+              "title": "[루멘텀 홀딩스 (NAS:LITE)] 실적보다 딜, 딜보다 멀티플",
+              "broker": "키움증권",
+              "analyst": "박기현",
+              "date": "2026-11-30",
+              "summary": "- FY1Q27 매출 +137% YoY, 2Q 매출 가이던스도 +27% QoQ 제시- MRVL 4.5주 교환 가치 대비 19% 할인 거래 중, 딜 성사 시 +23% 업사이드 보유- 광통신 피어 FY27E PER 석 달 새 43% 축소, 실적보다는 멀티플이 주가를 좌우",
+              "pages": "7",
+              "secureId": "eqmxcqqzimkiqqlgcgxegce",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmxcqqzimkiqqlgcgxegce.pdf",
+              "opinion": null
+            },
             {
               "title": "[루멘텀 홀딩스 (NAS:LITE)] 부정할 수 없는 CPO 핵심 기업",
               "broker": "신한투자증권",
@@ -49002,8 +48965,8 @@ window.TEAM2_DATA = {
               "date": "2026-11-17",
               "summary": "- FY1Q27 매출액 12.6억달러, 영업이익률 42.3% 기록. 데이터센터 투자 확대로 전 제품군 초과수 EML은 매분기 역대 최고 출하량(Q)와 믹스(P) 개선.- 11/2 마벨과 합병 발표, 28년 상반기 중 합병 완료 예상. Scale-out 대비 10배 큰 Scale-up(CPO) 시장에 공동 대응 목적. 연간 10억달러 이상 비용 절감으로 매출총이익률과 영업이익률 개선 기대- AI 투자 심리 악화와 합병 불확실성으로 28년 예상 PER 15배까지 하락. 견조한 실적과 광학 시장 확대 감안하면 추가적인 주가 하방은 제한적. 다만 상방도 마벨 주가에 달려있음. 상반기 합병 완료 시점까지 합병비율(루멘텀 1주당 마벨 4.5주)에 연동돼 거래될 전망",
               "pages": "2",
-              "secureId": "eqmklqclmilxqexgcgxeeic",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmklqclmilxqexgcgxeeic.pdf",
+              "secureId": "eqmklqclmilxqexgcgxegce",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmklqclmilxqexgcgxegce.pdf",
               "opinion": null
             },
             {
@@ -49013,8 +48976,8 @@ window.TEAM2_DATA = {
               "date": "2026-11-04",
               "summary": "- 28년 상반기 합병 완료까지 마벨 주가와 연동되겠으나 단기 급락은 과도- 11/2 마벨의 루멘텀 인수 발표. 루멘텀 1주당 마벨 4.5주를 지급하는 형 태. 관련 루머가 확산되기 전 주가 기준(10/28 마벨 252달러, 루멘텀 914 달러) 대비 약 24% 프리미엄. 계약이 완료되면 합병 법인의 주주구성은 기존 마벨 주주 67%, 기존 루멘텀 주주 33%일 전망- 애널리스트들이 ‘양 사 간 시너지’와 ‘왜 지금인가’를 집중적으로 질문했으 나 ‘중장기 시장 전망이 밝다’ 외 새롭게 내놓은 설명은 없었음",
               "pages": "6",
-              "secureId": "eqmiqkxkeziqleegcgxeeic",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmiqkxkeziqleegcgxeeic.pdf",
+              "secureId": "eqmiqkxkeziqleegcgxegce",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmiqkxkeziqleegcgxegce.pdf",
               "opinion": null
             },
             {
@@ -49024,8 +48987,8 @@ window.TEAM2_DATA = {
               "date": "2026-08-28",
               "summary": "- 광통신 수요 확대에 13분기 만에 흑자전환, 2분기 매출 10.6억달러로 109% 증가- CY3Q26 매출 가이던스 12.5억달러 제시, 800G·1.6T·레이저·OCS 확대로 중기 목표 조기 달성- CPO·OCS 확대와 중국산 트랜시버 규제 가능성에 스케일업 네트워크 수혜 지속 전망",
               "pages": "2",
-              "secureId": "eqlqlqzqgclgezegcgxeeic",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlqlqzqgclgezegcgxeeic.pdf",
+              "secureId": "eqlqlqzqgclgezegcgxegce",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlqlqzqgclgezegcgxegce.pdf",
               "opinion": null
             },
             {
@@ -49035,8 +48998,8 @@ window.TEAM2_DATA = {
               "date": "2026-08-18",
               "summary": "- 4Q GPM 50% 조기 돌파 및 1Q 가이던스 상향으로 이익 체력 입증- 심화된 레이저 공급 부족 속 NPO 가세로 스케일업 성장축 다변화- OCS 양산 가속 및 이익 추정치 상향에 따른 밸류에이션 매력 부각",
               "pages": "9",
-              "secureId": "eqlqcmgiexkeiiqgcgxeeic",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlqcmgiexkeiiqgcgxeeic.pdf",
+              "secureId": "eqlqcmgiexkeiiqgcgxegce",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlqcmgiexkeiiqgcgxegce.pdf",
               "opinion": null
             },
             {
@@ -49046,8 +49009,8 @@ window.TEAM2_DATA = {
               "date": "2026-08-13",
               "summary": "- 지난 분기부터 영업이익 서프라이즈 강도 낮아졌지만 여전히 고성장 기업. 다음 분기 가이던스로 매출액 12.25~12.75억달러(중앙값 기준 매출액 성 장률 +134%YoY, +24%QoQ), 영업이익률 39.5~40.5%(+21.3%pYoY, +3.4%QoQ) 제시- 4분기 Non-GAPP 매출액과 EPS(주당순이익)은 각각(이하 YoY) 10.1억달 러(+110%), 3.23달러(+267%)로 컨센서스를 2%, 9% 상회. 28년까지 신규 팹(Greensboro) 오픈 없음에도 기존 팹 공정 개선, 제품 믹스 개선, 가격 재조정 등 통해 매출액 및 수익성 개선. 매출총이익률 50.4% 달성- 1) Component(+103%YoY, +22%QoQ): 전 제품군 초과수요 지속. 펌프 레이저(+80%) 시장점유율 70~80%, 향후 생산량 4배로 늘리지만 사실상 매진 상태. EML 수요-공급 불균형 20% 이상. CW 레이저는 다이 크기 줄여 EML과 수익성 격차 좁힘. CPO/NPO는 27년 중반부터 램프업",
               "pages": "5",
-              "secureId": "eqlxzlemmecxkikgcgxeeic",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlxzlemmecxkikgcgxeeic.pdf",
+              "secureId": "eqlxzlemmecxkikgcgxegce",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlxzlemmecxkikgcgxegce.pdf",
               "opinion": null
             },
             {
@@ -49057,8 +49020,8 @@ window.TEAM2_DATA = {
               "date": "2026-08-12",
               "summary": "- 매출액 10.1억 달러(YoY +109.3%), 영업이익 3.7억 달러(YoY +410.1%), 조정 EPS 3.23 달러(YoY +267%)로 각각 예상치 1.7%, 5%, 8.9% 상회- 첫 ELS 모듈 구매 주문을 수주했으며, 인도 시점은 CY 2027 하반기. ASP는 투입 레이저 대비 유의미하게 높은 반면, GPM은 전사 평균을 상회하지만 레이저 칩 대비 낮은 수준. 회사는 마진 일부를 포기하고 매출 성장을 확보했다고 설명- 실적과 가이던스가 예상치를 상회했음에도 높아진 시장 기대치가 추가 상승을 제한해 시간 외 +2.5%",
               "pages": "1",
-              "secureId": "eqlxzeemelmeleggcgxeeic",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlxzeemelmeleggcgxeeic.pdf",
+              "secureId": "eqlxzeemelmeleggcgxegce",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlxzeemelmeleggcgxegce.pdf",
               "opinion": null
             },
             {
@@ -49068,8 +49031,8 @@ window.TEAM2_DATA = {
               "date": "2026-05-21",
               "summary": "- AI 데이터센터 네트워크 확장의 공통분모는 결국 광원. Scale Out에서는 EML·CW 레이저, Scale Up CPO에서는 초고출력 레이저·외부광원, Scale Across에서는 협선폭 레이저·펌프레이저가 필요함.  광 수요가 특정 제품 하나에 머무는 것이 아니라, AI 클러스터의 모든 확장축에서 고성능 광원 수 요로 재구성되는 국면. 루멘텀은 이 세 영역 모두에 노출된 대표 광원 업체- 핵심은 단순 수요 증가가 아니라 공급자 우위임. 루멘텀은 AI 데이터센터향 InP 광채널 수요가 EML·CW·초고출력 레이저를 중심으로 구조적으로 성 장할 것으로 제시하고 있으며, EML 출하량은 FY20~FY26E 기간 8배 이상 증가, 2026년 말 생산능력도 전년 말 대비 50% 이상 확대될 전망임. 그럼 에도 회사는 EML 수요 대비 공급 부족이 30% 이상이라고 언급함. 즉 광 원 병목은 동사의 가격 협상력과 캐파 배분권을 동시에 강화하는 요인임- CPO는 루멘텀의 다음 성장축임. Scale-Out CPO에서는 2027년 수억 달러 규모의 초고출력 레이저 매출이 기대되고, 외부광원 모듈까지 확장할 경우 기회는 레이저 칩 단독 대비 약 2배로 확대될 수 있다고 제시함. Scale-Up CPO는 구리 연결 한계를 광으로 대체하는 더 큰 시장이며, 회사는 첫 출하 시점을 2027년 말로 제시함. 엔비디아의 직접 투자는 이 흐름을 상징적으 로 보여주는 이벤트로, 광원이 단순 조달 부품이 아니라 AI 시스템 램프업 속도를 좌우하는 전략 자산으로 격상됐음을 의미함",
               "pages": "3",
-              "secureId": "eqqmiggxzlgiglxgcgxeeic",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqqmiggxzlgiglxgcgxeeic.pdf",
+              "secureId": "eqqmiggxzlgiglxgcgxegce",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqqmiggxzlgiglxgcgxegce.pdf",
               "opinion": null
             },
             {
@@ -49079,8 +49042,8 @@ window.TEAM2_DATA = {
               "date": "2026-05-08",
               "summary": "- AI 수요 폭발과 30% 이상의 공급 부족이 견인하는 역대급 실적 성장세- 1.6T·OCS·CPO 기술 선점 및 제조 효율화를 통한 가파른 영업마진 확장- 압도적 EPS 성장과 대규모 자금력을 바탕으로 한 밸류에이션 리레이팅 가시성",
               "pages": "4",
-              "secureId": "eqqlgelleqzklgigcgxeeic",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqqlgelleqzklgigcgxeeic.pdf",
+              "secureId": "eqqlgelleqzklgigcgxegce",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqqlgelleqzklgigcgxegce.pdf",
               "opinion": null
             },
             {
@@ -49090,19 +49053,8 @@ window.TEAM2_DATA = {
               "date": "2026-05-07",
               "summary": "- 3분기 Non-GAPP 매출액과 EPS(주당순이익)은 각각(이하 YoY) 8.08억달 러(+90%), 2.37달러(+316%)로 컨센서스에 부합- 1) Component(+77%): Scale-across 제품군이 전사 매출총이익률/영업이 익률 상승을 이끄는 핵심 축으로 새롭게 부각. 펌프 레이저, 협대역 레일 저 어셈블리는 각각 전년대비 80%, 120% 초고성장. EML도 사상 최대 매 출 기록. 공급 확대에도 불구하고 수급 불균형은 이전 분기 25~30%에서 30% 이상으로 추가 악화. Scale-out CPO는 12월부터 수익화- 2) System(+121%): 트랜시버 매출액 전분기대비 40% 이상 성장. OCS(광 학 스위치) 역시 공급 제약 상태. CSP 세 곳이 주문 확대하고 있으며, 기 존 수 억달러 규모 수주 확보에 이어 유사한 규모의 추가 수주 임박",
               "pages": "5",
-              "secureId": "eqqleclqzqeigkkgcgxeeic",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqqleclqzqeigkkgcgxeeic.pdf",
-              "opinion": null
-            },
-            {
-              "title": "[루멘텀 홀딩스 (NAS:LITE)] 행복한 비명",
-              "broker": "신한투자증권",
-              "analyst": "김아람",
-              "date": "2026-02-05",
-              "summary": "- 다음 분기 가이던스로 매출액 8.1억달러(중간값 기준 +85%YoY, vs. 기존 컨센서스 7.1억달러), 영업이익률 30~31%(+5.3%pQoQ, 컨센서스 22%) 제시. 전 제품군 초호황 및 공급 부족 상황. AI CapEx 줄지 않는 이상 계 속해서 실적 눈높이 높여갈 회사!- 2분기 매출액과 EPS(주당순이익)은 각각(이하 YoY) 6.65억달러(+65.5%), 1.67달러(흑자전환)로 컨센서스를 2%, 18% 상회. 지난 분기 사업부문을 Component와 System로 재분류. Component에는 EML, DCI 컴포넌트 등 광학부품이, System에는 광트랜시버, OCS, CPO, 산업용 레이저 등이 포함- 1) Component(+68%): EML은 역대 최고 출하량(Q)과 믹스 개선(P) 동 반. 전분기대비 공급을 20% 늘렸음에도 수급 불균형이 25~30%에서 소폭 더 악화. 27년말까지 추가적으로 20% 증설 예정이나 장기공급계약으로 사 실상 물량 완판. 고마진 200G EML 매출 비중 5% → 연말 25% 예상",
-              "pages": "4",
-              "secureId": "eqqcgzilzzkxiecgcgxeeic",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqqcgzilzzkxiecgcgxeeic.pdf",
+              "secureId": "eqqleclqzqeigkkgcgxegce",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqqleclqzqeigkkgcgxegce.pdf",
               "opinion": null
             }
           ],
@@ -49169,20 +49121,20 @@ window.TEAM2_DATA = {
       ],
       "kis": {
         "ticker": "LITE",
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "source": "한국투자증권 Open API",
-        "per": 6.54,
-        "pbr": 10.2,
+        "per": 6.99,
+        "pbr": 10.91,
         "eps": 78.74,
         "bps": 50.47,
         "shares": 90700000,
-        "marketCapM": 46677,
+        "marketCapM": 49952,
         "high52": 1143,
         "high52Date": "2026-10-09",
         "low52": 288.5,
         "low52Date": "2025-12-03",
-        "last": 514.63,
-        "prevClose": 476.58,
+        "last": 550.74,
+        "prevClose": 514.63,
         "nameKo": "루멘텀 홀딩스",
         "nameEn": "LUMENTUM HLDGS INC",
         "listedOn": null,
@@ -49192,55 +49144,55 @@ window.TEAM2_DATA = {
       "estimates": {
         "ticker": "LITE",
         "url": "https://finance.yahoo.com/quote/LITE/analysis/",
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "source": "Yahoo Finance",
         "periods": [
           {
             "period": "0q",
             "endDate": "2026-12-31",
-            "eps": 5.98,
-            "epsLow": 5.15,
+            "eps": 6.03,
+            "epsLow": 5.56,
             "epsHigh": 6.18,
             "epsYearAgo": 1.67,
-            "epsAnalysts": 19,
-            "epsGrowth": 257.9,
+            "epsAnalysts": 18,
+            "epsGrowth": 261.3,
             "epsCur": "USD",
-            "rev": 1587085260,
-            "revAnalysts": 18,
+            "rev": 1602790450,
+            "revAnalysts": 16,
             "revYearAgo": 665500000,
-            "revGrowth": 138.5,
+            "revGrowth": 140.8,
             "revCur": "USD"
           },
           {
             "period": "+1q",
             "endDate": "2027-03-31",
             "eps": 6.82,
-            "epsLow": 6.12,
+            "epsLow": 6.1,
             "epsHigh": 7.51,
             "epsYearAgo": 2.37,
             "epsAnalysts": 18,
             "epsGrowth": 187.9,
             "epsCur": "USD",
-            "rev": 1796737300,
-            "revAnalysts": 17,
+            "rev": 1794396290,
+            "revAnalysts": 16,
             "revYearAgo": 808400000,
-            "revGrowth": 122.3,
+            "revGrowth": 122,
             "revCur": "USD"
           },
           {
             "period": "0y",
             "endDate": "2027-06-30",
-            "eps": 24.94,
+            "eps": 25.04,
             "epsLow": 21.2,
             "epsHigh": 27.08,
             "epsYearAgo": 8.67,
-            "epsAnalysts": 21,
-            "epsGrowth": 187.7,
+            "epsAnalysts": 20,
+            "epsGrowth": 188.8,
             "epsCur": "USD",
-            "rev": 6640178650,
-            "revAnalysts": 22,
+            "rev": 6643417510,
+            "revAnalysts": 20,
             "revYearAgo": 3014000000,
-            "revGrowth": 120.3,
+            "revGrowth": 120.4,
             "revCur": "USD"
           },
           {
@@ -49249,14 +49201,14 @@ window.TEAM2_DATA = {
             "eps": 40,
             "epsLow": 32.03,
             "epsHigh": 46.31,
-            "epsYearAgo": 24.94,
+            "epsYearAgo": 25.04,
             "epsAnalysts": 22,
-            "epsGrowth": 60.4,
+            "epsGrowth": 59.8,
             "epsCur": "USD",
             "rev": 10525471320,
             "revAnalysts": 21,
-            "revYearAgo": 6640178650,
-            "revGrowth": 58.5,
+            "revYearAgo": 6643417510,
+            "revGrowth": 58.4,
             "revCur": "USD"
           }
         ],
@@ -49265,11 +49217,11 @@ window.TEAM2_DATA = {
             "period": "0q",
             "endDate": "2026-12-31",
             "cur": "USD",
-            "now": 5.98,
-            "d7": 0,
-            "d30": 18.7,
-            "d90": 19.2,
-            "ago90": 5.01,
+            "now": 6.03,
+            "d7": 0.9,
+            "d30": 18.9,
+            "d90": 20.2,
+            "ago90": 5.02,
             "up7": 14,
             "up30": 14,
             "down7": 0,
@@ -49281,9 +49233,9 @@ window.TEAM2_DATA = {
             "cur": "USD",
             "now": 6.82,
             "d7": 0,
-            "d30": 17.5,
-            "d90": 18,
-            "ago90": 5.78,
+            "d30": 15.9,
+            "d90": 17.7,
+            "ago90": 5.8,
             "up7": 14,
             "up30": 14,
             "down7": 0,
@@ -49293,11 +49245,11 @@ window.TEAM2_DATA = {
             "period": "0y",
             "endDate": "2027-06-30",
             "cur": "USD",
-            "now": 24.94,
-            "d7": 0,
-            "d30": 14.5,
-            "d90": 15.3,
-            "ago90": 21.62,
+            "now": 25.04,
+            "d7": 0.4,
+            "d30": 14.8,
+            "d90": 15.7,
+            "ago90": 21.64,
             "up7": 17,
             "up30": 16,
             "down7": 0,
@@ -49309,9 +49261,9 @@ window.TEAM2_DATA = {
             "cur": "USD",
             "now": 40,
             "d7": -0.3,
-            "d30": 11.4,
-            "d90": 21.2,
-            "ago90": 33.01,
+            "d30": 12,
+            "d90": 20.1,
+            "ago90": 33.3,
             "up7": 15,
             "up30": 12,
             "down7": 0,
@@ -49352,10 +49304,10 @@ window.TEAM2_DATA = {
         "ratings": {
           "upgrades": 0,
           "downgrades": 1,
-          "initiations": 3,
+          "initiations": 2,
           "ptRaised": 4,
           "ptLowered": 7,
-          "total": 16,
+          "total": 15,
           "recent": [
             {
               "date": "2026-11-17",
@@ -49468,14 +49420,14 @@ window.TEAM2_DATA = {
       "setup": {
         "state": "pre",
         "grade": "C",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "pivot": 1143,
-        "stop": 1092.47,
-        "adrPct": 9.82,
-        "distToPivotPct": -54.98,
-        "distToPivotAdr": -5.6,
-        "riskPerSharePct": 4.42,
-        "extensionAdr": -0.25,
+        "stop": 1090.42,
+        "adrPct": 9.55,
+        "distToPivotPct": -51.82,
+        "distToPivotAdr": -5.43,
+        "riskPerSharePct": 4.6,
+        "extensionAdr": 0.53,
         "breakDate": null,
         "metrics": {
           "baseBars": 40,
@@ -49483,11 +49435,11 @@ window.TEAM2_DATA = {
           "depthPct": 62.4,
           "priorMovePct": 92.2,
           "higherLows": 0,
-          "contraction": 0.69,
-          "closeRange10Adr": 2.7,
-          "surf10": -0.25,
-          "surf20": -1.3,
-          "slope20": -13.37,
+          "contraction": 0.67,
+          "closeRange10Adr": 1.9,
+          "surf10": 0.53,
+          "surf20": -0.29,
+          "slope20": -13.62,
           "baseLow": 430.24,
           "lastSwingLow": 506.69
         },
@@ -49496,9 +49448,9 @@ window.TEAM2_DATA = {
           "베이스 8주",
           "✗ 깊이 62.4%",
           "✗ 저점 상승 0회",
-          "진폭 0.69배 · 10일 종가폭 2.7 ADR",
-          "✗ 10일선 -0.2 ADR · 20일선 -1.3 ADR",
-          "✗ 20일선 기울기 -13.37%"
+          "진폭 0.67배 · 10일 종가폭 1.9 ADR",
+          "✗ 10일선 +0.5 ADR · 20일선 -0.3 ADR",
+          "✗ 20일선 기울기 -13.62%"
         ]
       },
       "checks": {
@@ -49516,22 +49468,22 @@ window.TEAM2_DATA = {
           {
             "item": "저점 높아짐",
             "status": "미충족",
-            "evidence": "저점 상승 0회 · 진폭 0.69배(1 미만이면 좁아짐)"
+            "evidence": "저점 상승 0회 · 진폭 0.67배(1 미만이면 좁아짐)"
           },
           {
             "item": "깊이",
             "status": "미충족",
-            "evidence": "베이스 깊이 62.4% · ADR 9.82%의 6.4배 · 선행 상승의 절반 46%"
+            "evidence": "베이스 깊이 62.4% · ADR 9.55%의 6.5배 · 선행 상승의 절반 46%"
           },
           {
             "item": "이평선 위",
             "status": "미충족",
-            "evidence": "종가 514.63 · 20일선 580.34 · 50일선 796.77 — 50일선 아래(원문: 사지 않음)"
+            "evidence": "종가 550.74 · 20일선 565.84 · 50일선 789.17 — 50일선 아래(원문: 사지 않음)"
           },
           {
             "item": "거래량 마름",
             "status": "미충족",
-            "evidence": "최근 5일 거래량 = 20일 평균의 0.82배 (보통) · 기준 0.7 이하"
+            "evidence": "최근 5일 거래량 = 20일 평균의 0.83배 (보통) · 기준 0.7 이하"
           },
           {
             "item": "돌파 거래량",
@@ -49541,17 +49493,17 @@ window.TEAM2_DATA = {
           {
             "item": "피벗 거리",
             "status": "미충족",
-            "evidence": "피벗 1143까지 -54.98% (-5.6 ADR) · 기준 1 ADR 이내"
+            "evidence": "피벗 1143까지 -51.82% (-5.43 ADR) · 기준 1 ADR 이내"
           },
           {
             "item": "손절 폭",
             "status": "충족",
-            "evidence": "예비 손절 폭 4.42% · ADR 9.82%"
+            "evidence": "예비 손절 폭 4.6% · ADR 9.55%"
           },
           {
             "item": "10일선 이격",
             "status": "충족",
-            "evidence": "10일선 위 -0.2 ADR · 기준 2 ADR 이하"
+            "evidence": "10일선 위 0.5 ADR · 기준 2 ADR 이하"
           },
           {
             "item": "시장",
@@ -49578,7 +49530,7 @@ window.TEAM2_DATA = {
           {
             "item": "S 수급",
             "status": "미충족",
-            "evidence": "최근 5일 거래량 0.82배(20일 평균 대비) · 오늘 거래대금 0.36배(상승일) · 상장주식 91M주(한국투자증권) · 유통주식은 확인 불가"
+            "evidence": "최근 5일 거래량 0.83배(20일 평균 대비) · 오늘 거래대금 0.36배(상승일) · 상장주식 91M주(한국투자증권) · 유통주식은 확인 불가"
           },
           {
             "item": "L 주도주",
@@ -49663,7 +49615,7 @@ window.TEAM2_DATA = {
       "epsNy": 59.82,
       "bbCenterBrk5d": false,
       "newHigh52": false,
-      "apiCalled": true,
+      "apiCalled": false,
       "siteRankPct6": 94.5,
       "fs": {
         "sale": [
@@ -49693,9 +49645,9 @@ window.TEAM2_DATA = {
         "m3": 0,
         "m6": 0
       },
-      "ma150Slope": 0.45,
+      "ma150Slope": 0.2,
       "ta": {
-        "price": 509.66,
+        "price": 563.59,
         "resistance": 568.31,
         "support": 449.28,
         "contraction": 0.82,
@@ -49726,7 +49678,7 @@ window.TEAM2_DATA = {
       "nameKo": "시게이트 테크놀로지 홀딩스",
       "nameEn": "SEAGATE TECHNOLOGY HOLDINGS PLC",
       "detail": {
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "nameKo": "시게이트 테크놀로지 홀딩스",
         "nameEn": "SEAGATE TECHNOLOGY HOLDINGS PLC",
         "infomaxCode": "NAS:STX",
@@ -49823,38 +49775,10 @@ window.TEAM2_DATA = {
                 "STX",
                 "AGYS"
               ]
-            },
-            {
-              "title": "SNDK's Data Center Revenues Gain Momentum on AI Demand: What's Ahead?",
-              "url": "https://www.nasdaq.com/articles/sndks-data-center-revenues-gain-momentum-ai-demand-whats-ahead",
-              "date": "2026-11-24",
-              "desc": "SanDisk's data center revenues skyrocket as AI inference fuels demand for high-capacity flash storage.",
-              "publisher": "Zacks",
-              "tier1": false,
-              "direct": false,
-              "tickers": [
-                "SNDK",
-                "STX",
-                "MU"
-              ]
-            },
-            {
-              "title": "NetApp's Q2 Revenue Outlook Signals 23% Growth: Can It Deliver?",
-              "url": "https://www.nasdaq.com/articles/netapps-q2-revenue-outlook-signals-23-growth-can-it-deliver",
-              "date": "2026-11-24",
-              "desc": "NTAP eyes 23% revenue growth in fiscal Q2, fueled by accelerating AI demand, all-flash storage momentum and expanding cloud modernization opportunities.",
-              "publisher": "Zacks",
-              "tier1": false,
-              "direct": false,
-              "tickers": [
-                "NTAP",
-                "STX",
-                "HPE"
-              ]
             }
           ],
           "directCount": 1,
-          "total": 3,
+          "total": 1,
           "note": "Nasdaq RSS · <nasdaq:tickers> 3개 이하만. 제목에 종목명이 없는 항목은 동종업계 언급일 수 있어 \"관련\"으로 표시합니다. 발행처가 Zacks·Motley Fool 등 애그리게이터일 수 있으니 원문 링크로 확인하세요."
         },
         "filings": [
@@ -49971,8 +49895,8 @@ window.TEAM2_DATA = {
               "date": "2026-10-28",
               "summary": "- 출하량 부진에도 긍정적 투자 판단 유지- FY 1Q27 실적: 가격 상승과 고용량 제품 확대에 사상 최고 수익성- FY 2Q27 가이던스: 매출· EPS 예상 상회, 추가적인 이익률 개선 전망",
               "pages": "7",
-              "secureId": "eqmiggelxicgqkqgcgxeeic",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmiggelxicgqkqgcgxeeic.pdf",
+              "secureId": "eqmiggelxicgqkqgcgxegce",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmiggelxicgqkqgcgxegce.pdf",
               "opinion": null
             },
             {
@@ -49982,8 +49906,8 @@ window.TEAM2_DATA = {
               "date": "2026-07-30",
               "summary": "- 데이터센터 내 스토리지의 중요성은 지속적으로 상승하는 추세. 클로드 Fable/Opus 5, 오픈 AI GPT 5.6, Kimi K3 등 모델의 고도화와 출시 주기 단축으로 인해 학습 데이터와 체크포인트가 빠르게 누적되고 있음. Agent AI의 멀티 스탭 워크로드 역시 컨텍스트 누적을 통해 스토리지 부담을 가 중. 이에 주요 CSP들은 SSD와 HDD를 함께 활용하는 계층형 스토리지 구 조로 대응 중이며, 용량 대비 가격 경쟁력이 높은 HDD의 수요도 견조하게 유지되는 상황- 데이터센터 고용량 스토리지 수요 호조로 HDD 엑사바이트 출하량은 전년 비 34% 증가했으며 Nearline HDD가 성장을 견인. 또한 공급 업체의 보수 적 증설 기조로 타이트한 수급 환경이 이어지며 FY4Q26 TB 당 ASP는 전 년비 10.7% 수준 재차 상승한 것으로 추정.- 이에 반해 TB 당 매출원가는 지속적으로 하락. 씨게이트는 공격적인 HAMR 전환을 통해 출하량의 40%를 HAMR 기반 HDD로 전환했으며, CY2026 말까지 50% 이상으로 확대할 계획. HAMR은 유사한 수준의 BOM으로 플래터당 용량을 3TB 이상으로 높일 수 있어 수익성 개선에 긍 정적",
               "pages": "5",
-              "secureId": "eqlzixxzmzqmmxegcgxeeic",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlzixxzmzqmmxegcgxeeic.pdf",
+              "secureId": "eqlzixxzmzqmmxegcgxegce",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlzixxzmzqmmxegcgxegce.pdf",
               "opinion": null
             },
             {
@@ -49993,8 +49917,8 @@ window.TEAM2_DATA = {
               "date": "2026-07-29",
               "summary": "- HDD 업황의 타이트한 수급과 HAMR 기술 상용화로 FY27 이익 추정치 상향 기대. AI 인프라 투심 회복 시 공급부족 프리미엄 재부각 전망- FY4Q26 매출액 36.3억달러(YoY+48.5%, 이하 전년대비), 영업이익 16.2 억달러(+152.9%, OPM 44.6%)로 컨센서스를 각각 4%, 10.7% 상회. 총 출하용량 218EB(+33.7%), 니어라인 출하량은 195EB(+42.3%) 기록. 평균 가격/TB은 전년대비 10.3% 증가해 매출총이익률 52.7%(+14.8%p) 달성. 데이터센터향 매출이 29.3억달러(+57.1%)로 전체 비중의 81.2% 차지. HAMR 전환에 따른 원가/TB 하락으로 출하량 대비 매출 증가세 재확인- FY1Q27 가이던스는 중간값 기준 매출액 41억달러, OPM 50%, EPS 7.3달 러로 제시. 니어라인 EB 공급은 CY27에서 CY28까지 대부분 배정 완료. 유닛 공급능력 증설을 제한해 가격/EB도 전년대비 20% 안판의 상승 전망",
               "pages": "5",
-              "secureId": "eqlziczkmqcekiggcgxeeic",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlziczkmqcekiggcgxeeic.pdf",
+              "secureId": "eqlziczkmqcekiggcgxegce",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlziczkmqcekiggcgxegce.pdf",
               "opinion": null
             },
             {
@@ -50004,8 +49928,8 @@ window.TEAM2_DATA = {
               "date": "2026-07-29",
               "summary": "- 매출액 36.3억 달러(YoY +48.5%), 영업이익 16.2억 달러(YoY +153%), 조정 EPS 5.71 달러(YoY +120.5%)로 각각 예상치 3.9%, 10.7%. 12.3% 상회.- 분기 배당금 주당 0.74달러로 유지. FY 2026 연간 주주환원액 8.1억 달러- 예상치를 상회하는 실적과 가이던스로 시간외메서 6.6% 상승 마감",
               "pages": "1",
-              "secureId": "eqlzicimgicqzgcgcgxeeic",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlzicimgicqzgcgcgxeeic.pdf",
+              "secureId": "eqlzicimgicqzgcgcgxegce",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlzicimgicqzgcgcgxegce.pdf",
               "opinion": null
             },
             {
@@ -50015,8 +49939,8 @@ window.TEAM2_DATA = {
               "date": "2026-06-24",
               "summary": "- YTD  주가수익률 +297.3%, 12MF PER 52배에도 업사이드 여력 존재. HDD 업황의 구조적 개선과 HAMR 기술 선도로 추정치 상향 지속 전망- FY3Q26 매출액 31.1억달러(YoY+44.1%, 이하 전년대비), 영업이익 11.7 억달러(+130.2%, OPM 37.5%)로 컨센서스를 각각 5.4%, 13.4% 상회- FY4Q26 가이던스는 중간값 기준 매출액 34.5억달러, OPM 낮은 40%대, EPS 5.0달러로 제시. FY27 주문생산 계약이 믹스, 가격, 물량 측면에서 이 미 확정돼 분기별로 추가 개선 가능성 시사. CY28 전략적 논의도 진행 중",
               "pages": "4",
-              "secureId": "eqlggzmlliiqmilgcgxeeic",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlggzmlliiqmilgcgxeeic.pdf",
+              "secureId": "eqlggzmlliiqmilgcgxegce",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlggzmlliiqmilgcgxegce.pdf",
               "opinion": null
             }
           ],
@@ -50083,20 +50007,20 @@ window.TEAM2_DATA = {
       ],
       "kis": {
         "ticker": "STX",
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "source": "한국투자증권 Open API",
-        "per": 26.77,
-        "pbr": 33.91,
+        "per": 29.61,
+        "pbr": 37.49,
         "eps": 19.04,
         "bps": 15.03,
         "shares": 229561000,
-        "marketCapM": 116998,
+        "marketCapM": 129378,
         "high52": 1143.2671,
         "high52Date": "2026-06-18",
         "low52": 249.4962,
         "low52Date": "2025-12-03",
-        "last": 509.66,
-        "prevClose": 472.33,
+        "last": 563.59,
+        "prevClose": 509.66,
         "nameKo": "시게이트 테크놀로지 홀딩스",
         "nameEn": "SEAGATE TECHNOLOGY HOLDINGS PLC",
         "listedOn": null,
@@ -50106,7 +50030,7 @@ window.TEAM2_DATA = {
       "estimates": {
         "ticker": "STX",
         "url": "https://finance.yahoo.com/quote/STX/analysis/",
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "source": "Yahoo Finance",
         "periods": [
           {
@@ -50151,7 +50075,7 @@ window.TEAM2_DATA = {
             "epsAnalysts": 22,
             "epsGrowth": 158.3,
             "epsCur": "USD",
-            "rev": 20292187900,
+            "rev": 20290235520,
             "revAnalysts": 21,
             "revYearAgo": 12195000000,
             "revGrowth": 66.4,
@@ -50160,17 +50084,17 @@ window.TEAM2_DATA = {
           {
             "period": "+1y",
             "endDate": "2028-06-30",
-            "eps": 64.33,
+            "eps": 64.19,
             "epsLow": 46.1,
             "epsHigh": 81.93,
             "epsYearAgo": 40.25,
             "epsAnalysts": 21,
-            "epsGrowth": 59.8,
+            "epsGrowth": 59.5,
             "epsCur": "USD",
-            "rev": 28130601430,
+            "rev": 28082553810,
             "revAnalysts": 21,
-            "revYearAgo": 20292187900,
-            "revGrowth": 38.6,
+            "revYearAgo": 20290235520,
+            "revGrowth": 38.4,
             "revCur": "USD"
           }
         ],
@@ -50209,7 +50133,7 @@ window.TEAM2_DATA = {
             "cur": "USD",
             "now": 40.25,
             "d7": 0.7,
-            "d30": 9.4,
+            "d30": -0.2,
             "d90": 12.2,
             "ago90": 35.87,
             "up7": 17,
@@ -50221,10 +50145,10 @@ window.TEAM2_DATA = {
             "period": "+1y",
             "endDate": "2028-06-30",
             "cur": "USD",
-            "now": 64.33,
-            "d7": -1.6,
-            "d30": 12,
-            "d90": 16.2,
+            "now": 64.19,
+            "d7": -1.8,
+            "d30": -2.2,
+            "d90": 15.9,
             "ago90": 55.37,
             "up7": 15,
             "up30": 17,
@@ -50382,37 +50306,37 @@ window.TEAM2_DATA = {
       "setup": {
         "state": "pre",
         "grade": "C",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "pivot": 903,
-        "stop": 861.91,
-        "adrPct": 8.06,
-        "distToPivotPct": -43.56,
-        "distToPivotAdr": -5.4,
-        "riskPerSharePct": 4.55,
-        "extensionAdr": 0.21,
+        "stop": 858.43,
+        "adrPct": 7.91,
+        "distToPivotPct": -37.59,
+        "distToPivotAdr": -4.75,
+        "riskPerSharePct": 4.94,
+        "extensionAdr": 1.32,
         "breakDate": null,
         "metrics": {
-          "baseBars": 39,
-          "baseWeeks": 7.8,
+          "baseBars": 40,
+          "baseWeeks": 8,
           "depthPct": 52.2,
           "priorMovePct": 29.2,
           "higherLows": 0,
           "contraction": 0.82,
-          "closeRange10Adr": 1.7,
-          "surf10": 0.21,
-          "surf20": -0.31,
-          "slope20": -7.93,
+          "closeRange10Adr": 2.4,
+          "surf10": 1.32,
+          "surf20": 1.02,
+          "slope20": -7.22,
           "baseLow": 432.04,
           "lastSwingLow": 449.28
         },
         "reasons": [
           "✗ 선행 상승 +29%",
-          "베이스 7.8주",
+          "베이스 8주",
           "✗ 깊이 52.2%",
           "✗ 저점 상승 0회",
-          "진폭 0.82배 · 10일 종가폭 1.7 ADR",
-          "✗ 10일선 +0.2 ADR · 20일선 -0.3 ADR",
-          "✗ 20일선 기울기 -7.93%"
+          "진폭 0.82배 · 10일 종가폭 2.4 ADR",
+          "10일선 +1.3 ADR · 20일선 +1 ADR",
+          "✗ 20일선 기울기 -7.22%"
         ]
       },
       "checks": {
@@ -50425,7 +50349,7 @@ window.TEAM2_DATA = {
           {
             "item": "횡보 길이",
             "status": "충족",
-            "evidence": "베이스 7.8주 · 기준 2~8주"
+            "evidence": "베이스 8주 · 기준 2~8주"
           },
           {
             "item": "저점 높아짐",
@@ -50435,17 +50359,17 @@ window.TEAM2_DATA = {
           {
             "item": "깊이",
             "status": "미충족",
-            "evidence": "베이스 깊이 52.2% · ADR 8.06%의 6.5배 · 선행 상승의 절반 15%"
+            "evidence": "베이스 깊이 52.2% · ADR 7.91%의 6.6배 · 선행 상승의 절반 15%"
           },
           {
             "item": "이평선 위",
             "status": "미충족",
-            "evidence": "종가 509.66 · 20일선 522.22 · 50일선 680.34 — 50일선 아래(원문: 사지 않음)"
+            "evidence": "종가 563.59 · 20일선 518.17 · 50일선 674.43 — 50일선 아래(원문: 사지 않음)"
           },
           {
             "item": "거래량 마름",
             "status": "미충족",
-            "evidence": "최근 5일 거래량 = 20일 평균의 0.79배 (보통) · 기준 0.7 이하"
+            "evidence": "최근 5일 거래량 = 20일 평균의 0.8배 (보통) · 기준 0.7 이하"
           },
           {
             "item": "돌파 거래량",
@@ -50455,17 +50379,17 @@ window.TEAM2_DATA = {
           {
             "item": "피벗 거리",
             "status": "미충족",
-            "evidence": "피벗 903까지 -43.56% (-5.4 ADR) · 기준 1 ADR 이내"
+            "evidence": "피벗 903까지 -37.59% (-4.75 ADR) · 기준 1 ADR 이내"
           },
           {
             "item": "손절 폭",
             "status": "충족",
-            "evidence": "예비 손절 폭 4.55% · ADR 8.06%"
+            "evidence": "예비 손절 폭 4.94% · ADR 7.91%"
           },
           {
             "item": "10일선 이격",
             "status": "충족",
-            "evidence": "10일선 위 0.2 ADR · 기준 2 ADR 이하"
+            "evidence": "10일선 위 1.3 ADR · 기준 2 ADR 이하"
           },
           {
             "item": "시장",
@@ -50492,7 +50416,7 @@ window.TEAM2_DATA = {
           {
             "item": "S 수급",
             "status": "미충족",
-            "evidence": "최근 5일 거래량 0.79배(20일 평균 대비) · 오늘 거래대금 0.47배(상승일) · 상장주식 230M주(한국투자증권) · 유통주식은 확인 불가"
+            "evidence": "최근 5일 거래량 0.8배(20일 평균 대비) · 오늘 거래대금 0.47배(상승일) · 상장주식 230M주(한국투자증권) · 유통주식은 확인 불가"
           },
           {
             "item": "L 주도주",
@@ -50577,7 +50501,7 @@ window.TEAM2_DATA = {
       "epsNy": 29.09,
       "bbCenterBrk5d": false,
       "newHigh52": false,
-      "apiCalled": true,
+      "apiCalled": false,
       "siteRankPct6": 16.32,
       "fs": {
         "sale": [
@@ -50607,12 +50531,12 @@ window.TEAM2_DATA = {
         "m3": 0,
         "m6": 0
       },
-      "ma150Slope": 2.27,
+      "ma150Slope": 2.1,
       "ta": {
-        "price": 141.78,
-        "resistance": 148.57,
-        "support": 139.5,
-        "contraction": 0.91,
+        "price": 136.86,
+        "resistance": 139.1,
+        "support": 135.65,
+        "contraction": 0.93,
         "trend": "mixed"
       },
       "top2Gaps": {
@@ -50627,7 +50551,7 @@ window.TEAM2_DATA = {
       },
       "ma150SlopeDir": "up",
       "wrs": {
-        "m1": 0.0042,
+        "m1": 0.0043,
         "m3": 0.0148,
         "m6": 0.2128,
         "rankPct6": 36.09,
@@ -50640,7 +50564,7 @@ window.TEAM2_DATA = {
       "nameKo": "쇼피파이",
       "nameEn": "SHOPIFY INC",
       "detail": {
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "nameKo": "쇼피파이",
         "nameEn": "SHOPIFY INC",
         "infomaxCode": "NAS:SHOP",
@@ -50726,6 +50650,32 @@ window.TEAM2_DATA = {
           "ticker": "SHOP",
           "items": [
             {
+              "title": "Should You Buy the Black Friday Dip on Shopify?",
+              "url": "https://www.nasdaq.com/articles/should-you-buy-black-friday-dip-shopify",
+              "date": "2026-11-30",
+              "desc": "Key PointsShopify merchants sold a record $7.6 billion on Black Friday, up 21% year over year, yet the stock fell as much as 7% on Nov. 30.",
+              "publisher": "The Motley Fool",
+              "tier1": false,
+              "direct": true,
+              "tickers": [
+                "SHOP",
+                "SHOP"
+              ]
+            },
+            {
+              "title": "Why Shopify Stock Is Down Today",
+              "url": "https://www.nasdaq.com/articles/why-shopify-stock-down-today",
+              "date": "2026-11-30",
+              "desc": "Key PointsShopify stock fell as investors got their first full trading session to react to the company's Black Friday numbers.",
+              "publisher": "The Motley Fool",
+              "tier1": false,
+              "direct": true,
+              "tickers": [
+                "SHOP",
+                "SHOP"
+              ]
+            },
+            {
               "title": "Is Shopify Stock a Buy After Black Friday Online Sales Jumped 11%?",
               "url": "https://www.nasdaq.com/articles/shopify-stock-buy-after-black-friday-online-sales-jumped-11",
               "date": "2026-11-29",
@@ -50801,32 +50751,6 @@ window.TEAM2_DATA = {
               "direct": true,
               "tickers": [
                 "SHOP",
-                "SHOP"
-              ]
-            },
-            {
-              "title": "Shopify's Global Expansion Gains Pace: Can It Fuel More Growth?",
-              "url": "https://www.nasdaq.com/articles/shopifys-global-expansion-gains-pace-can-it-fuel-more-growth",
-              "date": "2026-11-24",
-              "desc": "SHOP's international expansion is gaining momentum, fueled by robust overseas GMV growth, localized commerce solutions and expanding payment capabilities.",
-              "publisher": "Zacks",
-              "tier1": false,
-              "direct": true,
-              "tickers": [
-                "SHOP",
-                "GDDY",
-                "XYZ"
-              ]
-            },
-            {
-              "title": "Shopify Inc. (SHOP) is Attracting Investor Attention: Here is What You Should Know",
-              "url": "https://www.nasdaq.com/articles/shopify-inc-shop-attracting-investor-attention-here-what-you-should-know-0",
-              "date": "2026-11-23",
-              "desc": "Shopify (SHOP) has received quite a bit of attention from Zacks.com users lately. Therefore, it is wise to be aware of the facts that can impact the stock's prospects.",
-              "publisher": "Zacks",
-              "tier1": false,
-              "direct": true,
-              "tickers": [
                 "SHOP"
               ]
             }
@@ -50945,8 +50869,8 @@ window.TEAM2_DATA = {
               "date": "2026-11-12",
               "summary": "- 온라인 스토어, 통합 판매 채널, POS(Point-of-Sale) 시스템 등을 통해 다양한 규모의 비즈니스를 창업·운영할 수 있도록 지원하는 커머스 인프라 플랫폼- 개인 셀러부터 대기업까지 고객층이 폭넓게 분산. 최근에는 엔터프라이즈·해외·오프라인·B2B 등 상위시장 진출을 통해 성장축을 다변화하는 중. FY3Q26 GMV 1,190억 달러(+29.5% YOY, 환율 제외 +30%). 6개 분기 연속 환율 제외 30% 수준의 성장 유지- 실적 좋은 판매자를 플랫폼에 유치해 함께 성장하는 구조. 쇼피파이에서 시작하면 규모와 무관하게 전 세계 소비자를 대상으로 하는 리테일러가 될 수 있다는 것이 핵심 가치 제안",
               "pages": "1",
-              "secureId": "eqmkkxizielgexigcgxeeic",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmkkxizielgexigcgxeeic.pdf",
+              "secureId": "eqmkkxizielgexigcgxegce",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmkkxizielgexigcgxegce.pdf",
               "opinion": null
             }
           ],
@@ -51013,20 +50937,20 @@ window.TEAM2_DATA = {
       ],
       "kis": {
         "ticker": "SHOP",
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "source": "한국투자증권 Open API",
-        "per": 86.49,
-        "pbr": 14.31,
+        "per": 83.49,
+        "pbr": 13.81,
         "eps": 1.64,
         "bps": 9.91,
         "shares": 1208456900,
-        "marketCapM": 171335,
+        "marketCapM": 165389,
         "high52": 180.88,
         "high52Date": "2026-10-12",
         "low52": 94,
         "low52Date": "2026-05-14",
-        "last": 141.78,
-        "prevClose": 133.4,
+        "last": 136.86,
+        "prevClose": 141.78,
         "nameKo": "쇼피파이",
         "nameEn": "SHOPIFY INC",
         "listedOn": "2025-03-31",
@@ -51036,7 +50960,7 @@ window.TEAM2_DATA = {
       "estimates": {
         "ticker": "SHOP",
         "url": "https://finance.yahoo.com/quote/SHOP/analysis/",
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "source": "Yahoo Finance",
         "periods": [
           {
@@ -51049,7 +50973,7 @@ window.TEAM2_DATA = {
             "epsAnalysts": 33,
             "epsGrowth": 29,
             "epsCur": "USD",
-            "rev": 4818102250,
+            "rev": 4818563610,
             "revAnalysts": 42,
             "revYearAgo": 3672000000,
             "revGrowth": 31.2,
@@ -51065,10 +50989,10 @@ window.TEAM2_DATA = {
             "epsAnalysts": 28,
             "epsGrowth": 26.5,
             "epsCur": "USD",
-            "rev": 4030665720,
+            "rev": 4029755880,
             "revAnalysts": 31,
             "revYearAgo": 3170000000,
-            "revGrowth": 27.2,
+            "revGrowth": 27.1,
             "revCur": "USD"
           },
           {
@@ -51081,7 +51005,7 @@ window.TEAM2_DATA = {
             "epsAnalysts": 40,
             "epsGrowth": 33.3,
             "epsCur": "USD",
-            "rev": 15310855900,
+            "rev": 15311373920,
             "revAnalysts": 48,
             "revYearAgo": 11556000000,
             "revGrowth": 32.5,
@@ -51097,9 +51021,9 @@ window.TEAM2_DATA = {
             "epsAnalysts": 40,
             "epsGrowth": 29.1,
             "epsCur": "USD",
-            "rev": 19363484300,
+            "rev": 19363392280,
             "revAnalysts": 51,
-            "revYearAgo": 15310855900,
+            "revYearAgo": 15311373920,
             "revGrowth": 26.5,
             "revCur": "USD"
           }
@@ -51111,7 +51035,7 @@ window.TEAM2_DATA = {
             "cur": "USD",
             "now": 0.62,
             "d7": 0,
-            "d30": -4.2,
+            "d30": -4.7,
             "d90": -5.2,
             "ago90": 0.65,
             "up7": 5,
@@ -51125,7 +51049,7 @@ window.TEAM2_DATA = {
             "cur": "USD",
             "now": 0.46,
             "d7": 0,
-            "d30": 0.8,
+            "d30": 0.7,
             "d90": 4.3,
             "ago90": 0.44,
             "up7": 7,
@@ -51312,14 +51236,14 @@ window.TEAM2_DATA = {
       "setup": {
         "state": "pre",
         "grade": "C",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "pivot": 180.88,
-        "stop": 172.48,
-        "adrPct": 5.92,
-        "distToPivotPct": -21.62,
-        "distToPivotAdr": -3.65,
-        "riskPerSharePct": 4.64,
-        "extensionAdr": 0.53,
+        "stop": 172.79,
+        "adrPct": 5.91,
+        "distToPivotPct": -24.34,
+        "distToPivotAdr": -4.12,
+        "riskPerSharePct": 4.47,
+        "extensionAdr": 0.06,
         "breakDate": null,
         "metrics": {
           "baseBars": 38,
@@ -51327,11 +51251,11 @@ window.TEAM2_DATA = {
           "depthPct": 32.1,
           "priorMovePct": 62.9,
           "higherLows": 0,
-          "contraction": 0.91,
-          "closeRange10Adr": 2.9,
-          "surf10": 0.53,
-          "surf20": -0.21,
-          "slope20": -5.66,
+          "contraction": 0.93,
+          "closeRange10Adr": 3,
+          "surf10": 0.06,
+          "surf20": -0.7,
+          "slope20": -4.94,
           "baseLow": 122.83,
           "lastSwingLow": 122.83
         },
@@ -51340,9 +51264,9 @@ window.TEAM2_DATA = {
           "베이스 7.6주",
           "✗ 깊이 32.1%",
           "✗ 저점 상승 0회",
-          "✗ 진폭 0.91배 · 10일 종가폭 2.9 ADR",
-          "✗ 10일선 +0.5 ADR · 20일선 -0.2 ADR",
-          "✗ 20일선 기울기 -5.66%"
+          "✗ 진폭 0.93배 · 10일 종가폭 3 ADR",
+          "✗ 10일선 +0.1 ADR · 20일선 -0.7 ADR",
+          "✗ 20일선 기울기 -4.94%"
         ]
       },
       "checks": {
@@ -51360,22 +51284,22 @@ window.TEAM2_DATA = {
           {
             "item": "저점 높아짐",
             "status": "미충족",
-            "evidence": "저점 상승 0회 · 진폭 0.91배(1 미만이면 좁아짐)"
+            "evidence": "저점 상승 0회 · 진폭 0.93배(1 미만이면 좁아짐)"
           },
           {
             "item": "깊이",
             "status": "미충족",
-            "evidence": "베이스 깊이 32.1% · ADR 5.92%의 5.4배 · 선행 상승의 절반 31%"
+            "evidence": "베이스 깊이 32.1% · ADR 5.91%의 5.4배 · 선행 상승의 절반 31%"
           },
           {
             "item": "이평선 위",
             "status": "미충족",
-            "evidence": "종가 141.78 · 20일선 143.52 · 50일선 153.65 — 50일선 아래(원문: 사지 않음)"
+            "evidence": "종가 136.86 · 20일선 142.49 · 50일선 153.82 — 50일선 아래(원문: 사지 않음)"
           },
           {
             "item": "거래량 마름",
             "status": "미충족",
-            "evidence": "최근 5일 거래량 = 20일 평균의 0.95배 (보통) · 기준 0.7 이하"
+            "evidence": "최근 5일 거래량 = 20일 평균의 0.9배 (보통) · 기준 0.7 이하"
           },
           {
             "item": "돌파 거래량",
@@ -51385,17 +51309,17 @@ window.TEAM2_DATA = {
           {
             "item": "피벗 거리",
             "status": "미충족",
-            "evidence": "피벗 180.88까지 -21.62% (-3.65 ADR) · 기준 1 ADR 이내"
+            "evidence": "피벗 180.88까지 -24.34% (-4.12 ADR) · 기준 1 ADR 이내"
           },
           {
             "item": "손절 폭",
             "status": "충족",
-            "evidence": "예비 손절 폭 4.64% · ADR 5.92%"
+            "evidence": "예비 손절 폭 4.47% · ADR 5.91%"
           },
           {
             "item": "10일선 이격",
             "status": "충족",
-            "evidence": "10일선 위 0.5 ADR · 기준 2 ADR 이하"
+            "evidence": "10일선 위 0.1 ADR · 기준 2 ADR 이하"
           },
           {
             "item": "시장",
@@ -51422,7 +51346,7 @@ window.TEAM2_DATA = {
           {
             "item": "S 수급",
             "status": "미충족",
-            "evidence": "최근 5일 거래량 0.95배(20일 평균 대비) · 오늘 거래대금 0.7배(상승일) · 상장주식 1208M주(한국투자증권) · 유통주식은 확인 불가"
+            "evidence": "최근 5일 거래량 0.9배(20일 평균 대비) · 오늘 거래대금 0.7배(상승일) · 상장주식 1208M주(한국투자증권) · 유통주식은 확인 불가"
           },
           {
             "item": "L 주도주",
@@ -51507,7 +51431,7 @@ window.TEAM2_DATA = {
       "epsNy": 37.93,
       "bbCenterBrk5d": false,
       "newHigh52": false,
-      "apiCalled": true,
+      "apiCalled": false,
       "siteRankPct6": 37.51,
       "fs": {
         "sale": [
@@ -51537,12 +51461,12 @@ window.TEAM2_DATA = {
         "m3": 0,
         "m6": 0
       },
-      "ma150Slope": 2.41,
+      "ma150Slope": 2.26,
       "ta": {
-        "price": 174.73,
-        "resistance": 177.48,
+        "price": 182.13,
+        "resistance": 189.82,
         "support": 162.25,
-        "contraction": 1.17,
+        "contraction": 0.98,
         "trend": "mixed"
       },
       "top2Gaps": {
@@ -51570,7 +51494,7 @@ window.TEAM2_DATA = {
       "nameKo": "아리스타 네트웍스",
       "nameEn": "ARISTA NETWORKS INC",
       "detail": {
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "nameKo": "아리스타 네트웍스",
         "nameEn": "ARISTA NETWORKS INC",
         "infomaxCode": "NYS:ANET",
@@ -51656,6 +51580,18 @@ window.TEAM2_DATA = {
           "ticker": "ANET",
           "items": [
             {
+              "title": "Wall Street Analysts See a 43.26% Upside in Arista Networks (ANET): Can the Stock Really Move This High?",
+              "url": "https://www.nasdaq.com/articles/wall-street-analysts-see-4326-upside-arista-networks-anet-can-stock-really-move-high",
+              "date": "2026-11-30",
+              "desc": "The mean of analysts' price targets for Arista Networks (ANET) points to a 43.3% upside in the stock. While this highly sought-after metric has not proven reasonably effective, strong agreement among analysts in raising earnings estimates does indicate an upside in the stock.",
+              "publisher": "Zacks",
+              "tier1": false,
+              "direct": true,
+              "tickers": [
+                "ANET"
+              ]
+            },
+            {
               "title": "Arista Networks vs. Snowflake: Which Technology Stock Is a Better Buy for 2027?",
               "url": "https://www.nasdaq.com/articles/arista-networks-vs-snowflake-which-technology-stock-better-buy-2027",
               "date": "2026-11-28",
@@ -51682,46 +51618,6 @@ window.TEAM2_DATA = {
               ]
             },
             {
-              "title": "Cisco Gains From AI Networking Boom: Can It Outpace HPE & ANET?",
-              "url": "https://www.nasdaq.com/articles/cisco-gains-ai-networking-boom-can-it-outpace-hpe-anet-0",
-              "date": "2026-11-25",
-              "desc": "CSCO rides on AI networking boom with surging revenues, hyperscaler design wins and an expanding portfolio.",
-              "publisher": "Zacks",
-              "tier1": false,
-              "direct": true,
-              "tickers": [
-                "CSCO",
-                "ANET",
-                "HPE"
-              ]
-            },
-            {
-              "title": "Wall Street Bulls Look Optimistic About Arista Networks (ANET): Should You Buy?",
-              "url": "https://www.nasdaq.com/articles/wall-street-bulls-look-optimistic-about-arista-networks-anet-should-you-buy",
-              "date": "2026-11-25",
-              "desc": "The average brokerage recommendation (ABR) for Arista Networks (ANET) is equivalent to a Buy. The overly optimistic recommendations of Wall Street analysts make the effectiveness of this highly sought-after metric questionable. So, is it worth buying the stock?",
-              "publisher": "Zacks",
-              "tier1": false,
-              "direct": true,
-              "tickers": [
-                "ANET"
-              ]
-            },
-            {
-              "title": "Arista Networks vs. SentinelOne: Which Technology Stock Is a Better Buy for 2027?",
-              "url": "https://www.nasdaq.com/articles/arista-networks-vs-sentinelone-which-technology-stock-better-buy-2027",
-              "date": "2026-11-25",
-              "desc": "Key PointsArista Networks leverages massive scale and strong net margins to dominate high-speed data center switching.",
-              "publisher": "The Motley Fool",
-              "tier1": false,
-              "direct": true,
-              "tickers": [
-                "ANET",
-                "ANET",
-                "S"
-              ]
-            },
-            {
               "title": "Best Momentum Stocks to Buy for November 27th",
               "url": "https://www.nasdaq.com/articles/best-momentum-stocks-buy-november-27th",
               "date": "2026-11-27",
@@ -51736,8 +51632,8 @@ window.TEAM2_DATA = {
               ]
             }
           ],
-          "directCount": 5,
-          "total": 6,
+          "directCount": 3,
+          "total": 4,
           "note": "Nasdaq RSS · <nasdaq:tickers> 3개 이하만. 제목에 종목명이 없는 항목은 동종업계 언급일 수 있어 \"관련\"으로 표시합니다. 발행처가 Zacks·Motley Fool 등 애그리게이터일 수 있으니 원문 링크로 확인하세요."
         },
         "filings": [
@@ -51837,8 +51733,19 @@ window.TEAM2_DATA = {
           }
         ],
         "krReports": {
-          "total": 4,
+          "total": 5,
           "reports": [
+            {
+              "title": "[아리스타 네트웍스 (NYS:ANET)] 사상 최대 성장, 남은 숙제는 현금흐름",
+              "broker": "키움증권",
+              "analyst": "박기현",
+              "date": "2026-11-30",
+              "summary": "- 매출 +58.5%, EPS 컨센서스 12% 상회, 2027년 매출 가이던스는 +38~40%- 이연매출은 QoQ 감소했고 FCF는 순이익의 72%로, 성장의 질은 4Q에 재확인- FY27E PER 29배는 업종과 동반 축소됐고, 조건은 AI 자금 우려 완화와 현금 전환",
+              "pages": "7",
+              "secureId": "eqmxcqqzxikgkimgcgxegce",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmxcqqzxikgkimgcgxegce.pdf",
+              "opinion": null
+            },
             {
               "title": "[아리스타 네트웍스 (NYS:ANET)] Earnings Flash",
               "broker": "한화증권",
@@ -51846,8 +51753,8 @@ window.TEAM2_DATA = {
               "date": "2026-11-04",
               "summary": "- 매출액 36.6억 달러(YoY +58.5%), EPS 1.2달러(YoY +55.8%)로 예상치 각각 9.7%, 11.6% 상회, 상장 이후 최대 매출 성장률 기록, 매출총이익률 64%(YoY -1.2%p), 영업이익률 49.1%(YoY +0.5%p)- 3분기 영업현금흐름 약 12억 달러, 분기 말 현금·유가증권 144억 달러 보유. *재고자산 전분기 25억 달러→32억 달러, 구매약정 97억 달러→114억 달러로 증가. AI 인프라 수요 대응 위한 선제적 부품 확보 지속- 2027년 매출 가이던스의 시장 예상치 상회, AI 네트워킹 고성장과 높은 수익성 유지 기대에 시간 외 +9.5%",
               "pages": "1",
-              "secureId": "eqmiqqgxmqlkkkegcgxeeic",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmiqqgxmqlkkkegcgxeeic.pdf",
+              "secureId": "eqmiqqgxmqlkkkegcgxegce",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmiqqgxmqlkkkegcgxegce.pdf",
               "opinion": null
             },
             {
@@ -51857,8 +51764,8 @@ window.TEAM2_DATA = {
               "date": "2026-08-06",
               "summary": "- 아리스타 네트웍스는 AI 데이터센터 중심의 이더넷 네트워크 장비 기업- FY2Q26 실적은 공급망 개선에 힘입어 매출 성장과 가이던스 상향을 기록- 부품 원가 및 고객 집중도 변수가 있으나 Scale-Across 확대로 장기 성장 기대",
               "pages": "6",
-              "secureId": "eqlzmxmcglxmklxgcgxeeic",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlzmxmcglxmklxgcgxeeic.pdf",
+              "secureId": "eqlzmxmcglxmklxgcgxegce",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlzmxmcglxmklxgcgxegce.pdf",
               "opinion": null
             },
             {
@@ -51868,8 +51775,8 @@ window.TEAM2_DATA = {
               "date": "2026-02-13",
               "summary": "- 아리스타 네트웍스는 AI 데이터센터용 이더넷 네트워크 장비 기업- FY4Q25 실적은 매출 성장 및 수익성 개선이 동반되며 긍정적 흐름을 보임- 고객사의 CapEx 집행 및 메모리 가격 변수가 있으나 AI 고도화 속 장기 성장 기대",
               "pages": "6",
-              "secureId": "eqqcmxzlceiqlmxgcgxeeic",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqqcmxzlceiqlmxgcgxeeic.pdf",
+              "secureId": "eqqcmxzlceiqlmxgcgxegce",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqqcmxzlceiqlmxgcgxegce.pdf",
               "opinion": null
             },
             {
@@ -51879,8 +51786,8 @@ window.TEAM2_DATA = {
               "date": "2026-02-09",
               "summary": "- 개방형 이더넷 표준 주도권과 하이퍼스케일러 점유율의 압도적 우위- 1.6T 플랫폼 전환 가속화 및 CPO 통합 기반의 마진 스프레드 확대- 강력한 EPS 성장 가시성이 뒷받침된 밸류에이션 프리미엄의 당위성",
               "pages": "5",
-              "secureId": "eqqczzgllczkqzzgcgxeeic",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqqczzgllczkqzzgcgxeeic.pdf",
+              "secureId": "eqqczzgllczkqzzgcgxegce",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqqczzgllczkqzzgcgxegce.pdf",
               "opinion": null
             }
           ],
@@ -51947,20 +51854,20 @@ window.TEAM2_DATA = {
       ],
       "kis": {
         "ticker": "ANET",
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "source": "한국투자증권 Open API",
-        "per": 46.91,
-        "pbr": 13.42,
+        "per": 48.9,
+        "pbr": 13.99,
         "eps": 3.72,
         "bps": 13.02,
         "shares": 1263400000,
-        "marketCapM": 220754,
+        "marketCapM": 230103,
         "high52": 217.4099,
         "high52Date": "2026-10-09",
         "low52": 115.42,
         "low52Date": "2026-03-30",
-        "last": 174.73,
-        "prevClose": 163.99,
+        "last": 182.13,
+        "prevClose": 174.73,
         "nameKo": "아리스타 네트웍스",
         "nameEn": "ARISTA NETWORKS INC",
         "listedOn": null,
@@ -51970,7 +51877,7 @@ window.TEAM2_DATA = {
       "estimates": {
         "ticker": "ANET",
         "url": "https://finance.yahoo.com/quote/ANET/analysis/",
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "source": "Yahoo Finance",
         "periods": [
           {
@@ -52045,8 +51952,8 @@ window.TEAM2_DATA = {
             "cur": "USD",
             "now": 1.29,
             "d7": 0,
-            "d30": 11.9,
-            "d90": 12.1,
+            "d30": 11.4,
+            "d90": 12.2,
             "ago90": 1.15,
             "up7": 16,
             "up30": 16,
@@ -52073,7 +51980,7 @@ window.TEAM2_DATA = {
             "cur": "USD",
             "now": 4.38,
             "d7": 0,
-            "d30": 6.3,
+            "d30": 6.1,
             "d90": 6.4,
             "ago90": 4.11,
             "up7": 18,
@@ -52087,7 +51994,7 @@ window.TEAM2_DATA = {
             "cur": "USD",
             "now": 6.04,
             "d7": 0,
-            "d30": 15.6,
+            "d30": 14.9,
             "d90": 17,
             "ago90": 5.16,
             "up7": 18,
@@ -52130,10 +52037,10 @@ window.TEAM2_DATA = {
         "ratings": {
           "upgrades": 0,
           "downgrades": 0,
-          "initiations": 2,
+          "initiations": 1,
           "ptRaised": 6,
           "ptLowered": 3,
-          "total": 13,
+          "total": 12,
           "recent": [
             {
               "date": "2026-11-04",
@@ -52246,14 +52153,14 @@ window.TEAM2_DATA = {
       "setup": {
         "state": "pre",
         "grade": "C",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "pivot": 217.41,
-        "stop": 206.68,
-        "adrPct": 6.14,
-        "distToPivotPct": -19.63,
-        "distToPivotAdr": -3.2,
-        "riskPerSharePct": 4.94,
-        "extensionAdr": -0.56,
+        "stop": 206.35,
+        "adrPct": 6.07,
+        "distToPivotPct": -16.23,
+        "distToPivotAdr": -2.67,
+        "riskPerSharePct": 5.09,
+        "extensionAdr": 0.26,
         "breakDate": null,
         "metrics": {
           "baseBars": 40,
@@ -52261,11 +52168,11 @@ window.TEAM2_DATA = {
           "depthPct": 28.9,
           "priorMovePct": 38.6,
           "higherLows": 0,
-          "contraction": 1.17,
-          "closeRange10Adr": 3.1,
-          "surf10": -0.56,
-          "surf20": -0.46,
-          "slope20": -1.49,
+          "contraction": 0.98,
+          "closeRange10Adr": 2.7,
+          "surf10": 0.26,
+          "surf20": 0.16,
+          "slope20": -1,
           "baseLow": 154.51,
           "lastSwingLow": 158.35
         },
@@ -52274,9 +52181,9 @@ window.TEAM2_DATA = {
           "베이스 8주",
           "✗ 깊이 28.9%",
           "✗ 저점 상승 0회",
-          "✗ 진폭 1.17배 · 10일 종가폭 3.1 ADR",
-          "✗ 10일선 -0.6 ADR · 20일선 -0.5 ADR",
-          "✗ 20일선 기울기 -1.49%"
+          "✗ 진폭 0.98배 · 10일 종가폭 2.7 ADR",
+          "10일선 +0.3 ADR · 20일선 +0.2 ADR",
+          "✗ 20일선 기울기 -1%"
         ]
       },
       "checks": {
@@ -52294,22 +52201,22 @@ window.TEAM2_DATA = {
           {
             "item": "저점 높아짐",
             "status": "미충족",
-            "evidence": "저점 상승 0회 · 진폭 1.17배(1 미만이면 좁아짐)"
+            "evidence": "저점 상승 0회 · 진폭 0.98배(1 미만이면 좁아짐)"
           },
           {
             "item": "깊이",
             "status": "미충족",
-            "evidence": "베이스 깊이 28.9% · ADR 6.14%의 4.7배 · 선행 상승의 절반 19%"
+            "evidence": "베이스 깊이 28.9% · ADR 6.07%의 4.8배 · 선행 상승의 절반 19%"
           },
           {
             "item": "이평선 위",
             "status": "미충족",
-            "evidence": "종가 174.73 · 20일선 179.67 · 50일선 190.17 — 50일선 아래(원문: 사지 않음)"
+            "evidence": "종가 182.13 · 20일선 180.33 · 50일선 189.83 — 50일선 아래(원문: 사지 않음)"
           },
           {
             "item": "거래량 마름",
             "status": "미충족",
-            "evidence": "최근 5일 거래량 = 20일 평균의 0.91배 (보통) · 기준 0.7 이하"
+            "evidence": "최근 5일 거래량 = 20일 평균의 0.83배 (보통) · 기준 0.7 이하"
           },
           {
             "item": "돌파 거래량",
@@ -52319,17 +52226,17 @@ window.TEAM2_DATA = {
           {
             "item": "피벗 거리",
             "status": "미충족",
-            "evidence": "피벗 217.41까지 -19.63% (-3.2 ADR) · 기준 1 ADR 이내"
+            "evidence": "피벗 217.41까지 -16.23% (-2.67 ADR) · 기준 1 ADR 이내"
           },
           {
             "item": "손절 폭",
             "status": "충족",
-            "evidence": "예비 손절 폭 4.94% · ADR 6.14%"
+            "evidence": "예비 손절 폭 5.09% · ADR 6.07%"
           },
           {
             "item": "10일선 이격",
             "status": "충족",
-            "evidence": "10일선 위 -0.6 ADR · 기준 2 ADR 이하"
+            "evidence": "10일선 위 0.3 ADR · 기준 2 ADR 이하"
           },
           {
             "item": "시장",
@@ -52356,7 +52263,7 @@ window.TEAM2_DATA = {
           {
             "item": "S 수급",
             "status": "미충족",
-            "evidence": "최근 5일 거래량 0.91배(20일 평균 대비) · 오늘 거래대금 0.45배(상승일) · 상장주식 1263M주(한국투자증권) · 유통주식은 확인 불가"
+            "evidence": "최근 5일 거래량 0.83배(20일 평균 대비) · 오늘 거래대금 0.45배(상승일) · 상장주식 1263M주(한국투자증권) · 유통주식은 확인 불가"
           },
           {
             "item": "L 주도주",
@@ -52441,7 +52348,7 @@ window.TEAM2_DATA = {
       "epsNy": 59.54,
       "bbCenterBrk5d": true,
       "newHigh52": false,
-      "apiCalled": true,
+      "apiCalled": false,
       "siteRankPct6": 82.42,
       "fs": {
         "sale": [
@@ -52471,13 +52378,13 @@ window.TEAM2_DATA = {
         "m3": 0,
         "m6": 0
       },
-      "ma150Slope": -0.33,
+      "ma150Slope": -0.54,
       "ta": {
-        "price": 1265.02,
+        "price": 1315.85,
         "resistance": 1387.46,
         "support": 1240.02,
-        "contraction": 0.85,
-        "trend": "down"
+        "contraction": 0.79,
+        "trend": "mixed"
       },
       "top2Gaps": {
         "m1": 0,
@@ -52504,7 +52411,7 @@ window.TEAM2_DATA = {
       "nameKo": "모놀리식 파워 시스템",
       "nameEn": "MONOLITHIC POWER SYSTEM INC",
       "detail": {
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "nameKo": "모놀리식 파워 시스템",
         "nameEn": "MONOLITHIC POWER SYSTEM INC",
         "infomaxCode": "NAS:MPWR",
@@ -52807,8 +52714,8 @@ window.TEAM2_DATA = {
               "date": "2026-06-26",
               "summary": "- 독보적인 단일 칩 통합 기술(BCD)을 바탕으로 전력 및 신호 종합 솔루션 기업 진화- AI 서버 수요 폭증과 800V 고전압 패러다임 전환에 따른 구조적 성장 및 수혜 기대- 고성장·고수익을 동반한 압도적 재무 건전성과 FCF 기반의 적극적인 주주환원",
               "pages": "6",
-              "secureId": "eqlgkgxcecexcqegcgxeeic",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlgkgxcecexcqegcgxeeic.pdf",
+              "secureId": "eqlgkgxcecexcqegcgxegce",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlgkgxcecexcqegcgxegce.pdf",
               "opinion": null
             }
           ],
@@ -52818,20 +52725,20 @@ window.TEAM2_DATA = {
       "cnbc": [],
       "kis": {
         "ticker": "MPWR",
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "source": "한국투자증권 Open API",
-        "per": 69.82,
-        "pbr": 16.53,
+        "per": 72.62,
+        "pbr": 17.2,
         "eps": 18.12,
         "bps": 76.52,
         "shares": 48768000,
-        "marketCapM": 61692,
+        "marketCapM": 64171,
         "high52": 1708.9549,
         "high52Date": "2026-05-26",
         "low52": 888.4295,
         "low52Date": "2025-12-01",
-        "last": 1265.02,
-        "prevClose": 1194.63,
+        "last": 1315.85,
+        "prevClose": 1265.02,
         "nameKo": "모놀리식 파워 시스템",
         "nameEn": "MONOLITHIC POWER SYSTEM INC",
         "listedOn": null,
@@ -52841,7 +52748,7 @@ window.TEAM2_DATA = {
       "estimates": {
         "ticker": "MPWR",
         "url": "https://finance.yahoo.com/quote/MPWR/analysis/",
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "source": "Yahoo Finance",
         "periods": [
           {
@@ -53071,43 +52978,43 @@ window.TEAM2_DATA = {
         "nextEarnings": {
           "date": "2027-02-04",
           "upcoming": true,
-          "estimated": true
+          "estimated": false
         }
       },
       "setup": {
         "state": "pre",
         "grade": "C",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "pivot": 1513.49,
-        "stop": 1416.67,
-        "adrPct": 7.65,
-        "distToPivotPct": -16.42,
-        "distToPivotAdr": -2.15,
-        "riskPerSharePct": 6.4,
-        "extensionAdr": -0.11,
+        "stop": 1415.35,
+        "adrPct": 7.46,
+        "distToPivotPct": -13.06,
+        "distToPivotAdr": -1.75,
+        "riskPerSharePct": 6.48,
+        "extensionAdr": 0.49,
         "breakDate": null,
         "metrics": {
-          "baseBars": 13,
-          "baseWeeks": 2.6,
+          "baseBars": 14,
+          "baseWeeks": 2.8,
           "depthPct": 27.6,
           "priorMovePct": 34.5,
           "higherLows": 0,
-          "contraction": 0.85,
-          "closeRange10Adr": 2.6,
-          "surf10": -0.11,
-          "surf20": -0.25,
-          "slope20": 0.77,
+          "contraction": 0.79,
+          "closeRange10Adr": 2,
+          "surf10": 0.49,
+          "surf20": 0.21,
+          "slope20": 1.17,
           "baseLow": 1096.23,
           "lastSwingLow": 1280
         },
         "reasons": [
           "선행 상승 +35%",
-          "베이스 2.6주",
+          "베이스 2.8주",
           "✗ 깊이 27.6%",
           "✗ 저점 상승 0회",
-          "진폭 0.85배 · 10일 종가폭 2.6 ADR",
-          "✗ 10일선 -0.1 ADR · 20일선 -0.3 ADR",
-          "20일선 기울기 +0.77%"
+          "진폭 0.79배 · 10일 종가폭 2 ADR",
+          "10일선 +0.5 ADR · 20일선 +0.2 ADR",
+          "20일선 기울기 +1.17%"
         ]
       },
       "checks": {
@@ -53120,27 +53027,27 @@ window.TEAM2_DATA = {
           {
             "item": "횡보 길이",
             "status": "충족",
-            "evidence": "베이스 2.6주 · 기준 2~8주"
+            "evidence": "베이스 2.8주 · 기준 2~8주"
           },
           {
             "item": "저점 높아짐",
             "status": "미충족",
-            "evidence": "저점 상승 0회 · 진폭 0.85배(1 미만이면 좁아짐)"
+            "evidence": "저점 상승 0회 · 진폭 0.79배(1 미만이면 좁아짐)"
           },
           {
             "item": "깊이",
             "status": "미충족",
-            "evidence": "베이스 깊이 27.6% · ADR 7.65%의 3.6배 · 선행 상승의 절반 17%"
+            "evidence": "베이스 깊이 27.6% · ADR 7.46%의 3.7배 · 선행 상승의 절반 17%"
           },
           {
             "item": "이평선 위",
-            "status": "미충족",
-            "evidence": "종가 1265.02 · 20일선 1289.65 · 50일선 1298.86 — 50일선 아래(원문: 사지 않음)"
+            "status": "충족",
+            "evidence": "종가 1315.85 · 20일선 1294.86 · 50일선 1300.83"
           },
           {
             "item": "거래량 마름",
             "status": "미충족",
-            "evidence": "최근 5일 거래량 = 20일 평균의 0.98배 (보통) · 기준 0.7 이하"
+            "evidence": "최근 5일 거래량 = 20일 평균의 0.88배 (보통) · 기준 0.7 이하"
           },
           {
             "item": "돌파 거래량",
@@ -53150,17 +53057,17 @@ window.TEAM2_DATA = {
           {
             "item": "피벗 거리",
             "status": "미충족",
-            "evidence": "피벗 1513.49까지 -16.42% (-2.15 ADR) · 기준 1 ADR 이내"
+            "evidence": "피벗 1513.49까지 -13.06% (-1.75 ADR) · 기준 1 ADR 이내"
           },
           {
             "item": "손절 폭",
             "status": "충족",
-            "evidence": "예비 손절 폭 6.4% · ADR 7.65%"
+            "evidence": "예비 손절 폭 6.48% · ADR 7.46%"
           },
           {
             "item": "10일선 이격",
             "status": "충족",
-            "evidence": "10일선 위 -0.1 ADR · 기준 2 ADR 이하"
+            "evidence": "10일선 위 0.5 ADR · 기준 2 ADR 이하"
           },
           {
             "item": "시장",
@@ -53187,7 +53094,7 @@ window.TEAM2_DATA = {
           {
             "item": "S 수급",
             "status": "미충족",
-            "evidence": "최근 5일 거래량 0.98배(20일 평균 대비) · 오늘 거래대금 0.48배(상승일) · 상장주식 49M주(한국투자증권) · 유통주식은 확인 불가"
+            "evidence": "최근 5일 거래량 0.88배(20일 평균 대비) · 오늘 거래대금 0.48배(상승일) · 상장주식 49M주(한국투자증권) · 유통주식은 확인 불가"
           },
           {
             "item": "L 주도주",
@@ -53272,7 +53179,7 @@ window.TEAM2_DATA = {
       "epsNy": 65.2,
       "bbCenterBrk5d": false,
       "newHigh52": false,
-      "apiCalled": true,
+      "apiCalled": false,
       "siteRankPct6": 93.69,
       "fs": {
         "sale": [
@@ -53302,12 +53209,12 @@ window.TEAM2_DATA = {
         "m3": 0,
         "m6": 0
       },
-      "ma150Slope": 2.84,
+      "ma150Slope": 2.55,
       "ta": {
-        "price": 206.84,
-        "resistance": 214.24,
+        "price": 219.25,
+        "resistance": 231.73,
         "support": 189.69,
-        "contraction": 0.93,
+        "contraction": 0.92,
         "trend": "down"
       },
       "top2Gaps": {
@@ -53335,7 +53242,7 @@ window.TEAM2_DATA = {
       "nameKo": "아스테라 랩스",
       "nameEn": "ASTERA LABS INC",
       "detail": {
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "nameKo": "아스테라 랩스",
         "nameEn": "ASTERA LABS INC",
         "infomaxCode": "NAS:ALAB",
@@ -53612,8 +53519,19 @@ window.TEAM2_DATA = {
           }
         ],
         "krReports": {
-          "total": 1,
+          "total": 2,
           "reports": [
+            {
+              "title": "[아스테라 랩스 (NAS:ALAB)] 세대가 바뀌어도, 콘텐츠는 계속된다",
+              "broker": "키움증권",
+              "analyst": "김승혁",
+              "date": "2026-11-27",
+              "summary": "- AI 서버 부품 간 연결용 반도체와 랙 단위 레퍼런스 설계를 공급하는 팹리스 기업- 스케일업 스위치 Scorpio X 시리즈 3Q 대량 양산 본격화로 최대 매출 제품군 부상- PCIe 7.0 세대 전환, 광 연결 등 제품군 확장에 따른 AI 가속기당 콘텐츠 확대 기대",
+              "pages": "6",
+              "secureId": "eqmzmmexliziziigcgxegce",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmzmmexliziziigcgxegce.pdf",
+              "opinion": null
+            },
             {
               "title": "[아스테라 랩스 (NAS:ALAB)] 랙 내부에서 커지는 연결 기회",
               "broker": "키움증권",
@@ -53621,8 +53539,8 @@ window.TEAM2_DATA = {
               "date": "2026-08-25",
               "summary": "- 2Q26 매출·EPS 및 3Q 가이던스 기대치 상회, 외형 성장과 이익 개선 동시 확인- ScorpioX 하반기 양산 본격화. PCIe Gen6 전환, 제품군 확대로 XPU당 콘텐츠 확대- UALink·Optical·CXL 등 신규 연결 영역 확대로 2027년 이후 성장축 다변화 전망",
               "pages": "7",
-              "secureId": "eqlqxmzmkczikxegcgxeeic",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlqxmzmkczikxegcgxeeic.pdf",
+              "secureId": "eqlqxmzmkczikxegcgxegce",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlqxmzmkczikxegcgxegce.pdf",
               "opinion": null
             }
           ],
@@ -53689,20 +53607,20 @@ window.TEAM2_DATA = {
       ],
       "kis": {
         "ticker": "ALAB",
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "source": "한국투자증권 Open API",
-        "per": 82.07,
-        "pbr": 18.08,
+        "per": 86.99,
+        "pbr": 19.16,
         "eps": 2.52,
         "bps": 11.44,
         "shares": 174782070,
-        "marketCapM": 36152,
+        "marketCapM": 38321,
         "high52": 499.4762,
         "high52Date": "2026-06-30",
         "low52": 97.89,
         "low52Date": "2026-03-30",
-        "last": 206.84,
-        "prevClose": 190.34,
+        "last": 219.25,
+        "prevClose": 206.84,
         "nameKo": "아스테라 랩스",
         "nameEn": "ASTERA LABS INC",
         "listedOn": "2024-03-20",
@@ -53712,7 +53630,7 @@ window.TEAM2_DATA = {
       "estimates": {
         "ticker": "ALAB",
         "url": "https://finance.yahoo.com/quote/ALAB/analysis/",
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "source": "Yahoo Finance",
         "periods": [
           {
@@ -53972,20 +53890,20 @@ window.TEAM2_DATA = {
         "nextEarnings": {
           "date": "2027-02-09",
           "upcoming": true,
-          "estimated": true
+          "estimated": false
         }
       },
       "setup": {
         "state": "pre",
         "grade": "C",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "pivot": 401.74,
-        "stop": 378.45,
-        "adrPct": 11.26,
-        "distToPivotPct": -48.51,
-        "distToPivotAdr": -4.31,
-        "riskPerSharePct": 5.8,
-        "extensionAdr": 0.06,
+        "stop": 377.51,
+        "adrPct": 11.05,
+        "distToPivotPct": -45.42,
+        "distToPivotAdr": -4.11,
+        "riskPerSharePct": 6.03,
+        "extensionAdr": 0.58,
         "breakDate": null,
         "metrics": {
           "baseBars": 40,
@@ -53993,11 +53911,11 @@ window.TEAM2_DATA = {
           "depthPct": 58.4,
           "priorMovePct": 64.2,
           "higherLows": 0,
-          "contraction": 0.93,
-          "closeRange10Adr": 1.8,
-          "surf10": 0.06,
-          "surf20": -0.27,
-          "slope20": -8.58,
+          "contraction": 0.92,
+          "closeRange10Adr": 1.7,
+          "surf10": 0.58,
+          "surf20": 0.33,
+          "slope20": -7.91,
           "baseLow": 167.14,
           "lastSwingLow": 177.61
         },
@@ -54006,9 +53924,9 @@ window.TEAM2_DATA = {
           "베이스 8주",
           "✗ 깊이 58.4%",
           "✗ 저점 상승 0회",
-          "진폭 0.93배 · 10일 종가폭 1.8 ADR",
-          "✗ 10일선 +0.1 ADR · 20일선 -0.3 ADR",
-          "✗ 20일선 기울기 -8.58%"
+          "진폭 0.92배 · 10일 종가폭 1.7 ADR",
+          "10일선 +0.6 ADR · 20일선 +0.3 ADR",
+          "✗ 20일선 기울기 -7.91%"
         ]
       },
       "checks": {
@@ -54026,22 +53944,22 @@ window.TEAM2_DATA = {
           {
             "item": "저점 높아짐",
             "status": "미충족",
-            "evidence": "저점 상승 0회 · 진폭 0.93배(1 미만이면 좁아짐)"
+            "evidence": "저점 상승 0회 · 진폭 0.92배(1 미만이면 좁아짐)"
           },
           {
             "item": "깊이",
             "status": "미충족",
-            "evidence": "베이스 깊이 58.4% · ADR 11.26%의 5.2배 · 선행 상승의 절반 32%"
+            "evidence": "베이스 깊이 58.4% · ADR 11.05%의 5.3배 · 선행 상승의 절반 32%"
           },
           {
             "item": "이평선 위",
             "status": "미충족",
-            "evidence": "종가 206.84 · 20일선 213.11 · 50일선 279.97 — 50일선 아래(원문: 사지 않음)"
+            "evidence": "종가 219.25 · 20일선 211.14 · 50일선 278.29 — 50일선 아래(원문: 사지 않음)"
           },
           {
             "item": "거래량 마름",
             "status": "미충족",
-            "evidence": "최근 5일 거래량 = 20일 평균의 1.08배 · 기준 0.7 이하"
+            "evidence": "최근 5일 거래량 = 20일 평균의 0.99배 (보통) · 기준 0.7 이하"
           },
           {
             "item": "돌파 거래량",
@@ -54051,17 +53969,17 @@ window.TEAM2_DATA = {
           {
             "item": "피벗 거리",
             "status": "미충족",
-            "evidence": "피벗 401.74까지 -48.51% (-4.31 ADR) · 기준 1 ADR 이내"
+            "evidence": "피벗 401.74까지 -45.42% (-4.11 ADR) · 기준 1 ADR 이내"
           },
           {
             "item": "손절 폭",
             "status": "충족",
-            "evidence": "예비 손절 폭 5.8% · ADR 11.26%"
+            "evidence": "예비 손절 폭 6.03% · ADR 11.05%"
           },
           {
             "item": "10일선 이격",
             "status": "충족",
-            "evidence": "10일선 위 0.1 ADR · 기준 2 ADR 이하"
+            "evidence": "10일선 위 0.6 ADR · 기준 2 ADR 이하"
           },
           {
             "item": "시장",
@@ -54088,7 +54006,7 @@ window.TEAM2_DATA = {
           {
             "item": "S 수급",
             "status": "미충족",
-            "evidence": "최근 5일 거래량 1.08배(20일 평균 대비) · 오늘 거래대금 0.54배(상승일) · 상장주식 175M주(한국투자증권) · 유통주식은 확인 불가"
+            "evidence": "최근 5일 거래량 0.99배(20일 평균 대비) · 오늘 거래대금 0.54배(상승일) · 상장주식 175M주(한국투자증권) · 유통주식은 확인 불가"
           },
           {
             "item": "L 주도주",
@@ -54173,7 +54091,7 @@ window.TEAM2_DATA = {
       "epsNy": 28.74,
       "bbCenterBrk5d": false,
       "newHigh52": false,
-      "apiCalled": true,
+      "apiCalled": false,
       "siteRankPct6": 93.78,
       "fs": {
         "sale": [
@@ -54203,12 +54121,12 @@ window.TEAM2_DATA = {
         "m3": 0,
         "m6": 0
       },
-      "ma150Slope": -4.06,
+      "ma150Slope": -4.32,
       "ta": {
-        "price": 222.96,
+        "price": 236.6,
         "resistance": 238.92,
         "support": 211.63,
-        "contraction": 0.85,
+        "contraction": 0.78,
         "trend": "down"
       },
       "top2Gaps": {
@@ -54224,8 +54142,8 @@ window.TEAM2_DATA = {
       "ma150SlopeDir": "down",
       "wrs": {
         "m1": -0.1206,
-        "m3": -0.156,
-        "m6": -0.2201,
+        "m3": -0.1561,
+        "m6": -0.2202,
         "rankPct6": 96.24,
         "count": 20
       },
@@ -54236,7 +54154,7 @@ window.TEAM2_DATA = {
       "nameKo": "테라다인",
       "nameEn": "TERADYNE INC",
       "detail": {
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "nameKo": "테라다인",
         "nameEn": "TERADYNE INC",
         "infomaxCode": "NAS:TER",
@@ -54321,6 +54239,18 @@ window.TEAM2_DATA = {
           "ok": true,
           "ticker": "TER",
           "items": [
+            {
+              "title": "Brokers Suggest Investing in Teradyne (TER): Read This Before Placing a Bet",
+              "url": "https://www.nasdaq.com/articles/brokers-suggest-investing-teradyne-ter-read-placing-bet",
+              "date": "2026-11-30",
+              "desc": "Based on the average brokerage recommendation (ABR), Teradyne (TER) should be added to one's portfolio. Wall Street analysts' overly optimistic recommendations cast doubt on the effectiveness of this highly sought-after metric. So, is the stock worth buying?",
+              "publisher": "Zacks",
+              "tier1": false,
+              "direct": true,
+              "tickers": [
+                "TER"
+              ]
+            },
             {
               "title": "Why Is Teradyne (TER) Down 32.3% Since Last Earnings Report?",
               "url": "https://www.nasdaq.com/articles/why-teradyne-ter-down-323-last-earnings-report",
@@ -54409,20 +54339,6 @@ window.TEAM2_DATA = {
               "tickers": [
                 "TER",
                 "VRT"
-              ]
-            },
-            {
-              "title": "Teradyne Benefits From Strong Test Demand: Can It Beat KLAC & COHU?",
-              "url": "https://www.nasdaq.com/articles/teradyne-benefits-strong-test-demand-can-it-beat-klac-cohu",
-              "date": "2026-11-13",
-              "desc": "TER's surging AI chip and memory test demand, expanding product portfolio and strong revenue growth bolster its competitive position against KLA and Cohu.",
-              "publisher": "Zacks",
-              "tier1": false,
-              "direct": true,
-              "tickers": [
-                "TER",
-                "KLAC",
-                "COHU"
               ]
             }
           ],
@@ -54538,8 +54454,8 @@ window.TEAM2_DATA = {
               "date": "2026-02-19",
               "summary": "- 4Q25 매출액 10.8억달러, 영업이익 3.1억달러로 실적 서프라이즈 시현- 주가의 발목을 잡고 있던 본업이 이제는 동사의 리레이팅 동인- 2026 체크 포인트: 반도체는 방향성을, 협동로봇은 상승 정도를 결정",
               "pages": "5",
-              "secureId": "eqqekzkqmxqcqlggcgxeeic",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqqekzkqmxqcqlggcgxeeic.pdf",
+              "secureId": "eqqekzkqmxqcqlggcgxegce",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqqekzkqmxqcqlggcgxegce.pdf",
               "opinion": null
             },
             {
@@ -54549,8 +54465,8 @@ window.TEAM2_DATA = {
               "date": "2026-01-08",
               "summary": "- 동사는 반도체 후공정 테스트 장비 시장을 과점하고 있는 업체로, 레거시 메모리부터 스마트폰 SoC 등 폭 넓은 매출처를 보유 중이다. 2015년 협동로봇 업체 Universal Robots, 2018년 AMR 업체 MiR 등 각 분야 선두 업체들을 인수하며, 본격적인 성장 국면에 돌입한 주요 로보틱스 시장을 선점하고 있다- Teradyne이 Universal Robots을 인수한 후 협동로봇 매출이 발생하기 시작한 시점은 2021년이다. 이후 동사 주가와 상관관계가 가장 높았던 내러티브는 협동로봇에 대한 기대감이었고, 본업의 경우 오히려 상방을 제한해왔다.- 동사의 본업은 주가의 방향성 (우상향)을 결정지을 것이고, 협동로봇이 구체화되는 정도에 따라 주가 상승의 폭이 크게 나타날 것이다. 동사 Robotics 사업부 (Universal Robots)의 경우 FY25.3Q 매출액 7,500만달러 (-15.4% YoY)의 실적을 보여주었고, 여전히 글로벌 협동로봇 수요 반등이 관찰되지는 않는 상황이다",
               "pages": "5",
-              "secureId": "eqxqlgzmcizkzkkgcgxeeic",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqxqlgzmcizkzkkgcgxeeic.pdf",
+              "secureId": "eqxqlgzmcizkzkkgcgxegce",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqxqlgzmcizkzkkgcgxegce.pdf",
               "opinion": null
             }
           ],
@@ -54582,20 +54498,20 @@ window.TEAM2_DATA = {
       ],
       "kis": {
         "ticker": "TER",
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "source": "한국투자증권 Open API",
-        "per": 25.59,
-        "pbr": 9.44,
+        "per": 27.16,
+        "pbr": 10.02,
         "eps": 8.71,
         "bps": 23.62,
         "shares": 156125000,
-        "marketCapM": 34810,
+        "marketCapM": 36939,
         "high52": 487.4129,
         "high52Date": "2026-06-30",
         "low52": 177.7171,
         "low52Date": "2025-12-01",
-        "last": 222.96,
-        "prevClose": 212.15,
+        "last": 236.6,
+        "prevClose": 222.96,
         "nameKo": "테라다인",
         "nameEn": "TERADYNE INC",
         "listedOn": "2018-11-27",
@@ -54605,7 +54521,7 @@ window.TEAM2_DATA = {
       "estimates": {
         "ticker": "TER",
         "url": "https://finance.yahoo.com/quote/TER/analysis/",
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "source": "Yahoo Finance",
         "periods": [
           {
@@ -54643,15 +54559,15 @@ window.TEAM2_DATA = {
           {
             "period": "0y",
             "endDate": "2026-12-31",
-            "eps": 9.45,
+            "eps": 9.44,
             "epsLow": 9.4,
             "epsHigh": 9.55,
             "epsYearAgo": 3.96,
-            "epsAnalysts": 16,
+            "epsAnalysts": 17,
             "epsGrowth": 138.5,
             "epsCur": "USD",
-            "rev": 5232123680,
-            "revAnalysts": 17,
+            "rev": 5232096810,
+            "revAnalysts": 18,
             "revYearAgo": 3190024000,
             "revGrowth": 64,
             "revCur": "USD"
@@ -54659,17 +54575,17 @@ window.TEAM2_DATA = {
           {
             "period": "+1y",
             "endDate": "2027-12-31",
-            "eps": 12.16,
+            "eps": 12.21,
             "epsLow": 10.55,
             "epsHigh": 13.55,
-            "epsYearAgo": 9.45,
+            "epsYearAgo": 9.44,
             "epsAnalysts": 18,
-            "epsGrowth": 28.7,
+            "epsGrowth": 29.3,
             "epsCur": "USD",
-            "rev": 6523383660,
+            "rev": 6541244770,
             "revAnalysts": 18,
-            "revYearAgo": 5232123680,
-            "revGrowth": 24.7,
+            "revYearAgo": 5232096810,
+            "revGrowth": 25,
             "revCur": "USD"
           }
         ],
@@ -54706,9 +54622,9 @@ window.TEAM2_DATA = {
             "period": "0y",
             "endDate": "2026-12-31",
             "cur": "USD",
-            "now": 9.45,
+            "now": 9.44,
             "d7": 0,
-            "d30": 3.7,
+            "d30": 0,
             "d90": 3.8,
             "ago90": 9.1,
             "up7": 13,
@@ -54720,11 +54636,11 @@ window.TEAM2_DATA = {
             "period": "+1y",
             "endDate": "2027-12-31",
             "cur": "USD",
-            "now": 12.16,
-            "d7": -0.1,
-            "d30": 4.7,
-            "d90": 8,
-            "ago90": 11.26,
+            "now": 12.21,
+            "d7": 0.2,
+            "d30": 0.6,
+            "d90": 7.4,
+            "ago90": 11.37,
             "up7": 12,
             "up30": 13,
             "down7": 1,
@@ -54795,43 +54711,43 @@ window.TEAM2_DATA = {
         "nextEarnings": {
           "date": "2027-01-27",
           "upcoming": true,
-          "estimated": true
+          "estimated": false
         }
       },
       "setup": {
         "state": "pre",
         "grade": "C",
-        "asOf": "2026-11-27",
-        "pivot": 451.86,
-        "stop": 433.52,
-        "adrPct": 8.23,
-        "distToPivotPct": -50.66,
-        "distToPivotAdr": -6.16,
-        "riskPerSharePct": 4.06,
-        "extensionAdr": -0.19,
+        "asOf": "2026-11-30",
+        "pivot": 448,
+        "stop": 428.64,
+        "adrPct": 8.18,
+        "distToPivotPct": -47.19,
+        "distToPivotAdr": -5.77,
+        "riskPerSharePct": 4.32,
+        "extensionAdr": 0.59,
         "breakDate": null,
         "metrics": {
-          "baseBars": 40,
-          "baseWeeks": 8,
-          "depthPct": 57.8,
-          "priorMovePct": 52.2,
+          "baseBars": 39,
+          "baseWeeks": 7.8,
+          "depthPct": 57.4,
+          "priorMovePct": 50.9,
           "higherLows": 0,
-          "contraction": 0.85,
-          "closeRange10Adr": 2.4,
-          "surf10": -0.19,
-          "surf20": -0.85,
-          "slope20": -8.87,
+          "contraction": 0.78,
+          "closeRange10Adr": 1.6,
+          "surf10": 0.59,
+          "surf20": -0.01,
+          "slope20": -7.76,
           "baseLow": 190.91,
           "lastSwingLow": 211.63
         },
         "reasons": [
-          "선행 상승 +52%",
-          "베이스 8주",
-          "✗ 깊이 57.8%",
+          "선행 상승 +51%",
+          "베이스 7.8주",
+          "✗ 깊이 57.4%",
           "✗ 저점 상승 0회",
-          "진폭 0.85배 · 10일 종가폭 2.4 ADR",
-          "✗ 10일선 -0.2 ADR · 20일선 -0.9 ADR",
-          "✗ 20일선 기울기 -8.87%"
+          "진폭 0.78배 · 10일 종가폭 1.6 ADR",
+          "✗ 10일선 +0.6 ADR · 20일선 0 ADR",
+          "✗ 20일선 기울기 -7.76%"
         ]
       },
       "checks": {
@@ -54839,32 +54755,32 @@ window.TEAM2_DATA = {
           {
             "item": "선행 상승",
             "status": "충족",
-            "evidence": "선행 상승 52% · 기준 30%↑"
+            "evidence": "선행 상승 51% · 기준 30%↑"
           },
           {
             "item": "횡보 길이",
             "status": "충족",
-            "evidence": "베이스 8주 · 기준 2~8주"
+            "evidence": "베이스 7.8주 · 기준 2~8주"
           },
           {
             "item": "저점 높아짐",
             "status": "미충족",
-            "evidence": "저점 상승 0회 · 진폭 0.85배(1 미만이면 좁아짐)"
+            "evidence": "저점 상승 0회 · 진폭 0.78배(1 미만이면 좁아짐)"
           },
           {
             "item": "깊이",
             "status": "미충족",
-            "evidence": "베이스 깊이 57.8% · ADR 8.23%의 7배 · 선행 상승의 절반 26%"
+            "evidence": "베이스 깊이 57.4% · ADR 8.18%의 7배 · 선행 상승의 절반 25%"
           },
           {
             "item": "이평선 위",
             "status": "미충족",
-            "evidence": "종가 222.96 · 20일선 238.63 · 50일선 318.53 — 50일선 아래(원문: 사지 않음)"
+            "evidence": "종가 236.6 · 20일선 236.74 · 50일선 315.84 — 50일선 아래(원문: 사지 않음)"
           },
           {
             "item": "거래량 마름",
             "status": "미충족",
-            "evidence": "최근 5일 거래량 = 20일 평균의 0.97배 (보통) · 기준 0.7 이하"
+            "evidence": "최근 5일 거래량 = 20일 평균의 0.95배 (보통) · 기준 0.7 이하"
           },
           {
             "item": "돌파 거래량",
@@ -54874,17 +54790,17 @@ window.TEAM2_DATA = {
           {
             "item": "피벗 거리",
             "status": "미충족",
-            "evidence": "피벗 451.86까지 -50.66% (-6.16 ADR) · 기준 1 ADR 이내"
+            "evidence": "피벗 448까지 -47.19% (-5.77 ADR) · 기준 1 ADR 이내"
           },
           {
             "item": "손절 폭",
             "status": "충족",
-            "evidence": "예비 손절 폭 4.06% · ADR 8.23%"
+            "evidence": "예비 손절 폭 4.32% · ADR 8.18%"
           },
           {
             "item": "10일선 이격",
             "status": "충족",
-            "evidence": "10일선 위 -0.2 ADR · 기준 2 ADR 이하"
+            "evidence": "10일선 위 0.6 ADR · 기준 2 ADR 이하"
           },
           {
             "item": "시장",
@@ -54911,7 +54827,7 @@ window.TEAM2_DATA = {
           {
             "item": "S 수급",
             "status": "미충족",
-            "evidence": "최근 5일 거래량 0.97배(20일 평균 대비) · 오늘 거래대금 0.56배(상승일) · 상장주식 156M주(한국투자증권) · 유통주식은 확인 불가"
+            "evidence": "최근 5일 거래량 0.95배(20일 평균 대비) · 오늘 거래대금 0.56배(상승일) · 상장주식 156M주(한국투자증권) · 유통주식은 확인 불가"
           },
           {
             "item": "L 주도주",
@@ -54996,7 +54912,7 @@ window.TEAM2_DATA = {
       "epsNy": 19.99,
       "bbCenterBrk5d": false,
       "newHigh52": false,
-      "apiCalled": true,
+      "apiCalled": false,
       "siteRankPct6": 18.67,
       "fs": {
         "sale": [
@@ -55026,12 +54942,12 @@ window.TEAM2_DATA = {
         "m3": 0,
         "m6": 0
       },
-      "ma150Slope": 3.63,
+      "ma150Slope": 3.65,
       "ta": {
-        "price": 710.08,
-        "resistance": null,
+        "price": 705.67,
+        "resistance": 713.01,
         "support": 613.71,
-        "contraction": 0.85,
+        "contraction": 0.93,
         "trend": "up"
       },
       "top2Gaps": {
@@ -55409,7 +55325,7 @@ window.TEAM2_DATA = {
       "nameKo": "카브코 인더스트리스",
       "nameEn": "CAVCO INDUSTRIES",
       "detail": {
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "nameKo": "카브코 인더스트리스",
         "nameEn": "CAVCO INDUSTRIES",
         "infomaxCode": "NAS:CVCO",
@@ -55707,20 +55623,20 @@ window.TEAM2_DATA = {
       "cnbc": [],
       "kis": {
         "ticker": "CVCO",
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "source": "한국투자증권 Open API",
-        "per": 30.09,
-        "pbr": 4.79,
+        "per": 29.9,
+        "pbr": 4.76,
         "eps": 23.6,
         "bps": 148.4,
         "shares": 7630410,
-        "marketCapM": 5418,
-        "high52": 713.005,
-        "high52Date": "2026-01-22",
+        "marketCapM": 5385,
+        "high52": 719.55,
+        "high52Date": "2026-11-30",
         "low52": 443.335,
         "low52Date": "2026-05-19",
-        "last": 710.08,
-        "prevClose": 694.9,
+        "last": 705.67,
+        "prevClose": 710.08,
         "nameKo": "카브코 인더스트리스",
         "nameEn": "CAVCO INDUSTRIES",
         "listedOn": null,
@@ -55730,7 +55646,7 @@ window.TEAM2_DATA = {
       "estimates": {
         "ticker": "CVCO",
         "url": "https://finance.yahoo.com/quote/CVCO/analysis/",
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "source": "Yahoo Finance",
         "periods": [
           {
@@ -55920,20 +55836,20 @@ window.TEAM2_DATA = {
         "nextEarnings": {
           "date": "2027-01-28",
           "upcoming": true,
-          "estimated": true
+          "estimated": false
         }
       },
       "setup": {
         "state": "post",
         "grade": "B",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "pivot": 692.86,
         "stop": 665.85,
-        "adrPct": 3.81,
-        "distToPivotPct": 2.49,
-        "distToPivotAdr": 0.65,
+        "adrPct": 3.61,
+        "distToPivotPct": 1.85,
+        "distToPivotAdr": 0.51,
         "riskPerSharePct": 3.9,
-        "extensionAdr": 1.8,
+        "extensionAdr": 1.49,
         "breakDate": "2026-11-25",
         "metrics": {
           "baseBars": 16,
@@ -55979,17 +55895,17 @@ window.TEAM2_DATA = {
           {
             "item": "깊이",
             "status": "충족",
-            "evidence": "베이스 깊이 11.4% · ADR 3.81%의 3배 · 선행 상승의 절반 19%"
+            "evidence": "베이스 깊이 11.4% · ADR 3.61%의 3.2배 · 선행 상승의 절반 19%"
           },
           {
             "item": "이평선 위",
             "status": "충족",
-            "evidence": "종가 710.08 · 20일선 656.31 · 50일선 588.12"
+            "evidence": "종가 705.67 · 20일선 660.64 · 50일선 591.61"
           },
           {
             "item": "거래량 마름",
             "status": "미충족",
-            "evidence": "최근 5일 거래량 = 20일 평균의 0.77배 (보통) · 기준 0.7 이하"
+            "evidence": "최근 5일 거래량 = 20일 평균의 0.89배 (보통) · 기준 0.7 이하"
           },
           {
             "item": "돌파 거래량",
@@ -56004,12 +55920,12 @@ window.TEAM2_DATA = {
           {
             "item": "손절 폭",
             "status": "미충족",
-            "evidence": "예비 손절 폭 3.9% · ADR 3.81%"
+            "evidence": "예비 손절 폭 3.9% · ADR 3.61%"
           },
           {
             "item": "10일선 이격",
             "status": "충족",
-            "evidence": "10일선 위 1.8 ADR · 기준 2 ADR 이하"
+            "evidence": "10일선 위 1.5 ADR · 기준 2 ADR 이하"
           },
           {
             "item": "시장",
@@ -56036,7 +55952,7 @@ window.TEAM2_DATA = {
           {
             "item": "S 수급",
             "status": "미충족",
-            "evidence": "최근 5일 거래량 0.77배(20일 평균 대비) · 오늘 거래대금 0.47배(상승일) · 상장주식 8M주(한국투자증권) · 유통주식은 확인 불가"
+            "evidence": "최근 5일 거래량 0.89배(20일 평균 대비) · 오늘 거래대금 0.47배(상승일) · 상장주식 8M주(한국투자증권) · 유통주식은 확인 불가"
           },
           {
             "item": "L 주도주",
@@ -56121,7 +56037,7 @@ window.TEAM2_DATA = {
       "epsNy": -35.68,
       "bbCenterBrk5d": false,
       "newHigh52": false,
-      "apiCalled": true,
+      "apiCalled": false,
       "siteRankPct6": 24.17,
       "fs": {
         "sale": [
@@ -56151,12 +56067,12 @@ window.TEAM2_DATA = {
         "m3": 0,
         "m6": 0
       },
-      "ma150Slope": 0.37,
+      "ma150Slope": 0.56,
       "ta": {
-        "price": 211.67,
+        "price": 213.64,
         "resistance": 220,
         "support": 201.35,
-        "contraction": 0.77,
+        "contraction": 0.83,
         "trend": "mixed"
       },
       "top2Gaps": {
@@ -56494,7 +56410,7 @@ window.TEAM2_DATA = {
       "nameKo": "넥스타 미디어 그룹",
       "nameEn": "NEXSTAR MEDIA GROUP INC",
       "detail": {
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "nameKo": "넥스타 미디어 그룹",
         "nameEn": "NEXSTAR MEDIA GROUP INC",
         "infomaxCode": "NAS:NXST",
@@ -56799,20 +56715,20 @@ window.TEAM2_DATA = {
       ],
       "kis": {
         "ticker": "NXST",
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "source": "한국투자증권 Open API",
-        "per": 19.27,
-        "pbr": 2.64,
+        "per": 19.45,
+        "pbr": 2.66,
         "eps": 10.99,
         "bps": 80.21,
         "shares": 30821000,
-        "marketCapM": 6524,
+        "marketCapM": 6585,
         "high52": 246.8314,
         "high52Date": "2026-03-05",
         "low52": 151.5658,
         "low52Date": "2026-06-25",
-        "last": 211.67,
-        "prevClose": 209.15,
+        "last": 213.64,
+        "prevClose": 211.67,
         "nameKo": "넥스타 미디어 그룹",
         "nameEn": "NEXSTAR MEDIA GROUP INC",
         "listedOn": null,
@@ -56822,7 +56738,7 @@ window.TEAM2_DATA = {
       "estimates": {
         "ticker": "NXST",
         "url": "https://finance.yahoo.com/quote/NXST/analysis/",
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "source": "Yahoo Finance",
         "periods": [
           {
@@ -57010,22 +56926,22 @@ window.TEAM2_DATA = {
           ]
         },
         "nextEarnings": {
-          "date": "2026-11-05",
-          "upcoming": false,
+          "date": "2027-02-25",
+          "upcoming": true,
           "estimated": false
         }
       },
       "setup": {
         "state": "post",
         "grade": "A",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "pivot": 211.5,
         "stop": 203.33,
-        "adrPct": 3.83,
-        "distToPivotPct": 0.08,
-        "distToPivotAdr": 0.02,
+        "adrPct": 3.86,
+        "distToPivotPct": 1.01,
+        "distToPivotAdr": 0.26,
         "riskPerSharePct": 3.86,
-        "extensionAdr": 0.82,
+        "extensionAdr": 0.97,
         "breakDate": "2026-11-27",
         "metrics": {
           "baseBars": 12,
@@ -57071,17 +56987,17 @@ window.TEAM2_DATA = {
           {
             "item": "깊이",
             "status": "충족",
-            "evidence": "베이스 깊이 9.7% · ADR 3.83%의 2.5배 · 선행 상승의 절반 19%"
+            "evidence": "베이스 깊이 9.7% · ADR 3.86%의 2.5배 · 선행 상승의 절반 19%"
           },
           {
             "item": "이평선 위",
             "status": "충족",
-            "evidence": "종가 211.67 · 20일선 198.24 · 50일선 177.01"
+            "evidence": "종가 213.64 · 20일선 200.35 · 50일선 178.16"
           },
           {
             "item": "거래량 마름",
             "status": "충족",
-            "evidence": "최근 5일 거래량 = 20일 평균의 0.63배 · 기준 0.7 이하"
+            "evidence": "최근 5일 거래량 = 20일 평균의 0.69배 · 기준 0.7 이하"
           },
           {
             "item": "돌파 거래량",
@@ -57095,13 +57011,13 @@ window.TEAM2_DATA = {
           },
           {
             "item": "손절 폭",
-            "status": "미충족",
-            "evidence": "예비 손절 폭 3.86% · ADR 3.83%"
+            "status": "충족",
+            "evidence": "예비 손절 폭 3.86% · ADR 3.86%"
           },
           {
             "item": "10일선 이격",
             "status": "충족",
-            "evidence": "10일선 위 0.8 ADR · 기준 2 ADR 이하"
+            "evidence": "10일선 위 1 ADR · 기준 2 ADR 이하"
           },
           {
             "item": "시장",
@@ -57128,7 +57044,7 @@ window.TEAM2_DATA = {
           {
             "item": "S 수급",
             "status": "충족",
-            "evidence": "최근 5일 거래량 0.63배(20일 평균 대비) · 오늘 거래대금 0.5배(상승일) · 상장주식 31M주(한국투자증권) · 유통주식은 확인 불가"
+            "evidence": "최근 5일 거래량 0.69배(20일 평균 대비) · 오늘 거래대금 0.5배(상승일) · 상장주식 31M주(한국투자증권) · 유통주식은 확인 불가"
           },
           {
             "item": "L 주도주",
@@ -57213,7 +57129,7 @@ window.TEAM2_DATA = {
       "epsNy": 7.69,
       "bbCenterBrk5d": false,
       "newHigh52": false,
-      "apiCalled": true,
+      "apiCalled": false,
       "siteRankPct6": 25.97,
       "fs": {
         "sale": [
@@ -57243,9 +57159,9 @@ window.TEAM2_DATA = {
         "m3": 0,
         "m6": 0
       },
-      "ma150Slope": 0.16,
+      "ma150Slope": 0.36,
       "ta": {
-        "price": 111.26,
+        "price": 111.65,
         "resistance": 115.47,
         "support": 108.3,
         "contraction": 0.64,
@@ -57276,7 +57192,7 @@ window.TEAM2_DATA = {
       "nameKo": "크로락스",
       "nameEn": "CLOROX CO",
       "detail": {
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "nameKo": "크로락스",
         "nameEn": "CLOROX CO",
         "infomaxCode": "NYS:CLX",
@@ -57361,6 +57277,19 @@ window.TEAM2_DATA = {
           "ok": true,
           "ticker": "CLX",
           "items": [
+            {
+              "title": "Clorox: 3 Key Takeaways for Long-Term Investors",
+              "url": "https://www.nasdaq.com/articles/clorox-3-key-takeaways-long-term-investors",
+              "date": "2026-11-29",
+              "desc": "Key PointsInput cost inflation for the fiscal year will reach $240 million.",
+              "publisher": "The Motley Fool",
+              "tier1": false,
+              "direct": true,
+              "tickers": [
+                "CLX",
+                "CLX"
+              ]
+            },
             {
               "title": "EYE or CLX: Which Is the Better Value Stock Right Now?",
               "url": "https://www.nasdaq.com/articles/eye-or-clx-which-better-value-stock-right-now",
@@ -57448,18 +57377,6 @@ window.TEAM2_DATA = {
               "direct": true,
               "tickers": [
                 "CLX",
-                "CLX"
-              ]
-            },
-            {
-              "title": "CLX Q1 Earnings Call Highlights Inflation and Margin Pressures",
-              "url": "https://www.nasdaq.com/articles/clx-q1-earnings-call-highlights-inflation-and-margin-pressures",
-              "date": "2026-11-03",
-              "desc": "Clorox maintains fiscal 2027 guidance despite rising input costs and margin pressures, banking on pricing, productivity gains and GOJO integration savings.",
-              "publisher": "Zacks",
-              "tier1": false,
-              "direct": true,
-              "tickers": [
                 "CLX"
               ]
             }
@@ -57591,20 +57508,20 @@ window.TEAM2_DATA = {
       ],
       "kis": {
         "ticker": "CLX",
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "source": "한국투자증권 Open API",
-        "per": 20.03,
+        "per": 20.1,
         "pbr": 0,
         "eps": 5.55,
         "bps": 0,
         "shares": 121147000,
-        "marketCapM": 13479,
+        "marketCapM": 13526,
         "high52": 124.025,
         "high52Date": "2026-02-26",
         "low52": 77.9879,
         "low52Date": "2026-10-01",
-        "last": 111.26,
-        "prevClose": 110.94,
+        "last": 111.65,
+        "prevClose": 111.26,
         "nameKo": "크로락스",
         "nameEn": "CLOROX CO",
         "listedOn": null,
@@ -57614,7 +57531,7 @@ window.TEAM2_DATA = {
       "estimates": {
         "ticker": "CLX",
         "url": "https://finance.yahoo.com/quote/CLX/analysis/",
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "source": "Yahoo Finance",
         "periods": [
           {
@@ -57884,15 +57801,15 @@ window.TEAM2_DATA = {
         "nextEarnings": {
           "date": "2027-02-02",
           "upcoming": true,
-          "estimated": true
+          "estimated": false
         }
       },
       "setup": {
         "state": "none",
         "grade": null,
-        "asOf": "2026-11-27",
-        "adrPct": 3.76,
-        "extensionAdr": 0.84,
+        "asOf": "2026-11-30",
+        "adrPct": 3.64,
+        "extensionAdr": 0.91,
         "breakDate": null,
         "metrics": null,
         "reasons": [
@@ -57924,12 +57841,12 @@ window.TEAM2_DATA = {
           {
             "item": "이평선 위",
             "status": "충족",
-            "evidence": "종가 111.26 · 20일선 103.76 · 50일선 92.19"
+            "evidence": "종가 111.65 · 20일선 104.94 · 50일선 92.76"
           },
           {
             "item": "거래량 마름",
             "status": "충족",
-            "evidence": "최근 5일 거래량 = 20일 평균의 0.64배 · 기준 0.7 이하"
+            "evidence": "최근 5일 거래량 = 20일 평균의 0.62배 · 기준 0.7 이하"
           },
           {
             "item": "돌파 거래량",
@@ -57949,7 +57866,7 @@ window.TEAM2_DATA = {
           {
             "item": "10일선 이격",
             "status": "충족",
-            "evidence": "10일선 위 0.8 ADR · 기준 2 ADR 이하"
+            "evidence": "10일선 위 0.9 ADR · 기준 2 ADR 이하"
           },
           {
             "item": "시장",
@@ -57976,7 +57893,7 @@ window.TEAM2_DATA = {
           {
             "item": "S 수급",
             "status": "충족",
-            "evidence": "최근 5일 거래량 0.64배(20일 평균 대비) · 오늘 거래대금 0.24배(상승일) · 상장주식 121M주(한국투자증권) · 유통주식은 확인 불가"
+            "evidence": "최근 5일 거래량 0.62배(20일 평균 대비) · 오늘 거래대금 0.24배(상승일) · 상장주식 121M주(한국투자증권) · 유통주식은 확인 불가"
           },
           {
             "item": "L 주도주",
@@ -58061,7 +57978,7 @@ window.TEAM2_DATA = {
       "epsNy": 12.44,
       "bbCenterBrk5d": false,
       "newHigh52": false,
-      "apiCalled": true,
+      "apiCalled": false,
       "siteRankPct6": 16.23,
       "fs": {
         "sale": [
@@ -58091,12 +58008,12 @@ window.TEAM2_DATA = {
         "m3": 4,
         "m6": 0
       },
-      "ma150Slope": 2.74,
+      "ma150Slope": 2.91,
       "ta": {
-        "price": 719.23,
-        "resistance": 726.41,
-        "support": 665.25,
-        "contraction": 0.56,
+        "price": 709.24,
+        "resistance": 713.11,
+        "support": 672.72,
+        "contraction": 0.7,
         "trend": "up"
       },
       "top2Gaps": {
@@ -58453,7 +58370,7 @@ window.TEAM2_DATA = {
       "nameKo": "아이덱스 래버러토리스",
       "nameEn": "IDEXX LABORATORIES INC",
       "detail": {
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "nameKo": "아이덱스 래버러토리스",
         "nameEn": "IDEXX LABORATORIES INC",
         "infomaxCode": "NAS:IDXX",
@@ -58539,6 +58456,31 @@ window.TEAM2_DATA = {
           "ticker": "IDXX",
           "items": [
             {
+              "title": "Idexx Laboratories Reaches Analyst Target Price",
+              "url": "https://www.nasdaq.com/articles/idexx-laboratories-reaches-analyst-target-price",
+              "date": "2026-11-30",
+              "desc": "In recent trading, shares of Idexx Laboratories, Inc. (Symbol: IDXX) have crossed above the average analyst 12-month target price of $714.73, changing hands for $719.23/share. When a stock reaches the target an analyst has set, the analyst logically has two ways to react: downgr",
+              "publisher": "BNK Invest",
+              "tier1": false,
+              "direct": true,
+              "tickers": [
+                "IDXX"
+              ]
+            },
+            {
+              "title": "IDEXX: 3 Key Takeaways for Long-Term Investors",
+              "url": "https://www.nasdaq.com/articles/idexx-3-key-takeaways-long-term-investors",
+              "date": "2026-11-30",
+              "desc": "Key PointsIDEXX raised full-year revenue guidance to $4.741 billion to $4.767 billion.",
+              "publisher": "The Motley Fool",
+              "tier1": false,
+              "direct": true,
+              "tickers": [
+                "IDXX",
+                "IDXX"
+              ]
+            },
+            {
               "title": "Idexx (IDXX) is an Incredible Growth Stock: 3 Reasons Why",
               "url": "https://www.nasdaq.com/articles/idexx-idxx-incredible-growth-stock-3-reasons-why",
               "date": "2026-11-23",
@@ -58560,6 +58502,20 @@ window.TEAM2_DATA = {
               "direct": true,
               "tickers": [
                 "IDXX"
+              ]
+            },
+            {
+              "title": "3 Medical Instruments Stocks Turning to GenAI Amid Industry Pressures",
+              "url": "https://www.nasdaq.com/articles/3-medical-instruments-stocks-turning-genai-amid-industry-pressures",
+              "date": "2026-11-30",
+              "desc": "GenAI offers growth opportunities for GKOS, IDXX and ISRG, but regulatory uncertainties and industry pressures are likely to challenge adoption.",
+              "publisher": "Zacks",
+              "tier1": false,
+              "direct": false,
+              "tickers": [
+                "ISRG",
+                "IDXX",
+                "GKOS"
               ]
             },
             {
@@ -58591,8 +58547,8 @@ window.TEAM2_DATA = {
               ]
             }
           ],
-          "directCount": 2,
-          "total": 4,
+          "directCount": 4,
+          "total": 7,
           "note": "Nasdaq RSS · <nasdaq:tickers> 3개 이하만. 제목에 종목명이 없는 항목은 동종업계 언급일 수 있어 \"관련\"으로 표시합니다. 발행처가 Zacks·Motley Fool 등 애그리게이터일 수 있으니 원문 링크로 확인하세요."
         },
         "filings": [
@@ -58702,20 +58658,20 @@ window.TEAM2_DATA = {
       "cnbc": [],
       "kis": {
         "ticker": "IDXX",
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "source": "한국투자증권 Open API",
-        "per": 48.48,
-        "pbr": 30.32,
+        "per": 47.8,
+        "pbr": 29.9,
         "eps": 14.84,
         "bps": 23.72,
         "shares": 78786300,
-        "marketCapM": 56665,
-        "high52": 757.235,
-        "high52Date": "2025-11-28",
+        "marketCapM": 55878,
+        "high52": 746.77,
+        "high52Date": "2025-12-01",
         "low52": 500.61,
         "low52Date": "2026-09-11",
-        "last": 719.23,
-        "prevClose": 709.46,
+        "last": 709.235,
+        "prevClose": 719.23,
         "nameKo": "아이덱스 래버러토리스",
         "nameEn": "IDEXX LABORATORIES INC",
         "listedOn": null,
@@ -58725,7 +58681,7 @@ window.TEAM2_DATA = {
       "estimates": {
         "ticker": "IDXX",
         "url": "https://finance.yahoo.com/quote/IDXX/analysis/",
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "source": "Yahoo Finance",
         "periods": [
           {
@@ -58945,15 +58901,15 @@ window.TEAM2_DATA = {
         "nextEarnings": {
           "date": "2027-02-01",
           "upcoming": true,
-          "estimated": false
+          "estimated": true
         }
       },
       "setup": {
         "state": "none",
         "grade": null,
-        "asOf": "2026-11-27",
-        "adrPct": 3.7,
-        "extensionAdr": 0.77,
+        "asOf": "2026-11-30",
+        "adrPct": 3.48,
+        "extensionAdr": 0.41,
         "breakDate": null,
         "metrics": null,
         "reasons": [
@@ -58985,12 +58941,12 @@ window.TEAM2_DATA = {
           {
             "item": "이평선 위",
             "status": "충족",
-            "evidence": "종가 719.23 · 20일선 686.57 · 50일선 595.62"
+            "evidence": "종가 709.24 · 20일선 694.47 · 50일선 599.57"
           },
           {
             "item": "거래량 마름",
             "status": "미충족",
-            "evidence": "최근 5일 거래량 = 20일 평균의 0.75배 (보통) · 기준 0.7 이하"
+            "evidence": "최근 5일 거래량 = 20일 평균의 0.92배 (보통) · 기준 0.7 이하"
           },
           {
             "item": "돌파 거래량",
@@ -59010,7 +58966,7 @@ window.TEAM2_DATA = {
           {
             "item": "10일선 이격",
             "status": "충족",
-            "evidence": "10일선 위 0.8 ADR · 기준 2 ADR 이하"
+            "evidence": "10일선 위 0.4 ADR · 기준 2 ADR 이하"
           },
           {
             "item": "시장",
@@ -59037,7 +58993,7 @@ window.TEAM2_DATA = {
           {
             "item": "S 수급",
             "status": "미충족",
-            "evidence": "최근 5일 거래량 0.75배(20일 평균 대비) · 오늘 거래대금 0.41배(상승일) · 상장주식 79M주(한국투자증권) · 유통주식은 확인 불가"
+            "evidence": "최근 5일 거래량 0.92배(20일 평균 대비) · 오늘 거래대금 0.41배(상승일) · 상장주식 79M주(한국투자증권) · 유통주식은 확인 불가"
           },
           {
             "item": "L 주도주",
@@ -59122,7 +59078,7 @@ window.TEAM2_DATA = {
       "epsNy": 2.38,
       "bbCenterBrk5d": false,
       "newHigh52": false,
-      "apiCalled": true,
+      "apiCalled": false,
       "siteRankPct6": 3.52,
       "fs": {
         "sale": [
@@ -59152,12 +59108,12 @@ window.TEAM2_DATA = {
         "m3": 0,
         "m6": 0
       },
-      "ma150Slope": 4.93,
+      "ma150Slope": 5.06,
       "ta": {
-        "price": 142.59,
-        "resistance": 144.48,
+        "price": 139.15,
+        "resistance": 139.94,
         "support": 132.21,
-        "contraction": 0.78,
+        "contraction": 0.83,
         "trend": "up"
       },
       "top2Gaps": {
@@ -59185,7 +59141,7 @@ window.TEAM2_DATA = {
       "nameKo": "인터파퓸스",
       "nameEn": "INTERPARFUMS INC",
       "detail": {
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "nameKo": "인터파퓸스",
         "nameEn": "INTERPARFUMS INC",
         "infomaxCode": "NAS:IPAR",
@@ -59477,20 +59433,20 @@ window.TEAM2_DATA = {
       "cnbc": [],
       "kis": {
         "ticker": "IPAR",
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "source": "한국투자증권 Open API",
-        "per": 26.85,
-        "pbr": 5.2,
+        "per": 26.2,
+        "pbr": 5.07,
         "eps": 5.31,
         "bps": 27.43,
         "shares": 32027600,
-        "marketCapM": 4567,
+        "marketCapM": 4457,
         "high52": 143.34,
         "high52Date": "2026-11-27",
         "low52": 76.8897,
         "low52Date": "2025-12-02",
-        "last": 142.59,
-        "prevClose": 142.65,
+        "last": 139.15,
+        "prevClose": 142.59,
         "nameKo": "인터파퓸스",
         "nameEn": "INTERPARFUMS INC",
         "listedOn": null,
@@ -59500,7 +59456,7 @@ window.TEAM2_DATA = {
       "estimates": {
         "ticker": "IPAR",
         "url": "https://finance.yahoo.com/quote/IPAR/analysis/",
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "source": "Yahoo Finance",
         "periods": [
           {
@@ -59690,15 +59646,15 @@ window.TEAM2_DATA = {
         "nextEarnings": {
           "date": "2027-02-23",
           "upcoming": true,
-          "estimated": true
+          "estimated": false
         }
       },
       "setup": {
         "state": "none",
         "grade": null,
-        "asOf": "2026-11-27",
-        "adrPct": 3.15,
-        "extensionAdr": 1.33,
+        "asOf": "2026-11-30",
+        "adrPct": 3.21,
+        "extensionAdr": 0.43,
         "breakDate": null,
         "metrics": null,
         "reasons": [
@@ -59730,12 +59686,12 @@ window.TEAM2_DATA = {
           {
             "item": "이평선 위",
             "status": "충족",
-            "evidence": "종가 142.59 · 20일선 132.49 · 50일선 121.66"
+            "evidence": "종가 139.15 · 20일선 133.63 · 50일선 122.19"
           },
           {
             "item": "거래량 마름",
             "status": "미충족",
-            "evidence": "최근 5일 거래량 = 20일 평균의 1.01배 · 기준 0.7 이하"
+            "evidence": "최근 5일 거래량 = 20일 평균의 0.99배 (보통) · 기준 0.7 이하"
           },
           {
             "item": "돌파 거래량",
@@ -59755,7 +59711,7 @@ window.TEAM2_DATA = {
           {
             "item": "10일선 이격",
             "status": "충족",
-            "evidence": "10일선 위 1.3 ADR · 기준 2 ADR 이하"
+            "evidence": "10일선 위 0.4 ADR · 기준 2 ADR 이하"
           },
           {
             "item": "시장",
@@ -59782,7 +59738,7 @@ window.TEAM2_DATA = {
           {
             "item": "S 수급",
             "status": "미충족",
-            "evidence": "최근 5일 거래량 1.01배(20일 평균 대비) · 오늘 거래대금 0.44배 · 상장주식 32M주(한국투자증권) · 유통주식은 확인 불가"
+            "evidence": "최근 5일 거래량 0.99배(20일 평균 대비) · 오늘 거래대금 0.44배 · 상장주식 32M주(한국투자증권) · 유통주식은 확인 불가"
           },
           {
             "item": "L 주도주",
@@ -59867,7 +59823,7 @@ window.TEAM2_DATA = {
       "epsNy": 12.23,
       "bbCenterBrk5d": false,
       "newHigh52": false,
-      "apiCalled": true,
+      "apiCalled": false,
       "siteRankPct6": 3.16,
       "fs": {
         "sale": [
@@ -59897,12 +59853,12 @@ window.TEAM2_DATA = {
         "m3": 0,
         "m6": 0
       },
-      "ma150Slope": 3.21,
+      "ma150Slope": 3.28,
       "ta": {
-        "price": 167.57,
-        "resistance": 175.85,
+        "price": 163.96,
+        "resistance": 165,
         "support": 154.61,
-        "contraction": 0.75,
+        "contraction": 0.76,
         "trend": "up"
       },
       "top2Gaps": {
@@ -60293,7 +60249,7 @@ window.TEAM2_DATA = {
       "nameKo": "팔로마 홀딩스",
       "nameEn": "PALOMAR HOLDINGS INC",
       "detail": {
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "nameKo": "팔로마 홀딩스",
         "nameEn": "PALOMAR HOLDINGS INC",
         "infomaxCode": "NAS:PLMR",
@@ -60378,6 +60334,18 @@ window.TEAM2_DATA = {
           "ok": true,
           "ticker": "PLMR",
           "items": [
+            {
+              "title": "Why Palomar (PLMR) is a Top Momentum Stock for the Long-Term",
+              "url": "https://www.nasdaq.com/articles/why-palomar-plmr-top-momentum-stock-long-term",
+              "date": "2026-11-30",
+              "desc": "The Zacks Style Scores offers investors a way to easily find top-rated stocks based on their investing style. Here's why you should take advantage.",
+              "publisher": "Zacks",
+              "tier1": false,
+              "direct": true,
+              "tickers": [
+                "PLMR"
+              ]
+            },
             {
               "title": "Palomar Holdings, Inc. Raises Full-Year 2026 Adjusted Net Income Guidance to $280M - $285M",
               "url": "https://www.nasdaq.com/articles/palomar-holdings-inc-raises-full-year-2026-adjusted-net-income-guidance-280m-285m",
@@ -60464,23 +60432,10 @@ window.TEAM2_DATA = {
                 "PLMR",
                 "RDZN"
               ]
-            },
-            {
-              "title": "American Financial Group (AFG) Q3 Earnings and Revenues Top Estimates",
-              "url": "https://www.nasdaq.com/articles/american-financial-group-afg-q3-earnings-and-revenues-top-estimates",
-              "date": "2026-11-03",
-              "desc": "American Financial (AFG) delivered earnings and revenue surprises of +13.43% and +4.18%, respectively, for the quarter ended September 2026. Do the numbers hold clues to what lies ahead for the stock?",
-              "publisher": "Zacks",
-              "tier1": false,
-              "direct": false,
-              "tickers": [
-                "AFG",
-                "PLMR"
-              ]
             }
           ],
-          "directCount": 7,
-          "total": 9,
+          "directCount": 8,
+          "total": 10,
           "note": "Nasdaq RSS · <nasdaq:tickers> 3개 이하만. 제목에 종목명이 없는 항목은 동종업계 언급일 수 있어 \"관련\"으로 표시합니다. 발행처가 Zacks·Motley Fool 등 애그리게이터일 수 있으니 원문 링크로 확인하세요."
         },
         "filings": [
@@ -60592,20 +60547,20 @@ window.TEAM2_DATA = {
       "cnbc": [],
       "kis": {
         "ticker": "PLMR",
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "source": "한국투자증권 Open API",
-        "per": 20.97,
-        "pbr": 4.47,
+        "per": 20.52,
+        "pbr": 4.38,
         "eps": 7.99,
         "bps": 37.47,
         "shares": 26294900,
-        "marketCapM": 4406,
+        "marketCapM": 4311,
         "high52": 169.315,
         "high52Date": "2026-11-24",
         "low52": 100.1799,
         "low52Date": "2026-06-03",
-        "last": 167.57,
-        "prevClose": 167.74,
+        "last": 163.96,
+        "prevClose": 167.57,
         "nameKo": "팔로마 홀딩스",
         "nameEn": "PALOMAR HOLDINGS INC",
         "listedOn": "2019-04-16",
@@ -60615,7 +60570,7 @@ window.TEAM2_DATA = {
       "estimates": {
         "ticker": "PLMR",
         "url": "https://finance.yahoo.com/quote/PLMR/analysis/",
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "source": "Yahoo Finance",
         "periods": [
           {
@@ -60841,9 +60796,9 @@ window.TEAM2_DATA = {
       "setup": {
         "state": "none",
         "grade": null,
-        "asOf": "2026-11-27",
-        "adrPct": 3.45,
-        "extensionAdr": 0.9,
+        "asOf": "2026-11-30",
+        "adrPct": 3.48,
+        "extensionAdr": 0.2,
         "breakDate": null,
         "metrics": null,
         "reasons": [
@@ -60875,12 +60830,12 @@ window.TEAM2_DATA = {
           {
             "item": "이평선 위",
             "status": "충족",
-            "evidence": "종가 167.57 · 20일선 157.1 · 50일선 142.4"
+            "evidence": "종가 163.96 · 20일선 158.28 · 50일선 142.96"
           },
           {
             "item": "거래량 마름",
             "status": "미충족",
-            "evidence": "최근 5일 거래량 = 20일 평균의 0.96배 (보통) · 기준 0.7 이하"
+            "evidence": "최근 5일 거래량 = 20일 평균의 0.87배 (보통) · 기준 0.7 이하"
           },
           {
             "item": "돌파 거래량",
@@ -60900,7 +60855,7 @@ window.TEAM2_DATA = {
           {
             "item": "10일선 이격",
             "status": "충족",
-            "evidence": "10일선 위 0.9 ADR · 기준 2 ADR 이하"
+            "evidence": "10일선 위 0.2 ADR · 기준 2 ADR 이하"
           },
           {
             "item": "시장",
@@ -60927,7 +60882,7 @@ window.TEAM2_DATA = {
           {
             "item": "S 수급",
             "status": "미충족",
-            "evidence": "최근 5일 거래량 0.96배(20일 평균 대비) · 오늘 거래대금 0.31배 · 상장주식 26M주(한국투자증권) · 유통주식은 확인 불가"
+            "evidence": "최근 5일 거래량 0.87배(20일 평균 대비) · 오늘 거래대금 0.31배 · 상장주식 26M주(한국투자증권) · 유통주식은 확인 불가"
           },
           {
             "item": "L 주도주",
@@ -61012,7 +60967,7 @@ window.TEAM2_DATA = {
       "epsNy": -10.02,
       "bbCenterBrk5d": false,
       "newHigh52": false,
-      "apiCalled": true,
+      "apiCalled": false,
       "siteRankPct6": 2.61,
       "fs": {
         "sale": [
@@ -61042,12 +60997,12 @@ window.TEAM2_DATA = {
         "m3": 0,
         "m6": 0
       },
-      "ma150Slope": 3.46,
+      "ma150Slope": 3.49,
       "ta": {
-        "price": 992.14,
-        "resistance": null,
+        "price": 969.6,
+        "resistance": 981.55,
         "support": 779.08,
-        "contraction": 0.58,
+        "contraction": 0.74,
         "trend": "up"
       },
       "top2Gaps": {
@@ -61075,7 +61030,7 @@ window.TEAM2_DATA = {
       "nameKo": "리제네론 파머슈티컬스",
       "nameEn": "REGENERON PHARMACEUTICALS INC",
       "detail": {
-        "fetchedAt": "2026-11-28",
+        "fetchedAt": "2026-12-01",
         "nameKo": "리제네론 파머슈티컬스",
         "nameEn": "REGENERON PHARMACEUTICALS INC",
         "infomaxCode": "NAS:REGN",
@@ -61404,20 +61359,20 @@ window.TEAM2_DATA = {
       ],
       "kis": {
         "ticker": "REGN",
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "source": "한국투자증권 Open API",
-        "per": 21.9,
-        "pbr": 3.06,
+        "per": 21.41,
+        "pbr": 2.99,
         "eps": 45.3,
         "bps": 323.97,
         "shares": 101631000,
-        "marketCapM": 100832,
-        "high52": 992.57,
-        "high52Date": "2026-11-27",
+        "marketCapM": 98541,
+        "high52": 999.49,
+        "high52Date": "2026-11-30",
         "low52": 590.2288,
         "low52Date": "2026-06-02",
-        "last": 992.14,
-        "prevClose": 981.87,
+        "last": 969.6,
+        "prevClose": 992.14,
         "nameKo": "리제네론 파머슈티컬스",
         "nameEn": "REGENERON PHARMACEUTICALS INC",
         "listedOn": null,
@@ -61427,7 +61382,7 @@ window.TEAM2_DATA = {
       "estimates": {
         "ticker": "REGN",
         "url": "https://finance.yahoo.com/quote/REGN/analysis/",
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "source": "Yahoo Finance",
         "periods": [
           {
@@ -61703,9 +61658,9 @@ window.TEAM2_DATA = {
       "setup": {
         "state": "none",
         "grade": null,
-        "asOf": "2026-11-27",
-        "adrPct": 3.89,
-        "extensionAdr": 0.94,
+        "asOf": "2026-11-30",
+        "adrPct": 3.5,
+        "extensionAdr": 0.36,
         "breakDate": null,
         "metrics": null,
         "reasons": [
@@ -61737,12 +61692,12 @@ window.TEAM2_DATA = {
           {
             "item": "이평선 위",
             "status": "충족",
-            "evidence": "종가 992.14 · 20일선 945.28 · 50일선 845.19"
+            "evidence": "종가 969.6 · 20일선 947.36 · 50일선 848.88"
           },
           {
             "item": "거래량 마름",
             "status": "미충족",
-            "evidence": "최근 5일 거래량 = 20일 평균의 0.76배 (보통) · 기준 0.7 이하"
+            "evidence": "최근 5일 거래량 = 20일 평균의 0.85배 (보통) · 기준 0.7 이하"
           },
           {
             "item": "돌파 거래량",
@@ -61762,7 +61717,7 @@ window.TEAM2_DATA = {
           {
             "item": "10일선 이격",
             "status": "충족",
-            "evidence": "10일선 위 0.9 ADR · 기준 2 ADR 이하"
+            "evidence": "10일선 위 0.4 ADR · 기준 2 ADR 이하"
           },
           {
             "item": "시장",
@@ -61789,7 +61744,7 @@ window.TEAM2_DATA = {
           {
             "item": "S 수급",
             "status": "미충족",
-            "evidence": "최근 5일 거래량 0.76배(20일 평균 대비) · 오늘 거래대금 0.47배(상승일) · 상장주식 102M주(한국투자증권) · 유통주식은 확인 불가"
+            "evidence": "최근 5일 거래량 0.85배(20일 평균 대비) · 오늘 거래대금 0.47배(상승일) · 상장주식 102M주(한국투자증권) · 유통주식은 확인 불가"
           },
           {
             "item": "L 주도주",
@@ -61874,7 +61829,7 @@ window.TEAM2_DATA = {
       "epsNy": 13.67,
       "bbCenterBrk5d": false,
       "newHigh52": false,
-      "apiCalled": true,
+      "apiCalled": false,
       "siteRankPct6": 11.54,
       "fs": {
         "sale": [
@@ -61904,9 +61859,9 @@ window.TEAM2_DATA = {
         "m3": 12,
         "m6": 0
       },
-      "ma150Slope": 1.7,
+      "ma150Slope": 1.75,
       "ta": {
-        "price": 212.24,
+        "price": 208.95,
         "resistance": null,
         "support": 190,
         "contraction": 0.68,
@@ -61925,8 +61880,8 @@ window.TEAM2_DATA = {
       "ma150SlopeDir": "up",
       "wrs": {
         "m1": 0.148,
-        "m3": 0.1932,
-        "m6": 0.2685,
+        "m3": 0.1934,
+        "m6": 0.2684,
         "rankPct6": 22.56,
         "count": 7
       },
@@ -62615,20 +62570,20 @@ window.TEAM2_DATA = {
       "cnbc": [],
       "kis": {
         "ticker": "FCN",
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "source": "한국투자증권 Open API",
-        "per": 26.46,
-        "pbr": 4.37,
+        "per": 26.05,
+        "pbr": 4.3,
         "eps": 8.02,
         "bps": 48.56,
         "shares": 27254200,
-        "marketCapM": 5784,
+        "marketCapM": 5695,
         "high52": 213.7299,
         "high52Date": "2026-11-27",
         "low52": 129.12,
         "low52Date": "2026-09-25",
-        "last": 212.24,
-        "prevClose": 212.29,
+        "last": 208.95,
+        "prevClose": 212.24,
         "nameKo": "FTI 컨설팅",
         "nameEn": "FTI CONSULTING INC",
         "listedOn": null,
@@ -62638,7 +62593,7 @@ window.TEAM2_DATA = {
       "estimates": {
         "ticker": "FCN",
         "url": "https://finance.yahoo.com/quote/FCN/analysis/",
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "source": "Yahoo Finance",
         "periods": [
           {
@@ -62826,45 +62781,21 @@ window.TEAM2_DATA = {
           ]
         },
         "nextEarnings": {
-          "date": "2026-10-29",
-          "upcoming": false,
+          "date": "2027-02-25",
+          "upcoming": true,
           "estimated": false
         }
       },
       "setup": {
-        "state": "post",
-        "grade": "B",
-        "asOf": "2026-11-27",
-        "pivot": 202.3,
-        "stop": 194.88,
-        "adrPct": 3.17,
-        "distToPivotPct": 4.91,
-        "distToPivotAdr": 1.55,
-        "riskPerSharePct": 3.67,
-        "extensionAdr": 0.8,
-        "breakDate": "2026-11-13",
-        "metrics": {
-          "baseBars": 8,
-          "baseWeeks": 1.6,
-          "depthPct": 10.4,
-          "priorMovePct": 56.7,
-          "higherLows": 1,
-          "contraction": 1.33,
-          "closeRange10Adr": 2.1,
-          "surf10": 0.55,
-          "surf20": 3.07,
-          "slope20": 8.8,
-          "baseLow": 181.17,
-          "lastSwingLow": 181.17
-        },
+        "state": "none",
+        "grade": null,
+        "asOf": "2026-11-30",
+        "adrPct": 3.22,
+        "extensionAdr": 0.22,
+        "breakDate": null,
+        "metrics": null,
         "reasons": [
-          "선행 상승 +57%",
-          "✗ 베이스 1.6주",
-          "깊이 10.4%",
-          "저점 상승 1회",
-          "진폭 1.33배 · 10일 종가폭 2.1 ADR",
-          "10일선 +0.5 ADR · 20일선 +3.1 ADR",
-          "20일선 기울기 +8.8%"
+          "쉬는 구간 없음"
         ]
       },
       "checks": {
@@ -62872,52 +62803,52 @@ window.TEAM2_DATA = {
           {
             "item": "선행 상승",
             "status": "충족",
-            "evidence": "선행 상승 57% · 기준 30%↑"
+            "evidence": "3개월 최대상승 66% · 기준 30%↑"
           },
           {
             "item": "횡보 길이",
-            "status": "미충족",
-            "evidence": "베이스 1.6주 — 너무 짧음 · 기준 2~8주"
+            "status": "확인 불가",
+            "evidence": "쉬는 구간(베이스)이 없다"
           },
           {
             "item": "저점 높아짐",
-            "status": "미충족",
-            "evidence": "저점 상승 1회 · 진폭 1.33배(1 미만이면 좁아짐)"
+            "status": "확인 불가",
+            "evidence": "쉬는 구간(베이스)이 없다"
           },
           {
             "item": "깊이",
-            "status": "충족",
-            "evidence": "베이스 깊이 10.4% · ADR 3.17%의 3.3배 · 선행 상승의 절반 28%"
+            "status": "확인 불가",
+            "evidence": "쉬는 구간(베이스)이 없다"
           },
           {
             "item": "이평선 위",
             "status": "충족",
-            "evidence": "종가 212.24 · 20일선 200.69 · 50일선 166.59"
+            "evidence": "종가 208.95 · 20일선 202 · 50일선 167.95"
           },
           {
             "item": "거래량 마름",
             "status": "미충족",
-            "evidence": "최근 5일 거래량 = 20일 평균의 0.74배 (보통) · 기준 0.7 이하"
+            "evidence": "최근 5일 거래량 = 20일 평균의 0.72배 (보통) · 기준 0.7 이하"
           },
           {
             "item": "돌파 거래량",
-            "status": "미충족",
-            "evidence": "2026-11-13 돌파봉 거래량 = 20일 평균의 0.65배 · 기준 2배"
+            "status": "확인 불가",
+            "evidence": "쉬는 구간(베이스)이 없다"
           },
           {
             "item": "피벗 거리",
-            "status": "미충족",
-            "evidence": "이미 2026-11-13 피벗 202.3 돌파 — 추격 구간"
+            "status": "확인 불가",
+            "evidence": "쉬는 구간(베이스)이 없다"
           },
           {
             "item": "손절 폭",
-            "status": "미충족",
-            "evidence": "예비 손절 폭 3.67% · ADR 3.17%"
+            "status": "확인 불가",
+            "evidence": "쉬는 구간(베이스)이 없다"
           },
           {
             "item": "10일선 이격",
             "status": "충족",
-            "evidence": "10일선 위 0.8 ADR · 기준 2 ADR 이하"
+            "evidence": "10일선 위 0.2 ADR · 기준 2 ADR 이하"
           },
           {
             "item": "시장",
@@ -62944,7 +62875,7 @@ window.TEAM2_DATA = {
           {
             "item": "S 수급",
             "status": "미충족",
-            "evidence": "최근 5일 거래량 0.74배(20일 평균 대비) · 오늘 거래대금 0.22배 · 상장주식 27M주(한국투자증권) · 유통주식은 확인 불가"
+            "evidence": "최근 5일 거래량 0.72배(20일 평균 대비) · 오늘 거래대금 0.22배 · 상장주식 27M주(한국투자증권) · 유통주식은 확인 불가"
           },
           {
             "item": "L 주도주",
@@ -63029,7 +62960,7 @@ window.TEAM2_DATA = {
       "epsNy": 9.41,
       "bbCenterBrk5d": false,
       "newHigh52": false,
-      "apiCalled": true,
+      "apiCalled": false,
       "siteRankPct6": 11.27,
       "fs": {
         "sale": [
@@ -63059,12 +62990,12 @@ window.TEAM2_DATA = {
         "m3": 11,
         "m6": 0
       },
-      "ma150Slope": 6.95,
+      "ma150Slope": 6.84,
       "ta": {
-        "price": 162.02,
-        "resistance": 164.24,
-        "support": 119.74,
-        "contraction": 0.96,
+        "price": 160.93,
+        "resistance": 161.88,
+        "support": 153.92,
+        "contraction": 0.9,
         "trend": "up"
       },
       "top2Gaps": {
@@ -63813,20 +63744,20 @@ window.TEAM2_DATA = {
       ],
       "kis": {
         "ticker": "CROX",
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "source": "한국투자증권 Open API",
-        "per": 12.1,
-        "pbr": 5.57,
+        "per": 12.02,
+        "pbr": 5.53,
         "eps": 13.39,
         "bps": 29.1,
         "shares": 45725000,
-        "marketCapM": 7408,
-        "high52": 164.2397,
-        "high52Date": "2026-11-16",
+        "marketCapM": 7359,
+        "high52": 165.32,
+        "high52Date": "2026-11-30",
         "low52": 75.13,
         "low52Date": "2026-03-20",
-        "last": 162.02,
-        "prevClose": 159.93,
+        "last": 160.93,
+        "prevClose": 162.02,
         "nameKo": "크록스",
         "nameEn": "CROCS INC",
         "listedOn": null,
@@ -63836,7 +63767,7 @@ window.TEAM2_DATA = {
       "estimates": {
         "ticker": "CROX",
         "url": "https://finance.yahoo.com/quote/CROX/analysis/",
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "source": "Yahoo Finance",
         "periods": [
           {
@@ -64046,43 +63977,19 @@ window.TEAM2_DATA = {
         "nextEarnings": {
           "date": "2027-02-11",
           "upcoming": true,
-          "estimated": false
+          "estimated": true
         }
       },
       "setup": {
-        "state": "pre",
-        "grade": "A",
-        "asOf": "2026-11-27",
-        "pivot": 164.24,
-        "stop": 158.62,
-        "adrPct": 3.47,
-        "distToPivotPct": -1.35,
-        "distToPivotAdr": -0.39,
-        "riskPerSharePct": 3.42,
-        "extensionAdr": 0.43,
+        "state": "none",
+        "grade": null,
+        "asOf": "2026-11-30",
+        "adrPct": 3.52,
+        "extensionAdr": 0.28,
         "breakDate": null,
-        "metrics": {
-          "baseBars": 20,
-          "baseWeeks": 4,
-          "depthPct": 15.2,
-          "priorMovePct": 51.3,
-          "higherLows": 1,
-          "contraction": 0.96,
-          "closeRange10Adr": 1.6,
-          "surf10": 0.43,
-          "surf20": 0.76,
-          "slope20": 5.56,
-          "baseLow": 139.33,
-          "lastSwingLow": 153.92
-        },
+        "metrics": null,
         "reasons": [
-          "선행 상승 +51%",
-          "베이스 4주",
-          "깊이 15.2%",
-          "저점 상승 1회",
-          "진폭 0.96배 · 10일 종가폭 1.6 ADR",
-          "10일선 +0.4 ADR · 20일선 +0.8 ADR",
-          "20일선 기울기 +5.56%"
+          "쉬는 구간 없음"
         ]
       },
       "checks": {
@@ -64090,52 +63997,52 @@ window.TEAM2_DATA = {
           {
             "item": "선행 상승",
             "status": "충족",
-            "evidence": "선행 상승 51% · 기준 30%↑"
+            "evidence": "3개월 최대상승 51% · 기준 30%↑"
           },
           {
             "item": "횡보 길이",
-            "status": "충족",
-            "evidence": "베이스 4주 · 기준 2~8주"
+            "status": "확인 불가",
+            "evidence": "쉬는 구간(베이스)이 없다"
           },
           {
             "item": "저점 높아짐",
-            "status": "충족",
-            "evidence": "저점 상승 1회 · 진폭 0.96배(1 미만이면 좁아짐)"
+            "status": "확인 불가",
+            "evidence": "쉬는 구간(베이스)이 없다"
           },
           {
             "item": "깊이",
-            "status": "충족",
-            "evidence": "베이스 깊이 15.2% · ADR 3.47%의 4.4배 · 선행 상승의 절반 26%"
+            "status": "확인 불가",
+            "evidence": "쉬는 구간(베이스)이 없다"
           },
           {
             "item": "이평선 위",
             "status": "충족",
-            "evidence": "종가 162.02 · 20일선 157.74 · 50일선 135.86"
+            "evidence": "종가 160.93 · 20일선 158.26 · 50일선 136.64"
           },
           {
             "item": "거래량 마름",
-            "status": "충족",
-            "evidence": "최근 5일 거래량 = 20일 평균의 0.69배 · 기준 0.7 이하"
+            "status": "미충족",
+            "evidence": "최근 5일 거래량 = 20일 평균의 0.82배 (보통) · 기준 0.7 이하"
           },
           {
             "item": "돌파 거래량",
             "status": "확인 불가",
-            "evidence": "아직 돌파 전 — 돌파일에 20일 평균 2배가 실리는지 본다"
+            "evidence": "쉬는 구간(베이스)이 없다"
           },
           {
             "item": "피벗 거리",
-            "status": "충족",
-            "evidence": "피벗 164.24까지 -1.35% (-0.39 ADR) · 기준 1 ADR 이내"
+            "status": "확인 불가",
+            "evidence": "쉬는 구간(베이스)이 없다"
           },
           {
             "item": "손절 폭",
-            "status": "충족",
-            "evidence": "예비 손절 폭 3.42% · ADR 3.47%"
+            "status": "확인 불가",
+            "evidence": "쉬는 구간(베이스)이 없다"
           },
           {
             "item": "10일선 이격",
             "status": "충족",
-            "evidence": "10일선 위 0.4 ADR · 기준 2 ADR 이하"
+            "evidence": "10일선 위 0.3 ADR · 기준 2 ADR 이하"
           },
           {
             "item": "시장",
@@ -64161,8 +64068,8 @@ window.TEAM2_DATA = {
           },
           {
             "item": "S 수급",
-            "status": "충족",
-            "evidence": "최근 5일 거래량 0.69배(20일 평균 대비) · 오늘 거래대금 0.38배(상승일) · 상장주식 46M주(한국투자증권) · 유통주식은 확인 불가"
+            "status": "미충족",
+            "evidence": "최근 5일 거래량 0.82배(20일 평균 대비) · 오늘 거래대금 0.38배(상승일) · 상장주식 46M주(한국투자증권) · 유통주식은 확인 불가"
           },
           {
             "item": "L 주도주",
@@ -64247,7 +64154,7 @@ window.TEAM2_DATA = {
       "epsNy": 3.72,
       "bbCenterBrk5d": true,
       "newHigh52": false,
-      "apiCalled": true,
+      "apiCalled": false,
       "siteRankPct6": 15.6,
       "fs": {
         "sale": [
@@ -64277,12 +64184,12 @@ window.TEAM2_DATA = {
         "m3": 5,
         "m6": 0
       },
-      "ma150Slope": 1.27,
+      "ma150Slope": 1.1,
       "ta": {
-        "price": 98.75,
-        "resistance": 100.15,
-        "support": 88.6,
-        "contraction": 1.17,
+        "price": 96.27,
+        "resistance": 98.16,
+        "support": 89.56,
+        "contraction": 1.24,
         "trend": "up"
       },
       "top2Gaps": {
@@ -64604,20 +64511,20 @@ window.TEAM2_DATA = {
       "cnbc": [],
       "kis": {
         "ticker": "PVH",
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "source": "한국투자증권 Open API",
-        "per": 26.66,
-        "pbr": 0.95,
+        "per": 25.99,
+        "pbr": 0.93,
         "eps": 3.7,
         "bps": 103.87,
         "shares": 46137800,
-        "marketCapM": 4556,
+        "marketCapM": 4442,
         "high52": 100.6538,
         "high52Date": "2026-06-03",
         "low52": 59.5231,
         "low52Date": "2026-03-12",
-        "last": 98.75,
-        "prevClose": 96.94,
+        "last": 96.27,
+        "prevClose": 98.75,
         "nameKo": "필립스 반 휴센",
         "nameEn": "PVH CORPORATION",
         "listedOn": null,
@@ -64627,7 +64534,7 @@ window.TEAM2_DATA = {
       "estimates": {
         "ticker": "PVH",
         "url": "https://finance.yahoo.com/quote/PVH/analysis/",
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "source": "Yahoo Finance",
         "periods": [
           {
@@ -64833,14 +64740,14 @@ window.TEAM2_DATA = {
       "setup": {
         "state": "post",
         "grade": "A",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "pivot": 98.16,
         "stop": 94.47,
-        "adrPct": 3.83,
-        "distToPivotPct": 0.6,
-        "distToPivotAdr": 0.16,
+        "adrPct": 3.94,
+        "distToPivotPct": -1.93,
+        "distToPivotAdr": -0.49,
         "riskPerSharePct": 3.76,
-        "extensionAdr": 1.04,
+        "extensionAdr": 0.31,
         "breakDate": "2026-11-27",
         "metrics": {
           "baseBars": 18,
@@ -64886,17 +64793,17 @@ window.TEAM2_DATA = {
           {
             "item": "깊이",
             "status": "충족",
-            "evidence": "베이스 깊이 9.2% · ADR 3.83%의 2.4배 · 선행 상승의 절반 23%"
+            "evidence": "베이스 깊이 9.2% · ADR 3.94%의 2.3배 · 선행 상승의 절반 23%"
           },
           {
             "item": "이평선 위",
             "status": "충족",
-            "evidence": "종가 98.75 · 20일선 93.61 · 50일선 85.58"
+            "evidence": "종가 96.27 · 20일선 93.91 · 50일선 86.04"
           },
           {
             "item": "거래량 마름",
             "status": "미충족",
-            "evidence": "최근 5일 거래량 = 20일 평균의 0.78배 (보통) · 기준 0.7 이하"
+            "evidence": "최근 5일 거래량 = 20일 평균의 0.87배 (보통) · 기준 0.7 이하"
           },
           {
             "item": "돌파 거래량",
@@ -64911,12 +64818,12 @@ window.TEAM2_DATA = {
           {
             "item": "손절 폭",
             "status": "충족",
-            "evidence": "예비 손절 폭 3.76% · ADR 3.83%"
+            "evidence": "예비 손절 폭 3.76% · ADR 3.94%"
           },
           {
             "item": "10일선 이격",
             "status": "충족",
-            "evidence": "10일선 위 1 ADR · 기준 2 ADR 이하"
+            "evidence": "10일선 위 0.3 ADR · 기준 2 ADR 이하"
           },
           {
             "item": "시장",
@@ -64943,7 +64850,7 @@ window.TEAM2_DATA = {
           {
             "item": "S 수급",
             "status": "미충족",
-            "evidence": "최근 5일 거래량 0.78배(20일 평균 대비) · 오늘 거래대금 0.45배(상승일) · 상장주식 46M주(한국투자증권) · 유통주식은 확인 불가"
+            "evidence": "최근 5일 거래량 0.87배(20일 평균 대비) · 오늘 거래대금 0.45배(상승일) · 상장주식 46M주(한국투자증권) · 유통주식은 확인 불가"
           },
           {
             "item": "L 주도주",
@@ -65028,7 +64935,7 @@ window.TEAM2_DATA = {
       "epsNy": 11.61,
       "bbCenterBrk5d": false,
       "newHigh52": false,
-      "apiCalled": true,
+      "apiCalled": false,
       "siteRankPct6": 3.07,
       "fs": {
         "sale": [
@@ -65058,12 +64965,12 @@ window.TEAM2_DATA = {
         "m3": 7,
         "m6": 0
       },
-      "ma150Slope": 3.96,
+      "ma150Slope": 4.1,
       "ta": {
-        "price": 229.68,
+        "price": 231.12,
         "resistance": null,
         "support": 197.26,
-        "contraction": 1,
+        "contraction": 1.06,
         "trend": "up"
       },
       "top2Gaps": {
@@ -65079,8 +64986,8 @@ window.TEAM2_DATA = {
       "ma150SlopeDir": "up",
       "wrs": {
         "m1": 0.148,
-        "m3": 0.1932,
-        "m6": 0.2685,
+        "m3": 0.1934,
+        "m6": 0.2684,
         "rankPct6": 22.56,
         "count": 7
       },
@@ -65767,20 +65674,20 @@ window.TEAM2_DATA = {
       "cnbc": [],
       "kis": {
         "ticker": "CRAI",
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "source": "한국투자증권 Open API",
-        "per": 28.8,
-        "pbr": 7.46,
+        "per": 28.98,
+        "pbr": 7.51,
         "eps": 7.97,
         "bps": 30.78,
         "shares": 6277120,
-        "marketCapM": 1442,
-        "high52": 232.31,
-        "high52Date": "2026-11-27",
+        "marketCapM": 1451,
+        "high52": 232.955,
+        "high52Date": "2026-11-30",
         "low52": 130.8376,
         "low52Date": "2026-05-13",
-        "last": 229.68,
-        "prevClose": 229.1,
+        "last": 231.12,
+        "prevClose": 229.68,
         "nameKo": "CRA 인터내셔널",
         "nameEn": "CRA INTERNATIONAL INC",
         "listedOn": null,
@@ -65790,7 +65697,7 @@ window.TEAM2_DATA = {
       "estimates": {
         "ticker": "CRAI",
         "url": "https://finance.yahoo.com/quote/CRAI/analysis/",
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "source": "Yahoo Finance",
         "periods": [
           {
@@ -65957,22 +65864,22 @@ window.TEAM2_DATA = {
           "recent": []
         },
         "nextEarnings": {
-          "date": "2026-11-05",
-          "upcoming": false,
+          "date": "2027-02-25",
+          "upcoming": true,
           "estimated": false
         }
       },
       "setup": {
         "state": "post",
         "grade": "B",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "pivot": 215.36,
         "stop": 207.49,
-        "adrPct": 3.48,
-        "distToPivotPct": 6.65,
-        "distToPivotAdr": 1.91,
+        "adrPct": 3.5,
+        "distToPivotPct": 7.32,
+        "distToPivotAdr": 2.09,
         "riskPerSharePct": 3.65,
-        "extensionAdr": 1.41,
+        "extensionAdr": 1.25,
         "breakDate": "2026-11-18",
         "metrics": {
           "baseBars": 8,
@@ -66018,17 +65925,17 @@ window.TEAM2_DATA = {
           {
             "item": "깊이",
             "status": "충족",
-            "evidence": "베이스 깊이 9.7% · ADR 3.48%의 2.8배 · 선행 상승의 절반 19%"
+            "evidence": "베이스 깊이 9.7% · ADR 3.5%의 2.8배 · 선행 상승의 절반 19%"
           },
           {
             "item": "이평선 위",
             "status": "충족",
-            "evidence": "종가 229.68 · 20일선 208.2 · 50일선 189.32"
+            "evidence": "종가 231.12 · 20일선 209.95 · 50일선 190.64"
           },
           {
             "item": "거래량 마름",
             "status": "미충족",
-            "evidence": "최근 5일 거래량 = 20일 평균의 0.83배 (보통) · 기준 0.7 이하"
+            "evidence": "최근 5일 거래량 = 20일 평균의 0.79배 (보통) · 기준 0.7 이하"
           },
           {
             "item": "돌파 거래량",
@@ -66043,12 +65950,12 @@ window.TEAM2_DATA = {
           {
             "item": "손절 폭",
             "status": "미충족",
-            "evidence": "예비 손절 폭 3.65% · ADR 3.48%"
+            "evidence": "예비 손절 폭 3.65% · ADR 3.5%"
           },
           {
             "item": "10일선 이격",
             "status": "충족",
-            "evidence": "10일선 위 1.4 ADR · 기준 2 ADR 이하"
+            "evidence": "10일선 위 1.3 ADR · 기준 2 ADR 이하"
           },
           {
             "item": "시장",
@@ -66075,7 +65982,7 @@ window.TEAM2_DATA = {
           {
             "item": "S 수급",
             "status": "미충족",
-            "evidence": "최근 5일 거래량 0.83배(20일 평균 대비) · 오늘 거래대금 0.83배(상승일) · 상장주식 6M주(한국투자증권) · 유통주식은 확인 불가"
+            "evidence": "최근 5일 거래량 0.79배(20일 평균 대비) · 오늘 거래대금 0.83배(상승일) · 상장주식 6M주(한국투자증권) · 유통주식은 확인 불가"
           },
           {
             "item": "L 주도주",
@@ -66160,7 +66067,7 @@ window.TEAM2_DATA = {
       "epsNy": null,
       "bbCenterBrk5d": false,
       "newHigh52": false,
-      "apiCalled": true,
+      "apiCalled": false,
       "siteRankPct6": 3.61,
       "fs": {
         "sale": [
@@ -66190,12 +66097,12 @@ window.TEAM2_DATA = {
         "m3": 4,
         "m6": 0
       },
-      "ma150Slope": 6.46,
+      "ma150Slope": 6.51,
       "ta": {
-        "price": 93.47,
-        "resistance": 105.51,
+        "price": 93.2,
+        "resistance": 93.71,
         "support": 85.13,
-        "contraction": 0.92,
+        "contraction": 0.95,
         "trend": "up"
       },
       "top2Gaps": {
@@ -66225,20 +66132,20 @@ window.TEAM2_DATA = {
       "cnbc": [],
       "kis": {
         "ticker": "CRVL",
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "source": "한국투자증권 Open API",
-        "per": 39.29,
-        "pbr": 10.94,
+        "per": 39.18,
+        "pbr": 10.91,
         "eps": 2.38,
         "bps": 8.54,
         "shares": 50345600,
-        "marketCapM": 4706,
-        "high52": 94.4,
-        "high52Date": "2026-11-27",
+        "marketCapM": 4692,
+        "high52": 94.7929,
+        "high52Date": "2026-11-30",
         "low52": 44.83,
         "low52Date": "2026-02-11",
-        "last": 93.47,
-        "prevClose": 91.51,
+        "last": 93.2,
+        "prevClose": 93.47,
         "nameKo": "코르벨",
         "nameEn": "CORVEL CORP",
         "listedOn": null,
@@ -66248,7 +66155,7 @@ window.TEAM2_DATA = {
       "estimates": {
         "ticker": "CRVL",
         "url": "https://finance.yahoo.com/quote/CRVL/analysis/",
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "source": "Yahoo Finance",
         "periods": [
           {
@@ -66417,15 +66324,15 @@ window.TEAM2_DATA = {
         "nextEarnings": {
           "date": "2027-02-02",
           "upcoming": true,
-          "estimated": true
+          "estimated": false
         }
       },
       "setup": {
         "state": "none",
         "grade": null,
-        "asOf": "2026-11-27",
-        "adrPct": 3.58,
-        "extensionAdr": 1.48,
+        "asOf": "2026-11-30",
+        "adrPct": 3.59,
+        "extensionAdr": 1.17,
         "breakDate": null,
         "metrics": null,
         "reasons": [
@@ -66457,12 +66364,12 @@ window.TEAM2_DATA = {
           {
             "item": "이평선 위",
             "status": "충족",
-            "evidence": "종가 93.47 · 20일선 86.32 · 50일선 81.13"
+            "evidence": "종가 93.2 · 20일선 86.87 · 50일선 81.58"
           },
           {
             "item": "거래량 마름",
             "status": "미충족",
-            "evidence": "최근 5일 거래량 = 20일 평균의 0.88배 (보통) · 기준 0.7 이하"
+            "evidence": "최근 5일 거래량 = 20일 평균의 0.9배 (보통) · 기준 0.7 이하"
           },
           {
             "item": "돌파 거래량",
@@ -66482,7 +66389,7 @@ window.TEAM2_DATA = {
           {
             "item": "10일선 이격",
             "status": "충족",
-            "evidence": "10일선 위 1.5 ADR · 기준 2 ADR 이하"
+            "evidence": "10일선 위 1.2 ADR · 기준 2 ADR 이하"
           },
           {
             "item": "시장",
@@ -66509,7 +66416,7 @@ window.TEAM2_DATA = {
           {
             "item": "S 수급",
             "status": "미충족",
-            "evidence": "최근 5일 거래량 0.88배(20일 평균 대비) · 오늘 거래대금 0.69배(상승일) · 상장주식 50M주(한국투자증권) · 유통주식은 확인 불가"
+            "evidence": "최근 5일 거래량 0.9배(20일 평균 대비) · 오늘 거래대금 0.69배(상승일) · 상장주식 50M주(한국투자증권) · 유통주식은 확인 불가"
           },
           {
             "item": "L 주도주",
@@ -66533,7 +66440,7 @@ window.TEAM2_DATA = {
     {
       "ticker": "EXPO",
       "price": 92.16999816894531,
-      "marketCap": "4.36B",
+      "marketCap": "4.38B",
       "sector": "Industrials",
       "industry": "Engineering & Construction",
       "rs": {
@@ -66594,7 +66501,7 @@ window.TEAM2_DATA = {
       "epsNy": 13.75,
       "bbCenterBrk5d": false,
       "newHigh52": false,
-      "apiCalled": false,
+      "apiCalled": true,
       "siteRankPct6": 3.25,
       "fs": {
         "sale": [
@@ -66624,12 +66531,12 @@ window.TEAM2_DATA = {
         "m3": 8,
         "m6": 0
       },
-      "ma150Slope": 4.27,
+      "ma150Slope": 4.36,
       "ta": {
-        "price": 92.17,
+        "price": 90.9,
         "resistance": 94.28,
         "support": 87.32,
-        "contraction": 0.66,
+        "contraction": 0.71,
         "trend": "up"
       },
       "top2Gaps": {
@@ -66644,9 +66551,9 @@ window.TEAM2_DATA = {
       },
       "ma150SlopeDir": "up",
       "wrs": {
-        "m1": -0.0008,
-        "m3": -0.0459,
-        "m6": -0.1297,
+        "m1": -0.0007,
+        "m3": -0.0457,
+        "m6": -0.1295,
         "rankPct6": 93.98,
         "count": 19
       },
@@ -67316,20 +67223,20 @@ window.TEAM2_DATA = {
       "cnbc": [],
       "kis": {
         "ticker": "EXPO",
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "source": "한국투자증권 Open API",
-        "per": 39.76,
-        "pbr": 14.24,
+        "per": 39.21,
+        "pbr": 14.04,
         "eps": 2.32,
         "bps": 6.47,
         "shares": 47552500,
-        "marketCapM": 4383,
+        "marketCapM": 4323,
         "high52": 92.42,
         "high52Date": "2026-11-24",
         "low52": 51.4109,
         "low52Date": "2026-05-13",
-        "last": 92.17,
-        "prevClose": 91.76,
+        "last": 90.9,
+        "prevClose": 92.17,
         "nameKo": "익스포넌트",
         "nameEn": "EXPONENT INC",
         "listedOn": null,
@@ -67339,7 +67246,7 @@ window.TEAM2_DATA = {
       "estimates": {
         "ticker": "EXPO",
         "url": "https://finance.yahoo.com/quote/EXPO/analysis/",
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "source": "Yahoo Finance",
         "periods": [
           {
@@ -67535,9 +67442,9 @@ window.TEAM2_DATA = {
       "setup": {
         "state": "none",
         "grade": null,
-        "asOf": "2026-11-27",
-        "adrPct": 2.92,
-        "extensionAdr": 0.98,
+        "asOf": "2026-11-30",
+        "adrPct": 2.81,
+        "extensionAdr": 0.4,
         "breakDate": null,
         "metrics": null,
         "reasons": [
@@ -67569,12 +67476,12 @@ window.TEAM2_DATA = {
           {
             "item": "이평선 위",
             "status": "충족",
-            "evidence": "종가 92.17 · 20일선 87.46 · 50일선 77.24"
+            "evidence": "종가 90.9 · 20일선 87.99 · 50일선 77.69"
           },
           {
             "item": "거래량 마름",
             "status": "미충족",
-            "evidence": "최근 5일 거래량 = 20일 평균의 0.93배 (보통) · 기준 0.7 이하"
+            "evidence": "최근 5일 거래량 = 20일 평균의 0.92배 (보통) · 기준 0.7 이하"
           },
           {
             "item": "돌파 거래량",
@@ -67594,7 +67501,7 @@ window.TEAM2_DATA = {
           {
             "item": "10일선 이격",
             "status": "충족",
-            "evidence": "10일선 위 1 ADR · 기준 2 ADR 이하"
+            "evidence": "10일선 위 0.4 ADR · 기준 2 ADR 이하"
           },
           {
             "item": "시장",
@@ -67621,7 +67528,7 @@ window.TEAM2_DATA = {
           {
             "item": "S 수급",
             "status": "미충족",
-            "evidence": "최근 5일 거래량 0.93배(20일 평균 대비) · 오늘 거래대금 0.41배(상승일) · 상장주식 48M주(한국투자증권) · 유통주식은 확인 불가"
+            "evidence": "최근 5일 거래량 0.92배(20일 평균 대비) · 오늘 거래대금 0.41배(상승일) · 상장주식 48M주(한국투자증권) · 유통주식은 확인 불가"
           },
           {
             "item": "L 주도주",
@@ -67706,7 +67613,7 @@ window.TEAM2_DATA = {
       "epsNy": 11.08,
       "bbCenterBrk5d": true,
       "newHigh52": false,
-      "apiCalled": true,
+      "apiCalled": false,
       "siteRankPct6": 5.5,
       "fs": {
         "sale": [
@@ -67738,10 +67645,10 @@ window.TEAM2_DATA = {
       },
       "ma150Slope": 5.22,
       "ta": {
-        "price": 196.85,
+        "price": 196.52,
         "resistance": 203.09,
-        "support": 192.76,
-        "contraction": 0.86,
+        "support": 194.76,
+        "contraction": 0.91,
         "trend": "up"
       },
       "top2Gaps": {
@@ -67756,7 +67663,7 @@ window.TEAM2_DATA = {
       },
       "ma150SlopeDir": "up",
       "wrs": {
-        "m1": 0.0042,
+        "m1": 0.0043,
         "m3": 0.0148,
         "m6": 0.2128,
         "rankPct6": 36.09,
@@ -67810,41 +67717,34 @@ window.TEAM2_DATA = {
           "date": "2026-10-05",
           "publisher": "CNBC",
           "kind": "video"
-        },
-        {
-          "title": "Monday, October 5, 2026: Cramer says he is growing more positive on this tech giant",
-          "url": "https://www.cnbc.com/investingclub/video/2026/10/05/monday-october-5-2026-cramer-says-he-is-growing-more-positive-on-this-tech-giant.html",
-          "date": "2026-10-05",
-          "publisher": "CNBC",
-          "kind": "video"
         }
       ],
       "kis": {
         "ticker": "PTC",
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "source": "한국투자증권 Open API",
-        "per": 22.27,
-        "pbr": 6.27,
+        "per": 22.23,
+        "pbr": 6.26,
         "eps": 8.84,
         "bps": 31.41,
-        "shares": 108633000,
-        "marketCapM": 21384,
+        "shares": 109026000,
+        "marketCapM": 21426,
         "high52": 197.075,
         "high52Date": "2026-11-25",
         "low52": 108.5,
         "low52Date": "2026-06-12",
-        "last": 196.85,
-        "prevClose": 196,
+        "last": 196.52,
+        "prevClose": 196.85,
         "nameKo": "PTC",
         "nameEn": "PTC INC",
         "listedOn": null,
         "exchange": "나스닥",
-        "listedShares": 108633000
+        "listedShares": 109026000
       },
       "estimates": {
         "ticker": "PTC",
         "url": "https://finance.yahoo.com/quote/PTC/analysis/",
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "source": "Yahoo Finance",
         "periods": [
           {
@@ -68120,9 +68020,9 @@ window.TEAM2_DATA = {
       "setup": {
         "state": "none",
         "grade": null,
-        "asOf": "2026-11-27",
-        "adrPct": 0.52,
-        "extensionAdr": 0.89,
+        "asOf": "2026-11-30",
+        "adrPct": 0.5,
+        "extensionAdr": 0.53,
         "breakDate": null,
         "metrics": null,
         "reasons": [
@@ -68154,12 +68054,12 @@ window.TEAM2_DATA = {
           {
             "item": "이평선 위",
             "status": "충족",
-            "evidence": "종가 196.85 · 20일선 195.65 · 50일선 182.61"
+            "evidence": "종가 196.52 · 20일선 195.7 · 50일선 183.82"
           },
           {
             "item": "거래량 마름",
             "status": "미충족",
-            "evidence": "최근 5일 거래량 = 20일 평균의 0.94배 (보통) · 기준 0.7 이하"
+            "evidence": "최근 5일 거래량 = 20일 평균의 0.87배 (보통) · 기준 0.7 이하"
           },
           {
             "item": "돌파 거래량",
@@ -68179,7 +68079,7 @@ window.TEAM2_DATA = {
           {
             "item": "10일선 이격",
             "status": "충족",
-            "evidence": "10일선 위 0.9 ADR · 기준 2 ADR 이하"
+            "evidence": "10일선 위 0.5 ADR · 기준 2 ADR 이하"
           },
           {
             "item": "시장",
@@ -68206,7 +68106,7 @@ window.TEAM2_DATA = {
           {
             "item": "S 수급",
             "status": "미충족",
-            "evidence": "최근 5일 거래량 0.94배(20일 평균 대비) · 오늘 거래대금 0.42배(상승일) · 상장주식 109M주(한국투자증권) · 유통주식은 확인 불가"
+            "evidence": "최근 5일 거래량 0.87배(20일 평균 대비) · 오늘 거래대금 0.42배(상승일) · 상장주식 109M주(한국투자증권) · 유통주식은 확인 불가"
           },
           {
             "item": "L 주도주",
@@ -68291,7 +68191,7 @@ window.TEAM2_DATA = {
       "epsNy": 15.72,
       "bbCenterBrk5d": false,
       "newHigh52": false,
-      "apiCalled": true,
+      "apiCalled": false,
       "siteRankPct6": 1.26,
       "fs": {
         "sale": [
@@ -68321,13 +68221,13 @@ window.TEAM2_DATA = {
         "m3": 0,
         "m6": 13
       },
-      "ma150Slope": 9.63,
+      "ma150Slope": 9.45,
       "ta": {
-        "price": 245.55,
-        "resistance": 248.95,
+        "price": 239.51,
+        "resistance": 242.74,
         "support": 238.07,
-        "contraction": 0.66,
-        "trend": "up"
+        "contraction": 0.7,
+        "trend": "mixed"
       },
       "top2Gaps": {
         "m1": 0,
@@ -68341,7 +68241,7 @@ window.TEAM2_DATA = {
       },
       "ma150SlopeDir": "up",
       "wrs": {
-        "m1": 0.0042,
+        "m1": 0.0043,
         "m3": 0.0148,
         "m6": 0.2128,
         "rankPct6": 36.09,
@@ -69001,20 +68901,20 @@ window.TEAM2_DATA = {
       "cnbc": [],
       "kis": {
         "ticker": "PAYC",
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "source": "한국투자증권 Open API",
-        "per": 23.52,
-        "pbr": 15.38,
+        "per": 22.94,
+        "pbr": 15,
         "eps": 10.44,
         "bps": 15.97,
         "shares": 45034800,
-        "marketCapM": 11058,
+        "marketCapM": 10786,
         "high52": 274.7929,
         "high52Date": "2026-10-23",
         "low52": 103.9979,
         "low52Date": "2026-02-12",
-        "last": 245.55,
-        "prevClose": 247.49,
+        "last": 239.51,
+        "prevClose": 245.55,
         "nameKo": "페이컴 소프트웨어",
         "nameEn": "PAYCOM SOFTWARE INC",
         "listedOn": null,
@@ -69024,7 +68924,7 @@ window.TEAM2_DATA = {
       "estimates": {
         "ticker": "PAYC",
         "url": "https://finance.yahoo.com/quote/PAYC/analysis/",
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "source": "Yahoo Finance",
         "periods": [
           {
@@ -69185,9 +69085,9 @@ window.TEAM2_DATA = {
           "upgrades": 0,
           "downgrades": 1,
           "initiations": 0,
-          "ptRaised": 12,
+          "ptRaised": 11,
           "ptLowered": 1,
-          "total": 14,
+          "total": 13,
           "recent": [
             {
               "date": "2026-11-06",
@@ -69300,37 +69200,37 @@ window.TEAM2_DATA = {
       "setup": {
         "state": "pre",
         "grade": "C",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "pivot": 275.22,
-        "stop": 265.55,
-        "adrPct": 3.94,
-        "distToPivotPct": -10.78,
-        "distToPivotAdr": -2.74,
-        "riskPerSharePct": 3.51,
-        "extensionAdr": 0,
+        "stop": 265.71,
+        "adrPct": 3.97,
+        "distToPivotPct": -12.98,
+        "distToPivotAdr": -3.27,
+        "riskPerSharePct": 3.46,
+        "extensionAdr": -0.54,
         "breakDate": null,
         "metrics": {
-          "baseBars": 30,
-          "baseWeeks": 6,
+          "baseBars": 31,
+          "baseWeeks": 6.2,
           "depthPct": 16.1,
           "priorMovePct": 101.2,
           "higherLows": 1,
-          "contraction": 0.66,
-          "closeRange10Adr": 1.5,
-          "surf10": 0,
-          "surf20": -0.31,
-          "slope20": -2.12,
+          "contraction": 0.7,
+          "closeRange10Adr": 1.6,
+          "surf10": -0.54,
+          "surf20": -0.82,
+          "slope20": -1.97,
           "baseLow": 230.92,
           "lastSwingLow": 238.07
         },
         "reasons": [
           "선행 상승 +101%",
-          "베이스 6주",
+          "베이스 6.2주",
           "깊이 16.1%",
           "저점 상승 1회",
-          "진폭 0.66배 · 10일 종가폭 1.5 ADR",
-          "✗ 10일선 0 ADR · 20일선 -0.3 ADR",
-          "✗ 20일선 기울기 -2.12%"
+          "진폭 0.7배 · 10일 종가폭 1.6 ADR",
+          "✗ 10일선 -0.5 ADR · 20일선 -0.8 ADR",
+          "✗ 20일선 기울기 -1.97%"
         ]
       },
       "checks": {
@@ -69343,27 +69243,27 @@ window.TEAM2_DATA = {
           {
             "item": "횡보 길이",
             "status": "충족",
-            "evidence": "베이스 6주 · 기준 2~8주"
+            "evidence": "베이스 6.2주 · 기준 2~8주"
           },
           {
             "item": "저점 높아짐",
             "status": "충족",
-            "evidence": "저점 상승 1회 · 진폭 0.66배(1 미만이면 좁아짐)"
+            "evidence": "저점 상승 1회 · 진폭 0.7배(1 미만이면 좁아짐)"
           },
           {
             "item": "깊이",
             "status": "충족",
-            "evidence": "베이스 깊이 16.1% · ADR 3.94%의 4.1배 · 선행 상승의 절반 51%"
+            "evidence": "베이스 깊이 16.1% · ADR 3.97%의 4.1배 · 선행 상승의 절반 51%"
           },
           {
             "item": "이평선 위",
             "status": "미충족",
-            "evidence": "종가 245.55 · 20일선 248.52 · 50일선 242.84"
+            "evidence": "종가 239.51 · 20일선 247.28 · 50일선 243.1 — 50일선 아래(원문: 사지 않음)"
           },
           {
             "item": "거래량 마름",
             "status": "미충족",
-            "evidence": "최근 5일 거래량 = 20일 평균의 0.76배 (보통) · 기준 0.7 이하"
+            "evidence": "최근 5일 거래량 = 20일 평균의 0.8배 (보통) · 기준 0.7 이하"
           },
           {
             "item": "돌파 거래량",
@@ -69373,17 +69273,17 @@ window.TEAM2_DATA = {
           {
             "item": "피벗 거리",
             "status": "미충족",
-            "evidence": "피벗 275.22까지 -10.78% (-2.74 ADR) · 기준 1 ADR 이내"
+            "evidence": "피벗 275.22까지 -12.98% (-3.27 ADR) · 기준 1 ADR 이내"
           },
           {
             "item": "손절 폭",
             "status": "충족",
-            "evidence": "예비 손절 폭 3.51% · ADR 3.94%"
+            "evidence": "예비 손절 폭 3.46% · ADR 3.97%"
           },
           {
             "item": "10일선 이격",
             "status": "충족",
-            "evidence": "10일선 위 0 ADR · 기준 2 ADR 이하"
+            "evidence": "10일선 위 -0.5 ADR · 기준 2 ADR 이하"
           },
           {
             "item": "시장",
@@ -69410,7 +69310,7 @@ window.TEAM2_DATA = {
           {
             "item": "S 수급",
             "status": "미충족",
-            "evidence": "최근 5일 거래량 0.76배(20일 평균 대비) · 오늘 거래대금 0.3배 · 상장주식 45M주(한국투자증권) · 유통주식은 확인 불가"
+            "evidence": "최근 5일 거래량 0.8배(20일 평균 대비) · 오늘 거래대금 0.3배 · 상장주식 45M주(한국투자증권) · 유통주식은 확인 불가"
           },
           {
             "item": "L 주도주",
@@ -69495,7 +69395,7 @@ window.TEAM2_DATA = {
       "epsNy": -10.66,
       "bbCenterBrk5d": true,
       "newHigh52": false,
-      "apiCalled": true,
+      "apiCalled": false,
       "siteRankPct6": 1.71,
       "fs": {
         "sale": [
@@ -69525,12 +69425,12 @@ window.TEAM2_DATA = {
         "m3": 0,
         "m6": 7
       },
-      "ma150Slope": 5.3,
+      "ma150Slope": 5.33,
       "ta": {
-        "price": 286.29,
-        "resistance": 295.97,
+        "price": 281.63,
+        "resistance": 283.05,
         "support": 264.15,
-        "contraction": 0.77,
+        "contraction": 0.8,
         "trend": "up"
       },
       "top2Gaps": {
@@ -70189,20 +70089,20 @@ window.TEAM2_DATA = {
       "cnbc": [],
       "kis": {
         "ticker": "THC",
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "source": "한국투자증권 Open API",
-        "per": 8.3,
-        "pbr": 4.19,
+        "per": 8.17,
+        "pbr": 4.12,
         "eps": 34.48,
         "bps": 68.41,
         "shares": 79588000,
-        "marketCapM": 22785,
+        "marketCapM": 22414,
         "high52": 301.44,
         "high52Date": "2026-11-05",
         "low52": 157.58,
         "low52Date": "2026-06-08",
-        "last": 286.29,
-        "prevClose": 280.65,
+        "last": 281.63,
+        "prevClose": 286.29,
         "nameKo": "테넷 헬스케어",
         "nameEn": "TENET HEALTHCARE CORP",
         "listedOn": null,
@@ -70212,7 +70112,7 @@ window.TEAM2_DATA = {
       "estimates": {
         "ticker": "THC",
         "url": "https://finance.yahoo.com/quote/THC/analysis/",
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "source": "Yahoo Finance",
         "periods": [
           {
@@ -70482,43 +70382,43 @@ window.TEAM2_DATA = {
         "nextEarnings": {
           "date": "2027-02-10",
           "upcoming": true,
-          "estimated": false
+          "estimated": true
         }
       },
       "setup": {
         "state": "pre",
         "grade": "C",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "pivot": 301.44,
-        "stop": 290.64,
-        "adrPct": 3.77,
-        "distToPivotPct": -5.03,
-        "distToPivotAdr": -1.33,
-        "riskPerSharePct": 3.58,
-        "extensionAdr": 0.83,
+        "stop": 290.89,
+        "adrPct": 3.75,
+        "distToPivotPct": -6.57,
+        "distToPivotAdr": -1.75,
+        "riskPerSharePct": 3.5,
+        "extensionAdr": 0.45,
         "breakDate": null,
         "metrics": {
-          "baseBars": 16,
-          "baseWeeks": 3.2,
+          "baseBars": 17,
+          "baseWeeks": 3.4,
           "depthPct": 14,
           "priorMovePct": 21.1,
           "higherLows": 0,
-          "contraction": 0.77,
-          "closeRange10Adr": 2.6,
-          "surf10": 0.83,
-          "surf20": 0.57,
-          "slope20": 0.71,
+          "contraction": 0.8,
+          "closeRange10Adr": 2.7,
+          "surf10": 0.45,
+          "surf20": 0.1,
+          "slope20": 0.96,
           "baseLow": 259.37,
           "lastSwingLow": 259.37
         },
         "reasons": [
           "✗ 선행 상승 +21%",
-          "베이스 3.2주",
+          "베이스 3.4주",
           "깊이 14%",
           "✗ 저점 상승 0회",
-          "진폭 0.77배 · 10일 종가폭 2.6 ADR",
-          "10일선 +0.8 ADR · 20일선 +0.6 ADR",
-          "20일선 기울기 +0.71%"
+          "진폭 0.8배 · 10일 종가폭 2.7 ADR",
+          "10일선 +0.5 ADR · 20일선 +0.1 ADR",
+          "20일선 기울기 +0.96%"
         ]
       },
       "checks": {
@@ -70531,27 +70431,27 @@ window.TEAM2_DATA = {
           {
             "item": "횡보 길이",
             "status": "충족",
-            "evidence": "베이스 3.2주 · 기준 2~8주"
+            "evidence": "베이스 3.4주 · 기준 2~8주"
           },
           {
             "item": "저점 높아짐",
             "status": "미충족",
-            "evidence": "저점 상승 0회 · 진폭 0.77배(1 미만이면 좁아짐)"
+            "evidence": "저점 상승 0회 · 진폭 0.8배(1 미만이면 좁아짐)"
           },
           {
             "item": "깊이",
             "status": "미충족",
-            "evidence": "베이스 깊이 14% · ADR 3.77%의 3.7배 · 선행 상승의 절반 11%"
+            "evidence": "베이스 깊이 14% · ADR 3.75%의 3.7배 · 선행 상승의 절반 11%"
           },
           {
             "item": "이평선 위",
             "status": "충족",
-            "evidence": "종가 286.29 · 20일선 280.14 · 50일선 270.12"
+            "evidence": "종가 281.63 · 20일선 280.56 · 50일선 270.51"
           },
           {
             "item": "거래량 마름",
             "status": "충족",
-            "evidence": "최근 5일 거래량 = 20일 평균의 0.64배 · 기준 0.7 이하"
+            "evidence": "최근 5일 거래량 = 20일 평균의 0.69배 · 기준 0.7 이하"
           },
           {
             "item": "돌파 거래량",
@@ -70561,17 +70461,17 @@ window.TEAM2_DATA = {
           {
             "item": "피벗 거리",
             "status": "미충족",
-            "evidence": "피벗 301.44까지 -5.03% (-1.33 ADR) · 기준 1 ADR 이내"
+            "evidence": "피벗 301.44까지 -6.57% (-1.75 ADR) · 기준 1 ADR 이내"
           },
           {
             "item": "손절 폭",
             "status": "충족",
-            "evidence": "예비 손절 폭 3.58% · ADR 3.77%"
+            "evidence": "예비 손절 폭 3.5% · ADR 3.75%"
           },
           {
             "item": "10일선 이격",
             "status": "충족",
-            "evidence": "10일선 위 0.8 ADR · 기준 2 ADR 이하"
+            "evidence": "10일선 위 0.5 ADR · 기준 2 ADR 이하"
           },
           {
             "item": "시장",
@@ -70598,7 +70498,7 @@ window.TEAM2_DATA = {
           {
             "item": "S 수급",
             "status": "충족",
-            "evidence": "최근 5일 거래량 0.64배(20일 평균 대비) · 오늘 거래대금 0.28배(상승일) · 상장주식 80M주(한국투자증권) · 유통주식은 확인 불가"
+            "evidence": "최근 5일 거래량 0.69배(20일 평균 대비) · 오늘 거래대금 0.28배(상승일) · 상장주식 80M주(한국투자증권) · 유통주식은 확인 불가"
           },
           {
             "item": "L 주도주",
@@ -70622,7 +70522,7 @@ window.TEAM2_DATA = {
     {
       "ticker": "DOCU",
       "price": 80.70999908447266,
-      "marketCap": "15.09B",
+      "marketCap": "15.08B",
       "sector": "Technology",
       "industry": "Software - Application",
       "rs": {
@@ -70683,7 +70583,7 @@ window.TEAM2_DATA = {
       "epsNy": 12.88,
       "bbCenterBrk5d": true,
       "newHigh52": false,
-      "apiCalled": false,
+      "apiCalled": true,
       "siteRankPct6": 1.89,
       "fs": {
         "sale": [
@@ -70709,12 +70609,12 @@ window.TEAM2_DATA = {
         "m3": 0,
         "m6": 3
       },
-      "ma150Slope": 7.68,
+      "ma150Slope": 7.59,
       "ta": {
-        "price": 80.71,
-        "resistance": 81.48,
-        "support": 78.51,
-        "contraction": 1.15,
+        "price": 77.35,
+        "resistance": 79.8,
+        "support": 74.26,
+        "contraction": 1.23,
         "trend": "up"
       },
       "top2Gaps": {
@@ -70729,7 +70629,7 @@ window.TEAM2_DATA = {
       },
       "ma150SlopeDir": "up",
       "wrs": {
-        "m1": 0.0042,
+        "m1": 0.0043,
         "m3": 0.0148,
         "m6": 0.2128,
         "rankPct6": 36.09,
@@ -71071,20 +70971,20 @@ window.TEAM2_DATA = {
       ],
       "kis": {
         "ticker": "DOCU",
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "source": "한국투자증권 Open API",
-        "per": 49.09,
-        "pbr": 8.84,
+        "per": 47.05,
+        "pbr": 8.47,
         "eps": 1.64,
         "bps": 9.13,
         "shares": 186902000,
-        "marketCapM": 15085,
+        "marketCapM": 14457,
         "high52": 85.9,
         "high52Date": "2026-10-26",
         "low52": 40.16,
         "low52Date": "2026-02-25",
-        "last": 80.71,
-        "prevClose": 80.75,
+        "last": 77.35,
+        "prevClose": 80.71,
         "nameKo": "도큐사인",
         "nameEn": "DOCUSIGN INC",
         "listedOn": "2018-04-26",
@@ -71094,7 +70994,7 @@ window.TEAM2_DATA = {
       "estimates": {
         "ticker": "DOCU",
         "url": "https://finance.yahoo.com/quote/DOCU/analysis/",
-        "fetchedAt": "2026-11-30",
+        "fetchedAt": "2026-12-01",
         "source": "Yahoo Finance",
         "periods": [
           {
@@ -71370,37 +71270,37 @@ window.TEAM2_DATA = {
       "setup": {
         "state": "pre",
         "grade": "C",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "pivot": 85.9,
-        "stop": 82.79,
-        "adrPct": 3.85,
-        "distToPivotPct": -6.04,
-        "distToPivotAdr": -1.57,
-        "riskPerSharePct": 3.62,
-        "extensionAdr": 0.83,
+        "stop": 82.9,
+        "adrPct": 3.88,
+        "distToPivotPct": -9.95,
+        "distToPivotAdr": -2.56,
+        "riskPerSharePct": 3.5,
+        "extensionAdr": -0.14,
         "breakDate": null,
         "metrics": {
-          "baseBars": 27,
-          "baseWeeks": 5.4,
+          "baseBars": 28,
+          "baseWeeks": 5.6,
           "depthPct": 13.7,
           "priorMovePct": 67.7,
           "higherLows": 0,
-          "contraction": 1.15,
-          "closeRange10Adr": 2,
-          "surf10": 0.83,
-          "surf20": 0.58,
-          "slope20": -1.51,
+          "contraction": 1.23,
+          "closeRange10Adr": 2.1,
+          "surf10": -0.14,
+          "surf20": -0.44,
+          "slope20": -1.15,
           "baseLow": 74.15,
           "lastSwingLow": 74.15
         },
         "reasons": [
           "선행 상승 +68%",
-          "베이스 5.4주",
+          "베이스 5.6주",
           "깊이 13.7%",
           "✗ 저점 상승 0회",
-          "진폭 1.15배 · 10일 종가폭 2 ADR",
-          "10일선 +0.8 ADR · 20일선 +0.6 ADR",
-          "✗ 20일선 기울기 -1.51%"
+          "진폭 1.23배 · 10일 종가폭 2.1 ADR",
+          "✗ 10일선 -0.1 ADR · 20일선 -0.4 ADR",
+          "✗ 20일선 기울기 -1.15%"
         ]
       },
       "checks": {
@@ -71413,27 +71313,27 @@ window.TEAM2_DATA = {
           {
             "item": "횡보 길이",
             "status": "충족",
-            "evidence": "베이스 5.4주 · 기준 2~8주"
+            "evidence": "베이스 5.6주 · 기준 2~8주"
           },
           {
             "item": "저점 높아짐",
             "status": "미충족",
-            "evidence": "저점 상승 0회 · 진폭 1.15배(1 미만이면 좁아짐)"
+            "evidence": "저점 상승 0회 · 진폭 1.23배(1 미만이면 좁아짐)"
           },
           {
             "item": "깊이",
             "status": "충족",
-            "evidence": "베이스 깊이 13.7% · ADR 3.85%의 3.6배 · 선행 상승의 절반 34%"
+            "evidence": "베이스 깊이 13.7% · ADR 3.88%의 3.5배 · 선행 상승의 절반 34%"
           },
           {
             "item": "이평선 위",
-            "status": "충족",
-            "evidence": "종가 80.71 · 20일선 78.91 · 50일선 75.78"
+            "status": "미충족",
+            "evidence": "종가 77.35 · 20일선 78.67 · 50일선 75.94"
           },
           {
             "item": "거래량 마름",
             "status": "미충족",
-            "evidence": "최근 5일 거래량 = 20일 평균의 0.83배 (보통) · 기준 0.7 이하"
+            "evidence": "최근 5일 거래량 = 20일 평균의 0.88배 (보통) · 기준 0.7 이하"
           },
           {
             "item": "돌파 거래량",
@@ -71443,17 +71343,17 @@ window.TEAM2_DATA = {
           {
             "item": "피벗 거리",
             "status": "미충족",
-            "evidence": "피벗 85.9까지 -6.04% (-1.57 ADR) · 기준 1 ADR 이내"
+            "evidence": "피벗 85.9까지 -9.95% (-2.56 ADR) · 기준 1 ADR 이내"
           },
           {
             "item": "손절 폭",
             "status": "충족",
-            "evidence": "예비 손절 폭 3.62% · ADR 3.85%"
+            "evidence": "예비 손절 폭 3.5% · ADR 3.88%"
           },
           {
             "item": "10일선 이격",
             "status": "충족",
-            "evidence": "10일선 위 0.8 ADR · 기준 2 ADR 이하"
+            "evidence": "10일선 위 -0.1 ADR · 기준 2 ADR 이하"
           },
           {
             "item": "시장",
@@ -71480,7 +71380,7 @@ window.TEAM2_DATA = {
           {
             "item": "S 수급",
             "status": "미충족",
-            "evidence": "최근 5일 거래량 0.83배(20일 평균 대비) · 오늘 거래대금 0.43배 · 상장주식 187M주(한국투자증권) · 유통주식은 확인 불가"
+            "evidence": "최근 5일 거래량 0.88배(20일 평균 대비) · 오늘 거래대금 0.43배 · 상장주식 187M주(한국투자증권) · 유통주식은 확인 불가"
           },
           {
             "item": "L 주도주",
@@ -71521,7 +71421,7 @@ window.TEAM2_DATA = {
           "rnk1": 97.61,
           "rs3": -0.24205046429023797,
           "rnk3": 94.91,
-          "rs6": -0.22933380507687007,
+          "rs6": -0.22933376123063026,
           "rnk6": 90.22,
           "adr": 7.97,
           "high52": 51.57,
@@ -73028,7 +72928,7 @@ window.TEAM2_DATA = {
           "rnk1": 1.49,
           "rs3": 0.24932933084065145,
           "rnk3": 9.96,
-          "rs6": 0.330349165219903,
+          "rs6": 0.3303490713312287,
           "rnk6": 20.96,
           "adr": 4.06,
           "high52": 92.48,
@@ -73659,7 +73559,7 @@ window.TEAM2_DATA = {
           "rnk1": 15.01,
           "rs3": 0.4693180797053593,
           "rnk3": 0.77,
-          "rs6": 0.18710356022209462,
+          "rs6": 0.18710344282741617,
           "rnk6": 41.25,
           "adr": 6.33,
           "high52": 52.22,
@@ -74188,7 +74088,7 @@ window.TEAM2_DATA = {
           "rnk1": 76.15,
           "rs3": 0.38300220901973475,
           "rnk3": 1.94,
-          "rs6": 0.3521280805299936,
+          "rs6": 0.35212796576902955,
           "rnk6": 18.17,
           "adr": 4.92,
           "high52": 82.07,

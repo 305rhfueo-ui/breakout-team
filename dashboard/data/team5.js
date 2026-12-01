@@ -1,8 +1,8 @@
 window.TEAM5_DATA = {
-  "generated": "2026-11-30",
-  "siteUpdated": "2026-11-29 03:41:59 UTC",
+  "generated": "2026-12-01",
+  "siteUpdated": "2026-11-30 03:15:37 UTC",
   "degraded": false,
-  "d25": "2026-11-04",
+  "d25": "2026-11-05",
   "method": "사이트 Sector/Industry WRS 화면과 같은 계산 (Final WRS 내림차순 = FRANK, 25일 변화 = 사이트 25번째 과거 파일 기준)",
   "industries": [
     {
@@ -10,7 +10,7 @@ window.TEAM5_DATA = {
       "sector": "Healthcare",
       "industry": "Biotechnology",
       "frank": 1,
-      "frank25dChg": 9,
+      "frank25dChg": 4,
       "finalWrs": 0.584,
       "count": 38,
       "winRate": 81.6,
@@ -194,7 +194,7 @@ window.TEAM5_DATA = {
           "ret1d": 0.23,
           "high52": 99.9,
           "dollarVolM": 195.4,
-          "marketCap": "11.41B",
+          "marketCap": "11.44B",
           "name": null
         },
         {
@@ -236,7 +236,7 @@ window.TEAM5_DATA = {
           "ret1d": -0.24,
           "high52": 69.88,
           "dollarVolM": 35.3,
-          "marketCap": "10.06B",
+          "marketCap": "10.04B",
           "name": null
         },
         {
@@ -278,7 +278,7 @@ window.TEAM5_DATA = {
           "ret1d": 0.29,
           "high52": 86.99,
           "dollarVolM": 13,
-          "marketCap": "3.91B",
+          "marketCap": "3.93B",
           "name": null
         },
         {
@@ -516,7 +516,7 @@ window.TEAM5_DATA = {
           "ret1d": -4.4,
           "high52": 55.92,
           "dollarVolM": 4.7,
-          "marketCap": "0.19B",
+          "marketCap": "0.18B",
           "name": null
         },
         {
@@ -782,7 +782,7 @@ window.TEAM5_DATA = {
       "sector": "Healthcare",
       "industry": "Diagnostics & Research",
       "frank": 2,
-      "frank25dChg": 2,
+      "frank25dChg": 1,
       "finalWrs": 0.4427,
       "count": 21,
       "winRate": 100,
@@ -889,7 +889,7 @@ window.TEAM5_DATA = {
           "ticker": "LH",
           "rs1": 0.09804410882739996,
           "rs3": 0.20020303573907083,
-          "rs6": 0.5084748029661182,
+          "rs6": 0.5084749689818394,
           "rnk1": 39.63,
           "rnk3": 17.9,
           "rnk6": 6.45,
@@ -938,7 +938,7 @@ window.TEAM5_DATA = {
           "ret1d": 0.98,
           "high52": 87.45,
           "dollarVolM": 21,
-          "marketCap": "5.69B",
+          "marketCap": "5.75B",
           "name": "래드넷"
         },
         {
@@ -1078,7 +1078,7 @@ window.TEAM5_DATA = {
           "ret1d": 2.68,
           "high52": 28.75,
           "dollarVolM": 15.5,
-          "marketCap": "1.43B",
+          "marketCap": "1.47B",
           "name": null
         }
       ],
@@ -1343,7 +1343,7 @@ window.TEAM5_DATA = {
       "sector": "Healthcare",
       "industry": "Medical Care Facilities",
       "frank": 3,
-      "frank25dChg": 15,
+      "frank25dChg": 11,
       "finalWrs": 0.3554,
       "count": 12,
       "winRate": 83.3,
@@ -1380,7 +1380,7 @@ window.TEAM5_DATA = {
           "ticker": "HCA",
           "rs1": 0.13783631900458315,
           "rs3": 0.3294791960434762,
-          "rs6": 0.48077746524508547,
+          "rs6": 0.48077734723562193,
           "rnk1": 26.19,
           "rnk3": 3.74,
           "rnk6": 7.53,
@@ -1592,7 +1592,7 @@ window.TEAM5_DATA = {
       "sector": "Healthcare",
       "industry": "Medical Devices",
       "frank": 4,
-      "frank25dChg": 8,
+      "frank25dChg": 2,
       "finalWrs": 0.3467,
       "count": 22,
       "winRate": 90.9,
@@ -1678,7 +1678,7 @@ window.TEAM5_DATA = {
           "ret1d": -0.56,
           "high52": 37.44,
           "dollarVolM": 13.6,
-          "marketCap": "1.60B",
+          "marketCap": "1.59B",
           "name": "인스파이어 메디컬 시스템스"
         },
         {
@@ -1727,7 +1727,7 @@ window.TEAM5_DATA = {
           "ticker": "STE",
           "rs1": 0.21811252796458722,
           "rs3": 0.22156453642530946,
-          "rs6": 0.33965906383106687,
+          "rs6": 0.3396591552146322,
           "rnk1": 6.63,
           "rnk3": 14.02,
           "rnk6": 20.15,
@@ -2124,7 +2124,7 @@ window.TEAM5_DATA = {
       "sector": "Financial Services",
       "industry": "Insurance - Property & Casualty",
       "frank": 5,
-      "frank25dChg": 10,
+      "frank25dChg": 14,
       "finalWrs": 0.3337,
       "count": 19,
       "winRate": 94.7,
@@ -2294,7 +2294,7 @@ window.TEAM5_DATA = {
           "ret1d": -0.04,
           "high52": 99.41,
           "dollarVolM": 43,
-          "marketCap": "29.48B",
+          "marketCap": "29.46B",
           "name": "WR 버클리"
         },
         {
@@ -2581,8 +2581,8 @@ window.TEAM5_DATA = {
       "sector": "Technology",
       "industry": "Software - Application",
       "frank": 6,
-      "frank25dChg": -1,
-      "finalWrs": 0.3296,
+      "frank25dChg": 1,
+      "finalWrs": 0.3295,
       "count": 47,
       "winRate": 85.1,
       "members": [
@@ -2625,7 +2625,7 @@ window.TEAM5_DATA = {
           "ret1d": -0.05,
           "high52": 93.96,
           "dollarVolM": 77.5,
-          "marketCap": "15.09B",
+          "marketCap": "15.08B",
           "name": "도큐사인"
         },
         {
@@ -2723,7 +2723,7 @@ window.TEAM5_DATA = {
           "ret1d": -0.44,
           "high52": 74.39,
           "dollarVolM": 10.3,
-          "marketCap": "3.82B",
+          "marketCap": "3.80B",
           "name": "워키바"
         },
         {
@@ -3017,7 +3017,7 @@ window.TEAM5_DATA = {
           "ret1d": 2.12,
           "high52": 70.42,
           "dollarVolM": 44.6,
-          "marketCap": "7.41B",
+          "marketCap": "7.57B",
           "name": null
         },
         {
@@ -3073,7 +3073,7 @@ window.TEAM5_DATA = {
           "ret1d": 2.24,
           "high52": 84.72,
           "dollarVolM": 7.2,
-          "marketCap": "0.73B",
+          "marketCap": "0.75B",
           "name": null
         },
         {
@@ -3115,7 +3115,7 @@ window.TEAM5_DATA = {
           "ret1d": 0.42,
           "high52": 71.82,
           "dollarVolM": 529.2,
-          "marketCap": "135.48B",
+          "marketCap": "136.05B",
           "name": null
         },
         {
@@ -3510,7 +3510,7 @@ window.TEAM5_DATA = {
       "sector": "Healthcare",
       "industry": "Medical Instruments & Supplies",
       "frank": 7,
-      "frank25dChg": 25,
+      "frank25dChg": 10,
       "finalWrs": 0.3012,
       "count": 13,
       "winRate": 92.3,
@@ -4098,7 +4098,7 @@ window.TEAM5_DATA = {
           "ticker": "VRSN",
           "rs1": 0.13928919695392916,
           "rs3": 0.18837169410010535,
-          "rs6": 0.2250497930590526,
+          "rs6": 0.22504991607776917,
           "rnk1": 25.74,
           "rnk3": 20.15,
           "rnk6": 34.94,
@@ -4298,7 +4298,7 @@ window.TEAM5_DATA = {
       "sector": "Technology",
       "industry": "Information Technology Services",
       "frank": 9,
-      "frank25dChg": -2,
+      "frank25dChg": 1,
       "finalWrs": 0.29,
       "count": 14,
       "winRate": 85.7,
@@ -4363,7 +4363,7 @@ window.TEAM5_DATA = {
           "ticker": "SAIC",
           "rs1": 0.09241000613750132,
           "rs3": 0.2735985186170301,
-          "rs6": 0.4329855243929036,
+          "rs6": 0.43298561553318393,
           "rnk1": 41.34,
           "rnk3": 7.26,
           "rnk6": 11.14,
@@ -4412,7 +4412,7 @@ window.TEAM5_DATA = {
           "ret1d": 0.3,
           "high52": 88.4,
           "dollarVolM": 35.7,
-          "marketCap": "17.03B",
+          "marketCap": "17.06B",
           "name": "CGI"
         },
         {
@@ -4507,7 +4507,7 @@ window.TEAM5_DATA = {
       "sector": "Consumer Cyclical",
       "industry": "Furnishings, Fixtures & Appliances",
       "frank": 10,
-      "frank25dChg": -8,
+      "frank25dChg": -9,
       "finalWrs": 0.2894,
       "count": 3,
       "winRate": 100,
