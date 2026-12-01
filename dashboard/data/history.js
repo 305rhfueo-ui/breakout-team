@@ -4,23 +4,23 @@ window.HISTORY_DATA = {
       "date": "2026-12-01",
       "qqq": "red",
       "finraYoY": 22.4,
-      "picks": 34,
-      "breakouts": 14,
-      "chartCheck": 16,
+      "picks": 37,
+      "breakouts": 17,
+      "chartCheck": 18,
       "plansWatch": 0,
-      "droppedToday": 0,
+      "droppedToday": 2,
       "reentryBlocked": 4,
-      "barsNotice": "warn",
+      "barsNotice": null,
       "crossCounts": {
-        "persistent": 3,
-        "newEntrants": 11,
-        "midTerm": 10,
-        "fading": 9,
-        "other": 1,
-        "total": 34
+        "persistent": 4,
+        "newEntrants": 12,
+        "midTerm": 11,
+        "fading": 10,
+        "other": 0,
+        "total": 37
       },
       "siteCondition": "BAD",
-      "theme": "Biotechnology 9종목(26.5%) · Medical Devices 3종목(8.8%) · Software - Infrastructure 3종목(8.8%)"
+      "theme": "Biotechnology 10종목(27%) · Medical Devices 3종목(8.1%) · Software - Infrastructure 3종목(8.1%)"
     },
     {
       "date": "2026-11-30",
