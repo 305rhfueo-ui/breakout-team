@@ -1,0 +1,622 @@
+{
+ "key": "Healthcare|Medical Instruments & Supplies",
+ "sector": "Healthcare",
+ "industry": "Medical Instruments & Supplies",
+ "industryKo": "의료기구·소모품",
+ "frank": 7,
+ "frank25dChg": 10,
+ "finalWrs": 0.3012,
+ "count": 13,
+ "winRatePct": 92.3,
+ "members": [
+  {
+   "ticker": "BDX",
+   "rs1": 0.1959369253900763,
+   "rs3": 0.2578674679979358,
+   "rs6": 0.5704309329277923,
+   "rnk1": 9.96,
+   "rnk3": 9.06,
+   "rnk6": 4.37,
+   "ret1d": -0.85,
+   "high52": 98.46,
+   "dollarVolM": 174.9,
+   "marketCap": "59.47B",
+   "name": "벡턴 디킨슨"
+  },
+  {
+   "ticker": "RGEN",
+   "rs1": -0.015216586137900265,
+   "rs3": 0.05723478466782765,
+   "rs6": 0.43578195884486504,
+   "rnk1": 75.88,
+   "rnk3": 50.99,
+   "rnk6": 10.87,
+   "ret1d": 0.4,
+   "high52": 84.88,
+   "dollarVolM": 39.1,
+   "marketCap": "10.79B",
+   "name": "레플리젠"
+  },
+  {
+   "ticker": "ATR",
+   "rs1": 0.21413996646384215,
+   "rs3": 0.20803034855882274,
+   "rs6": 0.40555831569664275,
+   "rnk1": 7.17,
+   "rnk3": 16.73,
+   "rnk6": 13.03,
+   "ret1d": 0.6,
+   "high52": 98.81,
+   "dollarVolM": 47,
+   "marketCap": "9.28B",
+   "name": "앱타그룹"
+  },
+  {
+   "ticker": "MMSI",
+   "rs1": 0.020570872305786206,
+   "rs3": 0.04544761587178492,
+   "rs6": 0.4051576030458726,
+   "rnk1": 65.6,
+   "rnk3": 53.61,
+   "rnk6": 13.21,
+   "ret1d": -0.02,
+   "high52": 91.63,
+   "dollarVolM": 16.6,
+   "marketCap": "5.21B",
+   "name": "메리트 메디컬 시스템스"
+  },
+  {
+   "ticker": "ICUI",
+   "rs1": 0.14604981205372203,
+   "rs3": 0.12980483019997882,
+   "rs6": 0.38447156374627606,
+   "rnk1": 22.59,
+   "rnk3": 33.5,
+   "rnk6": 14.74,
+   "ret1d": -0.23,
+   "high52": 92.36,
+   "dollarVolM": 13.2,
+   "marketCap": "4.45B",
+   "name": "ICU 메디컬"
+  },
+  {
+   "ticker": "TFX",
+   "rs1": 0.28296790862506,
+   "rs3": 0.2777386605526857,
+   "rs6": 0.3725134567027868,
+   "rnk1": 2.3,
+   "rnk3": 6.81,
+   "rnk6": 15.92,
+   "ret1d": 0.02,
+   "high52": 99.35,
+   "dollarVolM": 67.8,
+   "marketCap": "6.68B",
+   "name": "텔레플렉스"
+  },
+  {
+   "ticker": "RMD",
+   "rs1": 0.05342683755160021,
+   "rs3": 0.1362870705754734,
+   "rs6": 0.3537872872900553,
+   "rnk1": 55.68,
+   "rnk3": 31.97,
+   "rnk6": 17.9,
+   "ret1d": -1.13,
+   "high52": 88.45,
+   "dollarVolM": 150.3,
+   "marketCap": "34.17B",
+   "name": "레즈메드"
+  },
+  {
+   "ticker": "WST",
+   "rs1": -0.03068825615887935,
+   "rs3": 0.15055070981681357,
+   "rs6": 0.23558333831416906,
+   "rnk1": 78.94,
+   "rnk3": 28.18,
+   "rnk6": 33.23,
+   "ret1d": -1.82,
+   "high52": 83.6,
+   "dollarVolM": 198.1,
+   "marketCap": "25.51B",
+   "name": "웨스트 파마슈티컬 서비시즈"
+  },
+  {
+   "ticker": "SOLV",
+   "rs1": 0.13471559554179136,
+   "rs3": 0.031119329631421,
+   "rs6": 0.19736830735910654,
+   "rnk1": 27.1,
+   "rnk3": 57.3,
+   "rnk6": 39.45,
+   "ret1d": 0.16,
+   "high52": 92.71,
+   "dollarVolM": 30.9,
+   "marketCap": "14.84B",
+   "name": "솔벤텀"
+  },
+  {
+   "ticker": "UTMD",
+   "rs1": 0.192053070105906,
+   "rs3": 0.1131315644241845,
+   "rs6": 0.19662880240127248,
+   "rnk1": 10.78,
+   "rnk3": 37.38,
+   "rnk6": 39.63,
+   "ret1d": 1.02,
+   "high52": 95.75,
+   "dollarVolM": 0.9,
+   "marketCap": "0.21B",
+   "name": "유타 메디컬 프라덕츠"
+  },
+  {
+   "ticker": "ISRG",
+   "rs1": 0.048554256681603014,
+   "rs3": 0.23794468567543417,
+   "rs6": 0.11657673294802996,
+   "rnk1": 57.39,
+   "rnk3": 11.41,
+   "rnk6": 53.7,
+   "ret1d": 0.7,
+   "high52": 71.24,
+   "dollarVolM": 354.9,
+   "marketCap": "149.12B",
+   "name": "인튜이티브 서지컬"
+  },
+  {
+   "ticker": "ALGN",
+   "rs1": 0.16971781985486684,
+   "rs3": 0.12402642155326554,
+   "rs6": 0.053599048819480896,
+   "rnk1": 15.19,
+   "rnk3": 35.12,
+   "rnk6": 64.34,
+   "ret1d": 0.34,
+   "high52": 82.8,
+   "dollarVolM": 35.9,
+   "marketCap": "11.70B",
+   "name": "얼라인 테크놀로지"
+  },
+  {
+   "ticker": "LMAT",
+   "rs1": -0.020034164956656858,
+   "rs3": 0.00984512040995808,
+   "rs6": -0.1107477816692824,
+   "rnk1": 76.78,
+   "rnk3": 62.53,
+   "rnk6": 83.63,
+   "ret1d": -1.12,
+   "high52": 64.66,
+   "dollarVolM": 4.8,
+   "marketCap": "1.73B",
+   "name": null
+  }
+ ],
+ "evidence": {
+  "BDX": {
+   "cnbc": [
+    {
+     "title": "Jim Cramer says this is a 'good rule' to follow when stocks double",
+     "url": "https://www.cnbc.com/investingclub/2026/08/06/jim-cramer-says-this-is-a-good-rule-to-follow-when-stocks-double-.html",
+     "date": "2026-08-06",
+     "publisher": "CNBC",
+     "kind": "article"
+    },
+    {
+     "title": "BD CEO Tom Polen sits down with Jim Cramer",
+     "url": "https://www.cnbc.com/video/2026/08/06/bd-ceo-tom-polen-sits-down-with-jim-cramer.html",
+     "date": "2026-08-06",
+     "publisher": "CNBC",
+     "kind": "video"
+    }
+   ],
+   "reports": [],
+   "news": [
+    {
+     "title": "Becton, Dickinson (BDX) Shares Cross 2% Yield Mark",
+     "url": "https://www.nasdaq.com/articles/becton-dickinson-bdx-shares-cross-2-yield-mark",
+     "date": "2026-11-06",
+     "publisher": "BNK Invest"
+    },
+    {
+     "title": "Becton Dickinson (BDX) Q4 2026 Earnings Call Transcript",
+     "url": "https://www.nasdaq.com/articles/becton-dickinson-bdx-q4-2026-earnings-call-transcript",
+     "date": "2026-11-05",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "Compared to Estimates, Becton Dickinson (BDX) Q4 Earnings: A Look at Key Metrics",
+     "url": "https://www.nasdaq.com/articles/compared-estimates-becton-dickinson-bdx-q4-earnings-look-key-metrics",
+     "date": "2026-11-05",
+     "publisher": "Zacks"
+    }
+   ]
+  },
+  "RGEN": {
+   "cnbc": [],
+   "reports": [],
+   "news": [
+    {
+     "title": "Repligen (RGEN) Q3 2026 Earnings Call Transcript",
+     "url": "https://www.nasdaq.com/articles/repligen-rgen-q3-2026-earnings-call-transcript",
+     "date": "2026-10-27",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "What Repligen (RGEN) Said on Its Q3 Earnings Call",
+     "url": "https://www.nasdaq.com/articles/what-repligen-rgen-said-its-q3-earnings-call",
+     "date": "2026-10-27",
+     "publisher": "MarketBeat"
+    },
+    {
+     "title": "Repligen (RGEN) Q3 Earnings and Revenues Surpass Estimates",
+     "url": "https://www.nasdaq.com/articles/repligen-rgen-q3-earnings-and-revenues-surpass-estimates",
+     "date": "2026-10-27",
+     "publisher": "Zacks"
+    }
+   ]
+  },
+  "ATR": {
+   "cnbc": [],
+   "reports": [],
+   "news": [
+    {
+     "title": "Investing in AptarGroup (ATR)? Don't Miss Assessing Its International Revenue Trends",
+     "url": "https://www.nasdaq.com/articles/investing-aptargroup-atr-dont-miss-assessing-its-international-revenue-trends",
+     "date": "2026-11-02",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Aptar (ATR) Q3 2026 Earnings Call Transcript",
+     "url": "https://www.nasdaq.com/articles/aptar-atr-q3-2026-earnings-call-transcript",
+     "date": "2026-10-31",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "What AptarGroup (ATR) Said on Its Q3 Earnings Call",
+     "url": "https://www.nasdaq.com/articles/what-aptargroup-atr-said-its-q3-earnings-call",
+     "date": "2026-10-30",
+     "publisher": "MarketBeat"
+    },
+    {
+     "title": "AptarGroup (ATR) Q3 Earnings and Revenues Beat Estimates",
+     "url": "https://www.nasdaq.com/articles/aptargroup-atr-q3-earnings-and-revenues-beat-estimates",
+     "date": "2026-10-29",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Bullish Two Hundred Day Moving Average Cross - ATR",
+     "url": "https://www.nasdaq.com/articles/bullish-two-hundred-day-moving-average-cross-atr",
+     "date": "2026-10-22",
+     "publisher": "BNK Invest"
+    }
+   ]
+  },
+  "MMSI": {
+   "cnbc": [],
+   "reports": [],
+   "news": [
+    {
+     "title": "Is MMSI Worth Buying as Growth Improves but Valuation Stays Balanced?",
+     "url": "https://www.nasdaq.com/articles/mmsi-worth-buying-growth-improves-valuation-stays-balanced",
+     "date": "2026-11-26",
+     "publisher": "Zacks"
+    }
+   ]
+  },
+  "ICUI": {
+   "cnbc": [],
+   "reports": [],
+   "news": [
+    {
+     "title": "3 Reasons Growth Investors Will Love ICU Medical (ICUI)",
+     "url": "https://www.nasdaq.com/articles/3-reasons-growth-investors-will-love-icu-medical-icui",
+     "date": "2026-11-17",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "ICU Medical (ICUI) Q3 2026 Earnings Call Transcript",
+     "url": "https://www.nasdaq.com/articles/icu-medical-icui-q3-2026-earnings-call-transcript",
+     "date": "2026-11-06",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "ICU Medical (ICUI) Beats Q3 Earnings and Revenue Estimates",
+     "url": "https://www.nasdaq.com/articles/icu-medical-icui-beats-q3-earnings-and-revenue-estimates",
+     "date": "2026-11-06",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "ICU Medical (ICUI) Reports Q3 Earnings: What Key Metrics Have to Say",
+     "url": "https://www.nasdaq.com/articles/icu-medical-icui-reports-q3-earnings-what-key-metrics-have-say",
+     "date": "2026-11-05",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "ICU Medical (ICUI) Q2 2026 Earnings Call Transcript",
+     "url": "https://www.nasdaq.com/articles/icu-medical-icui-q2-2026-earnings-call-transcript",
+     "date": "2026-08-13",
+     "publisher": "The Motley Fool"
+    }
+   ]
+  },
+  "TFX": {
+   "cnbc": [],
+   "reports": [],
+   "news": [
+    {
+     "title": "Teleflex Inc (TFX) Q3 2026 Earnings Call Transcript",
+     "url": "https://www.nasdaq.com/articles/teleflex-inc-tfx-q3-2026-earnings-call-transcript",
+     "date": "2026-11-05",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "Teleflex (TFX) Q3 Earnings: Taking a Look at Key Metrics Versus Estimates",
+     "url": "https://www.nasdaq.com/articles/teleflex-tfx-q3-earnings-taking-look-key-metrics-versus-estimates",
+     "date": "2026-11-05",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Teleflex (TFX) Q3 Earnings Surpass Estimates",
+     "url": "https://www.nasdaq.com/articles/teleflex-tfx-q3-earnings-surpass-estimates",
+     "date": "2026-11-05",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "TFX or SONVY: Which Is the Better Value Stock Right Now?",
+     "url": "https://www.nasdaq.com/articles/tfx-or-sonvy-which-better-value-stock-right-now",
+     "date": "2026-10-06",
+     "publisher": "Zacks"
+    }
+   ]
+  },
+  "RMD": {
+   "cnbc": [],
+   "reports": [],
+   "news": [
+    {
+     "title": "ResMed (RMD) Q1 2027 Earnings Call Transcript",
+     "url": "https://www.nasdaq.com/articles/resmed-rmd-q1-2027-earnings-call-transcript",
+     "date": "2026-10-30",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "ResMed (RMD) Reports Q1 Earnings: What Key Metrics Have to Say",
+     "url": "https://www.nasdaq.com/articles/resmed-rmd-reports-q1-earnings-what-key-metrics-have-say",
+     "date": "2026-10-30",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "What ResMed (RMD) Said on Its Q1 Earnings Call",
+     "url": "https://www.nasdaq.com/articles/what-resmed-rmd-said-its-q1-earnings-call",
+     "date": "2026-10-30",
+     "publisher": "MarketBeat"
+    },
+    {
+     "title": "ResMed (RMD) Beats Q1 Earnings and Revenue Estimates",
+     "url": "https://www.nasdaq.com/articles/resmed-rmd-beats-q1-earnings-and-revenue-estimates",
+     "date": "2026-10-29",
+     "publisher": "Zacks"
+    }
+   ]
+  },
+  "WST": {
+   "cnbc": [
+    {
+     "title": "West Pharma: More than a GLP-1 play. The case for further upside",
+     "url": "https://www.cnbc.com/2026/10/29/west-pharma-earnings-growth-beyond-glp-1.html",
+     "date": "2026-10-29",
+     "publisher": "CNBC",
+     "kind": "article"
+    },
+    {
+     "title": "This stock is more than a way to play GLP-1 boom",
+     "url": "https://www.cnbc.com/2026/08/05/this-glp-1-stock-has-bigger-opportunities-to-boost-its-share-price.html",
+     "date": "2026-08-05",
+     "publisher": "CNBC",
+     "kind": "article"
+    },
+    {
+     "title": "Trade Tracker: Josh Brown's latest portfolio moves",
+     "url": "https://www.cnbc.com/video/2026/11/18/trade-tracker-josh-browns-latest-portfolio-moves.html",
+     "date": "2026-11-18",
+     "publisher": "CNBC",
+     "kind": "video"
+    },
+    {
+     "title": "Final Trades: JPMorgan, Meta, West Pharmaceutical Services and the iShares U.S. Energy ETF",
+     "url": "https://www.cnbc.com/video/2026/10/13/final-trades-jp-morgan-meta-west-pharmaceutical-services--ishares-us-energy-etf.html",
+     "date": "2026-10-13",
+     "publisher": "CNBC",
+     "kind": "video"
+    },
+    {
+     "title": "Josh Brown's 'Best Stocks in the Market:' West Pharmaceutical Services",
+     "url": "https://www.cnbc.com/video/2026/10/01/josh-browns-best-stocks-in-the-market-west-pharmaceutical-services.html",
+     "date": "2026-10-01",
+     "publisher": "CNBC",
+     "kind": "video"
+    },
+    {
+     "title": "This healthcare products company is well positioned to deliver strong results over the long term",
+     "url": "https://www.cnbc.com/video/2026/08/05/this-healthcare-products-company-is-well-positioned-to-deliver-strong-results-over-the-long-term.html",
+     "date": "2026-08-05",
+     "publisher": "CNBC",
+     "kind": "video"
+    }
+   ],
+   "reports": [],
+   "news": []
+  },
+  "SOLV": {
+   "cnbc": [],
+   "reports": [],
+   "news": [
+    {
+     "title": "Earnings Growth & Price Strength Make Solventum (SOLV) a Stock to Watch",
+     "url": "https://www.nasdaq.com/articles/earnings-growth-price-strength-make-solventum-solv-stock-watch",
+     "date": "2026-11-30",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Solventum (SOLV) Recently Broke Out Above the 20-Day Moving Average",
+     "url": "https://www.nasdaq.com/articles/solventum-solv-recently-broke-out-above-20-day-moving-average",
+     "date": "2026-11-25",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Solventum (SOLV) Just Overtook the 50-Day Moving Average",
+     "url": "https://www.nasdaq.com/articles/solventum-solv-just-overtook-50-day-moving-average",
+     "date": "2026-11-25",
+     "publisher": "Zacks"
+    }
+   ]
+  },
+  "UTMD": {
+   "cnbc": [],
+   "reports": [],
+   "news": [
+    {
+     "title": "UTMD's Q3 Earnings Rise Y/Y on Lower Costs, Orion Acquisition",
+     "url": "https://www.nasdaq.com/articles/utmds-q3-earnings-rise-y-y-lower-costs-orion-acquisition",
+     "date": "2026-10-28",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "UTMD Trades at a Premium to the Industry: How to Play the Stock?",
+     "url": "https://www.nasdaq.com/articles/utmd-trades-premium-industry-how-play-stock",
+     "date": "2026-10-08",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Cash Dividend On The Way From Utah Medical Products (UTMD)",
+     "url": "https://www.nasdaq.com/articles/cash-dividend-way-utah-medical-products-utmd",
+     "date": "2026-06-15",
+     "publisher": "BNK Invest"
+    }
+   ]
+  },
+  "ISRG": {
+   "cnbc": [
+    {
+     "title": "Stocks making the biggest moves midday: SpaceX, Meta, Super Micro Computer",
+     "url": "https://www.cnbc.com/2026/10/21/stocks-making-the-biggest-moves-midday-spcx-meta-smci-roiv.html",
+     "date": "2026-10-21",
+     "publisher": "CNBC",
+     "kind": "article"
+    },
+    {
+     "title": "Stocks making the biggest moves premarket: SpaceX, Netflix, Dell & more",
+     "url": "https://www.cnbc.com/2026/10/21/stocks-making-the-biggest-moves-premarket-spcx-smci-nflx-more.html",
+     "date": "2026-10-21",
+     "publisher": "CNBC",
+     "kind": "article"
+    },
+    {
+     "title": "Stocks making the biggest moves after hours: Intuitive Surgical, Netflix, SpaceX",
+     "url": "https://www.cnbc.com/2026/10/20/stocks-making-the-biggest-moves-after-hours-isrg-nflx-spcx.html",
+     "date": "2026-10-20",
+     "publisher": "CNBC",
+     "kind": "article"
+    },
+    {
+     "title": "We're encouraged by Wednesday's benign inflation data and strong neocloud earnings",
+     "url": "https://www.cnbc.com/2026/08/12/jim-cramer-breaks-down-his-latest-on-nvidias-position-in-the-ai-trade-.html",
+     "date": "2026-08-12",
+     "publisher": "CNBC",
+     "kind": "article"
+    },
+    {
+     "title": "DCLA's Sarat Sethi on buying health care like Stryker and Intuitive Surgical",
+     "url": "https://www.cnbc.com/video/2026/10/27/dclas-sarat-sethi-on-buying-health-care-like-stryker-and-intuitive-surgical.html",
+     "date": "2026-10-27",
+     "publisher": "CNBC",
+     "kind": "video"
+    }
+   ],
+   "reports": [
+    {
+     "title": "[인튜이티브 서지컬 (NAS:ISRG)] [26Q3 Review] 매출 컨센서스 4.9% 상회, 시스템 설치가 견인, 투자의견 적극 매수 상향",
+     "broker": "대신증권",
+     "analyst": "조재운",
+     "date": "2026-10-20",
+     "summary": "- 매출 30.5억달러·EPS 3.00, 컨센 더블 비트- FY26 마진 가이던스 68.7~69.3%로 4연속 상향- 미국 프로시저 10%, 코로나 이후 최저가 변수",
+     "url": "https://rreport.einfomax.co.kr/report/eqmgzkgqcczmkkmgcgxegce.pdf",
+     "via": "연합인포맥스"
+    },
+    {
+     "title": "[인튜이티브 서지컬 (NAS:ISRG)] [26Q3 Preview] 미국이 식는데 주가는 왜 싸진 걸까, 투자의견 매수 하향",
+     "broker": "대신증권",
+     "analyst": "조재운",
+     "date": "2026-10-12",
+     "summary": "- 3Q 실적은 미국 수술 건수 증가율이 14~15%를 유지하며 둔화가 완만한지 확인이 핵심- 관세 부담과 일회성 환급금 소멸로 이익 눈높이는 낮아졌지만 매출총이익률 가이던스 상향은 긍정적- 밸류에이션은 5년 평균 대비 크게 낮아져 있어 수술 성장 둔화가 제한적이면 재평가 여지",
+     "url": "https://rreport.einfomax.co.kr/report/eqmeqxzkkkeqzqlgcgxegce.pdf",
+     "via": "연합인포맥스"
+    }
+   ],
+   "news": [
+    {
+     "title": "Is Intuitive Surgical (ISRG) a Buy as Wall Street Analysts Look Optimistic?",
+     "url": "https://www.nasdaq.com/articles/intuitive-surgical-isrg-buy-wall-street-analysts-look-optimistic-0",
+     "date": "2026-11-30",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Intuitive Surgical, Inc. (ISRG) Is a Trending Stock: Facts to Know Before Betting on It",
+     "url": "https://www.nasdaq.com/articles/intuitive-surgical-inc-isrg-trending-stock-facts-know-betting-it-0",
+     "date": "2026-11-30",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "3 Reasons Why Growth Investors Shouldn't Overlook Intuitive Surgical (ISRG)",
+     "url": "https://www.nasdaq.com/articles/3-reasons-why-growth-investors-shouldnt-overlook-intuitive-surgical-isrg",
+     "date": "2026-11-27",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Can ISRG's XiR Drive Growth as Ambulatory Surgery Center Expands?",
+     "url": "https://www.nasdaq.com/articles/can-isrgs-xir-drive-growth-ambulatory-surgery-center-expands",
+     "date": "2026-11-26",
+     "publisher": "Zacks"
+    }
+   ]
+  },
+  "ALGN": {
+   "cnbc": [],
+   "reports": [],
+   "news": [
+    {
+     "title": "Align (ALGN) Q3 2026 Earnings Call Transcript",
+     "url": "https://www.nasdaq.com/articles/align-algn-q3-2026-earnings-call-transcript",
+     "date": "2026-10-29",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "Compared to Estimates, Align Technology (ALGN) Q3 Earnings: A Look at Key Metrics",
+     "url": "https://www.nasdaq.com/articles/compared-estimates-align-technology-algn-q3-earnings-look-key-metrics",
+     "date": "2026-10-28",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Align Technology (ALGN) Beats Q3 Earnings and Revenue Estimates",
+     "url": "https://www.nasdaq.com/articles/align-technology-algn-beats-q3-earnings-and-revenue-estimates",
+     "date": "2026-10-28",
+     "publisher": "Zacks"
+    }
+   ]
+  }
+ },
+ "industryReports": [
+  {
+   "title": "[존슨앤드존슨 (XTR:JNJ)] [26Q3 Review] 의약품 7.9% 성장, 의료기기 네 분기 연속 둔화, 투자의견 매수 유지",
+   "broker": "대신증권",
+   "analyst": "조재운",
+   "date": "2026-10-13",
+   "summary": "- 매출 254억 달러, 가이던스 4분기 연속 상향- 조정 EPS 2.59달러, 딜 비용에 7.5% 역성장- MedTech +2.5%로 네 분기 연속 감속",
+   "url": "https://rreport.einfomax.co.kr/report/eqmemiiczemxllzgcgxegce.pdf",
+   "via": "연합인포맥스",
+   "keyword": "의료기기"
+  }
+ ],
+ "note": "members 는 이 업종 전 종목(6개월 RS 상위 순, rnk = 전체 종목 중 상위 몇 %). evidence 는 그중 상위 12종목의 기사·리포트. 리포트 url 은 연합인포맥스 PDF."
+}

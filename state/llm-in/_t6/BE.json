@@ -1,0 +1,868 @@
+{
+ "ticker": "BE",
+ "date": "2026-12-01",
+ "session": "2026-11-27",
+ "source": "list",
+ "plan": {
+  "ticker": "BE",
+  "name": "블룸 에너지",
+  "sector": "Industrials",
+  "industry": "Electrical Equipment & Parts",
+  "price": 163.02000427246094,
+  "grade": "C",
+  "state": "pre",
+  "pivot": 300.8,
+  "stop": 280.54,
+  "distToPivotPct": -36.03,
+  "distToPivotAdr": -3.42,
+  "riskPerSharePct": 6.73,
+  "adrPct": 10.53,
+  "extensionAdr": 1.28,
+  "breakDate": null,
+  "metrics": {
+   "baseBars": 40,
+   "baseWeeks": 8,
+   "depthPct": 54.5,
+   "priorMovePct": 91.2,
+   "higherLows": 0,
+   "contraction": 0.87,
+   "closeRange10Adr": 2.5,
+   "surf10": 1.28,
+   "surf20": 0.62,
+   "slope20": -6.33,
+   "baseLow": 136.88,
+   "lastSwingLow": 156
+  },
+  "reasons": [
+   "선행 상승 +91%",
+   "베이스 8주",
+   "✗ 깊이 54.5%",
+   "✗ 저점 상승 0회",
+   "진폭 0.87배 · 10일 종가폭 2.5 ADR",
+   "10일선 +1.3 ADR · 20일선 +0.6 ADR",
+   "✗ 20일선 기울기 -6.33%"
+  ],
+  "earnings": null
+ },
+ "site": {
+  "rs": {
+   "m1": {
+    "v": -0.17670938655917806,
+    "pct": 4.733994589720469
+   },
+   "m3": {
+    "v": -0.16855011557635138,
+    "pct": 9.513074842200181
+   },
+   "m6": {
+    "v": -0.26816298189815724,
+    "pct": 8.160504959422903
+   }
+  },
+  "ret1m": -26.67,
+  "ret3m": -24.97,
+  "ret6m": -35.71,
+  "marketCap": "48.20B",
+  "volx": 0.51,
+  "volSurgeWk": 0.5,
+  "high52": 46.41,
+  "newHigh52": false,
+  "adr": 10.25,
+  "div50": -27.7,
+  "div200": -27.25,
+  "targetStatus": false,
+  "saleCy": 123.61,
+  "saleNy": 58.8,
+  "epsCy": 330.08,
+  "epsNy": 63.8,
+  "cyTrend": 0.13,
+  "nyTrend": 0.83,
+  "est": {
+   "cyCur": 3.26858,
+   "cy30": 3.26424,
+   "nyCur": 5.35406,
+   "ny30": 5.31008
+  },
+  "fs": {
+   "sale": [
+    165.52,
+    130.37,
+    35.87
+   ],
+   "ni": [
+    "흑자전환",
+    "흑자전환",
+    -98.96
+   ],
+   "opm": [
+    17.11,
+    9.61,
+    11.26
+   ],
+   "updated": "2026-09-08 09:12:34"
+  },
+  "qualifiedBy": [],
+  "top2Since": {
+   "m1": null,
+   "m3": null,
+   "m6": null
+  },
+  "top2Streak": {
+   "m1": 0,
+   "m3": 0,
+   "m6": 0
+  }
+ },
+ "eye": null,
+ "detail": {
+  "fetchedAt": "2026-12-01",
+  "nameKo": "블룸 에너지",
+  "nameEn": "BLOOM ENERGY CORPORATION",
+  "financials": {
+   "profitLabel": "영업이익",
+   "marginLabel": "영업이익률",
+   "unit": "USD",
+   "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001664703&type=10-Q",
+   "quarters": [
+    {
+     "periodEnd": "2026-09-30",
+     "derived": false,
+     "revenue": 1231028000,
+     "profit": 225449000,
+     "netIncome": 248976000,
+     "margin": 18.3,
+     "yoy": {
+      "revenue": 139.8,
+      "profit": 2773.4,
+      "netIncome": 1184.4,
+      "priorEnd": "2025-09-30"
+     }
+    },
+    {
+     "periodEnd": "2026-06-30",
+     "derived": false,
+     "revenue": 1060746000,
+     "profit": 182237000,
+     "netIncome": 198856000,
+     "margin": 17.2,
+     "yoy": {
+      "revenue": 167.7,
+      "profit": 5302.3,
+      "netIncome": 571.3,
+      "priorEnd": "2025-06-30"
+     }
+    },
+    {
+     "periodEnd": "2026-03-31",
+     "derived": false,
+     "revenue": 746401000,
+     "profit": 72190000,
+     "netIncome": 73691000,
+     "margin": 9.7,
+     "yoy": {
+      "revenue": 133.8,
+      "profit": 478.6,
+      "netIncome": 414.7,
+      "priorEnd": "2025-03-31"
+     }
+    },
+    {
+     "periodEnd": "2025-12-31",
+     "derived": true,
+     "revenue": 772765000,
+     "profit": 87529000,
+     "netIncome": 1426000,
+     "margin": 11.3,
+     "yoy": {
+      "revenue": 36.3,
+      "profit": -16.4,
+      "netIncome": -98.6,
+      "priorEnd": "2024-12-31"
+     }
+    }
+   ]
+  },
+  "news": {
+   "items": [
+    {
+     "title": "Why Bloom Energy Stock Popped Today",
+     "url": "https://www.nasdaq.com/articles/why-bloom-energy-stock-popped-today-0",
+     "date": "2026-11-30",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "BE vs. FCEL: Which Fuel Cell Stock Has Stronger Long-Term Potential?",
+     "url": "https://www.nasdaq.com/articles/be-vs-fcel-which-fuel-cell-stock-has-stronger-long-term-potential",
+     "date": "2026-11-27",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "CEG or BE: Which Is the Better Value Stock Right Now?",
+     "url": "https://www.nasdaq.com/articles/ceg-or-be-which-better-value-stock-right-now",
+     "date": "2026-11-24",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Bloom Energy vs. NextEra Energy: Which Power Stock Is a Better Buy?",
+     "url": "https://www.nasdaq.com/articles/bloom-energy-vs-nextera-energy-which-power-stock-better-buy",
+     "date": "2026-11-24",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "Why Bloom Energy Is Up Today",
+     "url": "https://www.nasdaq.com/articles/why-bloom-energy-today",
+     "date": "2026-11-23",
+     "publisher": "The Motley Fool"
+    }
+   ]
+  },
+  "filings": [
+   {
+    "form": "8-K",
+    "filingDate": "2026-10-22",
+    "itemsKo": [
+     "실적 발표",
+     "Reg FD 공시",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1664703/000162828026066890/be-20261022.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-07-28",
+    "itemsKo": [
+     "실적 발표",
+     "Reg FD 공시",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1664703/000162828026050150/be-20260728.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-07-09",
+    "itemsKo": [
+     "Reg FD 공시"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1664703/000162828026047734/be-20260709.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-06-17",
+    "itemsKo": [
+     "임원 변동",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1664703/000119312526274388/d100413d8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-05-27",
+    "itemsKo": [
+     "5.03",
+     "주주총회 표결",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1664703/000162828026038451/be-20260521.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-04-28",
+    "itemsKo": [
+     "실적 발표",
+     "Reg FD 공시",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1664703/000162828026027913/be-20260428.htm"
+   }
+  ],
+  "krReports": {
+   "total": 20,
+   "reports": [
+    {
+     "date": "2026-11-24",
+     "broker": "메리츠증권",
+     "analyst": "문경원",
+     "title": "[블룸 에너지 (NYS:BE)] 문제가 아닌 해결책",
+     "summary": "- Bloom Energy의 증설 속도가 예상보다 가파른 것으로 보인다. 2025년 말 1GW, 2026년 말 2GW 생산 CAPA 달성이 예상된다- 매출 성장률 컨센서스 2027E +62.2%, 2028E +45.7%는 증설 속도를 충분히 반영하지 못한 것으로 보인다- 2027E 32배의 PER은 2028년 이후의 매출 성장에 대한 기대감이 반영되지 않은 수치다. 필라델피아 반도체 지수와 연동된 최근의 주가 하락은 AI 데이터 센터 건설 지연에 대한 우려만 반영했다.",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmzkqxkclgkegigcgxegce.pdf",
+     "pages": "2"
+    },
+    {
+     "date": "2026-11-23",
+     "broker": "한화증권",
+     "analyst": "신승윤",
+     "title": "[블룸 에너지 (NYS:BE)] 바로 설치할 수 있는 전력원",
+     "summary": "- GPU 확보 뿐 아니라 전력 공급 시점이 데이터센터 매출 발생 시점 좌우. 연료 전지는 계통 접속 대기를 보완하기에 주목- Oracle과 최대 2.8GW 프레임워크 계약(확정 1.2GW), Brookfield 금융 프레임워크 250억 달러로 확대- 기존 하이퍼스케일러에 집중된 수요가 다른 시장으로 확산 중이라는 경영진의 가이던스",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmzimgqxxqmiqmgcgxegce.pdf",
+     "pages": "1"
+    },
+    {
+     "date": "2026-11-12",
+     "broker": "신한투자증권",
+     "analyst": "함형도",
+     "title": "[블룸 에너지 (NYS:BE)] 온사이트 발전의 최대 수혜주",
+     "summary": "- 블룸에너지는 수소 연료전지 제조사로 01년에 설립된 후 10년부터 투자자금 유치를 하며 성장. 기존 제품 대비 높은 발전 효율이 특징인 SOFC 방식의 선도 주자- 연료전지는 수소를 연료로 전력을 생산하기 위해 개발된 발전기. 블룸의 제품은 고온에서 작동하기 때문에 천연가스 등 다른 연료로 가동 가능해 경쟁 수소 기업과 차별화- 수주잔고는 4분기 실적발표에만 공개하며, 26년 잔고는 10GW 이상 될 것으로 추정. 1GW 당 가능 매출액은 36억달러 수준으로 외형 성장 지속될 전망",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmkkxgxzzxcemegcgxegce.pdf",
+     "pages": "1"
+    },
+    {
+     "date": "2026-10-23",
+     "broker": "키움증권",
+     "analyst": "박기현",
+     "title": "[블룸 에너지 (NYS:BE)] 호실적을 가린 현금흐름 시차, 리레이팅의 열쇠는 4Q 현금 회수",
+     "summary": "- 3연속 가이던스 상향 및 호실적에도 영업현금흐름 적자로 주가 조정- 수요처 다변화로 TAM은 확장됐으나 전사 마진 정체와 수주잔고 미공개가 한계- 리레이팅의 조건은 4Q 현금흐름 흑자 전환과 FY27 가이던스가 반등 조건",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmglqklmeqecmqgcgxegce.pdf",
+     "pages": "10"
+    },
+    {
+     "date": "2026-10-23",
+     "broker": "신한투자증권",
+     "analyst": "함형도",
+     "title": "[블룸 에너지 (NYS:BE)] 중장기 수요 확인, 이유 있는 부지 확보",
+     "summary": "- 수주잔고가 매출보다 빠르게 증가 중이라 언급. 구매약정을 통해 중장기 수요도 확보 중인 것으로 추정. 10GW Capa로 가는 길목에 있다 판단하 며, 4분기 호실적과 긍정적인 수주잔고 기대- SO 방식의 연료전지 제조사인 블룸에너지의 3분기 실적은 매출액 12.4억 달러(+138 YoY, 이하 YoY), Adj-OPM +23.1%(+14.2%p), Adj-EPS 0.94 달러(+527%)로 컨센대비 각각 +14%, +2.3%p, +38% 기록- 분기 보고서에 기존에 없던 구매약정 수치 공개. 향후 예상 수요를 고려해 부품 공급사와 맺는 계약으로, 계약 기간이 12개월을 초과하는 약정 총액 은 58억달러",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmgqkzellxglekgcgxegce.pdf",
+     "pages": "3"
+    },
+    {
+     "date": "2026-10-15",
+     "broker": "대신증권",
+     "analyst": "조재운",
+     "title": "[블룸 에너지 (NYS:BE)] [3Q26 Preview] 하반기 매출총이익률 34% 중반 진입 여부에 주목, 투자의견 중립 유지",
+     "summary": "- 사상 첫 10억 달러 분기 다음에 오는 숫자를 확인하는 자리- 상향된 연간 가이던스가 요구하는 하반기 숫자는 생각보다 완만- 마진 34%대 중반 진입이 이번 분기의 실질임- 주가는 이미 한 차례 되돌림을 지났고 시장은 양방향을 열어뒀음",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmgcgelkmgqmkigcgxegce.pdf",
+     "pages": "5"
+    },
+    {
+     "date": "2026-08-18",
+     "broker": "키움증권",
+     "analyst": "박기현",
+     "title": "[블룸 에너지 (NYS:BE)] 노이즈를 압도한 실적의 실체, 어닝 리비전은 여전히 진행형",
+     "summary": "- 2Q26 호실적과 가이던스 상향으로 입증된 강력한 외형 성장 및 영업 레버리지- Time-to-Power 경쟁우위와 $25B 금융 셸프 기반의 안정적 수주 전환- 공매도 노이즈 완화 및 밸류에이션 부담 축소 속 어닝 리비전 지속",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlqcclmezzxzmegcgxegce.pdf",
+     "pages": "10"
+    },
+    {
+     "date": "2026-07-30",
+     "broker": "신한투자증권",
+     "analyst": "함형도",
+     "title": "[블룸 에너지 (NYS:BE)] 고객사 확대로 강화된 성장 모멘텀",
+     "summary": "- 27년까지 30~40GW의 신규 데이터센터 가동 예정이지만 지난 3년간 미 국의 연평균 신규 발전소 설치량은 10GW(24시간 가동 기준) 수준. 데이 터센터 사업자들의 블룸 의존도는 더욱 높아질 것이며, 블룸 생산능력 확 장은 가속화될 전망. 주가 하락에도 중장기 방향성에 집중할 필요- SO 방식의 연료전지 제조사인 블룸에너지의 2분기 실적은 매출액 10.6억 달러(+166 YoY, 이하 YoY), Adj-OPM +22.5%(+15.4%p), Adj-EPS 0.78 달러(+680%)로 컨센대비 각각 +27%, +6.8%p, +94% 기록- 주요 고객사인 Oracle의 2.5GW 데이터센터 프로젝트 지연으로 블룸 주가 는 낙폭을 확대. 하지만 금번 컨콜에서 미국 모든 주요 하이퍼스케일러, 12 곳 이상의 네오클라우드 등으로 고객사 확대됐다 언급",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlzixzgxlzxgzxgcgxegce.pdf",
+     "pages": "3"
+    }
+   ]
+  }
+ },
+ "detailNote": null,
+ "reportPdfs": [
+  {
+   "file": "BE-report1.pdf",
+   "broker": "메리츠증권",
+   "analyst": "문경원",
+   "date": "2026-11-24",
+   "title": "[블룸 에너지 (NYS:BE)] 문제가 아닌 해결책",
+   "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmzkqxkclgkegigcgxegce.pdf",
+   "pages": "2"
+  },
+  {
+   "file": "BE-report2.pdf",
+   "broker": "한화증권",
+   "analyst": "신승윤",
+   "date": "2026-11-23",
+   "title": "[블룸 에너지 (NYS:BE)] 바로 설치할 수 있는 전력원",
+   "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmzimgqxxqmiqmgcgxegce.pdf",
+   "pages": "1"
+  }
+ ],
+ "cnbc": [
+  {
+   "title": "Stocks making the biggest moves midday: Chevron, CrowdStrike, American Express",
+   "url": "https://www.cnbc.com/2026/10/23/stocks-making-the-biggest-moves-midday-cvx-crwd-axp-skhy-t.html",
+   "date": "2026-10-23",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Stocks making the biggest moves premarket: AT&T, SpaceX, Moderna, Deckers, Bloom Energy and more",
+   "url": "https://www.cnbc.com/2026/10/23/stocks-making-the-biggest-moves-premarket-att-spacex-moderna-deckers-bloom-energy-and-more.html",
+   "date": "2026-10-23",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Where Cramer stands on a buzzy behind-the-meter name powering the AI build-out",
+   "url": "https://www.cnbc.com/2026/09/30/jim-cramer-bloom-energy-ai-power-stock.html",
+   "date": "2026-09-30",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Cramer’s Stop Trading: Bloom Energy",
+   "url": "https://www.cnbc.com/video/2026/11/30/crameras-stop-trading-bloom-energy.html",
+   "date": "2026-11-30",
+   "publisher": "CNBC",
+   "kind": "video"
+  },
+  {
+   "title": "Thursday, November 19, 2026: Cramer says investors shouldn't wait for this beverage stock to dip",
+   "url": "https://www.cnbc.com/investingclub/video/2026/11/19/thursday-november-19-2026-cramer-says-investors-shouldnt-wait-for-this-beverage-stock-to-dip.html",
+   "date": "2026-11-19",
+   "publisher": "CNBC",
+   "kind": "video"
+  },
+  {
+   "title": "Cramer’s Stop Trading: Bloom Energy and Micron",
+   "url": "https://www.cnbc.com/video/2026/11/09/crameras-stop-trading-bloom-energy-and-micron.html",
+   "date": "2026-11-09",
+   "publisher": "CNBC",
+   "kind": "video"
+  },
+  {
+   "title": "Jim Cramer goes off the charts with AI power plays",
+   "url": "https://www.cnbc.com/investingclub/video/2026/10/13/jim-cramer-goes-off-the-charts-with-ai-power-plays.html",
+   "date": "2026-10-13",
+   "publisher": "CNBC",
+   "kind": "video"
+  },
+  {
+   "title": "Jim Cramer on if Bloom Energy is planting seeds for long-term success",
+   "url": "https://www.cnbc.com/video/2026/09/30/jim-cramer-on-if-bloom-energy-is-planting-seeds-for-long-term-success.html",
+   "date": "2026-09-30",
+   "publisher": "CNBC",
+   "kind": "video"
+  }
+ ],
+ "kis": {
+  "ticker": "BE",
+  "fetchedAt": "2026-12-01",
+  "source": "한국투자증권 Open API",
+  "per": 119.15,
+  "pbr": 29.42,
+  "eps": 1.61,
+  "bps": 6.54,
+  "shares": 295657000,
+  "marketCapM": 56890,
+  "high52": 351.28,
+  "high52Date": "2026-06-25",
+  "low52": 75.7,
+  "low52Date": "2025-12-17",
+  "last": 192.42,
+  "prevClose": 163.02,
+  "nameKo": "블룸 에너지",
+  "nameEn": "BLOOM ENERGY CORPORATION",
+  "listedOn": "2018-07-24",
+  "exchange": "뉴욕거래소",
+  "listedShares": 295657000
+ },
+ "estimates": {
+  "ticker": "BE",
+  "url": "https://finance.yahoo.com/quote/BE/analysis/",
+  "fetchedAt": "2026-12-01",
+  "source": "Yahoo Finance",
+  "periods": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "eps": 1.12,
+    "epsLow": 0.99,
+    "epsHigh": 1.22,
+    "epsYearAgo": 0.45,
+    "epsAnalysts": 17,
+    "epsGrowth": 148.4,
+    "epsCur": "USD",
+    "rev": 1462074060,
+    "revAnalysts": 16,
+    "revYearAgo": 777683000,
+    "revGrowth": 88,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "eps": 0.98,
+    "epsLow": 0.68,
+    "epsHigh": 1.21,
+    "epsYearAgo": 0.44,
+    "epsAnalysts": 10,
+    "epsGrowth": 122.4,
+    "epsCur": "USD",
+    "rev": 1448276490,
+    "revAnalysts": 9,
+    "revYearAgo": 751054000,
+    "revGrowth": 92.8,
+    "revCur": "USD"
+   },
+   {
+    "period": "0y",
+    "endDate": "2026-12-31",
+    "eps": 3.27,
+    "epsLow": 2.98,
+    "epsHigh": 3.57,
+    "epsYearAgo": 0.76,
+    "epsAnalysts": 22,
+    "epsGrowth": 330.1,
+    "epsCur": "USD",
+    "rev": 4525938780,
+    "revAnalysts": 25,
+    "revYearAgo": 2023994000,
+    "revGrowth": 123.6,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1y",
+    "endDate": "2027-12-31",
+    "eps": 5.35,
+    "epsLow": 2.96,
+    "epsHigh": 7.49,
+    "epsYearAgo": 3.27,
+    "epsAnalysts": 26,
+    "epsGrowth": 63.8,
+    "epsCur": "USD",
+    "rev": 7187052340,
+    "revAnalysts": 27,
+    "revYearAgo": 4525938780,
+    "revGrowth": 58.8,
+    "revCur": "USD"
+   }
+  ],
+  "changes": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "cur": "USD",
+    "now": 1.12,
+    "d7": 0,
+    "d30": 34.8,
+    "d90": 34.2,
+    "ago90": 0.83,
+    "up7": 1,
+    "up30": 16,
+    "down7": 0,
+    "down30": 0
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "cur": "USD",
+    "now": 0.98,
+    "d7": -0.4,
+    "d30": 8.3,
+    "d90": 13.1,
+    "ago90": 0.87,
+    "up7": 2,
+    "up30": 7,
+    "down7": 0,
+    "down30": 3
+   },
+   {
+    "period": "0y",
+    "endDate": "2026-12-31",
+    "cur": "USD",
+    "now": 3.27,
+    "d7": -0.1,
+    "d30": 1.6,
+    "d90": 21.4,
+    "ago90": 2.69,
+    "up7": 1,
+    "up30": 21,
+    "down7": 0,
+    "down30": 0
+   },
+   {
+    "period": "+1y",
+    "endDate": "2027-12-31",
+    "cur": "USD",
+    "now": 5.35,
+    "d7": 0.6,
+    "d30": 0.8,
+    "d90": 8.7,
+    "ago90": 4.93,
+    "up7": 1,
+    "up30": 18,
+    "down7": 1,
+    "down30": 3
+   }
+  ],
+  "surprises": [
+   {
+    "quarter": "2026-09-30",
+    "actual": 0.94,
+    "estimate": 0.68,
+    "surprisePct": 39.2,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-06-30",
+    "actual": 0.78,
+    "estimate": 0.41,
+    "surprisePct": 91.8,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-03-31",
+    "actual": 0.44,
+    "estimate": 0.13,
+    "surprisePct": 242.4,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2025-12-31",
+    "actual": 0.45,
+    "estimate": 0.3,
+    "surprisePct": 50.4,
+    "cur": "USD"
+   }
+  ],
+  "beats": 4,
+  "ratings": {
+   "upgrades": 1,
+   "downgrades": 0,
+   "initiations": 0,
+   "ptRaised": 12,
+   "ptLowered": 3,
+   "total": 20,
+   "recent": [
+    {
+     "date": "2026-11-09",
+     "firm": "RBC Capital",
+     "action": "reit",
+     "from": "Outperform",
+     "to": "Outperform",
+     "ptAction": "Maintains",
+     "pt": 335,
+     "ptPrior": 335
+    },
+    {
+     "date": "2026-11-03",
+     "firm": "Barclays",
+     "action": "up",
+     "from": "Equal-Weight",
+     "to": "Overweight",
+     "ptAction": "Lowers",
+     "pt": 289,
+     "ptPrior": 316
+    },
+    {
+     "date": "2026-10-29",
+     "firm": "Citigroup",
+     "action": "main",
+     "from": "Neutral",
+     "to": "Neutral",
+     "ptAction": "Raises",
+     "pt": 284,
+     "ptPrior": 281
+    },
+    {
+     "date": "2026-10-26",
+     "firm": "Barclays",
+     "action": "main",
+     "from": "Equal-Weight",
+     "to": "Equal-Weight",
+     "ptAction": "Raises",
+     "pt": 316,
+     "ptPrior": 308
+    },
+    {
+     "date": "2026-10-26",
+     "firm": "Wells Fargo",
+     "action": "main",
+     "from": "Equal-Weight",
+     "to": "Equal-Weight",
+     "ptAction": "Raises",
+     "pt": 182,
+     "ptPrior": 176
+    },
+    {
+     "date": "2026-10-23",
+     "firm": "JP Morgan",
+     "action": "main",
+     "from": "Overweight",
+     "to": "Overweight",
+     "ptAction": "Lowers",
+     "pt": 292,
+     "ptPrior": 314
+    },
+    {
+     "date": "2026-10-23",
+     "firm": "RBC Capital",
+     "action": "reit",
+     "from": "Outperform",
+     "to": "Outperform",
+     "ptAction": "Maintains",
+     "pt": 335,
+     "ptPrior": 335
+    },
+    {
+     "date": "2026-10-23",
+     "firm": "Keybanc",
+     "action": "reit",
+     "from": "Sector Weight",
+     "to": "Sector Weight",
+     "ptAction": null,
+     "pt": null,
+     "ptPrior": null
+    },
+    {
+     "date": "2026-10-23",
+     "firm": "Morgan Stanley",
+     "action": "main",
+     "from": "Overweight",
+     "to": "Overweight",
+     "ptAction": "Raises",
+     "pt": 335,
+     "ptPrior": 310
+    },
+    {
+     "date": "2026-10-23",
+     "firm": "Bernstein",
+     "action": "main",
+     "from": "Market Perform",
+     "to": "Market Perform",
+     "ptAction": "Raises",
+     "pt": 306,
+     "ptPrior": 282
+    }
+   ]
+  },
+  "nextEarnings": {
+   "date": "2027-02-04",
+   "upcoming": true,
+   "estimated": true
+  }
+ },
+ "chart": {
+  "lastBar": "2026-11-30",
+  "numbers": {
+   "price": 192.42,
+   "ma20": 179.96,
+   "ma50": 224.02,
+   "ma150": 243.87,
+   "distMA50": -14.11,
+   "periodHigh": 351.28,
+   "pullbackFromHigh": -45.22,
+   "volRatio20": 1.41,
+   "dryUpRatio": 0.99
+  },
+  "last10": [
+   {
+    "d": "2026-11-16",
+    "o": 176.6,
+    "h": 183.2,
+    "l": 173.9,
+    "c": 177.28,
+    "v": 12859700,
+    "clsPos": 36,
+    "gapPct": -8.02
+   },
+   {
+    "d": "2026-11-17",
+    "o": 181,
+    "h": 181.16,
+    "l": 162.93,
+    "c": 173.46,
+    "v": 15119500,
+    "clsPos": 58,
+    "gapPct": 2.1
+   },
+   {
+    "d": "2026-11-18",
+    "o": 180.47,
+    "h": 180.47,
+    "l": 167.36,
+    "c": 170.98,
+    "v": 11515200,
+    "clsPos": 28,
+    "gapPct": 4.04
+   },
+   {
+    "d": "2026-11-19",
+    "o": 181,
+    "h": 187,
+    "l": 166.17,
+    "c": 168.11,
+    "v": 16620500,
+    "clsPos": 9,
+    "gapPct": 5.86
+   },
+   {
+    "d": "2026-11-20",
+    "o": 162.02,
+    "h": 163.51,
+    "l": 140.69,
+    "c": 142.39,
+    "v": 28686400,
+    "clsPos": 7,
+    "gapPct": -3.62
+   },
+   {
+    "d": "2026-11-23",
+    "o": 176.04,
+    "h": 177.01,
+    "l": 165.3,
+    "c": 168.15,
+    "v": 22639100,
+    "clsPos": 24,
+    "gapPct": 23.63
+   },
+   {
+    "d": "2026-11-24",
+    "o": 162.69,
+    "h": 164.18,
+    "l": 151.41,
+    "c": 156.41,
+    "v": 13680200,
+    "clsPos": 39,
+    "gapPct": -3.25
+   },
+   {
+    "d": "2026-11-25",
+    "o": 144.82,
+    "h": 155.54,
+    "l": 136.88,
+    "c": 152.89,
+    "v": 18646400,
+    "clsPos": 86,
+    "gapPct": -7.41
+   },
+   {
+    "d": "2026-11-27",
+    "o": 161.35,
+    "h": 163.15,
+    "l": 153.11,
+    "c": 163.02,
+    "v": 10086100,
+    "clsPos": 99,
+    "gapPct": 5.53
+   },
+   {
+    "d": "2026-11-30",
+    "o": 168.16,
+    "h": 194.8,
+    "l": 167.13,
+    "c": 192.42,
+    "v": 26039500,
+    "clsPos": 91,
+    "gapPct": 3.15
+   }
+  ],
+  "png3m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/BE-3m.png",
+  "png6m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/BE-6m.png"
+ },
+ "market": {
+  "verdict": "red",
+  "ko": "🔴 10일선이 20일선 아래 29일째(2026-10-19부터) — 새로 사지 않고, 들고 있는 것도 정리 검토",
+  "finraKo": "🟢 빚내서 산 주식(마진부채)이 1년 전보다 +22.4% — 정상 범위",
+  "finraLevel": "normal"
+ },
+ "nDeep": {
+  "nVerdict": "충족",
+  "headline": "AI 데이터센터 온사이트 전력이 제품 매출 179% 증가와 이익 전환을 끌고 있다",
+  "researchedOn": "2026-11-12"
+ }
+}

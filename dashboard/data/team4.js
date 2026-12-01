@@ -19,11 +19,13 @@ window.TEAM4_DATA = {
   "research_coverage": {
     "done": 0,
     "total": 0,
-    "cap": null,
+    "cap": 0,
     "pending": 0,
     "failed": 0,
     "carried": 0,
     "ineligible": 0,
-    "note": "150일선 위 거래량 급증 종목 전원이 대상입니다. 뉴스·8-K 자료가 그대로면 지난 결과를 이월합니다."
-  }
+    "note": "150일선 위 거래량 급증 종목 전원을 조사합니다. 뉴스·8-K 자료가 그대로면 지난 결과를 이월합니다."
+  },
+  "reusedFrom": null,
+  "byCategory": {}
 };

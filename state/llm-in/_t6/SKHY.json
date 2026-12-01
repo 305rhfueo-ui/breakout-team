@@ -1,0 +1,547 @@
+{
+ "ticker": "SKHY",
+ "date": "2026-12-01",
+ "session": "2026-11-27",
+ "source": "list",
+ "plan": {
+  "ticker": "SKHY",
+  "name": "SK하이닉스(ADR)",
+  "sector": "Technology",
+  "industry": "Semiconductors",
+  "price": 119.5,
+  "grade": "C",
+  "state": "pre",
+  "pivot": 195.97,
+  "stop": 187.27,
+  "distToPivotPct": -34.96,
+  "distToPivotAdr": -5.12,
+  "riskPerSharePct": 4.44,
+  "adrPct": 6.83,
+  "extensionAdr": 1.04,
+  "breakDate": null,
+  "metrics": {
+   "baseBars": 40,
+   "baseWeeks": 8,
+   "depthPct": 48,
+   "priorMovePct": 57,
+   "higherLows": 0,
+   "contraction": 1,
+   "closeRange10Adr": 2.7,
+   "surf10": 1.04,
+   "surf20": -0.02,
+   "slope20": -6.23,
+   "baseLow": 101.91,
+   "lastSwingLow": 122.2
+  },
+  "reasons": [
+   "선행 상승 +57%",
+   "베이스 8주",
+   "✗ 깊이 48%",
+   "✗ 저점 상승 0회",
+   "✗ 진폭 1배 · 10일 종가폭 2.7 ADR",
+   "✗ 10일선 +1 ADR · 20일선 0 ADR",
+   "✗ 20일선 기울기 -6.23%"
+  ],
+  "earnings": null
+ },
+ "site": {
+  "rs": {
+   "m1": {
+    "v": -0.1727979718117421,
+    "pct": 5.27502254283138
+   },
+   "m3": {
+    "v": -0.19449604023632516,
+    "pct": 7.1686203787195675
+   },
+   "m6": {
+    "v": 0,
+    "pct": 27.908025247971146
+   }
+  },
+  "ret1m": -26.28,
+  "ret3m": -27.57,
+  "ret6m": null,
+  "marketCap": "842.68B",
+  "volx": 0.69,
+  "volSurgeWk": 0.6,
+  "high52": 59.79,
+  "newHigh52": false,
+  "adr": 6.91,
+  "div50": -21.48,
+  "div200": null,
+  "targetStatus": false,
+  "saleCy": 275.64,
+  "saleNy": 60.76,
+  "epsCy": null,
+  "epsNy": 51.83,
+  "cyTrend": -2.28,
+  "nyTrend": 14.91,
+  "est": {
+   "cyCur": 26.6371,
+   "cy30": 27.25959,
+   "nyCur": 40.44346,
+   "ny30": 35.19698
+  },
+  "fs": null,
+  "qualifiedBy": [],
+  "top2Since": {
+   "m1": null,
+   "m3": null,
+   "m6": null
+  },
+  "top2Streak": {
+   "m1": 0,
+   "m3": 0,
+   "m6": 0
+  }
+ },
+ "eye": null,
+ "detail": {
+  "fetchedAt": "2026-12-01",
+  "nameKo": "SK하이닉스(ADR)",
+  "nameEn": "SK HYNIX INC SPON ADS EACH REP 0.1 SHS",
+  "financialsError": "매출 태그 없음",
+  "news": {
+   "items": []
+  },
+  "filings": [],
+  "krReports": {
+   "total": 0,
+   "reports": []
+  }
+ },
+ "detailNote": null,
+ "reportPdfs": [],
+ "cnbc": [
+  {
+   "title": "K-beauty’s global boom draws investors — but can the growth last?",
+   "url": "https://www.cnbc.com/2026/11/29/k-beauty-south-korea-us-investors.html",
+   "date": "2026-11-29",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "SK Hynix’s U.S. shares trade at a premium. Hedge fund bets the gap will close",
+   "url": "https://www.cnbc.com/2026/11/20/sk-hynix-shares-ai-trade-hedge-fund.html",
+   "date": "2026-11-20",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Apple, Alphabet and Uber survived founder transitions. Can Nvidia?",
+   "url": "https://www.cnbc.com/2026/11/13/nvidia-jensen-huang-founder-ceo-transition.html",
+   "date": "2026-11-13",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "SoftBank swings to $7 billion loss after U.S. data center power hit",
+   "url": "https://www.cnbc.com/2026/11/10/softbank-2q-earnings-tech-selloff.html",
+   "date": "2026-11-10",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "SoftBank Group shares surge 14% as Asian tech stocks track Wall Street rebound",
+   "url": "https://www.cnbc.com/2026/11/10/ai-softbank-sk-hynix-samsung-wall-street-tech-stocks.html",
+   "date": "2026-11-10",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Chip stocks gain despite Nvidia investigating Jensen Huang's affair",
+   "url": "https://www.cnbc.com/2026/11/09/asia-chip-stocks-south-korea-taiwan-nvidia.html",
+   "date": "2026-11-09",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Asia's AI infrastructure buildout faces a demand reset: Santa Lucia AM",
+   "url": "https://www.cnbc.com/video/2026/11/23/asias-ai-infrastructure-buildout-faces-a-demand-reset-santa-lucia-am.html",
+   "date": "2026-11-23",
+   "publisher": "CNBC",
+   "kind": "video"
+  },
+  {
+   "title": "Nvidia's distraction could create opportunities for chip rivals: Strategist",
+   "url": "https://www.cnbc.com/video/2026/11/17/nvidias-distraction-could-create-opportunities-for-chip-rivals.html",
+   "date": "2026-11-17",
+   "publisher": "CNBC",
+   "kind": "video"
+  }
+ ],
+ "kis": {
+  "ticker": "SKHY",
+  "fetchedAt": "2026-12-01",
+  "source": "한국투자증권 Open API",
+  "per": 7.05,
+  "pbr": 3.98,
+  "eps": 18.07,
+  "bps": 32.05,
+  "shares": 6874232310,
+  "marketCapM": 876190,
+  "high52": 199.865,
+  "high52Date": "2026-09-09",
+  "low52": 101.91,
+  "low52Date": "2026-11-25",
+  "last": 127.46,
+  "prevClose": 119.5,
+  "nameKo": "SK하이닉스(ADR)",
+  "nameEn": "SK HYNIX INC SPON ADS EACH REP 0.1 SHS",
+  "listedOn": null,
+  "exchange": "나스닥",
+  "listedShares": 6874232310
+ },
+ "estimates": {
+  "ticker": "SKHY",
+  "url": "https://finance.yahoo.com/quote/SKHY/analysis/",
+  "fetchedAt": "2026-12-01",
+  "source": "Yahoo Finance",
+  "periods": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "eps": 8.68,
+    "epsLow": 8.21,
+    "epsHigh": 8.96,
+    "epsYearAgo": null,
+    "epsAnalysts": 3,
+    "epsGrowth": null,
+    "epsCur": "USD",
+    "rev": 130747788530000,
+    "revAnalysts": 28,
+    "revYearAgo": 32826654000000,
+    "revGrowth": 298.3,
+    "revCur": "KRW"
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "eps": 8.7,
+    "epsLow": 8.06,
+    "epsHigh": 9.34,
+    "epsYearAgo": null,
+    "epsAnalysts": 2,
+    "epsGrowth": null,
+    "epsCur": "USD",
+    "rev": 132818811569999,
+    "revAnalysts": 29,
+    "revYearAgo": 52576287000000,
+    "revGrowth": 152.6,
+    "revCur": "KRW"
+   },
+   {
+    "period": "0y",
+    "endDate": "2026-12-31",
+    "eps": 26.64,
+    "epsLow": 25.44,
+    "epsHigh": 27.27,
+    "epsYearAgo": null,
+    "epsAnalysts": 5,
+    "epsGrowth": null,
+    "epsCur": "USD",
+    "rev": 364957316240000,
+    "revAnalysts": 40,
+    "revYearAgo": 97146675000000,
+    "revGrowth": 275.7,
+    "revCur": "KRW"
+   },
+   {
+    "period": "+1y",
+    "endDate": "2027-12-31",
+    "eps": 40.44,
+    "epsLow": 33.29,
+    "epsHigh": 48.57,
+    "epsYearAgo": 26.64,
+    "epsAnalysts": 5,
+    "epsGrowth": 51.8,
+    "epsCur": "USD",
+    "rev": 586295334130000,
+    "revAnalysts": 46,
+    "revYearAgo": 364957316240000,
+    "revGrowth": 60.7,
+    "revCur": "KRW"
+   }
+  ],
+  "changes": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "cur": "USD",
+    "now": 8.68,
+    "d7": -3,
+    "d30": 18.4,
+    "d90": 20.9,
+    "ago90": 7.18,
+    "up7": 0,
+    "up30": 0,
+    "down7": 0,
+    "down30": 0
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "cur": "USD",
+    "now": 8.7,
+    "d7": 21.9,
+    "d30": 21.9,
+    "d90": 1.1,
+    "ago90": 8.61,
+    "up7": 1,
+    "up30": 1,
+    "down7": 0,
+    "down30": 0
+   },
+   {
+    "period": "0y",
+    "endDate": "2026-12-31",
+    "cur": "USD",
+    "now": 26.64,
+    "d7": -0.1,
+    "d30": -2.3,
+    "d90": 1.1,
+    "ago90": 26.34,
+    "up7": 2,
+    "up30": 3,
+    "down7": 0,
+    "down30": 0
+   },
+   {
+    "period": "+1y",
+    "endDate": "2027-12-31",
+    "cur": "USD",
+    "now": 40.44,
+    "d7": -2.2,
+    "d30": 14.9,
+    "d90": 19.7,
+    "ago90": 33.8,
+    "up7": 2,
+    "up30": 3,
+    "down7": 0,
+    "down30": 0
+   }
+  ],
+  "surprises": [
+   {
+    "quarter": "2026-09-30",
+    "actual": 4.07,
+    "estimate": 6.5,
+    "surprisePct": -37.3,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-06-30",
+    "actual": 90.62,
+    "estimate": 4.87,
+    "surprisePct": 1760.7,
+    "cur": "USD"
+   }
+  ],
+  "beats": 1,
+  "ratings": {
+   "upgrades": 0,
+   "downgrades": 0,
+   "initiations": 1,
+   "ptRaised": 2,
+   "ptLowered": 1,
+   "total": 6,
+   "recent": [
+    {
+     "date": "2026-10-28",
+     "firm": "RBC Capital",
+     "action": "reit",
+     "from": "Outperform",
+     "to": "Outperform",
+     "ptAction": "Maintains",
+     "pt": 200,
+     "ptPrior": 200
+    },
+    {
+     "date": "2026-10-28",
+     "firm": "Rosenblatt",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Raises",
+     "pt": 400,
+     "ptPrior": 320
+    },
+    {
+     "date": "2026-10-28",
+     "firm": "Cantor Fitzgerald",
+     "action": "reit",
+     "from": "Overweight",
+     "to": "Overweight",
+     "ptAction": "Maintains",
+     "pt": 250,
+     "ptPrior": 250
+    },
+    {
+     "date": "2026-10-28",
+     "firm": "Needham",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Raises",
+     "pt": 235,
+     "ptPrior": 220
+    },
+    {
+     "date": "2026-10-26",
+     "firm": "Cantor Fitzgerald",
+     "action": "main",
+     "from": "Overweight",
+     "to": "Overweight",
+     "ptAction": "Lowers",
+     "pt": 250,
+     "ptPrior": 300
+    },
+    {
+     "date": "2026-09-10",
+     "firm": "JP Morgan",
+     "action": "init",
+     "from": null,
+     "to": "Overweight",
+     "ptAction": "Announces",
+     "pt": 245,
+     "ptPrior": null
+    }
+   ]
+  },
+  "nextEarnings": {
+   "date": "2027-01-27",
+   "upcoming": true,
+   "estimated": false
+  }
+ },
+ "chart": {
+  "lastBar": "2026-11-30",
+  "numbers": {
+   "price": 127.46,
+   "ma20": 127.65,
+   "ma50": 150.98,
+   "ma150": null,
+   "distMA50": -15.58,
+   "periodHigh": 199.87,
+   "pullbackFromHigh": -36.23,
+   "volRatio20": 1.18,
+   "dryUpRatio": 1.08
+  },
+  "last10": [
+   {
+    "d": "2026-11-16",
+    "o": 124.65,
+    "h": 125.95,
+    "l": 120.54,
+    "c": 122.18,
+    "v": 21371800,
+    "clsPos": 30,
+    "gapPct": -5.42
+   },
+   {
+    "d": "2026-11-17",
+    "o": 123.49,
+    "h": 123.62,
+    "l": 117.4,
+    "c": 122.61,
+    "v": 16653400,
+    "clsPos": 84,
+    "gapPct": 1.07
+   },
+   {
+    "d": "2026-11-18",
+    "o": 125.31,
+    "h": 125.5,
+    "l": 119.89,
+    "c": 122.47,
+    "v": 12449500,
+    "clsPos": 46,
+    "gapPct": 2.2
+   },
+   {
+    "d": "2026-11-19",
+    "o": 128.16,
+    "h": 131.56,
+    "l": 118.52,
+    "c": 119.2,
+    "v": 24752600,
+    "clsPos": 5,
+    "gapPct": 4.65
+   },
+   {
+    "d": "2026-11-20",
+    "o": 117.64,
+    "h": 117.89,
+    "l": 102.45,
+    "c": 103.57,
+    "v": 39865300,
+    "clsPos": 7,
+    "gapPct": -1.31
+   },
+   {
+    "d": "2026-11-23",
+    "o": 127.11,
+    "h": 128.1,
+    "l": 120.82,
+    "c": 124.28,
+    "v": 35954300,
+    "clsPos": 48,
+    "gapPct": 22.73
+   },
+   {
+    "d": "2026-11-24",
+    "o": 118.97,
+    "h": 119.4,
+    "l": 110.9,
+    "c": 111.98,
+    "v": 21747600,
+    "clsPos": 13,
+    "gapPct": -4.27
+   },
+   {
+    "d": "2026-11-25",
+    "o": 104.21,
+    "h": 111.16,
+    "l": 101.91,
+    "c": 111.14,
+    "v": 24188800,
+    "clsPos": 100,
+    "gapPct": -6.94
+   },
+   {
+    "d": "2026-11-27",
+    "o": 116.73,
+    "h": 119.96,
+    "l": 112.68,
+    "c": 119.5,
+    "v": 17538700,
+    "clsPos": 94,
+    "gapPct": 5.03
+   },
+   {
+    "d": "2026-11-30",
+    "o": 126.68,
+    "h": 130.53,
+    "l": 125.58,
+    "c": 127.46,
+    "v": 27801300,
+    "clsPos": 38,
+    "gapPct": 6.01
+   }
+  ],
+  "png3m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/SKHY-3m.png",
+  "png6m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/SKHY-6m.png"
+ },
+ "market": {
+  "verdict": "red",
+  "ko": "🔴 10일선이 20일선 아래 29일째(2026-10-19부터) — 새로 사지 않고, 들고 있는 것도 정리 검토",
+  "finraKo": "🟢 빚내서 산 주식(마진부채)이 1년 전보다 +22.4% — 정상 범위",
+  "finraLevel": "normal"
+ },
+ "nDeep": {
+  "nVerdict": "충족",
+  "headline": "HBM4 본격 출하와 14개 고객 장기계약이 사상 최대 분기 실적을 만들고 있다",
+  "researchedOn": "2026-11-12"
+ }
+}

@@ -522,8 +522,330 @@ window.TEAM1_DATA = {
     "note": ""
   },
   "news": {
-    "llm": false,
-    "digest": [],
-    "note": "LLM 뉴스 리서치 미실행 — start breakout 으로 실행하세요"
+    "llm": true,
+    "date": "2026-12-01",
+    "team": 1,
+    "digest": [
+      {
+        "headline": "중국, 휴머노이드 로봇과 핵심 기술 수출을 막았다",
+        "easy": "중국이 사람 모양 로봇(휴머노이드)과 그것을 만드는 기반 기술의 수출을 제한했다. 같은 시기 미국은 중국에서 사업하는 위험이 커졌다고 경고했는데, 양국이 서로 규제를 조이는 흐름 속에서 나온 조치다. 자세한 발동 이유는 기사에 안 나왔다. 로봇에 들어가는 부품을 중국에서 받아 쓰는 미국 업체는 조달 경로를 다시 짜야 한다.",
+        "whyMatters": "로봇·자동화 부품을 중국에서 가져오는 산업재(기계·자동화)와 반도체 장비에는 원가·납기 부담이고, 중국 밖에서 같은 부품을 만드는 업체에는 반사 이익이다. 로봇을 성장 스토리로 내세운 기술 업종은 일정이 밀릴 위험을 안게 됐다.",
+        "impact": "down",
+        "sources": [
+          {
+            "title": "China restricts exports of humanoid robots — and underlying tech",
+            "publisher": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html",
+            "date": "2026-12-01",
+            "quote": "China restricts exports of humanoid robots — and underlying tech",
+            "verified": "ok",
+            "httpStatus": 200
+          }
+        ]
+      },
+      {
+        "headline": "미국이 중국 사업 위험을 이례적으로 경고했다",
+        "easy": "미국 정부가 중국에서 사업하는 기업들에게 위험이 높아졌다고 드물게 경고했다. 중국이 새로 만든 규정 때문이라는 것이 경고의 근거다. 동시에 중국은 자국 기업의 해외 투자도 더 조이고 있어, 기업들이 밖으로 나가는 데 조심하는 분위기다. 중국 매출 비중이 큰 미국 기업은 사업 계획과 공시 문구를 손봐야 한다.",
+        "whyMatters": "중국 매출 의존도가 높은 반도체와 소비재(자동차·명품 유통) 쪽이 불리하고, 미국 내수 중심인 헬스케어·금융은 상대적으로 영향이 적다. 중국 비중이 큰 기업의 다음 분기 전망(가이던스)이 낮아질 수 있다.",
+        "impact": "down",
+        "sources": [
+          {
+            "title": "U.S. warns new Chinese rules pose 'heightened risks' for businesses",
+            "publisher": "CNBC",
+            "url": "https://www.cnbc.com/2026/11/30/trump-china-business-risks-nvidia.html",
+            "date": "2026-11-30",
+            "quote": "U.S. warns new Chinese rules pose 'heightened risks' for businesses",
+            "verified": "ok",
+            "httpStatus": 200
+          },
+          {
+            "title": "China tightens grip on outbound investment as firms grow more cautious of going abroad",
+            "publisher": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/01/china-investment-trump-nvidia-business-risks-.html",
+            "date": "2026-12-01",
+            "quote": "China tightens grip on outbound investment as firms grow more cautious of going abroad",
+            "verified": "ok",
+            "httpStatus": 200
+          }
+        ]
+      },
+      {
+        "headline": "후티가 리야드로 순항미사일을 쐈다",
+        "easy": "이란이 지원하는 예멘 후티 세력이 사우디 수도 리야드를 향해 순항미사일을 발사했다. 사우디가 이끄는 연합군은 전투가 더 격해지고 있다고 밝혔다. 사우디는 세계 최대 산유국 중 하나여서, 공격이 생산·수출 시설로 번지면 원유 공급에 차질이 생긴다. 당장 피해 규모는 기사에 안 나왔다.",
+        "whyMatters": "유가가 오르면 에너지(정유·시추)와 방위산업에는 호재지만, 기름값이 원가인 항공·운송과 소비 경기 민감 업종에는 부담이다. 중동 긴장이 길어지면 금 같은 안전자산 쪽으로 돈이 옮겨간다.",
+        "impact": "neutral",
+        "sources": [
+          {
+            "title": "Iran-backed Houthis fire cruise missiles toward Riyadh, Saudi-led coalition says, as fighting escalates",
+            "publisher": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/01/iran-trump-war-hormuz-oil-.html",
+            "date": "2026-12-01",
+            "quote": "Iran-backed Houthis fire cruise missiles toward Riyadh, Saudi-led coalition says, as fighting escalates",
+            "verified": "ok",
+            "httpStatus": 200
+          }
+        ]
+      },
+      {
+        "headline": "폐암 신약이 키트루다를 이겨 바이오주가 92% 뛰었다",
+        "easy": "어떤 바이오 기업의 폐암 치료제가 임상에서 Merck의 키트루다보다 좋은 결과를 냈다. 키트루다는 세계에서 가장 많이 팔리는 항암제라, 그걸 앞선 결과는 시장 판도를 바꿀 수 있는 사건으로 받아들여졌다. 그래서 주가가 하루에 92% 올랐다. 구체적 임상 수치는 기사에 안 나왔다.",
+        "whyMatters": "임상 결과가 주가를 끌어올리는 제약·바이오 업종에 돈이 더 쏠릴 수 있다 — 지금 선정 종목의 38%가 헬스케어라는 점과 같은 방향이다. 반대로 키트루다 매출에 기대온 대형 제약에는 장기 위협이다.",
+        "impact": "up",
+        "sources": [
+          {
+            "title": "This biotech's stock rocketed 92% after lung-cancer drug outperforms Merck's Keytruda",
+            "publisher": "MarketWatch",
+            "url": "https://www.marketwatch.com/story/this-biotechs-stock-rocketed-68-after-lung-cancer-drug-outperforms-mercks-keytruda-3e0823c6?mod=mw_rss_topstories",
+            "date": "2026-11-30",
+            "quote": "This biotech's stock rocketed 92% after lung-cancer drug outperforms Merck's Keytruda",
+            "verified": "unverified",
+            "httpStatus": 401
+          }
+        ]
+      },
+      {
+        "headline": "AI가 암호를 깼다는 말에 보안주가 급등했다",
+        "easy": "AI가 디지털 암호를 뚫었다는 이야기가 돌면서 사이버보안 주식들이 크게 올랐다. 암호가 깨지면 은행·기업이 보안 체계를 전부 새로 깔아야 하므로 보안 업체 수요가 늘어난다는 기대다. 다만 실제로 깨졌는지는 분명하지 않다고 기사도 선을 그었다. 확인되지 않은 기대에 먼저 주가가 움직인 사례다.",
+        "whyMatters": "사이버보안 소프트웨어에는 단기 수요 기대가 붙지만, 근거가 흐린 급등은 되돌림이 크다. 암호를 쓰는 금융·결제 쪽은 보안 투자 비용이 늘어날 수 있다.",
+        "impact": "neutral",
+        "sources": [
+          {
+            "title": "Has AI cracked digital encryption? Cybersecurity stocks are soaring, but the situation isn't so clear.",
+            "publisher": "MarketWatch",
+            "url": "https://www.marketwatch.com/story/has-ai-cracked-digital-encryption-cybersecurity-stocks-are-soaring-but-the-situation-isnt-so-clear-c38c4743?mod=mw_rss_topstories",
+            "date": "2026-11-30",
+            "quote": "Has AI cracked digital encryption? Cybersecurity stocks are soaring, but the situation isn't so clear.",
+            "verified": "unverified",
+            "httpStatus": 401
+          }
+        ]
+      },
+      {
+        "headline": "11월에 크게 밀린 마이크론이 12월 변수를 맞는다",
+        "easy": "메모리 반도체 업체 Micron 주가가 11월에 크게 떨어졌다. 떨어진 이유는 기사 제목만으로는 나오지 않았다. 12월에 상황을 바꿀 수 있는 일정이 있다는 것이 기사의 내용이다. 메모리 가격과 AI 서버 수요가 이 종목의 방향을 가른다.",
+        "whyMatters": "메모리 반도체는 AI 투자 흐름의 온도계여서, 이 종목이 돌아서면 반도체 업종 전반의 분위기도 같이 바뀐다. 반대로 더 밀리면 AI 설비 투자 기대에 기대온 기술 업종이 같이 눌린다.",
+        "impact": "neutral",
+        "sources": [
+          {
+            "title": "Micron's stock took a beating in November. Here's how December could change its fortunes.",
+            "publisher": "MarketWatch",
+            "url": "https://www.marketwatch.com/story/microns-stock-took-a-beating-in-november-heres-how-december-could-change-its-fortunes-5404da8e?mod=mw_rss_topstories",
+            "date": "2026-11-30",
+            "quote": "Micron's stock took a beating in November. Here's how December could change its fortunes.",
+            "verified": "unverified",
+            "httpStatus": 401
+          }
+        ]
+      }
+    ],
+    "marketNarrative": "지금은 새로 사기에 좋은 때가 아니다. QQQ는 10일선이 20일선 아래로 내려간 지 29거래일째이고, 종가 658.15는 50일선 아래에 있어 짧은 흐름과 긴 흐름이 모두 아래를 향한다. 오늘 뉴스는 중국의 로봇 기술 수출 제한, 미국의 중국 사업 위험 경고, 중동 미사일 공격처럼 공급망과 지정학 쪽 불확실성을 키우는 내용이 많았다. 다만 빚내서 주식을 산 금액(마진부채)이 1년 전보다 22.4% 늘어난 수준은 아직 정상 범위여서, 빚 때문에 강제로 팔아야 하는 국면은 아니다. 이번 주는 10일선이 20일선 위로 다시 올라오는지, 그리고 신약 호재로 힘을 받은 헬스케어가 주도 자리를 지키는지를 지켜보면 된다.",
+    "keyRisks": [
+      "미중 규제 맞대응 확산: 중국이 로봇 기술 수출을 막고 미국이 중국 사업 위험을 경고하는 국면이라, 중국 매출·중국 부품 비중이 큰 기업의 전망이 갑자기 깎일 수 있다.",
+      "중동 긴장: 사우디 수도를 향한 미사일 공격이 생산·수출 시설로 번지면 원유 공급 차질로 기름값이 뛰고, 항공·운송과 소비 업종의 원가가 함께 올라간다.",
+      "추세가 아래인 시장: 10일선이 20일선 아래에 한 달 가까이 머물러 있어, 돌파한 종목도 며칠 만에 되돌려 손절로 끝나는 비율이 높아진다.",
+      "확인 안 된 재료의 급등: AI가 암호를 깼다는 이야기처럼 사실 확인이 안 된 기대로 오른 보안주는 소문이 식으면 되돌림이 크다."
+    ],
+    "easySummary": [
+      "QQQ는 짧은 추세가 긴 추세 아래에 한 달 가까이 머물러 있어, 새로 사기보다 기다리는 쪽이 유리한 구간이다.",
+      "중국의 로봇 기술 수출 제한과 미국의 중국 사업 위험 경고로 공급망·규제 불확실성이 커졌다.",
+      "폐암 신약 호재로 바이오주가 급등했고, 선정 종목의 38%가 헬스케어라 이 업종이 주도 자리를 지키는지가 관전 포인트다."
+    ],
+    "candidateCount": 20,
+    "verified": {
+      "checked": 199,
+      "ok": 326,
+      "unverified": 3,
+      "dead": 0,
+      "stripped": 13,
+      "removed": [
+        {
+          "reason": "인용문 없음",
+          "url": "https://www.sec.gov/Archives/edgar/data/1352010/000135201026000048/epam-20261104.htm"
+        }
+      ],
+      "numberCut": 28,
+      "numberCuts": [
+        {
+          "sentence": "회사는 4분기 매출 증가율을 30%대 초반으로 내다봤고, 이는 시장 예상(32.1%)과 비슷한 수준이다.",
+          "missing": [
+            "30"
+          ]
+        },
+        {
+          "sentence": "현재가 136.86달러는 52주 고점보다 약 24% 낮다.",
+          "missing": [
+            "24"
+          ]
+        },
+        {
+          "sentence": "CNBC 기고는 고점 대비 약 65% 하락해 과매도권이라며 반등 가능성을 짚었다.",
+          "missing": [
+            "65"
+          ]
+        },
+        {
+          "sentence": "주가가 1년 평균선보다 20% 아래이고 6월 30일 고점(약 499달러)에서 크게 내려왔다.",
+          "missing": [
+            "20"
+          ]
+        },
+        {
+          "sentence": "9월 분기 매출이 2.37조 원이 아니라 23.7억 달러로, 1년 전보다 49.9% 늘었다.",
+          "missing": [
+            "2.37조 원",
+            "23.7억 달러",
+            "49.9"
+          ]
+        },
+        {
+          "sentence": "순이익도 69.9% 늘었다.",
+          "missing": [
+            "69.9"
+          ]
+        },
+        {
+          "sentence": "소문이 퍼지기 전 주가보다 약 24% 높은 가격이다.",
+          "missing": [
+            "24"
+          ]
+        },
+        {
+          "sentence": "올해 4월 주가가 일주일 만에 세 배가 되며 급등했고, 52주 고점 170달러도 4월에 찍었다.",
+          "missing": [
+            "170"
+          ]
+        },
+        {
+          "sentence": "주당순이익이 0.02달러인데 주가수익비율(PER)은 약 6,500배, 주가순자산비율은 약 1,380배라 실적으로는 가격이 설명되지 않는다.",
+          "missing": [
+            "6,500",
+            "1,380"
+          ]
+        },
+        {
+          "sentence": "영업이익은 20억 달러로 약 2배, 영업이익률은 40%까지 올랐다.",
+          "missing": [
+            "20억 달러"
+          ]
+        },
+        {
+          "sentence": "현재가(164달러)와 거의 같은 수준까지 눈높이가 올라왔다.",
+          "missing": [
+            "164"
+          ]
+        },
+        {
+          "sentence": "11월 5일 발표한 3분기 매출은 2억 300만 달러로 1년 전보다 41.1% 늘었다.",
+          "missing": [
+            "2억 300만 달러",
+            "41.1"
+          ]
+        },
+        {
+          "sentence": "앞선 두 분기(약 21%)보다 성장률이 크게 올랐다.",
+          "missing": [
+            "21"
+          ]
+        },
+        {
+          "sentence": "주가는 1년 최고가(156달러)보다 아직 약 38% 낮은 95.97달러다.",
+          "missing": [
+            "156",
+            "38",
+            "95.97"
+          ]
+        },
+        {
+          "sentence": "6월 분기는 매출이 33.1% 늘고 영업이익이 2.1천만 달러 흑자였지만 순손실 약 490만 달러였다.",
+          "missing": [
+            "33.1"
+          ]
+        },
+        {
+          "sentence": "주가는 52주 고점 123.63달러보다 낮은 95.65달러다.",
+          "missing": [
+            "123.63",
+            "95.65"
+          ]
+        },
+        {
+          "sentence": "2026년 9월 분기 매출이 6억 5,640만 달러로 1년 전보다 17.9% 늘었다.",
+          "missing": [
+            "17.9"
+          ]
+        },
+        {
+          "sentence": "직전 분기 증가율(9.5%)의 거의 두 배다.",
+          "missing": [
+            "9.5"
+          ]
+        },
+        {
+          "sentence": "직전 분기에는 영업이익이 12.6% 줄었다가 다시 증가세로 돌아섰다.",
+          "missing": [
+            "12.6"
+          ]
+        },
+        {
+          "sentence": "같은 날 회사가 SEC에 중요사건 공시(8-K)도 냈다.",
+          "missing": [
+            "8"
+          ]
+        },
+        {
+          "sentence": "10x 지노믹스는 3분기 실적 발표에서 신제품 아테라(Atera) 출시를 알리며 연간 전망을 올렸다.",
+          "missing": [
+            "10"
+          ]
+        },
+        {
+          "sentence": "10x 지노믹스는 3분기 실적 발표에서 아테라(Atera) 출시를 알리고 전망을 올렸다.",
+          "missing": [
+            "10"
+          ]
+        },
+        {
+          "sentence": "액센추어는 1억 달러 이상 대형 계약 수주가 기록적이었다.",
+          "missing": [
+            "1억 달러"
+          ]
+        },
+        {
+          "sentence": "키움증권은 PCIe 7.0 전환과 광 연결 확대로 AI 가속기당 탑재 가치가 커질 것으로 봤다.",
+          "missing": [
+            "7.0"
+          ]
+        },
+        {
+          "sentence": "주가가 6월 고점 대비 56% 하락했고 PER이 약 87배로 높다.",
+          "missing": [
+            "56"
+          ]
+        },
+        {
+          "sentence": "9월 분기 매출은 전년 대비 7.9~8.4% 감소했다.",
+          "missing": [
+            "8.4"
+          ]
+        },
+        {
+          "sentence": "2분기 +167.7%, 1분기 +133.8%.",
+          "missing": [
+            "167.7",
+            "133.8"
+          ]
+        },
+        {
+          "sentence": "키움증권은 2027년 매출 가이던스를 +38~40%로 전하면서 이연매출 감소와 현금 전환이 남은 숙제라고 봤다.",
+          "missing": [
+            "38",
+            "40"
+          ]
+        }
+      ],
+      "noQuote": 1
+    },
+    "reusedFrom": null,
+    "researchedOn": "2026-12-01"
   }
 };

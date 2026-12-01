@@ -1,0 +1,572 @@
+{
+ "key": "Financial Services|Insurance - Property & Casualty",
+ "sector": "Financial Services",
+ "industry": "Insurance - Property & Casualty",
+ "industryKo": "손해보험",
+ "frank": 5,
+ "frank25dChg": 14,
+ "finalWrs": 0.3337,
+ "count": 19,
+ "winRatePct": 94.7,
+ "members": [
+  {
+   "ticker": "PLMR",
+   "rs1": 0.31499979713011306,
+   "rs3": 0.353040843004004,
+   "rs6": 0.6679634451609164,
+   "rnk1": 1.67,
+   "rnk3": 2.57,
+   "rnk6": 3.11,
+   "ret1d": -0.1,
+   "high52": 98.97,
+   "dollarVolM": 15.8,
+   "marketCap": "4.41B",
+   "name": "팔로마 홀딩스"
+  },
+  {
+   "ticker": "SAFT",
+   "rs1": 0.09572933561275923,
+   "rs3": 0.09504106077330496,
+   "rs6": 0.5999744641332136,
+   "rnk1": 40.44,
+   "rnk3": 41.25,
+   "rnk6": 4.1,
+   "ret1d": 0,
+   "high52": 99.86,
+   "dollarVolM": 4.8,
+   "marketCap": "1.53B",
+   "name": "세이프티 인슈어런스 그룹"
+  },
+  {
+   "ticker": "KNSL",
+   "rs1": 0.2362624611971257,
+   "rs3": 0.18537248208026783,
+   "rs6": 0.48096156477796664,
+   "rnk1": 4.64,
+   "rnk3": 20.51,
+   "rnk6": 7.44,
+   "ret1d": -0.11,
+   "high52": 98.82,
+   "dollarVolM": 36.3,
+   "marketCap": "9.37B",
+   "name": "킨세일 캐피털 그룹"
+  },
+  {
+   "ticker": "TRV",
+   "rs1": 0.11260527301449497,
+   "rs3": 0.19724382092689552,
+   "rs6": 0.4719830949351388,
+   "rnk1": 34.76,
+   "rnk3": 18.44,
+   "rnk6": 8.07,
+   "ret1d": 0.11,
+   "high52": 97.44,
+   "dollarVolM": 198.9,
+   "marketCap": "83.47B",
+   "name": "트래블러스 컴퍼니스"
+  },
+  {
+   "ticker": "AIZ",
+   "rs1": 0.21121180626015532,
+   "rs3": 0.23645229209792964,
+   "rs6": 0.39515980823266306,
+   "rnk1": 7.53,
+   "rnk3": 11.77,
+   "rnk6": 13.93,
+   "ret1d": 0.75,
+   "high52": 99.75,
+   "dollarVolM": 47.8,
+   "marketCap": "16.10B",
+   "name": "어슈런트"
+  },
+  {
+   "ticker": "THG",
+   "rs1": 0.14018693157066078,
+   "rs3": 0.17302670240869067,
+   "rs6": 0.3944807750236918,
+   "rnk1": 24.93,
+   "rnk3": 23.58,
+   "rnk6": 14.02,
+   "ret1d": -0.37,
+   "high52": 96.18,
+   "dollarVolM": 21.3,
+   "marketCap": "8.49B",
+   "name": "하노버 인슈어런스 그룹"
+  },
+  {
+   "ticker": "AFG",
+   "rs1": 0.16619204651578912,
+   "rs3": 0.24440222435662978,
+   "rs6": 0.3624329304254402,
+   "rnk1": 16.19,
+   "rnk3": 10.69,
+   "rnk6": 16.73,
+   "ret1d": 0.27,
+   "high52": 99.56,
+   "dollarVolM": 92.6,
+   "marketCap": "13.34B",
+   "name": "아메리칸 파이낸셜 그룹"
+  },
+  {
+   "ticker": "ALL",
+   "rs1": 0.1547822620283233,
+   "rs3": 0.13195652788174655,
+   "rs6": 0.36158273980035754,
+   "rnk1": 19.88,
+   "rnk3": 32.78,
+   "rnk6": 16.82,
+   "ret1d": 0.41,
+   "high52": 96.94,
+   "dollarVolM": 197.5,
+   "marketCap": "67.43B",
+   "name": "올스테이트"
+  },
+  {
+   "ticker": "HCI",
+   "rs1": 0.025856113150211232,
+   "rs3": 0.07131747700597477,
+   "rs6": 0.29730713487963173,
+   "rnk1": 64.07,
+   "rnk3": 47.11,
+   "rnk6": 24.84,
+   "ret1d": -0.27,
+   "high52": 88.85,
+   "dollarVolM": 11.8,
+   "marketCap": "2.30B",
+   "name": "HCI 그룹"
+  },
+  {
+   "ticker": "SIGI",
+   "rs1": 0.15140375519083646,
+   "rs3": 0.22421682646216218,
+   "rs6": 0.2941888943674673,
+   "rnk1": 21.06,
+   "rnk3": 13.48,
+   "rnk6": 25.11,
+   "ret1d": 0.01,
+   "high52": 99.19,
+   "dollarVolM": 12.7,
+   "marketCap": "6.19B",
+   "name": "셀렉티브 인슈어런스 그룹"
+  },
+  {
+   "ticker": "CINF",
+   "rs1": 0.15181464326551886,
+   "rs3": 0.2124040135048592,
+   "rs6": 0.29254523777657476,
+   "rnk1": 20.78,
+   "rnk3": 15.83,
+   "rnk6": 25.47,
+   "ret1d": 0.42,
+   "high52": 98.67,
+   "dollarVolM": 37.7,
+   "marketCap": "29.65B",
+   "name": "신시내티 파이낸셜"
+  },
+  {
+   "ticker": "WRB",
+   "rs1": 0.17490938058741973,
+   "rs3": 0.24710843241580108,
+   "rs6": 0.2895315842022149,
+   "rnk1": 14.29,
+   "rnk3": 10.41,
+   "rnk6": 25.83,
+   "ret1d": -0.04,
+   "high52": 99.41,
+   "dollarVolM": 43,
+   "marketCap": "29.46B",
+   "name": "WR 버클리"
+  },
+  {
+   "ticker": "PGR",
+   "rs1": 0.12888335922968375,
+   "rs3": 0.16191910574893398,
+   "rs6": 0.2841921536640247,
+   "rnk1": 28.9,
+   "rnk3": 25.47,
+   "rnk6": 26.38,
+   "ret1d": 0.18,
+   "high52": 99.22,
+   "dollarVolM": 234.4,
+   "marketCap": "138.15B",
+   "name": null
+  },
+  {
+   "ticker": "CB",
+   "rs1": 0.1416851894094304,
+   "rs3": 0.20712674594910702,
+   "rs6": 0.2799510746493107,
+   "rnk1": 24.39,
+   "rnk3": 16.91,
+   "rnk6": 26.83,
+   "ret1d": 0.13,
+   "high52": 99.16,
+   "dollarVolM": 233.6,
+   "marketCap": "145.58B",
+   "name": null
+  },
+  {
+   "ticker": "MKL",
+   "rs1": 0.15387154408006137,
+   "rs3": 0.17504174400740824,
+   "rs6": 0.19502955027611235,
+   "rnk1": 20.33,
+   "rnk3": 22.95,
+   "rnk6": 39.9,
+   "ret1d": 0.36,
+   "high52": 89.99,
+   "dollarVolM": 64.4,
+   "marketCap": "24.29B",
+   "name": null
+  },
+  {
+   "ticker": "HIG",
+   "rs1": 0.14690111777871095,
+   "rs3": 0.09844647625730815,
+   "rs6": 0.1877093851724217,
+   "rnk1": 22.14,
+   "rnk3": 40.35,
+   "rnk6": 41.07,
+   "ret1d": -0.14,
+   "high52": 95.98,
+   "dollarVolM": 81.8,
+   "marketCap": "37.33B",
+   "name": null
+  },
+  {
+   "ticker": "WTM",
+   "rs1": 0.07102573331718928,
+   "rs3": 0.12783006845251768,
+   "rs6": 0.1775130070697542,
+   "rnk1": 49.82,
+   "rnk3": 34.13,
+   "rnk6": 42.79,
+   "ret1d": -0.46,
+   "high52": 92.6,
+   "dollarVolM": 14.3,
+   "marketCap": "5.26B",
+   "name": null
+  },
+  {
+   "ticker": "L",
+   "rs1": 0.08739102560809232,
+   "rs3": 0.10378595135977774,
+   "rs6": 0.14079966089505572,
+   "rnk1": 44.14,
+   "rnk3": 39.09,
+   "rnk6": 49.55,
+   "ret1d": 0.2,
+   "high52": 92.11,
+   "dollarVolM": 50,
+   "marketCap": "22.52B",
+   "name": null
+  },
+  {
+   "ticker": "MCY",
+   "rs1": -0.10643828055391949,
+   "rs3": -0.11472190201810206,
+   "rs6": -0.08949899650369406,
+   "rnk1": 89.59,
+   "rnk3": 85.17,
+   "rnk6": 81.83,
+   "ret1d": 0,
+   "high52": 73.19,
+   "dollarVolM": 6.4,
+   "marketCap": "4.57B",
+   "name": null
+  }
+ ],
+ "evidence": {
+  "PLMR": {
+   "cnbc": [],
+   "reports": [],
+   "news": [
+    {
+     "title": "Can PLMR Balance Rapid Premium Growth With Underwriting Discipline?",
+     "url": "https://www.nasdaq.com/articles/can-plmr-balance-rapid-premium-growth-underwriting-discipline",
+     "date": "2026-11-12",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Here's What Key Metrics Tell Us About Palomar (PLMR) Q3 Earnings",
+     "url": "https://www.nasdaq.com/articles/heres-what-key-metrics-tell-us-about-palomar-plmr-q3-earnings",
+     "date": "2026-11-05",
+     "publisher": "Zacks"
+    }
+   ]
+  },
+  "SAFT": {
+   "cnbc": [],
+   "reports": [],
+   "news": [
+    {
+     "title": "SAFT Dividend Yield Pushes Above 5%",
+     "url": "https://www.nasdaq.com/articles/saft-dividend-yield-pushes-above-5",
+     "date": "2026-03-06",
+     "publisher": "BNK Invest"
+    },
+    {
+     "title": "Notable Two Hundred Day Moving Average Cross - SAFT",
+     "url": "https://www.nasdaq.com/articles/notable-two-hundred-day-moving-average-cross-saft-0",
+     "date": "2026-03-03",
+     "publisher": "BNK Invest"
+    },
+    {
+     "title": "Notable Two Hundred Day Moving Average Cross - SAFT",
+     "url": "https://www.nasdaq.com/articles/notable-two-hundred-day-moving-average-cross-saft",
+     "date": "2025-12-04",
+     "publisher": "BNK Invest"
+    },
+    {
+     "title": "SAFT Crosses Above Key Moving Average Level",
+     "url": "https://www.nasdaq.com/articles/saft-crosses-above-key-moving-average-level",
+     "date": "2025-11-10",
+     "publisher": "BNK Invest"
+    }
+   ]
+  },
+  "KNSL": {
+   "cnbc": [],
+   "reports": [],
+   "news": [
+    {
+     "title": "Kinsale Capital Group, Inc. (KNSL) Recently Broke Out Above the 50-Day Moving Average",
+     "url": "https://www.nasdaq.com/articles/kinsale-capital-group-inc-knsl-recently-broke-out-above-50-day-moving-average",
+     "date": "2026-10-30",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Kinsale Capital (KNSL) Q3 2026 Earnings Call Transcript",
+     "url": "https://www.nasdaq.com/articles/kinsale-capital-knsl-q3-2026-earnings-call-transcript",
+     "date": "2026-10-23",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "What Kinsale Capital Group (KNSL) Said on Its Q3 Earnings Call",
+     "url": "https://www.nasdaq.com/articles/what-kinsale-capital-group-knsl-said-its-q3-earnings-call",
+     "date": "2026-10-23",
+     "publisher": "MarketBeat"
+    },
+    {
+     "title": "Kinsale Capital Group, Inc. (KNSL) Q3 Earnings Surpass Estimates",
+     "url": "https://www.nasdaq.com/articles/kinsale-capital-group-inc-knsl-q3-earnings-surpass-estimates",
+     "date": "2026-10-22",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Here's What Key Metrics Tell Us About Kinsale Capital Group (KNSL) Q3 Earnings",
+     "url": "https://www.nasdaq.com/articles/heres-what-key-metrics-tell-us-about-kinsale-capital-group-knsl-q3-earnings",
+     "date": "2026-10-22",
+     "publisher": "Zacks"
+    }
+   ]
+  },
+  "TRV": {
+   "cnbc": [
+    {
+     "title": "Market Navigator: Time to move away from tech?",
+     "url": "https://www.cnbc.com/video/2026/11/20/market-navigator-time-to-move-away-from-tech.html",
+     "date": "2026-11-20",
+     "publisher": "CNBC",
+     "kind": "video"
+    },
+    {
+     "title": "News Update – Late Morning",
+     "url": "https://www.cnbc.com/video/2026/10/16/the-late-morning-rundown-october-16-2026.html",
+     "date": "2026-10-16",
+     "publisher": "CNBC",
+     "kind": "video"
+    }
+   ],
+   "reports": [],
+   "news": []
+  },
+  "AIZ": {
+   "cnbc": [],
+   "reports": [],
+   "news": [
+    {
+     "title": "All You Need to Know About Assurant (AIZ) Rating Upgrade to Strong Buy",
+     "url": "https://www.nasdaq.com/articles/all-you-need-know-about-assurant-aiz-rating-upgrade-strong-buy",
+     "date": "2026-11-19",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "AIZ Stock Trading at a Discount to Industry at 2.64X: Time to Buy?",
+     "url": "https://www.nasdaq.com/articles/aiz-stock-trading-discount-industry-264x-time-buy",
+     "date": "2026-11-16",
+     "publisher": "Zacks"
+    }
+   ]
+  },
+  "THG": {
+   "cnbc": [],
+   "reports": [],
+   "news": [
+    {
+     "title": "THG's Underwriting Discipline is Key to Sustaining Premium Growth",
+     "url": "https://www.nasdaq.com/articles/thgs-underwriting-discipline-key-sustaining-premium-growth",
+     "date": "2026-11-11",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Hanover (THG) Q3 2026 Earnings Call Transcript",
+     "url": "https://www.nasdaq.com/articles/hanover-thg-q3-2026-earnings-call-transcript",
+     "date": "2026-10-29",
+     "publisher": "The Motley Fool"
+    }
+   ]
+  },
+  "AFG": {
+   "cnbc": [],
+   "reports": [],
+   "news": [
+    {
+     "title": "Is American Financial Group (AFG) Stock Outpacing Its Finance Peers This Year?",
+     "url": "https://www.nasdaq.com/articles/american-financial-group-afg-stock-outpacing-its-finance-peers-year",
+     "date": "2026-11-18",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "American Financial (AFG) Q3 2026 Earnings Call Transcript",
+     "url": "https://www.nasdaq.com/articles/american-financial-afg-q3-2026-earnings-call-transcript",
+     "date": "2026-11-04",
+     "publisher": "The Motley Fool"
+    }
+   ]
+  },
+  "ALL": {
+   "cnbc": [
+    {
+     "title": "Wednesday's biggest analyst calls: Nvidia, SpaceX, Apple, Tesla, Marvell, Flutter",
+     "url": "https://www.cnbc.com/2026/10/07/biggest-analyst-calls-on-wall-street-like-nvidia.html",
+     "date": "2026-10-07",
+     "publisher": "CNBC",
+     "kind": "article"
+    },
+    {
+     "title": "Buy these high-quality dividend stocks with plenty of free cash flow, BofA says",
+     "url": "https://www.cnbc.com/2026/09/21/buy-these-high-quality-dividend-stocks-with-plenty-of-free-cash-flow.html",
+     "date": "2026-09-21",
+     "publisher": "CNBC",
+     "kind": "article"
+    },
+    {
+     "title": "Tuesday's biggest analyst calls: SpaceX, Nvidia, Tesla, Apple, Best Buy, Boeing",
+     "url": "https://www.cnbc.com/2026/08/11/tuesday-top-stocks-by-analyst-calls-like-nvidia.html",
+     "date": "2026-08-11",
+     "publisher": "CNBC",
+     "kind": "article"
+    },
+    {
+     "title": "Watch CNBC’s full interview with Allstate CEO Tom Wilson",
+     "url": "https://www.cnbc.com/video/2026/11/10/watch-cnbcs-full-interview-with-allstate-ceo-tom-wilson.html",
+     "date": "2026-11-10",
+     "publisher": "CNBC",
+     "kind": "video"
+    }
+   ],
+   "reports": [],
+   "news": [
+    {
+     "title": "What Allstate (ALL) Said on Its Q3 Earnings Call",
+     "url": "https://www.nasdaq.com/articles/what-allstate-all-said-its-q3-earnings-call",
+     "date": "2026-11-06",
+     "publisher": "MarketBeat"
+    },
+    {
+     "title": "Allstate (ALL) Q3 2026 Earnings Call Transcript",
+     "url": "https://www.nasdaq.com/articles/allstate-all-q3-2026-earnings-call-transcript",
+     "date": "2026-11-05",
+     "publisher": "The Motley Fool"
+    }
+   ]
+  },
+  "HCI": {
+   "cnbc": [],
+   "reports": [],
+   "news": [
+    {
+     "title": "HCI Group, Inc. Enters into $300 million Credit Agreement",
+     "url": "https://www.nasdaq.com/articles/hci-group-inc-enters-300-million-credit-agreement",
+     "date": "2026-11-24",
+     "publisher": "Fintel"
+    },
+    {
+     "title": "What HCI Group (HCI) Said on Its Q3 Earnings Call",
+     "url": "https://www.nasdaq.com/articles/what-hci-group-hci-said-its-q3-earnings-call",
+     "date": "2026-11-07",
+     "publisher": "MarketBeat"
+    },
+    {
+     "title": "HCI Group (HCI) Q3 2026 Earnings Call Transcript",
+     "url": "https://www.nasdaq.com/articles/hci-group-hci-q3-2026-earnings-call-transcript",
+     "date": "2026-11-05",
+     "publisher": "The Motley Fool"
+    }
+   ]
+  },
+  "SIGI": {
+   "cnbc": [],
+   "reports": [],
+   "news": [
+    {
+     "title": "Are Investors Undervaluing Selective Insurance Group (SIGI) Right Now?",
+     "url": "https://www.nasdaq.com/articles/are-investors-undervaluing-selective-insurance-group-sigi-right-now",
+     "date": "2026-11-26",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Should Value Investors Buy Selective Insurance Group (SIGI) Stock?",
+     "url": "https://www.nasdaq.com/articles/should-value-investors-buy-selective-insurance-group-sigi-stock",
+     "date": "2026-11-10",
+     "publisher": "Zacks"
+    }
+   ]
+  },
+  "CINF": {
+   "cnbc": [],
+   "reports": [],
+   "news": [
+    {
+     "title": "CINF Crosses Above Average Analyst Target",
+     "url": "https://www.nasdaq.com/articles/cinf-crosses-above-average-analyst-target",
+     "date": "2026-11-11",
+     "publisher": "BNK Invest"
+    },
+    {
+     "title": "Are You Looking for a Top Momentum Pick? Why Cincinnati Financial (CINF) is a Great Choice",
+     "url": "https://www.nasdaq.com/articles/are-you-looking-top-momentum-pick-why-cincinnati-financial-cinf-great-choice",
+     "date": "2026-11-02",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Cincinnati Financial (CINF) Q3 2026 Earnings Call Transcript",
+     "url": "https://www.nasdaq.com/articles/cincinnati-financial-cinf-q3-2026-earnings-call-transcript",
+     "date": "2026-10-27",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "What Cincinnati Financial (CINF) Said on Its Q3 Earnings Call",
+     "url": "https://www.nasdaq.com/articles/what-cincinnati-financial-cinf-said-its-q3-earnings-call",
+     "date": "2026-10-27",
+     "publisher": "MarketBeat"
+    }
+   ]
+  },
+  "WRB": {
+   "cnbc": [],
+   "reports": [],
+   "news": [
+    {
+     "title": "Can WRB's Net Investment Income Continue to Support Earnings?",
+     "url": "https://www.nasdaq.com/articles/can-wrbs-net-investment-income-continue-support-earnings",
+     "date": "2026-11-10",
+     "publisher": "Zacks"
+    }
+   ]
+  }
+ },
+ "industryReports": [],
+ "note": "members 는 이 업종 전 종목(6개월 RS 상위 순, rnk = 전체 종목 중 상위 몇 %). evidence 는 그중 상위 12종목의 기사·리포트. 리포트 url 은 연합인포맥스 PDF."
+}

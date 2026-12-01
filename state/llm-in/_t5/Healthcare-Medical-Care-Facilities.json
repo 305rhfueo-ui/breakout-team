@@ -1,0 +1,458 @@
+{
+ "key": "Healthcare|Medical Care Facilities",
+ "sector": "Healthcare",
+ "industry": "Medical Care Facilities",
+ "industryKo": "의료기관",
+ "frank": 3,
+ "frank25dChg": 11,
+ "finalWrs": 0.3554,
+ "count": 12,
+ "winRatePct": 83.3,
+ "members": [
+  {
+   "ticker": "THC",
+   "rs1": 0.14805684147383946,
+   "rs3": 0.18855007740426658,
+   "rs6": 0.8452103561206983,
+   "rnk1": 21.87,
+   "rnk3": 20.06,
+   "rnk6": 1.67,
+   "ret1d": 2.01,
+   "high52": 94.97,
+   "dollarVolM": 71,
+   "marketCap": "22.79B",
+   "name": "테넷 헬스케어"
+  },
+  {
+   "ticker": "USPH",
+   "rs1": 0.2662342511275342,
+   "rs3": 0.3826858114909464,
+   "rs6": 0.7599719307412345,
+   "rnk1": 2.93,
+   "rnk3": 2.03,
+   "rnk6": 2.39,
+   "ret1d": 2.82,
+   "high52": 99.6,
+   "dollarVolM": 10.4,
+   "marketCap": "1.51B",
+   "name": "US 피지컬 테라피"
+  },
+  {
+   "ticker": "HCA",
+   "rs1": 0.13783631900458315,
+   "rs3": 0.3294791960434762,
+   "rs6": 0.48077734723562193,
+   "rnk1": 26.19,
+   "rnk3": 3.74,
+   "rnk6": 7.53,
+   "ret1d": 2.03,
+   "high52": 90.5,
+   "dollarVolM": 364.3,
+   "marketCap": "104.65B",
+   "name": "HCA 헬스케어"
+  },
+  {
+   "ticker": "EHC",
+   "rs1": 0.14882098615069536,
+   "rs3": 0.23211510672431782,
+   "rs6": 0.47093481001090565,
+   "rnk1": 21.42,
+   "rnk3": 12.49,
+   "rnk6": 8.25,
+   "ret1d": 1.13,
+   "high52": 96.75,
+   "dollarVolM": 34.5,
+   "marketCap": "13.66B",
+   "name": "인컴퍼스 헬스"
+  },
+  {
+   "ticker": "ADUS",
+   "rs1": 0.08384504215358814,
+   "rs3": 0.12695525208735026,
+   "rs6": 0.451301233374016,
+   "rnk1": 45.49,
+   "rnk3": 34.31,
+   "rnk6": 9.42,
+   "ret1d": 0.86,
+   "high52": 93.91,
+   "dollarVolM": 8.8,
+   "marketCap": "2.30B",
+   "name": "아듀스 홈케어"
+  },
+  {
+   "ticker": "UHS",
+   "rs1": 0.18253416947198703,
+   "rs3": 0.23324250168724237,
+   "rs6": 0.4411238728898161,
+   "rnk1": 12.13,
+   "rnk3": 12.4,
+   "rnk6": 10.41,
+   "ret1d": 1.25,
+   "high52": 78.78,
+   "dollarVolM": 39,
+   "marketCap": "11.12B",
+   "name": "유니버설 헬스 서비시스"
+  },
+  {
+   "ticker": "CHE",
+   "rs1": 0.13177320964374933,
+   "rs3": 0.1586387329406252,
+   "rs6": 0.376309280155252,
+   "rnk1": 27.82,
+   "rnk3": 25.92,
+   "rnk6": 15.46,
+   "ret1d": 0.14,
+   "high52": 99.52,
+   "dollarVolM": 36.9,
+   "marketCap": "7.31B",
+   "name": "케미드"
+  },
+  {
+   "ticker": "NUTX",
+   "rs1": -0.10257014947264972,
+   "rs3": -0.0352325626284067,
+   "rs6": 0.3511204167052947,
+   "rnk1": 89.22,
+   "rnk3": 73.62,
+   "rnk6": 18.35,
+   "ret1d": 2.23,
+   "high52": 75.01,
+   "dollarVolM": 8.6,
+   "marketCap": "1.16B",
+   "name": "뉴텍스 헬스"
+  },
+  {
+   "ticker": "ENSG",
+   "rs1": 0.08416078218019343,
+   "rs3": 0.1541825624607698,
+   "rs6": 0.27411093051610197,
+   "rnk1": 45.13,
+   "rnk3": 27.28,
+   "rnk6": 27.46,
+   "ret1d": 1.77,
+   "high52": 85.07,
+   "dollarVolM": 25.7,
+   "marketCap": "10.81B",
+   "name": "엔사인 그룹"
+  },
+  {
+   "ticker": "NHC",
+   "rs1": 0.0013919984224897708,
+   "rs3": -0.026447063880144173,
+   "rs6": 0.1254345084880505,
+   "rnk1": 70.92,
+   "rnk3": 72.09,
+   "rnk6": 52.07,
+   "ret1d": -0.73,
+   "high52": 77.91,
+   "dollarVolM": 8.8,
+   "marketCap": "3.03B",
+   "name": "내셔널 헬스 케어"
+  },
+  {
+   "ticker": "AGL",
+   "rs1": 0.08774639783453636,
+   "rs3": 0.06251959573829441,
+   "rs6": -0.011555418302877346,
+   "rnk1": 43.96,
+   "rnk3": 49.82,
+   "rnk6": 74.35,
+   "ret1d": -2.06,
+   "high52": 64.45,
+   "dollarVolM": 9.8,
+   "marketCap": "1.44B",
+   "name": "애질론 헬스"
+  },
+  {
+   "ticker": "DVA",
+   "rs1": -0.05912964865252432,
+   "rs3": -0.0018855034669438553,
+   "rs6": -0.05470042383102164,
+   "rnk1": 83.45,
+   "rnk3": 66.05,
+   "rnk6": 79.49,
+   "ret1d": 1.06,
+   "high52": 66.46,
+   "dollarVolM": 37.6,
+   "marketCap": "10.35B",
+   "name": "다비타"
+  }
+ ],
+ "evidence": {
+  "THC": {
+   "cnbc": [],
+   "reports": [],
+   "news": [
+    {
+     "title": "Tenet Healthcare Corporation (THC) Is a Trending Stock: Facts to Know Before Betting on It",
+     "url": "https://www.nasdaq.com/articles/tenet-healthcare-corporation-thc-trending-stock-facts-know-betting-it",
+     "date": "2026-11-04",
+     "publisher": "Zacks"
+    }
+   ]
+  },
+  "USPH": {
+   "cnbc": [],
+   "reports": [],
+   "news": [
+    {
+     "title": "US Physical Therapy (USPH) Q3 2026 Earnings Call Transcript",
+     "url": "https://www.nasdaq.com/articles/us-physical-therapy-usph-q3-2026-earnings-call-transcript",
+     "date": "2026-11-05",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "Here's What Key Metrics Tell Us About U.S. Physical Therapy (USPH) Q3 Earnings",
+     "url": "https://www.nasdaq.com/articles/heres-what-key-metrics-tell-us-about-us-physical-therapy-usph-q3-earnings",
+     "date": "2026-11-04",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "U.S. Physical Therapy (USPH) Tops Q3 Earnings and Revenue Estimates",
+     "url": "https://www.nasdaq.com/articles/us-physical-therapy-usph-tops-q3-earnings-and-revenue-estimates",
+     "date": "2026-11-04",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "USPH (USPH) Q2 2026 Earnings Call Transcript",
+     "url": "https://www.nasdaq.com/articles/usph-usph-q2-2026-earnings-call-transcript",
+     "date": "2026-08-13",
+     "publisher": "The Motley Fool"
+    }
+   ]
+  },
+  "HCA": {
+   "cnbc": [
+    {
+     "title": "Wednesday's biggest analyst calls: SpaceX, Apple, Micron, Microsoft, CoreWeave",
+     "url": "https://www.cnbc.com/2026/09/23/wednesday-biggest-analyst-calls-on-wall-street.html",
+     "date": "2026-09-23",
+     "publisher": "CNBC",
+     "kind": "article"
+    },
+    {
+     "title": "A healthcare provider is set up for a big move higher, according to the charts",
+     "url": "https://www.cnbc.com/2026/09/16/a-healthcare-provider-is-set-up-for-a-big-move-higher-according-to-the-charts.html",
+     "date": "2026-09-16",
+     "publisher": "CNBC",
+     "kind": "article"
+    },
+    {
+     "title": "Cramer's lightning round: 'Fortinet is good",
+     "url": "https://www.cnbc.com/2026/08/05/cramers-lightning-round-fortinet-is-good.html",
+     "date": "2026-08-05",
+     "publisher": "CNBC",
+     "kind": "article"
+    },
+    {
+     "title": "Watch CNBC’s full discussion on markets and election with the ‘Squawk on the Street’ crew",
+     "url": "https://www.cnbc.com/video/2026/11/04/watch-cnbcas-full-discussion-with-the-asquawk-on-the-streeta-crew.html",
+     "date": "2026-11-04",
+     "publisher": "CNBC",
+     "kind": "video"
+    }
+   ],
+   "reports": [],
+   "news": [
+    {
+     "title": "Earnings Growth & Price Strength Make HCA Healthcare (HCA) a Stock to Watch",
+     "url": "https://www.nasdaq.com/articles/earnings-growth-price-strength-make-hca-healthcare-hca-stock-watch-1",
+     "date": "2026-11-30",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "If You Invested $1000 in HCA Healthcare 10 Years Ago, This Is How Much You'd Have Now",
+     "url": "https://www.nasdaq.com/articles/if-you-invested-1000-hca-healthcare-10-years-ago-how-much-youd-have-now",
+     "date": "2026-11-25",
+     "publisher": "Zacks"
+    }
+   ]
+  },
+  "EHC": {
+   "cnbc": [],
+   "reports": [],
+   "news": [
+    {
+     "title": "Should Value Investors Buy Encompass Health (EHC) Stock?",
+     "url": "https://www.nasdaq.com/articles/should-value-investors-buy-encompass-health-ehc-stock",
+     "date": "2026-11-09",
+     "publisher": "Zacks"
+    }
+   ]
+  },
+  "ADUS": {
+   "cnbc": [],
+   "reports": [],
+   "news": [
+    {
+     "title": "Has Addus HomeCare (ADUS) Outpaced Other Medical Stocks This Year?",
+     "url": "https://www.nasdaq.com/articles/has-addus-homecare-adus-outpaced-other-medical-stocks-year",
+     "date": "2026-11-25",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Is Addus HomeCare (ADUS) Stock Undervalued Right Now?",
+     "url": "https://www.nasdaq.com/articles/addus-homecare-adus-stock-undervalued-right-now",
+     "date": "2026-11-24",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "ADUS or ELAN: Which Is the Better Value Stock Right Now?",
+     "url": "https://www.nasdaq.com/articles/adus-or-elan-which-better-value-stock-right-now",
+     "date": "2026-11-20",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Should Value Investors Buy Addus HomeCare (ADUS) Stock?",
+     "url": "https://www.nasdaq.com/articles/should-value-investors-buy-addus-homecare-adus-stock",
+     "date": "2026-11-06",
+     "publisher": "Zacks"
+    }
+   ]
+  },
+  "UHS": {
+   "cnbc": [
+    {
+     "title": "Talkspace CEO Dr. Jon Cohen on leveraging AI in mental health treatment",
+     "url": "https://www.cnbc.com/video/2026/08/21/talkspace-ceo-dr-jon-cohen-on-leveraging-ai-in-mental-health-treatment.html",
+     "date": "2026-08-21",
+     "publisher": "CNBC",
+     "kind": "video"
+    }
+   ],
+   "reports": [],
+   "news": []
+  },
+  "CHE": {
+   "cnbc": [
+    {
+     "title": "This hospice services stock is outperforming the S&P 500. Jefferies sees more gains ahead",
+     "url": "https://www.cnbc.com/2026/10/28/chemed-jefferies-upgrade-buy-price-target.html",
+     "date": "2026-10-28",
+     "publisher": "CNBC",
+     "kind": "article"
+    }
+   ],
+   "reports": [],
+   "news": []
+  },
+  "NUTX": {
+   "cnbc": [],
+   "reports": [],
+   "news": [
+    {
+     "title": "NUTX Q3 Earnings Call Highlights Reimbursement and Hospital Growth",
+     "url": "https://www.nasdaq.com/articles/nutx-q3-earnings-call-highlights-reimbursement-and-hospital-growth",
+     "date": "2026-11-09",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Nutex Health (NUTX) Q3 2026 Earnings Call Transcript",
+     "url": "https://www.nasdaq.com/articles/nutex-health-nutx-q3-2026-earnings-call-transcript",
+     "date": "2026-11-07",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "Nutex Health Inc. (NUTX) Q3 Earnings and Revenues Beat Estimates",
+     "url": "https://www.nasdaq.com/articles/nutex-health-inc-nutx-q3-earnings-and-revenues-beat-estimates",
+     "date": "2026-11-05",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Here's What Could Help Nutex Health (NUTX) Maintain Its Recent Price Strength",
+     "url": "https://www.nasdaq.com/articles/heres-what-could-help-nutex-health-nutx-maintain-its-recent-price-strength",
+     "date": "2026-09-28",
+     "publisher": "Zacks"
+    }
+   ]
+  },
+  "ENSG": {
+   "cnbc": [],
+   "reports": [],
+   "news": [
+    {
+     "title": "Does Ensign Group (ENSG) Have the Potential to Rally 25.44% as Wall Street Analysts Expect?",
+     "url": "https://www.nasdaq.com/articles/does-ensign-group-ensg-have-potential-rally-2544-wall-street-analysts-expect",
+     "date": "2026-11-23",
+     "publisher": "Zacks"
+    }
+   ]
+  },
+  "NHC": {
+   "cnbc": [],
+   "reports": [],
+   "news": [
+    {
+     "title": "NHC Q3 Income Declines",
+     "url": "https://www.nasdaq.com/articles/nhc-q3-income-declines",
+     "date": "2026-11-06",
+     "publisher": "RTTNews"
+    },
+    {
+     "title": "NHC Breaks Above 2% Yield Territory",
+     "url": "https://www.nasdaq.com/articles/nhc-breaks-above-2-yield-territory",
+     "date": "2025-11-13",
+     "publisher": "BNK Invest"
+    },
+    {
+     "title": "NHC Crosses Above Key Moving Average Level",
+     "url": "https://www.nasdaq.com/articles/nhc-crosses-above-key-moving-average-level",
+     "date": "2025-08-11",
+     "publisher": "BNK Invest"
+    }
+   ]
+  },
+  "AGL": {
+   "cnbc": [],
+   "reports": [],
+   "news": [
+    {
+     "title": "agilon health (AGL) Q3 2026 Earnings Call Transcript",
+     "url": "https://www.nasdaq.com/articles/agilon-health-agl-q3-2026-earnings-call-transcript",
+     "date": "2026-11-05",
+     "publisher": "The Motley Fool"
+    }
+   ]
+  },
+  "DVA": {
+   "cnbc": [
+    {
+     "title": "Stocks making big moves after the bell: SpaceX, AMD, Pinterest, Arista Networks",
+     "url": "https://www.cnbc.com/2026/08/04/stocks-making-the-biggest-moves-after-the-bell-spcx-amd-pins-anet-wynn.html",
+     "date": "2026-08-04",
+     "publisher": "CNBC",
+     "kind": "article"
+    }
+   ],
+   "reports": [],
+   "news": [
+    {
+     "title": "DaVita Breaks Below 200-Day Moving Average - Notable for DVA",
+     "url": "https://www.nasdaq.com/articles/davita-breaks-below-200-day-moving-average-notable-dva",
+     "date": "2026-11-10",
+     "publisher": "BNK Invest"
+    },
+    {
+     "title": "Investors Heavily Search DaVita Inc. (DVA): Here is What You Need to Know",
+     "url": "https://www.nasdaq.com/articles/investors-heavily-search-davita-inc-dva-here-what-you-need-know",
+     "date": "2026-11-05",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "DaVita (DVA) Q3 2026 Earnings Call Transcript",
+     "url": "https://www.nasdaq.com/articles/davita-dva-q3-2026-earnings-call-transcript",
+     "date": "2026-10-30",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "What DaVita (DVA) Said on Its Q3 Earnings Call",
+     "url": "https://www.nasdaq.com/articles/what-davita-dva-said-its-q3-earnings-call",
+     "date": "2026-10-30",
+     "publisher": "MarketBeat"
+    }
+   ]
+  }
+ },
+ "industryReports": [],
+ "note": "members 는 이 업종 전 종목(6개월 RS 상위 순, rnk = 전체 종목 중 상위 몇 %). evidence 는 그중 상위 12종목의 기사·리포트. 리포트 url 은 연합인포맥스 PDF."
+}

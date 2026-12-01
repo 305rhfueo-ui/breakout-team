@@ -1,0 +1,825 @@
+{
+ "ticker": "ANET",
+ "date": "2026-12-01",
+ "session": "2026-11-27",
+ "source": "list",
+ "plan": {
+  "ticker": "ANET",
+  "name": "아리스타 네트웍스",
+  "sector": "Technology",
+  "industry": "Computer Hardware",
+  "price": 174.72999572753906,
+  "grade": "C",
+  "state": "pre",
+  "pivot": 217.41,
+  "stop": 206.35,
+  "distToPivotPct": -16.23,
+  "distToPivotAdr": -2.67,
+  "riskPerSharePct": 5.09,
+  "adrPct": 6.07,
+  "extensionAdr": 0.26,
+  "breakDate": null,
+  "metrics": {
+   "baseBars": 40,
+   "baseWeeks": 8,
+   "depthPct": 28.9,
+   "priorMovePct": 38.6,
+   "higherLows": 0,
+   "contraction": 0.98,
+   "closeRange10Adr": 2.7,
+   "surf10": 0.26,
+   "surf20": 0.16,
+   "slope20": -1,
+   "baseLow": 154.51,
+   "lastSwingLow": 158.35
+  },
+  "reasons": [
+   "선행 상승 +39%",
+   "베이스 8주",
+   "✗ 깊이 28.9%",
+   "✗ 저점 상승 0회",
+   "✗ 진폭 0.98배 · 10일 종가폭 2.7 ADR",
+   "10일선 +0.3 ADR · 20일선 +0.2 ADR",
+   "✗ 20일선 기울기 -1%"
+  ],
+  "earnings": null
+ },
+ "site": {
+  "rs": {
+   "m1": {
+    "v": 0.03844274793793873,
+    "pct": 38.818755635707845
+   },
+   "m3": {
+    "v": 0.02007748056280749,
+    "pct": 39.44995491433724
+   },
+   "m6": {
+    "v": 0.20613712797832834,
+    "pct": 62.53381424706943
+   }
+  },
+  "ret1m": -5.15,
+  "ret3m": -6.11,
+  "ret6m": 11.72,
+  "marketCap": "220.75B",
+  "volx": 0.45,
+  "volSurgeWk": 0.48,
+  "high52": 80.37,
+  "newHigh52": false,
+  "adr": 6.14,
+  "div50": -8.12,
+  "div200": 3.28,
+  "targetStatus": true,
+  "saleCy": 48.61,
+  "saleNy": 40.07,
+  "epsCy": 46.88,
+  "epsNy": 37.93,
+  "cyTrend": 6.31,
+  "nyTrend": 15.6,
+  "est": {
+   "cyCur": 4.37688,
+   "cy30": 4.11699,
+   "nyCur": 6.037,
+   "ny30": 5.22238
+  },
+  "fs": {
+   "sale": [
+    37.69,
+    35.13,
+    28.87
+   ],
+   "ni": [
+    36.46,
+    25.69,
+    19.33
+   ],
+   "opm": [
+    45.39,
+    42.74,
+    41.52
+   ],
+   "updated": "2026-09-08 08:12:22"
+  },
+  "qualifiedBy": [],
+  "top2Since": {
+   "m1": null,
+   "m3": null,
+   "m6": null
+  },
+  "top2Streak": {
+   "m1": 0,
+   "m3": 0,
+   "m6": 0
+  }
+ },
+ "eye": null,
+ "detail": {
+  "fetchedAt": "2026-12-01",
+  "nameKo": "아리스타 네트웍스",
+  "nameEn": "ARISTA NETWORKS INC",
+  "financials": {
+   "profitLabel": "영업이익",
+   "marginLabel": "영업이익률",
+   "unit": "USD",
+   "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001596532&type=10-Q",
+   "quarters": [
+    {
+     "periodEnd": "2026-09-30",
+     "derived": false,
+     "revenue": 3657600000,
+     "profit": 1642400000,
+     "netIncome": 1560400000,
+     "margin": 44.9,
+     "yoy": {
+      "revenue": 58.5,
+      "profit": 67.9,
+      "netIncome": 82.9,
+      "priorEnd": "2025-09-30"
+     }
+    },
+    {
+     "periodEnd": "2026-06-30",
+     "derived": false,
+     "revenue": 3035700000,
+     "profit": 1378000000,
+     "netIncome": 1212900000,
+     "margin": 45.4,
+     "yoy": {
+      "revenue": 37.7,
+      "profit": 39.7,
+      "netIncome": 36.5,
+      "priorEnd": "2025-06-30"
+     }
+    },
+    {
+     "periodEnd": "2026-03-31",
+     "derived": false,
+     "revenue": 2709000000,
+     "profit": 1157800000,
+     "netIncome": 1022900000,
+     "margin": 42.7,
+     "yoy": {
+      "revenue": 35.1,
+      "profit": 34.8,
+      "netIncome": 25.7,
+      "priorEnd": "2025-03-31"
+     }
+    },
+    {
+     "periodEnd": "2025-12-31",
+     "derived": true,
+     "revenue": 2487800000,
+     "profit": 1032900000,
+     "netIncome": -2555596489,
+     "margin": 41.5,
+     "yoy": {
+      "revenue": 28.9,
+      "profit": 29.2,
+      "netIncome": -24.6,
+      "priorEnd": "2024-12-31"
+     }
+    }
+   ]
+  },
+  "news": {
+   "items": [
+    {
+     "title": "Wall Street Analysts See a 43.26% Upside in Arista Networks (ANET): Can the Stock Really Move This High?",
+     "url": "https://www.nasdaq.com/articles/wall-street-analysts-see-4326-upside-arista-networks-anet-can-stock-really-move-high",
+     "date": "2026-11-30",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Arista Networks vs. Snowflake: Which Technology Stock Is a Better Buy for 2027?",
+     "url": "https://www.nasdaq.com/articles/arista-networks-vs-snowflake-which-technology-stock-better-buy-2027",
+     "date": "2026-11-28",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "Arista Networks (ANET) Upgraded to Strong Buy: Here's What You Should Know",
+     "url": "https://www.nasdaq.com/articles/arista-networks-anet-upgraded-strong-buy-heres-what-you-should-know",
+     "date": "2026-11-27",
+     "publisher": "Zacks"
+    }
+   ]
+  },
+  "filings": [
+   {
+    "form": "8-K",
+    "filingDate": "2026-11-03",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000252/anet-20261103.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-08-04",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000174/anet-20260804.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-06-02",
+    "itemsKo": [
+     "주주총회 표결"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000118/anet-20260529.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-05-05",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000074/anet-20260505.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-02-12",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000010/anet-20260212.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2025-11-04",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653225000284/anet-20251104.htm"
+   }
+  ],
+  "krReports": {
+   "total": 5,
+   "reports": [
+    {
+     "date": "2026-11-30",
+     "broker": "키움증권",
+     "analyst": "박기현",
+     "title": "[아리스타 네트웍스 (NYS:ANET)] 사상 최대 성장, 남은 숙제는 현금흐름",
+     "summary": "- 매출 +58.5%, EPS 컨센서스 12% 상회, 2027년 매출 가이던스는 +38~40%- 이연매출은 QoQ 감소했고 FCF는 순이익의 72%로, 성장의 질은 4Q에 재확인- FY27E PER 29배는 업종과 동반 축소됐고, 조건은 AI 자금 우려 완화와 현금 전환",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmxcqqzxikgkimgcgxegce.pdf",
+     "pages": "7"
+    },
+    {
+     "date": "2026-11-04",
+     "broker": "한화증권",
+     "analyst": "신승윤",
+     "title": "[아리스타 네트웍스 (NYS:ANET)] Earnings Flash",
+     "summary": "- 매출액 36.6억 달러(YoY +58.5%), EPS 1.2달러(YoY +55.8%)로 예상치 각각 9.7%, 11.6% 상회, 상장 이후 최대 매출 성장률 기록, 매출총이익률 64%(YoY -1.2%p), 영업이익률 49.1%(YoY +0.5%p)- 3분기 영업현금흐름 약 12억 달러, 분기 말 현금·유가증권 144억 달러 보유. *재고자산 전분기 25억 달러→32억 달러, 구매약정 97억 달러→114억 달러로 증가. AI 인프라 수요 대응 위한 선제적 부품 확보 지속- 2027년 매출 가이던스의 시장 예상치 상회, AI 네트워킹 고성장과 높은 수익성 유지 기대에 시간 외 +9.5%",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmiqqgxmqlkkkegcgxegce.pdf",
+     "pages": "1"
+    },
+    {
+     "date": "2026-08-06",
+     "broker": "키움증권",
+     "analyst": "김승혁",
+     "title": "[아리스타 네트웍스 (NYS:ANET)] Scale-Across의 부상",
+     "summary": "- 아리스타 네트웍스는 AI 데이터센터 중심의 이더넷 네트워크 장비 기업- FY2Q26 실적은 공급망 개선에 힘입어 매출 성장과 가이던스 상향을 기록- 부품 원가 및 고객 집중도 변수가 있으나 Scale-Across 확대로 장기 성장 기대",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlzmxmcglxmklxgcgxegce.pdf",
+     "pages": "6"
+    },
+    {
+     "date": "2026-02-13",
+     "broker": "키움증권",
+     "analyst": "김승혁",
+     "title": "[아리스타 네트웍스 (NYS:ANET)] SO FAR SO GOOD",
+     "summary": "- 아리스타 네트웍스는 AI 데이터센터용 이더넷 네트워크 장비 기업- FY4Q25 실적은 매출 성장 및 수익성 개선이 동반되며 긍정적 흐름을 보임- 고객사의 CapEx 집행 및 메모리 가격 변수가 있으나 AI 고도화 속 장기 성장 기대",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqqcmxzlceiqlmxgcgxegce.pdf",
+     "pages": "6"
+    },
+    {
+     "date": "2026-02-09",
+     "broker": "키움증권",
+     "analyst": "박기현",
+     "title": "[아리스타 네트웍스 (NYS:ANET)] AI 네트워크의 개방형 표준 리더",
+     "summary": "- 개방형 이더넷 표준 주도권과 하이퍼스케일러 점유율의 압도적 우위- 1.6T 플랫폼 전환 가속화 및 CPO 통합 기반의 마진 스프레드 확대- 강력한 EPS 성장 가시성이 뒷받침된 밸류에이션 프리미엄의 당위성",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqqczzgllczkqzzgcgxegce.pdf",
+     "pages": "5"
+    }
+   ]
+  }
+ },
+ "detailNote": null,
+ "reportPdfs": [
+  {
+   "file": "ANET-report1.pdf",
+   "broker": "키움증권",
+   "analyst": "박기현",
+   "date": "2026-11-30",
+   "title": "[아리스타 네트웍스 (NYS:ANET)] 사상 최대 성장, 남은 숙제는 현금흐름",
+   "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmxcqqzxikgkimgcgxegce.pdf",
+   "pages": "7"
+  },
+  {
+   "file": "ANET-report2.pdf",
+   "broker": "한화증권",
+   "analyst": "신승윤",
+   "date": "2026-11-04",
+   "title": "[아리스타 네트웍스 (NYS:ANET)] Earnings Flash",
+   "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmiqqgxmqlkkkegcgxegce.pdf",
+   "pages": "1"
+  }
+ ],
+ "cnbc": [
+  {
+   "title": "Stocks making the biggest moves premarket: Trump Media, Tesla, CoreWeave, more",
+   "url": "https://www.cnbc.com/2026/11/04/stocks-making-the-biggest-moves-premarket-djt-tsla-crwv-nvo.html",
+   "date": "2026-11-04",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Jim Cramer sees signs of life in tech stocks — but not from the usual winners",
+   "url": "https://www.cnbc.com/2026/11/03/jim-cramer-sees-signs-of-life-in-tech-stocks-but-not-from-the-usual-winners.html",
+   "date": "2026-11-03",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Jim Cramer's top 10 things to watch in the stock market Tuesday",
+   "url": "https://www.cnbc.com/investingclub/2026/09/01/jim-cramers-top-10-things-to-watch-in-the-stock-market-tuesday.html",
+   "date": "2026-09-01",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "SpaceX gives Nvidia a much-needed boost. Plus, Cramer on an 'undervalued' stock",
+   "url": "https://www.cnbc.com/investingclub/2026/08/05/spacex-gives-nvidia-a-much-needed-boost-cramers-undervalued-stock-.html",
+   "date": "2026-08-05",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Cramer's Mad Dash: Arista Networks",
+   "url": "https://www.cnbc.com/video/2026/11/04/cramers-mad-dash-arista-networks.html",
+   "date": "2026-11-04",
+   "publisher": "CNBC",
+   "kind": "video"
+  },
+  {
+   "title": "Jim Cramer talks key metrics to watch in Big Tech stocks",
+   "url": "https://www.cnbc.com/video/2026/11/03/jim-cramer-talks-key-metrics-to-watch-in-big-tech-stocks.html",
+   "date": "2026-11-03",
+   "publisher": "CNBC",
+   "kind": "video"
+  },
+  {
+   "title": "Final Trades: Hewlett Packard, Wells Fargo, Arista Networks and UnitedHealth",
+   "url": "https://www.cnbc.com/video/2026/10/09/final-trades-hewlett-packard-wells-fargo-arista-networks-and-unitedhealth.html",
+   "date": "2026-10-09",
+   "publisher": "CNBC",
+   "kind": "video"
+  },
+  {
+   "title": "KKM Financial’s Jeff Kilburg on buying the 'net' names",
+   "url": "https://www.cnbc.com/video/2026/10/05/kkm-financialas-jeff-kilburg-on-buying-the-net-names.html",
+   "date": "2026-10-05",
+   "publisher": "CNBC",
+   "kind": "video"
+  }
+ ],
+ "kis": {
+  "ticker": "ANET",
+  "fetchedAt": "2026-12-01",
+  "source": "한국투자증권 Open API",
+  "per": 48.9,
+  "pbr": 13.99,
+  "eps": 3.72,
+  "bps": 13.02,
+  "shares": 1263400000,
+  "marketCapM": 230103,
+  "high52": 217.4099,
+  "high52Date": "2026-10-09",
+  "low52": 115.42,
+  "low52Date": "2026-03-30",
+  "last": 182.13,
+  "prevClose": 174.73,
+  "nameKo": "아리스타 네트웍스",
+  "nameEn": "ARISTA NETWORKS INC",
+  "listedOn": null,
+  "exchange": "뉴욕거래소",
+  "listedShares": 1263400000
+ },
+ "estimates": {
+  "ticker": "ANET",
+  "url": "https://finance.yahoo.com/quote/ANET/analysis/",
+  "fetchedAt": "2026-12-01",
+  "source": "Yahoo Finance",
+  "periods": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "eps": 1.29,
+    "epsLow": 1.26,
+    "epsHigh": 1.37,
+    "epsYearAgo": 0.82,
+    "epsAnalysts": 25,
+    "epsGrowth": 57,
+    "epsCur": "USD",
+    "rev": 3973371950,
+    "revAnalysts": 23,
+    "revYearAgo": 2487800000,
+    "revGrowth": 59.7,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "eps": 1.34,
+    "epsLow": 1.24,
+    "epsHigh": 1.42,
+    "epsYearAgo": 0.87,
+    "epsAnalysts": 21,
+    "epsGrowth": 54,
+    "epsCur": "USD",
+    "rev": 4146582480,
+    "revAnalysts": 17,
+    "revYearAgo": 2709000000,
+    "revGrowth": 53.1,
+    "revCur": "USD"
+   },
+   {
+    "period": "0y",
+    "endDate": "2026-12-31",
+    "eps": 4.38,
+    "epsLow": 4.34,
+    "epsHigh": 4.45,
+    "epsYearAgo": 2.98,
+    "epsAnalysts": 28,
+    "epsGrowth": 46.9,
+    "epsCur": "USD",
+    "rev": 13383127330,
+    "revAnalysts": 27,
+    "revYearAgo": 9005700000,
+    "revGrowth": 48.6,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1y",
+    "endDate": "2027-12-31",
+    "eps": 6.04,
+    "epsLow": 5.16,
+    "epsHigh": 6.45,
+    "epsYearAgo": 4.38,
+    "epsAnalysts": 30,
+    "epsGrowth": 37.9,
+    "epsCur": "USD",
+    "rev": 18746116570,
+    "revAnalysts": 27,
+    "revYearAgo": 13383127330,
+    "revGrowth": 40.1,
+    "revCur": "USD"
+   }
+  ],
+  "changes": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "cur": "USD",
+    "now": 1.29,
+    "d7": 0,
+    "d30": 11.4,
+    "d90": 12.2,
+    "ago90": 1.15,
+    "up7": 16,
+    "up30": 16,
+    "down7": 0,
+    "down30": 0
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "cur": "USD",
+    "now": 1.34,
+    "d7": 0,
+    "d30": 15.3,
+    "d90": 15.3,
+    "ago90": 1.16,
+    "up7": 11,
+    "up30": 12,
+    "down7": 0,
+    "down30": 0
+   },
+   {
+    "period": "0y",
+    "endDate": "2026-12-31",
+    "cur": "USD",
+    "now": 4.38,
+    "d7": 0,
+    "d30": 6.1,
+    "d90": 6.4,
+    "ago90": 4.11,
+    "up7": 18,
+    "up30": 18,
+    "down7": 0,
+    "down30": 0
+   },
+   {
+    "period": "+1y",
+    "endDate": "2027-12-31",
+    "cur": "USD",
+    "now": 6.04,
+    "d7": 0,
+    "d30": 14.9,
+    "d90": 17,
+    "ago90": 5.16,
+    "up7": 18,
+    "up30": 18,
+    "down7": 0,
+    "down30": 0
+   }
+  ],
+  "surprises": [
+   {
+    "quarter": "2026-09-30",
+    "actual": 1.2,
+    "estimate": 1.08,
+    "surprisePct": 11,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-06-30",
+    "actual": 1.02,
+    "estimate": 0.89,
+    "surprisePct": 15.2,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-03-31",
+    "actual": 0.87,
+    "estimate": 0.81,
+    "surprisePct": 7.7,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2025-12-31",
+    "actual": 0.82,
+    "estimate": 0.76,
+    "surprisePct": 8.2,
+    "cur": "USD"
+   }
+  ],
+  "beats": 4,
+  "ratings": {
+   "upgrades": 0,
+   "downgrades": 0,
+   "initiations": 1,
+   "ptRaised": 6,
+   "ptLowered": 3,
+   "total": 12,
+   "recent": [
+    {
+     "date": "2026-11-04",
+     "firm": "UBS",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Raises",
+     "pt": 291,
+     "ptPrior": 259
+    },
+    {
+     "date": "2026-11-04",
+     "firm": "JP Morgan",
+     "action": "main",
+     "from": "Overweight",
+     "to": "Overweight",
+     "ptAction": "Raises",
+     "pt": 270,
+     "ptPrior": 250
+    },
+    {
+     "date": "2026-11-04",
+     "firm": "Piper Sandler",
+     "action": "main",
+     "from": "Overweight",
+     "to": "Overweight",
+     "ptAction": "Raises",
+     "pt": 261,
+     "ptPrior": 240
+    },
+    {
+     "date": "2026-11-04",
+     "firm": "Barclays",
+     "action": "main",
+     "from": "Overweight",
+     "to": "Overweight",
+     "ptAction": "Lowers",
+     "pt": 236,
+     "ptPrior": 289
+    },
+    {
+     "date": "2026-11-04",
+     "firm": "Wells Fargo",
+     "action": "main",
+     "from": "Overweight",
+     "to": "Overweight",
+     "ptAction": "Lowers",
+     "pt": 245,
+     "ptPrior": 255
+    },
+    {
+     "date": "2026-11-04",
+     "firm": "Truist Securities",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Raises",
+     "pt": 240,
+     "ptPrior": 234
+    },
+    {
+     "date": "2026-11-04",
+     "firm": "Morgan Stanley",
+     "action": "main",
+     "from": "Overweight",
+     "to": "Overweight",
+     "ptAction": "Raises",
+     "pt": 230,
+     "ptPrior": 220
+    },
+    {
+     "date": "2026-11-04",
+     "firm": "Rosenblatt",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Maintains",
+     "pt": 280,
+     "ptPrior": 280
+    },
+    {
+     "date": "2026-11-04",
+     "firm": "Needham",
+     "action": "reit",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Maintains",
+     "pt": 260,
+     "ptPrior": 260
+    },
+    {
+     "date": "2026-10-19",
+     "firm": "TD Cowen",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Lowers",
+     "pt": 205,
+     "ptPrior": 250
+    }
+   ]
+  },
+  "nextEarnings": {
+   "date": "2027-02-09",
+   "upcoming": true,
+   "estimated": true
+  }
+ },
+ "chart": {
+  "lastBar": "2026-11-30",
+  "numbers": {
+   "price": 182.13,
+   "ma20": 180.33,
+   "ma50": 189.83,
+   "ma150": 179.09,
+   "distMA50": -4.05,
+   "periodHigh": 217.41,
+   "pullbackFromHigh": -16.23,
+   "volRatio20": 1.04,
+   "dryUpRatio": 0.83
+  },
+  "last10": [
+   {
+    "d": "2026-11-16",
+    "o": 188.94,
+    "h": 191.08,
+    "l": 184.44,
+    "c": 187.02,
+    "v": 7784500,
+    "clsPos": 39,
+    "gapPct": -4.23
+   },
+   {
+    "d": "2026-11-17",
+    "o": 189.91,
+    "h": 191.63,
+    "l": 183.12,
+    "c": 186.42,
+    "v": 6445200,
+    "clsPos": 39,
+    "gapPct": 1.55
+   },
+   {
+    "d": "2026-11-18",
+    "o": 189.22,
+    "h": 195.23,
+    "l": 182.43,
+    "c": 193.94,
+    "v": 7260800,
+    "clsPos": 90,
+    "gapPct": 1.5
+   },
+   {
+    "d": "2026-11-19",
+    "o": 197.67,
+    "h": 200.42,
+    "l": 189.56,
+    "c": 189.59,
+    "v": 6644800,
+    "clsPos": 0,
+    "gapPct": 1.92
+   },
+   {
+    "d": "2026-11-20",
+    "o": 185.09,
+    "h": 185.82,
+    "l": 165.41,
+    "c": 167.62,
+    "v": 13854800,
+    "clsPos": 11,
+    "gapPct": -2.37
+   },
+   {
+    "d": "2026-11-23",
+    "o": 186.23,
+    "h": 187.48,
+    "l": 177.01,
+    "c": 178.31,
+    "v": 9791000,
+    "clsPos": 12,
+    "gapPct": 11.1
+   },
+   {
+    "d": "2026-11-24",
+    "o": 173.38,
+    "h": 175.41,
+    "l": 164.9,
+    "c": 168.56,
+    "v": 7566000,
+    "clsPos": 35,
+    "gapPct": -2.76
+   },
+   {
+    "d": "2026-11-25",
+    "o": 159.88,
+    "h": 165,
+    "l": 154.51,
+    "c": 163.99,
+    "v": 8264300,
+    "clsPos": 90,
+    "gapPct": -5.15
+   },
+   {
+    "d": "2026-11-27",
+    "o": 170.13,
+    "h": 175.09,
+    "l": 166.86,
+    "c": 174.73,
+    "v": 4406200,
+    "clsPos": 96,
+    "gapPct": 3.74
+   },
+   {
+    "d": "2026-11-30",
+    "o": 178.72,
+    "h": 184.79,
+    "l": 178.63,
+    "c": 182.13,
+    "v": 10100900,
+    "clsPos": 57,
+    "gapPct": 2.28
+   }
+  ],
+  "png3m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/ANET-3m.png",
+  "png6m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/ANET-6m.png"
+ },
+ "market": {
+  "verdict": "red",
+  "ko": "🔴 10일선이 20일선 아래 29일째(2026-10-19부터) — 새로 사지 않고, 들고 있는 것도 정리 검토",
+  "finraKo": "🟢 빚내서 산 주식(마진부채)이 1년 전보다 +22.4% — 정상 범위",
+  "finraLevel": "normal"
+ },
+ "nDeep": {
+  "nVerdict": "충족",
+  "headline": "AI 이더넷 전용 장비가 상장 이후 최대 매출 증가율을 만든 확산 국면",
+  "researchedOn": "2026-11-07"
+ }
+}

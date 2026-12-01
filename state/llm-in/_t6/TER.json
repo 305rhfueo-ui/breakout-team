@@ -1,0 +1,710 @@
+{
+ "ticker": "TER",
+ "date": "2026-12-01",
+ "session": "2026-11-27",
+ "source": "list",
+ "plan": {
+  "ticker": "TER",
+  "name": "테라다인",
+  "sector": "Technology",
+  "industry": "Semiconductor Equipment & Materials",
+  "price": 222.9600067138672,
+  "grade": "C",
+  "state": "pre",
+  "pivot": 448,
+  "stop": 428.64,
+  "distToPivotPct": -47.19,
+  "distToPivotAdr": -5.77,
+  "riskPerSharePct": 4.32,
+  "adrPct": 8.18,
+  "extensionAdr": 0.59,
+  "breakDate": null,
+  "metrics": {
+   "baseBars": 39,
+   "baseWeeks": 7.8,
+   "depthPct": 57.4,
+   "priorMovePct": 50.9,
+   "higherLows": 0,
+   "contraction": 0.78,
+   "closeRange10Adr": 1.6,
+   "surf10": 0.59,
+   "surf20": -0.01,
+   "slope20": -7.76,
+   "baseLow": 190.91,
+   "lastSwingLow": 211.63
+  },
+  "reasons": [
+   "선행 상승 +51%",
+   "베이스 7.8주",
+   "✗ 깊이 57.4%",
+   "✗ 저점 상승 0회",
+   "진폭 0.78배 · 10일 종가폭 1.6 ADR",
+   "✗ 10일선 +0.6 ADR · 20일선 0 ADR",
+   "✗ 20일선 기울기 -7.76%"
+  ],
+  "earnings": null
+ },
+ "site": {
+  "rs": {
+   "m1": {
+    "v": -0.1569062295558331,
+    "pct": 6.447249774571687
+   },
+   "m3": {
+    "v": -0.2655057487113997,
+    "pct": 3.832281334535618
+   },
+   "m6": {
+    "v": -0.3154037254532896,
+    "pct": 6.2669071235347165
+   }
+  },
+  "ret1m": -24.69,
+  "ret3m": -34.67,
+  "ret6m": -40.43,
+  "marketCap": "34.81B",
+  "volx": 0.56,
+  "volSurgeWk": 0.61,
+  "high52": 45.74,
+  "newHigh52": false,
+  "adr": 8.23,
+  "div50": -29.96,
+  "div200": -35.78,
+  "targetStatus": false,
+  "saleCy": 64.02,
+  "saleNy": 24.68,
+  "epsCy": 138.52,
+  "epsNy": 28.74,
+  "cyTrend": 3.74,
+  "nyTrend": 4.73,
+  "est": {
+   "cyCur": 9.44557,
+   "cy30": 9.10492,
+   "nyCur": 12.16034,
+   "ny30": 11.61091
+  },
+  "fs": {
+   "sale": [
+    103.9,
+    87.04,
+    43.89
+   ],
+   "ni": [
+    377.89,
+    303.36,
+    75.87
+   ],
+   "opm": [
+    32.94,
+    36.88,
+    27.06
+   ],
+   "updated": "2026-09-08 09:42:59"
+  },
+  "qualifiedBy": [],
+  "top2Since": {
+   "m1": null,
+   "m3": null,
+   "m6": null
+  },
+  "top2Streak": {
+   "m1": 0,
+   "m3": 0,
+   "m6": 0
+  }
+ },
+ "eye": null,
+ "detail": {
+  "fetchedAt": "2026-12-01",
+  "nameKo": "테라다인",
+  "nameEn": "TERADYNE INC",
+  "financials": {
+   "profitLabel": "영업이익",
+   "marginLabel": "영업이익률",
+   "unit": "USD",
+   "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000097210&type=10-Q",
+   "quarters": [
+    {
+     "periodEnd": "2026-09-27",
+     "derived": false,
+     "revenue": 1305950000,
+     "profit": 401968000,
+     "netIncome": 342407000,
+     "margin": 30.8,
+     "yoy": {
+      "revenue": 69.8,
+      "profit": 176.6,
+      "netIncome": 186.4,
+      "priorEnd": "2025-09-28"
+     }
+    },
+    {
+     "periodEnd": "2026-06-28",
+     "derived": false,
+     "revenue": 1328990000,
+     "profit": 437810000,
+     "netIncome": 374533000,
+     "margin": 32.9,
+     "yoy": {
+      "revenue": 103.9,
+      "profit": 382.5,
+      "netIncome": 377.9,
+      "priorEnd": "2025-06-29"
+     }
+    },
+    {
+     "periodEnd": "2026-03-29",
+     "derived": false,
+     "revenue": 1282494000,
+     "profit": 473002000,
+     "netIncome": 398908000,
+     "margin": 36.9,
+     "yoy": {
+      "revenue": 87,
+      "profit": 291.5,
+      "netIncome": 303.4,
+      "priorEnd": "2025-03-30"
+     }
+    },
+    {
+     "periodEnd": "2025-12-31",
+     "derived": true,
+     "revenue": 1083337000,
+     "profit": 293201000,
+     "netIncome": 257220000,
+     "margin": 27.1,
+     "yoy": {
+      "revenue": 43.9,
+      "profit": 90.9,
+      "netIncome": 75.9,
+      "priorEnd": "2024-12-31"
+     }
+    }
+   ]
+  },
+  "news": {
+   "items": [
+    {
+     "title": "Brokers Suggest Investing in Teradyne (TER): Read This Before Placing a Bet",
+     "url": "https://www.nasdaq.com/articles/brokers-suggest-investing-teradyne-ter-read-placing-bet",
+     "date": "2026-11-30",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Why Is Teradyne (TER) Down 32.3% Since Last Earnings Report?",
+     "url": "https://www.nasdaq.com/articles/why-teradyne-ter-down-323-last-earnings-report",
+     "date": "2026-11-26",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "KLA Rides on Strong AI Infrastructure Demand: Can It Beat ALAB & TER?",
+     "url": "https://www.nasdaq.com/articles/kla-rides-strong-ai-infrastructure-demand-can-it-beat-alab-ter",
+     "date": "2026-11-25",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Teradyne Drives Robotics With AI: Can It Outpace KLAC and COHU?",
+     "url": "https://www.nasdaq.com/articles/teradyne-drives-robotics-ai-can-it-outpace-klac-and-cohu",
+     "date": "2026-11-23",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Teradyne: 3 Key Takeaways for Long-Term Investors",
+     "url": "https://www.nasdaq.com/articles/teradyne-3-key-takeaways-long-term-investors",
+     "date": "2026-11-20",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "Implied Volatility Surging for Teradyne Stock Options",
+     "url": "https://www.nasdaq.com/articles/implied-volatility-surging-teradyne-stock-options",
+     "date": "2026-11-20",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Is Teradyne (TER) a Solid Growth Stock? 3 Reasons to Think &quot;Yes&quot;",
+     "url": "https://www.nasdaq.com/articles/teradyne-ter-solid-growth-stock-3-reasons-think-yes",
+     "date": "2026-11-19",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Vertiv vs. Teradyne: Which AI Infrastructure Stock Is the Better Buy?",
+     "url": "https://www.nasdaq.com/articles/vertiv-vs-teradyne-which-ai-infrastructure-stock-better-buy",
+     "date": "2026-11-16",
+     "publisher": "Zacks"
+    }
+   ]
+  },
+  "filings": [
+   {
+    "form": "8-K",
+    "filingDate": "2026-10-28",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/97210/000119312526434981/ter-20261027.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-08-10",
+    "itemsKo": [
+     "중요 계약 체결",
+     "2.03",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/97210/000119312526342367/ter-20260807.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-07-29",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/97210/000119312526321933/ter-20260728.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-05-11",
+    "itemsKo": [
+     "주주총회 표결"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/97210/000119312526215848/ter-20260508.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-04-29",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/97210/000119312526188706/ter-20260428.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-02-03",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/97210/000119312526034348/ter-20260202.htm"
+   }
+  ],
+  "krReports": {
+   "total": 2,
+   "reports": [
+    {
+     "date": "2026-02-19",
+     "broker": "iM증권",
+     "analyst": "이상수",
+     "title": "[테라다인 (NAS:TER)] 숫자로 낙수효과를 증명",
+     "summary": "- 4Q25 매출액 10.8억달러, 영업이익 3.1억달러로 실적 서프라이즈 시현- 주가의 발목을 잡고 있던 본업이 이제는 동사의 리레이팅 동인- 2026 체크 포인트: 반도체는 방향성을, 협동로봇은 상승 정도를 결정",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqqekzkqmxqcqlggcgxegce.pdf",
+     "pages": "5"
+    },
+    {
+     "date": "2026-01-08",
+     "broker": "iM증권",
+     "analyst": "이상수",
+     "title": "[테라다인 (NAS:TER)] 반도체가 좋은데, 만약 로봇까지 붙어준다면",
+     "summary": "- 동사는 반도체 후공정 테스트 장비 시장을 과점하고 있는 업체로, 레거시 메모리부터 스마트폰 SoC 등 폭 넓은 매출처를 보유 중이다. 2015년 협동로봇 업체 Universal Robots, 2018년 AMR 업체 MiR 등 각 분야 선두 업체들을 인수하며, 본격적인 성장 국면에 돌입한 주요 로보틱스 시장을 선점하고 있다- Teradyne이 Universal Robots을 인수한 후 협동로봇 매출이 발생하기 시작한 시점은 2021년이다. 이후 동사 주가와 상관관계가 가장 높았던 내러티브는 협동로봇에 대한 기대감이었고, 본업의 경우 오히려 상방을 제한해왔다.- 동사의 본업은 주가의 방향성 (우상향)을 결정지을 것이고, 협동로봇이 구체화되는 정도에 따라 주가 상승의 폭이 크게 나타날 것이다. 동사 Robotics 사업부 (Universal Robots)의 경우 FY25.3Q 매출액 7,500만달러 (-15.4% YoY)의 실적을 보여주었고, 여전히 글로벌 협동로봇 수요 반등이 관찰되지는 않는 상황이다",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqxqlgzmcizkzkkgcgxegce.pdf",
+     "pages": "5"
+    }
+   ]
+  }
+ },
+ "detailNote": null,
+ "reportPdfs": [
+  {
+   "file": "TER-report1.pdf",
+   "broker": "iM증권",
+   "analyst": "이상수",
+   "date": "2026-02-19",
+   "title": "[테라다인 (NAS:TER)] 숫자로 낙수효과를 증명",
+   "pdfUrl": "https://rreport.einfomax.co.kr/report/eqqekzkqmxqcqlggcgxegce.pdf",
+   "pages": "5"
+  },
+  {
+   "file": "TER-report2.pdf",
+   "broker": "iM증권",
+   "analyst": "이상수",
+   "date": "2026-01-08",
+   "title": "[테라다인 (NAS:TER)] 반도체가 좋은데, 만약 로봇까지 붙어준다면",
+   "pdfUrl": "https://rreport.einfomax.co.kr/report/eqxqlgzmcizkzkkgcgxegce.pdf",
+   "pages": "5"
+  }
+ ],
+ "cnbc": [
+  {
+   "title": "Stocks making the biggest moves midday: Palo Alto Networks, Fervo, Apple & more",
+   "url": "https://www.cnbc.com/2026/09/01/stocks-making-the-biggest-moves-midday-panw-frvo-cvx-aapl.html",
+   "date": "2026-09-01",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Cramer's lightning round: 'I think Teradyne is right here'",
+   "url": "https://www.cnbc.com/2026/08/31/cramers-lightning-round-i-think-teradyne-is-right-here.html",
+   "date": "2026-08-31",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Stocks making the biggest moves midday: Meta, Amylyx, Coherent & more",
+   "url": "https://www.cnbc.com/2026/08/18/stocks-making-the-biggest-moves-midday-meta-amlx-bidu-klar.html",
+   "date": "2026-08-18",
+   "publisher": "CNBC",
+   "kind": "article"
+  }
+ ],
+ "kis": {
+  "ticker": "TER",
+  "fetchedAt": "2026-12-01",
+  "source": "한국투자증권 Open API",
+  "per": 27.16,
+  "pbr": 10.02,
+  "eps": 8.71,
+  "bps": 23.62,
+  "shares": 156125000,
+  "marketCapM": 36939,
+  "high52": 487.4129,
+  "high52Date": "2026-06-30",
+  "low52": 177.7171,
+  "low52Date": "2025-12-01",
+  "last": 236.6,
+  "prevClose": 222.96,
+  "nameKo": "테라다인",
+  "nameEn": "TERADYNE INC",
+  "listedOn": "2018-11-27",
+  "exchange": "나스닥",
+  "listedShares": 156125000
+ },
+ "estimates": {
+  "ticker": "TER",
+  "url": "https://finance.yahoo.com/quote/TER/analysis/",
+  "fetchedAt": "2026-12-01",
+  "source": "Yahoo Finance",
+  "periods": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "eps": 2.13,
+    "epsLow": 2.08,
+    "epsHigh": 2.24,
+    "epsYearAgo": 1.8,
+    "epsAnalysts": 15,
+    "epsGrowth": 18.1,
+    "epsCur": "USD",
+    "rev": 1315356970,
+    "revAnalysts": 15,
+    "revYearAgo": 1083337000,
+    "revGrowth": 21.4,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "eps": 2.36,
+    "epsLow": 2.08,
+    "epsHigh": 2.74,
+    "epsYearAgo": 2.56,
+    "epsAnalysts": 14,
+    "epsGrowth": -7.9,
+    "epsCur": "USD",
+    "rev": 1399472950,
+    "revAnalysts": 13,
+    "revYearAgo": 1282494000,
+    "revGrowth": 9.1,
+    "revCur": "USD"
+   },
+   {
+    "period": "0y",
+    "endDate": "2026-12-31",
+    "eps": 9.44,
+    "epsLow": 9.4,
+    "epsHigh": 9.55,
+    "epsYearAgo": 3.96,
+    "epsAnalysts": 17,
+    "epsGrowth": 138.5,
+    "epsCur": "USD",
+    "rev": 5232096810,
+    "revAnalysts": 18,
+    "revYearAgo": 3190024000,
+    "revGrowth": 64,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1y",
+    "endDate": "2027-12-31",
+    "eps": 12.21,
+    "epsLow": 10.55,
+    "epsHigh": 13.55,
+    "epsYearAgo": 9.44,
+    "epsAnalysts": 18,
+    "epsGrowth": 29.3,
+    "epsCur": "USD",
+    "rev": 6541244770,
+    "revAnalysts": 18,
+    "revYearAgo": 5232096810,
+    "revGrowth": 25,
+    "revCur": "USD"
+   }
+  ],
+  "changes": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "cur": "USD",
+    "now": 2.13,
+    "d7": 0,
+    "d30": 5,
+    "d90": 5.3,
+    "ago90": 2.02,
+    "up7": 10,
+    "up30": 10,
+    "down7": 2,
+    "down30": 2
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "cur": "USD",
+    "now": 2.36,
+    "d7": 0.5,
+    "d30": -5.8,
+    "d90": -5.8,
+    "ago90": 2.5,
+    "up7": 3,
+    "up30": 3,
+    "down7": 7,
+    "down30": 7
+   },
+   {
+    "period": "0y",
+    "endDate": "2026-12-31",
+    "cur": "USD",
+    "now": 9.44,
+    "d7": 0,
+    "d30": 0,
+    "d90": 3.8,
+    "ago90": 9.1,
+    "up7": 13,
+    "up30": 13,
+    "down7": 0,
+    "down30": 0
+   },
+   {
+    "period": "+1y",
+    "endDate": "2027-12-31",
+    "cur": "USD",
+    "now": 12.21,
+    "d7": 0.2,
+    "d30": 0.6,
+    "d90": 7.4,
+    "ago90": 11.37,
+    "up7": 12,
+    "up30": 13,
+    "down7": 1,
+    "down30": 1
+   }
+  ],
+  "surprises": [
+   {
+    "quarter": "2026-09-30",
+    "actual": 2.29,
+    "estimate": 2.06,
+    "surprisePct": 11.2,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-06-30",
+    "actual": 2.47,
+    "estimate": 2.05,
+    "surprisePct": 20.3,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-03-31",
+    "actual": 2.56,
+    "estimate": 2.12,
+    "surprisePct": 20.9,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2025-12-31",
+    "actual": 1.8,
+    "estimate": 1.38,
+    "surprisePct": 30.1,
+    "cur": "USD"
+   }
+  ],
+  "beats": 4,
+  "ratings": {
+   "upgrades": 0,
+   "downgrades": 0,
+   "initiations": 1,
+   "ptRaised": 0,
+   "ptLowered": 1,
+   "total": 2,
+   "recent": [
+    {
+     "date": "2026-11-11",
+     "firm": "Jefferies",
+     "action": "init",
+     "from": null,
+     "to": "Buy",
+     "ptAction": "Announces",
+     "pt": 284,
+     "ptPrior": null
+    },
+    {
+     "date": "2026-10-29",
+     "firm": "UBS",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Lowers",
+     "pt": 430,
+     "ptPrior": 485
+    }
+   ]
+  },
+  "nextEarnings": {
+   "date": "2027-01-27",
+   "upcoming": true,
+   "estimated": false
+  }
+ },
+ "chart": {
+  "lastBar": "2026-11-30",
+  "numbers": {
+   "price": 236.6,
+   "ma20": 236.74,
+   "ma50": 315.84,
+   "ma150": 353.79,
+   "distMA50": -25.09,
+   "periodHigh": 487.91,
+   "pullbackFromHigh": -51.51,
+   "volRatio20": 1,
+   "dryUpRatio": 0.95
+  },
+  "last10": [
+   {
+    "d": "2026-11-16",
+    "o": 237.6,
+    "h": 238.85,
+    "l": 229.7,
+    "c": 231.9,
+    "v": 3249700,
+    "clsPos": 24,
+    "gapPct": -4.79
+   },
+   {
+    "d": "2026-11-17",
+    "o": 234.04,
+    "h": 238.85,
+    "l": 222.89,
+    "c": 234.18,
+    "v": 2930300,
+    "clsPos": 71,
+    "gapPct": 0.92
+   },
+   {
+    "d": "2026-11-18",
+    "o": 239.33,
+    "h": 240.46,
+    "l": 228.88,
+    "c": 235.21,
+    "v": 1936100,
+    "clsPos": 55,
+    "gapPct": 2.2
+   },
+   {
+    "d": "2026-11-19",
+    "o": 245.66,
+    "h": 249,
+    "l": 226.65,
+    "c": 227.43,
+    "v": 2840400,
+    "clsPos": 3,
+    "gapPct": 4.44
+   },
+   {
+    "d": "2026-11-20",
+    "o": 220.2,
+    "h": 222.62,
+    "l": 201.87,
+    "c": 204.78,
+    "v": 5784800,
+    "clsPos": 14,
+    "gapPct": -3.18
+   },
+   {
+    "d": "2026-11-23",
+    "o": 240,
+    "h": 243.45,
+    "l": 229.15,
+    "c": 233.51,
+    "v": 5210700,
+    "clsPos": 30,
+    "gapPct": 17.2
+   },
+   {
+    "d": "2026-11-24",
+    "o": 223,
+    "h": 224.7,
+    "l": 206.61,
+    "c": 213.22,
+    "v": 4268800,
+    "clsPos": 37,
+    "gapPct": -4.5
+   },
+   {
+    "d": "2026-11-25",
+    "o": 199.01,
+    "h": 213.25,
+    "l": 190.91,
+    "c": 212.15,
+    "v": 3664400,
+    "clsPos": 95,
+    "gapPct": -6.66
+   },
+   {
+    "d": "2026-11-27",
+    "o": 221.97,
+    "h": 225.84,
+    "l": 211.63,
+    "c": 222.96,
+    "v": 2643200,
+    "clsPos": 80,
+    "gapPct": 4.63
+   },
+   {
+    "d": "2026-11-30",
+    "o": 228.89,
+    "h": 241.68,
+    "l": 228.37,
+    "c": 236.6,
+    "v": 4239800,
+    "clsPos": 62,
+    "gapPct": 2.66
+   }
+  ],
+  "png3m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/TER-3m.png",
+  "png6m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/TER-6m.png"
+ },
+ "market": {
+  "verdict": "red",
+  "ko": "🔴 10일선이 20일선 아래 29일째(2026-10-19부터) — 새로 사지 않고, 들고 있는 것도 정리 검토",
+  "finraKo": "🟢 빚내서 산 주식(마진부채)이 1년 전보다 +22.4% — 정상 범위",
+  "finraLevel": "normal"
+ },
+ "nDeep": null
+}
