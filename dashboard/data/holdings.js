@@ -1,5 +1,5 @@
 window.HOLDINGS_DATA = {
-  "updated": "2026-11-30T22:10:10.606Z",
+  "updated": "2026-12-01T13:00:10.677Z",
   "source": "trades.json",
   "sourceUrl": "https://305rhfueo-ui.github.io/trading-journal/",
   "holdings": [
@@ -8,6 +8,21 @@ window.HOLDINGS_DATA = {
       "side": "long",
       "items": [
         {
+          "type": "cnbc",
+          "title": "Bernstein says Palantir is primed to jump 60%. Here's why",
+          "url": "https://www.cnbc.com/2026/12/01/palantir-bernstein-price-target.html",
+          "date": "2026-12-01",
+          "publisher": "CNBC",
+          "ko": "번스타인의 팔란티어 60% 상승 전망, 본문은 못 읽음",
+          "tone": "neutral",
+          "isNew": true,
+          "headline": "번스타인의 팔란티어 60% 상승 전망, 본문은 못 읽음",
+          "easy": "제목에 따르면 번스타인이 팔란티어가 60% 오를 수 있다고 봤다. 하지만 기사 본문에는 저작권 문구만 있어 근거나 목표 시점은 기사에 안 나왔다.",
+          "whyMatters": "보유 중인 입장에서 증권사의 낙관적 전망이라는 점은 참고할 만하다. 다만 근거를 확인할 수 없어 판단 자료로 쓰기엔 부족하다.",
+          "quote": null,
+          "read": false
+        },
+        {
           "type": "news",
           "title": "Palantir Technologies Stock: Is It a Buy at Less Than $175?",
           "url": "https://www.nasdaq.com/articles/palantir-technologies-stock-it-buy-less-175",
@@ -15,7 +30,7 @@ window.HOLDINGS_DATA = {
           "publisher": "The Motley Fool",
           "ko": "팔란티어, 175달러 미만에서 살 만한지 따져보는 기사",
           "tone": "neutral",
-          "isNew": true,
+          "isNew": false,
           "headline": "팔란티어, 175달러 미만에서 살 만한지 따져보는 기사",
           "easy": "기사 본문은 확인하지 못했고 제목과 요약만 봤다. 요약에는 팔란티어의 성장률이 최근 분기에 빨라지고 있다고 나온다. 제목은 주가가 175달러 아래일 때 매수할 만한지 묻는 내용이다. 구체적인 실적 수치나 결론은 기사에 안 나왔다.",
           "whyMatters": "보유 중이라면 성장 가속이라는 긍정적 시각이 담긴 의견성 기사지만, 세부 근거는 확인되지 않아 참고 수준이다.",
@@ -115,15 +130,15 @@ window.HOLDINGS_DATA = {
         {
           "type": "report",
           "title": "[팔란티어 테크 (NAS:PLTR)] AI 도입을 실적으로 증명",
-          "url": "https://rreport.einfomax.co.kr/report/eqmzimgzlgkgeglgcgxeeic.pdf",
+          "url": "https://rreport.einfomax.co.kr/report/eqmzimgzlgkgeglgcgxegce.pdf",
           "date": "2026-11-23",
           "publisher": "한화증권 신승윤",
-          "ko": "팔란티어 분기 매출 23.1억 달러, 컨센서스를 웃돌았다",
+          "ko": "팔란티어 분기 매출이 컨센서스를 넘어 95.9% 늘었다",
           "tone": "good",
           "isNew": false,
-          "headline": "팔란티어 분기 매출 23.1억 달러, 컨센서스를 웃돌았다",
-          "easy": "증권사 요약에 따르면 팔란티어 매출은 23.1억 달러로 전년 대비 95.9% 늘었고 컨센서스 21.7억 달러를 넘었다. 조정 EPS도 0.44달러로 컨센서스 0.41달러보다 높았다. 가이던스는 4분기 매출 26.5억 달러, 2026년 연간 매출 85.3억 달러, FCF 49억 달러다.",
-          "whyMatters": "상업 부문 +113.3%, 정부 부문 +81.7%로 두 축이 모두 성장해 실적 기대에 부합한다. 보유자에게 우호적인 내용이다.",
+          "headline": "팔란티어 분기 매출이 컨센서스를 넘어 95.9% 늘었다",
+          "easy": "팔란티어 분기 매출이 23.1억 달러(전년 대비 +95.9%)로 컨센서스 21.7억 달러를 웃돌았다. 조정 EPS도 0.44달러로 컨센서스 0.41달러보다 높았다. 상업 부문(+113.3%)과 정부 부문(+81.7%)이 함께 성장했고, 가이던스는 4Q26 매출 26.5억 달러, 2026년 연간 매출 85.3억 달러다.",
+          "whyMatters": "보유자에게는 실적이 시장 예상을 웃돌고 가이던스도 제시됐다는 점이 유리한 소식이다. 다만 주가 반응은 이 요약에 나오지 않았다.",
           "quote": null,
           "read": false
         },
