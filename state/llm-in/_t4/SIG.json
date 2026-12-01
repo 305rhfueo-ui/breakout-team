@@ -1,0 +1,234 @@
+{
+ "ticker": "SIG",
+ "news": [
+  {
+   "title": "Exploring Analyst Estimates for Signet (SIG) Q3 Earnings, Beyond Revenue and EPS",
+   "url": "https://www.nasdaq.com/articles/exploring-analyst-estimates-signet-sig-q3-earnings-beyond-revenue-and-eps",
+   "date": "2026-11-26",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Signet (SIG) Earnings Expected to Grow: Should You Buy?",
+   "url": "https://www.nasdaq.com/articles/signet-sig-earnings-expected-grow-should-you-buy",
+   "date": "2026-11-25",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Why the Market Dipped But Signet (SIG) Gained Today",
+   "url": "https://www.nasdaq.com/articles/why-market-dipped-signet-sig-gained-today",
+   "date": "2026-11-24",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Will Signet (SIG) Beat Estimates Again in Its Next Earnings Report?",
+   "url": "https://www.nasdaq.com/articles/will-signet-sig-beat-estimates-again-its-next-earnings-report",
+   "date": "2026-11-23",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "SIG or CFRUY: Which Is the Better Value Stock Right Now?",
+   "url": "https://www.nasdaq.com/articles/sig-or-cfruy-which-better-value-stock-right-now",
+   "date": "2026-11-20",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Should Value Investors Buy Signet Jewelers (SIG) Stock?",
+   "url": "https://www.nasdaq.com/articles/should-value-investors-buy-signet-jewelers-sig-stock-1",
+   "date": "2026-11-20",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Here's Why Signet (SIG) Fell More Than Broader Market",
+   "url": "https://www.nasdaq.com/articles/heres-why-signet-sig-fell-more-broader-market",
+   "date": "2026-11-16",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Signet (SIG) Ascends But Remains Behind Market: Some Facts to Note",
+   "url": "https://www.nasdaq.com/articles/signet-sig-ascends-remains-behind-market-some-facts-note",
+   "date": "2026-11-09",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Signet Jewelers (SIG) Stock May Trade At A Discount As Price Target Rises",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/signet-jewelers-sig-stock-may-042022990.html",
+   "date": "2026-12-01",
+   "publisher": "Simply Wall St.",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Why Signet Jewelers Stock Was Moving Higher Today",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/why-signet-jewelers-stock-moving-190922853.html",
+   "date": "2026-11-30",
+   "publisher": "Motley Fool",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Exploring Analyst Estimates for Signet (SIG) Q3 Earnings, Beyond Revenue and EPS",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/exploring-analyst-estimates-signet-sig-131502939.html",
+   "date": "2026-11-26",
+   "publisher": "Zacks",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Movado (MOV) Beats Q3 Earnings and Revenue Estimates",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/movado-mov-beats-q3-earnings-115502345.html",
+   "date": "2026-11-24",
+   "publisher": "Zacks",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Signet Jewelers could raise guidance as UBS lifts target",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/signet-jewelers-could-raise-guidance-195700001.html",
+   "date": "2026-11-23",
+   "publisher": "Proactive",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Signet Jewelers Seen Setting Up for Upside Skew Into Q3 Print, UBS Says",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/signet-jewelers-seen-setting-upside-175714859.html",
+   "date": "2026-11-23",
+   "publisher": "MT Newswires",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Will Signet (SIG) Beat Estimates Again in Its Next Earnings Report?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/signet-sig-beat-estimates-again-161002999.html",
+   "date": "2026-11-23",
+   "publisher": "Zacks",
+   "via": "Yahoo"
+  },
+  {
+   "title": "UBS Adjusts Price Target on Signet Jewelers to $139 From $136, Maintains Buy Rating",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/ubs-adjusts-price-target-signet-133336987.html",
+   "date": "2026-11-23",
+   "publisher": "MT Newswires",
+   "via": "Yahoo"
+  }
+ ],
+ "filings": [
+  {
+   "form": "8-K",
+   "filingDate": "2026-11-17",
+   "reportDate": "2026-11-16",
+   "items": [
+    "5.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "임원 변동",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/832988/000083298826000243/sig-20261116.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-11-05",
+   "reportDate": "2026-10-30",
+   "items": [
+    "5.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "임원 변동",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/832988/000083298826000240/sig-20261030.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-09-14",
+   "reportDate": "2026-09-10",
+   "items": [
+    "8.01"
+   ],
+   "itemsKo": [
+    "기타 중요사건"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/832988/000083298826000231/sig-20260910.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-09-09",
+   "reportDate": "2026-09-04",
+   "items": [
+    "1.01",
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "중요 계약 체결",
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/832988/000083298826000227/sig-20260904.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-07-02",
+   "reportDate": "2026-07-02",
+   "items": [
+    "5.02"
+   ],
+   "itemsKo": [
+    "임원 변동"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/832988/000083298826000185/sig-20260702.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-06-30",
+   "reportDate": "2026-06-26",
+   "items": [
+    "5.07"
+   ],
+   "itemsKo": [
+    "주주총회 표결"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/832988/000083298826000173/sig-20260626.htm",
+   "description": "8-K"
+  }
+ ],
+ "financials": null,
+ "krReports": null,
+ "site": {
+  "targetStatus": false,
+  "saleCy": 0.69,
+  "saleNy": 1.89,
+  "epsCy": 21.64,
+  "epsNy": 16.93,
+  "cyTrend": -0.17,
+  "nyTrend": 0.03,
+  "newHigh52": false,
+  "bbCenterBrk5d": true,
+  "fs": {
+   "sale": [
+    0.78,
+    -0.32,
+    3.14
+   ],
+   "ni": [
+    -5.37,
+    148.51,
+    270.37
+   ],
+   "opm": [
+    2.38,
+    13.57,
+    1.72
+   ],
+   "updated": "2026-09-08 10:03:39"
+  }
+ }
+}

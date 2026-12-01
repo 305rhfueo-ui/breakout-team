@@ -1,0 +1,781 @@
+{
+ "ticker": "CBRS",
+ "date": "2026-12-02",
+ "session": "2026-12-01",
+ "source": "list",
+ "plan": {
+  "ticker": "CBRS",
+  "name": "세레브라스 시스템스",
+  "sector": "Technology",
+  "industry": "Semiconductors",
+  "price": 116.7699966430664,
+  "grade": "C",
+  "state": "pre",
+  "pivot": 184.66,
+  "stop": 172.12,
+  "distToPivotPct": -36.76,
+  "distToPivotAdr": -3.42,
+  "riskPerSharePct": 6.79,
+  "adrPct": 10.74,
+  "extensionAdr": 1.69,
+  "breakDate": null,
+  "metrics": {
+   "baseBars": 39,
+   "baseWeeks": 7.8,
+   "depthPct": 57.8,
+   "priorMovePct": 13.7,
+   "higherLows": 1,
+   "contraction": 1.06,
+   "closeRange10Adr": 2.7,
+   "surf10": 1.69,
+   "surf20": 1.67,
+   "slope20": -3.21,
+   "baseLow": 77.84,
+   "lastSwingLow": 80.86
+  },
+  "reasons": [
+   "✗ 선행 상승 +14%",
+   "베이스 7.8주",
+   "✗ 깊이 57.8%",
+   "저점 상승 1회",
+   "✗ 진폭 1.06배 · 10일 종가폭 2.7 ADR",
+   "✗ 10일선 +1.7 ADR · 20일선 +1.7 ADR",
+   "✗ 20일선 기울기 -3.21%"
+  ],
+  "earnings": null
+ },
+ "site": {
+  "rs": {
+   "m1": {
+    "v": 0.22807790248982018,
+    "pct": 97.43011722272318
+   },
+   "m3": {
+    "v": -0.37697139902288435,
+    "pct": 0.6762849413886384
+   },
+   "m6": {
+    "v": -0.4759173977151995,
+    "pct": 1.0369702434625787
+   }
+  },
+  "ret1m": 21.18,
+  "ret3m": -44.41,
+  "ret6m": -50.8,
+  "marketCap": "22.90B",
+  "volx": 2.83,
+  "volSurgeWk": 3.36,
+  "high52": 30.22,
+  "newHigh52": false,
+  "adr": 10.74,
+  "div50": -9.64,
+  "div200": null,
+  "targetStatus": false,
+  "saleCy": null,
+  "saleNy": 214.43,
+  "epsCy": null,
+  "epsNy": 542.96,
+  "cyTrend": -161.54,
+  "nyTrend": 45.83,
+  "est": {
+   "cyCur": 0.28888,
+   "cy30": -0.46943,
+   "nyCur": 1.85737,
+   "ny30": 1.27368
+  },
+  "fs": {
+   "sale": [
+    null,
+    null,
+    null
+   ],
+   "ni": [
+    null,
+    null,
+    null
+   ],
+   "opm": null,
+   "updated": "2026-09-20 06:29:54"
+  },
+  "qualifiedBy": [],
+  "top2Since": {
+   "m1": null,
+   "m3": null,
+   "m6": null
+  },
+  "top2Streak": {
+   "m1": 0,
+   "m3": 0,
+   "m6": 0
+  }
+ },
+ "eye": null,
+ "detail": {
+  "fetchedAt": "2026-12-02",
+  "nameKo": "세레브라스 시스템스",
+  "nameEn": "CEREBRAS SYSTEMS INC",
+  "financials": {
+   "profitLabel": "영업이익",
+   "marginLabel": "영업이익률",
+   "unit": "USD",
+   "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002021728&type=10-Q",
+   "quarters": [
+    {
+     "periodEnd": "2026-09-30",
+     "derived": false,
+     "revenue": 210809000,
+     "profit": -224149000,
+     "netIncome": -161218000,
+     "margin": -106.3,
+     "yoy": {
+      "revenue": 55.3,
+      "profit": -746.8,
+      "netIncome": -626.2,
+      "priorEnd": "2025-09-30"
+     }
+    },
+    {
+     "periodEnd": "2026-06-30",
+     "derived": false,
+     "revenue": 180110000,
+     "profit": -477233000,
+     "netIncome": -450528000,
+     "margin": -265,
+     "yoy": {
+      "revenue": 74.3,
+      "profit": -734.6,
+      "netIncome": -245.6,
+      "priorEnd": "2025-06-30"
+     }
+    },
+    {
+     "periodEnd": "2026-03-31",
+     "derived": false,
+     "revenue": 193406000,
+     "profit": -15037000,
+     "netIncome": -14006000,
+     "margin": -7.8,
+     "yoy": {
+      "revenue": 94.4,
+      "profit": 47.2,
+      "netIncome": 41.3,
+      "priorEnd": "2025-03-31"
+     }
+    },
+    {
+     "periodEnd": "2025-09-30",
+     "derived": false,
+     "revenue": 135714000,
+     "profit": -26469000,
+     "netIncome": -22201000,
+     "margin": -19.5,
+     "yoy": {
+      "revenue": null,
+      "profit": null,
+      "netIncome": null,
+      "priorEnd": null
+     }
+    }
+   ]
+  },
+  "news": {
+   "items": [
+    {
+     "title": "Cerebras Stock Surges on Nvidia Deal. Is It Too Late to Buy the Stock?",
+     "url": "https://www.nasdaq.com/articles/cerebras-stock-surges-nvidia-deal-it-too-late-buy-stock",
+     "date": "2026-12-01",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "Why Cerebras Systems Stock Skyrocketed Today",
+     "url": "https://www.nasdaq.com/articles/why-cerebras-systems-stock-skyrocketed-today",
+     "date": "2026-12-01",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "Wall Street Analysts Believe Cerebras (CBRS) Could Rally 112.26%: Here's is How to Trade",
+     "url": "https://www.nasdaq.com/articles/wall-street-analysts-believe-cerebras-cbrs-could-rally-11226-heres-how-trade",
+     "date": "2026-12-01",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Cerebras vs. AMD: Which AI Chip Stock Has the Edge Right Now?",
+     "url": "https://www.nasdaq.com/articles/cerebras-vs-amd-which-ai-chip-stock-has-edge-right-now",
+     "date": "2026-11-30",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Cerebras Systems vs. SoundHound AI: Which Artificial Intelligence Stock Is a Better Buy for 2027?",
+     "url": "https://www.nasdaq.com/articles/cerebras-systems-vs-soundhound-ai-which-artificial-intelligence-stock-better-buy-2027",
+     "date": "2026-11-29",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "BigBear.ai vs. Cerebras Systems: Which Artificial Intelligence Stock Is a Better Buy for 2027?",
+     "url": "https://www.nasdaq.com/articles/bigbearai-vs-cerebras-systems-which-artificial-intelligence-stock-better-buy-2027",
+     "date": "2026-11-27",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "Cerebras Expands AI Inference Reach: Can It Challenge NVDA & AMD?",
+     "url": "https://www.nasdaq.com/articles/cerebras-expands-ai-inference-reach-can-it-challenge-nvda-amd",
+     "date": "2026-11-26",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Why Did Cerebras Stock Soar Today?",
+     "url": "https://www.nasdaq.com/articles/why-did-cerebras-stock-soar-today",
+     "date": "2026-11-23",
+     "publisher": "The Motley Fool"
+    }
+   ]
+  },
+  "filings": [
+   {
+    "form": "8-K",
+    "filingDate": "2026-11-12",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/2021728/000162828026073366/cbrs-20261112.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-08-12",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/2021728/000162828026056186/cbrs-20260812.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-06-23",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/2021728/000162828026044941/cbrs-20260623.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-05-15",
+    "itemsKo": [
+     "5.03",
+     "기타 중요사건",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/2021728/000162828026035605/closing8-k.htm"
+   }
+  ],
+  "krReports": {
+   "total": 1,
+   "reports": [
+    {
+     "date": "2026-06-24",
+     "broker": "유진투자증권",
+     "analyst": "박재환",
+     "title": "[CEREBRAS SYSTEMS INC (NAS:CBRS)] 13 GPU 킬러 (X), Decode 킬러 (O)",
+     "summary": "- 세레브라스는 WSE(Wafer Scale Engine)을 설계하는 팹리스 업체. 일반적 인 반도체 칩이 300mm 웨이퍼 위에 다수의 다이(Die)를 형성한 후 이를 잘라내어 개별적으로 패키징 하는 것과 다르게, WSE는 웨이퍼 전체를 하나 의 거대한 컴퓨팅 패브릭으로 활용. 수율 문제는 양품 코어만 활성화하고 결 함 코어를 우회하는 라우팅 방식으로 극복. TSMC의 N5 공정으로 제조되며, HBM을 사용하는 대신 칩 면적의 50% 수준을 SRAM으로 배정해 칩 당 44GB의 SRAM 용량과 21PB/s의 대역폭을 제공. 또한 WSE-3을 전력, 냉 각 장비와 결합한 CS-3 랙시스템의 형태로 판매.- 코어 기준 1분기 매출 1.91억달러(+92% yoy), GPM 46.5%, OPM -2%를 기록하며 컨센을 상회. 하드웨어 매출은 1.12억달러(+60% yoy), 클라우드/ 서비스 매출은 7,980만달러(+167% yoy)를 기록. 가이던스는 2분기 코어 매출액 1.94억달러(+88% yoy), 연간 코어 매출액 8.6억달러를 제시- 세레브라스는 일반적인 AI 가속기와 달리 SRAM 용량 한계로 인해 모델 파 라미터를 MemoryX라는 외부 메모리 계층에 저장하는 방식을 채택. 사측 은 WSE/CS-3을 학습과 추론이 모두 가능한 웨이퍼 스케일 시스템으로 포 지셔닝 중이나, 외부 메모리 계층에 의존하는 데에 반해 칩 외부 시스템 I/O 대역폭은 CS-3 1대 기준 150GB/s 수준으로 아직까지 대형 모델이나 대규 모 컨텍스트 향으로 사용되기에는 시스템적 한계가 존재. AI Agent 확산으 로 일부 에이전트 루프에서 반복적인 Decode 호출과 메모리 접근 지연시 간의 중요성이 커질수록 WSE의 활용처는 확대될 수 있음. 다만 WSE가 AI 인프라 시장 전반으로 유의미하게 확산되기 위해서는 외부 메모리·시스템 I/O 병목 완화와 소프트웨어 생태계 확장이 필요하다고 판단.",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlgglgxikmlckmgcgxegcg.pdf",
+     "pages": "9"
+    }
+   ]
+  }
+ },
+ "detailNote": null,
+ "reportPdfs": [
+  {
+   "file": "CBRS-report1.pdf",
+   "broker": "유진투자증권",
+   "analyst": "박재환",
+   "date": "2026-06-24",
+   "title": "[CEREBRAS SYSTEMS INC (NAS:CBRS)] 13 GPU 킬러 (X), Decode 킬러 (O)",
+   "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlgglgxikmlckmgcgxegcg.pdf",
+   "pages": "9"
+  }
+ ],
+ "cnbc": [
+  {
+   "title": "Cerebras stock soars 17% on Nvidia AI inference partnership",
+   "url": "https://www.cnbc.com/2026/12/01/cerebras-stock-nvidia-partnership.html",
+   "date": "2026-12-01",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Cerebras surges after beating on revenue and announcing Microsoft deal",
+   "url": "https://www.cnbc.com/2026/11/12/cerebras-systems-cbrs-q3-earnings-report-2026.html",
+   "date": "2026-11-12",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Oracle integrates ChatGPT, Codex into apps and expands cloud chip lineup",
+   "url": "https://www.cnbc.com/2026/10/27/oracle-openai-chatgpt-codex-google-tpus.html",
+   "date": "2026-10-27",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "I warned against buying this AI chip stock. Now I think it could nearly double",
+   "url": "https://www.cnbc.com/2026/10/23/investor-paul-meeks-buying-cerebras-cbrs.html",
+   "date": "2026-10-23",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Cerebras CEO Andrew Feldman on data centers: 'We are behind schedule' on builds",
+   "url": "https://www.cnbc.com/video/2026/11/13/cerebras-ceo-andrew-feldman-on-data-centers-we-are-behind-schedule-on-builds.html",
+   "date": "2026-11-13",
+   "publisher": "CNBC",
+   "kind": "video"
+  },
+  {
+   "title": "'Fast Money' traders react to Cerebras shares taking off on earnings",
+   "url": "https://www.cnbc.com/video/2026/11/12/fast-money-traders-react-to-cerebras-shares-taking-off-on-earnings.html",
+   "date": "2026-11-12",
+   "publisher": "CNBC",
+   "kind": "video"
+  },
+  {
+   "title": "Cerebras jumps double digits on revenue beat, issues strong guidance",
+   "url": "https://www.cnbc.com/video/2026/11/12/cerebras-jumps-double-digits-on-revenue-beat-issues-strong-guidance.html",
+   "date": "2026-11-12",
+   "publisher": "CNBC",
+   "kind": "video"
+  },
+  {
+   "title": "This AI chip stock is struggling. Paul Meeks thinks it's an opportunity to buy",
+   "url": "https://www.cnbc.com/video/2026/10/23/this-ai-chip-stock-is-struggling-paul-meeks-thinks-its-an-opportunity-to-buy.html",
+   "date": "2026-10-23",
+   "publisher": "CNBC",
+   "kind": "video"
+  }
+ ],
+ "kis": {
+  "ticker": "CBRS",
+  "fetchedAt": "2026-12-02",
+  "source": "한국투자증권 Open API",
+  "per": 40.96,
+  "pbr": 3.07,
+  "eps": 2.82,
+  "bps": 37.65,
+  "shares": 160084170,
+  "marketCapM": 18477,
+  "high52": 386.34,
+  "high52Date": "2026-05-14",
+  "low52": 77.8411,
+  "low52Date": "2026-11-05",
+  "last": 115.42,
+  "prevClose": 99.56,
+  "nameKo": "세레브라스 시스템스",
+  "nameEn": "CEREBRAS SYSTEMS INC",
+  "listedOn": "2026-05-14",
+  "exchange": "나스닥",
+  "listedShares": 160084170
+ },
+ "estimates": {
+  "ticker": "CBRS",
+  "url": "https://finance.yahoo.com/quote/CBRS/analysis/",
+  "fetchedAt": "2026-12-02",
+  "source": "Yahoo Finance",
+  "periods": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "eps": 0.07,
+    "epsLow": -0.06,
+    "epsHigh": 0.22,
+    "epsYearAgo": null,
+    "epsAnalysts": 8,
+    "epsGrowth": null,
+    "epsCur": "USD",
+    "rev": 320491460,
+    "revAnalysts": 8,
+    "revYearAgo": null,
+    "revGrowth": null,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "eps": 0.12,
+    "epsLow": 0.04,
+    "epsHigh": 0.4,
+    "epsYearAgo": -0.04,
+    "epsAnalysts": 8,
+    "epsGrowth": 397.6,
+    "epsCur": "USD",
+    "rev": 407624500,
+    "revAnalysts": 6,
+    "revYearAgo": 191348000,
+    "revGrowth": 113,
+    "revCur": "USD"
+   },
+   {
+    "period": "0y",
+    "endDate": "2026-12-31",
+    "eps": 0.29,
+    "epsLow": 0.11,
+    "epsHigh": 0.47,
+    "epsYearAgo": null,
+    "epsAnalysts": 5,
+    "epsGrowth": null,
+    "epsCur": "USD",
+    "rev": 952526750,
+    "revAnalysts": 9,
+    "revYearAgo": null,
+    "revGrowth": null,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1y",
+    "endDate": "2027-12-31",
+    "eps": 1.86,
+    "epsLow": 1.04,
+    "epsHigh": 2.83,
+    "epsYearAgo": 0.29,
+    "epsAnalysts": 10,
+    "epsGrowth": "n/m",
+    "epsCur": "USD",
+    "rev": 2995067320,
+    "revAnalysts": 10,
+    "revYearAgo": 952526750,
+    "revGrowth": 214.4,
+    "revCur": "USD"
+   }
+  ],
+  "changes": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "cur": "USD",
+    "now": 0.07,
+    "d7": 0,
+    "d30": 130.3,
+    "d90": 130.3,
+    "ago90": -0.23,
+    "up7": 1,
+    "up30": 1,
+    "down7": 0,
+    "down30": 0
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "cur": "USD",
+    "now": 0.12,
+    "d7": 0,
+    "d30": 253.7,
+    "d90": 253.7,
+    "ago90": -0.08,
+    "up7": 8,
+    "up30": 9,
+    "down7": 0,
+    "down30": 0
+   },
+   {
+    "period": "0y",
+    "endDate": "2026-12-31",
+    "cur": "USD",
+    "now": 0.29,
+    "d7": 0,
+    "d30": 161.5,
+    "d90": 161.5,
+    "ago90": -0.47,
+    "up7": 1,
+    "up30": 1,
+    "down7": 0,
+    "down30": 0
+   },
+   {
+    "period": "+1y",
+    "endDate": "2027-12-31",
+    "cur": "USD",
+    "now": 1.86,
+    "d7": -0.1,
+    "d30": 45.8,
+    "d90": 45.8,
+    "ago90": 1.27,
+    "up7": 1,
+    "up30": 1,
+    "down7": 0,
+    "down30": 0
+   }
+  ],
+  "surprises": [
+   {
+    "quarter": "2026-09-30",
+    "actual": 0.12,
+    "estimate": -0.14,
+    "surprisePct": 187,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-06-30",
+    "actual": -0.05,
+    "estimate": -0.18,
+    "surprisePct": 74.6,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-03-31",
+    "actual": -0.04,
+    "estimate": -0.15,
+    "surprisePct": 74,
+    "cur": "USD"
+   }
+  ],
+  "beats": 3,
+  "ratings": {
+   "upgrades": 1,
+   "downgrades": 0,
+   "initiations": 0,
+   "ptRaised": 0,
+   "ptLowered": 7,
+   "total": 11,
+   "recent": [
+    {
+     "date": "2026-11-23",
+     "firm": "Freedom Capital Markets",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Maintains",
+     "pt": 209,
+     "ptPrior": 209
+    },
+    {
+     "date": "2026-11-23",
+     "firm": "Rosenblatt",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Maintains",
+     "pt": 170,
+     "ptPrior": 170
+    },
+    {
+     "date": "2026-11-13",
+     "firm": "Mizuho",
+     "action": "main",
+     "from": "Outperform",
+     "to": "Outperform",
+     "ptAction": "Lowers",
+     "pt": 240,
+     "ptPrior": 300
+    },
+    {
+     "date": "2026-11-13",
+     "firm": "UBS",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Lowers",
+     "pt": 155,
+     "ptPrior": 250
+    },
+    {
+     "date": "2026-11-13",
+     "firm": "Needham",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Lowers",
+     "pt": 200,
+     "ptPrior": 300
+    },
+    {
+     "date": "2026-11-09",
+     "firm": "Morgan Stanley",
+     "action": "main",
+     "from": "Overweight",
+     "to": "Overweight",
+     "ptAction": "Lowers",
+     "pt": 178,
+     "ptPrior": 279
+    },
+    {
+     "date": "2026-11-09",
+     "firm": "Wedbush",
+     "action": "main",
+     "from": "Outperform",
+     "to": "Outperform",
+     "ptAction": "Lowers",
+     "pt": 190,
+     "ptPrior": 290
+    },
+    {
+     "date": "2026-11-02",
+     "firm": "UBS",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Lowers",
+     "pt": 250,
+     "ptPrior": 330
+    },
+    {
+     "date": "2026-10-19",
+     "firm": "TD Cowen",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Lowers",
+     "pt": 175,
+     "ptPrior": 275
+    },
+    {
+     "date": "2026-10-02",
+     "firm": "Freedom Capital Markets",
+     "action": "up",
+     "from": "Hold",
+     "to": "Buy",
+     "ptAction": "Maintains",
+     "pt": 209,
+     "ptPrior": 209
+    }
+   ]
+  },
+  "nextEarnings": {
+   "date": "2027-03-18",
+   "upcoming": true,
+   "estimated": false
+  }
+ },
+ "chart": {
+  "lastBar": "2026-12-01",
+  "numbers": {
+   "price": 116.77,
+   "ma20": 95.77,
+   "ma50": 129.23,
+   "ma150": null,
+   "distMA50": -9.64,
+   "periodHigh": 386.34,
+   "pullbackFromHigh": -69.78,
+   "volRatio20": 2.38,
+   "dryUpRatio": 0.97
+  },
+  "last10": [
+   {
+    "d": "2026-11-17",
+    "o": 102.26,
+    "h": 106.77,
+    "l": 99.5,
+    "c": 104.18,
+    "v": 11737300,
+    "clsPos": 64,
+    "gapPct": 1.26
+   },
+   {
+    "d": "2026-11-18",
+    "o": 105.22,
+    "h": 105.67,
+    "l": 93.23,
+    "c": 94.15,
+    "v": 12908900,
+    "clsPos": 7,
+    "gapPct": 1
+   },
+   {
+    "d": "2026-11-19",
+    "o": 95.12,
+    "h": 99.28,
+    "l": 86.28,
+    "c": 86.96,
+    "v": 11856300,
+    "clsPos": 5,
+    "gapPct": 1.03
+   },
+   {
+    "d": "2026-11-20",
+    "o": 84.47,
+    "h": 93.11,
+    "l": 82.28,
+    "c": 82.67,
+    "v": 22613800,
+    "clsPos": 4,
+    "gapPct": -2.86
+   },
+   {
+    "d": "2026-11-23",
+    "o": 95.24,
+    "h": 100.59,
+    "l": 92.68,
+    "c": 98.51,
+    "v": 15160100,
+    "clsPos": 74,
+    "gapPct": 15.21
+   },
+   {
+    "d": "2026-11-24",
+    "o": 95.66,
+    "h": 96.78,
+    "l": 86,
+    "c": 88.78,
+    "v": 10194400,
+    "clsPos": 26,
+    "gapPct": -2.89
+   },
+   {
+    "d": "2026-11-25",
+    "o": 83.9,
+    "h": 90.31,
+    "l": 80.86,
+    "c": 89.68,
+    "v": 9253300,
+    "clsPos": 93,
+    "gapPct": -5.5
+   },
+   {
+    "d": "2026-11-27",
+    "o": 94.68,
+    "h": 95.6,
+    "l": 88.35,
+    "c": 94.24,
+    "v": 5107400,
+    "clsPos": 81,
+    "gapPct": 5.58
+   },
+   {
+    "d": "2026-11-30",
+    "o": 95.5,
+    "h": 100.94,
+    "l": 94.69,
+    "c": 99.56,
+    "v": 10719300,
+    "clsPos": 78,
+    "gapPct": 1.34
+   },
+   {
+    "d": "2026-12-01",
+    "o": 115.49,
+    "h": 128.17,
+    "l": 112.21,
+    "c": 116.77,
+    "v": 33903961,
+    "clsPos": 29,
+    "gapPct": 16
+   }
+  ],
+  "png3m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/CBRS-3m.png",
+  "png6m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/CBRS-6m.png"
+ },
+ "market": {
+  "verdict": "red",
+  "ko": "🔴 10일선이 20일선 아래 30일째(2026-10-19부터) — 새로 사지 않고, 들고 있는 것도 정리 검토",
+  "finraKo": "🟢 빚내서 산 주식(마진부채)이 1년 전보다 +22.4% — 정상 범위",
+  "finraLevel": "normal"
+ },
+ "nDeep": {
+  "nVerdict": "충족",
+  "headline": "고속 추론 클라우드가 매출의 3분의 2로 커지며 이익의 질을 끌어올리는 단계",
+  "researchedOn": "2026-11-14"
+ }
+}

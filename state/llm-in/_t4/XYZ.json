@@ -1,0 +1,196 @@
+{
+ "ticker": "XYZ",
+ "news": [
+  {
+   "title": "MSTR vs. XYZ: Which Bitcoin-Linked Stock Is the Better Investment Now?",
+   "url": "https://www.nasdaq.com/articles/mstr-vs-xyz-which-bitcoin-linked-stock-better-investment-now",
+   "date": "2026-11-30",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Wall Street Analysts Think Block (XYZ) Could Surge 27.81%: Read This Before Placing a Bet",
+   "url": "https://www.nasdaq.com/articles/wall-street-analysts-think-block-xyz-could-surge-2781-read-placing-bet",
+   "date": "2026-11-18",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Block To Raise $2.87 Billion Via Debt To Fund Refinance, Growth and Buyback",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/block-raise-2-87-billion-104912442.html",
+   "date": "2026-12-01",
+   "publisher": "Benzinga",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Guggenheim Initiates Block at Buy With $95 Price Target",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/guggenheim-initiates-block-buy-95-103427232.html",
+   "date": "2026-12-01",
+   "publisher": "MT Newswires",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Block Prices $2 Billion Senior Notes Offering, $870 Million Convertible Notes Sale",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/block-prices-2-billion-senior-084544962.html",
+   "date": "2026-12-01",
+   "publisher": "MT Newswires",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Block, Inc. Announces Pricing of $870.0 Million Convertible Notes Offering",
+   "url": "https://finance.yahoo.com/markets/options/articles/block-inc-announces-pricing-870-073800279.html",
+   "date": "2026-12-01",
+   "publisher": "Business Wire",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Block, Inc. Announces Pricing of $2.0 Billion Offering of Senior Notes",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/block-inc-announces-pricing-2-073600788.html",
+   "date": "2026-12-01",
+   "publisher": "Business Wire",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Fitch upgrades Block to ’BBB’ on stronger earnings and lower leverage",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/fitch-upgrades-block-bbb-stronger-163908882.html",
+   "date": "2026-11-30",
+   "publisher": "Investing.com",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Block to Offer $2.87 Billion Notes in Private Placements",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/block-offer-2-87-billion-125206079.html",
+   "date": "2026-11-30",
+   "publisher": "MT Newswires",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Block, Inc. Announces $870.0 Million Convertible Notes Offering",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/block-inc-announces-870-0-120600202.html",
+   "date": "2026-11-30",
+   "publisher": "Business Wire",
+   "via": "Yahoo"
+  }
+ ],
+ "filings": [
+  {
+   "form": "8-K",
+   "filingDate": "2026-11-27",
+   "reportDate": "2026-11-27",
+   "items": [
+    "8.01"
+   ],
+   "itemsKo": [
+    "기타 중요사건"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1512673/000119312526480257/d66844d8k.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-11-03",
+   "reportDate": "2026-11-03",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1512673/000162828026069513/xyz-20261103.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-11-02",
+   "reportDate": "2026-10-28",
+   "items": [
+    "5.03",
+    "9.01"
+   ],
+   "itemsKo": [
+    "5.03",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1512673/000119312526443728/d180541d8k.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-08-05",
+   "reportDate": "2026-08-05",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1512673/000119312526335117/d91486d8k.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-06-18",
+   "reportDate": "2026-06-16",
+   "items": [
+    "5.07"
+   ],
+   "itemsKo": [
+    "주주총회 표결"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1512673/000119312526275869/d55271d8k.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-06-05",
+   "reportDate": "2026-06-05",
+   "items": [
+    "5.02"
+   ],
+   "itemsKo": [
+    "임원 변동"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1512673/000119312526259540/d140803d8k.htm",
+   "description": "8-K"
+  }
+ ],
+ "financials": null,
+ "krReports": null,
+ "site": {
+  "targetStatus": false,
+  "saleCy": 8.28,
+  "saleNy": 11.5,
+  "epsCy": 75.16,
+  "epsNy": 29.7,
+  "cyTrend": 2.53,
+  "nyTrend": 3.28,
+  "newHigh52": false,
+  "bbCenterBrk5d": false,
+  "fs": {
+   "sale": [
+    9.3,
+    4.94,
+    3.65
+   ],
+   "ni": [
+    -83.56,
+    -262.57,
+    -94.05
+   ],
+   "opm": [
+    6.75,
+    -2.84,
+    7.76
+   ],
+   "updated": "2026-09-08 08:50:31"
+  }
+ }
+}

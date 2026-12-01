@@ -1,0 +1,182 @@
+{
+ "ticker": "SNOW",
+ "news": [
+  {
+   "title": "Exploring Analyst Estimates for Snowflake (SNOW) Q3 Earnings, Beyond Revenue and EPS",
+   "url": "https://www.nasdaq.com/articles/exploring-analyst-estimates-snowflake-snow-q3-earnings-beyond-revenue-and-eps",
+   "date": "2026-11-26",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Snowflake Inc. (SNOW) Declines More Than Market: Some Information for Investors",
+   "url": "https://www.nasdaq.com/articles/snowflake-inc-snow-declines-more-market-some-information-investors",
+   "date": "2026-11-25",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Snowflake Inc. (SNOW) Falls More Steeply Than Broader Market: What Investors Need to Know",
+   "url": "https://www.nasdaq.com/articles/snowflake-inc-snow-falls-more-steeply-broader-market-what-investors-need-know",
+   "date": "2026-11-16",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst",
+   "url": "https://finance.yahoo.com/technology/ai/articles/ai-rollup-startup-aries-global-080000390.html",
+   "date": "2026-12-01",
+   "publisher": "TechCrunch",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Palantir Stock Has Become Expensive for a Reason. Here’s My Price Target",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/palantir-stock-become-expensive-reason-153307349.html",
+   "date": "2026-11-30",
+   "publisher": "24/7 Wall St.",
+   "via": "Yahoo"
+  },
+  {
+   "title": "George Soros, Cathie Wood and 2 Other Famous Investors Own Snowflake. Here’s Who Sold Recently",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/george-soros-cathie-wood-2-143833541.html",
+   "date": "2026-11-30",
+   "publisher": "TIKR",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Cloud Data Strategy, AI Agents and the Modern CFO",
+   "url": "https://finance.yahoo.com/m/9ce25624-0312-34c8-bb6b-3a903c020b3e/cloud-data-strategy%2C-ai.html",
+   "date": "2026-11-30",
+   "publisher": "The Wall Street Journal",
+   "via": "Yahoo"
+  }
+ ],
+ "filings": [
+  {
+   "form": "8-K",
+   "filingDate": "2026-10-02",
+   "reportDate": "2026-09-28",
+   "items": [
+    "1.01",
+    "2.03",
+    "3.02",
+    "8.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "중요 계약 체결",
+    "2.03",
+    "3.02",
+    "기타 중요사건",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1640147/000164014726000043/snow-20260928.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-09-02",
+   "reportDate": "2026-09-02",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1640147/000164014726000033/snow-20260902.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-07-16",
+   "reportDate": "2026-07-15",
+   "items": [
+    "5.02"
+   ],
+   "itemsKo": [
+    "임원 변동"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1640147/000162828026048373/snow-20260715.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-06-30",
+   "reportDate": "2026-06-29",
+   "items": [
+    "5.07"
+   ],
+   "itemsKo": [
+    "주주총회 표결"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1640147/000164014726000032/snow-20260629.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-05-27",
+   "reportDate": "2026-05-27",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1640147/000164014726000027/snow-20260527.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-03-31",
+   "reportDate": "2026-03-31",
+   "items": [
+    "7.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "Reg FD 공시",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1640147/000164014726000013/snow-20260331.htm",
+   "description": "8-K"
+  }
+ ],
+ "financials": null,
+ "krReports": null,
+ "site": {
+  "targetStatus": false,
+  "saleCy": 35.01,
+  "saleNy": 29.47,
+  "epsCy": 78.05,
+  "epsNy": 38.83,
+  "cyTrend": 0.09,
+  "nyTrend": 2.07,
+  "newHigh52": false,
+  "bbCenterBrk5d": true,
+  "fs": {
+   "sale": [
+    33.48,
+    30.12,
+    28.75
+   ],
+   "ni": [
+    "적자축소",
+    "적자축소",
+    "적자축소"
+   ],
+   "opm": [
+    -23.45,
+    -24.78,
+    -27.16
+   ],
+   "updated": "2026-09-09 06:58:43"
+  }
+ }
+}

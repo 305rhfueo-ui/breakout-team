@@ -1,0 +1,865 @@
+{
+ "ticker": "AVGO",
+ "date": "2026-12-02",
+ "session": "2026-12-01",
+ "source": "list",
+ "plan": {
+  "ticker": "AVGO",
+  "name": "브로드컴",
+  "sector": "Technology",
+  "industry": "Semiconductors",
+  "price": 341.8599853515625,
+  "grade": "C",
+  "state": "pre",
+  "pivot": 380.84,
+  "stop": 361.84,
+  "distToPivotPct": -10.24,
+  "distToPivotAdr": -1.84,
+  "riskPerSharePct": 4.99,
+  "adrPct": 5.56,
+  "extensionAdr": 0.94,
+  "breakDate": null,
+  "metrics": {
+   "baseBars": 40,
+   "baseWeeks": 8,
+   "depthPct": 27,
+   "priorMovePct": 13.4,
+   "higherLows": 0,
+   "contraction": 1.15,
+   "closeRange10Adr": 2.8,
+   "surf10": 0.94,
+   "surf20": 0.82,
+   "slope20": -1.61,
+   "baseLow": 278,
+   "lastSwingLow": 278
+  },
+  "reasons": [
+   "✗ 선행 상승 +13%",
+   "베이스 8주",
+   "✗ 깊이 27%",
+   "✗ 저점 상승 0회",
+   "✗ 진폭 1.15배 · 10일 종가폭 2.8 ADR",
+   "10일선 +0.9 ADR · 20일선 +0.8 ADR",
+   "✗ 20일선 기울기 -1.61%"
+  ],
+  "earnings": null
+ },
+ "site": {
+  "rs": {
+   "m1": {
+    "v": 0.07718720294482856,
+    "pct": 82.7321911632101
+   },
+   "m3": {
+    "v": 0.024035720870564825,
+    "pct": 45.49143372407574
+   },
+   "m6": {
+    "v": -0.046071615725380786,
+    "pct": 27.09648331830478
+   }
+  },
+  "ret1m": 6.09,
+  "ret3m": -4.31,
+  "ret6m": -7.81,
+  "marketCap": "1491.00B",
+  "volx": 0.82,
+  "volSurgeWk": 0.8,
+  "high52": 69.3,
+  "newHigh52": false,
+  "adr": 5.56,
+  "div50": 0.91,
+  "div200": -6.69,
+  "targetStatus": false,
+  "saleCy": 65.88,
+  "saleNy": 64.89,
+  "epsCy": 70.88,
+  "epsNy": 65.84,
+  "cyTrend": -0.01,
+  "nyTrend": -0.37,
+  "est": {
+   "cyCur": 11.65404,
+   "cy30": 11.65565,
+   "nyCur": 19.32652,
+   "ny30": 19.39767
+  },
+  "fs": {
+   "sale": [
+    85.5,
+    47.87,
+    29.47
+   ],
+   "ni": [
+    216.14,
+    87.51,
+    33.55
+   ],
+   "opm": [
+    53.92,
+    48.62,
+    44.34
+   ],
+   "updated": "2026-09-08 05:47:24"
+  },
+  "qualifiedBy": [],
+  "top2Since": {
+   "m1": null,
+   "m3": null,
+   "m6": null
+  },
+  "top2Streak": {
+   "m1": 0,
+   "m3": 0,
+   "m6": 0
+  }
+ },
+ "eye": null,
+ "detail": {
+  "fetchedAt": "2026-12-02",
+  "nameKo": "브로드컴",
+  "nameEn": "BROADCOM INC",
+  "financials": {
+   "profitLabel": "영업이익",
+   "marginLabel": "영업이익률",
+   "unit": "USD",
+   "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001730168&type=10-Q",
+   "quarters": [
+    {
+     "periodEnd": "2026-08-02",
+     "derived": false,
+     "revenue": 29591000000,
+     "profit": 15955000000,
+     "netIncome": 13088000000,
+     "margin": 53.9,
+     "yoy": {
+      "revenue": 85.5,
+      "profit": 171,
+      "netIncome": 216.1,
+      "priorEnd": "2025-08-03"
+     }
+    },
+    {
+     "periodEnd": "2026-05-03",
+     "derived": false,
+     "revenue": 22187000000,
+     "profit": 10788000000,
+     "netIncome": 9310000000,
+     "margin": 48.6,
+     "yoy": {
+      "revenue": 47.9,
+      "profit": 85.1,
+      "netIncome": 87.5,
+      "priorEnd": "2025-05-04"
+     }
+    },
+    {
+     "periodEnd": "2026-02-01",
+     "derived": false,
+     "revenue": 19311000000,
+     "profit": 8563000000,
+     "netIncome": 7349000000,
+     "margin": 44.3,
+     "yoy": {
+      "revenue": 29.5,
+      "profit": 36.8,
+      "netIncome": 33.5,
+      "priorEnd": "2025-02-02"
+     }
+    },
+    {
+     "periodEnd": "2025-11-02",
+     "derived": true,
+     "revenue": 18015000000,
+     "profit": 7508000000,
+     "netIncome": 8518000000,
+     "margin": 41.7,
+     "yoy": {
+      "revenue": 28.2,
+      "profit": 62.3,
+      "netIncome": 97,
+      "priorEnd": "2024-11-03"
+     }
+    }
+   ]
+  },
+  "news": {
+   "items": [
+    {
+     "title": "Should You Buy Broadcom Stock Before Dec. 9? The Answer Might Surprise You.",
+     "url": "https://www.nasdaq.com/articles/should-you-buy-broadcom-stock-dec-9-answer-might-surprise-you",
+     "date": "2026-12-01",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "Should You Buy Broadcom Stock Before the End of 2026?",
+     "url": "https://www.nasdaq.com/articles/should-you-buy-broadcom-stock-end-2026",
+     "date": "2026-12-01",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "Does Broadcom's Debt Load Pose a Risk to the Stock's Outlook for FY27? (Revised)",
+     "url": "https://www.nasdaq.com/articles/does-broadcoms-debt-load-pose-risk-stocks-outlook-fy27-revised",
+     "date": "2026-12-01",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Broadcom Stock Has Bounced About 11% off Its November Closing Low. Here's What I Think of It Now.",
+     "url": "https://www.nasdaq.com/articles/broadcom-stock-has-bounced-about-11-its-november-closing-low-heres-what-i-think-it-now",
+     "date": "2026-12-01",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "Why Broadcom Stock Popped Today",
+     "url": "https://www.nasdaq.com/articles/why-broadcom-stock-popped-today",
+     "date": "2026-11-30",
+     "publisher": "The Motley Fool"
+    }
+   ]
+  },
+  "filings": [
+   {
+    "form": "8-K",
+    "filingDate": "2026-10-27",
+    "itemsKo": [
+     "2.03"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1730168/000119312526434271/d148323d8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-09-02",
+    "itemsKo": [
+     "실적 발표",
+     "기타 중요사건",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000076/avgo-20260902.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-07-06",
+    "itemsKo": [
+     "기타 중요사건"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1730168/000119312526295589/d84378d8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-06-18",
+    "itemsKo": [
+     "기타 중요사건",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1730168/000119312526275077/d149683d8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-06-11",
+    "itemsKo": [
+     "기타 중요사건",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1730168/000119312526266777/d152717d8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-06-03",
+    "itemsKo": [
+     "실적 발표",
+     "기타 중요사건",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000051/avgo-20260603.htm"
+   }
+  ],
+  "krReports": {
+   "total": 20,
+   "reports": [
+    {
+     "date": "2026-12-01",
+     "broker": "대신증권",
+     "analyst": "조재운",
+     "title": "[브로드컴 (NAS:AVGO)] [4Q26 Preview] 매출 규모보다 매출총이익률 73% 유지 여부가 관건, 투자의견 매수 유지",
+     "summary": "- 12월 10일 FY26 4분기 실적 발표, 매출보다 매출총이익률 73% 가이던스 유지 여부가 관건- 4분기 AI 반도체 217억 달러(+236%) 가이던스, FY26 AI 매출 580억 달러 부합 가능- 630억 달러 외부 금융·430억 달러 보증 부담 속 가이던스 부합 시 주가 반응 제한 전망",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmxeekzelkmqlegcgxegcg.pdf",
+     "pages": "5"
+    },
+    {
+     "date": "2026-11-23",
+     "broker": "한화증권",
+     "analyst": "신승윤",
+     "title": "[브로드컴 (NAS:AVGO)] ASIC칩과 네트워크가 만드는 미래",
+     "summary": "- 매출액 296억 달러(YoY +85.5%, 컨센서스 295억 달러), 조정 EPS 3.32달러(YoY +96.4%, 컨센서스 3.23달러)- 사업부별 매출액: 반도체 솔루션 매출 208.4억 달러(YoY +127.4%) 중 AI 반도체 167억 달러(YoY +221.2%),  인프라 소프트웨어 87.5억 달러(YoY +29.0%)- FY 4Q26 가이던스: 매출 348억 달러 중 AI 반도체 매출 217억 달러. 조정 영업이익률 66%",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmzimgkzkxlgkkgcgxegcg.pdf",
+     "pages": "1"
+    },
+    {
+     "date": "2026-10-27",
+     "broker": "대신증권",
+     "analyst": "조재운",
+     "title": "[브로드컴 (NAS:AVGO)] [Issue & News] 앤트로픽용 XPU를 구매할 SPV가 630억 달러 조달 - 목적 미공시였던 대형 차입의 용도 확인",
+     "summary": "- BofA·블랙스톤·씨티·모건스탠리, 앤트로픽용 XPU 구매에 630억달러 파이낸싱 발표- 신설 SPV가 브로드컴 XPU·네트워킹 구매, 선순위·후순위로 분리 조달- 목적 미공시였던 600~700억 차입 보도, 앤트로픽向 용도로 확인",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmiczmeczzkiimgcgxegcg.pdf",
+     "pages": "4"
+    },
+    {
+     "date": "2026-10-08",
+     "broker": "대신증권",
+     "analyst": "조재운",
+     "title": "[브로드컴 (NAS:AVGO)] [Issue & News] OpenAI 맞춤 AI 칩 자금조달 500억 달러 추진 - 벤더파이낸싱 구조의 본격화",
+     "summary": "- 브로드컴, OpenAI 칩 구매자금 500억달러 조달 추진- 아폴로·블랙스톤 대출 참여, 오라클도 별도 자금조달 논의- 벤더파이낸싱 구조로 FY27 AI 가이던스 현실성 가늠 지표",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmekezkkqxllgzgcgxegcg.pdf",
+     "pages": "5"
+    },
+    {
+     "date": "2026-09-16",
+     "broker": "키움증권",
+     "analyst": "박유악",
+     "title": "[브로드컴 (NAS:AVGO)] AI 반도체, 고성장 가이던스 제시",
+     "summary": "- 3Q26FY 실적 기대치 소폭 상회, 4Q26FY 가이던스는 시장 컨센서스 소폭 하회- AI 반도체 매출액 가이던스(2026 $58B, 2027FY $115B, 2028 $230B) 제시- AI 산업을 둘러싼 매크로 환경의 불확실성 해소 필요하다고 판단",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlmzggqgczzigggcgxegcg.pdf",
+     "pages": "6"
+    },
+    {
+     "date": "2026-09-04",
+     "broker": "신한투자증권",
+     "analyst": "김형태, 송혜수",
+     "title": "[브로드컴 (NAS:AVGO)] AI 매출 성장 가속화",
+     "summary": "- 탑라인 성장 가속화. 반도체 매출 내 AI 비중 80%- FY3Q26 Review: 향후 2년 연속 AI 매출 2배 성장 가이던스 제시- 하이퍼스케일 고객사 6곳 확보, 100억달러 추가 자사주 매입 발표",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqllkqkzgekilemgcgxegcg.pdf",
+     "pages": "4"
+    },
+    {
+     "date": "2026-09-03",
+     "broker": "유진투자증권",
+     "analyst": "박재환",
+     "title": "[브로드컴 (NAS:AVGO)] 묻고 더블로 가 x2",
+     "summary": "- 브로드컴의 3분기 실적은 매출 296억달러(+86%yoy), GPM 75%, OPM 67.9%, EPS 3.32달러(+96%yoy)로 컨센을 상회. XPU, 네트워크 ASIC 출 하 확대로 AI 반도체 매출은 167억달러(+221%yoy)를 기록하며 성장세가 더욱 가속화. 다만 AI 매출 믹스 확대로 GPM은 전분기 대비 2.1%p 하락. 4분기 가이던스는 매출 348억달러(+93%yoy), AI 매출 217억달러 (+237%yoy)로 성장세 가속화를 제시하며 컨센을 상회했으나, 3분기와 마 찬가지로 AI 매출 믹스 확대로 GPM은 73%를 제시하여 컨센을 하회.- 6개 고객사 전반의 XPU 수요 강세로 AI 매출 가이던스는 F26 580억달러 (+188%yoy), F27 1,150억달러(+98%yoy)로 각각 상향조정. 이에 더해 F28 가이던스도 2,300억달러(+100%yoy)로 제시하며, AI 매출이 2년 연 속 두 배 이상 성장할 수 있다는 점이 매우 긍정적. 이는 브로드컴의 강력한 XPU 포트폴리오와 선제적인 공급망 확보 역량의 시너지 효과로 판단. 공급 망이 추가적으로 확보된다면 가이던스 상향 여지도 존재.- 구글 TPU의 멀티 벤더(브로드컴·미디어텍·마벨·AMD) 전략으로 인해 TPU 관련 경쟁 심화 우려가 부각. 다만 브로드컴은 구글이 2028년까지 최대 규 모 XPU 고객 지위를 유지할 것으로 언급. 또한 앤트로픽 향으로 2027년까 지 TPUv7·v8i를 누적 6GW(2026년 1GW+2027년 5GW), 2028년에는 10GW 규모의 XPU를 추가로 공급할 전망. 이는 우려에도 불구하고 절대 규모 측면에서 브로드컴이 TPU의 메인 벤더 지위를 유지할 것을 시사.",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqllkcmxzmqkekqgcgxegcg.pdf",
+     "pages": "6"
+    },
+    {
+     "date": "2026-09-02",
+     "broker": "대신증권",
+     "analyst": "조재운",
+     "title": "[브로드컴 (NAS:AVGO)] [26Q3 Review] 2년치 AI 숫자를 꺼냈다, 투자의견 매수 하향",
+     "summary": "- 매출 295.9억·AI 167억, 컨센서스 소폭 상회- FY27 AI 1,150억·FY28 2,300억 다년 목표 첫 제시- 4분기 매출총이익률 73%·설비투자 2.6배 확대",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqllimikezkmmilgcgxegcg.pdf",
+     "pages": "7"
+    }
+   ]
+  }
+ },
+ "detailNote": null,
+ "reportPdfs": [
+  {
+   "file": "AVGO-report1.pdf",
+   "broker": "대신증권",
+   "analyst": "조재운",
+   "date": "2026-12-01",
+   "title": "[브로드컴 (NAS:AVGO)] [4Q26 Preview] 매출 규모보다 매출총이익률 73% 유지 여부가 관건, 투자의견 매수 유지",
+   "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmxeekzelkmqlegcgxegcg.pdf",
+   "pages": "5"
+  },
+  {
+   "file": "AVGO-report2.pdf",
+   "broker": "한화증권",
+   "analyst": "신승윤",
+   "date": "2026-11-23",
+   "title": "[브로드컴 (NAS:AVGO)] ASIC칩과 네트워크가 만드는 미래",
+   "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmzimgkzkxlgkkgcgxegcg.pdf",
+   "pages": "1"
+  }
+ ],
+ "cnbc": [
+  {
+   "title": "Tom Lee is buying the tech dip, says Nvidia CEO scandal not a thesis changer",
+   "url": "https://www.cnbc.com/2026/11/12/tom-lee-tech-dip-nvidia.html",
+   "date": "2026-11-12",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Nerves around Nvidia as investors await outcome of Board's crisis CEO meeting",
+   "url": "https://www.cnbc.com/2026/11/12/nvidia-boards-crisis-meeting.html",
+   "date": "2026-11-12",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Nvidia stock closes down over 4% after CEO Jensen Huang announces resignation",
+   "url": "https://www.cnbc.com/2026/11/12/nvidia-nvda-jensen-huang-second-affair.html",
+   "date": "2026-11-12",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Bernstein's Stacy Rasgon on why Broadcom is looking attractive",
+   "url": "https://www.cnbc.com/video/2026/11/30/bernsteins-stacy-rasgon-on-why-broadcom-is-looking-attractive.html",
+   "date": "2026-11-30",
+   "publisher": "CNBC",
+   "kind": "video"
+  },
+  {
+   "title": "Short-term earnings will be good from the chipmakers, says Trivariate's Adam Parker",
+   "url": "https://www.cnbc.com/video/2026/11/24/short-term-earnings-will-be-good-from-the-chipmakers-says-trivariates-adam-parker.html",
+   "date": "2026-11-24",
+   "publisher": "CNBC",
+   "kind": "video"
+  },
+  {
+   "title": "AI bulls should bet on semiconductors, look to hyperscalers for safer bets",
+   "url": "https://www.cnbc.com/video/2026/11/24/ai-bulls-should-bet-on-semiconductors-look-to-hyperscalers-for-safer-bets-d-a-davidson-co.html",
+   "date": "2026-11-24",
+   "publisher": "CNBC",
+   "kind": "video"
+  },
+  {
+   "title": "Cramer's Stop Trading: Broadcom",
+   "url": "https://www.cnbc.com/video/2026/11/13/cramers-stop-trading-broadcom.html",
+   "date": "2026-11-13",
+   "publisher": "CNBC",
+   "kind": "video"
+  },
+  {
+   "title": "Nvidia's stock may look cheaper now, but many unknowns remain: CIO",
+   "url": "https://www.cnbc.com/video/2026/11/13/nvidias-stock-may-look-cheaper-now-but-many-unknowns-remain-cio.html",
+   "date": "2026-11-13",
+   "publisher": "CNBC",
+   "kind": "video"
+  }
+ ],
+ "kis": {
+  "ticker": "AVGO",
+  "fetchedAt": "2026-12-02",
+  "source": "한국투자증권 Open API",
+  "per": 43.23,
+  "pbr": 16.22,
+  "eps": 7.83,
+  "bps": 20.88,
+  "shares": 4773630000,
+  "marketCapM": 1616666,
+  "high52": 493.3194,
+  "high52Date": "2026-06-03",
+  "low52": 278,
+  "low52Date": "2026-11-25",
+  "last": 338.666,
+  "prevClose": 324.3,
+  "nameKo": "브로드컴",
+  "nameEn": "BROADCOM INC",
+  "listedOn": null,
+  "exchange": "나스닥",
+  "listedShares": 4773630000
+ },
+ "estimates": {
+  "ticker": "AVGO",
+  "url": "https://finance.yahoo.com/quote/AVGO/analysis/",
+  "fetchedAt": "2026-12-02",
+  "source": "Yahoo Finance",
+  "periods": [
+   {
+    "period": "0q",
+    "endDate": "2026-10-31",
+    "eps": 3.83,
+    "epsLow": 3.53,
+    "epsHigh": 3.92,
+    "epsYearAgo": 1.95,
+    "epsAnalysts": 40,
+    "epsGrowth": 96.4,
+    "epsCur": "USD",
+    "rev": 34906205760,
+    "revAnalysts": 38,
+    "revYearAgo": 18015000000,
+    "revGrowth": 93.8,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-01-31",
+    "eps": 4.1,
+    "epsLow": 3.7,
+    "epsHigh": 4.3,
+    "epsYearAgo": 2.05,
+    "epsAnalysts": 36,
+    "epsGrowth": 99.8,
+    "epsCur": "USD",
+    "rev": 36990307000,
+    "revAnalysts": 33,
+    "revYearAgo": 19311000000,
+    "revGrowth": 91.6,
+    "revCur": "USD"
+   },
+   {
+    "period": "0y",
+    "endDate": "2026-10-31",
+    "eps": 11.65,
+    "epsLow": 11.35,
+    "epsHigh": 12.38,
+    "epsYearAgo": 6.82,
+    "epsAnalysts": 50,
+    "epsGrowth": 70.9,
+    "epsCur": "USD",
+    "rev": 105978113790,
+    "revAnalysts": 44,
+    "revYearAgo": 63887000000,
+    "revGrowth": 65.9,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1y",
+    "endDate": "2027-10-31",
+    "eps": 19.31,
+    "epsLow": 17.47,
+    "epsHigh": 22.44,
+    "epsYearAgo": 11.65,
+    "epsAnalysts": 50,
+    "epsGrowth": 65.7,
+    "epsCur": "USD",
+    "rev": 174533940280,
+    "revAnalysts": 49,
+    "revYearAgo": 105978113790,
+    "revGrowth": 64.7,
+    "revCur": "USD"
+   }
+  ],
+  "changes": [
+   {
+    "period": "0q",
+    "endDate": "2026-10-31",
+    "cur": "USD",
+    "now": 3.83,
+    "d7": 0,
+    "d30": 0,
+    "d90": -1.2,
+    "ago90": 3.88,
+    "up7": 0,
+    "up30": 2,
+    "down7": 0,
+    "down30": 0
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-01-31",
+    "cur": "USD",
+    "now": 4.1,
+    "d7": 0,
+    "d30": 0.3,
+    "d90": -0.9,
+    "ago90": 4.13,
+    "up7": 0,
+    "up30": 1,
+    "down7": 0,
+    "down30": 0
+   },
+   {
+    "period": "0y",
+    "endDate": "2026-10-31",
+    "cur": "USD",
+    "now": 11.65,
+    "d7": 0,
+    "d30": 0,
+    "d90": 0.3,
+    "ago90": 11.62,
+    "up7": 0,
+    "up30": 1,
+    "down7": 0,
+    "down30": 0
+   },
+   {
+    "period": "+1y",
+    "endDate": "2027-10-31",
+    "cur": "USD",
+    "now": 19.31,
+    "d7": -0.2,
+    "d30": -0.5,
+    "d90": -1.2,
+    "ago90": 19.54,
+    "up7": 0,
+    "up30": 2,
+    "down7": 0,
+    "down30": 0
+   }
+  ],
+  "surprises": [
+   {
+    "quarter": "2026-07-31",
+    "actual": 3.32,
+    "estimate": 3.24,
+    "surprisePct": 2.5,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-04-30",
+    "actual": 2.44,
+    "estimate": 2.4,
+    "surprisePct": 1.7,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-01-31",
+    "actual": 2.05,
+    "estimate": 2.02,
+    "surprisePct": 1.3,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2025-10-31",
+    "actual": 1.95,
+    "estimate": 1.87,
+    "surprisePct": 4.4,
+    "cur": "USD"
+   }
+  ],
+  "beats": 4,
+  "ratings": {
+   "upgrades": 2,
+   "downgrades": 1,
+   "initiations": 2,
+   "ptRaised": 7,
+   "ptLowered": 5,
+   "total": 19,
+   "recent": [
+    {
+     "date": "2026-11-13",
+     "firm": "Rothschild & Co",
+     "action": "down",
+     "from": "Buy",
+     "to": "Neutral",
+     "ptAction": "Lowers",
+     "pt": 398,
+     "ptPrior": 595
+    },
+    {
+     "date": "2026-10-27",
+     "firm": "Rosenblatt",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Maintains",
+     "pt": 600,
+     "ptPrior": 600
+    },
+    {
+     "date": "2026-10-27",
+     "firm": "DA Davidson",
+     "action": "up",
+     "from": "Neutral",
+     "to": "Buy",
+     "ptAction": "Raises",
+     "pt": 400,
+     "ptPrior": 350
+    },
+    {
+     "date": "2026-10-22",
+     "firm": "Tigress Financial",
+     "action": "init",
+     "from": null,
+     "to": "Buy",
+     "ptAction": "Announces",
+     "pt": 600,
+     "ptPrior": null
+    },
+    {
+     "date": "2026-09-10",
+     "firm": "Piper Sandler",
+     "action": "init",
+     "from": null,
+     "to": "Overweight",
+     "ptAction": "Announces",
+     "pt": 460,
+     "ptPrior": null
+    },
+    {
+     "date": "2026-09-04",
+     "firm": "Citigroup",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Raises",
+     "pt": 515,
+     "ptPrior": 500
+    },
+    {
+     "date": "2026-09-04",
+     "firm": "DA Davidson",
+     "action": "main",
+     "from": "Neutral",
+     "to": "Neutral",
+     "ptAction": "Lowers",
+     "pt": 350,
+     "ptPrior": 400
+    },
+    {
+     "date": "2026-09-03",
+     "firm": "Macquarie",
+     "action": "up",
+     "from": "Neutral",
+     "to": "Outperform",
+     "ptAction": "Announces",
+     "pt": 490,
+     "ptPrior": null
+    },
+    {
+     "date": "2026-09-03",
+     "firm": "Raymond James",
+     "action": "main",
+     "from": "Outperform",
+     "to": "Outperform",
+     "ptAction": "Raises",
+     "pt": 475,
+     "ptPrior": 450
+    },
+    {
+     "date": "2026-09-03",
+     "firm": "Evercore ISI Group",
+     "action": "main",
+     "from": "Outperform",
+     "to": "Outperform",
+     "ptAction": "Lowers",
+     "pt": 578,
+     "ptPrior": 582
+    }
+   ]
+  },
+  "nextEarnings": {
+   "date": "2026-12-09",
+   "upcoming": true,
+   "estimated": false
+  }
+ },
+ "chart": {
+  "lastBar": "2026-12-01",
+  "numbers": {
+   "price": 341.86,
+   "ma20": 326.25,
+   "ma50": 338.77,
+   "ma150": 374.74,
+   "distMA50": 0.91,
+   "periodHigh": 495,
+   "pullbackFromHigh": -30.94,
+   "volRatio20": 0.78,
+   "dryUpRatio": 0.88
+  },
+  "last10": [
+   {
+    "d": "2026-11-17",
+    "o": 335.59,
+    "h": 344,
+    "l": 330.13,
+    "c": 341.6,
+    "v": 26184000,
+    "clsPos": 83,
+    "gapPct": 0.66
+   },
+   {
+    "d": "2026-11-18",
+    "o": 348.71,
+    "h": 357.34,
+    "l": 340.74,
+    "c": 354.05,
+    "v": 26113300,
+    "clsPos": 80,
+    "gapPct": 2.08
+   },
+   {
+    "d": "2026-11-19",
+    "o": 362.94,
+    "h": 369.26,
+    "l": 345,
+    "c": 346.65,
+    "v": 26075600,
+    "clsPos": 7,
+    "gapPct": 2.51
+   },
+   {
+    "d": "2026-11-20",
+    "o": 343.01,
+    "h": 343.01,
+    "l": 301.02,
+    "c": 304.41,
+    "v": 60112600,
+    "clsPos": 8,
+    "gapPct": -1.05
+   },
+   {
+    "d": "2026-11-23",
+    "o": 320.86,
+    "h": 324.46,
+    "l": 304.56,
+    "c": 313.55,
+    "v": 41104900,
+    "clsPos": 45,
+    "gapPct": 5.4
+   },
+   {
+    "d": "2026-11-24",
+    "o": 301.29,
+    "h": 309.18,
+    "l": 297.8,
+    "c": 301.08,
+    "v": 31269900,
+    "clsPos": 29,
+    "gapPct": -3.91
+   },
+   {
+    "d": "2026-11-25",
+    "o": 286.98,
+    "h": 301.27,
+    "l": 278,
+    "c": 300.86,
+    "v": 34349500,
+    "clsPos": 98,
+    "gapPct": -4.68
+   },
+   {
+    "d": "2026-11-27",
+    "o": 305.21,
+    "h": 313.13,
+    "l": 304.75,
+    "c": 312.34,
+    "v": 17092000,
+    "clsPos": 91,
+    "gapPct": 1.45
+   },
+   {
+    "d": "2026-11-30",
+    "o": 323.03,
+    "h": 329.82,
+    "l": 318.8,
+    "c": 324.3,
+    "v": 35686800,
+    "clsPos": 50,
+    "gapPct": 3.42
+   },
+   {
+    "d": "2026-12-01",
+    "o": 333,
+    "h": 346.06,
+    "l": 330,
+    "c": 341.86,
+    "v": 25392792,
+    "clsPos": 74,
+    "gapPct": 2.68
+   }
+  ],
+  "png3m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/AVGO-3m.png",
+  "png6m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/AVGO-6m.png"
+ },
+ "market": {
+  "verdict": "red",
+  "ko": "🔴 10일선이 20일선 아래 30일째(2026-10-19부터) — 새로 사지 않고, 들고 있는 것도 정리 검토",
+  "finraKo": "🟢 빚내서 산 주식(마진부채)이 1년 전보다 +22.4% — 정상 범위",
+  "finraLevel": "normal"
+ },
+ "nDeep": {
+  "nVerdict": "충족",
+  "headline": "맞춤형 AI 칩과 AI 네트워킹이 분기 매출 86% 증가를 끌고 있는 이익 기여 단계",
+  "researchedOn": "2026-11-13"
+ }
+}

@@ -1,0 +1,843 @@
+{
+ "ticker": "APH",
+ "date": "2026-12-02",
+ "session": "2026-12-01",
+ "source": "list",
+ "plan": {
+  "ticker": "APH",
+  "name": "암페놀",
+  "sector": "Technology",
+  "industry": "Electronic Components",
+  "price": 83.80999755859375,
+  "grade": "C",
+  "state": "pre",
+  "pivot": 89.93,
+  "stop": 85.4,
+  "distToPivotPct": -6.81,
+  "distToPivotAdr": -1.26,
+  "riskPerSharePct": 5.04,
+  "adrPct": 5.41,
+  "extensionAdr": 1.72,
+  "breakDate": null,
+  "metrics": {
+   "baseBars": 40,
+   "baseWeeks": 8,
+   "depthPct": 24.6,
+   "priorMovePct": 28.8,
+   "higherLows": 0,
+   "contraction": 0.83,
+   "closeRange10Adr": 3.1,
+   "surf10": 1.72,
+   "surf20": 1.47,
+   "slope20": -1,
+   "baseLow": 67.8,
+   "lastSwingLow": 67.8
+  },
+  "reasons": [
+   "✗ 선행 상승 +29%",
+   "베이스 8주",
+   "깊이 24.6%",
+   "✗ 저점 상승 0회",
+   "진폭 0.83배 · 10일 종가폭 3.1 ADR",
+   "10일선 +1.7 ADR · 20일선 +1.5 ADR",
+   "✗ 20일선 기울기 -1%"
+  ],
+  "earnings": null
+ },
+ "site": {
+  "rs": {
+   "m1": {
+    "v": 0.0659925318527653,
+    "pct": 80.02705139765554
+   },
+   "m3": {
+    "v": 0.08112622226576034,
+    "pct": 59.558160504959424
+   },
+   "m6": {
+    "v": 0.15881459020980557,
+    "pct": 65.1487826871055
+   }
+  },
+  "ret1m": 4.97,
+  "ret3m": 1.4,
+  "ret6m": 12.67,
+  "marketCap": "185.54B",
+  "volx": 1.24,
+  "volSurgeWk": 1.05,
+  "high52": 93.19,
+  "newHigh52": false,
+  "adr": 5.41,
+  "div50": 4.39,
+  "div200": 10.76,
+  "targetStatus": true,
+  "saleCy": 60.85,
+  "saleNy": 23.75,
+  "epsCy": 69.71,
+  "epsNy": 28.64,
+  "cyTrend": 5.35,
+  "nyTrend": 9.34,
+  "est": {
+   "cyCur": 2.83413,
+   "cy30": 2.69013,
+   "nyCur": 3.6457,
+   "ny30": 3.33443
+  },
+  "fs": {
+   "sale": [
+    55,
+    58.39,
+    49.12
+   ],
+   "ni": [
+    62.12,
+    26.46,
+    60.23
+   ],
+   "opm": [
+    29.51,
+    24.04,
+    26.75
+   ],
+   "updated": "2026-09-08 08:25:21"
+  },
+  "qualifiedBy": [],
+  "top2Since": {
+   "m1": null,
+   "m3": null,
+   "m6": null
+  },
+  "top2Streak": {
+   "m1": 0,
+   "m3": 0,
+   "m6": 0
+  }
+ },
+ "eye": null,
+ "detail": {
+  "fetchedAt": "2026-12-02",
+  "nameKo": "암페놀",
+  "nameEn": "AMPHENOL CORP",
+  "financials": {
+   "profitLabel": "영업이익",
+   "marginLabel": "영업이익률",
+   "unit": "USD",
+   "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000820313&type=10-Q",
+   "quarters": [
+    {
+     "periodEnd": "2026-09-30",
+     "derived": false,
+     "revenue": 10229700000,
+     "profit": 3020800000,
+     "netIncome": 2034300000,
+     "margin": 29.5,
+     "yoy": {
+      "revenue": 65.1,
+      "profit": 77.5,
+      "netIncome": 63.3,
+      "priorEnd": "2025-09-30"
+     }
+    },
+    {
+     "periodEnd": "2026-06-30",
+     "derived": false,
+     "revenue": 8758100000,
+     "profit": 2584600000,
+     "netIncome": 1769200000,
+     "margin": 29.5,
+     "yoy": {
+      "revenue": 55,
+      "profit": 82.2,
+      "netIncome": 62.1,
+      "priorEnd": "2025-06-30"
+     }
+    },
+    {
+     "periodEnd": "2026-03-31",
+     "derived": false,
+     "revenue": 7620100000,
+     "profit": 1831800000,
+     "netIncome": 933000000,
+     "margin": 24,
+     "yoy": {
+      "revenue": 58.4,
+      "profit": 78.7,
+      "netIncome": 26.5,
+      "priorEnd": "2025-03-31"
+     }
+    },
+    {
+     "periodEnd": "2025-12-31",
+     "derived": true,
+     "revenue": 6439000000,
+     "profit": 1722700000,
+     "netIncome": 1195200000,
+     "margin": 26.8,
+     "yoy": {
+      "revenue": 49.1,
+      "profit": 80.6,
+      "netIncome": 60.2,
+      "priorEnd": "2024-12-31"
+     }
+    }
+   ]
+  },
+  "news": {
+   "items": [
+    {
+     "title": "Amphenol's IT Datacom Surge: Can AI Demand Help Sales Climb Higher?",
+     "url": "https://www.nasdaq.com/articles/amphenols-it-datacom-surge-can-ai-demand-help-sales-climb-higher",
+     "date": "2026-11-30",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Amphenol (APH) Down 11% Since Last Earnings Report: Can It Rebound?",
+     "url": "https://www.nasdaq.com/articles/amphenol-aph-down-11-last-earnings-report-can-it-rebound",
+     "date": "2026-11-27",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Amphenol's 65% Sales Surge: Can the Momentum Continue in 2027 & Beyond?",
+     "url": "https://www.nasdaq.com/articles/amphenols-65-sales-surge-can-momentum-continue-2027-beyond",
+     "date": "2026-11-25",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "AMPHENOL CORPORATION Enters into Fourth Amended and Restated Credit Agreement and Increases Commercial Paper Programs",
+     "url": "https://www.nasdaq.com/articles/amphenol-corporation-enters-fourth-amended-and-restated-credit-agreement-and-increases",
+     "date": "2026-11-25",
+     "publisher": "Fintel"
+    },
+    {
+     "title": "Amphenol: 3 Key Takeaways for Long-Term Investors",
+     "url": "https://www.nasdaq.com/articles/amphenol-3-key-takeaways-long-term-investors",
+     "date": "2026-11-24",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "3 Reasons Why Amphenol (APH) Is a Great Growth Stock",
+     "url": "https://www.nasdaq.com/articles/3-reasons-why-amphenol-aph-great-growth-stock",
+     "date": "2026-11-23",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Wall Street Analysts Think Amphenol (APH) Could Surge 42.32%: Read This Before Placing a Bet",
+     "url": "https://www.nasdaq.com/articles/wall-street-analysts-think-amphenol-aph-could-surge-4232-read-placing-bet",
+     "date": "2026-11-20",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Vertiv's 800 VDC Push Boosts AI Prospects: Can It Beat APH and SMCI?",
+     "url": "https://www.nasdaq.com/articles/vertivs-800-vdc-push-boosts-ai-prospects-can-it-beat-aph-and-smci",
+     "date": "2026-11-19",
+     "publisher": "Zacks"
+    }
+   ]
+  },
+  "filings": [
+   {
+    "form": "8-K",
+    "filingDate": "2026-11-24",
+    "itemsKo": [
+     "중요 계약 체결",
+     "기타 중요사건",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/820313/000110465926131603/tm2630528d1_8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-10-28",
+    "itemsKo": [
+     "실적 발표",
+     "기타 중요사건",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/820313/000110465926119421/aph-20261028x8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-10-06",
+    "itemsKo": [
+     "임원 변동"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/820313/000110465926114035/tm2627036d1_8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-09-04",
+    "itemsKo": [
+     "기타 중요사건"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/820313/000110465926105485/tm2624775d1_8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-08-06",
+    "itemsKo": [
+     "기타 중요사건",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/820313/000110465926091969/tm2622441d1_8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-07-29",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/820313/000110465926087904/aph-20260729x8k.htm"
+   }
+  ],
+  "krReports": {
+   "total": 4,
+   "reports": [
+    {
+     "date": "2026-10-29",
+     "broker": "키움증권",
+     "analyst": "박기현",
+     "title": "[암페놀 (NYS:APH)] 흔들린 건 업종, 이익은 그대로다",
+     "summary": "- 사상 첫 분기 매출 $10B, 매출·EPS 컨센서스 8%·10% 상회하며 AI가 성장 견인- 낮은 조기출하·네오클라우드 의존도, CommScope 개선으로 마진 추가 상승 여지- EPS 전망 50% 상향에도 12M Fwd PER 24.3배, 3년 평균 대비 23% 할인",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmigxemgkgmilcgcgxegce.pdf",
+     "pages": "4"
+    },
+    {
+     "date": "2026-08-07",
+     "broker": "키움증권",
+     "analyst": "박기현",
+     "title": "[암페놀 (NYS:APH)] AI가 요구하는 모든 것을 공급하는 인터커넥트 대표주",
+     "summary": "- 매출·EPS 모두 가이던스 상단 상회, 유기적 성장 30% 및 사상 최대 수주 기록- CommScope 연간 기여 전망 상향(매출 $4.1B → $4.6B), 마진 희석 우려 조기 해소- 3Q 가이던스도 직전 컨센서스 대폭 상회, 12M Fwd PER 32.2배로 5년 평균과 유사",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlxczzzmklxmlegcgxegce.pdf",
+     "pages": "5"
+    },
+    {
+     "date": "2026-05-06",
+     "broker": "키움증권",
+     "analyst": "박기현",
+     "title": "[암페놀 (NYS:APH)] 실적 성장이 가격 부담을 압도하는 구간",
+     "summary": "- IT & Datacom 중심의 어닝 서프라이즈와 M&A 중에도 증명된 수익성 관리 능력- 구리-광학 하이브리드 대응력 강화 및 CCS 시너지를 통한 차세대 AI 인프라 선점- 기록적 수주잔고 기반 2Q 가이드 상향과 이익 성장 대비 저평가된 밸류에이션 매력",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqqlcgcmgglmmlmgcgxegce.pdf",
+     "pages": "4"
+    },
+    {
+     "date": "2026-02-04",
+     "broker": "키움증권",
+     "analyst": "박기현",
+     "title": "[암페놀 (NYS:APH)] CPO 시대를 선도하는 인터커넥트 대표주",
+     "summary": "- Q4FY25 AI 수요에 힘입은 실적 서프라이즈 및 사상 최고 수준의 수주잔고 기록- CCS 인수를 통한 1.6T·CPO 광학 기술 선점 및 Full-stack 포트폴리오 완성- 압도적 수익성(OPM 27.5%)과 실적 가시성 대비 합리적 밸류에이션 구간에 위치",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqqcezmcgexxlzggcgxegce.pdf",
+     "pages": "6"
+    }
+   ]
+  }
+ },
+ "detailNote": null,
+ "reportPdfs": [
+  {
+   "file": "APH-report1.pdf",
+   "broker": "키움증권",
+   "analyst": "박기현",
+   "date": "2026-10-29",
+   "title": "[암페놀 (NYS:APH)] 흔들린 건 업종, 이익은 그대로다",
+   "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmigxemgkgmilcgcgxegce.pdf",
+   "pages": "4"
+  },
+  {
+   "file": "APH-report2.pdf",
+   "broker": "키움증권",
+   "analyst": "박기현",
+   "date": "2026-08-07",
+   "title": "[암페놀 (NYS:APH)] AI가 요구하는 모든 것을 공급하는 인터커넥트 대표주",
+   "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlxczzzmklxmlegcgxegce.pdf",
+   "pages": "5"
+  }
+ ],
+ "cnbc": [
+  {
+   "title": "Wednesday's biggest analyst calls: Nvidia, SpaceX, Apple, Target, Amazon, Microsoft",
+   "url": "https://www.cnbc.com/2026/09/30/here-are-wednesdays-biggest-analyst-calls-nvidia-spacex-target-amazon-microsoft.html",
+   "date": "2026-09-30",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Wednesday's biggest analyst calls: SpaceX, Apple, Micron, Microsoft, CoreWeave",
+   "url": "https://www.cnbc.com/2026/09/23/wednesday-biggest-analyst-calls-on-wall-street.html",
+   "date": "2026-09-23",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Two stocks on Josh Brown's list have been huge winners. How he's trading them now",
+   "url": "https://www.cnbc.com/2026/08/31/two-stocks-on-josh-browns-list-have-been-huge-winners-how-hes-trading-them-now.html",
+   "date": "2026-08-31",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "It's time to start adding back risk, says Janus Henderson's Jeremiah Buckley",
+   "url": "https://www.cnbc.com/video/2026/11/25/its-time-to-start-adding-back-risk-says-janus-hendersons-jeremiah-buckley.html",
+   "date": "2026-11-25",
+   "publisher": "CNBC",
+   "kind": "video"
+  },
+  {
+   "title": "Lightning Round: Rocket Lab has gotten too cheap, says Jim Cramer",
+   "url": "https://www.cnbc.com/video/2026/11/18/lightning-round-rocket-lab-has-gotten-too-cheap-says-jim-cramer.html",
+   "date": "2026-11-18",
+   "publisher": "CNBC",
+   "kind": "video"
+  },
+  {
+   "title": "'One man's capex is another man's revenue': Aptus Capital on Meta's AI spending",
+   "url": "https://www.cnbc.com/video/2026/10/22/aptus-capitals-david-wagner-on-metas-ai-spending.html",
+   "date": "2026-10-22",
+   "publisher": "CNBC",
+   "kind": "video"
+  },
+  {
+   "title": "The market is focused on the narrow portion of the AI trade, says Bartlett’s Holly Mazzocca",
+   "url": "https://www.cnbc.com/video/2026/10/06/the-market-is-focused-on-the-narrow-portion-of-the-ai-trade-says-bartlettas-holly-mazzocca.html",
+   "date": "2026-10-06",
+   "publisher": "CNBC",
+   "kind": "video"
+  },
+  {
+   "title": "Final Trade: APH, AMZN, UL, PURR",
+   "url": "https://www.cnbc.com/video/2026/08/20/final-trade-aph-amzn-ul-purr.html",
+   "date": "2026-08-20",
+   "publisher": "CNBC",
+   "kind": "video"
+  }
+ ],
+ "kis": {
+  "ticker": "APH",
+  "fetchedAt": "2026-12-01",
+  "source": "한국투자증권 Open API",
+  "per": 34.62,
+  "pbr": 11.5,
+  "eps": 2.3,
+  "bps": 6.93,
+  "shares": 2469260000,
+  "marketCapM": 196578,
+  "high52": 89.93,
+  "high52Date": "2026-10-06",
+  "low52": 58.8249,
+  "low52Date": "2026-05-19",
+  "last": 79.61,
+  "prevClose": 79.28,
+  "nameKo": "암페놀",
+  "nameEn": "AMPHENOL CORP",
+  "listedOn": null,
+  "exchange": "뉴욕거래소",
+  "listedShares": 2469260000
+ },
+ "estimates": {
+  "ticker": "APH",
+  "url": "https://finance.yahoo.com/quote/APH/analysis/",
+  "fetchedAt": "2026-12-01",
+  "source": "Yahoo Finance",
+  "periods": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "eps": 0.83,
+    "epsLow": 0.82,
+    "epsHigh": 0.85,
+    "epsYearAgo": 0.49,
+    "epsAnalysts": 13,
+    "epsGrowth": 71,
+    "epsCur": "USD",
+    "rev": 10554344550,
+    "revAnalysts": 12,
+    "revYearAgo": 6439000000,
+    "revGrowth": 63.9,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "eps": 0.79,
+    "epsLow": 0.73,
+    "epsHigh": 0.83,
+    "epsYearAgo": 0.53,
+    "epsAnalysts": 11,
+    "epsGrowth": 49,
+    "epsCur": "USD",
+    "rev": 10336202560,
+    "revAnalysts": 8,
+    "revYearAgo": 7620100000,
+    "revGrowth": 35.6,
+    "revCur": "USD"
+   },
+   {
+    "period": "0y",
+    "endDate": "2026-12-31",
+    "eps": 2.83,
+    "epsLow": 2.82,
+    "epsHigh": 2.86,
+    "epsYearAgo": 1.67,
+    "epsAnalysts": 17,
+    "epsGrowth": 69.7,
+    "epsCur": "USD",
+    "rev": 37148482280,
+    "revAnalysts": 16,
+    "revYearAgo": 23094700000,
+    "revGrowth": 60.9,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1y",
+    "endDate": "2027-12-31",
+    "eps": 3.65,
+    "epsLow": 3.32,
+    "epsHigh": 3.9,
+    "epsYearAgo": 2.83,
+    "epsAnalysts": 19,
+    "epsGrowth": 28.6,
+    "epsCur": "USD",
+    "rev": 45970564830,
+    "revAnalysts": 17,
+    "revYearAgo": 37148482280,
+    "revGrowth": 23.8,
+    "revCur": "USD"
+   }
+  ],
+  "changes": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "cur": "USD",
+    "now": 0.83,
+    "d7": 0,
+    "d30": 9.8,
+    "d90": 12.7,
+    "ago90": 0.74,
+    "up7": 13,
+    "up30": 13,
+    "down7": 0,
+    "down30": 0
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "cur": "USD",
+    "now": 0.79,
+    "d7": 0,
+    "d30": 13.2,
+    "d90": 15.3,
+    "ago90": 0.69,
+    "up7": 9,
+    "up30": 9,
+    "down7": 0,
+    "down30": 0
+   },
+   {
+    "period": "0y",
+    "endDate": "2026-12-31",
+    "cur": "USD",
+    "now": 2.83,
+    "d7": 0,
+    "d30": 5.4,
+    "d90": 6.5,
+    "ago90": 2.66,
+    "up7": 16,
+    "up30": 16,
+    "down7": 0,
+    "down30": 0
+   },
+   {
+    "period": "+1y",
+    "endDate": "2027-12-31",
+    "cur": "USD",
+    "now": 3.65,
+    "d7": 0.6,
+    "d30": 9.3,
+    "d90": 12.6,
+    "ago90": 3.24,
+    "up7": 16,
+    "up30": 16,
+    "down7": 0,
+    "down30": 0
+   }
+  ],
+  "surprises": [
+   {
+    "quarter": "2026-09-30",
+    "actual": 0.8,
+    "estimate": 0.73,
+    "surprisePct": 9.5,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-06-30",
+    "actual": 0.68,
+    "estimate": 0.6,
+    "surprisePct": 13.2,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-03-31",
+    "actual": 0.53,
+    "estimate": 0.47,
+    "surprisePct": 12,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2025-12-31",
+    "actual": 0.49,
+    "estimate": 0.47,
+    "surprisePct": 3.1,
+    "cur": "USD"
+   }
+  ],
+  "beats": 4,
+  "ratings": {
+   "upgrades": 0,
+   "downgrades": 0,
+   "initiations": 1,
+   "ptRaised": 12,
+   "ptLowered": 2,
+   "total": 16,
+   "recent": [
+    {
+     "date": "2026-11-23",
+     "firm": "Baird",
+     "action": "main",
+     "from": "Outperform",
+     "to": "Outperform",
+     "ptAction": "Lowers",
+     "pt": 90,
+     "ptPrior": 105
+    },
+    {
+     "date": "2026-11-02",
+     "firm": "Barclays",
+     "action": "main",
+     "from": "Overweight",
+     "to": "Overweight",
+     "ptAction": "Raises",
+     "pt": 111,
+     "ptPrior": 100
+    },
+    {
+     "date": "2026-10-29",
+     "firm": "JP Morgan",
+     "action": "main",
+     "from": "Overweight",
+     "to": "Overweight",
+     "ptAction": "Raises",
+     "pt": 115,
+     "ptPrior": 107
+    },
+    {
+     "date": "2026-10-29",
+     "firm": "Citigroup",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Raises",
+     "pt": 115,
+     "ptPrior": 112
+    },
+    {
+     "date": "2026-10-29",
+     "firm": "BNP Paribas",
+     "action": "main",
+     "from": "Outperform",
+     "to": "Outperform",
+     "ptAction": "Raises",
+     "pt": 115,
+     "ptPrior": 110
+    },
+    {
+     "date": "2026-10-29",
+     "firm": "UBS",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Raises",
+     "pt": 111,
+     "ptPrior": 105
+    },
+    {
+     "date": "2026-10-29",
+     "firm": "Truist Securities",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Raises",
+     "pt": 112,
+     "ptPrior": 107.5
+    },
+    {
+     "date": "2026-10-12",
+     "firm": "Evercore ISI Group",
+     "action": "main",
+     "from": "Outperform",
+     "to": "Outperform",
+     "ptAction": "Raises",
+     "pt": 100,
+     "ptPrior": 90
+    },
+    {
+     "date": "2026-10-08",
+     "firm": "Citigroup",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Raises",
+     "pt": 112,
+     "ptPrior": 105
+    },
+    {
+     "date": "2026-10-07",
+     "firm": "UBS",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Raises",
+     "pt": 105,
+     "ptPrior": 99
+    }
+   ]
+  },
+  "nextEarnings": {
+   "date": "2027-01-27",
+   "upcoming": true,
+   "estimated": false
+  }
+ },
+ "chart": {
+  "lastBar": "2026-12-01",
+  "numbers": {
+   "price": 83.81,
+   "ma20": 77.14,
+   "ma50": 80.28,
+   "ma150": 77.99,
+   "distMA50": 4.39,
+   "periodHigh": 89.93,
+   "pullbackFromHigh": -6.81,
+   "volRatio20": 1.14,
+   "dryUpRatio": 1.02
+  },
+  "last10": [
+   {
+    "d": "2026-11-17",
+    "o": 75.97,
+    "h": 76.53,
+    "l": 74.63,
+    "c": 76.36,
+    "v": 10419100,
+    "clsPos": 91,
+    "gapPct": 0.72
+   },
+   {
+    "d": "2026-11-18",
+    "o": 76.71,
+    "h": 77.37,
+    "l": 75.09,
+    "c": 76.33,
+    "v": 11980400,
+    "clsPos": 54,
+    "gapPct": 0.46
+   },
+   {
+    "d": "2026-11-19",
+    "o": 77.99,
+    "h": 79.17,
+    "l": 75.23,
+    "c": 75.61,
+    "v": 11467200,
+    "clsPos": 10,
+    "gapPct": 2.17
+   },
+   {
+    "d": "2026-11-20",
+    "o": 73.91,
+    "h": 73.95,
+    "l": 69.34,
+    "c": 69.72,
+    "v": 19492100,
+    "clsPos": 8,
+    "gapPct": -2.25
+   },
+   {
+    "d": "2026-11-23",
+    "o": 75.5,
+    "h": 77.94,
+    "l": 74.27,
+    "c": 77.41,
+    "v": 24359400,
+    "clsPos": 86,
+    "gapPct": 8.29
+   },
+   {
+    "d": "2026-11-24",
+    "o": 76.09,
+    "h": 76.76,
+    "l": 72.37,
+    "c": 73.47,
+    "v": 16461600,
+    "clsPos": 25,
+    "gapPct": -1.71
+   },
+   {
+    "d": "2026-11-25",
+    "o": 70.1,
+    "h": 73.21,
+    "l": 67.8,
+    "c": 73.08,
+    "v": 16370000,
+    "clsPos": 98,
+    "gapPct": -4.59
+   },
+   {
+    "d": "2026-11-27",
+    "o": 75.19,
+    "h": 75.74,
+    "l": 73.33,
+    "c": 75.14,
+    "v": 9376900,
+    "clsPos": 75,
+    "gapPct": 2.89
+   },
+   {
+    "d": "2026-11-30",
+    "o": 76.77,
+    "h": 79.57,
+    "l": 76.21,
+    "c": 79.28,
+    "v": 22062600,
+    "clsPos": 91,
+    "gapPct": 2.17
+   },
+   {
+    "d": "2026-12-01",
+    "o": 80.94,
+    "h": 84.91,
+    "l": 80.2,
+    "c": 83.81,
+    "v": 18668024,
+    "clsPos": 77,
+    "gapPct": 2.09
+   }
+  ],
+  "png3m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/APH-3m.png",
+  "png6m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/APH-6m.png"
+ },
+ "market": {
+  "verdict": "red",
+  "ko": "🔴 10일선이 20일선 아래 30일째(2026-10-19부터) — 새로 사지 않고, 들고 있는 것도 정리 검토",
+  "finraKo": "🟢 빚내서 산 주식(마진부채)이 1년 전보다 +22.4% — 정상 범위",
+  "finraLevel": "normal"
+ },
+ "nDeep": null
+}

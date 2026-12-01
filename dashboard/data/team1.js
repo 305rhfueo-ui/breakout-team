@@ -514,8 +514,330 @@ window.TEAM1_DATA = {
     "note": ""
   },
   "news": {
-    "llm": false,
-    "digest": [],
-    "note": "LLM 뉴스 리서치 미실행 — start breakout 으로 실행하세요"
+    "llm": true,
+    "date": "2026-12-02",
+    "team": 1,
+    "digest": [
+      {
+        "headline": "Cerebras, 엔비디아 협력 소식에 급등",
+        "easy": "AI 칩 업체 Cerebras 주가가 엔비디아와의 협력 발표 뒤 크게 올랐다. AI 계산 능력을 빌려주는 신생 클라우드(네오클라우드) 업체들도 AI 설비 쪽 호재가 이어지며 같이 올랐다. AI 데이터센터에 들어가는 돈이 아직 줄지 않았다는 신호다. 다만 급등 당일 들어가는 자리는 위험이 크다.",
+        "whyMatters": "반도체와 AI 데이터센터·클라우드 업종에 좋은 소식이고, Cerebras 와 네오클라우드 업체들이 직접 수혜다. 주도 섹터에서 기술이 두 번째로 많은 흐름과 방향이 같다.",
+        "impact": "up",
+        "sources": [
+          {
+            "title": "Cerebras’s stock posts big gains following Nvidia partnership",
+            "publisher": "MarketWatch",
+            "url": "https://www.marketwatch.com/story/cerebrass-stock-soars-toward-best-day-ever-following-nvidia-partnership-96e0d121?mod=mw_rss_topstories",
+            "date": "2026-12-01",
+            "quote": "Cerebras's stock posts big gains following Nvidia partnership",
+            "verified": "unverified",
+            "httpStatus": 401
+          },
+          {
+            "title": "Shares of neocloud companies are soaring amid promising news in the AI infrastructure space",
+            "publisher": "MarketWatch",
+            "url": "https://www.marketwatch.com/story/shares-of-neocloud-companies-are-soaring-amid-promising-news-in-the-ai-infrastructure-space-8d875e21?mod=mw_rss_topstories",
+            "date": "2026-12-01",
+            "quote": "Shares of neocloud companies are soaring amid promising news in the AI infrastructure space",
+            "verified": "ok",
+            "httpStatus": 200
+          }
+        ]
+      },
+      {
+        "headline": "엔비디아 CEO, 중국 칩 유출 의혹 의회 증언",
+        "easy": "젠슨 황 엔비디아 CEO가 미 의회에 나가 증언했다. 수출이 제한된 칩이 중국으로 갈 줄 몰랐고, 정부도 스파이 의혹을 미리 알려주지 않았다고 말했다. 중국 유출 의혹이 불거진 데 따른 청문회다. 증언 결과에 따라 중국 수출 규제가 더 조여질 수 있다.",
+        "whyMatters": "반도체 업종, 특히 중국 매출 비중이 있는 Nvidia 에 불확실성이 커지는 쪽이다. 규제가 세지면 AI 칩 장비·부품을 함께 파는 업체들에도 부담이 번진다.",
+        "impact": "down",
+        "sources": [
+          {
+            "title": "Jensen Huang tells lawmakers Nvidia didn’t believe its restricted chips would go to China",
+            "publisher": "MarketWatch",
+            "url": "https://www.marketwatch.com/story/jensen-huang-tells-lawmakers-nvidia-didnt-believe-it-was-selling-chips-that-would-go-to-china-and-he-says-the-government-didnt-warn-him-about-potential-spy-04d7e375?mod=mw_rss_topstories",
+            "date": "2026-12-01",
+            "quote": "Jensen Huang tells lawmakers Nvidia didn't believe its restricted chips would go to China",
+            "verified": "unverified",
+            "httpStatus": 401
+          },
+          {
+            "title": "Nvidia's Jensen Huang says he didn't believe Alice Huang was a Chinese spy",
+            "publisher": "CNBC Top News",
+            "url": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html",
+            "date": "2026-12-01",
+            "quote": "Nvidia's Jensen Huang says he didn't believe Alice Huang was a Chinese spy",
+            "verified": "ok",
+            "httpStatus": 200
+          }
+        ]
+      },
+      {
+        "headline": "국채금리와 유가가 같이 뛰었다",
+        "easy": "미국 국채금리와 국제유가가 동시에 오르고 있다. 기사는 이번만큼은 경기가 좋아지는 신호일 수 있다고 봤다. 보통 금리가 오르면 성장주에 불리하다(미래 이익의 현재 가치가 줄어든다). 원인이 경기 회복이면 해석이 달라지는 만큼 어느 쪽인지가 중요하다.",
+        "whyMatters": "금리가 더 오르면 이익을 먼 미래에 내는 소프트웨어·바이오 업종이 먼저 눌리고, 에너지 업종은 유가 상승이 유리하다. 경기 회복 쪽이면 산업재·소재가 같이 힘을 받는다.",
+        "impact": "neutral",
+        "sources": [
+          {
+            "title": "Treasury yields and oil prices are surging: Why this time it could actually signal good news for the economy",
+            "publisher": "MarketWatch",
+            "url": "https://www.marketwatch.com/story/treasury-yields-and-oil-prices-are-surging-why-this-time-it-could-actually-signal-good-news-for-the-economy-e1fbd1fc?mod=mw_rss_topstories",
+            "date": "2026-12-01",
+            "quote": "Treasury yields and oil prices are surging: Why this time it could actually signal good news for the economy",
+            "verified": "unverified",
+            "httpStatus": 401
+          }
+        ]
+      },
+      {
+        "headline": "Marvell, 실적 좋았는데 주가는 내렸다",
+        "easy": "Marvell 의 실적 발표 내용은 기대보다 좋았다. 그런데 주가는 떨어졌다. 아직 마무리되지 않은 Lumentum 인수가 부담으로 걸렸기 때문이다. 큰 인수가 끝날 때까지 실적보다 인수 조건이 주가를 흔들 수 있다.",
+        "whyMatters": "반도체와 광통신 부품 업종에 단기 부담이고, Marvell 과 인수 대상인 Lumentum 이 직접 영향권이다. AI 데이터센터 부품 쪽은 호재와 인수 불확실성이 섞여 종목별로 갈릴 수 있다.",
+        "impact": "down",
+        "sources": [
+          {
+            "title": "Marvell’s stock falls as pending Lumentum deal clouds over upbeat earnings",
+            "publisher": "MarketWatch",
+            "url": "https://www.marketwatch.com/story/marvells-stock-falls-as-pending-lumentum-deal-clouds-over-upbeat-earnings-88fb1948?mod=mw_rss_topstories",
+            "date": "2026-12-01",
+            "quote": "Marvell's stock falls as pending Lumentum deal clouds over upbeat earnings",
+            "verified": "unverified",
+            "httpStatus": 401
+          }
+        ]
+      },
+      {
+        "headline": "Okta 8% 급락 — 전망이 기대에 못 미쳤다",
+        "easy": "Okta 의 3분기 실적은 예상을 넘었다. 그런데도 주가는 8% 떨어졌다. 가이던스(회사가 내놓은 다음 분기 전망)가 시장 기대보다 약했기 때문이다. 지금 소프트웨어 종목은 지난 실적보다 다음 분기 전망에 반응한다는 뜻이다.",
+        "whyMatters": "기업용 소프트웨어·보안 업종에 나쁜 신호이고, 곧 실적을 내놓는 Salesforce 같은 종목도 전망 한 줄에 흔들릴 수 있다. 실적 발표를 앞둔 보유 종목은 발표일을 미리 확인해 두는 게 낫다.",
+        "impact": "down",
+        "sources": [
+          {
+            "title": "Okta sinks 8% as Q3 earnings beat but guidance comes in light",
+            "publisher": "CNBC Top News",
+            "url": "https://www.cnbc.com/2026/12/01/okta-okta-earnings-q3-2027-.html",
+            "date": "2026-12-01",
+            "quote": "Okta sinks 8% as Q3 earnings beat but guidance comes in light",
+            "verified": "ok",
+            "httpStatus": 200
+          },
+          {
+            "title": "Salesforce options are doing something unusual ahead of earnings",
+            "publisher": "CNBC Top News",
+            "url": "https://www.cnbc.com/2026/12/01/salesforce-options-are-doing-something-unusual-ahead-of-earnings.html",
+            "date": "2026-12-01",
+            "quote": "Salesforce options are doing something unusual ahead of earnings",
+            "verified": "ok",
+            "httpStatus": 200
+          }
+        ]
+      },
+      {
+        "headline": "아마존, 닷컴 시절 방식으로 AI 투자금 조달",
+        "easy": "아마존이 AI 설비 투자에 쓸 돈을 닷컴 시절에 쓰던 자금 조달 방식으로 끌어온다. 데이터센터 투자 규모가 벌어들이는 현금만으로 감당하기 어려워진 결과다. 같은 날에는 누구나 받아 쓸 수 있는 공개 가중치 AI 모델도 내놨고, 중국 관련 규제 가능성이 거론됐다. 빌린 돈으로 설비를 늘리는 흐름이 커지면 이자 부담도 같이 늘어난다.",
+        "whyMatters": "AI 설비를 지어 주는 데이터센터·전력·반도체 업종에는 수요가 계속된다는 뜻이지만, 돈을 빌려 쓰는 Amazon 같은 대형 클라우드 업체에는 비용 부담이 쌓인다. 금리가 오르는 국면에서는 이 부담이 더 커진다.",
+        "impact": "neutral",
+        "sources": [
+          {
+            "title": "Amazon turns to a dot-com-era financing move to fund its AI push",
+            "publisher": "MarketWatch",
+            "url": "https://www.marketwatch.com/story/amazon-turns-to-a-dot-com-era-financing-move-to-fund-its-ai-push-7597dc02?mod=mw_rss_topstories",
+            "date": "2026-12-01",
+            "quote": "Amazon turns to a dot-com-era financing move to fund its AI push",
+            "verified": "unverified",
+            "httpStatus": 401
+          },
+          {
+            "title": "Amazon releases open-weight AI model as potential China crackdown looms",
+            "publisher": "CNBC Top News",
+            "url": "https://www.cnbc.com/2026/12/01/aws-ergo-open-weight-ai-model.html",
+            "date": "2026-12-01",
+            "quote": "Amazon releases open-weight AI model as potential China crackdown looms",
+            "verified": "ok",
+            "httpStatus": 200
+          }
+        ]
+      }
+    ],
+    "marketNarrative": "지금은 새로 사기에 좋은 때가 아니다. QQQ 종가는 670.01 인데 10일선이 20일선 아래에 30일째 머물러 있고 50일선도 아래에 두고 있어, 단기 흐름이 꺾인 상태가 길어졌다. 오늘 뉴스는 AI 설비 쪽으로는 돈이 계속 들어오지만, 금리와 유가가 같이 오르고 개별 종목은 다음 분기 전망 한 줄에 급락한다는 쪽이다. 빚내서 산 주식(마진부채)은 1년 전보다 22.4% 늘어 정상 범위지만, 시장이 밀릴 때 매물이 더 나오는 쪽으로 작용한다. 이번 주는 10일선이 20일선 위로 올라서는지, 그리고 국채금리가 계속 오르는지를 보면 된다.",
+    "keyRisks": [
+      "시장 흐름이 아래쪽: 단기 이동평균선이 장기선 아래에 한 달 넘게 머물러 있어, 돌파가 나와도 다음 날 되돌려지는 날이 많다.",
+      "금리 상승: 국채금리가 더 오르면 이익을 먼 미래에 내는 소프트웨어·바이오 종목이 먼저 눌린다.",
+      "AI 설비 투자 자금: 빌린 돈으로 데이터센터를 늘리는 구조라, 자금 사정이 나빠지면 최근 급등한 AI 인프라 종목이 먼저 빠진다.",
+      "전망 쇼크: Okta 처럼 실적이 좋아도 다음 분기 전망이 약하면 하루에 크게 빠진다 — 보유 종목의 실적 발표일을 미리 확인한다."
+    ],
+    "easySummary": [
+      "AI 데이터센터 쪽 돈은 계속 돌아, Cerebras 와 신생 클라우드 업체들이 크게 올랐다.",
+      "엔비디아 CEO 의 의회 증언으로 중국 수출 규제가 더 조여질 가능성이 남았다.",
+      "시장 단기 흐름은 아래를 보고 있어, 새로 사는 자리보다 보유 종목의 전망·실적일을 챙길 때다."
+    ],
+    "candidateCount": 22,
+    "verified": {
+      "checked": 174,
+      "ok": 290,
+      "unverified": 7,
+      "dead": 0,
+      "stripped": 7,
+      "removed": [],
+      "numberCut": 25,
+      "numberCuts": [
+        {
+          "sentence": "11월 30일 SGT-610이 고로린 증후군 3상 임상에서 주요 평가 목표를 달성했다고 발표했다.",
+          "missing": [
+            "610"
+          ]
+        },
+        {
+          "sentence": "주가는 1개월 새 약 303% 올라 기대가 크게 반영됐다.",
+          "missing": [
+            "303"
+          ]
+        },
+        {
+          "sentence": "지난 11월 12일 실적에서 분기 매출이 2.1억 달러로 1년 전보다 55% 늘었고, 마이크로소프트와의 계약도 함께 발표됐다.",
+          "missing": [
+            "2.1억 달러",
+            "55"
+          ]
+        },
+        {
+          "sentence": "분기 영업적자가 2.2억 달러(영업이익률 -106%)로 매출 증가에도 손실이 크다.",
+          "missing": [
+            "2.2억 달러"
+          ]
+        },
+        {
+          "sentence": "매출이 빨리 느는 만큼 영업이익률도 33% 수준까지 오를 것으로 본다.",
+          "missing": [
+            "33"
+          ]
+        },
+        {
+          "sentence": "한국투자증권 시세로 직전 종가 427.78달러에서 456.60달러까지 올랐다.",
+          "missing": [
+            "427.78",
+            "456.60"
+          ]
+        },
+        {
+          "sentence": "다만 3개월 기준으로는 아직 24% 낮고, 52주 고점(199.87달러, 9월 9일)에는 못 미친다.",
+          "missing": [
+            "24"
+          ]
+        },
+        {
+          "sentence": "AI 수주잔고가 1,300억 달러를 넘어 이익 증가의 바탕이 되고 있다.",
+          "missing": [
+            "1,300억 달러"
+          ]
+        },
+        {
+          "sentence": "11월 말에는 다음 분기 주당순이익 전망이 직전 분기보다 11% 낮다는 지적이 나왔다.",
+          "missing": [
+            "11"
+          ]
+        },
+        {
+          "sentence": "직전 분기(2026년 9월 마감) 매출 542억 달러로 1년 전보다 379% 늘었고, 영업이익도 1,000% 넘게 증가했다.",
+          "missing": [
+            "1,000"
+          ]
+        },
+        {
+          "sentence": "직전 분기 증가율 62.2%에서 크게 가속했다.",
+          "missing": [
+            "62.2"
+          ]
+        },
+        {
+          "sentence": "12월 1일 주가가 20일·50일 이동평균선(최근 20일·50일 평균 주가)을 위로 뚫었다는 기사가 나왔고, 월가 목표가는 현재가보다 약 55% 높다고 전해졌다.",
+          "missing": [
+            "55"
+          ]
+        },
+        {
+          "sentence": "주가는 6월 고점 157달러보다 약 27% 낮고 3개월·6개월 수익률도 미미하거나 마이너스다.",
+          "missing": [
+            "27"
+          ]
+        },
+        {
+          "sentence": "3분기 매출이 7억 8,250만 달러로 1년 전보다 39% 늘며 성장 속도가 앞선 분기(34~36%)보다 빨라졌다.",
+          "missing": [
+            "34",
+            "36"
+          ]
+        },
+        {
+          "sentence": "조정 기준 주당이익 0.38달러로 증권사 예상(0.35달러)을 웃돌았고, 실적 발표 다음 날 주가가 크게 뛰었다.",
+          "missing": [
+            "0.38",
+            "0.35"
+          ]
+        },
+        {
+          "sentence": "3분기 영업손실이 6,793만 달러(영업이익률 -8.7%)로 적자가 이어지고, 주가수익비율이 약 479배로 높아 기대가 이미 많이 반영돼 있다.",
+          "missing": [
+            "479"
+          ]
+        },
+        {
+          "sentence": "조달액 중 약 3억 5천만 달러는 기존 단기 차입금(delayed draw term loan) 상환에 쓴다.",
+          "missing": [
+            "3억 5"
+          ]
+        },
+        {
+          "sentence": "올해 누적 데이터 수주도 5억 5천만 달러를 넘었다.",
+          "missing": [
+            "5억 5"
+          ]
+        },
+        {
+          "sentence": "2026년 3분기 매출은 14.24억 달러로 1년 전보다 11.8% 늘었고, 2분기(+32.3%)보다 증가율이 낮아졌다.",
+          "missing": [
+            "32.3"
+          ]
+        },
+        {
+          "sentence": "11월 24일 8-K 로 중요 계약(신용 약정 개정과 CP 한도 확대)을 공시했다.",
+          "missing": [
+            "8"
+          ]
+        },
+        {
+          "sentence": "실적 후 AI 업종 조정으로 주가가 11% 내렸고, Baird 가 목표가를 90달러로 낮췄다.",
+          "missing": [
+            "90"
+          ]
+        },
+        {
+          "sentence": "4분기 가이던스는 170억 달러(+66%)로 시장 예상을 웃돌았다.",
+          "missing": [
+            "170억 달러",
+            "66"
+          ]
+        },
+        {
+          "sentence": "분기 3천만 달러씩 5년간 나눠 낸다.",
+          "missing": [
+            "3천만 달러"
+          ]
+        },
+        {
+          "sentence": "다음 분기(FY1Q27) 매출 가이던스는 중간값 615억 달러, EPS 38.15달러다.",
+          "missing": [
+            "615억 달러",
+            "38.15"
+          ]
+        },
+        {
+          "sentence": "다만 3분기 총마진 가이던스는 58.0%로 후퇴했다.",
+          "missing": [
+            "58.0"
+          ]
+        }
+      ]
+    },
+    "reusedFrom": null,
+    "researchedOn": "2026-12-02"
   }
 };

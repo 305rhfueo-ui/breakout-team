@@ -1490,7 +1490,179 @@ window.TEAM5_DATA = {
           "name": "수노코"
         }
       ],
-      "report": null
+      "report": {
+        "status": "done",
+        "researchedOn": "2026-12-02",
+        "carried": false,
+        "headline": "공급이 빠듯한 가운데 정제마진이 사상 최대 수준으로 뛰어 정유업종이 업종 순위 3위에 올랐다.",
+        "summary": "중동·러시아의 제품 공급 차질과 낮은 재고로 정유 수급이 빠듯해지면서 정제마진(원유를 석유제품으로 바꿔 남기는 이익)이 크게 올랐다. 발레로 에너지는 3분기 영업이익이 91억달러로 전분기보다 75% 늘어, 이런 마진 강세가 실적으로 확인됐다. 베네수엘라 중질유 공급 확대 기대도 업종 강세를 받치는 요인으로 꼽힌다. 다만 CNBC는 11월 말 정유주 거래가 끝난 듯하다는 시각을 전했고, 한화증권은 베네수엘라 협정의 단기 효과가 제한적이라고 봤다. 마진 강세가 이어지는지가 관건이다.",
+        "whyLeading": [
+          {
+            "id": "w1",
+            "statement": "신한투자증권은 중동·러시아의 공급 정상화가 늦어지고 제품 재고가 낮아 정유업의 수급이 3분기에도 빠듯했다고 봤다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "[발레로 에너지 (NYS:VLO)] 한 단계 높아진 정제마진",
+                "publisher": "신한투자증권(연합인포맥스)",
+                "url": "https://rreport.einfomax.co.kr/report/eqmgmxlmmzkzimigcgxegcg.pdf",
+                "date": "2026-10-26",
+                "quote": "중동·러시아의 제품 공급 정상화 지연과 낮은 제품 재고로 글로벌 정유 산 업의 타이트한 수급은 3분기에도 재확인.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "w2",
+            "statement": "메리츠증권은 정유설비 공급 여력이 제한된 상황에 중동·러시아 공급 차질이 겹쳐 정제마진 강세가 나타났다고 분석했다. 미국 정유사 가동률이 98%인데도 재고가 10년 최저 수준이라는 점을 근거로 들었다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "[발레로 에너지 (NYS:VLO)] 정유업 = Printing Money",
+                "publisher": "메리츠증권(연합인포맥스)",
+                "url": "https://rreport.einfomax.co.kr/report/eqlmkglqgqeclzzgcgxegcg.pdf",
+                "date": "2026-09-15",
+                "quote": "글로벌 정유설비 공급 여력이 제한적인 상황에 중동 및 러시아의 공급 차질이 더해지며 정제마진 강세를 견인- 미국 정유사 가동률이 98%임에도 디젤, 휘발유 재고 수준은 최근 10개년 최저 수준 감소하는 타이트한 공급 여건",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "w3",
+            "statement": "마진 강세는 실적으로 이어졌다. 발레로는 3분기 영업이익 91억달러로 전분기보다 75% 늘었다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "[발레로 에너지 (NYS:VLO)] 한 단계 높아진 정제마진",
+                "publisher": "신한투자증권(연합인포맥스)",
+                "url": "https://rreport.einfomax.co.kr/report/eqmgmxlmmzkzimigcgxegcg.pdf",
+                "date": "2026-10-26",
+                "quote": "3분기 매출액은 461억달러(+4%, 이하 QoQ), 영업이익은 91억달러 (+75%) 기록.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "w4",
+            "statement": "한화증권은 미국·베네수엘라 석유 개발 협정이 값싼 중질유 공급을 늘려 구조적으로 정제마진을 개선할 수 있다고 봤다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "[미국주식] 미 정유주, 베네수엘라 석유 협정 단기적 수혜 제한적",
+                "publisher": "한화증권(연합인포맥스)",
+                "url": "https://rreport.einfomax.co.kr/report/eqllgexmxqgliixgcgxegcg.pdf",
+                "date": "2026-09-01",
+                "quote": "베네수엘라와의 석유 개발 협정이 구조적인 정제마진 개선으로 연결될 수 있다.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "leaders": [
+          {
+            "ticker": "VLO",
+            "role": "순수 정유사로 정제마진 강세의 직접 수혜를 실적으로 보여 준 업종 대표 종목",
+            "why": [
+              {
+                "id": "l1a",
+                "statement": "발레로의 3분기 정유 사업 정제마진은 배럴당 39.2달러로 전분기보다 66% 올랐다. 중동·러시아 공급 차질로 디젤 마진이 오르고 중질유 할인폭이 커진 영향이다.",
+                "evidence_level": "sourced",
+                "sources": [
+                  {
+                    "title": "[발레로 에너지 (NYS:VLO)] 한 단계 높아진 정제마진",
+                    "publisher": "신한투자증권(연합인포맥스)",
+                    "url": "https://rreport.einfomax.co.kr/report/eqmgmxlmmzkzimigcgxegcg.pdf",
+                    "date": "2026-10-26",
+                    "quote": "정유 사업 정제마진은 39.2달러/배럴(+66%)로 상 승.",
+                    "verified": "ok",
+                    "httpStatus": 200
+                  }
+                ]
+              },
+              {
+                "id": "l1b",
+                "statement": "iM증권은 발레로 정제설비의 61%가 항만·파이프라인이 모인 Gulf Coast에 있어 원유 조달 경쟁력이 높다고 짚었다. 경쟁사는 20~40% 수준이다.",
+                "evidence_level": "sourced",
+                "sources": [
+                  {
+                    "title": "[발레로 에너지 (NYS:VLO)] 정제마진 강세 속 Gulf Coast 최대 정유사로 고마진 향유",
+                    "publisher": "iM증권(연합인포맥스)",
+                    "url": "https://rreport.einfomax.co.kr/report/eqlmzezgggekgmcgcgxegcg.pdf",
+                    "date": "2026-09-16",
+                    "quote": "동사 정제설비의 61%는 Gulf Coast에 밀집되어 있는데, 경쟁사들이 약 20~40% 그치는  것  대비  매우  높은  수준이다.",
+                    "verified": "ok",
+                    "httpStatus": 200
+                  }
+                ]
+              },
+              {
+                "id": "l1c",
+                "statement": "메리츠증권에 따르면 발레로는 2분기 주주환원 규모가 26억달러로 조정 영업현금흐름의 59%를 차지했다.",
+                "evidence_level": "sourced",
+                "sources": [
+                  {
+                    "title": "[발레로 에너지 (NYS:VLO)] 정유업 = Printing Money",
+                    "publisher": "메리츠증권(연합인포맥스)",
+                    "url": "https://rreport.einfomax.co.kr/report/eqlmkglqgqeclzzgcgxegcg.pdf",
+                    "date": "2026-09-15",
+                    "quote": "2Q26 주주환원 규모는 $2.6bn으로 조정 영업현금흐름의 59% 차지.",
+                    "verified": "ok",
+                    "httpStatus": 200
+                  }
+                ]
+              }
+            ],
+            "rnk6": 8.79,
+            "rnk1": 77.77,
+            "name": "발레로 에너지"
+          }
+        ],
+        "risks": [
+          {
+            "id": "r1",
+            "statement": "한화증권은 베네수엘라 협정이 장기엔 호재지만 단기 실적에는 효과가 제한적이라고 봤다. 중질유 공급 확대 기대가 빨리 실적에 반영되지 않을 수 있다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "[미국주식] 미 정유주, 베네수엘라 석유 협정 단기적 수혜 제한적",
+                "publisher": "한화증권(연합인포맥스)",
+                "url": "https://rreport.einfomax.co.kr/report/eqllgexmxqgliixgcgxegcg.pdf",
+                "date": "2026-09-01",
+                "quote": "역대 최대 규모의 협정이 장기 전망에는 호재이나, 단기 실적 요인에는 제한적일 것으로 판단된다.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "r2",
+            "statement": "CNBC는 11월 23일 기사 제목에서 정제마진 기반의 가장 돈 되던 에너지 거래가 끝난 듯하다고 전했다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "The biggest money-making energy trade looks over. What to buy instead",
+                "publisher": "CNBC",
+                "url": "https://www.cnbc.com/2026/11/23/refinery-stocks-crack-spreads.html",
+                "date": "2026-11-23",
+                "quote": "The biggest money-making energy trade looks over. What to buy instead",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "sourceGap": "CNBC 기사는 제목만 근거로 썼고, 발레로 외 종목은 직접 다룬 증권사 리포트가 없어 주도주에서 제외했다.",
+        "factcheck": {
+          "verdict": "pass",
+          "removed": [],
+          "reason": "모든 주장이 제공된 출처의 인용문으로 충분히 뒷받침되며, 숫자·날짜·사실이 정확함. 출처 날짜 모두 6개월 이내이고, 주도주 근거들은 발레로 에너지의 실제 실적(정제마진, 시설 경쟁력, 주주환원)을 다룸."
+        },
+        "evidenceCount": 44
+      }
     },
     {
       "key": "Technology|Software - Application",
@@ -4828,7 +5000,165 @@ window.TEAM5_DATA = {
           "name": "헬스에퀴티"
         }
       ],
-      "report": null
+      "report": {
+        "status": "done",
+        "researchedOn": "2026-12-02",
+        "carried": false,
+        "headline": "템퍼스 AI의 3분기 실적 개선과 데이터 수주 확대가 헬스케어 정보서비스 업종 강세를 이끌고 있다.",
+        "summary": "헬스케어 정보서비스 업종은 업종 순위 10위로, 한 달 새 8계단 내려왔지만 상위권을 지키고 있다. 중심은 템퍼스 AI다. 3분기 매출이 23.1% 늘고 제약사와의 데이터 제휴로 비종양 분야에 처음 대형으로 진출했다. 힌지 헬스도 3분기 실적이 예상치를 웃돌았다. 이 흐름이 이어지려면 실적 개선과 신규 수주가 다음 분기에도 확인돼야 한다.",
+        "whyLeading": [
+          {
+            "id": "w1",
+            "statement": "키움증권은 템퍼스 AI의 3분기 매출이 전년 대비 23.1% 늘었고, 데이터 부문이 32.9% 성장했다고 정리했다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "[템퍼스 AI (NAS:TEM)] AI 헬스케어의 특이점이 온다",
+                "publisher": "키움증권(연합인포맥스)",
+                "url": "https://rreport.einfomax.co.kr/report/eqmkeleeqzgexqegcgxegcg.pdf",
+                "date": "2026-11-09",
+                "quote": "- 3Q26 매출액 $412M(YoY +23.1%), 진단 $304M(+20.0%)·데이터 $108M(+32.9%)- 데이터 수주 YTD $550M+: BMS·Pathos $192.5M 제휴로 비종양 첫 대형 진출- FY26 가이던스 하단 상향 $1.60~1.605B, 조정 EBITDA 약 $65M 유지",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ],
+            "statementOriginal": "키움증권은 템퍼스 AI의 3분기 매출이 전년 대비 23.1% 늘었고, 데이터 부문이 32.9% 성장했다고 정리했다. 올해 누적 데이터 수주도 5억 5천만 달러를 넘었다."
+          },
+          {
+            "id": "w2",
+            "statement": "신한투자증권은 템퍼스 AI의 종양 진단기기가 실적 개선을 이끌고, 항암 백신 관련 발언으로 신규 성장 기대가 커졌다고 평가했다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "[템퍼스 AI (NAS:TEM)] 실적 개선 & 항암 백신 기대감",
+                "publisher": "신한투자증권(연합인포맥스)",
+                "url": "https://rreport.einfomax.co.kr/report/eqmixmceizcceqqgcgxegcg.pdf",
+                "date": "2026-11-03",
+                "quote": "- 견조한 실적 확인. 항암 백신, 의료 AI 뛰어넘는 내러티브- 종양 진단기기, 실적 개선 견인. 항암 백신 관련 코멘트로 기대감 확대- 실적 성장세 회복&항암 백신으로 신규 모멘텀 확보",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "w3",
+            "statement": "힌지 헬스는 3분기 주당순이익과 매출이 모두 시장 예상을 웃돌았다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Hinge Health Inc. (HNGE) Beats Q3 Earnings and Revenue Estimates",
+                "publisher": "Zacks",
+                "url": "https://www.nasdaq.com/articles/hinge-health-inc-hnge-beats-q3-earnings-and-revenue-estimates",
+                "date": "2026-11-02",
+                "quote": "Hinge Health Inc. (HNGE) Beats Q3 Earnings and Revenue Estimates",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "leaders": [
+          {
+            "ticker": "TEM",
+            "role": "AI 기반 진단·데이터 사업으로 업종에서 증권사 리포트가 가장 많이 다룬 종목",
+            "why": [
+              {
+                "id": "l1a",
+                "statement": "템퍼스 AI는 3분기 매출이 전년 대비 23.1% 늘었고, 제약사와의 제휴로 비종양 분야에 처음 대형으로 진출했다.",
+                "evidence_level": "sourced",
+                "sources": [
+                  {
+                    "title": "[템퍼스 AI (NAS:TEM)] AI 헬스케어의 특이점이 온다",
+                    "publisher": "키움증권(연합인포맥스)",
+                    "url": "https://rreport.einfomax.co.kr/report/eqmkeleeqzgexqegcgxegcg.pdf",
+                    "date": "2026-11-09",
+                    "quote": "- 3Q26 매출액 $412M(YoY +23.1%), 진단 $304M(+20.0%)·데이터 $108M(+32.9%)- 데이터 수주 YTD $550M+: BMS·Pathos $192.5M 제휴로 비종양 첫 대형 진출- FY26 가이던스 하단 상향 $1.60~1.605B, 조정 EBITDA 약 $65M 유지",
+                    "verified": "ok",
+                    "httpStatus": 200
+                  }
+                ]
+              },
+              {
+                "id": "l1b",
+                "statement": "신한투자증권은 종양 진단기기가 실적 개선을 이끌고 항암 백신이 새 성장 동력이 될 수 있다고 봤다.",
+                "evidence_level": "sourced",
+                "sources": [
+                  {
+                    "title": "[템퍼스 AI (NAS:TEM)] 실적 개선 & 항암 백신 기대감",
+                    "publisher": "신한투자증권(연합인포맥스)",
+                    "url": "https://rreport.einfomax.co.kr/report/eqmixmceizcceqqgcgxegcg.pdf",
+                    "date": "2026-11-03",
+                    "quote": "- 견조한 실적 확인. 항암 백신, 의료 AI 뛰어넘는 내러티브- 종양 진단기기, 실적 개선 견인. 항암 백신 관련 코멘트로 기대감 확대- 실적 성장세 회복&항암 백신으로 신규 모멘텀 확보",
+                    "verified": "ok",
+                    "httpStatus": 200
+                  }
+                ]
+              }
+            ],
+            "rnk6": 17.99,
+            "rnk1": 97.7,
+            "name": "템퍼스 AI"
+          },
+          {
+            "ticker": "HNGE",
+            "role": "디지털 근골격 치료 기업으로 3분기 실적이 예상을 웃돈 종목",
+            "why": [
+              {
+                "id": "l2a",
+                "statement": "힌지 헬스는 3분기 실적과 매출이 모두 시장 예상을 웃돌았다.",
+                "evidence_level": "sourced",
+                "sources": [
+                  {
+                    "title": "Hinge Health Inc. (HNGE) Beats Q3 Earnings and Revenue Estimates",
+                    "publisher": "Zacks",
+                    "url": "https://www.nasdaq.com/articles/hinge-health-inc-hnge-beats-q3-earnings-and-revenue-estimates",
+                    "date": "2026-11-02",
+                    "quote": "Hinge Health Inc. (HNGE) Beats Q3 Earnings and Revenue Estimates",
+                    "verified": "ok",
+                    "httpStatus": 200
+                  }
+                ]
+              }
+            ],
+            "rnk6": 1.94,
+            "rnk1": 73.35,
+            "name": "힌지 헬스"
+          },
+          {
+            "ticker": "GEHC",
+            "role": "의료 영상 장비 업체로 AI 뇌 MRI 도구 확대를 추진",
+            "why": [
+              {
+                "id": "l3a",
+                "statement": "GE 헬스케어는 AI 뇌 MRI 도구를 확대하기 위해 미국 식품의약국(FDA)의 허가를 신청했다.",
+                "evidence_level": "sourced",
+                "sources": [
+                  {
+                    "title": "GE HealthCare (GEHC) Seeks FDA Clearance For Expanded AI Brain MRI Tools",
+                    "publisher": "RTTNews",
+                    "url": "https://www.nasdaq.com/articles/ge-healthcare-gehc-seeks-fda-clearance-expanded-ai-brain-mri-tools",
+                    "date": "2026-11-30",
+                    "quote": "GE HealthCare (GEHC) Seeks FDA Clearance For Expanded AI Brain MRI Tools",
+                    "verified": "ok",
+                    "httpStatus": 200
+                  }
+                ]
+              }
+            ],
+            "rnk6": 11.41,
+            "rnk1": 18.89,
+            "name": "GE 헬스케어 테크놀로지스"
+          }
+        ],
+        "risks": [],
+        "sourceGap": "업종 전반을 다룬 리포트·기사 없음 — 템퍼스 AI 증권사 리포트와 개별 종목 제목 기사 위주로 작성, 리스크 근거 없음.",
+        "factcheck": {
+          "verdict": "pass",
+          "removed": [],
+          "reason": "모든 주장이 제공된 출처의 인용문으로 충분히 뒷받침되며, 숫자·실적 성장·제휴 계약이 정확함. 출처 날짜 모두 6개월 이내이고, 주도주 근거들은 각 회사의 실제 활동(템퍼스 AI 매출·제휴, 힌지 헬스 실적 비트, GE 헬스케어 FDA 신청)을 다룸."
+        },
+        "evidenceCount": 31
+      }
     }
   ]
 };

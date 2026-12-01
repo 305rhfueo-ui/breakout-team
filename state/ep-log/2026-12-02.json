@@ -1,0 +1,125 @@
+{
+  "date": "2026-12-02",
+  "items": [
+    {
+      "ticker": "SN",
+      "price": 240.4199981689453,
+      "category": 5,
+      "confidence": "medium"
+    },
+    {
+      "ticker": "PAYC",
+      "price": 237.4199981689453,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "SLGL",
+      "price": 265,
+      "category": 2,
+      "confidence": "high"
+    },
+    {
+      "ticker": "RBRK",
+      "price": 100.8499984741211,
+      "category": 1,
+      "confidence": "medium"
+    },
+    {
+      "ticker": "SIG",
+      "price": 107.97000122070312,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "ASH",
+      "price": 71.58000183105469,
+      "category": 3,
+      "confidence": "medium"
+    },
+    {
+      "ticker": "PI",
+      "price": 171.8300018310547,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "SR",
+      "price": 85.66000366210938,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "XYZ",
+      "price": 79.51000213623047,
+      "category": 4,
+      "confidence": "medium"
+    },
+    {
+      "ticker": "SNOW",
+      "price": 299.7200012207031,
+      "category": 6,
+      "confidence": "medium"
+    },
+    {
+      "ticker": "CAH",
+      "price": 265.2699890136719,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "PVH",
+      "price": 97.29000091552734,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "MSGE",
+      "price": 80.2699966430664,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "MKTX",
+      "price": 165.35000610351562,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "OGS",
+      "price": 84.30000305175781,
+      "category": 1,
+      "confidence": "medium"
+    },
+    {
+      "ticker": "ICUI",
+      "price": 171.17999267578125,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "USFD",
+      "price": 110.61000061035156,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "SAFT",
+      "price": 103.86000061035156,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "OKTA",
+      "price": 206.27999877929688,
+      "category": 1,
+      "confidence": "medium"
+    },
+    {
+      "ticker": "CFFI",
+      "price": 106.1500015258789,
+      "category": 6,
+      "confidence": "low"
+    }
+  ]
+}

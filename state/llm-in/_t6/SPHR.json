@@ -1,0 +1,720 @@
+{
+ "ticker": "SPHR",
+ "date": "2026-12-02",
+ "session": "2026-12-01",
+ "source": "list",
+ "plan": {
+  "ticker": "SPHR",
+  "name": "스피어 엔터테인먼트",
+  "sector": "Communication Services",
+  "industry": "Entertainment",
+  "price": 138.3000030517578,
+  "grade": "—",
+  "state": "none",
+  "pivot": null,
+  "stop": null,
+  "distToPivotPct": null,
+  "distToPivotAdr": null,
+  "riskPerSharePct": null,
+  "adrPct": 5.78,
+  "extensionAdr": 1.18,
+  "breakDate": null,
+  "metrics": null,
+  "reasons": [
+   "쉬는 구간 없음"
+  ],
+  "earnings": null
+ },
+ "site": {
+  "rs": {
+   "m1": {
+    "v": 0.3335364325221493,
+    "pct": 98.96302975653742
+   },
+   "m3": {
+    "v": 0.03818487940117675,
+    "pct": 49.729486023444544
+   },
+   "m6": {
+    "v": 0.006010966394411947,
+    "pct": 37.556357078449054
+   }
+  },
+  "ret1m": 31.73,
+  "ret3m": -2.89,
+  "ret6m": -2.61,
+  "marketCap": "4.80B",
+  "volx": 0.74,
+  "volSurgeWk": 0.95,
+  "high52": 76.14,
+  "newHigh52": false,
+  "adr": 5.78,
+  "div50": 15.7,
+  "div200": 3.78,
+  "targetStatus": true,
+  "saleCy": 9.49,
+  "saleNy": 1.19,
+  "epsCy": -326.6,
+  "epsNy": -56.72,
+  "cyTrend": 213.13,
+  "nyTrend": 30.89,
+  "est": {
+   "cyCur": -6.2,
+   "cy30": -1.98,
+   "nyCur": -2.68333,
+   "ny30": -2.05
+  },
+  "fs": {
+   "sale": [
+    10.95,
+    37.72,
+    null
+   ],
+   "ni": [
+    -125.55,
+    "적자축소",
+    null
+   ],
+   "opm": [
+    -19.53,
+    1.86,
+    7.34
+   ],
+   "updated": "2026-09-17 05:53:54"
+  },
+  "qualifiedBy": [
+   "1mo"
+  ],
+  "top2Since": {
+   "m1": "2026-11-30",
+   "m3": null,
+   "m6": null
+  },
+  "top2Streak": {
+   "m1": 2,
+   "m3": 0,
+   "m6": 0
+  }
+ },
+ "eye": null,
+ "detail": {
+  "fetchedAt": "2026-12-02",
+  "nameKo": "스피어 엔터테인먼트",
+  "nameEn": "SPHERE ENTERTAINMENT CO",
+  "financials": {
+   "profitLabel": "영업이익",
+   "marginLabel": "영업이익률",
+   "unit": "USD",
+   "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001795250&type=10-Q",
+   "quarters": [
+    {
+     "periodEnd": "2026-09-30",
+     "derived": false,
+     "revenue": 274214000,
+     "profit": -240571000,
+     "netIncome": -176038000,
+     "margin": -87.7,
+     "yoy": {
+      "revenue": 4.6,
+      "profit": -47.5,
+      "netIncome": -40.1,
+      "priorEnd": "2025-09-30"
+     }
+    },
+    {
+     "periodEnd": "2026-06-30",
+     "derived": false,
+     "revenue": 313203000,
+     "profit": -61262000,
+     "netIncome": -38327000,
+     "margin": -19.6,
+     "yoy": {
+      "revenue": 11,
+      "profit": -22.1,
+      "netIncome": -125.2,
+      "priorEnd": "2025-06-30"
+     }
+    },
+    {
+     "periodEnd": "2026-03-31",
+     "derived": false,
+     "revenue": 385973000,
+     "profit": 7202000,
+     "netIncome": 4460000,
+     "margin": 1.9,
+     "yoy": {
+      "revenue": 37.8,
+      "profit": 109.2,
+      "netIncome": 105.4,
+      "priorEnd": "2025-03-31"
+     }
+    },
+    {
+     "periodEnd": "2025-12-31",
+     "derived": true,
+     "revenue": 393843000,
+     "profit": 28921000,
+     "netIncome": 63907000,
+     "margin": 7.3,
+     "yoy": {
+      "revenue": null,
+      "profit": 120.2,
+      "netIncome": 150.7,
+      "priorEnd": null
+     }
+    }
+   ]
+  },
+  "news": {
+   "items": [
+    {
+     "title": "What Sphere Entertainment (SPHR) Said on Its Q3 Earnings Call",
+     "url": "https://www.nasdaq.com/articles/what-sphere-entertainment-sphr-said-its-q3-earnings-call",
+     "date": "2026-11-08",
+     "publisher": "MarketBeat"
+    },
+    {
+     "title": "Sphere Ent (SPHR) Q1 2027 Earnings Call Transcript",
+     "url": "https://www.nasdaq.com/articles/sphere-ent-sphr-q1-2027-earnings-call-transcript",
+     "date": "2026-11-05",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "Sphere Entertainment (SPHR) Reports Q3 Loss, Beats Revenue Estimates",
+     "url": "https://www.nasdaq.com/articles/sphere-entertainment-sphr-reports-q3-loss-beats-revenue-estimates",
+     "date": "2026-11-05",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Sphere Entertainment (SPHR) Q3 Earnings: Taking a Look at Key Metrics Versus Estimates",
+     "url": "https://www.nasdaq.com/articles/sphere-entertainment-sphr-q3-earnings-taking-look-key-metrics-versus-estimates",
+     "date": "2026-11-05",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Earnings Preview: Sphere Entertainment (SPHR) Q3 Earnings Expected to Decline",
+     "url": "https://www.nasdaq.com/articles/earnings-preview-sphere-entertainment-sphr-q3-earnings-expected-decline",
+     "date": "2026-10-27",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Sphere Entertainment Consensus Price Target Decreased by 10.03% to $167.71",
+     "url": "https://www.nasdaq.com/articles/sphere-entertainment-consensus-price-target-decreased-1003-16771",
+     "date": "2026-10-23",
+     "publisher": "Fintel"
+    },
+    {
+     "title": "Sphere Entertainment Q2 Earnings Call Highlights",
+     "url": "https://www.nasdaq.com/articles/sphere-entertainment-q2-earnings-call-highlights",
+     "date": "2026-08-01",
+     "publisher": "MarketBeat"
+    },
+    {
+     "title": "Compared to Estimates, Sphere Entertainment (SPHR) Q2 Earnings: A Look at Key Metrics",
+     "url": "https://www.nasdaq.com/articles/compared-estimates-sphere-entertainment-sphr-q2-earnings-look-key-metrics",
+     "date": "2026-07-30",
+     "publisher": "Zacks"
+    }
+   ]
+  },
+  "filings": [
+   {
+    "form": "8-K",
+    "filingDate": "2026-11-05",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1795250/000162828026070586/sphr-20261105.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-10-27",
+    "itemsKo": [
+     "기타 중요사건",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1795250/000119312526434276/d160258d8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-07-30",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1795250/000162828026050809/sphr-20260730.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-06-12",
+    "itemsKo": [
+     "주주총회 표결"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1795250/000119312526269473/d75993d8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-05-05",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1795250/000162828026030130/sphr-20260505.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-02-12",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1795250/000162828026007482/sphr-20260212.htm"
+   }
+  ],
+  "krReports": {
+   "total": 0,
+   "reports": []
+  }
+ },
+ "detailNote": null,
+ "reportPdfs": [],
+ "cnbc": [
+  {
+   "title": "Cramer's lightning round: Buy Sphere Entertainment",
+   "url": "https://www.cnbc.com/2026/09/11/cramers-lightning-round-buy-sphere-entertainment.html",
+   "date": "2026-09-11",
+   "publisher": "CNBC",
+   "kind": "article"
+  }
+ ],
+ "kis": {
+  "ticker": "SPHR",
+  "fetchedAt": "2026-12-01",
+  "source": "한국투자증권 Open API",
+  "per": 30.14,
+  "pbr": 2.53,
+  "eps": 4.58,
+  "bps": 54.51,
+  "shares": 29046900,
+  "marketCapM": 4010,
+  "high52": 181.63,
+  "high52Date": "2026-08-13",
+  "low52": 80.28,
+  "low52Date": "2025-12-03",
+  "last": 138.06,
+  "prevClose": 138.06,
+  "nameKo": "스피어 엔터테인먼트",
+  "nameEn": "SPHERE ENTERTAINMENT CO",
+  "listedOn": "2023-04-21",
+  "exchange": "뉴욕거래소",
+  "listedShares": 29046900
+ },
+ "estimates": {
+  "ticker": "SPHR",
+  "url": "https://finance.yahoo.com/quote/SPHR/analysis/",
+  "fetchedAt": "2026-12-01",
+  "source": "Yahoo Finance",
+  "periods": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "eps": -0.25,
+    "epsLow": -0.36,
+    "epsHigh": -0.15,
+    "epsYearAgo": 1.55,
+    "epsAnalysts": 3,
+    "epsGrowth": -115.9,
+    "epsCur": "USD",
+    "rev": 361584220,
+    "revAnalysts": 11,
+    "revYearAgo": 394283000,
+    "revGrowth": -8.3,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "eps": -0.39,
+    "epsLow": -0.61,
+    "epsHigh": -0.18,
+    "epsYearAgo": 0.14,
+    "epsAnalysts": 2,
+    "epsGrowth": -382.1,
+    "epsCur": "USD",
+    "rev": 342230940,
+    "revAnalysts": 9,
+    "revYearAgo": 386412000,
+    "revGrowth": -11.4,
+    "revCur": "USD"
+   },
+   {
+    "period": "0y",
+    "endDate": "2026-12-31",
+    "eps": -6.2,
+    "epsLow": -6.2,
+    "epsHigh": -6.2,
+    "epsYearAgo": 2.74,
+    "epsAnalysts": 1,
+    "epsGrowth": -326.6,
+    "epsCur": "USD",
+    "rev": 1335767800,
+    "revAnalysts": 12,
+    "revYearAgo": 1220045000,
+    "revGrowth": 9.5,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1y",
+    "endDate": "2027-12-31",
+    "eps": -2.68,
+    "epsLow": -2.82,
+    "epsHigh": -2.45,
+    "epsYearAgo": -6.2,
+    "epsAnalysts": 3,
+    "epsGrowth": 56.7,
+    "epsCur": "USD",
+    "rev": 1351686190,
+    "revAnalysts": 12,
+    "revYearAgo": 1335767800,
+    "revGrowth": 1.2,
+    "revCur": "USD"
+   }
+  ],
+  "changes": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "cur": "USD",
+    "now": -0.25,
+    "d7": -217.5,
+    "d30": -153,
+    "d90": -150.3,
+    "ago90": 0.49,
+    "up7": 0,
+    "up30": 0,
+    "down7": 1,
+    "down30": 2
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "cur": "USD",
+    "now": -0.39,
+    "d7": -38.6,
+    "d30": -690,
+    "d90": -9.7,
+    "ago90": -0.36,
+    "up7": 0,
+    "up30": 0,
+    "down7": 1,
+    "down30": 2
+   },
+   {
+    "period": "0y",
+    "endDate": "2026-12-31",
+    "cur": "USD",
+    "now": -6.2,
+    "d7": -164.4,
+    "d30": -213.1,
+    "d90": -229.8,
+    "ago90": -1.88,
+    "up7": 0,
+    "up30": 0,
+    "down7": 2,
+    "down30": 1
+   },
+   {
+    "period": "+1y",
+    "endDate": "2027-12-31",
+    "cur": "USD",
+    "now": -2.68,
+    "d7": 3.8,
+    "d30": -30.9,
+    "d90": -25.4,
+    "ago90": -2.14,
+    "up7": 0,
+    "up30": 0,
+    "down7": 1,
+    "down30": 2
+   }
+  ],
+  "surprises": [
+   {
+    "quarter": "2026-09-30",
+    "actual": -0.96,
+    "estimate": -1.67,
+    "surprisePct": 42.4,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-06-30",
+    "actual": -0.62,
+    "estimate": -1.39,
+    "surprisePct": 55.6,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-03-31",
+    "actual": 0.14,
+    "estimate": -0.44,
+    "surprisePct": 131.8,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2025-12-31",
+    "actual": 1.55,
+    "estimate": -0.19,
+    "surprisePct": 901.2,
+    "cur": "USD"
+   }
+  ],
+  "beats": 4,
+  "ratings": {
+   "upgrades": 0,
+   "downgrades": 0,
+   "initiations": 0,
+   "ptRaised": 1,
+   "ptLowered": 9,
+   "total": 10,
+   "recent": [
+    {
+     "date": "2026-11-07",
+     "firm": "JP Morgan",
+     "action": "main",
+     "from": "Overweight",
+     "to": "Overweight",
+     "ptAction": "Lowers",
+     "pt": 160,
+     "ptPrior": 164
+    },
+    {
+     "date": "2026-11-06",
+     "firm": "BTIG",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Lowers",
+     "pt": 145,
+     "ptPrior": 160
+    },
+    {
+     "date": "2026-11-06",
+     "firm": "Guggenheim",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Lowers",
+     "pt": 175,
+     "ptPrior": 180
+    },
+    {
+     "date": "2026-10-27",
+     "firm": "Morgan Stanley",
+     "action": "main",
+     "from": "Overweight",
+     "to": "Overweight",
+     "ptAction": "Lowers",
+     "pt": 150,
+     "ptPrior": 170
+    },
+    {
+     "date": "2026-10-23",
+     "firm": "Piper Sandler",
+     "action": "reit",
+     "from": "Overweight",
+     "to": "Overweight",
+     "ptAction": "Lowers",
+     "pt": 145,
+     "ptPrior": 185
+    },
+    {
+     "date": "2026-10-21",
+     "firm": "Susquehanna",
+     "action": "main",
+     "from": "Positive",
+     "to": "Positive",
+     "ptAction": "Lowers",
+     "pt": 158,
+     "ptPrior": 182
+    },
+    {
+     "date": "2026-10-14",
+     "firm": "Guggenheim",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Lowers",
+     "pt": 180,
+     "ptPrior": 208
+    },
+    {
+     "date": "2026-10-06",
+     "firm": "StoneX",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Lowers",
+     "pt": 125,
+     "ptPrior": 175
+    },
+    {
+     "date": "2026-10-06",
+     "firm": "BTIG",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Lowers",
+     "pt": 160,
+     "ptPrior": 190
+    },
+    {
+     "date": "2026-09-02",
+     "firm": "Guggenheim",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Raises",
+     "pt": 208,
+     "ptPrior": 193
+    }
+   ]
+  },
+  "nextEarnings": {
+   "date": "2027-02-11",
+   "upcoming": true,
+   "estimated": true
+  }
+ },
+ "chart": {
+  "lastBar": "2026-12-01",
+  "numbers": {
+   "price": 138.3,
+   "ma20": 123.96,
+   "ma50": 119.53,
+   "ma150": 137.94,
+   "distMA50": 15.7,
+   "periodHigh": 181.63,
+   "pullbackFromHigh": -23.86,
+   "volRatio20": 0.65,
+   "dryUpRatio": 0.68
+  },
+  "last10": [
+   {
+    "d": "2026-11-17",
+    "o": 125.73,
+    "h": 127.02,
+    "l": 122,
+    "c": 122.93,
+    "v": 641300,
+    "clsPos": 19,
+    "gapPct": 0.19
+   },
+   {
+    "d": "2026-11-18",
+    "o": 123.74,
+    "h": 129.43,
+    "l": 123.17,
+    "c": 125.8,
+    "v": 898200,
+    "clsPos": 42,
+    "gapPct": 0.66
+   },
+   {
+    "d": "2026-11-19",
+    "o": 126.05,
+    "h": 132.29,
+    "l": 125.3,
+    "c": 125.53,
+    "v": 1018700,
+    "clsPos": 3,
+    "gapPct": 0.2
+   },
+   {
+    "d": "2026-11-20",
+    "o": 123.48,
+    "h": 126.2,
+    "l": 117.39,
+    "c": 119.27,
+    "v": 1448000,
+    "clsPos": 21,
+    "gapPct": -1.63
+   },
+   {
+    "d": "2026-11-23",
+    "o": 123.47,
+    "h": 127.95,
+    "l": 121.99,
+    "c": 127.39,
+    "v": 586500,
+    "clsPos": 91,
+    "gapPct": 3.52
+   },
+   {
+    "d": "2026-11-24",
+    "o": 125.42,
+    "h": 129.83,
+    "l": 121.97,
+    "c": 128.5,
+    "v": 618000,
+    "clsPos": 83,
+    "gapPct": -1.55
+   },
+   {
+    "d": "2026-11-25",
+    "o": 125.93,
+    "h": 132.91,
+    "l": 123.78,
+    "c": 130.19,
+    "v": 550900,
+    "clsPos": 70,
+    "gapPct": -2
+   },
+   {
+    "d": "2026-11-27",
+    "o": 132.79,
+    "h": 135.77,
+    "l": 130.99,
+    "c": 132.28,
+    "v": 267000,
+    "clsPos": 27,
+    "gapPct": 2
+   },
+   {
+    "d": "2026-11-30",
+    "o": 132.52,
+    "h": 138.81,
+    "l": 131.13,
+    "c": 138.06,
+    "v": 881200,
+    "clsPos": 90,
+    "gapPct": 0.18
+   },
+   {
+    "d": "2026-12-01",
+    "o": 137.57,
+    "h": 139.87,
+    "l": 136.26,
+    "c": 138.3,
+    "v": 549202,
+    "clsPos": 57,
+    "gapPct": -0.35
+   }
+  ],
+  "png3m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/SPHR-3m.png",
+  "png6m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/SPHR-6m.png"
+ },
+ "market": {
+  "verdict": "red",
+  "ko": "🔴 10일선이 20일선 아래 30일째(2026-10-19부터) — 새로 사지 않고, 들고 있는 것도 정리 검토",
+  "finraKo": "🟢 빚내서 산 주식(마진부채)이 1년 전보다 +22.4% — 정상 범위",
+  "finraLevel": "normal"
+ },
+ "nDeep": null
+}

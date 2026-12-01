@@ -1,0 +1,269 @@
+{
+ "ticker": "SPHR",
+ "sector": "Communication Services",
+ "industry": "Entertainment",
+ "nameKo": "스피어 엔터테인먼트",
+ "site": {
+  "targetStatus": true,
+  "saleCy": 9.49,
+  "saleNy": 1.19,
+  "epsCy": -326.6,
+  "epsNy": -56.72,
+  "est": {
+   "cyCur": -6.2,
+   "cy30": -1.98,
+   "nyCur": -2.68333,
+   "ny30": -2.05
+  },
+  "newHigh52": false,
+  "bbCenterBrk5d": false,
+  "fs": {
+   "sale": [
+    10.95,
+    37.72,
+    null
+   ],
+   "ni": [
+    -125.55,
+    "적자축소",
+    null
+   ],
+   "opm": [
+    -19.53,
+    1.86,
+    7.34
+   ],
+   "updated": "2026-09-17 05:53:54"
+  },
+  "qualifiedBy": [
+   "1mo"
+  ],
+  "top2Since": {
+   "m1": "2026-11-30",
+   "m3": null,
+   "m6": null
+  },
+  "top2Streak": {
+   "m1": 2,
+   "m3": 0,
+   "m6": 0
+  }
+ },
+ "detail": {
+  "fetchedAt": "2026-12-02",
+  "nameKo": "스피어 엔터테인먼트",
+  "nameEn": "SPHERE ENTERTAINMENT CO",
+  "financials": {
+   "profitLabel": "영업이익",
+   "marginLabel": "영업이익률",
+   "unit": "USD",
+   "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001795250&type=10-Q",
+   "quarters": [
+    {
+     "periodEnd": "2026-09-30",
+     "derived": false,
+     "revenue": 274214000,
+     "profit": -240571000,
+     "netIncome": -176038000,
+     "margin": -87.7,
+     "yoy": {
+      "revenue": 4.6,
+      "profit": -47.5,
+      "netIncome": -40.1,
+      "priorEnd": "2025-09-30"
+     }
+    },
+    {
+     "periodEnd": "2026-06-30",
+     "derived": false,
+     "revenue": 313203000,
+     "profit": -61262000,
+     "netIncome": -38327000,
+     "margin": -19.6,
+     "yoy": {
+      "revenue": 11,
+      "profit": -22.1,
+      "netIncome": -125.2,
+      "priorEnd": "2025-06-30"
+     }
+    },
+    {
+     "periodEnd": "2026-03-31",
+     "derived": false,
+     "revenue": 385973000,
+     "profit": 7202000,
+     "netIncome": 4460000,
+     "margin": 1.9,
+     "yoy": {
+      "revenue": 37.8,
+      "profit": 109.2,
+      "netIncome": 105.4,
+      "priorEnd": "2025-03-31"
+     }
+    },
+    {
+     "periodEnd": "2025-12-31",
+     "derived": true,
+     "revenue": 393843000,
+     "profit": 28921000,
+     "netIncome": 63907000,
+     "margin": 7.3,
+     "yoy": {
+      "revenue": null,
+      "profit": 120.2,
+      "netIncome": 150.7,
+      "priorEnd": null
+     }
+    }
+   ]
+  },
+  "news": {
+   "items": [
+    {
+     "title": "What Sphere Entertainment (SPHR) Said on Its Q3 Earnings Call",
+     "url": "https://www.nasdaq.com/articles/what-sphere-entertainment-sphr-said-its-q3-earnings-call",
+     "date": "2026-11-08",
+     "publisher": "MarketBeat"
+    },
+    {
+     "title": "Sphere Ent (SPHR) Q1 2027 Earnings Call Transcript",
+     "url": "https://www.nasdaq.com/articles/sphere-ent-sphr-q1-2027-earnings-call-transcript",
+     "date": "2026-11-05",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "Sphere Entertainment (SPHR) Reports Q3 Loss, Beats Revenue Estimates",
+     "url": "https://www.nasdaq.com/articles/sphere-entertainment-sphr-reports-q3-loss-beats-revenue-estimates",
+     "date": "2026-11-05",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Sphere Entertainment (SPHR) Q3 Earnings: Taking a Look at Key Metrics Versus Estimates",
+     "url": "https://www.nasdaq.com/articles/sphere-entertainment-sphr-q3-earnings-taking-look-key-metrics-versus-estimates",
+     "date": "2026-11-05",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Earnings Preview: Sphere Entertainment (SPHR) Q3 Earnings Expected to Decline",
+     "url": "https://www.nasdaq.com/articles/earnings-preview-sphere-entertainment-sphr-q3-earnings-expected-decline",
+     "date": "2026-10-27",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Sphere Entertainment Consensus Price Target Decreased by 10.03% to $167.71",
+     "url": "https://www.nasdaq.com/articles/sphere-entertainment-consensus-price-target-decreased-1003-16771",
+     "date": "2026-10-23",
+     "publisher": "Fintel"
+    },
+    {
+     "title": "Sphere Entertainment Q2 Earnings Call Highlights",
+     "url": "https://www.nasdaq.com/articles/sphere-entertainment-q2-earnings-call-highlights",
+     "date": "2026-08-01",
+     "publisher": "MarketBeat"
+    },
+    {
+     "title": "Compared to Estimates, Sphere Entertainment (SPHR) Q2 Earnings: A Look at Key Metrics",
+     "url": "https://www.nasdaq.com/articles/compared-estimates-sphere-entertainment-sphr-q2-earnings-look-key-metrics",
+     "date": "2026-07-30",
+     "publisher": "Zacks"
+    }
+   ]
+  },
+  "filings": [
+   {
+    "form": "8-K",
+    "filingDate": "2026-11-05",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1795250/000162828026070586/sphr-20261105.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-10-27",
+    "itemsKo": [
+     "기타 중요사건",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1795250/000119312526434276/d160258d8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-07-30",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1795250/000162828026050809/sphr-20260730.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-06-12",
+    "itemsKo": [
+     "주주총회 표결"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1795250/000119312526269473/d75993d8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-05-05",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1795250/000162828026030130/sphr-20260505.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-02-12",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1795250/000162828026007482/sphr-20260212.htm"
+   }
+  ],
+  "krReports": {
+   "total": 0,
+   "reports": []
+  }
+ },
+ "cnbc": [
+  {
+   "title": "Cramer's lightning round: Buy Sphere Entertainment",
+   "url": "https://www.cnbc.com/2026/09/11/cramers-lightning-round-buy-sphere-entertainment.html",
+   "date": "2026-09-11",
+   "publisher": "CNBC",
+   "kind": "article"
+  }
+ ],
+ "kis": {
+  "ticker": "SPHR",
+  "fetchedAt": "2026-12-01",
+  "source": "한국투자증권 Open API",
+  "per": 30.14,
+  "pbr": 2.53,
+  "eps": 4.58,
+  "bps": 54.51,
+  "shares": 29046900,
+  "marketCapM": 4010,
+  "high52": 181.63,
+  "high52Date": "2026-08-13",
+  "low52": 80.28,
+  "low52Date": "2025-12-03",
+  "last": 138.06,
+  "prevClose": 138.06,
+  "nameKo": "스피어 엔터테인먼트",
+  "nameEn": "SPHERE ENTERTAINMENT CO",
+  "listedOn": "2023-04-21",
+  "exchange": "뉴욕거래소",
+  "listedShares": 29046900
+ }
+}

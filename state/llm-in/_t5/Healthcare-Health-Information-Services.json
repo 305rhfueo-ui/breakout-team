@@ -1,0 +1,332 @@
+{
+ "key": "Healthcare|Health Information Services",
+ "sector": "Healthcare",
+ "industry": "Health Information Services",
+ "industryKo": "헬스케어 정보서비스",
+ "frank": 10,
+ "frank25dChg": -8,
+ "finalWrs": 0.2456,
+ "count": 5,
+ "winRatePct": 100,
+ "members": [
+  {
+   "ticker": "HNGE",
+   "rs1": -0.0451278798973182,
+   "rs3": 0.24054625803478413,
+   "rs6": 0.7786028451476813,
+   "rnk1": 73.35,
+   "rnk3": 8.7,
+   "rnk6": 1.94,
+   "ret1d": -0.14,
+   "high52": 85.75,
+   "dollarVolM": 167.5,
+   "marketCap": "9.03B",
+   "name": "힌지 헬스"
+  },
+  {
+   "ticker": "VEEV",
+   "rs1": -0.11822707645530145,
+   "rs3": 0.03301541697378092,
+   "rs6": 0.6546246862535817,
+   "rnk1": 91.66,
+   "rnk3": 52.25,
+   "rnk6": 2.75,
+   "ret1d": 0.32,
+   "high52": 81.51,
+   "dollarVolM": 360.2,
+   "marketCap": "43.97B",
+   "name": "비바 시스템스"
+  },
+  {
+   "ticker": "GEHC",
+   "rs1": 0.06919074197773833,
+   "rs3": 0.2841760933362155,
+   "rs6": 0.34722227461202565,
+   "rnk1": 18.89,
+   "rnk3": 4.82,
+   "rnk6": 11.41,
+   "ret1d": 0.67,
+   "high52": 93.49,
+   "dollarVolM": 314.3,
+   "marketCap": "38.26B",
+   "name": "GE 헬스케어 테크놀로지스"
+  },
+  {
+   "ticker": "TEM",
+   "rs1": -0.19588790828597788,
+   "rs3": 0.02393786696567493,
+   "rs6": 0.28166312777923236,
+   "rnk1": 97.7,
+   "rnk3": 54.78,
+   "rnk6": 17.99,
+   "ret1d": 3.27,
+   "high52": 69.4,
+   "dollarVolM": 668.3,
+   "marketCap": "10.20B",
+   "name": "템퍼스 AI"
+  },
+  {
+   "ticker": "HQY",
+   "rs1": -0.07440427658395954,
+   "rs3": 0.048376996851294984,
+   "rs6": 0.08278056158109942,
+   "rnk1": 82.91,
+   "rnk3": 48.29,
+   "rnk6": 48.02,
+   "ret1d": -0.38,
+   "high52": 85.5,
+   "dollarVolM": 122.6,
+   "marketCap": "8.01B",
+   "name": "헬스에퀴티"
+  }
+ ],
+ "evidence": {
+  "HNGE": {
+   "cnbc": [
+    {
+     "title": "Cramer's lightning round: Buy Energy Transfer",
+     "url": "https://www.cnbc.com/2026/09/14/cramers-lightning-round-buy-energy-transfer.html",
+     "date": "2026-09-14",
+     "publisher": "CNBC",
+     "kind": "article"
+    },
+    {
+     "title": "Jim Cramer says investors are too focused on AI stocks. Here’s where he says to look instead",
+     "url": "https://www.cnbc.com/2026/09/08/jim-cramer-investors-focused-ai-stocks.html",
+     "date": "2026-09-08",
+     "publisher": "CNBC",
+     "kind": "article"
+    },
+    {
+     "title": "Cramer's lightning round: Buy Hinge Health",
+     "url": "https://www.cnbc.com/2026/08/11/cramers-lightning-round-buy-hinge-health.html",
+     "date": "2026-08-11",
+     "publisher": "CNBC",
+     "kind": "article"
+    },
+    {
+     "title": "Hinge Health CEO Daniel Perez goes one-on-one with JIm Cramer",
+     "url": "https://www.cnbc.com/investingclub/video/2026/11/02/hinge-health-ceo-daniel-perez-goes-one-on-one-with-jim-cramer.html",
+     "date": "2026-11-02",
+     "publisher": "CNBC",
+     "kind": "video"
+    },
+    {
+     "title": "Daniel Perez, Hinge Health CEO: Fortt Knox Earnings",
+     "url": "https://www.cnbc.com/video/2026/08/04/daniel-perez-hinge-health-ceo-fortt-knox-earnings.html",
+     "date": "2026-08-04",
+     "publisher": "CNBC",
+     "kind": "video"
+    }
+   ],
+   "reports": [],
+   "news": [
+    {
+     "title": "Bull of the Day: Hinge Health, Inc. (HNGE)",
+     "url": "https://www.nasdaq.com/articles/bull-day-hinge-health-inc-hnge",
+     "date": "2026-11-10",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Earnings Estimates Rising for Hinge Health Inc. (HNGE): Will It Gain?",
+     "url": "https://www.nasdaq.com/articles/earnings-estimates-rising-hinge-health-inc-hnge-will-it-gain",
+     "date": "2026-11-09",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Hinge Health (HNGE) Q3 2026 Earnings Call Transcript",
+     "url": "https://www.nasdaq.com/articles/hinge-health-hnge-q3-2026-earnings-call-transcript",
+     "date": "2026-11-03",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "What Hinge Health (HNGE) Said on Its Q3 Earnings Call",
+     "url": "https://www.nasdaq.com/articles/what-hinge-health-hnge-said-its-q3-earnings-call",
+     "date": "2026-11-03",
+     "publisher": "MarketBeat"
+    },
+    {
+     "title": "Hinge Health Inc. (HNGE) Beats Q3 Earnings and Revenue Estimates",
+     "url": "https://www.nasdaq.com/articles/hinge-health-inc-hnge-beats-q3-earnings-and-revenue-estimates",
+     "date": "2026-11-02",
+     "publisher": "Zacks"
+    }
+   ]
+  },
+  "VEEV": {
+   "cnbc": [
+    {
+     "title": "Biotechs buck a sluggish IPO market, but investors should tread warily",
+     "url": "https://www.cnbc.com/2026/10/28/biotech-ipo-market-investor-risks.html",
+     "date": "2026-10-28",
+     "publisher": "CNBC",
+     "kind": "article"
+    },
+    {
+     "title": "Jim Cramer's top 10 things to watch in the stock market Monday",
+     "url": "https://www.cnbc.com/investingclub/2026/10/19/jim-cramers-top-10-things-to-watch-in-the-stock-market-monday.html",
+     "date": "2026-10-19",
+     "publisher": "CNBC",
+     "kind": "article"
+    },
+    {
+     "title": "Stocks making the biggest moves midday: Nvidia, Hormel, HP, Best Buy & more",
+     "url": "https://www.cnbc.com/2026/08/27/stocks-making-the-biggest-moves-midday-nvda-okta-hrl-veev.html",
+     "date": "2026-08-27",
+     "publisher": "CNBC",
+     "kind": "article"
+    },
+    {
+     "title": "Stocks making the biggest moves after hours: Nvidia, Salesforce, CrowdStrike, Urban Outfitters and more",
+     "url": "https://www.cnbc.com/2026/08/26/stocks-making-the-biggest-moves-after-hours-nvda-crm-crwd-urbn-and-more.html",
+     "date": "2026-08-26",
+     "publisher": "CNBC",
+     "kind": "article"
+    },
+    {
+     "title": "We have almost 200 customers on Veeva Basics, says CEO Peter Gassner",
+     "url": "https://www.cnbc.com/investingclub/video/2026/10/07/we-have-almost-200-customers-on-veeva-basics-says-ceo-peter-gassner.html",
+     "date": "2026-10-07",
+     "publisher": "CNBC",
+     "kind": "video"
+    }
+   ],
+   "reports": [],
+   "news": [
+    {
+     "title": "Is Trending Stock Veeva Systems Inc. (VEEV) a Buy Now?",
+     "url": "https://www.nasdaq.com/articles/trending-stock-veeva-systems-inc-veev-buy-now",
+     "date": "2026-11-26",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Veeva Systems (VEEV) Advances While Market Declines: Some Information for Investors",
+     "url": "https://www.nasdaq.com/articles/veeva-systems-veev-advances-while-market-declines-some-information-investors",
+     "date": "2026-11-24",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Veeva (VEEV) Is Considered a Good Investment by Brokers: Is That True?",
+     "url": "https://www.nasdaq.com/articles/veeva-veev-considered-good-investment-brokers-true",
+     "date": "2026-11-18",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Why Veeva Systems (VEEV) Dipped More Than Broader Market Today",
+     "url": "https://www.nasdaq.com/articles/why-veeva-systems-veev-dipped-more-broader-market-today-0",
+     "date": "2026-11-17",
+     "publisher": "Zacks"
+    }
+   ]
+  },
+  "GEHC": {
+   "cnbc": [
+    {
+     "title": "Buy the dip on GE Healthcare, says Needham",
+     "url": "https://www.cnbc.com/2026/09/22/buy-the-dip-on-ge-healthcare-says-needham.html",
+     "date": "2026-09-22",
+     "publisher": "CNBC",
+     "kind": "article"
+    }
+   ],
+   "reports": [],
+   "news": [
+    {
+     "title": "Earnings Growth & Price Strength Make GE HealthCare Technologies (GEHC) a Stock to Watch",
+     "url": "https://www.nasdaq.com/articles/earnings-growth-price-strength-make-ge-healthcare-technologies-gehc-stock-watch",
+     "date": "2026-11-30",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "GE HealthCare (GEHC) Seeks FDA Clearance For Expanded AI Brain MRI Tools",
+     "url": "https://www.nasdaq.com/articles/ge-healthcare-gehc-seeks-fda-clearance-expanded-ai-brain-mri-tools",
+     "date": "2026-11-30",
+     "publisher": "RTTNews"
+    }
+   ]
+  },
+  "TEM": {
+   "cnbc": [],
+   "reports": [
+    {
+     "title": "[템퍼스 AI (NAS:TEM)] AI 헬스케어의 특이점이 온다",
+     "broker": "키움증권",
+     "analyst": "신민수",
+     "date": "2026-11-09",
+     "summary": "- 3Q26 매출액 $412M(YoY +23.1%), 진단 $304M(+20.0%)·데이터 $108M(+32.9%)- 데이터 수주 YTD $550M+: BMS·Pathos $192.5M 제휴로 비종양 첫 대형 진출- FY26 가이던스 하단 상향 $1.60~1.605B, 조정 EBITDA 약 $65M 유지",
+     "url": "https://rreport.einfomax.co.kr/report/eqmkeleeqzgexqegcgxegcg.pdf",
+     "via": "연합인포맥스"
+    },
+    {
+     "title": "[템퍼스 AI (NAS:TEM)] 실적 개선 & 항암 백신 기대감",
+     "broker": "신한투자증권",
+     "analyst": "하헌호",
+     "date": "2026-11-03",
+     "summary": "- 견조한 실적 확인. 항암 백신, 의료 AI 뛰어넘는 내러티브- 종양 진단기기, 실적 개선 견인. 항암 백신 관련 코멘트로 기대감 확대- 실적 성장세 회복&항암 백신으로 신규 모멘텀 확보",
+     "url": "https://rreport.einfomax.co.kr/report/eqmixmceizcceqqgcgxegcg.pdf",
+     "via": "연합인포맥스"
+    }
+   ],
+   "news": [
+    {
+     "title": "TEM Q3 Earnings Call Highlights Growth and 2027 Pricing Upside",
+     "url": "https://www.nasdaq.com/articles/tem-q3-earnings-call-highlights-growth-and-2027-pricing-upside",
+     "date": "2026-11-03",
+     "publisher": "Zacks"
+    }
+   ]
+  },
+  "HQY": {
+   "cnbc": [
+    {
+     "title": "How companies are dealing with rising GLP-1 costs",
+     "url": "https://www.cnbc.com/video/2026/10/27/how-companies-are-dealing-with-rising-glp-1-costs.html",
+     "date": "2026-10-27",
+     "publisher": "CNBC",
+     "kind": "video"
+    },
+    {
+     "title": "Final Trade: HQY, EEM, C, ZS",
+     "url": "https://www.cnbc.com/video/2026/10/05/final-trade-hqy-eem-c-zs.html",
+     "date": "2026-10-05",
+     "publisher": "CNBC",
+     "kind": "video"
+    }
+   ],
+   "reports": [],
+   "news": [
+    {
+     "title": "HQY or CAI: Which Is the Better Value Stock Right Now?",
+     "url": "https://www.nasdaq.com/articles/hqy-or-cai-which-better-value-stock-right-now",
+     "date": "2026-11-25",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Gear Up for HealthEquity (HQY) Q3 Earnings: Wall Street Estimates for Key Metrics",
+     "url": "https://www.nasdaq.com/articles/gear-healthequity-hqy-q3-earnings-wall-street-estimates-key-metrics",
+     "date": "2026-11-25",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "3 Reasons Why Growth Investors Shouldn't Overlook HealthEquity (HQY)",
+     "url": "https://www.nasdaq.com/articles/3-reasons-why-growth-investors-shouldnt-overlook-healthequity-hqy",
+     "date": "2026-11-18",
+     "publisher": "Zacks"
+    }
+   ]
+  }
+ },
+ "industryReports": [
+  {
+   "title": "[템퍼스 AI (NAS:TEM)] AI 헬스케어의 특이점이 온다",
+   "broker": "키움증권",
+   "analyst": "신민수",
+   "date": "2026-11-09",
+   "summary": "- 3Q26 매출액 $412M(YoY +23.1%), 진단 $304M(+20.0%)·데이터 $108M(+32.9%)- 데이터 수주 YTD $550M+: BMS·Pathos $192.5M 제휴로 비종양 첫 대형 진출- FY26 가이던스 하단 상향 $1.60~1.605B, 조정 EBITDA 약 $65M 유지",
+   "url": "https://rreport.einfomax.co.kr/report/eqmkeleeqzgexqegcgxegcg.pdf",
+   "via": "연합인포맥스",
+   "keyword": "헬스케어"
+  }
+ ],
+ "note": "members 는 이 업종 전 종목(6개월 RS 상위 순, rnk = 전체 종목 중 상위 몇 %). evidence 는 그중 상위 12종목의 기사·리포트. 리포트 url 은 연합인포맥스 PDF."
+}

@@ -1,0 +1,685 @@
+{
+ "ticker": "UI",
+ "date": "2026-12-02",
+ "session": "2026-12-01",
+ "source": "list",
+ "plan": {
+  "ticker": "UI",
+  "name": "유비퀴티",
+  "sector": "Technology",
+  "industry": "Communication Equipment",
+  "price": 721.1400146484375,
+  "grade": "B",
+  "state": "post",
+  "pivot": 699.5,
+  "stop": 661.75,
+  "distToPivotPct": 3.09,
+  "distToPivotAdr": 0.55,
+  "riskPerSharePct": 5.4,
+  "adrPct": 5.64,
+  "extensionAdr": 1.61,
+  "breakDate": "2026-12-01",
+  "metrics": {
+   "baseBars": 14,
+   "baseWeeks": 2.8,
+   "depthPct": 17.7,
+   "priorMovePct": 39.8,
+   "higherLows": 0,
+   "contraction": 0.98,
+   "closeRange10Adr": 2.5,
+   "surf10": 0.59,
+   "surf20": 1.05,
+   "slope20": 2.28,
+   "baseLow": 576,
+   "lastSwingLow": 576
+  },
+  "reasons": [
+   "선행 상승 +40%",
+   "베이스 2.8주",
+   "깊이 17.7%",
+   "✗ 저점 상승 0회",
+   "진폭 0.98배 · 10일 종가폭 2.5 ADR",
+   "10일선 +0.6 ADR · 20일선 +1.1 ADR",
+   "20일선 기울기 +2.28%"
+  ],
+  "earnings": null
+ },
+ "site": {
+  "rs": {
+   "m1": {
+    "v": 0.3535113257519534,
+    "pct": 99.32371505861136
+   },
+   "m3": {
+    "v": 0.31304784150458614,
+    "pct": 96.61857529305681
+   },
+   "m6": {
+    "v": 0.32957480595834754,
+    "pct": 86.78990081154193
+   }
+  },
+  "ret1m": 33.72,
+  "ret3m": 24.59,
+  "ret6m": 29.75,
+  "marketCap": "39.82B",
+  "volx": 1.14,
+  "volSurgeWk": 1.26,
+  "high52": 65.85,
+  "newHigh52": false,
+  "adr": 5.64,
+  "div50": 17.38,
+  "div200": 8.57,
+  "targetStatus": true,
+  "saleCy": 27.48,
+  "saleNy": 10.09,
+  "epsCy": 27.92,
+  "epsNy": 5.27,
+  "cyTrend": 15.18,
+  "nyTrend": 9.7,
+  "est": {
+   "cyCur": 20.403,
+   "cy30": 17.714,
+   "nyCur": 21.479,
+   "ny30": 19.579
+  },
+  "fs": {
+   "sale": [
+    23.47,
+    18.67,
+    35.84
+   ],
+   "ni": [
+    6.82,
+    29.64,
+    70.77
+   ],
+   "opm": [
+    36.27,
+    36.9,
+    35.94
+   ],
+   "updated": "2026-09-08 06:20:04"
+  },
+  "qualifiedBy": [
+   "1mo"
+  ],
+  "top2Since": {
+   "m1": "2026-12-01",
+   "m3": null,
+   "m6": null
+  },
+  "top2Streak": {
+   "m1": 1,
+   "m3": 0,
+   "m6": 0
+  }
+ },
+ "eye": null,
+ "detail": {
+  "fetchedAt": "2026-12-02",
+  "nameKo": "유비퀴티",
+  "nameEn": "UBIQUITI INC",
+  "financials": {
+   "profitLabel": "영업이익",
+   "marginLabel": "영업이익률",
+   "unit": "USD",
+   "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001511737&type=10-Q",
+   "quarters": [
+    {
+     "periodEnd": "2026-09-30",
+     "derived": false,
+     "revenue": 1026248000,
+     "profit": 391467000,
+     "netIncome": 320463000,
+     "margin": 38.1,
+     "yoy": {
+      "revenue": 39.9,
+      "profit": 49.6,
+      "netIncome": 54.2,
+      "priorEnd": "2025-09-30"
+     }
+    },
+    {
+     "periodEnd": "2026-06-30",
+     "derived": true,
+     "revenue": 937323000,
+     "profit": 339999000,
+     "netIncome": 284904000,
+     "margin": 36.3,
+     "yoy": {
+      "revenue": 23.5,
+      "profit": 30.1,
+      "netIncome": 6.8,
+      "priorEnd": "2025-06-30"
+     }
+    },
+    {
+     "periodEnd": "2026-03-31",
+     "derived": false,
+     "revenue": 788199000,
+     "profit": 290821000,
+     "netIncome": 233914000,
+     "margin": 36.9,
+     "yoy": {
+      "revenue": 18.7,
+      "profit": 28.2,
+      "netIncome": 29.6,
+      "priorEnd": "2025-03-31"
+     }
+    },
+    {
+     "periodEnd": "2025-12-31",
+     "derived": false,
+     "revenue": 814867000,
+     "profit": 292901000,
+     "netIncome": 233610000,
+     "margin": 35.9,
+     "yoy": {
+      "revenue": 35.8,
+      "profit": 63.8,
+      "netIncome": 70.8,
+      "priorEnd": "2024-12-31"
+     }
+    }
+   ]
+  },
+  "news": {
+   "items": [
+    {
+     "title": "Ubiquiti (UI) Moves to Strong Buy: Rationale Behind the Upgrade",
+     "url": "https://www.nasdaq.com/articles/ubiquiti-ui-moves-strong-buy-rationale-behind-upgrade",
+     "date": "2026-12-01",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "UI Makes Bullish Cross Above Critical Moving Average",
+     "url": "https://www.nasdaq.com/articles/ui-makes-bullish-cross-above-critical-moving-average",
+     "date": "2026-11-30",
+     "publisher": "BNK Invest"
+    },
+    {
+     "title": "Ubiquiti Rides on Solid Organic Growth: Should You Buy the Stock?",
+     "url": "https://www.nasdaq.com/articles/ubiquiti-rides-solid-organic-growth-should-you-buy-stock",
+     "date": "2026-11-30",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "UI's Enterprise Technology Sales Surge: Can UniFi Momentum Sustain?",
+     "url": "https://www.nasdaq.com/articles/uis-enterprise-technology-sales-surge-can-unifi-momentum-sustain",
+     "date": "2026-11-27",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Ubiquiti Inc. Reports First Quarter Fiscal 2027 Financial Results with Record Revenues of $1,026.2 million",
+     "url": "https://www.nasdaq.com/articles/ubiquiti-inc-reports-first-quarter-fiscal-2027-financial-results-record-revenues-10262",
+     "date": "2026-11-06",
+     "publisher": "Fintel"
+    },
+    {
+     "title": "Ubiquiti Q1 2027 Profit Rises, Pre-market Shares Up",
+     "url": "https://www.nasdaq.com/articles/ubiquiti-q1-2027-profit-rises-pre-market-shares",
+     "date": "2026-11-06",
+     "publisher": "RTTNews"
+    },
+    {
+     "title": "Ubiquiti Inc. Q1 Income Advances",
+     "url": "https://www.nasdaq.com/articles/ubiquiti-inc-q1-income-advances",
+     "date": "2026-11-06",
+     "publisher": "RTTNews"
+    },
+    {
+     "title": "Ubiquiti Inc. (UI) Q1 Earnings and Revenues Beat Estimates",
+     "url": "https://www.nasdaq.com/articles/ubiquiti-inc-ui-q1-earnings-and-revenues-beat-estimates",
+     "date": "2026-11-06",
+     "publisher": "Zacks"
+    }
+   ]
+  },
+  "filings": [
+   {
+    "form": "8-K",
+    "filingDate": "2026-11-06",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1511737/000151173726000076/ui-20261106.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-08-21",
+    "itemsKo": [
+     "실적 발표",
+     "기타 중요사건",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1511737/000151173726000057/ui-20260820.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-05-08",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1511737/000151173726000035/ui-20260508.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-02-06",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1511737/000151173726000016/ui-20260206.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2025-12-05",
+    "itemsKo": [
+     "상장규정 위반",
+     "주주총회 표결"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1511737/000151173725000083/ui-20251203.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2025-11-07",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1511737/000151173725000078/ui-20251107.htm"
+   }
+  ],
+  "krReports": {
+   "total": 0,
+   "reports": []
+  }
+ },
+ "detailNote": null,
+ "reportPdfs": [],
+ "cnbc": [
+  {
+   "title": "Looking for under-the-radar stocks? Cramer gives his take on 5 unfamiliar names",
+   "url": "https://www.cnbc.com/2026/08/17/cramer-under-the-radar-stocks.html",
+   "date": "2026-08-17",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Cramer's lightning round: Buy Carpenter Technology",
+   "url": "https://www.cnbc.com/2026/08/13/cramers-lightning-round-buy-carpenter-technology.html",
+   "date": "2026-08-13",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Jim Cramer talks where he comes down on Ubiquiti",
+   "url": "https://www.cnbc.com/video/2026/08/17/jim-cramer-talks-where-he-comes-down-on-ubiquiti.html",
+   "date": "2026-08-17",
+   "publisher": "CNBC",
+   "kind": "video"
+  }
+ ],
+ "kis": {
+  "ticker": "UI",
+  "fetchedAt": "2026-12-02",
+  "source": "한국투자증권 Open API",
+  "per": 40.59,
+  "pbr": 25.83,
+  "eps": 17.71,
+  "bps": 27.84,
+  "shares": 60479500,
+  "marketCapM": 43485,
+  "high52": 1095.1077,
+  "high52Date": "2026-04-21",
+  "low52": 499.4832,
+  "low52Date": "2026-09-09",
+  "last": 719,
+  "prevClose": 672.85,
+  "nameKo": "유비퀴티",
+  "nameEn": "UBIQUITI INC",
+  "listedOn": "2019-08-20",
+  "exchange": "뉴욕거래소",
+  "listedShares": 60479500
+ },
+ "estimates": {
+  "ticker": "UI",
+  "url": "https://finance.yahoo.com/quote/UI/analysis/",
+  "fetchedAt": "2026-12-02",
+  "source": "Yahoo Finance",
+  "periods": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "eps": 5.01,
+    "epsLow": 5.01,
+    "epsHigh": 5.01,
+    "epsYearAgo": 3.88,
+    "epsAnalysts": 1,
+    "epsGrowth": 29.2,
+    "epsCur": "USD",
+    "rev": 975119000,
+    "revAnalysts": 1,
+    "revYearAgo": 814867000,
+    "revGrowth": 19.7,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "eps": 4.97,
+    "epsLow": 4.97,
+    "epsHigh": 4.97,
+    "epsYearAgo": 3.88,
+    "epsAnalysts": 1,
+    "epsGrowth": 28.2,
+    "epsCur": "USD",
+    "rev": 1051977000,
+    "revAnalysts": 1,
+    "revYearAgo": 788199000,
+    "revGrowth": 33.5,
+    "revCur": "USD"
+   },
+   {
+    "period": "0y",
+    "endDate": "2027-06-30",
+    "eps": 20.4,
+    "epsLow": 20.4,
+    "epsHigh": 20.4,
+    "epsYearAgo": 15.95,
+    "epsAnalysts": 1,
+    "epsGrowth": 27.9,
+    "epsCur": "USD",
+    "rev": 4173877000,
+    "revAnalysts": 1,
+    "revYearAgo": 3274162000,
+    "revGrowth": 27.5,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1y",
+    "endDate": "2028-06-30",
+    "eps": 21.48,
+    "epsLow": 21.48,
+    "epsHigh": 21.48,
+    "epsYearAgo": 20.4,
+    "epsAnalysts": 1,
+    "epsGrowth": 5.3,
+    "epsCur": "USD",
+    "rev": 4594952000,
+    "revAnalysts": 1,
+    "revYearAgo": 4173877000,
+    "revGrowth": 10.1,
+    "revCur": "USD"
+   }
+  ],
+  "changes": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "cur": "USD",
+    "now": 5.01,
+    "d7": 18,
+    "d30": 18,
+    "d90": 20.8,
+    "ago90": 4.15,
+    "up7": 1,
+    "up30": 1,
+    "down7": 0,
+    "down30": 0
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "cur": "USD",
+    "now": 4.97,
+    "d7": 10.4,
+    "d30": 10.4,
+    "d90": 11.8,
+    "ago90": 4.45,
+    "up7": 1,
+    "up30": 1,
+    "down7": 0,
+    "down30": 0
+   },
+   {
+    "period": "0y",
+    "endDate": "2027-06-30",
+    "cur": "USD",
+    "now": 20.4,
+    "d7": 15.2,
+    "d30": 15.2,
+    "d90": 18.4,
+    "ago90": 17.23,
+    "up7": 1,
+    "up30": 1,
+    "down7": 0,
+    "down30": 0
+   },
+   {
+    "period": "+1y",
+    "endDate": "2028-06-30",
+    "cur": "USD",
+    "now": 21.48,
+    "d7": 9.7,
+    "d30": 9.7,
+    "d90": null,
+    "ago90": 0,
+    "up7": 0,
+    "up30": 0,
+    "down7": 0,
+    "down30": 0
+   }
+  ],
+  "surprises": [
+   {
+    "quarter": "2026-09-30",
+    "actual": 5.32,
+    "estimate": 4.25,
+    "surprisePct": 25.1,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-06-30",
+    "actual": 4.73,
+    "estimate": 4.03,
+    "surprisePct": 17.3,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-03-31",
+    "actual": 3.88,
+    "estimate": 4.29,
+    "surprisePct": -9.5,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2025-12-31",
+    "actual": 3.88,
+    "estimate": 3.08,
+    "surprisePct": 26.1,
+    "cur": "USD"
+   }
+  ],
+  "beats": 3,
+  "ratings": {
+   "upgrades": 0,
+   "downgrades": 0,
+   "initiations": 0,
+   "ptRaised": 1,
+   "ptLowered": 0,
+   "total": 3,
+   "recent": [
+    {
+     "date": "2026-11-09",
+     "firm": "BWS Financial",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Maintains",
+     "pt": 980,
+     "ptPrior": 980
+    },
+    {
+     "date": "2026-11-09",
+     "firm": "Barclays",
+     "action": "main",
+     "from": "Underweight",
+     "to": "Underweight",
+     "ptAction": "Raises",
+     "pt": 537,
+     "ptPrior": 489
+    },
+    {
+     "date": "2026-09-29",
+     "firm": "BWS Financial",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Maintains",
+     "pt": 980,
+     "ptPrior": 980
+    }
+   ]
+  },
+  "nextEarnings": {
+   "date": "2027-02-05",
+   "upcoming": true,
+   "estimated": true
+  }
+ },
+ "chart": {
+  "lastBar": "2026-12-01",
+  "numbers": {
+   "price": 721.14,
+   "ma20": 642.23,
+   "ma50": 615.07,
+   "ma150": 607.65,
+   "distMA50": 17.25,
+   "periodHigh": 1099.99,
+   "pullbackFromHigh": -34.44,
+   "volRatio20": 1.01,
+   "dryUpRatio": 0.77
+  },
+  "last10": [
+   {
+    "d": "2026-11-17",
+    "o": 675,
+    "h": 675,
+    "l": 645.75,
+    "c": 659.9,
+    "v": 96700,
+    "clsPos": 48,
+    "gapPct": 0.88
+   },
+   {
+    "d": "2026-11-18",
+    "o": 670.92,
+    "h": 688.87,
+    "l": 663.51,
+    "c": 683.33,
+    "v": 70400,
+    "clsPos": 78,
+    "gapPct": 1.67
+   },
+   {
+    "d": "2026-11-19",
+    "o": 690.83,
+    "h": 696.68,
+    "l": 662.05,
+    "c": 663.22,
+    "v": 80000,
+    "clsPos": 3,
+    "gapPct": 1.1
+   },
+   {
+    "d": "2026-11-20",
+    "o": 648.09,
+    "h": 648.09,
+    "l": 576,
+    "c": 590.66,
+    "v": 107300,
+    "clsPos": 20,
+    "gapPct": -2.28
+   },
+   {
+    "d": "2026-11-23",
+    "o": 635.82,
+    "h": 665.35,
+    "l": 624.08,
+    "c": 637.33,
+    "v": 111800,
+    "clsPos": 32,
+    "gapPct": 7.65
+   },
+   {
+    "d": "2026-11-24",
+    "o": 625,
+    "h": 637.22,
+    "l": 608.9,
+    "c": 632.03,
+    "v": 88400,
+    "clsPos": 82,
+    "gapPct": -1.93
+   },
+   {
+    "d": "2026-11-25",
+    "o": 607.15,
+    "h": 641.12,
+    "l": 593.57,
+    "c": 639.25,
+    "v": 70000,
+    "clsPos": 96,
+    "gapPct": -3.94
+   },
+   {
+    "d": "2026-11-27",
+    "o": 661.19,
+    "h": 661.19,
+    "l": 648.94,
+    "c": 658.35,
+    "v": 28600,
+    "clsPos": 77,
+    "gapPct": 3.43
+   },
+   {
+    "d": "2026-11-30",
+    "o": 674.16,
+    "h": 681.76,
+    "l": 663.86,
+    "c": 672.85,
+    "v": 93000,
+    "clsPos": 50,
+    "gapPct": 2.4
+   },
+   {
+    "d": "2026-12-01",
+    "o": 675,
+    "h": 721.14,
+    "l": 675,
+    "c": 721.14,
+    "v": 98990,
+    "clsPos": 100,
+    "gapPct": 0.32
+   }
+  ],
+  "png3m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/UI-3m.png",
+  "png6m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/UI-6m.png"
+ },
+ "market": {
+  "verdict": "red",
+  "ko": "🔴 10일선이 20일선 아래 30일째(2026-10-19부터) — 새로 사지 않고, 들고 있는 것도 정리 검토",
+  "finraKo": "🟢 빚내서 산 주식(마진부채)이 1년 전보다 +22.4% — 정상 범위",
+  "finraLevel": "normal"
+ },
+ "nDeep": null
+}

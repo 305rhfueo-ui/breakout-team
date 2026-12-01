@@ -1,0 +1,211 @@
+{
+ "ticker": "SR",
+ "news": [
+  {
+   "title": "Spire Breaks Below 200-Day Moving Average - Notable for SR",
+   "url": "https://www.nasdaq.com/articles/spire-breaks-below-200-day-moving-average-notable-sr",
+   "date": "2026-11-30",
+   "publisher": "BNK Invest"
+  },
+  {
+   "title": "Can SR's Capital Allocation Strategy Enhance Shareholder Returns?",
+   "url": "https://www.nasdaq.com/articles/can-srs-capital-allocation-strategy-enhance-shareholder-returns",
+   "date": "2026-11-30",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Spire Inc. (SR) Q4 2026 Earnings Call Transcript",
+   "url": "https://www.nasdaq.com/articles/spire-inc-sr-q4-2026-earnings-call-transcript",
+   "date": "2026-11-17",
+   "publisher": "The Motley Fool"
+  },
+  {
+   "title": "Spire (SR) Reports Q4 Loss, Beats Revenue Estimates",
+   "url": "https://www.nasdaq.com/articles/spire-sr-reports-q4-loss-beats-revenue-estimates",
+   "date": "2026-11-17",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Spire Inc. Announces Pricing of $450 Million of Convertible Senior Notes Offering",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/spire-inc-announces-pricing-450-050100661.html",
+   "date": "2026-12-01",
+   "publisher": "PR Newswire",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Can SR's Capital Allocation Strategy Enhance Shareholder Returns?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/srs-capital-allocation-strategy-enhance-164700532.html",
+   "date": "2026-11-30",
+   "publisher": "Zacks",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Spire Plans Private Offering of $450 Million Senior Notes",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/spire-plans-private-offering-450-121429434.html",
+   "date": "2026-11-30",
+   "publisher": "MT Newswires",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Spire Inc. Announces Proposed Offering of $450 Million of Convertible Senior Notes",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/spire-inc-announces-proposed-offering-114500965.html",
+   "date": "2026-11-30",
+   "publisher": "PR Newswire",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Spire Shares Fall After Jefferies Downgrade",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/spire-shares-fall-jefferies-downgrade-200708480.html",
+   "date": "2026-11-19",
+   "publisher": "MT Newswires",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Jefferies Downgrades Spire to Hold From Buy, $94 Price Target",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/jefferies-downgrades-spire-hold-buy-144655192.html",
+   "date": "2026-11-19",
+   "publisher": "MT Newswires",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Spire (SR) Stock Still Looks Undervalued Following Its 72% Run",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/spire-sr-stock-still-looks-141431602.html",
+   "date": "2026-11-18",
+   "publisher": "Simply Wall St.",
+   "via": "Yahoo"
+  }
+ ],
+ "filings": [
+  {
+   "form": "8-K",
+   "filingDate": "2026-11-30",
+   "reportDate": "2026-11-30",
+   "items": [
+    "8.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "기타 중요사건",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1126956/000119312526480977/sr-20261130.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-11-30",
+   "reportDate": "2026-11-30",
+   "items": [
+    "8.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "기타 중요사건",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1126956/000119312526480825/sr-20261130.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-11-17",
+   "reportDate": "2026-11-17",
+   "items": [
+    "2.02",
+    "7.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "Reg FD 공시",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1126956/000119312526464751/sr-20261117.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-11-02",
+   "reportDate": "2026-11-02",
+   "items": [
+    "8.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "기타 중요사건",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1126956/000119312526443825/sr-20261102.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-10-13",
+   "reportDate": "2026-10-13",
+   "items": [
+    "1.01",
+    "2.03",
+    "9.01"
+   ],
+   "itemsKo": [
+    "중요 계약 체결",
+    "2.03",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1126956/000119312526420501/sr-20261013.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-10-08",
+   "reportDate": "2026-10-08",
+   "items": [
+    "8.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "기타 중요사건",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1126956/000119312526417983/sr-20261008.htm",
+   "description": "8-K"
+  }
+ ],
+ "financials": null,
+ "krReports": null,
+ "site": {
+  "targetStatus": false,
+  "saleCy": 16.8,
+  "saleNy": 5.43,
+  "epsCy": 29.51,
+  "epsNy": 18.7,
+  "cyTrend": -4.85,
+  "nyTrend": 0.01,
+  "newHigh52": false,
+  "bbCenterBrk5d": false,
+  "fs": {
+   "sale": [
+    19.21,
+    4.47,
+    13.91
+   ],
+   "ni": [
+    1126.16,
+    32.64,
+    17.68
+   ],
+   "opm": [
+    5.57,
+    29.75,
+    22.76
+   ],
+   "updated": "2026-09-20 06:06:16"
+  }
+ }
+}
