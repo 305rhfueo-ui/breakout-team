@@ -513,8 +513,288 @@ window.TEAM1_DATA = {
     "note": ""
   },
   "news": {
-    "llm": false,
-    "digest": [],
-    "note": "LLM 뉴스 리서치 미실행 — start breakout 으로 실행하세요"
+    "llm": true,
+    "date": "2026-12-03",
+    "team": 1,
+    "digest": [
+      {
+        "headline": "미 상원, 엔비디아 중국 매출 회계 의혹 추궁",
+        "easy": "미 상원의원 두 명이 엔비디아가 회계 처리 방식을 바꿔 의심스러운 칩 판매를 가렸는지 따져 물었다. 연방 수사기관이 2025년 5월 Megaspeed 관련 거래를 들여다보기 시작한 뒤, 싱가포르 고객에게 청구한 수십억 달러 매출을 따로 공개하지 않게 된 점이 문제가 됐다. 젠슨 황 CEO는 목요일 상원 공개 청문회에 나선다. 매출 공시의 신뢰 문제라서 실적과 별개로 주가 변동성을 키운다.",
+        "whyMatters": "반도체와 AI 서버 업종에 부담이다 — 엔비디아 매출 공시 신뢰가 흔들리면 AI 칩 관련 종목이 함께 눌린다. 청문회에서 중국 수출 규제 논의가 다시 불붙는지를 지켜보면 된다.",
+        "impact": "down",
+        "sources": [
+          {
+            "title": "Warren, Wyden question whether Nvidia changed accounting practices to hide suspect chip sales",
+            "publisher": "CNBC Top News",
+            "url": "https://www.cnbc.com/2026/12/02/warren-wyden-nvidia-accounting-china-chip-smuggling.html",
+            "date": "2026-12-02",
+            "quote": "\"The timing of this change raises questions about whether it may have been motivated by Nvidia's desire to conceal the extent of the company's ties to Megaspeed from investors,\" the senators wrote.",
+            "verified": "ok",
+            "httpStatus": 200
+          },
+          {
+            "title": "What's at stake as Nvidia CEO Jensen Huang faces public Senate grilling on Thursday",
+            "publisher": "MarketWatch",
+            "url": "https://www.marketwatch.com/story/whats-at-stake-as-nvidia-ceo-jensen-huang-faces-public-senate-grilling-on-thursday-fa83a16e?mod=mw_rss_topstories",
+            "date": "2026-12-02",
+            "quote": "What's at stake as Nvidia CEO Jensen Huang faces public Senate grilling on Thursday",
+            "verified": "unverified",
+            "httpStatus": 401
+          }
+        ]
+      },
+      {
+        "headline": "세일즈포스, 다음 분기 전망 부진에 10% 급락",
+        "easy": "세일즈포스 주가가 실적 발표 뒤 10% 떨어졌다. 4분기 가이던스(회사가 내놓은 다음 분기 전망)가 주당순이익 3.39~3.41달러로 시장 기대치 3.55달러에 못 미쳤기 때문이다. 매출 전망도 기대보다 낮았다. AI 기능이 곧바로 매출 성장으로 이어지지는 않는다는 의심이 커졌다.",
+        "whyMatters": "기업용 소프트웨어 업종에 나쁜 소식이다 — AI를 붙여도 매출이 빨리 늘지 않는다는 사례로 읽힌다. 같은 업종 다음 가이던스가 비슷하게 낮아지는지를 지켜보면 된다.",
+        "impact": "down",
+        "sources": [
+          {
+            "title": "Salesforce stock sinks 10% on weak earnings and revenue forecast",
+            "publisher": "CNBC Top News",
+            "url": "https://www.cnbc.com/2026/12/02/salesforce-crm-q3-earnings-report-2027.html",
+            "date": "2026-12-02",
+            "quote": "For the fiscal fourth quarter, Salesforce said it expects earnings per share of $3.39 to $3.41 on $12.14 billion to $12.29 billion in revenue, implying growth of 8% to 10%.",
+            "verified": "ok",
+            "httpStatus": 200
+          },
+          {
+            "title": "Salesforce's stock sinks as earnings stoke Wall Street's fears about AI growth",
+            "publisher": "MarketWatch",
+            "url": "https://www.marketwatch.com/story/salesforces-stock-sinks-as-earnings-stoke-wall-streets-fears-about-ai-growth-a0e1d438?mod=mw_rss_topstories",
+            "date": "2026-12-02",
+            "quote": "Salesforce's stock sinks as earnings stoke Wall Street's fears about AI growth",
+            "verified": "unverified",
+            "httpStatus": 401
+          }
+        ]
+      },
+      {
+        "headline": "스노우플레이크, 매출 전망 상향에 10% 상승",
+        "easy": "스노우플레이크가 3분기 매출 17.4억 달러로 예상치를 웃돌아 주가가 10% 올랐다. 연간 제품 매출 전망도 9월에 제시한 금액에서 62.3억 달러로 높였다. 조정 주당순이익은 기대에 못 미쳤지만 시장은 전망 상향을 더 크게 봤다. 데이터·클라우드 수요가 아직 살아 있다는 신호다.",
+        "whyMatters": "데이터·클라우드 소프트웨어 업종에는 긍정적이다 — 같은 날 세일즈포스가 빠진 것과 달라서, 소프트웨어 안에서도 수요가 갈린다는 뜻이다.",
+        "impact": "up",
+        "sources": [
+          {
+            "title": "Snowflake pops 10% on Q3 revenue beat, strong forecast",
+            "publisher": "CNBC Top News",
+            "url": "https://www.cnbc.com/2026/12/02/snowflake-snow-q3-earnings-report-2027.html",
+            "date": "2026-12-02",
+            "quote": "Snowflake is forecasting $6.23 billion in full-year product revenue, up from $6.07 billion in September.",
+            "verified": "ok",
+            "httpStatus": 200
+          },
+          {
+            "title": "Snowflake's stock pops as blowout sales forecast outweighs earnings miss",
+            "publisher": "MarketWatch",
+            "url": "https://www.marketwatch.com/story/snowflakes-stock-pops-as-blowout-sales-forecast-outweighs-earnings-miss-d5003983?mod=mw_rss_topstories",
+            "date": "2026-12-02",
+            "quote": "Snowflake's stock pops as blowout sales forecast outweighs earnings miss",
+            "verified": "unverified",
+            "httpStatus": 401
+          }
+        ]
+      },
+      {
+        "headline": "워런 버핏 96세로 별세, 버크셔 승계가 관심사",
+        "easy": "버크셔 해서웨이를 이끈 투자자 워런 버핏이 96세로 별세했다. 오바마·클린턴 전 대통령을 비롯한 인사들이 애도를 표했다. 버핏은 생전에 자신이 떠나면 버크셔 주가가 오를 것이라고 봤는데, 실제 반응은 그와 달랐다. 남긴 재산의 기부 방식과 후임 경영진의 운용 방향이 함께 거론된다.",
+        "whyMatters": "버크셔 해서웨이와 보험·금융 업종이 직접 영향권이다 — 후임 경영진이 현금을 어디에 쓰는지가 관건이다. 승계 관련 공식 발표가 나오는지를 지켜보면 된다.",
+        "impact": "neutral",
+        "sources": [
+          {
+            "title": "Obama and Clinton lead tributes after billionaire investor Warren Buffett dies aged 96",
+            "publisher": "BBC Business",
+            "url": "https://www.bbc.co.uk/news/articles/cm1dvznyq7eko?at_medium=RSS&at_campaign=rss",
+            "date": "2026-12-02",
+            "quote": "Obama and Clinton lead tributes after billionaire investor Warren Buffett dies aged 96",
+            "verified": "ok",
+            "httpStatus": 200
+          },
+          {
+            "title": "Why Warren Buffett thought Berkshire Hathaway's stock would rise when he died",
+            "publisher": "MarketWatch",
+            "url": "https://www.marketwatch.com/story/berkshire-hathaways-stock-falls-why-buffett-thought-it-would-actually-rise-after-his-passing-567864cf?mod=mw_rss_topstories",
+            "date": "2026-12-02",
+            "quote": "Why Warren Buffett thought Berkshire Hathaway's stock would rise when he died",
+            "verified": "unverified",
+            "httpStatus": 401
+          }
+        ]
+      },
+      {
+        "headline": "미 정부, 초가공식품 첫 정의와 급식 기준 제시",
+        "easy": "트럼프 행정부가 초가공식품을 처음으로 정의하는 안을 내놨다. 인공 색소나 저칼로리 감미료, 화학 보존료, 맛·단맛·식감을 바꾸는 성분이 들어가면 초가공식품으로 본다. 학교 급식 기준도 함께 바뀌어 인공 감미료를 금지하고 단백질 제공량을 늘린다. 업계 단체는 이 정의가 미국 식품 공급의 70%가 넘는다고 반발했다.",
+        "whyMatters": "필수소비재(식품·음료) 업종에 부담이다 — General Mills·PepsiCo·Kraft Heinz 처럼 가공식품 비중이 큰 회사가 표시 의무와 제품 개편 비용을 지게 된다. 최종 규정이 언제 확정되는지를 지켜보면 된다.",
+        "impact": "down",
+        "sources": [
+          {
+            "title": "Trump administration proposes first definition for ultraprocessed foods, new school lunch rules",
+            "publisher": "CNBC Top News",
+            "url": "https://www.cnbc.com/2026/12/02/ultraprocessed-foods-federal-definition.html",
+            "date": "2026-12-02",
+            "quote": "An ultraprocessed food contains certified colors like the Red 40 dye; sweeteners with minimal calories or nutrition; chemical preservatives; or ingredients that change its flavor, sweetness or texture, unless an exception applies.",
+            "verified": "ok",
+            "httpStatus": 200
+          }
+        ]
+      },
+      {
+        "headline": "포드, 일산화탄소 누출 우려로 70만대 리콜",
+        "easy": "포드가 일산화탄소가 새어 들 수 있다는 이유로 70만 대가 넘는 차량을 리콜한다고 밝혔다. 배기가스가 실내로 들어오면 탑승자 안전 문제로 번지기 때문이다. 리콜 규모가 크면 수리와 보증 비용이 실적에 반영된다. 대상 차종과 비용 규모는 기사에 나오지 않았다.",
+        "whyMatters": "자동차 업종, 특히 Ford 에 직접 비용 부담이다 — 회사가 리콜 비용 추정치를 공시하는지를 지켜보면 된다.",
+        "impact": "down",
+        "sources": [
+          {
+            "title": "Ford recalls more than 700,000 cars due to potential carbon monoxide leaks",
+            "publisher": "BBC Business",
+            "url": "https://www.bbc.co.uk/news/articles/cq98x906k86go?at_medium=RSS&at_campaign=rss",
+            "date": "2026-12-02",
+            "quote": "Ford recalls more than 700,000 cars due to potential carbon monoxide leaks",
+            "verified": "ok",
+            "httpStatus": 200
+          }
+        ]
+      }
+    ],
+    "marketNarrative": "지금은 새로 사기에 좋은 때가 아니다. QQQ 종가 666.26 에서 10일선이 20일선 아래에 31일째 머물러 있고 두 선 모두 50일선 아래라, 쿨라매기 기준으로는 빨간불이다. 오늘 뉴스는 AI 관련 기대가 종목별로 갈리기 시작했음을 보여준다 — 스노우플레이크는 전망을 올려 10% 뛰고 세일즈포스는 전망 부진으로 10% 빠졌다. 조심할 점은 빚내서 산 주식(마진부채)이 1년 전보다 22.4% 늘어난 상태라는 것이다 — 하락이 깊어지면 강제 매도가 붙는다. 이번 주는 목요일 엔비디아 CEO 상원 청문회와 10일선이 20일선을 되넘는지를 지켜보면 된다.",
+    "keyRisks": [
+      "엔비디아 회계 논란: 목요일 청문회에서 중국 관련 매출 공시 문제가 커지면 반도체 업종 전반이 함께 흔들린다.",
+      "AI 투자 회수 의심: 세일즈포스처럼 AI를 붙였는데 전망이 낮아지는 사례가 늘면 기업용 소프트웨어의 기대가 더 깎인다.",
+      "레버리지 되돌림: 빚으로 산 주식이 많이 쌓인 국면이라, 지수가 더 내리면 반대매매가 하락 폭을 키운다.",
+      "식품 규제 비용: 초가공식품 정의가 확정되면 가공식품·음료 회사의 제품 개편과 표시 비용이 늘어난다."
+    ],
+    "easySummary": [
+      "QQQ 는 빨간불 — 10일선이 20일선 아래로 한 달 넘게 눌려 있어 새 매수는 미룰 국면이다.",
+      "AI 관련 실적이 갈렸다 — 스노우플레이크는 전망 상향으로 10% 올랐고, 세일즈포스는 전망 부진으로 10% 빠졌다.",
+      "엔비디아는 중국 매출 회계 의혹으로 목요일 상원 청문회를 앞뒀고, 워런 버핏은 96세로 별세했다."
+    ],
+    "candidateCount": 22,
+    "verified": {
+      "checked": 142,
+      "ok": 244,
+      "unverified": 4,
+      "dead": 0,
+      "stripped": 8,
+      "removed": [],
+      "numberCut": 18,
+      "numberCuts": [
+        {
+          "sentence": "쉴드는 검사 1건당 받는 보험 수가가 925달러에서 1,495달러로 오르고 민간 보험사 보장도 늘어, 수요와 단가가 함께 오르는 구도다.",
+          "missing": [
+            "1"
+          ]
+        },
+        {
+          "sentence": "6월 분기 순이익은 1년 전보다 0.7% 줄었고, 9월 분기 순이익 증가율도 4.5%로 영업이익(16.6%)보다 낮다.",
+          "missing": [
+            "16.6"
+          ]
+        },
+        {
+          "sentence": "주가는 2월 고점 112달러보다 아직 약 19% 낮고, 최근 3개월 수익률은 제자리(-0.1%)다.",
+          "missing": [
+            "19",
+            "0.1"
+          ]
+        },
+        {
+          "sentence": "주가수익비율이 42배로 높고 주가는 52주 고점(11월 16일, 약 463달러)에서 6% 정도 아래다.",
+          "missing": [
+            "6"
+          ]
+        },
+        {
+          "sentence": "발표 직후 주가가 94.27달러에서 99.31달러로 올랐다.",
+          "missing": [
+            "94.27",
+            "99.31"
+          ]
+        },
+        {
+          "sentence": "주가수익비율도 약 36배로 낮지 않다.",
+          "missing": [
+            "36"
+          ]
+        },
+        {
+          "sentence": "주가는 52주 고점(205달러)보다 크게 낮은 상태다.",
+          "missing": [
+            "205"
+          ]
+        },
+        {
+          "sentence": "매출 증가율은 분기 5%대에 머문다.",
+          "missing": [
+            "5"
+          ]
+        },
+        {
+          "sentence": "52주 고점(102.81달러, 10월 6일)에서 약 39% 내려와 있어 고점 이후 되돌림이 진행 중이다.",
+          "missing": [
+            "39"
+          ]
+        },
+        {
+          "sentence": "올해 주당이익 전망 평균이 한 달 전 2.40달러에서 2.58달러로, 내년은 3.06달러에서 3.27달러로 올랐다.",
+          "missing": [
+            "2.40",
+            "2.58",
+            "3.06",
+            "3.27"
+          ]
+        },
+        {
+          "sentence": "설비투자는 58억~60억 달러로 기존 계획 범위다.",
+          "missing": [
+            "58억",
+            "60억 달러"
+          ]
+        },
+        {
+          "sentence": "마이크로소프트 애저에 대한 인프라 약정을 기존 10억 달러에서 수십억 달러 규모로 늘렸다.",
+          "missing": [
+            "10억 달러"
+          ]
+        },
+        {
+          "sentence": "정규장은 0.3% 하락한 300달러 안팎에서 끝났다.",
+          "missing": [
+            "300"
+          ]
+        },
+        {
+          "sentence": "9월 분기 영업이익은 2.4억 달러로 30.1%, 순이익은 1.3억 달러로 67% 증가했다.",
+          "missing": [
+            "1.3억 달러"
+          ]
+        },
+        {
+          "sentence": "회사가 3분기 재무 실적을 공시했다(8-K 실적 발표).",
+          "missing": [
+            "8"
+          ]
+        },
+        {
+          "sentence": "2026-07-31 분기 영업이익 약 9,869만 달러, 전년보다 10.1% 증가(직전 분기 23.9%).",
+          "missing": [
+            "23.9"
+          ]
+        },
+        {
+          "sentence": "올해 주당이익 전망은 30일 전보다 217% 올랐고(0.13→0.42달러), 다음 분기는 -0.05달러로 크게 내려 방향이 엇갈린다.",
+          "missing": [
+            "0.13"
+          ]
+        },
+        {
+          "sentence": "증권사 3곳이 11월에 목표주가를 낮췄다.",
+          "missing": [
+            "3"
+          ]
+        }
+      ]
+    },
+    "reusedFrom": null,
+    "researchedOn": "2026-12-03"
   }
 };

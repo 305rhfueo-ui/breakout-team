@@ -5070,7 +5070,272 @@ window.TEAM5_DATA = {
           "name": "코인베이스 글로벌"
         }
       ],
-      "report": null
+      "report": {
+        "status": "done",
+        "researchedOn": "2026-12-03",
+        "carried": false,
+        "headline": "거래소가 연장 거래·예측시장·토큰화로 사업을 넓히고 데이터 기업이 AI로 구독 매출을 키우며 업종 순위가 크게 올랐다.",
+        "summary": "금융데이터·거래소 업종은 순위 10위로 한 달 새 26계단 올랐다. 거래소들은 옵션 거래 시간을 늘리고 예측시장과 토큰화 주식 같은 새 사업에 나서고 있다. 지수·데이터 기업 MSCI는 구독 매출이 26% 늘었다고 전해졌다. 이 흐름이 이어지려면 새 사업이 실제 거래 수수료와 구독 매출로 확인돼야 한다. 반면 거래 부진이 이어진 코인베이스는 업종 안에서 흐름이 반대다.",
+        "whyLeading": [
+          {
+            "id": "w1",
+            "statement": "Cboe와 NYSE가 옵션 거래 시간을 늘려 거래소의 거래량 확대 기반을 넓히고 있다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Cboe to expand options trading hours for major stocks and ETFs",
+                "publisher": "CNBC",
+                "url": "https://www.cnbc.com/2026/10/15/cboe-stock-etf-options-extended-hours.html",
+                "date": "2026-10-15",
+                "quote": "Cboe to expand options trading hours for major stocks and ETFs",
+                "verified": "ok",
+                "httpStatus": 200
+              },
+              {
+                "title": "NYSE becomes latest exchange to extend options market hours",
+                "publisher": "CNBC",
+                "url": "https://www.cnbc.com/2026/10/19/nyse-extends-options-trading-hours.html",
+                "date": "2026-10-19",
+                "quote": "NYSE becomes latest exchange to extend options market hours",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "w2",
+            "statement": "Cboe와 CME는 예측시장을 새 성장 축으로 삼아 개인 투자자 기반을 넓히려 한다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "CBOE Bets on Prediction Markets to Broaden Its Retail Footprint",
+                "publisher": "Zacks",
+                "url": "https://www.nasdaq.com/articles/cboe-bets-prediction-markets-broaden-its-retail-footprint",
+                "date": "2026-11-27",
+                "quote": "CBOE Bets on Prediction Markets to Broaden Its Retail Footprint",
+                "verified": "ok",
+                "httpStatus": 200
+              },
+              {
+                "title": "CME Group Eyes Growth as Prediction Markets Gain Strong Momentum",
+                "publisher": "Zacks",
+                "url": "https://www.nasdaq.com/articles/cme-group-eyes-growth-prediction-markets-gain-strong-momentum",
+                "date": "2026-11-25",
+                "quote": "CME Group Eyes Growth as Prediction Markets Gain Strong Momentum",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "w3",
+            "statement": "나스닥은 암호화폐 기업에 투자하고 토큰화 주식 출시를 준비하며 새 시장을 열려 한다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Nasdaq invests $100 million in crypto firm, eyes 2027 launch of 'tokenized' stocks",
+                "publisher": "CNBC",
+                "url": "https://www.cnbc.com/2026/09/10/nasdaq-invests-100-million-in-crypto-firm-eyes-2027-launch-of-tokenized-stocks.html",
+                "date": "2026-09-10",
+                "quote": "Nasdaq invests $100 million in crypto firm, eyes 2027 launch of 'tokenized' stocks",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "w4",
+            "statement": "지수·데이터 기업 MSCI는 AI와 신규 투자 도구가 구독 매출 성장을 이끌고 있다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "MSCI Subscription Sales Jump 26% as AI and New Investment Tools Fuel Growth",
+                "publisher": "MarketBeat",
+                "url": "https://www.nasdaq.com/articles/msci-subscription-sales-jump-26-ai-and-new-investment-tools-fuel-growth",
+                "date": "2026-11-23",
+                "quote": "MSCI Subscription Sales Jump 26% as AI and New Investment Tools Fuel Growth",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "leaders": [
+          {
+            "ticker": "MSCI",
+            "role": "AI와 신규 도구로 구독 매출이 늘어난 지수·데이터 기업",
+            "why": [
+              {
+                "id": "l1a",
+                "statement": "MSCI는 구독 매출이 26% 늘었고 AI와 신규 투자 도구가 성장을 이끌었다고 전해졌다.",
+                "evidence_level": "sourced",
+                "sources": [
+                  {
+                    "title": "MSCI Subscription Sales Jump 26% as AI and New Investment Tools Fuel Growth",
+                    "publisher": "MarketBeat",
+                    "url": "https://www.nasdaq.com/articles/msci-subscription-sales-jump-26-ai-and-new-investment-tools-fuel-growth",
+                    "date": "2026-11-23",
+                    "quote": "MSCI Subscription Sales Jump 26% as AI and New Investment Tools Fuel Growth",
+                    "verified": "ok",
+                    "httpStatus": 200
+                  }
+                ]
+              }
+            ],
+            "rnk6": 32.87,
+            "rnk1": 23.13,
+            "name": "MSCI"
+          },
+          {
+            "ticker": "CBOE",
+            "role": "옵션 거래소로 연장 거래와 예측시장 확장의 중심",
+            "why": [
+              {
+                "id": "l2a",
+                "statement": "Cboe는 주요 종목과 ETF의 옵션 거래 시간을 늘리기로 했다.",
+                "evidence_level": "sourced",
+                "sources": [
+                  {
+                    "title": "Cboe to expand options trading hours for major stocks and ETFs",
+                    "publisher": "CNBC",
+                    "url": "https://www.cnbc.com/2026/10/15/cboe-stock-etf-options-extended-hours.html",
+                    "date": "2026-10-15",
+                    "quote": "Cboe to expand options trading hours for major stocks and ETFs",
+                    "verified": "ok",
+                    "httpStatus": 200
+                  }
+                ]
+              },
+              {
+                "id": "l2b",
+                "statement": "Cboe는 예측시장으로 개인 투자자 기반을 넓히려 한다.",
+                "evidence_level": "sourced",
+                "sources": [
+                  {
+                    "title": "CBOE Bets on Prediction Markets to Broaden Its Retail Footprint",
+                    "publisher": "Zacks",
+                    "url": "https://www.nasdaq.com/articles/cboe-bets-prediction-markets-broaden-its-retail-footprint",
+                    "date": "2026-11-27",
+                    "quote": "CBOE Bets on Prediction Markets to Broaden Its Retail Footprint",
+                    "verified": "ok",
+                    "httpStatus": 200
+                  }
+                ]
+              }
+            ],
+            "rnk6": 17.27,
+            "rnk1": 14.74,
+            "name": "CBOE 글로벌 마켓"
+          },
+          {
+            "ticker": "NDAQ",
+            "role": "토큰화 주식으로 새 시장을 준비하는 거래소",
+            "why": [
+              {
+                "id": "l3a",
+                "statement": "나스닥은 암호화폐 기업에 1억 달러를 투자하고 2027년 토큰화 주식 출시를 준비한다.",
+                "evidence_level": "sourced",
+                "sources": [
+                  {
+                    "title": "Nasdaq invests $100 million in crypto firm, eyes 2027 launch of 'tokenized' stocks",
+                    "publisher": "CNBC",
+                    "url": "https://www.cnbc.com/2026/09/10/nasdaq-invests-100-million-in-crypto-firm-eyes-2027-launch-of-tokenized-stocks.html",
+                    "date": "2026-09-10",
+                    "quote": "Nasdaq invests $100 million in crypto firm, eyes 2027 launch of 'tokenized' stocks",
+                    "verified": "ok",
+                    "httpStatus": 200
+                  }
+                ]
+              }
+            ],
+            "rnk6": 12.94,
+            "rnk1": 19.88,
+            "name": "나스닥"
+          },
+          {
+            "ticker": "CME",
+            "role": "선물 거래소로 상품 확장과 예측시장 성장을 노리는 기업",
+            "why": [
+              {
+                "id": "l4a",
+                "statement": "CME는 탄소 상쇄 선물 계약 두 종을 새로 낸다.",
+                "evidence_level": "sourced",
+                "sources": [
+                  {
+                    "title": "CME Group To Launch Two New Carbon Offset Futures Contracts",
+                    "publisher": "RTTNews",
+                    "url": "https://www.nasdaq.com/articles/cme-group-launch-two-new-carbon-offset-futures-contracts",
+                    "date": "2026-11-30",
+                    "quote": "CME Group To Launch Two New Carbon Offset Futures Contracts",
+                    "verified": "ok",
+                    "httpStatus": 200
+                  }
+                ]
+              },
+              {
+                "id": "l4b",
+                "statement": "CME는 예측시장의 강한 모멘텀을 성장 기회로 본다.",
+                "evidence_level": "sourced",
+                "sources": [
+                  {
+                    "title": "CME Group Eyes Growth as Prediction Markets Gain Strong Momentum",
+                    "publisher": "Zacks",
+                    "url": "https://www.nasdaq.com/articles/cme-group-eyes-growth-prediction-markets-gain-strong-momentum",
+                    "date": "2026-11-25",
+                    "quote": "CME Group Eyes Growth as Prediction Markets Gain Strong Momentum",
+                    "verified": "ok",
+                    "httpStatus": 200
+                  }
+                ]
+              }
+            ],
+            "rnk6": 18.71,
+            "rnk1": 17.54,
+            "name": "CME 그룹"
+          }
+        ],
+        "risks": [
+          {
+            "id": "r1",
+            "statement": "업종 내 코인베이스는 거래 부진이 이어져 암호화폐 거래 의존 사업은 약하다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "[코인베이스 글로벌 (NAS:COIN)] 점유율 상승에도 거래 부진 지속",
+                "publisher": "신한투자증권(연합인포맥스)",
+                "url": "https://rreport.einfomax.co.kr/report/eqmizqzimikgczegcgxegci.pdf",
+                "date": "2026-11-02",
+                "quote": "- 거래 부진 지속, 비용 통제와 신사업 성과는 긍정적- 3Q26 Review: 현물거래 부진에도 비용 절감과 신사업 성장으로 선방- Valuation & Risk: 비용 효율화 이후에는 매출 회복이 관건",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "r2",
+            "statement": "토큰화 주식은 미국 상장사들의 반발에 부딪혀 새 사업 기대가 꺾일 수 있다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Tokenized stocks face pushback as NYSE, Nasdaq pivot for a new market",
+                "publisher": "CNBC",
+                "url": "https://www.cnbc.com/2026/11/23/tokenized-stocks-face-pushback-as-nyse-nasdaq-pivot-for-a-new-market-.html",
+                "date": "2026-11-23",
+                "quote": "Tokenized stocks face pushback as NYSE, Nasdaq pivot for a new market",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "sourceGap": "증권사 리포트는 코인베이스 1건뿐이고 CNBC·나스닥 기사는 제목만 근거로 썼다. 실적 수치나 기사 본문은 확인하지 못했다.",
+        "factcheck": {
+          "verdict": "partial",
+          "removed": [],
+          "reason": "Headline·summary의 '순위 10위 한 달 새 26계단 상승', '업종 순위가 크게 올랐다'는 주장이 근거 자료(whyLeading·leaders·risks)에 없음"
+        },
+        "evidenceCount": 66
+      }
     }
   ]
 };

@@ -1,0 +1,727 @@
+{
+ "ticker": "HUM",
+ "date": "2026-12-03",
+ "session": "2026-12-02",
+ "source": "list",
+ "plan": {
+  "ticker": "HUM",
+  "name": "휴마나",
+  "sector": "Healthcare",
+  "industry": "Healthcare Plans",
+  "price": 432.2099914550781,
+  "grade": "C",
+  "state": "pre",
+  "pivot": 462.87,
+  "stop": 441.05,
+  "distToPivotPct": -6.62,
+  "distToPivotAdr": -1.31,
+  "riskPerSharePct": 4.71,
+  "adrPct": 5.05,
+  "extensionAdr": 1.43,
+  "breakDate": null,
+  "metrics": {
+   "baseBars": 37,
+   "baseWeeks": 7.4,
+   "depthPct": 19.4,
+   "priorMovePct": 30.9,
+   "higherLows": 0,
+   "contraction": 1.12,
+   "closeRange10Adr": 2.4,
+   "surf10": 1.43,
+   "surf20": 0.61,
+   "slope20": -0.05,
+   "baseLow": 373.17,
+   "lastSwingLow": 373.17
+  },
+  "reasons": [
+   "선행 상승 +31%",
+   "베이스 7.4주",
+   "깊이 19.4%",
+   "✗ 저점 상승 0회",
+   "진폭 1.12배 · 10일 종가폭 2.4 ADR",
+   "10일선 +1.4 ADR · 20일선 +0.6 ADR",
+   "✗ 20일선 기울기 -0.05%"
+  ],
+  "earnings": null
+ },
+ "site": {
+  "rs": {
+   "m1": {
+    "v": 0.06207198998154428,
+    "pct": 70.28854824165916
+   },
+   "m3": {
+    "v": 0.14607920070473765,
+    "pct": 69.65734896302975
+   },
+   "m6": {
+    "v": 0.24647953902316866,
+    "pct": 74.16591523895401
+   }
+  },
+  "ret1m": 3.43,
+  "ret3m": 7.45,
+  "ret6m": 17.75,
+  "marketCap": "51.43B",
+  "volx": 0.82,
+  "volSurgeWk": 1.09,
+  "high52": 93.38,
+  "newHigh52": false,
+  "adr": 5.05,
+  "div50": 4.9,
+  "div200": 31.09,
+  "targetStatus": false,
+  "saleCy": 25.62,
+  "saleNy": 6.79,
+  "epsCy": -44.24,
+  "epsNy": 94.77,
+  "cyTrend": 4.36,
+  "nyTrend": 8.94,
+  "est": {
+   "cyCur": 9.55803,
+   "cy30": 9.15913,
+   "nyCur": 18.61608,
+   "ny30": 17.08832
+  },
+  "fs": {
+   "sale": [
+    26.18,
+    23.47,
+    11.3
+   ],
+   "ni": [
+    27.34,
+    -4.66,
+    "적자확대"
+   ],
+   "opm": [
+    3.33,
+    4.42,
+    -2.49
+   ],
+   "updated": "2026-09-08 07:11:21"
+  },
+  "qualifiedBy": [],
+  "top2Since": {
+   "m1": null,
+   "m3": null,
+   "m6": null
+  },
+  "top2Streak": {
+   "m1": 0,
+   "m3": 0,
+   "m6": 0
+  }
+ },
+ "eye": null,
+ "detail": {
+  "fetchedAt": "2026-12-03",
+  "nameKo": "휴마나",
+  "nameEn": "HUMANA INC",
+  "financials": {
+   "profitLabel": "영업이익",
+   "marginLabel": "영업이익률",
+   "unit": "USD",
+   "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000049071&type=10-Q",
+   "quarters": [
+    {
+     "periodEnd": "2026-09-30",
+     "derived": false,
+     "revenue": 41155000000,
+     "profit": 75000000,
+     "netIncome": 162000000,
+     "margin": 0.2,
+     "yoy": {
+      "revenue": 26.1,
+      "profit": -81.2,
+      "netIncome": -16.9,
+      "priorEnd": "2025-09-30"
+     }
+    },
+    {
+     "periodEnd": "2026-06-30",
+     "derived": false,
+     "revenue": 40867000000,
+     "profit": 1360000000,
+     "netIncome": 694000000,
+     "margin": 3.3,
+     "yoy": {
+      "revenue": 26.2,
+      "profit": 23.9,
+      "netIncome": 27.3,
+      "priorEnd": "2025-06-30"
+     }
+    },
+    {
+     "periodEnd": "2026-03-31",
+     "derived": false,
+     "revenue": 39648000000,
+     "profit": 1754000000,
+     "netIncome": 1186000000,
+     "margin": 4.4,
+     "yoy": {
+      "revenue": 23.5,
+      "profit": -12.9,
+      "netIncome": -4.7,
+      "priorEnd": "2025-03-31"
+     }
+    },
+    {
+     "periodEnd": "2025-12-31",
+     "derived": true,
+     "revenue": 32515000000,
+     "profit": -808000000,
+     "netIncome": -796000000,
+     "margin": -2.5,
+     "yoy": {
+      "revenue": 11.3,
+      "profit": -48.8,
+      "netIncome": -14.9,
+      "priorEnd": "2024-12-31"
+     }
+    }
+   ]
+  },
+  "news": {
+   "items": [
+    {
+     "title": "Humana Inc. Reaffirms Guidance and Announces Virtual Investor Update",
+     "url": "https://www.nasdaq.com/articles/humana-inc-reaffirms-guidance-and-announces-virtual-investor-update",
+     "date": "2026-12-01",
+     "publisher": "Fintel"
+    },
+    {
+     "title": "Keybanc Upgrades Humana to Overweight from Sector Weight",
+     "url": "https://www.nasdaq.com/articles/keybanc-upgrades-humana-overweight-sector-weight",
+     "date": "2026-11-25",
+     "publisher": "Fintel"
+    },
+    {
+     "title": "Should Value Investors Buy Humana (HUM) Stock?",
+     "url": "https://www.nasdaq.com/articles/should-value-investors-buy-humana-hum-stock-0",
+     "date": "2026-11-20",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Bull of the Day: Humana (HUM)",
+     "url": "https://www.nasdaq.com/articles/bull-day-humana-hum",
+     "date": "2026-11-20",
+     "publisher": "Zacks"
+    }
+   ]
+  },
+  "filings": [
+   {
+    "form": "8-K",
+    "filingDate": "2026-12-01",
+    "itemsKo": [
+     "Reg FD 공시"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/49071/000004907126000072/hum-20261201.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-11-17",
+    "itemsKo": [
+     "기타 중요사건",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/49071/000004907126000070/hum-20261116.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-11-09",
+    "itemsKo": [
+     "기타 중요사건",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/49071/000004907126000068/hum-20261109.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-11-06",
+    "itemsKo": [
+     "실적 발표",
+     "Reg FD 공시",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/49071/000004907126000064/hum-20261106.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-10-13",
+    "itemsKo": [
+     "Reg FD 공시",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/49071/000004907126000060/hum-20261013.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-10-09",
+    "itemsKo": [
+     "Reg FD 공시"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/49071/000004907126000057/hum-20261009.htm"
+   }
+  ],
+  "krReports": {
+   "total": 0,
+   "reports": []
+  }
+ },
+ "detailNote": null,
+ "reportPdfs": [],
+ "cnbc": [
+  {
+   "title": "Final Trade: JNJ, HUM, WMT, U",
+   "url": "https://www.cnbc.com/video/2026/11/12/final-trade-jnj-hum-wmt-u.html",
+   "date": "2026-11-12",
+   "publisher": "CNBC",
+   "kind": "video"
+  },
+  {
+   "title": "Insurers on the move: Here's what you need to know",
+   "url": "https://www.cnbc.com/video/2026/10/09/insurers-on-the-move-heres-what-you-need-to-know.html",
+   "date": "2026-10-09",
+   "publisher": "CNBC",
+   "kind": "video"
+  },
+  {
+   "title": "News Update – Market Open",
+   "url": "https://www.cnbc.com/video/2026/10/09/market-open-october-9-2026.html",
+   "date": "2026-10-09",
+   "publisher": "CNBC",
+   "kind": "video"
+  }
+ ],
+ "kis": {
+  "ticker": "HUM",
+  "fetchedAt": "2026-12-03",
+  "source": "한국투자증권 Open API",
+  "per": 42.35,
+  "pbr": 2.78,
+  "eps": 10.27,
+  "bps": 156.74,
+  "shares": 120103000,
+  "marketCapM": 52258,
+  "high52": 462.869,
+  "high52Date": "2026-11-16",
+  "low52": 161.5607,
+  "low52Date": "2026-03-20",
+  "last": 435.11,
+  "prevClose": 410.64,
+  "nameKo": "휴마나",
+  "nameEn": "HUMANA INC",
+  "listedOn": null,
+  "exchange": "뉴욕거래소",
+  "listedShares": 120103000
+ },
+ "estimates": {
+  "ticker": "HUM",
+  "url": "https://finance.yahoo.com/quote/HUM/analysis/",
+  "fetchedAt": "2026-12-03",
+  "source": "Yahoo Finance",
+  "periods": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "eps": -7.59,
+    "epsLow": -7.89,
+    "epsHigh": -6.67,
+    "epsYearAgo": -3.96,
+    "epsAnalysts": 24,
+    "epsGrowth": -91.7,
+    "epsCur": "USD",
+    "rev": 41395419080,
+    "revAnalysts": 18,
+    "revYearAgo": 32515000000,
+    "revGrowth": 27.3,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "eps": 13.47,
+    "epsLow": 11.21,
+    "epsHigh": 15.6,
+    "epsYearAgo": 10.31,
+    "epsAnalysts": 18,
+    "epsGrowth": 30.7,
+    "epsCur": "USD",
+    "rev": 43226587980,
+    "revAnalysts": 11,
+    "revYearAgo": 39648000000,
+    "revGrowth": 9,
+    "revCur": "USD"
+   },
+   {
+    "period": "0y",
+    "endDate": "2026-12-31",
+    "eps": 9.56,
+    "epsLow": 9,
+    "epsHigh": 10.43,
+    "epsYearAgo": 17.14,
+    "epsAnalysts": 26,
+    "epsGrowth": -44.2,
+    "epsCur": "USD",
+    "rev": 162874862410,
+    "revAnalysts": 15,
+    "revYearAgo": 129664000000,
+    "revGrowth": 25.6,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1y",
+    "endDate": "2027-12-31",
+    "eps": 18.62,
+    "epsLow": 13.34,
+    "epsHigh": 23.4,
+    "epsYearAgo": 9.56,
+    "epsAnalysts": 26,
+    "epsGrowth": 94.8,
+    "epsCur": "USD",
+    "rev": 173951949570,
+    "revAnalysts": 21,
+    "revYearAgo": 162874862410,
+    "revGrowth": 6.8,
+    "revCur": "USD"
+   }
+  ],
+  "changes": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "cur": "USD",
+    "now": -7.59,
+    "d7": -0.2,
+    "d30": 3.4,
+    "d90": 4.1,
+    "ago90": -7.92,
+    "up7": 1,
+    "up30": 1,
+    "down7": 0,
+    "down30": 0
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "cur": "USD",
+    "now": 13.47,
+    "d7": 0,
+    "d30": 9.3,
+    "d90": 10.3,
+    "ago90": 12.21,
+    "up7": 0,
+    "up30": 3,
+    "down7": 1,
+    "down30": 0
+   },
+   {
+    "period": "0y",
+    "endDate": "2026-12-31",
+    "cur": "USD",
+    "now": 9.56,
+    "d7": -0.2,
+    "d30": 4.4,
+    "d90": 4.4,
+    "ago90": 9.15,
+    "up7": 2,
+    "up30": 4,
+    "down7": 0,
+    "down30": 0
+   },
+   {
+    "period": "+1y",
+    "endDate": "2027-12-31",
+    "cur": "USD",
+    "now": 18.62,
+    "d7": 0,
+    "d30": 8.9,
+    "d90": 12.4,
+    "ago90": 16.57,
+    "up7": 1,
+    "up30": 6,
+    "down7": 1,
+    "down30": 0
+   }
+  ],
+  "surprises": [
+   {
+    "quarter": "2026-09-30",
+    "actual": -0.7,
+    "estimate": -1,
+    "surprisePct": 30.3,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-06-30",
+    "actual": 7.61,
+    "estimate": 7,
+    "surprisePct": 8.8,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-03-31",
+    "actual": 10.31,
+    "estimate": 10.2,
+    "surprisePct": 1.1,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2025-12-31",
+    "actual": -3.96,
+    "estimate": -3.99,
+    "surprisePct": 0.7,
+    "cur": "USD"
+   }
+  ],
+  "beats": 4,
+  "ratings": {
+   "upgrades": 6,
+   "downgrades": 0,
+   "initiations": 0,
+   "ptRaised": 18,
+   "ptLowered": 0,
+   "total": 20,
+   "recent": [
+    {
+     "date": "2026-11-24",
+     "firm": "Keybanc",
+     "action": "up",
+     "from": "Sector Weight",
+     "to": "Overweight",
+     "ptAction": "Announces",
+     "pt": 500,
+     "ptPrior": null
+    },
+    {
+     "date": "2026-11-20",
+     "firm": "TD Cowen",
+     "action": "up",
+     "from": "Hold",
+     "to": "Buy",
+     "ptAction": "Raises",
+     "pt": 485,
+     "ptPrior": 430
+    },
+    {
+     "date": "2026-11-19",
+     "firm": "Morgan Stanley",
+     "action": "main",
+     "from": "Equal-Weight",
+     "to": "Equal-Weight",
+     "ptAction": "Raises",
+     "pt": 475,
+     "ptPrior": 370
+    },
+    {
+     "date": "2026-11-12",
+     "firm": "Wells Fargo",
+     "action": "main",
+     "from": "Overweight",
+     "to": "Overweight",
+     "ptAction": "Raises",
+     "pt": 602,
+     "ptPrior": 502
+    },
+    {
+     "date": "2026-11-11",
+     "firm": "TD Cowen",
+     "action": "main",
+     "from": "Hold",
+     "to": "Hold",
+     "ptAction": "Raises",
+     "pt": 430,
+     "ptPrior": 370
+    },
+    {
+     "date": "2026-11-10",
+     "firm": "JP Morgan",
+     "action": "main",
+     "from": "Neutral",
+     "to": "Neutral",
+     "ptAction": "Raises",
+     "pt": 484,
+     "ptPrior": 393
+    },
+    {
+     "date": "2026-11-09",
+     "firm": "Piper Sandler",
+     "action": "main",
+     "from": "Overweight",
+     "to": "Overweight",
+     "ptAction": "Raises",
+     "pt": 526,
+     "ptPrior": 463
+    },
+    {
+     "date": "2026-11-09",
+     "firm": "Guggenheim",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Raises",
+     "pt": 521,
+     "ptPrior": 471
+    },
+    {
+     "date": "2026-11-09",
+     "firm": "Barclays",
+     "action": "main",
+     "from": "Overweight",
+     "to": "Overweight",
+     "ptAction": "Raises",
+     "pt": 587,
+     "ptPrior": 582
+    },
+    {
+     "date": "2026-11-09",
+     "firm": "Cantor Fitzgerald",
+     "action": "main",
+     "from": "Overweight",
+     "to": "Overweight",
+     "ptAction": "Raises",
+     "pt": 495,
+     "ptPrior": 460
+    }
+   ]
+  },
+  "nextEarnings": {
+   "date": "2027-02-10",
+   "upcoming": true,
+   "estimated": false
+  }
+ },
+ "chart": {
+  "lastBar": "2026-12-02",
+  "numbers": {
+   "price": 432.21,
+   "ma20": 418.94,
+   "ma50": 412.47,
+   "ma150": 378.36,
+   "distMA50": 4.79,
+   "periodHigh": 462.87,
+   "pullbackFromHigh": -6.62,
+   "volRatio20": 0.79,
+   "dryUpRatio": 0.7
+  },
+  "last10": [
+   {
+    "d": "2026-11-18",
+    "o": 441.44,
+    "h": 443.52,
+    "l": 384.61,
+    "c": 385.78,
+    "v": 4155400,
+    "clsPos": 2,
+    "gapPct": -0.43
+   },
+   {
+    "d": "2026-11-19",
+    "o": 392.72,
+    "h": 393.45,
+    "l": 373.17,
+    "c": 380,
+    "v": 1935400,
+    "clsPos": 34,
+    "gapPct": 1.8
+   },
+   {
+    "d": "2026-11-20",
+    "o": 392.54,
+    "h": 401.98,
+    "l": 387.83,
+    "c": 390,
+    "v": 2314400,
+    "clsPos": 15,
+    "gapPct": 3.3
+   },
+   {
+    "d": "2026-11-23",
+    "o": 378.06,
+    "h": 392.97,
+    "l": 374.63,
+    "c": 383.68,
+    "v": 1638800,
+    "clsPos": 49,
+    "gapPct": -3.06
+   },
+   {
+    "d": "2026-11-24",
+    "o": 384.68,
+    "h": 409.13,
+    "l": 381.55,
+    "c": 402.72,
+    "v": 1772500,
+    "clsPos": 77,
+    "gapPct": 0.26
+   },
+   {
+    "d": "2026-11-25",
+    "o": 396.35,
+    "h": 411.97,
+    "l": 390.28,
+    "c": 406.51,
+    "v": 1607200,
+    "clsPos": 75,
+    "gapPct": -1.58
+   },
+   {
+    "d": "2026-11-27",
+    "o": 410.42,
+    "h": 412.6,
+    "l": 401.47,
+    "c": 405.46,
+    "v": 457900,
+    "clsPos": 36,
+    "gapPct": 0.96
+   },
+   {
+    "d": "2026-11-30",
+    "o": 408.24,
+    "h": 414.43,
+    "l": 404.72,
+    "c": 413.08,
+    "v": 1629800,
+    "clsPos": 86,
+    "gapPct": 0.69
+   },
+   {
+    "d": "2026-12-01",
+    "o": 417.95,
+    "h": 419.28,
+    "l": 406.69,
+    "c": 410.64,
+    "v": 1409900,
+    "clsPos": 31,
+    "gapPct": 1.18
+   },
+   {
+    "d": "2026-12-02",
+    "o": 417.63,
+    "h": 437.49,
+    "l": 416.8,
+    "c": 432.21,
+    "v": 1502613,
+    "clsPos": 74,
+    "gapPct": 1.7
+   }
+  ],
+  "png3m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/HUM-3m.png",
+  "png6m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/HUM-6m.png"
+ },
+ "market": {
+  "verdict": "red",
+  "ko": "🔴 10일선이 20일선 아래 31일째(2026-10-19부터) — 새로 사지 않고, 들고 있는 것도 정리 검토",
+  "finraKo": "🟢 빚내서 산 주식(마진부채)이 1년 전보다 +22.4% — 정상 범위",
+  "finraLevel": "normal"
+ },
+ "nDeep": null
+}

@@ -1,0 +1,665 @@
+{
+ "key": "Financial Services|Financial Data & Stock Exchanges",
+ "sector": "Financial Services",
+ "industry": "Financial Data & Stock Exchanges",
+ "industryKo": "금융데이터·거래소",
+ "frank": 10,
+ "frank25dChg": 26,
+ "finalWrs": 0.2648,
+ "count": 10,
+ "winRatePct": 90,
+ "members": [
+  {
+   "ticker": "FDS",
+   "rs1": 0.021973547726774723,
+   "rs3": 0.21573668459107193,
+   "rs6": 0.4715404939368733,
+   "rnk1": 50.54,
+   "rnk3": 16.73,
+   "rnk6": 7.89,
+   "ret1d": 2.08,
+   "high52": 95.02,
+   "dollarVolM": 133.1,
+   "marketCap": "11.57B",
+   "name": "팩트셋 리서치 시스템스"
+  },
+  {
+   "ticker": "MORN",
+   "rs1": 0.042245378770137454,
+   "rs3": 0.27222605829530294,
+   "rs6": 0.4321781078619463,
+   "rnk1": 38.55,
+   "rnk3": 9.6,
+   "rnk6": 9.51,
+   "ret1d": 3.4,
+   "high52": 95.66,
+   "dollarVolM": 42,
+   "marketCap": "8.87B",
+   "name": "모닝스타"
+  },
+  {
+   "ticker": "NDAQ",
+   "rs1": 0.08272376203554128,
+   "rs3": 0.2629687685949202,
+   "rs6": 0.3790271605392414,
+   "rnk1": 19.88,
+   "rnk3": 10.32,
+   "rnk6": 12.94,
+   "ret1d": 1.4,
+   "high52": 99.31,
+   "dollarVolM": 330.5,
+   "marketCap": "62.92B",
+   "name": "나스닥"
+  },
+  {
+   "ticker": "ICE",
+   "rs1": 0.07999876268405387,
+   "rs3": 0.21543710968286597,
+   "rs6": 0.37220111138546697,
+   "rnk1": 21.51,
+   "rnk3": 16.82,
+   "rnk6": 13.3,
+   "ret1d": 0.62,
+   "high52": 99.06,
+   "dollarVolM": 411.9,
+   "marketCap": "101.11B",
+   "name": "인터컨티넨털 익스체인지"
+  },
+  {
+   "ticker": "CBOE",
+   "rs1": 0.10172290377728739,
+   "rs3": 0.33207075269379627,
+   "rs6": 0.32196628320428716,
+   "rnk1": 14.74,
+   "rnk3": 3.83,
+   "rnk6": 17.27,
+   "ret1d": 1.35,
+   "high52": 97.36,
+   "dollarVolM": 404.9,
+   "marketCap": "38.84B",
+   "name": "CBOE 글로벌 마켓"
+  },
+  {
+   "ticker": "CME",
+   "rs1": 0.0921174270506909,
+   "rs3": 0.24019458462302656,
+   "rs6": 0.30910792377687146,
+   "rnk1": 17.54,
+   "rnk3": 13.57,
+   "rnk6": 18.71,
+   "ret1d": 1.51,
+   "high52": 99.8,
+   "dollarVolM": 559,
+   "marketCap": "115.54B",
+   "name": "CME 그룹"
+  },
+  {
+   "ticker": "SPGI",
+   "rs1": 0.03412693320108202,
+   "rs3": 0.16400930492283108,
+   "rs6": 0.27095845234478394,
+   "rnk1": 42.97,
+   "rnk3": 26.47,
+   "rnk6": 23.04,
+   "ret1d": 1.64,
+   "high52": 90.39,
+   "dollarVolM": 623.8,
+   "marketCap": "135.78B",
+   "name": "S&P 글로벌"
+  },
+  {
+   "ticker": "MSCI",
+   "rs1": 0.07500285927664385,
+   "rs3": 0.2866856943819539,
+   "rs6": 0.20033587794765523,
+   "rnk1": 23.13,
+   "rnk3": 8.16,
+   "rnk6": 32.87,
+   "ret1d": 3.49,
+   "high52": 98.38,
+   "dollarVolM": 414.5,
+   "marketCap": "47.36B",
+   "name": "MSCI"
+  },
+  {
+   "ticker": "MCO",
+   "rs1": -0.0014345469071447119,
+   "rs3": 0.08763766225443241,
+   "rs6": 0.17802838082771866,
+   "rnk1": 60.82,
+   "rnk3": 44.23,
+   "rnk6": 35.75,
+   "ret1d": 1.72,
+   "high52": 90.01,
+   "dollarVolM": 310.4,
+   "marketCap": "83.90B",
+   "name": "무디스"
+  },
+  {
+   "ticker": "COIN",
+   "rs1": -0.22903416403115995,
+   "rs3": -0.3243270431687385,
+   "rs6": -0.25725352214528585,
+   "rnk1": 98.96,
+   "rnk3": 98.42,
+   "rnk6": 91.66,
+   "ret1d": -1.36,
+   "high52": 37.96,
+   "dollarVolM": 672.8,
+   "marketCap": "28.76B",
+   "name": "코인베이스 글로벌"
+  }
+ ],
+ "evidence": {
+  "FDS": {
+   "cnbc": [],
+   "reports": [],
+   "news": [
+    {
+     "title": "Will FactSet (FDS) Beat Estimates Again in Its Next Earnings Report?",
+     "url": "https://www.nasdaq.com/articles/will-factset-fds-beat-estimates-again-its-next-earnings-report",
+     "date": "2026-12-01",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Here's Why Investors Should Hold FDS Stock in Their Portfolios Now",
+     "url": "https://www.nasdaq.com/articles/heres-why-investors-should-hold-fds-stock-their-portfolios-now",
+     "date": "2026-10-12",
+     "publisher": "Zacks"
+    }
+   ]
+  },
+  "MORN": {
+   "cnbc": [
+    {
+     "title": "Why Kunal Kapoor turned down a better-paid job to join Morningstar",
+     "url": "https://www.cnbc.com/video/2026/10/27/morningstar-ceo-kunal-kapoor-on-personal-growth-and-career-choices.html",
+     "date": "2026-10-27",
+     "publisher": "CNBC",
+     "kind": "video"
+    }
+   ],
+   "reports": [],
+   "news": []
+  },
+  "NDAQ": {
+   "cnbc": [
+    {
+     "title": "Nasdaq falls more than 2%, extending slide to third day as Nvidia drags down AI trade",
+     "url": "https://www.cnbc.com/2026/11/15/stock-market-today-live-updates.html",
+     "date": "2026-11-15",
+     "publisher": "CNBC",
+     "kind": "article"
+    },
+    {
+     "title": "Nasdaq drops into correction territory — here’s what typically happens next",
+     "url": "https://www.cnbc.com/2026/11/05/nasdaq-drops-into-correction-territory-heres-what-typically-happens-next.html",
+     "date": "2026-11-05",
+     "publisher": "CNBC",
+     "kind": "article"
+    },
+    {
+     "title": "GM will switch to Nasdaq from the NYSE on Nov. 17",
+     "url": "https://www.cnbc.com/2026/10/27/gm-nasdaq-nyse-stock-listing.html",
+     "date": "2026-10-27",
+     "publisher": "CNBC",
+     "kind": "article"
+    },
+    {
+     "title": "Tokenization could unleash tens of billions in trapped capital: Nasdaq CEO",
+     "url": "https://www.cnbc.com/2026/10/09/nasdaq-ceo-tokenization-could-unleash-billions-in-trapped-capital-.html",
+     "date": "2026-10-09",
+     "publisher": "CNBC",
+     "kind": "article"
+    },
+    {
+     "title": "Nasdaq invests $100 million in crypto firm, eyes 2027 launch of 'tokenized' stocks",
+     "url": "https://www.cnbc.com/2026/09/10/nasdaq-invests-100-million-in-crypto-firm-eyes-2027-launch-of-tokenized-stocks.html",
+     "date": "2026-09-10",
+     "publisher": "CNBC",
+     "kind": "article"
+    },
+    {
+     "title": "Euronext CEO: We need liquidity, not just extended trading hours",
+     "url": "https://www.cnbc.com/video/2026/12/01/euronext-ceo-boujnah-exchange-liquidity-not-just-extended-trading-hours.html",
+     "date": "2026-12-01",
+     "publisher": "CNBC",
+     "kind": "video"
+    }
+   ],
+   "reports": [],
+   "news": [
+    {
+     "title": "Here's What Key Metrics Tell Us About Nasdaq (NDAQ) Q3 Earnings (Revised)",
+     "url": "https://www.nasdaq.com/articles/heres-what-key-metrics-tell-us-about-nasdaq-ndaq-q3-earnings-revised",
+     "date": "2026-10-23",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Nasdaq (NDAQ) Q3 2026 Earnings Call Transcript",
+     "url": "https://www.nasdaq.com/articles/nasdaq-ndaq-q3-2026-earnings-call-transcript",
+     "date": "2026-10-22",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "What Nasdaq (NDAQ) Said on Its Q3 Earnings Call",
+     "url": "https://www.nasdaq.com/articles/what-nasdaq-ndaq-said-its-q3-earnings-call",
+     "date": "2026-10-22",
+     "publisher": "MarketBeat"
+    }
+   ]
+  },
+  "ICE": {
+   "cnbc": [
+    {
+     "title": "Tokenized stocks face pushback as NYSE, Nasdaq pivot for a new market",
+     "url": "https://www.cnbc.com/2026/11/23/tokenized-stocks-face-pushback-as-nyse-nasdaq-pivot-for-a-new-market-.html",
+     "date": "2026-11-23",
+     "publisher": "CNBC",
+     "kind": "article"
+    },
+    {
+     "title": "Homeowners' HELOC balances jumped by $23 billion in third quarter: New York Fed",
+     "url": "https://www.cnbc.com/2026/11/10/heloc-balances-new-york-fed.html",
+     "date": "2026-11-10",
+     "publisher": "CNBC",
+     "kind": "article"
+    },
+    {
+     "title": "Tokenized stocks and the market",
+     "url": "https://www.cnbc.com/2026/11/10/tokenization-market-evolution.html",
+     "date": "2026-11-10",
+     "publisher": "CNBC",
+     "kind": "article"
+    },
+    {
+     "title": "Stanley Druckenmiller's endorsement sends crypto-linked stock surging",
+     "url": "https://www.cnbc.com/2026/10/29/druckenmiller-hyperliquid-surge.html",
+     "date": "2026-10-29",
+     "publisher": "CNBC",
+     "kind": "article"
+    },
+    {
+     "title": "Tokenized stock trading takes off overseas as U.S. companies object",
+     "url": "https://www.cnbc.com/2026/10/21/tokenized-stocks-us-companies-object.html",
+     "date": "2026-10-21",
+     "publisher": "CNBC",
+     "kind": "article"
+    },
+    {
+     "title": "NYSE becomes latest exchange to extend options market hours",
+     "url": "https://www.cnbc.com/2026/10/19/nyse-extends-options-trading-hours.html",
+     "date": "2026-10-19",
+     "publisher": "CNBC",
+     "kind": "article"
+    }
+   ],
+   "reports": [],
+   "news": [
+    {
+     "title": "Can Prediction Markets Unlock Long-Term Growth for ICE Shares?",
+     "url": "https://www.nasdaq.com/articles/can-prediction-markets-unlock-long-term-growth-ice-shares",
+     "date": "2026-12-02",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "ICE Extends Encompass Agreement With Revolution Mortgage",
+     "url": "https://www.nasdaq.com/articles/ice-extends-encompass-agreement-revolution-mortgage",
+     "date": "2026-12-01",
+     "publisher": "RTTNews"
+    },
+    {
+     "title": "ICE May 2027 Options Begin Trading",
+     "url": "https://www.nasdaq.com/articles/ice-may-2027-options-begin-trading",
+     "date": "2026-11-23",
+     "publisher": "BNK Invest"
+    }
+   ]
+  },
+  "CBOE": {
+   "cnbc": [
+    {
+     "title": "Stocks making the biggest moves premarket: Revvity, Pfizer, Palantir & more",
+     "url": "https://www.cnbc.com/2026/11/03/stocks-making-the-biggest-moves-premarket-pfe-pltr-aapl-zbra.html",
+     "date": "2026-11-03",
+     "publisher": "CNBC",
+     "kind": "article"
+    },
+    {
+     "title": "Cboe to expand options trading hours for major stocks and ETFs",
+     "url": "https://www.cnbc.com/2026/10/15/cboe-stock-etf-options-extended-hours.html",
+     "date": "2026-10-15",
+     "publisher": "CNBC",
+     "kind": "article"
+    },
+    {
+     "title": "Friday's big analyst calls: Nvidia, SpaceX, Tesla, Boeing, American Express",
+     "url": "https://www.cnbc.com/2026/10/09/friday-biggest-analyst-calls-like-nvidia-spacex.html",
+     "date": "2026-10-09",
+     "publisher": "CNBC",
+     "kind": "article"
+    },
+    {
+     "title": "This exchange stock is a buy on renewed options deal, Morgan Stanley says",
+     "url": "https://www.cnbc.com/2026/10/09/this-exchange-stock-is-a-buy-on-renewed-options-deal-morgan-stanley-says.html",
+     "date": "2026-10-09",
+     "publisher": "CNBC",
+     "kind": "article"
+    },
+    {
+     "title": "Bearproof stocks with a history of holding up when the market struggles",
+     "url": "https://www.cnbc.com/2026/08/23/bearproof-stocks-with-a-history-of-holding-up-when-the-market-struggles.html",
+     "date": "2026-08-23",
+     "publisher": "CNBC",
+     "kind": "article"
+    },
+    {
+     "title": "Options Action: Bears go global",
+     "url": "https://www.cnbc.com/video/2026/11/06/options-action-bears-go-global.html",
+     "date": "2026-11-06",
+     "publisher": "CNBC",
+     "kind": "video"
+    }
+   ],
+   "reports": [],
+   "news": [
+    {
+     "title": "CBOE Bets on Prediction Markets to Broaden Its Retail Footprint",
+     "url": "https://www.nasdaq.com/articles/cboe-bets-prediction-markets-broaden-its-retail-footprint",
+     "date": "2026-11-27",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Looking for a Growth Stock? 3 Reasons Why CBOE (CBOE) is a Solid Choice",
+     "url": "https://www.nasdaq.com/articles/looking-growth-stock-3-reasons-why-cboe-cboe-solid-choice",
+     "date": "2026-11-09",
+     "publisher": "Zacks"
+    }
+   ]
+  },
+  "CME": {
+   "cnbc": [
+    {
+     "title": "Cracking AI trade has Street looking for a hedge. An ex-Citadel quant may have one",
+     "url": "https://www.cnbc.com/2026/10/26/gpu-futures-ai-hedge-hyperbolic.html",
+     "date": "2026-10-26",
+     "publisher": "CNBC",
+     "kind": "article"
+    },
+    {
+     "title": "Stocks making the biggest moves midday: SpaceX, Meta, Super Micro Computer",
+     "url": "https://www.cnbc.com/2026/10/21/stocks-making-the-biggest-moves-midday-spcx-meta-smci-roiv.html",
+     "date": "2026-10-21",
+     "publisher": "CNBC",
+     "kind": "article"
+    },
+    {
+     "title": "The $3 trillion oil market is becoming more accessible than ever. What it means",
+     "url": "https://www.cnbc.com/2026/09/01/oil-market-is-getting-more-accessible-what-it-means-for-wti-brent.html",
+     "date": "2026-09-01",
+     "publisher": "CNBC",
+     "kind": "article"
+    },
+    {
+     "title": "Wall Street's existential crisis over perpetual futures just got urgent",
+     "url": "https://www.cnbc.com/2026/08/21/wall-streets-existential-crisis-over-perpetual-futures-the-24/7-security-on-steroids-just-got-urgent.html",
+     "date": "2026-08-21",
+     "publisher": "CNBC",
+     "kind": "article"
+    },
+    {
+     "title": "Kalshi wants to launch ‘perps’ tied to equity indexes",
+     "url": "https://www.cnbc.com/2026/08/18/kalshi-wants-to-launch-perps-tied-to-equity-indexes.html",
+     "date": "2026-08-18",
+     "publisher": "CNBC",
+     "kind": "article"
+    },
+    {
+     "title": "LPGA star Lydia Ko on technology and AI in golf: 'It’s honestly happening'",
+     "url": "https://www.cnbc.com/video/2026/11/18/lpga-star-lydia-ko-on-technology-and-ai-in-golf-its-honestly-happening.html",
+     "date": "2026-11-18",
+     "publisher": "CNBC",
+     "kind": "video"
+    }
+   ],
+   "reports": [],
+   "news": [
+    {
+     "title": "CME Group Expands Carbon Futures Portfolio With New CORSIA Contracts",
+     "url": "https://www.nasdaq.com/articles/cme-group-expands-carbon-futures-portfolio-new-corsia-contracts",
+     "date": "2026-12-01",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "CME Group To Launch Two New Carbon Offset Futures Contracts",
+     "url": "https://www.nasdaq.com/articles/cme-group-launch-two-new-carbon-offset-futures-contracts",
+     "date": "2026-11-30",
+     "publisher": "RTTNews"
+    },
+    {
+     "title": "CME Expands European Reach to Drive Its Dairy Derivatives Business",
+     "url": "https://www.nasdaq.com/articles/cme-expands-european-reach-drive-its-dairy-derivatives-business",
+     "date": "2026-11-26",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "CME Group Eyes Growth as Prediction Markets Gain Strong Momentum",
+     "url": "https://www.nasdaq.com/articles/cme-group-eyes-growth-prediction-markets-gain-strong-momentum",
+     "date": "2026-11-25",
+     "publisher": "Zacks"
+    }
+   ]
+  },
+  "SPGI": {
+   "cnbc": [
+    {
+     "title": "Why France is at risk of recession — and what could keep it out of one",
+     "url": "https://www.cnbc.com/2026/11/24/france-recession-risk-pmi.html",
+     "date": "2026-11-24",
+     "publisher": "CNBC",
+     "kind": "article"
+    },
+    {
+     "title": "After a yearslong slump, China's real estate market may be set for a turnaround",
+     "url": "https://www.cnbc.com/2026/10/08/chinas-real-estate-market-may-be-set-for-a-turnaround-sp-says.html",
+     "date": "2026-10-08",
+     "publisher": "CNBC",
+     "kind": "article"
+    },
+    {
+     "title": "Watch CNBC's full interview with S&P Global's Dan Yergin",
+     "url": "https://www.cnbc.com/video/2026/10/19/watch-cnbcs-full-interview-with-sp-globals-dan-yergin.html",
+     "date": "2026-10-19",
+     "publisher": "CNBC",
+     "kind": "video"
+    }
+   ],
+   "reports": [],
+   "news": [
+    {
+     "title": "What Wall Street Is Getting Wrong About S&P Global (SPGI) Stock",
+     "url": "https://www.nasdaq.com/articles/what-wall-street-getting-wrong-about-sp-global-spgi-stock",
+     "date": "2026-12-01",
+     "publisher": "The Motley Fool"
+    }
+   ]
+  },
+  "MSCI": {
+   "cnbc": [
+    {
+     "title": "Wednesday's big analyst calls: SpaceX, Broadcom, Amgen, Phillips 66, Alphabet",
+     "url": "https://www.cnbc.com/2026/12/02/big-wednesday-analyst-calls-like-spacex.html",
+     "date": "2026-12-02",
+     "publisher": "CNBC",
+     "kind": "article"
+    },
+    {
+     "title": "This stock that sold off in the 'SaasPocalypse' is back at all-time highs. How Josh Brown is trading",
+     "url": "https://www.cnbc.com/2026/11/05/this-stock-that-sold-off-in-the-saaspocalypse-is-back-at-all-time-highs-how-josh-brown-is-trading.html",
+     "date": "2026-11-05",
+     "publisher": "CNBC",
+     "kind": "article"
+    },
+    {
+     "title": "Bank Indonesia faces pressure to hike as MSCI alarm pressures rupiah",
+     "url": "https://www.cnbc.com/2026/10/20/indonesia-msci-inflation-interest-rate-.html",
+     "date": "2026-10-20",
+     "publisher": "CNBC",
+     "kind": "article"
+    },
+    {
+     "title": "Stock fixing scandal could see Turkish companies frozen out of global indexes",
+     "url": "https://www.cnbc.com/2026/10/16/stock-fixing-turkey-msci-indonesia.html",
+     "date": "2026-10-16",
+     "publisher": "CNBC",
+     "kind": "article"
+    }
+   ],
+   "reports": [],
+   "news": [
+    {
+     "title": "MSCI Sees Strong Year-End Momentum as Index and Private Capital Growth Accelerate",
+     "url": "https://www.nasdaq.com/articles/msci-sees-strong-year-end-momentum-index-and-private-capital-growth-accelerate",
+     "date": "2026-12-01",
+     "publisher": "MarketBeat"
+    },
+    {
+     "title": "MSCI Subscription Sales Jump 26% as AI and New Investment Tools Fuel Growth",
+     "url": "https://www.nasdaq.com/articles/msci-subscription-sales-jump-26-ai-and-new-investment-tools-fuel-growth",
+     "date": "2026-11-23",
+     "publisher": "MarketBeat"
+    },
+    {
+     "title": "MSCI Now #239 Largest Company, Surpassing Nike",
+     "url": "https://www.nasdaq.com/articles/msci-now-239-largest-company-surpassing-nike",
+     "date": "2026-11-19",
+     "publisher": "BNK Invest"
+    },
+    {
+     "title": "Zacks Investment Ideas feature highlights: Accenture, Hasbro and MSCI",
+     "url": "https://www.nasdaq.com/articles/zacks-investment-ideas-feature-highlights-accenture-hasbro-and-msci",
+     "date": "2026-10-22",
+     "publisher": "Zacks"
+    }
+   ]
+  },
+  "MCO": {
+   "cnbc": [
+    {
+     "title": "This Josh Brown 'best stock' has been a core holding of Berkshire Hathaway for two decades",
+     "url": "https://www.cnbc.com/2026/11/12/this-josh-brown-best-stock-has-been-a-core-holding-of-berkshire-hathaway-for-two-decades.html",
+     "date": "2026-11-12",
+     "publisher": "CNBC",
+     "kind": "article"
+    },
+    {
+     "title": "Private equity firms add company debt to pay investors amid IPO drought",
+     "url": "https://www.cnbc.com/2026/10/16/private-equity-portfolios-ipo-debt.html",
+     "date": "2026-10-16",
+     "publisher": "CNBC",
+     "kind": "article"
+    },
+    {
+     "title": "Inside Alts: Are loan defaults worse than expected? What you need to know",
+     "url": "https://www.cnbc.com/video/2026/10/20/inside-alts-are-loan-defaults-worse-than-expected-what-you-need-to-know.html",
+     "date": "2026-10-20",
+     "publisher": "CNBC",
+     "kind": "video"
+    }
+   ],
+   "reports": [],
+   "news": [
+    {
+     "title": "MCO Embeds Connected Intelligence in AI Platforms to Support Growth",
+     "url": "https://www.nasdaq.com/articles/mco-embeds-connected-intelligence-ai-platforms-support-growth",
+     "date": "2026-11-25",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "SYF or MCO: Which Is the Better Value Stock Right Now?",
+     "url": "https://www.nasdaq.com/articles/syf-or-mco-which-better-value-stock-right-now",
+     "date": "2026-11-09",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Moody's (MCO) Q3 2026 Earnings Call Transcript",
+     "url": "https://www.nasdaq.com/articles/moodys-mco-q3-2026-earnings-call-transcript",
+     "date": "2026-10-21",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "What Moody's (MCO) Said on Its Q3 Earnings Call",
+     "url": "https://www.nasdaq.com/articles/what-moodys-mco-said-its-q3-earnings-call",
+     "date": "2026-10-21",
+     "publisher": "MarketBeat"
+    },
+    {
+     "title": "Compared to Estimates, Moody's (MCO) Q3 Earnings: A Look at Key Metrics",
+     "url": "https://www.nasdaq.com/articles/compared-estimates-moodys-mco-q3-earnings-look-key-metrics",
+     "date": "2026-10-21",
+     "publisher": "Zacks"
+    }
+   ]
+  },
+  "COIN": {
+   "cnbc": [
+    {
+     "title": "Monday's biggest analyst calls: Nvidia, Tesla, SpaceX, Broadcom, Goldman Sachs",
+     "url": "https://www.cnbc.com/2026/11/30/big-monday-wall-street-analyst-calls-like-spacex.html",
+     "date": "2026-11-30",
+     "publisher": "CNBC",
+     "kind": "article"
+    },
+    {
+     "title": "Coinbase CEO says industry collaboration can help contain Binance fallout",
+     "url": "https://www.cnbc.com/2026/11/12/coinbase-ceo-brian-armstrong-talks-binance-hack-democrats-sweep.html",
+     "date": "2026-11-12",
+     "publisher": "CNBC",
+     "kind": "article"
+    },
+    {
+     "title": "Coinbase has been battered over the past month. Morgan Stanley says steer clear",
+     "url": "https://www.cnbc.com/2026/11/02/coinbase-stock-morgan-stanley-downgrade.html",
+     "date": "2026-11-02",
+     "publisher": "CNBC",
+     "kind": "article"
+    },
+    {
+     "title": "Crypto industry spends more than $200 million to sway the midterms",
+     "url": "https://www.cnbc.com/2026/10/31/crypto-industry-spends-more-than-200-million-to-sway-the-midterms.html",
+     "date": "2026-10-31",
+     "publisher": "CNBC",
+     "kind": "article"
+    },
+    {
+     "title": "Coinbase net income surges 66% in third quarter, benefiting from bitcoin investment gains",
+     "url": "https://www.cnbc.com/2026/10/29/coinbase-coin-earnings-q3-2026-.html",
+     "date": "2026-10-29",
+     "publisher": "CNBC",
+     "kind": "article"
+    },
+    {
+     "title": "Billionaire donors overwhelmingly back Republicans in 2026 midterm election",
+     "url": "https://www.cnbc.com/2026/10/08/2026-midterm-election-megadonors.html",
+     "date": "2026-10-08",
+     "publisher": "CNBC",
+     "kind": "article"
+    }
+   ],
+   "reports": [
+    {
+     "title": "[코인베이스 글로벌 (NAS:COIN)] 점유율 상승에도 거래 부진 지속",
+     "broker": "신한투자증권",
+     "analyst": "김유민",
+     "date": "2026-11-02",
+     "summary": "- 거래 부진 지속, 비용 통제와 신사업 성과는 긍정적- 3Q26 Review: 현물거래 부진에도 비용 절감과 신사업 성장으로 선방- Valuation & Risk: 비용 효율화 이후에는 매출 회복이 관건",
+     "url": "https://rreport.einfomax.co.kr/report/eqmizqzimikgczegcgxegci.pdf",
+     "via": "연합인포맥스"
+    }
+   ],
+   "news": []
+  }
+ },
+ "industryReports": [],
+ "note": "members 는 이 업종 전 종목(6개월 RS 상위 순, rnk = 전체 종목 중 상위 몇 %). evidence 는 그중 상위 12종목의 기사·리포트. 리포트 url 은 연합인포맥스 PDF."
+}

@@ -1,0 +1,655 @@
+{
+ "ticker": "ECG",
+ "date": "2026-12-03",
+ "session": "2026-12-02",
+ "source": "list",
+ "plan": {
+  "ticker": "ECG",
+  "name": "에버어스 컨스트럭션 그룹",
+  "sector": "Industrials",
+  "industry": "Engineering & Construction",
+  "price": 92.91000366210938,
+  "grade": "C",
+  "state": "pre",
+  "pivot": 129.9,
+  "stop": 122.89,
+  "distToPivotPct": -28.48,
+  "distToPivotAdr": -3.78,
+  "riskPerSharePct": 5.39,
+  "adrPct": 7.54,
+  "extensionAdr": 1.37,
+  "breakDate": null,
+  "metrics": {
+   "baseBars": 39,
+   "baseWeeks": 7.8,
+   "depthPct": 45.8,
+   "priorMovePct": 20.5,
+   "higherLows": 0,
+   "contraction": 0.68,
+   "closeRange10Adr": 2.3,
+   "surf10": 1.37,
+   "surf20": 1.4,
+   "slope20": -6.1,
+   "baseLow": 70.44,
+   "lastSwingLow": 73.02
+  },
+  "reasons": [
+   "✗ 선행 상승 +20%",
+   "베이스 7.8주",
+   "✗ 깊이 45.8%",
+   "✗ 저점 상승 0회",
+   "진폭 0.68배 · 10일 종가폭 2.3 ADR",
+   "10일선 +1.4 ADR · 20일선 +1.4 ADR",
+   "✗ 20일선 기울기 -6.1%"
+  ],
+  "earnings": null
+ },
+ "site": {
+  "rs": {
+   "m1": {
+    "v": -0.1480632135024606,
+    "pct": 4.373309287646529
+   },
+   "m3": {
+    "v": -0.15386734806090102,
+    "pct": 10.685302073940486
+   },
+   "m6": {
+    "v": -0.2844673333029393,
+    "pct": 6.898106402164111
+   }
+  },
+  "ret1m": -17.58,
+  "ret3m": -22.54,
+  "ret6m": -35.34,
+  "marketCap": "4.71B",
+  "volx": 0.89,
+  "volSurgeWk": 0.8,
+  "high52": 54.15,
+  "newHigh52": false,
+  "adr": 7.54,
+  "div50": -8.05,
+  "div200": -25.59,
+  "targetStatus": true,
+  "saleCy": 35.22,
+  "saleNy": 17.73,
+  "epsCy": 56.67,
+  "epsNy": 14.19,
+  "cyTrend": 16.54,
+  "nyTrend": 12.35,
+  "est": {
+   "cyCur": 6.18833,
+   "cy30": 5.31,
+   "nyCur": 7.06667,
+   "ny30": 6.29
+  },
+  "fs": {
+   "sale": [
+    33.65,
+    25.44,
+    33.15
+   ],
+   "ni": [
+    58.75,
+    59.02,
+    60.37
+   ],
+   "opm": [
+    9.08,
+    7.49,
+    6.81
+   ],
+   "updated": "2026-09-08 08:17:26"
+  },
+  "qualifiedBy": [],
+  "top2Since": {
+   "m1": null,
+   "m3": null,
+   "m6": null
+  },
+  "top2Streak": {
+   "m1": 0,
+   "m3": 0,
+   "m6": 0
+  }
+ },
+ "eye": null,
+ "detail": {
+  "fetchedAt": "2026-12-03",
+  "nameKo": "에버어스 컨스트럭션 그룹",
+  "nameEn": "EVERUS CONSTR GROUP INC",
+  "financials": {
+   "profitLabel": "영업이익",
+   "marginLabel": "영업이익률",
+   "unit": "USD",
+   "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002015845&type=10-Q",
+   "quarters": [
+    {
+     "periodEnd": "2026-09-30",
+     "derived": false,
+     "revenue": 1384229000,
+     "profit": 122406000,
+     "netIncome": 91916000,
+     "margin": 8.8,
+     "yoy": {
+      "revenue": 40.3,
+      "profit": 69.1,
+      "netIncome": 61.3,
+      "priorEnd": "2025-09-30"
+     }
+    },
+    {
+     "periodEnd": "2026-06-30",
+     "derived": false,
+     "revenue": 1231547000,
+     "profit": 111771000,
+     "netIncome": 83890000,
+     "margin": 9.1,
+     "yoy": {
+      "revenue": 33.7,
+      "profit": 54.2,
+      "netIncome": 58.8,
+      "priorEnd": "2025-06-30"
+     }
+    },
+    {
+     "periodEnd": "2026-03-31",
+     "derived": false,
+     "revenue": 1036953000,
+     "profit": 77684000,
+     "netIncome": 58316000,
+     "margin": 7.5,
+     "yoy": {
+      "revenue": 25.4,
+      "profit": 52.4,
+      "netIncome": 59,
+      "priorEnd": "2025-03-31"
+     }
+    },
+    {
+     "periodEnd": "2025-12-31",
+     "derived": true,
+     "revenue": 1011472000,
+     "profit": 68878000,
+     "netIncome": 55278000,
+     "margin": 6.8,
+     "yoy": {
+      "revenue": 33.2,
+      "profit": 49.7,
+      "netIncome": 60.4,
+      "priorEnd": "2024-12-31"
+     }
+    }
+   ]
+  },
+  "news": {
+   "items": [
+    {
+     "title": "Are Construction Stocks Lagging  Everus Construction Group, Inc. (ECG) This Year?",
+     "url": "https://www.nasdaq.com/articles/are-construction-stocks-lagging-everus-construction-group-inc-ecg-year",
+     "date": "2026-12-02",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "ECG Q3 Earnings Call Highlights Record Backlog and Raised Outlook",
+     "url": "https://www.nasdaq.com/articles/ecg-q3-earnings-call-highlights-record-backlog-and-raised-outlook",
+     "date": "2026-11-05",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Everus Construction Group Q3 Earnings Call Highlights",
+     "url": "https://www.nasdaq.com/articles/everus-construction-group-q3-earnings-call-highlights",
+     "date": "2026-11-05",
+     "publisher": "MarketBeat"
+    },
+    {
+     "title": "Everus (ECG) Q3 2026 Earnings Call Transcript",
+     "url": "https://www.nasdaq.com/articles/everus-ecg-q3-2026-earnings-call-transcript",
+     "date": "2026-11-04",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "Everus Construction Group, Inc. (ECG) Q3 Earnings and Revenues Beat Estimates",
+     "url": "https://www.nasdaq.com/articles/everus-construction-group-inc-ecg-q3-earnings-and-revenues-beat-estimates",
+     "date": "2026-11-03",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Will Utility Spending Support Revenue Growth in Everus' T&D Business?",
+     "url": "https://www.nasdaq.com/articles/will-utility-spending-support-revenue-growth-everus-td-business",
+     "date": "2026-10-13",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Can Everus' Epsilon Deal Add a Powerful Modular Edge in 2026?",
+     "url": "https://www.nasdaq.com/articles/can-everus-epsilon-deal-add-powerful-modular-edge-2026",
+     "date": "2026-10-08",
+     "publisher": "Zacks"
+    }
+   ]
+  },
+  "filings": [
+   {
+    "form": "8-K",
+    "filingDate": "2026-11-16",
+    "itemsKo": [
+     "기타 중요사건",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/2015845/000201584526000065/ecg-20261116.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-11-03",
+    "itemsKo": [
+     "실적 발표",
+     "Reg FD 공시",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/2015845/000201584526000059/ecg-20261103.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-09-08",
+    "itemsKo": [
+     "중요 계약 체결",
+     "2.03"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/2015845/000201584526000056/ecg-20260901.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-09-02",
+    "itemsKo": [
+     "Reg FD 공시",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/2015845/000201584526000053/ecg-20260901.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-08-04",
+    "itemsKo": [
+     "실적 발표",
+     "Reg FD 공시",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/2015845/000201584526000047/ecg-20260804.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-07-31",
+    "itemsKo": [
+     "Reg FD 공시"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/2015845/000201584526000042/ecg-20260731.htm"
+   }
+  ],
+  "krReports": {
+   "total": 0,
+   "reports": []
+  }
+ },
+ "detailNote": null,
+ "reportPdfs": [],
+ "cnbc": [],
+ "kis": {
+  "ticker": "ECG",
+  "fetchedAt": "2026-12-03",
+  "source": "한국투자증권 Open API",
+  "per": 16.44,
+  "pbr": 5.49,
+  "eps": 5.65,
+  "bps": 16.93,
+  "shares": 51064160,
+  "marketCapM": 4744,
+  "high52": 171.577,
+  "high52Date": "2026-05-06",
+  "low52": 70.44,
+  "low52Date": "2026-11-05",
+  "last": 92.91,
+  "prevClose": 88.44,
+  "nameKo": "에버어스 컨스트럭션 그룹",
+  "nameEn": "EVERUS CONSTR GROUP INC",
+  "listedOn": "2024-11-01",
+  "exchange": "뉴욕거래소",
+  "listedShares": 51064160
+ },
+ "estimates": {
+  "ticker": "ECG",
+  "url": "https://finance.yahoo.com/quote/ECG/analysis/",
+  "fetchedAt": "2026-12-03",
+  "source": "Yahoo Finance",
+  "periods": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "eps": 1.61,
+    "epsLow": 1.52,
+    "epsHigh": 1.68,
+    "epsYearAgo": 1.08,
+    "epsAnalysts": 5,
+    "epsGrowth": 48.7,
+    "epsCur": "USD",
+    "rev": 1413331830,
+    "revAnalysts": 6,
+    "revYearAgo": 1011472000,
+    "revGrowth": 39.7,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "eps": 1.37,
+    "epsLow": 1.07,
+    "epsHigh": 1.52,
+    "epsYearAgo": 1.14,
+    "epsAnalysts": 5,
+    "epsGrowth": 20.2,
+    "epsCur": "USD",
+    "rev": 1324947670,
+    "revAnalysts": 6,
+    "revYearAgo": 1036953000,
+    "revGrowth": 27.8,
+    "revCur": "USD"
+   },
+   {
+    "period": "0y",
+    "endDate": "2026-12-31",
+    "eps": 6.19,
+    "epsLow": 6.09,
+    "epsHigh": 6.25,
+    "epsYearAgo": 3.95,
+    "epsAnalysts": 6,
+    "epsGrowth": 56.7,
+    "epsCur": "USD",
+    "rev": 5065991670,
+    "revAnalysts": 6,
+    "revYearAgo": 3746387000,
+    "revGrowth": 35.2,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1y",
+    "endDate": "2027-12-31",
+    "eps": 7.07,
+    "epsLow": 6,
+    "epsHigh": 7.81,
+    "epsYearAgo": 6.19,
+    "epsAnalysts": 6,
+    "epsGrowth": 14.2,
+    "epsCur": "USD",
+    "rev": 5964257170,
+    "revAnalysts": 6,
+    "revYearAgo": 5065991670,
+    "revGrowth": 17.7,
+    "revCur": "USD"
+   }
+  ],
+  "changes": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "cur": "USD",
+    "now": 1.61,
+    "d7": 35,
+    "d30": 35,
+    "d90": 33.3,
+    "ago90": 1.21,
+    "up7": 0,
+    "up30": 0,
+    "down7": 0,
+    "down30": 0
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "cur": "USD",
+    "now": 1.37,
+    "d7": -11.6,
+    "d30": -11.6,
+    "d90": 2,
+    "ago90": 1.34,
+    "up7": 0,
+    "up30": 0,
+    "down7": 0,
+    "down30": 1
+   },
+   {
+    "period": "0y",
+    "endDate": "2026-12-31",
+    "cur": "USD",
+    "now": 6.19,
+    "d7": 16.5,
+    "d30": 16.5,
+    "d90": 15.8,
+    "ago90": 5.34,
+    "up7": 0,
+    "up30": 0,
+    "down7": 0,
+    "down30": 0
+   },
+   {
+    "period": "+1y",
+    "endDate": "2027-12-31",
+    "cur": "USD",
+    "now": 7.07,
+    "d7": 12.3,
+    "d30": 12.3,
+    "d90": 17.5,
+    "ago90": 6.01,
+    "up7": 0,
+    "up30": 1,
+    "down7": 0,
+    "down30": 0
+   }
+  ],
+  "surprises": [
+   {
+    "quarter": "2026-09-30",
+    "actual": 1.79,
+    "estimate": 1.34,
+    "surprisePct": 33.6,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-06-30",
+    "actual": 1.64,
+    "estimate": 1.14,
+    "surprisePct": 43.9,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-03-31",
+    "actual": 1.14,
+    "estimate": 0.85,
+    "surprisePct": 34.7,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2025-12-31",
+    "actual": 1.08,
+    "estimate": 0.77,
+    "surprisePct": 40.6,
+    "cur": "USD"
+   }
+  ],
+  "beats": 4,
+  "ratings": {
+   "upgrades": 0,
+   "downgrades": 0,
+   "initiations": 0,
+   "ptRaised": 0,
+   "ptLowered": 3,
+   "total": 3,
+   "recent": [
+    {
+     "date": "2026-11-10",
+     "firm": "Stifel",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Lowers",
+     "pt": 139,
+     "ptPrior": 172
+    },
+    {
+     "date": "2026-11-10",
+     "firm": "Cantor Fitzgerald",
+     "action": "main",
+     "from": "Neutral",
+     "to": "Neutral",
+     "ptAction": "Lowers",
+     "pt": 123,
+     "ptPrior": 152
+    },
+    {
+     "date": "2026-11-05",
+     "firm": "Oppenheimer",
+     "action": "main",
+     "from": "Outperform",
+     "to": "Outperform",
+     "ptAction": "Lowers",
+     "pt": 170,
+     "ptPrior": 200
+    }
+   ]
+  },
+  "nextEarnings": {
+   "date": "2027-02-23",
+   "upcoming": true,
+   "estimated": true
+  }
+ },
+ "chart": {
+  "lastBar": "2026-12-02",
+  "numbers": {
+   "price": 92.91,
+   "ma20": 83.09,
+   "ma50": 101.04,
+   "ma150": 126.15,
+   "distMA50": -8.05,
+   "periodHigh": 171.58,
+   "pullbackFromHigh": -45.85,
+   "volRatio20": 0.78,
+   "dryUpRatio": 0.98
+  },
+  "last10": [
+   {
+    "d": "2026-11-18",
+    "o": 86.59,
+    "h": 86.95,
+    "l": 84.15,
+    "c": 85.56,
+    "v": 486100,
+    "clsPos": 50,
+    "gapPct": 1.22
+   },
+   {
+    "d": "2026-11-19",
+    "o": 87.96,
+    "h": 87.96,
+    "l": 83.04,
+    "c": 83.85,
+    "v": 652500,
+    "clsPos": 17,
+    "gapPct": 2.81
+   },
+   {
+    "d": "2026-11-20",
+    "o": 81.3,
+    "h": 82.76,
+    "l": 75.66,
+    "c": 76.59,
+    "v": 1149100,
+    "clsPos": 13,
+    "gapPct": -3.04
+   },
+   {
+    "d": "2026-11-23",
+    "o": 86.22,
+    "h": 86.22,
+    "l": 81.89,
+    "c": 84.11,
+    "v": 866100,
+    "clsPos": 51,
+    "gapPct": 12.57
+   },
+   {
+    "d": "2026-11-24",
+    "o": 81.92,
+    "h": 81.92,
+    "l": 76.97,
+    "c": 78.55,
+    "v": 761400,
+    "clsPos": 32,
+    "gapPct": -2.6
+   },
+   {
+    "d": "2026-11-25",
+    "o": 74.5,
+    "h": 79.58,
+    "l": 73.02,
+    "c": 79.04,
+    "v": 894000,
+    "clsPos": 92,
+    "gapPct": -5.16
+   },
+   {
+    "d": "2026-11-27",
+    "o": 82.81,
+    "h": 82.81,
+    "l": 79.25,
+    "c": 80.83,
+    "v": 333900,
+    "clsPos": 44,
+    "gapPct": 4.77
+   },
+   {
+    "d": "2026-11-30",
+    "o": 83,
+    "h": 83.87,
+    "l": 81.76,
+    "c": 83.06,
+    "v": 1839200,
+    "clsPos": 62,
+    "gapPct": 2.68
+   },
+   {
+    "d": "2026-12-01",
+    "o": 84.13,
+    "h": 88.77,
+    "l": 83.52,
+    "c": 88.44,
+    "v": 1217600,
+    "clsPos": 94,
+    "gapPct": 1.29
+   },
+   {
+    "d": "2026-12-02",
+    "o": 87.17,
+    "h": 94.15,
+    "l": 87.29,
+    "c": 92.91,
+    "v": 807167,
+    "clsPos": 82,
+    "gapPct": -1.44
+   }
+  ],
+  "png3m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/ECG-3m.png",
+  "png6m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/ECG-6m.png"
+ },
+ "market": {
+  "verdict": "red",
+  "ko": "🔴 10일선이 20일선 아래 31일째(2026-10-19부터) — 새로 사지 않고, 들고 있는 것도 정리 검토",
+  "finraKo": "🟢 빚내서 산 주식(마진부채)이 1년 전보다 +22.4% — 정상 범위",
+  "finraLevel": "normal"
+ },
+ "nDeep": null
+}

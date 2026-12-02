@@ -49,9 +49,55 @@ window.TEAM4_DATA = {
         "updated": "2026-09-20 06:55:30"
       },
       "catalyst": {
-        "status": "pending",
-        "category": null,
-        "note": "LLM 촉매 분류 대기"
+        "status": "done",
+        "ticker": "ARGX",
+        "category": 2,
+        "claims": [
+          {
+            "id": "c1",
+            "statement": "12월 2일 argenx가 다발성 운동신경병증(MMN) 3상 임상 EMPASSION에서 empasiprubart의 긍정적 결과를 발표했다. 1차 평가지표를 충족했다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Argenx's Empasiprubart Phase 3 Study Meets Primary Endpoint In Multifocal Motor Neuropathy; Stock Up",
+                "publisher": "RTTNews (Nasdaq)",
+                "url": "https://www.nasdaq.com/articles/argenxs-empasiprubart-phase-3-study-meets-primary-endpoint-multifocal-motor-neuropathy",
+                "date": "2026-12-02",
+                "quote": "Argenx's Empasiprubart Phase 3 Study Meets Primary Endpoint In Multifocal Motor Neuropathy; Stock Up",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "c2",
+            "statement": "기존 치료제인 면역글로불린(IVIg)과 비교해 열등하지 않음(비열등성)이 확인됐고, 주가가 올랐다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Argenx's(ARGX) Empasiprubart Shows Non-Inferiority To IVIg In Phase 3 MMN Trial; Shares Rise",
+                "publisher": "RTTNews (Nasdaq)",
+                "url": "https://www.nasdaq.com/articles/argenxsargx-empasiprubart-shows-non-inferiority-ivig-phase-3-mmn-trial-shares-rise",
+                "date": "2026-12-02",
+                "quote": "Argenx's(ARGX) Empasiprubart Shows Non-Inferiority To IVIg In Phase 3 MMN Trial; Shares Rise",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "company": "argenx는 중증 근무력증 등 자가면역 질환 치료제(Vyvgart 계열)를 팔아 매출을 올리는 벨기에 바이오 기업이다. 현재 후속 신약 후보를 여러 질환으로 넓히는 중이다.",
+        "volumeExplanation": "12월 2일 empasiprubart의 다발성 운동신경병증 3상 임상이 1차 목표를 달성했다는 발표가 나왔다. 두 번째 신약 출시 기대가 커지며 주가가 오르고 거래량이 평소의 3배 이상으로 늘었다.",
+        "confidence": "high",
+        "factcheck": {
+          "verdict": "pass",
+          "removed": [],
+          "reason": ""
+        },
+        "categoryName": "바이오·FDA·임상",
+        "isHighlight": false,
+        "researchedOn": "2026-12-03",
+        "carried": false
       },
       "yahooNews": [
         {
@@ -153,9 +199,56 @@ window.TEAM4_DATA = {
         "updated": "2026-09-07 06:23:24"
       },
       "catalyst": {
-        "status": "pending",
-        "category": null,
-        "note": "LLM 촉매 분류 대기"
+        "status": "done",
+        "ticker": "SU",
+        "category": 1,
+        "company": "Suncor Energy는 캐나다 오일샌드에서 원유를 생산해 정제하고 주유소까지 판매하는 통합 에너지 기업이다. 상류(생산)와 하류(정제·판매)를 모두 가진 구조다.",
+        "volumeExplanation": "12월 2일 Suncor가 2027년 가이던스를 내놓으며 매달 10억 달러씩, 연 120억 달러 자사주 매입을 밝혔다. 대규모 환원과 사상 최대 생산 전망이 겹쳐 거래량이 평소의 3배 넘게 늘었다.",
+        "claims": [
+          {
+            "id": "c1",
+            "statement": "2027년 가이던스에서 매달 10억 달러, 연 120억 달러의 자사주 매입 계획을 발표했다. 주주환원 규모가 핵심이다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Suncor Energy announces 2027 guidance including $12 billion of share repurchases",
+                "publisher": "TMX Newsfile",
+                "url": "https://finance.yahoo.com/energy/articles/suncor-energy-announces-2027-guidance-220000636.html",
+                "date": "2026-12-02",
+                "quote": "$12 billion in share repurchases planned at $1 billion per month",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "c2",
+            "statement": "2027년 정제 처리량과 정제제품 판매량이 중간값 기준 사상 최대로 전망된다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Suncor Energy announces 2027 guidance including $12 billion of share repurchases",
+                "publisher": "TMX Newsfile",
+                "url": "https://finance.yahoo.com/energy/articles/suncor-energy-announces-2027-guidance-220000636.html",
+                "date": "2026-12-02",
+                "quote": "Refined product sales: 640,000 to 660,000 bbls/d, both records at the midpoint",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ],
+            "statementOriginal": "2027년 정제 처리량과 정제제품 판매량이 중간값 기준 사상 최대로 전망된다. 설비투자는 58억~60억 달러로 기존 계획 범위다."
+          }
+        ],
+        "confidence": "medium",
+        "factcheck": {
+          "verdict": "pass",
+          "removed": [],
+          "reason": ""
+        },
+        "categoryName": "어닝 서프라이즈/가이던스 상향",
+        "isHighlight": true,
+        "researchedOn": "2026-12-03",
+        "carried": false
       },
       "yahooNews": [
         {
@@ -655,41 +748,62 @@ window.TEAM4_DATA = {
       "catalyst": {
         "status": "done",
         "ticker": "SIG",
-        "category": 6,
+        "category": 1,
         "claims": [
           {
-            "id": "c2",
-            "statement": "UBS가 3분기 실적 발표를 앞두고 목표가를 139달러로 올리고 매수 의견을 유지했다.",
+            "id": "c1",
+            "statement": "12월 2일 3분기 실적을 발표했고, 주당순이익이 시장 예상치를 넘었다.",
             "evidence_level": "sourced",
             "sources": [
               {
-                "title": "UBS Adjusts Price Target on Signet Jewelers to $139 From $136, Maintains Buy Rating",
-                "publisher": "MT Newswires (Yahoo Finance)",
-                "url": "https://finance.yahoo.com/markets/stocks/articles/ubs-adjusts-price-target-signet-133336987.html",
-                "date": "2026-11-23",
-                "quote": "UBS Adjusts Price Target on Signet Jewelers to $139 From $136, Maintains Buy Rating",
+                "title": "Signet (SIG) Q3 Earnings Top Estimates",
+                "publisher": "Zacks (Nasdaq)",
+                "url": "https://www.nasdaq.com/articles/signet-sig-q3-earnings-top-estimates",
+                "date": "2026-12-02",
+                "quote": "Signet (SIG) Q3 Earnings Top Estimates",
+                "verified": "ok",
+                "httpStatus": 200
+              },
+              {
+                "title": "8-K 실적 발표 (item 2.02)",
+                "publisher": "SEC",
+                "url": "https://www.sec.gov/Archives/edgar/data/832988/000083298826000290/sig-20261202.htm",
+                "date": "2026-12-02",
+                "quote": "8-K items 2.02, 9.01 (실적 발표)",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "c2",
+            "statement": "다만 매출 전망은 낮췄고, 수요 약화로 실적 당일 주가는 3% 내렸다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Signet Jewelers shares fall 3% as weaker demand hits sales outlook",
+                "publisher": "Proactive (Yahoo)",
+                "url": "https://finance.yahoo.com/markets/stocks/articles/signet-jewelers-shares-fall-3-171000185.html",
+                "date": "2026-12-02",
+                "quote": "Signet Jewelers shares fall 3% as weaker demand hits sales outlook",
                 "verified": "ok",
                 "httpStatus": 200
               }
             ]
           }
         ],
-        "company": "Signet Jewelers는 Kay, Zales, Jared 등 보석 소매 매장을 운영하며 약혼반지·결혼 보석 판매로 돈을 번다.",
-        "volumeExplanation": "UBS의 목표가 상향으로 거래량이 늘었다. 실적 발표 내용으로 기대가 맞았는지 확인된다.",
-        "confidence": "low",
+        "company": "Signet Jewelers는 Kay·Zales·Jared 등 보석 소매 체인을 운영하며 다이아몬드 반지와 보석류를 팔아 돈을 번다.",
+        "volumeExplanation": "12월 2일 3분기 실적 발표에서 주당순이익은 예상을 넘었지만 매출 전망을 낮춰 주가가 흔들렸고, 이 실적 반응으로 거래량이 평소보다 크게 늘었다. 실적 발표 다음 날에도 거래가 활발했던 것으로 보이며, 수요 둔화가 이어지는지가 관건이다.",
+        "confidence": "medium",
         "factcheck": {
-          "verdict": "partial",
-          "removed": [
-            "c1"
-          ],
-          "reason": "c1 statement의 '블랙프라이데이 보석 소비 증가'가 quote에 명시되지 않음. 또한 UBS 목표가 상향(11월 23일)과 주가 상승(11월 30일)이 '겹친다'는 주장이 모순.",
-          "narrativeFixed": true
+          "verdict": "pass",
+          "removed": [],
+          "reason": ""
         },
-        "volumeExplanationOriginal": "회사 발표는 없었지만, 블랙프라이데이 보석 소비 호조와 UBS의 목표가 상향으로 3분기 실적 기대가 커지며 거래량이 늘었다. 실적 발표 내용으로 기대가 맞았는지 확인된다.",
-        "categoryName": "암묵적(뉴스 없는 이상거래량)",
-        "isHighlight": false,
-        "researchedOn": "2026-12-02",
-        "carried": true
+        "categoryName": "어닝 서프라이즈/가이던스 상향",
+        "isHighlight": true,
+        "researchedOn": "2026-12-03",
+        "carried": false
       },
       "yahooNews": [
         {
@@ -1446,21 +1560,21 @@ window.TEAM4_DATA = {
         "claims": [
           {
             "id": "c1",
-            "statement": "12월 1일 장 마감 후 3분기(2027 회계연도) 실적을 발표했다. 분기 순이익이 늘었고 구독 매출과 수주 잔고도 증가했다.",
+            "statement": "12월 1일 장 마감 후 회계연도 2027 3분기 실적을 발표했고, 회사가 올해 전망치도 올렸다.",
             "evidence_level": "sourced",
             "sources": [
               {
-                "title": "Okta posts higher quarterly profit as subscription revenue and backlog grow",
-                "publisher": "Investing.com",
-                "url": "https://finance.yahoo.com/markets/stocks/articles/okta-posts-higher-quarterly-profit-215142877.html",
+                "title": "Okta Q3 Proft Surges, Lifts FY27 Estimates",
+                "publisher": "RTTNews (Nasdaq)",
+                "url": "https://www.nasdaq.com/articles/okta-q3-proft-surges-lifts-fy27-estimates",
                 "date": "2026-12-01",
-                "quote": "Okta posts higher quarterly profit as subscription revenue and backlog grow",
+                "quote": "Okta Q3 Proft Surges, Lifts FY27 Estimates",
                 "verified": "ok",
                 "httpStatus": 200
               },
               {
                 "title": "Okta, Inc. Reports Third Quarter Fiscal Year 2027 Financial Results",
-                "publisher": "Fintel",
+                "publisher": "Fintel (Nasdaq)",
                 "url": "https://www.nasdaq.com/articles/okta-inc-reports-third-quarter-fiscal-year-2027-financial-results",
                 "date": "2026-12-01",
                 "quote": "Okta, Inc. Reports Third Quarter Fiscal Year 2027 Financial Results",
@@ -1468,45 +1582,25 @@ window.TEAM4_DATA = {
                 "httpStatus": 200
               }
             ]
-          },
-          {
-            "id": "c2",
-            "statement": "실적은 시장 예상을 웃돌았지만 다음 분기 전망이 예상치를 조금 넘는 데 그쳐 주가는 내렸다.",
-            "evidence_level": "sourced",
-            "sources": [
-              {
-                "title": "Okta Earnings Top Views. Guidance Slightly Above Views. Shares Fall.",
-                "publisher": "Investor's Business Daily",
-                "url": "https://finance.yahoo.com/m/1c640b4f-3b5c-3bb0-b5ad-a3d04fced4d8/okta-earnings-top-views..html",
-                "date": "2026-12-01",
-                "quote": "Okta Earnings Top Views. Guidance Slightly Above Views. Shares Fall.",
-                "verified": "ok",
-                "httpStatus": 200
-              },
-              {
-                "title": "Okta (OKTA) Q3 Earnings and Revenues Top Estimates",
-                "publisher": "Zacks",
-                "url": "https://finance.yahoo.com/markets/stocks/articles/okta-okta-q3-earnings-revenues-211002882.html",
-                "date": "2026-12-01",
-                "quote": "Okta (OKTA) Q3 Earnings and Revenues Top Estimates",
-                "verified": "ok",
-                "httpStatus": 200
-              }
-            ]
           }
         ],
-        "company": "Okta는 기업이 직원·고객의 로그인과 접근 권한을 관리하는 클라우드 인증 소프트웨어를 구독 형태로 팔아 돈을 번다.",
-        "volumeExplanation": "12월 1일 장 마감 후 발표한 3분기 실적이 예상을 웃돌았지만 다음 분기 전망이 기대에 크게 못 미쳐 매도가 몰리며 거래량이 늘었다. 전망치를 크게 넘는 수치가 확인되면 반등 이야기가 맞고, 주가가 약세를 이어가면 틀린 것이다.",
+        "company": "Okta는 기업이 직원·고객의 로그인과 접근 권한을 관리하는 클라우드 보안(신원 인증) 소프트웨어를 구독 형태로 팔아 돈을 번다.",
+        "volumeExplanation": "12월 1일 장 마감 후 3분기 실적과 올해 전망 상향이 나왔고, 다음 거래일인 12월 2일에 이를 소화하며 거래량이 평소의 2배 넘게 늘었다.",
         "confidence": "medium",
         "factcheck": {
           "verdict": "partial",
-          "removed": [],
-          "reason": "volumeExplanation이 출처와 불일치. Statement는 '전망이 예상치를 조금 넘는 데 그쳐'(c2), 출처 제목은 'Guidance Slightly Above Views'인데 설명문은 '기대에 크게 못 미쳐'라고 과장"
+          "removed": [
+            "c2",
+            "c3"
+          ],
+          "reason": "c2: Quote에 '50억 달러' 구체적 금액 없음 (Record Deals 제목만). c3: Quote에 '8% 하락' 미확인 (UBS 평가만)",
+          "narrativeFixed": true
         },
+        "volumeExplanationOriginal": "12월 1일 장 마감 후 3분기 실적과 올해 전망 상향이 나왔고, 다음 거래일인 12월 2일에 이를 소화하며 거래량이 평소의 2배 넘게 늘었다. 다만 신중한 향후 전망 때문에 시간외 주가는 하락했다는 보도가 있어, 실적 내용이 시장 기대에 맞았는지가 확인 포인트다.",
         "categoryName": "어닝 서프라이즈/가이던스 상향",
         "isHighlight": true,
-        "researchedOn": "2026-12-02",
-        "carried": true
+        "researchedOn": "2026-12-03",
+        "carried": false
       },
       "yahooNews": [
         {
@@ -1610,34 +1704,60 @@ window.TEAM4_DATA = {
       "catalyst": {
         "status": "done",
         "ticker": "SNOW",
-        "category": 6,
-        "company": "Snowflake는 기업이 클라우드에서 데이터를 저장·분석하고 AI 기능을 쓰도록 하는 소프트웨어를 구독·사용량 기준으로 팔아 돈을 번다.",
-        "volumeExplanation": "12월 2일 Snowflake 분기 실적 발표 임박으로 거래량 증가.",
+        "category": 1,
+        "company": "Snowflake는 기업이 데이터를 클라우드에 저장·분석하도록 하는 소프트웨어를 구독형으로 팔아 돈을 번다. 사용량이 늘수록 매출이 늘어난다.",
+        "volumeExplanation": "12월 2일 장 마감 뒤 마이크로소프트와의 계약 확대가 나와 주가가 시간외에서 8% 올랐다. 이 반응이 다음 거래일 거래량으로 이어졌다.",
         "claims": [
           {
-            "id": "none",
-            "statement": "근거 없음",
-            "evidence_level": "no_source",
-            "sources": []
+            "id": "c2",
+            "statement": "AI·데이터 수요 증가가 이유다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Snowflake Expands Microsoft Collaboration with Multi-Billion Dollar Commitment to Accelerate the Agentic Enterprise",
+                "publisher": "Business Wire",
+                "url": "https://finance.yahoo.com/technology/ai/articles/snowflake-expands-microsoft-collaboration-multi-210700588.html",
+                "date": "2026-12-02",
+                "quote": "Snowflake is making a multi-billion dollar infrastructure commitment to Microsoft Azure over approximately five years",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ],
+            "statementOriginal": "마이크로소프트 애저에 대한 인프라 약정을 기존 10억 달러에서 수십억 달러 규모로 늘렸다. AI·데이터 수요 증가가 이유다."
+          },
+          {
+            "id": "c3",
+            "statement": "장 마감 뒤 주가는 8% 올랐다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Snowflake stock soars on solid Q3 revenue, expanded Microsoft deal",
+                "publisher": "Yahoo Finance",
+                "url": "https://finance.yahoo.com/markets/article/snowflake-stock-soars-on-solid-q3-revenue-expanded-microsoft-deal-220011428.html",
+                "date": "2026-12-02",
+                "quote": "Shares were up 8% in after-hours trading, after finishing today's session down 0.3% at just under $299.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ],
+            "statementOriginal": "장 마감 뒤 주가는 8% 올랐다. 정규장은 0.3% 하락한 300달러 안팎에서 끝났다."
           }
         ],
-        "confidence": "medium",
+        "confidence": "high",
         "factcheck": {
-          "verdict": "reject",
+          "verdict": "partial",
           "removed": [
             "c1",
-            "c2"
+            "c4"
           ],
-          "reason": "category 1은 실적 발표 공식 소스 없음(TIKR 블로그만). c1의 절대값(15.88~15.93억 달러)은 quote에 없음. c2의 내용(제품 매출 상단, 영업이익률 15.5%)이 quote와 불일치",
+          "reason": "c1: 예상치($1.65B)·EPS(0.57 vs 0.60) Quote에 없음. c4: 연간 전망 가이던스 구체적 수치 미확인",
           "narrativeFixed": true
         },
-        "originalCategory": 1,
-        "corrected": true,
-        "volumeExplanationOriginal": "12월 2일 분기 실적 발표를 앞두고 거래량이 평소의 2배 넘게 늘었다. 회사가 제시한 3분기 제품 매출 성장 37~38% 전망을 넘기는지 확인하려는 매매가 몰린 것으로 보인다.",
-        "categoryName": "암묵적(뉴스 없는 이상거래량)",
-        "isHighlight": false,
-        "researchedOn": "2026-12-02",
-        "carried": true
+        "volumeExplanationOriginal": "12월 2일 장 마감 뒤 3분기 매출이 예상치를 넘고 마이크로소프트와의 계약 확대가 함께 나와 주가가 시간외에서 올랐다. 이 반응이 다음 거래일 거래량으로 이어졌다.",
+        "categoryName": "어닝 서프라이즈/가이던스 상향",
+        "isHighlight": true,
+        "researchedOn": "2026-12-03",
+        "carried": false
       },
       "yahooNews": [
         {
@@ -2456,9 +2576,55 @@ window.TEAM4_DATA = {
         "updated": "2026-09-15 06:39:21"
       },
       "catalyst": {
-        "status": "pending",
-        "category": null,
-        "note": "LLM 촉매 분류 대기"
+        "status": "done",
+        "ticker": "ATEX",
+        "category": 5,
+        "company": "Anterix는 미국 전력·수도 같은 공공 인프라 기업에 900MHz 대역 주파수를 임대해 사설 LTE 통신망을 깔 수 있게 하는 회사입니다. 지금은 매출이 작고 적자를 내며, 주파수 계약이 늘어나는지가 핵심입니다.",
+        "volumeExplanation": "12월 2~3일 애플 아이폰 18이 Anterix의 900MHz 대역을 지원한다는 해설 기사가 나오면서 기기 호환성이 넓어졌다는 기대로 거래량이 평소의 2배 넘게 늘었습니다. 다만 실제 주파수 임대 계약이 늘어나야 이 이야기가 맞는 것이 됩니다.",
+        "claims": [
+          {
+            "id": "c1",
+            "statement": "아이폰 18이 Anterix 900MHz 대역(Band 106)을 지원해 공공 인프라용 사설망 기기 호환성이 넓어졌다는 분석이 12월 2일 나왔다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Does iPhone 18 Support Change The Bull Case For Anterix (ATEX)?",
+                "publisher": "Simply Wall St. (Yahoo Finance)",
+                "url": "https://finance.yahoo.com/markets/stocks/articles/does-iphone-18-support-change-181242790.html",
+                "date": "2026-12-02",
+                "quote": "Support for Anterix Band 106 900 MHz spectrum in Apple's iPhone 18 models broadens device compatibility for private LTE networks serving critical infrastructure operators.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "c2",
+            "statement": "11월 20일 Zacks가 Anterix 투자의견을 매수로 올렸고 최근 1년 주가는 275% 올랐다고 보도해 주가 관심이 이어진 상태였다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Anterix Soars 275% in the Past Year: Worth Adding to Your Portfolio?",
+                "publisher": "Zacks",
+                "url": "https://www.nasdaq.com/articles/anterix-soars-275-past-year-worth-adding-your-portfolio",
+                "date": "2026-11-20",
+                "quote": "Anterix Soars 275% in the Past Year: Worth Adding to Your Portfolio?",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "confidence": "low",
+        "factcheck": {
+          "verdict": "pass",
+          "removed": [],
+          "reason": ""
+        },
+        "categoryName": "매크로·정책·산업 돌파",
+        "isHighlight": true,
+        "researchedOn": "2026-12-03",
+        "carried": false
       },
       "yahooNews": [
         {
@@ -2532,9 +2698,29 @@ window.TEAM4_DATA = {
         "updated": "2026-09-07 07:26:19"
       },
       "catalyst": {
-        "status": "pending",
-        "category": null,
-        "note": "LLM 촉매 분류 대기"
+        "status": "done",
+        "ticker": "VSXY",
+        "category": 6,
+        "claims": [
+          {
+            "id": "c1",
+            "statement": "근거 없음",
+            "evidence_level": "no_source",
+            "sources": []
+          }
+        ],
+        "company": "Victoria's Secret은 속옷·의류·뷰티 제품을 매장과 온라인에서 판매하는 미국 전문 소매업체다.",
+        "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다.",
+        "confidence": "low",
+        "factcheck": {
+          "verdict": "pass",
+          "removed": [],
+          "reason": ""
+        },
+        "categoryName": "암묵적(뉴스 없는 이상거래량)",
+        "isHighlight": false,
+        "researchedOn": "2026-12-03",
+        "carried": false
       },
       "yahooNews": [
         {
@@ -3260,9 +3446,35 @@ window.TEAM4_DATA = {
         "updated": "2026-09-08 07:17:38"
       },
       "catalyst": {
-        "status": "pending",
-        "category": null,
-        "note": "LLM 촉매 분류 대기"
+        "status": "done",
+        "ticker": "DG",
+        "category": 6,
+        "claims": [
+          {
+            "id": "none",
+            "statement": "근거 없음",
+            "evidence_level": "no_source",
+            "sources": []
+          }
+        ],
+        "company": "Dollar General은 미국 전역에서 저가 생활용품·식품을 파는 할인 소매점을 운영해 돈을 번다.",
+        "volumeExplanation": "최근 일주일 주가가 6.37% 올랐다.",
+        "confidence": "low",
+        "factcheck": {
+          "verdict": "partial",
+          "removed": [
+            "c1"
+          ],
+          "reason": "Quote에는 주가 6.37% 상승만 있고, 증권사의 이익 예상치 상향이나 실적 발표(earnings announcement)에 대한 근거가 없음. 카테고리 1은 8-K 또는 실적 뉴스가 필요하지만 출처에 없으므로 카테고리 6으로 정정. volumeExplanation에서 근거 없는 '분기 실적 발표', '이익 예상치 상향' 제거.",
+          "narrativeFixed": true
+        },
+        "originalCategory": 1,
+        "corrected": true,
+        "volumeExplanationOriginal": "분기 실적 발표를 앞두고 주가가 일주일 새 6.37% 오르며 이익 예상치 상향이 이어져 거래가 늘었다. 실적 수치가 확인되기 전이라 발표 내용이 예상을 넘는지가 이 이야기의 성립 조건이다.",
+        "categoryName": "암묵적(뉴스 없는 이상거래량)",
+        "isHighlight": false,
+        "researchedOn": "2026-12-03",
+        "carried": false
       },
       "yahooNews": [
         {
@@ -4012,9 +4224,29 @@ window.TEAM4_DATA = {
         "updated": "2026-09-21 06:00:32"
       },
       "catalyst": {
-        "status": "pending",
-        "category": null,
-        "note": "LLM 촉매 분류 대기"
+        "status": "done",
+        "ticker": "MGRT",
+        "category": 6,
+        "claims": [
+          {
+            "id": "c1",
+            "statement": "근거 없음",
+            "evidence_level": "no_source",
+            "sources": []
+          }
+        ],
+        "company": "홍콩 본사의 소형 기업으로 저탄소 부동산 관리, 에너지, 그린테크 관리 서비스를 한다. 2025년 7월 나스닥에 상장했다.",
+        "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다.",
+        "confidence": "low",
+        "factcheck": {
+          "verdict": "pass",
+          "removed": [],
+          "reason": ""
+        },
+        "categoryName": "암묵적(뉴스 없는 이상거래량)",
+        "isHighlight": false,
+        "researchedOn": "2026-12-03",
+        "carried": false
       },
       "yahooNews": []
     },
@@ -4059,9 +4291,29 @@ window.TEAM4_DATA = {
         "updated": "2026-09-07 06:37:00"
       },
       "catalyst": {
-        "status": "pending",
-        "category": null,
-        "note": "LLM 촉매 분류 대기"
+        "status": "done",
+        "ticker": "WEX",
+        "category": 6,
+        "claims": [
+          {
+            "id": "c1",
+            "statement": "근거 없음",
+            "evidence_level": "no_source",
+            "sources": []
+          }
+        ],
+        "company": "WEX는 법인용 주유 카드와 결제 서비스, 건강보험 관련 복지 계좌 관리, 출장·기업 결제 플랫폼으로 수수료와 이자 수익을 얻는다.",
+        "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다.",
+        "confidence": "low",
+        "factcheck": {
+          "verdict": "pass",
+          "removed": [],
+          "reason": ""
+        },
+        "categoryName": "암묵적(뉴스 없는 이상거래량)",
+        "isHighlight": false,
+        "researchedOn": "2026-12-03",
+        "carried": false
       },
       "yahooNews": [
         {
@@ -4105,14 +4357,14 @@ window.TEAM4_DATA = {
   ],
   "excludedMa150Unknown": [],
   "research_coverage": {
-    "done": 3,
+    "done": 10,
     "total": 10,
-    "cap": null,
-    "pending": 7,
+    "cap": 10,
+    "pending": 0,
     "failed": 0,
-    "carried": 3,
+    "carried": 0,
     "ineligible": 0,
-    "note": "10종목 중 3종목을 조사했습니다. 그중 3종목은 최근 조사분을 이월했습니다(조사일 표기). 나머지 7종목은 이번 실행의 LLM 단계에서 조사합니다. 150일선 위 거래량 급증 종목 전원이 대상입니다. 뉴스·8-K 자료가 그대로면 지난 결과를 이월합니다."
+    "note": "150일선 위 거래량 급증 종목 전원을 조사합니다. 뉴스·8-K 자료가 그대로면 지난 결과를 이월합니다."
   },
   "llmCarried": {
     "highlights": [
@@ -4135,5 +4387,44 @@ window.TEAM4_DATA = {
     "sectorSignal": "실적 호재는 3건(보안·소프트웨어 2건, 가스 유틸리티 1건)으로 업종이 한쪽에 몰리진 않았습니다. 산업 기술 돌파로 분류된 종목은 없었고, 이날 후보는 대부분 뉴스 없는 거래량 급증이었습니다.",
     "caution": "OKTA는 실적이 좋아도 전망이 약해 주가가 내렸으니 호재 분류가 곧 상승을 뜻하진 않습니다. OGS는 가이던스 발표 사실만 확인됐고 내용(상향 여부)은 입력에 없습니다. 가격 데이터는 보지 않았습니다.",
     "researchedOn": "2026-12-02"
+  },
+  "llm": {
+    "highlights": [
+      {
+        "ticker": "SU",
+        "category": 1,
+        "oneLine": "2027년 매달 10억 달러(연 120억 달러) 자사주 매입 계획 발표, 정제 처리량은 사상 최대 전망"
+      },
+      {
+        "ticker": "SIG",
+        "category": 1,
+        "oneLine": "3분기 주당순이익은 예상보다 좋았지만 매출 전망을 낮춰 당일 주가는 3% 하락"
+      },
+      {
+        "ticker": "OKTA",
+        "category": 1,
+        "oneLine": "회계연도 2027 3분기 실적 발표와 함께 올해 전망치를 올렸다"
+      },
+      {
+        "ticker": "SNOW",
+        "category": 1,
+        "oneLine": "마이크로소프트 애저 약정을 10억 달러에서 수십억 달러로 확대, 장 마감 뒤 주가 8% 상승"
+      },
+      {
+        "ticker": "ATEX",
+        "category": 5,
+        "oneLine": "아이폰 18이 Anterix 900MHz 대역을 지원해 공공 인프라용 사설망 호환성이 넓어진다는 분석"
+      }
+    ],
+    "sectorSignal": "실적·전망 호재 4건이 에너지(SU), 소매(SIG), 소프트웨어(OKTA, SNOW)로 흩어져 있어 한 업종 쏠림은 보이지 않는다. 산업 변화 호재는 통신 주파수 관련 1건뿐이다.",
+    "caution": "SIG는 순이익은 예상을 넘었지만 매출 전망을 낮춰 주가가 내렸으니 호재로만 보면 안 된다. SNOW의 8% 상승은 장 마감 뒤 가격이라 정규장 반응은 확인이 필요하고, OKTA는 입력에 구체 수치가 없다.",
+    "researchedOn": "2026-12-03"
+  },
+  "reusedFrom": null,
+  "byCategory": {
+    "1": 4,
+    "2": 1,
+    "5": 1,
+    "6": 4
   }
 };

@@ -1,0 +1,103 @@
+{
+ "ticker": "SU",
+ "news": [
+  {
+   "title": "Here's Why Suncor Energy (SU) is a Strong Value Stock",
+   "url": "https://www.nasdaq.com/articles/heres-why-suncor-energy-su-strong-value-stock",
+   "date": "2026-12-02",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "SU Ex-Dividend Reminder - 12/3/26",
+   "url": "https://www.nasdaq.com/articles/su-ex-dividend-reminder-12-3-26",
+   "date": "2026-12-01",
+   "publisher": "BNK Invest"
+  },
+  {
+   "title": "Should Value Investors Buy Suncor Energy (SU) Stock?",
+   "url": "https://www.nasdaq.com/articles/should-value-investors-buy-suncor-energy-su-stock-0",
+   "date": "2026-11-27",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Why Suncor Energy (SU) is a Top Value Stock for the Long-Term",
+   "url": "https://www.nasdaq.com/articles/why-suncor-energy-su-top-value-stock-long-term",
+   "date": "2026-11-13",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Suncor Energy announces 2027 guidance including $12 billion of share repurchases",
+   "url": "https://finance.yahoo.com/energy/articles/suncor-energy-announces-2027-guidance-220000636.html",
+   "date": "2026-12-02",
+   "publisher": "TMX Newsfile",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Suncor Energy (TSX:SU) Goes Before The Supreme Court In Climate Lawsuit Fight",
+   "url": "https://finance.yahoo.com/energy/articles/suncor-energy-tsx-su-goes-211754140.html",
+   "date": "2026-12-02",
+   "publisher": "Simply Wall St.",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Best Growth Stocks to Buy for December 2nd",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/best-growth-stocks-buy-december-110800292.html",
+   "date": "2026-12-02",
+   "publisher": "Zacks",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Billionaire Paul Singer’s Elliott Has 30% of Its $16.1 Billion Stock Portfolio in Phillips 66",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/billionaire-paul-singer-elliott-30-165142657.html",
+   "date": "2026-11-29",
+   "publisher": "24/7 Wall St.",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Suncor Energy (TSX:SU) Names Max Chan As Chief Financial Officer Starting January 2027",
+   "url": "https://finance.yahoo.com/energy/articles/suncor-energy-tsx-su-names-161047829.html",
+   "date": "2026-11-27",
+   "publisher": "Simply Wall St.",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Should Value Investors Buy Suncor Energy (SU) Stock?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/value-investors-buy-suncor-energy-134003915.html",
+   "date": "2026-11-27",
+   "publisher": "Zacks",
+   "via": "Yahoo"
+  }
+ ],
+ "filings": [],
+ "financials": null,
+ "krReports": null,
+ "site": {
+  "targetStatus": false,
+  "saleCy": 39.92,
+  "saleNy": -10.95,
+  "epsCy": 176.52,
+  "epsNy": -21.98,
+  "cyTrend": 3.05,
+  "nyTrend": 9.08,
+  "newHigh52": false,
+  "bbCenterBrk5d": true,
+  "fs": {
+   "sale": [
+    47.28,
+    23.24,
+    -1.15
+   ],
+   "ni": [
+    228.78,
+    30.14,
+    86.51
+   ],
+   "opm": [
+    31.01,
+    22.16,
+    18.17
+   ],
+   "updated": "2026-09-07 06:23:24"
+  }
+ }
+}

@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-03",
+  "items": [
+    {
+      "ticker": "ARGX",
+      "price": 1145.6700439453125,
+      "category": 2,
+      "confidence": "high"
+    },
+    {
+      "ticker": "SU",
+      "price": 68.08000183105469,
+      "category": 1,
+      "confidence": "medium"
+    },
+    {
+      "ticker": "SIG",
+      "price": 105.80000305175781,
+      "category": 1,
+      "confidence": "medium"
+    },
+    {
+      "ticker": "OKTA",
+      "price": 210.33999633789062,
+      "category": 1,
+      "confidence": "medium"
+    },
+    {
+      "ticker": "SNOW",
+      "price": 298.75,
+      "category": 1,
+      "confidence": "high"
+    },
+    {
+      "ticker": "ATEX",
+      "price": 111.04000091552734,
+      "category": 5,
+      "confidence": "low"
+    },
+    {
+      "ticker": "VSXY",
+      "price": 96.62999725341797,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "DG",
+      "price": 133.32000732421875,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "MGRT",
+      "price": 151,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "WEX",
+      "price": 191.74000549316406,
+      "category": 6,
+      "confidence": "low"
+    }
+  ]
+}

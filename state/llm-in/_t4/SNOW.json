@@ -14,41 +14,97 @@
    "publisher": "Zacks"
   },
   {
-   "title": "Snowflake Inc. (SNOW) Falls More Steeply Than Broader Market: What Investors Need to Know",
-   "url": "https://www.nasdaq.com/articles/snowflake-inc-snow-falls-more-steeply-broader-market-what-investors-need-know",
-   "date": "2026-11-16",
-   "publisher": "Zacks"
-  },
-  {
-   "title": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst",
-   "url": "https://finance.yahoo.com/technology/ai/articles/ai-rollup-startup-aries-global-080000390.html",
-   "date": "2026-12-01",
-   "publisher": "TechCrunch",
+   "title": "Snowflake stock soars on solid Q3 revenue, expanded Microsoft deal",
+   "url": "https://finance.yahoo.com/markets/article/snowflake-stock-soars-on-solid-q3-revenue-expanded-microsoft-deal-220011428.html",
+   "date": "2026-12-02",
+   "publisher": "Yahoo Finance",
    "via": "Yahoo"
   },
   {
-   "title": "Palantir Stock Has Become Expensive for a Reason. Here’s My Price Target",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/palantir-stock-become-expensive-reason-153307349.html",
-   "date": "2026-11-30",
-   "publisher": "24/7 Wall St.",
+   "title": "Snowflake Posts Earnings Miss While Guidance Tops Views",
+   "url": "https://finance.yahoo.com/m/63a42d1e-49bb-37d1-960c-64ae1c8692db/snowflake-posts-earnings-miss.html",
+   "date": "2026-12-02",
+   "publisher": "Investor's Business Daily",
    "via": "Yahoo"
   },
   {
-   "title": "George Soros, Cathie Wood and 2 Other Famous Investors Own Snowflake. Here’s Who Sold Recently",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/george-soros-cathie-wood-2-143833541.html",
-   "date": "2026-11-30",
-   "publisher": "TIKR",
+   "title": "Update: Snowflake Q3 Adjusted Earnings, Revenue Rise; Appoints CFO",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/snowflake-q3-adjusted-earnings-revenue-213303350.html",
+   "date": "2026-12-02",
+   "publisher": "MT Newswires",
    "via": "Yahoo"
   },
   {
-   "title": "Cloud Data Strategy, AI Agents and the Modern CFO",
-   "url": "https://finance.yahoo.com/m/9ce25624-0312-34c8-bb6b-3a903c020b3e/cloud-data-strategy%2C-ai.html",
-   "date": "2026-11-30",
+   "title": "Snowflake Raises Full-Year View as AI Demand Boosts Revenue",
+   "url": "https://finance.yahoo.com/m/93cc337c-5ebe-3bba-b867-284dd8bad990/snowflake-raises-full-year.html",
+   "date": "2026-12-02",
    "publisher": "The Wall Street Journal",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Snowflake Inc. (SNOW) Q3 Earnings Miss Estimates",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/snowflake-inc-snow-q3-earnings-212503400.html",
+   "date": "2026-12-02",
+   "publisher": "Zacks",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Salesforce and Snowflake earnings: AI metrics and guidance in focus",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/salesforce-snowflake-earnings-ai-metrics-211709673.html",
+   "date": "2026-12-02",
+   "publisher": "Investing.com",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Snowflake Q3 Adjusted Earnings, Revenue Rise",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/snowflake-q3-adjusted-earnings-revenue-211440785.html",
+   "date": "2026-12-02",
+   "publisher": "MT Newswires",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Snowflake Expands Microsoft Collaboration with Multi-Billion Dollar Commitment to Accelerate the Agentic Enterprise",
+   "url": "https://finance.yahoo.com/technology/ai/articles/snowflake-expands-microsoft-collaboration-multi-210700588.html",
+   "date": "2026-12-02",
+   "publisher": "Business Wire",
    "via": "Yahoo"
   }
  ],
  "filings": [
+  {
+   "form": "8-K",
+   "filingDate": "2026-12-02",
+   "reportDate": "2026-11-27",
+   "items": [
+    "5.02",
+    "7.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "임원 변동",
+    "Reg FD 공시",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1640147/000162828026076732/snow-20261127.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-12-02",
+   "reportDate": "2026-12-02",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1640147/000164014726000046/snow-20261202.htm",
+   "description": "8-K"
+  },
   {
    "form": "8-K",
    "filingDate": "2026-10-02",
@@ -114,38 +170,6 @@
    "isEarnings": false,
    "url": "https://www.sec.gov/Archives/edgar/data/1640147/000164014726000032/snow-20260629.htm",
    "description": "8-K"
-  },
-  {
-   "form": "8-K",
-   "filingDate": "2026-05-27",
-   "reportDate": "2026-05-27",
-   "items": [
-    "2.02",
-    "9.01"
-   ],
-   "itemsKo": [
-    "실적 발표",
-    "재무제표·첨부"
-   ],
-   "isEarnings": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/1640147/000164014726000027/snow-20260527.htm",
-   "description": "8-K"
-  },
-  {
-   "form": "8-K",
-   "filingDate": "2026-03-31",
-   "reportDate": "2026-03-31",
-   "items": [
-    "7.01",
-    "9.01"
-   ],
-   "itemsKo": [
-    "Reg FD 공시",
-    "재무제표·첨부"
-   ],
-   "isEarnings": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/1640147/000164014726000013/snow-20260331.htm",
-   "description": "8-K"
   }
  ],
  "financials": null,
@@ -153,11 +177,11 @@
  "site": {
   "targetStatus": false,
   "saleCy": 35.01,
-  "saleNy": 29.47,
-  "epsCy": 78.05,
+  "saleNy": 29.46,
+  "epsCy": 78.09,
   "epsNy": 38.83,
-  "cyTrend": 0.09,
-  "nyTrend": 2.07,
+  "cyTrend": 0.11,
+  "nyTrend": 2.09,
   "newHigh52": false,
   "bbCenterBrk5d": true,
   "fs": {

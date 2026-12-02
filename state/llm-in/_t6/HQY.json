@@ -1,0 +1,684 @@
+{
+ "ticker": "HQY",
+ "date": "2026-12-03",
+ "session": "2026-12-02",
+ "source": "list",
+ "plan": {
+  "ticker": "HQY",
+  "name": "헬스에퀴티",
+  "sector": "Healthcare",
+  "industry": "Health Information Services",
+  "price": 99.30999755859375,
+  "grade": "C",
+  "state": "pre",
+  "pivot": 110.26,
+  "stop": 106.36,
+  "distToPivotPct": -9.93,
+  "distToPivotAdr": -2.53,
+  "riskPerSharePct": 3.54,
+  "adrPct": 3.93,
+  "extensionAdr": 0.8,
+  "breakDate": null,
+  "metrics": {
+   "baseBars": 28,
+   "baseWeeks": 5.6,
+   "depthPct": 17,
+   "priorMovePct": 28.2,
+   "higherLows": 0,
+   "contraction": 1.18,
+   "closeRange10Adr": 1.4,
+   "surf10": 0.8,
+   "surf20": -0.17,
+   "slope20": -1.38,
+   "baseLow": 91.5,
+   "lastSwingLow": 93.51
+  },
+  "reasons": [
+   "✗ 선행 상승 +28%",
+   "베이스 5.6주",
+   "깊이 17%",
+   "✗ 저점 상승 0회",
+   "진폭 1.18배 · 10일 종가폭 1.4 ADR",
+   "✗ 10일선 +0.8 ADR · 20일선 -0.2 ADR",
+   "✗ 20일선 기울기 -1.38%"
+  ],
+  "earnings": null
+ },
+ "site": {
+  "rs": {
+   "m1": {
+    "v": 0.0010962674121017153,
+    "pct": 41.253381424706944
+   },
+   "m3": {
+    "v": 0.1352916208732453,
+    "pct": 67.22272317403066
+   },
+   "m6": {
+    "v": 0.1852767405688759,
+    "pct": 64.96844003606853
+   }
+  },
+  "ret1m": -2.67,
+  "ret3m": 6.37,
+  "ret6m": 11.63,
+  "marketCap": "8.06B",
+  "volx": 1.68,
+  "volSurgeWk": 1.74,
+  "high52": 90.07,
+  "newHigh52": false,
+  "adr": 3.93,
+  "div50": 2.7,
+  "div200": 9.07,
+  "targetStatus": false,
+  "saleCy": 7.96,
+  "saleNy": 7.82,
+  "epsCy": 18.6,
+  "epsNy": 16.71,
+  "cyTrend": 0.41,
+  "nyTrend": 0.34,
+  "est": {
+   "cyCur": 4.74396,
+   "cy30": 4.72459,
+   "nyCur": 5.53667,
+   "ny30": 5.51797
+  },
+  "fs": {
+   "sale": [
+    7.64,
+    7.19,
+    7.3
+   ],
+   "ni": [
+    9.67,
+    28.75,
+    88.66
+   ],
+   "opm": [
+    28.14,
+    29.03,
+    21.24
+   ],
+   "updated": "2026-09-08 09:33:37"
+  },
+  "qualifiedBy": [],
+  "top2Since": {
+   "m1": null,
+   "m3": null,
+   "m6": null
+  },
+  "top2Streak": {
+   "m1": 0,
+   "m3": 0,
+   "m6": 0
+  }
+ },
+ "eye": null,
+ "detail": {
+  "fetchedAt": "2026-12-03",
+  "nameKo": "헬스에퀴티",
+  "nameEn": "HEALTHEQUITY INC",
+  "financials": {
+   "profitLabel": "영업이익",
+   "marginLabel": "영업이익률",
+   "unit": "USD",
+   "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001428336&type=10-Q",
+   "quarters": [
+    {
+     "periodEnd": "2026-07-31",
+     "derived": false,
+     "revenue": 350732000,
+     "profit": 98690000,
+     "netIncome": 65644000,
+     "margin": 28.1,
+     "yoy": {
+      "revenue": 7.6,
+      "profit": 10.1,
+      "netIncome": 9.7,
+      "priorEnd": "2025-07-31"
+     }
+    },
+    {
+     "periodEnd": "2026-04-30",
+     "derived": false,
+     "revenue": 354641000,
+     "profit": 102953000,
+     "netIncome": 69418000,
+     "margin": 29,
+     "yoy": {
+      "revenue": 7.2,
+      "profit": 23.9,
+      "netIncome": 28.8,
+      "priorEnd": "2025-04-30"
+     }
+    },
+    {
+     "periodEnd": "2026-01-31",
+     "derived": true,
+     "revenue": 334586000,
+     "profit": 71071000,
+     "netIncome": 49740000,
+     "margin": 21.2,
+     "yoy": {
+      "revenue": 7.3,
+      "profit": 68.6,
+      "netIncome": 88.7,
+      "priorEnd": "2025-01-31"
+     }
+    },
+    {
+     "periodEnd": "2025-10-31",
+     "derived": false,
+     "revenue": 322164000,
+     "profit": 78695000,
+     "netIncome": 51692000,
+     "margin": 24.4,
+     "yoy": {
+      "revenue": 7.2,
+      "profit": 301,
+      "netIncome": 806.4,
+      "priorEnd": "2024-10-31"
+     }
+    }
+   ]
+  },
+  "news": {
+   "items": [
+    {
+     "title": "HealthEquity (HQY) Q3 2027 Earnings Call Transcript",
+     "url": "https://www.nasdaq.com/articles/healthequity-hqy-q3-2027-earnings-call-transcript",
+     "date": "2026-12-02",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "HealthEquity (HQY) Q3 Earnings: Taking a Look at Key Metrics Versus Estimates",
+     "url": "https://www.nasdaq.com/articles/healthequity-hqy-q3-earnings-taking-look-key-metrics-versus-estimates",
+     "date": "2026-12-01",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "HealthEquity, Inc. Reports Third Quarter Ended October 31, 2026 Financial Results",
+     "url": "https://www.nasdaq.com/articles/healthequity-inc-reports-third-quarter-ended-october-31-2026-financial-results",
+     "date": "2026-12-01",
+     "publisher": "Fintel"
+    },
+    {
+     "title": "HealthEquity (HQY) Q3 Earnings and Revenues Surpass Estimates",
+     "url": "https://www.nasdaq.com/articles/healthequity-hqy-q3-earnings-and-revenues-surpass-estimates",
+     "date": "2026-12-01",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "HQY or CAI: Which Is the Better Value Stock Right Now?",
+     "url": "https://www.nasdaq.com/articles/hqy-or-cai-which-better-value-stock-right-now",
+     "date": "2026-11-25",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Gear Up for HealthEquity (HQY) Q3 Earnings: Wall Street Estimates for Key Metrics",
+     "url": "https://www.nasdaq.com/articles/gear-healthequity-hqy-q3-earnings-wall-street-estimates-key-metrics",
+     "date": "2026-11-25",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Here's Why HealthEquity (HQY) is a Strong Growth Stock",
+     "url": "https://www.nasdaq.com/articles/heres-why-healthequity-hqy-strong-growth-stock-0",
+     "date": "2026-11-24",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Here's Why HealthEquity (HQY) is a Strong Value Stock",
+     "url": "https://www.nasdaq.com/articles/heres-why-healthequity-hqy-strong-value-stock",
+     "date": "2026-11-20",
+     "publisher": "Zacks"
+    }
+   ]
+  },
+  "filings": [
+   {
+    "form": "8-K",
+    "filingDate": "2026-12-01",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1428336/000142833626000048/hqy-20261201.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-10-09",
+    "itemsKo": [
+     "임원 변동"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1428336/000110465926115084/tm2627329d1_8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-09-30",
+    "itemsKo": [
+     "임원 변동",
+     "Reg FD 공시"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1428336/000142833626000045/hqy-20260924.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-08-27",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1428336/000142833626000040/hqy-20260827.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-06-26",
+    "itemsKo": [
+     "주주총회 표결",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1428336/000142833626000034/hqy-20260625.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-05-28",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1428336/000142833626000027/hqy-20260528.htm"
+   }
+  ],
+  "krReports": {
+   "total": 0,
+   "reports": []
+  }
+ },
+ "detailNote": null,
+ "reportPdfs": [],
+ "cnbc": [
+  {
+   "title": "How companies are dealing with rising GLP-1 costs",
+   "url": "https://www.cnbc.com/video/2026/10/27/how-companies-are-dealing-with-rising-glp-1-costs.html",
+   "date": "2026-10-27",
+   "publisher": "CNBC",
+   "kind": "video"
+  },
+  {
+   "title": "Final Trade: HQY, EEM, C, ZS",
+   "url": "https://www.cnbc.com/video/2026/10/05/final-trade-hqy-eem-c-zs.html",
+   "date": "2026-10-05",
+   "publisher": "CNBC",
+   "kind": "video"
+  }
+ ],
+ "kis": {
+  "ticker": "HQY",
+  "fetchedAt": "2026-12-03",
+  "source": "한국투자증권 Open API",
+  "per": 35.87,
+  "pbr": 4.14,
+  "eps": 2.77,
+  "bps": 24,
+  "shares": 82715300,
+  "marketCapM": 8214,
+  "high52": 110.26,
+  "high52Date": "2026-11-05",
+  "low52": 72.76,
+  "low52Date": "2026-02-17",
+  "last": 99.31,
+  "prevClose": 94.27,
+  "nameKo": "헬스에퀴티",
+  "nameEn": "HEALTHEQUITY INC",
+  "listedOn": null,
+  "exchange": "나스닥",
+  "listedShares": 82715300
+ },
+ "estimates": {
+  "ticker": "HQY",
+  "url": "https://finance.yahoo.com/quote/HQY/analysis/",
+  "fetchedAt": "2026-12-03",
+  "source": "Yahoo Finance",
+  "periods": [
+   {
+    "period": "0q",
+    "endDate": "2027-01-31",
+    "eps": 1.1,
+    "epsLow": 1.05,
+    "epsHigh": 1.14,
+    "epsYearAgo": 0.95,
+    "epsAnalysts": 14,
+    "epsGrowth": 16.3,
+    "epsCur": "USD",
+    "rev": 366167410,
+    "revAnalysts": 14,
+    "revYearAgo": 334586000,
+    "revGrowth": 9.4,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-04-30",
+    "eps": 1.42,
+    "epsLow": 1.35,
+    "epsHigh": 1.49,
+    "epsYearAgo": 1.24,
+    "epsAnalysts": 10,
+    "epsGrowth": 14.3,
+    "epsCur": "USD",
+    "rev": 383336690,
+    "revAnalysts": 9,
+    "revYearAgo": 354641000,
+    "revGrowth": 8.1,
+    "revCur": "USD"
+   },
+   {
+    "period": "0y",
+    "endDate": "2027-01-31",
+    "eps": 4.8,
+    "epsLow": 4.7,
+    "epsHigh": 4.88,
+    "epsYearAgo": 4,
+    "epsAnalysts": 14,
+    "epsGrowth": 20.1,
+    "epsCur": "USD",
+    "rev": 1420683520,
+    "revAnalysts": 14,
+    "revYearAgo": 1313429000,
+    "revGrowth": 8.2,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1y",
+    "endDate": "2028-01-31",
+    "eps": 5.58,
+    "epsLow": 5.25,
+    "epsHigh": 6.01,
+    "epsYearAgo": 4.8,
+    "epsAnalysts": 14,
+    "epsGrowth": 16.3,
+    "epsCur": "USD",
+    "rev": 1533593990,
+    "revAnalysts": 14,
+    "revYearAgo": 1420683520,
+    "revGrowth": 8,
+    "revCur": "USD"
+   }
+  ],
+  "changes": [
+   {
+    "period": "0q",
+    "endDate": "2027-01-31",
+    "cur": "USD",
+    "now": 1.1,
+    "d7": 0.1,
+    "d30": 0.1,
+    "d90": -0.1,
+    "ago90": 1.11,
+    "up7": 0,
+    "up30": 1,
+    "down7": 2,
+    "down30": 13
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-04-30",
+    "cur": "USD",
+    "now": 1.42,
+    "d7": 1.3,
+    "d30": 1.3,
+    "d90": 1.5,
+    "ago90": 1.4,
+    "up7": 1,
+    "up30": 2,
+    "down7": 0,
+    "down30": 4
+   },
+   {
+    "period": "0y",
+    "endDate": "2027-01-31",
+    "cur": "USD",
+    "now": 4.8,
+    "d7": 1.6,
+    "d30": 1.6,
+    "d90": 1.7,
+    "ago90": 4.72,
+    "up7": 1,
+    "up30": 1,
+    "down7": 0,
+    "down30": 0
+   },
+   {
+    "period": "+1y",
+    "endDate": "2028-01-31",
+    "cur": "USD",
+    "now": 5.58,
+    "d7": 1.2,
+    "d30": 1.2,
+    "d90": 1.7,
+    "ago90": 5.49,
+    "up7": 1,
+    "up30": 1,
+    "down7": 0,
+    "down30": 0
+   }
+  ],
+  "surprises": [
+   {
+    "quarter": "2026-10-31",
+    "actual": 1.28,
+    "estimate": 1.15,
+    "surprisePct": 11.1,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-07-31",
+    "actual": 1.24,
+    "estimate": 1.19,
+    "surprisePct": 3.9,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-04-30",
+    "actual": 1.24,
+    "estimate": 1.12,
+    "surprisePct": 11.2,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-01-31",
+    "actual": 0.95,
+    "estimate": 0.9,
+    "surprisePct": 5.8,
+    "cur": "USD"
+   }
+  ],
+  "beats": 4,
+  "ratings": {
+   "upgrades": 0,
+   "downgrades": 0,
+   "initiations": 0,
+   "ptRaised": 3,
+   "ptLowered": 0,
+   "total": 4,
+   "recent": [
+    {
+     "date": "2026-12-02",
+     "firm": "Baird",
+     "action": "main",
+     "from": "Outperform",
+     "to": "Outperform",
+     "ptAction": "Raises",
+     "pt": 127,
+     "ptPrior": 125
+    },
+    {
+     "date": "2026-11-30",
+     "firm": "RBC Capital",
+     "action": "reit",
+     "from": "Outperform",
+     "to": "Outperform",
+     "ptAction": "Maintains",
+     "pt": 108,
+     "ptPrior": 108
+    },
+    {
+     "date": "2026-10-21",
+     "firm": "BMO Capital",
+     "action": "main",
+     "from": "Outperform",
+     "to": "Outperform",
+     "ptAction": "Raises",
+     "pt": 125,
+     "ptPrior": 105
+    },
+    {
+     "date": "2026-09-18",
+     "firm": "Barclays",
+     "action": "main",
+     "from": "Overweight",
+     "to": "Overweight",
+     "ptAction": "Raises",
+     "pt": 115,
+     "ptPrior": 110
+    }
+   ]
+  },
+  "nextEarnings": {
+   "date": "2027-03-16",
+   "upcoming": true,
+   "estimated": true
+  }
+ },
+ "chart": {
+  "lastBar": "2026-12-02",
+  "numbers": {
+   "price": 99.31,
+   "ma20": 99.97,
+   "ma50": 96.7,
+   "ma150": 94.5,
+   "distMA50": 2.7,
+   "periodHigh": 116.65,
+   "pullbackFromHigh": -14.86,
+   "volRatio20": 1.69,
+   "dryUpRatio": 1.15
+  },
+  "last10": [
+   {
+    "d": "2026-11-18",
+    "o": 101.22,
+    "h": 103.82,
+    "l": 97.19,
+    "c": 97.31,
+    "v": 1292100,
+    "clsPos": 2,
+    "gapPct": -0.61
+   },
+   {
+    "d": "2026-11-19",
+    "o": 97.18,
+    "h": 98.56,
+    "l": 95.61,
+    "c": 97.38,
+    "v": 941900,
+    "clsPos": 60,
+    "gapPct": -0.13
+   },
+   {
+    "d": "2026-11-20",
+    "o": 97.66,
+    "h": 99.46,
+    "l": 94.37,
+    "c": 94.75,
+    "v": 741300,
+    "clsPos": 7,
+    "gapPct": 0.29
+   },
+   {
+    "d": "2026-11-23",
+    "o": 96.26,
+    "h": 96.57,
+    "l": 93.81,
+    "c": 94.04,
+    "v": 929600,
+    "clsPos": 8,
+    "gapPct": 1.59
+   },
+   {
+    "d": "2026-11-24",
+    "o": 93.97,
+    "h": 96.79,
+    "l": 93.51,
+    "c": 95.59,
+    "v": 704500,
+    "clsPos": 63,
+    "gapPct": -0.07
+   },
+   {
+    "d": "2026-11-25",
+    "o": 94.9,
+    "h": 97.98,
+    "l": 93.93,
+    "c": 97.88,
+    "v": 552200,
+    "clsPos": 98,
+    "gapPct": -0.72
+   },
+   {
+    "d": "2026-11-27",
+    "o": 98.04,
+    "h": 98.7,
+    "l": 96.06,
+    "c": 96.79,
+    "v": 318700,
+    "clsPos": 28,
+    "gapPct": 0.16
+   },
+   {
+    "d": "2026-11-30",
+    "o": 97.01,
+    "h": 97.9,
+    "l": 93.65,
+    "c": 94.63,
+    "v": 1493100,
+    "clsPos": 23,
+    "gapPct": 0.23
+   },
+   {
+    "d": "2026-12-01",
+    "o": 94.63,
+    "h": 95.78,
+    "l": 91.5,
+    "c": 94.27,
+    "v": 1310400,
+    "clsPos": 65,
+    "gapPct": 0
+   },
+   {
+    "d": "2026-12-02",
+    "o": 100.41,
+    "h": 102.04,
+    "l": 96.35,
+    "c": 99.31,
+    "v": 1521636,
+    "clsPos": 52,
+    "gapPct": 6.51
+   }
+  ],
+  "png3m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/HQY-3m.png",
+  "png6m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/HQY-6m.png"
+ },
+ "market": {
+  "verdict": "red",
+  "ko": "🔴 10일선이 20일선 아래 31일째(2026-10-19부터) — 새로 사지 않고, 들고 있는 것도 정리 검토",
+  "finraKo": "🟢 빚내서 산 주식(마진부채)이 1년 전보다 +22.4% — 정상 범위",
+  "finraLevel": "normal"
+ },
+ "nDeep": null
+}

@@ -1,0 +1,138 @@
+{
+ "ticker": "ARGX",
+ "sector": "Healthcare",
+ "industry": "Biotechnology",
+ "nameKo": "아제닉스(ADR)",
+ "site": {
+  "targetStatus": false,
+  "saleCy": 52.86,
+  "saleNy": 26.5,
+  "epsCy": 45.11,
+  "epsNy": 24.93,
+  "est": {
+   "cyCur": 28.3975,
+   "cy30": 28.275,
+   "nyCur": 35.4775,
+   "ny30": 33.3125
+  },
+  "newHigh52": false,
+  "bbCenterBrk5d": false,
+  "fs": {
+   "sale": [
+    59.46,
+    62.7,
+    73.76
+   ],
+   "ni": [
+    92.65,
+    116.57,
+    -31.05
+   ],
+   "opm": [
+    32.04,
+    30.01,
+    27.79
+   ],
+   "updated": "2026-09-20 06:55:30"
+  },
+  "qualifiedBy": [],
+  "top2Since": {
+   "m1": "2026-12-02",
+   "m3": null,
+   "m6": null
+  },
+  "top2Streak": {
+   "m1": 1,
+   "m3": 0,
+   "m6": 0
+  }
+ },
+ "detail": {
+  "fetchedAt": "2026-12-03",
+  "nameKo": "아제닉스(ADR)",
+  "nameEn": "ARGENX SE SPON ADR EACH REP 1 ORD SHS",
+  "financialsError": "매출 태그 없음",
+  "news": {
+   "items": [
+    {
+     "title": "argenx SE Announces Positive Topline Results from Phase 3 EMPASSION Study of Empasiprubart in Multifocal Motor Neuropathy",
+     "url": "https://www.nasdaq.com/articles/argenx-se-announces-positive-topline-results-phase-3-empassion-study-empasiprubart",
+     "date": "2026-12-02",
+     "publisher": "Fintel"
+    },
+    {
+     "title": "Argenx's(ARGX) Empasiprubart Shows Non-Inferiority To IVIg In Phase 3 MMN Trial; Shares Rise",
+     "url": "https://www.nasdaq.com/articles/argenxsargx-empasiprubart-shows-non-inferiority-ivig-phase-3-mmn-trial-shares-rise",
+     "date": "2026-12-02",
+     "publisher": "RTTNews"
+    },
+    {
+     "title": "Argenx's Empasiprubart Phase 3 Study Meets Primary Endpoint In Multifocal Motor Neuropathy; Stock Up",
+     "url": "https://www.nasdaq.com/articles/argenxs-empasiprubart-phase-3-study-meets-primary-endpoint-multifocal-motor-neuropathy",
+     "date": "2026-12-02",
+     "publisher": "RTTNews"
+    },
+    {
+     "title": "KMDA or ARGX: Which Is the Better Value Stock Right Now?",
+     "url": "https://www.nasdaq.com/articles/kmda-or-argx-which-better-value-stock-right-now",
+     "date": "2026-11-25",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "argenx SE Reports Phase 3 ALKIVIA Trial of Efgartigimod Met Primary Endpoint in Autoimmune Myositis",
+     "url": "https://www.nasdaq.com/articles/argenx-se-reports-phase-3-alkivia-trial-efgartigimod-met-primary-endpoint-autoimmune",
+     "date": "2026-11-09",
+     "publisher": "Fintel"
+    },
+    {
+     "title": "argenx SE Announces Agreement to Acquire Unnatural Products, Inc. for Up to Approximately $1.15 billion",
+     "url": "https://www.nasdaq.com/articles/argenx-se-announces-agreement-acquire-unnatural-products-inc-approximately-115-billion",
+     "date": "2026-11-09",
+     "publisher": "Fintel"
+    },
+    {
+     "title": "3 Reasons Argenx Could Be a Top Biotech Stock for the Next Decade",
+     "url": "https://www.nasdaq.com/articles/3-reasons-argenx-could-be-top-biotech-stock-next-decade",
+     "date": "2026-11-09",
+     "publisher": "The Motley Fool"
+    }
+   ]
+  },
+  "filings": [],
+  "krReports": {
+   "total": 0,
+   "reports": []
+  }
+ },
+ "cnbc": [
+  {
+   "title": "Wednesday's biggest analyst calls: Nvidia, SpaceX, Broadcom, SolarEdge, Nike",
+   "url": "https://www.cnbc.com/2026/08/26/biggest-stocks-wednesday-by-analyst-calls-like-nvidia.html",
+   "date": "2026-08-26",
+   "publisher": "CNBC",
+   "kind": "article"
+  }
+ ],
+ "kis": {
+  "ticker": "ARGX",
+  "fetchedAt": "2026-12-03",
+  "source": "한국투자증권 Open API",
+  "per": 41.31,
+  "pbr": 8.42,
+  "eps": 27.73,
+  "bps": 136.01,
+  "shares": 62886100,
+  "marketCapM": 72047,
+  "high52": 1173.635,
+  "high52Date": "2026-12-02",
+  "low52": 661.85,
+  "low52Date": "2026-03-20",
+  "last": 1145.67,
+  "prevClose": 986.78,
+  "nameKo": "아제닉스(ADR)",
+  "nameEn": "ARGENX SE SPON ADR EACH REP 1 ORD SHS",
+  "listedOn": "2017-05-17",
+  "exchange": "나스닥",
+  "listedShares": 62886100
+ }
+}

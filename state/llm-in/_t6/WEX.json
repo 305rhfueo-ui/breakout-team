@@ -1,0 +1,674 @@
+{
+ "ticker": "WEX",
+ "date": "2026-12-03",
+ "session": "2026-12-02",
+ "source": "list",
+ "plan": {
+  "ticker": "WEX",
+  "name": "웩스",
+  "sector": "Technology",
+  "industry": "Software - Infrastructure",
+  "price": 191.74000549316406,
+  "grade": "C",
+  "state": "pre",
+  "pivot": 198.63,
+  "stop": 192.2,
+  "distToPivotPct": -3.47,
+  "distToPivotAdr": -1.03,
+  "riskPerSharePct": 3.24,
+  "adrPct": 3.35,
+  "extensionAdr": 1.64,
+  "breakDate": null,
+  "metrics": {
+   "baseBars": 31,
+   "baseWeeks": 6.2,
+   "depthPct": 12.9,
+   "priorMovePct": 19.2,
+   "higherLows": 0,
+   "contraction": 0.89,
+   "closeRange10Adr": 2.8,
+   "surf10": 1.64,
+   "surf20": 1.62,
+   "slope20": -0.06,
+   "baseLow": 173.08,
+   "lastSwingLow": 173.08
+  },
+  "reasons": [
+   "✗ 선행 상승 +19%",
+   "베이스 6.2주",
+   "깊이 12.9%",
+   "✗ 저점 상승 0회",
+   "진폭 0.89배 · 10일 종가폭 2.8 ADR",
+   "✗ 10일선 +1.6 ADR · 20일선 +1.6 ADR",
+   "✗ 20일선 기울기 -0.06%"
+  ],
+  "earnings": null
+ },
+ "site": {
+  "rs": {
+   "m1": {
+    "v": 0.08144529735863973,
+    "pct": 78.94499549143373
+   },
+   "m3": {
+    "v": 0.09504662104808334,
+    "pct": 57.66456266907124
+   },
+   "m6": {
+    "v": 0.4750631962093705,
+    "pct": 92.20018034265104
+   }
+  },
+  "ret1m": 5.37,
+  "ret3m": 2.35,
+  "ret6m": 40.61,
+  "marketCap": "6.18B",
+  "volx": 1.49,
+  "volSurgeWk": 2.07,
+  "high52": 93.99,
+  "newHigh52": false,
+  "adr": 3.35,
+  "div50": 6.17,
+  "div200": 14.67,
+  "targetStatus": true,
+  "saleCy": 11.9,
+  "saleNy": 2.45,
+  "epsCy": 32.98,
+  "epsNy": 5.41,
+  "cyTrend": 6.28,
+  "nyTrend": 5.99,
+  "est": {
+   "cyCur": 21.40931,
+   "cy30": 20.14369,
+   "nyCur": 22.56837,
+   "ny30": 21.29322
+  },
+  "fs": {
+   "sale": [
+    14.24,
+    5.84,
+    5.72
+   ],
+   "ni": [
+    59.32,
+    8.67,
+    31.77
+   ],
+   "opm": [
+    26.94,
+    23.46,
+    24.73
+   ],
+   "updated": "2026-09-07 06:37:00"
+  },
+  "qualifiedBy": [],
+  "top2Since": {
+   "m1": null,
+   "m3": null,
+   "m6": null
+  },
+  "top2Streak": {
+   "m1": 0,
+   "m3": 0,
+   "m6": 0
+  }
+ },
+ "eye": null,
+ "detail": {
+  "fetchedAt": "2026-12-03",
+  "nameKo": "웩스",
+  "nameEn": "WEX INC",
+  "financials": {
+   "profitLabel": "영업이익",
+   "marginLabel": "영업이익률",
+   "unit": "USD",
+   "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001309108&type=10-Q",
+   "quarters": [
+    {
+     "periodEnd": "2026-09-30",
+     "derived": false,
+     "revenue": 523500000,
+     "profit": 238800000,
+     "netIncome": 134100000,
+     "margin": 45.6,
+     "yoy": {
+      "revenue": 8.7,
+      "profit": 30.1,
+      "netIncome": 67,
+      "priorEnd": "2025-09-30"
+     }
+    },
+    {
+     "periodEnd": "2026-06-30",
+     "derived": false,
+     "revenue": 513300000,
+     "profit": 203200000,
+     "netIncome": 108500000,
+     "margin": 39.6,
+     "yoy": {
+      "revenue": 13,
+      "profit": 29.6,
+      "netIncome": 59.3,
+      "priorEnd": "2025-06-30"
+     }
+    },
+    {
+     "periodEnd": "2026-03-31",
+     "derived": false,
+     "revenue": 462200000,
+     "profit": 158200000,
+     "netIncome": 77700000,
+     "margin": 34.2,
+     "yoy": {
+      "revenue": 4,
+      "profit": 0.6,
+      "netIncome": 8.7,
+      "priorEnd": "2025-03-31"
+     }
+    },
+    {
+     "periodEnd": "2025-12-31",
+     "derived": true,
+     "revenue": 465100000,
+     "profit": 166300000,
+     "netIncome": 84300000,
+     "margin": 35.8,
+     "yoy": {
+      "revenue": 5.7,
+      "profit": 5.7,
+      "netIncome": 31.9,
+      "priorEnd": "2024-12-31"
+     }
+    }
+   ]
+  },
+  "news": {
+   "items": [
+    {
+     "title": "WEX: 3 Key Takeaways for Long-Term Investors",
+     "url": "https://www.nasdaq.com/articles/wex-3-key-takeaways-long-term-investors",
+     "date": "2026-11-29",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "Why Is Wex (WEX) Up 0.5% Since Last Earnings Report?",
+     "url": "https://www.nasdaq.com/articles/why-wex-wex-05-last-earnings-report",
+     "date": "2026-11-27",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "WEX Inc. Enters into Ninth Amendment to Credit Agreement Refinancing Term Loans",
+     "url": "https://www.nasdaq.com/articles/wex-inc-enters-ninth-amendment-credit-agreement-refinancing-term-loans",
+     "date": "2026-11-25",
+     "publisher": "Fintel"
+    },
+    {
+     "title": "WEX Stock Rises 18.1% in Six Months: Here's What You Should Know",
+     "url": "https://www.nasdaq.com/articles/wex-stock-rises-181-six-months-heres-what-you-should-know",
+     "date": "2026-11-24",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Should Value Investors Buy WEX (WEX) Stock?",
+     "url": "https://www.nasdaq.com/articles/should-value-investors-buy-wex-wex-stock",
+     "date": "2026-11-13",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "WEX Inc. Enters Eighth Amendment to Credit Agreement, Extending Maturity and Increasing Facilities",
+     "url": "https://www.nasdaq.com/articles/wex-inc-enters-eighth-amendment-credit-agreement-extending-maturity-and-increasing",
+     "date": "2026-11-12",
+     "publisher": "Fintel"
+    },
+    {
+     "title": "WEX or MA: Which Is the Better Value Stock Right Now?",
+     "url": "https://www.nasdaq.com/articles/wex-or-ma-which-better-value-stock-right-now",
+     "date": "2026-11-09",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Earnings Estimates Rising for Wex (WEX): Will It Gain?",
+     "url": "https://www.nasdaq.com/articles/earnings-estimates-rising-wex-wex-will-it-gain",
+     "date": "2026-11-05",
+     "publisher": "Zacks"
+    }
+   ]
+  },
+  "filings": [
+   {
+    "form": "8-K",
+    "filingDate": "2026-11-25",
+    "itemsKo": [
+     "중요 계약 체결",
+     "2.03",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1309108/000114036126045592/ef20086273_8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-11-12",
+    "itemsKo": [
+     "중요 계약 체결",
+     "2.03",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1309108/000114036126043231/ef20085284_8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-10-28",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1309108/000130910826000039/wex-20261028.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-07-22",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1309108/000130910826000026/wex-20260722.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-05-14",
+    "itemsKo": [
+     "주주총회 표결",
+     "기타 중요사건"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1309108/000130910826000019/wex-20260514.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-05-04",
+    "itemsKo": [
+     "중요 계약 체결",
+     "Reg FD 공시",
+     "기타 중요사건",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1309108/000121390026051676/ea0288872-8k_wex.htm"
+   }
+  ],
+  "krReports": {
+   "total": 0,
+   "reports": []
+  }
+ },
+ "detailNote": null,
+ "reportPdfs": [],
+ "cnbc": [],
+ "kis": {
+  "ticker": "WEX",
+  "fetchedAt": "2026-12-03",
+  "source": "한국투자증권 Open API",
+  "per": 16.51,
+  "pbr": 5.54,
+  "eps": 11.61,
+  "bps": 34.6,
+  "shares": 32864000,
+  "marketCapM": 6301,
+  "high52": 203.99,
+  "high52Date": "2026-08-25",
+  "low52": 125.29,
+  "low52Date": "2026-06-18",
+  "last": 191.74,
+  "prevClose": 180.5,
+  "nameKo": "웩스",
+  "nameEn": "WEX INC",
+  "listedOn": null,
+  "exchange": "뉴욕거래소",
+  "listedShares": 32864000
+ },
+ "estimates": {
+  "ticker": "WEX",
+  "url": "https://finance.yahoo.com/quote/WEX/analysis/",
+  "fetchedAt": "2026-12-03",
+  "source": "Yahoo Finance",
+  "periods": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "eps": 5.8,
+    "epsLow": 5.74,
+    "epsHigh": 6,
+    "epsYearAgo": 4.11,
+    "epsAnalysts": 14,
+    "epsGrowth": 41.1,
+    "epsCur": "USD",
+    "rev": 769922890,
+    "revAnalysts": 14,
+    "revYearAgo": 672900000,
+    "revGrowth": 14.4,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "eps": 5.21,
+    "epsLow": 4.84,
+    "epsHigh": 6.02,
+    "epsYearAgo": 4.15,
+    "epsAnalysts": 13,
+    "epsGrowth": 25.7,
+    "epsCur": "USD",
+    "rev": 743182220,
+    "revAnalysts": 11,
+    "revYearAgo": 673800000,
+    "revGrowth": 10.3,
+    "revCur": "USD"
+   },
+   {
+    "period": "0y",
+    "endDate": "2026-12-31",
+    "eps": 21.41,
+    "epsLow": 21.34,
+    "epsHigh": 21.6,
+    "epsYearAgo": 16.1,
+    "epsAnalysts": 15,
+    "epsGrowth": 33,
+    "epsCur": "USD",
+    "rev": 2977404390,
+    "revAnalysts": 15,
+    "revYearAgo": 2660800000,
+    "revGrowth": 11.9,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1y",
+    "endDate": "2027-12-31",
+    "eps": 22.57,
+    "epsLow": 21.32,
+    "epsHigh": 23.94,
+    "epsYearAgo": 21.41,
+    "epsAnalysts": 15,
+    "epsGrowth": 5.4,
+    "epsCur": "USD",
+    "rev": 3050324110,
+    "revAnalysts": 15,
+    "revYearAgo": 2977404390,
+    "revGrowth": 2.5,
+    "revCur": "USD"
+   }
+  ],
+  "changes": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "cur": "USD",
+    "now": 5.8,
+    "d7": 0,
+    "d30": 16.2,
+    "d90": 17.2,
+    "ago90": 4.95,
+    "up7": 13,
+    "up30": 14,
+    "down7": 0,
+    "down30": 0
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "cur": "USD",
+    "now": 5.21,
+    "d7": 0,
+    "d30": 9,
+    "d90": 10.4,
+    "ago90": 4.72,
+    "up7": 11,
+    "up30": 12,
+    "down7": 1,
+    "down30": 0
+   },
+   {
+    "period": "0y",
+    "endDate": "2026-12-31",
+    "cur": "USD",
+    "now": 21.41,
+    "d7": 0,
+    "d30": 6.3,
+    "d90": 6.9,
+    "ago90": 20.03,
+    "up7": 15,
+    "up30": 15,
+    "down7": 0,
+    "down30": 0
+   },
+   {
+    "period": "+1y",
+    "endDate": "2027-12-31",
+    "cur": "USD",
+    "now": 22.57,
+    "d7": 0,
+    "d30": 6,
+    "d90": 7,
+    "ago90": 21.09,
+    "up7": 13,
+    "up30": 13,
+    "down7": 1,
+    "down30": 1
+   }
+  ],
+  "surprises": [
+   {
+    "quarter": "2026-09-30",
+    "actual": 6.13,
+    "estimate": 5.67,
+    "surprisePct": 8.1,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-06-30",
+    "actual": 5.35,
+    "estimate": 5.07,
+    "surprisePct": 5.5,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-03-31",
+    "actual": 4.15,
+    "estimate": 4.1,
+    "surprisePct": 1.3,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2025-12-31",
+    "actual": 4.11,
+    "estimate": 3.93,
+    "surprisePct": 4.7,
+    "cur": "USD"
+   }
+  ],
+  "beats": 4,
+  "ratings": {
+   "upgrades": 0,
+   "downgrades": 0,
+   "initiations": 1,
+   "ptRaised": 3,
+   "ptLowered": 0,
+   "total": 4,
+   "recent": [
+    {
+     "date": "2026-10-31",
+     "firm": "UBS",
+     "action": "main",
+     "from": "Neutral",
+     "to": "Neutral",
+     "ptAction": "Raises",
+     "pt": 195,
+     "ptPrior": 180
+    },
+    {
+     "date": "2026-10-30",
+     "firm": "Cantor Fitzgerald",
+     "action": "main",
+     "from": "Neutral",
+     "to": "Neutral",
+     "ptAction": "Raises",
+     "pt": 189,
+     "ptPrior": 178
+    },
+    {
+     "date": "2026-10-27",
+     "firm": "Morgan Stanley",
+     "action": "main",
+     "from": "Equal-Weight",
+     "to": "Equal-Weight",
+     "ptAction": "Raises",
+     "pt": 178,
+     "ptPrior": 172
+    },
+    {
+     "date": "2026-09-11",
+     "firm": "Piper Sandler",
+     "action": "init",
+     "from": null,
+     "to": "Neutral",
+     "ptAction": "Announces",
+     "pt": 209,
+     "ptPrior": null
+    }
+   ]
+  },
+  "nextEarnings": {
+   "date": "2027-02-03",
+   "upcoming": true,
+   "estimated": true
+  }
+ },
+ "chart": {
+  "lastBar": "2026-12-02",
+  "numbers": {
+   "price": 191.74,
+   "ma20": 181.36,
+   "ma50": 180.61,
+   "ma150": 170.04,
+   "distMA50": 6.17,
+   "periodHigh": 203.99,
+   "pullbackFromHigh": -6.01,
+   "volRatio20": 1.41,
+   "dryUpRatio": 0.82
+  },
+  "last10": [
+   {
+    "d": "2026-11-18",
+    "o": 181.42,
+    "h": 184.85,
+    "l": 181.21,
+    "c": 181.45,
+    "v": 402800,
+    "clsPos": 7,
+    "gapPct": -0.11
+   },
+   {
+    "d": "2026-11-19",
+    "o": 179.72,
+    "h": 179.95,
+    "l": 173.88,
+    "c": 173.99,
+    "v": 463200,
+    "clsPos": 2,
+    "gapPct": -0.95
+   },
+   {
+    "d": "2026-11-20",
+    "o": 174.73,
+    "h": 179.32,
+    "l": 173.08,
+    "c": 174.95,
+    "v": 495500,
+    "clsPos": 30,
+    "gapPct": 0.43
+   },
+   {
+    "d": "2026-11-23",
+    "o": 176.07,
+    "h": 178.68,
+    "l": 174.46,
+    "c": 177.84,
+    "v": 352000,
+    "clsPos": 80,
+    "gapPct": 0.64
+   },
+   {
+    "d": "2026-11-24",
+    "o": 178.27,
+    "h": 184.06,
+    "l": 178.27,
+    "c": 181.79,
+    "v": 390100,
+    "clsPos": 61,
+    "gapPct": 0.24
+   },
+   {
+    "d": "2026-11-25",
+    "o": 180.9,
+    "h": 184.69,
+    "l": 178.06,
+    "c": 184.32,
+    "v": 425500,
+    "clsPos": 94,
+    "gapPct": -0.49
+   },
+   {
+    "d": "2026-11-27",
+    "o": 184.97,
+    "h": 186.56,
+    "l": 183.02,
+    "c": 185.31,
+    "v": 172700,
+    "clsPos": 65,
+    "gapPct": 0.35
+   },
+   {
+    "d": "2026-11-30",
+    "o": 185.31,
+    "h": 186.93,
+    "l": 180.03,
+    "c": 180.32,
+    "v": 393300,
+    "clsPos": 4,
+    "gapPct": 0
+   },
+   {
+    "d": "2026-12-01",
+    "o": 179.44,
+    "h": 181.42,
+    "l": 179.03,
+    "c": 180.5,
+    "v": 500200,
+    "clsPos": 62,
+    "gapPct": -0.49
+   },
+   {
+    "d": "2026-12-02",
+    "o": 182.36,
+    "h": 191.74,
+    "l": 180.78,
+    "c": 191.74,
+    "v": 777231,
+    "clsPos": 100,
+    "gapPct": 1.03
+   }
+  ],
+  "png3m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/WEX-3m.png",
+  "png6m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/WEX-6m.png"
+ },
+ "market": {
+  "verdict": "red",
+  "ko": "🔴 10일선이 20일선 아래 31일째(2026-10-19부터) — 새로 사지 않고, 들고 있는 것도 정리 검토",
+  "finraKo": "🟢 빚내서 산 주식(마진부채)이 1년 전보다 +22.4% — 정상 범위",
+  "finraLevel": "normal"
+ },
+ "nDeep": null
+}

@@ -1,0 +1,647 @@
+{
+ "ticker": "CORT",
+ "date": "2026-12-03",
+ "session": "2026-12-02",
+ "source": "list",
+ "plan": {
+  "ticker": "CORT",
+  "name": "코셉트 테라퓨틱스",
+  "sector": "Healthcare",
+  "industry": "Biotechnology",
+  "price": 73.5999984741211,
+  "grade": "C",
+  "state": "pre",
+  "pivot": 122.81,
+  "stop": 118.33,
+  "distToPivotPct": -40.07,
+  "distToPivotAdr": -6.58,
+  "riskPerSharePct": 3.65,
+  "adrPct": 6.09,
+  "extensionAdr": 1.43,
+  "breakDate": null,
+  "metrics": {
+   "baseBars": 40,
+   "baseWeeks": 8,
+   "depthPct": 48.9,
+   "priorMovePct": 44.7,
+   "higherLows": 0,
+   "contraction": 0.62,
+   "closeRange10Adr": 2.2,
+   "surf10": 1.43,
+   "surf20": 0.75,
+   "slope20": -4.95,
+   "baseLow": 62.81,
+   "lastSwingLow": 62.81
+  },
+  "reasons": [
+   "선행 상승 +45%",
+   "베이스 8주",
+   "✗ 깊이 48.9%",
+   "✗ 저점 상승 0회",
+   "진폭 0.62배 · 10일 종가폭 2.2 ADR",
+   "10일선 +1.4 ADR · 20일선 +0.8 ADR",
+   "✗ 20일선 기울기 -4.95%"
+  ],
+  "earnings": null
+ },
+ "site": {
+  "rs": {
+   "m1": {
+    "v": -0.07391707559981056,
+    "pct": 13.75112714156898
+   },
+   "m3": {
+    "v": -0.28271284876153896,
+    "pct": 2.840396753832281
+   },
+   "m6": {
+    "v": -0.04698360218128428,
+    "pct": 25.473399458972047
+   }
+  },
+  "ret1m": -10.17,
+  "ret3m": -35.43,
+  "ret6m": -11.59,
+  "marketCap": "7.92B",
+  "volx": 1.15,
+  "volSurgeWk": 1.43,
+  "high52": 58.24,
+  "newHigh52": false,
+  "adr": 6.09,
+  "div50": -20.63,
+  "div200": -5.82,
+  "targetStatus": true,
+  "saleCy": 52.09,
+  "saleNy": 47.03,
+  "epsCy": 180.08,
+  "epsNy": 116.98,
+  "cyTrend": 6.82,
+  "nyTrend": 13.19,
+  "est": {
+   "cyCur": 2.29667,
+   "cy30": 2.15,
+   "nyCur": 4.98333,
+   "ny30": 4.4025
+  },
+  "fs": {
+   "sale": [
+    31.74,
+    4.89,
+    11.12
+   ],
+   "ni": [
+    21.76,
+    -253.8,
+    -21.36
+   ],
+   "opm": [
+    16.12,
+    -30.08,
+    2.22
+   ],
+   "updated": "2026-09-16 05:50:49"
+  },
+  "qualifiedBy": [],
+  "top2Since": {
+   "m1": null,
+   "m3": null,
+   "m6": null
+  },
+  "top2Streak": {
+   "m1": 0,
+   "m3": 0,
+   "m6": 0
+  }
+ },
+ "eye": null,
+ "detail": {
+  "fetchedAt": "2026-12-03",
+  "nameKo": "코셉트 테라퓨틱스",
+  "nameEn": "CORCEPT THERAPEUTICS INC",
+  "financials": {
+   "profitLabel": "영업이익",
+   "marginLabel": "영업이익률",
+   "unit": "USD",
+   "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001088856&type=10-Q",
+   "quarters": [
+    {
+     "periodEnd": "2026-09-30",
+     "derived": false,
+     "revenue": 340472000,
+     "profit": 114724000,
+     "netIncome": 126778000,
+     "margin": 33.7,
+     "yoy": {
+      "revenue": 64,
+      "profit": 1022.7,
+      "netIncome": 544.6,
+      "priorEnd": "2025-09-30"
+     }
+    },
+    {
+     "periodEnd": "2026-06-30",
+     "derived": false,
+     "revenue": 256147000,
+     "profit": 41300000,
+     "netIncome": 42987000,
+     "margin": 16.1,
+     "yoy": {
+      "revenue": 31.7,
+      "profit": 54.8,
+      "netIncome": 22.3,
+      "priorEnd": "2025-06-30"
+     }
+    },
+    {
+     "periodEnd": "2026-03-31",
+     "derived": false,
+     "revenue": 164903000,
+     "profit": -49601000,
+     "netIncome": -31761000,
+     "margin": -30.1,
+     "yoy": {
+      "revenue": 4.9,
+      "profit": -1552,
+      "netIncome": -254.6,
+      "priorEnd": "2025-03-31"
+     }
+    },
+    {
+     "periodEnd": "2025-12-31",
+     "derived": true,
+     "revenue": 202125000,
+     "profit": 4487000,
+     "netIncome": 24288000,
+     "margin": 2.2,
+     "yoy": {
+      "revenue": 11.1,
+      "profit": -82.2,
+      "netIncome": -21,
+      "priorEnd": "2024-12-31"
+     }
+    }
+   ]
+  },
+  "news": {
+   "items": [
+    {
+     "title": "Corcept Therapeutics (CORT) Q3 2026 Earnings Call Transcript",
+     "url": "https://www.nasdaq.com/articles/corcept-therapeutics-cort-q3-2026-earnings-call-transcript",
+     "date": "2026-11-04",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "CORT's Q3 Earnings Beat, Higher Product Sales Aid Y/Y Revenues",
+     "url": "https://www.nasdaq.com/articles/corts-q3-earnings-beat-higher-product-sales-aid-y-y-revenues",
+     "date": "2026-11-04",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Corcept Therapeutics Incorporated Reports Third Quarter 2026 Revenue of $340.5 million",
+     "url": "https://www.nasdaq.com/articles/corcept-therapeutics-incorporated-reports-third-quarter-2026-revenue-3405-million",
+     "date": "2026-11-04",
+     "publisher": "Fintel"
+    },
+    {
+     "title": "Corcept Therapeutics Q3 Earnings Call Highlights",
+     "url": "https://www.nasdaq.com/articles/corcept-therapeutics-q3-earnings-call-highlights",
+     "date": "2026-11-04",
+     "publisher": "MarketBeat"
+    },
+    {
+     "title": "Corcept Therapeutics (CORT) Q3 Earnings and Revenues Surpass Estimates",
+     "url": "https://www.nasdaq.com/articles/corcept-therapeutics-cort-q3-earnings-and-revenues-surpass-estimates",
+     "date": "2026-11-03",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Corcept Reports Positive Phase 2 BELLA Results For Lifyorl In Platinum-Resistant Ovarian Cancer",
+     "url": "https://www.nasdaq.com/articles/corcept-reports-positive-phase-2-bella-results-lifyorl-platinum-resistant-ovarian-cancer",
+     "date": "2026-10-26",
+     "publisher": "RTTNews"
+    },
+    {
+     "title": "Can Lifyorli Aid Corcept's Long-Term Growth Prospects Beyond Korlym?",
+     "url": "https://www.nasdaq.com/articles/can-lifyorli-aid-corcepts-long-term-growth-prospects-beyond-korlym",
+     "date": "2026-10-19",
+     "publisher": "Zacks"
+    }
+   ]
+  },
+  "filings": [
+   {
+    "form": "8-K",
+    "filingDate": "2026-11-03",
+    "itemsKo": [
+     "실적 발표",
+     "Reg FD 공시",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1088856/000162828026069494/cort-20261103.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-09-23",
+    "itemsKo": [
+     "임원 변동",
+     "Reg FD 공시",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1088856/000119312526398561/d148256d8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-07-29",
+    "itemsKo": [
+     "실적 발표",
+     "Reg FD 공시",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1088856/000162828026050607/cort-20260729.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-06-17",
+    "itemsKo": [
+     "기타 중요사건",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1088856/000119312526274258/d159941d8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-06-03",
+    "itemsKo": [
+     "기타 중요사건"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1088856/000119312526254622/d103585d8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-05-28",
+    "itemsKo": [
+     "임원 변동",
+     "주주총회 표결",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1088856/000162828026038793/cort-20260521.htm"
+   }
+  ],
+  "krReports": {
+   "total": 0,
+   "reports": []
+  }
+ },
+ "detailNote": null,
+ "reportPdfs": [],
+ "cnbc": [],
+ "kis": {
+  "ticker": "CORT",
+  "fetchedAt": "2026-12-03",
+  "source": "한국투자증권 Open API",
+  "per": 58.4,
+  "pbr": 9.71,
+  "eps": 1.27,
+  "bps": 7.62,
+  "shares": 109443000,
+  "marketCapM": 8099,
+  "high52": 126.3833,
+  "high52Date": "2026-08-25",
+  "low52": 28.6601,
+  "low52Date": "2026-02-19",
+  "last": 74,
+  "prevClose": 69.49,
+  "nameKo": "코셉트 테라퓨틱스",
+  "nameEn": "CORCEPT THERAPEUTICS INC",
+  "listedOn": null,
+  "exchange": "나스닥",
+  "listedShares": 109443000
+ },
+ "estimates": {
+  "ticker": "CORT",
+  "url": "https://finance.yahoo.com/quote/CORT/analysis/",
+  "fetchedAt": "2026-12-03",
+  "source": "Yahoo Finance",
+  "periods": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "eps": 1.2,
+    "epsLow": 0.98,
+    "epsHigh": 1.52,
+    "epsYearAgo": 0.2,
+    "epsAnalysts": 3,
+    "epsGrowth": "n/m",
+    "epsCur": "USD",
+    "rev": 396626250,
+    "revAnalysts": 4,
+    "revYearAgo": 202125000,
+    "revGrowth": 96.2,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "eps": 0.85,
+    "epsLow": 0.6,
+    "epsHigh": 1.09,
+    "epsYearAgo": -0.3,
+    "epsAnalysts": 2,
+    "epsGrowth": 381.7,
+    "epsCur": "USD",
+    "rev": 374200000,
+    "revAnalysts": 3,
+    "revYearAgo": 164903000,
+    "revGrowth": 126.9,
+    "revCur": "USD"
+   },
+   {
+    "period": "0y",
+    "endDate": "2026-12-31",
+    "eps": 2.3,
+    "epsLow": 2.05,
+    "epsHigh": 2.65,
+    "epsYearAgo": 0.82,
+    "epsAnalysts": 3,
+    "epsGrowth": 180.1,
+    "epsCur": "USD",
+    "rev": 1158056750,
+    "revAnalysts": 4,
+    "revYearAgo": 761407000,
+    "revGrowth": 52.1,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1y",
+    "endDate": "2027-12-31",
+    "eps": 4.98,
+    "epsLow": 3.39,
+    "epsHigh": 6.44,
+    "epsYearAgo": 2.3,
+    "epsAnalysts": 3,
+    "epsGrowth": 117,
+    "epsCur": "USD",
+    "rev": 1702676000,
+    "revAnalysts": 4,
+    "revYearAgo": 1158056750,
+    "revGrowth": 47,
+    "revCur": "USD"
+   }
+  ],
+  "changes": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "cur": "USD",
+    "now": 1.2,
+    "d7": 0,
+    "d30": 2.6,
+    "d90": -0.1,
+    "ago90": 1.21,
+    "up7": 0,
+    "up30": 0,
+    "down7": 1,
+    "down30": 1
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "cur": "USD",
+    "now": 0.85,
+    "d7": 0,
+    "d30": -7.1,
+    "d90": -12.9,
+    "ago90": 0.97,
+    "up7": 0,
+    "up30": 0,
+    "down7": 1,
+    "down30": 1
+   },
+   {
+    "period": "0y",
+    "endDate": "2026-12-31",
+    "cur": "USD",
+    "now": 2.3,
+    "d7": 0,
+    "d30": 8.3,
+    "d90": 6.8,
+    "ago90": 2.15,
+    "up7": 0,
+    "up30": 0,
+    "down7": 1,
+    "down30": 1
+   },
+   {
+    "period": "+1y",
+    "endDate": "2027-12-31",
+    "cur": "USD",
+    "now": 4.98,
+    "d7": 0,
+    "d30": 18.7,
+    "d90": 13.2,
+    "ago90": 4.4,
+    "up7": 0,
+    "up30": 0,
+    "down7": 1,
+    "down30": 2
+   }
+  ],
+  "surprises": [
+   {
+    "quarter": "2026-09-30",
+    "actual": 1.01,
+    "estimate": 0.84,
+    "surprisePct": 20.2,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-06-30",
+    "actual": 0.36,
+    "estimate": 0.06,
+    "surprisePct": 535.3,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-03-31",
+    "actual": -0.3,
+    "estimate": -0.14,
+    "surprisePct": -111.3,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2025-12-31",
+    "actual": 0.2,
+    "estimate": 0.33,
+    "surprisePct": -39.4,
+    "cur": "USD"
+   }
+  ],
+  "beats": 2,
+  "ratings": {
+   "upgrades": 0,
+   "downgrades": 0,
+   "initiations": 0,
+   "ptRaised": 1,
+   "ptLowered": 0,
+   "total": 2,
+   "recent": [
+    {
+     "date": "2026-11-04",
+     "firm": "Piper Sandler",
+     "action": "reit",
+     "from": "Overweight",
+     "to": "Overweight",
+     "ptAction": "Raises",
+     "pt": 173,
+     "ptPrior": 165
+    },
+    {
+     "date": "2026-09-18",
+     "firm": "HC Wainwright & Co.",
+     "action": "reit",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Maintains",
+     "pt": 165,
+     "ptPrior": 165
+    }
+   ]
+  },
+  "nextEarnings": {
+   "date": "2027-02-24",
+   "upcoming": true,
+   "estimated": false
+  }
+ },
+ "chart": {
+  "lastBar": "2026-12-02",
+  "numbers": {
+   "price": 73.6,
+   "ma20": 70.22,
+   "ma50": 92.72,
+   "ma150": 91.25,
+   "distMA50": -20.63,
+   "periodHigh": 126.38,
+   "pullbackFromHigh": -41.76,
+   "volRatio20": 1.11,
+   "dryUpRatio": 0.83
+  },
+  "last10": [
+   {
+    "d": "2026-11-18",
+    "o": 70.91,
+    "h": 71.5,
+    "l": 67.09,
+    "c": 67.79,
+    "v": 744900,
+    "clsPos": 16,
+    "gapPct": 1.2
+   },
+   {
+    "d": "2026-11-19",
+    "o": 68.58,
+    "h": 69.4,
+    "l": 64.38,
+    "c": 64.98,
+    "v": 950400,
+    "clsPos": 12,
+    "gapPct": 1.17
+   },
+   {
+    "d": "2026-11-20",
+    "o": 64.07,
+    "h": 65.13,
+    "l": 62.81,
+    "c": 63.62,
+    "v": 1091200,
+    "clsPos": 35,
+    "gapPct": -1.4
+   },
+   {
+    "d": "2026-11-23",
+    "o": 66.56,
+    "h": 67.47,
+    "l": 65.05,
+    "c": 66.25,
+    "v": 835100,
+    "clsPos": 50,
+    "gapPct": 4.62
+   },
+   {
+    "d": "2026-11-24",
+    "o": 65.93,
+    "h": 67.97,
+    "l": 65.8,
+    "c": 66.79,
+    "v": 924800,
+    "clsPos": 46,
+    "gapPct": -0.48
+   },
+   {
+    "d": "2026-11-25",
+    "o": 65.1,
+    "h": 67.35,
+    "l": 63.57,
+    "c": 65.95,
+    "v": 786000,
+    "clsPos": 63,
+    "gapPct": -2.53
+   },
+   {
+    "d": "2026-11-27",
+    "o": 66.94,
+    "h": 67.44,
+    "l": 65.06,
+    "c": 66.38,
+    "v": 223600,
+    "clsPos": 55,
+    "gapPct": 1.5
+   },
+   {
+    "d": "2026-11-30",
+    "o": 66.99,
+    "h": 67.83,
+    "l": 66.22,
+    "c": 67.18,
+    "v": 1072300,
+    "clsPos": 60,
+    "gapPct": 0.92
+   },
+   {
+    "d": "2026-12-01",
+    "o": 67.56,
+    "h": 70.3,
+    "l": 66.83,
+    "c": 69.49,
+    "v": 1349000,
+    "clsPos": 77,
+    "gapPct": 0.57
+   },
+   {
+    "d": "2026-12-02",
+    "o": 70.75,
+    "h": 74.02,
+    "l": 69.56,
+    "c": 73.6,
+    "v": 1249262,
+    "clsPos": 91,
+    "gapPct": 1.81
+   }
+  ],
+  "png3m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/CORT-3m.png",
+  "png6m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/CORT-6m.png"
+ },
+ "market": {
+  "verdict": "red",
+  "ko": "🔴 10일선이 20일선 아래 31일째(2026-10-19부터) — 새로 사지 않고, 들고 있는 것도 정리 검토",
+  "finraKo": "🟢 빚내서 산 주식(마진부채)이 1년 전보다 +22.4% — 정상 범위",
+  "finraLevel": "normal"
+ },
+ "nDeep": null
+}
