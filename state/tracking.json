@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "items": [
     {
       "ticker": "AEHR",
@@ -89,8 +89,8 @@
       "sector": "Technology",
       "industry": "Information Technology Services",
       "added": "2026-08-05",
-      "lastPicked": "2026-12-01",
-      "pickCount": 72,
+      "lastPicked": "2026-12-03",
+      "pickCount": 73,
       "status": "active",
       "peak": 156,
       "peakDate": "2026-12-01",
@@ -123,7 +123,7 @@
           "note": "재편입 (2팀 기준 재충족, peak 리셋)"
         }
       ],
-      "drawdownPct": 0,
+      "drawdownPct": -3.21,
       "excludedAt": null,
       "excludedReason": null,
       "excludedAsOf": null,
@@ -480,8 +480,8 @@
       "lastPicked": "2026-11-24",
       "pickCount": 26,
       "status": "active",
-      "peak": 177.92,
-      "peakDate": "2026-11-27",
+      "peak": 181.65,
+      "peakDate": "2026-12-02",
       "addedReason": "RS 상위 0.18% · ADR 6.01% · 150일선 위",
       "manualHold": false,
       "history": [
@@ -511,7 +511,7 @@
           "note": "재편입 (2팀 기준 재충족, peak 리셋)"
         }
       ],
-      "drawdownPct": -0.79,
+      "drawdownPct": 0,
       "excludedAt": null,
       "excludedReason": null,
       "excludedAsOf": null,
@@ -995,11 +995,11 @@
       "sector": "Communication Services",
       "industry": "Telecom Services",
       "added": "2026-08-05",
-      "lastPicked": "2026-12-02",
-      "pickCount": 33,
+      "lastPicked": "2026-12-03",
+      "pickCount": 34,
       "status": "active",
-      "peak": 105.03,
-      "peakDate": "2026-12-01",
+      "peak": 111.04,
+      "peakDate": "2026-12-02",
       "addedReason": "RS 상위 0.33% · ADR 7.42% · 150일선 위",
       "manualHold": false,
       "history": [
@@ -1549,7 +1549,7 @@
           "note": "재편입 (2팀 기준 재충족, peak 리셋)"
         }
       ],
-      "drawdownPct": -12.74,
+      "drawdownPct": -14.88,
       "excludedAt": null,
       "excludedReason": null,
       "excludedAsOf": null
@@ -1583,7 +1583,7 @@
           "note": "재편입 (2팀 기준 재충족, peak 리셋)"
         }
       ],
-      "drawdownPct": -2.48,
+      "drawdownPct": -0.41,
       "excludedAt": null,
       "excludedReason": null,
       "excludedAsOf": null,
@@ -2353,7 +2353,7 @@
           "note": "재편입 (2팀 기준 재충족, peak 리셋)"
         }
       ],
-      "drawdownPct": -4.61,
+      "drawdownPct": -2.17,
       "excludedAt": null,
       "excludedReason": null,
       "excludedAsOf": null,
@@ -2399,8 +2399,8 @@
       "sector": "Technology",
       "industry": "Software - Infrastructure",
       "added": "2026-08-05",
-      "lastPicked": "2026-12-02",
-      "pickCount": 92,
+      "lastPicked": "2026-12-03",
+      "pickCount": 93,
       "status": "active",
       "peak": 216.2,
       "peakDate": "2026-11-30",
@@ -2433,7 +2433,7 @@
           "note": "재편입 (2팀 기준 재충족, peak 리셋)"
         }
       ],
-      "drawdownPct": -4.59,
+      "drawdownPct": -2.71,
       "excludedAt": null,
       "excludedReason": null,
       "excludedAsOf": null,
@@ -2992,8 +2992,8 @@
       "sector": "Financial Services",
       "industry": "Credit Services",
       "added": "2026-08-05",
-      "lastPicked": "2026-11-19",
-      "pickCount": 19,
+      "lastPicked": "2026-12-03",
+      "pickCount": 20,
       "status": "active",
       "peak": 161.92,
       "peakDate": "2026-11-16",
@@ -3026,7 +3026,7 @@
           "note": "재편입 (2팀 기준 재충족, peak 리셋)"
         }
       ],
-      "drawdownPct": -7.41,
+      "drawdownPct": -4.18,
       "excludedAt": null,
       "excludedReason": null,
       "excludedAsOf": null,
@@ -4432,11 +4432,11 @@
       "sector": "Technology",
       "industry": "Software - Infrastructure",
       "added": "2026-08-05",
-      "lastPicked": "2026-12-02",
-      "pickCount": 101,
+      "lastPicked": "2026-12-03",
+      "pickCount": 102,
       "status": "active",
-      "peak": 210.51,
-      "peakDate": "2026-11-30",
+      "peak": 211.24,
+      "peakDate": "2026-12-02",
       "addedReason": "RS 상위 1.48% · ADR 6.1% · 150일선 위",
       "manualHold": false,
       "history": [
@@ -4466,7 +4466,7 @@
           "note": "재편입 (2팀 기준 재충족, peak 리셋)"
         }
       ],
-      "drawdownPct": -1.48,
+      "drawdownPct": 0,
       "excludedAt": null,
       "excludedReason": null,
       "excludedAsOf": null,
@@ -4482,8 +4482,8 @@
       "sector": "Healthcare",
       "industry": "Health Information Services",
       "added": "2026-08-05",
-      "lastPicked": "2026-12-02",
-      "pickCount": 97,
+      "lastPicked": "2026-12-03",
+      "pickCount": 98,
       "status": "active",
       "peak": 123.23,
       "peakDate": "2026-11-10",
@@ -4496,7 +4496,7 @@
           "note": "신규 편입 (2팀 선정)"
         }
       ],
-      "drawdownPct": -12.04
+      "drawdownPct": -3.94
     },
     {
       "ticker": "UFPT",
@@ -5224,7 +5224,7 @@
           "note": "재편입 (2팀 기준 재충족, peak 리셋)"
         }
       ],
-      "drawdownPct": -6.8,
+      "drawdownPct": -3.01,
       "excludedAt": null,
       "excludedReason": null,
       "excludedAsOf": null,
@@ -5345,11 +5345,11 @@
       "sector": "Consumer Defensive",
       "industry": "Household & Personal Products",
       "added": "2026-08-08",
-      "lastPicked": "2026-12-02",
-      "pickCount": 60,
+      "lastPicked": "2026-12-03",
+      "pickCount": 61,
       "status": "active",
-      "peak": 119.88,
-      "peakDate": "2026-12-01",
+      "peak": 119.99,
+      "peakDate": "2026-12-02",
       "addedReason": "RS 상위 0.98% · ADR 5.77% · 150일선 위",
       "manualHold": false,
       "history": [
@@ -5505,7 +5505,7 @@
           "note": "재편입 (2팀 기준 재충족, peak 리셋)"
         }
       ],
-      "drawdownPct": -1.42,
+      "drawdownPct": -2.1,
       "excludedAt": null,
       "excludedAsOf": null,
       "firstExcludedAt": "2026-09-17",
@@ -5518,7 +5518,7 @@
       "added": "2026-08-08",
       "lastPicked": "2026-12-01",
       "pickCount": 19,
-      "status": "active",
+      "status": "excluded",
       "peak": 101.25,
       "peakDate": "2026-11-27",
       "addedReason": "RS 상위 1.56% · ADR 6.06% · 150일선 위",
@@ -5538,12 +5538,18 @@
           "date": "2026-11-26",
           "status": "active",
           "note": "재편입 (2팀 기준 재충족, peak 리셋)"
+        },
+        {
+          "date": "2026-12-03",
+          "status": "excluded",
+          "note": "종가가 150일선 아래"
         }
       ],
-      "drawdownPct": -2.88,
-      "excludedAt": null,
-      "excludedReason": null,
-      "excludedAsOf": null
+      "drawdownPct": -12.1,
+      "excludedAt": "2026-12-03",
+      "excludedReason": "종가가 150일선 아래",
+      "excludedAsOf": "2026-12-02",
+      "firstExcludedAt": "2026-12-03"
     },
     {
       "ticker": "FEIM",
@@ -5734,7 +5740,7 @@
           "note": "재편입 (2팀 기준 재충족, peak 리셋)"
         }
       ],
-      "drawdownPct": -4.97,
+      "drawdownPct": -5.95,
       "excludedAt": null,
       "excludedAsOf": null,
       "firstExcludedAt": "2026-10-02",
@@ -5905,8 +5911,8 @@
       "sector": "Consumer Cyclical",
       "industry": "Apparel Retail",
       "added": "2026-08-12",
-      "lastPicked": "2026-12-02",
-      "pickCount": 52,
+      "lastPicked": "2026-12-03",
+      "pickCount": 53,
       "status": "active",
       "peak": 191.37,
       "peakDate": "2026-12-01",
@@ -5939,7 +5945,7 @@
           "note": "재편입 (2팀 기준 재충족, peak 리셋)"
         }
       ],
-      "drawdownPct": 0,
+      "drawdownPct": -2.23,
       "excludedAt": null,
       "excludedReason": null,
       "excludedAsOf": null,
@@ -6053,8 +6059,8 @@
       "sector": "Technology",
       "industry": "Software - Application",
       "added": "2026-08-14",
-      "lastPicked": "2026-12-02",
-      "pickCount": 30,
+      "lastPicked": "2026-12-03",
+      "pickCount": 31,
       "status": "active",
       "peak": 116.89,
       "peakDate": "2026-11-30",
@@ -6117,7 +6123,7 @@
           "note": "재편입 (2팀 기준 재충족, peak 리셋)"
         }
       ],
-      "drawdownPct": -3.23,
+      "drawdownPct": -0.2,
       "excludedAt": null,
       "excludedReason": null,
       "excludedAsOf": null,
@@ -6128,11 +6134,11 @@
       "sector": "Consumer Cyclical",
       "industry": "Furnishings, Fixtures & Appliances",
       "added": "2026-08-14",
-      "lastPicked": "2026-12-02",
-      "pickCount": 16,
+      "lastPicked": "2026-12-03",
+      "pickCount": 17,
       "status": "active",
-      "peak": 240.42,
-      "peakDate": "2026-12-01",
+      "peak": 256.05,
+      "peakDate": "2026-12-02",
       "addedReason": "RS 상위 1.26% · ADR 4.01% · 150일선 위",
       "manualHold": false,
       "history": [
@@ -6423,11 +6429,11 @@
       "sector": "Healthcare",
       "industry": "Biotechnology",
       "added": "2026-08-21",
-      "lastPicked": "2026-12-02",
-      "pickCount": 96,
+      "lastPicked": "2026-12-03",
+      "pickCount": 97,
       "status": "active",
-      "peak": 243.8,
-      "peakDate": "2026-11-30",
+      "peak": 252.67,
+      "peakDate": "2026-12-02",
       "addedReason": "RS 상위 0.04% · ADR 9.26% · 150일선 위",
       "manualHold": false,
       "history": [
@@ -6447,7 +6453,7 @@
           "note": "재편입 (2팀 기준 재충족, peak 리셋)"
         }
       ],
-      "drawdownPct": -2.16,
+      "drawdownPct": 0,
       "excludedAt": null,
       "excludedAsOf": null,
       "firstExcludedAt": "2026-11-21",
@@ -6477,7 +6483,7 @@
           "note": "신규 편입 (2팀 선정)"
         }
       ],
-      "drawdownPct": -2.64
+      "drawdownPct": -0.85
     },
     {
       "ticker": "NOW",
@@ -6608,7 +6614,7 @@
           "note": "재편입 (2팀 기준 재충족, peak 리셋)"
         }
       ],
-      "drawdownPct": -8.03,
+      "drawdownPct": -10.21,
       "excludedAt": null,
       "excludedAsOf": null,
       "firstExcludedAt": "2026-09-18",
@@ -6649,11 +6655,11 @@
       "sector": "Healthcare",
       "industry": "Drug Manufacturers - Specialty & Generic",
       "added": "2026-08-25",
-      "lastPicked": "2026-12-02",
-      "pickCount": 26,
+      "lastPicked": "2026-12-03",
+      "pickCount": 27,
       "status": "active",
-      "peak": 103.22,
-      "peakDate": "2026-11-27",
+      "peak": 104.55,
+      "peakDate": "2026-12-02",
       "addedReason": "RS 상위 1.49% · ADR 4.6% · 150일선 위",
       "manualHold": false,
       "history": [
@@ -6673,7 +6679,7 @@
           "note": "재편입 (2팀 기준 재충족, peak 리셋)"
         }
       ],
-      "drawdownPct": -2.24,
+      "drawdownPct": 0,
       "excludedAt": null,
       "excludedAsOf": null,
       "firstExcludedAt": "2026-10-02",
@@ -6714,11 +6720,11 @@
       "sector": "Healthcare",
       "industry": "Medical Devices",
       "added": "2026-08-26",
-      "lastPicked": "2026-12-02",
-      "pickCount": 35,
+      "lastPicked": "2026-12-03",
+      "pickCount": 36,
       "status": "active",
-      "peak": 265.37,
-      "peakDate": "2026-12-01",
+      "peak": 265.41,
+      "peakDate": "2026-12-02",
       "addedReason": "RS 상위 0.33% · ADR 4.27% · 150일선 위",
       "manualHold": false,
       "history": [
@@ -6807,11 +6813,11 @@
       "sector": "Healthcare",
       "industry": "Biotechnology",
       "added": "2026-08-26",
-      "lastPicked": "2026-12-02",
-      "pickCount": 22,
+      "lastPicked": "2026-12-03",
+      "pickCount": 23,
       "status": "active",
-      "peak": 175.53,
-      "peakDate": "2026-11-27",
+      "peak": 178.23,
+      "peakDate": "2026-12-02",
       "addedReason": "RS 상위 1.49% · ADR 4.13% · 150일선 위",
       "manualHold": false,
       "history": [
@@ -6831,7 +6837,7 @@
           "note": "재편입 (2팀 기준 재충족, peak 리셋)"
         }
       ],
-      "drawdownPct": -1,
+      "drawdownPct": 0,
       "excludedAt": null,
       "excludedAsOf": null,
       "firstExcludedAt": "2026-09-30",
@@ -7151,7 +7157,7 @@
           "note": "재편입 (2팀 기준 재충족, peak 리셋)"
         }
       ],
-      "drawdownPct": -4.02,
+      "drawdownPct": -5.36,
       "excludedAt": null,
       "excludedAsOf": null,
       "firstExcludedAt": "2026-09-14",
@@ -7366,7 +7372,7 @@
           "note": "재편입 (2팀 기준 재충족, peak 리셋)"
         }
       ],
-      "drawdownPct": -6.98,
+      "drawdownPct": -4.9,
       "excludedAt": null,
       "excludedAsOf": null,
       "firstExcludedAt": "2026-09-28",
@@ -7667,11 +7673,11 @@
       "sector": "Technology",
       "industry": "Software - Infrastructure",
       "added": "2026-09-15",
-      "lastPicked": "2026-12-02",
-      "pickCount": 38,
+      "lastPicked": "2026-12-03",
+      "pickCount": 39,
       "status": "active",
-      "peak": 260.46,
-      "peakDate": "2026-11-30",
+      "peak": 264.94,
+      "peakDate": "2026-12-02",
       "addedReason": "RS 상위 1.86% · ADR 5.23% · 150일선 위",
       "manualHold": false,
       "history": [
@@ -7691,7 +7697,7 @@
           "note": "재편입 (2팀 기준 재충족, peak 리셋)"
         }
       ],
-      "drawdownPct": -0.99,
+      "drawdownPct": 0,
       "excludedAt": null,
       "excludedAsOf": null,
       "firstExcludedAt": "2026-11-10",
@@ -7702,8 +7708,8 @@
       "sector": "Technology",
       "industry": "Information Technology Services",
       "added": "2026-09-16",
-      "lastPicked": "2026-12-02",
-      "pickCount": 47,
+      "lastPicked": "2026-12-03",
+      "pickCount": 48,
       "status": "active",
       "peak": 165.7,
       "peakDate": "2026-11-05",
@@ -7726,7 +7732,7 @@
           "note": "재편입 (2팀 기준 재충족, peak 리셋)"
         }
       ],
-      "drawdownPct": -1.59,
+      "drawdownPct": -0.09,
       "excludedAt": null,
       "excludedAsOf": null,
       "firstExcludedAt": "2026-09-28",
@@ -7791,7 +7797,7 @@
           "note": "재편입 (2팀 기준 재충족, peak 리셋)"
         }
       ],
-      "drawdownPct": -4.7,
+      "drawdownPct": -6.62,
       "excludedAt": null,
       "excludedAsOf": null,
       "firstExcludedAt": "2026-11-20",
@@ -8092,7 +8098,7 @@
       "sector": "Healthcare",
       "industry": "Diagnostics & Research",
       "added": "2026-09-28",
-      "lastPicked": "2026-12-02",
+      "lastPicked": "2026-12-03",
       "pickCount": 58,
       "status": "excluded",
       "peak": null,
@@ -8117,9 +8123,9 @@
       "firstExcludedAt": "2026-11-18",
       "excludedReason": "50일선 아래 3일 연속(2026-11-13 ~ 2026-11-17)",
       "reentryBlocked": {
-        "date": "2026-12-02",
-        "reason": "50일선 아래 12일 연속(2026-11-13 ~ 2026-12-01)",
-        "count": 14
+        "date": "2026-12-03",
+        "reason": "50일선 아래 13일 연속(2026-11-13 ~ 2026-12-02)",
+        "count": 15
       }
     },
     {
@@ -8301,7 +8307,7 @@
           "note": "재편입 (2팀 기준 재충족, peak 리셋)"
         }
       ],
-      "drawdownPct": 0,
+      "drawdownPct": -0.76,
       "excludedAt": null,
       "excludedAsOf": null,
       "firstExcludedAt": "2026-10-20",
@@ -8312,7 +8318,7 @@
       "sector": "Industrials",
       "industry": "Marine Shipping",
       "added": "2026-10-01",
-      "lastPicked": "2026-12-02",
+      "lastPicked": "2026-12-03",
       "pickCount": 48,
       "status": "excluded",
       "peak": null,
@@ -8347,9 +8353,9 @@
       "firstExcludedAt": "2026-11-10",
       "excludedReason": "50일선 아래 3일 연속(2026-11-16 ~ 2026-11-18)",
       "reentryBlocked": {
-        "date": "2026-12-02",
-        "reason": "50일선 아래 11일 연속(2026-11-16 ~ 2026-12-01)",
-        "count": 14
+        "date": "2026-12-03",
+        "reason": "50일선 아래 12일 연속(2026-11-16 ~ 2026-12-02)",
+        "count": 15
       }
     },
     {
@@ -8791,7 +8797,7 @@
           "note": "재편입 (2팀 기준 재충족, peak 리셋)"
         }
       ],
-      "drawdownPct": -3.37,
+      "drawdownPct": -1.61,
       "excludedAt": null,
       "excludedAsOf": null,
       "firstExcludedAt": "2026-11-21",
@@ -8821,7 +8827,7 @@
           "note": "신규 편입 (2팀 선정)"
         }
       ],
-      "drawdownPct": -2.5
+      "drawdownPct": -2.83
     },
     {
       "ticker": "TTAN",
@@ -8887,7 +8893,7 @@
           "note": "신규 편입 (2팀 선정)"
         }
       ],
-      "drawdownPct": -14.14
+      "drawdownPct": -11.21
     },
     {
       "ticker": "SHOP",
@@ -8938,7 +8944,7 @@
           "note": "신규 편입 (2팀 선정)"
         }
       ],
-      "drawdownPct": -12.82
+      "drawdownPct": -13.23
     },
     {
       "ticker": "RVTY",
@@ -9005,11 +9011,11 @@
       "sector": "Healthcare",
       "industry": "Biotechnology",
       "added": "2026-10-13",
-      "lastPicked": "2026-12-02",
-      "pickCount": 52,
+      "lastPicked": "2026-12-03",
+      "pickCount": 53,
       "status": "active",
-      "peak": 119.63,
-      "peakDate": "2026-12-01",
+      "peak": 120.38,
+      "peakDate": "2026-12-02",
       "addedReason": "RS 상위 0.14% · ADR 10.25% · 150일선 위",
       "manualHold": false,
       "history": [
@@ -9026,7 +9032,7 @@
       "sector": "Healthcare",
       "industry": "Medical Devices",
       "added": "2026-10-13",
-      "lastPicked": "2026-12-02",
+      "lastPicked": "2026-12-03",
       "pickCount": 23,
       "status": "excluded",
       "peak": null,
@@ -9071,9 +9077,9 @@
       "firstExcludedAt": "2026-10-21",
       "excludedReason": "50일선 아래 3일 연속(2026-10-30 ~ 2026-11-03)",
       "reentryBlocked": {
-        "date": "2026-12-02",
-        "reason": "50일선 아래 22일 연속(2026-10-30 ~ 2026-12-01)",
-        "count": 29
+        "date": "2026-12-03",
+        "reason": "50일선 아래 23일 연속(2026-10-30 ~ 2026-12-02)",
+        "count": 30
       }
     },
     {
@@ -9081,7 +9087,7 @@
       "sector": "Technology",
       "industry": "Software - Application",
       "added": "2026-10-13",
-      "lastPicked": "2026-12-02",
+      "lastPicked": "2026-12-03",
       "pickCount": 20,
       "status": "excluded",
       "peak": null,
@@ -9106,9 +9112,9 @@
       "firstExcludedAt": "2026-11-10",
       "excludedReason": "50일선 아래 3일 연속(2026-11-05 ~ 2026-11-09)",
       "reentryBlocked": {
-        "date": "2026-12-02",
-        "reason": "50일선 아래 18일 연속(2026-11-05 ~ 2026-12-01)",
-        "count": 12
+        "date": "2026-12-03",
+        "reason": "50일선 아래 19일 연속(2026-11-05 ~ 2026-12-02)",
+        "count": 13
       }
     },
     {
@@ -9391,8 +9397,8 @@
       "sector": "Healthcare",
       "industry": "Diagnostics & Research",
       "added": "2026-10-22",
-      "lastPicked": "2026-12-02",
-      "pickCount": 42,
+      "lastPicked": "2026-12-03",
+      "pickCount": 43,
       "status": "active",
       "peak": 376.1,
       "peakDate": "2026-10-29",
@@ -9405,7 +9411,7 @@
           "note": "신규 편입 (2팀 선정)"
         }
       ],
-      "drawdownPct": -8.32
+      "drawdownPct": -3.6
     },
     {
       "ticker": "UTHR",
@@ -9486,7 +9492,7 @@
           "note": "신규 편입 (2팀 선정)"
         }
       ],
-      "drawdownPct": -3.6
+      "drawdownPct": -2.29
     },
     {
       "ticker": "WK",
@@ -9523,8 +9529,8 @@
       "sector": "Consumer Cyclical",
       "industry": "Restaurants",
       "added": "2026-10-29",
-      "lastPicked": "2026-12-02",
-      "pickCount": 35,
+      "lastPicked": "2026-12-03",
+      "pickCount": 36,
       "status": "active",
       "peak": 176.98,
       "peakDate": "2026-11-09",
@@ -9537,7 +9543,7 @@
           "note": "신규 편입 (2팀 선정)"
         }
       ],
-      "drawdownPct": -10.05
+      "drawdownPct": -7
     },
     {
       "ticker": "PDS",
@@ -9588,7 +9594,7 @@
           "note": "신규 편입 (2팀 선정)"
         }
       ],
-      "drawdownPct": -5.01
+      "drawdownPct": -1.85
     },
     {
       "ticker": "RH",
@@ -9639,15 +9645,15 @@
           "note": "신규 편입 (2팀 선정)"
         }
       ],
-      "drawdownPct": -3.43
+      "drawdownPct": -3.86
     },
     {
       "ticker": "RHLD",
       "sector": "Industrials",
       "industry": "Specialty Business Services",
       "added": "2026-11-07",
-      "lastPicked": "2026-12-02",
-      "pickCount": 16,
+      "lastPicked": "2026-12-03",
+      "pickCount": 17,
       "status": "active",
       "peak": 163.85,
       "peakDate": "2026-11-09",
@@ -9660,7 +9666,7 @@
           "note": "신규 편입 (2팀 선정)"
         }
       ],
-      "drawdownPct": -4.36
+      "drawdownPct": -5.71
     },
     {
       "ticker": "MHK",
@@ -9681,7 +9687,7 @@
           "note": "신규 편입 (2팀 선정)"
         }
       ],
-      "drawdownPct": -5.65
+      "drawdownPct": -5.84
     },
     {
       "ticker": "EL",
@@ -9691,8 +9697,8 @@
       "lastPicked": "2026-11-12",
       "pickCount": 6,
       "status": "active",
-      "peak": 116.46,
-      "peakDate": "2026-12-01",
+      "peak": 117.72,
+      "peakDate": "2026-12-02",
       "addedReason": "RS 상위 1.94% · ADR 4.21% · 150일선 위",
       "manualHold": false,
       "history": [
@@ -9709,8 +9715,8 @@
       "sector": "Communication Services",
       "industry": "Advertising Agencies",
       "added": "2026-11-10",
-      "lastPicked": "2026-12-02",
-      "pickCount": 13,
+      "lastPicked": "2026-12-03",
+      "pickCount": 14,
       "status": "active",
       "peak": 427.82,
       "peakDate": "2026-12-01",
@@ -9753,7 +9759,7 @@
           "note": "재편입 (2팀 기준 재충족, peak 리셋)"
         }
       ],
-      "drawdownPct": 0,
+      "drawdownPct": -1.27,
       "excludedAt": null,
       "excludedAsOf": null,
       "firstExcludedAt": "2026-11-11",
@@ -9794,11 +9800,11 @@
       "sector": "Healthcare",
       "industry": "Biotechnology",
       "added": "2026-11-10",
-      "lastPicked": "2026-12-02",
-      "pickCount": 15,
+      "lastPicked": "2026-12-03",
+      "pickCount": 16,
       "status": "active",
-      "peak": 389.36,
-      "peakDate": "2026-12-01",
+      "peak": 401.71,
+      "peakDate": "2026-12-02",
       "addedReason": "RS 상위 1.31% · ADR 5.83% · 150일선 위",
       "manualHold": false,
       "history": [
@@ -9829,8 +9835,8 @@
       "sector": "Industrials",
       "industry": "Airlines",
       "added": "2026-11-10",
-      "lastPicked": "2026-12-02",
-      "pickCount": 24,
+      "lastPicked": "2026-12-03",
+      "pickCount": 25,
       "status": "active",
       "peak": 97.35,
       "peakDate": "2026-11-23",
@@ -9843,15 +9849,15 @@
           "note": "신규 편입 (2팀 선정)"
         }
       ],
-      "drawdownPct": -0.97
+      "drawdownPct": -0.85
     },
     {
       "ticker": "RYTM",
       "sector": "Healthcare",
       "industry": "Biotechnology",
       "added": "2026-11-11",
-      "lastPicked": "2026-12-02",
-      "pickCount": 22,
+      "lastPicked": "2026-12-03",
+      "pickCount": 23,
       "status": "active",
       "peak": 120.23,
       "peakDate": "2026-11-27",
@@ -9864,7 +9870,7 @@
           "note": "신규 편입 (2팀 선정)"
         }
       ],
-      "drawdownPct": -0.97
+      "drawdownPct": -0.22
     },
     {
       "ticker": "TRNS",
@@ -9885,15 +9891,15 @@
           "note": "신규 편입 (2팀 선정)"
         }
       ],
-      "drawdownPct": 0
+      "drawdownPct": -1.74
     },
     {
       "ticker": "TMDX",
       "sector": "Healthcare",
       "industry": "Medical Devices",
       "added": "2026-11-14",
-      "lastPicked": "2026-12-02",
-      "pickCount": 20,
+      "lastPicked": "2026-12-03",
+      "pickCount": 21,
       "status": "active",
       "peak": 96.66,
       "peakDate": "2026-12-01",
@@ -9906,15 +9912,15 @@
           "note": "신규 편입 (2팀 선정)"
         }
       ],
-      "drawdownPct": 0
+      "drawdownPct": -0.26
     },
     {
       "ticker": "INSM",
       "sector": "Healthcare",
       "industry": "Biotechnology",
       "added": "2026-11-18",
-      "lastPicked": "2026-12-02",
-      "pickCount": 16,
+      "lastPicked": "2026-12-03",
+      "pickCount": 17,
       "status": "active",
       "peak": 170.89,
       "peakDate": "2026-12-01",
@@ -9927,15 +9933,15 @@
           "note": "신규 편입 (2팀 선정)"
         }
       ],
-      "drawdownPct": 0
+      "drawdownPct": -0.17
     },
     {
       "ticker": "CHTR",
       "sector": "Communication Services",
       "industry": "Telecom Services",
       "added": "2026-11-19",
-      "lastPicked": "2026-12-02",
-      "pickCount": 8,
+      "lastPicked": "2026-12-03",
+      "pickCount": 9,
       "status": "active",
       "peak": 153.87,
       "peakDate": "2026-11-27",
@@ -9958,7 +9964,7 @@
           "note": "재편입 (2팀 기준 재충족, peak 리셋)"
         }
       ],
-      "drawdownPct": -4.56,
+      "drawdownPct": -1.02,
       "excludedAt": null,
       "excludedAsOf": null,
       "firstExcludedAt": "2026-11-20",
@@ -9983,7 +9989,7 @@
           "note": "신규 편입 (2팀 선정)"
         }
       ],
-      "drawdownPct": -3.34
+      "drawdownPct": -2.7
     },
     {
       "ticker": "IBP",
@@ -10034,7 +10040,7 @@
           "note": "신규 편입 (2팀 선정)"
         }
       ],
-      "drawdownPct": -0.68
+      "drawdownPct": -1.95
     },
     {
       "ticker": "DLTR",
@@ -10055,7 +10061,7 @@
           "note": "신규 편입 (2팀 선정)"
         }
       ],
-      "drawdownPct": -6.32
+      "drawdownPct": -2.97
     },
     {
       "ticker": "SKY",
@@ -10076,7 +10082,7 @@
           "note": "신규 편입 (2팀 선정)"
         }
       ],
-      "drawdownPct": -1.43
+      "drawdownPct": -2.3
     },
     {
       "ticker": "BCO",
@@ -10097,18 +10103,18 @@
           "note": "신규 편입 (2팀 선정)"
         }
       ],
-      "drawdownPct": -1.4
+      "drawdownPct": -0.61
     },
     {
       "ticker": "CAR",
       "sector": "Industrials",
       "industry": "Rental & Leasing Services",
       "added": "2026-11-28",
-      "lastPicked": "2026-12-02",
-      "pickCount": 5,
+      "lastPicked": "2026-12-03",
+      "pickCount": 6,
       "status": "active",
-      "peak": 142.74,
-      "peakDate": "2026-12-01",
+      "peak": 143.96,
+      "peakDate": "2026-12-02",
       "addedReason": "RS 상위 0.5% · ADR 6.4% · 150일선 위",
       "manualHold": false,
       "history": [
@@ -10139,8 +10145,8 @@
       "sector": "Healthcare",
       "industry": "Biotechnology",
       "added": "2026-12-01",
-      "lastPicked": "2026-12-02",
-      "pickCount": 2,
+      "lastPicked": "2026-12-03",
+      "pickCount": 3,
       "status": "active",
       "peak": 265,
       "peakDate": "2026-12-01",
@@ -10153,7 +10159,7 @@
           "note": "신규 편입 (2팀 선정)"
         }
       ],
-      "drawdownPct": 0
+      "drawdownPct": -8.69
     },
     {
       "ticker": "SPHR",
@@ -10162,7 +10168,7 @@
       "added": "2026-12-01",
       "lastPicked": "2026-12-02",
       "pickCount": 2,
-      "status": "active",
+      "status": "excluded",
       "peak": 138.3,
       "peakDate": "2026-12-01",
       "addedReason": "RS 상위 1.4% · ADR 6.18% · 150일선 위",
@@ -10172,9 +10178,18 @@
           "date": "2026-12-01",
           "status": "active",
           "note": "신규 편입 (2팀 선정)"
+        },
+        {
+          "date": "2026-12-03",
+          "status": "excluded",
+          "note": "종가가 150일선 아래"
         }
       ],
-      "drawdownPct": 0
+      "drawdownPct": -0.65,
+      "excludedAt": "2026-12-03",
+      "excludedAsOf": "2026-12-02",
+      "firstExcludedAt": "2026-12-03",
+      "excludedReason": "종가가 150일선 아래"
     },
     {
       "ticker": "TTWO",
@@ -10195,15 +10210,15 @@
           "note": "신규 편입 (2팀 선정)"
         }
       ],
-      "drawdownPct": 0
+      "drawdownPct": -0.2
     },
     {
       "ticker": "UI",
       "sector": "Technology",
       "industry": "Communication Equipment",
       "added": "2026-12-02",
-      "lastPicked": "2026-12-02",
-      "pickCount": 1,
+      "lastPicked": "2026-12-03",
+      "pickCount": 2,
       "status": "active",
       "peak": 721.14,
       "peakDate": "2026-12-01",
@@ -10212,6 +10227,27 @@
       "history": [
         {
           "date": "2026-12-02",
+          "status": "active",
+          "note": "신규 편입 (2팀 선정)"
+        }
+      ],
+      "drawdownPct": -0.42
+    },
+    {
+      "ticker": "PNRG",
+      "sector": "Energy",
+      "industry": "Oil & Gas E&P",
+      "added": "2026-12-03",
+      "lastPicked": "2026-12-03",
+      "pickCount": 1,
+      "status": "active",
+      "peak": 248.75,
+      "peakDate": "2026-12-02",
+      "addedReason": "RS 상위 1.94% · ADR 5.06% · 150일선 위",
+      "manualHold": false,
+      "history": [
+        {
+          "date": "2026-12-03",
           "status": "active",
           "note": "신규 편입 (2팀 선정)"
         }
