@@ -1,5 +1,5 @@
 window.HOLDINGS_DATA = {
-  "updated": "2026-12-02T13:00:09.491Z",
+  "updated": "2026-12-02T22:10:09.959Z",
   "source": "trades.json",
   "sourceUrl": "https://305rhfueo-ui.github.io/trading-journal/",
   "holdings": [
@@ -7,6 +7,21 @@ window.HOLDINGS_DATA = {
       "ticker": "PLTR",
       "side": "long",
       "items": [
+        {
+          "type": "news",
+          "title": "Palantir Stock Nearly Flat Over a Year: Is PLTR Worth Buying Now?",
+          "url": "https://www.nasdaq.com/articles/palantir-stock-nearly-flat-over-year-pltr-worth-buying-now",
+          "date": "2026-12-02",
+          "publisher": "Zacks",
+          "ko": "팔란티어 주가가 1년째 제자리, 매수 적절성 논쟁",
+          "tone": "neutral",
+          "isNew": true,
+          "headline": "팔란티어 주가가 1년째 제자리, 매수 적절성 논쟁",
+          "easy": "기사 제목은 팔란티어(PLTR) 주가가 1년간 거의 변동이 없었다고 전한다. 요약에 따르면 AI 도입 가속, 상업 부문 확대, 강한 현금 창출이 성장을 뒷받침한다. 다만 높은 밸류에이션 때문에 신중할 필요가 있다고 평가한다. 본문은 제공되지 않아 세부 내용은 기사에 안 나왔다.",
+          "whyMatters": "가격이 올라야 이익인 보유자에게는 사업 성장 요인과 높은 밸류에이션 부담이 함께 언급된 중립적 소식이다. 1년간 주가가 정체됐다는 점은 확인할 만하다.",
+          "quote": null,
+          "read": false
+        },
         {
           "type": "news",
           "title": "Why Palantir Stock Just Popped",
@@ -128,51 +143,6 @@ window.HOLDINGS_DATA = {
           "read": false
         },
         {
-          "type": "news",
-          "title": "Prediction: Palantir and Nvidia Will Be Worth This Much by Year-end 2027 (Hint: Only 1 Is a Buy)",
-          "url": "https://www.nasdaq.com/articles/prediction-palantir-and-nvidia-will-be-worth-much-year-end-2027-hint-only-1-buy",
-          "date": "2026-11-28",
-          "publisher": "The Motley Fool",
-          "ko": "팔란티어와 엔비디아의 2027년 말 가치를 전망한 기사다",
-          "tone": "neutral",
-          "isNew": false,
-          "headline": "팔란티어와 엔비디아의 2027년 말 가치를 전망한 기사다",
-          "easy": "팔란티어와 엔비디아가 AI 하드웨어·소프트웨어 수요 증가로 안정적으로 성장하고 있다는 내용으로 시작한다. 제목은 2027년 말 가치를 예측하며 둘 중 하나만 매수할 만하다고 암시한다. 어느 쪽인지와 구체적 수치는 본문을 읽지 못해 알 수 없다.",
-          "whyMatters": "개별 필자의 전망 기사라 팔란티어에 유리한지 불리한지는 이 요약만으로 판단하기 어렵다.",
-          "quote": null,
-          "read": false
-        },
-        {
-          "type": "news",
-          "title": "Why Palantir Popped on Friday",
-          "url": "https://www.nasdaq.com/articles/why-palantir-popped-friday",
-          "date": "2026-11-27",
-          "publisher": "The Motley Fool",
-          "ko": "팔란티어, 폴란드 국방부와 3억 달러 AI 계약",
-          "tone": "good",
-          "isNew": false,
-          "headline": "팔란티어, 폴란드 국방부와 3억 달러 AI 계약",
-          "easy": "팔란티어가 폴란드 국방부와 3억 달러 규모의 AI 국방 계약을 체결했다는 소식에 금요일 주가가 올랐다. 기사 본문은 확인하지 못해 계약의 세부 내용이나 기간, 주가 상승폭은 알 수 없다. 해외 정부 대상 국방 AI 매출이 늘 수 있다는 기대가 반영된 것으로 보인다.",
-          "whyMatters": "주가가 올라야 이익인 보유 포지션에는 유리한 소식이다. 다만 본문이 없어 계약의 실제 매출 기여 시점과 규모는 확인되지 않았다.",
-          "quote": null,
-          "read": false
-        },
-        {
-          "type": "news",
-          "title": "A Palantir Co-Founder Bought $122 Million of the Stock on Nov. 20. Here's What I Think of Palantir Stock Now.",
-          "url": "https://www.nasdaq.com/articles/palantir-co-founder-bought-122-million-stock-nov-20-heres-what-i-think-palantir-stock-now",
-          "date": "2026-11-27",
-          "publisher": "The Motley Fool",
-          "ko": "팔란티어 공동창업자 틸, 1.22억 달러어치 주식 매수",
-          "tone": "good",
-          "isNew": false,
-          "headline": "팔란티어 공동창업자 틸, 1.22억 달러어치 주식 매수",
-          "easy": "팔란티어 공동창업자 피터 틸이 11월 20일 1억 2,200만 달러어치 주식을 샀다. 기사에 따르면 8월에 세워둔 거래 계획에 따른 매수이며, 당시 주가는 175달러 근처였다. 본문은 확인하지 못해 제목과 요약 범위만 정리했다.",
-          "whyMatters": "내부자 매수는 참고 신호가 될 수 있지만, 미리 짜 둔 거래 계획에 따른 것이라 시점 판단의 근거로는 제한적이다. 보유자라면 이 점을 감안해 볼 만하다.",
-          "quote": null,
-          "read": false
-        },
-        {
           "type": "report",
           "title": "[팔란티어 테크 (NAS:PLTR)] AI 도입을 실적으로 증명",
           "url": "https://rreport.einfomax.co.kr/report/eqmzimgzlgkgeglgcgxegcg.pdf",
@@ -186,6 +156,21 @@ window.HOLDINGS_DATA = {
           "whyMatters": "보유 중이라면 실적과 가이던스가 기대를 웃돈 소식이라 우호적이다. 다만 주가 반응은 기대치 수준 등 다른 요인에 따라 달라질 수 있고, 기사에는 주가 전망이 나와 있지 않다.",
           "quote": null,
           "read": false
+        },
+        {
+          "type": "cnbc",
+          "title": "Trump bought Nvidia, Palantir, SpaceX as federal deals, White House ties grew",
+          "url": "https://www.cnbc.com/2026/11/19/trump-nvidia-spacex-palantir-stock-trades-september.html",
+          "date": "2026-11-19",
+          "publisher": "CNBC",
+          "ko": "트럼프 계좌, 팔란티어 계약 직전 주식 매수 공시",
+          "tone": "neutral",
+          "isNew": false,
+          "headline": "트럼프 계좌, 팔란티어 계약 직전 주식 매수 공시",
+          "easy": "백악관은 독립 운용역이 모든 결정을 내리며 대통령이나 가족은 관여하지 않는다고 밝혔고, 트럼프가 거래를 지시했다는 증거는 없다고 기사는 전한다.",
+          "whyMatters": "팔란티어가 연방 정부 계약에 크게 기대는 회사라는 점과, 이해충돌 논란이 정치적 주목을 받을 수 있다는 점이 드러난 기사다. 다만 기사는 위법 증거가 없다고 밝히며, 매수 금액도 소액 범위다.",
+          "quote": "There is no evidence Trump directed the transactions or that his managers knew government decisions in advance.",
+          "read": true
         }
       ]
     }
