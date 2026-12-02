@@ -1720,15 +1720,12 @@ window.TEAM6_DATA = {
     },
     "slipPct": 0.2,
     "open": 0,
-    "totalPct": -1.04,
-    "openPct": 0,
-    "observing": true,
-    "minSample": 30
+    "totalPct": -1.04
   },
   "health": {
-    "at": "2026-12-01T21:00:20.064Z",
-    "atKst": "2026-12-02 06:00 KST",
-    "atEt": "2026-12-01 1600",
+    "at": "2026-12-02T21:00:20.066Z",
+    "atKst": "2026-12-03 06:00 KST",
+    "atEt": "2026-12-02 1600",
     "phase": "post",
     "source": "kis",
     "status": "정상",
