@@ -1,6 +1,28 @@
 window.HISTORY_DATA = {
   "runs": [
     {
+      "date": "2026-12-04",
+      "qqq": "red",
+      "finraYoY": 22.4,
+      "picks": 34,
+      "breakouts": 20,
+      "chartCheck": 13,
+      "plansWatch": 0,
+      "droppedToday": 2,
+      "reentryBlocked": 4,
+      "barsNotice": null,
+      "crossCounts": {
+        "persistent": 3,
+        "newEntrants": 9,
+        "midTerm": 9,
+        "fading": 11,
+        "other": 2,
+        "total": 34
+      },
+      "siteCondition": "N/A",
+      "theme": "Biotechnology 5종목(14.7%) · Software - Infrastructure 5종목(14.7%) · Medical Devices 3종목(8.8%)"
+    },
+    {
       "date": "2026-12-03",
       "qqq": "red",
       "finraYoY": 22.4,
