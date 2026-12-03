@@ -1,734 +1,792 @@
 window.MOVERS_DATA = {
-  "updated": "2026-12-02T15:33:10.969Z",
-  "basis": "12/02 10:30 ET 기준",
+  "updated": "2026-12-03T15:33:24.847Z",
+  "basis": "12/03 10:30 ET 기준",
   "exact": true,
-  "amtMinK": 10000,
+  "amtMinK": 100000,
   "themes": [
     {
-      "name": "3분기 실적 호조·연간 전망 상향",
-      "why": "깃랩과 박스 모두 회계 3분기 실적이 예상을 웃돌았고 연간 전망을 올렸다.",
+      "name": "NSA 경고·양자암호 전환 촉구",
+      "why": "NSA가 AI 발전이 암호 보안에 영향을 줄 수 있다고 경고하고 빅테크가 포스트퀀텀 암호 전환을 촉구하는 공동 성명을 내면서 사이버보안주가 프리마켓에서 6~10% 올랐다.",
       "members": [
         {
-          "ticker": "GTLB",
-          "n": 6
+          "ticker": "PANW",
+          "n": 1
         },
         {
-          "ticker": "BOX",
-          "n": 2
+          "ticker": "CRWD",
+          "n": 0
+        },
+        {
+          "ticker": "NET",
+          "n": 1
         }
       ]
     }
   ],
   "groups": [
     {
-      "industry": "Biotechnology",
-      "ko": "바이오테크",
+      "industry": "Software - Infrastructure",
+      "ko": "인프라 소프트웨어",
       "tickers": [
-        "MRNA",
-        "ARGX"
+        "PANW",
+        "CRWD",
+        "NET",
+        "ZS"
+      ]
+    },
+    {
+      "industry": "Computer Hardware",
+      "ko": "컴퓨터 하드웨어",
+      "tickers": [
+        "SNDK",
+        "DELL"
+      ]
+    },
+    {
+      "industry": "Semiconductors",
+      "ko": "반도체",
+      "tickers": [
+        "MRVL",
+        "SKHY"
+      ]
+    },
+    {
+      "industry": "Communication Equipment",
+      "ko": "통신장비",
+      "tickers": [
+        "CSCO",
+        "LITE"
       ]
     }
   ],
   "items": [
     {
-      "ticker": "MRNA",
-      "nameKo": "모더나",
-      "nameEn": "MODERNA INC",
-      "ratePct": 7.85,
-      "price": 257.245,
-      "amountUsd": 594413706,
-      "industry": "Biotechnology",
-      "industryKo": "바이오테크",
+      "ticker": "ANT",
+      "nameKo": "앤트로픽",
+      "nameEn": "ANTHROPIC PBC",
+      "ratePct": 6.56,
+      "price": 119.11,
+      "amountUsd": 4751128406,
+      "industry": null,
+      "industryKo": null,
+      "story": {
+        "headline": "IPO 후 고점 $115 재도전, 옵션 시장도 추가 상승에 베팅",
+        "detail": "앤트로픽 주가가 상장 직후 고점인 $115 부근으로 돌아오고 있다. 가장 큰 거래는 행사가 $70 콜옵션(오를 때 이익) 11,500계약, 약 $43 million 규모 매수로 만기 3월 19일까지 $107를 넘어야 손익분기다. 지난주 저점 $74 아래에서 사흘 연속 올라 총 36% 반등했다. 다만 풋(하락 베팅)과 콜 거래량이 거의 반반이어서 낙관 일색은 아니다.",
+        "quote": "Anthropic slipped below $74 at its low last week and is now up three days in a row for a total 36% rally.",
+        "quoteFrom": 0,
+        "others": [],
+        "refs": [
+          0,
+          1
+        ]
+      },
+      "news": [
+        {
+          "title": "Anthropic shares are returning to their IPO highs. Traders are betting on even bigger gains",
+          "url": "https://www.cnbc.com/2026/12/01/anthropic-stock-options-traders.html",
+          "date": "2026-12-01",
+          "publisher": "CNBC"
+        },
+        {
+          "title": "Jim Cramer says Anthropic's stock rebound 'changes everything' for the market",
+          "url": "https://www.cnbc.com/2026/11/30/jim-cramer-anthropic-stock-rebound-ai-market.html",
+          "date": "2026-11-30",
+          "publisher": "CNBC"
+        }
+      ]
+    },
+    {
+      "ticker": "SNDK",
+      "nameKo": "샌디스크",
+      "nameEn": "SANDISK CORP",
+      "ratePct": 9.43,
+      "price": 98.5649,
+      "amountUsd": 3478411404,
+      "industry": "Computer Hardware",
+      "industryKo": "컴퓨터 하드웨어",
       "story": {
         "headline": "",
         "detail": "기사로는 이유를 찾지 못했다",
         "quote": "",
         "quoteFrom": -1,
-        "others": [
-          {
-            "n": 4,
-            "line": "Jefferies가 모더나 목표주가를 215달러에서 200달러로 조정했다."
-          },
-          {
-            "n": 7,
-            "line": "골드만삭스가 모더나의 675% 상승 흐름에 강한 신호를 보냈다는 기사."
-          }
-        ],
+        "others": [],
         "refs": []
       },
       "news": [
         {
-          "title": "T. ROWE PRICE EXPLORES WHAT INVESTORS CAN LEARN FROM MODERNA CEO'S LONG-TERM BET ON MRNA AND THE NEXT FRONTIER IN CANCER TREATMENT",
-          "url": "https://finance.yahoo.com/healthcare/articles/t-rowe-price-explores-investors-143000095.html",
-          "date": "2026-12-02",
-          "publisher": "PR Newswire"
-        },
-        {
-          "title": "Premji Invest Announces $1.5 Billion Fund V to Help Build the Next Generation of Technology Leaders",
-          "url": "https://finance.yahoo.com/technology/articles/premji-invest-announces-1-5-140000553.html",
-          "date": "2026-12-02",
-          "publisher": "Business Wire"
-        },
-        {
-          "title": "Moderna Stock Rose Again. What's Going On?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/moderna-stock-rose-again-whats-191726844.html",
-          "date": "2026-12-01",
-          "publisher": "Trefis"
-        },
-        {
-          "title": "What Would You Have Needed To See In Moderna?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/needed-see-moderna-182250427.html",
-          "date": "2026-12-01",
-          "publisher": "Trefis"
-        },
-        {
-          "title": "Jefferies Adjusts Price Target on Moderna to $200 From $215",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/jefferies-adjusts-price-target-moderna-112428441.html",
-          "date": "2026-12-01",
-          "publisher": "MT Newswires"
-        },
-        {
-          "title": "Moderna Stock Is Up More Than 700% in 12 Months. Where Will It Be in 5 Years?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/moderna-stock-more-700-12-092202147.html",
-          "date": "2026-12-01",
-          "publisher": "Motley Fool"
-        },
-        {
-          "title": "Can Moderna Build a Diversified Oncology Business Beyond Intismeran?",
-          "url": "https://finance.yahoo.com/healthcare/articles/moderna-build-diversified-oncology-business-165300650.html",
-          "date": "2026-11-30",
-          "publisher": "Zacks"
-        },
-        {
-          "title": "Goldman Sachs sends a strong signal on Moderna's 675% run",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/goldman-sachs-sends-strong-signal-190300457.html",
-          "date": "2026-11-29",
-          "publisher": "TheStreet"
-        }
-      ]
-    },
-    {
-      "ticker": "ARGX",
-      "nameKo": "아제닉스(ADR)",
-      "nameEn": "ARGENX SE SPON ADR EACH REP 1 ORD SHS",
-      "ratePct": 17.27,
-      "price": 1157.18,
-      "amountUsd": 360365524,
-      "industry": "Biotechnology",
-      "industryKo": "바이오테크",
-      "story": {
-        "headline": "엠파시프루바트 3상 성공, 신경질환 두 번째 약 기대",
-        "detail": "아르젠엑스가 다발성 운동신경병증(MMN) 성인 환자 대상 3상(EMPASSION)에서 신약 후보 엠파시프루바트가 정맥 면역글로불린(IVIg) 대비 비열등성을 보이는 긍정적 결과를 발표했다. 주가는 장 시작 전 13% 오른 뒤 17% 급등하며 사상 최고가를 노리는 흐름이다. 이 결과로 엠파시프루바트가 회사의 두 번째 의약품이 될 길이 열렸다는 평가다. 다만 이번 상승은 임상 결과 한 건에 크게 기대고 있어 이후 허가 과정과 상업화 성과를 지켜봐야 한다.",
-        "quote": "Key Takeawaysargenx shares jumped 17% after empasiprubart beat IVIg in a Phase 3 trial in multifocal motor neuropathy (MMN).",
-        "quoteFrom": 1,
-        "others": [
-          {
-            "n": 6,
-            "line": "신경근육질환 연구가 주요 목표를 달성하며 주가가 사상 최고가를 기록했다."
-          },
-          {
-            "n": 4,
-            "line": "MMN 치료제 가능성으로 두 번째 신약 출시를 노린다는 기사."
-          }
-        ],
-        "refs": [
-          0,
-          1,
-          5
-        ]
-      },
-      "news": [
-        {
-          "title": "Argenx's(ARGX) Empasiprubart Shows Non-Inferiority To IVIg In Phase 3 MMN Trial; Shares Rise",
-          "url": "https://www.nasdaq.com/articles/argenxsargx-empasiprubart-shows-non-inferiority-ivig-phase-3-mmn-trial-shares-rise",
-          "date": "2026-12-02",
-          "publisher": "RTTNews"
-        },
-        {
-          "title": "argenx Soars 17% on Positive Phase 3 Nerve Disease Trial Results: “Truly Transformational”",
-          "url": "https://finance.yahoo.com/healthcare/articles/argenx-soars-17-positive-phase-143924418.html",
-          "date": "2026-12-02",
+          "title": "Sandisk Sells Only NAND. Micron Leans on HBM. So Why Do the Two Stocks Trade in Lockstep?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/sandisk-sells-only-nand-micron-150613628.html",
+          "date": "2026-12-03",
           "publisher": "TIKR"
         },
         {
-          "title": "Argenx Blasts Higher, Eyeing A Record High. Its Next Big Act Is Here.",
-          "url": "https://finance.yahoo.com/m/882245a9-3786-39f9-8d17-199983ddb843/argenx-blasts-higher%2C-eyeing.html",
-          "date": "2026-12-02",
-          "publisher": "Investor's Business Daily"
+          "title": "Micron Could Be Sitting on One of the Biggest Opportunities in the AI Revolution",
+          "url": "https://finance.yahoo.com/technology/ai/articles/micron-could-sitting-one-biggest-150428997.html",
+          "date": "2026-12-03",
+          "publisher": "24/7 Wall St."
         },
         {
-          "title": "Sector Update: Healthcare",
-          "url": "https://finance.yahoo.com/healthcare/articles/sector-healthcare-135933472.html",
+          "title": "Sandisk has fallen hard. Here's why I'm betting on a bounce",
+          "url": "https://www.cnbc.com/2026/12/02/sandisk-has-fallen-hard-heres-why-im-betting-on-a-bounce.html",
           "date": "2026-12-02",
-          "publisher": "MT Newswires"
-        },
-        {
-          "title": "ARGX Stock On Track To Hit Record High – Argenx Eyes Second Drug Launch After Multifocal Motor Neuropathy Treatment Shows Promise",
-          "url": "https://finance.yahoo.com/healthcare/articles/argx-stock-track-hit-record-104059302.html",
-          "date": "2026-12-02",
-          "publisher": "Stocktwits"
-        },
-        {
-          "title": "Argenx's Multifocal Motor Neuropathy Therapy Meets Primary Endpoint in Late-Stage Trial; Shares Rise 13% Premarket",
-          "url": "https://finance.yahoo.com/healthcare/articles/argenx-apos-multifocal-motor-neuropathy-091234089.html",
-          "date": "2026-12-02",
-          "publisher": "MT Newswires"
-        },
-        {
-          "title": "Argenx hits record high after study meets main goal in neuromuscular disease",
-          "url": "https://finance.yahoo.com/healthcare/articles/argenx-hits-record-high-study-085408947.html",
-          "date": "2026-12-02",
-          "publisher": "Investing.com"
-        },
-        {
-          "title": "argenx Announces Positive Topline Results from Phase 3 EMPASSION Study of Empasiprubart in Multifocal Motor Neuropathy",
-          "url": "https://finance.yahoo.com/healthcare/articles/argenx-announces-positive-topline-results-060000203.html",
-          "date": "2026-12-02",
-          "publisher": "GlobeNewswire"
+          "publisher": "CNBC"
         }
       ]
     },
     {
-      "ticker": "GTLB",
-      "nameKo": "깃랩",
-      "nameEn": "GITLAB INC",
-      "ratePct": 6.68,
-      "price": 50.75,
-      "amountUsd": 271926823,
-      "industry": null,
-      "industryKo": null,
+      "ticker": "PANW",
+      "nameKo": "팔로 알토 네트웍스",
+      "nameEn": "PALO ALTO NETWORKS INC",
+      "ratePct": 15.42,
+      "price": 466.985,
+      "amountUsd": 2089147526,
+      "industry": "Software - Infrastructure",
+      "industryKo": "인프라 소프트웨어",
       "story": {
-        "headline": "3분기 실적 호조와 연간 전망 상향에 급등",
-        "detail": "깃랩이 회계 3분기 실적에서 시장 예상을 웃돌았고 연간 가이던스(회사가 내놓은 실적 전망)도 올렸다. 장 시작 전 거래에서 28% 급등했고, 주당순이익과 매출은 예상치를 각각 20.00%, 4.09% 웃돌았다. UBS는 목표주가를 50달러에서 57달러로, RBC는 60달러에서 67달러로 올렸다. 다만 급등 후 차익 실현 시점인지 따져보는 시각도 있다.",
-        "quote": "Investing.com -- Gitlab Inc (NASDAQ:GTLB) shares surged 28% in premarket trading on Wednesday after the company reported fiscal third-quarter results that topped analyst estimates and raised its full-year outlook.",
-        "quoteFrom": 6,
-        "others": [
-          {
-            "n": 1,
-            "line": "실적 후 27% 급등한 뒤 차익 실현 시점인지 따져보는 기사."
-          }
-        ],
-        "refs": [
-          0,
-          4,
-          5,
-          6,
-          7
-        ]
-      },
-      "news": [
-        {
-          "title": "UBS Adjusts Price Target on Gitlab to $57 From $50, Keeps Neutral Rating",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/ubs-adjusts-price-target-gitlab-142701908.html",
-          "date": "2026-12-02",
-          "publisher": "MT Newswires"
-        },
-        {
-          "title": "GitLab stock: Time for profit-taking after a 27% post-earnings rally?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/gitlab-stock-time-profit-taking-134749045.html",
-          "date": "2026-12-02",
-          "publisher": "Investing.com"
-        },
-        {
-          "title": "Gitlab (GTLB) Reports Q3 Earnings: What Key Metrics Have to Say",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/gitlab-gtlb-reports-q3-earnings-133002739.html",
-          "date": "2026-12-02",
-          "publisher": "Zacks"
-        },
-        {
-          "title": "GitLab (GTLB) Stock May Be 16% Undervalued Despite AI Platform Momentum",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/gitlab-gtlb-stock-may-16-131229876.html",
-          "date": "2026-12-02",
-          "publisher": "Simply Wall St."
-        },
-        {
-          "title": "RBC Raises Price Target on Gitlab to $67 From $60, Keeps Sector Perform Rating",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/rbc-raises-price-target-gitlab-114458089.html",
-          "date": "2026-12-02",
-          "publisher": "MT Newswires"
-        },
-        {
-          "title": "GitLab Shares Jump 27.6% as Third-Quarter Results Beat Expectations and Full-Year Guidance Rises",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/gitlab-shares-jump-27-6-112508139.html",
-          "date": "2026-12-02",
-          "publisher": "InvestorsHub"
-        },
-        {
-          "title": "GitLab surges 28% on earnings beat and raised outlook",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/gitlab-surges-25-earnings-beat-221221777.html",
-          "date": "2026-12-02",
-          "publisher": "Investing.com"
-        },
-        {
-          "title": "GitLab Inc. (GTLB) Q3 Earnings and Revenues Beat Estimates",
-          "url": "https://www.nasdaq.com/articles/gitlab-inc-gtlb-q3-earnings-and-revenues-beat-estimates",
-          "date": "2026-12-01",
-          "publisher": "Zacks"
-        }
-      ]
-    },
-    {
-      "ticker": "RKT",
-      "nameKo": "로켓 컴퍼니스",
-      "nameEn": "ROCKET COMPANIES INC",
-      "ratePct": 5.04,
-      "price": 15.83,
-      "amountUsd": 201512940,
-      "industry": null,
-      "industryKo": null,
-      "story": {
-        "headline": "S&P 500 편입 예정 소식에 상승",
-        "detail": "로켓 컴퍼니스가 12월 4일 S&P 500 금융 섹터에 편입된다. 머크 KGaA가 바이오테크네를 인수하기로 해 그 자리를 대체하는 것이다. 지수 편입으로 투자자 기반이 넓어질 것이라는 기대가 반영된 것으로 보인다. 다만 편입 이후에도 가치가 이미 충분히 반영됐다는 분석이 있다.",
-        "quote": "Rocket Companies has been selected to join the S&P 500 financials sector on December 4, 2026, replacing Bio-Techne, after Merck KGaA agreed to acquire Bio-Techne.",
+        "headline": "NSA·빅테크 양자암호 전환 촉구에 사이버보안주 급등",
+        "detail": "미국 NSA(국가안보국)가 AI 발전이 암호 체계에 실질적 영향을 줄 수 있다고 경고했고, 앤트로픽·애플·구글 등이 이를 지지하는 공동 성명을 냈다. 이에 크라우드스트라이크, 팔로 알토, IBM, 아이온큐 등 사이버보안·양자 관련주가 프리마켓(정규장 전 거래)에서 6~10% 올랐다. 보안 업그레이드 수요가 커질 것이라는 기대가 반영된 것으로 보인다. 별도로 팔로 알토 위협 분석팀은 이란 연계 해킹 그룹이 미·영 핵심 인프라를 노린다고 경고했다. 다만 NSA는 이번 발전이 '즉각적이고 광범위한 위협은 아니다'라고 밝혔다.",
+        "quote": "Cybersecurity and quantum computing stocks, including CrowdStrike , Palo Alto Networks , IBM and IonQ , climbed between 6% and 10% in premarket trading following the joint statement.",
         "quoteFrom": 1,
         "others": [],
         "refs": [
           1,
-          3,
-          4
-        ]
-      },
-      "news": [
-        {
-          "title": "Is Rocket Lab Stock Increasing Your Market Risk?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/rocket-lab-stock-increasing-market-134424527.html",
-          "date": "2026-12-02",
-          "publisher": "Trefis"
-        },
-        {
-          "title": "S And P 500 Entry Is Altering The Investment Case For Rocket Companies (RKT)?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/p-500-entry-altering-investment-051820671.html",
-          "date": "2026-12-02",
-          "publisher": "Simply Wall St."
-        },
-        {
-          "title": "Rocket Companies (RKT) Stock Looks Fully Valued Even With Excess Returns",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/rocket-companies-rkt-stock-looks-042701894.html",
-          "date": "2026-12-02",
-          "publisher": "Simply Wall St."
-        },
-        {
-          "title": "Rocket Companies (RKT) Following S&P 500 Inclusion Still Looks Fully Valued",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/rocket-companies-rkt-following-p-031022927.html",
-          "date": "2026-12-02",
-          "publisher": "Simply Wall St."
-        },
-        {
-          "title": "Rocket Companies (RKT) Set To Join A Major Index And Broaden Its Investor Base",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/rocket-companies-rkt-set-join-021028471.html",
-          "date": "2026-12-02",
-          "publisher": "Simply Wall St."
-        }
-      ]
-    },
-    {
-      "ticker": "EZGO",
-      "nameKo": "이지고 테크놀로지스",
-      "nameEn": "EZGO TECHNOLOGIES LTD",
-      "ratePct": 266.94,
-      "price": 4.55,
-      "amountUsd": 169817507,
-      "industry": null,
-      "industryKo": null,
-      "story": {
-        "headline": "",
-        "detail": "기사로는 이유를 찾지 못했다",
-        "quote": "",
-        "quoteFrom": -1,
-        "others": [
-          {
-            "n": 0,
-            "line": "주당 0.33달러에 250만 주를 발행해 82만 5천 달러 규모 사모 유상증자를 마쳤다."
-          }
-        ],
-        "refs": []
-      },
-      "news": [
-        {
-          "title": "EZGO Announces Closing of US$825,000 Private Placement",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/ezgo-announces-closing-us-825-130000153.html",
-          "date": "2026-12-02",
-          "publisher": "PR Newswire"
-        }
-      ]
-    },
-    {
-      "ticker": "SMMT",
-      "nameKo": "서밋 테라퓨틱스",
-      "nameEn": "SUMMIT THERAPEUTICS INC",
-      "ratePct": 10.01,
-      "price": 25.83,
-      "amountUsd": 143884982,
-      "industry": null,
-      "industryKo": null,
-      "story": {
-        "headline": "월프 투자의견 상향, 폐암 신약 기대 지속",
-        "detail": "월프가 서밋 테라퓨틱스를 Peer Perform에서 Outperform으로 올리고 목표주가를 37달러로 제시했다. 앞서 항암제 이보네스시맙이 3상(HARMONi-3)에서 머크의 키트루다보다 무진행 생존기간을 개선해 주가가 92% 급등했다. 화요일에도 15.04% 올라 16.65달러로 마감했다. 이미 큰 폭 오른 만큼 추가 상승 여력은 신중히 봐야 한다.",
-        "quote": "Summit Therapeutics (SMMT) has an average rating of overweight and mean price target of $29.74, acco",
-        "quoteFrom": 0,
-        "others": [],
-        "refs": [
-          0,
-          1,
-          2
-        ]
-      },
-      "news": [
-        {
-          "title": "Wolfe Upgrades Summit Therapeutics to Outperform From Peer Perform, Price Target is $37",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/wolfe-upgrades-summit-therapeutics-outperform-103925574.html",
-          "date": "2026-12-02",
-          "publisher": "MT Newswires"
-        },
-        {
-          "title": "Summit Therapeutics (SMMT) Just Soared 15%. Is it Setting Up for a Pivotal Moment?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/summit-therapeutics-smmt-just-soared-020633559.html",
-          "date": "2026-12-02",
-          "publisher": "Insider Monkey"
-        },
-        {
-          "title": "SMMT Stock Soars 92% on Positive Phase III Lung Cancer Data",
-          "url": "https://www.nasdaq.com/articles/smmt-stock-soars-92-positive-phase-iii-lung-cancer-data",
-          "date": "2026-12-01",
-          "publisher": "Zacks"
-        },
-        {
-          "title": "Summit Therapeutics Stock Skyrockets After Its Lung Cancer Drug Outperforms Keytruda",
-          "url": "https://finance.yahoo.com/healthcare/articles/summit-therapeutics-stock-skyrockets-lung-231626609.html",
-          "date": "2026-12-01",
-          "publisher": "Motley Fool"
-        },
-        {
-          "title": "Hancock Whitney And 2 High Growth Stocks To Watch",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/hancock-whitney-2-high-growth-221039285.html",
-          "date": "2026-12-01",
-          "publisher": "Simply Wall St."
-        },
-        {
-          "title": "Summit's Cancer Trial Success Boosts CBIO Stock, With Guggenheim Calling It A Key De-Risking Event",
-          "url": "https://finance.yahoo.com/healthcare/articles/summits-cancer-trial-success-boosts-190619796.html",
-          "date": "2026-12-01",
-          "publisher": "Stocktwits"
-        },
-        {
-          "title": "How Investors May Respond To Merck (MRK) Keytruda Trial Loss",
-          "url": "https://finance.yahoo.com/healthcare/articles/investors-may-respond-merck-mrk-180904619.html",
-          "date": "2026-12-01",
-          "publisher": "Simply Wall St."
-        },
-        {
-          "title": "Summit Therapeutics Stock Nearly Doubled After Its Drug Beat Keytruda",
-          "url": "https://finance.yahoo.com/healthcare/articles/summit-therapeutics-stock-nearly-doubled-131320141.html",
-          "date": "2026-12-01",
-          "publisher": "24/7 Wall St."
-        }
-      ]
-    },
-    {
-      "ticker": "VGAS",
-      "nameKo": "버드 클린 퓨얼스",
-      "nameEn": "VERDE CLEAN FUELS INC",
-      "ratePct": 186.45,
-      "price": 2.8611,
-      "amountUsd": 115502095,
-      "industry": null,
-      "industryKo": null,
-      "story": {
-        "headline": "주당 0.54달러 특별 현금배당 발표",
-        "detail": "버드 클린 퓨얼스가 클래스A 보통주에 주당 0.54달러 특별 현금배당을 하기로 했다. 정기 배당 정책의 일부가 아니며 정기 배당 계획도 없다고 밝혔다. 이 발표가 급등 배경일 수 있으나 직접 설명한 기사는 없다.",
-        "quote": "HOUSTON, December 01, 2026--Verde Clean Fuels, Inc. (\"Verde\" or the \"Company\") (Nasdaq: VGAS) announced today that its Board of Directors has declared a special cash dividend of $0.54 per share of the Company's Class A common stock.",
-        "quoteFrom": 0,
-        "others": [],
-        "refs": [
           0
         ]
       },
       "news": [
         {
-          "title": "Verde Clean Fuels, Inc. Announces Special Cash Dividend",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/verde-clean-fuels-inc-announces-211500248.html",
-          "date": "2026-12-01",
-          "publisher": "Business Wire"
-        }
-      ]
-    },
-    {
-      "ticker": "JEM",
-      "nameKo": "707 케이맨 홀딩스",
-      "nameEn": "707 CAYMAN HOLDINGS LIMITED",
-      "ratePct": 67.71,
-      "price": 23.53,
-      "amountUsd": 104994907,
-      "industry": null,
-      "industryKo": null,
-      "story": {
-        "headline": "",
-        "detail": "기사로는 이유를 찾지 못했다",
-        "quote": "",
-        "quoteFrom": -1,
-        "others": [],
-        "refs": []
-      },
-      "news": []
-    },
-    {
-      "ticker": "TWG",
-      "nameKo": "탑 웰스 그룹 홀딩",
-      "nameEn": "TOP WEALTH GROUP HLDG LTD",
-      "ratePct": 117.63,
-      "price": 3.4386,
-      "amountUsd": 91347912,
-      "industry": null,
-      "industryKo": null,
-      "story": {
-        "headline": "",
-        "detail": "기사로는 이유를 찾지 못했다",
-        "quote": "",
-        "quoteFrom": -1,
-        "others": [],
-        "refs": []
-      },
-      "news": []
-    },
-    {
-      "ticker": "LFTO",
-      "nameKo": "리프트오프 모바일",
-      "nameEn": "LIFTOFF MOBILE INC",
-      "ratePct": 10.93,
-      "price": 26.59,
-      "amountUsd": 82454447,
-      "industry": null,
-      "industryKo": null,
-      "story": {
-        "headline": "",
-        "detail": "기사로는 이유를 찾지 못했다",
-        "quote": "",
-        "quoteFrom": -1,
-        "others": [
-          {
-            "n": 1,
-            "line": "블랙스톤 계열 주주가 700만 주를 주당 23.50달러에 매각하는 2차 공모를 확정했다."
-          },
-          {
-            "n": 2,
-            "line": "2차 공모와 함께 2,000만 달러 자사주 매입을 계획한다."
-          }
-        ],
-        "refs": []
-      },
-      "news": [
-        {
-          "title": "Liftoff Mobile Prices Secondary Offering, Share Buyback",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/liftoff-mobile-prices-secondary-offering-090135855.html",
-          "date": "2026-12-02",
-          "publisher": "MT Newswires"
+          "title": "Why Is Palo Alto Networks (PANW) Warning Of A Long Term Infrastructure Cyber Threat?",
+          "url": "https://finance.yahoo.com/technology/ai/articles/why-palo-alto-networks-panw-051707719.html",
+          "date": "2026-12-03",
+          "publisher": "Simply Wall St."
         },
         {
-          "title": "Liftoff Announces Pricing of Secondary Offering of Common Stock and Concurrent Share Repurchase",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/liftoff-announces-pricing-secondary-offering-021500011.html",
-          "date": "2026-12-02",
-          "publisher": "GlobeNewswire"
+          "title": "Bitcoin plunges 13% as quantum security worries grow",
+          "url": "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html",
+          "date": "2026-12-03",
+          "publisher": "CNBC"
         },
         {
-          "title": "Liftoff Announces 7 Million Share Secondary Offering; Plans $20 Million Buyback",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/liftoff-announces-7-million-share-132411867.html",
-          "date": "2026-11-30",
-          "publisher": "MT Newswires"
-        },
-        {
-          "title": "Liftoff Announces Launch of Secondary Offering of Common Stock and Concurrent Share Repurchase",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/liftoff-announces-launch-secondary-offering-125400429.html",
-          "date": "2026-11-30",
-          "publisher": "GlobeNewswire"
-        }
-      ]
-    },
-    {
-      "ticker": "BOX",
-      "nameKo": "박스",
-      "nameEn": "BOX INC",
-      "ratePct": 7.69,
-      "price": 49.18,
-      "amountUsd": 59156852,
-      "industry": null,
-      "industryKo": null,
-      "story": {
-        "headline": "3분기 실적 호조와 연간 전망 상향",
-        "detail": "박스가 회계 3분기 매출 3억 3,300만 달러로 전년 대비 11% 늘어 사상 최대를 기록했고 연간 전망도 올렸다. 주당순이익과 매출은 예상치를 각각 12.82%, 1.19% 웃돌았다. 가이던스가 시장 예상을 넘은 점이 호재였다.",
-        "quote": "BOX (NYSE:BOX) reported fiscal third-quarter revenue of $333 million, up 11% from a year earlier, and raised its full-year outlook as customers expanded their use of its content management and artificial intelligence tools.",
-        "quoteFrom": 2,
-        "others": [
-          {
-            "n": 0,
-            "line": "BofA가 목표주가를 55달러에서 60달러로 올리고 매수 유지."
-          }
-        ],
-        "refs": [
-          1,
-          2,
-          3,
-          4,
-          6
-        ]
-      },
-      "news": [
-        {
-          "title": "BofA Securities Adjusts Price Target on Box to $60 From $55, Maintains Buy Rating",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/bofa-securities-adjusts-price-target-132149361.html",
-          "date": "2026-12-02",
-          "publisher": "MT Newswires"
-        },
-        {
-          "title": "Morgan Stanley Adjusts Box Price Target to $49 From $36, Maintains Equal Weight Rating",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/morgan-stanley-adjusts-box-price-132124864.html",
-          "date": "2026-12-02",
-          "publisher": "MT Newswires"
-        },
-        {
-          "title": "What BOX (BOX) Said on Its Q3 Earnings Call",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/box-box-said-q3-earnings-001406191.html",
-          "date": "2026-12-02",
-          "publisher": "MarketBeat"
-        },
-        {
-          "title": "Box, Inc. Reports Third Quarter Fiscal 2027 Financial Results",
-          "url": "https://www.nasdaq.com/articles/box-inc-reports-third-quarter-fiscal-2027-financial-results",
-          "date": "2026-12-01",
-          "publisher": "Fintel"
-        },
-        {
-          "title": "Box (BOX) Surpasses Q3 Earnings and Revenue Estimates",
-          "url": "https://www.nasdaq.com/articles/box-box-surpasses-q3-earnings-and-revenue-estimates",
-          "date": "2026-12-01",
-          "publisher": "Zacks"
-        },
-        {
-          "title": "Box Inc (BOX) (Q3 2027) Earnings Call Highlights: Accelerating Growth, Record Margins and AI ...",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/box-inc-box-q3-2027-232024082.html",
-          "date": "2026-12-01",
-          "publisher": "GuruFocus.com"
-        },
-        {
-          "title": "Box stock jumps on earnings beat and solid guidance",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/box-stock-jumps-earnings-beat-221700309.html",
-          "date": "2026-12-01",
-          "publisher": "Investing.com"
-        },
-        {
-          "title": "Box Fiscal Q3 Adjusted Earnings, Revenue Rise; Q4 Guidance Set",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/box-fiscal-q3-adjusted-earnings-212530041.html",
-          "date": "2026-12-01",
-          "publisher": "MT Newswires"
-        }
-      ]
-    },
-    {
-      "ticker": "USAR",
-      "nameKo": "USA 레어 어스",
-      "nameEn": "USA RARE EARTH INC",
-      "ratePct": 8.78,
-      "price": 7.9299,
-      "amountUsd": 53359837,
-      "industry": null,
-      "industryKo": null,
-      "story": {
-        "headline": "",
-        "detail": "기사로는 이유를 찾지 못했다",
-        "quote": "",
-        "quoteFrom": -1,
-        "others": [
-          {
-            "n": 0,
-            "line": "MP 머티리얼즈와 USA 레어 어스를 비교한 기사로, 지난 분기 USA 레어 어스 매출은 300만 달러였다."
-          }
-        ],
-        "refs": []
-      },
-      "news": [
-        {
-          "title": "MP Materials Booked $147.7 Million in Revenue Last Quarter. USA Rare Earth Booked $3 Million. Which Is the Better Buy Right Now?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/mp-materials-booked-147-7-131502099.html",
+          "title": "This Artificial Intelligence (AI) Stock Has Defied the Sell-Off and Doubled in 2026. Here’s Why It Can Soar Higher in 2027",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/artificial-intelligence-ai-stock-defied-195002460.html",
           "date": "2026-12-02",
           "publisher": "Motley Fool"
+        },
+        {
+          "title": "It’s not too late to buy CrowdStrike and Palo Alto. Here are 3 levels to consider",
+          "url": "https://www.cnbc.com/investingclub/2026/12/02/its-not-too-late-to-buy-crowdstrike-and-palo-alto-here-are-3-levels-to-consider.html",
+          "date": "2026-12-02",
+          "publisher": "CNBC"
+        },
+        {
+          "title": "What's behind the surge in cybersecurity stocks. Plus, chip names extend rebound",
+          "url": "https://www.cnbc.com/investingclub/2026/11/30/whats-behind-the-surge-in-cybersecurity-stocks-plus-chip-names-extend-their-rebound.html",
+          "date": "2026-11-30",
+          "publisher": "CNBC"
         }
       ]
     },
     {
-      "ticker": "AIXI",
-      "nameKo": "샤오아이(ADR)",
-      "nameEn": "XIAO-I CORPORATION SPON ADS EACH REP 420 COM(R/S",
-      "ratePct": 53.14,
-      "price": 2.1439,
-      "amountUsd": 49917749,
-      "industry": null,
-      "industryKo": null,
+      "ticker": "CRWD",
+      "nameKo": "크라우드스트라이크 홀딩스",
+      "nameEn": "CROWDSTRIKE HOLDINGS INC",
+      "ratePct": 13.13,
+      "price": 270.67,
+      "amountUsd": 1612008477,
+      "industry": "Software - Infrastructure",
+      "industryKo": "인프라 소프트웨어",
       "story": {
-        "headline": "",
-        "detail": "기사로는 이유를 찾지 못했다",
-        "quote": "",
-        "quoteFrom": -1,
-        "others": [],
-        "refs": []
-      },
-      "news": []
-    },
-    {
-      "ticker": "AMOD",
-      "nameKo": "알파 모더스",
-      "nameEn": "ALPHA MODUS HOLDINGS INC",
-      "ratePct": 54.35,
-      "price": 0.6545,
-      "amountUsd": 35830512,
-      "industry": null,
-      "industryKo": null,
-      "story": {
-        "headline": "",
-        "detail": "기사로는 이유를 찾지 못했다",
-        "quote": "",
-        "quoteFrom": -1,
-        "others": [],
-        "refs": []
-      },
-      "news": []
-    },
-    {
-      "ticker": "NWL",
-      "nameKo": "뉴웰 브랜즈",
-      "nameEn": "NEWELL BRANDS INC",
-      "ratePct": 16.72,
-      "price": 6.84,
-      "amountUsd": 30462665,
-      "industry": null,
-      "industryKo": null,
-      "story": {
-        "headline": "RBC 투자의견 상향, 목표가 5→12달러",
-        "detail": "RBC가 뉴웰 브랜즈를 Sector Perform에서 Outperform으로 올리고 목표주가를 5달러에서 12달러로 높였다. 기존 애널리스트 평균 의견은 보유, 평균 목표주가는 7.28달러였다. 이 상향이 상승 배경으로 보이며, RBC는 주가가 두 배가 될 수 있다고 봤다. 다만 이는 한 증권사의 전망이다.",
-        "quote": "Newell Brands (NWL) has an average rating of hold and mean price target of $7.28, according to analy",
+        "headline": "NSA·빅테크 양자암호 전환 촉구에 사이버보안주 급등",
+        "detail": "미국 NSA가 AI가 암호 체계에 영향을 줄 수 있다고 경고했고, 앤트로픽·애플·구글 등이 보안 업그레이드를 지지하는 공동 성명을 냈다. 크라우드스트라이크 등 사이버보안·양자 관련주가 프리마켓에서 6~10% 올랐다. 보안 투자 확대 기대가 주가에 반영된 것으로 보인다. 다만 NSA는 이번 발전이 즉각적이고 광범위한 위협은 아니라고 밝혔고, 앤트로픽도 결과가 현재 보안 시스템에 실질적 영향은 없다고 밝혔다. 같은 날 비트코인은 13% 급락했다.",
+        "quote": "Cybersecurity and quantum computing stocks, including CrowdStrike , Palo Alto Networks , IBM and IonQ , climbed between 6% and 10% in premarket trading following the joint statement.",
         "quoteFrom": 0,
         "others": [],
         "refs": [
           0,
-          2
+          3
         ]
       },
       "news": [
         {
-          "title": "RBC Upgrades Newell Brands to Outperform From Sector Perform, Boosts Price Target to $12 From $5",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/rbc-upgrades-newell-brands-outperform-112801426.html",
+          "title": "Bitcoin plunges 13% as quantum security worries grow",
+          "url": "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html",
+          "date": "2026-12-03",
+          "publisher": "CNBC"
+        },
+        {
+          "title": "Thursday's stock stories: What’s likely to move the market in the next session",
+          "url": "https://www.cnbc.com/2026/12/02/thursdays-big-stock-stories-whats-likely-to-move-the-market.html",
           "date": "2026-12-02",
+          "publisher": "CNBC"
+        },
+        {
+          "title": "It’s not too late to buy CrowdStrike and Palo Alto. Here are 3 levels to consider",
+          "url": "https://www.cnbc.com/investingclub/2026/12/02/its-not-too-late-to-buy-crowdstrike-and-palo-alto-here-are-3-levels-to-consider.html",
+          "date": "2026-12-02",
+          "publisher": "CNBC"
+        },
+        {
+          "title": "All You Need to Know About CrowdStrike (CRWD) Rating Upgrade to Strong Buy",
+          "url": "https://www.nasdaq.com/articles/all-you-need-know-about-crowdstrike-crwd-rating-upgrade-strong-buy",
+          "date": "2026-11-30",
+          "publisher": "Zacks"
+        },
+        {
+          "title": "What's behind the surge in cybersecurity stocks. Plus, chip names extend rebound",
+          "url": "https://www.cnbc.com/investingclub/2026/11/30/whats-behind-the-surge-in-cybersecurity-stocks-plus-chip-names-extend-their-rebound.html",
+          "date": "2026-11-30",
+          "publisher": "CNBC"
+        }
+      ]
+    },
+    {
+      "ticker": "MRVL",
+      "nameKo": "마벨 테크놀로지 그룹",
+      "nameEn": "MARVELL TECHNOLOGY INC",
+      "ratePct": 5.89,
+      "price": 162.99,
+      "amountUsd": 1097947744,
+      "industry": "Semiconductors",
+      "industryKo": "반도체",
+      "story": {
+        "headline": "",
+        "detail": "기사로는 이유를 찾지 못했다",
+        "quote": "",
+        "quoteFrom": -1,
+        "others": [],
+        "refs": []
+      },
+      "news": [
+        {
+          "title": "What Moved Astera Labs Stock?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/moved-astera-labs-stock-140825788.html",
+          "date": "2026-12-03",
+          "publisher": "Trefis"
+        },
+        {
+          "title": "Marvell Stock Has Halved. Too Early To Buy?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/marvell-stock-halved-too-early-123552719.html",
+          "date": "2026-12-03",
+          "publisher": "Trefis"
+        },
+        {
+          "title": "Top 3 Growth Stocks To Watch In December 2026",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/top-3-growth-stocks-watch-121402968.html",
+          "date": "2026-12-03",
+          "publisher": "Simply Wall St."
+        },
+        {
+          "title": "Own Broadcom? What A Repeat Of June Would Cost",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/own-broadcom-repeat-june-cost-115351180.html",
+          "date": "2026-12-03",
+          "publisher": "Trefis"
+        },
+        {
+          "title": "Lumentum Sinks 14% in a Month. Its CEO Said Marvell’s Numbers Would “Really, Really Surprise.” Did They?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/lumentum-sinks-14-month-ceo-100001273.html",
+          "date": "2026-12-03",
+          "publisher": "TIKR"
+        },
+        {
+          "title": "Marvell (MRVL) Q3 2027 Earnings Call Transcript",
+          "url": "https://www.nasdaq.com/articles/marvell-mrvl-q3-2027-earnings-call-transcript",
+          "date": "2026-12-02",
+          "publisher": "The Motley Fool"
+        },
+        {
+          "title": "MRVL Q3 Earnings Call Lifts Outlook as AI Network Demand Rises",
+          "url": "https://www.nasdaq.com/articles/mrvl-q3-earnings-call-lifts-outlook-ai-network-demand-rises",
+          "date": "2026-12-02",
+          "publisher": "Zacks"
+        },
+        {
+          "title": "Jim Cramer's top 10 things to watch in the stock market Wednesday",
+          "url": "https://www.cnbc.com/investingclub/2026/12/02/jim-cramers-top-10-things-to-watch-in-the-stock-market-wednesday.html",
+          "date": "2026-12-02",
+          "publisher": "CNBC"
+        }
+      ]
+    },
+    {
+      "ticker": "CSCO",
+      "nameKo": "시스코 시스템즈",
+      "nameEn": "CISCO SYSTEMS INC",
+      "ratePct": 6.73,
+      "price": 108.271,
+      "amountUsd": 791051854,
+      "industry": "Communication Equipment",
+      "industryKo": "통신장비",
+      "story": {
+        "headline": "",
+        "detail": "기사로는 이유를 찾지 못했다",
+        "quote": "",
+        "quoteFrom": -1,
+        "others": [],
+        "refs": []
+      },
+      "news": [
+        {
+          "title": "Armenia's chip sector is strong in design but thin on home-grown products, industry body says",
+          "url": "https://finance.yahoo.com/technology/articles/armenias-chip-sector-strong-design-123622199.html",
+          "date": "2026-12-03",
+          "publisher": "IntelliNews"
+        },
+        {
+          "title": "Should Cisco Stock Owners Worry About This Quiet Shift?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/cisco-stock-owners-worry-quiet-122711213.html",
+          "date": "2026-12-03",
+          "publisher": "Trefis"
+        },
+        {
+          "title": "Cisco Layoffs: What to Know About CSCO Stock Amid a Fresh Wave of Job Cuts",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/cisco-layoffs-know-csco-stock-213700278.html",
+          "date": "2026-12-02",
+          "publisher": "Barchart"
+        }
+      ]
+    },
+    {
+      "ticker": "NET",
+      "nameKo": "클라우드플레어",
+      "nameEn": "CLOUDFLARE INC",
+      "ratePct": 13.06,
+      "price": 373.075,
+      "amountUsd": 682092649,
+      "industry": "Software - Infrastructure",
+      "industryKo": "인프라 소프트웨어",
+      "story": {
+        "headline": "NSA 경고·빅테크 성명에 암호 보안 수요 부각",
+        "detail": "NSA 등이 AI 발전이 암호 체계에 영향을 줄 수 있다고 경고했고, 클라우드플레어도 아마존·앤트로픽·애플·구글·마이크로소프트·오픈AI·오라클과 함께 포스트퀀텀 암호(양자컴퓨터에도 견디는 암호)로의 이전을 서두르라는 공동 성명에 참여했다. 매튜 프린스 CEO는 '브리핑을 받았다'며 RSA와 타원곡선 암호를 쓰는 모든 것이 영향권이라고 가정하라고 말했다. 보안 업그레이드 수요가 커질 것이라는 기대가 주가를 끌어올린 것으로 보인다. 다만 NSA는 즉각적이고 광범위한 위협은 아니라고 밝혔고, 같은 날 비트코인은 급락했다.",
+        "quote": "Matthew Prince, CEO of Cloudflare, said he was \"briefed on something\" in a post on X.",
+        "quoteFrom": 1,
+        "others": [],
+        "refs": [
+          1,
+          0
+        ]
+      },
+      "news": [
+        {
+          "title": "Bitcoin plunges to two-year low after NSA warns AI discoveries threaten cryptography",
+          "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-plunges-two-low-nsa-113831924.html",
+          "date": "2026-12-03",
+          "publisher": "Euronews"
+        },
+        {
+          "title": "AI and quantum computing raise encryption risks: What you need to know",
+          "url": "https://www.cnbc.com/2026/12/03/ai-quantum-encryption-security.html",
+          "date": "2026-12-03",
+          "publisher": "CNBC"
+        },
+        {
+          "title": "Anthropic, Microsoft and others urge post-quantum encryption push after NSA warning",
+          "url": "https://www.cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html",
+          "date": "2026-12-03",
+          "publisher": "CNBC"
+        },
+        {
+          "title": "Investors Heavily Search Cloudflare, Inc. (NET): Here is What You Need to Know",
+          "url": "https://www.nasdaq.com/articles/investors-heavily-search-cloudflare-inc-net-here-what-you-need-know-0",
+          "date": "2026-12-01",
+          "publisher": "Zacks"
+        }
+      ]
+    },
+    {
+      "ticker": "NBIS",
+      "nameKo": "네비우스 그룹",
+      "nameEn": "NEBIUS GROUP N V",
+      "ratePct": 7.97,
+      "price": 110.48,
+      "amountUsd": 671645594,
+      "industry": "Internet Content & Information",
+      "industryKo": "인터넷 콘텐츠",
+      "story": {
+        "headline": "엔비디아, 이스라엘 GPU 20만 개 구축 계획에 네비우스 참여",
+        "detail": "엔비디아가 네비우스, 크루소 등과 2030년까지 이스라엘에 GPU(AI 연산용 반도체) 20만 개 이상을 설치하기로 했다. 엔비디아 매출에는 크게 영향이 없지만 정부가 뒷받침하는, 수년 앞선 수요라는 점이 네비우스에 호재로 평가됐다. 네비우스는 CDW 등 유통사를 통한 판매망도 넓히고 있다. 다만 나스닥100 지수 편출을 피하려면 반등이 필요하다는 기사도 있다.",
+        "quote": "NVIDIA will work with Nebius, Crusoe, SDS AI and Hut 8's Highrise AI to install more than 200,000 GPUs in Israel by 2030.",
+        "quoteFrom": 2,
+        "others": [],
+        "refs": [
+          2,
+          5,
+          4
+        ]
+      },
+      "news": [
+        {
+          "title": "CoreWeave's $39B CapEx Ambitions: Can AI Demand Justify the Spend?",
+          "url": "https://finance.yahoo.com/technology/ai/articles/coreweaves-39b-capex-ambitions-ai-112100255.html",
+          "date": "2026-12-03",
+          "publisher": "Zacks"
+        },
+        {
+          "title": "Jensen Huang Was “Gone for a Couple of Weeks.” NVIDIA Is Down 25% in a Month. Time to Load Up?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/jensen-huang-gone-couple-weeks-100520829.html",
+          "date": "2026-12-03",
+          "publisher": "TIKR"
+        },
+        {
+          "title": "Nvidia and Partners Plan Over 200,000 GPUs in Israel by 2030. That’s Good News for Nebius",
+          "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-partners-plan-over-200-073323523.html",
+          "date": "2026-12-03",
+          "publisher": "TIKR"
+        },
+        {
+          "title": "CoreWeave And Nebius Have ‘Struck Gold’ While Other Neoclouds Have Already Failed, Says Dylan Patel",
+          "url": "https://finance.yahoo.com/technology/ai/articles/coreweave-nebius-struck-gold-while-061758252.html",
+          "date": "2026-12-03",
+          "publisher": "Stocktwits"
+        },
+        {
+          "title": "Nebius Needs a Rally to Avoid Nasdaq-100 Removal. Here’s What Forced Selling Would Miss",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/nebius-needs-rally-avoid-nasdaq-051501314.html",
+          "date": "2026-12-03",
+          "publisher": "TIKR"
+        },
+        {
+          "title": "Will Partner Network Expansion Change Nebius Group (NBIS) Stock Narrative",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/partner-network-expansion-change-nebius-031622584.html",
+          "date": "2026-12-03",
+          "publisher": "Simply Wall St."
+        }
+      ]
+    },
+    {
+      "ticker": "IONQ",
+      "nameKo": "아이온큐",
+      "nameEn": "IONQ INC",
+      "ratePct": 16.88,
+      "price": 33.65,
+      "amountUsd": 593384739,
+      "industry": null,
+      "industryKo": null,
+      "story": {
+        "headline": "",
+        "detail": "기사로는 이유를 찾지 못했다",
+        "quote": "",
+        "quoteFrom": -1,
+        "others": [],
+        "refs": []
+      },
+      "news": [
+        {
+          "title": "IonQ Expands Superion 256's Commercial Reach With Global Deals",
+          "url": "https://www.nasdaq.com/articles/ionq-expands-superion-256s-commercial-reach-global-deals",
+          "date": "2026-12-03",
+          "publisher": "Zacks"
+        },
+        {
+          "title": "IonQ Signs Quantum Technology MoU With C-DAC",
+          "url": "https://www.nasdaq.com/articles/ionq-signs-quantum-technology-mou-c-dac",
+          "date": "2026-12-03",
+          "publisher": "RTTNews"
+        },
+        {
+          "title": "IonQ and D-Wave Both Bounced Off Their Lows. Which Rebound Has More Behind It?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/ionq-d-wave-both-bounced-135738483.html",
+          "date": "2026-12-03",
+          "publisher": "24/7 Wall St."
+        },
+        {
+          "title": "Quantum X Labs Aligns with U.S. Government's Push for Quantum-Resistant Cybersecurity, Demonstrating Encryption Breakthrough Using IBM and IonQ Technologies",
+          "url": "https://finance.yahoo.com/technology/ai/articles/quantum-x-labs-aligns-u-124800268.html",
+          "date": "2026-12-03",
+          "publisher": "GlobeNewswire"
+        },
+        {
+          "title": "IonQ Signs Agreement to Explore Quantum Technologies in India",
+          "url": "https://finance.yahoo.com/technology/ai/articles/ionq-signs-agreement-explore-quantum-124529590.html",
+          "date": "2026-12-03",
           "publisher": "MT Newswires"
         },
         {
-          "title": "Wednesday's big analyst calls: SpaceX, Broadcom, Amgen, Phillips 66, Alphabet",
-          "url": "https://www.cnbc.com/2026/12/02/big-wednesday-analyst-calls-like-spacex.html",
+          "title": "Why I'm Not Going All In on IonQ After a Record Quarter",
+          "url": "https://www.nasdaq.com/articles/why-im-not-going-all-ionq-after-record-quarter",
+          "date": "2026-12-01",
+          "publisher": "The Motley Fool"
+        },
+        {
+          "title": "Could Buying IonQ Stock Today Set You Up for Life?",
+          "url": "https://www.nasdaq.com/articles/could-buying-ionq-stock-today-set-you-life",
+          "date": "2026-11-30",
+          "publisher": "The Motley Fool"
+        }
+      ]
+    },
+    {
+      "ticker": "LITE",
+      "nameKo": "루멘텀 홀딩스",
+      "nameEn": "LUMENTUM HLDGS INC",
+      "ratePct": 6.49,
+      "price": 625.45,
+      "amountUsd": 566482574,
+      "industry": "Communication Equipment",
+      "industryKo": "통신장비",
+      "story": {
+        "headline": "",
+        "detail": "기사로는 이유를 찾지 못했다",
+        "quote": "",
+        "quoteFrom": -1,
+        "others": [],
+        "refs": []
+      },
+      "news": [
+        {
+          "title": "Lumentum Sinks 14% in a Month. Its CEO Said Marvell’s Numbers Would “Really, Really Surprise.” Did They?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/lumentum-sinks-14-month-ceo-100001273.html",
+          "date": "2026-12-03",
+          "publisher": "TIKR"
+        },
+        {
+          "title": "Marvell Erases a 6% Premarket Drop as Its Record Quarter Outweighs Doubts About the Lumentum Deal’s Math",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/marvell-erases-6-premarket-drop-024057191.html",
+          "date": "2026-12-03",
+          "publisher": "TIKR"
+        },
+        {
+          "title": "Marvell Technology Defends Lumentum Deal, Sees $60 Billion AI Connectivity Opportunity",
+          "url": "https://finance.yahoo.com/technology/ai/articles/marvell-technology-defends-lumentum-deal-011257423.html",
+          "date": "2026-12-03",
+          "publisher": "MarketBeat"
+        },
+        {
+          "title": "Wall Street Is Missing the Bigger Picture on Marvell Technology's AI Surge",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-missing-bigger-picture-193902633.html",
           "date": "2026-12-02",
+          "publisher": "Motley Fool"
+        },
+        {
+          "title": "Marvell Technology Faces Dilution Risk From Lumentum Deal, BofA Says",
+          "url": "https://finance.yahoo.com/technology/articles/marvell-technology-faces-dilution-risk-175819038.html",
+          "date": "2026-12-02",
+          "publisher": "MT Newswires"
+        }
+      ]
+    },
+    {
+      "ticker": "IBM",
+      "nameKo": "IBM",
+      "nameEn": "INTERNATIONAL BUS MACH CORP",
+      "ratePct": 6.2,
+      "price": 268.315,
+      "amountUsd": 557511078,
+      "industry": "Information Technology Services",
+      "industryKo": "IT 서비스",
+      "story": {
+        "headline": "",
+        "detail": "기사로는 이유를 찾지 못했다",
+        "quote": "",
+        "quoteFrom": -1,
+        "others": [],
+        "refs": []
+      },
+      "news": [
+        {
+          "title": "Quantum X Labs Shares Soar After Meeting Crucial Quantum Encryption Tech Milestone",
+          "url": "https://finance.yahoo.com/technology/ai/articles/quantum-x-labs-shares-soar-151109937.html",
+          "date": "2026-12-03",
+          "publisher": "MT Newswires"
+        },
+        {
+          "title": "Here's What Would Make Me Sour on IBM Stock",
+          "url": "https://www.nasdaq.com/articles/heres-what-would-make-me-sour-ibm-stock",
+          "date": "2026-12-01",
+          "publisher": "The Motley Fool"
+        },
+        {
+          "title": "Here is What to Know Beyond Why International Business Machines Corporation (IBM) is a Trending Stock",
+          "url": "https://www.nasdaq.com/articles/here-what-know-beyond-why-international-business-machines-corporation-ibm-trending-stock-0",
+          "date": "2026-11-30",
+          "publisher": "Zacks"
+        }
+      ]
+    },
+    {
+      "ticker": "SKHY",
+      "nameKo": "SK하이닉스(ADR)",
+      "nameEn": "SK HYNIX INC SPON ADS EACH REP 0.1 SHS",
+      "ratePct": 5.31,
+      "price": 138.35,
+      "amountUsd": 545828105,
+      "industry": "Semiconductors",
+      "industryKo": "반도체",
+      "story": {
+        "headline": "",
+        "detail": "기사로는 이유를 찾지 못했다",
+        "quote": "",
+        "quoteFrom": -1,
+        "others": [],
+        "refs": []
+      },
+      "news": [
+        {
+          "title": "Sandisk Sells Only NAND. Micron Leans on HBM. So Why Do the Two Stocks Trade in Lockstep?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/sandisk-sells-only-nand-micron-150613628.html",
+          "date": "2026-12-03",
+          "publisher": "TIKR"
+        },
+        {
+          "title": "SK hynix Stocks Rise 2.46% as Korea's Chip Exports Hit Record $63 Billion",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/sk-hynix-stocks-rise-2-112910143.html",
+          "date": "2026-12-03",
+          "publisher": "GuruFocus.com"
+        },
+        {
+          "title": "Why Is Samsung's NAND Revenue Surging? AI Servers Explain It",
+          "url": "https://finance.yahoo.com/technology/ai/articles/why-samsungs-nand-revenue-surging-055829180.html",
+          "date": "2026-12-03",
+          "publisher": "BeInCrypto"
+        },
+        {
+          "title": "Can Micron Technology (MU) Trade At A Discount As Cash Flow Holds Up?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/micron-technology-mu-trade-discount-051348379.html",
+          "date": "2026-12-03",
+          "publisher": "Simply Wall St."
+        }
+      ]
+    },
+    {
+      "ticker": "ZS",
+      "nameKo": "지스케일러",
+      "nameEn": "ZSCALER INC",
+      "ratePct": 13.47,
+      "price": 300.64,
+      "amountUsd": 539099831,
+      "industry": "Software - Infrastructure",
+      "industryKo": "인프라 소프트웨어",
+      "story": {
+        "headline": "",
+        "detail": "기사로는 이유를 찾지 못했다",
+        "quote": "",
+        "quoteFrom": -1,
+        "others": [],
+        "refs": []
+      },
+      "news": [
+        {
+          "title": "Almost Half of the Cyberattacks CrowdStrike Tracks Are Now AI-Assisted, Says Its CEO",
+          "url": "https://finance.yahoo.com/technology/ai/articles/almost-half-cyberattacks-crowdstrike-tracks-123132839.html",
+          "date": "2026-12-03",
+          "publisher": "24/7 Wall St."
+        },
+        {
+          "title": "Why Is CrowdStrike Stock Surging Today?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/why-crowdstrike-stock-surging-today-115321757.html",
+          "date": "2026-12-03",
+          "publisher": "InvestorsHub"
+        },
+        {
+          "title": "CrowdStrike Stocks Slip 1.98% as Mizuho Cuts Target to $200",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/crowdstrike-stocks-slip-1-98-113903889.html",
+          "date": "2026-12-03",
+          "publisher": "GuruFocus.com"
+        },
+        {
+          "title": "Okta Is Up 146% This Year. Can the Rally Keep Going?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/okta-146-rally-keep-going-183336807.html",
+          "date": "2026-12-02",
+          "publisher": "24/7 Wall St."
+        }
+      ]
+    },
+    {
+      "ticker": "DELL",
+      "nameKo": "델 테크놀로지스",
+      "nameEn": "DELL TECHNOLOGIES INC",
+      "ratePct": 5.65,
+      "price": 377.34,
+      "amountUsd": 495931170,
+      "industry": "Computer Hardware",
+      "industryKo": "컴퓨터 하드웨어",
+      "story": {
+        "headline": "",
+        "detail": "기사로는 이유를 찾지 못했다",
+        "quote": "",
+        "quoteFrom": -1,
+        "others": [],
+        "refs": []
+      },
+      "news": [
+        {
+          "title": "Michael Dell Says Over 90% Of The Dells’ $6.25 Billion Gift To 25 Million Kids Still Sits In Unclaimed Trump Accounts, And Urges Parents To Claim Them",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/michael-dell-says-over-90-113710890.html",
+          "date": "2026-12-03",
+          "publisher": "24/7 Wall St."
+        },
+        {
+          "title": "CoreWeave Is Re-Renting Old Nvidia Hoppers at 30% to 50% Above Their Original Deals. So What’s the Catch?",
+          "url": "https://finance.yahoo.com/technology/ai/articles/coreweave-renting-old-nvidia-hoppers-091502691.html",
+          "date": "2026-12-03",
+          "publisher": "TIKR"
+        },
+        {
+          "title": "AMD’s CFO Expects Revenue to Grow “More Than 80%” in 2027. Here’s What the Stock Prices In",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/amd-cfo-expects-revenue-grow-054357473.html",
+          "date": "2026-12-03",
+          "publisher": "TIKR"
+        },
+        {
+          "title": "Dell Technologies (DELL) Lifted Guidance, Is The Stock Still Cheap?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/dell-technologies-dell-lifted-guidance-181144116.html",
+          "date": "2026-12-02",
+          "publisher": "Simply Wall St."
+        },
+        {
+          "title": "Dell Stock Is Down 46%. Here's Why It's a Buy Before 2027.",
+          "url": "https://www.nasdaq.com/articles/dell-stock-down-46-heres-why-its-buy-2027",
+          "date": "2026-12-01",
+          "publisher": "The Motley Fool"
+        },
+        {
+          "title": "Trump Account 'Invest America Fund' will allow donors to pool funds",
+          "url": "https://www.cnbc.com/2026/12/01/trump-account-invest-america-fund.html",
+          "date": "2026-12-01",
           "publisher": "CNBC"
         },
         {
-          "title": "This Rubbermaid container maker is outperforming. RBC says shares will double anyway",
-          "url": "https://www.cnbc.com/2026/12/02/newell-brands-has-lost-steam-rbc-says-shares-will-double-anyway.html",
-          "date": "2026-12-02",
+          "title": "Trump Accounts get billions from donors, but most kids haven’t claimed funds",
+          "url": "https://www.cnbc.com/2026/12/01/trump-accounts-unclaimed-donations.html",
+          "date": "2026-12-01",
           "publisher": "CNBC"
+        },
+        {
+          "title": "Dell Technologies Inc. (DELL) Is a Trending Stock: Facts to Know Before Betting on It",
+          "url": "https://www.nasdaq.com/articles/dell-technologies-inc-dell-trending-stock-facts-know-betting-it-0",
+          "date": "2026-11-30",
+          "publisher": "Zacks"
+        }
+      ]
+    },
+    {
+      "ticker": "BIIB",
+      "nameKo": "바이오젠",
+      "nameEn": "BIOGEN INC",
+      "ratePct": 13.37,
+      "price": 294.38,
+      "amountUsd": 374331842,
+      "industry": "Drug Manufacturers - General",
+      "industryKo": "제약(대형)",
+      "story": {
+        "headline": "",
+        "detail": "기사로는 이유를 찾지 못했다",
+        "quote": "",
+        "quoteFrom": -1,
+        "others": [],
+        "refs": []
+      },
+      "news": [
+        {
+          "title": "BofA Securities Adjusts Biogen Price Target to $265 From $257",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/bofa-securities-adjusts-biogen-price-141844516.html",
+          "date": "2026-12-01",
+          "publisher": "MT Newswires"
+        },
+        {
+          "title": "Biogen Awaits Key Lupus Trial Results as CEO Sees Potential for 2028 Launches",
+          "url": "https://finance.yahoo.com/healthcare/articles/biogen-awaits-key-lupus-trial-201210825.html",
+          "date": "2026-11-30",
+          "publisher": "MarketBeat"
         }
       ]
     }
