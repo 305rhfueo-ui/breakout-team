@@ -1,0 +1,314 @@
+{
+ "ticker": "CSCO",
+ "sector": "Technology",
+ "industry": "Communication Equipment",
+ "nameKo": "시스코 시스템즈",
+ "site": {
+  "targetStatus": true,
+  "saleCy": 18.75,
+  "saleNy": 8.52,
+  "epsCy": 26.46,
+  "epsNy": 10.48,
+  "est": {
+   "cyCur": 5.47566,
+   "cy30": 5.14204,
+   "nyCur": 6.04935,
+   "ny30": 5.62203
+  },
+  "newHigh52": false,
+  "bbCenterBrk5d": true,
+  "fs": {
+   "sale": [
+    17.58,
+    11.96,
+    9.71
+   ],
+   "ni": [
+    51.33,
+    35.41,
+    30.77
+   ],
+   "opm": [
+    24.72,
+    25,
+    24.63
+   ],
+   "updated": "2026-09-08 06:18:04"
+  },
+  "qualifiedBy": [],
+  "top2Since": {
+   "m1": null,
+   "m3": null,
+   "m6": null
+  },
+  "top2Streak": {
+   "m1": 0,
+   "m3": 0,
+   "m6": 0
+  }
+ },
+ "detail": {
+  "fetchedAt": "2026-12-04",
+  "nameKo": "시스코 시스템즈",
+  "nameEn": "CISCO SYSTEMS INC",
+  "financials": {
+   "profitLabel": "영업이익",
+   "marginLabel": "영업이익률",
+   "unit": "USD",
+   "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000858877&type=10-Q",
+   "quarters": [
+    {
+     "periodEnd": "2026-10-24",
+     "derived": false,
+     "revenue": 18517000000,
+     "profit": 5598000000,
+     "netIncome": 4552000000,
+     "margin": 30.2,
+     "yoy": {
+      "revenue": 24.4,
+      "profit": 66.5,
+      "netIncome": 59.2,
+      "priorEnd": "2025-10-25"
+     }
+    },
+    {
+     "periodEnd": "2026-07-25",
+     "derived": true,
+     "revenue": 17252000000,
+     "profit": 4264000000,
+     "netIncome": 3859000000,
+     "margin": 24.7,
+     "yoy": {
+      "revenue": 17.6,
+      "profit": 38.1,
+      "netIncome": 51.3,
+      "priorEnd": "2025-07-26"
+     }
+    },
+    {
+     "periodEnd": "2026-04-25",
+     "derived": false,
+     "revenue": 15841000000,
+     "profit": 3960000000,
+     "netIncome": 3373000000,
+     "margin": 25,
+     "yoy": {
+      "revenue": 12,
+      "profit": 23.7,
+      "netIncome": 35.4,
+      "priorEnd": "2025-04-26"
+     }
+    },
+    {
+     "periodEnd": "2026-01-24",
+     "derived": false,
+     "revenue": 15349000000,
+     "profit": 3781000000,
+     "netIncome": 3175000000,
+     "margin": 24.6,
+     "yoy": {
+      "revenue": 9.7,
+      "profit": 21.5,
+      "netIncome": 30.8,
+      "priorEnd": "2025-01-25"
+     }
+    }
+   ]
+  },
+  "news": {
+   "items": [
+    {
+     "title": "Cisco Systems Sees AI Fueling Optics Growth as Hyperscaler Demand Ramps Up",
+     "url": "https://www.nasdaq.com/articles/cisco-systems-sees-ai-fueling-optics-growth-hyperscaler-demand-ramps",
+     "date": "2026-12-02",
+     "publisher": "MarketBeat"
+    },
+    {
+     "title": "Cisco (CSCO) Upgraded to Strong Buy: Here's Why",
+     "url": "https://www.nasdaq.com/articles/cisco-csco-upgraded-strong-buy-heres-why",
+     "date": "2026-11-27",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Wall Street Analysts Think Cisco (CSCO) Is a Good Investment: Is It?",
+     "url": "https://www.nasdaq.com/articles/wall-street-analysts-think-cisco-csco-good-investment-it",
+     "date": "2026-11-27",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Investors Heavily Search Cisco Systems, Inc. (CSCO): Here is What You Need to Know",
+     "url": "https://www.nasdaq.com/articles/investors-heavily-search-cisco-systems-inc-csco-here-what-you-need-know",
+     "date": "2026-11-27",
+     "publisher": "Zacks"
+    }
+   ]
+  },
+  "filings": [
+   {
+    "form": "8-K",
+    "filingDate": "2026-11-12",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/858877/000085887726000170/csco-20261112.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-10-09",
+    "itemsKo": [
+     "임원 변동"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/858877/000085887726000156/csco-20261007.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-08-12",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/858877/000085887726000106/csco-20260812.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-05-13",
+    "itemsKo": [
+     "실적 발표",
+     "2.05",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/858877/000085887726000075/csco-20260513.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-05-01",
+    "itemsKo": [
+     "임원 변동"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/858877/000085887726000057/csco-20260427.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-04-06",
+    "itemsKo": [
+     "임원 변동"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/858877/000085887726000048/csco-20260331.htm"
+   }
+  ],
+  "krReports": {
+   "total": 4,
+   "reports": [
+    {
+     "date": "2026-08-14",
+     "broker": "키움증권",
+     "analyst": "김승혁",
+     "title": "[시스코 시스템즈 (NAS:CSCO)] Scale-Across의 시대가 온다",
+     "summary": "- 시스코는 네트워크 인프라, 보안 솔루션 등을 보유한 글로벌 네트워크 장비 기업- FY4Q26 실적은 가이던스 상단을 상회했고 FY27 AI 매출은 백로그 기반 80% 확보- Scale-Across 광모듈 기회가 마진 우려를 점차 상쇄하며 긍정적 흐름을 전망",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlxxzmkzleclgegcgxegck.pdf",
+     "pages": "6"
+    },
+    {
+     "date": "2026-08-13",
+     "broker": "한화증권",
+     "analyst": "박제인",
+     "title": "[시스코 시스템즈 (NAS:CSCO)] Earnings Flash",
+     "summary": "- 매출액 173억 달러(YoY +17.6%), EPS 1.22달러(YoY +23.2%)로 각각 예상치 2.4%, 4.3% 상회하며 사상 최고치 기록- 조정 영업이익도 62억 달러(YoY +23.2%)로 사상 최대. 메모리 비용 증가로 GPM은 66.3%(YoY -2.1%p)로 하락- 호실적과 양호한 FY2027 가이던스에도 높아진 시장 기대치와 마진 부담으로 시간 외 4% 하락",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlxxcxzzqqzzqxgcgxegck.pdf",
+     "pages": "1"
+    },
+    {
+     "date": "2026-08-12",
+     "broker": "대신증권",
+     "analyst": "조재운",
+     "title": "[시스코 시스템즈 (NAS:CSCO)] [26Q4 Review] 슈퍼사이클 선언, 마진이 발목, 투자의견 매수 상향",
+     "summary": "- Q4 매출 172.5억 달러 +18%, 가이던스 상단 초과- FY27 가이던스 컨센 6% 상회, AI 매출 75억 제시- 총이익률 65~66% 추가 하락 예고가 상쇄 요인",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlxxzxcxlclcxcgcgxegck.pdf",
+     "pages": "7"
+    },
+    {
+     "date": "2026-05-15",
+     "broker": "키움증권",
+     "analyst": "김승혁",
+     "title": "[시스코 시스템즈 (NAS:CSCO)] 퀀텀 점프를 보여준 AI 인프라 수주",
+     "summary": "- 시스코는 네트워크 인프라, 보안 솔루션 등을 보유한 글로벌 네트워크 장비 기업- FY3Q26, AI 인프라 수주 가이던스를 50억→90억 달러로 크게 상향하는 등 고무적- 하이퍼스케일러와 일반 기업들의 수요 견인 속 긍정적 성장 경로 전망",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqqlqxxmcxzlgllgcgxegck.pdf",
+     "pages": "5"
+    }
+   ]
+  }
+ },
+ "cnbc": [
+  {
+   "title": "Cisco beats on earnings, says AI infrastructure revenue will double this fiscal year",
+   "url": "https://www.cnbc.com/2026/11/12/cisco-csco-q1-2027-earnings.html",
+   "date": "2026-11-12",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Thursday's big analyst calls of the day: SpaceX, First Solar, Nike, JetBlue",
+   "url": "https://www.cnbc.com/2026/11/05/here-are-thursdays-biggest-analyst-calls-of-the-day-more.html",
+   "date": "2026-11-05",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Tuesday, November 17, 2026: Cramer discusses what to listen for in Nvidia's earnings call",
+   "url": "https://www.cnbc.com/investingclub/video/2026/11/17/tuesday-november-17-2026-cramer-discusses-what-to-look-for-with-nvidia-ahead-of-earnings-call.html",
+   "date": "2026-11-17",
+   "publisher": "CNBC",
+   "kind": "video"
+  },
+  {
+   "title": "Final Trades: Berkshire Hathaway, Cisco and Eli Lilly",
+   "url": "https://www.cnbc.com/video/2026/11/16/final-trades-berkshire-hathaway-cisco-and-eli-lilly.html",
+   "date": "2026-11-16",
+   "publisher": "CNBC",
+   "kind": "video"
+  },
+  {
+   "title": "Friday, November 13, 2026: Cramer says this tech stock is best positioned to capitalize on AI agents and CPUs",
+   "url": "https://www.cnbc.com/investingclub/video/2026/11/13/friday-november-13-2026-cramer-says-this-tech-stock-is-best-positioned-to-capitalize-on-ai-agents-and-cpus.html",
+   "date": "2026-11-13",
+   "publisher": "CNBC",
+   "kind": "video"
+  },
+  {
+   "title": "Watch CNBC's full interview with Cisco CEO Chuck Robbins",
+   "url": "https://www.cnbc.com/video/2026/11/13/watch-cnbcs-full-interview-with-cisco-ceo-chuck-robbins.html",
+   "date": "2026-11-13",
+   "publisher": "CNBC",
+   "kind": "video"
+  }
+ ],
+ "kis": {
+  "ticker": "CSCO",
+  "fetchedAt": "2026-12-04",
+  "source": "한국투자증권 Open API",
+  "per": 29.04,
+  "pbr": 8.32,
+  "eps": 3.76,
+  "bps": 13.11,
+  "shares": 3942450000,
+  "marketCapM": 430121,
+  "high52": 129.3781,
+  "high52Date": "2026-06-04",
+  "low52": 71.8592,
+  "low52Date": "2026-01-12",
+  "last": 109.1,
+  "prevClose": 101.44,
+  "nameKo": "시스코 시스템즈",
+  "nameEn": "CISCO SYSTEMS INC",
+  "listedOn": null,
+  "exchange": "나스닥",
+  "listedShares": 3942450000
+ }
+}

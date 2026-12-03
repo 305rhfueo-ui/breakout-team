@@ -49,9 +49,55 @@ window.TEAM4_DATA = {
         "updated": "2026-09-08 07:05:38"
       },
       "catalyst": {
-        "status": "pending",
-        "category": null,
-        "note": "LLM 촉매 분류 대기"
+        "status": "done",
+        "ticker": "BIIB",
+        "category": 2,
+        "claims": [
+          {
+            "id": "c1",
+            "statement": "12월 3일 바이오젠이 루푸스(전신홍반루푸스) 치료제 후보 리티필리맙의 후기 임상 결과를 발표했다. 제목상 결과는 엇갈렸지만, 1년 이상 기다려 온 임상이라 주가가 크게 반응한 것으로 보인다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Biogen Reports Mixed Late-Stage Results For Litifilimab In Lupus Studies",
+                "publisher": "RTTNews (Nasdaq)",
+                "url": "https://www.nasdaq.com/articles/biogen-reports-mixed-late-stage-results-litifilimab-lupus-studies",
+                "date": "2026-12-03",
+                "quote": "Biogen Reports Mixed Late-Stage Results For Litifilimab In Lupus Studies",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "c2",
+            "statement": "발표 직전인 11월 30일 기사는 바이오젠이 핵심 루푸스 임상 결과를 기다리는 중이며 CEO가 2028년 신제품 출시 가능성을 본다고 전했다. 시장의 관심이 이 결과에 쏠려 있었다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Biogen Awaits Key Lupus Trial Results as CEO Sees Potential for 2028 Launches",
+                "publisher": "MarketBeat (Nasdaq)",
+                "url": "https://www.nasdaq.com/articles/biogen-awaits-key-lupus-trial-results-ceo-sees-potential-2028-launches",
+                "date": "2026-11-30",
+                "quote": "Biogen Awaits Key Lupus Trial Results as CEO Sees Potential for 2028 Launches",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "company": "바이오젠은 다발성경화증과 알츠하이머(레켐비 공동 개발) 등 신경질환 치료제를 파는 대형 제약사다. 시가총액은 약 383억 달러다.",
+        "volumeExplanation": "12월 3일 루푸스 치료제 리티필리맙의 후기 임상 결과가 발표됐고, 결과가 엇갈렸다는 보도가 나왔다. 임상 결과를 기다리던 매수·매도가 한꺼번에 몰리며 거래량이 평소의 5배로 늘었다. 세부 결과(어느 시험이 성공했는지)가 확인되면 이 해석이 맞는지 판단할 수 있다.",
+        "confidence": "medium",
+        "factcheck": {
+          "verdict": "pass",
+          "removed": [],
+          "reason": ""
+        },
+        "categoryName": "바이오·FDA·임상",
+        "isHighlight": false,
+        "researchedOn": "2026-12-04",
+        "carried": false
       },
       "yahooNews": [
         {
@@ -146,9 +192,49 @@ window.TEAM4_DATA = {
         "updated": "2026-09-06 06:05:30"
       },
       "catalyst": {
-        "status": "pending",
-        "category": null,
-        "note": "LLM 촉매 분류 대기"
+        "status": "done",
+        "ticker": "LSCC",
+        "category": 1,
+        "claims": [
+          {
+            "id": "c1",
+            "statement": "이 실적 이후 주가가 계속 올랐다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Lattice Semiconductor 8-K (실적 발표, Item 2.02)",
+                "publisher": "SEC EDGAR",
+                "url": "https://www.sec.gov/Archives/edgar/data/855658/000143774926034452/lscc20260903_8k.htm",
+                "date": "2026-11-02",
+                "quote": "the Company issued a press release announcing the Company's financial results for the quarter ended October 3, 2026",
+                "verified": "ok",
+                "httpStatus": 200
+              },
+              {
+                "title": "Why Is Lattice (LSCC) Up 15% Since Last Earnings Report?",
+                "publisher": "Zacks",
+                "url": "https://www.nasdaq.com/articles/why-lattice-lscc-15-last-earnings-report",
+                "date": "2026-12-02",
+                "quote": "Why Is Lattice (LSCC) Up 15% Since Last Earnings Report?",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ],
+            "statementOriginal": "Lattice는 11월 2일 3분기(2026-10-03 마감) 실적을 발표했고, 매출은 1년 전보다 크게 늘었다. 이 실적 이후 주가가 계속 올랐다."
+          }
+        ],
+        "company": "Lattice Semiconductor는 저전력 FPGA(용도에 맞게 회로를 다시 짤 수 있는 반도체)를 설계해 판다. 통신·데이터센터·산업용 장비 고객에게서 매출을 올린다.",
+        "volumeExplanation": "11월 초 실적 발표 이후 상승 흐름이 이어지며 12월에 주요 이동평균선을 잇따라 넘어 거래량이 늘었다. 다만 12월 4일 하루를 직접 설명하는 새 재료는 확인하지 못했다.",
+        "confidence": "low",
+        "factcheck": {
+          "verdict": "pass",
+          "removed": [],
+          "reason": ""
+        },
+        "categoryName": "어닝 서프라이즈/가이던스 상향",
+        "isHighlight": true,
+        "researchedOn": "2026-12-04",
+        "carried": false
       },
       "yahooNews": [
         {
@@ -236,9 +322,71 @@ window.TEAM4_DATA = {
         "updated": "2026-09-08 06:00:32"
       },
       "catalyst": {
-        "status": "pending",
-        "category": null,
-        "note": "LLM 촉매 분류 대기"
+        "status": "done",
+        "ticker": "SAIC",
+        "category": 1,
+        "company": "SAIC는 미국 정부(국방·정보기관·민간 부처)에 IT 서비스와 시스템 통합을 제공하고 계약 수주로 돈을 버는 회사입니다.",
+        "volumeExplanation": "12월 3일 회계연도 3분기 실적이 시장 예상치를 웃돌고 연간 전망까지 올려, 거래량이 평소의 4배 안팎으로 늘었습니다. 실적 발표와 전망 상향이 같은 날 겹쳐 매수세가 몰렸습니다.",
+        "claims": [
+          {
+            "id": "c1",
+            "statement": "12월 3일 발표한 회계연도 3분기 실적이 시장 예상 매출과 주당순이익을 모두 웃돌았습니다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "SAIC (SAIC) Beats Q3 Earnings and Revenue Estimates",
+                "publisher": "Zacks",
+                "url": "https://www.nasdaq.com/articles/saic-saic-beats-q3-earnings-and-revenue-estimates",
+                "date": "2026-12-03",
+                "quote": "SAIC (SAIC) Beats Q3 Earnings and Revenue Estimates",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "c2",
+            "statement": "회사가 같은 날 연간 전망(가이던스)을 위로 조정했습니다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "SAIC Lifts Annual Outlook",
+                "publisher": "RTTNews",
+                "url": "https://www.nasdaq.com/articles/saic-lifts-annual-outlook",
+                "date": "2026-12-03",
+                "quote": "SAIC Lifts Annual Outlook",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "c3",
+            "statement": "SEC에 실적 발표 8-K(항목 2.02)가 같은 날 제출됐습니다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "SAIC 8-K 2026-12-03 (Item 2.02, 9.01)",
+                "publisher": "SEC EDGAR",
+                "url": "https://www.sec.gov/Archives/edgar/data/1571123/000157112326000154/saic-20261203.htm",
+                "date": "2026-12-03",
+                "quote": "8-K 2026-12-03 items 2.02, 9.01 (실적 발표)",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "confidence": "high",
+        "factcheck": {
+          "verdict": "pass",
+          "removed": [],
+          "reason": ""
+        },
+        "categoryName": "어닝 서프라이즈/가이던스 상향",
+        "isHighlight": true,
+        "researchedOn": "2026-12-04",
+        "carried": false
       },
       "yahooNews": [
         {
@@ -888,9 +1036,61 @@ window.TEAM4_DATA = {
         "updated": "2026-09-08 10:21:22"
       },
       "catalyst": {
-        "status": "pending",
-        "category": null,
-        "note": "LLM 촉매 분류 대기"
+        "status": "done",
+        "ticker": "DSGX",
+        "category": 1,
+        "company": "Descartes는 물류·무역 통관 관련 클라우드 소프트웨어를 구독 방식으로 팔아 돈을 버는 캐나다 회사다. 인수합병으로 사업을 넓혀 왔다.",
+        "volumeExplanation": "12월 2일 장 마감 후 발표한 분기 실적이 매출 16% 증가, 분기 최대 매출로 나오면서 다음 거래일 거래량이 평소의 3배 넘게 늘었다.",
+        "claims": [
+          {
+            "id": "c1",
+            "statement": "2026년 12월 2일 발표한 회계 3분기 매출은 2억 1,830만 달러로 1년 전보다 16% 늘어 분기 최대를 기록했다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Descartes Announces Fiscal 2027 Third Quarter Financial Results",
+                "publisher": "GlobeNewswire",
+                "url": "https://finance.yahoo.com/markets/stocks/articles/descartes-announces-fiscal-2027-third-220000932.html",
+                "date": "2026-12-02",
+                "quote": "Revenues of $218.3 million, up 16% from $187.7 million in the third quarter of fiscal 2026",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "c2",
+            "statement": "근거 없음(출처에 없는 숫자라 제거됨)",
+            "evidence_level": "no_source",
+            "sources": [
+              {
+                "title": "Descartes Announces Fiscal 2027 Third Quarter Financial Results",
+                "publisher": "GlobeNewswire",
+                "url": "https://finance.yahoo.com/markets/stocks/articles/descartes-announces-fiscal-2027-third-220000932.html",
+                "date": "2026-12-02",
+                "quote": "Adjusted EBITDA of $99.9 million, up 17% from $85.5 million in Q3FY26",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ],
+            "statementOriginal": "조정 EBITDA(이자·세금·감가상각 전 이익)는 9,990만 달러로 17% 늘었고 이익률은 46%를 유지했다.",
+            "stripped": true
+          }
+        ],
+        "confidence": "medium",
+        "factcheck": {
+          "verdict": "partial",
+          "removed": [
+            "c3"
+          ],
+          "reason": "",
+          "narrativeFixed": true
+        },
+        "volumeExplanationOriginal": "12월 2일 장 마감 후 발표한 분기 실적이 매출 16% 증가, 분기 최대 매출로 나오면서 다음 거래일 거래량이 평소의 3배 넘게 늘었다. 주당순이익은 예상에 못 미쳤지만 매출·이익 증가와 인수 확대가 관심을 끌었다.",
+        "categoryName": "어닝 서프라이즈/가이던스 상향",
+        "isHighlight": true,
+        "researchedOn": "2026-12-04",
+        "carried": false
       },
       "yahooNews": [
         {
@@ -1509,9 +1709,29 @@ window.TEAM4_DATA = {
         "updated": "2026-09-08 07:23:02"
       },
       "catalyst": {
-        "status": "pending",
-        "category": null,
-        "note": "LLM 촉매 분류 대기"
+        "status": "done",
+        "ticker": "IBM",
+        "category": 6,
+        "claims": [
+          {
+            "id": "c1",
+            "statement": "근거 없음",
+            "evidence_level": "no_source",
+            "sources": []
+          }
+        ],
+        "company": "IBM은 기업용 소프트웨어, 클라우드(Red Hat 포함), 컨설팅, 메인프레임 하드웨어를 팔아 돈을 번다. 양자컴퓨터와 AI 사업도 키우고 있다.",
+        "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다.",
+        "confidence": "low",
+        "factcheck": {
+          "verdict": "pass",
+          "removed": [],
+          "reason": ""
+        },
+        "categoryName": "암묵적(뉴스 없는 이상거래량)",
+        "isHighlight": false,
+        "researchedOn": "2026-12-04",
+        "carried": false
       },
       "yahooNews": [
         {
@@ -1564,9 +1784,29 @@ window.TEAM4_DATA = {
         "updated": "2026-09-08 10:40:45"
       },
       "catalyst": {
-        "status": "pending",
-        "category": null,
-        "note": "LLM 촉매 분류 대기"
+        "status": "done",
+        "ticker": "FBIZ",
+        "category": 6,
+        "claims": [
+          {
+            "id": "c1",
+            "statement": "근거 없음",
+            "evidence_level": "no_source",
+            "sources": []
+          }
+        ],
+        "company": "위스콘신 등 중서부에서 중소기업 대상 대출·예금·자금관리 서비스를 하는 지역은행 지주회사다. 대출 이자와 수수료로 돈을 번다.",
+        "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다.",
+        "confidence": "low",
+        "factcheck": {
+          "verdict": "pass",
+          "removed": [],
+          "reason": "근거 없음으로 분류, category 6 적절"
+        },
+        "categoryName": "암묵적(뉴스 없는 이상거래량)",
+        "isHighlight": false,
+        "researchedOn": "2026-12-04",
+        "carried": false
       },
       "yahooNews": [],
       "nameKo": "퍼스트 비즈니스 파이낸셜 서비시스",
@@ -2158,12 +2398,35 @@ window.TEAM4_DATA = {
         "status": "done",
         "ticker": "SNOW",
         "category": 1,
-        "company": "Snowflake는 기업이 데이터를 클라우드에 저장·분석하도록 하는 소프트웨어를 구독형으로 팔아 돈을 번다. 사용량이 늘수록 매출이 늘어난다.",
-        "volumeExplanation": "12월 2일 장 마감 뒤 마이크로소프트와의 계약 확대가 나와 주가가 시간외에서 8% 올랐다. 이 반응이 다음 거래일 거래량으로 이어졌다.",
         "claims": [
           {
+            "id": "c1",
+            "statement": "12월 2일 장 마감 후 3분기 실적을 냈다. 주당순이익은 예상에 못 미쳤지만 회사의 향후 전망(가이던스)은 시장 예상을 웃돌았고 연간 전망도 올렸다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Snowflake Posts Earnings Miss While Guidance Tops Views",
+                "publisher": "Investor's Business Daily",
+                "url": "https://finance.yahoo.com/m/63a42d1e-49bb-37d1-960c-64ae1c8692db/snowflake-posts-earnings-miss.html",
+                "date": "2026-12-02",
+                "quote": "Snowflake Posts Earnings Miss While Guidance Tops Views",
+                "verified": "ok",
+                "httpStatus": 200
+              },
+              {
+                "title": "Snowflake Raises Full-Year View as AI Demand Boosts Revenue",
+                "publisher": "The Wall Street Journal",
+                "url": "https://finance.yahoo.com/m/93cc337c-5ebe-3bba-b867-284dd8bad990/snowflake-raises-full-year.html",
+                "date": "2026-12-02",
+                "quote": "Snowflake Raises Full-Year View as AI Demand Boosts Revenue",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
             "id": "c2",
-            "statement": "AI·데이터 수요 증가가 이유다.",
+            "statement": "같은 날 마이크로소프트와의 협력을 수십억 달러 규모 약정으로 확대한다고 발표했다.",
             "evidence_level": "sourced",
             "sources": [
               {
@@ -2171,46 +2434,27 @@ window.TEAM4_DATA = {
                 "publisher": "Business Wire",
                 "url": "https://finance.yahoo.com/technology/ai/articles/snowflake-expands-microsoft-collaboration-multi-210700588.html",
                 "date": "2026-12-02",
-                "quote": "Snowflake is making a multi-billion dollar infrastructure commitment to Microsoft Azure over approximately five years",
+                "quote": "Snowflake Expands Microsoft Collaboration with Multi-Billion Dollar Commitment to Accelerate the Agentic Enterprise",
                 "verified": "ok",
                 "httpStatus": 200
               }
-            ],
-            "statementOriginal": "마이크로소프트 애저에 대한 인프라 약정을 기존 10억 달러에서 수십억 달러 규모로 늘렸다. AI·데이터 수요 증가가 이유다."
-          },
-          {
-            "id": "c3",
-            "statement": "장 마감 뒤 주가는 8% 올랐다.",
-            "evidence_level": "sourced",
-            "sources": [
-              {
-                "title": "Snowflake stock soars on solid Q3 revenue, expanded Microsoft deal",
-                "publisher": "Yahoo Finance",
-                "url": "https://finance.yahoo.com/markets/article/snowflake-stock-soars-on-solid-q3-revenue-expanded-microsoft-deal-220011428.html",
-                "date": "2026-12-02",
-                "quote": "Shares were up 8% in after-hours trading, after finishing today's session down 0.3% at just under $299.",
-                "verified": "ok",
-                "httpStatus": 200
-              }
-            ],
-            "statementOriginal": "장 마감 뒤 주가는 8% 올랐다. 정규장은 0.3% 하락한 300달러 안팎에서 끝났다."
+            ]
           }
         ],
+        "company": "Snowflake는 기업이 데이터를 클라우드에 모아 분석하고 AI에 활용하게 해 주는 소프트웨어를 구독·사용량 기반으로 판매해 돈을 번다.",
+        "volumeExplanation": "12월 2일 장 마감 후 낸 3분기 실적에서 이익은 예상에 못 미쳤지만 가이던스(회사 전망)는 예상을 웃돌았고 연간 전망도 올렸다. 마이크로소프트와의 수십억 달러 규모 협력 확대까지 겹쳐 다음 거래일에 거래량이 평소의 약 3배로 늘었다.",
         "confidence": "high",
         "factcheck": {
           "verdict": "partial",
           "removed": [
-            "c1",
-            "c4"
+            "c3"
           ],
-          "reason": "c1: 예상치($1.65B)·EPS(0.57 vs 0.60) Quote에 없음. c4: 연간 전망 가이던스 구체적 수치 미확인",
-          "narrativeFixed": true
+          "reason": "c3의 '항목 5.02 임원 변동 공시'가 SEC 8-K quote(items 2.02, 9.01)에 없음"
         },
-        "volumeExplanationOriginal": "12월 2일 장 마감 뒤 3분기 매출이 예상치를 넘고 마이크로소프트와의 계약 확대가 함께 나와 주가가 시간외에서 올랐다. 이 반응이 다음 거래일 거래량으로 이어졌다.",
         "categoryName": "어닝 서프라이즈/가이던스 상향",
         "isHighlight": true,
-        "researchedOn": "2026-12-03",
-        "carried": true
+        "researchedOn": "2026-12-04",
+        "carried": false
       },
       "yahooNews": [
         {
@@ -3029,9 +3273,56 @@ window.TEAM4_DATA = {
         "updated": "2026-09-08 06:24:54"
       },
       "catalyst": {
-        "status": "pending",
-        "category": null,
-        "note": "LLM 촉매 분류 대기"
+        "status": "done",
+        "ticker": "PANW",
+        "category": 5,
+        "claims": [
+          {
+            "id": "c1",
+            "statement": "회사 발표는 없었고, 같은 날 아마존 클라우드 행사에서 경쟁사 CrowdStrike·Fortinet이 AI 보안 신제품을 내놓으며 보안 소프트웨어 업종 전체가 올랐다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Why Did Palo Alto Networks Stock Jump?",
+                "publisher": "Trefis",
+                "url": "https://www.trefis.com/stock/panw/articles/630112/why-did-palo-alto-networks-stock-jump-2/2026-12-01",
+                "date": "2026-12-01",
+                "quote": "Monday brought product news at Amazon's yearly cloud conference. CrowdStrike showed new tools for securing AI in the cloud, and Fortinet announced new protections for AI applications on Amazon's cloud.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ],
+            "statementOriginal": "11월 30일 PANW 주가가 10.1% 올랐다. 회사 발표는 없었고, 같은 날 아마존 클라우드 행사에서 경쟁사 CrowdStrike·Fortinet이 AI 보안 신제품을 내놓으며 보안 소프트웨어 업종 전체가 올랐다."
+          },
+          {
+            "id": "c2",
+            "statement": "앞서 11월 18일 실적에서 매출 34.5억 달러로 예상치를 4.2% 웃돌았고 연간 가이던스를 전 항목 상향해, 투자심리 바탕이 됐다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "[27Q1 Review] 차세대 보안 ARR 66% 증가에 연간 가이던스 전 항목 상향, 투자의견 매수 상향",
+                "publisher": "대신증권",
+                "url": "https://rreport.einfomax.co.kr/report/eqmzeggikkclklxgcgxegci.pdf",
+                "date": "2026-11-18",
+                "quote": "실적: 매출 34.5억달러로 컨센서스 4.2% 상회, 성장률 세 분기 연속 상승",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "company": "팔로알토 네트웍스는 방화벽·클라우드·보안운영 소프트웨어를 구독 형태로 파는 글로벌 사이버 보안 기업이다. 시가총액은 약 3,268억 달러다.",
+        "volumeExplanation": "11월 30일 아마존 클라우드 행사에서 AI 보안 신제품이 잇따라 나오자 보안주 전반에 매수세가 몰려 PANW가 10.1% 올랐고 거래량이 늘었다. 11월 18일 실적 상회와 가이던스 상향이 이 흐름의 바탕이었다. 업종 호재이므로 이후 보안주 강세가 이어지는지가 이 설명이 맞는지 가르는 기준이다.",
+        "confidence": "medium",
+        "factcheck": {
+          "verdict": "pass",
+          "removed": [],
+          "reason": "c2의 '연간 가이던스 전 항목 상향'이 출처 제목에 명시됨"
+        },
+        "categoryName": "매크로·정책·산업 돌파",
+        "isHighlight": true,
+        "researchedOn": "2026-12-04",
+        "carried": false
       },
       "yahooNews": [
         {
@@ -3087,9 +3378,71 @@ window.TEAM4_DATA = {
         "updated": "2026-06-12 09:05:47"
       },
       "catalyst": {
-        "status": "pending",
-        "category": null,
-        "note": "LLM 촉매 분류 대기"
+        "status": "done",
+        "ticker": "DOCU",
+        "category": 1,
+        "company": "Docusign은 전자서명과 계약 관리 소프트웨어를 구독 형태로 팔아 돈을 번다. 최근에는 계약서를 AI로 분석·관리하는 IAM 제품을 키우고 있다.",
+        "volumeExplanation": "12월 3일 장 마감 후 3분기 실적을 발표했고, 매출이 늘고 연간 전망도 올려 다음 거래일인 12월 4일 거래량이 평소의 2.6배로 늘었다. 다만 성장률은 한 자릿수 후반대다.",
+        "claims": [
+          {
+            "id": "c1",
+            "statement": "12월 3일 발표한 회계 3분기 매출은 8억 9,690만 달러로 1년 전보다 9.6% 늘었다. 환율 효과 약 1%포인트가 포함된 수치다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Docusign Announces Third Quarter Fiscal 2027 Financial Results; Company Increases Fiscal Year 2027 Guidance for Revenue, ARR and IAM's Percentage of Total ARR",
+                "publisher": "PR Newswire",
+                "url": "https://finance.yahoo.com/markets/stocks/articles/docusign-announces-third-quarter-fiscal-210500443.html",
+                "date": "2026-12-03",
+                "quote": "Revenue was $896.9 million, a 9.6% year-over-year increase including a benefit of approximately 1.0% from the impact of foreign exchange rates.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "c2",
+            "statement": "회사가 연간 매출·ARR(연간 반복 매출) 전망을 올렸다. IAM 비중도 17.4%로 한 분기 새 15.1%에서 높아졌다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Docusign Announces Third Quarter Fiscal 2027 Financial Results; Company Increases Fiscal Year 2027 Guidance for Revenue, ARR and IAM's Percentage of Total ARR",
+                "publisher": "PR Newswire",
+                "url": "https://finance.yahoo.com/markets/stocks/articles/docusign-announces-third-quarter-fiscal-210500443.html",
+                "date": "2026-12-03",
+                "quote": "Intelligent Agreement Management (\"IAM\") represented 17.4% of our total Annual Recurring Revenue (\"ARR\") as of October 31, 2026, compared to 15.1% of our total ARR as of July 31, 2026.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "c3",
+            "statement": "언론도 3분기 실적이 예상을 웃돌고 전망이 올랐다고 보도했다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "DocuSign shares rise on Q3 beat, raised guidance",
+                "publisher": "Investing.com",
+                "url": "https://finance.yahoo.com/markets/stocks/articles/docusign-shares-rise-q3-beat-214853549.html",
+                "date": "2026-12-03",
+                "quote": "DocuSign shares rise on Q3 beat, raised guidance",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "confidence": "medium",
+        "factcheck": {
+          "verdict": "pass",
+          "removed": [],
+          "reason": "c1 숫자 모두 일치, c2 가이던스는 제목에, IAM 비중은 quote에 명시, c3 완전"
+        },
+        "categoryName": "어닝 서프라이즈/가이던스 상향",
+        "isHighlight": true,
+        "researchedOn": "2026-12-04",
+        "carried": false
       },
       "yahooNews": [
         {
@@ -3841,9 +4194,29 @@ window.TEAM4_DATA = {
         "updated": "2026-09-08 09:03:02"
       },
       "catalyst": {
-        "status": "pending",
-        "category": null,
-        "note": "LLM 촉매 분류 대기"
+        "status": "done",
+        "ticker": "NET",
+        "category": 6,
+        "claims": [
+          {
+            "id": "c1",
+            "statement": "근거 없음",
+            "evidence_level": "no_source",
+            "sources": []
+          }
+        ],
+        "company": "Cloudflare는 기업 웹사이트의 보안·속도·클라우드 네트워크 서비스를 구독 형태로 팔아 돈을 번다. 최근 분기 매출은 7.8억 달러로 1년 전보다 39% 늘었다.",
+        "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다.",
+        "confidence": "low",
+        "factcheck": {
+          "verdict": "pass",
+          "removed": [],
+          "reason": "근거 없음으로 분류, category 6 적절"
+        },
+        "categoryName": "암묵적(뉴스 없는 이상거래량)",
+        "isHighlight": false,
+        "researchedOn": "2026-12-04",
+        "carried": false
       },
       "yahooNews": [
         {
@@ -3896,9 +4269,29 @@ window.TEAM4_DATA = {
         "updated": "2026-09-08 06:58:42"
       },
       "catalyst": {
-        "status": "pending",
-        "category": null,
-        "note": "LLM 촉매 분류 대기"
+        "status": "done",
+        "ticker": "FTNT",
+        "category": 6,
+        "claims": [
+          {
+            "id": "c1",
+            "statement": "근거 없음",
+            "evidence_level": "no_source",
+            "sources": []
+          }
+        ],
+        "company": "포티넷은 기업용 방화벽과 보안 장비, 구독형 보안 서비스를 팔아 돈을 버는 사이버보안 회사입니다.",
+        "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다.",
+        "confidence": "low",
+        "factcheck": {
+          "verdict": "pass",
+          "removed": [],
+          "reason": ""
+        },
+        "categoryName": "암묵적(뉴스 없는 이상거래량)",
+        "isHighlight": false,
+        "researchedOn": "2026-12-04",
+        "carried": false
       },
       "yahooNews": [
         {
@@ -3958,9 +4351,29 @@ window.TEAM4_DATA = {
         "updated": "2026-09-08 09:04:00"
       },
       "catalyst": {
-        "status": "pending",
-        "category": null,
-        "note": "LLM 촉매 분류 대기"
+        "status": "done",
+        "ticker": "BAH",
+        "category": 6,
+        "claims": [
+          {
+            "id": "c1",
+            "statement": "근거 없음",
+            "evidence_level": "no_source",
+            "sources": []
+          }
+        ],
+        "company": "미국 연방정부(국방·정보기관 등)를 상대로 기술 컨설팅과 AI·사이버보안 서비스를 제공해 돈을 번다.",
+        "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다.",
+        "confidence": "low",
+        "factcheck": {
+          "verdict": "pass",
+          "removed": [],
+          "reason": ""
+        },
+        "categoryName": "암묵적(뉴스 없는 이상거래량)",
+        "isHighlight": false,
+        "researchedOn": "2026-12-04",
+        "carried": false
       },
       "yahooNews": [
         {
@@ -4655,9 +5068,44 @@ window.TEAM4_DATA = {
         "updated": "2026-09-08 10:17:18"
       },
       "catalyst": {
-        "status": "pending",
-        "category": null,
-        "note": "LLM 촉매 분류 대기"
+        "status": "done",
+        "ticker": "ZS",
+        "category": 3,
+        "claims": [
+          {
+            "id": "c1",
+            "statement": "11월 23일 CrowdStrike가 Zscaler를 약 439억 달러 규모 전액 주식 교환으로 인수하기로 했다. Zscaler 주식 1주당 CrowdStrike 주식 1.135주를 받는다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "CrowdStrike bets on network security with $43.9 billion Zscaler deal",
+                "publisher": "Khaleej Times",
+                "url": "https://www.khaleejtimes.com/tech/crowdstrike-bets-network-security-zscaler-deal",
+                "date": "2026-11-23",
+                "quote": "Upon completion of the merger, Zscaler stockholders will receive 1.135 shares of CrowdStrike Class A common stock for each share of Zscaler common stock",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "company": "Zscaler는 기업 인터넷 접속과 앱 사용을 클라우드로 보호하는 보안 소프트웨어를 구독 방식으로 판다. 분기 매출은 약 9억 달러로 1년 전보다 25% 늘었다.",
+        "volumeExplanation": "11월 23일 인수 발표 이후 거래량이 증가했다.",
+        "confidence": "medium",
+        "factcheck": {
+          "verdict": "partial",
+          "removed": [
+            "c2",
+            "c3"
+          ],
+          "reason": "c2의 2028년 완료시기와 승인 조건, c3의 거래량 2배 및 주가 연동 주장이 제공된 quote에 명시되지 않음",
+          "narrativeFixed": true
+        },
+        "volumeExplanationOriginal": "11월 23일 CrowdStrike가 Zscaler를 주식 교환 방식으로 인수하기로 발표한 뒤, 12월 초에도 CrowdStrike 주가 변동에 맞춰 Zscaler 거래가 평소의 2배 넘게 이어졌다. 12월 3일 거래량 급증의 직접 원인은 이 인수 건과 연동된 매매로 보이며 당일 별도 신규 뉴스는 확인되지 않았다.",
+        "categoryName": "대형 파트너십·공급계약",
+        "isHighlight": false,
+        "researchedOn": "2026-12-04",
+        "carried": false
       },
       "yahooNews": [
         {
@@ -4731,9 +5179,29 @@ window.TEAM4_DATA = {
         "updated": "2026-09-08 10:48:39"
       },
       "catalyst": {
-        "status": "pending",
-        "category": null,
-        "note": "LLM 촉매 분류 대기"
+        "status": "done",
+        "ticker": "CVLT",
+        "category": 6,
+        "claims": [
+          {
+            "id": "c1",
+            "statement": "근거 없음",
+            "evidence_level": "no_source",
+            "sources": []
+          }
+        ],
+        "company": "Commvault는 기업의 데이터를 백업하고 랜섬웨어 같은 사고 뒤 복구해 주는 소프트웨어를 구독 형태로 팔아 돈을 번다.",
+        "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다.",
+        "confidence": "low",
+        "factcheck": {
+          "verdict": "pass",
+          "removed": [],
+          "reason": ""
+        },
+        "categoryName": "암묵적(뉴스 없는 이상거래량)",
+        "isHighlight": false,
+        "researchedOn": "2026-12-04",
+        "carried": false
       },
       "yahooNews": [
         {
@@ -5479,9 +5947,29 @@ window.TEAM4_DATA = {
         "updated": "2026-09-07 07:55:37"
       },
       "catalyst": {
-        "status": "pending",
-        "category": null,
-        "note": "LLM 촉매 분류 대기"
+        "status": "done",
+        "ticker": "CACI",
+        "category": 6,
+        "claims": [
+          {
+            "id": "c1",
+            "statement": "근거 없음",
+            "evidence_level": "no_source",
+            "sources": []
+          }
+        ],
+        "company": "CACI는 미국 국방·정보기관에 IT 서비스와 첨단 전자 시스템을 공급하는 정부 계약 기업이다. 수주 잔고를 기반으로 매출을 올린다.",
+        "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다.",
+        "confidence": "low",
+        "factcheck": {
+          "verdict": "pass",
+          "removed": [],
+          "reason": ""
+        },
+        "categoryName": "암묵적(뉴스 없는 이상거래량)",
+        "isHighlight": false,
+        "researchedOn": "2026-12-04",
+        "carried": false
       },
       "yahooNews": [
         {
@@ -6152,9 +6640,65 @@ window.TEAM4_DATA = {
         "updated": "2026-09-09 06:38:16"
       },
       "catalyst": {
-        "status": "pending",
-        "category": null,
-        "note": "LLM 촉매 분류 대기"
+        "status": "done",
+        "ticker": "CRWD",
+        "category": 3,
+        "claims": [
+          {
+            "id": "c1",
+            "statement": "CrowdStrike가 439억 달러 규모로 Zscaler를 인수하는 계약이 11월 하순 실적 발표와 함께 공개됐고, 12월 초에도 관련 기사가 이어졌다. 사이버보안 업계 사상 최대 인수 거래다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "CrowdStrike Q3 Earnings Call Details $43.9 Billion Zscaler Deal",
+                "publisher": "Zacks (Nasdaq)",
+                "url": "https://www.nasdaq.com/articles/crowdstrike-q3-earnings-call-details-439-billion-zscaler-deal",
+                "date": "2026-12-02",
+                "quote": "CrowdStrike Q3 Earnings Call Details $43.9 Billion Zscaler Deal",
+                "verified": "ok",
+                "httpStatus": 200
+              },
+              {
+                "title": "[크라우드스트라이크 홀딩스 (NAS:CRWD)] 지스케일러 인수로 네트워크 보안 강화",
+                "publisher": "신한투자증권 (연합인포맥스)",
+                "url": "https://rreport.einfomax.co.kr/report/eqmzzxckeexeixzgcgxegck.pdf",
+                "date": "2026-11-25",
+                "quote": "지스케일러와 사이버보안 사상 최대 인수 거래 발표",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "c2",
+            "statement": "성장세가 이어지고 있다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "SEC EDGAR 실적표 (분기 2026-07-31)",
+                "publisher": "SEC EDGAR",
+                "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001535527&type=10-Q",
+                "date": "2026-07-31",
+                "quote": "revenue 1470897000, yoy revenue 25.8",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ],
+            "statementOriginal": "분기 매출은 1년 전보다 25.8% 늘어난 14억 7천만 달러였다. 성장세가 이어지고 있다."
+          }
+        ],
+        "company": "CrowdStrike는 PC·서버·클라우드를 지키는 보안 소프트웨어를 구독 형태로 팔아 돈을 번다. 최근 AI 보안 상품 수요가 늘며 매출이 분기 25% 안팎 성장하고 있다.",
+        "volumeExplanation": "11월 하순 실적 발표와 함께 439억 달러 규모 Zscaler 인수가 공개돼, 12월 초까지 인수 관련 분석 기사가 이어지며 거래량이 늘었다. 인수가 맞는 선택인지(통합 성과, 가격 부담)가 확인되면 이 이야기의 방향이 갈린다.",
+        "confidence": "medium",
+        "factcheck": {
+          "verdict": "partial",
+          "removed": [],
+          "reason": "c1 statement의 '11월 하순'은 source quote나 title에 명시되지 않아 제거 필요"
+        },
+        "categoryName": "대형 파트너십·공급계약",
+        "isHighlight": false,
+        "researchedOn": "2026-12-04",
+        "carried": false
       },
       "yahooNews": []
     },
@@ -6195,9 +6739,29 @@ window.TEAM4_DATA = {
         "updated": "2026-09-20 06:33:39"
       },
       "catalyst": {
-        "status": "pending",
-        "category": null,
-        "note": "LLM 촉매 분류 대기"
+        "status": "done",
+        "ticker": "BH.A",
+        "category": 6,
+        "claims": [
+          {
+            "id": "c1",
+            "statement": "근거 없음",
+            "evidence_level": "no_source",
+            "sources": []
+          }
+        ],
+        "company": "Biglari Holdings는 스테이크 앤 셰이크 등 레스토랑을 운영하고, 보험과 석유·가스 사업도 가진 지주회사다.",
+        "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다",
+        "confidence": "low",
+        "factcheck": {
+          "verdict": "pass",
+          "removed": [],
+          "reason": ""
+        },
+        "categoryName": "암묵적(뉴스 없는 이상거래량)",
+        "isHighlight": false,
+        "researchedOn": "2026-12-04",
+        "carried": false
       },
       "yahooNews": [],
       "nameKo": "비글래리 홀딩스 A",
@@ -6737,9 +7301,29 @@ window.TEAM4_DATA = {
         "updated": "2026-09-08 08:18:06"
       },
       "catalyst": {
-        "status": "pending",
-        "category": null,
-        "note": "LLM 촉매 분류 대기"
+        "status": "done",
+        "ticker": "PLUS",
+        "category": 6,
+        "claims": [
+          {
+            "id": "c1",
+            "statement": "근거 없음",
+            "evidence_level": "no_source",
+            "sources": []
+          }
+        ],
+        "company": "ePlus는 기업에 IT 장비·소프트웨어를 판매하고 구축을 돕는 기술 솔루션 업체다. 장비 재판매와 금융(리스) 서비스로 돈을 번다.",
+        "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다.",
+        "confidence": "low",
+        "factcheck": {
+          "verdict": "pass",
+          "removed": [],
+          "reason": ""
+        },
+        "categoryName": "암묵적(뉴스 없는 이상거래량)",
+        "isHighlight": false,
+        "researchedOn": "2026-12-04",
+        "carried": false
       },
       "yahooNews": [
         {
@@ -7331,9 +7915,29 @@ window.TEAM4_DATA = {
         "updated": "2026-09-09 06:30:21"
       },
       "catalyst": {
-        "status": "pending",
-        "category": null,
-        "note": "LLM 촉매 분류 대기"
+        "status": "done",
+        "ticker": "SSNC",
+        "category": 6,
+        "claims": [
+          {
+            "id": "c1",
+            "statement": "근거 없음",
+            "evidence_level": "no_source",
+            "sources": []
+          }
+        ],
+        "company": "SS&C는 펀드·자산운용사에 운용 관리, 투자자 서비스, 소프트웨어를 제공해 구독·수수료로 돈을 번다.",
+        "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다.",
+        "confidence": "low",
+        "factcheck": {
+          "verdict": "pass",
+          "removed": [],
+          "reason": ""
+        },
+        "categoryName": "암묵적(뉴스 없는 이상거래량)",
+        "isHighlight": false,
+        "researchedOn": "2026-12-04",
+        "carried": false
       },
       "yahooNews": [
         {
@@ -7984,9 +8588,29 @@ window.TEAM4_DATA = {
         "updated": "2026-09-07 06:50:45"
       },
       "catalyst": {
-        "status": "pending",
-        "category": null,
-        "note": "LLM 촉매 분류 대기"
+        "status": "done",
+        "ticker": "RRBI",
+        "category": 6,
+        "claims": [
+          {
+            "id": "c1",
+            "statement": "근거 없음",
+            "evidence_level": "no_source",
+            "sources": []
+          }
+        ],
+        "company": "루이지애나 주에서 28개 지점을 운영하는 지역은행 지주회사로, 대출 이자와 예금 영업으로 돈을 법니다.",
+        "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다.",
+        "confidence": "low",
+        "factcheck": {
+          "verdict": "pass",
+          "removed": [],
+          "reason": ""
+        },
+        "categoryName": "암묵적(뉴스 없는 이상거래량)",
+        "isHighlight": false,
+        "researchedOn": "2026-12-04",
+        "carried": false
       },
       "yahooNews": [],
       "nameKo": "레드 리버 뱅크셰어스",
@@ -8618,14 +9242,14 @@ window.TEAM4_DATA = {
   ],
   "excludedMa150Unknown": [],
   "research_coverage": {
-    "done": 2,
+    "done": 21,
     "total": 21,
-    "cap": null,
-    "pending": 19,
+    "cap": 20,
+    "pending": 0,
     "failed": 0,
-    "carried": 2,
+    "carried": 1,
     "ineligible": 0,
-    "note": "21종목 중 2종목을 조사했습니다. 그중 2종목은 최근 조사분을 이월했습니다(조사일 표기). 나머지 19종목은 이번 실행의 LLM 단계에서 조사합니다. 150일선 위 거래량 급증 종목 전원이 대상입니다. 뉴스·8-K 자료가 그대로면 지난 결과를 이월합니다."
+    "note": "그중 1종목은 최근 조사분을 이월했습니다(조사일 표기). 150일선 위 거래량 급증 종목 전원을 조사합니다. 뉴스·8-K 자료가 그대로면 지난 결과를 이월합니다."
   },
   "llmCarried": {
     "highlights": [
@@ -8658,5 +9282,50 @@ window.TEAM4_DATA = {
     "sectorSignal": "실적·전망 호재 4건이 에너지(SU), 소매(SIG), 소프트웨어(OKTA, SNOW)로 흩어져 있어 한 업종 쏠림은 보이지 않는다. 산업 변화 호재는 통신 주파수 관련 1건뿐이다.",
     "caution": "SIG는 순이익은 예상을 넘었지만 매출 전망을 낮춰 주가가 내렸으니 호재로만 보면 안 된다. SNOW의 8% 상승은 장 마감 뒤 가격이라 정규장 반응은 확인이 필요하고, OKTA는 입력에 구체 수치가 없다.",
     "researchedOn": "2026-12-03"
+  },
+  "llm": {
+    "highlights": [
+      {
+        "ticker": "LSCC",
+        "category": 1,
+        "oneLine": "3분기 매출이 1년 전보다 크게 늘었고, 실적 발표 뒤 주가가 계속 올랐다."
+      },
+      {
+        "ticker": "SAIC",
+        "category": 1,
+        "oneLine": "3분기 매출·주당순이익이 예상을 웃돌았고 연간 전망도 올렸다."
+      },
+      {
+        "ticker": "DSGX",
+        "category": 1,
+        "oneLine": "3분기 매출 2억 1,830만 달러(+16%)로 분기 최대, 조정 EBITDA 9,990만 달러(+17%)."
+      },
+      {
+        "ticker": "SNOW",
+        "category": 1,
+        "oneLine": "주당순이익은 예상 미달이지만 향후 전망이 예상을 웃돌고 연간 전망도 올렸다."
+      },
+      {
+        "ticker": "DOCU",
+        "category": 1,
+        "oneLine": "3분기 매출 8억 9,690만 달러(+9.6%), 연간 매출·ARR 전망을 올렸다."
+      },
+      {
+        "ticker": "PANW",
+        "category": 5,
+        "oneLine": "회사 발표 없이 보안 소프트웨어 업종이 함께 올라 11월 30일 10.1% 상승했다."
+      }
+    ],
+    "sectorSignal": "실적 호재 5건 중 SNOW·DOCU는 소프트웨어, SAIC은 정부 IT 서비스 쪽입니다. 업종 호재 1건(PANW)과 CRWD·ZS 인수 소식까지 합치면 보안·소프트웨어에 몰린 모습입니다.",
+    "caution": "LSCC는 근거가 매출이 \"크게 늘었다\"는 설명뿐이라 구체 수치가 없고, SNOW는 주당순이익이 예상에 못 미친 점도 같이 봐야 합니다. 차트 모양은 판정하지 않았으니 직접 확인하세요.",
+    "researchedOn": "2026-12-04"
+  },
+  "reusedFrom": null,
+  "byCategory": {
+    "1": 5,
+    "2": 1,
+    "3": 2,
+    "5": 1,
+    "6": 12
   }
 };

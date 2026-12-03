@@ -1,0 +1,817 @@
+{
+ "ticker": "CSCO",
+ "date": "2026-12-04",
+ "session": "2026-12-03",
+ "source": "list",
+ "plan": {
+  "ticker": "CSCO",
+  "name": "시스코 시스템즈",
+  "sector": "Technology",
+  "industry": "Communication Equipment",
+  "price": 109.05999755859375,
+  "grade": "C",
+  "state": "pre",
+  "pivot": 118.65,
+  "stop": 114.47,
+  "distToPivotPct": -8.08,
+  "distToPivotAdr": -2.11,
+  "riskPerSharePct": 3.52,
+  "adrPct": 3.83,
+  "extensionAdr": 2.7,
+  "breakDate": null,
+  "metrics": {
+   "baseBars": 40,
+   "baseWeeks": 8,
+   "depthPct": 24.2,
+   "priorMovePct": 13.5,
+   "higherLows": 0,
+   "contraction": 0.87,
+   "closeRange10Adr": 4.4,
+   "surf10": 2.7,
+   "surf20": 2.78,
+   "slope20": -0.71,
+   "baseLow": 89.99,
+   "lastSwingLow": 89.99
+  },
+  "reasons": [
+   "✗ 선행 상승 +14%",
+   "베이스 8주",
+   "깊이 24.2%",
+   "✗ 저점 상승 0회",
+   "진폭 0.87배 · 10일 종가폭 4.4 ADR",
+   "✗ 10일선 +2.7 ADR · 20일선 +2.8 ADR",
+   "✗ 20일선 기울기 -0.71%"
+  ],
+  "earnings": null
+ },
+ "site": {
+  "rs": {
+   "m1": {
+    "v": 0.0812014588579357,
+    "pct": 80.11722272317402
+   },
+   "m3": {
+    "v": 0.061140039307540923,
+    "pct": 49.90982867448152
+   },
+   "m6": {
+    "v": -0.0263659388822875,
+    "pct": 28.89990982867448
+   }
+  },
+  "ret1m": 5.26,
+  "ret3m": 0.05,
+  "ret6m": -9.25,
+  "marketCap": "401.03B",
+  "volx": 1.51,
+  "volSurgeWk": 1.48,
+  "high52": 84.29,
+  "newHigh52": false,
+  "adr": 3.83,
+  "div50": 4.25,
+  "div200": 6.04,
+  "targetStatus": true,
+  "saleCy": 18.75,
+  "saleNy": 8.52,
+  "epsCy": 26.46,
+  "epsNy": 10.48,
+  "cyTrend": 6.49,
+  "nyTrend": 7.6,
+  "est": {
+   "cyCur": 5.47566,
+   "cy30": 5.14204,
+   "nyCur": 6.04935,
+   "ny30": 5.62203
+  },
+  "fs": {
+   "sale": [
+    17.58,
+    11.96,
+    9.71
+   ],
+   "ni": [
+    51.33,
+    35.41,
+    30.77
+   ],
+   "opm": [
+    24.72,
+    25,
+    24.63
+   ],
+   "updated": "2026-09-08 06:18:04"
+  },
+  "qualifiedBy": [],
+  "top2Since": {
+   "m1": null,
+   "m3": null,
+   "m6": null
+  },
+  "top2Streak": {
+   "m1": 0,
+   "m3": 0,
+   "m6": 0
+  }
+ },
+ "eye": null,
+ "detail": {
+  "fetchedAt": "2026-12-04",
+  "nameKo": "시스코 시스템즈",
+  "nameEn": "CISCO SYSTEMS INC",
+  "financials": {
+   "profitLabel": "영업이익",
+   "marginLabel": "영업이익률",
+   "unit": "USD",
+   "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000858877&type=10-Q",
+   "quarters": [
+    {
+     "periodEnd": "2026-10-24",
+     "derived": false,
+     "revenue": 18517000000,
+     "profit": 5598000000,
+     "netIncome": 4552000000,
+     "margin": 30.2,
+     "yoy": {
+      "revenue": 24.4,
+      "profit": 66.5,
+      "netIncome": 59.2,
+      "priorEnd": "2025-10-25"
+     }
+    },
+    {
+     "periodEnd": "2026-07-25",
+     "derived": true,
+     "revenue": 17252000000,
+     "profit": 4264000000,
+     "netIncome": 3859000000,
+     "margin": 24.7,
+     "yoy": {
+      "revenue": 17.6,
+      "profit": 38.1,
+      "netIncome": 51.3,
+      "priorEnd": "2025-07-26"
+     }
+    },
+    {
+     "periodEnd": "2026-04-25",
+     "derived": false,
+     "revenue": 15841000000,
+     "profit": 3960000000,
+     "netIncome": 3373000000,
+     "margin": 25,
+     "yoy": {
+      "revenue": 12,
+      "profit": 23.7,
+      "netIncome": 35.4,
+      "priorEnd": "2025-04-26"
+     }
+    },
+    {
+     "periodEnd": "2026-01-24",
+     "derived": false,
+     "revenue": 15349000000,
+     "profit": 3781000000,
+     "netIncome": 3175000000,
+     "margin": 24.6,
+     "yoy": {
+      "revenue": 9.7,
+      "profit": 21.5,
+      "netIncome": 30.8,
+      "priorEnd": "2025-01-25"
+     }
+    }
+   ]
+  },
+  "news": {
+   "items": [
+    {
+     "title": "Cisco Systems Sees AI Fueling Optics Growth as Hyperscaler Demand Ramps Up",
+     "url": "https://www.nasdaq.com/articles/cisco-systems-sees-ai-fueling-optics-growth-hyperscaler-demand-ramps",
+     "date": "2026-12-02",
+     "publisher": "MarketBeat"
+    },
+    {
+     "title": "Cisco (CSCO) Upgraded to Strong Buy: Here's Why",
+     "url": "https://www.nasdaq.com/articles/cisco-csco-upgraded-strong-buy-heres-why",
+     "date": "2026-11-27",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Wall Street Analysts Think Cisco (CSCO) Is a Good Investment: Is It?",
+     "url": "https://www.nasdaq.com/articles/wall-street-analysts-think-cisco-csco-good-investment-it",
+     "date": "2026-11-27",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Investors Heavily Search Cisco Systems, Inc. (CSCO): Here is What You Need to Know",
+     "url": "https://www.nasdaq.com/articles/investors-heavily-search-cisco-systems-inc-csco-here-what-you-need-know",
+     "date": "2026-11-27",
+     "publisher": "Zacks"
+    }
+   ]
+  },
+  "filings": [
+   {
+    "form": "8-K",
+    "filingDate": "2026-11-12",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/858877/000085887726000170/csco-20261112.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-10-09",
+    "itemsKo": [
+     "임원 변동"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/858877/000085887726000156/csco-20261007.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-08-12",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/858877/000085887726000106/csco-20260812.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-05-13",
+    "itemsKo": [
+     "실적 발표",
+     "2.05",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/858877/000085887726000075/csco-20260513.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-05-01",
+    "itemsKo": [
+     "임원 변동"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/858877/000085887726000057/csco-20260427.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-04-06",
+    "itemsKo": [
+     "임원 변동"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/858877/000085887726000048/csco-20260331.htm"
+   }
+  ],
+  "krReports": {
+   "total": 4,
+   "reports": [
+    {
+     "date": "2026-08-14",
+     "broker": "키움증권",
+     "analyst": "김승혁",
+     "title": "[시스코 시스템즈 (NAS:CSCO)] Scale-Across의 시대가 온다",
+     "summary": "- 시스코는 네트워크 인프라, 보안 솔루션 등을 보유한 글로벌 네트워크 장비 기업- FY4Q26 실적은 가이던스 상단을 상회했고 FY27 AI 매출은 백로그 기반 80% 확보- Scale-Across 광모듈 기회가 마진 우려를 점차 상쇄하며 긍정적 흐름을 전망",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlxxzmkzleclgegcgxegck.pdf",
+     "pages": "6"
+    },
+    {
+     "date": "2026-08-13",
+     "broker": "한화증권",
+     "analyst": "박제인",
+     "title": "[시스코 시스템즈 (NAS:CSCO)] Earnings Flash",
+     "summary": "- 매출액 173억 달러(YoY +17.6%), EPS 1.22달러(YoY +23.2%)로 각각 예상치 2.4%, 4.3% 상회하며 사상 최고치 기록- 조정 영업이익도 62억 달러(YoY +23.2%)로 사상 최대. 메모리 비용 증가로 GPM은 66.3%(YoY -2.1%p)로 하락- 호실적과 양호한 FY2027 가이던스에도 높아진 시장 기대치와 마진 부담으로 시간 외 4% 하락",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlxxcxzzqqzzqxgcgxegck.pdf",
+     "pages": "1"
+    },
+    {
+     "date": "2026-08-12",
+     "broker": "대신증권",
+     "analyst": "조재운",
+     "title": "[시스코 시스템즈 (NAS:CSCO)] [26Q4 Review] 슈퍼사이클 선언, 마진이 발목, 투자의견 매수 상향",
+     "summary": "- Q4 매출 172.5억 달러 +18%, 가이던스 상단 초과- FY27 가이던스 컨센 6% 상회, AI 매출 75억 제시- 총이익률 65~66% 추가 하락 예고가 상쇄 요인",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlxxzxcxlclcxcgcgxegck.pdf",
+     "pages": "7"
+    },
+    {
+     "date": "2026-05-15",
+     "broker": "키움증권",
+     "analyst": "김승혁",
+     "title": "[시스코 시스템즈 (NAS:CSCO)] 퀀텀 점프를 보여준 AI 인프라 수주",
+     "summary": "- 시스코는 네트워크 인프라, 보안 솔루션 등을 보유한 글로벌 네트워크 장비 기업- FY3Q26, AI 인프라 수주 가이던스를 50억→90억 달러로 크게 상향하는 등 고무적- 하이퍼스케일러와 일반 기업들의 수요 견인 속 긍정적 성장 경로 전망",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqqlqxxmcxzlgllgcgxegck.pdf",
+     "pages": "5"
+    }
+   ]
+  }
+ },
+ "detailNote": null,
+ "reportPdfs": [
+  {
+   "file": "CSCO-report1.pdf",
+   "broker": "키움증권",
+   "analyst": "김승혁",
+   "date": "2026-08-14",
+   "title": "[시스코 시스템즈 (NAS:CSCO)] Scale-Across의 시대가 온다",
+   "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlxxzmkzleclgegcgxegck.pdf",
+   "pages": "6"
+  },
+  {
+   "file": "CSCO-report2.pdf",
+   "broker": "한화증권",
+   "analyst": "박제인",
+   "date": "2026-08-13",
+   "title": "[시스코 시스템즈 (NAS:CSCO)] Earnings Flash",
+   "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlxxcxzzqqzzqxgcgxegck.pdf",
+   "pages": "1"
+  }
+ ],
+ "cnbc": [
+  {
+   "title": "Cisco beats on earnings, says AI infrastructure revenue will double this fiscal year",
+   "url": "https://www.cnbc.com/2026/11/12/cisco-csco-q1-2027-earnings.html",
+   "date": "2026-11-12",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Thursday's big analyst calls of the day: SpaceX, First Solar, Nike, JetBlue",
+   "url": "https://www.cnbc.com/2026/11/05/here-are-thursdays-biggest-analyst-calls-of-the-day-more.html",
+   "date": "2026-11-05",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Tuesday, November 17, 2026: Cramer discusses what to listen for in Nvidia's earnings call",
+   "url": "https://www.cnbc.com/investingclub/video/2026/11/17/tuesday-november-17-2026-cramer-discusses-what-to-look-for-with-nvidia-ahead-of-earnings-call.html",
+   "date": "2026-11-17",
+   "publisher": "CNBC",
+   "kind": "video"
+  },
+  {
+   "title": "Final Trades: Berkshire Hathaway, Cisco and Eli Lilly",
+   "url": "https://www.cnbc.com/video/2026/11/16/final-trades-berkshire-hathaway-cisco-and-eli-lilly.html",
+   "date": "2026-11-16",
+   "publisher": "CNBC",
+   "kind": "video"
+  },
+  {
+   "title": "Friday, November 13, 2026: Cramer says this tech stock is best positioned to capitalize on AI agents and CPUs",
+   "url": "https://www.cnbc.com/investingclub/video/2026/11/13/friday-november-13-2026-cramer-says-this-tech-stock-is-best-positioned-to-capitalize-on-ai-agents-and-cpus.html",
+   "date": "2026-11-13",
+   "publisher": "CNBC",
+   "kind": "video"
+  },
+  {
+   "title": "Watch CNBC's full interview with Cisco CEO Chuck Robbins",
+   "url": "https://www.cnbc.com/video/2026/11/13/watch-cnbcs-full-interview-with-cisco-ceo-chuck-robbins.html",
+   "date": "2026-11-13",
+   "publisher": "CNBC",
+   "kind": "video"
+  },
+  {
+   "title": "Cisco CEO Chuck Robbins on Q1 earnings beat",
+   "url": "https://www.cnbc.com/video/2026/11/13/cisco-ceo-chuck-robbins-on-q1-earnings-beat.html",
+   "date": "2026-11-13",
+   "publisher": "CNBC",
+   "kind": "video"
+  },
+  {
+   "title": "Cisco shares pop on earnings beat",
+   "url": "https://www.cnbc.com/video/2026/11/12/cisco-shares-pop-on-earnings-beat.html",
+   "date": "2026-11-12",
+   "publisher": "CNBC",
+   "kind": "video"
+  }
+ ],
+ "kis": {
+  "ticker": "CSCO",
+  "fetchedAt": "2026-12-04",
+  "source": "한국투자증권 Open API",
+  "per": 29.04,
+  "pbr": 8.32,
+  "eps": 3.76,
+  "bps": 13.11,
+  "shares": 3942450000,
+  "marketCapM": 430121,
+  "high52": 129.3781,
+  "high52Date": "2026-06-04",
+  "low52": 71.8592,
+  "low52Date": "2026-01-12",
+  "last": 109.1,
+  "prevClose": 101.44,
+  "nameKo": "시스코 시스템즈",
+  "nameEn": "CISCO SYSTEMS INC",
+  "listedOn": null,
+  "exchange": "나스닥",
+  "listedShares": 3942450000
+ },
+ "estimates": {
+  "ticker": "CSCO",
+  "url": "https://finance.yahoo.com/quote/CSCO/analysis/",
+  "fetchedAt": "2026-12-04",
+  "source": "Yahoo Finance",
+  "periods": [
+   {
+    "period": "0q",
+    "endDate": "2027-01-31",
+    "eps": 1.35,
+    "epsLow": 1.33,
+    "epsHigh": 1.38,
+    "epsYearAgo": 1.04,
+    "epsAnalysts": 23,
+    "epsGrowth": 29.4,
+    "epsCur": "USD",
+    "rev": 18162232460,
+    "revAnalysts": 20,
+    "revYearAgo": 15349000000,
+    "revGrowth": 18.3,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-04-30",
+    "eps": 1.34,
+    "epsLow": 1.3,
+    "epsHigh": 1.37,
+    "epsYearAgo": 1.06,
+    "epsAnalysts": 22,
+    "epsGrowth": 26.5,
+    "epsCur": "USD",
+    "rev": 18754038150,
+    "revAnalysts": 19,
+    "revYearAgo": 15841000000,
+    "revGrowth": 18.4,
+    "revCur": "USD"
+   },
+   {
+    "period": "0y",
+    "endDate": "2027-07-31",
+    "eps": 5.48,
+    "epsLow": 5.1,
+    "epsHigh": 5.66,
+    "epsYearAgo": 4.33,
+    "epsAnalysts": 29,
+    "epsGrowth": 26.5,
+    "epsCur": "USD",
+    "rev": 75198499700,
+    "revAnalysts": 25,
+    "revYearAgo": 63325000000,
+    "revGrowth": 18.8,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1y",
+    "endDate": "2028-07-31",
+    "eps": 6.05,
+    "epsLow": 5.48,
+    "epsHigh": 6.94,
+    "epsYearAgo": 5.48,
+    "epsAnalysts": 28,
+    "epsGrowth": 10.5,
+    "epsCur": "USD",
+    "rev": 81602575200,
+    "revAnalysts": 25,
+    "revYearAgo": 75198499700,
+    "revGrowth": 8.5,
+    "revCur": "USD"
+   }
+  ],
+  "changes": [
+   {
+    "period": "0q",
+    "endDate": "2027-01-31",
+    "cur": "USD",
+    "now": 1.35,
+    "d7": 0.2,
+    "d30": 9.4,
+    "d90": 9.4,
+    "ago90": 1.23,
+    "up7": 0,
+    "up30": 0,
+    "down7": 1,
+    "down30": 3
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-04-30",
+    "cur": "USD",
+    "now": 1.34,
+    "d7": -0.2,
+    "d30": 7,
+    "d90": 7.1,
+    "ago90": 1.25,
+    "up7": 0,
+    "up30": 0,
+    "down7": 1,
+    "down30": 2
+   },
+   {
+    "period": "0y",
+    "endDate": "2027-07-31",
+    "cur": "USD",
+    "now": 5.48,
+    "d7": 0,
+    "d30": 6.5,
+    "d90": 6.4,
+    "ago90": 5.15,
+    "up7": 1,
+    "up30": 1,
+    "down7": 0,
+    "down30": 1
+   },
+   {
+    "period": "+1y",
+    "endDate": "2028-07-31",
+    "cur": "USD",
+    "now": 6.05,
+    "d7": -0.1,
+    "d30": 7.6,
+    "d90": 8.1,
+    "ago90": 5.6,
+    "up7": 1,
+    "up30": 24,
+    "down7": 0,
+    "down30": 1
+   }
+  ],
+  "surprises": [
+   {
+    "quarter": "2026-10-31",
+    "actual": 1.4,
+    "estimate": 1.32,
+    "surprisePct": 5.7,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-07-31",
+    "actual": 1.22,
+    "estimate": 1.17,
+    "surprisePct": 4.4,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-04-30",
+    "actual": 1.06,
+    "estimate": 1.04,
+    "surprisePct": 2.3,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-01-31",
+    "actual": 1.04,
+    "estimate": 1.02,
+    "surprisePct": 1.8,
+    "cur": "USD"
+   }
+  ],
+  "beats": 4,
+  "ratings": {
+   "upgrades": 1,
+   "downgrades": 1,
+   "initiations": 1,
+   "ptRaised": 1,
+   "ptLowered": 9,
+   "total": 12,
+   "recent": [
+    {
+     "date": "2026-11-24",
+     "firm": "Evercore ISI Group",
+     "action": "main",
+     "from": "Outperform",
+     "to": "Outperform",
+     "ptAction": "Lowers",
+     "pt": 130,
+     "ptPrior": 150
+    },
+    {
+     "date": "2026-11-20",
+     "firm": "Rosenblatt",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Maintains",
+     "pt": 140,
+     "ptPrior": 140
+    },
+    {
+     "date": "2026-11-17",
+     "firm": "HSBC",
+     "action": "up",
+     "from": "Hold",
+     "to": "Buy",
+     "ptAction": "Raises",
+     "pt": 133,
+     "ptPrior": 120
+    },
+    {
+     "date": "2026-11-13",
+     "firm": "Citigroup",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Lowers",
+     "pt": 120,
+     "ptPrior": 139
+    },
+    {
+     "date": "2026-11-13",
+     "firm": "Wells Fargo",
+     "action": "main",
+     "from": "Overweight",
+     "to": "Overweight",
+     "ptAction": "Lowers",
+     "pt": 130,
+     "ptPrior": 150
+    },
+    {
+     "date": "2026-11-13",
+     "firm": "Piper Sandler",
+     "action": "reit",
+     "from": "Neutral",
+     "to": "Neutral",
+     "ptAction": "Lowers",
+     "pt": 112,
+     "ptPrior": 125
+    },
+    {
+     "date": "2026-11-13",
+     "firm": "Barclays",
+     "action": "main",
+     "from": "Equal-Weight",
+     "to": "Equal-Weight",
+     "ptAction": "Lowers",
+     "pt": 109,
+     "ptPrior": 123
+    },
+    {
+     "date": "2026-11-13",
+     "firm": "Truist Securities",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Lowers",
+     "pt": 127,
+     "ptPrior": 140
+    },
+    {
+     "date": "2026-11-13",
+     "firm": "Rosenblatt",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Lowers",
+     "pt": 140,
+     "ptPrior": 165
+    },
+    {
+     "date": "2026-11-05",
+     "firm": "Morgan Stanley",
+     "action": "down",
+     "from": "Overweight",
+     "to": "Equal-Weight",
+     "ptAction": "Lowers",
+     "pt": 120,
+     "ptPrior": 135
+    }
+   ]
+  },
+  "nextEarnings": {
+   "date": "2027-02-10",
+   "upcoming": true,
+   "estimated": false
+  }
+ },
+ "chart": {
+  "lastBar": "2026-12-03",
+  "numbers": {
+   "price": 109.06,
+   "ma20": 97.46,
+   "ma50": 104.66,
+   "ma150": 110.71,
+   "distMA50": 4.2,
+   "periodHigh": 130.37,
+   "pullbackFromHigh": -16.35,
+   "volRatio20": 1.36,
+   "dryUpRatio": 1.03
+  },
+  "last10": [
+   {
+    "d": "2026-11-19",
+    "o": 99.26,
+    "h": 99.26,
+    "l": 94.38,
+    "c": 94.7,
+    "v": 19329400,
+    "clsPos": 7,
+    "gapPct": 2.14
+   },
+   {
+    "d": "2026-11-20",
+    "o": 93.75,
+    "h": 95.17,
+    "l": 89.99,
+    "c": 90.64,
+    "v": 31486900,
+    "clsPos": 13,
+    "gapPct": -1
+   },
+   {
+    "d": "2026-11-23",
+    "o": 96.7,
+    "h": 97.24,
+    "l": 94.61,
+    "c": 96.8,
+    "v": 27468500,
+    "clsPos": 83,
+    "gapPct": 6.69
+   },
+   {
+    "d": "2026-11-24",
+    "o": 95.7,
+    "h": 96,
+    "l": 92.67,
+    "c": 93.99,
+    "v": 22790500,
+    "clsPos": 40,
+    "gapPct": -1.14
+   },
+   {
+    "d": "2026-11-25",
+    "o": 91.2,
+    "h": 94.46,
+    "l": 91.03,
+    "c": 94.2,
+    "v": 18532700,
+    "clsPos": 92,
+    "gapPct": -2.97
+   },
+   {
+    "d": "2026-11-27",
+    "o": 96.87,
+    "h": 97.1,
+    "l": 95.3,
+    "c": 97.04,
+    "v": 8646900,
+    "clsPos": 97,
+    "gapPct": 2.83
+   },
+   {
+    "d": "2026-11-30",
+    "o": 97.93,
+    "h": 98.5,
+    "l": 96.94,
+    "c": 98.13,
+    "v": 39160500,
+    "clsPos": 76,
+    "gapPct": 0.92
+   },
+   {
+    "d": "2026-12-01",
+    "o": 99.24,
+    "h": 102.01,
+    "l": 98.75,
+    "c": 101.68,
+    "v": 25111900,
+    "clsPos": 90,
+    "gapPct": 1.13
+   },
+   {
+    "d": "2026-12-02",
+    "o": 101.2,
+    "h": 101.95,
+    "l": 100.63,
+    "c": 101.44,
+    "v": 17599600,
+    "clsPos": 61,
+    "gapPct": -0.47
+   },
+   {
+    "d": "2026-12-03",
+    "o": 106.4,
+    "h": 111.72,
+    "l": 104.93,
+    "c": 109.06,
+    "v": 32469697,
+    "clsPos": 61,
+    "gapPct": 4.89
+   }
+  ],
+  "png3m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/CSCO-3m.png",
+  "png6m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/CSCO-6m.png"
+ },
+ "market": {
+  "verdict": "red",
+  "ko": "🔴 10일선이 20일선 아래 32일째(2026-10-19부터) — 새로 사지 않고, 들고 있는 것도 정리 검토",
+  "finraKo": "🟢 빚내서 산 주식(마진부채)이 1년 전보다 +22.4% — 정상 범위",
+  "finraLevel": "normal"
+ },
+ "nDeep": null
+}

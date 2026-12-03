@@ -1,0 +1,231 @@
+{
+ "ticker": "SAIC",
+ "news": [
+  {
+   "title": "SAIC Lifts Annual Outlook",
+   "url": "https://www.nasdaq.com/articles/saic-lifts-annual-outlook",
+   "date": "2026-12-03",
+   "publisher": "RTTNews"
+  },
+  {
+   "title": "SAIC (SAIC) Beats Q3 Earnings and Revenue Estimates",
+   "url": "https://www.nasdaq.com/articles/saic-saic-beats-q3-earnings-and-revenue-estimates",
+   "date": "2026-12-03",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Should Value Investors Buy Science Applications International (SAIC) Stock?",
+   "url": "https://www.nasdaq.com/articles/should-value-investors-buy-science-applications-international-saic-stock",
+   "date": "2026-11-19",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Will SAIC (SAIC) Beat Estimates Again in Its Next Earnings Report?",
+   "url": "https://www.nasdaq.com/articles/will-saic-saic-beat-estimates-again-its-next-earnings-report",
+   "date": "2026-11-03",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Are Investors Undervaluing Science Applications International (SAIC) Right Now?",
+   "url": "https://www.nasdaq.com/articles/are-investors-undervaluing-science-applications-international-saic-right-now",
+   "date": "2026-11-03",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Top Midday Gainers",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/top-midday-gainers-190615619.html",
+   "date": "2026-12-03",
+   "publisher": "MT Newswires",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Science Applications International Q3 Earnings Call Highlights",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/science-applications-international-q3-earnings-181348935.html",
+   "date": "2026-12-03",
+   "publisher": "MarketBeat",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Science Applications International Corp (SAIC) (Q3 2027) Earnings Call Highlights: Solid ...",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/science-applications-international-corp-saic-162044234.html",
+   "date": "2026-12-03",
+   "publisher": "GuruFocus.com",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Science Applications International Fiscal Q3 Adjusted Earnings, Revenue Rise; Fiscal 2027 Guidance Raised",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/science-applications-international-fiscal-q3-121735629.html",
+   "date": "2026-12-03",
+   "publisher": "MT Newswires",
+   "via": "Yahoo"
+  },
+  {
+   "title": "SAIC Announces Third Quarter of Fiscal Year 2027 Results",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/saic-announces-third-quarter-fiscal-121500948.html",
+   "date": "2026-12-03",
+   "publisher": "GlobeNewswire",
+   "via": "Yahoo"
+  },
+  {
+   "title": "SAIC: Fiscal Q3 Earnings Snapshot",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/saic-fiscal-q3-earnings-snapshot-120510810.html",
+   "date": "2026-12-03",
+   "publisher": "Associated Press",
+   "via": "Yahoo"
+  },
+  {
+   "title": "SAIC (SAIC) Beats Q3 Earnings and Revenue Estimates",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/saic-saic-beats-q3-earnings-120503228.html",
+   "date": "2026-12-03",
+   "publisher": "Zacks",
+   "via": "Yahoo"
+  },
+  {
+   "title": "C3.ai, Inc. (AI) Reports Q2 Loss, Tops Revenue Estimates",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/c3-ai-inc-ai-reports-212502497.html",
+   "date": "2026-12-02",
+   "publisher": "Zacks",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Nutanix (NTNX) Q1 Earnings and Revenues Surpass Estimates",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/nutanix-ntnx-q1-earnings-revenues-211002675.html",
+   "date": "2026-11-24",
+   "publisher": "Zacks",
+   "via": "Yahoo"
+  }
+ ],
+ "filings": [
+  {
+   "form": "8-K",
+   "filingDate": "2026-12-03",
+   "reportDate": "2026-12-03",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1571123/000157112326000154/saic-20261203.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-11-13",
+   "reportDate": "2026-11-13",
+   "items": [
+    "1.01",
+    "2.03",
+    "9.01"
+   ],
+   "itemsKo": [
+    "중요 계약 체결",
+    "2.03",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1571123/000157112326000151/saic-20261113.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-11-02",
+   "reportDate": "2026-11-02",
+   "items": [
+    "8.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "기타 중요사건",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1571123/000157112326000148/saic-20261102.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-10-13",
+   "reportDate": "2026-10-09",
+   "items": [
+    "5.02",
+    "7.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "임원 변동",
+    "Reg FD 공시",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1571123/000119312526420441/d156029d8k.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-08-31",
+   "reportDate": "2026-08-31",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1571123/000157112326000131/saic-20260831.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-08-28",
+   "reportDate": "2026-08-27",
+   "items": [
+    "8.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "기타 중요사건",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1571123/000157112326000129/saic-20260827.htm",
+   "description": "8-K"
+  }
+ ],
+ "financials": null,
+ "krReports": null,
+ "site": {
+  "targetStatus": false,
+  "saleCy": 0.49,
+  "saleNy": 1.38,
+  "epsCy": 0.6,
+  "epsNy": 6.21,
+  "cyTrend": 0.01,
+  "nyTrend": 0.02,
+  "newHigh52": false,
+  "bbCenterBrk5d": true,
+  "fs": {
+   "sale": [
+    6.27,
+    1.55,
+    -4.79
+   ],
+   "ni": [
+    -19.69,
+    69.12,
+    -13.27
+   ],
+   "opm": [
+    8.09,
+    9.39,
+    7.6
+   ],
+   "updated": "2026-09-08 06:00:32"
+  }
+ }
+}

@@ -1,0 +1,585 @@
+{
+ "key": "Technology|Information Technology Services",
+ "sector": "Technology",
+ "industry": "Information Technology Services",
+ "industryKo": "IT 서비스",
+ "frank": 4,
+ "frank25dChg": 8,
+ "finalWrs": 0.3252,
+ "count": 14,
+ "winRatePct": 92.9,
+ "members": [
+  {
+   "ticker": "MGRT",
+   "rs1": 0.1716018683715482,
+   "rs3": 0.21150508387474035,
+   "rs6": 0.9010698630767259,
+   "rnk1": 7.26,
+   "rnk3": 18.08,
+   "rnk6": 1.49,
+   "ret1d": -10.07,
+   "high52": 79.88,
+   "dollarVolM": 0.7,
+   "marketCap": "2.15B",
+   "name": "메가 포춘"
+  },
+  {
+   "ticker": "EPAM",
+   "rs1": 0.24125331921051632,
+   "rs3": 0.5131341166126662,
+   "rs6": 0.8125657139699333,
+   "rnk1": 3.29,
+   "rnk3": 1.13,
+   "rnk6": 1.94,
+   "ret1d": 0.62,
+   "high52": 74.85,
+   "dollarVolM": 170.7,
+   "marketCap": "8.48B",
+   "name": "이팸 시스템스"
+  },
+  {
+   "ticker": "ACN",
+   "rs1": -0.02653259183391892,
+   "rs3": 0.4924159213675641,
+   "rs6": 0.5621285797222514,
+   "rnk1": 70.83,
+   "rnk3": 1.4,
+   "rnk6": 4.55,
+   "ret1d": 6.06,
+   "high52": 88.25,
+   "dollarVolM": 1546.1,
+   "marketCap": "137.49B",
+   "name": "액센추어"
+  },
+  {
+   "ticker": "SAIC",
+   "rs1": 0.15309354957489937,
+   "rs3": 0.4050630126956799,
+   "rs6": 0.5618002376489782,
+   "rnk1": 8.34,
+   "rnk3": 2.39,
+   "rnk6": 4.64,
+   "ret1d": 12.78,
+   "high52": 95.81,
+   "dollarVolM": 294.1,
+   "marketCap": "6.38B",
+   "name": "사이언스 애플리케이션 인터내셔널"
+  },
+  {
+   "ticker": "CDW",
+   "rs1": 0.10690407140434735,
+   "rs3": 0.33876224655861475,
+   "rs6": 0.4492903941797129,
+   "rnk1": 13.66,
+   "rnk3": 4.91,
+   "rnk6": 8.34,
+   "ret1d": 4.56,
+   "high52": 97.62,
+   "dollarVolM": 268.9,
+   "marketCap": "21.65B",
+   "name": "CDW"
+  },
+  {
+   "ticker": "CACI",
+   "rs1": 0.14450462563007405,
+   "rs3": 0.22310304992930147,
+   "rs6": 0.42434588476142665,
+   "rnk1": 8.79,
+   "rnk3": 16.1,
+   "rnk6": 9.33,
+   "ret1d": 3.87,
+   "high52": 99.66,
+   "dollarVolM": 256.7,
+   "marketCap": "14.92B",
+   "name": "CACI 인터내셔널"
+  },
+  {
+   "ticker": "JKHY",
+   "rs1": -0.007735901189840709,
+   "rs3": 0.15006950441703273,
+   "rs6": 0.417487181266529,
+   "rnk1": 61.99,
+   "rnk3": 29.89,
+   "rnk6": 9.96,
+   "ret1d": -4.47,
+   "high52": 90.33,
+   "dollarVolM": 181.2,
+   "marketCap": "12.46B",
+   "name": "헨리 잭 앤드 어소시에이츠"
+  },
+  {
+   "ticker": "GIB",
+   "rs1": 0.054876845381299263,
+   "rs3": 0.28682324506771234,
+   "rs6": 0.33413136870257304,
+   "rnk1": 29.44,
+   "rnk3": 8.97,
+   "rnk6": 16.1,
+   "ret1d": 1.13,
+   "high52": 89.15,
+   "dollarVolM": 33.5,
+   "marketCap": "17.20B",
+   "name": "CGI"
+  },
+  {
+   "ticker": "IT",
+   "rs1": -0.07849938568133165,
+   "rs3": 0.1508809331586891,
+   "rs6": 0.31474854936483,
+   "rnk1": 86.34,
+   "rnk3": 29.71,
+   "rnk6": 17.45,
+   "ret1d": 0.87,
+   "high52": 72.01,
+   "dollarVolM": 151.5,
+   "marketCap": "11.74B",
+   "name": "가트너"
+  },
+  {
+   "ticker": "BR",
+   "rs1": -0.026130453106424895,
+   "rs3": 0.12508345510889265,
+   "rs6": 0.30889733708612754,
+   "rnk1": 70.56,
+   "rnk3": 36.65,
+   "rnk6": 17.72,
+   "ret1d": -1.76,
+   "high52": 78.26,
+   "dollarVolM": 253.4,
+   "marketCap": "20.49B",
+   "name": "브로드리지 파이낸셜 솔루션"
+  },
+  {
+   "ticker": "LDOS",
+   "rs1": 0.06655741541528981,
+   "rs3": 0.16325929638128198,
+   "rs6": 0.22684468746985442,
+   "rnk1": 24.84,
+   "rnk3": 27.01,
+   "rnk6": 27.28,
+   "ret1d": 6.71,
+   "high52": 69.34,
+   "dollarVolM": 172,
+   "marketCap": "16.19B",
+   "name": "레이도스 홀딩스"
+  },
+  {
+   "ticker": "FORTY",
+   "rs1": 0.11265371205680118,
+   "rs3": 0.07632929247325687,
+   "rs6": 0.18126054940233766,
+   "rnk1": 12.49,
+   "rnk3": 46.66,
+   "rnk6": 33.86,
+   "ret1d": 0.88,
+   "high52": 75.81,
+   "dollarVolM": 0.1,
+   "marketCap": "2.00B",
+   "name": "포뮬러 시스템스 1985(ADR)"
+  },
+  {
+   "ticker": "IBM",
+   "rs1": 0.11608533411979738,
+   "rs3": 0.21331736368523646,
+   "rs6": 0.0893724087338224,
+   "rnk1": 11.77,
+   "rnk3": 17.81,
+   "rnk6": 49.82,
+   "ret1d": 8.71,
+   "high52": 83.79,
+   "dollarVolM": 3679.8,
+   "marketCap": "236.74B",
+   "name": null
+  },
+  {
+   "ticker": "PENG",
+   "rs1": -0.011937339606695505,
+   "rs3": -0.030803462247711945,
+   "rs6": -0.21044288538166656,
+   "rnk1": 64.25,
+   "rnk3": 71.91,
+   "rnk6": 89.13,
+   "ret1d": 2.61,
+   "high52": 51.62,
+   "dollarVolM": 74.1,
+   "marketCap": "2.72B",
+   "name": null
+  }
+ ],
+ "evidence": {
+  "MGRT": {
+   "cnbc": [],
+   "reports": [],
+   "news": []
+  },
+  "EPAM": {
+   "cnbc": [],
+   "reports": [],
+   "news": [
+    {
+     "title": "Epam (EPAM) Just Flashed Golden Cross Signal: Do You Buy?",
+     "url": "https://www.nasdaq.com/articles/epam-epam-just-flashed-golden-cross-signal-do-you-buy",
+     "date": "2026-11-23",
+     "publisher": "Zacks"
+    }
+   ]
+  },
+  "ACN": {
+   "cnbc": [
+    {
+     "title": "Stocks making big moves midday: Accenture, Synopsys, United Therapeutics, Vicor and more",
+     "url": "https://www.cnbc.com/2026/10/01/stocks-making-the-biggest-moves-midday-acn-snps-uthr-vicr-.html",
+     "date": "2026-10-01",
+     "publisher": "CNBC",
+     "kind": "article"
+    },
+    {
+     "title": "Accenture stock rallies after earnings beat expectations",
+     "url": "https://www.cnbc.com/2026/10/01/accenture-rallies-more-than-20percent-after-earnings-beat-heads-for-best-day-ever.html",
+     "date": "2026-10-01",
+     "publisher": "CNBC",
+     "kind": "article"
+    },
+    {
+     "title": "Stocks making the biggest moves premarket: Alphabet, Accenture, Rocket Lab, more",
+     "url": "https://www.cnbc.com/2026/10/01/stocks-making-the-biggest-moves-premarket-googl-acn-rklb-mu.html",
+     "date": "2026-10-01",
+     "publisher": "CNBC",
+     "kind": "article"
+    },
+    {
+     "title": "Cramer's Stop Trading: Accenture",
+     "url": "https://www.cnbc.com/video/2026/10/28/cramers-stop-trading-accenture.html",
+     "date": "2026-10-28",
+     "publisher": "CNBC",
+     "kind": "video"
+    },
+    {
+     "title": "News Update – Market Close",
+     "url": "https://www.cnbc.com/video/2026/10/01/post-market-wrap-october-1-2026.html",
+     "date": "2026-10-01",
+     "publisher": "CNBC",
+     "kind": "video"
+    },
+    {
+     "title": "CNBC Markets Now: October 1, 2026",
+     "url": "https://www.cnbc.com/video/2026/10/01/cnbc-markets-now-october-1-2026.html",
+     "date": "2026-10-01",
+     "publisher": "CNBC",
+     "kind": "video"
+    }
+   ],
+   "reports": [],
+   "news": [
+    {
+     "title": "ACN or JKHY: Which Is the Better Value Stock Right Now?",
+     "url": "https://www.nasdaq.com/articles/acn-or-jkhy-which-better-value-stock-right-now",
+     "date": "2026-12-02",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Why Accenture (ACN) is Poised to Beat Earnings Estimates Again",
+     "url": "https://www.nasdaq.com/articles/why-accenture-acn-poised-beat-earnings-estimates-again",
+     "date": "2026-12-01",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Accenture (ACN) Stock Declines While Market Improves: Some Information for Investors",
+     "url": "https://www.nasdaq.com/articles/accenture-acn-stock-declines-while-market-improves-some-information-investors",
+     "date": "2026-11-30",
+     "publisher": "Zacks"
+    }
+   ]
+  },
+  "SAIC": {
+   "cnbc": [
+    {
+     "title": "Stocks making the biggest moves midday: PG&E, Apple, Howmet, Eli Lilly & more",
+     "url": "https://www.cnbc.com/2026/08/31/stocks-making-the-biggest-moves-midday-pcg-eix-agco-hwm-more-.html",
+     "date": "2026-08-31",
+     "publisher": "CNBC",
+     "kind": "article"
+    }
+   ],
+   "reports": [],
+   "news": [
+    {
+     "title": "SAIC Lifts Annual Outlook",
+     "url": "https://www.nasdaq.com/articles/saic-lifts-annual-outlook",
+     "date": "2026-12-03",
+     "publisher": "RTTNews"
+    },
+    {
+     "title": "SAIC (SAIC) Beats Q3 Earnings and Revenue Estimates",
+     "url": "https://www.nasdaq.com/articles/saic-saic-beats-q3-earnings-and-revenue-estimates",
+     "date": "2026-12-03",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Should Value Investors Buy Science Applications International (SAIC) Stock?",
+     "url": "https://www.nasdaq.com/articles/should-value-investors-buy-science-applications-international-saic-stock",
+     "date": "2026-11-19",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Will SAIC (SAIC) Beat Estimates Again in Its Next Earnings Report?",
+     "url": "https://www.nasdaq.com/articles/will-saic-saic-beat-estimates-again-its-next-earnings-report",
+     "date": "2026-11-03",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Are Investors Undervaluing Science Applications International (SAIC) Right Now?",
+     "url": "https://www.nasdaq.com/articles/are-investors-undervaluing-science-applications-international-saic-right-now",
+     "date": "2026-11-03",
+     "publisher": "Zacks"
+    }
+   ]
+  },
+  "CDW": {
+   "cnbc": [
+    {
+     "title": "Final Trade: BCS, SBUX, GOOGL, CDW",
+     "url": "https://www.cnbc.com/video/2026/11/10/final-trade-bcs-sbux-googl-cdw.html",
+     "date": "2026-11-10",
+     "publisher": "CNBC",
+     "kind": "video"
+    }
+   ],
+   "reports": [],
+   "news": [
+    {
+     "title": "CDW Ex-Dividend Reminder - 11/25/26",
+     "url": "https://www.nasdaq.com/articles/cdw-ex-dividend-reminder-11-25-26",
+     "date": "2026-11-24",
+     "publisher": "BNK Invest"
+    },
+    {
+     "title": "CDW Launches Advanced AI Tools to Boost Enterprise Adoption",
+     "url": "https://www.nasdaq.com/articles/cdw-launches-advanced-ai-tools-boost-enterprise-adoption",
+     "date": "2026-11-24",
+     "publisher": "Zacks"
+    }
+   ]
+  },
+  "CACI": {
+   "cnbc": [],
+   "reports": [],
+   "news": [
+    {
+     "title": "Why CACI International (CACI) is a Top Stock for the Long-Term",
+     "url": "https://www.nasdaq.com/articles/why-caci-international-caci-top-stock-long-term-0",
+     "date": "2026-12-03",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Earnings Growth & Price Strength Make CACI International (CACI) a Stock to Watch",
+     "url": "https://www.nasdaq.com/articles/earnings-growth-price-strength-make-caci-international-caci-stock-watch-0",
+     "date": "2026-11-20",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Why CACI International (CACI) is a Top Stock for the Long-Term",
+     "url": "https://www.nasdaq.com/articles/why-caci-international-caci-top-stock-long-term",
+     "date": "2026-11-09",
+     "publisher": "Zacks"
+    }
+   ]
+  },
+  "JKHY": {
+   "cnbc": [
+    {
+     "title": "Stocks making the biggest moves premarket: Moderna, Lowe's, Target & more",
+     "url": "https://www.cnbc.com/2026/08/19/stocks-making-the-biggest-moves-premarket-mrna-low-el.html",
+     "date": "2026-08-19",
+     "publisher": "CNBC",
+     "kind": "article"
+    },
+    {
+     "title": "Stocks making the biggest moves after hours: Toll Brothers, La-Z-Boy & more",
+     "url": "https://www.cnbc.com/2026/08/18/stocks-making-the-biggest-moves-after-hours-tol-keys-lzb.html",
+     "date": "2026-08-18",
+     "publisher": "CNBC",
+     "kind": "article"
+    },
+    {
+     "title": "Opening Bell: October 10, 2026",
+     "url": "https://www.cnbc.com/video/2026/10/20/opening-bell-october-10-2026.html",
+     "date": "2026-10-20",
+     "publisher": "CNBC",
+     "kind": "video"
+    }
+   ],
+   "reports": [],
+   "news": [
+    {
+     "title": "ACN or JKHY: Which Is the Better Value Stock Right Now?",
+     "url": "https://www.nasdaq.com/articles/acn-or-jkhy-which-better-value-stock-right-now",
+     "date": "2026-12-02",
+     "publisher": "Zacks"
+    }
+   ]
+  },
+  "GIB": {
+   "cnbc": [],
+   "reports": [],
+   "news": [
+    {
+     "title": "CGI (GIB) Q4 2026 Earnings Call Transcript",
+     "url": "https://www.nasdaq.com/articles/cgi-gib-q4-2026-earnings-call-transcript",
+     "date": "2026-11-11",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "What CGI Group (GIB) Said on Its Q4 Earnings Call",
+     "url": "https://www.nasdaq.com/articles/what-cgi-group-gib-said-its-q4-earnings-call",
+     "date": "2026-11-11",
+     "publisher": "MarketBeat"
+    },
+    {
+     "title": "CGI Group (GIB) Q4 Earnings and Revenues Beat Estimates",
+     "url": "https://www.nasdaq.com/articles/cgi-group-gib-q4-earnings-and-revenues-beat-estimates",
+     "date": "2026-11-11",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "CGI (GIB) Q3 2026 Earnings Call Transcript",
+     "url": "https://www.nasdaq.com/articles/cgi-gib-q3-2026-earnings-call-transcript",
+     "date": "2026-08-08",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "CGI Group (GIB) Q3 Earnings Match Estimates",
+     "url": "https://www.nasdaq.com/articles/cgi-group-gib-q3-earnings-match-estimates",
+     "date": "2026-07-29",
+     "publisher": "Zacks"
+    }
+   ]
+  },
+  "IT": {
+   "cnbc": [
+    {
+     "title": "3 unexpected reasons the October jobs report was so strong",
+     "url": "https://www.cnbc.com/2026/11/09/october-jobs-report-hiring-by-sector.html",
+     "date": "2026-11-09",
+     "publisher": "CNBC",
+     "kind": "article"
+    },
+    {
+     "title": "Stocks making the biggest moves midday: Apple, Palantir, Nvidia, Coinbase & more",
+     "url": "https://www.cnbc.com/2026/11/03/stocks-making-the-biggest-moves-midday-aapl-pltr-nvda-coin-be.html",
+     "date": "2026-11-03",
+     "publisher": "CNBC",
+     "kind": "article"
+    }
+   ],
+   "reports": [],
+   "news": [
+    {
+     "title": "Think It's Too Late to Buy Cloudflare Stock? Here's the 1 Reason Why There's Still Time",
+     "url": "https://www.nasdaq.com/articles/think-its-too-late-buy-cloudflare-stock-heres-1-reason-why-theres-still-time",
+     "date": "2026-11-07",
+     "publisher": "The Motley Fool"
+    }
+   ]
+  },
+  "BR": {
+   "cnbc": [
+    {
+     "title": "Tokenized stocks and the market",
+     "url": "https://www.cnbc.com/2026/11/10/tokenization-market-evolution.html",
+     "date": "2026-11-10",
+     "publisher": "CNBC",
+     "kind": "article"
+    },
+    {
+     "title": "Broadridge runs Wall Street’s market plumbing. Tokenization may expand its role",
+     "url": "https://www.cnbc.com/2026/10/30/broadridge-tokenization-stock.html",
+     "date": "2026-10-30",
+     "publisher": "CNBC",
+     "kind": "article"
+    },
+    {
+     "title": "In a new age of automation, Broadridge Financial Solutions is poised to expand its reach",
+     "url": "https://www.cnbc.com/video/2026/10/30/in-a-new-age-of-automation-broadridge-financial-solutions-is-poised-to-expand-its-reach.html",
+     "date": "2026-10-30",
+     "publisher": "CNBC",
+     "kind": "video"
+    }
+   ],
+   "reports": [],
+   "news": [
+    {
+     "title": "Earnings Growth & Price Strength Make Broadridge Financial Solutions (BR) a Stock to Watch",
+     "url": "https://www.nasdaq.com/articles/earnings-growth-price-strength-make-broadridge-financial-solutions-br-stock-watch-0",
+     "date": "2026-11-23",
+     "publisher": "Zacks"
+    }
+   ]
+  },
+  "LDOS": {
+   "cnbc": [
+    {
+     "title": "Final Trades: Robinhood, Leidos, Disney and Anthropic",
+     "url": "https://www.cnbc.com/video/2026/11/25/final-trades-robinhood-leidos-disney-and-anthropic.html",
+     "date": "2026-11-25",
+     "publisher": "CNBC",
+     "kind": "video"
+    },
+    {
+     "title": "Final Trades: Leidos Holdings, Exxon, eBay and the DTCR",
+     "url": "https://www.cnbc.com/video/2026/10/26/final-trades-leidos-holdings-exxon-ebay-dtcr.html",
+     "date": "2026-10-26",
+     "publisher": "CNBC",
+     "kind": "video"
+    }
+   ],
+   "reports": [],
+   "news": [
+    {
+     "title": "Leidos Holdings Breaks Above 200-Day Moving Average - Bullish for LDOS",
+     "url": "https://www.nasdaq.com/articles/leidos-holdings-breaks-above-200-day-moving-average-bullish-ldos",
+     "date": "2026-12-03",
+     "publisher": "BNK Invest"
+    }
+   ]
+  },
+  "FORTY": {
+   "cnbc": [],
+   "reports": [],
+   "news": [
+    {
+     "title": "FORTY Crosses Below Key Moving Average Level",
+     "url": "https://www.nasdaq.com/articles/forty-crosses-below-key-moving-average-level",
+     "date": "2026-02-04",
+     "publisher": "BNK Invest"
+    },
+    {
+     "title": "Formula Systems (FORTY) Shares Cross Below 200 DMA",
+     "url": "https://www.nasdaq.com/articles/formula-systems-forty-shares-cross-below-200-dma",
+     "date": "2025-04-07",
+     "publisher": "BNK Invest"
+    },
+    {
+     "title": "Bullish Two Hundred Day Moving Average Cross - FORTY",
+     "url": "https://www.nasdaq.com/articles/bullish-two-hundred-day-moving-average-cross-forty",
+     "date": "2024-10-16",
+     "publisher": "BNK Invest"
+    },
+    {
+     "title": "Formula Systems Breaks Above 200-Day Moving Average - Bullish for FORTY",
+     "url": "https://www.nasdaq.com/articles/formula-systems-breaks-above-200-day-moving-average-bullish-forty",
+     "date": "2024-09-24",
+     "publisher": "BNK Invest"
+    },
+    {
+     "title": "Notable Two Hundred Day Moving Average Cross - FORTY",
+     "url": "https://www.nasdaq.com/articles/notable-two-hundred-day-moving-average-cross-forty",
+     "date": "2024-08-06",
+     "publisher": "BNK Invest"
+    }
+   ]
+  }
+ },
+ "industryReports": [],
+ "note": "members 는 이 업종 전 종목(6개월 RS 상위 순, rnk = 전체 종목 중 상위 몇 %). evidence 는 그중 상위 12종목의 기사·리포트. 리포트 url 은 연합인포맥스 PDF."
+}

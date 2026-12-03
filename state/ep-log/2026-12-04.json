@@ -1,0 +1,125 @@
+{
+  "date": "2026-12-04",
+  "items": [
+    {
+      "ticker": "BIIB",
+      "price": 308.25,
+      "category": 2,
+      "confidence": "medium"
+    },
+    {
+      "ticker": "LSCC",
+      "price": 143.97000122070312,
+      "category": 1,
+      "confidence": "low"
+    },
+    {
+      "ticker": "SAIC",
+      "price": 169.17999267578125,
+      "category": 1,
+      "confidence": "high"
+    },
+    {
+      "ticker": "DSGX",
+      "price": 88.16999816894531,
+      "category": 1,
+      "confidence": "medium"
+    },
+    {
+      "ticker": "IBM",
+      "price": 274.6700134277344,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "FBIZ",
+      "price": 71.26000213623047,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "SNOW",
+      "price": 283.6099853515625,
+      "category": 1,
+      "confidence": "high"
+    },
+    {
+      "ticker": "PANW",
+      "price": 461.9100036621094,
+      "category": 5,
+      "confidence": "medium"
+    },
+    {
+      "ticker": "DOCU",
+      "price": 76.72000122070312,
+      "category": 1,
+      "confidence": "medium"
+    },
+    {
+      "ticker": "NET",
+      "price": 373.7900085449219,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "FTNT",
+      "price": 164.5800018310547,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "BAH",
+      "price": 98.05999755859375,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "ZS",
+      "price": 302.75,
+      "category": 3,
+      "confidence": "medium"
+    },
+    {
+      "ticker": "CVLT",
+      "price": 174.47999572753906,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "CACI",
+      "price": 705.4299926757812,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "CRWD",
+      "price": 271.6199951171875,
+      "category": 3,
+      "confidence": "medium"
+    },
+    {
+      "ticker": "BH.A",
+      "price": 1892.1600341796875,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "PLUS",
+      "price": 103.55999755859375,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "SSNC",
+      "price": 76.43000030517578,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "RRBI",
+      "price": 98.91999816894531,
+      "category": 6,
+      "confidence": "low"
+    }
+  ]
+}

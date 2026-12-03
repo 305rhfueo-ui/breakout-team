@@ -1,0 +1,179 @@
+{
+  "date": "2026-12-04",
+  "report": {
+    "checked": 193,
+    "ok": 323,
+    "unverified": 7,
+    "dead": 1,
+    "stripped": 10,
+    "removed": [
+      {
+        "reason": "중복",
+        "url": "https://www.cnbc.com/2026/12/03/jensen-huang-senate-testimony-takeaways.html"
+      },
+      {
+        "reason": "중복",
+        "url": "https://www.cnbc.com/2026/12/03/ai-cybersecurity-post-quantum-encryption.html"
+      },
+      {
+        "reason": "중복",
+        "url": "https://www.cnbc.com/2026/12/03/tesla-spacex-merger-talk.html"
+      },
+      {
+        "reason": "중복",
+        "url": "https://www.cnbc.com/2026/12/03/jobs-report-november-2026-expectation.html"
+      },
+      {
+        "reason": "링크 죽음(HTTP 404)",
+        "url": "https://www.nasdaq.com/articles/advanced-micro-devices-sees-over-80-revenue-growth-in-2027-as-ai-demand-outstrips-supply"
+      },
+      {
+        "reason": "중복",
+        "url": "https://www.cnbc.com/2026/10/01/accenture-rallies-more-than-20percent-after-earnings-beat-heads-for-best-day-ever.html"
+      }
+    ],
+    "numberCut": 23,
+    "numberCuts": [
+      {
+        "sentence": "직전 분기(10.9%)보다 성장률이 높아졌고 영업이익도 3% 늘었다.",
+        "missing": [
+          "10.9"
+        ]
+      },
+      {
+        "sentence": "7월 2분기 잠정 실적 쇼크로 주가가 약 25% 급락했다.",
+        "missing": [
+          "25"
+        ]
+      },
+      {
+        "sentence": "1억 달러 이상 대형 계약 수주가 사상 최대였고, 다음 해로 넘어가는 신규 수주가 850억 달러라고 밝혔다.",
+        "missing": [
+          "1억 달러"
+        ]
+      },
+      {
+        "sentence": "12월 3일 PANW를 포함한 보안주 5개가 52주 신고가를 기록했다.",
+        "missing": [
+          "5"
+        ]
+      },
+      {
+        "sentence": "PANW의 침해사고 대응 조직 Unit 42는 AI를 쓰는 공격자 때문에 사건 처리가 더 복잡하고 오래 걸린다고 밝혔다.",
+        "missing": [
+          "42"
+        ]
+      },
+      {
+        "sentence": "주당순이익 0.49달러 기준 PER이 538배다.",
+        "missing": [
+          "538"
+        ]
+      },
+      {
+        "sentence": "9월 분기 매출이 82억 달러로 1년 전보다 54% 늘었다.",
+        "missing": [
+          "54"
+        ]
+      },
+      {
+        "sentence": "6월 분기에도 매출이 106% 늘어 고성장이 이어졌다.",
+        "missing": [
+          "106"
+        ]
+      },
+      {
+        "sentence": "주가는 5월 고점(약 297달러)보다 아직 크게 낮고, PER 62.8배로 기대가 이미 높게 반영돼 있다.",
+        "missing": [
+          "297"
+        ]
+      },
+      {
+        "sentence": "9월 분기 영업손실은 571만 달러로 1년 전보다 크게 나빴습니다.",
+        "missing": [
+          "571만 달러"
+        ]
+      },
+      {
+        "sentence": "Lattice는 11월 2일 3분기(2026-10-03 마감) 실적을 발표했고, 매출은 1년 전보다 크게 늘었다.",
+        "missing": [
+          "10"
+        ]
+      },
+      {
+        "sentence": "조정 EBITDA(이자·세금·감가상각 전 이익)는 9,990만 달러로 17% 늘었고 이익률은 46%를 유지했다.",
+        "missing": [
+          "46"
+        ]
+      },
+      {
+        "sentence": "11월 30일 PANW 주가가 10.1% 올랐다.",
+        "missing": [
+          "10.1"
+        ]
+      },
+      {
+        "sentence": "분기 매출은 1년 전보다 25.8% 늘어난 14억 7천만 달러였다.",
+        "missing": [
+          "14억 7"
+        ]
+      },
+      {
+        "sentence": "JPMorgan은 맨해튼의 매출 성장이 한 자릿수 후반에서 10%대 초반으로 빨라지고 영업이익률도 개선될 것으로 봤다.",
+        "missing": [
+          "10"
+        ]
+      },
+      {
+        "sentence": "10x 지노믹스는 3분기 실적 발표에서 신제품 Atera 출시와 상향된 전망을 내놓았다.",
+        "missing": [
+          "10"
+        ]
+      },
+      {
+        "sentence": "10x 지노믹스는 3분기 실적 발표에서 Atera 출시와 상향된 전망을 제시했다.",
+        "missing": [
+          "10"
+        ]
+      },
+      {
+        "sentence": "6월 분기는 25.6% 증가였다.",
+        "missing": [
+          "25.6"
+        ]
+      },
+      {
+        "sentence": "내년 매출 증가율 전망은 11.7%로 올해 20.2%보다 낮아 성장 둔화가 예상된다.",
+        "missing": [
+          "20.2"
+        ]
+      },
+      {
+        "sentence": "10월 1일 실적이 예상을 웃돌며 주가가 하루 20% 넘게 올랐다.",
+        "missing": [
+          "20"
+        ]
+      },
+      {
+        "sentence": "12/1 3분기 실적은 예상을 웃돌았으나 가이던스가 약해 주가가 8% 하락했다.",
+        "missing": [
+          "1"
+        ]
+      },
+      {
+        "sentence": "12/1 실적에서 가이던스가 예상보다 약하다는 평가를 받았다.",
+        "missing": [
+          "1"
+        ]
+      },
+      {
+        "sentence": "약 439억 달러 규모 인수 발표 뒤 증권사들이 목표가를 내렸다(미즈호 275→260달러, 웰스파고 300→265달러).",
+        "missing": [
+          "439억 달러",
+          "275",
+          "260"
+        ]
+      }
+    ]
+  }
+}

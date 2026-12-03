@@ -510,8 +510,366 @@ window.TEAM1_DATA = {
     "note": ""
   },
   "news": {
-    "llm": false,
-    "digest": [],
-    "note": "LLM 뉴스 리서치 미실행 — start breakout 으로 실행하세요"
+    "llm": true,
+    "date": "2026-12-04",
+    "team": 1,
+    "digest": [
+      {
+        "headline": "엔비디아 CEO가 상원에서 중국 칩 밀반출을 추궁받았다",
+        "easy": "젠슨 황 엔비디아 CEO가 상원 청문회에서 AI 칩이 중국으로 밀반출된 문제를 두고 집중 추궁을 받았다. 황은 엔비디아가 수출 통제를 전부 지키면서 컴퓨터 회사들에 칩을 팔 뿐이라며, 그 뒤 유통까지는 통제하기 어렵다는 취지로 답했다. 상원 은행위원회는 러트닉 상무장관이 12월 17일 청문회에 나오지 않으면 소환장을 발부할 권한을 위원장에게 주기로 의결했다. 중국 수출 규제 논의가 12월 중순까지 이어진다는 뜻이다.",
+        "whyMatters": "AI 반도체와 AI 서버 업종에 정치 리스크가 더해졌고, 중국 매출 비중이 큰 NVDA 같은 종목이 직접 영향을 받는다. 규제 수위가 정해지기 전까지는 반도체 업종 전체가 뉴스 한 줄에 흔들린다.",
+        "impact": "down",
+        "sources": [
+          {
+            "title": "‘You sold out your country’: Six takeaways from the Nvidia CEO’s Senate hearing",
+            "publisher": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/03/jensen-huang-senate-testimony-takeaways.html",
+            "date": "2026-12-03",
+            "quote": "The complexity, sir, is that Nvidia sells chips, and even though we comply fully with export control, we sell it to computer companies. … The banking committee at the end of Thursday's hearing voted to authorize its chairman to subpoena Lutnick if he fails to show up to the Dec. 17 hearing.",
+            "verified": "ok",
+            "httpStatus": 200
+          },
+          {
+            "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+            "publisher": "BBC Business",
+            "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+            "date": "2026-12-03",
+            "quote": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+            "verified": "ok",
+            "httpStatus": 200
+          },
+          {
+            "title": "Congress is fired up about Nvidia. Jensen Huang's Washington problems are just beginning.",
+            "publisher": "MarketWatch",
+            "url": "https://www.marketwatch.com/story/congress-is-fired-up-about-nvidia-jensen-huangs-washington-problems-are-just-beginning-3df0e255?mod=mw_rss_topstories",
+            "date": "2026-12-03",
+            "quote": "Congress is fired up about Nvidia. Jensen Huang's Washington problems are just beginning.",
+            "verified": "unverified",
+            "httpStatus": 401
+          }
+        ]
+      },
+      {
+        "headline": "AI가 차세대 암호의 수학을 풀어 보안 경보가 켜졌다",
+        "easy": "앤스로픽이 자사 AI 모델이 고급 암호 체계와 연결된 수학 문제를 푸는 방법을 찾아냈다고 월요일 발표했다. 양자컴퓨터 시대에도 안전하다고 기대받던 격자 기반 암호 방식이 깨질 수 있다는 의미다. 빅테크들은 더 강한 보안 체계로 서둘러 옮기자는 공개 요구를 냈고, 암호화폐 시장은 이 경고에 크게 흔들렸다. 금융기관과 기업은 암호 체계 교체 비용을 앞당겨 쓰게 된다.",
+        "whyMatters": "보안 교체 수요가 앞당겨지면서 사이버보안·소프트웨어 업종에는 호재이고, 앤스로픽 주가는 사상 최고를 기록했다. 반대로 비트코인과 암호화폐 연관 종목에는 악재다.",
+        "impact": "neutral",
+        "sources": [
+          {
+            "title": "AI is fueling a cyberattack explosion. The cryptography finding is a 'major earthquake'",
+            "publisher": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/03/ai-cybersecurity-post-quantum-encryption.html",
+            "date": "2026-12-03",
+            "quote": "Anthropic announced Monday that its AI models found a way to solve math problems tied to advanced encryption systems. … The findings revealed a potential breakthrough in cracking lattice-based systems, which many researchers had hoped could work as an encryption method in a post-quantum world, Shavitt said.",
+            "verified": "ok",
+            "httpStatus": 200
+          },
+          {
+            "title": "Tech companies issue urgent call for advanced security over AI threat",
+            "publisher": "BBC Business",
+            "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
+            "date": "2026-12-03",
+            "quote": "Tech companies issue urgent call for advanced security over AI threat",
+            "verified": "ok",
+            "httpStatus": 200
+          },
+          {
+            "title": "Big Tech's encryption warning is rattling crypto markets. Here's what needs to happen before bitcoin gets back to $60,000.",
+            "publisher": "MarketWatch",
+            "url": "https://www.marketwatch.com/story/why-big-techs-encryption-warning-sent-bitcoin-down-over-10-77ba7697?mod=mw_rss_topstories",
+            "date": "2026-12-03",
+            "quote": "Big Tech's encryption warning is rattling crypto markets. Here's what needs to happen before bitcoin gets back to $60,000.",
+            "verified": "unverified",
+            "httpStatus": 401
+          },
+          {
+            "title": "Anthropic shares reach a new high as cybersecurity fears spike",
+            "publisher": "MarketWatch",
+            "url": "https://www.marketwatch.com/story/anthropic-shares-reach-a-new-high-as-cybersecurity-fears-spike-6f632de1?mod=mw_rss_topstories",
+            "date": "2026-12-03",
+            "quote": "Anthropic shares reach a new high as cybersecurity fears spike",
+            "verified": "unverified",
+            "httpStatus": 401
+          }
+        ]
+      },
+      {
+        "headline": "테슬라와 스페이스X가 크리스마스 전 합병을 서두른다",
+        "easy": "일론 머스크의 두 회사가 크리스마스 전에 합병 조건 합의를 마치려 서두르고 있다고 관계자들이 CNBC에 전했다. 투자자들의 최대 관심은 두 회사 주식을 몇 대 몇으로 바꿔 주느냐, 즉 교환 비율이다. 다만 테슬라 이사회 의장 로빈 덴홈은 아직 합병 합의에 이르지 않았다고 선을 그었다. 성사되면 비상장 회사인 스페이스X를 상장사 테슬라를 통해 간접 보유하게 된다.",
+        "whyMatters": "자동차와 우주·방산 업종의 경계가 흐려지고, TSLA 주가는 교환 비율 보도마다 크게 흔들린다. 합의 발표 전까지는 소문과 부인이 번갈아 나오는 구간이다.",
+        "impact": "neutral",
+        "sources": [
+          {
+            "title": "Tesla and SpaceX aiming to announce merger by Christmas, sources tell CNBC",
+            "publisher": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/03/tesla-spacex-merger-talk.html",
+            "date": "2026-12-03",
+            "quote": "Tesla and SpaceX are rushing to agree to deal terms for a megamerger of Elon Musk's companies before Christmas, people close to the situation told CNBC's David Faber on Thursday. … A major focus for investors will be the exchange ratio in the stock swap.",
+            "verified": "ok",
+            "httpStatus": 200
+          },
+          {
+            "title": "Tesla Chair Robyn Denholm says company hasn't reached merger agreement with SpaceX",
+            "publisher": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/03/tesla-sa.html",
+            "date": "2026-12-03",
+            "quote": "Tesla Chair Robyn Denholm says company hasn't reached merger agreement with SpaceX",
+            "verified": "ok",
+            "httpStatus": 200
+          }
+        ]
+      },
+      {
+        "headline": "금요일 11월 고용보고서가 금리 기대를 가른다",
+        "easy": "11월 비농업 신규 고용은 시장 예상치로 8만6천명 증가가 전망된다. 10월에 16만5천명이 늘며 급증한 뒤라 둔화 여부가 관심이다. 실업률은 올해 최저 수준인 4.1% 유지가 예상된다. 숫자가 예상에서 크게 벗어나면 연준의 금리 경로 기대가 하루 만에 바뀐다.",
+        "whyMatters": "고용이 식으면 금리 인하 기대가 커져 주택건설·중소형주처럼 금리에 민감한 업종이 먼저 반응한다. 반대로 고용이 강하면 은행·에너지 같은 경기 업종이 상대적으로 버티고 고평가 기술주가 눌린다.",
+        "impact": "neutral",
+        "sources": [
+          {
+            "title": "The big November jobs report will be released Friday. Here's what to expect",
+            "publisher": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/03/jobs-report-november-2026-expectation.html",
+            "date": "2026-12-03",
+            "quote": "Nonfarm payrolls likely expanded by 86,000 during the month, according to the Dow Jones consensus, following the October surge of 165,000. … Wall Street expects the unemployment rate to hold at 4.1%, tied for the lowest of the year and generally consistent with the notion of full employment.",
+            "verified": "ok",
+            "httpStatus": 200
+          },
+          {
+            "title": "Trump says he received phone call from Warsh ahead of Fed meeting",
+            "publisher": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html",
+            "date": "2026-12-03",
+            "quote": "Trump says he received phone call from Warsh ahead of Fed meeting",
+            "verified": "ok",
+            "httpStatus": 200
+          }
+        ]
+      },
+      {
+        "headline": "골드만삭스가 마이크론을 매수 의견으로 올렸다",
+        "easy": "골드만삭스가 반도체 업종 투자의견을 새로 내면서 마이크론을 '매수'로 올렸다. 다른 반도체 종목들의 의견도 같은 보고서에서 함께 조정했다. 의견을 올린 근거는 기사에 나오지 않았다. 청문회 때문에 눌린 반도체 업종에 반대 방향의 재료가 하나 생긴 셈이다.",
+        "whyMatters": "메모리 반도체인 MU에 직접 호재이고, 같은 업종 종목들의 투자심리에도 번진다. 다만 대형 증권사 의견 하나로 업종 방향이 바뀌지는 않는다.",
+        "impact": "up",
+        "sources": [
+          {
+            "title": "Micron's stock is now a 'buy' — and more of Goldman Sachs's new calls on the chip sector",
+            "publisher": "MarketWatch",
+            "url": "https://www.marketwatch.com/story/microns-stock-is-now-a-buy-and-more-of-goldman-sachss-new-calls-on-the-chip-sector-d31622b6?mod=mw_rss_topstories",
+            "date": "2026-12-03",
+            "quote": "Micron's stock is now a 'buy' — and more of Goldman Sachs's new calls on the chip sector",
+            "verified": "unverified",
+            "httpStatus": 401
+          }
+        ]
+      },
+      {
+        "headline": "'빠지면 사라'는 믿음이 사상 최고에 가까워졌다",
+        "easy": "주가가 빠지면 사면 된다는 믿음이 사상 최고 수준에 가깝다는 조사 결과가 나왔다. 이런 확신은 보통 시장이 꺾이기 직전에 가장 강해지기 때문에 경고 신호로 읽힌다. 조사의 구체적인 수치는 기사에 나오지 않았다. 떨어질 때마다 받아 주는 수요가 사라지면 하락이 한 번에 깊어질 수 있다는 뜻이다.",
+        "whyMatters": "쏠림이 큰 AI·기술 업종이 먼저 흔들리고, 빚을 끼고 산 자리에서 매물이 몰린다. 지금은 새로 사는 금액을 줄이고 손절 기준을 먼저 정해 둘 국면이다.",
+        "impact": "down",
+        "sources": [
+          {
+            "title": "Belief in 'buying the dip' is near an all-time high. Why that's a warning sign for stocks.",
+            "publisher": "MarketWatch",
+            "url": "https://www.marketwatch.com/story/belief-in-buying-the-dip-is-near-an-all-time-high-why-thats-a-warning-sign-for-stocks-f4f73221?mod=mw_rss_topstories",
+            "date": "2026-12-03",
+            "quote": "Belief in 'buying the dip' is near an all-time high. Why that's a warning sign for stocks.",
+            "verified": "unverified",
+            "httpStatus": 401
+          }
+        ]
+      }
+    ],
+    "marketNarrative": "지금은 새로 사기에 좋은 자리가 아니다. QQQ는 10일선이 20일선 아래로 내려간 지 32일째이고 종가 672.16은 50일선 아래에 머물러, 추세가 아래를 향한 상태가 한 달 넘게 이어지고 있다. 오늘 뉴스는 시장을 끌고 온 AI 축에 두 가지 잡음을 더했다 — 엔비디아의 중국 수출 규제 청문회와, AI가 차세대 암호의 수학을 풀었다는 발표다. 빚내서 산 주식(마진부채)이 1년 전보다 22.4% 늘어난 상태에서 '빠지면 사라'는 확신까지 높다는 점은 하락이 빨라질 수 있는 조건이다. 이번 주는 금요일 11월 고용보고서와 12월 17일로 잡힌 추가 청문회 일정, 그리고 테슬라·스페이스X 합병 조건 발표 여부를 지켜보면 된다.",
+    "keyRisks": [
+      "엔비디아 규제: 12월 17일 추가 청문회와 소환장 의결로 중국 수출 문제가 12월 내내 반도체 업종을 누를 수 있다.",
+      "암호 기술 충격: 격자 기반 암호가 흔들리면 금융·암호화폐 시스템의 교체 비용과 가격 변동이 함께 커진다.",
+      "금요일 고용지표: 8만6천명 예상에서 크게 벗어나면 금리 기대가 하루 만에 뒤집히고 기술주 변동이 커진다.",
+      "빚투 쏠림: 마진부채가 늘어난 상태에서 하락 매수 확신까지 높으면, 받아 주는 수요가 끊길 때 낙폭이 깊어진다."
+    ],
+    "easySummary": [
+      "QQQ는 10일선이 20일선 아래로 32일째라 새로 사기보다 들고 있는 것을 점검할 국면이다.",
+      "엔비디아 청문회와 AI 암호 해독 발표로 AI·반도체·암호화폐 쪽 변동성이 커졌다.",
+      "금요일 11월 고용보고서(예상 8만6천명)가 다음 방향을 가른다."
+    ],
+    "candidateCount": 22,
+    "verified": {
+      "checked": 193,
+      "ok": 323,
+      "unverified": 7,
+      "dead": 1,
+      "stripped": 10,
+      "removed": [
+        {
+          "reason": "중복",
+          "url": "https://www.cnbc.com/2026/12/03/jensen-huang-senate-testimony-takeaways.html"
+        },
+        {
+          "reason": "중복",
+          "url": "https://www.cnbc.com/2026/12/03/ai-cybersecurity-post-quantum-encryption.html"
+        },
+        {
+          "reason": "중복",
+          "url": "https://www.cnbc.com/2026/12/03/tesla-spacex-merger-talk.html"
+        },
+        {
+          "reason": "중복",
+          "url": "https://www.cnbc.com/2026/12/03/jobs-report-november-2026-expectation.html"
+        },
+        {
+          "reason": "링크 죽음(HTTP 404)",
+          "url": "https://www.nasdaq.com/articles/advanced-micro-devices-sees-over-80-revenue-growth-in-2027-as-ai-demand-outstrips-supply"
+        },
+        {
+          "reason": "중복",
+          "url": "https://www.cnbc.com/2026/10/01/accenture-rallies-more-than-20percent-after-earnings-beat-heads-for-best-day-ever.html"
+        }
+      ],
+      "numberCut": 23,
+      "numberCuts": [
+        {
+          "sentence": "직전 분기(10.9%)보다 성장률이 높아졌고 영업이익도 3% 늘었다.",
+          "missing": [
+            "10.9"
+          ]
+        },
+        {
+          "sentence": "7월 2분기 잠정 실적 쇼크로 주가가 약 25% 급락했다.",
+          "missing": [
+            "25"
+          ]
+        },
+        {
+          "sentence": "1억 달러 이상 대형 계약 수주가 사상 최대였고, 다음 해로 넘어가는 신규 수주가 850억 달러라고 밝혔다.",
+          "missing": [
+            "1억 달러"
+          ]
+        },
+        {
+          "sentence": "12월 3일 PANW를 포함한 보안주 5개가 52주 신고가를 기록했다.",
+          "missing": [
+            "5"
+          ]
+        },
+        {
+          "sentence": "PANW의 침해사고 대응 조직 Unit 42는 AI를 쓰는 공격자 때문에 사건 처리가 더 복잡하고 오래 걸린다고 밝혔다.",
+          "missing": [
+            "42"
+          ]
+        },
+        {
+          "sentence": "주당순이익 0.49달러 기준 PER이 538배다.",
+          "missing": [
+            "538"
+          ]
+        },
+        {
+          "sentence": "9월 분기 매출이 82억 달러로 1년 전보다 54% 늘었다.",
+          "missing": [
+            "54"
+          ]
+        },
+        {
+          "sentence": "6월 분기에도 매출이 106% 늘어 고성장이 이어졌다.",
+          "missing": [
+            "106"
+          ]
+        },
+        {
+          "sentence": "주가는 5월 고점(약 297달러)보다 아직 크게 낮고, PER 62.8배로 기대가 이미 높게 반영돼 있다.",
+          "missing": [
+            "297"
+          ]
+        },
+        {
+          "sentence": "9월 분기 영업손실은 571만 달러로 1년 전보다 크게 나빴습니다.",
+          "missing": [
+            "571만 달러"
+          ]
+        },
+        {
+          "sentence": "Lattice는 11월 2일 3분기(2026-10-03 마감) 실적을 발표했고, 매출은 1년 전보다 크게 늘었다.",
+          "missing": [
+            "10"
+          ]
+        },
+        {
+          "sentence": "조정 EBITDA(이자·세금·감가상각 전 이익)는 9,990만 달러로 17% 늘었고 이익률은 46%를 유지했다.",
+          "missing": [
+            "46"
+          ]
+        },
+        {
+          "sentence": "11월 30일 PANW 주가가 10.1% 올랐다.",
+          "missing": [
+            "10.1"
+          ]
+        },
+        {
+          "sentence": "분기 매출은 1년 전보다 25.8% 늘어난 14억 7천만 달러였다.",
+          "missing": [
+            "14억 7"
+          ]
+        },
+        {
+          "sentence": "JPMorgan은 맨해튼의 매출 성장이 한 자릿수 후반에서 10%대 초반으로 빨라지고 영업이익률도 개선될 것으로 봤다.",
+          "missing": [
+            "10"
+          ]
+        },
+        {
+          "sentence": "10x 지노믹스는 3분기 실적 발표에서 신제품 Atera 출시와 상향된 전망을 내놓았다.",
+          "missing": [
+            "10"
+          ]
+        },
+        {
+          "sentence": "10x 지노믹스는 3분기 실적 발표에서 Atera 출시와 상향된 전망을 제시했다.",
+          "missing": [
+            "10"
+          ]
+        },
+        {
+          "sentence": "6월 분기는 25.6% 증가였다.",
+          "missing": [
+            "25.6"
+          ]
+        },
+        {
+          "sentence": "내년 매출 증가율 전망은 11.7%로 올해 20.2%보다 낮아 성장 둔화가 예상된다.",
+          "missing": [
+            "20.2"
+          ]
+        },
+        {
+          "sentence": "10월 1일 실적이 예상을 웃돌며 주가가 하루 20% 넘게 올랐다.",
+          "missing": [
+            "20"
+          ]
+        },
+        {
+          "sentence": "12/1 3분기 실적은 예상을 웃돌았으나 가이던스가 약해 주가가 8% 하락했다.",
+          "missing": [
+            "1"
+          ]
+        },
+        {
+          "sentence": "12/1 실적에서 가이던스가 예상보다 약하다는 평가를 받았다.",
+          "missing": [
+            "1"
+          ]
+        },
+        {
+          "sentence": "약 439억 달러 규모 인수 발표 뒤 증권사들이 목표가를 내렸다(미즈호 275→260달러, 웰스파고 300→265달러).",
+          "missing": [
+            "439억 달러",
+            "275",
+            "260"
+          ]
+        }
+      ]
+    },
+    "reusedFrom": null,
+    "researchedOn": "2026-12-04"
   }
 };

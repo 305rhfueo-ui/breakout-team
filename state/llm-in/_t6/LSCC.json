@@ -1,0 +1,690 @@
+{
+ "ticker": "LSCC",
+ "date": "2026-12-04",
+ "session": "2026-12-03",
+ "source": "list",
+ "plan": {
+  "ticker": "LSCC",
+  "name": "래티스 세미컨덕터",
+  "sector": "Technology",
+  "industry": "Semiconductors",
+  "price": 143.97000122070312,
+  "grade": "C",
+  "state": "post",
+  "pivot": 133.39,
+  "stop": 124.36,
+  "distToPivotPct": 7.93,
+  "distToPivotAdr": 1.04,
+  "riskPerSharePct": 6.77,
+  "adrPct": 7.64,
+  "extensionAdr": 2.85,
+  "breakDate": "2026-12-03",
+  "metrics": {
+   "baseBars": 39,
+   "baseWeeks": 7.8,
+   "depthPct": 32.5,
+   "priorMovePct": 28.5,
+   "higherLows": 0,
+   "contraction": 1.12,
+   "closeRange10Adr": 2.6,
+   "surf10": 1.38,
+   "surf20": 1.31,
+   "slope20": 2.73,
+   "baseLow": 89.99,
+   "lastSwingLow": 89.99
+  },
+  "reasons": [
+   "✗ 선행 상승 +28%",
+   "베이스 7.8주",
+   "✗ 깊이 32.5%",
+   "✗ 저점 상승 0회",
+   "✗ 진폭 1.12배 · 10일 종가폭 2.6 ADR",
+   "10일선 +1.4 ADR · 20일선 +1.3 ADR",
+   "20일선 기울기 +2.73%"
+  ],
+  "earnings": null
+ },
+ "site": {
+  "rs": {
+   "m1": {
+    "v": 0.37097802210165365,
+    "pct": 98.78268710550046
+   },
+   "m3": {
+    "v": 0.30769099169186775,
+    "pct": 92.56086564472497
+   },
+   "m6": {
+    "v": 0.06230808615061816,
+    "pct": 45.1307484220018
+   }
+  },
+  "ret1m": 34.24,
+  "ret3m": 24.7,
+  "ret6m": -0.39,
+  "marketCap": "17.18B",
+  "volx": 4.54,
+  "volSurgeWk": 4.14,
+  "high52": 91.69,
+  "newHigh52": false,
+  "adr": 7.63,
+  "div50": 26.9,
+  "div200": 21.58,
+  "targetStatus": true,
+  "saleCy": 90.76,
+  "saleNy": 61.53,
+  "epsCy": 139.33,
+  "epsNy": 74.65,
+  "cyTrend": 17.85,
+  "nyTrend": 36.61,
+  "est": {
+   "cyCur": 2.513,
+   "cy30": 2.1324,
+   "nyCur": 4.38893,
+   "ny30": 3.21285
+  },
+  "fs": {
+   "sale": [
+    62.2,
+    42.24,
+    24.16
+   ],
+   "ni": [
+    564.57,
+    334.43,
+    -146.29
+   ],
+   "opm": [
+    11.12,
+    15.25,
+    0.74
+   ],
+   "updated": "2026-09-06 06:05:30"
+  },
+  "qualifiedBy": [
+   "1mo"
+  ],
+  "top2Since": {
+   "m1": "2026-12-03",
+   "m3": null,
+   "m6": null
+  },
+  "top2Streak": {
+   "m1": 1,
+   "m3": 0,
+   "m6": 0
+  }
+ },
+ "eye": null,
+ "detail": {
+  "fetchedAt": "2026-12-04",
+  "nameKo": "래티스 세미컨덕터",
+  "nameEn": "LATTICE SEMICONDUCTOR",
+  "financials": {
+   "profitLabel": "영업이익",
+   "marginLabel": "영업이익률",
+   "unit": "USD",
+   "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000855658&type=10-Q",
+   "quarters": [
+    {
+     "periodEnd": "2026-10-03",
+     "derived": false,
+     "revenue": 291035000,
+     "profit": 23968000,
+     "netIncome": 11206000,
+     "margin": 8.2,
+     "yoy": {
+      "revenue": 118.3,
+      "profit": 1662.5,
+      "netIncome": 301.1,
+      "priorEnd": "2025-09-27"
+     }
+    },
+    {
+     "periodEnd": "2026-07-04",
+     "derived": false,
+     "revenue": 201079000,
+     "profit": 22353000,
+     "netIncome": 19359000,
+     "margin": 11.1,
+     "yoy": {
+      "revenue": 62.2,
+      "profit": 375,
+      "netIncome": 564.6,
+      "priorEnd": "2025-06-28"
+     }
+    },
+    {
+     "periodEnd": "2026-04-04",
+     "derived": false,
+     "revenue": 170897000,
+     "profit": 26068000,
+     "netIncome": 21817000,
+     "margin": 15.3,
+     "yoy": {
+      "revenue": 42.2,
+      "profit": 273.8,
+      "netIncome": 334.4,
+      "priorEnd": "2025-03-29"
+     }
+    },
+    {
+     "periodEnd": "2026-01-03",
+     "derived": true,
+     "revenue": 145792000,
+     "profit": 1086000,
+     "netIncome": -7645000,
+     "margin": 0.7,
+     "yoy": {
+      "revenue": 24.2,
+      "profit": 108.9,
+      "netIncome": -146.3,
+      "priorEnd": "2024-12-28"
+     }
+    }
+   ]
+  },
+  "news": {
+   "items": [
+    {
+     "title": "Why Is Lattice (LSCC) Up 15% Since Last Earnings Report?",
+     "url": "https://www.nasdaq.com/articles/why-lattice-lscc-15-last-earnings-report",
+     "date": "2026-12-02",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Lattice Semiconductor (LSCC) Just Overtook the 200-Day Moving Average",
+     "url": "https://www.nasdaq.com/articles/lattice-semiconductor-lscc-just-overtook-200-day-moving-average",
+     "date": "2026-12-02",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Lattice Semiconductor (LSCC) Recently Broke Out Above the 20-Day Moving Average",
+     "url": "https://www.nasdaq.com/articles/lattice-semiconductor-lscc-recently-broke-out-above-20-day-moving-average",
+     "date": "2026-12-01",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Lattice Semiconductor (LSCC) Recently Broke Out Above the 50-Day Moving Average",
+     "url": "https://www.nasdaq.com/articles/lattice-semiconductor-lscc-recently-broke-out-above-50-day-moving-average-0",
+     "date": "2026-12-01",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "How Much Upside is Left in Lattice (LSCC)? Wall Street Analysts Think 55.51%",
+     "url": "https://www.nasdaq.com/articles/how-much-upside-left-lattice-lscc-wall-street-analysts-think-5551",
+     "date": "2026-11-30",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "If You Invested $1000 in Lattice Semiconductor 10 Years Ago, This Is How Much You'd Have Now",
+     "url": "https://www.nasdaq.com/articles/if-you-invested-1000-lattice-semiconductor-10-years-ago-how-much-youd-have-now",
+     "date": "2026-11-30",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "LSCC Rides on Balanced Organic & Inorganic Growth: Should You Buy?",
+     "url": "https://www.nasdaq.com/articles/lscc-rides-balanced-organic-inorganic-growth-should-you-buy",
+     "date": "2026-11-23",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "If You Invested $1000 in Lattice Semiconductor a Decade Ago, This is How Much It'd Be Worth Now",
+     "url": "https://www.nasdaq.com/articles/if-you-invested-1000-lattice-semiconductor-decade-ago-how-much-itd-be-worth-now",
+     "date": "2026-11-13",
+     "publisher": "Zacks"
+    }
+   ]
+  },
+  "filings": [
+   {
+    "form": "8-K",
+    "filingDate": "2026-11-02",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/855658/000143774926034452/lscc20260903_8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-10-22",
+    "itemsKo": [
+     "임원 변동",
+     "Reg FD 공시",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/855658/000143774926033171/lscc20261021_8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-08-04",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/855658/000143774926025650/lscc20260602_8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-07-27",
+    "itemsKo": [
+     "2.01",
+     "2.03",
+     "3.02",
+     "임원 변동",
+     "Reg FD 공시",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/855658/000143774926024519/lscc20260723_8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-06-30",
+    "itemsKo": [
+     "중요 계약 체결",
+     "2.03",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/855658/000143774926022141/lscc20260629_8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-05-05",
+    "itemsKo": [
+     "주주총회 표결",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/855658/000143774926014958/lscc20260504_8k.htm"
+   }
+  ],
+  "krReports": {
+   "total": 0,
+   "reports": []
+  }
+ },
+ "detailNote": null,
+ "reportPdfs": [],
+ "cnbc": [
+  {
+   "title": "Stocks making the biggest moves after hours: Fabrinet, Clorox, Apple, Palantir",
+   "url": "https://www.cnbc.com/2026/11/02/stocks-making-the-biggest-moves-after-hours-fn-clx-aapl-pltr.html",
+   "date": "2026-11-02",
+   "publisher": "CNBC",
+   "kind": "article"
+  }
+ ],
+ "kis": {
+  "ticker": "LSCC",
+  "fetchedAt": "2026-12-04",
+  "source": "한국투자증권 Open API",
+  "per": 454.83,
+  "pbr": 14.44,
+  "eps": 0.32,
+  "bps": 9.97,
+  "shares": 142226000,
+  "marketCapM": 20481,
+  "high52": 157.01,
+  "high52Date": "2026-06-22",
+  "low52": 69.23,
+  "low52Date": "2025-12-02",
+  "last": 144,
+  "prevClose": 121.92,
+  "nameKo": "래티스 세미컨덕터",
+  "nameEn": "LATTICE SEMICONDUCTOR",
+  "listedOn": null,
+  "exchange": "나스닥",
+  "listedShares": 142226000
+ },
+ "estimates": {
+  "ticker": "LSCC",
+  "url": "https://finance.yahoo.com/quote/LSCC/analysis/",
+  "fetchedAt": "2026-12-04",
+  "source": "Yahoo Finance",
+  "periods": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "eps": 0.84,
+    "epsLow": 0.84,
+    "epsHigh": 0.86,
+    "epsYearAgo": 0.32,
+    "epsAnalysts": 14,
+    "epsGrowth": 163.4,
+    "epsCur": "USD",
+    "rev": 335173230,
+    "revAnalysts": 14,
+    "revYearAgo": 145792000,
+    "revGrowth": 129.9,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "eps": 0.95,
+    "epsLow": 0.9,
+    "epsHigh": 1,
+    "epsYearAgo": 0.41,
+    "epsAnalysts": 14,
+    "epsGrowth": 132.5,
+    "epsCur": "USD",
+    "rev": 364818130,
+    "revAnalysts": 14,
+    "revYearAgo": 170897000,
+    "revGrowth": 113.5,
+    "revCur": "USD"
+   },
+   {
+    "period": "0y",
+    "endDate": "2026-12-31",
+    "eps": 2.51,
+    "epsLow": 2.5,
+    "epsHigh": 2.53,
+    "epsYearAgo": 1.05,
+    "epsAnalysts": 14,
+    "epsGrowth": 139.3,
+    "epsCur": "USD",
+    "rev": 998184300,
+    "revAnalysts": 14,
+    "revYearAgo": 523262000,
+    "revGrowth": 90.8,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1y",
+    "endDate": "2027-12-31",
+    "eps": 4.39,
+    "epsLow": 4.15,
+    "epsHigh": 4.6,
+    "epsYearAgo": 2.51,
+    "epsAnalysts": 14,
+    "epsGrowth": 74.7,
+    "epsCur": "USD",
+    "rev": 1612372520,
+    "revAnalysts": 14,
+    "revYearAgo": 998184300,
+    "revGrowth": 61.5,
+    "revCur": "USD"
+   }
+  ],
+  "changes": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "cur": "USD",
+    "now": 0.84,
+    "d7": 30.5,
+    "d30": 31.4,
+    "d90": 31.8,
+    "ago90": 0.64,
+    "up7": 12,
+    "up30": 11,
+    "down7": 0,
+    "down30": 0
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "cur": "USD",
+    "now": 0.95,
+    "d7": 33.7,
+    "d30": 36.4,
+    "d90": 36.6,
+    "ago90": 0.7,
+    "up7": 13,
+    "up30": 12,
+    "down7": 0,
+    "down30": 0
+   },
+   {
+    "period": "0y",
+    "endDate": "2026-12-31",
+    "cur": "USD",
+    "now": 2.51,
+    "d7": 17.4,
+    "d30": 17.8,
+    "d90": 18,
+    "ago90": 2.13,
+    "up7": 12,
+    "up30": 11,
+    "down7": 0,
+    "down30": 0
+   },
+   {
+    "period": "+1y",
+    "endDate": "2027-12-31",
+    "cur": "USD",
+    "now": 4.39,
+    "d7": 33.3,
+    "d30": 36.6,
+    "d90": 36.8,
+    "ago90": 3.21,
+    "up7": 12,
+    "up30": 11,
+    "down7": 0,
+    "down30": 0
+   }
+  ],
+  "surprises": [
+   {
+    "quarter": "2026-09-30",
+    "actual": 0.72,
+    "estimate": 0.55,
+    "surprisePct": 30,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-06-30",
+    "actual": 0.53,
+    "estimate": 0.45,
+    "surprisePct": 19.1,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-03-31",
+    "actual": 0.41,
+    "estimate": 0.37,
+    "surprisePct": 10.9,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2025-12-31",
+    "actual": 0.32,
+    "estimate": 0.32,
+    "surprisePct": 0.7,
+    "cur": "USD"
+   }
+  ],
+  "beats": 4,
+  "ratings": {
+   "upgrades": 0,
+   "downgrades": 0,
+   "initiations": 1,
+   "ptRaised": 2,
+   "ptLowered": 1,
+   "total": 4,
+   "recent": [
+    {
+     "date": "2026-11-03",
+     "firm": "Stifel",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Raises",
+     "pt": 175,
+     "ptPrior": 165
+    },
+    {
+     "date": "2026-11-03",
+     "firm": "Rosenblatt",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Raises",
+     "pt": 200,
+     "ptPrior": 175
+    },
+    {
+     "date": "2026-10-19",
+     "firm": "TD Cowen",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Lowers",
+     "pt": 130,
+     "ptPrior": 165
+    },
+    {
+     "date": "2026-10-06",
+     "firm": "William Blair",
+     "action": "init",
+     "from": null,
+     "to": "Outperform",
+     "ptAction": null,
+     "pt": null,
+     "ptPrior": null
+    }
+   ]
+  },
+  "nextEarnings": {
+   "date": "2027-02-08",
+   "upcoming": true,
+   "estimated": true
+  }
+ },
+ "chart": {
+  "lastBar": "2026-12-03",
+  "numbers": {
+   "price": 143.97,
+   "ma20": 111.91,
+   "ma50": 113.45,
+   "ma150": 124.36,
+   "distMA50": 26.9,
+   "periodHigh": 157.01,
+   "pullbackFromHigh": -8.31,
+   "volRatio20": 3.7,
+   "dryUpRatio": 1.48
+  },
+  "last10": [
+   {
+    "d": "2026-11-19",
+    "o": 116.58,
+    "h": 118.67,
+    "l": 110.33,
+    "c": 110.92,
+    "v": 2765500,
+    "clsPos": 7,
+    "gapPct": 4.45
+   },
+   {
+    "d": "2026-11-20",
+    "o": 107.89,
+    "h": 107.89,
+    "l": 97.1,
+    "c": 98.31,
+    "v": 3494300,
+    "clsPos": 11,
+    "gapPct": -2.73
+   },
+   {
+    "d": "2026-11-23",
+    "o": 112.97,
+    "h": 115.24,
+    "l": 109.58,
+    "c": 112.95,
+    "v": 2253400,
+    "clsPos": 60,
+    "gapPct": 14.91
+   },
+   {
+    "d": "2026-11-24",
+    "o": 108,
+    "h": 109.75,
+    "l": 98.62,
+    "c": 100.37,
+    "v": 1907900,
+    "clsPos": 16,
+    "gapPct": -4.38
+   },
+   {
+    "d": "2026-11-25",
+    "o": 94.01,
+    "h": 100.17,
+    "l": 89.99,
+    "c": 98.23,
+    "v": 2323000,
+    "clsPos": 81,
+    "gapPct": -6.34
+   },
+   {
+    "d": "2026-11-27",
+    "o": 102.66,
+    "h": 103.92,
+    "l": 98.46,
+    "c": 103.62,
+    "v": 859000,
+    "clsPos": 95,
+    "gapPct": 4.51
+   },
+   {
+    "d": "2026-11-30",
+    "o": 106.49,
+    "h": 115.89,
+    "l": 105.49,
+    "c": 114.41,
+    "v": 3680700,
+    "clsPos": 86,
+    "gapPct": 2.77
+   },
+   {
+    "d": "2026-12-01",
+    "o": 117.65,
+    "h": 121.9,
+    "l": 113.72,
+    "c": 121.81,
+    "v": 3574600,
+    "clsPos": 99,
+    "gapPct": 2.83
+   },
+   {
+    "d": "2026-12-02",
+    "o": 119.81,
+    "h": 123.61,
+    "l": 116.82,
+    "c": 121.92,
+    "v": 2993200,
+    "clsPos": 75,
+    "gapPct": -1.64
+   },
+   {
+    "d": "2026-12-03",
+    "o": 138.33,
+    "h": 155.74,
+    "l": 138,
+    "c": 143.97,
+    "v": 11126676,
+    "clsPos": 34,
+    "gapPct": 13.46
+   }
+  ],
+  "png3m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/LSCC-3m.png",
+  "png6m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/LSCC-6m.png"
+ },
+ "market": {
+  "verdict": "red",
+  "ko": "🔴 10일선이 20일선 아래 32일째(2026-10-19부터) — 새로 사지 않고, 들고 있는 것도 정리 검토",
+  "finraKo": "🟢 빚내서 산 주식(마진부채)이 1년 전보다 +22.4% — 정상 범위",
+  "finraLevel": "normal"
+ },
+ "nDeep": {
+  "nVerdict": "충족",
+  "headline": "데이터센터 AI 수요와 AMI 인수로 3분기 매출 118% 증가 — N 충족",
+  "researchedOn": "2026-12-02"
+ }
+}

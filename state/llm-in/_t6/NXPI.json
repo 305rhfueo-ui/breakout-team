@@ -1,0 +1,742 @@
+{
+ "ticker": "NXPI",
+ "date": "2026-12-04",
+ "session": "2026-12-03",
+ "source": "list",
+ "plan": {
+  "ticker": "NXPI",
+  "name": "NXP 세미컨덕터스",
+  "sector": "Technology",
+  "industry": "Semiconductors",
+  "price": 286.82000732421875,
+  "grade": "C",
+  "state": "post",
+  "pivot": 274.21,
+  "stop": 260.96,
+  "distToPivotPct": 4.6,
+  "distToPivotAdr": 0.87,
+  "riskPerSharePct": 4.83,
+  "adrPct": 5.31,
+  "extensionAdr": 2.04,
+  "breakDate": "2026-12-03",
+  "metrics": {
+   "baseBars": 26,
+   "baseWeeks": 5.2,
+   "depthPct": 17.2,
+   "priorMovePct": 26.6,
+   "higherLows": 0,
+   "contraction": 0.92,
+   "closeRange10Adr": 2.7,
+   "surf10": 0.85,
+   "surf20": 0.62,
+   "slope20": -0.19,
+   "baseLow": 227.09,
+   "lastSwingLow": 227.09
+  },
+  "reasons": [
+   "✗ 선행 상승 +27%",
+   "베이스 5.2주",
+   "깊이 17.2%",
+   "✗ 저점 상승 0회",
+   "✗ 진폭 0.92배 · 10일 종가폭 2.7 ADR",
+   "10일선 +0.9 ADR · 20일선 +0.6 ADR",
+   "✗ 20일선 기울기 -0.19%"
+  ],
+  "earnings": null
+ },
+ "site": {
+  "rs": {
+   "m1": {
+    "v": 0.1108991572750349,
+    "pct": 87.15058611361587
+   },
+   "m3": {
+    "v": 0.3507824163075885,
+    "pct": 95.80703336339043
+   },
+   "m6": {
+    "v": 0.014447502749289576,
+    "pct": 36.834986474301175
+   }
+  },
+  "ret1m": 8.23,
+  "ret3m": 29.01,
+  "ret6m": -5.17,
+  "marketCap": "67.11B",
+  "volx": 1.05,
+  "volSurgeWk": 1,
+  "high52": 85.04,
+  "newHigh52": false,
+  "adr": 5.31,
+  "div50": 16.15,
+  "div200": 15.66,
+  "targetStatus": false,
+  "saleCy": 16.75,
+  "saleNy": 12.14,
+  "epsCy": 28.7,
+  "epsNy": 20.77,
+  "cyTrend": 0.58,
+  "nyTrend": 0.33,
+  "est": {
+   "cyCur": 15.19927,
+   "cy30": 15.11144,
+   "nyCur": 18.356,
+   "ny30": 18.29588
+  },
+  "fs": {
+   "sale": [
+    19.48,
+    12.2,
+    7.2
+   ],
+   "ni": [
+    72.36,
+    128.98,
+    -8.08
+   ],
+   "opm": [
+    30.64,
+    47.31,
+    22.31
+   ],
+   "updated": "2026-09-08 06:24:17"
+  },
+  "qualifiedBy": [],
+  "top2Since": {
+   "m1": null,
+   "m3": null,
+   "m6": null
+  },
+  "top2Streak": {
+   "m1": 0,
+   "m3": 0,
+   "m6": 0
+  }
+ },
+ "eye": null,
+ "detail": {
+  "fetchedAt": "2026-12-04",
+  "nameKo": "NXP 세미컨덕터스",
+  "nameEn": "NXP SEMICONDUCTORS N V",
+  "financials": {
+   "profitLabel": "영업이익",
+   "marginLabel": "영업이익률",
+   "unit": "USD",
+   "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001413447&type=10-Q",
+   "quarters": [
+    {
+     "periodEnd": "2026-09-27",
+     "derived": false,
+     "revenue": 3786000000,
+     "profit": 1228000000,
+     "netIncome": 884000000,
+     "margin": 32.4,
+     "yoy": {
+      "revenue": 19.3,
+      "profit": 37.5,
+      "netIncome": 40.1,
+      "priorEnd": "2025-09-28"
+     }
+    },
+    {
+     "periodEnd": "2026-06-28",
+     "derived": false,
+     "revenue": 3496000000,
+     "profit": 1071000000,
+     "netIncome": 767000000,
+     "margin": 30.6,
+     "yoy": {
+      "revenue": 19.5,
+      "profit": 55.9,
+      "netIncome": 72.4,
+      "priorEnd": "2025-06-29"
+     }
+    },
+    {
+     "periodEnd": "2026-03-29",
+     "derived": false,
+     "revenue": 3181000000,
+     "profit": 1505000000,
+     "netIncome": 1122000000,
+     "margin": 47.3,
+     "yoy": {
+      "revenue": 12.2,
+      "profit": 108.2,
+      "netIncome": 129,
+      "priorEnd": "2025-03-30"
+     }
+    },
+    {
+     "periodEnd": "2025-12-31",
+     "derived": true,
+     "revenue": 3335000000,
+     "profit": 744000000,
+     "netIncome": 455000000,
+     "margin": 22.3,
+     "yoy": {
+      "revenue": 7.2,
+      "profit": 10.2,
+      "netIncome": -8.1,
+      "priorEnd": "2024-12-31"
+     }
+    }
+   ]
+  },
+  "news": {
+   "items": [
+    {
+     "title": "NXP (NXPI) Down 3.5% Since Last Earnings Report: Can It Rebound?",
+     "url": "https://www.nasdaq.com/articles/nxp-nxpi-down-35-last-earnings-report-can-it-rebound",
+     "date": "2026-11-26",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "NXP Semiconductors N.V. Completed Public Offering of Senior Notes",
+     "url": "https://www.nasdaq.com/articles/nxp-semiconductors-nv-completed-public-offering-senior-notes",
+     "date": "2026-11-26",
+     "publisher": "Fintel"
+    },
+    {
+     "title": "NXP Semiconductors N.V. Declares Fourth Quarter 2026 Interim Dividend of $1.014 Per Share",
+     "url": "https://www.nasdaq.com/articles/nxp-semiconductors-nv-declares-fourth-quarter-2026-interim-dividend-1014-share",
+     "date": "2026-11-26",
+     "publisher": "Fintel"
+    },
+    {
+     "title": "StoneX Initiates Coverage of NXP Semiconductors N.V. at Buy",
+     "url": "https://www.nasdaq.com/articles/stonex-initiates-coverage-nxp-semiconductors-nv-buy",
+     "date": "2026-11-20",
+     "publisher": "Fintel"
+    }
+   ]
+  },
+  "filings": [
+   {
+    "form": "8-K",
+    "filingDate": "2026-11-25",
+    "itemsKo": [
+     "중요 계약 체결",
+     "2.03",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1413447/000119312526478623/d188453d8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-11-19",
+    "itemsKo": [
+     "기타 중요사건",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1413447/000141344726000062/nxpi-20261118.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-11-18",
+    "itemsKo": [
+     "기타 중요사건",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1413447/000119312526467184/d151014d8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-10-27",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1413447/000141344726000057/nxpi-20261027.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-09-02",
+    "itemsKo": [
+     "중요 계약 체결",
+     "2.03",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1413447/000141344726000051/nxpi-20260901.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-08-28",
+    "itemsKo": [
+     "기타 중요사건"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1413447/000141344726000047/nxpi-20260828.htm"
+   }
+  ],
+  "krReports": {
+   "total": 1,
+   "reports": [
+    {
+     "date": "2026-04-29",
+     "broker": "신한투자증권",
+     "analyst": "고준혁",
+     "title": "[NXP 세미컨덕터스 (NAS:NXPI)] 견조한 본업과 새로운 성장 스토리",
+     "summary": "- 실적발표 이후 +16% 상승. 차량 대수에 연동되는 구조→차량 전자구조 전환 수혜주로 재평가. 데이터센터 전력·냉각·제어 병목의 수혜 전망- 1Q26 매출액 31.8억달러(YoY+12.2%, 이하 전년동기대비), 영업이익 10.5억달러(+16.4%, OPM 33.1%)을 기록해 컨센서스 영업이익 10.3억달 러를 소폭 상회. 부문별 매출액은 전장 17.8억달러(+6%), 산업·IoT 6.3억 달러(+24%), 모바일 3.9억달러(+16%), 통신/인프라 3.8억달러(+21%)- 전장 부문은 MEMS 매각 영향 제외시 +10% 성장. 단순 자동차 생산량 회복이 아닌 소프트웨어 중심의 자동차, 구역형 전자구조, 레이더, 차량 연 결성에 따른 차량당 반도체 탑재량 증가가 핵심. 데이터센터 매출도 25년 2억달러에서 26년 5억달러로 긍정적 전망. 중요도가 확대되고 있는 전력, 냉각, 제어 네트워킹 영역에서 데이터센터향 새로운 성장 동력 발견",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqqqkkxiqqiiggcgcgxegck.pdf",
+     "pages": "4"
+    }
+   ]
+  }
+ },
+ "detailNote": null,
+ "reportPdfs": [
+  {
+   "file": "NXPI-report1.pdf",
+   "broker": "신한투자증권",
+   "analyst": "고준혁",
+   "date": "2026-04-29",
+   "title": "[NXP 세미컨덕터스 (NAS:NXPI)] 견조한 본업과 새로운 성장 스토리",
+   "pdfUrl": "https://rreport.einfomax.co.kr/report/eqqqkkxiqqiiggcgcgxegck.pdf",
+   "pages": "4"
+  }
+ ],
+ "cnbc": [
+  {
+   "title": "Thursday's big analyst calls: Nvidia, Anthropic, SpaceX, Apple, Abbott Labs, Box",
+   "url": "https://www.cnbc.com/2026/11/19/thursday-biggest-analyst-calls-like-anthropic.html",
+   "date": "2026-11-19",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "NXP Semiconductors shares slide despite beating on revenue and earnings",
+   "url": "https://www.cnbc.com/video/2026/10/27/nxp-semiconductors-shares-slide-despite-beating-on-revenue-and-earnings.html",
+   "date": "2026-10-27",
+   "publisher": "CNBC",
+   "kind": "video"
+  }
+ ],
+ "kis": {
+  "ticker": "NXPI",
+  "fetchedAt": "2026-12-04",
+  "source": "한국투자증권 Open API",
+  "per": 22.59,
+  "pbr": 6.02,
+  "eps": 12.79,
+  "bps": 47.96,
+  "shares": 252053000,
+  "marketCapM": 72811,
+  "high52": 337.2828,
+  "high52Date": "2026-05-27",
+  "low52": 183.231,
+  "low52Date": "2026-03-30",
+  "last": 288.87,
+  "prevClose": 263.51,
+  "nameKo": "NXP 세미컨덕터스",
+  "nameEn": "NXP SEMICONDUCTORS N V",
+  "listedOn": null,
+  "exchange": "나스닥",
+  "listedShares": 252053000
+ },
+ "estimates": {
+  "ticker": "NXPI",
+  "url": "https://finance.yahoo.com/quote/NXPI/analysis/",
+  "fetchedAt": "2026-12-04",
+  "source": "Yahoo Finance",
+  "periods": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "eps": 4.37,
+    "epsLow": 4.18,
+    "epsHigh": 4.51,
+    "epsYearAgo": 3.35,
+    "epsAnalysts": 21,
+    "epsGrowth": 30.5,
+    "epsCur": "USD",
+    "rev": 3861901550,
+    "revAnalysts": 22,
+    "revYearAgo": 3335000000,
+    "revGrowth": 15.8,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "eps": 4.02,
+    "epsLow": 3.89,
+    "epsHigh": 4.21,
+    "epsYearAgo": 3.05,
+    "epsAnalysts": 20,
+    "epsGrowth": 31.8,
+    "epsCur": "USD",
+    "rev": 3714856730,
+    "revAnalysts": 21,
+    "revYearAgo": 3181000000,
+    "revGrowth": 16.8,
+    "revCur": "USD"
+   },
+   {
+    "period": "0y",
+    "endDate": "2026-12-31",
+    "eps": 15.2,
+    "epsLow": 14.6,
+    "epsHigh": 15.4,
+    "epsYearAgo": 11.81,
+    "epsAnalysts": 26,
+    "epsGrowth": 28.7,
+    "epsCur": "USD",
+    "rev": 14323942480,
+    "revAnalysts": 26,
+    "revYearAgo": 12269000000,
+    "revGrowth": 16.8,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1y",
+    "endDate": "2027-12-31",
+    "eps": 18.36,
+    "epsLow": 17,
+    "epsHigh": 20.09,
+    "epsYearAgo": 15.2,
+    "epsAnalysts": 26,
+    "epsGrowth": 20.8,
+    "epsCur": "USD",
+    "rev": 16046427460,
+    "revAnalysts": 28,
+    "revYearAgo": 14323942480,
+    "revGrowth": 12,
+    "revCur": "USD"
+   }
+  ],
+  "changes": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "cur": "USD",
+    "now": 4.37,
+    "d7": 0,
+    "d30": 0.1,
+    "d90": 1.2,
+    "ago90": 4.32,
+    "up7": 11,
+    "up30": 14,
+    "down7": 7,
+    "down30": 5
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "cur": "USD",
+    "now": 4.02,
+    "d7": 0,
+    "d30": 0.1,
+    "d90": 0.9,
+    "ago90": 3.98,
+    "up7": 11,
+    "up30": 14,
+    "down7": 6,
+    "down30": 4
+   },
+   {
+    "period": "0y",
+    "endDate": "2026-12-31",
+    "cur": "USD",
+    "now": 15.2,
+    "d7": 0,
+    "d30": 0.2,
+    "d90": 0.9,
+    "ago90": 15.06,
+    "up7": 16,
+    "up30": 19,
+    "down7": 5,
+    "down30": 3
+   },
+   {
+    "period": "+1y",
+    "endDate": "2027-12-31",
+    "cur": "USD",
+    "now": 18.36,
+    "d7": 0,
+    "d30": 0.1,
+    "d90": 1.4,
+    "ago90": 18.1,
+    "up7": 11,
+    "up30": 13,
+    "down7": 10,
+    "down30": 10
+   }
+  ],
+  "surprises": [
+   {
+    "quarter": "2026-09-30",
+    "actual": 4.2,
+    "estimate": 4.12,
+    "surprisePct": 2,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-06-30",
+    "actual": 3.61,
+    "estimate": 3.53,
+    "surprisePct": 2.4,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-03-31",
+    "actual": 3.05,
+    "estimate": 2.98,
+    "surprisePct": 2.2,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2025-12-31",
+    "actual": 3.35,
+    "estimate": 3.31,
+    "surprisePct": 1.2,
+    "cur": "USD"
+   }
+  ],
+  "beats": 4,
+  "ratings": {
+   "upgrades": 0,
+   "downgrades": 2,
+   "initiations": 1,
+   "ptRaised": 2,
+   "ptLowered": 12,
+   "total": 17,
+   "recent": [
+    {
+     "date": "2026-12-03",
+     "firm": "Goldman Sachs",
+     "action": "down",
+     "from": "Buy",
+     "to": "Neutral",
+     "ptAction": "Lowers",
+     "pt": 300,
+     "ptPrior": 325
+    },
+    {
+     "date": "2026-11-19",
+     "firm": "StoneX",
+     "action": "init",
+     "from": null,
+     "to": "Buy",
+     "ptAction": "Announces",
+     "pt": 340,
+     "ptPrior": null
+    },
+    {
+     "date": "2026-10-28",
+     "firm": "Jefferies",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Lowers",
+     "pt": 350,
+     "ptPrior": 370
+    },
+    {
+     "date": "2026-10-28",
+     "firm": "Citigroup",
+     "action": "main",
+     "from": "Neutral",
+     "to": "Neutral",
+     "ptAction": "Lowers",
+     "pt": 250,
+     "ptPrior": 260
+    },
+    {
+     "date": "2026-10-28",
+     "firm": "Truist Securities",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Lowers",
+     "pt": 300,
+     "ptPrior": 310
+    },
+    {
+     "date": "2026-10-28",
+     "firm": "TD Cowen",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Raises",
+     "pt": 280,
+     "ptPrior": 275
+    },
+    {
+     "date": "2026-10-28",
+     "firm": "Stifel",
+     "action": "main",
+     "from": "Hold",
+     "to": "Hold",
+     "ptAction": "Lowers",
+     "pt": 250,
+     "ptPrior": 265
+    },
+    {
+     "date": "2026-10-28",
+     "firm": "Wells Fargo",
+     "action": "main",
+     "from": "Equal-Weight",
+     "to": "Equal-Weight",
+     "ptAction": "Raises",
+     "pt": 245,
+     "ptPrior": 235
+    },
+    {
+     "date": "2026-10-28",
+     "firm": "Evercore ISI Group",
+     "action": "main",
+     "from": "Outperform",
+     "to": "Outperform",
+     "ptAction": "Lowers",
+     "pt": 300,
+     "ptPrior": 320
+    },
+    {
+     "date": "2026-10-28",
+     "firm": "Keybanc",
+     "action": "main",
+     "from": "Overweight",
+     "to": "Overweight",
+     "ptAction": "Lowers",
+     "pt": 330,
+     "ptPrior": 345
+    }
+   ]
+  },
+  "nextEarnings": {
+   "date": "2027-02-01",
+   "upcoming": true,
+   "estimated": true
+  }
+ },
+ "chart": {
+  "lastBar": "2026-12-03",
+  "numbers": {
+   "price": 286.82,
+   "ma20": 256.43,
+   "ma50": 246.95,
+   "ma150": 261.28,
+   "distMA50": 16.15,
+   "periodHigh": 339.95,
+   "pullbackFromHigh": -15.63,
+   "volRatio20": 0.94,
+   "dryUpRatio": 0.92
+  },
+  "last10": [
+   {
+    "d": "2026-11-19",
+    "o": 256.51,
+    "h": 261.83,
+    "l": 249.49,
+    "c": 251.76,
+    "v": 3478700,
+    "clsPos": 18,
+    "gapPct": 1.6
+   },
+   {
+    "d": "2026-11-20",
+    "o": 250.22,
+    "h": 253.91,
+    "l": 233.69,
+    "c": 235.15,
+    "v": 9772800,
+    "clsPos": 7,
+    "gapPct": -0.61
+   },
+   {
+    "d": "2026-11-23",
+    "o": 259.09,
+    "h": 260.43,
+    "l": 252.3,
+    "c": 256.03,
+    "v": 6195600,
+    "clsPos": 46,
+    "gapPct": 10.18
+   },
+   {
+    "d": "2026-11-24",
+    "o": 246.3,
+    "h": 247.99,
+    "l": 233.99,
+    "c": 239.4,
+    "v": 5826200,
+    "clsPos": 39,
+    "gapPct": -3.8
+   },
+   {
+    "d": "2026-11-25",
+    "o": 233.12,
+    "h": 243.29,
+    "l": 227.09,
+    "c": 242.96,
+    "v": 5434700,
+    "clsPos": 98,
+    "gapPct": -2.62
+   },
+   {
+    "d": "2026-11-27",
+    "o": 248.13,
+    "h": 255.71,
+    "l": 244.91,
+    "c": 253.19,
+    "v": 4013600,
+    "clsPos": 77,
+    "gapPct": 2.13
+   },
+   {
+    "d": "2026-11-30",
+    "o": 254.94,
+    "h": 261.13,
+    "l": 251.38,
+    "c": 257.75,
+    "v": 5455000,
+    "clsPos": 65,
+    "gapPct": 0.69
+   },
+   {
+    "d": "2026-12-01",
+    "o": 260.59,
+    "h": 271.1,
+    "l": 259.45,
+    "c": 270.27,
+    "v": 5607200,
+    "clsPos": 93,
+    "gapPct": 1.1
+   },
+   {
+    "d": "2026-12-02",
+    "o": 267.55,
+    "h": 269.13,
+    "l": 261.29,
+    "c": 263.51,
+    "v": 5362800,
+    "clsPos": 28,
+    "gapPct": -1.01
+   },
+   {
+    "d": "2026-12-03",
+    "o": 262.92,
+    "h": 287.14,
+    "l": 259,
+    "c": 286.82,
+    "v": 5222170,
+    "clsPos": 99,
+    "gapPct": -0.22
+   }
+  ],
+  "png3m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/NXPI-3m.png",
+  "png6m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/NXPI-6m.png"
+ },
+ "market": {
+  "verdict": "red",
+  "ko": "🔴 10일선이 20일선 아래 32일째(2026-10-19부터) — 새로 사지 않고, 들고 있는 것도 정리 검토",
+  "finraKo": "🟢 빚내서 산 주식(마진부채)이 1년 전보다 +22.4% — 정상 범위",
+  "finraLevel": "normal"
+ },
+ "nDeep": null
+}

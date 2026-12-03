@@ -1,0 +1,198 @@
+{
+ "ticker": "DOCU",
+ "news": [
+  {
+   "title": "Here is What to Know Beyond Why Docusign Inc. (DOCU) is a Trending Stock",
+   "url": "https://www.nasdaq.com/articles/here-what-know-beyond-why-docusign-inc-docu-trending-stock",
+   "date": "2026-11-26",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "DocuSign (DOCU) Stock Moves -1.16%: What You Should Know",
+   "url": "https://www.nasdaq.com/articles/docusign-docu-stock-moves-116-what-you-should-know",
+   "date": "2026-11-16",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Docusign Operating Income Jumps 63%: Rapid Earnings Reaction",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/docusign-operating-income-jumps-63-215756919.html",
+   "date": "2026-12-03",
+   "publisher": "Motley Fool",
+   "via": "Yahoo"
+  },
+  {
+   "title": "DocuSign shares rise on Q3 beat, raised guidance",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/docusign-shares-rise-q3-beat-214853549.html",
+   "date": "2026-12-03",
+   "publisher": "Investing.com",
+   "via": "Yahoo"
+  },
+  {
+   "title": "DocuSign: Fiscal Q3 Earnings Snapshot",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/docusign-fiscal-q3-earnings-snapshot-211754994.html",
+   "date": "2026-12-03",
+   "publisher": "Associated Press",
+   "via": "Yahoo"
+  },
+  {
+   "title": "DocuSign Fiscal Q3 Adjusted Earnings, Revenue Rise; Q4 Guidance Set",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/docusign-fiscal-q3-adjusted-earnings-211106545.html",
+   "date": "2026-12-03",
+   "publisher": "MT Newswires",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Docusign Announces Third Quarter Fiscal 2027 Financial Results; Company Increases Fiscal Year 2027 Guidance for Revenue, ARR and IAM's Percentage of Total ARR",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/docusign-announces-third-quarter-fiscal-210500443.html",
+   "date": "2026-12-03",
+   "publisher": "PR Newswire",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Campfire Appoints Former Procore CFO Howard Fu as Chief Financial Officer",
+   "url": "https://finance.yahoo.com/technology/ai/articles/campfire-appoints-former-procore-cfo-173500053.html",
+   "date": "2026-12-03",
+   "publisher": "ACCESS Newswire",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Every Homebuyer Signs With DocuSign—Now Profit Is Set to Jump 222%",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/every-homebuyer-signs-docusign-now-201312155.html",
+   "date": "2026-12-02",
+   "publisher": "Investing.com",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Credo Technology Group Holding Ltd. (CRDO) Tops Q2 Earnings and Revenue Estimates",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/credo-technology-group-holding-ltd-212502094.html",
+   "date": "2026-12-01",
+   "publisher": "Zacks",
+   "via": "Yahoo"
+  }
+ ],
+ "filings": [
+  {
+   "form": "8-K",
+   "filingDate": "2026-09-03",
+   "reportDate": "2026-09-03",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1261333/000126133326000088/docu-20260903.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-06-04",
+   "reportDate": "2026-06-04",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1261333/000126133326000072/docu-20260604.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-06-03",
+   "reportDate": "2026-06-01",
+   "items": [
+    "5.07",
+    "9.01"
+   ],
+   "itemsKo": [
+    "주주총회 표결",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1261333/000110465926070097/tm2616614d1_8k.htm",
+   "description": "FORM 8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-05-06",
+   "reportDate": "2026-05-02",
+   "items": [
+    "5.02",
+    "7.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "임원 변동",
+    "Reg FD 공시",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1261333/000126133326000050/docu-20260502.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-03-17",
+   "reportDate": "2026-03-17",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1261333/000126133326000017/docu-20260317.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-03-06",
+   "reportDate": "2026-03-05",
+   "items": [
+    "5.02"
+   ],
+   "itemsKo": [
+    "임원 변동"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1261333/000126133326000006/docu-20260305.htm",
+   "description": "8-K"
+  }
+ ],
+ "financials": null,
+ "krReports": null,
+ "site": {
+  "targetStatus": false,
+  "saleCy": 8.86,
+  "saleNy": 8,
+  "epsCy": 20.34,
+  "epsNy": 12.88,
+  "cyTrend": 0,
+  "nyTrend": 0.12,
+  "newHigh52": false,
+  "bbCenterBrk5d": true,
+  "fs": {
+   "sale": [
+    8.72,
+    7.81,
+    8.42
+   ],
+   "ni": [
+    8.48,
+    8.16,
+    34.13
+   ],
+   "opm": null,
+   "updated": "2026-06-12 09:05:47"
+  }
+ }
+}

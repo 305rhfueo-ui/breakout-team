@@ -1,0 +1,227 @@
+{
+ "ticker": "BAH",
+ "news": [
+  {
+   "title": "Booz Allen Hamilton (BAH) Stock Declines While Market Improves: Some Information for Investors",
+   "url": "https://www.nasdaq.com/articles/booz-allen-hamilton-bah-stock-declines-while-market-improves-some-information-investors",
+   "date": "2026-11-30",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Why Booz Allen Hamilton (BAH) is a Top Value Stock for the Long-Term",
+   "url": "https://www.nasdaq.com/articles/why-booz-allen-hamilton-bah-top-value-stock-long-term",
+   "date": "2026-11-26",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Booz Allen Hamilton (BAH) Just Flashed Golden Cross Signal: Do You Buy?",
+   "url": "https://www.nasdaq.com/articles/booz-allen-hamilton-bah-just-flashed-golden-cross-signal-do-you-buy",
+   "date": "2026-11-26",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "BAH Stock Gains 12% in 3 Months: Here's What Investors Should Know",
+   "url": "https://www.nasdaq.com/articles/bah-stock-gains-12-3-months-heres-what-investors-should-know",
+   "date": "2026-11-24",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Here's Why Booz Allen Hamilton (BAH) is a Strong Momentum Stock",
+   "url": "https://www.nasdaq.com/articles/heres-why-booz-allen-hamilton-bah-strong-momentum-stock",
+   "date": "2026-11-16",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Is Booz Allen Hamilton (BAH) Outperforming Other Business Services Stocks This Year?",
+   "url": "https://www.nasdaq.com/articles/booz-allen-hamilton-bah-outperforming-other-business-services-stocks-year",
+   "date": "2026-11-03",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "BAH Stock Gains 6.1% After Q2 Earnings Beat, Revenues Miss Estimates",
+   "url": "https://www.nasdaq.com/articles/bah-stock-gains-61-after-q2-earnings-beat-revenues-miss-estimates",
+   "date": "2026-10-27",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Booz Allen Hamilton (BAH) Q2 2027 Earnings Call Transcript",
+   "url": "https://www.nasdaq.com/articles/booz-allen-hamilton-bah-q2-2027-earnings-call-transcript",
+   "date": "2026-10-23",
+   "publisher": "The Motley Fool"
+  },
+  {
+   "title": "Palantir Soars 12% in a Week on a $300 Million Poland Deal. Stifel Calls It a “Clear Sovereign AI Beneficiary”",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/palantir-soars-12-week-300-095213577.html",
+   "date": "2026-12-03",
+   "publisher": "TIKR",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Booz Allen Hamilton (BAH) Stock Declines While Market Improves: Some Information for Investors",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/booz-allen-hamilton-bah-stock-220001488.html",
+   "date": "2026-11-30",
+   "publisher": "Zacks",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Booz Allen Hamilton (BAH) Just Flashed Golden Cross Signal: Do You Buy?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/booz-allen-hamilton-bah-just-133501314.html",
+   "date": "2026-11-26",
+   "publisher": "Zacks",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Booz Allen Hamilton Holding (BAH) Could Be 8% Undervalued As AI Growth Story Builds",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/booz-allen-hamilton-holding-bah-071158950.html",
+   "date": "2026-11-21",
+   "publisher": "Simply Wall St.",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Booz Allen Hamilton (BAH) Stock May Trade At A 41% Discount To Cash Flow",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/booz-allen-hamilton-bah-stock-051453698.html",
+   "date": "2026-11-21",
+   "publisher": "Simply Wall St.",
+   "via": "Yahoo"
+  }
+ ],
+ "filings": [
+  {
+   "form": "8-K",
+   "filingDate": "2026-10-23",
+   "reportDate": "2026-10-23",
+   "items": [
+    "2.02",
+    "7.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "Reg FD 공시",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1443646/000162828026066971/bah-20261023.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-08-24",
+   "reportDate": "2026-08-24",
+   "items": [
+    "8.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "기타 중요사건",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1443646/000144364626000058/bah-20260824.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-08-04",
+   "reportDate": "2026-08-04",
+   "items": [
+    "1.01",
+    "2.03",
+    "8.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "중요 계약 체결",
+    "2.03",
+    "기타 중요사건",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1443646/000110465926090450/tm2621893d1_8k.htm",
+   "description": "FORM 8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-07-24",
+   "reportDate": "2026-07-22",
+   "items": [
+    "5.07",
+    "9.01"
+   ],
+   "itemsKo": [
+    "주주총회 표결",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1443646/000144364626000029/bah-20260722.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-07-24",
+   "reportDate": "2026-07-24",
+   "items": [
+    "2.02",
+    "7.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "Reg FD 공시",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1443646/000162828026049494/bah-20260724.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-06-22",
+   "reportDate": "2026-06-19",
+   "items": [
+    "1.01",
+    "7.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "중요 계약 체결",
+    "Reg FD 공시",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1443646/000110465926076094/tm2618424d1_8k.htm",
+   "description": "FORM 8-K"
+  }
+ ],
+ "financials": null,
+ "krReports": null,
+ "site": {
+  "targetStatus": false,
+  "saleCy": 1.37,
+  "saleNy": 4.61,
+  "epsCy": 1.63,
+  "epsNy": 2,
+  "cyTrend": 4.17,
+  "nyTrend": 0.19,
+  "newHigh52": false,
+  "bbCenterBrk5d": false,
+  "fs": {
+   "sale": [
+    -4.24,
+    -6.45,
+    -10.18
+   ],
+   "ni": [
+    -26.94,
+    6.22,
+    6.95
+   ],
+   "opm": [
+    9.96,
+    9.45,
+    8.78
+   ],
+   "updated": "2026-09-08 09:04:00"
+  }
+ }
+}

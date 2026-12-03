@@ -1,5 +1,5 @@
 window.NDEEP_DATA = {
-  "generated": "2026-12-03",
+  "generated": "2026-12-04",
   "v": 2,
   "items": {
     "MRNA": {
@@ -127947,6 +127947,5407 @@ window.NDEEP_DATA = {
         "saleNy": 4.88,
         "epsCy": 8.79,
         "epsNy": 12.15
+      }
+    },
+    "SEI": {
+      "ticker": "SEI",
+      "headline": "AI 데이터센터용 장기 전력 계약과 서비스 업체 두 곳 인수가 매출을 두 배로 밀어올렸다",
+      "nVerdict": "충족",
+      "drivers": [
+        {
+          "what": "투자적격 고객과 맺은 장기 전력 공급 계약 — 데이터센터·AI 연산용 분산 발전(Solaris Power Solutions)",
+          "kind": "contract",
+          "stage": "이익 기여 중",
+          "since": "2026-02",
+          "basis": [
+            {
+              "id": "d1b1",
+              "statement": "2026년 10월 29일 약 900MW의 발전 설비·부대 설비와 운영·정비 서비스를 공급하는 계약을 15년 조건(추가 15년 연장 옵션)으로 투자적격 등급 산업·기술 기업과 맺었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "솔라리스 에너지 인프라스트럭처 실적 보도자료 (2026-11-04)",
+                  "publisher": "솔라리스 에너지 인프라스트럭처 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1697500/000162828026070286/sei-ex99x9302026.htm",
+                  "date": "2026-11-04",
+                  "quote": "New 15-Year Power Contract Signed. On October 29, 2026, the Company entered into new 15-year agreement, with an option to extend for an additional 15-years, to provide approximately 900 MW of power generation, associated balance of plant equipment, and operations and maintenance services. The agreement is with a leading, investment-grade, diversified industrial and technology company that is an existing customer of the Company. Deployments under this agreement are expected to begin in 1H 2027 and scale through 2028.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1b2",
+              "statement": "올해 투자적격 거래상대방과 맺은 세 번째 장기 전력 계약으로, 장기 계약 총 용량이 3.2GW가 됐다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "솔라리스 에너지 인프라스트럭처 실적 보도자료 (2026-11-04)",
+                  "publisher": "솔라리스 에너지 인프라스트럭처 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1697500/000162828026070286/sei-ex99x9302026.htm",
+                  "date": "2026-11-04",
+                  "quote": "Represents the Third, Long-term Power Contract Signed with Investment Grade counterparties year to date, bringing total capacity under long-term contracts to 3.2 GW.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "revenueImpact": [
+            {
+              "id": "d1r1",
+              "statement": "3분기 전력 부문 매출은 약 2.84억 달러로 직전 분기보다 79% 늘었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "솔라리스 에너지 인프라스트럭처 실적 보도자료 (2026-11-04)",
+                  "publisher": "솔라리스 에너지 인프라스트럭처 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1697500/000162828026070286/sei-ex99x9302026.htm",
+                  "date": "2026-11-04",
+                  "quote": "Revenue – Third quarter 2026 revenue of approximately $284 million was up 79% from second quarter 2026.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1r2",
+              "statement": "3분기에 전력 부문이 전체 매출의 83%, 전체 부문 조정 EBITDA의 84%를 차지했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "솔라리스 에너지 인프라스트럭처 10-Q 경영진 설명",
+                  "publisher": "솔라리스 에너지 인프라스트럭처 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1697500/000162828026071604/sei-20260930.htm",
+                  "date": "2026-11-06",
+                  "quote": "In the third quarter of 2026, Solaris Power Solutions continued to drive the Company’s growth, contributing 83% of total revenue and 84% of total segment Adjusted EBITDA.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "profitImpact": [
+            {
+              "id": "d1p1",
+              "statement": "3분기 전력 부문 조정 EBITDA는 약 1.27억 달러로 직전 분기보다 32% 늘었고, 회사는 서비스 매출 증가가 주된 이유라고 설명했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "솔라리스 에너지 인프라스트럭처 실적 보도자료 (2026-11-04)",
+                  "publisher": "솔라리스 에너지 인프라스트럭처 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1697500/000162828026070286/sei-ex99x9302026.htm",
+                  "date": "2026-11-04",
+                  "quote": "Profitability – Third quarter 2026 Segment Adjusted EBITDA (1)(3) of approximately $127 million increased 32% from second quarter 2026 due primarily to increased services revenue.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1p2",
+              "statement": "전사 조정 EBITDA는 3분기 약 1.36억 달러로 직전 분기보다 26% 늘었고, 회사는 분기 조정 EBITDA가 1년 사이 두 배를 넘게 커졌다고 밝혔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "솔라리스 에너지 인프라스트럭처 실적 보도자료 (2026-11-04)",
+                  "publisher": "솔라리스 에너지 인프라스트럭처 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1697500/000162828026070286/sei-ex99x9302026.htm",
+                  "date": "2026-11-04",
+                  "quote": "Adjusted EBITDA (1) of approximately $136 million increased 26% sequentially from second quarter 2026. … Our quarterly Adjusted EBITDA has more than doubled over the last year, and we expect 2027 Adjusted EBITDA to be more than double 2026, with further growth beyond that,",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "expectedGrowth": [
+            {
+              "id": "d1e1",
+              "statement": "회사 가이던스(회사가 내놓은 전망)는 4분기 조정 EBITDA를 1.45억~1.80억 달러에서 1.65억~1.85억 달러로, 2027년 1분기를 2.00억~2.40억 달러에서 2.20억~2.60억 달러로 올렸다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "솔라리스 에너지 인프라스트럭처 실적 보도자료 (2026-11-04)",
+                  "publisher": "솔라리스 에너지 인프라스트럭처 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1697500/000162828026070286/sei-ex99x9302026.htm",
+                  "date": "2026-11-04",
+                  "quote": "Increasing fourth quarter 2026 Adjusted EBITDA guidance to $165-185 million from $145-180 million and increasing first quarter 2027 Adjusted EBITDA guidance to $220-260 million from $200-240 million.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1e2",
+              "statement": "회사는 2027년 조정 EBITDA가 2026년의 두 배를 넘고 그 뒤로도 더 늘 것으로 기대한다고 밝혔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "솔라리스 에너지 인프라스트럭처 실적 보도자료 (2026-11-04) CEO 발언",
+                  "publisher": "솔라리스 에너지 인프라스트럭처 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1697500/000162828026070286/sei-ex99x9302026.htm",
+                  "date": "2026-11-04",
+                  "quote": "“Solaris’ transformation into a comprehensive power infrastructure solutions provider is driving record results in the near term and positioning Solaris for significant long-term value creation. Our quarterly Adjusted EBITDA has more than doubled over the last year, and we expect 2027 Adjusted EBITDA to be more than double 2026, with further growth beyond that,”",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "counter": [
+            {
+              "id": "d1c1",
+              "statement": "전력 부문의 매출 대비 매출원가(감가상각 제외) 비율은 3분기 51%로 1년 전 같은 분기 42%보다 높아졌다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "솔라리스 에너지 인프라스트럭처 10-Q 경영진 설명",
+                  "publisher": "솔라리스 에너지 인프라스트럭처 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1697500/000162828026071604/sei-20260930.htm",
+                  "date": "2026-11-06",
+                  "quote": "Solaris Power Solutions cost of revenue (exclusive of depreciation and amortization) as a percentage of revenue was 51% and 44% for the three and nine months ended September 30, 2026, respectively, compared to 42% and 39% for the three and nine months ended September 30, 2025, respectively.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1c2",
+              "statement": "매출을 내고 있던 평균 용량은 3분기 약 820MW로 직전 분기 약 950MW보다 14% 줄었는데, 회사는 임시로 빌려 쓴 외부 발전설비를 계획대로 반납한 영향이라고 설명했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "솔라리스 에너지 인프라스트럭처 실적 보도자료 (2026-11-04)",
+                  "publisher": "솔라리스 에너지 인프라스트럭처 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1697500/000162828026070286/sei-ex99x9302026.htm",
+                  "date": "2026-11-04",
+                  "quote": "Activity – Third quarter 2026 averaged approximately 820 MW of capacity earning revenue, which decreased 14% compared to approximately 950 MW in second quarter 2026 primarily due to the planned release of temporary third-party generation as we transition to owned capacity under long-term contracts.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1c3",
+              "statement": "큰 계약들의 설비 투입이 2027년에 몰려 있어 지연되면 이익 기여 시점도 함께 밀린다 — 회사는 10월 계약의 투입이 2027년 상반기에 시작해 2028년까지 늘어난다고 적었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "솔라리스 에너지 인프라스트럭처 10-Q 경영진 설명",
+                  "publisher": "솔라리스 에너지 인프라스트럭처 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1697500/000162828026071604/sei-20260930.htm",
+                  "date": "2026-11-06",
+                  "quote": "Deployments are expected to begin in the first half of 2027 and scale through 2028.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "what": "GESA·Omega 인수 — 발전설비 설치·운영·정비와 현장 토목 시공을 자체 역량으로 끌어온 새 서비스 사업",
+          "kind": "service",
+          "stage": "이익 기여 중",
+          "since": "2026-07",
+          "basis": [
+            {
+              "id": "d2b1",
+              "statement": "2026년 7월 1일 발전설비 설치·시운전부터 장기 운영, 수명 전체 정비까지 맡는 Global Energy Services Alliance(GESA) 인수를 마쳤고, 운영·정비 계약이 걸린 설비 1GW 넘는 물량이 함께 들어왔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "솔라리스 에너지 인프라스트럭처 10-Q 경영진 설명",
+                  "publisher": "솔라리스 에너지 인프라스트럭처 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1697500/000162828026071604/sei-20260930.htm",
+                  "date": "2026-11-06",
+                  "quote": "On July 1, 2026, we completed the acquisition of Global Energy Services Alliance, Inc. (“GESA”), a full cycle power generation service provider formed through the combination of Baseload Power, a U.S. provider of power generation aftermarket solutions, and Pro-Per Energy Services, a global provider of power plant installation and operations and maintenance services (the “GESA Acquisition”). The GESA Acquisition scales our in-house capabilities across the full life of a generation asset, spanning front-end plant installation and commissioning, long-term operations, and life-of-asset repair and maintenance. The GESA Acquisition also added more than 1 GW of installed generation capacity under operations and maintenance service arrangements across domestic and international markets.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d2b2",
+              "statement": "2026년 9월 1일 대형 데이터센터·LNG·산업·정부 시설의 중량 토목 공사에 강한 설계·조달·시공 업체 Omega Foundation Services 인수를 마쳤다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "솔라리스 에너지 인프라스트럭처 10-Q 경영진 설명",
+                  "publisher": "솔라리스 에너지 인프라스트럭처 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1697500/000162828026071604/sei-20260930.htm",
+                  "date": "2026-11-06",
+                  "quote": "On September 1, 2026, we completed the acquisition of Omega Foundation Services LLC (“Omega”), a specialized engineering, procurement and construction firm with significant expertise in heavy civil construction across multiple end markets, including large-scale data centers, LNG facilities, industrial projects and government infrastructure (the “Omega Acquisition”).",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "revenueImpact": [
+            {
+              "id": "d2r1",
+              "statement": "회사는 전력 부문 매출이 늘어난 주된 이유로 GESA·Omega 인수와 배치 용량 증가를 들었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "솔라리스 에너지 인프라스트럭처 10-Q 경영진 설명",
+                  "publisher": "솔라리스 에너지 인프라스트럭처 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1697500/000162828026071604/sei-20260930.htm",
+                  "date": "2026-11-06",
+                  "quote": "The increase in revenues for each of the 2026 periods was primarily due to the acquisition of GESA and Omega, as well as an increase in the MW capacity deployed during each period.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d2r2",
+              "statement": "GESA는 매출 8,990만 달러, Omega는 매출 5,790만 달러를 보탰다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "솔라리스 에너지 인프라스트럭처 10-Q 경영진 설명",
+                  "publisher": "솔라리스 에너지 인프라스트럭처 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1697500/000162828026071604/sei-20260930.htm",
+                  "date": "2026-11-06",
+                  "quote": "GESA contributed revenue of $89.9 million and pre-tax income of $17.0 million for the three and nine months ended September 30, 2026. … Omega contributed revenue of $57.9 million and pre-tax income of $9.8 million for the three and nine months ended September 30, 2026.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "profitImpact": [
+            {
+              "id": "d2p1",
+              "statement": "GESA는 세전이익 1,700만 달러, Omega는 세전이익 980만 달러를 보탰다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "솔라리스 에너지 인프라스트럭처 10-Q 경영진 설명",
+                  "publisher": "솔라리스 에너지 인프라스트럭처 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1697500/000162828026071604/sei-20260930.htm",
+                  "date": "2026-11-06",
+                  "quote": "GESA contributed revenue of $89.9 million and pre-tax income of $17.0 million for the three and nine months ended September 30, 2026. … Omega contributed revenue of $57.9 million and pre-tax income of $9.8 million for the three and nine months ended September 30, 2026.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d2p2",
+              "statement": "회사는 3분기 전력 부문 조정 EBITDA가 늘어난 주된 이유로 서비스 매출 증가를 들었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "솔라리스 에너지 인프라스트럭처 실적 보도자료 (2026-11-04)",
+                  "publisher": "솔라리스 에너지 인프라스트럭처 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1697500/000162828026070286/sei-ex99x9302026.htm",
+                  "date": "2026-11-04",
+                  "quote": "Profitability – Third quarter 2026 Segment Adjusted EBITDA (1)(3) of approximately $127 million increased 32% from second quarter 2026 due primarily to increased services revenue.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "expectedGrowth": [],
+          "counter": [
+            {
+              "id": "d2c1",
+              "statement": "Omega 일감은 대부분 고정가격 계약으로 수행돼 공사비가 예상을 넘으면 회사가 부담을 진다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "솔라리스 에너지 인프라스트럭처 10-Q 경영진 설명",
+                  "publisher": "솔라리스 에너지 인프라스트럭처 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1697500/000162828026071604/sei-20260930.htm",
+                  "date": "2026-11-06",
+                  "quote": "Omega’s work is performed principally under master service agreements and project-specific work orders, predominantly under fixed-price contracts.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d2c2",
+              "statement": "인력이 늘어 3분기 판매·관리비(SG&A)가 4,260만 달러로 1년 전보다 174% 늘었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "솔라리스 에너지 인프라스트럭처 10-Q 경영진 설명",
+                  "publisher": "솔라리스 에너지 인프라스트럭처 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1697500/000162828026071604/sei-20260930.htm",
+                  "date": "2026-11-06",
+                  "quote": "Selling, general and administrative expenses increased by $27.1 million, or 174%, to $42.6 million in the three months ended September 30, 2026, compared to $15.5 million in the same period of 2025.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "what": "미국 전력 수요 급증 — 전력망을 거치지 않는 현장 직결(behind-the-meter) 발전을 빨리 세워 주는 수요",
+          "kind": "industry",
+          "stage": "매출 발생 중",
+          "since": "",
+          "basis": [
+            {
+              "id": "d3b1",
+              "statement": "회사는 전력 부문 수요가 미국에서 빨라지는 전력 수요에 주로 좌우되며, 자사 설비는 전력망을 거치는 대안보다 짧은 기간에 현장 직결 방식으로 규모를 맞출 수 있다고 적었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "솔라리스 에너지 인프라스트럭처 10-Q 경영진 설명",
+                  "publisher": "솔라리스 에너지 인프라스트럭처 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1697500/000162828026071604/sei-20260930.htm",
+                  "date": "2026-11-06",
+                  "quote": "Demand for Solaris Power Solutions is predominantly influenced by accelerating needs for power in the U.S. Solaris’ power offerings are configurable and can be scaled to match power demand on a “behind-the-meter” or “distributed” basis in a shorter timeline than many grid-based alternatives, and can stay on site longer term to provide integrated primary and backup power as a complement to the grid or other co-located power solutions.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "revenueImpact": [
+            {
+              "id": "d3r1",
+              "statement": "회사는 2분기 이후 300MW 넘는 발전 용량을 추가로 확보했고, 계약된 주문 기준 발전 용량이 2029년 말까지 3,500MW를 넘을 것으로 본다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "솔라리스 에너지 인프라스트럭처 10-Q 경영진 설명",
+                  "publisher": "솔라리스 에너지 인프라스트럭처 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1697500/000162828026071604/sei-20260930.htm",
+                  "date": "2026-11-06",
+                  "quote": "Since the second quarter of 2026, the company has secured over 300 MW of additional generation capacity. The Company’s power generation capacity is now expected to reach a total of more than 3,500 MW by the end of 2029 based on expected deliveries under our contracted orders. The majority of this capacity is currently committed to customers under commercial agreements that primarily range in tenor from two to fifteen years, with extension options ranging from five to fifteen years.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "profitImpact": [],
+          "expectedGrowth": [],
+          "counter": [
+            {
+              "id": "d3c1",
+              "statement": "회사는 이 유리한 수급 구도가 이어지려면 생성형 AI 연산 수요의 계속된 증가, 전기 장비 공급망, 규제 변화, 경기 수준 등 여러 조건이 맞아야 한다고 적었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "솔라리스 에너지 인프라스트럭처 10-Q 경영진 설명",
+                  "publisher": "솔라리스 에너지 인프라스트럭처 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1697500/000162828026071604/sei-20260930.htm",
+                  "date": "2026-11-06",
+                  "quote": "Sustainability of this favorable supply-demand dynamic in the power sector depends on multiple factors, including continued demand growth for generative artificial intelligence computing, supply chain availability for electrical equipment, potential regulatory changes, overall economic activity levels, the level and pace at which the industry can invest in and deploy infrastructure, and the pace of continued electrification-driven demand growth.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d3c2",
+              "statement": "수요가 식어 장비 구매 약정을 취소하면 시점에 따라 구매가의 5~90%에 이르는 위약금을 물어야 한다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "솔라리스 에너지 인프라스트럭처 10-Q 경영진 설명",
+                  "publisher": "솔라리스 에너지 인프라스트럭처 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1697500/000162828026071604/sei-20260930.htm",
+                  "date": "2026-11-06",
+                  "quote": "Other than our obligations under the Baker Hughes Turbine Supply Contract, which are non-cancellable, these commitments are cancellable but subject to significant termination penalties, ranging from 5% to 90% of the purchase price, depending on the timing of the cancellation.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d3c3",
+              "statement": "기존 본업인 오일·가스 물류 부문 매출은 3분기 5,690만 달러로 1년 전보다 8% 줄어, 성장은 전력 쪽 한 곳에 달려 있다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "솔라리스 에너지 인프라스트럭처 10-Q 경영진 설명",
+                  "publisher": "솔라리스 에너지 인프라스트럭처 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1697500/000162828026071604/sei-20260930.htm",
+                  "date": "2026-11-06",
+                  "quote": "Solaris Logistics Solutions. Solaris Logistics Solutions revenues decreased by $5.0 million, or 8%, to $56.9 million for the three months ended September 30, 2026, compared to $61.9 million for the three months ended September 30, 2025.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "growthLink": "매출 증가율은 1년 전 같은 분기 대비로 1분기 55.3%, 2분기 46.9%에서 3분기 104.4%로 크게 뛰었고, 회사는 그 증가가 주로 GESA·Omega 인수와 배치된 발전 용량 증가 때문이라고 적었다. 순이익 증가율도 3분기 137.8%로 올랐지만 순이익률은 10.1%로 1분기 10.9%보다 낮아, 코드 33의 세 줄(매출 증가율·이익 증가율·이익률)이 모두 오르지는 않았다. 이익률이 못 따라간 이유도 회사 설명에 있다 — 전력 부문 매출원가 비율이 3분기 51%로 1년 전 42%보다 올랐고 인력 증가로 판매·관리비가 늘었다.",
+      "quality": {
+        "newProduct": [
+          {
+            "id": "q1a",
+            "statement": "Hatchbo와의 계약을 확대해 부대 설비·배터리·에너지 관리 시스템을 갖추고 AI 연산 작업을 감당하도록 설계한 약 660MW 완성형 발전소를 직접 짓고 운영하기로 했다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "솔라리스 에너지 인프라스트럭처 실적 보도자료 (2026-08-05)",
+                "publisher": "솔라리스 에너지 인프라스트럭처 (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1697500/000162828026053383/sei-ex99x6302026.htm",
+                "date": "2026-08-05",
+                "quote": "Expanded equipment and services to deliver and operate a full turnkey ~660 MW power plant with balance of plant, batteries and energy management systems designed to manage AI workloads.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "marketShare": [
+          {
+            "id": "q2a",
+            "statement": "올해 투자적격 거래상대방과 장기 전력 계약 3건을 맺어 장기 계약 용량이 3.2GW가 됐다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "솔라리스 에너지 인프라스트럭처 실적 보도자료 (2026-11-04)",
+                "publisher": "솔라리스 에너지 인프라스트럭처 (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1697500/000162828026070286/sei-ex99x9302026.htm",
+                "date": "2026-11-04",
+                "quote": "Represents the Third, Long-term Power Contract Signed with Investment Grade counterparties year to date, bringing total capacity under long-term contracts to 3.2 GW.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "q2b",
+            "statement": "GESA 인수로 운영·정비 계약이 걸린 설비 1GW 넘는 물량이 국내외에서 더해졌다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "솔라리스 에너지 인프라스트럭처 10-Q 경영진 설명",
+                "publisher": "솔라리스 에너지 인프라스트럭처 (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1697500/000162828026071604/sei-20260930.htm",
+                "date": "2026-11-06",
+                "quote": "The GESA Acquisition also added more than 1 GW of installed generation capacity under operations and maintenance service arrangements across domestic and international markets.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "marketStructure": [
+          {
+            "id": "q3a",
+            "statement": "발전 장비는 제조사 대기 줄이 길어, 회사는 그 줄을 앞질러 쓸 수 있는 장비를 미리 확보해 2027년 고객 계약에 투입한다고 밝혔다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "솔라리스 에너지 인프라스트럭처 실적 보도자료 (2026-11-04)",
+                "publisher": "솔라리스 에너지 인프라스트럭처 (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1697500/000162828026070286/sei-ex99x9302026.htm",
+                "date": "2026-11-04",
+                "quote": "Secured an Additional 200 MW of Available Generation Capacity. Procured time-advantaged equipment that will be deployed under contracts with customers in 2027, ahead of long OEM queues. Pro forma consolidated generation capacity is now approximately 3.5 GW in 2029.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "q3b",
+            "statement": "Omega 인수로 초기 현장 정비·중량 토목·변전소 공사에서 외부 시공사 의존을 줄였고, 회사는 그 의존이 자사 프로젝트와 업계 전체의 병목이 될 수 있다고 적었다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "솔라리스 에너지 인프라스트럭처 10-Q 경영진 설명",
+                "publisher": "솔라리스 에너지 인프라스트럭처 (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1697500/000162828026071604/sei-20260930.htm",
+                "date": "2026-11-06",
+                "quote": "With the benefit of the Omega Acquisition, we are less reliant upon third-party engineering, procurement and construction contractors for early-stage site preparation, heavy civil construction and electrical substation development which could become a potential bottleneck for our projects and the industry overall.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "salesMargin": [
+          {
+            "id": "q4a",
+            "statement": "Hatchbo 계약은 범위를 넓히며 기간이 최장 15년에서 최장 18년(기본 10년 + 연장 옵션 8년)으로 늘었고, 회사는 계약 기간 전체의 매출과 이익이 원래 계약보다 크게 늘 것으로 본다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "솔라리스 에너지 인프라스트럭처 10-Q 경영진 설명",
+                "publisher": "솔라리스 에너지 인프라스트럭처 (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1697500/000162828026071604/sei-20260930.htm",
+                "date": "2026-11-06",
+                "quote": "In connection with the amendment, the contract tenor was extended to up to 18 years (10-year base plus an 8-year extension option) from up to 15 years (10-year base plus a 5-year extension option). We expect the increased capacity and expanded scope to result in a substantial increase in contracted revenue and earnings from the contract over the term of the agreement relative to the original February 2026 agreement, as well as increased capital expenditures to fund the expanded scope.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "q4b",
+            "statement": "4월에 맺은 데이터센터 계약은 부대 설비와 에너지 저장 자산, 천연가스 조달·관리까지 원가에 일정 이익을 더해 받는 방식으로 범위가 넓어졌다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "솔라리스 에너지 인프라스트럭처 10-Q 경영진 설명",
+                "publisher": "솔라리스 에너지 인프라스트럭처 (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1697500/000162828026071604/sei-20260930.htm",
+                "date": "2026-11-06",
+                "quote": "In July 2026, we signed additional agreements to a contract entered into in April 2026 with a new customer to provide approximately 640 MW of power generation equipment and balance of plant to support the customer’s power demand for artificial intelligence computing needs at its data center, which expand the scope of the original contract to now include additional balance of plant and energy storage assets as well as management of natural gas on a cost-plus basis.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "costProductivity": [
+          {
+            "id": "q5a",
+            "statement": "GESA 인수로 설비 설치·시운전부터 장기 운영, 수명 전체 정비까지 자체 인력으로 수행할 수 있게 됐다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "솔라리스 에너지 인프라스트럭처 10-Q 경영진 설명",
+                "publisher": "솔라리스 에너지 인프라스트럭처 (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1697500/000162828026071604/sei-20260930.htm",
+                "date": "2026-11-06",
+                "quote": "The GESA Acquisition scales our in-house capabilities across the full life of a generation asset, spanning front-end plant installation and commissioning, long-term operations, and life-of-asset repair and maintenance.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "q5b",
+            "statement": "물류 부문은 매출 대비 매출원가 비율이 3분기 59%로 1년 전 72%보다 낮아졌다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "솔라리스 에너지 인프라스트럭처 10-Q 경영진 설명",
+                "publisher": "솔라리스 에너지 인프라스트럭처 (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1697500/000162828026071604/sei-20260930.htm",
+                "date": "2026-11-06",
+                "quote": "Solaris Logistics Solutions cost of revenue (exclusive of depreciation and amortization) as a percentage of revenue was 59% and 62% for the three and nine months ended September 30, 2026, respectively, compared to 72% and 69% for the three and nine months ended September 30, 2025, respectively.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ]
+      },
+      "narrative": "새로운 것은 분명하다. 오일·가스 현장용 물류 장비 회사였던 이 회사가 데이터센터·AI 연산용 전력을 직접 세워 공급하는 사업으로 옮겨 가고 있다. 올해 투자적격 등급 고객과 장기 전력 계약 3건을 맺어 장기 계약 용량이 3.2GW가 됐고, 10월 29일에는 약 900MW를 15년 동안 공급·운영하는 가장 긴 계약을 더했다. 매출로는 이미 보인다 — 3분기 전력 부문 매출이 약 2.84억 달러로 직전 분기보다 79% 늘며 전체 매출의 83%를 차지했다. 두 번째 동력은 7월 GESA, 9월 Omega 인수로 설치·운영·정비와 현장 토목 시공을 외부에 맡기지 않고 직접 하게 된 것이다. 두 회사는 각각 매출 8,990만 달러·5,790만 달러, 세전이익 1,700만 달러·980만 달러를 보탰고, 회사는 전력 부문 매출 증가의 주된 이유로 이 인수와 배치 용량 증가를 들었다. 이익 쪽도 전력 부문 조정 EBITDA(일회성을 뺀 회사 기준 이익 지표)가 약 1.27억 달러로 직전 분기보다 32% 늘었고 전사 기준으로는 약 1.36억 달러다. 회사 가이던스(회사가 내놓은 전망)는 4분기 1.65억~1.85억 달러, 2027년 1분기 2.20억~2.60억 달러로 올라갔고, 회사는 2027년 조정 EBITDA가 2026년의 두 배를 넘을 것으로 본다. 꺾을 수 있는 것도 셋이다 — 전력 부문 매출원가 비율이 51%로 1년 전 42%보다 높아졌고, 큰 계약의 설비 투입은 2027년 상반기에야 시작되며, 물류 부문 매출은 5,690만 달러로 1년 전보다 8% 줄어 성장이 전력 한 곳에 걸려 있다. 회사 스스로도 이 수급 우위가 생성형 AI 연산 수요와 전기 장비 공급망, 규제 변화에 달려 있다고 적었다.",
+      "watch": [
+        "2027년 1분기부터 매출로 잡히기 시작하는 Hatchbo 약 660MW 발전소와 4월 계약 물량이 일정대로 투입되는지 — 밀리면 2027년 전망의 근거가 약해진다",
+        "4분기 조정 EBITDA가 올려 놓은 가이던스 1.65억~1.85억 달러 안에 들어오는지",
+        "전력 부문 매출원가 비율이 3분기 51%에서 다시 내려오는지, 판매·관리비 증가가 멈추는지",
+        "장기 계약 용량 3.2GW에 새 투자적격 고객 계약이 더 붙는지, 매출을 내는 평균 용량이 820MW에서 다시 늘어나는지"
+      ],
+      "sourceGap": "실적 발표 콜 원고와 회사가 안내한 실적 보충 슬라이드는 읽지 못했고, 국내 증권사 리포트는 제공된 것이 없었다.",
+      "factcheck": {
+        "verdict": "pass",
+        "removed": [],
+        "reasons": []
+      },
+      "status": "done",
+      "v": 2,
+      "researchedOn": "2026-12-04",
+      "asOf": "2026-11-06",
+      "why": "신규",
+      "docs": [
+        {
+          "label": "실적 보도자료 (2026-11-04)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1697500/000162828026070286/sei-ex99x9302026.htm",
+          "filingDate": "2026-11-04"
+        },
+        {
+          "label": "실적 보도자료 (2026-08-05)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1697500/000162828026053383/sei-ex99x6302026.htm",
+          "filingDate": "2026-08-05"
+        },
+        {
+          "label": "10-Q 경영진 설명 (2026-11-06)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1697500/000162828026071604/sei-20260930.htm",
+          "filingDate": "2026-11-06"
+        }
+      ],
+      "code33": {
+        "rows": [
+          {
+            "periodEnd": "2026-09-30",
+            "revenueYoy": 104.4,
+            "netIncomeYoy": 137.8,
+            "netMargin": 10.1
+          },
+          {
+            "periodEnd": "2026-06-30",
+            "revenueYoy": 46.9,
+            "netIncomeYoy": 71.4,
+            "netMargin": 9.3
+          },
+          {
+            "periodEnd": "2026-03-31",
+            "revenueYoy": 55.3,
+            "netIncomeYoy": 303,
+            "netMargin": 10.9
+          }
+        ],
+        "rising": {
+          "revenue": false,
+          "netIncome": false,
+          "netMargin": false
+        },
+        "all": false
+      },
+      "quarters": [
+        {
+          "periodEnd": "2026-09-30",
+          "revenue": 341089000,
+          "netIncome": 34600000,
+          "yoy": {
+            "revenue": 104.4,
+            "profit": 76.7,
+            "netIncome": 137.8,
+            "priorEnd": "2025-09-30"
+          }
+        },
+        {
+          "periodEnd": "2026-06-30",
+          "revenue": 219400000,
+          "netIncome": 20486000,
+          "yoy": {
+            "revenue": 46.9,
+            "profit": 58.9,
+            "netIncome": 71.4,
+            "priorEnd": "2025-06-30"
+          }
+        },
+        {
+          "periodEnd": "2026-03-31",
+          "revenue": 196239000,
+          "netIncome": 21438000,
+          "yoy": {
+            "revenue": 55.3,
+            "profit": 129.2,
+            "netIncome": 303,
+            "priorEnd": "2025-03-31"
+          }
+        },
+        {
+          "periodEnd": "2025-12-31",
+          "revenue": 179702000,
+          "netIncome": -1656000,
+          "yoy": {
+            "revenue": 86.6,
+            "profit": 54.8,
+            "netIncome": -126.5,
+            "priorEnd": "2024-12-31"
+          }
+        }
+      ],
+      "consensus": {
+        "saleCy": 82.1,
+        "saleNy": 85.14,
+        "epsCy": 33.75,
+        "epsNy": 143.49
+      }
+    },
+    "IBM": {
+      "drivers": [
+        {
+          "what": "Confluent 인수로 커진 Data 소프트웨어 — 실시간 데이터 스트리밍 제품을 소프트웨어 부문에 붙였다",
+          "kind": "product",
+          "stage": "매출 발생 중",
+          "since": "2026",
+          "basis": [
+            {
+              "id": "d1b1",
+              "statement": "회사는 2026년 1분기에 Confluent 인수를 마쳤다고 10-Q 경영진 설명에 적었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "IBM 10-Q 경영진 설명",
+                  "publisher": "IBM (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/51143/000005114326000095/ibm-20260930.htm",
+                  "date": "2026-10-22",
+                  "quote": "The company continues to make investments in innovation both organically and through acquisitions, including the Confluent acquisition in the first quarter of 2026.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1b2",
+              "statement": "비유동자산이 늘어난 주된 이유로 회사는 Confluent 인수에서 온 영업권·무형자산 증가를 들었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "IBM 10-Q 경영진 설명",
+                  "publisher": "IBM (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/51143/000005114326000095/ibm-20260930.htm",
+                  "date": "2026-10-22",
+                  "quote": "Noncurrent assets increased $8,884 million ($9,594 million adjusted for currency) primarily due to an increase in goodwill and intangible assets from the Confluent acquisition.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "revenueImpact": [
+            {
+              "id": "d1r1",
+              "statement": "3분기 Data 매출은 1년 전보다 19.1% 늘었고, 회사는 Confluent의 강한 실적이 이끌었다고 설명한다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "IBM 10-Q 경영진 설명",
+                  "publisher": "IBM (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/51143/000005114326000095/ibm-20260930.htm",
+                  "date": "2026-10-22",
+                  "quote": "Data revenue increased 19.1 percent as reported (19.6 percent adjusted for currency) driven by the strong performance from Confluent.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1r2",
+              "statement": "소프트웨어 ARR(연간 반복 매출)은 249억 달러로 1년 전보다 약 20억 달러 늘었고, 회사는 Confluent 인수를 이유로 든다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "IBM 10-Q 경영진 설명",
+                  "publisher": "IBM (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/51143/000005114326000095/ibm-20260930.htm",
+                  "date": "2026-10-22",
+                  "quote": "Across Software, our annual recurring revenue (ARR) was solid at $24.9 billion, and increased approximately $2 billion as reported year to year. This increase reflects the acquisition of Confluent and growth across other areas of our recurring revenue base.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1r3",
+              "statement": "3분기 소프트웨어 매출은 78.04억 달러로 8.2% 늘었고, 회사는 Confluent를 포함한 신규 사업과 2분기에 닫히지 않았던 대형 계약의 체결을 이유로 든다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "IBM 10-Q 경영진 설명",
+                  "publisher": "IBM (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/51143/000005114326000095/ibm-20260930.htm",
+                  "date": "2026-10-22",
+                  "quote": "For the third quarter of 2026, Software revenue of $7,804 million increased 8.2 percent as reported (8.7 percent adjusted for currency) compared to the prior-year period led by the combination of strong new business performance, including Confluent, and pipeline closure rates as we completed a significant portion of large deals that failed to close within the expected timelines from the second quarter.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "profitImpact": [
+            {
+              "id": "d1p1",
+              "statement": "3분기 소프트웨어 부문 이익은 27.34억 달러로 15.2% 늘고 부문 이익률은 35.0%로 2.1%p 올랐다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "IBM 10-Q 경영진 설명",
+                  "publisher": "IBM (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/51143/000005114326000095/ibm-20260930.htm",
+                  "date": "2026-10-22",
+                  "quote": "For the third quarter of 2026, Software gross profit margin decreased 0.6 points to 82.5 percent, on a year-to-year basis. Segment profit of $2,734 million increased 15.2 percent and segment profit margin of 35.0 percent increased 2.1 points compared to the prior-year period.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1p2",
+              "statement": "다만 회사는 그 이익 개선을 생산성 조치와 환율 덕으로, 매출총이익률 하락은 혁신 투자와 제품 구성 탓으로 설명했다 — Confluent 덕이라고 쓰지 않았다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "IBM 10-Q 경영진 설명",
+                  "publisher": "IBM (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/51143/000005114326000095/ibm-20260930.htm",
+                  "date": "2026-10-22",
+                  "quote": "Software gross profit margin decline for the third quarter and the first nine months of 2026 compared to the prior-year periods was primarily driven by investments in innovation, and product mix. Segment profit and margin performance for both periods reflect the benefits of our ongoing productivity actions and currency, partially offset by investments in innovation.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "expectedGrowth": [
+            {
+              "id": "d1e1",
+              "statement": "근거 없음(출처에 없는 숫자라 제거됨)",
+              "evidence_level": "no_source",
+              "sources": [
+                {
+                  "title": "IBM 3분기 실적 보도자료 (2026-10-21)",
+                  "publisher": "IBM (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/51143/000005114326000093/ibm-20261021xex991.htm",
+                  "date": "2026-10-21",
+                  "quote": "For the full year, we continue to expect constant currency revenue growth in the range of four-to-five percent, and we now expect free cash flow to increase by more than $1 billion year-over-year.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ],
+              "statementOriginal": "회사 가이던스(2026년 전체)는 환율 영향을 뺀 매출 증가율 4~5%, 잉여현금흐름은 1년 전보다 10억 달러 넘게 증가다.",
+              "stripped": true
+            }
+          ],
+          "counter": [
+            {
+              "id": "d1c1",
+              "statement": "키움증권은 2026년 7월 리포트에서 AI 하드웨어로 고객 예산이 쏠리며 대형 계약이 지연됐고, 타격이 구독형이 아닌 투자성 소프트웨어에 국한됐다고 봤다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "[IBM (NYS:IBM)] AI 예산 재배분 충격과 소프트웨어 옥석 가리기",
+                  "publisher": "키움증권",
+                  "url": "https://rreport.einfomax.co.kr/report/eqlklkxeckilxqzgcgxegck.pdf",
+                  "date": "2026-07-24",
+                  "quote": "- 2Q 실적은 잠정치 부합, AI HW 예산 쏠림에 따른 대형 계약 지연으로 주가 급락- 실적 부진은 수요 소멸이 아닌 이연, 타격은 구독형이 아닌 CapEx성 SW에 국한됨- 단기 낙폭은 최악을 선반영, 이연 계약 회수와 예산 재배분 진정이 리레이팅 조건",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "what": "Power·Storage(Distributed Infrastructure) — AI 확산에 맞춘 서버·스토리지 제품군",
+          "kind": "product",
+          "stage": "이익 기여 중",
+          "since": "2026",
+          "basis": [
+            {
+              "id": "d2b1",
+              "statement": "회사는 2분기에 Power와 Storage가 기록적인 속도로 성장해 5억 달러에 가까운 수주잔고를 쌓았다고 밝혔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "IBM 2분기 실적 보도자료 (2026-07-22)",
+                  "publisher": "IBM (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/51143/000005114326000077/ibm-20260722xex991.htm",
+                  "date": "2026-07-22",
+                  "quote": "Within Distributed Infrastructure, Power and Storage grew at a record pace in the second quarter, now having built up an order backlog of nearly $500 million.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "revenueImpact": [
+            {
+              "id": "d2r1",
+              "statement": "3분기 Distributed Infrastructure 매출은 1년 전보다 31.3% 늘었고, 회사는 Storage와 Power의 강한 실적을 이유로 든다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "IBM 10-Q 경영진 설명",
+                  "publisher": "IBM (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/51143/000005114326000095/ibm-20260930.htm",
+                  "date": "2026-10-22",
+                  "quote": "Within Hybrid Infrastructure, IBM Z decreased 19.6 percent as reported (19.3 percent adjusted for currency) reflecting product cycle dynamics, and Distributed Infrastructure revenue increased 31.3 percent as reported (32.3 percent adjusted for currency) with continued strong performance in both Storage and Power.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d2r2",
+              "statement": "그 덕에 3분기 인프라 매출은 37.07억 달러로 4.2% 늘었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "IBM 10-Q 경영진 설명",
+                  "publisher": "IBM (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/51143/000005114326000095/ibm-20260930.htm",
+                  "date": "2026-10-22",
+                  "quote": "For the third quarter of 2026 as compared to the prior-year period, Infrastructure revenue of $3,707 million increased 4.2 percent as reported (4.9 percent adjusted for currency) with an increase in Hybrid Infrastructure of 8.3 percent as reported (9.0 percent adjusted for currency), partially offset by a decline in Infrastructure Support of 3.1 percent as reported (2.4 percent adjusted for currency).",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "profitImpact": [
+            {
+              "id": "d2p1",
+              "statement": "3분기 인프라 부문 이익은 7.15억 달러로 10.9% 늘고 부문 이익률은 19.3%로 1.2%p 올랐다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "IBM 10-Q 경영진 설명",
+                  "publisher": "IBM (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/51143/000005114326000095/ibm-20260930.htm",
+                  "date": "2026-10-22",
+                  "quote": "For the third quarter of 2026, Infrastructure gross profit margin of 56.7 percent decreased 0.4 points on a year-to-year basis. Infrastructure segment profit of $715 million increased 10.9 percent and segment profit margin of 19.3 percent increased 1.2 points compared to the prior-year period.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d2p2",
+              "statement": "회사는 인프라 매출총이익률 하락을 제품 구성 탓으로 보면서, Distributed Infrastructure의 마진 개선이 일부를 메웠다고 적었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "IBM 10-Q 경영진 설명",
+                  "publisher": "IBM (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/51143/000005114326000095/ibm-20260930.htm",
+                  "date": "2026-10-22",
+                  "quote": "The Infrastructure gross profit margin declines for the third quarter and first nine months of 2026 compared to prior-year period reflect product mix, partially offset by improvement in Distributed Infrastructure margins. Segment profit and margin performance was driven by our ongoing productivity actions, partially offset by product mix and investment in innovation.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "expectedGrowth": [],
+          "counter": [
+            {
+              "id": "d2c1",
+              "statement": "메인프레임 IBM Z는 2025년 2분기 z17 출시 이후의 제품 주기 탓에 매출이 줄어, Power·Storage 성장을 상당 부분 상쇄한다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "IBM 10-Q 경영진 설명",
+                  "publisher": "IBM (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/51143/000005114326000095/ibm-20260930.htm",
+                  "date": "2026-10-22",
+                  "quote": "For the first nine months of 2026 as compared to the prior-year period, Infrastructure revenue of $10,868 million increased 2.7 percent as reported (1.9 percent adjusted for currency) reflecting growth in Distributed Infrastructure, led by double-digit growth in both Power and Storage. IBM Z and Infrastructure Support revenue performance reflects product cycle dynamics from the z17 launch in the second quarter of 2025.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "what": "Super Intelligence·watsonx 묶음과 IBM Bob — 기업이 AI 에이전트를 만들고 통제하게 하는 소프트웨어",
+          "kind": "product",
+          "stage": "출시",
+          "since": "2026-03",
+          "basis": [
+            {
+              "id": "d3b1",
+              "statement": "AI 소프트웨어 개발 시스템 IBM Bob이 3월에 일반 출시됐고, 회사는 이것이 watsonx Orchestrate 채택으로 가는 길이라고 설명한다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "IBM 10-Q 경영진 설명",
+                  "publisher": "IBM (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/51143/000005114326000095/ibm-20260930.htm",
+                  "date": "2026-10-22",
+                  "quote": "IBM Bob, which became generally available in March, is helping clients build enterprise-ready AI applications and agents while creating a natural pathway to adoption of watsonx Orchestrate and IBM's broader AI platform.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d3b2",
+              "statement": "CEO는 3분기에 고객이 Super Intelligence를 좁은 문제 해결이 아니라 운영 모델 전체를 바꾸는 방식으로 쓰기 시작했다고 말했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "IBM 3분기 실적 보도자료 (2026-10-21)",
+                  "publisher": "IBM (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/51143/000005114326000093/ibm-20261021xex991.htm",
+                  "date": "2026-10-21",
+                  "quote": "Our clients are now deploying Super Intelligence in ways that transform entire operating models, instead of simply addressing narrow or novel problems.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "revenueImpact": [
+            {
+              "id": "d3r1",
+              "statement": "3분기 Automation 매출은 3.3% 줄었지만, 회사는 HashiCorp의 성장이 그 감소를 일부 메웠다고 설명한다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "IBM 10-Q 경영진 설명",
+                  "publisher": "IBM (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/51143/000005114326000095/ibm-20260930.htm",
+                  "date": "2026-10-22",
+                  "quote": "Automation revenue decreased 3.3 percent as reported (2.9 percent adjusted for currency) reflecting a strong prior-year performance, partially offset by growth from HashiCorp.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "profitImpact": [],
+          "expectedGrowth": [],
+          "counter": [
+            {
+              "id": "d3c1",
+              "statement": "키움증권은 고객 예산이 메모리 등에 먼저 배정되며 소프트웨어 계약과 메인프레임 구매가 지연됐고, 소프트웨어 유기 성장률(인수 효과를 뺀 성장률)이 0%대로 추정된다고 썼다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "[IBM (NYS:IBM)] 2Q26 잠정실적 쇼크 - 단순 해프닝인가, SW 예산 잠식의 서막인가",
+                  "publisher": "키움증권",
+                  "url": "https://rreport.einfomax.co.kr/report/eqlkezxelkglelggcgxegck.pdf",
+                  "date": "2026-07-16",
+                  "quote": "- 소프트웨어 유기적 성장률 0%대 추정, 2분기 잠정 실적 쇼크로 주가 급락(-25%)- 고객 예산이 메모리 등에 우선 배정되며 소프트웨어 계약과 메인프레임 구매 지연- 소프트웨어 매출 부진이 업계 전반으로 확산되는지 확인 필요",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "growthLink": "코드 33을 보면 매출 증가율은 9.5% → 1.1% → 4.7%, 순이익 증가율은 15.3% → -1.3% → 25.6%로 셋 다 꾸준히 오르는 흐름이 아니고, 순이익률만 7.6% → 12.6% → 12.8%로 올라왔다. 2분기에 꺾였다가 3분기에 되살아난 매출은 회사 설명으로 연결된다 — 2분기에 닫히지 않았던 대형 계약이 3분기에 체결됐고, Data 매출은 Confluent가, Distributed Infrastructure 매출은 Power·Storage가 끌었다. 다만 3분기 순이익 25.6% 증가는 사업보다 세금 쪽 요인이 크다 — 1년 전 3분기에 H.R. 1 시행에 따른 일회성 법인세 부과가 있어 실효세율이 28.2%에서 11.9%로 내려갔고, 세전 이익 증가율은 2.8%에 그쳤다.",
+      "headline": "Confluent 인수와 Power·Storage가 3분기 매출 재가속을 끌었다",
+      "nVerdict": "충족",
+      "quality": {
+        "newProduct": [
+          {
+            "id": "q1a",
+            "statement": "3분기 Data 매출이 19.1% 늘며 소프트웨어 안에서 가장 빠르게 커졌고, 회사는 Confluent의 실적을 이유로 든다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "IBM 10-Q 경영진 설명",
+                "publisher": "IBM (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/51143/000005114326000095/ibm-20260930.htm",
+                "date": "2026-10-22",
+                "quote": "Data revenue increased 19.1 percent as reported (19.6 percent adjusted for currency) driven by the strong performance from Confluent.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "q1b",
+            "statement": "회사는 오픈소스 보안 취약점을 다루는 신규 서비스 Lightwell을 2분기에 내놓고 7월에 일반 출시했다고 밝혔다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "IBM 10-Q 경영진 설명",
+                "publisher": "IBM (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/51143/000005114326000095/ibm-20260930.htm",
+                "date": "2026-10-22",
+                "quote": "In the second quarter, we launched Lightwell, an investment to establish a trusted enterprise clearinghouse, combined with a global workforce of engineers, to address open-source software vulnerabilities at scale, which became generally available in July.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "marketShare": [],
+        "marketStructure": [
+          {
+            "id": "q3a",
+            "statement": "회사는 고객이 자사 핵심 업무용 플랫폼에 계속 가치를 둔다고 설명하지만, 시장이 소수 기업 구조라는 근거는 공시에 없다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "IBM 10-Q 경영진 설명",
+                "publisher": "IBM (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/51143/000005114326000095/ibm-20260930.htm",
+                "date": "2026-10-22",
+                "quote": "Our third-quarter performance demonstrates the strength of our portfolio, disciplined execution against our priorities and the continued value clients place on our mission-critical platforms.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "salesMargin": [
+          {
+            "id": "q4a",
+            "statement": "회사는 기회가 큰 수천 개 고객으로 영업 커버리지를 넓히고 현장 배치 엔지니어 같은 전문 인력을 늘린다고 밝혔다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "IBM 2분기 실적 보도자료 (2026-07-22)",
+                "publisher": "IBM (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/51143/000005114326000077/ibm-20260722xex991.htm",
+                "date": "2026-07-22",
+                "quote": "To capture these growth opportunities, IBM is accelerating changes to its go-to-market model by expanding sales coverage across thousands of additional clients where there is significant opportunity. As AI adoption moves from experimentation to enterprise-scale deployment, the company is also investing in more specialized technical and client-facing talent, including Forward Deployed Engineers.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "q4b",
+            "statement": "회사는 생산성 작업이 마진과 현금흐름을 받쳐 준다며 연간 세전 이익률 개선 폭이 더 커질 것으로 본다고 밝혔다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "IBM 2분기 실적 보도자료 (2026-07-22)",
+                "publisher": "IBM (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/51143/000005114326000077/ibm-20260722xex991.htm",
+                "date": "2026-07-22",
+                "quote": "These efforts help enhance margin and free cash flow, and strengthen the company's ability to capture significant growth opportunities. The company now expects improved pre-tax income margin expansion for the full year.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "costProductivity": [
+          {
+            "id": "q5a",
+            "statement": "3분기 판매·관리비(SG&A)는 1년 전보다 2.7% 줄었고, 회사는 생산성과 운영 전환 효과에서 온 지출 감소를 8%p 요인으로 들었다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "IBM 10-Q 경영진 설명",
+                "publisher": "IBM (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/51143/000005114326000095/ibm-20260930.htm",
+                "date": "2026-10-22",
+                "quote": "Total selling, general and administrative (SG&A) expense decreased 2.7 percent in the third quarter of 2026 versus the prior-year period driven primarily by the following factors:\n• Lower spending reflecting the benefits from productivity and the actions taken to transform our operations (8 points); partially offset by",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "q5b",
+            "statement": "CFO는 사내 생산성 작업이 이익과 잉여현금흐름 성장을 밀어 준다고 말했다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "IBM 3분기 실적 보도자료 (2026-10-21)",
+                "publisher": "IBM (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/51143/000005114326000093/ibm-20261021xex991.htm",
+                "date": "2026-10-21",
+                "quote": "Just as we are helping clients extract value from their operations with Super Intelligence, we are driving tangible returns through our productivity initiatives inside IBM. This approach fuels profit and free cash flow growth and enables us to continue to invest in our business while returning value to shareholders through our dividend.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ]
+      },
+      "narrative": "IBM 의 새로운 것은 크게 둘이다 — 2026년 1분기에 끝낸 Confluent 인수가 만든 Data 소프트웨어, 그리고 AI 수요를 타는 Power·Storage 서버·스토리지다. 3분기 Data 매출은 1년 전보다 19.1% 늘었고 회사는 그 원인을 Confluent 의 강한 실적이라고 못 박았다. 소프트웨어 ARR(연간 반복 매출)은 249억 달러로 1년 전보다 약 20억 달러 늘었는데, 회사는 이 증가를 Confluent 인수와 기존 반복 매출 기반의 성장으로 설명한다. Distributed Infrastructure 매출은 31.3% 늘어 인프라 전체를 4.2% 성장으로 끌어올렸고, 2분기에 이미 5억 달러에 가까운 수주잔고가 쌓여 있었다. 이익 쪽은 두 부문 모두 좋아졌다 — 소프트웨어 부문 이익은 15.2% 늘어 이익률 35.0%, 인프라 부문 이익은 10.9% 늘어 이익률 19.3% 다. 다만 회사는 그 이익 개선을 신제품이 아니라 생산성 조치와 환율 덕으로 돌렸고, 매출총이익률은 오히려 혁신 투자와 제품 구성 탓에 떨어졌다. 세 번째 축인 Super Intelligence·watsonx 묶음과 3월 출시된 IBM Bob 은 아직 매출 숫자가 공시에 없고, 관련 매출로 확인되는 것은 Automation 감소를 일부 메운 HashiCorp 성장뿐이다. 기대 성장률은 회사 가이던스가 전부다 — 2026년 전체 환율 영향 뺀 매출 증가율 4~5%, 잉여현금흐름은 1년 전보다 10억 달러 넘게 증가. 꺾일 수 있는 것도 분명하다 — 메인프레임 IBM Z 는 2025년 z17 출시 뒤 제품 주기로 매출이 줄고 있고, 키움증권은 고객 예산이 AI 하드웨어·메모리로 쏠려 소프트웨어 대형 계약이 밀렸다고 봤다. 결국 지금의 성장은 인수로 사 온 제품과 AI 인프라 수요가 끌고, 이익률은 생산성 작업이 떠받치는 구조다.",
+      "sourceGap": "10-Q 경영진 설명이 Anderon 관련 문장 중간에서 끊겼고, 3분기 실적 발표 콜 원고는 없었다 · 국내 증권사 리포트는 원문 PDF를 열지 못해 요약만 봤다.",
+      "ticker": "IBM",
+      "watch": [
+        "4분기 Data 매출이 두 자릿수 성장을 이어가는지, 그리고 ARR 증가가 Confluent 인수 효과를 뺀 뒤에도 남는지",
+        "Distributed Infrastructure 성장률이 30%대를 유지하는지, Power·Storage 수주잔고가 더 쌓였다고 회사가 밝히는지",
+        "IBM Z 감소 폭이 줄어 인프라 매출이 자체 힘으로 성장하는지",
+        "소프트웨어 매출총이익률 하락이 멈추는지, 세금 효과를 뺀 세전 이익률이 계속 오르는지",
+        "Super Intelligence·watsonx·IBM Bob 의 매출이나 계약 규모가 처음으로 숫자로 공시되는지"
+      ],
+      "factcheck": {
+        "verdict": "pass",
+        "removed": [],
+        "reasons": []
+      },
+      "status": "done",
+      "v": 2,
+      "researchedOn": "2026-12-04",
+      "asOf": "2026-10-22",
+      "why": "신규",
+      "docs": [
+        {
+          "label": "실적 보도자료 (2026-10-21)",
+          "url": "https://www.sec.gov/Archives/edgar/data/51143/000005114326000093/ibm-20261021xex991.htm",
+          "filingDate": "2026-10-21"
+        },
+        {
+          "label": "실적 보도자료 (2026-10-21)",
+          "url": "https://www.sec.gov/Archives/edgar/data/51143/000005114326000093/ibm-20261021xex992.htm",
+          "filingDate": "2026-10-21"
+        },
+        {
+          "label": "실적 보도자료 (2026-07-22)",
+          "url": "https://www.sec.gov/Archives/edgar/data/51143/000005114326000077/ibm-20260722xex991.htm",
+          "filingDate": "2026-07-22"
+        },
+        {
+          "label": "실적 보도자료 (2026-07-22)",
+          "url": "https://www.sec.gov/Archives/edgar/data/51143/000005114326000077/ibm-20260722xex992.htm",
+          "filingDate": "2026-07-22"
+        },
+        {
+          "label": "10-Q 경영진 설명 (2026-10-22)",
+          "url": "https://www.sec.gov/Archives/edgar/data/51143/000005114326000095/ibm-20260930.htm",
+          "filingDate": "2026-10-22"
+        }
+      ],
+      "code33": {
+        "rows": [
+          {
+            "periodEnd": "2026-09-30",
+            "revenueYoy": 4.7,
+            "netIncomeYoy": 25.6,
+            "netMargin": 12.8
+          },
+          {
+            "periodEnd": "2026-06-30",
+            "revenueYoy": 1.1,
+            "netIncomeYoy": -1.3,
+            "netMargin": 12.6
+          },
+          {
+            "periodEnd": "2026-03-31",
+            "revenueYoy": 9.5,
+            "netIncomeYoy": 15.3,
+            "netMargin": 7.6
+          }
+        ],
+        "rising": {
+          "revenue": false,
+          "netIncome": false,
+          "netMargin": true
+        },
+        "all": false
+      },
+      "quarters": [
+        {
+          "periodEnd": "2026-09-30",
+          "revenue": 17103000000,
+          "netIncome": 2190000000,
+          "yoy": {
+            "revenue": 4.7,
+            "profit": 2.8,
+            "netIncome": 25.6,
+            "priorEnd": "2025-09-30"
+          }
+        },
+        {
+          "periodEnd": "2026-06-30",
+          "revenue": 17162000000,
+          "netIncome": 2165000000,
+          "yoy": {
+            "revenue": 1.1,
+            "profit": -4.5,
+            "netIncome": -1.3,
+            "priorEnd": "2025-06-30"
+          }
+        },
+        {
+          "periodEnd": "2026-03-31",
+          "revenue": 15917000000,
+          "netIncome": 1216000000,
+          "yoy": {
+            "revenue": 9.5,
+            "profit": 19.8,
+            "netIncome": 15.3,
+            "priorEnd": "2025-03-31"
+          }
+        },
+        {
+          "periodEnd": "2025-12-31",
+          "revenue": 19686000000,
+          "netIncome": 5600000000,
+          "yoy": {
+            "revenue": 12.1,
+            "profit": 25.3,
+            "netIncome": 92.2,
+            "priorEnd": "2024-12-31"
+          }
+        }
+      ],
+      "consensus": {
+        "saleCy": 4.49,
+        "saleNy": 3.79,
+        "epsCy": 7.13,
+        "epsNy": 6.65
+      }
+    },
+    "CSCO": {
+      "drivers": [
+        {
+          "what": "하이퍼스케일러용 AI 인프라 장비 — 자체 칩 Cisco Silicon One 기반 시스템과 광모듈 묶음",
+          "kind": "product",
+          "stage": "이익 기여 중",
+          "since": "2025",
+          "basis": [
+            {
+              "id": "d1b1",
+              "statement": "회사는 1분기 보도자료에서 하이퍼스케일러로부터 나오는 AI 인프라 매출 전망을 FY27 90억 달러로 올렸고, 이는 FY26 전체의 두 배가 넘는 수준이라고 밝혔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "시스코 시스템즈 실적 보도자료 (2026-11-12)",
+                  "publisher": "시스코 시스템즈(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/858877/000085887726000170/exhibit991pressrelease-q1f.htm",
+                  "date": "2026-11-12",
+                  "quote": "Raised expectation for AI infrastructure revenue from hyperscalers to $9B in FY27, more than double the total for FY26",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1b2",
+              "statement": "회사는 10-Q 경영진 설명에서 네트워킹 매출 43% 증가를 AI 인프라 제품의 세 자릿수 성장이 이끌었고 그 안에 Cisco Silicon One 기반 시스템과 광모듈이 들어간다고 적었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "시스코 시스템즈 10-Q 경영진 설명 (2026-11-17)",
+                  "publisher": "시스코 시스템즈(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/858877/000085887726000185/csco-20261024.htm",
+                  "date": "2026-11-17",
+                  "quote": "Revenue from the Networking product category increased by 43%, or $3.4 billion, with growth across the portfolio, led by triple digit growth in our AI Infrastructure offerings, which include Cisco Silicon One based systems and optics, and double digit revenue growth in our Data Center Switching and Campus Networking solutions.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1b3",
+              "statement": "직전 분기 보도자료에서 회사는 하이퍼스케일러 AI 인프라 주문이 4분기 40억 달러, FY2026 누적 93억 달러였고 FY2026에 약 40억 달러가 매출로 인식됐다고 밝혔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "시스코 시스템즈 실적 보도자료 (2026-08-12)",
+                  "publisher": "시스코 시스템즈(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/858877/000085887726000106/exhibit991pressrelease-q4f.htm",
+                  "date": "2026-08-12",
+                  "quote": "$4 billion of orders taken in Q4, bringing the total for FY 2026 to $9.3 billion \n Delivered approximately $4 billion of revenue in FY 2026; $7.5 billion expected in FY 2027",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "revenueImpact": [
+            {
+              "id": "d1r1",
+              "statement": "1분기 네트워킹 매출은 111.32억 달러로 1년 전보다 43% 늘었고, 제품 매출 전체(146.67억 달러, 32% 증가)의 대부분을 차지했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "시스코 시스템즈 실적 보도자료 (2026-11-12)",
+                  "publisher": "시스코 시스템즈(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/858877/000085887726000170/exhibit991pressrelease-q1f.htm",
+                  "date": "2026-11-12",
+                  "quote": "Networking | $ | 11,132 | 43% | \nSecurity | 2,120 | 7% | \nCollaboration | 1,136 | 8% | \nObservability | 279 | 2% | \nTotal Product | 14,667 | 32% | \nServices | 3,850 | 1% | \nTotal | $ | 18,517 | 24% |",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1r2",
+              "statement": "미주 지역 제품 매출이 38% 늘었고 회사는 그 선두가 통신사업자·클라우드 고객군이며 대부분 AI 인프라 제품 매출에서 나왔다고 설명했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "시스코 시스템즈 10-Q 경영진 설명 (2026-11-17)",
+                  "publisher": "시스코 시스템즈(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/858877/000085887726000185/csco-20261024.htm",
+                  "date": "2026-11-17",
+                  "quote": "Product revenue in the Americas segment increased by 38%, with growth across each of our customer markets, led by the Service Provider and Cloud customer market, which was largely driven by revenue from our AI Infrastructure offerings.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "profitImpact": [
+            {
+              "id": "d1p1",
+              "statement": "1분기 GAAP 영업이익은 56억 달러로 66% 늘었고 영업이익률은 30.2%였다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "시스코 시스템즈 실적 보도자료 (2026-11-12)",
+                  "publisher": "시스코 시스템즈(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/858877/000085887726000170/exhibit991pressrelease-q1f.htm",
+                  "date": "2026-11-12",
+                  "quote": "Operating Income -- GAAP operating income was $5.6 billion, up 66%, with GAAP operating margin of 30.2%.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1p2",
+              "statement": "회사는 영업이익률이 7.6%p 오른 것이 주로 매출 증가 덕분이며 총이익률 하락이 일부를 깎아먹었다고 적었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "시스코 시스템즈 10-Q 경영진 설명 (2026-11-17)",
+                  "publisher": "시스코 시스템즈(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/858877/000085887726000185/csco-20261024.htm",
+                  "date": "2026-11-17",
+                  "quote": "Operating income increased by 66%, and as a percentage of revenue operating income increased by 7.6 percentage points. These changes primarily resulted from revenue growth, partially offset by a gross margin percentage decrease in the first quarter of fiscal 2027.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "expectedGrowth": [
+            {
+              "id": "d1e1",
+              "statement": "회사 가이던스(전망)로 FY2027 매출은 748억~758억 달러, 비GAAP(일회성을 뺀 회사 기준) 주당순이익은 5.47~5.53달러다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "시스코 시스템즈 실적 보도자료 (2026-11-12)",
+                  "publisher": "시스코 시스템즈(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/858877/000085887726000170/exhibit991pressrelease-q1f.htm",
+                  "date": "2026-11-12",
+                  "quote": "FY 2027 \n| \nRevenue | $74.8 billion - $75.8 billion | \nNon-GAAP EPS | $5.47 - $5.53 |",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1e2",
+              "statement": "키움증권은 8월 보고서에서 당시 FY27 AI 매출 목표 75억 달러 가운데 80%인 60억 달러가 이미 받아 둔 주문만으로 채워진다고 추정했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "시스코 시스템즈 (CSCO.US) Scale-Across의 시대가 온다",
+                  "publisher": "키움증권",
+                  "url": "https://rreport.einfomax.co.kr/report/eqlxxzmkzleclgegcgxegck.pdf",
+                  "date": "2026-08-14",
+                  "quote": "FY25 에서 이월된 물량까지 감안하면 FY27 로 넘어가는 백로그는 60 억 달러 안팎으로 추정된다. 즉 FY27 AI 매출 목표 75 억 달러 중 80%인 60 억 달러가 신규 수주 없이 기존 주문만으로 채워진다는 의미이다.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "counter": [
+            {
+              "id": "d1c1",
+              "statement": "회사는 하이퍼스케일러 같은 대형 고객이 예고 없이 주문이나 구매 방식을 바꾸면 부품업체에 미리 치른 돈을 다 돌려받지 못할 수 있다고 공시에 적었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "시스코 시스템즈 10-Q 경영진 설명 (2026-11-17)",
+                  "publisher": "시스코 시스템즈(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/858877/000085887726000185/csco-20261024.htm",
+                  "date": "2026-11-17",
+                  "quote": "Because we commit to purchasing components based on our current demand forecasts, hyperscalers or other large customers may change their orders or buying patterns with us with limited advance notice, which could result in amounts that we have prepaid or deposited with contract manufacturers and suppliers for such commitments not being fully recoverable if the related orders are not fulfilled.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1c2",
+              "statement": "제품 총이익률이 2.7%p 내렸는데 회사는 하드웨어 쪽으로 쏠린 제품 구성과 높아진 메모리 값을 원인으로 들었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "시스코 시스템즈 10-Q 경영진 설명 (2026-11-17)",
+                  "publisher": "시스코 시스템즈(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/858877/000085887726000185/csco-20261024.htm",
+                  "date": "2026-11-17",
+                  "quote": "Product gross margin decreased by 2.7 percentage points primarily driven by a product mix shift toward hardware and higher memory costs, partially offset by productivity improvements (excluding memory costs), positive impacts from pricing and lower amortization of purchased intangible assets.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "what": "데이터센터를 서로 잇는 장거리 광모듈(코히어런트 플러그러블) — 2021년 인수한 Acacia 기술이 지금 매출로 들어오는 중",
+          "kind": "product",
+          "stage": "매출 발생 중",
+          "since": "2021",
+          "basis": [
+            {
+              "id": "d2b1",
+              "statement": "키움증권은 장거리 광모듈 시장의 선두가 시스코가 2021년 약 45억 달러에 인수한 Acacia이며, 400G 85만 개·800G 7.5만 개 누적 출하에 4분기 수주만 10억 달러를 넘었다고 적었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "시스코 시스템즈 (CSCO.US) Scale-Across의 시대가 온다",
+                  "publisher": "키움증권",
+                  "url": "https://rreport.einfomax.co.kr/report/eqlxxzmkzleclgegcgxegck.pdf",
+                  "date": "2026-08-14",
+                  "quote": "이 코히어런트 플러그러블 시장의 선두가 동사가 2021 년 약 45 억 달러에 인수한 Acacia 다. 전용 전송장비에 들어가던 코히어런트 기술을 스위치 포트에 바로 꽂는 소형 모듈로 앞장서 구현한 곳으로, 누적 출하가 400G 85 만 개·800G 7.5 만 개에 이르고 4 분기 수주만 10 억 달러를 넘었다.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d2b2",
+              "statement": "한화투자증권은 4분기에 하이퍼스케일러 대상 신규 AI 설계 채택 3건을 확보했고 데이터센터 간 연결 확대로 관련 트래픽이 기존의 최대 14배까지 늘 수 있다고 전했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "시스코 시스템즈 Earnings Flash (2026-08-13)",
+                  "publisher": "한화투자증권",
+                  "url": "https://rreport.einfomax.co.kr/report/eqlxxcxzzqqzzqxgcgxegck.pdf",
+                  "date": "2026-08-13",
+                  "quote": "4분기 중 하이퍼스케일러 대상 신규 AI *디자인 윈 3건 확보. AI 클러스터의 데이터센터 간 연결 (scale-across) 확대로 관련 네트워크 트래픽은 기존 대비 최대 14배 증가 가능",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "revenueImpact": [
+            {
+              "id": "d2r1",
+              "statement": "키움증권은 FY26 AI 수주 93억 달러 가운데 40%인 약 37억 달러가 광모듈이었다고 집계했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "시스코 시스템즈 (CSCO.US) Scale-Across의 시대가 온다",
+                  "publisher": "키움증권",
+                  "url": "https://rreport.einfomax.co.kr/report/eqlxxzmkzleclgegcgxegck.pdf",
+                  "date": "2026-08-14",
+                  "quote": "FY26 AI 수주 93 억 달러의 40%(약 37 억 달러)가 광모듈이었다는 사실은, 스위치 경쟁의 승패와 별개로 포트 수 증가의 수혜가 이미 숫자로 들어오고 있음을 보여준다.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d2r2",
+              "statement": "한화투자증권은 주문 구성이 Silicon One 시스템 약 60%·광학 40%이고 관련 매출이 FY2025 10억 달러에서 FY2026 약 40억 달러로 커졌다고 전했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "시스코 시스템즈 Earnings Flash (2026-08-13)",
+                  "publisher": "한화투자증권",
+                  "url": "https://rreport.einfomax.co.kr/report/eqlxxcxzzqqzzqxgcgxegck.pdf",
+                  "date": "2026-08-13",
+                  "quote": "주문 구성은 약 60% Silicon One 시스템, 40% 광학이며, 관련 매출도 FY2025 10억 달러에서 FY2026 약 40억 달러로 확대",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "profitImpact": [
+            {
+              "id": "d2p1",
+              "statement": "키움증권은 시스코가 데이터센터 간 네트워크의 네 개 층을 모두 가진 공급자여서 마진 개선에 유리하다고 평가했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "시스코 시스템즈 (CSCO.US) Scale-Across의 시대가 온다",
+                  "publisher": "키움증권",
+                  "url": "https://rreport.einfomax.co.kr/report/eqlxxzmkzleclgegcgxegck.pdf",
+                  "date": "2026-08-14",
+                  "quote": "다만 동사는 네 층을 모두 보유한 공급자로, 고객이 무엇을 사기로 결정하든 팔 물건이 있고, 마진 개선에 유리하다.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "expectedGrowth": [
+            {
+              "id": "d2e1",
+              "statement": "키움증권은 회사가 필요한 장거리 광포트를 12,000~32,000개로 제시했고 경쟁사 아리스타 네트웍스도 같은 시장을 2030년 150억~200억 달러로 본다고 전했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "시스코 시스템즈 (CSCO.US) Scale-Across의 시대가 온다",
+                  "publisher": "키움증권",
+                  "url": "https://rreport.einfomax.co.kr/report/eqlxxzmkzleclgegcgxegck.pdf",
+                  "date": "2026-08-14",
+                  "quote": "동사는 이 트래픽을 기존 DCI의 약 14배로, 필요한 코히어런트 포트를 12,000~32,000개로 제시했다. 아리스타 네트웍스 역시 같은 시장을 2030년 150억~200억 달러 규모로 전망한 바 있다.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "counter": [
+            {
+              "id": "d2c1",
+              "statement": "키움증권은 총이익률이 1년 전보다 2.1%p 내렸고 FY27에도 더 떨어질 것이라 언급됐으며, 영업현금흐름 142억 달러는 재고 확보 탓에 1년간 제자리였다고 적었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "시스코 시스템즈 (CSCO.US) Scale-Across의 시대가 온다",
+                  "publisher": "키움증권",
+                  "url": "https://rreport.einfomax.co.kr/report/eqlxxzmkzleclgegcgxegck.pdf",
+                  "date": "2026-08-14",
+                  "quote": "총이익률은 YoY 2.1%p 하락했고, FY27 에도 추가 하락할 것으로 언급됐으며, 영업현금흐름(142 억 달러) 역시 재고 확보로 인해 1 년간 제자리 수준이다.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "what": "보안 때문에 미룰 수 없어진 캠퍼스 네트워크 교체 수요 — 패치가 끊긴 지원종료 장비를 바꿔야 하는 흐름",
+          "kind": "industry",
+          "stage": "매출 발생 중",
+          "since": "2026-08",
+          "basis": [
+            {
+              "id": "d3b1",
+              "statement": "키움증권은 AI가 취약점을 찾는 속도가 사람의 패치 속도를 넘어서면서 패치가 끊긴 지원종료 장비는 교체 말고는 대응 수단이 없어졌고, 네트워크 교체가 미루기 어려운 보안 지출로 재분류된다고 전했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "시스코 시스템즈 (CSCO.US) Scale-Across의 시대가 온다",
+                  "publisher": "키움증권",
+                  "url": "https://rreport.einfomax.co.kr/report/eqlxxzmkzleclgegcgxegck.pdf",
+                  "date": "2026-08-14",
+                  "quote": "AI 가 취약점을 찾아내는 속도가 사람의 패치 속도를 넘어서면서, 패치가 제공되지 않는 지원종료(LDOS) 장비는 교체 외에 대응 수단이 없어졌다. 동사는 고객들이 AI·Mythos·양자 대비를 필수 항목으로 다루기 시작했고, 다른 부서의 예산이 IT로 이동하고 있다고 설명했다.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "revenueImpact": [
+            {
+              "id": "d3r1",
+              "statement": "회사는 10-Q에서 캠퍼스 네트워킹 제품 매출이 두 자릿수로 늘었다고 적었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "시스코 시스템즈 10-Q 경영진 설명 (2026-11-17)",
+                  "publisher": "시스코 시스템즈(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/858877/000085887726000185/csco-20261024.htm",
+                  "date": "2026-11-17",
+                  "quote": "Revenue from the Networking product category increased by 43%, or $3.4 billion, with growth across the portfolio, led by triple digit growth in our AI Infrastructure offerings, which include Cisco Silicon One based systems and optics, and double digit revenue growth in our Data Center Switching and Campus Networking solutions.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d3r2",
+              "statement": "한화투자증권은 직전 분기 데이터센터·캠퍼스 네트워킹 주문이 각각 35%, 20% 늘었다고 전했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "시스코 시스템즈 Earnings Flash (2026-08-13)",
+                  "publisher": "한화투자증권",
+                  "url": "https://rreport.einfomax.co.kr/report/eqlxxcxzzqqzzqxgcgxegck.pdf",
+                  "date": "2026-08-13",
+                  "quote": "고객군별로는 통신사업자·클라우드 주문 YoY +95%, 데이터센터와 캠퍼스 네트워킹 주문은 각각 +35%, +20%",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "profitImpact": [],
+          "expectedGrowth": [
+            {
+              "id": "d3e1",
+              "statement": "한화투자증권은 캠퍼스 교체율이 FY2026 기준 약 7%에 불과해 회사가 1,000억 달러 이상의 교체 기회에 대응할 계획이라고 전했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "시스코 시스템즈 Earnings Flash (2026-08-13)",
+                  "publisher": "한화투자증권",
+                  "url": "https://rreport.einfomax.co.kr/report/eqlxxcxzzqqzzqxgcgxegck.pdf",
+                  "date": "2026-08-13",
+                  "quote": "캠퍼스 교체율은 FY2026 기준 약 7%에 불과해 1,000억 달러 이상의 네트워크 교체 기회에 대응할 계획",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "counter": [
+            {
+              "id": "d3c1",
+              "statement": "키움증권은 캠퍼스 수주가 20% 늘어 사상 최대였지만 아직 매출에 반영된 규모는 크지 않고 설치 기반 교체 진행률이 7%에 그친다고 적었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "시스코 시스템즈 (CSCO.US) Scale-Across의 시대가 온다",
+                  "publisher": "키움증권",
+                  "url": "https://rreport.einfomax.co.kr/report/eqlxxzmkzleclgegcgxegck.pdf",
+                  "date": "2026-08-14",
+                  "quote": "다만 아직 매출에 반영된 규모는 크지 않다. 캠퍼스 수주가 20% 늘며 사상 최대를 기록한 가운데 설치 기반의 교체 진행률은 7%에 그친다.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "growthLink": "코드 33은 최근 3분기 매출 증가율이 12%→17.6%→24.4%로, 순이익률이 21.3%→24.6%로 함께 올라 세 지표가 모두 가속 중임을 보여 준다. 회사는 이 가속의 원인을 네트워킹 매출 43% 증가로 지목했고, 그 안에서 AI 인프라 제품이 세 자릿수로 늘어 선두를 끌었다고 10-Q에 직접 적었다. 이익 쪽도 회사 설명이 같은 방향이다 — 영업이익률 7.6%p 상승은 주로 매출 증가에서 나왔고 총이익률 하락이 일부를 깎았다고 했으므로, 비용 절감이 아니라 새 매출이 만든 이익 가속이다.",
+      "headline": "하이퍼스케일러용 AI 인프라 장비가 네트워킹 매출 43% 증가를 끌고 있다",
+      "nVerdict": "충족",
+      "quality": {
+        "newProduct": [
+          {
+            "id": "q1",
+            "statement": "Cisco Silicon One 기반 시스템과 광모듈로 묶인 AI 인프라 제품이 세 자릿수로 성장해 네트워킹 매출 43% 증가를 이끌었다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "시스코 시스템즈 10-Q 경영진 설명 (2026-11-17)",
+                "publisher": "시스코 시스템즈(SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/858877/000085887726000185/csco-20261024.htm",
+                "date": "2026-11-17",
+                "quote": "Revenue from the Networking product category increased by 43%, or $3.4 billion, with growth across the portfolio, led by triple digit growth in our AI Infrastructure offerings, which include Cisco Silicon One based systems and optics, and double digit revenue growth in our Data Center Switching and Campus Networking solutions.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "marketShare": [
+          {
+            "id": "q2",
+            "statement": "키움증권은 P200 기반 시스템이 서로 다른 하이퍼스케일러 세 곳의 설계에 채택돼 주문이 들어오기 시작했고, 관리형 광네트워크 설계 채택으로 경쟁사 장비가 선택된 자리에도 시스코 광모듈이 들어갈 길이 열렸다고 적었다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "시스코 시스템즈 (CSCO.US) Scale-Across의 시대가 온다",
+                "publisher": "키움증권",
+                "url": "https://rreport.einfomax.co.kr/report/eqlxxzmkzleclgegcgxegck.pdf",
+                "date": "2026-08-14",
+                "quote": "P200 기반 시스템은 서로 다른 하이퍼스케일러 세 곳의 설계에 채택돼 주문이 들어오기 시작했고, 관리형 광네트워크 설계 채택 건은 동사 광모듈을 제 3 자 장비에 꽂아 쓰는 구조여서 경쟁사 장비가 선택된 자리에도 모듈이 들어갈 길을 열었다.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "q3",
+            "statement": "회사는 1분기에 모든 지역과 모든 고객군에서 두 자릿수 성장이 나왔다고 밝혔다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "시스코 시스템즈 실적 보도자료 (2026-11-12)",
+                "publisher": "시스코 시스템즈(SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/858877/000085887726000170/exhibit991pressrelease-q1f.htm",
+                "date": "2026-11-12",
+                "quote": "Broad-based high demand for Cisco technology with double-digit growth across all geographies and customer markets",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "marketStructure": [
+          {
+            "id": "q4",
+            "statement": "키움증권은 데이터센터 간 네트워크가 시스템·칩·광모듈·라인시스템 네 개 층으로 이뤄지는데 경쟁사 대부분은 한두 층만 갖고 있다고 분석했다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "시스코 시스템즈 (CSCO.US) Scale-Across의 시대가 온다",
+                "publisher": "키움증권",
+                "url": "https://rreport.einfomax.co.kr/report/eqlxxzmkzleclgegcgxegck.pdf",
+                "date": "2026-08-14",
+                "quote": "데이터센터 간 네트워크는 시스템(스위치·라우터), 실리콘(칩), 코히어런트 광모듈, 라인시스템(광섬유 구간의 증폭·분배 인프라)의 네 개 층으로 구성된다. 경쟁사 대부분은 이 중 한두 층만 갖고 있다.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "salesMargin": [
+          {
+            "id": "q5",
+            "statement": "제품 가격 인상은 총이익률을 2.6%p 끌어올려, 제품 구성 변화(-4.2%p)와 원가 요인(-1.9%p)의 하락분을 일부 메웠다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "시스코 시스템즈 10-Q 경영진 설명 (2026-11-17)",
+                "publisher": "시스코 시스템즈(SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/858877/000085887726000185/csco-20261024.htm",
+                "date": "2026-11-17",
+                "quote": "Fiscal 2026 | 64.5 | % | \nProductivity (1) \n| (1.9) | % | \nProduct pricing | 2.6 | % | \nMix of products sold | (4.2) | % | \nAmortization of purchased intangible assets | 0.6 | % | \nOther | 0.2 | % | \nFiscal 2027 | 61.8 | % |",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "q6",
+            "statement": "키움증권은 FY29까지 고성능 제품 전반에 자체 칩 Silicon One을 탑재하겠다는 계획이 수직 계열화의 연장선이라고 적었다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "시스코 시스템즈 (CSCO.US) Scale-Across의 시대가 온다",
+                "publisher": "키움증권",
+                "url": "https://rreport.einfomax.co.kr/report/eqlxxzmkzleclgegcgxegck.pdf",
+                "date": "2026-08-14",
+                "quote": "FY29 까지 고성능 제품 전반에 자체 칩(Silicon One)을 탑재하겠다는 계획도 이 수직 계열화의 연장선이다.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "costProductivity": [
+          {
+            "id": "q7",
+            "statement": "최고재무책임자는 사업이 커지면서 영업 레버리지가 풀리고 있어 이익이 매출보다 훨씬 빠르게 늘고 있다고 말했다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "시스코 시스템즈 실적 보도자료 (2026-11-12)",
+                "publisher": "시스코 시스템즈(SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/858877/000085887726000170/exhibit991pressrelease-q1f.htm",
+                "date": "2026-11-12",
+                "quote": "As our business continues to scale, we are unlocking significant operating leverage which is enabling us to grow earnings much faster than revenue.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "q8",
+            "statement": "서비스 총이익률은 2.5%p 올랐고 회사는 지원 서비스의 생산성 개선과 비용 효율화를 원인으로 들었다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "시스코 시스템즈 10-Q 경영진 설명 (2026-11-17)",
+                "publisher": "시스코 시스템즈(SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/858877/000085887726000185/csco-20261024.htm",
+                "date": "2026-11-17",
+                "quote": "Our services gross margin percentage increased by 2.5 percentage points primarily driven by productivity benefits in our support services and cost efficiencies.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ]
+      },
+      "narrative": "시스코의 새로운 성장 동력은 하이퍼스케일러(대형 클라우드 사업자)에 파는 AI 인프라 장비다. 회사는 10-Q 경영진 설명에서 네트워킹 매출 43% 증가(111.32억 달러)를 자체 칩 Silicon One 기반 시스템과 광모듈을 묶은 AI 인프라 제품의 세 자릿수 성장이 이끌었다고 직접 적었다. 두 번째 축은 2021년 약 45억 달러에 인수한 Acacia의 장거리 광모듈로, 키움증권은 FY26 AI 수주 93억 달러의 40%인 약 37억 달러가 광모듈이었다고 집계했다 — 인수 5년 만에 매출로 들어오고 있는 셈이다. 세 번째는 패치가 끊긴 지원종료 장비를 바꿔야 하는 보안 수요이며, 캠퍼스 네트워킹 매출이 두 자릿수로 늘었다. 이익 쪽은 영업이익이 56억 달러로 66% 늘고 영업이익률이 30.2%로 올라, 회사 설명대로 매출 증가가 만든 가속이다. 다만 제품 총이익률은 2.7%p 내렸는데 하드웨어 쪽으로 쏠린 제품 구성과 높아진 메모리 값 때문이라고 회사가 밝혔다. 기대 성장률은 회사 가이던스 기준 FY2027 매출 748억~758억 달러이며, 하이퍼스케일러 AI 인프라 매출 전망은 90억 달러로 FY26의 두 배가 넘는 수준으로 올라갔다. 꺾을 수 있는 것은 두 가지다 — 회사 스스로 대형 고객이 예고 없이 주문을 바꾸면 선지급금을 다 회수하지 못할 수 있다고 적었고, 키움증권은 총이익률이 FY27에도 더 떨어질 것이라 언급됐다고 전했다. 캠퍼스 교체 수요는 아직 설치 기반 교체율 7%로 초기여서 매출 반영분이 크지 않다.",
+      "watch": [
+        "다음 분기 네트워킹 매출 증가율이 43%를 유지하는지 — AI 인프라 제품이 계속 세 자릿수로 성장한다는 문장이 10-Q에 다시 나오는지",
+        "하이퍼스케일러 AI 인프라 매출 90억 달러 전망이 더 올라가는지, 아니면 내려가는지",
+        "제품 총이익률이 61.8%에서 더 떨어지는지 — 메모리 값과 하드웨어 비중이 원인으로 계속 지목되는지",
+        "캠퍼스 교체율 7%가 올라가 캠퍼스 네트워킹 매출 기여가 숫자로 드러나는지",
+        "이미 계약했지만 아직 매출로 잡지 않은 금액(RPO) 461.69억 달러와 제품 RPO 7% 증가율이 가속되는지"
+      ],
+      "sourceGap": "실적 발표 콜 원고 원문을 직접 읽지 못해 Mythos·지원종료 장비 교체 관련 회사 발언은 국내 증권사 리포트를 통해서만 확인했다.",
+      "ticker": "CSCO",
+      "factcheck": {
+        "verdict": "pass",
+        "removed": [],
+        "reasons": []
+      },
+      "status": "done",
+      "v": 2,
+      "researchedOn": "2026-12-04",
+      "asOf": "2026-11-17",
+      "why": "신규",
+      "docs": [
+        {
+          "label": "실적 보도자료 (2026-11-12)",
+          "url": "https://www.sec.gov/Archives/edgar/data/858877/000085887726000170/exhibit991pressrelease-q1f.htm",
+          "filingDate": "2026-11-12"
+        },
+        {
+          "label": "실적 보도자료 (2026-08-12)",
+          "url": "https://www.sec.gov/Archives/edgar/data/858877/000085887726000106/exhibit991pressrelease-q4f.htm",
+          "filingDate": "2026-08-12"
+        },
+        {
+          "label": "10-Q 경영진 설명 (2026-11-17)",
+          "url": "https://www.sec.gov/Archives/edgar/data/858877/000085887726000185/csco-20261024.htm",
+          "filingDate": "2026-11-17"
+        }
+      ],
+      "code33": {
+        "rows": [
+          {
+            "periodEnd": "2026-10-24",
+            "revenueYoy": 24.4,
+            "netIncomeYoy": 59.2,
+            "netMargin": 24.6
+          },
+          {
+            "periodEnd": "2026-07-25",
+            "revenueYoy": 17.6,
+            "netIncomeYoy": 51.3,
+            "netMargin": 22.4
+          },
+          {
+            "periodEnd": "2026-04-25",
+            "revenueYoy": 12,
+            "netIncomeYoy": 35.4,
+            "netMargin": 21.3
+          }
+        ],
+        "rising": {
+          "revenue": true,
+          "netIncome": true,
+          "netMargin": true
+        },
+        "all": true
+      },
+      "quarters": [
+        {
+          "periodEnd": "2026-10-24",
+          "revenue": 18517000000,
+          "netIncome": 4552000000,
+          "yoy": {
+            "revenue": 24.4,
+            "profit": 66.5,
+            "netIncome": 59.2,
+            "priorEnd": "2025-10-25"
+          }
+        },
+        {
+          "periodEnd": "2026-07-25",
+          "revenue": 17252000000,
+          "netIncome": 3859000000,
+          "yoy": {
+            "revenue": 17.6,
+            "profit": 38.1,
+            "netIncome": 51.3,
+            "priorEnd": "2025-07-26"
+          }
+        },
+        {
+          "periodEnd": "2026-04-25",
+          "revenue": 15841000000,
+          "netIncome": 3373000000,
+          "yoy": {
+            "revenue": 12,
+            "profit": 23.7,
+            "netIncome": 35.4,
+            "priorEnd": "2025-04-26"
+          }
+        },
+        {
+          "periodEnd": "2026-01-24",
+          "revenue": 15349000000,
+          "netIncome": 3175000000,
+          "yoy": {
+            "revenue": 9.7,
+            "profit": 21.5,
+            "netIncome": 30.8,
+            "priorEnd": "2025-01-25"
+          }
+        }
+      ],
+      "consensus": {
+        "saleCy": 18.75,
+        "saleNy": 8.52,
+        "epsCy": 26.46,
+        "epsNy": 10.48
+      }
+    },
+    "BIIB": {
+      "ticker": "BIIB",
+      "headline": "Apellis 인수 제품·SPINRAZA 고용량·LEQEMBI 가 매출을 다시 두 자릿수로 돌려놨다",
+      "nVerdict": "충족",
+      "growthLink": "코드 33 은 매출 증가율이 1분기 1.9% → 2분기 3.4% → 3분기 10.6% 로 가팔라졌음을 보여 주는데, 회사는 3분기 매출 증가의 원인으로 Apellis 에서 가져온 SYFOVRE·EMPAVELI 의 첫 온전한 분기 기여와 SPINRAZA 고용량 전환, LEQEMBI 출시 확대를 직접 적었다. 반대로 순이익률은 12.9% → 3.6% → -0.7% 로 뒤집혔는데, 이것도 같은 동력의 뒷면이다 — RayThera 인수에서 나온 2.838억 달러 연구개발 중간단계 자산 비용과 Apellis 재고 공정가치 상향 상각 1.357억 달러 증가, Apellis 조직이 들어오며 26.4% 늘어난 판매·관리비(SG&A)가 이익을 눌렀다고 회사가 설명한다. 즉 매출 가속은 새로운 제품에서, 이익 악화는 그 제품을 사 오고 띄우는 비용에서 나왔다.",
+      "drivers": [
+        {
+          "what": "Apellis 인수로 들어온 특화 면역학 제품 SYFOVRE(지도형 위축)와 EMPAVELI(PNH·C3G 등) — 바이오젠에 없던 새 부문",
+          "kind": "product",
+          "stage": "매출 발생 중",
+          "since": "2026-05",
+          "basis": [
+            {
+              "id": "d1b1",
+              "statement": "2026년 5월 14일 Apellis 인수를 마무리하고 FDA 승인 제품 SYFOVRE 와 EMPAVELI 두 개를 가져왔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "바이오젠 10-Q 경영진 설명 (2026년 9월 30일 분기)",
+                  "publisher": "바이오젠(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504526000096/biib-20260930.htm",
+                  "date": "2026-10-28",
+                  "quote": "On May 14, 2026, we completed the acquisition of all of the issued and outstanding shares of Apellis, a commercial-stage biopharmaceutical company focused on the discovery, development and commercialization of novel therapeutic compounds to treat diseases with high unmet needs. As a result of this acquisition we acquired two FDA-approved products from Apellis: SYFOVRE (pegcetacoplan injection) for the treatment of GA, an immune-mediated retinal disease; and EMPAVELI (pegcetacoplan) for the treatment of PNH, a rare blood disorder, and C3G and primary IC-MPGN, rare immune-mediated kidney diseases. The addition of Apellis is expected to enhance our short- and long-term revenue growth profile by adding two commercialized, differentiated, specialized immunology products to our growth portfolio.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "revenueImpact": [
+            {
+              "id": "d1r1",
+              "statement": "3분기 미국 매출은 SYFOVRE 1.913억 달러, EMPAVELI 5,150만 달러였다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "바이오젠 10-Q 경영진 설명 (2026년 9월 30일 분기)",
+                  "publisher": "바이오젠(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504526000096/biib-20260930.htm",
+                  "date": "2026-10-28",
+                  "quote": "U.S. revenue for SYFOVRE and EMPAVELI were $191.3 million and $51.5 million, respectively for the three months ended September 30, 2026 and $288.7 million and $81.9 million, respectively, for the nine months ended September 30, 2026.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1r2",
+              "statement": "3분기 성장 포트폴리오 매출은 12.6억 달러로 1년 전보다 49% 늘어 핵심 의약품 매출의 63%를 차지했고, 여기에 Apellis 제품의 첫 온전한 분기 기여가 들어갔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "바이오젠 3분기 실적 보도자료 (2026-10-28)",
+                  "publisher": "바이오젠(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504526000094/exhibit991-q32026pressrele.htm",
+                  "date": "2026-10-28",
+                  "quote": "Third quarter 2026 total revenue of $2.8 billion increased 11% year-over-year; Growth Portfolio 1 revenue of $1.26 billion, increased 49% year-over-year, representing 63% of Core Pharmaceutical 2 revenue, including a strong first full quarter contribution from the acquired Apellis products",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "profitImpact": [
+            {
+              "id": "d1p1",
+              "statement": "회사는 이 인수가 2026년 비GAAP(일회성을 뺀 회사 기준) 주당순이익을 약 0.85달러 깎지만 2027년에는 이익에 플러스로 돌아설 것으로 보며, 2027년을 나설 때 연간 시너지를 최소 2.5억 달러로 제시했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "바이오젠 2분기 실적 보도자료 (2026-07-29)",
+                  "publisher": "바이오젠(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504526000073/exhibit991-q22026pressrele.htm",
+                  "date": "2026-07-29",
+                  "quote": "Apellis acquisition now completed with strong second quarter 2026 revenue performance for SYFOVRE and EMPAVELI. With the integration progressing well, Biogen expects approximately $0.85 dilution to Non-GAAP diluted EPS for full year 2026, driven largely by lower interest income and higher interest expense associated with the transaction financing, and remains on track for the transaction to be accretive to Non-GAAP diluted EPS in 2027. Transaction run rate synergies exiting 2027 are expected to be at least $250 million.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1p2",
+              "statement": "인수한 재고를 공정가치로 올려 잡아 상각하는 비용이 1.357억 달러 늘어 매출원가를 밀어올렸고, 회사는 주로 Apellis 인수 때문이라고 설명한다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "바이오젠 10-Q 경영진 설명 (2026년 9월 30일 분기)",
+                  "publisher": "바이오젠(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504526000096/biib-20260930.htm",
+                  "date": "2026-10-28",
+                  "quote": "The increase in cost of sales was primarily due to higher amortization costs associated with the acquired inventory fair value step-up adjustment, which increased by $135.7 million, primarily driven by the Apellis acquisition, as well as higher product revenues. The increase was partially offset by a charge recorded during the third quarter of 2025 of approximately $104.3 million related to a litigation matter.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "expectedGrowth": [
+            {
+              "id": "d1e1",
+              "statement": "회사 가이던스(회사가 내놓은 전망)는 2026년 연간 총매출이 2025년보다 한 자릿수 중반% 늘어난다는 것이고, 근거로 성장 포트폴리오의 계속된 성장을 든다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "바이오젠 3분기 실적 보도자료 (2026-10-28)",
+                  "publisher": "바이오젠(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504526000094/exhibit991-q32026pressrele.htm",
+                  "date": "2026-10-28",
+                  "quote": "Full year total revenue is expected to increase by a mid-single digit percentage for 2026 as compared to 2025 driven by continued growth from our Growth Portfolio.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1e2",
+              "statement": "회사는 2026년 비GAAP 주당순이익 전망의 하단을 12.00달러에서 12.20달러로 올렸고 상단은 13.00달러로 뒀는데, 사업 호조와 Apellis 희석 완화를 이유로 들었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "바이오젠 3분기 실적 보도자료 (2026-10-28)",
+                  "publisher": "바이오젠(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504526000094/exhibit991-q32026pressrele.htm",
+                  "date": "2026-10-28",
+                  "quote": "Full year 2026 Non-GAAP diluted EPS guidance: Biogen raises the lower end of the reported range to $12.20 to $13.00 from $12.00 to $13.00 reflecting ongoing business strength and Apellis dilution favorability",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "counter": [
+            {
+              "id": "d1c1",
+              "statement": "3분기 다발성경화증(MS) 매출이 1.422억 달러, 13.4% 줄었고 회사는 제네릭과 바이오시밀러 경쟁 때문에 MS 매출이 계속 줄어들 것으로 본다 — 새 제품이 버는 돈의 상당 부분을 이 감소가 깎아낸다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "바이오젠 10-Q 경영진 설명 (2026년 9월 30일 분기)",
+                  "publisher": "바이오젠(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504526000096/biib-20260930.htm",
+                  "date": "2026-10-28",
+                  "quote": "• MS revenue decreased $142.2 million, or 13.4% … We expect total MS revenue to continue to decline as a result of high levels of competition for many of our MS products in both the U.S. and rest of world markets. We expect TECFIDERA revenue will be adversely impacted by accelerating generic competition in certain markets in the E.U., and we expect TYSABRI revenue to continue to be adversely affected by the entrance of a biosimilar.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1c2",
+              "statement": "인수 대금을 치르며 9월 말 총차입금이 약 77억 달러, 순차입금이 약 64억 달러가 됐다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "바이오젠 3분기 실적 보도자료 (2026-10-28)",
+                  "publisher": "바이오젠(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504526000094/exhibit991-q32026pressrele.htm",
+                  "date": "2026-10-28",
+                  "quote": "As of September 30, 2026, Biogen had cash and cash equivalents totaling approximately $1.3 billion and approximately $7.7 billion in total debt, resulting in net debt of approximately $6.4 billion.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "what": "SPINRAZA 고용량 요법 — 척수근육위축증 치료제의 투여량을 올린 새 용법",
+          "kind": "product",
+          "stage": "매출 발생 중",
+          "since": "2026-01",
+          "basis": [
+            {
+              "id": "d2b1",
+              "statement": "2026년 3월 FDA 가 SPINRAZA 의 고용량 요법을 승인했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "바이오젠 10-Q 경영진 설명 (2026년 9월 30일 분기)",
+                  "publisher": "바이오젠(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504526000096/biib-20260930.htm",
+                  "date": "2026-10-28",
+                  "quote": "• In March 2026 the FDA approved the high-dose regimen of SPINRAZA, which is comprised of 50 mg/5 mL and 28 mg/5 mL doses for the treatment of SMA.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d2b2",
+              "statement": "유럽에서는 그보다 앞서 2026년 1월에 5q 형 척수근육위축증 대상 고용량 요법 판매 허가를 받았고, 이 유형이 전체 환자의 약 95%를 차지한다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "바이오젠 10-Q 경영진 설명 (2026년 9월 30일 분기)",
+                  "publisher": "바이오젠(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504526000096/biib-20260930.htm",
+                  "date": "2026-10-28",
+                  "quote": "• In January 2026 the EC granted marketing authorization for a high dose regimen of SPINRAZA in the E.U. for the treatment of 5q SMA, which is the most common form of the disease and represents approximately 95% of all SMA cases.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "revenueImpact": [
+            {
+              "id": "d2r1",
+              "statement": "3분기 미국 SPINRAZA 매출이 1.532억 달러에서 2.464억 달러로 60.8% 늘었고, 회사는 고용량 요법 수요·재고 적재와 유리한 가격 변경을 주된 이유로 든다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "바이오젠 10-Q 경영진 설명 (2026년 9월 30일 분기)",
+                  "publisher": "바이오젠(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504526000096/biib-20260930.htm",
+                  "date": "2026-10-28",
+                  "quote": "• U.S. SPINRAZA revenue increased $93.2 million, from $153.2 million in 2025 to $246.4 million in 2026, or 60.8%, primarily driven by demand and stocking for the high-dose regimen as well as a favorable pricing change.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d2r2",
+              "statement": "글로벌 SPINRAZA 매출은 3억7,400만 달러에서 4억6,100만 달러로 23% 늘었고, 회사는 고용량 전환 속도가 출시된 모든 시장에서 기대를 계속 넘고 있다고 적었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "바이오젠 3분기 실적 보도자료 (2026-10-28)",
+                  "publisher": "바이오젠(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504526000094/exhibit991-q32026pressrele.htm",
+                  "date": "2026-10-28",
+                  "quote": "SPINRAZA | $461 | $374 | 23% | Accelerated conversion to high-dose regimen continues to exceed Company expectations across all launched markets |",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "profitImpact": [
+            {
+              "id": "d2p1",
+              "statement": "판매가 늘면서 SPINRAZA 에 딸린 로열티 원가도 함께 늘어, 매출 증가분이 그대로 이익으로 남지는 않는다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "바이오젠 10-Q 경영진 설명 (2026년 9월 30일 분기)",
+                  "publisher": "바이오젠(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504526000096/biib-20260930.htm",
+                  "date": "2026-10-28",
+                  "quote": "For the three m onths ended September 30, 2026, compared to the same period in 2025, the decrease in royalty cost of sales was primarily due to a charge recorded during the third quarter of 2025 of approximately $104.3 million related to a litigation matter, partially offset by higher royalties associated with higher sales of SPINRAZA and royalties associated with agreements acquired from Apellis.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "expectedGrowth": [],
+          "counter": [
+            {
+              "id": "d2c1",
+              "statement": "회사는 이번 증가에 저용량에서 넘어오는 환자의 일회성 전환 용량 효과가 들어 있어, 전환 환자군이 성숙하고 투여 간격이 정상화되면 매출도 정상화될 것으로 본다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "바이오젠 10-Q 경영진 설명 (2026년 9월 30일 분기)",
+                  "publisher": "바이오젠(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504526000096/biib-20260930.htm",
+                  "date": "2026-10-28",
+                  "quote": "• The global results for the third quarter of 2026 reflect rapid patient conversion to the high-dose regimen and the higher benefit of a one-time transition dose for patients converting from low-dose SPINRAZA. As the conversion cohort matures and dosing patterns normalize, we expect revenue to normalize.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d2c2",
+              "statement": "해외에서는 선적 시점 탓에 재고 흐름이 불리하게 작용해 3분기 미국 외 SPINRAZA 매출이 3.0% 줄었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "바이오젠 10-Q 경영진 설명 (2026년 9월 30일 분기)",
+                  "publisher": "바이오젠(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504526000096/biib-20260930.htm",
+                  "date": "2026-10-28",
+                  "quote": "• Rest of world SPINRAZA revenue decreased $6.6 million, from $220.8 million in 2025 to $214.2 million in 2026, or 3.0%, primarily due to unfavorable inventory dynamics resulting from timing of shipments of SPINRAZA in certain international markets, partially offset by the launch of high-dose regimen.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "quality": {
+        "newProduct": [
+          {
+            "id": "q1a",
+            "statement": "Apellis 인수로 상업화가 끝난 특화 면역학 제품 두 개가 성장 포트폴리오에 더해졌고, 회사는 이것이 단기·장기 매출 성장 구조를 끌어올릴 것으로 본다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "바이오젠 10-Q 경영진 설명 (2026년 9월 30일 분기)",
+                "publisher": "바이오젠(SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504526000096/biib-20260930.htm",
+                "date": "2026-10-28",
+                "quote": "The addition of Apellis is expected to enhance our short- and long-term revenue growth profile by adding two commercialized, differentiated, specialized immunology products to our growth portfolio.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "q1b",
+            "statement": "최고경영자는 성장 포트폴리오 매출이 기존 다발성경화증 포트폴리오를 넘어섰고 SPINRAZA 고용량 출시와 LEQEMBI 재택 초기 투여 승인이 상업적 성과로 이어졌다고 말했다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "바이오젠 2분기 실적 보도자료 (2026-07-29)",
+                "publisher": "바이오젠(SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504526000073/exhibit991-q22026pressrele.htm",
+                "date": "2026-07-29",
+                "quote": "Not only did our growth portfolio revenue exceed that of our legacy MS portfolio, delivering 24% of year-over-year growth, we also delivered strong revenue performance from our two recently acquired products, providing an opportunity for our pipeline to build on a growing business,” said President and Chief Executive Officer Christopher A. Viehbacher. “At the same time, our scientific leadership continues to translate into commercial momentum, with a successful launch of SPINRAZA HD and historic approval of LEQEMBI IQLIK at-home initiation.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "marketShare": [
+          {
+            "id": "q2a",
+            "statement": "점유율 숫자는 공시에 없지만, SYFOVRE 는 상업 투여 건수가 출시 이후 분기 최고치에 이르렀다고 회사가 적었다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "바이오젠 3분기 실적 보도자료 (2026-10-28)",
+                "publisher": "바이오젠(SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504526000094/exhibit991-q32026pressrele.htm",
+                "date": "2026-10-28",
+                "quote": "SYFOVRE 4 \n| $191 | $151 | 27% | Continued volume growth, up 18% year-over-year, with commercial injections reaching their highest quarterly level since launch |",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "marketStructure": [
+          {
+            "id": "q3a",
+            "statement": "소수 기업이 지배하는 구조와는 거리가 멀다 — 회사는 자신이 속한 시장이 매우 경쟁적이고 경쟁사들이 비슷한 제품을 개발·출시하고 있다고 적는다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "바이오젠 10-Q 경영진 설명 (2026년 9월 30일 분기)",
+                "publisher": "바이오젠(SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504526000096/biib-20260930.htm",
+                "date": "2026-10-28",
+                "quote": "The biopharmaceutical industry and the markets in which we operate are intensely competitive. Many of our competitors are working to develop or have commercialized products similar to those we market.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "q3b",
+            "statement": "기존 주력 제품은 특허 방어에 실패해 제네릭이 들어왔고, 회사는 TECFIDERA 매출이 계속 줄 것으로 본다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "바이오젠 10-Q 경영진 설명 (2026년 9월 30일 분기)",
+                "publisher": "바이오젠(SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504526000096/biib-20260930.htm",
+                "date": "2026-10-28",
+                "quote": "In November 2025 the Technical Boards of Appeal of the European Patent Office revoked our EP 2 653 873 patent related to TECFIDERA, after which we stopped enforcing this patent and its national counterparts. Multiple TECFIDERA generic entrants are now in North America, Brazil and the E.U. and have deeply discounted prices compared to TECFIDERA. The generic competition for TECFIDERA has significantly reduced our TECFIDERA revenue compared to prior periods, and we expect that TECFIDERA revenue will continue to decline.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "salesMargin": [
+          {
+            "id": "q4a",
+            "statement": "미국·해외 신제품 출시를 밀기 위해 영업·마케팅 지출을 늘리고 있고, 그 결과 3분기 판매·관리비(SG&A)가 약 26.4% 증가했다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "바이오젠 10-Q 경영진 설명 (2026년 9월 30일 분기)",
+                "publisher": "바이오젠(SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504526000096/biib-20260930.htm",
+                "date": "2026-10-28",
+                "quote": "For the three and nine months ended September 30, 2026, compared to the same periods in 2025, selling, general and administrative expense increased by approximately 26.4% and 18.2%, respectively, primarily due to the inclusion of the commercial and management operations of Apellis subsequent to our acquisition of the company and an increase in operational spending on sales and marketing activities in support of our U.S. and international product launches.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "q4b",
+            "statement": "회사는 2026년 연간 비GAAP 연구개발비와 판매·관리비 합계를 약 49.5억 달러로 제시했다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "바이오젠 3분기 실적 보도자료 (2026-10-28)",
+                "publisher": "바이오젠(SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504526000094/exhibit991-q32026pressrele.htm",
+                "date": "2026-10-28",
+                "quote": "Biogen expects combined Non-GAAP R&D expense and Non-GAAP SG&A expense to be approximately $4.95 billion for the full year 2026.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "costProductivity": [
+          {
+            "id": "q5a",
+            "statement": "비용 절감 프로그램 'Fit for Growth' 로 2025년 말까지 영업비용을 약 10억 달러 줄였고, 인원은 약 1,400명 순감했으며 구조조정 비용은 약 3.2억 달러 들었다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "바이오젠 10-Q 경영진 설명 (2026년 9월 30일 분기)",
+                "publisher": "바이오젠(SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504526000096/biib-20260930.htm",
+                "date": "2026-10-28",
+                "quote": "The Fit for Growth program generated approximately $1.0 billion in gross operating expense savings by the end of 2025, some of which has been reinvested in various initiatives. The Fit for Growth program included net headcount reductions of approximately 1,400 employees and we incurred total restructuring charges of approximately $320.0 millionby the end of 2025.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "q5b",
+            "statement": "Apellis 인수 뒤에는 통합 계획을 돌려 비용 절감과 지출 회피로 시너지를 내려 하고 있다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "바이오젠 10-Q 경영진 설명 (2026년 9월 30일 분기)",
+                "publisher": "바이오젠(SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504526000096/biib-20260930.htm",
+                "date": "2026-10-28",
+                "quote": "Following the closing of the Apellis acquisition, we implemented an integration plan designed to realize operating synergies through cost savings and avoidance.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ]
+      },
+      "narrative": "바이오젠의 N 은 세 가지가 겹쳐 있고, 셋 다 회사 공시로 확인된다. 첫째는 2026년 5월 14일 마무리한 Apellis 인수로 들어온 SYFOVRE·EMPAVELI 다 — 3분기 미국 매출이 각각 1.913억 달러, 5,150만 달러로 바이오젠에 없던 '특화 면역학' 부문을 새로 만들었다. 둘째는 2026년 1월 유럽·3월 미국에서 허가받은 SPINRAZA 고용량 요법으로, 3분기 미국 매출이 1.532억 달러에서 2.464억 달러로 60.8% 늘었고 회사는 고용량 수요와 재고 적재를 주된 이유로 적었다. 합쳐서 3분기 성장 포트폴리오 매출은 12.6억 달러, 1년 전보다 49% 증가해 핵심 의약품 매출의 63%를 차지했다. 이익은 반대 방향인데, 인수 재고의 공정가치 상향 상각이 1.357억 달러 늘고 판매·관리비(SG&A)가 약 26.4% 증가해 매출 증가분을 상당히 먹었다. 기대 성장률은 회사 가이던스(회사가 내놓은 전망)뿐으로, 2026년 총매출은 한 자릿수 중반% 증가, 비GAAP(일회성을 뺀 회사 기준) 주당순이익은 12.20~13.00달러이며 Apellis 는 2027년부터 이익에 기여하고 연간 시너지가 최소 2.5억 달러라고 본다. 꺾을 수 있는 것도 공시에 적혀 있다 — 다발성경화증 매출은 3분기에 1.422억 달러, 13.4% 줄었고 회사는 앞으로도 계속 줄 것으로 보며, SPINRAZA 증가분에는 일회성 전환 용량 효과가 들어 있어 '정상화'를 예고했다. 즉 지금의 매출 가속은 새 제품이 만든 것이 분명하지만, 그 가속이 이익으로 바뀌는지는 아직 보여 주지 못한 상태다.",
+      "watch": [
+        "4분기 SPINRAZA 매출 — 회사가 예고한 '정상화'가 실제로 꺾임으로 나타나는지, 일회성 전환 용량 효과를 뺀 뒤에도 성장이 남는지",
+        "SYFOVRE·EMPAVELI 가 2027년 비GAAP 이익에 플러스로 돌아서는 경로와 최소 2.5억 달러 시너지 진행 상황",
+        "핵심 의약품 매출에서 성장 포트폴리오 비중(3분기 63%)이 더 올라가는지 — 다발성경화증 감소분을 덮는 속도",
+        "2026년 12월 전반에 나올 litifilimab 의 TOPAZ-1·TOPAZ-2 3상 결과, 그리고 2027년 felzartamab·zorevunersen 판독"
+      ],
+      "sourceGap": "실적 발표 콜 원고와 국내 증권사 리포트는 받지 못했고, 2026년 12월 3일자 litifilimab 루푸스 3상 결과 기사도 원문이 열리지 않아 내용을 넣지 않았다.",
+      "factcheck": {
+        "verdict": "pass",
+        "removed": [],
+        "reasons": []
+      },
+      "status": "done",
+      "v": 2,
+      "researchedOn": "2026-12-04",
+      "asOf": "2026-10-28",
+      "why": "신규",
+      "docs": [
+        {
+          "label": "실적 보도자료 (2026-10-28)",
+          "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504526000094/exhibit991-q32026pressrele.htm",
+          "filingDate": "2026-10-28"
+        },
+        {
+          "label": "실적 보도자료 (2026-07-29)",
+          "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504526000073/exhibit991-q22026pressrele.htm",
+          "filingDate": "2026-07-29"
+        },
+        {
+          "label": "10-Q 경영진 설명 (2026-10-28)",
+          "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504526000096/biib-20260930.htm",
+          "filingDate": "2026-10-28"
+        }
+      ],
+      "code33": {
+        "rows": [
+          {
+            "periodEnd": "2026-09-30",
+            "revenueYoy": 10.6,
+            "netIncomeYoy": -104.4,
+            "netMargin": -0.7
+          },
+          {
+            "periodEnd": "2026-06-30",
+            "revenueYoy": 3.4,
+            "netIncomeYoy": -84.6,
+            "netMargin": 3.6
+          },
+          {
+            "periodEnd": "2026-03-31",
+            "revenueYoy": 1.9,
+            "netIncomeYoy": 32.8,
+            "netMargin": 12.9
+          }
+        ],
+        "rising": {
+          "revenue": true,
+          "netIncome": false,
+          "netMargin": false
+        },
+        "all": false
+      },
+      "quarters": [
+        {
+          "periodEnd": "2026-09-30",
+          "revenue": 2804100000,
+          "netIncome": -20600000,
+          "yoy": {
+            "revenue": 10.6,
+            "profit": null,
+            "netIncome": -104.4,
+            "priorEnd": "2025-09-30"
+          }
+        },
+        {
+          "periodEnd": "2026-06-30",
+          "revenue": 2736000000,
+          "netIncome": 97500000,
+          "yoy": {
+            "revenue": 3.4,
+            "profit": null,
+            "netIncome": -84.6,
+            "priorEnd": "2025-06-30"
+          }
+        },
+        {
+          "periodEnd": "2026-03-31",
+          "revenue": 2477800000,
+          "netIncome": 319500000,
+          "yoy": {
+            "revenue": 1.9,
+            "profit": null,
+            "netIncome": 32.8,
+            "priorEnd": "2025-03-31"
+          }
+        },
+        {
+          "periodEnd": "2025-12-31",
+          "revenue": 2279400000,
+          "netIncome": -48800000,
+          "yoy": {
+            "revenue": -7.1,
+            "profit": null,
+            "netIncome": -118.3,
+            "priorEnd": "2024-12-31"
+          }
+        }
+      ],
+      "consensus": {
+        "saleCy": 7.05,
+        "saleNy": 1.76,
+        "epsCy": -17.98,
+        "epsNy": 29.58
+      }
+    },
+    "FTNT": {
+      "ticker": "FTNT",
+      "headline": "AI 인프라용 고성능 방화벽 교체 수요가 제품 매출 37% 증가를 만들고 있다",
+      "nVerdict": "충족",
+      "drivers": [
+        {
+          "what": "AI 인프라 구축 현장에 들어가는 고성능 FortiGate 방화벽 교체 수요 — 고성능 장비 수요와 가격 인상으로 제품(하드웨어) 매출이 다시 커졌다",
+          "kind": "product",
+          "stage": "이익 기여 중",
+          "since": "2026",
+          "basis": [
+            {
+              "id": "d1b1",
+              "statement": "회사는 제품 매출 증가가 고성능 제품을 찾는 고객 수요와 최근 가격 인상으로 평균 판매가가 오른 데다 출하 대수까지 늘어난 결과라고 설명한다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "포티넷 10-Q 경영진 설명 (2026-10-30)",
+                  "publisher": "포티넷(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1262039/000126203926000027/ftnt-20260930.htm",
+                  "date": "2026-10-30",
+                  "quote": "Product revenue increased $205.7 million, or 37%, during the three months ended September 30, 2026 compared to the same period last year, primarily driven by hardware revenue growth resulting from higher average selling prices resulting from customer demand for higher performance products and recent pricing actions, as well as higher unit shipments year over year.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1b2",
+              "statement": "성장 품목으로는 보안 네트워킹 하드웨어와 기간 라이선스를 들며, AI 인프라 관련 구축과 기술 업그레이드, 새로운 용도로의 확장을 이유로 적었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "포티넷 10-Q 경영진 설명 (2026-10-30)",
+                  "publisher": "포티넷(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1262039/000126203926000027/ftnt-20260930.htm",
+                  "date": "2026-10-30",
+                  "quote": "We experienced product revenue growth across our hardware products and software licensing, mainly driven by growth in secure networking hardware products and term licenses, including increased demand for higher performance products, deployments related to AI infrastructure, technology upgrades, upsell activity, and expansion into new use cases.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1b3",
+              "statement": "회사는 방화벽과 SASE(사무실·원격 사용자의 접속을 한 곳에서 보안 처리하는 방식)를 합친 FortiGate 1200G 시리즈를 내놓으며, 고객의 주권·성능·AI 인프라 요구를 겨냥했다고 밝혔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "포티넷 2분기 실적 보도자료 (2026-07-29)",
+                  "publisher": "포티넷(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1262039/000126203926000018/ftntq2-2026ex991.htm",
+                  "date": "2026-07-29",
+                  "quote": "Launched the FortiGate 1200G series with FortiSASE Outpost, combining local enforcement and cloud-delivered security to address customers’ evolving sovereignty, performance, and AI infrastructure requirements.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "revenueImpact": [
+            {
+              "id": "d1r1",
+              "statement": "3분기 제품 매출은 7.65억 달러로 1년 전보다 37% 늘었고, 1~9월 누적으로는 43% 증가했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "포티넷 10-Q 경영진 설명 (2026-10-30)",
+                  "publisher": "포티넷(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1262039/000126203926000027/ftnt-20260930.htm",
+                  "date": "2026-10-30",
+                  "quote": "Product revenue was $765.0 million and $2.18 billion during the three and nine months ended September 30, 2026, an increase of 37% and 43%, respectively, compared to $559.3 million and $1.53 billion in the same periods last year.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1r2",
+              "statement": "전체 매출에서 제품이 차지하는 비중은 1년 전 32%에서 37%로 올라갔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "포티넷 10-Q 경영진 설명 (2026-10-30)",
+                  "publisher": "포티넷(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1262039/000126203926000027/ftnt-20260930.htm",
+                  "date": "2026-10-30",
+                  "quote": "Product | $ | 765.0 | 37 | % | $ | 559.3 | 32 | % | $ | 205.7 | 37 | % |",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1r3",
+              "statement": "앞으로의 매출이 되는 청구액(빌링스, 고객에게 청구한 금액)은 3분기에 23.4억 달러로 1년 전보다 29% 늘었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "포티넷 10-Q 경영진 설명 (2026-10-30)",
+                  "publisher": "포티넷(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1262039/000126203926000027/ftnt-20260930.htm",
+                  "date": "2026-10-30",
+                  "quote": "Total billings were $2.34 billion for the three months ended September 30, 2026, an increase of 29% compared to $1.81 billion in the same period last year.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "profitImpact": [
+            {
+              "id": "d1p1",
+              "statement": "제품 매출총이익률은 64.4%로 1년 전 67.7%보다 3.3%포인트 낮아졌고, 회사는 메모리 반도체 값 상승과 재고 관련 비용을 이유로 들었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "포티넷 10-Q 경영진 설명 (2026-10-30)",
+                  "publisher": "포티넷(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1262039/000126203926000027/ftnt-20260930.htm",
+                  "date": "2026-10-30",
+                  "quote": "Product gross margin decreased 3.3 percentage points during the three months ended September 30, 2026 compared to the same period last year, primarily driven by increased costs of memory chips and inventory related reserve expense in the current period, partially offset by recent pricing actions. … Product | 64.4 | % | 67.7 | % |",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1p2",
+              "statement": "이익률이 낮은 제품 비중이 커지면서 전체 매출총이익률은 1.8%포인트 낮아졌다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "포티넷 10-Q 경영진 설명 (2026-10-30)",
+                  "publisher": "포티넷(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1262039/000126203926000027/ftnt-20260930.htm",
+                  "date": "2026-10-30",
+                  "quote": "Total gross margin decreased 1.8 percentage points during the three months ended September 30, 2026 compared to the same period last year, primarily driven by a shift in the revenue mix to lower margin product revenue.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1p3",
+              "statement": "그럼에도 3분기 영업이익률은 33.9%로 1년 전 31.7%보다 올랐는데, 회사는 매출 증가가 비용 증가를 앞선 영업 레버리지 때문이라고 설명한다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "포티넷 10-Q 경영진 설명 (2026-10-30)",
+                  "publisher": "포티넷(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1262039/000126203926000027/ftnt-20260930.htm",
+                  "date": "2026-10-30",
+                  "quote": "Operating margin was 33.9% during the three months ended September 30, 2026, compared to 31.7% in the same period last year. The improvement in operating margin was primarily driven by operating leverage, as revenue growth outpaced the increase in operating expenses, partially offset by lower total gross margin.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "expectedGrowth": [
+            {
+              "id": "d1e1",
+              "statement": "회사 가이던스(회사가 내놓은 전망)는 2026년 매출을 1년 전보다 20% 성장으로 올린 것이며, 올해 세 번째 상향이다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "포티넷 3분기 실적 보도자료 (2026-10-28)",
+                  "publisher": "포티넷(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1262039/000126203926000024/ftntq3-2026ex991.htm",
+                  "date": "2026-10-28",
+                  "quote": "Raises 2026 revenue guidance to 20% year over year growth",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1e2",
+              "statement": "회사가 제시한 4분기 매출 전망은 21.55억~22.45억 달러다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "포티넷 3분기 실적 보도자료 (2026-10-28)",
+                  "publisher": "포티넷(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1262039/000126203926000024/ftntq3-2026ex991.htm",
+                  "date": "2026-10-28",
+                  "quote": "Revenue in the range of $2.155 billion to $2.245 billion",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1e3",
+              "statement": "회사가 제시한 2026년 연간 비GAAP(일회성을 뺀 회사 기준) 주당순이익 전망은 3.54~3.58달러다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "포티넷 3분기 실적 보도자료 (2026-10-28)",
+                  "publisher": "포티넷(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1262039/000126203926000024/ftntq3-2026ex991.htm",
+                  "date": "2026-10-28",
+                  "quote": "Diluted non-GAAP net income per share in the range of $3.54 to $3.58, assuming a non-GAAP effective tax rate of 18%.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "counter": [
+            {
+              "id": "d1c1",
+              "statement": "제품 매출 증가율은 2분기 52%에서 3분기 37%로 낮아졌다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "포티넷 2분기 실적 보도자료 (2026-07-29)",
+                  "publisher": "포티넷(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1262039/000126203926000018/ftntq2-2026ex991.htm",
+                  "date": "2026-07-29",
+                  "quote": "Product revenue grew 52% year over year to $773 million",
+                  "verified": "ok",
+                  "httpStatus": 200
+                },
+                {
+                  "title": "포티넷 3분기 실적 보도자료 (2026-10-28)",
+                  "publisher": "포티넷(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1262039/000126203926000024/ftntq3-2026ex991.htm",
+                  "date": "2026-10-28",
+                  "quote": "Product revenue grew 37% year over year to $765 million",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1c2",
+              "statement": "회사는 AI 설비 투자로 메모리 반도체가 전 세계적으로 부족해 생산·납품이 늦어지고 비용이 오를 수 있으며, 이를 막으려 올리는 가격이 수요를 해칠 수 있다고 적었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "포티넷 10-Q 경영진 설명 (2026-10-30)",
+                  "publisher": "포티넷(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1262039/000126203926000027/ftnt-20260930.htm",
+                  "date": "2026-10-30",
+                  "quote": "As a result, we are currently experiencing, and may continue to experience, constraints on the availability of memory chips, which may lead to delays in the production and delivery of our products and increased costs to source available memory chips, any of which could harm our business, financial condition and results of operations. To mitigate increased hardware costs resulting from these shortages, we are implementing price increases, which may negatively impact demand for our products and may not be sufficient or timely to offset rising input costs, potentially resulting in margin compression and adversely affecting our business, financial condition and results of operations.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1c3",
+              "statement": "회사는 하드웨어 부품 원가가 계속 높아 2026년 연간 제품 매출총이익률이 전년보다 낮아질 수 있다고 밝혔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "포티넷 10-Q 경영진 설명 (2026-10-30)",
+                  "publisher": "포티넷(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1262039/000126203926000027/ftnt-20260930.htm",
+                  "date": "2026-10-30",
+                  "quote": "Our product gross margin may decline for the full year 2026 as compared to 2025 primarily due to continued higher hardware component costs.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "what": "AI 보안 신제품군 — FortiGuard Inline AI Security Service·FortiAIGate·FortiSOC와 NVIDIA·Oracle·Microsoft 제휴",
+          "kind": "product",
+          "stage": "출시",
+          "since": "2026-07",
+          "basis": [
+            {
+              "id": "d2b1",
+              "statement": "회사는 고객이 이미 쓰는 FortiGate 안에서 AI 사용을 들여다보고 AI 위협과 데이터 유출을 막는 클라우드 서비스를 새로 내놨다고 밝혔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "포티넷 3분기 실적 보도자료 (2026-10-28)",
+                  "publisher": "포티넷(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1262039/000126203926000024/ftntq3-2026ex991.htm",
+                  "date": "2026-10-28",
+                  "quote": "Announced the new FortiGuard Inline AI Security Service, delivering AI-specific inspection and guardrails to FortiGate customers through a cloud-delivered service, enabling organizations to gain deeper visibility into AI activity and stop AI threats and data exposure through the Fortinet solutions they already use.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d2b2",
+              "statement": "Oracle과는 기업의 AI 도입을 안전하게 하려는 협력을 발표했고, NVIDIA의 AI 보안 참조 설계 주요 파트너로도 선정됐다고 밝혔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "포티넷 3분기 실적 보도자료 (2026-10-28)",
+                  "publisher": "포티넷(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1262039/000126203926000024/ftntq3-2026ex991.htm",
+                  "date": "2026-10-28",
+                  "quote": "Selected by NVIDIA as a top OpenShell Reference Architecture Partner to Secure AI. Oracle and Fortinet announced a collaboration to help enterprises securely accelerate AI adoption, combining OCI Enterprise AI with FortiAIGate to protect and govern AI applications and agents at scale while maintaining visibility and control.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d2b3",
+              "statement": "보안 관제 기능 여섯 가지를 하나의 클라우드 서비스로 묶은 FortiSOC도 새로 내놨다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "포티넷 2분기 실적 보도자료 (2026-07-29)",
+                  "publisher": "포티넷(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1262039/000126203926000018/ftntq2-2026ex991.htm",
+                  "date": "2026-07-29",
+                  "quote": "Launched FortiSOC, a new cloud-delivered SOC platform that brings together six core security operations functions into a single AI SOC experience designed to simplify and scale modern security operations.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "revenueImpact": [
+            {
+              "id": "d2r1",
+              "statement": "3분기 서비스 매출은 1.478억 달러 늘어 1년 전보다 13% 증가했고, 회사는 그 이유 중 하나로 통합 SASE와 보안운영(SecOps)의 호조를 들었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "포티넷 10-Q 경영진 설명 (2026-10-30)",
+                  "publisher": "포티넷(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1262039/000126203926000027/ftnt-20260930.htm",
+                  "date": "2026-10-30",
+                  "quote": "Service revenue increased $147.8 million, or 13%, and $425.5 million, or 13%, during the three and nine months ended September 30, 2026, respectively, primarily driven by growth in security subscription revenue of $81.6 million, or 12%, and $237.8 million, or 12%, respectively, and our technical support and other services revenue, which increased $66.2 million, or 13%, and $187.7 million, or 13%, respectively. The increase was primarily due to the recognition of revenue from our growing deferred revenue balance related to FortiGuard and other security subscriptions delivered to on-premise and cloud-based environments and strength in unified SASE and SecOps, as well as FortiCare technical support service.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "profitImpact": [
+            {
+              "id": "d2p1",
+              "statement": "서비스 매출총이익률은 0.4%포인트 올랐는데, 회사는 매출 증가가 인건비 증가를 앞섰기 때문이라고 설명한다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "포티넷 10-Q 경영진 설명 (2026-10-30)",
+                  "publisher": "포티넷(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1262039/000126203926000027/ftnt-20260930.htm",
+                  "date": "2026-10-30",
+                  "quote": "Service gross margin increased 0.4 percentage points during the three months ended September 30, 2026 compared to the same period last year, primarily driven by service revenue growth outpacing increases in labor costs.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d2p2",
+              "statement": "다만 통합 SASE·SecOps 성장을 받치려고 데이터센터와 외부 전산실·클라우드 용량을 계속 늘리고 있어, 회사는 올해 서비스 매출총이익률이 전년과 비슷한 수준에 머물 것으로 본다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "포티넷 10-Q 경영진 설명 (2026-10-30)",
+                  "publisher": "포티넷(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1262039/000126203926000027/ftnt-20260930.htm",
+                  "date": "2026-10-30",
+                  "quote": "We also expect service gross margin for the full year 2026 to remain relatively consistent with 2025, while continuing expansion of our data center footprint and colocation and cloud hosting capacity to support the growth in our unified SASE and SecOps offerings.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "expectedGrowth": [
+            {
+              "id": "d2e1",
+              "statement": "회사가 제시한 2026년 연간 서비스 매출 전망은 51.50억~51.70억 달러다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "포티넷 3분기 실적 보도자료 (2026-10-28)",
+                  "publisher": "포티넷(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1262039/000126203926000024/ftntq3-2026ex991.htm",
+                  "date": "2026-10-28",
+                  "quote": "Service revenue in the range of $5.150 billion to $5.170 billion",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "counter": [
+            {
+              "id": "d2c1",
+              "statement": "회사는 위험 요인으로 신제품·신서비스가 시장에서 받아들여지지 않을 가능성과, AI 발전으로 자사 제품의 경쟁력이 떨어질 가능성을 함께 적었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "포티넷 3분기 실적 보도자료 (2026-10-28)",
+                  "publisher": "포티넷(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1262039/000126203926000024/ftntq3-2026ex991.htm",
+                  "date": "2026-10-28",
+                  "quote": "market acceptance of new products and services; the ability to attract and retain personnel; changes in strategy; risks associated with management of growth; lengthy sales and implementation cycles, particularly in larger organizations; technological changes that make our products and services less competitive, including advances in artificial intelligence",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d2c2",
+              "statement": "AI 보안 신제품의 매출이나 고객 수는 회사가 따로 공개하지 않아, 지금은 기여를 숫자로 확인할 수 없다.",
+              "evidence_level": "no_source",
+              "sources": []
+            }
+          ]
+        },
+        {
+          "what": "주권형(데이터와 보안 장비를 자국·자체 인프라 안에 두는) 수요 — FortiGate 1200G·FortiSASE Outpost와 Microsoft 주권 파트너 생태계 합류",
+          "kind": "industry",
+          "stage": "출시",
+          "since": "2026-07",
+          "basis": [
+            {
+              "id": "d3b1",
+              "statement": "회사는 주권형 해법의 경쟁력을 근거로 Microsoft의 주권 파트너 생태계에 선정돼, 규제가 센 산업에 함께 주권형 AI 보안을 공급한다고 밝혔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "포티넷 3분기 실적 보도자료 (2026-10-28)",
+                  "publisher": "포티넷(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1262039/000126203926000024/ftntq3-2026ex991.htm",
+                  "date": "2026-10-28",
+                  "quote": "Selected by Microsoft to join its Sovereign Partner Ecosystem based on Fortinet’s sovereign solution strength, to together deliver trusted sovereign AI security solutions to highly regulated industries.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d3b2",
+              "statement": "경영진 설명에는 고객이 직접 통제하는 전산실이나 사내 환경에서 SASE 기능을 돌릴 수 있게 해 데이터 소재지와 관할 규제를 맞출 수 있다고 적혀 있다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "포티넷 10-Q 경영진 설명 (2026-10-30)",
+                  "publisher": "포티넷(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1262039/000126203926000027/ftnt-20260930.htm",
+                  "date": "2026-10-30",
+                  "quote": "The platform also supports sovereign SASE deployments, allowing organizations to run SASE capabilities in infrastructure they control, including on-premises environments, private data centers, and trusted colocation facilities. This enables local inspection, data residency, and jurisdiction-specific control where required.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "revenueImpact": [
+            {
+              "id": "d3r1",
+              "statement": "3분기 EMEA(유럽·중동·아프리카) 매출은 1년 전보다 23% 늘어 전체 매출의 42%를 차지했고, 금액으로도 가장 큰 증가를 냈다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "포티넷 10-Q 경영진 설명 (2026-10-30)",
+                  "publisher": "포티넷(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1262039/000126203926000027/ftnt-20260930.htm",
+                  "date": "2026-10-30",
+                  "quote": "During the three months ended September 30, 2026, the EMEA region, the Americas region and the APAC region contributed 42%, 40% and 18% of our total revenue, respectively, and revenue grew 23%, 21% and 14% in these regions compared to the same period last year, respectively.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d3r2",
+              "statement": "다만 회사는 EMEA 성장을 주권형 수요 때문이라고 따로 밝히지 않았고, 지역 매출이 고르게 분산된 점을 강점으로 들었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "포티넷 10-Q 경영진 설명 (2026-10-30)",
+                  "publisher": "포티넷(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1262039/000126203926000027/ftnt-20260930.htm",
+                  "date": "2026-10-30",
+                  "quote": "Revenue continues to be diversified globally, which remains a key strength of our business.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "profitImpact": [],
+          "expectedGrowth": [],
+          "counter": [
+            {
+              "id": "d3c1",
+              "statement": "회사는 관세와 보복 관세가 공급망과 제품 원가를 올리고 고객의 구매 심리에도 영향을 줄 수 있다고 적었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "포티넷 10-Q 경영진 설명 (2026-10-30)",
+                  "publisher": "포티넷(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1262039/000126203926000027/ftnt-20260930.htm",
+                  "date": "2026-10-30",
+                  "quote": "Tariffs imposed by the United States, as well as any new or additional retaliatory tariffs that could be imposed by other countries in response, could have a material adverse impact on global trade, supply chains and other worldwide economic and geopolitical conditions, which could increase our product costs and also affect customer sentiment in deciding whether to purchase our products.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "growthLink": "코드 33을 보면 순이익률만 세 분기 내내 올랐고, 매출·이익 증가율은 가운데 분기에 정점을 찍은 뒤 꺾였다. 그 모양을 만든 쪽은 제품(하드웨어) 매출이다 — 제품 매출 증가율이 2분기 52%에서 3분기 37%로 낮아졌고, 서비스 매출은 13% 증가로 비교적 일정했다. 이익률이 계속 오른 이유는 제품이 아니라 비용 쪽인데, 회사는 매출 증가가 인건비 증가를 앞서 영업비용의 매출 대비 비중이 3.9%포인트 낮아졌다고 썼다.",
+      "quality": {
+        "newProduct": [
+          {
+            "id": "q1a",
+            "statement": "회사는 고객이 이미 쓰는 FortiGate 안에서 AI 사용을 들여다보고 AI 위협·데이터 유출을 막는 클라우드 서비스를 새로 내놨다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "포티넷 3분기 실적 보도자료 (2026-10-28)",
+                "publisher": "포티넷(SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1262039/000126203926000024/ftntq3-2026ex991.htm",
+                "date": "2026-10-28",
+                "quote": "Announced the new FortiGuard Inline AI Security Service, delivering AI-specific inspection and guardrails to FortiGate customers through a cloud-delivered service, enabling organizations to gain deeper visibility into AI activity and stop AI threats and data exposure through the Fortinet solutions they already use.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "q1b",
+            "statement": "업계 조건 쪽에서는 AI가 새로운 공격 표면을 만들면서 네트워크 보안이 AI 보안의 토대가 된다는 것이 회사가 내세우는 성장 배경이다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "포티넷 3분기 실적 보도자료 (2026-10-28)",
+                "publisher": "포티넷(SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1262039/000126203926000024/ftntq3-2026ex991.htm",
+                "date": "2026-10-28",
+                "quote": "Our strong momentum is driven by our continued leadership in the AI era. As AI introduces entirely new attack surfaces, Network Security remains the critical foundation of AI Security.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "marketShare": [
+          {
+            "id": "q2a",
+            "statement": "회사는 Gartner 하이브리드 메시 방화벽 매직 쿼드런트에서 리더로 선정되고 실행 능력 축에서 2년 연속 가장 높은 위치에 올랐다고 밝혔다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "포티넷 3분기 실적 보도자료 (2026-10-28)",
+                "publisher": "포티넷(SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1262039/000126203926000024/ftntq3-2026ex991.htm",
+                "date": "2026-10-28",
+                "quote": "Recognized as a Leader in the 2026 Gartner Magic Quadrant for Hybrid Mesh Firewall and positioned highest for Ability to Execute for the second consecutive year.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "q2b",
+            "statement": "회사는 점유율을 더 가져오기 위해 영업·마케팅 조직에 계속 투자한다며 올해 판매·관리비(SG&A 중 판매·마케팅) 지출이 전년보다 늘 것이라고 적었다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "포티넷 10-Q 경영진 설명 (2026-10-30)",
+                "publisher": "포티넷(SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1262039/000126203926000027/ftnt-20260930.htm",
+                "date": "2026-10-30",
+                "quote": "We expect our sales and marketing expenses to increase in absolute dollars for the full year 2026 as compared to 2025 as we continue to invest in our global sales and marketing organization to capture additional market share.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "marketStructure": [
+          {
+            "id": "q3a",
+            "statement": "회사는 2026년 9월 30일 기준으로 미국 특허 1,159건, 전 세계 특허 1,474건을 보유하고 있다고 밝혔다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "포티넷 10-Q 경영진 설명 (2026-10-30)",
+                "publisher": "포티넷(SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1262039/000126203926000027/ftnt-20260930.htm",
+                "date": "2026-10-30",
+                "quote": "As of September 30, 2026, our end-customers were located in over 100 countries and included enterprises across a wide variety of market verticals, including financial services, retail, healthcare and operational technology (“OT”) market verticals, communication and security service providers, and government organizations. As a global company headquartered in Sunnyvale, California, our research and development is centered in the United States and Canada with a global footprint of support and centers of excellence around the world. As of September 30, 2026, we held 1,159 U.S. patents and a total of 1,474 global patents.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "q3b",
+            "statement": "진입장벽으로는 직접 설계한 보안 전용 칩(FortiASIC)과 하나의 운영체제(FortiOS)를 쓰는 구조를 들며, 같은 성능을 더 적은 공간·전력으로 낸다고 설명한다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "포티넷 10-Q 경영진 설명 (2026-10-30)",
+                "publisher": "포티넷(SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1262039/000126203926000027/ftnt-20260930.htm",
+                "date": "2026-10-30",
+                "quote": "FortiASIC —Our Application-Specific Integrated Circuit (“ASIC”)-based Security Processing Units (“SPUs”) increase the speed, scale, efficiency and value of our solutions while reducing footprint and power requirements. From branch and campus to data center solutions, SPU-powered Fortinet appliances deliver superior Security Compute Ratings versus industry alternatives.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "salesMargin": [
+          {
+            "id": "q4a",
+            "statement": "부품값 상승을 상쇄하려고 제품 가격을 올리고 있는데, 회사는 이 조치가 수요를 줄일 수 있고 원가 상승을 다 막지 못할 수도 있다고 함께 적었다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "포티넷 10-Q 경영진 설명 (2026-10-30)",
+                "publisher": "포티넷(SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1262039/000126203926000027/ftnt-20260930.htm",
+                "date": "2026-10-30",
+                "quote": "To mitigate increased hardware costs resulting from these shortages, we are implementing price increases, which may negatively impact demand for our products and may not be sufficient or timely to offset rising input costs, potentially resulting in margin compression and adversely affecting our business, financial condition and results of operations.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "q4b",
+            "statement": "공급망 쪽에서는 Intel과 함께 차세대 보안 프로세서 SP6을 개발하기로 해, 자체 칩 개발을 빠르게 하면서 조달처를 늘리겠다고 밝혔다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "포티넷 2분기 실적 보도자료 (2026-07-29)",
+                "publisher": "포티넷(SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1262039/000126203926000018/ftntq2-2026ex991.htm",
+                "date": "2026-07-29",
+                "quote": "Announced a strategic collaboration with Intel to develop Fortinet Security Processor 6 (SP6), combining Fortinet’s proprietary, purpose-built security processor expertise with Intel’s advanced design, development, packaging, and manufacturing capabilities to accelerate SP6 development while strengthening the resilience and diversity of Fortinet’s global supply chain.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "costProductivity": [
+          {
+            "id": "q5a",
+            "statement": "영업비용이 매출에서 차지하는 비중은 1년 전보다 3.9%포인트 낮아졌고, 인원은 15,540명으로 3% 늘어 매출 증가 속도보다 느렸다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "포티넷 10-Q 경영진 설명 (2026-10-30)",
+                "publisher": "포티넷(SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1262039/000126203926000027/ftnt-20260930.htm",
+                "date": "2026-10-30",
+                "quote": "Operating expenses as a percentage of revenue decreased by 3.9 and 4.2 percentage points during the three and nine months ended September 30, 2026, respectively, compared to the same periods last year, mainly because our revenue growth outpaced the growth in our personnel costs. Headcount increased to 15,540 employees as of September 30, 2026, a 3% increase compared to 15,015 as of September 30, 2025.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "q5b",
+            "statement": "연구개발비는 5% 늘어 매출 증가보다 완만했고, 회사는 올해 연구개발비가 금액으로는 더 늘 것이라고 밝혔다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "포티넷 10-Q 경영진 설명 (2026-10-30)",
+                "publisher": "포티넷(SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1262039/000126203926000027/ftnt-20260930.htm",
+                "date": "2026-10-30",
+                "quote": "Research and development expenses increased $11.0 million, or 5%, during the three months ended September 30, 2026 compared to the same period last year, primarily due to an increase of $9.4 million in product development costs. We expect research and development expenses to increase in absolute dollars for the full year 2026 as compared to 2025 as we invest to drive continued innovation in our products and services.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ]
+      },
+      "narrative": "포티넷의 N은 AI 인프라가 깔리는 현장에 들어가는 고성능 FortiGate 방화벽 교체 수요다. 3분기 제품 매출은 7.65억 달러로 1년 전보다 37% 늘었고, 전체 매출에서 제품 비중이 32%에서 37%로 올라갔다. 회사는 그 증가가 고성능 제품을 찾는 수요와 가격 인상에 따른 평균 판매가 상승, 출하 대수 증가에서 주로 나왔다고 설명하며 AI 인프라 관련 구축과 새 용도 확장을 성장 품목의 이유로 적었다. 앞으로의 매출이 되는 청구액도 23.4억 달러로 29% 늘어, 이 수요가 한 분기에 그치는 모양은 아니다. 이익 쪽은 방향이 둘로 갈린다 — 제품 매출총이익률은 메모리 반도체 값과 재고 비용 때문에 64.4%로 3.3%포인트 낮아졌지만, 영업비용의 매출 대비 비중이 3.9%포인트 줄어 영업이익률은 33.9%로 1년 전 31.7%보다 올랐다. 코드 33에서 순이익률만 계속 오르고 매출·이익 증가율은 꺾인 모양이 여기서 나오는데, 제품 매출 증가율이 2분기 52%에서 3분기 37%로 낮아진 것이 직접 원인이다. 두 번째 동력인 AI 보안 신제품(FortiGuard Inline AI Security Service·FortiAIGate·FortiSOC)과 NVIDIA·Oracle·Microsoft 제휴는 아직 매출을 따로 공개하지 않은 출시 단계다. 다만 서비스 매출이 1.478억 달러 늘며 13% 증가한 설명에 통합 SASE와 보안운영이 들어 있어, 구독 쪽으로도 번지는 중이다. 기대 성장률의 기준은 회사 가이던스다 — 2026년 매출을 1년 전보다 20% 성장으로 올리고, 연간 비GAAP 주당순이익을 3.54~3.58달러로 제시했다. 꺾을 수 있는 것은 메모리 반도체 부족과 가격 인상의 역효과, 그리고 회사가 직접 적은 2026년 제품 매출총이익률 하락 가능성이다.",
+      "watch": [
+        "4분기 제품 매출 증가율이 3분기 37%보다 더 낮아지는지 — 교체 수요가 이어지는지 한 번에 몰렸다 식는지를 가른다",
+        "제품 매출총이익률이 64.4%에서 더 내려가는지, 가격 인상이 메모리 반도체 값 상승을 막아 주는지",
+        "4분기 매출이 회사가 제시한 21.55억~22.45억 달러 범위 안에 들고 청구액 증가율이 29% 근처를 지키는지",
+        "AI 보안 신제품(FortiGuard Inline AI Security Service·FortiAIGate)의 매출이나 고객 수를 회사가 처음으로 숫자로 내놓는지"
+      ],
+      "sourceGap": "실적 발표 콜 원고와 국내 증권사 리포트를 받지 못해, AI 보안 신제품의 매출 기여와 하드웨어 교체 수요가 얼마나 더 갈지에 대한 경영진 설명을 숫자로 확인하지 못했다.",
+      "factcheck": {
+        "verdict": "pass",
+        "removed": [],
+        "reasons": []
+      },
+      "status": "done",
+      "v": 2,
+      "researchedOn": "2026-12-04",
+      "asOf": "2026-10-30",
+      "why": "신규",
+      "docs": [
+        {
+          "label": "실적 보도자료 (2026-10-28)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1262039/000126203926000024/ftntq3-2026ex991.htm",
+          "filingDate": "2026-10-28"
+        },
+        {
+          "label": "실적 보도자료 (2026-07-29)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1262039/000126203926000018/ftntq2-2026ex991.htm",
+          "filingDate": "2026-07-29"
+        },
+        {
+          "label": "10-Q 경영진 설명 (2026-10-30)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1262039/000126203926000027/ftnt-20260930.htm",
+          "filingDate": "2026-10-30"
+        }
+      ],
+      "code33": {
+        "rows": [
+          {
+            "periodEnd": "2026-09-30",
+            "revenueYoy": 20.5,
+            "netIncomeYoy": 34.1,
+            "netMargin": 30.6
+          },
+          {
+            "periodEnd": "2026-06-30",
+            "revenueYoy": 25.6,
+            "netIncomeYoy": 37.8,
+            "netMargin": 29.6
+          },
+          {
+            "periodEnd": "2026-03-31",
+            "revenueYoy": 20.1,
+            "netIncomeYoy": 23.3,
+            "netMargin": 28.9
+          }
+        ],
+        "rising": {
+          "revenue": false,
+          "netIncome": false,
+          "netMargin": true
+        },
+        "all": false
+      },
+      "quarters": [
+        {
+          "periodEnd": "2026-09-30",
+          "revenue": 2078400000,
+          "netIncome": 635500000,
+          "yoy": {
+            "revenue": 20.5,
+            "profit": 28.7,
+            "netIncome": 34.1,
+            "priorEnd": "2025-09-30"
+          }
+        },
+        {
+          "periodEnd": "2026-06-30",
+          "revenue": 2047900000,
+          "netIncome": 606300000,
+          "yoy": {
+            "revenue": 25.6,
+            "profit": 50.5,
+            "netIncome": 37.8,
+            "priorEnd": "2025-06-30"
+          }
+        },
+        {
+          "periodEnd": "2026-03-31",
+          "revenue": 1849600000,
+          "netIncome": 534500000,
+          "yoy": {
+            "revenue": 20.1,
+            "profit": 27.8,
+            "netIncome": 23.3,
+            "priorEnd": "2025-03-31"
+          }
+        },
+        {
+          "periodEnd": "2025-12-31",
+          "revenue": 1905000000,
+          "netIncome": 506042685,
+          "yoy": {
+            "revenue": 14.8,
+            "profit": 9,
+            "netIncome": -3.8,
+            "priorEnd": "2024-12-31"
+          }
+        }
+      ],
+      "consensus": {
+        "saleCy": 20.22,
+        "saleNy": 11.71,
+        "epsCy": 29.14,
+        "epsNy": 9.46
+      }
+    },
+    "NXPI": {
+      "ticker": "NXPI",
+      "headline": "소프트웨어 중심 자동차와 데이터센터 두 축이 매출 19% 증가를 끌고 있다",
+      "nVerdict": "충족",
+      "drivers": [
+        {
+          "what": "소프트웨어 중심 자동차(SDV) — 차 한 대에 들어가는 프로세서·측위·연결 반도체가 늘어나는 흐름. BMW 그룹의 Trimension 초광대역(UWB) 전 차종 적용 결정이 대표 사례",
+          "kind": "product",
+          "stage": "이익 기여 중",
+          "since": "2025",
+          "basis": [
+            {
+              "id": "d1b1",
+              "statement": "최고경영자는 3분기 실적 보도자료에서 소프트웨어 중심 자동차가 차세대 제품 수요를 끌어올리고 있다고 직접 밝혔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "NXP 세미컨덕터스 실적 보도자료 (2026-10-27)",
+                  "publisher": "NXP 세미컨덕터스(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1413447/000141344726000057/nxp3q26exhibit991.htm",
+                  "date": "2026-10-27",
+                  "quote": "Looking ahead, we see significant opportunities as software-defined vehicles drive increasing demand for our next-generation solutions, while data center infrastructure and Trusted Physical AI applications create new vectors for long-term growth,” said Rafael Sotomayor, NXP President and Chief Executive Officer.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1b2",
+              "statement": "BMW 그룹이 NXP 의 Trimension 초광대역(UWB) 측위·레이더 제품을 전 차종에 적용하기로 했고 2026년 일부 차종부터 시작한다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "NXP 세미컨덕터스 실적 보도자료 (2026-10-27)",
+                  "publisher": "NXP 세미컨덕터스(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1413447/000141344726000057/nxp3q26exhibit991.htm",
+                  "date": "2026-10-27",
+                  "quote": "On August 4, 2026, NXP announced that its Trimension™ Ultra-Wideband (UWB) ranging and radar solutions will be deployed by the BMW Group across its fleet, starting with selected 2026 vehicle programs;",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1b3",
+              "statement": "자동차 소프트웨어 회사 TTTech Auto 와 엣지 AI 칩 회사 Kinara 인수가 끝나 무형자산 상각에 반영되고 있다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "NXP 세미컨덕터스 10-Q 경영진 설명",
+                  "publisher": "NXP 세미컨덕터스(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1413447/000141344726000059/nxpi-20260927.htm",
+                  "date": "2026-10-27",
+                  "quote": "Amortization of acquisition-related intangible assets for the nine months ended September 27, 2026, increased by $10 million, or 12.0%, when compared to the nine months ended September 28, 2025, primarily driven by amortization related to the acquisitions of TTTech Auto and Kinara.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "revenueImpact": [
+            {
+              "id": "d1r1",
+              "statement": "3분기 자동차 부문 매출은 20.70억 달러로 1년 전보다 12.7% 늘었고, 회사는 증가 원인을 프로세서와 믹스드시그널 제품의 성장이라고 설명했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "NXP 세미컨덕터스 10-Q 경영진 설명",
+                  "publisher": "NXP 세미컨덕터스(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1413447/000141344726000059/nxpi-20260927.htm",
+                  "date": "2026-10-27",
+                  "quote": "Revenue in the Automotive end market was $2,070 million, an increase of $233 million or 12.7% versus the year-ago quarter. The increase was predominantly due to growth in processors and mixed-signal products.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1r2",
+              "statement": "신한투자증권은 전장 부문이 MEMS 사업 매각 영향을 빼면 10% 성장했고, 단순한 자동차 생산량 회복이 아니라 차량당 반도체 탑재량 증가가 핵심이라고 봤다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "[NXP 세미컨덕터스 (NAS:NXPI)] 견조한 본업과 새로운 성장 스토리",
+                  "publisher": "신한투자증권",
+                  "url": "https://rreport.einfomax.co.kr/report/eqqqkkxiqqiiggcgcgxegck.pdf",
+                  "date": "2026-04-29",
+                  "quote": "전장 부문은 MEMS 매각 영향 제외시 +10% 성장. 단순 자동차 생산량 회복이 아닌 소프트웨어 중심의 자동차, 구역형 전자구조, 레이더, 차량 연 결성에 따른 차량당 반도체 탑재량 증가가 핵심",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "profitImpact": [
+            {
+              "id": "d1p1",
+              "statement": "전사 총이익률이 1년 전 56.3%에서 3분기 57.8%로 올랐고, 회사는 판매량 증가와 공장 가동률 상승을 원인으로 들었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "NXP 세미컨덕터스 10-Q 경영진 설명",
+                  "publisher": "NXP 세미컨덕터스(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1413447/000141344726000059/nxpi-20260927.htm",
+                  "date": "2026-10-27",
+                  "quote": "Gross profit for the three months ended September 27, 2026, was $2,189 million, or 57.8% of revenue, compared to $1,787 million, or 56.3% of revenue for the three months ended September 28, 2025. The increase in gross profit is primarily driven by higher sales volumes and utilization.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "expectedGrowth": [
+            {
+              "id": "d1e1",
+              "statement": "회사가 내놓은 4분기 전망(가이던스)은 매출 중간값 38.5억 달러로 1년 전보다 15% 증가다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "NXP 세미컨덕터스 실적 보도자료 (2026-10-27)",
+                  "publisher": "NXP 세미컨덕터스(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1413447/000141344726000057/nxp3q26exhibit991.htm",
+                  "date": "2026-10-27",
+                  "quote": "Total Revenue | $3,750 | $3,850 | $3,950 | $3,750 | $3,850 | $3,950 | \nQ-Q | -1% | 2% | 4% | -1% | 2% | 4% | \nY-Y | 12% | 15% | 18% | 12% | 15% | 18% |",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1e2",
+              "statement": "같은 전망에서 회사 기준(비GAAP) 영업이익률은 중간값 37.5% 로 제시됐다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "NXP 세미컨덕터스 실적 보도자료 (2026-10-27)",
+                  "publisher": "NXP 세미컨덕터스(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1413447/000141344726000057/nxp3q26exhibit991.htm",
+                  "date": "2026-10-27",
+                  "quote": "Operating Margin | 31.1% | 32.1% | 33.0% | 36.6% | 37.5% | 38.3% |",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "counter": [
+            {
+              "id": "d1c1",
+              "statement": "모바일 부문은 3분기 매출 4.11억 달러로 1년 전보다 4.4% 줄어, 네 개 최종 시장 가운데 하나는 아직 역성장이다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "NXP 세미컨덕터스 10-Q 경영진 설명",
+                  "publisher": "NXP 세미컨덕터스(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1413447/000141344726000059/nxpi-20260927.htm",
+                  "date": "2026-10-27",
+                  "quote": "Revenue in the Mobile end market was $411 million, a decrease of $19 million or 4.4% versus the year-ago quarter. The decrease was due to declines in processors, partially offset by growth in mixed-signal products.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1c2",
+              "statement": "유통 채널 재고가 11주로 1년 전 9주보다 늘어 있어, 수요가 꺾이면 출하가 재고 조정에 먼저 눌릴 수 있다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "NXP 세미컨덕터스 실적 보도자료 (2026-10-27)",
+                  "publisher": "NXP 세미컨덕터스(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1413447/000141344726000057/nxp3q26exhibit991.htm",
+                  "date": "2026-10-27",
+                  "quote": "Channel Inventory (weeks) | 11 | 11 | 9 | ",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "what": "데이터센터 인프라 — 전력·냉각·제어 네트워킹용 프로세서. 회사가 2026년 2분기부터 '추가 성장 엔진'으로 따로 떼어 말하기 시작한 축",
+          "kind": "industry",
+          "stage": "매출 발생 중",
+          "since": "2026-07",
+          "basis": [
+            {
+              "id": "d2b1",
+              "statement": "최고경영자는 2분기 실적 보도자료에서 데이터센터가 추가 성장 엔진으로 떠오르고 있다고 밝혔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "NXP 세미컨덕터스 실적 보도자료 (2026-07-28)",
+                  "publisher": "NXP 세미컨덕터스(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1413447/000141344726000044/nxp2q26exhibit991.htm",
+                  "date": "2026-07-28",
+                  "quote": "This performance reflects the strength of our company-specific growth drivers, particularly in Software-Defined Vehicles and Physical AI, with Data Center emerging as an additional growth engine.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d2b2",
+              "statement": "3분기에도 회사는 자동차·산업의 자체 성장 동력과 함께 데이터센터 인프라의 모멘텀이 이어졌다고 설명했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "NXP 세미컨덕터스 실적 보도자료 (2026-10-27)",
+                  "publisher": "NXP 세미컨덕터스(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1413447/000141344726000057/nxp3q26exhibit991.htm",
+                  "date": "2026-10-27",
+                  "quote": "Our performance was driven by accelerating contributions from our company-specific growth drivers in automotive and industrial as well as continued momentum in data center infrastructure.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "revenueImpact": [
+            {
+              "id": "d2r1",
+              "statement": "데이터센터가 들어가는 통신 인프라·기타 부문은 3분기 매출 5.03억 달러로 1년 전보다 53.8% 늘었고, 회사는 프로세서 성장이 주된 원인이라고 적었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "NXP 세미컨덕터스 10-Q 경영진 설명",
+                  "publisher": "NXP 세미컨덕터스(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1413447/000141344726000059/nxpi-20260927.htm",
+                  "date": "2026-10-27",
+                  "quote": "Revenue in the Communication Infrastructure & Other end market was $503 million, an increase of $176 million or 53.8% versus the year-ago quarter. The increase was predominantly due to growth in processors.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d2r2",
+              "statement": "같은 부문의 9개월 누적 매출은 13.35억 달러로 1년 전보다 38.8% 늘었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "NXP 세미컨덕터스 10-Q 경영진 설명",
+                  "publisher": "NXP 세미컨덕터스(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1413447/000141344726000059/nxpi-20260927.htm",
+                  "date": "2026-10-27",
+                  "quote": "Communication Infrastructure & Other | 503 | 327 | 53.8 | % | 1,335 | 962 | 38.8 | % | ",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "profitImpact": [],
+          "expectedGrowth": [
+            {
+              "id": "d2e1",
+              "statement": "신한투자증권은 데이터센터 매출이 2025년 2억 달러에서 2026년 5억 달러로 늘어난다고 전망했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "[NXP 세미컨덕터스 (NAS:NXPI)] 견조한 본업과 새로운 성장 스토리",
+                  "publisher": "신한투자증권",
+                  "url": "https://rreport.einfomax.co.kr/report/eqqqkkxiqqiiggcgcgxegck.pdf",
+                  "date": "2026-04-29",
+                  "quote": "데이터센터 매출도 25년 2억달러에서 26년 5억달러로 긍정적 전망. 중요도가 확대되고 있는 전력, 냉각, 제어 네트워킹 영역에서 데이터센터향 새로운 성장 동력 발견",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "counter": [
+            {
+              "id": "d2c1",
+              "statement": "회사는 관세와 수출 규제, 무역장벽 확대가 기존 공급망을 흔들 수 있다고 스스로 위험에 적어 두었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "NXP 세미컨덕터스 실적 보도자료 (2026-10-27)",
+                  "publisher": "NXP 세미컨덕터스(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1413447/000141344726000057/nxp3q26exhibit991.htm",
+                  "date": "2026-10-27",
+                  "quote": "recent changes in global trade policy including tariffs and related trade actions announced by the U.S., China and other countries, potential increase of barriers to international trade, including the imposition of new or increased tariffs, and resulting disruptions to our established supply chains; the impact of government actions and regulations, including as a result of executive orders, including restrictions on the export of products and technology",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "what": "Physical AI(현실 세계 AI) — 공장·로봇 같은 기기 안에서 바로 추론하는 엣지 AI 수요. 산업·IoT 부문이 받는 몫",
+          "kind": "industry",
+          "stage": "매출 발생 중",
+          "since": "2026-07",
+          "basis": [
+            {
+              "id": "d3b1",
+              "statement": "최고경영자는 AI 가 클라우드에서 차량·공장·로봇 같은 현실 세계로 옮겨 가고 있고 그 영역이 자사가 주도적 위치를 가진 시장이라고 밝혔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "NXP 세미컨덕터스 실적 보도자료 (2026-07-28)",
+                  "publisher": "NXP 세미컨덕터스(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1413447/000141344726000044/nxp2q26exhibit991.htm",
+                  "date": "2026-07-28",
+                  "quote": "Underlying these results, AI is moving from the cloud into the physical world— into vehicles, factories, and robots — and it lands directly in the markets where NXP has leadership positions.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "revenueImpact": [
+            {
+              "id": "d3r1",
+              "statement": "산업·IoT 부문 3분기 매출은 8.02억 달러로 1년 전보다 38.5% 늘었고, 회사는 프로세서와 믹스드시그널 제품의 강한 성장 때문이라고 설명했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "NXP 세미컨덕터스 10-Q 경영진 설명",
+                  "publisher": "NXP 세미컨덕터스(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1413447/000141344726000059/nxpi-20260927.htm",
+                  "date": "2026-10-27",
+                  "quote": "Revenue in the Industrial & IoT end market was $802 million, an increase of $223 million or 38.5% versus the year-ago quarter. The increase was due to strong growth in processors and mixed-signal products.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d3r2",
+              "statement": "9개월 누적으로도 산업·IoT 매출은 21.85억 달러로 1년 전보다 33.8% 늘었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "NXP 세미컨덕터스 10-Q 경영진 설명",
+                  "publisher": "NXP 세미컨덕터스(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1413447/000141344726000059/nxpi-20260927.htm",
+                  "date": "2026-10-27",
+                  "quote": "Industrial & IoT | 802 | 579 | 38.5 | % | 2,185 | 1,633 | 33.8 | % | ",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "profitImpact": [],
+          "expectedGrowth": [],
+          "counter": [
+            {
+              "id": "d3c1",
+              "statement": "회사는 새 기술·제품을 제대로 내놓는 능력 자체를 위험 요인으로 적어 두었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "NXP 세미컨덕터스 실적 보도자료 (2026-07-28)",
+                  "publisher": "NXP 세미컨덕터스(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1413447/000141344726000044/nxp2q26exhibit991.htm",
+                  "date": "2026-07-28",
+                  "quote": "our ability to successfully introduce new technologies and products; the demand for the goods into which our products are incorporated",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "growthLink": "코드 33 은 셋 다 '오르는 중'이 아니라고 나온다 — 매출 증가율은 12.2%→19.5%→19.3%, 순이익 증가율은 129%→72.4%→40.1%, 순이익률은 35.3%→21.9%→23.3% 다. 다만 1분기 숫자에는 MEMS 센서 사업을 팔아 생긴 6.27억 달러 차익이 섞여 있어, 이익 쪽 둔화는 사업이 꺾인 것이 아니라 비교 기준이 어긋난 결과다. 본업만 보면 총이익률이 56.3%→57.3%→57.8% 로 3분기 연속 올랐고 회사는 그 원인을 판매량 증가와 공장 가동률 상승이라고 적었으며, 매출 가속의 원인으로는 자동차·산업의 자체 성장 동력과 데이터센터 인프라를 지목했다.",
+      "quality": {
+        "newProduct": [
+          {
+            "id": "q1a",
+            "statement": "BMW 그룹이 NXP 의 Trimension 초광대역(UWB) 측위·레이더 제품을 전 차종에 적용하기로 했고 2026년 일부 차종부터 시작한다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "NXP 세미컨덕터스 실적 보도자료 (2026-10-27)",
+                "publisher": "NXP 세미컨덕터스(SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1413447/000141344726000057/nxp3q26exhibit991.htm",
+                "date": "2026-10-27",
+                "quote": "On August 4, 2026, NXP announced that its Trimension™ Ultra-Wideband (UWB) ranging and radar solutions will be deployed by the BMW Group across its fleet, starting with selected 2026 vehicle programs;",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "marketShare": [
+          {
+            "id": "q2a",
+            "statement": "회사는 AI 가 차량·공장·로봇으로 옮겨 가는 흐름이 자사가 주도적 위치를 가진 시장에 그대로 떨어진다고 주장하지만, 점유율 수치는 공시에 없다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "NXP 세미컨덕터스 실적 보도자료 (2026-07-28)",
+                "publisher": "NXP 세미컨덕터스(SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1413447/000141344726000044/nxp2q26exhibit991.htm",
+                "date": "2026-07-28",
+                "quote": "Underlying these results, AI is moving from the cloud into the physical world— into vehicles, factories, and robots — and it lands directly in the markets where NXP has leadership positions.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "marketStructure": [
+          {
+            "id": "q3a",
+            "statement": "생산능력을 미리 잡아 두려고 합작 파운드리 VSMC 에 9개월 동안 3.45억 달러를 선지급했을 만큼 자본이 많이 드는 구조다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "NXP 세미컨덕터스 10-Q 경영진 설명",
+                "publisher": "NXP 세미컨덕터스(SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1413447/000141344726000059/nxpi-20260927.htm",
+                "date": "2026-10-27",
+                "quote": "- Increase in other non-current assets of $327 million due to payments to secure production supply (driven primarily by payments of $345 million to support the long-term capacity infrastructure of VSMC),",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "salesMargin": [
+          {
+            "id": "q4a",
+            "statement": "회사는 말레이시아 조립·테스트 공장 증설에 착공했고, 합작사 VSMC 는 싱가포르 첫 300mm 공장을 열었다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "NXP 세미컨덕터스 실적 보도자료 (2026-10-27)",
+                "publisher": "NXP 세미컨덕터스(SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1413447/000141344726000057/nxp3q26exhibit991.htm",
+                "date": "2026-10-27",
+                "quote": "On August 12, 2026, NXP broke ground on its assembly and test site expansion in Malaysia; \nOn September 28, 2026, VSMC, the joint venture between Vanguard International Semiconductor Corporation (VIS) and NXP Semiconductors N.V., marked the grand opening of its first 300mm fab in Singapore; and",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "q4b",
+            "statement": "그 증설 자금으로 유럽투자은행과 2.5억 달러 한도의 대출 약정을 맺었고 3분기 말까지는 아직 꺼내 쓰지 않았다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "NXP 세미컨덕터스 10-Q 경영진 설명",
+                "publisher": "NXP 세미컨덕터스(SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1413447/000141344726000059/nxpi-20260927.htm",
+                "date": "2026-10-27",
+                "quote": "On September 1, 2026, NXP B.V. entered into a facility agreement with the European Investment Bank, which provides for a $250 million unsecured senior loan facility (2026 EIB Facility A). The proceeds from borrowings are expected to be used to finance the design and implementation of an expansion of our semiconductor assembly and test facility in Kuala Lumpur, Malaysia. The 2026 EIB Facility A was undrawn as of September 27, 2026 and is subject to a commitment fee of 0.10% per annum on the available facility beginning six months after the agreement date.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "costProductivity": [
+          {
+            "id": "q5a",
+            "statement": "영업비용이 매출의 25.3% 로 1년 전 28.1% 보다 낮아져, 매출이 늘어난 만큼이 이익률로 남았다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "NXP 세미컨덕터스 10-Q 경영진 설명",
+                "publisher": "NXP 세미컨덕터스(SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1413447/000141344726000059/nxpi-20260927.htm",
+                "date": "2026-10-27",
+                "quote": "Operating expenses for the three months ended September 27, 2026, totaled $958 million, or 25.3% of revenue, compared to $892 million, or 28.1% of revenue for the three months ended September 28, 2025.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "q5b",
+            "statement": "인수로 늘어난 인건비는 비용 절감 활동과 MEMS 센서 사업 매각으로 상당 부분 상쇄됐다고 회사가 밝혔다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "NXP 세미컨덕터스 10-Q 경영진 설명",
+                "publisher": "NXP 세미컨덕터스(SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1413447/000141344726000059/nxpi-20260927.htm",
+                "date": "2026-10-27",
+                "quote": "+ A net increase in personnel-related costs primarily associated with our completed acquisitions, partially offset by related cost-reduction initiatives and the sale of our MEMS Sensors business ($6 million)",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ]
+      },
+      "narrative": "NXP 의 성장은 자동차가 '소프트웨어 중심 차량'으로 바뀌면서 차 한 대에 들어가는 반도체가 늘어나는 흐름에서 나온다. 3분기 매출은 1년 전보다 19.3% 늘었고, 회사는 그 원인을 자동차·산업의 자체 성장 동력과 데이터센터 인프라의 모멘텀이라고 적었다. 부문별로는 자동차 20.70억 달러(1년 전보다 12.7% 증가), 산업·IoT 8.02억 달러(38.5% 증가), 통신 인프라·기타 5.03억 달러(53.8% 증가)였고, 세 부문 모두 증가 원인이 프로세서·믹스드시그널 제품으로 같다. 이익 쪽에서는 총이익률이 56.3% 에서 57.8% 로 올랐는데 회사는 판매량 증가와 공장 가동률 상승을 이유로 들었다. 영업비용이 매출의 28.1% 에서 25.3% 로 낮아져, 늘어난 매출이 그대로 이익률로 남는 구조가 확인된다. 회사가 내놓은 4분기 전망(가이던스)은 매출 중간값 38.5억 달러로 1년 전보다 15% 증가, 회사 기준(비GAAP) 영업이익률 중간값 37.5% 다. 데이터센터는 아직 초기 축으로, 신한투자증권은 이 매출이 2025년 2억 달러에서 2026년 5억 달러로 늘어난다고 봤다. 꺾일 수 있는 지점은 세 가지다 — 모바일 부문이 4.11억 달러로 1년 전보다 4.4% 줄어 여전히 역성장이고, 유통 채널 재고가 11주로 1년 전 9주보다 늘어 있으며, 관세·수출 규제는 회사가 스스로 위험으로 적어 둔 항목이다. BMW 그룹의 Trimension 초광대역 전 차종 적용은 2026년 일부 차종부터 시작하는 일정이라, 매출로 드러나는 것은 아직 앞의 이야기다.",
+      "watch": [
+        "4분기 실제 매출이 회사 전망 중간값 38.5억 달러(1년 전보다 15% 증가)에 닿는지, 자동차 부문 성장률이 12.7% 위로 올라가는지",
+        "통신 인프라·기타 부문이 5.03억 달러에서 더 늘어나는지 — 데이터센터가 일시 수주가 아니라 이어지는 매출인지 가르는 지점",
+        "유통 채널 재고가 11주에서 더 늘어나는지 — 늘어나면 출하가 실제 수요보다 앞서 나간다는 신호",
+        "모바일 부문이 역성장(1년 전보다 4.4% 감소)에서 벗어나는지, 총이익률이 57.8% 위로 더 오르는지"
+      ],
+      "sourceGap": "3분기 실적 발표 콜 원고를 찾지 못했고, 신한투자증권 리포트는 원문 PDF 를 이 환경에서 열 수 없어 요약 본문만 봤다 — 부문별 이익률과 데이터센터 제품별 매출은 공시에 공개되지 않는다.",
+      "factcheck": {
+        "verdict": "pass",
+        "removed": [],
+        "reasons": []
+      },
+      "status": "done",
+      "v": 2,
+      "researchedOn": "2026-12-04",
+      "asOf": "2026-10-27",
+      "why": "신규",
+      "docs": [
+        {
+          "label": "실적 보도자료 (2026-10-27)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1413447/000141344726000057/nxp3q26exhibit991.htm",
+          "filingDate": "2026-10-27"
+        },
+        {
+          "label": "실적 보도자료 (2026-07-28)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1413447/000141344726000044/nxp2q26exhibit991.htm",
+          "filingDate": "2026-07-28"
+        },
+        {
+          "label": "10-Q 경영진 설명 (2026-10-27)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1413447/000141344726000059/nxpi-20260927.htm",
+          "filingDate": "2026-10-27"
+        }
+      ],
+      "code33": {
+        "rows": [
+          {
+            "periodEnd": "2026-09-27",
+            "revenueYoy": 19.3,
+            "netIncomeYoy": 40.1,
+            "netMargin": 23.3
+          },
+          {
+            "periodEnd": "2026-06-28",
+            "revenueYoy": 19.5,
+            "netIncomeYoy": 72.4,
+            "netMargin": 21.9
+          },
+          {
+            "periodEnd": "2026-03-29",
+            "revenueYoy": 12.2,
+            "netIncomeYoy": 129,
+            "netMargin": 35.3
+          }
+        ],
+        "rising": {
+          "revenue": false,
+          "netIncome": false,
+          "netMargin": false
+        },
+        "all": false
+      },
+      "quarters": [
+        {
+          "periodEnd": "2026-09-27",
+          "revenue": 3786000000,
+          "netIncome": 884000000,
+          "yoy": {
+            "revenue": 19.3,
+            "profit": 37.5,
+            "netIncome": 40.1,
+            "priorEnd": "2025-09-28"
+          }
+        },
+        {
+          "periodEnd": "2026-06-28",
+          "revenue": 3496000000,
+          "netIncome": 767000000,
+          "yoy": {
+            "revenue": 19.5,
+            "profit": 55.9,
+            "netIncome": 72.4,
+            "priorEnd": "2025-06-29"
+          }
+        },
+        {
+          "periodEnd": "2026-03-29",
+          "revenue": 3181000000,
+          "netIncome": 1122000000,
+          "yoy": {
+            "revenue": 12.2,
+            "profit": 108.2,
+            "netIncome": 129,
+            "priorEnd": "2025-03-30"
+          }
+        },
+        {
+          "periodEnd": "2025-12-31",
+          "revenue": 3335000000,
+          "netIncome": 455000000,
+          "yoy": {
+            "revenue": 7.2,
+            "profit": 10.2,
+            "netIncome": -8.1,
+            "priorEnd": "2024-12-31"
+          }
+        }
+      ],
+      "consensus": {
+        "saleCy": 16.75,
+        "saleNy": 12.14,
+        "epsCy": 28.7,
+        "epsNy": 20.77
+      }
+    },
+    "FFIV": {
+      "ticker": "FFIV",
+      "headline": "AI 보안·데이터 전달 수주가 1억 달러를 넘고, 시스템 장비 교체 수요가 지금의 매출 가속을 만든다",
+      "nVerdict": "충족",
+      "drivers": [
+        {
+          "what": "AI 전용 용도 제품군 — AI 데이터 전달·AI 런타임 보안·AI 팩토리 부하분산, 그리고 2026년 3월 출시한 AI 기반 WAF(웹 애플리케이션 방화벽)",
+          "kind": "product",
+          "stage": "매출 발생 중",
+          "since": "2026-03",
+          "basis": [
+            {
+              "id": "d1b1",
+              "statement": "회사는 2026년 3월 AI 기반 WAF(웹 애플리케이션 방화벽)를 출시해 6개월이 안 되는 사이 300곳 넘는 고객이 쓰고 있고, 그중 75% 넘는 곳이 실제 차단 모드로 돌린다고 밝혔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "F5 2026 회계연도 4분기 실적 발표 콜 원고",
+                  "publisher": "The Motley Fool",
+                  "url": "https://www.fool.com/earnings/call-transcripts/2026/10/27/f5-ffiv-q4-2026-earnings-call-transcript/",
+                  "date": "2026-10-27",
+                  "quote": "In less than 6 months since launching in March, we ended Q4 with 300+ customers deploying our AI-powered WAF capabilities. And more than 75% of these deployments are operating in blocking mode.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1b2",
+              "statement": "회사가 말하는 AI 용도는 AI 데이터 전달이 가장 크고 그다음이 AI 보안과 AI 팩토리 부하분산이다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "F5, AI 수주 1억 달러 — 갱신과 소프트웨어 성장을 동력으로 지목",
+                  "publisher": "SaaSrise",
+                  "url": "https://www.saasrise.com/news/f5-posts-100m-ai-bookings-cites-renewals-and-software-growth-as-drivers-352ed260-0fbe-4cbc-878a-d7551e574901",
+                  "date": "2026-11-22",
+                  "quote": "AI data delivery was the largest AI use case, followed by AI security and AI factory load‑balancing.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1b3",
+              "statement": "CEO 는 AI 가 기업 보안의 규칙을 다시 쓰고 API 와 AI 에이전트로 공격 면이 넓어지는 국면에 회사를 맞추고 있다고 설명했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "F5 4분기 실적 보도자료 (2026-10-27)",
+                  "publisher": "F5, Inc. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1048695/000104869526000074/ex991-q426earningsreleasef.htm",
+                  "date": "2026-10-27",
+                  "quote": "“Frontier AI is rewriting the rules of enterprise security, accelerating vulnerability discovery to machine speed, expanding the attack surface through APIs and AI agents, and collapsing the time available to respond. F5 is focused on ensuring our customers can meet this moment, using AI to identify risk earlier, and enforcing consistent protection at runtime across every environment,” continued Locoh-Donou.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "revenueImpact": [
+            {
+              "id": "d1r1",
+              "statement": "2026 회계연도 AI 용도 직접 수주는 1억 달러를 넘었고 1년 전보다 약 300% 늘었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "F5 2026 회계연도 4분기 실적 발표 콜 원고",
+                  "publisher": "The Motley Fool",
+                  "url": "https://www.fool.com/earnings/call-transcripts/2026/10/27/f5-ffiv-q4-2026-earnings-call-transcript/",
+                  "date": "2026-10-27",
+                  "quote": "Direct AI use case bookings for the year more than doubled from the first half to well over $100 million in FY 2026. This is up nearly 300% year-over-year",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1r2",
+              "statement": "AI 용도를 쓰는 활성 고객 수는 1년 전의 4배인 200곳 이상으로 늘었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "F5 2026 회계연도 4분기 실적 발표 콜 원고",
+                  "publisher": "The Motley Fool",
+                  "url": "https://www.fool.com/earnings/call-transcripts/2026/10/27/f5-ffiv-q4-2026-earnings-call-transcript/",
+                  "date": "2026-10-27",
+                  "quote": "our active DirectAI use case customer count grew 4x to 200+.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1r3",
+              "statement": "4분기에만 고객들이 29.2테라비트의 AI 데이터 전달 용량을 깔았고, 1년 전보다 약 250% 늘었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "F5 2026 회계연도 4분기 실적 발표 콜 원고",
+                  "publisher": "The Motley Fool",
+                  "url": "https://www.fool.com/earnings/call-transcripts/2026/10/27/f5-ffiv-q4-2026-earnings-call-transcript/",
+                  "date": "2026-10-27",
+                  "quote": "Customers deployed 29.2 Tb of F5 powered AI data delivery capacity in Q4 alone. This is up nearly 250% year-over-year.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "profitImpact": [
+            {
+              "id": "d1p1",
+              "statement": "회사는 AI 보안을 파는 전담 영업 인력을 2027년에 두 배로 늘린다고 밝혔다 — 매출보다 비용이 먼저 늘어나는 구간이다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "F5 2026 회계연도 4분기 실적 발표 콜 원고",
+                  "publisher": "The Motley Fool",
+                  "url": "https://www.fool.com/earnings/call-transcripts/2026/10/27/f5-ffiv-q4-2026-earnings-call-transcript/",
+                  "date": "2026-10-27",
+                  "quote": "We will be doubling our head. The specialist seller headcount that we have will be doubling in 2027.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1p2",
+              "statement": "연구개발비는 2026 회계연도에 8,160만 달러(15.1%) 늘었고, 그중 연구개발 조직을 받치는 기술 비용이 3,160만 달러 늘었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "F5 10-K 경영진 설명 (2026-11-17)",
+                  "publisher": "F5, Inc. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1048695/000104869526000077/ffiv-20260930.htm",
+                  "date": "2026-11-17",
+                  "quote": "Research and development expense increased $81.6 million, or 15.1% in fiscal year 2026 from the prior year. The increase in research and development expense for fiscal year 2026 was primarily due to an increase of $34.6 million in personnel costs. In addition, technology costs to support the research and development organization increased $31.6 million in fiscal year 2026 from the prior year.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "expectedGrowth": [
+            {
+              "id": "d1e1",
+              "statement": "회사 가이던스(회사가 내놓은 전망)는 2027 회계연도 매출 8~9% 증가, 비GAAP(일회성을 뺀 회사 기준) 주당순이익 18.00~18.30달러다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "F5 4분기 실적 보도자료 (2026-10-27)",
+                  "publisher": "F5, Inc. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1048695/000104869526000074/ex991-q426earningsreleasef.htm",
+                  "date": "2026-10-27",
+                  "quote": "F5 updated its outlook for its fiscal year 2027, guiding for revenue growth of 8% to 9%. The Company expects fiscal year 2027 non-GAAP earnings per share in a range of $18.00 to $18.30.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1e2",
+              "statement": "회사는 2027 회계연도에 소프트웨어가 두 자릿수 성장을 낼 것으로 본다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "F5 2026 회계연도 4분기 실적 발표 콜 원고",
+                  "publisher": "The Motley Fool",
+                  "url": "https://www.fool.com/earnings/call-transcripts/2026/10/27/f5-ffiv-q4-2026-earnings-call-transcript/",
+                  "date": "2026-10-27",
+                  "quote": "We expect to deliver solid double digit software growth for the year.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "counter": [
+            {
+              "id": "d1c1",
+              "statement": "회사는 2027 회계연도 비GAAP 매출총이익률 전망을 80.5~82.5% 로 제시했는데, 이는 2026 회계연도 실적 84.0% 보다 낮다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "F5 2026 회계연도 4분기 실적 발표 콜 원고",
+                  "publisher": "The Motley Fool",
+                  "url": "https://www.fool.com/earnings/call-transcripts/2026/10/27/f5-ffiv-q4-2026-earnings-call-transcript/",
+                  "date": "2026-10-27",
+                  "quote": "we expect FY 2027 non GAAP gross margin in a range of 80.5% to 82.5%, reflecting the higher component costs we have discussed previously",
+                  "verified": "ok",
+                  "httpStatus": 200
+                },
+                {
+                  "title": "F5 4분기 실적 보도자료 (2026-10-27)",
+                  "publisher": "F5, Inc. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1048695/000104869526000074/ex991-q426earningsreleasef.htm",
+                  "date": "2026-10-27",
+                  "quote": "Non-GAAP gross profit for fiscal year 2026 was $2,868 million, representing non-GAAP gross margin of 84.0%. This compares with non-GAAP gross profit of $2,582 million in the year-ago period, which represented non-GAAP gross margin of 83.6%.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1c2",
+              "statement": "이익률 하향의 이유로 회사가 든 것은 메모리·스토리지 부품 가격 부담이다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "F5 2026 회계연도 4분기 실적 발표 콜 원고",
+                  "publisher": "The Motley Fool",
+                  "url": "https://www.fool.com/earnings/call-transcripts/2026/10/27/f5-ffiv-q4-2026-earnings-call-transcript/",
+                  "date": "2026-10-27",
+                  "quote": "reflecting headwinds from memory and storage component pricing.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "what": "BIG-IP 시스템(하드웨어 어플라이언스) 교체 수요 — 하이브리드 멀티클라우드와 AI 인프라 확산이 부른 장비 교체 주기",
+          "kind": "industry",
+          "stage": "이익 기여 중",
+          "since": "2025",
+          "basis": [
+            {
+              "id": "d2b1",
+              "statement": "회사는 4분기에 제품 매출이 23% 늘어 총매출 13% 성장을 끌었고, 두 자릿수 제품 매출 성장이 이어지는 것은 고객이 하이브리드 멀티클라우드 복잡성과 AI 환경을 다루는 과정에서 회사 역할이 커진 결과라고 밝혔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "F5 4분기 실적 보도자료 (2026-10-27)",
+                  "publisher": "F5, Inc. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1048695/000104869526000074/ex991-q426earningsreleasef.htm",
+                  "date": "2026-10-27",
+                  "quote": "“Q4 closed out an exceptional fiscal year. In the quarter, we delivered 23% product revenue growth driving 13% total revenue growth year over year. Nine consecutive quarters of double-digit product revenue growth reflect F5's expanding strategic role as our customers navigate hybrid multicloud complexity, an intensifying threat landscape, and a rapidly evolving AI-driven world,” said François Locoh-Donou, F5’s Chairman, President and CEO.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d2b2",
+              "statement": "한 분기 앞선 3분기에도 제품 매출 19% 증가가 총매출 11% 성장을 끌었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "F5 3분기 실적 보도자료 (2026-07-27)",
+                  "publisher": "F5, Inc. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1048695/000104869526000063/ex991-q326earningsreleasef.htm",
+                  "date": "2026-07-27",
+                  "quote": "“Q3 was another outstanding quarter with 19% product revenue growth driving 11% total revenue growth year over year,” said François Locoh-Donou, F5’s Chairman, President, and CEO.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "revenueImpact": [
+            {
+              "id": "d2r1",
+              "statement": "4분기 시스템 매출은 2.39억 달러로 1년 전보다 29% 늘었고, 같은 기간 소프트웨어 매출 2.71억 달러는 19% 늘었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "F5 4분기 실적 보도자료 (2026-10-27)",
+                  "publisher": "F5, Inc. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1048695/000104869526000074/ex991-q426earningsreleasef.htm",
+                  "date": "2026-10-27",
+                  "quote": "Fourth quarter fiscal year 2026 revenue totaled $917 million, representing 13% growth compared with $810 million in the fourth quarter of fiscal year 2025. Product revenue totaled $510 million, compared with $414 million in the year-ago period. Systems revenue of $239 million grew 29% from the year-ago period while software revenue of $271 million grew 19%. Services revenue of $408 million grew 3% from the year-ago period.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d2r2",
+              "statement": "2026 회계연도 시스템 매출은 9억 2,300만 달러로 1년 전보다 31% 늘었고, 서비스 매출은 3% 증가에 그쳤다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "F5 4분기 실적 보도자료 (2026-10-27)",
+                  "publisher": "F5, Inc. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1048695/000104869526000074/ex991-q426earningsreleasef.htm",
+                  "date": "2026-10-27",
+                  "quote": "Fiscal year 2026 revenue totaled $3,417 million, representing 11% growth compared with $3,088 million in fiscal year 2025. Product revenue totaled $1,793 million, representing 19% growth compared with $1,509 million in the year-ago period. Systems revenue of $923 million grew 31% from the year-ago period while software revenue of $870 million grew 8%. Services revenue of $1,623 million grew 3% from the year-ago period.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d2r3",
+              "statement": "제품 매출 안에서 시스템이 차지하는 비중은 46.8% 에서 51.5% 로 올라갔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "F5 10-K 경영진 설명 (2026-11-17)",
+                  "publisher": "F5, Inc. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1048695/000104869526000077/ffiv-20260930.htm",
+                  "date": "2026-11-17",
+                  "quote": "Percentage of net product revenues | Systems revenue | 51.5 | % | 46.8 | % | 42.2 | % |",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d2r4",
+              "statement": "제품 매출 증가분 2.848억 달러 가운데 시스템이 2.176억 달러, 소프트웨어가 0.672억 달러였다고 회사가 설명했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "F5 10-K 경영진 설명 (2026-11-17)",
+                  "publisher": "F5, Inc. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1048695/000104869526000077/ffiv-20260930.htm",
+                  "date": "2026-11-17",
+                  "quote": "Net Product Revenues. Net product revenues increased 18.9% in fiscal year 2026 from fiscal year 2025. The increase of $284.8 million in net product revenues for fiscal year 2026 was due to an increase in revenues associated with systems and software of $217.6 million and $67.2 million, respectively.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "profitImpact": [
+            {
+              "id": "d2p1",
+              "statement": "장비 비중이 커졌는데도 2026 회계연도 매출총이익률은 81.9% 로 전년 81.4% 에서 올랐다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "F5 10-K 경영진 설명 (2026-11-17)",
+                  "publisher": "F5, Inc. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1048695/000104869526000077/ffiv-20260930.htm",
+                  "date": "2026-11-17",
+                  "quote": "Gross margin | 81.9 | % | 81.4 | % | 80.2 | % |",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d2p2",
+              "statement": "장비 출하가 늘면서 유지보수 계약이 따라 늘어 선수수익(아직 매출로 잡지 않은 계약 대금)도 증가했다고 회사가 설명했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "F5 10-K 경영진 설명 (2026-11-17)",
+                  "publisher": "F5, Inc. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1048695/000104869526000077/ffiv-20260930.htm",
+                  "date": "2026-11-17",
+                  "quote": "Deferred revenues continued to increase in fiscal 2026 due to an increase in maintenance contracts related to strong systems shipments, in addition to an increase in deferred revenues associated with our subscription offerings.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "expectedGrowth": [
+            {
+              "id": "d2e1",
+              "statement": "회사는 2027 회계연도에 제품 매출이 두 자릿수, 소프트웨어가 두 자릿수, 시스템은 한 자릿수 후반으로 성장할 것으로 안내했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "F5 2026 회계연도 4분기 실적 요약",
+                  "publisher": "Quartr",
+                  "url": "https://quartr.com/events/f5-inc-ffiv-q4-2026_oz3aY169",
+                  "date": "2026-10-27",
+                  "quote": "FY27 product revenue is expected to grow at a double-digit rate; software growth is guided to double digits, systems to upper-single digits.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "counter": [
+            {
+              "id": "d2c1",
+              "statement": "시스템 매출 증가의 원인으로 회사는 고객 수요 증가와 함께 시스템 제품 가격 인상을 같이 들었다 — 새 수요만으로 설명되지 않는다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "F5 10-K 경영진 설명 (2026-11-17)",
+                  "publisher": "F5, Inc. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1048695/000104869526000077/ffiv-20260930.htm",
+                  "date": "2026-11-17",
+                  "quote": "Total systems revenue increased 30.8% in fiscal year 2026 from 2025 primarily due to increases in customer demand and pricing increases on system offerings.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d2c2",
+              "statement": "교체 수요는 2027 회계연도 상반기에 더 강하다는 게 회사 설명이어서, 뒤로 갈수록 증가율이 낮아지는 구조다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "F5 2026 회계연도 4분기 실적 요약",
+                  "publisher": "Quartr",
+                  "url": "https://quartr.com/events/f5-inc-ffiv-q4-2026_oz3aY169",
+                  "date": "2026-10-27",
+                  "quote": "Systems growth is expected to be stronger in H1 as refresh demand supports results.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d2c3",
+              "statement": "2025년 10월 공개한 사이버 사고로 BIG-IP 소스코드 일부와 미공개 취약점 정보가 빠져나갔고, 대응 비용 2,800만 달러가 2026 회계연도에 들었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "F5 10-K 경영진 설명 (2026-11-17)",
+                  "publisher": "F5, Inc. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1048695/000104869526000077/ffiv-20260930.htm",
+                  "date": "2026-11-17",
+                  "quote": "On October 15, 2025, we disclosed information about a Cyber Incident in which a highly sophisticated nation-state threat actor had gained unauthorized long-term, persistent access to certain Company systems, and exfiltrated a limited number of certain files, some of which contained certain portions of our BIG-IP source code and information about undisclosed vulnerabilities that our engineering teams were working on in BIG-IP. … To date, this incident has not had a material impact on our operations or financial condition. We have incurred $28.0 million of additional professional services and other expenses associated with incident response during fiscal year 2026.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "what": "소프트웨어 구독·Distributed Cloud 로의 전환 — 갱신과 신규 구독이 소프트웨어 매출을 다시 끌어올리는 중",
+          "kind": "service",
+          "stage": "매출 발생 중",
+          "since": "",
+          "basis": [
+            {
+              "id": "d3b1",
+              "statement": "소프트웨어 매출 증가의 원인은 구독 제품의 갱신과 신규 구매라고 회사가 직접 적었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "F5 10-K 경영진 설명 (2026-11-17)",
+                  "publisher": "F5, Inc. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1048695/000104869526000077/ffiv-20260930.htm",
+                  "date": "2026-11-17",
+                  "quote": "Total software revenue was $870.3 million, $803.1 million, and $735.5 million for fiscal years 2026, 2025, and 2024, respectively. Total software revenue increased by 8.4% in fiscal year 2026 from 2025 primarily due to increases in renewals and initial purchases of subscription offerings.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "revenueImpact": [
+            {
+              "id": "d3r1",
+              "statement": "구독 소프트웨어 매출은 5억 7,799만 달러로 전년 5억 758만 달러에서 늘었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "F5 10-K 경영진 설명 (2026-11-17)",
+                  "publisher": "F5, Inc. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1048695/000104869526000077/ffiv-20260930.htm",
+                  "date": "2026-11-17",
+                  "quote": "Software revenue | Subscription | 577,992 | 507,585 | 430,474 | SaaS and managed services | 181,707 | 175,641 | 193,201 | Perpetual licenses | 110,559 | 119,863 | 111,802 |",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d3r2",
+              "statement": "SaaS 기준 ARR(연간 반복 매출)은 1년 전보다 14% 늘었다고 회사 설명이 전해졌다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "F5, AI 수주 1억 달러 — 갱신과 소프트웨어 성장을 동력으로 지목",
+                  "publisher": "SaaSrise",
+                  "url": "https://www.saasrise.com/news/f5-posts-100m-ai-bookings-cites-renewals-and-software-growth-as-drivers-352ed260-0fbe-4cbc-878a-d7551e574901",
+                  "date": "2026-11-22",
+                  "quote": "SaaS ARR grew 14% YoY; F5 now expects double‑digit software growth in fiscal 2027.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "profitImpact": [],
+          "expectedGrowth": [
+            {
+              "id": "d3e1",
+              "statement": "회사는 2027 회계연도 소프트웨어 성장률을 두 자릿수로 안내했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "F5 2026 회계연도 4분기 실적 요약",
+                  "publisher": "Quartr",
+                  "url": "https://quartr.com/events/f5-inc-ffiv-q4-2026_oz3aY169",
+                  "date": "2026-10-27",
+                  "quote": "FY27 product revenue is expected to grow at a double-digit rate; software growth is guided to double digits, systems to upper-single digits.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "counter": [
+            {
+              "id": "d3c1",
+              "statement": "SaaS·관리형 서비스와 영구 라이선스는 제자리 또는 뒷걸음이어서 소프트웨어 성장은 구독 한 갈래에 쏠려 있다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "F5 10-K 경영진 설명 (2026-11-17)",
+                  "publisher": "F5, Inc. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1048695/000104869526000077/ffiv-20260930.htm",
+                  "date": "2026-11-17",
+                  "quote": "SaaS and managed services | 181,707 | 175,641 | 193,201 | Perpetual licenses | 110,559 | 119,863 | 111,802 |",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "growthLink": "코드 33 을 보면 매출 증가율은 11.0% → 10.9% → 13.3% 로 마지막 분기에 가속했지만, 순이익은 1년 전보다 2.3% 줄고 순이익률은 24.1% 에서 20.3% 로 내려갔다. 매출 가속을 만든 쪽은 회사가 밝힌 4분기 제품 매출 23% 증가이고, 그 안에서 시스템 장비가 29% 늘어 가장 크게 기여했다. 이익이 따라오지 못한 원인도 회사가 공시에 적어 뒀다 — 판매·마케팅비 13.5% 증가와 연구개발비 15.1% 증가, 그리고 사이버 사고 대응비 2,800만 달러처럼 매출을 늘리려고 먼저 쓴 비용과 일회성 부담이다.",
+      "quality": {
+        "newProduct": [
+          {
+            "id": "q1a",
+            "statement": "2026년 3월 출시한 AI 기반 WAF(웹 애플리케이션 방화벽)가 6개월이 안 되는 사이 300곳 넘는 고객에 깔렸고, 그중 75% 넘는 곳이 시험이 아니라 실제 차단 모드로 쓴다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "F5 2026 회계연도 4분기 실적 발표 콜 원고",
+                "publisher": "The Motley Fool",
+                "url": "https://www.fool.com/earnings/call-transcripts/2026/10/27/f5-ffiv-q4-2026-earnings-call-transcript/",
+                "date": "2026-10-27",
+                "quote": "In less than 6 months since launching in March, we ended Q4 with 300+ customers deploying our AI-powered WAF capabilities. And more than 75% of these deployments are operating in blocking mode.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "marketShare": [
+          {
+            "id": "q2a",
+            "statement": "Distributed Cloud 고객은 1,800곳에 이르고 그중 23% 가 신규 고객이라고 전해졌다 — 점유율 수치 자체는 공시에 없다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "F5, AI 수주 1억 달러 — 갱신과 소프트웨어 성장을 동력으로 지목",
+                "publisher": "SaaSrise",
+                "url": "https://www.saasrise.com/news/f5-posts-100m-ai-bookings-cites-renewals-and-software-growth-as-drivers-352ed260-0fbe-4cbc-878a-d7551e574901",
+                "date": "2026-11-22",
+                "quote": "Distributed Cloud reached 1,800 customers; 23% are new, and 18% use Advanced WAF.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "marketStructure": [
+          {
+            "id": "q3a",
+            "statement": "회사는 가격 압력, 업계 통합, 신규 경쟁자의 시장 진입을 위험으로 적었다 — 소수 기업이 지배하는 구조라는 근거는 공시에서 찾지 못했다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "F5 4분기 실적 보도자료 (2026-10-27)",
+                "publisher": "F5, Inc. (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1048695/000104869526000074/ex991-q426earningsreleasef.htm",
+                "date": "2026-10-27",
+                "quote": "competitive factors, including but not limited to pricing pressures, industry consolidation, entry of new competitors into F5’s markets, and new product and marketing initiatives by our competitors; increased sales discounts;",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "q3b",
+            "statement": "매출은 총판 몇 곳에 쏠려 있다 — 2026 회계연도에 총판 한 곳이 전체 매출의 16.7%, 다른 두 곳이 13.6% 와 11.9% 를 차지했다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "F5 10-K 경영진 설명 (2026-11-17)",
+                "publisher": "F5, Inc. (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1048695/000104869526000077/ffiv-20260930.htm",
+                "date": "2026-11-17",
+                "quote": "The following distributor customers accounted for more than 10% of total net revenue: Customer A | 16.7 | % | 15.8 | % | 16.3 | % | Customer B | 13.6 | 17.5 | 15.9 | Customer E | 11.9 | — | — |",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "salesMargin": [
+          {
+            "id": "q4a",
+            "statement": "판매·마케팅비를 1억 1,600만 달러(13.5%) 늘리고 영업·마케팅 인원을 2,346명으로 확대했다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "F5 10-K 경영진 설명 (2026-11-17)",
+                "publisher": "F5, Inc. (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1048695/000104869526000077/ffiv-20260930.htm",
+                "date": "2026-11-17",
+                "quote": "Sales and marketing expense increased $116.0 million, or 13.5% in fiscal year 2026 from the prior year. The increase in sales and marketing expense for fiscal year 2026 was primarily due to an increase of $89.0 million in personnel costs. Sales and marketing headcount at the end of fiscal year 2026 increased to 2,346 from 2,186 at the end of fiscal year 2025.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "q4b",
+            "statement": "마진 쪽으로는 시스템 제품 가격을 올렸고, 회사는 이것을 수요 증가와 함께 시스템 매출 증가의 원인으로 들었다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "F5 10-K 경영진 설명 (2026-11-17)",
+                "publisher": "F5, Inc. (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1048695/000104869526000077/ffiv-20260930.htm",
+                "date": "2026-11-17",
+                "quote": "Total systems revenue increased 30.8% in fiscal year 2026 from 2025 primarily due to increases in customer demand and pricing increases on system offerings.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "costProductivity": [
+          {
+            "id": "q5a",
+            "statement": "2026 회계연도 4분기에 인력 감축 구조조정으로 740만 달러를 계상했고, 목적은 운영 최적화와 효율 제고라고 적었다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "F5 10-K 경영진 설명 (2026-11-17)",
+                "publisher": "F5, Inc. (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1048695/000104869526000077/ffiv-20260930.htm",
+                "date": "2026-11-17",
+                "quote": "In the fourth quarter of 2026, the first and fourth fiscal quarters of 2025, and the first fiscal quarter of 2024, we completed restructuring plans to better align strategic and financial objectives, optimize operations, and drive efficiencies for long-term growth and profitability. As a result of the fourth quarter of fiscal 2026 restructuring initiative, we recorded charges of $7.4 million related to reductions in workforce that are reflected in our results for fiscal 2026.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "q5b",
+            "statement": "공급 능력을 미리 확보하려고 재고 매입에 1억 6,030만 달러를 썼다 — 비용 절감이 아니라 납품 능력에 먼저 돈을 넣는 쪽이다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "F5 10-K 경영진 설명 (2026-11-17)",
+                "publisher": "F5, Inc. (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1048695/000104869526000077/ffiv-20260930.htm",
+                "date": "2026-11-17",
+                "quote": "This was partially offset by $601.1 million of cash used for the repurchase of outstanding common stock under our stock repurchase program, including the payment of related excise taxes, and $160.3 million of cash used for purchases of inventory.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ]
+      },
+      "narrative": "F5 에서 새로운 것은 두 갈래다 — AI 를 쓰는 기업이 늘면서 생긴 AI 전용 용도 제품군, 그리고 그 인프라를 받치는 BIG-IP 시스템 장비 교체 수요. 회사는 2026년 3월 AI 기반 WAF(웹 애플리케이션 방화벽)를 내놓고 6개월이 안 되는 사이 300곳 넘는 고객을 받았다고 밝혔다. AI 용도 직접 수주는 2026 회계연도에 1억 달러를 넘어 1년 전보다 약 300% 늘었고, 쓰는 고객 수는 4배인 200곳 이상이 됐다. 다만 아직 수주와 고객 수 단위의 숫자이고, 분기 매출을 실제로 끌어올린 쪽은 장비다 — 4분기 제품 매출 23% 증가가 총매출 13% 성장을 만들었고 시스템 매출만 29% 늘었다. 2026 회계연도 전체로는 시스템 매출이 9억 2,300만 달러로 31% 늘어 제품 매출 내 비중이 46.8% 에서 51.5% 로 올라갔다. 이익 쪽은 매출총이익률이 81.4% 에서 81.9% 로 조금 올랐지만, 판매·마케팅비 13.5% 증가와 연구개발비 15.1% 증가가 더 빨라 순이익률은 뒤로 밀렸다. 회사 가이던스(회사가 내놓은 전망)는 2027 회계연도 매출 8~9% 증가와 비GAAP(일회성을 뺀 회사 기준) 주당순이익 18.00~18.30달러, 소프트웨어 두 자릿수 성장이다. 꺾을 수 있는 것은 셋이다 — 회사가 메모리·스토리지 부품 값을 이유로 2027 회계연도 매출총이익률 전망을 80.5~82.5% 로 낮춰 잡은 점, 장비 교체 수요가 상반기에 더 강하고 뒤로 갈수록 약해진다고 회사가 직접 말한 점, 2025년 10월 공개한 사이버 사고로 BIG-IP 소스코드 일부가 빠져나가 대응비 2,800만 달러가 든 점이다. 시스템 매출 증가의 원인에 가격 인상이 섞여 있다는 것도 회사가 적어 뒀다.",
+      "watch": [
+        "AI 용도 직접 수주가 분기마다 계속 늘어나는지, 그리고 수주가 아니라 매출이나 ARR(연간 반복 매출) 숫자로 공개되는지",
+        "소프트웨어 매출이 회사가 말한 두 자릿수 성장으로 올라오는지 (2026 회계연도는 8% 증가에 그쳤다)",
+        "비GAAP 매출총이익률이 전망 범위 80.5~82.5% 안에 머무는지, 부품 값 때문에 그 아래로 내려가는지",
+        "시스템 매출 증가율이 회사가 말한 상반기 강세 뒤 둔화 경로대로 가는지, 아니면 그보다 먼저 꺾이는지"
+      ],
+      "sourceGap": "국내 증권사 리포트와 원문 PDF 가 없어 제3자 추정은 쓰지 못했고, 실적 발표 콜은 회사 IR 원고가 아니라 공개 중계 원고로 읽었다.",
+      "factcheck": {
+        "verdict": "pass",
+        "removed": [],
+        "reasons": []
+      },
+      "status": "done",
+      "v": 2,
+      "researchedOn": "2026-12-04",
+      "asOf": "2026-11-17",
+      "why": "신규",
+      "docs": [
+        {
+          "label": "실적 보도자료 (2026-10-27)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1048695/000104869526000074/ex991-q426earningsreleasef.htm",
+          "filingDate": "2026-10-27"
+        },
+        {
+          "label": "실적 보도자료 (2026-07-27)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1048695/000104869526000063/ex991-q326earningsreleasef.htm",
+          "filingDate": "2026-07-27"
+        },
+        {
+          "label": "10-K 경영진 설명 (2026-11-17)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1048695/000104869526000077/ffiv-20260930.htm",
+          "filingDate": "2026-11-17"
+        }
+      ],
+      "code33": {
+        "rows": [
+          {
+            "periodEnd": "2026-09-30",
+            "revenueYoy": 13.3,
+            "netIncomeYoy": -2.3,
+            "netMargin": 20.3
+          },
+          {
+            "periodEnd": "2026-06-30",
+            "revenueYoy": 10.9,
+            "netIncomeYoy": 9.6,
+            "netMargin": 24.1
+          },
+          {
+            "periodEnd": "2026-03-31",
+            "revenueYoy": 11,
+            "netIncomeYoy": 1.5,
+            "netMargin": 18.2
+          }
+        ],
+        "rising": {
+          "revenue": false,
+          "netIncome": false,
+          "netMargin": false
+        },
+        "all": false
+      },
+      "quarters": [
+        {
+          "periodEnd": "2026-09-30",
+          "revenue": 917427000,
+          "netIncome": 186132000,
+          "yoy": {
+            "revenue": 13.3,
+            "profit": 3,
+            "netIncome": -2.3,
+            "priorEnd": "2025-09-30"
+          }
+        },
+        {
+          "periodEnd": "2026-06-30",
+          "revenue": 865077000,
+          "netIncome": 208208000,
+          "yoy": {
+            "revenue": 10.9,
+            "profit": 8.6,
+            "netIncome": 9.6,
+            "priorEnd": "2025-06-30"
+          }
+        },
+        {
+          "periodEnd": "2026-03-31",
+          "revenue": 811700000,
+          "netIncome": 147755000,
+          "yoy": {
+            "revenue": 11,
+            "profit": 12.7,
+            "netIncome": 1.5,
+            "priorEnd": "2025-03-31"
+          }
+        },
+        {
+          "periodEnd": "2025-12-31",
+          "revenue": 822465000,
+          "netIncome": 180054000,
+          "yoy": {
+            "revenue": 7.3,
+            "profit": 4.4,
+            "netIncome": 8.2,
+            "priorEnd": "2024-12-31"
+          }
+        }
+      ],
+      "consensus": {
+        "saleCy": 8.47,
+        "saleNy": 6.94,
+        "epsCy": 4.2,
+        "epsNy": 10.17
+      }
+    },
+    "HUT": {
+      "drivers": [
+        {
+          "what": "River Bend·Beacon Point AI 데이터센터 — 전력을 먼저 확보해 캠퍼스를 짓고 장기 트리플넷(세금·보험·유지비를 임차인이 부담하는 방식) 임대로 넘기는 신규 사업",
+          "kind": "contract",
+          "stage": "발표만",
+          "since": "2026",
+          "basis": [
+            {
+              "id": "d1-b1",
+              "statement": "두 번째 352MW IT 임대를 체결해 Beacon Point 캠퍼스를 완전 계약 상태로 만들면서, AI 데이터센터 포트폴리오의 기준 임대기간 계약금액이 약 266억 달러가 됐다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "허트 8 실적 보도자료 (2026-11-04)",
+                  "publisher": "Hut 8 Corp. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1964789/000110465926122347/tm2628741d1_ex99-1.htm",
+                  "date": "2026-11-04",
+                  "quote": "Fully commercialized the Beacon Point campus, signing a second 352 MW IT lease with the Phase 1 tenant (the Phase 2 lease ) bringing expected aggregate base-term contract value across the Company s AI data center portfolio to approximately $26.6 billion.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1-b2",
+              "statement": "2025년 9월 말 0MW였던 건설 중 전력용량이 2026년 9월 말 1,330MW로 늘었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "허트 8 10-Q 경영진 설명",
+                  "publisher": "Hut 8 Corp. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1964789/000119312526446146/hut-20260930.htm",
+                  "date": "2026-11-04",
+                  "quote": "Energy Capacity Under Construction as of September 30, 2026 was 1,330 MW, comprised of the 330 MW River Bend site, 500 MW Beacon Point Phase 1 site, and the 500 MW Beacon Point Phase 2 site, compared to zero MW as of September 30, 2025.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "revenueImpact": [
+            {
+              "id": "d1-r1",
+              "statement": "계약된 AI 데이터센터 용량은 949MW, 기준 임대기간 계약금액은 약 266억 달러이고 연평균 NOI(임대수익에서 임차인이 부담하지 않는 운영비를 뺀 금액)는 17.5억 달러를 넘는다고 회사는 본다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "허트 8 실적 보도자료 (2026-08-04)",
+                  "publisher": "Hut 8 Corp. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1964789/000110465926090041/tm2621890d1_ex99-1.htm",
+                  "date": "2026-08-04",
+                  "quote": "Scaled expected aggregate base-term contract value across the portfolio to approximately $26.6 billion across 949 MW of contracted AI data center capacity, representing more than $1.75 billion of expected average annual NOI, leased or backstopped exclusively by investment-grade counterparties.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1-r2",
+              "statement": "아직 매출로는 거의 들어오지 않았다 — 3분기 디지털인프라 매출은 140만 달러이고, 첫 데이터홀 인도 목표는 2027년 2분기다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "허트 8 10-Q 경영진 설명",
+                  "publisher": "Hut 8 Corp. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1964789/000119312526446146/hut-20260930.htm",
+                  "date": "2026-11-04",
+                  "quote": "Digital Infrastructure revenue was $1.4 million and $5.1 million for the three months ended September 30, 2026 and 2025, respectively.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                },
+                {
+                  "title": "허트 8 실적 보도자료 (2026-11-04)",
+                  "publisher": "Hut 8 Corp. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1964789/000110465926122347/tm2628741d1_ex99-1.htm",
+                  "date": "2026-11-04",
+                  "quote": "Increased utility capacity under construction to 1,330 MW across the Company s AI data center portfolio following the execution of the Beacon Point Phase 2 lease , with initial data hall delivery targeted for Q2 2027 at River Bend, Q3 2027 at Beacon Point Phase 1, and Q2 2028 at Beacon Point Phase 2.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "profitImpact": [
+            {
+              "id": "d1-p1",
+              "statement": "Beacon Point 2단계 임대 하나로 연평균 NOI 약 6.55억 달러, 캠퍼스 전체로는 약 13억 달러를 기대한다고 회사가 밝혔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "허트 8 실적 보도자료 (2026-11-04)",
+                  "publisher": "Hut 8 Corp. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1964789/000110465926122347/tm2628741d1_ex99-1.htm",
+                  "date": "2026-11-04",
+                  "quote": "Commercialized the Company s first gigawatt-scale AI data center campus through the execution of the Beacon Point Phase 2 lease, representing approximately $9.8 billion in expected base-term contract value and approximately $655.0 million of expected average annual NOI on a triple-net, take-or-pay basis and bringing expected base-term contract value across the campus to approximately $19.6 billion and expected average annual NOI to approximately $1.3 billion.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1-p2",
+              "statement": "인도 전이라 공사비 조달 이자가 먼저 나간다 — 3분기 이자비용이 1년 전보다 9,690만 달러 늘었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "허트 8 10-Q 경영진 설명",
+                  "publisher": "Hut 8 Corp. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1964789/000119312526446146/hut-20260930.htm",
+                  "date": "2026-11-04",
+                  "quote": "Other expenses were $77.1 million and $3.0 million for the three months ended September 30, 2026 and 2025, respectively. The $74.0 million increase was primarily attributable to (i) a $96.9 million increase in interest expense resulting from higher average outstanding debt following the issuance of construction and development financings for River Bend Phase 1 and Beacon Point Phase 1,",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "expectedGrowth": [
+            {
+              "id": "d1-e1",
+              "statement": "회사 가이던스(회사가 내놓은 전망)는 2027년 2분기 River Bend, 2027년 3분기 Beacon Point 1단계, 2028년 2분기 2단계 첫 데이터홀 인도다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "허트 8 실적 보도자료 (2026-11-04)",
+                  "publisher": "Hut 8 Corp. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1964789/000110465926122347/tm2628741d1_ex99-1.htm",
+                  "date": "2026-11-04",
+                  "quote": "Increased utility capacity under construction to 1,330 MW across the Company s AI data center portfolio following the execution of the Beacon Point Phase 2 lease , with initial data hall delivery targeted for Q2 2027 at River Bend, Q3 2027 at Beacon Point Phase 1, and Q2 2028 at Beacon Point Phase 2.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1-e2",
+              "statement": "키움증권은 계약 949MW(IT) 전부가 AA- 이상 신용이며, 추정상 계약분만으로 현 주가 수준을 상회한다고 봤다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "[허트 8 (NAS:HUT)] 가장 단단한 계약의 소유자",
+                  "publisher": "키움증권",
+                  "url": "https://rreport.einfomax.co.kr/report/eqmielgezezkciggcgxegck.pdf",
+                  "date": "2026-10-28",
+                  "quote": "- 계약 949MW(IT) 전부 AA- 이상 신용, 추정상 계약분만으로 현 주가 수준을 상회",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "counter": [
+            {
+              "id": "d1-c1",
+              "statement": "회사는 공사 지연과 비용 초과, 시공사·장비 조달, 전력 인허가 확보와 그 시기를 위험으로 적었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "허트 8 실적 보도자료 (2026-11-04)",
+                  "publisher": "Hut 8 Corp. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1964789/000110465926122347/tm2628741d1_ex99-1.htm",
+                  "date": "2026-11-04",
+                  "quote": "the risks inherent in the construction of new data centers, data center expansions, or data center redevelopment, such as construction delays and cost overruns, contractor availability, and equipment availability; the availability and terms of financing, including project level financing without recourse to our parent entity",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1-c2",
+              "statement": "근거 없음(출처에 없는 숫자라 제거됨)",
+              "evidence_level": "no_source",
+              "sources": [
+                {
+                  "title": "허트 8 실적 보도자료 (2026-08-04)",
+                  "publisher": "Hut 8 Corp. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1964789/000110465926090041/tm2621890d1_ex99-1.htm",
+                  "date": "2026-08-04",
+                  "quote": "Completed the commercialization of Hut 8's first gigawatt-scale AI data center campus, signing, subsequent to quarter-end, a second 15-year, 352 MW IT lease at Beacon Point with the same high-investment-grade tenant as in Beacon Point Phase 1",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ],
+              "statementOriginal": "Beacon Point 1단계와 2단계의 임차인이 같은 한 곳이어서 임차인 쏠림이 있다.",
+              "stripped": true
+            }
+          ]
+        },
+        {
+          "what": "18년 72억 달러 신규 AI 데이터센터 임대와 첫 자체 시공 빌드아웃 — 설계·엔지니어링·시공을 외부에 맡기지 않고 직접 한다",
+          "kind": "contract",
+          "stage": "발표만",
+          "since": "2026-12",
+          "basis": [
+            {
+              "id": "d2-b1",
+              "statement": "2026년 12월 1일 프런티어 AI 모델 개발사와 18년 72억 달러 임대를 맺고 첫 자체 시공 AI 데이터센터 건설을 시작한다고 발표했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "허트 8 임대 계약 보도자료 (2026-12-01)",
+                  "publisher": "Hut 8 Corp. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/0001964789/000110465926133026/tm2630922d1_ex99-1.htm",
+                  "date": "2026-12-01",
+                  "quote": "Hut 8 Signs 18-Year, $7.2 Billion Lease with a Developer of Frontier AI Models and Launches Its First In-House AI Data Center Build-Out",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d2-b2",
+              "statement": "이미 전력이 들어와 계통에 연결된 약 200MW 용량을 써서 2027년 2분기 완공을 목표로 한다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "허트 8 임대 계약 보도자료 (2026-12-01)",
+                  "publisher": "Hut 8 Corp. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/0001964789/000110465926133026/tm2630922d1_ex99-1.htm",
+                  "date": "2026-12-01",
+                  "quote": "Approximately 200 MW of energized, interconnected utility capacity supports a target of Q2 2027 for completion of the AI build-out",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "revenueImpact": [
+            {
+              "id": "d2-r1",
+              "statement": "이 임대로 계약된 AI 임대의 기준 임대기간 계약금액이 26% 늘어 약 354억 달러가 되고, 연평균 NOI 기대치는 약 22억 달러, 뒷받침하는 전력용량은 약 1,530MW가 된다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "허트 8 임대 계약 보도자료 (2026-12-01)",
+                  "publisher": "Hut 8 Corp. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/0001964789/000110465926133026/tm2630922d1_ex99-1.htm",
+                  "date": "2026-12-01",
+                  "quote": "Increases base-term contract value across Hut 8's contracted AI leases by 26% to approximately $35.4 billion and expected average annual NOI to approximately $2.2 billion, supported by approximately 1,530 MW of utility capacity",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "profitImpact": [
+            {
+              "id": "d2-p1",
+              "statement": "기준 임대기간 72억 달러 계약에는 연 3.0% 임대료 인상 조건이 들어 있다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "허트 8 임대 계약 보도자료 (2026-12-01)",
+                  "publisher": "Hut 8 Corp. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/0001964789/000110465926133026/tm2630922d1_ex99-1.htm",
+                  "date": "2026-12-01",
+                  "quote": "Total contract value of $7.2 billion over an 18-year base lease term, inclusive of a 3.0% annual base rent escalator.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "expectedGrowth": [
+            {
+              "id": "d2-e1",
+              "statement": "회사는 약 200MW 용량으로 2027년 2분기 빌드아웃 완공을 목표로 제시했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "허트 8 임대 계약 보도자료 (2026-12-01)",
+                  "publisher": "Hut 8 Corp. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/0001964789/000110465926133026/tm2630922d1_ex99-1.htm",
+                  "date": "2026-12-01",
+                  "quote": "Approximately 200 MW of energized, interconnected utility capacity supports a target of Q2 2027 for completion of the AI build-out",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "counter": [
+            {
+              "id": "d2-c1",
+              "statement": "자체 시공이 처음이라 공사 지연·비용 초과·장비 조달이 그대로 위험이 된다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "허트 8 임대 계약 보도자료 (2026-12-01)",
+                  "publisher": "Hut 8 Corp. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/0001964789/000110465926133026/tm2630922d1_ex99-1.htm",
+                  "date": "2026-12-01",
+                  "quote": "Hut 8 will self-perform the AI build-out, guided by its first-principles approach and with a focus on speed to compute",
+                  "verified": "ok",
+                  "httpStatus": 200
+                },
+                {
+                  "title": "허트 8 실적 보도자료 (2026-11-04)",
+                  "publisher": "Hut 8 Corp. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1964789/000110465926122347/tm2628741d1_ex99-1.htm",
+                  "date": "2026-11-04",
+                  "quote": "the risks inherent in the construction of new data centers, data center expansions, or data center redevelopment, such as construction delays and cost overruns, contractor availability, and equipment availability",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "what": "American Bitcoin — 2025년 3월 출범한 채굴 자회사. Vega·Drumheller 증설로 채굴량이 늘어 지금 매출의 대부분을 만든다",
+          "kind": "service",
+          "stage": "매출 발생 중",
+          "since": "2025-03",
+          "basis": [
+            {
+              "id": "d3-b1",
+              "statement": "2025년 3월 31일 American Bitcoin 을 출범시키고, 4월 1일부터 ASIC 채굴 사업을 이 자회사를 통해 운영하고 있다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "허트 8 10-Q 경영진 설명",
+                  "publisher": "Hut 8 Corp. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1964789/000119312526446146/hut-20260930.htm",
+                  "date": "2026-11-04",
+                  "quote": "On March 31, 2025, we launched American Bitcoin. Beginning April 1, 2025, ASIC Compute operations previously reported under our Compute segment remain under this business but operate generally through our majority-owned subsidiary, American Bitcoin.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "revenueImpact": [
+            {
+              "id": "d3-r1",
+              "statement": "3분기 채굴 비트코인은 약 578개에서 약 891개로 늘었지만 비트코인당 평균 매출이 약 114,121달러에서 약 71,087달러로 떨어져 컴퓨트 매출은 6,840만 달러로 160만 달러 줄었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "허트 8 10-Q 경영진 설명",
+                  "publisher": "Hut 8 Corp. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1964789/000119312526446146/hut-20260930.htm",
+                  "date": "2026-11-04",
+                  "quote": "Compute revenue was $68.4 million and $70.0 million for the three months ended September 30, 2026 and 2025, respectively, representing a decrease of $1.6 million. The decrease was primarily driven by a $2.6 million decrease in ASIC Compute revenue, reflecting a decrease in average revenue per Bitcoin mined from approximately $114,121 to approximately $71,087, partially offset by an increase in Bitcoin mined from approximately 578 to approximately 891. The increase in Bitcoin mined was primarily attributable to additional operating capacity following the commencement of ASIC Compute operations at the Vega site in August 2025 and the re-energization of the Drumheller site in March 2026.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "profitImpact": [
+            {
+              "id": "d3-p1",
+              "statement": "같은 기간 컴퓨트 매출원가는 2,800만 달러로 600만 달러 늘었고, 그 안에서 전기료가 380만 달러 증가했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "허트 8 10-Q 경영진 설명",
+                  "publisher": "Hut 8 Corp. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1964789/000119312526446146/hut-20260930.htm",
+                  "date": "2026-11-04",
+                  "quote": "Compute cost of revenue was $28.0 million and $22.0 million for the three months ended September 30, 2026 and 2025, respectively. This $6.0 million increase was primarily driven by a $6.4 million increase in ASIC Compute costs, reflecting $3.8 million of higher electricity costs from additional operating capacity following the commencement of ASIC Compute operations at the Vega site in August 2025 and the re-energization of the Drumheller site in March 2026.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "expectedGrowth": [],
+          "counter": [
+            {
+              "id": "d3-c1",
+              "statement": "회사는 데이터센터로 옮겨 가는 중이지만 지금 재무 실적은 여전히 비트코인 가격에 크게 좌우된다고 적었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "허트 8 10-Q 경영진 설명",
+                  "publisher": "Hut 8 Corp. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1964789/000119312526446146/hut-20260930.htm",
+                  "date": "2026-11-04",
+                  "quote": "While we are migrating towards less volatile, lower cost-of-capital businesses, such as data centers, our current financials remain heavily dependent on the price of Bitcoin, which has historically experienced significant volatility.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "counter": "[]",
+      "expectedGrowth": "[]",
+      "kind": "contract",
+      "profitImpact": "[]",
+      "revenueImpact": "[]",
+      "since": "2026",
+      "stage": "발표만",
+      "what": "AI 데이터센터 장기 임대",
+      "growthLink": "코드 33은 최근 3분기에서 순이익률만 올라오고 매출·순이익 증가율은 꺾였다고 보여 준다 — 3분기 매출은 1년 전보다 14.9% 줄었다. 회사는 전력 매출 감소를 2026년 2월 Far North JV 매각 때문으로, 디지털인프라 매출 감소를 Vega 콜로케이션 계약 종료 때문으로 설명하고, 컴퓨트 매출 감소는 비트코인당 평균 매출 하락 때문이라고 적었다. 3분기 순이익이 크게 늘어난 것은 주로 디지털자산 평가이익이고, 새 동력인 AI 데이터센터 임대는 아직 매출·이익 숫자에 들어오지 않았다.",
+      "headline": "AI 데이터센터 장기 임대 354억 달러를 쌓았지만 매출은 2027년 2분기부터",
+      "nVerdict": "부분 충족",
+      "quality": {
+        "newProduct": [
+          {
+            "id": "q1-1",
+            "statement": "AI 데이터센터 임대라는 새 사업이 생겼고, Beacon Point 캠퍼스는 두 번째 352MW IT 임대로 완전 계약 상태가 됐다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "허트 8 실적 보도자료 (2026-11-04)",
+                "publisher": "Hut 8 Corp. (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1964789/000110465926122347/tm2628741d1_ex99-1.htm",
+                "date": "2026-11-04",
+                "quote": "Fully commercialized the Beacon Point campus, signing a second 352 MW IT lease with the Phase 1 tenant (the Phase 2 lease ) bringing expected aggregate base-term contract value across the Company s AI data center portfolio to approximately $26.6 billion.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "marketShare": [],
+        "marketStructure": [
+          {
+            "id": "q3-1",
+            "statement": "전력 확보 경쟁이 심해질수록 대규모로 전력을 발굴·상용화하는 능력이 성과를 가른다고 회사는 설명한다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "허트 8 10-Q 경영진 설명",
+                "publisher": "Hut 8 Corp. (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1964789/000119312526446146/hut-20260930.htm",
+                "date": "2026-11-04",
+                "quote": "As competition for power intensifies, our performance depends on originating, commercializing, and optimizing energy capacity at scale.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "q3-2",
+            "statement": "River Bend 용 32.5억 달러 선순위 담보채권은 단일 스폰서 데이터센터 프로젝트로는 첫 투자등급 건설 금융이었다고 회사는 밝혔다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "허트 8 실적 보도자료 (2026-08-04)",
+                "publisher": "Hut 8 Corp. (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1964789/000110465926090041/tm2621890d1_ex99-1.htm",
+                "date": "2026-08-04",
+                "quote": "Closed $7.5 billion of fully amortizing investment-grade project financing across two offerings, comprising $3.25 billion of senior secured notes for the River Bend campus, the first investment-grade construction financing for a single-sponsor data center project, and $4.25 billion of senior secured notes for Beacon Point Phase 1, rated Baa2 and priced 20 basis points inside the issuance spread of the River Bend notes, in each case on a non-dilutive basis and without recourse to Hut 8 Corp.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "salesMargin": [
+          {
+            "id": "q4-1",
+            "statement": "배타적 권리를 확보한 전력용량을 1,300MW 늘려 3,180MW로 키우고, 최대 230MW 규모의 텍사스 전력 연결 부지 두 곳 인수 계약을 맺었다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "허트 8 실적 보도자료 (2026-11-04)",
+                "publisher": "Hut 8 Corp. (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1964789/000110465926122347/tm2628741d1_ex99-1.htm",
+                "date": "2026-11-04",
+                "quote": "Broadened the scope of Hut 8 s power-first origination model across geographies and channels , increasing Energy Capacity Under Exclusivity by 1,300 MW to 3,180 MW across multiple regions, and entered into definitive agreements to acquire two energized sites in Texas with up to 230 MW of utility capacity at full energization, subject to final power approvals and infrastructure development.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "q4-2",
+            "statement": "임대는 트리플넷에 테이크오어페이(쓰지 않아도 임대료를 내는) 구조로 설계해 임대료 수취의 확실성을 높였다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "허트 8 실적 보도자료 (2026-11-04)",
+                "publisher": "Hut 8 Corp. (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1964789/000110465926122347/tm2628741d1_ex99-1.htm",
+                "date": "2026-11-04",
+                "quote": "Commercialized the Company s first gigawatt-scale AI data center campus through the execution of the Beacon Point Phase 2 lease, representing approximately $9.8 billion in expected base-term contract value and approximately $655.0 million of expected average annual NOI on a triple-net, take-or-pay basis",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "costProductivity": [
+          {
+            "id": "q5-1",
+            "statement": "비트코인 담보 신용을 FalconX 로 재조달해 조달 금리를 9.0%에서 7.0%로 낮췄다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "허트 8 실적 보도자료 (2026-08-04)",
+                "publisher": "Hut 8 Corp. (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1964789/000110465926090041/tm2621890d1_ex99-1.htm",
+                "date": "2026-08-04",
+                "quote": "Refinanced the Company's $200.0 million Bitcoin-backed credit facility through a new facility with FalconX, reducing facility cost of debt from 9.0% to 7.0% and, upon the closing of the new facility, releasing approximately 3,300 BTC from collateral.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "q5-2",
+            "statement": "10.7억 달러 리볼빙 한도 안의 신용장 서브리밋으로 부지 개발 담보에 현금을 넣어야 할 필요를 줄였다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "허트 8 10-Q 경영진 설명",
+                "publisher": "Hut 8 Corp. (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1964789/000119312526446146/hut-20260930.htm",
+                "date": "2026-11-04",
+                "quote": "Within the total commitment, the facility includes a $1.07 billion letter of credit sublimit to support site development collateral requirements, including interconnection deposits and utility and vendor obligations, reducing the need to post cash collateral.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ]
+      },
+      "narrative": "허트 8 에서 새로운 것은 비트코인 채굴이 아니라 AI 데이터센터를 지어 장기 임대하는 사업이다. 전력을 먼저 확보해 캠퍼스를 짓고 15년·18년짜리 트리플넷 임대로 넘기는 구조이고, 2025년 9월 말 0MW였던 건설 중 용량이 1년 뒤 1,330MW가 됐다. 계약 잔량은 3분기 말 기준 임대기간 계약금액 약 266억 달러였고, 12월 1일 18년 72억 달러 임대가 더해져 약 354억 달러로 늘었다. 다만 이 사업의 매출은 아직 거의 없다 — 3분기 디지털인프라 매출은 140만 달러고, 첫 데이터홀 인도 목표가 2027년 2분기다. 이익 쪽은 지금 오히려 반대 방향이다. 공사비를 채권으로 조달한 탓에 3분기 이자비용이 1년 전보다 9,690만 달러 늘었다. 지금 매출을 내는 것은 자회사 American Bitcoin 의 채굴인데, 3분기 채굴량은 약 578개에서 약 891개로 늘었지만 비트코인당 평균 매출이 떨어져 컴퓨트 매출은 6,840만 달러로 줄었다. 회사 전망은 Beacon Point 2단계만으로 연평균 NOI 약 6.55억 달러, 계약 전체로는 약 22억 달러이고, 키움증권은 계약 상대방 전부가 AA- 이상 신용이라는 점을 가장 단단한 근거로 본다. 정리하면 계약은 확정됐지만 매출은 미래에 있고, 공사 지연·비용 초과, 전력 인허가, 같은 임차인에 쏠린 Beacon Point 가 이 그림을 꺾을 수 있는 지점이다.",
+      "sourceGap": "실적 발표 콜 원고 원문은 열지 못했고, 키움증권 리포트는 PDF 본문을 변환할 도구가 없어 요약 문장만 썼다.",
+      "ticker": "HUT",
+      "watch": [
+        "2027년 2분기 River Bend 첫 데이터홀 인도 일정이 유지되는지 — 밀리면 임대 매출 시작도 같이 밀린다",
+        "분기 140만 달러 수준인 디지털인프라 매출이 올라오기 시작하는지",
+        "자체 시공으로 짓는 약 200MW 건의 2027년 2분기 완공 목표와 공사비가 그대로인지",
+        "컴퓨트 매출이 비트코인 가격 하락을 채굴량으로 메울 수 있는지 — 3분기에는 채굴량이 늘어도 매출이 줄었다"
+      ],
+      "factcheck": {
+        "verdict": "pass",
+        "removed": [],
+        "reasons": []
+      },
+      "status": "done",
+      "v": 2,
+      "researchedOn": "2026-12-04",
+      "asOf": "2026-11-04",
+      "why": "신규",
+      "docs": [
+        {
+          "label": "실적 보도자료 (2026-11-04)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1964789/000110465926122347/tm2628741d1_ex99-1.htm",
+          "filingDate": "2026-11-04"
+        },
+        {
+          "label": "실적 보도자료 (2026-08-04)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1964789/000110465926090041/tm2621890d1_ex99-1.htm",
+          "filingDate": "2026-08-04"
+        },
+        {
+          "label": "10-Q 경영진 설명 (2026-11-04)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1964789/000119312526446146/hut-20260930.htm",
+          "filingDate": "2026-11-04"
+        }
+      ],
+      "code33": {
+        "rows": [
+          {
+            "periodEnd": "2026-09-30",
+            "revenueYoy": -14.9,
+            "netIncomeYoy": 161.6,
+            "netMargin": 184.4
+          },
+          {
+            "periodEnd": "2026-06-30",
+            "revenueYoy": 81.4,
+            "netIncomeYoy": -209.4,
+            "netMargin": -200.4
+          },
+          {
+            "periodEnd": "2026-03-31",
+            "revenueYoy": 225.5,
+            "netIncomeYoy": -64.2,
+            "netMargin": -309.6
+          }
+        ],
+        "rising": {
+          "revenue": false,
+          "netIncome": false,
+          "netMargin": true
+        },
+        "all": false
+      },
+      "quarters": [
+        {
+          "periodEnd": "2026-09-30",
+          "revenue": 71071000,
+          "netIncome": 131071000,
+          "yoy": {
+            "revenue": -14.9,
+            "profit": 338,
+            "netIncome": 161.6,
+            "priorEnd": "2025-09-30"
+          }
+        },
+        {
+          "periodEnd": "2026-06-30",
+          "revenue": 74932000,
+          "netIncome": -150191000,
+          "yoy": {
+            "revenue": 81.4,
+            "profit": -209.8,
+            "netIncome": -209.4,
+            "priorEnd": "2025-06-30"
+          }
+        },
+        {
+          "periodEnd": "2026-03-31",
+          "revenue": 71017000,
+          "netIncome": -219849000,
+          "yoy": {
+            "revenue": 225.5,
+            "profit": -150.8,
+            "netIncome": -64.2,
+            "priorEnd": "2025-03-31"
+          }
+        },
+        {
+          "periodEnd": "2025-12-31",
+          "revenue": 88494000,
+          "netIncome": -301532000,
+          "yoy": {
+            "revenue": 179.2,
+            "profit": -254.3,
+            "netIncome": -298.7,
+            "priorEnd": "2024-12-31"
+          }
+        }
+      ],
+      "consensus": {
+        "saleCy": 26.48,
+        "saleNy": 95.94,
+        "epsCy": -80.8,
+        "epsNy": 1326.04
       }
     }
   }

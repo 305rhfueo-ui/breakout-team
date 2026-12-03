@@ -1,0 +1,260 @@
+{
+ "ticker": "LSCC",
+ "news": [
+  {
+   "title": "Why Is Lattice (LSCC) Up 15% Since Last Earnings Report?",
+   "url": "https://www.nasdaq.com/articles/why-lattice-lscc-15-last-earnings-report",
+   "date": "2026-12-02",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Lattice Semiconductor (LSCC) Just Overtook the 200-Day Moving Average",
+   "url": "https://www.nasdaq.com/articles/lattice-semiconductor-lscc-just-overtook-200-day-moving-average",
+   "date": "2026-12-02",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Lattice Semiconductor (LSCC) Recently Broke Out Above the 20-Day Moving Average",
+   "url": "https://www.nasdaq.com/articles/lattice-semiconductor-lscc-recently-broke-out-above-20-day-moving-average",
+   "date": "2026-12-01",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Lattice Semiconductor (LSCC) Recently Broke Out Above the 50-Day Moving Average",
+   "url": "https://www.nasdaq.com/articles/lattice-semiconductor-lscc-recently-broke-out-above-50-day-moving-average-0",
+   "date": "2026-12-01",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "How Much Upside is Left in Lattice (LSCC)? Wall Street Analysts Think 55.51%",
+   "url": "https://www.nasdaq.com/articles/how-much-upside-left-lattice-lscc-wall-street-analysts-think-5551",
+   "date": "2026-11-30",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "If You Invested $1000 in Lattice Semiconductor 10 Years Ago, This Is How Much You'd Have Now",
+   "url": "https://www.nasdaq.com/articles/if-you-invested-1000-lattice-semiconductor-10-years-ago-how-much-youd-have-now",
+   "date": "2026-11-30",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "LSCC Rides on Balanced Organic & Inorganic Growth: Should You Buy?",
+   "url": "https://www.nasdaq.com/articles/lscc-rides-balanced-organic-inorganic-growth-should-you-buy",
+   "date": "2026-11-23",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "If You Invested $1000 in Lattice Semiconductor a Decade Ago, This is How Much It'd Be Worth Now",
+   "url": "https://www.nasdaq.com/articles/if-you-invested-1000-lattice-semiconductor-decade-ago-how-much-itd-be-worth-now",
+   "date": "2026-11-13",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Lattice Semiconductor Insider Sold Shares Worth $511,546, According to a Recent SEC Filing",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/lattice-semiconductor-insider-sold-shares-190257919.html",
+   "date": "2026-12-03",
+   "publisher": "MT Newswires",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Why Lattice Semiconductor Could Cash In on a Security Overhaul of AI Data Centers",
+   "url": "https://finance.yahoo.com/m/45590c57-635c-39db-ba0d-093da59bfa2f/why-lattice-semiconductor.html",
+   "date": "2026-12-03",
+   "publisher": "Barrons.com",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Lattice Semiconductor (LSCC) Just Overtook the 200-Day Moving Average",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/lattice-semiconductor-lscc-just-overtook-133002960.html",
+   "date": "2026-12-02",
+   "publisher": "Zacks",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Lattice Semiconductor Stock After Earnings Beat And AMI Deal",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/lattice-semiconductor-stock-earnings-beat-031222424.html",
+   "date": "2026-12-02",
+   "publisher": "Simply Wall St.",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Lattice Semiconductor (LSCC) Recently Broke Out Above the 20-Day Moving Average",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/lattice-semiconductor-lscc-recently-broke-133502995.html",
+   "date": "2026-12-01",
+   "publisher": "Zacks",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Lattice Semiconductor (LSCC) Recently Broke Out Above the 50-Day Moving Average",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/lattice-semiconductor-lscc-recently-broke-133002661.html",
+   "date": "2026-12-01",
+   "publisher": "Zacks",
+   "via": "Yahoo"
+  }
+ ],
+ "filings": [
+  {
+   "form": "8-K",
+   "filingDate": "2026-11-02",
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/855658/000143774926034452/lscc20260903_8k.htm"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-10-22",
+   "itemsKo": [
+    "임원 변동",
+    "Reg FD 공시",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/855658/000143774926033171/lscc20261021_8k.htm"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-08-04",
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/855658/000143774926025650/lscc20260602_8k.htm"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-07-27",
+   "itemsKo": [
+    "2.01",
+    "2.03",
+    "3.02",
+    "임원 변동",
+    "Reg FD 공시",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/855658/000143774926024519/lscc20260723_8k.htm"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-06-30",
+   "itemsKo": [
+    "중요 계약 체결",
+    "2.03",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/855658/000143774926022141/lscc20260629_8k.htm"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-05-05",
+   "itemsKo": [
+    "주주총회 표결",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/855658/000143774926014958/lscc20260504_8k.htm"
+  }
+ ],
+ "financials": {
+  "profitLabel": "영업이익",
+  "marginLabel": "영업이익률",
+  "unit": "USD",
+  "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000855658&type=10-Q",
+  "quarters": [
+   {
+    "periodEnd": "2026-10-03",
+    "derived": false,
+    "revenue": 291035000,
+    "profit": 23968000,
+    "netIncome": 11206000,
+    "margin": 8.2,
+    "yoy": {
+     "revenue": 118.3,
+     "profit": 1662.5,
+     "netIncome": 301.1,
+     "priorEnd": "2025-09-27"
+    }
+   },
+   {
+    "periodEnd": "2026-07-04",
+    "derived": false,
+    "revenue": 201079000,
+    "profit": 22353000,
+    "netIncome": 19359000,
+    "margin": 11.1,
+    "yoy": {
+     "revenue": 62.2,
+     "profit": 375,
+     "netIncome": 564.6,
+     "priorEnd": "2025-06-28"
+    }
+   },
+   {
+    "periodEnd": "2026-04-04",
+    "derived": false,
+    "revenue": 170897000,
+    "profit": 26068000,
+    "netIncome": 21817000,
+    "margin": 15.3,
+    "yoy": {
+     "revenue": 42.2,
+     "profit": 273.8,
+     "netIncome": 334.4,
+     "priorEnd": "2025-03-29"
+    }
+   },
+   {
+    "periodEnd": "2026-01-03",
+    "derived": true,
+    "revenue": 145792000,
+    "profit": 1086000,
+    "netIncome": -7645000,
+    "margin": 0.7,
+    "yoy": {
+     "revenue": 24.2,
+     "profit": 108.9,
+     "netIncome": -146.3,
+     "priorEnd": "2024-12-28"
+    }
+   }
+  ]
+ },
+ "krReports": {
+  "total": 0,
+  "reports": []
+ },
+ "site": {
+  "targetStatus": true,
+  "saleCy": 90.76,
+  "saleNy": 61.53,
+  "epsCy": 139.33,
+  "epsNy": 74.65,
+  "cyTrend": 17.85,
+  "nyTrend": 36.61,
+  "newHigh52": false,
+  "bbCenterBrk5d": true,
+  "fs": {
+   "sale": [
+    62.2,
+    42.24,
+    24.16
+   ],
+   "ni": [
+    564.57,
+    334.43,
+    -146.29
+   ],
+   "opm": [
+    11.12,
+    15.25,
+    0.74
+   ],
+   "updated": "2026-09-06 06:05:30"
+  }
+ }
+}

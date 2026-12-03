@@ -1,0 +1,244 @@
+{
+ "ticker": "BIIB",
+ "news": [
+  {
+   "title": "Biogen Reports Mixed Late-Stage Results For Litifilimab In Lupus Studies",
+   "url": "https://www.nasdaq.com/articles/biogen-reports-mixed-late-stage-results-litifilimab-lupus-studies",
+   "date": "2026-12-03",
+   "publisher": "RTTNews"
+  },
+  {
+   "title": "Biogen Awaits Key Lupus Trial Results as CEO Sees Potential for 2028 Launches",
+   "url": "https://www.nasdaq.com/articles/biogen-awaits-key-lupus-trial-results-ceo-sees-potential-2028-launches",
+   "date": "2026-11-30",
+   "publisher": "MarketBeat"
+  },
+  {
+   "title": "Biogen (BIIB) Up 4.7% Since Last Earnings Report: Can It Continue?",
+   "url": "https://www.nasdaq.com/articles/biogen-biib-47-last-earnings-report-can-it-continue",
+   "date": "2026-11-27",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Biogen, Eisai Reports Three-Year Real-World LEQEMBI Data Showing Slower Alzheimer's Progression",
+   "url": "https://www.nasdaq.com/articles/biogen-eisai-reports-three-year-real-world-leqembi-data-showing-slower-alzheimers",
+   "date": "2026-11-19",
+   "publisher": "RTTNews"
+  },
+  {
+   "title": "Biogen Reports Two-Year Data Showing Continued Benefit Of Dianersen In Early Alzheimer's Disease",
+   "url": "https://www.nasdaq.com/articles/biogen-reports-two-year-data-showing-continued-benefit-dianersen-early-alzheimers-disease",
+   "date": "2026-11-18",
+   "publisher": "RTTNews"
+  },
+  {
+   "title": "BofA Securities Adjusts Biogen Price Target to $265 From $257",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/bofa-securities-adjusts-biogen-price-141844516.html",
+   "date": "2026-12-01",
+   "publisher": "MT Newswires",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Biogen Awaits Key Lupus Trial Results as CEO Sees Potential for 2028 Launches",
+   "url": "https://finance.yahoo.com/healthcare/articles/biogen-awaits-key-lupus-trial-201210825.html",
+   "date": "2026-11-30",
+   "publisher": "MarketBeat",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Neurology Clinical Trials - Global Strategic Business Report 2026: Capitalize on the Surge to $7.9 Billion by 2032 as IQVIA, ICON, Biogen, AbbVie, and Eisai Vie for Share",
+   "url": "https://finance.yahoo.com/healthcare/articles/neurology-clinical-trials-global-strategic-150000027.html",
+   "date": "2026-11-26",
+   "publisher": "GlobeNewswire",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Michael Kreppel-Friedbichler Appointed New COO of AOP Health",
+   "url": "https://finance.yahoo.com/healthcare/articles/michael-kreppel-friedbichler-appointed-coo-080000924.html",
+   "date": "2026-11-25",
+   "publisher": "Business Wire",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Stoke Therapeutics (STOK) Stock Looks Pricey Following Fresh Dravet Data",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/stoke-therapeutics-stok-stock-looks-061126377.html",
+   "date": "2026-11-25",
+   "publisher": "Simply Wall St.",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Stoke Therapeutics and Biogen Announce Presentations of Long-Term Clinical Data for Zorevunersen, an Investigational Medicine for the Treatment of Dravet Syndrome, at the 2026 American Epilepsy Society Annual Meeting",
+   "url": "https://finance.yahoo.com/healthcare/articles/stoke-therapeutics-biogen-announce-presentations-130000066.html",
+   "date": "2026-11-23",
+   "publisher": "Business Wire",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Stoke Therapeutics and Biogen Announce Presentations of Long-Term Clinical Data for Zorevunersen, an Investigational Medicine for the Treatment of Dravet Syndrome, at the 2026 American Epilepsy Society Annual Meeting",
+   "url": "https://finance.yahoo.com/healthcare/articles/stoke-therapeutics-biogen-announce-presentations-130000152.html",
+   "date": "2026-11-23",
+   "publisher": "GlobeNewswire",
+   "via": "Yahoo"
+  }
+ ],
+ "filings": [
+  {
+   "form": "8-K",
+   "filingDate": "2026-10-28",
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504526000094/biib-20261028.htm"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-07-29",
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504526000073/biib-20260729.htm"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-07-01",
+   "itemsKo": [
+    "실적 발표"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504526000068/biib-20260701.htm"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-06-10",
+   "itemsKo": [
+    "주주총회 표결"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/875045/000095015726000700/form8-k.htm"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-05-14",
+   "itemsKo": [
+    "중요 계약 체결",
+    "2.01",
+    "2.03",
+    "Reg FD 공시",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/875045/000119312526222908/d109852d8k.htm"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-04-29",
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504526000042/biib-20260429.htm"
+  }
+ ],
+ "financials": {
+  "profitLabel": "영업이익",
+  "marginLabel": "영업이익률",
+  "unit": "USD",
+  "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000875045&type=10-Q",
+  "quarters": [
+   {
+    "periodEnd": "2026-09-30",
+    "derived": false,
+    "revenue": 2804100000,
+    "profit": null,
+    "netIncome": -20600000,
+    "margin": null,
+    "yoy": {
+     "revenue": 10.6,
+     "profit": null,
+     "netIncome": -104.4,
+     "priorEnd": "2025-09-30"
+    }
+   },
+   {
+    "periodEnd": "2026-06-30",
+    "derived": false,
+    "revenue": 2736000000,
+    "profit": null,
+    "netIncome": 97500000,
+    "margin": null,
+    "yoy": {
+     "revenue": 3.4,
+     "profit": null,
+     "netIncome": -84.6,
+     "priorEnd": "2025-06-30"
+    }
+   },
+   {
+    "periodEnd": "2026-03-31",
+    "derived": false,
+    "revenue": 2477800000,
+    "profit": null,
+    "netIncome": 319500000,
+    "margin": null,
+    "yoy": {
+     "revenue": 1.9,
+     "profit": null,
+     "netIncome": 32.8,
+     "priorEnd": "2025-03-31"
+    }
+   },
+   {
+    "periodEnd": "2025-12-31",
+    "derived": true,
+    "revenue": 2279400000,
+    "profit": null,
+    "netIncome": -48800000,
+    "margin": null,
+    "yoy": {
+     "revenue": -7.1,
+     "profit": null,
+     "netIncome": -118.3,
+     "priorEnd": "2024-12-31"
+    }
+   }
+  ]
+ },
+ "krReports": {
+  "total": 0,
+  "reports": []
+ },
+ "site": {
+  "targetStatus": false,
+  "saleCy": 7.05,
+  "saleNy": 1.76,
+  "epsCy": -17.98,
+  "epsNy": 29.58,
+  "cyTrend": 0.03,
+  "nyTrend": -0.27,
+  "newHigh52": false,
+  "bbCenterBrk5d": false,
+  "fs": {
+   "sale": [
+    3.42,
+    1.93,
+    -7.14
+   ],
+   "ni": [
+    -84.64,
+    32.85,
+    -118.34
+   ],
+   "opm": [
+    5.52,
+    16.04,
+    4.32
+   ],
+   "updated": "2026-09-08 07:05:38"
+  }
+ }
+}

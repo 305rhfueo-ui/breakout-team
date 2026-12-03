@@ -1,0 +1,282 @@
+{
+ "ticker": "HUT",
+ "sector": "Financial Services",
+ "industry": "Capital Markets",
+ "nameKo": "허트 8",
+ "site": {
+  "targetStatus": false,
+  "saleCy": 26.48,
+  "saleNy": 95.94,
+  "epsCy": -80.8,
+  "epsNy": 1326.04,
+  "est": {
+   "cyCur": -0.395,
+   "cy30": -3.42305,
+   "nyCur": -5.63286,
+   "ny30": -5.14716
+  },
+  "newHigh52": false,
+  "bbCenterBrk5d": true,
+  "fs": {
+   "sale": [
+    81.44,
+    225.54,
+    179.21
+   ],
+   "ni": [
+    -209.22,
+    "적자확대",
+    -283.86
+   ],
+   "opm": [
+    -275.36,
+    -521.52,
+    -491.4
+   ],
+   "updated": "2026-09-21 06:56:12"
+  },
+  "qualifiedBy": [],
+  "top2Since": {
+   "m1": "2026-12-03",
+   "m3": null,
+   "m6": null
+  },
+  "top2Streak": {
+   "m1": 1,
+   "m3": 0,
+   "m6": 0
+  }
+ },
+ "detail": {
+  "fetchedAt": "2026-12-04",
+  "nameKo": "허트 8",
+  "nameEn": "HUT 8 CORP",
+  "financials": {
+   "profitLabel": "영업이익",
+   "marginLabel": "영업이익률",
+   "unit": "USD",
+   "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001964789&type=10-Q",
+   "quarters": [
+    {
+     "periodEnd": "2026-09-30",
+     "derived": false,
+     "revenue": 71071000,
+     "profit": 318207000,
+     "netIncome": 131071000,
+     "margin": 447.7,
+     "yoy": {
+      "revenue": -14.9,
+      "profit": 338,
+      "netIncome": 161.6,
+      "priorEnd": "2025-09-30"
+     }
+    },
+    {
+     "periodEnd": "2026-06-30",
+     "derived": false,
+     "revenue": 74932000,
+     "profit": -206330000,
+     "netIncome": -150191000,
+     "margin": -275.4,
+     "yoy": {
+      "revenue": 81.4,
+      "profit": -209.8,
+      "netIncome": -209.4,
+      "priorEnd": "2025-06-30"
+     }
+    },
+    {
+     "periodEnd": "2026-03-31",
+     "derived": false,
+     "revenue": 71017000,
+     "profit": -370370000,
+     "netIncome": -219849000,
+     "margin": -521.5,
+     "yoy": {
+      "revenue": 225.5,
+      "profit": -150.8,
+      "netIncome": -64.2,
+      "priorEnd": "2025-03-31"
+     }
+    },
+    {
+     "periodEnd": "2025-12-31",
+     "derived": true,
+     "revenue": 88494000,
+     "profit": -434858000,
+     "netIncome": -301532000,
+     "margin": -491.4,
+     "yoy": {
+      "revenue": 179.2,
+      "profit": -254.3,
+      "netIncome": -298.7,
+      "priorEnd": "2024-12-31"
+     }
+    }
+   ]
+  },
+  "news": {
+   "items": [
+    {
+     "title": "Hut 8 (HUT) Recently Broke Out Above the 50-Day Moving Average",
+     "url": "https://www.nasdaq.com/articles/hut-8-hut-recently-broke-out-above-50-day-moving-average",
+     "date": "2026-12-03",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Hut 8 Inks $7.2B AI Lease, Expands Contracted Infrastructure Portfolio",
+     "url": "https://www.nasdaq.com/articles/hut-8-inks-72b-ai-lease-expands-contracted-infrastructure-portfolio",
+     "date": "2026-12-02",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Compass Point Initiates Coverage of Hut 8 with Buy",
+     "url": "https://www.nasdaq.com/articles/compass-point-initiates-coverage-hut-8-buy",
+     "date": "2026-12-01",
+     "publisher": "Fintel"
+    },
+    {
+     "title": "Hut 8: 3 Key Takeaways for Long-Term Investors",
+     "url": "https://www.nasdaq.com/articles/hut-8-3-key-takeaways-long-term-investors",
+     "date": "2026-11-11",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "HUT Q3 Earnings Call Focuses on AI Expansion and Project Financing",
+     "url": "https://www.nasdaq.com/articles/hut-q3-earnings-call-focuses-ai-expansion-and-project-financing",
+     "date": "2026-11-05",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Hut 8 (HUT) Q3 2026 Earnings Call Transcript",
+     "url": "https://www.nasdaq.com/articles/hut-8-hut-q3-2026-earnings-call-transcript",
+     "date": "2026-11-04",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "Hut 8 Q3 Earnings Call Highlights",
+     "url": "https://www.nasdaq.com/articles/hut-8-q3-earnings-call-highlights",
+     "date": "2026-11-04",
+     "publisher": "MarketBeat"
+    }
+   ]
+  },
+  "filings": [
+   {
+    "form": "8-K",
+    "filingDate": "2026-12-01",
+    "itemsKo": [
+     "중요 계약 체결",
+     "기타 중요사건",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1964789/000110465926133026/tm2630922d1_8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-11-30",
+    "itemsKo": [
+     "기타 중요사건",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1964789/000110465926132818/tm2630556d1_8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-11-04",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1964789/000110465926122347/tm2628741d1_8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-09-28",
+    "itemsKo": [
+     "중요 계약 체결",
+     "2.03",
+     "Reg FD 공시",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1964789/000110465926111154/tm2625691d1_8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-08-04",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1964789/000110465926090041/tm2621890d1_8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-07-20",
+    "itemsKo": [
+     "기타 중요사건",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1964789/000110465926084862/tm2620835d1_8k.htm"
+   }
+  ],
+  "krReports": {
+   "total": 1,
+   "reports": [
+    {
+     "date": "2026-10-28",
+     "broker": "키움증권",
+     "analyst": "박기현",
+     "title": "[허트 8 (NAS:HUT)] 가장 단단한 계약의 소유자",
+     "summary": "- 부지·전력을 확보해 데이터센터를 짓고 15년 임대하는 파워드셸 임대인- 계약 949MW(IT) 전부 AA- 이상 신용, 추정상 계약분만으로 현 주가 수준을 상회- 계약 신용은 커버리지 최상, 센티 회복 시 River Bend 확장 부각",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmielgezezkciggcgxegck.pdf",
+     "pages": "5"
+    }
+   ]
+  }
+ },
+ "cnbc": [
+  {
+   "title": "Stock winners and losers as Anthropic passes OpenAI as hottest AI upstart",
+   "url": "https://www.cnbc.com/2026/08/19/stock-winners-and-losers-as-anthropic-passes-openai-as-hottest-ai-upstart.html",
+   "date": "2026-08-19",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Watch CNBC’s full discussion on markets and election with the ‘Squawk on the Street’ crew",
+   "url": "https://www.cnbc.com/video/2026/11/04/watch-cnbcas-full-discussion-with-the-asquawk-on-the-streeta-crew.html",
+   "date": "2026-11-04",
+   "publisher": "CNBC",
+   "kind": "video"
+  }
+ ],
+ "kis": {
+  "ticker": "HUT",
+  "fetchedAt": "2026-12-04",
+  "source": "한국투자증권 Open API",
+  "per": 13.41,
+  "pbr": 5.06,
+  "eps": 4.81,
+  "bps": 12.75,
+  "shares": 120038000,
+  "marketCapM": 7742,
+  "high52": 140.8,
+  "high52Date": "2026-06-02",
+  "low52": 34.18,
+  "low52Date": "2025-12-16",
+  "last": 64.5,
+  "prevClose": 67.99,
+  "nameKo": "허트 8",
+  "nameEn": "HUT 8 CORP",
+  "listedOn": "2021-06-15",
+  "exchange": "나스닥",
+  "listedShares": 120038000
+ }
+}
