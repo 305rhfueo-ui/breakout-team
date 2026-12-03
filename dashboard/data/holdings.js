@@ -1,5 +1,5 @@
 window.HOLDINGS_DATA = {
-  "updated": "2026-12-03T13:00:10.613Z",
+  "updated": "2026-12-03T22:10:13.680Z",
   "source": "trades.json",
   "sourceUrl": "https://305rhfueo-ui.github.io/trading-journal/",
   "holdings": [
@@ -7,6 +7,21 @@ window.HOLDINGS_DATA = {
       "ticker": "PLTR",
       "side": "long",
       "items": [
+        {
+          "type": "news",
+          "title": "Palantir Is Down 13% From Its High. Here's the Price at Which I'd Buy",
+          "url": "https://www.nasdaq.com/articles/palantir-down-13-its-high-heres-price-which-id-buy",
+          "date": "2026-12-03",
+          "publisher": "The Motley Fool",
+          "ko": "팔란티어, 고점 대비 13% 하락… 필자가 사고 싶은 가격 제시",
+          "tone": "neutral",
+          "isNew": true,
+          "headline": "팔란티어, 고점 대비 13% 하락… 필자가 사고 싶은 가격 제시",
+          "easy": "팔란티어 주가가 고점보다 13% 내려왔다는 투자 칼럼입니다. 제목과 요약에 따르면 최근 3년간 성장세가 가속됐다는 점을 짚고, 필자가 매수하고 싶은 가격대를 제시한 글입니다. 본문은 확인하지 못해 구체적인 가격이나 근거는 기사에 안 나왔습니다.",
+          "whyMatters": "보유 중이라면 고점 대비 조정 구간이라는 점을 확인할 수 있는 정도의 개인 의견 글이며, 실적이나 사업 변화 같은 새 사실은 담겨 있지 않습니다.",
+          "quote": null,
+          "read": false
+        },
         {
           "type": "news",
           "title": "Palantir Stock Nearly Flat Over a Year: Is PLTR Worth Buying Now?",
@@ -128,21 +143,6 @@ window.HOLDINGS_DATA = {
           "read": false
         },
         {
-          "type": "news",
-          "title": "Is Palantir Stock a Buy After Poland Signed a Deal to Use Its AI Software Across Its Military?",
-          "url": "https://www.nasdaq.com/articles/palantir-stock-buy-after-poland-signed-deal-use-its-ai-software-across-its-military",
-          "date": "2026-11-28",
-          "publisher": "The Motley Fool",
-          "ko": "폴란드 국방부가 팔란티어 AI 소프트웨어를 전군에 도입하기로 했다",
-          "tone": "good",
-          "isNew": false,
-          "headline": "폴란드 국방부가 팔란티어 AI 소프트웨어를 전군에 도입하기로 했다",
-          "easy": "폴란드 국방부가 11월 27일 팔란티어의 AI 의사결정 지원 소프트웨어를 모든 군 부문에서 쓰기로 하는 계약을 맺었다. 기사 제목은 이것이 주식 매수 신호인지 묻고 있다. 계약 금액 등 세부 내용은 본문을 읽지 못해 기사에 안 나왔다.",
-          "whyMatters": "해외 정부·국방 고객이 늘어난다는 신호라 보유자에게는 우호적인 소식이다. 계약 규모는 확인되지 않았다.",
-          "quote": null,
-          "read": false
-        },
-        {
           "type": "report",
           "title": "[팔란티어 테크 (NAS:PLTR)] AI 도입을 실적으로 증명",
           "url": "https://rreport.einfomax.co.kr/report/eqmzimgzlgkgeglgcgxegci.pdf",
@@ -156,21 +156,6 @@ window.HOLDINGS_DATA = {
           "whyMatters": "보유 중이라면 실적이 예상치를 웃돌고 가이던스도 제시된 점은 가격에 유리한 재료다. 다만 이 요약만으로는 주가 반응이나 밸류에이션 부담은 알 수 없다.",
           "quote": null,
           "read": false
-        },
-        {
-          "type": "cnbc",
-          "title": "Trump bought Nvidia, Palantir, SpaceX as federal deals, White House ties grew",
-          "url": "https://www.cnbc.com/2026/11/19/trump-nvidia-spacex-palantir-stock-trades-september.html",
-          "date": "2026-11-19",
-          "publisher": "CNBC",
-          "ko": "트럼프 계좌, 팔란티어 계약 직전 주식 매수 공시",
-          "tone": "neutral",
-          "isNew": false,
-          "headline": "트럼프 계좌, 팔란티어 계약 직전 주식 매수 공시",
-          "easy": "백악관은 독립 운용역이 모든 결정을 내리며 대통령이나 가족은 관여하지 않는다고 밝혔고, 트럼프가 거래를 지시했다는 증거는 없다고 기사는 전한다.",
-          "whyMatters": "팔란티어가 연방 정부 계약에 크게 기대는 회사라는 점과, 이해충돌 논란이 정치적 주목을 받을 수 있다는 점이 드러난 기사다. 다만 기사는 위법 증거가 없다고 밝히며, 매수 금액도 소액 범위다.",
-          "quote": "There is no evidence Trump directed the transactions or that his managers knew government decisions in advance.",
-          "read": true
         }
       ]
     }
