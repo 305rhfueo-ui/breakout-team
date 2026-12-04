@@ -1,5 +1,5 @@
 window.HOLDINGS_DATA = {
-  "updated": "2026-12-04T13:00:13.804Z",
+  "updated": "2026-12-04T22:10:12.510Z",
   "source": "trades.json",
   "sourceUrl": "https://305rhfueo-ui.github.io/trading-journal/",
   "holdings": [
@@ -9,13 +9,28 @@ window.HOLDINGS_DATA = {
       "items": [
         {
           "type": "news",
+          "title": "Is Palantir Technologies (PLTR) a Buy as Wall Street Analysts Look Optimistic?",
+          "url": "https://www.nasdaq.com/articles/palantir-technologies-pltr-buy-wall-street-analysts-look-optimistic",
+          "date": "2026-12-04",
+          "publisher": "Zacks",
+          "ko": "팔란티어, 월가 평균 추천은 매수지만 신뢰도엔 의문",
+          "tone": "neutral",
+          "isNew": true,
+          "headline": "팔란티어, 월가 평균 추천은 매수지만 신뢰도엔 의문",
+          "easy": "증권사 평균 추천(ABR) 기준으로는 팔란티어(PLTR)를 포트폴리오에 담을 만하다는 내용이다. 다만 월가 애널리스트의 지나치게 낙관적인 추천이 이 지표의 효과에 의문을 던진다고 한다. 본문은 확인하지 못했고 제목·요약만 봤으며, 구체적인 수치는 기사에 안 나왔다.",
+          "whyMatters": "보유 중이라면 애널리스트 의견이 우호적이라는 점은 참고할 만하지만, 낙관 편향 가능성이 있어 그 자체가 주가 상승을 보장하지는 않는다.",
+          "quote": null,
+          "read": false
+        },
+        {
+          "type": "news",
           "title": "Is Palantir Still a Millionaire-Maker Stock?",
           "url": "https://www.nasdaq.com/articles/palantir-still-millionaire-maker-stock",
           "date": "2026-12-04",
           "publisher": "The Motley Fool",
           "ko": "팔란티어가 분기마다 시장 예상을 웃돈다는 기사",
           "tone": "neutral",
-          "isNew": true,
+          "isNew": false,
           "headline": "팔란티어가 분기마다 시장 예상을 웃돈다는 기사",
           "easy": "제목과 요약만 확인된 기사다. 팔란티어가 매 분기 월가의 매출·이익 예상치를 넘어서고 있다고 소개하며, 지금도 큰 수익을 낼 종목인지 묻는다. 본문이 없어 구체적인 근거와 결론은 기사에 안 나왔다.",
           "whyMatters": "실적이 예상을 계속 웃돈다는 내용은 보유자에게 긍정적인 배경이다. 다만 본문을 읽지 못해 주가 전망이나 밸류에이션 논의는 확인되지 않았다.",
@@ -124,21 +139,6 @@ window.HOLDINGS_DATA = {
           "headline": "팔란티어, 175달러 미만에서 살 만한지 따져보는 기사",
           "easy": "기사 본문은 확인하지 못했고 제목과 요약만 봤다. 요약에는 팔란티어의 성장률이 최근 분기에 빨라지고 있다고 나온다. 제목은 주가가 175달러 아래일 때 매수할 만한지 묻는 내용이다. 구체적인 실적 수치나 결론은 기사에 안 나왔다.",
           "whyMatters": "보유 중이라면 성장 가속이라는 긍정적 시각이 담긴 의견성 기사지만, 세부 근거는 확인되지 않아 참고 수준이다.",
-          "quote": null,
-          "read": false
-        },
-        {
-          "type": "news",
-          "title": "Billionaire Stanley Druckenmiller Sold Nvidia and Palantir Stock Earlier in the AI Boom. He Just Bought 1 of Them Back.",
-          "url": "https://www.nasdaq.com/articles/billionaire-stanley-druckenmiller-sold-nvidia-and-palantir-stock-earlier-ai-boom-he-just",
-          "date": "2026-11-30",
-          "publisher": "The Motley Fool",
-          "ko": "드러켄밀러, 엔비디아·팔란티어 중 한 종목을 다시 사들였다",
-          "tone": "neutral",
-          "isNew": false,
-          "headline": "드러켄밀러, 엔비디아·팔란티어 중 한 종목을 다시 사들였다",
-          "easy": "억만장자 투자자 스탠리 드러켄밀러가 AI 붐 초기에 팔았던 엔비디아와 팔란티어 중 하나를 다시 샀다는 내용이다. 기사 본문을 읽지 못해 어느 종목인지, 규모가 얼마인지는 확인되지 않았다. 제목과 요약에는 엔비디아가 한때 그의 최대 보유 종목 중 하나였다고만 나온다.",
-          "whyMatters": "유명 투자자의 매매 소식이지만 팔란티어를 다시 샀는지는 이 요약만으로 알 수 없어, 보유 포지션에 미치는 영향은 판단하기 어렵다.",
           "quote": null,
           "read": false
         },
