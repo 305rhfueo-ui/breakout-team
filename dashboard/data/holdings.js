@@ -1,5 +1,5 @@
 window.HOLDINGS_DATA = {
-  "updated": "2026-12-03T22:10:13.680Z",
+  "updated": "2026-12-04T13:00:13.804Z",
   "source": "trades.json",
   "sourceUrl": "https://305rhfueo-ui.github.io/trading-journal/",
   "holdings": [
@@ -9,13 +9,28 @@ window.HOLDINGS_DATA = {
       "items": [
         {
           "type": "news",
+          "title": "Is Palantir Still a Millionaire-Maker Stock?",
+          "url": "https://www.nasdaq.com/articles/palantir-still-millionaire-maker-stock",
+          "date": "2026-12-04",
+          "publisher": "The Motley Fool",
+          "ko": "팔란티어가 분기마다 시장 예상을 웃돈다는 기사",
+          "tone": "neutral",
+          "isNew": true,
+          "headline": "팔란티어가 분기마다 시장 예상을 웃돈다는 기사",
+          "easy": "제목과 요약만 확인된 기사다. 팔란티어가 매 분기 월가의 매출·이익 예상치를 넘어서고 있다고 소개하며, 지금도 큰 수익을 낼 종목인지 묻는다. 본문이 없어 구체적인 근거와 결론은 기사에 안 나왔다.",
+          "whyMatters": "실적이 예상을 계속 웃돈다는 내용은 보유자에게 긍정적인 배경이다. 다만 본문을 읽지 못해 주가 전망이나 밸류에이션 논의는 확인되지 않았다.",
+          "quote": null,
+          "read": false
+        },
+        {
+          "type": "news",
           "title": "Palantir Is Down 13% From Its High. Here's the Price at Which I'd Buy",
           "url": "https://www.nasdaq.com/articles/palantir-down-13-its-high-heres-price-which-id-buy",
           "date": "2026-12-03",
           "publisher": "The Motley Fool",
           "ko": "팔란티어, 고점 대비 13% 하락… 필자가 사고 싶은 가격 제시",
           "tone": "neutral",
-          "isNew": true,
+          "isNew": false,
           "headline": "팔란티어, 고점 대비 13% 하락… 필자가 사고 싶은 가격 제시",
           "easy": "팔란티어 주가가 고점보다 13% 내려왔다는 투자 칼럼입니다. 제목과 요약에 따르면 최근 3년간 성장세가 가속됐다는 점을 짚고, 필자가 매수하고 싶은 가격대를 제시한 글입니다. 본문은 확인하지 못해 구체적인 가격이나 근거는 기사에 안 나왔습니다.",
           "whyMatters": "보유 중이라면 고점 대비 조정 구간이라는 점을 확인할 수 있는 정도의 개인 의견 글이며, 실적이나 사업 변화 같은 새 사실은 담겨 있지 않습니다.",
@@ -128,32 +143,17 @@ window.HOLDINGS_DATA = {
           "read": false
         },
         {
-          "type": "news",
-          "title": "Palantir's Sales Multiple Has Nearly Halved This Year. Revenue, Not the Stock, Did the Work.",
-          "url": "https://www.nasdaq.com/articles/palantirs-sales-multiple-has-nearly-halved-year-revenue-not-stock-did-work",
-          "date": "2026-11-30",
-          "publisher": "The Motley Fool",
-          "ko": "팔란티어 매출 대비 주가 배수가 올해 110에서 60.75로 낮아졌다",
-          "tone": "neutral",
-          "isNew": false,
-          "headline": "팔란티어 매출 대비 주가 배수가 올해 110에서 60.75로 낮아졌다",
-          "easy": "팔란티어의 주가매출비율(P/S)이 올해 약 110에서 60.75로 내려갔다는 기사다. 제목은 이런 하락이 주가 때문이 아니라 매출 성장 덕분이라고 말한다. 본문은 읽지 못해 세부 내용은 기사에 안 나왔다.",
-          "whyMatters": "주가가 아닌 매출이 커져 밸류에이션 부담이 줄었다는 해석이다. 다만 60.75배도 여전히 높은 수준이라 기대가 크다는 점은 남는다.",
-          "quote": null,
-          "read": false
-        },
-        {
           "type": "report",
           "title": "[팔란티어 테크 (NAS:PLTR)] AI 도입을 실적으로 증명",
-          "url": "https://rreport.einfomax.co.kr/report/eqmzimgzlgkgeglgcgxegci.pdf",
+          "url": "https://rreport.einfomax.co.kr/report/eqmzimgzlgkgeglgcgxegck.pdf",
           "date": "2026-11-23",
           "publisher": "한화증권 신승윤",
-          "ko": "팔란티어 분기 매출 23.1억 달러, 예상치 웃돌았다",
+          "ko": "팔란티어 매출이 96% 늘며 시장 예상을 넘어섰다",
           "tone": "good",
           "isNew": false,
-          "headline": "팔란티어 분기 매출 23.1억 달러, 예상치 웃돌았다",
-          "easy": "국내 증권사 리포트 요약에 따르면 팔란티어의 분기 매출은 23.1억 달러로 전년보다 95.9% 늘었고, 컨센서스 21.7억 달러를 넘어섰다. 조정 EPS도 0.44달러로 컨센서스 0.41달러보다 높았다. 상업 부문(11.7억 달러)과 정부 부문(11.5억 달러)이 함께 성장했고, 4분기 매출 가이던스는 중간값 26.5억 달러로 제시됐다. 리포트 본문은 없어 요약만 참고했다.",
-          "whyMatters": "보유 중이라면 실적이 예상치를 웃돌고 가이던스도 제시된 점은 가격에 유리한 재료다. 다만 이 요약만으로는 주가 반응이나 밸류에이션 부담은 알 수 없다.",
+          "headline": "팔란티어 매출이 96% 늘며 시장 예상을 넘어섰다",
+          "easy": "증권사 리포트 요약에 따르면 매출은 23.1억 달러로 전년 대비 +95.9% 늘었고 컨센서스 21.7억 달러를 넘었다. 조정 EPS도 0.44달러로 컨센서스 0.41달러보다 높았다. 상업 부문 매출이 11.7억 달러(+113.3%), 정부 부문이 11.5억 달러(+81.7%)로 두 부문 모두 크게 성장했다. 가이던스는 4Q26 매출 26.5억 달러, 2026년 연간 매출 85.3억 달러, FCF 49억 달러다.",
+          "whyMatters": "실적과 가이던스가 모두 견조해 가격 상승을 기대하는 보유자에게 유리한 소식이다. 다만 주가 반응이나 밸류에이션은 요약에 나오지 않았다.",
           "quote": null,
           "read": false
         }
