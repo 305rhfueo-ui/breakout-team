@@ -1,0 +1,769 @@
+{
+ "ticker": "DOCU",
+ "date": "2026-12-05",
+ "session": "2026-12-04",
+ "source": "list",
+ "plan": {
+  "ticker": "DOCU",
+  "name": "도큐사인",
+  "sector": "Technology",
+  "industry": "Software - Application",
+  "price": 88.27999877929688,
+  "grade": "C",
+  "state": "post",
+  "pivot": 85.9,
+  "stop": 82.85,
+  "distToPivotPct": 2.77,
+  "distToPivotAdr": 0.66,
+  "riskPerSharePct": 3.55,
+  "adrPct": 4.17,
+  "extensionAdr": 2.4,
+  "breakDate": "2026-12-04",
+  "metrics": {
+   "baseBars": 31,
+   "baseWeeks": 6.2,
+   "depthPct": 13.7,
+   "priorMovePct": 67.7,
+   "higherLows": 0,
+   "contraction": 1.33,
+   "closeRange10Adr": 2.1,
+   "surf10": -0.46,
+   "surf20": -0.53,
+   "slope20": -0.79,
+   "baseLow": 74.15,
+   "lastSwingLow": 74.15
+  },
+  "reasons": [
+   "선행 상승 +68%",
+   "베이스 6.2주",
+   "깊이 13.7%",
+   "✗ 저점 상승 0회",
+   "진폭 1.33배 · 10일 종가폭 2.1 ADR",
+   "✗ 10일선 -0.5 ADR · 20일선 -0.5 ADR",
+   "✗ 20일선 기울기 -0.79%"
+  ],
+  "earnings": null
+ },
+ "site": {
+  "rs": {
+   "m1": {
+    "v": 0.10722644739884525,
+    "pct": 84.98647430117224
+   },
+   "m3": {
+    "v": 0.41727114864197595,
+    "pct": 96.88908926961226
+   },
+   "m6": {
+    "v": 1.1160435449238886,
+    "pct": 99.14337240757439
+   }
+  },
+  "ret1m": 11.86,
+  "ret3m": 34.16,
+  "ret6m": 99.75,
+  "marketCap": "14.34B",
+  "volx": 3.87,
+  "volSurgeWk": 3,
+  "high52": 94.58,
+  "newHigh52": false,
+  "adr": 4.17,
+  "div50": 14.73,
+  "div200": 52.27,
+  "targetStatus": false,
+  "saleCy": 8.86,
+  "saleNy": 8,
+  "epsCy": 20.34,
+  "epsNy": 12.88,
+  "cyTrend": 0,
+  "nyTrend": 0.12,
+  "est": {
+   "cyCur": 4.62108,
+   "cy30": 4.62106,
+   "nyCur": 5.21605,
+   "ny30": 5.21004
+  },
+  "fs": {
+   "sale": [
+    8.72,
+    7.81,
+    8.42
+   ],
+   "ni": [
+    8.48,
+    8.16,
+    34.13
+   ],
+   "opm": null,
+   "updated": "2026-06-12 09:05:47"
+  },
+  "qualifiedBy": [
+   "6mo"
+  ],
+  "top2Since": {
+   "m1": null,
+   "m3": null,
+   "m6": "2026-12-04"
+  },
+  "top2Streak": {
+   "m1": 0,
+   "m3": 0,
+   "m6": 1
+  }
+ },
+ "eye": null,
+ "detail": {
+  "fetchedAt": "2026-12-05",
+  "nameKo": "도큐사인",
+  "nameEn": "DOCUSIGN INC",
+  "financials": {
+   "profitLabel": "영업이익",
+   "marginLabel": "영업이익률",
+   "unit": "USD",
+   "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001261333&type=10-Q",
+   "quarters": [
+    {
+     "periodEnd": "2026-07-31",
+     "derived": false,
+     "revenue": 875746000,
+     "profit": 117621000,
+     "netIncome": 77715000,
+     "margin": 13.4,
+     "yoy": {
+      "revenue": 9.4,
+      "profit": 80.3,
+      "netIncome": 23.4,
+      "priorEnd": "2025-07-31"
+     }
+    },
+    {
+     "periodEnd": "2026-04-30",
+     "derived": false,
+     "revenue": 830235000,
+     "profit": 111309000,
+     "netIncome": 78197000,
+     "margin": 13.4,
+     "yoy": {
+      "revenue": 8.7,
+      "profit": 84.7,
+      "netIncome": 8.5,
+      "priorEnd": "2025-04-30"
+     }
+    },
+    {
+     "periodEnd": "2026-01-31",
+     "derived": true,
+     "revenue": 836860000,
+     "profit": 87742000,
+     "netIncome": 90318000,
+     "margin": 10.5,
+     "yoy": {
+      "revenue": 7.8,
+      "profit": 45.1,
+      "netIncome": 8.2,
+      "priorEnd": "2025-01-31"
+     }
+    },
+    {
+     "periodEnd": "2025-10-31",
+     "derived": false,
+     "revenue": 818350000,
+     "profit": 85355000,
+     "netIncome": 83725000,
+     "margin": 10.4,
+     "yoy": {
+      "revenue": 8.4,
+      "profit": 44.6,
+      "netIncome": 34.1,
+      "priorEnd": "2024-10-31"
+     }
+    }
+   ]
+  },
+  "news": {
+   "items": [
+    {
+     "title": "Buy the Spike in Docusign (DOCU) Stock After Strong Q3 Earnings?",
+     "url": "https://www.nasdaq.com/articles/buy-spike-docusign-docu-stock-after-strong-q3-earnings",
+     "date": "2026-12-04",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "DocuSign: 3 Key Takeaways for Long-Term Investors",
+     "url": "https://www.nasdaq.com/articles/docusign-3-key-takeaways-long-term-investors",
+     "date": "2026-12-04",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "Why Docusign Stock Popped on Friday",
+     "url": "https://www.nasdaq.com/articles/why-docusign-stock-popped-friday",
+     "date": "2026-12-04",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "DocuSign (DOCU) Q3 2027 Earnings Call Transcript",
+     "url": "https://www.nasdaq.com/articles/docusign-docu-q3-2027-earnings-call-transcript",
+     "date": "2026-12-04",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "Docusign, Inc. Reports Third Quarter Fiscal 2027 Financial Results and Increases Guidance",
+     "url": "https://www.nasdaq.com/articles/docusign-inc-reports-third-quarter-fiscal-2027-financial-results-and-increases-guidance",
+     "date": "2026-12-04",
+     "publisher": "Fintel"
+    },
+    {
+     "title": "Docusign Operating Income Jumps 63%: Rapid Earnings Reaction",
+     "url": "https://www.nasdaq.com/articles/docusign-operating-income-jumps-63-rapid-earnings-reaction",
+     "date": "2026-12-03",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "Docusign Q3 Profit Rises 32%; Raises FY27 Outlook",
+     "url": "https://www.nasdaq.com/articles/docusign-q3-profit-rises-32-raises-fy27-outlook",
+     "date": "2026-12-03",
+     "publisher": "RTTNews"
+    },
+    {
+     "title": "DOCUSIGN INC Profit Climbs In Q3",
+     "url": "https://www.nasdaq.com/articles/docusign-inc-profit-climbs-q3",
+     "date": "2026-12-03",
+     "publisher": "RTTNews"
+    }
+   ]
+  },
+  "filings": [
+   {
+    "form": "8-K",
+    "filingDate": "2026-12-03",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1261333/000126133326000108/docu-20261203.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-09-03",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1261333/000126133326000088/docu-20260903.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-06-04",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1261333/000126133326000072/docu-20260604.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-06-03",
+    "itemsKo": [
+     "주주총회 표결",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1261333/000110465926070097/tm2616614d1_8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-05-06",
+    "itemsKo": [
+     "임원 변동",
+     "Reg FD 공시",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1261333/000126133326000050/docu-20260502.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-03-17",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1261333/000126133326000017/docu-20260317.htm"
+   }
+  ],
+  "krReports": {
+   "total": 0,
+   "reports": []
+  }
+ },
+ "detailNote": null,
+ "reportPdfs": [],
+ "cnbc": [
+  {
+   "title": "Stocks making the biggest moves premarket: AMC, Lululemon, Adobe",
+   "url": "https://www.cnbc.com/2026/09/04/stocks-making-the-biggest-moves-premarket-.html",
+   "date": "2026-09-04",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Stocks making the biggest moves after hours: Lululemon, Zscaler & more",
+   "url": "https://www.cnbc.com/2026/09/03/stocks-making-the-biggest-moves-after-hours-lulu-zs-gwre.html",
+   "date": "2026-09-03",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Allan Thygesen, Docusign CEO: Fortt Knox Earnings",
+   "url": "https://www.cnbc.com/video/2026/12/04/allan-thygesen-docusign-ceo-fortt-knox-earnings.html",
+   "date": "2026-12-04",
+   "publisher": "CNBC",
+   "kind": "video"
+  },
+  {
+   "title": "Final Trades: Netflix, AbbVie and Docusign",
+   "url": "https://www.cnbc.com/video/2026/10/12/final-trades-netflix-abbvie-and-docusign.html",
+   "date": "2026-10-12",
+   "publisher": "CNBC",
+   "kind": "video"
+  },
+  {
+   "title": "Allan Thygesen, DocuSign CEO: Fortt Knox Earnings",
+   "url": "https://www.cnbc.com/video/2026/09/10/allan-thygesen-docusign-ceo-fortt-knox-earnings.html",
+   "date": "2026-09-10",
+   "publisher": "CNBC",
+   "kind": "video"
+  }
+ ],
+ "kis": {
+  "ticker": "DOCU",
+  "fetchedAt": "2026-12-05",
+  "source": "한국투자증권 Open API",
+  "per": 53.84,
+  "pbr": 9.69,
+  "eps": 1.64,
+  "bps": 9.13,
+  "shares": 186902000,
+  "marketCapM": 16543,
+  "high52": 93.34,
+  "high52Date": "2026-12-04",
+  "low52": 40.16,
+  "low52Date": "2026-02-25",
+  "last": 88.5121,
+  "prevClose": 76.72,
+  "nameKo": "도큐사인",
+  "nameEn": "DOCUSIGN INC",
+  "listedOn": "2018-04-26",
+  "exchange": "나스닥",
+  "listedShares": 186902000
+ },
+ "estimates": {
+  "ticker": "DOCU",
+  "url": "https://finance.yahoo.com/quote/DOCU/analysis/",
+  "fetchedAt": "2026-12-05",
+  "source": "Yahoo Finance",
+  "periods": [
+   {
+    "period": "0q",
+    "endDate": "2027-01-31",
+    "eps": 1.18,
+    "epsLow": 1.17,
+    "epsHigh": 1.19,
+    "epsYearAgo": 1.01,
+    "epsAnalysts": 6,
+    "epsGrowth": 16.7,
+    "epsCur": "USD",
+    "rev": 910533600,
+    "revAnalysts": 10,
+    "revYearAgo": 836860000,
+    "revGrowth": 8.8,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-04-30",
+    "eps": 1.21,
+    "epsLow": 1.14,
+    "epsHigh": 1.32,
+    "epsYearAgo": 1.09,
+    "epsAnalysts": 13,
+    "epsGrowth": 11.1,
+    "epsCur": "USD",
+    "rev": 896081640,
+    "revAnalysts": 11,
+    "revYearAgo": 830235000,
+    "revGrowth": 7.9,
+    "revCur": "USD"
+   },
+   {
+    "period": "0y",
+    "endDate": "2027-01-31",
+    "eps": 4.68,
+    "epsLow": 4.67,
+    "epsHigh": 4.69,
+    "epsYearAgo": 3.84,
+    "epsAnalysts": 8,
+    "epsGrowth": 21.8,
+    "epsCur": "USD",
+    "rev": 3507531140,
+    "revAnalysts": 14,
+    "revYearAgo": 3219500000,
+    "revGrowth": 8.9,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1y",
+    "endDate": "2028-01-31",
+    "eps": 5.21,
+    "epsLow": 4.96,
+    "epsHigh": 5.63,
+    "epsYearAgo": 4.68,
+    "epsAnalysts": 19,
+    "epsGrowth": 11.5,
+    "epsCur": "USD",
+    "rev": 3788829390,
+    "revAnalysts": 18,
+    "revYearAgo": 3507531140,
+    "revGrowth": 8,
+    "revCur": "USD"
+   }
+  ],
+  "changes": [
+   {
+    "period": "0q",
+    "endDate": "2027-01-31",
+    "cur": "USD",
+    "now": 1.18,
+    "d7": -0.8,
+    "d30": -0.8,
+    "d90": -0.7,
+    "ago90": 1.19,
+    "up7": 5,
+    "up30": 5,
+    "down7": 9,
+    "down30": 9
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-04-30",
+    "cur": "USD",
+    "now": 1.21,
+    "d7": -0.8,
+    "d30": -0.8,
+    "d90": -0.9,
+    "ago90": 1.22,
+    "up7": 7,
+    "up30": 7,
+    "down7": 3,
+    "down30": 3
+   },
+   {
+    "period": "0y",
+    "endDate": "2027-01-31",
+    "cur": "USD",
+    "now": 4.68,
+    "d7": 1.2,
+    "d30": 1.2,
+    "d90": 1.4,
+    "ago90": 4.61,
+    "up7": 1,
+    "up30": 19,
+    "down7": 0,
+    "down30": 0
+   },
+   {
+    "period": "+1y",
+    "endDate": "2028-01-31",
+    "cur": "USD",
+    "now": 5.21,
+    "d7": 0,
+    "d30": 0.1,
+    "d90": 0.5,
+    "ago90": 5.19,
+    "up7": 17,
+    "up30": 17,
+    "down7": 2,
+    "down30": 2
+   }
+  ],
+  "surprises": [
+   {
+    "quarter": "2026-10-31",
+    "actual": 1.25,
+    "estimate": 1.18,
+    "surprisePct": 6,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-07-31",
+    "actual": 1.16,
+    "estimate": 1.09,
+    "surprisePct": 6.9,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-04-30",
+    "actual": 1.09,
+    "estimate": 0.99,
+    "surprisePct": 9.7,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-01-31",
+    "actual": 1.01,
+    "estimate": 0.95,
+    "surprisePct": 6.4,
+    "cur": "USD"
+   }
+  ],
+  "beats": 4,
+  "ratings": {
+   "upgrades": 0,
+   "downgrades": 0,
+   "initiations": 0,
+   "ptRaised": 10,
+   "ptLowered": 0,
+   "total": 10,
+   "recent": [
+    {
+     "date": "2026-12-04",
+     "firm": "Wells Fargo",
+     "action": "main",
+     "from": "Equal-Weight",
+     "to": "Equal-Weight",
+     "ptAction": "Raises",
+     "pt": 70,
+     "ptPrior": 60
+    },
+    {
+     "date": "2026-12-04",
+     "firm": "UBS",
+     "action": "main",
+     "from": "Neutral",
+     "to": "Neutral",
+     "ptAction": "Raises",
+     "pt": 90,
+     "ptPrior": 85
+    },
+    {
+     "date": "2026-12-04",
+     "firm": "JP Morgan",
+     "action": "main",
+     "from": "Neutral",
+     "to": "Neutral",
+     "ptAction": "Raises",
+     "pt": 84,
+     "ptPrior": 75
+    },
+    {
+     "date": "2026-12-04",
+     "firm": "Citizens",
+     "action": "main",
+     "from": "Market Outperform",
+     "to": "Market Outperform",
+     "ptAction": "Raises",
+     "pt": 110,
+     "ptPrior": 86
+    },
+    {
+     "date": "2026-12-04",
+     "firm": "Jefferies",
+     "action": "main",
+     "from": "Hold",
+     "to": "Hold",
+     "ptAction": "Raises",
+     "pt": 85,
+     "ptPrior": 75
+    },
+    {
+     "date": "2026-12-04",
+     "firm": "Morgan Stanley",
+     "action": "main",
+     "from": "Equal-Weight",
+     "to": "Equal-Weight",
+     "ptAction": "Raises",
+     "pt": 84,
+     "ptPrior": 75
+    },
+    {
+     "date": "2026-12-04",
+     "firm": "Piper Sandler",
+     "action": "main",
+     "from": "Neutral",
+     "to": "Neutral",
+     "ptAction": "Raises",
+     "pt": 82,
+     "ptPrior": 75
+    },
+    {
+     "date": "2026-12-04",
+     "firm": "Baird",
+     "action": "main",
+     "from": "Neutral",
+     "to": "Neutral",
+     "ptAction": "Raises",
+     "pt": 85,
+     "ptPrior": 72
+    },
+    {
+     "date": "2026-12-04",
+     "firm": "BTIG",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Raises",
+     "pt": 95,
+     "ptPrior": 90
+    },
+    {
+     "date": "2026-11-18",
+     "firm": "BTIG",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Raises",
+     "pt": 90,
+     "ptPrior": 75
+    }
+   ]
+  },
+  "nextEarnings": {
+   "date": "2027-03-16",
+   "upcoming": true,
+   "estimated": true
+  }
+ },
+ "chart": {
+  "lastBar": "2026-12-04",
+  "numbers": {
+   "price": 88.28,
+   "ma20": 78.79,
+   "ma50": 76.95,
+   "ma150": 61.79,
+   "distMA50": 14.73,
+   "periodHigh": 107.86,
+   "pullbackFromHigh": -18.15,
+   "volRatio20": 3.5,
+   "dryUpRatio": 1.8
+  },
+  "last10": [
+   {
+    "d": "2026-11-20",
+    "o": 74.51,
+    "h": 77.62,
+    "l": 74.15,
+    "c": 74.56,
+    "v": 2444300,
+    "clsPos": 12,
+    "gapPct": -0.73
+   },
+   {
+    "d": "2026-11-23",
+    "o": 75.4,
+    "h": 77.14,
+    "l": 74.57,
+    "c": 77.04,
+    "v": 1828100,
+    "clsPos": 96,
+    "gapPct": 1.13
+   },
+   {
+    "d": "2026-11-24",
+    "o": 76.67,
+    "h": 81.31,
+    "l": 76.04,
+    "c": 80.04,
+    "v": 1992400,
+    "clsPos": 76,
+    "gapPct": -0.48
+   },
+   {
+    "d": "2026-11-25",
+    "o": 79.65,
+    "h": 81.59,
+    "l": 78.6,
+    "c": 80.75,
+    "v": 2204000,
+    "clsPos": 72,
+    "gapPct": -0.49
+   },
+   {
+    "d": "2026-11-27",
+    "o": 81.7,
+    "h": 82.66,
+    "l": 80.13,
+    "c": 80.71,
+    "v": 960200,
+    "clsPos": 23,
+    "gapPct": 1.18
+   },
+   {
+    "d": "2026-11-30",
+    "o": 79.68,
+    "h": 80.17,
+    "l": 77.08,
+    "c": 77.35,
+    "v": 2985000,
+    "clsPos": 9,
+    "gapPct": -1.28
+   },
+   {
+    "d": "2026-12-01",
+    "o": 76.5,
+    "h": 77.89,
+    "l": 75.68,
+    "c": 77.83,
+    "v": 2484700,
+    "clsPos": 97,
+    "gapPct": -1.1
+   },
+   {
+    "d": "2026-12-02",
+    "o": 78.46,
+    "h": 81.63,
+    "l": 77.76,
+    "c": 81.1,
+    "v": 3152700,
+    "clsPos": 86,
+    "gapPct": 0.81
+   },
+   {
+    "d": "2026-12-03",
+    "o": 79.23,
+    "h": 79.59,
+    "l": 75.38,
+    "c": 76.72,
+    "v": 7219000,
+    "clsPos": 32,
+    "gapPct": -2.31
+   },
+   {
+    "d": "2026-12-04",
+    "o": 86.21,
+    "h": 93.34,
+    "l": 86.21,
+    "c": 88.28,
+    "v": 10081487,
+    "clsPos": 29,
+    "gapPct": 12.37
+   }
+  ],
+  "png3m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/DOCU-3m.png",
+  "png6m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/DOCU-6m.png"
+ },
+ "market": {
+  "verdict": "red",
+  "ko": "🔴 10일선이 20일선 아래 33일째(2026-10-19부터) — 새로 사지 않고, 들고 있는 것도 정리 검토",
+  "finraKo": "🟢 빚내서 산 주식(마진부채)이 1년 전보다 +22.4% — 정상 범위",
+  "finraLevel": "normal"
+ },
+ "nDeep": {
+  "nVerdict": "충족",
+  "headline": "AI 계약관리 플랫폼 IAM 이 ARR 비중 15%를 넘기며 매출 재가속을 끌고 있다",
+  "researchedOn": "2026-11-17"
+ }
+}

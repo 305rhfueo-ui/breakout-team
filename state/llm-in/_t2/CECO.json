@@ -1,0 +1,218 @@
+{
+ "ticker": "CECO",
+ "sector": "Industrials",
+ "industry": "Pollution & Treatment Controls",
+ "nameKo": "CECO ENVIRONMENTAL CORP",
+ "site": {
+  "targetStatus": false,
+  "saleCy": 73.89,
+  "saleNy": 60.94,
+  "epsCy": 145.6,
+  "epsNy": 110.9,
+  "est": {
+   "cyCur": 2.18735,
+   "cy30": 2.29798,
+   "nyCur": 4.61318,
+   "ny30": 3.15644
+  },
+  "newHigh52": false,
+  "bbCenterBrk5d": true,
+  "fs": {
+   "sale": [
+    53.71,
+    16.54,
+    35.4
+   ],
+   "ni": [
+    -465.59,
+    -101.11,
+    -37.31
+   ],
+   "opm": [
+    -11.64,
+    0.91,
+    7.7
+   ],
+   "updated": "2026-09-21 06:21:43"
+  },
+  "qualifiedBy": [],
+  "top2Since": {
+   "m1": "2026-12-04",
+   "m3": null,
+   "m6": null
+  },
+  "top2Streak": {
+   "m1": 1,
+   "m3": 0,
+   "m6": 0
+  }
+ },
+ "detail": {
+  "fetchedAt": "2026-12-05",
+  "nameKo": "CECO ENVIRONMENTAL CORP",
+  "nameEn": "CECO ENVIRONMENTAL CORP",
+  "financials": {
+   "profitLabel": "영업이익",
+   "marginLabel": "영업이익률",
+   "unit": "USD",
+   "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000003197&type=10-Q",
+   "quarters": [
+    {
+     "periodEnd": "2026-09-30",
+     "derived": false,
+     "revenue": 404428000,
+     "profit": 10516000,
+     "netIncome": -2018000,
+     "margin": 2.6,
+     "yoy": {
+      "revenue": 104.7,
+      "profit": 11.9,
+      "netIncome": -234.6,
+      "priorEnd": "2025-09-30"
+     }
+    },
+    {
+     "periodEnd": "2026-06-30",
+     "derived": false,
+     "revenue": 284961000,
+     "profit": -33178000,
+     "netIncome": -34768000,
+     "margin": -11.6,
+     "yoy": {
+      "revenue": 53.7,
+      "profit": -283.7,
+      "netIncome": -465.6,
+      "priorEnd": "2025-06-30"
+     }
+    },
+    {
+     "periodEnd": "2026-03-31",
+     "derived": false,
+     "revenue": 205919000,
+     "profit": 1875000,
+     "netIncome": -398000,
+     "margin": 0.9,
+     "yoy": {
+      "revenue": 16.5,
+      "profit": -97,
+      "netIncome": -101.1,
+      "priorEnd": "2025-03-31"
+     }
+    },
+    {
+     "periodEnd": "2025-12-31",
+     "derived": true,
+     "revenue": 214694000,
+     "profit": 16528000,
+     "netIncome": 3058000,
+     "margin": 7.7,
+     "yoy": {
+      "revenue": 35.4,
+      "profit": 46.6,
+      "netIncome": -37.3,
+      "priorEnd": "2024-12-31"
+     }
+    }
+   ]
+  },
+  "news": {
+   "items": []
+  },
+  "filings": [
+   {
+    "form": "8-K",
+    "filingDate": "2026-11-09",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/3197/000119312526452685/ceco-20261109.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-10-05",
+    "itemsKo": [
+     "상장규정 위반",
+     "Reg FD 공시",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/3197/000119312526413794/ceco-20261002.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-08-10",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/3197/000119312526341191/ceco-20260810.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-06-09",
+    "itemsKo": [
+     "Reg FD 공시",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/3197/000119312526263664/ceco-20260609.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-06-01",
+    "itemsKo": [
+     "2.01",
+     "2.03",
+     "임원 변동",
+     "5.03",
+     "Reg FD 공시",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/3197/000110465926068661/tm2616015d2_8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-05-28",
+    "itemsKo": [
+     "임원 변동",
+     "주주총회 표결",
+     "Reg FD 공시",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/3197/000110465926067250/tm2615816d1_8k.htm"
+   }
+  ],
+  "krReports": {
+   "total": 0,
+   "reports": []
+  }
+ },
+ "cnbc": [],
+ "kis": {
+  "ticker": "CECO",
+  "fetchedAt": "2026-12-05",
+  "source": "한국투자증권 Open API",
+  "per": null,
+  "pbr": null,
+  "eps": null,
+  "bps": null,
+  "shares": null,
+  "marketCapM": null,
+  "high52": null,
+  "high52Date": null,
+  "low52": null,
+  "low52Date": null,
+  "last": null,
+  "prevClose": null,
+  "nameKo": "시코 인바이런멘틀",
+  "nameEn": "CECO ENVIRONMENTAL CORP",
+  "listedOn": null,
+  "exchange": "나스닥",
+  "listedShares": 58569800
+ }
+}

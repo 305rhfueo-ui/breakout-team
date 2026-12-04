@@ -1,0 +1,641 @@
+{
+ "ticker": "ALG",
+ "date": "2026-12-05",
+ "session": "2026-12-04",
+ "source": "list",
+ "plan": {
+  "ticker": "ALG",
+  "name": "알라모 그룹",
+  "sector": "Industrials",
+  "industry": "Farm & Heavy Construction Machinery",
+  "price": 151.47999572753906,
+  "grade": "C",
+  "state": "pre",
+  "pivot": 156.11,
+  "stop": 150.71,
+  "distToPivotPct": -2.97,
+  "distToPivotAdr": -0.83,
+  "riskPerSharePct": 3.46,
+  "adrPct": 3.56,
+  "extensionAdr": 2.2,
+  "breakDate": null,
+  "metrics": {
+   "baseBars": 40,
+   "baseWeeks": 8,
+   "depthPct": 19.6,
+   "priorMovePct": 3,
+   "higherLows": 0,
+   "contraction": 1.15,
+   "closeRange10Adr": 4.8,
+   "surf10": 2.2,
+   "surf20": 2.5,
+   "slope20": -0.35,
+   "baseLow": 125.44,
+   "lastSwingLow": 125.44
+  },
+  "reasons": [
+   "✗ 선행 상승 +3%",
+   "베이스 8주",
+   "깊이 19.6%",
+   "✗ 저점 상승 0회",
+   "✗ 진폭 1.15배 · 10일 종가폭 4.8 ADR",
+   "✗ 10일선 +2.2 ADR · 20일선 +2.5 ADR",
+   "✗ 20일선 기울기 -0.35%"
+  ],
+  "earnings": null
+ },
+ "site": {
+  "rs": {
+   "m1": {
+    "v": 0.09804383054641486,
+    "pct": 83.54373309287647
+   },
+   "m3": {
+    "v": -0.01681800463670899,
+    "pct": 29.260595130748424
+   },
+   "m6": {
+    "v": 0.11901375189797588,
+    "pct": 46.84400360685302
+   }
+  },
+  "ret1m": 10.94,
+  "ret3m": -9.24,
+  "ret6m": 0.05,
+  "marketCap": "1.72B",
+  "volx": 1.93,
+  "volSurgeWk": 1.77,
+  "high52": 69.32,
+  "newHigh52": false,
+  "adr": 3.56,
+  "div50": 3.63,
+  "div200": -5.94,
+  "targetStatus": false,
+  "saleCy": 4.14,
+  "saleNy": 5.11,
+  "epsCy": 3.69,
+  "epsNy": 19.25,
+  "cyTrend": -7.71,
+  "nyTrend": -4.85,
+  "est": {
+   "cyCur": 9.716,
+   "cy30": 10.528,
+   "nyCur": 11.586,
+   "ny30": 12.176
+  },
+  "fs": {
+   "sale": [
+    7.55,
+    6.7,
+    -3.03
+   ],
+   "ni": [
+    -0.53,
+    -8.23,
+    -44.76
+   ],
+   "opm": [
+    10.15,
+    10.11,
+    6.03
+   ],
+   "updated": "2026-09-07 07:42:26"
+  },
+  "qualifiedBy": [],
+  "top2Since": {
+   "m1": null,
+   "m3": null,
+   "m6": null
+  },
+  "top2Streak": {
+   "m1": 0,
+   "m3": 0,
+   "m6": 0
+  }
+ },
+ "eye": null,
+ "detail": {
+  "fetchedAt": "2026-12-05",
+  "nameKo": "알라모 그룹",
+  "nameEn": "ALAMO GROUP INC",
+  "financials": {
+   "profitLabel": "영업이익",
+   "marginLabel": "영업이익률",
+   "unit": "USD",
+   "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000897077&type=10-Q",
+   "quarters": [
+    {
+     "periodEnd": "2026-09-30",
+     "derived": false,
+     "revenue": 403137000,
+     "profit": 3439000,
+     "netIncome": 2026000,
+     "margin": 0.9,
+     "yoy": {
+      "revenue": -4,
+      "profit": -90.8,
+      "netIncome": -92,
+      "priorEnd": "2025-09-30"
+     }
+    },
+    {
+     "periodEnd": "2026-06-30",
+     "derived": false,
+     "revenue": 450733000,
+     "profit": 45765000,
+     "netIncome": 30940000,
+     "margin": 10.2,
+     "yoy": {
+      "revenue": 7.6,
+      "profit": -2.8,
+      "netIncome": -0.5,
+      "priorEnd": "2025-06-30"
+     }
+    },
+    {
+     "periodEnd": "2026-03-31",
+     "derived": false,
+     "revenue": 417149000,
+     "profit": 42159000,
+     "netIncome": 29184000,
+     "margin": 10.1,
+     "yoy": {
+      "revenue": 6.7,
+      "profit": -5.2,
+      "netIncome": -8.2,
+      "priorEnd": "2025-03-31"
+     }
+    },
+    {
+     "periodEnd": "2025-12-31",
+     "derived": true,
+     "revenue": 373650000,
+     "profit": 22531000,
+     "netIncome": 15512000,
+     "margin": 6,
+     "yoy": {
+      "revenue": -3,
+      "profit": -34.6,
+      "netIncome": -44.8,
+      "priorEnd": "2024-12-31"
+     }
+    }
+   ]
+  },
+  "news": {
+   "items": [
+    {
+     "title": "Alamo Group Inc. Announces New Stock Repurchase Program of Up to $100 Million",
+     "url": "https://www.nasdaq.com/articles/alamo-group-inc-announces-new-stock-repurchase-program-100-million",
+     "date": "2026-12-04",
+     "publisher": "Fintel"
+    },
+    {
+     "title": "Alamo Group (ALG) Q3 2026 Earnings Call Transcript",
+     "url": "https://www.nasdaq.com/articles/alamo-group-alg-q3-2026-earnings-call-transcript",
+     "date": "2026-11-03",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "What Alamo Group (ALG) Said on Its Q3 Earnings Call",
+     "url": "https://www.nasdaq.com/articles/what-alamo-group-alg-said-its-q3-earnings-call",
+     "date": "2026-11-03",
+     "publisher": "MarketBeat"
+    },
+    {
+     "title": "Alamo Group (ALG) Q3 Earnings and Revenues Lag Estimates",
+     "url": "https://www.nasdaq.com/articles/alamo-group-alg-q3-earnings-and-revenues-lag-estimates",
+     "date": "2026-11-02",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Alamo Group Inc. Acquires Econ Engineering Group Limited for £120,000,000",
+     "url": "https://www.nasdaq.com/articles/alamo-group-inc-acquires-econ-engineering-group-limited-ps120000000",
+     "date": "2026-10-27",
+     "publisher": "Fintel"
+    },
+    {
+     "title": "Implied Volatility Surging for Alamo Group Stock Options",
+     "url": "https://www.nasdaq.com/articles/implied-volatility-surging-alamo-group-stock-options",
+     "date": "2026-10-22",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Alamo Group Enters Oversold Territory (ALG)",
+     "url": "https://www.nasdaq.com/articles/alamo-group-enters-oversold-territory-alg",
+     "date": "2026-09-24",
+     "publisher": "BNK Invest"
+    },
+    {
+     "title": "ALG Crosses Above Key Moving Average Level",
+     "url": "https://www.nasdaq.com/articles/alg-crosses-above-key-moving-average-level",
+     "date": "2026-09-02",
+     "publisher": "BNK Invest"
+    }
+   ]
+  },
+  "filings": [
+   {
+    "form": "8-K",
+    "filingDate": "2026-12-03",
+    "itemsKo": [
+     "기타 중요사건"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/897077/000089707726000114/alg-20261201.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-11-02",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/897077/000089707726000108/alg-20261102.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-10-27",
+    "itemsKo": [
+     "중요 계약 체결",
+     "2.01",
+     "Reg FD 공시",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/897077/000089707726000105/alg-20261027.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-09-30",
+    "itemsKo": [
+     "2.05",
+     "2.06"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/897077/000089707726000102/alg-20260929.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-09-08",
+    "itemsKo": [
+     "2.05",
+     "2.06"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/897077/000089707726000101/alg-20260908.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-08-11",
+    "itemsKo": [
+     "임원 변동",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/897077/000089707726000096/alg-20260807.htm"
+   }
+  ],
+  "krReports": {
+   "total": 0,
+   "reports": []
+  }
+ },
+ "detailNote": null,
+ "reportPdfs": [],
+ "cnbc": [],
+ "kis": {
+  "ticker": "ALG",
+  "fetchedAt": "2026-12-05",
+  "source": "한국투자증권 Open API",
+  "per": 23.61,
+  "pbr": 1.53,
+  "eps": 6.42,
+  "bps": 99.13,
+  "shares": 12164900,
+  "marketCapM": 1843,
+  "high52": 218.513,
+  "high52Date": "2026-03-02",
+  "low52": 125.44,
+  "low52Date": "2026-11-20",
+  "last": 151.48,
+  "prevClose": 143.91,
+  "nameKo": "알라모 그룹",
+  "nameEn": "ALAMO GROUP INC",
+  "listedOn": null,
+  "exchange": "뉴욕거래소",
+  "listedShares": 12164900
+ },
+ "estimates": {
+  "ticker": "ALG",
+  "url": "https://finance.yahoo.com/quote/ALG/analysis/",
+  "fetchedAt": "2026-12-05",
+  "source": "Yahoo Finance",
+  "periods": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "eps": 2.27,
+    "epsLow": 2.05,
+    "epsHigh": 2.51,
+    "epsYearAgo": 1.7,
+    "epsAnalysts": 5,
+    "epsGrowth": 33.3,
+    "epsCur": "USD",
+    "rev": 399040000,
+    "revAnalysts": 5,
+    "revYearAgo": 373650000,
+    "revGrowth": 6.8,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "eps": 2.77,
+    "epsLow": 2.46,
+    "epsHigh": 2.93,
+    "epsYearAgo": 2.56,
+    "epsAnalysts": 3,
+    "epsGrowth": 8.3,
+    "epsCur": "USD",
+    "rev": 425700000,
+    "revAnalysts": 3,
+    "revYearAgo": 417149000,
+    "revGrowth": 2,
+    "revCur": "USD"
+   },
+   {
+    "period": "0y",
+    "endDate": "2026-12-31",
+    "eps": 9.72,
+    "epsLow": 9.5,
+    "epsHigh": 9.96,
+    "epsYearAgo": 9.37,
+    "epsAnalysts": 5,
+    "epsGrowth": 3.7,
+    "epsCur": "USD",
+    "rev": 1670040000,
+    "revAnalysts": 5,
+    "revYearAgo": 1603715000,
+    "revGrowth": 4.1,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1y",
+    "endDate": "2027-12-31",
+    "eps": 11.59,
+    "epsLow": 10.53,
+    "epsHigh": 12.4,
+    "epsYearAgo": 9.72,
+    "epsAnalysts": 5,
+    "epsGrowth": 19.3,
+    "epsCur": "USD",
+    "rev": 1755400000,
+    "revAnalysts": 5,
+    "revYearAgo": 1670040000,
+    "revGrowth": 5.1,
+    "revCur": "USD"
+   }
+  ],
+  "changes": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "cur": "USD",
+    "now": 2.27,
+    "d7": -10.1,
+    "d30": -10.1,
+    "d90": -10.5,
+    "ago90": 2.53,
+    "up7": 0,
+    "up30": 0,
+    "down7": 4,
+    "down30": 4
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "cur": "USD",
+    "now": 2.77,
+    "d7": -1.1,
+    "d30": -1.1,
+    "d90": -1.1,
+    "ago90": 2.8,
+    "up7": 0,
+    "up30": 1,
+    "down7": 2,
+    "down30": 1
+   },
+   {
+    "period": "0y",
+    "endDate": "2026-12-31",
+    "cur": "USD",
+    "now": 9.72,
+    "d7": -7.9,
+    "d30": -7.7,
+    "d90": -7.9,
+    "ago90": 10.55,
+    "up7": 0,
+    "up30": 0,
+    "down7": 4,
+    "down30": 4
+   },
+   {
+    "period": "+1y",
+    "endDate": "2027-12-31",
+    "cur": "USD",
+    "now": 11.59,
+    "d7": -4.8,
+    "d30": -4.8,
+    "d90": -4.8,
+    "ago90": 12.18,
+    "up7": 1,
+    "up30": 2,
+    "down7": 3,
+    "down30": 3
+   }
+  ],
+  "surprises": [
+   {
+    "quarter": "2026-09-30",
+    "actual": 2.06,
+    "estimate": 2.62,
+    "surprisePct": -21.4,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-06-30",
+    "actual": 2.82,
+    "estimate": 2.74,
+    "surprisePct": 2.9,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-03-31",
+    "actual": 2.56,
+    "estimate": 2.2,
+    "surprisePct": 16.1,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2025-12-31",
+    "actual": 1.7,
+    "estimate": 2.3,
+    "surprisePct": -25.9,
+    "cur": "USD"
+   }
+  ],
+  "beats": 2,
+  "ratings": {
+   "upgrades": 0,
+   "downgrades": 0,
+   "initiations": 0,
+   "ptRaised": 0,
+   "ptLowered": 1,
+   "total": 1,
+   "recent": [
+    {
+     "date": "2026-11-11",
+     "firm": "DA Davidson",
+     "action": "main",
+     "from": "Neutral",
+     "to": "Neutral",
+     "ptAction": "Lowers",
+     "pt": 161,
+     "ptPrior": 188
+    }
+   ]
+  },
+  "nextEarnings": {
+   "date": "2027-03-01",
+   "upcoming": true,
+   "estimated": true
+  }
+ },
+ "chart": {
+  "lastBar": "2026-12-04",
+  "numbers": {
+   "price": 151.48,
+   "ma20": 138.01,
+   "ma50": 146.27,
+   "ma150": 156.52,
+   "distMA50": 3.56,
+   "periodHigh": 233.29,
+   "pullbackFromHigh": -35.07,
+   "volRatio20": 1.76,
+   "dryUpRatio": 1.2
+  },
+  "last10": [
+   {
+    "d": "2026-11-20",
+    "o": 129.05,
+    "h": 131.08,
+    "l": 125.44,
+    "c": 125.61,
+    "v": 199000,
+    "clsPos": 3,
+    "gapPct": -0.41
+   },
+   {
+    "d": "2026-11-23",
+    "o": 129.62,
+    "h": 133.5,
+    "l": 127.23,
+    "c": 133,
+    "v": 199900,
+    "clsPos": 92,
+    "gapPct": 3.19
+   },
+   {
+    "d": "2026-11-24",
+    "o": 132.02,
+    "h": 134.4,
+    "l": 131.39,
+    "c": 133.75,
+    "v": 167400,
+    "clsPos": 78,
+    "gapPct": -0.74
+   },
+   {
+    "d": "2026-11-25",
+    "o": 132.99,
+    "h": 138.9,
+    "l": 132.99,
+    "c": 138.4,
+    "v": 199300,
+    "clsPos": 92,
+    "gapPct": -0.57
+   },
+   {
+    "d": "2026-11-27",
+    "o": 139.65,
+    "h": 145.63,
+    "l": 139.65,
+    "c": 145.46,
+    "v": 130100,
+    "clsPos": 97,
+    "gapPct": 0.9
+   },
+   {
+    "d": "2026-11-30",
+    "o": 145.87,
+    "h": 146.72,
+    "l": 143.16,
+    "c": 143.17,
+    "v": 174700,
+    "clsPos": 0,
+    "gapPct": 0.28
+   },
+   {
+    "d": "2026-12-01",
+    "o": 143.02,
+    "h": 145.84,
+    "l": 140.42,
+    "c": 141.69,
+    "v": 183600,
+    "clsPos": 23,
+    "gapPct": -0.1
+   },
+   {
+    "d": "2026-12-02",
+    "o": 142.27,
+    "h": 144.07,
+    "l": 139.62,
+    "c": 139.73,
+    "v": 170800,
+    "clsPos": 2,
+    "gapPct": 0.41
+   },
+   {
+    "d": "2026-12-03",
+    "o": 139.35,
+    "h": 145.08,
+    "l": 139.35,
+    "c": 143.91,
+    "v": 225600,
+    "clsPos": 80,
+    "gapPct": -0.27
+   },
+   {
+    "d": "2026-12-04",
+    "o": 148.28,
+    "h": 152.85,
+    "l": 147.34,
+    "c": 151.48,
+    "v": 314097,
+    "clsPos": 75,
+    "gapPct": 3.04
+   }
+  ],
+  "png3m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/ALG-3m.png",
+  "png6m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/ALG-6m.png"
+ },
+ "market": {
+  "verdict": "red",
+  "ko": "🔴 10일선이 20일선 아래 33일째(2026-10-19부터) — 새로 사지 않고, 들고 있는 것도 정리 검토",
+  "finraKo": "🟢 빚내서 산 주식(마진부채)이 1년 전보다 +22.4% — 정상 범위",
+  "finraLevel": "normal"
+ },
+ "nDeep": null
+}

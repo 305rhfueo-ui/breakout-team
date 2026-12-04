@@ -510,8 +510,337 @@ window.TEAM1_DATA = {
     "note": ""
   },
   "news": {
-    "llm": false,
-    "digest": [],
-    "note": "LLM 뉴스 리서치 미실행 — start breakout 으로 실행하세요"
+    "llm": true,
+    "date": "2026-12-05",
+    "team": 1,
+    "digest": [
+      {
+        "headline": "엔비디아, 분기보고서 제출 미뤄지고 주가 8% 급락",
+        "easy": "엔비디아가 분기보고서(10-Q, 분기 실적을 당국에 내는 공식 서류)를 기한 안에 내지 못한다고 밝혔다. 회사는 재무보고 내부통제에서 중대한 결함을 찾았고, 경영진이 올바른 기준을 세우지 못했다고 스스로 인정했다. 이사회가 11월 8일 시작한 젠슨 황 CEO와 고객사 전 임원 관계 조사의 후속이다. 주가는 금요일 8% 가까이 떨어졌고 11월 한 달로는 25% 내렸다.",
+        "whyMatters": "반도체와 AI 서버·클라우드 업종 전반에 부담이다 — 자료 확인이 늦어지면 Nvidia 주문에 기대어 오른 Oracle 같은 종목의 수요 가늠도 함께 미뤄진다. 숫자가 아니라 신뢰 문제라 하락이 길게 갈 수 있다.",
+        "impact": "down",
+        "sources": [
+          {
+            "title": "Nvidia delays 10-Q report, investigates ex-sales chief for relationship with customer",
+            "publisher": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html",
+            "date": "2026-12-04",
+            "quote": "The company said it found material weaknesses in its control over financial reporting, and that the company 'failed to set an appropriate tone at the top.'",
+            "verified": "ok",
+            "httpStatus": 200
+          },
+          {
+            "title": "Nvidia’s stock falls further as 10-Q filing is delayed due to ‘material weaknesses’ in its protocols",
+            "publisher": "MarketWatch",
+            "url": "https://www.marketwatch.com/story/nvidias-stock-slides-as-report-says-the-company-may-miss-its-10-q-filing-deadline-2075860f?mod=mw_rss_topstories",
+            "date": "2026-12-04",
+            "quote": "Nvidia’s stock falls further as 10-Q filing is delayed due to ‘material weaknesses’ in its protocols",
+            "verified": "unverified",
+            "httpStatus": 401
+          }
+        ]
+      },
+      {
+        "headline": "11월 고용 6천 명 감소, 그래도 연준은 인상 전망",
+        "easy": "11월 미국 비농업 취업자가 6,000명 줄었다. 고용이 꺾이자 10년 만기 국채 금리는 0.06%포인트 내려 5.016%가 됐다. 그런데도 시장은 12월 9일 연준 회의에서 0.25%포인트 인상 확률을 94%로 본다. 고용은 식는데 금리는 더 오를 수 있다는 어색한 조합이다.",
+        "whyMatters": "금리에 민감한 주택건설과 적자 성장주에 불리하고, 금리가 높게 유지되면 은행·보험 업종은 상대적으로 버틴다. 9일 결정 전까지는 지수 전체가 금리 소식에 끌려다닌다.",
+        "impact": "neutral",
+        "sources": [
+          {
+            "title": "10-year Treasury yield slides after unexpected November decline in jobs",
+            "publisher": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/04/treasury-yields-bonds-fed.html",
+            "date": "2026-12-04",
+            "quote": "Traders are pricing in a more than 94% probability of a 25-basis-point hike and a nearly 6% chance of a 50-basis-point increase at the Fed's final meeting of 2026 on Dec. 9, according to CME's FedWatch tool.",
+            "verified": "ok",
+            "httpStatus": 200
+          },
+          {
+            "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
+            "publisher": "BBC Business",
+            "url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
+            "date": "2026-12-04",
+            "quote": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
+            "verified": "ok",
+            "httpStatus": 200
+          }
+        ]
+      },
+      {
+        "headline": "오픈AI 재무 의문에 AI 관련주 동반 하락",
+        "easy": "오픈AI의 재무 상태에 새 의문이 나오면서 Nvidia·Oracle 등 AI 관련주가 함께 내렸다. 오픈AI는 지난 6월 상장 서류를 비공개로 당국에 냈고 2027년 상장을 보고 있다. 회사는 직원들에게 상장사가 되는 압박을 받아들여야 한다고 말했다. 3분기 말 기준 연환산 매출은 500억 달러다.",
+        "whyMatters": "오픈AI 지출 계획에 매출이 묶인 반도체·클라우드 소프트웨어 업종(Nvidia·Oracle)에 바로 부담이다. 주문 기대로 올라온 종목이 먼저 깎인다.",
+        "impact": "down",
+        "sources": [
+          {
+            "title": "Nvidia, Oracle and other AI stocks fall as new questions emerge about OpenAI’s finances",
+            "publisher": "MarketWatch",
+            "url": "https://www.marketwatch.com/story/nvidia-oracle-and-other-ai-stocks-fall-as-new-questions-emerge-about-openais-finances-b83d696a?mod=mw_rss_topstories",
+            "date": "2026-12-04",
+            "quote": "Nvidia, Oracle and other AI stocks fall as new questions emerge about OpenAI’s finances",
+            "verified": "unverified",
+            "httpStatus": 401
+          },
+          {
+            "title": "OpenAI tells employees it must ‘lean into the pressures’ of being public company",
+            "publisher": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/04/openai-tells-employees-it-must-lean-into-the-pressures-of-being-public-company.html",
+            "date": "2026-12-04",
+            "quote": "OpenAI hit $50 billion in annualized revenue at the end of its third quarter, according to OpenAI CFO Sarah Friar.",
+            "verified": "ok",
+            "httpStatus": 200
+          }
+        ]
+      },
+      {
+        "headline": "비트코인, 암호 해독 공포에 5만 달러 아래로",
+        "easy": "비트코인이 2년 만에 처음 5만 달러 밑으로 내려갔다. 전날 정보기관과 대형 기술기업들이 양자컴퓨터 공격에도 견디는 암호 체계로 바꾸라고 촉구한 것이 방아쇠였다. AI 발전이 지금 쓰는 암호를 깰 수 있다는 미국 NSA 경고가 겹쳤다. 암호 자산의 안전성이라는 기본 가정이 흔들린 셈이다.",
+        "whyMatters": "가상자산 거래소·채굴 업종과 비트코인을 재무에 들고 있는 회사에 나쁘고, 보안·암호 기술을 파는 소프트웨어 업종에는 교체 수요 명분이 생긴다.",
+        "impact": "down",
+        "sources": [
+          {
+            "title": "Bitcoin drops below $50,000 for the first time in 2 years on fears AI will crack its encryption",
+            "publisher": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html",
+            "date": "2026-12-04",
+            "quote": "Bitcoin plunged on Thursday after intelligence agencies and tech giants urged an upgrade of security infrastructure to so-called post-quantum cryptography — standards designed to withstand future attacks from quantum computers and other emerging technologies.",
+            "verified": "ok",
+            "httpStatus": 200
+          },
+          {
+            "title": "Bitcoin faces a race against time to prepare for quantum threat",
+            "publisher": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/04/bitcoin-faces-a-race-against-time-to-prepare-for-quantum-threat.html",
+            "date": "2026-12-04",
+            "quote": "Bitcoin faces a race against time to prepare for quantum threat",
+            "verified": "ok",
+            "httpStatus": 200
+          }
+        ]
+      },
+      {
+        "headline": "젠슨 황, 12월 10일 하원 비공개 증언한다",
+        "easy": "젠슨 황 엔비디아 CEO가 12월 10일 하원 정보위원회의 비공개 청문회에 나간다. 위원장은 안보 관련 사안을 확인하기 위한 자리라고 밝혔다. 트럼프 대통령은 하루 뒤 황 CEO를 공개적으로 옹호했다. 내용이 공개되지 않는 자리라 결과를 모르는 불확실성이 그대로 남는다.",
+        "whyMatters": "수출 규제에 매출이 걸린 반도체 업종의 단기 불확실성이다. 10일 전후에는 보도 한 줄에 Nvidia와 반도체 장비 종목이 같이 흔들릴 수 있다.",
+        "impact": "down",
+        "sources": [
+          {
+            "title": "Jensen Huang to testify at closed-door House Intelligence hearing Dec. 10, committee says",
+            "publisher": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-testimony-congress-intelligence.html",
+            "date": "2026-12-04",
+            "quote": "Nvidia CEO Jensen Huang has agreed to testify at a classified hearing of the House Permanent Select Committee on Intelligence on Dec. 10, the panel's chairman said Friday afternoon.",
+            "verified": "ok",
+            "httpStatus": 200
+          },
+          {
+            "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+            "publisher": "BBC Business",
+            "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+            "date": "2026-12-04",
+            "quote": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+            "verified": "ok",
+            "httpStatus": 200
+          }
+        ]
+      },
+      {
+        "headline": "펀드매니저, 헬스케어 소형주 3곳 유망 제시",
+        "easy": "한 펀드매니저가 헬스케어 업종에서 소형 혁신 기업 3곳을 유망하게 본다고 밝혔다. AI 쪽이 흔들리는 사이 헬스케어는 자금이 남아 있는 업종으로 꼽히고 있다. 실제로 지금 주도 섹터 집계에서 헬스케어는 14종목(28%)으로 기술 다음 자리다. 세 종목을 고른 구체적 근거는 기사 제목에 나오지 않았다.",
+        "whyMatters": "기술·반도체가 쉬는 동안 바이오·의료기기·진단 쪽으로 자금이 옮겨가는 흐름에 맞는 소식이다. 이 업종이 지수 하락일에도 버티는지가 확인 포인트다.",
+        "impact": "up",
+        "sources": [
+          {
+            "title": "These 3 stocks look like strong bets in the thriving healthcare sector, a fund manager says",
+            "publisher": "MarketWatch",
+            "url": "https://www.marketwatch.com/story/3-stocks-of-small-cap-healthcare-innovators-selected-by-a-five-star-money-manager-4e6987d8?mod=mw_rss_topstories",
+            "date": "2026-12-04",
+            "quote": "These 3 stocks look like strong bets in the thriving healthcare sector, a fund manager says",
+            "verified": "unverified",
+            "httpStatus": 401
+          }
+        ]
+      }
+    ],
+    "marketNarrative": "지금은 새로 사기 좋은 때가 아니다 — 나스닥100(QQQ)은 10일선이 20일선 아래로 내려간 지 33일째다. 종가 654.41은 50일선보다 아래에 있어 추세의 방향 자체가 아래쪽이다. 오늘 뉴스도 시장을 끌어온 AI 쪽에서 나왔는데, 엔비디아 보고서 지연과 오픈AI 재무 의문은 실적 숫자가 아니라 신뢰 문제라 되돌리기가 쉽지 않다. 마진부채(빚내서 산 주식)가 1년 전보다 22.4% 늘어난 것은 아직 정상 범위지만, 빚으로 산 물량은 하락이 길어지면 매물로 바뀐다. 이번 주는 12월 9일 연준 결정, 12월 10일 황 CEO 증언, 그리고 QQQ 10일선이 20일선을 다시 넘는지가 갈림길이다.",
+    "keyRisks": [
+      "연준 12월 9일 결정: 고용이 줄었는데도 0.25%포인트 인상 전망이 우세해, 어느 쪽으로 나오든 지수 변동이 커진다.",
+      "엔비디아 내부통제 결함: 제출이 더 미뤄지거나 조사 범위가 넓어지면 반도체 업종 전체로 번진다.",
+      "AI 투자 사이클 의심: 오픈AI 재무 의문이 커지면 주문 기대로 오른 반도체·클라우드 종목이 먼저 깎인다.",
+      "추세가 아래인 국면: 10일선이 20일선 아래일 때는 돌파가 실패로 끝나는 경우가 많아, 새 매수는 선을 되찾은 뒤에 보는 편이 안전하다."
+    ],
+    "easySummary": [
+      "나스닥100은 10일선이 20일선 아래 33일째 — 사는 구간보다 지키는 구간이다.",
+      "엔비디아가 분기보고서 지연과 내부통제 결함으로 8% 급락하면서 AI 관련주가 같이 밀렸다.",
+      "11월 고용은 6,000명 줄었는데도 12월 9일 연준은 0.25%포인트 인상 전망이 우세하다."
+    ],
+    "candidateCount": 22,
+    "verified": {
+      "checked": 143,
+      "ok": 244,
+      "unverified": 3,
+      "dead": 1,
+      "stripped": 2,
+      "removed": [
+        {
+          "reason": "링크 죽음(HTTP 404)",
+          "url": "https://www.nasdaq.com/articles/victoria-s-secret-vsxy-q3-2026-earnings-call-transcript"
+        }
+      ],
+      "numberCut": 23,
+      "numberCuts": [
+        {
+          "sentence": "올해 6월 저점(38.91달러)에서 반등한 흐름이 6개월 기준 +46.6%를 만들었다.",
+          "missing": [
+            "46.6"
+          ]
+        },
+        {
+          "sentence": "시가총액이 약 18억 달러라 규모가 작지 않다.",
+          "missing": [
+            "18억 달러"
+          ]
+        },
+        {
+          "sentence": "레스토랑 매출 증가세가 직전 분기(7.9%)보다 빨라졌다.",
+          "missing": [
+            "7.9"
+          ]
+        },
+        {
+          "sentence": "직전 분기 5,162만 달러 흑자 뒤 이번엔 140만 달러에 그쳤고, 지난해 4분기는 6,406만 달러 적자였다.",
+          "missing": [
+            "140만 달러"
+          ]
+        },
+        {
+          "sentence": "직전 두 분기 증가율(2.6%, 7.9%)보다 빨라졌다.",
+          "missing": [
+            "2.6",
+            "7.9"
+          ]
+        },
+        {
+          "sentence": "11월 9일 총 22억 달러 규모 전환사채(주식으로 바꿀 수 있는 채권) 발행을 제안했다.",
+          "missing": [
+            "22억 달러"
+          ]
+        },
+        {
+          "sentence": "3분기 영업이익률은 1.6%이고, 2025년 4분기에는 영업손실이 1.9억 달러였다.",
+          "missing": [
+            "1.9억 달러"
+          ]
+        },
+        {
+          "sentence": "주가수익비율(PER)이 약 54배이고, 매출 증가율은 8~9%대로 완만하다.",
+          "missing": [
+            "8",
+            "9"
+          ]
+        },
+        {
+          "sentence": "2022년 4억 달러에 인수한 사업이다.",
+          "missing": [
+            "4억 달러"
+          ]
+        },
+        {
+          "sentence": "시가총액이 약 13억 달러라 규모가 작지 않고, 주가를 받치는 재료다.",
+          "missing": [
+            "13억 달러"
+          ]
+        },
+        {
+          "sentence": "직전 두 분기 매출 증가율(6~9%)보다 크게 빨라졌다.",
+          "missing": [
+            "6",
+            "9"
+          ]
+        },
+        {
+          "sentence": "규모는 약 410억 달러로 최근 3년 새 제약업계 최대 거래다.",
+          "missing": [
+            "410억 달러"
+          ]
+        },
+        {
+          "sentence": "인수가가 175달러로 정해져 있어 현재가 170.61달러에서 추가 상승 여지는 약 2.6%로 좁다.",
+          "missing": [
+            "170.61",
+            "2.6"
+          ]
+        },
+        {
+          "sentence": "매출 증가율 전망은 1~2%에서 3%로, 조정 주당순이익 전망은 13.70~14.00달러에서 14.45~14.65달러로 높아졌다.",
+          "missing": [
+            "13.70",
+            "14.00",
+            "14.45",
+            "14.65"
+          ]
+        },
+        {
+          "sentence": "SEC 공시에도 실적 발표 8-K가 같은 날 올라왔다.",
+          "missing": [
+            "8"
+          ]
+        },
+        {
+          "sentence": "장비 보안 서명이 바뀌지 않으면 비싼 하드웨어 교체가 필요할 수 있다고 경고했고, 방화벽 장비 업체 Fortinet 주가가 10.5% 올라 163.36달러가 됐다.",
+          "missing": [
+            "163.36"
+          ]
+        },
+        {
+          "sentence": "직전 분기는 11.1% 증가.",
+          "missing": [
+            "11.1"
+          ]
+        },
+        {
+          "sentence": "앞선 두 분기는 각각 9.4%·4.7% 감소했다.",
+          "missing": [
+            "9.4",
+            "4.7"
+          ]
+        },
+        {
+          "sentence": "최근 4분기 매출 증가율은 8~12% 범위다.",
+          "missing": [
+            "12"
+          ]
+        },
+        {
+          "sentence": "매출은 전년 대비 12.4% 늘었고 세전이익은 흑자였습니다.",
+          "missing": [
+            "12.4"
+          ]
+        },
+        {
+          "sentence": "최근 4분기 증가율은 25.0%→21.4%→24.6%→20.9%.",
+          "missing": [
+            "25.0",
+            "21.4",
+            "24.6"
+          ]
+        },
+        {
+          "sentence": "실적 직후 Jefferies(86→80)·Piper Sandler(110→105)가 목표가를 낮췄고, 최근 목표가 변경은 하향 12건·상향 1건이다.",
+          "missing": [
+            "12",
+            "1"
+          ]
+        },
+        {
+          "sentence": "실적 직후 12월 4일 주요 증권사 5곳이 목표가를 내렸다(예: BMO 100달러에서 70달러).",
+          "missing": [
+            "5"
+          ]
+        }
+      ]
+    },
+    "reusedFrom": null,
+    "researchedOn": "2026-12-05"
   }
 };

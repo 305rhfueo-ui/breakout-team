@@ -1,0 +1,189 @@
+{
+ "ticker": "FFIV",
+ "news": [
+  {
+   "title": "F5 (FFIV) Soars 18.1%: Is Further Upside Left in the Stock?",
+   "url": "https://www.nasdaq.com/articles/f5-ffiv-soars-181-further-upside-left-stock",
+   "date": "2026-12-04",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "F5 (FFIV) Down 13.3% Since Last Earnings Report: Can It Rebound?",
+   "url": "https://www.nasdaq.com/articles/f5-ffiv-down-133-last-earnings-report-can-it-rebound",
+   "date": "2026-11-26",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Why Is F5 (FFIV) Stock Going Up?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/why-f5-ffiv-stock-going-134258462.html",
+   "date": "2026-12-04",
+   "publisher": "Trefis",
+   "via": "Yahoo"
+  },
+  {
+   "title": "F5 (FFIV) Soars 18.1%: Is Further Upside Left in the Stock?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/f5-ffiv-soars-18-1-094400211.html",
+   "date": "2026-12-04",
+   "publisher": "Zacks",
+   "via": "Yahoo"
+  },
+  {
+   "title": "F5 to Acquire AI Agent Security Firm Zenity for $700 Million",
+   "url": "https://finance.yahoo.com/technology/ai/articles/f5-acquire-ai-agent-security-092656383.html",
+   "date": "2026-12-04",
+   "publisher": "MT Newswires",
+   "via": "Yahoo"
+  },
+  {
+   "title": "SailPoint, Inc.  (SAIL) Soars 17.7%: Is Further Upside Left in the Stock?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/sailpoint-inc-sail-soars-17-075500766.html",
+   "date": "2026-12-04",
+   "publisher": "Zacks",
+   "via": "Yahoo"
+  },
+  {
+   "title": "F5 to Acquire AI Agent Security Leader Zenity",
+   "url": "https://finance.yahoo.com/technology/ai/articles/f5-acquire-ai-agent-security-230000952.html",
+   "date": "2026-12-03",
+   "publisher": "Business Wire",
+   "via": "Yahoo"
+  }
+ ],
+ "filings": [
+  {
+   "form": "8-K",
+   "filingDate": "2026-12-04",
+   "reportDate": "2026-12-03",
+   "items": [
+    "1.01",
+    "7.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "중요 계약 체결",
+    "Reg FD 공시",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1048695/000104869526000080/ffiv-20261203.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-10-27",
+   "reportDate": "2026-10-23",
+   "items": [
+    "2.02",
+    "8.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "기타 중요사건",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1048695/000104869526000074/ffiv-20261023.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-07-27",
+   "reportDate": "2026-07-27",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1048695/000104869526000063/ffiv-20260727.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-06-23",
+   "reportDate": "2026-06-17",
+   "items": [
+    "5.02",
+    "7.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "임원 변동",
+    "Reg FD 공시",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1048695/000104869526000059/ffiv-20260617.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-04-28",
+   "reportDate": "2026-04-24",
+   "items": [
+    "5.02",
+    "8.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "임원 변동",
+    "기타 중요사건",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1048695/000104869526000044/ffiv-20260424.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-04-28",
+   "reportDate": "2026-04-28",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1048695/000104869526000042/ffiv-20260428.htm",
+   "description": "8-K"
+  }
+ ],
+ "financials": null,
+ "krReports": null,
+ "site": {
+  "targetStatus": false,
+  "saleCy": 8.47,
+  "saleNy": 6.94,
+  "epsCy": 4.2,
+  "epsNy": 10.17,
+  "cyTrend": 0.6,
+  "nyTrend": -1.53,
+  "newHigh52": false,
+  "bbCenterBrk5d": false,
+  "fs": {
+   "sale": [
+    10.85,
+    11.02,
+    7.3
+   ],
+   "ni": [
+    9.63,
+    1.53,
+    8.18
+   ],
+   "opm": [
+    24.65,
+    22.05,
+    26.04
+   ],
+   "updated": "2026-09-08 06:19:22"
+  }
+ }
+}

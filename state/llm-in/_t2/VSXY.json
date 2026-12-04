@@ -1,0 +1,292 @@
+{
+ "ticker": "VSXY",
+ "sector": "Consumer Cyclical",
+ "industry": "Apparel Retail",
+ "nameKo": "빅토리아 시크릿",
+ "site": {
+  "targetStatus": false,
+  "saleCy": 9.93,
+  "saleNy": 5.62,
+  "epsCy": 62.4,
+  "epsNy": 20.46,
+  "est": {
+   "cyCur": 4.87208,
+   "cy30": 4.7329,
+   "nyCur": 5.86887,
+   "ny30": 5.6485
+  },
+  "newHigh52": false,
+  "bbCenterBrk5d": true,
+  "fs": {
+   "sale": [
+    10.4,
+    15.3,
+    7.69
+   ],
+   "ni": [
+    1044.05,
+    "흑자전환",
+    -4.66
+   ],
+   "opm": [
+    15.93,
+    4.87,
+    10.09
+   ],
+   "updated": "2026-09-07 07:26:19"
+  },
+  "qualifiedBy": [],
+  "top2Since": {
+   "m1": null,
+   "m3": null,
+   "m6": null
+  },
+  "top2Streak": {
+   "m1": 0,
+   "m3": 0,
+   "m6": 0
+  }
+ },
+ "detail": {
+  "fetchedAt": "2026-12-05",
+  "nameKo": "빅토리아 시크릿",
+  "nameEn": "VICTORIAS SECRET AND CO",
+  "financials": {
+   "profitLabel": "영업이익",
+   "marginLabel": "영업이익률",
+   "unit": "USD",
+   "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001856437&type=10-Q",
+   "quarters": [
+    {
+     "periodEnd": "2026-08-01",
+     "derived": false,
+     "revenue": 1611000000,
+     "profit": 257000000,
+     "netIncome": 183000000,
+     "margin": 16,
+     "yoy": {
+      "revenue": 10.4,
+      "profit": 526.8,
+      "netIncome": 1043.8,
+      "priorEnd": "2025-08-02"
+     }
+    },
+    {
+     "periodEnd": "2026-05-02",
+     "derived": false,
+     "revenue": 1560000000,
+     "profit": 76000000,
+     "netIncome": 48000000,
+     "margin": 4.9,
+     "yoy": {
+      "revenue": 15.3,
+      "profit": 280,
+      "netIncome": 2500,
+      "priorEnd": "2025-05-03"
+     }
+    },
+    {
+     "periodEnd": "2026-01-31",
+     "derived": true,
+     "revenue": 2269000000,
+     "profit": 229000000,
+     "netIncome": 184000000,
+     "margin": 10.1,
+     "yoy": {
+      "revenue": 7.7,
+      "profit": -14.6,
+      "netIncome": -4.7,
+      "priorEnd": "2025-02-01"
+     }
+    },
+    {
+     "periodEnd": "2025-11-01",
+     "derived": false,
+     "revenue": 1472000000,
+     "profit": -19000000,
+     "netIncome": -37000000,
+     "margin": -1.3,
+     "yoy": {
+      "revenue": 9.3,
+      "profit": 59.6,
+      "netIncome": 33.9,
+      "priorEnd": "2024-11-02"
+     }
+    }
+   ]
+  },
+  "news": {
+   "items": [
+    {
+     "title": "VSXY or ONON: Which Is the Better Value Stock Right Now?",
+     "url": "https://www.nasdaq.com/articles/vsxy-or-onon-which-better-value-stock-right-now",
+     "date": "2026-12-04",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Victoria's Secret (VSXY) Loses 34.9% in 4 Weeks, Here's Why a Trend Reversal May be Around the Corner",
+     "url": "https://www.nasdaq.com/articles/victorias-secret-vsxy-loses-349-4-weeks-heres-why-trend-reversal-may-be-around-corner",
+     "date": "2026-12-04",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Victoria's Secret (VSXY) Q3 2026 Earnings Call Transcript",
+     "url": "https://www.nasdaq.com/articles/victorias-secret-vsxy-q3-2026-earnings-call-transcript",
+     "date": "2026-12-04",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "Victorias Secret Enters Oversold Territory (VSXY)",
+     "url": "https://www.nasdaq.com/articles/victorias-secret-enters-oversold-territory-vsxy",
+     "date": "2026-12-03",
+     "publisher": "BNK Invest"
+    },
+    {
+     "title": "What Victoria's Secret & Co. (VSXY) Said on Its Q3 Earnings Call",
+     "url": "https://www.nasdaq.com/articles/what-victorias-secret-co-vsxy-said-its-q3-earnings-call",
+     "date": "2026-12-03",
+     "publisher": "MarketBeat"
+    },
+    {
+     "title": "Victoria's Secret (VSXY) Q3 Earnings: Taking a Look at Key Metrics Versus Estimates",
+     "url": "https://www.nasdaq.com/articles/victorias-secret-vsxy-q3-earnings-taking-look-key-metrics-versus-estimates",
+     "date": "2026-12-03",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Victoria's Secret (VSXY) Reports Break-Even Earnings for Q3",
+     "url": "https://www.nasdaq.com/articles/victorias-secret-vsxy-reports-break-even-earnings-q3",
+     "date": "2026-12-03",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Victoria's Secret (VSXY) Earnings Expected to Grow: What to Know Ahead of Next Week's Release",
+     "url": "https://www.nasdaq.com/articles/victorias-secret-vsxy-earnings-expected-grow-what-know-ahead-next-weeks-release",
+     "date": "2026-11-26",
+     "publisher": "Zacks"
+    }
+   ]
+  },
+  "filings": [
+   {
+    "form": "8-K",
+    "filingDate": "2026-12-03",
+    "itemsKo": [
+     "실적 발표",
+     "2.05",
+     "Reg FD 공시",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1856437/000185643726000029/vsco-20261202.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-11-24",
+    "itemsKo": [
+     "임원 변동",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1856437/000185643726000026/vsco-20261122.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-10-09",
+    "itemsKo": [
+     "임원 변동",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1856437/000185643726000023/vsco-20261007.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-09-03",
+    "itemsKo": [
+     "실적 발표",
+     "Reg FD 공시",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1856437/000185643726000019/vsco-20260903.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-08-20",
+    "itemsKo": [
+     "임원 변동",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1856437/000185643726000017/vsco-20260818.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-06-15",
+    "itemsKo": [
+     "주주총회 표결",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1856437/000185643726000015/vsco-20260611.htm"
+   }
+  ],
+  "krReports": {
+   "total": 0,
+   "reports": []
+  }
+ },
+ "cnbc": [
+  {
+   "title": "Victoria’s Secret to wind down operations of Adore Me brand",
+   "url": "https://www.cnbc.com/2026/12/03/victorias-secret-adore-me-wind-down.html",
+   "date": "2026-12-03",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Retailer earnings could put this season to the test. What analysts are saying",
+   "url": "https://www.cnbc.com/2026/08/18/retailer-earnings-could-put-this-season-to-the-test.html",
+   "date": "2026-08-18",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Here's where Hennessy Funds' Neil Hennessy sees quality apart from the AI trade",
+   "url": "https://www.cnbc.com/video/2026/11/17/heres-where-hennessy-funds-neil-hennessy-sees-quality-apart-from-the-tech-ai-trade.html",
+   "date": "2026-11-17",
+   "publisher": "CNBC",
+   "kind": "video"
+  },
+  {
+   "title": "Victoria's Secret CEO: Entering back half of the year with tons of momentum despite revenue miss",
+   "url": "https://www.cnbc.com/video/2026/09/03/victorias-secret-ceo-entering-back-half-of-the-year-with-tons-of-momentum-despite-revenue-miss.html",
+   "date": "2026-09-03",
+   "publisher": "CNBC",
+   "kind": "video"
+  }
+ ],
+ "kis": {
+  "ticker": "VSXY",
+  "fetchedAt": "2026-12-05",
+  "source": "한국투자증권 Open API",
+  "per": 17.2,
+  "pbr": 6.15,
+  "eps": 4.43,
+  "bps": 12.38,
+  "shares": 79764000,
+  "marketCapM": 6070,
+  "high52": 116.3199,
+  "high52Date": "2026-11-09",
+  "low52": 68.6,
+  "low52Date": "2026-12-03",
+  "last": 76.0982,
+  "prevClose": 69.26,
+  "nameKo": "빅토리아 시크릿",
+  "nameEn": "VICTORIAS SECRET AND CO",
+  "listedOn": "2026-06-02",
+  "exchange": "뉴욕거래소",
+  "listedShares": 79764000
+ }
+}

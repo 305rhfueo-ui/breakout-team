@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-05",
+  "items": [
+    {
+      "ticker": "DOCU",
+      "price": 88.27999877929688,
+      "category": 1,
+      "confidence": "high"
+    },
+    {
+      "ticker": "LSCC",
+      "price": 144.02999877929688,
+      "category": 1,
+      "confidence": "low"
+    },
+    {
+      "ticker": "SAIC",
+      "price": 169.6699981689453,
+      "category": 1,
+      "confidence": "medium"
+    },
+    {
+      "ticker": "FFIV",
+      "price": 395.8999938964844,
+      "category": 3,
+      "confidence": "medium"
+    },
+    {
+      "ticker": "BAH",
+      "price": 102.48999786376953,
+      "category": 5,
+      "confidence": "medium"
+    },
+    {
+      "ticker": "RDVT",
+      "price": 73.69000244140625,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "ULTA",
+      "price": 673.8900146484375,
+      "category": 1,
+      "confidence": "high"
+    },
+    {
+      "ticker": "FTNT",
+      "price": 178.25,
+      "category": 5,
+      "confidence": "medium"
+    },
+    {
+      "ticker": "CHKP",
+      "price": 181.75,
+      "category": 5,
+      "confidence": "medium"
+    },
+    {
+      "ticker": "KNSA",
+      "price": 108.90499877929688,
+      "category": 6,
+      "confidence": "low"
+    }
+  ]
+}

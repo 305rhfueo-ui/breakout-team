@@ -1,0 +1,71 @@
+{
+ "ticker": "CHKP",
+ "news": [
+  {
+   "title": "Why Is Check Point (CHKP) Up 16.1% Since Last Earnings Report?",
+   "url": "https://www.nasdaq.com/articles/why-check-point-chkp-161-last-earnings-report",
+   "date": "2026-12-02",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Encryption Migration Points To Multi-Year Security Upgrade Cycle, Says TD Cowen – Says NET, FTNT Have Strong Product Fit",
+   "url": "https://finance.yahoo.com/technology/ai/articles/encryption-migration-points-multi-security-165535194.html",
+   "date": "2026-12-03",
+   "publisher": "Stocktwits",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Check Point Named a Leader in the 2026 Gartner® Magic Quadrant™ for Email Security for the Third Consecutive Year",
+   "url": "https://finance.yahoo.com/technology/ai/articles/check-point-named-leader-2026-163400320.html",
+   "date": "2026-12-03",
+   "publisher": "PR Newswire",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Cybersecurity Stocks Gaining Attention As Corporate Espionage Risks Rise",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/cybersecurity-stocks-gaining-attention-corporate-191614633.html",
+   "date": "2026-12-02",
+   "publisher": "Simply Wall St.",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Check Point Announces Integration with Amazon Bedrock AgentCore",
+   "url": "https://finance.yahoo.com/technology/ai/articles/check-point-announces-integration-amazon-200000568.html",
+   "date": "2026-12-01",
+   "publisher": "PR Newswire",
+   "via": "Yahoo"
+  }
+ ],
+ "filings": [],
+ "financials": null,
+ "krReports": null,
+ "site": {
+  "targetStatus": false,
+  "saleCy": 1.4,
+  "saleNy": 5.27,
+  "epsCy": -13.36,
+  "epsNy": 7.18,
+  "cyTrend": -1.3,
+  "nyTrend": -2.2,
+  "newHigh52": false,
+  "bbCenterBrk5d": false,
+  "fs": {
+   "sale": [
+    1.26,
+    4.8,
+    5.85
+   ],
+   "ni": [
+    -4.44,
+    0.37,
+    18.25
+   ],
+   "opm": [
+    27.48,
+    27.69,
+    31.27
+   ],
+   "updated": "2026-09-08 07:13:06"
+  }
+ }
+}

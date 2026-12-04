@@ -2,23 +2,31 @@
  "ticker": "FTNT",
  "news": [
   {
-   "title": "FTNT Crosses Above Average Analyst Target",
-   "url": "https://www.nasdaq.com/articles/ftnt-crosses-above-average-analyst-target-0",
-   "date": "2026-12-02",
-   "publisher": "BNK Invest"
-  },
-  {
-   "title": "Encryption Migration Points To Multi-Year Security Upgrade Cycle, Says TD Cowen – Says NET, FTNT Have Strong Product Fit",
-   "url": "https://finance.yahoo.com/technology/ai/articles/encryption-migration-points-multi-security-165535194.html",
-   "date": "2026-12-03",
-   "publisher": "Stocktwits",
+   "title": "Fortinet Shares Rise After Scotiabank Upgrade",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/fortinet-shares-rise-scotiabank-upgrade-192424977.html",
+   "date": "2026-12-04",
+   "publisher": "MT Newswires",
    "via": "Yahoo"
   },
   {
-   "title": "Zscaler's Z-Flex ARR Tops $550M: Can Large Deals Drive Growth in FY27?",
-   "url": "https://finance.yahoo.com/technology/articles/zscalers-z-flex-arr-tops-154300141.html",
-   "date": "2026-12-03",
-   "publisher": "Zacks",
+   "title": "Forget Palo Alto Networks: Why Fortinet Could Be the Smarter Cybersecurity Buy",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/forget-palo-alto-networks-why-134710529.html",
+   "date": "2026-12-04",
+   "publisher": "24/7 Wall St.",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Fortinet Stocks Jump 10.5% as NSA Flags Costly Hardware Replacement Risk",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/fortinet-stocks-jump-10-5-121118981.html",
+   "date": "2026-12-04",
+   "publisher": "GuruFocus.com",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Scotiabank Upgrades Fortinet to Sector Outperform From Sector Perform",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/scotiabank-upgrades-fortinet-sector-outperform-102748532.html",
+   "date": "2026-12-04",
+   "publisher": "MT Newswires",
    "via": "Yahoo"
   }
  ],

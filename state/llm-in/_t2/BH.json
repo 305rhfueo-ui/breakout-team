@@ -1,0 +1,259 @@
+{
+ "ticker": "BH",
+ "sector": "Consumer Cyclical",
+ "industry": "Restaurants",
+ "nameKo": "비글래리 홀딩스 B",
+ "site": {
+  "targetStatus": false,
+  "saleCy": null,
+  "saleNy": null,
+  "epsCy": null,
+  "epsNy": null,
+  "est": {
+   "cyCur": null,
+   "cy30": null,
+   "nyCur": null,
+   "ny30": null
+  },
+  "newHigh52": false,
+  "bbCenterBrk5d": false,
+  "fs": {
+   "sale": [
+    7.86,
+    2.57,
+    9.61
+   ],
+   "ni": [
+    -21.61,
+    "적자축소",
+    "적자확대"
+   ],
+   "opm": [
+    5.78,
+    -4.25,
+    -1.74
+   ],
+   "updated": "2026-09-11 05:54:33"
+  },
+  "qualifiedBy": [],
+  "top2Since": {
+   "m1": null,
+   "m3": null,
+   "m6": null
+  },
+  "top2Streak": {
+   "m1": 0,
+   "m3": 0,
+   "m6": 0
+  }
+ },
+ "detail": {
+  "fetchedAt": "2026-12-05",
+  "nameKo": "비글래리 홀딩스 B",
+  "nameEn": "BIGLARI HOLDINGS INC",
+  "financials": {
+   "profitLabel": "세전이익",
+   "marginLabel": "세전이익률",
+   "unit": "USD",
+   "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001726173&type=10-Q",
+   "quarters": [
+    {
+     "periodEnd": "2026-09-30",
+     "derived": false,
+     "revenue": 112070000,
+     "profit": 1402000,
+     "netIncome": 1014000,
+     "margin": 1.3,
+     "yoy": {
+      "revenue": 12.4,
+      "profit": 118.6,
+      "netIncome": 119.2,
+      "priorEnd": "2025-09-30"
+     }
+    },
+    {
+     "periodEnd": "2026-06-30",
+     "derived": false,
+     "revenue": 108524000,
+     "profit": 51619000,
+     "netIncome": 39926000,
+     "margin": 47.6,
+     "yoy": {
+      "revenue": 7.9,
+      "profit": -20.7,
+      "netIncome": -21.6,
+      "priorEnd": "2025-06-30"
+     }
+    },
+    {
+     "periodEnd": "2026-03-31",
+     "derived": false,
+     "revenue": 97481000,
+     "profit": -18882000,
+     "netIncome": -14531000,
+     "margin": -19.4,
+     "yoy": {
+      "revenue": 2.6,
+      "profit": 54.2,
+      "netIncome": 56.3,
+      "priorEnd": "2025-03-31"
+     }
+    },
+    {
+     "periodEnd": "2025-12-31",
+     "derived": true,
+     "revenue": 99869000,
+     "profit": -64058000,
+     "netIncome": -49853000,
+     "margin": -64.1,
+     "yoy": {
+      "revenue": 9.6,
+      "profit": -256.7,
+      "netIncome": -385.3,
+      "priorEnd": "2024-12-31"
+     }
+    }
+   ]
+  },
+  "news": {
+   "items": [
+    {
+     "title": "Biglari Holdings Inc. Reports Third Quarter 2026 Financial Results",
+     "url": "https://www.nasdaq.com/articles/biglari-holdings-inc-reports-third-quarter-2026-financial-results",
+     "date": "2026-11-07",
+     "publisher": "Fintel"
+    },
+    {
+     "title": "BH Crosses Below Key Moving Average Level",
+     "url": "https://www.nasdaq.com/articles/bh-crosses-below-key-moving-average-level",
+     "date": "2026-11-05",
+     "publisher": "BNK Invest"
+    },
+    {
+     "title": "Biglari Holdings (BH) Shares Cross Below 200 DMA",
+     "url": "https://www.nasdaq.com/articles/biglari-holdings-bh-shares-cross-below-200-dma",
+     "date": "2026-09-15",
+     "publisher": "BNK Invest"
+    },
+    {
+     "title": "BH Makes Notable Cross Below Critical Moving Average",
+     "url": "https://www.nasdaq.com/articles/bh-makes-notable-cross-below-critical-moving-average-0",
+     "date": "2026-06-17",
+     "publisher": "BNK Invest"
+    },
+    {
+     "title": "BH Makes Notable Cross Below Critical Moving Average",
+     "url": "https://www.nasdaq.com/articles/bh-makes-notable-cross-below-critical-moving-average",
+     "date": "2026-04-09",
+     "publisher": "BNK Invest"
+    },
+    {
+     "title": "Biglari Holdings CEO Purchases Over 2,000 Insider Shares",
+     "url": "https://www.nasdaq.com/articles/biglari-holdings-ceo-purchases-over-2000-insider-shares",
+     "date": "2026-01-13",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "Biglari Swings to Profit in Fiscal Q2",
+     "url": "https://www.nasdaq.com/articles/biglari-swings-profit-fiscal-q2",
+     "date": "2025-08-08",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "Biglari CEO buys $1.5M in common stock",
+     "url": "https://www.nasdaq.com/articles/biglari-ceo-buys-15m-common-stock",
+     "date": "2024-12-20",
+     "publisher": "TipRanks"
+    }
+   ]
+  },
+  "filings": [
+   {
+    "form": "8-K",
+    "filingDate": "2026-11-06",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1726173/000162828026071734/bh-20261106.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-08-07",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1726173/000162828026054846/bh-20260807.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-05-08",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1726173/000162828026032884/bh-20260508.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-04-10",
+    "itemsKo": [
+     "주주총회 표결"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1726173/000162828026024565/bh-20260408.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-03-02",
+    "itemsKo": [
+     "실적 발표",
+     "Reg FD 공시",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1726173/000162828026012988/bh-20260228.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2025-11-21",
+    "itemsKo": [
+     "Reg FD 공시"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1726173/000162828025053527/bh-20251121.htm"
+   }
+  ],
+  "krReports": {
+   "total": 0,
+   "reports": []
+  }
+ },
+ "cnbc": [],
+ "kis": {
+  "ticker": "BH",
+  "fetchedAt": "2026-12-05",
+  "source": "한국투자증권 Open API",
+  "per": 52.18,
+  "pbr": 2.2,
+  "eps": 7.67,
+  "bps": 181.87,
+  "shares": 2208990,
+  "marketCapM": 884,
+  "high52": 483.6,
+  "high52Date": "2026-01-22",
+  "low52": 234.915,
+  "low52Date": "2026-05-11",
+  "last": 399.99,
+  "prevClose": 384.98,
+  "nameKo": "비글래리 홀딩스 B",
+  "nameEn": "BIGLARI HOLDINGS INC",
+  "listedOn": null,
+  "exchange": "뉴욕거래소",
+  "listedShares": 2208990
+ }
+}

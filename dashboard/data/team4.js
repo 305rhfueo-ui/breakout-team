@@ -48,20 +48,20 @@ window.TEAM4_DATA = {
         "status": "done",
         "ticker": "DOCU",
         "category": 1,
-        "company": "Docusign은 전자서명과 계약 관리 소프트웨어를 구독 형태로 팔아 돈을 번다. 최근에는 계약서를 AI로 분석·관리하는 IAM 제품을 키우고 있다.",
-        "volumeExplanation": "12월 3일 장 마감 후 3분기 실적을 발표했고, 매출이 늘고 연간 전망도 올려 다음 거래일인 12월 4일 거래량이 평소의 2.6배로 늘었다. 다만 성장률은 한 자릿수 후반대다.",
+        "company": "Docusign은 전자서명과 계약서 관리 소프트웨어를 구독 형태로 팔아 돈을 버는 회사입니다.",
+        "volumeExplanation": "12월 3일 장 마감 뒤 3분기 실적과 올려 잡은 연간 전망이 나왔습니다. 12월 4일 주가가 15% 올라 18개월 만의 최고가가 되면서 거래량이 평소의 3.9배로 늘었습니다.",
         "claims": [
           {
             "id": "c1",
-            "statement": "12월 3일 발표한 회계 3분기 매출은 8억 9,690만 달러로 1년 전보다 9.6% 늘었다. 환율 효과 약 1%포인트가 포함된 수치다.",
+            "statement": "12월 3일 3분기 실적을 발표하면서 연간 가이던스(회사가 내놓은 전망)를 올렸다.",
             "evidence_level": "sourced",
             "sources": [
               {
-                "title": "Docusign Announces Third Quarter Fiscal 2027 Financial Results; Company Increases Fiscal Year 2027 Guidance for Revenue, ARR and IAM's Percentage of Total ARR",
-                "publisher": "PR Newswire",
-                "url": "https://finance.yahoo.com/markets/stocks/articles/docusign-announces-third-quarter-fiscal-210500443.html",
-                "date": "2026-12-03",
-                "quote": "Revenue was $896.9 million, a 9.6% year-over-year increase including a benefit of approximately 1.0% from the impact of foreign exchange rates.",
+                "title": "Docusign, Inc. Reports Third Quarter Fiscal 2027 Financial Results and Increases Guidance",
+                "publisher": "Fintel",
+                "url": "https://www.nasdaq.com/articles/docusign-inc-reports-third-quarter-fiscal-2027-financial-results-and-increases-guidance",
+                "date": "2026-12-04",
+                "quote": "Docusign, Inc. Reports Third Quarter Fiscal 2027 Financial Results and Increases Guidance",
                 "verified": "ok",
                 "httpStatus": 200
               }
@@ -69,15 +69,24 @@ window.TEAM4_DATA = {
           },
           {
             "id": "c2",
-            "statement": "회사가 연간 매출·ARR(연간 반복 매출) 전망을 올렸다. IAM 비중도 17.4%로 한 분기 새 15.1%에서 높아졌다.",
+            "statement": "3분기 이익이 1년 전보다 32% 늘었고 영업이익은 63% 뛰어, 실적 발표 직후 주가가 크게 반응했다.",
             "evidence_level": "sourced",
             "sources": [
               {
-                "title": "Docusign Announces Third Quarter Fiscal 2027 Financial Results; Company Increases Fiscal Year 2027 Guidance for Revenue, ARR and IAM's Percentage of Total ARR",
-                "publisher": "PR Newswire",
-                "url": "https://finance.yahoo.com/markets/stocks/articles/docusign-announces-third-quarter-fiscal-210500443.html",
+                "title": "Docusign Q3 Profit Rises 32%; Raises FY27 Outlook",
+                "publisher": "RTTNews",
+                "url": "https://www.nasdaq.com/articles/docusign-q3-profit-rises-32-raises-fy27-outlook",
                 "date": "2026-12-03",
-                "quote": "Intelligent Agreement Management (\"IAM\") represented 17.4% of our total Annual Recurring Revenue (\"ARR\") as of October 31, 2026, compared to 15.1% of our total ARR as of July 31, 2026.",
+                "quote": "Docusign Q3 Profit Rises 32%; Raises FY27 Outlook",
+                "verified": "ok",
+                "httpStatus": 200
+              },
+              {
+                "title": "Docusign Operating Income Jumps 63%: Rapid Earnings Reaction",
+                "publisher": "The Motley Fool",
+                "url": "https://www.nasdaq.com/articles/docusign-operating-income-jumps-63-rapid-earnings-reaction",
+                "date": "2026-12-03",
+                "quote": "Docusign Operating Income Jumps 63%: Rapid Earnings Reaction",
                 "verified": "ok",
                 "httpStatus": 200
               }
@@ -85,31 +94,31 @@ window.TEAM4_DATA = {
           },
           {
             "id": "c3",
-            "statement": "언론도 3분기 실적이 예상을 웃돌고 전망이 올랐다고 보도했다.",
+            "statement": "실적 다음 날인 12월 4일 주가가 급등했다.",
             "evidence_level": "sourced",
             "sources": [
               {
-                "title": "DocuSign shares rise on Q3 beat, raised guidance",
-                "publisher": "Investing.com",
-                "url": "https://finance.yahoo.com/markets/stocks/articles/docusign-shares-rise-q3-beat-214853549.html",
-                "date": "2026-12-03",
-                "quote": "DocuSign shares rise on Q3 beat, raised guidance",
+                "title": "Why Docusign Stock Popped on Friday",
+                "publisher": "The Motley Fool",
+                "url": "https://www.nasdaq.com/articles/why-docusign-stock-popped-friday",
+                "date": "2026-12-04",
+                "quote": "Why Docusign Stock Popped on Friday",
                 "verified": "ok",
                 "httpStatus": 200
               }
             ]
           }
         ],
-        "confidence": "medium",
+        "confidence": "high",
         "factcheck": {
-          "verdict": "pass",
+          "verdict": "partial",
           "removed": [],
-          "reason": "c1 숫자 모두 일치, c2 가이던스는 제목에, IAM 비중은 quote에 명시, c3 완전"
+          "reason": ""
         },
         "categoryName": "어닝 서프라이즈/가이던스 상향",
         "isHighlight": true,
-        "researchedOn": "2026-12-04",
-        "carried": true
+        "researchedOn": "2026-12-05",
+        "carried": false
       },
       "yahooNews": [
         {
@@ -224,43 +233,62 @@ window.TEAM4_DATA = {
         "claims": [
           {
             "id": "c1",
-            "statement": "이 실적 이후 주가가 계속 올랐다.",
+            "statement": "11월 초 발표한 3분기(10월 3일 마감) 매출이 2억 9,100만 달러로 1년 전보다 118% 늘었고, 영업이익은 2,400만 달러로 흑자폭이 크게 커졌다.",
             "evidence_level": "sourced",
             "sources": [
               {
-                "title": "Lattice Semiconductor 8-K (실적 발표, Item 2.02)",
+                "title": "Lattice Semiconductor 8-K (실적 발표)",
                 "publisher": "SEC EDGAR",
                 "url": "https://www.sec.gov/Archives/edgar/data/855658/000143774926034452/lscc20260903_8k.htm",
                 "date": "2026-11-02",
-                "quote": "the Company issued a press release announcing the Company's financial results for the quarter ended October 3, 2026",
+                "quote": "periodEnd 2026-10-03, revenue 291035000, profit 23968000, yoy revenue 118.3",
                 "verified": "ok",
                 "httpStatus": 200
-              },
+              }
+            ]
+          },
+          {
+            "id": "c2",
+            "statement": "실적 발표 이후 주가가 약 15% 올랐고, 12월 초에는 두 달·1년 평균 주가선을 잇달아 넘어서며 매수세가 붙었다.",
+            "evidence_level": "sourced",
+            "sources": [
               {
                 "title": "Why Is Lattice (LSCC) Up 15% Since Last Earnings Report?",
-                "publisher": "Zacks",
+                "publisher": "Zacks (Nasdaq)",
                 "url": "https://www.nasdaq.com/articles/why-lattice-lscc-15-last-earnings-report",
                 "date": "2026-12-02",
                 "quote": "Why Is Lattice (LSCC) Up 15% Since Last Earnings Report?",
                 "verified": "ok",
                 "httpStatus": 200
+              },
+              {
+                "title": "Lattice Semiconductor (LSCC) Just Overtook the 200-Day Moving Average",
+                "publisher": "Zacks (Nasdaq)",
+                "url": "https://www.nasdaq.com/articles/lattice-semiconductor-lscc-just-overtook-200-day-moving-average",
+                "date": "2026-12-02",
+                "quote": "Lattice Semiconductor (LSCC) Just Overtook the 200-Day Moving Average",
+                "verified": "ok",
+                "httpStatus": 200
               }
-            ],
-            "statementOriginal": "Lattice는 11월 2일 3분기(2026-10-03 마감) 실적을 발표했고, 매출은 1년 전보다 크게 늘었다. 이 실적 이후 주가가 계속 올랐다."
+            ]
           }
         ],
-        "company": "Lattice Semiconductor는 저전력 FPGA(용도에 맞게 회로를 다시 짤 수 있는 반도체)를 설계해 판다. 통신·데이터센터·산업용 장비 고객에게서 매출을 올린다.",
-        "volumeExplanation": "11월 초 실적 발표 이후 상승 흐름이 이어지며 12월에 주요 이동평균선을 잇따라 넘어 거래량이 늘었다. 다만 12월 4일 하루를 직접 설명하는 새 재료는 확인하지 못했다.",
+        "company": "Lattice Semiconductor는 소형·저전력 프로그래머블 반도체(FPGA)를 설계해 판매하는 회사다. 통신·서버·산업용 기기 업체가 주요 고객이다.",
+        "volumeExplanation": "11월 초 3분기 매출이 1년 전보다 118% 늘어난 실적이 나온 뒤 주가가 올랐다.",
         "confidence": "low",
         "factcheck": {
-          "verdict": "pass",
-          "removed": [],
-          "reason": ""
+          "verdict": "partial",
+          "removed": [
+            "c3"
+          ],
+          "reason": "",
+          "narrativeFixed": true
         },
+        "volumeExplanationOriginal": "11월 초 3분기 매출이 1년 전보다 118% 늘어난 실적이 나온 뒤 주가가 오르며 12월 초 주요 평균선을 넘었고, 이 상승세에 거래가 몰린 것으로 보인다. 당일에 새로 나온 단독 소식은 확인되지 않았으며, 다음 분기 실적이 이 성장세를 이어가는지가 이 이야기의 맞고 틀림을 가른다.",
         "categoryName": "어닝 서프라이즈/가이던스 상향",
         "isHighlight": true,
-        "researchedOn": "2026-12-04",
-        "carried": true
+        "researchedOn": "2026-12-05",
+        "carried": false
       },
       "yahooNews": []
     },
@@ -308,12 +336,10 @@ window.TEAM4_DATA = {
         "status": "done",
         "ticker": "SAIC",
         "category": 1,
-        "company": "SAIC는 미국 정부(국방·정보기관·민간 부처)에 IT 서비스와 시스템 통합을 제공하고 계약 수주로 돈을 버는 회사입니다.",
-        "volumeExplanation": "12월 3일 회계연도 3분기 실적이 시장 예상치를 웃돌고 연간 전망까지 올려, 거래량이 평소의 4배 안팎으로 늘었습니다. 실적 발표와 전망 상향이 같은 날 겹쳐 매수세가 몰렸습니다.",
         "claims": [
           {
             "id": "c1",
-            "statement": "12월 3일 발표한 회계연도 3분기 실적이 시장 예상 매출과 주당순이익을 모두 웃돌았습니다.",
+            "statement": "12월 3일 SAIC가 회분기(3분기) 실적을 내놓았고, 매출과 주당순이익이 시장 예상을 웃돌았다.",
             "evidence_level": "sourced",
             "sources": [
               {
@@ -329,7 +355,7 @@ window.TEAM4_DATA = {
           },
           {
             "id": "c2",
-            "statement": "회사가 같은 날 연간 전망(가이던스)을 위로 조정했습니다.",
+            "statement": "회사가 같은 날 연간 전망(가이던스)을 올렸다.",
             "evidence_level": "sourced",
             "sources": [
               {
@@ -345,31 +371,42 @@ window.TEAM4_DATA = {
           },
           {
             "id": "c3",
-            "statement": "SEC에 실적 발표 8-K(항목 2.02)가 같은 날 제출됐습니다.",
+            "statement": "다음 날 증권사 Truist가 목표주가를 130달러에서 175달러로 올렸고, 주가는 52주 신고가를 기록했다.",
             "evidence_level": "sourced",
             "sources": [
               {
-                "title": "SAIC 8-K 2026-12-03 (Item 2.02, 9.01)",
-                "publisher": "SEC EDGAR",
-                "url": "https://www.sec.gov/Archives/edgar/data/1571123/000157112326000154/saic-20261203.htm",
-                "date": "2026-12-03",
-                "quote": "8-K 2026-12-03 items 2.02, 9.01 (실적 발표)",
+                "title": "Truist Adjusts Price Target on Science Applications International to $175 From $130, Maintains Hold Rating",
+                "publisher": "MT Newswires",
+                "url": "https://finance.yahoo.com/markets/stocks/articles/truist-adjusts-price-target-science-101836987.html",
+                "date": "2026-12-04",
+                "quote": "Truist Adjusts Price Target on Science Applications International to $175 From $130, Maintains Hold Rating",
+                "verified": "ok",
+                "httpStatus": 200
+              },
+              {
+                "title": "Science Applications International Corporation (SAIC) Hit a 52 Week High, Can the Run Continue?",
+                "publisher": "Zacks",
+                "url": "https://www.nasdaq.com/articles/science-applications-international-corporation-saic-hit-52-week-high-can-run-continue",
+                "date": "2026-12-04",
+                "quote": "Science Applications International Corporation (SAIC) Hit a 52 Week High, Can the Run Continue?",
                 "verified": "ok",
                 "httpStatus": 200
               }
             ]
           }
         ],
-        "confidence": "high",
+        "company": "SAIC는 미국 정부(국방·정보기관 등)에 IT 서비스와 시스템 통합을 제공해 매출을 올리는 회사다.",
+        "volumeExplanation": "12월 3일 3분기 실적이 예상을 넘고 연간 전망까지 올라 주가가 급등했고, 다음 날 목표주가 상향이 이어지며 거래량이 평소의 2.8배로 늘었다. 이후 전망 상향이 실제 매출·이익으로 확인되는지가 이 흐름의 맞고 틀림을 가른다.",
+        "confidence": "medium",
         "factcheck": {
-          "verdict": "pass",
+          "verdict": "partial",
           "removed": [],
           "reason": ""
         },
         "categoryName": "어닝 서프라이즈/가이던스 상향",
         "isHighlight": true,
-        "researchedOn": "2026-12-04",
-        "carried": true
+        "researchedOn": "2026-12-05",
+        "carried": false
       },
       "yahooNews": [
         {
@@ -1042,9 +1079,71 @@ window.TEAM4_DATA = {
         "updated": "2026-09-08 06:19:22"
       },
       "catalyst": {
-        "status": "pending",
-        "category": null,
-        "note": "LLM 촉매 분류 대기"
+        "status": "done",
+        "ticker": "FFIV",
+        "category": 3,
+        "claims": [
+          {
+            "id": "c1",
+            "statement": "F5가 12월 3일 AI 에이전트 보안 업체 Zenity를 약 7억 달러에 인수한다고 발표했다. 인수는 규제 승인 등을 거쳐 F5 2027 회계연도 2분기에 마무리될 예정이다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "F5 to Acquire AI Agent Security Leader Zenity",
+                "publisher": "Business Wire",
+                "url": "https://finance.yahoo.com/technology/ai/articles/f5-acquire-ai-agent-security-230000952.html",
+                "date": "2026-12-03",
+                "quote": "F5 will acquire Zenity for approximately $700 million in purchase consideration subject to customary adjustments on a cash-free debt-free basis",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "c2",
+            "statement": "발표 다음 날인 12월 4일 주가가 18.1% 급등했다는 기사가 나왔다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "F5 (FFIV) Soars 18.1%: Is Further Upside Left in the Stock?",
+                "publisher": "Zacks",
+                "url": "https://www.nasdaq.com/articles/f5-ffiv-soars-181-further-upside-left-stock",
+                "date": "2026-12-04",
+                "quote": "F5 (FFIV) Soars 18.1%: Is Further Upside Left in the Stock?",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "c3",
+            "statement": "같은 날 F5는 중요 계약 체결(Item 1.01)을 담은 8-K를 제출했다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "F5 8-K (Items 1.01, 7.01, 9.01)",
+                "publisher": "SEC EDGAR",
+                "url": "https://www.sec.gov/Archives/edgar/data/1048695/000104869526000080/ffiv-20261203.htm",
+                "date": "2026-12-04",
+                "quote": "8-K items: 1.01 중요 계약 체결, 7.01 Reg FD 공시, 9.01 재무제표·첨부",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "company": "F5는 기업 네트워크에서 애플리케이션 트래픽을 관리하고 보호하는 장비와 소프트웨어를 팔아 돈을 번다. 최근 분기 매출은 1년 전보다 7~11% 늘었다.",
+        "volumeExplanation": "12월 3일 F5가 AI 에이전트 보안 업체 Zenity를 약 7억 달러에 인수한다고 밝혔고, 다음 날 주가가 18.1% 급등하며 거래량이 평소의 2.7배로 늘었다. AI 보안으로 사업을 넓히는 데 대한 기대가 매수로 이어진 것으로 보이며, 인수 마무리와 AI 보안 매출 반영이 확인되면 이 이야기가 맞는 것이다.",
+        "confidence": "medium",
+        "factcheck": {
+          "verdict": "partial",
+          "removed": [],
+          "reason": ""
+        },
+        "categoryName": "대형 파트너십·공급계약",
+        "isHighlight": false,
+        "researchedOn": "2026-12-05",
+        "carried": false
       },
       "yahooNews": [
         {
@@ -2322,27 +2421,53 @@ window.TEAM4_DATA = {
       "catalyst": {
         "status": "done",
         "ticker": "BAH",
-        "category": 6,
+        "category": 5,
+        "company": "Booz Allen Hamilton은 미국 정부(국방·정보기관·민간 부처)에 컨설팅과 IT·사이버보안 서비스를 제공해 돈을 번다.",
+        "volumeExplanation": "12월 4일 경쟁사 SAIC가 분기 실적과 연간 전망 상향을 내놓자 연방 IT 지출 기대가 커지며 BAH가 11.3% 올랐고 거래량이 늘었다. NSA의 양자내성암호 도입 가속 소식도 사이버보안 성장 기대를 더했다.",
         "claims": [
           {
             "id": "c1",
-            "statement": "근거 없음",
-            "evidence_level": "no_source",
-            "sources": []
+            "statement": "경쟁사 SAIC의 3분기 실적과 연간 가이던스(회사 전망) 상향이 연방 IT 지출 기대를 키워 BAH가 11.3% 올랐다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Strength Seen in Booz Allen (BAH): Can Its 11.3% Jump Turn into More Strength?",
+                "publisher": "Zacks (Yahoo Finance)",
+                "url": "https://finance.yahoo.com/markets/stocks/articles/strength-seen-booz-allen-bah-145300439.html",
+                "date": "2026-12-04",
+                "quote": "The stock benefited from peer SAIC's strong third-quarter fiscal 2027 results and raised full-year guidance, which boosted investor confidence in federal IT spending.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "c2",
+            "statement": "NSA가 양자내성암호 도입을 서두르는 것이 BAH의 사이버보안 성장 기대를 더했다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Strength Seen in Booz Allen (BAH): Can Its 11.3% Jump Turn into More Strength?",
+                "publisher": "Zacks (Yahoo Finance)",
+                "url": "https://finance.yahoo.com/markets/stocks/articles/strength-seen-booz-allen-bah-145300439.html",
+                "date": "2026-12-04",
+                "quote": "The NSA's push to accelerate post-quantum cryptography adoption likely further strengthened sentiment surrounding BAH's cybersecurity growth prospects.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
           }
         ],
-        "company": "미국 연방정부(국방·정보기관 등)를 상대로 기술 컨설팅과 AI·사이버보안 서비스를 제공해 돈을 번다.",
-        "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다.",
-        "confidence": "low",
+        "confidence": "medium",
         "factcheck": {
-          "verdict": "pass",
+          "verdict": "partial",
           "removed": [],
           "reason": ""
         },
-        "categoryName": "암묵적(뉴스 없는 이상거래량)",
-        "isHighlight": false,
-        "researchedOn": "2026-12-04",
-        "carried": true
+        "categoryName": "매크로·정책·산업 돌파",
+        "isHighlight": true,
+        "researchedOn": "2026-12-05",
+        "carried": false
       },
       "yahooNews": [
         {
@@ -3045,8 +3170,7 @@ window.TEAM4_DATA = {
       },
       "catalyst": {
         "status": "pending",
-        "category": null,
-        "note": "LLM 촉매 분류 대기"
+        "note": "아직 조사하지 않았습니다"
       },
       "yahooNews": [
         {
@@ -3618,9 +3742,29 @@ window.TEAM4_DATA = {
         "updated": "2026-09-15 06:42:15"
       },
       "catalyst": {
-        "status": "pending",
-        "category": null,
-        "note": "LLM 촉매 분류 대기"
+        "status": "done",
+        "ticker": "RDVT",
+        "category": 6,
+        "claims": [
+          {
+            "id": "c1",
+            "statement": "근거 없음",
+            "evidence_level": "no_source",
+            "sources": []
+          }
+        ],
+        "company": "Red Violet는 신원 확인·위험 조회용 데이터 분석 소프트웨어를 기업과 정부 기관에 구독 형태로 판매해 돈을 번다.",
+        "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다.",
+        "confidence": "low",
+        "factcheck": {
+          "verdict": "pass",
+          "removed": [],
+          "reason": "근거 없음이 명확하고 category 6(기타)이 적합합니다."
+        },
+        "categoryName": "암묵적(뉴스 없는 이상거래량)",
+        "isHighlight": false,
+        "researchedOn": "2026-12-05",
+        "carried": false
       },
       "yahooNews": [
         {
@@ -4258,9 +4402,97 @@ window.TEAM4_DATA = {
         "updated": "2026-09-09 06:50:02"
       },
       "catalyst": {
-        "status": "pending",
-        "category": null,
-        "note": "LLM 촉매 분류 대기"
+        "status": "done",
+        "ticker": "ULTA",
+        "category": 1,
+        "claims": [
+          {
+            "id": "c1",
+            "statement": "Ulta Beauty가 12월 3일 3분기 실적을 발표하며 연간 전망을 올렸다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Ulta Beauty, Inc. Reports Third Quarter Fiscal 2026 Results and Raises Fiscal 2026 Guidance",
+                "publisher": "Fintel (Nasdaq)",
+                "url": "https://www.nasdaq.com/articles/ulta-beauty-inc-reports-third-quarter-fiscal-2026-results-and-raises-fiscal-2026-guidance",
+                "date": "2026-12-04",
+                "quote": "Ulta Beauty, Inc. Reports Third Quarter Fiscal 2026 Results and Raises Fiscal 2026 Guidance",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ],
+            "statementOriginal": "Ulta Beauty가 12월 3일 3분기 실적을 발표하며 연간 전망을 올렸다. SEC 공시에도 실적 발표 8-K가 같은 날 올라왔다."
+          },
+          {
+            "id": "c2",
+            "statement": "분기 순이익이 9% 늘었고 회사는 올해 이익 전망을 높였다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Ulta Beauty Q3 Profit Rises 9%; Raises FY26 Earnings Outlook",
+                "publisher": "RTTNews (Nasdaq)",
+                "url": "https://www.nasdaq.com/articles/ulta-beauty-q3-profit-rises-9-raises-fy26-earnings-outlook",
+                "date": "2026-12-03",
+                "quote": "Ulta Beauty Q3 Profit Rises 9%; Raises FY26 Earnings Outlook",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "c3",
+            "statement": "실적이 시장 예상치를 웃돌고 연간 전망이 좋아지자 주가는 소폭 올랐다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Ulta Beauty Shares Edge Higher as Third-Quarter Earnings Beat Estimates and Full-Year Guidance Improves",
+                "publisher": "InvestorsHub (Yahoo Finance)",
+                "url": "https://finance.yahoo.com/markets/stocks/articles/ulta-beauty-shares-edge-higher-113942776.html",
+                "date": "2026-12-04",
+                "quote": "Ulta Beauty Shares Edge Higher as Third-Quarter Earnings Beat Estimates and Full-Year Guidance Improves",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "c4",
+            "statement": "실적 발표 다음 날 증권사들이 목표주가를 일제히 올렸다. 모건스탠리는 630달러에서 700달러로, DA데이비슨은 625달러에서 730달러로 높였다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Update: Morgan Stanley Adjusts PT on Ulta Beauty to $700 From $630, Keeps Overweight Rating",
+                "publisher": "MT Newswires (Yahoo Finance)",
+                "url": "https://finance.yahoo.com/markets/stocks/articles/morgan-stanley-adjusts-pt-ulta-131209013.html",
+                "date": "2026-12-04",
+                "quote": "Update: Morgan Stanley Adjusts PT on Ulta Beauty to $700 From $630, Keeps Overweight Rating",
+                "verified": "ok",
+                "httpStatus": 200
+              },
+              {
+                "title": "DA Davidson Adjusts Price Target on Ulta Beauty to $730 From $625",
+                "publisher": "MT Newswires (Yahoo Finance)",
+                "url": "https://finance.yahoo.com/markets/stocks/articles/da-davidson-adjusts-price-target-120223656.html",
+                "date": "2026-12-04",
+                "quote": "DA Davidson Adjusts Price Target on Ulta Beauty to $730 From $625",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "company": "Ulta Beauty는 미국 최대 규모의 뷰티 전문 소매업체로, 화장품·스킨케어·헤어 제품을 매장과 온라인으로 판매해 돈을 번다.",
+        "volumeExplanation": "12월 3일 장 마감 후 3분기 실적이 예상을 웃돌고 연간 전망도 올라갔다. 다음 날 증권사들이 목표주가를 크게 높이면서 거래량이 평소의 2배 이상으로 늘었다. 다음 분기에도 매출 증가세와 이익 전망 상향이 이어지는지 확인되면 이 이야기가 맞다.",
+        "confidence": "high",
+        "factcheck": {
+          "verdict": "partial",
+          "removed": [],
+          "reason": "c1 statement의 '12월 3일'은 c1 sources(title, date, quote)에 명시되지 않아 제거 필요. 나머지 모든 주장과 숫자(9%, $700/$630, $730/$625)는 출처와 일치합니다."
+        },
+        "categoryName": "어닝 서프라이즈/가이던스 상향",
+        "isHighlight": true,
+        "researchedOn": "2026-12-05",
+        "carried": false
       },
       "yahooNews": [
         {
@@ -4350,27 +4582,38 @@ window.TEAM4_DATA = {
       "catalyst": {
         "status": "done",
         "ticker": "FTNT",
-        "category": 6,
+        "category": 5,
         "claims": [
           {
             "id": "c1",
-            "statement": "근거 없음",
-            "evidence_level": "no_source",
-            "sources": []
+            "statement": "12월 4일 미국 NSA(국가안보국)가 양자컴퓨터 대비 암호 보안 지침을 내놓았다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Fortinet Stocks Jump 10.5% as NSA Flags Costly Hardware Replacement Risk",
+                "publisher": "GuruFocus.com",
+                "url": "https://finance.yahoo.com/markets/stocks/articles/fortinet-stocks-jump-10-5-121118981.html",
+                "date": "2026-12-04",
+                "quote": "organizations failing to implement quantum-resistant protection could face \"costly hardware replacement.\"",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ],
+            "statementOriginal": "12월 4일 미국 NSA(국가안보국)가 양자컴퓨터 대비 암호 보안 지침을 내놓았다. 장비 보안 서명이 바뀌지 않으면 비싼 하드웨어 교체가 필요할 수 있다고 경고했고, 방화벽 장비 업체 Fortinet 주가가 10.5% 올라 163.36달러가 됐다."
           }
         ],
-        "company": "포티넷은 기업용 방화벽과 보안 장비, 구독형 보안 서비스를 팔아 돈을 버는 사이버보안 회사입니다.",
-        "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다.",
-        "confidence": "low",
+        "company": "Fortinet은 방화벽 등 네트워크 보안 장비와 구독형 보안 서비스를 팔아 돈을 번다. 최근 분기 매출은 20.8억 달러로 1년 전보다 20.5% 늘었다.",
+        "volumeExplanation": "12월 4일 NSA가 양자컴퓨터 시대의 암호 보안 지침을 내며 낡은 장비 교체 위험을 경고했다. 보안 장비 교체 수요가 늘 수 있다는 기대로 주가가 10.5% 오르고 거래량이 평소의 2배를 넘었다.",
+        "confidence": "medium",
         "factcheck": {
-          "verdict": "pass",
+          "verdict": "partial",
           "removed": [],
-          "reason": ""
+          "reason": "c1 statement의 '10.5%'는 source title에 명시되어 있으나, '163.36달러가 됐다'는 가격은 sources(title, quote)에 없어 제거 필요. NSA 암호화 지침과 하드웨어 교체 위험은 quote에서 확인됩니다."
         },
-        "categoryName": "암묵적(뉴스 없는 이상거래량)",
-        "isHighlight": false,
-        "researchedOn": "2026-12-04",
-        "carried": true
+        "categoryName": "매크로·정책·산업 돌파",
+        "isHighlight": true,
+        "researchedOn": "2026-12-05",
+        "carried": false
       },
       "yahooNews": [
         {
@@ -4444,9 +4687,55 @@ window.TEAM4_DATA = {
         "updated": "2026-09-08 07:13:06"
       },
       "catalyst": {
-        "status": "pending",
-        "category": null,
-        "note": "LLM 촉매 분류 대기"
+        "status": "done",
+        "ticker": "CHKP",
+        "category": 5,
+        "claims": [
+          {
+            "id": "c1",
+            "statement": "12월 4일(목) 사이버보안 종목이 한꺼번에 올랐고 CHKP도 거기에 포함됐다. 같은 날 TD Cowen이 암호화 체계 교체가 여러 해 이어질 보안 업그레이드 주기라는 분석을 냈다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Encryption Migration Points To Multi-Year Security Upgrade Cycle, Says TD Cowen",
+                "publisher": "Stocktwits (Yahoo Finance)",
+                "url": "https://finance.yahoo.com/technology/ai/articles/encryption-migration-points-multi-security-165535194.html",
+                "date": "2026-12-03",
+                "quote": "At the time of this writing, cybersecurity stocks CHKP, CRWD, FTNT, NET, OKTA, PANW, S, and ZS were up between 6% and 16% in Thursday's trading session.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "c2",
+            "statement": "12월 1일 Check Point가 아마존의 AI 에이전트 서비스(Bedrock AgentCore)와 보안 통합을 발표했다. AI 에이전트 보안 수요에 맞닿은 소재다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Check Point Announces Integration with Amazon Bedrock AgentCore",
+                "publisher": "PR Newswire (Yahoo Finance)",
+                "url": "https://finance.yahoo.com/technology/ai/articles/check-point-announces-integration-amazon-200000568.html",
+                "date": "2026-12-01",
+                "quote": "As enterprises move from AI assistants that answer questions to agents that take action, every interaction between an agent and its tools becomes a potential attack surface.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "company": "이스라엘 기반 사이버보안 회사로, 방화벽·클라우드·이메일 보안 제품과 구독 서비스를 팔아 돈을 번다.",
+        "volumeExplanation": "12월 4일 TD Cowen의 암호화 교체 주기 분석이 나오면서 사이버보안 종목이 6~16% 함께 올랐고, CHKP 거래량도 따라 늘었다. 회사 고유 실적 발표는 이번 거래량 증가와 무관해 보이며, 업종 전체에 자금이 몰린 영향이 크다. 이 이야기는 다른 보안주도 계속 강세인지, CHKP 컨센서스 상향이 따르는지에 따라 맞고 틀림이 갈린다.",
+        "confidence": "medium",
+        "factcheck": {
+          "verdict": "partial",
+          "removed": [],
+          "reason": "c1 statement의 '12월 4일'은 source date(2026-12-03)과 불일치하고, quote의 'Thursday's trading session'에서 요일만 알 수 있으며 명시적 날짜가 없어 제거 필요. c2의 Check Point·Amazon Bedrock 통합 발표(12월 1일)는 source title과 quote에서 확인됩니다. TD Cowen 분석의 '6~16%' 범위는 quote에서 확인됩니다."
+        },
+        "categoryName": "매크로·정책·산업 돌파",
+        "isHighlight": true,
+        "researchedOn": "2026-12-05",
+        "carried": false
       },
       "yahooNews": [
         {
@@ -5013,9 +5302,29 @@ window.TEAM4_DATA = {
         "updated": "2026-09-15 06:58:01"
       },
       "catalyst": {
-        "status": "pending",
-        "category": null,
-        "note": "LLM 촉매 분류 대기"
+        "status": "done",
+        "ticker": "KNSA",
+        "category": 6,
+        "claims": [
+          {
+            "id": "c1",
+            "statement": "근거 없음",
+            "evidence_level": "no_source",
+            "sources": []
+          }
+        ],
+        "company": "Kiniksa는 심낭염 재발 치료제 Arcalyst를 팔아 돈을 버는 바이오 제약사다. 올해 상반기 이 약 매출이 1년 전보다 55% 늘었다.",
+        "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다.",
+        "confidence": "low",
+        "factcheck": {
+          "verdict": "pass",
+          "removed": [],
+          "reason": "근거 없음이 명확하고 category 6(기타)이 적합합니다."
+        },
+        "categoryName": "암묵적(뉴스 없는 이상거래량)",
+        "isHighlight": false,
+        "researchedOn": "2026-12-05",
+        "carried": false
       },
       "yahooNews": [
         {
@@ -5060,14 +5369,14 @@ window.TEAM4_DATA = {
   ],
   "excludedMa150Unknown": [],
   "research_coverage": {
-    "done": 6,
+    "done": 11,
     "total": 12,
-    "cap": null,
-    "pending": 6,
+    "cap": 10,
+    "pending": 1,
     "failed": 0,
-    "carried": 6,
+    "carried": 1,
     "ineligible": 0,
-    "note": "12종목 중 6종목을 조사했습니다. 그중 6종목은 최근 조사분을 이월했습니다(조사일 표기). 나머지 6종목은 이번 실행의 LLM 단계에서 조사합니다. 150일선 위 거래량 급증 종목 전원이 대상입니다. 뉴스·8-K 자료가 그대로면 지난 결과를 이월합니다."
+    "note": "12종목 중 11종목을 조사했습니다. 그중 1종목은 최근 조사분을 이월했습니다(조사일 표기). 나머지 1종목은 상한(10) 밖이라 아직 조사하지 않았습니다. 다음 실행부터 순환 조사되어 며칠에 걸쳐 전량 채워집니다. 150일선 위 거래량 급증 종목 전원을 조사합니다. 뉴스·8-K 자료가 그대로면 지난 결과를 이월합니다."
   },
   "llmCarried": {
     "highlights": [
@@ -5105,5 +5414,54 @@ window.TEAM4_DATA = {
     "sectorSignal": "실적 호재 5건 중 SNOW·DOCU는 소프트웨어, SAIC은 정부 IT 서비스 쪽입니다. 업종 호재 1건(PANW)과 CRWD·ZS 인수 소식까지 합치면 보안·소프트웨어에 몰린 모습입니다.",
     "caution": "LSCC는 근거가 매출이 \"크게 늘었다\"는 설명뿐이라 구체 수치가 없고, SNOW는 주당순이익이 예상에 못 미친 점도 같이 봐야 합니다. 차트 모양은 판정하지 않았으니 직접 확인하세요.",
     "researchedOn": "2026-12-04"
+  },
+  "llm": {
+    "highlights": [
+      {
+        "ticker": "DOCU",
+        "category": 1,
+        "oneLine": "3분기 이익 32%, 영업이익 63% 늘고 연간 전망을 올려 다음 날 주가가 급등했다."
+      },
+      {
+        "ticker": "LSCC",
+        "category": 1,
+        "oneLine": "3분기 매출이 1년 전보다 118% 늘어 2억 9,100만 달러, 영업이익 2,400만 달러 흑자를 냈다."
+      },
+      {
+        "ticker": "SAIC",
+        "category": 1,
+        "oneLine": "3분기 실적이 예상을 웃돌고 연간 전망을 올려 Truist가 목표가를 130달러에서 175달러로 높였다."
+      },
+      {
+        "ticker": "ULTA",
+        "category": 1,
+        "oneLine": "분기 순이익이 9% 늘고 올해 이익 전망을 올렸으며, 증권사들이 목표주가를 줄줄이 높였다."
+      },
+      {
+        "ticker": "BAH",
+        "category": 5,
+        "oneLine": "경쟁사 SAIC의 전망 상향과 NSA의 양자내성암호 서두르기로 11.3% 올랐다."
+      },
+      {
+        "ticker": "FTNT",
+        "category": 5,
+        "oneLine": "NSA가 양자컴퓨터 대비 암호 보안 지침을 내자 방화벽 업체 주가가 10.5% 올랐다."
+      },
+      {
+        "ticker": "CHKP",
+        "category": 5,
+        "oneLine": "사이버보안주가 함께 오른 날 TD Cowen이 암호 체계 교체를 여러 해 이어질 보안 업그레이드 주기라고 분석했다."
+      }
+    ],
+    "sectorSignal": "실적 호재 4건(DOCU·LSCC·SAIC·ULTA)이 나왔고, 산업 호재 3건은 모두 사이버보안 쪽(BAH·FTNT·CHKP)으로 NSA의 양자컴퓨터 대비 암호 지침과 맞닿아 있다. SAIC 실적은 같은 연방 IT 업종인 BAH로도 번졌다.",
+    "caution": "이 분류는 뉴스 내용만 본 것이고 차트 모양이나 이미 오른 정도는 보지 않았다. 사이버보안 3종목은 하루짜리 정책 뉴스 반응일 수 있으니 이후 흐름을 직접 확인해야 한다.",
+    "researchedOn": "2026-12-05"
+  },
+  "reusedFrom": null,
+  "byCategory": {
+    "1": 4,
+    "3": 1,
+    "5": 3,
+    "6": 3
   }
 };

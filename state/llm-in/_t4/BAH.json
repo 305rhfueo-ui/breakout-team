@@ -2,6 +2,12 @@
  "ticker": "BAH",
  "news": [
   {
+   "title": "Strength Seen in Booz Allen (BAH): Can Its 11.3% Jump Turn into More Strength?",
+   "url": "https://www.nasdaq.com/articles/strength-seen-booz-allen-bah-can-its-113-jump-turn-more-strength",
+   "date": "2026-12-04",
+   "publisher": "Zacks"
+  },
+  {
    "title": "Booz Allen Hamilton (BAH) Stock Declines While Market Improves: Some Information for Investors",
    "url": "https://www.nasdaq.com/articles/booz-allen-hamilton-bah-stock-declines-while-market-improves-some-information-investors",
    "date": "2026-11-30",
@@ -44,10 +50,18 @@
    "publisher": "Zacks"
   },
   {
-   "title": "Booz Allen Hamilton (BAH) Q2 2027 Earnings Call Transcript",
-   "url": "https://www.nasdaq.com/articles/booz-allen-hamilton-bah-q2-2027-earnings-call-transcript",
-   "date": "2026-10-23",
-   "publisher": "The Motley Fool"
+   "title": "The Consultants Big Companies Hire to Figure Out AI: $90,000 Across These 3 Consulting Stocks Pays More Than $2,100 a Year",
+   "url": "https://finance.yahoo.com/technology/ai/articles/consultants-big-companies-hire-figure-182954993.html",
+   "date": "2026-12-04",
+   "publisher": "24/7 Wall St.",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Strength Seen in Booz Allen (BAH): Can Its 11.3% Jump Turn into More Strength?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/strength-seen-booz-allen-bah-145300439.html",
+   "date": "2026-12-04",
+   "publisher": "Zacks",
+   "via": "Yahoo"
   },
   {
    "title": "Palantir Soars 12% in a Week on a $300 Million Poland Deal. Stifel Calls It a “Clear Sovereign AI Beneficiary”",
@@ -68,20 +82,6 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/booz-allen-hamilton-bah-just-133501314.html",
    "date": "2026-11-26",
    "publisher": "Zacks",
-   "via": "Yahoo"
-  },
-  {
-   "title": "Booz Allen Hamilton Holding (BAH) Could Be 8% Undervalued As AI Growth Story Builds",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/booz-allen-hamilton-holding-bah-071158950.html",
-   "date": "2026-11-21",
-   "publisher": "Simply Wall St.",
-   "via": "Yahoo"
-  },
-  {
-   "title": "Booz Allen Hamilton (BAH) Stock May Trade At A 41% Discount To Cash Flow",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/booz-allen-hamilton-bah-stock-051453698.html",
-   "date": "2026-11-21",
-   "publisher": "Simply Wall St.",
    "via": "Yahoo"
   }
  ],

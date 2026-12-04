@@ -1,0 +1,726 @@
+{
+ "ticker": "INSP",
+ "date": "2026-12-05",
+ "session": "2026-12-04",
+ "source": "list",
+ "plan": {
+  "ticker": "INSP",
+  "name": "인스파이어 메디컬 시스템스",
+  "sector": "Healthcare",
+  "industry": "Medical Devices",
+  "price": 60.310001373291016,
+  "grade": "C",
+  "state": "pre",
+  "pivot": 73.29,
+  "stop": 70.76,
+  "distToPivotPct": -17.71,
+  "distToPivotAdr": -4.23,
+  "riskPerSharePct": 3.45,
+  "adrPct": 4.19,
+  "extensionAdr": 1.72,
+  "breakDate": null,
+  "metrics": {
+   "baseBars": 39,
+   "baseWeeks": 7.8,
+   "depthPct": 28.6,
+   "priorMovePct": 52,
+   "higherLows": 0,
+   "contraction": 1.28,
+   "closeRange10Adr": 2.4,
+   "surf10": 1.72,
+   "surf20": 0.78,
+   "slope20": -3.8,
+   "baseLow": 52.32,
+   "lastSwingLow": 52.32
+  },
+  "reasons": [
+   "선행 상승 +52%",
+   "베이스 7.8주",
+   "✗ 깊이 28.6%",
+   "✗ 저점 상승 0회",
+   "진폭 1.28배 · 10일 종가폭 2.4 ADR",
+   "10일선 +1.7 ADR · 20일선 +0.8 ADR",
+   "✗ 20일선 기울기 -3.8%"
+  ],
+  "earnings": null
+ },
+ "site": {
+  "rs": {
+   "m1": {
+    "v": -0.10486629876413679,
+    "pct": 9.963931469792605
+   },
+   "m3": {
+    "v": -0.039020740064150766,
+    "pct": 24.66185752930568
+   },
+   "m6": {
+    "v": 0.5848588059204046,
+    "pct": 94.00360685302074
+   }
+  },
+  "ret1m": -9.35,
+  "ret3m": -11.47,
+  "ret6m": 46.63,
+  "marketCap": "1.64B",
+  "volx": 1.13,
+  "volSurgeWk": 1.08,
+  "high52": 41.02,
+  "newHigh52": false,
+  "adr": 4.19,
+  "div50": -7.25,
+  "div200": 6.22,
+  "targetStatus": false,
+  "saleCy": -6.23,
+  "saleNy": 2.47,
+  "epsCy": -46.23,
+  "epsNy": 14.91,
+  "cyTrend": 4.14,
+  "nyTrend": -2.67,
+  "est": {
+   "cyCur": 1.30131,
+   "cy30": 1.2496,
+   "nyCur": 1.49539,
+   "ny30": 1.5364
+  },
+  "fs": {
+   "sale": [
+    1.62,
+    12.25,
+    10.49
+   ],
+   "ni": [
+    -477.47,
+    286.36,
+    -46.3
+   ],
+   "opm": null,
+   "updated": "2026-06-12 06:55:32"
+  },
+  "qualifiedBy": [],
+  "top2Since": {
+   "m1": null,
+   "m3": null,
+   "m6": null
+  },
+  "top2Streak": {
+   "m1": 0,
+   "m3": 0,
+   "m6": 0
+  }
+ },
+ "eye": null,
+ "detail": {
+  "fetchedAt": "2026-12-05",
+  "nameKo": "인스파이어 메디컬 시스템스",
+  "nameEn": "INSPIRE MEDICAL SYSTEMS INC",
+  "financials": {
+   "profitLabel": "영업이익",
+   "marginLabel": "영업이익률",
+   "unit": "USD",
+   "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001609550&type=10-Q",
+   "quarters": [
+    {
+     "periodEnd": "2026-09-30",
+     "derived": false,
+     "revenue": 206695000,
+     "profit": -28716000,
+     "netIncome": -24394000,
+     "margin": -13.9,
+     "yoy": {
+      "revenue": -7.9,
+      "profit": -397.8,
+      "netIncome": -345.6,
+      "priorEnd": "2025-09-30"
+     }
+    },
+    {
+     "periodEnd": "2026-06-30",
+     "derived": false,
+     "revenue": 200581000,
+     "profit": -514000,
+     "netIncome": 314000,
+     "margin": -0.3,
+     "yoy": {
+      "revenue": -7.6,
+      "profit": 84.5,
+      "netIncome": 108.7,
+      "priorEnd": "2025-06-30"
+     }
+    },
+    {
+     "periodEnd": "2026-03-31",
+     "derived": false,
+     "revenue": 204583000,
+     "profit": -1118000,
+     "netIncome": -11294000,
+     "margin": -0.5,
+     "yoy": {
+      "revenue": 1.6,
+      "profit": 24.7,
+      "netIncome": -477.5,
+      "priorEnd": "2025-03-31"
+     }
+    },
+    {
+     "periodEnd": "2025-12-31",
+     "derived": true,
+     "revenue": 269077000,
+     "profit": 46111000,
+     "netIncome": 136090000,
+     "margin": 17.1,
+     "yoy": {
+      "revenue": 12.2,
+      "profit": 44.6,
+      "netIncome": 286.4,
+      "priorEnd": "2024-12-31"
+     }
+    }
+   ]
+  },
+  "news": {
+   "items": [
+    {
+     "title": "Inspire (INSP) Down 9% Since Last Earnings Report: Can It Rebound?",
+     "url": "https://www.nasdaq.com/articles/inspire-insp-down-9-last-earnings-report-can-it-rebound",
+     "date": "2026-12-02",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Inspire Medical Systems (INSP) Taps Former Zimmer Biomet And Medtronic Executive For Board",
+     "url": "https://www.nasdaq.com/articles/inspire-medical-systems-insp-taps-former-zimmer-biomet-and-medtronic-executive-board",
+     "date": "2026-12-01",
+     "publisher": "RTTNews"
+    },
+    {
+     "title": "Inspire Medical Systems, Inc. Announces Appointment of Seasoned Medical Device Executive Bryan Hanson to its Board of Directors",
+     "url": "https://www.nasdaq.com/articles/inspire-medical-systems-inc-announces-appointment-seasoned-medical-device-executive-bryan",
+     "date": "2026-12-01",
+     "publisher": "Fintel"
+    },
+    {
+     "title": "Inspire Medical: 3 Key Takeaways for Long-Term Investors",
+     "url": "https://www.nasdaq.com/articles/inspire-medical-3-key-takeaways-long-term-investors",
+     "date": "2026-11-29",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "Inspire Medical Systems, Inc. Reports Update on Patent Litigation and UPC Default Decision",
+     "url": "https://www.nasdaq.com/articles/inspire-medical-systems-inc-reports-update-patent-litigation-and-upc-default-decision",
+     "date": "2026-11-24",
+     "publisher": "Fintel"
+    },
+    {
+     "title": "INSP Is Up 12.1% in Three Months: Can Its Rally Continue From Here?",
+     "url": "https://www.nasdaq.com/articles/insp-121-three-months-can-its-rally-continue-here",
+     "date": "2026-11-10",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Inspire Turns Q3 Loss Of $24 Mln With Higher Expenses; Narrows Revenue Guidance For 2026",
+     "url": "https://www.nasdaq.com/articles/inspire-turns-q3-loss-24-mln-higher-expenses-narrows-revenue-guidance-2026",
+     "date": "2026-11-03",
+     "publisher": "RTTNews"
+    },
+    {
+     "title": "Inspire (INSP) Q3 2026 Earnings Call Transcript",
+     "url": "https://www.nasdaq.com/articles/inspire-insp-q3-2026-earnings-call-transcript",
+     "date": "2026-11-03",
+     "publisher": "The Motley Fool"
+    }
+   ]
+  },
+  "filings": [
+   {
+    "form": "8-K",
+    "filingDate": "2026-12-01",
+    "itemsKo": [
+     "임원 변동",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1609550/000160955026000056/insp-20261129.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-11-24",
+    "itemsKo": [
+     "기타 중요사건"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1609550/000110465926131325/tm2630560d1_8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-11-02",
+    "itemsKo": [
+     "실적 발표",
+     "Reg FD 공시",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1609550/000160955026000051/insp-20261102.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-08-03",
+    "itemsKo": [
+     "실적 발표",
+     "Reg FD 공시",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1609550/000160955026000045/insp-20260803.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-07-24",
+    "itemsKo": [
+     "임원 변동"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1609550/000160955026000041/insp-20260720.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-07-22",
+    "itemsKo": [
+     "임원 변동",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1609550/000160955026000038/insp-20260716.htm"
+   }
+  ],
+  "krReports": {
+   "total": 0,
+   "reports": []
+  }
+ },
+ "detailNote": null,
+ "reportPdfs": [],
+ "cnbc": [],
+ "kis": {
+  "ticker": "INSP",
+  "fetchedAt": "2026-12-05",
+  "source": "한국투자증권 Open API",
+  "per": 17.95,
+  "pbr": 2.15,
+  "eps": 3.43,
+  "bps": 28.57,
+  "shares": 28966100,
+  "marketCapM": 1782,
+  "high52": 147.03,
+  "high52Date": "2025-12-10",
+  "low52": 38.91,
+  "low52Date": "2026-06-03",
+  "last": 61.51,
+  "prevClose": 56.61,
+  "nameKo": "인스파이어 메디컬 시스템스",
+  "nameEn": "INSPIRE MEDICAL SYSTEMS INC",
+  "listedOn": "2018-05-02",
+  "exchange": "뉴욕거래소",
+  "listedShares": 28966100
+ },
+ "estimates": {
+  "ticker": "INSP",
+  "url": "https://finance.yahoo.com/quote/INSP/analysis/",
+  "fetchedAt": "2026-12-05",
+  "source": "Yahoo Finance",
+  "periods": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "eps": 0.92,
+    "epsLow": 0.85,
+    "epsHigh": 0.97,
+    "epsYearAgo": 1.65,
+    "epsAnalysts": 14,
+    "epsGrowth": -44.5,
+    "epsCur": "USD",
+    "rev": 243650210,
+    "revAnalysts": 16,
+    "revYearAgo": 269077000,
+    "revGrowth": -9.4,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "eps": 0.13,
+    "epsLow": -0.13,
+    "epsHigh": 0.34,
+    "epsYearAgo": 0.1,
+    "epsAnalysts": 10,
+    "epsGrowth": 27.1,
+    "epsCur": "USD",
+    "rev": 192401640,
+    "revAnalysts": 10,
+    "revYearAgo": 204583000,
+    "revGrowth": -5.9,
+    "revCur": "USD"
+   },
+   {
+    "period": "0y",
+    "endDate": "2026-12-31",
+    "eps": 1.3,
+    "epsLow": 1.23,
+    "epsHigh": 1.35,
+    "epsYearAgo": 2.42,
+    "epsAnalysts": 15,
+    "epsGrowth": -46.2,
+    "epsCur": "USD",
+    "rev": 855200640,
+    "revAnalysts": 17,
+    "revYearAgo": 911981000,
+    "revGrowth": -6.2,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1y",
+    "endDate": "2027-12-31",
+    "eps": 1.5,
+    "epsLow": 1.36,
+    "epsHigh": 1.69,
+    "epsYearAgo": 1.3,
+    "epsAnalysts": 15,
+    "epsGrowth": 14.9,
+    "epsCur": "USD",
+    "rev": 876338240,
+    "revAnalysts": 17,
+    "revYearAgo": 855200640,
+    "revGrowth": 2.5,
+    "revCur": "USD"
+   }
+  ],
+  "changes": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "cur": "USD",
+    "now": 0.92,
+    "d7": 0,
+    "d30": 0.5,
+    "d90": 0.4,
+    "ago90": 0.91,
+    "up7": 5,
+    "up30": 4,
+    "down7": 5,
+    "down30": 5
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "cur": "USD",
+    "now": 0.13,
+    "d7": 0,
+    "d30": -16.1,
+    "d90": -16.1,
+    "ago90": 0.15,
+    "up7": 1,
+    "up30": 1,
+    "down7": 6,
+    "down30": 6
+   },
+   {
+    "period": "0y",
+    "endDate": "2026-12-31",
+    "cur": "USD",
+    "now": 1.3,
+    "d7": 0.1,
+    "d30": 4.1,
+    "d90": 4.4,
+    "ago90": 1.25,
+    "up7": 1,
+    "up30": 14,
+    "down7": 0,
+    "down30": 0
+   },
+   {
+    "period": "+1y",
+    "endDate": "2027-12-31",
+    "cur": "USD",
+    "now": 1.5,
+    "d7": 0,
+    "d30": -2.7,
+    "d90": -2.7,
+    "ago90": 1.54,
+    "up7": 0,
+    "up30": 6,
+    "down7": 1,
+    "down30": 9
+   }
+  ],
+  "surprises": [
+   {
+    "quarter": "2026-09-30",
+    "actual": 0.14,
+    "estimate": 0.09,
+    "surprisePct": 54.1,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-06-30",
+    "actual": 0.14,
+    "estimate": -0.25,
+    "surprisePct": 157.1,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-03-31",
+    "actual": 0.1,
+    "estimate": -0.26,
+    "surprisePct": 138.4,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2025-12-31",
+    "actual": 1.65,
+    "estimate": 0.68,
+    "surprisePct": 142.1,
+    "cur": "USD"
+   }
+  ],
+  "beats": 4,
+  "ratings": {
+   "upgrades": 0,
+   "downgrades": 0,
+   "initiations": 1,
+   "ptRaised": 8,
+   "ptLowered": 4,
+   "total": 14,
+   "recent": [
+    {
+     "date": "2026-11-13",
+     "firm": "Freedom Capital Markets",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Lowers",
+     "pt": 93,
+     "ptPrior": 97
+    },
+    {
+     "date": "2026-11-03",
+     "firm": "JP Morgan",
+     "action": "main",
+     "from": "Neutral",
+     "to": "Neutral",
+     "ptAction": "Raises",
+     "pt": 65,
+     "ptPrior": 60
+    },
+    {
+     "date": "2026-11-03",
+     "firm": "Truist Securities",
+     "action": "reit",
+     "from": "Hold",
+     "to": "Hold",
+     "ptAction": "Lowers",
+     "pt": 76,
+     "ptPrior": 78
+    },
+    {
+     "date": "2026-11-03",
+     "firm": "Wells Fargo",
+     "action": "main",
+     "from": "Equal-Weight",
+     "to": "Equal-Weight",
+     "ptAction": "Raises",
+     "pt": 69,
+     "ptPrior": 56
+    },
+    {
+     "date": "2026-11-03",
+     "firm": "Evercore ISI Group",
+     "action": "main",
+     "from": "In-Line",
+     "to": "In-Line",
+     "ptAction": "Lowers",
+     "pt": 60,
+     "ptPrior": 72
+    },
+    {
+     "date": "2026-11-03",
+     "firm": "Barclays",
+     "action": "main",
+     "from": "Underweight",
+     "to": "Underweight",
+     "ptAction": "Lowers",
+     "pt": 62,
+     "ptPrior": 65
+    },
+    {
+     "date": "2026-11-03",
+     "firm": "Piper Sandler",
+     "action": "main",
+     "from": "Neutral",
+     "to": "Neutral",
+     "ptAction": "Raises",
+     "pt": 70,
+     "ptPrior": 60
+    },
+    {
+     "date": "2026-11-03",
+     "firm": "Baird",
+     "action": "main",
+     "from": "Neutral",
+     "to": "Neutral",
+     "ptAction": "Raises",
+     "pt": 77,
+     "ptPrior": 73
+    },
+    {
+     "date": "2026-10-14",
+     "firm": "Truist Securities",
+     "action": "main",
+     "from": "Hold",
+     "to": "Hold",
+     "ptAction": "Raises",
+     "pt": 78,
+     "ptPrior": 62
+    },
+    {
+     "date": "2026-10-07",
+     "firm": "Barclays",
+     "action": "init",
+     "from": null,
+     "to": "Underweight",
+     "ptAction": "Announces",
+     "pt": 65,
+     "ptPrior": null
+    }
+   ]
+  },
+  "nextEarnings": {
+   "date": "2027-02-10",
+   "upcoming": true,
+   "estimated": true
+  }
+ },
+ "chart": {
+  "lastBar": "2026-12-04",
+  "numbers": {
+   "price": 60.31,
+   "ma20": 58.34,
+   "ma50": 65.02,
+   "ma150": 56.78,
+   "distMA50": -7.25,
+   "periodHigh": 216.01,
+   "pullbackFromHigh": -72.08,
+   "volRatio20": 1.09,
+   "dryUpRatio": 1.14
+  },
+  "last10": [
+   {
+    "d": "2026-11-20",
+    "o": 56.24,
+    "h": 56.93,
+    "l": 54.9,
+    "c": 55.1,
+    "v": 552300,
+    "clsPos": 10,
+    "gapPct": -0.07
+   },
+   {
+    "d": "2026-11-23",
+    "o": 56.02,
+    "h": 56.26,
+    "l": 53.28,
+    "c": 54.71,
+    "v": 732700,
+    "clsPos": 48,
+    "gapPct": 1.67
+   },
+   {
+    "d": "2026-11-24",
+    "o": 53.61,
+    "h": 56.28,
+    "l": 53.49,
+    "c": 55.06,
+    "v": 582300,
+    "clsPos": 56,
+    "gapPct": -2.01
+   },
+   {
+    "d": "2026-11-25",
+    "o": 54.32,
+    "h": 55.64,
+    "l": 52.32,
+    "c": 55.36,
+    "v": 822900,
+    "clsPos": 92,
+    "gapPct": -1.34
+   },
+   {
+    "d": "2026-11-27",
+    "o": 55.22,
+    "h": 55.7,
+    "l": 53.76,
+    "c": 55.05,
+    "v": 247700,
+    "clsPos": 66,
+    "gapPct": -0.25
+   },
+   {
+    "d": "2026-11-30",
+    "o": 54.83,
+    "h": 55.56,
+    "l": 53.34,
+    "c": 54.13,
+    "v": 888000,
+    "clsPos": 36,
+    "gapPct": -0.4
+   },
+   {
+    "d": "2026-12-01",
+    "o": 54.25,
+    "h": 57.21,
+    "l": 54.25,
+    "c": 56.31,
+    "v": 654400,
+    "clsPos": 70,
+    "gapPct": 0.22
+   },
+   {
+    "d": "2026-12-02",
+    "o": 56.66,
+    "h": 57.28,
+    "l": 56.01,
+    "c": 56.94,
+    "v": 533600,
+    "clsPos": 73,
+    "gapPct": 0.62
+   },
+   {
+    "d": "2026-12-03",
+    "o": 56.04,
+    "h": 57.03,
+    "l": 53.78,
+    "c": 56.61,
+    "v": 597200,
+    "clsPos": 87,
+    "gapPct": -1.58
+   },
+   {
+    "d": "2026-12-04",
+    "o": 57.17,
+    "h": 60.4,
+    "l": 56.62,
+    "c": 60.31,
+    "v": 632904,
+    "clsPos": 98,
+    "gapPct": 0.99
+   }
+  ],
+  "png3m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/INSP-3m.png",
+  "png6m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/INSP-6m.png"
+ },
+ "market": {
+  "verdict": "red",
+  "ko": "🔴 10일선이 20일선 아래 33일째(2026-10-19부터) — 새로 사지 않고, 들고 있는 것도 정리 검토",
+  "finraKo": "🟢 빚내서 산 주식(마진부채)이 1년 전보다 +22.4% — 정상 범위",
+  "finraLevel": "normal"
+ },
+ "nDeep": null
+}

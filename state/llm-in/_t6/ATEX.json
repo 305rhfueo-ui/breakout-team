@@ -1,0 +1,646 @@
+{
+ "ticker": "ATEX",
+ "date": "2026-12-05",
+ "session": "2026-12-04",
+ "source": "list",
+ "plan": {
+  "ticker": "ATEX",
+  "name": "안테릭스",
+  "sector": "Communication Services",
+  "industry": "Telecom Services",
+  "price": 115.05999755859375,
+  "grade": "C",
+  "state": "post",
+  "pivot": 91.98,
+  "stop": 84.31,
+  "distToPivotPct": 25.09,
+  "distToPivotAdr": 2.74,
+  "riskPerSharePct": 8.34,
+  "adrPct": 9.15,
+  "extensionAdr": 2.27,
+  "breakDate": "2026-11-30",
+  "metrics": {
+   "baseBars": 40,
+   "baseWeeks": 8,
+   "depthPct": 28.2,
+   "priorMovePct": 24,
+   "higherLows": 1,
+   "contraction": 0.75,
+   "closeRange10Adr": 2.1,
+   "surf10": 0.91,
+   "surf20": 0.75,
+   "slope20": -2.79,
+   "baseLow": 66.06,
+   "lastSwingLow": 66.68
+  },
+  "reasons": [
+   "✗ 선행 상승 +24%",
+   "베이스 8주",
+   "✗ 깊이 28.2%",
+   "저점 상승 1회",
+   "진폭 0.75배 · 10일 종가폭 2.1 ADR",
+   "10일선 +0.9 ADR · 20일선 +0.7 ADR",
+   "✗ 20일선 기울기 -2.79%"
+  ],
+  "earnings": null
+ },
+ "site": {
+  "rs": {
+   "m1": {
+    "v": 0.6678431151411464,
+    "pct": 99.86474301172227
+   },
+   "m3": {
+    "v": 0.4654112217362594,
+    "pct": 97.8809738503156
+   },
+   "m6": {
+    "v": 0.5046305234848723,
+    "pct": 91.02795311091073
+   }
+  },
+  "ret1m": 67.92,
+  "ret3m": 38.98,
+  "ret6m": 38.61,
+  "marketCap": "2.12B",
+  "volx": 1.47,
+  "volSurgeWk": 0.92,
+  "high52": 99.22,
+  "newHigh52": false,
+  "adr": 9.15,
+  "div50": 39,
+  "div200": 59.66,
+  "targetStatus": false,
+  "saleCy": 213.26,
+  "saleNy": -25.53,
+  "epsCy": -114.46,
+  "epsNy": 96.56,
+  "cyTrend": -37.35,
+  "nyTrend": 132.41,
+  "est": {
+   "cyCur": -0.69822,
+   "cy30": -1.11448,
+   "nyCur": -1.37245,
+   "ny30": -0.59054
+  },
+  "fs": {
+   "sale": [
+    38.08,
+    40.96,
+    0.45
+   ],
+   "ni": [
+    -99.05,
+    101.13,
+    -185.62
+   ],
+   "opm": [
+    -12.56,
+    1013.02,
+    -576.03
+   ],
+   "updated": "2026-09-15 06:39:21"
+  },
+  "qualifiedBy": [
+   "1mo"
+  ],
+  "top2Since": {
+   "m1": "2026-12-01",
+   "m3": null,
+   "m6": null
+  },
+  "top2Streak": {
+   "m1": 4,
+   "m3": 0,
+   "m6": 0
+  }
+ },
+ "eye": null,
+ "detail": {
+  "fetchedAt": "2026-12-05",
+  "nameKo": "안테릭스",
+  "nameEn": "ANTERIX INC",
+  "financials": {
+   "profitLabel": "영업이익",
+   "marginLabel": "영업이익률",
+   "unit": "USD",
+   "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001304492&type=10-Q",
+   "quarters": [
+    {
+     "periodEnd": "2026-09-30",
+     "derived": false,
+     "revenue": 1958000,
+     "profit": -5710000,
+     "netIncome": -4993000,
+     "margin": -291.6,
+     "yoy": {
+      "revenue": 26.2,
+      "profit": -109.4,
+      "netIncome": -109.3,
+      "priorEnd": "2025-09-30"
+     }
+    },
+    {
+     "periodEnd": "2026-06-30",
+     "derived": false,
+     "revenue": 1958000,
+     "profit": -246000,
+     "netIncome": 240000,
+     "margin": -12.6,
+     "yoy": {
+      "revenue": 38.1,
+      "profit": -101.1,
+      "netIncome": -99,
+      "priorEnd": "2025-06-30"
+     }
+    },
+    {
+     "periodEnd": "2026-03-31",
+     "derived": true,
+     "revenue": 1958000,
+     "profit": 19835000,
+     "netIncome": 18520000,
+     "margin": 1013,
+     "yoy": {
+      "revenue": 41,
+      "profit": 111.1,
+      "netIncome": 101.1,
+      "priorEnd": "2025-03-31"
+     }
+    },
+    {
+     "periodEnd": "2025-12-31",
+     "derived": false,
+     "revenue": 1573000,
+     "profit": -9061000,
+     "netIncome": -6601000,
+     "margin": -576,
+     "yoy": {
+      "revenue": 0.4,
+      "profit": -228.9,
+      "netIncome": -185.6,
+      "priorEnd": "2024-12-31"
+     }
+    }
+   ]
+  },
+  "news": {
+   "items": [
+    {
+     "title": "All You Need to Know About Anterix (ATEX) Rating Upgrade to Buy",
+     "url": "https://www.nasdaq.com/articles/all-you-need-know-about-anterix-atex-rating-upgrade-buy",
+     "date": "2026-11-20",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Anterix Soars 275% in the Past Year: Worth Adding to Your Portfolio?",
+     "url": "https://www.nasdaq.com/articles/anterix-soars-275-past-year-worth-adding-your-portfolio",
+     "date": "2026-11-20",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "How Much Upside is Left in Anterix (ATEX)? Wall Street Analysts Think 61.01%",
+     "url": "https://www.nasdaq.com/articles/how-much-upside-left-anterix-atex-wall-street-analysts-think-6101",
+     "date": "2026-11-20",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Why Anterix Rallied Today",
+     "url": "https://www.nasdaq.com/articles/why-anterix-rallied-today",
+     "date": "2026-11-12",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "Zacks Industry Outlook Highlights Bandwidth and Anterix",
+     "url": "https://www.nasdaq.com/articles/zacks-industry-outlook-highlights-bandwidth-and-anterix",
+     "date": "2026-11-12",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Anterix (ATEX) Q2 2027 Earnings Call Transcript",
+     "url": "https://www.nasdaq.com/articles/anterix-atex-q2-2027-earnings-call-transcript",
+     "date": "2026-11-11",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "What Anterix (ATEX) Said on Its Q2 Earnings Call",
+     "url": "https://www.nasdaq.com/articles/what-anterix-atex-said-its-q2-earnings-call",
+     "date": "2026-11-11",
+     "publisher": "MarketBeat"
+    },
+    {
+     "title": "Anterix (ATEX) Reports Q2 Loss, Misses Revenue Estimates",
+     "url": "https://www.nasdaq.com/articles/anterix-atex-reports-q2-loss-misses-revenue-estimates",
+     "date": "2026-11-10",
+     "publisher": "Zacks"
+    }
+   ]
+  },
+  "filings": [
+   {
+    "form": "8-K",
+    "filingDate": "2026-11-10",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1304492/000130449226000056/atex-20261110.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-09-18",
+    "itemsKo": [
+     "기타 중요사건"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1304492/000130449226000053/atex-20260916.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-08-11",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1304492/000130449226000045/atex-20260811.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-08-06",
+    "itemsKo": [
+     "임원 변동",
+     "주주총회 표결",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1304492/000130449226000041/atex-20260804.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-06-10",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1304492/000130449226000024/atex-20260610.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-04-21",
+    "itemsKo": [
+     "기타 중요사건",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1304492/000130449226000019/atex-20260421.htm"
+   }
+  ],
+  "krReports": {
+   "total": 0,
+   "reports": []
+  }
+ },
+ "detailNote": null,
+ "reportPdfs": [],
+ "cnbc": [],
+ "kis": {
+  "ticker": "ATEX",
+  "fetchedAt": "2026-12-05",
+  "source": "한국투자증권 Open API",
+  "per": 299.3,
+  "pbr": 7.91,
+  "eps": 0.39,
+  "bps": 14.6,
+  "shares": 19671700,
+  "marketCapM": 2272,
+  "high52": 118,
+  "high52Date": "2026-12-04",
+  "low52": 19.6789,
+  "low52Date": "2025-12-03",
+  "last": 115.5,
+  "prevClose": 109.57,
+  "nameKo": "안테릭스",
+  "nameEn": "ANTERIX INC",
+  "listedOn": "2019-06-17",
+  "exchange": "나스닥",
+  "listedShares": 19671700
+ },
+ "estimates": {
+  "ticker": "ATEX",
+  "url": "https://finance.yahoo.com/quote/ATEX/analysis/",
+  "fetchedAt": "2026-12-05",
+  "source": "Yahoo Finance",
+  "periods": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "eps": 0.29,
+    "epsLow": 0.29,
+    "epsHigh": 0.29,
+    "epsYearAgo": null,
+    "epsAnalysts": 1,
+    "epsGrowth": null,
+    "epsCur": "USD",
+    "rev": 1972000,
+    "revAnalysts": 3,
+    "revYearAgo": 1573000,
+    "revGrowth": 25.4,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "eps": 0.61,
+    "epsLow": 0.61,
+    "epsHigh": 0.61,
+    "epsYearAgo": null,
+    "epsAnalysts": 1,
+    "epsGrowth": null,
+    "epsCur": "USD",
+    "rev": 14638670,
+    "revAnalysts": 3,
+    "revYearAgo": 1958000,
+    "revGrowth": "n/m",
+    "revCur": "USD"
+   },
+   {
+    "period": "0y",
+    "endDate": "2027-03-31",
+    "eps": -0.7,
+    "epsLow": -0.8,
+    "epsHigh": -0.6,
+    "epsYearAgo": 4.83,
+    "epsAnalysts": 2,
+    "epsGrowth": -114.5,
+    "epsCur": "USD",
+    "rev": 20365330,
+    "revAnalysts": 3,
+    "revYearAgo": 6501000,
+    "revGrowth": 213.3,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1y",
+    "endDate": "2028-03-31",
+    "eps": -1.37,
+    "epsLow": -1.81,
+    "epsHigh": -0.93,
+    "epsYearAgo": -0.7,
+    "epsAnalysts": 2,
+    "epsGrowth": -96.6,
+    "epsCur": "USD",
+    "rev": 15165330,
+    "revAnalysts": 3,
+    "revYearAgo": 20365330,
+    "revGrowth": -25.5,
+    "revCur": "USD"
+   }
+  ],
+  "changes": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "cur": "USD",
+    "now": 0.29,
+    "d7": null,
+    "d30": null,
+    "d90": null,
+    "ago90": 0,
+    "up7": 0,
+    "up30": 0,
+    "down7": 0,
+    "down30": 0
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "cur": "USD",
+    "now": 0.61,
+    "d7": null,
+    "d30": null,
+    "d90": null,
+    "ago90": 0,
+    "up7": 0,
+    "up30": 0,
+    "down7": 0,
+    "down30": 0
+   },
+   {
+    "period": "0y",
+    "endDate": "2027-03-31",
+    "cur": "USD",
+    "now": -0.7,
+    "d7": 37.4,
+    "d30": 37.4,
+    "d90": 37.4,
+    "ago90": -1.11,
+    "up7": 0,
+    "up30": 0,
+    "down7": 0,
+    "down30": 0
+   },
+   {
+    "period": "+1y",
+    "endDate": "2028-03-31",
+    "cur": "USD",
+    "now": -1.37,
+    "d7": -132.4,
+    "d30": -132.4,
+    "d90": -132.4,
+    "ago90": -0.59,
+    "up7": 1,
+    "up30": 1,
+    "down7": 0,
+    "down30": 0
+   }
+  ],
+  "surprises": [
+   {
+    "quarter": "2026-09-30",
+    "actual": -0.25,
+    "estimate": -0.28,
+    "surprisePct": 11.7,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-06-30",
+    "actual": 0.01,
+    "estimate": -0.17,
+    "surprisePct": 106.1,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-03-31",
+    "actual": 0.98,
+    "estimate": 1.37,
+    "surprisePct": -28.5,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2025-12-31",
+    "actual": -0.35,
+    "estimate": -0.55,
+    "surprisePct": 36.4,
+    "cur": "USD"
+   }
+  ],
+  "beats": 3,
+  "ratings": {
+   "upgrades": 1,
+   "downgrades": 0,
+   "initiations": 0,
+   "ptRaised": 1,
+   "ptLowered": 0,
+   "total": 1,
+   "recent": [
+    {
+     "date": "2026-11-12",
+     "firm": "B. Riley Securities",
+     "action": "up",
+     "from": "Neutral",
+     "to": "Buy",
+     "ptAction": "Raises",
+     "pt": 103,
+     "ptPrior": 86
+    }
+   ]
+  },
+  "nextEarnings": {
+   "date": "2027-02-10",
+   "upcoming": true,
+   "estimated": true
+  }
+ },
+ "chart": {
+  "lastBar": "2026-12-04",
+  "numbers": {
+   "price": 115.06,
+   "ma20": 84.68,
+   "ma50": 82.78,
+   "ma150": 82.81,
+   "distMA50": 39,
+   "periodHigh": 115.97,
+   "pullbackFromHigh": -0.78,
+   "volRatio20": 1.11,
+   "dryUpRatio": 1.34
+  },
+  "last10": [
+   {
+    "d": "2026-11-20",
+    "o": 73.06,
+    "h": 75.81,
+    "l": 66.68,
+    "c": 67.37,
+    "v": 229500,
+    "clsPos": 8,
+    "gapPct": -4.21
+   },
+   {
+    "d": "2026-11-23",
+    "o": 74.21,
+    "h": 75,
+    "l": 69.6,
+    "c": 73.45,
+    "v": 431300,
+    "clsPos": 71,
+    "gapPct": 10.15
+   },
+   {
+    "d": "2026-11-24",
+    "o": 71.79,
+    "h": 75.72,
+    "l": 71.75,
+    "c": 75.11,
+    "v": 271500,
+    "clsPos": 85,
+    "gapPct": -2.26
+   },
+   {
+    "d": "2026-11-25",
+    "o": 72.66,
+    "h": 77.33,
+    "l": 70.49,
+    "c": 75.67,
+    "v": 249300,
+    "clsPos": 76,
+    "gapPct": -3.26
+   },
+   {
+    "d": "2026-11-27",
+    "o": 78.17,
+    "h": 84.36,
+    "l": 76.56,
+    "c": 83.67,
+    "v": 168600,
+    "clsPos": 91,
+    "gapPct": 3.3
+   },
+   {
+    "d": "2026-11-30",
+    "o": 85,
+    "h": 98.32,
+    "l": 85,
+    "c": 95.98,
+    "v": 506700,
+    "clsPos": 82,
+    "gapPct": 1.59
+   },
+   {
+    "d": "2026-12-01",
+    "o": 96.16,
+    "h": 105.46,
+    "l": 95.8,
+    "c": 105.03,
+    "v": 434100,
+    "clsPos": 96,
+    "gapPct": 0.19
+   },
+   {
+    "d": "2026-12-02",
+    "o": 103.93,
+    "h": 111.48,
+    "l": 103.93,
+    "c": 111.04,
+    "v": 515400,
+    "clsPos": 94,
+    "gapPct": -1.05
+   },
+   {
+    "d": "2026-12-03",
+    "o": 110.5,
+    "h": 113.39,
+    "l": 108.66,
+    "c": 109.57,
+    "v": 382900,
+    "clsPos": 19,
+    "gapPct": -0.49
+   },
+   {
+    "d": "2026-12-04",
+    "o": 107.87,
+    "h": 115.97,
+    "l": 105.97,
+    "c": 115.06,
+    "v": 367547,
+    "clsPos": 91,
+    "gapPct": -1.55
+   }
+  ],
+  "png3m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/ATEX-3m.png",
+  "png6m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/ATEX-6m.png"
+ },
+ "market": {
+  "verdict": "red",
+  "ko": "🔴 10일선이 20일선 아래 33일째(2026-10-19부터) — 새로 사지 않고, 들고 있는 것도 정리 검토",
+  "finraKo": "🟢 빚내서 산 주식(마진부채)이 1년 전보다 +22.4% — 정상 범위",
+  "finraLevel": "normal"
+ },
+ "nDeep": {
+  "nVerdict": "충족",
+  "headline": "TECO 계약 인도로 매출은 26% 늘었지만, 이익은 면허 교환 회계가 좌우",
+  "researchedOn": "2026-12-02"
+ }
+}

@@ -4735,7 +4735,211 @@ window.TEAM5_DATA = {
           "name": "노바티스(ADR)"
         }
       ],
-      "report": null
+      "report": {
+        "status": "done",
+        "researchedOn": "2026-12-05",
+        "carried": false,
+        "headline": "대형 제약은 일라이 릴리·머크·애브비의 3분기 호실적과 가이던스 상향, 기술주에서 방어주로의 자금 이동이 겹쳐 업종 순위 10위에 올라 있다.",
+        "summary": "대형 제약 업종은 업종 순위 10위로, 한 달 새 4계단 내려왔지만 상위권을 지키고 있다. 일라이 릴리는 3분기 매출이 시장 예상을 넘었고 연간 가이던스(회사 실적 전망)를 세 분기 연속 올렸다. 머크는 주사형 키트루다 덕에 실적이 예상을 웃돌아 이익 전망을 높였다. 애브비도 3분기 매출과 이익이 예상치를 넘었고 연간 가이던스를 상향했다. 기술주에서 방어주로 옮겨가는 흐름도 업종에 우호적이다. 다만 머크의 2028년 키트루다 특허 만료 이후 성장 공백 우려와 존슨앤드존슨의 높아진 밸류에이션은 이어서 확인할 부분이다.",
+        "whyLeading": [
+          {
+            "id": "w1",
+            "statement": "일라이 릴리는 3분기 매출이 시장 예상을 웃돌았고 연간 가이던스를 세 분기 연속 올렸다. 터제파타이드(마운자로·젭바운드 성분) 매출이 큰 폭으로 늘며 업종 실적을 끌었다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "[일라이 릴리 (NYS:LLY)] 연간 가이던스 3분기 연속 상향",
+                "publisher": "대신증권(연합인포맥스)",
+                "url": "https://rreport.einfomax.co.kr/report/eqmizqxieicemgggcgxegcz.pdf",
+                "date": "2026-10-30",
+                "quote": "- 3Q26 매출 $24.40B(+38.6%yoy), EPS $7.48(+6.6%yoy)로 컨센서스 상회- Tirzepatide $16.1B(+59.1%yoy), 미국과 해외에서 동반 성장- 26년 가이던스 누적 $10B 상향, 27년 성장률(1월 가이던스)이 주가 관건",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "w2",
+            "statement": "머크는 주사형 키트루다의 강세로 3분기 실적이 예상을 넘었고 이익 전망을 높였다. 대형 제약 실적 개선이 이어졌다는 신호다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Merck tops estimates, hikes profit outlook on strength of injectable Keytruda",
+                "publisher": "CNBC",
+                "url": "https://www.cnbc.com/2026/10/29/merck-mrk-earnings-q3-2026.html",
+                "date": "2026-10-29",
+                "quote": "Merck tops estimates, hikes profit outlook on strength of injectable Keytruda",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "w3",
+            "statement": "애브비는 3분기 매출과 조정 EPS가 예상치를 넘었고 연간 가이던스를 올렸다. 현금창출력이 받쳐 배당도 5.2% 인상한다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "[애브비 (NYS:ABBV)] Earnings Flash",
+                "publisher": "한화증권(연합인포맥스)",
+                "url": "https://rreport.einfomax.co.kr/report/eqmizmlileimeecgcgxegcz.pdf",
+                "date": "2026-11-02",
+                "quote": "- 매출액 174억 달러(YoY +10.3%), 조정 EPS 3.82달러(YOY +115.3%)로 예상치 각각 0.4%, 2.2% 상회. EPS 급증은 전년 동기 인수 관련 연구개발비(IPR&D) 1.5달러 반영에 따른 낮은 기저 영향.- 3분기 말 현금 108억 달러, 1~3분기 누적 잉여현금흐름(FCF) 약 140억 달러 기록. 견조한 현금창출력을 바탕으로 2027년 2월 지급분부터 분기 배당금 5.2% 인상(주당 1.73달러→ 1.82달러)- 호실적 및 연간 가이던스 상향에도 추가 상승 모멘텀 부족으로 주가 1.4% 상승 마감",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "w5",
+            "statement": "CNBC 투자클럽은 기술주에서 방어주로 옮겨가는 큰 흐름이 진행 중이라고 짚었다. 방어적 성격의 제약주에 우호적인 환경이다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "A generational flight from tech to defensive stocks is underway. How we’re capitalizing",
+                "publisher": "CNBC",
+                "url": "https://www.cnbc.com/investingclub/2026/11/17/a-generational-flight-from-tech-to-defensive-stocks-is-underway-how-were-capitalizing.html",
+                "date": "2026-11-17",
+                "quote": "A generational flight from tech to defensive stocks is underway. How we’re capitalizing",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "leaders": [
+          {
+            "ticker": "MRK",
+            "role": "키트루다 중심의 대형 항암제 기업으로 실적 상향을 이끈 종목",
+            "why": [
+              {
+                "id": "l2a",
+                "statement": "머크는 주사형 키트루다 덕에 3분기 실적이 예상을 넘었고 이익 전망을 올렸다. 대신증권은 매출이 컨센서스를 4.3% 웃돌았다고 전했다.",
+                "evidence_level": "sourced",
+                "sources": [
+                  {
+                    "title": "Merck tops estimates, hikes profit outlook on strength of injectable Keytruda",
+                    "publisher": "CNBC",
+                    "url": "https://www.cnbc.com/2026/10/29/merck-mrk-earnings-q3-2026.html",
+                    "date": "2026-10-29",
+                    "quote": "Merck tops estimates, hikes profit outlook on strength of injectable Keytruda",
+                    "verified": "ok",
+                    "httpStatus": 200
+                  },
+                  {
+                    "title": "[머크 (NYS:MRK)] [3Q26 Review] 매출 분기 최고치에도 조정이익은 감소, 투자의견 중립 유지",
+                    "publisher": "대신증권(연합인포맥스)",
+                    "url": "https://rreport.einfomax.co.kr/report/eqmizxqekgczgxigcgxegcz.pdf",
+                    "date": "2026-10-29",
+                    "quote": "- 매출 180.9억 달러, 컨센 4.3% 상회- 비용·일회성에 non-GAAP 순이익 4% 감소- NTM PE 17.5배, 할인 소멸로 중립 유지",
+                    "verified": "ok",
+                    "httpStatus": 200
+                  }
+                ]
+              }
+            ],
+            "rnk6": 16.64,
+            "rnk1": 66.95,
+            "name": "머크"
+          },
+          {
+            "ticker": "ABBV",
+            "role": "면역·항암 신제품으로 휴미라 공백을 메우는 대형 제약사",
+            "why": [
+              {
+                "id": "l3a",
+                "statement": "애브비는 휴미라 특허 만료로 역성장했지만, 신한투자증권은 스카이리치·린버크의 적응증 확대와 차세대 항암제의 초기 성과를 상승 근거로 꼽았다.",
+                "evidence_level": "sourced",
+                "sources": [
+                  {
+                    "title": "[애브비 (NYS:ABBV)] 면역이 밀고 항암제가 끄는 상승세",
+                    "publisher": "신한투자증권(연합인포맥스)",
+                    "url": "https://rreport.einfomax.co.kr/report/eqmzqilllqgixkkgcgxegcz.pdf",
+                    "date": "2026-11-27",
+                    "quote": "- 2022년까지 매출 35% 이상을 차지한 휴미라의 특허 만료로 23~24년간 실적 역성장, 우려 확대- 스카이리치, 린버크는 빠르게 적응증을 확대하고 있어 향후 수요 기반이 넓어질 가능성 높은 상황- ADC 항암제, 이중항체 면역항암제 등 차세대 모달리티에서 긍정적인 초기 성과 입증",
+                    "verified": "ok",
+                    "httpStatus": 200
+                  }
+                ]
+              }
+            ],
+            "rnk6": 12.31,
+            "rnk1": 56.49,
+            "name": "애브비"
+          },
+          {
+            "ticker": "JNJ",
+            "role": "항암·혈액암 파이프라인으로 처방 대상을 넓히는 대형 제약·의료기기 기업",
+            "why": [
+              {
+                "id": "l5a",
+                "statement": "존슨앤드존슨의 에르레이다는 고위험 전립선암에서 재발·사망 위험을 62% 줄였다. 수술 전후 투여라는 새 적응증으로 확장할 가능성이 있다.",
+                "evidence_level": "sourced",
+                "sources": [
+                  {
+                    "title": "[존슨 앤드 존슨 (NYS:JNJ)] [Issue & News] 에르레이다, 수술 단독 대비 재발·사망 위험 62% 낮춤 - 전립선암 조기조기치료 영역으로 확장 발판 마련",
+                    "publisher": "대신증권(연합인포맥스)",
+                    "url": "https://rreport.einfomax.co.kr/report/eqmgmxmxmkkgglcgcgxegcz.pdf",
+                    "date": "2026-10-26",
+                    "quote": "- 에르레이다, 고위험 전립선암서 재발·사망 위험 62% 감소- 수술 전후 투여 방식의 새 적응증 확장 가능성 시사- 매출 반영은 규제·가이드라인 절차 거쳐야 확인 가능",
+                    "verified": "ok",
+                    "httpStatus": 200
+                  }
+                ]
+              }
+            ],
+            "rnk6": 28.99,
+            "rnk1": 64.61,
+            "name": "존슨 앤드 존슨"
+          }
+        ],
+        "risks": [
+          {
+            "id": "r1",
+            "statement": "머크는 2028년 키트루다 특허가 만료된다. 차기 성장동력 공백 우려가 다시 커지면 업종 대표주의 부담이 된다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "[머크 (NYS:MRK)] [Issue & News] 네타브루티닙 개발 전면 중단 - 2028년 키트루다 특허 만료 이후 차기 성장동력 공백 우려 재부각",
+                "publisher": "대신증권(연합인포맥스)",
+                "url": "https://rreport.einfomax.co.kr/report/eqmkmlklgkzlcemgcgxegcz.pdf",
+                "date": "2026-11-18",
+                "quote": "- 네타브루티닙 3상 3건 전면 중단, EDMC 위험평가 결론- 임상단계 자산이라 당장 매출·가이던스엔 영향 없음- UDA 특허만료 이후 성장공백 우려 재부각",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "r2",
+            "statement": "존슨앤드존슨은 선행 PER이 5년 평균보다 33% 높아 이미 비싸다는 지적이 있다. 파이프라인 뉴스만으로는 추가 상승 여력이 제한될 수 있다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "[존슨 앤드 존슨 (NYS:JNJ)] 바리펄스 프로, 심방세동 치료 적응증 FDA 승인 - 성장률 네 분기 연속 둔화한 메드테크에 매출 동력",
+                "publisher": "대신증권(연합인포맥스)",
+                "url": "https://rreport.einfomax.co.kr/report/eqmxeekzgzicgkqgcgxegcz.pdf",
+                "date": "2026-11-30",
+                "quote": "- JNJ-7528 아토피 피부염 1차 평가변수 충족, 아토피·천식 2개 적응증 3상 진입- 바리펄스 프로 심방세동 FDA 승인, 성장 둔화 메드테크 부문 신규 매출 동력 가능성- 선행 P/E 21.5배로 5년 평균 대비 33% 높아 파이프라인 뉴스는 장기 서사 보강 수준",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "sourceGap": "웹 원문은 열지 않고 제공된 CNBC 제목과 연합인포맥스 리포트 요약만 사용했다. CNBC 두 건(머크 실적·방어주 이동)은 제목만 근거라 본문 수치는 쓰지 않았다.",
+        "factcheck": {
+          "verdict": "partial",
+          "removed": [
+            "w4",
+            "l1a",
+            "l1b",
+            "r3"
+          ],
+          "reason": "w4는 주가 움직임만 기술하여 근거 부족(회사 행동 미포함). l1a는 후속 비만약 경쟁력이 출처에 명시되지 않음. l1b는 경구약 출시와 침투율 향상이 출처 인용에 없음. r3은 성장률 둔화(현재)는 근거 있으나 '실적 개선 기대가 약해진다'는 미래 영향이 출처에 없음."
+        },
+        "evidenceCount": 99
+      }
     }
   ]
 };
