@@ -5,25 +5,25 @@ window.BLOG_DATA = {
   "t13": {
     "posts": [],
     "lastScan": {
-      "session": "2026-12-03",
+      "session": "2026-12-04",
       "regime": {
         "verdict": "red",
-        "ko": "🔴 10일선이 20일선 아래 32일째(2026-10-19부터) — 새로 사지 않고, 들고 있는 것도 정리 검토"
+        "ko": "🔴 10일선이 20일선 아래 33일째(2026-10-19부터) — 새로 사지 않고, 들고 있는 것도 정리 검토"
       },
-      "snapDate": "2026-12-03",
-      "breakouts": 22,
+      "snapDate": "2026-12-04",
+      "breakouts": 6,
       "near": [
         {
-          "ticker": "QLYS",
+          "ticker": "DOCU",
           "miss": [
-            "3-2",
-            "4-2"
+            "3-3",
+            "3-4"
           ],
-          "breakVol": 1.3
+          "breakVol": 3.93
         }
       ]
     },
     "list": []
   },
-  "updated": "2026-12-03T22:39:11.970Z"
+  "updated": "2026-12-04T22:55:38.444Z"
 };
