@@ -1,6 +1,1204 @@
 window.ONDEMAND_DATA = {
   "items": [
     {
+      "ticker": "DOCU",
+      "nameKo": "도큐사인",
+      "sector": "Technology",
+      "industry": "Software - Application",
+      "industryRank": {
+        "frank": 5,
+        "frank25dChg": 3,
+        "headline": "AI가 소프트웨어를 잠식한다는 우려가 실적으로 반박되며, 클라우드 전환·성장 가속 기업 중심으로 업종 순위 3위에 올랐다.",
+        "asOf": "2026-12-05"
+      },
+      "requestedOn": "2026-12-05",
+      "session": "2026-12-04",
+      "at": "2026-12-05T07:54:45.064Z",
+      "verdict": "조건부",
+      "verdictLine": "실적과 IAM 비중 상승은 확인되지만, 시장이 빨간불이고 이미 피벗 85.9를 넘어선 추격 구간이라 조건부다.",
+      "basis": [
+        {
+          "point": "시장 판정이 빨간불이라 신규 매수를 막는 조건에 해당한다.",
+          "side": "against",
+          "checkRef": "차트:시장"
+        },
+        {
+          "point": "이미 2026-12-04에 피벗 85.9를 넘어 지금 사면 추격이 된다.",
+          "side": "against",
+          "checkRef": "차트:피벗 거리"
+        },
+        {
+          "point": "횡보 중 저점이 한 번도 높아지지 않았고 진폭이 1.33배로 넓어졌다.",
+          "side": "against",
+          "checkRef": "차트:저점 높아짐"
+        },
+        {
+          "point": "돌파봉 거래량이 20일 평균의 3.93배로 기준 2배를 크게 넘었다.",
+          "side": "for",
+          "checkRef": "차트:돌파 거래량"
+        },
+        {
+          "point": "IAM이 전체 반복매출의 17.4%로 석 달 전 15.1%에서 올라 새 성장 동력이 숫자로 확인된다.",
+          "side": "for",
+          "checkRef": "n2"
+        }
+      ],
+      "conditions": [
+        "시장 신호등이 빨간불을 벗어나 10일선이 20일선 위로 올라오는 것",
+        "피벗 85.9 위에서 2주 이상 새 횡보가 만들어지고 그 사이 거래량이 20일 평균의 0.7배 아래로 마르는 것",
+        "10일선 이격이 2.4 ADR에서 2 ADR 이하로 줄어 과열이 식는 것",
+        "12월 4일 저가 86.21을 종가로 지키며 저점이 높아지는 것"
+      ],
+      "invalidation": "예비 손절 82.85를 종가로 깨면 이 판단은 틀린 것으로 본다. 그 전 단계로 갭이 난 12월 4일의 저가 86.21을 종가로 내주면 실적 급등분이 되돌려지는 신호로 읽는다.",
+      "dataLimits": "기관 보유 자료가 없고, 국내 증권사 리포트와 원문 PDF가 0건이다. SEC 분기 실적표는 2026년 7월 31일 분기까지만 반영돼 있어 방금 발표된 분기는 회사 발표문으로만 확인했다.",
+      "verdictAdjusted": null,
+      "verdictOriginal": null,
+      "gates": {
+        "blocked": true,
+        "reasons": [
+          {
+            "key": "market_red",
+            "ko": "시장 판정이 빨간불이다 (신규 매수 금지 구간)"
+          },
+          {
+            "key": "post_breakout",
+            "ko": "이미 피벗 85.9 을 넘었다(2026-12-04) — 넘은 뒤에 사는 것은 추격이다"
+          }
+        ],
+        "asOf": {
+          "bar": "2026-12-04",
+          "market": "2026-12-04"
+        }
+      },
+      "setup": {
+        "state": "post",
+        "grade": "C",
+        "pivot": 85.9,
+        "stop": 82.85,
+        "distToPivotPct": 2.77,
+        "distToPivotAdr": 0.66,
+        "riskPerSharePct": 3.55,
+        "extensionAdr": 2.4,
+        "adrPct": 4.17,
+        "breakDate": "2026-12-04",
+        "chase": false,
+        "metrics": {
+          "baseBars": 31,
+          "baseWeeks": 6.2,
+          "depthPct": 13.7,
+          "priorMovePct": 67.7,
+          "higherLows": 0,
+          "contraction": 1.33,
+          "closeRange10Adr": 2.1,
+          "surf10": -0.46,
+          "surf20": -0.53,
+          "slope20": -0.79,
+          "baseLow": 74.15,
+          "lastSwingLow": 74.15
+        },
+        "reasons": [
+          "선행 상승 +68%",
+          "베이스 6.2주",
+          "깊이 13.7%",
+          "✗ 저점 상승 0회",
+          "진폭 1.33배 · 10일 종가폭 2.1 ADR",
+          "✗ 10일선 -0.5 ADR · 20일선 -0.5 ADR",
+          "✗ 20일선 기울기 -0.79%"
+        ],
+        "earnings": null
+      },
+      "checks": {
+        "qm": [
+          {
+            "item": "선행 상승",
+            "status": "충족",
+            "evidence": "선행 상승 68% · 기준 30%↑"
+          },
+          {
+            "item": "횡보 길이",
+            "status": "충족",
+            "evidence": "베이스 6.2주 · 기준 2~8주"
+          },
+          {
+            "item": "저점 높아짐",
+            "status": "미충족",
+            "evidence": "저점 상승 0회 · 진폭 1.33배(1 미만이면 좁아짐)"
+          },
+          {
+            "item": "깊이",
+            "status": "충족",
+            "evidence": "베이스 깊이 13.7% · ADR 4.17%의 3.3배 · 선행 상승의 절반 34%"
+          },
+          {
+            "item": "이평선 위",
+            "status": "충족",
+            "evidence": "종가 88.28 · 20일선 78.79 · 50일선 76.95"
+          },
+          {
+            "item": "거래량 마름",
+            "status": "미충족",
+            "evidence": "최근 5일 거래량 = 20일 평균의 1.8배 · 기준 0.7 이하"
+          },
+          {
+            "item": "돌파 거래량",
+            "status": "충족",
+            "evidence": "2026-12-04 돌파봉 거래량 = 20일 평균의 3.93배 · 기준 2배"
+          },
+          {
+            "item": "피벗 거리",
+            "status": "미충족",
+            "evidence": "이미 2026-12-04 피벗 85.9 돌파 — 추격 구간"
+          },
+          {
+            "item": "손절 폭",
+            "status": "충족",
+            "evidence": "예비 손절 폭 3.55% · ADR 4.17%"
+          },
+          {
+            "item": "10일선 이격",
+            "status": "미충족",
+            "evidence": "10일선 위 2.4 ADR · 기준 2 ADR 이하"
+          },
+          {
+            "item": "시장",
+            "status": "미충족",
+            "evidence": "한별 판정 빨강"
+          }
+        ],
+        "canslim": [
+          {
+            "item": "C 최근 분기 이익",
+            "status": "미충족",
+            "evidence": "최근 분기 순이익 전년비 8.5% · 기준 +25% (순이익 기준, 주식 수 변동 미반영)"
+          },
+          {
+            "item": "A 연간 이익 성장",
+            "status": "충족",
+            "evidence": "사이트 최근 3분기 순이익 8%/8%/34% — 모두 늘었으면 최근 1년 성장(부분 충족). 3년 추세·ROE 는 확인 불가"
+          },
+          {
+            "item": "N 신제품·신서비스",
+            "status": "확인 불가",
+            "evidence": "N 분석 대기 — N 심층분석이 회사 공시 원문(실적 보도자료·10-Q 경영진 설명)으로 신제품·신서비스와 그 매출·이익 영향을 조사한다 · 참고: 52주 고점의 95%"
+          },
+          {
+            "item": "S 수급",
+            "status": "충족",
+            "evidence": "최근 5일 거래량 1.8배(20일 평균 대비) · 오늘 거래대금 3.88배(상승일) · 상장주식 187M주(한국투자증권) · 유통주식은 확인 불가"
+          },
+          {
+            "item": "L 주도주",
+            "status": "충족",
+            "evidence": "상대강도 상위 1M 15.19% · 3M 3.11% · 6M 0.86% · 기준 상위 20%"
+          },
+          {
+            "item": "I 기관 보유",
+            "status": "확인 불가",
+            "evidence": "기관 보유 자료를 받지 않는다"
+          },
+          {
+            "item": "M 시장 방향",
+            "status": "미충족",
+            "evidence": "한별 판정 빨강"
+          }
+        ]
+      },
+      "kis": {
+        "ticker": "DOCU",
+        "fetchedAt": "2026-12-05",
+        "source": "한국투자증권 Open API",
+        "per": 53.84,
+        "pbr": 9.69,
+        "eps": 1.64,
+        "bps": 9.13,
+        "shares": 186902000,
+        "marketCapM": 16543,
+        "high52": 93.34,
+        "high52Date": "2026-12-04",
+        "low52": 40.16,
+        "low52Date": "2026-02-25",
+        "last": 88.5121,
+        "prevClose": 76.72,
+        "nameKo": "도큐사인",
+        "nameEn": "DOCUSIGN INC",
+        "listedOn": "2018-04-26",
+        "exchange": "나스닥",
+        "listedShares": 186902000
+      },
+      "estimates": {
+        "ticker": "DOCU",
+        "url": "https://finance.yahoo.com/quote/DOCU/analysis/",
+        "fetchedAt": "2026-12-05",
+        "source": "Yahoo Finance",
+        "periods": [
+          {
+            "period": "0q",
+            "endDate": "2027-01-31",
+            "eps": 1.18,
+            "epsLow": 1.17,
+            "epsHigh": 1.19,
+            "epsYearAgo": 1.01,
+            "epsAnalysts": 6,
+            "epsGrowth": 16.7,
+            "epsCur": "USD",
+            "rev": 910533600,
+            "revAnalysts": 10,
+            "revYearAgo": 836860000,
+            "revGrowth": 8.8,
+            "revCur": "USD"
+          },
+          {
+            "period": "+1q",
+            "endDate": "2027-04-30",
+            "eps": 1.21,
+            "epsLow": 1.14,
+            "epsHigh": 1.32,
+            "epsYearAgo": 1.09,
+            "epsAnalysts": 13,
+            "epsGrowth": 11.1,
+            "epsCur": "USD",
+            "rev": 896081640,
+            "revAnalysts": 11,
+            "revYearAgo": 830235000,
+            "revGrowth": 7.9,
+            "revCur": "USD"
+          },
+          {
+            "period": "0y",
+            "endDate": "2027-01-31",
+            "eps": 4.68,
+            "epsLow": 4.67,
+            "epsHigh": 4.69,
+            "epsYearAgo": 3.84,
+            "epsAnalysts": 8,
+            "epsGrowth": 21.8,
+            "epsCur": "USD",
+            "rev": 3507531140,
+            "revAnalysts": 14,
+            "revYearAgo": 3219500000,
+            "revGrowth": 8.9,
+            "revCur": "USD"
+          },
+          {
+            "period": "+1y",
+            "endDate": "2028-01-31",
+            "eps": 5.21,
+            "epsLow": 4.96,
+            "epsHigh": 5.63,
+            "epsYearAgo": 4.68,
+            "epsAnalysts": 19,
+            "epsGrowth": 11.5,
+            "epsCur": "USD",
+            "rev": 3788829390,
+            "revAnalysts": 18,
+            "revYearAgo": 3507531140,
+            "revGrowth": 8,
+            "revCur": "USD"
+          }
+        ],
+        "changes": [
+          {
+            "period": "0q",
+            "endDate": "2027-01-31",
+            "cur": "USD",
+            "now": 1.18,
+            "d7": -0.8,
+            "d30": -0.8,
+            "d90": -0.7,
+            "ago90": 1.19,
+            "up7": 5,
+            "up30": 5,
+            "down7": 9,
+            "down30": 9
+          },
+          {
+            "period": "+1q",
+            "endDate": "2027-04-30",
+            "cur": "USD",
+            "now": 1.21,
+            "d7": -0.8,
+            "d30": -0.8,
+            "d90": -0.9,
+            "ago90": 1.22,
+            "up7": 7,
+            "up30": 7,
+            "down7": 3,
+            "down30": 3
+          },
+          {
+            "period": "0y",
+            "endDate": "2027-01-31",
+            "cur": "USD",
+            "now": 4.68,
+            "d7": 1.2,
+            "d30": 1.2,
+            "d90": 1.4,
+            "ago90": 4.61,
+            "up7": 1,
+            "up30": 19,
+            "down7": 0,
+            "down30": 0
+          },
+          {
+            "period": "+1y",
+            "endDate": "2028-01-31",
+            "cur": "USD",
+            "now": 5.21,
+            "d7": 0,
+            "d30": 0.1,
+            "d90": 0.5,
+            "ago90": 5.19,
+            "up7": 17,
+            "up30": 17,
+            "down7": 2,
+            "down30": 2
+          }
+        ],
+        "surprises": [
+          {
+            "quarter": "2026-10-31",
+            "actual": 1.25,
+            "estimate": 1.18,
+            "surprisePct": 6,
+            "cur": "USD"
+          },
+          {
+            "quarter": "2026-07-31",
+            "actual": 1.16,
+            "estimate": 1.09,
+            "surprisePct": 6.9,
+            "cur": "USD"
+          },
+          {
+            "quarter": "2026-04-30",
+            "actual": 1.09,
+            "estimate": 0.99,
+            "surprisePct": 9.7,
+            "cur": "USD"
+          },
+          {
+            "quarter": "2026-01-31",
+            "actual": 1.01,
+            "estimate": 0.95,
+            "surprisePct": 6.4,
+            "cur": "USD"
+          }
+        ],
+        "beats": 4,
+        "ratings": {
+          "upgrades": 0,
+          "downgrades": 0,
+          "initiations": 0,
+          "ptRaised": 10,
+          "ptLowered": 0,
+          "total": 10,
+          "recent": [
+            {
+              "date": "2026-12-04",
+              "firm": "Wells Fargo",
+              "action": "main",
+              "from": "Equal-Weight",
+              "to": "Equal-Weight",
+              "ptAction": "Raises",
+              "pt": 70,
+              "ptPrior": 60
+            },
+            {
+              "date": "2026-12-04",
+              "firm": "UBS",
+              "action": "main",
+              "from": "Neutral",
+              "to": "Neutral",
+              "ptAction": "Raises",
+              "pt": 90,
+              "ptPrior": 85
+            },
+            {
+              "date": "2026-12-04",
+              "firm": "JP Morgan",
+              "action": "main",
+              "from": "Neutral",
+              "to": "Neutral",
+              "ptAction": "Raises",
+              "pt": 84,
+              "ptPrior": 75
+            },
+            {
+              "date": "2026-12-04",
+              "firm": "Citizens",
+              "action": "main",
+              "from": "Market Outperform",
+              "to": "Market Outperform",
+              "ptAction": "Raises",
+              "pt": 110,
+              "ptPrior": 86
+            },
+            {
+              "date": "2026-12-04",
+              "firm": "Jefferies",
+              "action": "main",
+              "from": "Hold",
+              "to": "Hold",
+              "ptAction": "Raises",
+              "pt": 85,
+              "ptPrior": 75
+            },
+            {
+              "date": "2026-12-04",
+              "firm": "Morgan Stanley",
+              "action": "main",
+              "from": "Equal-Weight",
+              "to": "Equal-Weight",
+              "ptAction": "Raises",
+              "pt": 84,
+              "ptPrior": 75
+            },
+            {
+              "date": "2026-12-04",
+              "firm": "Piper Sandler",
+              "action": "main",
+              "from": "Neutral",
+              "to": "Neutral",
+              "ptAction": "Raises",
+              "pt": 82,
+              "ptPrior": 75
+            },
+            {
+              "date": "2026-12-04",
+              "firm": "Baird",
+              "action": "main",
+              "from": "Neutral",
+              "to": "Neutral",
+              "ptAction": "Raises",
+              "pt": 85,
+              "ptPrior": 72
+            },
+            {
+              "date": "2026-12-04",
+              "firm": "BTIG",
+              "action": "main",
+              "from": "Buy",
+              "to": "Buy",
+              "ptAction": "Raises",
+              "pt": 95,
+              "ptPrior": 90
+            },
+            {
+              "date": "2026-11-18",
+              "firm": "BTIG",
+              "action": "main",
+              "from": "Buy",
+              "to": "Buy",
+              "ptAction": "Raises",
+              "pt": 90,
+              "ptPrior": 75
+            }
+          ]
+        },
+        "nextEarnings": {
+          "date": "2027-03-16",
+          "upcoming": true,
+          "estimated": true
+        }
+      },
+      "cnbc": [
+        {
+          "title": "Stocks making the biggest moves premarket: AMC, Lululemon, Adobe",
+          "url": "https://www.cnbc.com/2026/09/04/stocks-making-the-biggest-moves-premarket-.html",
+          "date": "2026-09-04",
+          "publisher": "CNBC",
+          "kind": "article"
+        },
+        {
+          "title": "Stocks making the biggest moves after hours: Lululemon, Zscaler & more",
+          "url": "https://www.cnbc.com/2026/09/03/stocks-making-the-biggest-moves-after-hours-lulu-zs-gwre.html",
+          "date": "2026-09-03",
+          "publisher": "CNBC",
+          "kind": "article"
+        },
+        {
+          "title": "Allan Thygesen, Docusign CEO: Fortt Knox Earnings",
+          "url": "https://www.cnbc.com/video/2026/12/04/allan-thygesen-docusign-ceo-fortt-knox-earnings.html",
+          "date": "2026-12-04",
+          "publisher": "CNBC",
+          "kind": "video"
+        },
+        {
+          "title": "Final Trades: Netflix, AbbVie and Docusign",
+          "url": "https://www.cnbc.com/video/2026/10/12/final-trades-netflix-abbvie-and-docusign.html",
+          "date": "2026-10-12",
+          "publisher": "CNBC",
+          "kind": "video"
+        },
+        {
+          "title": "Allan Thygesen, DocuSign CEO: Fortt Knox Earnings",
+          "url": "https://www.cnbc.com/video/2026/09/10/allan-thygesen-docusign-ceo-fortt-knox-earnings.html",
+          "date": "2026-09-10",
+          "publisher": "CNBC",
+          "kind": "video"
+        }
+      ],
+      "detail": {
+        "fetchedAt": "2026-12-05",
+        "nameKo": "도큐사인",
+        "nameEn": "DOCUSIGN INC",
+        "financials": {
+          "profitLabel": "영업이익",
+          "marginLabel": "영업이익률",
+          "unit": "USD",
+          "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001261333&type=10-Q",
+          "quarters": [
+            {
+              "periodEnd": "2026-07-31",
+              "derived": false,
+              "revenue": 875746000,
+              "profit": 117621000,
+              "netIncome": 77715000,
+              "margin": 13.4,
+              "yoy": {
+                "revenue": 9.4,
+                "profit": 80.3,
+                "netIncome": 23.4,
+                "priorEnd": "2025-07-31"
+              }
+            },
+            {
+              "periodEnd": "2026-04-30",
+              "derived": false,
+              "revenue": 830235000,
+              "profit": 111309000,
+              "netIncome": 78197000,
+              "margin": 13.4,
+              "yoy": {
+                "revenue": 8.7,
+                "profit": 84.7,
+                "netIncome": 8.5,
+                "priorEnd": "2025-04-30"
+              }
+            },
+            {
+              "periodEnd": "2026-01-31",
+              "derived": true,
+              "revenue": 836860000,
+              "profit": 87742000,
+              "netIncome": 90318000,
+              "margin": 10.5,
+              "yoy": {
+                "revenue": 7.8,
+                "profit": 45.1,
+                "netIncome": 8.2,
+                "priorEnd": "2025-01-31"
+              }
+            },
+            {
+              "periodEnd": "2025-10-31",
+              "derived": false,
+              "revenue": 818350000,
+              "profit": 85355000,
+              "netIncome": 83725000,
+              "margin": 10.4,
+              "yoy": {
+                "revenue": 8.4,
+                "profit": 44.6,
+                "netIncome": 34.1,
+                "priorEnd": "2024-10-31"
+              }
+            }
+          ]
+        },
+        "news": {
+          "items": [
+            {
+              "title": "Buy the Spike in Docusign (DOCU) Stock After Strong Q3 Earnings?",
+              "url": "https://www.nasdaq.com/articles/buy-spike-docusign-docu-stock-after-strong-q3-earnings",
+              "date": "2026-12-04",
+              "publisher": "Zacks"
+            },
+            {
+              "title": "DocuSign: 3 Key Takeaways for Long-Term Investors",
+              "url": "https://www.nasdaq.com/articles/docusign-3-key-takeaways-long-term-investors",
+              "date": "2026-12-04",
+              "publisher": "The Motley Fool"
+            },
+            {
+              "title": "Why Docusign Stock Popped on Friday",
+              "url": "https://www.nasdaq.com/articles/why-docusign-stock-popped-friday",
+              "date": "2026-12-04",
+              "publisher": "The Motley Fool"
+            },
+            {
+              "title": "DocuSign (DOCU) Q3 2027 Earnings Call Transcript",
+              "url": "https://www.nasdaq.com/articles/docusign-docu-q3-2027-earnings-call-transcript",
+              "date": "2026-12-04",
+              "publisher": "The Motley Fool"
+            },
+            {
+              "title": "Docusign, Inc. Reports Third Quarter Fiscal 2027 Financial Results and Increases Guidance",
+              "url": "https://www.nasdaq.com/articles/docusign-inc-reports-third-quarter-fiscal-2027-financial-results-and-increases-guidance",
+              "date": "2026-12-04",
+              "publisher": "Fintel"
+            },
+            {
+              "title": "Docusign Q3 Earnings Call Highlights",
+              "url": "https://www.nasdaq.com/articles/docusign-q3-earnings-call-highlights",
+              "date": "2026-12-04",
+              "publisher": "MarketBeat"
+            },
+            {
+              "title": "Docusign Operating Income Jumps 63%: Rapid Earnings Reaction",
+              "url": "https://www.nasdaq.com/articles/docusign-operating-income-jumps-63-rapid-earnings-reaction",
+              "date": "2026-12-03",
+              "publisher": "The Motley Fool"
+            },
+            {
+              "title": "Docusign Q3 Profit Rises 32%; Raises FY27 Outlook",
+              "url": "https://www.nasdaq.com/articles/docusign-q3-profit-rises-32-raises-fy27-outlook",
+              "date": "2026-12-03",
+              "publisher": "RTTNews"
+            }
+          ]
+        },
+        "filings": [
+          {
+            "form": "8-K",
+            "filingDate": "2026-12-03",
+            "itemsKo": [
+              "실적 발표",
+              "재무제표·첨부"
+            ],
+            "isEarnings": true,
+            "url": "https://www.sec.gov/Archives/edgar/data/1261333/000126133326000108/docu-20261203.htm"
+          },
+          {
+            "form": "8-K",
+            "filingDate": "2026-09-03",
+            "itemsKo": [
+              "실적 발표",
+              "재무제표·첨부"
+            ],
+            "isEarnings": true,
+            "url": "https://www.sec.gov/Archives/edgar/data/1261333/000126133326000088/docu-20260903.htm"
+          },
+          {
+            "form": "8-K",
+            "filingDate": "2026-06-04",
+            "itemsKo": [
+              "실적 발표",
+              "재무제표·첨부"
+            ],
+            "isEarnings": true,
+            "url": "https://www.sec.gov/Archives/edgar/data/1261333/000126133326000072/docu-20260604.htm"
+          },
+          {
+            "form": "8-K",
+            "filingDate": "2026-06-03",
+            "itemsKo": [
+              "주주총회 표결",
+              "재무제표·첨부"
+            ],
+            "isEarnings": false,
+            "url": "https://www.sec.gov/Archives/edgar/data/1261333/000110465926070097/tm2616614d1_8k.htm"
+          },
+          {
+            "form": "8-K",
+            "filingDate": "2026-05-06",
+            "itemsKo": [
+              "임원 변동",
+              "Reg FD 공시",
+              "재무제표·첨부"
+            ],
+            "isEarnings": false,
+            "url": "https://www.sec.gov/Archives/edgar/data/1261333/000126133326000050/docu-20260502.htm"
+          },
+          {
+            "form": "8-K",
+            "filingDate": "2026-03-17",
+            "itemsKo": [
+              "실적 발표",
+              "재무제표·첨부"
+            ],
+            "isEarnings": true,
+            "url": "https://www.sec.gov/Archives/edgar/data/1261333/000126133326000017/docu-20260317.htm"
+          }
+        ],
+        "krReports": {
+          "total": 0,
+          "reports": []
+        }
+      },
+      "rank": {
+        "m1": 15.19,
+        "m3": 3.11,
+        "m6": 0.86
+      },
+      "yahooNews": [
+        {
+          "title": "DocuSign stock soars 15% to highest level in 18 months. Why one analyst thinks it's a buy.",
+          "url": "https://finance.yahoo.com/markets/stocks/article/docusign-stock-soars-15-to-highest-level-in-18-months-why-one-analyst-thinks-its-a-buy-215523800.html",
+          "date": "2026-12-04",
+          "publisher": "Yahoo Finance",
+          "via": "Yahoo"
+        },
+        {
+          "title": "Docusign Stock Has Nearly Doubled From Its Low. Time to Take Profits?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/docusign-stock-nearly-doubled-low-212249599.html",
+          "date": "2026-12-04",
+          "publisher": "24/7 Wall St.",
+          "via": "Yahoo"
+        },
+        {
+          "title": "DocuSign earnings analysis: questions answered and next catalysts",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/docusign-earnings-analysis-questions-answered-204128350.html",
+          "date": "2026-12-04",
+          "publisher": "Investing.com",
+          "via": "Yahoo"
+        },
+        {
+          "title": "DocuSign’s agreement management tools gain traction, but Yorkville Ives sticks with neutral stance",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/docusign-agreement-management-tools-gain-194400202.html",
+          "date": "2026-12-04",
+          "publisher": "Proactive",
+          "via": "Yahoo"
+        },
+        {
+          "title": "Buy the Spike in Docusign (DOCU) Stock After Strong Q3 Earnings?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/buy-spike-docusign-docu-stock-184900274.html",
+          "date": "2026-12-04",
+          "publisher": "Zacks",
+          "via": "Yahoo"
+        },
+        {
+          "title": "DocuSign: 3 Key Takeaways for Long-Term Investors",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/docusign-3-key-takeaways-long-181835431.html",
+          "date": "2026-12-04",
+          "publisher": "Motley Fool",
+          "via": "Yahoo"
+        }
+      ],
+      "teamView": {
+        "seojun": {
+          "asOf": "2026-12-05",
+          "grade": "C",
+          "state": "post",
+          "watch": false,
+          "blocked": null,
+          "distToPivotPct": 2.77
+        },
+        "doyun": {
+          "lists": [
+            "거래대금 상위",
+            "RS(6MO)"
+          ],
+          "lead": "DOCU는 12월 3일 발표한 2027 회계연도 3분기 실적이 좋고 연간 전망까지 올려 주가가 크게 뛰었다. 영업이익이 1년 전보다 크게 늘었고 회사가 올해 전망을 높였다는 점이 근거다. 다음 분기에도 이익 증가가 이어지는지 확인되지 않으면 이 상승은 일회성 반응으로 끝날 수 있다.",
+          "researchedOn": "2026-12-05"
+        },
+        "jaemin": {
+          "category": "어닝 서프라이즈/가이던스 상향",
+          "why": "12월 3일 장 마감 뒤 3분기 실적과 올려 잡은 연간 전망이 나왔습니다. 12월 4일 주가가 15% 올라 18개월 만의 최고가가 되면서 거래량이 평소의 3.9배로 늘었습니다.",
+          "researchedOn": "2026-12-05"
+        },
+        "holding": null
+      },
+      "market": {
+        "verdict": "red",
+        "ko": "🔴 10일선이 20일선 아래 33일째(2026-10-19부터) — 새로 사지 않고, 들고 있는 것도 정리 검토",
+        "finra": "normal",
+        "finraKo": "🟢 빚내서 산 주식(마진부채)이 1년 전보다 +22.4% — 정상 범위"
+      },
+      "verified": {
+        "checked": 2,
+        "ok": 13,
+        "unverified": 0,
+        "dead": 0,
+        "stripped": 5
+      },
+      "numberCut": 5,
+      "deep": {
+        "status": "done",
+        "ticker": "DOCU",
+        "company": "도큐사인은 기업이 계약서에 전자로 서명하고 그 계약을 보관·관리하게 해 주는 소프트웨어 회사다. 전자서명 구독료가 매출의 뼈대이고, 고객은 개인보다 기업·공공기관이 중심이다. 최근 성장 축은 서명에 그치지 않고 계약 작성·보관·분석까지 묶은 AI 계약관리 플랫폼 IAM이다.",
+        "lead": "12월 3일 장 마감 뒤 분기 실적과 연간 전망 상향을 내놓자 다음 날 주가가 12.37% 갭 상승했다. 가장 강한 근거는 AI 계약관리 플랫폼 IAM이 전체 반복매출의 17.4%까지 올라오고 GAAP 영업이익률이 10.4%에서 15.6%로 뛴 것이다. 가장 큰 걱정은 매출 성장률이 여전히 9% 수준이고, 시장 신호등이 33일째 빨간불인 구간에서 이미 피벗 85.9를 넘어 추격 자리가 됐다는 점이다. 갭이 난 날의 저가 86.21을 종가로 내주면 이 그림은 깨진다.",
+        "newsNarrative": "12월 3일 장 마감 뒤 2027 회계연도 3분기 실적이 나왔고 회사가 연간 전망을 함께 올렸다. 분기 매출은 8억 9,690만 달러로 1년 전보다 9.6% 늘었고, GAAP 영업이익률은 10.4%에서 15.6%로 올랐다. 다음 날인 12월 4일 주가는 12.37% 갭 상승해 거래량이 20일 평균의 3.5배로 터졌다. 다만 애널리스트들은 매출 성장이 아직 9% 수준이라며 중립 의견을 유지했다.",
+        "recentNews": [
+          {
+            "id": "n1",
+            "statement": "2027 회계연도 3분기 매출이 8억 9,690만 달러로 1년 전보다 9.6% 늘었고, 그중 약 1.0%포인트는 환율 덕이다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Docusign, Inc. Reports Third Quarter Fiscal 2027 Financial Results (EX-99.1)",
+                "publisher": "SEC EDGAR (Docusign 8-K)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1261333/000126133326000108/q327ex-991er.htm",
+                "date": "2026-12-03",
+                "quote": "Revenue was $896.9 million, a 9.6% year-over-year increase including a benefit of approximately 1.0% from the impact of foreign exchange rates.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "n2",
+            "statement": "AI 계약관리 플랫폼 IAM이 전체 반복매출에서 차지하는 비중이 석 달 만에 15.1%에서 17.4%로 올랐다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Docusign, Inc. Reports Third Quarter Fiscal 2027 Financial Results (EX-99.1)",
+                "publisher": "SEC EDGAR (Docusign 8-K)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1261333/000126133326000108/q327ex-991er.htm",
+                "date": "2026-12-03",
+                "quote": "Intelligent Agreement Management (\"IAM\") represented 17.4% of our total Annual Recurring Revenue (\"ARR\") as of October 31, 2026, compared to 15.1% of our total ARR as of July 31, 2026.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "n3",
+            "statement": "GAAP 영업이익률이 1년 전 10.4%에서 15.6%로 올라, 매출보다 이익이 훨씬 빠르게 늘었다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Docusign, Inc. Reports Third Quarter Fiscal 2027 Financial Results (EX-99.1)",
+                "publisher": "SEC EDGAR (Docusign 8-K)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1261333/000126133326000108/q327ex-991er.htm",
+                "date": "2026-12-03",
+                "quote": "GAAP operating margin was 15.6% compared to 10.4% in the same period last year. Non-GAAP operating margin was 33.4% compared to 31.4% in the same period last year.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "n4",
+            "statement": "근거 없음(출처에 없는 숫자라 제거됨)",
+            "evidence_level": "no_source",
+            "sources": [
+              {
+                "title": "Docusign, Inc. Reports Third Quarter Fiscal 2027 Financial Results (EX-99.1)",
+                "publisher": "SEC EDGAR (Docusign 8-K)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1261333/000126133326000108/q327ex-991er.htm",
+                "date": "2026-12-03",
+                "quote": "Revenue of $3,513 to $3,515 million (9% year-over-year midpoint change), Annual recurring revenue year-over-year growth rate of 9.00% to 9.25% (9.13% midpoint), Non-GAAP gross margin of 81.9% to 82.0%, and Non-GAAP operating margin of 31.9% to 32.1%.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ],
+            "statementOriginal": "회사가 2027 회계연도 연간 매출 전망을 35억 1,300만~35억 1,500만 달러로, 반복매출 성장률을 9.00~9.25%로 올려 잡았다.",
+            "stripped": true
+          },
+          {
+            "id": "n6",
+            "statement": "애널리스트는 IAM 확산을 인정하면서도 매출 성장이 9% 수준이라 중립 의견을 유지했다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "DocuSign's agreement management tools gain traction, but Yorkville Ives sticks with neutral stance",
+                "publisher": "Proactive (Yahoo Finance)",
+                "url": "https://finance.yahoo.com/markets/stocks/articles/docusign-agreement-management-tools-gain-194400202.html",
+                "date": "2026-12-04",
+                "quote": "forecast revenue growth is still around 9%, including an expected foreign exchange benefit of approximately one percentage point",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "financialsNarrative": "매출은 완만하게, 이익은 가파르게 늘고 있다. 분기 매출은 8억 9,690만 달러로 1년 전보다 9.6% 증가하는 데 그쳤지만, GAAP 영업이익률은 10.4%에서 15.6%로 올랐다. 희석 주당순이익은 0.40달러에서 0.57달러가 됐고, 주식 수가 2억 800만 주에서 1억 9,500만 주로 줄어든 자사주 매입도 여기에 보탬이 됐다. 회사는 연간 매출 전망을 35억 1,300만~35억 1,500만 달러로 올렸다.",
+        "financials": {
+          "revenueTrend": [
+            {
+              "id": "f1",
+              "statement": "분기 매출이 8억 9,690만 달러로 1년 전보다 9.6% 늘었고, 이 중 약 1.0%포인트는 환율 효과다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "Docusign, Inc. Reports Third Quarter Fiscal 2027 Financial Results (EX-99.1)",
+                  "publisher": "SEC EDGAR (Docusign 8-K)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1261333/000126133326000108/q327ex-991er.htm",
+                  "date": "2026-12-03",
+                  "quote": "Revenue was $896.9 million, a 9.6% year-over-year increase including a benefit of approximately 1.0% from the impact of foreign exchange rates.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "f2",
+              "statement": "근거 없음(출처에 없는 숫자라 제거됨)",
+              "evidence_level": "no_source",
+              "sources": [
+                {
+                  "title": "DocuSign's agreement management tools gain traction, but Yorkville Ives sticks with neutral stance",
+                  "publisher": "Proactive (Yahoo Finance)",
+                  "url": "https://finance.yahoo.com/markets/stocks/articles/docusign-agreement-management-tools-gain-194400202.html",
+                  "date": "2026-12-04",
+                  "quote": "forecast revenue growth is still around 9%, including an expected foreign exchange benefit of approximately one percentage point",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ],
+              "statementOriginal": "애널리스트는 매출 성장률이 환율 효과 약 1%포인트를 포함해 여전히 9% 안팎에 머문다고 봤다.",
+              "stripped": true
+            }
+          ],
+          "profitTrend": [
+            {
+              "id": "f3",
+              "statement": "GAAP 영업이익률이 10.4%에서 15.6%로, 조정 영업이익률이 31.4%에서 33.4%로 올랐다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "Docusign, Inc. Reports Third Quarter Fiscal 2027 Financial Results (EX-99.1)",
+                  "publisher": "SEC EDGAR (Docusign 8-K)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1261333/000126133326000108/q327ex-991er.htm",
+                  "date": "2026-12-03",
+                  "quote": "GAAP operating margin was 15.6% compared to 10.4% in the same period last year. Non-GAAP operating margin was 33.4% compared to 31.4% in the same period last year.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "f4",
+              "statement": "근거 없음(출처에 없는 숫자라 제거됨)",
+              "evidence_level": "no_source",
+              "sources": [
+                {
+                  "title": "Docusign, Inc. Reports Third Quarter Fiscal 2027 Financial Results (EX-99.1)",
+                  "publisher": "SEC EDGAR (Docusign 8-K)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1261333/000126133326000108/q327ex-991er.htm",
+                  "date": "2026-12-03",
+                  "quote": "GAAP net income per diluted share was $0.57 on 195 million shares outstanding compared to $0.40 on 208 million shares outstanding in the same period last year.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ],
+              "statementOriginal": "희석 주당순이익이 0.40달러에서 0.57달러로 늘었고, 같은 기간 주식 수는 2억 800만 주에서 1억 9,500만 주로 줄었다.",
+              "stripped": true
+            }
+          ],
+          "guidance": [
+            {
+              "id": "f5",
+              "statement": "근거 없음(출처에 없는 숫자라 제거됨)",
+              "evidence_level": "no_source",
+              "sources": [
+                {
+                  "title": "Docusign, Inc. Reports Third Quarter Fiscal 2027 Financial Results (EX-99.1)",
+                  "publisher": "SEC EDGAR (Docusign 8-K)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1261333/000126133326000108/q327ex-991er.htm",
+                  "date": "2026-12-03",
+                  "quote": "Revenue of $3,513 to $3,515 million (9% year-over-year midpoint change), Annual recurring revenue year-over-year growth rate of 9.00% to 9.25% (9.13% midpoint), Non-GAAP gross margin of 81.9% to 82.0%, and Non-GAAP operating margin of 31.9% to 32.1%.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ],
+              "statementOriginal": "회사는 연간 매출 35억 1,300만~35억 1,500만 달러, 반복매출 성장률 9.00~9.25%, 조정 영업이익률 31.9~32.1%를 제시했다.",
+              "stripped": true
+            },
+            {
+              "id": "f6",
+              "statement": "최고경영자는 반복매출 성장률·매출·영업이익률 세 가지 연간 전망을 모두 올린다고 밝혔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "Docusign, Inc. Reports Third Quarter Fiscal 2027 Financial Results (EX-99.1)",
+                  "publisher": "SEC EDGAR (Docusign 8-K)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1261333/000126133326000108/q327ex-991er.htm",
+                  "date": "2026-12-03",
+                  "quote": "We delivered a strong Q3 and we are raising our full year Fiscal 2027 guidance for ARR growth, revenue and operating margin,",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "estimateRevisions": {
+            "direction": "mixed",
+            "claims": []
+          }
+        },
+        "estimatesNarrative": "전망치는 1년 단위로는 올라가고 당장 다음 분기로는 조금 내려가는 엇갈린 모습이다. 올해(2027년 1월 결산) 주당순이익 추정은 4.68달러로 30일 전보다 1.2% 올랐고 상향한 애널리스트가 19명, 하향은 0명이다. 반면 당장 이번 분기 추정은 1.18달러로 30일 전보다 0.8% 내렸고 하향 9명이 상향 5명보다 많다. 최근 네 분기 모두 추정치를 6.0~9.7% 웃돌았는데, 매출 성장률이 9%에 머무는 점을 보면 이 서프라이즈는 매출보다 이익률 개선에서 나왔다고 보는 것이 자연스럽다.",
+        "newDrivers": [],
+        "nNarrative": "새로운 것은 AI 계약관리 플랫폼 IAM이다. 전자서명만 팔던 회사가 계약 작성·보관·분석까지 묶어 파는 쪽으로 제품을 바꿨다는 뜻이다. 매출 쪽 근거는 분명하다 — IAM이 전체 반복매출의 17.4%를 차지해 석 달 전 15.1%에서 2.3%포인트 늘었다. 이익 쪽에서는 같은 기간 회사 전체 GAAP 영업이익률이 10.4%에서 15.6%로 올랐는데, 이 개선분이 IAM 때문이라고 회사가 따로 밝히지는 않았다. 기대 성장률은 회사 가이던스 기준 2027 회계연도 반복매출 9.00~9.25%, 조정 영업이익률 31.9~32.1%다. 이 비중이 다음 분기에도 2%포인트 안팎씩 늘어 전체 매출 성장률을 한 자릿수에서 끌어올리는지가 확인돼야 한다.",
+        "nVerdict": "미충족",
+        "canslim": [
+          {
+            "item": "C 최근 분기 이익",
+            "status": "미충족",
+            "evidence": "SEC 최근 분기(2026-07-31) 순이익 전년비 23.4% · 매출 9.4% · 기준 +25% (순이익 기준, 주식 수 변동 미반영)"
+          },
+          {
+            "item": "A 연간 이익 성장",
+            "status": "충족",
+            "evidence": "SEC 분기 4개 순이익 전년비 23.4% · 8.5% · 8.2% · 34.1% 로 모두 플러스 — 최근 1년 성장. 3년 추세·ROE 는 확인 불가 (순이익 기준, 주식 수 변동 미반영)"
+          },
+          {
+            "item": "N 신제품·신서비스",
+            "status": "충족",
+            "evidence": "IAM 이 전체 반복매출의 17.4% — 석 달 전 15.1% 에서 상승, 매출 영향 근거 확인"
+          },
+          {
+            "item": "S 수급",
+            "status": "충족",
+            "evidence": "최근 5일 거래량 1.8배(20일 평균 대비) · 오늘 거래대금 3.88배(상승일) · 상장주식 187M주 · 유통주식은 확인 불가"
+          },
+          {
+            "item": "L 주도주",
+            "status": "충족",
+            "evidence": "상대강도 상위 1개월 15.19% · 3개월 3.11% · 6개월 0.86% · 기준 상위 20%"
+          },
+          {
+            "item": "I 기관 보유",
+            "status": "확인 불가",
+            "evidence": "기관 보유 자료를 받지 않는다"
+          },
+          {
+            "item": "M 시장 방향",
+            "status": "미충족",
+            "evidence": "한별 판정 빨강 — 10일선이 20일선 아래 33일째 · 마진부채 +22.4% 정상 범위"
+          }
+        ],
+        "risks": [
+          {
+            "id": "r1",
+            "statement": "근거 없음(출처에 없는 숫자라 제거됨)",
+            "evidence_level": "no_source",
+            "sources": [
+              {
+                "title": "DocuSign's agreement management tools gain traction, but Yorkville Ives sticks with neutral stance",
+                "publisher": "Proactive (Yahoo Finance)",
+                "url": "https://finance.yahoo.com/markets/stocks/articles/docusign-agreement-management-tools-gain-194400202.html",
+                "date": "2026-12-04",
+                "quote": "forecast revenue growth is still around 9%, including an expected foreign exchange benefit of approximately one percentage point",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ],
+            "statementOriginal": "매출 성장률이 환율 효과 약 1%포인트를 포함해 9% 수준에 머물러, 증권사가 투자의견을 올리지 않고 중립을 유지했다.",
+            "stripped": true
+          },
+          {
+            "id": "r2",
+            "statement": "회사가 제시한 연간 매출 전망의 증가율도 9% 수준이라, 이번 분기 이익 급증이 성장률 자체를 끌어올린 것은 아니다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Docusign, Inc. Reports Third Quarter Fiscal 2027 Financial Results (EX-99.1)",
+                "publisher": "SEC EDGAR (Docusign 8-K)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1261333/000126133326000108/q327ex-991er.htm",
+                "date": "2026-12-03",
+                "quote": "Revenue of $3,513 to $3,515 million (9% year-over-year midpoint change), Annual recurring revenue year-over-year growth rate of 9.00% to 9.25% (9.13% midpoint), Non-GAAP gross margin of 81.9% to 82.0%, and Non-GAAP operating margin of 31.9% to 32.1%.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "structuralRisks": [
+          "새 플랫폼 IAM이 아직 반복매출의 5분의 1 미만이라 기존 전자서명 구독에 매출 대부분을 의존한다.",
+          "매출 성장률이 한 자릿수로 고착돼 있어 이익률 개선이 멈추면 성장 근거가 약해진다.",
+          "해외 매출 비중 탓에 환율이 성장률을 1%포인트 안팎 흔든다."
+        ],
+        "chartCheck": [
+          {
+            "item": "선행 상승",
+            "status": "충족",
+            "evidence": "선행 상승 68% · 기준 30%↑"
+          },
+          {
+            "item": "횡보 길이",
+            "status": "충족",
+            "evidence": "베이스 6.2주(31봉) · 기준 2~8주"
+          },
+          {
+            "item": "저점 높아짐",
+            "status": "미충족",
+            "evidence": "저점 상승 0회 · 진폭 1.33배(1 미만이면 좁아짐)"
+          },
+          {
+            "item": "깊이",
+            "status": "충족",
+            "evidence": "베이스 깊이 13.7% · ADR 4.17%의 3.3배 · 선행 상승의 절반인 34%보다 얕다"
+          },
+          {
+            "item": "이평선 위",
+            "status": "충족",
+            "evidence": "종가 88.28 · 20일선 78.79 · 50일선 76.95"
+          },
+          {
+            "item": "거래량 마름",
+            "status": "미충족",
+            "evidence": "최근 5일 거래량 = 20일 평균의 1.8배 · 기준 0.7 이하"
+          },
+          {
+            "item": "돌파 거래량",
+            "status": "충족",
+            "evidence": "2026-12-04 돌파봉 거래량 = 20일 평균의 3.93배 · 기준 2배"
+          },
+          {
+            "item": "피벗 거리",
+            "status": "미충족",
+            "evidence": "이미 2026-12-04 피벗 85.9 돌파 — 추격 구간"
+          },
+          {
+            "item": "손절 폭",
+            "status": "충족",
+            "evidence": "예비 손절 폭 3.55% · ADR 4.17%"
+          },
+          {
+            "item": "10일선 이격",
+            "status": "미충족",
+            "evidence": "10일선 위 2.4 ADR · 기준 2 ADR 이하"
+          },
+          {
+            "item": "시장",
+            "status": "미충족",
+            "evidence": "한별 판정 빨강 — 10일선이 20일선 아래 33일째"
+          }
+        ],
+        "chartObservation": {
+          "base": "횡보 구간은 31봉, 약 6.2주로 기준 2~8주 안에 든다. 다만 저점이 높아진 횟수가 0회이고 진폭은 1.33배로 오히려 넓어졌다. 베이스 깊이는 13.7%로 선행 상승 68%의 절반인 34%보다 얕다.",
+          "volume": "횡보 중 거래량이 마르지 않았다 — 최근 5일 거래량이 20일 평균의 1.8배다. 12월 3일 722만 주로 먼저 늘었고, 12월 4일에는 1,008만 주로 20일 평균의 3.5배가 실렸다. 돌파봉 기준으로는 20일 평균의 3.93배다.",
+          "position": "현재가 88.28은 피벗 85.9보다 2.77% 위, ADR로는 0.66배 위에 있다. 예비 손절 82.85까지 거리는 3.55%로 ADR 4.17%보다 좁다. 10일선 기준으로는 2.4 ADR 위에 떠 있다.",
+          "maStack": "종가 88.28이 20일선 78.79, 50일선 76.95, 150일선 61.79를 모두 위에 두고 있다. 다만 20일선 기울기는 -0.79%이고, 갭이 나기 전까지 종가는 10일선 아래 0.46 ADR에 있었다.",
+          "note": "그림과 숫자가 일치한다 — 11월 내내 80 안팎의 횡보 구간과 12월 4일의 긴 양봉·큰 거래량 막대가 한눈에 보인다."
+        },
+        "entryChecklist": [
+          "시장 신호등이 빨간불을 벗어나는지 — 10일선이 20일선 아래로 내려간 지 33일째(2026-10-19부터)다",
+          "갭이 난 12월 4일의 저가 86.21을 종가로 지키는지",
+          "피벗 85.9 위에서 2주 이상 새 횡보가 만들어지고 최근 5일 거래량이 20일 평균의 0.7배 아래로 마르는지",
+          "10일선 이격이 현재 2.4 ADR에서 2 ADR 이하로 줄어드는지",
+          "다음 실적에서 IAM의 반복매출 비중이 17.4%에서 더 올라가는지"
+        ],
+        "earningsRisk": "확정된 실적 발표 일정 없음(달력 기준). 야후 전망치 자료는 다음 발표를 2027년 3월 16일로 추정하고 있어, 직전 발표에 따른 12.37% 갭의 되돌림 여부가 당장의 변수다.",
+        "confidence": "medium",
+        "factcheck": {
+          "verdict": "partial",
+          "removed": [
+            "d1",
+            "n5"
+          ],
+          "reasons": [
+            "d1: '처음' 수치라는 주장의 근거 부재 — quote에는 17.4%와 15.1%만 있고, 과거 공시와의 비교 없음",
+            "n5: '직접 원인으로 지목됐다'는 인과관계 주장의 근거 부족 — RTTNews quote는 제목일 뿐 본문 내용 없음"
+          ]
+        },
+        "consensus": {
+          "saleCy": 8.86,
+          "saleNy": 8,
+          "epsCy": 20.34,
+          "epsNy": 12.88,
+          "cyTrend": 0,
+          "nyTrend": 0.12
+        },
+        "researchedOn": "2026-12-05",
+        "session": "2026-12-04",
+        "carried": false,
+        "source": "ondemand"
+      }
+    },
+    {
       "ticker": "REGN",
       "nameKo": "리제네론 파머슈티컬스",
       "sector": "Healthcare",
@@ -13674,5 +14872,5 @@ window.ONDEMAND_DATA = {
       }
     }
   ],
-  "updated": "2026-11-06T07:52:44.938Z"
+  "updated": "2026-12-05T07:54:45.071Z"
 };
