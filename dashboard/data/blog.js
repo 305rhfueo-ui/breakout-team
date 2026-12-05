@@ -19,11 +19,11 @@ window.BLOG_DATA = {
             "3-3",
             "3-4"
           ],
-          "breakVol": 3.93
+          "breakVol": 3.94
         }
       ]
     },
     "list": []
   },
-  "updated": "2026-12-04T22:55:38.444Z"
+  "updated": "2026-12-05T22:14:02.907Z"
 };
