@@ -1,5 +1,5 @@
 window.CHIEF_DATA = {
-  "generated": "2026-12-05",
+  "generated": "2026-12-06",
   "market": {
     "verdict": "red",
     "ko": "🔴 10일선이 20일선 아래 33일째(2026-10-19부터) — 새로 사지 않고, 들고 있는 것도 정리 검토",
@@ -20,7 +20,7 @@ window.CHIEF_DATA = {
       "reentryBlocked": 3
     },
     "breakouts": 18,
-    "epCandidates": 12,
+    "epCandidates": 15,
     "chartCheck": 15,
     "chartCheckShown": 10,
     "plans": {
@@ -30,9 +30,9 @@ window.CHIEF_DATA = {
       "A": 0,
       "B": 0,
       "blocked": 17,
-      "post": 20,
-      "far": 15,
-      "noBase": 17,
+      "post": 21,
+      "far": 13,
+      "noBase": 18,
       "noBars": 1
     }
   },
@@ -205,7 +205,7 @@ window.CHIEF_DATA = {
       "score": 5,
       "source": "T3",
       "reasons": [
-        "최근 2주 가격 흔들림이 그 전 2주의 0.74배로 줄었다",
+        "최근 2주 가격 흔들림이 그 전 2주의 0.75배로 줄었다",
         "넘어야 할 선 $121.85 바로 아래(-1.44%)",
         "1년 최고가의 97.9% 자리"
       ],
@@ -450,6 +450,7 @@ window.CHIEF_DATA = {
       ]
     },
     "reusedFrom": null,
-    "reuseAll": null
+    "reuseAll": null,
+    "carried": true
   }
 };

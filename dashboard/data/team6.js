@@ -1,5 +1,5 @@
 window.TEAM6_DATA = {
-  "generated": "2026-12-05",
+  "generated": "2026-12-06",
   "sessionDate": "2026-12-04",
   "rulesVersion": "0.3",
   "regime": "red",
@@ -21,15 +21,15 @@ window.TEAM6_DATA = {
       "price": 371.25,
       "pivot": 379.76,
       "pivotDate": "2026-11-16",
-      "stop": 368.62,
-      "riskPerSharePct": 2.93,
+      "stop": 368.6,
+      "riskPerSharePct": 2.94,
       "weightPct": 17,
       "weightCapped": false,
       "distToPivotPct": -2.24,
       "distToPivotAdr": -0.75,
       "extensionAdr": 0.92,
       "chase": false,
-      "adrPct": 3,
+      "adrPct": 3.01,
       "ma10": 361.02,
       "dollarVol20M": 384.7,
       "liquid": true,
@@ -355,7 +355,7 @@ window.TEAM6_DATA = {
       "pivot": 156.56,
       "pivotDate": "2026-11-27",
       "stop": 147.71,
-      "riskPerSharePct": 5.65,
+      "riskPerSharePct": 5.66,
       "weightPct": 8.8,
       "weightCapped": false,
       "distToPivotPct": -4,
@@ -411,12 +411,12 @@ window.TEAM6_DATA = {
       "price": 363.49,
       "pivot": 379.63,
       "pivotDate": "2026-10-29",
-      "stop": 364.41,
+      "stop": 364.4,
       "riskPerSharePct": 4.01,
       "weightPct": 12.5,
       "weightCapped": false,
       "distToPivotPct": -4.25,
-      "distToPivotAdr": -1.02,
+      "distToPivotAdr": -1.01,
       "extensionAdr": 1.31,
       "chase": false,
       "adrPct": 4.19,
@@ -994,9 +994,9 @@ window.TEAM6_DATA = {
       "weightCapped": false,
       "distToPivotPct": 2.51,
       "distToPivotAdr": 0.37,
-      "extensionAdr": 1.72,
+      "extensionAdr": 1.7,
       "chase": false,
-      "adrPct": 6.78,
+      "adrPct": 6.87,
       "ma10": 149.52,
       "dollarVol20M": 22.1,
       "liquid": true,
@@ -1052,7 +1052,7 @@ window.TEAM6_DATA = {
       "chase": false,
       "adrPct": 4.17,
       "ma10": 79.44,
-      "dollarVol20M": 229.8,
+      "dollarVol20M": 230,
       "liquid": true,
       "reasons": [
         "선행 상승 +68%",
@@ -1084,7 +1084,7 @@ window.TEAM6_DATA = {
       },
       "catalyst": {
         "category": 1,
-        "researchedOn": "2026-12-04"
+        "researchedOn": "2026-12-05"
       },
       "earnings": null,
       "breakDate": "2026-12-04",
@@ -1166,7 +1166,7 @@ window.TEAM6_DATA = {
       "chase": false,
       "adrPct": 6.51,
       "ma10": 250.9,
-      "dollarVol20M": 935.1,
+      "dollarVol20M": 935.6,
       "liquid": true,
       "reasons": [
         "선행 상승 +88%",
@@ -1223,7 +1223,7 @@ window.TEAM6_DATA = {
       "chase": false,
       "adrPct": 7.68,
       "ma10": 115.96,
-      "dollarVol20M": 394.9,
+      "dollarVol20M": 395,
       "liquid": true,
       "reasons": [
         "✗ 선행 상승 +28%",
@@ -1256,7 +1256,7 @@ window.TEAM6_DATA = {
       },
       "catalyst": {
         "category": 1,
-        "researchedOn": "2026-12-04"
+        "researchedOn": "2026-12-05"
       },
       "earnings": null,
       "breakDate": "2026-12-03",
@@ -1281,9 +1281,9 @@ window.TEAM6_DATA = {
       "distToPivotAdr": 0.86,
       "extensionAdr": 2.57,
       "chase": false,
-      "adrPct": 6.63,
+      "adrPct": 6.64,
       "ma10": 318.54,
-      "dollarVol20M": 1426.5,
+      "dollarVol20M": 1426.8,
       "liquid": true,
       "reasons": [
         "선행 상승 +45%",
@@ -1369,7 +1369,7 @@ window.TEAM6_DATA = {
       },
       "catalyst": {
         "category": 1,
-        "researchedOn": "2026-12-04"
+        "researchedOn": "2026-12-05"
       },
       "earnings": null,
       "breakDate": "2026-12-03",
@@ -1396,7 +1396,7 @@ window.TEAM6_DATA = {
       "chase": false,
       "adrPct": 5.66,
       "ma10": 390.73,
-      "dollarVol20M": 3293.1,
+      "dollarVol20M": 3293.3,
       "liquid": true,
       "reasons": [
         "선행 상승 +37%",
@@ -1432,6 +1432,63 @@ window.TEAM6_DATA = {
       "barsSinceBreak": 1
     },
     {
+      "ticker": "BAH",
+      "name": null,
+      "sector": "Industrials",
+      "industry": "Consulting Services",
+      "grade": "B",
+      "state": "post",
+      "asOf": "2026-12-04",
+      "price": 102.49,
+      "pivot": 91.34,
+      "pivotDate": "2026-11-05",
+      "stop": 88.46,
+      "riskPerSharePct": 3.15,
+      "weightPct": 15.9,
+      "weightCapped": false,
+      "distToPivotPct": 12.21,
+      "distToPivotAdr": 3.37,
+      "extensionAdr": 3.7,
+      "chase": true,
+      "adrPct": 3.62,
+      "ma10": 88.75,
+      "dollarVol20M": 171.1,
+      "liquid": true,
+      "reasons": [
+        "선행 상승 +37%",
+        "베이스 4.6주",
+        "깊이 11.7%",
+        "✗ 저점 상승 0회",
+        "진폭 0.86배 · 10일 종가폭 2.7 ADR",
+        "10일선 +0.9 ADR · 20일선 +0.7 ADR",
+        "20일선 기울기 +0.46%"
+      ],
+      "fails": [
+        "higherLows"
+      ],
+      "metrics": {
+        "baseBars": 23,
+        "baseWeeks": 4.6,
+        "depthPct": 11.7,
+        "priorMovePct": 37.4,
+        "higherLows": 0,
+        "contraction": 0.86,
+        "closeRange10Adr": 2.7,
+        "surf10": 0.94,
+        "surf20": 0.67,
+        "slope20": 0.46,
+        "baseLow": 80.68,
+        "lastSwingLow": 80.68
+      },
+      "catalyst": {
+        "category": 5,
+        "researchedOn": "2026-12-05"
+      },
+      "earnings": null,
+      "breakDate": "2026-12-03",
+      "barsSinceBreak": 1
+    },
+    {
       "ticker": "MGRT",
       "name": "메가 포춘",
       "sector": "Technology",
@@ -1447,10 +1504,10 @@ window.TEAM6_DATA = {
       "weightPct": 11.8,
       "weightCapped": false,
       "distToPivotPct": -14.78,
-      "distToPivotAdr": -2.66,
-      "extensionAdr": -1.31,
+      "distToPivotAdr": -2.64,
+      "extensionAdr": -1.3,
       "chase": false,
-      "adrPct": 5.56,
+      "adrPct": 5.59,
       "ma10": 142.49,
       "dollarVol20M": 0.6,
       "liquid": false,
@@ -1560,7 +1617,7 @@ window.TEAM6_DATA = {
       "distToPivotAdr": 1.55,
       "extensionAdr": 1.96,
       "chase": false,
-      "adrPct": 5.38,
+      "adrPct": 5.4,
       "ma10": 677.87,
       "dollarVol20M": 62,
       "liquid": true,
@@ -1616,7 +1673,7 @@ window.TEAM6_DATA = {
       "chase": false,
       "adrPct": 5.8,
       "ma10": 227.76,
-      "dollarVol20M": 1252.5,
+      "dollarVol20M": 1252.6,
       "liquid": true,
       "reasons": [
         "✗ 선행 상승 +29%",
@@ -1721,10 +1778,10 @@ window.TEAM6_DATA = {
       "weightPct": 8.7,
       "weightCapped": false,
       "distToPivotPct": 171.94,
-      "distToPivotAdr": 13.59,
-      "extensionAdr": 2.76,
+      "distToPivotAdr": 13.5,
+      "extensionAdr": 2.74,
       "chase": false,
-      "adrPct": 12.66,
+      "adrPct": 12.74,
       "ma10": 140.78,
       "dollarVol20M": 41.1,
       "liquid": true,
@@ -1991,7 +2048,7 @@ window.TEAM6_DATA = {
       "chase": false,
       "adrPct": 3.85,
       "ma10": 259.1,
-      "dollarVol20M": 209.8,
+      "dollarVol20M": 210,
       "liquid": true,
       "reasons": [
         "선행 상승 +74%",
@@ -2078,7 +2135,7 @@ window.TEAM6_DATA = {
       "barsSinceBreak": 8
     }
   ],
-  "postTotal": 20,
+  "postTotal": 21,
   "counts": {
     "evaluated": 70,
     "near": 17,
@@ -2086,9 +2143,9 @@ window.TEAM6_DATA = {
     "A": 0,
     "B": 0,
     "blocked": 17,
-    "post": 20,
-    "far": 15,
-    "noBase": 17,
+    "post": 21,
+    "far": 13,
+    "noBase": 18,
     "noBars": 1
   },
   "noBars": [
@@ -2212,15 +2269,5 @@ window.TEAM6_DATA = {
     "watch": 0,
     "checked": 0,
     "errors": []
-  },
-  "deep_coverage": {
-    "done": 0,
-    "total": 0,
-    "cap": 14,
-    "pending": 0,
-    "failed": 0,
-    "carried": 0,
-    "ineligible": 0,
-    "note": "전 종목(0) 조사 완료"
   }
 };
