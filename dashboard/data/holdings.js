@@ -1,5 +1,5 @@
 window.HOLDINGS_DATA = {
-  "updated": "2026-12-06T13:00:11.960Z",
+  "updated": "2026-12-06T22:10:05.785Z",
   "source": "trades.json",
   "sourceUrl": "https://305rhfueo-ui.github.io/trading-journal/",
   "holdings": [
@@ -15,7 +15,7 @@ window.HOLDINGS_DATA = {
           "publisher": "The Motley Fool",
           "ko": "팔란티어, 관망 투자자가 진입 조건을 따져본다",
           "tone": "neutral",
-          "isNew": true,
+          "isNew": false,
           "headline": "팔란티어, 관망 투자자가 진입 조건을 따져본다",
           "easy": "기사 본문은 없고 제목과 요약만 확인했다. 요약에 따르면 팔란티어의 3분기 미국 상업 부문 매출이 전년 대비 148% 늘었다. 필자는 지금은 관망 중이며 어떤 조건이 충족되면 진입할지 다루는 글로 보이나, 구체적 조건은 기사에 안 나왔다.",
           "whyMatters": "보유 중이라면 미국 상업 부문의 높은 성장세가 확인된 점은 참고할 만하다. 다만 필자의 관망 입장 이유는 본문을 못 읽어 알 수 없다.",
