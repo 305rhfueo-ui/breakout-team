@@ -1,0 +1,334 @@
+{
+  "date": "2026-12-07",
+  "count": 29,
+  "tickers": [
+    "MRNA",
+    "KOD",
+    "SLGL",
+    "ATEX",
+    "FROG",
+    "NET",
+    "ZS",
+    "QLYS",
+    "SN",
+    "PRAX",
+    "ANF",
+    "PANW",
+    "KYMR",
+    "UI",
+    "DOCU",
+    "LSCC",
+    "RNG",
+    "OKTA",
+    "FTNT",
+    "WING",
+    "ELF",
+    "CRL",
+    "TXG",
+    "SEI",
+    "GRAL",
+    "TMDX",
+    "MGRT",
+    "PVH",
+    "LB"
+  ],
+  "criteria": {
+    "topPct": 2,
+    "adrMin": 4,
+    "requireMa150": true
+  },
+  "themes": [
+    {
+      "key": "Industry:Software - Infrastructure",
+      "level": "Industry",
+      "name": "Software - Infrastructure",
+      "count": 6,
+      "sharePct": 20.7,
+      "tickers": [
+        "NET",
+        "ZS",
+        "QLYS",
+        "PANW",
+        "OKTA",
+        "FTNT"
+      ],
+      "concentration": "high",
+      "periods": {
+        "m1": 4,
+        "m3": 2,
+        "m6": 3
+      }
+    },
+    {
+      "key": "Industry:Biotechnology",
+      "level": "Industry",
+      "name": "Biotechnology",
+      "count": 5,
+      "sharePct": 17.2,
+      "tickers": [
+        "MRNA",
+        "KOD",
+        "SLGL",
+        "PRAX",
+        "KYMR"
+      ],
+      "concentration": "mid",
+      "periods": {
+        "m1": 3,
+        "m3": 4,
+        "m6": 4
+      }
+    },
+    {
+      "key": "Industry:Software - Application",
+      "level": "Industry",
+      "name": "Software - Application",
+      "count": 3,
+      "sharePct": 10.3,
+      "tickers": [
+        "FROG",
+        "DOCU",
+        "RNG"
+      ],
+      "concentration": "mid",
+      "periods": {
+        "m1": 1,
+        "m3": 0,
+        "m6": 2
+      }
+    },
+    {
+      "key": "Industry:Diagnostics & Research",
+      "level": "Industry",
+      "name": "Diagnostics & Research",
+      "count": 2,
+      "sharePct": 6.9,
+      "tickers": [
+        "CRL",
+        "GRAL"
+      ],
+      "concentration": "low",
+      "periods": {
+        "m1": 0,
+        "m3": 1,
+        "m6": 2
+      }
+    },
+    {
+      "key": "Industry:Medical Devices",
+      "level": "Industry",
+      "name": "Medical Devices",
+      "count": 2,
+      "sharePct": 6.9,
+      "tickers": [
+        "TXG",
+        "TMDX"
+      ],
+      "concentration": "low",
+      "periods": {
+        "m1": 1,
+        "m3": 0,
+        "m6": 1
+      }
+    },
+    {
+      "key": "Industry:Oil & Gas Equipment & Services",
+      "level": "Industry",
+      "name": "Oil & Gas Equipment & Services",
+      "count": 2,
+      "sharePct": 6.9,
+      "tickers": [
+        "SEI",
+        "LB"
+      ],
+      "concentration": "low",
+      "periods": {
+        "m1": 2,
+        "m3": 0,
+        "m6": 0
+      }
+    }
+  ],
+  "byPeriod": {
+    "m1": [
+      "SLGL",
+      "ATEX",
+      "FROG",
+      "NET",
+      "ZS",
+      "PRAX",
+      "PANW",
+      "KYMR",
+      "UI",
+      "LSCC",
+      "FTNT",
+      "SEI",
+      "TMDX",
+      "LB"
+    ],
+    "m3": [
+      "MRNA",
+      "KOD",
+      "SLGL",
+      "ZS",
+      "QLYS",
+      "SN",
+      "KYMR",
+      "UI",
+      "WING",
+      "GRAL",
+      "PVH"
+    ],
+    "m6": [
+      "MRNA",
+      "KOD",
+      "SLGL",
+      "ZS",
+      "QLYS",
+      "SN",
+      "ANF",
+      "KYMR",
+      "DOCU",
+      "RNG",
+      "OKTA",
+      "ELF",
+      "CRL",
+      "TXG",
+      "GRAL",
+      "MGRT"
+    ]
+  },
+  "cross": {
+    "persistent": [
+      "SLGL",
+      "ZS",
+      "KYMR"
+    ],
+    "newEntrants": [
+      "ATEX",
+      "FROG",
+      "NET",
+      "PRAX",
+      "PANW",
+      "LSCC",
+      "FTNT",
+      "SEI",
+      "TMDX",
+      "LB"
+    ],
+    "midTerm": [
+      "MRNA",
+      "KOD",
+      "QLYS",
+      "SN",
+      "WING",
+      "GRAL",
+      "PVH"
+    ],
+    "fading": [
+      "ANF",
+      "DOCU",
+      "RNG",
+      "OKTA",
+      "ELF",
+      "CRL",
+      "TXG",
+      "MGRT"
+    ]
+  },
+  "lists": {
+    "dollar": [
+      "FTNT",
+      "AKAM",
+      "DOCU",
+      "ULTA",
+      "VSXY",
+      "TTAN",
+      "ALG",
+      "ATEX",
+      "INSP",
+      "BH.A",
+      "AGL",
+      "BH",
+      "RHLD",
+      "CMPR"
+    ],
+    "m1": [
+      "SLGL",
+      "ATEX",
+      "FROG",
+      "NET",
+      "INSM",
+      "MOD",
+      "NFEGP",
+      "PRAX",
+      "PANW",
+      "UI",
+      "LSCC",
+      "ZS",
+      "FTNT",
+      "CECO",
+      "AAON",
+      "COHR",
+      "SEI",
+      "TMDX",
+      "AKAM",
+      "LB",
+      "POWL",
+      "KYMR"
+    ],
+    "m3": [
+      "KOD",
+      "SLGL",
+      "MRNA",
+      "ZS",
+      "SN",
+      "GKOS",
+      "PTC",
+      "QLYS",
+      "CROX",
+      "KYMR",
+      "ACN",
+      "EPAM",
+      "CRAI",
+      "WING",
+      "KNSA",
+      "IDXX",
+      "FCN",
+      "UI",
+      "PVH",
+      "EXPO",
+      "BIIB",
+      "GRAL"
+    ],
+    "m6": [
+      "MRNA",
+      "KOD",
+      "SLGL",
+      "ZS",
+      "QLYS",
+      "KNSA",
+      "GKOS",
+      "ANF",
+      "KYMR",
+      "DOCU",
+      "SN",
+      "RNG",
+      "OKTA",
+      "ELF",
+      "CRL",
+      "PAYC",
+      "TXG",
+      "GRAL",
+      "MGRT",
+      "ECO",
+      "MANH",
+      "EPAM"
+    ],
+    "all": [
+      "SLGL",
+      "ZS",
+      "KYMR"
+    ]
+  }
+}

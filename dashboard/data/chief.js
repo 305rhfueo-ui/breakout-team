@@ -1,5 +1,5 @@
 window.CHIEF_DATA = {
-  "generated": "2026-12-06",
+  "generated": "2026-12-07",
   "market": {
     "verdict": "red",
     "ko": "🔴 10일선이 20일선 아래 33일째(2026-10-19부터) — 새로 사지 않고, 들고 있는 것도 정리 검토",

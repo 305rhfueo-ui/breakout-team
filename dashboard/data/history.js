@@ -1,6 +1,28 @@
 window.HISTORY_DATA = {
   "runs": [
     {
+      "date": "2026-12-07",
+      "qqq": "red",
+      "finraYoY": 22.4,
+      "picks": 29,
+      "breakouts": 18,
+      "chartCheck": 15,
+      "plansWatch": 0,
+      "droppedToday": 0,
+      "reentryBlocked": 3,
+      "barsNotice": null,
+      "crossCounts": {
+        "persistent": 3,
+        "newEntrants": 10,
+        "midTerm": 7,
+        "fading": 8,
+        "other": 1,
+        "total": 29
+      },
+      "siteCondition": "BAD",
+      "theme": "Software - Infrastructure 6종목(20.7%) · Biotechnology 5종목(17.2%) · Software - Application 3종목(10.3%)"
+    },
+    {
       "date": "2026-12-06",
       "qqq": "red",
       "finraYoY": 22.4,

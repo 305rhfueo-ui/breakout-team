@@ -1,5 +1,5 @@
 window.TEAM4_DATA = {
-  "generated": "2026-12-06",
+  "generated": "2026-12-07",
   "filter": {
     "volXMin": 2,
     "volSurgeWkMin": 2,
@@ -13,7 +13,7 @@ window.TEAM4_DATA = {
       "sector": "Technology",
       "industry": "Software - Application",
       "price": 88.27999877929688,
-      "marketCap": "14.34B",
+      "marketCap": "16.50B",
       "volx": 3.88,
       "volSurgeWk": 3.01,
       "aboveMa150": true,
@@ -22,12 +22,12 @@ window.TEAM4_DATA = {
       "high52": 94.58,
       "adr": 4.17,
       "targetStatus": false,
-      "saleCy": 8.86,
-      "saleNy": 8,
-      "epsCy": 20.34,
-      "epsNy": 12.88,
-      "cyTrend": 0,
-      "nyTrend": 0.12,
+      "saleCy": 9.15,
+      "saleNy": 8.16,
+      "epsCy": 22.06,
+      "epsNy": 10.86,
+      "cyTrend": 1.43,
+      "nyTrend": -0.27,
       "newHigh52": false,
       "bbCenterBrk5d": true,
       "fs": {
@@ -290,7 +290,50 @@ window.TEAM4_DATA = {
         "researchedOn": "2026-12-05",
         "carried": true
       },
-      "yahooNews": []
+      "yahooNews": [
+        {
+          "title": "Unveiling December 2026s Premier AI Infrastructure Stocks",
+          "url": "https://finance.yahoo.com/technology/ai/articles/unveiling-december-2026s-premier-ai-151432984.html",
+          "date": "2026-12-04",
+          "publisher": "Simply Wall St.",
+          "via": "Yahoo"
+        },
+        {
+          "title": "Lattice Semiconductor Insider Sold Shares Worth $511,546, According to a Recent SEC Filing",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/lattice-semiconductor-insider-sold-shares-190257919.html",
+          "date": "2026-12-03",
+          "publisher": "MT Newswires",
+          "via": "Yahoo"
+        },
+        {
+          "title": "Why Lattice Semiconductor Could Cash In on a Security Overhaul of AI Data Centers",
+          "url": "https://finance.yahoo.com/m/45590c57-635c-39db-ba0d-093da59bfa2f/why-lattice-semiconductor.html",
+          "date": "2026-12-03",
+          "publisher": "Barrons.com",
+          "via": "Yahoo"
+        },
+        {
+          "title": "Lattice Semiconductor (LSCC) Just Overtook the 200-Day Moving Average",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/lattice-semiconductor-lscc-just-overtook-133002960.html",
+          "date": "2026-12-02",
+          "publisher": "Zacks",
+          "via": "Yahoo"
+        },
+        {
+          "title": "Lattice Semiconductor Stock After Earnings Beat And AMI Deal",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/lattice-semiconductor-stock-earnings-beat-031222424.html",
+          "date": "2026-12-02",
+          "publisher": "Simply Wall St.",
+          "via": "Yahoo"
+        },
+        {
+          "title": "Lattice Semiconductor (LSCC) Recently Broke Out Above the 20-Day Moving Average",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/lattice-semiconductor-lscc-recently-broke-133502995.html",
+          "date": "2026-12-01",
+          "publisher": "Zacks",
+          "via": "Yahoo"
+        }
+      ]
     },
     {
       "ticker": "SAIC",
@@ -469,7 +512,7 @@ window.TEAM4_DATA = {
       "nameKo": "사이언스 애플리케이션 인터내셔널",
       "nameEn": "SCIENCE APPLICATION INTL CORP",
       "detail": {
-        "fetchedAt": "2026-12-06",
+        "fetchedAt": "2026-12-07",
         "nameKo": "사이언스 애플리케이션 인터내셔널",
         "nameEn": "SCIENCE APPLICATION INTL CORP",
         "financials": {
@@ -659,19 +702,19 @@ window.TEAM4_DATA = {
       },
       "kis": {
         "ticker": "SAIC",
-        "fetchedAt": "2026-12-05",
+        "fetchedAt": "2026-12-07",
         "source": "한국투자증권 Open API",
-        "per": 20.09,
-        "pbr": 5.03,
+        "per": 19.82,
+        "pbr": 4.96,
         "eps": 8.56,
         "bps": 34.19,
         "shares": 41897600,
-        "marketCapM": 7206,
+        "marketCapM": 7109,
         "high52": 176.57,
         "high52Date": "2026-12-03",
         "low52": 80.2726,
         "low52Date": "2026-02-11",
-        "last": 172,
+        "last": 169.67,
         "prevClose": 169.18,
         "nameKo": "사이언스 애플리케이션 인터내셔널",
         "nameEn": "SCIENCE APPLICATION INTL CORP",
@@ -691,71 +734,71 @@ window.TEAM4_DATA = {
       "estimates": {
         "ticker": "SAIC",
         "url": "https://finance.yahoo.com/quote/SAIC/analysis/",
-        "fetchedAt": "2026-12-05",
+        "fetchedAt": "2026-12-07",
         "source": "Yahoo Finance",
         "periods": [
           {
             "period": "0q",
             "endDate": "2027-01-31",
-            "eps": 2.3,
+            "eps": 2.31,
             "epsLow": 2.16,
             "epsHigh": 2.5,
             "epsYearAgo": 2.62,
             "epsAnalysts": 8,
-            "epsGrowth": -12.3,
+            "epsGrowth": -11.8,
             "epsCur": "USD",
-            "rev": 1686775000,
+            "rev": 1684025000,
             "revAnalysts": 8,
             "revYearAgo": 1750000000,
-            "revGrowth": -3.6,
+            "revGrowth": -3.8,
             "revCur": "USD"
           },
           {
             "period": "+1q",
             "endDate": "2027-04-30",
-            "eps": 2.75,
+            "eps": 2.74,
             "epsLow": 2.57,
             "epsHigh": 2.87,
             "epsYearAgo": 3.23,
-            "epsAnalysts": 3,
-            "epsGrowth": -14.9,
+            "epsAnalysts": 4,
+            "epsGrowth": -15.3,
             "epsCur": "USD",
-            "rev": 1898763330,
-            "revAnalysts": 3,
+            "rev": 1897322500,
+            "revAnalysts": 4,
             "revYearAgo": 1906000000,
-            "revGrowth": -0.4,
+            "revGrowth": -0.5,
             "revCur": "USD"
           },
           {
             "period": "0y",
             "endDate": "2027-01-31",
-            "eps": 11.35,
+            "eps": 11.44,
             "epsLow": 10.7,
             "epsHigh": 11.98,
             "epsYearAgo": 10.75,
             "epsAnalysts": 10,
-            "epsGrowth": 5.6,
+            "epsGrowth": 6.4,
             "epsCur": "USD",
-            "rev": 7359097000,
+            "rev": 7371297000,
             "revAnalysts": 10,
             "revYearAgo": 7262000000,
-            "revGrowth": 1.3,
+            "revGrowth": 1.5,
             "revCur": "USD"
           },
           {
             "period": "+1y",
             "endDate": "2028-01-31",
-            "eps": 11.72,
+            "eps": 11.69,
             "epsLow": 10.96,
             "epsHigh": 12.26,
-            "epsYearAgo": 11.35,
-            "epsAnalysts": 8,
-            "epsGrowth": 3.2,
+            "epsYearAgo": 11.44,
+            "epsAnalysts": 9,
+            "epsGrowth": 2.2,
             "epsCur": "USD",
-            "rev": 7525437220,
-            "revAnalysts": 8,
-            "revYearAgo": 7359097000,
-            "revGrowth": 2.3,
+            "rev": 7532807530,
+            "revAnalysts": 9,
+            "revYearAgo": 7371297000,
+            "revGrowth": 2.2,
             "revCur": "USD"
           }
         ],
@@ -764,10 +807,10 @@ window.TEAM4_DATA = {
             "period": "0q",
             "endDate": "2027-01-31",
             "cur": "USD",
-            "now": 2.3,
-            "d7": 4,
-            "d30": 4,
-            "d90": 3.7,
+            "now": 2.31,
+            "d7": 4.6,
+            "d30": 4.6,
+            "d90": 4.3,
             "ago90": 2.21,
             "up7": 0,
             "up30": 3,
@@ -778,10 +821,10 @@ window.TEAM4_DATA = {
             "period": "+1q",
             "endDate": "2027-04-30",
             "cur": "USD",
-            "now": 2.75,
-            "d7": -2.3,
-            "d30": -2.3,
-            "d90": 0.3,
+            "now": 2.74,
+            "d7": -2.8,
+            "d30": -2.8,
+            "d90": -0.2,
             "ago90": 2.74,
             "up7": 2,
             "up30": 2,
@@ -792,10 +835,10 @@ window.TEAM4_DATA = {
             "period": "0y",
             "endDate": "2027-01-31",
             "cur": "USD",
-            "now": 11.35,
-            "d7": 4.9,
-            "d30": 4.9,
-            "d90": 5,
+            "now": 11.44,
+            "d7": 5.8,
+            "d30": 5.8,
+            "d90": 5.8,
             "ago90": 10.81,
             "up7": 0,
             "up30": 10,
@@ -806,10 +849,10 @@ window.TEAM4_DATA = {
             "period": "+1y",
             "endDate": "2028-01-31",
             "cur": "USD",
-            "now": 11.72,
-            "d7": 2,
-            "d30": 2,
-            "d90": 2.9,
+            "now": 11.69,
+            "d7": 1.8,
+            "d30": 1.8,
+            "d90": 2.7,
             "ago90": 11.39,
             "up7": 2,
             "up30": 7,
@@ -1147,6 +1190,34 @@ window.TEAM4_DATA = {
       },
       "yahooNews": [
         {
+          "title": "F5’s $900 Million Zenity Deal Is a Bet That AI Agents Need Bodyguards",
+          "url": "https://finance.yahoo.com/technology/ai/articles/f5-900-million-zenity-deal-162729243.html",
+          "date": "2026-12-05",
+          "publisher": "24/7 Wall St.",
+          "via": "Yahoo"
+        },
+        {
+          "title": "F5 (FFIV) Is Back In The Spotlight, But What Is Drawing Attention?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/f5-ffiv-back-spotlight-drawing-161102566.html",
+          "date": "2026-12-05",
+          "publisher": "Simply Wall St.",
+          "via": "Yahoo"
+        },
+        {
+          "title": "F5 (FFIV) Stock Could Be 19% Above Fair Value After AI Security Deal",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/f5-ffiv-stock-could-19-121033688.html",
+          "date": "2026-12-05",
+          "publisher": "Simply Wall St.",
+          "via": "Yahoo"
+        },
+        {
+          "title": "F5 (FFIV) Buys Zenity For $700 Million And Deepens Its AI Security Push",
+          "url": "https://finance.yahoo.com/technology/ai/articles/f5-ffiv-buys-zenity-700-111540850.html",
+          "date": "2026-12-05",
+          "publisher": "Simply Wall St.",
+          "via": "Yahoo"
+        },
+        {
           "title": "Why Is F5 (FFIV) Stock Going Up?",
           "url": "https://finance.yahoo.com/markets/stocks/articles/why-f5-ffiv-stock-going-134258462.html",
           "date": "2026-12-04",
@@ -1166,26 +1237,12 @@ window.TEAM4_DATA = {
           "date": "2026-12-04",
           "publisher": "MT Newswires",
           "via": "Yahoo"
-        },
-        {
-          "title": "SailPoint, Inc.  (SAIL) Soars 17.7%: Is Further Upside Left in the Stock?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/sailpoint-inc-sail-soars-17-075500766.html",
-          "date": "2026-12-04",
-          "publisher": "Zacks",
-          "via": "Yahoo"
-        },
-        {
-          "title": "F5 to Acquire AI Agent Security Leader Zenity",
-          "url": "https://finance.yahoo.com/technology/ai/articles/f5-acquire-ai-agent-security-230000952.html",
-          "date": "2026-12-03",
-          "publisher": "Business Wire",
-          "via": "Yahoo"
         }
       ],
       "nameKo": "F5",
       "nameEn": "F5 INC",
       "detail": {
-        "fetchedAt": "2026-12-06",
+        "fetchedAt": "2026-12-07",
         "nameKo": "F5",
         "nameEn": "F5 INC",
         "financials": {
@@ -1341,19 +1398,19 @@ window.TEAM4_DATA = {
       },
       "kis": {
         "ticker": "FFIV",
-        "fetchedAt": "2026-12-05",
+        "fetchedAt": "2026-12-07",
         "source": "한국투자증권 Open API",
-        "per": 31.63,
+        "per": 31.62,
         "pbr": 5.62,
         "eps": 12.52,
         "bps": 70.5,
         "shares": 56936100,
-        "marketCapM": 22545,
+        "marketCapM": 22541,
         "high52": 483.3,
         "high52Date": "2026-10-12",
-        "low52": 236.33,
-        "low52Date": "2025-12-03",
-        "last": 395.97,
+        "low52": 239.325,
+        "low52Date": "2025-12-04",
+        "last": 395.9,
         "prevClose": 391.9,
         "nameKo": "F5",
         "nameEn": "F5 INC",
@@ -1380,7 +1437,7 @@ window.TEAM4_DATA = {
       "estimates": {
         "ticker": "FFIV",
         "url": "https://finance.yahoo.com/quote/FFIV/analysis/",
-        "fetchedAt": "2026-12-05",
+        "fetchedAt": "2026-12-07",
         "source": "Yahoo Finance",
         "periods": [
           {
@@ -1388,63 +1445,63 @@ window.TEAM4_DATA = {
             "endDate": "2026-12-31",
             "eps": 4.32,
             "epsLow": 4.21,
-            "epsHigh": 4.4,
+            "epsHigh": 4.44,
             "epsYearAgo": 4.45,
             "epsAnalysts": 12,
-            "epsGrowth": -2.9,
+            "epsGrowth": -2.8,
             "epsCur": "USD",
-            "rev": 879467920,
+            "rev": 880367920,
             "revAnalysts": 9,
             "revYearAgo": 822465000,
-            "revGrowth": 6.9,
+            "revGrowth": 7,
             "revCur": "USD"
           },
           {
             "period": "+1q",
             "endDate": "2027-03-31",
-            "eps": 4,
-            "epsLow": 3.72,
+            "eps": 4.03,
+            "epsLow": 3.78,
             "epsHigh": 4.23,
             "epsYearAgo": 3.9,
-            "epsAnalysts": 12,
-            "epsGrowth": 2.6,
+            "epsAnalysts": 7,
+            "epsGrowth": 3.2,
             "epsCur": "USD",
-            "rev": 887832840,
-            "revAnalysts": 9,
+            "rev": 885357750,
+            "revAnalysts": 4,
             "revYearAgo": 811700000,
-            "revGrowth": 9.4,
+            "revGrowth": 9.1,
             "revCur": "USD"
           },
           {
             "period": "0y",
             "endDate": "2027-09-30",
-            "eps": 17.94,
-            "epsLow": 17.36,
+            "eps": 18.16,
+            "epsLow": 17.45,
             "epsHigh": 18.47,
             "epsYearAgo": 17.49,
-            "epsAnalysts": 13,
-            "epsGrowth": 2.6,
+            "epsAnalysts": 8,
+            "epsGrowth": 3.8,
             "epsCur": "USD",
-            "rev": 3721633710,
-            "revAnalysts": 11,
+            "rev": 3715194000,
+            "revAnalysts": 6,
             "revYearAgo": 3416669000,
-            "revGrowth": 8.9,
+            "revGrowth": 8.7,
             "revCur": "USD"
           },
           {
             "period": "+1y",
             "endDate": "2028-09-30",
-            "eps": 19.6,
-            "epsLow": 18.36,
+            "eps": 19.82,
+            "epsLow": 18.38,
             "epsHigh": 21.05,
-            "epsYearAgo": 17.94,
-            "epsAnalysts": 13,
-            "epsGrowth": 9.3,
+            "epsYearAgo": 18.16,
+            "epsAnalysts": 8,
+            "epsGrowth": 9.1,
             "epsCur": "USD",
-            "rev": 3991474310,
-            "revAnalysts": 12,
-            "revYearAgo": 3721633710,
-            "revGrowth": 7.2,
+            "rev": 3973570620,
+            "revAnalysts": 7,
+            "revYearAgo": 3715194000,
+            "revGrowth": 7,
             "revCur": "USD"
           }
         ],
@@ -1454,8 +1511,8 @@ window.TEAM4_DATA = {
             "endDate": "2026-12-31",
             "cur": "USD",
             "now": 4.32,
-            "d7": -0.1,
-            "d30": -0.1,
+            "d7": 0,
+            "d30": 0,
             "d90": -0.9,
             "ago90": 4.36,
             "up7": 5,
@@ -1467,10 +1524,10 @@ window.TEAM4_DATA = {
             "period": "+1q",
             "endDate": "2027-03-31",
             "cur": "USD",
-            "now": 4,
-            "d7": -1.8,
-            "d30": -1.5,
-            "d90": -4.5,
+            "now": 4.03,
+            "d7": -1.2,
+            "d30": -0.9,
+            "d90": -3.9,
             "ago90": 4.19,
             "up7": 3,
             "up30": 3,
@@ -1481,10 +1538,10 @@ window.TEAM4_DATA = {
             "period": "0y",
             "endDate": "2027-09-30",
             "cur": "USD",
-            "now": 17.94,
-            "d7": -1.6,
-            "d30": -1.6,
-            "d90": -1,
+            "now": 18.16,
+            "d7": -0.4,
+            "d30": -0.4,
+            "d90": 0.2,
             "ago90": 18.12,
             "up7": 7,
             "up30": 7,
@@ -1495,10 +1552,10 @@ window.TEAM4_DATA = {
             "period": "+1y",
             "endDate": "2028-09-30",
             "cur": "USD",
-            "now": 19.6,
-            "d7": -2.4,
-            "d30": -1.9,
-            "d90": -3.9,
+            "now": 19.82,
+            "d7": -1.3,
+            "d30": -0.8,
+            "d90": -2.8,
             "ago90": 20.39,
             "up7": 4,
             "up30": 4,
@@ -1772,7 +1829,7 @@ window.TEAM4_DATA = {
       "sector": "Industrials",
       "industry": "Consulting Services",
       "price": 102.48999786376953,
-      "marketCap": "11.63B",
+      "marketCap": "12.16B",
       "volx": 2.58,
       "volSurgeWk": 2.17,
       "aboveMa150": true,
@@ -1860,6 +1917,13 @@ window.TEAM4_DATA = {
       },
       "yahooNews": [
         {
+          "title": "Booz Allen Hamilton (BAH) Stock Looks 30% Undervalued On Cash Flow",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/booz-allen-hamilton-bah-stock-061926141.html",
+          "date": "2026-12-05",
+          "publisher": "Simply Wall St.",
+          "via": "Yahoo"
+        },
+        {
           "title": "The Consultants Big Companies Hire to Figure Out AI: $90,000 Across These 3 Consulting Stocks Pays More Than $2,100 a Year",
           "url": "https://finance.yahoo.com/technology/ai/articles/consultants-big-companies-hire-figure-182954993.html",
           "date": "2026-12-04",
@@ -1886,19 +1950,12 @@ window.TEAM4_DATA = {
           "date": "2026-11-30",
           "publisher": "Zacks",
           "via": "Yahoo"
-        },
-        {
-          "title": "Booz Allen Hamilton (BAH) Just Flashed Golden Cross Signal: Do You Buy?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/booz-allen-hamilton-bah-just-133501314.html",
-          "date": "2026-11-26",
-          "publisher": "Zacks",
-          "via": "Yahoo"
         }
       ],
       "nameKo": "부즈 알렌 해밀턴 홀딩",
       "nameEn": "BOOZ ALLEN HAMILTON HLDG CORP",
       "detail": {
-        "fetchedAt": "2026-12-06",
+        "fetchedAt": "2026-12-07",
         "nameKo": "부즈 알렌 해밀턴 홀딩",
         "nameEn": "BOOZ ALLEN HAMILTON HLDG CORP",
         "financials": {
@@ -2091,19 +2148,19 @@ window.TEAM4_DATA = {
       },
       "kis": {
         "ticker": "BAH",
-        "fetchedAt": "2026-12-05",
+        "fetchedAt": "2026-12-07",
         "source": "한국투자증권 Open API",
-        "per": 15.97,
-        "pbr": 9.86,
+        "per": 15.89,
+        "pbr": 9.81,
         "eps": 6.45,
         "bps": 10.45,
         "shares": 118603000,
-        "marketCapM": 12211,
+        "marketCapM": 12156,
         "high52": 105.9318,
         "high52Date": "2026-01-23",
         "low52": 58.6512,
         "low52Date": "2026-06-26",
-        "last": 102.96,
+        "last": 102.49,
         "prevClose": 98.06,
         "nameKo": "부즈 알렌 해밀턴 홀딩",
         "nameEn": "BOOZ ALLEN HAMILTON HLDG CORP",
@@ -2130,7 +2187,7 @@ window.TEAM4_DATA = {
       "estimates": {
         "ticker": "BAH",
         "url": "https://finance.yahoo.com/quote/BAH/analysis/",
-        "fetchedAt": "2026-12-05",
+        "fetchedAt": "2026-12-07",
         "source": "Yahoo Finance",
         "periods": [
           {
@@ -2586,7 +2643,7 @@ window.TEAM4_DATA = {
       "nameKo": "퍼스트 비즈니스 파이낸셜 서비시스",
       "nameEn": "FIRST BUSINESS FINL SERVICES INC",
       "detail": {
-        "fetchedAt": "2026-12-06",
+        "fetchedAt": "2026-12-07",
         "nameKo": "퍼스트 비즈니스 파이낸셜 서비시스",
         "nameEn": "FIRST BUSINESS FINL SERVICES INC",
         "financials": {
@@ -2777,7 +2834,7 @@ window.TEAM4_DATA = {
       },
       "kis": {
         "ticker": "FBIZ",
-        "fetchedAt": "2026-12-05",
+        "fetchedAt": "2026-12-07",
         "source": "한국투자증권 Open API",
         "per": 10.46,
         "pbr": 1.52,
@@ -2801,7 +2858,7 @@ window.TEAM4_DATA = {
       "estimates": {
         "ticker": "FBIZ",
         "url": "https://finance.yahoo.com/quote/FBIZ/analysis/",
-        "fetchedAt": "2026-12-05",
+        "fetchedAt": "2026-12-07",
         "source": "Yahoo Finance",
         "periods": [
           {
@@ -3199,7 +3256,7 @@ window.TEAM4_DATA = {
       "nameKo": "마켓액세스 홀딩스",
       "nameEn": "MARKETAXESS HLDGS INC",
       "detail": {
-        "fetchedAt": "2026-12-06",
+        "fetchedAt": "2026-12-07",
         "nameKo": "마켓액세스 홀딩스",
         "nameEn": "MARKETAXESS HLDGS INC",
         "financials": {
@@ -3385,7 +3442,7 @@ window.TEAM4_DATA = {
       },
       "kis": {
         "ticker": "MKTX",
-        "fetchedAt": "2026-12-05",
+        "fetchedAt": "2026-12-07",
         "source": "한국투자증권 Open API",
         "per": 20.28,
         "pbr": 4.58,
@@ -3409,7 +3466,7 @@ window.TEAM4_DATA = {
       "estimates": {
         "ticker": "MKTX",
         "url": "https://finance.yahoo.com/quote/MKTX/analysis/",
-        "fetchedAt": "2026-12-05",
+        "fetchedAt": "2026-12-07",
         "source": "Yahoo Finance",
         "periods": [
           {
@@ -3809,19 +3866,12 @@ window.TEAM4_DATA = {
           "date": "2026-11-23",
           "publisher": "GlobeNewswire",
           "via": "Yahoo"
-        },
-        {
-          "title": "Red Violet And 2 High Growth Insider Stocks To Watch",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/red-violet-2-high-growth-110736279.html",
-          "date": "2026-11-22",
-          "publisher": "Simply Wall St.",
-          "via": "Yahoo"
         }
       ],
       "nameKo": "레드 바이올렛",
       "nameEn": "RED VIOLET INC",
       "detail": {
-        "fetchedAt": "2026-12-06",
+        "fetchedAt": "2026-12-07",
         "nameKo": "레드 바이올렛",
         "nameEn": "RED VIOLET INC",
         "financials": {
@@ -4011,7 +4061,7 @@ window.TEAM4_DATA = {
       },
       "kis": {
         "ticker": "RDVT",
-        "fetchedAt": "2026-12-05",
+        "fetchedAt": "2026-12-07",
         "source": "한국투자증권 Open API",
         "per": 62.09,
         "pbr": 5.2,
@@ -4035,7 +4085,7 @@ window.TEAM4_DATA = {
       "estimates": {
         "ticker": "RDVT",
         "url": "https://finance.yahoo.com/quote/RDVT/analysis/",
-        "fetchedAt": "2026-12-05",
+        "fetchedAt": "2026-12-07",
         "source": "Yahoo Finance",
         "periods": [
           {
@@ -4611,29 +4661,29 @@ window.TEAM4_DATA = {
       },
       "yahooNews": [
         {
+          "title": "Top 3 Founder Led Stocks To Watch In December 2026",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/top-3-founder-led-stocks-151050808.html",
+          "date": "2026-12-05",
+          "publisher": "Simply Wall St.",
+          "via": "Yahoo"
+        },
+        {
+          "title": "Our Pick Of The Best Founder Led Stocks In December 2026",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/pick-best-founder-led-stocks-111302898.html",
+          "date": "2026-12-05",
+          "publisher": "Simply Wall St.",
+          "via": "Yahoo"
+        },
+        {
+          "title": "The Case for Cybersecurity Stock Fortinet Getting a Billings Bump in 2027",
+          "url": "https://finance.yahoo.com/m/ed0b6655-92d0-32ba-95e9-abd5e20a6827/the-case-for-cybersecurity.html",
+          "date": "2026-12-04",
+          "publisher": "Barrons.com",
+          "via": "Yahoo"
+        },
+        {
           "title": "Fortinet Shares Rise After Scotiabank Upgrade",
           "url": "https://finance.yahoo.com/markets/stocks/articles/fortinet-shares-rise-scotiabank-upgrade-192424977.html",
-          "date": "2026-12-04",
-          "publisher": "MT Newswires",
-          "via": "Yahoo"
-        },
-        {
-          "title": "Forget Palo Alto Networks: Why Fortinet Could Be the Smarter Cybersecurity Buy",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/forget-palo-alto-networks-why-134710529.html",
-          "date": "2026-12-04",
-          "publisher": "24/7 Wall St.",
-          "via": "Yahoo"
-        },
-        {
-          "title": "Fortinet Stocks Jump 10.5% as NSA Flags Costly Hardware Replacement Risk",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/fortinet-stocks-jump-10-5-121118981.html",
-          "date": "2026-12-04",
-          "publisher": "GuruFocus.com",
-          "via": "Yahoo"
-        },
-        {
-          "title": "Scotiabank Upgrades Fortinet to Sector Outperform From Sector Perform",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/scotiabank-upgrades-fortinet-sector-outperform-102748532.html",
           "date": "2026-12-04",
           "publisher": "MT Newswires",
           "via": "Yahoo"
@@ -4672,7 +4722,7 @@ window.TEAM4_DATA = {
       "nameKo": "세네카 푸즈 B",
       "nameEn": "SENECA FOODS",
       "detail": {
-        "fetchedAt": "2026-12-06",
+        "fetchedAt": "2026-12-07",
         "nameKo": "세네카 푸즈 B",
         "nameEn": "SENECA FOODS",
         "financials": {
@@ -4820,7 +4870,7 @@ window.TEAM4_DATA = {
       },
       "kis": {
         "ticker": "SENEB",
-        "fetchedAt": "2026-12-06",
+        "fetchedAt": "2026-12-07",
         "source": "한국투자증권 Open API",
         "per": 10.69,
         "pbr": 1.56,
@@ -4859,7 +4909,7 @@ window.TEAM4_DATA = {
       "estimates": {
         "ticker": "SENEB",
         "url": "https://finance.yahoo.com/quote/SENEB/analysis/",
-        "fetchedAt": "2026-12-06",
+        "fetchedAt": "2026-12-07",
         "source": "Yahoo Finance",
         "periods": [
           {
@@ -5256,7 +5306,7 @@ window.TEAM4_DATA = {
       "nameKo": "체크 포인트 소프트웨어 테크놀로지스",
       "nameEn": "CHECK POINT SOFTWARE TECHNOLOGIES",
       "detail": {
-        "fetchedAt": "2026-12-06",
+        "fetchedAt": "2026-12-07",
         "nameKo": "체크 포인트 소프트웨어 테크놀로지스",
         "nameEn": "CHECK POINT SOFTWARE TECHNOLOGIES",
         "financials": {
@@ -5325,19 +5375,19 @@ window.TEAM4_DATA = {
       },
       "kis": {
         "ticker": "CHKP",
-        "fetchedAt": "2026-12-05",
+        "fetchedAt": "2026-12-07",
         "source": "한국투자증권 Open API",
-        "per": 21.93,
-        "pbr": 7.05,
+        "per": 21.88,
+        "pbr": 7.03,
         "eps": 8.3,
         "bps": 25.84,
         "shares": 102101000,
-        "marketCapM": 18597,
+        "marketCapM": 18557,
         "high52": 199.9,
         "high52Date": "2025-12-12",
         "low52": 112.23,
         "low52Date": "2026-04-30",
-        "last": 182.14,
+        "last": 181.75,
         "prevClose": 176.28,
         "nameKo": "체크 포인트 소프트웨어 테크놀로지스",
         "nameEn": "CHECK POINT SOFTWARE TECHNOLOGIES",
@@ -5364,7 +5414,7 @@ window.TEAM4_DATA = {
       "estimates": {
         "ticker": "CHKP",
         "url": "https://finance.yahoo.com/quote/CHKP/analysis/",
-        "fetchedAt": "2026-12-06",
+        "fetchedAt": "2026-12-07",
         "source": "Yahoo Finance",
         "periods": [
           {
@@ -5886,7 +5936,7 @@ window.TEAM4_DATA = {
       "nameKo": "스피어 엔터테인먼트",
       "nameEn": "SPHERE ENTERTAINMENT CO",
       "detail": {
-        "fetchedAt": "2026-12-06",
+        "fetchedAt": "2026-12-07",
         "nameKo": "스피어 엔터테인먼트",
         "nameEn": "SPHERE ENTERTAINMENT CO",
         "financials": {
@@ -6073,7 +6123,7 @@ window.TEAM4_DATA = {
       },
       "kis": {
         "ticker": "SPHR",
-        "fetchedAt": "2026-12-06",
+        "fetchedAt": "2026-12-07",
         "source": "한국투자증권 Open API",
         "per": 30.58,
         "pbr": 2.57,
@@ -6105,7 +6155,7 @@ window.TEAM4_DATA = {
       "estimates": {
         "ticker": "SPHR",
         "url": "https://finance.yahoo.com/quote/SPHR/analysis/",
-        "fetchedAt": "2026-12-06",
+        "fetchedAt": "2026-12-07",
         "source": "Yahoo Finance",
         "periods": [
           {
@@ -6266,9 +6316,9 @@ window.TEAM4_DATA = {
           "upgrades": 0,
           "downgrades": 0,
           "initiations": 0,
-          "ptRaised": 0,
-          "ptLowered": 9,
-          "total": 9,
+          "ptRaised": 2,
+          "ptLowered": 10,
+          "total": 12,
           "recent": [
             {
               "date": "2026-11-07",
@@ -6301,6 +6351,26 @@ window.TEAM4_DATA = {
               "ptPrior": 180
             },
             {
+              "date": "2026-11-05",
+              "firm": "JP Morgan",
+              "action": "main",
+              "from": "Neutral",
+              "to": "Neutral",
+              "ptAction": "Raises",
+              "pt": 84,
+              "ptPrior": 83
+            },
+            {
+              "date": "2026-11-05",
+              "firm": "Susquehanna",
+              "action": "main",
+              "from": "Positive",
+              "to": "Positive",
+              "ptAction": "Raises",
+              "pt": 93,
+              "ptPrior": 92
+            },
+            {
               "date": "2026-10-27",
               "firm": "Morgan Stanley",
               "action": "main",
@@ -6309,6 +6379,16 @@ window.TEAM4_DATA = {
               "ptAction": "Lowers",
               "pt": 150,
               "ptPrior": 170
+            },
+            {
+              "date": "2026-10-26",
+              "firm": "Susquehanna",
+              "action": "main",
+              "from": "Positive",
+              "to": "Positive",
+              "ptAction": "Lowers",
+              "pt": 92,
+              "ptPrior": 103
             },
             {
               "date": "2026-10-23",
@@ -6339,26 +6419,6 @@ window.TEAM4_DATA = {
               "ptAction": "Lowers",
               "pt": 180,
               "ptPrior": 208
-            },
-            {
-              "date": "2026-10-06",
-              "firm": "StoneX",
-              "action": "main",
-              "from": "Buy",
-              "to": "Buy",
-              "ptAction": "Lowers",
-              "pt": 125,
-              "ptPrior": 175
-            },
-            {
-              "date": "2026-10-06",
-              "firm": "BTIG",
-              "action": "main",
-              "from": "Buy",
-              "to": "Buy",
-              "ptAction": "Lowers",
-              "pt": 160,
-              "ptPrior": 190
             }
           ]
         },
@@ -6535,7 +6595,7 @@ window.TEAM4_DATA = {
       "nameKo": "나비오스 마리타임 파트너스",
       "nameEn": "NAVIOS MARITIME PARTNERS L.P.",
       "detail": {
-        "fetchedAt": "2026-12-06",
+        "fetchedAt": "2026-12-07",
         "nameKo": "나비오스 마리타임 파트너스",
         "nameEn": "NAVIOS MARITIME PARTNERS L.P.",
         "financials": {
@@ -6662,7 +6722,7 @@ window.TEAM4_DATA = {
       },
       "kis": {
         "ticker": "NMM",
-        "fetchedAt": "2026-12-06",
+        "fetchedAt": "2026-12-07",
         "source": "한국투자증권 Open API",
         "per": 4.39,
         "pbr": 0.66,
@@ -6694,7 +6754,7 @@ window.TEAM4_DATA = {
       "estimates": {
         "ticker": "NMM",
         "url": "https://finance.yahoo.com/quote/NMM/analysis/",
-        "fetchedAt": "2026-12-06",
+        "fetchedAt": "2026-12-07",
         "source": "Yahoo Finance",
         "periods": [
           {
@@ -7035,47 +7095,5 @@ window.TEAM4_DATA = {
     "carried": 11,
     "ineligible": 0,
     "note": "15종목 중 11종목을 조사했습니다. 그중 11종목은 최근 조사분을 이월했습니다(조사일 표기). 나머지 4종목은 이번 실행의 LLM 단계에서 조사합니다. 150일선 위 거래량 급증 종목 전원이 대상입니다. 뉴스·8-K 자료가 그대로면 지난 결과를 이월합니다."
-  },
-  "llmCarried": {
-    "highlights": [
-      {
-        "ticker": "DOCU",
-        "category": 1,
-        "oneLine": "3분기 이익 32%, 영업이익 63% 늘고 연간 전망을 올려 다음 날 주가가 급등했다."
-      },
-      {
-        "ticker": "LSCC",
-        "category": 1,
-        "oneLine": "3분기 매출이 1년 전보다 118% 늘어 2억 9,100만 달러, 영업이익 2,400만 달러 흑자를 냈다."
-      },
-      {
-        "ticker": "SAIC",
-        "category": 1,
-        "oneLine": "3분기 실적이 예상을 웃돌고 연간 전망을 올려 Truist가 목표가를 130달러에서 175달러로 높였다."
-      },
-      {
-        "ticker": "ULTA",
-        "category": 1,
-        "oneLine": "분기 순이익이 9% 늘고 올해 이익 전망을 올렸으며, 증권사들이 목표주가를 줄줄이 높였다."
-      },
-      {
-        "ticker": "BAH",
-        "category": 5,
-        "oneLine": "경쟁사 SAIC의 전망 상향과 NSA의 양자내성암호 서두르기로 11.3% 올랐다."
-      },
-      {
-        "ticker": "FTNT",
-        "category": 5,
-        "oneLine": "NSA가 양자컴퓨터 대비 암호 보안 지침을 내자 방화벽 업체 주가가 10.5% 올랐다."
-      },
-      {
-        "ticker": "CHKP",
-        "category": 5,
-        "oneLine": "사이버보안주가 함께 오른 날 TD Cowen이 암호 체계 교체를 여러 해 이어질 보안 업그레이드 주기라고 분석했다."
-      }
-    ],
-    "sectorSignal": "실적 호재 4건(DOCU·LSCC·SAIC·ULTA)이 나왔고, 산업 호재 3건은 모두 사이버보안 쪽(BAH·FTNT·CHKP)으로 NSA의 양자컴퓨터 대비 암호 지침과 맞닿아 있다. SAIC 실적은 같은 연방 IT 업종인 BAH로도 번졌다.",
-    "caution": "이 분류는 뉴스 내용만 본 것이고 차트 모양이나 이미 오른 정도는 보지 않았다. 사이버보안 3종목은 하루짜리 정책 뉴스 반응일 수 있으니 이후 흐름을 직접 확인해야 한다.",
-    "researchedOn": "2026-12-05"
   }
 };
