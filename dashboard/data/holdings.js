@@ -1,5 +1,5 @@
 window.HOLDINGS_DATA = {
-  "updated": "2026-12-05T13:00:27.602Z",
+  "updated": "2026-12-06T13:00:11.960Z",
   "source": "trades.json",
   "sourceUrl": "https://305rhfueo-ui.github.io/trading-journal/",
   "holdings": [
@@ -7,6 +7,21 @@ window.HOLDINGS_DATA = {
       "ticker": "PLTR",
       "side": "long",
       "items": [
+        {
+          "type": "news",
+          "title": "Here's What Would Get Me off the Sidelines on Palantir Stock",
+          "url": "https://www.nasdaq.com/articles/heres-what-would-get-me-sidelines-palantir-stock",
+          "date": "2026-12-06",
+          "publisher": "The Motley Fool",
+          "ko": "팔란티어, 관망 투자자가 진입 조건을 따져본다",
+          "tone": "neutral",
+          "isNew": true,
+          "headline": "팔란티어, 관망 투자자가 진입 조건을 따져본다",
+          "easy": "기사 본문은 없고 제목과 요약만 확인했다. 요약에 따르면 팔란티어의 3분기 미국 상업 부문 매출이 전년 대비 148% 늘었다. 필자는 지금은 관망 중이며 어떤 조건이 충족되면 진입할지 다루는 글로 보이나, 구체적 조건은 기사에 안 나왔다.",
+          "whyMatters": "보유 중이라면 미국 상업 부문의 높은 성장세가 확인된 점은 참고할 만하다. 다만 필자의 관망 입장 이유는 본문을 못 읽어 알 수 없다.",
+          "quote": null,
+          "read": false
+        },
         {
           "type": "news",
           "title": "Is Palantir Technologies (PLTR) a Buy as Wall Street Analysts Look Optimistic?",
@@ -128,32 +143,17 @@ window.HOLDINGS_DATA = {
           "read": false
         },
         {
-          "type": "news",
-          "title": "Palantir Technologies Stock: Is It a Buy at Less Than $175?",
-          "url": "https://www.nasdaq.com/articles/palantir-technologies-stock-it-buy-less-175",
-          "date": "2026-11-30",
-          "publisher": "The Motley Fool",
-          "ko": "팔란티어, 175달러 미만에서 살 만한지 따져보는 기사",
-          "tone": "neutral",
-          "isNew": false,
-          "headline": "팔란티어, 175달러 미만에서 살 만한지 따져보는 기사",
-          "easy": "기사 본문은 확인하지 못했고 제목과 요약만 봤다. 요약에는 팔란티어의 성장률이 최근 분기에 빨라지고 있다고 나온다. 제목은 주가가 175달러 아래일 때 매수할 만한지 묻는 내용이다. 구체적인 실적 수치나 결론은 기사에 안 나왔다.",
-          "whyMatters": "보유 중이라면 성장 가속이라는 긍정적 시각이 담긴 의견성 기사지만, 세부 근거는 확인되지 않아 참고 수준이다.",
-          "quote": null,
-          "read": false
-        },
-        {
           "type": "report",
           "title": "[팔란티어 테크 (NAS:PLTR)] AI 도입을 실적으로 증명",
-          "url": "https://rreport.einfomax.co.kr/report/eqmzimgzlgkgeglgcgxegcz.pdf",
+          "url": "https://rreport.einfomax.co.kr/report/eqmzimgzlgkgeglgcgxegcx.pdf",
           "date": "2026-11-23",
           "publisher": "한화증권 신승윤",
-          "ko": "팔란티어, 매출·EPS 모두 시장 예상 웃돌았다",
+          "ko": "팔란티어, 매출·EPS가 컨센서스를 웃돌았다",
           "tone": "good",
           "isNew": false,
-          "headline": "팔란티어, 매출·EPS 모두 시장 예상 웃돌았다",
-          "easy": "증권사 리포트에 따르면 팔란티어의 분기 매출은 23.1억 달러(전년 대비 +95.9%)로 컨센서스 21.7억 달러를 넘었다. 조정 EPS도 0.44달러로 컨센서스 0.41달러보다 높았다. 상업 부문 매출은 11.7억 달러(+113.3%), 정부 부문은 11.5억 달러(+81.7%)로 두 부문이 함께 성장했다. 회사는 4분기 매출 가이던스 중간값을 26.5억 달러로 제시했다.",
-          "whyMatters": "실적이 예상치를 웃돌고 가이던스도 제시돼 보유 포지션에는 우호적인 내용이다. 다만 리포트 요약만 있어 주가 반응이나 밸류에이션은 기사에 나오지 않았다.",
+          "headline": "팔란티어, 매출·EPS가 컨센서스를 웃돌았다",
+          "easy": "증권사 리포트 요약에 따르면 매출은 23.1억 달러로 컨센서스 21.7억 달러를 넘었고, 조정 EPS는 0.44달러로 컨센서스 0.41달러보다 높았다. 상업 부문 매출은 전년 대비 113.3%, 정부 부문은 81.7% 늘어 두 축이 함께 성장했다. 가이던스는 4Q26 매출 26.5억 달러, 2026년 연간 매출 85.3억 달러, FCF 49억 달러(중간값 기준)다.",
+          "whyMatters": "보유 포지션에는 실적이 기대치를 넘고 가이던스도 제시된 점이 우호적이다. 다만 이 내용은 증권사 요약이라 세부 근거는 확인되지 않았다.",
           "quote": null,
           "read": false
         }
