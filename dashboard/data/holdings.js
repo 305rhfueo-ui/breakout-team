@@ -1,5 +1,5 @@
 window.HOLDINGS_DATA = {
-  "updated": "2026-12-06T22:10:05.785Z",
+  "updated": "2026-12-07T13:00:09.095Z",
   "source": "trades.json",
   "sourceUrl": "https://305rhfueo-ui.github.io/trading-journal/",
   "holdings": [
@@ -98,21 +98,6 @@ window.HOLDINGS_DATA = {
           "read": false
         },
         {
-          "type": "news",
-          "title": "Palantir Technologies Inc. (PLTR) Is a Trending Stock: Facts to Know Before Betting on It",
-          "url": "https://www.nasdaq.com/articles/palantir-technologies-inc-pltr-trending-stock-facts-know-betting-it-0",
-          "date": "2026-12-01",
-          "publisher": "Zacks",
-          "ko": "팔란티어, 지켜보는 투자자가 늘어 주목 종목으로 소개",
-          "tone": "neutral",
-          "isNew": false,
-          "headline": "팔란티어, 지켜보는 투자자가 늘어 주목 종목으로 소개",
-          "easy": "투자정보 사이트 Zacks에서 팔란티어가 이용자 관심을 많이 받고 있다는 내용이다. 주가 전망에 영향을 줄 사실들을 알아두라는 취지로 보인다. 기사 본문은 확인하지 못해 구체적인 내용은 기사에 안 나왔다.",
-          "whyMatters": "새로운 사건이라기보다 관심도를 알려주는 글이라 보유 포지션에 미치는 영향은 중립적이다.",
-          "quote": null,
-          "read": false
-        },
-        {
           "type": "cnbc",
           "title": "Tuesday's big analyst calls: SpaceX, Tesla, Anthropic, Meta, Teva, Palantir & more",
           "url": "https://www.cnbc.com/2026/12/01/biggest-analyst-calls-tuesday-from-stocks-like-spacex.html",
@@ -145,15 +130,15 @@ window.HOLDINGS_DATA = {
         {
           "type": "report",
           "title": "[팔란티어 테크 (NAS:PLTR)] AI 도입을 실적으로 증명",
-          "url": "https://rreport.einfomax.co.kr/report/eqmzimgzlgkgeglgcgxegcx.pdf",
+          "url": "https://rreport.einfomax.co.kr/report/eqmzimgzlgkgeglgcgxegcq.pdf",
           "date": "2026-11-23",
           "publisher": "한화증권 신승윤",
-          "ko": "팔란티어, 매출·EPS가 컨센서스를 웃돌았다",
+          "ko": "팔란티어, 매출·EPS 모두 시장 예상 웃돌았다",
           "tone": "good",
           "isNew": false,
-          "headline": "팔란티어, 매출·EPS가 컨센서스를 웃돌았다",
-          "easy": "증권사 리포트 요약에 따르면 매출은 23.1억 달러로 컨센서스 21.7억 달러를 넘었고, 조정 EPS는 0.44달러로 컨센서스 0.41달러보다 높았다. 상업 부문 매출은 전년 대비 113.3%, 정부 부문은 81.7% 늘어 두 축이 함께 성장했다. 가이던스는 4Q26 매출 26.5억 달러, 2026년 연간 매출 85.3억 달러, FCF 49억 달러(중간값 기준)다.",
-          "whyMatters": "보유 포지션에는 실적이 기대치를 넘고 가이던스도 제시된 점이 우호적이다. 다만 이 내용은 증권사 요약이라 세부 근거는 확인되지 않았다.",
+          "headline": "팔란티어, 매출·EPS 모두 시장 예상 웃돌았다",
+          "easy": "증권사 요약에 따르면 팔란티어 매출은 23.1억 달러(전년比 +95.9%)로 컨센서스 21.7억 달러를 넘었고, 조정 EPS도 0.44달러로 컨센서스 0.41달러보다 높았다. 상업 부문(+113.3%)과 정부 부문(+81.7%)이 함께 늘었다. 가이던스는 4분기 매출 26.5억 달러, 2026년 연간 매출 85.3억 달러, FCF 49억 달러다.",
+          "whyMatters": "실적과 가이던스가 모두 좋아 가격 상승이 이익인 보유자에게는 우호적인 내용이다. 다만 주가 반응이나 밸류에이션은 요약에 나오지 않았다.",
           "quote": null,
           "read": false
         }
