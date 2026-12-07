@@ -1,26 +1,46 @@
 window.CHARTCHECK_DATA = {
-  "generated": "2026-12-07",
+  "generated": "2026-12-08",
   "items": [
     {
-      "ticker": "RYTM",
-      "score": 8,
+      "ticker": "MANE",
+      "score": 7,
       "source": "T3",
       "reasons": [
-        "최근 2주 가격 흔들림이 그 전 2주의 0.7배로 줄었다",
-        "최근 1주 거래량이 한 달 평균의 0.64배로 줄었다(팔 사람이 줄어듦)",
-        "넘어야 할 선 $122.2 바로 아래(-0.86%)",
-        "최근 2주 종가가 2.77% 안에서만 움직였다",
-        "1년 최고가의 97.96% 자리"
+        "최근 2주 가격 흔들림이 그 전 2주의 0.73배로 줄었다",
+        "최근 1주 거래량이 한 달 평균의 0.66배로 줄었다(팔 사람이 줄어듦)",
+        "넘어야 할 선 $136.72 바로 아래(-3.64%)",
+        "최근 2주 종가가 2.65% 안에서만 움직였다"
       ],
       "flags": [
         "contract10",
         "volDry",
         "nearResist",
+        "tightCloses"
+      ],
+      "resistance": 136.72,
+      "price": 131.75,
+      "barGap": false
+    },
+    {
+      "ticker": "RYTM",
+      "score": 7,
+      "source": "T3",
+      "reasons": [
+        "최근 2주 가격 흔들림이 그 전 2주의 0.74배로 줄었다",
+        "최근 1주는 더 조용하다(그 전 1주의 0.68배)",
+        "넘어야 할 선 $119.75 바로 아래(-0.51%)",
+        "최근 2주 종가가 2.16% 안에서만 움직였다",
+        "1년 최고가의 96.34% 자리"
+      ],
+      "flags": [
+        "contract10",
+        "contract5",
+        "nearResist",
         "tightCloses",
         "high52"
       ],
-      "resistance": 122.2,
-      "price": 121.15,
+      "resistance": 119.75,
+      "price": 119.14,
       "barGap": false
     },
     {
@@ -28,19 +48,39 @@ window.CHARTCHECK_DATA = {
       "score": 7,
       "source": "T3",
       "reasons": [
-        "최근 2주 가격 흔들림이 그 전 2주의 0.76배로 줄었다",
-        "최근 1주는 더 조용하다(그 전 1주의 0.64배)",
-        "최근 1주 거래량이 한 달 평균의 0.61배로 줄었다(팔 사람이 줄어듦)",
-        "가격 변동폭이 최근 석 달 중 가장 좁은 수준(0.13, 최저 0.1)"
+        "최근 2주 가격 흔들림이 그 전 2주의 0.78배로 줄었다",
+        "가격 변동폭이 최근 석 달 중 가장 좁은 수준(0.12, 최저 0.1)",
+        "넘어야 할 선 $95.18 바로 아래(-0.76%)",
+        "최근 2주 종가가 1.76% 안에서만 움직였다"
+      ],
+      "flags": [
+        "contract10",
+        "bbSqueeze",
+        "nearResist",
+        "tightCloses"
+      ],
+      "resistance": 95.18,
+      "price": 94.46,
+      "barGap": false
+    },
+    {
+      "ticker": "TTWO",
+      "score": 7,
+      "source": "T3",
+      "reasons": [
+        "최근 2주 가격 흔들림이 그 전 2주의 0.71배로 줄었다",
+        "최근 1주는 더 조용하다(그 전 1주의 0.67배)",
+        "최근 1주 거래량이 한 달 평균의 0.58배로 줄었다(팔 사람이 줄어듦)",
+        "넘어야 할 선 $237.41 바로 아래(-2.27%)"
       ],
       "flags": [
         "contract10",
         "contract5",
         "volDry",
-        "bbSqueeze"
+        "nearResist"
       ],
-      "resistance": 120.28,
-      "price": 98.37,
+      "resistance": 237.41,
+      "price": 232.03,
       "barGap": false
     },
     {
@@ -49,9 +89,9 @@ window.CHARTCHECK_DATA = {
       "source": "T3",
       "reasons": [
         "가격 변동폭이 최근 석 달 중 가장 좁은 수준(0.08, 최저 0.08)",
-        "넘어야 할 선 $263.47 바로 아래(-2.4%)",
-        "최근 2주 종가가 2.03% 안에서만 움직였다",
-        "1년 최고가의 97.47% 자리"
+        "넘어야 할 선 $263.47 바로 아래(-2.86%)",
+        "최근 2주 종가가 1.67% 안에서만 움직였다",
+        "1년 최고가의 97.01% 자리"
       ],
       "flags": [
         "bbSqueeze",
@@ -60,67 +100,7 @@ window.CHARTCHECK_DATA = {
         "high52"
       ],
       "resistance": 263.47,
-      "price": 257.15,
-      "barGap": false
-    },
-    {
-      "ticker": "CBOE",
-      "score": 6,
-      "source": "T3",
-      "reasons": [
-        "가격 변동폭이 최근 석 달 중 가장 좁은 수준(0.09, 최저 0.09)",
-        "넘어야 할 선 $379.76 바로 아래(-2.24%)",
-        "최근 2주 종가가 2.05% 안에서만 움직였다",
-        "1년 최고가의 98% 자리"
-      ],
-      "flags": [
-        "bbSqueeze",
-        "nearResist",
-        "tightCloses",
-        "high52"
-      ],
-      "resistance": 379.76,
-      "price": 371.25,
-      "barGap": false
-    },
-    {
-      "ticker": "MHK",
-      "score": 6,
-      "source": "T3",
-      "reasons": [
-        "가격 변동폭이 최근 석 달 중 가장 좁은 수준(0.11, 최저 0.1)",
-        "넘어야 할 선 $158.81 바로 아래(-4.49%)",
-        "최근 2주 종가가 2.69% 안에서만 움직였다",
-        "1년 최고가의 95.51% 자리"
-      ],
-      "flags": [
-        "bbSqueeze",
-        "nearResist",
-        "tightCloses",
-        "high52"
-      ],
-      "resistance": 158.81,
-      "price": 151.68,
-      "barGap": false
-    },
-    {
-      "ticker": "ALGT",
-      "score": 6,
-      "source": "T3",
-      "reasons": [
-        "최근 1주는 더 조용하다(그 전 1주의 0.67배)",
-        "가격 변동폭이 최근 석 달 중 가장 좁은 수준(0.09, 최저 0.08)",
-        "넘어야 할 선 $93.62 바로 아래(-1.11%)",
-        "최근 2주 종가가 2.29% 안에서만 움직였다"
-      ],
-      "flags": [
-        "contract5",
-        "bbSqueeze",
-        "nearResist",
-        "tightCloses"
-      ],
-      "resistance": 93.62,
-      "price": 92.58,
+      "price": 255.94,
       "barGap": false
     },
     {
@@ -128,10 +108,10 @@ window.CHARTCHECK_DATA = {
       "score": 6,
       "source": "T3",
       "reasons": [
-        "최근 1주는 더 조용하다(그 전 1주의 0.7배)",
+        "최근 1주는 더 조용하다(그 전 1주의 0.68배)",
         "가격 변동폭이 최근 석 달 중 가장 좁은 수준(0.09, 최저 0.09)",
-        "넘어야 할 선 $95.77 바로 아래(-2.02%)",
-        "최근 2주 종가가 2.31% 안에서만 움직였다"
+        "넘어야 할 선 $95.77 바로 아래(-3.38%)",
+        "최근 2주 종가가 2.03% 안에서만 움직였다"
       ],
       "flags": [
         "contract5",
@@ -140,7 +120,7 @@ window.CHARTCHECK_DATA = {
         "tightCloses"
       ],
       "resistance": 95.77,
-      "price": 93.84,
+      "price": 92.53,
       "barGap": false
     },
     {
@@ -148,10 +128,10 @@ window.CHARTCHECK_DATA = {
       "score": 6,
       "source": "T3",
       "reasons": [
-        "가격 변동폭이 최근 석 달 중 가장 좁은 수준(0.12, 최저 0.11)",
-        "넘어야 할 선 $100.15 바로 아래(-2.34%)",
-        "최근 2주 종가가 2.82% 안에서만 움직였다",
-        "1년 최고가의 97.17% 자리"
+        "가격 변동폭이 최근 석 달 중 가장 좁은 수준(0.11, 최저 0.11)",
+        "넘어야 할 선 $98.16 바로 아래(-2.7%)",
+        "최근 2주 종가가 1.75% 안에서만 움직였다",
+        "1년 최고가의 94.89% 자리"
       ],
       "flags": [
         "bbSqueeze",
@@ -159,55 +139,69 @@ window.CHARTCHECK_DATA = {
         "tightCloses",
         "high52"
       ],
-      "resistance": 100.15,
-      "price": 97.81,
+      "resistance": 98.16,
+      "price": 95.51,
       "barGap": false
     },
     {
-      "ticker": "FROG",
+      "ticker": "EPAM",
       "score": 5,
       "source": "T3",
       "reasons": [
-        "최근 2주 가격 흔들림이 그 전 2주의 0.75배로 줄었다",
-        "넘어야 할 선 $121.85 바로 아래(-1.44%)",
-        "1년 최고가의 97.9% 자리"
+        "가격 변동폭이 최근 석 달 중 가장 좁은 수준(0.12, 최저 0.11)",
+        "넘어야 할 선 $166.35 바로 아래(-0.79%)",
+        "최근 2주 종가가 1.56% 안에서만 움직였다"
       ],
       "flags": [
-        "contract10",
+        "bbSqueeze",
         "nearResist",
-        "high52"
+        "tightCloses"
       ],
-      "resistance": 121.85,
-      "price": 120.1,
+      "resistance": 166.35,
+      "price": 165.04,
       "barGap": false
     },
     {
-      "ticker": "XMTR",
+      "ticker": "VEON",
       "score": 5,
       "source": "T3",
       "reasons": [
-        "최근 2주 가격 흔들림이 그 전 2주의 0.77배로 줄었다",
-        "최근 1주는 더 조용하다(그 전 1주의 0.63배)",
-        "가격 변동폭이 최근 석 달 중 가장 좁은 수준(0.2, 최저 0.17)"
+        "가격 변동폭이 최근 석 달 중 가장 좁은 수준(0.13, 최저 0.12)",
+        "넘어야 할 선 $78.83 바로 아래(-2.97%)",
+        "최근 2주 종가가 2.52% 안에서만 움직였다"
+      ],
+      "flags": [
+        "bbSqueeze",
+        "nearResist",
+        "tightCloses"
+      ],
+      "resistance": 78.83,
+      "price": 76.49,
+      "barGap": false
+    },
+    {
+      "ticker": "INSM",
+      "score": 5,
+      "source": "T3",
+      "reasons": [
+        "최근 2주 가격 흔들림이 그 전 2주의 0.15배로 줄었다",
+        "최근 1주는 더 조용하다(그 전 1주의 0.27배)",
+        "넘어야 할 선 $179.44 바로 아래(-4.98%)"
       ],
       "flags": [
         "contract10",
         "contract5",
-        "bbSqueeze"
+        "nearResist"
       ],
-      "resistance": 127.49,
-      "price": 114.7,
+      "resistance": 179.44,
+      "price": 170.51,
       "barGap": false
     }
   ],
-  "total": 15,
+  "total": 11,
   "shown": 10,
   "cap": 10,
   "beyondCap": [
-    "EPAM(5)",
-    "VEON(5)",
-    "CRL(5)",
-    "INSM(5)",
-    "TTWO(5)"
+    "BCO(5)"
   ]
 };

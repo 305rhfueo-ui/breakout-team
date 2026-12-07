@@ -1,0 +1,334 @@
+{
+  "date": "2026-12-08",
+  "count": 29,
+  "tickers": [
+    "MRNA",
+    "KOD",
+    "SLGL",
+    "ZS",
+    "ATEX",
+    "SN",
+    "PANW",
+    "QLYS",
+    "FTNT",
+    "ANF",
+    "PRAX",
+    "DOCU",
+    "KYMR",
+    "CHTR",
+    "RNG",
+    "NET",
+    "GRAL",
+    "LSCC",
+    "PNRG",
+    "TTAN",
+    "TXG",
+    "BH.A",
+    "FFIV",
+    "BH",
+    "MGRT",
+    "OKTA",
+    "ELF",
+    "ACN",
+    "LB"
+  ],
+  "criteria": {
+    "topPct": 2,
+    "adrMin": 4,
+    "requireMa150": true
+  },
+  "themes": [
+    {
+      "key": "Industry:Software - Infrastructure",
+      "level": "Industry",
+      "name": "Software - Infrastructure",
+      "count": 7,
+      "sharePct": 24.1,
+      "tickers": [
+        "ZS",
+        "PANW",
+        "QLYS",
+        "FTNT",
+        "NET",
+        "FFIV",
+        "OKTA"
+      ],
+      "concentration": "high",
+      "periods": {
+        "m1": 5,
+        "m3": 3,
+        "m6": 3
+      }
+    },
+    {
+      "key": "Industry:Biotechnology",
+      "level": "Industry",
+      "name": "Biotechnology",
+      "count": 5,
+      "sharePct": 17.2,
+      "tickers": [
+        "MRNA",
+        "KOD",
+        "SLGL",
+        "PRAX",
+        "KYMR"
+      ],
+      "concentration": "mid",
+      "periods": {
+        "m1": 3,
+        "m3": 4,
+        "m6": 4
+      }
+    },
+    {
+      "key": "Industry:Software - Application",
+      "level": "Industry",
+      "name": "Software - Application",
+      "count": 3,
+      "sharePct": 10.3,
+      "tickers": [
+        "DOCU",
+        "RNG",
+        "TTAN"
+      ],
+      "concentration": "mid",
+      "periods": {
+        "m1": 0,
+        "m3": 1,
+        "m6": 2
+      }
+    },
+    {
+      "key": "Industry:Telecom Services",
+      "level": "Industry",
+      "name": "Telecom Services",
+      "count": 2,
+      "sharePct": 6.9,
+      "tickers": [
+        "ATEX",
+        "CHTR"
+      ],
+      "concentration": "low",
+      "periods": {
+        "m1": 2,
+        "m3": 0,
+        "m6": 0
+      }
+    },
+    {
+      "key": "Industry:Restaurants",
+      "level": "Industry",
+      "name": "Restaurants",
+      "count": 2,
+      "sharePct": 6.9,
+      "tickers": [
+        "BH.A",
+        "BH"
+      ],
+      "concentration": "low",
+      "periods": {
+        "m1": 2,
+        "m3": 0,
+        "m6": 0
+      }
+    },
+    {
+      "key": "Industry:Information Technology Services",
+      "level": "Industry",
+      "name": "Information Technology Services",
+      "count": 2,
+      "sharePct": 6.9,
+      "tickers": [
+        "MGRT",
+        "ACN"
+      ],
+      "concentration": "low",
+      "periods": {
+        "m1": 0,
+        "m3": 1,
+        "m6": 1
+      }
+    }
+  ],
+  "byPeriod": {
+    "m1": [
+      "SLGL",
+      "ZS",
+      "ATEX",
+      "PANW",
+      "FTNT",
+      "PRAX",
+      "KYMR",
+      "CHTR",
+      "NET",
+      "LSCC",
+      "PNRG",
+      "BH.A",
+      "FFIV",
+      "BH",
+      "LB"
+    ],
+    "m3": [
+      "MRNA",
+      "KOD",
+      "SLGL",
+      "ZS",
+      "SN",
+      "PANW",
+      "QLYS",
+      "KYMR",
+      "GRAL",
+      "TTAN",
+      "ACN"
+    ],
+    "m6": [
+      "MRNA",
+      "KOD",
+      "SLGL",
+      "ZS",
+      "SN",
+      "QLYS",
+      "ANF",
+      "DOCU",
+      "KYMR",
+      "RNG",
+      "GRAL",
+      "TXG",
+      "MGRT",
+      "OKTA",
+      "ELF"
+    ]
+  },
+  "cross": {
+    "persistent": [
+      "SLGL",
+      "ZS",
+      "KYMR"
+    ],
+    "newEntrants": [
+      "ATEX",
+      "FTNT",
+      "PRAX",
+      "CHTR",
+      "NET",
+      "LSCC",
+      "PNRG",
+      "BH.A",
+      "FFIV",
+      "BH",
+      "LB"
+    ],
+    "midTerm": [
+      "MRNA",
+      "KOD",
+      "SN",
+      "QLYS",
+      "GRAL",
+      "TTAN",
+      "ACN"
+    ],
+    "fading": [
+      "ANF",
+      "DOCU",
+      "RNG",
+      "TXG",
+      "MGRT",
+      "OKTA",
+      "ELF"
+    ]
+  },
+  "lists": {
+    "dollar": [
+      "MOD",
+      "COIN",
+      "DASH",
+      "CHTR",
+      "DXCM",
+      "VSXY",
+      "MMSI",
+      "IRTC",
+      "FRHC",
+      "SEZL",
+      "WGS",
+      "ECO",
+      "IDT"
+    ],
+    "m1": [
+      "SLGL",
+      "MOD",
+      "NFEGP",
+      "ATEX",
+      "INSM",
+      "PANW",
+      "AAON",
+      "FTNT",
+      "PRAX",
+      "ZS",
+      "CHTR",
+      "NET",
+      "LSCC",
+      "PNRG",
+      "AKAM",
+      "ARGX",
+      "BH.A",
+      "FFIV",
+      "BH",
+      "KYMR",
+      "CECO",
+      "LB"
+    ],
+    "m3": [
+      "KOD",
+      "SLGL",
+      "MRNA",
+      "ZS",
+      "SN",
+      "GKOS",
+      "QLYS",
+      "PTC",
+      "CRAI",
+      "KNSA",
+      "KYMR",
+      "FCN",
+      "GRAL",
+      "TTAN",
+      "IDXX",
+      "BAH",
+      "EPAM",
+      "CROX",
+      "EXPO",
+      "PANW",
+      "CBOE",
+      "ACN"
+    ],
+    "m6": [
+      "MRNA",
+      "KOD",
+      "SLGL",
+      "ZS",
+      "GKOS",
+      "KNSA",
+      "QLYS",
+      "ANF",
+      "PAYC",
+      "DOCU",
+      "RNG",
+      "SN",
+      "ECO",
+      "KYMR",
+      "TXG",
+      "GRAL",
+      "CRL",
+      "MANH",
+      "MGRT",
+      "OKTA",
+      "ELF",
+      "PCTY"
+    ],
+    "all": [
+      "SLGL",
+      "ZS",
+      "KYMR"
+    ]
+  }
+}
