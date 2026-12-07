@@ -18,6 +18,7 @@
 
 const fs = require('fs');
 const path = require('path');
+process.env.TG_ALLOW = 'listener';   // 명령에 대한 답은 정기 발송 끄기(state/tg-mute)와 상관없이 보낸다
 const { execFile, execFileSync } = require('child_process');
 const { paths, loadEnv, readJson, writeJson, ensureDir, say, today } = require('./lib/util');
 const { tg, notify, configured } = require('./lib/notify');

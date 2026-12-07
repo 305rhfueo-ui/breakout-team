@@ -57,13 +57,13 @@ async function rsSession() {
       nextKick = Date.now() + KICK_EVERY_MIN * 60e3;
       const k = kick();
       say('SYSTEM', `RS 갱신 실행 확인: ${k}`);
-      if (k === 'kicked') await require('./lib/notify').notify(`🔄 RS 사이트가 아직 ${got} 이라 갱신 작업을 직접 실행했습니다 (기다리는 세션 ${want}) — 보통 20~60분`);
-      else if (k.startsWith('fail') && !kickFailTold) { kickFailTold = true; await require('./lib/notify').notify(`⚠️ RS 갱신 작업을 직접 실행하지 못했습니다 (${k}) — 깃허브 Actions 에서 Update RS Data 를 수동 실행해 주세요`); }
+      if (k === 'kicked') await require('./lib/notify').notify(`🔄 RS 사이트가 아직 ${got} 이라 갱신 작업을 직접 실행했습니다 (기다리는 세션 ${want}) — 보통 20~60분`, { status: true });
+      else if (k.startsWith('fail') && !kickFailTold) { kickFailTold = true; await require('./lib/notify').notify(`⚠️ RS 갱신 작업을 직접 실행하지 못했습니다 (${k}) — 깃허브 Actions 에서 Update RS Data 를 수동 실행해 주세요`, { status: true }); }
     }
     if (Date.now() > until) {
       const msg = `⚠️ RS 사이트가 ${MAX_HOURS}시간 넘게 갱신되지 않았습니다 (지금 ${got || '?'} · 기다린 세션 ${want}). 낡은 데이터로 스캔하고, 밤 루프는 오늘 새로 사지 않습니다.`;
       say('WARN', msg);
-      await require('./lib/notify').notify(msg);
+      await require('./lib/notify').notify(msg, { status: true });
       process.exit(1);
     }
     say('SYSTEM', `RS 사이트 아직 ${got || '?'} (기다리는 세션 ${want}) — ${EVERY_MIN}분 뒤 다시`);

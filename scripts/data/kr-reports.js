@@ -109,12 +109,15 @@ async function getReports(ticker, opts = {}) {
     pdfUrl: x.secureId ? `${PDF_BASE}/${x.secureId}.pdf` : null,
     // 투자의견 필드는 존재하나 관측상 전부 빈 문자열 → 있으면 쓰고 없으면 null
     opinion: (x.rptopninvest || '').trim() || null,
-  })).filter((r) => r.title);
+  })).filter((r) => r.title)
+    // 제목 검색은 글자 일부도 맞춘다 — "NYS:A" 가 "NYS:ANET"·"NYS:ABBV" 리포트까지 잡았다(2026-12-03 애질런트 39건). 코드 뒤가 끊기는 것만 남긴다.
+    .filter((r) => opts.keyword || !r.title.includes(searchStr) || new RegExp(`${searchStr.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}(?![A-Z0-9.])`).test(r.title));
+  const exact = !opts.keyword && reports.length !== list.length;
 
   return {
     ok: true, ticker: t, info,
     searchStr,
-    total: data.totCount != null ? data.totCount : reports.length,
+    total: exact ? reports.length : (data.totCount != null ? data.totCount : reports.length),
     reports,
     period: { from: ymd(start), to: ymd(end) },
     source_url: 'https://www.truefriend.com/main/bond/research/_static/TF03cc030300.jsp',

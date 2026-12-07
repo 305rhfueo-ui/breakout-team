@@ -18,7 +18,6 @@ const { loadEnv, paths, say, today, writeWindowData, readJson, writeJson, num, r
 const TH = 0.25, VOLK = 1, CAP = 200, KEEP = 25;   // 폭 기준 · 거래량 배수(50일) · 봉 상한 · 화면에 남길 세션 수
 const FILE = path.join(paths.dashboardData, 'bbsqueeze.js');
 const STATE = path.join(paths.root, 'state', 'bbsqueeze', 'last.json');
-const HIST = 'https://305rhfueo-ui.github.io/RS_Investment/static/history/result_';
 
 const sma = (a, n) => a.map((_, i) => (i + 1 < n ? null : a.slice(i + 1 - n, i + 1).reduce((s, x) => s + x, 0) / n));
 // 볼린저(20·2σ · 표본표준편차 — RS 사이트 pandas std 와 같음) → { bbw, up, lo }
@@ -49,23 +48,6 @@ function judge(bars) {
   return { pass: rows.slice(0, 3).every((r) => r.status === 'ok'), rows, volX: round(volX, 2), bbwPrev: round(p.bbw, 3), bbw: round(b.bbw, 3), aboveUp: c[D] > b.up, expand: b.up > p.up && b.lo < p.lo, close: round(c[D], 2) };
 }
 
-// 사이트 히스토리(전날 라벨)의 BBWTHD — 라벨은 UTC 완료일이라 하루씩 거슬러 찾는다
-async function prevBbw(label) {
-  const { fetchText, parseLooseJson } = require('./fetch-rs-data');
-  const cache = require('./lib/cache');
-  for (let k = 1; k <= 6; k++) {
-    const d = new Date(`${label}T00:00:00Z`); d.setUTCDate(d.getUTCDate() - k);
-    const key = d.toISOString().slice(0, 10);
-    const map = await cache.through('rsHistoryBbw', key, async () => {
-      try { const j = parseLooseJson(await fetchText(`${HIST}${key}.json`, 40000)); const m = {}; for (const r of (Array.isArray(j) ? j : j.data || [])) if (r.Ticker && r.BBWTHD != null) m[r.Ticker] = r.BBWTHD; return m; }
-      catch (e) { return null; }
-    }, cache.DAY * 30);
-    if (map && Object.keys(map).length) return { date: key, map };
-  }
-  const last = readJson(STATE, null);   // 히스토리를 못 받으면 지난 실행이 남긴 당일 폭
-  return last && last.label && last.label < label ? { date: last.label, map: last.bbw } : null;
-}
-
 const pctTop = (p) => (p == null ? null : round(100 - p, 1));   // 백분위 → 상위 %
 function entry(r, j, session) {
   const p = r.__p || {};
@@ -93,8 +75,10 @@ async function main() {
   const { isEtf } = require('./lib/util');
   const { rows, meta } = await fetchRsData();
   const label = String(meta.last_updated || today()).slice(0, 10);
+  const SS = require('./lib/site-session'), cut = SS.sessionOf(meta) || require('./lib/market-calendar').prevTradingDay(label);   // 사이트 자료의 장 (last_updated 시각 기준)
   rankPercentiles(rows);
-  const prev = await prevBbw(label);
+  SS.remember(cut, rows);
+  const prev = await SS.prevBbw(cut);
   if (!prev) { say('WARN', '하율: 전날 볼린저 폭을 못 구해 건너뜀'); return { ok: false }; }
   const bbwToday = {}; for (const r of rows) if (r.Ticker && r.BBWTHD != null) bbwToday[r.Ticker] = r.BBWTHD;
   writeJson(STATE, { label, bbw: bbwToday });
@@ -103,9 +87,9 @@ async function main() {
   const take = pre.slice(0, cap), scan = { universe: rows.length, prefilter: pre.length, fetched: take.length, capDropped: Math.max(0, pre.length - cap), prevDate: prev.date };
   say('SYSTEM', `하율: ${label} · 전날 폭(${prev.date}) ≤ ${TH} & 상승 → ${pre.length}종목 (봉 ${take.length})`);
   const { results } = await fetchMany(take.map((r) => r.Ticker), { range: '2y', label: '하율 봉', budgetMs: 240000 });
-  // 사이트 자료(라벨 = UTC 완료일)의 장 = 라벨 전날까지의 마지막 봉. 사이트가 아직 안 바뀐 아침에 야후 봉이 하루 앞서 있어도 같은 장으로 맞춘다(2026-11-19 실측)
-  const barsOf = (t) => { const r = results.get(String(t).toUpperCase()); return r && r.ok ? r.bars.filter((b) => barDateET(b.t) < label) : null; };
-  const session = take.map((r) => barsOf(r.Ticker)).filter((b) => b && b.length).map((b) => barDateET(b[b.length - 1].t)).sort().pop() || label;
+  // 사이트 자료의 장(cut)까지만 쓴다. 사이트가 아직 안 바뀐 아침에 야후 봉이 하루 앞서 있어도 같은 장으로 맞춘다(2026-11-19 실측)
+  const barsOf = (t) => { const r = results.get(String(t).toUpperCase()); return r && r.ok ? r.bars.filter((b) => barDateET(b.t) <= cut) : null; };
+  const session = take.map((r) => barsOf(r.Ticker)).filter((b) => b && b.length).map((b) => barDateET(b[b.length - 1].t)).sort().pop() || cut;
   const items = [];
   for (const r of take) { const b = barsOf(r.Ticker); const j = b && judge(b); if (j && j.pass && barDateET(b[b.length - 1].t) === session) items.push(entry(r, j, session)); }
   const rose = (x) => [x.ret.m1, x.ret.m3, x.ret.m6].some((v) => v != null && v >= 30);   // 크게 오른 종목 먼저 (같은 날 사용자: "크게 상승한 종목 중 횡보하다 거래량 폭발") — 거르지는 않는다
