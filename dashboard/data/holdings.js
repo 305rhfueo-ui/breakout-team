@@ -1,5 +1,5 @@
 window.HOLDINGS_DATA = {
-  "updated": "2026-12-07T13:00:09.095Z",
+  "updated": "2026-12-07T22:10:08.284Z",
   "source": "trades.json",
   "sourceUrl": "https://305rhfueo-ui.github.io/trading-journal/",
   "holdings": [
@@ -7,6 +7,21 @@ window.HOLDINGS_DATA = {
       "ticker": "PLTR",
       "side": "long",
       "items": [
+        {
+          "type": "news",
+          "title": "Palantir’s $300 Million Poland Deal May Reveal What Wall Street Is Missing",
+          "url": "https://www.nasdaq.com/articles/palantirs-300-million-poland-deal-may-reveal-what-wall-street-missing",
+          "date": "2026-12-06",
+          "publisher": "MarketBeat",
+          "ko": "번스타인, 팔란티어 목표가 274달러로 아웃퍼폼 개시",
+          "tone": "good",
+          "isNew": true,
+          "headline": "번스타인, 팔란티어 목표가 274달러로 아웃퍼폼 개시",
+          "easy": "번스타인 SocGen 그룹이 11월 30일 팔란티어(PLTR)에 대해 투자의견 아웃퍼폼, 목표주가 274달러로 분석을 시작했다. 목표가는 약 179달러 수준이던 주가 대비 50% 넘는 상승 여력을 뜻한다. 제목에는 3억 달러 규모의 폴란드 계약도 언급됐지만, 본문이 없어 세부 내용은 기사에 안 나왔다.",
+          "whyMatters": "보유 포지션에는 월가의 강한 긍정 평가라 우호적인 소식이다. 다만 목표가는 증권사 전망일 뿐 실제 주가를 보장하지 않는다.",
+          "quote": null,
+          "read": false
+        },
         {
           "type": "news",
           "title": "Here's What Would Get Me off the Sidelines on Palantir Stock",
@@ -83,21 +98,6 @@ window.HOLDINGS_DATA = {
           "read": false
         },
         {
-          "type": "news",
-          "title": "Why Palantir Stock Just Popped",
-          "url": "https://www.nasdaq.com/articles/why-palantir-stock-just-popped",
-          "date": "2026-12-01",
-          "publisher": "The Motley Fool",
-          "ko": "번스타인, 팔란티어 매수 의견·목표가 274달러로 분석 개시",
-          "tone": "good",
-          "isNew": false,
-          "headline": "번스타인, 팔란티어 매수 의견·목표가 274달러로 분석 개시",
-          "easy": "투자은행 번스타인이 팔란티어에 대한 분석을 새로 시작하며 매수 의견과 목표주가 274달러를 제시했다. 이 소식에 주가가 오른 것으로 제목에 나온다. 기사 본문은 확인하지 못해 자세한 근거는 알 수 없다.",
-          "whyMatters": "가격이 오르면 이익인 보유 포지션에는 긍정적인 소식이다. 다만 목표가는 증권사 의견일 뿐 주가를 보장하지 않는다.",
-          "quote": null,
-          "read": false
-        },
-        {
           "type": "cnbc",
           "title": "Tuesday's big analyst calls: SpaceX, Tesla, Anthropic, Meta, Teva, Palantir & more",
           "url": "https://www.cnbc.com/2026/12/01/biggest-analyst-calls-tuesday-from-stocks-like-spacex.html",
@@ -124,21 +124,6 @@ window.HOLDINGS_DATA = {
           "headline": "번스타인의 팔란티어 60% 상승 전망, 본문은 못 읽음",
           "easy": "제목에 따르면 번스타인이 팔란티어가 60% 오를 수 있다고 봤다. 하지만 기사 본문에는 저작권 문구만 있어 근거나 목표 시점은 기사에 안 나왔다.",
           "whyMatters": "보유 중인 입장에서 증권사의 낙관적 전망이라는 점은 참고할 만하다. 다만 근거를 확인할 수 없어 판단 자료로 쓰기엔 부족하다.",
-          "quote": null,
-          "read": false
-        },
-        {
-          "type": "report",
-          "title": "[팔란티어 테크 (NAS:PLTR)] AI 도입을 실적으로 증명",
-          "url": "https://rreport.einfomax.co.kr/report/eqmzimgzlgkgeglgcgxegcq.pdf",
-          "date": "2026-11-23",
-          "publisher": "한화증권 신승윤",
-          "ko": "팔란티어, 매출·EPS 모두 시장 예상 웃돌았다",
-          "tone": "good",
-          "isNew": false,
-          "headline": "팔란티어, 매출·EPS 모두 시장 예상 웃돌았다",
-          "easy": "증권사 요약에 따르면 팔란티어 매출은 23.1억 달러(전년比 +95.9%)로 컨센서스 21.7억 달러를 넘었고, 조정 EPS도 0.44달러로 컨센서스 0.41달러보다 높았다. 상업 부문(+113.3%)과 정부 부문(+81.7%)이 함께 늘었다. 가이던스는 4분기 매출 26.5억 달러, 2026년 연간 매출 85.3억 달러, FCF 49억 달러다.",
-          "whyMatters": "실적과 가이던스가 모두 좋아 가격 상승이 이익인 보유자에게는 우호적인 내용이다. 다만 주가 반응이나 밸류에이션은 요약에 나오지 않았다.",
           "quote": null,
           "read": false
         }
