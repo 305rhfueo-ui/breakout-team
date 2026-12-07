@@ -1,0 +1,168 @@
+{
+ "ticker": "HEI.A",
+ "news": [
+  {
+   "title": "Down 15.0% in 4 Weeks, Here's Why Heico (HEI.A) Looks Ripe for a Turnaround",
+   "url": "https://www.nasdaq.com/articles/down-150-4-weeks-heres-why-heico-heia-looks-ripe-turnaround",
+   "date": "2026-09-21",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Looking for a Growth Stock? 3 Reasons Why Heico (HEI.A) is a Solid Choice",
+   "url": "https://www.nasdaq.com/articles/looking-growth-stock-3-reasons-why-heico-heia-solid-choice",
+   "date": "2026-09-18",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Heico (HEI.A) Loses 10.0% in 4 Weeks, Here's Why a Trend Reversal May be Around the Corner",
+   "url": "https://www.nasdaq.com/articles/heico-heia-loses-100-4-weeks-heres-why-trend-reversal-may-be-around-corner",
+   "date": "2026-09-03",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "3 Reasons Why Growth Investors Shouldn't Overlook Heico (HEI.A)",
+   "url": "https://www.nasdaq.com/articles/3-reasons-why-growth-investors-shouldnt-overlook-heico-heia",
+   "date": "2026-09-02",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Wells Fargo Initiates Coverage of HEICO (HEI.A) with Equal-Weight Recommendation",
+   "url": "https://www.nasdaq.com/articles/wells-fargo-initiates-coverage-heico-heia-equal-weight-recommendation",
+   "date": "2026-04-01",
+   "publisher": "Fintel"
+  }
+ ],
+ "filings": [
+  {
+   "form": "8-K",
+   "filingDate": "2026-08-25",
+   "reportDate": "2026-08-25",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/46619/000004661926000018/hei-20260825.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-07-16",
+   "reportDate": "2026-07-13",
+   "items": [
+    "1.01",
+    "2.03",
+    "7.01",
+    "8.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "중요 계약 체결",
+    "2.03",
+    "Reg FD 공시",
+    "기타 중요사건",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/46619/000121390026078776/ea0298133-8k_heico.htm",
+   "description": "CURRENT REPORT"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-06-17",
+   "reportDate": "2026-06-11",
+   "items": [
+    "1.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "중요 계약 체결",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/46619/000121390026069674/ea0294696-8k_heico.htm",
+   "description": "CURRENT REPORT"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-05-27",
+   "reportDate": "2026-05-27",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/46619/000004661926000012/hei-20260527.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-03-17",
+   "reportDate": "2026-03-13",
+   "items": [
+    "5.07"
+   ],
+   "itemsKo": [
+    "주주총회 표결"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/46619/000004661926000007/hei-20260313.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-02-25",
+   "reportDate": "2026-02-25",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/46619/000004661926000003/hei-20260225.htm",
+   "description": "8-K"
+  }
+ ],
+ "financials": null,
+ "krReports": null,
+ "site": {
+  "targetStatus": false,
+  "saleCy": 20.55,
+  "saleNy": 11.39,
+  "epsCy": null,
+  "epsNy": null,
+  "cyTrend": null,
+  "nyTrend": null,
+  "newHigh52": false,
+  "bbCenterBrk5d": false,
+  "fs": {
+   "sale": [
+    23.13,
+    25.31,
+    14.4
+   ],
+   "ni": [
+    32.76,
+    49.11,
+    13.24
+   ],
+   "opm": [
+    25.14,
+    25.47,
+    22.05
+   ],
+   "updated": "2026-09-08 08:23:36"
+  }
+ }
+}

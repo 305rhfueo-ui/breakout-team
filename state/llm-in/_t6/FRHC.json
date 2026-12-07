@@ -1,0 +1,630 @@
+{
+ "ticker": "FRHC",
+ "date": "2026-12-08",
+ "session": "2026-12-07",
+ "source": "list",
+ "plan": {
+  "ticker": "FRHC",
+  "name": "프리덤 홀딩",
+  "sector": "Financial Services",
+  "industry": "Financial Conglomerates",
+  "price": 143.02000427246094,
+  "grade": "C",
+  "state": "pre",
+  "pivot": 190.6,
+  "stop": 177.34,
+  "distToPivotPct": -24.96,
+  "distToPivotAdr": -2.69,
+  "riskPerSharePct": 6.96,
+  "adrPct": 9.27,
+  "extensionAdr": -1.51,
+  "breakDate": null,
+  "metrics": {
+   "baseBars": 40,
+   "baseWeeks": 8,
+   "depthPct": 39.4,
+   "priorMovePct": 32.3,
+   "higherLows": 0,
+   "contraction": 1.11,
+   "closeRange10Adr": 3.4,
+   "surf10": -1.51,
+   "surf20": -1.33,
+   "slope20": -4.06,
+   "baseLow": 115.58,
+   "lastSwingLow": 134.64
+  },
+  "reasons": [
+   "선행 상승 +32%",
+   "베이스 8주",
+   "✗ 깊이 39.4%",
+   "✗ 저점 상승 0회",
+   "✗ 진폭 1.11배 · 10일 종가폭 3.4 ADR",
+   "✗ 10일선 -1.5 ADR · 20일선 -1.3 ADR",
+   "✗ 20일선 기울기 -4.06%"
+  ],
+  "earnings": null
+ },
+ "site": {
+  "rs": {
+   "m1": {
+    "v": -0.182137030300404,
+    "pct": 2.299368800721371
+   },
+   "m3": {
+    "v": -0.03784398568041841,
+    "pct": 25.202885482416594
+   },
+   "m6": {
+    "v": 0.16986026647588284,
+    "pct": 58.385933273219116
+   }
+  },
+  "ret1m": -20.03,
+  "ret3m": -13.58,
+  "ret6m": 5.43,
+  "marketCap": "8.36B",
+  "volx": 2.05,
+  "volSurgeWk": 1.29,
+  "high52": 75.04,
+  "newHigh52": false,
+  "adr": 9.27,
+  "div50": -15.66,
+  "div200": -7.29,
+  "targetStatus": false,
+  "saleCy": null,
+  "saleNy": null,
+  "epsCy": null,
+  "epsNy": null,
+  "cyTrend": null,
+  "nyTrend": null,
+  "est": {
+   "cyCur": null,
+   "cy30": null,
+   "nyCur": null,
+   "ny30": null
+  },
+  "fs": {
+   "sale": [
+    39.8,
+    71.75,
+    -5.41
+   ],
+   "ni": [
+    -15.25,
+    "흑자전환",
+    -2.61
+   ],
+   "opm": [
+    5.57,
+    4.69,
+    14.94
+   ],
+   "updated": "2026-09-08 06:12:40"
+  },
+  "qualifiedBy": [],
+  "top2Since": {
+   "m1": null,
+   "m3": null,
+   "m6": null
+  },
+  "top2Streak": {
+   "m1": 0,
+   "m3": 0,
+   "m6": 0
+  }
+ },
+ "eye": null,
+ "detail": {
+  "fetchedAt": "2026-12-08",
+  "nameKo": "프리덤 홀딩",
+  "nameEn": "FREEDOM HOLDING CORP",
+  "financials": {
+   "profitLabel": "영업이익",
+   "marginLabel": "영업이익률",
+   "unit": "USD",
+   "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000924805&type=10-Q",
+   "quarters": [
+    {
+     "periodEnd": "2026-09-30",
+     "derived": false,
+     "revenue": 910112000,
+     "profit": null,
+     "netIncome": 46525000,
+     "margin": null,
+     "yoy": {
+      "revenue": 80.7,
+      "profit": null,
+      "netIncome": 30.3,
+      "priorEnd": "2025-09-30"
+     }
+    },
+    {
+     "periodEnd": "2026-06-30",
+     "derived": false,
+     "revenue": 732527000,
+     "profit": null,
+     "netIncome": 31660000,
+     "margin": null,
+     "yoy": {
+      "revenue": 39.8,
+      "profit": null,
+      "netIncome": -15.2,
+      "priorEnd": "2025-06-30"
+     }
+    },
+    {
+     "periodEnd": "2026-03-31",
+     "derived": true,
+     "revenue": 503140000,
+     "profit": null,
+     "netIncome": 7976000,
+     "margin": null,
+     "yoy": {
+      "revenue": 68.6,
+      "profit": null,
+      "netIncome": 105.3,
+      "priorEnd": "2025-03-31"
+     }
+    },
+    {
+     "periodEnd": "2025-12-31",
+     "derived": false,
+     "revenue": 628621000,
+     "profit": null,
+     "netIncome": 76235000,
+     "margin": null,
+     "yoy": {
+      "revenue": -5.4,
+      "profit": null,
+      "netIncome": -2.6,
+      "priorEnd": "2024-12-31"
+     }
+    }
+   ]
+  },
+  "news": {
+   "items": [
+    {
+     "title": "Freedom Holding, CEO Turlov Vow To Fight SEC Lawsuit, Reject Allegations",
+     "url": "https://www.nasdaq.com/articles/freedom-holding-ceo-turlov-vow-fight-sec-lawsuit-reject-allegations",
+     "date": "2026-12-06",
+     "publisher": "RTTNews"
+    },
+    {
+     "title": "Freedom Holding Stock Just Crashed 25% After an SEC Lawsuit. Here's What Shareholders Need to Know",
+     "url": "https://www.nasdaq.com/articles/freedom-holding-stock-just-crashed-25-after-sec-lawsuit-heres-what-shareholders-need-know",
+     "date": "2026-12-05",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "Freedom Holding Enters Oversold Territory (FRHC)",
+     "url": "https://www.nasdaq.com/articles/freedom-holding-enters-oversold-territory-frhc",
+     "date": "2026-11-17",
+     "publisher": "BNK Invest"
+    },
+    {
+     "title": "Freedom Holding Corp. Subsidiary Enters into $1,160,000,000 Bond Investment Agreement",
+     "url": "https://www.nasdaq.com/articles/freedom-holding-corp-subsidiary-enters-1160000000-bond-investment-agreement",
+     "date": "2026-10-29",
+     "publisher": "Fintel"
+    },
+    {
+     "title": "Freedom Holding Corp. Bottom Line Rises In Full Year",
+     "url": "https://www.nasdaq.com/articles/freedom-holding-corp-bottom-line-rises-full-year",
+     "date": "2026-06-02",
+     "publisher": "RTTNews"
+    },
+    {
+     "title": "Monday 3/2 Insider Buying Report: FOUR, FRHC",
+     "url": "https://www.nasdaq.com/articles/monday-3-2-insider-buying-report-four-frhc",
+     "date": "2026-03-02",
+     "publisher": "BNK Invest"
+    },
+    {
+     "title": "Freedom Holding Corp. Q3 Profit Retreats",
+     "url": "https://www.nasdaq.com/articles/freedom-holding-corp-q3-profit-retreats",
+     "date": "2026-02-10",
+     "publisher": "RTTNews"
+    },
+    {
+     "title": "Relative Strength Alert For Freedom Holding",
+     "url": "https://www.nasdaq.com/articles/relative-strength-alert-freedom-holding",
+     "date": "2026-02-03",
+     "publisher": "BNK Invest"
+    }
+   ]
+  },
+  "filings": [
+   {
+    "form": "8-K",
+    "filingDate": "2026-10-29",
+    "itemsKo": [
+     "중요 계약 체결",
+     "2.03",
+     "3.02",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/924805/000092480526000055/frhc-20261029.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-09-17",
+    "itemsKo": [
+     "주주총회 표결"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/924805/000092480526000051/frhc-20260917.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-07-10",
+    "itemsKo": [
+     "임원 변동",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/924805/000092480526000028/frhc-20260710.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-07-10",
+    "itemsKo": [
+     "3.02",
+     "Reg FD 공시",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/924805/000092480526000026/frhc-20260710.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-06-29",
+    "itemsKo": [
+     "임원 변동"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/924805/000092480526000020/frhc-20260629.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-06-12",
+    "itemsKo": [
+     "Reg FD 공시",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/924805/000092480526000015/frhc-20260612.htm"
+   }
+  ],
+  "krReports": {
+   "total": 0,
+   "reports": []
+  }
+ },
+ "detailNote": null,
+ "reportPdfs": [],
+ "cnbc": [],
+ "kis": {
+  "ticker": "FRHC",
+  "fetchedAt": "2026-12-08",
+  "source": "한국투자증권 Open API",
+  "per": 52.02,
+  "pbr": 4.37,
+  "eps": 2.65,
+  "bps": 31.6,
+  "shares": 63804800,
+  "marketCapM": 8805,
+  "high52": 190.6,
+  "high52Date": "2026-11-03",
+  "low52": 107.975,
+  "low52Date": "2026-02-19",
+  "last": 138,
+  "prevClose": 131.01,
+  "nameKo": "프리덤 홀딩",
+  "nameEn": "FREEDOM HOLDING CORP",
+  "listedOn": "2019-10-15",
+  "exchange": "나스닥",
+  "listedShares": 63804800
+ },
+ "estimates": {
+  "ticker": "FRHC",
+  "url": "https://finance.yahoo.com/quote/FRHC/analysis/",
+  "fetchedAt": "2026-12-08",
+  "source": "Yahoo Finance",
+  "periods": [
+   {
+    "period": "0q",
+    "endDate": null,
+    "eps": null,
+    "epsLow": null,
+    "epsHigh": null,
+    "epsYearAgo": null,
+    "epsAnalysts": null,
+    "epsGrowth": null,
+    "epsCur": null,
+    "rev": 0,
+    "revAnalysts": 0,
+    "revYearAgo": null,
+    "revGrowth": null,
+    "revCur": null
+   },
+   {
+    "period": "+1q",
+    "endDate": "2022-09-30",
+    "eps": null,
+    "epsLow": null,
+    "epsHigh": null,
+    "epsYearAgo": null,
+    "epsAnalysts": null,
+    "epsGrowth": null,
+    "epsCur": null,
+    "rev": 0,
+    "revAnalysts": 0,
+    "revYearAgo": null,
+    "revGrowth": null,
+    "revCur": null
+   },
+   {
+    "period": "0y",
+    "endDate": "2023-03-31",
+    "eps": null,
+    "epsLow": null,
+    "epsHigh": null,
+    "epsYearAgo": null,
+    "epsAnalysts": null,
+    "epsGrowth": null,
+    "epsCur": null,
+    "rev": 0,
+    "revAnalysts": 0,
+    "revYearAgo": null,
+    "revGrowth": null,
+    "revCur": null
+   },
+   {
+    "period": "+1y",
+    "endDate": null,
+    "eps": null,
+    "epsLow": null,
+    "epsHigh": null,
+    "epsYearAgo": null,
+    "epsAnalysts": null,
+    "epsGrowth": null,
+    "epsCur": null,
+    "rev": 0,
+    "revAnalysts": 0,
+    "revYearAgo": null,
+    "revGrowth": null,
+    "revCur": null
+   }
+  ],
+  "changes": [
+   {
+    "period": "0q",
+    "endDate": null,
+    "cur": null,
+    "now": null,
+    "d7": null,
+    "d30": null,
+    "d90": null,
+    "ago90": null,
+    "up7": null,
+    "up30": null,
+    "down7": null,
+    "down30": null
+   },
+   {
+    "period": "+1q",
+    "endDate": "2022-09-30",
+    "cur": null,
+    "now": null,
+    "d7": null,
+    "d30": null,
+    "d90": null,
+    "ago90": null,
+    "up7": null,
+    "up30": null,
+    "down7": null,
+    "down30": null
+   },
+   {
+    "period": "0y",
+    "endDate": "2023-03-31",
+    "cur": null,
+    "now": null,
+    "d7": null,
+    "d30": null,
+    "d90": null,
+    "ago90": null,
+    "up7": null,
+    "up30": null,
+    "down7": null,
+    "down30": null
+   },
+   {
+    "period": "+1y",
+    "endDate": null,
+    "cur": null,
+    "now": null,
+    "d7": null,
+    "d30": null,
+    "d90": null,
+    "ago90": null,
+    "up7": null,
+    "up30": null,
+    "down7": null,
+    "down30": null
+   }
+  ],
+  "surprises": [
+   {
+    "quarter": "2022-03-31",
+    "actual": -1.62,
+    "estimate": 1.14,
+    "surprisePct": -242.1,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2021-12-31",
+    "actual": 0.85,
+    "estimate": 1.02,
+    "surprisePct": -16.7,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2021-09-30",
+    "actual": 3.44,
+    "estimate": 0.91,
+    "surprisePct": 278,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2021-06-30",
+    "actual": 0.87,
+    "estimate": 0.82,
+    "surprisePct": 6.1,
+    "cur": "USD"
+   }
+  ],
+  "beats": 2,
+  "ratings": {
+   "upgrades": 0,
+   "downgrades": 0,
+   "initiations": 0,
+   "ptRaised": 0,
+   "ptLowered": 0,
+   "total": 0,
+   "recent": []
+  },
+  "nextEarnings": {
+   "date": "2027-02-08",
+   "upcoming": true,
+   "estimated": true
+  }
+ },
+ "chart": {
+  "lastBar": "2026-12-07",
+  "numbers": {
+   "price": 143.02,
+   "ma20": 160.69,
+   "ma50": 169.58,
+   "ma150": 158.4,
+   "distMA50": -15.66,
+   "periodHigh": 194.01,
+   "pullbackFromHigh": -26.28,
+   "volRatio20": 2.16,
+   "dryUpRatio": 1.96
+  },
+  "last10": [
+   {
+    "d": "2026-11-23",
+    "o": 158.4,
+    "h": 165.3,
+    "l": 151.71,
+    "c": 164.25,
+    "v": 166100,
+    "clsPos": 92,
+    "gapPct": 2.02
+   },
+   {
+    "d": "2026-11-24",
+    "o": 164.11,
+    "h": 172.1,
+    "l": 162.04,
+    "c": 171.29,
+    "v": 130100,
+    "clsPos": 92,
+    "gapPct": -0.09
+   },
+   {
+    "d": "2026-11-25",
+    "o": 170.55,
+    "h": 178.96,
+    "l": 167,
+    "c": 175.58,
+    "v": 167700,
+    "clsPos": 72,
+    "gapPct": -0.43
+   },
+   {
+    "d": "2026-11-27",
+    "o": 176.14,
+    "h": 177.21,
+    "l": 165.1,
+    "c": 169.01,
+    "v": 61100,
+    "clsPos": 32,
+    "gapPct": 0.32
+   },
+   {
+    "d": "2026-11-30",
+    "o": 168.72,
+    "h": 170.96,
+    "l": 160.24,
+    "c": 168.94,
+    "v": 175600,
+    "clsPos": 81,
+    "gapPct": -0.17
+   },
+   {
+    "d": "2026-12-01",
+    "o": 167.34,
+    "h": 167.34,
+    "l": 156.45,
+    "c": 163.02,
+    "v": 96300,
+    "clsPos": 60,
+    "gapPct": -0.95
+   },
+   {
+    "d": "2026-12-02",
+    "o": 164.79,
+    "h": 170,
+    "l": 159.43,
+    "c": 168.15,
+    "v": 175200,
+    "clsPos": 82,
+    "gapPct": 1.09
+   },
+   {
+    "d": "2026-12-03",
+    "o": 165.97,
+    "h": 177.05,
+    "l": 163.34,
+    "c": 175.62,
+    "v": 133600,
+    "clsPos": 90,
+    "gapPct": -1.3
+   },
+   {
+    "d": "2026-12-04",
+    "o": 142.42,
+    "h": 144.75,
+    "l": 115.58,
+    "c": 131.01,
+    "v": 1428100,
+    "clsPos": 53,
+    "gapPct": -18.9
+   },
+   {
+    "d": "2026-12-07",
+    "o": 125.5,
+    "h": 144,
+    "l": 124.12,
+    "c": 143.02,
+    "v": 519772,
+    "clsPos": 95,
+    "gapPct": -4.21
+   }
+  ],
+  "png3m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/FRHC-3m.png",
+  "png6m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/FRHC-6m.png"
+ },
+ "market": {
+  "verdict": "red",
+  "ko": "🔴 10일선이 20일선 아래 34일째(2026-10-19부터) — 새로 사지 않고, 들고 있는 것도 정리 검토",
+  "finraKo": "🟢 빚내서 산 주식(마진부채)이 1년 전보다 +22.4% — 정상 범위",
+  "finraLevel": "normal"
+ },
+ "nDeep": null
+}

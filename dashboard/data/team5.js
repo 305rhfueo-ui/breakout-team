@@ -1508,22 +1508,22 @@ window.TEAM5_DATA = {
       ],
       "report": {
         "status": "done",
-        "researchedOn": "2026-12-02",
-        "carried": true,
-        "headline": "공급이 빠듯한 가운데 정제마진이 사상 최대 수준으로 뛰어 정유업종이 업종 순위 3위에 올랐다.",
-        "summary": "중동·러시아의 제품 공급 차질과 낮은 재고로 정유 수급이 빠듯해지면서 정제마진(원유를 석유제품으로 바꿔 남기는 이익)이 크게 올랐다. 발레로 에너지는 3분기 영업이익이 91억달러로 전분기보다 75% 늘어, 이런 마진 강세가 실적으로 확인됐다. 베네수엘라 중질유 공급 확대 기대도 업종 강세를 받치는 요인으로 꼽힌다. 다만 CNBC는 11월 말 정유주 거래가 끝난 듯하다는 시각을 전했고, 한화증권은 베네수엘라 협정의 단기 효과가 제한적이라고 봤다. 마진 강세가 이어지는지가 관건이다.",
+        "researchedOn": "2026-12-08",
+        "carried": false,
+        "headline": "중동·러시아 공급 차질과 낮은 재고로 정제마진(원유를 석유제품으로 바꿔 남기는 이익)이 높게 유지돼 정유업종이 상위입니다.",
+        "summary": "중동·러시아의 석유제품 공급 정상화가 늦어지고 재고가 낮아 정유 수급이 빠듯합니다. 미국 정유사는 설비를 거의 풀가동하는데도 디젤·휘발유 재고가 10년 내 최저 수준이라 정제마진이 높습니다. 발레로는 3분기 정제마진이 크게 올라 사상 최대 주당순이익을 냈습니다. 다만 CNBC는 11월 말 정유주 최대 수익 거래가 끝난 듯하다고 짚었고, 일부 종목은 최근 4주간 크게 하락했습니다. 마진이 이어지는지가 관건입니다.",
         "whyLeading": [
           {
             "id": "w1",
-            "statement": "신한투자증권은 중동·러시아의 공급 정상화가 늦어지고 제품 재고가 낮아 정유업의 수급이 3분기에도 빠듯했다고 봤다.",
+            "statement": "신한투자증권은 중동·러시아의 제품 공급 정상화 지연과 낮은 재고로 정유 수급이 빠듯하며, 정제마진 하단이 지지될 것으로 봤습니다.",
             "evidence_level": "sourced",
             "sources": [
               {
                 "title": "[발레로 에너지 (NYS:VLO)] 한 단계 높아진 정제마진",
                 "publisher": "신한투자증권(연합인포맥스)",
-                "url": "https://rreport.einfomax.co.kr/report/eqmgmxlmmzkzimigcgxegcg.pdf",
+                "url": "https://rreport.einfomax.co.kr/report/eqmgmxlmmzkzimigcgxegcl.pdf",
                 "date": "2026-10-26",
-                "quote": "중동·러시아의 제품 공급 정상화 지연과 낮은 제품 재고로 글로벌 정유 산 업의 타이트한 수급은 3분기에도 재확인.",
+                "quote": "중동·러시아의 제품 공급 정상화 지연과 낮은 제품 재고로 글로벌 정유 산 업의 타이트한 수급은 3분기에도 재확인. 수요 둔화 우려에도 제한적인 신 규 증설과 재고 재축적 수요가 정제마진 하단을 지지할 전망",
                 "verified": "ok",
                 "httpStatus": 200
               }
@@ -1531,15 +1531,15 @@ window.TEAM5_DATA = {
           },
           {
             "id": "w2",
-            "statement": "메리츠증권은 정유설비 공급 여력이 제한된 상황에 중동·러시아 공급 차질이 겹쳐 정제마진 강세가 나타났다고 분석했다. 미국 정유사 가동률이 98%인데도 재고가 10년 최저 수준이라는 점을 근거로 들었다.",
+            "statement": "메리츠증권은 미국 정유사 가동률이 98%인데도 디젤·휘발유 재고가 최근 10개년 최저 수준으로 줄어 공급이 빠듯하다고 짚었습니다.",
             "evidence_level": "sourced",
             "sources": [
               {
                 "title": "[발레로 에너지 (NYS:VLO)] 정유업 = Printing Money",
                 "publisher": "메리츠증권(연합인포맥스)",
-                "url": "https://rreport.einfomax.co.kr/report/eqlmkglqgqeclzzgcgxegcg.pdf",
+                "url": "https://rreport.einfomax.co.kr/report/eqlmkglqgqeclzzgcgxegcl.pdf",
                 "date": "2026-09-15",
-                "quote": "글로벌 정유설비 공급 여력이 제한적인 상황에 중동 및 러시아의 공급 차질이 더해지며 정제마진 강세를 견인- 미국 정유사 가동률이 98%임에도 디젤, 휘발유 재고 수준은 최근 10개년 최저 수준 감소하는 타이트한 공급 여건",
+                "quote": "미국 정유사 가동률이 98%임에도 디젤, 휘발유 재고 수준은 최근 10개년 최저 수준 감소하는 타이트한 공급 여건",
                 "verified": "ok",
                 "httpStatus": 200
               }
@@ -1547,31 +1547,15 @@ window.TEAM5_DATA = {
           },
           {
             "id": "w3",
-            "statement": "마진 강세는 실적으로 이어졌다. 발레로는 3분기 영업이익 91억달러로 전분기보다 75% 늘었다.",
+            "statement": "공급 차질로 디젤 마진이 오르고 중질유 할인폭이 커지면서, 발레로 3분기 정제마진은 배럴당 39.2달러로 직전 분기보다 66% 올랐습니다.",
             "evidence_level": "sourced",
             "sources": [
               {
                 "title": "[발레로 에너지 (NYS:VLO)] 한 단계 높아진 정제마진",
                 "publisher": "신한투자증권(연합인포맥스)",
-                "url": "https://rreport.einfomax.co.kr/report/eqmgmxlmmzkzimigcgxegcg.pdf",
+                "url": "https://rreport.einfomax.co.kr/report/eqmgmxlmmzkzimigcgxegcl.pdf",
                 "date": "2026-10-26",
-                "quote": "3분기 매출액은 461억달러(+4%, 이하 QoQ), 영업이익은 91억달러 (+75%) 기록.",
-                "verified": "ok",
-                "httpStatus": 200
-              }
-            ]
-          },
-          {
-            "id": "w4",
-            "statement": "한화증권은 미국·베네수엘라 석유 개발 협정이 값싼 중질유 공급을 늘려 구조적으로 정제마진을 개선할 수 있다고 봤다.",
-            "evidence_level": "sourced",
-            "sources": [
-              {
-                "title": "[미국주식] 미 정유주, 베네수엘라 석유 협정 단기적 수혜 제한적",
-                "publisher": "한화증권(연합인포맥스)",
-                "url": "https://rreport.einfomax.co.kr/report/eqllgexmxqgliixgcgxegcg.pdf",
-                "date": "2026-09-01",
-                "quote": "베네수엘라와의 석유 개발 협정이 구조적인 정제마진 개선으로 연결될 수 있다.",
+                "quote": "중동·러시아 공급 차질로 걸프만 디젤 마진 상승(+66%)과 중질유 할인폭 이 확대되며 실적 급증. 정유 사업 정제마진은 39.2달러/배럴(+66%)로 상 승.",
                 "verified": "ok",
                 "httpStatus": 200
               }
@@ -1581,19 +1565,19 @@ window.TEAM5_DATA = {
         "leaders": [
           {
             "ticker": "VLO",
-            "role": "순수 정유사로 정제마진 강세의 직접 수혜를 실적으로 보여 준 업종 대표 종목",
+            "role": "미국 최대급 순수 정유사로 정제마진 강세의 직접 수혜",
             "why": [
               {
                 "id": "l1a",
-                "statement": "발레로의 3분기 정유 사업 정제마진은 배럴당 39.2달러로 전분기보다 66% 올랐다. 중동·러시아 공급 차질로 디젤 마진이 오르고 중질유 할인폭이 커진 영향이다.",
+                "statement": "발레로는 3분기 영업이익 91억달러, 조정 주당순이익 23.96달러로 2분기 연속 사상 최대를 기록하며 시장 기대치를 넘었습니다(신한투자증권 분석).",
                 "evidence_level": "sourced",
                 "sources": [
                   {
                     "title": "[발레로 에너지 (NYS:VLO)] 한 단계 높아진 정제마진",
                     "publisher": "신한투자증권(연합인포맥스)",
-                    "url": "https://rreport.einfomax.co.kr/report/eqmgmxlmmzkzimigcgxegcg.pdf",
+                    "url": "https://rreport.einfomax.co.kr/report/eqmgmxlmmzkzimigcgxegcl.pdf",
                     "date": "2026-10-26",
-                    "quote": "정유 사업 정제마진은 39.2달러/배럴(+66%)로 상 승.",
+                    "quote": "3분기 매출액은 461억달러(+4%, 이하 QoQ), 영업이익은 91억달러 (+75%) 기록. 조정 EPS(주당순이익)는 23.96달러(+91%)로 2분기 연속 사상 최대를 경신하며 시장 기대치 상회.",
                     "verified": "ok",
                     "httpStatus": 200
                   }
@@ -1601,13 +1585,13 @@ window.TEAM5_DATA = {
               },
               {
                 "id": "l1b",
-                "statement": "iM증권은 발레로 정제설비의 61%가 항만·파이프라인이 모인 Gulf Coast에 있어 원유 조달 경쟁력이 높다고 짚었다. 경쟁사는 20~40% 수준이다.",
+                "statement": "iM증권은 발레로 정제설비의 61%가 Gulf Coast에 몰려 있어 파이프라인·수출 접근성이 좋고 원유 조달 경쟁력이 높다고 봤습니다.",
                 "evidence_level": "sourced",
                 "sources": [
                   {
                     "title": "[발레로 에너지 (NYS:VLO)] 정제마진 강세 속 Gulf Coast 최대 정유사로 고마진 향유",
                     "publisher": "iM증권(연합인포맥스)",
-                    "url": "https://rreport.einfomax.co.kr/report/eqlmzezgggekgmcgcgxegcg.pdf",
+                    "url": "https://rreport.einfomax.co.kr/report/eqlmzezgggekgmcgcgxegcl.pdf",
                     "date": "2026-09-16",
                     "quote": "동사 정제설비의 61%는 Gulf Coast에 밀집되어 있는데, 경쟁사들이 약 20~40% 그치는  것  대비  매우  높은  수준이다.",
                     "verified": "ok",
@@ -1617,46 +1601,30 @@ window.TEAM5_DATA = {
               },
               {
                 "id": "l1c",
-                "statement": "메리츠증권에 따르면 발레로는 2분기 주주환원 규모가 26억달러로 조정 영업현금흐름의 59%를 차지했다.",
+                "statement": "메리츠증권에 따르면 발레로는 2분기 주주환원 26억달러를 집행했고, 변동성이 줄면 환원 확대를 검토합니다.",
                 "evidence_level": "sourced",
                 "sources": [
                   {
                     "title": "[발레로 에너지 (NYS:VLO)] 정유업 = Printing Money",
                     "publisher": "메리츠증권(연합인포맥스)",
-                    "url": "https://rreport.einfomax.co.kr/report/eqlmkglqgqeclzzgcgxegcg.pdf",
+                    "url": "https://rreport.einfomax.co.kr/report/eqlmkglqgqeclzzgcgxegcl.pdf",
                     "date": "2026-09-15",
-                    "quote": "2Q26 주주환원 규모는 $2.6bn으로 조정 영업현금흐름의 59% 차지.",
+                    "quote": "2Q26 주주환원 규모는 $2.6bn으로 조정 영업현금흐름의 59% 차지. 경영진은 변동성 완화 시 주주환원 확대 검토",
                     "verified": "ok",
                     "httpStatus": 200
                   }
                 ]
               }
             ],
-            "rnk6": 8.79,
-            "rnk1": 77.77,
+            "rnk6": 6.27,
+            "rnk1": 41.43,
             "name": "발레로 에너지"
           }
         ],
         "risks": [
           {
             "id": "r1",
-            "statement": "한화증권은 베네수엘라 협정이 장기엔 호재지만 단기 실적에는 효과가 제한적이라고 봤다. 중질유 공급 확대 기대가 빨리 실적에 반영되지 않을 수 있다.",
-            "evidence_level": "sourced",
-            "sources": [
-              {
-                "title": "[미국주식] 미 정유주, 베네수엘라 석유 협정 단기적 수혜 제한적",
-                "publisher": "한화증권(연합인포맥스)",
-                "url": "https://rreport.einfomax.co.kr/report/eqllgexmxqgliixgcgxegcg.pdf",
-                "date": "2026-09-01",
-                "quote": "역대 최대 규모의 협정이 장기 전망에는 호재이나, 단기 실적 요인에는 제한적일 것으로 판단된다.",
-                "verified": "ok",
-                "httpStatus": 200
-              }
-            ]
-          },
-          {
-            "id": "r2",
-            "statement": "CNBC는 11월 23일 기사 제목에서 정제마진 기반의 가장 돈 되던 에너지 거래가 끝난 듯하다고 전했다.",
+            "statement": "CNBC가 11월 말 '정유주로 돈 벌던 최대 에너지 거래가 끝난 듯하다'는 취지의 기사를 냈습니다. 정제마진 정점 통과 우려입니다.",
             "evidence_level": "sourced",
             "sources": [
               {
@@ -1669,15 +1637,31 @@ window.TEAM5_DATA = {
                 "httpStatus": 200
               }
             ]
+          },
+          {
+            "id": "r2",
+            "statement": "PBF에너지는 최근 4주간 25.4% 하락해 업종 내 단기 조정이 나타났습니다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "PBF Energy (PBF) Loses 25.4% in 4 Weeks, Here's Why a Trend Reversal May be Around the Corner",
+                "publisher": "Zacks",
+                "url": "https://www.nasdaq.com/articles/pbf-energy-pbf-loses-254-4-weeks-heres-why-trend-reversal-may-be-around-corner",
+                "date": "2026-11-27",
+                "quote": "PBF Energy (PBF) Loses 25.4% in 4 Weeks, Here's Why a Trend Reversal May be Around the Corner",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
           }
         ],
-        "sourceGap": "CNBC 기사는 제목만 근거로 썼고, 발레로 외 종목은 직접 다룬 증권사 리포트가 없어 주도주에서 제외했다.",
+        "sourceGap": "주도주는 증권사 리포트가 있는 발레로 하나만 넣었고, 나머지 종목은 제목 수준 기사뿐이라 제외했으며 CNBC 본문은 열어보지 않았다.",
         "factcheck": {
           "verdict": "pass",
           "removed": [],
-          "reason": "모든 주장이 제공된 출처의 인용문으로 충분히 뒷받침되며, 숫자·날짜·사실이 정확함. 출처 날짜 모두 6개월 이내이고, 주도주 근거들은 발레로 에너지의 실제 실적(정제마진, 시설 경쟁력, 주주환원)을 다룸."
+          "reason": "모든 주장(whyLeading w1-w3, leaders l1a-c, risks r1-r2)이 제공된 출처와 숫자·날짜·내용에서 일치하며, 각 claim이 명확한 근거를 가지고 있습니다. 출처 날짜도 모두 6개월 이내입니다."
         },
-        "evidenceCount": 44
+        "evidenceCount": 41
       }
     },
     {

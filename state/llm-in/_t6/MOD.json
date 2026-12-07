@@ -1,0 +1,755 @@
+{
+ "ticker": "MOD",
+ "date": "2026-12-08",
+ "session": "2026-12-07",
+ "source": "list",
+ "plan": {
+  "ticker": "MOD",
+  "name": "모딘 매뉴팩처링",
+  "sector": "Consumer Cyclical",
+  "industry": "Auto Parts",
+  "price": 189.05999755859375,
+  "grade": "C",
+  "state": "post",
+  "pivot": 185.5,
+  "stop": 175.61,
+  "distToPivotPct": 1.92,
+  "distToPivotAdr": 0.27,
+  "riskPerSharePct": 5.33,
+  "adrPct": 7.07,
+  "extensionAdr": 3.24,
+  "breakDate": "2026-12-07",
+  "metrics": {
+   "baseBars": 39,
+   "baseWeeks": 7.8,
+   "depthPct": 52.6,
+   "priorMovePct": 9,
+   "higherLows": 1,
+   "contraction": 0.86,
+   "closeRange10Adr": 2.4,
+   "surf10": 0.34,
+   "surf20": 1.38,
+   "slope20": 6.33,
+   "baseLow": 87.84,
+   "lastSwingLow": 121.62
+  },
+  "reasons": [
+   "✗ 선행 상승 +9%",
+   "베이스 7.8주",
+   "✗ 깊이 52.6%",
+   "저점 상승 1회",
+   "진폭 0.86배 · 10일 종가폭 2.4 ADR",
+   "10일선 +0.3 ADR · 20일선 +1.4 ADR",
+   "20일선 기울기 +6.33%"
+  ],
+  "earnings": null
+ },
+ "site": {
+  "rs": {
+   "m1": {
+    "v": 0.9751386874569518,
+    "pct": 99.86474301172227
+   },
+   "m3": {
+    "v": 0.09671894637311142,
+    "pct": 52.25428313796213
+   },
+   "m6": {
+    "v": -0.22103256610429223,
+    "pct": 10.054102795311092
+   }
+  },
+  "ret1m": 95.69,
+  "ret3m": -0.13,
+  "ret6m": -33.66,
+  "marketCap": "7.59B",
+  "volx": 4.73,
+  "volSurgeWk": 5.37,
+  "high52": 58.49,
+  "newHigh52": false,
+  "adr": 7.07,
+  "div50": 30.47,
+  "div200": -9.55,
+  "targetStatus": false,
+  "saleCy": -1.19,
+  "saleNy": 45.05,
+  "epsCy": -0.69,
+  "epsNy": 105.87,
+  "cyTrend": -24.54,
+  "nyTrend": -0.39,
+  "est": {
+   "cyCur": 4.98558,
+   "cy30": 6.60667,
+   "nyCur": 10.26384,
+   "ny30": 10.304
+  },
+  "fs": {
+   "sale": [
+    28.02,
+    47.47,
+    30.51
+   ],
+   "ni": [
+    44.34,
+    47.78,
+    -215.61
+   ],
+   "opm": [
+    8.56,
+    10.89,
+    11.09
+   ],
+   "updated": "2026-09-08 08:31:43"
+  },
+  "qualifiedBy": [],
+  "top2Since": {
+   "m1": "2026-12-03",
+   "m3": null,
+   "m6": null
+  },
+  "top2Streak": {
+   "m1": 3,
+   "m3": 0,
+   "m6": 0
+  }
+ },
+ "eye": null,
+ "detail": {
+  "fetchedAt": "2026-12-08",
+  "nameKo": "모딘 매뉴팩처링",
+  "nameEn": "MODINE MANUFACTURING CO",
+  "financials": {
+   "profitLabel": "영업이익",
+   "marginLabel": "영업이익률",
+   "unit": "USD",
+   "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000067347&type=10-Q",
+   "quarters": [
+    {
+     "periodEnd": "2026-09-30",
+     "derived": false,
+     "revenue": 994400000,
+     "profit": 97800000,
+     "netIncome": 30000000,
+     "margin": 9.8,
+     "yoy": {
+      "revenue": 34.6,
+      "profit": 33.1,
+      "netIncome": -32.4,
+      "priorEnd": "2025-09-30"
+     }
+    },
+    {
+     "periodEnd": "2026-06-30",
+     "derived": false,
+     "revenue": 874100000,
+     "profit": 74800000,
+     "netIncome": 73900000,
+     "margin": 8.6,
+     "yoy": {
+      "revenue": 28,
+      "profit": -1.2,
+      "netIncome": 44.3,
+      "priorEnd": "2025-06-30"
+     }
+    },
+    {
+     "periodEnd": "2026-03-31",
+     "derived": true,
+     "revenue": 954400000,
+     "profit": 103900000,
+     "netIncome": 73300000,
+     "margin": 10.9,
+     "yoy": {
+      "revenue": 47.5,
+      "profit": 39.5,
+      "netIncome": 47.8,
+      "priorEnd": "2025-03-31"
+     }
+    },
+    {
+     "periodEnd": "2025-12-31",
+     "derived": false,
+     "revenue": 805000000,
+     "profit": 89300000,
+     "netIncome": -47400000,
+     "margin": 11.1,
+     "yoy": {
+      "revenue": 30.5,
+      "profit": 50.6,
+      "netIncome": -215.6,
+      "priorEnd": "2024-12-31"
+     }
+    }
+   ]
+  },
+  "news": {
+   "items": [
+    {
+     "title": "Modexus' Earnings Linearity Beats Industry: Should You Buy MOD Stock?",
+     "url": "https://www.nasdaq.com/articles/modexus-earnings-linearity-beats-industry-should-you-buy-mod-stock",
+     "date": "2026-12-07",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Why Is Modexus (MOD) Up 45.2% Since Last Earnings Report?",
+     "url": "https://www.nasdaq.com/articles/why-modexus-mod-452-last-earnings-report",
+     "date": "2026-12-03",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "STRL or MOD: Which Is the Better Value Stock Right Now?",
+     "url": "https://www.nasdaq.com/articles/strl-or-mod-which-better-value-stock-right-now",
+     "date": "2026-11-25",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Modine Manufacturing Targets Up to $6.5 Billion in Data Center Revenue by 2029",
+     "url": "https://www.nasdaq.com/articles/modine-manufacturing-targets-65-billion-data-center-revenue-2029",
+     "date": "2026-11-25",
+     "publisher": "MarketBeat"
+    },
+    {
+     "title": "Is Trending Stock Modine Manufacturing Company (MOD) a Buy Now?",
+     "url": "https://www.nasdaq.com/articles/trending-stock-modine-manufacturing-company-mod-buy-now",
+     "date": "2026-11-25",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Modine Manufacturing Company Board Authorizes $500 Million Share Repurchase Program",
+     "url": "https://www.nasdaq.com/articles/modine-manufacturing-company-board-authorizes-500-million-share-repurchase-program",
+     "date": "2026-11-19",
+     "publisher": "Fintel"
+    },
+    {
+     "title": "Modine Manufacturing Company Shareholders Approve Name Change to Modexus Solutions, Inc. on November 13, 2026",
+     "url": "https://www.nasdaq.com/articles/modine-manufacturing-company-shareholders-approve-name-change-modexus-solutions-inc",
+     "date": "2026-11-17",
+     "publisher": "Fintel"
+    }
+   ]
+  },
+  "filings": [
+   {
+    "form": "8-K",
+    "filingDate": "2026-11-18",
+    "itemsKo": [
+     "Reg FD 공시",
+     "기타 중요사건",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/67347/000110465926129392/mod-20261113x8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-11-16",
+    "itemsKo": [
+     "5.03",
+     "주주총회 표결",
+     "Reg FD 공시",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/67347/000110465926128553/tm2629849d1_8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-11-03",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/67347/000110465926122032/mod-20261103x8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-10-27",
+    "itemsKo": [
+     "임원 변동",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/67347/000110465926119218/mod-20261021x8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-10-01",
+    "itemsKo": [
+     "중요 계약 체결",
+     "2.01",
+     "임원 변동",
+     "Reg FD 공시",
+     "기타 중요사건",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/67347/000110465926112870/tm2626618d1_8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-09-17",
+    "itemsKo": [
+     "Reg FD 공시",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/67347/000110465926108614/tm2625565d1_8k.htm"
+   }
+  ],
+  "krReports": {
+   "total": 1,
+   "reports": [
+    {
+     "date": "2026-08-24",
+     "broker": "유안타증권",
+     "analyst": "황병준",
+     "title": "[모딘 매뉴팩처링 (NYS:MOD)] Chiller Ramp-Up in progress, 모듈러 DC 업체로 확장",
+     "summary": "- Modine Manufacturing Company(MOD)는 Hyperscaler 등 데이터센터 운영 업체를 대상 으로 Chiller를 중심, AHU, CDU, 정밀공조 장비 등 데이터센터 열관리(Thermal Managament) 인프라를 설계∙제조하는 열관리 플랫폼 업체. 25년 하반기부터는 AHU, CDU, 열교환기, 인클 로저를 결합한 모듈러 DC 초기 물량을 출하, 3세대 제품을 개발하는 등 데이터센터향 냉각 인프라 업체로서의 포지셔닝 강화 중- 동사는 이미 Chiller 중심 생산 Ramp-Up이 진행 중. 27~29년 예정된 $40억 규모 LTA 소 화를 위한 선제 증설 본격화. 26.1H 기준 Grenada(5개), Dallas(5개), Jefferson(2개)의 12 개 Chiller 생산 라인과 Franklin 복합 생산 라인(Chiller+AHU+CDU 등 포괄)이 가동 중. 27년 상 반기 말까지 총 20개의 Chiller 생산 라인이 Set-Up될 예정. 해당 Capa는 DC 부문 매출 $40억을 커버할 수 있는 용량(cf. TTM DC 매출 $13억)",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlqziiziqilciigcgxegcl.pdf",
+     "pages": "5"
+    }
+   ]
+  }
+ },
+ "detailNote": null,
+ "reportPdfs": [
+  {
+   "file": "MOD-report1.pdf",
+   "broker": "유안타증권",
+   "analyst": "황병준",
+   "date": "2026-08-24",
+   "title": "[모딘 매뉴팩처링 (NYS:MOD)] Chiller Ramp-Up in progress, 모듈러 DC 업체로 확장",
+   "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlqziiziqilciigcgxegcl.pdf",
+   "pages": "5"
+  }
+ ],
+ "cnbc": [],
+ "kis": {
+  "ticker": "MOD",
+  "fetchedAt": "2026-12-08",
+  "source": "한국투자증권 Open API",
+  "per": 79.67,
+  "pbr": 8.21,
+  "eps": 2.38,
+  "bps": 23.14,
+  "shares": 53196900,
+  "marketCapM": 10107,
+  "high52": 297.6147,
+  "high52Date": "2026-05-26",
+  "low52": 87.84,
+  "low52Date": "2026-11-05",
+  "last": 190,
+  "prevClose": 142.59,
+  "nameKo": "모덱서스 솔루션스",
+  "nameEn": "MODEXUS SOLUTIONS INC",
+  "listedOn": null,
+  "exchange": "뉴욕거래소",
+  "listedShares": 53196900
+ },
+ "estimates": {
+  "ticker": "MOD",
+  "url": "https://finance.yahoo.com/quote/MOD/analysis/",
+  "fetchedAt": "2026-12-08",
+  "source": "Yahoo Finance",
+  "periods": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "eps": 1.24,
+    "epsLow": 0.92,
+    "epsHigh": 1.59,
+    "epsYearAgo": 1.19,
+    "epsAnalysts": 9,
+    "epsGrowth": 4.3,
+    "epsCur": "USD",
+    "rev": 804043470,
+    "revAnalysts": 9,
+    "revYearAgo": 805000000,
+    "revGrowth": -0.1,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "eps": 2.27,
+    "epsLow": 2.18,
+    "epsHigh": 2.44,
+    "epsYearAgo": 1.71,
+    "epsAnalysts": 9,
+    "epsGrowth": 32.9,
+    "epsCur": "USD",
+    "rev": 1034539000,
+    "revAnalysts": 9,
+    "revYearAgo": 954400000,
+    "revGrowth": 8.4,
+    "revCur": "USD"
+   },
+   {
+    "period": "0y",
+    "endDate": "2027-03-31",
+    "eps": 4.99,
+    "epsLow": 4.21,
+    "epsHigh": 5.32,
+    "epsYearAgo": 5.02,
+    "epsAnalysts": 6,
+    "epsGrowth": -0.7,
+    "epsCur": "USD",
+    "rev": 3143113880,
+    "revAnalysts": 6,
+    "revYearAgo": 3181100000,
+    "revGrowth": -1.2,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1y",
+    "endDate": "2028-03-31",
+    "eps": 10.26,
+    "epsLow": 7.32,
+    "epsHigh": 12.05,
+    "epsYearAgo": 4.99,
+    "epsAnalysts": 10,
+    "epsGrowth": 105.9,
+    "epsCur": "USD",
+    "rev": 4559079570,
+    "revAnalysts": 10,
+    "revYearAgo": 3143113880,
+    "revGrowth": 45,
+    "revCur": "USD"
+   }
+  ],
+  "changes": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "cur": "USD",
+    "now": 1.24,
+    "d7": 0,
+    "d30": 0.9,
+    "d90": -37.7,
+    "ago90": 1.99,
+    "up7": 1,
+    "up30": 0,
+    "down7": 1,
+    "down30": 4
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "cur": "USD",
+    "now": 2.27,
+    "d7": 0,
+    "d30": 0.2,
+    "d90": -13.8,
+    "ago90": 2.64,
+    "up7": 3,
+    "up30": 4,
+    "down7": 1,
+    "down30": 0
+   },
+   {
+    "period": "0y",
+    "endDate": "2027-03-31",
+    "cur": "USD",
+    "now": 4.99,
+    "d7": 0,
+    "d30": -0.1,
+    "d90": -34.6,
+    "ago90": 7.62,
+    "up7": 0,
+    "up30": 0,
+    "down7": 1,
+    "down30": 1
+   },
+   {
+    "period": "+1y",
+    "endDate": "2028-03-31",
+    "cur": "USD",
+    "now": 10.26,
+    "d7": 0,
+    "d30": 9.6,
+    "d90": -6.7,
+    "ago90": 11,
+    "up7": 5,
+    "up30": 3,
+    "down7": 0,
+    "down30": 1
+   }
+  ],
+  "surprises": [
+   {
+    "quarter": "2026-09-30",
+    "actual": 1.35,
+    "estimate": 1.52,
+    "surprisePct": -11.4,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-06-30",
+    "actual": 1.53,
+    "estimate": 1.27,
+    "surprisePct": 20,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-03-31",
+    "actual": 1.71,
+    "estimate": 1.55,
+    "surprisePct": 10,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2025-12-31",
+    "actual": 1.19,
+    "estimate": 0.99,
+    "surprisePct": 19.7,
+    "cur": "USD"
+   }
+  ],
+  "beats": 3,
+  "ratings": {
+   "upgrades": 0,
+   "downgrades": 0,
+   "initiations": 2,
+   "ptRaised": 3,
+   "ptLowered": 6,
+   "total": 14,
+   "recent": [
+    {
+     "date": "2026-11-23",
+     "firm": "DA Davidson",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Raises",
+     "pt": 250,
+     "ptPrior": 235
+    },
+    {
+     "date": "2026-11-19",
+     "firm": "DA Davidson",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Maintains",
+     "pt": 235,
+     "ptPrior": 235
+    },
+    {
+     "date": "2026-11-19",
+     "firm": "Oppenheimer",
+     "action": "main",
+     "from": "Outperform",
+     "to": "Outperform",
+     "ptAction": "Raises",
+     "pt": 240,
+     "ptPrior": 215
+    },
+    {
+     "date": "2026-11-19",
+     "firm": "Cantor Fitzgerald",
+     "action": "main",
+     "from": "Overweight",
+     "to": "Overweight",
+     "ptAction": "Raises",
+     "pt": 200,
+     "ptPrior": 178
+    },
+    {
+     "date": "2026-11-06",
+     "firm": "UBS",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Lowers",
+     "pt": 160,
+     "ptPrior": 355
+    },
+    {
+     "date": "2026-11-05",
+     "firm": "Oppenheimer",
+     "action": "main",
+     "from": "Outperform",
+     "to": "Outperform",
+     "ptAction": "Lowers",
+     "pt": 215,
+     "ptPrior": 260
+    },
+    {
+     "date": "2026-11-05",
+     "firm": "Cantor Fitzgerald",
+     "action": "main",
+     "from": "Overweight",
+     "to": "Overweight",
+     "ptAction": "Lowers",
+     "pt": 178,
+     "ptPrior": 275
+    },
+    {
+     "date": "2026-11-04",
+     "firm": "Keybanc",
+     "action": "main",
+     "from": "Overweight",
+     "to": "Overweight",
+     "ptAction": "Lowers",
+     "pt": 225,
+     "ptPrior": 280
+    },
+    {
+     "date": "2026-10-29",
+     "firm": "B. Riley Securities",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Lowers",
+     "pt": 285,
+     "ptPrior": 305
+    },
+    {
+     "date": "2026-10-27",
+     "firm": "DA Davidson",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Maintains",
+     "pt": 330,
+     "ptPrior": 330
+    }
+   ]
+  },
+  "nextEarnings": {
+   "date": "2027-02-03",
+   "upcoming": true,
+   "estimated": true
+  }
+ },
+ "chart": {
+  "lastBar": "2026-12-07",
+  "numbers": {
+   "price": 189.06,
+   "ma20": 133.6,
+   "ma50": 144.91,
+   "ma150": 203.6,
+   "distMA50": 30.47,
+   "periodHigh": 323.25,
+   "pullbackFromHigh": -41.51,
+   "volRatio20": 3.55,
+   "dryUpRatio": 1.26
+  },
+  "last10": [
+   {
+    "d": "2026-11-23",
+    "o": 137.19,
+    "h": 142.69,
+    "l": 135.25,
+    "c": 137.39,
+    "v": 2362400,
+    "clsPos": 29,
+    "gapPct": 10.04
+   },
+   {
+    "d": "2026-11-24",
+    "o": 133.56,
+    "h": 139.33,
+    "l": 130.61,
+    "c": 131.13,
+    "v": 1464900,
+    "clsPos": 6,
+    "gapPct": -2.79
+   },
+   {
+    "d": "2026-11-25",
+    "o": 123.29,
+    "h": 137.76,
+    "l": 122.71,
+    "c": 136.34,
+    "v": 1703200,
+    "clsPos": 91,
+    "gapPct": -5.98
+   },
+   {
+    "d": "2026-11-27",
+    "o": 138.07,
+    "h": 141.16,
+    "l": 135.41,
+    "c": 140.85,
+    "v": 675100,
+    "clsPos": 95,
+    "gapPct": 1.27
+   },
+   {
+    "d": "2026-11-30",
+    "o": 143,
+    "h": 146.58,
+    "l": 141.07,
+    "c": 143.16,
+    "v": 1442600,
+    "clsPos": 38,
+    "gapPct": 1.53
+   },
+   {
+    "d": "2026-12-01",
+    "o": 144.79,
+    "h": 148.8,
+    "l": 144,
+    "c": 145.34,
+    "v": 1466600,
+    "clsPos": 28,
+    "gapPct": 1.14
+   },
+   {
+    "d": "2026-12-02",
+    "o": 143.89,
+    "h": 147.98,
+    "l": 141.48,
+    "c": 143.07,
+    "v": 1473100,
+    "clsPos": 24,
+    "gapPct": -1
+   },
+   {
+    "d": "2026-12-03",
+    "o": 145.34,
+    "h": 150.72,
+    "l": 144.5,
+    "c": 148.01,
+    "v": 1401100,
+    "clsPos": 56,
+    "gapPct": 1.59
+   },
+   {
+    "d": "2026-12-04",
+    "o": 143.37,
+    "h": 145,
+    "l": 137.38,
+    "c": 142.59,
+    "v": 3107800,
+    "clsPos": 68,
+    "gapPct": -3.13
+   },
+   {
+    "d": "2026-12-07",
+    "o": 207.76,
+    "h": 207.54,
+    "l": 188.47,
+    "c": 189.06,
+    "v": 9542491,
+    "clsPos": 3,
+    "gapPct": 45.7
+   }
+  ],
+  "png3m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/MOD-3m.png",
+  "png6m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/MOD-6m.png"
+ },
+ "market": {
+  "verdict": "red",
+  "ko": "🔴 10일선이 20일선 아래 34일째(2026-10-19부터) — 새로 사지 않고, 들고 있는 것도 정리 검토",
+  "finraKo": "🟢 빚내서 산 주식(마진부채)이 1년 전보다 +22.4% — 정상 범위",
+  "finraLevel": "normal"
+ },
+ "nDeep": {
+  "nVerdict": "충족",
+  "headline": "하이퍼스케일 데이터센터 냉각이 분기 매출을 95% 늘리고, 비냉각 사업 분사로 순수 냉각 회사가 됐다",
+  "researchedOn": "2026-11-14"
+ }
+}

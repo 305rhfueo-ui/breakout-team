@@ -1,0 +1,280 @@
+{
+ "ticker": "BAH",
+ "sector": "Industrials",
+ "industry": "Consulting Services",
+ "nameKo": "부즈 알렌 해밀턴 홀딩",
+ "site": {
+  "targetStatus": false,
+  "saleCy": 1.37,
+  "saleNy": 4.61,
+  "epsCy": 1.63,
+  "epsNy": 2,
+  "est": {
+   "cyCur": 6.61639,
+   "cy30": 6.35125,
+   "nyCur": 6.74888,
+   "ny30": 6.73616
+  },
+  "newHigh52": false,
+  "bbCenterBrk5d": false,
+  "fs": {
+   "sale": [
+    -4.24,
+    -6.45,
+    -10.18
+   ],
+   "ni": [
+    -26.94,
+    6.22,
+    6.95
+   ],
+   "opm": [
+    9.96,
+    9.45,
+    8.78
+   ],
+   "updated": "2026-09-08 09:04:00"
+  },
+  "qualifiedBy": [],
+  "top2Since": {
+   "m1": null,
+   "m3": "2026-12-07",
+   "m6": null
+  },
+  "top2Streak": {
+   "m1": 0,
+   "m3": 1,
+   "m6": 0
+  }
+ },
+ "detail": {
+  "fetchedAt": "2026-12-08",
+  "nameKo": "부즈 알렌 해밀턴 홀딩",
+  "nameEn": "BOOZ ALLEN HAMILTON HLDG CORP",
+  "financials": {
+   "profitLabel": "영업이익",
+   "marginLabel": "영업이익률",
+   "unit": "USD",
+   "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001443646&type=10-Q",
+   "quarters": [
+    {
+     "periodEnd": "2026-09-30",
+     "derived": false,
+     "revenue": 2778000000,
+     "profit": 245000000,
+     "netIncome": 181000000,
+     "margin": 8.8,
+     "yoy": {
+      "revenue": -3.9,
+      "profit": -13.4,
+      "netIncome": 3.4,
+      "priorEnd": "2025-09-30"
+     }
+    },
+    {
+     "periodEnd": "2026-06-30",
+     "derived": false,
+     "revenue": 2800000000,
+     "profit": 279000000,
+     "netIncome": 198000000,
+     "margin": 10,
+     "yoy": {
+      "revenue": -4.2,
+      "profit": 8.6,
+      "netIncome": -26.9,
+      "priorEnd": "2025-06-30"
+     }
+    },
+    {
+     "periodEnd": "2026-03-31",
+     "derived": true,
+     "revenue": 2783000000,
+     "profit": 263000000,
+     "netIncome": 204497000,
+     "margin": 9.5,
+     "yoy": {
+      "revenue": -6.5,
+      "profit": -4.4,
+      "netIncome": 5.9,
+      "priorEnd": "2025-03-31"
+     }
+    },
+    {
+     "periodEnd": "2025-12-31",
+     "derived": false,
+     "revenue": 2620000000,
+     "profit": 230000000,
+     "netIncome": 200000000,
+     "margin": 8.8,
+     "yoy": {
+      "revenue": -10.2,
+      "profit": -21,
+      "netIncome": 7,
+      "priorEnd": "2024-12-31"
+     }
+    }
+   ]
+  },
+  "news": {
+   "items": [
+    {
+     "title": "Booz Allen (BAH) Surges 4.5%: Is This an Indication of Further Gains?",
+     "url": "https://www.nasdaq.com/articles/booz-allen-bah-surges-45-indication-further-gains",
+     "date": "2026-12-07",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Strength Seen in Booz Allen (BAH): Can Its 11.3% Jump Turn into More Strength?",
+     "url": "https://www.nasdaq.com/articles/strength-seen-booz-allen-bah-can-its-113-jump-turn-more-strength",
+     "date": "2026-12-04",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Booz Allen Hamilton Holding Reaches Analyst Target Price",
+     "url": "https://www.nasdaq.com/articles/booz-allen-hamilton-holding-reaches-analyst-target-price-0",
+     "date": "2026-12-04",
+     "publisher": "BNK Invest"
+    },
+    {
+     "title": "Booz Allen Hamilton (BAH) Stock Declines While Market Improves: Some Information for Investors",
+     "url": "https://www.nasdaq.com/articles/booz-allen-hamilton-bah-stock-declines-while-market-improves-some-information-investors",
+     "date": "2026-11-30",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Why Booz Allen Hamilton (BAH) is a Top Value Stock for the Long-Term",
+     "url": "https://www.nasdaq.com/articles/why-booz-allen-hamilton-bah-top-value-stock-long-term",
+     "date": "2026-11-26",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Booz Allen Hamilton (BAH) Just Flashed Golden Cross Signal: Do You Buy?",
+     "url": "https://www.nasdaq.com/articles/booz-allen-hamilton-bah-just-flashed-golden-cross-signal-do-you-buy",
+     "date": "2026-11-26",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "BAH Stock Gains 12% in 3 Months: Here's What Investors Should Know",
+     "url": "https://www.nasdaq.com/articles/bah-stock-gains-12-3-months-heres-what-investors-should-know",
+     "date": "2026-11-24",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Here's Why Booz Allen Hamilton (BAH) is a Strong Momentum Stock",
+     "url": "https://www.nasdaq.com/articles/heres-why-booz-allen-hamilton-bah-strong-momentum-stock",
+     "date": "2026-11-16",
+     "publisher": "Zacks"
+    }
+   ]
+  },
+  "filings": [
+   {
+    "form": "8-K",
+    "filingDate": "2026-10-23",
+    "itemsKo": [
+     "실적 발표",
+     "Reg FD 공시",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1443646/000162828026066971/bah-20261023.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-08-24",
+    "itemsKo": [
+     "기타 중요사건",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1443646/000144364626000058/bah-20260824.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-08-04",
+    "itemsKo": [
+     "중요 계약 체결",
+     "2.03",
+     "기타 중요사건",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1443646/000110465926090450/tm2621893d1_8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-07-24",
+    "itemsKo": [
+     "주주총회 표결",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1443646/000144364626000029/bah-20260722.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-07-24",
+    "itemsKo": [
+     "실적 발표",
+     "Reg FD 공시",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1443646/000162828026049494/bah-20260724.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-06-22",
+    "itemsKo": [
+     "중요 계약 체결",
+     "Reg FD 공시",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1443646/000110465926076094/tm2618424d1_8k.htm"
+   }
+  ],
+  "krReports": {
+   "total": 0,
+   "reports": []
+  }
+ },
+ "cnbc": [
+  {
+   "title": "Booz Allen CEO Horacio Rozanski: AI and quantum raise cyber risk",
+   "url": "https://www.cnbc.com/video/2026/12/04/booz-allen-ceo-horacio-rozanski-ai-and-quantum-raise-cyber-risk.html",
+   "date": "2026-12-04",
+   "publisher": "CNBC",
+   "kind": "video"
+  },
+  {
+   "title": "Booz Allen CEO on cyber risks and the AI arms race",
+   "url": "https://www.cnbc.com/video/2026/08/10/booz-allen-ceo-on-cyber-risks-and-the-ai-arms-race.html",
+   "date": "2026-08-10",
+   "publisher": "CNBC",
+   "kind": "video"
+  }
+ ],
+ "kis": {
+  "ticker": "BAH",
+  "fetchedAt": "2026-12-08",
+  "source": "한국투자증권 Open API",
+  "per": 16.4,
+  "pbr": 10.12,
+  "eps": 6.45,
+  "bps": 10.45,
+  "shares": 118603000,
+  "marketCapM": 12542,
+  "high52": 107.315,
+  "high52Date": "2026-12-07",
+  "low52": 58.6512,
+  "low52Date": "2026-06-26",
+  "last": 105.75,
+  "prevClose": 102.49,
+  "nameKo": "부즈 알렌 해밀턴 홀딩",
+  "nameEn": "BOOZ ALLEN HAMILTON HLDG CORP",
+  "listedOn": null,
+  "exchange": "뉴욕거래소",
+  "listedShares": 118603000
+ }
+}

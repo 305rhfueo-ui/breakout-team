@@ -48,6 +48,48 @@
    "url": "https://www.nasdaq.com/articles/if-you-invested-1000-lattice-semiconductor-decade-ago-how-much-itd-be-worth-now",
    "date": "2026-11-13",
    "publisher": "Zacks"
+  },
+  {
+   "title": "Unveiling December 2026s Premier AI Infrastructure Stocks",
+   "url": "https://finance.yahoo.com/technology/ai/articles/unveiling-december-2026s-premier-ai-151432984.html",
+   "date": "2026-12-04",
+   "publisher": "Simply Wall St.",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Lattice Semiconductor Insider Sold Shares Worth $511,546, According to a Recent SEC Filing",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/lattice-semiconductor-insider-sold-shares-190257919.html",
+   "date": "2026-12-03",
+   "publisher": "MT Newswires",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Why Lattice Semiconductor Could Cash In on a Security Overhaul of AI Data Centers",
+   "url": "https://finance.yahoo.com/m/45590c57-635c-39db-ba0d-093da59bfa2f/why-lattice-semiconductor.html",
+   "date": "2026-12-03",
+   "publisher": "Barrons.com",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Lattice Semiconductor (LSCC) Just Overtook the 200-Day Moving Average",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/lattice-semiconductor-lscc-just-overtook-133002960.html",
+   "date": "2026-12-02",
+   "publisher": "Zacks",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Lattice Semiconductor Stock After Earnings Beat And AMI Deal",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/lattice-semiconductor-stock-earnings-beat-031222424.html",
+   "date": "2026-12-02",
+   "publisher": "Simply Wall St.",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Lattice Semiconductor (LSCC) Recently Broke Out Above the 20-Day Moving Average",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/lattice-semiconductor-lscc-recently-broke-133502995.html",
+   "date": "2026-12-01",
+   "publisher": "Zacks",
+   "via": "Yahoo"
   }
  ],
  "filings": [
@@ -187,15 +229,15 @@
   "reports": []
  },
  "site": {
-  "targetStatus": true,
+  "targetStatus": false,
   "saleCy": 90.76,
   "saleNy": 61.53,
   "epsCy": 139.33,
   "epsNy": 74.65,
-  "cyTrend": 17.85,
-  "nyTrend": 36.61,
+  "cyTrend": 0,
+  "nyTrend": 0,
   "newHigh52": false,
-  "bbCenterBrk5d": true,
+  "bbCenterBrk5d": false,
   "fs": {
    "sale": [
     62.2,

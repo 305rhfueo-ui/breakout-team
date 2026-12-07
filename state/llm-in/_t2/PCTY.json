@@ -1,0 +1,262 @@
+{
+ "ticker": "PCTY",
+ "sector": "Technology",
+ "industry": "Software - Application",
+ "nameKo": "페일로시티 홀딩",
+ "site": {
+  "targetStatus": false,
+  "saleCy": 8.5,
+  "saleNy": 7.6,
+  "epsCy": 11.64,
+  "epsNy": 8.93,
+  "est": {
+   "cyCur": 9.27696,
+   "cy30": 8.74083,
+   "nyCur": 10.10509,
+   "ny30": 9.71987
+  },
+  "newHigh52": false,
+  "bbCenterBrk5d": true,
+  "fs": {
+   "sale": [
+    10.98,
+    10.5,
+    10.39
+   ],
+   "ni": [
+    24.06,
+    21.61,
+    33.98
+   ],
+   "opm": [
+    18.98,
+    31.25,
+    16.91
+   ],
+   "updated": "2026-09-08 08:31:04"
+  },
+  "qualifiedBy": [],
+  "top2Since": {
+   "m1": null,
+   "m3": null,
+   "m6": "2026-12-07"
+  },
+  "top2Streak": {
+   "m1": 0,
+   "m3": 0,
+   "m6": 1
+  }
+ },
+ "detail": {
+  "fetchedAt": "2026-12-08",
+  "nameKo": "페일로시티 홀딩",
+  "nameEn": "PAYLOCITY HOLDING CORPORATION",
+  "financials": {
+   "profitLabel": "영업이익",
+   "marginLabel": "영업이익률",
+   "unit": "USD",
+   "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001591698&type=10-Q",
+   "quarters": [
+    {
+     "periodEnd": "2026-09-30",
+     "derived": false,
+     "revenue": 424470000,
+     "profit": 82206000,
+     "netIncome": 57642000,
+     "margin": 19.4,
+     "yoy": {
+      "revenue": 12,
+      "profit": 10.8,
+      "netIncome": 20.1,
+      "priorEnd": "2025-09-30"
+     }
+    },
+    {
+     "periodEnd": "2026-06-30",
+     "derived": true,
+     "revenue": 415594000,
+     "profit": 84422000,
+     "netIncome": 60262000,
+     "margin": 20.3,
+     "yoy": {
+      "revenue": 12.4,
+      "profit": 27.5,
+      "netIncome": 24,
+      "priorEnd": "2025-06-30"
+     }
+    },
+    {
+     "periodEnd": "2026-03-31",
+     "derived": false,
+     "revenue": 469930000,
+     "profit": 156979000,
+     "netIncome": 111250000,
+     "margin": 33.4,
+     "yoy": {
+      "revenue": 11.6,
+      "profit": 23.6,
+      "netIncome": 21.6,
+      "priorEnd": "2025-03-31"
+     }
+    },
+    {
+     "periodEnd": "2025-12-31",
+     "derived": false,
+     "revenue": 386980000,
+     "profit": 70381000,
+     "netIncome": 50197000,
+     "margin": 18.2,
+     "yoy": {
+      "revenue": 11.3,
+      "profit": 51,
+      "netIncome": 34,
+      "priorEnd": "2024-12-31"
+     }
+    }
+   ]
+  },
+  "news": {
+   "items": [
+    {
+     "title": "Paylocity Holding Corporation Stockholders Approve Second Amended and Restated 2023 Equity Incentive Plan, Increasing Authorized Shares by 1,230,000",
+     "url": "https://www.nasdaq.com/articles/paylocity-holding-corporation-stockholders-approve-second-amended-and-restated-2023-equity",
+     "date": "2026-12-04",
+     "publisher": "Fintel"
+    },
+    {
+     "title": "Paylocity: 3 Key Takeaways for Long-Term Investors",
+     "url": "https://www.nasdaq.com/articles/paylocity-3-key-takeaways-long-term-investors",
+     "date": "2026-11-09",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "Paylocity (PCTY) Q1 2027 Earnings Call Transcript",
+     "url": "https://www.nasdaq.com/articles/paylocity-pcty-q1-2027-earnings-call-transcript",
+     "date": "2026-11-07",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "What Paylocity (PCTY) Said on Its Q1 Earnings Call",
+     "url": "https://www.nasdaq.com/articles/what-paylocity-pcty-said-its-q1-earnings-call",
+     "date": "2026-11-06",
+     "publisher": "MarketBeat"
+    },
+    {
+     "title": "Paylocity (PCTY) Tops Q1 Earnings and Revenue Estimates",
+     "url": "https://www.nasdaq.com/articles/paylocity-pcty-tops-q1-earnings-and-revenue-estimates",
+     "date": "2026-11-06",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Here's Why Paylocity (PCTY) is a Strong Growth Stock",
+     "url": "https://www.nasdaq.com/articles/heres-why-paylocity-pcty-strong-growth-stock-0",
+     "date": "2026-11-03",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Paylocity (PCTY) Earnings Expected to Grow: Should You Buy?",
+     "url": "https://www.nasdaq.com/articles/paylocity-pcty-earnings-expected-grow-should-you-buy",
+     "date": "2026-10-29",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Will Paylocity (PCTY) Beat Estimates Again in Its Next Earnings Report?",
+     "url": "https://www.nasdaq.com/articles/will-paylocity-pcty-beat-estimates-again-its-next-earnings-report",
+     "date": "2026-10-23",
+     "publisher": "Zacks"
+    }
+   ]
+  },
+  "filings": [
+   {
+    "form": "8-K",
+    "filingDate": "2026-12-04",
+    "itemsKo": [
+     "임원 변동",
+     "주주총회 표결",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1591698/000159169826000187/pcty-20261203.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-11-05",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1591698/000159169826000152/pcty-20261105.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-09-17",
+    "itemsKo": [
+     "중요 계약 체결",
+     "2.03",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1591698/000159169826000131/pcty-20260917.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-08-21",
+    "itemsKo": [
+     "임원 변동"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1591698/000159169826000127/pcty-20260820.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-08-04",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1591698/000159169826000066/pcty-20260804.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-05-07",
+    "itemsKo": [
+     "실적 발표",
+     "기타 중요사건",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1591698/000159169826000036/pcty-20260507.htm"
+   }
+  ],
+  "krReports": {
+   "total": 0,
+   "reports": []
+  }
+ },
+ "cnbc": [],
+ "kis": {
+  "ticker": "PCTY",
+  "fetchedAt": "2026-12-08",
+  "source": "한국투자증권 Open API",
+  "per": 36.19,
+  "pbr": 8.49,
+  "eps": 5.16,
+  "bps": 21.98,
+  "shares": 51963300,
+  "marketCapM": 9697,
+  "high52": 191.89,
+  "high52Date": "2026-12-07",
+  "low52": 92.99,
+  "low52Date": "2026-04-10",
+  "last": 186.62,
+  "prevClose": 186.6,
+  "nameKo": "페일로시티 홀딩",
+  "nameEn": "PAYLOCITY HOLDING CORPORATION",
+  "listedOn": null,
+  "exchange": "나스닥",
+  "listedShares": 51963300
+ }
+}

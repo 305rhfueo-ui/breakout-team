@@ -1,0 +1,194 @@
+{
+ "ticker": "CCK",
+ "news": [
+  {
+   "title": "Here's Why Crown Holdings (CCK) is a Strong Value Stock",
+   "url": "https://www.nasdaq.com/articles/heres-why-crown-holdings-cck-strong-value-stock-0",
+   "date": "2026-11-27",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Why Is Crown (CCK) Up 5.4% Since Last Earnings Report?",
+   "url": "https://www.nasdaq.com/articles/why-crown-cck-54-last-earnings-report",
+   "date": "2026-11-18",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Here's Why Crown Holdings (CCK) is a Strong Momentum Stock",
+   "url": "https://www.nasdaq.com/articles/heres-why-crown-holdings-cck-strong-momentum-stock",
+   "date": "2026-11-06",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Cash Dividend On The Way From Crown Holdings (CCK)",
+   "url": "https://www.nasdaq.com/articles/cash-dividend-way-crown-holdings-cck",
+   "date": "2026-11-03",
+   "publisher": "BNK Invest"
+  },
+  {
+   "title": "Why Crown Holdings (CCK) is a Top Value Stock for the Long-Term",
+   "url": "https://www.nasdaq.com/articles/why-crown-holdings-cck-top-value-stock-long-term",
+   "date": "2026-10-28",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Is Crown Holdings (CCK) Stock Undervalued Right Now?",
+   "url": "https://www.nasdaq.com/articles/crown-holdings-cck-stock-undervalued-right-now",
+   "date": "2026-10-23",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Crown (CCK) Upgraded to Buy: Here's What You Should Know",
+   "url": "https://www.nasdaq.com/articles/crown-cck-upgraded-buy-heres-what-you-should-know-0",
+   "date": "2026-10-22",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Crown (CCK) Q3 2026 Earnings Call Transcript",
+   "url": "https://www.nasdaq.com/articles/crown-cck-q3-2026-earnings-call-transcript",
+   "date": "2026-10-20",
+   "publisher": "The Motley Fool"
+  },
+  {
+   "title": "CROWN ACHIEVES FIRST DOUBLE 'A' SCORE AND EARNS PLACE ON CDP'S CORPORATE 'A LIST'",
+   "url": "https://finance.yahoo.com/healthcare/articles/crown-achieves-first-double-score-181600155.html",
+   "date": "2026-12-02",
+   "publisher": "PR Newswire",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Crown Holdings (CCK) Stock Looks Undervalued Despite Its 50% Three Year Run",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/crown-holdings-cck-stock-looks-011833342.html",
+   "date": "2026-11-24",
+   "publisher": "Simply Wall St.",
+   "via": "Yahoo"
+  }
+ ],
+ "filings": [
+  {
+   "form": "8-K",
+   "filingDate": "2026-10-26",
+   "reportDate": "2026-10-21",
+   "items": [
+    "5.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "임원 변동",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1219601/000162828026067277/cck-20261021.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-10-19",
+   "reportDate": "2026-10-19",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1219601/000162828026066281/cck-20261019.htm",
+   "description": "2026 THIRD QUARTER EARNINGS RELEASE"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-09-04",
+   "reportDate": "2026-09-03",
+   "items": [
+    "5.02"
+   ],
+   "itemsKo": [
+    "임원 변동"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1219601/000119312526383800/d181528d8k.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-07-20",
+   "reportDate": "2026-07-20",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1219601/000162828026048820/cck-20260720.htm",
+   "description": "2026 SECOND QUARTER EARNINGS RELEASE"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-04-27",
+   "reportDate": "2026-04-27",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1219601/000162828026027502/cck-20260427.htm",
+   "description": "2026 FIRST QUARTER EARNINGS RELEASE"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-03-31",
+   "reportDate": "2026-03-26",
+   "items": [
+    "5.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "임원 변동",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1219601/000162828026022389/cck-20260326.htm",
+   "description": "8-K"
+  }
+ ],
+ "financials": null,
+ "krReports": null,
+ "site": {
+  "targetStatus": false,
+  "saleCy": 13.34,
+  "saleNy": 2.39,
+  "epsCy": 8.01,
+  "epsNy": 8.04,
+  "cyTrend": 0.17,
+  "nyTrend": 0.53,
+  "newHigh52": false,
+  "bbCenterBrk5d": false,
+  "fs": {
+   "sale": [
+    16.48,
+    12.89,
+    7.72
+   ],
+   "ni": [
+    35.36,
+    -9.33,
+    -58.1
+   ],
+   "opm": [
+    12.65,
+    11.2,
+    11.96
+   ],
+   "updated": "2026-09-08 09:42:19"
+  }
+ }
+}

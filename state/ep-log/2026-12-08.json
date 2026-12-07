@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-08",
+  "items": [
+    {
+      "ticker": "LB",
+      "price": 81.06999969482422,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "MMSI",
+      "price": 91.08999633789062,
+      "category": 3,
+      "confidence": "medium"
+    },
+    {
+      "ticker": "BAH",
+      "price": 105.70999908447266,
+      "category": 5,
+      "confidence": "medium"
+    },
+    {
+      "ticker": "LNG",
+      "price": 320.55999755859375,
+      "category": 5,
+      "confidence": "medium"
+    },
+    {
+      "ticker": "HEI.A",
+      "price": 254.00999450683594,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "OLLI",
+      "price": 92.52999877929688,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "FFIV",
+      "price": 395.8800048828125,
+      "category": 3,
+      "confidence": "medium"
+    },
+    {
+      "ticker": "CRL",
+      "price": 344,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "CCK",
+      "price": 124.45999908447266,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "SHOP",
+      "price": 147.02000427246094,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "WDFC",
+      "price": 233.1300048828125,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "LSCC",
+      "price": 139.92999267578125,
+      "category": 1,
+      "confidence": "medium"
+    },
+    {
+      "ticker": "OMAB",
+      "price": 104.70999908447266,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "WH",
+      "price": 78.56999969482422,
+      "category": 6,
+      "confidence": "low"
+    }
+  ]
+}

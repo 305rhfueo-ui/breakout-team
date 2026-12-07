@@ -1,0 +1,523 @@
+{
+ "ticker": "NFEGP",
+ "date": "2026-12-08",
+ "session": "2026-12-07",
+ "source": "list",
+ "plan": {
+  "ticker": "NFEGP",
+  "name": "New Fortress Energy Inc.",
+  "sector": "N/A",
+  "industry": "N/A",
+  "price": 355,
+  "grade": "—",
+  "state": "none",
+  "pivot": null,
+  "stop": null,
+  "distToPivotPct": null,
+  "distToPivotAdr": null,
+  "riskPerSharePct": null,
+  "adrPct": 7.83,
+  "extensionAdr": 0.98,
+  "breakDate": null,
+  "metrics": null,
+  "reasons": [
+   "쉬는 구간 없음"
+  ],
+  "earnings": null
+ },
+ "site": {
+  "rs": {
+   "m1": {
+    "v": 0.5917799674682926,
+    "pct": 99.77457168620379
+   },
+   "m3": {
+    "v": 0,
+    "pct": 33.40847610459874
+   },
+   "m6": {
+    "v": 0,
+    "pct": 29.981965734896303
+   }
+  },
+  "ret1m": 57.36,
+  "ret3m": null,
+  "ret6m": null,
+  "marketCap": "N/A",
+  "volx": 0.06,
+  "volSurgeWk": 0.11,
+  "high52": 68.29,
+  "newHigh52": false,
+  "adr": 7.83,
+  "div50": 26.75,
+  "div200": null,
+  "targetStatus": false,
+  "saleCy": null,
+  "saleNy": null,
+  "epsCy": null,
+  "epsNy": null,
+  "cyTrend": null,
+  "nyTrend": null,
+  "est": {
+   "cyCur": null,
+   "cy30": null,
+   "nyCur": null,
+   "ny30": null
+  },
+  "fs": null,
+  "qualifiedBy": [],
+  "top2Since": {
+   "m1": "2026-12-01",
+   "m3": null,
+   "m6": null
+  },
+  "top2Streak": {
+   "m1": 5,
+   "m3": 0,
+   "m6": 0
+  }
+ },
+ "eye": null,
+ "detail": {
+  "fetchedAt": "2026-12-08",
+  "nameKo": null,
+  "nameEn": null,
+  "financials": {
+   "profitLabel": "영업이익",
+   "marginLabel": "영업이익률",
+   "unit": "USD",
+   "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001749723&type=10-Q",
+   "quarters": [
+    {
+     "periodEnd": "2026-09-30",
+     "derived": false,
+     "revenue": 255937000,
+     "profit": -492391000,
+     "netIncome": 863355000,
+     "margin": -192.4,
+     "yoy": {
+      "revenue": 74.9,
+      "profit": -409,
+      "netIncome": 428.3,
+      "priorEnd": "2025-09-30"
+     }
+    },
+    {
+     "periodEnd": "2026-06-30",
+     "derived": false,
+     "revenue": 272436000,
+     "profit": -148718000,
+     "netIncome": -372955000,
+     "margin": -54.6,
+     "yoy": {
+      "revenue": 19.4,
+      "profit": 61.7,
+      "netIncome": 31.8,
+      "priorEnd": "2025-06-30"
+     }
+    },
+    {
+     "periodEnd": "2026-03-31",
+     "derived": false,
+     "revenue": 185214000,
+     "profit": -225375000,
+     "netIncome": -400604000,
+     "margin": -121.7,
+     "yoy": {
+      "revenue": -51.9,
+      "profit": -1700.3,
+      "netIncome": -128.4,
+      "priorEnd": "2025-03-31"
+     }
+    },
+    {
+     "periodEnd": "2025-12-31",
+     "derived": true,
+     "revenue": 420331000,
+     "profit": -701440000,
+     "netIncome": -847064000,
+     "margin": -166.9,
+     "yoy": {
+      "revenue": 19.9,
+      "profit": -407.7,
+      "netIncome": -277.4,
+      "priorEnd": "2024-12-31"
+     }
+    }
+   ]
+  },
+  "news": {
+   "items": []
+  },
+  "filings": [
+   {
+    "form": "8-K",
+    "filingDate": "2026-11-23",
+    "itemsKo": [
+     "기타 중요사건",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1749723/000174972326000189/nfe-20261123.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-11-16",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1749723/000174972326000183/nfe-20261116.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-10-29",
+    "itemsKo": [
+     "Reg FD 공시",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1749723/000174972326000172/nfe-20261029.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-10-05",
+    "itemsKo": [
+     "기타 중요사건",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1749723/000174972326000166/nfe-20261005.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-09-11",
+    "itemsKo": [
+     "중요 계약 체결",
+     "1.02",
+     "2.01",
+     "2.03",
+     "3.02",
+     "3.03",
+     "임원 변동",
+     "5.03",
+     "기타 중요사건",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1749723/000174972326000118/nfe-20260911.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-09-10",
+    "itemsKo": [
+     "임원 변동",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1749723/000174972326000114/nfe-20260903.htm"
+   }
+  ],
+  "krReports": {
+   "total": 0,
+   "reports": []
+  }
+ },
+ "detailNote": null,
+ "reportPdfs": [],
+ "cnbc": [],
+ "kis": {
+  "ticker": "NFEGP",
+  "fetchedAt": "2026-12-08",
+  "source": "한국투자증권 Open API",
+  "per": 0,
+  "pbr": 0,
+  "eps": 0,
+  "bps": 0,
+  "shares": 2450000,
+  "marketCapM": 907,
+  "high52": 519.84,
+  "high52Date": "2026-09-17",
+  "low52": 38.4,
+  "low52Date": "2026-09-14",
+  "last": 370,
+  "prevClose": 350,
+  "nameKo": "뉴포트리스 에너지 의무전환우선주 A",
+  "nameEn": "NEW FORTRESS ENERGY INC PFD SER A MANDATORILY CONV",
+  "listedOn": "2026-09-14",
+  "exchange": "나스닥",
+  "listedShares": 2450000
+ },
+ "estimates": {
+  "ticker": "NFEGP",
+  "url": "https://finance.yahoo.com/quote/NFEGP/analysis/",
+  "fetchedAt": "2026-12-08",
+  "source": "Yahoo Finance",
+  "periods": [
+   {
+    "period": "0q",
+    "endDate": null,
+    "eps": null,
+    "epsLow": null,
+    "epsHigh": null,
+    "epsYearAgo": null,
+    "epsAnalysts": null,
+    "epsGrowth": null,
+    "epsCur": null,
+    "rev": 0,
+    "revAnalysts": 0,
+    "revYearAgo": null,
+    "revGrowth": null,
+    "revCur": null
+   },
+   {
+    "period": "+1q",
+    "endDate": null,
+    "eps": null,
+    "epsLow": null,
+    "epsHigh": null,
+    "epsYearAgo": null,
+    "epsAnalysts": null,
+    "epsGrowth": null,
+    "epsCur": null,
+    "rev": 0,
+    "revAnalysts": 0,
+    "revYearAgo": null,
+    "revGrowth": null,
+    "revCur": null
+   },
+   {
+    "period": "0y",
+    "endDate": null,
+    "eps": null,
+    "epsLow": null,
+    "epsHigh": null,
+    "epsYearAgo": null,
+    "epsAnalysts": null,
+    "epsGrowth": null,
+    "epsCur": null,
+    "rev": 0,
+    "revAnalysts": 0,
+    "revYearAgo": null,
+    "revGrowth": null,
+    "revCur": null
+   },
+   {
+    "period": "+1y",
+    "endDate": null,
+    "eps": null,
+    "epsLow": null,
+    "epsHigh": null,
+    "epsYearAgo": null,
+    "epsAnalysts": null,
+    "epsGrowth": null,
+    "epsCur": null,
+    "rev": 0,
+    "revAnalysts": 0,
+    "revYearAgo": null,
+    "revGrowth": null,
+    "revCur": null
+   }
+  ],
+  "changes": [
+   {
+    "period": "0q",
+    "endDate": null,
+    "cur": null,
+    "now": null,
+    "d7": null,
+    "d30": null,
+    "d90": null,
+    "ago90": null,
+    "up7": null,
+    "up30": null,
+    "down7": null,
+    "down30": null
+   },
+   {
+    "period": "+1q",
+    "endDate": null,
+    "cur": null,
+    "now": null,
+    "d7": null,
+    "d30": null,
+    "d90": null,
+    "ago90": null,
+    "up7": null,
+    "up30": null,
+    "down7": null,
+    "down30": null
+   },
+   {
+    "period": "0y",
+    "endDate": null,
+    "cur": null,
+    "now": null,
+    "d7": null,
+    "d30": null,
+    "d90": null,
+    "ago90": null,
+    "up7": null,
+    "up30": null,
+    "down7": null,
+    "down30": null
+   },
+   {
+    "period": "+1y",
+    "endDate": null,
+    "cur": null,
+    "now": null,
+    "d7": null,
+    "d30": null,
+    "d90": null,
+    "ago90": null,
+    "up7": null,
+    "up30": null,
+    "down7": null,
+    "down30": null
+   }
+  ],
+  "surprises": [],
+  "beats": 0,
+  "ratings": {
+   "upgrades": 0,
+   "downgrades": 0,
+   "initiations": 0,
+   "ptRaised": 0,
+   "ptLowered": 0,
+   "total": 0,
+   "recent": []
+  },
+  "nextEarnings": null
+ },
+ "chart": {
+  "lastBar": "2026-12-07",
+  "numbers": {
+   "price": 355,
+   "ma20": 288.09,
+   "ma50": 280.08,
+   "ma150": null,
+   "distMA50": 26.75,
+   "periodHigh": 519.84,
+   "pullbackFromHigh": -31.71,
+   "volRatio20": 0.04,
+   "dryUpRatio": 0.39
+  },
+  "last10": [
+   {
+    "d": "2026-11-23",
+    "o": 274.99,
+    "h": 292,
+    "l": 270.5,
+    "c": 292,
+    "v": 1600,
+    "clsPos": 100,
+    "gapPct": -2.49
+   },
+   {
+    "d": "2026-11-24",
+    "o": 268,
+    "h": 311.98,
+    "l": 268,
+    "c": 310,
+    "v": 10300,
+    "clsPos": 95,
+    "gapPct": -8.22
+   },
+   {
+    "d": "2026-11-25",
+    "o": 294.75,
+    "h": 305,
+    "l": 294.75,
+    "c": 305,
+    "v": 1200,
+    "clsPos": 100,
+    "gapPct": -4.92
+   },
+   {
+    "d": "2026-11-27",
+    "o": 325,
+    "h": 325,
+    "l": 298,
+    "c": 298,
+    "v": 2000,
+    "clsPos": 0,
+    "gapPct": 6.56
+   },
+   {
+    "d": "2026-11-30",
+    "o": 307.17,
+    "h": 322,
+    "l": 307.17,
+    "c": 318,
+    "v": 1100,
+    "clsPos": 73,
+    "gapPct": 3.08
+   },
+   {
+    "d": "2026-12-01",
+    "o": 329.9,
+    "h": 361.89,
+    "l": 326,
+    "c": 350,
+    "v": 9300,
+    "clsPos": 67,
+    "gapPct": 3.74
+   },
+   {
+    "d": "2026-12-02",
+    "o": 362.99,
+    "h": 375,
+    "l": 348.92,
+    "c": 349.17,
+    "v": 4700,
+    "clsPos": 1,
+    "gapPct": 3.71
+   },
+   {
+    "d": "2026-12-03",
+    "o": 347,
+    "h": 353.26,
+    "l": 347,
+    "c": 350,
+    "v": 1300,
+    "clsPos": 48,
+    "gapPct": -0.62
+   },
+   {
+    "d": "2026-12-04",
+    "o": 329.01,
+    "h": 350,
+    "l": 320,
+    "c": 350,
+    "v": 11800,
+    "clsPos": 100,
+    "gapPct": -6
+   },
+   {
+    "d": "2026-12-07",
+    "o": 350,
+    "h": 355,
+    "l": 350,
+    "c": 355,
+    "v": 618,
+    "clsPos": 100,
+    "gapPct": 0
+   }
+  ],
+  "png3m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/NFEGP-3m.png",
+  "png6m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/NFEGP-6m.png"
+ },
+ "market": {
+  "verdict": "red",
+  "ko": "🔴 10일선이 20일선 아래 34일째(2026-10-19부터) — 새로 사지 않고, 들고 있는 것도 정리 검토",
+  "finraKo": "🟢 빚내서 산 주식(마진부채)이 1년 전보다 +22.4% — 정상 범위",
+  "finraLevel": "normal"
+ },
+ "nDeep": {
+  "nVerdict": "부분 충족",
+  "headline": "새 동력은 터빈 리스뿐 — 3분기 이익 급증은 부채 재조정 비현금 이익이다",
+  "researchedOn": "2026-11-25"
+ }
+}

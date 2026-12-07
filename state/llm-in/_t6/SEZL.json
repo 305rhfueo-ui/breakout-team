@@ -1,0 +1,705 @@
+{
+ "ticker": "SEZL",
+ "date": "2026-12-08",
+ "session": "2026-12-07",
+ "source": "list",
+ "plan": {
+  "ticker": "SEZL",
+  "name": "세즐",
+  "sector": "Financial Services",
+  "industry": "Credit Services",
+  "price": 159.27000427246094,
+  "grade": "C",
+  "state": "pre",
+  "pivot": 178.55,
+  "stop": 167.7,
+  "distToPivotPct": -10.8,
+  "distToPivotAdr": -1.59,
+  "riskPerSharePct": 6.08,
+  "adrPct": 6.81,
+  "extensionAdr": 0.82,
+  "breakDate": null,
+  "metrics": {
+   "baseBars": 21,
+   "baseWeeks": 4.2,
+   "depthPct": 25.7,
+   "priorMovePct": 70.3,
+   "higherLows": 0,
+   "contraction": 0.98,
+   "closeRange10Adr": 1.5,
+   "surf10": 0.82,
+   "surf20": 0.74,
+   "slope20": 2.72,
+   "baseLow": 132.59,
+   "lastSwingLow": 132.59
+  },
+  "reasons": [
+   "선행 상승 +70%",
+   "베이스 4.2주",
+   "✗ 깊이 25.7%",
+   "✗ 저점 상승 0회",
+   "진폭 0.98배 · 10일 종가폭 1.5 ADR",
+   "10일선 +0.8 ADR · 20일선 +0.7 ADR",
+   "20일선 기울기 +2.72%"
+  ],
+  "earnings": null
+ },
+ "site": {
+  "rs": {
+   "m1": {
+    "v": 0.0840487614682554,
+    "pct": 82.37150586113616
+   },
+   "m3": {
+    "v": 0.4378538908835994,
+    "pct": 97.52028854824167
+   },
+   "m6": {
+    "v": 0.22003686994412514,
+    "pct": 66.41118124436429
+   }
+  },
+  "ret1m": 6.59,
+  "ret3m": 33.99,
+  "ret6m": 10.45,
+  "marketCap": "5.10B",
+  "volx": 0.89,
+  "volSurgeWk": 0.79,
+  "high52": 81.38,
+  "newHigh52": false,
+  "adr": 6.81,
+  "div50": 17.04,
+  "div200": 33.84,
+  "targetStatus": false,
+  "saleCy": 42.34,
+  "saleNy": 26.34,
+  "epsCy": 52.53,
+  "epsNy": 30.19,
+  "cyTrend": 4.1,
+  "nyTrend": 7.22,
+  "est": {
+   "cyCur": 5.47571,
+   "cy30": 5.26,
+   "nyCur": 7.12857,
+   "ny30": 6.64833
+  },
+  "fs": {
+   "sale": [
+    51.65,
+    29.19,
+    32.22
+   ],
+   "ni": [
+    47.68,
+    41.86,
+    68.29
+   ],
+   "opm": [
+    36.72,
+    50.93,
+    42.54
+   ],
+   "updated": "2026-09-08 06:25:14"
+  },
+  "qualifiedBy": [],
+  "top2Since": {
+   "m1": null,
+   "m3": null,
+   "m6": null
+  },
+  "top2Streak": {
+   "m1": 0,
+   "m3": 0,
+   "m6": 0
+  }
+ },
+ "eye": null,
+ "detail": {
+  "fetchedAt": "2026-12-08",
+  "nameKo": "세즐",
+  "nameEn": "SEZZLE INC",
+  "financials": {
+   "profitLabel": "영업이익",
+   "marginLabel": "영업이익률",
+   "unit": "USD",
+   "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001662991&type=10-Q",
+   "quarters": [
+    {
+     "periodEnd": "2026-09-30",
+     "derived": false,
+     "revenue": 92971000,
+     "profit": 64251000,
+     "netIncome": 47825000,
+     "margin": 69.1,
+     "yoy": {
+      "revenue": 61.7,
+      "profit": 80.7,
+      "netIncome": 79.3,
+      "priorEnd": "2025-09-30"
+     }
+    },
+    {
+     "periodEnd": "2026-06-30",
+     "derived": false,
+     "revenue": 84721000,
+     "profit": 54961000,
+     "netIncome": 40765000,
+     "margin": 64.9,
+     "yoy": {
+      "revenue": 62.9,
+      "profit": 52.3,
+      "netIncome": 47.7,
+      "priorEnd": "2025-06-30"
+     }
+    },
+    {
+     "periodEnd": "2026-03-31",
+     "derived": false,
+     "revenue": 73285000,
+     "profit": 69036000,
+     "netIncome": 51303000,
+     "margin": 94.2,
+     "yoy": {
+      "revenue": 52.1,
+      "profit": 38.4,
+      "netIncome": 41.9,
+      "priorEnd": "2025-03-31"
+     }
+    },
+    {
+     "periodEnd": "2025-12-31",
+     "derived": true,
+     "revenue": 69389000,
+     "profit": 55247000,
+     "netIncome": -90305870,
+     "margin": 79.6,
+     "yoy": {
+      "revenue": 43.3,
+      "profit": 79,
+      "netIncome": -70.1,
+      "priorEnd": "2024-12-31"
+     }
+    }
+   ]
+  },
+  "news": {
+   "items": [
+    {
+     "title": "Sezzle vs. Toast: Which Stock Is a Better Buy for 2027?",
+     "url": "https://www.nasdaq.com/articles/sezzle-vs-toast-which-stock-better-buy-2027",
+     "date": "2026-12-04",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "Sezzle Inc. (SEZL) Up 1.1% Since Last Earnings Report: Can It Continue?",
+     "url": "https://www.nasdaq.com/articles/sezzle-inc-sezl-11-last-earnings-report-can-it-continue",
+     "date": "2026-12-04",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Jefferies Initiates Coverage of Sezzle with Buy",
+     "url": "https://www.nasdaq.com/articles/jefferies-initiates-coverage-sezzle-buy",
+     "date": "2026-12-04",
+     "publisher": "Fintel"
+    },
+    {
+     "title": "SEZL Scales Cash Advances: Can SezzleCash Drive Cross-Selling?",
+     "url": "https://www.nasdaq.com/articles/sezl-scales-cash-advances-can-sezzlecash-drive-cross-selling",
+     "date": "2026-12-03",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Here's Why Sezzle Inc. (SEZL) is a Strong Growth Stock",
+     "url": "https://www.nasdaq.com/articles/heres-why-sezzle-inc-sezl-strong-growth-stock",
+     "date": "2026-12-03",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Sezzle Stock Gains 36% QTD: Can the Rally Continue Into 2027?",
+     "url": "https://www.nasdaq.com/articles/sezzle-stock-gains-36-qtd-can-rally-continue-2027",
+     "date": "2026-12-01",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Sezzle Inc. (SEZL) Upgraded to Strong Buy: Here's What You Should Know",
+     "url": "https://www.nasdaq.com/articles/sezzle-inc-sezl-upgraded-strong-buy-heres-what-you-should-know",
+     "date": "2026-11-26",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Wedbush Initiates Coverage of Sezzle with Outperform Rating",
+     "url": "https://www.nasdaq.com/articles/wedbush-initiates-coverage-sezzle-outperform-rating",
+     "date": "2026-11-26",
+     "publisher": "Fintel"
+    }
+   ]
+  },
+  "filings": [
+   {
+    "form": "8-K",
+    "filingDate": "2026-11-24",
+    "itemsKo": [
+     "중요 계약 체결",
+     "2.03",
+     "5.05",
+     "주주총회 표결",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1662991/000166299126000194/sezl-20261118.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-11-10",
+    "itemsKo": [
+     "Reg FD 공시",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1662991/000166299126000173/sezl-20261109.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-11-04",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1662991/000166299126000169/sezl-20261104.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-10-08",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1662991/000166299126000165/sezl-20261008.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-08-28",
+    "itemsKo": [
+     "기타 중요사건"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1662991/000166299126000148/sezl-20260828.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-08-18",
+    "itemsKo": [
+     "중요 계약 체결",
+     "2.03",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1662991/000166299126000144/sezl-20260812.htm"
+   }
+  ],
+  "krReports": {
+   "total": 0,
+   "reports": []
+  }
+ },
+ "detailNote": null,
+ "reportPdfs": [],
+ "cnbc": [
+  {
+   "title": "Lightning Round: Buy some SharkNinja here, says Jim Cramer",
+   "url": "https://www.cnbc.com/video/2026/11/10/lightning-round-buy-some-sharkninja-here-says-jim-cramer.html",
+   "date": "2026-11-10",
+   "publisher": "CNBC",
+   "kind": "video"
+  }
+ ],
+ "kis": {
+  "ticker": "SEZL",
+  "fetchedAt": "2026-12-08",
+  "source": "한국투자증권 Open API",
+  "per": 30.24,
+  "pbr": 19.23,
+  "eps": 5.23,
+  "bps": 8.22,
+  "shares": 33783400,
+  "marketCapM": 5341,
+  "high52": 195.71,
+  "high52Date": "2026-07-16",
+  "low52": 55,
+  "low52Date": "2026-02-24",
+  "last": 158.0867,
+  "prevClose": 150.87,
+  "nameKo": "세즐",
+  "nameEn": "SEZZLE INC",
+  "listedOn": "2023-08-17",
+  "exchange": "나스닥",
+  "listedShares": 33783400
+ },
+ "estimates": {
+  "ticker": "SEZL",
+  "url": "https://finance.yahoo.com/quote/SEZL/analysis/",
+  "fetchedAt": "2026-12-08",
+  "source": "Yahoo Finance",
+  "periods": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "eps": 1.55,
+    "epsLow": 1.52,
+    "epsHigh": 1.57,
+    "epsYearAgo": 1.21,
+    "epsAnalysts": 6,
+    "epsGrowth": 27.7,
+    "epsCur": "USD",
+    "rev": 189071710,
+    "revAnalysts": 7,
+    "revYearAgo": 129869000,
+    "revGrowth": 45.6,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "eps": 1.78,
+    "epsLow": 1.6,
+    "epsHigh": 2.06,
+    "epsYearAgo": 1.43,
+    "epsAnalysts": 6,
+    "epsGrowth": 24.7,
+    "epsCur": "USD",
+    "rev": 178554430,
+    "revAnalysts": 7,
+    "revYearAgo": 135539000,
+    "revGrowth": 31.7,
+    "revCur": "USD"
+   },
+   {
+    "period": "0y",
+    "endDate": "2026-12-31",
+    "eps": 5.48,
+    "epsLow": 5.46,
+    "epsHigh": 5.5,
+    "epsYearAgo": 3.59,
+    "epsAnalysts": 7,
+    "epsGrowth": 52.5,
+    "epsCur": "USD",
+    "rev": 640941890,
+    "revAnalysts": 9,
+    "revYearAgo": 450279000,
+    "revGrowth": 42.3,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1y",
+    "endDate": "2027-12-31",
+    "eps": 7.13,
+    "epsLow": 6.65,
+    "epsHigh": 7.26,
+    "epsYearAgo": 5.48,
+    "epsAnalysts": 7,
+    "epsGrowth": 30.2,
+    "epsCur": "USD",
+    "rev": 809779000,
+    "revAnalysts": 9,
+    "revYearAgo": 640941890,
+    "revGrowth": 26.3,
+    "revCur": "USD"
+   }
+  ],
+  "changes": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "cur": "USD",
+    "now": 1.55,
+    "d7": 0,
+    "d30": 8.8,
+    "d90": 8.8,
+    "ago90": 1.42,
+    "up7": 6,
+    "up30": 6,
+    "down7": 0,
+    "down30": 0
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "cur": "USD",
+    "now": 1.78,
+    "d7": 0,
+    "d30": 0.8,
+    "d90": 0.1,
+    "ago90": 1.78,
+    "up7": 2,
+    "up30": 3,
+    "down7": 1,
+    "down30": 1
+   },
+   {
+    "period": "0y",
+    "endDate": "2026-12-31",
+    "cur": "USD",
+    "now": 5.48,
+    "d7": 0,
+    "d30": 4.1,
+    "d90": 4.1,
+    "ago90": 5.26,
+    "up7": 6,
+    "up30": 6,
+    "down7": 0,
+    "down30": 0
+   },
+   {
+    "period": "+1y",
+    "endDate": "2027-12-31",
+    "cur": "USD",
+    "now": 7.13,
+    "d7": 0,
+    "d30": 7.2,
+    "d90": 7.3,
+    "ago90": 6.65,
+    "up7": 6,
+    "up30": 6,
+    "down7": 0,
+    "down30": 0
+   }
+  ],
+  "surprises": [
+   {
+    "quarter": "2026-09-30",
+    "actual": 1.37,
+    "estimate": 1.29,
+    "surprisePct": 6.3,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-06-30",
+    "actual": 1.13,
+    "estimate": 1.01,
+    "surprisePct": 11.3,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-03-31",
+    "actual": 1.43,
+    "estimate": 1.24,
+    "surprisePct": 15.7,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2025-12-31",
+    "actual": 1.21,
+    "estimate": 0.96,
+    "surprisePct": 26,
+    "cur": "USD"
+   }
+  ],
+  "beats": 4,
+  "ratings": {
+   "upgrades": 0,
+   "downgrades": 0,
+   "initiations": 2,
+   "ptRaised": 2,
+   "ptLowered": 1,
+   "total": 6,
+   "recent": [
+    {
+     "date": "2026-12-04",
+     "firm": "Needham",
+     "action": "reit",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Maintains",
+     "pt": 220,
+     "ptPrior": 220
+    },
+    {
+     "date": "2026-12-03",
+     "firm": "Jefferies",
+     "action": "init",
+     "from": null,
+     "to": "Buy",
+     "ptAction": "Announces",
+     "pt": 175,
+     "ptPrior": null
+    },
+    {
+     "date": "2026-11-25",
+     "firm": "Wedbush",
+     "action": "init",
+     "from": null,
+     "to": "Outperform",
+     "ptAction": "Announces",
+     "pt": 173,
+     "ptPrior": null
+    },
+    {
+     "date": "2026-11-05",
+     "firm": "TD Cowen",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Raises",
+     "pt": 200,
+     "ptPrior": 160
+    },
+    {
+     "date": "2026-11-05",
+     "firm": "Needham",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Raises",
+     "pt": 220,
+     "ptPrior": 172
+    },
+    {
+     "date": "2026-10-06",
+     "firm": "TD Cowen",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Lowers",
+     "pt": 160,
+     "ptPrior": 165
+    }
+   ]
+  },
+  "nextEarnings": {
+   "date": "2027-02-24",
+   "upcoming": true,
+   "estimated": true
+  }
+ },
+ "chart": {
+  "lastBar": "2026-12-07",
+  "numbers": {
+   "price": 159.27,
+   "ma20": 151.2,
+   "ma50": 136.08,
+   "ma150": 134.86,
+   "distMA50": 17.04,
+   "periodHigh": 195.71,
+   "pullbackFromHigh": -18.62,
+   "volRatio20": 0.85,
+   "dryUpRatio": 1.06
+  },
+  "last10": [
+   {
+    "d": "2026-11-23",
+    "o": 146.34,
+    "h": 149.77,
+    "l": 142.77,
+    "c": 143.37,
+    "v": 434400,
+    "clsPos": 9,
+    "gapPct": 6.49
+   },
+   {
+    "d": "2026-11-24",
+    "o": 141.16,
+    "h": 150.49,
+    "l": 141,
+    "c": 145.81,
+    "v": 1330300,
+    "clsPos": 51,
+    "gapPct": -1.54
+   },
+   {
+    "d": "2026-11-25",
+    "o": 141.89,
+    "h": 146.71,
+    "l": 132.59,
+    "c": 145.71,
+    "v": 361800,
+    "clsPos": 93,
+    "gapPct": -2.69
+   },
+   {
+    "d": "2026-11-27",
+    "o": 150.44,
+    "h": 151.99,
+    "l": 146.78,
+    "c": 149.33,
+    "v": 164700,
+    "clsPos": 49,
+    "gapPct": 3.25
+   },
+   {
+    "d": "2026-11-30",
+    "o": 150.94,
+    "h": 153.87,
+    "l": 144.45,
+    "c": 147.46,
+    "v": 485000,
+    "clsPos": 32,
+    "gapPct": 1.08
+   },
+   {
+    "d": "2026-12-01",
+    "o": 148.41,
+    "h": 152.27,
+    "l": 147.04,
+    "c": 149.92,
+    "v": 385200,
+    "clsPos": 55,
+    "gapPct": 0.64
+   },
+   {
+    "d": "2026-12-02",
+    "o": 150.53,
+    "h": 156.92,
+    "l": 149,
+    "c": 155.15,
+    "v": 1070000,
+    "clsPos": 78,
+    "gapPct": 0.41
+   },
+   {
+    "d": "2026-12-03",
+    "o": 152.65,
+    "h": 158.14,
+    "l": 141.92,
+    "c": 156.67,
+    "v": 596700,
+    "clsPos": 91,
+    "gapPct": -1.61
+   },
+   {
+    "d": "2026-12-04",
+    "o": 160,
+    "h": 163.2,
+    "l": 150.16,
+    "c": 150.87,
+    "v": 395400,
+    "clsPos": 5,
+    "gapPct": 2.13
+   },
+   {
+    "d": "2026-12-07",
+    "o": 150.96,
+    "h": 161.47,
+    "l": 150.96,
+    "c": 159.27,
+    "v": 465171,
+    "clsPos": 79,
+    "gapPct": 0.06
+   }
+  ],
+  "png3m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/SEZL-3m.png",
+  "png6m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/SEZL-6m.png"
+ },
+ "market": {
+  "verdict": "red",
+  "ko": "🔴 10일선이 20일선 아래 34일째(2026-10-19부터) — 새로 사지 않고, 들고 있는 것도 정리 검토",
+  "finraKo": "🟢 빚내서 산 주식(마진부채)이 1년 전보다 +22.4% — 정상 범위",
+  "finraLevel": "normal"
+ },
+ "nDeep": {
+  "nVerdict": "충족",
+  "headline": "구독 가입자 68.1% 증가와 6월 나온 SezzleCash 가 지금의 매출·이익 가속을 끌고 있다",
+  "researchedOn": "2026-11-13"
+ }
+}

@@ -1,0 +1,843 @@
+{
+ "ticker": "COIN",
+ "date": "2026-12-08",
+ "session": "2026-12-07",
+ "source": "list",
+ "plan": {
+  "ticker": "COIN",
+  "name": "코인베이스 글로벌",
+  "sector": "Financial Services",
+  "industry": "Financial Data & Stock Exchanges",
+  "price": 98.55000305175781,
+  "grade": "C",
+  "state": "pre",
+  "pivot": 185.49,
+  "stop": 179.63,
+  "distToPivotPct": -46.87,
+  "distToPivotAdr": -7.89,
+  "riskPerSharePct": 3.16,
+  "adrPct": 5.94,
+  "extensionAdr": -0.77,
+  "breakDate": null,
+  "metrics": {
+   "baseBars": 40,
+   "baseWeeks": 8,
+   "depthPct": 51.3,
+   "priorMovePct": 33.3,
+   "higherLows": 0,
+   "contraction": 0.91,
+   "closeRange10Adr": 3.1,
+   "surf10": -0.77,
+   "surf20": -2.38,
+   "slope20": -8.22,
+   "baseLow": 90.32,
+   "lastSwingLow": 94.88
+  },
+  "reasons": [
+   "선행 상승 +33%",
+   "베이스 8주",
+   "✗ 깊이 51.3%",
+   "✗ 저점 상승 0회",
+   "✗ 진폭 0.91배 · 10일 종가폭 3.1 ADR",
+   "✗ 10일선 -0.8 ADR · 20일선 -2.4 ADR",
+   "✗ 20일선 기울기 -8.22%"
+  ],
+  "earnings": null
+ },
+ "site": {
+  "rs": {
+   "m1": {
+    "v": -0.25050140874005006,
+    "pct": 1.0369702434625787
+   },
+   "m3": {
+    "v": -0.3397057317861225,
+    "pct": 2.028854824165915
+   },
+   "m6": {
+    "v": -0.3022648648522504,
+    "pct": 5.725879170423806
+   }
+  },
+  "ret1m": -26.87,
+  "ret3m": -43.77,
+  "ret6m": -41.78,
+  "marketCap": "24.18B",
+  "volx": 1.37,
+  "volSurgeWk": 1.15,
+  "high52": 34.61,
+  "newHigh52": false,
+  "adr": 5.94,
+  "div50": -32.77,
+  "div200": -41.86,
+  "targetStatus": false,
+  "saleCy": -28.16,
+  "saleNy": 25.03,
+  "epsCy": -105.73,
+  "epsNy": -1094.32,
+  "cyTrend": -28.92,
+  "nyTrend": -8.87,
+  "est": {
+   "cyCur": -0.25502,
+   "cy30": -0.35878,
+   "nyCur": 2.53572,
+   "ny30": 2.78251
+  },
+  "fs": {
+   "sale": [
+    -18.51,
+    -30.54,
+    -21.59
+   ],
+   "ni": [
+    -125.16,
+    -700.71,
+    -151.64
+   ],
+   "opm": [
+    -9.3,
+    -1.52,
+    15.37
+   ],
+   "updated": "2026-09-09 06:38:54"
+  },
+  "qualifiedBy": [],
+  "top2Since": {
+   "m1": null,
+   "m3": null,
+   "m6": null
+  },
+  "top2Streak": {
+   "m1": 0,
+   "m3": 0,
+   "m6": 0
+  }
+ },
+ "eye": null,
+ "detail": {
+  "fetchedAt": "2026-12-08",
+  "nameKo": "코인베이스 글로벌",
+  "nameEn": "COINBASE GLOBAL INC",
+  "financials": {
+   "profitLabel": "영업이익",
+   "marginLabel": "영업이익률",
+   "unit": "USD",
+   "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001679788&type=10-Q",
+   "quarters": [
+    {
+     "periodEnd": "2026-09-30",
+     "derived": false,
+     "revenue": 1215582000,
+     "profit": 61669000,
+     "netIncome": 718697000,
+     "margin": 5.1,
+     "yoy": {
+      "revenue": -35,
+      "profit": -87.2,
+      "netIncome": 66.2,
+      "priorEnd": "2025-09-30"
+     }
+    },
+    {
+     "periodEnd": "2026-06-30",
+     "derived": false,
+     "revenue": 1220068000,
+     "profit": -113488000,
+     "netIncome": -359468000,
+     "margin": -9.3,
+     "yoy": {
+      "revenue": -18.5,
+      "profit": -360.4,
+      "netIncome": -125.2,
+      "priorEnd": "2025-06-30"
+     }
+    },
+    {
+     "periodEnd": "2026-03-31",
+     "derived": false,
+     "revenue": 1412982000,
+     "profit": -21421000,
+     "netIncome": -394117000,
+     "margin": -1.5,
+     "yoy": {
+      "revenue": -30.5,
+      "profit": -103,
+      "netIncome": -700.7,
+      "priorEnd": "2025-03-31"
+     }
+    },
+    {
+     "periodEnd": "2025-12-31",
+     "derived": true,
+     "revenue": 1781129000,
+     "profit": 273753000,
+     "netIncome": -627060000,
+     "margin": 15.4,
+     "yoy": {
+      "revenue": -21.6,
+      "profit": -73.5,
+      "netIncome": -147.8,
+      "priorEnd": "2024-12-31"
+     }
+    }
+   ]
+  },
+  "news": {
+   "items": [
+    {
+     "title": "Coinbase vs. Robinhood: Which Crypto Stock Has the Edge Ahead of 2027?",
+     "url": "https://www.nasdaq.com/articles/coinbase-vs-robinhood-which-crypto-stock-has-edge-ahead-2027",
+     "date": "2026-12-07",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Coinbase Global, Inc. (COIN) is Attracting Investor Attention: Here is What You Should Know",
+     "url": "https://www.nasdaq.com/articles/coinbase-global-inc-coin-attracting-investor-attention-here-what-you-should-know-0",
+     "date": "2026-12-07",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Coinbase Global vs. PayPal: Which Stock Is a Better Buy for 2027?",
+     "url": "https://www.nasdaq.com/articles/coinbase-global-vs-paypal-which-stock-better-buy-2027",
+     "date": "2026-12-05",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "Coinbase Global vs. Robinhood Markets: Which Stock Is a Better Buy for 2027?",
+     "url": "https://www.nasdaq.com/articles/coinbase-global-vs-robinhood-markets-which-stock-better-buy-2027",
+     "date": "2026-12-04",
+     "publisher": "The Motley Fool"
+    }
+   ]
+  },
+  "filings": [
+   {
+    "form": "8-K",
+    "filingDate": "2026-11-30",
+    "itemsKo": [
+     "임원 변동"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1679788/000167978826000125/coin-20261130.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-10-29",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1679788/000167978826000121/coin-20261029.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-10-02",
+    "itemsKo": [
+     "임원 변동"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1679788/000167978826000113/coin-20260929.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-09-02",
+    "itemsKo": [
+     "임원 변동"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1679788/000167978826000101/coin-20260901.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-07-30",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1679788/000167978826000087/coin-20260730.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-07-23",
+    "itemsKo": [
+     "임원 변동",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1679788/000167978826000080/coin-20260722.htm"
+   }
+  ],
+  "krReports": {
+   "total": 7,
+   "reports": [
+    {
+     "date": "2026-11-02",
+     "broker": "신한투자증권",
+     "analyst": "김유민",
+     "title": "[코인베이스 글로벌 (NAS:COIN)] 점유율 상승에도 거래 부진 지속",
+     "summary": "- 거래 부진 지속, 비용 통제와 신사업 성과는 긍정적- 3Q26 Review: 현물거래 부진에도 비용 절감과 신사업 성장으로 선방- Valuation & Risk: 비용 효율화 이후에는 매출 회복이 관건",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmizqzimikgczegcgxegcl.pdf",
+     "pages": "5"
+    },
+    {
+     "date": "2026-08-03",
+     "broker": "신한투자증권",
+     "analyst": "김유민",
+     "title": "[코인베이스 글로벌 (NAS:COIN)] 다운사이클에서 확인된 확장성",
+     "summary": "- 2Q26 매출과 eps 모두 컨센서스 하회. 시장 부진으로 거래대금 감소했으 나 비용, 점유율, 신사업 등 회사가 통제 가능한 영역에서는 개선세가 뚜 렷. 거래대금 점유율은 사상 최고치를 3분기 연속 경신.- 매출 12.2억달러(-19% YoY), 조정 eps -0.40달러(적자전환) 기록. 크립토 현물거래대금은 전분기 대비 25% 감소, 시가총액은 11% 하락, 변동성 지 수는 14% 하락- 구독·서비스 수익은 5.55억달러(-5% QoQ)로 예상치를 6.6% 하회. USDC 이자 및 스테이킹 수익 둔화가 원인. 조정비용이 10.3억달러(-9% QoQ)로 가이던스 중간값을 하회. 5월 발표한 14% 인력 감축 효과 본격 반영",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlzqecqqzegmxegcgxegcl.pdf",
+     "pages": "5"
+    },
+    {
+     "date": "2026-05-11",
+     "broker": "신한투자증권",
+     "analyst": "김유민",
+     "title": "[코인베이스 글로벌 (NAS:COIN)] 하반기 비용 개선 기대",
+     "summary": "- 크립토 시장 약세로 거래 수익이 압박을 받았으나, 역대 최고 시장점유율 과 USDC 잔고 신기록 등 펀더멘털은 견고. 인력 감축은 비용 효율화와 AI 네이티브 전환 전략으로 마진 개선 시그널- 1Q26 매출 14.1억달러(-31% YoY), 순손실 3.9억달러 기록. 각각 컨센서 스 대비 5.8%, 69.6% 하회. 순손실은 대부분 크립토 평가 손실이 차지. 시 장 거래대금 28% 감소에도 거래수익(-23% QoQ)은 낙폭 대비 선방- Everything Exchange 성과 가시화 단계. 파생상품 연환산 2억달러 이상 성장. 2월 론칭한 예측시장은 두 달 만에 연환산 1억달러 돌파. 에이전트 커머스에서는 x402 프로토콜 결제 1억건 돌파",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqqlkzgmezxkmxkgcgxegcl.pdf",
+     "pages": "5"
+    },
+    {
+     "date": "2026-05-07",
+     "broker": "신한투자증권",
+     "analyst": "김유민",
+     "title": "[코인베이스 글로벌 (NAS:COIN)] 금융 슈퍼앱으로의 전환은 이제 시작",
+     "summary": "- 거래량 역풍 속 구독·파생상품이 버티는 플랫폼- 파생상품 포트폴리오 완성, 온체인 인프라 본격 수익화- 크립토 포트폴리오 완성, 밸류에이션 확대 기대",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqqleecxkelzxxzgcgxegcl.pdf",
+     "pages": "3"
+    },
+    {
+     "date": "2026-02-13",
+     "broker": "한화증권",
+     "analyst": "김유민",
+     "title": "[코인베이스 글로벌 (NAS:COIN)] 예상된 부진, 이제 비용 효율화와 성장의 시간",
+     "summary": "- 코인베이스의 FY 4Q25 매출은 17.8억 달러(YoY -21.6%)로 예상치를 2.7% 하회했다. 그 중 거래 매출은 9.8억 달러 규모로 전년 대비 36.8% 감소했다- 개인 고객 매출은 7.3억 달러로 전 분기 대비 13% 감소했다. Advanced Trading* 매출 비중이 높아졌고, 수수료 면제 혜 택이 있는 Coinbase One 구독자의 거래 비중이 증가하면서 매출이 줄 었다. 4분기 시장 부진으로 거래량이 감소한 점도 작용했다- 구독 및 서비스 매출은 7.3억 달러로 전년 대비 13.5% 확대됐다. 그 중 스테이블코인 매출은 3.6억 달러로 전분기 대비 2% 늘었다. 코인베 이스 플랫폼 내 USDC 보유량이 전분기 대비 18% 증가한 178억 달러 로 역대 최고치를 기록했다",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqqeieqeemcgmiqgcgxegcl.pdf",
+     "pages": "7"
+    },
+    {
+     "date": "2025-12-19",
+     "broker": "한화증권",
+     "analyst": "김유민",
+     "title": "[코인베이스 글로벌 (NAS:COIN)] 금융 슈퍼앱의 탄생",
+     "summary": "- 12월 17일, 코인베이스는 Everything Exchange를 내세우며 주식 거래, 예측시장, 무기한 선물 시장 진출을 발표했다. 암호화폐 + 주식 + 예 측시장 + 파생상품 + DEX + 토큰 세일이 하나의 앱 안에서 모두 가 능해진다.- 증권은 자회사인 Coinbase Capital Markets Corp(브로커딜 러, FINRA/SIPC 회원)가 제공하고, 집행/청산/수탁은 APEX Clearing 이 담당한다- 예측시장 서비스를 지원한다. 암호화폐 가격뿐만 아니라 스포츠, 엔터 테인먼트, 선거, 정책, 경제 성과 등 다양한 이벤트에 대한 계약을 제공 한다. 예측시장 플랫폼인 칼시와의 협력을 통해 거래를 개시했다",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqxxegikeqkzkkqgcgxegcl.pdf",
+     "pages": "7"
+    },
+    {
+     "date": "2025-12-19",
+     "broker": "키움증권",
+     "analyst": "안영준",
+     "title": "[코인베이스 글로벌 (NAS:COIN)] 이제, 수수료 없이 24시간 동안 주식 거래가 가능합니다",
+     "summary": "- 미국 내 가장 높은 점유율을 기록 중인 암호화폐 플랫폼- 미국 정부가 주도하는 암호화폐 시장에서 가장 주요한 사업자로 자리매김 중- 시스템 업데이트를 통해 주식 거래 지원 계획 발표",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqxxecmqlxmzeizgcgxegcl.pdf",
+     "pages": "4"
+    }
+   ]
+  }
+ },
+ "detailNote": null,
+ "reportPdfs": [
+  {
+   "file": "COIN-report1.pdf",
+   "broker": "신한투자증권",
+   "analyst": "김유민",
+   "date": "2026-11-02",
+   "title": "[코인베이스 글로벌 (NAS:COIN)] 점유율 상승에도 거래 부진 지속",
+   "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmizqzimikgczegcgxegcl.pdf",
+   "pages": "5"
+  },
+  {
+   "file": "COIN-report2.pdf",
+   "broker": "신한투자증권",
+   "analyst": "김유민",
+   "date": "2026-08-03",
+   "title": "[코인베이스 글로벌 (NAS:COIN)] 다운사이클에서 확인된 확장성",
+   "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlzqecqqzegmxegcgxegcl.pdf",
+   "pages": "5"
+  }
+ ],
+ "cnbc": [
+  {
+   "title": "Major crypto political donors lend Trump Media $450 million to help repay debt",
+   "url": "https://www.cnbc.com/2026/12/03/trump-media-coinbase-blockchain-crypto-loans.html",
+   "date": "2026-12-03",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Monday's biggest analyst calls: Nvidia, Tesla, SpaceX, Broadcom, Goldman Sachs",
+   "url": "https://www.cnbc.com/2026/11/30/big-monday-wall-street-analyst-calls-like-spacex.html",
+   "date": "2026-11-30",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Coinbase CEO says industry collaboration can help contain Binance fallout",
+   "url": "https://www.cnbc.com/2026/11/12/coinbase-ceo-brian-armstrong-talks-binance-hack-democrats-sweep.html",
+   "date": "2026-11-12",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Coinbase has been battered over the past month. Morgan Stanley says steer clear",
+   "url": "https://www.cnbc.com/2026/11/02/coinbase-stock-morgan-stanley-downgrade.html",
+   "date": "2026-11-02",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Crypto industry spends more than $200 million to sway the midterms",
+   "url": "https://www.cnbc.com/2026/10/31/crypto-industry-spends-more-than-200-million-to-sway-the-midterms.html",
+   "date": "2026-10-31",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Coinbase net income surges 66% in third quarter, benefiting from bitcoin investment gains",
+   "url": "https://www.cnbc.com/2026/10/29/coinbase-coin-earnings-q3-2026-.html",
+   "date": "2026-10-29",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Coinbase's Jeff Lunglhofer on encryption warnings: No indication anything is catastrophically broken",
+   "url": "https://www.cnbc.com/video/2026/12/04/coinbases-jeff-lunglhofer-on-encryption-warnings-no-indication-anything-is-catastrophically-broken.html",
+   "date": "2026-12-04",
+   "publisher": "CNBC",
+   "kind": "video"
+  },
+  {
+   "title": "Coinbase CEO Brian Armstrong reacts to Jensen Huang probe and Binance hack",
+   "url": "https://www.cnbc.com/video/2026/11/12/coinbase-ceo-brian-armstrong-reacts-to-jensen-huang-probe.html",
+   "date": "2026-11-12",
+   "publisher": "CNBC",
+   "kind": "video"
+  }
+ ],
+ "kis": {
+  "ticker": "COIN",
+  "fetchedAt": "2026-12-08",
+  "source": "한국투자증권 Open API",
+  "per": 34.97,
+  "pbr": 1.88,
+  "eps": 2.83,
+  "bps": 52.65,
+  "shares": 223730000,
+  "marketCapM": 22163,
+  "high52": 284.74,
+  "high52Date": "2025-12-09",
+  "low52": 90.32,
+  "low52Date": "2026-12-07",
+  "last": 99.0597,
+  "prevClose": 91.32,
+  "nameKo": "코인베이스 글로벌",
+  "nameEn": "COINBASE GLOBAL INC",
+  "listedOn": "2021-04-08",
+  "exchange": "나스닥",
+  "listedShares": 223730000
+ },
+ "estimates": {
+  "ticker": "COIN",
+  "url": "https://finance.yahoo.com/quote/COIN/analysis/",
+  "fetchedAt": "2026-12-08",
+  "source": "Yahoo Finance",
+  "periods": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "eps": -0.08,
+    "epsLow": -0.41,
+    "epsHigh": 0.24,
+    "epsYearAgo": -2.49,
+    "epsAnalysts": 19,
+    "epsGrowth": 96.8,
+    "epsCur": "USD",
+    "rev": 1283470890,
+    "revAnalysts": 24,
+    "revYearAgo": 1781129000,
+    "revGrowth": -27.9,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "eps": 0.28,
+    "epsLow": -0.32,
+    "epsHigh": 1.11,
+    "epsYearAgo": -1.49,
+    "epsAnalysts": 17,
+    "epsGrowth": 118.5,
+    "epsCur": "USD",
+    "rev": 1401882660,
+    "revAnalysts": 22,
+    "revYearAgo": 1412982000,
+    "revGrowth": -0.8,
+    "revCur": "USD"
+   },
+   {
+    "period": "0y",
+    "endDate": "2026-12-31",
+    "eps": -0.26,
+    "epsLow": -0.69,
+    "epsHigh": 0.14,
+    "epsYearAgo": 4.45,
+    "epsAnalysts": 22,
+    "epsGrowth": -105.8,
+    "epsCur": "USD",
+    "rev": 5157954530,
+    "revAnalysts": 35,
+    "revYearAgo": 7181325000,
+    "revGrowth": -28.2,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1y",
+    "endDate": "2027-12-31",
+    "eps": 2.5,
+    "epsLow": 1.01,
+    "epsHigh": 6.6,
+    "epsYearAgo": -0.26,
+    "epsAnalysts": 26,
+    "epsGrowth": "n/m",
+    "epsCur": "USD",
+    "rev": 6392982220,
+    "revAnalysts": 35,
+    "revYearAgo": 5157954530,
+    "revGrowth": 23.9,
+    "revCur": "USD"
+   }
+  ],
+  "changes": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "cur": "USD",
+    "now": -0.08,
+    "d7": 13.8,
+    "d30": 13.8,
+    "d90": -139.1,
+    "ago90": 0.2,
+    "up7": 1,
+    "up30": 4,
+    "down7": 15,
+    "down30": 11
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "cur": "USD",
+    "now": 0.28,
+    "d7": -6.7,
+    "d30": 2.4,
+    "d90": -50.3,
+    "ago90": 0.55,
+    "up7": 1,
+    "up30": 4,
+    "down7": 14,
+    "down30": 12
+   },
+   {
+    "period": "0y",
+    "endDate": "2026-12-31",
+    "cur": "USD",
+    "now": -0.26,
+    "d7": 2.1,
+    "d30": 27.2,
+    "d90": 86.9,
+    "ago90": -1.97,
+    "up7": 0,
+    "up30": 15,
+    "down7": 0,
+    "down30": 3
+   },
+   {
+    "period": "+1y",
+    "endDate": "2027-12-31",
+    "cur": "USD",
+    "now": 2.5,
+    "d7": -1.2,
+    "d30": -2.4,
+    "d90": -13.9,
+    "ago90": 2.91,
+    "up7": 0,
+    "up30": 4,
+    "down7": 1,
+    "down30": 19
+   }
+  ],
+  "surprises": [
+   {
+    "quarter": "2026-09-30",
+    "actual": 2.51,
+    "estimate": 0.08,
+    "surprisePct": 2973,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-06-30",
+    "actual": -1.36,
+    "estimate": -0.23,
+    "surprisePct": -487.5,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-03-31",
+    "actual": -1.49,
+    "estimate": 0.04,
+    "surprisePct": -3458.9,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2025-12-31",
+    "actual": -2.49,
+    "estimate": 0.94,
+    "surprisePct": -364.9,
+    "cur": "USD"
+   }
+  ],
+  "beats": 1,
+  "ratings": {
+   "upgrades": 1,
+   "downgrades": 1,
+   "initiations": 3,
+   "ptRaised": 10,
+   "ptLowered": 17,
+   "total": 36,
+   "recent": [
+    {
+     "date": "2026-12-04",
+     "firm": "Needham",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Lowers",
+     "pt": 143,
+     "ptPrior": 197
+    },
+    {
+     "date": "2026-11-25",
+     "firm": "Wedbush",
+     "action": "init",
+     "from": null,
+     "to": "Outperform",
+     "ptAction": "Announces",
+     "pt": 127,
+     "ptPrior": null
+    },
+    {
+     "date": "2026-11-24",
+     "firm": "Goldman Sachs",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Lowers",
+     "pt": 181,
+     "ptPrior": 210
+    },
+    {
+     "date": "2026-11-12",
+     "firm": "B. Riley Securities",
+     "action": "reit",
+     "from": "Neutral",
+     "to": "Neutral",
+     "ptAction": "Lowers",
+     "pt": 150,
+     "ptPrior": 203
+    },
+    {
+     "date": "2026-11-07",
+     "firm": "Freedom Broker",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Lowers",
+     "pt": 175,
+     "ptPrior": 185
+    },
+    {
+     "date": "2026-11-03",
+     "firm": "Keefe, Bruyette & Woods",
+     "action": "main",
+     "from": "Outperform",
+     "to": "Outperform",
+     "ptAction": "Lowers",
+     "pt": 221,
+     "ptPrior": 237
+    },
+    {
+     "date": "2026-11-02",
+     "firm": "Cantor Fitzgerald",
+     "action": "main",
+     "from": "Overweight",
+     "to": "Overweight",
+     "ptAction": "Lowers",
+     "pt": 200,
+     "ptPrior": 212
+    },
+    {
+     "date": "2026-11-02",
+     "firm": "Morgan Stanley",
+     "action": "down",
+     "from": "Equal-Weight",
+     "to": "Underweight",
+     "ptAction": "Lowers",
+     "pt": 120,
+     "ptPrior": 258
+    },
+    {
+     "date": "2026-10-31",
+     "firm": "Rosenblatt",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Lowers",
+     "pt": 185,
+     "ptPrior": 200
+    },
+    {
+     "date": "2026-10-31",
+     "firm": "Canaccord Genuity",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Lowers",
+     "pt": 275,
+     "ptPrior": 300
+    }
+   ]
+  },
+  "nextEarnings": {
+   "date": "2027-02-11",
+   "upcoming": true,
+   "estimated": true
+  }
+ },
+ "chart": {
+  "lastBar": "2026-12-07",
+  "numbers": {
+   "price": 98.55,
+   "ma20": 112.49,
+   "ma50": 146.59,
+   "ma150": 163.27,
+   "distMA50": -32.77,
+   "periodHigh": 444.65,
+   "pullbackFromHigh": -77.84,
+   "volRatio20": 1.52,
+   "dryUpRatio": 1.42
+  },
+  "last10": [
+   {
+    "d": "2026-11-23",
+    "o": 109.56,
+    "h": 111.4,
+    "l": 107.17,
+    "c": 108.78,
+    "v": 10804300,
+    "clsPos": 38,
+    "gapPct": 7.44
+   },
+   {
+    "d": "2026-11-24",
+    "o": 107.2,
+    "h": 107.5,
+    "l": 101.91,
+    "c": 102.35,
+    "v": 7238900,
+    "clsPos": 8,
+    "gapPct": -1.45
+   },
+   {
+    "d": "2026-11-25",
+    "o": 98.12,
+    "h": 104.31,
+    "l": 94.88,
+    "c": 103.72,
+    "v": 9968400,
+    "clsPos": 94,
+    "gapPct": -4.13
+   },
+   {
+    "d": "2026-11-27",
+    "o": 108.53,
+    "h": 108.9,
+    "l": 104.42,
+    "c": 107.04,
+    "v": 5162500,
+    "clsPos": 58,
+    "gapPct": 4.64
+   },
+   {
+    "d": "2026-11-30",
+    "o": 106,
+    "h": 108.85,
+    "l": 102.93,
+    "c": 103.91,
+    "v": 10351000,
+    "clsPos": 17,
+    "gapPct": -0.97
+   },
+   {
+    "d": "2026-12-01",
+    "o": 110.95,
+    "h": 113.62,
+    "l": 109.29,
+    "c": 109.59,
+    "v": 8951000,
+    "clsPos": 7,
+    "gapPct": 6.78
+   },
+   {
+    "d": "2026-12-02",
+    "o": 107.55,
+    "h": 110.99,
+    "l": 106.82,
+    "c": 108.1,
+    "v": 6275300,
+    "clsPos": 31,
+    "gapPct": -1.86
+   },
+   {
+    "d": "2026-12-03",
+    "o": 97.95,
+    "h": 101.69,
+    "l": 95.43,
+    "c": 97.38,
+    "v": 25124200,
+    "clsPos": 31,
+    "gapPct": -9.39
+   },
+   {
+    "d": "2026-12-04",
+    "o": 95.4,
+    "h": 98.08,
+    "l": 90.67,
+    "c": 91.32,
+    "v": 15640800,
+    "clsPos": 9,
+    "gapPct": -2.03
+   },
+   {
+    "d": "2026-12-07",
+    "o": 90.48,
+    "h": 99.35,
+    "l": 90.32,
+    "c": 98.55,
+    "v": 15261205,
+    "clsPos": 91,
+    "gapPct": -0.92
+   }
+  ],
+  "png3m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/COIN-3m.png",
+  "png6m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/COIN-6m.png"
+ },
+ "market": {
+  "verdict": "red",
+  "ko": "🔴 10일선이 20일선 아래 34일째(2026-10-19부터) — 새로 사지 않고, 들고 있는 것도 정리 검토",
+  "finraKo": "🟢 빚내서 산 주식(마진부채)이 1년 전보다 +22.4% — 정상 범위",
+  "finraLevel": "normal"
+ },
+ "nDeep": null
+}

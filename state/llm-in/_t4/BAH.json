@@ -2,10 +2,22 @@
  "ticker": "BAH",
  "news": [
   {
+   "title": "Booz Allen (BAH) Surges 4.5%: Is This an Indication of Further Gains?",
+   "url": "https://www.nasdaq.com/articles/booz-allen-bah-surges-45-indication-further-gains",
+   "date": "2026-12-07",
+   "publisher": "Zacks"
+  },
+  {
    "title": "Strength Seen in Booz Allen (BAH): Can Its 11.3% Jump Turn into More Strength?",
    "url": "https://www.nasdaq.com/articles/strength-seen-booz-allen-bah-can-its-113-jump-turn-more-strength",
    "date": "2026-12-04",
    "publisher": "Zacks"
+  },
+  {
+   "title": "Booz Allen Hamilton Holding Reaches Analyst Target Price",
+   "url": "https://www.nasdaq.com/articles/booz-allen-hamilton-holding-reaches-analyst-target-price-0",
+   "date": "2026-12-04",
+   "publisher": "BNK Invest"
   },
   {
    "title": "Booz Allen Hamilton (BAH) Stock Declines While Market Improves: Some Information for Investors",
@@ -38,16 +50,18 @@
    "publisher": "Zacks"
   },
   {
-   "title": "Is Booz Allen Hamilton (BAH) Outperforming Other Business Services Stocks This Year?",
-   "url": "https://www.nasdaq.com/articles/booz-allen-hamilton-bah-outperforming-other-business-services-stocks-year",
-   "date": "2026-11-03",
-   "publisher": "Zacks"
+   "title": "Booz Allen (BAH) Surges 4.5%: Is This an Indication of Further Gains?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/booz-allen-bah-surges-4-162400706.html",
+   "date": "2026-12-07",
+   "publisher": "Zacks",
+   "via": "Yahoo"
   },
   {
-   "title": "BAH Stock Gains 6.1% After Q2 Earnings Beat, Revenues Miss Estimates",
-   "url": "https://www.nasdaq.com/articles/bah-stock-gains-61-after-q2-earnings-beat-revenues-miss-estimates",
-   "date": "2026-10-27",
-   "publisher": "Zacks"
+   "title": "Booz Allen Hamilton (BAH) Stock Looks 30% Undervalued On Cash Flow",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/booz-allen-hamilton-bah-stock-061926141.html",
+   "date": "2026-12-05",
+   "publisher": "Simply Wall St.",
+   "via": "Yahoo"
   },
   {
    "title": "The Consultants Big Companies Hire to Figure Out AI: $90,000 Across These 3 Consulting Stocks Pays More Than $2,100 a Year",
@@ -76,60 +90,33 @@
    "date": "2026-11-30",
    "publisher": "Zacks",
    "via": "Yahoo"
-  },
-  {
-   "title": "Booz Allen Hamilton (BAH) Just Flashed Golden Cross Signal: Do You Buy?",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/booz-allen-hamilton-bah-just-133501314.html",
-   "date": "2026-11-26",
-   "publisher": "Zacks",
-   "via": "Yahoo"
   }
  ],
  "filings": [
   {
    "form": "8-K",
    "filingDate": "2026-10-23",
-   "reportDate": "2026-10-23",
-   "items": [
-    "2.02",
-    "7.01",
-    "9.01"
-   ],
    "itemsKo": [
     "실적 발표",
     "Reg FD 공시",
     "재무제표·첨부"
    ],
    "isEarnings": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/1443646/000162828026066971/bah-20261023.htm",
-   "description": "8-K"
+   "url": "https://www.sec.gov/Archives/edgar/data/1443646/000162828026066971/bah-20261023.htm"
   },
   {
    "form": "8-K",
    "filingDate": "2026-08-24",
-   "reportDate": "2026-08-24",
-   "items": [
-    "8.01",
-    "9.01"
-   ],
    "itemsKo": [
     "기타 중요사건",
     "재무제표·첨부"
    ],
    "isEarnings": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/1443646/000144364626000058/bah-20260824.htm",
-   "description": "8-K"
+   "url": "https://www.sec.gov/Archives/edgar/data/1443646/000144364626000058/bah-20260824.htm"
   },
   {
    "form": "8-K",
    "filingDate": "2026-08-04",
-   "reportDate": "2026-08-04",
-   "items": [
-    "1.01",
-    "2.03",
-    "8.01",
-    "9.01"
-   ],
    "itemsKo": [
     "중요 계약 체결",
     "2.03",
@@ -137,64 +124,109 @@
     "재무제표·첨부"
    ],
    "isEarnings": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/1443646/000110465926090450/tm2621893d1_8k.htm",
-   "description": "FORM 8-K"
+   "url": "https://www.sec.gov/Archives/edgar/data/1443646/000110465926090450/tm2621893d1_8k.htm"
   },
   {
    "form": "8-K",
    "filingDate": "2026-07-24",
-   "reportDate": "2026-07-22",
-   "items": [
-    "5.07",
-    "9.01"
-   ],
    "itemsKo": [
     "주주총회 표결",
     "재무제표·첨부"
    ],
    "isEarnings": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/1443646/000144364626000029/bah-20260722.htm",
-   "description": "8-K"
+   "url": "https://www.sec.gov/Archives/edgar/data/1443646/000144364626000029/bah-20260722.htm"
   },
   {
    "form": "8-K",
    "filingDate": "2026-07-24",
-   "reportDate": "2026-07-24",
-   "items": [
-    "2.02",
-    "7.01",
-    "9.01"
-   ],
    "itemsKo": [
     "실적 발표",
     "Reg FD 공시",
     "재무제표·첨부"
    ],
    "isEarnings": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/1443646/000162828026049494/bah-20260724.htm",
-   "description": "8-K"
+   "url": "https://www.sec.gov/Archives/edgar/data/1443646/000162828026049494/bah-20260724.htm"
   },
   {
    "form": "8-K",
    "filingDate": "2026-06-22",
-   "reportDate": "2026-06-19",
-   "items": [
-    "1.01",
-    "7.01",
-    "9.01"
-   ],
    "itemsKo": [
     "중요 계약 체결",
     "Reg FD 공시",
     "재무제표·첨부"
    ],
    "isEarnings": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/1443646/000110465926076094/tm2618424d1_8k.htm",
-   "description": "FORM 8-K"
+   "url": "https://www.sec.gov/Archives/edgar/data/1443646/000110465926076094/tm2618424d1_8k.htm"
   }
  ],
- "financials": null,
- "krReports": null,
+ "financials": {
+  "profitLabel": "영업이익",
+  "marginLabel": "영업이익률",
+  "unit": "USD",
+  "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001443646&type=10-Q",
+  "quarters": [
+   {
+    "periodEnd": "2026-09-30",
+    "derived": false,
+    "revenue": 2778000000,
+    "profit": 245000000,
+    "netIncome": 181000000,
+    "margin": 8.8,
+    "yoy": {
+     "revenue": -3.9,
+     "profit": -13.4,
+     "netIncome": 3.4,
+     "priorEnd": "2025-09-30"
+    }
+   },
+   {
+    "periodEnd": "2026-06-30",
+    "derived": false,
+    "revenue": 2800000000,
+    "profit": 279000000,
+    "netIncome": 198000000,
+    "margin": 10,
+    "yoy": {
+     "revenue": -4.2,
+     "profit": 8.6,
+     "netIncome": -26.9,
+     "priorEnd": "2025-06-30"
+    }
+   },
+   {
+    "periodEnd": "2026-03-31",
+    "derived": true,
+    "revenue": 2783000000,
+    "profit": 263000000,
+    "netIncome": 204497000,
+    "margin": 9.5,
+    "yoy": {
+     "revenue": -6.5,
+     "profit": -4.4,
+     "netIncome": 5.9,
+     "priorEnd": "2025-03-31"
+    }
+   },
+   {
+    "periodEnd": "2025-12-31",
+    "derived": false,
+    "revenue": 2620000000,
+    "profit": 230000000,
+    "netIncome": 200000000,
+    "margin": 8.8,
+    "yoy": {
+     "revenue": -10.2,
+     "profit": -21,
+     "netIncome": 7,
+     "priorEnd": "2024-12-31"
+    }
+   }
+  ]
+ },
+ "krReports": {
+  "total": 0,
+  "reports": []
+ },
  "site": {
   "targetStatus": false,
   "saleCy": 1.37,

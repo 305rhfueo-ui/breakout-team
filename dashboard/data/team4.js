@@ -49,9 +49,29 @@ window.TEAM4_DATA = {
         "updated": "2026-09-08 09:37:00"
       },
       "catalyst": {
-        "status": "pending",
-        "category": null,
-        "note": "LLM 촉매 분류 대기"
+        "status": "done",
+        "ticker": "LB",
+        "category": 6,
+        "claims": [
+          {
+            "id": "c1",
+            "statement": "근거 없음",
+            "evidence_level": "no_source",
+            "sources": []
+          }
+        ],
+        "company": "LandBridge는 미국 서부 텍사스·뉴멕시코 퍼미안 분지에 넓은 땅을 갖고, 석유·가스 기업에 토지 사용권과 물 관련 서비스를 제공해 수수료를 받는다.",
+        "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다.",
+        "confidence": "low",
+        "factcheck": {
+          "verdict": "pass",
+          "removed": [],
+          "reason": ""
+        },
+        "categoryName": "암묵적(뉴스 없는 이상거래량)",
+        "isHighlight": false,
+        "researchedOn": "2026-12-08",
+        "carried": false
       },
       "yahooNews": [
         {
@@ -111,9 +131,55 @@ window.TEAM4_DATA = {
         "updated": "2026-09-08 07:54:37"
       },
       "catalyst": {
-        "status": "pending",
-        "category": null,
-        "note": "LLM 촉매 분류 대기"
+        "status": "done",
+        "ticker": "MMSI",
+        "category": 3,
+        "claims": [
+          {
+            "id": "c1",
+            "statement": "12월 7일 Merit Medical이 Boston Scientific의 말초혈관 색전 코일(혈관을 막는 의료기기) 제품군을 인수하기로 확정 계약을 맺었다고 발표했다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Merit Medical Systems, Inc. Enters Into Definitive Agreement to Acquire Peripheral Embolization Coil Portfolio From Boston Scientific",
+                "publisher": "Fintel (Nasdaq)",
+                "url": "https://www.nasdaq.com/articles/merit-medical-systems-inc-enters-definitive-agreement-acquire-peripheral-embolization-coil",
+                "date": "2026-12-07",
+                "quote": "Merit Medical Systems, Inc. Enters Into Definitive Agreement to Acquire Peripheral Embolization Coil Portfolio From Boston Scientific",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "c2",
+            "statement": "같은 날 SEC에 중요 계약 체결(8-K) 공시가 올라와 계약이 공식 확인됐다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Merit Medical 8-K (중요 계약 체결)",
+                "publisher": "SEC EDGAR",
+                "url": "https://www.sec.gov/Archives/edgar/data/856982/000085698226000054/mmsi-20261206x8k.htm",
+                "date": "2026-12-07",
+                "quote": "8-K 2026-12-07 중요 계약 체결 · Reg FD 공시 · 재무제표·첨부",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "company": "Merit Medical은 카테터·혈관 조영·색전 기구 등 일회용 의료기기를 병원에 팔아 돈을 번다. 최근 분기 매출은 4억 1,624만 달러로 1년 전보다 8.4% 늘었다.",
+        "volumeExplanation": "12월 7일 Boston Scientific의 말초혈관 색전 코일 제품군을 인수한다는 확정 계약이 발표됐고 같은 날 8-K 공시도 나왔다. 제품 라인이 넓어진다는 기대가 매수를 불러 거래량이 평소의 3.7배로 늘었다.",
+        "confidence": "medium",
+        "factcheck": {
+          "verdict": "pass",
+          "removed": [],
+          "reason": ""
+        },
+        "categoryName": "대형 파트너십·공급계약",
+        "isHighlight": false,
+        "researchedOn": "2026-12-08",
+        "carried": false
       },
       "yahooNews": [
         {
@@ -815,20 +881,20 @@ window.TEAM4_DATA = {
         "status": "done",
         "ticker": "BAH",
         "category": 5,
-        "company": "Booz Allen Hamilton은 미국 정부(국방·정보기관·민간 부처)에 컨설팅과 IT·사이버보안 서비스를 제공해 돈을 번다.",
-        "volumeExplanation": "12월 4일 경쟁사 SAIC가 분기 실적과 연간 전망 상향을 내놓자 연방 IT 지출 기대가 커지며 BAH가 11.3% 올랐고 거래량이 늘었다. NSA의 양자내성암호 도입 가속 소식도 사이버보안 성장 기대를 더했다.",
+        "company": "Booz Allen Hamilton은 미국 정부(국방·정보기관) 대상 컨설팅·IT 서비스로 돈을 버는 계약업체다. 분기 매출은 약 28억 달러다.",
+        "volumeExplanation": "12월 3일 경쟁사 SAIC가 올해 이익 전망을 올리자 정부 IT 계약업체 전반이 재평가되며 BAH가 12% 급등했다. 이후 12월 7일에도 4.5% 올라 매수세가 이어지며 거래량이 평소의 3배로 늘었다.",
         "claims": [
           {
             "id": "c1",
-            "statement": "경쟁사 SAIC의 3분기 실적과 연간 가이던스(회사 전망) 상향이 연방 IT 지출 기대를 키워 BAH가 11.3% 올랐다.",
+            "statement": "경쟁사 SAIC가 2027 회계연도 전망을 올리자 BAH가 12월 3일 12% 급등했다. 연방 IT 예산이 우려보다 견조하다는 안도감이 업종 전체에 퍼졌다.",
             "evidence_level": "sourced",
             "sources": [
               {
-                "title": "Strength Seen in Booz Allen (BAH): Can Its 11.3% Jump Turn into More Strength?",
-                "publisher": "Zacks (Yahoo Finance)",
-                "url": "https://finance.yahoo.com/markets/stocks/articles/strength-seen-booz-allen-bah-145300439.html",
-                "date": "2026-12-04",
-                "quote": "The stock benefited from peer SAIC's strong third-quarter fiscal 2027 results and raised full-year guidance, which boosted investor confidence in federal IT spending.",
+                "title": "Booz Allen Soars 12% as SAIC Raises Guidance and NSA Urges Post-Quantum Encryption Push",
+                "publisher": "TIKR",
+                "url": "https://www.tikr.com/blog/booz-allen-soars-12-as-saic-raises-guidance-and-nsa-urges-post-quantum-encryption-push",
+                "date": "2026-12-03",
+                "quote": "Booz Allen shares jumped 12% after SAIC raised its fiscal 2027 guidance.",
                 "verified": "ok",
                 "httpStatus": 200
               }
@@ -836,15 +902,31 @@ window.TEAM4_DATA = {
           },
           {
             "id": "c2",
-            "statement": "NSA가 양자내성암호 도입을 서두르는 것이 BAH의 사이버보안 성장 기대를 더했다.",
+            "statement": "NSA가 국가안보 시스템 운영자에게 양자내성 암호 전환을 서두르라고 요청한 것도 보조 재료였다.",
             "evidence_level": "sourced",
             "sources": [
               {
-                "title": "Strength Seen in Booz Allen (BAH): Can Its 11.3% Jump Turn into More Strength?",
-                "publisher": "Zacks (Yahoo Finance)",
-                "url": "https://finance.yahoo.com/markets/stocks/articles/strength-seen-booz-allen-bah-145300439.html",
-                "date": "2026-12-04",
-                "quote": "The NSA's push to accelerate post-quantum cryptography adoption likely further strengthened sentiment surrounding BAH's cybersecurity growth prospects.",
+                "title": "Booz Allen Soars 12% as SAIC Raises Guidance and NSA Urges Post-Quantum Encryption Push",
+                "publisher": "TIKR",
+                "url": "https://www.tikr.com/blog/booz-allen-soars-12-as-saic-raises-guidance-and-nsa-urges-post-quantum-encryption-push",
+                "date": "2026-12-03",
+                "quote": "the NSA gave Booz Allen a second push after Wednesday's close, telling operators of US national security systems to speed up their move to post-quantum encryption.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "c3",
+            "statement": "12월 7일에는 주가가 4.5% 더 올라 급등 이후에도 상승이 이어졌다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Booz Allen (BAH) Surges 4.5%: Is This an Indication of Further Gains?",
+                "publisher": "Zacks",
+                "url": "https://www.nasdaq.com/articles/booz-allen-bah-surges-45-indication-further-gains",
+                "date": "2026-12-07",
+                "quote": "Booz Allen (BAH) Surges 4.5%: Is This an Indication of Further Gains?",
                 "verified": "ok",
                 "httpStatus": 200
               }
@@ -853,14 +935,14 @@ window.TEAM4_DATA = {
         ],
         "confidence": "medium",
         "factcheck": {
-          "verdict": "partial",
+          "verdict": "pass",
           "removed": [],
           "reason": ""
         },
         "categoryName": "매크로·정책·산업 돌파",
         "isHighlight": true,
-        "researchedOn": "2026-12-05",
-        "carried": true
+        "researchedOn": "2026-12-08",
+        "carried": false
       },
       "yahooNews": [
         {
@@ -948,9 +1030,55 @@ window.TEAM4_DATA = {
         "updated": "2026-09-08 08:26:23"
       },
       "catalyst": {
-        "status": "pending",
-        "category": null,
-        "note": "LLM 촉매 분류 대기"
+        "status": "done",
+        "ticker": "LNG",
+        "category": 5,
+        "company": "Cheniere Energy는 미국산 액화천연가스(LNG)를 수출 터미널에서 액화해 장기 계약으로 해외에 판매하며 돈을 번다.",
+        "volumeExplanation": "Cheniere가 S&P 500 지수에 편입되면서, 지수를 따라 사는 펀드들이 주식을 의무적으로 사야 해 거래량이 평소의 약 3배로 늘었다. 편입 소식은 12월 4~5일 기사로 확인되며, 실적 발표 같은 별도 호재는 이번 거래량 급증 시점에 보이지 않는다.",
+        "claims": [
+          {
+            "id": "c1",
+            "statement": "Cheniere Energy가 S&P 500 지수에 편입됐다. 지수 추종 펀드의 매수가 몰리는 이벤트다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Cheniere Energy (LNG) Joins The S&P 500 Index",
+                "publisher": "Simply Wall St. (Yahoo Finance)",
+                "url": "https://finance.yahoo.com/markets/stocks/articles/cheniere-energy-lng-joins-p-021713229.html",
+                "date": "2026-12-05",
+                "quote": "Cheniere Energy (LNG) Joins The S&P 500 Index",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "c2",
+            "statement": "편입으로 지수 추종 자금 약 117억 달러가 Cheniere 주식으로 들어올 수 있다는 보도가 있었다. 이 수급이 거래량 급증의 이유로 보인다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "S&P 500 Inclusion Could Force $11.7 Billion Into Cheniere Stock",
+                "publisher": "BeInCrypto (Yahoo Finance)",
+                "url": "https://finance.yahoo.com/markets/stocks/articles/p-500-inclusion-could-force-055248882.html",
+                "date": "2026-12-04",
+                "quote": "S&P 500 Inclusion Could Force $11.7 Billion Into Cheniere Stock",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "confidence": "medium",
+        "factcheck": {
+          "verdict": "pass",
+          "removed": [],
+          "reason": ""
+        },
+        "categoryName": "매크로·정책·산업 돌파",
+        "isHighlight": true,
+        "researchedOn": "2026-12-08",
+        "carried": false
       },
       "yahooNews": [
         {
@@ -1630,9 +1758,29 @@ window.TEAM4_DATA = {
         "updated": "2026-09-08 08:23:36"
       },
       "catalyst": {
-        "status": "pending",
-        "category": null,
-        "note": "LLM 촉매 분류 대기"
+        "status": "done",
+        "ticker": "HEI.A",
+        "category": 6,
+        "claims": [
+          {
+            "id": "c1",
+            "statement": "근거 없음",
+            "evidence_level": "no_source",
+            "sources": []
+          }
+        ],
+        "company": "HEICO는 항공기 부품 교체·수리 시장과 방산·전자 부품을 만들어 파는 회사입니다. 인수합병으로 사업을 넓히며 성장해 왔습니다.",
+        "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다.",
+        "confidence": "low",
+        "factcheck": {
+          "verdict": "pass",
+          "removed": [],
+          "reason": ""
+        },
+        "categoryName": "암묵적(뉴스 없는 이상거래량)",
+        "isHighlight": false,
+        "researchedOn": "2026-12-08",
+        "carried": false
       },
       "yahooNews": [],
       "nameKo": "헤이코 A",
@@ -2142,9 +2290,29 @@ window.TEAM4_DATA = {
         "updated": "2026-09-09 06:00:25"
       },
       "catalyst": {
-        "status": "pending",
-        "category": null,
-        "note": "LLM 촉매 분류 대기"
+        "status": "done",
+        "ticker": "OLLI",
+        "category": 6,
+        "claims": [
+          {
+            "id": "c1",
+            "statement": "근거 없음",
+            "evidence_level": "no_source",
+            "sources": []
+          }
+        ],
+        "company": "올리스 바겐 아웃렛은 미국 전역에서 브랜드 잉여·재고 상품을 싸게 사들여 할인 매장에서 파는 업체입니다.",
+        "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다.",
+        "confidence": "low",
+        "factcheck": {
+          "verdict": "pass",
+          "removed": [],
+          "reason": "Category 6으로 올바르게 분류. 근거 없음이 명시되어 있고 volumeExplanation과 일치합니다."
+        },
+        "categoryName": "암묵적(뉴스 없는 이상거래량)",
+        "isHighlight": false,
+        "researchedOn": "2026-12-08",
+        "carried": false
       },
       "yahooNews": [
         {
@@ -2789,15 +2957,15 @@ window.TEAM4_DATA = {
         "claims": [
           {
             "id": "c1",
-            "statement": "F5가 12월 3일 AI 에이전트 보안 업체 Zenity를 약 7억 달러에 인수한다고 발표했다. 인수는 규제 승인 등을 거쳐 F5 2027 회계연도 2분기에 마무리될 예정이다.",
+            "statement": "F5가 12월 3일 이스라엘 AI 보안 기업 Zenity를 약 7억 달러에 인수하기로 계약했다. 마감은 2027 회계연도 2분기 예정이다.",
             "evidence_level": "sourced",
             "sources": [
               {
-                "title": "F5 to Acquire AI Agent Security Leader Zenity",
-                "publisher": "Business Wire",
-                "url": "https://finance.yahoo.com/technology/ai/articles/f5-acquire-ai-agent-security-230000952.html",
-                "date": "2026-12-03",
-                "quote": "F5 will acquire Zenity for approximately $700 million in purchase consideration subject to customary adjustments on a cash-free debt-free basis",
+                "title": "F5 8-K (Zenity 인수 계약)",
+                "publisher": "SEC EDGAR",
+                "url": "https://www.sec.gov/Archives/edgar/data/1048695/000104869526000080/ffiv-20261203.htm",
+                "date": "2026-12-04",
+                "quote": "F5 will acquire all of the issued and outstanding shares of Zenity...for an aggregate purchase price of approximately $700 million, on a cash-free debt-free basis.",
                 "verified": "ok",
                 "httpStatus": 200
               }
@@ -2805,7 +2973,7 @@ window.TEAM4_DATA = {
           },
           {
             "id": "c2",
-            "statement": "발표 다음 날인 12월 4일 주가가 18.1% 급등했다는 기사가 나왔다.",
+            "statement": "발표 직후 주가가 크게 올라 하루 18.1% 급등했다는 기사가 나왔다.",
             "evidence_level": "sourced",
             "sources": [
               {
@@ -2818,36 +2986,20 @@ window.TEAM4_DATA = {
                 "httpStatus": 200
               }
             ]
-          },
-          {
-            "id": "c3",
-            "statement": "같은 날 F5는 중요 계약 체결(Item 1.01)을 담은 8-K를 제출했다.",
-            "evidence_level": "sourced",
-            "sources": [
-              {
-                "title": "F5 8-K (Items 1.01, 7.01, 9.01)",
-                "publisher": "SEC EDGAR",
-                "url": "https://www.sec.gov/Archives/edgar/data/1048695/000104869526000080/ffiv-20261203.htm",
-                "date": "2026-12-04",
-                "quote": "8-K items: 1.01 중요 계약 체결, 7.01 Reg FD 공시, 9.01 재무제표·첨부",
-                "verified": "ok",
-                "httpStatus": 200
-              }
-            ]
           }
         ],
-        "company": "F5는 기업 네트워크에서 애플리케이션 트래픽을 관리하고 보호하는 장비와 소프트웨어를 팔아 돈을 번다. 최근 분기 매출은 1년 전보다 7~11% 늘었다.",
-        "volumeExplanation": "12월 3일 F5가 AI 에이전트 보안 업체 Zenity를 약 7억 달러에 인수한다고 밝혔고, 다음 날 주가가 18.1% 급등하며 거래량이 평소의 2.7배로 늘었다. AI 보안으로 사업을 넓히는 데 대한 기대가 매수로 이어진 것으로 보이며, 인수 마무리와 AI 보안 매출 반영이 확인되면 이 이야기가 맞는 것이다.",
+        "company": "F5는 기업 네트워크에서 애플리케이션 트래픽을 관리하고 보안을 지키는 소프트웨어·장비를 팔아 돈을 번다. 분기 매출은 약 9억 달러로 1년 전보다 13% 늘었다.",
+        "volumeExplanation": "12월 3일 F5가 AI 에이전트 보안 기업 Zenity를 약 7억 달러에 인수한다고 공시했고, 주가가 18% 급등하며 거래가 몰렸다. 인수가 마무리되고 AI 보안 매출로 이어지는지가 이 이야기가 맞는지 가르는 확인 조건이다.",
         "confidence": "medium",
         "factcheck": {
-          "verdict": "partial",
+          "verdict": "pass",
           "removed": [],
-          "reason": ""
+          "reason": "F5의 Zenity 인수($700M, 12월 3일)와 18.1% 주가 급등이 SEC 8-K 및 기사로 모두 확인. Category 3으로 적절."
         },
         "categoryName": "대형 파트너십·공급계약",
         "isHighlight": false,
-        "researchedOn": "2026-12-05",
-        "carried": true
+        "researchedOn": "2026-12-08",
+        "carried": false
       },
       "yahooNews": [
         {
@@ -2935,9 +3087,29 @@ window.TEAM4_DATA = {
         "updated": "2026-09-08 09:43:21"
       },
       "catalyst": {
-        "status": "pending",
-        "category": null,
-        "note": "LLM 촉매 분류 대기"
+        "status": "done",
+        "ticker": "CRL",
+        "category": 6,
+        "company": "Charles River Laboratories는 신약 개발사를 위한 비임상 시험(동물·세포 안전성 평가)과 연구용 동물 모델을 공급하는 위탁연구(CRO) 기업입니다.",
+        "volumeExplanation": "12월 7일 10억 달러 규모 전환사채 발행 계획이 나왔지만 이는 자금조달 뉴스이며 호재로 보기 어렵습니다. 실적·임상·계약 같은 뚜렷한 호재는 확인되지 않아 암묵적 호재(6)로 분류합니다.",
+        "claims": [
+          {
+            "id": "c1",
+            "statement": "근거 없음",
+            "evidence_level": "no_source",
+            "sources": []
+          }
+        ],
+        "confidence": "low",
+        "factcheck": {
+          "verdict": "partial",
+          "removed": [],
+          "reason": "근거 없음이 명시되었으나 volumeExplanation에서 '12월 7일 10억 달러 규모 전환사채'라는 구체적 사실을 언급. 이를 뒷받침하는 출처가 claims에 없으므로 설명 수정 필요."
+        },
+        "categoryName": "암묵적(뉴스 없는 이상거래량)",
+        "isHighlight": false,
+        "researchedOn": "2026-12-08",
+        "carried": false
       },
       "yahooNews": [
         {
@@ -3032,9 +3204,29 @@ window.TEAM4_DATA = {
         "updated": "2026-09-08 09:42:19"
       },
       "catalyst": {
-        "status": "pending",
-        "category": null,
-        "note": "LLM 촉매 분류 대기"
+        "status": "done",
+        "ticker": "CCK",
+        "category": 6,
+        "claims": [
+          {
+            "id": "c1",
+            "statement": "근거 없음",
+            "evidence_level": "no_source",
+            "sources": []
+          }
+        ],
+        "company": "Crown Holdings는 음료수 캔 등 금속 포장재를 만들어 식품·음료 회사에 파는 회사입니다.",
+        "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다",
+        "confidence": "low",
+        "factcheck": {
+          "verdict": "pass",
+          "removed": [],
+          "reason": "Category 6으로 올바르게 분류. 근거 없음이 명시되어 있고 volumeExplanation과 일치합니다."
+        },
+        "categoryName": "암묵적(뉴스 없는 이상거래량)",
+        "isHighlight": false,
+        "researchedOn": "2026-12-08",
+        "carried": false
       },
       "yahooNews": [
         {
@@ -3674,9 +3866,29 @@ window.TEAM4_DATA = {
         "updated": "2026-09-07 07:57:23"
       },
       "catalyst": {
-        "status": "pending",
-        "category": null,
-        "note": "LLM 촉매 분류 대기"
+        "status": "done",
+        "ticker": "SHOP",
+        "category": 6,
+        "claims": [
+          {
+            "id": "c1",
+            "statement": "근거 없음",
+            "evidence_level": "no_source",
+            "sources": []
+          }
+        ],
+        "company": "Shopify는 온라인 쇼핑몰 구축·결제·물류 소프트웨어를 판매하고 입점 업체 거래액에서 수수료와 구독료를 번다.",
+        "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다",
+        "confidence": "low",
+        "factcheck": {
+          "verdict": "pass",
+          "removed": [],
+          "reason": "Category 6으로 올바르게 분류. 근거 없음이 명시되어 있고 volumeExplanation과 일치합니다."
+        },
+        "categoryName": "암묵적(뉴스 없는 이상거래량)",
+        "isHighlight": false,
+        "researchedOn": "2026-12-08",
+        "carried": false
       },
       "yahooNews": [
         {
@@ -4446,9 +4658,29 @@ window.TEAM4_DATA = {
         "updated": "2026-09-08 05:45:41"
       },
       "catalyst": {
-        "status": "pending",
-        "category": null,
-        "note": "LLM 촉매 분류 대기"
+        "status": "done",
+        "ticker": "WDFC",
+        "category": 6,
+        "claims": [
+          {
+            "id": "c1",
+            "statement": "근거 없음",
+            "evidence_level": "no_source",
+            "sources": []
+          }
+        ],
+        "company": "WD-40 Company는 WD-40 윤활·방청 스프레이와 가정용 관리 제품을 전 세계에 팔아 돈을 번다.",
+        "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다.",
+        "confidence": "low",
+        "factcheck": {
+          "verdict": "pass",
+          "removed": [],
+          "reason": ""
+        },
+        "categoryName": "암묵적(뉴스 없는 이상거래량)",
+        "isHighlight": false,
+        "researchedOn": "2026-12-08",
+        "carried": false
       },
       "yahooNews": [
         {
@@ -5009,65 +5241,40 @@ window.TEAM4_DATA = {
         "status": "done",
         "ticker": "LSCC",
         "category": 1,
+        "company": "Lattice Semiconductor는 저전력 FPGA(용도에 맞게 회로를 다시 짤 수 있는 반도체)를 팔아 돈을 버는 회사입니다. 통신·데이터센터·산업 장비에 쓰입니다.",
+        "volumeExplanation": "11월 초 발표한 분기 실적이 매출 118% 증가로 크게 좋아졌습니다. 오늘 거래량 증가에 직접 맞는 뉴스는 찾지 못했습니다.",
         "claims": [
           {
             "id": "c1",
-            "statement": "11월 초 발표한 3분기(10월 3일 마감) 매출이 2억 9,100만 달러로 1년 전보다 118% 늘었고, 영업이익은 2,400만 달러로 흑자폭이 크게 커졌다.",
+            "statement": "최근 분기(2026년 10월 3일 마감) 매출이 2.91억 달러로 1년 전보다 118% 늘었고, 영업이익도 2,400만 달러로 크게 증가했습니다.",
             "evidence_level": "sourced",
             "sources": [
               {
-                "title": "Lattice Semiconductor 8-K (실적 발표)",
+                "title": "Lattice Semiconductor 8-K 실적 발표 (2026-11-02)",
                 "publisher": "SEC EDGAR",
                 "url": "https://www.sec.gov/Archives/edgar/data/855658/000143774926034452/lscc20260903_8k.htm",
                 "date": "2026-11-02",
-                "quote": "periodEnd 2026-10-03, revenue 291035000, profit 23968000, yoy revenue 118.3",
-                "verified": "ok",
-                "httpStatus": 200
-              }
-            ]
-          },
-          {
-            "id": "c2",
-            "statement": "실적 발표 이후 주가가 약 15% 올랐고, 12월 초에는 두 달·1년 평균 주가선을 잇달아 넘어서며 매수세가 붙었다.",
-            "evidence_level": "sourced",
-            "sources": [
-              {
-                "title": "Why Is Lattice (LSCC) Up 15% Since Last Earnings Report?",
-                "publisher": "Zacks (Nasdaq)",
-                "url": "https://www.nasdaq.com/articles/why-lattice-lscc-15-last-earnings-report",
-                "date": "2026-12-02",
-                "quote": "Why Is Lattice (LSCC) Up 15% Since Last Earnings Report?",
-                "verified": "ok",
-                "httpStatus": 200
-              },
-              {
-                "title": "Lattice Semiconductor (LSCC) Just Overtook the 200-Day Moving Average",
-                "publisher": "Zacks (Nasdaq)",
-                "url": "https://www.nasdaq.com/articles/lattice-semiconductor-lscc-just-overtook-200-day-moving-average",
-                "date": "2026-12-02",
-                "quote": "Lattice Semiconductor (LSCC) Just Overtook the 200-Day Moving Average",
+                "quote": "periodEnd 2026-10-03 revenue 291035000 profit 23968000 yoy revenue 118.3",
                 "verified": "ok",
                 "httpStatus": 200
               }
             ]
           }
         ],
-        "company": "Lattice Semiconductor는 소형·저전력 프로그래머블 반도체(FPGA)를 설계해 판매하는 회사다. 통신·서버·산업용 기기 업체가 주요 고객이다.",
-        "volumeExplanation": "11월 초 3분기 매출이 1년 전보다 118% 늘어난 실적이 나온 뒤 주가가 올랐다.",
-        "confidence": "low",
+        "confidence": "medium",
         "factcheck": {
           "verdict": "partial",
           "removed": [
-            "c3"
+            "c2"
           ],
-          "reason": "",
+          "reason": "c2의 statement에서 '200일 평균선'은 출처 quote에 명시되지 않음",
           "narrativeFixed": true
         },
-        "volumeExplanationOriginal": "11월 초 3분기 매출이 1년 전보다 118% 늘어난 실적이 나온 뒤 주가가 오르며 12월 초 주요 평균선을 넘었고, 이 상승세에 거래가 몰린 것으로 보인다. 당일에 새로 나온 단독 소식은 확인되지 않았으며, 다음 분기 실적이 이 성장세를 이어가는지가 이 이야기의 맞고 틀림을 가른다.",
+        "volumeExplanationOriginal": "11월 초 발표한 분기 실적이 매출 118% 증가로 크게 좋아졌고, 이후 한 달간 주가가 15% 올라 거래가 늘었습니다. 오늘 거래량 증가(평소의 2.1배)에 직접 맞는 당일 뉴스는 찾지 못했습니다.",
         "categoryName": "어닝 서프라이즈/가이던스 상향",
         "isHighlight": true,
-        "researchedOn": "2026-12-05",
-        "carried": true
+        "researchedOn": "2026-12-08",
+        "carried": false
       },
       "yahooNews": [
         {
@@ -5155,9 +5362,29 @@ window.TEAM4_DATA = {
         "updated": "2026-09-08 06:48:46"
       },
       "catalyst": {
-        "status": "pending",
-        "category": null,
-        "note": "LLM 촉매 분류 대기"
+        "status": "done",
+        "ticker": "OMAB",
+        "category": 6,
+        "claims": [
+          {
+            "id": "c1",
+            "statement": "근거 없음",
+            "evidence_level": "no_source",
+            "sources": []
+          }
+        ],
+        "company": "멕시코 북부·중부 지역 13개 공항(몬테레이 등)을 운영하는 공항 운영사로, 항공사가 내는 공항 사용료와 상업 임대 수입으로 돈을 법니다.",
+        "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다",
+        "confidence": "low",
+        "factcheck": {
+          "verdict": "pass",
+          "removed": [],
+          "reason": ""
+        },
+        "categoryName": "암묵적(뉴스 없는 이상거래량)",
+        "isHighlight": false,
+        "researchedOn": "2026-12-08",
+        "carried": false
       },
       "yahooNews": [
         {
@@ -5627,9 +5854,29 @@ window.TEAM4_DATA = {
         "updated": "2026-09-08 09:05:58"
       },
       "catalyst": {
-        "status": "pending",
-        "category": null,
-        "note": "LLM 촉매 분류 대기"
+        "status": "done",
+        "ticker": "WH",
+        "category": 6,
+        "claims": [
+          {
+            "id": "c1",
+            "statement": "근거 없음",
+            "evidence_level": "no_source",
+            "sources": []
+          }
+        ],
+        "company": "윈덤 호텔 앤 리조트는 Super 8, Days Inn, Ramada 등 호텔 브랜드를 가맹점에 빌려주고 수수료를 받아 돈을 법니다.",
+        "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다.",
+        "confidence": "low",
+        "factcheck": {
+          "verdict": "pass",
+          "removed": [],
+          "reason": ""
+        },
+        "categoryName": "암묵적(뉴스 없는 이상거래량)",
+        "isHighlight": false,
+        "researchedOn": "2026-12-08",
+        "carried": false
       },
       "yahooNews": [
         {
@@ -6260,13 +6507,25 @@ window.TEAM4_DATA = {
   ],
   "excludedMa150Unknown": [],
   "research_coverage": {
-    "done": 4,
+    "done": 15,
     "total": 15,
-    "cap": null,
-    "pending": 11,
+    "cap": 14,
+    "pending": 0,
     "failed": 0,
-    "carried": 4,
+    "carried": 1,
     "ineligible": 0,
-    "note": "15종목 중 4종목을 조사했습니다. 그중 4종목은 최근 조사분을 이월했습니다(조사일 표기). 나머지 11종목은 이번 실행의 LLM 단계에서 조사합니다. 150일선 위 거래량 급증 종목 전원이 대상입니다. 뉴스·8-K 자료가 그대로면 지난 결과를 이월합니다."
+    "note": "그중 1종목은 최근 조사분을 이월했습니다(조사일 표기). 150일선 위 거래량 급증 종목 전원을 조사합니다. 뉴스·8-K 자료가 그대로면 지난 결과를 이월합니다."
+  },
+  "llm": {
+    "highlights": [],
+    "sectorSignal": "",
+    "researchedOn": "2026-12-08"
+  },
+  "reusedFrom": null,
+  "byCategory": {
+    "1": 1,
+    "3": 2,
+    "5": 2,
+    "6": 10
   }
 };

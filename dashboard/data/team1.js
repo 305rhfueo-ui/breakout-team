@@ -511,8 +511,250 @@ window.TEAM1_DATA = {
     "note": ""
   },
   "news": {
-    "llm": false,
-    "digest": [],
-    "note": "LLM 뉴스 리서치 미실행 — start breakout 으로 실행하세요"
+    "llm": true,
+    "date": "2026-12-08",
+    "team": 1,
+    "digest": [
+      {
+        "headline": "연준, 수요일 금리 인상 유력 — 내년 추가 인상도 거론",
+        "easy": "시장은 연준이 수요일 회의에서 기준금리를 0.25%p 올릴 것으로 보고 있다. 물가가 연준 목표인 2%보다 여전히 많이 높기 때문이다. 시장은 내년에도 추가 인상이 이어질 것으로 예상한다. 금리가 오르면 돈 빌리는 비용이 커지고, 먼 미래 이익으로 값을 받는 성장주가 먼저 밀린다.",
+        "whyMatters": "금리에 민감한 기술·소프트웨어와 빚을 많이 쓰는 AI 클라우드·바이오테크에 부담이 크다. 반대로 은행 등 금융과 현금이 많은 대형주는 상대적으로 버티기 쉽다.",
+        "impact": "down",
+        "sources": [
+          {
+            "title": "The Fed's looming interest rate increase is the easy part. What comes next will be harder",
+            "publisher": "CNBC Top News",
+            "url": "https://www.cnbc.com/2026/12/07/fed-rate-hike-december-2026-outlook.html",
+            "date": "2026-12-07",
+            "quote": "Markets have fully priced a quarter percentage-point rate increase when the rate-setting Federal Open Market Committee concludes its meeting Wednesday. With inflation still well above the central bank's 2% target, markets expect further hikes next year as well.",
+            "verified": "ok",
+            "httpStatus": 200
+          }
+        ]
+      },
+      {
+        "headline": "엔비디아, 분기보고서 제출 지연에 주가 또 하락",
+        "easy": "엔비디아 주가가 분기보고서(10-Q, 분기 실적을 담은 공식 서류) 제출이 미뤄지면서 또 떨어졌다. 같은 날 의회에서는 사내 변호사 Tim Teter가 Megaspeed 판매 차단 경위를 젠슨 황과 다르게 설명했다. 중국 수출 규제를 둘러싼 조사가 길어지면 실적 숫자보다 '회사 설명을 믿을 수 있나'가 문제가 된다. 같은 중국 조사를 받는 AMD는 PC·게임 매출이 많아 규제 대상이 아니라는 게 애널리스트 평가다.",
+        "whyMatters": "엔비디아 비중이 큰 반도체와 AI 서버·장비 업종에 직접 악재이고, 엔비디아에 납품하거나 그 칩을 사는 기업으로도 번진다. 같은 중국 이슈에서 AMD는 영향이 덜하다는 쪽으로 갈라지고 있다.",
+        "impact": "down",
+        "sources": [
+          {
+            "title": "Nvidia's stock drops as 10-Q delay raises fresh questions for investors",
+            "publisher": "MarketWatch",
+            "url": "https://www.marketwatch.com/story/nvidias-stock-drops-as-10-q-delay-raises-fresh-questions-for-investors-8c674d36?mod=mw_rss_topstories",
+            "date": "2026-12-07",
+            "quote": "Nvidia's stock drops as 10-Q delay raises fresh questions for investors",
+            "verified": "unverified",
+            "httpStatus": 401
+          },
+          {
+            "title": "Nvidia lawyer Tim Teter contradicted Jensen Huang on Megaspeed sales block: Transcript",
+            "publisher": "CNBC Top News",
+            "url": "https://www.cnbc.com/2026/12/07/nvidia-tim-teter-congress-jensen-huang.html",
+            "date": "2026-12-07",
+            "quote": "But Teter, in his own testimony a day later, said he informed Huang 'right away' after personally ordering the block on Megaspeed sales in October 2025 after the company denied Nvidia access to facilities in Malaysia for a compliance check.",
+            "verified": "ok",
+            "httpStatus": 200
+          },
+          {
+            "title": "AMD is under scrutiny over China, but analysts say it's not another Nvidia",
+            "publisher": "CNBC Top News",
+            "url": "https://www.cnbc.com/2026/12/07/amd-china-export-controls-nvidia.html",
+            "date": "2026-12-07",
+            "quote": "Unlike Nvidia, AMD has a very robust notebook and PC business that's not export controlled.",
+            "verified": "ok",
+            "httpStatus": 200
+          }
+        ]
+      },
+      {
+        "headline": "Micron 실적이 AI 경기의 시험대로 떠올랐다",
+        "easy": "다음 주 Micron 실적 발표가 AI 투자 열기를 재는 시험대로 지목됐다. AI 서버에 들어가는 메모리를 파는 회사여서 수요가 식는지 가장 먼저 드러난다는 이유다. AI 관련 주식이 이미 흔들리는 중이라 이 숫자 하나에 걸린 것이 커졌다.",
+        "whyMatters": "메모리와 반도체 장비 업종의 방향이 이 발표에 묶여 있고, 나쁘게 나오면 AI 데이터센터 관련주 전반으로 번진다. 좋게 나오면 눌려 있던 반도체가 가장 먼저 반응한다.",
+        "impact": "neutral",
+        "sources": [
+          {
+            "title": "Micron is 'the canary in the AI coal mine,' raising the stakes for next week's earnings",
+            "publisher": "MarketWatch",
+            "url": "https://www.marketwatch.com/story/micron-is-the-canary-in-the-ai-coal-mine-raising-the-stakes-for-next-weeks-earnings-3c619dd3?mod=mw_rss_topstories",
+            "date": "2026-12-07",
+            "quote": "Micron is 'the canary in the AI coal mine,' raising the stakes for next week's earnings",
+            "verified": "unverified",
+            "httpStatus": 401
+          }
+        ]
+      },
+      {
+        "headline": "CoreWeave 등 AI 클라우드 주식이 월요일 급락했다",
+        "easy": "CoreWeave를 비롯한 네오클라우드(AI 계산용 서버를 빌려주는 신생 업체) 주식이 월요일에 떨어졌다. 하락 원인으로는 두 가지가 꼽혔다. 이 업종은 AI 투자 기대와 금리에 가장 민감해서, 오늘 같은 분위기에서 가장 먼저 밀린다.",
+        "whyMatters": "AI 데이터센터·서버 임대 업종이 지금 가장 약한 고리라는 신호이고, 여기에 장비를 파는 반도체 업종으로도 번질 수 있다. 엔비디아·Micron 소식과 방향이 같아 서로를 키운다.",
+        "impact": "down",
+        "sources": [
+          {
+            "title": "Two reasons why CoreWeave and other neocloud stocks fell on Monday",
+            "publisher": "MarketWatch",
+            "url": "https://www.marketwatch.com/story/two-reasons-coreweave-and-other-neocloud-stocks-are-falling-on-monday-09b6f642?mod=mw_rss_topstories",
+            "date": "2026-12-07",
+            "quote": "Two reasons why CoreWeave and other neocloud stocks fell on Monday",
+            "verified": "unverified",
+            "httpStatus": 401
+          }
+        ]
+      },
+      {
+        "headline": "테슬라·스페이스X 합병 논의가 결렬됐다",
+        "easy": "테슬라와 스페이스X가 합병 논의를 중단했다. 양쪽 특별위원회가 기업가치를 얼마로 볼지에서 합의하지 못한 것이 핵심 이유다. 합병 기대로 붙어 있던 프리미엄이 빠지며 테슬라 주가는 내렸다. 한 애널리스트는 그래도 긍정적으로 볼 면이 있다고 평가했다.",
+        "whyMatters": "전기차·자동차 업종의 대표 종목이 흔들리면 나스닥 대형주 지수 전체가 눌린다. 테슬라 기대감에 함께 움직이던 전기차 부품·자율주행 관련주도 같이 약해진다.",
+        "impact": "down",
+        "sources": [
+          {
+            "title": "SpaceX and Tesla terminate merger talks after valuation clash",
+            "publisher": "CNBC Top News",
+            "url": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html",
+            "date": "2026-12-07",
+            "quote": "Valuation was the key sticking point in the two sides' inability to reach a deal, sources told CNBC's David Faber.",
+            "verified": "ok",
+            "httpStatus": 200
+          },
+          {
+            "title": "Tesla's stock slides as SpaceX merger talks are called off, but one analyst sees a 'silver lining'",
+            "publisher": "MarketWatch",
+            "url": "https://www.marketwatch.com/story/teslas-stock-slides-as-spacex-merger-talks-are-called-off-f67d7d6a?mod=mw_rss_topstories",
+            "date": "2026-12-07",
+            "quote": "Tesla's stock slides as SpaceX merger talks are called off, but one analyst sees a 'silver lining'",
+            "verified": "unverified",
+            "httpStatus": 401
+          }
+        ]
+      },
+      {
+        "headline": "릴리 신약이 Zepbound보다 체중을 더 줄였다",
+        "easy": "일라이 릴리의 새 체중 감량 주사가 임상에서 기존 약 Zepbound보다 체중을 더 많이 줄였다. 체중 감량약 시장에서 다음 주력 제품의 효과를 확인한 셈이다. 지금 주도 종목 중 헬스케어가 26%로 두 번째로 많은데, 이런 소식이 그 흐름을 뒷받침한다.",
+        "whyMatters": "제약·바이오 업종, 특히 체중 감량약을 가진 대형 제약주에 좋은 소식이다. 반도체·AI가 흔들리는 동안 돈이 헬스케어로 옮겨가는 움직임에 힘을 보탠다.",
+        "impact": "up",
+        "sources": [
+          {
+            "title": "Lilly's newest weight-loss shot helped patients lose more weight than Zepbound",
+            "publisher": "MarketWatch",
+            "url": "https://www.marketwatch.com/story/lillys-newest-weight-loss-shot-helped-patients-lose-more-weight-than-zepbound-09dd8365?mod=mw_rss_topstories",
+            "date": "2026-12-07",
+            "quote": "Lilly's newest weight-loss shot helped patients lose more weight than Zepbound",
+            "verified": "unverified",
+            "httpStatus": 401
+          }
+        ]
+      }
+    ],
+    "marketNarrative": "지금은 새로 사기에 좋은 자리가 아니다. QQQ는 10일선이 20일선 아래로 내려간 지 34일째이고 종가 644.16은 50일선보다도 낮아, 쿨라매기 기준으로 빨간불이다. 오늘 소식은 두 갈래인데, 연준이 수요일 금리를 올릴 것으로 시장이 보고 있고 AI 쪽에서는 엔비디아 공시 지연·AI 클라우드 급락처럼 믿음이 흔들리는 뉴스가 겹쳤다. 빚내서 산 주식(마진부채)은 1년 전보다 22.4% 늘어 아직 정상 범위지만, 금리가 오르는 국면에서 빌린 돈이 많으면 하락이 빨라진다. 이번 주는 수요일 연준 결정, 다음 주 Micron 실적, 그리고 QQQ의 10일선이 20일선 쪽으로 다시 붙는지를 보면 된다.",
+    "keyRisks": [
+      "연준 금리 인상: 수요일 결정과 내년 경로가 예상보다 강경하면 성장주 값이 한 번 더 깎인다.",
+      "AI 투자 신뢰 흔들림: 엔비디아 공시 지연과 AI 클라우드 급락이 겹쳐, 작은 악재에도 관련주가 크게 움직인다.",
+      "Micron 실적 한 건에 쏠린 부담: 다음 주 숫자가 기대에 못 미치면 반도체 전반이 같이 밀린다.",
+      "암호화폐 급변동: 비트코인 변동성이 FTX 사태 때보다 커져 위험자산 전반의 투자 심리를 흔든다."
+    ],
+    "easySummary": [
+      "QQQ는 빨간불이다 — 10일선이 20일선 아래로 34일째다. 새 매수는 미루는 구간이다.",
+      "연준이 수요일 금리를 올릴 것으로 시장이 보고 있다. 물가가 아직 목표보다 높다.",
+      "AI 쪽은 엔비디아 공시 지연·AI 클라우드 급락으로 약하고, 헬스케어는 릴리 신약 호재로 버틴다."
+    ],
+    "candidateCount": 22,
+    "verified": {
+      "checked": 146,
+      "ok": 226,
+      "unverified": 9,
+      "dead": 0,
+      "stripped": 5,
+      "removed": [],
+      "numberCut": 14,
+      "numberCuts": [
+        {
+          "sentence": "12월 3일 실적 발표 8-K가 나왔고, 12월 4일 1분기 결과와 실적 설명회 기사가 잇따랐다.",
+          "missing": [
+            "8"
+          ]
+        },
+        {
+          "sentence": "직전 두 분기 영업이익률은 3%대였다.",
+          "missing": [
+            "3"
+          ]
+        },
+        {
+          "sentence": "주가는 1월 고점 191.4달러보다 44% 낮고 1년 평균선 아래다.",
+          "missing": [
+            "44"
+          ]
+        },
+        {
+          "sentence": "2분기에는 유가 상승 덕에 순이익이 1년 전의 2배가 됐다.",
+          "missing": [
+            "2"
+          ]
+        },
+        {
+          "sentence": "주가가 모건스탠리 목표가 358달러를 이미 넘어 올해 최저가 대비 70% 가까이 올랐다.",
+          "missing": [
+            "358",
+            "70"
+          ]
+        },
+        {
+          "sentence": "현재가 255.94달러보다 위에 있다.",
+          "missing": [
+            "255.94"
+          ]
+        },
+        {
+          "sentence": "매출 증가율은 분기마다 7.8~10.2% 수준으로 이익만큼 빠르지 않아, 이익 개선이 비용 절감에 의존했다면 지속성이 약하다.",
+          "missing": [
+            "7.8"
+          ]
+        },
+        {
+          "sentence": "최근 분기 매출 증가율은 전년 대비 10% 안팎으로, 주가 상승 폭에 비해 성장 속도는 완만하다.",
+          "missing": [
+            "10"
+          ]
+        },
+        {
+          "sentence": "현재 196.5달러로 52주 고점 197.1달러 바로 아래이고, 인수가보다 약 4% 낮다.",
+          "missing": [
+            "4"
+          ]
+        },
+        {
+          "sentence": "SLGL은 3상 1차 목표를 달성했고, KYMR은 아토피 먹는 약이 2b상에서 긍정적 결과를 냈습니다.",
+          "missing": [
+            "2b"
+          ]
+        },
+        {
+          "sentence": "임상 3상·2b상 목표를 달성한 바이오 종목들이 승인과 상업화 기대로 함께 올랐습니다.",
+          "missing": [
+            "2b"
+          ]
+        },
+        {
+          "sentence": "솔젤은 3상 목표 달성, 키메라는 아토피 먹는 약 2b상 성공, 코디악은 3상에서 기존 약과 동등한 결과, 모더나는 머크와 낸 암 백신 3상 성공이 재료입니다.",
+          "missing": [
+            "2b"
+          ]
+        },
+        {
+          "sentence": "2027회계연도 1분기 실적을 12월 3일 공시했고, 실적 발표 8-K가 제출됐습니다.",
+          "missing": [
+            "8"
+          ]
+        },
+        {
+          "sentence": "최근 4개 분기 매출은 모두 0이다.",
+          "missing": [
+            "4"
+          ]
+        }
+      ]
+    },
+    "reusedFrom": null,
+    "researchedOn": "2026-12-08"
   }
 };

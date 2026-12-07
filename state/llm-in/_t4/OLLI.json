@@ -1,0 +1,194 @@
+{
+ "ticker": "OLLI",
+ "news": [
+  {
+   "title": "3 Reasons Why Growth Investors Shouldn't Overlook Ollie's Bargain Outlet (OLLI)",
+   "url": "https://www.nasdaq.com/articles/3-reasons-why-growth-investors-shouldnt-overlook-ollies-bargain-outlet-olli",
+   "date": "2026-12-07",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Why Ollie's Bargain Outlet (OLLI) is a Top Growth Stock for the Long-Term",
+   "url": "https://www.nasdaq.com/articles/why-ollies-bargain-outlet-olli-top-growth-stock-long-term-1",
+   "date": "2026-12-03",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Ollie's Bargain Outlet (OLLI) Q3 Earnings on the Horizon: Analysts' Insights on Key Performance Measures",
+   "url": "https://www.nasdaq.com/articles/ollies-bargain-outlet-olli-q3-earnings-horizon-analysts-insights-key-performance-measures",
+   "date": "2026-12-03",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Ollie's Bargain Discount Model to Likely Drive Third-Quarter Same-Store Sales Beat, UBS Says",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/ollie-apos-bargain-discount-model-203218889.html",
+   "date": "2026-12-07",
+   "publisher": "MT Newswires",
+   "via": "Yahoo"
+  },
+  {
+   "title": "3 Reasons Why Growth Investors Shouldn't Overlook Ollie's Bargain Outlet (OLLI)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/3-reasons-why-growth-investors-164502667.html",
+   "date": "2026-12-07",
+   "publisher": "Zacks",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Ollie's Bargain Outlet Seen Delivering Modest Q3 Comparable Sales Gain, UBS Says",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/ollie-apos-bargain-outlet-seen-164126513.html",
+   "date": "2026-12-07",
+   "publisher": "MT Newswires",
+   "via": "Yahoo"
+  },
+  {
+   "title": "What's Ollie's Bargain's Probability of an Earnings Beat This Season?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/whats-ollies-bargains-probability-earnings-155100517.html",
+   "date": "2026-12-07",
+   "publisher": "Zacks",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Buy 3 Mid-Cap Consumer Staples Stocks for Stable Returns in December",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/buy-3-mid-cap-consumer-131700016.html",
+   "date": "2026-12-07",
+   "publisher": "Zacks",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Ollie's Bargain Outlet (OLLI) Stock Fair Value Edges Higher After Mixed Analyst Calls",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/ollies-bargain-outlet-olli-stock-010940635.html",
+   "date": "2026-12-06",
+   "publisher": "Simply Wall St.",
+   "via": "Yahoo"
+  }
+ ],
+ "filings": [
+  {
+   "form": "8-K",
+   "filingDate": "2026-10-13",
+   "reportDate": "2026-10-12",
+   "items": [
+    "8.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "기타 중요사건",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1639300/000114036126039374/ef20083658_8k.htm",
+   "description": "CURRENT REPORT FILING"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-09-02",
+   "reportDate": "2026-09-02",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1639300/000114036126035406/ef20081496_8k.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-06-15",
+   "reportDate": "2026-06-11",
+   "items": [
+    "5.07"
+   ],
+   "itemsKo": [
+    "주주총회 표결"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1639300/000114036126025209/ef20076224_8k.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-06-03",
+   "reportDate": "2026-06-03",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1639300/000114036126023811/ef20075441_8k.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-03-16",
+   "reportDate": "2026-03-10",
+   "items": [
+    "5.02",
+    "8.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "임원 변동",
+    "기타 중요사건",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1639300/000114036126009646/ef20068058_8k.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-03-12",
+   "reportDate": "2026-03-12",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1639300/000114036126009133/ef20067696_8k.htm",
+   "description": "8-K"
+  }
+ ],
+ "financials": null,
+ "krReports": null,
+ "site": {
+  "targetStatus": false,
+  "saleCy": 10.94,
+  "saleNy": 11.23,
+  "epsCy": 19.77,
+  "epsNy": 7.77,
+  "cyTrend": 0.27,
+  "nyTrend": 0.55,
+  "newHigh52": false,
+  "bbCenterBrk5d": false,
+  "fs": {
+   "sale": [
+    9.09,
+    14.25,
+    16.82
+   ],
+   "ni": [
+    39.38,
+    18.59,
+    24.8
+   ],
+   "opm": [
+    14.63,
+    10.56,
+    14
+   ],
+   "updated": "2026-09-09 06:00:25"
+  }
+ }
+}

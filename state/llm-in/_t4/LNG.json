@@ -1,0 +1,175 @@
+{
+ "ticker": "LNG",
+ "news": [
+  {
+   "title": "COP's Low-Cost Assets and LNG Portfolio to Fuel Cash Flow Growth",
+   "url": "https://www.nasdaq.com/articles/cops-low-cost-assets-and-lng-portfolio-fuel-cash-flow-growth",
+   "date": "2026-12-02",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "6 Big Funds Bought Cheniere Energy Last Quarter, While 8 Sold. Who’s Right?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/6-big-funds-bought-cheniere-133546495.html",
+   "date": "2026-12-06",
+   "publisher": "TIKR",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Cheniere Energy (LNG) Joins The S&P 500 Index",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/cheniere-energy-lng-joins-p-021713229.html",
+   "date": "2026-12-05",
+   "publisher": "Simply Wall St.",
+   "via": "Yahoo"
+  },
+  {
+   "title": "S&P 500 Inclusion Could Force $11.7 Billion Into Cheniere Stock",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/p-500-inclusion-could-force-055248882.html",
+   "date": "2026-12-04",
+   "publisher": "BeInCrypto",
+   "via": "Yahoo"
+  }
+ ],
+ "filings": [
+  {
+   "form": "8-K",
+   "filingDate": "2026-11-30",
+   "reportDate": "2026-11-23",
+   "items": [
+    "1.01",
+    "2.03",
+    "7.01",
+    "8.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "중요 계약 체결",
+    "2.03",
+    "Reg FD 공시",
+    "기타 중요사건",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000119312526482241/d149491d8k.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-11-17",
+   "reportDate": "2026-11-17",
+   "items": [
+    "1.01",
+    "2.03",
+    "9.01"
+   ],
+   "itemsKo": [
+    "중요 계약 체결",
+    "2.03",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000119312526465510/d169303d8k.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-11-16",
+   "reportDate": "2026-11-11",
+   "items": [
+    "5.02",
+    "7.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "임원 변동",
+    "Reg FD 공시",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000119312526463597/d158128d8k.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-11-03",
+   "reportDate": "2026-11-02",
+   "items": [
+    "1.01",
+    "7.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "중요 계약 체결",
+    "Reg FD 공시",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000119312526444411/d119932d8k.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-10-29",
+   "reportDate": "2026-10-29",
+   "items": [
+    "2.02",
+    "7.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "Reg FD 공시",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357026000040/lng-20261029.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-08-06",
+   "reportDate": "2026-08-06",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357026000030/lng-20260806.htm",
+   "description": "8-K"
+  }
+ ],
+ "financials": null,
+ "krReports": null,
+ "site": {
+  "targetStatus": true,
+  "saleCy": 20.41,
+  "saleNy": -0.66,
+  "epsCy": 131.68,
+  "epsNy": -7.49,
+  "cyTrend": 18.31,
+  "nyTrend": 10.6,
+  "newHigh52": false,
+  "bbCenterBrk5d": false,
+  "fs": {
+   "sale": [
+    23.51,
+    7.79,
+    22.86
+   ],
+   "ni": [
+    88.68,
+    -1092.07,
+    134.08
+   ],
+   "opm": [
+    74.84,
+    -59.44,
+    69.8
+   ],
+   "updated": "2026-09-08 08:26:23"
+  }
+ }
+}

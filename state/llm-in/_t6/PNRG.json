@@ -1,0 +1,608 @@
+{
+ "ticker": "PNRG",
+ "date": "2026-12-08",
+ "session": "2026-12-07",
+ "source": "list",
+ "plan": {
+  "ticker": "PNRG",
+  "name": "프라임에너지 리소시스",
+  "sector": "Energy",
+  "industry": "Oil & Gas E&P",
+  "price": 242.00999450683594,
+  "grade": "—",
+  "state": "none",
+  "pivot": null,
+  "stop": null,
+  "distToPivotPct": null,
+  "distToPivotAdr": null,
+  "riskPerSharePct": null,
+  "adrPct": 4.64,
+  "extensionAdr": 0.62,
+  "breakDate": null,
+  "metrics": null,
+  "reasons": [
+   "쉬는 구간 없음"
+  ],
+  "earnings": null
+ },
+ "site": {
+  "rs": {
+   "m1": {
+    "v": 0.32185065457579315,
+    "pct": 98.78268710550046
+   },
+   "m3": {
+    "v": 0.24435596629615658,
+    "pct": 82.28133453561767
+   },
+   "m6": {
+    "v": 0.48669063061134493,
+    "pct": 90.12623985572587
+   }
+  },
+  "ret1m": 30.37,
+  "ret3m": 14.64,
+  "ret6m": 37.12,
+  "marketCap": "0.38B",
+  "volx": 0.98,
+  "volSurgeWk": 0.7,
+  "high52": 86.77,
+  "newHigh52": false,
+  "adr": 4.64,
+  "div50": 14.05,
+  "div200": 16.7,
+  "targetStatus": true,
+  "saleCy": -5.32,
+  "saleNy": -5.59,
+  "epsCy": null,
+  "epsNy": -0.39,
+  "cyTrend": 49.39,
+  "nyTrend": 233.5,
+  "est": {
+   "cyCur": 20.69,
+   "cy30": 13.85,
+   "nyCur": 20.61,
+   "ny30": 6.18
+  },
+  "fs": {
+   "sale": [
+    1.17,
+    -21.28,
+    -15.67
+   ],
+   "ni": [
+    102.26,
+    -52.5,
+    48.75
+   ],
+   "opm": [
+    18.87,
+    13.28,
+    3.21
+   ],
+   "updated": "2026-09-08 06:11:18"
+  },
+  "qualifiedBy": [
+   "1mo"
+  ],
+  "top2Since": {
+   "m1": "2026-12-07",
+   "m3": null,
+   "m6": null
+  },
+  "top2Streak": {
+   "m1": 1,
+   "m3": 0,
+   "m6": 0
+  }
+ },
+ "eye": null,
+ "detail": {
+  "fetchedAt": "2026-12-08",
+  "nameKo": "프라임에너지 리소시스",
+  "nameEn": "PRIMEENERGY RESOURCES CORPORATION",
+  "financials": {
+   "profitLabel": "영업이익",
+   "marginLabel": "영업이익률",
+   "unit": "USD",
+   "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000056868&type=10-Q",
+   "quarters": [
+    {
+     "periodEnd": "2026-09-30",
+     "derived": false,
+     "revenue": 45286000,
+     "profit": 15693000,
+     "netIncome": 7290000,
+     "margin": 34.7,
+     "yoy": {
+      "revenue": -1.5,
+      "profit": 13.9,
+      "netIncome": -31,
+      "priorEnd": "2025-09-30"
+     }
+    },
+    {
+     "periodEnd": "2026-06-30",
+     "derived": false,
+     "revenue": 42474000,
+     "profit": null,
+     "netIncome": 6529000,
+     "margin": null,
+     "yoy": {
+      "revenue": 1.2,
+      "profit": null,
+      "netIncome": 102.3,
+      "priorEnd": "2025-06-30"
+     }
+    },
+    {
+     "periodEnd": "2026-03-31",
+     "derived": false,
+     "revenue": 39404000,
+     "profit": null,
+     "netIncome": 4339000,
+     "margin": null,
+     "yoy": {
+      "revenue": -21.3,
+      "profit": null,
+      "netIncome": -52.5,
+      "priorEnd": "2025-03-31"
+     }
+    },
+    {
+     "periodEnd": "2025-12-31",
+     "derived": true,
+     "revenue": 51747000,
+     "profit": null,
+     "netIncome": 3387000,
+     "margin": null,
+     "yoy": {
+      "revenue": -14.5,
+      "profit": null,
+      "netIncome": 48.7,
+      "priorEnd": "2024-12-31"
+     }
+    }
+   ]
+  },
+  "news": {
+   "items": [
+    {
+     "title": "PNRG Stock Rises 12.2% Despite Reporting Lower Q3 Earnings Y/Y",
+     "url": "https://www.nasdaq.com/articles/pnrg-stock-rises-122-despite-reporting-lower-q3-earnings-y-y",
+     "date": "2026-11-24",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "PrimeEnergy vs. SandRidge: Which Energy Stock Is the Better Buy?",
+     "url": "https://www.nasdaq.com/articles/primeenergy-vs-sandridge-which-energy-stock-better-buy",
+     "date": "2026-10-06",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "PNRG Gains 24% in a Year: Time to Bet on the Stock or Wait?",
+     "url": "https://www.nasdaq.com/articles/pnrg-gains-24-year-time-bet-stock-or-wait",
+     "date": "2026-09-21",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "PNRG Stock Gains as Q2 Earnings Double Y/Y on Higher Oil Prices",
+     "url": "https://www.nasdaq.com/articles/pnrg-stock-gains-q2-earnings-double-y-y-higher-oil-prices",
+     "date": "2026-08-26",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "PrimeEnergy Q1 Earnings Fall Y/Y on Unfavorable Gas Prices",
+     "url": "https://www.nasdaq.com/articles/primeenergy-q1-earnings-fall-y-y-unfavorable-gas-prices",
+     "date": "2026-06-01",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "PrimeEnergy Resources (PNRG) Price Target Increased by 10.00% to 179.52",
+     "url": "https://www.nasdaq.com/articles/primeenergy-resources-pnrg-price-target-increased-1000-17952",
+     "date": "2026-04-28",
+     "publisher": "Fintel"
+    },
+    {
+     "title": "PrimeEnergy 2025 Earnings Decline Y/Y on Weak Oil Prices",
+     "url": "https://www.nasdaq.com/articles/primeenergy-2025-earnings-decline-y-y-weak-oil-prices",
+     "date": "2026-04-17",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "PrimeEnergy Gains 35% in 3 Months: Time to Bet on the Stock or Wait?",
+     "url": "https://www.nasdaq.com/articles/primeenergy-gains-35-3-months-time-bet-stock-or-wait",
+     "date": "2026-02-11",
+     "publisher": "Zacks"
+    }
+   ]
+  },
+  "filings": [
+   {
+    "form": "8-K",
+    "filingDate": "2026-08-04",
+    "itemsKo": [
+     "중요 계약 체결",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/56868/000143774926025662/pnrg20260804_8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-06-11",
+    "itemsKo": [
+     "주주총회 표결",
+     "기타 중요사건"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/56868/000143774926020279/pnrg20260611_8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-02-27",
+    "itemsKo": [
+     "중요 계약 체결",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/56868/000143774926006089/pnrg20260227_8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2025-07-01",
+    "itemsKo": [
+     "4.01",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/56868/000143774925021599/pnrg20250630_8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2025-06-05",
+    "itemsKo": [
+     "주주총회 표결"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/56868/000143774925019560/pnrg20250605_8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2024-08-01",
+    "itemsKo": [
+     "중요 계약 체결",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/56868/000143774924024235/pnrg20240801_8k.htm"
+   }
+  ],
+  "krReports": {
+   "total": 0,
+   "reports": []
+  }
+ },
+ "detailNote": null,
+ "reportPdfs": [],
+ "cnbc": [],
+ "kis": {
+  "ticker": "PNRG",
+  "fetchedAt": "2026-12-08",
+  "source": "한국투자증권 Open API",
+  "per": 26.57,
+  "pbr": 1.71,
+  "eps": 9.11,
+  "bps": 141.8,
+  "shares": 1574500,
+  "marketCapM": 381,
+  "high52": 278.9,
+  "high52Date": "2026-05-19",
+  "low52": 156.5,
+  "low52Date": "2026-05-29",
+  "last": 242.01,
+  "prevClose": 242.26,
+  "nameKo": "프라임에너지 리소시스",
+  "nameEn": "PRIMEENERGY RESOURCES CORPORATION",
+  "listedOn": null,
+  "exchange": "나스닥",
+  "listedShares": 1574500
+ },
+ "estimates": {
+  "ticker": "PNRG",
+  "url": "https://finance.yahoo.com/quote/PNRG/analysis/",
+  "fetchedAt": "2026-12-08",
+  "source": "Yahoo Finance",
+  "periods": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "eps": 4.68,
+    "epsLow": 4.68,
+    "epsHigh": 4.68,
+    "epsYearAgo": null,
+    "epsAnalysts": 1,
+    "epsGrowth": null,
+    "epsCur": "USD",
+    "rev": 51500000,
+    "revAnalysts": 1,
+    "revYearAgo": null,
+    "revGrowth": null,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "eps": 6.67,
+    "epsLow": 6.67,
+    "epsHigh": 6.67,
+    "epsYearAgo": 1.82,
+    "epsAnalysts": 1,
+    "epsGrowth": 266.5,
+    "epsCur": "USD",
+    "rev": 46100000,
+    "revAnalysts": 1,
+    "revYearAgo": 39404000,
+    "revGrowth": 17,
+    "revCur": "USD"
+   },
+   {
+    "period": "0y",
+    "endDate": "2026-12-31",
+    "eps": 20.69,
+    "epsLow": 20.69,
+    "epsHigh": 20.69,
+    "epsYearAgo": null,
+    "epsAnalysts": 1,
+    "epsGrowth": null,
+    "epsCur": "USD",
+    "rev": 179000000,
+    "revAnalysts": 1,
+    "revYearAgo": 189052000,
+    "revGrowth": -5.3,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1y",
+    "endDate": "2027-12-31",
+    "eps": 20.61,
+    "epsLow": 20.61,
+    "epsHigh": 20.61,
+    "epsYearAgo": 20.69,
+    "epsAnalysts": 1,
+    "epsGrowth": -0.4,
+    "epsCur": "USD",
+    "rev": 169000000,
+    "revAnalysts": 1,
+    "revYearAgo": 179000000,
+    "revGrowth": -5.6,
+    "revCur": "USD"
+   }
+  ],
+  "changes": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "cur": "USD",
+    "now": 4.68,
+    "d7": 33.7,
+    "d30": 33.7,
+    "d90": 33.7,
+    "ago90": 3.5,
+    "up7": 0,
+    "up30": 0,
+    "down7": 1,
+    "down30": 1
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "cur": "USD",
+    "now": 6.67,
+    "d7": 256.7,
+    "d30": 256.7,
+    "d90": 256.7,
+    "ago90": 1.87,
+    "up7": 0,
+    "up30": 0,
+    "down7": 0,
+    "down30": 0
+   },
+   {
+    "period": "0y",
+    "endDate": "2026-12-31",
+    "cur": "USD",
+    "now": 20.69,
+    "d7": 49.4,
+    "d30": 49.4,
+    "d90": 49.4,
+    "ago90": 13.85,
+    "up7": 0,
+    "up30": 0,
+    "down7": 1,
+    "down30": 1
+   },
+   {
+    "period": "+1y",
+    "endDate": "2027-12-31",
+    "cur": "USD",
+    "now": 20.61,
+    "d7": 233.5,
+    "d30": 233.5,
+    "d90": 233.5,
+    "ago90": 6.18,
+    "up7": 0,
+    "up30": 0,
+    "down7": 1,
+    "down30": 1
+   }
+  ],
+  "surprises": [
+   {
+    "quarter": "2026-09-30",
+    "actual": 3.11,
+    "estimate": 3.01,
+    "surprisePct": 3.3,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-06-30",
+    "actual": 2.75,
+    "estimate": 5.9,
+    "surprisePct": -53.4,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-03-31",
+    "actual": 1.82,
+    "estimate": 8.57,
+    "surprisePct": -78.8,
+    "cur": "USD"
+   }
+  ],
+  "beats": 1,
+  "ratings": {
+   "upgrades": 0,
+   "downgrades": 0,
+   "initiations": 0,
+   "ptRaised": 0,
+   "ptLowered": 0,
+   "total": 0,
+   "recent": []
+  },
+  "nextEarnings": {
+   "date": "2027-03-31",
+   "upcoming": true,
+   "estimated": true
+  }
+ },
+ "chart": {
+  "lastBar": "2026-12-07",
+  "numbers": {
+   "price": 242.01,
+   "ma20": 218.15,
+   "ma50": 212.2,
+   "ma150": 205.06,
+   "distMA50": 14.05,
+   "periodHigh": 278.9,
+   "pullbackFromHigh": -13.23,
+   "volRatio20": 0.9,
+   "dryUpRatio": 1.26
+  },
+  "last10": [
+   {
+    "d": "2026-11-23",
+    "o": 212.19,
+    "h": 218.86,
+    "l": 212.19,
+    "c": 218.86,
+    "v": 90800,
+    "clsPos": 100,
+    "gapPct": -0.94
+   },
+   {
+    "d": "2026-11-24",
+    "o": 218.33,
+    "h": 221.48,
+    "l": 213.8,
+    "c": 217.7,
+    "v": 84900,
+    "clsPos": 51,
+    "gapPct": -0.24
+   },
+   {
+    "d": "2026-11-25",
+    "o": 212.71,
+    "h": 227.21,
+    "l": 212.71,
+    "c": 225.6,
+    "v": 103900,
+    "clsPos": 89,
+    "gapPct": -2.29
+   },
+   {
+    "d": "2026-11-27",
+    "o": 230.35,
+    "h": 237.29,
+    "l": 230.35,
+    "c": 233.46,
+    "v": 67600,
+    "clsPos": 45,
+    "gapPct": 2.11
+   },
+   {
+    "d": "2026-11-30",
+    "o": 235.96,
+    "h": 240.5,
+    "l": 230.77,
+    "c": 233.42,
+    "v": 75000,
+    "clsPos": 27,
+    "gapPct": 1.07
+   },
+   {
+    "d": "2026-12-01",
+    "o": 240.33,
+    "h": 244.83,
+    "l": 235.7,
+    "c": 243.82,
+    "v": 86400,
+    "clsPos": 89,
+    "gapPct": 2.96
+   },
+   {
+    "d": "2026-12-02",
+    "o": 244.57,
+    "h": 257.13,
+    "l": 244.57,
+    "c": 248.75,
+    "v": 94900,
+    "clsPos": 33,
+    "gapPct": 0.31
+   },
+   {
+    "d": "2026-12-03",
+    "o": 245.02,
+    "h": 248.74,
+    "l": 238.55,
+    "c": 244.15,
+    "v": 105800,
+    "clsPos": 55,
+    "gapPct": -1.5
+   },
+   {
+    "d": "2026-12-04",
+    "o": 243.02,
+    "h": 246.67,
+    "l": 239.38,
+    "c": 242.26,
+    "v": 94600,
+    "clsPos": 40,
+    "gapPct": -0.46
+   },
+   {
+    "d": "2026-12-07",
+    "o": 242.5,
+    "h": 243.2,
+    "l": 238.55,
+    "c": 242.01,
+    "v": 63838,
+    "clsPos": 74,
+    "gapPct": 0.1
+   }
+  ],
+  "png3m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/PNRG-3m.png",
+  "png6m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/PNRG-6m.png"
+ },
+ "market": {
+  "verdict": "red",
+  "ko": "🔴 10일선이 20일선 아래 34일째(2026-10-19부터) — 새로 사지 않고, 들고 있는 것도 정리 검토",
+  "finraKo": "🟢 빚내서 산 주식(마진부채)이 1년 전보다 +22.4% — 정상 범위",
+  "finraLevel": "normal"
+ },
+ "nDeep": {
+  "nVerdict": "부분 충족",
+  "headline": "지금 성장을 만드는 새로운 것은 없다 — 신규 24개 유정은 완결 대기 중",
+  "researchedOn": "2026-11-18"
+ }
+}

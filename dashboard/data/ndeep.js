@@ -1,5 +1,5 @@
 window.NDEEP_DATA = {
-  "generated": "2026-12-05",
+  "generated": "2026-12-08",
   "v": 2,
   "items": {
     "MRNA": {
@@ -138680,6 +138680,5560 @@ window.NDEEP_DATA = {
         "saleNy": null,
         "epsCy": null,
         "epsNy": null
+      }
+    },
+    "COIN": {
+      "ticker": "COIN",
+      "headline": "예측시장·Deribit 파생상품이 거래 매출 감소를 메우는 중, 이익 급증은 비트코인 평가이익",
+      "nVerdict": "충족",
+      "drivers": [
+        {
+          "what": "예측시장(어떤 사건의 결과를 두고 계약을 사고파는 시장) — 2026년 2월 시작한 신규 거래 상품으로, 암호화폐 가격뿐 아니라 스포츠·선거 같은 사건에 계약을 걸 수 있다",
+          "kind": "product",
+          "stage": "매출 발생 중",
+          "since": "2026-02",
+          "basis": [
+            {
+              "id": "d1-b1",
+              "statement": "회사는 2025년 12월 17일 Everything Exchange 를 내세우며 주식 거래·예측시장·무기한 선물 시장 진출을 발표했고, 예측시장은 칼시와의 협력으로 거래를 시작했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "[코인베이스 글로벌 (NAS:COIN)] 금융 슈퍼앱의 탄생 (리포트 요약)",
+                  "publisher": "한화증권",
+                  "url": "https://rreport.einfomax.co.kr/report/eqxxegikeqkzkkqgcgxegcl.pdf",
+                  "date": "2025-12-19",
+                  "quote": "- 12월 17일, 코인베이스는 Everything Exchange를 내세우며 주식 거래, 예측시장, 무기한 선물 시장 진출을 발표했다. 암호화폐 + 주식 + 예 측시장 + 파생상품 + DEX + 토큰 세일이 하나의 앱 안에서 모두 가 능해진다.- 증권은 자회사인 Coinbase Capital Markets Corp(브로커딜 러, FINRA/SIPC 회원)가 제공하고, 집행/청산/수탁은 APEX Clearing 이 담당한다- 예측시장 서비스를 지원한다. 암호화폐 가격뿐만 아니라 스포츠, 엔터 테인먼트, 선거, 정책, 경제 성과 등 다양한 이벤트에 대한 계약을 제공 한다. 예측시장 플랫폼인 칼시와의 협력을 통해 거래를 개시했다",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1-b2",
+              "statement": "2월에 문을 연 예측시장은 두 달 만에 연환산 매출 1억 달러를 넘겼다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "[코인베이스 글로벌 (NAS:COIN)] 하반기 비용 개선 기대 (리포트 요약)",
+                  "publisher": "신한투자증권",
+                  "url": "https://rreport.einfomax.co.kr/report/eqqlkzgmezxkmxkgcgxegcl.pdf",
+                  "date": "2026-05-11",
+                  "quote": "- Everything Exchange 성과 가시화 단계. 파생상품 연환산 2억달러 이상 성장. 2월 론칭한 예측시장은 두 달 만에 연환산 1억달러 돌파. 에이전트 커머스에서는 x402 프로토콜 결제 1억건 돌파",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1-b3",
+              "statement": "회사는 예측시장을 매출 기준으로 역사상 가장 빠르게 성장한 제품 중 하나라고 적었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "3분기 실적 보도자료 (2026-10-29)",
+                  "publisher": "코인베이스 글로벌 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1679788/000167978826000121/q326earningsdeck_vsec.htm",
+                  "date": "2026-10-29",
+                  "quote": "One of our fastest growing products by revenue in history",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "revenueImpact": [
+            {
+              "id": "d1-r1",
+              "statement": "3분기 예측시장 매출은 연환산 2억 달러를 넘었고, 출시 이후 분기마다 이어진 복합 성장률은 82%다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "3분기 실적 보도자료 (2026-10-29)",
+                  "publisher": "코인베이스 글로벌 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1679788/000167978826000121/q326earningsdeck_vsec.htm",
+                  "date": "2026-10-29",
+                  "quote": "Prediction Markets are Scaling Rapidly $200M+ annualized revenue1; 82% quarterly compound growth2",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1-r2",
+              "statement": "회사는 소비자 거래 매출이 줄어든 것을(소비자 현물 거래대금 59% 감소) 예측시장 출시와 파생상품 거래대금 증가가 일부 메웠다고 설명했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "10-Q 경영진 설명 (2026-10-29)",
+                  "publisher": "코인베이스 글로벌 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1679788/000167978826000122/coin-20260930.htm",
+                  "date": "2026-10-29",
+                  "quote": "• a decrease in consumer transaction revenue, reflecting a 59% and 52% decrease in consumer Crypto Spot Trading Volume 1 , offset in part by the launch of prediction markets trading and growth in derivatives trading volume; and",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1-r3",
+              "statement": "3분기 소비자 거래 매출은 4.5억 달러로 전분기와 거의 같았는데, 회사는 현물 9%·파생 6% 거래대금 감소를 예측시장의 성장이 받쳐 줬다고 적었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "3분기 실적 보도자료 (2026-10-29)",
+                  "publisher": "코인베이스 글로벌 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1679788/000167978826000121/q326earningsdeck_vsec.htm",
+                  "date": "2026-10-29",
+                  "quote": "• Consumer transaction revenue of $450M (~flat Q/ Q) driven by 9% and 6% declines in Consumer Crypto Spot Trading Volume1 and Crypto Derivatives Trading Volume1, respectively, cushioned by continued growth in prediction markets",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1-r4",
+              "statement": "예측시장을 하루에 거래하는 이용자 수가 전분기보다 60% 넘게 늘었고, 회사는 이들이 현물 거래까지 추가로 일으킨다고 적었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "3분기 실적 보도자료 (2026-10-29)",
+                  "publisher": "코인베이스 글로벌 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1679788/000167978826000121/q326earningsdeck_vsec.htm",
+                  "date": "2026-10-29",
+                  "quote": "• Expanding user base and growing platform engagement ◦ Daily traders up 60%+ Q/Q2 ◦ Incrementality: users who trade predictions are driving incremental spot volume",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "profitImpact": [
+            {
+              "id": "d1-p1",
+              "statement": "예측시장이 커지면서 거래소에 내는 수수료가 늘어 3분기 거래 비용은 순매출의 17%가 됐다(전분기보다 32bp 상승).",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "3분기 실적 보도자료 (2026-10-29)",
+                  "publisher": "코인베이스 글로벌 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1679788/000167978826000121/q326earningsdeck_vsec.htm",
+                  "date": "2026-10-29",
+                  "quote": "• Transaction expense at 17% of net revenue (+32 bps Q/Q) driven by exchange fees associated with prediction markets growth",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1-p2",
+              "statement": "회사는 거래 비용 가운데 '기타' 항목이 늘어난 주된 이유를 예측시장 사업에서 발생한 거래소 수수료라고 적었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "10-Q 경영진 설명 (2026-10-29)",
+                  "publisher": "코인베이스 글로벌 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1679788/000167978826000122/coin-20260930.htm",
+                  "date": "2026-10-29",
+                  "quote": "• an increase in other, largely due to exchange fees associated with our prediction markets offering.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1-p3",
+              "statement": "회사는 예측시장의 수익 구조를 개선하려고 USDC 기반 자체 청산과 처음부터 끝까지 자기 인프라를 만들고 있다고 밝혔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "3분기 실적 보도자료 (2026-10-29)",
+                  "publisher": "코인베이스 글로벌 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1679788/000167978826000121/q326earningsdeck_vsec.htm",
+                  "date": "2026-10-29",
+                  "quote": "◦ Improving Economics: building toward USDC-native, in- house clearing and end-to-end infrastructure",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "expectedGrowth": [
+            {
+              "id": "d1-g1",
+              "statement": "회사가 내놓은 4분기 전망(가이던스)에서 예측시장이 들어가는 거래 매출은 10월 25일까지 약 1.65억 달러이며, 회사는 이를 그대로 분기 전체로 늘려 잡지 말라고 덧붙였다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "3분기 실적 보도자료 (2026-10-29)",
+                  "publisher": "코인베이스 글로벌 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1679788/000167978826000121/q326earningsdeck_vsec.htm",
+                  "date": "2026-10-29",
+                  "quote": "Transaction Revenue S&S Revenue Transaction Expenses Adjusted Expenses1 Stock-based Compensation ~$165 million QTD Through October 25 $550-$630 million Mid-teens as a % of net revenue $1,007-$1,157 million ~$240 million Caution extrapolating results (+) Higher average interest rates",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "counter": [
+            {
+              "id": "d1-c1",
+              "statement": "회사 스스로 파생상품과 예측시장 사업의 성장과 규제 취급을 위험 요인으로 적었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "3분기 실적 보도자료 (2026-10-29)",
+                  "publisher": "코인베이스 글로벌 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1679788/000167978826000121/q326earningsdeck_vsec.htm",
+                  "date": "2026-10-29",
+                  "quote": "the growth and regulatory treatment of our derivatives trading and prediction markets offerings",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1-c2",
+              "statement": "매출이 스포츠 일정에 흔들린다 — 회사는 2분기 스포츠 시장이 NBA 플레이오프와 월드컵 축구 덕에 계절적으로 강했다고 적었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "2분기 실적 보도자료 (2026-07-30)",
+                  "publisher": "코인베이스 글로벌 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1679788/000167978826000087/q226earningsdeck_sec.htm",
+                  "date": "2026-07-30",
+                  "quote": "Volume across sports markets was seasonally strong given NBA playoffs and World Cup soccer",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "what": "Deribit 인수(2025년 8월)로 넓힌 규제 파생상품 묶음 — 무기한 선물·옵션에 10월 INTX·Deribit 통합까지",
+          "kind": "contract",
+          "stage": "매출 발생 중",
+          "since": "2025-08",
+          "basis": [
+            {
+              "id": "d2-b1",
+              "statement": "회사는 9개월 누적 비교에서 2025년 8월 Deribit 인수에 따른 파생상품 매출 증가가 현물 매출 감소를 넘어섰다고 설명했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "10-Q 경영진 설명 (2026-10-29)",
+                  "publisher": "코인베이스 글로벌 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1679788/000167978826000122/coin-20260930.htm",
+                  "date": "2026-10-29",
+                  "quote": "• changes in institutional transaction revenue primarily due to a 53% and 44% decrease in institutional Crypto Spot Trading Volume. In the nine months ended comparative period, an increase in derivatives revenue reflecting the acquisition of Deribit in August 2025 more than offset the spot decrease.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d2-b2",
+              "statement": "10월에 INTX 와 Deribit 통합을 끝내 미국과 미국 밖 고객을 하나로 묶은 규제 거래소를 만들었다고 회사가 밝혔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "3분기 실적 보도자료 (2026-10-29)",
+                  "publisher": "코인베이스 글로벌 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1679788/000167978826000121/q326earningsdeck_vsec.htm",
+                  "date": "2026-10-29",
+                  "quote": "INTX/Deribit integration completed in October, creating the only unified, regulated, global exchange for U.S. and ex- U.S. customers",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "revenueImpact": [
+            {
+              "id": "d2-r1",
+              "statement": "9개월 누적 기관 거래 매출은 3.27억 달러로 1년 전 2.95억 달러보다 11% 늘었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "10-Q 경영진 설명 (2026-10-29)",
+                  "publisher": "코인베이스 글로벌 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1679788/000167978826000122/coin-20260930.htm",
+                  "date": "2026-10-29",
+                  "quote": "Institutional, net | 91,650 | 135,009 | (43,359) | (32) | 327,449 | 294,716 | 32,733 | 11 |",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d2-r2",
+              "statement": "회사는 파생상품 거래대금이 지난 2년간 연평균 179% 늘었고 거래대금 점유율은 네 분기 연속 올랐다고 밝혔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "3분기 실적 보도자료 (2026-10-29)",
+                  "publisher": "코인베이스 글로벌 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1679788/000167978826000121/q326earningsdeck_vsec.htm",
+                  "date": "2026-10-29",
+                  "quote": "• Building broadest suite of regulated derivatives globally ◦ Derivatives volume continues to outpace the market ▪ 179% compound annual growth last 2 years ◦ Leading open interest in global options; ATH open interest in the U.S. ◦ 4th consecutive quarter of derivatives trading volume market share gains",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "profitImpact": [
+            {
+              "id": "d2-p1",
+              "statement": "Deribit 인수로 생긴 무형자산 상각이 판매·마케팅비(판매·관리 성격의 비용)의 '기타' 항목을 늘렸다고 회사가 적었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "10-Q 경영진 설명 (2026-10-29)",
+                  "publisher": "코인베이스 글로벌 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1679788/000167978826000122/coin-20260930.htm",
+                  "date": "2026-10-29",
+                  "quote": "• an increase in other, reflecting amortization of intangible assets acquired in the purchase of Deribit in August 2025.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d2-p2",
+              "statement": "인수로 합류한 인력 비용이 기술·개발비를 끌어올렸다고 회사가 설명했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "10-Q 경영진 설명 (2026-10-29)",
+                  "publisher": "코인베이스 글로벌 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1679788/000167978826000122/coin-20260930.htm",
+                  "date": "2026-10-29",
+                  "quote": "Technology and development expenses increased for the nine months ended September 30, 2026 as compared to 2025, largely due to higher employee-related expenses. This increase is driven by expenses related to employees acquired through business combinations, as well as a decrease in internally developed technology costs capitalized.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "expectedGrowth": [],
+          "counter": [
+            {
+              "id": "d2-c1",
+              "statement": "회사는 INTX·Deribit 통합 직후 참가자들이 적응하는 동안 거래대금이 단기적으로 흔들릴 수 있다고 밝혔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "3분기 실적 보도자료 (2026-10-29)",
+                  "publisher": "코인베이스 글로벌 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1679788/000167978826000121/q326earningsdeck_vsec.htm",
+                  "date": "2026-10-29",
+                  "quote": "INTX/Deribit integration completed in October; some near-term volatility in volumes expected as participants adjust to combined platform",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d2-c2",
+              "statement": "회사 표의 암호화폐 파생상품 거래대금은 전분기 1,027.0에서 3분기 963.0으로 줄었다(단위: 십억 달러).",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "3분기 실적 보도자료 (2026-10-29)",
+                  "publisher": "코인베이스 글로벌 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1679788/000167978826000121/q326earningsdeck_vsec.htm",
+                  "date": "2026-10-29",
+                  "quote": "Crypto Derivatives Trading Volume1 843.8 1,318.5 1,032.1 1,027.0 963.0",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "what": "제품 전반의 USDC(달러에 가치를 고정한 스테이블코인) 통합 확대 — 온체인 파트너십으로 코인베이스 제품 안의 USDC 잔고가 사상 최대",
+          "kind": "service",
+          "stage": "매출 발생 중",
+          "since": "2026-06",
+          "basis": [
+            {
+              "id": "d3-b1",
+              "statement": "코인베이스 제품 안의 평균 USDC 잔고가 3분기에 사상 최대 220억 달러로 USDC 시가총액의 약 30%가 됐고, 6월에 들어온 하이퍼리퀴드 잔고가 한 분기 내내 반영됐다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "3분기 실적 보도자료 (2026-10-29)",
+                  "publisher": "코인베이스 글로벌 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1679788/000167978826000121/q326earningsdeck_vsec.htm",
+                  "date": "2026-10-29",
+                  "quote": "• New ATH of $22B Average USDC Held in Coinbase Products in Q3, or ~30% of average USDC Market Cap • Reflects full quarter impact of Hyperliquid USDC balance, which arrived in June • Over the past year, we have captured ~50% of all USDC economics; onchain partnerships and deeper product integration driving greater USDC adoption",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d3-b2",
+              "statement": "회사는 USDC 발행사 서클과의 계약을 같은 조건으로 갱신했다고 밝혔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "10-Q 경영진 설명 (2026-10-29)",
+                  "publisher": "코인베이스 글로벌 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1679788/000167978826000122/coin-20260930.htm",
+                  "date": "2026-10-29",
+                  "quote": "increased average USDC held in Coinbase products to an all-time high, renewed our arrangement with Circle Internet Financial, LLC on the same terms, and grew decentralized exchange trading and balances borrowed and lent through Coinbase",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "revenueImpact": [
+            {
+              "id": "d3-r1",
+              "statement": "제품 내 평균 USDC 잔고가 늘어 3분기 스테이블코인 매출이 8,460만 달러 늘었지만, 평균 금리 하락으로 5,280만 달러가 깎였다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "10-Q 경영진 설명 (2026-10-29)",
+                  "publisher": "코인베이스 글로벌 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1679788/000167978826000122/coin-20260930.htm",
+                  "date": "2026-10-29",
+                  "quote": "◦ increases of $84.6 million and $201.6 million due to higher average USDC balances held in Coinbase products; and ◦ decreases of $52.8 million and $166.2 million due to lower average interest rates; and",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d3-r2",
+              "statement": "3분기 스테이블코인 매출은 3.07억 달러로 전분기보다 5% 늘었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "3분기 실적 보도자료 (2026-10-29)",
+                  "publisher": "코인베이스 글로벌 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1679788/000167978826000121/q326earningsdeck_vsec.htm",
+                  "date": "2026-10-29",
+                  "quote": "• Stablecoin revenue of $307M (+5% Q/Q) driven by new ATH in Average USDC Held in Coinbase Products1 and higher interest rates, partially offset by off-platform balances",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "profitImpact": [
+            {
+              "id": "d3-p1",
+              "statement": "USDC 잔고를 늘리는 데는 비용이 든다 — 고객 USDC 잔고가 늘면서 3분기 USDC 리워드 비용이 7,160만 달러 늘었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "10-Q 경영진 설명 (2026-10-29)",
+                  "publisher": "코인베이스 글로벌 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1679788/000167978826000122/coin-20260930.htm",
+                  "date": "2026-10-29",
+                  "quote": "• a $71.6 million and $175.7 million increase in USDC rewards driven by growth in average customer USDC balances held in Coinbase products as we continue to integrate USDC across our products, offset in part by a reduction in the rewards rate;",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "expectedGrowth": [
+            {
+              "id": "d3-g1",
+              "statement": "회사가 내놓은 4분기 전망(가이던스)은 구독·서비스 매출 5.5억~6.3억 달러이고, 평균 금리 상승을 플러스 요인으로 적었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "3분기 실적 보도자료 (2026-10-29)",
+                  "publisher": "코인베이스 글로벌 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1679788/000167978826000121/q326earningsdeck_vsec.htm",
+                  "date": "2026-10-29",
+                  "quote": "Transaction Revenue S&S Revenue Transaction Expenses Adjusted Expenses1 Stock-based Compensation ~$165 million QTD Through October 25 $550-$630 million Mid-teens as a % of net revenue $1,007-$1,157 million ~$240 million Caution extrapolating results (+) Higher average interest rates",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "counter": [
+            {
+              "id": "d3-c1",
+              "statement": "잔고가 늘어도 금리가 내려가면 매출은 깎인다 — 3분기에 평균 금리 하락으로 스테이블코인 매출 5,280만 달러가 사라졌다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "10-Q 경영진 설명 (2026-10-29)",
+                  "publisher": "코인베이스 글로벌 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1679788/000167978826000122/coin-20260930.htm",
+                  "date": "2026-10-29",
+                  "quote": "◦ decreases of $52.8 million and $166.2 million due to lower average interest rates; and",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d3-c2",
+              "statement": "회사는 플랫폼 밖 USDC 잔고 감소가 스테이블코인 매출 증가를 일부 깎았다고 적었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "3분기 실적 보도자료 (2026-10-29)",
+                  "publisher": "코인베이스 글로벌 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1679788/000167978826000121/q326earningsdeck_vsec.htm",
+                  "date": "2026-10-29",
+                  "quote": "driven by new ATH in Average USDC Held in Coinbase Products1 and higher interest rates, partially offset by off-platform balances",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "growthLink": "코드 33 이 보여 주는 것은 가속이 아니다 — 최근 세 분기 매출이 계속 1년 전보다 줄었고(3분기 1년 전 대비 35% 감소), 3분기 순이익만 1년 전보다 66% 늘었다. 그 순이익 증가는 새 제품이 아니라 보유 비트코인·이더리움의 평가이익에서 왔다 — 회사도 3분기 변동의 원인을 투자용 암호화폐의 공정가치 재측정이라고 적었다. 새 동력과 실제로 이어지는 숫자는 두 개뿐이다: 예측시장이 소비자 거래 매출을 전분기 수준(4.5억 달러)으로 받친 것, 그리고 Deribit 인수로 9개월 누적 기관 거래 매출이 3.27억 달러로 11% 늘어난 것.",
+      "quality": {
+        "newProduct": [
+          {
+            "id": "q-np1",
+            "statement": "2026년 2월 시작한 예측시장이 3분기에 연환산 매출 2억 달러를 넘겼고, 출시 이후 분기 복합 성장률은 82%다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "3분기 실적 보도자료 (2026-10-29)",
+                "publisher": "코인베이스 글로벌 (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1679788/000167978826000121/q326earningsdeck_vsec.htm",
+                "date": "2026-10-29",
+                "quote": "Prediction Markets are Scaling Rapidly $200M+ annualized revenue1; 82% quarterly compound growth2",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "marketShare": [
+          {
+            "id": "q-ms1",
+            "statement": "코인베이스의 암호화폐 거래대금 점유율은 3분기 10.7%로 네 분기 연속 올랐고, 현물과 파생상품 양쪽에서 점유율을 얻었다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "3분기 실적 보도자료 (2026-10-29)",
+                "publisher": "코인베이스 글로벌 (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1679788/000167978826000121/q326earningsdeck_vsec.htm",
+                "date": "2026-10-29",
+                "quote": "2Global Liquidity 10.7% Coinbase Crypto Trading Volume Market Share1 #1 U.S. Crypto Spot Trading Volume Market Share1 … • Fourth consecutive quarter of growth in Crypto Trading Volume Market Share, driven by gains in both spot & derivatives • Spot share gains driven by stablecoin demand globally • Derivatives share growth driven by momentum across our products",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "q-ms2",
+            "statement": "국내 증권사도 거래가 부진한 가운데 거래대금 점유율이 사상 최고치를 세 분기 연속 경신했다고 적었다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "[코인베이스 글로벌 (NAS:COIN)] 다운사이클에서 확인된 확장성 (리포트 요약)",
+                "publisher": "신한투자증권",
+                "url": "https://rreport.einfomax.co.kr/report/eqlzqecqqzegmxegcgxegcl.pdf",
+                "date": "2026-08-03",
+                "quote": "- 2Q26 매출과 eps 모두 컨센서스 하회. 시장 부진으로 거래대금 감소했으 나 비용, 점유율, 신사업 등 회사가 통제 가능한 영역에서는 개선세가 뚜 렷. 거래대금 점유율은 사상 최고치를 3분기 연속 경신.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "marketStructure": [
+          {
+            "id": "q-mst1",
+            "statement": "회사는 80개가 넘는 라이선스를 규제 기반으로 내세우며 전 세계에서 암호화폐를 가장 많이 보관하는 플랫폼이라고 밝혔다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "3분기 실적 보도자료 (2026-10-29)",
+                "publisher": "코인베이스 글로벌 (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1679788/000167978826000121/q326earningsdeck_vsec.htm",
+                "date": "2026-10-29",
+                "quote": "80+ Licenses; global regulatory foundation #1 Platform for crypto stored globally",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "q-mst2",
+            "statement": "규제 기관이 요구하는 최소 자본을 자회사별로 쌓아 둬야 하는 사업 구조로, 신규 진입자에게는 그만큼 문턱이 높다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "10-Q 경영진 설명 (2026-10-29)",
+                "publisher": "코인베이스 글로벌 (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1679788/000167978826000122/coin-20260930.htm",
+                "date": "2026-10-29",
+                "quote": "We are required to hold corporate liquid assets at our subsidiaries to meet capital requirements established by our regulators based on the value of crypto assets and payment stablecoins held in custody.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "salesMargin": [
+          {
+            "id": "q-sm1",
+            "statement": "구독·서비스 매출이 전분기보다 3% 늘어 순매출의 49%가 됐고, 회사는 이를 거래 매출과 무관한 분산 효과로 설명했다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "3분기 실적 보도자료 (2026-10-29)",
+                "publisher": "코인베이스 글로벌 (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1679788/000167978826000121/q326earningsdeck_vsec.htm",
+                "date": "2026-10-29",
+                "quote": "Diversification through Subscription & Services S&S grew +3% Q/Q to 49% of net revenue",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "q-sm2",
+            "statement": "근거 없음(출처에 없는 숫자라 제거됨)",
+            "evidence_level": "no_source",
+            "sources": [
+              {
+                "title": "3분기 실적 보도자료 (2026-10-29)",
+                "publisher": "코인베이스 글로벌 (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1679788/000167978826000121/q326earningsdeck_vsec.htm",
+                "date": "2026-10-29",
+                "quote": "3.5x Higher ARPU2 4.2x Higher Balances per User3 50%+ Higher LT Trading Retention4",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ],
+            "statementOriginal": "유료 구독(Coinbase One) 가입자는 비가입 소매 이용자보다 1인당 매출이 3.5배, 잔고가 4.2배 높고 장기 거래 유지율도 50% 이상 높다고 회사가 밝혔다.",
+            "stripped": true
+          }
+        ],
+        "costProductivity": [
+          {
+            "id": "q-cp1",
+            "statement": "5월에 발표한 비용 절감이 한 분기 내내 반영돼 기술·개발비가 전분기보다 5%, 일반·관리비가 11% 줄었다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "3분기 실적 보도자료 (2026-10-29)",
+                "publisher": "코인베이스 글로벌 (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1679788/000167978826000121/q326earningsdeck_vsec.htm",
+                "date": "2026-10-29",
+                "quote": "• T&D of $447M (-5% Q/Q) primarily driven by a full quarter benefit of the May 2026 cost reductions • G&A of $319M (-11% Q/Q) primarily driven by lower professional services spend",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "q-cp2",
+            "statement": "근거 없음(출처에 없는 숫자라 제거됨)",
+            "evidence_level": "no_source",
+            "sources": [
+              {
+                "title": "2분기 실적 보도자료 (2026-07-30)",
+                "publisher": "코인베이스 글로벌 (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1679788/000167978826000087/q226earningsdeck_sec.htm",
+                "date": "2026-07-30",
+                "quote": "AI at Coinbase: Driving engineering efficiency and accelerating product velocity Product Velocity Increasing Rapidly Emphasis on Quality Scaling Even Faster Jun’24 Jun’25 Jun’26 ↑2.2x Y/Y Pull Requests per Engineer",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ],
+            "statementOriginal": "회사는 AI 로 엔지니어 1인당 작업 처리량이 1년 전보다 2.2배 늘었다며, AI 사용량이 지출보다 빨리 늘고 있다고 밝혔다.",
+            "stripped": true
+          }
+        ]
+      },
+      "narrative": "코인베이스에서 지금 새로운 것은 예측시장과 파생상품, 그리고 제품 전반의 USDC 통합이다. 예측시장은 2026년 2월에 문을 열어 3분기에 연환산 매출 2억 달러를 넘겼고, 출시 이후 분기 복합 성장률이 82%다. 회사는 소비자 현물 거래대금이 1년 전보다 59% 줄었는데도 소비자 거래 매출이 4.5억 달러로 전분기와 거의 같았던 이유를 예측시장의 성장이라고 적었다. 파생상품은 2025년 8월 Deribit 인수가 효과를 냈다 — 9개월 누적 기관 거래 매출이 3.27억 달러로 1년 전보다 11% 늘었고, 회사는 파생상품 매출 증가가 현물 감소를 넘어섰다고 설명했다. 이익 쪽은 방향이 반대다 — 예측시장은 거래소에 수수료를 내야 해서 3분기 거래 비용이 순매출의 17%로 올라갔고, Deribit 인수로 생긴 무형자산 상각과 인수 인력 비용도 남아 있다. 스테이블코인은 제품 내 평균 USDC 잔고가 사상 최대 220억 달러를 찍어 3분기 매출을 8,460만 달러 늘렸지만, 금리 하락으로 5,280만 달러가 깎이고 USDC 리워드 비용이 7,160만 달러 늘어 순효과는 크지 않았다. 회사 가이던스(회사가 내놓은 전망)는 4분기 구독·서비스 매출 5.5억~6.3억 달러이고, 거래 매출은 10월 25일까지 약 1.65억 달러라며 그대로 늘려 잡지 말라고 덧붙였다. 이 그림을 꺾을 수 있는 것은 규제와 통합 리스크다 — 회사 스스로 파생상품·예측시장의 성장과 규제 취급을 위험으로 적었고, INTX·Deribit 통합 직후 거래대금이 흔들릴 수 있다고 밝혔다. 가장 중요한 단서는 3분기 순이익 급증이 새 제품이 아니라 보유 비트코인·이더리움 평가이익에서 왔다는 점이다 — 새 동력은 아직 매출의 빈 자리를 메우는 단계이고, 이익을 끌어올리는 단계는 아니다.",
+      "watch": [
+        "4분기 예측시장 연환산 매출이 2억 달러 위로 더 올라오는지 — 분기 복합 성장 82%가 꺾이면 거래 매출의 쿠션이 사라진다",
+        "INTX·Deribit 통합 뒤 파생상품 거래대금이 3분기(963.0, 단위 십억 달러)보다 회복되는지, 기관 거래 매출이 계속 늘어나는지",
+        "거래 비용이 순매출의 17%에서 더 오르는지 — 예측시장이 커질수록 거래소 수수료가 붙어 마진을 깎는다",
+        "구독·서비스 매출이 회사 가이던스 5.5억~6.3억 달러 안에 들어오는지, 그리고 금리가 스테이블코인 매출을 또 깎는지",
+        "일회성을 뺀 회사 기준 순이익(비GAAP)과 조정 EBITDA 가 비트코인 평가이익 없이도 늘어나는지"
+      ],
+      "sourceGap": "실적 발표 콜 원고를 찾지 못했고, 국내 증권사 리포트는 원문 PDF 를 글자로 바꿀 도구가 없어 요약만 읽었다.",
+      "factcheck": {
+        "verdict": "pass",
+        "removed": [],
+        "reasons": []
+      },
+      "status": "done",
+      "v": 2,
+      "researchedOn": "2026-12-08",
+      "asOf": "2026-10-29",
+      "why": "신규",
+      "docs": [
+        {
+          "label": "실적 보도자료 (2026-10-29)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1679788/000167978826000121/q326earningsdeck_vsec.htm",
+          "filingDate": "2026-10-29"
+        },
+        {
+          "label": "실적 보도자료 (2026-07-30)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1679788/000167978826000087/q226earningsdeck_sec.htm",
+          "filingDate": "2026-07-30"
+        },
+        {
+          "label": "10-Q 경영진 설명 (2026-10-29)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1679788/000167978826000122/coin-20260930.htm",
+          "filingDate": "2026-10-29"
+        }
+      ],
+      "code33": {
+        "rows": [
+          {
+            "periodEnd": "2026-09-30",
+            "revenueYoy": -35,
+            "netIncomeYoy": 66.2,
+            "netMargin": 59.1
+          },
+          {
+            "periodEnd": "2026-06-30",
+            "revenueYoy": -18.5,
+            "netIncomeYoy": -125.2,
+            "netMargin": -29.5
+          },
+          {
+            "periodEnd": "2026-03-31",
+            "revenueYoy": -30.5,
+            "netIncomeYoy": -700.7,
+            "netMargin": -27.9
+          }
+        ],
+        "rising": {
+          "revenue": false,
+          "netIncome": true,
+          "netMargin": false
+        },
+        "all": false
+      },
+      "quarters": [
+        {
+          "periodEnd": "2026-09-30",
+          "revenue": 1215582000,
+          "netIncome": 718697000,
+          "yoy": {
+            "revenue": -35,
+            "profit": -87.2,
+            "netIncome": 66.2,
+            "priorEnd": "2025-09-30"
+          }
+        },
+        {
+          "periodEnd": "2026-06-30",
+          "revenue": 1220068000,
+          "netIncome": -359468000,
+          "yoy": {
+            "revenue": -18.5,
+            "profit": -360.4,
+            "netIncome": -125.2,
+            "priorEnd": "2025-06-30"
+          }
+        },
+        {
+          "periodEnd": "2026-03-31",
+          "revenue": 1412982000,
+          "netIncome": -394117000,
+          "yoy": {
+            "revenue": -30.5,
+            "profit": -103,
+            "netIncome": -700.7,
+            "priorEnd": "2025-03-31"
+          }
+        },
+        {
+          "periodEnd": "2025-12-31",
+          "revenue": 1781129000,
+          "netIncome": -627060000,
+          "yoy": {
+            "revenue": -21.6,
+            "profit": -73.5,
+            "netIncome": -147.8,
+            "priorEnd": "2024-12-31"
+          }
+        }
+      ],
+      "consensus": {
+        "saleCy": -28.16,
+        "saleNy": 25.03,
+        "epsCy": -105.73,
+        "epsNy": -1094.32
+      }
+    },
+    "DASH": {
+      "ticker": "DASH",
+      "headline": "딜리버루 인수·그로서리 자체재고·상인 서비스가 3분기 이익률 급반등을 끌었다",
+      "nVerdict": "충족",
+      "drivers": [
+        {
+          "what": "딜리버루(Deliveroo) 인수 — 2025년 10월 종결된 유럽·아시아 배달 플랫폼 인수로, 주문·거래액·매출 증가의 큰 몫을 만들고 있다",
+          "kind": "contract",
+          "stage": "이익 기여 중",
+          "since": "2025-10",
+          "basis": [
+            {
+              "id": "d1b1",
+              "statement": "3분기 총 주문은 9.93억 건으로 1년 전보다 28% 늘었고, 회사는 그 증가가 주로 소비자 수 증가와 딜리버루 인수 때문이라고 설명한다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "도어대시 10-Q 경영진 설명 (2026-10-30)",
+                  "publisher": "DoorDash, Inc. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1792789/000179278926000070/dash-20260930.htm",
+                  "date": "2026-10-30",
+                  "quote": "In the third quarter of 2026, Total Orders increased to 993 million, or 28% growth compared to the same quarter of 2025. The increase in Total Orders was driven primarily by growth in the number of consumers and the acquisition of Deliveroo plc (\"Deliveroo\").",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1b2",
+              "statement": "딜리버루 인수는 2025년 10월에 종결됐다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "도어대시 10-Q 경영진 설명 (2026-10-30)",
+                  "publisher": "DoorDash, Inc. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1792789/000179278926000070/dash-20260930.htm",
+                  "date": "2026-10-30",
+                  "quote": "Interest income, net primarily consists of interest earned on our cash, cash equivalents, and investments, net of interest costs, as well as interest earned on cash held in escrow under an escrow agreement (the “Escrow Agreement”) entered into during the second quarter of 2025 in connection with the acquisition of Deliveroo; the escrowed cash was released upon the closing of the acquisition in October 2025.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "revenueImpact": [
+            {
+              "id": "d1r1",
+              "statement": "3분기 매출은 1년 전보다 34% 늘었지만 딜리버루를 빼면 23% 증가이고, 주문은 28%에서 17%로, 거래액은 36%에서 23%로 내려간다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "도어대시 3분기 실적 보도자료 (2026-10-29)",
+                  "publisher": "DoorDash, Inc. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1792789/000179278926000062/proddashex991-pressrelease.htm",
+                  "date": "2026-10-29",
+                  "quote": "In Q3 2026, we grew Total Orders 28% Y/Y (17% Y/Y excluding the impact of Deliveroo), Marketplace GOV 36% Y/Y (23% Y/Y excluding the impact of Deliveroo), and revenue 34% Y/Y (23% Y/Y excluding the impact of Deliveroo).",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1r2",
+              "statement": "딜리버루 자체 주문 증가율은 인수 전인 2025년 3분기의 두 배로 빨라졌다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "도어대시 3분기 실적 보도자료 (2026-10-29)",
+                  "publisher": "DoorDash, Inc. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1792789/000179278926000062/proddashex991-pressrelease.htm",
+                  "date": "2026-10-29",
+                  "quote": "Most recently, we demonstrated this investment philosophy and approach at Deliveroo, which in Q3 2026, saw Total Orders grow at twice the Y/Y rate it did in Q3 2025 (pre-acquisition).",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "profitImpact": [
+            {
+              "id": "d1p1",
+              "statement": "회사는 국제 마켓플레이스의 3분기 이익 기여가 분기 초 기대를 넘었다고 밝혔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "도어대시 3분기 실적 보도자료 (2026-10-29)",
+                  "publisher": "DoorDash, Inc. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1792789/000179278926000062/proddashex991-pressrelease.htm",
+                  "date": "2026-10-29",
+                  "quote": "We believe these improvements helped enable us to drive strong topline performance in our international marketplaces in Q3 2026, with contributions to total profitability that exceeded our expectations entering the quarter.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1p2",
+              "statement": "거래액 대비 매출 비율(순매출률)은 3분기 13.6%로 1년 전 13.8%보다 낮아졌고, 회사는 주로 딜리버루 인수 때문이라고 설명한다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "도어대시 10-Q 경영진 설명 (2026-10-30)",
+                  "publisher": "DoorDash, Inc. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1792789/000179278926000070/dash-20260930.htm",
+                  "date": "2026-10-30",
+                  "quote": "In the third quarter of 2026, Net Revenue Margin decreased to 13.6% from 13.8% in the same quarter of 2025, primarily due to the acquisition of Deliveroo.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "expectedGrowth": [
+            {
+              "id": "d1e1",
+              "statement": "회사 가이던스(회사가 내놓은 전망)는 4분기 거래액 354억~364억 달러, 조정 EBITDA 9억~11억 달러다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "도어대시 3분기 실적 보도자료 (2026-10-29)",
+                  "publisher": "DoorDash, Inc. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1792789/000179278926000062/proddashex991-pressrelease.htm",
+                  "date": "2026-10-29",
+                  "quote": "Q4 2026 | $35.4 billion - $36.4 billion | $900 million - $1,100 million |",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "counter": [
+            {
+              "id": "d1c1",
+              "statement": "4분기부터 회사는 딜리버루를 뺀 수치를 따로 공개하지 않기로 했다 — 인수 1주년이 지나 비교 기준이 같아지기 때문이다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "도어대시 3분기 실적 보도자료 (2026-10-29)",
+                  "publisher": "DoorDash, Inc. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1792789/000179278926000062/proddashex991-pressrelease.htm",
+                  "date": "2026-10-29",
+                  "quote": "As a note, beginning in Q4 2026, we intend to stop disclosing quarterly results excluding Deliveroo, as this will represent the anniversary of the acquisition and our total company results will be largely comparable with the year-ago period.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1c2",
+              "statement": "회사는 어느 지역이든 소비 지출이 나빠지면 실적이 전망을 밑돌 수 있다고 경고했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "도어대시 3분기 실적 보도자료 (2026-10-29)",
+                  "publisher": "DoorDash, Inc. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1792789/000179278926000062/proddashex991-pressrelease.htm",
+                  "date": "2026-10-29",
+                  "quote": "We caution investors that consumer spending in any of our geographies could deteriorate relative to our outlook, which could drive results below our expectations.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1c3",
+              "statement": "회사는 4분기 거래액 대비 조정 EBITDA 비율이 전 분기보다 낮아질 것이며, 배달원 비용의 계절적 증가와 보험료 인상, 기술 플랫폼·자율주행 투자 확대가 주된 이유라고 밝혔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "도어대시 2분기 실적 보도자료 (2026-08-05)",
+                  "publisher": "DoorDash, Inc. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1792789/000179278926000048/proddashex991-pressrelease.htm",
+                  "date": "2026-08-05",
+                  "quote": "We expect the Q/Q decline in Adjusted EBITDA as a percentage of Marketplace GOV in Q4 2026 to be driven primarily by a seasonal increase in Dasher costs, an annual increase in insurance expenses, and an increase in investments in our global technology platform and our autonomy initiatives, among other areas.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "what": "미국 그로서리·리테일 카테고리 확대와 자체 재고 창고 DashMart — 식료품 배달을 직접 재고를 들고 채우는 방식",
+          "kind": "product",
+          "stage": "매출 발생 중",
+          "since": "2021",
+          "basis": [
+            {
+              "id": "d2b1",
+              "statement": "회사는 5년 전 시작한 DashMart 로 직접 재고를 들고 Giant Eagle·Albertsons 등의 고품질 상품 수천 개를 운영하며, 자체 재고일 때 주문 충족 정확도가 99% 이상이라고 밝혔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "도어대시 3분기 실적 보도자료 (2026-10-29)",
+                  "publisher": "DoorDash, Inc. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1792789/000179278926000062/proddashex991-pressrelease.htm",
+                  "date": "2026-10-29",
+                  "quote": "This is why we started our DashMart project five years ago, first learning how to do this by holding our own inventory, and now managing thousands of high-quality products from Giant Eagle, Albertsons, and others. When we manage inventory ourselves, we achieve 99%+ fulfillment accuracy.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "revenueImpact": [
+            {
+              "id": "d2r1",
+              "statement": "3분기에도 미국 그로서리·리테일의 거래액 증가율은 미국 음식점 부문 증가율의 두 배가 넘었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "도어대시 3분기 실적 보도자료 (2026-10-29)",
+                  "publisher": "DoorDash, Inc. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1792789/000179278926000062/proddashex991-pressrelease.htm",
+                  "date": "2026-10-29",
+                  "quote": "In our U.S. grocery and retail categories, Y/Y growth in Marketplace GOV in Q3 2026 remained strong, growing at more than double the pace of Y/Y growth in our U.S. restaurant category.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d2r2",
+              "statement": "2분기 미국 그로서리·리테일 주문의 약 75%를 유료 회원 DashPass 가입자가 냈다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "도어대시 2분기 실적 보도자료 (2026-08-05)",
+                  "publisher": "DoorDash, Inc. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1792789/000179278926000048/proddashex991-pressrelease.htm",
+                  "date": "2026-08-05",
+                  "quote": "Within our consumer cohorts, we are seeing increased order rates in our U.S. grocery and retail categories and higher basket sizes within those categories and, in Q2 2026, DashPass members placed approximately 75% of Total Orders in our U.S. grocery and retail categories.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "profitImpact": [
+            {
+              "id": "d2p1",
+              "statement": "회사는 2분기 미국 그로서리·리테일에서 거래액이 크게 늘면서 건당 수익 구조도 뚜렷하게 개선됐다고 밝혔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "도어대시 2분기 실적 보도자료 (2026-08-05)",
+                  "publisher": "DoorDash, Inc. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1792789/000179278926000048/proddashex991-pressrelease.htm",
+                  "date": "2026-08-05",
+                  "quote": "In our U.S. grocery and retail categories, we drove strong Y/Y growth in Marketplace GOV in Q2 2026, while significantly improving unit economics.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d2p2",
+              "statement": "자체 재고 운영은 배달이 빨라지는 것 외에 주문 충족 비용을 낮출 가능성을 준다고 회사가 설명했을 뿐, 절감액은 제시하지 않았다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "도어대시 3분기 실적 보도자료 (2026-10-29)",
+                  "publisher": "DoorDash, Inc. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1792789/000179278926000062/proddashex991-pressrelease.htm",
+                  "date": "2026-10-29",
+                  "quote": "In addition to faster delivery, managing the inventory ourselves gives us the potential to reduce the cost of fulfillment, and lower costs enable us to reinvest into more value for consumers.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "expectedGrowth": [
+            {
+              "id": "d2e1",
+              "statement": "회사는 인스타카트 인수로 여러 해에 걸쳐 연 5억 달러 이상의 시너지를 보지만, 종결 첫해에는 시너지 전액 이상을 재투자하고 2년차부터 순시너지가 난다고 밝혔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "도어대시 3분기 실적 보도자료 (2026-10-29)",
+                  "publisher": "DoorDash, Inc. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1792789/000179278926000062/proddashex991-pressrelease.htm",
+                  "date": "2026-10-29",
+                  "quote": "To this end, we see a multi-year path to $500 million or more of annual synergies, net of investments. We expect to invest more than 100% of total synergies in the first year after close, followed by positive net synergies in year two and beyond.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "counter": [
+            {
+              "id": "d2c1",
+              "statement": "인스타카트 인수는 2027년 말~2028년 상반기 종결 예정이며 주주 승인과 미국 반독점 대기기간, 캐나다·이스라엘 등 규제 승인이 남아 있다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "도어대시 3분기 실적 보도자료 (2026-10-29)",
+                  "publisher": "DoorDash, Inc. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1792789/000179278926000062/proddashex991-pressrelease.htm",
+                  "date": "2026-10-29",
+                  "quote": "The transaction is expected to close in the end of 2027 or the first half of 2028, subject to approval by Instacart stockholders, the expiration or termination of the waiting period under the Hart-Scott-Rodino Antitrust Improvements Act of 1976, other regulatory approvals, including in Canada and Israel, and other customary closing conditions.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d2c2",
+              "statement": "현금 지급분은 최대 130억 달러 규모의 364일 브리지 대출 약정에 기대고 있다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "도어대시 10-Q 경영진 설명 (2026-10-30)",
+                  "publisher": "DoorDash, Inc. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1792789/000179278926000070/dash-20260930.htm",
+                  "date": "2026-10-30",
+                  "quote": "In connection with the entry into the Merger Agreement, we entered into a commitment letter with JPMorgan Chase Bank, N.A. (“JPMorgan”), pursuant to which JPMorgan committed to provide a 364-day senior unsecured bridge term loan facility in an aggregate principal amount of up to $13.0 billion, subject to the satisfaction or waiver of customary conditions.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "what": "상인용 서비스 확장 — SevenRooms 예약·매장 관리, 디지털 주문, 그리고 마켓플레이스 예약 서비스",
+          "kind": "service",
+          "stage": "매출 발생 중",
+          "since": "2026",
+          "basis": [
+            {
+              "id": "d3b1",
+              "statement": "회사는 SevenRooms 매장 확대를 발판으로 여러 도시에서 예약 서비스를 새로 시작했고, 2분기 마켓플레이스 예약 건수가 전 분기보다 150% 이상 늘었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "도어대시 2분기 실적 보도자료 (2026-08-05)",
+                  "publisher": "DoorDash, Inc. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1792789/000179278926000048/proddashex991-pressrelease.htm",
+                  "date": "2026-08-05",
+                  "quote": "Our growth of SevenRooms locations helped us launch a new reservations service in a number of cities and, in Q2 2026, reservations booked through our marketplaces increased by over 150% Q/Q.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "revenueImpact": [
+            {
+              "id": "d3r1",
+              "statement": "2분기 SevenRooms 신규 계약 매장은 1년 전보다 100% 이상 늘었고, 15만 개가 넘는 상인이 쓰는 디지털 주문 서비스 매출은 1년 전보다 40% 이상 늘었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "도어대시 2분기 실적 보도자료 (2026-08-05)",
+                  "publisher": "DoorDash, Inc. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1792789/000179278926000048/proddashex991-pressrelease.htm",
+                  "date": "2026-08-05",
+                  "quote": "In Q2 2026, we grew new signed venues at SevenRooms by over 100% Y/Y and grew revenue from our digital ordering service, which is being used by over 150,000 merchants, by over 40% Y/Y.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d3r2",
+              "statement": "3분기 미국 마켓플레이스 식당 예약은 기존 지역에서 전 분기보다 340% 넘게 늘었고, 예약의 10% 이상이 그 분기에 처음 도어대시를 쓴 소비자에게서 나왔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "도어대시 3분기 실적 보도자료 (2026-10-29)",
+                  "publisher": "DoorDash, Inc. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1792789/000179278926000062/proddashex991-pressrelease.htm",
+                  "date": "2026-10-29",
+                  "quote": "A recent addition to our service in some cities is reservations and, during Q3 2026, restaurant reservations through our U.S. marketplace grew over 340% Q/Q in existing geographies, with more than 10% of reservations in Q3 2026 coming from consumers who were new to DoorDash in the quarter.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "profitImpact": [],
+          "expectedGrowth": [],
+          "counter": [
+            {
+              "id": "d3c1",
+              "statement": "회사 스스로 이 상인 서비스 확장은 아직 초기 단계라고 밝혔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "도어대시 2분기 실적 보도자료 (2026-08-05)",
+                  "publisher": "DoorDash, Inc. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1792789/000179278926000048/proddashex991-pressrelease.htm",
+                  "date": "2026-08-05",
+                  "quote": "While this effort is early, we are seeing evidence that merchants value our ability to drive growth in multiple parts of their business.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "growthLink": "코드 33(최근 3분기 매출·이익 증가율·순이익률이 함께 오르는지)은 충족하지 못한다 — 매출 증가율은 30%대에서 더 오르지 않았고 순이익은 1·2분기에 1년 전보다 줄었다가 3분기에만 튀었다. 회사는 3분기 기여이익이 1년 전 13억 달러에서 18억 달러로 늘어난 것이 주로 매출 증가 때문이고, 매출 증가는 주로 거래액 36% 증가 때문이라고 설명하는데, 그 거래액은 딜리버루를 빼면 23% 증가다. 여기에 판매·관리비(G&A)가 3분기에 7%만 늘어난 것이 겹쳐 순이익이 2분기 2억 달러에서 4.66억 달러로 뛰었다.",
+      "quality": {
+        "newProduct": [
+          {
+            "id": "q1a",
+            "statement": "회사는 5년 전 시작한 DashMart 로 직접 재고를 들고 Giant Eagle·Albertsons 등 상품 수천 개를 운영하며, 자체 재고일 때 주문 충족 정확도가 99% 이상이라고 밝혔다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "도어대시 3분기 실적 보도자료 (2026-10-29)",
+                "publisher": "DoorDash, Inc. (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1792789/000179278926000062/proddashex991-pressrelease.htm",
+                "date": "2026-10-29",
+                "quote": "This is why we started our DashMart project five years ago, first learning how to do this by holding our own inventory, and now managing thousands of high-quality products from Giant Eagle, Albertsons, and others. When we manage inventory ourselves, we achieve 99%+ fulfillment accuracy.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "marketShare": [
+          {
+            "id": "q2a",
+            "statement": "회사는 미국 음식점 부문에서 기존 고객군의 주문 빈도가 계속 늘고 신규 소비자 증가도 빨라졌다고 밝혔지만, 시장 점유율 수치는 공시에 없다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "도어대시 3분기 실적 보도자료 (2026-10-29)",
+                "publisher": "DoorDash, Inc. (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1792789/000179278926000062/proddashex991-pressrelease.htm",
+                "date": "2026-10-29",
+                "quote": "Growth in the U.S. restaurant category was driven by continued Y/Y growth in order rates 3 among mature cohorts 4 and accelerated Y/Y growth in new consumers.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "marketStructure": [
+          {
+            "id": "q3a",
+            "statement": "회사는 창고 재고 운영이 고정비 사업이라 규모가 비용을 낮추는 필수 조건이고, 그것이 인스타카트를 사려는 이유 중 하나라고 밝혔다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "도어대시 3분기 실적 보도자료 (2026-10-29)",
+                "publisher": "DoorDash, Inc. (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1792789/000179278926000062/proddashex991-pressrelease.htm",
+                "date": "2026-10-29",
+                "quote": "Managing inventory inside a warehouse is a fixed cost business. Scale is a necessary (though insufficient) input into helping lower costs. This is one of the reasons we’re attracted to Instacart, as it adds scale that is unique to our network.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "salesMargin": [
+          {
+            "id": "q4a",
+            "statement": "3분기에 소비자 수수료 비중이 낮아진 것을 광고 매출 기여 확대와 할인·프로모션 축소가 상쇄했다고 회사가 설명한다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "도어대시 10-Q 경영진 설명 (2026-10-30)",
+                "publisher": "DoorDash, Inc. (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1792789/000179278926000070/dash-20260930.htm",
+                "date": "2026-10-30",
+                "quote": "In the third quarter of 2026, fees charged to consumers as a percentage of Marketplace GOV decreased compared to the same quarter of 2025 and were offset by increased contribution from advertising revenue and reductions in discounts and promotions as a percentage of Marketplace GOV.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "q4b",
+            "statement": "회사는 유료 회원 DashPass 확대가 지난 2년간 미국 음식점 부문 주문당 거래 수수료를 9% 낮추는 데 기여했다고 밝혔다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "도어대시 3분기 실적 보도자료 (2026-10-29)",
+                "publisher": "DoorDash, Inc. (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1792789/000179278926000062/proddashex991-pressrelease.htm",
+                "date": "2026-10-29",
+                "quote": "Over the last two years, growth in DashPass has helped drive a 9% reduction in transaction fees per order in the U.S. restaurant category.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "costProductivity": [
+          {
+            "id": "q5a",
+            "statement": "회사는 작업마다 필요한 수준의 모델로 연산 요청을 돌리는 내부 소프트웨어를 만들어 AI 사용 비용을 조절한다고 밝혔다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "도어대시 2분기 실적 보도자료 (2026-08-05)",
+                "publisher": "DoorDash, Inc. (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1792789/000179278926000048/proddashex991-pressrelease.htm",
+                "date": "2026-08-05",
+                "quote": "To help with this we have built internal software to help route tokens to the most efficient AI model, so that we can apply the right amount of cost to the intelligence required.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "q5b",
+            "statement": "회사는 땅 위 배달 로봇 Dot 이 올해 말까지 최대 시험 시장 주문의 한 자릿수 후반 비중을 배달할 것으로 본다고 밝혔다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "도어대시 2분기 실적 보도자료 (2026-08-05)",
+                "publisher": "DoorDash, Inc. (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1792789/000179278926000048/proddashex991-pressrelease.htm",
+                "date": "2026-08-05",
+                "quote": "Based on our current progress, we expect Dot to deliver a high single-digit percentage of orders in our largest test market by the end of the year.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ]
+      },
+      "narrative": "지금 실적을 끌고 있는 새로운 것은 세 가지다 — 2025년 10월 끝낸 딜리버루 인수, 미국 그로서리·리테일 확대와 자체 재고 창고 DashMart, 그리고 예약·디지털 주문 같은 상인용 서비스다. 3분기 매출은 1년 전보다 34% 늘었지만 딜리버루를 빼면 23% 증가여서, 성장의 큰 몫이 인수에서 왔다. 다만 딜리버루 자체도 인수 전인 2025년 3분기보다 주문 증가율이 두 배로 빨라졌고, 회사는 국제 사업의 이익 기여가 분기 초 기대를 넘었다고 밝혔다. 미국 그로서리·리테일의 거래액 증가율은 음식점 부문의 두 배가 넘었고, 직접 재고를 들고 가는 DashMart 는 주문 충족 정확도 99% 이상을 내세운다. 상인 서비스는 2분기에 SevenRooms 신규 계약 매장이 1년 전보다 100% 이상, 15만 개 넘는 상인이 쓰는 디지털 주문 매출이 40% 이상 늘었고, 3분기 미국 식당 예약은 전 분기보다 340% 넘게 늘었다. 이익에서는 3분기가 분기점이었다 — 기여이익이 1년 전 13억 달러에서 18억 달러로 늘고 판매·관리비(G&A)가 7%만 늘어, 회계 기준(GAAP) 순이익이 2분기 2억 달러에서 4.66억 달러로 뛰었다. 대신 거래액 대비 매출 비율은 13.8%에서 13.6%로 낮아졌는데 회사는 딜리버루 인수 효과라고 설명한다. 회사 가이던스(회사가 내놓은 전망)는 4분기 거래액 354억~364억 달러, 조정 EBITDA 9억~11억 달러이고, 회사는 배달원 비용·보험료와 기술 플랫폼·자율주행 투자 때문에 4분기 마진이 전 분기보다 내려갈 것이라고 했다. 꺾을 수 있는 것은 인수 효과가 비교 기준에서 사라지는 4분기(회사는 딜리버루 제외 수치 공개를 중단한다), 2027년 말~2028년 상반기로 예정된 인스타카트 인수의 반독점 승인과 최대 130억 달러 브리지 대출, 그리고 회사가 직접 경고한 소비 지출 둔화다.",
+      "watch": [
+        "4분기부터 딜리버루 제외 수치가 사라진 뒤에도 전체 거래액·매출 증가율이 30%대를 유지하는지 — 인수 효과를 뺀 실제 속도가 드러난다",
+        "3분기에 10.1%까지 올라간 순이익률이 4분기에도 유지되는지, 아니면 배달원 비용·보험료·플랫폼 투자로 되돌아가는지",
+        "미국 그로서리·리테일 거래액 증가율이 음식점 부문의 두 배 이상을 유지하고 DashMart 취급 품목·제휴 그로서가 늘어나는지",
+        "예약·디지털 주문 등 상인 서비스가 매출·상인 수 숫자로 계속 공개되는지(3분기에는 예약 증가율만 나왔다)",
+        "인스타카트 인수의 반독점 심사 진행과 브리지 대출 조건 변화"
+      ],
+      "sourceGap": "실적 발표 콜 원고와 국내 증권사 리포트(원문 PDF 포함)를 받지 못해, 회사 밖의 기대 성장률은 확인하지 못했다",
+      "factcheck": {
+        "verdict": "pass",
+        "removed": [],
+        "reasons": []
+      },
+      "status": "done",
+      "v": 2,
+      "researchedOn": "2026-12-08",
+      "asOf": "2026-10-30",
+      "why": "신규",
+      "docs": [
+        {
+          "label": "실적 보도자료 (2026-10-29)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1792789/000179278926000062/proddashex991-pressrelease.htm",
+          "filingDate": "2026-10-29"
+        },
+        {
+          "label": "실적 보도자료 (2026-08-05)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1792789/000179278926000048/proddashex991-pressrelease.htm",
+          "filingDate": "2026-08-05"
+        },
+        {
+          "label": "10-Q 경영진 설명 (2026-10-30)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1792789/000179278926000070/dash-20260930.htm",
+          "filingDate": "2026-10-30"
+        }
+      ],
+      "code33": {
+        "rows": [
+          {
+            "periodEnd": "2026-09-30",
+            "revenueYoy": 34,
+            "netIncomeYoy": 91,
+            "netMargin": 10.1
+          },
+          {
+            "periodEnd": "2026-06-30",
+            "revenueYoy": 35.6,
+            "netIncomeYoy": -29.8,
+            "netMargin": 4.5
+          },
+          {
+            "periodEnd": "2026-03-31",
+            "revenueYoy": 33.1,
+            "netIncomeYoy": -4.7,
+            "netMargin": 4.6
+          }
+        ],
+        "rising": {
+          "revenue": false,
+          "netIncome": false,
+          "netMargin": false
+        },
+        "all": false
+      },
+      "quarters": [
+        {
+          "periodEnd": "2026-09-30",
+          "revenue": 4616000000,
+          "netIncome": 466000000,
+          "yoy": {
+            "revenue": 34,
+            "profit": 71.3,
+            "netIncome": 91,
+            "priorEnd": "2025-09-30"
+          }
+        },
+        {
+          "periodEnd": "2026-06-30",
+          "revenue": 4454000000,
+          "netIncome": 200000000,
+          "yoy": {
+            "revenue": 35.6,
+            "profit": -4.3,
+            "netIncome": -29.8,
+            "priorEnd": "2025-06-30"
+          }
+        },
+        {
+          "periodEnd": "2026-03-31",
+          "revenue": 4036000000,
+          "netIncome": 184000000,
+          "yoy": {
+            "revenue": 33.1,
+            "profit": -2.6,
+            "netIncome": -4.7,
+            "priorEnd": "2025-03-31"
+          }
+        },
+        {
+          "periodEnd": "2025-12-31",
+          "revenue": 3955000000,
+          "netIncome": 213000000,
+          "yoy": {
+            "revenue": 37.7,
+            "profit": 25.6,
+            "netIncome": 51.1,
+            "priorEnd": "2024-12-31"
+          }
+        }
+      ],
+      "consensus": {
+        "saleCy": 30.84,
+        "saleNy": 21.18,
+        "epsCy": 31.92,
+        "epsNy": 62.25
+      }
+    },
+    "DXCM": {
+      "ticker": "DXCM",
+      "headline": "15일 착용 G7 이 마진을 끌어올리는 중 — 매출 증가율은 세 분기 연속 둔화",
+      "nVerdict": "충족",
+      "drivers": [
+        {
+          "what": "Dexcom G7 15 Day System — 한 번 붙이면 15일 쓰는 연속혈당측정(CGM) 센서로, 기존 사용자 기반을 장기 착용 제품으로 옮기는 중",
+          "kind": "product",
+          "stage": "이익 기여 중",
+          "since": "2025",
+          "basis": [
+            {
+              "id": "d1b1",
+              "statement": "회사는 15일 착용형 센서인 Dexcom G7 15 Day System 을 2025년 말에 출시했다고 10-Q 경영진 설명에 적었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "덱스컴 10-Q 경영진 설명",
+                  "publisher": "DexCom, Inc. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1093557/000109355726000195/dxcm-20260930.htm",
+                  "date": "2026-10-29",
+                  "quote": "We launched our latest generation systems, the Dexcom G7 Continuous Glucose Monitoring System, or G7, in 2023, and the Dexcom G7 15 Day Continuous Glucose Monitoring System, or G7 15 Day, in late 2025.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1b2",
+              "statement": "근거 없음(출처에 없는 숫자라 제거됨)",
+              "evidence_level": "no_source",
+              "sources": [
+                {
+                  "title": "덱스컴 실적 보도자료 (2026-10-29)",
+                  "publisher": "DexCom, Inc. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1093557/000109355726000193/dxcm09302026-exhibit991.htm",
+                  "date": "2026-10-29",
+                  "quote": "Advanced the rollout of the Dexcom G7 15 Day System in the U.S. and secured first two G7 15 Day international regulatory clearances, positioning for continued momentum in the transition of the global base to the extended wear platform.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ],
+              "statementOriginal": "회사는 미국 내 G7 15 Day 보급을 확대하고 해외 규제 승인 2건을 처음 받아, 전 세계 사용자 기반을 장기 착용 제품으로 옮기는 작업을 이어 가고 있다고 밝혔다.",
+              "stripped": true
+            }
+          ],
+          "revenueImpact": [
+            {
+              "id": "d1r1",
+              "statement": "3분기 매출은 13.44억 달러로 1년 전보다 11% 늘었고, 미국이 14%·해외가 5% 증가했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "덱스컴 실적 보도자료 (2026-10-29)",
+                  "publisher": "DexCom, Inc. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1093557/000109355726000193/dxcm09302026-exhibit991.htm",
+                  "date": "2026-10-29",
+                  "quote": "• Revenue grew 11% year-over-year to $1.344 billion on a reported basis and 11% year-over-year on an organic 1 basis. … • U.S. revenue grew 14% and international revenue grew 5% on a reported basis and 5% on an organic 1 basis, all on a year-over-year basis.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1r2",
+              "statement": "회사는 매출 증가가 주로 전 세계 고객 기반이 계속 늘면서 일회용 센서 판매량이 증가한 데서 왔다고 설명했고, 2025년에 Stelo 고객을 뺀 순증 고객이 약 60만~70만 명이라고 밝혔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "덱스컴 10-Q 경영진 설명",
+                  "publisher": "DexCom, Inc. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1093557/000109355726000195/dxcm-20260930.htm",
+                  "date": "2026-10-29",
+                  "quote": "The revenue increase was primarily driven by increased sales volume of our disposable sensors due to the continued growth of our worldwide customer base. We added approximately 600,000 to 700,000 net customers, excluding Stelo customers, to our worldwide customer base in 2025.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "profitImpact": [
+            {
+              "id": "d1p1",
+              "statement": "회사는 매출총이익과 매출총이익률 개선이 주로 판매량 증가, G7 15 Day 효과, 제조 효율 개선, 생산량 증가, 유리한 제조 믹스에서 왔다고 직접 밝혔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "덱스컴 10-Q 경영진 설명",
+                  "publisher": "DexCom, Inc. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1093557/000109355726000195/dxcm-20260930.htm",
+                  "date": "2026-10-29",
+                  "quote": "The increase in gross profit and gross profit margin percentage in the third quarter of 2026 compared to the third quarter of 2025 was primarily driven by increased sales volume, G7 15 Day benefits, improved manufacturing efficiencies, higher production volumes, and a more favorable manufacturing mix, which resulted in better absorption of fixed costs.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1p2",
+              "statement": "근거 없음(출처에 없는 숫자라 제거됨)",
+              "evidence_level": "no_source",
+              "sources": [
+                {
+                  "title": "덱스컴 실적 보도자료 (2026-10-29)",
+                  "publisher": "DexCom, Inc. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1093557/000109355726000193/dxcm09302026-exhibit991.htm",
+                  "date": "2026-10-29",
+                  "quote": "Gross Profit: GAAP gross profit totaled $864.4 million or 64.3% of revenue for the third quarter of 2026, compared to $731.4 million or 60.5% of revenue in the third quarter of 2025. … • GAAP operating income of $327.2 million or 24.3% of revenue, an increase of 420 basis points compared to the third quarter of 2025.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ],
+              "statementOriginal": "3분기 GAAP 매출총이익률은 64.3%로 1년 전 60.5%에서 올랐고, GAAP 영업이익률은 24.3%로 420bp(0.01%p 단위) 높아졌다.",
+              "stripped": true
+            }
+          ],
+          "expectedGrowth": [
+            {
+              "id": "d1e1",
+              "statement": "회사 가이던스(회사가 내놓은 전망)는 2026년 매출 52.0억~52.5억 달러로 약 12~13% 성장이며, 비GAAP 영업이익률(일회성을 뺀 회사 기준)은 약 24%다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "덱스컴 실적 보도자료 (2026-10-29)",
+                  "publisher": "DexCom, Inc. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1093557/000109355726000193/dxcm09302026-exhibit991.htm",
+                  "date": "2026-10-29",
+                  "quote": "• Revenue of $5.20 - $5.25 billion (approximately 12-13% growth) … • Non-GAAP Operating Margin of approximately 24%",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1e2",
+              "statement": "회사는 2026년 투자자의 날에서 2030년까지의 새 장기 재무 전망을 처음 제시했다고 밝혔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "덱스컴 실적 보도자료 (2026-07-30)",
+                  "publisher": "DexCom, Inc. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1093557/000109355726000142/dxcm06302026-exhibit991.htm",
+                  "date": "2026-07-30",
+                  "quote": "“During the quarter, we had the opportunity to host many of you at our 2026 Investor Day, where we highlighted our substantial market opportunity and introduced a new long-term financial outlook through 2030,” said Jake Leach, Dexcom’s president and CEO.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "counter": [
+            {
+              "id": "d1c1",
+              "statement": "회사는 G6 제조를 중단하기로 하면서 늘어난 재고 충당금이 매출총이익 개선을 일부 상쇄했다고 밝혔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "덱스컴 10-Q 경영진 설명",
+                  "publisher": "DexCom, Inc. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1093557/000109355726000195/dxcm-20260930.htm",
+                  "date": "2026-10-29",
+                  "quote": "These favorable impacts were partially offset by higher inventory reserve charges primarily associated with the planned discontinuation of G6 manufacturing.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1c2",
+              "statement": "회사는 경쟁 기술이나 보완 기술의 등장이 앞으로의 자금 소요를 좌우할 요인 가운데 하나라고 10-Q 에 적었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "덱스컴 10-Q 경영진 설명",
+                  "publisher": "DexCom, Inc. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1093557/000109355726000195/dxcm-20260930.htm",
+                  "date": "2026-10-29",
+                  "quote": "The emergence of competing or complementary technological developments;",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "what": "Stelo — 처방 없이 사는 일반 판매용 포도당 바이오센서로, 인슐린을 쓰지 않는 사람과 당뇨 전단계까지 대상을 넓힌 제품",
+          "kind": "product",
+          "stage": "매출 발생 중",
+          "since": "2024-08",
+          "basis": [
+            {
+              "id": "d2b1",
+              "statement": "회사는 2024년 인슐린을 쓰지 않는 당뇨 전단계·2형 당뇨 성인을 위한 바이오센서 Stelo 를 미국 최초의 일반 판매용 포도당 바이오센서로 내놓았고, 2026년에는 만 2세 이상 어린이까지 적응증을 넓히는 FDA 승인을 받았다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "덱스컴 10-Q 경영진 설명",
+                  "publisher": "DexCom, Inc. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1093557/000109355726000195/dxcm-20260930.htm",
+                  "date": "2026-10-29",
+                  "quote": "In August 2024, we launched Stelo, our biosensor designed for adults with prediabetes and Type 2 diabetes who do not use insulin, as the first over-the-counter glucose biosensor in the U.S. In June 2026, Stelo received FDA clearance expanding its indication to include children ages 2 years and older who do not use insulin.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d2b2",
+              "statement": "회사는 혈당 해석 기능을 강화하고 식사 기록을 간소화한 Stelo 사용자 경험을 전면 개편해 내놓았다고 밝혔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "덱스컴 실적 보도자료 (2026-10-29)",
+                  "publisher": "DexCom, Inc. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1093557/000109355726000193/dxcm09302026-exhibit991.htm",
+                  "date": "2026-10-29",
+                  "quote": "Launched the fully redesigned Stelo experience, with enhanced glucose insights, simplified meal logging, and more detailed nutritional information.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "revenueImpact": [
+            {
+              "id": "d2r1",
+              "statement": "회사는 전 세계 순증 고객 수를 밝히면서 Stelo 고객은 빼고 센다고 적어, Stelo 의 매출과 고객 수를 따로 공개하지 않는다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "덱스컴 10-Q 경영진 설명",
+                  "publisher": "DexCom, Inc. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1093557/000109355726000195/dxcm-20260930.htm",
+                  "date": "2026-10-29",
+                  "quote": "We added approximately 600,000 to 700,000 net customers, excluding Stelo customers, to our worldwide customer base in 2025.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "profitImpact": [],
+          "expectedGrowth": [],
+          "counter": []
+        },
+        {
+          "what": "인슐린을 쓰지 않는 2형 당뇨 시장 개척 — CONNECT 임상 결과와 미국 메디케어 보험 적용 논의",
+          "kind": "industry",
+          "stage": "발표만",
+          "since": "2026",
+          "basis": [
+            {
+              "id": "d3b1",
+              "statement": "회사는 인슐린을 쓰지 않는 2형 당뇨 환자가 덱스컴 CGM 을 쓰면 통상 진료보다 혈당 조절이 임상적으로 의미 있게 개선된다는 CONNECT 무작위 대조 임상 결과를 발표했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "덱스컴 실적 보도자료 (2026-07-30)",
+                  "publisher": "DexCom, Inc. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1093557/000109355726000142/dxcm06302026-exhibit991.htm",
+                  "date": "2026-07-30",
+                  "quote": "Announced positive results from the CONNECT randomized controlled trial, demonstrating that Dexcom CGM use among people with type 2 diabetes not using insulin resulted in clinically meaningful and statistically significant improvements in glucose control compared to routine care.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d3b2",
+              "statement": "분기가 끝난 뒤 CONNECT 임상이 뉴잉글랜드 의학저널에 실렸고, 회사는 이것이 인슐린을 쓰지 않는 2형 당뇨의 표준 치료를 바꾸는 근거라고 밝혔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "덱스컴 실적 보도자료 (2026-10-29)",
+                  "publisher": "DexCom, Inc. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1093557/000109355726000193/dxcm09302026-exhibit991.htm",
+                  "date": "2026-10-29",
+                  "quote": "Subsequent to the quarter, published the CONNECT randomized clinical trial in The New England Journal of Medicine , showcasing outcomes driven by Dexcom G7 that redefine the standard of care for people with Type 2 diabetes not on insulin.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "revenueImpact": [],
+          "profitImpact": [],
+          "expectedGrowth": [
+            {
+              "id": "d3e1",
+              "statement": "윌리엄 블레어는 이번 메디케어 적용안대로라면 약 600만 명이 새로 CGM 보험 적용 대상이 된다고 추산했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "Abbott, Dexcom face narrower than expected Medicare coverage expansion",
+                  "publisher": "MedTech Dive",
+                  "url": "https://www.medtechdive.com/news/abbott-dexcom-face-narrower-than-expected-medicare-coverage-expansion/876360/",
+                  "date": "2026-12-03",
+                  "quote": "about 6 million people would be newly eligible for CGM coverage under the proposal, based on some rough math on how many people with diabetes have an A1c above 7% and are taking medication.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "counter": [
+            {
+              "id": "d3c1",
+              "statement": "미국 메디케어는 비인슐린 혈당강하제를 일정 기간 써도 혈당 목표에 이르지 못한 환자로 적용 대상을 좁히고, 당화혈색소 7% 초과 또는 목표 범위 내 시간 70% 미만이라는 조건을 붙인 안을 내놓았다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "Abbott, Dexcom face narrower than expected Medicare coverage expansion",
+                  "publisher": "MedTech Dive",
+                  "url": "https://www.medtechdive.com/news/abbott-dexcom-face-narrower-than-expected-medicare-coverage-expansion/876360/",
+                  "date": "2026-12-03",
+                  "quote": "The CMS has proposed only covering the devices for people who have tried one or more non-insulin, blood-sugar lowering medications for at least three months and have not met certain glycemic control goals. … Users must have hemoglobin A1c levels above 7%, or time in range below 70%.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d3c2",
+              "statement": "JP모건은 이번 발표로 전체 공략 가능 시장이 메디케어 환자 약 1,250만 명에서 그보다 작아진다고 봤다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "Abbott, Dexcom face narrower than expected Medicare coverage expansion",
+                  "publisher": "MedTech Dive",
+                  "url": "https://www.medtechdive.com/news/abbott-dexcom-face-narrower-than-expected-medicare-coverage-expansion/876360/",
+                  "date": "2026-12-03",
+                  "quote": "J.P. Morgan analyst Robbie Marcus said the news reduces the total addressable market from roughly 12.5 million Medicare patients to 'something smaller.'",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "growthLink": "코드 33 을 보면 세 분기 연속 매출 증가율은 15%에서 13.1%, 11.2%로 내려왔고 순이익 증가율은 89.3%에서 38.5%, 그리고 -3.1%로 꺾였지만 순이익률만 16.7%에서 19.0%, 20.5%로 꾸준히 올랐다. 순이익이 줄어든 것은 지난해 3분기에 있던 지분투자 평가이익이 올해는 없었기 때문이라고 회사가 설명했고, 본업인 영업이익은 오히려 늘었다. 이익률이 오른 쪽은 회사가 직접 원인을 적어 놓았다 — 판매량 증가와 함께 G7 15 Day 효과, 제조 효율 개선, 생산량 증가가 매출총이익률을 끌어올렸다는 문장이다. 반대로 매출 증가율 둔화를 회사가 설명한 문장은 공시에 없다.",
+      "quality": {
+        "newProduct": [
+          {
+            "id": "q1a",
+            "statement": "회사의 가장 새로운 제품은 2025년 말에 내놓은 15일 착용형 센서 G7 15 Day 이며, 그 앞 세대인 G7 은 2023년에 나왔다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "덱스컴 10-Q 경영진 설명",
+                "publisher": "DexCom, Inc. (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1093557/000109355726000195/dxcm-20260930.htm",
+                "date": "2026-10-29",
+                "quote": "We launched our latest generation systems, the Dexcom G7 Continuous Glucose Monitoring System, or G7, in 2023, and the Dexcom G7 15 Day Continuous Glucose Monitoring System, or G7 15 Day, in late 2025.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "marketShare": [],
+        "marketStructure": [
+          {
+            "id": "q3a",
+            "statement": "회사는 애보트의 당뇨 사업부를 상대로 한 특허 침해 소송 비용을 따로 떼어 공시할 만큼, 이 시장은 소수 기업이 정면으로 맞붙는 구조다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "덱스컴 실적 보도자료 (2026-10-29)",
+                "publisher": "DexCom, Inc. (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1093557/000109355726000193/dxcm09302026-exhibit991.htm",
+                "date": "2026-10-29",
+                "quote": "(3) We have excluded third-party attorney’s fees, costs, and expenses incurred by Dexcom exclusively in connection with Dexcom’s patent infringement litigation against Abbott Diabetes Care, Inc., as further described in the section titled “Legal Proceedings” in Dexcom’s Annual Report on Form 10-K for the year ended December 31, 2024.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "salesMargin": [
+          {
+            "id": "q4a",
+            "statement": "회사는 판매·관리비(판매·마케팅·관리 비용)가 늘어난 이유로 광고·마케팅비 2,070만 달러 추가 투입을 가장 먼저 들었다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "덱스컴 10-Q 경영진 설명",
+                "publisher": "DexCom, Inc. (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1093557/000109355726000195/dxcm-20260930.htm",
+                "date": "2026-10-29",
+                "quote": "Selling, general and administrative expense increased primarily due to $20.7 million in incremental investments in advertising and marketing costs, $11.1 million in higher facilities-related costs, and $6.9 million in higher third party and consulting fees.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "q4b",
+            "statement": "회사는 3분기 실적을 내면서 연간 매출 가이던스 중간값과 영업이익률·조정 EBITDA 마진 전망을 함께 올렸다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "덱스컴 실적 보도자료 (2026-10-29)",
+                "publisher": "DexCom, Inc. (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1093557/000109355726000193/dxcm09302026-exhibit991.htm",
+                "date": "2026-10-29",
+                "quote": "Dexcom is raising the midpoint of fiscal year 2026 Revenue guidance, reiterating fiscal year 2026 Non-GAAP Gross Profit Margin guidance, and increasing fiscal year 2026 guidance for Non-GAAP Operating Margin and Adjusted EBITDA Margin to the following levels:",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "costProductivity": [
+          {
+            "id": "q5a",
+            "statement": "매출이 두 자릿수로 늘었는데도 매출원가는 거의 그대로였고, 회사는 그 이유를 제조 효율 개선이라고 밝혔다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "덱스컴 10-Q 경영진 설명",
+                "publisher": "DexCom, Inc. (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1093557/000109355726000195/dxcm-20260930.htm",
+                "date": "2026-10-29",
+                "quote": "Cost of sales remained relatively consistent primarily as a result of improved manufacturing efficiencies.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "q5b",
+            "statement": "회사는 생산량을 늘려 고정비를 더 잘 나눠 받는 효과와 유리한 제조 믹스가 이익률을 밀어 올렸다고 설명했다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "덱스컴 10-Q 경영진 설명",
+                "publisher": "DexCom, Inc. (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1093557/000109355726000195/dxcm-20260930.htm",
+                "date": "2026-10-29",
+                "quote": "The increase in gross profit and gross profit margin percentage in 2026 compared to 2025 was primarily driven by increased sales volume, G7 15 Day benefits, improved manufacturing efficiencies, higher production volumes, and a more favorable manufacturing mix, which resulted in better cost absorption of fixed costs.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ]
+      },
+      "narrative": "덱스컴에서 지금 이익을 만들고 있는 새로운 것은 2025년 말에 내놓은 15일 착용형 센서 G7 15 Day 다. 회사는 매출총이익률 개선의 원인으로 판매량 증가와 함께 \"G7 15 Day 효과\"를 직접 적었고, 제조 효율 개선과 생산량 증가도 같이 들었다. 숫자로는 3분기 GAAP 매출총이익률이 64.3%로 1년 전 60.5%에서 올랐고, 영업이익률은 24.3%로 420bp 높아졌다. 반면 매출은 제품별로 쪼개 주지 않아, 회사 설명은 \"일회용 센서 판매량 증가\"와 2025년 순증 고객 약 60만~70만 명까지다. 두 번째 동력인 Stelo 는 2024년에 나온 처방 없이 사는 포도당 센서로 2026년에 만 2세 이상 어린이까지 적응증을 넓혔지만, 회사가 순증 고객 수에서 Stelo 고객을 빼고 세기 때문에 매출 기여는 숫자로 확인되지 않는다. 세 번째는 인슐린을 쓰지 않는 2형 당뇨 시장으로, CONNECT 임상이 뉴잉글랜드 의학저널에 실리면서 근거가 생겼지만 아직 매출로 이어지지는 않았다. 회사 전망은 2026년 매출 52.0억~52.5억 달러(약 12~13% 성장)와 비GAAP 영업이익률 약 24%이고, 2030년까지의 장기 전망도 투자자의 날에서 내놓았다. 다만 미국 메디케어는 당화혈색소 7% 초과 같은 조건을 붙인 제한적 적용안을 내놓았고, JP모건은 전체 공략 가능 시장이 메디케어 환자 약 1,250만 명에서 그보다 작아진다고 봤다. 매출 증가율이 분기마다 내려오는 가운데 이익률만 오르고 있다는 점이 이 그림의 약한 고리다 — 원가로 버는 구간은 결국 끝이 있다.",
+      "watch": [
+        "4분기 실적에서 비GAAP 영업이익률이 회사 전망인 약 24%를 지키는지 — G7 15 Day 의 원가 효과가 이어지는지 확인하는 칸",
+        "분기 매출 증가율이 11%에서 더 내려가는지, 그리고 해외 증가율 5%와 미국 14%의 격차가 좁혀지는지",
+        "메디케어 최종 결정의 적용 조건(당화혈색소 7% 초과 등)이 제안보다 넓어지는지, 시행 시점이 뒤로 밀리는지",
+        "회사가 Stelo 또는 G7 15 Day 의 매출·고객 수를 따로 공개하기 시작하는지 — 지금은 묶여 있어 기여를 잴 수 없다"
+      ],
+      "sourceGap": "3분기 실적 발표 콜 원고와 나스닥 기사는 접속이 막혀 원문을 열지 못했고, 국내 증권사 리포트는 제공된 것이 없어 제품별 매출 전망을 확인하지 못했다.",
+      "factcheck": {
+        "verdict": "pass",
+        "removed": [],
+        "reasons": []
+      },
+      "status": "done",
+      "v": 2,
+      "researchedOn": "2026-12-08",
+      "asOf": "2026-10-29",
+      "why": "신규",
+      "docs": [
+        {
+          "label": "실적 보도자료 (2026-10-29)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1093557/000109355726000193/dxcm09302026-exhibit991.htm",
+          "filingDate": "2026-10-29"
+        },
+        {
+          "label": "실적 보도자료 (2026-07-30)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1093557/000109355726000142/dxcm06302026-exhibit991.htm",
+          "filingDate": "2026-07-30"
+        },
+        {
+          "label": "10-Q 경영진 설명 (2026-10-29)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1093557/000109355726000195/dxcm-20260930.htm",
+          "filingDate": "2026-10-29"
+        }
+      ],
+      "code33": {
+        "rows": [
+          {
+            "periodEnd": "2026-09-30",
+            "revenueYoy": 11.2,
+            "netIncomeYoy": -3.1,
+            "netMargin": 20.5
+          },
+          {
+            "periodEnd": "2026-06-30",
+            "revenueYoy": 13.1,
+            "netIncomeYoy": 38.5,
+            "netMargin": 19
+          },
+          {
+            "periodEnd": "2026-03-31",
+            "revenueYoy": 15,
+            "netIncomeYoy": 89.3,
+            "netMargin": 16.7
+          }
+        ],
+        "rising": {
+          "revenue": false,
+          "netIncome": false,
+          "netMargin": true
+        },
+        "all": false
+      },
+      "quarters": [
+        {
+          "periodEnd": "2026-09-30",
+          "revenue": 1344500000,
+          "netIncome": 275100000,
+          "yoy": {
+            "revenue": 11.2,
+            "profit": 34.9,
+            "netIncome": -3.1,
+            "priorEnd": "2025-09-30"
+          }
+        },
+        {
+          "periodEnd": "2026-06-30",
+          "revenue": 1308400000,
+          "netIncome": 249100000,
+          "yoy": {
+            "revenue": 13.1,
+            "profit": 49.7,
+            "netIncome": 38.5,
+            "priorEnd": "2025-06-30"
+          }
+        },
+        {
+          "periodEnd": "2026-03-31",
+          "revenue": 1191900000,
+          "netIncome": 199500000,
+          "yoy": {
+            "revenue": 15,
+            "profit": 90.9,
+            "netIncome": 89.3,
+            "priorEnd": "2025-03-31"
+          }
+        },
+        {
+          "periodEnd": "2025-12-31",
+          "revenue": 1259600000,
+          "netIncome": 267300000,
+          "yoy": {
+            "revenue": 13.1,
+            "profit": 71,
+            "netIncome": 76.2,
+            "priorEnd": "2024-12-31"
+          }
+        }
+      ],
+      "consensus": {
+        "saleCy": 12.15,
+        "saleNy": 10.43,
+        "epsCy": 29.19,
+        "epsNy": 16.32
+      }
+    },
+    "MMSI": {
+      "drivers": [
+        {
+          "what": "C2 CryoBalloon 냉동치료 기구(2025년 11월 Pentax of America 자산 인수)와 Resilience 식도 스텐트 — 소화기 내시경(Endoscopy) 제품군",
+          "kind": "product",
+          "stage": "매출 발생 중",
+          "since": "2025-11",
+          "basis": [
+            {
+              "id": "d1-b1",
+              "statement": "메리트는 2025년 11월 Pentax of America 로부터 C2 CryoBalloon 기구 관련 자산을 인수해 소화기 내시경 제품군에 새로 넣었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "3분기 실적 보도자료 (2026-10-29)",
+                  "publisher": "메리트 메디컬 시스템스 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/856982/000085698226000051/mmsi-ex99d1.htm",
+                  "date": "2026-10-29",
+                  "quote": "For the three-month period ended September 30, 2026, Merit’s constant currency revenue, organic, excludes revenues attributable to products acquired in connection with (i) Merit’s acquisition of View Point Medical, Inc. (“View Point”) in April 2026 (the “View Point Merger”) and (ii) the assets acquired from Pentax of America, Inc. related to the C2 CryoBalloon™ device in November 2025 (the “C2 Acquisition”) .",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "revenueImpact": [
+            {
+              "id": "d1-r1",
+              "statement": "3분기 소화기 내시경 매출은 1년 전보다 580만 달러, 32.9% 늘었고 회사는 그 이유를 C2 CryoBalloon 인수와 Resilience 식도 스텐트 판매 증가로 지목했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "10-Q 경영진 설명 (2026-10-29)",
+                  "publisher": "메리트 메디컬 시스템스 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/856982/000085698226000052/mmsi-20260930x10q.htm",
+                  "date": "2026-10-29",
+                  "quote": "Endoscopy, which increased by $5.8 million, or 32.9%, from the corresponding period of 2025. This increase was driven primarily by sales attributable to the acquisition of the C2 Cryoballoon from Pentax and increased sales of the Resilience TM esophageal stent .",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1-r2",
+              "statement": "9개월 누적으로도 소화기 내시경 매출이 1,620만 달러, 30.8% 늘어 같은 두 제품이 이유로 적혀 있다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "10-Q 경영진 설명 (2026-10-29)",
+                  "publisher": "메리트 메디컬 시스템스 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/856982/000085698226000052/mmsi-20260930x10q.htm",
+                  "date": "2026-10-29",
+                  "quote": "Endoscopy, which increased by $16.2 million, or 30.8%, from the corresponding period of 2025. This increase was driven primarily by sales attributable to the acquisition of the C2 Cryoballoon from Pentax and increased sales of the Resilience TM esophageal stent .",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1-r3",
+              "statement": "신제품이 몰린 치료(Therapeutic) 부문 매출은 3분기에 14% 늘어 기초(Foundational) 부문 6%의 두 배를 넘었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "3분기 실적 보도자료 (2026-10-29)",
+                  "publisher": "메리트 메디컬 시스템스 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/856982/000085698226000051/mmsi-ex99d1.htm",
+                  "date": "2026-10-29",
+                  "quote": "Total Therapeutic | 140,509 | 123,251 | 14 % | (676) | 139,833 | 13 % … Total Foundational | 275,735 | 260,906 | 6 % | (406) | 275,329 | 6 %",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "profitImpact": [],
+          "expectedGrowth": [
+            {
+              "id": "d1-e1",
+              "statement": "회사 전망(가이던스)으로 2026년 전체 매출은 전년 대비 8%, 비GAAP(일회성을 뺀 회사 기준) EPS 는 4.33~4.37달러로 13~14% 늘어난다 — 10월에 올린 수치다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "3분기 실적 보도자료 (2026-10-29)",
+                  "publisher": "메리트 메디컬 시스템스 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/856982/000085698226000051/mmsi-ex99d1.htm",
+                  "date": "2026-10-29",
+                  "quote": "Total Revenue | $1.635 - $1.642 billion | 8% - 8% | $1.631 - $1.643 billion | 8% - 8% … Non-GAAP Earnings Per Share (1) | $4.33 - $4.37 | 13% - 14% | $4.25 - $4.35 | 11% - 14%",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "counter": [
+            {
+              "id": "d1-c1",
+              "statement": "3분기 GAAP(회계 기준) 매출총이익률은 48.2%로 1년 전 48.5%보다 낮아졌고, 회사는 불리한 가격 변동과 운임 상승을 이유로 들었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "10-Q 경영진 설명 (2026-10-29)",
+                  "publisher": "메리트 메디컬 시스템스 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/856982/000085698226000052/mmsi-20260930x10q.htm",
+                  "date": "2026-10-29",
+                  "quote": "Our gross profit as a percentage of sales decreased to 48.2% for the three-month period ended September 30, 2026, compared to 48.5% for the three-month period ended September 30, 2025. The decrease in gross profit percentage was primarily due to unfavorable price variances and increased freight costs.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "what": "SOLO PACE 일시적 심장 페이싱 시스템 — 대동맥판막 치환(TAVR) 시술용, 2026년 3월 상업 출시 뒤 2026년 10월 지분 전량 인수",
+          "kind": "product",
+          "stage": "매출 발생 중",
+          "since": "2026-03",
+          "basis": [
+            {
+              "id": "d2-b1",
+              "statement": "SOLO PACE FUSION 은 2025년 4월 FDA 510(k) 허가를 받고 2026년 3월 상업 출시됐으며, 메리트는 2026년 10월 Solo Pace 의 잔여 지분 전량을 약 4,500만 달러에 인수했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "Solo Pace 인수 보도자료 (2026-10-29)",
+                  "publisher": "메리트 메디컬 시스템스 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/0000856982/000085698226000051/mmsi-ex99d3.htm",
+                  "date": "2026-10-29",
+                  "quote": "Solo Pace announced U.S. Food and Drug Administration (FDA) 510(k) clearance and commercial release of the SOLO PACE FUSION system on April 17, 2025, and March 31, 2026, respectively. … Merit acquired all remaining outstanding equity of Solo Pace for purchase consideration of approximately $45 million.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "revenueImpact": [
+            {
+              "id": "d2-r1",
+              "statement": "3분기 심장 치료(Cardiac Therapies) 매출은 200만 달러, 7.9% 늘었고 회사는 SoloPace 일시적 페이싱 시스템 판매 증가가 주된 이유라고 밝혔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "10-Q 경영진 설명 (2026-10-29)",
+                  "publisher": "메리트 메디컬 시스템스 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/856982/000085698226000052/mmsi-20260930x10q.htm",
+                  "date": "2026-10-29",
+                  "quote": "Cardiac Therapies, which increased by $2.0 million, or 7.9%, from the corresponding period of 2025. This increase was driven primarily by increased sales of the SoloPace temporary pacing system.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d2-r2",
+              "statement": "9개월 누적 심장 치료 매출은 1,440만 달러, 20.9% 늘었고 회사는 리드 관리 제품과 Prelude SNAP, SoloPace 를 함께 이유로 들었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "10-Q 경영진 설명 (2026-10-29)",
+                  "publisher": "메리트 메디컬 시스템스 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/856982/000085698226000052/mmsi-20260930x10q.htm",
+                  "date": "2026-10-29",
+                  "quote": "Cardiac Therapies, which increased by $14.4 million, or 20.9%, from the corresponding period of 2025. This increase was driven primarily by increased sales of our lead management products, Prelude SNAP and SoloPace temporary pacing system.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "profitImpact": [],
+          "expectedGrowth": [
+            {
+              "id": "d2-e1",
+              "statement": "회사는 인수가 효력을 가진 2026년 10월 13일부터 연말까지 이 거래가 2026년 매출·비GAAP 순이익·비GAAP EPS 전망에 미치는 영향은 미미할 것으로 본다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "Solo Pace 인수 보도자료 (2026-10-29)",
+                  "publisher": "메리트 메디컬 시스템스 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/0000856982/000085698226000051/mmsi-ex99d3.htm",
+                  "date": "2026-10-29",
+                  "quote": "From the acquisition effective date of October 13, 2026, through December 31, 2026, the acquisition is projected to be immaterial to Merit's previously forecasted full-year 2026 total revenue, non-GAAP net income and non-GAAP earnings per share.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "counter": [
+            {
+              "id": "d2-c1",
+              "statement": "회사는 Solo Pace 인수에서 예상한 매출이나 실적을 달성하지 못할 수 있다는 점을 위험 요인으로 적었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "3분기 실적 보도자료 (2026-10-29)",
+                  "publisher": "메리트 메디컬 시스템스 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/856982/000085698226000051/mmsi-ex99d1.htm",
+                  "date": "2026-10-29",
+                  "quote": "uncertainties as to whether Merit will achieve revenue or other financial performance consistent with its forecasts projected for the Solo Pace acquisition",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "what": "보스턴사이언티픽의 말초 색전 코일 포트폴리오(EMBOLD·IDC·INTERLOCK·VortX) 인수 계약 — 현금 7억 5,000만 달러, 2027년 초 종결 예정",
+          "kind": "contract",
+          "stage": "발표만",
+          "since": "2026-12",
+          "basis": [
+            {
+              "id": "d3-b1",
+              "statement": "2026년 12월 7일 메리트는 보스턴사이언티픽의 말초 색전 코일 포트폴리오(EMBOLD·IDC·INTERLOCK·VortX)와 관련 자산을 현금 7억 5,000만 달러에 인수하는 자산 양수 계약을 맺었다고 밝혔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "말초 색전 코일 포트폴리오 인수 보도자료 (2026-12-07)",
+                  "publisher": "메리트 메디컬 시스템스 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/0000856982/000085698226000054/mmsi-ex99d1.htm",
+                  "date": "2026-12-07",
+                  "quote": "Merit Medical Systems, Inc. (NASDAQ: MMSI), a global leader in healthcare technology, today announced that it has entered into an asset purchase agreement to acquire the peripheral embolization coils portfolio from Boston Scientific Corporation (NYSE: BSX), including the EMBOLD™, IDC™, INTERLOCK™ and VortX™ product families and certain related assets, for cash consideration of $750 million.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "revenueImpact": [
+            {
+              "id": "d3-r1",
+              "statement": "인수 대상 자산의 매출은 2026년 12개월 기준 약 2억 4,000만 달러로 추정되고, 지역별로 미국 41%·중국 25%·기타 34% 구성이다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "말초 색전 코일 포트폴리오 인수 보도자료 (2026-12-07)",
+                  "publisher": "메리트 메디컬 시스템스 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/0000856982/000085698226000054/mmsi-ex99d1.htm",
+                  "date": "2026-12-07",
+                  "quote": "The assets Merit proposes to acquire from Boston Scientific are estimated to generate revenue of approximately $240 million for the twelve-month period ending December 31, 2026, with estimated sales to customers in the United States, China and rest of the world regions representing approximately 41%, 25% and 34%, respectively.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "profitImpact": [
+            {
+              "id": "d3-p1",
+              "statement": "회사는 이 거래가 2029년까지인 FGS 프로그램 기간에 비GAAP 영업이익률과 비GAAP EPS 에 의미 있는 기여를 할 것으로 보지만, 종결 뒤 순차입배수는 2026년 9월 30일 1.5배에서 약 2.1배로 올라간다고 밝혔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "말초 색전 코일 포트폴리오 인수 보도자료 (2026-12-07)",
+                  "publisher": "메리트 메디컬 시스템스 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/0000856982/000085698226000054/mmsi-ex99d1.htm",
+                  "date": "2026-12-07",
+                  "quote": "Contribute meaningful accretion to Merit's non-GAAP operating margin* and non-GAAP EPS* throughout the FGS program ending December 31, 2029 … Merit projects its net leverage ratio to be approximately 2.1x after closing the proposed transaction, compared to 1.5x as of September 30, 2026.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "expectedGrowth": [
+            {
+              "id": "d3-e1",
+              "statement": "근거 없음(출처에 없는 숫자라 제거됨)",
+              "evidence_level": "no_source",
+              "sources": [
+                {
+                  "title": "말초 색전 코일 포트폴리오 인수 보도자료 (2026-12-07)",
+                  "publisher": "메리트 메디컬 시스템스 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/0000856982/000085698226000054/mmsi-ex99d1.htm",
+                  "date": "2026-12-07",
+                  "quote": "Contribute total revenue in the range of $245 to $265 million for the twelve months ending December 31, 2029, representing a three-year compound annual growth rate (CAGR) of 1% to 3% and, excluding China, a three-year CAGR of 5% to 7%.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ],
+              "statementOriginal": "회사 추정으로 이 자산은 2029년 12개월 기준 매출 2억 4,500만~2억 6,500만 달러를 올려 3년 연평균 1~3% 성장하며, 중국을 빼면 연평균 5~7%다.",
+              "stripped": true
+            }
+          ],
+          "counter": [
+            {
+              "id": "d3-c1",
+              "statement": "거래는 규제 승인과 보스턴사이언티픽의 펜엄브라 인수 종결에 딸린 매각 절차 등 조건에 달려 있고, 종결 시점은 2027년 초로 예정돼 있다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "말초 색전 코일 포트폴리오 인수 보도자료 (2026-12-07)",
+                  "publisher": "메리트 메디컬 시스템스 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/0000856982/000085698226000054/mmsi-ex99d1.htm",
+                  "date": "2026-12-07",
+                  "quote": "The transaction was approved by Merit's Board of Directors and is expected to close in early 2027, concurrent with the close of the Boston Scientific acquisition of Penumbra, Inc., subject to customary regulatory approvals and other closing conditions, including those related to the divestment processes in connection with Boston Scientific's planned acquisition of Penumbra.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "counter": "[{\"id\":\"c1\",\"statement\":\"3분기 GAAP 매출총이익률이 48.2%로 1년 전 48.5%보다 낮아졌고, 회사는 불리한 가격 변동과 운임 상승을 이유로 들었다.\",\"evidence_level\":\"sourced\",\"sources\":[{\"title\":\"10-Q 경영진 설명 (2026-10-29)\",\"publisher\":\"메리트 메디컬 시스템스 (SEC 공시)\",\"url\":\"https://www.sec.gov/Archives/edgar/data/856982/000085698226000052/mmsi-20260930x10q.htm\",\"date\":\"2026-10-29\",\"quote\":\"Our gross profit as a percentage of sales decreased to 48.2% for the three-month period ended September 30, 2026, compared to 48.5% for the three-month period ended September 30, 2025. The decrease in gross profit percentage was primarily due to unfavorable price variances and increased freight costs.\"}]},{\"id\":\"c2\",\"statement\":\"인수할 코일 자산 매출의 25%가 중국이고, 중국을 포함한 3년 연평균 성장률 1~3%는 중국을 뺀 5~7%보다 낮다 — 회사 스스로 중국 쪽 역풍을 전제로 깔았다.\",\"evidence_level\":\"sourced\",\"sources\":[{\"title\":\"말초 색전 코일 포트폴리오 인수 보도자료 (2026-12-07)\",\"publisher\":\"메리트 메디컬 시스템스 (SEC 공시)\",\"url\":\"https://www.sec.gov/Archives/edgar/data/0000856982/000085698226000054/mmsi-ex99d1.htm\",\"date\":\"2026-12-07\",\"quote\":\"The assets Merit proposes to acquire from Boston Scientific are estimated to generate revenue of approximately $240 million for the twelve-month period ending December 31, 2026, with estimated sales to customers in the United States, China and rest of the world regions representing approximately 41%, 25% and 34%, respectively.\"},{\"title\":\"말초 색전 코일 포트폴리오 인수 보도자료 (2026-12-07)\",\"publisher\":\"메리트 메디컬 시스템스 (SEC 공시)\",\"url\":\"https://www.sec.gov/Archives/edgar/data/0000856982/000085698226000054/mmsi-ex99d1.htm\",\"date\":\"2026-12-07\",\"quote\":\"Contribute total revenue in the range of $245 to $265 million for the twelve months ending December 31, 2029, representing a three-year compound annual growth rate (CAGR) of 1% to 3% and, excluding China, a three-year CAGR of 5% to 7%.\"}]},{\"id\":\"c3\",\"statement\":\"9개월 누적 신장 치료(Renal Therapies) 매출은 220만 달러, 5.6% 줄었고 회사는 접근 제품 판매 감소를 이유로 들었다.\",\"evidence_level\":\"sourced\",\"sources\":[{\"title\":\"10-Q 경영진 설명 (2026-10-29)\",\"publisher\":\"메리트 메디컬 시스템스 (SEC 공시)\",\"url\":\"https://www.sec.gov/Archives/edgar/data/856982/000085698226000052/mmsi-20260930x10q.htm\",\"date\":\"2026-10-29\",\"quote\":\"The foregoing increase in sales for the nine-month period ended September 30, 2026 was partially offset by decreased sales within our Renal Therapies platform, which decreased by $2.2 million, or 5.6%, from the corresponding period of 2025. This decrease was driven primarily by decreased sales of our access products.\"}]}]",
+      "expectedGrowth": "[{\"id\":\"g1\",\"statement\":\"회사 전망(가이던스)으로 2026년 전체 매출은 전년 대비 8%, 비GAAP EPS 는 4.33~4.37달러로 13~14% 늘어난다.\",\"evidence_level\":\"sourced\",\"sources\":[{\"title\":\"3분기 실적 보도자료 (2026-10-29)\",\"publisher\":\"메리트 메디컬 시스템스 (SEC 공시)\",\"url\":\"https://www.sec.gov/Archives/edgar/data/856982/000085698226000051/mmsi-ex99d1.htm\",\"date\":\"2026-10-29\",\"quote\":\"Total Revenue | $1.635 - $1.642 billion | 8% - 8% | $1.631 - $1.643 billion | 8% - 8%\"},{\"title\":\"3분기 실적 보도자료 (2026-10-29)\",\"publisher\":\"메리트 메디컬 시스템스 (SEC 공시)\",\"url\":\"https://www.sec.gov/Archives/edgar/data/856982/000085698226000051/mmsi-ex99d1.htm\",\"date\":\"2026-10-29\",\"quote\":\"Non-GAAP Earnings Per Share (1) | $4.33 - $4.37 | 13% - 14% | $4.25 - $4.35 | 11% - 14%\"}]},{\"id\":\"g2\",\"statement\":\"회사 추정으로 보스턴사이언티픽 코일 자산은 2029년 12개월 기준 매출 2억 4,500만~2억 6,500만 달러를 올려 3년 연평균 1~3%(중국 제외 5~7%) 성장한다.\",\"evidence_level\":\"sourced\",\"sources\":[{\"title\":\"말초 색전 코일 포트폴리오 인수 보도자료 (2026-12-07)\",\"publisher\":\"메리트 메디컬 시스템스 (SEC 공시)\",\"url\":\"https://www.sec.gov/Archives/edgar/data/0000856982/000085698226000054/mmsi-ex99d1.htm\",\"date\":\"2026-12-07\",\"quote\":\"Contribute total revenue in the range of $245 to $265 million for the twelve months ending December 31, 2029, representing a three-year compound annual growth rate (CAGR) of 1% to 3% and, excluding China, a three-year CAGR of 5% to 7%.\"}]}]",
+      "profitImpact": "[{\"id\":\"p1\",\"statement\":\"3분기 비GAAP 영업이익률은 21.3%로 1년 전 19.7%보다 올랐고, GAAP 영업이익률도 14.1%로 11.1%에서 올랐다.\",\"evidence_level\":\"sourced\",\"sources\":[{\"title\":\"3분기 실적 보도자료 (2026-10-29)\",\"publisher\":\"메리트 메디컬 시스템스 (SEC 공시)\",\"url\":\"https://www.sec.gov/Archives/edgar/data/856982/000085698226000051/mmsi-ex99d1.htm\",\"date\":\"2026-10-29\",\"quote\":\"GAAP operating margin was 14.1%, compared to 11.1% for the third quarter of 2025. Non-GAAP operating margin* was 21.3%, compared to 19.7% for the third quarter of 2025.\"}]},{\"id\":\"p2\",\"statement\":\"다만 3분기 순이익 증가의 이유로 회사가 든 것은 매출 증가와 함께 판매·관리비(SG&A)·연구개발비·기타비용 감소이고, 매출총이익률은 오히려 낮아졌다.\",\"evidence_level\":\"sourced\",\"sources\":[{\"title\":\"10-Q 경영진 설명 (2026-10-29)\",\"publisher\":\"메리트 메디컬 시스템스 (SEC 공시)\",\"url\":\"https://www.sec.gov/Archives/edgar/data/856982/000085698226000052/mmsi-20260930x10q.htm\",\"date\":\"2026-10-29\",\"quote\":\"The increase in our net income for the three-month period ended September 30, 2026 was the result of several principal factors, including increased sales and decreased SG&A, R&D, and other expense, partially offset by decreased gross margin and increased income tax expense.\"}]}]",
+      "revenueImpact": "[{\"id\":\"r1\",\"statement\":\"3분기 소화기 내시경 매출이 580만 달러, 32.9% 늘었고 회사는 C2 CryoBalloon 인수와 Resilience 식도 스텐트를 이유로 들었다.\",\"evidence_level\":\"sourced\",\"sources\":[{\"title\":\"10-Q 경영진 설명 (2026-10-29)\",\"publisher\":\"메리트 메디컬 시스템스 (SEC 공시)\",\"url\":\"https://www.sec.gov/Archives/edgar/data/856982/000085698226000052/mmsi-20260930x10q.htm\",\"date\":\"2026-10-29\",\"quote\":\"Endoscopy, which increased by $5.8 million, or 32.9%, from the corresponding period of 2025. This increase was driven primarily by sales attributable to the acquisition of the C2 Cryoballoon from Pentax and increased sales of the Resilience TM esophageal stent .\"}]},{\"id\":\"r2\",\"statement\":\"3분기 전체 매출은 4억 1,624만 달러로 1년 전보다 8.4% 늘었다.\",\"evidence_level\":\"sourced\",\"sources\":[{\"title\":\"10-Q 경영진 설명 (2026-10-29)\",\"publisher\":\"메리트 메디컬 시스템스 (SEC 공시)\",\"url\":\"https://www.sec.gov/Archives/edgar/data/856982/000085698226000052/mmsi-20260930x10q.htm\",\"date\":\"2026-10-29\",\"quote\":\"For the three-month period ended September 30, 2026, we reported sales of $416.2 million, an increase of $32.1 million or 8.4% compared to sales for the three-month period ended September 30, 2025 of $384.2 million.\"}]}]",
+      "growthLink": "코드 33(최근 3분기 흐름)은 미충족이다 — 매출 증가율이 7.5%→9.5%→8.4%, 순이익 증가율이 36%→19.1%→52.4%, 순이익률이 10.7%→9.3%→10.2%로 셋 다 연속 상승이 아니다. 3분기 순이익이 52.4% 뛴 이유로 회사가 든 것은 매출 증가와 함께 판매·관리비·연구개발비·기타비용 감소이고 매출총이익률은 오히려 낮아졌다 — 이익 가속의 절반은 비용 쪽이다. 매출 쪽 가속은 신제품이 몰린 치료(Therapeutic) 부문이 만들었고(3분기 14% 증가, 기초 부문은 6%), 회사는 그 안의 소화기 내시경 증가를 C2 CryoBalloon 과 Resilience 스텐트, 심장 치료 증가를 SoloPace 로 직접 지목했다.",
+      "headline": "소화기 내시경·심장 신제품이 치료 부문 성장을 끌고, 코일 인수는 2027년 몫",
+      "nVerdict": "충족",
+      "quality": {
+        "newProduct": [
+          {
+            "id": "q-np1",
+            "statement": "2026년 4월 View Point Medical 인수로 들어온 OneMark 종양 표지·영상 시스템의 상업 판매를 3분기에 시작했고, 판매 지역을 2027년까지 넓힐 계획이다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "10-Q 경영진 설명 (2026-10-29)",
+                "publisher": "메리트 메디컬 시스템스 (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/856982/000085698226000052/mmsi-20260930x10q.htm",
+                "date": "2026-10-29",
+                "quote": "On April 1, 2026, we completed the acquisition of View Point, which included the OneMark® Detection Imaging System and OneMark Tissue Markers used in the diagnosis and localization of breast and soft tissue tumors. We began commercial sales of OneMark products during the third quarter of 2026 and expect to continue to expand commercial availability through the remainder of 2026 and into 2027.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "marketShare": [
+          {
+            "id": "q-ms1",
+            "statement": "회사는 말초 색전 코일이 그동안 자신이 다루지 않던 영역이며 연간 8억 달러가 넘는 시장이라고 본다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "말초 색전 코일 포트폴리오 인수 보도자료 (2026-12-07)",
+                "publisher": "메리트 메디컬 시스템스 (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/0000856982/000085698226000054/mmsi-ex99d1.htm",
+                "date": "2026-12-07",
+                "quote": "The global embolization coil market exceeds $1.6 billion, of which, Merit believes Boston Scientific's peripheral embolization coil portfolio serves an annual addressable opportunity of more than $800 million, a segment previously unaddressed by Merit.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "q-ms2",
+            "statement": "2분기 미국 고객 매출이 1년 전보다 10% 늘어 회사 기대를 크게 넘었다고 CEO 가 밝혔다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "2분기 실적 보도자료 (2026-07-30)",
+                "publisher": "메리트 메디컬 시스템스 (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/856982/000085698226000042/mmsi-20260730xex99d1.htm",
+                "date": "2026-07-30",
+                "quote": "We experienced improving revenue growth trends across our global business in Q2, as expected, with notable strength in sales to customers in the U.S. which increased 10% year-over-year, well ahead of our expectations.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "marketStructure": [
+          {
+            "id": "q-st1",
+            "statement": "회사는 글로벌 색전 코일 시장이 16억 달러를 넘는다고 밝혔다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "말초 색전 코일 포트폴리오 인수 보도자료 (2026-12-07)",
+                "publisher": "메리트 메디컬 시스템스 (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/0000856982/000085698226000054/mmsi-ex99d1.htm",
+                "date": "2026-12-07",
+                "quote": "The global embolization coil market exceeds $1.6 billion, of which, Merit believes Boston Scientific's peripheral embolization coil portfolio serves an annual addressable opportunity of more than $800 million, a segment previously unaddressed by Merit.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "q-st2",
+            "statement": "이번 코일 포트폴리오 매물 자체가 보스턴사이언티픽의 펜엄브라 인수에 딸린 매각 절차에서 나온 것으로, 대형 업체 간 재편 과정에서 생긴 기회다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "말초 색전 코일 포트폴리오 인수 보도자료 (2026-12-07)",
+                "publisher": "메리트 메디컬 시스템스 (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/0000856982/000085698226000054/mmsi-ex99d1.htm",
+                "date": "2026-12-07",
+                "quote": "The transaction was approved by Merit's Board of Directors and is expected to close in early 2027, concurrent with the close of the Boston Scientific acquisition of Penumbra, Inc., subject to customary regulatory approvals and other closing conditions, including those related to the divestment processes in connection with Boston Scientific's planned acquisition of Penumbra.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "salesMargin": [
+          {
+            "id": "q-sm1",
+            "statement": "9개월 누적 매출총이익률은 49.4%로 1년 전 48.4%보다 올랐고, 회사는 매출 증가와 제품 구성 개선, 이미 낸 관세 환급 690만 달러를 이유로 들었다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "10-Q 경영진 설명 (2026-10-29)",
+                "publisher": "메리트 메디컬 시스템스 (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/856982/000085698226000052/mmsi-20260930x10q.htm",
+                "date": "2026-10-29",
+                "quote": "Our gross profit as a percentage of sales increased to 49.4% for the nine-month period ended September 30, 2026, compared to 48.4% for the nine-month period ended September 30, 2025. The increase in gross profit percentage was primarily due to an increase in sales combined with favorable changes in product mix and refunds of $6.9 million relating to previously paid IEEPA tariffs.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "q-sm2",
+            "statement": "3분기 비GAAP 영업이익률은 21.3%로 1년 전 19.7%보다 올랐다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "3분기 실적 보도자료 (2026-10-29)",
+                "publisher": "메리트 메디컬 시스템스 (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/856982/000085698226000051/mmsi-ex99d1.htm",
+                "date": "2026-10-29",
+                "quote": "GAAP operating margin was 14.1%, compared to 11.1% for the third quarter of 2025. Non-GAAP operating margin* was 21.3%, compared to 19.7% for the third quarter of 2025.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "costProductivity": [
+          {
+            "id": "q-cp1",
+            "statement": "3분기 판매·관리비(SG&A)는 매출의 28.7%로 1년 전 31.2%보다 낮아졌고, 회사는 법률 비용과 인수 통합 비용, 해고 급여 감소를 이유로 들었다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "10-Q 경영진 설명 (2026-10-29)",
+                "publisher": "메리트 메디컬 시스템스 (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/856982/000085698226000052/mmsi-20260930x10q.htm",
+                "date": "2026-10-29",
+                "quote": "As a percentage of sales, SG&A expenses were 28.7% for the three-month period ended September 30, 2026, compared to 31.2% for the corresponding period of 2025. For the three-month period ended September 30, 2026, SG&A expenses decreased compared to the corresponding period of 2025, primarily due to a decrease in legal fees, acquisition-related integration costs and employee termination benefits, partially offset by an increase in employee compensation expenses.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "q-cp2",
+            "statement": "근거 없음(출처에 없는 숫자라 제거됨)",
+            "evidence_level": "no_source",
+            "sources": [
+              {
+                "title": "10-Q 경영진 설명 (2026-10-29)",
+                "publisher": "메리트 메디컬 시스템스 (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/856982/000085698226000052/mmsi-20260930x10q.htm",
+                "date": "2026-10-29",
+                "quote": "Capital expenditures in each period were primarily related to investments in property and equipment to support development and production of our products, and include costs for the construction of a new distribution facility in South Jordan, Utah. Historically, we have incurred significant expenses in connection with facility construction, production automation, product development and the introduction of new products. We anticipate that we will spend approximately $60 to $70 million in 2026 for property and equipment.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ],
+            "statementOriginal": "회사는 2026년 설비 투자로 6,000만~7,000만 달러를 쓸 계획이며, 유타주 사우스조던의 새 물류센터 건설이 여기에 들어간다.",
+            "stripped": true
+          }
+        ]
+      },
+      "narrative": "새로운 것은 치료(Therapeutic) 부문에 몰려 있다 — 2025년 11월 Pentax 에서 사 온 C2 CryoBalloon, Resilience 식도 스텐트, 그리고 2026년 3월 출시된 SOLO PACE 일시적 심장 페이싱 시스템이다. 3분기 소화기 내시경 매출은 1년 전보다 32.9% 늘었고, 회사는 그 이유로 앞의 두 제품을 직접 적었다. 심장 치료는 3분기 7.9%, 9개월 누적 20.9% 늘었고 SoloPace 가 주된 이유로 올라 있다. 그 결과 치료 부문은 3분기 14% 성장해 기초(Foundational) 부문 6%의 두 배를 넘었다. 이익은 제품별 숫자가 공시에 없다 — 회사 전체로는 비GAAP(일회성을 뺀 회사 기준) 영업이익률이 21.3%로 1년 전 19.7%보다 올랐지만, 3분기 GAAP 매출총이익률은 가격과 운임 때문에 48.2%로 낮아졌다. 회사 전망(가이던스)은 10월에 올려 2026년 매출 전년 대비 8%, 비GAAP EPS 4.33~4.37달러(13~14% 증가)다. 가장 큰 새 소식은 12월 7일 보스턴사이언티픽의 말초 색전 코일 포트폴리오를 현금 7억 5,000만 달러에 사기로 한 계약인데, 아직 매출이 한 푼도 없는 '발표만' 단계다. 이 자산의 2026년 매출은 약 2억 4,000만 달러로 추정되지만 그중 25%가 중국이고, 중국을 포함한 3년 연평균 성장률 1~3%는 중국을 뺀 5~7%보다 낮다. 종결은 2027년 초로 규제 승인과 보스턴사이언티픽-펜엄브라 거래 종결에 달려 있어, 지금 숫자를 끌고 있는 것은 어디까지나 내시경·심장 신제품 쪽이다.",
+      "sourceGap": "실적 발표 콜 질의응답 원고와 국내 증권사 리포트를 받지 못해 제품별 이익률과 2027년 전망은 확인하지 못했다.",
+      "ticker": "MMSI",
+      "watch": [
+        "4분기 실적에서 소화기 내시경 증가율이 30%대를 지키는지 — C2 CryoBalloon 인수가 1년을 넘기면 비교 기준이 높아져 증가율이 꺾일 수 있다",
+        "심장 치료 부문에서 SOLO PACE 매출을 회사가 따로 밝히는지, 2027년 가이던스에 얼마로 넣는지",
+        "보스턴사이언티픽 코일 거래의 규제 승인·종결 시점과, 2027년 가이던스에 반영되는 매출·이익 규모",
+        "매출총이익률이 다시 오르는지 — 3분기 하락 이유였던 가격 변동과 운임 상승이 4분기에도 이어지는지"
+      ],
+      "factcheck": {
+        "verdict": "pass",
+        "removed": [],
+        "reasons": []
+      },
+      "status": "done",
+      "v": 2,
+      "researchedOn": "2026-12-08",
+      "asOf": "2026-10-29",
+      "why": "신규",
+      "docs": [
+        {
+          "label": "실적 보도자료 (2026-10-29)",
+          "url": "https://www.sec.gov/Archives/edgar/data/856982/000085698226000051/mmsi-ex99d1.htm",
+          "filingDate": "2026-10-29"
+        },
+        {
+          "label": "실적 보도자료 (2026-10-29)",
+          "url": "https://www.sec.gov/Archives/edgar/data/856982/000085698226000051/mmsi-ex99d2.htm",
+          "filingDate": "2026-10-29"
+        },
+        {
+          "label": "실적 보도자료 (2026-10-29)",
+          "url": "https://www.sec.gov/Archives/edgar/data/856982/000085698226000051/mmsi-ex99d3.htm",
+          "filingDate": "2026-10-29"
+        },
+        {
+          "label": "실적 보도자료 (2026-07-30)",
+          "url": "https://www.sec.gov/Archives/edgar/data/856982/000085698226000042/mmsi-20260730xex99d1.htm",
+          "filingDate": "2026-07-30"
+        },
+        {
+          "label": "실적 보도자료 (2026-07-30)",
+          "url": "https://www.sec.gov/Archives/edgar/data/856982/000085698226000042/mmsi-20260730xex99d2.htm",
+          "filingDate": "2026-07-30"
+        },
+        {
+          "label": "10-Q 경영진 설명 (2026-10-29)",
+          "url": "https://www.sec.gov/Archives/edgar/data/856982/000085698226000052/mmsi-20260930x10q.htm",
+          "filingDate": "2026-10-29"
+        }
+      ],
+      "code33": {
+        "rows": [
+          {
+            "periodEnd": "2026-09-30",
+            "revenueYoy": 8.4,
+            "netIncomeYoy": 52.4,
+            "netMargin": 10.2
+          },
+          {
+            "periodEnd": "2026-06-30",
+            "revenueYoy": 9.5,
+            "netIncomeYoy": 19.1,
+            "netMargin": 9.3
+          },
+          {
+            "periodEnd": "2026-03-31",
+            "revenueYoy": 7.5,
+            "netIncomeYoy": 36,
+            "netMargin": 10.7
+          }
+        ],
+        "rising": {
+          "revenue": false,
+          "netIncome": false,
+          "netMargin": false
+        },
+        "all": false
+      },
+      "quarters": [
+        {
+          "periodEnd": "2026-09-30",
+          "revenue": 416244000,
+          "netIncome": 42311000,
+          "yoy": {
+            "revenue": 8.4,
+            "profit": 37.9,
+            "netIncome": 52.4,
+            "priorEnd": "2025-09-30"
+          }
+        },
+        {
+          "periodEnd": "2026-06-30",
+          "revenue": 418843000,
+          "netIncome": 38803000,
+          "yoy": {
+            "revenue": 9.5,
+            "profit": 28.8,
+            "netIncome": 19.1,
+            "priorEnd": "2025-06-30"
+          }
+        },
+        {
+          "periodEnd": "2026-03-31",
+          "revenue": 381877000,
+          "netIncome": 40995000,
+          "yoy": {
+            "revenue": 7.5,
+            "profit": 7.6,
+            "netIncome": 36,
+            "priorEnd": "2025-03-31"
+          }
+        },
+        {
+          "periodEnd": "2025-12-31",
+          "revenue": 393936000,
+          "netIncome": 38006000,
+          "yoy": {
+            "revenue": 10.9,
+            "profit": 48.2,
+            "netIncome": 36,
+            "priorEnd": "2024-12-31"
+          }
+        }
+      ],
+      "consensus": {
+        "saleCy": 8.14,
+        "saleNy": 6.15,
+        "epsCy": 13.65,
+        "epsNy": 7.28
+      }
+    },
+    "FRHC": {
+      "drivers": [
+        {
+          "what": "Freedom Life 의 연금보험(은퇴자에게 평생 연금을 지급하는 보험) 신규 판매 확대 — 회사가 전략 과제로 밀고 있는 단일보험료 연금 포트폴리오",
+          "kind": "product",
+          "stage": "매출 발생 중",
+          "since": "",
+          "basis": [
+            {
+              "id": "d1b1",
+              "statement": "Freedom Life 의 연금보험 신규 계약이 회사의 전략 과제로 늘면서 9월 분기 수입보험료가 1년 전보다 161% 증가했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "프리덤 홀딩 10-Q 경영진 설명 (2026-11-16)",
+                  "publisher": "프리덤 홀딩(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/924805/000092480526000063/frhc-20260930.htm",
+                  "date": "2026-11-16",
+                  "quote": "Written insurance premiums increased by $208.9 million, or 161%, to $338.9 million, primarily due to significant planned growth in the pension annuity portfolio, driven by a higher volume of new policies and related premium inflows, in line with the Company's strategic business development priorities.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1b2",
+              "statement": "Freedom Life 의 유효 계약 건수는 3월 말 319,538건에서 9월 말 405,179건으로, 고객 수는 279,615명에서 358,922명으로 늘었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "프리덤 홀딩 10-Q 경영진 설명 (2026-11-16)",
+                  "publisher": "프리덤 홀딩(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/924805/000092480526000063/frhc-20260930.htm",
+                  "date": "2026-11-16",
+                  "quote": "As of September 30, 2026, Freedom Life had 358,922 customers and 405,179 active contracts, as compared to 279,615 customers and 319,538 active contracts as of March 31, 2026.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "revenueImpact": [
+            {
+              "id": "d1r1",
+              "statement": "9월 분기 순보험수익이 1년 전보다 148% 늘어 전체 매출에서 차지하는 비중이 20% 에서 28% 로 올라갔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "프리덤 홀딩 10-Q 경영진 설명 (2026-11-16)",
+                  "publisher": "프리덤 홀딩(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/924805/000092480526000063/frhc-20260930.htm",
+                  "date": "2026-11-16",
+                  "quote": "Net insurance revenue | 254,751 | 28 | % | 102,762 | 20 | % | 151,989 | 148 | % |",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1r2",
+              "statement": "같은 분기 전체 매출은 9.101억 달러로 1년 전보다 81% 늘었고, 회사는 그 증가를 이자수익·순보험수익·트레이딩 증권 평가손익 순으로 설명한다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "프리덤 홀딩 10-Q 경영진 설명 (2026-11-16)",
+                  "publisher": "프리덤 홀딩(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/924805/000092480526000063/frhc-20260930.htm",
+                  "date": "2026-11-16",
+                  "quote": "Total revenue, net | $ | 910,112 | 100 | % | $ | 503,641 | 100 | % | $ | 406,471 | 81 | % |",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "profitImpact": [
+            {
+              "id": "d1p1",
+              "statement": "연금보험이 늘면서 보험금·보험계약자 급부 비용이 1년 전보다 316% 증가했다 — 회사는 생명보험 자회사의 연금보험 성장과 장기계약 잔고 확대를 원인으로 적었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "프리덤 홀딩 10-Q 경영진 설명 (2026-11-16)",
+                  "publisher": "프리덤 홀딩(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/924805/000092480526000063/frhc-20260930.htm",
+                  "date": "2026-11-16",
+                  "quote": "For the three months ended September 30, 2026, we had a $188.7 million, or 316%, increase in insurance claims and policyholder benefits, net of reinsurance, as compared to $59.7 million for the three months ended September 30, 2025. The increase was driven primarily by the continued growth of the pension annuity business of our life insurance subsidiary and the resulting expansion of the in-force long-duration contract block.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1p2",
+              "statement": "그 결과 보험 부문이 9월 분기에 낸 순이익은 990만 달러로, 브로커리지 부문 1.152억 달러·은행 부문 5,030만 달러보다 작다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "프리덤 홀딩 10-Q 경영진 설명 (2026-11-16)",
+                  "publisher": "프리덤 홀딩(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/924805/000092480526000063/frhc-20260930.htm",
+                  "date": "2026-11-16",
+                  "quote": "Our Brokerage, Banking, Insurance, and Other segments contributed net income of $115.2 million, net income of $50.3 million, net income of $9.9 million and net loss of $129.4 million, respectively, to our total net income for the three months ended September 30, 2026.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "expectedGrowth": [],
+          "counter": [
+            {
+              "id": "d1c1",
+              "statement": "은행·소액금융 대출에 붙는 보험 상품의 대리점 수수료에 규제 상한이 생겨 이 분기 신규 계약 물량이 이미 줄었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "프리덤 홀딩 10-Q 경영진 설명 (2026-11-16)",
+                  "publisher": "프리덤 홀딩(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/924805/000092480526000063/frhc-20260930.htm",
+                  "date": "2026-11-16",
+                  "quote": "The decrease was mainly attributable to a $40.1 million decrease in agency fee service expenses in the three months ended September 30, 2026 as compared to the three months ended September 30, 2025, driven by regulatory cap on commissions paid to insurance agents for policies associated with bank and microfinance loan products, which reduced new business volumes during the period",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1c2",
+              "statement": "미국 증권거래위원회가 2026년 12월 4일 회사와 CEO 를 사기 혐의로 제소했고, 고객에게 갚아야 할 미국 주식 가치가 2020년 약 4억 달러에서 거의 40억 달러로 늘었다고 주장한다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "SEC Litigation Release No. 26699 — Freedom Holding Corp. and Timur Turlov",
+                  "publisher": "미국 증권거래위원회(SEC)",
+                  "url": "https://sec.gov/enforcement-litigation/litigation-releases/lr-26699",
+                  "date": "2026-12-04",
+                  "quote": "The value of U.S. shares that Freedom owes brokerage customers has risen from approximately $400 million in 2020 to almost $4 billion.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1c3",
+              "statement": "일반보험 자회사인 Freedom Insurance 는 자동차 의무책임보험 계약 만기로 고객 수가 837,275명에서 518,919명으로 줄었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "프리덤 홀딩 10-Q 경영진 설명 (2026-11-16)",
+                  "publisher": "프리덤 홀딩(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/924805/000092480526000063/frhc-20260930.htm",
+                  "date": "2026-11-16",
+                  "quote": "As of September 30, 2026, Freedom Insurance had 518,919 customers and 899,204 active contracts, as compared to 837,275 customers and 1,299,046 active contracts as of March 31, 2026. The decrease was mainly due to the expiration of Motor Third Party Liability insurance contracts.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "what": "Freedom Bank KZ 를 축으로 한 디지털 은행 확장 — 예금·대출 잔고가 커지며 이자수익이 늘고 있다",
+          "kind": "service",
+          "stage": "이익 기여 중",
+          "since": "",
+          "basis": [
+            {
+              "id": "d2b1",
+              "statement": "은행 부문 자산이 3월 말보다 33%, 예금 잔고가 53%, 대출 잔고가 18% 늘었고 회사는 고객 수요와 은행 서비스 성장이 원인이라고 적었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "프리덤 홀딩 10-Q 경영진 설명 (2026-11-16)",
+                  "publisher": "프리덤 홀딩(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/924805/000092480526000063/frhc-20260930.htm",
+                  "date": "2026-11-16",
+                  "quote": "As of September 30, 2026, Banking segment combined assets increased by 33% to $7,114.7 million, trading portfolio increased by 56% to $2,705.4 million, held-to-maturity portfolio increased by 52% to $651.5 million, loan portfolio increased by 18% to $2,423.4 million, deposit portfolio increased by 53% to $3,853.1 million, available-for-sale securities increased by 100% to $6.8 million, in comparison with March 31, 2026. The increase in the deposit, trading, loan and held-to-maturity portfolios reflects continued customer demand, growth in our banking services, and increased investment activity.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d2b2",
+              "statement": "은행 고객 수는 3월 말 5,026,000명에서 9월 말 5,934,000명으로 늘었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "프리덤 홀딩 10-Q 경영진 설명 (2026-11-16)",
+                  "publisher": "프리덤 홀딩(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/924805/000092480526000063/frhc-20260930.htm",
+                  "date": "2026-11-16",
+                  "quote": "Banking | 5,934,000 | 5,026,000 |",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "revenueImpact": [
+            {
+              "id": "d2r1",
+              "statement": "9월 분기 이자수익은 3.239억 달러로 1년 전보다 53% 늘어 전체 매출의 35% 를 차지했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "프리덤 홀딩 10-Q 경영진 설명 (2026-11-16)",
+                  "publisher": "프리덤 홀딩(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/924805/000092480526000063/frhc-20260930.htm",
+                  "date": "2026-11-16",
+                  "quote": "Interest income | $ | 323,948 | 35 | % | $ | 211,662 | 42 | % | $ | 112,286 | 53 | % |",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d2r2",
+              "statement": "고객 대출에서 나온 이자수익이 1년 전보다 33% 늘었는데, 회사는 Freedom Bank KZ 의 평균 대출 잔고 증가를 원인으로 든다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "프리덤 홀딩 10-Q 경영진 설명 (2026-11-16)",
+                  "publisher": "프리덤 홀딩(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/924805/000092480526000063/frhc-20260930.htm",
+                  "date": "2026-11-16",
+                  "quote": "For the three months ended September 30, 2026, interest income on loans to customers increased by $21.8 million, or 33%, compared to the three months ended September 30, 2025 due to the growth of Freedom Bank KZ's average customer loan portfolio relative to the prior year period.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d2r3",
+              "statement": "고객 신용거래(증권을 담보로 빌려주는 대출) 이자수익도 고객 이용이 늘며 39% 증가했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "프리덤 홀딩 10-Q 경영진 설명 (2026-11-16)",
+                  "publisher": "프리덤 홀딩(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/924805/000092480526000063/frhc-20260930.htm",
+                  "date": "2026-11-16",
+                  "quote": "Interest income on margin loans to customers increased by $28.4 million, or 39%, due to an increase in the usage of margin loans for trades by our customers during the three months ended September 30, 2026.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "profitImpact": [
+            {
+              "id": "d2p1",
+              "statement": "은행 부문은 9월 분기에 5,030만 달러 순이익을 냈다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "프리덤 홀딩 10-Q 경영진 설명 (2026-11-16)",
+                  "publisher": "프리덤 홀딩(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/924805/000092480526000063/frhc-20260930.htm",
+                  "date": "2026-11-16",
+                  "quote": "Our Brokerage, Banking, Insurance, and Other segments contributed net income of $115.2 million, net income of $50.3 million, net income of $9.9 million and net loss of $129.4 million, respectively, to our total net income for the three months ended September 30, 2026.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "expectedGrowth": [],
+          "counter": [
+            {
+              "id": "d2c1",
+              "statement": "예금이 늘어난 만큼 고객 예금 이자비용이 158% 늘었고, 평균 지급금리는 12.7% 에서 12.6% 로 거의 그대로여서 비용 증가가 사실상 전부 잔고 증가 때문이다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "프리덤 홀딩 10-Q 경영진 설명 (2026-11-16)",
+                  "publisher": "프리덤 홀딩(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/924805/000092480526000063/frhc-20260930.htm",
+                  "date": "2026-11-16",
+                  "quote": "Interest expense on customer accounts and deposits increased by $67.9 million, or 158%, driven by the growth of the average balance of interest-bearing customer liabilities from 1.4 billion during the three months ended September 30, 2025 to $3.68 billion during the three months ended September 30, 2026, reflecting the continued expansion of our deposit base at Freedom Bank KZ. The average rate paid on these liabilities remained substantially unchanged at 12.6%, compared to 12.7% in the prior year period, and accordingly the increase was almost entirely volume-driven.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d2c2",
+              "statement": "세전이익은 5,020만 달러로 1년 전 5,750만 달러보다 줄었고, 순이익이 29% 늘어난 것은 실효세율이 37.9% 에서 8.3% 로 떨어진 영향이다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "프리덤 홀딩 10-Q 경영진 설명 (2026-11-16)",
+                  "publisher": "프리덤 홀딩(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/924805/000092480526000063/frhc-20260930.htm",
+                  "date": "2026-11-16",
+                  "quote": "We had income before income tax of $50.2 million and $57.5 million for the three months ended September 30, 2026, and September 30, 2025, respectively. Income tax expense for the three months ended September 30, 2026, and September 30, 2025 was $4.2 million and $21.8 million, respectively. During the three months ended September 30, 2026, effective income tax rate decreased to 8.3%, from 37.9%. … As a result of the foregoing factors, for the three months ended September 30, 2026, we had net income of $46.1 million compared to $35.7 million for the three months ended September 30, 2025, an increase of 29%.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d2c3",
+              "statement": "브로커리지 수수료는 한 시장조성 고객에 기대 왔는데, 그 고객에게서 받은 수수료가 9,720만 달러에서 6,850만 달러로 줄며 수수료 수익 내 비중도 74% 에서 46% 로 내려갔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "프리덤 홀딩 10-Q 경영진 설명 (2026-11-16)",
+                  "publisher": "프리덤 홀딩(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/924805/000092480526000063/frhc-20260930.htm",
+                  "date": "2026-11-16",
+                  "quote": "During the three months ended September 30, 2026 and September 30, 2025, we earned fee and commission income from one market maker customer at our subsidiary Freedom Global of $68.5 million and $97.2 million, representing 46% and 74%, respectively, of our total fee and commission income for that period.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d2c4",
+              "statement": "대출이 늘며 대손충당금 전입액이 1,190만 달러에서 2,150만 달러로 늘었고, 회사는 소매·주택담보 대출의 부실 전이가 늘었다고 적었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "프리덤 홀딩 10-Q 경영진 설명 (2026-11-16)",
+                  "publisher": "프리덤 홀딩(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/924805/000092480526000063/frhc-20260930.htm",
+                  "date": "2026-11-16",
+                  "quote": "For the three months ended September 30, 2026, we recognized a provision for expected credit losses of $21.5 million , compared with $11.9 million for the three months ended September 30, 2025. The increase was primarily driven by higher net provisions on retail and mortgage loans reflecting the migration of a greater portion of these loan portfolios to credit- impaired status as the underlying loans progressed through their contractual terms.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "what": "금융 밖 신사업 — Freedom Telecom·Freedom Cloud(Freedom Cloud Holding 인수)·식료품 배송 Arbuz 등 생태계 확장",
+          "kind": "product",
+          "stage": "매출 발생 중",
+          "since": "",
+          "basis": [
+            {
+              "id": "d3b1",
+              "statement": "회사는 카자흐스탄과 UAE 에 통신·클라우드·미디어 자회사를 세웠고, 각각 아직 개발 초기 단계라고 설명한다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "프리덤 홀딩 10-Q 경영진 설명 (2026-11-16)",
+                  "publisher": "프리덤 홀딩(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/924805/000092480526000063/frhc-20260930.htm",
+                  "date": "2026-11-16",
+                  "quote": "In recent years, we have also established subsidiaries in Kazakhstan and UAE with a view to developing a telecommunications business, cloud services and a media business, each of which is in the early stage of development.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d3b2",
+              "statement": "스트리밍 자회사 Freedom Media 는 5,000편이 넘는 영상과 100개 넘는 TV 채널을 제공하며, 2026년 3월 별도 지주회사로 떼어내 독립 사업으로 재편됐다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "프리덤 홀딩 10-Q 경영진 설명 (2026-11-16)",
+                  "publisher": "프리덤 홀딩(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/924805/000092480526000063/frhc-20260930.htm",
+                  "date": "2026-11-16",
+                  "quote": "The platform provides access to a library of more than 5,000 titles, including television series, films and documentaries from major international studios and in-house produced original content, as well as more than 100 television channels and a dedicated children’s section.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "revenueImpact": [
+            {
+              "id": "d3r1",
+              "statement": "9월 분기 상품·서비스 매출이 5,080만 달러로 1년 전 2,000만 달러에서 154% 늘었고, 회사는 Freedom Cloud Holding 인수 뒤 통신 사업 확대와 Arbuz 의 주문 증가를 이유로 든다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "프리덤 홀딩 10-Q 경영진 설명 (2026-11-16)",
+                  "publisher": "프리덤 홀딩(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/924805/000092480526000063/frhc-20260930.htm",
+                  "date": "2026-11-16",
+                  "quote": "For the three months ended September 30, 2026, we had sales of goods and services in the amount of $50.8 million compared to the sales of goods and services of $20.0 million for the three months ended September 30, 2025. The increase was primarily driven by our expansion in the telecommunications sector - an increase of the customer base and projects, especially following the acquisition of Freedom Cloud Holding. There was also an increase from Arbuz, mainly due to the increased customer activity and order volume which is a result of the company's expansion strategy. … Sales of goods and services | 50,786 | 6 | % | 19,998 | 4 | % | 30,788 | 154 | % |",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "profitImpact": [
+            {
+              "id": "d3p1",
+              "statement": "같은 기간 매출원가가 1,510만 달러에서 4,910만 달러로 늘어 상품·서비스 매출 증가분을 거의 그대로 까먹었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "프리덤 홀딩 10-Q 경영진 설명 (2026-11-16)",
+                  "publisher": "프리덤 홀딩(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/924805/000092480526000063/frhc-20260930.htm",
+                  "date": "2026-11-16",
+                  "quote": "We had cost of sales $49.1 million and $15.1 million for the three months ended September 30, 2026, and September 30, 2025, respectively. The increase primarily reflects the growth of sales of goods and services attributable to our expansion in the telecommunications sector following the acquisition of Freedom Cloud Holding and increased customer activity and order volume from Arbuz.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d3p2",
+              "statement": "이 신사업들이 속한 Other 부문은 9월 분기에 1억 2,940만 달러 순손실을 냈다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "프리덤 홀딩 10-Q 경영진 설명 (2026-11-16)",
+                  "publisher": "프리덤 홀딩(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/924805/000092480526000063/frhc-20260930.htm",
+                  "date": "2026-11-16",
+                  "quote": "Our Brokerage, Banking, Insurance, and Other segments contributed net income of $115.2 million, net income of $50.3 million, net income of $9.9 million and net loss of $129.4 million, respectively, to our total net income for the three months ended September 30, 2026.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "expectedGrowth": [],
+          "counter": [
+            {
+              "id": "d3c1",
+              "statement": "회사 스스로 통신 사업의 전략과 예산이 내부·외부 요인에 따라 바뀌고 있어 계획이 크게 수정될 수 있다고 적었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "프리덤 홀딩 10-Q 경영진 설명 (2026-11-16)",
+                  "publisher": "프리덤 홀딩(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/924805/000092480526000063/frhc-20260930.htm",
+                  "date": "2026-11-16",
+                  "quote": "Its strategy and budget are evolving dynamically in response to internal developments and external market factors, which may result in material adjustments to this strategy and our plan to develop this business.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d3c2",
+              "statement": "카자흐스탄 정부와 논의 중인 20억 달러 규모 AI 허브는 구속력 없는 합의 단계이고, 회사는 상당한 자금 조달이 필요하다고 밝혔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "프리덤 홀딩 10-Q 경영진 설명 (2026-11-16)",
+                  "publisher": "프리덤 홀딩(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/924805/000092480526000063/frhc-20260930.htm",
+                  "date": "2026-11-16",
+                  "quote": "In November 2025, the Company entered into a non-binding arrangement with the Kazakhstan Ministry of Artificial Intelligence and Digital Development providing for potential collaboration on the development of a $2 billion Sovereign AI Hub in Kazakhstan. ... The development of this project will require significant financing.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "growthLink": "코드 33 에서 세 분기 연속 오르고 있는 것은 순이익률(1.6% → 4.3% → 5.1%)뿐이고, 매출 증가율(68.6% → 39.8% → 80.7%)과 이익 증가율(105.3% → -15.2% → 30.3%)은 오르내린다. 매출이 다시 가속한 부분은 회사 설명과 들어맞는다 — 9월 분기 순보험수익 148% 증가와 이자수익 53% 증가가 전체 매출 81% 증가를 만들었고, 회사는 각각 연금보험 신규 판매와 고객 대출·신용거래 잔고 증가를 원인으로 적었다. 반면 이익 증가율이 올라온 것은 새 동력이 만든 것이 아니다 — 세전이익은 5,020만 달러로 1년 전 5,750만 달러보다 줄었고, 순이익 29% 증가는 실효세율이 37.9% 에서 8.3% 로 내려간 결과다.",
+      "headline": "연금보험·디지털은행이 매출 81% 를 끌었지만, 이익 증가는 세금 효과",
+      "nVerdict": "충족",
+      "quality": {
+        "newProduct": [
+          {
+            "id": "q1a",
+            "statement": "Freedom Life 의 연금보험 신규 판매가 회사의 전략 과제로 확대되면서 9월 분기 수입보험료가 161% 늘었다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "프리덤 홀딩 10-Q 경영진 설명 (2026-11-16)",
+                "publisher": "프리덤 홀딩(SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/924805/000092480526000063/frhc-20260930.htm",
+                "date": "2026-11-16",
+                "quote": "Written insurance premiums increased by $208.9 million, or 161%, to $338.9 million, primarily due to significant planned growth in the pension annuity portfolio, driven by a higher volume of new policies and related premium inflows, in line with the Company's strategic business development priorities.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "marketShare": [
+          {
+            "id": "q2a",
+            "statement": "회사는 일반보험 자회사 Freedom Insurance 가 카자흐스탄 온라인 보험 1위라고 설명한다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "프리덤 홀딩 10-Q 경영진 설명 (2026-11-16)",
+                "publisher": "프리덤 홀딩(SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/924805/000092480526000063/frhc-20260930.htm",
+                "date": "2026-11-16",
+                "quote": "Freedom Insurance operates in the \"general insurance\" industry and is the leader in online insurance in Kazakhstan offering various general insurance products in property (including automobile), casualty, civil liability, personal insurance and reinsurance.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "q2b",
+            "statement": "S&P 는 2025년 10월 3일 Freedom Life 등급을 올리며 최근 몇 년간의 시장점유율·이익 성장 기록을 이유로 들었다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "프리덤 홀딩 10-Q 경영진 설명 (2026-11-16)",
+                "publisher": "프리덤 홀딩(SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/924805/000092480526000063/frhc-20260930.htm",
+                "date": "2026-11-16",
+                "quote": "On October 3, 2025, S&P raised its long-term issuer credit and financial strength ratings on Freedom Life to 'BB+' from 'BB'. The outlook is stable. The agency also raised its national scale rating to 'kzAA' from 'kzAA-'. Pursuant to S&P, the upgrade reflects Freedom Life's track record of market share and profit growth over recent years.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "marketStructure": [
+          {
+            "id": "q3a",
+            "statement": "브로커·은행업은 나라마다 감독기관 인가가 있어야 해 진입이 제한된다 — 회사는 2025년 12월 UAE, 2026년 8월 튀르키예 브로커 인가를 새로 받았다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "프리덤 홀딩 10-Q 경영진 설명 (2026-11-16)",
+                "publisher": "프리덤 홀딩(SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/924805/000092480526000063/frhc-20260930.htm",
+                "date": "2026-11-16",
+                "quote": "Our UAE subsidiary Freedom Broker Global Markets Ltd. received a brokerage license in the UAE issued by the Abu Dhabi Global Market Financial Services Regulatory Authority in December 2025. In addition, in August 2026, our Turkish subsidiary, Freedom Yatırım Menkul Değerler Anonim Şirketi, obtained a license to provide brokerage services in Türkiye issued by the Capital Markets Board of Türkiye.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "q3b",
+            "statement": "같은 인가 장벽이 회사 자신에게도 걸려 있어, 조지아 은행업 인가는 아직 심사 중이고 9월 말까지 영업을 시작하지 못했다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "프리덤 홀딩 10-Q 경영진 설명 (2026-11-16)",
+                "publisher": "프리덤 홀딩(SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/924805/000092480526000063/frhc-20260930.htm",
+                "date": "2026-11-16",
+                "quote": "FBG Company JSC's application for the required banking license remains pending. Subject to receipt of the banking license and satisfaction of applicable regulatory requirements, FBG Company JSC is expected to operate as Freedom Bank Georgia. As of September 30, 2026, FBG Company JSC had not commenced banking operations.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "salesMargin": [
+          {
+            "id": "q4a",
+            "statement": "회사는 은행 수수료 수익을 일부러 키우지 않고, 로열티 프로그램으로 고객 거래비용을 낮춰 고객 기반과 생태계 참여를 넓히는 쪽을 택한다고 밝혔다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "프리덤 홀딩 10-Q 경영진 설명 (2026-11-16)",
+                "publisher": "프리덤 홀딩(SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/924805/000092480526000063/frhc-20260930.htm",
+                "date": "2026-11-16",
+                "quote": "As part of our strategic approach, we do not prioritize revenue generation from banking service commissions. Instead, the loyalty program is leveraged to effectively reduce transaction costs for customers, supporting customer base expansion and increased engagement across the ecosystem.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "q4b",
+            "statement": "투자 포트폴리오를 이자가 붙는 채권 쪽으로 옮기는 전략 변경으로 트레이딩 증권 이자수익이 106% 늘었다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "프리덤 홀딩 10-Q 경영진 설명 (2026-11-16)",
+                "publisher": "프리덤 홀딩(SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/924805/000092480526000063/frhc-20260930.htm",
+                "date": "2026-11-16",
+                "quote": "Interest income on trading securities increased by $40.0 million, or 106%, during the three months ended September 30, 2026, compared to the three months ended September 30, 2025, due to an increase in the volume of interest-bearing trading securities held during the period. This reflects a strategic shift in our investment portfolio in response to improving market conditions, which impacted our reinvestment decisions.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "costProductivity": [
+          {
+            "id": "q5a",
+            "statement": "회사는 예측 AI 모델이 신용한도 조정·교차판매 순위·사기 결제 선별을 밀리초 안에 처리하고 정부 서비스 연동으로 가입 절차가 며칠에서 몇 분으로 줄어, 고객 획득 비용이 낮아지고 유지율이 올라간다고 설명한다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "프리덤 홀딩 10-Q 경영진 설명 (2026-11-16)",
+                "publisher": "프리덤 홀딩(SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/924805/000092480526000063/frhc-20260930.htm",
+                "date": "2026-11-16",
+                "quote": "Predictive AI models built on this consolidated record set personalized products and services, adjust credit limits, rank cross-selling offers and screen payments for fraud or sanctions within milliseconds, allowing low‑risk traffic to settle automatically while only exceptional cases move to manual review. Integration with government services enriches the dataset with verified third‑party information, so loan and account forms are pre‑filled and collateral ownership confirmed without paper, reducing onboarding from days to minutes. The combined effect - smarter targeting, faster fulfillment and fewer manual touch‑points lowers acquisition cost and raises both customer lifetime value and retention.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "q5b",
+            "statement": "대손 추정을 외부 신용평가 자료 대신 내부 손실 이력으로 바꿨는데, 회사는 외부 자료의 불일치 때문에 차주 행동을 제대로 보기 어려웠다고 적었다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "프리덤 홀딩 10-Q 경영진 설명 (2026-11-16)",
+                "publisher": "프리덤 홀딩(SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/924805/000092480526000063/frhc-20260930.htm",
+                "date": "2026-11-16",
+                "quote": "The transition was driven by the availability of sufficient internal loss experience for core products and observed inconsistencies in external credit bureau data, which limited the Company’s ability to reliably assess borrower behavior. Management believes that the use of internal statistics better reflects the risk characteristics of the Company’s portfolios and enhances the accuracy of CECL estimates.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ]
+      },
+      "narrative": "프리덤 홀딩의 9월 분기 매출은 9.101억 달러로 1년 전보다 81% 늘었고, 증가액의 가장 큰 몫은 보험에서 나왔다. Freedom Life 가 연금보험 신규 판매를 전략 과제로 밀면서 수입보험료가 161%, 순보험수익이 148% 늘었고 전체 매출에서 보험 비중이 20% 에서 28% 로 올라갔다. 두 번째 동력은 디지털 은행이다 — 예금 잔고가 3월 말보다 53%, 은행 부문 자산이 33% 늘면서 이자수익이 53% 증가했고 은행 고객 수는 5,934,000명이 됐다. 세 번째는 금융 밖 신사업으로, Freedom Cloud Holding 인수와 Arbuz 확장 덕에 상품·서비스 매출이 154% 늘었다. 문제는 이익이 따라오지 않았다는 점이다. 연금보험이 커지면서 보험금·급부 비용이 316% 늘어 보험 부문 순이익은 990만 달러에 그쳤고, 신사업이 속한 Other 부문은 1억 2,940만 달러 순손실을 냈다. 회사 전체 세전이익은 5,020만 달러로 1년 전 5,750만 달러보다 오히려 줄었고, 순이익 29% 증가는 실효세율이 37.9% 에서 8.3% 로 떨어진 결과다. 회사는 분기 보고서에 매출·이익 전망(가이던스)을 내놓지 않았고 국내 증권사 추정치도 없어 기대 성장률 칸은 비어 있다. 꺾을 수 있는 것은 셋이다 — 보험대리점 수수료 상한 규제가 이미 신규 계약 물량을 줄였고, 예금 이자비용이 158% 늘었으며, 한 시장조성 고객에게서 받던 브로커리지 수수료는 9,720만 달러에서 6,850만 달러로 줄었다. 여기에 미국 증권거래위원회가 2026년 12월 4일 회사와 CEO 를 사기 혐의로 제소하면서, 고객에게 갚아야 할 미국 주식 가치가 2020년 약 4억 달러에서 거의 40억 달러로 늘었다고 주장했다.",
+      "sourceGap": "최신 분기(2026년 9월) 실적 보도자료와 실적 발표 콜 원고, 국내외 증권사 추정치를 찾지 못해 기대 성장률은 비워 두었다 — 숫자는 10-Q 경영진 설명과 SEC 소송 공표문에서만 가져왔다.",
+      "ticker": "FRHC",
+      "watch": [
+        "연금보험 수입보험료 증가가 이어지면서 보험 부문 순이익도 같이 늘어나는지 — 매출만 늘고 보험금 비용이 더 빨리 늘면 이 동력은 이익으로 연결되지 않는다",
+        "실효세율이 다시 30%대로 돌아갈 때 순이익이 버티는지, 세전이익이 전년 대비 늘어나는지",
+        "Other 부문 순손실이 줄어드는지 — 통신·클라우드·미디어가 매출만 키우는 단계를 벗어나는 신호",
+        "7월에 인수한 튀르키예 Freedom Bank TR 이 은행 부문 매출·이익에 얼마나 더해지는지, 그리고 SEC 소송이 브로커리지 고객 이탈·수수료 수익에 미치는 영향"
+      ],
+      "factcheck": {
+        "verdict": "pass",
+        "removed": [],
+        "reasons": []
+      },
+      "status": "done",
+      "v": 2,
+      "researchedOn": "2026-12-08",
+      "asOf": "2026-11-16",
+      "why": "신규",
+      "docs": [
+        {
+          "label": "실적 보도자료 (2024-02-13)",
+          "url": "https://www.sec.gov/Archives/edgar/data/924805/000092480524000018/ex991frhc-earningspressrel.htm",
+          "filingDate": "2024-02-13"
+        },
+        {
+          "label": "10-Q 경영진 설명 (2026-11-16)",
+          "url": "https://www.sec.gov/Archives/edgar/data/924805/000092480526000063/frhc-20260930.htm",
+          "filingDate": "2026-11-16"
+        }
+      ],
+      "code33": {
+        "rows": [
+          {
+            "periodEnd": "2026-09-30",
+            "revenueYoy": 80.7,
+            "netIncomeYoy": 30.3,
+            "netMargin": 5.1
+          },
+          {
+            "periodEnd": "2026-06-30",
+            "revenueYoy": 39.8,
+            "netIncomeYoy": -15.2,
+            "netMargin": 4.3
+          },
+          {
+            "periodEnd": "2026-03-31",
+            "revenueYoy": 68.6,
+            "netIncomeYoy": 105.3,
+            "netMargin": 1.6
+          }
+        ],
+        "rising": {
+          "revenue": false,
+          "netIncome": false,
+          "netMargin": true
+        },
+        "all": false
+      },
+      "quarters": [
+        {
+          "periodEnd": "2026-09-30",
+          "revenue": 910112000,
+          "netIncome": 46525000,
+          "yoy": {
+            "revenue": 80.7,
+            "profit": null,
+            "netIncome": 30.3,
+            "priorEnd": "2025-09-30"
+          }
+        },
+        {
+          "periodEnd": "2026-06-30",
+          "revenue": 732527000,
+          "netIncome": 31660000,
+          "yoy": {
+            "revenue": 39.8,
+            "profit": null,
+            "netIncome": -15.2,
+            "priorEnd": "2025-06-30"
+          }
+        },
+        {
+          "periodEnd": "2026-03-31",
+          "revenue": 503140000,
+          "netIncome": 7976000,
+          "yoy": {
+            "revenue": 68.6,
+            "profit": null,
+            "netIncome": 105.3,
+            "priorEnd": "2025-03-31"
+          }
+        },
+        {
+          "periodEnd": "2025-12-31",
+          "revenue": 628621000,
+          "netIncome": 76235000,
+          "yoy": {
+            "revenue": -5.4,
+            "profit": null,
+            "netIncome": -2.6,
+            "priorEnd": "2024-12-31"
+          }
+        }
+      ],
+      "consensus": {
+        "saleCy": null,
+        "saleNy": null,
+        "epsCy": null,
+        "epsNy": null
+      }
+    },
+    "WGS": {
+      "drivers": [
+        {
+          "what": "ExomeDx·GenomeDx — 단일 유전자·패널 검사를 엑솜(유전자 영역 전체)·전장 유전체 검사로 바꾸는 주력 제품 전환",
+          "kind": "product",
+          "stage": "이익 기여 중",
+          "since": "",
+          "basis": [
+            {
+              "id": "d1b1",
+              "statement": "3분기 엑솜·유전체 검사 결과는 32,134건으로 전체 검사 결과의 55%를 차지했고, 1년 전에는 25,702건·약 43%였다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "GeneDx 10-Q 경영진 설명 (2026-11-09)",
+                  "publisher": "GeneDx Holdings Corp. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1818331/000162828026072203/wgs-20260930.htm",
+                  "date": "2026-11-09",
+                  "quote": "During the three months ended September 30, 2026, we resulted 32,134 exome and genome tests, which represented 55% of all test results, compared to the three months ended September 30, 2025, in which we resulted 25,702 exome and genome tests, which represented approximately 43% of all test results.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1b2",
+              "statement": "3분기 엑솜·유전체 검사 결과 건수는 1년 전보다 25% 늘었고, 검사 접수(accession) 건수는 28% 늘었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "GeneDx 3분기 실적 보도자료 (2026-11-09)",
+                  "publisher": "GeneDx Holdings Corp. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1818331/000162828026072172/exhibit991-q32026pressrele.htm",
+                  "date": "2026-11-09",
+                  "quote": "Exome and genome test result volume grew to 32,134, an increase of 25% year-over-year, with accession growth of 28% year-over-year.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "revenueImpact": [
+            {
+              "id": "d1r1",
+              "statement": "회사는 3분기 진단 검사 매출이 1.201억 달러로 6% 늘어난 주된 원인을 엑솜·유전체 매출 12% 증가(검사 건수 25% 증가)로 설명했고, 이 증가에는 과거 기간 의무 이행 추정 변경에 따른 670만 달러가 포함됐다고 밝혔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "GeneDx 10-Q 경영진 설명 (2026-11-09)",
+                  "publisher": "GeneDx Holdings Corp. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1818331/000162828026072203/wgs-20260930.htm",
+                  "date": "2026-11-09",
+                  "quote": "Diagnostic test revenue increased by $6.5 million, or 6%, to $120.1 million for the three months ended September 30, 2026, from $113.5 million for the three months ended September 30, 2025. The increase primarily reflected an increase of 12% in whole exome and genome sequencing revenues driven by a 25% increase in test volumes, which also included a $6.7 million increase in revenue from the prior-year quarter resulting from changes in estimates related to performance obligations satisfied in prior periods.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1r2",
+              "statement": "3분기 전체 매출 1.231억 달러 가운데 엑솜·유전체 매출이 1.104억 달러다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "GeneDx 3분기 실적 보도자료 (2026-11-09)",
+                  "publisher": "GeneDx Holdings Corp. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1818331/000162828026072172/exhibit991-q32026pressrele.htm",
+                  "date": "2026-11-09",
+                  "quote": "Reported third quarter 2026 revenue of $123.1 million, including $110.4 million in exome and genome revenue",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "profitImpact": [
+            {
+              "id": "d1p1",
+              "statement": "회사는 3분기 매출총이익이 8,610만 달러로 2% 늘어난 원인을 수익성이 더 높은 엑솜·유전체 쪽으로 검사 구성이 옮겨간 것과 검사 1건당 원가 레버리지로 설명했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "GeneDx 10-Q 경영진 설명 (2026-11-09)",
+                  "publisher": "GeneDx Holdings Corp. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1818331/000162828026072203/wgs-20260930.htm",
+                  "date": "2026-11-09",
+                  "quote": "Gross profit increased by $1.5 million, or 2%, to $86.1 million for the three months ended September 30, 2026, from $84.5 million for the three months ended September 30, 2025, driven by a combination of a shift in test mix to more profitable whole exome and genome tests and continued cost per test leverage.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1p2",
+              "statement": "비GAAP(일회성을 뺀 회사 기준) 매출총이익률은 3분기 72%로 2분기 70%에서 올랐지만 1년 전 74%보다는 낮다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "GeneDx 3분기 실적 보도자료 (2026-11-09)",
+                  "publisher": "GeneDx Holdings Corp. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1818331/000162828026072172/exhibit991-q32026pressrele.htm",
+                  "date": "2026-11-09",
+                  "quote": "Adjusted gross margin of 72% in the third quarter of 2026 is up from 70% in the second quarter of 2026 and compares to 74% in the third quarter of 2025.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "expectedGrowth": [
+            {
+              "id": "d1e1",
+              "statement": "근거 없음(출처에 없는 숫자라 제거됨)",
+              "evidence_level": "no_source",
+              "sources": [
+                {
+                  "title": "GeneDx 3분기 실적 설명자료 (2026-11-09)",
+                  "publisher": "GeneDx Holdings Corp. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1818331/000162828026072172/exhibit992q32026earnings.htm",
+                  "date": "2026-11-09",
+                  "quote": "7 2026 Guidance Update Metric Full Year 2026 Previous Guidance August 3, 2026 Full Year 2026 Updated Guidance November 9, 2026 Fourth Quarter of 2026 Guidance November 9, 2026 Revenue $475 to $490 million $475 to $490 million $135 million Exome and genome volume At least 30% growth At least 28% growth 34,500 tests Exome and genome revenue At least 20% growth At least 17% growth $121 million Adjusted gross margin1 Approximately 70% Approximately 71% At least 71% Adjusted net income1 Positive Approximately $12 million Approximately $12 million 1 Adjusted gross margin and adjusted net income are non-GAAP financial measures.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ],
+              "statementOriginal": "회사 가이던스(회사가 내놓은 전망)는 2026년 전체 매출 4.75~4.90억 달러, 4분기 매출 1.35억 달러, 4분기 엑솜·유전체 검사 34,500건과 매출 1.21억 달러다.",
+              "stripped": true
+            }
+          ],
+          "counter": [
+            {
+              "id": "d1c1",
+              "statement": "회사는 11월 9일 가이던스에서 2026년 엑솜·유전체 건수 성장 기대치를 최소 30%에서 최소 28%로, 매출 성장 기대치를 최소 20%에서 최소 17%로 내렸다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "GeneDx 3분기 실적 설명자료 (2026-11-09)",
+                  "publisher": "GeneDx Holdings Corp. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1818331/000162828026072172/exhibit992q32026earnings.htm",
+                  "date": "2026-11-09",
+                  "quote": "7 2026 Guidance Update Metric Full Year 2026 Previous Guidance August 3, 2026 Full Year 2026 Updated Guidance November 9, 2026 Fourth Quarter of 2026 Guidance November 9, 2026 Revenue $475 to $490 million $475 to $490 million $135 million Exome and genome volume At least 30% growth At least 28% growth 34,500 tests Exome and genome revenue At least 20% growth At least 17% growth $121 million Adjusted gross margin1 Approximately 70% Approximately 71% At least 71% Adjusted net income1 Positive Approximately $12 million Approximately $12 million 1 Adjusted gross margin and adjusted net income are non-GAAP financial measures.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1c2",
+              "statement": "교체 대상인 기존 패널 검사 매출은 3분기 970만 달러로 1년 전 1,460만 달러보다 줄어, 엑솜·유전체 증가분을 깎아먹고 있다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "GeneDx 3분기 실적 보도자료 (2026-11-09)",
+                  "publisher": "GeneDx Holdings Corp. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1818331/000162828026072172/exhibit991-q32026pressrele.htm",
+                  "date": "2026-11-09",
+                  "quote": "Other panels | 9.7 | 11.6 | 10.7 | 13.3 | 14.6 | … | 3Q26 | 2Q26 | 1Q26 | 4Q25 | 3Q25 |",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "what": "엑솜·전장 유전체 검사 보험 보장 확대 — 주 메디케이드 급여 추가와 민간 검사급여 관리사 Carelon의 급여 정책 신설",
+          "kind": "industry",
+          "stage": "매출 발생 중",
+          "since": "2026",
+          "basis": [
+            {
+              "id": "d2b1",
+              "statement": "회사는 전국 최대 검사급여 관리사인 Carelon에서 외래 전장 유전체 검사 급여를 받아 최대 5,600만 명의 가입자에게 길이 열렸고, 이 정책은 2026년 6월 14일 발효됐다고 밝혔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "GeneDx 2분기 실적 보도자료 (2026-08-03)",
+                  "publisher": "GeneDx Holdings Corp. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1818331/000162828026051852/exhibit991-q22026pressrele.htm",
+                  "date": "2026-08-03",
+                  "quote": "Secured outpatient genome sequencing coverage from Carelon, the nation’s largest lab benefit manager, opening access to up to 56 million covered lives. The policy is effective June 14, 2026.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d2b2",
+              "statement": "외래 엑솜·전장 유전체 중 하나 이상을 보장하는 주 메디케이드는 39개로 늘었고, 전장 유전체를 보장하는 주는 아칸소·유타가 더해져 25개가 됐다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "GeneDx 2분기 실적 보도자료 (2026-08-03)",
+                  "publisher": "GeneDx Holdings Corp. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1818331/000162828026051852/exhibit991-q22026pressrele.htm",
+                  "date": "2026-08-03",
+                  "quote": "Expanded the total number of state Medicaid programs covering outpatient exome and/or genome sequencing to 39 following Mississippi Medicaid’s announcement of coverage for both tests effective July 1, 2026.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                },
+                {
+                  "title": "GeneDx 3분기 실적 보도자료 (2026-11-09)",
+                  "publisher": "GeneDx Holdings Corp. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1818331/000162828026072172/exhibit991-q32026pressrele.htm",
+                  "date": "2026-11-09",
+                  "quote": "Expanded the number of state Medicaid programs covering whole genome sequencing to 25 with the addition of Arkansas and Utah Medicaid.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "revenueImpact": [
+            {
+              "id": "d2r1",
+              "statement": "근거 없음(출처에 없는 숫자라 제거됨)",
+              "evidence_level": "no_source",
+              "sources": [
+                {
+                  "title": "GeneDx 3분기 실적 설명자료 (2026-11-09)",
+                  "publisher": "GeneDx Holdings Corp. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1818331/000162828026072172/exhibit992q32026earnings.htm",
+                  "date": "2026-11-09",
+                  "quote": "5 Revenue growth stepped up driven by mix shift and RCM performance $110.4 Q1 2025 Exome and Genome Revenue (in $M) Q2 2025 Q3 2025 Q4 2025 Q1 2026 0 $20 $98.9 Q3 2024 Q4 2024 $60.0 Exome and genome revenue year-over-year: • Q3 2026 up $10M sequentially and 12% YoY • Q3 ARR up 5% sequentially to ~$3,430 • No material changes to underlying average contracted rates this quarter $40 $60 $80 $100 $120 Q2 2026 Q3 2026",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ],
+              "statementOriginal": "회사는 3분기 검사 1건당 평균 보험지급액이 전 분기보다 5% 올라 약 3,430달러이고 엑솜·유전체 매출이 전 분기보다 1,000만 달러 늘었다고 밝혔으며, 이번 분기 계약단가에는 큰 변화가 없었다고 설명했다.",
+              "stripped": true
+            }
+          ],
+          "profitImpact": [
+            {
+              "id": "d2p1",
+              "statement": "비GAAP 순이익은 3분기 860만 달러로 2분기보다 820만 달러 늘었지만 1년 전 1,610만 달러보다는 적다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "GeneDx 3분기 실적 보도자료 (2026-11-09)",
+                  "publisher": "GeneDx Holdings Corp. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1818331/000162828026072172/exhibit991-q32026pressrele.htm",
+                  "date": "2026-11-09",
+                  "quote": "Adjusted net income was $8.6 million, up $8.2 million from the second quarter of 2026 and compared to adjusted net income of $16.1 million in the third quarter of 2025.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "expectedGrowth": [],
+          "counter": [
+            {
+              "id": "d2c1",
+              "statement": "회사가 밝힌 3분기 외래 전장 유전체 수납률은 47%로, 보장 정책이 생긴 것과 실제로 돈을 받는 것 사이에 아직 큰 간격이 있다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "GeneDx 3분기 실적 설명자료 (2026-11-09)",
+                  "publisher": "GeneDx Holdings Corp. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1818331/000162828026072172/exhibit992q32026earnings.htm",
+                  "date": "2026-11-09",
+                  "quote": "19 We are monitoring key metrics that translate to higher blended ARR over time Payer Policy CoverageProduct Mix Commercial Covered Lives Genome Q3 outpatient genome mix 98% 90% 88% 47% Exome Q1 Q3 Q1 Q3 Q3 outpatient genome volume submitted to payers with an active positive coverage policy Collection Rate Q3 collection rate for outpatient genome 1 3 2 39 25 37 State Medicaid Policies Cover outpatient exome and/or genome Cover outpatient exome Cover outpatient genome",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d2c2",
+              "statement": "회사는 보험 보장 확대가 앞으로도 이어질지, 급여 제도 변경이 어떤 영향을 줄지를 실적이 전망과 달라질 수 있는 위험으로 적어 두었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "GeneDx 3분기 실적 보도자료 (2026-11-09) · 미래예측 진술 위험",
+                  "publisher": "GeneDx Holdings Corp. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1818331/000162828026072172/exhibit991-q32026pressrele.htm",
+                  "date": "2026-11-09",
+                  "quote": "(ii) the risk of downturns and a changing regulatory landscape in the highly competitive healthcare industry, (iii) the size and growth of the market in which we operate, (iv) future expansion of insurance coverage for exome and genome testing, and (v) the anticipated impacts of regulatory reimbursement changes",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "what": "주문 창구 확대 — 2026년 하반기 일반 소아과·산전·성인 전문의 진입과 온라인 검사 신청 창구 신설",
+          "kind": "service",
+          "stage": "출시",
+          "since": "2026",
+          "basis": [
+            {
+              "id": "d3b1",
+              "statement": "회사는 성장 단계를 나눈 자료에서 일반 소아과·산전·성인 전문의를 2026년 하반기에 시작하는 확장 시장으로 적었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "GeneDx 3분기 실적 설명자료 (2026-11-09)",
+                  "publisher": "GeneDx Holdings Corp. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1818331/000162828026072172/exhibit992q32026earnings.htm",
+                  "date": "2026-11-09",
+                  "quote": "22 Our stacked, compounding growth strategy unlocks new opportunities Foundational Markets (Launched) Expansion Markets (Ramping) Future Markets (Developing) • Geneticists (since inception) • Pediatric Specialists (since 2023) • General Pediatricians (H2 2026) • NICU (since 2024) • Prenatal (H2 2026) • Adult Specialists (H2 2026) • International (since 2025) • gNBS • New Channels • BioPharma & Data Three layers, multiple building blocks to sustained high growth with disciplined expansion plan",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d3b2",
+              "statement": "3분기에는 발달지연·지적장애·뇌전증 소아 환자 가족이 병원에 직접 가지 않고 온라인으로 검사를 신청할 수 있는 창구를 새로 열었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "GeneDx 3분기 실적 보도자료 (2026-11-09)",
+                  "publisher": "GeneDx Holdings Corp. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1818331/000162828026072172/exhibit991-q32026pressrele.htm",
+                  "date": "2026-11-09",
+                  "quote": "Launched a new online offering designed to expand accessibility of exome testing for pediatric patients with global developmental delay (GDD), intellectual disability (ID) or epilepsy by enabling families to initiate genetic testing online and connect with licensed healthcare providers who can review medical information, order testing, and deliver results without requiring traditional in-person visits.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "revenueImpact": [
+            {
+              "id": "d3r1",
+              "statement": "회사는 일반 소아과 쪽 대상 환자를 연간 60만 명(소아과 의사 2만 5천 명이 진단하는 발달지연·지적장애 환자)으로 보고 전담 영업 인력 약 50명을 붙였다고 밝혔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "GeneDx 3분기 실적 설명자료 (2026-11-09)",
+                  "publisher": "GeneDx Holdings Corp. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1818331/000162828026072172/exhibit992q32026earnings.htm",
+                  "date": "2026-11-09",
+                  "quote": "27 Pediatricians are becoming the new front line of genomic medicine Massive market: 600K patients diagnosed with DD/ID by 25K pediatricians annually First mover to an untapped market with the #1 genetic test in hand Trusted partner & clear leader: Leading product, wraparound services, expert endorsements, and health system relationships Customer experience: Pediatricians can integrate genomics into routine care with easy ordering Expansive reach: Dedicated team of ~50 sales reps expected to drive impact by the end of 2026 and into 2027 1. GeneDx Internal Data, data on file 2026 2. Claims data provided by Definitive Healthcare Expansion Market",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "profitImpact": [
+            {
+              "id": "d3p1",
+              "statement": "비용이 먼저 나가고 있다 — 1~9월 판매·관리비(SG&A)는 2.298억 달러로 39% 늘었고, 회사는 영업 조직 확대에 따른 인건비 3,370만 달러를 가장 큰 원인으로 꼽았다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "GeneDx 10-Q 경영진 설명 (2026-11-09)",
+                  "publisher": "GeneDx Holdings Corp. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1818331/000162828026072203/wgs-20260930.htm",
+                  "date": "2026-11-09",
+                  "quote": "Selling, general and administrative expense increased by $64.5 million, or 39%, to $229.8 million for the nine months ended September 30, 2026, from $165.3 million for the nine months ended September 30, 2025. The increase was primarily attributable to our investment to support growth in our commercial team with higher compensation-related costs of $33.7 million, higher marketing expenditures and continued investment in new customer experience capabilities.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "expectedGrowth": [
+            {
+              "id": "d3e1",
+              "statement": "회사는 전담 영업 인력 약 50명이 2026년 말과 2027년에 효과를 낼 것으로 본다고 밝혔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "GeneDx 3분기 실적 설명자료 (2026-11-09)",
+                  "publisher": "GeneDx Holdings Corp. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1818331/000162828026072172/exhibit992q32026earnings.htm",
+                  "date": "2026-11-09",
+                  "quote": "Expansive reach: Dedicated team of ~50 sales reps expected to drive impact by the end of 2026 and into 2027",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "counter": [
+            {
+              "id": "d3c1",
+              "statement": "새 채널의 매출 기여를 따로 보여 주는 숫자는 공시에 없고, 회사는 경쟁이 심한 업계 환경과 규제 변화를 위험으로 적었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "GeneDx 3분기 실적 보도자료 (2026-11-09) · 미래예측 진술 위험",
+                  "publisher": "GeneDx Holdings Corp. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1818331/000162828026072172/exhibit991-q32026pressrele.htm",
+                  "date": "2026-11-09",
+                  "quote": "(ii) the risk of downturns and a changing regulatory landscape in the highly competitive healthcare industry, (iii) the size and growth of the market in which we operate, (iv) future expansion of insurance coverage for exome and genome testing, and (v) the anticipated impacts of regulatory reimbursement changes",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "counter": "[{\"id\":\"c1\",\"statement\":\"회사는 11월 9일 2026년 엑솜·유전체 건수 성장 기대치를 최소 30%에서 28%로, 매출 성장 기대치를 최소 20%에서 17%로 내렸다.\",\"evidence_level\":\"sourced\",\"sources\":[{\"title\":\"GeneDx 3분기 실적 설명자료 (2026-11-09)\",\"publisher\":\"GeneDx Holdings Corp. (SEC 공시)\",\"url\":\"https://www.sec.gov/Archives/edgar/data/1818331/000162828026072172/exhibit992q32026earnings.htm\",\"date\":\"2026-11-09\",\"quote\":\"7 2026 Guidance Update Metric Full Year 2026 Previous Guidance August 3, 2026 Full Year 2026 Updated Guidance November 9, 2026 Fourth Quarter of 2026 Guidance November 9, 2026 Revenue $475 to $490 million $475 to $490 million $135 million Exome and genome volume At least 30% growth At least 28% growth 34,500 tests Exome and genome revenue At least 20% growth At least 17% growth $121 million Adjusted gross margin1 Approximately 70% Approximately 71% At least 71% Adjusted net income1 Positive Approximately $12 million Approximately $12 million 1 Adjusted gross margin and adjusted net income are non-GAAP financial measures.\"}]},{\"id\":\"c2\",\"statement\":\"회계 기준(GAAP)으로는 3분기 순손실 1,230만 달러이고, 1~9월 영업활동에서 현금 7,200만 달러가 빠져나갔다.\",\"evidence_level\":\"sourced\",\"sources\":[{\"title\":\"GeneDx 3분기 실적 보도자료 (2026-11-09)\",\"publisher\":\"GeneDx Holdings Corp. (SEC 공시)\",\"url\":\"https://www.sec.gov/Archives/edgar/data/1818331/000162828026072172/exhibit991-q32026pressrele.htm\",\"date\":\"2026-11-09\",\"quote\":\"GAAP net loss was $12.3 million.\"},{\"title\":\"GeneDx 10-Q 경영진 설명 (2026-11-09)\",\"publisher\":\"GeneDx Holdings Corp. (SEC 공시)\",\"url\":\"https://www.sec.gov/Archives/edgar/data/1818331/000162828026072203/wgs-20260930.htm\",\"date\":\"2026-11-09\",\"quote\":\"Net cash used in operating activities during the nine months ended September 30, 2026 was $72.0 million, driven by a net loss of $93.4 million, net adjustments of $81.7 million and a change in operating assets and liabilities of $60.4 million.\"}]},{\"id\":\"c3\",\"statement\":\"보장 정책이 늘어도 3분기 외래 전장 유전체 수납률은 47%여서, 보험 확대가 매출로 바뀌는 속도가 기대보다 느릴 수 있다.\",\"evidence_level\":\"sourced\",\"sources\":[{\"title\":\"GeneDx 3분기 실적 설명자료 (2026-11-09)\",\"publisher\":\"GeneDx Holdings Corp. (SEC 공시)\",\"url\":\"https://www.sec.gov/Archives/edgar/data/1818331/000162828026072172/exhibit992q32026earnings.htm\",\"date\":\"2026-11-09\",\"quote\":\"19 We are monitoring key metrics that translate to higher blended ARR over time Payer Policy CoverageProduct Mix Commercial Covered Lives Genome Q3 outpatient genome mix 98% 90% 88% 47% Exome Q1 Q3 Q1 Q3 Q3 outpatient genome volume submitted to payers with an active positive coverage policy Collection Rate Q3 collection rate for outpatient genome 1 3 2 39 25 37 State Medicaid Policies Cover outpatient exome and/or genome Cover outpatient exome Cover outpatient genome\"}]},{\"id\":\"c4\",\"statement\":\"실적 발표 9일 뒤 최고경영자 교체가 발표돼, 지금의 가이던스와 우선순위가 새 경영진 아래에서 바뀔 수 있다.\",\"evidence_level\":\"sourced\",\"sources\":[{\"title\":\"GeneDx Announces Leadership Transition\",\"publisher\":\"GeneDx Holdings Corp. (보도자료)\",\"url\":\"https://stockanalysis.com/news/pr/294297-genedx-announces-leadership-transition/\",\"date\":\"2026-11-18\",\"quote\":\"Everett Cunningham, veteran diagnostics and commercial leader, appointed Chief Executive Officer to lead next phase of growth.\"}]}]",
+      "expectedGrowth": "[{\"id\":\"g1\",\"statement\":\"회사 가이던스(2026년 11월 9일 기준)는 2026년 매출 4.75~4.90억 달러, 4분기 매출 1.35억 달러, 4분기 엑솜·유전체 34,500건·매출 1.21억 달러, 비GAAP 매출총이익률 최소 71%, 비GAAP 순이익 약 1,200만 달러다.\",\"evidence_level\":\"sourced\",\"sources\":[{\"title\":\"GeneDx 3분기 실적 설명자료 (2026-11-09)\",\"publisher\":\"GeneDx Holdings Corp. (SEC 공시)\",\"url\":\"https://www.sec.gov/Archives/edgar/data/1818331/000162828026072172/exhibit992q32026earnings.htm\",\"date\":\"2026-11-09\",\"quote\":\"7 2026 Guidance Update Metric Full Year 2026 Previous Guidance August 3, 2026 Full Year 2026 Updated Guidance November 9, 2026 Fourth Quarter of 2026 Guidance November 9, 2026 Revenue $475 to $490 million $475 to $490 million $135 million Exome and genome volume At least 30% growth At least 28% growth 34,500 tests Exome and genome revenue At least 20% growth At least 17% growth $121 million Adjusted gross margin1 Approximately 70% Approximately 71% At least 71% Adjusted net income1 Positive Approximately $12 million Approximately $12 million 1 Adjusted gross margin and adjusted net income are non-GAAP financial measures.\"}]},{\"id\":\"g2\",\"statement\":\"키움증권(2026년 2월 27일 리포트)은 보험 적용 지역 확대가 검사 건수를, 보험 지급률 상승과 매출 구성 개선이 단가를 올린다고 봤다.\",\"evidence_level\":\"sourced\",\"sources\":[{\"title\":\"[진DX 홀딩스 (NAS:WGS)] 대 AI 시대, 유전자를 읽어라 (리포트 요약)\",\"publisher\":\"키움증권 신민수\",\"url\":\"https://rreport.einfomax.co.kr/report/eqqgezeeieeimxmgcgxegcl.pdf\",\"date\":\"2026-02-27\",\"quote\":\"- 보험 지역 확장에 따른 Q 증가, 보험 지급률 상승 및 매출 믹스 개선으로 P 상승\"}]}]",
+      "growthLink": "코드 33은 최근 3분기 매출 증가율이 17.4% → 11.4% → 5.4%로 둔화되고, 순이익률은 -61.9% → -15.5% → -10%로 개선되는 엇갈린 모습이다. 매출 증가율 둔화의 원인은 회사가 직접 적었다 — 엑솜·유전체 매출은 12% 늘었지만 중단한 유전성 암 검사의 전년 매출이 사라지고 기존 패널 검사 매출이 줄어 전사 증가율을 깎았다. 이익률 개선은 1분기에 있었던 Fabric Genomics 관련 손상차손이 빠진 기저 효과가 크고, 그 위에 회사가 밝힌 '수익성이 더 높은 엑솜·유전체로의 구성 변화와 검사 1건당 원가 레버리지'가 더해진 것이다.",
+      "headline": "엑솜·유전체 전환과 보험 보장 확대가 마진을 올리는 중, 전사 매출 증가율은 둔화",
+      "nVerdict": "충족",
+      "narrative": "새로운 것은 검사 상품의 교체다 — 단일 유전자·패널 검사에서 엑솜(유전자 영역 전체)·전장 유전체 검사로 주력이 옮겨가면서 3분기 엑솜·유전체 결과가 32,134건, 전체 검사 결과의 55%를 차지했고 1년 전에는 43%였다. 매출에서는 엑솜·유전체가 1.104억 달러로 전체 1.231억 달러의 대부분을 만들었고, 회사는 진단 검사 매출이 1.201억 달러로 6% 늘어난 주된 원인을 이 부문 12% 증가(검사 건수 25% 증가)로 설명했다. 이익에서는 효과가 더 분명하다 — 회사는 매출총이익 8,610만 달러 증가의 원인으로 수익성이 더 높은 엑솜·유전체 쪽 구성 변화와 검사 1건당 원가 레버리지를 꼽았고, 비GAAP 매출총이익률은 2분기 70%에서 3분기 72%로 올랐다. 두 번째 동력은 보험이다 — Carelon 급여 정책이 2026년 6월 14일 발효되며 최대 5,600만 명에게 길이 열렸고, 외래 엑솜·전장 유전체를 보장하는 주 메디케이드는 39개로 늘었다. 그 결과 검사 1건당 평균 보험지급액이 전 분기보다 5% 올라 약 3,430달러가 됐고, 비GAAP 순이익은 860만 달러로 2분기보다 820만 달러 늘었다. 세 번째는 아직 비용만 보이는 단계다 — 일반 소아과·산전·성인 전문의 채널을 2026년 하반기에 열며 전담 영업 인력 약 50명을 붙였고, 1~9월 판매·관리비는 2.298억 달러로 39% 늘었다(영업 조직 인건비 3,370만 달러가 주원인). 꺾을 수 있는 것은 세 가지다 — 같은 날 엑솜·유전체 건수 성장 기대치가 최소 30%에서 28%로, 매출 성장 기대치가 20%에서 17%로 내려갔고, 회계 기준으로는 3분기 순손실 1,230만 달러에 1~9월 영업활동 현금 7,200만 달러 유출이며, 보장 정책이 늘어도 3분기 외래 전장 유전체 수납률은 47%다. 여기에 11월 18일 최고경영자 교체가 발표돼 지금의 우선순위가 그대로 갈지도 확인해야 한다.",
+      "quality": {
+        "newProduct": [
+          {
+            "id": "q1a",
+            "statement": "엑솜·유전체 검사가 3분기 전체 검사 결과의 55%를 차지해 1년 전 43%에서 과반을 넘었다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "GeneDx 10-Q 경영진 설명 (2026-11-09)",
+                "publisher": "GeneDx Holdings Corp. (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1818331/000162828026072203/wgs-20260930.htm",
+                "date": "2026-11-09",
+                "quote": "During the three months ended September 30, 2026, we resulted 32,134 exome and genome tests, which represented 55% of all test results, compared to the three months ended September 30, 2025, in which we resulted 25,702 exome and genome tests, which represented approximately 43% of all test results.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "q1b",
+            "statement": "3분기에는 긴 조각을 읽는 방식(long-read)의 전장 유전체 검사를 상품에 더한다고 발표했다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "GeneDx 3분기 실적 보도자료 (2026-11-09)",
+                "publisher": "GeneDx Holdings Corp. (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1818331/000162828026072172/exhibit991-q32026pressrele.htm",
+                "date": "2026-11-09",
+                "quote": "Announced genome testing portfolio enhancement with long-read whole genome sequencing, reflecting GeneDx's continued focus on genome innovation to expand diagnostic capabilities and deliver more answers to more patients.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "marketShare": [
+          {
+            "id": "q2a",
+            "statement": "회사 자료 기준으로 유전 전문의 시장 점유율이 80%이고, 소아 신경과 의사의 30% 이상이 이 회사에 검사를 주문한다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "GeneDx 3분기 실적 설명자료 (2026-11-09)",
+                "publisher": "GeneDx Holdings Corp. (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1818331/000162828026072172/exhibit992q32026earnings.htm",
+                "date": "2026-11-09",
+                "quote": "25 Geneticists remain key customers and prefer GeneDx Geneticist recommendations reinforce our leadership in new markets Leading position: 80% market share driven by superior accuracy, broad access, and cutting-edge discovery Continued growth: Largest contributor to revenue today with room to grow via ongoing panel conversion Loyal advocates: As we continue to expand, these ~2,000 geneticists are key influencers for other clinicians 1. GeneDx Internal Data, data on file 2026 2. Claims data provided by Definitive Healthcare Foundational Market … 26 Pediatric specialists continue to drive high growth Significant share: Over 30% of pediatric neurologists now order from us with continued growth ahead Strong awareness: Greatest brand recognition of any genetics lab - over 80% of pediatric specialists know GeneDx",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "q2b",
+            "statement": "회사 자료 기준으로 상위 50개 신생아 중환자실 중 42곳이 2025년에 급속 검사를 주문했다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "GeneDx 3분기 실적 설명자료 (2026-11-09) · 신생아 중환자실",
+                "publisher": "GeneDx Holdings Corp. (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1818331/000162828026072172/exhibit992q32026earnings.htm",
+                "date": "2026-11-09",
+                "quote": "Deep relationships: 42 of the top 50 NICUs ordered rapid testing from us in 2025, positioning us to scale Fastest TAT: Leading rapid and ultrarapid genome tests deliver precise answers in as soon as 48 hours",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "marketStructure": [
+          {
+            "id": "q3a",
+            "statement": "회사는 자사 검사가 유전 전문의 80%의 선호를 받고 미국 FDA 혁신 의료기기 지정을 받은 1위 유전 검사라고 설명한다(회사 자체 자료 기준).",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "GeneDx 3분기 실적 설명자료 (2026-11-09) · 시장 지위",
+                "publisher": "GeneDx Holdings Corp. (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1818331/000162828026072172/exhibit992q32026earnings.htm",
+                "date": "2026-11-09",
+                "quote": "10 GeneDx is the global leader in rare disease diagnosis The largest and most diverse rare disease dataset to deliver highest accuracy Diagnosing more rare disease patients than anyone else and delivering 500+ new gene-disease discoveries over 25 years Preferred by 80% of geneticists and granted FDA Breakthrough Device designation The #1 genetic test Experience & TechnologyGeneDx InfinityTM 1. GeneDx Internal Data, data on file 2026 2. Claims data provided by Definitive Healthcare",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "q3b",
+            "statement": "다만 회사는 경쟁이 심하고 규제 환경이 바뀌는 업계라는 점을 스스로 위험으로 적어 두었다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "GeneDx 3분기 실적 보도자료 (2026-11-09) · 미래예측 진술 위험",
+                "publisher": "GeneDx Holdings Corp. (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1818331/000162828026072172/exhibit991-q32026pressrele.htm",
+                "date": "2026-11-09",
+                "quote": "(ii) the risk of downturns and a changing regulatory landscape in the highly competitive healthcare industry, (iii) the size and growth of the market in which we operate, (iv) future expansion of insurance coverage for exome and genome testing, and (v) the anticipated impacts of regulatory reimbursement changes",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "salesMargin": [
+          {
+            "id": "q4a",
+            "statement": "회사는 검사 1건당 평균 보험지급액을 끌어올릴 수단으로 상품 구성 관리, 보험 보장 확대, 기술 투자, 보험사별 업무 절차 네 가지를 꼽았다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "GeneDx 3분기 실적 설명자료 (2026-11-09) · 지급액 개선 수단",
+                "publisher": "GeneDx Holdings Corp. (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1818331/000162828026072172/exhibit992q32026earnings.htm",
+                "date": "2026-11-09",
+                "quote": "18 Focused on four operational levers to improve blended average reimbursement rates Manage Mix Expand Payer Coverage Invest In Technology Implement Payer-Specific Workflows1 3 2 4",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "q4b",
+            "statement": "그 결과 3분기 평균 보험지급액은 전 분기보다 5% 올라 약 3,430달러가 됐고, 계약단가 자체에는 큰 변화가 없었다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "GeneDx 3분기 실적 설명자료 (2026-11-09) · 엑솜·유전체 매출",
+                "publisher": "GeneDx Holdings Corp. (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1818331/000162828026072172/exhibit992q32026earnings.htm",
+                "date": "2026-11-09",
+                "quote": "Exome and genome revenue year-over-year: • Q3 2026 up $10M sequentially and 12% YoY • Q3 ARR up 5% sequentially to ~$3,430 • No material changes to underlying average contracted rates this quarter",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "costProductivity": [
+          {
+            "id": "q5a",
+            "statement": "근거 없음(출처에 없는 숫자라 제거됨)",
+            "evidence_level": "no_source",
+            "sources": [
+              {
+                "title": "GeneDx 10-Q 경영진 설명 (2026-11-09)",
+                "publisher": "GeneDx Holdings Corp. (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1818331/000162828026072203/wgs-20260930.htm",
+                "date": "2026-11-09",
+                "quote": "However, we expect the cost per test to decrease over the long term due to the efficiencies we may gain from improved utilization of our laboratory capacity, automation, and other value engineering initiatives. These expected reductions may be offset by new tests which often have a higher cost per test during the introductory phases before we can gain efficiencies.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ],
+            "statementOriginal": "회사는 실험실 가동률 개선·자동화·가치공학으로 검사 1건당 원가가 장기적으로 내려갈 것으로 보지만, 새 검사는 초기에 원가가 더 높다고 함께 적었다.",
+            "stripped": true
+          },
+          {
+            "id": "q5b",
+            "statement": "전략 항목에도 자동화·영업 규율·고정비 레버리지로 수익성 있게 규모를 키운다는 내용과, 보험 승인·청구·이의신청을 다듬어 보장을 실제 매출로 바꾼다는 내용이 들어 있다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "GeneDx 3분기 실적 설명자료 (2026-11-09) · 전략",
+                "publisher": "GeneDx Holdings Corp. (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1818331/000162828026072172/exhibit992q32026earnings.htm",
+                "date": "2026-11-09",
+                "quote": "Scale profitably through automation, commercial discipline, and operating leverage6 Convert access into realized revenue through payer, authorization, claims, and appeals excellence5",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ]
+      },
+      "sourceGap": "3분기 실적 발표 콜 원고 원문은 열지 못했고, 키움증권 리포트 PDF는 변환 도구가 없어 본문을 인용하지 못해 요약만 썼다.",
+      "ticker": "WGS",
+      "watch": [
+        "4분기 엑솜·유전체 검사가 가이던스 34,500건과 매출 1.21억 달러를 채우는지 — 하향된 기대치마저 못 맞추면 전환 속도가 꺾이는 신호다",
+        "검사 1건당 평균 보험지급액이 약 3,430달러에서 더 오르는지, 외래 전장 유전체 수납률 47%가 올라오는지",
+        "비GAAP 매출총이익률이 4분기 최소 71%와 비GAAP 순이익 약 1,200만 달러를 지키는지, GAAP 순손실과 영업활동 현금 유출이 줄어드는지",
+        "2026년 하반기에 연 일반 소아과·산전·성인 전문의 채널의 매출 기여를 회사가 숫자로 따로 밝히는지, 판매·관리비 증가 속도가 매출 증가 속도 아래로 내려오는지",
+        "새 최고경영자 부임 뒤 2027년 가이던스와 우선순위가 지금과 같은지"
+      ],
+      "factcheck": {
+        "verdict": "partial",
+        "removed": [
+          "d2e1"
+        ],
+        "reasons": [
+          "d2e1: 2026년 연간 비GAAP 매출총이익률 가이던스는 약 70%인데, statement에서 71%로 기술함. Quote에서 '2026년 전체 가이던스 Approximately 70%'이고 '4분기 가이던스 At least 71%'로 구분되어 있음."
+        ],
+        "narrativeFixed": true
+      },
+      "narrativeOriginal": "새로운 것은 검사 상품의 교체다 — 단일 유전자·패널 검사에서 엑솜(유전자 영역 전체)·전장 유전체 검사로 주력이 옮겨가면서 3분기 엑솜·유전체 결과가 32,134건, 전체 검사 결과의 55%를 차지했고 1년 전에는 43%였다. 매출에서는 엑솜·유전체가 1.104억 달러로 전체 1.231억 달러의 대부분을 만들었고, 회사는 진단 검사 매출이 1.201억 달러로 6% 늘어난 주된 원인을 이 부문 12% 증가(검사 건수 25% 증가)로 설명했다. 이익에서는 효과가 더 분명하다 — 회사는 매출총이익 8,610만 달러 증가의 원인으로 수익성이 더 높은 엑솜·유전체 쪽 구성 변화와 검사 1건당 원가 레버리지를 꼽았고, 비GAAP 매출총이익률은 2분기 70%에서 3분기 72%로 올랐다. 두 번째 동력은 보험이다 — Carelon 급여 정책이 2026년 6월 14일 발효되며 최대 5,600만 명에게 길이 열렸고, 외래 엑솜·전장 유전체를 보장하는 주 메디케이드는 39개로 늘었다. 그 결과 검사 1건당 평균 보험지급액이 전 분기보다 5% 올라 약 3,430달러가 됐고, 비GAAP 순이익은 860만 달러로 2분기보다 820만 달러 늘었다. 세 번째는 아직 비용만 보이는 단계다 — 일반 소아과·산전·성인 전문의 채널을 2026년 하반기에 열며 전담 영업 인력 약 50명을 붙였고, 1~9월 판매·관리비는 2.298억 달러로 39% 늘었다(영업 조직 인건비 3,370만 달러가 주원인). 기대치는 회사 가이던스(회사가 내놓은 전망)로 2026년 매출 4.75~4.90억 달러, 비GAAP 매출총이익률 최소 71%, 비GAAP 순이익 약 1,200만 달러다. 꺾을 수 있는 것은 세 가지다 — 같은 날 엑솜·유전체 건수 성장 기대치가 최소 30%에서 28%로, 매출 성장 기대치가 20%에서 17%로 내려갔고, 회계 기준으로는 3분기 순손실 1,230만 달러에 1~9월 영업활동 현금 7,200만 달러 유출이며, 보장 정책이 늘어도 3분기 외래 전장 유전체 수납률은 47%다. 여기에 11월 18일 최고경영자 교체가 발표돼 지금의 우선순위가 그대로 갈지도 확인해야 한다.",
+      "status": "done",
+      "v": 2,
+      "researchedOn": "2026-12-08",
+      "asOf": "2026-11-09",
+      "why": "신규",
+      "docs": [
+        {
+          "label": "실적 보도자료 (2026-11-09)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1818331/000162828026072172/exhibit991-q32026pressrele.htm",
+          "filingDate": "2026-11-09"
+        },
+        {
+          "label": "실적 보도자료 (2026-11-09)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1818331/000162828026072172/exhibit992q32026earnings.htm",
+          "filingDate": "2026-11-09"
+        },
+        {
+          "label": "실적 보도자료 (2026-08-03)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1818331/000162828026051852/exhibit991-q22026pressrele.htm",
+          "filingDate": "2026-08-03"
+        },
+        {
+          "label": "10-Q 경영진 설명 (2026-11-09)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1818331/000162828026072203/wgs-20260930.htm",
+          "filingDate": "2026-11-09"
+        }
+      ],
+      "code33": {
+        "rows": [
+          {
+            "periodEnd": "2026-09-30",
+            "revenueYoy": 5.4,
+            "netIncomeYoy": -61.5,
+            "netMargin": -10
+          },
+          {
+            "periodEnd": "2026-06-30",
+            "revenueYoy": 11.4,
+            "netIncomeYoy": -264.1,
+            "netMargin": -15.5
+          },
+          {
+            "periodEnd": "2026-03-31",
+            "revenueYoy": 17.4,
+            "netIncomeYoy": -869.8,
+            "netMargin": -61.9
+          }
+        ],
+        "rising": {
+          "revenue": false,
+          "netIncome": true,
+          "netMargin": true
+        },
+        "all": false
+      },
+      "quarters": [
+        {
+          "periodEnd": "2026-09-30",
+          "revenue": 123101000,
+          "netIncome": -12327000,
+          "yoy": {
+            "revenue": 5.4,
+            "profit": -220.8,
+            "netIncome": -61.5,
+            "priorEnd": "2025-09-30"
+          }
+        },
+        {
+          "periodEnd": "2026-06-30",
+          "revenue": 114440000,
+          "netIncome": -17740000,
+          "yoy": {
+            "revenue": 11.4,
+            "profit": -294.8,
+            "netIncome": -264.1,
+            "priorEnd": "2025-06-30"
+          }
+        },
+        {
+          "periodEnd": "2026-03-31",
+          "revenue": 102254000,
+          "netIncome": -63316000,
+          "yoy": {
+            "revenue": 17.4,
+            "profit": -1162.8,
+            "netIncome": -869.8,
+            "priorEnd": "2025-03-31"
+          }
+        },
+        {
+          "periodEnd": "2025-12-31",
+          "revenue": 120989000,
+          "netIncome": -17645000,
+          "yoy": {
+            "revenue": 26.5,
+            "profit": -261.7,
+            "netIncome": -425.3,
+            "priorEnd": "2024-12-31"
+          }
+        }
+      ],
+      "consensus": {
+        "saleCy": 11.4,
+        "saleNy": 19.61,
+        "epsCy": -70.24,
+        "epsNy": 212.34
+      }
+    },
+    "IDT": {
+      "ticker": "IDT",
+      "headline": "소매점 결제·디지털 송금·통신 AI 세 신사업이 이익 성장을 끌고 있다",
+      "nVerdict": "충족",
+      "drivers": [
+        {
+          "what": "NRS(National Retail Solutions) — 동네 소매점 POS 망에 결제 처리(NRS Pay)·광고·배달앱 연동을 얹어 점포당 매출을 키우는 플랫폼",
+          "kind": "product",
+          "stage": "이익 기여 중",
+          "since": "2026",
+          "basis": [
+            {
+              "id": "nrs-b1",
+              "statement": "회사는 2026 회계연도 4분기에 Uber Eats 연동을 새로 붙였고, 그 앞에 Grubhub·DoorDash 제휴를 맺었다고 밝혔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "IDT 2026 회계연도 4분기·연간 실적 보도자료 (2026-09-28)",
+                  "publisher": "IDT Corporation (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1005731/000143774926031364/ex_950508.htm",
+                  "date": "2026-09-28",
+                  "quote": "At NRS, we continue to develop and deploy new, high-value functionalities for our retailers, such as our recent Uber Eats integration following the Grubhub and DoorDash partnerships we announced last year. … NRS recently launched a partnership with Uber Eats following successful integrations with DoorDash and Grubhub. Collectively, these and other, smaller, online ordering and delivery partnerships enable NRS retailers to better meet and serve their customers wherever they are while leveraging the scale of the NRS network to further differentiate NRS' offerings.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "nrs-b2",
+              "statement": "같은 분기에 광고·데이터 매출이 인수 효과에 힘입어 성장으로 돌아섰고, 회사는 이런 변화들이 NRS 조정 EBITDA(일회성을 뺀 회사 기준 영업이익)를 1년 전보다 47% 늘리는 데 기여했다고 설명했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "IDT 2026 회계연도 4분기·연간 실적 보도자료 (2026-09-28)",
+                  "publisher": "IDT Corporation (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1005731/000143774926031364/ex_950508.htm",
+                  "date": "2026-09-28",
+                  "quote": "Also in the fourth quarter, Advertising and Data revenue returned to growth, bolstered by our recent acquisition. Taken together, these developments helped drive a 47% year-over-year increase in NRS' fourth quarter Adjusted EBITDA.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "revenueImpact": [
+            {
+              "id": "nrs-r1",
+              "statement": "NRS 매출은 2026 회계연도 4분기에 1년 전보다 31% 늘어 4,500만 달러, 연간으로는 24% 늘어 1억 5,940만 달러였다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "IDT 2026 회계연도 4분기·연간 실적 보도자료 (2026-09-28)",
+                  "publisher": "IDT Corporation (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1005731/000143774926031364/ex_950508.htm",
+                  "date": "2026-09-28",
+                  "quote": "Revenue: +31% to $45.0 million; … Revenue: +24% to $159.4 million;",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "nrs-r2",
+              "statement": "2027 회계연도 1분기에는 점포당 월평균 매출총이익이 15% 늘어 387달러가 됐고, 회사는 결제 처리와 광고 매출 성장이 주된 이유라고 밝혔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "IDT 2027 회계연도 1분기 실적 보도자료 (2026-12-03)",
+                  "publisher": "IDT Corporation (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1005731/000143774926038838/ex_998326.htm",
+                  "date": "2026-12-03",
+                  "quote": "The expansion in average revenue per retailer location, driven by the strong growth in both payment processing and advertising revenue, was the primary reason for the 15% increase in average monthly gross profit per location, to $387.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "nrs-r3",
+              "statement": "10-K 경영진 설명은 매출 증가의 주된 이유로 소매점 망 확대, 결제 처리 침투율 상승, 점포 고객의 카드 사용 증가, 유료 소프트웨어 기능 채택에 따른 단말당 소프트웨어 매출 증가를 들었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "IDT 10-K 경영진 설명 (2026-09-29)",
+                  "publisher": "IDT Corporation (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1005731/000143774926031469/idt20260731_10k.htm",
+                  "date": "2026-09-29",
+                  "quote": "Revenues. Revenues increased in fiscal 2026 compared to fiscal 2025 driven primarily by continued growth in recurring revenue, reflecting the expansion of NRS’ retailer network, increased penetration of payment processing services, improved payment processing economics, retail customers' increasing use of credit/debit cards rather than cash at NRS locations, and increased software revenue per terminal as retailers increasingly adopted premium software as a service (SaaS) features and functionalities.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "profitImpact": [
+            {
+              "id": "nrs-p1",
+              "statement": "NRS 영업이익은 2026 회계연도 4분기에 105% 늘어 1,200만 달러, 조정 EBITDA 는 47% 늘어 1,400만 달러였다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "IDT 2026 회계연도 4분기·연간 실적 보도자료 (2026-09-28)",
+                  "publisher": "IDT Corporation (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1005731/000143774926031364/ex_950508.htm",
+                  "date": "2026-09-28",
+                  "quote": "Income from operations: +105% to $12.0 million; … Adjusted EBITDA: +47% to $14.0 million.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "nrs-p2",
+              "statement": "회사는 매출원가가 매출보다 느리게 늘어 매출총이익률이 올랐다고 설명했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "IDT 10-K 경영진 설명 (2026-09-29)",
+                  "publisher": "IDT Corporation (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1005731/000143774926031469/idt20260731_10k.htm",
+                  "date": "2026-09-29",
+                  "quote": "Direct costs of revenues increased at a slower rate than revenue, contributing to an increase in gross margin.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "expectedGrowth": [
+            {
+              "id": "nrs-e1",
+              "statement": "근거 없음(출처에 없는 숫자라 제거됨)",
+              "evidence_level": "no_source",
+              "sources": [
+                {
+                  "title": "IDT 2026 회계연도 4분기·연간 실적 보도자료 (2026-09-28)",
+                  "publisher": "IDT Corporation (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1005731/000143774926031364/ex_950508.htm",
+                  "date": "2026-09-28",
+                  "quote": "Building on record Adjusted EBITDA of $154.6 million in FY 2026, IDT's fiscal 2027 guidance reflects continued, strong profitability growth, with Adjusted EBITDA expected to range from $176 million to $180 million, with each operating segment contributing to that growth.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ],
+              "statementOriginal": "회사 전망(가이던스)은 2027 회계연도 조정 EBITDA 1억 7,600만~1억 8,000만 달러이며, 모든 사업부가 그 성장에 기여할 것이라고 밝혔다.",
+              "stripped": true
+            }
+          ],
+          "counter": [
+            {
+              "id": "nrs-c1",
+              "statement": "회사는 POS 단말과 NRS Pay 계좌의 순증가가 전년보다 둔화됐고 반복 매출 성장이 점점 단말당 매출 상승에 의존하고 있다고 밝혔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "IDT 10-K 경영진 설명 (2026-09-29)",
+                  "publisher": "IDT Corporation (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1005731/000143774926031469/idt20260731_10k.htm",
+                  "date": "2026-09-29",
+                  "quote": "Net additions of POS terminals and NRS Pay accounts moderated compared to fiscal 2025, though both continued to grow at double-digit rates. Growth in recurring revenue was increasingly driven by higher revenue per terminal.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "nrs-c2",
+              "statement": "성장률과 수익률을 더한 NRS 의 ‘40의 법칙’ 점수는 2026 회계연도 4분기 60 에서 2027 회계연도 1분기 57 로 낮아졌다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "IDT 2026 회계연도 4분기·연간 실적 보도자료 (2026-09-28)",
+                  "publisher": "IDT Corporation (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1005731/000143774926031364/ex_950508.htm",
+                  "date": "2026-09-28",
+                  "quote": "The strong NRS revenue increase in 4Q26 was led mainly by Merchant Services and Advertising and Data, and helped drive NRS' 4Q26 ‘Rule of 40’ score to 60 .",
+                  "verified": "ok",
+                  "httpStatus": 200
+                },
+                {
+                  "title": "IDT 2027 회계연도 1분기 실적 보도자료 (2026-12-03)",
+                  "publisher": "IDT Corporation (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1005731/000143774926038838/ex_998326.htm",
+                  "date": "2026-12-03",
+                  "quote": "NRS’ ‘Rule of 40’ * score was 57 in 1Q27 , indicating a productive balance between growth and profitability.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "what": "BOSS Money 디지털 송금 — 앱으로 해외 송금을 받는 사업. WhatsApp 송금·미국 디지털 지갑·스테이블코인 기반 지갑·충전식 카드를 새로 얹었고 2027 회계연도부터 독립 부문으로 보고한다",
+          "kind": "service",
+          "stage": "이익 기여 중",
+          "since": "2026",
+          "basis": [
+            {
+              "id": "boss-b1",
+              "statement": "회사는 2026 회계연도를 마치며 WhatsApp 송금을 시작하고 미국에 디지털 지갑을 깔았으며, 국가별로 개인 간 송금·스테이블코인 기반 지갑과 충전식 카드를 더하고 있다고 밝혔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "IDT 2026 회계연도 4분기·연간 실적 보도자료 (2026-09-28)",
+                  "publisher": "IDT Corporation (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1005731/000143774926031364/ex_950508.htm",
+                  "date": "2026-09-28",
+                  "quote": "We recently launched money transfers via our WhatsApp channel, and we closed the fiscal year by deploying a digital wallet here in the U.S. The wallet enables our customers to load funds, store promotions, and pay for services. In addition, the BOSS Money app is extending its geographic reach, launching internationally with differentiated features by country including peer-to-peer remittances, a stablecoin-backed wallet with a reloadable debit card and other money management tools. We are also launching a BOSS Money branded rechargeable card with credit building features.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "boss-b2",
+              "statement": "2027 회계연도 1분기부터 송금 사업을 BOSS Money 라는 새 보고 부문으로 떼어 냈다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "IDT 2027 회계연도 1분기 실적 보도자료 (2026-12-03)",
+                  "publisher": "IDT Corporation (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1005731/000143774926038838/ex_998326.htm",
+                  "date": "2026-12-03",
+                  "quote": "IDT now reports five segments: National Retail Solutions (NRS), BOSS Money, net2phone, IDT Digital Services and Traditional Communications. BOSS Money and IDT Digital Services are new segments. The Fintech segment was retired while the NRS and net2phone segments remain unchanged.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "revenueImpact": [
+            {
+              "id": "boss-r1",
+              "statement": "BOSS Money 디지털 매출은 2026 회계연도 4분기에 22% 늘어 3,370만 달러, 연간으로는 21% 늘어 1억 1,940만 달러였다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "IDT 2026 회계연도 4분기·연간 실적 보도자료 (2026-09-28)",
+                  "publisher": "IDT Corporation (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1005731/000143774926031364/ex_950508.htm",
+                  "date": "2026-09-28",
+                  "quote": "BOSS Money digital revenue: +22% to $33.7 million; … BOSS Money digital revenue : +21% to $119.4 million;",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "boss-r2",
+              "statement": "2027 회계연도 1분기에는 디지털 채널 거래 수와 매출이 각각 20% 늘었고, 고객이 앱으로 보낸 송금 원금은 41% 증가했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "IDT 2027 회계연도 1분기 실적 보도자료 (2026-12-03)",
+                  "publisher": "IDT Corporation (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1005731/000143774926038838/ex_998326.htm",
+                  "date": "2026-12-03",
+                  "quote": "“Our money transfer business, which we are now reporting in a new BOSS Money segment, again grew strongly with 20% increases in digital channel transactions and revenue as consumers continue to migrate from retail to digital origination. … The BOSS Money remittance business's digital channel send volume * (the amount of principal transferred by BOSS Money customers using the BOSS Money and BOSS Revolution apps) increased by 41% in 1Q27 compared to 1Q26 , reflecting growth in both transaction volume and average dollars sent per transaction.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "profitImpact": [
+            {
+              "id": "boss-p1",
+              "statement": "핀테크 부문 매출총이익률은 2026 회계연도 4분기에 1년 전보다 650bp, 연간으로는 360bp 올랐고, 회사는 마진이 낮은 오프라인 거래가 마진이 높은 디지털 거래로 바뀐 것을 주된 이유로 들었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "IDT 2026 회계연도 4분기·연간 실적 보도자료 (2026-09-28)",
+                  "publisher": "IDT Corporation (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1005731/000143774926031364/ex_950508.htm",
+                  "date": "2026-09-28",
+                  "quote": "The Fintech segment’s year-over-year increases in gross profit margin, 650 bps in 4Q26 and 360 bps in FY 2026 , primarily reflected the continuing rotation in the transaction mix to higher margin digital transactions from lower margin retail transactions, supplemented by the impact of increased average send amounts and continuous efforts to negotiate more favorable payout terms.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "boss-p2",
+              "statement": "회사는 송금 대행사에 주는 거래 수수료를 낮춰 거래량 증가에 따른 지급·처리 비용 상승을 일부 상쇄했고, 매출원가가 매출보다 느리게 늘어 매출총이익률이 올랐다고 설명했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "IDT 10-K 경영진 설명 (2026-09-29)",
+                  "publisher": "IDT Corporation (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1005731/000143774926031469/idt20260731_10k.htm",
+                  "date": "2026-09-29",
+                  "quote": "As transaction volumes increase, associated payout and processing fees also increase, partially offset by us reducing the transaction fee that we pay to our money transfer payors. Direct cost of revenues increased at a slower rate than revenue, reflecting continued growth in the higher-margin digital channel relative to the retail channel, contributing to an increase in gross margin.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "expectedGrowth": [
+            {
+              "id": "boss-e1",
+              "statement": "근거 없음(출처에 없는 숫자라 제거됨)",
+              "evidence_level": "no_source",
+              "sources": [
+                {
+                  "title": "IDT 2027 회계연도 1분기 실적 보도자료 (2026-12-03)",
+                  "publisher": "IDT Corporation (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1005731/000143774926038838/ex_998326.htm",
+                  "date": "2026-12-03",
+                  "quote": "IDT reaffirms its previously provided growth outlook for FY 2027: consolidated gross profit of $545 to $555 million and Adjusted EBITDA of $176 to $180 million, and expects results to trend toward the top of their respective ranges.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ],
+              "statementOriginal": "회사는 2027 회계연도 1분기 발표에서 연간 매출총이익 5억 4,500만~5억 5,500만 달러, 조정 EBITDA 1억 7,600만~1억 8,000만 달러 전망을 유지하면서 각 범위의 상단에 가까워질 것으로 본다고 밝혔다.",
+              "stripped": true
+            }
+          ],
+          "counter": [
+            {
+              "id": "boss-c1",
+              "statement": "회사는 디지털 비중 상승의 배경으로 오프라인 송금 거래에 매겨진 연방세를 들었는데, 같은 세금은 오프라인 채널 거래량에 직접 부담이 된다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "IDT 2026 회계연도 4분기·연간 실적 보도자료 (2026-09-28)",
+                  "publisher": "IDT Corporation (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1005731/000143774926031364/ex_950508.htm",
+                  "date": "2026-09-28",
+                  "quote": "Digital transaction volume as a percentage of total transactions increased to 88.1% in 4Q26 , reflecting BOSS Money's focused investments in digital customer acquisition programs and the industry-wide acceleration of the ongoing migration of consumers to digital channels from retail in the wake of a federal tax on remittances imposed on retail transactions beginning on January 1, 2026.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "what": "net2phone 의 에이전트형 AI — 기업 전화·콜센터 서비스에 AI Agent·Coach 와 외부 업무 소프트웨어를 잇는 연동 레이어를 붙인 신상품",
+          "kind": "product",
+          "stage": "매출 발생 중",
+          "since": "2026",
+          "basis": [
+            {
+              "id": "n2p-b1",
+              "statement": "회사는 에이전트형 AI 상품 AI Agent·Coach 를 새 연동 레이어와 묶어 내놓았고, 고객과의 거의 모든 상담이 이 AI 도구를 중심으로 이뤄지면서 신규 고객을 데려오고 있다고 밝혔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "IDT 2026 회계연도 4분기·연간 실적 보도자료 (2026-09-28)",
+                  "publisher": "IDT Corporation (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1005731/000143774926031364/ex_950508.htm",
+                  "date": "2026-09-28",
+                  "quote": "Our agentic AI solutions, AI Agent and Coach, combined with our new integration layer, enable customers to connect their everyday business applications and workflow tools with net2phone's suite of services. net2phone's AI tools and applications are driving nearly every conversation with our clients. That process is delivering new logos and accelerating accretive sales. … net2phone introduced an integration layer in 4Q26 , enabling net2phone’s solutions to work seamlessly with the customer’s native, mission-critical business software without the need for developers, custom coding, or webhooks.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "n2p-b2",
+              "statement": "10-K 경영진 설명은 매출 증가 요인 가운데 2026 회계연도에 들어온 에이전트형 AI 상품을 직접 꼽았다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "IDT 10-K 경영진 설명 (2026-09-29)",
+                  "publisher": "IDT Corporation (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1005731/000143774926031469/idt20260731_10k.htm",
+                  "date": "2026-09-29",
+                  "quote": "The increase was augmented by the impact of the increase in relatively higher revenue per seat CCaaS seats served, by the positive foreign currency impact of strengthening local currencies versus the U.S. dollar in certain Latin American markets, and by the introduction of agentic AI offerings in fiscal 2026.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "revenueImpact": [
+            {
+              "id": "n2p-r1",
+              "statement": "근거 없음(출처에 없는 숫자라 제거됨)",
+              "evidence_level": "no_source",
+              "sources": [
+                {
+                  "title": "IDT 2026 회계연도 4분기·연간 실적 보도자료 (2026-09-28)",
+                  "publisher": "IDT Corporation (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1005731/000143774926031364/ex_950508.htm",
+                  "date": "2026-09-28",
+                  "quote": "Subscription revenue: +10% to $24.5 million; … Subscription revenue: +11% to $94.9 million;",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ],
+              "statementOriginal": "net2phone 구독 매출은 2026 회계연도 4분기에 10% 늘어 2,450만 달러, 연간으로는 11% 늘어 9,490만 달러였다.",
+              "stripped": true
+            },
+            {
+              "id": "n2p-r2",
+              "statement": "2027 회계연도 1분기에 분기 매출을 연 환산한 값이 처음으로 1억 달러를 넘었고, 회사는 AI 상품을 함께 주문하는 고객이 늘고 있다고 밝혔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "IDT 2027 회계연도 1분기 실적 보도자료 (2026-12-03)",
+                  "publisher": "IDT Corporation (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1005731/000143774926038838/ex_998326.htm",
+                  "date": "2026-12-03",
+                  "quote": "“net2phone's annualized quarterly revenue exceeded $100 million for the first time this quarter while income from operations increased 31% year over year. A growing number of our customers are ordering multiple offerings including our AI/SI solutions, resulting in deeper, stickier customer relationships.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "n2p-r3",
+              "statement": "회사는 1분기 좌석당 매출 상승 요인으로 콜센터 서비스 판매 증가, 유리한 환율, 그리고 좌석 수가 아니라 사용량으로 값을 받는 에이전트형 AI 판매를 들었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "IDT 2027 회계연도 1분기 실적 보도자료 (2026-12-03)",
+                  "publisher": "IDT Corporation (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1005731/000143774926038838/ex_998326.htm",
+                  "date": "2026-12-03",
+                  "quote": "The increase in revenue per seat reflects increased sales of net2phone's CCaaS offerings, favorable FX conditions, and sales of agentic AI/SI offerings. The latter are priced by usage rather than on a per-seat basis.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "profitImpact": [
+            {
+              "id": "n2p-p1",
+              "statement": "net2phone 영업이익은 2026 회계연도 4분기에 75% 늘어 260만 달러였고, 2027 회계연도 1분기에는 1년 전보다 31% 늘었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "IDT 2026 회계연도 4분기·연간 실적 보도자료 (2026-09-28)",
+                  "publisher": "IDT Corporation (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1005731/000143774926031364/ex_950508.htm",
+                  "date": "2026-09-28",
+                  "quote": "Income from operations: +75% to $2.6 million;",
+                  "verified": "ok",
+                  "httpStatus": 200
+                },
+                {
+                  "title": "IDT 2027 회계연도 1분기 실적 보도자료 (2026-12-03)",
+                  "publisher": "IDT Corporation (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1005731/000143774926038838/ex_998326.htm",
+                  "date": "2026-12-03",
+                  "quote": "“net2phone's annualized quarterly revenue exceeded $100 million for the first time this quarter while income from operations increased 31% year over year.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "n2p-p2",
+              "statement": "회사는 net2phone 수익성이 크게 오른 것이 사업 모델의 레버리지와 AI 상품의 추가 기여를 반영한다고 설명했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "IDT 2026 회계연도 4분기·연간 실적 보도자료 (2026-09-28)",
+                  "publisher": "IDT Corporation (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1005731/000143774926031364/ex_950508.htm",
+                  "date": "2026-09-28",
+                  "quote": "The strong increases in net2phone profitability in both 4Q26 and FY 2026 reflect the leverage of net2phone's business model and the incremental contributions of its AI-powered offerings.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "expectedGrowth": [
+            {
+              "id": "n2p-e1",
+              "statement": "회사는 net2phone 이 당시 진행 중인 분기에 ARR(연간 반복 매출) 1억 달러를 넘을 것으로 보며, 2027 회계연도 내내 매출이 계속 늘 것으로 기대한다고 밝혔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "IDT 2026 회계연도 4분기·연간 실적 보도자료 (2026-09-28)",
+                  "publisher": "IDT Corporation (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1005731/000143774926031364/ex_950508.htm",
+                  "date": "2026-09-28",
+                  "quote": "net2phone is on track to surpass the $100 million ARR milestone in the current quarter and we expect continued topline expansion throughout fiscal 2027.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "counter": [
+            {
+              "id": "n2p-c1",
+              "statement": "구독 매출 증가율 10%(2026 회계연도 4분기)와 11%(연간)는 고정환율로는 각각 7%·8% 로, 달러 약세 효과가 섞여 있다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "IDT 2026 회계연도 4분기·연간 실적 보도자료 (2026-09-28)",
+                  "publisher": "IDT Corporation (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1005731/000143774926031364/ex_950508.htm",
+                  "date": "2026-09-28",
+                  "quote": "The increases in subscription revenue * , +10% in 4Q26 and +11% in FY 2026 , were +7% and +8%, respectively, on a constant currency * basis, reflecting weakness in the U.S. dollar versus local currencies in certain of net2phone's key markets.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "n2p-c2",
+              "statement": "net2phone 은 2026 회계연도 전체 매출의 7.4% 에 그쳐, 잘 되더라도 회사 전체 숫자를 끌어올리는 힘은 제한적이다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "IDT 10-K 경영진 설명 (2026-09-29)",
+                  "publisher": "IDT Corporation (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1005731/000143774926031469/idt20260731_10k.htm",
+                  "date": "2026-09-29",
+                  "quote": "The net2phone segment, which represented 7.4%, 7.1%, and 6.8% of our total revenues in fiscal 2026, fiscal 2025, and fiscal 2024, respectively, is comprised of net2phone’s communications and workflow solutions including UCaaS, CCaaS, net2phone AI Agent and Coach solutions.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "growthLink": "코드 33 으로 보면 최근 세 분기에 매출 증가율만 4.5%에서 7.1%로 올라갔고 순이익 증가율과 순이익률(6.8%→6.4%)은 오르지 않아, 세 가지가 함께 오르는 조건은 채우지 못한다. 매출 가속은 회사가 '고마진 성장 3개 부문'이라고 부르는 쪽에서 나왔다 — 2026 회계연도 4분기에 NRS 매출은 31%, BOSS Money 디지털 매출은 22%, net2phone 구독 매출은 10% 늘었다. 순이익이 따라 오르지 않은 것은 같은 분기 영업이익이 52% 늘었음에도 1년 전 같은 분기에 330만 달러의 법인세 혜택이 있어 비교 기준이 높았던 영향이 섞여 있다.",
+      "quality": {
+        "newProduct": [
+          {
+            "id": "q-np1",
+            "statement": "근거 없음(출처에 없는 숫자라 제거됨)",
+            "evidence_level": "no_source",
+            "sources": [
+              {
+                "title": "IDT 10-K 경영진 설명 (2026-09-29)",
+                "publisher": "IDT Corporation (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1005731/000143774926031469/idt20260731_10k.htm",
+                "date": "2026-09-29",
+                "quote": "The increase was augmented by the impact of the increase in relatively higher revenue per seat CCaaS seats served, by the positive foreign currency impact of strengthening local currencies versus the U.S. dollar in certain Latin American markets, and by the introduction of agentic AI offerings in fiscal 2026.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ],
+            "statementOriginal": "net2phone 은 2026 회계연도에 에이전트형 AI 상품 AI Agent·Coach 와 연동 레이어를 내놓았고, 회사는 이것이 매출 증가를 보탰다고 설명했다.",
+            "stripped": true
+          },
+          {
+            "id": "q-np2",
+            "statement": "분기 종료 뒤에는 Zendit 플랫폼에 기업이 자기 앱·웹사이트에 그대로 붙일 수 있는 백지상표형 eSIM 매장 eSIM Embeddable 을 내놓았다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "IDT 2027 회계연도 1분기 실적 보도자료 (2026-12-03)",
+                "publisher": "IDT Corporation (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1005731/000143774926038838/ex_998326.htm",
+                "date": "2026-12-03",
+                "quote": "Following the quarter close, we launched eSIM Embeddable on our Zendit platform. eSIM Embeddable is a ready-to-deploy, white label, eSIM digital store that enterprises can seamlessly integrate into their apps and websites.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "marketShare": [
+          {
+            "id": "q-ms1",
+            "statement": "BOSS Money 송금 거래는 처음으로 연 3,000만 건 런레이트를 넘었고, 디지털 채널이 4분기 전체 거래량의 88% 를 차지했다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "IDT 2026 회계연도 4분기·연간 실적 보도자료 (2026-09-28)",
+                "publisher": "IDT Corporation (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1005731/000143774926031364/ex_950508.htm",
+                "date": "2026-09-28",
+                "quote": "At BOSS Money, remittances surpassed a 30 million annual transaction run-rate for the first time in May, thanks to strong Mother's Day results in our digital channel. This channel contributed 88% of our total transaction volume in the fourth quarter with transactions and revenue both increasing by 20+%.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "q-ms2",
+            "statement": "BOSS Money 앱은 FXC Intelligence 평가에서 미국·영국 시장의 주요 디지털 송금 사업자 가운데 고객 만족도 평균 점수가 가장 높았고, 이는 두 해 연속이다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "IDT 2026 회계연도 4분기·연간 실적 보도자료 (2026-09-28)",
+                "publisher": "IDT Corporation (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1005731/000143774926031364/ex_950508.htm",
+                "date": "2026-09-28",
+                "quote": "The BOSS Money app attained the highest average customer satisfaction score of any of the leading digital money transfer providers serving the U.S. and U.K. markets as evaluated by FXC Intelligence for 2026. It was the second consecutive year that the BOSS Money app has won the honor.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "marketStructure": [
+          {
+            "id": "q-mst1",
+            "statement": "회사는 NRS 망의 규모를 지렛대로 삼아 주문·배달 제휴를 붙여 경쟁 제품과 차별화한다고 설명한다 — 다만 이 시장이 소수 기업 지배 구조라는 근거는 공시에 없다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "IDT 2026 회계연도 4분기·연간 실적 보도자료 (2026-09-28)",
+                "publisher": "IDT Corporation (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1005731/000143774926031364/ex_950508.htm",
+                "date": "2026-09-28",
+                "quote": "Collectively, these and other, smaller, online ordering and delivery partnerships enable NRS retailers to better meet and serve their customers wherever they are while leveraging the scale of the NRS network to further differentiate NRS' offerings.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "salesMargin": [
+          {
+            "id": "q-sm1",
+            "statement": "점포당 월평균 매출총이익은 2026 회계연도 4분기에 22% 늘어 383달러가 됐고, 회사는 결제 처리(NRS Pay) 성장이 주된 이유라고 밝혔다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "IDT 2026 회계연도 4분기·연간 실적 보도자료 (2026-09-28)",
+                "publisher": "IDT Corporation (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1005731/000143774926031364/ex_950508.htm",
+                "date": "2026-09-28",
+                "quote": "Average monthly GP per location increased 22% to $383 in 4Q26 from $315 in 4Q25, primarily reflecting growth in NRS Pay.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "q-sm2",
+            "statement": "송금 사업은 디지털 거래 비중을 높이고 평균 송금액을 늘리며 지급 조건을 더 유리하게 협상해 4분기 매출총이익률을 650bp 끌어올렸다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "IDT 2026 회계연도 4분기·연간 실적 보도자료 (2026-09-28)",
+                "publisher": "IDT Corporation (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1005731/000143774926031364/ex_950508.htm",
+                "date": "2026-09-28",
+                "quote": "The Fintech segment’s year-over-year increases in gross profit margin, 650 bps in 4Q26 and 360 bps in FY 2026 , primarily reflected the continuing rotation in the transaction mix to higher margin digital transactions from lower margin retail transactions, supplemented by the impact of increased average send amounts and continuous efforts to negotiate more favorable payout terms.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "costProductivity": [
+          {
+            "id": "q-cp1",
+            "statement": "net2phone 의 판매·관리비(SG&A)는 매출 대비 비중이 2026 회계연도 58.2% 로 전년 59.6% 보다 낮아졌다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "IDT 10-K 경영진 설명 (2026-09-29)",
+                "publisher": "IDT Corporation (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1005731/000143774926031469/idt20260731_10k.htm",
+                "date": "2026-09-29",
+                "quote": "As a percentage of net2phone’s revenues, net2phone’s selling, general and administrative expense decreased to 58.2% from 59.6% and 63.9% in fiscal 2026, fiscal 2025, and fiscal 2024, respectively.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "q-cp2",
+            "statement": "회사는 송금 대행사에 주는 거래 수수료를 낮춰 거래량 증가에 따른 비용 상승을 일부 상쇄했다고 설명했다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "IDT 10-K 경영진 설명 (2026-09-29)",
+                "publisher": "IDT Corporation (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1005731/000143774926031469/idt20260731_10k.htm",
+                "date": "2026-09-29",
+                "quote": "As transaction volumes increase, associated payout and processing fees also increase, partially offset by us reducing the transaction fee that we pay to our money transfer payors.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ]
+      },
+      "narrative": "IDT 의 성장은 오래된 국제전화 사업이 아니라 최근 몇 년 사이에 붙인 세 가지 신사업에서 나오고 있다. 첫째는 NRS 다 — 동네 소매점 POS 망에 결제 처리(NRS Pay)와 광고를 얹고, Uber Eats·DoorDash·Grubhub 같은 주문·배달 연동을 더했다. NRS 매출은 2026 회계연도에 24% 늘어 1억 5,940만 달러가 됐고, 4분기 영업이익은 105% 늘었다. 둘째는 BOSS Money 디지털 송금이다 — 앱으로 들어오는 거래가 늘어 디지털 매출이 연간 21% 증가해 1억 1,940만 달러가 됐고, 마진이 높은 디지털 거래 비중이 올라 4분기 매출총이익률이 650bp 상승했다. bp 는 0.01%p 를 뜻한다. 셋째는 net2phone 의 에이전트형 AI 다 — AI Agent·Coach 와 외부 업무 소프트웨어 연동 레이어를 2026 회계연도에 내놓았고, 10-K 경영진 설명은 이 상품을 매출 증가 요인으로 직접 꼽았다. net2phone 은 2027 회계연도 1분기에 분기 매출의 연 환산치가 처음 1억 달러를 넘고 영업이익이 31% 늘었다. 다만 코드 33 으로 보면 매출 증가율은 4.5%에서 7.1%로 올라갔지만 순이익률은 6.8%에서 6.4%로 내려갔는데, 1년 전 같은 분기에 330만 달러의 법인세 혜택이 있어 비교 기준이 높았던 영향이 있다. 회사 전망은 2027 회계연도 매출총이익 5억 4,500만~5억 5,500만 달러, 조정 EBITDA 1억 7,600만~1억 8,000만 달러이며 각 범위의 상단에 가까워질 것으로 본다. 꺾을 수 있는 것은 매출의 66.7% 를 차지하는 옛 통신 부문의 구조적 감소, 둔화된 POS 단말·결제 계좌 순증가, 그리고 net2phone 구독 매출 증가율에 섞인 환율 효과다.",
+      "watch": [
+        "NRS 의 '40의 법칙' 점수가 1분기 57 에서 다시 60 선으로 올라오는지 — 성장과 수익성의 균형이 유지되는지 보는 칸이다",
+        "NRS 광고·데이터 매출의 1분기 63% 증가세가 2분기에도 이어지는지 — 인수 효과가 한 분기짜리였는지 가른다",
+        "net2phone 의 ARR(연간 반복 매출) 1억 달러가 유지·확대되는지, 그리고 좌석 수 증가율 4% 를 웃도는 매출이 AI 상품에서 나오는지",
+        "회사가 2027 회계연도 조정 EBITDA 1억 7,600만~1억 8,000만 달러 전망의 상단에 실제로 근접하는지"
+      ],
+      "sourceGap": "1분기 실적 발표 콜 원고와 국내 증권사 리포트 원문은 자료에 없어 읽지 못했다 — 부문별 수치·가이던스는 보도자료와 10-K 경영진 설명에서만 확인했다.",
+      "factcheck": {
+        "verdict": "pass",
+        "removed": [],
+        "reasons": []
+      },
+      "status": "done",
+      "v": 2,
+      "researchedOn": "2026-12-08",
+      "asOf": "2026-12-03",
+      "why": "신규",
+      "docs": [
+        {
+          "label": "실적 보도자료 (2026-12-03)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1005731/000143774926038838/ex_1051812.htm",
+          "filingDate": "2026-12-03"
+        },
+        {
+          "label": "실적 보도자료 (2026-12-03)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1005731/000143774926038838/ex_998326.htm",
+          "filingDate": "2026-12-03"
+        },
+        {
+          "label": "실적 보도자료 (2026-09-28)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1005731/000143774926031364/ex_950508.htm",
+          "filingDate": "2026-09-28"
+        },
+        {
+          "label": "10-K 경영진 설명 (2026-09-29)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1005731/000143774926031469/idt20260731_10k.htm",
+          "filingDate": "2026-09-29"
+        }
+      ],
+      "code33": {
+        "rows": [
+          {
+            "periodEnd": "2026-07-31",
+            "revenueYoy": 7.1,
+            "netIncomeYoy": -1,
+            "netMargin": 6.4
+          },
+          {
+            "periodEnd": "2026-04-30",
+            "revenueYoy": 4.5,
+            "netIncomeYoy": -0.4,
+            "netMargin": 6.8
+          },
+          {
+            "periodEnd": "2025-07-31",
+            "revenueYoy": null,
+            "netIncomeYoy": -46,
+            "netMargin": 6.9
+          }
+        ],
+        "rising": {
+          "revenue": null,
+          "netIncome": false,
+          "netMargin": false
+        },
+        "all": false
+      },
+      "quarters": [
+        {
+          "periodEnd": "2026-07-31",
+          "revenue": 338979000,
+          "netIncome": 21710000,
+          "yoy": {
+            "revenue": 7.1,
+            "profit": 51.8,
+            "netIncome": -1,
+            "priorEnd": "2025-07-31"
+          }
+        },
+        {
+          "periodEnd": "2026-04-30",
+          "revenue": 315713000,
+          "netIncome": 21613000,
+          "yoy": {
+            "revenue": 4.5,
+            "profit": 12,
+            "netIncome": -0.4,
+            "priorEnd": "2025-04-30"
+          }
+        },
+        {
+          "periodEnd": "2025-07-31",
+          "revenue": 316594000,
+          "netIncome": 21930000,
+          "yoy": {
+            "revenue": null,
+            "profit": 8.7,
+            "netIncome": -46,
+            "priorEnd": null
+          }
+        },
+        {
+          "periodEnd": "2025-04-30",
+          "revenue": 301985000,
+          "netIncome": 21692000,
+          "yoy": {
+            "revenue": null,
+            "profit": 132.6,
+            "netIncome": 290.8,
+            "priorEnd": null
+          }
+        }
+      ],
+      "consensus": {
+        "saleCy": 2.39,
+        "saleNy": 0.75,
+        "epsCy": 10.47,
+        "epsNy": 5.69
+      }
+    },
+    "CECO": {
+      "ticker": "CECO",
+      "headline": "천연가스 발전용 배출 시스템 수요와 Thermon 인수가 매출을 두 배로 늘렸다",
+      "nVerdict": "충족",
+      "drivers": [
+        {
+          "what": "대형 천연가스 발전 프로젝트용 배출·배기 시스템 수요 — 발전 설비 투자가 늘면서 Engineered Systems 부문의 수주·매출·마진을 동시에 끌어올린 업계 변화",
+          "kind": "industry",
+          "stage": "이익 기여 중",
+          "since": "2026",
+          "basis": [
+            {
+              "id": "d1-b1",
+              "statement": "회사는 3분기 수주가 7.776억 달러로 1년 전보다 234% 늘었고, 그 증가는 주로 대형 천연가스 발전 프로젝트에 쓰이는 배출·배기 시스템 수요 때문이라고 밝혔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "CECO Environmental 10-Q 경영진 설명 (2026-09-30 분기)",
+                  "publisher": "CECO Environmental Corp. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/3197/000119312526453470/ceco-20260930.htm",
+                  "date": "2026-11-09",
+                  "quote": "Orders booked increased $544.7 million, or 234%, to $777.6 million during the three months ended September 30, 2026 compared with $232.9 million in the three months ended September 30, 2025, inclusive of organic growth of 174%, as defined as the change in orders excluding the impact of orders recorded in the twelve month period subsequent to acquisition dates. The increase is primarily driven by demand for the Company’s emissions and exhaust systems applications supporting large-scale natural gas power generation projects.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1-b2",
+              "statement": "회사는 인수 효과를 뺀 유기 매출 증가의 가장 큰 기여자가 발전 시장용 제품·솔루션 수요라고 직접 설명했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "CECO Environmental 10-Q 경영진 설명 (2026-09-30 분기)",
+                  "publisher": "CECO Environmental Corp. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/3197/000119312526453470/ceco-20260930.htm",
+                  "date": "2026-11-09",
+                  "quote": "The increase in organic revenue is driven by strong order intake in preceding quarters, which contributes to the backlog position. During the quarter, the Company continued to execute customer projects and satisfy contractual commitments without experiencing material delays. The largest contributor to organic revenue growth is demand for products and solutions serving power generation end markets.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "revenueImpact": [
+            {
+              "id": "d1-r1",
+              "statement": "이 수요를 담는 Engineered Systems 부문의 3분기 매출은 1.943억 달러로 1년 전 1.437억 달러에서 늘었고, 인수 효과를 뺀 유기 성장은 34%였다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "CECO Environmental 10-Q 경영진 설명 (2026-09-30 분기)",
+                  "publisher": "CECO Environmental Corp. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/3197/000119312526453470/ceco-20260930.htm",
+                  "date": "2026-11-09",
+                  "quote": "Our Engineered Systems segment net sales increased $50.6 million to $194.3 million for the three months ended September 30, 2026 compared with $143.7 million for the three months ended September 30, 2025, inclusive of organic growth of 34%. The increase is led by backlog execution on large scale natural gas power generation projects.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1-r2",
+              "statement": "이미 계약했지만 아직 매출로 잡지 않은 수주잔고는 9월 말 21.935억 달러로 작년 말 7.931억 달러에서 늘었고, Thermon 몫 2.733억 달러를 뺀 증가분은 대부분 늘어난 수주 때문이다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "CECO Environmental 10-Q 경영진 설명 (2026-09-30 분기)",
+                  "publisher": "CECO Environmental Corp. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/3197/000119312526453470/ceco-20260930.htm",
+                  "date": "2026-11-09",
+                  "quote": "Backlog increased to $2,193.5 million as of September 30, 2026, from $793.1 million as of December 31, 2025. Thermon contributed $273.3 million to our backlog figure as of September 30, 2026, with the remaining increase primarily attributable to our growing orders.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "profitImpact": [
+            {
+              "id": "d1-p1",
+              "statement": "Engineered Systems 부문의 3분기 이익은 5000만 달러, 매출 대비 25.8%로 1년 전 20.8%에서 올랐고 회사는 천연가스 발전 설비 수요를 원인으로 들었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "CECO Environmental 10-Q 경영진 설명 (2026-09-30 분기)",
+                  "publisher": "CECO Environmental Corp. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/3197/000119312526453470/ceco-20260930.htm",
+                  "date": "2026-11-09",
+                  "quote": "Segment profit for the Engineered Systems segment increased $20.2 million to $50.0 million for the three months ended September 30, 2026 compared with $29.8 million for the three months ended September 30, 2025. The increase is attributable to higher gross profit related to increased net sales. Segment profit as a percentage of sales increased to 25.8% in the three months ended September 30, 2026 compared with 20.8% in the three months ended September 30, 2025. The increase is primarily attributed to market demand for natural gas generation infrastructure products.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1-p2",
+              "statement": "인수한 Thermon 을 뺀 3분기 매출총이익률은 34.5%로 올랐고, 회사는 발전용 제품의 마진 확대를 이유로 들었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "CECO Environmental 10-Q 경영진 설명 (2026-09-30 분기)",
+                  "publisher": "CECO Environmental Corp. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/3197/000119312526453470/ceco-20260930.htm",
+                  "date": "2026-11-09",
+                  "quote": "Adjusted gross profit margin was 36.3% for the three months ended September 30, 2026. Gross profit margins excluding Thermon increased to 34.5% driven by margin expansion for products in power generation.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "expectedGrowth": [
+            {
+              "id": "d1-e1",
+              "statement": "회사 가이던스(회사가 내놓은 전망)는 2026년 연간 수주를 25억 달러 초과로 올렸고, 이는 기존 전망 20억 달러 이상에서 상향한 것이다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "CECO Environmental 실적 보도자료 (2026-11-09)",
+                  "publisher": "CECO Environmental Corp. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/3197/000119312526452685/ceco-ex99_1.htm",
+                  "date": "2026-11-09",
+                  "quote": "• Raising full year Orders to exceed $2.5 billion, compared to previous outlook of at least $2.0 billion",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1-e2",
+              "statement": "회사는 발전 시장에서 추가 수주를 예상하면서도, 환경·산업·열 솔루션 수요 역시 똑같이 견고하다고 밝혔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "CECO Environmental 실적 보도자료 (2026-11-09)",
+                  "publisher": "CECO Environmental Corp. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/3197/000119312526452685/ceco-ex99_1.htm",
+                  "date": "2026-11-09",
+                  "quote": "While we anticipate additional orders to be realized in power markets, I would emphasize that demand for our environmental, industrial and thermal solutions remain equally robust and often are realized later in the project supply chain cycle and generally represent funded, active projects rather than speculative demand,” added Gleason.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "counter": [
+            {
+              "id": "d1-c1",
+              "statement": "회사는 고객이 수주를 취소할 권리를 가질 수 있다고 공시에 적었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "CECO Environmental 10-Q 경영진 설명 (2026-09-30 분기)",
+                  "publisher": "CECO Environmental Corp. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/3197/000119312526453470/ceco-20260930.htm",
+                  "date": "2026-11-09",
+                  "quote": "Our customers may have the right to cancel a given order. Historically, cancellations have not been significant.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1-c2",
+              "statement": "회사는 수주와 잔고가 대형 발전 프로젝트에 몰려 있다는 점, 잔고를 매출로 바꾸는 시점과 고객의 취소·지연 권리를 위험 요인으로 꼽았다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "CECO Environmental 실적 보도자료 (2026-11-09)",
+                  "publisher": "CECO Environmental Corp. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/3197/000119312526452685/ceco-ex99_1.htm",
+                  "date": "2026-11-09",
+                  "quote": "the concentration of our orders and backlog in large-scale power generation projects and the level of demand in the end markets we serve; our ability to convert backlog into revenue, including the timing of project execution and the right of customers to cancel or delay orders",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "what": "Thermon 인수로 새로 생긴 Thermal Solutions 부문 — 2026년 6월 1일 합병을 끝내고 열 추적(산업용 가열) 사업이 세 번째 보고 부문으로 들어왔다",
+          "kind": "contract",
+          "stage": "이익 기여 중",
+          "since": "2026-06",
+          "basis": [
+            {
+              "id": "d2-b1",
+              "statement": "회사는 2026년 6월 1일 Thermon 과의 합병을 완료했고, 이 인수가 전년 대비 실적 비교 가능성을 크게 바꿨다고 밝혔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "CECO Environmental 10-Q 경영진 설명 (2026-09-30 분기)",
+                  "publisher": "CECO Environmental Corp. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/3197/000119312526453470/ceco-20260930.htm",
+                  "date": "2026-11-09",
+                  "quote": "On June 1, 2026, the Company consummated the previously announced merger with Thermon in accordance with the terms of the Merger Agreement. The cash portion of the merger consideration and related transaction costs were funded with available cash and borrowings under the Company's existing credit facilities.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d2-b2",
+              "statement": "Thermal Solutions 부문은 2026년 6월에 인수한 Thermon 사업 그 자체이고, 그래서 비교할 전년 수치가 없다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "CECO Environmental 10-Q 경영진 설명 (2026-09-30 분기)",
+                  "publisher": "CECO Environmental Corp. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/3197/000119312526453470/ceco-20260930.htm",
+                  "date": "2026-11-09",
+                  "quote": "The Thermal Solutions segment represents the Thermon business, acquired in June 2026. As such, there is no comparative financial information reflected in the Company's previously filed Quarterly Reports on Form 10-Q.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "revenueImpact": [
+            {
+              "id": "d2-r1",
+              "statement": "Thermal Solutions 부문 매출은 3분기 1.485억 달러, 9개월 누적 1.981억 달러였다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "CECO Environmental 10-Q 경영진 설명 (2026-09-30 분기)",
+                  "publisher": "CECO Environmental Corp. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/3197/000119312526453470/ceco-20260930.htm",
+                  "date": "2026-11-09",
+                  "quote": "Net sales for the Thermal Solutions segment were $148.5 million and $198.1 million for the three and nine months ended September 30, 2026, respectively. Results for the nine-month period reflect Thermon's operations from the acquisition date through September 30, 2026.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d2-r2",
+              "statement": "회사는 3분기 전체 매출이 1년 전보다 104.7% 늘어 4.044억 달러가 됐고, 유기 성장분 외의 나머지 증가는 Thermon 인수·통합에서 왔다고 설명했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "CECO Environmental 10-Q 경영진 설명 (2026-09-30 분기)",
+                  "publisher": "CECO Environmental Corp. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/3197/000119312526453470/ceco-20260930.htm",
+                  "date": "2026-11-09",
+                  "quote": "Net sales for the three months ended September 30, 2026 increased $206.8 million, or 104.7%, to $404.4 million compared with $197.6 million for the three months ended September 30, 2025, inclusive of organic growth of 41%. Approximately 63% of net sales",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "profitImpact": [
+            {
+              "id": "d2-p1",
+              "statement": "Thermal Solutions 부문의 3분기 이익은 710만 달러로 매출의 4.8%였는데, 여기에는 인수한 재고를 공정가치로 다시 매기면서 매출원가에 더해진 1670만 달러가 들어 있다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "CECO Environmental 10-Q 경영진 설명 (2026-09-30 분기)",
+                  "publisher": "CECO Environmental Corp. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/3197/000119312526453470/ceco-20260930.htm",
+                  "date": "2026-11-09",
+                  "quote": "Segment profit for the Thermal Solutions segment was $7.1 million, or 4.8% of sales, for the three months ended September 30, 2026, and $8.6 million, or 4.4% of sales, for the nine months ended September 30, 2026. Segment profit included $16.7 million and $26.2 million, respectively, of additional cost of sales related to the fair value adjustment to inventory acquired in the Thermon acquisition.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d2-p2",
+              "statement": "일회성을 뺀 회사 기준 순이익(비GAAP)은 3분기 3430만 달러로 1년 전보다 269% 늘었지만, 회계 기준(GAAP) 순손실은 200만 달러였다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "CECO Environmental 실적 보도자료 (2026-11-09)",
+                  "publisher": "CECO Environmental Corp. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/3197/000119312526452685/ceco-ex99_1.htm",
+                  "date": "2026-11-09",
+                  "quote": "• Net loss of $(2.0) million, compared with net income of $1.5 million; non-GAAP net income of $34.3 million, up 269 percent",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "expectedGrowth": [
+            {
+              "id": "d2-e1",
+              "statement": "회사 가이던스는 2027년 매출을 21~23억 달러로 제시했는데 이는 2026년 전망 중간값 대비 60% 넘는 성장이고, 조정 EBITDA는 4.75~5.25억 달러로 130% 넘는 성장이다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "CECO Environmental 실적 보도자료 (2026-11-09)",
+                  "publisher": "CECO Environmental Corp. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/3197/000119312526452685/ceco-ex99_1.htm",
+                  "date": "2026-11-09",
+                  "quote": "The Company introduces its 2027 full year outlook with revenue expected to be between $2.1 billion and $2.3 billion, representing growth of more than 60 percent at the midpoint compared with the midpoint of the Company’s 2026 revenue outlook, and Adjusted EBITDA between $475 million and $525 million, representing growth of more than 130 percent at the midpoint compared with the midpoint of the Company’s 2026 Adjusted EBITDA outlook.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d2-e2",
+              "statement": "회사는 통합 작업의 핵심 과제를 거의 마쳤고 비용·매출 시너지 모두 계획보다 앞서 있다고 밝혔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "CECO Environmental 실적 보도자료 (2026-11-09)",
+                  "publisher": "CECO Environmental Corp. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/3197/000119312526452685/ceco-ex99_1.htm",
+                  "date": "2026-11-09",
+                  "quote": "“Since closing the Thermon acquisition in June, we have substantially completed key integration initiatives. We remain ahead of schedule on both our cost and revenue synergies, and the combination is an excellent cultural fit.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "counter": [
+            {
+              "id": "d2-c1",
+              "statement": "회사는 기대한 시너지를 못 내거나 실현이 늦어질 위험을 공시 위험 항목에 적었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "CECO Environmental 10-Q 경영진 설명 (2026-09-30 분기)",
+                  "publisher": "CECO Environmental Corp. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/3197/000119312526453470/ceco-20260930.htm",
+                  "date": "2026-11-09",
+                  "quote": "• the risk that the combined company may be unable to achieve the synergies anticipated from the Thermon acquisition or that it may take longer than expected to achieve those synergies;",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d2-c2",
+              "statement": "인수 자금 차입으로 3분기 이자비용이 1110만 달러로 1년 전 510만 달러에서 늘었고, 회사는 부채 잔액 증가를 원인으로 들었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "CECO Environmental 10-Q 경영진 설명 (2026-09-30 분기)",
+                  "publisher": "CECO Environmental Corp. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/3197/000119312526453470/ceco-20260930.htm",
+                  "date": "2026-11-09",
+                  "quote": "Interest expense increased to $11.1 million in the three months ended September 30, 2026 compared with interest expense of $5.1 million for the three months ended September 30, 2025. The increase in interest expense is primarily due to increased debt balances.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "what": "반도체·해외 시장의 스크러버(배기가스 세정) 기술 수요 — Industrial Process Solutions 부문의 수주와 매출을 돌려놓은 수요 변화",
+          "kind": "industry",
+          "stage": "이익 기여 중",
+          "since": "",
+          "basis": [
+            {
+              "id": "d3-b1",
+              "statement": "회사는 이 부문 3분기 수주가 8340만 달러로 45% 늘었고(유기 성장 72%), 그 원인이 반도체와 해외 시장의 스크러버 기술 수요 증가라고 밝혔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "CECO Environmental 10-Q 경영진 설명 (2026-09-30 분기)",
+                  "publisher": "CECO Environmental Corp. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/3197/000119312526453470/ceco-20260930.htm",
+                  "date": "2026-11-09",
+                  "quote": "Our Industrial Process Solutions segment orders booked increased $26.0 million, or 45%, to $83.4 million during the three months ended September 30, 2026 compared with $57.4 million in the three months ended September 30, 2025, inclusive of organic growth of 72%. The increase is primarily attributable to higher demand for the Company's scrubber technologies in semiconductor and international markets.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "revenueImpact": [
+            {
+              "id": "d3-r1",
+              "statement": "이 부문 3분기 매출은 6170만 달러로 1년 전 5390만 달러에서 늘었고(유기 성장 8%), 회사는 반도체 수주잔고의 프로젝트 수행을 주된 이유로 들었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "CECO Environmental 10-Q 경영진 설명 (2026-09-30 분기)",
+                  "publisher": "CECO Environmental Corp. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/3197/000119312526453470/ceco-20260930.htm",
+                  "date": "2026-11-09",
+                  "quote": "Our Industrial Process Solutions segment net sales increased $7.8 million to $61.7 million for the three months ended September 30, 2026 compared with $53.9 million for the three months ended September 30, 2025, inclusive of organic growth of 8%. The increase is primarily attributable to project execution on semiconductor backlog.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "profitImpact": [
+            {
+              "id": "d3-p1",
+              "statement": "이 부문 3분기 이익은 940만 달러로 1년 전 610만 달러에서 330만 달러 늘었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "CECO Environmental 10-Q 경영진 설명 (2026-09-30 분기)",
+                  "publisher": "CECO Environmental Corp. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/3197/000119312526453470/ceco-20260930.htm",
+                  "date": "2026-11-09",
+                  "quote": "Segment profit for the Industrial Process Solutions segment increased $3.3 million to $9.4 million for the three months ended September 30, 2026 compared with $6.1 million for the three months ended September 30, 2025. The increase is primarily attributable to higher net sales and the absence of a $0.8 million loss on the sale of the Global Pump Solutions business recognized in the prior-year period.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "expectedGrowth": [],
+          "counter": [
+            {
+              "id": "d3-c1",
+              "statement": "회사는 9개월 누적으로 보면 이 부문 매출 증가가 Global Pump Solutions 사업 매각으로 일부 상쇄됐다고 밝혔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "CECO Environmental 10-Q 경영진 설명 (2026-09-30 분기)",
+                  "publisher": "CECO Environmental Corp. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/3197/000119312526453470/ceco-20260930.htm",
+                  "date": "2026-11-09",
+                  "quote": "Our Industrial Process Solutions segment net sales increased $11.7 million to $178.8 million for the nine months ended September 30, 2026 compared with $167.1 million for the nine months ended September 30, 2025, inclusive of organic growth of 11% partially offset by the divestiture of the Global Pumps Solutions business.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "growthLink": "코드 33 을 보면 최근 3분기 매출 증가율이 16.5% → 53.7% → 104.7% 로 가팔라졌는데, 회사는 이 가속을 두 가지로 설명한다. 하나는 앞선 분기들의 강한 수주가 쌓아 둔 잔고를 집행한 것이고(가장 큰 기여는 발전 시장용 제품 수요), 나머지 증가분은 6월에 인수한 Thermon 이다. 반면 순이익은 세 분기 모두 적자이고 순이익률도 내려갔는데, 회사 설명에 따르면 인수한 재고를 공정가치로 다시 매긴 매출원가와 인수·통합 비용, 늘어난 상각·이자가 들어 있다 — 즉 매출은 새 동력이 끌었지만 회계 기준 이익은 아직 인수 비용이 누르고 있다.",
+      "quality": {
+        "newProduct": [
+          {
+            "id": "q1-1",
+            "statement": "회사는 에너지 인프라 투자와 중·하류 시장 성장이 배출·음향·분리/여과 제품 수요를 끌어올렸다고 밝혔다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "CECO Environmental 10-Q 경영진 설명 (2026-09-30 분기)",
+                "publisher": "CECO Environmental Corp. (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/3197/000119312526453470/ceco-20260930.htm",
+                "date": "2026-11-09",
+                "quote": "The increase is primarily attributable to the Company's energy and power technologies. Investments in energy infrastructure and growth in midstream and downstream markets have resulted in increased demand for emissions, acoustics. and separation/filtration products.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "marketShare": [
+          {
+            "id": "q2-1",
+            "statement": "점유율 수치는 공시에 없지만, 회사는 3분기 수주가 인수 효과를 뺀 기준으로도 174% 늘었다고 밝혔다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "CECO Environmental 10-Q 경영진 설명 (2026-09-30 분기)",
+                "publisher": "CECO Environmental Corp. (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/3197/000119312526453470/ceco-20260930.htm",
+                "date": "2026-11-09",
+                "quote": "Orders booked increased $544.7 million, or 234%, to $777.6 million during the three months ended September 30, 2026 compared with $232.9 million in the three months ended September 30, 2025, inclusive of organic growth of 174%, as defined as the change in orders excluding the impact of orders recorded in the twelve month period subsequent to acquisition dates.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "marketStructure": [
+          {
+            "id": "q3-1",
+            "statement": "회사는 자사를 분절된 시장에서 니치(틈새) 선두 지위와 자리 잡은 브랜드를 가진 운영 회사들의 묶음으로 설명한다 — 소수 기업이 지배하는 구조라는 근거는 아니다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "CECO Environmental 10-Q 경영진 설명 (2026-09-30 분기)",
+                "publisher": "CECO Environmental Corp. (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/3197/000119312526453470/ceco-20260930.htm",
+                "date": "2026-11-09",
+                "quote": "CECO Environmental Corp. (“CECO,” “we,” “us,” \"our,\" or the “Company”) is a leading environmentally focused, diversified industrial company, serving the broad landscape of industrial air, industrial water and energy transition markets globally providing innovative technology and application expertise through a collection of focused operating companies with niche leadership positions and well-established brands in fragmented markets with flexible business models and established supply chains.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "q3-2",
+            "statement": "회사는 자신들이 들어가 있는 시장이 매우 까다로워서 전문성과 검증된 솔루션을 갖춘 파트너를 요구한다고 설명했다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "CECO Environmental 실적 보도자료 (2026-08-10)",
+                "publisher": "CECO Environmental Corp. (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/3197/000119312526341191/ceco-ex99_1.htm",
+                "date": "2026-08-10",
+                "quote": "Our most compelling markets are very demanding and require leading partners with expertise and proven solutions.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "salesMargin": [
+          {
+            "id": "q4-1",
+            "statement": "근거 없음(출처에 없는 숫자라 제거됨)",
+            "evidence_level": "no_source",
+            "sources": [
+              {
+                "title": "CECO Environmental 실적 보도자료 (2026-11-09)",
+                "publisher": "CECO Environmental Corp. (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/3197/000119312526452685/ceco-ex99_1.htm",
+                "date": "2026-11-09",
+                "quote": "The continued visibility we have in our $2.2 billion backlog – the vast majority of which is permitted and underway, our rapidly growing $9 billion sales pipeline, and our productivity and synergy initiatives reinforce my confidence in our strategy and my conviction in our ability to deliver significant long-term value creation.”",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ],
+            "statementOriginal": "회사는 21억 달러 잔고의 대부분이 인허가를 받고 이미 진행 중이며, 빠르게 커지는 90억 달러 영업 파이프라인과 생산성·시너지 과제가 전략의 근거라고 밝혔다.",
+            "stripped": true
+          },
+          {
+            "id": "q4-2",
+            "statement": "일회성을 뺀 회사 기준 영업이익률(비GAAP)은 3분기 매출의 13.8%로 1년 전 8.9%에서 올랐고, 회사는 매출총이익 증가가 판매·관리비 증가를 넘어선 결과라고 설명했다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "CECO Environmental 10-Q 경영진 설명 (2026-09-30 분기)",
+                "publisher": "CECO Environmental Corp. (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/3197/000119312526453470/ceco-20260930.htm",
+                "date": "2026-11-09",
+                "quote": "Non-GAAP operating income was $55.7 million for the three months ended September 30, 2026 compared with $17.5 million for the three months ended September 30, 2025. Non-GAAP operating income as a percentage of sales increased to 13.8% for the three months ended September 30, 2026 from 8.9% for the three months ended September 30, 2025. The increase in non-GAAP operating income is driven by the increase in gross profit, partially offset by the increase in selling and administrative expenses as described above",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "costProductivity": [
+          {
+            "id": "q5-1",
+            "statement": "회사는 관세 영향을 줄이려고 고객·공급업체와 계약 조건과 가격, 조달 지역, 물류 경로와 일정을 다시 맞추고 있다고 밝혔다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "CECO Environmental 10-Q 경영진 설명 (2026-09-30 분기)",
+                "publisher": "CECO Environmental Corp. (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/3197/000119312526453470/ceco-20260930.htm",
+                "date": "2026-11-09",
+                "quote": "To mitigate potential tariff-related impacts, we have worked strategically with customers and suppliers to optimize terms and pricing, sourcing locations, and logistics routes and schedules.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "q5-2",
+            "statement": "회사는 3분기 잉여현금흐름이 1.484억 달러로 1.373억 달러 개선됐고, 인수 시점 대비 레버리지(부채 비율)를 0.7배 낮춰 2.0배로 만들었다고 밝혔다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "CECO Environmental 실적 보도자료 (2026-11-09)",
+                "publisher": "CECO Environmental Corp. (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/3197/000119312526452685/ceco-ex99_1.htm",
+                "date": "2026-11-09",
+                "quote": "• Free cash flow of $148.4 million, a $137.3 million improvement; adjusted free cash flow of $154.4 million, a $135.4 million improvement, adjusted for cash payments relating to the Thermon transaction made during the quarter.\n• Leverage of 2.0X, a reduction of 0.7X from the closing date of the Thermon acquisition",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ]
+      },
+      "narrative": "새로운 것은 두 가지가 겹쳐 있다. 첫째는 대형 천연가스 발전 프로젝트에 들어가는 배출·배기 시스템 수요로, 회사는 3분기 수주 7.776억 달러(1년 전보다 234% 증가)의 증가분이 주로 여기서 왔다고 썼다. 둘째는 2026년 6월 1일 끝낸 Thermon 인수로, 이 사업은 Thermal Solutions 라는 새 부문이 되어 3분기 매출 1.485억 달러를 보탰다. 매출로 보면 발전 수요를 담은 Engineered Systems 부문이 3분기 1.943억 달러로 인수 효과를 뺀 유기 성장 34% 를 냈고, 이미 계약해 둔 잔고는 9월 말 21.935억 달러까지 늘어 앞으로 매출로 잡힐 몫이 보인다. 이익 쪽은 갈린다 — Engineered Systems 부문 이익률은 25.8%로 1년 전 20.8%에서 올랐지만, 새 Thermal Solutions 부문은 인수 재고를 다시 평가한 1670만 달러가 매출원가로 들어가 부문 이익률이 4.8%에 머물렀다. 그래서 회계 기준(GAAP) 순손실 200만 달러인데 일회성을 뺀 회사 기준 순이익(비GAAP)은 3430만 달러로 269% 늘었다. 코드 33 의 매출 가속(16.5% → 53.7% → 104.7%)은 이 두 동력이 만든 것이 맞지만, 순이익률이 계속 마이너스인 것도 같은 인수에서 나온 비용 때문이다. 기대치는 회사 가이던스가 2027년 매출 21~23억 달러(2026년 전망 중간값 대비 60% 넘는 성장), 조정 EBITDA 4.75~5.25억 달러(130% 넘는 성장)이고, 2026년 수주 전망은 25억 달러 초과로 올라갔다. 꺾을 수 있는 것은 회사가 직접 적었다 — 수주와 잔고가 대형 발전 프로젝트에 몰려 있고, 고객이 주문을 취소·지연할 권리가 있으며, 기대한 시너지가 늦어질 수 있다. 인수 차입으로 3분기 이자비용이 1110만 달러(1년 전 510만 달러)로 늘어난 것도 이익 회복 속도를 늦추는 요인이다.",
+      "watch": [
+        "4분기에 Thermal Solutions 부문 이익률이 3분기 4.8%에서 올라오는가 — 인수 재고 평가에 따른 매출원가가 끝나면 올라야 한다",
+        "수주잔고가 21.935억 달러에서 더 늘어나는지, 아니면 잔고가 매출로 바뀌는 속도가 수주를 앞질러 줄기 시작하는지",
+        "2027년 매출 21~23억 달러 가이던스를 유지하거나 올리는지 — 발전 프로젝트 지연·취소가 나오면 여기서 먼저 보인다",
+        "회계 기준(GAAP) 순이익이 흑자로 돌아서는 시점과, 인수·통합 비용이 실제로 줄어드는지"
+      ],
+      "sourceGap": "실적 발표 콜 원고와 국내 증권사 리포트는 읽지 못했다 — 부문별 수치는 10-Q 경영진 설명과 실적 보도자료에서만 확인했다.",
+      "factcheck": {
+        "verdict": "pass",
+        "removed": [],
+        "reasons": []
+      },
+      "status": "done",
+      "v": 2,
+      "researchedOn": "2026-12-08",
+      "asOf": "2026-11-09",
+      "why": "신규",
+      "docs": [
+        {
+          "label": "실적 보도자료 (2026-11-09)",
+          "url": "https://www.sec.gov/Archives/edgar/data/3197/000119312526452685/ceco-ex99_1.htm",
+          "filingDate": "2026-11-09"
+        },
+        {
+          "label": "실적 보도자료 (2026-08-10)",
+          "url": "https://www.sec.gov/Archives/edgar/data/3197/000119312526341191/ceco-ex99_1.htm",
+          "filingDate": "2026-08-10"
+        },
+        {
+          "label": "10-Q 경영진 설명 (2026-11-09)",
+          "url": "https://www.sec.gov/Archives/edgar/data/3197/000119312526453470/ceco-20260930.htm",
+          "filingDate": "2026-11-09"
+        }
+      ],
+      "code33": {
+        "rows": [
+          {
+            "periodEnd": "2026-09-30",
+            "revenueYoy": 104.7,
+            "netIncomeYoy": -234.6,
+            "netMargin": -0.5
+          },
+          {
+            "periodEnd": "2026-06-30",
+            "revenueYoy": 53.7,
+            "netIncomeYoy": -465.6,
+            "netMargin": -12.2
+          },
+          {
+            "periodEnd": "2026-03-31",
+            "revenueYoy": 16.5,
+            "netIncomeYoy": -101.1,
+            "netMargin": -0.2
+          }
+        ],
+        "rising": {
+          "revenue": true,
+          "netIncome": false,
+          "netMargin": false
+        },
+        "all": false
+      },
+      "quarters": [
+        {
+          "periodEnd": "2026-09-30",
+          "revenue": 404428000,
+          "netIncome": -2018000,
+          "yoy": {
+            "revenue": 104.7,
+            "profit": 11.9,
+            "netIncome": -234.6,
+            "priorEnd": "2025-09-30"
+          }
+        },
+        {
+          "periodEnd": "2026-06-30",
+          "revenue": 284961000,
+          "netIncome": -34768000,
+          "yoy": {
+            "revenue": 53.7,
+            "profit": -283.7,
+            "netIncome": -465.6,
+            "priorEnd": "2025-06-30"
+          }
+        },
+        {
+          "periodEnd": "2026-03-31",
+          "revenue": 205919000,
+          "netIncome": -398000,
+          "yoy": {
+            "revenue": 16.5,
+            "profit": -97,
+            "netIncome": -101.1,
+            "priorEnd": "2025-03-31"
+          }
+        },
+        {
+          "periodEnd": "2025-12-31",
+          "revenue": 214694000,
+          "netIncome": 3058000,
+          "yoy": {
+            "revenue": 35.4,
+            "profit": 46.6,
+            "netIncome": -37.3,
+            "priorEnd": "2024-12-31"
+          }
+        }
+      ],
+      "consensus": {
+        "saleCy": 73.89,
+        "saleNy": 60.94,
+        "epsCy": 145.6,
+        "epsNy": 110.9
       }
     }
   }
