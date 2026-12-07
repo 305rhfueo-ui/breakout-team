@@ -270,15 +270,16 @@ function dashboardData(groups, { holdings, updated, source }) {
     }) };
 }
 
-async function run({ force = false, send = true, dry = false, ai = true, publish = true } = {}) {
+// list·seenFile·board: 팀2 봇이 '매수할게' 종목을 따로 부를 때 (2026-12-07) — 1팀 대시보드는 건드리지 않고, 새 소식 기록도 따로 둔다
+async function run({ force = false, send = true, dry = false, ai = true, publish = true, list = null, seenFile = SEEN_FILE, board = true } = {}) {
   const { notify } = require('./lib/notify');
   if (!lock()) { if (force && send) await notify('⏳ 보유 종목 소식을 지금 확인하는 중입니다 — 잠시 뒤 결과가 옵니다.'); return { ok: false, busy: true }; }
   try {
     const d = today();
     const when = new Date().toLocaleString('ko-KR', { timeZone: 'Asia/Seoul', month: 'numeric', day: 'numeric', hour: '2-digit', minute: '2-digit' });
-    const H = await loadHoldings();
+    const H = list ? { ok: true, list, source: 'team2' } : await loadHoldings();
     if (!H.ok) { if (send) await notify('⚠️ 보유 종목 목록(trading-journal)을 읽지 못했습니다 — 다음 확인 때 다시 시도합니다.'); return { ok: false, error: 'holdings' }; }
-    const seen = prune(readJson(SEEN_FILE, null) || {}, d);
+    const seen = prune(readJson(seenFile, null) || {}, d);
     const sums = readJson(SUM_FILE, null) || {};
     const groups = [];
     for (const h of H.list) {
@@ -317,9 +318,10 @@ async function run({ force = false, send = true, dry = false, ai = true, publish
     if (send) for (const m of msgs) await notify(m);
     if (!dry) {
       for (const g of groups) remember(seen, g.ticker, g.all, d);
-      writeJson(SEEN_FILE, seen);
+      writeJson(seenFile, seen);
       for (const [k, v] of Object.entries(sums)) if (v.at && daysBetween(v.at, d) > KEEP_DAYS) delete sums[k];
       writeJson(SUM_FILE, sums);
+      if (!board) return { ok: true, holdings: H.list, groups, messages: msgs };
       // 대시보드 파일 — 내용이 바뀌었을 때만 쓰고, 그 파일만 커밋·push (밤 루프·아침 실행 파일은 건드리지 않는다)
       const file = path.join(paths.dashboardData, 'holdings.js');
       const data = dashboardData(groups, { holdings: H.list, updated: new Date().toISOString(), source: H.source });
