@@ -76,7 +76,7 @@ const TASK = (x) => `너는 블로그 주인의 "매수 전 점검" 글을 대�
 - "## 7. 정리" — 지우 판정과 한 줄 결론, 다시 볼 조건
 제목: "(BO, 단기용) ${x.ticker} 매수 전 점검 — 한 줄 요지" (요지에 "시장 빼고 체크리스트 통과" 같은 사실을 담는다)`;
 
-async function writeAndPublish(x, { dry = false, day = today(), sc } = {}) {
+async function writeAndPublish(x, { dry = false, day = today(), sc, text = null } = {}) {   // text: 다른 봇(팀2)이 부를 때 쓸 알림 글 ({{URL}} 자리)
   const dir = dirOf(day), tag = tagOf(x.ticker);
   const input = readJson(path.join(dir, `${tag}.json`), null), rec = readJson(path.join(dir, `${tag}-final.json`), null);
   if (!input || !rec) return { ok: false, error: '심층분석 결과 없음' };
@@ -101,7 +101,7 @@ async function writeAndPublish(x, { dry = false, day = today(), sc } = {}) {
   say('T13', `${x.ticker} 점검 글: ${W.title} · ${W.lines.length}줄 · 숫자 대조 삭제 ${W.cut.length} → ${out}`);
   if (dry) return { ok: true, dry: true, dir: out, title: W.title };
   const r = await TS.post({ team: 't13', title: W.title, lines: W.lines, images, category: TS.CATEGORY.analysis || TS.CATEGORY.company,
-    text: message(x, sc, { ok: true, telegram: W.telegram, url: '{{URL}}', rec }),
+    text: text || message(x, sc, { ok: true, telegram: W.telegram, url: '{{URL}}', rec }),
     entry: { ticker: x.ticker, breakDate: x.num.breakDate, verdict: rec ? rec.verdict : null, title: W.title, at: day },
     rec: { file: HITS_FILE, root: 'hits', key: `${x.ticker}|${x.num.breakDate}` } });
   return { ...r, title: W.title, dir: out, rec, error: r.error && `티스토리 발행 실패: ${r.error}` };
