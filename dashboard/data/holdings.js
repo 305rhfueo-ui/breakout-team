@@ -1,5 +1,5 @@
 window.HOLDINGS_DATA = {
-  "updated": "2026-12-07T22:10:08.284Z",
+  "updated": "2026-12-08T13:00:05.105Z",
   "source": "trades.json",
   "sourceUrl": "https://305rhfueo-ui.github.io/trading-journal/",
   "holdings": [
@@ -15,7 +15,7 @@ window.HOLDINGS_DATA = {
           "publisher": "MarketBeat",
           "ko": "번스타인, 팔란티어 목표가 274달러로 아웃퍼폼 개시",
           "tone": "good",
-          "isNew": true,
+          "isNew": false,
           "headline": "번스타인, 팔란티어 목표가 274달러로 아웃퍼폼 개시",
           "easy": "번스타인 SocGen 그룹이 11월 30일 팔란티어(PLTR)에 대해 투자의견 아웃퍼폼, 목표주가 274달러로 분석을 시작했다. 목표가는 약 179달러 수준이던 주가 대비 50% 넘는 상승 여력을 뜻한다. 제목에는 3억 달러 규모의 폴란드 계약도 언급됐지만, 본문이 없어 세부 내용은 기사에 안 나왔다.",
           "whyMatters": "보유 포지션에는 월가의 강한 긍정 평가라 우호적인 소식이다. 다만 목표가는 증권사 전망일 뿐 실제 주가를 보장하지 않는다.",
