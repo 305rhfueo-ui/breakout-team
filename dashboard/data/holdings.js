@@ -1,5 +1,5 @@
 window.HOLDINGS_DATA = {
-  "updated": "2026-12-08T13:00:05.105Z",
+  "updated": "2026-12-08T22:10:10.924Z",
   "source": "trades.json",
   "sourceUrl": "https://305rhfueo-ui.github.io/trading-journal/",
   "holdings": [
@@ -7,6 +7,21 @@ window.HOLDINGS_DATA = {
       "ticker": "PLTR",
       "side": "long",
       "items": [
+        {
+          "type": "news",
+          "title": "Palantir's U.S. Commercial Revenues Soar 148%: Will the Momentum Last?",
+          "url": "https://www.nasdaq.com/articles/palantirs-us-commercial-revenues-soar-148-will-momentum-last",
+          "date": "2026-12-08",
+          "publisher": "Zacks",
+          "ko": "팔란티어 미국 상업 매출이 3분기 148% 급증",
+          "tone": "good",
+          "isNew": true,
+          "headline": "팔란티어 미국 상업 매출이 3분기 148% 급증",
+          "easy": "제목과 요약 기준으로, 팔란티어(PLTR)의 2026년 3분기 미국 상업 부문 매출이 148% 늘었다. 기업의 AI 도입이 빨라지고 정부 수요도 탄탄하기 때문이라고 한다. 이 기세가 이어질지가 기사의 주제인데, 본문은 읽지 못해 세부 내용은 기사에 안 나왔다.",
+          "whyMatters": "PLTR을 보유한 입장에서는 성장 기대를 뒷받침하는 소식이다. 다만 이 성장세가 계속될지는 이 요약만으로 알 수 없다.",
+          "quote": null,
+          "read": false
+        },
         {
           "type": "news",
           "title": "Palantir’s $300 Million Poland Deal May Reveal What Wall Street Is Missing",
@@ -79,21 +94,6 @@ window.HOLDINGS_DATA = {
           "headline": "팔란티어, 고점 대비 13% 하락… 필자가 사고 싶은 가격 제시",
           "easy": "팔란티어 주가가 고점보다 13% 내려왔다는 투자 칼럼입니다. 제목과 요약에 따르면 최근 3년간 성장세가 가속됐다는 점을 짚고, 필자가 매수하고 싶은 가격대를 제시한 글입니다. 본문은 확인하지 못해 구체적인 가격이나 근거는 기사에 안 나왔습니다.",
           "whyMatters": "보유 중이라면 고점 대비 조정 구간이라는 점을 확인할 수 있는 정도의 개인 의견 글이며, 실적이나 사업 변화 같은 새 사실은 담겨 있지 않습니다.",
-          "quote": null,
-          "read": false
-        },
-        {
-          "type": "news",
-          "title": "Palantir Stock Nearly Flat Over a Year: Is PLTR Worth Buying Now?",
-          "url": "https://www.nasdaq.com/articles/palantir-stock-nearly-flat-over-year-pltr-worth-buying-now",
-          "date": "2026-12-02",
-          "publisher": "Zacks",
-          "ko": "팔란티어 주가가 1년째 제자리, 매수 적절성 논쟁",
-          "tone": "neutral",
-          "isNew": false,
-          "headline": "팔란티어 주가가 1년째 제자리, 매수 적절성 논쟁",
-          "easy": "기사 제목은 팔란티어(PLTR) 주가가 1년간 거의 변동이 없었다고 전한다. 요약에 따르면 AI 도입 가속, 상업 부문 확대, 강한 현금 창출이 성장을 뒷받침한다. 다만 높은 밸류에이션 때문에 신중할 필요가 있다고 평가한다. 본문은 제공되지 않아 세부 내용은 기사에 안 나왔다.",
-          "whyMatters": "가격이 올라야 이익인 보유자에게는 사업 성장 요인과 높은 밸류에이션 부담이 함께 언급된 중립적 소식이다. 1년간 주가가 정체됐다는 점은 확인할 만하다.",
           "quote": null,
           "read": false
         },
