@@ -2,6 +2,12 @@
  "ticker": "OC",
  "news": [
   {
+   "title": "Is Trending Stock Owens Corning Inc (OC) a Buy Now?",
+   "url": "https://www.nasdaq.com/articles/trending-stock-owens-corning-inc-oc-buy-now",
+   "date": "2026-12-09",
+   "publisher": "Zacks"
+  },
+  {
    "title": "OC Makes Bullish Cross Above Critical Moving Average",
    "url": "https://www.nasdaq.com/articles/oc-makes-bullish-cross-above-critical-moving-average",
    "date": "2026-12-08",
@@ -20,22 +26,10 @@
    "publisher": "Zacks"
   },
   {
-   "title": "Owens Corning's Stock Slump May Have a Silver Lining for Dividend Investors",
-   "url": "https://www.nasdaq.com/articles/owens-cornings-stock-slump-may-have-silver-lining-dividend-investors",
-   "date": "2026-11-21",
-   "publisher": "MarketBeat"
-  },
-  {
    "title": "Owens Corning Inc (OC) is Attracting Investor Attention: Here is What You Should Know",
    "url": "https://www.nasdaq.com/articles/owens-corning-inc-oc-attracting-investor-attention-here-what-you-should-know-0",
    "date": "2026-11-11",
    "publisher": "Zacks"
-  },
-  {
-   "title": "Owens Corning Q3 Earnings Call Highlights",
-   "url": "https://www.nasdaq.com/articles/owens-corning-q3-earnings-call-highlights",
-   "date": "2026-11-07",
-   "publisher": "MarketBeat"
   },
   {
    "title": "Owens Corning (OC) Q3 2026 Earnings Call Transcript",
@@ -44,10 +38,31 @@
    "publisher": "The Motley Fool"
   },
   {
-   "title": "Owens Corning Announces Third-Quarter 2026 Results",
-   "url": "https://www.nasdaq.com/articles/owens-corning-announces-third-quarter-2026-results",
+   "title": "Owens Corning (OC) Q3 Earnings and Revenues Miss Estimates",
+   "url": "https://www.nasdaq.com/articles/owens-corning-oc-q3-earnings-and-revenues-miss-estimates",
    "date": "2026-11-04",
-   "publisher": "Fintel"
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Owens Corning Stock Pops 9.5% as an Activist Pushes a Sale",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/owens-corning-stock-pops-9-204245076.html",
+   "date": "2026-12-09",
+   "publisher": "24/7 Wall St.",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Is Trending Stock Owens Corning Inc (OC) a Buy Now?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/trending-stock-owens-corning-inc-130006065.html",
+   "date": "2026-12-09",
+   "publisher": "Zacks",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Deutsche Bank Raises Price Target on Owens Corning to $165 From $134, Keeps Buy Rating",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/deutsche-bank-raises-price-target-121425690.html",
+   "date": "2026-12-09",
+   "publisher": "MT Newswires",
+   "via": "Yahoo"
   },
   {
    "title": "Owens Corning Soars 10% as Activist Ancora Urges Strategic Review, Citing “Heavily Discounted Shares”",
@@ -90,149 +105,102 @@
    "date": "2026-12-05",
    "publisher": "Simply Wall St.",
    "via": "Yahoo"
-  },
-  {
-   "title": "Owens Corning Announces Quarterly Dividend Increase",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/owens-corning-announces-quarterly-dividend-213000246.html",
-   "date": "2026-12-03",
-   "publisher": "Business Wire",
-   "via": "Yahoo"
-  },
-  {
-   "title": "Underground Pipe Insulation Systems Market Report 2026-2030 | Capitalize on 8.8% CAGR as BASF, Saint-Gobain, Covestro, Owens Corning and Kingspan Advance Smart Infrastructure",
-   "url": "https://finance.yahoo.com/energy/articles/underground-pipe-insulation-systems-market-143900165.html",
-   "date": "2026-12-01",
-   "publisher": "GlobeNewswire",
-   "via": "Yahoo"
   }
  ],
  "filings": [
   {
    "form": "8-K",
    "filingDate": "2026-11-04",
+   "reportDate": "2026-11-04",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
    "itemsKo": [
     "실적 발표",
     "재무제표·첨부"
    ],
    "isEarnings": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/1370946/000137094626000223/oc-20261104.htm"
+   "url": "https://www.sec.gov/Archives/edgar/data/1370946/000137094626000223/oc-20261104.htm",
+   "description": "8-K"
   },
   {
    "form": "8-K",
    "filingDate": "2026-09-16",
+   "reportDate": "2026-09-16",
+   "items": [
+    "5.02"
+   ],
    "itemsKo": [
     "임원 변동"
    ],
    "isEarnings": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/1370946/000137094626000211/oc-20260916.htm"
+   "url": "https://www.sec.gov/Archives/edgar/data/1370946/000137094626000211/oc-20260916.htm",
+   "description": "8-K"
   },
   {
    "form": "8-K",
    "filingDate": "2026-08-05",
+   "reportDate": "2026-08-05",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
    "itemsKo": [
     "실적 발표",
     "재무제표·첨부"
    ],
    "isEarnings": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/1370946/000137094626000175/oc-20260805.htm"
+   "url": "https://www.sec.gov/Archives/edgar/data/1370946/000137094626000175/oc-20260805.htm",
+   "description": "8-K"
   },
   {
    "form": "8-K",
    "filingDate": "2026-07-29",
+   "reportDate": "2026-07-24",
+   "items": [
+    "5.02"
+   ],
    "itemsKo": [
     "임원 변동"
    ],
    "isEarnings": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/1370946/000137094626000169/oc-20260724.htm"
+   "url": "https://www.sec.gov/Archives/edgar/data/1370946/000137094626000169/oc-20260724.htm",
+   "description": "8-K"
   },
   {
    "form": "8-K",
    "filingDate": "2026-05-06",
+   "reportDate": "2026-05-06",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
    "itemsKo": [
     "실적 발표",
     "재무제표·첨부"
    ],
    "isEarnings": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/1370946/000137094626000143/oc-20260506.htm"
+   "url": "https://www.sec.gov/Archives/edgar/data/1370946/000137094626000143/oc-20260506.htm",
+   "description": "8-K"
   },
   {
    "form": "8-K",
    "filingDate": "2026-05-01",
+   "reportDate": "2026-04-28",
+   "items": [
+    "5.02"
+   ],
    "itemsKo": [
     "임원 변동"
    ],
    "isEarnings": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/1370946/000137094626000140/oc-20260428.htm"
+   "url": "https://www.sec.gov/Archives/edgar/data/1370946/000137094626000140/oc-20260428.htm",
+   "description": "8-K"
   }
  ],
- "financials": {
-  "profitLabel": "영업이익",
-  "marginLabel": "영업이익률",
-  "unit": "USD",
-  "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001370946&type=10-Q",
-  "quarters": [
-   {
-    "periodEnd": "2026-09-30",
-    "derived": false,
-    "revenue": 2489000000,
-    "profit": -152000000,
-    "netIncome": -250000000,
-    "margin": -6.1,
-    "yoy": {
-     "revenue": -7.3,
-     "profit": 53.5,
-     "netIncome": 49.4,
-     "priorEnd": "2025-09-30"
-    }
-   },
-   {
-    "periodEnd": "2026-06-30",
-    "derived": false,
-    "revenue": 2756000000,
-    "profit": 482000000,
-    "netIncome": 226000000,
-    "margin": 17.5,
-    "yoy": {
-     "revenue": 0.3,
-     "profit": -4.6,
-     "netIncome": -37.7,
-     "priorEnd": "2025-06-30"
-    }
-   },
-   {
-    "periodEnd": "2026-03-31",
-    "derived": false,
-    "revenue": 2265000000,
-    "profit": 120000000,
-    "netIncome": -105000000,
-    "margin": 5.3,
-    "yoy": {
-     "revenue": -10.5,
-     "profit": -70.5,
-     "netIncome": -12.9,
-     "priorEnd": "2025-03-31"
-    }
-   },
-   {
-    "periodEnd": "2025-12-31",
-    "derived": true,
-    "revenue": 2142000000,
-    "profit": -225000000,
-    "netIncome": -298000000,
-    "margin": -10.5,
-    "yoy": {
-     "revenue": -16.8,
-     "profit": -204.2,
-     "netIncome": -15.5,
-     "priorEnd": "2024-12-31"
-    }
-   }
-  ]
- },
- "krReports": {
-  "total": 0,
-  "reports": []
- },
+ "financials": null,
+ "krReports": null,
  "site": {
   "targetStatus": false,
   "saleCy": -4.97,

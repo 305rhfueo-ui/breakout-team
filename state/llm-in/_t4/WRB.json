@@ -1,0 +1,179 @@
+{
+ "ticker": "WRB",
+ "news": [
+  {
+   "title": "RNR or WRB: Which Is the Better Value Stock Right Now?",
+   "url": "https://www.nasdaq.com/articles/rnr-or-wrb-which-better-value-stock-right-now",
+   "date": "2026-12-03",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Why Is W.R. Berkley (WRB) Up 6% Since Last Earnings Report?",
+   "url": "https://www.nasdaq.com/articles/why-wr-berkley-wrb-6-last-earnings-report",
+   "date": "2026-11-18",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "W. R. Berkley Corporation Declares Special and Regular Quarterly Cash Dividends",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/w-r-berkley-corporation-declares-211500720.html",
+   "date": "2026-12-04",
+   "publisher": "Business Wire",
+   "via": "Yahoo"
+  },
+  {
+   "title": "CINF's Underwriting Discipline to Aid Profitability Despite Cat Losses",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/cinfs-underwriting-discipline-aid-profitability-153000151.html",
+   "date": "2026-12-04",
+   "publisher": "Zacks",
+   "via": "Yahoo"
+  },
+  {
+   "title": "RNR or WRB: Which Is the Better Value Stock Right Now?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/rnr-wrb-better-value-stock-154002797.html",
+   "date": "2026-12-03",
+   "publisher": "Zacks",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Josh Brown Likes These 2 Insurance Stocks Ahead of the Next AI Market Scare",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/josh-brown-likes-2-insurance-144731795.html",
+   "date": "2026-12-02",
+   "publisher": "24/7 Wall St.",
+   "via": "Yahoo"
+  },
+  {
+   "title": "This Insurance Stock Shows Exceptional Relative Strength. Is It Actionable Now?",
+   "url": "https://finance.yahoo.com/m/2134a0b4-c212-3cb1-b67d-5cc48d533b57/this-insurance-stock-shows.html",
+   "date": "2026-11-27",
+   "publisher": "Investor's Business Daily",
+   "via": "Yahoo"
+  }
+ ],
+ "filings": [
+  {
+   "form": "8-K",
+   "filingDate": "2026-10-19",
+   "reportDate": "2026-10-19",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/11544/000001154426000046/wrb-20261019.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-07-20",
+   "reportDate": "2026-07-20",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/11544/000001154426000033/wrb-20260720.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-06-26",
+   "reportDate": "2026-06-26",
+   "items": [
+    "5.02"
+   ],
+   "itemsKo": [
+    "임원 변동"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/11544/000001154426000030/wrb-20260626.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-06-11",
+   "reportDate": "2026-06-09",
+   "items": [
+    "1.01",
+    "2.03",
+    "9.01"
+   ],
+   "itemsKo": [
+    "중요 계약 체결",
+    "2.03",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/11544/000001154426000020/wrb-20260609.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-06-10",
+   "reportDate": "2026-06-09",
+   "items": [
+    "8.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "기타 중요사건",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/11544/000001154426000016/wrb-20260609.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-06-05",
+   "reportDate": "2026-06-03",
+   "items": [
+    "5.07"
+   ],
+   "itemsKo": [
+    "주주총회 표결"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/11544/000001154426000013/wrb-20260603.htm",
+   "description": "8-K"
+  }
+ ],
+ "financials": null,
+ "krReports": null,
+ "site": {
+  "targetStatus": false,
+  "saleCy": 2.64,
+  "saleNy": 2.95,
+  "epsCy": 14.21,
+  "epsNy": -2.03,
+  "cyTrend": -0.04,
+  "nyTrend": -0.16,
+  "newHigh52": false,
+  "bbCenterBrk5d": false,
+  "fs": {
+   "sale": [
+    1.23,
+    4.03,
+    1.47
+   ],
+   "ni": [
+    12.7,
+    23.38,
+    -21.97
+   ],
+   "opm": [
+    16.33,
+    17.55,
+    16.22
+   ],
+   "updated": "2026-09-08 08:39:14"
+  }
+ }
+}

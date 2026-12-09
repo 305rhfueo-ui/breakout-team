@@ -1,0 +1,837 @@
+{
+ "ticker": "AVAV",
+ "date": "2026-12-10",
+ "session": "2026-12-09",
+ "source": "list",
+ "plan": {
+  "ticker": "AVAV",
+  "name": "에어로바이런먼트",
+  "sector": "Industrials",
+  "industry": "Aerospace & Defense",
+  "price": 140.0500030517578,
+  "grade": "C",
+  "state": "post",
+  "pivot": 138.43,
+  "stop": 131.84,
+  "distToPivotPct": 1.17,
+  "distToPivotAdr": 0.17,
+  "riskPerSharePct": 4.76,
+  "adrPct": 6.95,
+  "extensionAdr": 3.59,
+  "breakDate": "2026-12-09",
+  "metrics": {
+   "baseBars": 31,
+   "baseWeeks": 6.2,
+   "depthPct": 39.1,
+   "priorMovePct": 22.3,
+   "higherLows": 0,
+   "contraction": 0.89,
+   "closeRange10Adr": 2.9,
+   "surf10": 0.7,
+   "surf20": 0.13,
+   "slope20": -2.71,
+   "baseLow": 84.27,
+   "lastSwingLow": 84.27
+  },
+  "reasons": [
+   "✗ 선행 상승 +22%",
+   "베이스 6.2주",
+   "✗ 깊이 39.1%",
+   "✗ 저점 상승 0회",
+   "진폭 0.89배 · 10일 종가폭 2.9 ADR",
+   "10일선 +0.7 ADR · 20일선 +0.1 ADR",
+   "✗ 20일선 기울기 -2.71%"
+  ],
+  "earnings": null
+ },
+ "site": {
+  "rs": {
+   "m1": {
+    "v": 0.16523404964242125,
+    "pct": 95.71686203787195
+   },
+   "m3": {
+    "v": -0.03669709005909687,
+    "pct": 27.547339945897203
+   },
+   "m6": {
+    "v": -0.05879818415160326,
+    "pct": 20.153291253381425
+   }
+  },
+  "ret1m": 13.4,
+  "ret3m": -10.79,
+  "ret6m": -17.43,
+  "marketCap": "5.06B",
+  "volx": 6.69,
+  "volSurgeWk": 6.82,
+  "high52": 34.3,
+  "newHigh52": false,
+  "adr": 6.95,
+  "div50": 18.81,
+  "div200": -13.29,
+  "targetStatus": false,
+  "saleCy": 11.44,
+  "saleNy": 15.36,
+  "epsCy": -1.75,
+  "epsNy": 36.01,
+  "cyTrend": -0.24,
+  "nyTrend": 0.35,
+  "est": {
+   "cyCur": 3.25223,
+   "cy30": 3.26015,
+   "nyCur": 4.42352,
+   "ny30": 4.40823
+  },
+  "fs": {
+   "sale": [
+    5.68,
+    133.27,
+    143.41
+   ],
+   "ni": [
+    "적자축소",
+    279.1,
+    "적자확대"
+   ],
+   "opm": [
+    -2.26,
+    8.87,
+    -65.79
+   ],
+   "updated": "2026-09-21 06:45:19"
+  },
+  "qualifiedBy": [],
+  "top2Since": {
+   "m1": null,
+   "m3": null,
+   "m6": null
+  },
+  "top2Streak": {
+   "m1": 0,
+   "m3": 0,
+   "m6": 0
+  }
+ },
+ "eye": null,
+ "detail": {
+  "fetchedAt": "2026-12-10",
+  "nameKo": "에어로바이런먼트",
+  "nameEn": "AEROVIRONMENT INC",
+  "financials": {
+   "profitLabel": "영업이익",
+   "marginLabel": "영업이익률",
+   "unit": "USD",
+   "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001368622&type=10-Q",
+   "quarters": [
+    {
+     "periodEnd": "2026-10-31",
+     "derived": false,
+     "revenue": 549470000,
+     "profit": 7145000,
+     "netIncome": 12827000,
+     "margin": 1.3,
+     "yoy": {
+      "revenue": 16.3,
+      "profit": 123.6,
+      "netIncome": 175,
+      "priorEnd": "2025-11-01"
+     }
+    },
+    {
+     "periodEnd": "2026-08-01",
+     "derived": false,
+     "revenue": 480490000,
+     "profit": -10871000,
+     "netIncome": -5066000,
+     "margin": -2.3,
+     "yoy": {
+      "revenue": 5.7,
+      "profit": 84.3,
+      "netIncome": 92.5,
+      "priorEnd": "2025-08-02"
+     }
+    },
+    {
+     "periodEnd": "2026-04-30",
+     "derived": true,
+     "revenue": 641616000,
+     "profit": 56941000,
+     "netIncome": 63174000,
+     "margin": 8.9,
+     "yoy": {
+      "revenue": 133.3,
+      "profit": 312.1,
+      "netIncome": 279.1,
+      "priorEnd": "2025-04-30"
+     }
+    },
+    {
+     "periodEnd": "2026-01-31",
+     "derived": false,
+     "revenue": 408045000,
+     "profit": -268440000,
+     "netIncome": -243823000,
+     "margin": -65.8,
+     "yoy": {
+      "revenue": 143.4,
+      "profit": -8595.8,
+      "netIncome": -13801,
+      "priorEnd": "2025-01-25"
+     }
+    }
+   ]
+  },
+  "news": {
+   "items": [
+    {
+     "title": "AeroVironment: 3 Key Takeaways for Long-Term Investors",
+     "url": "https://www.nasdaq.com/articles/aerovironment-3-key-takeaways-long-term-investors",
+     "date": "2026-12-09",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "AeroVironment (AVAV) Q2 2027 Earnings Call Transcript",
+     "url": "https://www.nasdaq.com/articles/aerovironment-avav-q2-2027-earnings-call-transcript",
+     "date": "2026-12-09",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "Can AVAV's New Air Force Laser Order Broaden Its LOCUST Opportunity?",
+     "url": "https://www.nasdaq.com/articles/can-avavs-new-air-force-laser-order-broaden-its-locust-opportunity",
+     "date": "2026-12-09",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Should You Buy AVAV as Funded Orders Grow but Cash Demands Persist?",
+     "url": "https://www.nasdaq.com/articles/should-you-buy-avav-funded-orders-grow-cash-demands-persist",
+     "date": "2026-12-09",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "AVAV Falls 33.4% in 3 Months: Does the Discount Justify Buying Now?",
+     "url": "https://www.nasdaq.com/articles/avav-falls-334-3-months-does-discount-justify-buying-now",
+     "date": "2026-12-09",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Here's What Key Metrics Tell Us About AeroVironment (AVAV) Q2 Earnings",
+     "url": "https://www.nasdaq.com/articles/heres-what-key-metrics-tell-us-about-aerovironment-avav-q2-earnings",
+     "date": "2026-12-08",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "AeroVironment, Inc. Reports Fiscal 2027 Second Quarter Results",
+     "url": "https://www.nasdaq.com/articles/aerovironment-inc-reports-fiscal-2027-second-quarter-results",
+     "date": "2026-12-08",
+     "publisher": "Fintel"
+    },
+    {
+     "title": "AeroVironment (AVAV) Tops Q2 Earnings and Revenue Estimates",
+     "url": "https://www.nasdaq.com/articles/aerovironment-avav-tops-q2-earnings-and-revenue-estimates",
+     "date": "2026-12-08",
+     "publisher": "Zacks"
+    }
+   ]
+  },
+  "filings": [
+   {
+    "form": "8-K",
+    "filingDate": "2026-12-08",
+    "itemsKo": [
+     "실적 발표",
+     "Reg FD 공시",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1368622/000110465926135575/avav-20261208x8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-11-04",
+    "itemsKo": [
+     "중요 계약 체결",
+     "2.03"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1368622/000110465926122416/tm2628954d1_8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-09-30",
+    "itemsKo": [
+     "주주총회 표결"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1368622/000110465926112083/tm2626631d1_8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-09-09",
+    "itemsKo": [
+     "실적 발표",
+     "Reg FD 공시",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1368622/000110465926106304/avav-20260909x8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-08-07",
+    "itemsKo": [
+     "임원 변동",
+     "Reg FD 공시",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1368622/000110465926092413/tm2622497d1_8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-07-29",
+    "itemsKo": [
+     "임원 변동",
+     "Reg FD 공시",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1368622/000110465926087871/tm2621437d1_8k.htm"
+   }
+  ],
+  "krReports": {
+   "total": 3,
+   "reports": [
+    {
+     "date": "2026-07-01",
+     "broker": "키움증권",
+     "analyst": "김승혁",
+     "title": "[에어로바이런먼트 (NAS:AVAV)] 의심을 안심으로",
+     "summary": "- 에어로바이런먼트는 무인기, 자폭 드론, 안티드론 솔루션 등을 개발하는 방산 기업- FY4Q26 실적은 매출 YoY 133% 증가와 마진 22% 회복으로 시장 기대치를 상회- 전분기 이후 부진한 흐름은 회복 가능하나, 추세적 상승은 대형 수주 소식이 필요",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlglzlckckglgigcgxegec.pdf",
+     "pages": "10"
+    },
+    {
+     "date": "2026-03-13",
+     "broker": "키움증권",
+     "analyst": "김승혁",
+     "title": "[에어로바이런먼트 (NAS:AVAV)] 힘들 때 웃는 자가 일류다",
+     "summary": "- 에어로바이런먼트는 무인기, 자폭 드론, 안티드론 솔루션 등을 개발하는 방산 기업- FY3Q26 실적은 정부 셧다운과 일회성 프로그램 중단 등으로 시장 기대치를 하회- 탄탄한 수주 잔고, 대규모 국방 계약, 생산 능력 확장 기반 중장기적 실적 회복 전망",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqqiixikklcgkekgcgxegec.pdf",
+     "pages": "11"
+    },
+    {
+     "date": "2025-12-11",
+     "broker": "키움증권",
+     "analyst": "조민주",
+     "title": "[에어로바이런먼트 (NAS:AVAV)] 반등의 조건은 마진 개선",
+     "summary": "- 무인항공기, 사이버 보안, 우주 및 지향성 에너지까지 아우르는 차세대 방위 기업- FY2Q26 실적 컨센서스 대비 매출액 +1.8%, EBITDA 마진 -4.9%p, EPS -42.3%- 매출액은 계속해서 최고치 경신 중이나 이익 개선 흐름이 부재하다는 점이 우려",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqxzklmmlqzegmkgcgxegec.pdf",
+     "pages": "7"
+    }
+   ]
+  }
+ },
+ "detailNote": null,
+ "reportPdfs": [
+  {
+   "file": "AVAV-report1.pdf",
+   "broker": "키움증권",
+   "analyst": "김승혁",
+   "date": "2026-07-01",
+   "title": "[에어로바이런먼트 (NAS:AVAV)] 의심을 안심으로",
+   "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlglzlckckglgigcgxegec.pdf",
+   "pages": "10"
+  },
+  {
+   "file": "AVAV-report2.pdf",
+   "broker": "키움증권",
+   "analyst": "조민주",
+   "date": "2025-12-11",
+   "title": "[에어로바이런먼트 (NAS:AVAV)] 반등의 조건은 마진 개선",
+   "pdfUrl": "https://rreport.einfomax.co.kr/report/eqxzklmmlqzegmkgcgxegec.pdf",
+   "pages": "7"
+  }
+ ],
+ "cnbc": [
+  {
+   "title": "Stocks making the biggest moves after hours: AeroVironment, Lululemon, Synopsys & more",
+   "url": "https://www.cnbc.com/2026/12/08/stocks-moving-the-most-today-live-updates.html",
+   "date": "2026-12-08",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Stocks making the biggest moves midday: Oracle, AeroVironment, Micron & more",
+   "url": "https://www.cnbc.com/2026/09/10/stocks-making-the-biggest-moves-midday-orcl-avav-aeo-mu-m.html",
+   "date": "2026-09-10",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Stocks making the biggest moves premarket: Macy's, Meta, Apple, Novartis, more",
+   "url": "https://www.cnbc.com/2026/09/10/stocks-making-the-biggest-moves-premarket-.html",
+   "date": "2026-09-10",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Stocks making the biggest moves after hours: AeroVironment, American Eagle",
+   "url": "https://www.cnbc.com/2026/09/09/stocks-making-the-biggest-moves-after-hours-avav-aeo-coo.html",
+   "date": "2026-09-09",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Cramer's lightning round: Buy Howmet Aerospace",
+   "url": "https://www.cnbc.com/2026/09/02/cramers-lightning-round-buy-howmet-aerospace.html",
+   "date": "2026-09-02",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Stocks making the biggest moves midday: Sandisk, Applied Materials, Reddit",
+   "url": "https://www.cnbc.com/2026/08/14/stocks-making-the-biggest-moves-midday-sndk-amat-avav-csco-rddt.html",
+   "date": "2026-08-14",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Drone stocks rally after Trump orders tariffs on foreign-made components",
+   "url": "https://www.cnbc.com/2026/08/14/drone-stocks-trump-tariffs.html",
+   "date": "2026-08-14",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Cramer's lightning round: Buy Carpenter Technology",
+   "url": "https://www.cnbc.com/2026/08/13/cramers-lightning-round-buy-carpenter-technology.html",
+   "date": "2026-08-13",
+   "publisher": "CNBC",
+   "kind": "article"
+  }
+ ],
+ "kis": {
+  "ticker": "AVAV",
+  "fetchedAt": "2026-12-10",
+  "source": "한국투자증권 Open API",
+  "per": 34.15,
+  "pbr": 1.62,
+  "eps": 4.1,
+  "bps": 86.5,
+  "shares": 50820700,
+  "marketCapM": 7109,
+  "high52": 408.25,
+  "high52Date": "2026-01-16",
+  "low52": 84.265,
+  "low52Date": "2026-11-25",
+  "last": 139.8796,
+  "prevClose": 104.64,
+  "nameKo": "에어로바이런먼트",
+  "nameEn": "AEROVIRONMENT INC",
+  "listedOn": null,
+  "exchange": "나스닥",
+  "listedShares": 50820700
+ },
+ "estimates": {
+  "ticker": "AVAV",
+  "url": "https://finance.yahoo.com/quote/AVAV/analysis/",
+  "fetchedAt": "2026-12-10",
+  "source": "Yahoo Finance",
+  "periods": [
+   {
+    "period": "0q",
+    "endDate": "2027-01-31",
+    "eps": 0.7,
+    "epsLow": 0.55,
+    "epsHigh": 1.04,
+    "epsYearAgo": 0.64,
+    "epsAnalysts": 11,
+    "epsGrowth": 9.8,
+    "epsCur": "USD",
+    "rev": 540408070,
+    "revAnalysts": 18,
+    "revYearAgo": 408045000,
+    "revGrowth": 32.4,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-04-30",
+    "eps": 1.59,
+    "epsLow": 1.28,
+    "epsHigh": 1.91,
+    "epsYearAgo": 1.84,
+    "epsAnalysts": 11,
+    "epsGrowth": -13.4,
+    "epsCur": "USD",
+    "rev": 679730020,
+    "revAnalysts": 18,
+    "revYearAgo": 641616000,
+    "revGrowth": 5.9,
+    "revCur": "USD"
+   },
+   {
+    "period": "0y",
+    "endDate": "2027-04-30",
+    "eps": 3.77,
+    "epsLow": 3.61,
+    "epsHigh": 4.19,
+    "epsYearAgo": 3.31,
+    "epsAnalysts": 12,
+    "epsGrowth": 13.8,
+    "epsCur": "USD",
+    "rev": 2232326270,
+    "revAnalysts": 20,
+    "revYearAgo": 1976845000,
+    "revGrowth": 12.9,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1y",
+    "endDate": "2028-04-30",
+    "eps": 4.5,
+    "epsLow": 3.49,
+    "epsHigh": 5.67,
+    "epsYearAgo": 3.77,
+    "epsAnalysts": 23,
+    "epsGrowth": 19.4,
+    "epsCur": "USD",
+    "rev": 2573160470,
+    "revAnalysts": 22,
+    "revYearAgo": 2232326270,
+    "revGrowth": 15.3,
+    "revCur": "USD"
+   }
+  ],
+  "changes": [
+   {
+    "period": "0q",
+    "endDate": "2027-01-31",
+    "cur": "USD",
+    "now": 0.7,
+    "d7": -9.2,
+    "d30": -9.3,
+    "d90": -10.6,
+    "ago90": 0.79,
+    "up7": 1,
+    "up30": 3,
+    "down7": 2,
+    "down30": 10
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-04-30",
+    "cur": "USD",
+    "now": 1.59,
+    "d7": 10.3,
+    "d30": 9.8,
+    "d90": 5.6,
+    "ago90": 1.51,
+    "up7": 2,
+    "up30": 4,
+    "down7": 1,
+    "down30": 9
+   },
+   {
+    "period": "0y",
+    "endDate": "2027-04-30",
+    "cur": "USD",
+    "now": 3.77,
+    "d7": 15.7,
+    "d30": 15.4,
+    "d90": 15.9,
+    "ago90": 3.25,
+    "up7": 10,
+    "up30": 9,
+    "down7": 4,
+    "down30": 5
+   },
+   {
+    "period": "+1y",
+    "endDate": "2028-04-30",
+    "cur": "USD",
+    "now": 4.5,
+    "d7": 1.7,
+    "d30": 2.1,
+    "d90": 1.8,
+    "ago90": 4.42,
+    "up7": 1,
+    "up30": 7,
+    "down7": 2,
+    "down30": 5
+   }
+  ],
+  "surprises": [
+   {
+    "quarter": "2026-10-31",
+    "actual": 0.89,
+    "estimate": 0.42,
+    "surprisePct": 111.4,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-07-31",
+    "actual": 0.59,
+    "estimate": 0.25,
+    "surprisePct": 138.1,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-04-30",
+    "actual": 1.84,
+    "estimate": 1.47,
+    "surprisePct": 25,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-01-31",
+    "actual": 0.64,
+    "estimate": 0.69,
+    "surprisePct": -7.4,
+    "cur": "USD"
+   }
+  ],
+  "beats": 3,
+  "ratings": {
+   "upgrades": 0,
+   "downgrades": 0,
+   "initiations": 5,
+   "ptRaised": 0,
+   "ptLowered": 8,
+   "total": 17,
+   "recent": [
+    {
+     "date": "2026-12-09",
+     "firm": "Jefferies",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Lowers",
+     "pt": 175,
+     "ptPrior": 204
+    },
+    {
+     "date": "2026-12-09",
+     "firm": "RBC Capital",
+     "action": "reit",
+     "from": "Sector Perform",
+     "to": "Sector Perform",
+     "ptAction": "Maintains",
+     "pt": 150,
+     "ptPrior": 150
+    },
+    {
+     "date": "2026-12-09",
+     "firm": "Piper Sandler",
+     "action": "reit",
+     "from": "Overweight",
+     "to": "Overweight",
+     "ptAction": "Lowers",
+     "pt": 223,
+     "ptPrior": 235
+    },
+    {
+     "date": "2026-12-09",
+     "firm": "Citizens",
+     "action": "reit",
+     "from": "Market Outperform",
+     "to": "Market Outperform",
+     "ptAction": "Maintains",
+     "pt": 170,
+     "ptPrior": 170
+    },
+    {
+     "date": "2026-12-09",
+     "firm": "Stifel",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Lowers",
+     "pt": 182,
+     "ptPrior": 220
+    },
+    {
+     "date": "2026-12-09",
+     "firm": "BTIG",
+     "action": "reit",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Maintains",
+     "pt": 205,
+     "ptPrior": 205
+    },
+    {
+     "date": "2026-12-09",
+     "firm": "Needham",
+     "action": "reit",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Maintains",
+     "pt": 225,
+     "ptPrior": 225
+    },
+    {
+     "date": "2026-12-07",
+     "firm": "RBC Capital",
+     "action": "main",
+     "from": "Sector Perform",
+     "to": "Sector Perform",
+     "ptAction": "Lowers",
+     "pt": 150,
+     "ptPrior": 180
+    },
+    {
+     "date": "2026-11-24",
+     "firm": "Mizuho",
+     "action": "init",
+     "from": null,
+     "to": "Outperform",
+     "ptAction": "Announces",
+     "pt": 180,
+     "ptPrior": null
+    },
+    {
+     "date": "2026-11-02",
+     "firm": "Keybanc",
+     "action": "main",
+     "from": "Overweight",
+     "to": "Overweight",
+     "ptAction": "Lowers",
+     "pt": 200,
+     "ptPrior": 220
+    }
+   ]
+  },
+  "nextEarnings": {
+   "date": "2027-03-02",
+   "upcoming": true,
+   "estimated": true
+  }
+ },
+ "chart": {
+  "lastBar": "2026-12-09",
+  "numbers": {
+   "price": 140.05,
+   "ma20": 104.58,
+   "ma50": 117.88,
+   "ma150": 147.91,
+   "distMA50": 18.81,
+   "periodHigh": 417.86,
+   "pullbackFromHigh": -66.48,
+   "volRatio20": 5.35,
+   "dryUpRatio": 1.75
+  },
+  "last10": [
+   {
+    "d": "2026-11-25",
+    "o": 86.1,
+    "h": 92.48,
+    "l": 84.27,
+    "c": 91.37,
+    "v": 1240400,
+    "clsPos": 86,
+    "gapPct": -3.69
+   },
+   {
+    "d": "2026-11-27",
+    "o": 93.62,
+    "h": 97.28,
+    "l": 92.66,
+    "c": 95.78,
+    "v": 713000,
+    "clsPos": 68,
+    "gapPct": 2.46
+   },
+   {
+    "d": "2026-11-30",
+    "o": 95.18,
+    "h": 100.51,
+    "l": 94.95,
+    "c": 100.26,
+    "v": 1470300,
+    "clsPos": 96,
+    "gapPct": -0.63
+   },
+   {
+    "d": "2026-12-01",
+    "o": 102.23,
+    "h": 104.95,
+    "l": 100.88,
+    "c": 102.93,
+    "v": 1106200,
+    "clsPos": 50,
+    "gapPct": 1.96
+   },
+   {
+    "d": "2026-12-02",
+    "o": 102.69,
+    "h": 104.33,
+    "l": 100.44,
+    "c": 103.71,
+    "v": 848300,
+    "clsPos": 84,
+    "gapPct": -0.23
+   },
+   {
+    "d": "2026-12-03",
+    "o": 104.18,
+    "h": 110.29,
+    "l": 102.88,
+    "c": 108.66,
+    "v": 1095600,
+    "clsPos": 78,
+    "gapPct": 0.45
+   },
+   {
+    "d": "2026-12-04",
+    "o": 106.83,
+    "h": 111.18,
+    "l": 103.45,
+    "c": 104.06,
+    "v": 780300,
+    "clsPos": 8,
+    "gapPct": -1.68
+   },
+   {
+    "d": "2026-12-07",
+    "o": 101.6,
+    "h": 102.92,
+    "l": 97.63,
+    "c": 99.59,
+    "v": 1434900,
+    "clsPos": 37,
+    "gapPct": -2.36
+   },
+   {
+    "d": "2026-12-08",
+    "o": 99.88,
+    "h": 105.65,
+    "l": 98.52,
+    "c": 104.64,
+    "v": 2171000,
+    "clsPos": 86,
+    "gapPct": 0.29
+   },
+   {
+    "d": "2026-12-09",
+    "o": 123.02,
+    "h": 142.3,
+    "l": 121.05,
+    "c": 140.05,
+    "v": 8628681,
+    "clsPos": 89,
+    "gapPct": 17.56
+   }
+  ],
+  "png3m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/AVAV-3m.png",
+  "png6m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/AVAV-6m.png"
+ },
+ "market": {
+  "verdict": "red",
+  "ko": "🔴 10일선이 20일선 아래 36일째(2026-10-19부터) — 새로 사지 않고, 들고 있는 것도 정리 검토",
+  "finraKo": "🟢 빚내서 산 주식(마진부채)이 1년 전보다 +22.4% — 정상 범위",
+  "finraLevel": "normal"
+ },
+ "nDeep": null
+}

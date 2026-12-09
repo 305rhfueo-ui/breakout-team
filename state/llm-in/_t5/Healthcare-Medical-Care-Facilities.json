@@ -5,180 +5,192 @@
  "industryKo": "의료기관",
  "frank": 10,
  "frank25dChg": -2,
- "finalWrs": 0.3106,
+ "finalWrs": 0.3234,
  "count": 12,
- "winRatePct": 91.7,
+ "winRatePct": 83.3,
  "members": [
   {
-   "ticker": "USPH",
-   "rs1": 0.02902103365046596,
-   "rs3": 0.30473731816196925,
-   "rs6": 0.6737270938066673,
-   "rnk1": 45.85,
-   "rnk3": 8.07,
-   "rnk6": 3.74,
-   "ret1d": -1.74,
-   "high52": 96.23,
-   "dollarVolM": 15.3,
-   "marketCap": "1.49B",
-   "name": "US 피지컬 테라피"
-  },
-  {
    "ticker": "THC",
-   "rs1": -0.002454860016217579,
-   "rs3": 0.12514135220662181,
-   "rs6": 0.6432877037382272,
-   "rnk1": 63.07,
-   "rnk3": 38.37,
-   "rnk6": 4.37,
-   "ret1d": -1.95,
-   "high52": 91.46,
-   "dollarVolM": 185.6,
+   "rs1": -0.011320584286275293,
+   "rs3": 0.13664781835627265,
+   "rs6": 0.7259608949653416,
+   "rnk1": 65.51,
+   "rnk3": 35.21,
+   "rnk6": 3.38,
+   "ret1d": 0.81,
+   "high52": 92.2,
+   "dollarVolM": 154.3,
    "marketCap": "22.38B",
    "name": "테넷 헬스케어"
   },
   {
+   "ticker": "USPH",
+   "rs1": 0.02047837862318609,
+   "rs3": 0.27210583198596355,
+   "rs6": 0.6751148200110932,
+   "rnk1": 47.48,
+   "rnk3": 11.23,
+   "rnk6": 4.1,
+   "ret1d": -0.21,
+   "high52": 96.02,
+   "dollarVolM": 15.2,
+   "marketCap": "1.49B",
+   "name": "US 피지컬 테라피"
+  },
+  {
    "ticker": "EHC",
-   "rs1": 0.006476935091891935,
-   "rs3": 0.19399296416704878,
-   "rs6": 0.4922244142952969,
-   "rnk1": 58.03,
-   "rnk3": 24.03,
-   "rnk6": 10.14,
-   "ret1d": -1.07,
-   "high52": 94.45,
-   "dollarVolM": 66.3,
+   "rs1": -0.02434910889283755,
+   "rs3": 0.1763148167051893,
+   "rs6": 0.49339833106238984,
+   "rnk1": 71.01,
+   "rnk3": 26.19,
+   "rnk6": 10.41,
+   "ret1d": -0.97,
+   "high52": 93.53,
+   "dollarVolM": 75.1,
    "marketCap": "13.48B",
    "name": "인컴퍼스 헬스"
   },
   {
    "ticker": "ADUS",
-   "rs1": 0.027671749739294364,
-   "rs3": 0.10963666674919278,
-   "rs6": 0.38217649173838814,
-   "rnk1": 46.66,
-   "rnk3": 42.06,
-   "rnk6": 16.73,
-   "ret1d": -0.13,
-   "high52": 91.55,
-   "dollarVolM": 9.3,
+   "rs1": -0.005435701974070301,
+   "rs3": 0.12108712566705246,
+   "rs6": 0.406580224300767,
+   "rnk1": 62.53,
+   "rnk3": 39.18,
+   "rnk6": 15.64,
+   "ret1d": 0.99,
+   "high52": 92.45,
+   "dollarVolM": 19.4,
    "marketCap": "2.25B",
    "name": "아듀스 홈케어"
   },
   {
-   "ticker": "CHE",
-   "rs1": 0.06730295540046569,
-   "rs3": 0.15389152595554417,
-   "rs6": 0.3637138936572754,
-   "rnk1": 23.85,
-   "rnk3": 31.61,
-   "rnk6": 18.26,
-   "ret1d": -0.85,
-   "high52": 97.09,
-   "dollarVolM": 83.4,
-   "marketCap": "7.19B",
-   "name": "케미드"
+   "ticker": "HCA",
+   "rs1": -0.025016935085655802,
+   "rs3": 0.19651513177682367,
+   "rs6": 0.3867148997979599,
+   "rnk1": 71.37,
+   "rnk3": 23.22,
+   "rnk6": 17.18,
+   "ret1d": 1.98,
+   "high52": 86,
+   "dollarVolM": 864.6,
+   "marketCap": "99.25B",
+   "name": "HCA 헬스케어"
   },
   {
    "ticker": "ENSG",
-   "rs1": 0.10675260696407007,
-   "rs3": 0.19001298959396443,
-   "rs6": 0.3420768213563986,
-   "rnk1": 11.5,
-   "rnk3": 24.66,
-   "rnk6": 20.06,
-   "ret1d": 0.39,
-   "high52": 88.91,
-   "dollarVolM": 91.5,
+   "rs1": 0.07309745055657994,
+   "rs3": 0.18791667386405064,
+   "rs6": 0.37152525314600426,
+   "rnk1": 18.98,
+   "rnk3": 24.39,
+   "rnk6": 18.44,
+   "ret1d": -0.39,
+   "high52": 88.56,
+   "dollarVolM": 95.5,
    "marketCap": "11.25B",
    "name": "엔사인 그룹"
   },
   {
    "ticker": "UHS",
-   "rs1": -0.06829951149522417,
-   "rs3": 0.0935401016036226,
-   "rs6": 0.3398057297537949,
-   "rnk1": 85.53,
-   "rnk3": 45.94,
-   "rnk6": 20.42,
-   "ret1d": -3.06,
-   "high52": 72.06,
-   "dollarVolM": 98,
+   "rs1": -0.06882726682121036,
+   "rs3": 0.06560206410078512,
+   "rs6": 0.36267064096317125,
+   "rnk1": 85.71,
+   "rnk3": 50.09,
+   "rnk6": 19.16,
+   "ret1d": 0.43,
+   "high52": 72.37,
+   "dollarVolM": 117.7,
    "marketCap": "10.40B",
    "name": "유니버설 헬스 서비시스"
   },
   {
-   "ticker": "HCA",
-   "rs1": -0.03180208039559019,
-   "rs3": 0.18203257303616802,
-   "rs6": 0.3036717831023962,
-   "rnk1": 73.81,
-   "rnk3": 26.38,
-   "rnk6": 23.85,
-   "ret1d": -1.75,
-   "high52": 84.33,
-   "dollarVolM": 554.9,
-   "marketCap": "99.25B",
-   "name": "HCA 헬스케어"
+   "ticker": "CHE",
+   "rs1": -0.003042086057106947,
+   "rs3": 0.10943605852233859,
+   "rs6": 0.32235829966533136,
+   "rnk1": 60.82,
+   "rnk3": 41.61,
+   "rnk6": 23.4,
+   "ret1d": -4.54,
+   "high52": 92.69,
+   "dollarVolM": 103.8,
+   "marketCap": "7.19B",
+   "name": "케미드"
   },
   {
    "ticker": "NUTX",
-   "rs1": -0.1682660645226239,
-   "rs3": -0.21201074928610933,
-   "rs6": 0.14419450060999495,
-   "rnk1": 97.16,
-   "rnk3": 93.37,
-   "rnk6": 46.39,
-   "ret1d": -8.85,
-   "high52": 67.66,
-   "dollarVolM": 21.7,
+   "rs1": -0.11636261404288588,
+   "rs3": -0.1914975919204192,
+   "rs6": 0.1703084825194573,
+   "rnk1": 95,
+   "rnk3": 92.2,
+   "rnk6": 43.78,
+   "ret1d": 3.75,
+   "high52": 70.2,
+   "dollarVolM": 22.6,
    "marketCap": "1.14B",
    "name": "뉴텍스 헬스"
   },
   {
    "ticker": "NHC",
-   "rs1": -0.029680757995392902,
-   "rs3": -0.06116875526739432,
-   "rs6": 0.12229000261498704,
-   "rnk1": 73.08,
-   "rnk3": 77.86,
-   "rnk6": 49.37,
-   "ret1d": 2.09,
-   "high52": 78.31,
-   "dollarVolM": 15.6,
+   "rs1": -0.051192453773959784,
+   "rs3": -0.08172560775165393,
+   "rs6": 0.071069153774669,
+   "rnk1": 79.85,
+   "rnk3": 81.29,
+   "rnk6": 59.74,
+   "ret1d": -1.54,
+   "high52": 77.11,
+   "dollarVolM": 22.3,
    "marketCap": "2.98B",
    "name": "내셔널 헬스 케어"
   },
   {
    "ticker": "AGL",
-   "rs1": -0.07015142562251209,
-   "rs3": 0.17672609700636965,
-   "rs6": 0.06422105755670895,
-   "rnk1": 85.89,
-   "rnk3": 27.37,
-   "rnk6": 58.66,
-   "ret1d": -2.18,
-   "high52": 75.95,
-   "dollarVolM": 16,
+   "rs1": -0.0907789954519502,
+   "rs3": 0.15316614692137376,
+   "rs6": -0.00868126410076342,
+   "rnk1": 91.57,
+   "rnk3": 31.33,
+   "rnk6": 74.08,
+   "ret1d": -1.37,
+   "high52": 74.92,
+   "dollarVolM": 20.9,
    "marketCap": "1.74B",
    "name": "애질론 헬스"
   },
   {
    "ticker": "DVA",
-   "rs1": -0.09523746697778188,
-   "rs3": -0.07315760559119161,
-   "rs6": -0.14243259923725288,
-   "rnk1": 90.4,
-   "rnk3": 80.21,
-   "rnk6": 86.07,
-   "ret1d": 0.13,
-   "high52": 64.56,
-   "dollarVolM": 103.9,
+   "rs1": -0.070291235733516,
+   "rs3": -0.0849995180636526,
+   "rs6": -0.10975771837047557,
+   "rnk1": 86.25,
+   "rnk3": 81.65,
+   "rnk6": 84.81,
+   "ret1d": 0.81,
+   "high52": 65.09,
+   "dollarVolM": 76.2,
    "marketCap": "10.04B",
    "name": "다비타"
   }
  ],
  "evidence": {
+  "THC": {
+   "cnbc": [],
+   "reports": [],
+   "news": [
+    {
+     "title": "Is Trending Stock Tenet Healthcare Corporation (THC) a Buy Now?",
+     "url": "https://www.nasdaq.com/articles/trending-stock-tenet-healthcare-corporation-thc-buy-now",
+     "date": "2026-12-02",
+     "publisher": "Zacks"
+    }
+   ]
+  },
   "USPH": {
    "cnbc": [],
    "reports": [],
@@ -206,18 +218,6 @@
      "url": "https://www.nasdaq.com/articles/usph-usph-q2-2026-earnings-call-transcript",
      "date": "2026-08-13",
      "publisher": "The Motley Fool"
-    }
-   ]
-  },
-  "THC": {
-   "cnbc": [],
-   "reports": [],
-   "news": [
-    {
-     "title": "Is Trending Stock Tenet Healthcare Corporation (THC) a Buy Now?",
-     "url": "https://www.nasdaq.com/articles/trending-stock-tenet-healthcare-corporation-thc-buy-now",
-     "date": "2026-12-02",
-     "publisher": "Zacks"
     }
    ]
   },
@@ -256,44 +256,6 @@
      "publisher": "Zacks"
     }
    ]
-  },
-  "CHE": {
-   "cnbc": [
-    {
-     "title": "This hospice services stock is outperforming the S&P 500. Jefferies sees more gains ahead",
-     "url": "https://www.cnbc.com/2026/10/28/chemed-jefferies-upgrade-buy-price-target.html",
-     "date": "2026-10-28",
-     "publisher": "CNBC",
-     "kind": "article"
-    }
-   ],
-   "reports": [],
-   "news": []
-  },
-  "ENSG": {
-   "cnbc": [],
-   "reports": [],
-   "news": [
-    {
-     "title": "Does Ensign Group (ENSG) Have the Potential to Rally 25.44% as Wall Street Analysts Expect?",
-     "url": "https://www.nasdaq.com/articles/does-ensign-group-ensg-have-potential-rally-2544-wall-street-analysts-expect",
-     "date": "2026-11-23",
-     "publisher": "Zacks"
-    }
-   ]
-  },
-  "UHS": {
-   "cnbc": [
-    {
-     "title": "Talkspace CEO Dr. Jon Cohen on leveraging AI in mental health treatment",
-     "url": "https://www.cnbc.com/video/2026/08/21/talkspace-ceo-dr-jon-cohen-on-leveraging-ai-in-mental-health-treatment.html",
-     "date": "2026-08-21",
-     "publisher": "CNBC",
-     "kind": "video"
-    }
-   ],
-   "reports": [],
-   "news": []
   },
   "HCA": {
    "cnbc": [
@@ -334,6 +296,44 @@
      "publisher": "Zacks"
     }
    ]
+  },
+  "ENSG": {
+   "cnbc": [],
+   "reports": [],
+   "news": [
+    {
+     "title": "Does Ensign Group (ENSG) Have the Potential to Rally 25.44% as Wall Street Analysts Expect?",
+     "url": "https://www.nasdaq.com/articles/does-ensign-group-ensg-have-potential-rally-2544-wall-street-analysts-expect",
+     "date": "2026-11-23",
+     "publisher": "Zacks"
+    }
+   ]
+  },
+  "UHS": {
+   "cnbc": [
+    {
+     "title": "Talkspace CEO Dr. Jon Cohen on leveraging AI in mental health treatment",
+     "url": "https://www.cnbc.com/video/2026/08/21/talkspace-ceo-dr-jon-cohen-on-leveraging-ai-in-mental-health-treatment.html",
+     "date": "2026-08-21",
+     "publisher": "CNBC",
+     "kind": "video"
+    }
+   ],
+   "reports": [],
+   "news": []
+  },
+  "CHE": {
+   "cnbc": [
+    {
+     "title": "This hospice services stock is outperforming the S&P 500. Jefferies sees more gains ahead",
+     "url": "https://www.cnbc.com/2026/10/28/chemed-jefferies-upgrade-buy-price-target.html",
+     "date": "2026-10-28",
+     "publisher": "CNBC",
+     "kind": "article"
+    }
+   ],
+   "reports": [],
+   "news": []
   },
   "NUTX": {
    "cnbc": [],
@@ -406,6 +406,12 @@
    "reports": [],
    "news": [
     {
+     "title": "DaVita HealthCare (DVA) Stock Dips While Market Gains: Key Facts",
+     "url": "https://www.nasdaq.com/articles/davita-healthcare-dva-stock-dips-while-market-gains-key-facts",
+     "date": "2026-12-08",
+     "publisher": "Zacks"
+    },
+    {
      "title": "DaVita Breaks Below 200-Day Moving Average - Notable for DVA",
      "url": "https://www.nasdaq.com/articles/davita-breaks-below-200-day-moving-average-notable-dva",
      "date": "2026-11-10",
@@ -422,12 +428,6 @@
      "url": "https://www.nasdaq.com/articles/davita-dva-q3-2026-earnings-call-transcript",
      "date": "2026-10-30",
      "publisher": "The Motley Fool"
-    },
-    {
-     "title": "What DaVita (DVA) Said on Its Q3 Earnings Call",
-     "url": "https://www.nasdaq.com/articles/what-davita-dva-said-its-q3-earnings-call",
-     "date": "2026-10-30",
-     "publisher": "MarketBeat"
     }
    ]
   }

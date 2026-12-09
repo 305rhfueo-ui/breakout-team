@@ -4,33 +4,47 @@
  "industry": "Information Technology Services",
  "industryKo": "IT 서비스",
  "frank": 3,
- "frank25dChg": 9,
- "finalWrs": 0.409,
+ "frank25dChg": 8,
+ "finalWrs": 0.4565,
  "count": 14,
  "winRatePct": 92.9,
  "members": [
   {
    "ticker": "EPAM",
-   "rs1": 0.0846028693984985,
-   "rs3": 0.40356057056215755,
-   "rs6": 0.9602654832129374,
-   "rnk1": 17.27,
-   "rnk3": 2.48,
-   "rnk6": 1.85,
-   "ret1d": -1.08,
-   "high52": 73.36,
-   "dollarVolM": 171,
+   "rs1": 0.00448047019320319,
+   "rs3": 0.364625398486666,
+   "rs6": 1.1999046622439684,
+   "rnk1": 55.95,
+   "rnk3": 3.92,
+   "rnk6": 0.68,
+   "ret1d": -2.14,
+   "high52": 71.79,
+   "dollarVolM": 129,
    "marketCap": "8.42B",
    "name": "이팸 시스템스"
   },
   {
+   "ticker": "ACN",
+   "rs1": -0.026063973042295786,
+   "rs3": 0.3413992254422863,
+   "rs6": 1.0580437154592701,
+   "rnk1": 71.91,
+   "rnk3": 5.37,
+   "rnk6": 1.13,
+   "ret1d": -3.27,
+   "high52": 86.13,
+   "dollarVolM": 782.3,
+   "marketCap": "146.47B",
+   "name": "액센추어"
+  },
+  {
    "ticker": "MGRT",
-   "rs1": 0.22773308409019977,
-   "rs3": 0.24542382353045722,
-   "rs6": 0.9409111605016891,
-   "rnk1": 2.39,
-   "rnk3": 14.83,
-   "rnk6": 1.94,
+   "rs1": 0.2153585169982303,
+   "rs3": 0.2337571589016776,
+   "rs6": 0.9575892407433374,
+   "rnk1": 2.57,
+   "rnk3": 17,
+   "rnk6": 1.76,
    "ret1d": 2.19,
    "high52": 82.35,
    "dollarVolM": 0.7,
@@ -38,154 +52,140 @@
    "name": "메가 포춘"
   },
   {
-   "ticker": "ACN",
-   "rs1": 0.034086801358580186,
-   "rs3": 0.3852908082788833,
-   "rs6": 0.7462963367518718,
-   "rnk1": 42.25,
-   "rnk3": 3.02,
-   "rnk6": 3.2,
-   "ret1d": 1.61,
-   "high52": 89.05,
-   "dollarVolM": 956.3,
-   "marketCap": "146.47B",
-   "name": "액센추어"
-  },
-  {
    "ticker": "SAIC",
-   "rs1": 0.15018499156088602,
-   "rs3": 0.35192901856906755,
-   "rs6": 0.6735569501228492,
-   "rnk1": 6,
-   "rnk3": 5.28,
-   "rnk6": 3.83,
-   "ret1d": 0.03,
-   "high52": 94.61,
-   "dollarVolM": 82.4,
+   "rs1": 0.09711462593792627,
+   "rs3": 0.2903277406821074,
+   "rs6": 0.7130599745182915,
+   "rnk1": 12.04,
+   "rnk3": 9.06,
+   "rnk6": 3.47,
+   "ret1d": -2.68,
+   "high52": 92.08,
+   "dollarVolM": 84.5,
    "marketCap": "7.01B",
    "name": "사이언스 애플리케이션 인터내셔널"
   },
   {
    "ticker": "CACI",
-   "rs1": 0.19317006236910222,
-   "rs3": 0.23751393800132656,
-   "rs6": 0.5852284916227875,
-   "rnk1": 3.47,
-   "rnk3": 16.01,
-   "rnk6": 6.09,
-   "ret1d": 2.32,
-   "high52": 99.85,
-   "dollarVolM": 220.6,
+   "rs1": 0.16365950065472057,
+   "rs3": 0.2235177344717827,
+   "rs6": 0.6877364452713379,
+   "rnk1": 4.46,
+   "rnk3": 18.26,
+   "rnk6": 3.83,
+   "ret1d": -0.32,
+   "high52": 98.89,
+   "dollarVolM": 140.5,
    "marketCap": "15.97B",
    "name": "CACI 인터내셔널"
   },
   {
-   "ticker": "CDW",
-   "rs1": 0.1670805210511344,
-   "rs3": 0.30196527490276026,
-   "rs6": 0.5654161099614566,
-   "rnk1": 5,
-   "rnk3": 8.43,
-   "rnk6": 7.26,
-   "ret1d": 0.07,
-   "high52": 97.52,
-   "dollarVolM": 229.1,
-   "marketCap": "22.97B",
-   "name": "CDW"
-  },
-  {
    "ticker": "IT",
-   "rs1": 0.04438572097617133,
-   "rs3": 0.052935902603315516,
-   "rs6": 0.5299332783025668,
-   "rnk1": 35.66,
-   "rnk3": 54.06,
-   "rnk6": 8.16,
-   "ret1d": 2.22,
-   "high52": 74.41,
-   "dollarVolM": 125.4,
+   "rs1": 0.014128766222091627,
+   "rs3": 0.020446239180369356,
+   "rs6": 0.5719904137987902,
+   "rnk1": 50.72,
+   "rnk3": 60.55,
+   "rnk6": 6.99,
+   "ret1d": -2.87,
+   "high52": 72.28,
+   "dollarVolM": 144.1,
    "marketCap": "11.80B",
    "name": "가트너"
   },
   {
+   "ticker": "CDW",
+   "rs1": 0.12023145657147717,
+   "rs3": 0.27085649043639987,
+   "rs6": 0.5590848854579687,
+   "rnk1": 8.16,
+   "rnk3": 11.41,
+   "rnk6": 7.26,
+   "ret1d": -0.27,
+   "high52": 97.25,
+   "dollarVolM": 163.2,
+   "marketCap": "22.97B",
+   "name": "CDW"
+  },
+  {
    "ticker": "BR",
-   "rs1": 0.06543681090340124,
-   "rs3": 0.20988867754635876,
-   "rs6": 0.5150525884384064,
-   "rnk1": 24.93,
-   "rnk3": 20.51,
-   "rnk6": 8.79,
-   "ret1d": 5.24,
-   "high52": 85.96,
-   "dollarVolM": 344.4,
+   "rs1": 0.04775778448031168,
+   "rs3": 0.2233370696985299,
+   "rs6": 0.5497725596767935,
+   "rnk1": 29.26,
+   "rnk3": 18.44,
+   "rnk6": 7.89,
+   "ret1d": -0.2,
+   "high52": 85.79,
+   "dollarVolM": 351,
    "marketCap": "21.12B",
    "name": "브로드리지 파이낸셜 솔루션"
   },
   {
    "ticker": "GIB",
-   "rs1": 0.10253472778568277,
-   "rs3": 0.2821091820598326,
-   "rs6": 0.42435631665130913,
-   "rnk1": 12.67,
-   "rnk3": 10.23,
-   "rnk6": 14.02,
-   "ret1d": 1.43,
-   "high52": 92.34,
-   "dollarVolM": 27.3,
-   "marketCap": "17.50B",
+   "rs1": 0.0886238211534923,
+   "rs3": 0.2809401746189184,
+   "rs6": 0.5415367184013816,
+   "rnk1": 13.93,
+   "rnk3": 10.6,
+   "rnk6": 8.34,
+   "ret1d": -0.22,
+   "high52": 92.13,
+   "dollarVolM": 28.7,
+   "marketCap": "17.82B",
    "name": "CGI"
   },
   {
    "ticker": "LDOS",
-   "rs1": 0.09199477586883217,
-   "rs3": 0.15787461183108686,
-   "rs6": 0.4128047720739931,
-   "rnk1": 15.55,
-   "rnk3": 31.15,
-   "rnk6": 14.92,
-   "ret1d": 3.25,
-   "high52": 70.07,
-   "dollarVolM": 241,
+   "rs1": 0.06875138455941952,
+   "rs3": 0.17295651688296723,
+   "rs6": 0.44905792098700925,
+   "rnk1": 19.79,
+   "rnk3": 27.01,
+   "rnk6": 12.31,
+   "ret1d": 0.04,
+   "high52": 70.1,
+   "dollarVolM": 127.3,
    "marketCap": "16.82B",
    "name": "레이도스 홀딩스"
   },
   {
    "ticker": "JKHY",
-   "rs1": -0.007859772172786689,
-   "rs3": 0.0697478172260985,
-   "rs6": 0.41083671130559724,
-   "rnk1": 65.6,
-   "rnk3": 51.62,
-   "rnk6": 15.1,
-   "ret1d": -6.47,
-   "high52": 84.96,
-   "dollarVolM": 411.6,
+   "rs1": -0.04349292693746261,
+   "rs3": 0.12332704002797873,
+   "rs6": 0.40431715885379504,
+   "rnk1": 77.68,
+   "rnk3": 38.55,
+   "rnk6": 15.73,
+   "ret1d": -0.18,
+   "high52": 84.81,
+   "dollarVolM": 184.9,
    "marketCap": "12.09B",
    "name": "헨리 잭 앤드 어소시에이츠"
   },
   {
    "ticker": "IBM",
-   "rs1": 0.21449487578153845,
-   "rs3": 0.23976089344355406,
-   "rs6": 0.2050989941614308,
-   "rnk1": 2.93,
-   "rnk3": 15.92,
-   "rnk6": 34.85,
-   "ret1d": 6.76,
-   "high52": 87.3,
-   "dollarVolM": 2662.5,
+   "rs1": 0.19096092041943136,
+   "rs3": 0.22090727578300212,
+   "rs6": 0.27003730068816445,
+   "rnk1": 3.2,
+   "rnk3": 18.8,
+   "rnk6": 28.9,
+   "ret1d": -0.91,
+   "high52": 86.51,
+   "dollarVolM": 1955.1,
    "marketCap": "253.37B",
    "name": "IBM"
   },
   {
    "ticker": "FORTY",
-   "rs1": 0.1888159337351831,
-   "rs3": 0.12692053450037413,
-   "rs6": 0.165737670938412,
-   "rnk1": 3.65,
-   "rnk3": 38.01,
-   "rnk6": 42.25,
-   "ret1d": -2.3,
+   "rs1": 0.10991024083159961,
+   "rs3": 0.10355049791779611,
+   "rs6": 0.19020885338503357,
+   "rnk1": 9.78,
+   "rnk3": 43.06,
+   "rnk6": 39.9,
+   "ret1d": 0,
    "high52": 74.07,
    "dollarVolM": 0,
    "marketCap": "1.94B",
@@ -193,15 +193,15 @@
   },
   {
    "ticker": "PENG",
-   "rs1": -0.08287658386209859,
-   "rs3": -0.06028926271197166,
-   "rs6": -0.23229333246832023,
-   "rnk1": 89.04,
-   "rnk3": 77.32,
-   "rnk6": 89.68,
-   "ret1d": -1.94,
-   "high52": 44.42,
-   "dollarVolM": 44,
+   "rs1": -0.0509872939887364,
+   "rs3": -0.06626577469541718,
+   "rs6": -0.27438943582149944,
+   "rnk1": 79.67,
+   "rnk3": 78.4,
+   "rnk6": 92.83,
+   "ret1d": 2.63,
+   "high52": 45.59,
+   "dollarVolM": 80.3,
    "marketCap": "2.47B",
    "name": null
   }
@@ -224,11 +224,6 @@
      "publisher": "Zacks"
     }
    ]
-  },
-  "MGRT": {
-   "cnbc": [],
-   "reports": [],
-   "news": []
   },
   "ACN": {
    "cnbc": [
@@ -297,6 +292,11 @@
     }
    ]
   },
+  "MGRT": {
+   "cnbc": [],
+   "reports": [],
+   "news": []
+  },
   "SAIC": {
    "cnbc": [
     {
@@ -359,32 +359,6 @@
     }
    ]
   },
-  "CDW": {
-   "cnbc": [
-    {
-     "title": "Final Trade: BCS, SBUX, GOOGL, CDW",
-     "url": "https://www.cnbc.com/video/2026/11/10/final-trade-bcs-sbux-googl-cdw.html",
-     "date": "2026-11-10",
-     "publisher": "CNBC",
-     "kind": "video"
-    }
-   ],
-   "reports": [],
-   "news": [
-    {
-     "title": "CDW Ex-Dividend Reminder - 11/25/26",
-     "url": "https://www.nasdaq.com/articles/cdw-ex-dividend-reminder-11-25-26",
-     "date": "2026-11-24",
-     "publisher": "BNK Invest"
-    },
-    {
-     "title": "CDW Launches Advanced AI Tools to Boost Enterprise Adoption",
-     "url": "https://www.nasdaq.com/articles/cdw-launches-advanced-ai-tools-boost-enterprise-adoption",
-     "date": "2026-11-24",
-     "publisher": "Zacks"
-    }
-   ]
-  },
   "IT": {
    "cnbc": [
     {
@@ -409,6 +383,32 @@
      "url": "https://www.nasdaq.com/articles/think-its-too-late-buy-cloudflare-stock-heres-1-reason-why-theres-still-time",
      "date": "2026-11-07",
      "publisher": "The Motley Fool"
+    }
+   ]
+  },
+  "CDW": {
+   "cnbc": [
+    {
+     "title": "Final Trade: BCS, SBUX, GOOGL, CDW",
+     "url": "https://www.cnbc.com/video/2026/11/10/final-trade-bcs-sbux-googl-cdw.html",
+     "date": "2026-11-10",
+     "publisher": "CNBC",
+     "kind": "video"
+    }
+   ],
+   "reports": [],
+   "news": [
+    {
+     "title": "CDW Takes Over #365 Spot From T. Rowe Price Group",
+     "url": "https://www.nasdaq.com/articles/cdw-takes-over-365-spot-t-rowe-price-group",
+     "date": "2026-12-09",
+     "publisher": "BNK Invest"
+    },
+    {
+     "title": "CDW Ex-Dividend Reminder - 11/25/26",
+     "url": "https://www.nasdaq.com/articles/cdw-ex-dividend-reminder-11-25-26",
+     "date": "2026-11-24",
+     "publisher": "BNK Invest"
     }
    ]
   },
@@ -443,12 +443,6 @@
      "url": "https://www.nasdaq.com/articles/ex-div-reminder-broadridge-financial-solutions-br",
      "date": "2026-12-08",
      "publisher": "BNK Invest"
-    },
-    {
-     "title": "Earnings Growth & Price Strength Make Broadridge Financial Solutions (BR) a Stock to Watch",
-     "url": "https://www.nasdaq.com/articles/earnings-growth-price-strength-make-broadridge-financial-solutions-br-stock-watch-0",
-     "date": "2026-11-23",
-     "publisher": "Zacks"
     }
    ]
   },

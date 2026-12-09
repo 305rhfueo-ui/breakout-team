@@ -1,0 +1,290 @@
+{
+ "ticker": "SNPS",
+ "sector": "Technology",
+ "industry": "Software - Infrastructure",
+ "nameKo": "시놉시스",
+ "site": {
+  "targetStatus": false,
+  "saleCy": 37.83,
+  "saleNy": 13.77,
+  "epsCy": 17.28,
+  "epsNy": 24.25,
+  "est": {
+   "cyCur": 15.14124,
+   "cy30": 15.13999,
+   "nyCur": 18.81365,
+   "ny30": 18.6455
+  },
+  "newHigh52": false,
+  "bbCenterBrk5d": true,
+  "fs": {
+   "sale": [
+    42.37,
+    41.87,
+    65.52
+   ],
+   "ni": [
+    125.06,
+    -95.05,
+    -78.03
+   ],
+   "opm": [
+    14.43,
+    5.29,
+    8.43
+   ],
+   "updated": "2026-09-08 08:15:22"
+  },
+  "qualifiedBy": [],
+  "top2Since": {
+   "m1": null,
+   "m3": null,
+   "m6": null
+  },
+  "top2Streak": {
+   "m1": 0,
+   "m3": 0,
+   "m6": 0
+  }
+ },
+ "detail": {
+  "fetchedAt": "2026-12-10",
+  "nameKo": "시놉시스",
+  "nameEn": "SYNOPSYS INC",
+  "financials": {
+   "profitLabel": "영업이익",
+   "marginLabel": "영업이익률",
+   "unit": "USD",
+   "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000883241&type=10-Q",
+   "quarters": [
+    {
+     "periodEnd": "2026-07-31",
+     "derived": false,
+     "revenue": 2476822000,
+     "profit": 357491000,
+     "netIncome": 545800000,
+     "margin": 14.4,
+     "yoy": {
+      "revenue": 42.4,
+      "profit": 116.3,
+      "netIncome": 125.1,
+      "priorEnd": "2025-07-31"
+     }
+    },
+    {
+     "periodEnd": "2026-04-30",
+     "derived": false,
+     "revenue": 2275985000,
+     "profit": 120426000,
+     "netIncome": 17105000,
+     "margin": 5.3,
+     "yoy": {
+      "revenue": 41.9,
+      "profit": -68,
+      "netIncome": -95,
+      "priorEnd": "2025-04-30"
+     }
+    },
+    {
+     "periodEnd": "2026-01-31",
+     "derived": false,
+     "revenue": 2408798000,
+     "profit": 203046000,
+     "netIncome": 64958000,
+     "margin": 8.4,
+     "yoy": {
+      "revenue": 65.5,
+      "profit": -19.4,
+      "netIncome": -78,
+      "priorEnd": "2025-01-31"
+     }
+    },
+    {
+     "periodEnd": "2025-10-31",
+     "derived": true,
+     "revenue": 2254860000,
+     "profit": 121393000,
+     "netIncome": 448696000,
+     "margin": 5.4,
+     "yoy": {
+      "revenue": 37.8,
+      "profit": -60.9,
+      "netIncome": -59.7,
+      "priorEnd": "2024-10-31"
+     }
+    }
+   ]
+  },
+  "news": {
+   "items": [
+    {
+     "title": "Synopsys Q4 Earnings Call Highlights AI Sales and Record Backlog",
+     "url": "https://www.nasdaq.com/articles/synopsys-q4-earnings-call-highlights-ai-sales-and-record-backlog",
+     "date": "2026-12-09",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Synopsys (SNPS) Q4 2026 Earnings Call Transcript",
+     "url": "https://www.nasdaq.com/articles/synopsys-snps-q4-2026-earnings-call-transcript",
+     "date": "2026-12-09",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "Synopsys, Inc. Posts Financial Results for Fourth Quarter and Fiscal Year 2026",
+     "url": "https://www.nasdaq.com/articles/synopsys-inc-posts-financial-results-fourth-quarter-and-fiscal-year-2026",
+     "date": "2026-12-09",
+     "publisher": "Fintel"
+    },
+    {
+     "title": "Compared to Estimates, Synopsys (SNPS) Q4 Earnings: A Look at Key Metrics",
+     "url": "https://www.nasdaq.com/articles/compared-estimates-synopsys-snps-q4-earnings-look-key-metrics",
+     "date": "2026-12-08",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Synopsys, Inc. Q4 Profit Declines",
+     "url": "https://www.nasdaq.com/articles/synopsys-inc-q4-profit-declines",
+     "date": "2026-12-08",
+     "publisher": "RTTNews"
+    },
+    {
+     "title": "Synopsys (SNPS) Q4 Earnings and Revenues Beat Estimates",
+     "url": "https://www.nasdaq.com/articles/synopsys-snps-q4-earnings-and-revenues-beat-estimates",
+     "date": "2026-12-08",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Synopsys Q4 26 Earnings Conference Call At 5:00 PM ET",
+     "url": "https://www.nasdaq.com/articles/synopsys-q4-26-earnings-conference-call-5-00-pm-et",
+     "date": "2026-12-08",
+     "publisher": "RTTNews"
+    }
+   ]
+  },
+  "filings": [
+   {
+    "form": "8-K",
+    "filingDate": "2026-12-08",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/883241/000119312526491035/d165275d8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-10-05",
+    "itemsKo": [
+     "기타 중요사건",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/883241/000119312526413359/d830308d8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-08-26",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/883241/000119312526368620/d157153d8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-08-12",
+    "itemsKo": [
+     "임원 변동"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/883241/000119312526345878/d148701d8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-05-27",
+    "itemsKo": [
+     "중요 계약 체결",
+     "임원 변동",
+     "Reg FD 공시"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/883241/000119312526241920/d96543d8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-05-27",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/883241/000119312526241911/d126227d8k.htm"
+   }
+  ],
+  "krReports": {
+   "total": 0,
+   "reports": []
+  }
+ },
+ "cnbc": [
+  {
+   "title": "Thursday's biggest analyst calls: Nvidia, SpaceX, Tesla, Salesforce, CrowdStrike",
+   "url": "https://www.cnbc.com/2026/08/27/thursday-analyst-calls-from-stocks-like-nvidia.html",
+   "date": "2026-08-27",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Stocks making the biggest moves after hours: Nvidia, Salesforce, CrowdStrike, Urban Outfitters and more",
+   "url": "https://www.cnbc.com/2026/08/26/stocks-making-the-biggest-moves-after-hours-nvda-crm-crwd-urbn-and-more.html",
+   "date": "2026-08-26",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Synopsys CEO Sassine Ghazi: Custom-chip demand fueling strong guidance",
+   "url": "https://www.cnbc.com/video/2026/12/08/synopsys-ceo-sassine-ghazi-custom-chip-demand-fueling-strong-guidance.html",
+   "date": "2026-12-08",
+   "publisher": "CNBC",
+   "kind": "video"
+  },
+  {
+   "title": "Watch CNBC's full interview with Synopsys CEO Sassine Ghazi",
+   "url": "https://www.cnbc.com/video/2026/08/27/watch-cnbcs-full-interview-with-synopsys-ceo-sassine-ghazi.html",
+   "date": "2026-08-27",
+   "publisher": "CNBC",
+   "kind": "video"
+  },
+  {
+   "title": "Synopsys CEO: There is more and more demand for more efficient AI silicon",
+   "url": "https://www.cnbc.com/video/2026/08/27/synopsys-ceo-there-is-more-and-more-demand-for-more-efficient-ai-silicon.html",
+   "date": "2026-08-27",
+   "publisher": "CNBC",
+   "kind": "video"
+  }
+ ],
+ "kis": {
+  "ticker": "SNPS",
+  "fetchedAt": "2026-12-10",
+  "source": "한국투자증권 Open API",
+  "per": 80.55,
+  "pbr": 2.8,
+  "eps": 5.66,
+  "bps": 162.59,
+  "shares": 191637000,
+  "marketCapM": 87381,
+  "high52": 539.48,
+  "high52Date": "2026-05-26",
+  "low52": 362.55,
+  "low52Date": "2026-09-15",
+  "last": 455.97,
+  "prevClose": 419.81,
+  "nameKo": "시놉시스",
+  "nameEn": "SYNOPSYS INC",
+  "listedOn": null,
+  "exchange": "나스닥",
+  "listedShares": 191637000
+ }
+}

@@ -49,9 +49,43 @@ window.TEAM4_DATA = {
         "updated": "2026-09-08 08:31:43"
       },
       "catalyst": {
-        "status": "pending",
-        "category": null,
-        "note": "LLM 촉매 분류 대기"
+        "status": "done",
+        "ticker": "MOD",
+        "category": 3,
+        "claims": [
+          {
+            "id": "c2",
+            "statement": "MOD는 AI 데이터센터 수요로 데이터센터 매출이 크게 늘고 있는 냉각장비 업체여서, 인수 대상으로 주목받았다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Why Modexus Solutions Stock Is Soaring Today",
+                "publisher": "Motley Fool",
+                "url": "https://fool.com/investing/2026/12/07/why-modexus-solutions-stock-is-soaring-today",
+                "date": "2026-12-07",
+                "quote": "The company has become a major beneficiary of AI infrastructure demand, with data center sales nearly doubling.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "company": "MOD는 데이터센터 서버를 식히는 냉각 설비(칠러 등)를 설계·제조해 파는 회사다. AI 데이터센터 증설로 이 부문 매출이 빠르게 늘고 있다.",
+        "volumeExplanation": "삼성전자가 MOD를 약 150억 달러에 인수하는 협상이 막바지라는 보도가 나왔고, 이에 따라 주가가 오르며 거래량이 늘었다.",
+        "confidence": "medium",
+        "factcheck": {
+          "verdict": "reject",
+          "removed": [
+            "c1"
+          ],
+          "reason": "c1의 'all-cash deal'과 'including debt'가 상충. 직전 금요일 시가총액 76억 달러도 quote에 미확인",
+          "narrativeFixed": true
+        },
+        "volumeExplanationOriginal": "삼성전자가 MOD를 약 150억 달러 현금으로 사들이기 위해 막바지 협상 중이라는 보도가 나왔고, 인수가가 시가총액의 약 두 배라 매수가 한꺼번에 몰렸다. 이 인수가 최종 계약과 가격으로 공식 확정되는지가 이 이야기가 맞는지 가르는 조건이다.",
+        "categoryName": "대형 파트너십·공급계약",
+        "isHighlight": false,
+        "researchedOn": "2026-12-10",
+        "carried": false
       },
       "yahooNews": [
         {
@@ -139,9 +173,55 @@ window.TEAM4_DATA = {
         "updated": "2026-09-08 06:05:55"
       },
       "catalyst": {
-        "status": "pending",
-        "category": null,
-        "note": "LLM 촉매 분류 대기"
+        "status": "done",
+        "ticker": "DNTH",
+        "category": 2,
+        "company": "Dianthus는 자가면역·희귀 신경근육 질환 치료제를 개발하는 임상 단계 바이오 기업입니다. 아직 제품 매출이 거의 없고, 핵심 후보물질은 claseprubart입니다.",
+        "volumeExplanation": "12월 9일 회사가 희귀 신경질환인 다발성 운동신경병증(MMN)의 2상 임상에서 긍정적 결과를 발표했습니다. 악력이 통계적으로 유의하게 좋아졌다는 소식에 주가가 크게 올랐고, 거래량도 평소의 3.76배로 늘었습니다.",
+        "claims": [
+          {
+            "id": "c1",
+            "statement": "12월 9일 회사가 claseprubart의 MMN 2상 임상에서 악력 개선과 증상 악화 방지 효과가 통계적으로 유의했다고 발표했다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Dianthus Therapeutics Announces Positive Data for Claseprubart From the Phase 2 MoMeNtum Trial in Multifocal Motor Neuropathy",
+                "publisher": "Fintel (Nasdaq)",
+                "url": "https://www.nasdaq.com/articles/dianthus-therapeutics-announces-positive-data-claseprubart-phase-2-momentum-trial",
+                "date": "2026-12-09",
+                "quote": "DIANTHUS THERAPEUTICS ANNOUNCES POSITIVE DATA FOR CLASEPRUBART FROM THE PHASE 2 MOMENTUM TRIAL IN MULTIFOCAL MOTOR NEUROPATHY, WITH STATISTICALLY SIGNIFICANT IMPROVEMENTS IN GRIP STRENGTH AND PREVENTION OF CLINICAL DETERIORATION",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "c2",
+            "statement": "임상 발표 당일 주가가 상승했다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Dianthus Reports Positive Phase 2 Results For Claseprubart In Rare Neuromuscular Disease; Stock Up",
+                "publisher": "RTTNews (Nasdaq)",
+                "url": "https://www.nasdaq.com/articles/dianthus-reports-positive-phase-2-results-claseprubart-rare-neuromuscular-disease-stock",
+                "date": "2026-12-09",
+                "quote": "Dianthus Reports Positive Phase 2 Results For Claseprubart In Rare Neuromuscular Disease; Stock Up",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "confidence": "high",
+        "factcheck": {
+          "verdict": "pass",
+          "removed": [],
+          "reason": "모든 주장이 quote와 일치. 임상 결과·날짜·주가 반응 정확"
+        },
+        "categoryName": "바이오·FDA·임상",
+        "isHighlight": false,
+        "researchedOn": "2026-12-10",
+        "carried": false
       },
       "yahooNews": [
         {
@@ -250,9 +330,46 @@ window.TEAM4_DATA = {
         "updated": "2026-09-08 08:53:01"
       },
       "catalyst": {
-        "status": "pending",
-        "category": null,
-        "note": "LLM 촉매 분류 대기"
+        "status": "done",
+        "ticker": "VAC",
+        "category": 6,
+        "claims": [
+          {
+            "id": "c2",
+            "statement": "2027년 전망과 2029년 조정 EBITDA 약 11억 달러 목표도 함께 제시했다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Marriott Vacations Raises 2026 Financial Guidance and Targets $1.1 Billion in Adjusted EBITDA by 2029",
+                "publisher": "InvestorsHub (Yahoo Finance)",
+                "url": "https://finance.yahoo.com/real-estate/articles/marriott-vacations-raises-2026-financial-143414310.html",
+                "date": "2026-12-09",
+                "quote": "Marriott Vacations Raises 2026 Financial Guidance and Targets $1.1 Billion in Adjusted EBITDA by 2029",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "company": "메리어트 휴양지 회원권(타임셰어)을 팔고 리조트를 운영하는 회사로, 회원권 판매와 관리·대출 수수료로 돈을 번다.",
+        "volumeExplanation": "12월 9일 투자자의 날에 2027년·2029년 목표를 내놓자 주가가 오르며 거래량이 평소의 3배 넘게 늘었다.",
+        "confidence": "high",
+        "factcheck": {
+          "verdict": "reject",
+          "removed": [
+            "c1",
+            "c3"
+          ],
+          "reason": "c1의 구체적 숫자(8.1~8.3억 → 8.3~8.45억)가 quote 제목뿐 본문 미확인. c3의 제프리스 언급 미확인. Category 1(어닝)이 부정확 — 투자자의 날 가이던스는 실적 발표 아님",
+          "narrativeFixed": true
+        },
+        "originalCategory": 1,
+        "corrected": true,
+        "volumeExplanationOriginal": "12월 9일 투자자의 날에 올해 전망을 올리고 2027년·2029년 목표를 내놓자 주가가 오르며 거래량이 평소의 3배 넘게 늘었다. 회사 전망 상향이 직접 계기이며, 다음 분기 실적이 올린 전망대로 나오는지 확인하면 이 이야기의 맞고 틀림을 알 수 있다.",
+        "categoryName": "암묵적(뉴스 없는 이상거래량)",
+        "isHighlight": false,
+        "researchedOn": "2026-12-10",
+        "carried": false
       },
       "yahooNews": [
         {
@@ -961,9 +1078,39 @@ window.TEAM4_DATA = {
         "updated": "2026-09-20 06:51:47"
       },
       "catalyst": {
-        "status": "pending",
-        "category": null,
-        "note": "LLM 촉매 분류 대기"
+        "status": "done",
+        "ticker": "OC",
+        "category": 5,
+        "claims": [
+          {
+            "id": "c1",
+            "statement": "행동주의 투자사 Ancora가 12월 8일 Owens Corning 이사회에 전략 검토를 요구했다. 지붕재 전문 회사로 가려면 단열재·도어 사업을 팔거나 회사 전체를 매각하라는 내용이다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Ancora Releases Presentation Highlighting the Opportunity to Unlock the Value of Owens Corning's Roofing Business",
+                "publisher": "Business Wire (Yahoo Finance)",
+                "url": "https://finance.yahoo.com/markets/stocks/articles/ancora-releases-presentation-highlighting-opportunity-192000350.html",
+                "date": "2026-12-08",
+                "quote": "launch a comprehensive strategic review to explore becoming a roofing pure play, by selling the Insulation and Doors business segments, or selling the entire Company.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "company": "Owens Corning은 지붕재(아스팔트 슁글), 단열재, 도어를 만들어 파는 건축자재 회사입니다. 주택 보수·신축 수요에 따라 실적이 움직입니다.",
+        "volumeExplanation": "12월 8일 행동주의 투자사 Ancora가 이사회에 사업 분리 또는 회사 매각을 포함한 전략 검토를 공개 요구했습니다. 매각 기대가 생기며 주가가 약 10% 오르자 거래량이 평소의 2.7배로 늘었습니다. 요구가 받아들여지는지 이사회 대응이 확인돼야 이 이야기가 맞는지 판가름납니다.",
+        "confidence": "medium",
+        "factcheck": {
+          "verdict": "pass",
+          "removed": [],
+          "reason": "행동주의 투자사 요구·전략 검토 내용 모두 quote와 일치"
+        },
+        "categoryName": "매크로·정책·산업 돌파",
+        "isHighlight": true,
+        "researchedOn": "2026-12-10",
+        "carried": false
       },
       "yahooNews": [
         {
@@ -1698,9 +1845,80 @@ window.TEAM4_DATA = {
         "updated": "2026-09-08 08:15:22"
       },
       "catalyst": {
-        "status": "pending",
-        "category": null,
-        "note": "LLM 촉매 분류 대기"
+        "status": "done",
+        "ticker": "SNPS",
+        "category": 1,
+        "claims": [
+          {
+            "id": "c1",
+            "statement": "12월 8일 장 마감 뒤 4분기 실적을 발표했고, 매출과 주당순이익이 증권사 예상치를 웃돌았다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Synopsys (SNPS) Q4 Earnings and Revenues Beat Estimates",
+                "publisher": "Zacks (Nasdaq)",
+                "url": "https://www.nasdaq.com/articles/synopsys-snps-q4-earnings-and-revenues-beat-estimates",
+                "date": "2026-12-08",
+                "quote": "Synopsys (SNPS) Q4 Earnings and Revenues Beat Estimates",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "c2",
+            "statement": "수주잔고가 역대 최대인 140억 달러로 늘었고, 다음 회계연도 전망도 시장 분위기를 끌어올려 다음 날 주가가 6~7% 올랐다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Synopsys Soars 6% on Record $14 Billion Backlog: CEO Hails “Emergence of a New Synopsys”",
+                "publisher": "TIKR (Yahoo Finance)",
+                "url": "https://finance.yahoo.com/markets/stocks/articles/synopsys-soars-6-record-14-151354350.html",
+                "date": "2026-12-09",
+                "quote": "Synopsys Soars 6% on Record $14 Billion Backlog: CEO Hails “Emergence of a New Synopsys”",
+                "verified": "ok",
+                "httpStatus": 200
+              },
+              {
+                "title": "Synopsys shares rise 7% as record backlog and strong 2027 outlook boost sentiment",
+                "publisher": "Proactive (Yahoo Finance)",
+                "url": "https://finance.yahoo.com/markets/stocks/articles/synopsys-shares-rise-7-record-141100037.html",
+                "date": "2026-12-09",
+                "quote": "Synopsys shares rise 7% as record backlog and strong 2027 outlook boost sentiment",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "c3",
+            "statement": "실적 설명회에서 AI 관련 매출과 기록적 수주잔고가 핵심 주제였다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Synopsys Q4 Earnings Call Highlights AI Sales and Record Backlog",
+                "publisher": "Zacks (Nasdaq)",
+                "url": "https://www.nasdaq.com/articles/synopsys-q4-earnings-call-highlights-ai-sales-and-record-backlog",
+                "date": "2026-12-09",
+                "quote": "Synopsys Q4 Earnings Call Highlights AI Sales and Record Backlog",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "company": "Synopsys는 반도체 설계에 쓰는 소프트웨어(EDA)와 설계 부품(IP)을 팔아 돈을 번다. 칩 설계 회사들이 매년 이용료를 내는 구독형 계약이 중심이다.",
+        "volumeExplanation": "12월 8일 장 마감 뒤 나온 4분기 실적이 예상치를 넘었고, 수주잔고가 역대 최대 140억 달러로 알려졌다. 다음 거래일인 12월 9일 주가가 6~7% 오르며 거래량이 평소의 2.5배로 늘었다. 이 이야기가 맞는지는 다음 분기에도 수주잔고가 매출로 이어지는지에서 확인된다.",
+        "confidence": "high",
+        "factcheck": {
+          "verdict": "pass",
+          "removed": [],
+          "reason": "실적 발표 명확. $14B·6~7% 상승·수주잔고·AI 매출 모두 quote 일치. Category 1 적절"
+        },
+        "categoryName": "어닝 서프라이즈/가이던스 상향",
+        "isHighlight": true,
+        "researchedOn": "2026-12-10",
+        "carried": false
       },
       "yahooNews": [
         {
@@ -1781,9 +1999,43 @@ window.TEAM4_DATA = {
         "updated": "2026-09-08 08:15:01"
       },
       "catalyst": {
-        "status": "pending",
-        "category": null,
-        "note": "LLM 촉매 분류 대기"
+        "status": "done",
+        "ticker": "GPC",
+        "category": 4,
+        "claims": [
+          {
+            "id": "c1",
+            "statement": "12월 9일 산업용 부품 사업 Motion이 분사 후 독립회사로서의 성장 목표를 처음 공개했다. 2029년까지 연 4~6% 매출 성장과 영업이익률 개선을 제시했다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Motion to Outline Standalone Strategy and Financial Objectives at Inaugural Investor Day",
+                "publisher": "PR Newswire",
+                "url": "https://finance.yahoo.com/markets/stocks/articles/motion-outline-standalone-strategy-financial-120000456.html",
+                "date": "2026-12-09",
+                "quote": "4% to 6% organic sales CAGR",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "company": "GPC는 자동차 부품 유통(NAPA)과 산업용 부품 유통(Motion)을 하는 회사다. 두 사업을 분리하는 중이다.",
+        "volumeExplanation": "12월 9일 분사 예정인 Motion이 투자자의 날 행사에서 2029년까지 연 4~6% 매출 성장 목표를 공개했다.",
+        "confidence": "medium",
+        "factcheck": {
+          "verdict": "partial",
+          "removed": [
+            "c2"
+          ],
+          "reason": "c2의 Stifel 목표가 조정(130→135) 부분이 sources에 근거 없음. 또한 Motion의 성장 목표 공개는 신제품/신서비스 아닌 기대 성장이므로 category 정정 필요.",
+          "narrativeFixed": true
+        },
+        "volumeExplanationOriginal": "12월 9일 분사 예정인 Motion이 투자자의 날 행사에서 2029년까지 연 4~6% 매출 성장 목표를 내놓았다. 증권사들이 목표가를 올리면서 분사 이후 가치를 다시 따지려는 거래가 늘어난 것으로 보인다.",
+        "categoryName": "기업 턴어라운드",
+        "isHighlight": false,
+        "researchedOn": "2026-12-10",
+        "carried": false
       },
       "yahooNews": [
         {
@@ -2503,9 +2755,29 @@ window.TEAM4_DATA = {
         "updated": "2026-09-08 07:29:32"
       },
       "catalyst": {
-        "status": "pending",
-        "category": null,
-        "note": "LLM 촉매 분류 대기"
+        "status": "done",
+        "ticker": "CHEF",
+        "category": 6,
+        "claims": [
+          {
+            "id": "c1",
+            "statement": "근거 없음",
+            "evidence_level": "no_source",
+            "sources": []
+          }
+        ],
+        "company": "Chefs' Warehouse는 미국 레스토랑·호텔 등에 고급 식자재를 공급하는 유통업체입니다. 식당 고객에게 식료품과 특수 식재료를 배송해 매출을 올립니다.",
+        "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다.",
+        "confidence": "low",
+        "factcheck": {
+          "verdict": "pass",
+          "removed": [],
+          "reason": ""
+        },
+        "categoryName": "암묵적(뉴스 없는 이상거래량)",
+        "isHighlight": false,
+        "researchedOn": "2026-12-10",
+        "carried": false
       },
       "yahooNews": [
         {
@@ -3129,9 +3401,29 @@ window.TEAM4_DATA = {
         "updated": "2026-09-08 08:39:14"
       },
       "catalyst": {
-        "status": "pending",
-        "category": null,
-        "note": "LLM 촉매 분류 대기"
+        "status": "done",
+        "ticker": "WRB",
+        "category": 6,
+        "claims": [
+          {
+            "id": "c1",
+            "statement": "근거 없음",
+            "evidence_level": "no_source",
+            "sources": []
+          }
+        ],
+        "company": "W. R. Berkley는 기업 보험과 재보험 등 손해보험 상품을 팔아 보험료 수입과 투자 수익으로 돈을 법니다.",
+        "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다.",
+        "confidence": "low",
+        "factcheck": {
+          "verdict": "pass",
+          "removed": [],
+          "reason": ""
+        },
+        "categoryName": "암묵적(뉴스 없는 이상거래량)",
+        "isHighlight": false,
+        "researchedOn": "2026-12-10",
+        "carried": false
       },
       "yahooNews": [
         {
@@ -3804,9 +4096,29 @@ window.TEAM4_DATA = {
         "updated": "2026-09-21 06:29:45"
       },
       "catalyst": {
-        "status": "pending",
-        "category": null,
-        "note": "LLM 촉매 분류 대기"
+        "status": "done",
+        "ticker": "DRI",
+        "category": 6,
+        "claims": [
+          {
+            "id": "c1",
+            "statement": "근거 없음",
+            "evidence_level": "no_source",
+            "sources": []
+          }
+        ],
+        "company": "올리브 가든 등 외식 브랜드를 운영하는 미국 레스토랑 기업으로, 매장 음식·음료 판매로 돈을 번다.",
+        "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다.",
+        "confidence": "low",
+        "factcheck": {
+          "verdict": "pass",
+          "removed": [],
+          "reason": ""
+        },
+        "categoryName": "암묵적(뉴스 없는 이상거래량)",
+        "isHighlight": false,
+        "researchedOn": "2026-12-10",
+        "carried": false
       },
       "yahooNews": [
         {
@@ -4519,9 +4831,29 @@ window.TEAM4_DATA = {
       "bbCenterBrk5d": false,
       "fs": null,
       "catalyst": {
-        "status": "pending",
-        "category": null,
-        "note": "LLM 촉매 분류 대기"
+        "status": "done",
+        "ticker": "TXG",
+        "category": 6,
+        "claims": [
+          {
+            "id": "c1",
+            "statement": "근거 없음",
+            "evidence_level": "no_source",
+            "sources": []
+          }
+        ],
+        "company": "10x Genomics는 유전자·세포 분석 장비와 소모품(시약)을 연구기관과 제약사에 팔아 돈을 법니다.",
+        "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다.",
+        "confidence": "low",
+        "factcheck": {
+          "verdict": "pass",
+          "removed": [],
+          "reason": ""
+        },
+        "categoryName": "암묵적(뉴스 없는 이상거래량)",
+        "isHighlight": false,
+        "researchedOn": "2026-12-10",
+        "carried": false
       },
       "yahooNews": [
         {
@@ -4581,9 +4913,29 @@ window.TEAM4_DATA = {
         "updated": "2026-09-08 07:36:16"
       },
       "catalyst": {
-        "status": "pending",
-        "category": null,
-        "note": "LLM 촉매 분류 대기"
+        "status": "done",
+        "ticker": "AEP",
+        "category": 6,
+        "claims": [
+          {
+            "id": "c1",
+            "statement": "근거 없음",
+            "evidence_level": "no_source",
+            "sources": []
+          }
+        ],
+        "company": "AEP는 미국 여러 주에서 전기를 만들고 송전·판매하는 규제 대상 전력회사입니다. 규제로 정해진 요금으로 안정적으로 돈을 벌고, 데이터센터 등 전력 수요 증가에 맞춘 대규모 설비투자를 진행합니다.",
+        "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다.",
+        "confidence": "low",
+        "factcheck": {
+          "verdict": "pass",
+          "removed": [],
+          "reason": "근거 없음으로 올바르게 분류됨. sources가 비어있으므로 출처 검증 완료."
+        },
+        "categoryName": "암묵적(뉴스 없는 이상거래량)",
+        "isHighlight": false,
+        "researchedOn": "2026-12-10",
+        "carried": false
       },
       "yahooNews": [
         {
@@ -5315,9 +5667,29 @@ window.TEAM4_DATA = {
         "updated": "2026-09-08 10:20:05"
       },
       "catalyst": {
-        "status": "pending",
-        "category": null,
-        "note": "LLM 촉매 분류 대기"
+        "status": "done",
+        "ticker": "TDG",
+        "category": 6,
+        "claims": [
+          {
+            "id": "c1",
+            "statement": "근거 없음",
+            "evidence_level": "no_source",
+            "sources": []
+          }
+        ],
+        "company": "항공기 부품을 독점 설계·공급하고 교체 부품 판매로 높은 마진을 내는 항공우주 부품 업체입니다.",
+        "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다.",
+        "confidence": "low",
+        "factcheck": {
+          "verdict": "pass",
+          "removed": [],
+          "reason": "근거 없음으로 올바르게 분류됨. sources가 비어있으므로 출처 검증 완료."
+        },
+        "categoryName": "암묵적(뉴스 없는 이상거래량)",
+        "isHighlight": false,
+        "researchedOn": "2026-12-10",
+        "carried": false
       },
       "yahooNews": [
         {
@@ -5414,13 +5786,34 @@ window.TEAM4_DATA = {
   ],
   "excludedMa150Unknown": [],
   "research_coverage": {
-    "done": 0,
+    "done": 12,
     "total": 12,
-    "cap": null,
-    "pending": 12,
+    "cap": 12,
+    "pending": 0,
     "failed": 0,
     "carried": 0,
     "ineligible": 0,
-    "note": "12종목 중 0종목을 조사했습니다. 나머지 12종목은 이번 실행의 LLM 단계에서 조사합니다. 150일선 위 거래량 급증 종목 전원이 대상입니다. 뉴스·8-K 자료가 그대로면 지난 결과를 이월합니다."
+    "note": "150일선 위 거래량 급증 종목 전원을 조사합니다. 뉴스·8-K 자료가 그대로면 지난 결과를 이월합니다."
+  },
+  "llm": {
+    "highlights": [
+      {
+        "ticker": "SNPS",
+        "category": 1,
+        "oneLine": "12월 8일 4분기 매출·주당순이익이 예상치를 웃돌았고, 수주잔고가 역대 최대 140억 달러로 늘어 다음 날 주가가 6~7% 올랐다."
+      }
+    ],
+    "sectorSignal": "오늘 호재 중 실적 호재는 1건(소프트웨어·반도체 설계)이고, 산업 기술 돌파 호재는 입력에 없습니다. 나머지는 임상, 행동주의 투자사 요구, 분사 같은 개별 사건이라 특정 업종으로 몰렸다고 보기 어렵습니다.",
+    "caution": "강조 대상은 실적·가이던스 상향 1건뿐이고, 산업 기술 돌파로 분류된 종목은 없습니다. 뉴스 없는 이상거래량 6건(CHEF·WRB·DRI·TXG·AEP·TDG)은 근거가 없어 호재로 보지 않았습니다. 차트 모양은 판단하지 않았으므로 직접 확인하세요.",
+    "researchedOn": "2026-12-10"
+  },
+  "reusedFrom": null,
+  "byCategory": {
+    "1": 1,
+    "2": 1,
+    "3": 1,
+    "4": 1,
+    "5": 1,
+    "6": 7
   }
 };

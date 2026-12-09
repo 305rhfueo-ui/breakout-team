@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-10",
+  "items": [
+    {
+      "ticker": "MOD",
+      "price": 251,
+      "category": 3,
+      "confidence": "medium"
+    },
+    {
+      "ticker": "DNTH",
+      "price": 98.08999633789062,
+      "category": 2,
+      "confidence": "high"
+    },
+    {
+      "ticker": "VAC",
+      "price": 120.66000366210938,
+      "category": 6,
+      "confidence": "high"
+    },
+    {
+      "ticker": "OC",
+      "price": 136.99000549316406,
+      "category": 5,
+      "confidence": "medium"
+    },
+    {
+      "ticker": "SNPS",
+      "price": 457.3299865722656,
+      "category": 1,
+      "confidence": "high"
+    },
+    {
+      "ticker": "GPC",
+      "price": 126.62000274658203,
+      "category": 4,
+      "confidence": "medium"
+    },
+    {
+      "ticker": "CHEF",
+      "price": 108.94000244140625,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "WRB",
+      "price": 76.5,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "DRI",
+      "price": 233.88999938964844,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "TXG",
+      "price": 63.43000030517578,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "AEP",
+      "price": 127.66999816894531,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "TDG",
+      "price": 1277.989990234375,
+      "category": 6,
+      "confidence": "low"
+    }
+  ]
+}

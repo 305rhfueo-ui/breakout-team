@@ -1,0 +1,209 @@
+{
+ "ticker": "AEP",
+ "news": [
+  {
+   "title": "Why Is AEP (AEP) Down 1.4% Since Last Earnings Report?",
+   "url": "https://www.nasdaq.com/articles/why-aep-aep-down-14-last-earnings-report",
+   "date": "2026-11-27",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "GEV vs. AEP: Which Stock Is Better Positioned for Rising Power Demand?",
+   "url": "https://www.nasdaq.com/articles/gev-vs-aep-which-stock-better-positioned-rising-power-demand",
+   "date": "2026-11-27",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Can Hartlepool's Nuclear Milestone Unlock a New Market for X-Energy?",
+   "url": "https://finance.yahoo.com/energy/articles/hartlepools-nuclear-milestone-unlock-market-125200258.html",
+   "date": "2026-12-09",
+   "publisher": "Zacks",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Should Investors Buy XE Stock for Fuel Growth Despite Scale-Up Risks?",
+   "url": "https://finance.yahoo.com/energy/articles/investors-buy-xe-stock-fuel-125000646.html",
+   "date": "2026-12-09",
+   "publisher": "Zacks",
+   "via": "Yahoo"
+  },
+  {
+   "title": "XE Drops 32.8% in the Past Month: Is a Recovery Within Its Reach?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/xe-drops-32-8-past-125000302.html",
+   "date": "2026-12-09",
+   "publisher": "Zacks",
+   "via": "Yahoo"
+  },
+  {
+   "title": "AEP Announces Finance Leadership Changes to Support Growth Strategy",
+   "url": "https://finance.yahoo.com/energy/articles/aep-announces-finance-leadership-changes-210000453.html",
+   "date": "2026-12-08",
+   "publisher": "PR Newswire",
+   "via": "Yahoo"
+  },
+  {
+   "title": "How Can PPL Capitalize on Economic Growth Across Its Territories?",
+   "url": "https://finance.yahoo.com/economy/articles/ppl-capitalize-economic-growth-across-161500897.html",
+   "date": "2026-12-08",
+   "publisher": "Zacks",
+   "via": "Yahoo"
+  },
+  {
+   "title": "How to Maximize Your Retirement Portfolio with These Top-Ranked Dividend Stocks",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/maximize-retirement-portfolio-top-ranked-131020636.html",
+   "date": "2026-12-08",
+   "publisher": "Zacks",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Is AEP Stock Undervalued?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/aep-stock-undervalued-130950803.html",
+   "date": "2026-12-08",
+   "publisher": "Trefis",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Is American Electric Stock Outperforming the Nasdaq?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/american-electric-stock-outperforming-nasdaq-100634398.html",
+   "date": "2026-12-08",
+   "publisher": "Barchart",
+   "via": "Yahoo"
+  },
+  {
+   "title": "AEP Has a $100 Billion Building Plan. When Will New Power Demand Pay Off?",
+   "url": "https://finance.yahoo.com/energy/articles/aep-100-billion-building-plan-004645550.html",
+   "date": "2026-12-06",
+   "publisher": "Insider Monkey",
+   "via": "Yahoo"
+  }
+ ],
+ "filings": [
+  {
+   "form": "8-K",
+   "filingDate": "2026-12-08",
+   "reportDate": "2026-12-08",
+   "items": [
+    "5.02",
+    "7.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "임원 변동",
+    "Reg FD 공시",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/4904/000000490426000074/aep-20261208.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-10-28",
+   "reportDate": "2026-10-28",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/4904/000000490426000069/aep-20261028.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-09-30",
+   "reportDate": "2026-09-29",
+   "items": [
+    "5.02"
+   ],
+   "itemsKo": [
+    "임원 변동"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/4904/000000490426000063/aep-20260929.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-07-30",
+   "reportDate": "2026-07-30",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/4904/000000490426000055/aep-20260730.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-07-21",
+   "reportDate": "2026-07-20",
+   "items": [
+    "5.02"
+   ],
+   "itemsKo": [
+    "임원 변동"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/4904/000000490426000048/aep-20260720.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-05-14",
+   "reportDate": "2026-05-12",
+   "items": [
+    "1.01",
+    "8.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "중요 계약 체결",
+    "기타 중요사건",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/4904/000119312526223988/d248447d8k.htm",
+   "description": "8-K"
+  }
+ ],
+ "financials": null,
+ "krReports": null,
+ "site": {
+  "targetStatus": false,
+  "saleCy": 7.88,
+  "saleNy": 5.62,
+  "epsCy": 8.57,
+  "epsNy": 6.51,
+  "cyTrend": 0.28,
+  "nyTrend": 0.08,
+  "newHigh52": false,
+  "bbCenterBrk5d": false,
+  "fs": {
+   "sale": [
+    7.04,
+    10.2,
+    13.19
+   ],
+   "ni": [
+    -41.84,
+    9.25,
+    -12.35
+   ],
+   "opm": [
+    22.9,
+    22.59,
+    20.97
+   ],
+   "updated": "2026-09-08 07:36:16"
+  }
+ }
+}

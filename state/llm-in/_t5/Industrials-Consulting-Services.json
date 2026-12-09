@@ -3,109 +3,109 @@
  "sector": "Industrials",
  "industry": "Consulting Services",
  "industryKo": "컨설팅",
- "frank": 9,
- "frank25dChg": 4,
- "finalWrs": 0.3114,
+ "frank": 8,
+ "frank25dChg": 5,
+ "finalWrs": 0.3437,
  "count": 7,
  "winRatePct": 100,
  "members": [
   {
    "ticker": "HURN",
-   "rs1": 0.168747397409711,
-   "rs3": 0.24499180087557165,
-   "rs6": 0.8105761281351408,
-   "rnk1": 4.82,
-   "rnk3": 14.92,
-   "rnk6": 2.66,
-   "ret1d": 0.74,
-   "high52": 89.39,
-   "dollarVolM": 15.6,
+   "rs1": 0.1477634045137626,
+   "rs3": 0.27705967993119285,
+   "rs6": 1.1679353924270417,
+   "rnk1": 5.37,
+   "rnk3": 10.96,
+   "rnk6": 0.77,
+   "ret1d": 2.24,
+   "high52": 91.39,
+   "dollarVolM": 36.3,
    "marketCap": "2.85B",
    "name": "휴런 컨설팅 그룹"
   },
   {
    "ticker": "CRAI",
-   "rs1": 0.2449946745881109,
-   "rs3": 0.5117650116718931,
-   "rs6": 0.7140369258161219,
-   "rnk1": 2.03,
-   "rnk3": 1.04,
-   "rnk6": 3.38,
-   "ret1d": 1.32,
-   "high52": 98.01,
-   "dollarVolM": 16.4,
+   "rs1": 0.21168911948320993,
+   "rs3": 0.4949328358920768,
+   "rs6": 0.8145859526469232,
+   "rnk1": 2.75,
+   "rnk3": 1.13,
+   "rnk6": 2.75,
+   "ret1d": -0.96,
+   "high52": 97.07,
+   "dollarVolM": 18.4,
    "marketCap": "1.46B",
    "name": "CRA 인터내셔널"
   },
   {
    "ticker": "BAH",
-   "rs1": 0.31172696992447574,
-   "rs3": 0.47266803397027746,
-   "rs6": 0.6568965853837775,
-   "rnk1": 1.4,
-   "rnk3": 1.58,
-   "rnk6": 4.01,
-   "ret1d": 3.3,
-   "high52": 96.99,
-   "dollarVolM": 608.6,
-   "marketCap": "12.16B",
+   "rs1": 0.27174722250570643,
+   "rs3": 0.4257716730502145,
+   "rs6": 0.7620883215301696,
+   "rnk1": 1.49,
+   "rnk3": 2.21,
+   "rnk6": 3.11,
+   "ret1d": -1.36,
+   "high52": 95.67,
+   "dollarVolM": 239.8,
+   "marketCap": "12.95B",
    "name": "부즈 알렌 해밀턴 홀딩"
   },
   {
    "ticker": "FCN",
-   "rs1": 0.13325883071501082,
-   "rs3": 0.4846377750465908,
-   "rs6": 0.5029891154729372,
-   "rnk1": 7.35,
-   "rnk3": 1.49,
-   "rnk6": 9.42,
-   "ret1d": -0.21,
-   "high52": 97.13,
-   "dollarVolM": 72.2,
+   "rs1": 0.11686497443095072,
+   "rs3": 0.5294164882486019,
+   "rs6": 0.5871147153140297,
+   "rnk1": 8.97,
+   "rnk3": 0.86,
+   "rnk6": 6.63,
+   "ret1d": 1.31,
+   "high52": 98.4,
+   "dollarVolM": 106.8,
    "marketCap": "5.78B",
    "name": "FTI 컨설팅"
   },
   {
+   "ticker": "ICFI",
+   "rs1": 0.027703711660624634,
+   "rs3": 0.0013735305382487073,
+   "rs6": 0.35945793833368855,
+   "rnk1": 42.52,
+   "rnk3": 64.25,
+   "rnk6": 19.43,
+   "ret1d": 0.02,
+   "high52": 82.09,
+   "dollarVolM": 21.1,
+   "marketCap": "1.49B",
+   "name": "ICF 인터내셔널"
+  },
+  {
    "ticker": "VRSK",
-   "rs1": 0.0949463945566041,
-   "rs3": 0.21352374844847494,
-   "rs6": 0.3047672187484587,
-   "rnk1": 14.83,
-   "rnk3": 20.06,
-   "rnk6": 23.76,
-   "ret1d": 4.16,
-   "high52": 93.54,
-   "dollarVolM": 1049.1,
+   "rs1": 0.05342962683667812,
+   "rs3": 0.22930429058653112,
+   "rs6": 0.31864291469535233,
+   "rnk1": 26.92,
+   "rnk3": 17.36,
+   "rnk6": 23.67,
+   "ret1d": -1.11,
+   "high52": 92.49,
+   "dollarVolM": 334.3,
    "marketCap": "25.98B",
    "name": "베리스크 애널리틱스"
   },
   {
    "ticker": "EFX",
-   "rs1": 0.017275128274141623,
-   "rs3": 0.14719727091960194,
-   "rs6": 0.28649679885544244,
-   "rnk1": 53.07,
-   "rnk3": 33.5,
-   "rnk6": 25.2,
-   "ret1d": 0.51,
-   "high52": 80.92,
-   "dollarVolM": 163.1,
+   "rs1": -0.008117709878711899,
+   "rs3": 0.1534699410710697,
+   "rs6": 0.2935967534378989,
+   "rnk1": 63.89,
+   "rnk3": 31.15,
+   "rnk6": 26.56,
+   "ret1d": -1.39,
+   "high52": 79.79,
+   "dollarVolM": 242.5,
    "marketCap": "21.28B",
    "name": "에퀴팩스"
-  },
-  {
-   "ticker": "ICFI",
-   "rs1": 0.04128079675552668,
-   "rs3": 0.01829157468582017,
-   "rs6": 0.2444657861668616,
-   "rnk1": 37.11,
-   "rnk3": 61.99,
-   "rnk6": 29.98,
-   "ret1d": -0.77,
-   "high52": 82.07,
-   "dollarVolM": 18.7,
-   "marketCap": "1.49B",
-   "name": "ICF 인터내셔널"
   }
  ],
  "evidence": {
@@ -143,6 +143,12 @@
    "cnbc": [],
    "reports": [],
    "news": [
+    {
+     "title": "Here's Why Investors Should Retain CRAI Stock in Their Portfolios",
+     "url": "https://www.nasdaq.com/articles/heres-why-investors-should-retain-crai-stock-their-portfolios",
+     "date": "2026-12-09",
+     "publisher": "Zacks"
+    },
     {
      "title": "CRAI Stock Surges 51% in 6 Months: Here's What Investors Should Know",
      "url": "https://www.nasdaq.com/articles/crai-stock-surges-51-6-months-heres-what-investors-should-know",
@@ -219,6 +225,42 @@
     }
    ]
   },
+  "ICFI": {
+   "cnbc": [],
+   "reports": [],
+   "news": [
+    {
+     "title": "ICFI Stock Rises 21% in 6 Months: Here's What Investors Need to Know",
+     "url": "https://www.nasdaq.com/articles/icfi-stock-rises-21-6-months-heres-what-investors-need-know",
+     "date": "2026-11-26",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "ICF (ICFI) Q3 2026 Earnings Call Transcript",
+     "url": "https://www.nasdaq.com/articles/icf-icfi-q3-2026-earnings-call-transcript",
+     "date": "2026-11-06",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "ICFI Q3 Earnings Beat Estimates on Margin Gains, Revenues Miss",
+     "url": "https://www.nasdaq.com/articles/icfi-q3-earnings-beat-estimates-margin-gains-revenues-miss",
+     "date": "2026-11-06",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "ICF (ICFI) Q3 Earnings: How Key Metrics Compare to Wall Street Estimates",
+     "url": "https://www.nasdaq.com/articles/icf-icfi-q3-earnings-how-key-metrics-compare-wall-street-estimates",
+     "date": "2026-11-06",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "ICF International (ICFI) Q3 Earnings Beat Estimates",
+     "url": "https://www.nasdaq.com/articles/icf-international-icfi-q3-earnings-beat-estimates",
+     "date": "2026-11-05",
+     "publisher": "Zacks"
+    }
+   ]
+  },
   "VRSK": {
    "cnbc": [
     {
@@ -287,42 +329,6 @@
      "url": "https://www.nasdaq.com/articles/may-2027-options-now-available-equifax-efx",
      "date": "2026-11-23",
      "publisher": "BNK Invest"
-    }
-   ]
-  },
-  "ICFI": {
-   "cnbc": [],
-   "reports": [],
-   "news": [
-    {
-     "title": "ICFI Stock Rises 21% in 6 Months: Here's What Investors Need to Know",
-     "url": "https://www.nasdaq.com/articles/icfi-stock-rises-21-6-months-heres-what-investors-need-know",
-     "date": "2026-11-26",
-     "publisher": "Zacks"
-    },
-    {
-     "title": "ICF (ICFI) Q3 2026 Earnings Call Transcript",
-     "url": "https://www.nasdaq.com/articles/icf-icfi-q3-2026-earnings-call-transcript",
-     "date": "2026-11-06",
-     "publisher": "The Motley Fool"
-    },
-    {
-     "title": "ICFI Q3 Earnings Beat Estimates on Margin Gains, Revenues Miss",
-     "url": "https://www.nasdaq.com/articles/icfi-q3-earnings-beat-estimates-margin-gains-revenues-miss",
-     "date": "2026-11-06",
-     "publisher": "Zacks"
-    },
-    {
-     "title": "ICF (ICFI) Q3 Earnings: How Key Metrics Compare to Wall Street Estimates",
-     "url": "https://www.nasdaq.com/articles/icf-icfi-q3-earnings-how-key-metrics-compare-wall-street-estimates",
-     "date": "2026-11-06",
-     "publisher": "Zacks"
-    },
-    {
-     "title": "ICF International (ICFI) Q3 Earnings Beat Estimates",
-     "url": "https://www.nasdaq.com/articles/icf-international-icfi-q3-earnings-beat-estimates",
-     "date": "2026-11-05",
-     "publisher": "Zacks"
     }
    ]
   }

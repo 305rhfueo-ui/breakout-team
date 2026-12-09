@@ -511,8 +511,370 @@ window.TEAM1_DATA = {
     "note": ""
   },
   "news": {
-    "llm": false,
-    "digest": [],
-    "note": "LLM 뉴스 리서치 미실행 — start breakout 으로 실행하세요"
+    "llm": true,
+    "date": "2026-12-10",
+    "team": 1,
+    "digest": [
+      {
+        "headline": "연준이 기준금리를 올리고 추가 인상까지 예고했다",
+        "easy": "연준이 12월 9일 기준금리를 0.25%포인트 올렸다. 넉 달 만의 두 번째 인상이고, 물가가 목표인 2%까지 내려오지 않은 탓이다. 내년에 두 번, 많으면 세 번 더 올릴 수 있다는 신호가 함께 나왔다. 고용이 약해지는 중이라 추가 인상 예고는 시장이 예상하지 못한 쪽이었다.",
+        "whyMatters": "금리가 더 오르면 빚으로 성장하는 업종이 먼저 눌린다 — 소프트웨어·바이오테크·부동산이 불리하고, 예금과 대출의 금리 차이로 버는 은행은 상대적으로 낫다. 오늘 후보가 몰린 기술·헬스케어가 금리 악재를 가장 크게 받는 자리다.",
+        "impact": "down",
+        "sources": [
+          {
+            "title": "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
+            "publisher": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html",
+            "date": "2026-12-09",
+            "quote": "While the rate increase was fully baked into the markets, a nod toward two more hikes in 2027 — and a potential third — was at least a little bit of a surprise given recent labor market softness and a rising conviction that inflation could be on the run.",
+            "verified": "ok",
+            "httpStatus": 200
+          },
+          {
+            "title": "The Fed just raised rates for the second time in four months. Why it may take 3 more hikes to tame inflation.",
+            "publisher": "MarketWatch",
+            "url": "https://www.marketwatch.com/story/the-fed-brings-a-knife-to-the-inflation-fight-it-sees-as-many-as-three-rate-hikes-next-year-28d1ed87?mod=mw_rss_topstories",
+            "date": "2026-12-09",
+            "quote": "The Fed just raised rates for the second time in four months. Why it may take 3 more hikes to tame inflation.",
+            "verified": "unverified",
+            "httpStatus": 401
+          },
+          {
+            "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
+            "publisher": "BBC Business",
+            "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
+            "date": "2026-12-09",
+            "quote": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
+            "verified": "ok",
+            "httpStatus": 200
+          }
+        ]
+      },
+      {
+        "headline": "브로드컴 AI 칩 매출이 1년 만에 245% 늘었다",
+        "easy": "브로드컴이 4분기 실적에서 시장 기대를 넘기고 다음 분기 전망(가이던스)도 강하게 내놨다. AI 칩 매출이 1년 전보다 245% 늘어 223억 달러였고, 전체 매출도 97% 증가했다. 대형 고객이 맞춤형 AI 칩 주문을 계속 넣은 결과다. AI 투자가 꺾였다는 걱정을 반박하는 자료가 하나 생겼다.",
+        "whyMatters": "반도체와 AI 인프라에 좋은 소식이고, 특히 맞춤형 칩 설계·네트워크 장비를 파는 회사들이 수혜 방향이다. 반대로 AI 설비투자를 비용으로 떠안는 소프트웨어·클라우드 쪽은 같은 소식이 부담으로 읽힌다.",
+        "impact": "up",
+        "sources": [
+          {
+            "title": "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%",
+            "publisher": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html",
+            "date": "2026-12-09",
+            "quote": "Sales of AI chips soared 245% from a year earlier to $22.3 billion, Broadcom said, beating the $21.3 billion average estimate, according to StreetAccount.",
+            "verified": "ok",
+            "httpStatus": 200
+          }
+        ]
+      },
+      {
+        "headline": "엔비디아가 당국 조사와 회계 미비점을 공개했다",
+        "easy": "엔비디아가 늦춘 분기보고서(10-Q)를 내면서 SEC·법무부·상무부와 여러 주 당국이 Megaspeed 관련 사안을 조사 중이라고 밝혔다. 제출이 늦어진 이유는 회사가 내부 회계 통제에서 '중대한 미비점'을 찾아냈기 때문이다. 보고서에는 주가 변동성과 투자자 소송 위험도 함께 적었다. Megaspeed 측은 중국으로 칩을 돌렸다는 혐의와의 연관성을 부인했다.",
+        "whyMatters": "반도체 업종 전반의 심리에 나쁜 소식이고, 엔비디아 납품 비중이 큰 AI 서버·장비 회사들도 같은 방향이다. 조사 자체보다 회계 통제 문제가 다음 분기까지 끌리는지를 지켜보면 된다.",
+        "impact": "down",
+        "sources": [
+          {
+            "title": "Nvidia says SEC, DOJ, Commerce, multiple states investigating matters related to Megaspeed and others",
+            "publisher": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html",
+            "date": "2026-12-09",
+            "quote": "But on Friday, Nvidia said it needed a five-day extension in a late-filing notice to the SEC because the company had identified 'material weaknesses' in its internal controls over financial reporting.",
+            "verified": "ok",
+            "httpStatus": 200
+          },
+          {
+            "title": "Nvidia warns of stock volatility and investor lawsuits as it finally files its 10-Q",
+            "publisher": "MarketWatch",
+            "url": "https://www.marketwatch.com/story/nvidia-warns-of-stock-volatility-and-investor-lawsuits-as-it-finally-files-its-10-q-470f8667?mod=mw_rss_topstories",
+            "date": "2026-12-09",
+            "quote": "Nvidia warns of stock volatility and investor lawsuits as it finally files its 10-Q",
+            "verified": "unverified",
+            "httpStatus": 401
+          },
+          {
+            "title": "Megaspeed denies links to man accused of diverting Nvidia chips to China",
+            "publisher": "BBC Business",
+            "url": "https://www.bbc.co.uk/news/articles/c6jd7pvllve8o?at_medium=RSS&at_campaign=rss",
+            "date": "2026-12-09",
+            "quote": "Megaspeed denies links to man accused of diverting Nvidia chips to China",
+            "verified": "ok",
+            "httpStatus": 200
+          }
+        ]
+      },
+      {
+        "headline": "어도비 전망 부진에 소프트웨어가 또 밀렸다",
+        "easy": "어도비가 내놓은 다음 분기 전망이 기대에 못 미쳐 주가가 떨어졌다. 같은 날 마이크로소프트도 6월 이후 가장 큰 하루 하락을 기록했다. AI 가 기존 소프트웨어 구독 수요를 갈아먹을 수 있다는 걱정이 업종 전반에 깔려 있다. 여기에 금리 추가 인상 예고가 겹쳐 성장주 쪽이 특히 약했다.",
+        "whyMatters": "소프트웨어·클라우드 업종에 나쁜 소식이고, 구독 매출 증가세가 둔해지는 회사가 먼저 맞는다. 같은 기술 업종이라도 AI 칩·장비 쪽과 방향이 갈리는 국면이다.",
+        "impact": "down",
+        "sources": [
+          {
+            "title": "Adobe's stock falls as weak outlook adds to the software sector's gloom",
+            "publisher": "MarketWatch",
+            "url": "https://www.marketwatch.com/story/adobes-stock-falls-as-weak-outlook-adds-to-the-software-sectors-gloom-601a0774?mod=mw_rss_topstories",
+            "date": "2026-12-09",
+            "quote": "Adobe's stock falls as weak outlook adds to the software sector's gloom",
+            "verified": "unverified",
+            "httpStatus": 401
+          },
+          {
+            "title": "Microsoft's stock just had its worst day since June. Here's why.",
+            "publisher": "MarketWatch",
+            "url": "https://www.marketwatch.com/story/microsofts-stock-is-having-its-worst-day-since-february-heres-why-41bf5b16?mod=mw_rss_topstories",
+            "date": "2026-12-09",
+            "quote": "Microsoft's stock just had its worst day since June. Here's why.",
+            "verified": "unverified",
+            "httpStatus": 401
+          }
+        ]
+      },
+      {
+        "headline": "11월 소비자물가가 목요일 발표된다",
+        "easy": "11월 소비자물가지수(CPI)가 목요일 나온다. 에너지값이 내려 전월 대비로는 0.1% 하락이 예상되지만, 1년 전 대비로는 3.7%, 변동이 큰 항목을 뺀 근원은 2.9%로 전망된다. 연준 목표인 2% 와는 아직 거리가 멀다는 뜻이다. 금리를 몇 번 더 올릴지가 이 숫자에 달려 있어 발표 직후 출렁일 수 있다.",
+        "whyMatters": "물가가 예상보다 높게 나오면 소프트웨어·바이오테크·부동산처럼 금리에 민감한 업종이 먼저 흔들린다. 낮게 나오면 추가 인상 부담이 줄어 성장주 쪽에 숨통이 트인다.",
+        "impact": "neutral",
+        "sources": [
+          {
+            "title": "The closely watched CPI inflation report will be released Thursday. Here's what to expect",
+            "publisher": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/09/cpi-inflation-november-2026.html",
+            "date": "2026-12-09",
+            "quote": "Putting those numbers together, they are forecast to show an annual headline reading of 3.7% for headline inflation and 2.9% for core — both still a considerable distance from the Fed's 2% target.",
+            "verified": "ok",
+            "httpStatus": 200
+          }
+        ]
+      },
+      {
+        "headline": "금리 경고에도 주식은 장 막판에 되돌렸다",
+        "easy": "연준이 추가 인상 가능성을 경고한 뒤에도 주요 지수는 장 막판 낙폭을 줄였다. 이번 0.25%포인트 인상 자체는 이미 시장 가격에 들어가 있던 내용이기 때문이다. 다만 되돌림이 이어질지는 목요일 물가 지표가 가른다.",
+        "whyMatters": "하루 반등으로 추세가 바뀌었다고 보기는 어렵다 — 기술·헬스케어의 주도 종목들이 이 반등을 며칠 더 끌고 가는지만 확인하면 된다.",
+        "impact": "neutral",
+        "sources": [
+          {
+            "title": "Why stocks staged a late comeback, even after the Fed warned of more rate hikes",
+            "publisher": "MarketWatch",
+            "url": "https://www.marketwatch.com/story/why-stocks-staged-a-late-comeback-even-after-the-fed-warned-of-more-rate-hikes-b440006d?mod=mw_rss_topstories",
+            "date": "2026-12-09",
+            "quote": "Why stocks staged a late comeback, even after the Fed warned of more rate hikes",
+            "verified": "unverified",
+            "httpStatus": 401
+          }
+        ]
+      }
+    ],
+    "marketNarrative": "지금은 새로 사기에 좋은 때가 아니다 — QQQ 는 10일선이 20일선 아래에 36거래일째 머물고 있고 종가는 653.69 다. 연준이 금리를 올리면서 내년 추가 인상까지 예고해 성장주의 할인율이 오르는(미래 이익의 현재 가치가 줄어드는) 쪽으로 분위기가 더 기울었다. 그래도 AI 칩 실적은 여전히 강해 시장이 한 방향으로 무너지는 국면은 아니고, 돈이 반도체와 소프트웨어 사이에서 갈리는 모습이다. 빚내서 산 주식(마진부채)은 1년 전보다 22.4% 늘어 아직 정상 범위이지만, 조정이 길어지면 이 돈이 빠져나오며 낙폭을 키운다. 이번 주는 목요일 11월 소비자물가와, QQQ 10일선이 20일선을 다시 넘어서는지를 보면 된다.",
+    "keyRisks": [
+      "금리 추가 인상: 연준이 내년 두세 번 더 올릴 수 있다고 해 성장주의 주가 부담이 계속된다.",
+      "목요일 물가 지표: 11월 소비자물가가 예상보다 높게 나오면 인상 횟수 전망이 더 늘어난다.",
+      "소프트웨어 전망 하향: 어도비처럼 다음 분기 전망이 깎이는 회사가 늘면 업종 전체가 같이 눌린다.",
+      "엔비디아 회계·조사: 내부 통제 미비점과 당국 조사가 길어지면 반도체 심리가 함께 흔들린다."
+    ],
+    "easySummary": [
+      "연준이 기준금리를 올리고 내년 추가 인상까지 예고했다.",
+      "브로드컴 AI 칩 매출은 245% 늘었지만 어도비·마이크로소프트 같은 소프트웨어는 밀렸다.",
+      "QQQ 는 10일선이 20일선 아래라, 새로 사기보다 목요일 물가 발표를 기다릴 자리다."
+    ],
+    "candidateCount": 22,
+    "verified": {
+      "checked": 206,
+      "ok": 323,
+      "unverified": 5,
+      "dead": 0,
+      "stripped": 10,
+      "removed": [],
+      "numberCut": 30,
+      "numberCuts": [
+        {
+          "sentence": "최근 한 달 -11.8%, 6개월 -10.1%로 약하다.",
+          "missing": [
+            "11.8",
+            "10.1"
+          ]
+        },
+        {
+          "sentence": "52주 고점(138.77달러, 6월 30일)보다 아래다.",
+          "missing": [
+            "138.77"
+          ]
+        },
+        {
+          "sentence": "설계 기술 사용 계약(라이선스) 매출이 7.7억 달러로 50.1% 늘었다.",
+          "missing": [
+            "50.1"
+          ]
+        },
+        {
+          "sentence": "주가는 11월 25일 저점(169.5달러)에서 반등해 12월 10일 209.8달러로 전일 종가(191.35달러)보다 약 9.6% 높다.",
+          "missing": [
+            "9.6"
+          ]
+        },
+        {
+          "sentence": "주가는 6개월 새 약 45% 내렸고 1년 평균보다 37% 낮다.",
+          "missing": [
+            "45",
+            "37"
+          ]
+        },
+        {
+          "sentence": "매출 성장이 3분기 연속 18~23%대로 이어졌다.",
+          "missing": [
+            "18"
+          ]
+        },
+        {
+          "sentence": "주가는 52주 고점(1월 16일 1,463달러)보다 낮고 6개월 수익률도 -3.79%다.",
+          "missing": [
+            "3.79"
+          ]
+        },
+        {
+          "sentence": "영업이익은 1년 전의 약 2.6배다.",
+          "missing": [
+            "2.6"
+          ]
+        },
+        {
+          "sentence": "6개월 수익률은 -57.7%다.",
+          "missing": [
+            "57.7"
+          ]
+        },
+        {
+          "sentence": "AI 가속기 하나당 연결 칩 매출이 1,000달러를 넘고 계속 늘 것이라는 논리다.",
+          "missing": [
+            "1,000"
+          ]
+        },
+        {
+          "sentence": "주가는 6월 말 고점(약 499달러)에서 크게 내려와 있다.",
+          "missing": [
+            "499"
+          ]
+        },
+        {
+          "sentence": "주가가 이미 1개월 새 약 246% 올라 승인 기대가 상당 부분 반영됐다.",
+          "missing": [
+            "246"
+          ]
+        },
+        {
+          "sentence": "4분기 매출 3.1억~3.3억 달러를 제시했고, 2027년 매출이 3배가 될 것이라고 밝혔다.",
+          "missing": [
+            "3.1억",
+            "3.3억 달러",
+            "3"
+          ]
+        },
+        {
+          "sentence": "3분기 영업손실이 2.24억 달러로 매출 2.1억 달러보다 크다.",
+          "missing": [
+            "2.24억 달러",
+            "2.1억 달러"
+          ]
+        },
+        {
+          "sentence": "고객과 맺은 3~5년짜리 장기 공급계약이 26건으로 늘었다.",
+          "missing": [
+            "3"
+          ]
+        },
+        {
+          "sentence": "12월 초 비트코인이 4만 1천 달러 아래로 내려갔고, 이 회사는 매입 단가보다 한참 낮은 가격에 놓였다.",
+          "missing": [
+            "4만 1"
+          ]
+        },
+        {
+          "sentence": "마이크로소프트용 Vineland 데이터센터 지연으로 올해 매출 전망이 31억 달러로 낮아졌고, 연 반복매출 70억 달러 목표 시점도 내년 2월로 밀렸다.",
+          "missing": [
+            "31억 달러",
+            "70억 달러"
+          ]
+        },
+        {
+          "sentence": "영업이익은 55.8% 늘어 이익률이 12.4%였다.",
+          "missing": [
+            "12.4"
+          ]
+        },
+        {
+          "sentence": "10X 지노믹스는 신제품 Atera를 출시하고 연간 전망을 올려, 신제품이 실적 기대를 끌어올린 사례가 됐다.",
+          "missing": [
+            "10"
+          ]
+        },
+        {
+          "sentence": "10X 지노믹스는 3분기 실적 발표에서 신제품 Atera 출시와 상향된 전망을 내놓았다.",
+          "missing": [
+            "10"
+          ]
+        },
+        {
+          "sentence": "Cboe가 24개 종목과 5개 ETF 옵션의 거래 시간을 늘렸다.",
+          "missing": [
+            "5"
+          ]
+        },
+        {
+          "sentence": "Cboe가 24개 종목과 5개 ETF 옵션의 거래 시간을 늘렸다.",
+          "missing": [
+            "5"
+          ]
+        },
+        {
+          "sentence": "회사가 2027 회계연도 2분기 실적을 8-K 로 공시했다.",
+          "missing": [
+            "8"
+          ]
+        },
+        {
+          "sentence": "이익 개선 흐름 부재가 우려로 지적됐다(키움, 2025-12).",
+          "missing": [
+            "12"
+          ]
+        },
+        {
+          "sentence": "12월 4일 중요 계약 체결 8-K가 공시됐고, 세금 혜택 보전 계획 4차 개정이 이뤄졌다.",
+          "missing": [
+            "8"
+          ]
+        },
+        {
+          "sentence": "2026년 9월 분기 순이익은 10.29억 달러로 1년 전보다 8.4% 늘었고, 직전 분기는 17.3% 감소였다.",
+          "missing": [
+            "17.3"
+          ]
+        },
+        {
+          "sentence": "엔비디아 CEO 사임 발표로 엔비디아가 4% 넘게 하락했고, 복귀 기대 랠리도 식었다.",
+          "missing": [
+            "4"
+          ]
+        },
+        {
+          "sentence": "라이선스 +50.1%, 로열티 +8.1%.",
+          "missing": [
+            "50.1",
+            "8.1"
+          ]
+        },
+        {
+          "sentence": "3분기 순매출 4.31억 달러, 전년 동기 대비 50.1% 증가.",
+          "missing": [
+            "50.1"
+          ]
+        },
+        {
+          "sentence": "2026년 8월 가이던스는 다음 분기 매출 약 41억 달러였고 실제 43.8억 달러가 나왔다.",
+          "missing": [
+            "43.8억 달러"
+          ]
+        }
+      ]
+    },
+    "reusedFrom": null,
+    "researchedOn": "2026-12-10"
   }
 };

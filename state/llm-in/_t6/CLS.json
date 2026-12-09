@@ -1,0 +1,766 @@
+{
+ "ticker": "CLS",
+ "date": "2026-12-10",
+ "session": "2026-12-09",
+ "source": "list",
+ "plan": {
+  "ticker": "CLS",
+  "name": "셀레스티카",
+  "sector": "Technology",
+  "industry": "Electronic Components",
+  "price": 202.85000610351562,
+  "grade": "C",
+  "state": "pre",
+  "pivot": 351.1,
+  "stop": 333.94,
+  "distToPivotPct": -42.22,
+  "distToPivotAdr": -4.99,
+  "riskPerSharePct": 4.89,
+  "adrPct": 8.46,
+  "extensionAdr": -0.38,
+  "breakDate": null,
+  "metrics": {
+   "baseBars": 39,
+   "baseWeeks": 7.8,
+   "depthPct": 51.7,
+   "priorMovePct": 28.2,
+   "higherLows": 0,
+   "contraction": 0.61,
+   "closeRange10Adr": 2.4,
+   "surf10": -0.38,
+   "surf20": -1,
+   "slope20": -1.73,
+   "baseLow": 169.54,
+   "lastSwingLow": 169.54
+  },
+  "reasons": [
+   "✗ 선행 상승 +28%",
+   "베이스 7.8주",
+   "✗ 깊이 51.7%",
+   "✗ 저점 상승 0회",
+   "진폭 0.61배 · 10일 종가폭 2.4 ADR",
+   "✗ 10일선 -0.4 ADR · 20일선 -1 ADR",
+   "✗ 20일선 기울기 -1.73%"
+  ],
+  "earnings": null
+ },
+ "site": {
+  "rs": {
+   "m1": {
+    "v": -0.06274876223143751,
+    "pct": 15.82506762849414
+   },
+   "m3": {
+    "v": -0.28850295969666695,
+    "pct": 2.3895401262398557
+   },
+   "m6": {
+    "v": -0.34002531579764494,
+    "pct": 4.553651938683498
+   }
+  },
+  "ret1m": -9.4,
+  "ret3m": -35.97,
+  "ret6m": -45.55,
+  "marketCap": "23.80B",
+  "volx": 0.63,
+  "volSurgeWk": 0.81,
+  "high52": 42.79,
+  "newHigh52": false,
+  "adr": 8.46,
+  "div50": -24.54,
+  "div200": -36.97,
+  "targetStatus": false,
+  "saleCy": 69.84,
+  "saleNy": 91.38,
+  "epsCy": 91.27,
+  "epsNy": 88.24,
+  "cyTrend": 0.14,
+  "nyTrend": 0.11,
+  "est": {
+   "cyCur": 11.57184,
+   "cy30": 11.55552,
+   "nyCur": 21.78264,
+   "ny30": 21.75911
+  },
+  "fs": {
+   "sale": [
+    62.39,
+    52.8,
+    43.57
+   ],
+   "ni": [
+    74.79,
+    146.29,
+    76.33
+   ],
+   "opm": [
+    9.75,
+    6.72,
+    8.6
+   ],
+   "updated": "2026-09-08 06:04:31"
+  },
+  "qualifiedBy": [],
+  "top2Since": {
+   "m1": null,
+   "m3": null,
+   "m6": null
+  },
+  "top2Streak": {
+   "m1": 0,
+   "m3": 0,
+   "m6": 0
+  }
+ },
+ "eye": null,
+ "detail": {
+  "fetchedAt": "2026-12-10",
+  "nameKo": "셀레스티카",
+  "nameEn": "CELESTICA INC",
+  "financials": {
+   "profitLabel": "영업이익",
+   "marginLabel": "영업이익률",
+   "unit": "USD",
+   "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001030894&type=10-Q",
+   "quarters": [
+    {
+     "periodEnd": "2026-09-30",
+     "derived": false,
+     "revenue": 5829700000,
+     "profit": 460000000,
+     "netIncome": 397200000,
+     "margin": 7.9,
+     "yoy": {
+      "revenue": 82.5,
+      "profit": 41.5,
+      "netIncome": 48.3,
+      "priorEnd": "2025-09-30"
+     }
+    },
+    {
+     "periodEnd": "2026-06-30",
+     "derived": false,
+     "revenue": 4698600000,
+     "profit": 458300000,
+     "netIncome": 368800000,
+     "margin": 9.8,
+     "yoy": {
+      "revenue": 62.4,
+      "profit": 68.2,
+      "netIncome": 74.8,
+      "priorEnd": "2025-06-30"
+     }
+    },
+    {
+     "periodEnd": "2026-03-31",
+     "derived": false,
+     "revenue": 4047000000,
+     "profit": 272100000,
+     "netIncome": 212300000,
+     "margin": 6.7,
+     "yoy": {
+      "revenue": 52.8,
+      "profit": 111.3,
+      "netIncome": 146.3,
+      "priorEnd": "2025-03-31"
+     }
+    },
+    {
+     "periodEnd": "2025-12-31",
+     "derived": true,
+     "revenue": 3654900000,
+     "profit": 314400000,
+     "netIncome": 267500000,
+     "margin": 8.6,
+     "yoy": {
+      "revenue": 43.6,
+      "profit": 55.2,
+      "netIncome": 76.3,
+      "priorEnd": "2024-12-31"
+     }
+    }
+   ]
+  },
+  "news": {
+   "items": [
+    {
+     "title": "Jabil vs. Celestica: Which AI Infrastructure Stock is a Better Buy?",
+     "url": "https://www.nasdaq.com/articles/jabil-vs-celestica-which-ai-infrastructure-stock-better-buy",
+     "date": "2026-12-09",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Celestica, Inc. (CLS) is Attracting Investor Attention: Here is What You Should Know",
+     "url": "https://www.nasdaq.com/articles/celestica-inc-cls-attracting-investor-attention-here-what-you-should-know-0",
+     "date": "2026-12-08",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Here's Why Celestica (CLS) is a Strong Growth Stock",
+     "url": "https://www.nasdaq.com/articles/heres-why-celestica-cls-strong-growth-stock-0",
+     "date": "2026-12-07",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Why Celestica (CLS) Dipped More Than Broader Market Today",
+     "url": "https://www.nasdaq.com/articles/why-celestica-cls-dipped-more-broader-market-today",
+     "date": "2026-12-04",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Celestica Stock Slides 38.1% in Six Months: Buy, Hold or Sell?",
+     "url": "https://www.nasdaq.com/articles/celestica-stock-slides-381-six-months-buy-hold-or-sell",
+     "date": "2026-12-04",
+     "publisher": "Zacks"
+    }
+   ]
+  },
+  "filings": [
+   {
+    "form": "8-K",
+    "filingDate": "2026-10-30",
+    "itemsKo": [
+     "Reg FD 공시",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1030894/000103089426000054/cls-20261030.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-10-27",
+    "itemsKo": [
+     "Reg FD 공시",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1030894/000110465926118978/tm2628147d1_8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-10-26",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1030894/000103089426000049/cls-20261026.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-09-11",
+    "itemsKo": [
+     "임원 변동",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1030894/000110465926107079/tm2625204d1_8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-08-07",
+    "itemsKo": [
+     "중요 계약 체결",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1030894/000110465926092676/tm2621135d2_8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-07-27",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1030894/000103089426000043/cls-20260727.htm"
+   }
+  ],
+  "krReports": {
+   "total": 5,
+   "reports": [
+    {
+     "date": "2026-10-28",
+     "broker": "키움증권",
+     "analyst": "박기현",
+     "title": "[셀레스티카 (NYS:CLS)] 낮아진 눈높이 위의 반등",
+     "summary": "- 3Q26 전 부문 서프라이즈 및 컨센서스 웃도는 2027년 $40B 제시- 1.6T·커스텀 ASIC 양산 본격화, ROIC 65%로 자본 부담 상쇄- 피크아웃 우려 선반영된 P/E 15배, 빅테크 CapEx 확인이 관건",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmielcciiiexicgcgxegec.pdf",
+     "pages": "5"
+    },
+    {
+     "date": "2026-09-18",
+     "broker": "키움증권",
+     "analyst": "박기현",
+     "title": "[셀레스티카 (NYS:CLS)] 실적과 수주가 입증하는 구조적 도약",
+     "summary": "- 초고속 스위치와 AI 서버 JDM 경쟁력으로 2Q26 사상 최대 실적 달성- 대규모 유상증자로 촉발된 단기 멀티플 압축과 피크아웃 우려는 과도- 장기 구매 확약과 신규 스케일업 이더넷 진출로 2027년 성장 가속화",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlmmkiimllgcezgcgxegec.pdf",
+     "pages": "6"
+    },
+    {
+     "date": "2026-08-24",
+     "broker": "유안타증권",
+     "analyst": "황병준",
+     "title": "[셀레스티카 (NYS:CLS)] Networking, ASIC에서 Rack-Scale ODM으로",
+     "summary": "- Celestica(CLS)는 클라우드 서비스 업체 대상 네트워킹 스위치, 광 시스템, 서버 및 스토리 지 장치를 결합한 Rack-Scale 통합 플랫폼을 제공하는 ODM 업체. 기존 Google, Meta향 400/800G Switching 및 가속기 ASIC 공급 업체(Networking)에서 AMD와 Rack-Scale AI 플랫폼 Helios 개발, 10GW 규모 OpenAI-Broadcom향 맞춤형 Rack Jalapeno, Anthropic향 2GW 수주 등 Rack-Scale AI 플랫폼 제공업체(Compute)로 사업 범위 확장- 킹 스위치 양산, 2) 26.2H OpenAI/Braodcom Custom Rack System 초기 납품, AMD Helios Scale-Up 스위치 개발. 올해 초부터 본격화하는 $10억 규모 텍사스/태국 생산 시 설 증설과 Capa 전환. 한편, 최근 주가 하방 압력 요소로 Upstream 공급 차질. ASIC, Memory, PCB, 전력 및 광학 부품 전반의 공급 차질을 언급",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlqzikczlzxikcgcgxegec.pdf",
+     "pages": "5"
+    },
+    {
+     "date": "2026-08-03",
+     "broker": "신한투자증권",
+     "analyst": "최승환",
+     "title": "[셀레스티카 (NYS:CLS)] 데이터센터 CapEx 고성장 수혜 지속",
+     "summary": "- 26년 2분기 실적 서프라이즈 및 가이던스 상향으로 익일 주가 10% 상승. 같은날 나스닥 지수가 약보합(-0.2%)에 머문 것과 대비되는 인상적인 강 세. 빅테크 실적과 더불어 AI 인프라 투자 사이클이 초입임을 재확인- 2Q26 매출액 47.0억달러(+62%, 이하 YoY)로 컨센서스(43.9억달러)를 상 회. Non-GAAP EPS 2.54달러로 컨센서스(2.31달러)를 10% 상회. 조정 EBIAT 마진 8.2%로 컨센서스(8.0%) 상회하며 이익률 서프라이즈 동반- CCS: 매출 38.1억달러(+84%). Communications(네트워킹) 매출 26.5억달 러(+62%)로 하이퍼스케일러의 800G 스위치 프로그램 확대와 400G 수요 지속에 힘입어 가이던스(+50%) 크게 상회. Enterprise(서버, 스토리지) 매 출 11.6억달러(+167%)로 하이퍼스케일러향 AI/ML 컴퓨트 프로그램과 스토리지 수요 호조로 가이던스(+130%)를 초과 달성",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlzqgcimxlzqxigcgxegec.pdf",
+     "pages": "3"
+    },
+    {
+     "date": "2026-04-30",
+     "broker": "신한투자증권",
+     "analyst": "최승환",
+     "title": "[셀레스티카 (NYS:CLS)] 데이터센터 CapEx 고성장 수혜 지속",
+     "summary": "- 1분기 일시적인 매출 차질에도 투자포인트 불변- 클라우드 수요에 힘입어 수익성 서프라이즈, 연간 가이던스 상향- Valuation&Risk: 정당화 가능한 고평가",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqqqziiqkligkiegcgxegec.pdf",
+     "pages": "3"
+    }
+   ]
+  }
+ },
+ "detailNote": null,
+ "reportPdfs": [
+  {
+   "file": "CLS-report1.pdf",
+   "broker": "키움증권",
+   "analyst": "박기현",
+   "date": "2026-10-28",
+   "title": "[셀레스티카 (NYS:CLS)] 낮아진 눈높이 위의 반등",
+   "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmielcciiiexicgcgxegec.pdf",
+   "pages": "5"
+  },
+  {
+   "file": "CLS-report2.pdf",
+   "broker": "키움증권",
+   "analyst": "박기현",
+   "date": "2026-09-18",
+   "title": "[셀레스티카 (NYS:CLS)] 실적과 수주가 입증하는 구조적 도약",
+   "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlmmkiimllgcezgcgxegec.pdf",
+   "pages": "6"
+  }
+ ],
+ "cnbc": [
+  {
+   "title": "Monday's biggest analyst calls: Nvidia, Jersey Mike's, Dell, Chipotle, Marvell, CoreWeave & more",
+   "url": "https://www.cnbc.com/2026/08/24/mondays-top-analyst-calls-on-wall-street-include-nvidia.html",
+   "date": "2026-08-24",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Jim Cramer's top 10 things to watch in the stock market Monday",
+   "url": "https://www.cnbc.com/investingclub/2026/08/24/jim-cramers-top-10-things-to-watch-in-the-stock-market-monday.html",
+   "date": "2026-08-24",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Final Trades: Celestica, Charles Schwab, Thermo Fisher and Eli Lilly",
+   "url": "https://www.cnbc.com/video/2026/12/02/final-trades-celestica-charles-schwab-thermo-fisher-and-eli-lilly.html",
+   "date": "2026-12-02",
+   "publisher": "CNBC",
+   "kind": "video"
+  },
+  {
+   "title": "Lightning Round: You want to buy FedEx Freight, says Jim Cramer",
+   "url": "https://www.cnbc.com/video/2026/11/03/lightning-round-you-want-to-buy-fedex-freight-says-jim-cramer.html",
+   "date": "2026-11-03",
+   "publisher": "CNBC",
+   "kind": "video"
+  }
+ ],
+ "kis": {
+  "ticker": "CLS",
+  "fetchedAt": "2026-12-10",
+  "source": "한국투자증권 Open API",
+  "per": 19.83,
+  "pbr": 4.26,
+  "eps": 10.58,
+  "bps": 49.28,
+  "shares": 126112000,
+  "marketCapM": 26458,
+  "high52": 474.025,
+  "high52Date": "2026-06-02",
+  "low52": 169.54,
+  "low52Date": "2026-11-25",
+  "last": 209.8,
+  "prevClose": 191.35,
+  "nameKo": "셀레스티카",
+  "nameEn": "CELESTICA INC",
+  "listedOn": null,
+  "exchange": "뉴욕거래소",
+  "listedShares": 126112000
+ },
+ "estimates": {
+  "ticker": "CLS",
+  "url": "https://finance.yahoo.com/quote/CLS/analysis/",
+  "fetchedAt": "2026-12-10",
+  "source": "Yahoo Finance",
+  "periods": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "eps": 3.43,
+    "epsLow": 3.26,
+    "epsHigh": 3.77,
+    "epsYearAgo": 2.31,
+    "epsAnalysts": 7,
+    "epsGrowth": 48.5,
+    "epsCur": "USD",
+    "rev": 6486554280,
+    "revAnalysts": 17,
+    "revYearAgo": 3654900000,
+    "revGrowth": 77.5,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "eps": 3.94,
+    "epsLow": 3.58,
+    "epsHigh": 4.5,
+    "epsYearAgo": 2.16,
+    "epsAnalysts": 15,
+    "epsGrowth": 82.5,
+    "epsCur": "USD",
+    "rev": 7464178070,
+    "revAnalysts": 12,
+    "revYearAgo": 4047000000,
+    "revGrowth": 84.4,
+    "revCur": "USD"
+   },
+   {
+    "period": "0y",
+    "endDate": "2026-12-31",
+    "eps": 11.57,
+    "epsLow": 11.43,
+    "epsHigh": 11.9,
+    "epsYearAgo": 6.05,
+    "epsAnalysts": 22,
+    "epsGrowth": 91.3,
+    "epsCur": "USD",
+    "rev": 21044406740,
+    "revAnalysts": 20,
+    "revYearAgo": 12390900000,
+    "revGrowth": 69.8,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1y",
+    "endDate": "2027-12-31",
+    "eps": 21.78,
+    "epsLow": 20.65,
+    "epsHigh": 23.6,
+    "epsYearAgo": 11.65,
+    "epsAnalysts": 9,
+    "epsGrowth": 86.9,
+    "epsCur": "USD",
+    "rev": 40274401530,
+    "revAnalysts": 19,
+    "revYearAgo": 21044406740,
+    "revGrowth": 91.4,
+    "revCur": "USD"
+   }
+  ],
+  "changes": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "cur": "USD",
+    "now": 3.43,
+    "d7": 0,
+    "d30": -0.6,
+    "d90": -2.7,
+    "ago90": 3.53,
+    "up7": 0,
+    "up30": 6,
+    "down7": 1,
+    "down30": 4
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "cur": "USD",
+    "now": 3.94,
+    "d7": 0,
+    "d30": 0.6,
+    "d90": -0.1,
+    "ago90": 3.95,
+    "up7": 0,
+    "up30": 13,
+    "down7": 1,
+    "down30": 10
+   },
+   {
+    "period": "0y",
+    "endDate": "2026-12-31",
+    "cur": "USD",
+    "now": 11.57,
+    "d7": 0,
+    "d30": 0.1,
+    "d90": 3.2,
+    "ago90": 11.22,
+    "up7": 2,
+    "up30": 20,
+    "down7": 2,
+    "down30": 1
+   },
+   {
+    "period": "+1y",
+    "endDate": "2027-12-31",
+    "cur": "USD",
+    "now": 21.78,
+    "d7": 0,
+    "d30": 0.1,
+    "d90": 12.5,
+    "ago90": 19.36,
+    "up7": 0,
+    "up30": 8,
+    "down7": 1,
+    "down30": 0
+   }
+  ],
+  "surprises": [
+   {
+    "quarter": "2026-09-30",
+    "actual": 3.3,
+    "estimate": 2.96,
+    "surprisePct": 11.5,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-06-30",
+    "actual": 2.54,
+    "estimate": 2.31,
+    "surprisePct": 10,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-03-31",
+    "actual": 2.16,
+    "estimate": 2.12,
+    "surprisePct": 2.1,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2025-12-31",
+    "actual": 1.89,
+    "estimate": 1.76,
+    "surprisePct": 7.3,
+    "cur": "USD"
+   }
+  ],
+  "beats": 4,
+  "ratings": {
+   "upgrades": 0,
+   "downgrades": 0,
+   "initiations": 2,
+   "ptRaised": 3,
+   "ptLowered": 1,
+   "total": 6,
+   "recent": [
+    {
+     "date": "2026-11-09",
+     "firm": "Bernstein",
+     "action": "main",
+     "from": "Outperform",
+     "to": "Outperform",
+     "ptAction": "Lowers",
+     "pt": 340,
+     "ptPrior": 495
+    },
+    {
+     "date": "2026-10-28",
+     "firm": "UBS",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Raises",
+     "pt": 453,
+     "ptPrior": 430
+    },
+    {
+     "date": "2026-10-28",
+     "firm": "Citigroup",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Raises",
+     "pt": 436,
+     "ptPrior": 415
+    },
+    {
+     "date": "2026-10-28",
+     "firm": "Barclays",
+     "action": "main",
+     "from": "Overweight",
+     "to": "Overweight",
+     "ptAction": "Raises",
+     "pt": 414,
+     "ptPrior": 406
+    },
+    {
+     "date": "2026-09-30",
+     "firm": "Bernstein",
+     "action": "init",
+     "from": null,
+     "to": "Outperform",
+     "ptAction": "Announces",
+     "pt": 520,
+     "ptPrior": null
+    },
+    {
+     "date": "2026-09-15",
+     "firm": "FBN Securities",
+     "action": "init",
+     "from": null,
+     "to": "Outperform",
+     "ptAction": "Announces",
+     "pt": 375,
+     "ptPrior": null
+    }
+   ]
+  },
+  "nextEarnings": {
+   "date": "2027-01-27",
+   "upcoming": true,
+   "estimated": true
+  }
+ },
+ "chart": {
+  "lastBar": "2026-12-09",
+  "numbers": {
+   "price": 202.85,
+   "ma20": 220.07,
+   "ma50": 268.83,
+   "ma150": 321.2,
+   "distMA50": -24.54,
+   "periodHigh": 474.03,
+   "pullbackFromHigh": -57.21,
+   "volRatio20": 0.68,
+   "dryUpRatio": 0.88
+  },
+  "last10": [
+   {
+    "d": "2026-11-25",
+    "o": 182.3,
+    "h": 193.91,
+    "l": 169.54,
+    "c": 191.95,
+    "v": 4603900,
+    "clsPos": 92,
+    "gapPct": -7.29
+   },
+   {
+    "d": "2026-11-27",
+    "o": 200.11,
+    "h": 203.49,
+    "l": 194.66,
+    "c": 203.24,
+    "v": 1552200,
+    "clsPos": 97,
+    "gapPct": 4.25
+   },
+   {
+    "d": "2026-11-30",
+    "o": 206.58,
+    "h": 222.67,
+    "l": 205.88,
+    "c": 220.35,
+    "v": 2666500,
+    "clsPos": 86,
+    "gapPct": 1.64
+   },
+   {
+    "d": "2026-12-01",
+    "o": 222.93,
+    "h": 234.33,
+    "l": 219.68,
+    "c": 230.29,
+    "v": 2474200,
+    "clsPos": 72,
+    "gapPct": 1.17
+   },
+   {
+    "d": "2026-12-02",
+    "o": 224.54,
+    "h": 233.53,
+    "l": 222.75,
+    "c": 229.88,
+    "v": 1609000,
+    "clsPos": 66,
+    "gapPct": -2.5
+   },
+   {
+    "d": "2026-12-03",
+    "o": 232.95,
+    "h": 240.33,
+    "l": 229.48,
+    "c": 230.19,
+    "v": 2172500,
+    "clsPos": 7,
+    "gapPct": 1.34
+   },
+   {
+    "d": "2026-12-04",
+    "o": 214.08,
+    "h": 214.5,
+    "l": 202.22,
+    "c": 205.1,
+    "v": 2939100,
+    "clsPos": 23,
+    "gapPct": -7
+   },
+   {
+    "d": "2026-12-07",
+    "o": 193,
+    "h": 194.72,
+    "l": 184.51,
+    "c": 188.73,
+    "v": 3954500,
+    "clsPos": 41,
+    "gapPct": -5.9
+   },
+   {
+    "d": "2026-12-08",
+    "o": 190.14,
+    "h": 194,
+    "l": 181.84,
+    "c": 191.35,
+    "v": 2818900,
+    "clsPos": 78,
+    "gapPct": 0.75
+   },
+   {
+    "d": "2026-12-09",
+    "o": 191,
+    "h": 204.41,
+    "l": 190.58,
+    "c": 202.85,
+    "v": 2186550,
+    "clsPos": 89,
+    "gapPct": -0.18
+   }
+  ],
+  "png3m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/CLS-3m.png",
+  "png6m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/CLS-6m.png"
+ },
+ "market": {
+  "verdict": "red",
+  "ko": "🔴 10일선이 20일선 아래 36일째(2026-10-19부터) — 새로 사지 않고, 들고 있는 것도 정리 검토",
+  "finraKo": "🟢 빚내서 산 주식(마진부채)이 1년 전보다 +22.4% — 정상 범위",
+  "finraLevel": "normal"
+ },
+ "nDeep": null
+}

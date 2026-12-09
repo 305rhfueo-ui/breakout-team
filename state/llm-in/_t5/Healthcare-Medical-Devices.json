@@ -4,117 +4,103 @@
  "industry": "Medical Devices",
  "industryKo": "의료기기",
  "frank": 7,
- "frank25dChg": 4,
- "finalWrs": 0.3586,
+ "frank25dChg": 5,
+ "finalWrs": 0.3519,
  "count": 22,
  "winRatePct": 95.5,
  "members": [
   {
    "ticker": "GKOS",
-   "rs1": 0.15472549657549353,
-   "rs3": 0.6333450300140168,
-   "rs6": 1.1808244311252267,
-   "rnk1": 5.46,
-   "rnk3": 0.41,
-   "rnk6": 0.86,
-   "ret1d": -1.8,
-   "high52": 96,
-   "dollarVolM": 179.1,
+   "rs1": 0.09346394290743726,
+   "rs3": 0.5325895828673989,
+   "rs6": 1.0353647049444483,
+   "rnk1": 12.58,
+   "rnk3": 0.77,
+   "rnk6": 1.4,
+   "ret1d": -5.42,
+   "high52": 90.79,
+   "dollarVolM": 361,
    "marketCap": "15.99B",
    "name": "글라우코스"
   },
   {
    "ticker": "TXG",
-   "rs1": 0.0039386699536370084,
-   "rs3": -0.026097057932780193,
-   "rs6": 1.0430946973431294,
-   "rnk1": 59.11,
-   "rnk3": 71.73,
-   "rnk6": 1.4,
-   "ret1d": 4.69,
-   "high52": 60.76,
-   "dollarVolM": 88.7,
+   "rs1": 0.039651981286344354,
+   "rs3": -0.07612373568110446,
+   "rs6": 0.9405450725588342,
+   "rnk1": 34.58,
+   "rnk3": 80.3,
+   "rnk6": 1.85,
+   "ret1d": 1.54,
+   "high52": 61.7,
+   "dollarVolM": 235.2,
    "marketCap": "7.85B",
    "name": "10X 지노믹스"
   },
   {
    "ticker": "HAE",
-   "rs1": 0.12252784367190986,
-   "rs3": 0.2825735781173434,
-   "rs6": 0.8524150686455655,
-   "rnk1": 9.06,
-   "rnk3": 10.14,
-   "rnk6": 2.3,
-   "ret1d": -0.31,
-   "high52": 96.62,
-   "dollarVolM": 56.4,
+   "rs1": 0.05876763036286421,
+   "rs3": 0.25510625453082947,
+   "rs6": 0.8106438327946107,
+   "rnk1": 24.39,
+   "rnk3": 13.75,
+   "rnk6": 2.84,
+   "ret1d": -1.42,
+   "high52": 95.25,
+   "dollarVolM": 62.4,
    "marketCap": "5.83B",
    "name": "헤모네틱스"
   },
   {
    "ticker": "INSP",
-   "rs1": -0.03971989155268942,
-   "rs3": -0.12366472143068785,
-   "rs6": 0.5329012950208923,
-   "rnk1": 77.05,
-   "rnk3": 86.34,
-   "rnk6": 8.07,
-   "ret1d": -1.14,
-   "high52": 40.11,
-   "dollarVolM": 26.8,
-   "marketCap": "1.75B",
+   "rs1": -0.050943910682867174,
+   "rs3": -0.16217013499782768,
+   "rs6": 0.45765712491028443,
+   "rnk1": 79.58,
+   "rnk3": 90.31,
+   "rnk6": 11.41,
+   "ret1d": -3.02,
+   "high52": 38.9,
+   "dollarVolM": 32.4,
+   "marketCap": "1.71B",
    "name": "인스파이어 메디컬 시스템스"
   },
   {
-   "ticker": "UFPT",
-   "rs1": 0.0008231481931894533,
-   "rs3": 0.1808277551893715,
-   "rs6": 0.4393716520842194,
-   "rnk1": 60.46,
-   "rnk3": 26.56,
-   "rnk6": 13.03,
-   "ret1d": 1.78,
-   "high52": 89.22,
-   "dollarVolM": 33,
-   "marketCap": "2.32B",
-   "name": "UFP 테크놀로지스"
-  },
-  {
-   "ticker": "STE",
-   "rs1": 0.05178307508754931,
-   "rs3": 0.2952794025954476,
-   "rs6": 0.4018792698527225,
-   "rnk1": 30.88,
-   "rnk3": 8.97,
-   "rnk6": 15.55,
-   "ret1d": -1.04,
-   "high52": 96.88,
-   "dollarVolM": 129.8,
-   "marketCap": "25.35B",
-   "name": "스테리스"
-  },
-  {
    "ticker": "BIO",
-   "rs1": -0.012746251351090351,
-   "rs3": 0.07712228908412262,
-   "rs6": 0.38601556254023867,
-   "rnk1": 66.68,
-   "rnk3": 50.09,
-   "rnk6": 16.19,
-   "ret1d": -0.6,
-   "high52": 92.48,
-   "dollarVolM": 53.7,
+   "rs1": -0.016590286426365525,
+   "rs3": 0.04475285736106953,
+   "rs6": 0.4184155624141308,
+   "rnk1": 67.67,
+   "rnk3": 55.05,
+   "rnk6": 14.92,
+   "ret1d": 0.43,
+   "high52": 92.88,
+   "dollarVolM": 73.2,
    "marketCap": "9.91B",
    "name": "바이오 래드 래브러토리스"
   },
   {
+   "ticker": "UFPT",
+   "rs1": 0.022946708453744684,
+   "rs3": 0.20178471999175057,
+   "rs6": 0.41705537523772673,
+   "rnk1": 45.49,
+   "rnk3": 21.51,
+   "rnk6": 15.19,
+   "ret1d": 2.04,
+   "high52": 91.04,
+   "dollarVolM": 29.3,
+   "marketCap": "2.32B",
+   "name": "UFP 테크놀로지스"
+  },
+  {
    "ticker": "BIO.B",
-   "rs1": 0.07121580707474764,
-   "rs3": 0.15107884703666835,
-   "rs6": 0.381002243923553,
-   "rnk1": 22.5,
-   "rnk3": 32.15,
-   "rnk6": 16.82,
+   "rs1": 0.031225927765839778,
+   "rs3": 0.13941218240788875,
+   "rs6": 0.39768032416520127,
+   "rnk1": 40.49,
+   "rnk3": 34.67,
+   "rnk6": 16.1,
    "ret1d": 0,
    "high52": 100,
    "dollarVolM": 0,
@@ -122,195 +108,209 @@
    "name": "바이오 래드 래브러토리스 B"
   },
   {
-   "ticker": "TMDX",
-   "rs1": 0.04349385090714463,
-   "rs3": 0.17511771304590695,
-   "rs6": 0.37960345560415076,
-   "rnk1": 36.11,
-   "rnk3": 27.73,
-   "rnk6": 16.91,
-   "ret1d": -0.72,
-   "high52": 61.76,
-   "dollarVolM": 71.6,
-   "marketCap": "3.28B",
-   "name": "트랜스메딕스 그룹"
+   "ticker": "STE",
+   "rs1": 0.03355542188658933,
+   "rs3": 0.29680687338327527,
+   "rs6": 0.3913603458273771,
+   "rnk1": 38.73,
+   "rnk3": 8.43,
+   "rnk6": 16.73,
+   "ret1d": -0.51,
+   "high52": 96.39,
+   "dollarVolM": 138,
+   "marketCap": "25.35B",
+   "name": "스테리스"
   },
   {
    "ticker": "LIVN",
-   "rs1": 0.10644467644151698,
-   "rs3": 0.3036360969764087,
-   "rs6": 0.3526912515498553,
-   "rnk1": 11.59,
-   "rnk3": 8.16,
-   "rnk6": 19.25,
-   "ret1d": -0.09,
-   "high52": 98.08,
-   "dollarVolM": 57,
+   "rs1": 0.1278903738662682,
+   "rs3": 0.3289151370305796,
+   "rs6": 0.38873234635285914,
+   "rnk1": 7.08,
+   "rnk3": 6.36,
+   "rnk6": 17,
+   "ret1d": 1.54,
+   "high52": 99.59,
+   "dollarVolM": 60.5,
    "marketCap": "5.43B",
    "name": "리바노바"
   },
   {
    "ticker": "ZBH",
-   "rs1": 0.03427711149993197,
-   "rs3": 0.19746672242799174,
-   "rs6": 0.33662893550959855,
-   "rnk1": 41.79,
-   "rnk3": 23.31,
-   "rnk6": 20.78,
-   "ret1d": -1.69,
-   "high52": 95.35,
-   "dollarVolM": 126.7,
+   "rs1": 0.029269171475588093,
+   "rs3": 0.16248085406134616,
+   "rs6": 0.33950979393922365,
+   "rnk1": 41.61,
+   "rnk3": 29.44,
+   "rnk6": 21.87,
+   "ret1d": -0.2,
+   "high52": 95.17,
+   "dollarVolM": 143.9,
    "marketCap": "20.66B",
    "name": "짐머 바이오멧 홀딩스"
   },
   {
    "ticker": "EW",
-   "rs1": 0.06594796871651308,
-   "rs3": 0.3346286089431575,
-   "rs6": 0.3338082355402066,
-   "rnk1": 24.66,
-   "rnk3": 6.45,
-   "rnk6": 21.06,
-   "ret1d": -0.77,
-   "high52": 98.27,
-   "dollarVolM": 292.2,
+   "rs1": 0.05333914164070143,
+   "rs3": 0.31111924615957837,
+   "rs6": 0.3324024393052878,
+   "rnk1": 27.01,
+   "rnk3": 7.53,
+   "rnk6": 22.14,
+   "ret1d": -0.69,
+   "high52": 97.59,
+   "dollarVolM": 306.9,
    "marketCap": "62.03B",
    "name": "에드워즈 라이프사이언시스"
   },
   {
    "ticker": "ABT",
-   "rs1": 0.017901427692973242,
-   "rs3": 0.1337312419727254,
-   "rs6": 0.3316360183789141,
-   "rnk1": 52.25,
-   "rnk3": 36.47,
-   "rnk6": 21.24,
-   "ret1d": 1.13,
-   "high52": 85.12,
-   "dollarVolM": 862.9,
+   "rs1": -0.017479461497324125,
+   "rs3": 0.10744109050665068,
+   "rs6": 0.3198833215996775,
+   "rnk1": 67.85,
+   "rnk3": 42.25,
+   "rnk6": 23.58,
+   "ret1d": -2.41,
+   "high52": 83.07,
+   "dollarVolM": 663.8,
    "marketCap": "184.40B",
-   "name": null
+   "name": "애보트 래브러토리스"
   },
   {
    "ticker": "MDT",
-   "rs1": -0.04483226986952359,
-   "rs3": 0.09000101535113579,
-   "rs6": 0.3186781774507054,
-   "rnk1": 78.67,
-   "rnk3": 46.93,
-   "rnk6": 22.32,
-   "ret1d": -0.45,
-   "high52": 88.23,
-   "dollarVolM": 640.5,
+   "rs1": -0.053329605727045704,
+   "rs3": 0.07134367266025887,
+   "rs6": 0.3079305839435231,
+   "rnk1": 81.02,
+   "rnk3": 49.01,
+   "rnk6": 24.84,
+   "ret1d": -0.75,
+   "high52": 87.57,
+   "dollarVolM": 786.3,
    "marketCap": "115.43B",
    "name": null
   },
   {
+   "ticker": "TMDX",
+   "rs1": 0.04304622521868992,
+   "rs3": 0.11582135263838209,
+   "rs6": 0.2833986313969493,
+   "rnk1": 32.33,
+   "rnk3": 40.17,
+   "rnk6": 28,
+   "ret1d": -1.88,
+   "high52": 60.6,
+   "dollarVolM": 52.3,
+   "marketCap": "3.28B",
+   "name": null
+  },
+  {
    "ticker": "DXCM",
-   "rs1": 0.0063487783851963325,
-   "rs3": 0.004579824430653648,
-   "rs6": 0.1945520629118233,
-   "rnk1": 58.21,
-   "rnk3": 64.88,
-   "rnk6": 37.02,
-   "ret1d": 2.39,
-   "high52": 84.3,
-   "dollarVolM": 444.7,
+   "rs1": 0.005450181947639701,
+   "rs3": -0.02815587143115378,
+   "rs6": 0.18985957160859596,
+   "rnk1": 55.59,
+   "rnk3": 71.01,
+   "rnk6": 39.99,
+   "ret1d": -0.24,
+   "high52": 84.09,
+   "dollarVolM": 406.3,
    "marketCap": "28.43B",
    "name": null
   },
   {
    "ticker": "IRTC",
-   "rs1": 0.23429132691921858,
-   "rs3": 0.0038124877901256488,
-   "rs6": 0.13672711333390788,
-   "rnk1": 2.21,
-   "rnk3": 65.06,
-   "rnk6": 47.84,
-   "ret1d": -1.75,
-   "high52": 55.2,
-   "dollarVolM": 56.6,
+   "rs1": 0.2816326633352377,
+   "rs3": 0.033042020856745964,
+   "rs6": 0.14376872714410063,
+   "rnk1": 1.4,
+   "rnk3": 57.75,
+   "rnk6": 48.2,
+   "ret1d": 1.86,
+   "high52": 56.22,
+   "dollarVolM": 73.9,
    "marketCap": "3.61B",
    "name": null
   },
   {
-   "ticker": "SYK",
-   "rs1": -0.017830779789048158,
-   "rs3": 0.17092265448408855,
-   "rs6": 0.11994842585634677,
-   "rnk1": 68.58,
-   "rnk3": 28.54,
-   "rnk6": 50,
-   "ret1d": -2.6,
-   "high52": 79.2,
-   "dollarVolM": 1115.4,
-   "marketCap": "119.49B",
-   "name": null
-  },
-  {
    "ticker": "PEN",
-   "rs1": 0.0456511509075006,
-   "rs3": 0.09115949978428688,
-   "rs6": 0.11889068362277637,
-   "rnk1": 34.94,
-   "rnk3": 46.66,
-   "rnk6": 50.18,
-   "ret1d": -0.12,
-   "high52": 88.99,
-   "dollarVolM": 84,
+   "rs1": 0.03576777437650976,
+   "rs3": 0.08530837954585838,
+   "rs6": 0.13351676762509052,
+   "rnk1": 37.38,
+   "rnk3": 46.3,
+   "rnk6": 49.55,
+   "ret1d": 0.13,
+   "high52": 89.1,
+   "dollarVolM": 86.4,
    "marketCap": "12.73B",
    "name": null
   },
   {
+   "ticker": "SYK",
+   "rs1": -0.025636762898439112,
+   "rs3": 0.16114941120347753,
+   "rs6": 0.11495652186469722,
+   "rnk1": 71.64,
+   "rnk3": 29.53,
+   "rnk6": 53.34,
+   "ret1d": 0.04,
+   "high52": 79.23,
+   "dollarVolM": 868.6,
+   "marketCap": "119.49B",
+   "name": null
+  },
+  {
    "ticker": "GMED",
-   "rs1": 0.029851601129966522,
-   "rs3": 0.07693556245861495,
-   "rs6": 0.09748000929620931,
-   "rnk1": 45.31,
-   "rnk3": 50.18,
-   "rnk6": 53.79,
-   "ret1d": 0.36,
-   "high52": 74.28,
-   "dollarVolM": 70.3,
+   "rs1": 0.03654287417865035,
+   "rs3": 0.08379316673597723,
+   "rs6": 0.0700465681321389,
+   "rnk1": 36.65,
+   "rnk3": 47.02,
+   "rnk6": 59.83,
+   "ret1d": 0.41,
+   "high52": 74.59,
+   "dollarVolM": 90.3,
    "marketCap": "9.94B",
    "name": null
   },
   {
    "ticker": "PODD",
-   "rs1": -0.037902686866111084,
-   "rs3": 0.0814231918134315,
-   "rs6": 0.05755730486391485,
-   "rnk1": 75.97,
-   "rnk3": 48.74,
-   "rnk6": 59.65,
-   "ret1d": 2.4,
-   "high52": 44.96,
-   "dollarVolM": 175.7,
+   "rs1": -0.04185250154554629,
+   "rs3": 0.05684419578752729,
+   "rs6": 0.05703180048089223,
+   "rnk1": 76.87,
+   "rnk3": 51.98,
+   "rnk6": 62.26,
+   "ret1d": -0.26,
+   "high52": 45.56,
+   "dollarVolM": 146.2,
    "marketCap": "9.32B",
    "name": null
   },
   {
    "ticker": "IRMD",
-   "rs1": -0.002931462294572841,
-   "rs3": 0.08729134357103771,
-   "rs6": 0.010927650299175834,
-   "rnk1": 63.44,
-   "rnk3": 47.11,
-   "rnk6": 67.22,
-   "ret1d": -0.1,
-   "high52": 77.33,
-   "dollarVolM": 6.5,
+   "rs1": -0.01415863145218452,
+   "rs3": 0.07574923971970554,
+   "rs6": 0.015426066639276245,
+   "rnk1": 66.32,
+   "rnk3": 48.02,
+   "rnk6": 69.48,
+   "ret1d": -0.13,
+   "high52": 77.23,
+   "dollarVolM": 4.9,
    "marketCap": "1.06B",
    "name": null
   },
   {
    "ticker": "ITGR",
-   "rs1": 0.045336204685841784,
-   "rs3": 0.09701196310625662,
+   "rs1": 0.03296163759387232,
+   "rs3": 0.085345298477477,
    "rs6": 0,
-   "rnk1": 35.12,
-   "rnk3": 45.04,
-   "rnk6": 69.34,
+   "rnk1": 39.27,
+   "rnk3": 46.21,
+   "rnk6": 72.14,
    "ret1d": 0.21,
    "high52": 95.42,
    "dollarVolM": 101.4,
@@ -424,60 +424,6 @@
     }
    ]
   },
-  "UFPT": {
-   "cnbc": [],
-   "reports": [],
-   "news": [
-    {
-     "title": "What UFP Technologies (UFPT) Said on Its Q3 Earnings Call",
-     "url": "https://www.nasdaq.com/articles/what-ufp-technologies-ufpt-said-its-q3-earnings-call",
-     "date": "2026-11-04",
-     "publisher": "MarketBeat"
-    },
-    {
-     "title": "UFP Technologies (UFPT) Q3 2026 Earnings Call Transcript",
-     "url": "https://www.nasdaq.com/articles/ufp-technologies-ufpt-q3-2026-earnings-call-transcript",
-     "date": "2026-11-04",
-     "publisher": "The Motley Fool"
-    },
-    {
-     "title": "UFP Technologies (UFPT) Q3 Earnings and Revenues Surpass Estimates",
-     "url": "https://www.nasdaq.com/articles/ufp-technologies-ufpt-q3-earnings-and-revenues-surpass-estimates",
-     "date": "2026-11-03",
-     "publisher": "Zacks"
-    },
-    {
-     "title": "UFP Technologies (UFPT) Q2 2026 Earnings Call Transcript",
-     "url": "https://www.nasdaq.com/articles/ufp-technologies-ufpt-q2-2026-earnings-call-transcript",
-     "date": "2026-08-11",
-     "publisher": "The Motley Fool"
-    }
-   ]
-  },
-  "STE": {
-   "cnbc": [],
-   "reports": [],
-   "news": [
-    {
-     "title": "STE Ex-Dividend Reminder - 11/17/26",
-     "url": "https://www.nasdaq.com/articles/ste-ex-dividend-reminder-11-17-26",
-     "date": "2026-11-16",
-     "publisher": "BNK Invest"
-    },
-    {
-     "title": "What STERIS (STE) Said on Its Q2 Earnings Call",
-     "url": "https://www.nasdaq.com/articles/what-steris-ste-said-its-q2-earnings-call",
-     "date": "2026-11-07",
-     "publisher": "MarketBeat"
-    },
-    {
-     "title": "STERIS (STE) Q2 2027 Earnings Call Transcript",
-     "url": "https://www.nasdaq.com/articles/steris-ste-q2-2027-earnings-call-transcript",
-     "date": "2026-11-05",
-     "publisher": "The Motley Fool"
-    }
-   ]
-  },
   "BIO": {
    "cnbc": [],
    "reports": [],
@@ -504,6 +450,36 @@
      "title": "Bio-Rad (BIO) Q3 2026 Earnings Call Transcript",
      "url": "https://www.nasdaq.com/articles/bio-rad-bio-q3-2026-earnings-call-transcript",
      "date": "2026-11-05",
+     "publisher": "The Motley Fool"
+    }
+   ]
+  },
+  "UFPT": {
+   "cnbc": [],
+   "reports": [],
+   "news": [
+    {
+     "title": "What UFP Technologies (UFPT) Said on Its Q3 Earnings Call",
+     "url": "https://www.nasdaq.com/articles/what-ufp-technologies-ufpt-said-its-q3-earnings-call",
+     "date": "2026-11-04",
+     "publisher": "MarketBeat"
+    },
+    {
+     "title": "UFP Technologies (UFPT) Q3 2026 Earnings Call Transcript",
+     "url": "https://www.nasdaq.com/articles/ufp-technologies-ufpt-q3-2026-earnings-call-transcript",
+     "date": "2026-11-04",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "UFP Technologies (UFPT) Q3 Earnings and Revenues Surpass Estimates",
+     "url": "https://www.nasdaq.com/articles/ufp-technologies-ufpt-q3-earnings-and-revenues-surpass-estimates",
+     "date": "2026-11-03",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "UFP Technologies (UFPT) Q2 2026 Earnings Call Transcript",
+     "url": "https://www.nasdaq.com/articles/ufp-technologies-ufpt-q2-2026-earnings-call-transcript",
+     "date": "2026-08-11",
      "publisher": "The Motley Fool"
     }
    ]
@@ -544,39 +520,27 @@
     }
    ]
   },
-  "TMDX": {
+  "STE": {
    "cnbc": [],
    "reports": [],
    "news": [
     {
-     "title": "TransMedics (TMDX) Just Reclaimed the 200-Day Moving Average",
-     "url": "https://www.nasdaq.com/articles/transmedics-tmdx-just-reclaimed-200-day-moving-average",
-     "date": "2026-11-10",
-     "publisher": "Zacks"
+     "title": "STE Ex-Dividend Reminder - 11/17/26",
+     "url": "https://www.nasdaq.com/articles/ste-ex-dividend-reminder-11-17-26",
+     "date": "2026-11-16",
+     "publisher": "BNK Invest"
     },
     {
-     "title": "TransMedics (TMDX) Just Flashed Golden Cross Signal: Do You Buy?",
-     "url": "https://www.nasdaq.com/articles/transmedics-tmdx-just-flashed-golden-cross-signal-do-you-buy",
-     "date": "2026-11-09",
-     "publisher": "Zacks"
+     "title": "What STERIS (STE) Said on Its Q2 Earnings Call",
+     "url": "https://www.nasdaq.com/articles/what-steris-ste-said-its-q2-earnings-call",
+     "date": "2026-11-07",
+     "publisher": "MarketBeat"
     },
     {
-     "title": "TransMedics (TMDX) Recently Broke Out Above the 50-Day Moving Average",
-     "url": "https://www.nasdaq.com/articles/transmedics-tmdx-recently-broke-out-above-50-day-moving-average",
-     "date": "2026-11-09",
-     "publisher": "Zacks"
-    },
-    {
-     "title": "TransMedics (TMDX) Q3 2026 Earnings Call Transcript",
-     "url": "https://www.nasdaq.com/articles/transmedics-tmdx-q3-2026-earnings-call-transcript",
-     "date": "2026-11-06",
+     "title": "STERIS (STE) Q2 2027 Earnings Call Transcript",
+     "url": "https://www.nasdaq.com/articles/steris-ste-q2-2027-earnings-call-transcript",
+     "date": "2026-11-05",
      "publisher": "The Motley Fool"
-    },
-    {
-     "title": "TransMedics (TMDX) Q3 Earnings: How Key Metrics Compare to Wall Street Estimates",
-     "url": "https://www.nasdaq.com/articles/transmedics-tmdx-q3-earnings-how-key-metrics-compare-wall-street-estimates",
-     "date": "2026-11-06",
-     "publisher": "Zacks"
     }
    ]
   },
@@ -635,6 +599,106 @@
      "publisher": "The Motley Fool"
     }
    ]
+  },
+  "ABT": {
+   "cnbc": [
+    {
+     "title": "Thursday's big analyst calls: Nvidia, Anthropic, SpaceX, Apple, Abbott Labs, Box",
+     "url": "https://www.cnbc.com/2026/11/19/thursday-biggest-analyst-calls-like-anthropic.html",
+     "date": "2026-11-19",
+     "publisher": "CNBC",
+     "kind": "article"
+    },
+    {
+     "title": "Yields continue to rattle investors. These sectors are most at risk if rates stay elevated",
+     "url": "https://www.cnbc.com/2026/10/16/treasury-yields-rate-sensitive-stocks.html",
+     "date": "2026-10-16",
+     "publisher": "CNBC",
+     "kind": "article"
+    },
+    {
+     "title": "Wednesday's biggest analyst calls: Nvidia, SpaceX, Apple, Tesla, Marvell, Flutter",
+     "url": "https://www.cnbc.com/2026/10/07/biggest-analyst-calls-on-wall-street-like-nvidia.html",
+     "date": "2026-10-07",
+     "publisher": "CNBC",
+     "kind": "article"
+    },
+    {
+     "title": "This medical device stock looks like a gift for patient investors",
+     "url": "https://www.cnbc.com/2026/09/01/this-medical-device-stock-looks-like-a-gift-for-patient-investors.html",
+     "date": "2026-09-01",
+     "publisher": "CNBC",
+     "kind": "article"
+    },
+    {
+     "title": "Monday, October 12, 2026: Cramer recommends buying shares of this investment banking giant",
+     "url": "https://www.cnbc.com/investingclub/video/2026/10/12/monday-october-12-2026-cramer-recommends-buying-shares-of-this-investment-banking-giant.html",
+     "date": "2026-10-12",
+     "publisher": "CNBC",
+     "kind": "video"
+    }
+   ],
+   "reports": [
+    {
+     "title": "[애보트 래브러토리스 (NYS:ABT)] [26Q3 Review] 컨센서스 부합, 연간 매출성장률 약 6.0%로 하향, 투자의견 중립 유지",
+     "broker": "대신증권",
+     "analyst": "조재운",
+     "date": "2026-10-21",
+     "summary": "- Q3 비교가능 +7.0%, 매출·EPS 컨센서스 부합- FY26 매출성장 약 6%로 하향, 올해 세 번째- Nutrition 분리 발표, 콜 톤 cautious 전환",
+     "url": "https://rreport.einfomax.co.kr/report/eqmgxgiglekzgglgcgxegec.pdf",
+     "via": "연합인포맥스"
+    },
+    {
+     "title": "[애보트 래브러토리스 (NYS:ABT)] [Issue & News] 글로벌 영양사업 분사 추진 - 3개 분기 연속 역성장한 사업부 분리로 존속 사업 재평가 여지",
+     "broker": "대신증권",
+     "analyst": "조재운",
+     "date": "2026-10-21",
+     "summary": "- 애보트, 영양사업 비과세 주주배분으로 독립법인 분리 추진- 역성장 지속된 Nutrition 분리로 포트폴리오 성장률 개선 기대- 분리 일정·조건 미공개, 밸류에이션 재평가는 세부안 확인 필요",
+     "url": "https://rreport.einfomax.co.kr/report/eqmgxggmmlcekmegcgxegec.pdf",
+     "via": "연합인포맥스"
+    },
+    {
+     "title": "[애보트 래브러토리스 (NYS:ABT)] [26Q3 Preview] 반등의 절반만 왔다, 나머지 절반은 이번에 나온다, 투자의견 중립 유지",
+     "broker": "대신증권",
+     "analyst": "조재운",
+     "date": "2026-10-12",
+     "summary": "- 3Q 실적은 상반기 4.3%에 그친 비교 가능 성장률이 하반기 실제로 가속하는지 확인이 핵심- Libre와 심장 디바이스, 암 진단이 성장을 이끄는 반면 영양과 감염진단 부진은 전체 성장률의 제약 요인- 주가 신뢰 회복을 위해서는 영양 회복과 7% 이상 성장 확인이 필요",
+     "url": "https://rreport.einfomax.co.kr/report/eqmeqxzigekxmqmgcgxegec.pdf",
+     "via": "연합인포맥스"
+    }
+   ],
+   "news": [
+    {
+     "title": "NVST or ABT: Which Is the Better Value Stock Right Now?",
+     "url": "https://www.nasdaq.com/articles/nvst-or-abt-which-better-value-stock-right-now",
+     "date": "2026-12-09",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Investors Heavily Search Abbott Laboratories (ABT): Here is What You Need to Know",
+     "url": "https://www.nasdaq.com/articles/investors-heavily-search-abbott-laboratories-abt-here-what-you-need-know-0",
+     "date": "2026-12-09",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Why the Market Dipped But Abbott (ABT) Gained Today",
+     "url": "https://www.nasdaq.com/articles/why-market-dipped-abbott-abt-gained-today",
+     "date": "2026-12-04",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Abbott (ABT) Wins FDA Approval For Amulet 360 As One-Year Study Shows 96.3% Complete Closure",
+     "url": "https://www.nasdaq.com/articles/abbott-abt-wins-fda-approval-amulet-360-one-year-study-shows-963-complete-closure",
+     "date": "2026-12-01",
+     "publisher": "RTTNews"
+    },
+    {
+     "title": "Is It Worth Investing in Abbott (ABT) Based on Wall Street's Bullish Views?",
+     "url": "https://www.nasdaq.com/articles/it-worth-investing-abbott-abt-based-wall-streets-bullish-views-1",
+     "date": "2026-11-27",
+     "publisher": "Zacks"
+    }
+   ]
   }
  },
  "industryReports": [
@@ -644,7 +708,7 @@
    "analyst": "조재운",
    "date": "2026-10-13",
    "summary": "- 매출 254억 달러, 가이던스 4분기 연속 상향- 조정 EPS 2.59달러, 딜 비용에 7.5% 역성장- MedTech +2.5%로 네 분기 연속 감속",
-   "url": "https://rreport.einfomax.co.kr/report/eqmemiiczemxllzgcgxegcm.pdf",
+   "url": "https://rreport.einfomax.co.kr/report/eqmemiiczemxllzgcgxegec.pdf",
    "via": "연합인포맥스",
    "keyword": "의료기기"
   }

@@ -1,0 +1,194 @@
+{
+ "ticker": "DRI",
+ "news": [
+  {
+   "title": "BofA Adjusts Price Target on Darden Restaurants to $280 From $276",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/bofa-adjusts-price-target-darden-142416631.html",
+   "date": "2026-12-09",
+   "publisher": "MT Newswires",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Petco Health & Wellness (WOOF) Lags Q3 Earnings and Revenue Estimates",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/petco-health-wellness-woof-lags-212002834.html",
+   "date": "2026-12-08",
+   "publisher": "Zacks",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Darden Restaurants Seen With Earnings Upside as Olive Garden Sales, Margins Improve, Oppenheimer Says",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/darden-restaurants-seen-earnings-upside-163259673.html",
+   "date": "2026-12-08",
+   "publisher": "MT Newswires",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Oppenheimer Adjusts Price Target on Darden Restaurants to $265 From $245, Maintains Outperform Rating",
+   "url": "https://finance.yahoo.com/news/oppenheimer-adjusts-price-target-darden-140120075.html",
+   "date": "2026-12-08",
+   "publisher": "MT Newswires",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Citigroup Adjusts Price Target on Darden Restaurants to $273 From $247",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/citigroup-adjusts-price-target-darden-120210316.html",
+   "date": "2026-12-08",
+   "publisher": "MT Newswires",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Gordon Haskett Adjusts Price Target on Darden Restaurants to $250 From $230",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/gordon-haskett-adjusts-price-target-115607095.html",
+   "date": "2026-12-07",
+   "publisher": "MT Newswires",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Dear Darden Restaurant Stock Fans, Mark Your Calendars for December 18",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/dear-darden-restaurant-stock-fans-160210082.html",
+   "date": "2026-12-06",
+   "publisher": "Barchart",
+   "via": "Yahoo"
+  },
+  {
+   "title": "UBS Adjusts Price Target on Darden Restaurants to $276 From $240, Maintains Buy Rating",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/ubs-adjusts-price-target-darden-145532520.html",
+   "date": "2026-12-04",
+   "publisher": "MT Newswires",
+   "via": "Yahoo"
+  }
+ ],
+ "filings": [
+  {
+   "form": "8-K",
+   "filingDate": "2026-12-01",
+   "reportDate": "2026-12-01",
+   "items": [
+    "5.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "임원 변동",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/940944/000094094426000063/dri-20261201.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-10-23",
+   "reportDate": "2026-10-22",
+   "items": [
+    "1.01",
+    "1.02",
+    "2.03",
+    "9.01"
+   ],
+   "itemsKo": [
+    "중요 계약 체결",
+    "1.02",
+    "2.03",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/940944/000094094426000060/dri-20261022.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-09-24",
+   "reportDate": "2026-09-23",
+   "items": [
+    "5.07"
+   ],
+   "itemsKo": [
+    "주주총회 표결"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/940944/000094094426000035/dri-20260923.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-09-24",
+   "reportDate": "2026-09-24",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/940944/000094094426000032/dri-20260924.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-06-25",
+   "reportDate": "2026-06-24",
+   "items": [
+    "2.02",
+    "5.03",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "5.03",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/940944/000094094426000016/dri-20260624.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-03-19",
+   "reportDate": "2026-03-19",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/940944/000094094426000005/dri-20260319.htm",
+   "description": "8-K"
+  }
+ ],
+ "financials": null,
+ "krReports": null,
+ "site": {
+  "targetStatus": false,
+  "saleCy": 3.75,
+  "saleNy": 6.11,
+  "epsCy": 6.02,
+  "epsNy": 10.22,
+  "cyTrend": 0.11,
+  "nyTrend": 0.3,
+  "newHigh52": false,
+  "bbCenterBrk5d": false,
+  "fs": {
+   "sale": [
+    13.67,
+    5.93,
+    7.34
+   ],
+   "ni": [
+    33.23,
+    -5.13,
+    10.27
+   ],
+   "opm": [
+    13.9,
+    12.15,
+    10.33
+   ],
+   "updated": "2026-09-21 06:29:45"
+  }
+ }
+}

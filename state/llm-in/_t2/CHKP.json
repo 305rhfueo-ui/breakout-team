@@ -42,7 +42,7 @@
    "m6": null
   },
   "top2Streak": {
-   "m1": 1,
+   "m1": 2,
    "m3": 0,
    "m6": 0
   }
@@ -118,20 +118,20 @@
  "cnbc": [],
  "kis": {
   "ticker": "CHKP",
-  "fetchedAt": "2026-12-09",
+  "fetchedAt": "2026-12-10",
   "source": "한국투자증권 Open API",
-  "per": 21.85,
-  "pbr": 7.02,
+  "per": 21.07,
+  "pbr": 6.77,
   "eps": 8.3,
   "bps": 25.84,
   "shares": 102101000,
-  "marketCapM": 18531,
+  "marketCapM": 17868,
   "high52": 199.9,
   "high52Date": "2025-12-12",
   "low52": 112.23,
   "low52Date": "2026-04-30",
-  "last": 181.5,
-  "prevClose": 177.84,
+  "last": 175,
+  "prevClose": 181.46,
   "nameKo": "체크 포인트 소프트웨어 테크놀로지스",
   "nameEn": "CHECK POINT SOFTWARE TECHNOLOGIES",
   "listedOn": null,

@@ -3,154 +3,174 @@
  "sector": "Financial Services",
  "industry": "Financial Data & Stock Exchanges",
  "industryKo": "금융데이터·거래소",
- "frank": 8,
- "frank25dChg": 19,
- "finalWrs": 0.3117,
+ "frank": 9,
+ "frank25dChg": 17,
+ "finalWrs": 0.3352,
  "count": 10,
  "winRatePct": 90,
  "members": [
   {
+   "ticker": "MORN",
+   "rs1": 0.01386073622894226,
+   "rs3": 0.2749206684151626,
+   "rs6": 0.7003394184352089,
+   "rnk1": 50.99,
+   "rnk3": 11.05,
+   "rnk6": 3.65,
+   "ret1d": -0.48,
+   "high52": 96.47,
+   "dollarVolM": 66.9,
+   "marketCap": "8.94B",
+   "name": "모닝스타"
+  },
+  {
    "ticker": "CBOE",
-   "rs1": 0.1482393123798819,
-   "rs3": 0.4526266964261678,
-   "rs6": 0.633130022892536,
-   "rnk1": 6.18,
-   "rnk3": 1.85,
-   "rnk6": 4.46,
-   "ret1d": 1.36,
-   "high52": 99.87,
-   "dollarVolM": 468.6,
+   "rs1": 0.0859186047333799,
+   "rs3": 0.4939352753206684,
+   "rs6": 0.664384957393225,
+   "rnk1": 14.47,
+   "rnk3": 1.22,
+   "rnk6": 4.28,
+   "ret1d": -1.27,
+   "high52": 98.07,
+   "dollarVolM": 312.5,
    "marketCap": "40.01B",
    "name": "CBOE 글로벌 마켓"
   },
   {
    "ticker": "FDS",
-   "rs1": 0.08188350084410766,
-   "rs3": 0.3078333373672937,
-   "rs6": 0.5902915620475851,
-   "rnk1": 18.44,
-   "rnk3": 7.98,
-   "rnk6": 5.64,
-   "ret1d": 3.2,
-   "high52": 97.48,
+   "rs1": 0.048621458465432366,
+   "rs3": 0.2681136509639598,
+   "rs6": 0.6198467424532066,
+   "rnk1": 28.99,
+   "rnk3": 11.68,
+   "rnk6": 5.46,
+   "ret1d": -2.23,
+   "high52": 95.3,
    "dollarVolM": 149.4,
    "marketCap": "11.55B",
    "name": "팩트셋 리서치 시스템스"
   },
   {
-   "ticker": "MORN",
-   "rs1": 0.03226596974989429,
-   "rs3": 0.2929421472019131,
-   "rs6": 0.5883809163921269,
-   "rnk1": 43.33,
-   "rnk3": 9.06,
-   "rnk6": 5.73,
-   "ret1d": 0.96,
-   "high52": 96.94,
-   "dollarVolM": 99.9,
-   "marketCap": "8.94B",
-   "name": "모닝스타"
-  },
-  {
    "ticker": "NDAQ",
-   "rs1": 0.1158883516680973,
-   "rs3": 0.35341331147581645,
-   "rs6": 0.500373200205358,
-   "rnk1": 10.23,
-   "rnk3": 5.09,
-   "rnk6": 9.51,
-   "ret1d": 3.26,
-   "high52": 99.06,
-   "dollarVolM": 786.4,
+   "rs1": 0.08815255127074854,
+   "rs3": 0.3743914134229462,
+   "rs6": 0.5342117783276301,
+   "rnk1": 14.11,
+   "rnk3": 3.56,
+   "rnk6": 8.52,
+   "ret1d": -0.05,
+   "high52": 98.34,
+   "dollarVolM": 461.8,
    "marketCap": "62.36B",
    "name": "나스닥"
   },
   {
    "ticker": "ICE",
-   "rs1": 0.08422571679546415,
-   "rs3": 0.23471099785341348,
-   "rs6": 0.4488483315485958,
-   "rnk1": 17.45,
-   "rnk3": 16.64,
-   "rnk6": 12.13,
-   "ret1d": 1.74,
-   "high52": 99.64,
-   "dollarVolM": 604.9,
+   "rs1": 0.07505670402342018,
+   "rs3": 0.2484045109580274,
+   "rs6": 0.4950936029193952,
+   "rnk1": 17.54,
+   "rnk3": 14.29,
+   "rnk6": 10.23,
+   "ret1d": 1.65,
+   "high52": 99.54,
+   "dollarVolM": 719.1,
    "marketCap": "99.48B",
    "name": "인터컨티넨털 익스체인지"
   },
   {
    "ticker": "CME",
-   "rs1": 0.10293980911020621,
-   "rs3": 0.23309207025336698,
-   "rs6": 0.38218422313858874,
-   "rnk1": 12.49,
-   "rnk3": 16.91,
-   "rnk6": 16.64,
-   "ret1d": 0.74,
-   "high52": 99.41,
-   "dollarVolM": 588.8,
+   "rs1": 0.07739367561514975,
+   "rs3": 0.24667769244694954,
+   "rs6": 0.4340891247930516,
+   "rnk1": 16.82,
+   "rnk3": 14.56,
+   "rnk6": 13.75,
+   "ret1d": 0.24,
+   "high52": 99.65,
+   "dollarVolM": 546.5,
    "marketCap": "114.62B",
    "name": "CME 그룹"
   },
   {
    "ticker": "SPGI",
-   "rs1": 0.06173312086696894,
-   "rs3": 0.22883934094192285,
-   "rs6": 0.3143204942065559,
-   "rnk1": 26.1,
-   "rnk3": 17.81,
-   "rnk6": 22.86,
-   "ret1d": 0.69,
-   "high52": 92.44,
-   "dollarVolM": 593.8,
+   "rs1": 0.03672750219153296,
+   "rs3": 0.22505338754297033,
+   "rs6": 0.342596433073118,
+   "rnk1": 36.2,
+   "rnk3": 17.99,
+   "rnk6": 21.06,
+   "ret1d": -0.76,
+   "high52": 91.73,
+   "dollarVolM": 663.5,
    "marketCap": "137.80B",
    "name": "S&P 글로벌"
   },
   {
    "ticker": "MSCI",
-   "rs1": 0.0758530445800086,
-   "rs3": 0.2881480027924757,
-   "rs6": 0.22076514907015488,
-   "rnk1": 20.51,
-   "rnk3": 9.6,
-   "rnk6": 32.6,
-   "ret1d": 0.85,
-   "high52": 97.98,
-   "dollarVolM": 215.3,
+   "rs1": 0.04308745331954526,
+   "rs3": 0.2916474739067685,
+   "rs6": 0.2631781821615097,
+   "rnk1": 32.06,
+   "rnk3": 8.79,
+   "rnk6": 30.34,
+   "ret1d": -0.4,
+   "high52": 97.59,
+   "dollarVolM": 332.6,
    "marketCap": "47.16B",
    "name": "MSCI"
   },
   {
    "ticker": "MCO",
-   "rs1": 0.030983286443296957,
-   "rs3": 0.13874381719219228,
-   "rs6": 0.2072580064880617,
-   "rnk1": 44.41,
-   "rnk3": 35.66,
-   "rnk6": 34.58,
-   "ret1d": 1.32,
-   "high52": 92.89,
-   "dollarVolM": 300.4,
+   "rs1": 0.00937498899698791,
+   "rs3": 0.1405428046337054,
+   "rs6": 0.22628824606738573,
+   "rnk1": 53.34,
+   "rnk3": 34.4,
+   "rnk6": 34.31,
+   "ret1d": -1.01,
+   "high52": 91.96,
+   "dollarVolM": 384.2,
    "marketCap": "85.69B",
    "name": "무디스"
   },
   {
    "ticker": "COIN",
-   "rs1": -0.23141791995476327,
-   "rs3": -0.4017428464792915,
-   "rs6": -0.30290402707745734,
-   "rnk1": 98.51,
-   "rnk3": 99.14,
-   "rnk6": 93.46,
-   "ret1d": 0.12,
-   "high52": 34.65,
-   "dollarVolM": 825,
+   "rs1": -0.1560139464406755,
+   "rs3": -0.30483070192085937,
+   "rs6": -0.2267308760041067,
+   "rnk1": 97.7,
+   "rnk3": 98.15,
+   "rnk6": 90.22,
+   "ret1d": 8.84,
+   "high52": 38.43,
+   "dollarVolM": 1584.8,
    "marketCap": "26.09B",
    "name": "코인베이스 글로벌"
   }
  ],
  "evidence": {
+  "MORN": {
+   "cnbc": [
+    {
+     "title": "How automating retirement savings can help you stay on track: It's like a 'cheat code,' says CFP",
+     "url": "https://www.cnbc.com/make-it/2026/12/08/how-automating-retirement-savings-can-help-you-stay-on-track.html",
+     "date": "2026-12-08",
+     "publisher": "CNBC",
+     "kind": "article"
+    },
+    {
+     "title": "Why Kunal Kapoor turned down a better-paid job to join Morningstar",
+     "url": "https://www.cnbc.com/video/2026/10/27/morningstar-ceo-kunal-kapoor-on-personal-growth-and-career-choices.html",
+     "date": "2026-10-27",
+     "publisher": "CNBC",
+     "kind": "video"
+    }
+   ],
+   "reports": [],
+   "news": []
+  },
   "CBOE": {
    "cnbc": [
     {
@@ -230,26 +250,6 @@
     }
    ]
   },
-  "MORN": {
-   "cnbc": [
-    {
-     "title": "How automating retirement savings can help you stay on track: It's like a 'cheat code,' says CFP",
-     "url": "https://www.cnbc.com/make-it/2026/12/08/how-automating-retirement-savings-can-help-you-stay-on-track.html",
-     "date": "2026-12-08",
-     "publisher": "CNBC",
-     "kind": "article"
-    },
-    {
-     "title": "Why Kunal Kapoor turned down a better-paid job to join Morningstar",
-     "url": "https://www.cnbc.com/video/2026/10/27/morningstar-ceo-kunal-kapoor-on-personal-growth-and-career-choices.html",
-     "date": "2026-10-27",
-     "publisher": "CNBC",
-     "kind": "video"
-    }
-   ],
-   "reports": [],
-   "news": []
-  },
   "NDAQ": {
    "cnbc": [
     {
@@ -296,7 +296,14 @@
     }
    ],
    "reports": [],
-   "news": []
+   "news": [
+    {
+     "title": "Can NDAQ's Market Technology & Data Businesses Drive Long-Term Growth?",
+     "url": "https://www.nasdaq.com/articles/can-ndaqs-market-technology-data-businesses-drive-long-term-growth",
+     "date": "2026-12-09",
+     "publisher": "Zacks"
+    }
+   ]
   },
   "ICE": {
    "cnbc": [
@@ -356,12 +363,6 @@
      "url": "https://www.nasdaq.com/articles/ice-extends-encompass-agreement-revolution-mortgage",
      "date": "2026-12-01",
      "publisher": "RTTNews"
-    },
-    {
-     "title": "ICE May 2027 Options Begin Trading",
-     "url": "https://www.nasdaq.com/articles/ice-may-2027-options-begin-trading",
-     "date": "2026-11-23",
-     "publisher": "BNK Invest"
     }
    ]
   },
@@ -413,6 +414,12 @@
    "reports": [],
    "news": [
     {
+     "title": "Can CME Capitalize on Rising Demand for Derivatives & Risk Management?",
+     "url": "https://www.nasdaq.com/articles/can-cme-capitalize-rising-demand-derivatives-risk-management",
+     "date": "2026-12-09",
+     "publisher": "Zacks"
+    },
+    {
      "title": "Can Extended Trading and Treasury Clearing Boost CME Group's Growth?",
      "url": "https://www.nasdaq.com/articles/can-extended-trading-and-treasury-clearing-boost-cme-groups-growth",
      "date": "2026-12-03",
@@ -423,45 +430,11 @@
      "url": "https://www.nasdaq.com/articles/cme-crosses-above-average-analyst-target-0",
      "date": "2026-12-03",
      "publisher": "BNK Invest"
-    },
-    {
-     "title": "CME Group Expands Carbon Futures Portfolio With New CORSIA Contracts",
-     "url": "https://www.nasdaq.com/articles/cme-group-expands-carbon-futures-portfolio-new-corsia-contracts",
-     "date": "2026-12-01",
-     "publisher": "Zacks"
-    },
-    {
-     "title": "CME Group To Launch Two New Carbon Offset Futures Contracts",
-     "url": "https://www.nasdaq.com/articles/cme-group-launch-two-new-carbon-offset-futures-contracts",
-     "date": "2026-11-30",
-     "publisher": "RTTNews"
     }
    ]
   },
   "SPGI": {
-   "cnbc": [
-    {
-     "title": "Why France is at risk of recession — and what could keep it out of one",
-     "url": "https://www.cnbc.com/2026/11/24/france-recession-risk-pmi.html",
-     "date": "2026-11-24",
-     "publisher": "CNBC",
-     "kind": "article"
-    },
-    {
-     "title": "After a yearslong slump, China's real estate market may be set for a turnaround",
-     "url": "https://www.cnbc.com/2026/10/08/chinas-real-estate-market-may-be-set-for-a-turnaround-sp-says.html",
-     "date": "2026-10-08",
-     "publisher": "CNBC",
-     "kind": "article"
-    },
-    {
-     "title": "Watch CNBC's full interview with S&P Global's Dan Yergin",
-     "url": "https://www.cnbc.com/video/2026/10/19/watch-cnbcs-full-interview-with-sp-globals-dan-yergin.html",
-     "date": "2026-10-19",
-     "publisher": "CNBC",
-     "kind": "video"
-    }
-   ],
+   "cnbc": [],
    "reports": [],
    "news": [
     {
@@ -548,6 +521,13 @@
      "kind": "article"
     },
     {
+     "title": "Lightning Round: Not recommending high multiple stocks like Dutch Bros, says Jim Cramer",
+     "url": "https://www.cnbc.com/video/2026/12/08/lightning-round-not-recommending-high-multiple-stocks-like-dutch-bros-says-jim-cramer.html",
+     "date": "2026-12-08",
+     "publisher": "CNBC",
+     "kind": "video"
+    },
+    {
      "title": "Inside Alts: Are loan defaults worse than expected? What you need to know",
      "url": "https://www.cnbc.com/video/2026/10/20/inside-alts-are-loan-defaults-worse-than-expected-what-you-need-to-know.html",
      "date": "2026-10-20",
@@ -568,60 +548,11 @@
      "url": "https://www.nasdaq.com/articles/syf-or-mco-which-better-value-stock-right-now",
      "date": "2026-11-09",
      "publisher": "Zacks"
-    },
-    {
-     "title": "Moody's (MCO) Q3 2026 Earnings Call Transcript",
-     "url": "https://www.nasdaq.com/articles/moodys-mco-q3-2026-earnings-call-transcript",
-     "date": "2026-10-21",
-     "publisher": "The Motley Fool"
     }
    ]
   },
   "COIN": {
-   "cnbc": [
-    {
-     "title": "Major crypto political donors lend Trump Media $450 million to help repay debt",
-     "url": "https://www.cnbc.com/2026/12/03/trump-media-coinbase-blockchain-crypto-loans.html",
-     "date": "2026-12-03",
-     "publisher": "CNBC",
-     "kind": "article"
-    },
-    {
-     "title": "Monday's biggest analyst calls: Nvidia, Tesla, SpaceX, Broadcom, Goldman Sachs",
-     "url": "https://www.cnbc.com/2026/11/30/big-monday-wall-street-analyst-calls-like-spacex.html",
-     "date": "2026-11-30",
-     "publisher": "CNBC",
-     "kind": "article"
-    },
-    {
-     "title": "Coinbase CEO says industry collaboration can help contain Binance fallout",
-     "url": "https://www.cnbc.com/2026/11/12/coinbase-ceo-brian-armstrong-talks-binance-hack-democrats-sweep.html",
-     "date": "2026-11-12",
-     "publisher": "CNBC",
-     "kind": "article"
-    },
-    {
-     "title": "Coinbase has been battered over the past month. Morgan Stanley says steer clear",
-     "url": "https://www.cnbc.com/2026/11/02/coinbase-stock-morgan-stanley-downgrade.html",
-     "date": "2026-11-02",
-     "publisher": "CNBC",
-     "kind": "article"
-    },
-    {
-     "title": "Crypto industry spends more than $200 million to sway the midterms",
-     "url": "https://www.cnbc.com/2026/10/31/crypto-industry-spends-more-than-200-million-to-sway-the-midterms.html",
-     "date": "2026-10-31",
-     "publisher": "CNBC",
-     "kind": "article"
-    },
-    {
-     "title": "Coinbase net income surges 66% in third quarter, benefiting from bitcoin investment gains",
-     "url": "https://www.cnbc.com/2026/10/29/coinbase-coin-earnings-q3-2026-.html",
-     "date": "2026-10-29",
-     "publisher": "CNBC",
-     "kind": "article"
-    }
-   ],
+   "cnbc": [],
    "reports": [
     {
      "title": "[코인베이스 글로벌 (NAS:COIN)] 점유율 상승에도 거래 부진 지속",
@@ -629,7 +560,7 @@
      "analyst": "김유민",
      "date": "2026-11-02",
      "summary": "- 거래 부진 지속, 비용 통제와 신사업 성과는 긍정적- 3Q26 Review: 현물거래 부진에도 비용 절감과 신사업 성장으로 선방- Valuation & Risk: 비용 효율화 이후에는 매출 회복이 관건",
-     "url": "https://rreport.einfomax.co.kr/report/eqmizqzimikgczegcgxegcm.pdf",
+     "url": "https://rreport.einfomax.co.kr/report/eqmizqzimikgczegcgxegec.pdf",
      "via": "연합인포맥스"
     }
    ],

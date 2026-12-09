@@ -1,0 +1,737 @@
+{
+ "ticker": "ARM",
+ "date": "2026-12-10",
+ "session": "2026-12-09",
+ "source": "list",
+ "plan": {
+  "ticker": "ARM",
+  "name": "에이알엠 홀딩스(ADR)",
+  "sector": "Technology",
+  "industry": "Semiconductors",
+  "price": 161.13999938964844,
+  "grade": "C",
+  "state": "pre",
+  "pivot": 250.2,
+  "stop": 238.68,
+  "distToPivotPct": -35.6,
+  "distToPivotAdr": -4.98,
+  "riskPerSharePct": 4.61,
+  "adrPct": 7.15,
+  "extensionAdr": -0.48,
+  "breakDate": null,
+  "metrics": {
+   "baseBars": 39,
+   "baseWeeks": 7.8,
+   "depthPct": 42.6,
+   "priorMovePct": 14,
+   "higherLows": 0,
+   "contraction": 0.68,
+   "closeRange10Adr": 2.3,
+   "surf10": -0.48,
+   "surf20": -1.07,
+   "slope20": -2.57,
+   "baseLow": 143.55,
+   "lastSwingLow": 143.55
+  },
+  "reasons": [
+   "✗ 선행 상승 +14%",
+   "베이스 7.8주",
+   "✗ 깊이 42.6%",
+   "✗ 저점 상승 0회",
+   "진폭 0.68배 · 10일 종가폭 2.3 ADR",
+   "✗ 10일선 -0.5 ADR · 20일선 -1.1 ADR",
+   "✗ 20일선 기울기 -2.57%"
+  ],
+  "earnings": null
+ },
+ "site": {
+  "rs": {
+   "m1": {
+    "v": -0.08090149240927351,
+    "pct": 11.136158701532912
+   },
+   "m3": {
+    "v": -0.26245626798661226,
+    "pct": 3.3814247069431915
+   },
+   "m6": {
+    "v": -0.5178387309139036,
+    "pct": 0.9467989179440938
+   }
+  },
+  "ret1m": -11.21,
+  "ret3m": -33.37,
+  "ret6m": -63.33,
+  "marketCap": "164.62B",
+  "volx": 0.57,
+  "volSurgeWk": 0.58,
+  "high52": 35.6,
+  "newHigh52": false,
+  "adr": 7.15,
+  "div50": -23.55,
+  "div200": -32.01,
+  "targetStatus": false,
+  "saleCy": 24.27,
+  "saleNy": 37.29,
+  "epsCy": 27.87,
+  "epsNy": 36.72,
+  "cyTrend": 1.37,
+  "nyTrend": 1.19,
+  "est": {
+   "cyCur": 2.26325,
+   "cy30": 2.23257,
+   "nyCur": 3.09429,
+   "ny30": 3.05802
+  },
+  "fs": {
+   "sale": [
+    22.41,
+    20.06,
+    26.35
+   ],
+   "ni": [
+    107.69,
+    49.05,
+    -11.51
+   ],
+   "opm": [
+    7.06,
+    29.4,
+    14.9
+   ],
+   "updated": "2026-09-08 06:09:42"
+  },
+  "qualifiedBy": [],
+  "top2Since": {
+   "m1": null,
+   "m3": null,
+   "m6": null
+  },
+  "top2Streak": {
+   "m1": 0,
+   "m3": 0,
+   "m6": 0
+  }
+ },
+ "eye": null,
+ "detail": {
+  "fetchedAt": "2026-12-10",
+  "nameKo": "에이알엠 홀딩스(ADR)",
+  "nameEn": "ARM HOLDINGS PLC SPON ADS EACH REP 1 ORD SHS",
+  "financials": {
+   "profitLabel": "영업이익",
+   "marginLabel": "영업이익률",
+   "unit": "USD",
+   "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001973239&type=10-Q",
+   "quarters": [
+    {
+     "periodEnd": "2026-09-30",
+     "derived": false,
+     "revenue": 1443000000,
+     "profit": 201000000,
+     "netIncome": 130000000,
+     "margin": 13.9,
+     "yoy": {
+      "revenue": 27.1,
+      "profit": 23.3,
+      "netIncome": -45.4,
+      "priorEnd": "2025-09-30"
+     }
+    },
+    {
+     "periodEnd": "2026-06-30",
+     "derived": false,
+     "revenue": 1289000000,
+     "profit": 91000000,
+     "netIncome": 270000000,
+     "margin": 7.1,
+     "yoy": {
+      "revenue": 22.4,
+      "profit": -20.2,
+      "netIncome": 107.7,
+      "priorEnd": "2025-06-30"
+     }
+    },
+    {
+     "periodEnd": "2026-03-31",
+     "derived": true,
+     "revenue": 1490000000,
+     "profit": 438000000,
+     "netIncome": 313000000,
+     "margin": 29.4,
+     "yoy": {
+      "revenue": 20.1,
+      "profit": 6.8,
+      "netIncome": 49,
+      "priorEnd": "2025-03-31"
+     }
+    },
+    {
+     "periodEnd": "2025-12-31",
+     "derived": false,
+     "revenue": 1242000000,
+     "profit": 185000000,
+     "netIncome": 223000000,
+     "margin": 14.9,
+     "yoy": {
+      "revenue": 26.3,
+      "profit": 5.7,
+      "netIncome": -11.5,
+      "priorEnd": "2024-12-31"
+     }
+    }
+   ]
+  },
+  "news": {
+   "items": [
+    {
+     "title": "Advanced Micro Devices vs. Arm: Which Stock Is the Better Buy for 2027?",
+     "url": "https://www.nasdaq.com/articles/advanced-micro-devices-vs-arm-which-stock-better-buy-2027",
+     "date": "2026-12-08",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "Why Arm Stock Was Falling Today",
+     "url": "https://www.nasdaq.com/articles/why-arm-stock-was-falling-today",
+     "date": "2026-12-07",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "Arm Holdings Gets Hit by a Short Seller. Here's What I'm Doing With My Arm Stock",
+     "url": "https://www.nasdaq.com/articles/arm-holdings-gets-hit-short-seller-heres-what-im-doing-my-arm-stock",
+     "date": "2026-12-06",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "Why Arm Holdings Stock Was Falling Today",
+     "url": "https://www.nasdaq.com/articles/why-arm-holdings-stock-was-falling-today-0",
+     "date": "2026-12-04",
+     "publisher": "The Motley Fool"
+    }
+   ]
+  },
+  "filings": [],
+  "krReports": {
+   "total": 5,
+   "reports": [
+    {
+     "date": "2026-11-23",
+     "broker": "한화증권",
+     "analyst": "신승윤",
+     "title": "[에이알엠 홀딩스(ADR) (NAS:ARM)] 에이전트 AI가 넓히는 CPU와 IP의 가치",
+     "summary": "- 매출액 14.4억 달러(YoY +27.1%, 컨센서스 13.8억 달러), 조정 EPS 0.52달러(YoY +33.3%, 컨센서스 0.47달 러)- 사업부별 매출액: 라이선스 및 기타 매출 7.7억 달러(YoY +50.1%), 로열티 6.7억 달러(YoY +8.1%)- FY 3Q27 가이던스(중간값 기준) 15.4억 달러, 조정 EPS 0.56 달러. AGI CPU는 4분기 중 첫 인도 목표",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmzimgkcgkzizegcgxegec.pdf",
+     "pages": "1"
+    },
+    {
+     "date": "2026-11-05",
+     "broker": "유진투자증권",
+     "analyst": "박재환",
+     "title": "[에이알엠 홀딩스(ADR) (NAS:ARM)] 꿈은 현실 위에 선다",
+     "summary": "- F2Q27 실적은 매출 14.4억달러(+27% yoy), OPM 44.2%, EPS 0.52달러 로 컨센서스를 상회. 라이선스 매출은 ATA(ARM Total Access)와 CSS(Compute Subsystems) 등 고부가가치 계약이 늘며 7.73억달러 (+50%yoy)로 고성장.- AGI CPU 수요는 확대가 이어지며 F4Q27부터 실적에 본격 기여할 전망. 핵심 고객인 메타가 Muse를 통해 에이전트 서비스를 공격적으로 확장 중. 공급망을 추가 확보하면서 F2028(CY2028 1분기)까지 누적 출하 가시성 이 20억달러(컨센서스 12.7억달러)로 높아진 점도 긍정적. 1세대 GPM은 30%대 후반~40%대 초반을 유지.- 하이퍼스케일러 자체 CPU 출하도 강세. 특히 헤드노드(AI XPU와 함께 컴퓨 트 트레이에 탑재)에서 채택이 확대되는 것으로 파악. 구글은 TPU v8부터 Axion, AWS는 Trainium3 NL72 랙에 Graviton, Azure는 최근 출시한 Maia300에 Cobalt를 적용. 하이퍼스케일러 CPU 내 ARM 점유율은 2024년 15%에서 2026년 말 60%를 넘어설 전망",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmilxigmicqceegcgxegec.pdf",
+     "pages": "5"
+    },
+    {
+     "date": "2026-07-30",
+     "broker": "유진투자증권",
+     "analyst": "박재환",
+     "title": "[에이알엠 홀딩스(ADR) (NAS:ARM)] 장기 성장 스토리의 대전제는 AI 캐팩스의 지속성",
+     "summary": "- ARM의 FY1Q27 실적은 매출 12.9억달러(+22.4% yoy), GPM 98.1%, OPM 41.2%, EPS 0.45달러를 기록하며 컨센을 상회. 로열티 매출은 7.15 억달러(+22% yoy), 라이선스 매출은 5.74억달러(+22% yoy)를 기록하며 동분기 기준 사상 최고치를 경신. FY2Q27 가이던스도 매출 13.8억달러 (+21.6% yoy), EPS 0.45달러를 제시하며 컨센을 상회.- AGI CPU는 지난 3월 출시 이후 다수 고객에게 초도 제품을 인도. 현재 10 억달러 규모의 생산 캐파를 확보한 가운데, 글로벌 수요는 20억달러 이상으 로 확대된 것으로 파악. AGI CPU의 초기 GPM은 30%대 후반~40%대 초 반으로 예상되며, 세대 교체 및 ASP 상승에 따라 장기적으로 50% 수준까 지 개선될 수 있을 것을 언급.- ARM ISA 기반의 Vera CPU는 현 시점 양산에 돌입했으며, 엔비디아는 올 해 연간 200억달러 판매 가이던스를 제시. 마이크로소프트 역시 어닝콜에 서 자체 Cobalt200 기반 랙을 25개 이상의 데이터센터에 배치할 계획을 언급. 특히 Cobalt200은 CPU 코어 IP 뿐 아니라 인터커넥트, 메모리 컨트 롤러 등이 포함된 CSS(Compute Subsystems) IP 기반 제품이라는 점에 서, 상대적으로 높은 로열티율을 기대할 수 있는 긍정적 모멘텀으로 판단.",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlzilmqmxixgiggcgxegec.pdf",
+     "pages": "5"
+    },
+    {
+     "date": "2026-05-12",
+     "broker": "신한투자증권",
+     "analyst": "허성규",
+     "title": "[에이알엠 홀딩스(ADR) (NAS:ARM)] 데이터센터 CPU 업체로 변화",
+     "summary": "- 기존 스마트폰 사업 약세에도 데이터센터로 상쇄- 1) Armv9과 CSS로 출하량 정체 국면 상쇄, 2) 데이터센터 중심 성장- Valuation&Risk: IP 독과점 업체가 데이터센터 CPU 생태계 진입",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqqlzkeqkgmizlkgcgxegec.pdf",
+     "pages": "3"
+    },
+    {
+     "date": "2026-05-11",
+     "broker": "유진투자증권",
+     "analyst": "박재환",
+     "title": "[에이알엠 홀딩스(ADR) (NAS:ARM)] 서버 CPU 의 신흥 강자",
+     "summary": "- AI 에이전트 시장이 개화하며 AI 산업은 시스템 인텐시브 구간에 진입. AI 캐팩스 중 서버 CPU의 투자 비중은 지속적으로 상승할 전망. ARM의 IP는 맞춤형 설계 용이성과 높은 전성비의 CPU 코어를 기반으로 AI 데이터센터 서버 CPU 침투를 가속화하는 중- 하이퍼스케일러의   자체   CPU(Graviton,   Axion,   Cobalt)와   엔비디아 CPU(Grace, Vera)는 ARM 아키텍처를 기반으로 설계. 하이퍼스케일러 데 이터센터의 ARM 점유율은 50% 수준으로 추정되며 서버 CPU 관련 로열 티 매출은 매년 두 배씩 성장 중. 아울러 AWS는 자체 Graviton을 외부 판 매하기로 결정했으며, 엔비디아는 Grace, Vera의 개별 판매를 넘어 Vera CPU  랙을  출시.  AI  에이전트로  인한  서버  CPU  투자  확대  기조에  더해 ARM 기반 CPU의 점유율 확대가 기대되는 상황- AI 에이전트는 더욱 높은 용량의 KV 캐시를 요구하고, 이는 가속기 진영에 관계없이 DPU 기반 시스템 수요를 창출. 엔비디아 Bluefield-4 DPU를 비 롯한 현행 DPU의 절대 다수가 ARM 코어를 탑재한다는 점 또한 긍정적.",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqqlkzlmgzleqixgcgxegec.pdf",
+     "pages": "7"
+    }
+   ]
+  }
+ },
+ "detailNote": null,
+ "reportPdfs": [
+  {
+   "file": "ARM-report1.pdf",
+   "broker": "한화증권",
+   "analyst": "신승윤",
+   "date": "2026-11-23",
+   "title": "[에이알엠 홀딩스(ADR) (NAS:ARM)] 에이전트 AI가 넓히는 CPU와 IP의 가치",
+   "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmzimgkcgkzizegcgxegec.pdf",
+   "pages": "1"
+  },
+  {
+   "file": "ARM-report2.pdf",
+   "broker": "유진투자증권",
+   "analyst": "박재환",
+   "date": "2026-11-05",
+   "title": "[에이알엠 홀딩스(ADR) (NAS:ARM)] 꿈은 현실 위에 선다",
+   "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmilxigmicqceegcgxegec.pdf",
+   "pages": "5"
+  }
+ ],
+ "cnbc": [
+  {
+   "title": "Will Jensen Huang’s return be the spark the shaky AI market needs?",
+   "url": "https://www.cnbc.com/2026/11/27/tech-download-jensen-huang-ai-market.html",
+   "date": "2026-11-27",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Nvidia shares fall more than 5% as Huang comeback rally cools",
+   "url": "https://www.cnbc.com/2026/11/24/nvidia-stock-jensen-huang-return.html",
+   "date": "2026-11-24",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Nvidia stock closes down over 4% after CEO Jensen Huang announces resignation",
+   "url": "https://www.cnbc.com/2026/11/12/nvidia-nvda-jensen-huang-second-affair.html",
+   "date": "2026-11-12",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Stocks making the biggest moves midday: Micron, Tesla, Tripadvisor, AppLovin",
+   "url": "https://www.cnbc.com/2026/11/05/stocks-making-the-biggest-moves-midday-mu-tsla-trip-app-nvda.html",
+   "date": "2026-11-05",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "AI meltdown: Nvidia and Qualcomm tumble, pushing Nasdaq to worst day since April 2025",
+   "url": "https://www.cnbc.com/2026/11/05/qualcomm-earnings-chip-stocks-election.html",
+   "date": "2026-11-05",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Hunterbrook Media's Sam Koppelman: SoftBank may be propping up ARM's numbers",
+   "url": "https://www.cnbc.com/video/2026/12/04/hunterbrook-medias-sam-koppelman-softbank-may-be-propping-up-arms-numbers.html",
+   "date": "2026-12-04",
+   "publisher": "CNBC",
+   "kind": "video"
+  },
+  {
+   "title": "Lightning Round: Rocket Lab has gotten too cheap, says Jim Cramer",
+   "url": "https://www.cnbc.com/video/2026/11/18/lightning-round-rocket-lab-has-gotten-too-cheap-says-jim-cramer.html",
+   "date": "2026-11-18",
+   "publisher": "CNBC",
+   "kind": "video"
+  },
+  {
+   "title": "SemiAnalysis' Dylan Patel sees Nvidia's grip on AI chip supply chain to weaken",
+   "url": "https://www.cnbc.com/video/2026/11/13/nvidias-grip-on-ai-chip-supply-chain-to-weaken.html",
+   "date": "2026-11-13",
+   "publisher": "CNBC",
+   "kind": "video"
+  }
+ ],
+ "kis": {
+  "ticker": "ARM",
+  "fetchedAt": "2026-12-10",
+  "source": "한국투자증권 Open API",
+  "per": 187.38,
+  "pbr": 19.25,
+  "eps": 0.87,
+  "bps": 8.49,
+  "shares": 1070000000,
+  "marketCapM": 174956,
+  "high52": 452.7,
+  "high52Date": "2026-06-18",
+  "low52": 100.02,
+  "low52Date": "2026-02-05",
+  "last": 163.51,
+  "prevClose": 153.43,
+  "nameKo": "에이알엠 홀딩스(ADR)",
+  "nameEn": "ARM HOLDINGS PLC SPON ADS EACH REP 1 ORD SHS",
+  "listedOn": "2023-09-14",
+  "exchange": "나스닥",
+  "listedShares": 1070000000
+ },
+ "estimates": {
+  "ticker": "ARM",
+  "url": "https://finance.yahoo.com/quote/ARM/analysis/",
+  "fetchedAt": "2026-12-10",
+  "source": "Yahoo Finance",
+  "periods": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "eps": 0.56,
+    "epsLow": 0.53,
+    "epsHigh": 0.59,
+    "epsYearAgo": 0.43,
+    "epsAnalysts": 31,
+    "epsGrowth": 31.1,
+    "epsCur": "USD",
+    "rev": 1538284740,
+    "revAnalysts": 30,
+    "revYearAgo": 1242000000,
+    "revGrowth": 23.9,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "eps": 0.73,
+    "epsLow": 0.58,
+    "epsHigh": 0.84,
+    "epsYearAgo": 0.6,
+    "epsAnalysts": 29,
+    "epsGrowth": 22.4,
+    "epsCur": "USD",
+    "rev": 1857292670,
+    "revAnalysts": 28,
+    "revYearAgo": 1490000000,
+    "revGrowth": 24.7,
+    "revCur": "USD"
+   },
+   {
+    "period": "0y",
+    "endDate": "2027-03-31",
+    "eps": 2.26,
+    "epsLow": 2.11,
+    "epsHigh": 2.45,
+    "epsYearAgo": 1.77,
+    "epsAnalysts": 39,
+    "epsGrowth": 27.9,
+    "epsCur": "USD",
+    "rev": 6114313720,
+    "revAnalysts": 40,
+    "revYearAgo": 4920000000,
+    "revGrowth": 24.3,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1y",
+    "endDate": "2028-03-31",
+    "eps": 3.09,
+    "epsLow": 2.66,
+    "epsHigh": 3.95,
+    "epsYearAgo": 2.26,
+    "epsAnalysts": 41,
+    "epsGrowth": 36.7,
+    "epsCur": "USD",
+    "rev": 8394623149,
+    "revAnalysts": 41,
+    "revYearAgo": 6114313720,
+    "revGrowth": 37.3,
+    "revCur": "USD"
+   }
+  ],
+  "changes": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "cur": "USD",
+    "now": 0.56,
+    "d7": 2.2,
+    "d30": 2.3,
+    "d90": 2.1,
+    "ago90": 0.55,
+    "up7": 11,
+    "up30": 12,
+    "down7": 7,
+    "down30": 7
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "cur": "USD",
+    "now": 0.73,
+    "d7": -2.6,
+    "d30": -3.6,
+    "d90": -4.2,
+    "ago90": 0.77,
+    "up7": 5,
+    "up30": 5,
+    "down7": 13,
+    "down30": 14
+   },
+   {
+    "period": "0y",
+    "endDate": "2027-03-31",
+    "cur": "USD",
+    "now": 2.26,
+    "d7": 0,
+    "d30": 1.4,
+    "d90": 1.6,
+    "ago90": 2.23,
+    "up7": 1,
+    "up30": 26,
+    "down7": 1,
+    "down30": 4
+   },
+   {
+    "period": "+1y",
+    "endDate": "2028-03-31",
+    "cur": "USD",
+    "now": 3.09,
+    "d7": 0,
+    "d30": 1.2,
+    "d90": 1.1,
+    "ago90": 3.06,
+    "up7": 2,
+    "up30": 18,
+    "down7": 1,
+    "down30": 11
+   }
+  ],
+  "surprises": [
+   {
+    "quarter": "2026-09-30",
+    "actual": 0.52,
+    "estimate": 0.48,
+    "surprisePct": 9.3,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-06-30",
+    "actual": 0.45,
+    "estimate": 0.4,
+    "surprisePct": 11.4,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-03-31",
+    "actual": 0.6,
+    "estimate": 0.58,
+    "surprisePct": 3.6,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2025-12-31",
+    "actual": 0.43,
+    "estimate": 0.41,
+    "surprisePct": 5.1,
+    "cur": "USD"
+   }
+  ],
+  "beats": 4,
+  "ratings": {
+   "upgrades": 0,
+   "downgrades": 0,
+   "initiations": 0,
+   "ptRaised": 0,
+   "ptLowered": 7,
+   "total": 7,
+   "recent": [
+    {
+     "date": "2026-11-06",
+     "firm": "UBS",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Lowers",
+     "pt": 270,
+     "ptPrior": 320
+    },
+    {
+     "date": "2026-11-05",
+     "firm": "JP Morgan",
+     "action": "main",
+     "from": "Overweight",
+     "to": "Overweight",
+     "ptAction": "Lowers",
+     "pt": 245,
+     "ptPrior": 255
+    },
+    {
+     "date": "2026-11-05",
+     "firm": "TD Cowen",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Lowers",
+     "pt": 250,
+     "ptPrior": 350
+    },
+    {
+     "date": "2026-11-05",
+     "firm": "RBC Capital",
+     "action": "main",
+     "from": "Outperform",
+     "to": "Outperform",
+     "ptAction": "Lowers",
+     "pt": 300,
+     "ptPrior": 340
+    },
+    {
+     "date": "2026-11-05",
+     "firm": "Barclays",
+     "action": "main",
+     "from": "Overweight",
+     "to": "Overweight",
+     "ptAction": "Lowers",
+     "pt": 325,
+     "ptPrior": 360
+    },
+    {
+     "date": "2026-11-05",
+     "firm": "Wells Fargo",
+     "action": "main",
+     "from": "Overweight",
+     "to": "Overweight",
+     "ptAction": "Lowers",
+     "pt": 255,
+     "ptPrior": 280
+    },
+    {
+     "date": "2026-11-05",
+     "firm": "Piper Sandler",
+     "action": "reit",
+     "from": "Overweight",
+     "to": "Overweight",
+     "ptAction": "Lowers",
+     "pt": 270,
+     "ptPrior": 320
+    }
+   ]
+  },
+  "nextEarnings": {
+   "date": "2027-02-03",
+   "upcoming": true,
+   "estimated": false
+  }
+ },
+ "chart": {
+  "lastBar": "2026-12-09",
+  "numbers": {
+   "price": 161.14,
+   "ma20": 173.48,
+   "ma50": 210.77,
+   "ma150": 264.25,
+   "distMA50": -23.55,
+   "periodHigh": 452.7,
+   "pullbackFromHigh": -64.4,
+   "volRatio20": 0.61,
+   "dryUpRatio": 1.02
+  },
+  "last10": [
+   {
+    "d": "2026-11-25",
+    "o": 149.54,
+    "h": 163.29,
+    "l": 143.55,
+    "c": 161.51,
+    "v": 8187900,
+    "clsPos": 91,
+    "gapPct": -7.44
+   },
+   {
+    "d": "2026-11-27",
+    "o": 171.18,
+    "h": 171.78,
+    "l": 161.12,
+    "c": 171.55,
+    "v": 2938500,
+    "clsPos": 98,
+    "gapPct": 5.99
+   },
+   {
+    "d": "2026-11-30",
+    "o": 176.01,
+    "h": 178.12,
+    "l": 168.34,
+    "c": 171.32,
+    "v": 5342100,
+    "clsPos": 30,
+    "gapPct": 2.6
+   },
+   {
+    "d": "2026-12-01",
+    "o": 176.66,
+    "h": 181.99,
+    "l": 172.64,
+    "c": 179.48,
+    "v": 5222800,
+    "clsPos": 73,
+    "gapPct": 3.12
+   },
+   {
+    "d": "2026-12-02",
+    "o": 173.24,
+    "h": 179.52,
+    "l": 172.96,
+    "c": 173.82,
+    "v": 4264100,
+    "clsPos": 13,
+    "gapPct": -3.48
+   },
+   {
+    "d": "2026-12-03",
+    "o": 174.62,
+    "h": 185.87,
+    "l": 174.11,
+    "c": 179.63,
+    "v": 8224300,
+    "clsPos": 47,
+    "gapPct": 0.46
+   },
+   {
+    "d": "2026-12-04",
+    "o": 164.77,
+    "h": 165.36,
+    "l": 159.62,
+    "c": 161.39,
+    "v": 8650500,
+    "clsPos": 31,
+    "gapPct": -8.27
+   },
+   {
+    "d": "2026-12-07",
+    "o": 154.49,
+    "h": 156.74,
+    "l": 150.33,
+    "c": 153.85,
+    "v": 4912000,
+    "clsPos": 55,
+    "gapPct": -4.28
+   },
+   {
+    "d": "2026-12-08",
+    "o": 155.53,
+    "h": 156,
+    "l": 148.7,
+    "c": 153.43,
+    "v": 4055200,
+    "clsPos": 65,
+    "gapPct": 1.09
+   },
+   {
+    "d": "2026-12-09",
+    "o": 152.5,
+    "h": 161.33,
+    "l": 152.29,
+    "c": 161.14,
+    "v": 3511842,
+    "clsPos": 98,
+    "gapPct": -0.61
+   }
+  ],
+  "png3m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/ARM-3m.png",
+  "png6m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/ARM-6m.png"
+ },
+ "market": {
+  "verdict": "red",
+  "ko": "🔴 10일선이 20일선 아래 36일째(2026-10-19부터) — 새로 사지 않고, 들고 있는 것도 정리 검토",
+  "finraKo": "🟢 빚내서 산 주식(마진부채)이 1년 전보다 +22.4% — 정상 범위",
+  "finraLevel": "normal"
+ },
+ "nDeep": null
+}

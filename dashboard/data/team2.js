@@ -2654,29 +2654,12 @@ window.TEAM2_DATA = {
       "research": {
         "status": "done",
         "ticker": "SLGL",
-        "company": "피부질환 치료제를 개발하는 바이오 회사. 아직 자체 신약 매출은 없고, 고로린 증후군(피부암이 반복되는 희귀 유전병) 치료 후보 SGT-610의 임상과 FDA 허가가 핵심이다.",
-        "lead": "SLGL은 고로린 증후군 치료 후보 SGT-610이 3상 임상에서 목표를 달성했다는 발표가 나오며 급등했다. 새 안면 피부암 발생이 53% 줄었고 FDA 허가 신청은 2027년으로 계획됐다. 허가 신청과 심사에서 효과·안전성이 유지되는지가 확인돼야 하며, 주가가 이미 크게 오른 점도 변수다.",
+        "company": "이스라엘 기반 피부질환 전문 바이오 회사로, 희귀 유전질환인 고린 증후군 치료 후보물질 SGT-610을 개발 중이다. 기존 제품 라이선스 수익이 있으나 지금 주가는 임상 결과에 좌우된다.",
+        "lead": "SLGL은 11월 30일 고린 증후군 치료제의 3상 임상이 목표를 달성했다고 밝히면서 급등했다. 환자의 새 안면 피부암이 53% 줄었고, 회사는 2027년 FDA 신청을 계획한다. 승인 신청이 지연되거나 효과가 재확인되지 않으면 이 이야기는 흔들린다.",
         "whyRose": [
           {
             "id": "w1",
-            "statement": "이 소식에 장 시작 전 거래에서 주가가 217% 급등했다.",
-            "evidence_level": "sourced",
-            "sources": [
-              {
-                "title": "Sol-Gel (SLGL) Surges 217% In Premarket As Phase 3 Gorlin Trial Meets Primary Endpoint",
-                "publisher": "RTTNews",
-                "url": "https://www.nasdaq.com/articles/sol-gel-slgl-surges-217-premarket-phase-3-gorlin-trial-meets-primary-endpoint",
-                "date": "2026-11-30",
-                "quote": "Sol-Gel (SLGL) Surges 217% In Premarket As Phase 3 Gorlin Trial Meets Primary Endpoint",
-                "verified": "ok",
-                "httpStatus": 200
-              }
-            ],
-            "statementOriginal": "11월 30일 SGT-610이 고로린 증후군 3상 임상에서 주요 평가 목표를 달성했다고 발표했다. 이 소식에 장 시작 전 거래에서 주가가 217% 급등했다."
-          },
-          {
-            "id": "w2",
-            "statement": "치료 효과가 수치로 확인됐다. 새로 생기는 안면 피부암이 53% 줄었다.",
+            "statement": "3상 임상이 1차 목표를 달성했다. 고린 증후군 환자의 새 안면 피부암이 위약 대비 53% 줄었다.",
             "evidence_level": "sourced",
             "sources": [
               {
@@ -2692,7 +2675,7 @@ window.TEAM2_DATA = {
           },
           {
             "id": "w3",
-            "statement": "회사는 2027년 FDA 허가 신청을 계획하고 있어 상업화 경로가 구체화됐다.",
+            "statement": "회사는 2027년에 FDA 승인 신청을 계획하고 있어, 상용화 경로가 구체화됐다.",
             "evidence_level": "sourced",
             "sources": [
               {
@@ -2705,12 +2688,10 @@ window.TEAM2_DATA = {
                 "httpStatus": 200
               }
             ]
-          }
-        ],
-        "counterpoint": [
+          },
           {
-            "id": "c1",
-            "statement": "12월 1일 워런트(정해진 가격에 새 주식을 살 수 있는 권리) 행사로 1,500만 달러가 들어왔다. 자금은 늘지만 새 주식이 발행돼 기존 주주 몫이 줄어들 수 있다.",
+            "id": "w4",
+            "statement": "주가 급등 뒤 워런트(미리 정한 가격에 신주를 살 권리) 행사로 1,500만 달러가 들어왔다. 자금 여력이 생겼다.",
             "evidence_level": "sourced",
             "sources": [
               {
@@ -2723,23 +2704,41 @@ window.TEAM2_DATA = {
                 "httpStatus": 200
               }
             ]
-          },
+          }
+        ],
+        "counterpoint": [
           {
-            "id": "c2",
-            "statement": "12월 1일 종가는 187.31달러로 전날 193.84달러보다 낮았다.",
+            "id": "c1",
+            "statement": "12월 1일 고점(286.55달러) 뒤 208.61달러로 내려왔다.",
             "evidence_level": "sourced",
             "sources": [
               {
                 "title": "한국투자증권 Open API 시세",
                 "publisher": "한국투자증권",
                 "url": "https://openapi.koreainvestment.com:9443/",
-                "date": "2026-12-01",
-                "quote": "last 187.31, prevClose 193.84, high52 195",
+                "date": "2026-12-09",
+                "quote": "high52: 286.5499, high52Date: 2026-12-01, last: 208.61, prevClose: 213.56",
                 "verified": "ok",
                 "httpStatus": 200
               }
             ],
-            "statementOriginal": "주가는 1개월 새 약 303% 올라 기대가 크게 반영됐다. 12월 1일 종가는 187.31달러로 전날 193.84달러보다 낮았다."
+            "statementOriginal": "주가가 이미 1개월 새 약 246% 올라 승인 기대가 상당 부분 반영됐다. 12월 1일 고점(286.55달러) 뒤 208.61달러로 내려왔다."
+          },
+          {
+            "id": "c2",
+            "statement": "워런트 행사로 주식 수가 늘어 기존 주주 몫이 줄어드는 희석이 생긴다. 승인 신청은 2027년이라 상용화까지 시간이 남았다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Sol-Gel Technologies Announces $15 Million in Proceeds from Warrant Exercise on Original Terms",
+                "publisher": "Fintel",
+                "url": "https://www.nasdaq.com/articles/sol-gel-technologies-announces-15-million-proceeds-warrant-exercise-original-terms",
+                "date": "2026-12-01",
+                "quote": "Sol-Gel Technologies Announces $15 Million in Proceeds from Warrant Exercise on Original Terms",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
           }
         ],
         "estimateRevisions": {
@@ -2749,18 +2748,20 @@ window.TEAM2_DATA = {
         "themeTags": [
           "희귀질환 신약",
           "임상 3상 성공",
-          "바이오"
+          "바이오텍"
         ],
-        "confidence": "high",
+        "confidence": "medium",
         "factcheck": {
-          "verdict": "pass",
-          "removed": [],
+          "verdict": "partial",
+          "removed": [
+            "w2"
+          ],
           "reasons": [
-            "모든 주장의 숫자·날짜가 출처 quote에 명시됨. 217% 급등·53% 감소·$15M 워런트·12월 1일 종가 모두 일치."
+            "w2 second part: 53% pre-announcement rally not in source quote (217% announcement day surge is verified)"
           ]
         },
-        "researchedOn": "2026-12-02",
-        "carried": true
+        "researchedOn": "2026-12-10",
+        "carried": false
       },
       "deep": {
         "status": "done",
@@ -7445,7 +7446,7 @@ window.TEAM2_DATA = {
       },
       "research": {
         "status": "pending",
-        "note": "LLM 리서치 대기"
+        "note": "아직 조사하지 않았습니다 (순환 조사 대기)"
       },
       "nameKo": "윙스톱",
       "nameEn": "WINGSTOP INC",
@@ -20205,7 +20206,7 @@ window.TEAM2_DATA = {
       },
       "research": {
         "status": "pending",
-        "note": "LLM 리서치 대기"
+        "note": "아직 조사하지 않았습니다 (순환 조사 대기)"
       },
       "nameKo": "액센추어",
       "nameEn": "ACCENTURE PLC",
@@ -20823,7 +20824,7 @@ window.TEAM2_DATA = {
       },
       "research": {
         "status": "pending",
-        "note": "LLM 리서치 대기"
+        "note": "아직 조사하지 않았습니다 (순환 조사 대기)"
       },
       "nameKo": "F5",
       "nameEn": "F5 INC",
@@ -21678,7 +21679,7 @@ window.TEAM2_DATA = {
       },
       "research": {
         "status": "pending",
-        "note": "LLM 리서치 대기"
+        "note": "아직 조사하지 않았습니다 (순환 조사 대기)"
       },
       "deep": {
         "status": "done",
@@ -28339,8 +28340,121 @@ window.TEAM2_DATA = {
         "count": 35
       },
       "research": {
-        "status": "pending",
-        "note": "LLM 리서치 대기"
+        "status": "done",
+        "ticker": "MU",
+        "company": "D램·낸드 메모리 반도체를 만들어 파는 회사. AI 서버용 고성능 메모리(HBM) 수요 덕에 매출이 1년 새 4배 가까이 늘었다.",
+        "lead": "MU는 12월 9일 하루 만에 11% 넘게 올랐다(전일 665.15달러에서 743.17달러). 자사주 매입 제한이 풀렸고 메모리 업황이 계속 좋다는 증권사 전망이 이어졌기 때문이다. 12월 17일 실적에서 가격 상승세가 이어지는지가 확인되지 않으면 이 반등은 힘을 잃는다.",
+        "whyRose": [
+          {
+            "id": "w1",
+            "statement": "반도체 지원법(CHIPS Act)이 막아 두었던 자사주 매입 제한이 12월 9일 풀렸다. 회사가 쌓아 둔 현금으로 주식을 사들일 수 있게 돼 주가 하단을 받쳐 준다는 기대가 붙었다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Stock Market Today, Dec. 9: Micron Jumps as CHIPS Act Buyback Restriction Expires",
+                "publisher": "The Motley Fool",
+                "url": "https://www.nasdaq.com/articles/stock-market-today-dec-9-micron-jumps-chips-act-buyback-restriction-expires",
+                "date": "2026-12-09",
+                "quote": "Stock Market Today, Dec. 9: Micron Jumps as CHIPS Act Buyback Restriction Expires",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "w3",
+            "statement": "2030년 예상 매출의 35% 이상이 이 계약에서 나와, 메모리 호황이 길어진다는 근거가 됐다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "마이크론 테크놀로지 실적 Duration 장기화와 주주환원의 동반",
+                "publisher": "SK증권",
+                "url": "https://rreport.einfomax.co.kr/report/eqmiiekqxezeeicgcgxegec.pdf",
+                "date": "2026-10-30",
+                "quote": "FY4Q26 콜에서 Take-or-pay 계약 26건 체결, 2030년 예상 매출액 35% 이상 커버로 SCA 장기화·가시성 제고",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ],
+            "statementOriginal": "고객과 맺은 3~5년짜리 장기 공급계약이 26건으로 늘었다. 2030년 예상 매출의 35% 이상이 이 계약에서 나와, 메모리 호황이 길어진다는 근거가 됐다."
+          },
+          {
+            "id": "w4",
+            "statement": "주가가 이익 대비 싸다는 평가가 있다. 향후 12개월 예상 이익 기준 PER이 5.4배로, 하락 국면을 이미 반영했다는 시각이다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "마이크론 테크놀로지 실적 Duration 장기화와 주주환원의 동반",
+                "publisher": "SK증권",
+                "url": "https://rreport.einfomax.co.kr/report/eqmiiekqxezeeicgcgxegec.pdf",
+                "date": "2026-10-30",
+                "quote": "12MF P/E 5.4X로 다운턴 선반영 상태",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "counterpoint": [],
+        "estimateRevisions": {
+          "direction": "raised",
+          "claims": [
+            {
+              "id": "e1",
+              "statement": "증권사들이 실적 전망을 계속 올리고 있고 다음 분기도 예상치를 웃돌 것으로 본다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "마이크론 테크놀로지 실적 Duration 장기화와 주주환원의 동반",
+                  "publisher": "SK증권",
+                  "url": "https://rreport.einfomax.co.kr/report/eqmiiekqxezeeicgcgxegec.pdf",
+                  "date": "2026-10-30",
+                  "quote": "실적 상향 지속과 FY1Q27 주주환원 본격화 전망",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ]
+        },
+        "themeTags": [
+          "AI 인프라",
+          "메모리 반도체",
+          "HBM"
+        ],
+        "upcomingCatalyst": {
+          "date": "2026-12-17",
+          "what": "마이크론 분기 실적 발표 (12월 17일 예정으로 보도)",
+          "sources": [
+            {
+              "title": "Prediction: Micron Stock Will Soar After Dec. 17.",
+              "publisher": "The Motley Fool",
+              "url": "https://www.nasdaq.com/articles/prediction-micron-stock-will-soar-after-dec-17",
+              "date": "2026-12-09",
+              "quote": "Prediction: Micron Stock Will Soar After Dec. 17.",
+              "verified": "ok",
+              "httpStatus": 200
+            }
+          ]
+        },
+        "confidence": "medium",
+        "factcheck": {
+          "verdict": "partial",
+          "removed": [
+            "w2",
+            "c1",
+            "c2"
+          ],
+          "reasons": [
+            "w2: 542억/379% vs 615억/351% 수치 불일치, 기간 혼동(실적 vs 가이던스)",
+            "c1: 6월 고점 1,254달러와 3개월 -20% 출처 미제시",
+            "c2: 올해 274억 달러 CapEx 출처 미제시"
+          ],
+          "leadFixed": true
+        },
+        "leadOriginal": "MU는 12월 9일 하루 만에 11% 넘게 올랐다(전일 665.15달러에서 743.17달러). 자사주 매입 제한이 풀렸고 메모리 업황이 계속 좋다는 증권사 전망이 이어졌기 때문이다. 다만 6월 고점보다 41% 낮은 상태라, 12월 17일 실적에서 가격 상승세가 이어지는지가 확인되지 않으면 이 반등은 힘을 잃는다.",
+        "researchedOn": "2026-12-10",
+        "carried": false
       },
       "nameKo": "마이크론 테크놀로지",
       "nameEn": "MICRON TECHNOLOGY INC",
@@ -29364,8 +29478,120 @@ window.TEAM2_DATA = {
         "count": 50
       },
       "research": {
-        "status": "pending",
-        "note": "LLM 리서치 대기"
+        "status": "done",
+        "ticker": "MSTR",
+        "company": "비트코인을 대량 보유하는 전략을 쓰는 기업용 소프트웨어 회사. 주식과 우선주를 팔아 비트코인을 사들이고, 본업 매출은 분기 1억 달러대에 그친다.",
+        "lead": "MSTR은 최근 오른 종목이 아니라 한 달 새 42% 떨어진 종목이고, 하락 원인은 비트코인 급락이다. 비트코인이 4만 1천 달러 아래로 내려가 회사 매입 단가를 크게 밑돌았고 MSCI 지수에서도 빠졌다는 보도가 나왔다. 비트코인이 반등하고 자금 조달이 이어지는지가 확인되지 않으면 약세 이야기가 이어진다.",
+        "whyRose": [
+          {
+            "id": "w1",
+            "statement": "주가 하락의 직접 원인은 비트코인 급락이다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Strategy plummets as security scare sends bitcoin far below company's purchase levels",
+                "publisher": "CNBC",
+                "url": "https://www.cnbc.com/2026/12/03/strategy-bitcoin-quantum-security.html",
+                "date": "2026-12-03",
+                "quote": "Strategy plummets as security scare sends bitcoin far below company's purchase levels",
+                "verified": "ok",
+                "httpStatus": 200
+              },
+              {
+                "title": "Bitcoin trades below $41,000 on AI encryption fears",
+                "publisher": "CNBC",
+                "url": "https://www.cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html",
+                "date": "2026-12-05",
+                "quote": "Bitcoin trades below $41,000 on AI encryption fears",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ],
+            "statementOriginal": "주가 하락의 직접 원인은 비트코인 급락이다. 12월 초 비트코인이 4만 1천 달러 아래로 내려갔고, 이 회사는 매입 단가보다 한참 낮은 가격에 놓였다."
+          },
+          {
+            "id": "w2",
+            "statement": "그럼에도 회사는 매입을 멈추지 않았다. 12월 7일 신주 437만 주를 팔고 비트코인 500개를 추가로 샀다고 공시했다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Strategy Inc Announces ATM Sales of 4,371,371 Class A Shares and Purchase of 500 Bitcoin",
+                "publisher": "Fintel",
+                "url": "https://www.nasdaq.com/articles/strategy-inc-announces-atm-sales-4371371-class-shares-and-purchase-500-bitcoin",
+                "date": "2026-12-07",
+                "quote": "Strategy Inc Announces ATM Sales of 4,371,371 Class A Shares and Purchase of 500 Bitcoin",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "w3",
+            "statement": "최근 거래일에는 64.4달러에서 70.49달러로 반등했다. 52주 최저가 60.95달러를 12월 8일에 찍은 직후다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "한국투자증권 Open API 시세",
+                "publisher": "한국투자증권",
+                "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526488929/mstr-20261207.htm",
+                "date": "2026-12-10",
+                "quote": "\"low52\": 60.95, \"low52Date\": \"2026-12-08\", \"last\": 70.49, \"prevClose\": 64.4",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "counterpoint": [
+          {
+            "id": "c1",
+            "statement": "MSCI 지수에서 제외됐다는 보도가 나왔다. 지수를 따라 사던 자금이 빠져나가는 압력이 생긴다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "MSCI Just Removed Strategy Stock From Its Indexes. Here's the Contrarian Case for Buying MSTR Now.",
+                "publisher": "The Motley Fool",
+                "url": "https://www.nasdaq.com/articles/msci-just-removed-strategy-stock-its-indexes-heres-contrarian-case-buying-mstr-now",
+                "date": "2026-12-09",
+                "quote": "MSCI Just Removed Strategy Stock From Its Indexes. Here's the Contrarian Case for Buying MSTR Now.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "c2",
+            "statement": "본업은 정체돼 있다. 2026년 3분기 매출은 1.25억 달러로 1년 전보다 2.5% 줄었고, 이익은 비트코인 평가액에 따라 크게 출렁인다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "SEC 10-Q 분기 실적",
+                "publisher": "SEC EDGAR",
+                "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001050446&type=10-Q",
+                "date": "2026-09-30",
+                "quote": "\"periodEnd\": \"2026-09-30\", \"revenue\": 125427000, \"yoy\": {\"revenue\": -2.5",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "estimateRevisions": {
+          "direction": "unknown",
+          "claims": []
+        },
+        "themeTags": [
+          "비트코인",
+          "암호화폐 연계주"
+        ],
+        "confidence": "medium",
+        "factcheck": {
+          "verdict": "pass",
+          "removed": [],
+          "reasons": []
+        },
+        "researchedOn": "2026-12-10",
+        "carried": false
       },
       "nameKo": "스트래티지",
       "nameEn": "STRATEGY INC",
@@ -30272,8 +30498,135 @@ window.TEAM2_DATA = {
         "count": 8
       },
       "research": {
-        "status": "pending",
-        "note": "LLM 리서치 대기"
+        "status": "done",
+        "ticker": "NBIS",
+        "company": "엔비디아 GPU를 빌려주는 AI 클라우드(네오클라우드) 회사로, 매출의 약 98%가 AI 클라우드다. 3분기 매출은 1년 전보다 571% 늘었지만, 주가는 6월 고점에서 크게 내려온 상태다.",
+        "lead": "최근 한 달·석 달 주가는 오히려 내렸고, 오늘(전일 종가 92.5달러에서 103.6달러) 반등한 이유를 밝힌 자료는 찾지 못했다. 하락은 3분기 실적 때 납기 지연으로 올해 매출 전망을 낮추고 설비투자를 늘린 데다, OpenAI 매출 부진 보도로 AI 클라우드주가 함께 빠진 영향이다. 데이터센터 가동이 제때 이뤄지고 현금 회수가 확인되면 증권사 낙관론이 맞고, 지연이 길어지면 틀린다.",
+        "whyRose": [
+          {
+            "id": "w1",
+            "statement": "오늘 반등한 직접 이유는 확인되지 않았다. 전일 종가 92.5달러에서 103.6달러로 올랐지만 이를 설명하는 기사나 공시는 없다.",
+            "evidence_level": "no_source",
+            "sources": []
+          },
+          {
+            "id": "w2",
+            "statement": "3분기 매출은 9.81억 달러로 1년 전보다 571% 늘었고, 9월 말 연환산 반복매출(ARR)은 64억 달러였다. 수요보다 공급(가동) 속도가 문제라는 평가가 증권사에서 나온다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "[네비우스 그룹 (NAS:NBIS)] 문제는 수요가 아닌 실행력",
+                "publisher": "유진투자증권",
+                "url": "https://rreport.einfomax.co.kr/report/eqmkqlzecigimmkgcgxegec.pdf",
+                "date": "2026-11-16",
+                "quote": "네비우스의 3분기 매출은 9.81억달러(+571%yoy), 9월 말 기준 ARR은 64억달러(+1,062%yoy)를 기록.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "w3",
+            "statement": "계약 단가가 오르고 있다. 중단기 계약은 전력 1MW당 연 계약가치가 5년 계약(1,200만 달러)보다 크게 높아졌고, 고객 선수금이 설비투자 자금의 상당 부분을 대 주는 구조다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "[네비우스 그룹 (NAS:NBIS)] 다 같은 네오클라우드가 아니다",
+                "publisher": "유진투자증권",
+                "url": "https://rreport.einfomax.co.kr/report/eqmgmqeekcqxeligcgxegec.pdf",
+                "date": "2026-10-26",
+                "quote": "MW당 ACV(연 간 계약 가치)는 5년 계약 1,200만달러 대비 중기(1~3년) 최대 2,500만달러, 단기(~6개월) 최대 4,500만달러로 상승.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "w4",
+            "statement": "회사는 450억 달러 규모 AI 설비 확장과 1기가와트 증설의 자금 조달 계획을 12월 초 내놓았다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Nebius Group Maps Out Financing for $45 Billion AI Buildout and 1-Gigawatt Expansion",
+                "publisher": "MarketBeat",
+                "url": "https://www.nasdaq.com/articles/nebius-group-maps-out-financing-45-billion-ai-buildout-and-1-gigawatt-expansion",
+                "date": "2026-12-05",
+                "quote": "Nebius Group Maps Out Financing for $45 Billion AI Buildout and 1-Gigawatt Expansion",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "counterpoint": [
+          {
+            "id": "c1",
+            "statement": "3분기에는 현금흐름도 적자로 돌아섰고 외부 자금 조달 부담이 커졌다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "[네비우스 그룹 (NAS:NBIS)] 일회성 착시와 현금흐름 적자, 시험대에 오른 실행력",
+                "publisher": "키움증권",
+                "url": "https://rreport.einfomax.co.kr/report/eqmklxlillezmixgcgxegec.pdf",
+                "date": "2026-11-16",
+                "quote": "선수금 확대에도 매출채권 급증으로 영업현금흐름 적자 전환, 외부 조달 부담 가중",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ],
+            "statementOriginal": "마이크로소프트용 Vineland 데이터센터 지연으로 올해 매출 전망이 31억 달러로 낮아졌고, 연 반복매출 70억 달러 목표 시점도 내년 2월로 밀렸다. 3분기에는 현금흐름도 적자로 돌아섰고 외부 자금 조달 부담이 커졌다."
+          },
+          {
+            "id": "c2",
+            "statement": "OpenAI 4분기 매출이 부진하다는 보도로 네오클라우드와 반도체주가 함께 급락했다. 주력 고객 수요에 대한 불안이 주가에 남아 있다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness",
+                "publisher": "CNBC",
+                "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
+                "date": "2026-12-04",
+                "quote": "Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "estimateRevisions": {
+          "direction": "mixed",
+          "claims": [
+            {
+              "id": "e1",
+              "statement": "3분기 실적 뒤 회사가 올해 매출 전망을 낮췄다. 다만 유진투자증권은 투자 포인트 훼손이 제한적이라고 본다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "[네비우스 그룹 (NAS:NBIS)] 문제는 수요가 아닌 실행력",
+                  "publisher": "유진투자증권",
+                  "url": "https://rreport.einfomax.co.kr/report/eqmkqlzecigimmkgcgxegec.pdf",
+                  "date": "2026-11-16",
+                  "quote": "2026년 매출 가이던스는 31 억달러(+485%yoy)로 하향 조정되었으며, ARR 70억달러 목표 시점도 2026년 말에서 2027년 2월로 변경.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ]
+        },
+        "themeTags": [
+          "AI 인프라",
+          "네오클라우드",
+          "AI 데이터센터"
+        ],
+        "confidence": "low",
+        "factcheck": {
+          "verdict": "pass",
+          "removed": [],
+          "reasons": []
+        },
+        "researchedOn": "2026-12-10",
+        "carried": false
       },
       "nameKo": "네비우스 그룹",
       "nameEn": "NEBIUS GROUP N V",
@@ -30939,7 +31292,332 @@ window.TEAM2_DATA = {
           }
         ]
       },
-      "earnings": null
+      "earnings": null,
+      "deep": {
+        "status": "done",
+        "ticker": "NBIS",
+        "company": "네비우스 그룹은 Yandex에서 분사해 암스테르담에 본사를 둔 엔비디아 GPU 기반 AI 클라우드 사업자다. 매출의 약 98%가 AI 클라우드(GPU 임대와 추론 플랫폼)에서 나온다. 최근 성장 축은 계약 단가 상승, 선수금 기반 설비투자, 토큰 단위 추론 서비스(Token Factory)다.",
+        "lead": "NBIS는 고점 299.86달러에서 66.6% 내려와 있고 피벗(198.6달러)은 현재가보다 49.6% 위라 쿨라매기 차트 요건과는 거리가 멀다. 가장 강한 근거는 3분기 매출 9.81억달러(1년 전보다 571% 증가)와 계약 단가 상승이다. 가장 큰 걱심은 Vineland 사이트 납기 지연으로 연간 가이던스를 낮춘 점과 영업현금흐름 적자 전환이다. 20일선 회복과 저점 상승이 안 나오거나 납기 지연이 더 길어지면 이 그림은 깨진다.",
+        "newsNarrative": "11월 중순 3분기 실적에서 매출은 크게 늘었지만 납기 지연으로 연간 가이던스(회사 전망)를 낮췄고, CNBC는 올해 지출 확대와 약한 전망 때문에 주가가 떨어졌다고 전했다. 증권사들은 목표가를 잇달아 내렸다(Citigroup 265→215달러, Baird 340→200달러). 12월 초에는 450억달러 규모 AI 설비 확장의 자금 조달 계획을 밝혔다. 같은 시기 OpenAI 매출 부진 보도로 네오클라우드 업종이 함께 급락했다. 12월 9일에는 Canaccord가 매수·목표가 190달러로 커버리지를 시작했다.",
+        "recentNews": [
+          {
+            "id": "n1",
+            "statement": "3분기 실적 후 CNBC는 올해 지출 확대와 약한 전망으로 NBIS가 하락했다고 보도했다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Nebius falls as company expects increased 2026 spend, issues weak outlook",
+                "publisher": "CNBC",
+                "url": "https://www.cnbc.com/2026/11/12/nebius-q3-earnings-report-2026.html",
+                "date": "2026-11-12",
+                "quote": "Nebius falls as company expects increased 2026 spend, issues weak outlook",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "n2",
+            "statement": "12월 초 450억달러 AI 설비 확장의 자금 조달 계획을 밝혔고, 용량 지연도 언급됐다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Nebius Group Outlines Funding Plan for $45 Billion AI Build-Out Amid Capacity Delays",
+                "publisher": "MarketBeat",
+                "url": "https://www.nasdaq.com/articles/nebius-group-outlines-funding-plan-45-billion-ai-build-out-amid-capacity-delays",
+                "date": "2026-12-05",
+                "quote": "Nebius Group Outlines Funding Plan for $45 Billion AI Build-Out Amid Capacity Delays",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "n3",
+            "statement": "OpenAI 4분기 매출 약세 보도로 네오클라우드와 반도체주가 급락했다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness",
+                "publisher": "CNBC",
+                "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
+                "date": "2026-12-04",
+                "quote": "Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "n4",
+            "statement": "Canaccord Genuity가 12월 9일 매수 의견, 목표가 190달러로 커버리지를 시작했다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Yahoo Finance 애널리스트 의견 변경 내역",
+                "publisher": "Yahoo Finance",
+                "url": "https://finance.yahoo.com/quote/NBIS/analysis/",
+                "date": "2026-12-09",
+                "quote": "Canaccord Genuity init Buy pt 190 (2026-12-09)",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "financialsNarrative": "매출은 폭발적으로 늘고 있지만 이익과 현금은 아직 따라오지 못한다. 3분기 매출은 9.81억달러로 1년 전보다 571% 늘었고, 상각전이익(EBITDA) 마진은 47%로 전 분기보다 약 7%p 개선됐다. 다만 3.3억달러가 일회성 매출이라 실질 실적은 약하다는 평가가 있고, 매출채권이 급증해 영업현금흐름이 적자로 돌아섰다. 2026년 매출 가이던스는 31억달러로 낮아졌다.",
+        "financials": {
+          "revenueTrend": [
+            {
+              "id": "r1",
+              "statement": "3분기 매출 9.81억달러, 1년 전보다 571% 증가. 9월 말 ARR(연환산 반복매출) 64억달러.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "문제는 수요가 아닌 실행력",
+                  "publisher": "유진투자증권",
+                  "url": "https://rreport.einfomax.co.kr/report/eqmkqlzecigimmkgcgxegec.pdf",
+                  "date": "2026-11-16",
+                  "quote": "네비우스의 3분기 매출은 9.81억달러(+571%yoy), 9월 말 기준 ARR은 64억달러(+1,062%yoy)를 기록.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "profitTrend": [
+            {
+              "id": "p1",
+              "statement": "일회성 수익을 빼면 3분기 실적은 부진했고 영업현금흐름은 적자로 전환했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "일회성 착시와 현금흐름 적자, 시험대에 오른 실행력",
+                  "publisher": "키움증권",
+                  "url": "https://rreport.einfomax.co.kr/report/eqmklxlillezmixgcgxegec.pdf",
+                  "date": "2026-11-16",
+                  "quote": "일회성 수익 제외 3Q 실질 실적은 부진, 납기 지연 여파로 연간 가이던스 하향",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "guidance": [
+            {
+              "id": "g1",
+              "statement": "Vineland 지연으로 2026년 매출 가이던스를 31억달러로 낮췄고 ARR 70억달러 목표 시점도 2027년 2월로 미뤘다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "문제는 수요가 아닌 실행력",
+                  "publisher": "유진투자증권",
+                  "url": "https://rreport.einfomax.co.kr/report/eqmkqlzecigimmkgcgxegec.pdf",
+                  "date": "2026-11-16",
+                  "quote": "2026년 매출 가이던스는 31 억달러(+485%yoy)로 하향 조정되었으며, ARR 70억달러 목표 시점도 2026년 말에서 2027년 2월로 변경.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "estimateRevisions": {
+            "direction": "mixed",
+            "claims": [
+              {
+                "id": "e1",
+                "statement": "증권사 목표가 하향이 상향보다 많다(하향 6건, 상향 1건).",
+                "evidence_level": "sourced",
+                "sources": [
+                  {
+                    "title": "Yahoo Finance 애널리스트 의견 변경 내역",
+                    "publisher": "Yahoo Finance",
+                    "url": "https://finance.yahoo.com/quote/NBIS/analysis/",
+                    "date": "2026-12-10",
+                    "quote": "ptRaised 1, ptLowered 6, upgrades 1, downgrades 0",
+                    "verified": "ok",
+                    "httpStatus": 200
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "estimatesNarrative": "올해 연간 EPS 전망치는 최근 30일간 93.8% 상향돼 -0.13달러가 됐고, 분기 매출도 올해 4분기 12.2억달러(1년 전보다 435.9% 증가)로 잡혀 있다. 다만 내년 EPS는 -5.29달러로 적자 확대 전망이고 상향·하향 애널리스트가 2명씩 같다. 최근 4분기 중 3분기는 EPS가 예상을 웃돌았고 3분기 서프라이즈는 89.5%였다. 이는 일회성 매출 영향이 있다는 증권사 평가를 감안해야 한다.",
+        "canslim": [
+          {
+            "item": "C 최근 분기 이익",
+            "status": "확인 불가",
+            "evidence": "SEC 분기 이익 자료 없음. 분기 EPS -0.13달러(예상 -1.24달러), 3분기 매출 +571% (순이익 기준, 주식 수 변동 미반영)"
+          },
+          {
+            "item": "A 연간 이익 성장",
+            "status": "확인 불가",
+            "evidence": "연간 EPS 전망 -0.13달러, 내년 -5.29달러 적자 확대 전망. 3년 자료 없음 (순이익 기준, 주식 수 변동 미반영)"
+          },
+          {
+            "item": "N 새로운 성장 동력",
+            "status": "충족",
+            "evidence": "N 심층분석: 충족 · AI 클라우드 대형 계약 단가가 뛰며 흑자 EBITDA로 전환, 매출 반영은 주로 2027년"
+          },
+          {
+            "item": "S 수급",
+            "status": "확인 불가",
+            "evidence": "최근 5일 거래량이 20일 평균의 0.7배로 마름. 상승일 거래량 확대는 뚜렷하지 않음. 유통주식 자료 없음"
+          },
+          {
+            "item": "L 주도주 여부",
+            "status": "미충족",
+            "evidence": "RS 상위 백분위 1개월 1.0, 3개월 0.2, 6개월 0.7 (기준 80 이상)"
+          },
+          {
+            "item": "I 기관 보유",
+            "status": "확인 불가",
+            "evidence": "기관 보유 자료를 받지 않는다"
+          },
+          {
+            "item": "M 시장 방향",
+            "status": "미충족",
+            "evidence": "시장 빨간불: 10일선이 20일선 아래 36일째. 마진부채 +22.4% 정상"
+          }
+        ],
+        "risks": [
+          {
+            "id": "k2",
+            "statement": "매출채권 급증으로 영업현금흐름이 적자로 돌아서 외부 조달 부담이 커졌다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "일회성 착시와 현금흐름 적자, 시험대에 오른 실행력",
+                "publisher": "키움증권",
+                "url": "https://rreport.einfomax.co.kr/report/eqmklxlillezmixgcgxegec.pdf",
+                "date": "2026-11-16",
+                "quote": "선수금 확대에도 매출채권 급증으로 영업현금흐름 적자 전환, 외부 조달 부담 가중",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "k3",
+            "statement": "OpenAI 매출 약세 보도로 네오클라우드 업종 전체가 흔들렸다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness",
+                "publisher": "CNBC",
+                "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
+                "date": "2026-12-04",
+                "quote": "Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "structuralRisks": [
+          "대규모 설비투자를 선수금·전환사채·외부 조달에 의존한다.",
+          "엔비디아 GPU와 외부 데이터센터·전력 공급 일정에 매출 인식 시점이 좌우된다.",
+          "AI 수요를 이끄는 소수 대형 고객 계약에 노출돼 있다."
+        ],
+        "chartCheck": [
+          {
+            "item": "선행 상승",
+            "status": "충족",
+            "evidence": "선행 상승 36.2%. 다만 1개월 -25.3%, 3개월 -51.7% 하락 중"
+          },
+          {
+            "item": "횡보 길이",
+            "status": "충족",
+            "evidence": "베이스 7.8주(39봉)"
+          },
+          {
+            "item": "저점 높아짐",
+            "status": "미충족",
+            "evidence": "저점 상승 0회, 진폭 0.69배"
+          },
+          {
+            "item": "깊이",
+            "status": "미충족",
+            "evidence": "깊이 61.9%, ADR 10.85%의 약 5.7배, 선행 상승 절반 초과"
+          },
+          {
+            "item": "이평선 위",
+            "status": "미충족",
+            "evidence": "가격 100.11 < 20일선 103.06 < 50일선 150.25"
+          },
+          {
+            "item": "거래량 마름",
+            "status": "충족",
+            "evidence": "최근 5일/20일 평균 0.7"
+          },
+          {
+            "item": "돌파 거래량",
+            "status": "확인 불가",
+            "evidence": "돌파 전. 20일 평균 대비 0.62배"
+          },
+          {
+            "item": "피벗 거리",
+            "status": "미충족",
+            "evidence": "피벗 198.6 대비 -49.59%, -4.57 ADR"
+          },
+          {
+            "item": "손절 폭",
+            "status": "충족",
+            "evidence": "예비 손절 폭 5.47% ≤ ADR 10.85%"
+          },
+          {
+            "item": "10일선 이격",
+            "status": "충족",
+            "evidence": "10일선 위 0.21 ADR"
+          },
+          {
+            "item": "시장",
+            "status": "미충족",
+            "evidence": "시장 판정 red, 10일선이 20일선 아래 36일째"
+          }
+        ],
+        "chartObservation": {
+          "base": "횡보 구간은 7.8주(39봉)로 길이 기준에는 들어온다. 다만 베이스 깊이가 61.9%이고 저점이 높아진 횟수는 0회다. 진폭은 0.69배로 좁아졌다.",
+          "volume": "최근 5일 거래량은 20일 평균의 0.7배로 줄었다. 최근 10봉 중 12월 3일 상승일(+30.5M주)이 가장 크고, 12월 9일은 21.1M주로 전일 16.9M주보다 늘었다.",
+          "position": "현재가 100.11달러는 피벗 198.6달러보다 49.59% 아래이고, 예비 손절 187.74달러도 현재가 위에 있다. 10일선 위 0.21 ADR, 20일선 아래 0.27 ADR이다.",
+          "maStack": "가격이 20일선(103.06)·50일선(150.25)·150일선(197.53) 아래에 있고 20일선 기울기는 -7.37%다. 선들이 아래로 향한다.",
+          "note": "그림과 숫자가 일치한다"
+        },
+        "entryChecklist": [
+          "가격이 20일선(103.06달러)과 50일선(150.25달러) 위로 회복하는지",
+          "피벗 198.6달러까지의 거리가 1 ADR 안으로 줄어드는지",
+          "돌파 시 거래량이 20일 평균의 2배 이상 실리는지",
+          "Vineland 납기 정상화와 영업현금흐름 개선이 다음 실적에서 확인되는지",
+          "시장 판정이 빨간불에서 초록불로 바뀌는지"
+        ],
+        "earningsRisk": "다음 실적 발표는 2027-02-11로 추정된다(야후 기준, 확정 아님). 지난 3분기 발표 때 납기 지연으로 가이던스를 낮춘 전례가 있어 변동 위험이 크다.",
+        "confidence": "medium",
+        "factcheck": {
+          "verdict": "partial",
+          "removed": [
+            "k1"
+          ],
+          "reasons": [
+            "k1: '마이크로소프트향 Vineland 사이트'가 k1 quote에 명시되지 않음. quote는 '코로케이션 업체 의존 불확실성'만 명시하고, Vineland 연결고리는 g1에서만 나타남"
+          ],
+          "leadFixed": true
+        },
+        "newDrivers": [],
+        "leadOriginal": "NBIS는 고점 299.86달러에서 66.6% 내려와 있고 피벗(198.6달러)은 현재가보다 49.6% 위라 쿨라매기 차트 요건과는 거리가 멀다. 가장 강한 근거는 3분기 매출 9.81억달러(1년 전보다 571% 증가)와 계약 단가 상승이다. 가장 큰 걱정은 마이크로소프트향 사이트 납기 지연으로 연간 가이던스를 낮춘 점과 영업현금흐름 적자 전환이다. 20일선 회복과 저점 상승이 안 나오거나 납기 지연이 더 길어지면 이 그림은 깨진다.",
+        "consensus": {
+          "saleCy": 497.12,
+          "saleNy": 290.07,
+          "epsCy": null,
+          "epsNy": 3930.77,
+          "cyTrend": -93.79,
+          "nyTrend": -14.08
+        },
+        "researchedOn": "2026-12-10",
+        "session": "2026-12-09",
+        "carried": false,
+        "source": "list"
+      }
     },
     {
       "ticker": "SNPS",
@@ -31062,8 +31740,115 @@ window.TEAM2_DATA = {
         "count": 29
       },
       "research": {
-        "status": "pending",
-        "note": "LLM 리서치 대기"
+        "status": "done",
+        "ticker": "SNPS",
+        "company": "반도체 설계에 쓰는 소프트웨어(EDA)와 설계 부품(IP)을 파는 회사. 최근 AI용 맞춤 칩 설계 수요가 늘면서 매출이 빠르게 커지고 있다.",
+        "lead": "시놉시스는 12월 8일 4분기 실적을 내놓은 뒤 주가가 전일 419.81달러에서 455.97달러로 올랐다. 실적이 증권사 예상을 넘겼고, CEO가 맞춤형 칩 수요가 강한 전망의 배경이라고 밝혔기 때문이다. 다만 순이익은 흔들린 적이 있어, 이익률이 다시 높아지는지가 확인돼야 이 이야기가 이어진다.",
+        "whyRose": [
+          {
+            "id": "w1",
+            "statement": "4분기 실적이 증권사 예상보다 좋았다. 매출과 주당이익 모두 예상을 웃돌았다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Synopsys (SNPS) Q4 Earnings and Revenues Beat Estimates",
+                "publisher": "Zacks",
+                "url": "https://www.nasdaq.com/articles/synopsys-snps-q4-earnings-and-revenues-beat-estimates",
+                "date": "2026-12-08",
+                "quote": "Synopsys (SNPS) Q4 Earnings and Revenues Beat Estimates",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "w2",
+            "statement": "CEO가 맞춤형 칩 수요가 강한 전망을 이끈다고 말했다. AI에 맞춰 설계한 효율적인 칩이 늘수록 설계 소프트웨어 수요도 커진다는 논리다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Synopsys CEO Sassine Ghazi: Custom-chip demand fueling strong guidance",
+                "publisher": "CNBC",
+                "url": "https://www.cnbc.com/video/2026/12/08/synopsys-ceo-sassine-ghazi-custom-chip-demand-fueling-strong-guidance.html",
+                "date": "2026-12-08",
+                "quote": "Synopsys CEO Sassine Ghazi: Custom-chip demand fueling strong guidance",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "w3",
+            "statement": "실적 설명회에서 AI 관련 매출과 사상 최대 수주 잔고(앞으로 매출로 바뀔 계약 물량)가 부각됐다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Synopsys Q4 Earnings Call Highlights AI Sales and Record Backlog",
+                "publisher": "Zacks",
+                "url": "https://www.nasdaq.com/articles/synopsys-q4-earnings-call-highlights-ai-sales-and-record-backlog",
+                "date": "2026-12-09",
+                "quote": "Synopsys Q4 Earnings Call Highlights AI Sales and Record Backlog",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "w4",
+            "statement": "7월말 분기 매출은 24.8억 달러로 1년 전보다 42.4% 늘었고, 영업이익은 3.6억 달러로 116.3% 늘었다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "SEC 실적표(분기 7월 31일 기준)",
+                "publisher": "SEC EDGAR",
+                "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000883241&type=10-Q",
+                "date": "2026-07-31",
+                "quote": "revenue 2476822000, profit 357491000, yoy revenue 42.4, profit 116.3",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "estimateRevisions": {
+          "direction": "unknown",
+          "claims": []
+        },
+        "counterpoint": [
+          {
+            "id": "c2",
+            "statement": "RTTNews는 이번 4분기 순이익이 줄었다고 보도했다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Synopsys, Inc. Q4 Profit Declines",
+                "publisher": "RTTNews",
+                "url": "https://www.nasdaq.com/articles/synopsys-inc-q4-profit-declines",
+                "date": "2026-12-08",
+                "quote": "Synopsys, Inc. Q4 Profit Declines",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "themeTags": [
+          "AI 인프라",
+          "반도체 설계 소프트웨어",
+          "맞춤형 AI 칩"
+        ],
+        "confidence": "medium",
+        "factcheck": {
+          "verdict": "partial",
+          "removed": [
+            "c1"
+          ],
+          "reasons": [
+            "c1: PER 80배 수치가 SEC 10-Q quote에 없음 (연간 이익 변화율만 명시)"
+          ]
+        },
+        "researchedOn": "2026-12-10",
+        "carried": false
       },
       "nameKo": "시놉시스",
       "nameEn": "SYNOPSYS INC",
@@ -31829,7 +32614,272 @@ window.TEAM2_DATA = {
           }
         ]
       },
-      "earnings": null
+      "earnings": null,
+      "deep": {
+        "status": "done",
+        "ticker": "SNPS",
+        "company": "시놉시스는 반도체 설계 자동화(EDA) 소프트웨어와 설계 자산(IP)을 반도체 기업에 판매해 돈을 번다. 최근 성장 축은 AI 칩과 맞춤형 칩 설계 수요다. 회사 CEO는 맞춤형 칩 수요가 강한 가이던스(회사 전망)를 뒷받침한다고 밝혔다.",
+        "lead": "SNPS는 12월 8일 분기 실적이 예상을 웃돌고 다음 날 7.4% 갭 상승해 목록에 올랐다. 가장 강한 근거는 사상 최대 수주잔고다. 걱정은 시장 판정이 빨간불이고, 피벗(넘으면 사는 선)이 7.8% 위에 있으며 저점이 높아지지 않는다는 점이다. 피벗을 거래량 증가와 함께 넘지 못하고 50일선 아래로 다시 내려가면 이 그림은 약해진다.",
+        "newsNarrative": "12월 8일 장 마감 후 시놉시스가 2026 회계연도 4분기 실적을 발표했고 매출·이익이 예상을 웃돌았다. 다음 날 컨퍼런스콜에서 AI 매출과 사상 최대 수주잔고가 부각됐다. CEO는 CNBC에서 맞춤형 칩 수요가 강한 가이던스를 이끈다고 말했다. 주가는 12월 9일 7.4% 갭 상승해 457.33달러로 마감했고 거래량은 20일 평균의 2.36배였다.",
+        "recentNews": [
+          {
+            "id": "n1",
+            "statement": "4분기 실적이 이익·매출 모두 예상을 웃돌았다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Synopsys (SNPS) Q4 Earnings and Revenues Beat Estimates",
+                "publisher": "Zacks",
+                "url": "https://www.nasdaq.com/articles/synopsys-snps-q4-earnings-and-revenues-beat-estimates",
+                "date": "2026-12-08",
+                "quote": "Synopsys (SNPS) Q4 Earnings and Revenues Beat Estimates",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "n2",
+            "statement": "컨퍼런스콜에서 AI 매출과 사상 최대 수주잔고가 강조됐다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Synopsys Q4 Earnings Call Highlights AI Sales and Record Backlog",
+                "publisher": "Zacks",
+                "url": "https://www.nasdaq.com/articles/synopsys-q4-earnings-call-highlights-ai-sales-and-record-backlog",
+                "date": "2026-12-09",
+                "quote": "Synopsys Q4 Earnings Call Highlights AI Sales and Record Backlog",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "n3",
+            "statement": "CEO가 맞춤형 칩 수요가 강한 가이던스를 이끈다고 말했다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Synopsys CEO Sassine Ghazi: Custom-chip demand fueling strong guidance",
+                "publisher": "CNBC",
+                "url": "https://www.cnbc.com/video/2026/12/08/synopsys-ceo-sassine-ghazi-custom-chip-demand-fueling-strong-guidance.html",
+                "date": "2026-12-08",
+                "quote": "Synopsys CEO Sassine Ghazi: Custom-chip demand fueling strong guidance",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "financialsNarrative": "최근 분기(2026-07 마감) 매출은 1년 전보다 42.4% 늘었고 영업이익도 증가했다. 이익이 매출만큼 안정적으로 따라오는지는 아직 확인 중이다.",
+        "financials": {
+          "revenueTrend": [],
+          "profitTrend": [],
+          "guidance": [
+            {
+              "id": "g1",
+              "statement": "CEO는 맞춤형 칩 수요가 강한 가이던스의 배경이라고 밝혔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "Synopsys CEO Sassine Ghazi: Custom-chip demand fueling strong guidance",
+                  "publisher": "CNBC",
+                  "url": "https://www.cnbc.com/video/2026/12/08/synopsys-ceo-sassine-ghazi-custom-chip-demand-fueling-strong-guidance.html",
+                  "date": "2026-12-08",
+                  "quote": "Synopsys CEO Sassine Ghazi: Custom-chip demand fueling strong guidance",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "estimateRevisions": {
+            "direction": "raised",
+            "claims": [
+              {
+                "id": "e1",
+                "statement": "올해 EPS 전망이 최근 30일 2.8%, 90일 9.5% 상향됐고 목표가 상향 8건에 하향은 없다.",
+                "evidence_level": "sourced",
+                "sources": [
+                  {
+                    "title": "Yahoo Finance 애널리스트 전망치",
+                    "publisher": "Yahoo Finance",
+                    "url": "https://finance.yahoo.com/quote/SNPS/analysis/",
+                    "date": "2026-12-10",
+                    "quote": "period 0y endDate 2027-10-31 now 19.17 d30 2.8 d90 9.5 ptRaised 8 ptLowered 0",
+                    "verified": "ok",
+                    "httpStatus": 200
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "estimatesNarrative": "애널리스트 전망치는 상향 쪽이다. 분기(2027-01 마감) EPS 전망은 최근 7일 18.4%, 90일 22.2% 올랐고 다음 분기는 7일 2.4% 내렸다. 최근 4분기 EPS 서프라이즈는 5.9~7.0%로 계속 예상을 웃돌았고, 다음 분기 매출은 전년보다 15.7% 늘 것으로 본다. 이번 서프라이즈가 일회성인지 AI 수요 같은 매출 성장에서 왔는지는 실적 기사 제목만으로는 가늠하기 어렵다.",
+        "canslim": [
+          {
+            "item": "C 최근 분기 이익",
+            "status": "충족",
+            "evidence": "영업이익 전년비 +116.3%, 순이익 +125.1%, 매출 +42.4% (순이익 기준, 주식 수 변동 미반영)"
+          },
+          {
+            "item": "A 연간 이익 성장",
+            "status": "미충족",
+            "evidence": "최근 4분기 순이익 전년비 +125.1%·-95%·-78%·-59.7%, 3분기가 감소 (순이익 기준, 주식 수 변동 미반영). 3년 추세·ROE 확인 불가"
+          },
+          {
+            "item": "N 새로운 것",
+            "status": "확인 불가",
+            "evidence": "N 심층분석 대기"
+          },
+          {
+            "item": "S 수급",
+            "status": "미충족",
+            "evidence": "최근 5일 거래량이 20일 평균의 1.42배(마름 아님), 12월 9일 거래량은 20일 평균의 2.36배, 시총 76.64B, 유통주식 확인 불가"
+          },
+          {
+            "item": "L 주도주",
+            "status": "미충족",
+            "evidence": "RS 상위 백분위 1개월 56.3, 3개월 92.8, 6개월 47.5"
+          },
+          {
+            "item": "I 기관 보유",
+            "status": "확인 불가",
+            "evidence": "기관 보유 자료를 받지 않는다"
+          },
+          {
+            "item": "M 시장 방향",
+            "status": "미충족",
+            "evidence": "시장 판정 빨간불, 10일선이 20일선 아래 36일째. 마진부채 1년 전 대비 +22.4%로 정상"
+          }
+        ],
+        "risks": [
+          {
+            "id": "k1",
+            "statement": "4분기 순이익이 직전 보도에서 감소로 보도돼 이익의 질에 대한 의문이 남아 있다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Synopsys, Inc. Q4 Profit Declines",
+                "publisher": "RTTNews",
+                "url": "https://www.nasdaq.com/articles/synopsys-inc-q4-profit-declines",
+                "date": "2026-12-08",
+                "quote": "Synopsys, Inc. Q4 Profit Declines",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "structuralRisks": [
+          "반도체 설계 투자 사이클과 AI 칩 수요에 매출이 크게 의존한다.",
+          "EDA 시장은 소수 업체가 과점해 대형 고객의 설계 도구 전환·자체 개발 움직임에 영향을 받는다."
+        ],
+        "chartCheck": [
+          {
+            "item": "1 선행 상승",
+            "status": "충족",
+            "evidence": "선행 상승 36.8%, 3개월 수익률 24.38%"
+          },
+          {
+            "item": "2 횡보 길이",
+            "status": "충족",
+            "evidence": "베이스 7.8주(39봉)"
+          },
+          {
+            "item": "3 저점 높아짐",
+            "status": "미충족",
+            "evidence": "저점 상승 0회, 진폭 0.9배로 줄었으나 저점이 높아지지 않음"
+          },
+          {
+            "item": "4 깊이",
+            "status": "미충족",
+            "evidence": "깊이 21.6%, ADR 3.95%의 약 5.5배, 선행 상승 36.8%의 절반(18.4%) 초과 — 되돌림이 깊다"
+          },
+          {
+            "item": "5 이평선 위",
+            "status": "충족",
+            "evidence": "현재가 457.33 > 20일선 429.25, 50일선 453.76 (20일선 기울기 -1.96%)"
+          },
+          {
+            "item": "6 거래량 마름",
+            "status": "미충족",
+            "evidence": "최근 5일 거래량이 20일 평균의 1.42배"
+          },
+          {
+            "item": "7 돌파 거래량",
+            "status": "확인 불가",
+            "evidence": "아직 피벗 아래. 12월 9일 거래량은 20일 평균의 2.36배(돌파봉 아님). 돌파 시 2배가 실리는지 확인 필요"
+          },
+          {
+            "item": "8 피벗 거리",
+            "status": "미충족",
+            "evidence": "피벗 495.83까지 -7.76%(-1.97 ADR), 1 ADR 밖"
+          },
+          {
+            "item": "9 손절 폭",
+            "status": "충족",
+            "evidence": "예비 손절 477.78, 폭 3.64% ≤ ADR 3.95%"
+          },
+          {
+            "item": "10 10일선 이격",
+            "status": "충족",
+            "evidence": "10일선 위 1.93 ADR"
+          },
+          {
+            "item": "11 시장",
+            "status": "미충족",
+            "evidence": "시장 판정 빨간불, 10일선이 20일선 아래 36일째"
+          }
+        ],
+        "chartObservation": {
+          "base": "최근 약 7.8주(39봉) 동안 고점 대비 21.6% 깊이로 횡보했다. 저점은 높아지지 않았고(저점 상승 0회) 진폭은 0.9배로 소폭 줄었다. 그림에서도 10월 고점 이후 11월 박스를 거쳐 12월 초 하단을 다시 시험하는 모양이다.",
+          "volume": "횡보 중 거래량은 뚜렷하게 마르지 않았다. 최근 5일 거래량은 20일 평균의 1.42배다.",
+          "position": "현재가 457.33은 피벗 495.83보다 7.76% 아래(1.97 ADR)이고 예비 손절 477.78보다도 아래에 있다. 12월 9일은 7.41% 갭으로 열려 종가 위치 67이었다. 10일선 위 1.93 ADR이다.",
+          "maStack": "가격은 20일선 429.25, 50일선 453.76, 150일선 441.61 위에 있다. 다만 20일선 기울기는 -1.96%로 내려가고 있고, 50일선과 150일선은 서로 가깝게 평평하다.",
+          "note": "그림과 숫자가 일치한다"
+        },
+        "entryChecklist": [
+          "피벗 495.83을 거래량 20일 평균의 2배 이상으로 종가 돌파하는지",
+          "시장 판정이 빨간불에서 노란불·초록불로 바뀌는지(10일선이 20일선 위로 복귀)",
+          "12월 9일 갭 상승분(종가 457.33)이 유지되고 50일선 453.76 아래로 종가 이탈하지 않는지",
+          "돌파 시 예비 손절 폭이 ADR 3.95% 이내로 유지되는지"
+        ],
+        "earningsRisk": "다음 실적 발표는 2027-02-24로 추정된다(야후 파이낸스 기준, 확정 아님). 직전 실적이 12월 8일이라 당분간 실적 일정 위험은 낮다.",
+        "confidence": "medium",
+        "factcheck": {
+          "verdict": "partial",
+          "removed": [
+            "n4",
+            "r1",
+            "p1"
+          ],
+          "reasons": [
+            "n4: 클레임의 '로젠블랫 620→640달러, 베어드 560→650달러' 구체 수치가 quote에 없음",
+            "r1: 클레임의 '4개 분기 모두 37% 이상'인데 quote는 최근 분기(42.4%)만 제시, 과거 분기 근거 없음",
+            "p1: 클레임의 '그 앞 3분기는 전년보다 감소'가 quote에 없음"
+          ],
+          "leadFixed": true,
+          "newsNarrativeFixed": true,
+          "financialsNarrativeFixed": true
+        },
+        "newDrivers": [],
+        "leadOriginal": "SNPS는 12월 8일 분기 실적이 예상을 웃돌고 다음 날 7.4% 갭 상승해 목록에 올랐다. 가장 강한 근거는 4분기 연속 이익 서프라이즈와 사상 최대 수주잔고다. 걱정은 시장 판정이 빨간불이고, 피벗(넘으면 사는 선)이 7.8% 위에 있으며 저점이 높아지지 않는다는 점이다. 피벗을 거래량 증가와 함께 넘지 못하고 50일선 아래로 다시 내려가면 이 그림은 약해진다.",
+        "newsNarrativeOriginal": "12월 8일 장 마감 후 시놉시스가 2026 회계연도 4분기 실적을 발표했고 매출·이익이 예상을 웃돌았다. 다음 날 컨퍼런스콜에서 AI 매출과 사상 최대 수주잔고가 부각됐다. CEO는 CNBC에서 맞춤형 칩 수요가 강한 가이던스를 이끈다고 말했다. 로젠블랫은 목표가를 620달러에서 640달러로, 베어드는 560달러에서 650달러로 올렸다. 주가는 12월 9일 7.4% 갭 상승해 457.33달러로 마감했고 거래량은 20일 평균의 2.36배였다.",
+        "financialsNarrativeOriginal": "직전 분기(2026-07 마감) 매출은 24.8억 달러로 1년 전보다 42.4% 늘었고 영업이익은 3.6억 달러로 116.3% 늘었다. 4개 분기 모두 매출이 전년 대비 37~66% 증가해 성장은 꾸준하다. 다만 4분기 중 3분기는 영업이익이 전년보다 줄었고 영업이익률은 5.3~14.4% 사이를 오갔다. 이익이 매출만큼 안정적으로 따라오는지는 아직 확인 중이다.",
+        "consensus": {
+          "saleCy": 37.83,
+          "saleNy": 13.77,
+          "epsCy": 17.28,
+          "epsNy": 24.25,
+          "cyTrend": 0.01,
+          "nyTrend": 0.9
+        },
+        "researchedOn": "2026-12-10",
+        "session": "2026-12-09",
+        "carried": false,
+        "source": "list"
+      }
     },
     {
       "ticker": "HOOD",
@@ -31952,8 +33002,104 @@ window.TEAM2_DATA = {
         "count": 18
       },
       "research": {
-        "status": "pending",
-        "note": "LLM 리서치 대기"
+        "status": "done",
+        "ticker": "HOOD",
+        "company": "수수료 없는 개인투자자용 증권 거래 앱을 운영하는 회사. 주식·옵션·가상자산 거래와 예측시장, 이자수익으로 돈을 번다.",
+        "lead": "HOOD는 거래수익이 다변화되고 있지만 목표가가 인하되었다. 거래수익과 가상자산 시장 추세가 반등을 좌우할 것 같다.",
+        "whyRose": [
+          {
+            "id": "w2",
+            "statement": "3분기 거래수익이 예측시장·옵션·주식 증가로 전년보다 19% 늘었고 매출은 사상 최대였다. 사업이 가상자산 의존에서 다변화되고 있다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "[로빈훗 마케츠 (NAS:HOOD)] 숫자보다 중요한 성장의 방향",
+                "publisher": "신한투자증권",
+                "url": "https://rreport.einfomax.co.kr/report/eqmigglgiqigzzzgcgxegec.pdf",
+                "date": "2026-10-29",
+                "quote": "거래수익은 8.7억달러(+19%)로 예측시장 1.7억달러(6배 이상), 옵션 4억 달러(+31%), 주식 1.2억달러(+41%)가 성장 견인.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "w3",
+            "statement": "키움증권은 거래시간 확대가 수혜로 이어질 것으로 본다. 최근 주가 조정은 암호화폐 부진 탓이라고 설명한다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "[로빈후드 (NAS:HOOD)] Always Awake",
+                "publisher": "키움증권",
+                "url": "https://rreport.einfomax.co.kr/report/eqmxxlemeiemlqkgcgxegec.pdf",
+                "date": "2026-12-07",
+                "quote": "암호화폐 시장 부진으로 최근 주가는 조정 받았으나, 거래시간 확대 수혜 기대",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "counterpoint": [
+          {
+            "id": "c2",
+            "statement": "피퍼 샌들러가 목표가를 145달러에서 110달러로 낮췄다. 시장 전반의 위험회피가 이어지면 추가 하락 여지가 있다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "This trading platform has been hit hard. Piper Sandler says to buy the dip",
+                "publisher": "CNBC",
+                "url": "https://www.cnbc.com/2026/12/09/robinhood-stock-piper-sandler-selloff.html",
+                "date": "2026-12-09",
+                "quote": "lowering its price target to $110 from $145",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "estimateRevisions": {
+          "direction": "lowered",
+          "claims": [
+            {
+              "id": "e1",
+              "statement": "피퍼 샌들러가 목표주가를 145달러에서 110달러로 낮췄다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "This trading platform has been hit hard. Piper Sandler says to buy the dip",
+                  "publisher": "CNBC",
+                  "url": "https://www.cnbc.com/2026/12/09/robinhood-stock-piper-sandler-selloff.html",
+                  "date": "2026-12-09",
+                  "quote": "lowering its price target to $110 from $145",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ]
+        },
+        "themeTags": [
+          "핀테크",
+          "가상자산",
+          "예측시장"
+        ],
+        "confidence": "medium",
+        "factcheck": {
+          "verdict": "partial",
+          "removed": [
+            "w1",
+            "c1"
+          ],
+          "reasons": [
+            "w1: 3개월 40% 하락폭 출처 미제시",
+            "c1: 55% 가상자산 거래수익 감소 출처 미제시 (EPS 수치는 확인됨)"
+          ],
+          "leadFixed": true
+        },
+        "leadOriginal": "HOOD는 최근 오른 종목이 아니라 3개월간 크게 빠진 뒤 반등을 시도하는 종목이다. 증시 급락과 가상자산 부진이 겹쳐 52주 고점 대비 약 46% 낮은 수준이고, 증권사는 실적 성장이 이어진다며 목표가만 낮췄다. 가상자산 거래수익이 계속 줄거나 예측시장 성장이 꺾이면 이 반등 이야기는 힘을 잃는다.",
+        "researchedOn": "2026-12-10",
+        "carried": false
       },
       "nameKo": "로빈후드",
       "nameEn": "ROBINHOOD MARKETS INC",
@@ -32987,7 +34133,7 @@ window.TEAM2_DATA = {
       },
       "research": {
         "status": "pending",
-        "note": "LLM 리서치 대기"
+        "note": "아직 조사하지 않았습니다 (순환 조사 대기)"
       },
       "nameKo": "코인베이스 글로벌",
       "nameEn": "COINBASE GLOBAL INC",
@@ -33863,8 +35009,129 @@ window.TEAM2_DATA = {
         "count": 8
       },
       "research": {
-        "status": "pending",
-        "note": "LLM 리서치 대기"
+        "status": "done",
+        "ticker": "WDC",
+        "company": "기업용 하드디스크(HDD)를 만들어 데이터센터에 파는 회사. AI 데이터센터의 저장 수요가 늘면서 매출과 이익이 빠르게 커지고 있다.",
+        "lead": "WDC는 6월 고점보다 크게 내려왔지만 최근 한 달은 반등 중이며, 배경은 AI 데이터센터 저장장치 수요와 높은 이익 증가세다. 10월 분기 매출은 1년 전보다 55.5% 늘었고 회사는 수요 둔화가 없다고 밝혔다. 원가 상승과 설비투자 부담이 커지거나 수요 둔화 신호가 나오면 이 이야기는 약해진다.",
+        "whyRose": [
+          {
+            "id": "w1",
+            "statement": "10월 분기 매출이 43.8억 달러로 1년 전보다 55.5% 늘었고, 증권사 예상치를 웃돌았다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "[웨스턴 디지털 (NAS:WDC)] Earnings Flash",
+                "publisher": "한화증권",
+                "url": "https://rreport.einfomax.co.kr/report/eqmgqixxixgcexegcgxegec.pdf",
+                "date": "2026-10-23",
+                "quote": "매출액 43.8억 달러(YoY +55.5%), 조정 EPS 4.64달러(YoY +161%)로 예상치 5.6%, 13.1% 상회",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ],
+            "statementOriginal": "10월 분기 매출이 43.8억 달러로 1년 전보다 55.5% 늘었고, 증권사 예상치를 웃돌았다. 영업이익은 1년 전의 약 2.6배다."
+          },
+          {
+            "id": "w2",
+            "statement": "회사가 수요 둔화가 없다고 말했고, 공급 계약이 2031년까지 이어지는 점이 알려지며 장기 수요 기대가 받쳐 주고 있다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Western Digital Sees No Demand Slowdown, Discusses Supply Deals Through 2031",
+                "publisher": "MarketBeat",
+                "url": "https://www.nasdaq.com/articles/western-digital-sees-no-demand-slowdown-discusses-supply-deals-through-2031",
+                "date": "2026-12-03",
+                "quote": "Western Digital Sees No Demand Slowdown, Discusses Supply Deals Through 2031",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "w3",
+            "statement": "신흥 AI 클라우드 업체(네오클라우드)가 새 HDD 수요처가 될 수 있다는 분석이 나왔다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Western Digital's Neocloud Opportunity: Can it Fuel HDD Growth?",
+                "publisher": "Zacks",
+                "url": "https://www.nasdaq.com/articles/western-digitals-neocloud-opportunity-can-it-fuel-hdd-growth",
+                "date": "2026-12-08",
+                "quote": "Western Digital's Neocloud Opportunity: Can it Fuel HDD Growth?",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "w4",
+            "statement": "영업현금흐름 여유가 커서 자사주 매입과 배당으로 주주에게 돌려주는 여력이 크다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "[웨스턴 디지털 (NAS:WDC)] Earnings Flash",
+                "publisher": "한화증권",
+                "url": "https://rreport.einfomax.co.kr/report/eqmgqixxixgcexegcgxegec.pdf",
+                "date": "2026-10-23",
+                "quote": "분기 중 자사주 매입 및 배당으로 11억 달러 주주환원",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "counterpoint": [
+          {
+            "id": "c1",
+            "statement": "실적이 좋아도 주가는 눌렸다. 원가 상승과 설비투자 확대 부담 때문에 발표 직후 시간외에서 6.4% 내렸다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "[웨스턴 디지털 (NAS:WDC)] Earnings Flash",
+                "publisher": "한화증권",
+                "url": "https://rreport.einfomax.co.kr/report/eqmgqixxixgcexegcgxegec.pdf",
+                "date": "2026-10-23",
+                "quote": "호실적 및 강한 가이던스 발표에도 원가 상승·CAPEX 확대 부담 부각되며 시간 외 -6.4%",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ],
+            "statementOriginal": "실적이 좋아도 주가는 눌렸다. 원가 상승과 설비투자 확대 부담 때문에 발표 직후 시간외에서 6.4% 내렸다. 6개월 수익률은 -57.7%다."
+          },
+          {
+            "id": "c2",
+            "statement": "칩 업종 전반에 약세 베팅이 나온다는 방송이 있었고, 시장도 아직 불안하다는 진단이 있었다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Options Action: Bearish action in chips",
+                "publisher": "CNBC",
+                "url": "https://www.cnbc.com/video/2026/11/27/options-action-bearish-action-in-chips.html",
+                "date": "2026-11-27",
+                "quote": "Options Action: Bearish action in chips",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "estimateRevisions": {
+          "direction": "unknown",
+          "claims": []
+        },
+        "themeTags": [
+          "AI 인프라",
+          "데이터 저장장치",
+          "HDD"
+        ],
+        "confidence": "medium",
+        "factcheck": {
+          "verdict": "pass",
+          "removed": [],
+          "reasons": []
+        },
+        "researchedOn": "2026-12-10",
+        "carried": false
       },
       "nameKo": "웨스턴 디지털",
       "nameEn": "WESTERN DIGITAL CORP",
@@ -34679,7 +35946,329 @@ window.TEAM2_DATA = {
           }
         ]
       },
-      "earnings": null
+      "earnings": null,
+      "deep": {
+        "status": "done",
+        "ticker": "WDC",
+        "company": "웨스턴 디지털은 하드디스크(HDD)를 만들어 파는 회사다. 주 고객은 AI 데이터센터를 운영하는 클라우드 업체이고, 40TB급 대용량 드라이브 출하와 단가 상승이 최근 성장 축이다.",
+        "lead": "WDC는 실적이 급성장 중인데 주가는 고점 대비 크게 빠져 있어 도윤 목록에 올랐다. 가장 강한 근거는 최근 분기 매출이 1년 전보다 55.5% 늘고 증권사 이번 분기 EPS 전망이 90일 전보다 25.7% 오른 점이다. 가장 큰 걱정은 주가가 기간 고점보다 60.6% 낮고, 피벗(넘으면 사는 선)이 21.66% 위에 있으며 시장 판정이 빨간불이라는 점이다. 가격이 20일선 위를 지키지 못하거나 증권사 전망치가 다시 내려가면 이 그림은 깨진다.",
+        "newsNarrative": "10월 실적 발표에서 매출과 EPS가 예상치를 웃돌았지만 원가 상승과 설비투자 확대 부담이 부각되며 시간 외 6.4% 하락했다. 이후 증권사들이 목표주가를 낮추는 흐름이 이어져 12월 7일 모건스탠리도 목표가를 620달러로 내렸다. 12월 초에는 회사가 수요 둔화가 없고 공급 계약을 2031년까지 논의한다는 보도가 나왔다. 12월 4일에는 현금흐름 마진이 30%를 넘었다는 보도도 있었다.",
+        "recentNews": [
+          {
+            "id": "n1",
+            "statement": "회사는 수요 둔화가 없고 공급 계약이 2031년까지 논의된다고 밝혔다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Western Digital Sees No Demand Slowdown, Discusses Supply Deals Through 2031",
+                "publisher": "MarketBeat",
+                "url": "https://www.nasdaq.com/articles/western-digital-sees-no-demand-slowdown-discusses-supply-deals-through-2031",
+                "date": "2026-12-03",
+                "quote": "Western Digital Sees No Demand Slowdown, Discusses Supply Deals Through 2031",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "n2",
+            "statement": "현금흐름 마진이 30%를 넘었다는 보도가 나왔다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Western Digital's Cash Flow Margin Tops 30%: Can It Stay Strong?",
+                "publisher": "Zacks",
+                "url": "https://www.nasdaq.com/articles/western-digitals-cash-flow-margin-tops-30-can-it-stay-strong",
+                "date": "2026-12-04",
+                "quote": "Western Digital's Cash Flow Margin Tops 30%: Can It Stay Strong?",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "n3",
+            "statement": "10월 실적은 예상을 웃돌았으나 원가·설비투자 부담으로 시간 외 주가가 내렸다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "[웨스턴 디지털 (NAS:WDC)] Earnings Flash",
+                "publisher": "한화증권",
+                "url": "https://rreport.einfomax.co.kr/report/eqmgqixxixgcexegcgxegec.pdf",
+                "date": "2026-10-23",
+                "quote": "호실적 및 강한 가이던스 발표에도 원가 상승·CAPEX 확대 부담 부각되며 시간 외 -6.4%",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "n4",
+            "statement": "CEO는 AI 스토리지 수요가 지속적이라고 CNBC 인터뷰에서 말했다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Western Digital CEO: AI demand for storage remains durable and continues to grow",
+                "publisher": "CNBC",
+                "url": "https://www.cnbc.com/video/2026/10/23/western-digital-ceo-ai-demand-for-storage-remains-durable-and-continues-to-grow.html",
+                "date": "2026-10-23",
+                "quote": "Western Digital CEO: AI demand for storage remains durable and continues to grow",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "n5",
+            "statement": "네오클라우드(신흥 AI 클라우드 업체) 수요가 HDD 성장 동력이 될 수 있는지 다룬 기사가 나왔다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Western Digital's Neocloud Opportunity: Can it Fuel HDD Growth?",
+                "publisher": "Zacks",
+                "url": "https://www.nasdaq.com/articles/western-digitals-neocloud-opportunity-can-it-fuel-hdd-growth",
+                "date": "2026-12-08",
+                "quote": "Western Digital's Neocloud Opportunity: Can it Fuel HDD Growth?",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "financialsNarrative": "매출 증가율이 빨라지고 있다. 분기 매출은 최근 네 분기에 전년비 25.2%, 45.5%, 43.8%, 55.5%로 올랐다. 2026년 10월 2일 분기 영업이익은 20.5억 달러로 1년 전보다 158.3% 늘었고 영업이익률은 46.7%다. 단가 상승이 이익으로 이어지고 있다는 뜻이다.",
+        "financials": {
+          "revenueTrend": [
+            {
+              "id": "r1",
+              "statement": "2026년 10월 2일 분기 매출 43.8억 달러, 1년 전보다 55.5% 증가.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "[웨스턴 디지털 (NAS:WDC)] Earnings Flash",
+                  "publisher": "한화증권",
+                  "url": "https://rreport.einfomax.co.kr/report/eqmgqixxixgcexegcgxegec.pdf",
+                  "date": "2026-10-23",
+                  "quote": "매출액 43.8억 달러(YoY +55.5%), 조정 EPS 4.64달러(YoY +161%)로 예상치 5.6%, 13.1% 상회",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "profitTrend": [
+            {
+              "id": "p1",
+              "statement": "잉여현금흐름이 13.8억 달러로 1년 전보다 130% 늘었고 설비투자가 늘었는데도 FCF 마진 31.4%를 냈다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "[웨스턴 디지털 (NAS:WDC)] Earnings Flash",
+                  "publisher": "한화증권",
+                  "url": "https://rreport.einfomax.co.kr/report/eqmgqixxixgcexegcgxegec.pdf",
+                  "date": "2026-10-23",
+                  "quote": "잉여현금흐름(FCF) 13.8억 달러(YoY +130%)로 CAPEX 증가(QoQ+110%)에도 FCF 마진 31.4% 달성.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "guidance": [
+            {
+              "id": "g1",
+              "statement": "근거 없음(출처에 없는 숫자라 제거됨)",
+              "evidence_level": "no_source",
+              "sources": [
+                {
+                  "title": "[웨스턴 디지털 (NAS:WDC)] 분명히 좋은데 비교적 아쉽다",
+                  "publisher": "신한투자증권",
+                  "url": "https://rreport.einfomax.co.kr/report/eqlxccxikccqqelgcgxegec.pdf",
+                  "date": "2026-08-06",
+                  "quote": "FY1Q27 가이던스는 중간값 기준 매출액 41억달러, GPM 55.5%, EPS 4.0 달러로 제시.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ],
+              "statementOriginal": "2026년 8월 가이던스는 다음 분기 매출 약 41억 달러였고 실제 43.8억 달러가 나왔다.",
+              "stripped": true
+            }
+          ],
+          "estimateRevisions": {
+            "direction": "mixed",
+            "claims": []
+          }
+        },
+        "estimatesNarrative": "이번 분기(2026년 12월) EPS 전망치는 90일 전보다 25.7% 오른 5.87달러이고 최근 30일에도 애널리스트 19명이 올렸다. 반면 내년 3월 분기와 올해 회계연도 전망은 최근 30일 0.2% 하락으로 정체이고 하향 1명이 있다. 최근 4분기 모두 EPS가 예상을 7.9~13.6% 웃돌았고, 매출 급증이 뒷받침하고 있다. 목표주가는 최근 14건 중 11건이 내려가 주가 하락을 따라가는 모습이다.",
+        "canslim": [
+          {
+            "item": "C 최근 분기 이익",
+            "status": "충족",
+            "evidence": "순이익 전년비 +50.5%, 영업이익 +158.3%, 매출 +55.5% (순이익 기준, 주식 수 변동 미반영)"
+          },
+          {
+            "item": "A 연간 이익 성장",
+            "status": "충족",
+            "evidence": "최근 4분기 순이익 모두 전년비 플러스(+50.5%·+1033%·+516.3%·+210.1%), 1년치만 부분 충족, 3년·ROE 확인 불가 (순이익 기준, 주식 수 변동 미반영)"
+          },
+          {
+            "item": "N 새로운 것",
+            "status": "충족",
+            "evidence": "N 심층분석: 충족 · 40TB급 ePMR·UltraSMR 전환이 클라우드 단가와 마진을 함께 끌어올리는 중"
+          },
+          {
+            "item": "S 수급",
+            "status": "충족",
+            "evidence": "최근 5일 거래량이 20일 평균의 0.68배, 유통주식은 확인 불가"
+          },
+          {
+            "item": "L 주도주 여부",
+            "status": "미충족",
+            "evidence": "RS 백분위 1개월 92.0, 3개월 9.6, 6개월 1.6"
+          },
+          {
+            "item": "I 기관 보유",
+            "status": "확인 불가",
+            "evidence": "기관 보유 자료를 받지 않는다"
+          },
+          {
+            "item": "M 시장 방향",
+            "status": "미충족",
+            "evidence": "시장 판정 빨간불, 10일선이 20일선 아래 36일째, 마진부채 +22.4% 정상"
+          }
+        ],
+        "risks": [
+          {
+            "id": "k1",
+            "statement": "원가 상승과 설비투자 확대가 실적 호조에도 주가에 부담이 됐다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "[웨스턴 디지털 (NAS:WDC)] Earnings Flash",
+                "publisher": "한화증권",
+                "url": "https://rreport.einfomax.co.kr/report/eqmgqixxixgcexegcgxegec.pdf",
+                "date": "2026-10-23",
+                "quote": "호실적 및 강한 가이던스 발표에도 원가 상승·CAPEX 확대 부담 부각되며 시간 외 -6.4%",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "k2",
+            "statement": "경쟁사보다 마진 상승 속도가 느리다는 우려가 있다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "[웨스턴 디지털 (NAS:WDC)] 분명히 좋은데 비교적 아쉽다",
+                "publisher": "신한투자증권",
+                "url": "https://rreport.einfomax.co.kr/report/eqlxccxikccqqelgcgxegec.pdf",
+                "date": "2026-08-06",
+                "quote": "경쟁사 대비 마진 상승 속도가 느린 것을 시장은 우려.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "structuralRisks": [
+          "AI 데이터센터 투자 사이클에 매출이 크게 의존한다."
+        ],
+        "chartCheck": [
+          {
+            "item": "1 선행 상승",
+            "status": "미충족",
+            "evidence": "선행 상승 21.2%로 30%에 못 미침(약함), 1개월 +9.02%, 3개월 -23.47%"
+          },
+          {
+            "item": "2 횡보 길이",
+            "status": "충족",
+            "evidence": "베이스 6.2주(31봉)"
+          },
+          {
+            "item": "3 저점 높아짐",
+            "status": "미충족",
+            "evidence": "저점 상승 0회, 진폭 0.9배"
+          },
+          {
+            "item": "4 깊이",
+            "status": "미충족",
+            "evidence": "깊이 39.1%, ADR 6.73%의 약 5.8배, 선행 상승 21.2%의 절반 초과로 되돌림이 깊다"
+          },
+          {
+            "item": "5 이평선 위",
+            "status": "미충족",
+            "evidence": "가격 315.12는 20일선 300.31 위, 50일선 340.31 아래(-7.4%)"
+          },
+          {
+            "item": "6 거래량 마름",
+            "status": "충족",
+            "evidence": "최근 5일/20일 평균 0.68"
+          },
+          {
+            "item": "7 돌파 거래량",
+            "status": "확인 불가",
+            "evidence": "돌파 전, 현재 20일 평균 대비 0.64배. 돌파 시 2배가 실리는지 확인 필요"
+          },
+          {
+            "item": "8 피벗 거리",
+            "status": "미충족",
+            "evidence": "피벗 402.23까지 -21.66%, -3.22 ADR로 1 ADR 안이 아님"
+          },
+          {
+            "item": "9 손절 폭",
+            "status": "충족",
+            "evidence": "예비 손절 폭 5.27%, ADR 6.73% 이하"
+          },
+          {
+            "item": "10 10일선 이격",
+            "status": "충족",
+            "evidence": "10일선 위 0.22 ADR"
+          },
+          {
+            "item": "11 시장",
+            "status": "미충족",
+            "evidence": "한별 판정 빨간불, 10일선이 20일선 아래 36일째"
+          }
+        ],
+        "chartObservation": {
+          "base": "횡보는 6.2주(31봉)째이고 베이스 저점은 244.77이다. 저점이 높아지지 않았고 진폭 비율은 0.9배로 거의 좁아지지 않았다. 깊이는 베이스 고점 대비 39.1%로 ADR 6.73%의 약 5.8배다.",
+          "volume": "최근 5일 거래량은 20일 평균의 0.68배로 줄어 있다. 마지막 봉 거래량은 418만 주다.",
+          "position": "현재가 315.12는 피벗 402.23보다 21.66% 아래, 예비 손절 381.02보다도 아래다. 10일선 위 0.22 ADR로 10일선에는 붙어 있다. 마지막 봉 종가 위치는 98로 고가 부근에서 마감했다.",
+          "maStack": "가격은 20일선 300.31 위이고 50일선 340.31과 150일선 455.75 아래다. 20일선 기울기는 +2.1%이고 50일선·150일선은 그림상 아래로 향한다.",
+          "note": "그림과 숫자가 일치한다"
+        },
+        "entryChecklist": [
+          "시장 판정이 빨간불에서 바뀌어 10일선이 20일선 위로 올라오는지",
+          "가격이 50일선 340.31 위로 종가 회복하는지",
+          "피벗 402.23을 거래량 20일 평균 2배 이상으로 종가 돌파하는지",
+          "저점이 높아지며 횡보 진폭이 줄어드는지",
+          "증권사 이번 분기 EPS 전망치가 계속 오르는지"
+        ],
+        "earningsRisk": "다음 실적 발표는 2027년 1월 28일로 추정된다(야후 파이낸스, 확정 전). 발표 전에는 변동성이 커질 수 있다.",
+        "confidence": "medium",
+        "factcheck": {
+          "verdict": "partial",
+          "removed": [
+            "e1"
+          ],
+          "reasons": [
+            "e1: 의미 없는 주장. sources 비어있고 'evidence_level'이 'no_source'인 주장은 제거"
+          ]
+        },
+        "newDrivers": [],
+        "consensus": {
+          "saleCy": 64.77,
+          "saleNy": 39.02,
+          "epsCy": 141.52,
+          "epsNy": 60.82,
+          "cyTrend": -0.17,
+          "nyTrend": -1.76
+        },
+        "researchedOn": "2026-12-10",
+        "session": "2026-12-09",
+        "carried": false,
+        "source": "list"
+      }
     },
     {
       "ticker": "AVAV",
@@ -34802,8 +36391,96 @@ window.TEAM2_DATA = {
         "count": 32
       },
       "research": {
-        "status": "pending",
-        "note": "LLM 리서치 대기"
+        "status": "done",
+        "ticker": "AVAV",
+        "company": "군용 드론, 자폭 드론, 드론 방어 장비를 만들어 미국 국방부 등에 파는 방산 회사다. 최근에는 레이저 같은 지향성 에너지 무기까지 영역을 넓히고 있다.",
+        "lead": "AVAV는 12월 8일 발표한 분기 실적이 예상을 크게 웃돌고 연간 전망까지 올라 급등했다. 주당순이익 0.89달러로 예상 0.42달러의 두 배를 넘었다. 다음 분기에도 호조가 이어지는지가 확인되지 않으면 이번 반등은 일회성으로 끝날 수 있다.",
+        "whyRose": [
+          {
+            "id": "w2",
+            "statement": "회사가 연간 이익과 매출 전망을 함께 올려, 앞으로도 실적이 좋아진다는 기대가 붙었다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Stocks making the biggest moves after hours: AeroVironment, Lululemon, Synopsys & more",
+                "publisher": "CNBC",
+                "url": "https://www.cnbc.com/2026/12/08/stocks-moving-the-most-today-live-updates.html",
+                "date": "2026-12-08",
+                "quote": "The company also hiked its earnings and revenue outlook for the full year.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "w4",
+            "statement": "주가는 1월 고점 408달러에서 11월 말 84달러까지 빠진 뒤여서 반등 폭이 컸다. 12월 9일 기준 최근 한 달 상승률은 13.4%다.",
+            "evidence_level": "no_source",
+            "sources": []
+          }
+        ],
+        "counterpoint": [
+          {
+            "id": "c2",
+            "statement": "수주는 늘지만 현금이 계속 많이 필요한 구조라는 지적이 있다. 이익이 분기마다 들쭉날쭉했다는 점도 부담이다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Should You Buy AVAV as Funded Orders Grow but Cash Demands Persist?",
+                "publisher": "Zacks",
+                "url": "https://www.nasdaq.com/articles/should-you-buy-avav-funded-orders-grow-cash-demands-persist",
+                "date": "2026-12-09",
+                "quote": "Should You Buy AVAV as Funded Orders Grow but Cash Demands Persist?",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "estimateRevisions": {
+          "direction": "raised",
+          "claims": [
+            {
+              "id": "e1",
+              "statement": "회사가 이번 실적 발표에서 연간 이익과 매출 전망을 함께 올렸다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "Stocks making the biggest moves after hours: AeroVironment, Lululemon, Synopsys & more",
+                  "publisher": "CNBC",
+                  "url": "https://www.cnbc.com/2026/12/08/stocks-moving-the-most-today-live-updates.html",
+                  "date": "2026-12-08",
+                  "quote": "The company also hiked its earnings and revenue outlook for the full year.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ]
+        },
+        "themeTags": [
+          "방산",
+          "드론",
+          "지향성 에너지"
+        ],
+        "confidence": "medium",
+        "factcheck": {
+          "verdict": "partial",
+          "removed": [
+            "w1",
+            "w3",
+            "c1"
+          ],
+          "reasons": [
+            "w1: 매출 4천만 달러 초과분이 quote에 없음",
+            "w3: 영업손실/이익 전환, 매출 성장률 등 구체적 숫자가 SEC 8-K quote에 미명시",
+            "c1: 3개월 하락률 불일치 (statement 10.8% vs Zacks title 33.4%)"
+          ],
+          "leadFixed": true
+        },
+        "leadOriginal": "AVAV는 12월 8일 발표한 분기 실적이 예상을 크게 웃돌고 연간 전망까지 올라 급등했다. 주당순이익 0.89달러로 예상 0.42달러의 두 배를 넘었고, 분기 영업이익도 흑자로 돌아섰다. 다음 분기에도 흑자가 이어지는지가 확인되지 않으면 이번 반등은 일회성으로 끝날 수 있다.",
+        "researchedOn": "2026-12-10",
+        "carried": false
       },
       "nameKo": "에어로바이런먼트",
       "nameEn": "AEROVIRONMENT INC",
@@ -35635,7 +37312,343 @@ window.TEAM2_DATA = {
           }
         ]
       },
-      "earnings": null
+      "earnings": null,
+      "deep": {
+        "status": "done",
+        "ticker": "AVAV",
+        "company": "에어로바이런먼트는 무인기, 자폭 드론, 안티드론 솔루션을 개발하는 방산 기업이다(키움증권 리포트 요약). 주 고객은 정부·국방 수요이고, 최근 성장 축은 대규모 국방 계약과 수주 잔고, 생산 능력 확장이다. 사업 범위는 무인항공기, 사이버 보안, 우주, 지향성 에너지까지 넓다.",
+        "lead": "AVAV 는 12월 8일 실적 발표 뒤 9일 17.6% 갭 상승해 피벗 138.43달러를 넘어서 목록에 올랐다. 가장 강한 근거는 최근 분기 매출 5.5억 달러(1년 전보다 16.3% 증가)와 영업이익 흑자 전환, 주당순이익이 예상의 2배를 넘은 서프라이즈다. 가장 큰 걱정은 52주 고점 대비 크게 빠진 뒤의 반등이라 선행 상승이 22%에 그치고, 이미 피벗 위라 추격 구간이며, 시장 판정이 빨간불이라는 점이다. 돌파일 거래량(20일 평균의 5.35배)이 이어지지 않고 갭 아래로 되밀리면 이 그림은 약해진다.",
+        "newsNarrative": "AVAV 는 12월 8일 2027 회계연도 2분기 실적을 발표했고, 주당순이익이 시장 예상을 크게 웃돌았다. 다음 날인 9일 주가는 17.6% 갭 상승하며 거래량이 급증했다. 같은 날 증권사 다수가 목표가를 낮추거나 유지했는데, 이는 주가가 석 달간 33% 빠진 뒤였기 때문이다. 공군 레이저 주문 같은 신규 수주 소식도 나왔지만, 자금 소요 부담은 여전히 거론된다.",
+        "recentNews": [
+          {
+            "id": "n1",
+            "statement": "12월 8일 2분기 실적에서 매출과 이익이 시장 예상을 넘었다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "AeroVironment (AVAV) Tops Q2 Earnings and Revenue Estimates",
+                "publisher": "Zacks",
+                "url": "https://www.nasdaq.com/articles/aerovironment-avav-tops-q2-earnings-and-revenue-estimates",
+                "date": "2026-12-08",
+                "quote": "AeroVironment (AVAV) Tops Q2 Earnings and Revenue Estimates",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "n2",
+            "statement": "공군 레이저 신규 주문이 LOCUST 사업 확대로 이어질지가 거론됐다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Can AVAV's New Air Force Laser Order Broaden Its LOCUST Opportunity?",
+                "publisher": "Zacks",
+                "url": "https://www.nasdaq.com/articles/can-avavs-new-air-force-laser-order-broaden-its-locust-opportunity",
+                "date": "2026-12-09",
+                "quote": "Can AVAV's New Air Force Laser Order Broaden Its LOCUST Opportunity?",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "n3",
+            "statement": "수주 자금은 늘지만 현금 소요 부담이 계속된다는 평가가 나왔다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Should You Buy AVAV as Funded Orders Grow but Cash Demands Persist?",
+                "publisher": "Zacks",
+                "url": "https://www.nasdaq.com/articles/should-you-buy-avav-funded-orders-grow-cash-demands-persist",
+                "date": "2026-12-09",
+                "quote": "Should You Buy AVAV as Funded Orders Grow but Cash Demands Persist?",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "n4",
+            "statement": "주가는 3개월 동안 33.4% 하락한 상태였다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "AVAV Falls 33.4% in 3 Months: Does the Discount Justify Buying Now?",
+                "publisher": "Zacks",
+                "url": "https://www.nasdaq.com/articles/avav-falls-334-3-months-does-discount-justify-buying-now",
+                "date": "2026-12-09",
+                "quote": "AVAV Falls 33.4% in 3 Months: Does the Discount Justify Buying Now?",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "n5",
+            "statement": "근거 없음(출처에 없는 숫자라 제거됨)",
+            "evidence_level": "no_source",
+            "sources": [
+              {
+                "title": "AeroVironment, Inc. Reports Fiscal 2027 Second Quarter Results",
+                "publisher": "Fintel",
+                "url": "https://www.nasdaq.com/articles/aerovironment-inc-reports-fiscal-2027-second-quarter-results",
+                "date": "2026-12-08",
+                "quote": "AeroVironment, Inc. Reports Fiscal 2027 Second Quarter Results",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ],
+            "statementOriginal": "회사가 2027 회계연도 2분기 실적을 8-K 로 공시했다.",
+            "stripped": true
+          }
+        ],
+        "financialsNarrative": "최근 분기(2026-10-31 마감) 매출은 5.5억 달러로 1년 전보다 16.3% 늘었다. 영업이익은 715만 달러 흑자로 돌아섰지만 영업이익률은 1.3%로 얇다. 직전 두 분기는 영업손실 1,087만 달러, 2026-01-31 분기는 영업손실 2.7억 달러였다. 매출은 커지는데 이익이 분기마다 크게 흔들려 안정적인 추세라고 보기는 어렵다.",
+        "financials": {
+          "revenueTrend": [
+            {
+              "id": "r1",
+              "statement": "최근 분기 매출 5.49억 달러, 1년 전보다 16.3% 증가했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "SEC 분기 실적표 (AVAV 10-Q)",
+                  "publisher": "SEC EDGAR",
+                  "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001368622&type=10-Q",
+                  "date": "2026-12-10",
+                  "quote": "periodEnd 2026-10-31 revenue 549470000 yoy revenue 16.3",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "profitTrend": [
+            {
+              "id": "p1",
+              "statement": "영업이익이 715만 달러로 1년 전 적자에서 흑자 전환했고 영업이익률은 1.3%다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "SEC 분기 실적표 (AVAV 10-Q)",
+                  "publisher": "SEC EDGAR",
+                  "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001368622&type=10-Q",
+                  "date": "2026-12-10",
+                  "quote": "periodEnd 2026-10-31 profit 7145000 margin 1.3 yoy profit 123.6",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "guidance": [],
+          "estimateRevisions": {
+            "direction": "mixed",
+            "claims": [
+              {
+                "id": "e1",
+                "statement": "증권사 목표가 변경은 하향 8건, 상향 0건이다.",
+                "evidence_level": "sourced",
+                "sources": [
+                  {
+                    "title": "Yahoo Finance analysis",
+                    "publisher": "Yahoo Finance",
+                    "url": "https://finance.yahoo.com/quote/AVAV/analysis/",
+                    "date": "2026-12-10",
+                    "quote": "ptRaised 0 ptLowered 8 total 17",
+                    "verified": "ok",
+                    "httpStatus": 200
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "estimatesNarrative": "이번 분기(2027-01-31) EPS 전망은 최근 30일 9.3% 낮아졌고 하향 10명, 상향 3명이다. 반면 올해(2027-04 결산) EPS 전망은 30일 전보다 15.4% 올라 상향 9명, 하향 5명이다. 최근 분기 EPS 는 0.89달러로 예상 0.42달러를 111.4% 웃돌았다. 같은 기간 목표가는 하향 8건, 상향 0건이라 평가는 갈린다.",
+        "canslim": [
+          {
+            "item": "C 최근 분기 이익",
+            "status": "충족",
+            "evidence": "순이익 전년비 175%, 영업이익 흑자 전환(+123.6%), 매출 +16.3% (순이익 기준, 주식 수 변동 미반영)"
+          },
+          {
+            "item": "A 연간 이익 성장",
+            "status": "미충족",
+            "evidence": "최근 4분기 순이익 전년비 175%·92.5%·279.1%·-13801%, 마지막 분기 적자 확대. 3년·ROE 확인 불가 (순이익 기준, 주식 수 변동 미반영)"
+          },
+          {
+            "item": "N 새로운 성장 동력",
+            "status": "확인 불가",
+            "evidence": "N 심층분석 대기"
+          },
+          {
+            "item": "S 수급",
+            "status": "미충족",
+            "evidence": "최근 5일 거래량이 20일 평균의 1.75배(마르지 않음), 돌파일 거래량 5.35배, 시총 5.06B"
+          },
+          {
+            "item": "L 주도주 여부",
+            "status": "미충족",
+            "evidence": "RS 백분위 1개월 95.7, 3개월 27.5, 6개월 20.2"
+          },
+          {
+            "item": "I 기관 보유",
+            "status": "확인 불가",
+            "evidence": "기관 보유 자료를 받지 않는다"
+          },
+          {
+            "item": "M 시장 방향",
+            "status": "미충족",
+            "evidence": "시장 판정 red, 10일선이 20일선 아래 36일째. 마진부채 +22.4% 정상 범위"
+          }
+        ],
+        "risks": [
+          {
+            "id": "k1",
+            "statement": "주가가 3개월간 33.4% 하락한 상태에서의 반등이다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "AVAV Falls 33.4% in 3 Months: Does the Discount Justify Buying Now?",
+                "publisher": "Zacks",
+                "url": "https://www.nasdaq.com/articles/avav-falls-334-3-months-does-discount-justify-buying-now",
+                "date": "2026-12-09",
+                "quote": "AVAV Falls 33.4% in 3 Months: Does the Discount Justify Buying Now?",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "k2",
+            "statement": "현금 소요 부담이 지속된다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Should You Buy AVAV as Funded Orders Grow but Cash Demands Persist?",
+                "publisher": "Zacks",
+                "url": "https://www.nasdaq.com/articles/should-you-buy-avav-funded-orders-grow-cash-demands-persist",
+                "date": "2026-12-09",
+                "quote": "Should You Buy AVAV as Funded Orders Grow but Cash Demands Persist?",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "k3",
+            "statement": "근거 없음(출처에 없는 숫자라 제거됨)",
+            "evidence_level": "no_source",
+            "sources": [
+              {
+                "title": "[에어로바이런먼트 (NAS:AVAV)] 반등의 조건은 마진 개선",
+                "publisher": "키움증권",
+                "url": "https://rreport.einfomax.co.kr/report/eqxzklmmlqzegmkgcgxegec.pdf",
+                "date": "2025-12-11",
+                "quote": "매출액은 계속해서 최고치 경신 중이나 이익 개선 흐름이 부재하다는 점이 우려",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ],
+            "statementOriginal": "이익 개선 흐름 부재가 우려로 지적됐다(키움, 2025-12).",
+            "stripped": true
+          }
+        ],
+        "structuralRisks": [
+          "정부·국방 예산과 대형 수주 일정에 매출이 좌우된다.",
+          "분기별 이익 변동이 커서 일회성 요인에 실적이 흔들린다."
+        ],
+        "chartCheck": [
+          {
+            "item": "1 선행 상승",
+            "status": "미충족",
+            "evidence": "선행 상승 22.3%(30% 미만, 약함), 1개월 +13.4%, 3개월 -10.79%"
+          },
+          {
+            "item": "2 횡보 길이",
+            "status": "충족",
+            "evidence": "베이스 6.2주"
+          },
+          {
+            "item": "3 저점 높아짐",
+            "status": "미충족",
+            "evidence": "저점 상승 0회, 진폭 0.89배"
+          },
+          {
+            "item": "4 깊이",
+            "status": "미충족",
+            "evidence": "깊이 39.1%, ADR 6.95% 의 약 5.6배, 선행 상승 22.3% 의 절반 초과"
+          },
+          {
+            "item": "5 이평선 위",
+            "status": "충족",
+            "evidence": "현재가 140.05 > 20일선 104.58 · 50일선 117.88 (150일선 147.91 아래, 20일선 기울기 -2.71%)"
+          },
+          {
+            "item": "6 거래량 마름",
+            "status": "미충족",
+            "evidence": "최근 5일/20일 평균 1.75배"
+          },
+          {
+            "item": "7 돌파 거래량",
+            "status": "충족",
+            "evidence": "돌파일 거래량 20일 평균의 5.35배"
+          },
+          {
+            "item": "8 피벗 거리",
+            "status": "미충족",
+            "evidence": "이미 피벗 138.43 위 1.17%(0.17 ADR), 12/9 돌파"
+          },
+          {
+            "item": "9 손절 폭",
+            "status": "충족",
+            "evidence": "예비 손절 폭 4.76% ≤ ADR 6.95%"
+          },
+          {
+            "item": "10 10일선 이격",
+            "status": "미충족",
+            "evidence": "10일선 위 3.59 ADR"
+          },
+          {
+            "item": "11 시장",
+            "status": "미충족",
+            "evidence": "시장 판정 red, 10일선이 20일선 아래 36일째"
+          }
+        ],
+        "chartObservation": {
+          "base": "횡보는 6.2주(31봉)로 길이는 범위 안이다. 저점이 높아지지 않았고(0회) 진폭 축소는 0.89배에 그친다. 깊이는 39.1%로 하락 폭이 크다.",
+          "volume": "최근 5일 거래량이 20일 평균의 1.75배로 마르지 않았다. 12/9 거래량은 8,628,681주로 직전 날 2,171,000주의 약 4배이며, 20일 평균의 5.35배다.",
+          "position": "현재가 140.05달러는 피벗 138.43 위 1.17%이고 예비 손절 131.84 위다. 12/9 시가 123.02, 갭 +17.56%로 시작했고 종가 위치는 89였다. 10일선 위 3.59 ADR 로 떠 있다.",
+          "maStack": "가격은 20일선 104.58과 50일선 117.88 위이고 150일선 147.91 아래다. 20일선 기울기는 -2.71%로 선들이 내려가는 중이다.",
+          "note": "그림과 숫자가 일치한다"
+        },
+        "entryChecklist": [
+          "12/9 갭 아래 구간(저가 121.05)을 되메우지 않고 피벗 138.43 위에서 종가를 유지하는지",
+          "후속 거래일에도 거래량이 20일 평균의 2배 이상으로 이어지는지",
+          "150일선 147.91 위로 종가가 올라서는지",
+          "시장 판정이 빨간불에서 바뀌어 10일선이 20일선 위로 오는지"
+        ],
+        "earningsRisk": "방금 12월 8일에 실적을 발표했다. 다음 실적은 2027-03-02 로 추정된다(야후 기준, 확정 아님).",
+        "confidence": "medium",
+        "factcheck": {
+          "verdict": "pass",
+          "removed": [],
+          "reasons": []
+        },
+        "newDrivers": [],
+        "consensus": {
+          "saleCy": 11.44,
+          "saleNy": 15.36,
+          "epsCy": -1.75,
+          "epsNy": 36.01,
+          "cyTrend": -0.24,
+          "nyTrend": 0.35
+        },
+        "researchedOn": "2026-12-10",
+        "session": "2026-12-09",
+        "carried": false,
+        "source": "list"
+      }
     },
     {
       "ticker": "CBRS",
@@ -35754,8 +37767,103 @@ window.TEAM2_DATA = {
         "count": 35
       },
       "research": {
-        "status": "pending",
-        "note": "LLM 리서치 대기"
+        "status": "done",
+        "ticker": "CBRS",
+        "company": "웨이퍼 하나를 통째로 AI 칩으로 쓰는 세레브라스가 칩 시스템과 클라우드 서비스를 팔아 돈을 버는 회사. 2026년 5월 나스닥에 상장했다.",
+        "lead": "CBRS는 12월 1일 엔비디아와 AI 추론 협력을 발표하며 하루 17% 급등했고, 11월 실적과 마이크로소프트 계약도 반등을 받쳤다. 다만 적자가 크다.",
+        "whyRose": [
+          {
+            "id": "w1",
+            "statement": "12월 1일 엔비디아와 다년간 AI 추론 협력을 발표해 하루 17% 올랐다. 엔비디아가 입력 처리를, 세레브라스가 답변 생성을 맡는 구조다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Cerebras stock soars 17% on Nvidia AI inference partnership",
+                "publisher": "CNBC",
+                "url": "https://www.cnbc.com/2026/12/01/cerebras-stock-nvidia-partnership.html",
+                "date": "2026-12-01",
+                "quote": "Nvidia's systems will handle prompt processing, while Cerebras will handle token generation, coordinated by Nvidia's open-source Dynamo software.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "w2",
+            "statement": "11월 12일 3분기 실적이 예상을 웃돌았고 마이크로소프트와의 신규 계약도 공개됐다. 매출 반영은 2027년 1분기부터다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Cerebras surges after beating on revenue and announcing Microsoft deal",
+                "publisher": "CNBC",
+                "url": "https://www.cnbc.com/2026/11/12/cerebras-systems-cbrs-q3-earnings-report-2026.html",
+                "date": "2026-11-12",
+                "quote": "core revenue: $230.9 million vs. $214.7 million expected.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "w3",
+            "statement": "근거 없음(출처에 없는 숫자라 제거됨)",
+            "evidence_level": "no_source",
+            "sources": [
+              {
+                "title": "Cerebras surges after beating on revenue and announcing Microsoft deal",
+                "publisher": "CNBC",
+                "url": "https://www.cnbc.com/2026/11/12/cerebras-systems-cbrs-q3-earnings-report-2026.html",
+                "date": "2026-11-12",
+                "quote": "expects revenue to triple in 2027,",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ],
+            "statementOriginal": "4분기 매출 3.1억~3.3억 달러를 제시했고, 2027년 매출이 3배가 될 것이라고 밝혔다.",
+            "stripped": true
+          }
+        ],
+        "counterpoint": [
+          {
+            "id": "c1",
+            "statement": "매출 증가율도 2분기 103%에서 70%로 둔화됐다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Cerebras surges after beating on revenue and announcing Microsoft deal",
+                "publisher": "CNBC",
+                "url": "https://www.cnbc.com/2026/11/12/cerebras-systems-cbrs-q3-earnings-report-2026.html",
+                "date": "2026-11-12",
+                "quote": "The company achieved \"70% growth\" in core revenue compared to the prior year quarter, down from 103% growth in Q2.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ],
+            "statementOriginal": "3분기 영업손실이 2.24억 달러로 매출 2.1억 달러보다 크다. 매출 증가율도 2분기 103%에서 70%로 둔화됐다."
+          }
+        ],
+        "estimateRevisions": {
+          "direction": "unknown",
+          "claims": []
+        },
+        "themeTags": [
+          "AI 반도체",
+          "AI 추론"
+        ],
+        "confidence": "medium",
+        "factcheck": {
+          "verdict": "partial",
+          "removed": [
+            "c2"
+          ],
+          "reasons": [
+            "c2: 52주 고점 대비 27% 아래 vs 출처의 47% 불일치, 3개월 수익률 -42% 미확인"
+          ],
+          "leadFixed": true
+        },
+        "leadOriginal": "CBRS는 12월 1일 엔비디아와 AI 추론 협력을 발표하며 하루 17% 급등했고, 11월 실적과 마이크로소프트 계약도 반등을 받쳤다. 다만 주가는 5월 고점의 3분의 1 수준이고 적자가 크다. 마이크로소프트 매출이 2027년 1분기에 실제로 잡히는지가 확인되지 않으면 이 이야기는 흔들린다.",
+        "researchedOn": "2026-12-10",
+        "carried": false
       },
       "nameKo": "세레브라스 시스템스",
       "nameEn": "CEREBRAS SYSTEMS INC",
@@ -36620,8 +38728,100 @@ window.TEAM2_DATA = {
         "count": 32
       },
       "research": {
-        "status": "pending",
-        "note": "LLM 리서치 대기"
+        "status": "done",
+        "ticker": "TDG",
+        "company": "항공기 부품을 독점에 가깝게 공급하고 교체용 부품을 비싸게 팔아 돈을 버는 회사. 영업이익률이 45% 안팎으로 매우 높다.",
+        "lead": "TDG는 최근 분기 매출이 1년 전보다 22.6% 늘고 영업이익률 45%대를 지키며 한 달 4.3% 올랐다. 근거는 11월 10일 실적 발표와 분기 연속 20%대 매출 성장이다. 다만 순이익이 줄었고 주가가 52주 고점보다 낮아, 성장이 이익으로 이어지는지 다음 분기에 확인되어야 한다.",
+        "whyRose": [
+          {
+            "id": "w1",
+            "statement": "2026년 9월 분기 매출이 29.9억 달러로 1년 전보다 22.6% 늘었다. 영업이익도 17.5% 증가했다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "TransDigm 분기 실적(SEC EDGAR 10-Q 기반)",
+                "publisher": "SEC EDGAR",
+                "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001260221&type=10-Q",
+                "date": "2026-09-30",
+                "quote": "periodEnd 2026-09-30, revenue 2988000000, profit 1364000000, margin 45.6, yoy revenue 22.6, profit 17.5",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "w2",
+            "statement": "영업이익률은 45% 안팎에서 유지됐다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "TransDigm 분기 실적(SEC EDGAR 10-Q 기반)",
+                "publisher": "SEC EDGAR",
+                "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001260221&type=10-Q",
+                "date": "2026-06-27",
+                "quote": "periodEnd 2026-06-27, revenue 2741000000, margin 44.8, yoy revenue 22.5",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ],
+            "statementOriginal": "매출 성장이 3분기 연속 18~23%대로 이어졌다. 영업이익률은 45% 안팎에서 유지됐다."
+          }
+        ],
+        "counterpoint": [
+          {
+            "id": "c1",
+            "statement": "9월 분기 순이익은 5.88억 달러로 1년 전보다 3.6% 줄었다. 매출·영업이익이 늘어도 이자 등 비용 때문에 최종 이익은 못 따라왔다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "TransDigm 분기 실적(SEC EDGAR 10-Q 기반)",
+                "publisher": "SEC EDGAR",
+                "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001260221&type=10-Q",
+                "date": "2026-09-30",
+                "quote": "netIncome 588000000, yoy netIncome -3.6",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "c2",
+            "statement": "주가수익비율 36배는 높은 편이다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "한국투자증권 Open API 시세",
+                "publisher": "한국투자증권",
+                "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001260221&type=10-Q",
+                "date": "2026-12-10",
+                "quote": "per 36.1, high52 1463.025, high52Date 2026-01-16, last 1283.2",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ],
+            "statementOriginal": "주가는 52주 고점(1월 16일 1,463달러)보다 낮고 6개월 수익률도 -3.79%다. 주가수익비율 36배는 높은 편이다."
+          }
+        ],
+        "estimateRevisions": {
+          "direction": "unknown",
+          "claims": []
+        },
+        "themeTags": [
+          "항공우주·방산",
+          "항공기 애프터마켓"
+        ],
+        "confidence": "medium",
+        "factcheck": {
+          "verdict": "partial",
+          "removed": [
+            "w3"
+          ],
+          "reasons": [
+            "w3 second part: Prince & Izant acquisition on Sept 28 for $1.07B not mentioned in source"
+          ]
+        },
+        "researchedOn": "2026-12-10",
+        "carried": false
       },
       "nameKo": "트랜스다임 그룹",
       "nameEn": "TRANSDIGM GROUP INC",
@@ -37361,7 +39561,263 @@ window.TEAM2_DATA = {
           }
         ]
       },
-      "earnings": null
+      "earnings": null,
+      "deep": {
+        "status": "done",
+        "ticker": "TDG",
+        "company": "트랜스다임 그룹은 항공기에 들어가는 부품을 독점에 가깝게 만들어 파는 회사다. 고객은 항공기 제작사·항공사·방산 쪽이고 교체용 부품(애프터마켓) 비중이 커서 영업이익률이 45% 안팎이다. 최근 분기 매출은 1년 전보다 22.6% 늘었다.",
+        "newsNarrative": "11월 10일 회계연도 4분기 실적을 발표했고 11월 11일 UBS·모건스탠리·TD 코웬·RBC 등이 목표가를 조정했다. 10월에는 목표가 인하가 이어졌다. 12월 8일엔 투자자 발표 자료를 공시했다. 12월 9일 주가는 1277.99달러로 마감해 피벗(넘으면 사는 선)을 넘었다.",
+        "recentNews": [
+          {
+            "id": "n1",
+            "statement": "11월 10일 4분기 실적을 발표했다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "TransDigm (TDG) Q4 2026 Earnings Call Transcript",
+                "publisher": "The Motley Fool",
+                "url": "https://www.nasdaq.com/articles/transdigm-tdg-q4-2026-earnings-call-transcript",
+                "date": "2026-11-10",
+                "quote": "TransDigm (TDG) Q4 2026 Earnings Call Transcript",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "n2",
+            "statement": "12월 8일 투자자 발표 자료를 Reg FD 공시로 냈다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "TransDigm Group Incorporated Furnishes Investor Presentation Materials",
+                "publisher": "Fintel",
+                "url": "https://www.nasdaq.com/articles/transdigm-group-incorporated-furnishes-investor-presentation-materials",
+                "date": "2026-12-08",
+                "quote": "TransDigm Group Incorporated Furnishes Investor Presentation Materials",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "n3",
+            "statement": "12월 7일 주가가 중요한 이동평균선 아래로 내려갔다는 기사가 나왔다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "TDG Makes Notable Cross Below Critical Moving Average",
+                "publisher": "BNK Invest",
+                "url": "https://www.nasdaq.com/articles/tdg-makes-notable-cross-below-critical-moving-average",
+                "date": "2026-12-07",
+                "quote": "TDG Makes Notable Cross Below Critical Moving Average",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "financialsNarrative": "2026년 9월 분기 매출은 29.88억 달러로 1년 전보다 22.6% 늘었다. 영업이익도 13.64억 달러로 17.5% 늘었고 영업이익률은 45.6%다. 다만 순이익은 5.88억 달러로 3.6% 줄었다. 영업이익은 오르는데 순이익이 줄어든 것은 영업 밖 비용 부담이 있다는 뜻이다.",
+        "financials": {
+          "revenueTrend": [],
+          "profitTrend": [
+            {
+              "id": "p1",
+              "statement": "영업이익 13.64억 달러로 17.5% 증가, 순이익은 5.88억 달러로 3.6% 감소.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "SEC 10-Q 분기 실적",
+                  "publisher": "SEC EDGAR",
+                  "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001260221&type=10-Q",
+                  "date": "2026-09-30",
+                  "quote": "profit 1364000000 netIncome 588000000 yoy profit 17.5 netIncome -3.6",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "guidance": [],
+          "estimateRevisions": {
+            "direction": "lowered",
+            "claims": [
+              {
+                "id": "e1",
+                "statement": "증권사 올해 EPS 전망치가 최근 30일간 소폭 내려갔고 하향 애널리스트가 더 많다.",
+                "evidence_level": "sourced",
+                "sources": [
+                  {
+                    "title": "Yahoo Finance 애널리스트 전망치",
+                    "publisher": "Yahoo Finance",
+                    "url": "https://finance.yahoo.com/quote/TDG/analysis/",
+                    "date": "2026-12-10",
+                    "quote": "0y now 48.18 d30 -1 up30 5 down30 13",
+                    "verified": "ok",
+                    "httpStatus": 200
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "estimatesNarrative": "2027 회계연도(2027년 9월 결산) 주당순이익 전망은 48.18달러로 1년 전 실적보다 16.5% 높다. 그러나 최근 30일 동안 1.0% 내려갔고 상향 5명 대비 하향 13명이다. 직전 4분기 실적은 모두 예상을 넘었지만 폭은 1.5~5.7%다. 목표가도 3건 상향에 8건 하향으로 낮추는 쪽이 많다.",
+        "canslim": [
+          {
+            "item": "C 최근 분기 이익",
+            "status": "미충족",
+            "evidence": "순이익 전년비 -3.6%, 매출 +22.6%, 영업이익 +17.5% (순이익 기준, 주식 수 변동 미반영)"
+          },
+          {
+            "item": "A 연간 이익 성장",
+            "status": "미충족",
+            "evidence": "최근 4분기 순이익 전년비 -3.6%·+9.6%·+11.7%·-9.7%로 두 분기 감소 (순이익 기준, 주식 수 변동 미반영). 3년·ROE 확인 불가"
+          },
+          {
+            "item": "N 새로운 것",
+            "status": "확인 불가",
+            "evidence": "N 심층분석 대기"
+          },
+          {
+            "item": "S 수급",
+            "status": "미충족",
+            "evidence": "최근 5일 거래량이 20일 평균의 0.78배(기준 0.7 이하), 돌파일 20일 평균의 1.49배. 유통주식 확인 불가"
+          },
+          {
+            "item": "L 주도주",
+            "status": "미충족",
+            "evidence": "1개월 RS 상위 81.7%, 3개월 85.8%, 6개월 41.3%"
+          },
+          {
+            "item": "I 기관 보유",
+            "status": "확인 불가",
+            "evidence": "기관 보유 자료를 받지 않는다"
+          },
+          {
+            "item": "M 시장",
+            "status": "미충족",
+            "evidence": "시장 판정 빨간불, 10일선이 20일선 아래 36일째. 마진부채는 +22.4%로 정상"
+          }
+        ],
+        "risks": [
+          {
+            "id": "k1",
+            "statement": "증권사들이 최근 목표가를 낮추는 쪽이 많았다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Yahoo Finance 애널리스트 전망치",
+                "publisher": "Yahoo Finance",
+                "url": "https://finance.yahoo.com/quote/TDG/analysis/",
+                "date": "2026-12-10",
+                "quote": "ptRaised 3 ptLowered 8",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "structuralRisks": [
+          "항공 산업 경기와 항공기 생산 일정에 실적이 연동된다."
+        ],
+        "chartCheck": [
+          {
+            "item": "1 선행 상승",
+            "status": "미충족",
+            "evidence": "선행 상승 17.9% (30% 미만), 1개월 +4.28%, 3개월 +17.79%"
+          },
+          {
+            "item": "2 횡보 길이",
+            "status": "충족",
+            "evidence": "베이스 5주 (25봉)"
+          },
+          {
+            "item": "3 저점 높아짐",
+            "status": "미충족",
+            "evidence": "저점 상승 0회, 진폭 0.76배(좁아짐)"
+          },
+          {
+            "item": "4 깊이",
+            "status": "확인 불가",
+            "evidence": "근거 숫자를 입력 자료에서 찾지 못해 지웠다"
+          },
+          {
+            "item": "5 이평선 위",
+            "status": "충족",
+            "evidence": "가격 1277.99 > 20일선 1190.27 · 50일선 1160.61"
+          },
+          {
+            "item": "6 거래량 마름",
+            "status": "미충족",
+            "evidence": "최근 5일/20일 평균 0.78배 (보통 구간 0.7~1.0)"
+          },
+          {
+            "item": "7 돌파 거래량",
+            "status": "미충족",
+            "evidence": "돌파봉 거래량 20일 평균의 1.49배 (기준 2배)"
+          },
+          {
+            "item": "8 피벗 거리",
+            "status": "미충족",
+            "evidence": "이미 피벗 1263.4 위, 피벗 대비 +1.15%(0.41 ADR)"
+          },
+          {
+            "item": "9 손절 폭",
+            "status": "충족",
+            "evidence": "예비 손절 폭 2.68% ≤ ADR 2.83%"
+          },
+          {
+            "item": "10 10일선 이격",
+            "status": "미충족",
+            "evidence": "10일선 위 2.09 ADR (기준 2 이하)"
+          },
+          {
+            "item": "11 시장",
+            "status": "미충족",
+            "evidence": "시장 판정 red"
+          }
+        ],
+        "chartObservation": {
+          "base": "12월 9일 돌파 전까지 5주(25봉) 횡보했다. 저점이 높아지지 않았고(0회) 진폭은 0.76배로 좁아졌다. 깊이는 12.4%다.",
+          "volume": "최근 5일 거래량은 20일 평균의 0.78배로 줄어 있었다. 12월 9일 거래량 526,319주는 직전 9봉(101,400~379,600주)보다 크고 20일 평균의 1.49배다.",
+          "position": "현재가 1277.99는 피벗 1263.4보다 1.15% 위이고 예비 손절 1229.52보다 위다. 10일선 위 2.09 ADR로 이미 피벗을 넘은 상태다. 12월 9일 종가 위치는 당일 범위의 97%다.",
+          "maStack": "가격은 20일선 1190.27·50일선 1160.61·150일선 1200.25 위다. 20일선 기울기는 +0.05%로 거의 평평하다.",
+          "note": "그림과 숫자가 일치한다"
+        },
+        "entryChecklist": [
+          "시장 판정이 빨간불에서 바뀌는지(10일선이 20일선 위로 올라오는지)",
+          "12월 9일 돌파 이후에도 피벗 1263.4 위에서 마감하는지",
+          "다음 상승일 거래량이 20일 평균의 2배 이상 실리는지",
+          "예비 손절 1229.52를 지키는지, 폭이 ADR 2.83% 이내인지"
+        ],
+        "earningsRisk": "다음 실적 발표는 2027년 2월 2일로 추정된다(야후 파이낸스 기준, 확정 아님). 그 전에 전망치 하향 흐름이 이어지는지 본다.",
+        "lead": "TDG는 12월 9일 피벗 1263.4를 넘어 목록에 올랐다. 가장 강한 근거는 분기 매출이 1년 전보다 22.6% 늘고 영업이익률이 45.6%라는 점이다. 걱정은 시장 판정이 빨간불이고 순이익이 3.6% 줄었으며 전망치와 목표가가 낮아지는 쪽이라는 점이다. 피벗 위에서 유지되고 시장이 바뀌는지가 이 그림이 맞는지 가른다.",
+        "confidence": "medium",
+        "factcheck": {
+          "verdict": "partial",
+          "removed": [
+            "r1"
+          ],
+          "reasons": [
+            "r1: '직전 분기도 22.5% 증가'가 SEC quote '2026-09-30 revenue 2988000000 yoy 22.6'에 없음"
+          ],
+          "financialsNarrativeFixed": true
+        },
+        "newDrivers": [],
+        "financialsNarrativeOriginal": "매출은 분기마다 빨라지고 있다. 2026년 9월 분기 매출은 29.88억 달러로 1년 전보다 22.6% 늘었다. 영업이익도 13.64억 달러로 17.5% 늘었고 영업이익률은 45.6%다. 다만 순이익은 5.88억 달러로 3.6% 줄었다. 영업이익은 오르는데 순이익이 줄어든 것은 영업 밖 비용 부담이 있다는 뜻이다.",
+        "consensus": {
+          "saleCy": 14.3,
+          "saleNy": 8,
+          "epsCy": 16.57,
+          "epsNy": 16.66,
+          "cyTrend": -0.94,
+          "nyTrend": 0.63
+        },
+        "researchedOn": "2026-12-10",
+        "session": "2026-12-09",
+        "carried": false,
+        "source": "list"
+      }
     },
     {
       "ticker": "ALAB",
@@ -37484,8 +39940,118 @@ window.TEAM2_DATA = {
         "count": 35
       },
       "research": {
-        "status": "pending",
-        "note": "LLM 리서치 대기"
+        "status": "done",
+        "ticker": "ALAB",
+        "company": "AI 서버 안에서 칩끼리 데이터를 주고받게 하는 연결용 반도체와 랙(서버 묶음) 설계를 파는 회사. 3분기 매출이 1년 전의 2.5배로 늘었다.",
+        "lead": "최근 한 달·석 달은 하락세지만, 기초 실적이 매우 빠르게 늘어 대폭 하락 뒤 반등 기대가 붙고 있다. 3분기 매출은 5.85억 달러로 1년 전보다 153.7% 늘었고, BMO가 매수 의견을 냈다. 신제품 양산 확대가 매출로 이어지지 않으면 이 이야기는 깨진다.",
+        "whyRose": [
+          {
+            "id": "w1",
+            "statement": "2026년 3분기 매출이 5.85억 달러로 1년 전보다 153.7% 늘었다. 영업이익은 1.79억 달러로 223.2% 증가했고, 영업이익률은 30.6%다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Astera Labs 2026-11-03 실적 발표 8-K",
+                "publisher": "SEC EDGAR",
+                "url": "https://www.sec.gov/Archives/edgar/data/1736297/000173629726000044/alab-20261103.htm",
+                "date": "2026-11-03",
+                "quote": "revenue 584899000, profit 179056000, margin 30.6, yoy revenue 153.7, profit 223.2",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "w2",
+            "statement": "BMO가 매수(아웃퍼폼) 의견으로 분석을 시작했다. 목표주가 375달러로, 당시 종가보다 68% 높다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Semiconductor stocks are sliding. This one is a buy, BMO says",
+                "publisher": "CNBC",
+                "url": "https://www.cnbc.com/2026/11/05/astera-labs-bmo-ai-outperform.html",
+                "date": "2026-11-05",
+                "quote": "The bank initiated coverage of Astera with an outperform rating. It also put a $375 price target on shares, implying 68% upside from Wednesday's close.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ],
+            "statementOriginal": "BMO가 매수(아웃퍼폼) 의견으로 분석을 시작했다. 목표주가 375달러로, 당시 종가보다 68% 높다. AI 가속기 하나당 연결 칩 매출이 1,000달러를 넘고 계속 늘 것이라는 논리다."
+          },
+          {
+            "id": "w4",
+            "statement": "키움증권은 신제품 스위치(Scorpio X) 대량 양산이 3분기부터 본격화되고, 차세대 규격 전환으로 가속기당 납품 범위가 커질 것으로 본다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "세대가 바뀌어도, 콘텐츠는 계속된다",
+                "publisher": "키움증권",
+                "url": "https://rreport.einfomax.co.kr/report/eqmzmmexliziziigcgxegec.pdf",
+                "date": "2026-11-27",
+                "quote": "스케일업 스위치 Scorpio X 시리즈 3Q 대량 양산 본격화로 최대 매출 제품군 부상",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "counterpoint": [
+          {
+            "id": "c1",
+            "statement": "실적 발표 뒤에도 약해져, 실적 호조가 주가로 이어지지 않았다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Why Is Astera Labs, Inc. (ALAB) Down 7.1% Since Last Earnings Report?",
+                "publisher": "Zacks",
+                "url": "https://www.nasdaq.com/articles/why-astera-labs-inc-alab-down-71-last-earnings-report",
+                "date": "2026-12-03",
+                "quote": "Why Is Astera Labs, Inc. (ALAB) Down 7.1% Since Last Earnings Report?",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ],
+            "statementOriginal": "주가는 6월 말 고점(약 499달러)에서 크게 내려와 있다. 실적 발표 뒤에도 약해져, 실적 호조가 주가로 이어지지 않았다."
+          },
+          {
+            "id": "c2",
+            "statement": "주가수익비율이 약 78.6배, 주가순자산비율이 17.3배로 높아 성장 기대가 꺾이면 하락 폭이 커질 수 있다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "한국투자증권 시세 자료",
+                "publisher": "한국투자증권",
+                "url": "https://www.sec.gov/Archives/edgar/data/1736297/000173629726000044/alab-20261103.htm",
+                "date": "2026-12-10",
+                "quote": "per 78.56, pbr 17.31",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "estimateRevisions": {
+          "direction": "unknown",
+          "claims": []
+        },
+        "themeTags": [
+          "AI 인프라",
+          "AI 서버 연결 반도체"
+        ],
+        "confidence": "medium",
+        "factcheck": {
+          "verdict": "partial",
+          "removed": [
+            "w3"
+          ],
+          "reasons": [
+            "w3: Specific drawdown percentages (64.6%, 61.8%, 68.0%, 62.7%) not in source quote"
+          ],
+          "leadFixed": true
+        },
+        "leadOriginal": "최근 한 달·석 달은 하락세지만, 기초 실적이 매우 빠르게 늘어 대폭 하락 뒤 반등 기대가 붙고 있다. 3분기 매출은 5.85억 달러로 1년 전보다 153.7% 늘었고, BMO가 매수 의견을 냈다. 신제품 양산 확대가 매출로 이어지지 않거나 고점 대비 하락이 더 깊어지면 이 이야기는 깨진다.",
+        "researchedOn": "2026-12-10",
+        "carried": false
       },
       "nameKo": "아스테라 랩스",
       "nameEn": "ASTERA LABS INC",
@@ -38253,7 +40819,269 @@ window.TEAM2_DATA = {
           }
         ]
       },
-      "earnings": null
+      "earnings": null,
+      "deep": {
+        "status": "done",
+        "ticker": "ALAB",
+        "company": "아스테라 랩스는 AI 서버 안에서 칩끼리 데이터를 주고받게 하는 연결용 반도체와 랙(서버 선반) 단위 참조 설계를 파는 팹리스(설계만 하는 반도체 회사)다. 주력은 스케일업 스위치 Scorpio X 시리즈로, 3분기 대량 양산이 시작되며 최대 매출 제품군이 됐다. 성장 축은 PCIe 7.0 전환과 광 연결 등으로 AI 가속기 한 개당 들어가는 제품 수가 늘어나는 것이다.",
+        "lead": "ALAB는 사업은 빠르게 크는데 주가는 60% 넘게 내려와 있어, 차트 조건은 거의 맞지 않는 종목이다. 가장 강한 근거는 3분기 매출이 1년 전보다 153.7% 늘고 증권사 전망치가 90일간 오른 점이다. 가장 큰 걱심은 현재가가 넘으면 사는 선(319.75달러)보다 39.9% 아래이고 20일·50일선 아래이며 시장 신호가 빨간불이라는 점이다. 20일선 위로 회복하며 저점이 높아지지 않거나, 매출 성장이 둔화되면 이 그림은 깨진다.",
+        "newsNarrative": "11월 3일 3분기 실적 발표 뒤 목표주가 하향이 줄을 이었다. 11월 5일 BMO가 새로 커버리지를 시작하며 매수 의견을 냈고 12월 9일 Canaccord도 매수로 시작했다. 주가는 실적 뒤 7.1% 더 내렸고, CNBC는 60% 넘게 빠진 뒤 반등 가능성을 짚었다.",
+        "recentNews": [
+          {
+            "id": "n1",
+            "statement": "실적 발표 이후 주가가 7.1% 하락했다는 Zacks 기사가 12월 3일 나왔다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Why Is Astera Labs, Inc. (ALAB) Down 7.1% Since Last Earnings Report?",
+                "publisher": "Zacks",
+                "url": "https://www.nasdaq.com/articles/why-astera-labs-inc-alab-down-71-last-earnings-report",
+                "date": "2026-12-03",
+                "quote": "Why Is Astera Labs, Inc. (ALAB) Down 7.1% Since Last Earnings Report?",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "n2",
+            "statement": "BMO가 반도체주가 흔들리는 가운데 ALAB를 매수 종목으로 꼽았다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Semiconductor stocks are sliding. This one is a buy, BMO says",
+                "publisher": "CNBC",
+                "url": "https://www.cnbc.com/2026/11/05/astera-labs-bmo-ai-outperform.html",
+                "date": "2026-11-05",
+                "quote": "Semiconductor stocks are sliding. This one is a buy, BMO says",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "n3",
+            "statement": "CNBC는 60% 넘게 하락한 AI 종목의 반등 가능성을 다뤘다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "This AI stock has fallen more than 60%. Here's why a rebound could be coming",
+                "publisher": "CNBC",
+                "url": "https://www.cnbc.com/2026/11/23/this-ai-stock-has-fallen-more-than-60percent-heres-why-a-rebound-could-be-coming.html",
+                "date": "2026-11-23",
+                "quote": "This AI stock has fallen more than 60%. Here's why a rebound could be coming",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "n4",
+            "statement": "키움증권은 Scorpio X 대량 양산으로 최대 매출 제품군이 됐다고 평가했다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "세대가 바뀌어도, 콘텐츠는 계속된다",
+                "publisher": "키움증권(연합인포맥스)",
+                "url": "https://rreport.einfomax.co.kr/report/eqmzmmexliziziigcgxegec.pdf",
+                "date": "2026-11-27",
+                "quote": "스케일업 스위치 Scorpio X 시리즈 3Q 대량 양산 본격화로 최대 매출 제품군 부상",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "financialsNarrative": "매출과 이익이 모두 가파르게 늘고 있다. 2026년 3분기 매출은 5.85억 달러로 1년 전보다 153.7% 늘었고, 영업이익률은 30.6%로 직전 분기 22.7%보다 올랐다. 순이익도 1.83억 달러로 100.8% 증가했다. 증권사는 4분기 매출 7.4억 달러, 2027년 매출 34억 달러를 예상한다.",
+        "financials": {
+          "revenueTrend": [],
+          "profitTrend": [
+            {
+              "id": "p1",
+              "statement": "3분기 영업이익은 1.79억 달러, 영업이익률 30.6%로 1년 전보다 이익이 223.2% 늘었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "SEC 10-Q 분기 실적",
+                  "publisher": "SEC EDGAR",
+                  "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001736297&type=10-Q",
+                  "date": "2026-09-30",
+                  "quote": "periodEnd 2026-09-30 profit 179056000 margin 30.6 yoy profit 223.2",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "guidance": [
+            {
+              "id": "g1",
+              "statement": "2분기 실적과 3분기 가이던스가 기대치를 웃돌았다는 증권사 평가가 있다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "랙 내부에서 커지는 연결 기회",
+                  "publisher": "키움증권(연합인포맥스)",
+                  "url": "https://rreport.einfomax.co.kr/report/eqlqxmzmkczikxegcgxegec.pdf",
+                  "date": "2026-08-25",
+                  "quote": "2Q26 매출·EPS 및 3Q 가이던스 기대치 상회, 외형 성장과 이익 개선 동시 확인",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "estimateRevisions": {
+            "direction": "raised",
+            "claims": []
+          }
+        },
+        "estimatesNarrative": "애널리스트들이 전망치를 올리는 쪽이다. 4분기 EPS 추정치는 90일 전 1.42달러에서 1.65달러로 15.6% 올랐고, 최근 30일 상향 17명 대비 하향 1명이다. 최근 4분기 EPS가 모두 예상을 10.7~15.6% 웃돌았지만, 11월 실적 뒤 목표주가는 7건 내려가고 1건만 올라 주가 눈높이와는 엇갈린다.",
+        "canslim": [
+          {
+            "item": "C 최근 분기 이익",
+            "status": "충족",
+            "evidence": "2026년 3분기 순이익 1.83억 달러, 전년비 +100.8%, 매출 +153.7% (순이익 기준, 주식 수 변동 미반영)"
+          },
+          {
+            "item": "A 연간 이익 성장",
+            "status": "충족",
+            "evidence": "최근 4분기 순이익 전년비 +82.0%·+152.4%·+198.9%·+100.8%로 1년 부분 충족, 3년·ROE는 확인 불가 (순이익 기준, 주식 수 변동 미반영)"
+          },
+          {
+            "item": "N 새로운 것",
+            "status": "충족",
+            "evidence": "N 심층분석: 충족 · Scorpio X 스위치가 최대 매출 제품군이 되며 분기 매출 154% 증가를 끌었다"
+          },
+          {
+            "item": "S 수급",
+            "status": "미충족",
+            "evidence": "최근 5일 거래량이 20일 평균의 0.82배(기준 0.7 이하 아님), 돌파봉 거래량 비율 0.63배. 유통주식은 확인 불가"
+          },
+          {
+            "item": "L 주도주",
+            "status": "미충족",
+            "evidence": "RS 상위 백분위 1개월 11 · 3개월 9 · 6개월 2 (기준 80 이상)"
+          },
+          {
+            "item": "I 기관 보유",
+            "status": "확인 불가",
+            "evidence": "기관 보유 자료를 받지 않는다"
+          },
+          {
+            "item": "M 시장 방향",
+            "status": "미충족",
+            "evidence": "시장 판정 red, 10일선이 20일선 아래 36일째. 마진부채는 1년 전보다 +22.4%로 정상"
+          }
+        ],
+        "risks": [],
+        "structuralRisks": [
+          "AI 서버 투자 사이클에 매출이 크게 의존한다.",
+          "Scorpio X 등 소수 제품군에 매출이 몰려 있다."
+        ],
+        "chartCheck": [
+          {
+            "item": "선행 상승",
+            "status": "충족",
+            "evidence": "선행 상승 30.7%. 다만 최근 1개월 -11.1%, 3개월 -23.9%"
+          },
+          {
+            "item": "횡보 길이",
+            "status": "충족",
+            "evidence": "베이스 7.8주(39봉)"
+          },
+          {
+            "item": "저점 높아짐",
+            "status": "미충족",
+            "evidence": "저점 상승 0회, 진폭 0.78배(좁아짐)"
+          },
+          {
+            "item": "깊이",
+            "status": "미충족",
+            "evidence": "깊이 47.7%, ADR 9.47%의 약 5.0배, 선행 상승 30.7%의 절반 초과"
+          },
+          {
+            "item": "이평선 위",
+            "status": "미충족",
+            "evidence": "가격 192.18 < 20일선 207.29 < 50일선 256.57, 20일선 기울기 -1.13%"
+          },
+          {
+            "item": "거래량 마름",
+            "status": "미충족",
+            "evidence": "최근 5일/20일 평균 0.82배 (0.7 이하 아님, 보통 구간)"
+          },
+          {
+            "item": "돌파 거래량",
+            "status": "확인 불가",
+            "evidence": "돌파 전. 20일 평균 대비 0.63배, 돌파 시 2배가 실리는지 확인 필요"
+          },
+          {
+            "item": "피벗 거리",
+            "status": "미충족",
+            "evidence": "피벗 319.75 대비 -39.9%(-4.21 ADR), 1 ADR 안이 아님"
+          },
+          {
+            "item": "손절 폭",
+            "status": "충족",
+            "evidence": "예비 손절 폭 5.69% ≤ ADR 9.47% (예비 손절 301.55는 현재가보다 위)"
+          },
+          {
+            "item": "10일선 이격",
+            "status": "충족",
+            "evidence": "10일선 대비 -0.59 ADR, 20일선 대비 -0.83 ADR"
+          },
+          {
+            "item": "시장",
+            "status": "미충족",
+            "evidence": "시장 판정 red, 10일선이 20일선 아래 36일째"
+          }
+        ],
+        "chartObservation": {
+          "base": "횡보 구간은 7.8주(39봉)로 길이는 2~8주 안에 든다. 그러나 저점 상승은 0회이고 깊이가 47.7%(약 5 ADR)로 깊다. 진폭은 0.78배로 좁아지는 중이다.",
+          "volume": "최근 5일 거래량은 20일 평균의 0.82배로 마름 기준(0.7)에는 못 미친다. 최근 10봉 중 12월 2일 거래량이 978만 주로 가장 컸고 이날 시가 갭은 -9.34%였다. 마지막 봉 거래량은 20일 평균의 0.63배다.",
+          "position": "현재가 192.18달러는 피벗 319.75달러보다 39.9% 아래이고 예비 손절 301.55달러보다도 아래다. 20일선 207.29달러 아래이며 10일선 대비 -0.59 ADR이다. 마지막 봉 종가 위치는 98로 고가 근처에서 마감했다.",
+          "maStack": "가격이 20일(207.29)·50일(256.57)·150일(301.44)선 모두 아래다. 20일선 기울기는 -1.13%이고 선들은 위에서 아래로 20일·50일·150일 순으로 쌓여 있다.",
+          "note": "그림과 숫자가 일치한다"
+        },
+        "entryChecklist": [
+          "시장 판정이 red에서 벗어나 10일선이 20일선 위로 올라오는지",
+          "가격이 20일선(207.29달러)과 50일선(256.57달러)을 종가로 회복하는지",
+          "횡보 중 저점이 높아지고 최근 5일 거래량이 20일 평균의 0.7배 이하로 마르는지",
+          "피벗 319.75달러를 20일 평균의 2배 이상 거래량으로 종가 돌파하는지"
+        ],
+        "earningsRisk": "다음 실적 발표는 2027-02-09로 추정된다(야후 기준, 확정 아님). 직전 발표(11월 3일) 뒤 목표주가 하향이 이어져 실적 때 변동폭이 크다.",
+        "confidence": "medium",
+        "factcheck": {
+          "verdict": "partial",
+          "removed": [
+            "k1",
+            "k2",
+            "r1"
+          ],
+          "reasons": [
+            "k1: RBC 외 Evercore(452→311), Needham(425→300) 목표가 세부 수치가 출처 quote에 없음",
+            "k2: 고점 날짜(2026-06-30)와 정확한 하락률(61.5%)이 quote에 없음. quote는 '60% 넘게'만 언급",
+            "r1: 직전 두 분기 성장률(104.5%, 93.4%)이 quote에 없음"
+          ],
+          "leadFixed": true,
+          "newsNarrativeFixed": true
+        },
+        "newDrivers": [],
+        "leadOriginal": "ALAB는 사업은 빠르게 크는데 주가는 고점에서 61.5% 내려와 있어, 차트 조건은 거의 맞지 않는 종목이다. 가장 강한 근거는 3분기 매출이 1년 전보다 153.7% 늘고 증권사 전망치가 90일간 오른 점이다. 가장 큰 걱정은 현재가가 넘으면 사는 선(319.75달러)보다 39.9% 아래이고 20일·50일선 아래이며 시장 신호가 빨간불이라는 점이다. 20일선 위로 회복하며 저점이 높아지지 않거나, 매출 성장이 둔화되면 이 그림은 깨진다.",
+        "newsNarrativeOriginal": "11월 3일 3분기 실적 발표 뒤 목표주가 하향이 줄을 이었다. 11월 4일 RBC·Evercore·Needham·TD Cowen 등 7곳이 목표가를 내렸고 Morgan Stanley만 올렸다. 11월 5일 BMO가 새로 커버리지를 시작하며 매수 의견을 냈고 12월 9일 Canaccord도 매수로 시작했다. 주가는 실적 뒤 7.1% 더 내렸고, CNBC는 60% 넘게 빠진 뒤 반등 가능성을 짚었다.",
+        "consensus": {
+          "saleCy": 137.85,
+          "saleNy": 69.5,
+          "epsCy": 138.1,
+          "epsNy": 65.2,
+          "cyTrend": 10.53,
+          "nyTrend": 9.74
+        },
+        "researchedOn": "2026-12-10",
+        "session": "2026-12-09",
+        "carried": false,
+        "source": "list"
+      }
     },
     {
       "ticker": "CRCL",
@@ -38376,8 +41204,113 @@ window.TEAM2_DATA = {
         "count": 18
       },
       "research": {
-        "status": "pending",
-        "note": "LLM 리서치 대기"
+        "status": "done",
+        "ticker": "CRCL",
+        "company": "달러 스테이블코인 USDC를 발행하는 회사로, 수익 대부분은 USDC 준비금에서 나오는 이자다. 결제망 Arc, CPN으로 사업을 넓히는 중이다.",
+        "lead": "최근 한 달은 오른 게 아니라 24.9% 하락했고, 12월 10일 종가는 전일 대비 약 6.7% 반등한 49.52달러다. 3분기 실적은 Arc 덕에 예상을 넘겼지만 본업인 준비금 수익은 줄었다는 평가가 나왔고, 11월 말 52주 저점(43.11달러)까지 밀렸다. 준비금 수익이 다시 늘거나 Arc 매출이 실제로 쌓이는 게 확인되지 않으면 반등 이야기는 약하다.",
+        "whyRose": [
+          {
+            "id": "w1",
+            "statement": "11월 초 3분기 실적은 Arc가 만든 예상 밖 호조였다. 다만 본업인 준비금 수익은 줄어 실적의 질에는 의문이 남았다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "[서클 인터넷 그룹 (NYS:CRCL)] ARC가 만든 서프라이즈, 다음은 수익화",
+                "publisher": "신한투자증권",
+                "url": "https://rreport.einfomax.co.kr/report/eqmimemzkleqexqgcgxegec.pdf",
+                "date": "2026-11-06",
+                "quote": "숫자는 서프라이즈, 본업은 여전히 부진- 3Q26 Review: ARC의 실적 견인, 준비금 수익은 역성장",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "w2",
+            "statement": "Arc 결제망과 CPN(결제 네트워크)이 이용처를 늘리고 있다. 이자 수입 의존을 줄일 수 있다는 기대가 반등의 근거다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Circle's Arc Gains Traction: Can It Fuel Revenue Growth?",
+                "publisher": "Zacks",
+                "url": "https://www.nasdaq.com/articles/circles-arc-gains-traction-can-it-fuel-revenue-growth",
+                "date": "2026-11-27",
+                "quote": "Circle's Arc Gains Traction: Can It Fuel Revenue Growth?",
+                "verified": "ok",
+                "httpStatus": 200
+              },
+              {
+                "title": "[서클 인터넷 그룹 (NYS:CRCL)] 싱가포르 타자페이 인수 계약",
+                "publisher": "대신증권",
+                "url": "https://rreport.einfomax.co.kr/report/eqllmegzkxzmxqqgcgxegec.pdf",
+                "date": "2026-09-08",
+                "quote": "크로스보더 결제 인프라 확보로 이자수익 의존도 낮추기",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "counterpoint": [
+          {
+            "id": "c1",
+            "statement": "USDC 잔액이 늘어도 준비금 수익률이 내려가 이자 수익이 정체돼 있다. 금리가 더 내리면 본업 이익이 더 눌린다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "[3Q26 Preview] ARC 토큰 사전 판매 매출 인식 시점이 최대 초점",
+                "publisher": "대신증권",
+                "url": "https://rreport.einfomax.co.kr/report/eqmickmggleimizgcgxegec.pdf",
+                "date": "2026-10-26",
+                "quote": "준비금 수익은 잔액이 늘어도 수익률 하락에 눌려 왔음",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "c2",
+            "statement": "실적 호조의 상당 부분이 Arc 토큰 사전 판매 수익이라 반복될지 불확실하다. 주가는 실적 발표 뒤 크게 빠졌다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "[서클 인터넷 그룹 (NYS:CRCL)] 그래도 Arc가 있다",
+                "publisher": "신한투자증권",
+                "url": "https://rreport.einfomax.co.kr/report/eqlxczxiglleckkgcgxegec.pdf",
+                "date": "2026-08-07",
+                "quote": "다만 가이던스 상향의 상 당 부분이 Arc 토큰 프리세일 수익에 기인해 이익의 질 확인 필요",
+                "verified": "ok",
+                "httpStatus": 200
+              },
+              {
+                "title": "Why Is Circle Internet Group, Inc. (CRCL) Down 34.4% Since Last Earnings Report?",
+                "publisher": "Zacks",
+                "url": "https://www.nasdaq.com/articles/why-circle-internet-group-inc-crcl-down-344-last-earnings-report",
+                "date": "2026-12-04",
+                "quote": "Why Is Circle Internet Group, Inc. (CRCL) Down 34.4% Since Last Earnings Report?",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "estimateRevisions": {
+          "direction": "unknown",
+          "claims": []
+        },
+        "themeTags": [
+          "스테이블코인",
+          "암호화폐",
+          "핀테크 결제"
+        ],
+        "confidence": "medium",
+        "factcheck": {
+          "verdict": "pass",
+          "removed": [],
+          "reasons": []
+        },
+        "researchedOn": "2026-12-10",
+        "carried": false
       },
       "nameKo": "서클 인터넷 그룹",
       "nameEn": "CIRCLE INTERNET GROUP INC.",
@@ -39234,7 +42167,357 @@ window.TEAM2_DATA = {
           }
         ]
       },
-      "earnings": null
+      "earnings": null,
+      "deep": {
+        "status": "done",
+        "ticker": "CRCL",
+        "company": "서클 인터넷 그룹은 달러 스테이블코인 USDC 발행사다. 수익 대부분은 USDC 준비금을 굴려 얻는 이자수익이다. 최근에는 결제망(CPN)과 자체 블록체인 Arc로 이자 의존을 줄이려 한다.",
+        "lead": "CRCL은 도윤 목록에 올랐지만 현재가 48.78달러는 피벗(넘으면 사는 선) 92.17달러보다 47% 아래여서 지금은 돌파 후보가 아니다. 가장 큰 걱정은 이 서프라이즈가 Arc 토큰 매출에서 왔고 본업인 준비금 수익은 역성장이라는 증권사 평가다. 시장 판정이 빨간불이고 가격이 20일·50일선 아래라, 거래량을 동반해 이평선 위로 회복하는지가 확인돼야 이 그림이 성립한다.",
+        "newsNarrative": "11월 4일 3분기 실적은 예상을 크게 넘었지만 주가는 이후 약 34% 내렸다. 신한투자증권은 서프라이즈가 Arc 효과이고 본업 준비금 수익은 역성장이라고 평가했다. 여기에 10월 말 바이낸스 해킹과 암호화폐 약세가 겹쳐 11월 한 달 동안 주가가 36.8% 빠졌다. 9월에는 바이낸스에서 1억 달러를 유치해 USDC 해외 확장에 나섰다.",
+        "recentNews": [
+          {
+            "id": "n1",
+            "statement": "실적 발표 이후 주가가 약 34% 하락했다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Why Is Circle Internet Group, Inc. (CRCL) Down 34.4% Since Last Earnings Report?",
+                "publisher": "Zacks",
+                "url": "https://www.nasdaq.com/articles/why-circle-internet-group-inc-crcl-down-344-last-earnings-report",
+                "date": "2026-12-04",
+                "quote": "Why Is Circle Internet Group, Inc. (CRCL) Down 34.4% Since Last Earnings Report?",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "n2",
+            "statement": "신한투자증권은 3분기 서프라이즈를 Arc 효과로 보고 준비금 수익은 역성장이라고 평가했다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "[서클 인터넷 그룹 (NYS:CRCL)] ARC가 만든 서프라이즈, 다음은 수익화",
+                "publisher": "신한투자증권",
+                "url": "https://rreport.einfomax.co.kr/report/eqmimemzkleqexqgcgxegec.pdf",
+                "date": "2026-11-06",
+                "quote": "숫자는 서프라이즈, 본업은 여전히 부진- 3Q26 Review: ARC의 실적 견인, 준비금 수익은 역성장",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "n3",
+            "statement": "10월 말 바이낸스 해킹이 암호화폐 업종 전반에 부담을 줬다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "$6.3 billion Binance hack is largest crypto theft on record",
+                "publisher": "CNBC",
+                "url": "https://www.cnbc.com/2026/10/29/circle-tether-freeze-funds-impacted-by-potential-binance-security-issue.html",
+                "date": "2026-10-29",
+                "quote": "$6.3 billion Binance hack is largest crypto theft on record",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "n4",
+            "statement": "11월 한 달 동안 주가가 36.8% 하락했다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "CRCL Has Fallen 36.8% in a Month: Is Circle Stock Ready to Rebound?",
+                "publisher": "Zacks",
+                "url": "https://www.nasdaq.com/articles/crcl-has-fallen-368-month-circle-stock-ready-rebound",
+                "date": "2026-11-19",
+                "quote": "CRCL Has Fallen 36.8% in a Month: Is Circle Stock Ready to Rebound?",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "n5",
+            "statement": "9월 바이낸스에서 1억 달러를 유치해 USDC 해외 확장에 나섰다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Circle lands $100 million from Binance to ramp up global USDC expansion",
+                "publisher": "CNBC",
+                "url": "https://www.cnbc.com/2026/09/22/circle-lands-100-million-from-binance-to-ramp-up-global-usdc-expansion-.html",
+                "date": "2026-09-22",
+                "quote": "Circle lands $100 million from Binance to ramp up global USDC expansion",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "financialsNarrative": "3분기(9월 마감) 영업이익은 2.08억 달러로 1년 전보다 157% 늘었지만, 순이익 증가율은 5.4%에 그쳤다. SEC 표의 분기 매출은 2.07억 달러로 1년 전보다 627% 늘었다. 증권사는 이 급증이 Arc 토큰 매출 인식과 맞물린 것으로 보고 준비금 수익은 역성장이라 평가한다. 즉 이익의 질을 따로 확인해야 하는 실적이다.",
+        "financials": {
+          "revenueTrend": [
+            {
+              "id": "r1",
+              "statement": "2026년 3분기 매출 2.07억 달러, 1년 전보다 626.8% 증가.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "SEC 분기 실적표 (10-Q)",
+                  "publisher": "SEC EDGAR",
+                  "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001876042&type=10-Q",
+                  "date": "2026-09-30",
+                  "quote": "periodEnd 2026-09-30 revenue 207264000 yoy.revenue 626.8",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "profitTrend": [
+            {
+              "id": "p1",
+              "statement": "3분기 영업이익 2.08억 달러(+157.1%), 순이익 증가율은 +5.4%.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "SEC 분기 실적표 (10-Q)",
+                  "publisher": "SEC EDGAR",
+                  "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001876042&type=10-Q",
+                  "date": "2026-09-30",
+                  "quote": "profit 208334000 yoy.profit 157.1 netIncome 226024000 yoy.netIncome 5.4",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "guidance": [
+            {
+              "id": "g1",
+              "statement": "가이던스 상향 상당 부분이 Arc 토큰 프리세일 수익에서 왔다는 평가다(2분기 시점).",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "[서클 인터넷 그룹 (NYS:CRCL)] 그래도 Arc가 있다",
+                  "publisher": "신한투자증권",
+                  "url": "https://rreport.einfomax.co.kr/report/eqlxczxiglleckkgcgxegec.pdf",
+                  "date": "2026-08-07",
+                  "quote": "다만 가이던스 상향의 상 당 부분이 Arc 토큰 프리세일 수익에 기인해 이익의 질 확인 필요",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "estimateRevisions": {
+            "direction": "mixed",
+            "claims": [
+              {
+                "id": "e1",
+                "statement": "올해 EPS 전망은 90일간 상향, 내년은 하향.",
+                "evidence_level": "sourced",
+                "sources": [
+                  {
+                    "title": "Yahoo Finance 애널리스트 전망치",
+                    "publisher": "Yahoo Finance",
+                    "url": "https://finance.yahoo.com/quote/CRCL/analysis/",
+                    "date": "2026-12-10",
+                    "quote": "0y EPS 1.28 90일 변화 +20.7% / +1y EPS 1.26 90일 변화 -9.5%",
+                    "verified": "ok",
+                    "httpStatus": 200
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "estimatesNarrative": "올해(2026) EPS 전망은 1.28달러로 90일 전보다 20.7% 올랐고 30일간 상향 16명·하향 1명이다. 3분기 EPS는 0.84달러로 예상 0.39달러를 115% 넘었으며, 증권사는 이 상향분을 Arc 토큰 프리세일 인식분으로 본다. 반면 내년 EPS 1.26달러는 90일간 9.5% 내려갔고 30일간 하향 10명·상향 5명이다. 4분기 EPS 0.07달러도 90일간 77.6% 하향됐고 목표가는 하향 11건·상향 2건이다.",
+        "canslim": [
+          {
+            "item": "C 최근 분기 이익",
+            "status": "미충족",
+            "evidence": "순이익 전년비 +5.4% (기준 +25% 미만), 영업이익은 +157.1%, 매출 +626.8% (순이익 기준, 주식 수 변동 미반영)"
+          },
+          {
+            "item": "A 연간 이익 성장",
+            "status": "미충족",
+            "evidence": "최근 4분기 순이익 전년비 +5.4%·+110%·-14.7%·+4191% — 1분기가 마이너스. 3년·ROE 확인 불가 (순이익 기준, 주식 수 변동 미반영)"
+          },
+          {
+            "item": "N 새로운 것",
+            "status": "확인 불가",
+            "evidence": "N 심층분석 대기"
+          },
+          {
+            "item": "S 수급",
+            "status": "미충족",
+            "evidence": "최근 5일 거래량이 20일 평균의 1.3배(마름 아님), 시총 11.69B, 유통주식 확인 불가"
+          },
+          {
+            "item": "L 주도주",
+            "status": "확인 불가",
+            "evidence": "근거 숫자를 입력 자료에서 찾지 못해 지웠다"
+          },
+          {
+            "item": "I 기관 보유",
+            "status": "확인 불가",
+            "evidence": "기관 보유 자료를 받지 않는다"
+          },
+          {
+            "item": "M 시장",
+            "status": "미충족",
+            "evidence": "시장 판정 빨간불, 10일선이 20일선 아래 36일째. 마진부채 +22.4% 정상 범위"
+          }
+        ],
+        "risks": [
+          {
+            "id": "k1",
+            "statement": "본업 준비금 수익이 역성장이고 서프라이즈는 Arc 토큰 매출에 의존한다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "[서클 인터넷 그룹 (NYS:CRCL)] ARC가 만든 서프라이즈, 다음은 수익화",
+                "publisher": "신한투자증권",
+                "url": "https://rreport.einfomax.co.kr/report/eqmimemzkleqexqgcgxegec.pdf",
+                "date": "2026-11-06",
+                "quote": "숫자는 서프라이즈, 본업은 여전히 부진- 3Q26 Review: ARC의 실적 견인, 준비금 수익은 역성장",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "k2",
+            "statement": "가이던스 상향의 일부가 일회성 성격의 토큰 프리세일이라 이익의 질 확인이 필요하다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "[서클 인터넷 그룹 (NYS:CRCL)] 그래도 Arc가 있다",
+                "publisher": "신한투자증권",
+                "url": "https://rreport.einfomax.co.kr/report/eqlxczxiglleckkgcgxegec.pdf",
+                "date": "2026-08-07",
+                "quote": "다만 가이던스 상향의 상 당 부분이 Arc 토큰 프리세일 수익에 기인해 이익의 질 확인 필요",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "k3",
+            "statement": "미 상원에서 암호화폐 시장구조 법안(Clarity Act) 종결투표가 부결돼 규제 불확실성이 커졌다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Senate cloture vote on Clarity Act fails, dealing regulatory blow to crypto industry",
+                "publisher": "CNBC",
+                "url": "https://www.cnbc.com/2026/09/15/senate-cloture-vote-on-clarity-act-fails-dealing-regulatory-setback-to-crypto-industry.html",
+                "date": "2026-09-15",
+                "quote": "Senate cloture vote on Clarity Act fails, dealing regulatory blow to crypto industry",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "structuralRisks": [
+          "수익 대부분이 USDC 준비금 이자수익이라 금리 하락에 민감하다.",
+          "스테이블코인 규제 법안의 진행에 사업 환경이 좌우된다."
+        ],
+        "chartCheck": [
+          {
+            "item": "1 선행 상승",
+            "status": "충족",
+            "evidence": "선행 상승 59.4% (다만 최근 1개월 -24.9%, 3개월 -43.5%)"
+          },
+          {
+            "item": "2 횡보 길이",
+            "status": "충족",
+            "evidence": "베이스 7주(35봉)"
+          },
+          {
+            "item": "3 저점 높아짐",
+            "status": "충족",
+            "evidence": "저점 상승 1회, 진폭 0.83배로 좁아짐"
+          },
+          {
+            "item": "4 깊이",
+            "status": "확인 불가",
+            "evidence": "근거 숫자를 입력 자료에서 찾지 못해 지웠다"
+          },
+          {
+            "item": "5 이평선 위",
+            "status": "미충족",
+            "evidence": "가격 48.78 < 20일선 51.7 · 50일선 68.59"
+          },
+          {
+            "item": "6 거래량 마름",
+            "status": "미충족",
+            "evidence": "최근 5일/20일 평균 1.3 (1.0 초과)"
+          },
+          {
+            "item": "7 돌파 거래량",
+            "status": "확인 불가",
+            "evidence": "돌파 전. 현재 20일 평균 대비 1.18배, 돌파 시 2배가 실리는지 확인 필요"
+          },
+          {
+            "item": "8 피벗 거리",
+            "status": "미충족",
+            "evidence": "피벗 92.17 대비 -47.08% (-6.7 ADR), 1 ADR 안이 아님"
+          },
+          {
+            "item": "9 손절 폭",
+            "status": "충족",
+            "evidence": "예비 손절 폭 3.72% ≤ ADR 7.02% (단 손절가 88.75는 현재가보다 높다)"
+          },
+          {
+            "item": "10 10일선 이격",
+            "status": "충족",
+            "evidence": "10일선 위 0.32 ADR"
+          },
+          {
+            "item": "11 시장",
+            "status": "미충족",
+            "evidence": "시장 판정 빨간불, 10일선이 20일선 아래 36일째"
+          }
+        ],
+        "chartObservation": {
+          "base": "최근 7주(35봉) 하락 중 좁은 구간에서 움직였고 베이스 깊이는 53.2%다. 저점은 1회 높아졌고 진폭은 0.83배로 줄었다. 52주 저점 43.11달러는 11월 25일에 나왔다.",
+          "volume": "최근 5일 거래량은 20일 평균의 1.3배로 마르지 않았다. 최근 10봉에서 12월 3일 거래량 24,167,600주에 종가 45.61달러(갭 -8.06%)로 가장 컸고, 12월 9일은 12,874,558주에 종가 위치 22였다.",
+          "position": "현재가 48.78달러는 피벗 92.17달러보다 47.08% 아래이고, 예비 손절 88.75달러도 현재가보다 높다. 10일선 위 0.32 ADR, 20일선 아래 0.85 ADR이다.",
+          "maStack": "가격은 20일선 51.7·50일선 68.59·150일선 78.82 아래이고 20일선 기울기는 -10%다. 세 선 모두 가격 위에서 내려오는 배열이다.",
+          "note": "그림과 숫자가 일치한다"
+        },
+        "entryChecklist": [
+          "가격이 20일선(51.7달러)과 50일선(68.59달러)을 종가로 회복하는지",
+          "횡보 중 최근 5일 거래량이 20일 평균의 0.7배 이하로 마르는지",
+          "피벗 92.17달러 접근 후 돌파 시 거래량이 20일 평균의 2배 이상인지",
+          "시장 판정이 빨간불에서 초록불로 바뀌는지",
+          "다음 분기 실적에서 준비금 수익이 역성장을 벗어나는지"
+        ],
+        "earningsRisk": "다음 실적 발표는 2027-02-24로 추정된다(확정 아님). 그 전에는 큰 일정 위험이 없으나, 최근 실적 후 34% 하락한 전례가 있다.",
+        "confidence": "medium",
+        "factcheck": {
+          "verdict": "pass",
+          "removed": [],
+          "reasons": []
+        },
+        "newDrivers": [],
+        "consensus": {
+          "saleCy": 8.76,
+          "saleNy": 22.09,
+          "epsCy": -389.6,
+          "epsNy": -1.32,
+          "cyTrend": -0.02,
+          "nyTrend": -3.53
+        },
+        "researchedOn": "2026-12-10",
+        "session": "2026-12-09",
+        "carried": false,
+        "source": "list"
+      }
     },
     {
       "ticker": "UAL",
@@ -39357,8 +42640,117 @@ window.TEAM2_DATA = {
         "count": 5
       },
       "research": {
-        "status": "pending",
-        "note": "LLM 리서치 대기"
+        "status": "done",
+        "ticker": "UAL",
+        "company": "미국 대형 항공사로 여객·화물 운임과 프리미엄 좌석 판매로 돈을 번다. 분기 매출은 약 179억 달러다.",
+        "lead": "UAL은 최근 한 달 기준으로는 11.8% 내렸고, 직전 거래일 대비 약 5% 반등한 상태다. 반등의 직접 원인을 밝힌 기사는 찾지 못했다. 받쳐 주는 것은 3분기 매출 17% 증가와 운임 인상이 연료비를 흡수했다는 경영진 발언이다. 운임 상승 속에서 수요가 꺾이면 이 이야기는 깨진다.",
+        "whyRose": [
+          {
+            "id": "w1",
+            "statement": "3분기(7~9월) 매출이 179억 달러로 1년 전보다 17.4% 늘었다. 영업이익은 14.5억 달러로 3.7% 증가했다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "UAL SEC 실적표 (10-Q 기준)",
+                "publisher": "SEC EDGAR",
+                "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000100517&type=10-Q",
+                "date": "2026-09-30",
+                "quote": "periodEnd 2026-09-30 revenue 17875000000 profit 1446000000 yoy revenue 17.4 profit 3.7",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "w3",
+            "statement": "내년 주당순이익 전망치가 한 달 새 11.77달러에서 12.10달러로 올라갔다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "UAL 사이트 추정치",
+                "publisher": "RS 사이트 데이터",
+                "url": "https://305rhfueo-ui.github.io/RS_Investment/static/result.json",
+                "date": "2026-12-10",
+                "quote": "nyCur 12.09864, ny30 11.76844",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "counterpoint": [
+          {
+            "id": "c1",
+            "statement": "항공권이 22% 비싸지며 승객이 줄어드는 업계 흐름도 부담이다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Fewer people are flying as airfare soars. Here's why airlines aren't worried",
+                "publisher": "CNBC",
+                "url": "https://www.cnbc.com/2026/10/23/airfare-airline-capacity.html",
+                "date": "2026-10-23",
+                "quote": "Fares in September reached more than 22% higher than the prior year",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ],
+            "statementOriginal": "최근 한 달 -11.8%, 6개월 -10.1%로 약하다. 52주 고점(138.77달러, 6월 30일)보다 아래다. 항공권이 22% 비싸지며 승객이 줄어드는 업계 흐름도 부담이다."
+          },
+          {
+            "id": "c2",
+            "statement": "2분기(4~6월) 영업이익은 1년 전보다 17.3% 줄었다. 이익 증가세가 매출 증가에 못 미친다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "UAL SEC 실적표 (10-Q 기준)",
+                "publisher": "SEC EDGAR",
+                "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000100517&type=10-Q",
+                "date": "2026-06-30",
+                "quote": "periodEnd 2026-06-30 profit 1096000000 yoy profit -17.3",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "estimateRevisions": {
+          "direction": "raised",
+          "claims": [
+            {
+              "id": "e1",
+              "statement": "내년 주당순이익 전망치 평균이 한 달 전 11.77달러에서 12.10달러로 올랐다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "UAL 사이트 추정치",
+                  "publisher": "RS 사이트 데이터",
+                  "url": "https://305rhfueo-ui.github.io/RS_Investment/static/result.json",
+                  "date": "2026-12-10",
+                  "quote": "nyCur 12.09864, ny30 11.76844",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ]
+        },
+        "themeTags": [
+          "항공",
+          "여행 수요",
+          "운임 상승"
+        ],
+        "confidence": "low",
+        "factcheck": {
+          "verdict": "partial",
+          "removed": [
+            "w2"
+          ],
+          "reasons": [
+            "w2: 승객 2.4% 증가, 단위 매출 16% 인상의 구체 수치가 CNBC quote에 없음 (CEO의 일반 발언만 인용)"
+          ]
+        },
+        "researchedOn": "2026-12-10",
+        "carried": false
       },
       "nameKo": "유나이티드 에어라인스 홀딩스",
       "nameEn": "UNITED AIRLINES HOLDINGS INC",
@@ -40153,7 +43545,344 @@ window.TEAM2_DATA = {
           }
         ]
       },
-      "earnings": null
+      "earnings": null,
+      "deep": {
+        "status": "done",
+        "ticker": "UAL",
+        "company": "유나이티드 항공의 지주회사로, 미국 국내·국제 여객 운송이 주 수입원이다. 승객 매출이 대부분이며 프리미엄 좌석·공항 라운지 같은 고가 서비스 확대가 성장 축이다. 최근 분기 매출은 178.8억 달러로 1년 전보다 17.4% 늘었다.",
+        "lead": "UAL은 업종 목록에 올랐지만 현재 차트는 피벗(넘으면 사는 선) 122.08달러보다 12.9% 아래이고 두 달 평균선 아래에 있다. 가장 강한 근거는 분기 매출이 4분기 연속 증가(최근 +17.4%)한 점이다. 가장 큰 걱정은 증권사들이 4분기·내년 1분기 EPS 전망을 90일 전보다 크게 낮췄고 시장 판정이 빨간불이라는 점이다. 전망 하향이 멈추고 가격이 두 달 평균선을 되찾지 못하면 이 그림은 성립하지 않는다.",
+        "newsNarrative": "최근 한 달 뉴스는 사업 확장 소식과 실적 우려가 섞여 있다. 11월 중순 시스템 장애로 출발편이 지연됐고, 10월 말에는 항공권 가격이 오르며 승객이 줄고 있다는 보도가 있었다. 12월 초에는 세금 혜택 보전 계획 개정(주주 지분 변동에 따른 세금 손실 보호 장치)이 공시됐고, Zacks는 이 주식을 피하라는 글을 냈다. 주가는 11월 고점 이후 다시 100~109달러 구간으로 내려왔다.",
+        "recentNews": [
+          {
+            "id": "n1",
+            "statement": "근거 없음(출처에 없는 숫자라 제거됨)",
+            "evidence_level": "no_source",
+            "sources": [
+              {
+                "title": "United Airlines Holdings, Inc. Enters into Amendment No. 4 to Tax Benefits Preservation Plan",
+                "publisher": "Fintel",
+                "url": "https://www.nasdaq.com/articles/united-airlines-holdings-inc-enters-amendment-no-4-tax-benefits-preservation-plan",
+                "date": "2026-12-04",
+                "quote": "United Airlines Holdings, Inc. Enters into Amendment No. 4 to Tax Benefits Preservation Plan",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ],
+            "statementOriginal": "12월 4일 중요 계약 체결 8-K가 공시됐고, 세금 혜택 보전 계획 4차 개정이 이뤄졌다.",
+            "stripped": true
+          },
+          {
+            "id": "n2",
+            "statement": "Zacks는 12월 4일 UAL 주식에 대해 지금은 피하라는 의견을 냈다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Here's Why Investors Should Give United Airlines Stock a Miss Now",
+                "publisher": "Zacks",
+                "url": "https://www.nasdaq.com/articles/heres-why-investors-should-give-united-airlines-stock-miss-now",
+                "date": "2026-12-04",
+                "quote": "Here's Why Investors Should Give United Airlines Stock a Miss Now",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "n3",
+            "statement": "11월 16일 시스템 장애로 출발편이 영향을 받았다가 복구됐다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "United Airlines resolves system outage that affected departing flights",
+                "publisher": "CNBC",
+                "url": "https://www.cnbc.com/2026/11/16/united-airlines-outage-faa.html",
+                "date": "2026-11-16",
+                "quote": "United Airlines resolves system outage that affected departing flights",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "n4",
+            "statement": "10월 23일 CNBC는 항공료 급등으로 승객이 줄고 있으나 항공사들은 걱정하지 않는다고 보도했다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Fewer people are flying as airfare soars. Here's why airlines aren't worried",
+                "publisher": "CNBC",
+                "url": "https://www.cnbc.com/2026/10/23/airfare-airline-capacity.html",
+                "date": "2026-10-23",
+                "quote": "Fewer people are flying as airfare soars. Here's why airlines aren't worried",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "n5",
+            "statement": "10월 21일 휴스턴에 회사 최대 공항 라운지를 열 계획이 보도됐다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "United Airlines set to open its biggest airport lounge in Houston",
+                "publisher": "CNBC",
+                "url": "https://www.cnbc.com/2026/10/21/united-airlines-biggest-airport-lounge-houston.html",
+                "date": "2026-10-21",
+                "quote": "United Airlines set to open its biggest airport lounge in Houston",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "financialsNarrative": "매출은 계속 늘지만 이익 증가는 들쭉날쭉하다. 최근 분기(9월 말) 매출은 178.8억 달러로 1년 전보다 17.4% 늘었고 영업이익은 14.5억 달러로 3.7% 늘었다. 순이익 증가율은 직전 분기 -17.3%에서 +8.4%로 돌아섰다. 이익 증가율이 매출 증가율을 따라가지 못해 영업이익률은 8.1%에 그친다.",
+        "financials": {
+          "revenueTrend": [
+            {
+              "id": "r1",
+              "statement": "2026년 9월 분기 매출은 178.75억 달러로 1년 전보다 17.4% 증가했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "UAL 10-Q 분기 실적 (SEC)",
+                  "publisher": "SEC EDGAR",
+                  "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000100517&type=10-Q",
+                  "date": "2026-09-30",
+                  "quote": "periodEnd 2026-09-30, revenue 17875000000, yoy revenue 17.4",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "profitTrend": [
+            {
+              "id": "p1",
+              "statement": "근거 없음(출처에 없는 숫자라 제거됨)",
+              "evidence_level": "no_source",
+              "sources": [
+                {
+                  "title": "UAL 10-Q 분기 실적 (SEC)",
+                  "publisher": "SEC EDGAR",
+                  "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000100517&type=10-Q",
+                  "date": "2026-09-30",
+                  "quote": "periodEnd 2026-09-30, netIncome 1029000000, yoy netIncome 8.4",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ],
+              "statementOriginal": "2026년 9월 분기 순이익은 10.29억 달러로 1년 전보다 8.4% 늘었고, 직전 분기는 17.3% 감소였다.",
+              "stripped": true
+            }
+          ],
+          "guidance": [],
+          "estimateRevisions": {
+            "direction": "lowered",
+            "claims": [
+              {
+                "id": "e1",
+                "statement": "증권사 연간 EPS 전망(2026년)은 90일 전 9.99달러에서 7.03달러로 낮아졌다.",
+                "evidence_level": "sourced",
+                "sources": [
+                  {
+                    "title": "Yahoo Finance UAL analysis",
+                    "publisher": "Yahoo Finance",
+                    "url": "https://finance.yahoo.com/quote/UAL/analysis/",
+                    "date": "2026-12-10",
+                    "quote": "0y now 7.03, ago90 9.99, d90 -29.6",
+                    "verified": "ok",
+                    "httpStatus": 200
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "estimatesNarrative": "증권사 전망치는 90일 전보다 크게 낮아졌다. 2026년 EPS는 7.03달러로 90일 전보다 29.6% 낮고, 최근 30일간 하향 애널리스트가 16명, 상향이 5명이다. 최근 7일은 소폭 상향(+0.1%)이어서 하락 속도는 멈춘 모습이다. 최근 4분기 중 3분기는 예상을 웃돌았으나 9월 분기는 -1.3%로 소폭 밑돌았고, 목표주가는 최근 11건 인하·2건 인상이다.",
+        "canslim": [
+          {
+            "item": "C 최근 분기 이익",
+            "status": "미충족",
+            "evidence": "9월 분기 순이익 전년비 +8.4%, 영업이익 +3.7%, 매출 +17.4% (순이익 기준, 주식 수 변동 미반영)"
+          },
+          {
+            "item": "A 연간 이익 성장",
+            "status": "미충족",
+            "evidence": "최근 4분기 순이익 전년비 +8.4%·-17.3%·+80.6%·+6.0%, 한 분기가 감소. 3년 추세·ROE 확인 불가 (순이익 기준, 주식 수 변동 미반영)"
+          },
+          {
+            "item": "N 새로운 것",
+            "status": "확인 불가",
+            "evidence": "N 심층분석 대기"
+          },
+          {
+            "item": "S 수급",
+            "status": "미충족",
+            "evidence": "최근 5일 거래량이 20일 평균의 0.84배(보통 구간), 시총 33.14B, 유통주식 확인 불가"
+          },
+          {
+            "item": "L 주도주",
+            "status": "미충족",
+            "evidence": "RS 상위 백분위 1개월 9.7, 3개월 49.8, 6개월 30.2"
+          },
+          {
+            "item": "I 기관 보유",
+            "status": "확인 불가",
+            "evidence": "기관 보유 자료를 받지 않는다"
+          },
+          {
+            "item": "M 시장 방향",
+            "status": "미충족",
+            "evidence": "시장 판정 빨간불(10일선이 20일선 아래 36일째), 마진부채 +22.4% 정상 범위"
+          }
+        ],
+        "risks": [
+          {
+            "id": "k1",
+            "statement": "증권사들이 목표주가를 대거 낮추고 있다(최근 13건 중 11건 인하).",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Yahoo Finance UAL analysis",
+                "publisher": "Yahoo Finance",
+                "url": "https://finance.yahoo.com/quote/UAL/analysis/",
+                "date": "2026-12-10",
+                "quote": "ratings: ptRaised 2, ptLowered 11, total 13",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "k2",
+            "statement": "4분기 EPS 전망이 1.25달러로 전년 동기 3.10달러보다 59.5% 낮다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Yahoo Finance UAL analysis",
+                "publisher": "Yahoo Finance",
+                "url": "https://finance.yahoo.com/quote/UAL/analysis/",
+                "date": "2026-12-10",
+                "quote": "0q eps 1.25, epsYearAgo 3.1, epsGrowth -59.5",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "k3",
+            "statement": "항공권 가격 상승으로 승객이 줄고 있다는 보도가 있다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Fewer people are flying as airfare soars. Here's why airlines aren't worried",
+                "publisher": "CNBC",
+                "url": "https://www.cnbc.com/2026/10/23/airfare-airline-capacity.html",
+                "date": "2026-10-23",
+                "quote": "Fewer people are flying as airfare soars. Here's why airlines aren't worried",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "structuralRisks": [
+          "항공업은 연료비와 경기 변동에 이익이 크게 흔들린다.",
+          "기술 장애나 항공 당국 규제로 운항이 한꺼번에 막힐 수 있다."
+        ],
+        "chartCheck": [
+          {
+            "item": "1 선행 상승",
+            "status": "미충족",
+            "evidence": "선행 상승 29.1%, 30% 기준에 약간 못 미침(약함)"
+          },
+          {
+            "item": "2 횡보 길이",
+            "status": "충족",
+            "evidence": "베이스 4.4주(22봉)"
+          },
+          {
+            "item": "3 저점 높아짐",
+            "status": "미충족",
+            "evidence": "저점 상승 0회, 진폭 0.91배(좁아지긴 함)"
+          },
+          {
+            "item": "4 깊이",
+            "status": "확인 불가",
+            "evidence": "근거 숫자를 입력 자료에서 찾지 못해 지웠다"
+          },
+          {
+            "item": "5 이평선 위",
+            "status": "미충족",
+            "evidence": "현재가 106.32, 20일선 107.28·50일선 106.83 아래, 20일선 기울기 -2.48%"
+          },
+          {
+            "item": "6 거래량 마름",
+            "status": "미충족",
+            "evidence": "최근 5일/20일 평균 0.84 (보통 구간, 0.7 이하 아님)"
+          },
+          {
+            "item": "7 돌파 거래량",
+            "status": "확인 불가",
+            "evidence": "돌파 전. 20일 평균 대비 당일 1.25배, 돌파 시 2배가 실리는지 확인 필요"
+          },
+          {
+            "item": "8 피벗 거리",
+            "status": "미충족",
+            "evidence": "피벗 122.08까지 -12.91%(-3.32 ADR), 1 ADR 안 아님"
+          },
+          {
+            "item": "9 손절 폭",
+            "status": "충족",
+            "evidence": "예비 손절 117.94, 위험 폭 3.39% ≤ ADR 3.89%"
+          },
+          {
+            "item": "10 10일선 이격",
+            "status": "충족",
+            "evidence": "10일선 위 0.1 ADR"
+          },
+          {
+            "item": "11 시장",
+            "status": "미충족",
+            "evidence": "시장 판정 빨간불, 10일선이 20일선 아래 36일째"
+          }
+        ],
+        "chartObservation": {
+          "base": "최근 4.4주(22봉) 횡보 중이고 깊이는 19.2%로 ADR 대비 크다. 저점은 높아지지 않았고(0회) 진폭은 0.91배로 약하게 좁아졌다. 12월 8일 저가 98.68이 베이스 저점이다.",
+          "volume": "최근 5일 거래량은 20일 평균의 0.84배로 뚜렷하게 마르지 않았다. 최근 10봉 중 12월 9일 거래량이 559만 주로 가장 많았고, 그날 종가 위치가 95로 고가권이었다. 12월 1일에도 530만 주가 실렸다.",
+          "position": "현재가 106.32는 피벗 122.08보다 12.91% 아래(3.32 ADR)이며 예비 손절 117.94는 현재가 위에 있어 현 위치에서는 의미가 없다. 10일선 위 0.1 ADR로 단기선에는 붙어 있다. 12월 9일 하루 반등했으나 직전 2일 하락 뒤다.",
+          "maStack": "가격이 20일선(107.28)과 50일선(106.83) 아래에 있고 150일선(112.30)보다도 낮다. 20일선은 아래로 향하고 50일선은 평평하며 20·50일선이 맞붙어 있다.",
+          "note": "그림과 숫자가 일치한다"
+        },
+        "entryChecklist": [
+          "종가가 20일선 107.28과 50일선 106.83을 되찾고 20일선 기울기가 위로 바뀌는지",
+          "피벗 122.08을 거래량 20일 평균의 2배 이상으로 종가 돌파하는지",
+          "저점이 98.68 위에서 높아지는지(최근 저점 상승 0회)",
+          "시장 판정이 빨간불에서 벗어나는지(10일선이 20일선 위로)",
+          "증권사 EPS 전망의 하향이 멈추고 상향 쪽으로 바뀌는지"
+        ],
+        "earningsRisk": "다음 실적 발표는 2027년 1월 26일(추정)이다. 4분기 EPS 전망이 1.25달러로 전년 동기보다 59.5% 낮아 발표 전후 변동이 클 수 있다.",
+        "confidence": "medium",
+        "factcheck": {
+          "verdict": "pass",
+          "removed": [],
+          "reasons": []
+        },
+        "newDrivers": [],
+        "consensus": {
+          "saleCy": 16.25,
+          "saleNy": 7.03,
+          "epsCy": -33.73,
+          "epsNy": 71.9,
+          "cyTrend": 0.21,
+          "nyTrend": 2.81
+        },
+        "researchedOn": "2026-12-10",
+        "session": "2026-12-09",
+        "carried": false,
+        "source": "list"
+      }
     },
     {
       "ticker": "ARM",
@@ -40276,8 +44005,116 @@ window.TEAM2_DATA = {
         "count": 35
       },
       "research": {
-        "status": "pending",
-        "note": "LLM 리서치 대기"
+        "status": "done",
+        "ticker": "ARM",
+        "company": "반도체 설계 기술(CPU 설계도)을 다른 회사에 빌려주고 라이선스료와 로열티로 돈을 버는 영국 회사다. 최근에는 AI 데이터센터용 CPU 쪽으로 사업을 넓히고 있다.",
+        "lead": "ARM은 6개월 전 고점보다는 크게 낮지만, 최근 분기 실적이 예상을 웃돌고 데이터센터 CPU 수요가 커진다는 증권사 평가가 받치고 있다. 11월 발표한 분기 매출은 14.4억 달러로 1년 전보다 27.1% 늘었고, 이 중 라이선스 매출이 50.1% 늘었다. 다만 12월 들어 공매도 보고서와 소프트뱅크 의존 논란이 나와, 이런 의혹이 실적으로 확인되면 이야기가 약해진다.",
+        "whyRose": [
+          {
+            "id": "w1",
+            "statement": "최근 분기(7~9월) 매출이 14.4억 달러로 1년 전보다 27.1% 늘어, 증권사 예상(13.8억 달러)을 넘었다. 주당순이익도 예상보다 높았다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "에이전트 AI가 넓히는 CPU와 IP의 가치",
+                "publisher": "한화증권",
+                "url": "https://rreport.einfomax.co.kr/report/eqmzimgkcgkzizegcgxegec.pdf",
+                "date": "2026-11-23",
+                "quote": "매출액 14.4억 달러(YoY +27.1%, 컨센서스 13.8억 달러), 조정 EPS 0.52달러(YoY +33.3%, 컨센서스 0.47달 러)",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "w2",
+            "statement": "값이 높은 패키지 계약이 늘어난 영향이다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "꿈은 현실 위에 선다",
+                "publisher": "유진투자증권",
+                "url": "https://rreport.einfomax.co.kr/report/eqmilxigmicqceegcgxegec.pdf",
+                "date": "2026-11-05",
+                "quote": "라이선스 매출은 ATA(ARM Total Access)와 CSS(Compute Subsystems) 등 고부가가치 계약이 늘며 7.73억달러 (+50%yoy)로 고성장.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ],
+            "statementOriginal": "설계 기술 사용 계약(라이선스) 매출이 7.7억 달러로 50.1% 늘었다. 값이 높은 패키지 계약이 늘어난 영향이다."
+          },
+          {
+            "id": "w4",
+            "statement": "구글·AWS·마이크로소프트 같은 대형 클라우드 업체가 자체 CPU에 ARM 설계를 쓰고 있어, 데이터센터 CPU 안의 ARM 점유율이 2026년 말 60%를 넘을 것으로 예상된다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "꿈은 현실 위에 선다",
+                "publisher": "유진투자증권",
+                "url": "https://rreport.einfomax.co.kr/report/eqmilxigmicqceegcgxegec.pdf",
+                "date": "2026-11-05",
+                "quote": "하이퍼스케일러 CPU 내 ARM 점유율은 2024년 15%에서 2026년 말 60%를 넘어설 전망",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "counterpoint": [
+          {
+            "id": "c1",
+            "statement": "12월 초 공매도 세력의 지적과 소프트뱅크가 ARM 숫자를 떠받치고 있을 수 있다는 지적이 나왔고, 주가는 하락세를 보였다. 이 의혹이 사실로 확인되면 라이선스 매출 증가의 질이 의심받는다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Hunterbrook Media's Sam Koppelman: SoftBank may be propping up ARM's numbers",
+                "publisher": "CNBC",
+                "url": "https://www.cnbc.com/video/2026/12/04/hunterbrook-medias-sam-koppelman-softbank-may-be-propping-up-arms-numbers.html",
+                "date": "2026-12-04",
+                "quote": "Hunterbrook Media's Sam Koppelman: SoftBank may be propping up ARM's numbers",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "c2",
+            "statement": "주가는 6월 고점 452.7달러에서 크게 내려온 상태이고 주당순이익 대비 주가 배수(PER)는 187배로 높아, 기대에 못 미치는 소식에 민감하다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "한국투자증권 시세(PER·52주 고점)",
+                "publisher": "한국투자증권",
+                "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001973239&type=10-Q",
+                "date": "2026-12-10",
+                "quote": "per 187.38 ... high52 452.7, high52Date 2026-06-18",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "estimateRevisions": {
+          "direction": "unknown",
+          "claims": []
+        },
+        "themeTags": [
+          "AI 인프라",
+          "데이터센터 CPU",
+          "반도체 설계(IP)"
+        ],
+        "confidence": "medium",
+        "factcheck": {
+          "verdict": "partial",
+          "removed": [
+            "w3"
+          ],
+          "reasons": [
+            "w3: AGI CPU 누적 출하 가시성 20억 달러, 증권사 예상 12.7억 달러 등 구체 수치가 유진투자증권 quote에 없음"
+          ]
+        },
+        "researchedOn": "2026-12-10",
+        "carried": false
       },
       "nameKo": "에이알엠 홀딩스(ADR)",
       "nameEn": "ARM HOLDINGS PLC SPON ADS EACH REP 1 ORD SHS",
@@ -40946,7 +44783,321 @@ window.TEAM2_DATA = {
           }
         ]
       },
-      "earnings": null
+      "earnings": null,
+      "deep": {
+        "status": "done",
+        "ticker": "ARM",
+        "company": "ARM 은 반도체 설계 자산(IP)을 빌려주고 라이선스료와 로열티를 받는 회사다. 주 고객은 스마트폰·데이터센터 칩 업체와 구글·AWS·MS 같은 하이퍼스케일러다. 최근 성장 축은 데이터센터 CPU 설계와 자체 칩(AGI CPU)이다.",
+        "lead": "ARM 은 실적은 늘지만 주가가 6월 고점 452.7달러에서 64% 내려 도윤 목록에 오른 종목이다. 가장 강한 근거는 9월 분기 매출 14.4억 달러(전년 대비 +27.1%)와 4분기 연속 실적 상회다. 가장 큰 걱정은 11월 이후 증권사 목표가 7건 연속 하향, 12월 공매도 보고서 보도, 시장 빨간불이다. 20일선·50일선 회복 없이 피벗(250.2달러)과 35.6% 떨어져 있고, 거래량이 더 늘며 이평선 위로 오르지 못하면 이 그림은 성립하지 않는다.",
+        "newsNarrative": "11월 초 나스닥이 4월 이후 최악의 하루를 보내며 엔비디아·퀄컴 등 반도체주가 같이 급락했다. ARM 도 11월 5일 증권사 7곳이 목표가를 내렸고 주가는 이후 계속 밀렸다. 12월에는 공매도 업체의 보고서가 나왔고, 헌터브룩 미디어는 소프트뱅크가 ARM 매출을 떠받치고 있을 수 있다고 주장했다. 같은 시기 모틀리풀은 ARM 이 하락한 날을 연이어 다뤘다. 실적 발표 자체는 컨센서스를 웃돌았지만 주가 하락을 막지 못했다.",
+        "recentNews": [
+          {
+            "id": "n1",
+            "statement": "헌터브룩 미디어가 소프트뱅크가 ARM 매출을 떠받치고 있을 수 있다고 주장했다(12월 4일).",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Hunterbrook Media's Sam Koppelman: SoftBank may be propping up ARM's numbers",
+                "publisher": "CNBC",
+                "url": "https://www.cnbc.com/video/2026/12/04/hunterbrook-medias-sam-koppelman-softbank-may-be-propping-up-arms-numbers.html",
+                "date": "2026-12-04",
+                "quote": "Hunterbrook Media's Sam Koppelman: SoftBank may be propping up ARM's numbers",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "n2",
+            "statement": "공매도 업체가 ARM 을 겨냥한 보고서를 냈다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Arm Holdings Gets Hit by a Short Seller. Here's What I'm Doing With My Arm Stock",
+                "publisher": "The Motley Fool",
+                "url": "https://www.nasdaq.com/articles/arm-holdings-gets-hit-short-seller-heres-what-im-doing-my-arm-stock",
+                "date": "2026-12-06",
+                "quote": "Arm Holdings Gets Hit by a Short Seller. Here's What I'm Doing With My Arm Stock",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "n3",
+            "statement": "12월 4일과 7일 ARM 주가가 하락한 날을 모틀리풀이 따로 다뤘다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Why Arm Stock Was Falling Today",
+                "publisher": "The Motley Fool",
+                "url": "https://www.nasdaq.com/articles/why-arm-stock-was-falling-today",
+                "date": "2026-12-07",
+                "quote": "Why Arm Stock Was Falling Today",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "n4",
+            "statement": "11월 5일 나스닥이 4월 이후 최악의 날을 기록하며 엔비디아·퀄컴이 급락했다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "AI meltdown: Nvidia and Qualcomm tumble, pushing Nasdaq to worst day since April 2025",
+                "publisher": "CNBC",
+                "url": "https://www.cnbc.com/2026/11/05/qualcomm-earnings-chip-stocks-election.html",
+                "date": "2026-11-05",
+                "quote": "AI meltdown: Nvidia and Qualcomm tumble, pushing Nasdaq to worst day since April 2025",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "n5",
+            "statement": "근거 없음(출처에 없는 숫자라 제거됨)",
+            "evidence_level": "no_source",
+            "sources": [
+              {
+                "title": "Nvidia shares fall more than 5% as Huang comeback rally cools",
+                "publisher": "CNBC",
+                "url": "https://www.cnbc.com/2026/11/24/nvidia-stock-jensen-huang-return.html",
+                "date": "2026-11-24",
+                "quote": "Nvidia shares fall more than 5% as Huang comeback rally cools",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ],
+            "statementOriginal": "엔비디아 CEO 사임 발표로 엔비디아가 4% 넘게 하락했고, 복귀 기대 랠리도 식었다.",
+            "stripped": true
+          }
+        ],
+        "financialsNarrative": "9월 분기 매출은 14.4억 달러로 1년 전보다 27.1% 늘었으나, 순이익은 1.3억 달러로 45.4% 감소했다. 매출 증가에도 순이익이 큰 폭 감소했다.",
+        "financials": {
+          "revenueTrend": [
+            {
+              "id": "r1",
+              "statement": "2026년 9월 분기 매출 14.4억 달러, 전년 대비 +27.1%.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "에이전트 AI가 넓히는 CPU와 IP의 가치",
+                  "publisher": "한화증권",
+                  "url": "https://rreport.einfomax.co.kr/report/eqmzimgkcgkzizegcgxegec.pdf",
+                  "date": "2026-11-23",
+                  "quote": "매출액 14.4억 달러(YoY +27.1%, 컨센서스 13.8억 달러), 조정 EPS 0.52달러(YoY +33.3%, 컨센서스 0.47달 러)",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ],
+              "statementOriginal": "2026년 9월 분기 매출 14.4억 달러, 전년 대비 +27.1%. 라이선스 +50.1%, 로열티 +8.1%."
+            }
+          ],
+          "profitTrend": [],
+          "guidance": [
+            {
+              "id": "g1",
+              "statement": "회사는 다음 분기(FY3Q27) 매출 가이던스 중간값 15.4억 달러, 조정 EPS 0.56달러를 제시했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "에이전트 AI가 넓히는 CPU와 IP의 가치",
+                  "publisher": "한화증권",
+                  "url": "https://rreport.einfomax.co.kr/report/eqmzimgkcgkzizegcgxegec.pdf",
+                  "date": "2026-11-23",
+                  "quote": "FY 3Q27 가이던스(중간값 기준) 15.4억 달러, 조정 EPS 0.56 달러. AGI CPU는 4분기 중 첫 인도 목표",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "estimateRevisions": {
+            "direction": "mixed",
+            "claims": []
+          }
+        },
+        "estimatesNarrative": "전망치는 기간별로 엇갈린다. 올해 12월 분기 EPS 추정은 30일 전보다 2.3% 올랐지만, 2027년 3월 분기는 3.6% 내려 하향 애널리스트가 14명으로 상향 5명보다 많다. 연간(2027년 3월 결산) EPS 추정은 2.26달러로 30일 전보다 1.4% 올랐고, 최근 4분기 실적은 모두 예상치를 3.6~11.4% 웃돌았다. 목표가는 7건 모두 하향이라 실적 상회와 주가 평가가 따로 움직인다.",
+        "canslim": [
+          {
+            "item": "C 최근 분기 이익",
+            "status": "미충족",
+            "evidence": "9월 분기 순이익 전년비 -45.4% (영업이익은 +23.3%, 매출 +27.1%) (순이익 기준, 주식 수 변동 미반영)"
+          },
+          {
+            "item": "A 연간 이익 성장",
+            "status": "미충족",
+            "evidence": "최근 4분기 순이익 전년비 -45.4%·+107.7%·+49%·-11.5%로 일관되지 않음, 3년·ROE 확인 불가 (순이익 기준, 주식 수 변동 미반영)"
+          },
+          {
+            "item": "N 새로운 것",
+            "status": "확인 불가",
+            "evidence": "N 심층분석 대기"
+          },
+          {
+            "item": "S 수급",
+            "status": "미충족",
+            "evidence": "최근 5일 거래량이 20일 평균의 1.02배, 거래대금 20일 평균 대비 0.57배, 시총 164.62B"
+          },
+          {
+            "item": "L 주도주",
+            "status": "미충족",
+            "evidence": "RS 상위 백분위 1개월 11.1·3개월 3.4·6개월 0.9"
+          },
+          {
+            "item": "I 기관 보유",
+            "status": "확인 불가",
+            "evidence": "기관 보유 자료를 받지 않는다"
+          },
+          {
+            "item": "M 시장 방향",
+            "status": "미충족",
+            "evidence": "시장 판정 빨간불(10일선이 20일선 아래 36일째), 마진부채 +22.4% 정상 범위"
+          }
+        ],
+        "risks": [
+          {
+            "id": "k1",
+            "statement": "공매도 업체 보고서와 소프트뱅크 의존 의혹이 제기됐다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Hunterbrook Media's Sam Koppelman: SoftBank may be propping up ARM's numbers",
+                "publisher": "CNBC",
+                "url": "https://www.cnbc.com/video/2026/12/04/hunterbrook-medias-sam-koppelman-softbank-may-be-propping-up-arms-numbers.html",
+                "date": "2026-12-04",
+                "quote": "Hunterbrook Media's Sam Koppelman: SoftBank may be propping up ARM's numbers",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "k3",
+            "statement": "증권사 7곳이 11월 목표가를 일제히 낮췄다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "야후 파이낸스 애널리스트 분석",
+                "publisher": "Yahoo Finance",
+                "url": "https://finance.yahoo.com/quote/ARM/analysis/",
+                "date": "2026-12-10",
+                "quote": "ptLowered 7 (UBS 320→270, Barclays 360→325, TD Cowen 350→250)",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "structuralRisks": [
+          "하이퍼스케일러·엔비디아 등 소수 대형 고객의 칩 설계 일정에 매출이 좌우된다.",
+          "AI 설비투자(캐팩스) 지속 여부에 성장 이야기가 크게 기댄다.",
+          "신제품 AGI CPU 의 초기 출하·수율 실행 위험이 있다."
+        ],
+        "chartCheck": [
+          {
+            "item": "1 선행 상승",
+            "status": "미충족",
+            "evidence": "선행 상승 14%, 1개월 -11.21%·3개월 -33.37% (약함)"
+          },
+          {
+            "item": "2 횡보 길이",
+            "status": "충족",
+            "evidence": "베이스 7.8주(39봉), 다만 횡보가 아니라 하락 구간"
+          },
+          {
+            "item": "3 저점 높아짐",
+            "status": "미충족",
+            "evidence": "저점 상승 0회, 진폭 0.68배(좁아짐)"
+          },
+          {
+            "item": "4 깊이",
+            "status": "미충족",
+            "evidence": "깊이 42.6% = ADR 7.15% 의 약 6.0배, 선행 상승 14% 의 절반 초과(되돌림이 깊다)"
+          },
+          {
+            "item": "5 이평선 위",
+            "status": "미충족",
+            "evidence": "현재가 161.14가 20일선 173.48·50일선 210.77 아래, 50일선 대비 -23.55%"
+          },
+          {
+            "item": "6 거래량 마름",
+            "status": "미충족",
+            "evidence": "최근 5일 거래량이 20일 평균의 1.02배"
+          },
+          {
+            "item": "7 돌파 거래량",
+            "status": "확인 불가",
+            "evidence": "돌파 전, 20일 평균 대비 0.61배. 밤에 2배가 실리는지 본다"
+          },
+          {
+            "item": "8 피벗 거리",
+            "status": "미충족",
+            "evidence": "피벗 250.2달러까지 -35.6%(-4.98 ADR)"
+          },
+          {
+            "item": "9 손절 폭",
+            "status": "충족",
+            "evidence": "예비 손절 폭 4.61% ≤ ADR 7.15% (손절가 238.68달러는 현재가보다 높음)"
+          },
+          {
+            "item": "10 10일선 이격",
+            "status": "충족",
+            "evidence": "10일선 대비 -0.48 ADR (2 ADR 이하)"
+          },
+          {
+            "item": "11 시장",
+            "status": "미충족",
+            "evidence": "시장 판정 빨간불, 10일선이 20일선 아래 36일째"
+          }
+        ],
+        "chartObservation": {
+          "base": "최근 39봉(7.8주) 구간은 횡보가 아니라 고점 대비 내려오는 흐름이다. 베이스 저점 143.55달러 이후 저점이 높아진 횟수는 0회다. 진폭은 0.68배로 좁아졌고 깊이는 42.6%다.",
+          "volume": "최근 5일 거래량은 20일 평균의 1.02배로 마르지 않았다. 마지막 봉은 351만 주로 12월 4일 865만 주보다 적다. 최근 10봉 중 11월 25일(819만 주)과 12월 3일(822만 주)에 거래가 늘었다.",
+          "position": "현재가 161.14달러는 피벗 250.2달러보다 35.6% 아래이고 예비 손절 238.68달러도 현재가 위에 있다. 10일선 대비 -0.48 ADR이다. 마지막 봉 종가 위치는 98로 당일 고가 근처에서 마감했다.",
+          "maStack": "가격은 20일선 173.48달러·50일선 210.77달러·150일선 264.25달러 모두 아래다. 20일선 기울기는 -2.57%로 아래를 향하고 50일선·150일선이 20일선 위에 놓여 있다.",
+          "note": "그림과 숫자가 일치한다"
+        },
+        "entryChecklist": [
+          "20일선(173.48달러)과 50일선(210.77달러)을 종가로 되찾고 20일선 기울기가 위로 바뀌는지",
+          "저점이 143.55달러 위에서 높아지며 횡보 구간이 새로 만들어지는지",
+          "횡보 중 최근 5일 거래량이 20일 평균의 0.7배 이하로 마르는지",
+          "피벗 250.2달러를 거래량 20일 평균 2배 이상으로 돌파하는지",
+          "시장 판정이 빨간불에서 바뀌는지(10일선이 20일선 위로 복귀)"
+        ],
+        "earningsRisk": "다음 실적 발표는 2027년 2월 3일 예정(확정)이다. 지금 가격에서는 아직 한 달 반 이상 남았다.",
+        "confidence": "medium",
+        "factcheck": {
+          "verdict": "partial",
+          "removed": [
+            "k2",
+            "p1",
+            "e1"
+          ],
+          "reasons": [
+            "k2: 로열티 8.1%, 라이선스 50.1% 수치가 신한투자증권 quote '기존 스마트폰 사업 약세에도 데이터센터로 상쇄'에 없음",
+            "p1: 영업이익 +23.3% 증가율이 SEC quote에 'yoy netIncome -45.4'만 있고 'yoy profit'은 명시되지 않음",
+            "e1: statement의 '11월 5~6일'이 Yahoo Finance quote에 없음 — k3와 date 불일치"
+          ],
+          "financialsNarrativeFixed": true
+        },
+        "newDrivers": [],
+        "financialsNarrativeOriginal": "9월 분기 매출은 14.4억 달러로 1년 전보다 27.1% 늘었고 영업이익은 2.01억 달러로 23.3% 늘었다. 라이선스 매출이 50.1% 늘어 성장을 이끌었고 로열티는 8.1% 증가에 그쳤다. 반면 순이익은 1.3억 달러로 45.4% 줄어, 영업 성과와 순이익이 엇갈린다. 최근 4분기 매출은 모두 20% 넘게 증가했다.",
+        "consensus": {
+          "saleCy": 24.27,
+          "saleNy": 37.29,
+          "epsCy": 27.87,
+          "epsNy": 36.72,
+          "cyTrend": 1.37,
+          "nyTrend": 1.19
+        },
+        "researchedOn": "2026-12-10",
+        "session": "2026-12-09",
+        "carried": false,
+        "source": "list"
+      }
     },
     {
       "ticker": "FTAI",
@@ -41069,8 +45220,63 @@ window.TEAM2_DATA = {
         "count": 9
       },
       "research": {
-        "status": "pending",
-        "note": "LLM 리서치 대기"
+        "status": "done",
+        "ticker": "FTAI",
+        "company": "항공기 엔진을 사들여 정비·부품 사업과 임대로 돈을 버는 회사다. 최근에는 엔진 모듈 생산을 늘리고 발전용 터빈(FTAI Power)으로 사업을 넓히고 있다.",
+        "lead": "FTAI는 최근 한 달 새 1년 저점(10월 23일 약 146달러)에서 반등해 189달러대까지 올랐다. 5억 달러 자사주 매입이 발표된 것이 바탕이다. 고점(320달러대)에서는 아직 크게 낮다.",
+        "whyRose": [
+          {
+            "id": "w2",
+            "statement": "실적 발표와 함께 5억 달러 규모 가속 자사주 매입(선지급 후 순차 매입 방식)을 발표했다. 주당 가치를 받쳐 주는 재료다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "FTAI Aviation Ltd. Reports Strong Third Quarter 2026 Performance and Announces $500.0 Million Accelerated Share Repurchase",
+                "publisher": "Fintel",
+                "url": "https://www.nasdaq.com/articles/ftai-aviation-ltd-reports-strong-third-quarter-2026-performance-and-announces-5000-million",
+                "date": "2026-10-29",
+                "quote": "FTAI Aviation Ltd. Reports Strong Third Quarter 2026 Performance and Announces $500.0 Million Accelerated Share Repurchase",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "counterpoint": [
+          {
+            "id": "c1",
+            "statement": "주가는 올해 2월 고점(약 321달러)보다 크게 낮고 6개월 수익률은 -31%다. 주가수익비율 38배로 기대가 이미 높다.",
+            "evidence_level": "no_source",
+            "sources": []
+          }
+        ],
+        "estimateRevisions": {
+          "direction": "unknown",
+          "claims": []
+        },
+        "themeTags": [
+          "항공 엔진 정비",
+          "자사주 매입",
+          "전력 인프라"
+        ],
+        "confidence": "medium",
+        "factcheck": {
+          "verdict": "partial",
+          "removed": [
+            "w1",
+            "w3",
+            "c2"
+          ],
+          "reasons": [
+            "w1: Q3 revenue 9.8B, +46.6% growth, +20% pre-tax income not in source quote",
+            "w3: Market share reached 12% not in source quote",
+            "c2: Q2 revenue +40.9%, pre-tax income -25.9% not in source quote"
+          ],
+          "leadFixed": true
+        },
+        "leadOriginal": "FTAI는 최근 한 달 새 1년 저점(10월 23일 약 146달러)에서 반등해 189달러대까지 올랐다. 3분기 매출이 1년 전보다 46.6% 늘고 5억 달러 자사주 매입이 발표된 것이 바탕이다. 다만 고점(320달러대)에서는 아직 크게 낮아, 엔진 모듈 생산 확대와 이익 성장이 이어지는지가 확인돼야 이야기가 유지된다.",
+        "researchedOn": "2026-12-10",
+        "carried": false
       },
       "nameKo": "FTAI 에비에이션",
       "nameEn": "FTAI AVIATION LTD",
@@ -41812,7 +46018,366 @@ window.TEAM2_DATA = {
           }
         ]
       },
-      "earnings": null
+      "earnings": null,
+      "deep": {
+        "status": "done",
+        "ticker": "FTAI",
+        "company": "FTAI 에비에이션은 항공기 엔진을 교체·모듈 방식으로 정비(MRO)하고 부품을 파는 회사다. 항공사·리스사가 주 고객이다. 최근 성장 축은 엔진 모듈 생산 확대이고, 발전 터빈 사업(FTAI Power)으로 넓히는 중이다.",
+        "lead": "FTAI는 2026-09 분기 매출이 전년보다 46.6% 늘었는데도 주가는 52주 고점 대비 크게 내려와 도윤 목록에 올랐다. 가장 강한 근거는 매출 증가세이다. 걱심은 시장 판정이 빨간불이고, 주가가 150일선 아래에 있으며 6개월 상대강도가 하위권인 점이다. 피벗 206.6달러 위로 거래량이 실리지 않거나 이후 최근 저점 148.15달러를 다시 내주면 이 그림은 깨진다.",
+        "newsNarrative": "10월 29일 3분기 실적이 시장 예상을 웃돌았고, 같은 날 5억 달러 규모 자사주 매입(가속 방식)도 발표됐다. 11월 9일에는 10억 달러 규모 선순위 채권(금리 7.125%, 2034년 만기)을 발행해 자금 조달 부담이 함께 보도됐다. 12월 들어 증권사 목표가 조정이 이어졌다. 12월 8일에는 옵션 변동성이 커졌다는 기사가 나왔고, 12월 9일 주가는 거래량을 실어 하루 8% 가까이 올랐다.",
+        "recentNews": [
+          {
+            "id": "n1",
+            "statement": "3분기 실적이 매출·이익 모두 시장 예상을 웃돌았다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "FTAI Aviation (FTAI) Q3 Earnings and Revenues Beat Estimates",
+                "publisher": "Zacks",
+                "url": "https://www.nasdaq.com/articles/ftai-aviation-ftai-q3-earnings-and-revenues-beat-estimates",
+                "date": "2026-10-29",
+                "quote": "FTAI Aviation (FTAI) Q3 Earnings and Revenues Beat Estimates",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "n2",
+            "statement": "3분기 실적과 함께 5억 달러 가속 자사주 매입을 발표했다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "FTAI Aviation Ltd. Reports Strong Third Quarter 2026 Performance and Announces $500.0 Million Accelerated Share Repurchase",
+                "publisher": "Fintel",
+                "url": "https://www.nasdaq.com/articles/ftai-aviation-ltd-reports-strong-third-quarter-2026-performance-and-announces-5000-million",
+                "date": "2026-10-29",
+                "quote": "FTAI Aviation Ltd. Reports Strong Third Quarter 2026 Performance and Announces $500.0 Million Accelerated Share Repurchase",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "n3",
+            "statement": "자회사가 10억 달러 규모 7.125% 선순위 채권을 발행했다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "FTAI Aviation Ltd. Subsidiary Issues $1.0 billion of 7.125% Senior Notes due 2034",
+                "publisher": "Fintel",
+                "url": "https://www.nasdaq.com/articles/ftai-aviation-ltd-subsidiary-issues-10-billion-7125-senior-notes-due-2034",
+                "date": "2026-11-09",
+                "quote": "FTAI Aviation Ltd. Subsidiary Issues $1.0 billion of 7.125% Senior Notes due 2034",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "n4",
+            "statement": "실적 발표 다음 날 주가가 올랐다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Why FTAI Aviation Stock Popped on Thursday",
+                "publisher": "The Motley Fool",
+                "url": "https://www.nasdaq.com/articles/why-ftai-aviation-stock-popped-thursday",
+                "date": "2026-10-29",
+                "quote": "Why FTAI Aviation Stock Popped on Thursday",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "n5",
+            "statement": "1분기 리볼빙 한도를 4억 달러에서 20.3억 달러로 늘렸다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "[FTAI 에비에이션 (NAS:FTAI)] 엔진 정비를 넘어 전력 시장으로",
+                "publisher": "신한투자증권",
+                "url": "https://rreport.einfomax.co.kr/report/eqqqlqeqeizzcixgcgxegec.pdf",
+                "date": "2026-05-04",
+                "quote": "4월 말 리볼빙 한도를 4억달러에서 20.3억달러로 증액.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "financialsNarrative": "2026-09 분기 매출은 9.8억 달러로 1년 전보다 46.6% 증가했다. 같은 분기 순이익은 1.5억 달러로 27.9% 늘었지만, 직전 분기는 순이익이 24.4% 줄어 이익 추이가 고르지 않다.",
+        "financials": {
+          "revenueTrend": [
+            {
+              "id": "r1",
+              "statement": "2026-09 분기 매출 9.8억 달러, 1년 전보다 46.6% 증가.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "FTAI 에비에이션 SEC 분기 실적",
+                  "publisher": "SEC EDGAR",
+                  "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001590364&type=10-Q",
+                  "date": "2026-09-30",
+                  "quote": "periodEnd 2026-09-30 revenue 977657000 yoy revenue 46.6",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "profitTrend": [
+            {
+              "id": "p1",
+              "statement": "2026-09 분기 순이익 1.5억 달러, 전년보다 27.9% 증가. 직전 분기는 24.4% 감소.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "FTAI 에비에이션 SEC 분기 실적",
+                  "publisher": "SEC EDGAR",
+                  "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001590364&type=10-Q",
+                  "date": "2026-09-30",
+                  "quote": "periodEnd 2026-09-30 netIncome 150608000 yoy netIncome 27.9; periodEnd 2026-06-30 yoy netIncome -24.4",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "guidance": [
+            {
+              "id": "g1",
+              "statement": "올해 항공 엔진 모듈 생산 목표는 1,050대이고 1분기에 26%를 달성했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "[FTAI 에비에이션 (NAS:FTAI)] 엔진 정비를 넘어 전력 시장으로",
+                  "publisher": "신한투자증권",
+                  "url": "https://rreport.einfomax.co.kr/report/eqqqlqeqeizzcixgcgxegec.pdf",
+                  "date": "2026-05-04",
+                  "quote": "1Q 항공 엔진 모듈 생산량 270대로 전년 대비 132대(+95.7%) 증가했고 올해 목표 1,050대의 26% 달성.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "estimateRevisions": {
+            "direction": "mixed",
+            "claims": [
+              {
+                "id": "e1",
+                "statement": "최근 30일 내년 EPS 전망은 2명이 올렸고, 다음 분기(2027-03) 전망은 10.7% 내려갔다. 목표가는 하향 4건, 상향 1건.",
+                "evidence_level": "sourced",
+                "sources": [
+                  {
+                    "title": "FTAI 애널리스트 분석",
+                    "publisher": "Yahoo Finance",
+                    "url": "https://finance.yahoo.com/quote/FTAI/analysis/",
+                    "date": "2026-12-10",
+                    "quote": "2027-12-31 now 12.48 d30 0 up30 2; 2027-03-31 now 2.09 d30 -10.7 down30 1; ptRaised 1 ptLowered 4",
+                    "verified": "ok",
+                    "httpStatus": 200
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "estimatesNarrative": "내년(2027) 매출은 72.9%, EPS는 123.3% 늘 것으로 예상되고, 최근 30일 내년 EPS를 올린 애널리스트가 2명 있다. 반면 2027-03 분기 EPS는 90일 전보다 17.4% 내려갔고 목표가도 하향 4건, 상향 1건이라 전망이 한 방향으로 오르는 중은 아니다. 최근 분기 서프라이즈는 +17.2%이지만 직전 분기는 -39.5%로 들쭉날쭉하다. 서프라이즈의 원인이 매출인지 일회성인지는 확인되는 기사가 없다.",
+        "canslim": [
+          {
+            "item": "C 최근 분기 이익",
+            "status": "충족",
+            "evidence": "2026-09 분기 순이익 전년비 +27.9%, 매출 +46.6% (순이익 기준, 주식 수 변동 미반영). 직전 분기는 -24.4%"
+          },
+          {
+            "item": "A 연간 이익 성장",
+            "status": "미충족",
+            "evidence": "최근 4분기 중 2026-06 분기 순이익 -24.4%라 연속 성장 아님. 3년 추세·ROE 확인 불가 (순이익 기준, 주식 수 변동 미반영)"
+          },
+          {
+            "item": "N 새로운 것",
+            "status": "확인 불가",
+            "evidence": "N 심층분석 대기"
+          },
+          {
+            "item": "S 수급",
+            "status": "미충족",
+            "evidence": "최근 5일 거래량이 20일 평균의 0.99배로 마르지 않음. 거래대금 20일 평균의 1.72배, 시총 17.68B"
+          },
+          {
+            "item": "L 주도주 여부",
+            "status": "미충족",
+            "evidence": "RS 상위 백분위 1개월 64, 3개월 67, 6개월 11"
+          },
+          {
+            "item": "I 기관 보유",
+            "status": "확인 불가",
+            "evidence": "기관 보유 자료를 받지 않는다"
+          },
+          {
+            "item": "M 시장 방향",
+            "status": "미충족",
+            "evidence": "시장 판정 red, 10일선이 20일선 아래 36일째. 마진부채 +22.4% 정상"
+          }
+        ],
+        "risks": [
+          {
+            "id": "k1",
+            "statement": "10억 달러 고금리(7.125%) 채권 발행으로 차입 부담이 커졌다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "FTAI Aviation Ltd. Subsidiary Issues $1.0 billion of 7.125% Senior Notes due 2034",
+                "publisher": "Fintel",
+                "url": "https://www.nasdaq.com/articles/ftai-aviation-ltd-subsidiary-issues-10-billion-7125-senior-notes-due-2034",
+                "date": "2026-11-09",
+                "quote": "FTAI Aviation Ltd. Subsidiary Issues $1.0 billion of 7.125% Senior Notes due 2034",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "k2",
+            "statement": "RBC가 12월 3일 목표가를 265달러에서 250달러로 낮췄다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "FTAI 애널리스트 분석",
+                "publisher": "Yahoo Finance",
+                "url": "https://finance.yahoo.com/quote/FTAI/analysis/",
+                "date": "2026-12-03",
+                "quote": "RBC Capital main Outperform Outperform Lowers pt 250 ptPrior 265",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "k3",
+            "statement": "2분기 EPS가 예상보다 39.5% 낮게 나온 적이 있다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "FTAI 애널리스트 분석",
+                "publisher": "Yahoo Finance",
+                "url": "https://finance.yahoo.com/quote/FTAI/analysis/",
+                "date": "2026-12-10",
+                "quote": "quarter 2026-06-30 actual 1.26 estimate 2.09 surprisePct -39.5",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "structuralRisks": [
+          "항공 엔진 정비·부품 수요가 항공 업황과 엔진 제조사 공급 사정에 크게 좌우된다.",
+          "성장 자금을 차입에 의존해 금리와 신용시장 영향을 받는다."
+        ],
+        "chartCheck": [
+          {
+            "item": "1 선행 상승",
+            "status": "충족",
+            "evidence": "선행 상승 41%, 1개월 등락 +0.61%, 3개월 +7.47%"
+          },
+          {
+            "item": "2 횡보 길이",
+            "status": "충족",
+            "evidence": "베이스 28봉, 5.6주"
+          },
+          {
+            "item": "3 저점 높아짐",
+            "status": "미충족",
+            "evidence": "저점 상승 0회, 진폭 0.92배"
+          },
+          {
+            "item": "4 깊이",
+            "status": "미충족",
+            "evidence": "깊이 28.3%(ADR 5.54%의 약 5.1배), 선행 상승 41%의 절반 초과"
+          },
+          {
+            "item": "5 이평선 위",
+            "status": "충족",
+            "evidence": "가격 189.14 > 20일선 173.02 · 50일선 172.43 (150일선 206.55 아래)"
+          },
+          {
+            "item": "6 거래량 마름",
+            "status": "미충족",
+            "evidence": "최근 5일/20일 평균 0.99배, 보통 구간 경계"
+          },
+          {
+            "item": "7 돌파 거래량",
+            "status": "확인 불가",
+            "evidence": "피벗 돌파 전. 마지막 봉 거래량은 20일 평균의 1.58배"
+          },
+          {
+            "item": "8 피벗 거리",
+            "status": "미충족",
+            "evidence": "피벗 206.6까지 -8.45%, -1.52 ADR (1 ADR 밖)"
+          },
+          {
+            "item": "9 손절 폭",
+            "status": "충족",
+            "evidence": "예비 손절 196.12, 폭 5.07% ≤ ADR 5.54%"
+          },
+          {
+            "item": "10 10일선 이격",
+            "status": "충족",
+            "evidence": "10일선 위 1.32 ADR"
+          },
+          {
+            "item": "11 시장",
+            "status": "미충족",
+            "evidence": "시장 판정 red, 10일선이 20일선 아래 36일째"
+          }
+        ],
+        "chartObservation": {
+          "base": "횡보는 5.6주(28봉)이고 깊이는 28.3%로 깊다. 저점 상승은 0회이고 진폭은 0.92배로 거의 줄지 않았다. 20일선 기울기는 -0.24%다.",
+          "volume": "최근 5일 거래량은 20일 평균의 0.99배로 횡보 중 마름이 뚜렷하지 않다. 최근 10봉 중 12월 9일 거래량이 234만 주로 가장 크고 종가 위치는 88, 12월 1일 171만 주도 컸다. 마지막 봉 거래량은 20일 평균의 1.58배다.",
+          "position": "현재가 189.14는 피벗 206.6보다 8.45%(1.52 ADR) 아래이고 예비 손절 196.12보다도 아래다. 12월 9일 갭 +0.86%에서 시작해 고가 190.94까지 올랐다. 10일선 위 1.32 ADR에 있다.",
+          "maStack": "가격은 20일선(173.02)·50일선(172.43) 위, 150일선(206.55) 아래다. 20일·50일선은 거의 붙어 있고 150일선은 내려가는 모양이다.",
+          "note": "그림과 숫자가 일치한다"
+        },
+        "entryChecklist": [
+          "피벗 206.6달러를 거래량 20일 평균의 2배 이상으로 종가 돌파하는지",
+          "돌파 전 며칠간 거래량이 20일 평균 아래로 마르고 저점이 높아지는지",
+          "시장 판정이 빨간불에서 벗어나 10일선이 20일선 위로 올라오는지",
+          "150일선(206.55)을 종가로 넘어서는지",
+          "예비 손절 196.12 아래로 밀리지 않고 12월 9일 종가 189.14 위를 지키는지"
+        ],
+        "earningsRisk": "확정된 실적 발표 일정 없음(달력 기준). 야후는 다음 실적일을 2027-02-24로 추정하나 확정이 아니다.",
+        "confidence": "medium",
+        "factcheck": {
+          "verdict": "partial",
+          "removed": [
+            "r2"
+          ],
+          "reasons": [
+            "r2: statement의 '2026-03 분기 매출 8.3억 달러(+65.5%)'가 신한투자증권 quote '항공우주제품 매출 7.4억달러(+103.7%)로 전체 매출 성장 견인'에 없음",
+            "lead: '증권사의 내년 매출 72.9% 성장 전망'이 모든 claim의 출처에 없음 — 근거 없는 숫자"
+          ],
+          "leadFixed": true,
+          "financialsNarrativeFixed": true
+        },
+        "newDrivers": [],
+        "leadOriginal": "FTAI는 2026-09 분기 매출이 전년보다 46.6% 늘었는데도 주가는 52주 고점 대비 크게 내려와 도윤 목록에 올랐다. 가장 강한 근거는 매출 증가세와 증권사의 내년 매출 72.9% 성장 전망이다. 걱정은 시장 판정이 빨간불이고, 주가가 150일선 아래에 있으며 6개월 상대강도가 하위권인 점이다. 피벗(넘으면 사는 선) 206.6달러 위로 거래량이 실리지 않거나 이후 최근 저점 148.15달러를 다시 내주면 이 그림은 깨진다.",
+        "financialsNarrativeOriginal": "매출은 4분기 연속 전년보다 30% 넘게 늘고 있다. 2026-09 분기 매출은 9.8억 달러로 1년 전보다 46.6% 증가했다. 같은 분기 순이익은 1.5억 달러로 27.9% 늘었지만, 직전 분기(2026-06)는 순이익이 24.4% 줄어 이익 증가가 고르지 않다. 이익이 매출보다 더디게 늘어 마진 유지 여부가 관건이다.",
+        "consensus": {
+          "saleCy": 52.3,
+          "saleNy": 72.85,
+          "epsCy": 19.45,
+          "epsNy": 123.32,
+          "cyTrend": 0.9,
+          "nyTrend": 0
+        },
+        "researchedOn": "2026-12-10",
+        "session": "2026-12-09",
+        "carried": false,
+        "source": "list"
+      }
     },
     {
       "ticker": "CLS",
@@ -41935,8 +46500,133 @@ window.TEAM2_DATA = {
         "count": 21
       },
       "research": {
-        "status": "pending",
-        "note": "LLM 리서치 대기"
+        "status": "done",
+        "ticker": "CLS",
+        "company": "AI 데이터센터용 네트워크 스위치와 서버를 설계·생산하는 전자제품 제조 회사. 구글·메타 같은 대형 클라우드 업체가 주요 고객이다.",
+        "lead": "CLS는 6월 고점 대비 크게 내린 뒤 최근 바닥권에서 반등하는 종목이다. 실적은 오히려 더 좋아져 3분기 매출이 1년 전보다 82.5% 늘었다. 대형 IT 기업의 설비투자가 꺾이거나 AI 수요 우려가 커지면 이 반등 논리는 약해진다.",
+        "whyRose": [
+          {
+            "id": "w1",
+            "statement": "다만 이날 상승의 직접 원인을 설명하는 기사는 확인되지 않았다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "CLS 시세 (한국투자증권 Open API)",
+                "publisher": "한국투자증권",
+                "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001030894&type=10-Q",
+                "date": "2026-12-10",
+                "quote": "\"low52\": 169.54, \"low52Date\": \"2026-11-25\", \"last\": 209.8, \"prevClose\": 191.35",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ],
+            "statementOriginal": "주가는 11월 25일 저점(169.5달러)에서 반등해 12월 10일 209.8달러로 전일 종가(191.35달러)보다 약 9.6% 높다. 다만 이날 상승의 직접 원인을 설명하는 기사는 확인되지 않았다."
+          },
+          {
+            "id": "w2",
+            "statement": "가장 최근 분기(9월 말) 매출은 58.3억 달러로 1년 전보다 82.5% 늘었고, 영업이익도 41.5% 늘었다. 실적 자체는 가속 중이다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Celestica 분기 실적 (SEC 10-Q 기반)",
+                "publisher": "SEC EDGAR",
+                "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001030894&type=10-Q",
+                "date": "2026-09-30",
+                "quote": "\"periodEnd\": \"2026-09-30\", \"revenue\": 5829700000, \"profit\": 460000000, \"yoy\": {\"revenue\": 82.5, \"profit\": 41.5}",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "w3",
+            "statement": "키움증권은 3분기 실적이 전 부문에서 예상을 웃돌았고, 회사가 2027년 매출 400억 달러를 제시했다고 전했다. 주가가 이미 많이 내려 눈높이가 낮아진 상태에서 나온 호재로 본다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "[셀레스티카 (NYS:CLS)] 낮아진 눈높이 위의 반등",
+                "publisher": "키움증권",
+                "url": "https://rreport.einfomax.co.kr/report/eqmielcciiiexicgcgxegec.pdf",
+                "date": "2026-10-28",
+                "quote": "3Q26 전 부문 서프라이즈 및 컨센서스 웃도는 2027년 $40B 제시",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "counterpoint": [
+          {
+            "id": "c1",
+            "statement": "대규모 유상증자(새 주식 발행)로 기존 주주 몫이 줄 수 있다는 점과 성장이 정점일 수 있다는 우려가 눌러 왔다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "[셀레스티카 (NYS:CLS)] 실적과 수주가 입증하는 구조적 도약",
+                "publisher": "키움증권",
+                "url": "https://rreport.einfomax.co.kr/report/eqlmmkiimllgcezgcgxegec.pdf",
+                "date": "2026-09-18",
+                "quote": "대규모 유상증자로 촉발된 단기 멀티플 압축과 피크아웃 우려는 과도",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ],
+            "statementOriginal": "주가는 6개월 새 약 45% 내렸고 1년 평균보다 37% 낮다. 대규모 유상증자(새 주식 발행)로 기존 주주 몫이 줄 수 있다는 점과 성장이 정점일 수 있다는 우려가 눌러 왔다."
+          },
+          {
+            "id": "c2",
+            "statement": "성장은 대형 IT 기업의 설비투자와 부품 공급 사정에 달려 있다. 이 가운데 하나라도 흔들리면 실적 전망이 낮아질 수 있다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "[셀레스티카 (NYS:CLS)] 낮아진 눈높이 위의 반등",
+                "publisher": "키움증권",
+                "url": "https://rreport.einfomax.co.kr/report/eqmielcciiiexicgcgxegec.pdf",
+                "date": "2026-10-28",
+                "quote": "피크아웃 우려 선반영된 P/E 15배, 빅테크 CapEx 확인이 관건",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "estimateRevisions": {
+          "direction": "raised",
+          "claims": [
+            {
+              "id": "e1",
+              "statement": "신한투자증권은 2분기 실적이 예상을 웃돌았고 연간 전망도 올랐다고 전했다. 키움증권은 회사의 2027년 전망이 시장 예상보다 높다고 봤다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "[셀레스티카 (NYS:CLS)] 데이터센터 CapEx 고성장 수혜 지속",
+                  "publisher": "신한투자증권",
+                  "url": "https://rreport.einfomax.co.kr/report/eqlzqgcimxlzqxigcgxegec.pdf",
+                  "date": "2026-08-03",
+                  "quote": "26년 2분기 실적 서프라이즈 및 가이던스 상향으로 익일 주가 10% 상승.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ]
+        },
+        "themeTags": [
+          "AI 인프라",
+          "데이터센터 네트워킹"
+        ],
+        "confidence": "medium",
+        "factcheck": {
+          "verdict": "partial",
+          "removed": [
+            "w4"
+          ],
+          "reasons": [
+            "w4: 서버·저장장치 매출 167% 성장이 신한투자증권 quote에 없음 (Communications +62%만 명시)"
+          ]
+        },
+        "researchedOn": "2026-12-10",
+        "carried": false
       },
       "nameKo": "셀레스티카",
       "nameEn": "CELESTICA INC",
@@ -42717,7 +47407,298 @@ window.TEAM2_DATA = {
           }
         ]
       },
-      "earnings": null
+      "earnings": null,
+      "deep": {
+        "status": "done",
+        "ticker": "CLS",
+        "company": "셀레스티카는 클라우드 대형 업체에 네트워킹 스위치·서버·스토리지를 만들어 파는 전자제품 위탁 제조사입니다. 구글·메타향 400/800G 스위치에서 출발해 AI 서버 랙 단위 통합 플랫폼으로 사업을 넓히고 있습니다. 최근 성장 축은 AI 데이터센터 투자 확대입니다.",
+        "lead": "CLS는 분기 매출이 1년 전보다 82.5% 늘 만큼 실적은 강하지만, 주가는 6월 고점(474.03달러)에서 57% 빠져 피벗(넘으면 사는 선)보다 42% 아래에 있습니다. 가장 강한 근거는 4분기 연속 이익 증가와 4분기 연속 실적 서프라이즈입니다. 가장 큰 걱정은 주가가 20일선·50일선 아래이고, 업종 내 상대강도가 낮고, 시장 신호가 빨간불이라는 점입니다. 주가가 50일선(268.83달러)을 되찾지 못하고 전망치가 내려가기 시작하면 이 그림은 약해집니다.",
+        "newsNarrative": "최근 뉴스는 주가 하락을 다룬 기사가 중심입니다. 12월 4일 기사는 CLS가 6개월간 38.1% 내렸다고 짚었고, 같은 날 주가는 시장보다 더 크게 밀렸습니다. 반면 10월 말 3분기 실적은 전 부문이 예상을 웃돌았고 증권사는 2027년 매출 400억 달러를 제시했습니다. 실적은 좋은데 주가는 AI 설비투자 정점 통과(피크아웃) 우려와 증자 부담으로 눌려 있는 구도입니다.",
+        "recentNews": [
+          {
+            "id": "n1",
+            "statement": "12월 4일 기사가 CLS의 6개월 38.1% 하락을 다뤘다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Celestica Stock Slides 38.1% in Six Months: Buy, Hold or Sell?",
+                "publisher": "Zacks",
+                "url": "https://www.nasdaq.com/articles/celestica-stock-slides-381-six-months-buy-hold-or-sell",
+                "date": "2026-12-04",
+                "quote": "Celestica Stock Slides 38.1% in Six Months: Buy, Hold or Sell?",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "n2",
+            "statement": "12월 4일 CLS 주가는 시장 전체보다 더 크게 하락했다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Why Celestica (CLS) Dipped More Than Broader Market Today",
+                "publisher": "Zacks",
+                "url": "https://www.nasdaq.com/articles/why-celestica-cls-dipped-more-broader-market-today",
+                "date": "2026-12-04",
+                "quote": "Why Celestica (CLS) Dipped More Than Broader Market Today",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "n3",
+            "statement": "키움증권은 3분기 전 부문 서프라이즈와 2027년 400억 달러 제시를 전했다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "[셀레스티카 (NYS:CLS)] 낮아진 눈높이 위의 반등",
+                "publisher": "키움증권",
+                "url": "https://rreport.einfomax.co.kr/report/eqmielcciiiexicgcgxegec.pdf",
+                "date": "2026-10-28",
+                "quote": "3Q26 전 부문 서프라이즈 및 컨센서스 웃도는 2027년 $40B 제시",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "n5",
+            "statement": "8월 신한투자증권은 2분기 서프라이즈와 가이던스 상향 뒤 주가가 10% 올랐다고 전했다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "[셀레스티카 (NYS:CLS)] 데이터센터 CapEx 고성장 수혜 지속",
+                "publisher": "신한투자증권",
+                "url": "https://rreport.einfomax.co.kr/report/eqlzqgcimxlzqxigcgxegec.pdf",
+                "date": "2026-08-03",
+                "quote": "26년 2분기 실적 서프라이즈 및 가이던스 상향으로 익일 주가 10% 상승.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "financialsNarrative": "2026년 3분기 매출은 58.3억 달러로 1년 전보다 82.5% 늘었고, 영업이익은 4.6억 달러로 41.5% 늘었습니다. 다만 영업이익률은 2분기 9.8%에서 3분기 7.9%로 내려갔습니다.",
+        "financials": {
+          "revenueTrend": [],
+          "profitTrend": [
+            {
+              "id": "p1",
+              "statement": "3분기 영업이익 4.6억 달러(41.5% 증가), 순이익 3.97억 달러(48.3% 증가). 영업이익률은 7.9%.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "SEC 10-Q 분기 실적",
+                  "publisher": "SEC EDGAR",
+                  "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001030894&type=10-Q",
+                  "date": "2026-09-30",
+                  "quote": "periodEnd 2026-09-30 profit 460000000 netIncome 397200000 margin 7.9 yoy profit 41.5 netIncome 48.3",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "guidance": [
+            {
+              "id": "g1",
+              "statement": "신한투자증권은 2분기 실적 서프라이즈와 함께 가이던스 상향이 있었다고 전했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "[셀레스티카 (NYS:CLS)] 데이터센터 CapEx 고성장 수혜 지속",
+                  "publisher": "신한투자증권",
+                  "url": "https://rreport.einfomax.co.kr/report/eqlzqgcimxlzqxigcgxegec.pdf",
+                  "date": "2026-08-03",
+                  "quote": "26년 2분기 실적 서프라이즈 및 가이던스 상향으로 익일 주가 10% 상승.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "estimateRevisions": {
+            "direction": "mixed",
+            "claims": []
+          }
+        },
+        "estimatesNarrative": "전망치는 엇갈립니다. 올해 EPS(주당순이익) 전망은 11.57달러로 90일 전보다 3.2% 올랐고 내년은 21.78달러로 12.5% 올랐지만, 이번 분기 전망은 90일간 2.7% 내렸습니다. 최근 4분기 EPS가 모두 예상을 웃돌았고 3분기는 11.5% 상회했습니다. 11월 9일 Bernstein은 목표가를 495달러에서 340달러로 낮췄습니다.",
+        "canslim": [
+          {
+            "item": "C 최근 분기 이익",
+            "status": "충족",
+            "evidence": "3분기 순이익 전년비 +48.3%, 매출 +82.5% (순이익 기준, 주식 수 변동 미반영)"
+          },
+          {
+            "item": "A 연간 이익 성장",
+            "status": "충족",
+            "evidence": "최근 4분기 순이익 전년비 모두 플러스(+48.3·+74.8·+146.3·+76.3%) 부분 충족, 3년·ROE는 확인 불가 (순이익 기준, 주식 수 변동 미반영)"
+          },
+          {
+            "item": "N 새로운 것",
+            "status": "확인 불가",
+            "evidence": "N 심층분석 대기"
+          },
+          {
+            "item": "S 수급",
+            "status": "미충족",
+            "evidence": "최근 5일 거래량이 20일 평균의 0.88배(기준 0.7 이하), 거래대금 20일 평균 대비 0.63배"
+          },
+          {
+            "item": "L 업종 주도주",
+            "status": "확인 불가",
+            "evidence": "근거 숫자를 입력 자료에서 찾지 못해 지웠다"
+          },
+          {
+            "item": "I 기관 보유",
+            "status": "확인 불가",
+            "evidence": "기관 보유 자료를 받지 않는다"
+          },
+          {
+            "item": "M 시장",
+            "status": "미충족",
+            "evidence": "시장 판정 빨간불, 10일선이 20일선 아래 36일째. 마진부채는 정상 범위(+22.4%)"
+          }
+        ],
+        "risks": [
+          {
+            "id": "k1",
+            "statement": "대규모 유상증자로 단기 멀티플 압축이 있었고 피크아웃 우려가 주가를 눌렀다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "[셀레스티카 (NYS:CLS)] 실적과 수주가 입증하는 구조적 도약",
+                "publisher": "키움증권",
+                "url": "https://rreport.einfomax.co.kr/report/eqlmmkiimllgcezgcgxegec.pdf",
+                "date": "2026-09-18",
+                "quote": "대규모 유상증자로 촉발된 단기 멀티플 압축과 피크아웃 우려는 과도",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "k2",
+            "statement": "ASIC·메모리·PCB·전력·광학 부품 등 상류 공급 차질이 주가 하방 요인으로 언급됐다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "[셀레스티카 (NYS:CLS)] Networking, ASIC에서 Rack-Scale ODM으로",
+                "publisher": "유안타증권",
+                "url": "https://rreport.einfomax.co.kr/report/eqlqzikczlzxikcgcgxegec.pdf",
+                "date": "2026-08-24",
+                "quote": "최근 주가 하방 압력 요소로 Upstream 공급 차질. ASIC, Memory, PCB, 전력 및 광학 부품 전반의 공급 차질을 언급",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "structuralRisks": [
+          "하이퍼스케일러(클라우드 대형 업체) 설비투자 계획에 매출이 크게 좌우된다.",
+          "전자제품 위탁 제조 특성상 영업이익률이 한 자릿수로 낮다."
+        ],
+        "chartCheck": [
+          {
+            "item": "선행 상승",
+            "status": "미충족",
+            "evidence": "선행 상승 28.2%(30% 미만, 약함). 1개월 -9.4%, 3개월 -36%"
+          },
+          {
+            "item": "횡보 길이",
+            "status": "충족",
+            "evidence": "베이스 7.8주(2~8주 범위). 같은 기간 주가는 하락 흐름"
+          },
+          {
+            "item": "저점 높아짐",
+            "status": "미충족",
+            "evidence": "저점 상승 0회, 진폭 0.61배(좁아짐)"
+          },
+          {
+            "item": "깊이",
+            "status": "미충족",
+            "evidence": "깊이 51.7%, ADR 8.46%의 약 6.1배. 선행 상승 28.2%의 절반 초과"
+          },
+          {
+            "item": "이평선 위",
+            "status": "미충족",
+            "evidence": "가격 202.85가 20일선 220.07·50일선 268.83 아래"
+          },
+          {
+            "item": "거래량 마름",
+            "status": "미충족",
+            "evidence": "최근 5일/20일 평균 0.88배(보통 구간, 충족 기준 0.7 이하 아님)"
+          },
+          {
+            "item": "돌파 거래량",
+            "status": "확인 불가",
+            "evidence": "피벗 돌파 전. 마지막 봉 거래량 20일 평균 대비 0.68배"
+          },
+          {
+            "item": "피벗 거리",
+            "status": "미충족",
+            "evidence": "피벗 351.1까지 -42.22%(-4.99 ADR), 1 ADR 안 아님"
+          },
+          {
+            "item": "손절 폭",
+            "status": "충족",
+            "evidence": "예비 손절 폭 4.89%, ADR 8.46% 이하"
+          },
+          {
+            "item": "10일선 이격",
+            "status": "충족",
+            "evidence": "10일선 대비 -0.38 ADR(2 ADR 이하)"
+          },
+          {
+            "item": "시장",
+            "status": "미충족",
+            "evidence": "시장 판정 빨간불, 10일선이 20일선 아래 36일째"
+          }
+        ],
+        "chartObservation": {
+          "base": "횡보 구간은 7.8주(39봉)입니다. 같은 기간 저점은 높아지지 않았고(0회) 진폭은 0.61배로 좁아졌습니다. 깊이는 51.7%로 ADR의 약 6배입니다.",
+          "volume": "최근 5일 거래량은 20일 평균의 0.88배입니다. 최근 10봉 중 12월 7일 395만 주가 가장 많았고 이날 종가는 188.73이었습니다. 마지막 봉(12월 9일)은 종가 위치 89, 거래량 218만 주입니다.",
+          "position": "현재가 202.85는 피벗 351.1보다 42.22% 아래이고 예비 손절 333.94보다도 아래입니다. 피벗 거리는 -4.99 ADR입니다. 10일선 대비로는 -0.38 ADR입니다.",
+          "maStack": "가격이 20일선 220.07, 50일선 268.83, 150일선 321.20 아래에 있습니다. 20일선 기울기는 -1.73%이고 세 선 모두 아래로 향합니다.",
+          "note": "그림과 숫자가 일치한다"
+        },
+        "entryChecklist": [
+          "피벗 351.1을 거래량 20일 평균 2배 이상으로 종가 돌파하는지(현재 피벗까지 -42.22%)",
+          "가격이 20일선 220.07과 50일선 268.83 위로 올라서는지",
+          "시장 판정이 빨간불에서 벗어나 10일선이 20일선 위로 오는지",
+          "다음 실적(2027-01-27 추정) 전에 이번 분기 EPS 전망이 다시 오르는지"
+        ],
+        "earningsRisk": "다음 실적 발표는 2027년 1월 27일로 추정됩니다(미확정). 발표 전에는 갭 위험이 있습니다.",
+        "confidence": "medium",
+        "factcheck": {
+          "verdict": "partial",
+          "removed": [
+            "n4",
+            "r1"
+          ],
+          "reasons": [
+            "n4: statement의 '1.6T·커스텀 ASIC 양산'이 유안타증권 quote '피크아웃 우려 선반영된 P/E 15배, 빅테크 CapEx 확인이 관건'에 없음",
+            "r1: '2분기는 62.4%, 1분기는 52.8% 증가'가 SEC quote '2026-09-30 revenue 5829700000 yoy revenue 82.5'에 없음"
+          ],
+          "financialsNarrativeFixed": true
+        },
+        "newDrivers": [],
+        "financialsNarrativeOriginal": "매출과 이익 모두 가속하고 있습니다. 2026년 3분기 매출은 58.3억 달러로 1년 전보다 82.5% 늘었고, 영업이익은 4.6억 달러로 41.5% 늘었습니다. 다만 영업이익률은 2분기 9.8%에서 3분기 7.9%로 내려갔습니다. 4개 분기 모두 매출이 40% 넘게 늘어 성장 자체는 뚜렷합니다.",
+        "consensus": {
+          "saleCy": 69.84,
+          "saleNy": 91.38,
+          "epsCy": 91.27,
+          "epsNy": 88.24,
+          "cyTrend": 0.14,
+          "nyTrend": 0.11
+        },
+        "researchedOn": "2026-12-10",
+        "session": "2026-12-09",
+        "carried": false,
+        "source": "list"
+      }
     },
     {
       "ticker": "DNTH",
@@ -42840,8 +47821,53 @@ window.TEAM2_DATA = {
         "count": 38
       },
       "research": {
-        "status": "pending",
-        "note": "LLM 리서치 대기"
+        "status": "done",
+        "ticker": "DNTH",
+        "company": "희귀 자가면역·신경근육 질환 치료제를 개발하는 임상 단계 바이오 기업. 아직 제품 매출은 거의 없고 임상 결과가 주가를 좌우한다.",
+        "lead": "DNTH는 12월 9일 다기관 운동신경병증(MMN) 치료 후보 claseprubart의 2상 임상에서 긍정적 결과를 발표하며 크게 올랐다. 악력이 통계적으로 유의하게 개선되고 임상 악화도 막았다는 내용이다.",
+        "whyRose": [
+          {
+            "id": "w1",
+            "statement": "MMN(운동신경이 손상되는 희귀 신경질환) 2상에서 악력이 통계적으로 유의하게 개선되고 증상 악화도 막았다. 임상 성공이 확인되면서 주가가 급등했다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "DIANTHUS THERAPEUTICS ANNOUNCES POSITIVE DATA FOR CLASEPRUBART FROM THE PHASE 2 MOMENTUM TRIAL IN MULTIFOCAL MOTOR NEUROPATHY",
+                "publisher": "Fintel (Nasdaq)",
+                "url": "https://www.nasdaq.com/articles/dianthus-therapeutics-announces-positive-data-claseprubart-phase-2-momentum-trial",
+                "date": "2026-12-09",
+                "quote": "DIANTHUS THERAPEUTICS ANNOUNCES POSITIVE DATA FOR CLASEPRUBART FROM THE PHASE 2 MOMENTUM TRIAL IN MULTIFOCAL MOTOR NEUROPATHY, WITH STATISTICALLY SIGNIFICANT IMPROVEMENTS IN GRIP STRENGTH AND PREVENTION OF CLINICAL DETERIORATION",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "counterpoint": [],
+        "estimateRevisions": {
+          "direction": "unknown",
+          "claims": []
+        },
+        "themeTags": [
+          "희귀질환 바이오",
+          "신경근육질환"
+        ],
+        "confidence": "medium",
+        "factcheck": {
+          "verdict": "partial",
+          "removed": [
+            "w2",
+            "c1"
+          ],
+          "reasons": [
+            "w2: Specific stock prices (81.09→97.08, 52-week high 117.875) not in source quote",
+            "c1: Fiscal year 2025 data (ended 2025-12-31) is 1 year old for 2026-12-10 report, too outdated"
+          ],
+          "leadFixed": true
+        },
+        "leadOriginal": "DNTH는 12월 9일 다기관 운동신경병증(MMN) 치료 후보 claseprubart의 2상 임상에서 긍정적 결과를 발표하며 크게 올랐다. 악력이 통계적으로 유의하게 개선되고 임상 악화도 막았다는 내용이다. 앞으로 후속 임상 계획과 자금 조달 방식이 확인되지 않으면 이 상승은 힘을 잃을 수 있다.",
+        "researchedOn": "2026-12-10",
+        "carried": false
       },
       "nameKo": "다이앤서스 테라퓨틱스",
       "nameEn": "DIANTHUS THERAPEUTICS INC",
@@ -43518,7 +48544,281 @@ window.TEAM2_DATA = {
           }
         ]
       },
-      "earnings": null
+      "earnings": null,
+      "deep": {
+        "status": "done",
+        "ticker": "DNTH",
+        "company": "다이앤서스 테라퓨틱스는 자가면역·신경근육 질환 치료제를 개발하는 임상 단계 바이오 기업입니다. 승인된 제품이 없어 매출은 협력 수익 정도이고, 핵심 후보물질은 claseprubart입니다. 최근 성장 축은 다발성 운동 신경병증(MMN) 2상 결과입니다.",
+        "lead": "DNTH는 12월 9일 claseprubart 2상 호재로 2상 결과 발표 당일 올랐습니다. 가장 강한 근거는 증권사 목표가 상향(Jefferies 146달러, HC Wainwright 162달러)입니다. 걱심은 아직 승인 제품이 없고 분기 영업적자가 6,954만 달러이며, 시장 판정이 빨간불이라는 점입니다.",
+        "newsNarrative": "12월 9일 회사가 claseprubart의 MMN 2상 임상에서 악력 개선과 임상 악화 방지가 통계적으로 유의했다고 발표했습니다. 같은 날 Jefferies와 HC Wainwright가 목표가를 올렸고, 주가는 전일 81.09달러에서 98.09달러로 뛰었습니다. 직전 한 주는 12월 2일 거래량 360만 주 급락을 포함해 내리막이었습니다. 12월 7일에는 임원 계약 조건 수정 공시가 있었고, 11월 4일 3분기 실적은 예상보다 적자 폭이 작았습니다.",
+        "recentNews": [
+          {
+            "id": "n1",
+            "statement": "12월 9일 MMN 2상에서 악력 개선과 임상 악화 방지가 통계적으로 유의하다고 발표했다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Dianthus Therapeutics Announces Positive Data for Claseprubart From the Phase 2 Momentum Trial",
+                "publisher": "Fintel",
+                "url": "https://www.nasdaq.com/articles/dianthus-therapeutics-announces-positive-data-claseprubart-phase-2-momentum-trial",
+                "date": "2026-12-09",
+                "quote": "DIANTHUS THERAPEUTICS ANNOUNCES POSITIVE DATA FOR CLASEPRUBART FROM THE PHASE 2 MOMENTUM TRIAL IN MULTIFOCAL MOTOR NEUROPATHY, WITH STATISTICALLY SIGNIFICANT IMPROVEMENTS IN GRIP STRENGTH AND PREVENTION OF CLINICAL DETERIORATION",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "n2",
+            "statement": "2상 결과 발표 당일 주가가 올랐다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Dianthus Reports Positive Phase 2 Results For Claseprubart In Rare Neuromuscular Disease; Stock Up",
+                "publisher": "RTTNews",
+                "url": "https://www.nasdaq.com/articles/dianthus-reports-positive-phase-2-results-claseprubart-rare-neuromuscular-disease-stock",
+                "date": "2026-12-09",
+                "quote": "Dianthus Reports Positive Phase 2 Results For Claseprubart In Rare Neuromuscular Disease; Stock Up",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "n3",
+            "statement": "12월 7일 임원 계약 조건 수정 공시가 있었다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Dianthus Therapeutics, Inc. Enters into Offer Letter Amendments with Executive Officers",
+                "publisher": "Fintel",
+                "url": "https://www.nasdaq.com/articles/dianthus-therapeutics-inc-enters-offer-letter-amendments-executive-officers",
+                "date": "2026-12-07",
+                "quote": "Dianthus Therapeutics, Inc. Enters into Offer Letter Amendments with Executive Officers",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "n4",
+            "statement": "11월 4일 3분기 실적에서 매출이 예상을 웃돌았다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Dianthus Therapeutics, Inc. (DNTH) Reports Q3 Loss, Beats Revenue Estimates",
+                "publisher": "Zacks",
+                "url": "https://www.nasdaq.com/articles/dianthus-therapeutics-inc-dnth-reports-q3-loss-beats-revenue-estimates",
+                "date": "2026-11-04",
+                "quote": "Dianthus Therapeutics, Inc. (DNTH) Reports Q3 Loss, Beats Revenue Estimates",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "financialsNarrative": "매출은 협력 수익 수준이라 의미가 작습니다. 2025년 4분기 매출은 28만 달러로 1년 전보다 78.6% 줄었습니다. 같은 분기 영업적자는 6,954만 달러로 임상비 증가와 함께 커졌습니다. 애널리스트는 2026년 매출을 266만 달러, 1년 전보다 30.9% 증가로 보지만 적자는 계속된다고 봅니다.",
+        "financials": {
+          "revenueTrend": [
+            {
+              "id": "r1",
+              "statement": "3분기 매출은 시장 예상을 웃돌았다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "Dianthus Therapeutics, Inc. (DNTH) Reports Q3 Loss, Beats Revenue Estimates",
+                  "publisher": "Zacks",
+                  "url": "https://www.nasdaq.com/articles/dianthus-therapeutics-inc-dnth-reports-q3-loss-beats-revenue-estimates",
+                  "date": "2026-11-04",
+                  "quote": "Dianthus Therapeutics, Inc. (DNTH) Reports Q3 Loss, Beats Revenue Estimates",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "profitTrend": [
+            {
+              "id": "p1",
+              "statement": "SEC 분기 자료상 2025년 4분기 영업이익은 -6,954만 달러로 적자가 계속 커졌다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "SEC 10-Q 분기 실적",
+                  "publisher": "SEC EDGAR",
+                  "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001690585&type=10-Q",
+                  "date": "2025-12-31",
+                  "quote": "periodEnd 2025-12-31 revenue 284000 profit -69541000 netIncome -64432000",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "guidance": [],
+          "estimateRevisions": {
+            "direction": "raised",
+            "claims": [
+              {
+                "id": "e1",
+                "statement": "12월 9일 Jefferies가 목표가를 132달러에서 146달러로, HC Wainwright가 158달러에서 162달러로 올렸다.",
+                "evidence_level": "sourced",
+                "sources": [
+                  {
+                    "title": "Yahoo Finance 애널리스트 분석",
+                    "publisher": "Yahoo Finance",
+                    "url": "https://finance.yahoo.com/quote/DNTH/analysis/",
+                    "date": "2026-12-09",
+                    "quote": "Jefferies main Buy Buy Raises pt 146 ptPrior 132; HC Wainwright & Co. main Buy Buy Raises pt 162 ptPrior 158",
+                    "verified": "ok",
+                    "httpStatus": 200
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "estimatesNarrative": "이번 분기 주당손실 전망치는 30일 전보다 14.0% 개선(-0.96달러)됐고, 상향 애널리스트 4명·하향 0명입니다. 최근 4분기 중 3분기에서 예상보다 손실이 작았습니다(직전 분기 14.6%). 다만 2027년 매출 전망은 올해보다 23.9% 줄어, 임상 이후 매출 경로는 아직 불확실합니다. 12월 9일 목표가 상향은 2상 결과에 따른 것입니다.",
+        "canslim": [
+          {
+            "item": "C 최근 분기 이익",
+            "status": "미충족",
+            "evidence": "분기 순손실 6,443만 달러, 전년비 적자 126.6% 확대 (순이익 기준, 주식 수 변동 미반영)"
+          },
+          {
+            "item": "A 연간 이익 성장",
+            "status": "미충족",
+            "evidence": "최근 4분기 모두 전년비 적자 확대, 3년·ROE 확인 불가 (순이익 기준, 주식 수 변동 미반영)"
+          },
+          {
+            "item": "N 새로운 성장 동력",
+            "status": "미충족",
+            "evidence": "N 심층분석: 부분 충족 · 승인 제품은 없고, 임상 3상 3개가 전부 — 새로운 것은 있지만 매출 기여는 아직 없다"
+          },
+          {
+            "item": "S 수급",
+            "status": "미충족",
+            "evidence": "최근 1주 거래량이 한 달 평균의 1.75배라 마르지 않음, 12월 9일 거래량 20일 평균의 3.49배, 시총 4.78B"
+          },
+          {
+            "item": "L 주도주",
+            "status": "미충족",
+            "evidence": "RS 상위 백분위 1개월 93.7 · 3개월 37.1 · 6개월 74.8, 80 미만 기간 있음"
+          },
+          {
+            "item": "I 기관 보유",
+            "status": "확인 불가",
+            "evidence": "기관 보유 자료를 받지 않는다"
+          },
+          {
+            "item": "M 시장 방향",
+            "status": "미충족",
+            "evidence": "빨간불 — 10일선이 20일선 아래 36일째, 마진부채는 +22.4%로 정상 범위"
+          }
+        ],
+        "risks": [],
+        "structuralRisks": [
+          "임상 결과 하나에 주가가 크게 좌우되는 임상 단계 기업이다.",
+          "승인된 제품이 없어 매출 대부분을 외부 협력에 기대고 있다."
+        ],
+        "chartCheck": [
+          {
+            "item": "1 선행 상승",
+            "status": "충족",
+            "evidence": "선행 상승 51.2%"
+          },
+          {
+            "item": "2 횡보 길이",
+            "status": "충족",
+            "evidence": "베이스 2.2주(11봉), 하한에 가까움"
+          },
+          {
+            "item": "3 저점 높아짐",
+            "status": "미충족",
+            "evidence": "저점 상승 0회, 진폭 1.22배로 폭이 넓어짐"
+          },
+          {
+            "item": "4 깊이",
+            "status": "미충족",
+            "evidence": "깊이 23.7%는 ADR 6.73%의 약 3.5배, 선행 상승의 절반 미만"
+          },
+          {
+            "item": "5 이평선 위",
+            "status": "충족",
+            "evidence": "종가 98.09 > 20일선 91.08 · 50일선 85.63"
+          },
+          {
+            "item": "6 거래량 마름",
+            "status": "미충족",
+            "evidence": "최근 5일 거래량이 20일 평균의 1.75배"
+          },
+          {
+            "item": "7 돌파 거래량",
+            "status": "확인 불가",
+            "evidence": "피벗 돌파 전, 밤에 20일 평균 2배가 실리는지 확인 필요"
+          },
+          {
+            "item": "8 피벗 거리",
+            "status": "충족",
+            "evidence": "피벗 105 아래 6.58%, 0.98 ADR"
+          },
+          {
+            "item": "9 손절 폭",
+            "status": "충족",
+            "evidence": "예비 손절 폭 6.29% ≤ ADR 6.73%"
+          },
+          {
+            "item": "10 10일선 이격",
+            "status": "충족",
+            "evidence": "10일선 위 0.84 ADR"
+          },
+          {
+            "item": "11 시장",
+            "status": "미충족",
+            "evidence": "시장 판정 빨간불, 10일선이 20일선 아래 36일째"
+          }
+        ],
+        "chartObservation": {
+          "base": "횡보는 2.2주(11봉)로 짧고, 깊이는 23.7%로 ADR 대비 큽니다. 저점 상승이 없고 진폭이 1.22배로 오히려 넓어졌습니다. 12월 2일 급락 뒤 80.08까지 내려갔다가 12월 9일 갭으로 되돌렸습니다.",
+          "volume": "횡보 중 거래량이 마르지 않았습니다. 최근 5일 거래량은 20일 평균의 1.75배입니다. 12월 2일 362만 주, 12월 9일 445만 주(20일 평균의 3.49배)로 두 번 늘었습니다. 12월 9일은 상승 마감입니다.",
+          "position": "현재가 98.09는 피벗 105보다 6.58% 아래(0.98 ADR)입니다. 예비 손절 98.4는 현재가보다 높게 잡혀 있어 갭 상승 후 위치가 손절 계산과 어긋납니다. 12월 9일 종가 위치는 고저 범위의 87%로 높게 마감했고 갭은 17.15%였습니다.",
+          "maStack": "종가는 20일선 91.08·50일선 85.63 위지만 150일선 93.49 위로 올라선 지는 하루입니다. 20일선 기울기는 +0.23%로 완만하고, 50일선은 평평하게 눕는 중입니다.",
+          "note": "그림과 숫자가 일치한다"
+        },
+        "entryChecklist": [
+          "피벗 105달러를 거래량 20일 평균의 2배 이상으로 종가 돌파하는지",
+          "12월 9일 갭 상승 구간(저가 88.12)을 지키며 횡보 저점이 높아지는지",
+          "시장 판정이 빨간불에서 바뀌는지(QQQ 10일선이 20일선 위로 복귀)",
+          "갭 이후 거래량이 줄어들며 조정되는지(최근 5일 평균의 1.75배에서 하락)"
+        ],
+        "earningsRisk": "확정된 실적 발표 일정 없음(달력 기준). 야후 추정으로는 다음 실적일이 2027-03-09입니다. 그 전에 임상 후속 발표나 자금 조달 공시가 변수입니다.",
+        "confidence": "medium",
+        "factcheck": {
+          "verdict": "partial",
+          "removed": [
+            "k1"
+          ],
+          "reasons": [
+            "k1: statement의 '추가 자금 조달·희석 가능성'이 근거 없는 추측(~할 수 있다) — SEC quote는 단순 적자 수치만 제시, 자금 조달 필요성은 명시되지 않음",
+            "lead: '선행 상승 51%'이 모든 claim의 출처에 없음 — 근거 없는 숫자"
+          ],
+          "leadFixed": true
+        },
+        "newDrivers": [],
+        "leadOriginal": "DNTH는 12월 9일 claseprubart 2상 호재로 하루에 17% 갭 상승해 목록에 올랐습니다. 가장 강한 근거는 선행 상승 51%와 증권사 목표가 상향(Jefferies 146달러, HC Wainwright 162달러)입니다. 걱정은 승인 제품이 없어 분기 영업적자가 6,954만 달러까지 커졌고, 시장 판정이 빨간불이라는 점입니다. 피벗 105달러 아래에서 호재 거래량 뒤 갭이 지켜지는지, 시장 판정이 바뀌는지가 이 그림의 갈림길입니다.",
+        "consensus": {
+          "saleCy": 30.86,
+          "saleNy": -23.94,
+          "epsCy": -16.09,
+          "epsNy": 20.19,
+          "cyTrend": -7.6,
+          "nyTrend": -8.14
+        },
+        "researchedOn": "2026-12-10",
+        "session": "2026-12-09",
+        "carried": false,
+        "source": "list"
+      }
     },
     {
       "ticker": "MDGL",
@@ -43641,8 +48941,108 @@ window.TEAM2_DATA = {
         "count": 38
       },
       "research": {
-        "status": "pending",
-        "note": "LLM 리서치 대기"
+        "status": "done",
+        "ticker": "MDGL",
+        "company": "지방간염(MASH) 치료제 Rezdiffra를 팔아 돈을 버는 바이오 회사다. 2026년 3분기에 처음으로 분기 흑자를 냈다.",
+        "lead": "MDGL은 3분기에 처음 흑자를 냈다. Rezdiffra 누적 매출이 10억 달러를 넘었고 새 임상 계획도 나왔다. 다만 성장 둔화가 다시 확인되면 이 반등은 힘을 잃는다.",
+        "whyRose": [
+          {
+            "id": "w2",
+            "statement": "실적이 증권사 예상치를 웃돌았고, 발표 뒤 주가가 11.5% 올랐다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Madrigal (MDGL) Q3 Earnings and Revenues Beat Estimates",
+                "publisher": "Zacks",
+                "url": "https://www.nasdaq.com/articles/madrigal-mdgl-q3-earnings-and-revenues-beat-estimates",
+                "date": "2026-11-03",
+                "quote": "Madrigal (MDGL) Q3 Earnings and Revenues Beat Estimates",
+                "verified": "ok",
+                "httpStatus": 200
+              },
+              {
+                "title": "Madrigal (MDGL) Up 11.5% Since Last Earnings Report: Can It Continue?",
+                "publisher": "Zacks",
+                "url": "https://www.nasdaq.com/articles/madrigal-mdgl-115-last-earnings-report-can-it-continue",
+                "date": "2026-12-03",
+                "quote": "Madrigal (MDGL) Up 11.5% Since Last Earnings Report: Can It Continue?",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "w3",
+            "statement": "Rezdiffra 매출이 10억 달러를 넘었고, 회사가 성장 여력과 새 MASH 임상을 언급해 기대가 이어졌다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Madrigal's Rezdiffra Sales Top $1B: Can Patient Uptake Drive Growth?",
+                "publisher": "Zacks",
+                "url": "https://www.nasdaq.com/articles/madrigals-rezdiffra-sales-top-1b-can-patient-uptake-drive-growth",
+                "date": "2026-11-27",
+                "quote": "Madrigal's Rezdiffra Sales Top $1B: Can Patient Uptake Drive Growth?",
+                "verified": "ok",
+                "httpStatus": 200
+              },
+              {
+                "title": "Madrigal Pharmaceuticals Sees Rezdiffra Growth Runway, Plans New MASH Study",
+                "publisher": "MarketBeat",
+                "url": "https://www.nasdaq.com/articles/madrigal-pharmaceuticals-sees-rezdiffra-growth-runway-plans-new-mash-study",
+                "date": "2026-11-23",
+                "quote": "Madrigal Pharmaceuticals Sees Rezdiffra Growth Runway, Plans New MASH Study",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "counterpoint": [
+          {
+            "id": "c1",
+            "statement": "증권사는 매출은 늘지만 성장세가 둔화됐고, 유럽·아시아 매출이 단기간에 커지기 어렵다고 봤다. 추가 상승 재료가 필요하다는 의견이다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "[매드리걸 파머슈티컬스 (NAS:MDGL)] 새로운 모멘텀이 필요한 시점",
+                "publisher": "신한투자증권",
+                "url": "https://rreport.einfomax.co.kr/report/eqlzklimqqlqizegcgxegec.pdf",
+                "date": "2026-07-31",
+                "quote": "매출 및 투약 환자는 꾸준히 증가하고 있으나 성장세는 둔화돼 반등 재료 필요.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "c2",
+            "statement": "주가 466달러는 52주 고점 615달러보다 약 24% 낮고, 주가수익비율(PER)은 약 78배로 높다. 3분기 흑자 폭이 커지지 않으면 부담이 된다.",
+            "evidence_level": "no_source",
+            "sources": []
+          }
+        ],
+        "estimateRevisions": {
+          "direction": "unknown",
+          "claims": []
+        },
+        "themeTags": [
+          "MASH 치료제",
+          "바이오 흑자 전환"
+        ],
+        "confidence": "medium",
+        "factcheck": {
+          "verdict": "partial",
+          "removed": [
+            "w1"
+          ],
+          "reasons": [
+            "w1: 50% 매출 증가율과 5,600만 달러 영업이익 출처 미제시 (매출 금액만 확인)"
+          ],
+          "leadFixed": true
+        },
+        "leadOriginal": "MDGL은 3분기에 처음 흑자를 내고 매출이 1년 전보다 50% 늘면서 최근 한 달 8% 올랐다. Rezdiffra 누적 매출이 10억 달러를 넘었고 새 임상 계획도 나왔다. 다만 3개월·6개월로는 아직 마이너스이고, 성장 둔화가 다시 확인되면 이 반등은 힘을 잃는다.",
+        "researchedOn": "2026-12-10",
+        "carried": false
       },
       "nameKo": "매드리걸 파머슈티컬스",
       "nameEn": "MADRIGAL PHARMACEUTICALS INC",
@@ -44336,7 +49736,316 @@ window.TEAM2_DATA = {
           }
         ]
       },
-      "earnings": null
+      "earnings": null,
+      "deep": {
+        "status": "done",
+        "ticker": "MDGL",
+        "company": "매드리걸은 간질환 MASH(대사이상 관련 지방간염) 치료제 Rezdiffra 한 제품으로 돈을 법니다. 주 고객은 미국 환자와 보험사이고, 독일 등 일부 유럽에서도 판매를 시작했습니다. 최근 성장 축은 Rezdiffra 처방 환자 확대이며, 2026년 3분기에 처음 분기 흑자를 냈습니다.",
+        "lead": "MDGL은 신약 매출이 급증해 첫 분기 흑자를 낸 바이오 종목이지만, 주가는 52주 고점 615달러에서 24% 내려온 뒤 피벗(넘으면 사는 선) 3% 아래까지 회복한 상태입니다. 가장 강한 근거는 3분기 매출 4.31억 달러(전년 대비 50% 증가)와 영업이익 흑자 전환입니다. 걱정은 시장 판정이 빨간불이고, 지난 한 주 4분기 전망치가 내려갔다는 점입니다. 피벗을 거래량 실어 넘지 못하거나 두 달 평균선 아래로 다시 내려가면 이 그림은 깨집니다.",
+        "newsNarrative": "11월 3일 3분기 실적에서 매출 4.31억 달러와 첫 분기 흑자가 확인됐습니다. 11월 말에는 Rezdiffra 누적 매출이 10억 달러를 넘었다는 보도가 나왔습니다. 회사는 새 MASH 연구도 계획 중이라고 밝혀 성장 여지를 이야기했습니다.",
+        "recentNews": [
+          {
+            "id": "n1",
+            "statement": "3분기 순매출 4.31억 달러로 첫 분기 흑자를 달성했다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Madrigal Pharmaceuticals, Inc. Reports Third-Quarter 2026 Net Revenues of $431.3 million and Achieves First Quarter of Profitability",
+                "publisher": "Fintel",
+                "url": "https://www.nasdaq.com/articles/madrigal-pharmaceuticals-inc-reports-third-quarter-2026-net-revenues-4313-million-and",
+                "date": "2026-11-03",
+                "quote": "Madrigal Pharmaceuticals, Inc. Reports Third-Quarter 2026 Net Revenues of $431.3 million and Achieves First Quarter of Profitability",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "n2",
+            "statement": "3분기 실적과 매출이 시장 예상을 웃돌았다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Madrigal (MDGL) Q3 Earnings and Revenues Beat Estimates",
+                "publisher": "Zacks",
+                "url": "https://www.nasdaq.com/articles/madrigal-mdgl-q3-earnings-and-revenues-beat-estimates",
+                "date": "2026-11-03",
+                "quote": "Madrigal (MDGL) Q3 Earnings and Revenues Beat Estimates",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "n3",
+            "statement": "Rezdiffra 매출이 약 50% 늘며 흑자로 돌아섰다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Madrigal Swings To Q3 Profit As Rezdiffra Sales Jump 50%",
+                "publisher": "RTTNews",
+                "url": "https://www.nasdaq.com/articles/madrigal-swings-q3-profit-rezdiffra-sales-jump-50",
+                "date": "2026-11-03",
+                "quote": "Madrigal Swings To Q3 Profit As Rezdiffra Sales Jump 50%",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "n4",
+            "statement": "회사가 Rezdiffra 성장 여력을 보고 새 MASH 연구를 계획한다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Madrigal Pharmaceuticals Sees Rezdiffra Growth Runway, Plans New MASH Study",
+                "publisher": "MarketBeat",
+                "url": "https://www.nasdaq.com/articles/madrigal-pharmaceuticals-sees-rezdiffra-growth-runway-plans-new-mash-study",
+                "date": "2026-11-23",
+                "quote": "Madrigal Pharmaceuticals Sees Rezdiffra Growth Runway, Plans New MASH Study",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "n5",
+            "statement": "Rezdiffra 누적 매출이 10억 달러를 넘었다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Madrigal's Rezdiffra Sales Top $1B: Can Patient Uptake Drive Growth?",
+                "publisher": "Zacks",
+                "url": "https://www.nasdaq.com/articles/madrigals-rezdiffra-sales-top-1b-can-patient-uptake-drive-growth",
+                "date": "2026-11-27",
+                "quote": "Madrigal's Rezdiffra Sales Top $1B: Can Patient Uptake Drive Growth?",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "n6",
+            "statement": "실적 발표 이후 주가가 11.5% 올랐다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Madrigal (MDGL) Up 11.5% Since Last Earnings Report: Can It Continue?",
+                "publisher": "Zacks",
+                "url": "https://www.nasdaq.com/articles/madrigal-mdgl-115-last-earnings-report-can-it-continue",
+                "date": "2026-12-03",
+                "quote": "Madrigal (MDGL) Up 11.5% Since Last Earnings Report: Can It Continue?",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "financialsNarrative": "분기 매출이 4개 분기 연속 늘어 2026년 3분기 4.31억 달러(전년 동기 대비 50% 증가)가 됐습니다. 영업이익은 2분기 -5,631만 달러에서 3분기 +5,599만 달러로 흑자 전환했습니다. 다만 성장률은 2026년 1분기 127%, 2분기 71%, 3분기 50%로 둔화하는 중입니다. 판매 비용이 큰 신약 회사라 흑자가 이어지는지가 관건입니다.",
+        "financials": {
+          "revenueTrend": [
+            {
+              "id": "r1",
+              "statement": "성장률은 둔화 중이다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "Madrigal Pharmaceuticals, Inc. Reports Third-Quarter 2026 Net Revenues of $431.3 million and Achieves First Quarter of Profitability",
+                  "publisher": "Fintel",
+                  "url": "https://www.nasdaq.com/articles/madrigal-pharmaceuticals-inc-reports-third-quarter-2026-net-revenues-4313-million-and",
+                  "date": "2026-11-03",
+                  "quote": "Madrigal Pharmaceuticals, Inc. Reports Third-Quarter 2026 Net Revenues of $431.3 million and Achieves First Quarter of Profitability",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ],
+              "statementOriginal": "3분기 순매출 4.31억 달러, 전년 동기 대비 50.1% 증가. 성장률은 둔화 중이다."
+            }
+          ],
+          "profitTrend": [
+            {
+              "id": "p1",
+              "statement": "영업이익이 2분기 적자에서 3분기 흑자로 돌아섰다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "Madrigal Swings To Q3 Profit As Rezdiffra Sales Jump 50%",
+                  "publisher": "RTTNews",
+                  "url": "https://www.nasdaq.com/articles/madrigal-swings-q3-profit-rezdiffra-sales-jump-50",
+                  "date": "2026-11-03",
+                  "quote": "Madrigal Swings To Q3 Profit As Rezdiffra Sales Jump 50%",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "guidance": [],
+          "estimateRevisions": {
+            "direction": "mixed",
+            "claims": []
+          }
+        },
+        "estimatesNarrative": "2026년 4분기 EPS 전망치는 7일 전보다 35.9%, 30일 전보다 57.8% 내려 0.66달러가 됐습니다. 올해 연간 EPS도 30일 전보다 18.2% 내려 -2.58달러이고, 2027년은 8.21달러로 30일 전보다 20.9% 낮아졌습니다. 반면 연간 매출 전망은 2026년 15.8억 달러(65.3% 증가), 2027년 21.8억 달러(37.7% 증가)로 높은 성장을 유지합니다. 최근 3분기 서프라이즈 268%는 매출 성장과 흑자 전환에서 나왔지만, 이후 EPS 전망이 내려간 점은 확인이 필요합니다.",
+        "canslim": [
+          {
+            "item": "C 최근 분기 이익",
+            "status": "충족",
+            "evidence": "3분기 영업이익 5,599만 달러, 전분기 적자에서 흑자 전환, 순이익 전년비 +148.6%, 매출 +50.1% (순이익 기준, 주식 수 변동 미반영)"
+          },
+          {
+            "item": "A 연간 이익 성장",
+            "status": "미충족",
+            "evidence": "최근 4분기 순이익 전년비 -37%, -28.9%, +1.4%로 전부 플러스가 아님. 3년 추세·ROE 확인 불가 (순이익 기준, 주식 수 변동 미반영)"
+          },
+          {
+            "item": "N 새로운 것",
+            "status": "충족",
+            "evidence": "N 심층분석: 충족 · 첫 MASH 치료제 Rezdiffra 한 제품이 매출 50% 성장과 첫 분기 흑자를 만든 단계"
+          },
+          {
+            "item": "S 수급",
+            "status": "미충족",
+            "evidence": "최근 5일 거래량이 20일 평균의 0.94배로 마름 기준(0.7 이하) 못 미침. 12월 9일 거래량은 20일 평균의 2.11배. 유통주식 확인 불가"
+          },
+          {
+            "item": "L 주도주",
+            "status": "미충족",
+            "evidence": "RS 상위 백분위 1개월 90.7, 3개월 28.2, 6개월 34.8"
+          },
+          {
+            "item": "I 기관 보유",
+            "status": "확인 불가",
+            "evidence": "기관 보유 자료를 받지 않는다"
+          },
+          {
+            "item": "M 시장 방향",
+            "status": "미충족",
+            "evidence": "시장 판정 red, 10일선이 20일선 아래 36일째. 마진부채 +22.4% 정상 범위"
+          }
+        ],
+        "risks": [
+          {
+            "id": "k2",
+            "statement": "라이선스 계약과 마케팅 확대로 비용이 늘어 이익을 깎을 수 있다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "[매드리걸 파머슈티컬스 (NAS:MDGL)] 새로운 모멘텀이 필요한 시점",
+                "publisher": "신한투자증권",
+                "url": "https://rreport.einfomax.co.kr/report/eqlzklimqqlqizegcgxegec.pdf",
+                "date": "2026-07-31",
+                "quote": "애 로우 헤드와 라이선스 계약, 마케팅 채널 확대 등 비용 증가도 매출 증가 호재를 상쇄하는 요인으로 작용",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "structuralRisks": [
+          "단일 제품(Rezdiffra) 의존도가 높다.",
+          "미국 약가 정책(MFN)이 유럽 상환 협상을 지연시킨다."
+        ],
+        "chartCheck": [
+          {
+            "item": "1 선행 상승",
+            "status": "미충족",
+            "evidence": "선행 상승 24.6%로 30% 미만(약함). 1개월 +8.22%, 3개월 -10.53%"
+          },
+          {
+            "item": "2 횡보 길이",
+            "status": "충족",
+            "evidence": "베이스 5주(25봉)"
+          },
+          {
+            "item": "3 저점 높아짐",
+            "status": "충족",
+            "evidence": "저점 상승 1, 진폭 0.86배(1 미만)"
+          },
+          {
+            "item": "4 깊이",
+            "status": "미충족",
+            "evidence": "선행 상승 24.6%를 넘어 되돌림이 깊다"
+          },
+          {
+            "item": "5 이평선 위",
+            "status": "충족",
+            "evidence": "가격 468.16이 20일선 427.76·50일선 441.96 위. 150일선 494.01은 아래"
+          },
+          {
+            "item": "6 거래량 마름",
+            "status": "미충족",
+            "evidence": "최근 5일/20일 평균 0.94로 보통(0.7 이하 아님)"
+          },
+          {
+            "item": "7 돌파 거래량",
+            "status": "확인 불가",
+            "evidence": "피벗 아래라 돌파봉 없음. 12월 9일 거래량 20일 평균의 2.11배. 돌파 시 2배가 실리는지 본다"
+          },
+          {
+            "item": "8 피벗 거리",
+            "status": "충족",
+            "evidence": "피벗 482.73 아래 3.02%, 0.71 ADR"
+          },
+          {
+            "item": "9 손절 폭",
+            "status": "충족",
+            "evidence": "예비 손절 폭 4.12% ≤ ADR 4.25%"
+          },
+          {
+            "item": "10 10일선 이격",
+            "status": "충족",
+            "evidence": "10일선 위 1.31 ADR"
+          },
+          {
+            "item": "11 시장",
+            "status": "미충족",
+            "evidence": "시장 판정 red, 10일선이 20일선 아래 36일째"
+          }
+        ],
+        "chartObservation": {
+          "base": "최근 5주 동안 저점이 한 번 높아졌고 진폭은 0.86배로 좁아졌습니다. 다만 베이스 깊이가 26.8%로 ADR 4.25%의 약 6배입니다. 10월부터 이어진 하락 뒤의 횡보 겸 반등 구간입니다.",
+          "volume": "최근 5일 거래량은 20일 평균의 0.94배로 크게 마르지 않았습니다. 12월 9일은 갭 +7.1%에 거래량 821,074주로 20일 평균의 2.11배였습니다.",
+          "position": "현재가 468.16은 피벗 482.73보다 3.02% 아래이고 예비 손절 462.82보다 1.2% 위입니다. 12월 9일 고가는 482.46으로 피벗 바로 아래까지 갔고 종가 위치는 봉 범위의 44%였습니다. 10일선보다 1.31 ADR 위입니다.",
+          "maStack": "가격이 20일선 427.76과 50일선 441.96 위에 있고, 150일선 494.01은 아직 아래입니다. 그림에서 20·50일선은 아래로 내려오다 최근 평평해지는 모양이고, 150일선은 완만히 내려갑니다.",
+          "note": "그림과 숫자가 일치한다"
+        },
+        "entryChecklist": [
+          "피벗 482.73을 거래량 20일 평균의 2배 이상으로 종가 돌파하는지",
+          "돌파 뒤 당일 저가를 지키는지(예비 손절 462.82 위 유지)",
+          "시장 판정이 red에서 yellow 이상으로 바뀌는지(10일선이 20일선 위로)",
+          "4분기 EPS 전망치 하향이 멈추는지",
+          "150일선 494.01 부근에서 막히는지 넘는지"
+        ],
+        "earningsRisk": "다음 실적 발표는 2027-02-18로 예상(추정일)입니다. 서준 달력으로 확정된 일정은 아니며, 그 전 4분기 전망치 변화가 변수입니다.",
+        "confidence": "medium",
+        "factcheck": {
+          "verdict": "partial",
+          "removed": [
+            "k1",
+            "e1"
+          ],
+          "reasons": [
+            "k1: 출처에 '유럽 매출 확대 제한'이 없음. quote는 '성장세 둔화' 정도만 언급",
+            "e1: 증권사 목표가 상향의 구체 증거 없음. 출처 제목은 'earnings beat'만 명시"
+          ],
+          "newsNarrativeFixed": true
+        },
+        "newDrivers": [],
+        "newsNarrativeOriginal": "11월 3일 3분기 실적에서 매출 4.31억 달러와 첫 분기 흑자가 확인됐습니다. 증권사들은 곧바로 목표가를 올렸고, 11월 말에는 Rezdiffra 누적 매출이 10억 달러를 넘었다는 보도가 나왔습니다. 회사는 새 MASH 연구도 계획 중이라고 밝혀 성장 여지를 이야기했습니다. 주가는 실적 직후 저점 353달러를 찍은 뒤 12월 들어 두 달 평균선 위로 올라왔습니다.",
+        "consensus": {
+          "saleCy": 65.33,
+          "saleNy": 37.65,
+          "epsCy": -82.87,
+          "epsNy": -466.51,
+          "cyTrend": 0,
+          "nyTrend": -23.03
+        },
+        "researchedOn": "2026-12-10",
+        "session": "2026-12-09",
+        "carried": false,
+        "source": "list"
+      }
     },
     {
       "ticker": "HUT",
@@ -44460,7 +50169,7 @@ window.TEAM2_DATA = {
       },
       "research": {
         "status": "pending",
-        "note": "LLM 리서치 대기"
+        "note": "아직 조사하지 않았습니다 (순환 조사 대기)"
       },
       "nameKo": "허트 8",
       "nameEn": "HUT 8 CORP",
@@ -45228,7 +50937,286 @@ window.TEAM2_DATA = {
           }
         ]
       },
-      "earnings": null
+      "earnings": null,
+      "deep": {
+        "status": "done",
+        "ticker": "HUT",
+        "company": "Hut 8은 부지와 전력을 확보해 AI 데이터센터를 짓고 장기 임대해 돈을 버는 회사입니다. 비트코인 채굴로 출발했고, 지금 성장 축은 신용도 높은 고객과 맺는 15년 안팎의 장기 임대 계약입니다. 키움증권 리포트는 계약 949MW 전부가 AA- 이상 신용이라고 봅니다.",
+        "lead": "HUT는 AI 데이터센터 장기 임대 계약이 쌓이며 최근 한 달 반등했지만, 아직 피벗(넘으면 사는 선)보다 22.6% 아래에 있어 관심 목록에만 올라 있습니다. 가장 강한 근거는 12월 초 72억 달러 규모 임대 계약 발표가 있었고 Compass Point가 매수 의견으로 커버리지를 시작했다는 점입니다. 가장 큰 걱정은 계약 매출이 2027년 2분기부터라 당장 매출이 줄고(최근 분기 전년비 -14.9%), 시장 판정이 빨간불이라는 점입니다. 주가가 50일선 위로 올라서지 못하거나 계약 일정이 늦어지면 이 그림은 깨집니다.",
+        "newsNarrative": "12월 초 Hut 8이 72억 달러 규모 AI 임대 계약을 발표하면서 주가가 크게 반등했습니다. 같은 시기 Compass Point가 매수 의견으로 커버리지를 시작했습니다. 다만 11월에는 여러 증권사가 목표가를 내렸습니다. 결국 계약 뉴스가 주가를 끌어올렸지만 6개월 기준으로는 아직 하락 추세 안에 있습니다.",
+        "recentNews": [
+          {
+            "id": "n1",
+            "statement": "12월 2일 Hut 8이 72억 달러 AI 임대 계약을 발표해 계약 인프라 포트폴리오를 넓혔다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Hut 8 Inks $7.2B AI Lease, Expands Contracted Infrastructure Portfolio",
+                "publisher": "Zacks",
+                "url": "https://www.nasdaq.com/articles/hut-8-inks-72b-ai-lease-expands-contracted-infrastructure-portfolio",
+                "date": "2026-12-02",
+                "quote": "Hut 8 Inks $7.2B AI Lease, Expands Contracted Infrastructure Portfolio",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "n2",
+            "statement": "Compass Point가 매수 의견으로 커버리지를 시작했다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Compass Point Initiates Coverage of Hut 8 with Buy",
+                "publisher": "Fintel",
+                "url": "https://www.nasdaq.com/articles/compass-point-initiates-coverage-hut-8-buy",
+                "date": "2026-12-01",
+                "quote": "Compass Point Initiates Coverage of Hut 8 with Buy",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "n3",
+            "statement": "직전 실적 발표 이후 주가가 39.8% 올랐다는 보도가 나왔다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Hut 8 (HUT) Up 39.8% Since Last Earnings Report: Can It Continue?",
+                "publisher": "Zacks",
+                "url": "https://www.nasdaq.com/articles/hut-8-hut-398-last-earnings-report-can-it-continue",
+                "date": "2026-12-04",
+                "quote": "Hut 8 (HUT) Up 39.8% Since Last Earnings Report: Can It Continue?",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "n4",
+            "statement": "키움증권은 계약 신용도가 커버리지 최상이라고 평가했다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "[허트 8 (NAS:HUT)] 가장 단단한 계약의 소유자",
+                "publisher": "키움증권",
+                "url": "https://rreport.einfomax.co.kr/report/eqmielgezezkciggcgxegec.pdf",
+                "date": "2026-10-28",
+                "quote": "계약 949MW(IT) 전부 AA- 이상 신용, 추정상 계약분만으로 현 주가 수준을 상회- 계약 신용은 커버리지 최상, 센티 회복 시 River Bend 확장 부각",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "financialsNarrative": "최근 분기(2026년 9월 말) 매출은 7,107만 달러로 1년 전보다 14.9% 줄었습니다. 영업이익은 3.18억 달러, 순이익은 1.31억 달러로 흑자로 돌아섰지만, 앞선 세 분기는 모두 순손실이었습니다. 이 흑자가 본업 개선인지 평가이익 같은 일회성인지는 이 자료만으로 알 수 없습니다. 직전 분기들의 매출 증가율은 +81%·+226%였다가 마이너스로 바뀌었습니다.",
+        "financials": {
+          "revenueTrend": [
+            {
+              "id": "r1",
+              "statement": "최근 분기(2026-09-30) 매출 7,107만 달러, 1년 전보다 14.9% 감소.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "Hut 8 10-Q 분기 실적(SEC)",
+                  "publisher": "SEC EDGAR",
+                  "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001964789&type=10-Q",
+                  "date": "2026-09-30",
+                  "quote": "periodEnd 2026-09-30 revenue 71071000 yoy revenue -14.9",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "profitTrend": [
+            {
+              "id": "p1",
+              "statement": "2026년 9월 분기 순이익 1.31억 달러로 흑자 전환, 직전 세 분기는 순손실이었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "Hut 8 10-Q 분기 실적(SEC)",
+                  "publisher": "SEC EDGAR",
+                  "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001964789&type=10-Q",
+                  "date": "2026-09-30",
+                  "quote": "periodEnd 2026-09-30 netIncome 131071000 yoy netIncome 161.6",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "guidance": [],
+          "estimateRevisions": {
+            "direction": "mixed",
+            "claims": []
+          }
+        },
+        "estimatesNarrative": "올해 연간 매출 전망은 2.88억 달러(전년비 +22.4%), 내년은 5.89억 달러(+104.8%)로 계약 매출이 내년에 크게 잡혀 있습니다. 반면 내년 주당손실 전망은 -4.78달러로 올해(-0.39달러)보다 커서, 매출이 늘어도 이익은 당분간 나쁜 것으로 봅니다. 최근 분기 서프라이즈는 +44.3%·+16.6%·+127.6%로 이어졌지만 모두 손실 폭이 예상보다 작았다는 뜻이라 매출 성장에서 나온 것은 아닙니다. 최근 21건의 의견 변경 중 목표가 하향 12건, 상향 4건입니다.",
+        "canslim": [
+          {
+            "item": "C 최근 분기 이익",
+            "status": "충족",
+            "evidence": "순이익 전년비 +161.6%, 흑자 전환, 단 매출은 -14.9% (순이익 기준, 주식 수 변동 미반영)"
+          },
+          {
+            "item": "A 연간 이익 성장",
+            "status": "미충족",
+            "evidence": "최근 4분기 중 앞선 3분기 순손실, 3년 추세·ROE 확인 불가 (순이익 기준, 주식 수 변동 미반영)"
+          },
+          {
+            "item": "N 새로운 것",
+            "status": "미충족",
+            "evidence": "N 심층분석: 부분 충족 · AI 데이터센터 장기 임대 354억 달러를 쌓았지만 매출은 2027년 2분기부터"
+          },
+          {
+            "item": "S 수급",
+            "status": "미충족",
+            "evidence": "최근 5일 거래량이 20일 평균의 0.8배(0.7 이하 아님), 거래대금 1.07배, 유통주식 확인 불가"
+          },
+          {
+            "item": "L 주도주",
+            "status": "미충족",
+            "evidence": "RS 백분위 1개월 93, 3개월 6, 6개월 3"
+          },
+          {
+            "item": "I 기관 보유",
+            "status": "확인 불가",
+            "evidence": "기관 보유 자료를 받지 않는다"
+          },
+          {
+            "item": "M 시장 방향",
+            "status": "미충족",
+            "evidence": "시장 판정 빨간불, 10일선이 20일선 아래 36일째. 마진부채는 +22.4%로 정상"
+          }
+        ],
+        "risks": [
+          {
+            "id": "k1",
+            "statement": "11월 들어 여러 증권사가 목표가를 내렸다(Morgan Stanley 275→184 등).",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Yahoo Finance 애널리스트 의견 변경",
+                "publisher": "Yahoo Finance",
+                "url": "https://finance.yahoo.com/quote/HUT/analysis/",
+                "date": "2026-11-09",
+                "quote": "Morgan Stanley Overweight Lowers pt 184 ptPrior 275",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "structuralRisks": [
+          "데이터센터 임대 계약 소수에 매출이 집중될 수 있다.",
+          "대형 건설 투자에 외부 자금 조달이 필요해 주식 희석이나 부채 부담이 생길 수 있다.",
+          "비트코인 가격 변동이 순이익에 크게 영향을 준다."
+        ],
+        "chartCheck": [
+          {
+            "item": "선행 상승",
+            "status": "미충족",
+            "evidence": "선행 상승 12% (30% 미만), 1개월 +10.08%, 3개월 -28.25%"
+          },
+          {
+            "item": "횡보 길이",
+            "status": "충족",
+            "evidence": "베이스 7.8주 (2~8주 범위)"
+          },
+          {
+            "item": "저점 높아짐",
+            "status": "미충족",
+            "evidence": "저점 상승 0회, 진폭 0.82배(좁아지는 쪽)"
+          },
+          {
+            "item": "깊이",
+            "status": "확인 불가",
+            "evidence": "근거 숫자를 입력 자료에서 찾지 못해 지웠다"
+          },
+          {
+            "item": "이평선 위",
+            "status": "미충족",
+            "evidence": "가격 62.49 > 20일선 56.83, 그러나 < 50일선 65.21 (-4.18%)"
+          },
+          {
+            "item": "거래량 마름",
+            "status": "미충족",
+            "evidence": "최근 5일/20일 평균 0.8배 (보통, 0.7 이하 아님)"
+          },
+          {
+            "item": "돌파 거래량",
+            "status": "확인 불가",
+            "evidence": "아직 돌파 전, 밤에 20일 평균 2배가 실리는지 본다"
+          },
+          {
+            "item": "피벗 거리",
+            "status": "미충족",
+            "evidence": "피벗 80.74 대비 -22.6% (-2.19 ADR), 1 ADR 안이 아님"
+          },
+          {
+            "item": "손절 폭",
+            "status": "충족",
+            "evidence": "예비 손절 폭 7.98% ≤ ADR 10.32%"
+          },
+          {
+            "item": "10일선 이격",
+            "status": "충족",
+            "evidence": "10일선 위 0.54 ADR (2 ADR 이하)"
+          },
+          {
+            "item": "시장",
+            "status": "미충족",
+            "evidence": "시장 판정 빨간불, 10일선이 20일선 아래 36일째"
+          }
+        ],
+        "chartObservation": {
+          "base": "횡보 구간은 7.8주(39봉)로 2~8주 범위 안입니다. 저점 상승은 0회이고 진폭은 0.82배로 좁아지는 쪽입니다.",
+          "volume": "최근 5일 거래량은 20일 평균의 0.8배로 마름은 보통 수준입니다. 최근 10봉 중 12월 1일 835만 주가 가장 많았고, 12월 9일은 557만 주로 종가가 당일 범위 상단 97%에 마감했습니다.",
+          "position": "현재가 62.49는 피벗 80.74보다 22.6% 아래이고 예비 손절 74.29도 아래에 있습니다. 10일선 위 0.54 ADR이며 50일선(65.21)보다 4.18% 낮습니다.",
+          "maStack": "가격은 20일선(56.83) 위, 50일선(65.21)과 150일선(89.77) 아래입니다. 6개월 그림에서 50일선과 150일선은 모두 아래로 향하고, 20일선 기울기는 +3.5%입니다.",
+          "note": "그림과 숫자가 일치한다"
+        },
+        "entryChecklist": [
+          "50일선(65.21)을 종가로 넘어서고 유지하는지",
+          "피벗 80.74를 거래량 20일 평균 2배 이상으로 종가 돌파하는지",
+          "시장 판정이 빨간불에서 노란불 이상으로 바뀌는지",
+          "횡보 중 저점이 높아지며 최근 5일 거래량이 20일 평균의 0.7배 이하로 마르는지",
+          "2027년 2분기 매출 시작 일정에 지연이 공시되지 않는지"
+        ],
+        "earningsRisk": "다음 실적 발표는 2027-02-25로 추정되며 아직 확정되지 않았습니다. 그 전까지 계약 관련 공시가 주가 변동 요인입니다.",
+        "confidence": "medium",
+        "factcheck": {
+          "verdict": "partial",
+          "removed": [
+            "k2",
+            "e1"
+          ],
+          "reasons": [
+            "k2: 클레임의 '전망 매출이 줄고'는 quote의 'revGrowth 104.8'(매출 2배 성장 예상)과 모순",
+            "e1: 클레임의 '12월 2일에는 세 곳이 목표가를 올렸다'는 quote에서 Morgan Stanley만 명시되고 나머지 근거 없음"
+          ],
+          "leadFixed": true,
+          "newsNarrativeFixed": true
+        },
+        "newDrivers": [],
+        "leadOriginal": "HUT는 AI 데이터센터 장기 임대 계약이 쌓이며 최근 한 달 반등했지만, 아직 피벗(넘으면 사는 선)보다 22.6% 아래에 있어 관심 목록에만 올라 있습니다. 가장 강한 근거는 12월 초 72억 달러 규모 임대 계약과 증권사 목표가 상향입니다. 가장 큰 걱정은 계약 매출이 2027년 2분기부터라 당장 매출이 줄고(최근 분기 전년비 -14.9%), 시장 판정이 빨간불이라는 점입니다. 주가가 50일선 위로 올라서지 못하거나 계약 일정이 늦어지면 이 그림은 깨집니다.",
+        "newsNarrativeOriginal": "12월 초 Hut 8이 72억 달러 규모 AI 임대 계약을 발표하면서 주가가 크게 반등했습니다. 같은 시기 Compass Point가 매수 의견으로 커버리지를 시작했고, Craig-Hallum·Morgan Stanley·Canaccord는 목표가를 올렸습니다. 다만 11월에는 Morgan Stanley·Jefferies·Piper Sandler 등이 목표가를 내렸고, 반등 뒤 12월 3일부터는 다시 밀렸습니다. 결국 계약 뉴스가 주가를 끌어올렸지만 6개월 기준으로는 아직 하락 추세 안에 있습니다.",
+        "consensus": {
+          "saleCy": 23.52,
+          "saleNy": 103.38,
+          "epsCy": -80.8,
+          "epsNy": 1376.67,
+          "cyTrend": -88.46,
+          "nyTrend": 13.32
+        },
+        "researchedOn": "2026-12-10",
+        "session": "2026-12-09",
+        "carried": false,
+        "source": "list"
+      }
     },
     {
       "ticker": "NFEGP",
@@ -48898,7 +54886,7 @@ window.TEAM2_DATA = {
       },
       "research": {
         "status": "pending",
-        "note": "LLM 리서치 대기"
+        "note": "아직 조사하지 않았습니다 (순환 조사 대기)"
       },
       "nameKo": "액손 엔터프라이즈",
       "nameEn": "AXON ENTERPRISE INC",
@@ -49754,7 +55742,7 @@ window.TEAM2_DATA = {
       },
       "research": {
         "status": "pending",
-        "note": "LLM 리서치 대기"
+        "note": "아직 조사하지 않았습니다 (순환 조사 대기)"
       },
       "nameKo": "아이리듬 홀딩스",
       "nameEn": "IRHYTHM HOLDINGS INC.",
@@ -51594,7 +57582,7 @@ window.TEAM2_DATA = {
       },
       "research": {
         "status": "pending",
-        "note": "LLM 리서치 대기"
+        "note": "아직 조사하지 않았습니다 (순환 조사 대기)"
       },
       "nameKo": "시스코 시스템즈",
       "nameEn": "CISCO SYSTEMS INC",
@@ -52522,7 +58510,7 @@ window.TEAM2_DATA = {
       },
       "research": {
         "status": "pending",
-        "note": "LLM 리서치 대기"
+        "note": "아직 조사하지 않았습니다 (순환 조사 대기)"
       },
       "nameKo": "아제닉스(ADR)",
       "nameEn": "ARGENX SE SPON ADR EACH REP 1 ORD SHS",
@@ -53165,8 +59153,99 @@ window.TEAM2_DATA = {
         "count": 33
       },
       "research": {
-        "status": "pending",
-        "note": "LLM 리서치 대기"
+        "status": "done",
+        "ticker": "GNRC",
+        "company": "가정용·산업용 백업 발전기를 만드는 회사. 최근에는 데이터센터용 발전기 수요가 커지고 있고, 아마존이 대형 공급 계약을 맺었다.",
+        "lead": "GNRC는 9월 아마존과의 데이터센터 발전기 계약과 3분기 실적 개선이 겹쳐 한 달 새 22% 올랐다. 3분기 매출은 1년 전보다 16.2% 늘었고 영업이익은 55.8% 늘었다. 데이터센터 매출이 실제 납품으로 이어지는지, 마진이 유지되는지가 확인돼야 이야기가 유지된다.",
+        "whyRose": [
+          {
+            "id": "w1",
+            "statement": "아마존이 GNRC 주식을 살 수 있는 권리(워런트)를 받는 대신 데이터센터용 발전기를 대량 주문했다. 2027~2028년 납품 규모가 24억 달러로 예상된다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Amazon obtains right to invest in Generac, boosting power company's stock by over 40%",
+                "publisher": "CNBC",
+                "url": "https://www.cnbc.com/2026/09/16/amazon-obtains-right-to-buy-up-to-340m-of-generac-boosting-stock-.html",
+                "date": "2026-09-16",
+                "quote": "initial deliveries expected to total $2.4 billion in 2027 and 2028",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "w2",
+            "statement": "2026년 3분기(9월 마감) 매출은 12.9억 달러로 1년 전보다 16.2% 늘었다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "GNRC 3분기 실적 8-K",
+                "publisher": "SEC EDGAR",
+                "url": "https://www.sec.gov/Archives/edgar/data/1474735/000143774926033685/gnrc20261027c_8k.htm",
+                "date": "2026-10-28",
+                "quote": "periodEnd 2026-09-30 revenue 1294779000 profit 160583000 yoy revenue 16.2 profit 55.8",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ],
+            "statementOriginal": "2026년 3분기(9월 마감) 매출은 12.9억 달러로 1년 전보다 16.2% 늘었다. 영업이익은 55.8% 늘어 이익률이 12.4%였다."
+          },
+          {
+            "id": "w3",
+            "statement": "11월 말 주가가 200일 이동평균선을 위로 넘어서며 반등 흐름이 이어졌다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Generac Holdings (GNRC) Shares Cross Above 200 DMA",
+                "publisher": "BNK Invest",
+                "url": "https://www.nasdaq.com/articles/generac-holdings-gnrc-shares-cross-above-200-dma-0",
+                "date": "2026-11-30",
+                "quote": "Generac Holdings (GNRC) Shares Cross Above 200 DMA",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "counterpoint": [
+          {
+            "id": "c2",
+            "statement": "데이터센터 확대가 마진과 위험에 부담이 되는지 따져 봐야 한다는 분석이 있다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Is GNRC Worth Buying as Data Center Growth Tests Margins and Risk?",
+                "publisher": "Zacks",
+                "url": "https://www.nasdaq.com/articles/gnrc-worth-buying-data-center-growth-tests-margins-and-risk",
+                "date": "2026-11-05",
+                "quote": "Is GNRC Worth Buying as Data Center Growth Tests Margins and Risk?",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "estimateRevisions": {
+          "direction": "unknown",
+          "claims": []
+        },
+        "themeTags": [
+          "AI 인프라",
+          "데이터센터 전력"
+        ],
+        "confidence": "medium",
+        "factcheck": {
+          "verdict": "partial",
+          "removed": [
+            "c1"
+          ],
+          "reasons": [
+            "c1의 '6개월 기준으로는 20.5% 내렸다'는 거짓. Quote의 고점 296.44와 현재가 224로 계산하면 (296.44-224)/296.44 = 24.43% 하락이다."
+          ]
+        },
+        "researchedOn": "2026-12-10",
+        "carried": false
       },
       "nameKo": "제네락 홀딩스",
       "nameEn": "GENERAC HLDGS INC",
@@ -54086,8 +60165,64 @@ window.TEAM2_DATA = {
         "count": 29
       },
       "research": {
-        "status": "pending",
-        "note": "LLM 리서치 대기"
+        "status": "done",
+        "ticker": "CHKP",
+        "company": "기업용 사이버 보안(방화벽·클라우드 보안) 소프트웨어와 장비를 파는 이스라엘계 회사. 구독·보안 서비스 매출이 중심이다.",
+        "lead": "CHKP는 최근 실적 발표 이후 주가가 약 16% 올랐고, 제품 매출이 2027년 2분기에 다시 성장세로 돌아선다는 회사 전망이 부각됐다. 다만 이 전망이 실제 매출로 확인되지 않으면 상승 논리가 약해진다.",
+        "whyRose": [
+          {
+            "id": "w1",
+            "statement": "최근 실적 발표 이후 주가가 약 16% 올랐다. 실적이 시장 기대를 넘어서며 매수세가 붙은 흐름이다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Why Is Check Point (CHKP) Up 16.1% Since Last Earnings Report?",
+                "publisher": "Zacks",
+                "url": "https://www.nasdaq.com/articles/why-check-point-chkp-161-last-earnings-report",
+                "date": "2026-12-02",
+                "quote": "Why Is Check Point (CHKP) Up 16.1% Since Last Earnings Report?",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "w2",
+            "statement": "회사가 제품 매출이 2027년 2분기에 다시 성장으로 돌아선다고 밝혔다. 부진하던 제품 부문의 바닥 통과 기대가 생겼다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Check Point Software Technologies Sees Product Revenue Returning to Growth in Q2 2027",
+                "publisher": "MarketBeat",
+                "url": "https://www.nasdaq.com/articles/check-point-software-technologies-sees-product-revenue-returning-growth-q2-2027",
+                "date": "2026-11-23",
+                "quote": "Check Point Software Technologies Sees Product Revenue Returning to Growth in Q2 2027",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "counterpoint": [],
+        "estimateRevisions": {
+          "direction": "none",
+          "claims": []
+        },
+        "themeTags": [
+          "사이버보안"
+        ],
+        "confidence": "low",
+        "factcheck": {
+          "verdict": "partial",
+          "removed": [
+            "c1"
+          ],
+          "reasons": [
+            "c1의 '영업이익률도 36.1%에서 31.3%로 낮아졌다'는 근거 불충분. Quote에는 현재 margin 31.3%만 있고 이전 36.1%는 명시되지 않았다."
+          ]
+        },
+        "researchedOn": "2026-12-10",
+        "carried": false
       },
       "nameKo": "체크 포인트 소프트웨어 테크놀로지스",
       "nameEn": "CHECK POINT SOFTWARE TECHNOLOGIES",
@@ -63470,7 +69605,7 @@ window.TEAM2_DATA = {
       },
       "research": {
         "status": "pending",
-        "note": "LLM 리서치 대기"
+        "note": "아직 조사하지 않았습니다 (순환 조사 대기)"
       },
       "nameKo": "바이오젠",
       "nameEn": "BIOGEN INC",
@@ -64062,7 +70197,7 @@ window.TEAM2_DATA = {
       },
       "research": {
         "status": "pending",
-        "note": "LLM 리서치 대기"
+        "note": "아직 조사하지 않았습니다 (순환 조사 대기)"
       },
       "nameKo": "익스포넌트",
       "nameEn": "EXPONENT INC",
@@ -64527,7 +70662,7 @@ window.TEAM2_DATA = {
       },
       "research": {
         "status": "pending",
-        "note": "LLM 리서치 대기"
+        "note": "아직 조사하지 않았습니다 (순환 조사 대기)"
       },
       "nameKo": "리제네론 파머슈티컬스",
       "nameEn": "REGENERON PHARMACEUTICALS INC",
@@ -67287,7 +73422,7 @@ window.TEAM2_DATA = {
       },
       "research": {
         "status": "pending",
-        "note": "LLM 리서치 대기"
+        "note": "아직 조사하지 않았습니다 (순환 조사 대기)"
       },
       "nameKo": "휴런 컨설팅 그룹",
       "nameEn": "HURON CONSULTING GROUP INC",
@@ -76757,21 +82892,343 @@ window.TEAM2_DATA = {
         }
       ],
       "asOf": "2026-12-09"
-    }
+    },
+    "llm": {
+      "lists": [
+        {
+          "key": "dollar",
+          "commonIndustries": [
+            {
+              "industry": "Semiconductors",
+              "tickers": [
+                "MU",
+                "CBRS",
+                "ALAB",
+                "ARM"
+              ],
+              "why": "수요일 반도체 전반이 반등했고, 마이크론은 자사주 매입 제한이 풀린 것도 호재였다. 세레브라스는 엔비디아와의 AI 추론 협력 기대가 이어지고 있다."
+            },
+            {
+              "industry": "Capital Markets",
+              "tickers": [
+                "HOOD",
+                "CRCL",
+                "HUT"
+              ],
+              "why": "세 종목 모두 암호화폐와 연결된 사업이라 같이 움직인 것으로 보이나, 당일 상승 이유를 직접 설명한 기사는 확인 안 됨."
+            },
+            {
+              "industry": "Aerospace & Defense",
+              "tickers": [
+                "AVAV",
+                "TDG"
+              ],
+              "why": "에어로바이런먼트는 분기 실적 발표 직후 급등했다. 트랜스다임은 이유 확인 안 됨."
+            },
+            {
+              "industry": "Biotechnology",
+              "tickers": [
+                "DNTH",
+                "MDGL"
+              ],
+              "why": "다이앤서스는 희귀 신경근 질환 2상 결과가 긍정적으로 나왔다. 매드리걸은 이유 확인 안 됨."
+            }
+          ],
+          "themes": [],
+          "unexplained": [
+            "TDG",
+            "MDGL",
+            "UAL",
+            "FTAI",
+            "NBIS",
+            "ALAB",
+            "ARM"
+          ],
+          "narrative": "거래대금 상위 20종목은 AI 칩·데이터센터 인프라와 암호화폐 관련주에 몰렸습니다. 수요일 반도체 랠리 속에 마이크론·세레브라스 등이 올랐고, 시놉시스·웨스턴디지털·허트 8·모딘도 AI 인프라 수요가 근거로 확인됩니다. 암호화폐 관련주는 같이 움직였지만 당일 원인은 확인되지 않았습니다. 에어로바이런먼트(실적)와 다이앤서스(임상)는 개별 재료이며, 항공·리스 종목은 이유가 확인되지 않았습니다. 다음 거래일에도 반도체가 이어서 오르는지, 비트코인이 회복되는지를 보면 이 흐름이 맞는지 알 수 있습니다.",
+          "label": "거래대금 상위",
+          "factcheck": {
+            "verdict": "partial",
+            "removed": 2
+          }
+        },
+        {
+          "key": "m1",
+          "commonIndustries": [
+            {
+              "industry": "Software - Infrastructure",
+              "tickers": [
+                "FTNT",
+                "ZS",
+                "PANW",
+                "QLYS",
+                "AKAM",
+                "FFIV",
+                "CHKP"
+              ],
+              "why": "7종목 중 보안 소프트웨어 5종목은 AI 해킹과 양자컴퓨팅 위협으로 보안 수요가 커진다는 기대 속에 올랐습니다. ZS는 크라우드스트라이크 인수 발표가 더해졌고, AKAM은 AI 컴퓨팅 수요가 별도 요인입니다."
+            },
+            {
+              "industry": "Biotechnology",
+              "tickers": [
+                "SLGL",
+                "INSM",
+                "ARGX"
+              ],
+              "why": "세 종목 모두 임상 성공이나 인수 소식이라는 개별 호재로 올랐고, 서로 연결된 원인은 아닙니다. SLGL과 ARGX는 3상 결과, INSM은 사노피 인수 발표입니다."
+            },
+            {
+              "industry": "Telecom Services",
+              "tickers": [
+                "ATEX",
+                "CHTR"
+              ],
+              "why": "이유 확인 안 됨. ATEX는 증권사 의견 상향, CHTR은 새 운영 모델과 비용 절감으로 각자 다른 요인입니다."
+            }
+          ],
+          "themes": [],
+          "unexplained": [
+            "NFEGP",
+            "LSCC",
+            "IRTC",
+            "PNRG",
+            "LB",
+            "AXON"
+          ],
+          "narrative": "1개월 강세 22종목 중 가장 크게 몰린 곳은 사이버보안입니다. 소프트웨어 인프라 7종목과 컨설팅 BAH가 AI·양자 위협에 따른 보안 수요 기대로 함께 올랐습니다. 두 번째 축은 AI 데이터센터 인프라로, 네트워크·전력·냉각 장비주가 이어집니다. 바이오 3종목은 임상 성공과 인수라는 개별 호재입니다. 보안 수요가 실적 수치로 이어지는지, AI 인프라 매출 증가가 계속되는지가 이 흐름의 확인 조건입니다.",
+          "label": "RS(1MO)",
+          "factcheck": {
+            "verdict": "partial",
+            "removed": 2
+          }
+        },
+        {
+          "key": "m3",
+          "commonIndustries": [
+            {
+              "industry": "Biotechnology",
+              "tickers": [
+                "KOD",
+                "SLGL",
+                "MRNA",
+                "KYMR",
+                "INSM",
+                "REGN"
+              ],
+              "why": "KOD·SLGL·MRNA·KYMR는 임상 3상·2b상에서 좋은 결과가 나온 것이 상승 이유입니다. INSM은 사노피 인수 발표가 이유이고, REGN은 이유 확인 안 됨."
+            },
+            {
+              "industry": "Consulting Services",
+              "tickers": [
+                "FCN",
+                "CRAI"
+              ],
+              "why": "두 회사 모두 최근 실적과 상승 추세를 다룬 기사가 이어졌습니다. 같은 업종이 함께 강한 구체적 이유는 확인 안 됨."
+            },
+            {
+              "industry": "Diagnostics & Research",
+              "tickers": [
+                "GRAL",
+                "IDXX"
+              ],
+              "why": "이유 확인 안 됨. GRAL은 암 조기 검진 승인 기대, IDXX는 반려동물 진단 실적 개선으로 서로 원인이 다릅니다."
+            }
+          ],
+          "themes": [
+            {
+              "name": "인수 합병 발표로 주가 급등",
+              "plainKo": "INSM, ZS, PTC 3종목은 인수 계약이 발표되며 주가가 올랐습니다. 주가는 인수 가격과 성사 가능성에 좌우됩니다.",
+              "why": "INSM은 사노피가 인수하기로 했습니다. ZS는 크라우드스트라이크 인수 거래가 발표됐습니다. PTC는 인수 절차 때문에 실적 발표에서 전망 제시를 중단했습니다.",
+              "tickers": [
+                "INSM",
+                "ZS",
+                "PTC"
+              ],
+              "sources": [
+                {
+                  "title": "Sanofi to buy Insmed in pharma’s biggest deal in three years",
+                  "publisher": "CNBC",
+                  "url": "https://www.cnbc.com/2026/11/24/insmed-sanofi-deal-stock-pharma.html",
+                  "date": "2026-11-24",
+                  "quote": "Sanofi to buy Insmed in pharma’s biggest deal in three years",
+                  "verified": "ok",
+                  "httpStatus": 200
+                },
+                {
+                  "title": "3 Reasons to Hold Zscaler Through the CrowdStrike Deal",
+                  "publisher": "The Motley Fool",
+                  "url": "https://www.nasdaq.com/articles/3-reasons-hold-zscaler-through-crowdstrike-deal",
+                  "date": "2026-12-03",
+                  "quote": "3 Reasons to Hold Zscaler Through the CrowdStrike Deal",
+                  "verified": "ok",
+                  "httpStatus": 200
+                },
+                {
+                  "title": "PTC Inc. Reports Fourth Quarter 2026 Results and Suspends Guidance Due to Pending Acquisition",
+                  "publisher": "Fintel",
+                  "url": "https://www.nasdaq.com/articles/ptc-inc-reports-fourth-quarter-2026-results-and-suspends-guidance-due-pending-acquisition",
+                  "date": "2026-11-05",
+                  "quote": "PTC Inc. Reports Fourth Quarter 2026 Results and Suspends Guidance Due to Pending Acquisition",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "name": "신약 임상 성공 소식",
+              "plainKo": "SLGL, KYMR, KOD, MRNA는 임상시험에서 좋은 결과가 나와 주가가 올랐습니다. 다음 단계인 허가 신청 기대가 이어졌습니다.",
+              "why": "SLGL은 피부암 젤이 3상 목표를 달성했습니다. KYMR은 아토피 먹는 약이 2b상 목표를 달성했습니다. KOD는 황반변성 치료제가 3상에서 기존 약과 대등했고, MRNA는 머크와 만든 암 백신 허가 신청을 준비합니다.",
+              "tickers": [
+                "SLGL",
+                "KYMR",
+                "KOD",
+                "MRNA"
+              ],
+              "sources": [
+                {
+                  "title": "Sol-Gel Technologies' Skin Cancer Gel Meets Phase 3 Goal, With FDA Filing Planned in 2027",
+                  "publisher": "MarketBeat",
+                  "url": "https://www.nasdaq.com/articles/sol-gel-technologies-skin-cancer-gel-meets-phase-3-goal-fda-filing-planned-2027",
+                  "date": "2026-11-30",
+                  "quote": "Sol-Gel Technologies' Skin Cancer Gel Meets Phase 3 Goal, With FDA Filing Planned in 2027",
+                  "verified": "ok",
+                  "httpStatus": 200
+                },
+                {
+                  "title": "Kymera Therapeutics’ Oral Eczema Drug Meets Phase 2b Goal, Setting Up Phase 3 Push",
+                  "publisher": "MarketBeat",
+                  "url": "https://www.nasdaq.com/articles/kymera-therapeutics-oral-eczema-drug-meets-phase-2b-goal-setting-phase-3-push",
+                  "date": "2026-11-27",
+                  "quote": "Kymera Therapeutics’ Oral Eczema Drug Meets Phase 2b Goal, Setting Up Phase 3 Push",
+                  "verified": "ok",
+                  "httpStatus": 200
+                },
+                {
+                  "title": "Kodiak Sciences’ Two Wet AMD Treatments Match Aflibercept in Phase III Study",
+                  "publisher": "MarketBeat",
+                  "url": "https://www.nasdaq.com/articles/kodiak-sciences-two-wet-amd-treatments-match-aflibercept-phase-iii-study",
+                  "date": "2026-10-02",
+                  "quote": "Kodiak Sciences’ Two Wet AMD Treatments Match Aflibercept in Phase III Study",
+                  "verified": "ok",
+                  "httpStatus": 200
+                },
+                {
+                  "title": "Moderna Prepares Cancer Therapy Filing With Merck as Vaccine Growth Outlook Rises",
+                  "publisher": "MarketBeat",
+                  "url": "https://www.nasdaq.com/articles/moderna-prepares-cancer-therapy-filing-merck-vaccine-growth-outlook-rises",
+                  "date": "2026-12-03",
+                  "quote": "Moderna Prepares Cancer Therapy Filing With Merck as Vaccine Growth Outlook Rises",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "unexplained": [
+            "REGN",
+            "GKOS",
+            "CROX",
+            "WING",
+            "EXPO",
+            "ATEX"
+          ],
+          "narrative": "이번 목록은 바이오 6종목이 가장 많고, 임상 성공과 인수 소식이 겹쳐 있습니다. 바이오 밖에서는 ZS와 PTC도 인수 발표가 주가를 끌었습니다. 나머지 종목은 컨설팅, 소비재, 데이터센터 냉각처럼 서로 다른 개별 실적과 이벤트로 오르는 모습입니다. 인수 종목은 거래 성사 여부, 임상 종목은 허가 신청 일정이 확인되면 이 흐름이 이어지는지 알 수 있습니다.",
+          "label": "RS(3MO)",
+          "factcheck": {
+            "verdict": "pass",
+            "removed": 0
+          }
+        },
+        {
+          "key": "m6",
+          "commonIndustries": [
+            {
+              "industry": "Software - Application",
+              "tickers": [
+                "RNG",
+                "PAYC",
+                "MANH",
+                "DOCU",
+                "PCTY"
+              ],
+              "why": "대부분 최근 실적 발표 뒤 전망이 좋아지며 올랐습니다. RingCentral은 유료 AI 매출이 두 배로 늘었다는 보도가 있었고, DocuSign은 연간 전망을 올렸습니다."
+            },
+            {
+              "industry": "Biotechnology",
+              "tickers": [
+                "MRNA",
+                "KOD",
+                "SLGL",
+                "KYMR"
+              ],
+              "why": "종목마다 임상 결과나 신약 신청 기대가 주가를 끌었습니다. 모더나는 머크와 만든 암 백신, 솔젤은 3상 성공, 키메라는 2b상 긍정 결과가 계기입니다."
+            },
+            {
+              "industry": "Information Technology Services",
+              "tickers": [
+                "EPAM",
+                "ACN",
+                "MGRT"
+              ],
+              "why": "EPAM은 실적 뒤 목표주가가 오르고 골든크로스가 나타났습니다. ACN과 MGRT는 이유 확인 안 됨."
+            },
+            {
+              "industry": "Software - Infrastructure",
+              "tickers": [
+                "ZS",
+                "QLYS"
+              ],
+              "why": "둘 다 보안 소프트웨어입니다. ZS는 크라우드스트라이크 인수 발표가, QLYS는 실적 호조와 연방 인증 기대가 계기입니다."
+            },
+            {
+              "industry": "Medical Devices",
+              "tickers": [
+                "GKOS",
+                "TXG"
+              ],
+              "why": "TXG는 3분기 매출이 예상을 넘고 연간 전망을 올렸습니다. GKOS는 이유 확인 안 됨."
+            }
+          ],
+          "themes": [],
+          "unexplained": [
+            "GKOS",
+            "MGRT",
+            "HURN",
+            "ACN"
+          ],
+          "narrative": "6개월 상대강도 상위 22종목은 소프트웨어(응용·인프라)와 바이오에 몰렸습니다. 바이오는 임상 성공과 신약 신청 기대가, 소프트웨어는 실적과 연간 전망 상향이 주된 이유입니다. 업종을 가로질러 실적 발표 뒤 전망을 올린 종목도 여럿입니다. 다음 실적 발표에서도 전망 상향이 이어지는지, 바이오는 승인 일정이 지켜지는지 확인하면 이 흐름이 맞는지 가릴 수 있습니다.",
+          "label": "RS(6MO)",
+          "factcheck": {
+            "verdict": "partial",
+            "removed": 2
+          }
+        },
+        {
+          "key": "all",
+          "commonIndustries": [],
+          "themes": [],
+          "unexplained": [],
+          "narrative": "이 목록은 SLGL과 ZS, 두 종목뿐이고 업종이 서로 달라 공통 업종은 없습니다. 두 종목이 오른 이유도 다릅니다. SLGL은 희귀 피부암 치료 후보의 3상 임상이 1차 목표를 달성한 개별 호재입니다. ZS는 크라우드스트라이크의 인수 발표가 계기입니다. 같은 원인으로 묶을 테마는 없으므로 억지로 묶지 않았습니다. SLGL은 FDA 허가 신청 일정, ZS는 인수 마감 진행 상황이 흐름을 판단할 확인 지점입니다.",
+          "label": "RS(1~6MO)"
+        }
+      ],
+      "researchedOn": "2026-12-10",
+      "sanitized": null
+    },
+    "reusedFrom": null
   },
   "fs_coverage": {
     "have": 22,
     "total": 25
   },
   "research_coverage": {
-    "done": 39,
+    "done": 58,
     "total": 72,
     "cap": 20,
-    "pending": 33,
+    "pending": 14,
     "failed": 0,
-    "carried": 39,
+    "carried": 38,
     "ineligible": 0,
-    "note": "72종목 중 39종목을 조사했습니다. 그중 39종목은 최근 조사분을 이월했습니다(조사일 표기). 나머지 33종목은 상한(20) 밖이라 아직 조사하지 않았습니다. 다음 실행부터 순환 조사되어 며칠에 걸쳐 전량 채워집니다. 2팀 선정 종목과 5개 목록 종목을 함께 순환 조사합니다(거래대금 상위·세 기간 공통 먼저)."
+    "note": "72종목 중 58종목을 조사했습니다. 그중 38종목은 최근 조사분을 이월했습니다(조사일 표기). 나머지 14종목은 상한(20) 밖이라 아직 조사하지 않았습니다. 다음 실행부터 순환 조사되어 며칠에 걸쳐 전량 채워집니다."
   },
   "detail_coverage": {
     "done": 67,

@@ -1,0 +1,262 @@
+{
+ "ticker": "TDG",
+ "news": [
+  {
+   "title": "TransDigm Group Now #179 Largest Company, Surpassing Cencora",
+   "url": "https://www.nasdaq.com/articles/transdigm-group-now-179-largest-company-surpassing-cencora",
+   "date": "2026-12-09",
+   "publisher": "BNK Invest"
+  },
+  {
+   "title": "TransDigm Group Incorporated Furnishes Investor Presentation Materials",
+   "url": "https://www.nasdaq.com/articles/transdigm-group-incorporated-furnishes-investor-presentation-materials",
+   "date": "2026-12-08",
+   "publisher": "Fintel"
+  },
+  {
+   "title": "TDG Makes Notable Cross Below Critical Moving Average",
+   "url": "https://www.nasdaq.com/articles/tdg-makes-notable-cross-below-critical-moving-average",
+   "date": "2026-12-07",
+   "publisher": "BNK Invest"
+  },
+  {
+   "title": "What Transdigm Group (TDG) Said on Its Q4 Earnings Call",
+   "url": "https://www.nasdaq.com/articles/what-transdigm-group-tdg-said-its-q4-earnings-call",
+   "date": "2026-11-11",
+   "publisher": "MarketBeat"
+  },
+  {
+   "title": "TransDigm: 3 Key Takeaways for Long-Term Investors",
+   "url": "https://www.nasdaq.com/articles/transdigm-3-key-takeaways-long-term-investors",
+   "date": "2026-11-11",
+   "publisher": "The Motley Fool"
+  },
+  {
+   "title": "TransDigm (TDG) Q4 2026 Earnings Call Transcript",
+   "url": "https://www.nasdaq.com/articles/transdigm-tdg-q4-2026-earnings-call-transcript",
+   "date": "2026-11-10",
+   "publisher": "The Motley Fool"
+  },
+  {
+   "title": "TransDigm Has 'Underappreciated' Organic Growth Story, RBC Says",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/transdigm-apos-underappreciated-apos-organic-162833796.html",
+   "date": "2026-12-09",
+   "publisher": "MT Newswires",
+   "via": "Yahoo"
+  },
+  {
+   "title": "TransDigm Group Incorporated (TDG) Among the Best Aerospace to Buy for 2027",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/transdigm-group-incorporated-tdg-among-181719141.html",
+   "date": "2026-12-08",
+   "publisher": "Insider Monkey",
+   "via": "Yahoo"
+  },
+  {
+   "title": "BNP Paribas Adjusts TransDigm Group Price Target to $1,500 From $1,600",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/bnp-paribas-adjusts-transdigm-group-140116745.html",
+   "date": "2026-12-08",
+   "publisher": "MT Newswires",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Rocket Lab Declines 4.9% Over the Past Month: How to Play the Stock?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/rocket-lab-declines-4-9-130900464.html",
+   "date": "2026-12-08",
+   "publisher": "Zacks",
+   "via": "Yahoo"
+  },
+  {
+   "title": "3 Space Stocks To Watch In December 2026",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/3-space-stocks-watch-december-160947277.html",
+   "date": "2026-12-05",
+   "publisher": "Simply Wall St.",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Is TransDigm Group Stock Underperforming the Nasdaq?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/transdigm-group-stock-underperforming-nasdaq-151737880.html",
+   "date": "2026-12-03",
+   "publisher": "Barchart",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Dan Loeb and 4 Other Big Funds Sold TransDigm Last Quarter, While 9 Bought. Who’s Right?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/dan-loeb-4-other-big-095827969.html",
+   "date": "2026-12-02",
+   "publisher": "TIKR",
+   "via": "Yahoo"
+  },
+  {
+   "title": "JPMorgan Adjusts Price Target on TransDigm Group to $1,450 From $1,415",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-adjusts-price-target-transdigm-161125032.html",
+   "date": "2026-12-01",
+   "publisher": "MT Newswires",
+   "via": "Yahoo"
+  },
+  {
+   "title": "TransDigm (TDG) Faces Airline Demand Concerns Despite Long-Term Aerospace Growth Prospects",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/transdigm-tdg-faces-airline-demand-215130736.html",
+   "date": "2026-11-30",
+   "publisher": "Insider Monkey",
+   "via": "Yahoo"
+  }
+ ],
+ "filings": [
+  {
+   "form": "8-K",
+   "filingDate": "2026-12-08",
+   "itemsKo": [
+    "Reg FD 공시",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000126022126000079/tdg-20261208.htm"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-11-10",
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000126022126000073/tdg-20261110.htm"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-09-29",
+   "itemsKo": [
+    "중요 계약 체결",
+    "2.03",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000119312526406037/d317756d8k.htm"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-09-28",
+   "itemsKo": [
+    "기타 중요사건",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000126022126000064/tdg-20260928.htm"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-09-21",
+   "itemsKo": [
+    "기타 중요사건"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000126022126000062/tdg-20260921.htm"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-09-14",
+   "itemsKo": [
+    "Reg FD 공시"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000126022126000059/tdg-20260914.htm"
+  }
+ ],
+ "financials": {
+  "profitLabel": "영업이익",
+  "marginLabel": "영업이익률",
+  "unit": "USD",
+  "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001260221&type=10-Q",
+  "quarters": [
+   {
+    "periodEnd": "2026-09-30",
+    "derived": true,
+    "revenue": 2988000000,
+    "profit": 1364000000,
+    "netIncome": 588000000,
+    "margin": 45.6,
+    "yoy": {
+     "revenue": 22.6,
+     "profit": 17.5,
+     "netIncome": -3.6,
+     "priorEnd": "2025-09-30"
+    }
+   },
+   {
+    "periodEnd": "2026-06-27",
+    "derived": false,
+    "revenue": 2741000000,
+    "profit": 1227000000,
+    "netIncome": 539000000,
+    "margin": 44.8,
+    "yoy": {
+     "revenue": 22.5,
+     "profit": 18.1,
+     "netIncome": 9.6,
+     "priorEnd": "2025-06-28"
+    }
+   },
+   {
+    "periodEnd": "2026-03-28",
+    "derived": false,
+    "revenue": 2544000000,
+    "profit": 1178000000,
+    "netIncome": 535000000,
+    "margin": 46.3,
+    "yoy": {
+     "revenue": 18.3,
+     "profit": 18.9,
+     "netIncome": 11.7,
+     "priorEnd": "2025-03-29"
+    }
+   },
+   {
+    "periodEnd": "2025-12-27",
+    "derived": false,
+    "revenue": 2285000000,
+    "profit": 1042000000,
+    "netIncome": 445000000,
+    "margin": 45.6,
+    "yoy": {
+     "revenue": 13.9,
+     "profit": 7,
+     "netIncome": -9.7,
+     "priorEnd": "2024-12-28"
+    }
+   }
+  ]
+ },
+ "krReports": {
+  "total": 0,
+  "reports": []
+ },
+ "site": {
+  "targetStatus": false,
+  "saleCy": 14.3,
+  "saleNy": 8,
+  "epsCy": 16.57,
+  "epsNy": 16.66,
+  "cyTrend": -0.94,
+  "nyTrend": 0.63,
+  "newHigh52": false,
+  "bbCenterBrk5d": false,
+  "fs": {
+   "sale": [
+    22.53,
+    18.33,
+    13.91
+   ],
+   "ni": [
+    9.55,
+    11.69,
+    -13.06
+   ],
+   "opm": [
+    44.76,
+    46.31,
+    45.6
+   ],
+   "updated": "2026-09-08 10:20:05"
+  }
+ }
+}

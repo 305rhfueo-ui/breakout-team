@@ -1,0 +1,713 @@
+{
+ "ticker": "MDGL",
+ "date": "2026-12-10",
+ "session": "2026-12-09",
+ "source": "list",
+ "plan": {
+  "ticker": "MDGL",
+  "name": "매드리걸 파머슈티컬스",
+  "sector": "Healthcare",
+  "industry": "Biotechnology",
+  "price": 468.1600036621094,
+  "grade": "C",
+  "state": "pre",
+  "pivot": 482.73,
+  "stop": 462.82,
+  "distToPivotPct": -3.02,
+  "distToPivotAdr": -0.71,
+  "riskPerSharePct": 4.12,
+  "adrPct": 4.25,
+  "extensionAdr": 1.31,
+  "breakDate": null,
+  "metrics": {
+   "baseBars": 25,
+   "baseWeeks": 5,
+   "depthPct": 26.8,
+   "priorMovePct": 24.6,
+   "higherLows": 1,
+   "contraction": 0.86,
+   "closeRange10Adr": 2.2,
+   "surf10": 1.31,
+   "surf20": 2.03,
+   "slope20": 2.26,
+   "baseLow": 353.54,
+   "lastSwingLow": 377.9
+  },
+  "reasons": [
+   "✗ 선행 상승 +25%",
+   "베이스 5주",
+   "✗ 깊이 26.8%",
+   "저점 상승 1회",
+   "진폭 0.86배 · 10일 종가폭 2.2 ADR",
+   "10일선 +1.3 ADR · 20일선 +2 ADR",
+   "20일선 기울기 +2.26%"
+  ],
+  "earnings": null
+ },
+ "site": {
+  "rs": {
+   "m1": {
+    "v": 0.11342656821170399,
+    "pct": 90.6672678088368
+   },
+   "m3": {
+    "v": -0.03409350569424638,
+    "pct": 28.1785392245266
+   },
+   "m6": {
+    "v": 0.0411587253108196,
+    "pct": 34.761045987376015
+   }
+  },
+  "ret1m": 8.22,
+  "ret3m": -10.53,
+  "ret6m": -7.43,
+  "marketCap": "10.32B",
+  "volx": 2.31,
+  "volSurgeWk": 3.13,
+  "high52": 76.12,
+  "newHigh52": false,
+  "adr": 4.25,
+  "div50": 5.93,
+  "div200": -4.92,
+  "targetStatus": false,
+  "saleCy": 65.33,
+  "saleNy": 37.65,
+  "epsCy": -82.87,
+  "epsNy": -466.51,
+  "cyTrend": 0,
+  "nyTrend": -23.03,
+  "est": {
+   "cyCur": -2.18,
+   "cy30": -2.18,
+   "nyCur": 7.99,
+   "ny30": 10.38
+  },
+  "fs": {
+   "sale": [
+    71.17,
+    126.84,
+    210.77
+   ],
+   "ni": [
+    "적자확대",
+    "적자확대",
+    "적자축소"
+   ],
+   "opm": [
+    -15.46,
+    -29.78,
+    -18.56
+   ],
+   "updated": "2026-09-07 06:55:32"
+  },
+  "qualifiedBy": [],
+  "top2Since": {
+   "m1": null,
+   "m3": null,
+   "m6": null
+  },
+  "top2Streak": {
+   "m1": 0,
+   "m3": 0,
+   "m6": 0
+  }
+ },
+ "eye": null,
+ "detail": {
+  "fetchedAt": "2026-12-10",
+  "nameKo": "매드리걸 파머슈티컬스",
+  "nameEn": "MADRIGAL PHARMACEUTICALS INC",
+  "financials": {
+   "profitLabel": "영업이익",
+   "marginLabel": "영업이익률",
+   "unit": "USD",
+   "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001157601&type=10-Q",
+   "quarters": [
+    {
+     "periodEnd": "2026-09-30",
+     "derived": false,
+     "revenue": 431268000,
+     "profit": 55989000,
+     "netIncome": 55442000,
+     "margin": 13,
+     "yoy": {
+      "revenue": 50.1,
+      "profit": 149.1,
+      "netIncome": 148.6,
+      "priorEnd": "2025-09-30"
+     }
+    },
+    {
+     "periodEnd": "2026-06-30",
+     "derived": false,
+     "revenue": 364252000,
+     "profit": -56308000,
+     "netIncome": -57939000,
+     "margin": -15.5,
+     "yoy": {
+      "revenue": 71.2,
+      "profit": -19.3,
+      "netIncome": -37,
+      "priorEnd": "2025-06-30"
+     }
+    },
+    {
+     "periodEnd": "2026-03-31",
+     "derived": false,
+     "revenue": 311337000,
+     "profit": -92723000,
+     "netIncome": -94391000,
+     "margin": -29.8,
+     "yoy": {
+      "revenue": 126.8,
+      "profit": -16.9,
+      "netIncome": -28.9,
+      "priorEnd": "2025-03-31"
+     }
+    },
+    {
+     "periodEnd": "2025-12-31",
+     "derived": true,
+     "revenue": 321083000,
+     "profit": -59609000,
+     "netIncome": -58575000,
+     "margin": -18.6,
+     "yoy": {
+      "revenue": 210.8,
+      "profit": 11,
+      "netIncome": 1.4,
+      "priorEnd": "2024-12-31"
+     }
+    }
+   ]
+  },
+  "news": {
+   "items": [
+    {
+     "title": "Madrigal (MDGL) Up 11.5% Since Last Earnings Report: Can It Continue?",
+     "url": "https://www.nasdaq.com/articles/madrigal-mdgl-115-last-earnings-report-can-it-continue",
+     "date": "2026-12-03",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Madrigal's Rezdiffra Sales Top $1B: Can Patient Uptake Drive Growth?",
+     "url": "https://www.nasdaq.com/articles/madrigals-rezdiffra-sales-top-1b-can-patient-uptake-drive-growth",
+     "date": "2026-11-27",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Madrigal Pharmaceuticals Sees Rezdiffra Growth Runway, Plans New MASH Study",
+     "url": "https://www.nasdaq.com/articles/madrigal-pharmaceuticals-sees-rezdiffra-growth-runway-plans-new-mash-study",
+     "date": "2026-11-23",
+     "publisher": "MarketBeat"
+    },
+    {
+     "title": "Madrigal (MDGL) Q3 2026 Earnings Call Transcript",
+     "url": "https://www.nasdaq.com/articles/madrigal-mdgl-q3-2026-earnings-call-transcript",
+     "date": "2026-11-03",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "What Madrigal Pharmaceuticals (MDGL) Said on Its Q3 Earnings Call",
+     "url": "https://www.nasdaq.com/articles/what-madrigal-pharmaceuticals-mdgl-said-its-q3-earnings-call",
+     "date": "2026-11-03",
+     "publisher": "MarketBeat"
+    },
+    {
+     "title": "Madrigal Swings To Q3 Profit As Rezdiffra Sales Jump 50%",
+     "url": "https://www.nasdaq.com/articles/madrigal-swings-q3-profit-rezdiffra-sales-jump-50",
+     "date": "2026-11-03",
+     "publisher": "RTTNews"
+    },
+    {
+     "title": "Madrigal Pharmaceuticals, Inc. Reports Third-Quarter 2026 Net Revenues of $431.3 million and Achieves First Quarter of Profitability",
+     "url": "https://www.nasdaq.com/articles/madrigal-pharmaceuticals-inc-reports-third-quarter-2026-net-revenues-4313-million-and",
+     "date": "2026-11-03",
+     "publisher": "Fintel"
+    },
+    {
+     "title": "Madrigal (MDGL) Q3 Earnings and Revenues Beat Estimates",
+     "url": "https://www.nasdaq.com/articles/madrigal-mdgl-q3-earnings-and-revenues-beat-estimates",
+     "date": "2026-11-03",
+     "publisher": "Zacks"
+    }
+   ]
+  },
+  "filings": [
+   {
+    "form": "8-K",
+    "filingDate": "2026-11-03",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1157601/000162828026069093/mdgl-20261103.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-08-12",
+    "itemsKo": [
+     "임원 변동",
+     "Reg FD 공시",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1157601/000162828026055962/mdgl-20260811.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-07-30",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1157601/000162828026050775/mdgl-20260730.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-06-17",
+    "itemsKo": [
+     "임원 변동",
+     "주주총회 표결",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1157601/000110465926075130/tm2617490d2_8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-05-06",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1157601/000162828026030896/mdgl-20260506.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-04-28",
+    "itemsKo": [
+     "임원 변동"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1157601/000162828026027956/mdgl-20260422.htm"
+   }
+  ],
+  "krReports": {
+   "total": 2,
+   "reports": [
+    {
+     "date": "2026-07-31",
+     "broker": "신한투자증권",
+     "analyst": "하헌호",
+     "title": "[매드리걸 파머슈티컬스 (NAS:MDGL)] 새로운 모멘텀이 필요한 시점",
+     "summary": "- MASH, 간경변증 등 간질환 약물의 선도적 입지에도 기회 보다 우려가 큰 상황. 비미국 지역에서 상용화, 적응증 확장 및 후속 제품 임상 결과 등 추가 상승 모멘텀 부재. 기대감 회복 위한 성과가 필요한 시점- 2Q26 매출, Non-GAAP EPS 각 3.6억달러(+71.1% YoY, +17.0% QoQ), -1.99달러 기록해 컨센서스(매출: 3.5억달러, EPS: -2.5달러) 상회. 매출 및 투약 환자는 꾸준히 증가하고 있으나 성장세는 둔화돼 반등 재료 필요. 애 로우 헤드와 라이선스 계약, 마케팅 채널 확대 등 비용 증가도 매출 증가 호재를 상쇄하는 요인으로 작용- 비미국 지역의 매출 증가 제한적. 독일에서는 상업화 진행되고 있으나 프 랑스, 영국은 미국의 MFN 정책으로 상환 가격 협상 및 보험 적용 지연돼 수요 증가 제한적. 올해까지 유럽 내 매출 비중은 미미할 전망. 아시아 주 요국에서는 아직 임상 단계로 단기간내 시판 어려울 것으로 예상",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlzklimqqlqizegcgxegec.pdf",
+     "pages": "5"
+    },
+    {
+     "date": "2026-05-07",
+     "broker": "신한투자증권",
+     "analyst": "하헌호",
+     "title": "[매드리걸 파머슈티컬스 (NAS:MDGL)] 실적으로 견고한 입지 인증",
+     "summary": "- 높아진 눈 높이 상회하는 실적. 꺼지지 않은 성장 모멘텀- 1Q26 Review: 견조한 매출 성장세. 선두 지위 유지 위한 공격적 투자- MASH 약물 선두기업으로 추가 실적 성장, 주가 상승 여력 잔존",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqqlekcqzimglzkgcgxegec.pdf",
+     "pages": "4"
+    }
+   ]
+  }
+ },
+ "detailNote": null,
+ "reportPdfs": [
+  {
+   "file": "MDGL-report1.pdf",
+   "broker": "신한투자증권",
+   "analyst": "하헌호",
+   "date": "2026-07-31",
+   "title": "[매드리걸 파머슈티컬스 (NAS:MDGL)] 새로운 모멘텀이 필요한 시점",
+   "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlzklimqqlqizegcgxegec.pdf",
+   "pages": "5"
+  },
+  {
+   "file": "MDGL-report2.pdf",
+   "broker": "신한투자증권",
+   "analyst": "하헌호",
+   "date": "2026-05-07",
+   "title": "[매드리걸 파머슈티컬스 (NAS:MDGL)] 실적으로 견고한 입지 인증",
+   "pdfUrl": "https://rreport.einfomax.co.kr/report/eqqlekcqzimglzkgcgxegec.pdf",
+   "pages": "4"
+  }
+ ],
+ "cnbc": [],
+ "kis": {
+  "ticker": "MDGL",
+  "fetchedAt": "2026-12-10",
+  "source": "한국투자증권 Open API",
+  "per": 77.98,
+  "pbr": 17.26,
+  "eps": 5.98,
+  "bps": 27,
+  "shares": 23229600,
+  "marketCapM": 10825,
+  "high52": 615,
+  "high52Date": "2025-12-24",
+  "low52": 353.54,
+  "low52Date": "2026-11-04",
+  "last": 466,
+  "prevClose": 435.35,
+  "nameKo": "매드리걸 파머슈티컬스",
+  "nameEn": "MADRIGAL PHARMACEUTICALS INC",
+  "listedOn": "2016-07-25",
+  "exchange": "나스닥",
+  "listedShares": 23229600
+ },
+ "estimates": {
+  "ticker": "MDGL",
+  "url": "https://finance.yahoo.com/quote/MDGL/analysis/",
+  "fetchedAt": "2026-12-10",
+  "source": "Yahoo Finance",
+  "periods": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "eps": 0.66,
+    "epsLow": -0.08,
+    "epsHigh": 1.19,
+    "epsYearAgo": -2.57,
+    "epsAnalysts": 3,
+    "epsGrowth": 125.8,
+    "epsCur": "USD",
+    "rev": 477769660,
+    "revAnalysts": 16,
+    "revYearAgo": 321083000,
+    "revGrowth": 48.8,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "eps": -0.96,
+    "epsLow": -1.53,
+    "epsHigh": -0.39,
+    "epsYearAgo": -1.38,
+    "epsAnalysts": 2,
+    "epsGrowth": 30.4,
+    "epsCur": "USD",
+    "rev": 457566950,
+    "revAnalysts": 10,
+    "revYearAgo": 311337000,
+    "revGrowth": 47,
+    "revCur": "USD"
+   },
+   {
+    "period": "0y",
+    "endDate": "2026-12-31",
+    "eps": -2.58,
+    "epsLow": -3.37,
+    "epsHigh": -2,
+    "epsYearAgo": -12.73,
+    "epsAnalysts": 3,
+    "epsGrowth": 79.8,
+    "epsCur": "USD",
+    "rev": 1584513530,
+    "revAnalysts": 17,
+    "revYearAgo": 958403000,
+    "revGrowth": 65.3,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1y",
+    "endDate": "2027-12-31",
+    "eps": 8.21,
+    "epsLow": 5.63,
+    "epsHigh": 10.35,
+    "epsYearAgo": -2.58,
+    "epsAnalysts": 3,
+    "epsGrowth": 418.8,
+    "epsCur": "USD",
+    "rev": 2181078470,
+    "revAnalysts": 17,
+    "revYearAgo": 1584513530,
+    "revGrowth": 37.7,
+    "revCur": "USD"
+   }
+  ],
+  "changes": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "cur": "USD",
+    "now": 0.66,
+    "d7": -35.9,
+    "d30": -57.8,
+    "d90": 257,
+    "ago90": -0.42,
+    "up7": 0,
+    "up30": 0,
+    "down7": 0,
+    "down30": 0
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "cur": "USD",
+    "now": -0.96,
+    "d7": -146.2,
+    "d30": -221.5,
+    "d90": -27.2,
+    "ago90": -0.75,
+    "up7": 0,
+    "up30": 0,
+    "down7": 0,
+    "down30": 0
+   },
+   {
+    "period": "0y",
+    "endDate": "2026-12-31",
+    "cur": "USD",
+    "now": -2.58,
+    "d7": -18.2,
+    "d30": -18.2,
+    "d90": 60.3,
+    "ago90": -6.49,
+    "up7": 0,
+    "up30": 0,
+    "down7": 0,
+    "down30": 0
+   },
+   {
+    "period": "+1y",
+    "endDate": "2027-12-31",
+    "cur": "USD",
+    "now": 8.21,
+    "d7": 2.8,
+    "d30": -20.9,
+    "d90": -14.7,
+    "ago90": 9.63,
+    "up7": 0,
+    "up30": 0,
+    "down7": 0,
+    "down30": 0
+   }
+  ],
+  "surprises": [
+   {
+    "quarter": "2026-09-30",
+    "actual": 1.83,
+    "estimate": -1.09,
+    "surprisePct": 268.3,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-06-30",
+    "actual": -1.99,
+    "estimate": -2.23,
+    "surprisePct": 10.8,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-03-31",
+    "actual": -1.38,
+    "estimate": -4.14,
+    "surprisePct": 66.7,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2025-12-31",
+    "actual": -2.57,
+    "estimate": -0.88,
+    "surprisePct": -192.2,
+    "cur": "USD"
+   }
+  ],
+  "beats": 3,
+  "ratings": {
+   "upgrades": 0,
+   "downgrades": 0,
+   "initiations": 1,
+   "ptRaised": 3,
+   "ptLowered": 0,
+   "total": 4,
+   "recent": [
+    {
+     "date": "2026-11-04",
+     "firm": "Canaccord Genuity",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Raises",
+     "pt": 633,
+     "ptPrior": 612
+    },
+    {
+     "date": "2026-11-04",
+     "firm": "Truist Securities",
+     "action": "reit",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Raises",
+     "pt": 743,
+     "ptPrior": 709
+    },
+    {
+     "date": "2026-11-03",
+     "firm": "Citigroup",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Raises",
+     "pt": 760,
+     "ptPrior": 725
+    },
+    {
+     "date": "2026-09-23",
+     "firm": "Citigroup",
+     "action": "init",
+     "from": null,
+     "to": "Buy",
+     "ptAction": "Announces",
+     "pt": 725,
+     "ptPrior": null
+    }
+   ]
+  },
+  "nextEarnings": {
+   "date": "2027-02-18",
+   "upcoming": true,
+   "estimated": true
+  }
+ },
+ "chart": {
+  "lastBar": "2026-12-09",
+  "numbers": {
+   "price": 468.16,
+   "ma20": 427.76,
+   "ma50": 441.96,
+   "ma150": 494.01,
+   "distMA50": 5.93,
+   "periodHigh": 615,
+   "pullbackFromHigh": -23.88,
+   "volRatio20": 2.11,
+   "dryUpRatio": 0.94
+  },
+  "last10": [
+   {
+    "d": "2026-11-25",
+    "o": 426.79,
+    "h": 437.49,
+    "l": 415.05,
+    "c": 429.75,
+    "v": 424300,
+    "clsPos": 66,
+    "gapPct": -0.7
+   },
+   {
+    "d": "2026-11-27",
+    "o": 431.01,
+    "h": 434.26,
+    "l": 422.22,
+    "c": 431.06,
+    "v": 93200,
+    "clsPos": 73,
+    "gapPct": 0.29
+   },
+   {
+    "d": "2026-11-30",
+    "o": 430.8,
+    "h": 435.63,
+    "l": 428,
+    "c": 433.86,
+    "v": 469900,
+    "clsPos": 77,
+    "gapPct": -0.06
+   },
+   {
+    "d": "2026-12-01",
+    "o": 434,
+    "h": 436.58,
+    "l": 424.67,
+    "c": 425.2,
+    "v": 308800,
+    "clsPos": 4,
+    "gapPct": 0.03
+   },
+   {
+    "d": "2026-12-02",
+    "o": 427.67,
+    "h": 449.29,
+    "l": 427.67,
+    "c": 446.58,
+    "v": 312900,
+    "clsPos": 87,
+    "gapPct": 0.58
+   },
+   {
+    "d": "2026-12-03",
+    "o": 445.47,
+    "h": 461.6,
+    "l": 441.66,
+    "c": 452.89,
+    "v": 227400,
+    "clsPos": 56,
+    "gapPct": -0.25
+   },
+   {
+    "d": "2026-12-04",
+    "o": 452.89,
+    "h": 467,
+    "l": 450.74,
+    "c": 453.85,
+    "v": 337900,
+    "clsPos": 19,
+    "gapPct": 0
+   },
+   {
+    "d": "2026-12-07",
+    "o": 449.78,
+    "h": 455.36,
+    "l": 443.32,
+    "c": 444.29,
+    "v": 212000,
+    "clsPos": 8,
+    "gapPct": -0.9
+   },
+   {
+    "d": "2026-12-08",
+    "o": 443.2,
+    "h": 445.86,
+    "l": 432.44,
+    "c": 435.35,
+    "v": 222500,
+    "clsPos": 22,
+    "gapPct": -0.25
+   },
+   {
+    "d": "2026-12-09",
+    "o": 466.24,
+    "h": 482.46,
+    "l": 457.01,
+    "c": 468.16,
+    "v": 821074,
+    "clsPos": 44,
+    "gapPct": 7.1
+   }
+  ],
+  "png3m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/MDGL-3m.png",
+  "png6m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/MDGL-6m.png"
+ },
+ "market": {
+  "verdict": "red",
+  "ko": "🔴 10일선이 20일선 아래 36일째(2026-10-19부터) — 새로 사지 않고, 들고 있는 것도 정리 검토",
+  "finraKo": "🟢 빚내서 산 주식(마진부채)이 1년 전보다 +22.4% — 정상 범위",
+  "finraLevel": "normal"
+ },
+ "nDeep": {
+  "nVerdict": "충족",
+  "headline": "첫 MASH 치료제 Rezdiffra 한 제품이 매출 50% 성장과 첫 분기 흑자를 만든 단계",
+  "researchedOn": "2026-11-26"
+ }
+}
