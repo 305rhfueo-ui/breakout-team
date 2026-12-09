@@ -1,0 +1,203 @@
+{
+ "ticker": "SLGL",
+ "sector": "Healthcare",
+ "industry": "Biotechnology",
+ "nameKo": "솔 젤 테크놀로지스",
+ "site": {
+  "targetStatus": true,
+  "saleCy": -96.39,
+  "saleNy": 21.43,
+  "epsCy": 301.6,
+  "epsNy": 5.29,
+  "est": {
+   "cyCur": -8.795,
+   "cy30": -7.75,
+   "nyCur": -9.26,
+   "ny30": -8.0325
+  },
+  "newHigh52": false,
+  "bbCenterBrk5d": false,
+  "fs": {
+   "sale": [
+    -96.58,
+    -89.52,
+    150.36
+   ],
+   "ni": [
+    -131.71,
+    "적자축소",
+    "적자축소"
+   ],
+   "opm": [
+    -704.23,
+    -3569.44,
+    -490.09
+   ],
+   "updated": "2026-09-07 06:25:41"
+  },
+  "qualifiedBy": [
+   "1mo",
+   "3mo",
+   "6mo"
+  ],
+  "top2Since": {
+   "m1": "2026-11-30",
+   "m3": "2026-11-30",
+   "m6": "2026-11-30"
+  },
+  "top2Streak": {
+   "m1": 7,
+   "m3": 7,
+   "m6": 7
+  }
+ },
+ "detail": {
+  "fetchedAt": "2026-12-09",
+  "nameKo": "솔 젤 테크놀로지스",
+  "nameEn": "SOL GEL TECHNOLOGIES LTD",
+  "financials": {
+   "profitLabel": "영업이익",
+   "marginLabel": "영업이익률",
+   "unit": "USD",
+   "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001684693&type=10-Q",
+   "quarters": [
+    {
+     "periodEnd": "2025-06-30",
+     "derived": false,
+     "revenue": 17261000,
+     "profit": 11230000,
+     "netIncome": 11610000,
+     "margin": 65.1,
+     "yoy": {
+      "revenue": 217.7,
+      "profit": 591.5,
+      "netIncome": 487.6,
+      "priorEnd": "2024-06-30"
+     }
+    },
+    {
+     "periodEnd": "2024-06-30",
+     "derived": false,
+     "revenue": 5433000,
+     "profit": 1624000,
+     "netIncome": 1976000,
+     "margin": 29.9,
+     "yoy": {
+      "revenue": 814.6,
+      "profit": 124.9,
+      "netIncome": 133.1,
+      "priorEnd": "2023-06-30"
+     }
+    },
+    {
+     "periodEnd": "2023-06-30",
+     "derived": false,
+     "revenue": 594000,
+     "profit": -6527000,
+     "netIncome": -5970000,
+     "margin": -1098.8,
+     "yoy": {
+      "revenue": -83.1,
+      "profit": -1309.7,
+      "netIncome": -4355.2,
+      "priorEnd": "2022-06-30"
+     }
+    },
+    {
+     "periodEnd": "2022-06-30",
+     "derived": false,
+     "revenue": 3518000,
+     "profit": -463000,
+     "netIncome": -134000,
+     "margin": -13.2,
+     "yoy": {
+      "revenue": 279.1,
+      "profit": 94.2,
+      "netIncome": 98.3,
+      "priorEnd": "2021-06-30"
+     }
+    }
+   ]
+  },
+  "news": {
+   "items": [
+    {
+     "title": "Sol-Gel Technologies Announces $15 Million in Proceeds from Warrant Exercise on Original Terms",
+     "url": "https://www.nasdaq.com/articles/sol-gel-technologies-announces-15-million-proceeds-warrant-exercise-original-terms",
+     "date": "2026-12-01",
+     "publisher": "Fintel"
+    },
+    {
+     "title": "Recent Price Trend in SolGel Technologies (SLGL) is Your Friend, Here's Why",
+     "url": "https://www.nasdaq.com/articles/recent-price-trend-solgel-technologies-slgl-your-friend-heres-why",
+     "date": "2026-12-01",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Sol-Gel Technologies' Skin Cancer Gel Meets Phase 3 Goal, With FDA Filing Planned in 2027",
+     "url": "https://www.nasdaq.com/articles/sol-gel-technologies-skin-cancer-gel-meets-phase-3-goal-fda-filing-planned-2027",
+     "date": "2026-11-30",
+     "publisher": "MarketBeat"
+    },
+    {
+     "title": "Sol-Gel (SLGL) Surges 217% In Premarket As Phase 3 Gorlin Trial Meets Primary Endpoint",
+     "url": "https://www.nasdaq.com/articles/sol-gel-slgl-surges-217-premarket-phase-3-gorlin-trial-meets-primary-endpoint",
+     "date": "2026-11-30",
+     "publisher": "RTTNews"
+    },
+    {
+     "title": "Sol-Gel Technologies Announces Positive Top-Line Results from Pivotal Phase 3 Clinical Trial of SGT- 610 (Patidegib Gel, 2%) in Gorlin Syndrome",
+     "url": "https://www.nasdaq.com/articles/sol-gel-technologies-announces-positive-top-line-results-pivotal-phase-3-clinical-trial",
+     "date": "2026-11-30",
+     "publisher": "Fintel"
+    },
+    {
+     "title": "Sol-Gel's SGT-610 Cuts New Facial Skin Cancers By 53% In Phase 3 Gorlin Syndrome Trial",
+     "url": "https://www.nasdaq.com/articles/sol-gels-sgt-610-cuts-new-facial-skin-cancers-53-phase-3-gorlin-syndrome-trial",
+     "date": "2026-11-30",
+     "publisher": "RTTNews"
+    },
+    {
+     "title": "Sol-Gel (SLGL) Surges 53% Overnight Ahead Of Phase 3 Gorlin Syndrome Results",
+     "url": "https://www.nasdaq.com/articles/sol-gel-slgl-surges-53-overnight-ahead-phase-3-gorlin-syndrome-results",
+     "date": "2026-11-30",
+     "publisher": "RTTNews"
+    },
+    {
+     "title": "Sol-Gel Technologies to Host Conference Call to Discuss Top-Line Results from Pivotal Phase 3 Clinical Trial of SGT-610 in Gorlin Syndrome",
+     "url": "https://www.nasdaq.com/articles/sol-gel-technologies-host-conference-call-discuss-top-line-results-pivotal-phase-3",
+     "date": "2026-11-27",
+     "publisher": "Fintel"
+    }
+   ]
+  },
+  "filings": [],
+  "krReports": {
+   "total": 0,
+   "reports": []
+  }
+ },
+ "cnbc": [],
+ "kis": {
+  "ticker": "SLGL",
+  "fetchedAt": "2026-12-09",
+  "source": "한국투자증권 Open API",
+  "per": 39.9,
+  "pbr": 15.97,
+  "eps": 5.23,
+  "bps": 13.07,
+  "shares": 3274000,
+  "marketCapM": 683,
+  "high52": 286.5499,
+  "high52Date": "2026-12-01",
+  "low52": 38.3,
+  "low52Date": "2025-12-12",
+  "last": 208.61,
+  "prevClose": 213.56,
+  "nameKo": "솔 젤 테크놀로지스",
+  "nameEn": "SOL GEL TECHNOLOGIES LTD",
+  "listedOn": "2018-01-31",
+  "exchange": "나스닥",
+  "listedShares": 3274000
+ }
+}

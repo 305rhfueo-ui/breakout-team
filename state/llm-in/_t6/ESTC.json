@@ -1,0 +1,765 @@
+{
+ "ticker": "ESTC",
+ "date": "2026-12-09",
+ "session": "2026-12-08",
+ "source": "list",
+ "plan": {
+  "ticker": "ESTC",
+  "name": "엘라스틱",
+  "sector": "Technology",
+  "industry": "Software - Application",
+  "price": 84.83999633789062,
+  "grade": "C",
+  "state": "pre",
+  "pivot": 107.48,
+  "stop": 102.82,
+  "distToPivotPct": -21.06,
+  "distToPivotAdr": -3.84,
+  "riskPerSharePct": 4.33,
+  "adrPct": 5.49,
+  "extensionAdr": 0.54,
+  "breakDate": null,
+  "metrics": {
+   "baseBars": 33,
+   "baseWeeks": 6.6,
+   "depthPct": 32.5,
+   "priorMovePct": 78.4,
+   "higherLows": 0,
+   "contraction": 0.71,
+   "closeRange10Adr": 1.2,
+   "surf10": 0.54,
+   "surf20": 0.43,
+   "slope20": -2.06,
+   "baseLow": 72.5,
+   "lastSwingLow": 72.5
+  },
+  "reasons": [
+   "선행 상승 +78%",
+   "베이스 6.6주",
+   "✗ 깊이 32.5%",
+   "✗ 저점 상승 0회",
+   "진폭 0.71배 · 10일 종가폭 1.2 ADR",
+   "10일선 +0.5 ADR · 20일선 +0.4 ADR",
+   "✗ 20일선 기울기 -2.06%"
+  ],
+  "earnings": null
+ },
+ "site": {
+  "rs": {
+   "m1": {
+    "v": -0.016448316022555753,
+    "pct": 31.875563570784493
+   },
+   "m3": {
+    "v": 0.0797021330938634,
+    "pct": 50.90171325518485
+   },
+   "m6": {
+    "v": 0.5475762926359266,
+    "pct": 92.29035166816952
+   }
+  },
+  "ret1m": -6,
+  "ret3m": -0.32,
+  "ret6m": 44.88,
+  "marketCap": "8.41B",
+  "volx": 2.08,
+  "volSurgeWk": 2.59,
+  "high52": 78.56,
+  "newHigh52": false,
+  "adr": 5.49,
+  "div50": -5.97,
+  "div200": 21.66,
+  "targetStatus": false,
+  "saleCy": 15.26,
+  "saleNy": 14.63,
+  "epsCy": 31.97,
+  "epsNy": 17.31,
+  "cyTrend": 0.96,
+  "nyTrend": 0.6,
+  "est": {
+   "cyCur": 3.39156,
+   "cy30": 3.35937,
+   "nyCur": 3.9788,
+   "ny30": 3.95506
+  },
+  "fs": {
+   "sale": [
+    15.13,
+    16.03,
+    17.74
+   ],
+   "ni": [
+    "적자축소",
+    "흑자전환",
+    "흑자전환"
+   ],
+   "opm": [
+    -4.93,
+    -3.64,
+    0.14
+   ],
+   "updated": "2026-09-09 06:33:00"
+  },
+  "qualifiedBy": [],
+  "top2Since": {
+   "m1": null,
+   "m3": null,
+   "m6": null
+  },
+  "top2Streak": {
+   "m1": 0,
+   "m3": 0,
+   "m6": 0
+  }
+ },
+ "eye": null,
+ "detail": {
+  "fetchedAt": "2026-12-09",
+  "nameKo": "엘라스틱",
+  "nameEn": "ELASTIC N V",
+  "financials": {
+   "profitLabel": "영업이익",
+   "marginLabel": "영업이익률",
+   "unit": "USD",
+   "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001707753&type=10-Q",
+   "quarters": [
+    {
+     "periodEnd": "2026-10-31",
+     "derived": false,
+     "revenue": 495947000,
+     "profit": 22058000,
+     "netIncome": 171000,
+     "margin": 4.4,
+     "yoy": {
+      "revenue": 17.1,
+      "profit": 367.8,
+      "netIncome": 100.3,
+      "priorEnd": "2025-10-31"
+     }
+    },
+    {
+     "periodEnd": "2026-07-31",
+     "derived": false,
+     "revenue": 478113000,
+     "profit": -23574000,
+     "netIncome": -16729000,
+     "margin": -4.9,
+     "yoy": {
+      "revenue": 15.1,
+      "profit": -149.7,
+      "netIncome": 32,
+      "priorEnd": "2025-07-31"
+     }
+    },
+    {
+     "periodEnd": "2026-04-30",
+     "derived": true,
+     "revenue": 450681000,
+     "profit": -16411000,
+     "netIncome": 435900000,
+     "margin": -3.6,
+     "yoy": {
+      "revenue": 16,
+      "profit": -36.5,
+      "netIncome": 373.3,
+      "priorEnd": "2025-04-30"
+     }
+    },
+    {
+     "periodEnd": "2026-01-31",
+     "derived": false,
+     "revenue": 449881000,
+     "profit": 611000,
+     "netIncome": 7753000,
+     "margin": 0.1,
+     "yoy": {
+      "revenue": 17.7,
+      "profit": 113.2,
+      "netIncome": 145.5,
+      "priorEnd": "2025-01-31"
+     }
+    }
+   ]
+  },
+  "news": {
+   "items": [
+    {
+     "title": "All You Need to Know About Elastic (ESTC) Rating Upgrade to Buy",
+     "url": "https://www.nasdaq.com/articles/all-you-need-know-about-elastic-estc-rating-upgrade-buy",
+     "date": "2026-11-23",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Elastic: 3 Key Takeaways for Long-Term Investors",
+     "url": "https://www.nasdaq.com/articles/elastic-3-key-takeaways-long-term-investors",
+     "date": "2026-11-20",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "Elastic (ESTC) Q2 2027 Earnings Call Transcript",
+     "url": "https://www.nasdaq.com/articles/elastic-estc-q2-2027-earnings-call-transcript",
+     "date": "2026-11-20",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "Elastic Q2 Earnings Call Takeaways as Renewals Tilt Toward Q4",
+     "url": "https://www.nasdaq.com/articles/elastic-q2-earnings-call-takeaways-renewals-tilt-toward-q4",
+     "date": "2026-11-20",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "What Elastic (ESTC) Said on Its Q2 Earnings Call",
+     "url": "https://www.nasdaq.com/articles/what-elastic-estc-said-its-q2-earnings-call",
+     "date": "2026-11-20",
+     "publisher": "MarketBeat"
+    },
+    {
+     "title": "Elastic N.V. Reports Q2 Fiscal 2027 Financial Results and Announces New $500 Million Share Repurchase Program",
+     "url": "https://www.nasdaq.com/articles/elastic-nv-reports-q2-fiscal-2027-financial-results-and-announces-new-500-million-share",
+     "date": "2026-11-19",
+     "publisher": "Fintel"
+    },
+    {
+     "title": "Elastic (ESTC) Q2 Earnings: How Key Metrics Compare to Wall Street Estimates",
+     "url": "https://www.nasdaq.com/articles/elastic-estc-q2-earnings-how-key-metrics-compare-wall-street-estimates",
+     "date": "2026-11-19",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Elastic (ESTC) Q2 Earnings and Revenues Beat Estimates",
+     "url": "https://www.nasdaq.com/articles/elastic-estc-q2-earnings-and-revenues-beat-estimates",
+     "date": "2026-11-19",
+     "publisher": "Zacks"
+    }
+   ]
+  },
+  "filings": [
+   {
+    "form": "8-K",
+    "filingDate": "2026-11-19",
+    "itemsKo": [
+     "실적 발표",
+     "기타 중요사건",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1707753/000170775326000067/estc-20261117.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-10-15",
+    "itemsKo": [
+     "주주총회 표결"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1707753/000170775326000061/estc-20261015.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-08-27",
+    "itemsKo": [
+     "임원 변동",
+     "Reg FD 공시",
+     "기타 중요사건",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1707753/000170775326000036/estc-20260824.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-08-27",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1707753/000170775326000035/estc-20260827.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-06-24",
+    "itemsKo": [
+     "2.05",
+     "임원 변동"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1707753/000170775326000024/estc-20260618.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-05-28",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1707753/000170775326000008/estc-20260528.htm"
+   }
+  ],
+  "krReports": {
+   "total": 0,
+   "reports": []
+  }
+ },
+ "detailNote": null,
+ "reportPdfs": [],
+ "cnbc": [
+  {
+   "title": "Stocks making the biggest moves midday: Amazon, Marvell, PayPal & more",
+   "url": "https://www.cnbc.com/2026/08/28/stocks-making-the-biggest-moves-midday-amzn-mrvl-pypl-crm.html",
+   "date": "2026-08-28",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Stocks making the biggest moves premarket: PayPal, Affirm Holdings, Gap, Marvell",
+   "url": "https://www.cnbc.com/2026/08/28/stocks-making-the-biggest-moves-premarket-pypl-afrm-gap-mrvl.html",
+   "date": "2026-08-28",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Stocks making the biggest moves after hours: Gap, Workday, Autodesk and more",
+   "url": "https://www.cnbc.com/2026/08/27/stocks-making-the-biggest-moves-after-hours-gap-wday-adsk-and-more.html",
+   "date": "2026-08-27",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Ash Kulkarni, Elastic CEO: Fortt Knox Earnings",
+   "url": "https://www.cnbc.com/video/2026/11/19/ash-kulkarni-elastic-ceo-fortt-knox-earnings.html",
+   "date": "2026-11-19",
+   "publisher": "CNBC",
+   "kind": "video"
+  }
+ ],
+ "kis": {
+  "ticker": "ESTC",
+  "fetchedAt": "2026-12-09",
+  "source": "한국투자증권 Open API",
+  "per": 21.19,
+  "pbr": 6.77,
+  "eps": 4.05,
+  "bps": 12.69,
+  "shares": 105699000,
+  "marketCapM": 9077,
+  "high52": 108,
+  "high52Date": "2026-08-28",
+  "low52": 42.05,
+  "low52Date": "2026-04-10",
+  "last": 85.88,
+  "prevClose": 79.6,
+  "nameKo": "엘라스틱",
+  "nameEn": "ELASTIC N V",
+  "listedOn": "2018-10-05",
+  "exchange": "뉴욕거래소",
+  "listedShares": 105699000
+ },
+ "estimates": {
+  "ticker": "ESTC",
+  "url": "https://finance.yahoo.com/quote/ESTC/analysis/",
+  "fetchedAt": "2026-12-09",
+  "source": "Yahoo Finance",
+  "periods": [
+   {
+    "period": "0q",
+    "endDate": "2027-01-31",
+    "eps": 0.91,
+    "epsLow": 0.9,
+    "epsHigh": 0.98,
+    "epsYearAgo": 0.73,
+    "epsAnalysts": 28,
+    "epsGrowth": 25.1,
+    "epsCur": "USD",
+    "rev": 508267120,
+    "revAnalysts": 25,
+    "revYearAgo": 449881000,
+    "revGrowth": 13,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-04-30",
+    "eps": 0.83,
+    "epsLow": 0.8,
+    "epsHigh": 0.86,
+    "epsYearAgo": 0.61,
+    "epsAnalysts": 27,
+    "epsGrowth": 35.6,
+    "epsCur": "USD",
+    "rev": 522501070,
+    "revAnalysts": 25,
+    "revYearAgo": 450681000,
+    "revGrowth": 15.9,
+    "revCur": "USD"
+   },
+   {
+    "period": "0y",
+    "endDate": "2027-04-30",
+    "eps": 3.39,
+    "epsLow": 3.35,
+    "epsHigh": 3.58,
+    "epsYearAgo": 2.57,
+    "epsAnalysts": 29,
+    "epsGrowth": 32,
+    "epsCur": "USD",
+    "rev": 2004775580,
+    "revAnalysts": 27,
+    "revYearAgo": 1739331000,
+    "revGrowth": 15.3,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1y",
+    "endDate": "2028-04-30",
+    "eps": 3.98,
+    "epsLow": 3.6,
+    "epsHigh": 4.45,
+    "epsYearAgo": 3.39,
+    "epsAnalysts": 28,
+    "epsGrowth": 17.3,
+    "epsCur": "USD",
+    "rev": 2297986820,
+    "revAnalysts": 28,
+    "revYearAgo": 2004775580,
+    "revGrowth": 14.6,
+    "revCur": "USD"
+   }
+  ],
+  "changes": [
+   {
+    "period": "0q",
+    "endDate": "2027-01-31",
+    "cur": "USD",
+    "now": 0.91,
+    "d7": 0.3,
+    "d30": -4.1,
+    "d90": -4.2,
+    "ago90": 0.95,
+    "up7": 3,
+    "up30": 3,
+    "down7": 21,
+    "down30": 21
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-04-30",
+    "cur": "USD",
+    "now": 0.83,
+    "d7": -7.7,
+    "d30": -7.6,
+    "d90": -8.4,
+    "ago90": 0.9,
+    "up7": 0,
+    "up30": 0,
+    "down7": 26,
+    "down30": 26
+   },
+   {
+    "period": "0y",
+    "endDate": "2027-04-30",
+    "cur": "USD",
+    "now": 3.39,
+    "d7": 0.3,
+    "d30": 1,
+    "d90": 0.8,
+    "ago90": 3.37,
+    "up7": 24,
+    "up30": 24,
+    "down7": 2,
+    "down30": 1
+   },
+   {
+    "period": "+1y",
+    "endDate": "2028-04-30",
+    "cur": "USD",
+    "now": 3.98,
+    "d7": -0.1,
+    "d30": 0.6,
+    "d90": 0.9,
+    "ago90": 3.94,
+    "up7": 19,
+    "up30": 18,
+    "down7": 5,
+    "down30": 6
+   }
+  ],
+  "surprises": [
+   {
+    "quarter": "2026-10-31",
+    "actual": 0.94,
+    "estimate": 0.81,
+    "surprisePct": 16.1,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-07-31",
+    "actual": 0.7,
+    "estimate": 0.58,
+    "surprisePct": 19.9,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-04-30",
+    "actual": 0.61,
+    "estimate": 0.56,
+    "surprisePct": 8.4,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-01-31",
+    "actual": 0.73,
+    "estimate": 0.65,
+    "surprisePct": 13,
+    "cur": "USD"
+   }
+  ],
+  "beats": 4,
+  "ratings": {
+   "upgrades": 0,
+   "downgrades": 0,
+   "initiations": 0,
+   "ptRaised": 3,
+   "ptLowered": 9,
+   "total": 15,
+   "recent": [
+    {
+     "date": "2026-11-20",
+     "firm": "Rosenblatt",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Maintains",
+     "pt": 115,
+     "ptPrior": 115
+    },
+    {
+     "date": "2026-11-20",
+     "firm": "Jefferies",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Lowers",
+     "pt": 100,
+     "ptPrior": 110
+    },
+    {
+     "date": "2026-11-20",
+     "firm": "B of A Securities",
+     "action": "main",
+     "from": "Neutral",
+     "to": "Neutral",
+     "ptAction": "Lowers",
+     "pt": 100,
+     "ptPrior": 114
+    },
+    {
+     "date": "2026-11-20",
+     "firm": "Morgan Stanley",
+     "action": "main",
+     "from": "Equal-Weight",
+     "to": "Equal-Weight",
+     "ptAction": "Raises",
+     "pt": 85,
+     "ptPrior": 75
+    },
+    {
+     "date": "2026-11-20",
+     "firm": "Wells Fargo",
+     "action": "main",
+     "from": "Equal-Weight",
+     "to": "Equal-Weight",
+     "ptAction": "Lowers",
+     "pt": 75,
+     "ptPrior": 100
+    },
+    {
+     "date": "2026-11-20",
+     "firm": "Barclays",
+     "action": "main",
+     "from": "Overweight",
+     "to": "Overweight",
+     "ptAction": "Lowers",
+     "pt": 102,
+     "ptPrior": 118
+    },
+    {
+     "date": "2026-11-20",
+     "firm": "RBC Capital",
+     "action": "main",
+     "from": "Outperform",
+     "to": "Outperform",
+     "ptAction": "Lowers",
+     "pt": 105,
+     "ptPrior": 125
+    },
+    {
+     "date": "2026-11-20",
+     "firm": "TD Cowen",
+     "action": "main",
+     "from": "Hold",
+     "to": "Hold",
+     "ptAction": "Lowers",
+     "pt": 70,
+     "ptPrior": 85
+    },
+    {
+     "date": "2026-11-20",
+     "firm": "Stifel",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Lowers",
+     "pt": 105,
+     "ptPrior": 120
+    },
+    {
+     "date": "2026-11-20",
+     "firm": "Cantor Fitzgerald",
+     "action": "main",
+     "from": "Neutral",
+     "to": "Neutral",
+     "ptAction": "Lowers",
+     "pt": 75,
+     "ptPrior": 100
+    }
+   ]
+  },
+  "nextEarnings": {
+   "date": "2027-02-25",
+   "upcoming": true,
+   "estimated": true
+  }
+ },
+ "chart": {
+  "lastBar": "2026-12-08",
+  "numbers": {
+   "price": 84.84,
+   "ma20": 82.84,
+   "ma50": 90.23,
+   "ma150": 76.13,
+   "distMA50": -5.97,
+   "periodHigh": 118.84,
+   "pullbackFromHigh": -28.61,
+   "volRatio20": 2,
+   "dryUpRatio": 1.04
+  },
+  "last10": [
+   {
+    "d": "2026-11-24",
+    "o": 79.72,
+    "h": 83.35,
+    "l": 79.72,
+    "c": 82.03,
+    "v": 2752800,
+    "clsPos": 64,
+    "gapPct": -2.12
+   },
+   {
+    "d": "2026-11-25",
+    "o": 81.44,
+    "h": 83.67,
+    "l": 78.77,
+    "c": 82.94,
+    "v": 1978100,
+    "clsPos": 85,
+    "gapPct": -0.72
+   },
+   {
+    "d": "2026-11-27",
+    "o": 83.88,
+    "h": 84.86,
+    "l": 82.53,
+    "c": 84.28,
+    "v": 888800,
+    "clsPos": 75,
+    "gapPct": 1.13
+   },
+   {
+    "d": "2026-11-30",
+    "o": 84.99,
+    "h": 85.95,
+    "l": 83,
+    "c": 84.97,
+    "v": 2086000,
+    "clsPos": 67,
+    "gapPct": 0.84
+   },
+   {
+    "d": "2026-12-01",
+    "o": 83.92,
+    "h": 85.41,
+    "l": 81.71,
+    "c": 83.23,
+    "v": 1675900,
+    "clsPos": 41,
+    "gapPct": -1.24
+   },
+   {
+    "d": "2026-12-02",
+    "o": 82.45,
+    "h": 83.35,
+    "l": 78.83,
+    "c": 80.47,
+    "v": 1686600,
+    "clsPos": 36,
+    "gapPct": -0.94
+   },
+   {
+    "d": "2026-12-03",
+    "o": 80.73,
+    "h": 82.47,
+    "l": 79.3,
+    "c": 80.94,
+    "v": 2111900,
+    "clsPos": 52,
+    "gapPct": 0.32
+   },
+   {
+    "d": "2026-12-04",
+    "o": 79.64,
+    "h": 82.6,
+    "l": 78.7,
+    "c": 80.06,
+    "v": 2042500,
+    "clsPos": 35,
+    "gapPct": -1.61
+   },
+   {
+    "d": "2026-12-07",
+    "o": 79.75,
+    "h": 80.93,
+    "l": 78.93,
+    "c": 79.6,
+    "v": 2103600,
+    "clsPos": 33,
+    "gapPct": -0.39
+   },
+   {
+    "d": "2026-12-08",
+    "o": 80.73,
+    "h": 85.32,
+    "l": 79.93,
+    "c": 84.84,
+    "v": 4976541,
+    "clsPos": 91,
+    "gapPct": 1.42
+   }
+  ],
+  "png3m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/ESTC-3m.png",
+  "png6m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/ESTC-6m.png"
+ },
+ "market": {
+  "verdict": "red",
+  "ko": "🔴 10일선이 20일선 아래 35일째(2026-10-19부터) — 새로 사지 않고, 들고 있는 것도 정리 검토",
+  "finraKo": "🟢 빚내서 산 주식(마진부채)이 1년 전보다 +22.4% — 정상 범위",
+  "finraLevel": "normal"
+ },
+ "nDeep": {
+  "nVerdict": "충족",
+  "headline": "AI 검색을 얹은 연간 계약 클라우드가 매출의 41%, 1년 전보다 30% 성장 — 재가속의 축",
+  "researchedOn": "2026-12-01"
+ }
+}

@@ -1,0 +1,226 @@
+{
+ "ticker": "JKHY",
+ "news": [
+  {
+   "title": "Why Is Jack Henry (JKHY) Up 0.9% Since Last Earnings Report?",
+   "url": "https://www.nasdaq.com/articles/why-jack-henry-jkhy-09-last-earnings-report",
+   "date": "2026-12-03",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "ACN or JKHY: Which Is the Better Value Stock Right Now?",
+   "url": "https://www.nasdaq.com/articles/acn-or-jkhy-which-better-value-stock-right-now",
+   "date": "2026-12-02",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Why Jack Henry (JKHY) is a Top Momentum Stock for the Long-Term",
+   "url": "https://www.nasdaq.com/articles/why-jack-henry-jkhy-top-momentum-stock-long-term",
+   "date": "2026-11-23",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Why Jack Henry (JKHY) is a Top Growth Stock for the Long-Term",
+   "url": "https://www.nasdaq.com/articles/why-jack-henry-jkhy-top-growth-stock-long-term",
+   "date": "2026-11-19",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Why Jack Henry (JKHY) is a Top Value Stock for the Long-Term",
+   "url": "https://www.nasdaq.com/articles/why-jack-henry-jkhy-top-value-stock-long-term",
+   "date": "2026-11-10",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "JKHY May 2027 Options Begin Trading",
+   "url": "https://www.nasdaq.com/articles/jkhy-may-2027-options-begin-trading",
+   "date": "2026-11-09",
+   "publisher": "BNK Invest"
+  },
+  {
+   "title": "Goldman Sachs Adjusts Jack Henry & Associates Price Target to $201 From $188",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/goldman-sachs-adjusts-jack-henry-132532236.html",
+   "date": "2026-12-03",
+   "publisher": "MT Newswires",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Core Contract Wins Altering The Investment Case For Jack Henry Stock (JKHY)?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/core-contract-wins-altering-investment-002033326.html",
+   "date": "2026-12-03",
+   "publisher": "Simply Wall St.",
+   "via": "Yahoo"
+  },
+  {
+   "title": "ACN or JKHY: Which Is the Better Value Stock Right Now?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/acn-jkhy-better-value-stock-154003507.html",
+   "date": "2026-12-02",
+   "publisher": "Zacks",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Jack Henry (JKHY) Stock May Be 15% Undervalued Following BNPL Partner News",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/jack-henry-jkhy-stock-may-111425674.html",
+   "date": "2026-12-02",
+   "publisher": "Simply Wall St.",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Jack Henry & Associates (JKHY) Holds Its Dividend, Is The Stock Fully Valued?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/jack-henry-associates-jkhy-holds-100856859.html",
+   "date": "2026-12-02",
+   "publisher": "Simply Wall St.",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Zacks Industry Outlook Highlights Vertiv, TD SYNNEX and Jack Henry & Associates",
+   "url": "https://finance.yahoo.com/technology/ai/articles/zacks-industry-outlook-highlights-vertiv-074800098.html",
+   "date": "2026-12-02",
+   "publisher": "Zacks",
+   "via": "Yahoo"
+  },
+  {
+   "title": "equipifi® Joins Jack Henry® Strategic Partner Program",
+   "url": "https://finance.yahoo.com/small-business/articles/equipifi-joins-jack-henry-strategic-203000972.html",
+   "date": "2026-12-01",
+   "publisher": "PR Newswire",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Jack Henry Leaders to Present at Upcoming Investor Conferences",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/jack-henry-leaders-present-upcoming-183000432.html",
+   "date": "2026-12-01",
+   "publisher": "PR Newswire",
+   "via": "Yahoo"
+  }
+ ],
+ "filings": [
+  {
+   "form": "8-K",
+   "filingDate": "2026-11-23",
+   "reportDate": "2026-11-19",
+   "items": [
+    "5.07",
+    "9.01"
+   ],
+   "itemsKo": [
+    "주주총회 표결",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/779152/000077915226000125/jkhy-20261119.htm",
+   "description": "8-K - JKHY - 2026.11.19 - ANNOUNCING 2026 VOTING RESULTS"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-11-03",
+   "reportDate": "2026-11-03",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/779152/000077915226000095/jkhy-20261103.htm",
+   "description": "8-K - JKHY - 2026.09.30 - Q1 FY27 PRESS RELEASE"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-10-29",
+   "reportDate": "2026-10-29",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/779152/000077915226000092/jkhy-20261029.htm",
+   "description": "8-K - JKHY - 2026.10.29 - Q1 FY27 DECONVERSION REVENUE"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-08-24",
+   "reportDate": "2026-08-20",
+   "items": [
+    "5.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "임원 변동",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/779152/000077915226000060/jkhy-20260820.htm",
+   "description": "8-K - JKHY - 2026.08.20 - ANNOUNCING NEW DIRECTOR"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-08-18",
+   "reportDate": "2026-08-18",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/779152/000077915226000057/jkhy-20260818.htm",
+   "description": "8-K - JKHY - 2026.06.30 - Q4 FY26 PRESS RELEASE"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-08-11",
+   "reportDate": "2026-08-11",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/779152/000077915226000052/jkhy-20260811.htm",
+   "description": "8-K - JKHY - 2026.08.11 - Q4 FY26 DECONVERSION REVENUE"
+  }
+ ],
+ "financials": null,
+ "krReports": null,
+ "site": {
+  "targetStatus": false,
+  "saleCy": 6.31,
+  "saleNy": 6.9,
+  "epsCy": 9.8,
+  "epsNy": 9.85,
+  "cyTrend": 0.58,
+  "nyTrend": 0.85,
+  "newHigh52": false,
+  "bbCenterBrk5d": false,
+  "fs": {
+   "sale": [
+    4.66,
+    8.74,
+    7.93
+   ],
+   "ni": [
+    -12.83,
+    10.61,
+    27.41
+   ],
+   "opm": [
+    21.24,
+    24.37,
+    25.7
+   ],
+   "updated": "2026-09-08 10:45:58"
+  }
+ }
+}

@@ -1,0 +1,723 @@
+{
+ "ticker": "CDNS",
+ "date": "2026-12-09",
+ "session": "2026-12-08",
+ "source": "list",
+ "plan": {
+  "ticker": "CDNS",
+  "name": "케이던스 디자인 시스템즈",
+  "sector": "Technology",
+  "industry": "Software - Application",
+  "price": 307,
+  "grade": "C",
+  "state": "pre",
+  "pivot": 348.8,
+  "stop": 336.45,
+  "distToPivotPct": -11.98,
+  "distToPivotAdr": -2.98,
+  "riskPerSharePct": 3.54,
+  "adrPct": 4.02,
+  "extensionAdr": 0.43,
+  "breakDate": null,
+  "metrics": {
+   "baseBars": 30,
+   "baseWeeks": 6,
+   "depthPct": 20.3,
+   "priorMovePct": 27.7,
+   "higherLows": 0,
+   "contraction": 0.85,
+   "closeRange10Adr": 1.8,
+   "surf10": 0.43,
+   "surf20": -0.03,
+   "slope20": -1.88,
+   "baseLow": 278.09,
+   "lastSwingLow": 278.09
+  },
+  "reasons": [
+   "✗ 선행 상승 +28%",
+   "베이스 6주",
+   "깊이 20.3%",
+   "✗ 저점 상승 0회",
+   "진폭 0.85배 · 10일 종가폭 1.8 ADR",
+   "✗ 10일선 +0.4 ADR · 20일선 0 ADR",
+   "✗ 20일선 기울기 -1.88%"
+  ],
+  "earnings": null
+ },
+ "site": {
+  "rs": {
+   "m1": {
+    "v": -0.04414799379524318,
+    "pct": 21.596032461677186
+   },
+   "m3": {
+    "v": 0.18299639566713732,
+    "pct": 73.89540126239855
+   },
+   "m6": {
+    "v": -0.11320643532944748,
+    "pct": 16.275924256086565
+   }
+  },
+  "ret1m": -8.77,
+  "ret3m": 10.01,
+  "ret6m": -21.2,
+  "marketCap": "79.61B",
+  "volx": 1.29,
+  "volSurgeWk": 1.24,
+  "high52": 73.68,
+  "newHigh52": false,
+  "adr": 4.02,
+  "div50": -5,
+  "div200": -6.73,
+  "targetStatus": false,
+  "saleCy": 21.07,
+  "saleNy": 14.5,
+  "epsCy": 19.63,
+  "epsNy": 102.98,
+  "cyTrend": 0.17,
+  "nyTrend": 0.14,
+  "est": {
+   "cyCur": 4.85709,
+   "cy30": 4.84863,
+   "nyCur": 9.85887,
+   "ny30": 9.84527
+  },
+  "fs": {
+   "sale": [
+    24.23,
+    18.66,
+    6.2
+   ],
+   "ni": [
+    129.35,
+    22.69,
+    14.09
+   ],
+   "opm": [
+    28.42,
+    29.26,
+    32.17
+   ],
+   "updated": "2026-09-08 06:18:24"
+  },
+  "qualifiedBy": [],
+  "top2Since": {
+   "m1": null,
+   "m3": null,
+   "m6": null
+  },
+  "top2Streak": {
+   "m1": 0,
+   "m3": 0,
+   "m6": 0
+  }
+ },
+ "eye": null,
+ "detail": {
+  "fetchedAt": "2026-12-09",
+  "nameKo": "케이던스 디자인 시스템즈",
+  "nameEn": "CADENCE DESIGN SYSTEMS INC",
+  "financials": {
+   "profitLabel": "영업이익",
+   "marginLabel": "영업이익률",
+   "unit": "USD",
+   "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000813672&type=10-Q",
+   "quarters": [
+    {
+     "periodEnd": "2026-09-30",
+     "derived": false,
+     "revenue": 1633311000,
+     "profit": 428716000,
+     "netIncome": 289747000,
+     "margin": 26.2,
+     "yoy": {
+      "revenue": 22,
+      "profit": 0.8,
+      "netIncome": 0.9,
+      "priorEnd": "2025-09-30"
+     }
+    },
+    {
+     "periodEnd": "2026-06-30",
+     "derived": false,
+     "revenue": 1584451000,
+     "profit": 450315000,
+     "netIncome": 367076000,
+     "margin": 28.4,
+     "yoy": {
+      "revenue": 24.2,
+      "profit": 86.2,
+      "netIncome": 129.3,
+      "priorEnd": "2025-06-30"
+     }
+    },
+    {
+     "periodEnd": "2026-03-31",
+     "derived": false,
+     "revenue": 1474220000,
+     "profit": 431329000,
+     "netIncome": 335660000,
+     "margin": 29.3,
+     "yoy": {
+      "revenue": 18.7,
+      "profit": 19.3,
+      "netIncome": 22.7,
+      "priorEnd": "2025-03-31"
+     }
+    },
+    {
+     "periodEnd": "2025-12-31",
+     "derived": true,
+     "revenue": 1440114000,
+     "profit": 463335000,
+     "netIncome": 388136000,
+     "margin": 32.2,
+     "yoy": {
+      "revenue": 6.2,
+      "profit": 1.4,
+      "netIncome": 14.1,
+      "priorEnd": "2024-12-31"
+     }
+    }
+   ]
+  },
+  "news": {
+   "items": [
+    {
+     "title": "Cadence Design Systems Sees AI Chip R&D Fueling Growth, Even if Data Center Spending Slows",
+     "url": "https://www.nasdaq.com/articles/cadence-design-systems-sees-ai-chip-rd-fueling-growth-even-if-data-center-spending-slows",
+     "date": "2026-12-06",
+     "publisher": "MarketBeat"
+    },
+    {
+     "title": "Here is What to Know Beyond Why Cadence Design Systems, Inc. (CDNS) is a Trending Stock",
+     "url": "https://www.nasdaq.com/articles/here-what-know-beyond-why-cadence-design-systems-inc-cdns-trending-stock-0",
+     "date": "2026-12-04",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Why Is Cadence (CDNS) Down 13.6% Since Last Earnings Report?",
+     "url": "https://www.nasdaq.com/articles/why-cadence-cdns-down-136-last-earnings-report",
+     "date": "2026-11-25",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Can Cadence's Record $8.2B Backlog Sustain Its Growth Momentum?",
+     "url": "https://www.nasdaq.com/articles/can-cadences-record-82b-backlog-sustain-its-growth-momentum",
+     "date": "2026-11-25",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Is Trending Stock Cadence Design Systems, Inc. (CDNS) a Buy Now?",
+     "url": "https://www.nasdaq.com/articles/trending-stock-cadence-design-systems-inc-cdns-buy-now",
+     "date": "2026-11-23",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Is Cadence (CDNS) a Solid Growth Stock? 3 Reasons to Think &quot;Yes&quot;",
+     "url": "https://www.nasdaq.com/articles/cadence-cdns-solid-growth-stock-3-reasons-think-yes",
+     "date": "2026-11-20",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Zacks Industry Outlook Highlights Cadence Design Systems, Synopsys and Progress Software",
+     "url": "https://www.nasdaq.com/articles/zacks-industry-outlook-highlights-cadence-design-systems-synopsys-and-progress-software",
+     "date": "2026-11-19",
+     "publisher": "Zacks"
+    }
+   ]
+  },
+  "filings": [
+   {
+    "form": "8-K",
+    "filingDate": "2026-10-26",
+    "itemsKo": [
+     "실적 발표",
+     "기타 중요사건",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/813672/000081367226000116/cdns-20261023.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-07-27",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/813672/000081367226000089/cdns-20260727.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-05-12",
+    "itemsKo": [
+     "임원 변동",
+     "주주총회 표결"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/813672/000081367226000067/cdns-20260507.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-04-27",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/813672/000081367226000044/cdns-20260427.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-02-23",
+    "itemsKo": [
+     "3.02"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/813672/000081367226000019/cdns-20260223.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-02-17",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/813672/000081367226000013/cdns-20260217.htm"
+   }
+  ],
+  "krReports": {
+   "total": 1,
+   "reports": [
+    {
+     "date": "2026-04-29",
+     "broker": "신한투자증권",
+     "analyst": "고준혁",
+     "title": "[케이던스 디자인 시스템즈 (NAS:CDNS)] 펀더멘털 양호, 그러나 높은 기대감",
+     "summary": "- 외형 성장, 수익성 방어, 수주잔고 확대 등 서프라이즈에도 아쉬운 가이던 스. 견조한 기존 기초체력의 향후 마진율 유지와 AI 수익화 시점이 관건- 1Q26 매출액 14.7억달러(YoY+18.7%, 이하 전년동기대비), 영업이익 6.6 억달러(+27.2%, OPM 44.7%)을 기록해 컨센서스 영업이익 6.4억달러를 상회.- 26년 연간 가이던스(중간값)은 매출액 61.8억, Non-GAAP EPS 7.9달러로 제시. 기존 가이던스 대비 매출액은 상향, EPS와 영업이익률은 하향. 주요 원인은 Hexagon D&E 현금인수로 발생한 이자수익 감소와 통합 비용이 EPS를 희석",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqqqkexlkeelxexgcgxegcm.pdf",
+     "pages": "4"
+    }
+   ]
+  }
+ },
+ "detailNote": null,
+ "reportPdfs": [
+  {
+   "file": "CDNS-report1.pdf",
+   "broker": "신한투자증권",
+   "analyst": "고준혁",
+   "date": "2026-04-29",
+   "title": "[케이던스 디자인 시스템즈 (NAS:CDNS)] 펀더멘털 양호, 그러나 높은 기대감",
+   "pdfUrl": "https://rreport.einfomax.co.kr/report/eqqqkexlkeelxexgcgxegcm.pdf",
+   "pages": "4"
+  }
+ ],
+ "cnbc": [
+  {
+   "title": "We're adding two new stocks to our Bullpen watchlist",
+   "url": "https://www.cnbc.com/investingclub/2026/08/20/were-adding-two-new-stocks-to-our-bullpen-watchlist.html",
+   "date": "2026-08-20",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Cadence is a chip stock left behind by the AI boom. Why the CEO says that's a mistake",
+   "url": "https://www.cnbc.com/2026/08/18/cadence-is-a-chip-stock-left-behind-by-the-ai-boom-why-the-ceo-says-thats-a-mistake.html",
+   "date": "2026-08-18",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Jim Cramer looks at the impact of AI on software stocks",
+   "url": "https://www.cnbc.com/video/2026/08/18/jim-cramer-looks-at-the-impact-of-ai-on-software-stocks.html",
+   "date": "2026-08-18",
+   "publisher": "CNBC",
+   "kind": "video"
+  },
+  {
+   "title": "Cadence Design Systems CEO Anirudh Devgan goes one-on-one with Jim Cramer",
+   "url": "https://www.cnbc.com/video/2026/08/18/cadence-design-systems-ceo-anirudh-devgan-goes-one-on-one-with-jim-cramer.html",
+   "date": "2026-08-18",
+   "publisher": "CNBC",
+   "kind": "video"
+  }
+ ],
+ "kis": {
+  "ticker": "CDNS",
+  "fetchedAt": "2026-12-09",
+  "source": "한국투자증권 Open API",
+  "per": 62.23,
+  "pbr": 12.49,
+  "eps": 5.03,
+  "bps": 25.06,
+  "shares": 274379000,
+  "marketCapM": 85881,
+  "high52": 416.69,
+  "high52Date": "2026-06-02",
+  "low52": 262.749,
+  "low52Date": "2026-02-03",
+  "last": 313,
+  "prevClose": 290.14,
+  "nameKo": "케이던스 디자인 시스템즈",
+  "nameEn": "CADENCE DESIGN SYSTEMS INC",
+  "listedOn": null,
+  "exchange": "나스닥",
+  "listedShares": 274379000
+ },
+ "estimates": {
+  "ticker": "CDNS",
+  "url": "https://finance.yahoo.com/quote/CDNS/analysis/",
+  "fetchedAt": "2026-12-09",
+  "source": "Yahoo Finance",
+  "periods": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "eps": 2.23,
+    "epsLow": 2.22,
+    "epsHigh": 2.28,
+    "epsYearAgo": 1.99,
+    "epsAnalysts": 17,
+    "epsGrowth": 12,
+    "epsCur": "USD",
+    "rev": 1715335040,
+    "revAnalysts": 17,
+    "revYearAgo": 1440114000,
+    "revGrowth": 19.1,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "eps": 2.25,
+    "epsLow": 2.04,
+    "epsHigh": 2.37,
+    "epsYearAgo": 1.96,
+    "epsAnalysts": 15,
+    "epsGrowth": 14.9,
+    "epsCur": "USD",
+    "rev": 1716764670,
+    "revAnalysts": 15,
+    "revYearAgo": 1474220000,
+    "revGrowth": 16.5,
+    "revCur": "USD"
+   },
+   {
+    "period": "0y",
+    "endDate": "2026-12-31",
+    "eps": 4.86,
+    "epsLow": 4.45,
+    "epsHigh": 4.97,
+    "epsYearAgo": 4.06,
+    "epsAnalysts": 13,
+    "epsGrowth": 19.6,
+    "epsCur": "USD",
+    "rev": 6414369080,
+    "revAnalysts": 8,
+    "revYearAgo": 5296759000,
+    "revGrowth": 21.1,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1y",
+    "endDate": "2027-12-31",
+    "eps": 9.86,
+    "epsLow": 8.94,
+    "epsHigh": 10.42,
+    "epsYearAgo": 8.42,
+    "epsAnalysts": 25,
+    "epsGrowth": 17.1,
+    "epsCur": "USD",
+    "rev": 7342882250,
+    "revAnalysts": 25,
+    "revYearAgo": 6414369080,
+    "revGrowth": 14.5,
+    "revCur": "USD"
+   }
+  ],
+  "changes": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "cur": "USD",
+    "now": 2.23,
+    "d7": 0,
+    "d30": 0,
+    "d90": 10.4,
+    "ago90": 2.02,
+    "up7": 17,
+    "up30": 17,
+    "down7": 0,
+    "down30": 0
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "cur": "USD",
+    "now": 2.25,
+    "d7": 0,
+    "d30": 0,
+    "d90": 3.7,
+    "ago90": 2.17,
+    "up7": 14,
+    "up30": 14,
+    "down7": 0,
+    "down30": 0
+   },
+   {
+    "period": "0y",
+    "endDate": "2026-12-31",
+    "cur": "USD",
+    "now": 4.86,
+    "d7": 0.2,
+    "d30": 0.2,
+    "d90": 1.1,
+    "ago90": 4.81,
+    "up7": 9,
+    "up30": 9,
+    "down7": 1,
+    "down30": 1
+   },
+   {
+    "period": "+1y",
+    "endDate": "2027-12-31",
+    "cur": "USD",
+    "now": 9.86,
+    "d7": 0.1,
+    "d30": 0.1,
+    "d90": 3.3,
+    "ago90": 9.54,
+    "up7": 21,
+    "up30": 21,
+    "down7": 0,
+    "down30": 0
+   }
+  ],
+  "surprises": [
+   {
+    "quarter": "2026-09-30",
+    "actual": 2.11,
+    "estimate": 2.05,
+    "surprisePct": 2.8,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-06-30",
+    "actual": 2.11,
+    "estimate": 2.06,
+    "surprisePct": 2.7,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-03-31",
+    "actual": 1.96,
+    "estimate": 1.89,
+    "surprisePct": 4,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2025-12-31",
+    "actual": 1.99,
+    "estimate": 1.91,
+    "surprisePct": 4.1,
+    "cur": "USD"
+   }
+  ],
+  "beats": 4,
+  "ratings": {
+   "upgrades": 0,
+   "downgrades": 0,
+   "initiations": 0,
+   "ptRaised": 4,
+   "ptLowered": 0,
+   "total": 5,
+   "recent": [
+    {
+     "date": "2026-10-27",
+     "firm": "Rosenblatt",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Raises",
+     "pt": 425,
+     "ptPrior": 420
+    },
+    {
+     "date": "2026-10-27",
+     "firm": "JP Morgan",
+     "action": "main",
+     "from": "Overweight",
+     "to": "Overweight",
+     "ptAction": "Raises",
+     "pt": 420,
+     "ptPrior": 405
+    },
+    {
+     "date": "2026-10-27",
+     "firm": "Baird",
+     "action": "main",
+     "from": "Outperform",
+     "to": "Outperform",
+     "ptAction": "Raises",
+     "pt": 440,
+     "ptPrior": 420
+    },
+    {
+     "date": "2026-10-27",
+     "firm": "Needham",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Raises",
+     "pt": 430,
+     "ptPrior": 400
+    },
+    {
+     "date": "2026-10-23",
+     "firm": "Rosenblatt",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Maintains",
+     "pt": 420,
+     "ptPrior": 420
+    }
+   ]
+  },
+  "nextEarnings": {
+   "date": "2027-02-18",
+   "upcoming": true,
+   "estimated": true
+  }
+ },
+ "chart": {
+  "lastBar": "2026-12-08",
+  "numbers": {
+   "price": 307,
+   "ma20": 307.38,
+   "ma50": 323.15,
+   "ma150": 338.78,
+   "distMA50": -5,
+   "periodHigh": 416.69,
+   "pullbackFromHigh": -26.32,
+   "volRatio20": 1.28,
+   "dryUpRatio": 1.11
+  },
+  "last10": [
+   {
+    "d": "2026-11-24",
+    "o": 297.38,
+    "h": 300.63,
+    "l": 289.87,
+    "c": 296.6,
+    "v": 2477200,
+    "clsPos": 63,
+    "gapPct": -2.22
+   },
+   {
+    "d": "2026-11-25",
+    "o": 284.48,
+    "h": 297.72,
+    "l": 278.09,
+    "c": 294.89,
+    "v": 2153600,
+    "clsPos": 86,
+    "gapPct": -4.09
+   },
+   {
+    "d": "2026-11-27",
+    "o": 303.43,
+    "h": 304.98,
+    "l": 294.98,
+    "c": 303.91,
+    "v": 929400,
+    "clsPos": 89,
+    "gapPct": 2.9
+   },
+   {
+    "d": "2026-11-30",
+    "o": 304.75,
+    "h": 311.03,
+    "l": 303.91,
+    "c": 306.92,
+    "v": 3679400,
+    "clsPos": 42,
+    "gapPct": 0.28
+   },
+   {
+    "d": "2026-12-01",
+    "o": 309.5,
+    "h": 314.5,
+    "l": 306.38,
+    "c": 312.13,
+    "v": 1876700,
+    "clsPos": 71,
+    "gapPct": 0.84
+   },
+   {
+    "d": "2026-12-02",
+    "o": 309.63,
+    "h": 311.62,
+    "l": 301.87,
+    "c": 307.1,
+    "v": 2045100,
+    "clsPos": 54,
+    "gapPct": -0.8
+   },
+   {
+    "d": "2026-12-03",
+    "o": 302.61,
+    "h": 312.71,
+    "l": 302.57,
+    "c": 306.2,
+    "v": 2077700,
+    "clsPos": 36,
+    "gapPct": -1.46
+   },
+   {
+    "d": "2026-12-04",
+    "o": 295.95,
+    "h": 298.95,
+    "l": 289.47,
+    "c": 292.62,
+    "v": 2427500,
+    "clsPos": 33,
+    "gapPct": -3.35
+   },
+   {
+    "d": "2026-12-07",
+    "o": 289.15,
+    "h": 293.93,
+    "l": 285.55,
+    "c": 290.14,
+    "v": 2365400,
+    "clsPos": 55,
+    "gapPct": -1.19
+   },
+   {
+    "d": "2026-12-08",
+    "o": 293.23,
+    "h": 307.23,
+    "l": 290.14,
+    "c": 307,
+    "v": 2678874,
+    "clsPos": 99,
+    "gapPct": 1.06
+   }
+  ],
+  "png3m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/CDNS-3m.png",
+  "png6m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/CDNS-6m.png"
+ },
+ "market": {
+  "verdict": "red",
+  "ko": "🔴 10일선이 20일선 아래 35일째(2026-10-19부터) — 새로 사지 않고, 들고 있는 것도 정리 검토",
+  "finraKo": "🟢 빚내서 산 주식(마진부채)이 1년 전보다 +22.4% — 정상 범위",
+  "finraLevel": "normal"
+ },
+ "nDeep": null
+}

@@ -1,0 +1,342 @@
+{
+ "ticker": "SNOW",
+ "sector": "Technology",
+ "industry": "Software - Application",
+ "nameKo": "스노우플레이크",
+ "site": {
+  "targetStatus": false,
+  "saleCy": 37.91,
+  "saleNy": 30.66,
+  "epsCy": 78,
+  "epsNy": 41.03,
+  "est": {
+   "cyCur": 2.22504,
+   "cy30": 2.22718,
+   "nyCur": 3.138,
+   "ny30": 3.04234
+  },
+  "newHigh52": false,
+  "bbCenterBrk5d": true,
+  "fs": {
+   "sale": [
+    33.48,
+    30.12,
+    28.75
+   ],
+   "ni": [
+    "적자축소",
+    "적자축소",
+    "적자축소"
+   ],
+   "opm": [
+    -23.45,
+    -24.78,
+    -27.16
+   ],
+   "updated": "2026-09-09 06:58:43"
+  },
+  "qualifiedBy": [],
+  "top2Since": {
+   "m1": null,
+   "m3": null,
+   "m6": null
+  },
+  "top2Streak": {
+   "m1": 0,
+   "m3": 0,
+   "m6": 0
+  }
+ },
+ "detail": {
+  "fetchedAt": "2026-12-09",
+  "nameKo": "스노우플레이크",
+  "nameEn": "SNOWFLAKE INC",
+  "financials": {
+   "profitLabel": "영업이익",
+   "marginLabel": "영업이익률",
+   "unit": "USD",
+   "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001640147&type=10-Q",
+   "quarters": [
+    {
+     "periodEnd": "2026-07-31",
+     "derived": false,
+     "revenue": 1546793000,
+     "profit": -262967000,
+     "netIncome": -191720000,
+     "margin": -17,
+     "yoy": {
+      "revenue": 35.1,
+      "profit": 22.7,
+      "netIncome": 35.7,
+      "priorEnd": "2025-07-31"
+     }
+    },
+    {
+     "periodEnd": "2026-04-30",
+     "derived": false,
+     "revenue": 1390951000,
+     "profit": -326154000,
+     "netIncome": -295571000,
+     "margin": -23.4,
+     "yoy": {
+      "revenue": 33.5,
+      "profit": 27.1,
+      "netIncome": 31.3,
+      "priorEnd": "2025-04-30"
+     }
+    },
+    {
+     "periodEnd": "2026-01-31",
+     "derived": true,
+     "revenue": 1283994000,
+     "profit": -318159000,
+     "netIncome": -306969000,
+     "margin": -24.8,
+     "yoy": {
+      "revenue": 30.1,
+      "profit": 17.7,
+      "netIncome": 7.3,
+      "priorEnd": "2025-01-31"
+     }
+    },
+    {
+     "periodEnd": "2025-10-31",
+     "derived": false,
+     "revenue": 1212909000,
+     "profit": -329473000,
+     "netIncome": -293957000,
+     "margin": -27.2,
+     "yoy": {
+      "revenue": 28.7,
+      "profit": 9.8,
+      "netIncome": 9.4,
+      "priorEnd": "2024-10-31"
+     }
+    }
+   ]
+  },
+  "news": {
+   "items": [
+    {
+     "title": "Snowflake Inc. (SNOW) Is a Trending Stock: Facts to Know Before Betting on It",
+     "url": "https://www.nasdaq.com/articles/snowflake-inc-snow-trending-stock-facts-know-betting-it-0",
+     "date": "2026-12-07",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Snowflake Stock Is on Track to Crush the S&P 500 in 2026, but Is It Still a Buy for 2027? The Answer Might Surprise You.",
+     "url": "https://www.nasdaq.com/articles/snowflake-stock-track-crush-sp-500-2026-it-still-buy-2027-answer-might-surprise-you",
+     "date": "2026-12-05",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "What Snowflake's Planned Billions in Azure Spending Say About Growth",
+     "url": "https://www.nasdaq.com/articles/what-snowflakes-planned-billions-azure-spending-say-about-growth",
+     "date": "2026-12-04",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "Snowflake Just Proved Why It Is One of the Best AI Stocks to Buy in December. This Is Where the Stock Will Be in 2027",
+     "url": "https://www.nasdaq.com/articles/snowflake-just-proved-why-it-one-best-ai-stocks-buy-december-where-stock-will-be-2027",
+     "date": "2026-12-04",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "Snowflake Just Reported. Here's the Metric That Matters More Than Revenue.",
+     "url": "https://www.nasdaq.com/articles/snowflake-just-reported-heres-metric-matters-more-revenue",
+     "date": "2026-12-03",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "Snowflake: 3 Key Takeaways for Long-Term Investors",
+     "url": "https://www.nasdaq.com/articles/snowflake-3-key-takeaways-long-term-investors",
+     "date": "2026-12-03",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "Snowflake’s Growth Story Just Got Stronger Despite an Earnings Miss",
+     "url": "https://www.nasdaq.com/articles/snowflakes-growth-story-just-got-stronger-despite-earnings-miss",
+     "date": "2026-12-03",
+     "publisher": "MarketBeat"
+    },
+    {
+     "title": "Snowflake Sees AI Fueling Faster Migrations After 45% Product Revenue Growth",
+     "url": "https://www.nasdaq.com/articles/snowflake-sees-ai-fueling-faster-migrations-after-45-product-revenue-growth",
+     "date": "2026-12-03",
+     "publisher": "MarketBeat"
+    }
+   ]
+  },
+  "filings": [
+   {
+    "form": "8-K",
+    "filingDate": "2026-12-02",
+    "itemsKo": [
+     "임원 변동",
+     "Reg FD 공시",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1640147/000162828026076732/snow-20261127.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-12-02",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1640147/000164014726000046/snow-20261202.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-10-02",
+    "itemsKo": [
+     "중요 계약 체결",
+     "2.03",
+     "3.02",
+     "기타 중요사건",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1640147/000164014726000043/snow-20260928.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-09-02",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1640147/000164014726000033/snow-20260902.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-07-16",
+    "itemsKo": [
+     "임원 변동"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1640147/000162828026048373/snow-20260715.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-06-30",
+    "itemsKo": [
+     "주주총회 표결"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1640147/000164014726000032/snow-20260629.htm"
+   }
+  ],
+  "krReports": {
+   "total": 4,
+   "reports": [
+    {
+     "date": "2026-12-03",
+     "broker": "키움증권",
+     "analyst": "김승혁",
+     "title": "[스노우플레이크 (NYS:SNOW)] AI 에이전트가 이끈 성장 가속",
+     "summary": "- 스노우플레이크는 사용량 기반으로 과금하는 글로벌 클라우드 데이터 플랫폼 기업- FY3Q27은 AI발 데이터 사용량 증가에 힘입어 네분기 연속 제품 매출 성장률 상승- 사용량 증가에 따른 계약 확대를 기대하나, AI 매출 비중에 따른 마진 하락은 경계",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmxiixkgeicleqgcgxegcm.pdf",
+     "pages": "5"
+    },
+    {
+     "date": "2026-06-01",
+     "broker": "키움증권",
+     "analyst": "김승혁",
+     "title": "[스노우플레이크 (NYS:SNOW)] SNOW의 시간은 거꾸로 간다",
+     "summary": "- 스노우플레이크는 클라우드에 데이터를 모아 저장·분석해주는 데이터 플랫폼 기업- FY1Q27 실적은 성장률 재가속과 가이던스 상향 등 긍정적. 발표 후 주가 +36%- 기업용 데이터·AI 플랫폼 시장 확장, 고객 확보 속도 증가 등에 우호적 흐름 전망",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlcgxlggimzelmgcgxegcm.pdf",
+     "pages": "6"
+    },
+    {
+     "date": "2026-02-27",
+     "broker": "키움증권",
+     "analyst": "김승혁",
+     "title": "[스노우플레이크 (NYS:SNOW)] 꺾이지 않은 성장, 남은 건 ‘증명’",
+     "summary": "- 스노우플레이크는 데이터 저장·분석과 AI 활용을 지원하는 클라우드 데이터 플랫폼- FY4Q26은 매출 +30% 성장, NRR 125%, RPO +42%로 성장 탄력이 유지된 실적- FY27 성장 둔화, RPO 단기 인식 비중 하락 속 Cortex Code가 성장 재가속의 핵심",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqqgemlmilqxxqzgcgxegcm.pdf",
+     "pages": "4"
+    },
+    {
+     "date": "2026-02-26",
+     "broker": "신한투자증권",
+     "analyst": "심지현",
+     "title": "[스노우플레이크 (NYS:SNOW)] 높은 상호운용성 핵심",
+     "summary": "- AI 에이전트 확산으로 인한 비용 최적화 위험 비교적 적음- 원래부터 높았던 AI 기여도가 한층 더 확대 + 상호운용성 확장- 전년대비 제품 매출 +27% 성장 가이던스는 보수적으로 제시된 수치",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqqgcmxeclqgmlxgcgxegcm.pdf",
+     "pages": "6"
+    }
+   ]
+  }
+ },
+ "cnbc": [
+  {
+   "title": "Snowflake pops 10% on Q3 revenue beat, strong forecast",
+   "url": "https://www.cnbc.com/2026/12/02/snowflake-snow-q3-earnings-report-2027.html",
+   "date": "2026-12-02",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Salesforce stock sinks on weak earnings and revenue forecast",
+   "url": "https://www.cnbc.com/video/2026/12/03/salesforce-stock-sinks-on-weak-earnings-and-revenue-forecast.html",
+   "date": "2026-12-03",
+   "publisher": "CNBC",
+   "kind": "video"
+  },
+  {
+   "title": "Our customers know we provide them with flexibility and the best price out there, says Snowflake CEO",
+   "url": "https://www.cnbc.com/investingclub/video/2026/12/02/our-customers-know-we-provide-them-with-flexibility-and-the-best-price-out-there-says-snowflake-ceo.html",
+   "date": "2026-12-02",
+   "publisher": "CNBC",
+   "kind": "video"
+  },
+  {
+   "title": "Snowflake shares pop despite mixed results",
+   "url": "https://www.cnbc.com/video/2026/12/02/snowflake-shares-pop-despite-mixed-results.html",
+   "date": "2026-12-02",
+   "publisher": "CNBC",
+   "kind": "video"
+  },
+  {
+   "title": "Options Action: Snowflake reports after bell",
+   "url": "https://www.cnbc.com/video/2026/12/02/options-action-snowflake-reports-after-bell.html",
+   "date": "2026-12-02",
+   "publisher": "CNBC",
+   "kind": "video"
+  },
+  {
+   "title": "Options Action: Traders bullish on Snowflake",
+   "url": "https://www.cnbc.com/video/2026/11/30/options-action-traders-bullish-on-snowflake.html",
+   "date": "2026-11-30",
+   "publisher": "CNBC",
+   "kind": "video"
+  }
+ ],
+ "kis": {
+  "ticker": "SNOW",
+  "fetchedAt": "2026-12-09",
+  "source": "한국투자증권 Open API",
+  "per": 100.89,
+  "pbr": 76.38,
+  "eps": 2.96,
+  "bps": 3.9,
+  "shares": 352800000,
+  "marketCapM": 105223,
+  "high52": 384.56,
+  "high52Date": "2026-09-03",
+  "low52": 118.3,
+  "low52Date": "2026-04-10",
+  "last": 298.25,
+  "prevClose": 282.53,
+  "nameKo": "스노우플레이크",
+  "nameEn": "SNOWFLAKE INC",
+  "listedOn": null,
+  "exchange": "뉴욕거래소",
+  "listedShares": 352800000
+ }
+}

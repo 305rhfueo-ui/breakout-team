@@ -1,0 +1,803 @@
+{
+ "ticker": "HPE",
+ "date": "2026-12-09",
+ "session": "2026-12-08",
+ "source": "list",
+ "plan": {
+  "ticker": "HPE",
+  "name": "휴렛 팩커드 엔터프라이즈",
+  "sector": "Technology",
+  "industry": "Communication Equipment",
+  "price": 47.18000030517578,
+  "grade": "C",
+  "state": "pre",
+  "pivot": 71.18,
+  "stop": 68.35,
+  "distToPivotPct": -33.72,
+  "distToPivotAdr": -5.63,
+  "riskPerSharePct": 3.97,
+  "adrPct": 5.99,
+  "extensionAdr": 0.89,
+  "breakDate": null,
+  "metrics": {
+   "baseBars": 39,
+   "baseWeeks": 7.8,
+   "depthPct": 48,
+   "priorMovePct": 64.4,
+   "higherLows": 0,
+   "contraction": 0.72,
+   "closeRange10Adr": 2.8,
+   "surf10": 0.89,
+   "surf20": 0.49,
+   "slope20": -0.88,
+   "baseLow": 37.04,
+   "lastSwingLow": 37.04
+  },
+  "reasons": [
+   "선행 상승 +64%",
+   "베이스 7.8주",
+   "✗ 깊이 48%",
+   "✗ 저점 상승 0회",
+   "진폭 0.72배 · 10일 종가폭 2.8 ADR",
+   "10일선 +0.9 ADR · 20일선 +0.5 ADR",
+   "✗ 20일선 기울기 -0.88%"
+  ],
+  "earnings": null
+ },
+ "site": {
+  "rs": {
+   "m1": {
+    "v": 0.03602791169797214,
+    "pct": 59.37781785392245
+   },
+   "m3": {
+    "v": -0.06350092958111311,
+    "pct": 21.14517583408476
+   },
+   "m6": {
+    "v": 0.0801198425666272,
+    "pct": 43.77817853922453
+   }
+  },
+  "ret1m": -0.76,
+  "ret3m": -14.64,
+  "ret6m": -1.87,
+  "marketCap": "60.83B",
+  "volx": 0.97,
+  "volSurgeWk": 0.97,
+  "high52": 64.14,
+  "newHigh52": false,
+  "adr": 5.99,
+  "div50": -13.07,
+  "div200": 7.63,
+  "targetStatus": true,
+  "saleCy": 29.29,
+  "saleNy": 9.61,
+  "epsCy": 31.53,
+  "epsNy": 14.39,
+  "cyTrend": 10.32,
+  "nyTrend": 9.25,
+  "est": {
+   "cyCur": 5.22173,
+   "cy30": 4.73345,
+   "nyCur": 5.97306,
+   "ny30": 5.46756
+  },
+  "fs": null,
+  "qualifiedBy": [],
+  "top2Since": {
+   "m1": null,
+   "m3": null,
+   "m6": null
+  },
+  "top2Streak": {
+   "m1": 0,
+   "m3": 0,
+   "m6": 0
+  }
+ },
+ "eye": null,
+ "detail": {
+  "fetchedAt": "2026-12-09",
+  "nameKo": "휴렛 팩커드 엔터프라이즈",
+  "nameEn": "HEWLETT PACKARD ENTERPRISE CO",
+  "financials": {
+   "profitLabel": "영업이익",
+   "marginLabel": "영업이익률",
+   "unit": "USD",
+   "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001645590&type=10-Q",
+   "quarters": [
+    {
+     "periodEnd": "2026-07-31",
+     "derived": false,
+     "revenue": 12213000000,
+     "profit": 1393000000,
+     "netIncome": 1540000000,
+     "margin": 11.4,
+     "yoy": {
+      "revenue": 33.7,
+      "profit": 464,
+      "netIncome": 404.9,
+      "priorEnd": "2025-07-31"
+     }
+    },
+    {
+     "periodEnd": "2026-04-30",
+     "derived": false,
+     "revenue": 10678000000,
+     "profit": 747000000,
+     "netIncome": 624000000,
+     "margin": 7,
+     "yoy": {
+      "revenue": 40,
+      "profit": 167.4,
+      "netIncome": 159.4,
+      "priorEnd": "2025-04-30"
+     }
+    },
+    {
+     "periodEnd": "2026-01-31",
+     "derived": false,
+     "revenue": 9301000000,
+     "profit": 470000000,
+     "netIncome": 452000000,
+     "margin": 5.1,
+     "yoy": {
+      "revenue": 18.4,
+      "profit": 8.5,
+      "netIncome": -27.9,
+      "priorEnd": "2025-01-31"
+     }
+    },
+    {
+     "periodEnd": "2025-10-31",
+     "derived": true,
+     "revenue": 9679000000,
+     "profit": -8000000,
+     "netIncome": 175000000,
+     "margin": -0.1,
+     "yoy": {
+      "revenue": 14.4,
+      "profit": -101.2,
+      "netIncome": -87.2,
+      "priorEnd": "2024-10-31"
+     }
+    }
+   ]
+  },
+  "news": {
+   "items": [
+    {
+     "title": "Hewlett Packard Enterprise Unveils AI Expansion, Led by $1.2 Billion Vultr Order",
+     "url": "https://www.nasdaq.com/articles/hewlett-packard-enterprise-unveils-ai-expansion-led-12-billion-vultr-order",
+     "date": "2026-12-07",
+     "publisher": "MarketBeat"
+    },
+    {
+     "title": "Here's Why Hewlett Packard Enterprise (HPE) is a Strong Value Stock",
+     "url": "https://www.nasdaq.com/articles/heres-why-hewlett-packard-enterprise-hpe-strong-value-stock-0",
+     "date": "2026-12-07",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Hewlett Packard Enterprise Orders Surge, but Supply Constraints Threaten Revenue Growth",
+     "url": "https://www.nasdaq.com/articles/hewlett-packard-enterprise-orders-surge-supply-constraints-threaten-revenue-growth",
+     "date": "2026-12-04",
+     "publisher": "MarketBeat"
+    },
+    {
+     "title": "Implied Volatility Surging for Hewlett Packard Stock Options",
+     "url": "https://www.nasdaq.com/articles/implied-volatility-surging-hewlett-packard-stock-options",
+     "date": "2026-12-02",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "AMD Expands AI Infrastructure Partnership With HPE",
+     "url": "https://www.nasdaq.com/articles/amd-expands-ai-infrastructure-partnership-hpe",
+     "date": "2026-12-02",
+     "publisher": "RTTNews"
+    },
+    {
+     "title": "Hewlett Packard Enterprise (HPE) Upgraded to Strong Buy: Here's What You Should Know",
+     "url": "https://www.nasdaq.com/articles/hewlett-packard-enterprise-hpe-upgraded-strong-buy-heres-what-you-should-know",
+     "date": "2026-11-30",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Can HPE's Hybrid Cloud Strategy Offer Durable Growth in FY27?",
+     "url": "https://www.nasdaq.com/articles/can-hpes-hybrid-cloud-strategy-offer-durable-growth-fy27",
+     "date": "2026-11-30",
+     "publisher": "Zacks"
+    }
+   ]
+  },
+  "filings": [
+   {
+    "form": "8-K",
+    "filingDate": "2026-11-23",
+    "itemsKo": [
+     "실적 발표",
+     "Reg FD 공시",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1645590/000164559026000097/hpe-20261123.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-11-18",
+    "itemsKo": [
+     "중요 계약 체결",
+     "임원 변동",
+     "Reg FD 공시",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1645590/000164559026000092/hpe-20261118.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-11-04",
+    "itemsKo": [
+     "Reg FD 공시"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1645590/000164559026000087/hpe-20261104.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-09-30",
+    "itemsKo": [
+     "Reg FD 공시",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1645590/000164559026000084/hpe-20260930.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-09-02",
+    "itemsKo": [
+     "실적 발표",
+     "Reg FD 공시"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1645590/000164559026000078/hpe-20260902.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-08-04",
+    "itemsKo": [
+     "Reg FD 공시"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1645590/000164559026000074/hpe-20260804.htm"
+   }
+  ],
+  "krReports": {
+   "total": 2,
+   "reports": [
+    {
+     "date": "2026-11-26",
+     "broker": "키움증권",
+     "analyst": "박기현",
+     "title": "[휴렛 팩커드 엔터프라이즈 (NYS:HPE)] 잘 나온 4Q 실적, 찝찝한 FY27 가이던스",
+     "summary": "- 매출 +50%, EPS는 컨센서스 12% 상회. FY27 가이던스를 올렸지만 주가는 -16%- FY27 가이던스는 4Q 연율 대비 매출 +5%, 영업이익 -9%, 이익 정점 우려 심화- P/E 7.8배는 섹터와 같은 폭의 축소. 반등의 조건은 1Q 서버 마진과 메모리 가격",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmzqigczgxegxigcgxegcm.pdf",
+     "pages": "4"
+    },
+    {
+     "date": "2026-06-04",
+     "broker": "키움증권",
+     "analyst": "김승혁",
+     "title": "[휴렛 팩커드 엔터프라이즈 (NYS:HPE)] 2년을 앞당긴 분기",
+     "summary": "- 휴렛 팩커드 서버·스토리지(Cloud & AI)와 네트워킹 장비를 파는 기업- FY2Q26은 메모리 가격 전가와 비용 절감·통합 시너지 기반 호실적 달성- 전통 서버와 Cloud & AI 시너지 효과, 마진 개선 등을 기반으로 긍정적 흐름 전망",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlczxgzeqgqkeigcgxegcm.pdf",
+     "pages": "6"
+    }
+   ]
+  }
+ },
+ "detailNote": null,
+ "reportPdfs": [
+  {
+   "file": "HPE-report1.pdf",
+   "broker": "키움증권",
+   "analyst": "박기현",
+   "date": "2026-11-26",
+   "title": "[휴렛 팩커드 엔터프라이즈 (NYS:HPE)] 잘 나온 4Q 실적, 찝찝한 FY27 가이던스",
+   "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmzqigczgxegxigcgxegcm.pdf",
+   "pages": "4"
+  },
+  {
+   "file": "HPE-report2.pdf",
+   "broker": "키움증권",
+   "analyst": "김승혁",
+   "date": "2026-06-04",
+   "title": "[휴렛 팩커드 엔터프라이즈 (NYS:HPE)] 2년을 앞당긴 분기",
+   "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlczxgzeqgqkeigcgxegcm.pdf",
+   "pages": "6"
+  }
+ ],
+ "cnbc": [
+  {
+   "title": "Stocks making the biggest moves Monday: Zoom, Hewlett Packard Enterprise, Agilent & more",
+   "url": "https://www.cnbc.com/2026/11/23/stocks-moving-the-most-today-live-updates.html",
+   "date": "2026-11-23",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "These stocks on Josh Brown's list got washed out in last week's sell-off. Where to go from here",
+   "url": "https://www.cnbc.com/2026/11/09/these-stocks-on-josh-browns-list-got-washed-out-in-last-weeks-sell-off-where-to-go-from-here.html",
+   "date": "2026-11-09",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Dell stock plunges 11%, leading data center sell-off as fears mount about 'AI timing'",
+   "url": "https://www.cnbc.com/2026/10/14/dell-stock-barclays-enterprise-ai.html",
+   "date": "2026-10-14",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "HPE CEO: Europe getting act together on AI, still early in deployment",
+   "url": "https://www.cnbc.com/video/2026/12/03/hpe-ceo-neri-europe-getting-act-together-ai-buildout-early-deployment.html",
+   "date": "2026-12-03",
+   "publisher": "CNBC",
+   "kind": "video"
+  },
+  {
+   "title": "Watch CNBC's full interview with HPE CEO Antonio Neri",
+   "url": "https://www.cnbc.com/video/2026/11/24/watch-cnbcs-full-interview-with-hpe-ceo-antonio-neri.html",
+   "date": "2026-11-24",
+   "publisher": "CNBC",
+   "kind": "video"
+  },
+  {
+   "title": "HPE CEO Antonio Neri: This company is very different to two years ago",
+   "url": "https://www.cnbc.com/video/2026/11/24/hpe-ceo-antonio-neri-this-company-is-very-different-to-two-years-ago.html",
+   "date": "2026-11-24",
+   "publisher": "CNBC",
+   "kind": "video"
+  },
+  {
+   "title": "Josh Brown's 'Best Stocks in the Market': Palantir, Okta and Hewlett Packard",
+   "url": "https://www.cnbc.com/video/2026/11/10/josh-browns-best-stocks-in-the-market-palantir-okta-and-hewlett-packard.html",
+   "date": "2026-11-10",
+   "publisher": "CNBC",
+   "kind": "video"
+  },
+  {
+   "title": "Final Trades: Hewlett Packard, Wells Fargo, Arista Networks and UnitedHealth",
+   "url": "https://www.cnbc.com/video/2026/10/09/final-trades-hewlett-packard-wells-fargo-arista-networks-and-unitedhealth.html",
+   "date": "2026-10-09",
+   "publisher": "CNBC",
+   "kind": "video"
+  }
+ ],
+ "kis": {
+  "ticker": "HPE",
+  "fetchedAt": "2026-12-09",
+  "source": "한국투자증권 Open API",
+  "per": 15.41,
+  "pbr": 2.26,
+  "eps": 3.07,
+  "bps": 20.94,
+  "shares": 1316000000,
+  "marketCapM": 62286,
+  "high52": 73.56,
+  "high52Date": "2026-10-09",
+  "low52": 19.6066,
+  "low52Date": "2026-02-24",
+  "last": 47.33,
+  "prevClose": 43.97,
+  "nameKo": "휴렛 팩커드 엔터프라이즈",
+  "nameEn": "HEWLETT PACKARD ENTERPRISE CO",
+  "listedOn": "2015-11-02",
+  "exchange": "뉴욕거래소",
+  "listedShares": 1316000000
+ },
+ "estimates": {
+  "ticker": "HPE",
+  "url": "https://finance.yahoo.com/quote/HPE/analysis/",
+  "fetchedAt": "2026-12-09",
+  "source": "Yahoo Finance",
+  "periods": [
+   {
+    "period": "0q",
+    "endDate": "2027-01-31",
+    "eps": 1.36,
+    "epsLow": 1.32,
+    "epsHigh": 1.47,
+    "epsYearAgo": 0.65,
+    "epsAnalysts": 18,
+    "epsGrowth": 109.5,
+    "epsCur": "USD",
+    "rev": 14321873000,
+    "revAnalysts": 16,
+    "revYearAgo": 9301000000,
+    "revGrowth": 54,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-04-30",
+    "eps": 1.24,
+    "epsLow": 1.15,
+    "epsHigh": 1.38,
+    "epsYearAgo": 0.79,
+    "epsAnalysts": 17,
+    "epsGrowth": 57.6,
+    "epsCur": "USD",
+    "rev": 14382046260,
+    "revAnalysts": 16,
+    "revYearAgo": 10678000000,
+    "revGrowth": 34.7,
+    "revCur": "USD"
+   },
+   {
+    "period": "0y",
+    "endDate": "2027-10-31",
+    "eps": 5.24,
+    "epsLow": 4.69,
+    "epsHigh": 5.61,
+    "epsYearAgo": 3.97,
+    "epsAnalysts": 21,
+    "epsGrowth": 32,
+    "epsCur": "USD",
+    "rev": 60682313970,
+    "revAnalysts": 21,
+    "revYearAgo": 46739000000,
+    "revGrowth": 29.8,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1y",
+    "endDate": "2028-10-31",
+    "eps": 5.98,
+    "epsLow": 5.3,
+    "epsHigh": 6.72,
+    "epsYearAgo": 5.24,
+    "epsAnalysts": 19,
+    "epsGrowth": 14,
+    "epsCur": "USD",
+    "rev": 66594895520,
+    "revAnalysts": 19,
+    "revYearAgo": 60682313970,
+    "revGrowth": 9.7,
+    "revCur": "USD"
+   }
+  ],
+  "changes": [
+   {
+    "period": "0q",
+    "endDate": "2027-01-31",
+    "cur": "USD",
+    "now": 1.36,
+    "d7": 0.4,
+    "d30": 29.6,
+    "d90": 32.8,
+    "ago90": 1.03,
+    "up7": 11,
+    "up30": 11,
+    "down7": 0,
+    "down30": 0
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-04-30",
+    "cur": "USD",
+    "now": 1.24,
+    "d7": -0.3,
+    "d30": 11.9,
+    "d90": 13.3,
+    "ago90": 1.1,
+    "up7": 11,
+    "up30": 10,
+    "down7": 0,
+    "down30": 1
+   },
+   {
+    "period": "0y",
+    "endDate": "2027-10-31",
+    "cur": "USD",
+    "now": 5.24,
+    "d7": 0.8,
+    "d30": 10.7,
+    "d90": 14,
+    "ago90": 4.6,
+    "up7": 17,
+    "up30": 17,
+    "down7": 0,
+    "down30": 0
+   },
+   {
+    "period": "+1y",
+    "endDate": "2028-10-31",
+    "cur": "USD",
+    "now": 5.98,
+    "d7": 0.1,
+    "d30": 9.1,
+    "d90": 20.3,
+    "ago90": 4.97,
+    "up7": 8,
+    "up30": 9,
+    "down7": 2,
+    "down30": 3
+   }
+  ],
+  "surprises": [
+   {
+    "quarter": "2026-10-31",
+    "actual": 1.43,
+    "estimate": 1.29,
+    "surprisePct": 11,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-07-31",
+    "actual": 1.11,
+    "estimate": 0.94,
+    "surprisePct": 18.4,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-04-30",
+    "actual": 0.79,
+    "estimate": 0.53,
+    "surprisePct": 48,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-01-31",
+    "actual": 0.65,
+    "estimate": 0.59,
+    "surprisePct": 10.8,
+    "cur": "USD"
+   }
+  ],
+  "beats": 4,
+  "ratings": {
+   "upgrades": 1,
+   "downgrades": 2,
+   "initiations": 0,
+   "ptRaised": 8,
+   "ptLowered": 10,
+   "total": 19,
+   "recent": [
+    {
+     "date": "2026-12-07",
+     "firm": "Morgan Stanley",
+     "action": "main",
+     "from": "Overweight",
+     "to": "Overweight",
+     "ptAction": "Lowers",
+     "pt": 56,
+     "ptPrior": 64
+    },
+    {
+     "date": "2026-11-25",
+     "firm": "Barclays",
+     "action": "main",
+     "from": "Equal-Weight",
+     "to": "Equal-Weight",
+     "ptAction": "Lowers",
+     "pt": 51,
+     "ptPrior": 77
+    },
+    {
+     "date": "2026-11-25",
+     "firm": "Truist Securities",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Lowers",
+     "pt": 66,
+     "ptPrior": 75
+    },
+    {
+     "date": "2026-11-24",
+     "firm": "Wells Fargo",
+     "action": "main",
+     "from": "Equal-Weight",
+     "to": "Equal-Weight",
+     "ptAction": "Lowers",
+     "pt": 50,
+     "ptPrior": 63
+    },
+    {
+     "date": "2026-11-24",
+     "firm": "Piper Sandler",
+     "action": "reit",
+     "from": "Neutral",
+     "to": "Neutral",
+     "ptAction": "Lowers",
+     "pt": 54,
+     "ptPrior": 70
+    },
+    {
+     "date": "2026-11-24",
+     "firm": "Susquehanna",
+     "action": "main",
+     "from": "Neutral",
+     "to": "Neutral",
+     "ptAction": "Lowers",
+     "pt": 55,
+     "ptPrior": 62
+    },
+    {
+     "date": "2026-11-20",
+     "firm": "UBS",
+     "action": "main",
+     "from": "Neutral",
+     "to": "Neutral",
+     "ptAction": "Lowers",
+     "pt": 52,
+     "ptPrior": 66
+    },
+    {
+     "date": "2026-11-16",
+     "firm": "Citigroup",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Lowers",
+     "pt": 80,
+     "ptPrior": 92
+    },
+    {
+     "date": "2026-11-16",
+     "firm": "Morgan Stanley",
+     "action": "main",
+     "from": "Overweight",
+     "to": "Overweight",
+     "ptAction": "Lowers",
+     "pt": 64,
+     "ptPrior": 72
+    },
+    {
+     "date": "2026-10-14",
+     "firm": "Barclays",
+     "action": "down",
+     "from": "Overweight",
+     "to": "Equal-Weight",
+     "ptAction": "Lowers",
+     "pt": 77,
+     "ptPrior": 83
+    }
+   ]
+  },
+  "nextEarnings": {
+   "date": "2027-03-02",
+   "upcoming": true,
+   "estimated": true
+  }
+ },
+ "chart": {
+  "lastBar": "2026-12-08",
+  "numbers": {
+   "price": 47.18,
+   "ma20": 45.8,
+   "ma50": 54.28,
+   "ma150": 50.5,
+   "distMA50": -13.07,
+   "periodHigh": 73.56,
+   "pullbackFromHigh": -35.86,
+   "volRatio20": 0.93,
+   "dryUpRatio": 0.92
+  },
+  "last10": [
+   {
+    "d": "2026-11-24",
+    "o": 42.36,
+    "h": 42.49,
+    "l": 39.42,
+    "c": 40.19,
+    "v": 46780200,
+    "clsPos": 25,
+    "gapPct": -11.79
+   },
+   {
+    "d": "2026-11-25",
+    "o": 37.49,
+    "h": 40.84,
+    "l": 37.04,
+    "c": 40.82,
+    "v": 27644100,
+    "clsPos": 99,
+    "gapPct": -6.72
+   },
+   {
+    "d": "2026-11-27",
+    "o": 42.29,
+    "h": 43.04,
+    "l": 41.65,
+    "c": 42.76,
+    "v": 10652000,
+    "clsPos": 80,
+    "gapPct": 3.6
+   },
+   {
+    "d": "2026-11-30",
+    "o": 43.24,
+    "h": 45.35,
+    "l": 43.24,
+    "c": 44.65,
+    "v": 28939400,
+    "clsPos": 67,
+    "gapPct": 1.12
+   },
+   {
+    "d": "2026-12-01",
+    "o": 45.12,
+    "h": 46.89,
+    "l": 45,
+    "c": 46.67,
+    "v": 22365200,
+    "clsPos": 88,
+    "gapPct": 1.05
+   },
+   {
+    "d": "2026-12-02",
+    "o": 46.03,
+    "h": 47.17,
+    "l": 45.46,
+    "c": 46.13,
+    "v": 19062400,
+    "clsPos": 39,
+    "gapPct": -1.37
+   },
+   {
+    "d": "2026-12-03",
+    "o": 46.61,
+    "h": 48.73,
+    "l": 46.27,
+    "c": 48.01,
+    "v": 19036000,
+    "clsPos": 71,
+    "gapPct": 1.04
+   },
+   {
+    "d": "2026-12-04",
+    "o": 45.77,
+    "h": 46.94,
+    "l": 45.48,
+    "c": 46.22,
+    "v": 15348100,
+    "clsPos": 51,
+    "gapPct": -4.67
+   },
+   {
+    "d": "2026-12-07",
+    "o": 44.4,
+    "h": 44.78,
+    "l": 43.7,
+    "c": 43.97,
+    "v": 19761700,
+    "clsPos": 25,
+    "gapPct": -3.94
+   },
+   {
+    "d": "2026-12-08",
+    "o": 44.6,
+    "h": 47.54,
+    "l": 44.53,
+    "c": 47.18,
+    "v": 18595840,
+    "clsPos": 88,
+    "gapPct": 1.43
+   }
+  ],
+  "png3m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/HPE-3m.png",
+  "png6m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/HPE-6m.png"
+ },
+ "market": {
+  "verdict": "red",
+  "ko": "🔴 10일선이 20일선 아래 35일째(2026-10-19부터) — 새로 사지 않고, 들고 있는 것도 정리 검토",
+  "finraKo": "🟢 빚내서 산 주식(마진부채)이 1년 전보다 +22.4% — 정상 범위",
+  "finraLevel": "normal"
+ },
+ "nDeep": null
+}

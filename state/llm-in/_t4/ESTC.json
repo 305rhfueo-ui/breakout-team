@@ -1,0 +1,284 @@
+{
+ "ticker": "ESTC",
+ "news": [
+  {
+   "title": "All You Need to Know About Elastic (ESTC) Rating Upgrade to Buy",
+   "url": "https://www.nasdaq.com/articles/all-you-need-know-about-elastic-estc-rating-upgrade-buy",
+   "date": "2026-11-23",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Elastic: 3 Key Takeaways for Long-Term Investors",
+   "url": "https://www.nasdaq.com/articles/elastic-3-key-takeaways-long-term-investors",
+   "date": "2026-11-20",
+   "publisher": "The Motley Fool"
+  },
+  {
+   "title": "Elastic (ESTC) Q2 2027 Earnings Call Transcript",
+   "url": "https://www.nasdaq.com/articles/elastic-estc-q2-2027-earnings-call-transcript",
+   "date": "2026-11-20",
+   "publisher": "The Motley Fool"
+  },
+  {
+   "title": "Elastic Q2 Earnings Call Takeaways as Renewals Tilt Toward Q4",
+   "url": "https://www.nasdaq.com/articles/elastic-q2-earnings-call-takeaways-renewals-tilt-toward-q4",
+   "date": "2026-11-20",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "What Elastic (ESTC) Said on Its Q2 Earnings Call",
+   "url": "https://www.nasdaq.com/articles/what-elastic-estc-said-its-q2-earnings-call",
+   "date": "2026-11-20",
+   "publisher": "MarketBeat"
+  },
+  {
+   "title": "Elastic N.V. Reports Q2 Fiscal 2027 Financial Results and Announces New $500 Million Share Repurchase Program",
+   "url": "https://www.nasdaq.com/articles/elastic-nv-reports-q2-fiscal-2027-financial-results-and-announces-new-500-million-share",
+   "date": "2026-11-19",
+   "publisher": "Fintel"
+  },
+  {
+   "title": "Elastic (ESTC) Q2 Earnings: How Key Metrics Compare to Wall Street Estimates",
+   "url": "https://www.nasdaq.com/articles/elastic-estc-q2-earnings-how-key-metrics-compare-wall-street-estimates",
+   "date": "2026-11-19",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Elastic (ESTC) Q2 Earnings and Revenues Beat Estimates",
+   "url": "https://www.nasdaq.com/articles/elastic-estc-q2-earnings-and-revenues-beat-estimates",
+   "date": "2026-11-19",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Piper Sandler Names Top Security & Infrastructure Software Picks",
+   "url": "https://finance.yahoo.com/technology/ai/articles/piper-sandler-names-top-security-150909175.html",
+   "date": "2026-12-03",
+   "publisher": "Investing.com",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Elastic (ESTC) Stock May Look Reasonable After New Data Federation News",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/elastic-estc-stock-may-look-121206996.html",
+   "date": "2026-12-02",
+   "publisher": "Simply Wall St.",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Elastic CTO Shay Banon Has Cashed In $33.4 Million of ESTC Stock in a Week",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/elastic-cto-shay-banon-cashed-204228720.html",
+   "date": "2026-12-01",
+   "publisher": "24/7 Wall St.",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Strong Earnings Beat Drove Elastic N.V.’s (ESTC) Outperformance in Q3",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/strong-earnings-beat-drove-elastic-154557133.html",
+   "date": "2026-12-01",
+   "publisher": "Insider Monkey",
+   "via": "Yahoo"
+  },
+  {
+   "title": "MongoDB or Elastic: If I Could Buy and Hold Only 1 Through 2027, It Would Be This One",
+   "url": "https://finance.yahoo.com/technology/articles/mongodb-elastic-could-buy-hold-135201310.html",
+   "date": "2026-12-01",
+   "publisher": "Motley Fool",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Elastic, Nvidia Collaborate to Provide Agentic Security in Isolated Networks",
+   "url": "https://finance.yahoo.com/technology/ai/articles/elastic-nvidia-collaborate-agentic-security-110229955.html",
+   "date": "2026-12-01",
+   "publisher": "MT Newswires",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Elastic Collaborates with NVIDIA to Bring Agentic Security Operations to Air-Gapped Environments",
+   "url": "https://finance.yahoo.com/technology/ai/articles/elastic-collaborates-nvidia-bring-agentic-100000538.html",
+   "date": "2026-12-01",
+   "publisher": "Business Wire",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Elastic Insider Sold Shares Worth $33,430,428, According to a Recent SEC Filing",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/elastic-insider-sold-shares-worth-084624417.html",
+   "date": "2026-12-01",
+   "publisher": "MT Newswires",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Elastic Achieves the AWS Data Competency to Bring Trusted Enterprise Data to Search, Security, Observability, and AI",
+   "url": "https://finance.yahoo.com/technology/ai/articles/elastic-achieves-aws-data-competency-180000904.html",
+   "date": "2026-11-30",
+   "publisher": "Business Wire",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Did ES|QL Data Federation Just Shift Elastic's (ESTC) Investment Narrative?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/did-es-ql-data-federation-011608028.html",
+   "date": "2026-11-28",
+   "publisher": "Simply Wall St.",
+   "via": "Yahoo"
+  }
+ ],
+ "filings": [
+  {
+   "form": "8-K",
+   "filingDate": "2026-11-19",
+   "itemsKo": [
+    "실적 발표",
+    "기타 중요사건",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1707753/000170775326000067/estc-20261117.htm"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-10-15",
+   "itemsKo": [
+    "주주총회 표결"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1707753/000170775326000061/estc-20261015.htm"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-08-27",
+   "itemsKo": [
+    "임원 변동",
+    "Reg FD 공시",
+    "기타 중요사건",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1707753/000170775326000036/estc-20260824.htm"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-08-27",
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1707753/000170775326000035/estc-20260827.htm"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-06-24",
+   "itemsKo": [
+    "2.05",
+    "임원 변동"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1707753/000170775326000024/estc-20260618.htm"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-05-28",
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1707753/000170775326000008/estc-20260528.htm"
+  }
+ ],
+ "financials": {
+  "profitLabel": "영업이익",
+  "marginLabel": "영업이익률",
+  "unit": "USD",
+  "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001707753&type=10-Q",
+  "quarters": [
+   {
+    "periodEnd": "2026-10-31",
+    "derived": false,
+    "revenue": 495947000,
+    "profit": 22058000,
+    "netIncome": 171000,
+    "margin": 4.4,
+    "yoy": {
+     "revenue": 17.1,
+     "profit": 367.8,
+     "netIncome": 100.3,
+     "priorEnd": "2025-10-31"
+    }
+   },
+   {
+    "periodEnd": "2026-07-31",
+    "derived": false,
+    "revenue": 478113000,
+    "profit": -23574000,
+    "netIncome": -16729000,
+    "margin": -4.9,
+    "yoy": {
+     "revenue": 15.1,
+     "profit": -149.7,
+     "netIncome": 32,
+     "priorEnd": "2025-07-31"
+    }
+   },
+   {
+    "periodEnd": "2026-04-30",
+    "derived": true,
+    "revenue": 450681000,
+    "profit": -16411000,
+    "netIncome": 435900000,
+    "margin": -3.6,
+    "yoy": {
+     "revenue": 16,
+     "profit": -36.5,
+     "netIncome": 373.3,
+     "priorEnd": "2025-04-30"
+    }
+   },
+   {
+    "periodEnd": "2026-01-31",
+    "derived": false,
+    "revenue": 449881000,
+    "profit": 611000,
+    "netIncome": 7753000,
+    "margin": 0.1,
+    "yoy": {
+     "revenue": 17.7,
+     "profit": 113.2,
+     "netIncome": 145.5,
+     "priorEnd": "2025-01-31"
+    }
+   }
+  ]
+ },
+ "krReports": {
+  "total": 0,
+  "reports": []
+ },
+ "site": {
+  "targetStatus": false,
+  "saleCy": 15.26,
+  "saleNy": 14.63,
+  "epsCy": 31.97,
+  "epsNy": 17.31,
+  "cyTrend": 0.96,
+  "nyTrend": 0.6,
+  "newHigh52": false,
+  "bbCenterBrk5d": true,
+  "fs": {
+   "sale": [
+    15.13,
+    16.03,
+    17.74
+   ],
+   "ni": [
+    "적자축소",
+    "흑자전환",
+    "흑자전환"
+   ],
+   "opm": [
+    -4.93,
+    -3.64,
+    0.14
+   ],
+   "updated": "2026-09-09 06:33:00"
+  }
+ }
+}

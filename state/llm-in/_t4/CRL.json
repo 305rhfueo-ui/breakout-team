@@ -50,6 +50,48 @@
    "publisher": "RTTNews"
   },
   {
+   "title": "AI in Predictive Toxicology Market Forecast to Grow from $0.80 Billion (2025) to $2.41 Billion by 2031, Profiling Certara, Charles River Laboratories, Lhasa Limited, Simulations Plus & 16 Other Key Players",
+   "url": "https://finance.yahoo.com/healthcare/articles/ai-predictive-toxicology-market-forecast-181500648.html",
+   "date": "2026-12-08",
+   "publisher": "GlobeNewswire",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Charles River Laboratories (CRL) Lines Up $1 Billion In Convertible Notes",
+   "url": "https://finance.yahoo.com/healthcare/articles/charles-river-laboratories-crl-lines-151516666.html",
+   "date": "2026-12-08",
+   "publisher": "Simply Wall St.",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Pharmaceutical Services Outsourcing Market Forecast to Grow from $95.47 Billion (2026) to $152.16 Billion by 2032, Profiling Charles River Laboratories, IQVIA, Thermo Fisher Scientific & 18 Other Key Players",
+   "url": "https://finance.yahoo.com/healthcare/articles/pharmaceutical-services-outsourcing-market-forecast-141100254.html",
+   "date": "2026-12-08",
+   "publisher": "GlobeNewswire",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Pharmaceutical Analytical Testing Outsourcing Market Forecast to Grow from $11.82 Billion (2026) to $21.12 Billion by 2032, Profiling Charles River Laboratories, Eurofins Scientific, SGS & 21 Other Key Players",
+   "url": "https://finance.yahoo.com/healthcare/articles/pharmaceutical-analytical-testing-outsourcing-market-140900291.html",
+   "date": "2026-12-08",
+   "publisher": "GlobeNewswire",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Charles River Laboratories Prices $1 Billion Convertible Senior Notes Offering",
+   "url": "https://finance.yahoo.com/healthcare/articles/charles-river-laboratories-prices-1-124053392.html",
+   "date": "2026-12-08",
+   "publisher": "MT Newswires",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Charles River Laboratories Prices Offering of $1.0 Billion Convertible Senior Notes",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/charles-river-laboratories-prices-offering-120000571.html",
+   "date": "2026-12-08",
+   "publisher": "Business Wire",
+   "via": "Yahoo"
+  },
+  {
    "title": "Efficacy Testing Market Forecast to Grow from $388.86 Million (2026) to $617.67 Million by 2032, Profiling Eurofins, Charles River Laboratories, SGS & 26 Other Key Players",
    "url": "https://finance.yahoo.com/healthcare/articles/efficacy-testing-market-forecast-grow-145500444.html",
    "date": "2026-12-07",
@@ -61,41 +103,6 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/charles-river-plans-private-offering-125948125.html",
    "date": "2026-12-07",
    "publisher": "MT Newswires",
-   "via": "Yahoo"
-  },
-  {
-   "title": "Charles River Laboratories Announces Proposed Convertible Senior Notes Offering",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/charles-river-laboratories-announces-proposed-120100346.html",
-   "date": "2026-12-07",
-   "publisher": "Business Wire",
-   "via": "Yahoo"
-  },
-  {
-   "title": "South & Central America In-Vitro Lung Model Market Forecast to Grow from $14.0 Million (2024) to $45.7 Million by 2031, Profiling Charles River, Lonza, Merck KGaA, MatTek, Emulate & Other Key Players",
-   "url": "https://finance.yahoo.com/healthcare/articles/south-central-america-vitro-lung-163900472.html",
-   "date": "2026-12-03",
-   "publisher": "GlobeNewswire",
-   "via": "Yahoo"
-  },
-  {
-   "title": "Middle East & Africa In-Vitro Lung Model Market Forecast to Grow from $9.7 Million (2024) to $30.6 Million by 2031, Profiling Charles River, Lonza, Merck KGaA, MatTek, Emulate & Other Key Players",
-   "url": "https://finance.yahoo.com/healthcare/articles/middle-east-africa-vitro-lung-163800644.html",
-   "date": "2026-12-03",
-   "publisher": "GlobeNewswire",
-   "via": "Yahoo"
-  },
-  {
-   "title": "Europe In-Vitro Lung Model Market Forecast to Grow from $144.2 Million (2024) to $488.9 Million by 2031, Profiling Charles River, Lonza, Merck KGaA, MatTek, Emulate, CN Bio & Other Key Players",
-   "url": "https://finance.yahoo.com/healthcare/articles/europe-vitro-lung-model-market-163700877.html",
-   "date": "2026-12-03",
-   "publisher": "GlobeNewswire",
-   "via": "Yahoo"
-  },
-  {
-   "title": "Charles River Laboratories (CRL) Stock Looks Reasonable Following A 97% Run",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/charles-river-laboratories-crl-stock-151357544.html",
-   "date": "2026-12-02",
-   "publisher": "Simply Wall St.",
    "via": "Yahoo"
   }
  ],
@@ -252,12 +259,12 @@
  },
  "site": {
   "targetStatus": false,
-  "saleCy": -1.56,
-  "saleNy": 2.74,
-  "epsCy": 11.6,
-  "epsNy": 13.05,
-  "cyTrend": 0.85,
-  "nyTrend": 1.75,
+  "saleCy": -1.53,
+  "saleNy": 2.79,
+  "epsCy": 11.61,
+  "epsNy": 13.17,
+  "cyTrend": 0.02,
+  "nyTrend": 0.27,
   "newHigh52": false,
   "bbCenterBrk5d": false,
   "fs": {

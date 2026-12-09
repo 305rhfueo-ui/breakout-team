@@ -1,0 +1,332 @@
+{
+ "key": "Industrials|Consulting Services",
+ "sector": "Industrials",
+ "industry": "Consulting Services",
+ "industryKo": "컨설팅",
+ "frank": 9,
+ "frank25dChg": 4,
+ "finalWrs": 0.3114,
+ "count": 7,
+ "winRatePct": 100,
+ "members": [
+  {
+   "ticker": "HURN",
+   "rs1": 0.168747397409711,
+   "rs3": 0.24499180087557165,
+   "rs6": 0.8105761281351408,
+   "rnk1": 4.82,
+   "rnk3": 14.92,
+   "rnk6": 2.66,
+   "ret1d": 0.74,
+   "high52": 89.39,
+   "dollarVolM": 15.6,
+   "marketCap": "2.85B",
+   "name": "휴런 컨설팅 그룹"
+  },
+  {
+   "ticker": "CRAI",
+   "rs1": 0.2449946745881109,
+   "rs3": 0.5117650116718931,
+   "rs6": 0.7140369258161219,
+   "rnk1": 2.03,
+   "rnk3": 1.04,
+   "rnk6": 3.38,
+   "ret1d": 1.32,
+   "high52": 98.01,
+   "dollarVolM": 16.4,
+   "marketCap": "1.46B",
+   "name": "CRA 인터내셔널"
+  },
+  {
+   "ticker": "BAH",
+   "rs1": 0.31172696992447574,
+   "rs3": 0.47266803397027746,
+   "rs6": 0.6568965853837775,
+   "rnk1": 1.4,
+   "rnk3": 1.58,
+   "rnk6": 4.01,
+   "ret1d": 3.3,
+   "high52": 96.99,
+   "dollarVolM": 608.6,
+   "marketCap": "12.16B",
+   "name": "부즈 알렌 해밀턴 홀딩"
+  },
+  {
+   "ticker": "FCN",
+   "rs1": 0.13325883071501082,
+   "rs3": 0.4846377750465908,
+   "rs6": 0.5029891154729372,
+   "rnk1": 7.35,
+   "rnk3": 1.49,
+   "rnk6": 9.42,
+   "ret1d": -0.21,
+   "high52": 97.13,
+   "dollarVolM": 72.2,
+   "marketCap": "5.78B",
+   "name": "FTI 컨설팅"
+  },
+  {
+   "ticker": "VRSK",
+   "rs1": 0.0949463945566041,
+   "rs3": 0.21352374844847494,
+   "rs6": 0.3047672187484587,
+   "rnk1": 14.83,
+   "rnk3": 20.06,
+   "rnk6": 23.76,
+   "ret1d": 4.16,
+   "high52": 93.54,
+   "dollarVolM": 1049.1,
+   "marketCap": "25.98B",
+   "name": "베리스크 애널리틱스"
+  },
+  {
+   "ticker": "EFX",
+   "rs1": 0.017275128274141623,
+   "rs3": 0.14719727091960194,
+   "rs6": 0.28649679885544244,
+   "rnk1": 53.07,
+   "rnk3": 33.5,
+   "rnk6": 25.2,
+   "ret1d": 0.51,
+   "high52": 80.92,
+   "dollarVolM": 163.1,
+   "marketCap": "21.28B",
+   "name": "에퀴팩스"
+  },
+  {
+   "ticker": "ICFI",
+   "rs1": 0.04128079675552668,
+   "rs3": 0.01829157468582017,
+   "rs6": 0.2444657861668616,
+   "rnk1": 37.11,
+   "rnk3": 61.99,
+   "rnk6": 29.98,
+   "ret1d": -0.77,
+   "high52": 82.07,
+   "dollarVolM": 18.7,
+   "marketCap": "1.49B",
+   "name": "ICF 인터내셔널"
+  }
+ ],
+ "evidence": {
+  "HURN": {
+   "cnbc": [],
+   "reports": [],
+   "news": [
+    {
+     "title": "3 Reasons Why Growth Investors Shouldn't Overlook Huron Consulting (HURN)",
+     "url": "https://www.nasdaq.com/articles/3-reasons-why-growth-investors-shouldnt-overlook-huron-consulting-hurn",
+     "date": "2026-11-05",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Are Business Services Stocks Lagging  Huron Consulting Group (HURN) This Year?",
+     "url": "https://www.nasdaq.com/articles/are-business-services-stocks-lagging-huron-consulting-group-hurn-year",
+     "date": "2026-11-05",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Huron (HURN) Q3 2026 Earnings Call Transcript",
+     "url": "https://www.nasdaq.com/articles/huron-hurn-q3-2026-earnings-call-transcript",
+     "date": "2026-11-04",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "Huron Consulting (HURN) Q3 Earnings and Revenues Beat Estimates",
+     "url": "https://www.nasdaq.com/articles/huron-consulting-hurn-q3-earnings-and-revenues-beat-estimates",
+     "date": "2026-11-03",
+     "publisher": "Zacks"
+    }
+   ]
+  },
+  "CRAI": {
+   "cnbc": [],
+   "reports": [],
+   "news": [
+    {
+     "title": "CRAI Stock Surges 51% in 6 Months: Here's What Investors Should Know",
+     "url": "https://www.nasdaq.com/articles/crai-stock-surges-51-6-months-heres-what-investors-should-know",
+     "date": "2026-11-24",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Reminder - CRA International (CRAI) Goes Ex-Dividend Soon",
+     "url": "https://www.nasdaq.com/articles/reminder-cra-international-crai-goes-ex-dividend-soon",
+     "date": "2026-11-23",
+     "publisher": "BNK Invest"
+    }
+   ]
+  },
+  "BAH": {
+   "cnbc": [
+    {
+     "title": "Booz Allen CEO Horacio Rozanski: AI and quantum raise cyber risk",
+     "url": "https://www.cnbc.com/video/2026/12/04/booz-allen-ceo-horacio-rozanski-ai-and-quantum-raise-cyber-risk.html",
+     "date": "2026-12-04",
+     "publisher": "CNBC",
+     "kind": "video"
+    }
+   ],
+   "reports": [],
+   "news": [
+    {
+     "title": "Booz Allen (BAH) Surges 4.5%: Is This an Indication of Further Gains?",
+     "url": "https://www.nasdaq.com/articles/booz-allen-bah-surges-45-indication-further-gains",
+     "date": "2026-12-07",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Strength Seen in Booz Allen (BAH): Can Its 11.3% Jump Turn into More Strength?",
+     "url": "https://www.nasdaq.com/articles/strength-seen-booz-allen-bah-can-its-113-jump-turn-more-strength",
+     "date": "2026-12-04",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Booz Allen Hamilton (BAH) Stock Declines While Market Improves: Some Information for Investors",
+     "url": "https://www.nasdaq.com/articles/booz-allen-hamilton-bah-stock-declines-while-market-improves-some-information-investors",
+     "date": "2026-11-30",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Booz Allen Hamilton (BAH) Just Flashed Golden Cross Signal: Do You Buy?",
+     "url": "https://www.nasdaq.com/articles/booz-allen-hamilton-bah-just-flashed-golden-cross-signal-do-you-buy",
+     "date": "2026-11-26",
+     "publisher": "Zacks"
+    }
+   ]
+  },
+  "FCN": {
+   "cnbc": [],
+   "reports": [],
+   "news": [
+    {
+     "title": "Is FTI Consulting (FCN) Outperforming Other Business Services Stocks This Year?",
+     "url": "https://www.nasdaq.com/articles/fti-consulting-fcn-outperforming-other-business-services-stocks-year",
+     "date": "2026-12-04",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "FCN's Global Presence Across 84 Cities: A Growth Catalyst?",
+     "url": "https://www.nasdaq.com/articles/fcns-global-presence-across-84-cities-growth-catalyst",
+     "date": "2026-11-23",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Is FTI Consulting (FCN) Stock Undervalued Right Now?",
+     "url": "https://www.nasdaq.com/articles/fti-consulting-fcn-stock-undervalued-right-now",
+     "date": "2026-11-04",
+     "publisher": "Zacks"
+    }
+   ]
+  },
+  "VRSK": {
+   "cnbc": [
+    {
+     "title": "AI fears have hit this data stock. Investor Sarat Sethi sees a buying opportunity",
+     "url": "https://www.cnbc.com/2026/09/11/sarat-sethi-buying-verisk-analytics.html",
+     "date": "2026-09-11",
+     "publisher": "CNBC",
+     "kind": "article"
+    },
+    {
+     "title": "Why this insurance analytics stock could be more 'bulletproof' than investors realize",
+     "url": "https://www.cnbc.com/video/2026/09/11/why-this-insurance-analytics-stock-could-be-more-bulletproof-than-investors-realize.html",
+     "date": "2026-09-11",
+     "publisher": "CNBC",
+     "kind": "video"
+    }
+   ],
+   "reports": [],
+   "news": [
+    {
+     "title": "What Verisk Analytics (VRSK) Said on Its Q3 Earnings Call",
+     "url": "https://www.nasdaq.com/articles/what-verisk-analytics-vrsk-said-its-q3-earnings-call",
+     "date": "2026-11-07",
+     "publisher": "MarketBeat"
+    },
+    {
+     "title": "Verisk (VRSK) Q3 2026 Earnings Call Transcript",
+     "url": "https://www.nasdaq.com/articles/verisk-vrsk-q3-2026-earnings-call-transcript",
+     "date": "2026-11-05",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "Verisk Analytics (VRSK) Surpasses Q3 Earnings and Revenue Estimates",
+     "url": "https://www.nasdaq.com/articles/verisk-analytics-vrsk-surpasses-q3-earnings-and-revenue-estimates",
+     "date": "2026-11-05",
+     "publisher": "Zacks"
+    }
+   ]
+  },
+  "EFX": {
+   "cnbc": [
+    {
+     "title": "Stocks making the biggest moves midday: Hasbro, Northrop Grumman, Equifax, GM",
+     "url": "https://www.cnbc.com/2026/10/20/stocks-making-the-biggest-moves-midday-has-noc-efx-gm.html",
+     "date": "2026-10-20",
+     "publisher": "CNBC",
+     "kind": "article"
+    }
+   ],
+   "reports": [],
+   "news": [
+    {
+     "title": "HCKT or EFX: Which Is the Better Value Stock Right Now?",
+     "url": "https://www.nasdaq.com/articles/hckt-or-efx-which-better-value-stock-right-now",
+     "date": "2026-12-03",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Here's Why Investors Should Hold EFX Stock in Their Portfolios Now",
+     "url": "https://www.nasdaq.com/articles/heres-why-investors-should-hold-efx-stock-their-portfolios-now-0",
+     "date": "2026-11-25",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "May 2027 Options Now Available For Equifax (EFX)",
+     "url": "https://www.nasdaq.com/articles/may-2027-options-now-available-equifax-efx",
+     "date": "2026-11-23",
+     "publisher": "BNK Invest"
+    }
+   ]
+  },
+  "ICFI": {
+   "cnbc": [],
+   "reports": [],
+   "news": [
+    {
+     "title": "ICFI Stock Rises 21% in 6 Months: Here's What Investors Need to Know",
+     "url": "https://www.nasdaq.com/articles/icfi-stock-rises-21-6-months-heres-what-investors-need-know",
+     "date": "2026-11-26",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "ICF (ICFI) Q3 2026 Earnings Call Transcript",
+     "url": "https://www.nasdaq.com/articles/icf-icfi-q3-2026-earnings-call-transcript",
+     "date": "2026-11-06",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "ICFI Q3 Earnings Beat Estimates on Margin Gains, Revenues Miss",
+     "url": "https://www.nasdaq.com/articles/icfi-q3-earnings-beat-estimates-margin-gains-revenues-miss",
+     "date": "2026-11-06",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "ICF (ICFI) Q3 Earnings: How Key Metrics Compare to Wall Street Estimates",
+     "url": "https://www.nasdaq.com/articles/icf-icfi-q3-earnings-how-key-metrics-compare-wall-street-estimates",
+     "date": "2026-11-06",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "ICF International (ICFI) Q3 Earnings Beat Estimates",
+     "url": "https://www.nasdaq.com/articles/icf-international-icfi-q3-earnings-beat-estimates",
+     "date": "2026-11-05",
+     "publisher": "Zacks"
+    }
+   ]
+  }
+ },
+ "industryReports": [],
+ "note": "members 는 이 업종 전 종목(6개월 RS 상위 순, rnk = 전체 종목 중 상위 몇 %). evidence 는 그중 상위 12종목의 기사·리포트. 리포트 url 은 연합인포맥스 PDF."
+}

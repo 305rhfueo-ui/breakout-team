@@ -1,0 +1,337 @@
+{
+ "ticker": "SPCX",
+ "sector": "Industrials",
+ "industry": "Aerospace & Defense",
+ "nameKo": "스페이스X",
+ "site": {
+  "targetStatus": true,
+  "saleCy": null,
+  "saleNy": 270.44,
+  "epsCy": -103.87,
+  "epsNy": 1228.94,
+  "est": {
+   "cyCur": 0.32669,
+   "cy30": 0.23253,
+   "nyCur": 4.34151,
+   "ny30": 4.04274
+  },
+  "newHigh52": false,
+  "bbCenterBrk5d": false,
+  "fs": {
+   "sale": [
+    92.13,
+    null,
+    null
+   ],
+   "ni": [
+    "적자확대",
+    null,
+    null
+   ],
+   "opm": [
+    -1.83,
+    -41.39,
+    null
+   ],
+   "updated": "2026-09-20 06:44:24"
+  },
+  "qualifiedBy": [],
+  "top2Since": {
+   "m1": null,
+   "m3": null,
+   "m6": null
+  },
+  "top2Streak": {
+   "m1": 0,
+   "m3": 0,
+   "m6": 0
+  }
+ },
+ "detail": {
+  "fetchedAt": "2026-12-09",
+  "nameKo": "스페이스X",
+  "nameEn": "SPACE EXPLORATION TECHNOLOGIES CORP",
+  "financials": {
+   "profitLabel": "영업이익",
+   "marginLabel": "영업이익률",
+   "unit": "USD",
+   "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001181412&type=10-Q",
+   "quarters": [
+    {
+     "periodEnd": "2026-09-30",
+     "derived": false,
+     "revenue": 14575000000,
+     "profit": 2791000000,
+     "netIncome": 4404000000,
+     "margin": 19.1,
+     "yoy": {
+      "revenue": 161.4,
+      "profit": 1122.3,
+      "netIncome": 517.8,
+      "priorEnd": "2025-09-30"
+     }
+    },
+    {
+     "periodEnd": "2026-06-30",
+     "derived": false,
+     "revenue": 7814000000,
+     "profit": -143000000,
+     "netIncome": -541000000,
+     "margin": -1.8,
+     "yoy": {
+      "revenue": 91.9,
+      "profit": 85.3,
+      "netIncome": 46.3,
+      "priorEnd": "2025-06-30"
+     }
+    },
+    {
+     "periodEnd": "2025-09-30",
+     "derived": false,
+     "revenue": 5576000000,
+     "profit": -273000000,
+     "netIncome": -1054000000,
+     "margin": -4.9,
+     "yoy": {
+      "revenue": null,
+      "profit": null,
+      "netIncome": null,
+      "priorEnd": null
+     }
+    },
+    {
+     "periodEnd": "2025-06-30",
+     "derived": false,
+     "revenue": 4071000000,
+     "profit": -970000000,
+     "netIncome": -1008000000,
+     "margin": -23.8,
+     "yoy": {
+      "revenue": null,
+      "profit": null,
+      "netIncome": null,
+      "priorEnd": null
+     }
+    }
+   ]
+  },
+  "news": {
+   "items": [
+    {
+     "title": "SpaceX Makes History, Raising $85.7 Billion through Nasdaq Listing",
+     "url": "https://www.nasdaq.com/newsroom/spacex-makes-history-raising-85-billion-through-nasdaq-listing",
+     "date": "2026-06-16",
+     "publisher": "Nasdaq Newsroom"
+    },
+    {
+     "title": "SpaceX (SPCX): Rocket Company Launches Historic IPO",
+     "url": "https://www.nasdaq.com/newsroom/spacex-ipo-rocket-company-launches-historic-ipo",
+     "date": "2026-06-12",
+     "publisher": "Nasdaq Newsroom"
+    }
+   ]
+  },
+  "filings": [
+   {
+    "form": "8-K",
+    "filingDate": "2026-12-07",
+    "itemsKo": [
+     "기타 중요사건"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026077534/spcx-20261207.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-12-04",
+    "itemsKo": [
+     "2.03"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026077444/spcx-20261201.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-11-06",
+    "itemsKo": [
+     "임원 변동"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026071689/spcx-20261104.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-10-26",
+    "itemsKo": [
+     "기타 중요사건"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1181412/000110465926118614/tm2628247d1_8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-10-20",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066482/spcx-20261020.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-08-14",
+    "itemsKo": [
+     "2.01",
+     "3.02",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026056945/spcx-20260814.htm"
+   }
+  ],
+  "krReports": {
+   "total": 26,
+   "reports": [
+    {
+     "date": "2026-12-08",
+     "broker": "신한투자증권",
+     "analyst": "이주은",
+     "title": "[스페이스X (NAS:SPCX)] 513억달러 규모 GPU 금융 리스 계약",
+     "summary": "- 금융 리스를 통해 AI DC CapEx 투자 부담 축소- GPU 인프라 확충을 위한 Apollo 금융 리스 계약- 지상과 함께 우주 AI 컴퓨팅 용량 확대",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmxxliqexilxlegcgxegcm.pdf",
+     "pages": "6"
+    },
+    {
+     "date": "2026-12-03",
+     "broker": "대신증권",
+     "analyst": "김회재",
+     "title": "[스페이스X (NAS:SPCX)] 지상과 우주, AI 컴퓨팅의 동시 확장",
+     "summary": "- FCC가 스타마인드 최대 100만 기 위성 조건부 승인, 엔비디아와 우주용 카이버 갤럭시 공개로 2027년 첫 발사 목표- 1GW 우주 데이터센터 운송비는 kg당 200달러 하락 시 약 27억 달러로 감소, 2030년 전후 산업화 가능성 확대 전망- 스타베이스 8~10GW 발전설비 등 지상 AI 인프라 파이프라인 17~19GW 추정, 학습은 지상·추론은 우주 구조",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmxgzcliqzikkggcgxegcm.pdf",
+     "pages": "15"
+    },
+    {
+     "date": "2026-11-23",
+     "broker": "한화증권",
+     "analyst": "신승윤",
+     "title": "[스페이스X (NAS:SPCX)] 이제는 AI 인프라",
+     "summary": "- 매출액 145.8억 달러(YoY +161.4%, 컨센서스 128.8억 달러), 조정 EPS 0.35달러(흑자전환, 컨센서스 0.15달러)- 사업부별 매출액: Super Intelligence 75.6억 달러(YoY +829.9%), Connectivity 52.5억 달러(YoY  +69.5%), Space 17.7억 달러(YoY +6.1%)- 2026년 말 컴퓨팅 용량 2.5~3GW, 4Q26 CAPEX 375억 달러, 1Q27 매출 350억 달러 전망",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmzimgxgkqixzzgcgxegcm.pdf",
+     "pages": "1"
+    },
+    {
+     "date": "2026-11-16",
+     "broker": "대신증권",
+     "analyst": "김회재",
+     "title": "[스페이스X (NAS:SPCX)] 스타십 2단 첫 회수 성공, 우주 데이터센터 경제성에 진전",
+     "summary": "- 스타십 15차 발사, 14회 지구 공전 후 2단 우주선 첫 회수 성공- 완전 재사용 통해 장기적으로 발사비용 kg당 200달러 이하 목표- 해당 비용 달성 시 우주 데이터센터 전력 경제성 확보 가능성 제시",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmkqlzcxzxclzegcgxegcm.pdf",
+     "pages": "11"
+    },
+    {
+     "date": "2026-11-12",
+     "broker": "신한투자증권",
+     "analyst": "이주은",
+     "title": "[스페이스X (NAS:SPCX)] AI와 Connectivity 고성장 속 스타십 상용화",
+     "summary": "- 스페이스X는 일론 머스크가 설립하여 6월 나스닥에 상장된 우주기업이자 AI 기업- SPACE(12%): 재사용 발사체 팰컨9과 팰컨 헤비, 드래곤 발사 및 임무 서비스. 상업과 정부 고객을 대상으로 우주 임무 수행. 100톤급 완전 재사용 발사체 스타십 상용화 준비 중- Connectivity(47%): 11,000기의 저궤도 위성으로 1,300만명 위성 인터넷 가입자 수 확보. 미국 내 주파수 라이선스 인수를 통해 D2D, 지상 이동통신사 사업 확장 추진",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmkkxigxlikzxzgcgxegcm.pdf",
+     "pages": "1"
+    },
+    {
+     "date": "2026-10-26",
+     "broker": "대신증권",
+     "analyst": "조재운",
+     "title": "[스페이스X (NAS:SPCX)] [Issue & News] 아폴로와 약 400억 달러 규모 GPU 일괄 리스 - 2027년 상반기부터 리스료 내 원금 상환 시작",
+     "summary": "- 스페이스엑스, 아폴로와 400억 달러 AI칩 리스금융 체결- GPU 리스는 2027년 상반기 도착분부터 원금 상환 시작- 캐펙스 부담 속 새 레버리지, 다음 실적서 집행 확인 필요",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmiczmqqqiclxxgcgxegcm.pdf",
+     "pages": "4"
+    },
+    {
+     "date": "2026-10-22",
+     "broker": "한화증권",
+     "analyst": "박제인",
+     "title": "[스페이스X (NAS:SPCX)] 흑자 궤도 진입, 더 높아진 CAPEX 부담",
+     "summary": "- 스페이스X의 FY 3Q26 매출액은 146억 달러(YoY +161%)로 예상치 를 13.2% 상회했고, 조정 EPS는 0.35 달러(vs. 컨센서스 0.15 달러)를 기록해 흑자 전환했다- 스페이스X는 FY 1Q27 매출액 가이던스를 중간값 기준 350억 달러 (YoY +646%, vs. 컨센서스 219억 달러)로 제시했다. 4Q26 CAPEX는 인프라 구축 가속화로 375억 달러(4Q25 69억 달러)에 달할 것이라고 전망했다- 연말까지 컴퓨팅 용량을 2.5~3GW로 확충할 것이라고 언급했다. 2027 년 말까지 최소 10GW의 용량 증대를 확신하고 있으며, 조건이 충족 되는 경우 최대 20GW(총 23GW 수준)까지 가동하는 것을 목표로 제 시했다",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmgxgkgxgcgkkggcgxegcm.pdf",
+     "pages": "8"
+    },
+    {
+     "date": "2026-10-21",
+     "broker": "키움증권",
+     "analyst": "박기현",
+     "title": "[스페이스X (NAS:SPCX)] AI가 만든 첫 흑자, 관건은 투자 회수 속도",
+     "summary": "- AI 사업부의 폭발적 성장에 힘입어 상장 후 첫 영업흑자, 가이던스 서프라이즈 달성- 통신 부문의 수익성을 바탕으로 2027년까지 AI 인프라 13GW 달성 목표- 다만 자금 조달 부담과 시장 기대치와의 격차는 증명해야 할 과제",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmgxggcxzqxmiqgcgxegcm.pdf",
+     "pages": "10"
+    }
+   ]
+  }
+ },
+ "cnbc": [
+  {
+   "title": "First foreign astronaut mission expands China's space diplomacy",
+   "url": "https://www.cnbc.com/2026/12/08/china-us-space-diplomacy-moon.html",
+   "date": "2026-12-08",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Kalshi traders hold ‘worthless’ Tesla-SpaceX merger tickets after deal fails",
+   "url": "https://www.cnbc.com/2026/12/07/tesla-spacex-merger-talks-kalshi-odds.html",
+   "date": "2026-12-07",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Tesla stock sinks after SpaceX merger talks end. What investors can expect next",
+   "url": "https://www.cnbc.com/2026/12/07/tesla-stock-spacex-merger-talks-end.html",
+   "date": "2026-12-07",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "What's next after SpaceX and Tesla terminate merger talks",
+   "url": "https://www.cnbc.com/video/2026/12/08/spacex-tesla-terminate-merger-talks.html",
+   "date": "2026-12-08",
+   "publisher": "CNBC",
+   "kind": "video"
+  },
+  {
+   "title": "There's not an obvious industrial rationale behind the Tesla-SpaceX merger: Oxcap's Stuart Pearson",
+   "url": "https://www.cnbc.com/video/2026/12/08/theres-not-an-obvious-industrial-rationale-behind-the-tesla-spacex-merger-oxcaps-stuart-pearson.html",
+   "date": "2026-12-08",
+   "publisher": "CNBC",
+   "kind": "video"
+  },
+  {
+   "title": "I still put 90% odds on a Tesla-SpaceX deal getting done sometime next year, says Doug Clinton",
+   "url": "https://www.cnbc.com/video/2026/12/08/still-put-90-percent-odds-that-we-get-tesla-spacex-deal-done-sometime-next-year-says-doug-clinton.html",
+   "date": "2026-12-08",
+   "publisher": "CNBC",
+   "kind": "video"
+  }
+ ],
+ "kis": {
+  "ticker": "SPCX",
+  "fetchedAt": "2026-12-09",
+  "source": "한국투자증권 Open API",
+  "per": 369.16,
+  "pbr": 10.32,
+  "eps": 0.36,
+  "bps": 13.02,
+  "shares": 8246541000,
+  "marketCapM": 1107510,
+  "high52": 225.64,
+  "high52Date": "2026-06-16",
+  "low52": 104.83,
+  "low52Date": "2026-08-03",
+  "last": 134.3,
+  "prevClose": 128.2,
+  "nameKo": "스페이스X",
+  "nameEn": "SPACE EXPLORATION TECHNOLOGIES CORP",
+  "listedOn": "2026-06-12",
+  "exchange": "나스닥",
+  "listedShares": 8246541000
+ }
+}

@@ -1,0 +1,235 @@
+{
+ "ticker": "FRHC",
+ "news": [
+  {
+   "title": "Freedom Holding Enters Oversold Territory (FRHC)",
+   "url": "https://www.nasdaq.com/articles/freedom-holding-enters-oversold-territory-frhc",
+   "date": "2026-11-17",
+   "publisher": "BNK Invest"
+  },
+  {
+   "title": "Monday 3/2 Insider Buying Report: FOUR, FRHC",
+   "url": "https://www.nasdaq.com/articles/monday-3-2-insider-buying-report-four-frhc",
+   "date": "2026-03-02",
+   "publisher": "BNK Invest"
+  },
+  {
+   "title": "RSI Alert: Freedom Holding (FRHC) Now Oversold",
+   "url": "https://www.nasdaq.com/articles/rsi-alert-freedom-holding-frhc-now-oversold",
+   "date": "2025-11-04",
+   "publisher": "BNK Invest"
+  },
+  {
+   "title": "FRHC Crosses Below Key Moving Average Level",
+   "url": "https://www.nasdaq.com/articles/frhc-crosses-below-key-moving-average-level",
+   "date": "2025-10-22",
+   "publisher": "BNK Invest"
+  },
+  {
+   "title": "Monday 6/23 Insider Buying Report: REYN, FRHC",
+   "url": "https://www.nasdaq.com/articles/monday-6-23-insider-buying-report-reyn-frhc",
+   "date": "2025-06-23",
+   "publisher": "BNK Invest"
+  },
+  {
+   "title": "Insider Purchase: President of $FRHC Buys 600 Shares",
+   "url": "https://www.nasdaq.com/articles/insider-purchase-president-frhc-buys-600-shares",
+   "date": "2025-06-20",
+   "publisher": "Quiver Quantitative"
+  },
+  {
+   "title": "Freedom Holding Remains Committed to Continued Nasdaq Listing",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/freedom-holding-remains-committed-continued-222836118.html",
+   "date": "2026-12-08",
+   "publisher": "MT Newswires",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Freedom Holding Corp. CEO Timur Turlov Reaffirms Commitment to Nasdaq Listing",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/freedom-holding-corp-ceo-timur-213700328.html",
+   "date": "2026-12-08",
+   "publisher": "GlobeNewswire",
+   "via": "Yahoo"
+  },
+  {
+   "title": "The Chess Kingpin Accused of Masterminding a $4 Billion Fraud",
+   "url": "https://finance.yahoo.com/m/520fb974-9e5d-3a8f-92ea-731bbf7945f2/the-chess-kingpin-accused-of.html",
+   "date": "2026-12-08",
+   "publisher": "The Wall Street Journal",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Market Chatter: Freedom Holding Orders Over $400 Million in Nvidia Chips for Kazakhstan AI Hub",
+   "url": "https://finance.yahoo.com/technology/ai/articles/market-chatter-freedom-holding-orders-134627138.html",
+   "date": "2026-12-08",
+   "publisher": "MT Newswires",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Kazakhstan's Freedom Holding says chip deal with Nvidia on track",
+   "url": "https://finance.yahoo.com/technology/ai/articles/kazakhstans-freedom-holding-says-chip-115849826.html",
+   "date": "2026-12-08",
+   "publisher": "Reuters",
+   "via": "Yahoo"
+  },
+  {
+   "title": "This billionaire became president of world chess 10 weeks ago. The SEC just charged him with a $4 billion stock fraud",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/billionaire-became-president-world-chess-215527101.html",
+   "date": "2026-12-07",
+   "publisher": "Fortune",
+   "via": "Yahoo"
+  },
+  {
+   "title": "FRHC Stock Alert: What to Know About the Fraud Charges Sending Freedom Holding Shares Plunging",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/frhc-stock-alert-know-fraud-184219870.html",
+   "date": "2026-12-07",
+   "publisher": "Barchart",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Freedom Holding Insider Sold Shares Worth $2,162,500, According to a Recent SEC Filing",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/freedom-holding-insider-sold-shares-135706720.html",
+   "date": "2026-12-07",
+   "publisher": "MT Newswires",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Market Chatter: Freedom Holding CEO Sees Chance of Reaching Agreement With SEC on Fraud Case",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/market-chatter-freedom-holding-ceo-095451407.html",
+   "date": "2026-12-07",
+   "publisher": "MT Newswires",
+   "via": "Yahoo"
+  }
+ ],
+ "filings": [
+  {
+   "form": "8-K",
+   "filingDate": "2026-10-29",
+   "reportDate": "2026-10-23",
+   "items": [
+    "1.01",
+    "2.03",
+    "3.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "중요 계약 체결",
+    "2.03",
+    "3.02",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/924805/000092480526000055/frhc-20261029.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-09-17",
+   "reportDate": "2026-09-17",
+   "items": [
+    "5.07"
+   ],
+   "itemsKo": [
+    "주주총회 표결"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/924805/000092480526000051/frhc-20260917.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-07-10",
+   "reportDate": "2026-07-10",
+   "items": [
+    "5.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "임원 변동",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/924805/000092480526000028/frhc-20260710.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-07-10",
+   "reportDate": "2026-07-10",
+   "items": [
+    "3.02",
+    "7.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "3.02",
+    "Reg FD 공시",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/924805/000092480526000026/frhc-20260710.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-06-29",
+   "reportDate": "2026-06-29",
+   "items": [
+    "5.02"
+   ],
+   "itemsKo": [
+    "임원 변동"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/924805/000092480526000020/frhc-20260629.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-06-12",
+   "reportDate": "2026-06-12",
+   "items": [
+    "7.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "Reg FD 공시",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/924805/000092480526000015/frhc-20260612.htm",
+   "description": "8-K"
+  }
+ ],
+ "financials": null,
+ "krReports": null,
+ "site": {
+  "targetStatus": false,
+  "saleCy": null,
+  "saleNy": null,
+  "epsCy": null,
+  "epsNy": null,
+  "cyTrend": null,
+  "nyTrend": null,
+  "newHigh52": false,
+  "bbCenterBrk5d": true,
+  "fs": {
+   "sale": [
+    39.8,
+    71.75,
+    -5.41
+   ],
+   "ni": [
+    -15.25,
+    "흑자전환",
+    -2.61
+   ],
+   "opm": [
+    5.57,
+    4.69,
+    14.94
+   ],
+   "updated": "2026-09-08 06:12:40"
+  }
+ }
+}

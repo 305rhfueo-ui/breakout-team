@@ -1,0 +1,141 @@
+{
+ "ticker": "CHKP",
+ "sector": "Technology",
+ "industry": "Software - Infrastructure",
+ "nameKo": "체크 포인트 소프트웨어 테크놀로지스",
+ "site": {
+  "targetStatus": false,
+  "saleCy": 1.36,
+  "saleNy": 5.26,
+  "epsCy": -13.35,
+  "epsNy": 7.17,
+  "est": {
+   "cyCur": 10.30245,
+   "cy30": 10.30116,
+   "nyCur": 11.04066,
+   "ny30": 11.28857
+  },
+  "newHigh52": false,
+  "bbCenterBrk5d": false,
+  "fs": {
+   "sale": [
+    1.26,
+    4.8,
+    5.85
+   ],
+   "ni": [
+    -4.44,
+    0.37,
+    18.25
+   ],
+   "opm": [
+    27.48,
+    27.69,
+    31.27
+   ],
+   "updated": "2026-09-08 07:13:06"
+  },
+  "qualifiedBy": [],
+  "top2Since": {
+   "m1": "2026-12-08",
+   "m3": null,
+   "m6": null
+  },
+  "top2Streak": {
+   "m1": 1,
+   "m3": 0,
+   "m6": 0
+  }
+ },
+ "detail": {
+  "fetchedAt": "2026-12-09",
+  "nameKo": "체크 포인트 소프트웨어 테크놀로지스",
+  "nameEn": "CHECK POINT SOFTWARE TECHNOLOGIES",
+  "financials": {
+   "profitLabel": "영업이익",
+   "marginLabel": "영업이익률",
+   "unit": "USD",
+   "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001015922&type=10-Q",
+   "quarters": [
+    {
+     "periodEnd": "2025-12-31",
+     "derived": true,
+     "revenue": 744900000,
+     "profit": 232900000,
+     "netIncome": 304500000,
+     "margin": 31.3,
+     "yoy": {
+      "revenue": 5.9,
+      "profit": -8.4,
+      "netIncome": 18.3,
+      "priorEnd": "2024-12-31"
+     }
+    },
+    {
+     "periodEnd": "2024-12-31",
+     "derived": true,
+     "revenue": 703700000,
+     "profit": 254300000,
+     "netIncome": 257500000,
+     "margin": 36.1,
+     "yoy": {
+      "revenue": null,
+      "profit": null,
+      "netIncome": null,
+      "priorEnd": null
+     }
+    }
+   ]
+  },
+  "news": {
+   "items": [
+    {
+     "title": "Why Is Check Point (CHKP) Up 16.1% Since Last Earnings Report?",
+     "url": "https://www.nasdaq.com/articles/why-check-point-chkp-161-last-earnings-report",
+     "date": "2026-12-02",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Check Point Software Technologies Sees Product Revenue Returning to Growth in Q2 2027",
+     "url": "https://www.nasdaq.com/articles/check-point-software-technologies-sees-product-revenue-returning-growth-q2-2027",
+     "date": "2026-11-23",
+     "publisher": "MarketBeat"
+    },
+    {
+     "title": "Implied Volatility Surging for Check Point Software Technologies Stock Options",
+     "url": "https://www.nasdaq.com/articles/implied-volatility-surging-check-point-software-technologies-stock-options",
+     "date": "2026-11-09",
+     "publisher": "Zacks"
+    }
+   ]
+  },
+  "filings": [],
+  "krReports": {
+   "total": 0,
+   "reports": []
+  }
+ },
+ "cnbc": [],
+ "kis": {
+  "ticker": "CHKP",
+  "fetchedAt": "2026-12-09",
+  "source": "한국투자증권 Open API",
+  "per": 21.85,
+  "pbr": 7.02,
+  "eps": 8.3,
+  "bps": 25.84,
+  "shares": 102101000,
+  "marketCapM": 18531,
+  "high52": 199.9,
+  "high52Date": "2025-12-12",
+  "low52": 112.23,
+  "low52Date": "2026-04-30",
+  "last": 181.5,
+  "prevClose": 177.84,
+  "nameKo": "체크 포인트 소프트웨어 테크놀로지스",
+  "nameEn": "CHECK POINT SOFTWARE TECHNOLOGIES",
+  "listedOn": null,
+  "exchange": "나스닥",
+  "listedShares": 102101000
+ }
+}
