@@ -1,597 +1,662 @@
 window.MOVERS_DATA = {
-  "updated": "2026-12-08T15:33:33.229Z",
-  "basis": "12/08 10:30 ET 기준",
+  "updated": "2026-12-09T15:33:48.031Z",
+  "basis": "12/09 10:30 ET 기준",
   "exact": true,
-  "amtMinK": 10000,
+  "amtMinK": 30000,
   "themes": [
     {
-      "name": "포스트퀀텀 암호·사이버보안 랠리",
-      "why": "월가가 포스트퀀텀 암호 전환과 지스케일러 통합을 이유로 크라우드스트라이크 목표가를 올렸고, 클라우드플레어 목표가 상향 기사도 같은 흐름을 언급했다. NSA의 새 암호 표준 촉구도 루브릭 등 보안주 관심을 높였다.",
+      "name": "암호화폐 반등",
+      "why": "양자 보안 공포로 급락했던 비트코인 관련 종목이 함께 올랐으나 직접 원인을 밝힌 기사는 제한적이다.",
       "members": [
         {
-          "ticker": "CRWD",
-          "n": 4
-        },
-        {
-          "ticker": "ZS",
+          "ticker": "MSTR",
           "n": 1
         },
         {
-          "ticker": "RBRK",
-          "n": 0
+          "ticker": "COIN",
+          "n": 2
         }
       ]
     }
   ],
   "groups": [
     {
-      "industry": "Software - Infrastructure",
-      "ko": "인프라 소프트웨어",
+      "industry": "Biotechnology",
+      "ko": "바이오테크",
       "tickers": [
-        "CRWD",
-        "OKTA",
-        "FTNT",
-        "ZS",
-        "RBRK"
-      ]
-    },
-    {
-      "industry": "Software - Application",
-      "ko": "응용 소프트웨어",
-      "tickers": [
-        "SNOW",
-        "DDOG",
-        "ZM"
+        "DNTH",
+        "MDGL"
       ]
     }
   ],
   "items": [
     {
-      "ticker": "CRWD",
-      "nameKo": "크라우드스트라이크 홀딩스",
-      "nameEn": "CROWDSTRIKE HOLDINGS INC",
-      "ratePct": 6.22,
-      "price": 260.75,
-      "amountUsd": 708242110,
-      "industry": "Software - Infrastructure",
-      "industryKo": "인프라 소프트웨어",
+      "ticker": "MU",
+      "nameKo": "마이크론 테크놀로지",
+      "nameEn": "MICRON TECHNOLOGY INC",
+      "ratePct": 9.57,
+      "price": 728.78,
+      "amountUsd": 8170167470,
+      "industry": "Semiconductors",
+      "industryKo": "반도체",
       "story": {
-        "headline": "AWS와 수십억 달러 AI 보안 협력, 목표가 상향 이어져",
-        "detail": "크라우드스트라이크가 아마존웹서비스(AWS)와 AI 보안에 초점을 맞춘 수십억 달러 규모 협력을 확대했다. 최근 7일 주가 수익률은 13.63%, 30일은 23.24%였고 1년 총주주수익률은 107.54%다. 포스트퀀텀 암호(양자컴퓨터에도 안전한 암호) 전환과 지스케일러 통합을 이유로 월가가 목표가를 올렸다는 기사도 나왔다. 다만 이미 크게 오른 종목이라 CNBC 투자 프로그램이 추가로 차익 실현에 나섰다는 보도가 있어 단기 부담 요인이다.",
-        "quote": "CrowdStrike Holdings (CRWD) just deepened its relationship with Amazon Web Services through a multibillion-dollar collaboration focused on AI security, tying together cloud spending, Falcon platform investment, and joint go-to-market efforts.",
-        "quoteFrom": 2,
+        "headline": "AI 수요 속 메모리 공급과잉 우려가 제한적이라는 분석과 자사주 매입 기대",
+        "detail": "마이크론은 하루 전 8.53% 급락(종가 $665.05)한 뒤 반등했다. CEO가 2027년 물량의 75%가 이미 판매됐다고 밝혔지만 주가는 고점 대비 45% 낮은 상태다. 제목상 RBC는 메모리 공급과잉 위험이 제한적이라고 봤지만 목표주가는 33% 낮췄다. 자사주 매입 창구가 열렸다는 기사도 있다. 다만 상승을 직접 설명한 기사는 없고 낙폭 이후 반등 성격일 수 있으며, 강세·약세 논쟁이 큰 종목이다.",
+        "quote": "Micron's CEO said on Nov. 18 that 75% of the company's 2027 is sold out, yet the stock sits 45% below its high.",
+        "quoteFrom": 4,
         "others": [],
         "refs": [
-          2,
           4,
-          0
-        ]
-      },
-      "news": [
-        {
-          "title": "We're taking more profits in one of the market's biggest winners this year",
-          "url": "https://www.cnbc.com/investingclub/2026/12/08/were-taking-more-profits-in-one-of-the-markets-biggest-winners-this-year-.html",
-          "date": "2026-12-08",
-          "publisher": "CNBC"
-        },
-        {
-          "title": "Are You Looking for a Top Momentum Pick? Why CrowdStrike Holdings (CRWD) is a Great Choice",
-          "url": "https://www.nasdaq.com/articles/are-you-looking-top-momentum-pick-why-crowdstrike-holdings-crwd-great-choice",
-          "date": "2026-12-07",
-          "publisher": "Zacks"
-        },
-        {
-          "title": "CrowdStrike Holdings (CRWD), What Is Drawing Fresh Attention Now?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/crowdstrike-holdings-crwd-drawing-fresh-211006185.html",
-          "date": "2026-12-07",
-          "publisher": "Simply Wall St."
-        },
-        {
-          "title": "Wall Street Spots New Winners in the AI Stock Boom",
-          "url": "https://finance.yahoo.com/technology/ai/articles/wall-street-spots-winners-ai-184442406.html",
-          "date": "2026-12-07",
-          "publisher": "GuruFocus.com"
-        },
-        {
-          "title": "CRWD Stock Gets Price Target Hikes As Wall Street Turns Bullish On Shift To Post-Quantum Encryption, Zscaler Integration",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/crwd-stock-gets-price-target-172534523.html",
-          "date": "2026-12-07",
-          "publisher": "Stocktwits"
-        },
-        {
-          "title": "CrowdStrike Holdings (CRWD) Positioned to Secure Expanding Enterprise AI Agent Ecosystem",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/crowdstrike-holdings-crwd-positioned-secure-163301135.html",
-          "date": "2026-12-07",
-          "publisher": "Insider Monkey"
-        },
-        {
-          "title": "We're booking big profits in our other cybersecurity stock",
-          "url": "https://www.cnbc.com/investingclub/2026/12/07/were-booking-big-profits-in-our-other-cybersecurity-stock.html",
-          "date": "2026-12-07",
-          "publisher": "CNBC"
-        },
-        {
-          "title": "Cybersecurity stocks surge, Nvidia sinks, and Salesforce fails to impress",
-          "url": "https://www.cnbc.com/investingclub/2026/12/05/cybersecurity-stocks-surge-nvidia-sinks-and-salesforce-fails-to-impress.html",
-          "date": "2026-12-05",
-          "publisher": "CNBC"
-        }
-      ]
-    },
-    {
-      "ticker": "SNOW",
-      "nameKo": "스노우플레이크",
-      "nameEn": "SNOWFLAKE INC",
-      "ratePct": 6.04,
-      "price": 299.585,
-      "amountUsd": 397401600,
-      "industry": "Software - Application",
-      "industryKo": "응용 소프트웨어",
-      "story": {
-        "headline": "사이버보안·소프트웨어 강세 속 3분기 호실적 재조명",
-        "detail": "스노우플레이크는 3분기 잉여현금흐름(영업현금흐름에서 투자비를 뺀 현금)과 가이던스(회사가 내놓은 실적 전망)가 강했다는 분석이 나왔다. 지난 분기 매출이 45% 성장했으나 CEO가 AI 사업의 마진이 더 낮다고 인정했다는 기사도 있다. 오늘 상승을 직접 설명한 기사는 없다.",
-        "quote": "Snowflake posted strong free cash flow (FCF) Q3 results and guidance.",
-        "quoteFrom": 6,
-        "others": [],
-        "refs": [
-          6,
-          3
-        ]
-      },
-      "news": [
-        {
-          "title": "Yoodli Named to Inc.'s 2026 Best in Business List in Best AI Implementation",
-          "url": "https://finance.yahoo.com/technology/ai/articles/yoodli-named-inc-2026-best-110000614.html",
-          "date": "2026-12-08",
-          "publisher": "PR Newswire"
-        },
-        {
-          "title": "Snowflake Inc. (SNOW) Is a Trending Stock: Facts to Know Before Betting on It",
-          "url": "https://www.nasdaq.com/articles/snowflake-inc-snow-trending-stock-facts-know-betting-it-0",
-          "date": "2026-12-07",
-          "publisher": "Zacks"
-        },
-        {
-          "title": "Snowflake Stock (SNOW) Could Prove the AI Skeptics Wrong Again",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/snowflake-stock-snow-could-prove-210000052.html",
-          "date": "2026-12-07",
-          "publisher": "TipRanks"
-        },
-        {
-          "title": "Snowflake Grew 45% Last Quarter. Its CEO Admits “AI Margins Are Lower”",
-          "url": "https://finance.yahoo.com/technology/articles/snowflake-grew-45-last-quarter-163937345.html",
-          "date": "2026-12-07",
-          "publisher": "TIKR"
-        },
-        {
-          "title": "George Soros, Cathie Wood and Another Famous Investor Own Datadog. Here’s Who Bought Recently",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/george-soros-cathie-wood-another-153317870.html",
-          "date": "2026-12-07",
-          "publisher": "TIKR"
-        },
-        {
-          "title": "Stanley Druckenmiller, Cathie Wood and Another Famous Investor Own Palantir. Here’s Who Bought Recently",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/stanley-druckenmiller-cathie-wood-another-134023825.html",
-          "date": "2026-12-07",
-          "publisher": "TIKR"
-        },
-        {
-          "title": "Snowflake Look Attractive to Cash-Secured Put Sellers After Its Strong Results",
-          "url": "https://finance.yahoo.com/markets/options/articles/snowflake-look-attractive-cash-secured-130002465.html",
-          "date": "2026-12-07",
-          "publisher": "Barchart"
-        }
-      ]
-    },
-    {
-      "ticker": "DDOG",
-      "nameKo": "데이터도그",
-      "nameEn": "DATADOG INC",
-      "ratePct": 9.82,
-      "price": 191.785,
-      "amountUsd": 277876903,
-      "industry": "Software - Application",
-      "industryKo": "응용 소프트웨어",
-      "story": {
-        "headline": "소로스 펀드 지분 대폭 확대 소식, 금리 동결 기대도 배경",
-        "detail": "조지 소로스의 펀드가 3분기에 데이터도그 지분을 9,662주에서 258,747주로 늘렸고, 캐시 우드의 ARK도 2% 추가 매수했다. 연준(미국 중앙은행)이 긴축을 멈출 수 있다는 기대에 현금 많은 소프트웨어주가 관심을 받는다는 기사도 있었다. 다만 오늘 급등을 직접 설명한 기사는 없다.",
-        "quote": "George Soros' fund raised its Datadog stake to 258,747 shares from 9,662 in the third quarter.",
-        "quoteFrom": 0,
-        "others": [],
-        "refs": [
-          0,
-          1
-        ]
-      },
-      "news": [
-        {
-          "title": "George Soros, Cathie Wood and Another Famous Investor Own Datadog. Here’s Who Bought Recently",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/george-soros-cathie-wood-another-153317870.html",
-          "date": "2026-12-07",
-          "publisher": "TIKR"
-        },
-        {
-          "title": "Workday Stock And Other Cash Rich Software Names If The Fed Pauses",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/workday-stock-other-cash-rich-042331628.html",
-          "date": "2026-12-07",
-          "publisher": "Simply Wall St."
-        }
-      ]
-    },
-    {
-      "ticker": "CMCSA",
-      "nameKo": "컴캐스트",
-      "nameEn": "COMCAST CORP",
-      "ratePct": 6.68,
-      "price": 26.84,
-      "amountUsd": 244833487,
-      "industry": null,
-      "industryKo": null,
-      "story": {
-        "headline": "울프리서치 투자의견 상향, 현금창출력 대비 저평가 부각",
-        "detail": "울프리서치가 컴캐스트 투자의견을 피어퍼폼에서 아웃퍼폼(시장 평균 상회)으로 올렸다. 지난 1년 잉여현금흐름이 시가총액의 약 19%로 S&P500 중간값 약 4%보다 크고, 부채를 감안해도 수익률이 약 10%라는 분석이 나왔다. 컴캐스트 비즈니스는 시스코 올해의 글로벌 서비스 제공 파트너로 선정됐고, 2027년 중반 분사를 추진한다는 보도도 있다. 시장이 사업 축소를 예상하는 것일 수 있다는 점은 주의할 부분이다.",
-        "quote": "Comcast produced free cash flow over the past year equal to about 19% of its stock market value at Monday's close, against about 4% for the median S&P 500 company.",
-        "quoteFrom": 2,
-        "others": [],
-        "refs": [
+          1,
           3,
-          2,
-          4,
-          0
-        ]
-      },
-      "news": [
-        {
-          "title": "Comcast Business Named Cisco’s Global Service Provider Partner of the Year as Analysts Recognize Its Leadership in Managed Services and Secure Networking",
-          "url": "https://finance.yahoo.com/technology/articles/comcast-business-named-cisco-global-150000398.html",
-          "date": "2026-12-08",
-          "publisher": "Business Wire"
-        },
-        {
-          "title": "Comcast Connects More Than 5,000 Previously Unserved Homes and Businesses Across West Virginia to Reliable, High-Speed Internet",
-          "url": "https://finance.yahoo.com/technology/articles/comcast-connects-more-5-000-142900504.html",
-          "date": "2026-12-08",
-          "publisher": "Business Wire"
-        },
-        {
-          "title": "Why Is Comcast Stock So Cheap For Its Cash?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/why-comcast-stock-cheap-cash-132016378.html",
-          "date": "2026-12-08",
-          "publisher": "Trefis"
-        },
-        {
-          "title": "Wolfe Research Upgrades Comcast to Outperform From Peer Perform",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/wolfe-research-upgrades-comcast-outperform-102033164.html",
-          "date": "2026-12-08",
-          "publisher": "MT Newswires"
-        },
-        {
-          "title": "Comcast Eyes Mid-2027 Split as Wireless Growth Offsets Broadband Pressure",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/comcast-eyes-mid-2027-split-171231319.html",
-          "date": "2026-12-07",
-          "publisher": "MarketBeat"
-        },
-        {
-          "title": "‘Hunger Games’ Tops the Box Office Again as Hollywood Closes In on $10 Billion Record",
-          "url": "https://finance.yahoo.com/m/073f79d7-cf90-35ec-b258-4e49ca528d34/%E2%80%98hunger-games%E2%80%99-tops-the-box.html",
-          "date": "2026-12-06",
-          "publisher": "Barrons.com"
-        },
-        {
-          "title": "Comcast finally reveals which customers will face price increases",
-          "url": "https://finance.yahoo.com/media-advertising/articles/comcast-reveals-customers-pay-more-151700833.html",
-          "date": "2026-12-05",
-          "publisher": "TheStreet"
-        }
-      ]
-    },
-    {
-      "ticker": "OKTA",
-      "nameKo": "옥타",
-      "nameEn": "OKTA INC",
-      "ratePct": 10.59,
-      "price": 230.85,
-      "amountUsd": 230003242,
-      "industry": "Software - Infrastructure",
-      "industryKo": "인프라 소프트웨어",
-      "story": {
-        "headline": "AI 에이전트 보안 수요와 기록적 대형 계약으로 신고가 랠리",
-        "detail": "옥타는 3분기에 대형 기업 계약 두 건이 기록적 규모였고, 이를 계기로 영업·연구개발 투자를 늘릴 계획이다. AI 에이전트 보안 수요가 커지며 신제품도 호응을 얻고 있다. 바른도어가 옥타의 AI 에이전트 인증 프로토콜(Cross App Access)을 지원한다고 발표했다. 이미 신고가 부근이라 부담이라는 시각도 있다.",
-        "quote": "Barndoor today announced support for Cross App Access (XAA), the open protocol for enterprise-managed authorization.",
-        "quoteFrom": 2,
-        "others": [],
-        "refs": [
-          2,
-          3,
-          1,
-          4
-        ]
-      },
-      "news": [
-        {
-          "title": "Here is What to Know Beyond Why Okta, Inc. (OKTA) is a Trending Stock",
-          "url": "https://www.nasdaq.com/articles/here-what-know-beyond-why-okta-inc-okta-trending-stock",
-          "date": "2026-12-08",
-          "publisher": "Zacks"
-        },
-        {
-          "title": "Okta (OKTA): New Products, Agentic Security and Sales Momentum Drive the Rally",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/okta-okta-products-agentic-security-144045426.html",
-          "date": "2026-12-08",
-          "publisher": "Insider Monkey"
-        },
-        {
-          "title": "Barndoor Adopts Cross App Access, Available on the Okta Integration Network",
-          "url": "https://finance.yahoo.com/technology/ai/articles/barndoor-adopts-cross-app-access-120000076.html",
-          "date": "2026-12-08",
-          "publisher": "PR Newswire"
-        },
-        {
-          "title": "Okta Q3 Earnings Call Details Spending Plans After Record Deals",
-          "url": "https://www.nasdaq.com/articles/okta-q3-earnings-call-details-spending-plans-after-record-deals",
-          "date": "2026-12-07",
-          "publisher": "Zacks"
-        },
-        {
-          "title": "Should Okta Stock's New High Stop You From Buying?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/okta-stocks-high-stop-buying-123438827.html",
-          "date": "2026-12-07",
-          "publisher": "Trefis"
-        },
-        {
-          "title": "Okta (OKTA) Stock Sees Fair Value Lift As Analysts Split On AI Outlook",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/okta-okta-stock-sees-fair-011016125.html",
-          "date": "2026-12-05",
-          "publisher": "Simply Wall St."
-        }
-      ]
-    },
-    {
-      "ticker": "CHTR",
-      "nameKo": "차터 커뮤니케이션스",
-      "nameEn": "CHARTER COMMUNICATIONS INC",
-      "ratePct": 10.15,
-      "price": 176.26,
-      "amountUsd": 225769848,
-      "industry": "Telecom Services",
-      "industryKo": "통신 서비스",
-      "story": {
-        "headline": "스타링크 위협 아직 없다는 CEO 발언과 30억 달러 합병 효과",
-        "detail": "차터 CEO가 UBS 콘퍼런스에서 스페이스X 스타링크로 인한 즉각적 위협은 보지 못한다고 밝혔고, 콕스 합병 시너지는 30억 달러라고 강조했다. 인터넷 성장 회복을 위해 20억 달러 비용 절감을 추진한다는 보도도 나왔다. 스타링크는 월 130달러 요금제를 50% 할인 중이라 경쟁 우려는 남아 있다.",
-        "quote": "At the UBS Global Media and Communications Conference, President and CEO Chris Winfrey said that Charter was not seeing any immediate threats from SpaceX's Starlink.",
-        "quoteFrom": 1,
-        "others": [],
-        "refs": [
-          1,
-          0,
-          2
-        ]
-      },
-      "news": [
-        {
-          "title": "Charter Communications Targets $2 Billion in Cuts to Revive Internet Growth",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/charter-communications-targets-2-billion-091214654.html",
-          "date": "2026-12-08",
-          "publisher": "MarketBeat"
-        },
-        {
-          "title": "CHTR Stock Jumps 6% At Close: Charter CEO Sees No ‘Material Impact’ From SpaceX’s Starlink Yet, Touts $3B In Cox Merger Savings",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/chtr-stock-jumps-6-close-042245681.html",
-          "date": "2026-12-08",
-          "publisher": "Stocktwits"
-        },
-        {
-          "title": "Starlink Offers 50% Off Residential Max Through December 26, Days After Its Black Friday Half-Price Deal",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/starlink-offers-50-off-residential-190234491.html",
-          "date": "2026-12-07",
-          "publisher": "TIKR"
-        },
-        {
-          "title": "Cathie Wood’s SpaceX Bet: Which Telecom Giants Lose Share First?",
-          "url": "https://finance.yahoo.com/technology/articles/cathie-wood-spacex-bet-telecom-121541243.html",
-          "date": "2026-12-07",
-          "publisher": "24/7 Wall St."
-        }
-      ]
-    },
-    {
-      "ticker": "FTNT",
-      "nameKo": "포티넷",
-      "nameEn": "FORTINET INC",
-      "ratePct": 7,
-      "price": 180.17,
-      "amountUsd": 211019428,
-      "industry": "Software - Infrastructure",
-      "industryKo": "인프라 소프트웨어",
-      "story": {
-        "headline": "사이버보안주 동반 강세, 직접 재료는 불분명",
-        "detail": "포티넷은 경영진이 기준을 높였다는 기사와 팔로알토의 플랫폼 전략 기사가 나왔다. 사이버보안주 전반의 강세 흐름에 동참한 것으로 보이나 직접 설명한 기사는 없다.",
-        "quote": "PANW's platform strategy gains traction as large enterprise deals, robust customer retention and cross-selling opportunities drive strong revenue growth.",
-        "quoteFrom": 0,
-        "others": [],
-        "refs": [
-          0,
-          1
-        ]
-      },
-      "news": [
-        {
-          "title": "Can Palo Alto Networks' Platform Strategy Boost Its Revenue Growth?",
-          "url": "https://finance.yahoo.com/technology/articles/palo-alto-networks-platform-strategy-121300489.html",
-          "date": "2026-12-08",
-          "publisher": "Zacks"
-        },
-        {
-          "title": "Management Raised the Bar For Fortinet Stock; Does The Chart Agree?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/management-raised-bar-fortinet-stock-210319394.html",
-          "date": "2026-12-07",
-          "publisher": "Trefis"
-        }
-      ]
-    },
-    {
-      "ticker": "SAIL",
-      "nameKo": "세일포인트",
-      "nameEn": "SAILPOINT INC",
-      "ratePct": 10.78,
-      "price": 26.11,
-      "amountUsd": 140127017,
-      "industry": null,
-      "industryKo": null,
-      "story": {
-        "headline": "3분기 실적 무난, AI 관련 ARR 지표에 주가 급등",
-        "detail": "세일포인트 3분기 매출은 3억 2,900만 달러로 전년 대비 17% 늘어 예상을 소폭 웃돌았고, 조정 주당순이익은 0.08달러로 예상과 같았다. 연간반복매출(ARR)은 25% 성장했고 AI 기반 ARR은 1억 2,000만 달러를 넘었다. 실적은 예상 수준이었지만 핵심 AI 지표가 주가를 끌어올렸다. 가이던스(회사 전망)도 시장 기대와 대체로 비슷했다.",
-        "quote": "SailPoint (Nasdaq: SAIL), the enterprise identity security software company, reported third-quarter revenue of $329 million, up 17% from a year earlier and slightly ahead of market expectations, while adjusted earnings of $0.08 a share matched consensus estimates.",
-        "quoteFrom": 2,
-        "others": [],
-        "refs": [
-          2,
-          1,
           5
         ]
       },
       "news": [
         {
-          "title": "SailPoint, Inc.  (SAIL) Matches Q3 Earnings Estimates",
-          "url": "https://www.nasdaq.com/articles/sailpoint-inc-sail-matches-q3-earnings-estimates",
+          "title": "Micron investors could be in for a massive $130 billion surprise",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/micron-investors-could-massive-130-144240309.html",
+          "date": "2026-12-09",
+          "publisher": "GuruFocus.com"
+        },
+        {
+          "title": "Micron Faces ‘Limited’ Memory Oversupply Risk Amid Strong AI Demand, Says RBC — Firm Cuts MU Stock Price Target By 33%",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/micron-faces-limited-memory-oversupply-143828592.html",
+          "date": "2026-12-09",
+          "publisher": "Stocktwits"
+        },
+        {
+          "title": "Sandisk’s CFO: Contract Floors Deliver “At Least 80% Gross Margin for Every Single Year.” The Market Isn’t Buying It",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/sandisk-cfo-contract-floors-deliver-143633447.html",
+          "date": "2026-12-09",
+          "publisher": "TIKR"
+        },
+        {
+          "title": "Micron’s Buyback Window Opens Today: Why a Wall of Cash Could Put a Floor Under the Stock",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/micron-buyback-window-opens-today-142702521.html",
+          "date": "2026-12-09",
+          "publisher": "Motley Fool"
+        },
+        {
+          "title": "Micron’s CEO: “75% of Our 2027 Is Sold Out.” So Why Is the Stock Off Its High?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/micron-ceo-75-2027-sold-135501372.html",
+          "date": "2026-12-09",
+          "publisher": "TIKR"
+        },
+        {
+          "title": "Micron (MU) Stock Declines While Market Improves: Some Information for Investors",
+          "url": "https://www.nasdaq.com/articles/micron-mu-stock-declines-while-market-improves-some-information-investors-0",
           "date": "2026-12-08",
           "publisher": "Zacks"
         },
         {
-          "title": "SailPoint Shares Rise as Third-Quarter Earnings Exceed Estimates and Annual Recurring Revenue Grows 25%",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/sailpoint-shares-rise-third-quarter-143017075.html",
+          "title": "We're buying more shares of this chipmaker ahead of a key catalyst",
+          "url": "https://www.cnbc.com/investingclub/2026/12/08/were-buying-more-shares-of-this-chip-stock-ahead-of-a-key-catalyst-.html",
           "date": "2026-12-08",
-          "publisher": "InvestorsHub"
+          "publisher": "CNBC"
         },
         {
-          "title": "SailPoint beats revenue forecasts as AI-driven ARR tops $120 million",
-          "url": "https://finance.yahoo.com/technology/ai/articles/sailpoint-beats-revenue-forecasts-ai-134500625.html",
-          "date": "2026-12-08",
-          "publisher": "Proactive"
+          "title": "Micron has become a battleground stock. What's dividing the bulls and bears",
+          "url": "https://www.cnbc.com/investingclub/2026/12/07/micron-has-become-a-battleground-stock-whats-dividing-bulls-and-bears.html",
+          "date": "2026-12-07",
+          "publisher": "CNBC"
+        }
+      ]
+    },
+    {
+      "ticker": "MOD",
+      "nameKo": "모덱서스 솔루션스",
+      "nameEn": "MODEXUS SOLUTIONS INC",
+      "ratePct": 23.21,
+      "price": 252.06,
+      "amountUsd": 2352193421,
+      "industry": "Auto Parts",
+      "industryKo": "자동차 부품",
+      "story": {
+        "headline": "삼성전자가 약 150억 달러에 인수 협상 중이라는 보도",
+        "detail": "삼성전자가 모덱서스 솔루션스를 약 150억 달러에 인수하기 위한 협상이 막바지 단계라는 보도가 나왔다. 앞서 4억 달러 넘는 하이퍼스케일러(초대형 클라우드 업체) 수주도 알려졌고 데이터센터 주문이 급증하고 있다. 인수 기대가 주가를 끌어올린 것으로 보인다. 다만 보도는 협상 단계이며 확정되지 않았고, 부품 비용과 공급 제약이 성장의 부담으로 지적된다.",
+        "quote": "MOD lands a hyperscaler award worth over $400 million as data center orders soar, but component costs and supply constraints test its growth plans.",
+        "quoteFrom": 1,
+        "others": [],
+        "refs": [
+          2,
+          1
+        ]
+      },
+      "news": [
+        {
+          "title": "Here is What to Know Beyond Why Modexus Solutions (MOD) is a Trending Stock",
+          "url": "https://www.nasdaq.com/articles/here-what-know-beyond-why-modexus-solutions-mod-trending-stock",
+          "date": "2026-12-09",
+          "publisher": "Zacks"
         },
         {
-          "title": "SailPoint Is Cashing In on Keeping AI Agents in Check",
-          "url": "https://finance.yahoo.com/m/e7f17658-54d7-34a7-a64f-ea2d4fd35331/sailpoint-is-cashing-in-on.html",
-          "date": "2026-12-08",
-          "publisher": "Barrons.com"
-        },
-        {
-          "title": "Here's What Key Metrics Tell Us About SailPoint, Inc.  (SAIL) Q3 Earnings",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/heres-key-metrics-tell-us-133003262.html",
+          "title": "Can Modexus' $400M Hyperscaler Deal Drive Further Growth?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/modexus-400m-hyperscaler-deal-drive-125500922.html",
           "date": "2026-12-08",
           "publisher": "Zacks"
         },
         {
-          "title": "SailPoint Earnings In Line But Stock Jumps On Key AI Metric",
-          "url": "https://finance.yahoo.com/m/d94cea8f-cb1e-3546-995e-46215bb1d48d/sailpoint-earnings-in-line.html",
-          "date": "2026-12-08",
-          "publisher": "Investor's Business Daily"
-        },
-        {
-          "title": "SailPoint Fiscal Q3 Adjusted Earnings Unchanged, Revenue Rises; Issues Q4, 2027 Guidance",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/sailpoint-fiscal-q3-adjusted-earnings-123451527.html",
-          "date": "2026-12-08",
+          "title": "Top Midday Gainers",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/top-midday-gainers-193118987.html",
+          "date": "2026-12-07",
           "publisher": "MT Newswires"
         }
       ]
     },
     {
-      "ticker": "AUID",
-      "nameKo": "오스아이디",
-      "nameEn": "AUTHID INC",
-      "ratePct": 133,
-      "price": 0.5289,
-      "amountUsd": 131928646,
-      "industry": null,
-      "industryKo": null,
+      "ticker": "MSTR",
+      "nameKo": "스트래티지",
+      "nameEn": "STRATEGY INC",
+      "ratePct": 8.5,
+      "price": 69.875,
+      "amountUsd": 858088199,
+      "industry": "Software - Application",
+      "industryKo": "응용 소프트웨어",
       "story": {
-        "headline": "얼굴 기반 포스트퀀텀 서명 신제품 발표",
-        "detail": "오스아이디가 서명자의 얼굴에서 키를 만들어 NIST FIPS 205 표준 키로 문서에 서명하는 포스트퀀텀 PKI(공개키 인프라) 'authID Quantum Signature'를 선보였다. 저장하거나 도난당할 개인키가 없다는 점을 내세운다. 소형주라 변동성이 매우 크다는 점에 주의해야 한다.",
-        "quote": "",
-        "quoteFrom": -1,
-        "others": [],
+        "headline": "양자 공포로 급락한 비트코인 반등에 동반 상승",
+        "detail": "스트래티지 주가는 한 달간 거의 50% 급락했고, 최근 12개월 하락률은 65.9%다. 세일러 회장은 양자 관련 비트코인 급락을 '양자 패닉'이자 매수 기회라 불렀다. 비트코인 심리에 주가가 연동되는 가운데 낙폭 과대 인식과 반등이 겹친 것으로 보인다. 다만 오늘 상승을 직접 설명한 기사는 없고, MSCI 지수 제외에 따른 매도 압력 등 부담이 남아 있다.",
+        "quote": "Strategy Executive Chairman Michael Saylor on Tuesday branded the quantum-driven Bitcoin rout a \"Quantum Panic\" and a buying opportunity, as his company's stock slid nearly 50% in a month.",
+        "quoteFrom": 1,
+        "others": [
+          {
+            "n": 5,
+            "line": "2억 2,700만 달러 규모 우선주 매입"
+          }
+        ],
         "refs": [
+          1,
+          2,
           0
         ]
       },
       "news": [
         {
-          "title": "authID Introduces Post-Quantum PKI Powered by the Human Face",
-          "url": "https://finance.yahoo.com/technology/ai/articles/authid-introduces-post-quantum-pki-120000176.html",
+          "title": "MSCI Just Removed Strategy Stock From Its Indexes. Here's the Contrarian Case for Buying MSTR Now.",
+          "url": "https://www.nasdaq.com/articles/msci-just-removed-strategy-stock-its-indexes-heres-contrarian-case-buying-mstr-now",
+          "date": "2026-12-09",
+          "publisher": "The Motley Fool"
+        },
+        {
+          "title": "Saylor walks back lost-coins post, calls quantum selloff a ‘Quantum Panic’",
+          "url": "https://finance.yahoo.com/markets/crypto/articles/saylor-walks-back-lost-coins-133558503.html",
+          "date": "2026-12-09",
+          "publisher": "99bitcoins"
+        },
+        {
+          "title": "Strategy (MSTR) Stock May Be Undervalued As Quantum Security Fears Bite",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/strategy-mstr-stock-may-undervalued-031458265.html",
+          "date": "2026-12-09",
+          "publisher": "Simply Wall St."
+        },
+        {
+          "title": "Strategy (MSTR) Is Not an Easy Buy After Bitcoin’s Latest Sell-Off",
+          "url": "https://finance.yahoo.com/markets/crypto/articles/strategy-mstr-not-easy-buy-213300317.html",
+          "date": "2026-12-08",
+          "publisher": "TipRanks"
+        },
+        {
+          "title": "Josh Brown Calls Nvidia “a Perfect Tax Loss Harvest Candidate.” That Selling Ends December 31",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/josh-brown-calls-nvidia-perfect-202034397.html",
+          "date": "2026-12-08",
+          "publisher": "TIKR"
+        },
+        {
+          "title": "MSTR's $227M Preferred Buyback: Is Its Capital Strategy Shifting?",
+          "url": "https://www.nasdaq.com/articles/mstrs-227m-preferred-buyback-its-capital-strategy-shifting",
+          "date": "2026-12-07",
+          "publisher": "Zacks"
+        }
+      ]
+    },
+    {
+      "ticker": "COIN",
+      "nameKo": "코인베이스 글로벌",
+      "nameEn": "COINBASE GLOBAL INC",
+      "ratePct": 11.49,
+      "price": 110.01,
+      "amountUsd": 484721442,
+      "industry": "Financial Data & Stock Exchanges",
+      "industryKo": "금융데이터·거래소",
+      "story": {
+        "headline": "암호화폐 급락 뒤 반등 분위기에 동반 상승",
+        "detail": "같은 날 바이낸스가 최대 거래소 자리를 0.2포인트 차이로 추격한다는 기사와, 코인베이스가 사이버 공격에 대비해 시스템을 강화 중이라는 기사가 나왔다. 암호화폐 관련주가 함께 오른 정황이 있으나 직접 설명한 기사는 없다.",
+        "quote": "GameStop's investments are overseen by CEO Ryan Cohen and two independent board members.",
+        "quoteFrom": 2,
+        "others": [],
+        "refs": [
+          3,
+          1
+        ]
+      },
+      "news": [
+        {
+          "title": "Brian Armstrong’s Coinbase Stake Has Lost $4.6 Billion Since Last December. His Votes Slipped Below Half",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/brian-armstrong-coinbase-stake-lost-132120960.html",
+          "date": "2026-12-09",
+          "publisher": "TIKR"
+        },
+        {
+          "title": "Binance Is 0.2 Points From Overtaking Coinbase as Top Crypto Exchange",
+          "url": "https://finance.yahoo.com/markets/crypto/articles/binance-0-2-points-overtaking-090524775.html",
+          "date": "2026-12-09",
+          "publisher": "BeInCrypto"
+        },
+        {
+          "title": "GameStop Dumps Its Entire Bitcoin Treasury, Sells $329M In BTC Nearly 20% Below Purchase Price — Retail Investors Ask Why It Sold At A Loss",
+          "url": "https://finance.yahoo.com/markets/crypto/articles/gamestop-dumps-entire-bitcoin-treasury-075515731.html",
+          "date": "2026-12-09",
+          "publisher": "Stocktwits"
+        },
+        {
+          "title": "Coinbase is ‘racing’ to harden systems against cyber attacks, CFO says",
+          "url": "https://finance.yahoo.com/markets/crypto/articles/coinbase-racing-harden-systems-against-212822877.html",
+          "date": "2026-12-08",
+          "publisher": "CFO Dive"
+        }
+      ]
+    },
+    {
+      "ticker": "SNPS",
+      "nameKo": "시놉시스",
+      "nameEn": "SYNOPSYS INC",
+      "ratePct": 6.12,
+      "price": 445.495,
+      "amountUsd": 372696217,
+      "industry": "Software - Infrastructure",
+      "industryKo": "인프라 소프트웨어",
+      "story": {
+        "headline": "4분기 호실적과 사상 최대 수주잔고, 2027 전망 호조",
+        "detail": "시높시스는 4분기 매출과 조정 이익이 예상을 웃돌았고 2027 회계연도 가이던스(회사 전망)도 기대를 넘었다. 사상 최대인 약 140억 달러 수주잔고가 확인됐다. Zacks에 따르면 주당순이익은 7.28%, 매출은 2.18% 예상을 상회했다. 이 호재로 프리마켓 7% 상승, 이후 6% 안팎 상승했다. 다만 장중 상승폭은 프리마켓보다 줄었다.",
+        "quote": "Synopsys Inc (NASDAQ:SNPS, XETRA:SYP), the chip design software company, saw its shares rise more than 7% in premarket trading on Wednesday after fourth-quarter revenue and adjusted earnings beat analysts' forecasts and its fiscal 2027 guidance exceeded expectations.",
+        "quoteFrom": 2,
+        "others": [],
+        "refs": [
+          1,
+          2,
+          6
+        ]
+      },
+      "news": [
+        {
+          "title": "Synopsys (SNPS) Q4 2026 Earnings Call Transcript",
+          "url": "https://www.nasdaq.com/articles/synopsys-snps-q4-2026-earnings-call-transcript",
+          "date": "2026-12-09",
+          "publisher": "The Motley Fool"
+        },
+        {
+          "title": "Synopsys Soars 6% on Record $14 Billion Backlog: CEO Hails “Emergence of a New Synopsys”",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/synopsys-soars-6-record-14-151354350.html",
+          "date": "2026-12-09",
+          "publisher": "TIKR"
+        },
+        {
+          "title": "Synopsys shares rise 7% as record backlog and strong 2027 outlook boost sentiment",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/synopsys-shares-rise-7-record-141100037.html",
+          "date": "2026-12-09",
+          "publisher": "Proactive"
+        },
+        {
+          "title": "Nvidia Gave Beijing Assurances to Win Mellanox, per Bloomberg. A Senator Now Wants an “Immediate Pause”",
+          "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-gave-beijing-assurances-win-140609029.html",
+          "date": "2026-12-09",
+          "publisher": "TIKR"
+        },
+        {
+          "title": "Sector Update: Tech",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/sector-tech-135303388.html",
+          "date": "2026-12-09",
+          "publisher": "MT Newswires"
+        },
+        {
+          "title": "Compared to Estimates, Synopsys (SNPS) Q4 Earnings: A Look at Key Metrics",
+          "url": "https://www.nasdaq.com/articles/compared-estimates-synopsys-snps-q4-earnings-look-key-metrics",
+          "date": "2026-12-08",
+          "publisher": "Zacks"
+        },
+        {
+          "title": "Synopsys (SNPS) Q4 Earnings and Revenues Beat Estimates",
+          "url": "https://www.nasdaq.com/articles/synopsys-snps-q4-earnings-and-revenues-beat-estimates",
+          "date": "2026-12-08",
+          "publisher": "Zacks"
+        }
+      ]
+    },
+    {
+      "ticker": "AVAV",
+      "nameKo": "에어로바이런먼트",
+      "nameEn": "AEROVIRONMENT INC",
+      "ratePct": 29.59,
+      "price": 135.6,
+      "amountUsd": 294306511,
+      "industry": "Aerospace & Defense",
+      "industryKo": "항공우주·방산",
+      "story": {
+        "headline": "분기 최대 실적과 전망 상향, 수주잔고 80% 증가",
+        "detail": "에어로바이런먼트는 회계 2분기 기록적 실적을 내고 연간 전망을 올렸다. 확정 수주잔고는 80% 늘어 기록을 세웠다. Zacks는 이익이 93.48%, 매출이 8.88% 예상을 웃돌았다고 전했다. CEO는 LOCUST(레이저 방어 무기)를 수십억 달러 규모 글로벌 시장 기회라 했다. 다만 평가 제한과 공장 투자 부담이 기회를 일부 제약한다는 지적도 있다.",
+        "quote": "Key TakeawaysAeroVironment shares jumped 20% after a record fiscal second quarter and a raised full-year outlook.",
+        "quoteFrom": 1,
+        "others": [],
+        "refs": [
+          1,
+          2,
+          4
+        ]
+      },
+      "news": [
+        {
+          "title": "AeroVironment (AVAV) Q2 2027 Earnings Call Transcript",
+          "url": "https://www.nasdaq.com/articles/aerovironment-avav-q2-2027-earnings-call-transcript",
+          "date": "2026-12-09",
+          "publisher": "The Motley Fool"
+        },
+        {
+          "title": "AeroVironment Soars 20% on Raised Outlook; CEO Calls LOCUST a “Multi-Billion Dollar Global Market Opportunity”",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/aerovironment-soars-20-raised-outlook-143149020.html",
+          "date": "2026-12-09",
+          "publisher": "TIKR"
+        },
+        {
+          "title": "Can AVAV's New Air Force Laser Order Broaden Its LOCUST Opportunity?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/avavs-air-force-laser-order-133800204.html",
+          "date": "2026-12-09",
+          "publisher": "Zacks"
+        },
+        {
+          "title": "Here's What Key Metrics Tell Us About AeroVironment (AVAV) Q2 Earnings",
+          "url": "https://www.nasdaq.com/articles/heres-what-key-metrics-tell-us-about-aerovironment-avav-q2-earnings",
+          "date": "2026-12-08",
+          "publisher": "Zacks"
+        },
+        {
+          "title": "AeroVironment (AVAV) Tops Q2 Earnings and Revenue Estimates",
+          "url": "https://www.nasdaq.com/articles/aerovironment-avav-tops-q2-earnings-and-revenue-estimates",
+          "date": "2026-12-08",
+          "publisher": "Zacks"
+        }
+      ]
+    },
+    {
+      "ticker": "CHWY",
+      "nameKo": "추이",
+      "nameEn": "CHEWY INC",
+      "ratePct": 26.71,
+      "price": 26.0649,
+      "amountUsd": 240746937,
+      "industry": null,
+      "industryKo": null,
+      "story": {
+        "headline": "3분기 호실적에 연간 매출 전망 상향·자사주 매입",
+        "detail": "연간 매출 전망을 올렸고 자사주 매입도 승인했다. 활성 고객과 정기배송이 늘었다는 점이 긍정적이었다. 이 때문에 주가가 크게 올랐다. 다만 예상 상회폭은 EPS +2.63%, 매출 +0.78%로 크지 않다.",
+        "quote": "Key TakeawaysChewy shares jumped 28% after third-quarter sales rose 8. 3% to $3.",
+        "quoteFrom": 1,
+        "others": [],
+        "refs": [
+          1,
+          0,
+          3,
+          5
+        ]
+      },
+      "news": [
+        {
+          "title": "Chewy (CHWY) Q3 Earnings and Revenues Surpass Estimates",
+          "url": "https://www.nasdaq.com/articles/chewy-chwy-q3-earnings-and-revenues-surpass-estimates",
+          "date": "2026-12-09",
+          "publisher": "Zacks"
+        },
+        {
+          "title": "Chewy Soars 28% on Third-Quarter Beat and Raised Full-Year Sales Outlook",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/chewy-soars-28-third-quarter-150923256.html",
+          "date": "2026-12-09",
+          "publisher": "TIKR"
+        },
+        {
+          "title": "Why Is CHWY Stock Up Today?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/why-chwy-stock-today-145906727.html",
+          "date": "2026-12-09",
+          "publisher": "Stocktwits"
+        },
+        {
+          "title": "Update: Chewy Shares Rise on Fiscal Q3 Results, Share Buyback Authorization",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/chewy-shares-rise-fiscal-q3-145129441.html",
+          "date": "2026-12-09",
+          "publisher": "MT Newswires"
+        },
+        {
+          "title": "Chewy beats third-quarter sales and margin guidance as active customers and Autoship grow",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/chewy-beats-third-quarter-sales-144500329.html",
+          "date": "2026-12-09",
+          "publisher": "Proactive"
+        },
+        {
+          "title": "Chewy Raises Full-Year Sales Outlook Following Fiscal Third-Quarter Beat",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/chewy-raises-full-sales-outlook-144133584.html",
+          "date": "2026-12-09",
+          "publisher": "MT Newswires"
+        },
+        {
+          "title": "Chewy Inc (CHWY) (Q3 2026) Earnings Call Highlights: Sales Beat, Margin Expansion and ...",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/chewy-inc-chwy-q3-2026-142019429.html",
+          "date": "2026-12-09",
+          "publisher": "GuruFocus.com"
+        },
+        {
+          "title": "Chewy Shares Rise 5% as Third-Quarter Revenue and Earnings Exceed Analyst Expectations",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/chewy-shares-rise-5-third-134624914.html",
+          "date": "2026-12-09",
+          "publisher": "InvestorsHub"
+        }
+      ]
+    },
+    {
+      "ticker": "NU",
+      "nameKo": "누 홀딩스",
+      "nameEn": "NU HOLDINGS LTD",
+      "ratePct": 7.37,
+      "price": 12.895,
+      "amountUsd": 197186252,
+      "industry": null,
+      "industryKo": null,
+      "story": {
+        "headline": "20억 달러 규모 자사주 매입 승인",
+        "detail": "누 홀딩스 이사회가 최대 20억 달러 자사주 매입을 승인했다. 직전에 마친 프로그램의 두 배 규모로 2027년까지 진행된다. 첫 투자자의 날 직후 발표돼 주가가 7% 올랐다. 현금 창출력이 성장 투자 필요를 넘는다는 신호로 해석됐다. 다만 실제 매입은 시장 상황에 따라 달라진다.",
+        "quote": "Key TakeawaysNu Holdings jumped 7% after its board approved a buyback of up to $2 billion through 2027, twice the program it just finished.",
+        "quoteFrom": 2,
+        "others": [
+          {
+            "n": 7,
+            "line": "뉴욕 상장 5주년 투자자 서한"
+          }
+        ],
+        "refs": [
+          2,
+          0,
+          1
+        ]
+      },
+      "news": [
+        {
+          "title": "NU's $2B Buyback Plan Signals Growth Confidence: More Upside Ahead?",
+          "url": "https://www.nasdaq.com/articles/nus-2b-buyback-plan-signals-growth-confidence-more-upside-ahead",
+          "date": "2026-12-09",
+          "publisher": "Zacks"
+        },
+        {
+          "title": "Nu Holdings Authorizes New Share Repurchase Program of up to US$2.0 Billion",
+          "url": "https://www.nasdaq.com/articles/nu-holdings-authorizes-new-share-repurchase-program-us-20-billion",
+          "date": "2026-12-09",
+          "publisher": "Fintel"
+        },
+        {
+          "title": "Nu Holdings Soars 7% on Doubled $2 Billion Buyback After First Investor Day",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/nu-holdings-soars-7-doubled-150817937.html",
+          "date": "2026-12-09",
+          "publisher": "TIKR"
+        },
+        {
+          "title": "Top 3 Founder Led Stocks To Watch In December 2026",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/top-3-founder-led-stocks-020810359.html",
+          "date": "2026-12-09",
+          "publisher": "Simply Wall St."
+        },
+        {
+          "title": "NU Stock Rises Overnight: Nu Holdings Announces Share Repurchase Program Of Up To $2B",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/nu-stock-rises-overnight-nu-013651144.html",
+          "date": "2026-12-09",
+          "publisher": "Stocktwits"
+        },
+        {
+          "title": "Nu Holdings stock rises on $2B share repurchase program launch",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/nu-holdings-stock-rises-2b-231655577.html",
+          "date": "2026-12-08",
+          "publisher": "Investing.com"
+        },
+        {
+          "title": "Nu Approves New $2 Billion Share Repurchase Program; Shares Rise After Hours",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/nu-approves-2-billion-share-225543921.html",
+          "date": "2026-12-08",
+          "publisher": "MT Newswires"
+        },
+        {
+          "title": "Nu Holdings Ltd - Five Years After Our NYSE Debut: A Letter to Our Investors",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/nu-holdings-ltd-five-years-143000382.html",
+          "date": "2026-12-08",
+          "publisher": "Business Wire"
+        }
+      ]
+    },
+    {
+      "ticker": "MBX",
+      "nameKo": "MBX 바이오사이언시스",
+      "nameEn": "MBX BIOSCIENCES INC.",
+      "ratePct": 59.86,
+      "price": 78.315,
+      "amountUsd": 168483132,
+      "industry": null,
+      "industryKo": null,
+      "story": {
+        "headline": "비만 신약 1상서 12주 최대 10.6% 체중 감소",
+        "detail": "MBX 바이오사이언시스는 월 1회 투여형 GLP-1/GIP 수용체 작용제 MBX 4291의 1상 12주 결과를 발표했다. 평균 체중 감소는 최대 10.6%였다. 2027년 2b상 진행을 계획한다. 다만 초기 임상이라 후속 시험에서 달라질 수 있다.",
+        "quote": "MBX Biosciences (NASDAQ:MBX) stock surged 30% Wednesday after the company reported positive 12-week topline results from its ongoing Phase 1 trial of MBX 4291, an investigational GLP-1/GIP receptor co-agonist, highlighting its potential for once-monthly dosing.",
+        "quoteFrom": 4,
+        "others": [],
+        "refs": [
+          3,
+          4,
+          0,
+          5,
+          2
+        ]
+      },
+      "news": [
+        {
+          "title": "MBX Biosciences(MBX) Reports Promising 12-Week Data, Eyes Phase 2b Trial In 2027",
+          "url": "https://www.nasdaq.com/articles/mbx-biosciencesmbx-reports-promising-12-week-data-eyes-phase-2b-trial-2027",
+          "date": "2026-12-09",
+          "publisher": "RTTNews"
+        },
+        {
+          "title": "MBX To Release Phase 1 MAD Data For MBX 4291 In Obesity On Dec. 9; Shares Spike Overnight",
+          "url": "https://www.nasdaq.com/articles/mbx-release-phase-1-mad-data-mbx-4291-obesity-dec-9-shares-spike-overnight",
+          "date": "2026-12-09",
+          "publisher": "RTTNews"
+        },
+        {
+          "title": "MBX Biosciences Adds More Than $850M To Market Cap — Here’s What Its Topline Phase 1 Obesity Trial Shows",
+          "url": "https://finance.yahoo.com/healthcare/articles/mbx-biosciences-adds-more-850m-143634378.html",
+          "date": "2026-12-09",
+          "publisher": "Stocktwits"
+        },
+        {
+          "title": "MBX Biosciences Shares Rise 30% as Phase 1 Obesity Trial Shows Weight Loss of Up to 10.6%",
+          "url": "https://finance.yahoo.com/healthcare/articles/mbx-biosciences-shares-rise-30-143630355.html",
+          "date": "2026-12-09",
+          "publisher": "InvestorsHub"
+        },
+        {
+          "title": "MBX Biosciences stock jumps 30% on positive obesity drug trial data",
+          "url": "https://finance.yahoo.com/healthcare/articles/mbx-biosciences-stock-jumps-30-124249351.html",
+          "date": "2026-12-09",
+          "publisher": "Investing.com"
+        },
+        {
+          "title": "MBX Biosciences' Obesity Drug Shows Up to 10.6% Weight Loss in Early-Stage Trial",
+          "url": "https://finance.yahoo.com/healthcare/articles/mbx-biosciences-apos-obesity-drug-123201953.html",
+          "date": "2026-12-09",
+          "publisher": "MT Newswires"
+        },
+        {
+          "title": "MBX Biosciences Reports Positive Topline 12-Week Results from Ongoing Phase 1 Trial of MBX 4291 in Adults with Obesity, Supporting Potential for Once-Monthly Dosing",
+          "url": "https://finance.yahoo.com/healthcare/articles/mbx-biosciences-reports-positive-topline-120000223.html",
+          "date": "2026-12-09",
+          "publisher": "GlobeNewswire"
+        },
+        {
+          "title": "MBX Biosciences to Report Topline 12-Week Results from Ongoing Phase 1 Trial of MBX 4291 in Adults with Obesity on Wednesday, December 9",
+          "url": "https://finance.yahoo.com/healthcare/articles/mbx-biosciences-report-topline-12-210100761.html",
           "date": "2026-12-08",
           "publisher": "GlobeNewswire"
         }
       ]
     },
     {
-      "ticker": "ZS",
-      "nameKo": "지스케일러",
-      "nameEn": "ZSCALER INC",
-      "ratePct": 6.06,
-      "price": 290.4374,
-      "amountUsd": 113218888,
-      "industry": "Software - Infrastructure",
-      "industryKo": "인프라 소프트웨어",
+      "ticker": "CRCL",
+      "nameKo": "서클 인터넷 그룹",
+      "nameEn": "CIRCLE INTERNET GROUP INC.",
+      "ratePct": 9.97,
+      "price": 51.05,
+      "amountUsd": 156209478,
+      "industry": "Capital Markets",
+      "industryKo": "증권·자본시장",
       "story": {
-        "headline": "포스트퀀텀 암호 수혜 기대와 크라우드스트라이크 통합 훈풍",
-        "detail": "월가가 포스트퀀텀 암호 전환과 지스케일러 통합을 이유로 크라우드스트라이크 목표가를 올린 가운데 사이버보안주가 함께 주목받았다. 미즈호는 클라우드플레어 목표가를 올리며 지스케일러 최근 분기 매출 성장률을 20%로 비교했다. 코릴라이트의 지스케일러 연동 발표와 오디오 검사 기능 출시 기사도 있었으나 직접적 상승 이유로 확인되지는 않는다.",
-        "quote": "Cloudflare's revenue grew 39% in its latest quarter, far faster than Akamai's 6% or Zscaler's 20%, and analysts have raised their earnings estimates since.",
+        "headline": "ICE 선물 증거금으로 USDC 인정, 12월 21일부터",
+        "detail": "ICE의 암호화폐 선물 거래자가 12월 21일부터 USDC를 증거금으로 낼 수 있게 된다. 서클 USDC의 활용처가 넓어지는 재료다. 한편 Chardan은 중립 의견과 목표주가 $53로 분석을 시작했고, 이는 평균 목표가 $95.78보다 낮다. 다만 주가 상승을 직접 설명하는 확정 근거는 제한적이다.",
+        "quote": "Circle Internet Group (CRCL) has an average rating of overweight and mean price target of $95.78, ac",
         "quoteFrom": 1,
         "others": [],
         "refs": [
-          1,
           2,
-          5
+          3,
+          1
         ]
       },
       "news": [
         {
-          "title": "Jim Cramer’s Club Just Took Profits on CrowdStrike Stock for a 186% Gain",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-club-just-took-135330418.html",
-          "date": "2026-12-08",
-          "publisher": "24/7 Wall St."
-        },
-        {
-          "title": "Mizuho Raises Its Cloudflare Target to $415 on the Post-Quantum Push. Is It Still Too Low?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/mizuho-raises-cloudflare-target-415-133531778.html",
-          "date": "2026-12-08",
+          "title": "Brian Armstrong’s Coinbase Stake Has Lost $4.6 Billion Since Last December. His Votes Slipped Below Half",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/brian-armstrong-coinbase-stake-lost-132120960.html",
+          "date": "2026-12-09",
           "publisher": "TIKR"
         },
         {
-          "title": "Corelight Announces Zscaler Integration to Expand Network Visibility Across SASE Platform",
-          "url": "https://finance.yahoo.com/technology/articles/corelight-announces-zscaler-integration-expand-130000035.html",
-          "date": "2026-12-08",
-          "publisher": "PR Newswire"
+          "title": "Chardan Initiates Circle Internet Group at Neutral With $53 Price Target",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/chardan-initiates-circle-internet-group-112403866.html",
+          "date": "2026-12-09",
+          "publisher": "MT Newswires"
         },
         {
-          "title": "Could Palo Alto Networks Actually Climb 15%? Or Is Wedbush Totally Wrong?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/could-palo-alto-networks-actually-123423574.html",
-          "date": "2026-12-08",
-          "publisher": "TIKR"
-        },
-        {
-          "title": "Why Wall Street’s New $300 Target for CrowdStrike Might Actually Be Too Conservative",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/why-wall-street-300-target-121539254.html",
-          "date": "2026-12-08",
-          "publisher": "24/7 Wall St."
-        },
-        {
-          "title": "Audio Inspection Launch Could Sharpen The Case For Zscaler (ZS) Stock",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/audio-inspection-launch-could-sharpen-001338211.html",
-          "date": "2026-12-08",
+          "title": "Circle Internet Group (CRCL) Will See USDC Accepted As Futures Margin December 21",
+          "url": "https://finance.yahoo.com/markets/crypto/articles/circle-internet-group-crcl-see-031742579.html",
+          "date": "2026-12-09",
           "publisher": "Simply Wall St."
+        },
+        {
+          "title": "Crypto Futures Traders on ICE Will Be Able to Post USDC From Dec. 21",
+          "url": "https://finance.yahoo.com/markets/crypto/articles/crypto-futures-traders-ice-able-114558951.html",
+          "date": "2026-12-08",
+          "publisher": "Unchained"
         }
       ]
     },
     {
-      "ticker": "ZM",
-      "nameKo": "줌 커뮤니케이션스",
-      "nameEn": "ZOOM COMMUNICATIONS INC",
-      "ratePct": 5.93,
-      "price": 94.245,
-      "amountUsd": 89994174,
-      "industry": "Software - Application",
-      "industryKo": "응용 소프트웨어",
+      "ticker": "BMNR",
+      "nameKo": "비트마인 이머전 테크놀로지스",
+      "nameEn": "BITMINE IMMERSION TECHNOLOGIES INC",
+      "ratePct": 7.34,
+      "price": 12.505,
+      "amountUsd": 110034209,
+      "industry": null,
+      "industryKo": null,
       "story": {
         "headline": "",
         "detail": "기사로는 이유를 찾지 못했다",
@@ -602,144 +667,252 @@ window.MOVERS_DATA = {
       },
       "news": [
         {
-          "title": "SuccessKPI Named Visionary Leader and Positioned as Top 5 WEM Vendor in the 2026 Frost Radar™ for Workforce Engagement Management",
-          "url": "https://finance.yahoo.com/technology/ai/articles/successkpi-named-visionary-leader-positioned-121300119.html",
+          "title": "BMNR Stock Hits Lowest Level Since Ethereum Treasury Pivot: Retail Traders Turn On Chairman Tom Lee",
+          "url": "https://finance.yahoo.com/markets/crypto/articles/bmnr-stock-hits-lowest-level-185118087.html",
           "date": "2026-12-08",
-          "publisher": "GlobeNewswire"
+          "publisher": "Stocktwits"
+        },
+        {
+          "title": "Bitmine's Tom Lee Makes the Case for Ethereum as a Store of Value. Here's Why He's Wrong.",
+          "url": "https://finance.yahoo.com/markets/crypto/articles/bitmines-tom-lee-makes-case-125002828.html",
+          "date": "2026-12-08",
+          "publisher": "Motley Fool"
+        },
+        {
+          "title": "'Fire, Ready, Aim': Tom Lee Buys the Ethereum Dip Through the Quantum Crash",
+          "url": "https://finance.yahoo.com/markets/crypto/articles/fire-ready-aim-tom-lee-162506784.html",
+          "date": "2026-12-07",
+          "publisher": "decrypt"
+        },
+        {
+          "title": "Bitmine Adds 8,623 ETH as Tom Lee Ties Crypto’s Drop to Big Tech’s Joint Post-Quantum Statement",
+          "url": "https://finance.yahoo.com/markets/crypto/articles/bitmine-adds-8-623-eth-161521542.html",
+          "date": "2026-12-07",
+          "publisher": "Unchained"
+        },
+        {
+          "title": "Bitmine Purchases More Ethereum Despite Volatility",
+          "url": "https://finance.yahoo.com/markets/crypto/articles/bitmine-purchases-more-ethereum-despite-142000290.html",
+          "date": "2026-12-07",
+          "publisher": "CryptoProwl"
         }
       ]
     },
     {
-      "ticker": "NTSK",
-      "nameKo": "넷스코프",
-      "nameEn": "NETSKOPE INC",
-      "ratePct": 5.61,
-      "price": 36.92,
-      "amountUsd": 87410241,
+      "ticker": "NAVN",
+      "nameKo": "NAVAN INC",
+      "nameEn": "NAVAN INC",
+      "ratePct": 19.91,
+      "price": 34.475,
+      "amountUsd": 109582856,
       "industry": null,
       "industryKo": null,
       "story": {
-        "headline": "AI 확산에 사이버보안 주목, 직접 재료는 불분명",
-        "detail": "오픈AI의 연간 매출이 약 500억 달러로 보도되며 AI가 쓰는 데이터를 지키는 보안 기업이 다시 주목받고 있다. 넷스코프를 직접 다룬 오늘 기사는 없다.",
-        "quote": "OpenAI reporting about US$50b in annualized revenue has put digital security back under the spotlight.",
-        "quoteFrom": 0,
+        "headline": "3분기 호실적과 첫 GAAP 흑자, 연간 전망 상향",
+        "detail": "나반은 3분기 매출이 40% 늘어 2억 7,300만 달러였고 처음으로 GAAP(회계기준) 영업이익이 흑자로 전환했다. 회계 2027 전망도 올렸고 대기업 고객 확보가 가장 좋았다. Zacks는 이익이 23.08%, 매출이 7.53% 예상을 웃돌았다고 전했다. 오펜하이머와 모건스탠리가 목표주가를 각각 $40, $42로 올렸다.",
+        "quote": "AI-generated: Navan Inc (NAVN) posted 40% revenue growth to $273 million, turned its first positive GAAP operating income, and raised fiscal 2027 guidance while landing its strongest enterprise quarter yet.",
+        "quoteFrom": 4,
         "others": [],
         "refs": [
-          0
-        ]
-      },
-      "news": [
-        {
-          "title": "Top 3 Cybersecurity Stocks With Revenue Growth Over 11%",
-          "url": "https://finance.yahoo.com/technology/ai/articles/top-3-cybersecurity-stocks-revenue-011128193.html",
-          "date": "2026-12-05",
-          "publisher": "Simply Wall St."
-        }
-      ]
-    },
-    {
-      "ticker": "BAH",
-      "nameKo": "부즈 알렌 해밀턴 홀딩",
-      "nameEn": "BOOZ ALLEN HAMILTON HLDG CORP",
-      "ratePct": 6.12,
-      "price": 112.175,
-      "amountUsd": 76130368,
-      "industry": "Consulting Services",
-      "industryKo": "컨설팅",
-      "story": {
-        "headline": "정부 사이버보안 사업 관심 속 현금흐름 대비 저평가론",
-        "detail": "부즈 알렌은 직전 거래일 거래량이 늘며 4.5% 올랐고, 정부 사이버보안 사업이 주목받으며 최근 12% 급등했다는 분석이 있다. 현금흐름 기준 30% 저평가라는 평가도 나왔다. 오늘 상승을 직접 설명한 기사는 없다.",
-        "quote": "After that kind of run and with fresh attention on its government cybersecurity work, the issue is whether the current share price lines up with the cash the business is expected to generate.",
-        "quoteFrom": 1,
-        "others": [],
-        "refs": [
-          1,
-          0
-        ]
-      },
-      "news": [
-        {
-          "title": "Booz Allen (BAH) Surges 4.5%: Is This an Indication of Further Gains?",
-          "url": "https://www.nasdaq.com/articles/booz-allen-bah-surges-45-indication-further-gains",
-          "date": "2026-12-07",
-          "publisher": "Zacks"
-        },
-        {
-          "title": "Booz Allen Hamilton (BAH) Stock Looks 30% Undervalued On Cash Flow",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/booz-allen-hamilton-bah-stock-061926141.html",
-          "date": "2026-12-05",
-          "publisher": "Simply Wall St."
-        }
-      ]
-    },
-    {
-      "ticker": "RBRK",
-      "nameKo": "루브릭",
-      "nameEn": "RUBRIK INC",
-      "ratePct": 6.82,
-      "price": 118,
-      "amountUsd": 49351612,
-      "industry": "Software - Infrastructure",
-      "industryKo": "인프라 소프트웨어",
-      "story": {
-        "headline": "연간 매출 전망 상향과 NSA 암호 표준 이슈",
-        "detail": "3분기 매출은 4억 6,151만 달러였고 순손실은 줄었다. NSA가 새 암호 표준 도입을 서두르라고 한 점도 업종 관심을 높였다. 최근 30일 15.98% 올라 과열 부담이 있다는 분석도 있다.",
-        "quote": "Rubrik raised its full year fiscal 2027 revenue outlook to US$1.732b to US$1.734b after reporting third quarter revenue of US$461.51 million and a smaller net loss compared with a year earlier.",
-        "quoteFrom": 0,
-        "others": [],
-        "refs": [
+          4,
+          5,
           0,
           1
         ]
       },
       "news": [
         {
-          "title": "Should Raised Revenue Outlook Require Action From Rubrik (RBRK) Investors?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/raised-revenue-outlook-require-action-070615879.html",
-          "date": "2026-12-06",
-          "publisher": "Simply Wall St."
+          "title": "Oppenheimer Adjusts Price Target on Navan to $40 From $35, Maintains Outperform Rating",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/oppenheimer-adjusts-price-target-navan-134927431.html",
+          "date": "2026-12-09",
+          "publisher": "MT Newswires"
         },
         {
-          "title": "Rubrik (RBRK) Could Be 16% Overvalued As Guidance And Earnings Lift Sentiment",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/rubrik-rbrk-could-16-overvalued-060731612.html",
-          "date": "2026-12-06",
-          "publisher": "Simply Wall St."
+          "title": "Morgan Stanley Adjusts Price Target on Navan to $42 From $38, Maintains Overweight Rating",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/morgan-stanley-adjusts-price-target-114655338.html",
+          "date": "2026-12-09",
+          "publisher": "MT Newswires"
         },
         {
-          "title": "Rubrik (RBRK) Stock Looks Reasonable With Cash Flow Support",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/rubrik-rbrk-stock-looks-reasonable-051520253.html",
-          "date": "2026-12-06",
-          "publisher": "Simply Wall St."
+          "title": "Update: Navan Shares Rise Pre-Bell After Fiscal Q3 Adjusted Earnings, Revenue Beat Consensus",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/navan-shares-rise-pre-bell-094125796.html",
+          "date": "2026-12-09",
+          "publisher": "MT Newswires"
+        },
+        {
+          "title": "Navan Q3 Earnings Call Highlights",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/navan-q3-earnings-call-highlights-011346603.html",
+          "date": "2026-12-09",
+          "publisher": "MarketBeat"
+        },
+        {
+          "title": "Navan Inc (NAVN) Q3 2027 Earnings Call Highlights: Revenue Surges 40% as First GAAP Profit ...",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/navan-inc-navn-q3-2027-002023174.html",
+          "date": "2026-12-09",
+          "publisher": "GuruFocus.com"
+        },
+        {
+          "title": "Navan (NAVN) Q3 Earnings and Revenues Surpass Estimates",
+          "url": "https://www.nasdaq.com/articles/navan-navn-q3-earnings-and-revenues-surpass-estimates",
+          "date": "2026-12-08",
+          "publisher": "Zacks"
+        },
+        {
+          "title": "Navan stock climbs 12% on revenue beat and raised outlook",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/navan-stock-climbs-12-revenue-220001048.html",
+          "date": "2026-12-08",
+          "publisher": "Investing.com"
+        },
+        {
+          "title": "Navan Fiscal Q3 Adjusted Earnings, Revenue Rise",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/navan-fiscal-q3-adjusted-earnings-214440713.html",
+          "date": "2026-12-08",
+          "publisher": "MT Newswires"
         }
       ]
     },
     {
-      "ticker": "CRE",
-      "nameKo": "크리에이트 엔터프라이즈",
-      "nameEn": "CRE8 ENTERPRISE LTD",
-      "ratePct": 33.3,
-      "price": 3.1593,
-      "amountUsd": 47817557,
-      "industry": null,
-      "industryKo": null,
+      "ticker": "DNTH",
+      "nameKo": "다이앤서스 테라퓨틱스",
+      "nameEn": "DIANTHUS THERAPEUTICS INC",
+      "ratePct": 14.6,
+      "price": 92.93,
+      "amountUsd": 97335254,
+      "industry": "Biotechnology",
+      "industryKo": "바이오테크",
       "story": {
-        "headline": "상반기 순이익 두 배 이상 증가 발표",
-        "detail": "순이익은 1,830만 홍콩달러로 두 배 넘게 늘었다. 소형주라 변동성에 유의해야 한다.",
-        "quote": "Revenue increased by approximately 89.3% from approximately HK$58.8 million for the six months ended June 30, 2025 to approximately HK$111.3 million (US$14.2 million) for the six months ended June 30, 2026 mainly due to the in",
+        "headline": "2상 시험서 주요 평가지표 충족",
+        "detail": "다이앤서스는 다초점 운동신경병증(MMN) 환자 대상 claseprubart 2상에서 주요 평가지표를 충족했다고 밝혔다. 300mg과 600mg을 2주마다 피하 투여해 17주차 악력 개선과 임상 악화 예방에서 통계적으로 유의한 효과가 나왔다. 이 결과로 주가가 올랐다. 다만 이후 3상과 허가 과정이 남아 있다.",
+        "quote": "The trial met its key endpoints, with both the 300 mg and 600 mg subcutaneous doses administered every two weeks producing statistically significant and clinically meaningful improvements in grip strength and prevention of clinical deterioration at Week 17.",
         "quoteFrom": 0,
-        "others": [],
+        "others": [
+          {
+            "n": 1,
+            "line": "아르젠엑스와 경쟁하며 하락세 반전"
+          }
+        ],
         "refs": [
-          0
+          0,
+          3,
+          5
         ]
       },
       "news": [
         {
-          "title": "Cre8 Enterprise Limited Announces Its First Half 2026 Unaudited Financial Results with Net Income More Than Double to HK$18.3 million",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/cre8-enterprise-limited-announces-first-110000026.html",
+          "title": "Dianthus Therapeutics Shares Rise 21% as Phase 2 Claseprubart Trial Meets Key Endpoints",
+          "url": "https://finance.yahoo.com/healthcare/articles/dianthus-therapeutics-shares-rise-21-143306033.html",
+          "date": "2026-12-09",
+          "publisher": "InvestorsHub"
+        },
+        {
+          "title": "How Dianthus, Up 16%, Is Taking On Argenx And Reversing Its Losing Spree",
+          "url": "https://finance.yahoo.com/m/8c4c184a-5645-39ae-8c2d-ef05b9defe07/how-dianthus%2C-up-16%25%2C-is.html",
+          "date": "2026-12-09",
+          "publisher": "Investor's Business Daily"
+        },
+        {
+          "title": "Sector Update: Healthcare",
+          "url": "https://finance.yahoo.com/healthcare/articles/sector-healthcare-135925115.html",
+          "date": "2026-12-09",
+          "publisher": "MT Newswires"
+        },
+        {
+          "title": "Dianthus Therapeutics stock jumps 21% on positive MMN trial data",
+          "url": "https://finance.yahoo.com/healthcare/articles/dianthus-therapeutics-stock-jumps-21-131619939.html",
+          "date": "2026-12-09",
+          "publisher": "Investing.com"
+        },
+        {
+          "title": "Dianthus Therapeutics' Claseprubart Shows Improvements in Patients With Rare Autoimmune Condition in Phase 2 Trial",
+          "url": "https://finance.yahoo.com/healthcare/articles/dianthus-therapeutics-apos-claseprubart-shows-125429336.html",
+          "date": "2026-12-09",
+          "publisher": "MT Newswires"
+        },
+        {
+          "title": "Dianthus Therapeutics Announces Positive Data for Claseprubart From the Phase 2 MoMeNtum Trial in Multifocal Motor Neuropathy, With Statistically Significant Improvements in Grip Strength and Prevention of Clinical Deterioration",
+          "url": "https://finance.yahoo.com/healthcare/articles/dianthus-therapeutics-announces-positive-data-120000767.html",
+          "date": "2026-12-09",
+          "publisher": "GlobeNewswire"
+        },
+        {
+          "title": "Dianthus Therapeutics to Host Conference Call and Webcast to Discuss Results From the Phase 2 MoMeNtum Trial of Claseprubart in Multifocal Motor Neuropathy (MMN)",
+          "url": "https://finance.yahoo.com/healthcare/articles/dianthus-therapeutics-host-conference-call-210100657.html",
           "date": "2026-12-08",
           "publisher": "GlobeNewswire"
         }
       ]
+    },
+    {
+      "ticker": "MOBX",
+      "nameKo": "모빅스 랩스",
+      "nameEn": "MOBIX LABS INC",
+      "ratePct": 61.96,
+      "price": 1.515,
+      "amountUsd": 95153103,
+      "industry": null,
+      "industryKo": null,
+      "story": {
+        "headline": "군수·상업 부문 연이은 주문 발표",
+        "detail": "모빅스 랩스는 상업 운송 고객으로부터 맞춤형 커넥터 대규모 주문을 받았다고 밝혔다. 전날에는 군용 필터 커넥터의 여섯 자리 달러(수십만 달러) 규모 재주문도 발표했다. 다만 주문 금액이 크지 않아 지속성은 확인이 필요하다.",
+        "quote": "The order comes one day after the Company announced a military order for custom filtered connectors, giving Mobix Labs back-to-back wins across its defense and commercial markets.",
+        "quoteFrom": 0,
+        "others": [],
+        "refs": [
+          0,
+          2
+        ]
+      },
+      "news": [
+        {
+          "title": "Mobix Labs Wins Again: Significant Commercial Order Follows Yesterday's Defense Deal",
+          "url": "https://finance.yahoo.com/technology/articles/mobix-labs-wins-again-significant-144000491.html",
+          "date": "2026-12-09",
+          "publisher": "Business Wire"
+        },
+        {
+          "title": "Back-to-Back Wins: Mobix Labs Secures Significant Order Following Yesterday's Announced Defense Deal",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/back-back-wins-mobix-labs-120000369.html",
+          "date": "2026-12-09",
+          "publisher": "Business Wire"
+        },
+        {
+          "title": "Mobix Labs Receives Six-Figure Repeat Order From US Defence Contractor for EMI Filtered Connectors",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/mobix-labs-receives-six-figure-150058194.html",
+          "date": "2026-12-08",
+          "publisher": "InvestorsHub"
+        },
+        {
+          "title": "Mobix Labs Scores Another Six-Figure Military Order, Fueling Defense Momentum",
+          "url": "https://finance.yahoo.com/technology/articles/mobix-labs-scores-another-six-144000570.html",
+          "date": "2026-12-08",
+          "publisher": "GlobeNewswire"
+        },
+        {
+          "title": "Mobix Labs Secures Additional Six-Figure Military Order, Accelerating Defense Momentum",
+          "url": "https://finance.yahoo.com/technology/articles/mobix-labs-secures-additional-six-130500649.html",
+          "date": "2026-12-08",
+          "publisher": "Business Wire"
+        }
+      ]
+    },
+    {
+      "ticker": "MDGL",
+      "nameKo": "매드리걸 파머슈티컬스",
+      "nameEn": "MADRIGAL PHARMACEUTICALS INC",
+      "ratePct": 9.67,
+      "price": 477.4701,
+      "amountUsd": 88425553,
+      "industry": "Biotechnology",
+      "industryKo": "바이오테크",
+      "story": {
+        "headline": "",
+        "detail": "기사로는 이유를 찾지 못했다",
+        "quote": "",
+        "quoteFrom": -1,
+        "others": [],
+        "refs": []
+      },
+      "news": []
     }
   ]
 };
