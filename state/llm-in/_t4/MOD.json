@@ -8,12 +8,6 @@
    "publisher": "Zacks"
   },
   {
-   "title": "Modexus' Earnings Linearity Beats Industry: Should You Buy MOD Stock?",
-   "url": "https://www.nasdaq.com/articles/modexus-earnings-linearity-beats-industry-should-you-buy-mod-stock",
-   "date": "2026-12-07",
-   "publisher": "Zacks"
-  },
-  {
    "title": "Update: Modexus Solutions Shares Rise After Agreeing to $14.5 Billion Takeover by Samsung Electronics",
    "url": "https://finance.yahoo.com/markets/stocks/articles/modexus-solutions-shares-rise-agreeing-194410515.html",
    "date": "2026-12-09",
@@ -57,6 +51,18 @@
   }
  ],
  "filings": [
+  {
+   "form": "8-K",
+   "filingDate": "2026-12-09",
+   "itemsKo": [
+    "중요 계약 체결",
+    "임원 변동",
+    "기타 중요사건",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/67347/000110465926135799/tm2631533d1_8k.htm"
+  },
   {
    "form": "8-K",
    "filingDate": "2026-11-18",
@@ -113,16 +119,6 @@
    ],
    "isEarnings": false,
    "url": "https://www.sec.gov/Archives/edgar/data/67347/000110465926112870/tm2626618d1_8k.htm"
-  },
-  {
-   "form": "8-K",
-   "filingDate": "2026-09-17",
-   "itemsKo": [
-    "Reg FD 공시",
-    "재무제표·첨부"
-   ],
-   "isEarnings": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/67347/000110465926108614/tm2625565d1_8k.htm"
   }
  ],
  "financials": {
@@ -198,7 +194,7 @@
     "analyst": "황병준",
     "title": "[모딘 매뉴팩처링 (NYS:MOD)] Chiller Ramp-Up in progress, 모듈러 DC 업체로 확장",
     "summary": "- Modine Manufacturing Company(MOD)는 Hyperscaler 등 데이터센터 운영 업체를 대상 으로 Chiller를 중심, AHU, CDU, 정밀공조 장비 등 데이터센터 열관리(Thermal Managament) 인프라를 설계∙제조하는 열관리 플랫폼 업체. 25년 하반기부터는 AHU, CDU, 열교환기, 인클 로저를 결합한 모듈러 DC 초기 물량을 출하, 3세대 제품을 개발하는 등 데이터센터향 냉각 인프라 업체로서의 포지셔닝 강화 중- 동사는 이미 Chiller 중심 생산 Ramp-Up이 진행 중. 27~29년 예정된 $40억 규모 LTA 소 화를 위한 선제 증설 본격화. 26.1H 기준 Grenada(5개), Dallas(5개), Jefferson(2개)의 12 개 Chiller 생산 라인과 Franklin 복합 생산 라인(Chiller+AHU+CDU 등 포괄)이 가동 중. 27년 상 반기 말까지 총 20개의 Chiller 생산 라인이 Set-Up될 예정. 해당 Capa는 DC 부문 매출 $40억을 커버할 수 있는 용량(cf. TTM DC 매출 $13억)",
-    "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlqziiziqilciigcgxegec.pdf",
+    "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlqziiziqilciigcgxegee.pdf",
     "pages": "5"
    }
   ]

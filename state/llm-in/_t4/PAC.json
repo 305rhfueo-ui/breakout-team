@@ -1,0 +1,113 @@
+{
+ "ticker": "PAC",
+ "news": [
+  {
+   "title": "Grupo Aeroportuario del Pacífico Reports 1.2% Decrease in November 2026 Passenger Traffic",
+   "url": "https://www.nasdaq.com/articles/grupo-aeroportuario-del-pacifico-reports-12-decrease-november-2026-passenger-traffic",
+   "date": "2026-12-07",
+   "publisher": "Fintel"
+  },
+  {
+   "title": "Grupo Aeroportuario del Pacífico Announces Dividend Payment Date of November 6, 2026",
+   "url": "https://www.nasdaq.com/articles/grupo-aeroportuario-del-pacifico-announces-dividend-payment-date-november-6-2026",
+   "date": "2026-10-28",
+   "publisher": "Fintel"
+  },
+  {
+   "title": "Grupo Aeroportuario del Pacífico: 3 Key Takeaways for Long-Term Investors",
+   "url": "https://www.nasdaq.com/articles/grupo-aeroportuario-del-pacifico-3-key-takeaways-long-term-investors",
+   "date": "2026-10-21",
+   "publisher": "The Motley Fool"
+  },
+  {
+   "title": "GAP (PAC) Q3 2026 Earnings Call Transcript",
+   "url": "https://www.nasdaq.com/articles/gap-pac-q3-2026-earnings-call-transcript",
+   "date": "2026-10-21",
+   "publisher": "The Motley Fool"
+  },
+  {
+   "title": "What Grupo Aeroportuario Del Pacifico (PAC) Said on Its Q3 Earnings Call",
+   "url": "https://www.nasdaq.com/articles/what-grupo-aeroportuario-del-pacifico-pac-said-its-q3-earnings-call",
+   "date": "2026-10-20",
+   "publisher": "MarketBeat"
+  },
+  {
+   "title": "Grupo Aeroportuario del Pacifico (PAC) Surges 4.5%: Is This an Indication of Further Gains?",
+   "url": "https://www.nasdaq.com/articles/grupo-aeroportuario-del-pacifico-pac-surges-45-indication-further-gains",
+   "date": "2026-10-06",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Banco Bradesco BBI S.A Upgrades Grupo Aeroportuario del Pacífico, S.A.B. de C.V. - Depositary Receipt (PAC)",
+   "url": "https://www.nasdaq.com/articles/banco-bradesco-bbi-sa-upgrades-grupo-aeroportuario-del-pacifico-sab-de-cv-depositary",
+   "date": "2026-05-06",
+   "publisher": "Fintel"
+  },
+  {
+   "title": "Grupo Aeroportuario PAC Earnings Call Transcript",
+   "url": "https://www.nasdaq.com/articles/grupo-aeroportuario-pac-earnings-call-transcript",
+   "date": "2026-04-20",
+   "publisher": "The Motley Fool"
+  },
+  {
+   "title": "Grupo Aeroportuario del Pacifico Reports a Passenger Traffic Decrease in November 2026 of 1.2% Compared to 2025",
+   "url": "https://finance.yahoo.com/news/grupo-aeroportuario-del-pacifico-reports-222200346.html",
+   "date": "2026-12-04",
+   "publisher": "GlobeNewswire",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Grupo Aeroportuario del Pacifico Shares Rise After Morgan Stanley Upgrade",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/grupo-aeroportuario-del-pacifico-shares-202255605.html",
+   "date": "2026-12-02",
+   "publisher": "MT Newswires",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Morgan Stanley Upgrades Grupo Aeroportuario del Pacifico SAB de CV to Overweight From Equalweight",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/morgan-stanley-upgrades-grupo-aeroportuario-121807790.html",
+   "date": "2026-12-02",
+   "publisher": "MT Newswires",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Grupo Aeroportuario del Pacifico Announces the Results of the Initial Public Offering of FIBRA GAP, Totaling PS. 7,820.1 Million",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/grupo-aeroportuario-del-pacifico-announces-234500247.html",
+   "date": "2026-11-27",
+   "publisher": "GlobeNewswire",
+   "via": "Yahoo"
+  }
+ ],
+ "filings": [],
+ "financials": null,
+ "krReports": null,
+ "site": {
+  "targetStatus": false,
+  "saleCy": 7.49,
+  "saleNy": 12.84,
+  "epsCy": -1.1,
+  "epsNy": 9.38,
+  "cyTrend": -8.77,
+  "nyTrend": -1.71,
+  "newHigh52": false,
+  "bbCenterBrk5d": false,
+  "fs": {
+   "sale": [
+    16.29,
+    19.43,
+    25.67
+   ],
+   "ni": [
+    22.15,
+    34.56,
+    -25.38
+   ],
+   "opm": [
+    44.16,
+    44.47,
+    42
+   ],
+   "updated": "2026-09-08 07:13:48"
+  }
+ }
+}

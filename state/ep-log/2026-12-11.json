@@ -1,0 +1,95 @@
+{
+  "date": "2026-12-11",
+  "items": [
+    {
+      "ticker": "FEIM",
+      "price": 78.62999725341797,
+      "category": 1,
+      "confidence": "medium"
+    },
+    {
+      "ticker": "POOL",
+      "price": 215,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "VAC",
+      "price": 125.31999969482422,
+      "category": 1,
+      "confidence": "high"
+    },
+    {
+      "ticker": "KNSA",
+      "price": 101.16999816894531,
+      "category": 3,
+      "confidence": "medium"
+    },
+    {
+      "ticker": "FWONA",
+      "price": 108.62000274658203,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "SPHR",
+      "price": 145.0500030517578,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "MOD",
+      "price": 253,
+      "category": 3,
+      "confidence": "high"
+    },
+    {
+      "ticker": "TKO",
+      "price": 208.36000061035156,
+      "category": 5,
+      "confidence": "medium"
+    },
+    {
+      "ticker": "PAC",
+      "price": 218.86000061035156,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "FWONK",
+      "price": 111.69999694824219,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "WPM",
+      "price": 132.85000610351562,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "VEON",
+      "price": 74.72000122070312,
+      "category": 3,
+      "confidence": "low"
+    },
+    {
+      "ticker": "COKE",
+      "price": 206.99000549316406,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "GRAL",
+      "price": 100.54000091552734,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "SLAB",
+      "price": 225.1999969482422,
+      "category": 6,
+      "confidence": "low"
+    }
+  ]
+}

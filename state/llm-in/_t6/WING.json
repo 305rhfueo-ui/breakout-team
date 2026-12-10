@@ -1,0 +1,783 @@
+{
+ "ticker": "WING",
+ "date": "2026-12-11",
+ "session": "2026-12-10",
+ "source": "list",
+ "plan": {
+  "ticker": "WING",
+  "name": "윙스톱",
+  "sector": "Consumer Cyclical",
+  "industry": "Restaurants",
+  "price": 149.25999450683594,
+  "grade": "C",
+  "state": "pre",
+  "pivot": 179.09,
+  "stop": 169.49,
+  "distToPivotPct": -16.66,
+  "distToPivotAdr": -2.59,
+  "riskPerSharePct": 5.36,
+  "adrPct": 6.43,
+  "extensionAdr": -0.96,
+  "breakDate": null,
+  "metrics": {
+   "baseBars": 27,
+   "baseWeeks": 5.4,
+   "depthPct": 21.1,
+   "priorMovePct": 86.9,
+   "higherLows": 0,
+   "contraction": 0.91,
+   "closeRange10Adr": 1.6,
+   "surf10": -0.96,
+   "surf20": -0.67,
+   "slope20": -2.03,
+   "baseLow": 141.3,
+   "lastSwingLow": 141.3
+  },
+  "reasons": [
+   "선행 상승 +87%",
+   "베이스 5.4주",
+   "깊이 21.1%",
+   "✗ 저점 상승 0회",
+   "진폭 0.91배 · 10일 종가폭 1.6 ADR",
+   "✗ 10일선 -1 ADR · 20일선 -0.7 ADR",
+   "✗ 20일선 기울기 -2.03%"
+  ],
+  "earnings": null
+ },
+ "site": {
+  "rs": {
+   "m1": {
+    "v": -0.019228314058592558,
+    "pct": 27.908025247971146
+   },
+   "m3": {
+    "v": 0.5814141822807437,
+    "pct": 99.50405770964834
+   },
+   "m6": {
+    "v": 0.09889474429079201,
+    "pct": 44.860234445446345
+   }
+  },
+  "ret1m": -10.29,
+  "ret3m": 48,
+  "ret6m": -4.3,
+  "marketCap": "4.21B",
+  "volx": 0.74,
+  "volSurgeWk": 0.74,
+  "high52": 49.73,
+  "newHigh52": false,
+  "adr": 6.43,
+  "div50": 4.1,
+  "div200": 0.78,
+  "targetStatus": false,
+  "saleCy": 7.16,
+  "saleNy": 14.5,
+  "epsCy": 1.59,
+  "epsNy": 20.91,
+  "cyTrend": -6.28,
+  "nyTrend": -5.49,
+  "est": {
+   "cyCur": 4.14467,
+   "cy30": 4.42217,
+   "nyCur": 5.01112,
+   "ny30": 5.30221
+  },
+  "fs": {
+   "sale": [
+    6.44,
+    7.38,
+    8.57
+   ],
+   "ni": [
+    16.91,
+    -67.61,
+    0.03
+   ],
+   "opm": [
+    29.44,
+    27.44,
+    26.66
+   ],
+   "updated": "2026-09-09 06:33:58"
+  },
+  "qualifiedBy": [
+   "3mo"
+  ],
+  "top2Since": {
+   "m1": null,
+   "m3": "2026-12-08",
+   "m6": null
+  },
+  "top2Streak": {
+   "m1": 0,
+   "m3": 3,
+   "m6": 0
+  }
+ },
+ "eye": null,
+ "detail": {
+  "fetchedAt": "2026-12-11",
+  "nameKo": "윙스톱",
+  "nameEn": "WINGSTOP INC",
+  "financials": {
+   "profitLabel": "영업이익",
+   "marginLabel": "영업이익률",
+   "unit": "USD",
+   "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001636222&type=10-Q",
+   "quarters": [
+    {
+     "periodEnd": "2026-09-26",
+     "derived": false,
+     "revenue": 185131000,
+     "profit": 50695000,
+     "netIncome": 29104000,
+     "margin": 27.4,
+     "yoy": {
+      "revenue": 5.3,
+      "profit": 3.5,
+      "netIncome": 2.2,
+      "priorEnd": "2025-09-27"
+     }
+    },
+    {
+     "periodEnd": "2026-06-27",
+     "derived": false,
+     "revenue": 185564000,
+     "profit": 54631000,
+     "netIncome": 31288000,
+     "margin": 29.4,
+     "yoy": {
+      "revenue": 6.4,
+      "profit": 20.8,
+      "netIncome": 16.9,
+      "priorEnd": "2025-06-28"
+     }
+    },
+    {
+     "periodEnd": "2026-03-28",
+     "derived": false,
+     "revenue": 183725000,
+     "profit": 50408000,
+     "netIncome": 29883000,
+     "margin": 27.4,
+     "yoy": {
+      "revenue": 7.4,
+      "profit": 31.7,
+      "netIncome": -67.6,
+      "priorEnd": "2025-03-29"
+     }
+    },
+    {
+     "periodEnd": "2025-12-27",
+     "derived": true,
+     "revenue": 175694000,
+     "profit": 46835000,
+     "netIncome": 26761000,
+     "margin": 26.7,
+     "yoy": {
+      "revenue": 8.6,
+      "profit": 11.9,
+      "netIncome": 0,
+      "priorEnd": "2024-12-28"
+     }
+    }
+   ]
+  },
+  "news": {
+   "items": [
+    {
+     "title": "Why Wingstop Rallied in October",
+     "url": "https://www.nasdaq.com/articles/why-wingstop-rallied-october",
+     "date": "2026-11-05",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "Here is What to Know Beyond Why Wingstop Inc. (WING) is a Trending Stock",
+     "url": "https://www.nasdaq.com/articles/here-what-know-beyond-why-wingstop-inc-wing-trending-stock",
+     "date": "2026-11-05",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Why Wingstop Stock Keeps Going Up",
+     "url": "https://www.nasdaq.com/articles/why-wingstop-stock-keeps-going",
+     "date": "2026-11-02",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "Wingstop: 3 Key Takeaways for Long-Term Investors",
+     "url": "https://www.nasdaq.com/articles/wingstop-3-key-takeaways-long-term-investors",
+     "date": "2026-10-29",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "What Wingstop (WING) Said on Its Q3 Earnings Call",
+     "url": "https://www.nasdaq.com/articles/what-wingstop-wing-said-its-q3-earnings-call",
+     "date": "2026-10-29",
+     "publisher": "MarketBeat"
+    },
+    {
+     "title": "Wingstop Inc. Reports Third Quarter 2026 Revenue of $185.1 million",
+     "url": "https://www.nasdaq.com/articles/wingstop-inc-reports-third-quarter-2026-revenue-1851-million",
+     "date": "2026-10-28",
+     "publisher": "Fintel"
+    },
+    {
+     "title": "Wingstop (WING) Q3 2026 Earnings Call Transcript",
+     "url": "https://www.nasdaq.com/articles/wingstop-wing-q3-2026-earnings-call-transcript",
+     "date": "2026-10-28",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "Here's What Key Metrics Tell Us About Wingstop (WING) Q3 Earnings",
+     "url": "https://www.nasdaq.com/articles/heres-what-key-metrics-tell-us-about-wingstop-wing-q3-earnings",
+     "date": "2026-10-28",
+     "publisher": "Zacks"
+    }
+   ]
+  },
+  "filings": [
+   {
+    "form": "8-K",
+    "filingDate": "2026-10-28",
+    "itemsKo": [
+     "실적 발표",
+     "기타 중요사건",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1636222/000162828026067723/wing-20261027.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-08-25",
+    "itemsKo": [
+     "임원 변동"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1636222/000162828026058878/wing-20260824.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-08-06",
+    "itemsKo": [
+     "임원 변동"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1636222/000162828026054376/wing-20260806.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-07-29",
+    "itemsKo": [
+     "실적 발표",
+     "기타 중요사건",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1636222/000162828026050401/wing-20260723.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-05-22",
+    "itemsKo": [
+     "5.03",
+     "주주총회 표결"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1636222/000163622226000020/wing-20260521.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-04-29",
+    "itemsKo": [
+     "실적 발표",
+     "기타 중요사건",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1636222/000163622226000015/wing-20260428.htm"
+   }
+  ],
+  "krReports": {
+   "total": 2,
+   "reports": [
+    {
+     "date": "2026-04-30",
+     "broker": "현대차증권",
+     "analyst": "장문영",
+     "title": "[윙스톱 (NAS:WING)] 수요 회복 점검 필요",
+     "summary": "- 1Q 소비자 지출 둔화가 지속되며 동일매장매출(SSS) 성장률은 YoY 8.7% 감소, 수요 약화가 뚜렷하게 나타난 구간- 다만, 공격적인 출점이 이를 상쇄하며 외형 성장 유지. 이번 분기 97개 매장이 순증된 가운데, 매출액은 YoY 7.4% 증가한 $1억 8,370만을 기록- 단기적으로 주가의 유의미한 반등보다 박스권 흐름 이어질 가능성 우세. SSSG 회복 여부가 확인되는 시점까지는 관망 전략이 유효하다고 판단",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqqqzcqxmmegzzmgcgxegee.pdf",
+     "pages": "4"
+    },
+    {
+     "date": "2026-02-20",
+     "broker": "현대차증권",
+     "analyst": "장문영",
+     "title": "[윙스톱 (NAS:WING)] 확장의 시간",
+     "summary": "- 4Q 회계상 매출은 $1.76억으로 컨센서스를 하회했으며, 동일매장매출은 전년 대비 5.8% 감소해 부진함 지속되는 모습- 출점 중심 성장과 디지털 인프라 확대를 통한 실적 개선 가능성을 감안할 때 구조적 성장 스토리는 유효한 상황- 이에 따라 단기 밸류 부담은 상당 부분 완화된 반면, 중장기적 재평가 가능성은 여전히 존재",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqqezkilqmqemgkgcgxegee.pdf",
+     "pages": "4"
+    }
+   ]
+  }
+ },
+ "detailNote": null,
+ "reportPdfs": [
+  {
+   "file": "WING-report1.pdf",
+   "broker": "현대차증권",
+   "analyst": "장문영",
+   "date": "2026-04-30",
+   "title": "[윙스톱 (NAS:WING)] 수요 회복 점검 필요",
+   "pdfUrl": "https://rreport.einfomax.co.kr/report/eqqqzcqxmmegzzmgcgxegee.pdf",
+   "pages": "4"
+  },
+  {
+   "file": "WING-report2.pdf",
+   "broker": "현대차증권",
+   "analyst": "장문영",
+   "date": "2026-02-20",
+   "title": "[윙스톱 (NAS:WING)] 확장의 시간",
+   "pdfUrl": "https://rreport.einfomax.co.kr/report/eqqezkilqmqemgkgcgxegee.pdf",
+   "pages": "4"
+  }
+ ],
+ "cnbc": [
+  {
+   "title": "Off the Charts: Investing opportunities in restaurant stocks",
+   "url": "https://www.cnbc.com/investingclub/video/2026/11/11/off-the-charts-investing-opportunities-in-restaurant-stocks.html",
+   "date": "2026-11-11",
+   "publisher": "CNBC",
+   "kind": "video"
+  }
+ ],
+ "kis": {
+  "ticker": "WING",
+  "fetchedAt": "2026-12-11",
+  "source": "한국투자증권 Open API",
+  "per": 34.92,
+  "pbr": 0,
+  "eps": 4.27,
+  "bps": 0,
+  "shares": 27053100,
+  "marketCapM": 4031,
+  "high52": 300.5373,
+  "high52Date": "2026-02-18",
+  "low52": 95.6215,
+  "low52Date": "2026-09-25",
+  "last": 149,
+  "prevClose": 156.9,
+  "nameKo": "윙스톱",
+  "nameEn": "WINGSTOP INC",
+  "listedOn": null,
+  "exchange": "나스닥",
+  "listedShares": 27053100
+ },
+ "estimates": {
+  "ticker": "WING",
+  "url": "https://finance.yahoo.com/quote/WING/analysis/",
+  "fetchedAt": "2026-12-11",
+  "source": "Yahoo Finance",
+  "periods": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "eps": 0.7,
+    "epsLow": 0.5,
+    "epsHigh": 0.83,
+    "epsYearAgo": 1,
+    "epsAnalysts": 23,
+    "epsGrowth": -29.9,
+    "epsCur": "USD",
+    "rev": 192036920,
+    "revAnalysts": 22,
+    "revYearAgo": 175694000,
+    "revGrowth": 9.3,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "eps": 1.21,
+    "epsLow": 1.12,
+    "epsHigh": 1.36,
+    "epsYearAgo": 1.18,
+    "epsAnalysts": 18,
+    "epsGrowth": 2.4,
+    "epsCur": "USD",
+    "rev": 209270640,
+    "revAnalysts": 17,
+    "revYearAgo": 183725000,
+    "revGrowth": 13.9,
+    "revCur": "USD"
+   },
+   {
+    "period": "0y",
+    "endDate": "2026-12-31",
+    "eps": 4.14,
+    "epsLow": 3.95,
+    "epsHigh": 4.42,
+    "epsYearAgo": 4.08,
+    "epsAnalysts": 25,
+    "epsGrowth": 1.6,
+    "epsCur": "USD",
+    "rev": 746722330,
+    "revAnalysts": 25,
+    "revYearAgo": 696853000,
+    "revGrowth": 7.2,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1y",
+    "endDate": "2027-12-31",
+    "eps": 5.01,
+    "epsLow": 4.61,
+    "epsHigh": 5.92,
+    "epsYearAgo": 4.14,
+    "epsAnalysts": 25,
+    "epsGrowth": 20.9,
+    "epsCur": "USD",
+    "rev": 854986250,
+    "revAnalysts": 25,
+    "revYearAgo": 746722330,
+    "revGrowth": 14.5,
+    "revCur": "USD"
+   }
+  ],
+  "changes": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "cur": "USD",
+    "now": 0.7,
+    "d7": 0,
+    "d30": -30.9,
+    "d90": -32.6,
+    "ago90": 1.04,
+    "up7": 0,
+    "up30": 0,
+    "down7": 16,
+    "down30": 17
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "cur": "USD",
+    "now": 1.21,
+    "d7": -0.4,
+    "d30": -4.3,
+    "d90": -5.3,
+    "ago90": 1.28,
+    "up7": 0,
+    "up30": 0,
+    "down7": 8,
+    "down30": 10
+   },
+   {
+    "period": "0y",
+    "endDate": "2026-12-31",
+    "cur": "USD",
+    "now": 4.14,
+    "d7": 0.1,
+    "d30": -6.3,
+    "d90": -6.8,
+    "ago90": 4.45,
+    "up7": 0,
+    "up30": 0,
+    "down7": 20,
+    "down30": 21
+   },
+   {
+    "period": "+1y",
+    "endDate": "2027-12-31",
+    "cur": "USD",
+    "now": 5.01,
+    "d7": -0.3,
+    "d30": -5.5,
+    "d90": -6.6,
+    "ago90": 5.36,
+    "up7": 1,
+    "up30": 2,
+    "down7": 16,
+    "down30": 18
+   }
+  ],
+  "surprises": [
+   {
+    "quarter": "2026-09-30",
+    "actual": 1.08,
+    "estimate": 1.02,
+    "surprisePct": 5.7,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-06-30",
+    "actual": 1.18,
+    "estimate": 1.02,
+    "surprisePct": 15.4,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-03-31",
+    "actual": 1.18,
+    "estimate": 1.03,
+    "surprisePct": 15.1,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2025-12-31",
+    "actual": 1,
+    "estimate": 0.83,
+    "surprisePct": 20,
+    "cur": "USD"
+   }
+  ],
+  "beats": 4,
+  "ratings": {
+   "upgrades": 0,
+   "downgrades": 0,
+   "initiations": 0,
+   "ptRaised": 3,
+   "ptLowered": 10,
+   "total": 17,
+   "recent": [
+    {
+     "date": "2026-10-29",
+     "firm": "RBC Capital",
+     "action": "main",
+     "from": "Outperform",
+     "to": "Outperform",
+     "ptAction": "Raises",
+     "pt": 175,
+     "ptPrior": 150
+    },
+    {
+     "date": "2026-10-29",
+     "firm": "Citigroup",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Lowers",
+     "pt": 185,
+     "ptPrior": 191
+    },
+    {
+     "date": "2026-10-29",
+     "firm": "StoneX",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Lowers",
+     "pt": 175,
+     "ptPrior": 185
+    },
+    {
+     "date": "2026-10-29",
+     "firm": "UBS",
+     "action": "main",
+     "from": "Neutral",
+     "to": "Neutral",
+     "ptAction": "Raises",
+     "pt": 150,
+     "ptPrior": 140
+    },
+    {
+     "date": "2026-10-29",
+     "firm": "BNP Paribas",
+     "action": "reit",
+     "from": "Outperform",
+     "to": "Outperform",
+     "ptAction": "Lowers",
+     "pt": 182,
+     "ptPrior": 203
+    },
+    {
+     "date": "2026-10-29",
+     "firm": "Morgan Stanley",
+     "action": "main",
+     "from": "Overweight",
+     "to": "Overweight",
+     "ptAction": "Lowers",
+     "pt": 198,
+     "ptPrior": 202
+    },
+    {
+     "date": "2026-10-29",
+     "firm": "DA Davidson",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Maintains",
+     "pt": 180,
+     "ptPrior": 180
+    },
+    {
+     "date": "2026-10-29",
+     "firm": "Wells Fargo",
+     "action": "main",
+     "from": "Overweight",
+     "to": "Overweight",
+     "ptAction": "Raises",
+     "pt": 170,
+     "ptPrior": 165
+    },
+    {
+     "date": "2026-10-29",
+     "firm": "BTIG",
+     "action": "reit",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Maintains",
+     "pt": 265,
+     "ptPrior": 265
+    },
+    {
+     "date": "2026-10-29",
+     "firm": "Stephens & Co.",
+     "action": "reit",
+     "from": "Overweight",
+     "to": "Overweight",
+     "ptAction": "Maintains",
+     "pt": 200,
+     "ptPrior": 200
+    }
+   ]
+  },
+  "nextEarnings": {
+   "date": "2027-02-17",
+   "upcoming": true,
+   "estimated": true
+  }
+ },
+ "chart": {
+  "lastBar": "2026-12-10",
+  "numbers": {
+   "price": 149.26,
+   "ma20": 155.73,
+   "ma50": 143.56,
+   "ma150": 135.94,
+   "distMA50": 3.97,
+   "periodHigh": 388.14,
+   "pullbackFromHigh": -61.54,
+   "volRatio20": 0.77,
+   "dryUpRatio": 1.04
+  },
+  "last10": [
+   {
+    "d": "2026-11-27",
+    "o": 151.08,
+    "h": 160,
+    "l": 151.03,
+    "c": 156.75,
+    "v": 488700,
+    "clsPos": 64,
+    "gapPct": 1.52
+   },
+   {
+    "d": "2026-11-30",
+    "o": 154.21,
+    "h": 163.81,
+    "l": 153.43,
+    "c": 162.94,
+    "v": 1265600,
+    "clsPos": 92,
+    "gapPct": -1.62
+   },
+   {
+    "d": "2026-12-01",
+    "o": 162.92,
+    "h": 162.92,
+    "l": 156.46,
+    "c": 159.19,
+    "v": 779700,
+    "clsPos": 42,
+    "gapPct": -0.01
+   },
+   {
+    "d": "2026-12-02",
+    "o": 158.01,
+    "h": 168.75,
+    "l": 157.29,
+    "c": 164.59,
+    "v": 1391500,
+    "clsPos": 64,
+    "gapPct": -0.74
+   },
+   {
+    "d": "2026-12-03",
+    "o": 161.87,
+    "h": 166.6,
+    "l": 158.51,
+    "c": 163.02,
+    "v": 731700,
+    "clsPos": 56,
+    "gapPct": -1.65
+   },
+   {
+    "d": "2026-12-04",
+    "o": 164.61,
+    "h": 170.54,
+    "l": 157,
+    "c": 158.61,
+    "v": 1252500,
+    "clsPos": 12,
+    "gapPct": 0.98
+   },
+   {
+    "d": "2026-12-07",
+    "o": 161.52,
+    "h": 164.34,
+    "l": 154.8,
+    "c": 155.75,
+    "v": 1016400,
+    "clsPos": 10,
+    "gapPct": 1.83
+   },
+   {
+    "d": "2026-12-08",
+    "o": 154.81,
+    "h": 159.75,
+    "l": 151.47,
+    "c": 157.36,
+    "v": 670000,
+    "clsPos": 71,
+    "gapPct": -0.6
+   },
+   {
+    "d": "2026-12-09",
+    "o": 157.11,
+    "h": 159.33,
+    "l": 149.19,
+    "c": 156.9,
+    "v": 1133600,
+    "clsPos": 76,
+    "gapPct": -0.16
+   },
+   {
+    "d": "2026-12-10",
+    "o": 153.51,
+    "h": 154.5,
+    "l": 148.91,
+    "c": 149.26,
+    "v": 712694,
+    "clsPos": 6,
+    "gapPct": -2.16
+   }
+  ],
+  "png3m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/WING-3m.png",
+  "png6m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/WING-6m.png"
+ },
+ "market": {
+  "verdict": "yellow",
+  "ko": "🟡 10일선이 20일선을 막 넘음(0일째) — 보통 1주쯤 뒤가 더 좋았다. 지금은 지켜볼 때",
+  "finraKo": "🟢 빚내서 산 주식(마진부채)이 1년 전보다 +12.1% — 정상 범위",
+  "finraLevel": "normal"
+ },
+ "nDeep": {
+  "nVerdict": "부분 충족",
+  "headline": "새 로열티 프로그램은 아직 숫자가 없고, 매출은 신규 출점이 혼자 끌고 있다",
+  "researchedOn": "2026-11-07"
+ }
+}

@@ -1,0 +1,286 @@
+{
+ "ticker": "BIIB",
+ "sector": "Healthcare",
+ "industry": "Drug Manufacturers - General",
+ "nameKo": "바이오젠",
+ "site": {
+  "targetStatus": false,
+  "saleCy": 7.1,
+  "saleNy": 1.81,
+  "epsCy": -17.93,
+  "epsNy": 29.8,
+  "est": {
+   "cyCur": 12.54101,
+   "cy30": 12.5261,
+   "nyCur": 16.27802,
+   "ny30": 16.25326
+  },
+  "newHigh52": false,
+  "bbCenterBrk5d": false,
+  "fs": {
+   "sale": [
+    3.42,
+    1.93,
+    -7.14
+   ],
+   "ni": [
+    -84.64,
+    32.85,
+    -118.34
+   ],
+   "opm": [
+    5.52,
+    16.04,
+    4.32
+   ],
+   "updated": "2026-09-08 07:05:38"
+  },
+  "qualifiedBy": [],
+  "top2Since": {
+   "m1": "2026-12-10",
+   "m3": "2026-12-08",
+   "m6": null
+  },
+  "top2Streak": {
+   "m1": 1,
+   "m3": 3,
+   "m6": 0
+  }
+ },
+ "detail": {
+  "fetchedAt": "2026-12-11",
+  "nameKo": "바이오젠",
+  "nameEn": "BIOGEN INC",
+  "financials": {
+   "profitLabel": "영업이익",
+   "marginLabel": "영업이익률",
+   "unit": "USD",
+   "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000875045&type=10-Q",
+   "quarters": [
+    {
+     "periodEnd": "2026-09-30",
+     "derived": false,
+     "revenue": 2804100000,
+     "profit": null,
+     "netIncome": -20600000,
+     "margin": null,
+     "yoy": {
+      "revenue": 10.6,
+      "profit": null,
+      "netIncome": -104.4,
+      "priorEnd": "2025-09-30"
+     }
+    },
+    {
+     "periodEnd": "2026-06-30",
+     "derived": false,
+     "revenue": 2736000000,
+     "profit": null,
+     "netIncome": 97500000,
+     "margin": null,
+     "yoy": {
+      "revenue": 3.4,
+      "profit": null,
+      "netIncome": -84.6,
+      "priorEnd": "2025-06-30"
+     }
+    },
+    {
+     "periodEnd": "2026-03-31",
+     "derived": false,
+     "revenue": 2477800000,
+     "profit": null,
+     "netIncome": 319500000,
+     "margin": null,
+     "yoy": {
+      "revenue": 1.9,
+      "profit": null,
+      "netIncome": 32.8,
+      "priorEnd": "2025-03-31"
+     }
+    },
+    {
+     "periodEnd": "2025-12-31",
+     "derived": true,
+     "revenue": 2279400000,
+     "profit": null,
+     "netIncome": -48800000,
+     "margin": null,
+     "yoy": {
+      "revenue": -7.1,
+      "profit": null,
+      "netIncome": -118.3,
+      "priorEnd": "2024-12-31"
+     }
+    }
+   ]
+  },
+  "news": {
+   "items": [
+    {
+     "title": "May 2027 Options Now Available For Biogen (BIIB)",
+     "url": "https://www.nasdaq.com/articles/may-2027-options-now-available-biogen-biib",
+     "date": "2026-12-09",
+     "publisher": "BNK Invest"
+    },
+    {
+     "title": "Biogen Sets Insurance Reimbursement Price For Alzheimer's Drug LEQEMBI In Germany",
+     "url": "https://www.nasdaq.com/articles/biogen-sets-insurance-reimbursement-price-alzheimers-drug-leqembi-germany",
+     "date": "2026-12-08",
+     "publisher": "RTTNews"
+    },
+    {
+     "title": "Biogen Sees Path to Lupus Drug Filing After Phase 3 Skin Disease Win, SLE Setback",
+     "url": "https://www.nasdaq.com/articles/biogen-sees-path-lupus-drug-filing-after-phase-3-skin-disease-win-sle-setback",
+     "date": "2026-12-04",
+     "publisher": "MarketBeat"
+    },
+    {
+     "title": "Biogen Reports Mixed Late-Stage Results For Litifilimab In Lupus Studies",
+     "url": "https://www.nasdaq.com/articles/biogen-reports-mixed-late-stage-results-litifilimab-lupus-studies",
+     "date": "2026-12-03",
+     "publisher": "RTTNews"
+    },
+    {
+     "title": "Biogen Awaits Key Lupus Trial Results as CEO Sees Potential for 2028 Launches",
+     "url": "https://www.nasdaq.com/articles/biogen-awaits-key-lupus-trial-results-ceo-sees-potential-2028-launches",
+     "date": "2026-11-30",
+     "publisher": "MarketBeat"
+    }
+   ]
+  },
+  "filings": [
+   {
+    "form": "8-K",
+    "filingDate": "2026-10-28",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504526000094/biib-20261028.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-07-29",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504526000073/biib-20260729.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-07-01",
+    "itemsKo": [
+     "실적 발표"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504526000068/biib-20260701.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-06-10",
+    "itemsKo": [
+     "주주총회 표결"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/875045/000095015726000700/form8-k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-05-14",
+    "itemsKo": [
+     "중요 계약 체결",
+     "2.01",
+     "2.03",
+     "Reg FD 공시",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/875045/000119312526222908/d109852d8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-04-29",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504526000042/biib-20260429.htm"
+   }
+  ],
+  "krReports": {
+   "total": 0,
+   "reports": []
+  }
+ },
+ "cnbc": [
+  {
+   "title": "Our top 10 things to watch in the stock market Friday",
+   "url": "https://www.cnbc.com/investingclub/2026/12/04/our-top-10-things-to-watch-in-the-stock-market-friday.html",
+   "date": "2026-12-04",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Stocks making the biggest moves premarket: Salesforce, First Solar, Biogen",
+   "url": "https://www.cnbc.com/2026/10/12/stocks-making-the-biggest-moves-premarket-crm-fslr-biib.html",
+   "date": "2026-10-12",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Biogen is set for big gains on slate of trial data releases, JPMorgan says",
+   "url": "https://www.cnbc.com/2026/10/12/biogen-is-set-to-rally-on-slate-of-trial-data-releases-jpmorgan-says.html",
+   "date": "2026-10-12",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Novo defends diversification push as CEO eyes deals beyond obesity",
+   "url": "https://www.cnbc.com/2026/09/22/novo-nordisk-ceo-interview-weight-loss-drugs-strategy.html",
+   "date": "2026-09-22",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Novo shares slide as drugmaker lays out post-Wegovy growth strategy",
+   "url": "https://www.cnbc.com/2026/09/21/novo-nordisk-stock-sales-target-obesity-drugs.html",
+   "date": "2026-09-21",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Thursday's biggest analyst calls: Nvidia, SpaceX, AMD, Five Below, Disney, Nebius, Salesforce",
+   "url": "https://www.cnbc.com/2026/08/13/thursdays-big-wall-street-calls-include-nvidia-spacex-amd-disney.html",
+   "date": "2026-08-13",
+   "publisher": "CNBC",
+   "kind": "article"
+  }
+ ],
+ "kis": {
+  "ticker": "BIIB",
+  "fetchedAt": "2026-12-10",
+  "source": "한국투자증권 Open API",
+  "per": 129.36,
+  "pbr": 2.36,
+  "eps": 2.34,
+  "bps": 128.03,
+  "shares": 147820000,
+  "marketCapM": 44667,
+  "high52": 310.84,
+  "high52Date": "2026-12-04",
+  "low52": 160.3645,
+  "low52Date": "2026-01-20",
+  "last": 302.17,
+  "prevClose": 300.06,
+  "nameKo": "바이오젠",
+  "nameEn": "BIOGEN INC",
+  "listedOn": null,
+  "exchange": "나스닥",
+  "listedShares": 147820000
+ }
+}

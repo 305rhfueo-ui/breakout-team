@@ -1,0 +1,294 @@
+{
+ "ticker": "ANF",
+ "sector": "Consumer Cyclical",
+ "industry": "Apparel Retail",
+ "nameKo": "애버크롬비 앤드 피치",
+ "site": {
+  "targetStatus": false,
+  "saleCy": 6.49,
+  "saleNy": 5.13,
+  "epsCy": 33.32,
+  "epsNy": -1.08,
+  "est": {
+   "cyCur": 13.94507,
+   "cy30": 13.44766,
+   "nyCur": 13.79388,
+   "ny30": 13.37183
+  },
+  "newHigh52": false,
+  "bbCenterBrk5d": false,
+  "fs": {
+   "sale": [
+    4.81,
+    1.5,
+    5.36
+   ],
+   "ni": [
+    29.94,
+    -16.51,
+    -8.06
+   ],
+   "opm": [
+    19.95,
+    7.97,
+    14.13
+   ],
+   "updated": "2026-09-08 09:20:51"
+  },
+  "qualifiedBy": [
+   "1mo",
+   "6mo"
+  ],
+  "top2Since": {
+   "m1": "2026-12-10",
+   "m3": null,
+   "m6": "2026-10-26"
+  },
+  "top2Streak": {
+   "m1": 1,
+   "m3": 0,
+   "m6": 34
+  }
+ },
+ "detail": {
+  "fetchedAt": "2026-12-11",
+  "nameKo": "애버크롬비 앤드 피치",
+  "nameEn": "ABERCROMBIE & FITCH CO",
+  "financials": {
+   "profitLabel": "영업이익",
+   "marginLabel": "영업이익률",
+   "unit": "USD",
+   "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001018840&type=10-Q",
+   "quarters": [
+    {
+     "periodEnd": "2026-10-31",
+     "derived": false,
+     "revenue": 1435441000,
+     "profit": 223174000,
+     "netIncome": 164355000,
+     "margin": 15.5,
+     "yoy": {
+      "revenue": 11.2,
+      "profit": 44,
+      "netIncome": 45.5,
+      "priorEnd": "2025-11-01"
+     }
+    },
+    {
+     "periodEnd": "2026-08-01",
+     "derived": false,
+     "revenue": 1266689000,
+     "profit": 252700000,
+     "netIncome": 183720000,
+     "margin": 19.9,
+     "yoy": {
+      "revenue": 4.8,
+      "profit": 22.3,
+      "netIncome": 29.9,
+      "priorEnd": "2025-08-02"
+     }
+    },
+    {
+     "periodEnd": "2026-05-02",
+     "derived": false,
+     "revenue": 1113821000,
+     "profit": 88797000,
+     "netIncome": 67134000,
+     "margin": 8,
+     "yoy": {
+      "revenue": 1.5,
+      "profit": -12.5,
+      "netIncome": -16.5,
+      "priorEnd": "2025-05-03"
+     }
+    },
+    {
+     "periodEnd": "2026-01-31",
+     "derived": true,
+     "revenue": 1669802000,
+     "profit": 235931000,
+     "netIncome": 172130000,
+     "margin": 14.1,
+     "yoy": {
+      "revenue": 5.4,
+      "profit": -7.9,
+      "netIncome": -2.9,
+      "priorEnd": "2025-02-01"
+     }
+    }
+   ]
+  },
+  "news": {
+   "items": [
+    {
+     "title": "If You Invested $1000 in Abercrombie & Fitch 10 Years Ago, This Is How Much You'd Have Now",
+     "url": "https://www.nasdaq.com/articles/if-you-invested-1000-abercrombie-fitch-10-years-ago-how-much-youd-have-now",
+     "date": "2026-12-10",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "ANF Lifts Its 2026 Outlook. Can Growth Outlast Tariff Refund Benefits?",
+     "url": "https://www.nasdaq.com/articles/anf-lifts-its-2026-outlook-can-growth-outlast-tariff-refund-benefits",
+     "date": "2026-12-09",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Is ANF Worth Buying as Its Valuation Discount Meets Earnings Risks?",
+     "url": "https://www.nasdaq.com/articles/anf-worth-buying-its-valuation-discount-meets-earnings-risks",
+     "date": "2026-12-09",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "ANF Gains 16.6% in 1 Month. Can Strong Sales Sustain the Stock Rally?",
+     "url": "https://www.nasdaq.com/articles/anf-gains-166-1-month-can-strong-sales-sustain-stock-rally",
+     "date": "2026-12-09",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Abercrombie & Fitch Company (ANF) is Attracting Investor Attention: Here is What You Should Know",
+     "url": "https://www.nasdaq.com/articles/abercrombie-fitch-company-anf-attracting-investor-attention-here-what-you-should-know-0",
+     "date": "2026-12-02",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Bull of the Day: Abercrombie & Fitch (ANF)",
+     "url": "https://www.nasdaq.com/articles/bull-day-abercrombie-fitch-anf-0",
+     "date": "2026-12-01",
+     "publisher": "Zacks"
+    }
+   ]
+  },
+  "filings": [
+   {
+    "form": "8-K",
+    "filingDate": "2026-11-24",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1018840/000101884026000052/anf-20261124.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-08-26",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1018840/000101884026000041/anf-20260826.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-08-20",
+    "itemsKo": [
+     "임원 변동",
+     "Reg FD 공시",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1018840/000101884026000039/anf-20260818.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-06-04",
+    "itemsKo": [
+     "주주총회 표결"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1018840/000101884026000034/anf-20260603.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-05-27",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1018840/000101884026000029/anf-20260527.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-03-04",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1018840/000101884026000006/anf-20260304.htm"
+   }
+  ],
+  "krReports": {
+   "total": 0,
+   "reports": []
+  }
+ },
+ "cnbc": [
+  {
+   "title": "Jim Cramer's top 10 things to watch in the stock market Monday",
+   "url": "https://www.cnbc.com/investingclub/2026/11/30/jim-cramers-top-10-things-to-watch-in-the-stock-market-monday.html",
+   "date": "2026-11-30",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Cramer sizes up 6 retail stocks after earnings — names his 2 favorites",
+   "url": "https://www.cnbc.com/2026/11/24/jim-cramer-retail-stocks-earnings.html",
+   "date": "2026-11-24",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Wednesday's biggest analyst calls: Nvidia, Tesla, Dell, Affirm, Teva, Robinhood",
+   "url": "https://www.cnbc.com/2026/09/09/wednesday-big-analyst-calls-include-nvidia-tesla-dell-first-solar.html",
+   "date": "2026-09-09",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Monday's biggest analyst calls: Nvidia, Apple, SpaceX, Dell, Deere, Broadcom, Costco",
+   "url": "https://www.cnbc.com/2026/08/31/monday-big-wall-street-analyst-calls-like-nvidia.html",
+   "date": "2026-08-31",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Consumers are looking for the right time to buy, says Mastercard's Michelle Meyer",
+   "url": "https://www.cnbc.com/video/2026/11/30/consumers-are-looking-for-the-right-time-to-buy-says-mastercards-michelle-meyer.html",
+   "date": "2026-11-30",
+   "publisher": "CNBC",
+   "kind": "video"
+  },
+  {
+   "title": "Black Friday discounts are real but rarer, says SW Retail Advisors' Stacey Widlitz",
+   "url": "https://www.cnbc.com/video/2026/11/27/black-friday-discounts-are-real-but-rarer-says-sw-retail-advisors-stacey-widlitz.html",
+   "date": "2026-11-27",
+   "publisher": "CNBC",
+   "kind": "video"
+  }
+ ],
+ "kis": {
+  "ticker": "ANF",
+  "fetchedAt": "2026-12-10",
+  "source": "한국투자증권 Open API",
+  "per": 13.3,
+  "pbr": 5.1,
+  "eps": 13.14,
+  "bps": 34.27,
+  "shares": 41719900,
+  "marketCapM": 7289,
+  "high52": 193.48,
+  "high52Date": "2026-12-01",
+  "low52": 69.68,
+  "low52Date": "2026-05-20",
+  "last": 174.7078,
+  "prevClose": 179.5,
+  "nameKo": "애버크롬비 앤드 피치",
+  "nameEn": "ABERCROMBIE & FITCH CO",
+  "listedOn": null,
+  "exchange": "뉴욕거래소",
+  "listedShares": 41719900
+ }
+}

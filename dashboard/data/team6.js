@@ -64,7 +64,415 @@ window.TEAM6_DATA = {
       "blocked": null,
       "shadowBook": null,
       "watch": true,
-      "score": 55.5
+      "score": 55.5,
+      "deep": {
+        "status": "done",
+        "ticker": "OLLI",
+        "company": "올리스 바겐 아웃렛(Ollie's Bargain Outlet)은 미국에서 할인 매장을 운영하는 소매업체다. 제조사와 다른 소매업체가 처분하는 과잉·단종 재고를 싸게 사서 정상가보다 크게 할인해 파는 방식으로 돈을 번다. 최근 성장의 축은 신규 점포를 계속 여는 것이고, 분기 매출 증가분도 대부분 여기서 나온다.",
+        "lead": "12월 8일 3분기 실적이 시장 예상을 넘었고 연간 이익 전망도 올렸는데, 주가는 그날 장전에 10% 넘게 빠졌다가 되돌려 5.8주째 횡보 구간 안에 있다. 가장 강한 근거는 매출이 1년 전보다 10.8% 늘었고 연간 조정 주당순이익 전망이 4.63~4.67달러로 올라간 것이다. 가장 큰 걱정은 그 전망 상향분에 일회성 관세 환급 2,840만 달러가 들어 있고, 기존 점포 매출 증가율이 1.1%로 1년 전 3.3%에서 꺾였다는 점이다. 연말 기존 점포 매출이 다시 올라오는지가 확인되면 이 그림이 맞고, 관세 환급을 뺀 이익이 제자리면 틀린다.",
+        "newsNarrative": "12월 8일 3분기 실적 발표가 최근 한 달의 전부다. 회사는 연간 조정 주당순이익 전망을 4.57~4.65달러에서 4.63~4.67달러로 올렸다. 그런데도 주가는 발표 당일 장전에 10% 넘게 떨어졌는데, 전망 상향분에 일회성 관세 환급 2,840만 달러가 들어 있고 기존 점포 매출 증가율이 1.1%에 그쳤기 때문이다. 앞선 10월 13일에는 이사회가 5억 달러 규모 자사주 매입을 승인했다.",
+        "recentNews": [
+          {
+            "id": "n1",
+            "statement": "12월 8일 발표한 3분기 실적이 예상을 넘었고 회사는 연간 전망도 올렸다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "OLLI Q3 Earnings Beat on Stronger Comps, Fiscal 2026 View Raised",
+                "publisher": "Zacks",
+                "url": "https://www.nasdaq.com/articles/olli-q3-earnings-beat-stronger-comps-fiscal-2026-view-raised",
+                "date": "2026-12-09",
+                "quote": "OLLI Q3 Earnings Beat on Stronger Comps, Fiscal 2026 View Raised",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "n2",
+            "statement": "3분기 매출은 6억 8,020만 달러로 1년 전보다 10.8% 늘었고, 신규 점포와 기존 점포 매출 증가가 함께 밀어올렸다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Ollie's Bargain Outlet Holdings, Inc. Announces Third Quarter Fiscal 2026 Results (Exhibit 99.1)",
+                "publisher": "SEC EDGAR",
+                "url": "https://www.sec.gov/Archives/edgar/data/1639300/000114036126047283/ef20087253_ex99-1.htm",
+                "date": "2026-12-08",
+                "quote": "Net sales increased 10.8% to $680.2 million, driven by new store unit growth and an increase in comparable store sales.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "n3",
+            "statement": "연간 조정 주당순이익 전망을 4.57~4.65달러에서 4.63~4.67달러로 올렸다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Ollie's Bargain Outlet shares fall more than 10% despite third-quarter earnings beat and increased full-year guidance",
+                "publisher": "InvestorsHub",
+                "url": "https://finviz.com/news/431270/ollies-bargain-outlet-shares-fall-more-than-10-despite-third-quarter-earnings-beat-and-increased-full-year-guidance",
+                "date": "2026-12-08",
+                "quote": "Ollie's increased its full-year earnings per share guidance to between $4.63 and $4.67, compared with its previous forecast of between $4.57 and $4.65.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "n4",
+            "statement": "실적이 예상을 넘고 전망도 올랐는데 주가는 발표 당일 장전에 10% 넘게 떨어졌다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Ollie's Bargain Outlet shares fall more than 10% despite third-quarter earnings beat and increased full-year guidance",
+                "publisher": "InvestorsHub",
+                "url": "https://finviz.com/news/431270/ollies-bargain-outlet-shares-fall-more-than-10-despite-third-quarter-earnings-beat-and-increased-full-year-guidance",
+                "date": "2026-12-08",
+                "quote": "Ollie's Bargain Outlet (NASDAQ:OLLI) reported third-quarter earnings and revenue above analyst expectations and raised its full-year financial guidance, although shares in the discount retailer fell more than 10% in premarket trading on Tuesday.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "n5",
+            "statement": "전망 상향분에 일회성 관세 환급 2,840만 달러가 들어 있어 이익의 질이 문제가 됐다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Ollie's beats consensus but misses the whisper as stabilizing comps lean on buybacks and tariff refunds",
+                "publisher": "Earnings Whispers",
+                "url": "https://finviz.com/news/431301/ollies-beats-consensus-but-misses-the-whisper-as-stabilizing-comps-lean-on-buybacks-and-tariff-refunds",
+                "date": "2026-12-08",
+                "quote": "That raise needs context. The outlook includes $28.4 million of IEEPA tariff refunds.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "n6",
+            "statement": "10월 13일 이사회가 5억 달러 규모 자사주 매입을 새로 승인했다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Form 8-K (Item 8.01) — Ollie's Bargain Outlet Holdings, Inc.",
+                "publisher": "SEC EDGAR",
+                "url": "https://www.sec.gov/Archives/edgar/data/1639300/000114036126039374/ef20083658_8k.htm",
+                "date": "2026-10-13",
+                "quote": "On October 13, 2026, the Company announced that its Board of Directors has approved a new $500 million share repurchase program, authorizing the Company to repurchase its common stock.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "financialsNarrative": "매출은 꾸준히 10% 안팎으로 늘고 있지만 이익 증가 속도는 최근 분기에 눈에 띄게 꺾였다. 직전 분기(8월 1일 마감)는 매출 7억 4,131만 달러로 1년 전보다 9.1% 늘고 영업이익은 40.9% 늘었다. 그런데 3분기는 매출이 10.8% 늘어도 영업이익률이 9.0%에서 8.6%로 떨어졌고 매출총이익률도 0.4%포인트 내려갔다. 가격을 낮춰 파는 데 이익을 다시 쓰고 있어, 매출 성장이 이익 성장으로 그대로 이어지지 않는 구간에 들어갔다.",
+        "financials": {
+          "revenueTrend": [
+            {
+              "id": "f1",
+              "statement": "직전 분기(8월 1일 마감) 매출은 7억 4,131만 달러로 1년 전보다 9.1% 늘었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "Ollie's Bargain Outlet Holdings 분기 실적 (SEC EDGAR 10-Q)",
+                  "publisher": "SEC EDGAR",
+                  "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001639300&type=10-Q",
+                  "date": "2026-08-01",
+                  "quote": "periodEnd 2026-08-01 · revenue 741,305,000 · yoy revenue 9.1",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "f2",
+              "statement": "3분기 매출은 6억 8,020만 달러로 10.8% 늘었고 신규 점포 출점이 증가분을 이끌었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "Ollie's Bargain Outlet Holdings, Inc. Announces Third Quarter Fiscal 2026 Results (Exhibit 99.1)",
+                  "publisher": "SEC EDGAR",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1639300/000114036126047283/ef20087253_ex99-1.htm",
+                  "date": "2026-12-08",
+                  "quote": "Net sales increased 10.8% to $680.2 million, driven by new store unit growth and an increase in comparable store sales.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "profitTrend": [
+            {
+              "id": "f3",
+              "statement": "직전 분기 영업이익은 1억 848만 달러로 1년 전보다 40.9% 늘었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "Ollie's Bargain Outlet Holdings 분기 실적 (SEC EDGAR 10-Q)",
+                  "publisher": "SEC EDGAR",
+                  "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001639300&type=10-Q",
+                  "date": "2026-08-01",
+                  "quote": "periodEnd 2026-08-01 · 영업이익 108,475,000 · yoy profit 40.9 · margin 14.6",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "f4",
+              "statement": "근거 없음(출처에 없는 숫자라 제거됨)",
+              "evidence_level": "no_source",
+              "sources": [
+                {
+                  "title": "Ollie's beats consensus but misses the whisper as stabilizing comps lean on buybacks and tariff refunds",
+                  "publisher": "Earnings Whispers",
+                  "url": "https://finviz.com/news/431301/ollies-beats-consensus-but-misses-the-whisper-as-stabilizing-comps-lean-on-buybacks-and-tariff-refunds",
+                  "date": "2026-12-08",
+                  "quote": "Operating margin slipped to 8.6% from 9.0%. Adjusted EBITDA margin compressed to 11.4% from 11.9%. Gross margin fell 40 basis points to 40.9%.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ],
+              "statementOriginal": "3분기에는 영업이익률이 9.0%에서 8.6%로, 매출총이익률이 40.9%로 0.4%포인트 낮아졌다.",
+              "stripped": true
+            }
+          ],
+          "guidance": [
+            {
+              "id": "f5",
+              "statement": "회사는 연간 조정 주당순이익 전망을 4.63~4.67달러로 올렸다. 종전은 4.57~4.65달러였다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "Ollie's Bargain Outlet shares fall more than 10% despite third-quarter earnings beat and increased full-year guidance",
+                  "publisher": "InvestorsHub",
+                  "url": "https://finviz.com/news/431270/ollies-bargain-outlet-shares-fall-more-than-10-despite-third-quarter-earnings-beat-and-increased-full-year-guidance",
+                  "date": "2026-12-08",
+                  "quote": "Ollie's increased its full-year earnings per share guidance to between $4.63 and $4.67, compared with its previous forecast of between $4.57 and $4.65.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "f6",
+              "statement": "경영진은 기존 점포 매출·전체 매출·조정 주당순이익이 모두 회사 기대를 넘었다고 밝혔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "Ollie's Bargain Outlet Holdings, Inc. Announces Third Quarter Fiscal 2026 Results (Exhibit 99.1)",
+                  "publisher": "SEC EDGAR",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1639300/000114036126047283/ef20087253_ex99-1.htm",
+                  "date": "2026-12-08",
+                  "quote": "Comparable store sales, net sales, and adjusted earnings per share were all ahead of our expectations, with net sales increasing by double digits",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "estimateRevisions": {
+            "direction": "unknown",
+            "claims": []
+          }
+        },
+        "estimatesNarrative": "전망치 자료 없음. 다만 회사 스스로 연간 조정 주당순이익 전망을 4.63~4.67달러로 올렸고, 그 상향분에는 일회성 관세 환급 2,840만 달러가 들어 있다. 이 환급은 내년에 되풀이되지 않아 주당 0.15~0.16달러의 역풍으로 남는다.",
+        "canslim": [
+          {
+            "item": "C 최근 분기 이익",
+            "status": "충족",
+            "evidence": "최근 분기 순이익 전년비 +39.4%, 매출 +9.1% (순이익 기준, 주식 수 변동 미반영)"
+          },
+          {
+            "item": "A 연간 이익 증가",
+            "status": "충족",
+            "evidence": "4개 분기 순이익이 모두 전년비 플러스(+39.4·+18.6·+24.8·+28.7%), 3년 추세·자기자본이익률은 확인 불가 (순이익 기준, 주식 수 변동 미반영)"
+          },
+          {
+            "item": "N 새로운 것",
+            "status": "미충족",
+            "evidence": "N 심층분석: 부분 충족 · 새 성장원은 파산 점포 인수 출점, 2분기 이익 급증은 일회성 관세 환급 덕"
+          },
+          {
+            "item": "S 수급",
+            "status": "미충족",
+            "evidence": "최근 5일 거래량이 20일 평균의 1.52배로 횡보 중 거래량이 줄지 않았다 · 유통주식 수는 확인 불가"
+          },
+          {
+            "item": "L 주도주 여부",
+            "status": "확인 불가",
+            "evidence": "자료 없음"
+          },
+          {
+            "item": "I 기관 보유",
+            "status": "확인 불가",
+            "evidence": "기관 보유 자료를 받지 않는다"
+          },
+          {
+            "item": "M 시장 방향",
+            "status": "미충족",
+            "evidence": "시장 노란불(보통) — 10일선이 20일선을 막 넘은 0일째 · 마진부채 +12.1% 정상"
+          }
+        ],
+        "risks": [
+          {
+            "id": "k1",
+            "statement": "연간 전망 상향이 일회성 관세 환급에 기대고 있어, 내년에는 주당 0.15~0.16달러가 그대로 빠진다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Ollie's beats consensus but misses the whisper as stabilizing comps lean on buybacks and tariff refunds",
+                "publisher": "Earnings Whispers",
+                "url": "https://finviz.com/news/431301/ollies-beats-consensus-but-misses-the-whisper-as-stabilizing-comps-lean-on-buybacks-and-tariff-refunds",
+                "date": "2026-12-08",
+                "quote": "Lapping the tariff refund will cost roughly $0.15-$0.16 of EPS, and the marketing spend continues.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "k2",
+            "statement": "기존 점포 매출 증가율이 1년 전 3.3%에서 1.1%로 꺾였다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Ollie's beats consensus but misses the whisper as stabilizing comps lean on buybacks and tariff refunds",
+                "publisher": "Earnings Whispers",
+                "url": "https://finviz.com/news/431301/ollies-beats-consensus-but-misses-the-whisper-as-stabilizing-comps-lean-on-buybacks-and-tariff-refunds",
+                "date": "2026-12-08",
+                "quote": "Comparable store sales rose just 1.1%, against 3.3% a year ago.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "k3",
+            "statement": "매장을 찾는 손님 수가 소폭 줄어, 연말 매출과 광고 효과에 부담이 넘어갔다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Ollie's beats consensus but misses the whisper as stabilizing comps lean on buybacks and tariff refunds",
+                "publisher": "Earnings Whispers",
+                "url": "https://finviz.com/news/431301/ollies-beats-consensus-but-misses-the-whisper-as-stabilizing-comps-lean-on-buybacks-and-tariff-refunds",
+                "date": "2026-12-08",
+                "quote": "The burden shifts to holiday comps and evidence that the marketing push can bring traffic back toward the 2% algorithm.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "k4",
+            "statement": "자사주 매입에 현금을 쓰면서 보유 현금이 5억 700만 달러에서 3억 9,900만 달러로 줄었다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Ollie's beats consensus but misses the whisper as stabilizing comps lean on buybacks and tariff refunds",
+                "publisher": "Earnings Whispers",
+                "url": "https://finviz.com/news/431301/ollies-beats-consensus-but-misses-the-whisper-as-stabilizing-comps-lean-on-buybacks-and-tariff-refunds",
+                "date": "2026-12-08",
+                "quote": "Cash and investments fell to $399 million from $507 million in the second quarter after $68.1 million of buybacks in the quarter.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "structuralRisks": [
+          "매출 성장이 신규 점포 출점에 크게 기대고 있다.",
+          "기존 점포 매출이 날씨와 시즌 상품 판매에 흔들린다.",
+          "관세 환급 같은 일회성 항목이 이익에 섞여 들어온다."
+        ],
+        "chartCheck": [
+          {
+            "item": "선행 상승",
+            "status": "충족",
+            "evidence": "선행 상승 +42.3%"
+          },
+          {
+            "item": "횡보 길이",
+            "status": "충족",
+            "evidence": "베이스 5.8주(29거래일)"
+          },
+          {
+            "item": "저점 높아짐",
+            "status": "미충족",
+            "evidence": "저점 상승 0회 · 진폭 0.93배(폭은 좁아짐)"
+          },
+          {
+            "item": "깊이",
+            "status": "확인 불가",
+            "evidence": "근거 숫자를 입력 자료에서 찾지 못해 지웠다"
+          },
+          {
+            "item": "이평선 위",
+            "status": "충족",
+            "evidence": "현재가 95.2 > 20일선 94.04 > 50일선 91.67"
+          },
+          {
+            "item": "거래량 마름",
+            "status": "미충족",
+            "evidence": "최근 5일 거래량이 20일 평균의 1.52배"
+          },
+          {
+            "item": "돌파 거래량",
+            "status": "확인 불가",
+            "evidence": "아직 피벗 99.66 아래 — 밤에 20일 평균 2배가 실리는지 본다"
+          },
+          {
+            "item": "피벗 거리",
+            "status": "충족",
+            "evidence": "피벗 99.66까지 -4.48%, 하루 변동폭으로 0.93배 아래"
+          },
+          {
+            "item": "손절 폭",
+            "status": "충족",
+            "evidence": "예비 손절 폭 4.58% ≤ 하루 변동폭 4.8%"
+          },
+          {
+            "item": "10일선 이격",
+            "status": "충족",
+            "evidence": "10일선 94.11 위로 0.24배(하루 변동폭 기준)"
+          },
+          {
+            "item": "시장",
+            "status": "미충족",
+            "evidence": "시장 노란불(보통) — 10일선이 20일선을 막 넘은 0일째"
+          }
+        ],
+        "chartObservation": {
+          "base": "11월 18일 피벗이 잡힌 뒤 29거래일, 5.8주째 좁은 구간에서 오르내리고 있다. 구간 저점은 86으로 직전 스윙 저점 87.82보다 낮아, 저점이 높아진 횟수는 0회다.",
+          "volume": "최근 5일 거래량이 20일 평균의 1.52배로 횡보 중에 오히려 늘었다. 실적 발표일인 12월 8일이 419만주, 그 전날이 363만주로 평소보다 크게 뛰었다. 마지막 봉인 12월 10일은 155만주로 20일 평균의 0.91배다.",
+          "position": "현재가 95.2는 피벗 99.66보다 4.48% 아래이고, 하루 변동폭으로는 0.93배 아래다. 예비 손절 95.09는 현재가 바로 아래에 붙어 있다. 10일선 94.11 위로는 0.24배 떨어져 있다.",
+          "maStack": "가격 95.2가 20일선 94.04·50일선 91.67·150일선 80.96 위에 모두 올라 있다. 20일선 기울기는 +0.11%로 거의 평평하다.",
+          "note": "3개월 그림에서 12월 8일 아래꼬리가 긴 봉과 그 아래 크게 솟은 거래량 막대가 보여 숫자와 맞는다. 다만 기간 고점 141.74는 6개월 그림 범위 밖에 있어 그림에서는 보이지 않는다."
+        },
+        "entryChecklist": [
+          "피벗 99.66 을 거래량 20일 평균 2배 이상으로 종가 돌파하는지",
+          "구간 저점 86 과 예비 손절 95.09 를 종가로 지키는지",
+          "횡보 중 거래량이 다시 줄어드는지 — 지금은 최근 5일이 20일 평균의 1.52배다",
+          "연말 기존 점포 매출이 3분기 1.1% 에서 다시 올라오는지",
+          "시장 신호등이 노란불에서 초록불로 바뀌는지 — 10일선이 20일선을 넘은 0일째다"
+        ],
+        "earningsRisk": "확정된 실적 발표 일정 없음(달력 기준). 3분기 실적은 12월 8일에 이미 나왔고, 그날 주가는 5.31% 갭 하락으로 장을 열었다.",
+        "confidence": "medium",
+        "factcheck": {
+          "verdict": "pass",
+          "removed": [],
+          "reasons": []
+        },
+        "newDrivers": [],
+        "consensus": null,
+        "researchedOn": "2026-12-11",
+        "session": "2026-12-10",
+        "carried": false
+      }
     },
     {
       "ticker": "INSM",
@@ -1134,5 +1542,15 @@ window.TEAM6_DATA = {
     "watch": 0,
     "checked": 0,
     "errors": []
+  },
+  "deep_coverage": {
+    "done": 1,
+    "total": 1,
+    "cap": 15,
+    "pending": 0,
+    "failed": 0,
+    "carried": 0,
+    "ineligible": 0,
+    "note": "전 종목(1) 조사 완료"
   }
 };

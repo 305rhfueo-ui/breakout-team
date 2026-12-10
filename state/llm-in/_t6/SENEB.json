@@ -1,0 +1,558 @@
+{
+ "ticker": "SENEB",
+ "date": "2026-12-11",
+ "session": "2026-12-10",
+ "source": "list",
+ "plan": {
+  "ticker": "SENEB",
+  "name": "세네카 푸즈 B",
+  "sector": "Consumer Defensive",
+  "industry": "Packaged Foods",
+  "price": 35.13999938964844,
+  "grade": "B",
+  "state": "pre",
+  "pivot": 39.53,
+  "stop": 38.76,
+  "distToPivotPct": -11.11,
+  "distToPivotAdr": -5.08,
+  "riskPerSharePct": 1.94,
+  "adrPct": 2.19,
+  "extensionAdr": -0.78,
+  "breakDate": null,
+  "metrics": {
+   "baseBars": 15,
+   "baseWeeks": 3,
+   "depthPct": 15.1,
+   "priorMovePct": 33.3,
+   "higherLows": 1,
+   "contraction": 0.57,
+   "closeRange10Adr": 2.4,
+   "surf10": -0.78,
+   "surf20": -0.44,
+   "slope20": 4.55,
+   "baseLow": 33.58,
+   "lastSwingLow": 34.87
+  },
+  "reasons": [
+   "선행 상승 +33%",
+   "베이스 3주",
+   "깊이 15.1%",
+   "저점 상승 1회",
+   "진폭 0.57배 · 10일 종가폭 2.4 ADR",
+   "✗ 10일선 -0.8 ADR · 20일선 -0.4 ADR",
+   "20일선 기울기 +4.55%"
+  ],
+  "earnings": null
+ },
+ "site": {
+  "rs": {
+   "m1": {
+    "v": 0.2683737699737473,
+    "pct": 98.33183047790803
+   },
+   "m3": {
+    "v": 0.03488517036365754,
+    "pct": 41.88458070333634
+   },
+   "m6": {
+    "v": 0.2503844050915631,
+    "pct": 68.30477908025247
+   }
+  },
+  "ret1m": 18.47,
+  "ret3m": -6.65,
+  "ret6m": 10.85,
+  "marketCap": "1.23B",
+  "volx": 0.54,
+  "volSurgeWk": 0.56,
+  "high52": 84.26,
+  "newHigh52": false,
+  "adr": 2.19,
+  "div50": 2.66,
+  "div200": 7.48,
+  "targetStatus": false,
+  "saleCy": 11.74,
+  "saleNy": 2.3,
+  "epsCy": null,
+  "epsNy": null,
+  "cyTrend": null,
+  "nyTrend": null,
+  "est": {
+   "cyCur": null,
+   "cy30": null,
+   "nyCur": null,
+   "ny30": null
+  },
+  "fs": null,
+  "qualifiedBy": [],
+  "top2Since": {
+   "m1": "2026-12-10",
+   "m3": null,
+   "m6": null
+  },
+  "top2Streak": {
+   "m1": 1,
+   "m3": 0,
+   "m6": 0
+  }
+ },
+ "eye": null,
+ "detail": {
+  "fetchedAt": "2026-12-11",
+  "nameKo": "세네카 푸즈 B",
+  "nameEn": "SENECA FOODS",
+  "financials": {
+   "profitLabel": "영업이익",
+   "marginLabel": "영업이익률",
+   "unit": "USD",
+   "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000088948&type=10-Q",
+   "quarters": [
+    {
+     "periodEnd": "2026-09-26",
+     "derived": false,
+     "revenue": 492590000,
+     "profit": 37652000,
+     "netIncome": 29230000,
+     "margin": 7.6,
+     "yoy": {
+      "revenue": 7.1,
+      "profit": -9.2,
+      "netIncome": -1.7,
+      "priorEnd": "2025-09-27"
+     }
+    },
+    {
+     "periodEnd": "2026-06-27",
+     "derived": false,
+     "revenue": 405174000,
+     "profit": 26229000,
+     "netIncome": 19507000,
+     "margin": 6.5,
+     "yoy": {
+      "revenue": 36.2,
+      "profit": 13,
+      "netIncome": 31.1,
+      "priorEnd": "2025-06-28"
+     }
+    },
+    {
+     "periodEnd": "2025-12-27",
+     "derived": false,
+     "revenue": 508348000,
+     "profit": 59967000,
+     "netIncome": 44768000,
+     "margin": 11.8,
+     "yoy": {
+      "revenue": 1.1,
+      "profit": 133.7,
+      "netIncome": 205.4,
+      "priorEnd": "2024-12-28"
+     }
+    },
+    {
+     "periodEnd": "2025-09-27",
+     "derived": false,
+     "revenue": 460022000,
+     "profit": 41472000,
+     "netIncome": 29739000,
+     "margin": 9,
+     "yoy": {
+      "revenue": 8.1,
+      "profit": 68,
+      "netIncome": 123.6,
+      "priorEnd": "2024-09-28"
+     }
+    }
+   ]
+  },
+  "news": {
+   "items": [
+    {
+     "title": "Seneca Foods Consensus Price Target Raised by 11.65% to $227.73",
+     "url": "https://www.nasdaq.com/articles/seneca-foods-consensus-price-target-raised-1165-22773",
+     "date": "2026-10-23",
+     "publisher": "Fintel"
+    }
+   ]
+  },
+  "filings": [
+   {
+    "form": "8-K",
+    "filingDate": "2026-11-17",
+    "itemsKo": [
+     "5.03",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/88948/000143774926037390/senea20261113_8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-11-04",
+    "itemsKo": [
+     "주주총회 표결",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/88948/000143774926034956/senea20261103_8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-09-21",
+    "itemsKo": [
+     "5.03",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/88948/000143774926030826/senea20260921_8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-08-11",
+    "itemsKo": [
+     "주주총회 표결",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/88948/000143774926027008/senea20260806_8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2025-08-12",
+    "itemsKo": [
+     "주주총회 표결",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/88948/000143774925026194/senea20250811_8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2024-12-30",
+    "itemsKo": [
+     "중요 계약 체결",
+     "1.02",
+     "2.03",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/88948/000143774924038531/senea20241212_8k.htm"
+   }
+  ],
+  "krReports": {
+   "total": 0,
+   "reports": []
+  }
+ },
+ "detailNote": null,
+ "reportPdfs": [],
+ "cnbc": [
+  {
+   "title": "Cramer's lightning round: Nuvation Bio 'is a pure spec'",
+   "url": "https://www.cnbc.com/2026/09/03/cramers-lightning-round-nuvation-bio-is-a-pure-spec.html",
+   "date": "2026-09-03",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Jim Cramer weighs if it is worth taking a bite out of Seneca Foods",
+   "url": "https://www.cnbc.com/video/2026/09/10/jim-cramer-weighs-if-it-is-worth-taking-a-bite-out-of-seneca-foods.html",
+   "date": "2026-09-10",
+   "publisher": "CNBC",
+   "kind": "video"
+  }
+ ],
+ "kis": {
+  "ticker": "SENEB",
+  "fetchedAt": "2026-12-11",
+  "source": "한국투자증권 Open API",
+  "per": 10.21,
+  "pbr": 1.49,
+  "eps": 3.46,
+  "bps": 23.69,
+  "shares": 7779450,
+  "marketCapM": 275,
+  "high52": 41.706,
+  "high52Date": "2026-09-04",
+  "low52": 21.736,
+  "low52Date": "2025-12-09",
+  "last": 35.33,
+  "prevClose": 35.33,
+  "nameKo": "세네카 푸즈 B",
+  "nameEn": "SENECA FOODS",
+  "listedOn": null,
+  "exchange": "나스닥",
+  "listedShares": 7779450
+ },
+ "estimates": {
+  "ticker": "SENEB",
+  "url": "https://finance.yahoo.com/quote/SENEB/analysis/",
+  "fetchedAt": "2026-12-11",
+  "source": "Yahoo Finance",
+  "periods": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "eps": null,
+    "epsLow": null,
+    "epsHigh": null,
+    "epsYearAgo": null,
+    "epsAnalysts": null,
+    "epsGrowth": null,
+    "epsCur": null,
+    "rev": 523600000,
+    "revAnalysts": 1,
+    "revYearAgo": null,
+    "revGrowth": null,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "eps": null,
+    "epsLow": null,
+    "epsHigh": null,
+    "epsYearAgo": null,
+    "epsAnalysts": null,
+    "epsGrowth": null,
+    "epsCur": null,
+    "rev": 433200000,
+    "revAnalysts": 1,
+    "revYearAgo": null,
+    "revGrowth": null,
+    "revCur": "USD"
+   },
+   {
+    "period": "0y",
+    "endDate": "2027-03-31",
+    "eps": null,
+    "epsLow": null,
+    "epsHigh": null,
+    "epsYearAgo": null,
+    "epsAnalysts": null,
+    "epsGrowth": null,
+    "epsCur": null,
+    "rev": 1854600000,
+    "revAnalysts": 1,
+    "revYearAgo": 1659675000,
+    "revGrowth": 11.7,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1y",
+    "endDate": "2028-03-31",
+    "eps": null,
+    "epsLow": null,
+    "epsHigh": null,
+    "epsYearAgo": null,
+    "epsAnalysts": null,
+    "epsGrowth": null,
+    "epsCur": null,
+    "rev": 1897200000,
+    "revAnalysts": 1,
+    "revYearAgo": 1854600000,
+    "revGrowth": 2.3,
+    "revCur": "USD"
+   }
+  ],
+  "changes": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "cur": null,
+    "now": null,
+    "d7": null,
+    "d30": null,
+    "d90": null,
+    "ago90": null,
+    "up7": null,
+    "up30": null,
+    "down7": null,
+    "down30": null
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "cur": null,
+    "now": null,
+    "d7": null,
+    "d30": null,
+    "d90": null,
+    "ago90": null,
+    "up7": null,
+    "up30": null,
+    "down7": null,
+    "down30": null
+   },
+   {
+    "period": "0y",
+    "endDate": "2027-03-31",
+    "cur": null,
+    "now": null,
+    "d7": null,
+    "d30": null,
+    "d90": null,
+    "ago90": null,
+    "up7": null,
+    "up30": null,
+    "down7": null,
+    "down30": null
+   },
+   {
+    "period": "+1y",
+    "endDate": "2028-03-31",
+    "cur": null,
+    "now": null,
+    "d7": null,
+    "d30": null,
+    "d90": null,
+    "ago90": null,
+    "up7": null,
+    "up30": null,
+    "down7": null,
+    "down30": null
+   }
+  ],
+  "surprises": [],
+  "beats": 0,
+  "ratings": {
+   "upgrades": 0,
+   "downgrades": 0,
+   "initiations": 0,
+   "ptRaised": 0,
+   "ptLowered": 0,
+   "total": 0,
+   "recent": []
+  },
+  "nextEarnings": null
+ },
+ "chart": {
+  "lastBar": "2026-12-10",
+  "numbers": {
+   "price": 35.14,
+   "ma20": 35.48,
+   "ma50": 34.23,
+   "ma150": 34.08,
+   "distMA50": 2.66,
+   "periodHigh": 41.71,
+   "pullbackFromHigh": -15.74,
+   "volRatio20": 0.55,
+   "dryUpRatio": 0.88
+  },
+  "last10": [
+   {
+    "d": "2026-11-27",
+    "o": 35.8,
+    "h": 35.8,
+    "l": 35.37,
+    "c": 35.37,
+    "v": 800,
+    "clsPos": 0,
+    "gapPct": -0.61
+   },
+   {
+    "d": "2026-11-30",
+    "o": 35.41,
+    "h": 35.61,
+    "l": 34.87,
+    "c": 35.61,
+    "v": 4200,
+    "clsPos": 100,
+    "gapPct": 0.11
+   },
+   {
+    "d": "2026-12-01",
+    "o": 35.2,
+    "h": 35.24,
+    "l": 35.2,
+    "c": 35.24,
+    "v": 1900,
+    "clsPos": 100,
+    "gapPct": -1.15
+   },
+   {
+    "d": "2026-12-02",
+    "o": 36.46,
+    "h": 36.46,
+    "l": 35.71,
+    "c": 35.71,
+    "v": 2500,
+    "clsPos": 0,
+    "gapPct": 3.46
+   },
+   {
+    "d": "2026-12-03",
+    "o": 35.62,
+    "h": 36.23,
+    "l": 35.62,
+    "c": 36.23,
+    "v": 2000,
+    "clsPos": 100,
+    "gapPct": -0.25
+   },
+   {
+    "d": "2026-12-04",
+    "o": 35.23,
+    "h": 36.99,
+    "l": 35.23,
+    "c": 36.99,
+    "v": 3400,
+    "clsPos": 100,
+    "gapPct": -2.76
+   },
+   {
+    "d": "2026-12-07",
+    "o": 36.63,
+    "h": 36.63,
+    "l": 36.42,
+    "c": 36.42,
+    "v": 1900,
+    "clsPos": 0,
+    "gapPct": -0.97
+   },
+   {
+    "d": "2026-12-08",
+    "o": 36.43,
+    "h": 36.43,
+    "l": 35.33,
+    "c": 35.33,
+    "v": 1700,
+    "clsPos": 0,
+    "gapPct": 0.03
+   },
+   {
+    "d": "2026-12-09",
+    "o": 35.33,
+    "h": 35.33,
+    "l": 35.33,
+    "c": 35.33,
+    "v": 0,
+    "clsPos": null,
+    "gapPct": 0
+   },
+   {
+    "d": "2026-12-10",
+    "o": 35.14,
+    "h": 35.14,
+    "l": 35.14,
+    "c": 35.14,
+    "v": 1006,
+    "clsPos": null,
+    "gapPct": -0.54
+   }
+  ],
+  "png3m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/SENEB-3m.png",
+  "png6m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/SENEB-6m.png"
+ },
+ "market": {
+  "verdict": "yellow",
+  "ko": "🟡 10일선이 20일선을 막 넘음(0일째) — 보통 1주쯤 뒤가 더 좋았다. 지금은 지켜볼 때",
+  "finraKo": "🟢 빚내서 산 주식(마진부채)이 1년 전보다 +12.1% — 정상 범위",
+  "finraLevel": "normal"
+ },
+ "nDeep": {
+  "nVerdict": "충족",
+  "headline": "그린자이언트 냉동 사업 인수가 냉동 매출을 키우는 중 — 이익 기여는 아직",
+  "researchedOn": "2026-11-18"
+ }
+}

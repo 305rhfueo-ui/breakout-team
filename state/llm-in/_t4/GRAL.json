@@ -1,0 +1,182 @@
+{
+ "ticker": "GRAL",
+ "news": [
+  {
+   "title": "Insider Sale: Chief Financial Officer of $GRAL Sells 8,000 Shares",
+   "url": "https://www.nasdaq.com/articles/insider-sale-chief-financial-officer-gral-sells-8000-shares",
+   "date": "2025-07-17",
+   "publisher": "Quiver Quantitative"
+  },
+  {
+   "title": "GRAIL Earnings Results: $GRAL Reports Quarterly Earnings",
+   "url": "https://www.nasdaq.com/articles/grail-earnings-results-gral-reports-quarterly-earnings",
+   "date": "2025-05-13",
+   "publisher": "Quiver Quantitative"
+  },
+  {
+   "title": "New Analyst Forecast: $GRAL Given $32.0 Price Target",
+   "url": "https://www.nasdaq.com/articles/new-analyst-forecast-gral-given-320-price-target",
+   "date": "2025-04-23",
+   "publisher": "Quiver Quantitative"
+  },
+  {
+   "title": "Positive FDA Advisory Panel Recommendation Clears Key Regulatory Hurdle for GRAIL (GRAIL)",
+   "url": "https://finance.yahoo.com/healthcare/articles/positive-fda-advisory-panel-recommendation-144731764.html",
+   "date": "2026-12-04",
+   "publisher": "Insider Monkey",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Bezos Helped Launch GRAIL (GRAL). Will Its Cancer Blood Test Win FDA Approval?",
+   "url": "https://finance.yahoo.com/healthcare/articles/bezos-helped-launch-grail-gral-005910023.html",
+   "date": "2026-12-03",
+   "publisher": "Insider Monkey",
+   "via": "Yahoo"
+  },
+  {
+   "title": "GRAIL Announces Inducement Grants Under NASDAQ Listing Rule 5635(c)(4)",
+   "url": "https://finance.yahoo.com/healthcare/articles/grail-announces-inducement-grants-under-210200840.html",
+   "date": "2026-12-01",
+   "publisher": "PR Newswire",
+   "via": "Yahoo"
+  },
+  {
+   "title": "GRAIL (GRAL) Stock May Be Overvalued On Galleri FDA Support",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/grail-gral-stock-may-overvalued-011114528.html",
+   "date": "2026-12-01",
+   "publisher": "Simply Wall St.",
+   "via": "Yahoo"
+  }
+ ],
+ "filings": [
+  {
+   "form": "8-K",
+   "filingDate": "2026-11-04",
+   "reportDate": "2026-11-04",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1699031/000162828026070118/gral-20261104.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-08-05",
+   "reportDate": "2026-08-05",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1699031/000162828026053341/gral-20260805.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-06-22",
+   "reportDate": "2026-06-18",
+   "items": [
+    "5.07"
+   ],
+   "itemsKo": [
+    "주주총회 표결"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1699031/000162828026044693/gral-20260618.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-06-01",
+   "reportDate": "2026-06-01",
+   "items": [
+    "5.02",
+    "8.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "임원 변동",
+    "기타 중요사건",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1699031/000162828026039461/gral-20260601.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-05-05",
+   "reportDate": "2026-05-05",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1699031/000162828026030495/gral-20260505.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-02-19",
+   "reportDate": "2026-02-19",
+   "items": [
+    "2.02",
+    "8.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "기타 중요사건",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1699031/000169903126000009/gral-20260219.htm",
+   "description": "8-K"
+  }
+ ],
+ "financials": null,
+ "krReports": null,
+ "site": {
+  "targetStatus": false,
+  "saleCy": 14.34,
+  "saleNy": 25.59,
+  "epsCy": -50.84,
+  "epsNy": 41.66,
+  "cyTrend": -23.51,
+  "nyTrend": -1.3,
+  "newHigh52": false,
+  "bbCenterBrk5d": true,
+  "fs": {
+   "sale": [
+    25.72,
+    28.11,
+    13.97
+   ],
+   "ni": [
+    "적자축소",
+    "적자축소",
+    "적자확대"
+   ],
+   "opm": [
+    -388.89,
+    -332.88,
+    -285.37
+   ],
+   "updated": "2026-09-08 08:36:46"
+  }
+ }
+}

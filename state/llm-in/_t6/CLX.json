@@ -1,0 +1,719 @@
+{
+ "ticker": "CLX",
+ "date": "2026-12-11",
+ "session": "2026-12-10",
+ "source": "list",
+ "plan": {
+  "ticker": "CLX",
+  "name": "크로락스",
+  "sector": "Consumer Defensive",
+  "industry": "Household & Personal Products",
+  "price": 112.37000274658203,
+  "grade": "—",
+  "state": "none",
+  "pivot": null,
+  "stop": null,
+  "distToPivotPct": null,
+  "distToPivotAdr": null,
+  "riskPerSharePct": null,
+  "adrPct": 2.5,
+  "extensionAdr": 0.09,
+  "breakDate": null,
+  "metrics": null,
+  "reasons": [
+   "쉬는 구간 없음"
+  ],
+  "earnings": null
+ },
+ "site": {
+  "rs": {
+   "m1": {
+    "v": 0.13525589259547233,
+    "pct": 91.74932371505861
+   },
+   "m3": {
+    "v": 0.44480645251076745,
+    "pct": 98.06131650135256
+   },
+   "m6": {
+    "v": 0.41485824471942995,
+    "pct": 84.62578899909829
+   }
+  },
+  "ret1m": 5.16,
+  "ret3m": 34.34,
+  "ret6m": 27.3,
+  "marketCap": "13.77B",
+  "volx": 0.9,
+  "volSurgeWk": 1.09,
+  "high52": 90.6,
+  "newHigh52": false,
+  "adr": 2.5,
+  "div50": 15.9,
+  "div200": 16.82,
+  "targetStatus": false,
+  "saleCy": 13.64,
+  "saleNy": 2.22,
+  "epsCy": 3.59,
+  "epsNy": 7.75,
+  "cyTrend": -0.12,
+  "nyTrend": -0.21,
+  "est": {
+   "cyCur": 5.72831,
+   "cy30": 5.73505,
+   "nyCur": 6.17238,
+   "ny30": 6.18521
+  },
+  "fs": {
+   "sale": [
+    -2.01,
+    0.12,
+    -0.77
+   ],
+   "ni": [
+    -50.9,
+    0.54,
+    -18.65
+   ],
+   "opm": [
+    13.24,
+    17.31,
+    14.41
+   ],
+   "updated": "2026-09-09 05:58:07"
+  },
+  "qualifiedBy": [],
+  "top2Since": {
+   "m1": null,
+   "m3": "2026-12-10",
+   "m6": null
+  },
+  "top2Streak": {
+   "m1": 0,
+   "m3": 1,
+   "m6": 0
+  }
+ },
+ "eye": null,
+ "detail": {
+  "fetchedAt": "2026-12-11",
+  "nameKo": "크로락스",
+  "nameEn": "CLOROX CO",
+  "financials": {
+   "profitLabel": "세전이익",
+   "marginLabel": "세전이익률",
+   "unit": "USD",
+   "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000021076&type=10-Q",
+   "quarters": [
+    {
+     "periodEnd": "2026-09-30",
+     "derived": false,
+     "revenue": 1905000000,
+     "profit": 207000000,
+     "netIncome": 170000000,
+     "margin": 10.9,
+     "yoy": {
+      "revenue": 33.3,
+      "profit": 93.5,
+      "netIncome": 112.5,
+      "priorEnd": "2025-09-30"
+     }
+    },
+    {
+     "periodEnd": "2026-03-31",
+     "derived": false,
+     "revenue": 1670000000,
+     "profit": 256000000,
+     "netIncome": 187000000,
+     "margin": 15.3,
+     "yoy": {
+      "revenue": 0.1,
+      "profit": 0.8,
+      "netIncome": 0.5,
+      "priorEnd": "2025-03-31"
+     }
+    },
+    {
+     "periodEnd": "2025-12-31",
+     "derived": false,
+     "revenue": 1673000000,
+     "profit": 215000000,
+     "netIncome": 157000000,
+     "margin": 12.9,
+     "yoy": {
+      "revenue": -0.8,
+      "profit": -9.3,
+      "netIncome": -18.7,
+      "priorEnd": "2024-12-31"
+     }
+    },
+    {
+     "periodEnd": "2025-09-30",
+     "derived": false,
+     "revenue": 1429000000,
+     "profit": 107000000,
+     "netIncome": 80000000,
+     "margin": 7.5,
+     "yoy": {
+      "revenue": -18.9,
+      "profit": -39.5,
+      "netIncome": -19.2,
+      "priorEnd": "2024-09-30"
+     }
+    }
+   ]
+  },
+  "news": {
+   "items": [
+    {
+     "title": "The Clorox Company Announces Retirement of Kirsten Marriner",
+     "url": "https://www.nasdaq.com/articles/clorox-company-announces-retirement-kirsten-marriner",
+     "date": "2026-12-09",
+     "publisher": "Fintel"
+    },
+    {
+     "title": "If You'd Invested $1,000 in Clorox (CLX) Stock 3 Years Ago, Here's What You'd Have Today",
+     "url": "https://www.nasdaq.com/articles/if-youd-invested-1000-clorox-clx-stock-3-years-ago-heres-what-youd-have-today",
+     "date": "2026-12-02",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "Clorox (CLX) Up 16.1% Since Last Earnings Report: Can It Continue?",
+     "url": "https://www.nasdaq.com/articles/clorox-clx-161-last-earnings-report-can-it-continue",
+     "date": "2026-12-02",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Can Clorox's GOJO Acquisition Unlock New Growth Opportunities?",
+     "url": "https://www.nasdaq.com/articles/can-cloroxs-gojo-acquisition-unlock-new-growth-opportunities",
+     "date": "2026-12-02",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Clorox: 3 Key Takeaways for Long-Term Investors",
+     "url": "https://www.nasdaq.com/articles/clorox-3-key-takeaways-long-term-investors",
+     "date": "2026-11-29",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "EYE or CLX: Which Is the Better Value Stock Right Now?",
+     "url": "https://www.nasdaq.com/articles/eye-or-clx-which-better-value-stock-right-now",
+     "date": "2026-11-23",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "The Clorox Company Reports Voting Results from November 18, 2026 Annual Meeting",
+     "url": "https://www.nasdaq.com/articles/clorox-company-reports-voting-results-november-18-2026-annual-meeting",
+     "date": "2026-11-19",
+     "publisher": "Fintel"
+    }
+   ]
+  },
+  "filings": [
+   {
+    "form": "8-K",
+    "filingDate": "2026-12-09",
+    "itemsKo": [
+     "임원 변동"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/21076/000120677426000630/clx4727341-8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-11-19",
+    "itemsKo": [
+     "주주총회 표결"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/21076/000120677426000606/clx4717351-8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-11-02",
+    "itemsKo": [
+     "실적 발표",
+     "Reg FD 공시",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/21076/000002107626000044/clx-20261102.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-10-29",
+    "itemsKo": [
+     "임원 변동",
+     "Reg FD 공시",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/21076/000120677426000586/clx4708451-8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-08-03",
+    "itemsKo": [
+     "실적 발표",
+     "Reg FD 공시",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/21076/000002107626000028/clx-20260803.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-06-17",
+    "itemsKo": [
+     "임원 변동",
+     "Reg FD 공시",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/21076/000120677426000333/clx4653041-8k.htm"
+   }
+  ],
+  "krReports": {
+   "total": 0,
+   "reports": []
+  }
+ },
+ "detailNote": null,
+ "reportPdfs": [],
+ "cnbc": [
+  {
+   "title": "Final Trades: Take-Two Interactive Software, Amazon and Clorox",
+   "url": "https://www.cnbc.com/video/2026/11/06/final-trades-take-two-interactive-amazon-clorox.html",
+   "date": "2026-11-06",
+   "publisher": "CNBC",
+   "kind": "video"
+  }
+ ],
+ "kis": {
+  "ticker": "CLX",
+  "fetchedAt": "2026-12-11",
+  "source": "한국투자증권 Open API",
+  "per": 20.07,
+  "pbr": 0,
+  "eps": 5.55,
+  "bps": 0,
+  "shares": 121147000,
+  "marketCapM": 13507,
+  "high52": 124.025,
+  "high52Date": "2026-02-26",
+  "low52": 77.9879,
+  "low52Date": "2026-10-01",
+  "last": 111.49,
+  "prevClose": 114.94,
+  "nameKo": "크로락스",
+  "nameEn": "CLOROX CO",
+  "listedOn": null,
+  "exchange": "뉴욕거래소",
+  "listedShares": 121147000
+ },
+ "estimates": {
+  "ticker": "CLX",
+  "url": "https://finance.yahoo.com/quote/CLX/analysis/",
+  "fetchedAt": "2026-12-11",
+  "source": "Yahoo Finance",
+  "periods": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "eps": 0.98,
+    "epsLow": 0.87,
+    "epsHigh": 1.05,
+    "epsYearAgo": 1.39,
+    "epsAnalysts": 15,
+    "epsGrowth": -29.1,
+    "epsCur": "USD",
+    "rev": 1874129460,
+    "revAnalysts": 12,
+    "revYearAgo": 1673000000,
+    "revGrowth": 12,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "eps": 1.49,
+    "epsLow": 1.39,
+    "epsHigh": 1.6,
+    "epsYearAgo": 1.64,
+    "epsAnalysts": 15,
+    "epsGrowth": -8.9,
+    "epsCur": "USD",
+    "rev": 1884805090,
+    "revAnalysts": 11,
+    "revYearAgo": 1670000000,
+    "revGrowth": 12.9,
+    "revCur": "USD"
+   },
+   {
+    "period": "0y",
+    "endDate": "2027-06-30",
+    "eps": 5.73,
+    "epsLow": 5.65,
+    "epsHigh": 5.8,
+    "epsYearAgo": 5.53,
+    "epsAnalysts": 18,
+    "epsGrowth": 3.6,
+    "epsCur": "USD",
+    "rev": 7636553460,
+    "revAnalysts": 15,
+    "revYearAgo": 6720000000,
+    "revGrowth": 13.6,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1y",
+    "endDate": "2028-06-30",
+    "eps": 6.17,
+    "epsLow": 5.74,
+    "epsHigh": 6.44,
+    "epsYearAgo": 5.73,
+    "epsAnalysts": 17,
+    "epsGrowth": 7.7,
+    "epsCur": "USD",
+    "rev": 7806174320,
+    "revAnalysts": 15,
+    "revYearAgo": 7636553460,
+    "revGrowth": 2.2,
+    "revCur": "USD"
+   }
+  ],
+  "changes": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "cur": "USD",
+    "now": 0.98,
+    "d7": 0.1,
+    "d30": 0.1,
+    "d90": -28.1,
+    "ago90": 1.37,
+    "up7": 0,
+    "up30": 0,
+    "down7": 15,
+    "down30": 15
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "cur": "USD",
+    "now": 1.49,
+    "d7": 0,
+    "d30": 0,
+    "d90": -6,
+    "ago90": 1.59,
+    "up7": 1,
+    "up30": 1,
+    "down7": 14,
+    "down30": 14
+   },
+   {
+    "period": "0y",
+    "endDate": "2027-06-30",
+    "cur": "USD",
+    "now": 5.73,
+    "d7": 0,
+    "d30": 0,
+    "d90": -1.3,
+    "ago90": 5.81,
+    "up7": 9,
+    "up30": 3,
+    "down7": 4,
+    "down30": 10
+   },
+   {
+    "period": "+1y",
+    "endDate": "2028-06-30",
+    "cur": "USD",
+    "now": 6.17,
+    "d7": 0,
+    "d30": -0.2,
+    "d90": -1.9,
+    "ago90": 6.29,
+    "up7": 7,
+    "up30": 2,
+    "down7": 4,
+    "down30": 10
+   }
+  ],
+  "surprises": [
+   {
+    "quarter": "2026-09-30",
+    "actual": 1.55,
+    "estimate": 1.07,
+    "surprisePct": 45.2,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-06-30",
+    "actual": 1.66,
+    "estimate": 1.65,
+    "surprisePct": 0.9,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-03-31",
+    "actual": 1.64,
+    "estimate": 1.54,
+    "surprisePct": 6.2,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2025-12-31",
+    "actual": 1.39,
+    "estimate": 1.43,
+    "surprisePct": -3,
+    "cur": "USD"
+   }
+  ],
+  "beats": 3,
+  "ratings": {
+   "upgrades": 3,
+   "downgrades": 0,
+   "initiations": 0,
+   "ptRaised": 6,
+   "ptLowered": 7,
+   "total": 14,
+   "recent": [
+    {
+     "date": "2026-12-10",
+     "firm": "Goldman Sachs",
+     "action": "up",
+     "from": "Sell",
+     "to": "Neutral",
+     "ptAction": "Raises",
+     "pt": 102,
+     "ptPrior": 74
+    },
+    {
+     "date": "2026-12-09",
+     "firm": "Barclays",
+     "action": "up",
+     "from": "Underweight",
+     "to": "Equal-Weight",
+     "ptAction": "Raises",
+     "pt": 112,
+     "ptPrior": 86
+    },
+    {
+     "date": "2026-11-04",
+     "firm": "Morgan Stanley",
+     "action": "main",
+     "from": "Equal-Weight",
+     "to": "Equal-Weight",
+     "ptAction": "Raises",
+     "pt": 94,
+     "ptPrior": 87
+    },
+    {
+     "date": "2026-11-03",
+     "firm": "JP Morgan",
+     "action": "main",
+     "from": "Underweight",
+     "to": "Underweight",
+     "ptAction": "Raises",
+     "pt": 86,
+     "ptPrior": 83
+    },
+    {
+     "date": "2026-11-03",
+     "firm": "UBS",
+     "action": "main",
+     "from": "Neutral",
+     "to": "Neutral",
+     "ptAction": "Raises",
+     "pt": 96,
+     "ptPrior": 91
+    },
+    {
+     "date": "2026-11-03",
+     "firm": "Wells Fargo",
+     "action": "main",
+     "from": "Equal-Weight",
+     "to": "Equal-Weight",
+     "ptAction": "Raises",
+     "pt": 90,
+     "ptPrior": 85
+    },
+    {
+     "date": "2026-11-02",
+     "firm": "Evercore ISI Group",
+     "action": "up",
+     "from": "Underperform",
+     "to": "In-Line",
+     "ptAction": "Maintains",
+     "pt": 99,
+     "ptPrior": 99
+    },
+    {
+     "date": "2026-10-19",
+     "firm": "JP Morgan",
+     "action": "main",
+     "from": "Underweight",
+     "to": "Underweight",
+     "ptAction": "Lowers",
+     "pt": 83,
+     "ptPrior": 95
+    },
+    {
+     "date": "2026-10-16",
+     "firm": "Barclays",
+     "action": "main",
+     "from": "Underweight",
+     "to": "Underweight",
+     "ptAction": "Lowers",
+     "pt": 80,
+     "ptPrior": 84
+    },
+    {
+     "date": "2026-10-15",
+     "firm": "Morgan Stanley",
+     "action": "main",
+     "from": "Equal-Weight",
+     "to": "Equal-Weight",
+     "ptAction": "Lowers",
+     "pt": 87,
+     "ptPrior": 97
+    }
+   ]
+  },
+  "nextEarnings": {
+   "date": "2027-02-02",
+   "upcoming": true,
+   "estimated": true
+  }
+ },
+ "chart": {
+  "lastBar": "2026-12-10",
+  "numbers": {
+   "price": 112.37,
+   "ma20": 109.77,
+   "ma50": 97.41,
+   "ma150": 96.04,
+   "distMA50": 15.36,
+   "periodHigh": 169.15,
+   "pullbackFromHigh": -33.57,
+   "volRatio20": 0.87,
+   "dryUpRatio": 0.8
+  },
+  "last10": [
+   {
+    "d": "2026-11-27",
+    "o": 110,
+    "h": 112.22,
+    "l": 110,
+    "c": 111.26,
+    "v": 810100,
+    "clsPos": 57,
+    "gapPct": -0.85
+   },
+   {
+    "d": "2026-11-30",
+    "o": 111.58,
+    "h": 112.03,
+    "l": 110.46,
+    "c": 111.65,
+    "v": 2558700,
+    "clsPos": 76,
+    "gapPct": 0.29
+   },
+   {
+    "d": "2026-12-01",
+    "o": 111.02,
+    "h": 111.39,
+    "l": 108.57,
+    "c": 108.91,
+    "v": 2199500,
+    "clsPos": 12,
+    "gapPct": -0.56
+   },
+   {
+    "d": "2026-12-02",
+    "o": 109.37,
+    "h": 110.49,
+    "l": 108.68,
+    "c": 110.16,
+    "v": 1707900,
+    "clsPos": 82,
+    "gapPct": 0.42
+   },
+   {
+    "d": "2026-12-03",
+    "o": 109.45,
+    "h": 112.65,
+    "l": 109.24,
+    "c": 111.99,
+    "v": 2045200,
+    "clsPos": 81,
+    "gapPct": -0.64
+   },
+   {
+    "d": "2026-12-04",
+    "o": 113.35,
+    "h": 114.63,
+    "l": 112.6,
+    "c": 112.71,
+    "v": 2368300,
+    "clsPos": 5,
+    "gapPct": 1.21
+   },
+   {
+    "d": "2026-12-07",
+    "o": 113.6,
+    "h": 114.14,
+    "l": 111.94,
+    "c": 113.67,
+    "v": 1677200,
+    "clsPos": 79,
+    "gapPct": 0.79
+   },
+   {
+    "d": "2026-12-08",
+    "o": 113.38,
+    "h": 114.15,
+    "l": 112.12,
+    "c": 113.39,
+    "v": 1500600,
+    "clsPos": 63,
+    "gapPct": -0.26
+   },
+   {
+    "d": "2026-12-09",
+    "o": 114.88,
+    "h": 115.67,
+    "l": 113.55,
+    "c": 114.94,
+    "v": 1814200,
+    "clsPos": 66,
+    "gapPct": 1.31
+   },
+   {
+    "d": "2026-12-10",
+    "o": 115,
+    "h": 115.08,
+    "l": 111.72,
+    "c": 112.37,
+    "v": 2055178,
+    "clsPos": 19,
+    "gapPct": 0.05
+   }
+  ],
+  "png3m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/CLX-3m.png",
+  "png6m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/CLX-6m.png"
+ },
+ "market": {
+  "verdict": "yellow",
+  "ko": "🟡 10일선이 20일선을 막 넘음(0일째) — 보통 1주쯤 뒤가 더 좋았다. 지금은 지켜볼 때",
+  "finraKo": "🟢 빚내서 산 주식(마진부채)이 1년 전보다 +12.1% — 정상 범위",
+  "finraLevel": "normal"
+ },
+ "nDeep": {
+  "nVerdict": "충족",
+  "headline": "GOJO 인수로 만든 Purell ProCare 가 매출 재가속을 끌지만, 마진은 아직 내려가 있다",
+  "researchedOn": "2026-11-17"
+ }
+}

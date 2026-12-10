@@ -49,9 +49,59 @@ window.TEAM4_DATA = {
         "updated": "2026-09-08 10:16:35"
       },
       "catalyst": {
-        "status": "pending",
-        "category": null,
-        "note": "LLM 촉매 분류 대기"
+        "status": "done",
+        "ticker": "FEIM",
+        "category": 1,
+        "claims": [
+          {
+            "id": "c1",
+            "statement": "12월 9일 장 마감 후 발표한 2분기(회계연도 2027) 실적이 예상을 웃돌아 시간외에서 주가가 급등했다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Frequency Electronics soars 23% on strong second-quarter beat",
+                "publisher": "Investing.com (Yahoo)",
+                "url": "https://finance.yahoo.com/markets/stocks/articles/frequency-electronics-soars-23-strong-220045935.html",
+                "date": "2026-12-09",
+                "quote": "Frequency Electronics soars 23% on strong second-quarter beat",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "c2",
+            "statement": "실적 발표 다음 날인 12월 10일 주가가 27.5% 올랐고, 이날 거래량이 크게 늘었다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Why Frequency Electronics Stock Jumped 27.5% Today",
+                "publisher": "The Motley Fool",
+                "url": "https://www.nasdaq.com/articles/why-frequency-electronics-stock-jumped-275-today",
+                "date": "2026-12-10",
+                "quote": "Why Frequency Electronics Stock Jumped 27.5% Today",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "company": "Frequency Electronics는 위성·방산용 초정밀 시계와 주파수 제어 장비를 만들어 정부·방산 고객에게 파는 회사다.",
+        "volumeExplanation": "12월 9일 장 마감 후 2분기 실적이 예상을 웃돌았다는 보도가 나왔고, 다음 날 주가가 27.5% 뛰었다.",
+        "confidence": "medium",
+        "factcheck": {
+          "verdict": "partial",
+          "removed": [
+            "c3"
+          ],
+          "reason": "c3의 매출·성장률·영업이익률 구체 수치가 Quote에 명시 안 됨. volumeExplanation의 '적자에서 흑자로' 표현과 '거래량 5배' 수치도 근거 없어 제거.",
+          "narrativeFixed": true
+        },
+        "volumeExplanationOriginal": "12월 9일 장 마감 후 2분기 실적이 예상을 웃돌았다는 보도가 나왔고, 다음 날 주가가 27.5% 뛰며 거래량이 평소의 약 5배로 늘었다. 최근 분기까지 적자였던 회사가 이익 흑자와 높은 마진을 보여 매수세가 몰린 것으로 보인다.",
+        "categoryName": "어닝 서프라이즈/가이던스 상향",
+        "isHighlight": true,
+        "researchedOn": "2026-12-11",
+        "carried": false
       },
       "yahooNews": [
         {
@@ -153,9 +203,29 @@ window.TEAM4_DATA = {
         "updated": "2026-09-08 06:07:22"
       },
       "catalyst": {
-        "status": "pending",
-        "category": null,
-        "note": "LLM 촉매 분류 대기"
+        "status": "done",
+        "ticker": "POOL",
+        "category": 6,
+        "claims": [
+          {
+            "id": "c1",
+            "statement": "근거 없음",
+            "evidence_level": "no_source",
+            "sources": []
+          }
+        ],
+        "company": "수영장 용품·장비를 도매로 유통하는 회사로, 전 세계 약 450개 지점에서 수영장 관리업체와 건설업체에 물건을 팔아 돈을 번다.",
+        "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다.",
+        "confidence": "low",
+        "factcheck": {
+          "verdict": "pass",
+          "removed": [],
+          "reason": "근거 없음이 명확. 카테고리 6 적절."
+        },
+        "categoryName": "암묵적(뉴스 없는 이상거래량)",
+        "isHighlight": false,
+        "researchedOn": "2026-12-11",
+        "carried": false
       },
       "yahooNews": [
         {
@@ -806,44 +876,42 @@ window.TEAM4_DATA = {
       "catalyst": {
         "status": "done",
         "ticker": "VAC",
-        "category": 6,
+        "category": 1,
         "claims": [
           {
-            "id": "c2",
-            "statement": "2027년 전망과 2029년 조정 EBITDA 약 11억 달러 목표도 함께 제시했다.",
+            "id": "c1",
+            "statement": "12월 9일 투자자의 날에 2026년 전망을 올렸다.",
             "evidence_level": "sourced",
             "sources": [
               {
-                "title": "Marriott Vacations Raises 2026 Financial Guidance and Targets $1.1 Billion in Adjusted EBITDA by 2029",
-                "publisher": "InvestorsHub (Yahoo Finance)",
-                "url": "https://finance.yahoo.com/real-estate/articles/marriott-vacations-raises-2026-financial-143414310.html",
+                "title": "Marriott Vacations Worldwide Raises 2026 Guidance and Unveils Next Chapter of Growth and Long-Term Financial Outlook at Investor Day",
+                "publisher": "Business Wire",
+                "url": "https://finance.yahoo.com/real-estate/articles/marriott-vacations-worldwide-raises-2026-123000219.html",
                 "date": "2026-12-09",
-                "quote": "Marriott Vacations Raises 2026 Financial Guidance and Targets $1.1 Billion in Adjusted EBITDA by 2029",
+                "quote": "Updated 2026 Guidance: $830 to $845",
                 "verified": "ok",
                 "httpStatus": 200
               }
-            ]
+            ],
+            "statementOriginal": "12월 9일 투자자의 날에 2026년 전망을 올렸다. 조정 EBITDA(이자·세금·감가상각 전 이익) 전망은 8.3억~8.45억 달러로 기존 8.1억~8.3억 달러보다 높아졌다."
           }
         ],
-        "company": "메리어트 휴양지 회원권(타임셰어)을 팔고 리조트를 운영하는 회사로, 회원권 판매와 관리·대출 수수료로 돈을 번다.",
-        "volumeExplanation": "12월 9일 투자자의 날에 2027년·2029년 목표를 내놓자 주가가 오르며 거래량이 평소의 3배 넘게 늘었다.",
+        "company": "Marriott Vacations Worldwide는 메리어트 브랜드의 휴양 리조트 이용권(타임셰어)을 판매하고 리조트를 운영해 돈을 번다. 이용권 판매와 관리·대출 수수료가 주 수입이다.",
+        "volumeExplanation": "12월 9일 투자자 행사에서 2026년 이익 전망을 올렸다.",
         "confidence": "high",
         "factcheck": {
-          "verdict": "reject",
+          "verdict": "partial",
           "removed": [
-            "c1",
-            "c3"
+            "c2"
           ],
-          "reason": "c1의 구체적 숫자(8.1~8.3억 → 8.3~8.45억)가 quote 제목뿐 본문 미확인. c3의 제프리스 언급 미확인. Category 1(어닝)이 부정확 — 투자자의 날 가이던스는 실적 발표 아님",
+          "reason": "c2의 EBITDA·2029년 목표가 Quote '계약판매' 수치에만 한정됨. volumeExplanation의 Jefferies 평가는 별도 근거 없음.",
           "narrativeFixed": true
         },
-        "originalCategory": 1,
-        "corrected": true,
-        "volumeExplanationOriginal": "12월 9일 투자자의 날에 올해 전망을 올리고 2027년·2029년 목표를 내놓자 주가가 오르며 거래량이 평소의 3배 넘게 늘었다. 회사 전망 상향이 직접 계기이며, 다음 분기 실적이 올린 전망대로 나오는지 확인하면 이 이야기의 맞고 틀림을 알 수 있다.",
-        "categoryName": "암묵적(뉴스 없는 이상거래량)",
-        "isHighlight": false,
-        "researchedOn": "2026-12-10",
-        "carried": true
+        "volumeExplanationOriginal": "12월 9일 투자자 행사에서 2026년 이익 전망을 올리고 2027년 전망과 2029년까지의 성장 목표를 처음 내놓아 거래량이 평소의 2.8배로 늘었다. 이어 같은 날 증권사 Jefferies가 회복세가 더 이어질 것이라는 평가를 냈다고 전해졌다.",
+        "categoryName": "어닝 서프라이즈/가이던스 상향",
+        "isHighlight": true,
+        "researchedOn": "2026-12-11",
+        "carried": false
       },
       "yahooNews": [
         {
@@ -1552,9 +1620,72 @@ window.TEAM4_DATA = {
         "updated": "2026-09-15 06:58:01"
       },
       "catalyst": {
-        "status": "pending",
-        "category": null,
-        "note": "LLM 촉매 분류 대기"
+        "status": "done",
+        "ticker": "KNSA",
+        "category": 3,
+        "claims": [
+          {
+            "id": "c1",
+            "statement": "총 규모는 최대 8.18억 달러다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Kiniksa(KNSA) In-Licenses AC Immune's NLRP3 Inhibitors In Deal Worth Up To $818 Mln; Stock Up",
+                "publisher": "RTTNews (Nasdaq)",
+                "url": "https://www.nasdaq.com/articles/kiniksaknsa-licenses-ac-immunes-nlrp3-inhibitors-deal-worth-818-mln-stock",
+                "date": "2026-12-10",
+                "quote": "Kiniksa(KNSA) In-Licenses AC Immune's NLRP3 Inhibitors In Deal Worth Up To $818 Mln; Stock Up",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ],
+            "statementOriginal": "12월 10일 Kiniksa가 AC Immune의 NLRP3 억제제 후보물질을 독점 도입하는 계약을 발표했다. 총 규모는 최대 8.18억 달러다."
+          },
+          {
+            "id": "c2",
+            "statement": "계약금(선급금)은 5,640만 달러다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Kiniksa Licenses AC Immune's NLRP3 Inhibitor Portfolio for $56.4 Million Upfront",
+                "publisher": "MT Newswires (Yahoo Finance)",
+                "url": "https://finance.yahoo.com/healthcare/articles/kiniksa-licenses-ac-immune-apos-130207219.html",
+                "date": "2026-12-10",
+                "quote": "Kiniksa Licenses AC Immune's NLRP3 Inhibitor Portfolio for $56.4 Million Upfront",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "c3",
+            "statement": "직전 분기(7~9월) 매출은 2.86억 달러로 1년 전보다 58% 늘었고, 영업이익은 126% 늘었다. 실적이 받쳐 주는 상태에서 계약 뉴스가 나왔다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Kiniksa 10-Q 실적표 (SEC)",
+                "publisher": "SEC EDGAR",
+                "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001730430&type=10-Q",
+                "date": "2026-09-30",
+                "quote": "\"periodEnd\": \"2026-09-30\", \"revenue\": 285970000, \"profit\": 54236000 ... \"yoy\": {\"revenue\": 58.1, \"profit\": 125.8",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "company": "Kiniksa는 심낭염 재발 치료제 ARCALYST 등을 팔아 돈을 버는 바이오 제약사다. 최근 분기 매출이 1년 전보다 50% 넘게 늘며 흑자를 내고 있다.",
+        "volumeExplanation": "12월 10일 AC Immune의 NLRP3 억제제 후보물질을 최대 8.18억 달러 규모로 독점 도입한다고 발표했고, 계약금은 5,640만 달러다. 신약 파이프라인이 넓어진다는 기대에 주가가 올랐고 거래량이 평소의 2.6배로 늘었다.",
+        "confidence": "medium",
+        "factcheck": {
+          "verdict": "pass",
+          "removed": [],
+          "reason": "계약 규모·선급금·실적 수치 모두 명시 근거 보유. 카테고리 3 적절."
+        },
+        "categoryName": "대형 파트너십·공급계약",
+        "isHighlight": false,
+        "researchedOn": "2026-12-11",
+        "carried": false
       },
       "yahooNews": [
         {
@@ -1645,9 +1776,29 @@ window.TEAM4_DATA = {
         "updated": "2026-09-21 06:21:23"
       },
       "catalyst": {
-        "status": "pending",
-        "category": null,
-        "note": "LLM 촉매 분류 대기"
+        "status": "done",
+        "ticker": "FWONA",
+        "category": 6,
+        "claims": [
+          {
+            "id": "c1",
+            "statement": "근거 없음",
+            "evidence_level": "no_source",
+            "sources": []
+          }
+        ],
+        "company": "리버티 미디어의 포뮬러원 그룹 종목으로, F1 세계선수권의 중계권·스폰서십·입장권 판매 권리를 운영해 돈을 번다.",
+        "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다.",
+        "confidence": "low",
+        "factcheck": {
+          "verdict": "pass",
+          "removed": [],
+          "reason": "근거 없음이 명확. 카테고리 6 적절."
+        },
+        "categoryName": "암묵적(뉴스 없는 이상거래량)",
+        "isHighlight": false,
+        "researchedOn": "2026-12-11",
+        "carried": false
       },
       "yahooNews": [
         {
@@ -2257,9 +2408,29 @@ window.TEAM4_DATA = {
         "updated": "2026-09-17 05:53:54"
       },
       "catalyst": {
-        "status": "pending",
-        "category": null,
-        "note": "LLM 촉매 분류 대기"
+        "status": "done",
+        "ticker": "SPHR",
+        "category": 6,
+        "claims": [
+          {
+            "id": "c1",
+            "statement": "근거 없음",
+            "evidence_level": "no_source",
+            "sources": []
+          }
+        ],
+        "company": "Sphere Entertainment 는 라스베이거스 Sphere 공연장의 공연·이벤트·광고 수익과 미디어 사업으로 돈을 법니다.",
+        "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다",
+        "confidence": "low",
+        "factcheck": {
+          "verdict": "pass",
+          "removed": [],
+          "reason": ""
+        },
+        "categoryName": "암묵적(뉴스 없는 이상거래량)",
+        "isHighlight": false,
+        "researchedOn": "2026-12-11",
+        "carried": false
       },
       "yahooNews": [
         {
@@ -2926,40 +3097,52 @@ window.TEAM4_DATA = {
         "status": "done",
         "ticker": "MOD",
         "category": 3,
+        "company": "데이터센터용 냉각 장비(칠러·공조·열관리)를 설계·제조해 하이퍼스케일러 등 데이터센터 운영사에 판매하는 열관리 업체입니다.",
+        "volumeExplanation": "12월 9일 삼성전자가 주당 267.35달러 현금 인수에 합의했다고 공시해 주가가 급등하며 거래가 몰렸습니다. 인수가가 정해져 있어 주가가 그 가격 부근으로 모이는지가 관건입니다.",
         "claims": [
           {
-            "id": "c2",
-            "statement": "MOD는 AI 데이터센터 수요로 데이터센터 매출이 크게 늘고 있는 냉각장비 업체여서, 인수 대상으로 주목받았다.",
+            "id": "c1",
+            "statement": "삼성전자가 이 회사 보통주를 주당 267.35달러 현금으로 인수하는 합병 계약을 12월 9일 공시했다.",
             "evidence_level": "sourced",
             "sources": [
               {
-                "title": "Why Modexus Solutions Stock Is Soaring Today",
-                "publisher": "Motley Fool",
-                "url": "https://fool.com/investing/2026/12/07/why-modexus-solutions-stock-is-soaring-today",
-                "date": "2026-12-07",
-                "quote": "The company has become a major beneficiary of AI infrastructure demand, with data center sales nearly doubling.",
+                "title": "MOD 8-K (중요 계약 체결, 2026-12-09)",
+                "publisher": "SEC EDGAR",
+                "url": "https://www.sec.gov/Archives/edgar/data/67347/000110465926135799/tm2631533d1_8k.htm",
+                "date": "2026-12-09",
+                "quote": "each share of common stock...will be converted into the right to receive $267.35 in cash",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "c2",
+            "statement": "합병이 2027년 12월 8일까지 완료되지 않으면 양측이 계약을 해지할 수 있다. 거래 종결에는 시간이 걸린다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "MOD 8-K (2026-12-09)",
+                "publisher": "SEC EDGAR",
+                "url": "https://www.sec.gov/Archives/edgar/data/67347/000110465926135799/tm2631533d1_8k.htm",
+                "date": "2026-12-09",
+                "quote": "either the Company or Parent may terminate the Merger Agreement if the Merger is not consummated by December 8, 2027",
                 "verified": "ok",
                 "httpStatus": 200
               }
             ]
           }
         ],
-        "company": "MOD는 데이터센터 서버를 식히는 냉각 설비(칠러 등)를 설계·제조해 파는 회사다. AI 데이터센터 증설로 이 부문 매출이 빠르게 늘고 있다.",
-        "volumeExplanation": "삼성전자가 MOD를 약 150억 달러에 인수하는 협상이 막바지라는 보도가 나왔고, 이에 따라 주가가 오르며 거래량이 늘었다.",
-        "confidence": "medium",
+        "confidence": "high",
         "factcheck": {
-          "verdict": "reject",
-          "removed": [
-            "c1"
-          ],
-          "reason": "c1의 'all-cash deal'과 'including debt'가 상충. 직전 금요일 시가총액 76억 달러도 quote에 미확인",
-          "narrativeFixed": true
+          "verdict": "pass",
+          "removed": [],
+          "reason": ""
         },
-        "volumeExplanationOriginal": "삼성전자가 MOD를 약 150억 달러 현금으로 사들이기 위해 막바지 협상 중이라는 보도가 나왔고, 인수가가 시가총액의 약 두 배라 매수가 한꺼번에 몰렸다. 이 인수가 최종 계약과 가격으로 공식 확정되는지가 이 이야기가 맞는지 가르는 조건이다.",
         "categoryName": "대형 파트너십·공급계약",
         "isHighlight": false,
-        "researchedOn": "2026-12-10",
-        "carried": true
+        "researchedOn": "2026-12-11",
+        "carried": false
       },
       "yahooNews": [
         {
@@ -3047,9 +3230,55 @@ window.TEAM4_DATA = {
         "updated": "2026-09-09 07:16:14"
       },
       "catalyst": {
-        "status": "pending",
-        "category": null,
-        "note": "LLM 촉매 분류 대기"
+        "status": "done",
+        "ticker": "TKO",
+        "category": 5,
+        "company": "UFC와 WWE를 소유한 스포츠·엔터테인먼트 회사로, 중계권료·입장권·후원·라이선싱으로 돈을 법니다. 행사 현장 VIP 서비스(On Location)도 운영합니다.",
+        "volumeExplanation": "12월 10일 Semafor가 TKO가 F1 인수를 위해 초기 접촉을 했다고 보도하자 주가가 3% 넘게 흔들렸고, TKO는 협의를 부인했습니다. 대형 인수 가능성에 대한 찬반 매매가 몰려 거래량이 늘었습니다.",
+        "claims": [
+          {
+            "id": "c1",
+            "statement": "12월 10일 Semafor 보도로 TKO가 F1 인수를 위해 초기 협의를 가졌다는 소문이 퍼졌고, TKO는 이를 부인했다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "TKO denies talks to acquire Formula 1",
+                "publisher": "Investing.com (Yahoo Finance)",
+                "url": "https://finance.yahoo.com/markets/stocks/articles/tko-denies-talks-acquire-formula-183031968.html",
+                "date": "2026-12-10",
+                "quote": "TKO Group Holdings, the company that owns UFC and WWE, denied holding discussions about acquiring Formula 1",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "c2",
+            "statement": "보도 직후 TKO 주가는 3.4% 넘게 하락했고 F1 모회사 Liberty Media는 올랐다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "TKO denies talks to acquire Formula 1",
+                "publisher": "Investing.com (Yahoo Finance)",
+                "url": "https://finance.yahoo.com/markets/stocks/articles/tko-denies-talks-acquire-formula-183031968.html",
+                "date": "2026-12-10",
+                "quote": "TKO shares initially fell more than 3.4% following the report, while shares of Liberty Media Corporation, F1's publicly traded parent, rose 1.5%.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "confidence": "medium",
+        "factcheck": {
+          "verdict": "pass",
+          "removed": [],
+          "reason": ""
+        },
+        "categoryName": "매크로·정책·산업 돌파",
+        "isHighlight": true,
+        "researchedOn": "2026-12-11",
+        "carried": false
       },
       "yahooNews": [
         {
@@ -3760,9 +3989,29 @@ window.TEAM4_DATA = {
         "updated": "2026-09-08 07:13:48"
       },
       "catalyst": {
-        "status": "pending",
-        "category": null,
-        "note": "LLM 촉매 분류 대기"
+        "status": "done",
+        "ticker": "PAC",
+        "category": 6,
+        "claims": [
+          {
+            "id": "c1",
+            "statement": "근거 없음",
+            "evidence_level": "no_source",
+            "sources": []
+          }
+        ],
+        "company": "멕시코 서부·중부 12개 공항과 자메이카 공항 2곳을 운영하며 여객 이용료·상업 임대료로 돈을 버는 공항 운영사다.",
+        "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다.",
+        "confidence": "low",
+        "factcheck": {
+          "verdict": "pass",
+          "removed": [],
+          "reason": ""
+        },
+        "categoryName": "암묵적(뉴스 없는 이상거래량)",
+        "isHighlight": false,
+        "researchedOn": "2026-12-11",
+        "carried": false
       },
       "yahooNews": [
         {
@@ -4269,9 +4518,29 @@ window.TEAM4_DATA = {
         "updated": "2026-09-21 06:37:20"
       },
       "catalyst": {
-        "status": "pending",
-        "category": null,
-        "note": "LLM 촉매 분류 대기"
+        "status": "done",
+        "ticker": "FWONK",
+        "category": 6,
+        "claims": [
+          {
+            "id": "c1",
+            "statement": "근거 없음",
+            "evidence_level": "no_source",
+            "sources": []
+          }
+        ],
+        "company": "리버티 미디어의 포뮬러1 그룹으로, F1 세계 선수권의 중계권·스폰서십·대회 개최권 수익으로 돈을 법니다.",
+        "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다",
+        "confidence": "low",
+        "factcheck": {
+          "verdict": "pass",
+          "removed": [],
+          "reason": ""
+        },
+        "categoryName": "암묵적(뉴스 없는 이상거래량)",
+        "isHighlight": false,
+        "researchedOn": "2026-12-11",
+        "carried": false
       },
       "yahooNews": [],
       "nameKo": "리버티 미디어 C",
@@ -4893,9 +5162,29 @@ window.TEAM4_DATA = {
         "updated": "2026-09-08 06:30:40"
       },
       "catalyst": {
-        "status": "pending",
-        "category": null,
-        "note": "LLM 촉매 분류 대기"
+        "status": "done",
+        "ticker": "WPM",
+        "category": 6,
+        "claims": [
+          {
+            "id": "c1",
+            "statement": "근거 없음",
+            "evidence_level": "no_source",
+            "sources": []
+          }
+        ],
+        "company": "Wheaton Precious Metals는 금·은 광산에 선지급하고 대신 생산물을 싼값에 받아 파는 스트리밍 회사입니다. 자체 광산 운영 부담 없이 금·은 가격 상승의 이익을 얻습니다.",
+        "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다.",
+        "confidence": "low",
+        "factcheck": {
+          "verdict": "pass",
+          "removed": [],
+          "reason": ""
+        },
+        "categoryName": "암묵적(뉴스 없는 이상거래량)",
+        "isHighlight": false,
+        "researchedOn": "2026-12-11",
+        "carried": false
       },
       "yahooNews": [
         {
@@ -5389,9 +5678,71 @@ window.TEAM4_DATA = {
         "updated": "2026-09-09 06:06:21"
       },
       "catalyst": {
-        "status": "pending",
-        "category": null,
-        "note": "LLM 촉매 분류 대기"
+        "status": "done",
+        "ticker": "VEON",
+        "category": 3,
+        "claims": [
+          {
+            "id": "c1",
+            "statement": "12월 10일 VEON 디지털 금융 부문이 UAE 이슬람 은행 Ruya와 은행 서비스 제휴를 탐색하는 업무협약(MoU)을 맺었다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "VEON Digital Finance Group, Ruya Sign MoU To Provide Shariah-compliant Banking Partnershp In UAE",
+                "publisher": "RTTNews",
+                "url": "https://www.nasdaq.com/articles/veon-digital-finance-group-ruya-sign-mou-provide-shariah-compliant-banking-partnershp-uae",
+                "date": "2026-12-10",
+                "quote": "VEON Digital Finance Group, Ruya Sign MoU To Provide Shariah-compliant Banking Partnershp In UAE",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "c2",
+            "statement": "같은 날 LuLu Exchange와 UAE-파키스탄 송금 경로를 탐색하는 MoU도 발표했다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "VEON Digital Finance Group Signs Memorandum of Understanding with LuLu Exchange to Explore UAE-to-Pakistan Remittance Corridor",
+                "publisher": "GlobeNewswire (Yahoo Finance)",
+                "url": "https://finance.yahoo.com/markets/currencies/articles/veon-digital-finance-group-signs-113500299.html",
+                "date": "2026-12-10",
+                "quote": "VEON Digital Finance Group Signs Memorandum of Understanding with LuLu Exchange to Explore UAE-to-Pakistan Remittance Corridor",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "c3",
+            "statement": "11월 17일 회사는 2030년까지 핀테크와 AI로 매출을 최대 90억 달러로 키운다는 목표와 주주환원 계획을 내놓았다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "VEON Targets Up to $9 Billion in Revenue by 2030 as Fintech and AI Drive Growth",
+                "publisher": "MarketBeat",
+                "url": "https://www.nasdaq.com/articles/veon-targets-9-billion-revenue-2030-fintech-and-ai-drive-growth",
+                "date": "2026-11-17",
+                "quote": "VEON Targets Up to $9 Billion in Revenue by 2030 as Fintech and AI Drive Growth",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "company": "VEON은 파키스탄·방글라데시·우크라이나 등 신흥국에서 이동통신을 운영하고, 모바일 금융과 디지털 서비스로 수익을 넓히는 통신 지주회사다.",
+        "volumeExplanation": "12월 10일 UAE 은행·송금업체와 잇달아 제휴 협약(MoU)을 발표해 핀테크 확장 기대가 붙었다. 다만 탐색 단계 협약이라 규모가 정해지지 않았고, 거래량 증가도 평소의 1.66배로 크지 않다. 협약이 실제 계약과 매출로 이어지는지가 이 이야기가 맞는지 가르는 기준이다.",
+        "confidence": "low",
+        "factcheck": {
+          "verdict": "pass",
+          "removed": [],
+          "reason": ""
+        },
+        "categoryName": "대형 파트너십·공급계약",
+        "isHighlight": false,
+        "researchedOn": "2026-12-11",
+        "carried": false
       },
       "yahooNews": [
         {
@@ -5945,9 +6296,40 @@ window.TEAM4_DATA = {
         "updated": "2026-09-09 07:39:04"
       },
       "catalyst": {
-        "status": "pending",
-        "category": null,
-        "note": "LLM 촉매 분류 대기"
+        "status": "done",
+        "ticker": "COKE",
+        "category": 6,
+        "claims": [
+          {
+            "id": "c1",
+            "statement": "다만 발표 시점이 거래량이 늘어난 날과 열흘 떨어져 있어 직접 원인이라고 단정할 근거는 없다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Coca-Cola Consolidated 8-K (배당 선언)",
+                "publisher": "SEC EDGAR",
+                "url": "https://www.sec.gov/Archives/edgar/data/317540/000162828026076477/coke-20261201.htm",
+                "date": "2026-12-01",
+                "quote": "The dividend represents an increase of 100% compared with the previous regular quarterly cash dividend of $0.25 per share on the Common Stock and the Class B Common Stock of the Company.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ],
+            "statementOriginal": "12월 1일 분기 배당을 주당 0.25달러에서 0.50달러로 100% 올린다고 공시했다. 다만 발표 시점이 거래량이 늘어난 날과 열흘 떨어져 있어 직접 원인이라고 단정할 근거는 없다."
+          }
+        ],
+        "company": "미국 최대 코카콜라 병입·유통 업체로, 코카콜라 제품을 소매점과 식당 등에 공급해 돈을 법니다.",
+        "volumeExplanation": "12월 1일 분기 배당을 두 배로 올린다고 발표했지만, 거래량 증가 시점과 열흘 떨어져 있어 직접 원인으로 보기 어렵다. 이번 거래량 증가를 설명하는 뚜렷한 새 소식은 확인되지 않았다.",
+        "confidence": "low",
+        "factcheck": {
+          "verdict": "pass",
+          "removed": [],
+          "reason": ""
+        },
+        "categoryName": "암묵적(뉴스 없는 이상거래량)",
+        "isHighlight": false,
+        "researchedOn": "2026-12-11",
+        "carried": false
       },
       "yahooNews": [
         {
@@ -6478,9 +6860,29 @@ window.TEAM4_DATA = {
         "updated": "2026-09-08 08:36:46"
       },
       "catalyst": {
-        "status": "pending",
-        "category": null,
-        "note": "LLM 촉매 분류 대기"
+        "status": "done",
+        "ticker": "GRAL",
+        "category": 6,
+        "claims": [
+          {
+            "id": "c1",
+            "statement": "근거 없음",
+            "evidence_level": "no_source",
+            "sources": []
+          }
+        ],
+        "company": "GRAIL은 혈액 한 번으로 여러 암을 조기에 찾는 검사 Galleri를 만드는 진단 회사입니다. 아직 적자 상태이며 FDA 승인을 기다리고 있습니다.",
+        "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다.",
+        "confidence": "low",
+        "factcheck": {
+          "verdict": "pass",
+          "removed": [],
+          "reason": ""
+        },
+        "categoryName": "암묵적(뉴스 없는 이상거래량)",
+        "isHighlight": false,
+        "researchedOn": "2026-12-11",
+        "carried": false
       },
       "yahooNews": [
         {
@@ -7188,9 +7590,29 @@ window.TEAM4_DATA = {
         "updated": "2026-09-08 07:03:18"
       },
       "catalyst": {
-        "status": "pending",
-        "category": null,
-        "note": "LLM 촉매 분류 대기"
+        "status": "done",
+        "ticker": "SLAB",
+        "category": 6,
+        "claims": [
+          {
+            "id": "c1",
+            "statement": "근거 없음",
+            "evidence_level": "no_source",
+            "sources": []
+          }
+        ],
+        "company": "실리콘랩스는 사물인터넷(IoT)기기에 들어가는 무선 연결 반도체와 마이크로컨트롤러를 설계해 파는 회사입니다.",
+        "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다",
+        "confidence": "low",
+        "factcheck": {
+          "verdict": "pass",
+          "removed": [],
+          "reason": ""
+        },
+        "categoryName": "암묵적(뉴스 없는 이상거래량)",
+        "isHighlight": false,
+        "researchedOn": "2026-12-11",
+        "carried": false
       },
       "yahooNews": [
         {
@@ -7789,14 +8211,14 @@ window.TEAM4_DATA = {
   ],
   "excludedMa150Unknown": [],
   "research_coverage": {
-    "done": 2,
+    "done": 15,
     "total": 15,
-    "cap": null,
-    "pending": 13,
+    "cap": 15,
+    "pending": 0,
     "failed": 0,
-    "carried": 2,
+    "carried": 0,
     "ineligible": 0,
-    "note": "15종목 중 2종목을 조사했습니다. 그중 2종목은 최근 조사분을 이월했습니다(조사일 표기). 나머지 13종목은 이번 실행의 LLM 단계에서 조사합니다. 150일선 위 거래량 급증 종목 전원이 대상입니다. 뉴스·8-K 자료가 그대로면 지난 결과를 이월합니다."
+    "note": "150일선 위 거래량 급증 종목 전원을 조사합니다. 뉴스·8-K 자료가 그대로면 지난 결과를 이월합니다."
   },
   "llmCarried": {
     "highlights": [
@@ -7809,5 +8231,29 @@ window.TEAM4_DATA = {
     "sectorSignal": "오늘 호재 중 실적 호재는 1건(소프트웨어·반도체 설계)이고, 산업 기술 돌파 호재는 입력에 없습니다. 나머지는 임상, 행동주의 투자사 요구, 분사 같은 개별 사건이라 특정 업종으로 몰렸다고 보기 어렵습니다.",
     "caution": "강조 대상은 실적·가이던스 상향 1건뿐이고, 산업 기술 돌파로 분류된 종목은 없습니다. 뉴스 없는 이상거래량 6건(CHEF·WRB·DRI·TXG·AEP·TDG)은 근거가 없어 호재로 보지 않았습니다. 차트 모양은 판단하지 않았으므로 직접 확인하세요.",
     "researchedOn": "2026-12-10"
+  },
+  "llm": {
+    "highlights": [
+      {
+        "ticker": "FEIM",
+        "category": 1,
+        "oneLine": "12월 9일 장 마감 후 발표한 실적이 예상보다 좋아, 다음 날 주가가 27.5% 올랐다."
+      },
+      {
+        "ticker": "VAC",
+        "category": 1,
+        "oneLine": "2026년 조정 EBITDA(이자·세금·감가상각 전 이익) 전망을 8.3억~8.45억 달러로 올렸다(기존 8.1억~8.3억 달러)."
+      }
+    ],
+    "sectorSignal": "실적·전망 상향 호재가 2건 나왔지만 업종은 서로 달라 한쪽으로 몰린 모습은 없습니다. 입력에 업종 정보가 없어 업종 쏠림은 판단하지 않았습니다.",
+    "caution": "강조한 두 종목은 입력에 적힌 사실만 옮긴 것이며 가격·차트는 확인하지 않았습니다. FEIM은 이미 27.5% 오른 뒤라, 지금 사도 되는지는 직접 확인해야 합니다. 산업 기술 돌파(5번)에 해당하는 종목은 없었고, 뉴스 근거가 없는 후보가 절반 가까이 됩니다.",
+    "researchedOn": "2026-12-11"
+  },
+  "reusedFrom": null,
+  "byCategory": {
+    "1": 2,
+    "3": 3,
+    "5": 1,
+    "6": 9
   }
 };

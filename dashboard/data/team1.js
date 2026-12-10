@@ -522,8 +522,313 @@ window.TEAM1_DATA = {
     "note": ""
   },
   "news": {
-    "llm": false,
-    "digest": [],
-    "note": "LLM 뉴스 리서치 미실행 — start breakout 으로 실행하세요"
+    "llm": true,
+    "date": "2026-12-11",
+    "team": 1,
+    "digest": [
+      {
+        "headline": "엔비디아, CEO 보수 1달러로 깎고 의회 질타 받았다",
+        "easy": "젠슨 황 CEO가 비공개 청문회에 나와 중국으로 AI 칩이 새어 나간 의혹을 설명했지만, 의원들은 답변이 부족하다고 질타했다. 엔비디아는 같은 날 황 CEO의 보수를 1달러로 낮추고 벌금을 물 수 있다고 알렸다. 칩을 파는 방식 자체를 바꾸겠다고도 했다. 중국 수출 규제가 더 조여질 가능성이 커진 셈이다.",
+        "whyMatters": "반도체와 AI 서버 업종에 부담이며, 특히 중국 매출 비중이 큰 NVDA 와 칩 장비·부품주가 규제 소식마다 흔들린다.",
+        "impact": "down",
+        "sources": [
+          {
+            "title": "Lawmakers slam Nvidia CEO Jensen Huang after closed-door hearing",
+            "publisher": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html",
+            "date": "2026-12-10",
+            "quote": "\"I'm saddened by his answers,\" Rep. Pat Fallon stated, adding that he believed Huang should not remain in his current position at the company.",
+            "verified": "ok",
+            "httpStatus": 200
+          },
+          {
+            "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
+            "publisher": "BBC Business",
+            "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
+            "date": "2026-12-10",
+            "quote": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
+            "verified": "ok",
+            "httpStatus": 200
+          },
+          {
+            "title": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
+            "publisher": "BBC Business",
+            "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
+            "date": "2026-12-10",
+            "quote": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
+            "verified": "ok",
+            "httpStatus": 200
+          },
+          {
+            "title": "Jensen Huang outlines new plan to stop Nvidia chip smuggling as he appears before Congress once more",
+            "publisher": "MarketWatch",
+            "url": "https://www.marketwatch.com/story/jensen-huang-outlines-new-plan-to-stop-nvidia-chip-smuggling-as-he-appears-before-congress-once-more-3dfd17f4?mod=mw_rss_topstories",
+            "date": "2026-12-10",
+            "quote": "Jensen Huang outlines new plan to stop Nvidia chip smuggling as he appears before Congress once more",
+            "verified": "unverified",
+            "httpStatus": 401
+          }
+        ]
+      },
+      {
+        "headline": "11월 소비자물가, 전월보다 0.1% 떨어졌다",
+        "easy": "11월 소비자물가가 한 달 전보다 0.1% 내려 6월 이후 가장 큰 하락폭을 기록했다. 휘발유값이 9% 가까이 떨어진 것이 가장 큰 이유였다. 물가가 식으면 연준이 금리를 낮출 여지가 생긴다. 금리에 민감한 종목에는 숨통이 트이는 소식이다.",
+        "whyMatters": "금리 부담이 큰 기술·성장주와 주택건설, 소비 유통 업종에 유리하고, 유가 하락이 매출로 직결되는 정유 업종에는 불리하다.",
+        "impact": "up",
+        "sources": [
+          {
+            "title": "Here's the inflation breakdown for November 2026 — in one chart",
+            "publisher": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-november-2026-in-one-chart.html",
+            "date": "2026-12-10",
+            "quote": "The consumer price index decreased 0.1% on a monthly basis in November — the largest decline since June, the Bureau of Labor Statistics said.",
+            "verified": "ok",
+            "httpStatus": 200
+          }
+        ]
+      },
+      {
+        "headline": "Nscale 가 데이터센터 공사를 멈췄다",
+        "easy": "엔비디아가 투자한 AI 인프라 업체 Nscale 이 데이터센터 건설을 중단했다. 이 때문에 Anthropic 과 맺은 446억 달러 규모 계약이 불확실해졌다. 공사를 멈춘 이유는 기사에 안 나왔다. AI 설비 투자가 계획대로 집행되지 않을 수 있다는 첫 신호다.",
+        "whyMatters": "데이터센터에 칩·전력기기·건설을 공급하는 반도체와 전력설비 업종에 나쁜 소식이고, 수주 잔량을 자랑해 온 AI 인프라 업체들의 전망치도 흔들린다.",
+        "impact": "down",
+        "sources": [
+          {
+            "title": "A $44.6 billion AI deal with Anthropic is on the line as Nvidia-backed Nscale pauses data-center construction",
+            "publisher": "MarketWatch",
+            "url": "https://www.marketwatch.com/story/a-44-6-billion-ai-deal-with-anthropic-is-on-the-line-as-nvidia-backed-nscale-pauses-data-center-construction-b6d114e1?mod=mw_rss_topstories",
+            "date": "2026-12-10",
+            "quote": "A $44.6 billion AI deal with Anthropic is on the line as Nvidia-backed Nscale pauses data-center construction",
+            "verified": "unverified",
+            "httpStatus": 401
+          }
+        ]
+      },
+      {
+        "headline": "CoreWeave 고점 대비 70% 하락, 하락 베팅 몰렸다",
+        "easy": "AI용 서버를 빌려주는 CoreWeave 주가가 5월 고점보다 70% 낮아졌다. 어제도 5% 더 내렸고, 옵션 시장에서는 주가 하락에 거는 돈(풋)이 크게 몰렸다. 같은 업종 Nebius 는 9% 떨어졌다. 빚을 내 설비를 늘린 회사부터 투자자들이 의심하고 있다는 뜻이다.",
+        "whyMatters": "AI 서버 임대와 데이터센터 업종의 자금 조달이 어려워지고, 이들에게 장비를 파는 반도체 업종으로 불안이 옮겨간다.",
+        "impact": "down",
+        "sources": [
+          {
+            "title": "The stock at the center of the AI collapse is cracking. Options traders are pouncing",
+            "publisher": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/10/the-stock-at-the-center-of-the-ai-collapse-is-cracking-options-traders-are-pouncing.html",
+            "date": "2026-12-10",
+            "quote": "Shares of CoreWeave and Nebius are down 5% and 9%, respectively. But it's the former – which is now down 70% from its high in May – that's attracting the most bearish flows on Thursday.",
+            "verified": "ok",
+            "httpStatus": 200
+          }
+        ]
+      },
+      {
+        "headline": "트럼프, 워시 연준 의장에 금리 인하를 공개 압박했다",
+        "easy": "트럼프 대통령이 워시 연준 의장을 두고 이사회와 맞서려 하지 않는다고 말했다. 금리를 세계에서 가장 낮게 내리는 것이 용기라고도 했다. 연준이 자기 뜻대로 움직이지 않는다는 불만을 공개한 것이다. 연준 독립성 논란이 다시 커질 수 있다.",
+        "whyMatters": "금리가 내려가면 은행·부동산리츠와 중소형 성장주에 유리하지만, 정치 압박으로 내린 금리는 물가가 다시 오를 위험을 키운다.",
+        "impact": "neutral",
+        "sources": [
+          {
+            "title": "Trump says Fed Chairman Warsh 'doesn't want to take on the board'",
+            "publisher": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/10/trump-warsh-fed-board-interest-rates.html",
+            "date": "2026-12-10",
+            "quote": "\"Courage would be, bring our interest rates [down], make us the lowest anywhere in the world,\" the president added.",
+            "verified": "ok",
+            "httpStatus": 200
+          }
+        ]
+      },
+      {
+        "headline": "\"연준이 금리를 너무 올렸다\"는 지적이 나왔다",
+        "easy": "연준의 금리 인상이 지나쳤다는 분석이 제기됐다. 근거로 AI 관련 회사채와 신용도 낮은 대출에서 균열이 보인다는 점을 들었다. 빚으로 설비를 늘린 곳이 이자 부담을 먼저 받는다는 뜻이다. 돈을 빌리기 어려워지면 투자 계획부터 줄어든다.",
+        "whyMatters": "빚으로 서버를 늘린 AI 인프라·데이터센터 업종에 가장 불리하고, 고위험 대출 비중이 큰 중소형 은행도 같이 흔들린다.",
+        "impact": "down",
+        "sources": [
+          {
+            "title": "Did the Fed just go too far in hiking rates? Cracks in AI debt and riskier credit say so.",
+            "publisher": "MarketWatch",
+            "url": "https://www.marketwatch.com/story/did-the-fed-just-go-too-far-in-hiking-rates-cracks-in-ai-debt-and-riskier-credit-say-so-e97fa3da?mod=mw_rss_topstories",
+            "date": "2026-12-10",
+            "quote": "Did the Fed just go too far in hiking rates? Cracks in AI debt and riskier credit say so.",
+            "verified": "unverified",
+            "httpStatus": 401
+          }
+        ]
+      }
+    ],
+    "marketNarrative": "지금은 새로 사기보다 지켜볼 때다. QQQ 종가가 632.6 으로 10일·20일·50일 이동평균 모두 아래에 있고, 10일선이 20일선을 막 넘긴 첫날이라 신호가 아직 어리다 — 보통 1주쯤 뒤가 더 좋았다. 오늘 뉴스의 중심은 AI 투자에 돈을 댄 쪽에서 금이 가기 시작했다는 것이다. 반대로 11월 물가가 전월보다 떨어진 것은 금리 쪽에 숨통을 열어 주고, 빚내서 산 주식 규모도 1년 전보다 +12.1% 늘어난 정상 범위다. 이번 주는 QQQ 가 10일·20일선 위로 되돌아오는지, AI 인프라 종목의 하락이 멈추는지를 보면 된다.",
+    "keyRisks": [
+      "AI 설비 투자 취소: 데이터센터 공사가 멈추면 칩·전력설비 주문도 같이 사라져, 이미 반영된 성장 전망이 깎인다.",
+      "AI 회사채 신용 경계: 빚으로 서버를 늘린 업체의 이자 부담이 커지면 주가 하락이 자금 조달 실패로 번진다.",
+      "중국 수출 규제 추가: 의회 압박이 거세지면 반도체 업종의 중국 매출이 추가로 막힐 수 있다.",
+      "지수가 주요 이동평균 아래: 추세가 아직 회복되지 않은 구간에서는 돌파 종목이 실패로 되돌아오는 비율이 높아진다."
+    ],
+    "easySummary": [
+      "AI 인프라 쪽에서 균열 — Nscale 이 데이터센터 공사를 멈추고 CoreWeave 는 고점 대비 70% 내렸다.",
+      "엔비디아는 중국 칩 유출 의혹으로 의회에 질타받고 CEO 보수를 1달러로 낮췄다.",
+      "11월 물가는 전월보다 0.1% 하락해 금리에는 유리하지만, 지수는 아직 주요 이동평균 아래다 — 지켜볼 때."
+    ],
+    "candidateCount": 18,
+    "verified": {
+      "checked": 147,
+      "ok": 222,
+      "unverified": 6,
+      "dead": 0,
+      "stripped": 7,
+      "removed": [
+        {
+          "reason": "인용문 없음",
+          "url": "https://www.sec.gov/Archives/edgar/data/88948/000143774926037390/senea20261113_8k.htm"
+        }
+      ],
+      "numberCut": 23,
+      "numberCuts": [
+        {
+          "sentence": "3분기 매출은 1년 전보다 6.7% 줄었고, 주당순이익·매출이 시장 예상에 못 미쳤다.",
+          "missing": [
+            "6.7"
+          ]
+        },
+        {
+          "sentence": "최근 4개 분기 중 3개가 매출 감소다.",
+          "missing": [
+            "4",
+            "3"
+          ]
+        },
+        {
+          "sentence": "영업이익은 6,012만 달러로 1년 전보다 1.4% 느는 데 그쳤고 영업이익률도 13.8%로 직전 분기 16.8%에서 내려갔다.",
+          "missing": [
+            "16.8"
+          ]
+        },
+        {
+          "sentence": "거래량이 적은 소형 증권이라 하루 23% 급등이 이어질지 불확실하다.",
+          "missing": [
+            "23"
+          ]
+        },
+        {
+          "sentence": "영업이익은 2.2억 달러로 44% 늘어, 직전 분기의 매출 4.8% 증가보다 성장이 빨라졌다.",
+          "missing": [
+            "4.8"
+          ]
+        },
+        {
+          "sentence": "11월 20일 52주 저점(약 290달러) 이후 반등해 12월 10일 종가 409달러까지 올랐다.",
+          "missing": [
+            "290",
+            "409"
+          ]
+        },
+        {
+          "sentence": "주가수익비율이 약 131배로 높고, 분기 영업이익률은 4.6%에 그친다.",
+          "missing": [
+            "4.6"
+          ]
+        },
+        {
+          "sentence": "주당순이익이 0.02달러인데 주가는 140달러대라, 이익으로 설명되지 않는 가격이다.",
+          "missing": [
+            "140"
+          ]
+        },
+        {
+          "sentence": "시가총액은 약 19억 달러다.",
+          "missing": [
+            "19억 달러"
+          ]
+        },
+        {
+          "sentence": "주가수익비율(PER)은 약 106배로 높다.",
+          "missing": [
+            "106"
+          ]
+        },
+        {
+          "sentence": "2026년 3분기 매출은 2.6억 달러로 1년 전보다 75% 늘었지만 영업손실이 4.9억 달러였다.",
+          "missing": [
+            "2.6억 달러",
+            "75"
+          ]
+        },
+        {
+          "sentence": "상장 직후 52주 고점(519.84달러, 9월 17일)에서 약 35% 내린 340달러 부근이라 변동성이 매우 크다.",
+          "missing": [
+            "35"
+          ]
+        },
+        {
+          "sentence": "시가총액이 약 21억 달러인데 분기 매출은 200만 달러 수준이고, 주가수익비율(PER)은 281.6배다.",
+          "missing": [
+            "21억 달러",
+            "200만 달러"
+          ]
+        },
+        {
+          "sentence": "현재가 170.35달러는 이 가격에 가까워 추가 상승 여지가 작고, 인수가 무산되면 하락할 수 있다.",
+          "missing": [
+            "170.35"
+          ]
+        },
+        {
+          "sentence": "대신증권 기준 선행 PER이 70배를 넘는다.",
+          "missing": [
+            "70"
+          ]
+        },
+        {
+          "sentence": "인수가는 약 7억 달러이고, 현금과 최대 5억 달러 신규 대출로 마련한다.",
+          "missing": [
+            "5억 달러"
+          ]
+        },
+        {
+          "sentence": "11월 23일 KT-621의 아토피 피부염 2b상 결과가 목표를 달성했다.",
+          "missing": [
+            "621"
+          ]
+        },
+        {
+          "sentence": "조정 EBITDA(이자·세금·감가상각 전 이익) 전망은 8.3억~8.45억 달러로 기존 8.1억~8.3억 달러보다 높아졌다.",
+          "missing": [
+            "8.1억"
+          ]
+        },
+        {
+          "sentence": "12월 10일 Kiniksa가 AC Immune의 NLRP3 억제제 후보물질을 독점 도입하는 계약을 발표했다.",
+          "missing": [
+            "3 억"
+          ]
+        },
+        {
+          "sentence": "12월 1일 분기 배당을 주당 0.25달러에서 0.50달러로 100% 올린다고 공시했다.",
+          "missing": [
+            "0.50"
+          ]
+        },
+        {
+          "sentence": "3분기에는 영업이익률이 9.0%에서 8.6%로, 매출총이익률이 40.9%로 0.4%포인트 낮아졌다.",
+          "missing": [
+            "0.4"
+          ]
+        },
+        {
+          "sentence": "전망 매출 성장률이 이번 분기 9.5%, 다음 분기 7.2%로 최근 실적(12%)보다 낮아져 성장 둔화가 예상된다.",
+          "missing": [
+            "12"
+          ]
+        },
+        {
+          "sentence": "JP Morgan이 11월 18일 비중확대 의견으로 분석을 시작했고, 목표가는 308달러다.",
+          "missing": [
+            "308"
+          ]
+        }
+      ],
+      "noQuote": 1
+    },
+    "reusedFrom": null,
+    "researchedOn": "2026-12-11"
   }
 };
