@@ -3,27 +3,21 @@
   "stale": false,
   "source": "live",
   "latest": {
-    "month": "2026-10",
-    "debit": 1448360,
-    "freeCreditCash": 210290,
-    "freeCreditMargin": 212890
+    "month": "2026-11",
+    "debit": 1360714,
+    "freeCreditCash": 214410,
+    "freeCreditMargin": 212700
   },
   "prior": {
-    "month": "2025-10",
-    "debit": 1183654,
-    "freeCreditCash": 197923,
-    "freeCreditMargin": 195376
+    "month": "2025-11",
+    "debit": 1214321,
+    "freeCreditCash": 202131,
+    "freeCreditMargin": 194418
   },
-  "yoyPct": 22.4,
+  "yoyPct": 12.1,
   "level": "normal",
-  "ko": "🟢 빚내서 산 주식(마진부채)이 1년 전보다 +22.4% — 정상 범위",
+  "ko": "🟢 빚내서 산 주식(마진부채)이 1년 전보다 +12.1% — 정상 범위",
   "series13": [
-    {
-      "month": "2025-10",
-      "debit": 1183654,
-      "freeCreditCash": 197923,
-      "freeCreditMargin": 195376
-    },
     {
       "month": "2025-11",
       "debit": 1214321,
@@ -95,12 +89,18 @@
       "debit": 1448360,
       "freeCreditCash": 210290,
       "freeCreditMargin": 212890
+    },
+    {
+      "month": "2026-11",
+      "debit": 1360714,
+      "freeCreditCash": 214410,
+      "freeCreditMargin": 212700
     }
   ],
-  "months": 358,
+  "months": 359,
   "range": {
     "from": "1997-01",
-    "to": "2026-10"
+    "to": "2026-11"
   },
   "unit": "백만 달러 (USD millions)",
   "source_url": "https://www.finra.org/rules-guidance/key-topics/margin-accounts/margin-statistics",
@@ -108,7 +108,7 @@
   "parsed": {
     "sheetName": "xl/worksheets/sheet1.xml",
     "entryCount": 10,
-    "sharedCount": 362,
+    "sharedCount": 0,
     "headerRow": 0,
     "cols": {
       "headerRow": 0,
@@ -118,5 +118,5 @@
       "freeMargin": "D"
     }
   },
-  "fetched_at": "2026-12-09T22:30:38.781Z"
+  "fetched_at": "2026-12-10T22:31:02.543Z"
 }
