@@ -1,5 +1,5 @@
 window.HOLDINGS_DATA = {
-  "updated": "2026-12-09T22:10:10.348Z",
+  "updated": "2026-12-10T13:00:11.591Z",
   "source": "trades.json",
   "sourceUrl": "https://305rhfueo-ui.github.io/trading-journal/",
   "holdings": [
@@ -9,13 +9,28 @@ window.HOLDINGS_DATA = {
       "items": [
         {
           "type": "news",
+          "title": "Palantir Technologies Inc. (PLTR) Beats Stock Market Upswing: What Investors Need to Know",
+          "url": "https://www.nasdaq.com/articles/palantir-technologies-inc-pltr-beats-stock-market-upswing-what-investors-need-know-0",
+          "date": "2026-12-09",
+          "publisher": "Zacks",
+          "ko": "팔란티어 주가가 하루 만에 2.16% 오른 188.41달러에 마감",
+          "tone": "good",
+          "isNew": true,
+          "headline": "팔란티어 주가가 하루 만에 2.16% 오른 188.41달러에 마감",
+          "easy": "팔란티어(PLTR)가 직전 거래일보다 2.16% 오른 188.41달러로 마감했습니다. 시장 전반이 오른 날 이를 웃도는 상승이라는 제목이 붙었습니다. 기사 본문은 없어서 상승 원인은 확인되지 않았습니다.",
+          "whyMatters": "보유 중인 입장에서는 하루 단위로 평가액이 늘어난 소식입니다. 다만 상승 이유가 기사에 나오지 않아 단기 등락으로 볼 수 있습니다.",
+          "quote": null,
+          "read": false
+        },
+        {
+          "type": "news",
           "title": "Palantir Technologies Moves Up In Analyst Rankings, Passing Oracle",
           "url": "https://www.nasdaq.com/articles/palantir-technologies-moves-analyst-rankings-passing-oracle",
           "date": "2026-12-09",
           "publisher": "BNK Invest",
           "ko": "팔란티어, S&P500 분석가 선호 순위서 오라클 제치고 71위",
           "tone": "neutral",
-          "isNew": true,
+          "isNew": false,
           "headline": "팔란티어, S&P500 분석가 선호 순위서 오라클 제치고 71위",
           "easy": "ETF Channel 조사에서 팔란티어(PLTR)가 S&P500 구성종목 중 분석가 추천 순위 71위로 올라 오라클을 앞질렀다. 여러 증권사 분석가 의견을 평균해 매긴 순위다. 기사에 나온 요약만 확인했고 세부 내용은 안 나왔다.",
           "whyMatters": "분석가 평가가 소폭 개선됐다는 참고 신호지만, 한 계단 변동이라 주가 방향을 말해 주지는 않는다.",
@@ -30,7 +45,7 @@ window.HOLDINGS_DATA = {
           "publisher": "BNK Invest",
           "ko": "팔란티어, S&P500 분석가 선호 71위로 한 계단 상승",
           "tone": "neutral",
-          "isNew": true,
+          "isNew": false,
           "headline": "팔란티어, S&P500 분석가 선호 71위로 한 계단 상승",
           "easy": "S&P500 구성종목의 분석가 의견을 평균한 순위에서 팔란티어(PLTR)가 71위로 1계단 올랐다. 주요 증권사 의견을 집계한 결과다. 순위 외의 구체적 내용은 요약에 안 나왔다.",
           "whyMatters": "분석가 의견이 약간 나아졌다는 정도의 정보라, 보유 포지션에 큰 의미를 두기는 어렵다.",
@@ -49,21 +64,6 @@ window.HOLDINGS_DATA = {
           "headline": "팔란티어 미국 상업 매출이 3분기 148% 급증",
           "easy": "제목과 요약 기준으로, 팔란티어(PLTR)의 2026년 3분기 미국 상업 부문 매출이 148% 늘었다. 기업의 AI 도입이 빨라지고 정부 수요도 탄탄하기 때문이라고 한다. 이 기세가 이어질지가 기사의 주제인데, 본문은 읽지 못해 세부 내용은 기사에 안 나왔다.",
           "whyMatters": "PLTR을 보유한 입장에서는 성장 기대를 뒷받침하는 소식이다. 다만 이 성장세가 계속될지는 이 요약만으로 알 수 없다.",
-          "quote": null,
-          "read": false
-        },
-        {
-          "type": "news",
-          "title": "Palantir’s $300 Million Poland Deal May Reveal What Wall Street Is Missing",
-          "url": "https://www.nasdaq.com/articles/palantirs-300-million-poland-deal-may-reveal-what-wall-street-missing",
-          "date": "2026-12-06",
-          "publisher": "MarketBeat",
-          "ko": "번스타인, 팔란티어 목표가 274달러로 아웃퍼폼 개시",
-          "tone": "good",
-          "isNew": false,
-          "headline": "번스타인, 팔란티어 목표가 274달러로 아웃퍼폼 개시",
-          "easy": "번스타인 SocGen 그룹이 11월 30일 팔란티어(PLTR)에 대해 투자의견 아웃퍼폼, 목표주가 274달러로 분석을 시작했다. 목표가는 약 179달러 수준이던 주가 대비 50% 넘는 상승 여력을 뜻한다. 제목에는 3억 달러 규모의 폴란드 계약도 언급됐지만, 본문이 없어 세부 내용은 기사에 안 나왔다.",
-          "whyMatters": "보유 포지션에는 월가의 강한 긍정 평가라 우호적인 소식이다. 다만 목표가는 증권사 전망일 뿐 실제 주가를 보장하지 않는다.",
           "quote": null,
           "read": false
         },
