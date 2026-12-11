@@ -1,0 +1,207 @@
+{
+ "ticker": "RPM",
+ "news": [
+  {
+   "title": "Notable Two Hundred Day Moving Average Cross - RPM",
+   "url": "https://www.nasdaq.com/articles/notable-two-hundred-day-moving-average-cross-rpm",
+   "date": "2026-12-10",
+   "publisher": "BNK Invest"
+  },
+  {
+   "title": "RPM International Inc. Announces Planned Retirement of Chairman and CEO Frank C. Sullivan",
+   "url": "https://www.nasdaq.com/articles/rpm-international-inc-announces-planned-retirement-chairman-and-ceo-frank-c-sullivan",
+   "date": "2026-11-07",
+   "publisher": "Fintel"
+  },
+  {
+   "title": "RPM International (RPM) Up 10.9% Since Last Earnings Report: Can It Continue?",
+   "url": "https://www.nasdaq.com/articles/rpm-international-rpm-109-last-earnings-report-can-it-continue",
+   "date": "2026-11-05",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "RPM Ex-Dividend Reminder - 10/20/26",
+   "url": "https://www.nasdaq.com/articles/rpm-ex-dividend-reminder-10-20-26",
+   "date": "2026-10-19",
+   "publisher": "BNK Invest"
+  },
+  {
+   "title": "International Markets and RPM International (RPM): A Deep Dive for Investors",
+   "url": "https://www.nasdaq.com/articles/international-markets-and-rpm-international-rpm-deep-dive-investors",
+   "date": "2026-10-12",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "RPM International Targets Another Record Year, Raises Dividend for 53rd Straight Year",
+   "url": "https://www.nasdaq.com/articles/rpm-international-targets-another-record-year-raises-dividend-53rd-straight-year",
+   "date": "2026-10-09",
+   "publisher": "MarketBeat"
+  },
+  {
+   "title": "RPM International’s Dividend King Status Just Got Stronger",
+   "url": "https://www.nasdaq.com/articles/rpm-internationals-dividend-king-status-just-got-stronger",
+   "date": "2026-10-07",
+   "publisher": "MarketBeat"
+  },
+  {
+   "title": "RPM (RPM) Q1 2027 Earnings Call Transcript",
+   "url": "https://www.nasdaq.com/articles/rpm-rpm-q1-2027-earnings-call-transcript",
+   "date": "2026-10-07",
+   "publisher": "The Motley Fool"
+  },
+  {
+   "title": "RPM to Announce Fiscal 2027 Second-Quarter Results on January 5, 2027",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/rpm-announce-fiscal-2027-second-114500137.html",
+   "date": "2026-12-04",
+   "publisher": "Business Wire",
+   "via": "Yahoo"
+  },
+  {
+   "title": "A $3.2 Billion Fund Bought These 3 Dividend Stocks Last Quarter",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/3-2-billion-fund-bought-154706113.html",
+   "date": "2026-12-01",
+   "publisher": "TIKR",
+   "via": "Yahoo"
+  },
+  {
+   "title": "How Many Shares of Air Products and Chemicals or RPM International Pay $1,000 a Month in Dividends?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/many-shares-air-products-chemicals-152030147.html",
+   "date": "2026-11-28",
+   "publisher": "TIKR",
+   "via": "Yahoo"
+  }
+ ],
+ "filings": [
+  {
+   "form": "8-K",
+   "filingDate": "2026-11-09",
+   "reportDate": "2026-11-09",
+   "items": [
+    "7.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "Reg FD 공시",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/110621/000119312526452970/d152872d8k.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-11-06",
+   "reportDate": "2026-11-06",
+   "items": [
+    "5.02"
+   ],
+   "itemsKo": [
+    "임원 변동"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/110621/000119312526451945/d100289d8k.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-10-13",
+   "reportDate": "2026-10-08",
+   "items": [
+    "5.07",
+    "8.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "주주총회 표결",
+    "기타 중요사건",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/110621/000119312526420478/d147407d8k.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-10-06",
+   "reportDate": "2026-10-06",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/110621/000119312526414916/d80757d8k.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-07-22",
+   "reportDate": "2026-07-17",
+   "items": [
+    "2.02",
+    "5.02",
+    "8.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "임원 변동",
+    "기타 중요사건",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/110621/000119312526311276/d141573d8k.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-06-02",
+   "reportDate": "2026-05-27",
+   "items": [
+    "1.01",
+    "5.02"
+   ],
+   "itemsKo": [
+    "중요 계약 체결",
+    "임원 변동"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/110621/000119312526253577/d141677d8k.htm",
+   "description": "8-K"
+  }
+ ],
+ "financials": null,
+ "krReports": null,
+ "site": {
+  "targetStatus": false,
+  "saleCy": 4.93,
+  "saleNy": 4.23,
+  "epsCy": 6.93,
+  "epsNy": 12.1,
+  "cyTrend": 0.04,
+  "nyTrend": 0.29,
+  "newHigh52": false,
+  "bbCenterBrk5d": true,
+  "fs": {
+   "sale": [
+    7.2,
+    8.9,
+    3.5
+   ],
+   "ni": [
+    -2.01,
+    -1.33,
+    -12.03
+   ],
+   "opm": [
+    14.1,
+    6.28,
+    12.08
+   ],
+   "updated": "2026-09-08 09:18:08"
+  }
+ }
+}

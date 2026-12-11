@@ -1,0 +1,746 @@
+{
+ "ticker": "ENTG",
+ "date": "2026-12-12",
+ "session": "2026-12-11",
+ "source": "list",
+ "plan": {
+  "ticker": "ENTG",
+  "name": "인테그리스",
+  "sector": "Technology",
+  "industry": "Semiconductor Equipment & Materials",
+  "price": 141.38999938964844,
+  "grade": "C",
+  "state": "pre",
+  "pivot": 170.99,
+  "stop": 160.63,
+  "distToPivotPct": -17.31,
+  "distToPivotAdr": -2.36,
+  "riskPerSharePct": 6.06,
+  "adrPct": 7.33,
+  "extensionAdr": -0.92,
+  "breakDate": null,
+  "metrics": {
+   "baseBars": 9,
+   "baseWeeks": 1.8,
+   "depthPct": 22.5,
+   "priorMovePct": 46.7,
+   "higherLows": 0,
+   "contraction": 0.85,
+   "closeRange10Adr": 3.5,
+   "surf10": -0.92,
+   "surf20": -0.24,
+   "slope20": 0.33,
+   "baseLow": 132.47,
+   "lastSwingLow": 132.47
+  },
+  "reasons": [
+   "선행 상승 +47%",
+   "✗ 베이스 1.8주",
+   "깊이 22.5%",
+   "✗ 저점 상승 0회",
+   "진폭 0.85배 · 10일 종가폭 3.5 ADR",
+   "✗ 10일선 -0.9 ADR · 20일선 -0.2 ADR",
+   "20일선 기울기 +0.33%"
+  ],
+  "earnings": null
+ },
+ "site": {
+  "rs": {
+   "m1": {
+    "v": -0.007980133999202277,
+    "pct": 34.2200180342651
+   },
+   "m3": {
+    "v": 0.15616585654103665,
+    "pct": 67.13255184851218
+   },
+   "m6": {
+    "v": -0.05675298459431402,
+    "pct": 24.12082957619477
+   }
+  },
+  "ret1m": -7.71,
+  "ret3m": 5.06,
+  "ret6m": -15.82,
+  "marketCap": "20.57B",
+  "volx": 0.82,
+  "volSurgeWk": 0.91,
+  "high52": 75.75,
+  "newHigh52": false,
+  "adr": 7.33,
+  "div50": -4.18,
+  "div200": 0.36,
+  "targetStatus": false,
+  "saleCy": 17.12,
+  "saleNy": 15.03,
+  "epsCy": 59.27,
+  "epsNy": 29.51,
+  "cyTrend": -0.22,
+  "nyTrend": 1.51,
+  "est": {
+   "cyCur": 4.37982,
+   "cy30": 4.38958,
+   "nyCur": 5.67238,
+   "ny30": 5.58796
+  },
+  "fs": {
+   "sale": [
+    11.46,
+    5.01,
+    -3.05
+   ],
+   "ni": [
+    77.27,
+    46.26,
+    -51.71
+   ],
+   "opm": [
+    18.64,
+    17.44,
+    12.73
+   ],
+   "updated": "2026-09-08 09:32:17"
+  },
+  "qualifiedBy": [],
+  "top2Since": {
+   "m1": null,
+   "m3": null,
+   "m6": null
+  },
+  "top2Streak": {
+   "m1": 0,
+   "m3": 0,
+   "m6": 0
+  }
+ },
+ "eye": null,
+ "detail": {
+  "fetchedAt": "2026-12-12",
+  "nameKo": "인테그리스",
+  "nameEn": "ENTEGRIS INC",
+  "financials": {
+   "profitLabel": "영업이익",
+   "marginLabel": "영업이익률",
+   "unit": "USD",
+   "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001101302&type=10-Q",
+   "quarters": [
+    {
+     "periodEnd": "2026-09-26",
+     "derived": false,
+     "revenue": 1005700000,
+     "profit": 230600000,
+     "netIncome": 157800000,
+     "margin": 22.9,
+     "yoy": {
+      "revenue": 24.6,
+      "profit": 88.1,
+      "netIncome": 123.8,
+      "priorEnd": "2025-09-27"
+     }
+    },
+    {
+     "periodEnd": "2026-06-27",
+     "derived": false,
+     "revenue": 883200000,
+     "profit": 164600000,
+     "netIncome": 93600000,
+     "margin": 18.6,
+     "yoy": {
+      "revenue": 11.5,
+      "profit": 55.1,
+      "netIncome": 77.3,
+      "priorEnd": "2025-06-28"
+     }
+    },
+    {
+     "periodEnd": "2026-03-28",
+     "derived": false,
+     "revenue": 811900000,
+     "profit": 141600000,
+     "netIncome": 92000000,
+     "margin": 17.4,
+     "yoy": {
+      "revenue": 5,
+      "profit": 15.8,
+      "netIncome": 46.3,
+      "priorEnd": "2025-03-29"
+     }
+    },
+    {
+     "periodEnd": "2025-12-31",
+     "derived": true,
+     "revenue": 823900000,
+     "profit": 104900000,
+     "netIncome": 49400000,
+     "margin": 12.7,
+     "yoy": {
+      "revenue": -3,
+      "profit": -30.1,
+      "netIncome": -51.7,
+      "priorEnd": "2024-12-31"
+     }
+    }
+   ]
+  },
+  "news": {
+   "items": [
+    {
+     "title": "Entegris: 3 Key Takeaways for Long-Term Investors",
+     "url": "https://www.nasdaq.com/articles/entegris-3-key-takeaways-long-term-investors",
+     "date": "2026-11-30",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "Surging Earnings Estimates Signal Upside for Entegris (ENTG) Stock",
+     "url": "https://www.nasdaq.com/articles/surging-earnings-estimates-signal-upside-entegris-entg-stock",
+     "date": "2026-11-16",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Wall Street Analysts Believe Entegris (ENTG) Could Rally 27.44%: Here's is How to Trade",
+     "url": "https://www.nasdaq.com/articles/wall-street-analysts-believe-entegris-entg-could-rally-2744-heres-how-trade",
+     "date": "2026-11-16",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "The Zacks Analyst Blog Highlights Entegris, Ultra Clean and FormFactor",
+     "url": "https://www.nasdaq.com/articles/zacks-analyst-blog-highlights-entegris-ultra-clean-and-formfactor",
+     "date": "2026-11-16",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Entegris Sets Long-Term Growth Targets; Announces $500 Mln Share Buyback Program; Lifts Dividend",
+     "url": "https://www.nasdaq.com/articles/entegris-sets-long-term-growth-targets-announces-500-mln-share-buyback-program-lifts",
+     "date": "2026-11-10",
+     "publisher": "RTTNews"
+    }
+   ]
+  },
+  "filings": [
+   {
+    "form": "8-K",
+    "filingDate": "2026-11-10",
+    "itemsKo": [
+     "Reg FD 공시",
+     "기타 중요사건",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1101302/000114036126042892/ef20085135_8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-10-29",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1101302/000110130226000159/entg-20261029.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-10-14",
+    "itemsKo": [
+     "기타 중요사건"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1101302/000110130226000154/entg-20261014.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-08-04",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1101302/000110130226000146/entg-20260804.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-07-29",
+    "itemsKo": [
+     "임원 변동"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1101302/000110130226000141/entg-20260728.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-07-15",
+    "itemsKo": [
+     "기타 중요사건"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1101302/000110130226000139/entg-20260715.htm"
+   }
+  ],
+  "krReports": {
+   "total": 0,
+   "reports": []
+  }
+ },
+ "detailNote": null,
+ "reportPdfs": [],
+ "cnbc": [
+  {
+   "title": "Wednesday's big analyst calls: SpaceX, Nvidia, Brinker, Kontoor Brands & more",
+   "url": "https://www.cnbc.com/2026/10/14/wednesday-top-analyst-calls-on-wall-street-like-spacex.html",
+   "date": "2026-10-14",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Thursday's big analyst calls: Nvidia, Palantir, Microsoft, Generac",
+   "url": "https://www.cnbc.com/2026/10/08/thursday-top-wall-street-analyst-calls.html",
+   "date": "2026-10-08",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "An overlooked AI winner names a new CFO — plus, Nvidia's key earnings loom",
+   "url": "https://www.cnbc.com/investingclub/2026/08/21/an-overlooked-ai-winner-taps-new-cfo-as-street-awaits-nvidia.html",
+   "date": "2026-08-21",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Opening Bell: November 9, 2026",
+   "url": "https://www.cnbc.com/video/2026/11/09/opening-bell-november-9-2026.html",
+   "date": "2026-11-09",
+   "publisher": "CNBC",
+   "kind": "video"
+  },
+  {
+   "title": "Take a tour inside the $25B business helping build AI chips of the future",
+   "url": "https://www.cnbc.com/investingclub/video/2026/10/14/take-a-tour-inside-the-25b-business-helping-build-ai-chips-of-the-future.html",
+   "date": "2026-10-14",
+   "publisher": "CNBC",
+   "kind": "video"
+  }
+ ],
+ "kis": {
+  "ticker": "ENTG",
+  "fetchedAt": "2026-12-12",
+  "source": "한국투자증권 Open API",
+  "per": 55.53,
+  "pbr": 5.01,
+  "eps": 2.56,
+  "bps": 28.36,
+  "shares": 152800000,
+  "marketCapM": 21714,
+  "high52": 186.6575,
+  "high52Date": "2026-06-22",
+  "low52": 83.1772,
+  "low52Date": "2025-12-19",
+  "last": 142.11,
+  "prevClose": 134.61,
+  "nameKo": "인테그리스",
+  "nameEn": "ENTEGRIS INC",
+  "listedOn": null,
+  "exchange": "나스닥",
+  "listedShares": 152800000
+ },
+ "estimates": {
+  "ticker": "ENTG",
+  "url": "https://finance.yahoo.com/quote/ENTG/analysis/",
+  "fetchedAt": "2026-12-12",
+  "source": "Yahoo Finance",
+  "periods": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "eps": 1.37,
+    "epsLow": 1.35,
+    "epsHigh": 1.4,
+    "epsYearAgo": 0.7,
+    "epsAnalysts": 14,
+    "epsGrowth": 95.4,
+    "epsCur": "USD",
+    "rev": 1043594590,
+    "revAnalysts": 12,
+    "revYearAgo": 823900000,
+    "revGrowth": 26.7,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "eps": 1.21,
+    "epsLow": 1.09,
+    "epsHigh": 1.31,
+    "epsYearAgo": 0.86,
+    "epsAnalysts": 12,
+    "epsGrowth": 40.8,
+    "epsCur": "USD",
+    "rev": 994728850,
+    "revAnalysts": 8,
+    "revYearAgo": 811900000,
+    "revGrowth": 22.5,
+    "revCur": "USD"
+   },
+   {
+    "period": "0y",
+    "endDate": "2026-12-31",
+    "eps": 4.38,
+    "epsLow": 4.22,
+    "epsHigh": 4.43,
+    "epsYearAgo": 2.75,
+    "epsAnalysts": 14,
+    "epsGrowth": 59.3,
+    "epsCur": "USD",
+    "rev": 3743980590,
+    "revAnalysts": 13,
+    "revYearAgo": 3196600000,
+    "revGrowth": 17.1,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1y",
+    "endDate": "2027-12-31",
+    "eps": 5.67,
+    "epsLow": 4.7,
+    "epsHigh": 6.29,
+    "epsYearAgo": 4.38,
+    "epsAnalysts": 16,
+    "epsGrowth": 29.5,
+    "epsCur": "USD",
+    "rev": 4306556060,
+    "revAnalysts": 14,
+    "revYearAgo": 3743980590,
+    "revGrowth": 15,
+    "revCur": "USD"
+   }
+  ],
+  "changes": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "cur": "USD",
+    "now": 1.37,
+    "d7": 0,
+    "d30": 0,
+    "d90": 24.9,
+    "ago90": 1.1,
+    "up7": 12,
+    "up30": 9,
+    "down7": 0,
+    "down30": 0
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "cur": "USD",
+    "now": 1.21,
+    "d7": 0.1,
+    "d30": 0.5,
+    "d90": 9,
+    "ago90": 1.11,
+    "up7": 1,
+    "up30": 8,
+    "down7": 0,
+    "down30": 0
+   },
+   {
+    "period": "0y",
+    "endDate": "2026-12-31",
+    "cur": "USD",
+    "now": 4.38,
+    "d7": 0,
+    "d30": -0.1,
+    "d90": 11.9,
+    "ago90": 3.91,
+    "up7": 0,
+    "up30": 6,
+    "down7": 0,
+    "down30": 0
+   },
+   {
+    "period": "+1y",
+    "endDate": "2027-12-31",
+    "cur": "USD",
+    "now": 5.67,
+    "d7": -0.1,
+    "d30": 0.5,
+    "d90": 13.1,
+    "ago90": 5.02,
+    "up7": 0,
+    "up30": 14,
+    "down7": 1,
+    "down30": 0
+   }
+  ],
+  "surprises": [
+   {
+    "quarter": "2026-09-30",
+    "actual": 1.23,
+    "estimate": 1.02,
+    "surprisePct": 20.1,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-06-30",
+    "actual": 0.93,
+    "estimate": 0.82,
+    "surprisePct": 13.2,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-03-31",
+    "actual": 0.86,
+    "estimate": 0.75,
+    "surprisePct": 15.4,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2025-12-31",
+    "actual": 0.7,
+    "estimate": 0.66,
+    "surprisePct": 5.4,
+    "cur": "USD"
+   }
+  ],
+  "beats": 4,
+  "ratings": {
+   "upgrades": 0,
+   "downgrades": 0,
+   "initiations": 4,
+   "ptRaised": 7,
+   "ptLowered": 1,
+   "total": 12,
+   "recent": [
+    {
+     "date": "2026-12-09",
+     "firm": "Needham",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Lowers",
+     "pt": 175,
+     "ptPrior": 185
+    },
+    {
+     "date": "2026-12-08",
+     "firm": "JP Morgan",
+     "action": "init",
+     "from": null,
+     "to": "Neutral",
+     "ptAction": "Announces",
+     "pt": 155,
+     "ptPrior": null
+    },
+    {
+     "date": "2026-10-31",
+     "firm": "UBS",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Raises",
+     "pt": 220,
+     "ptPrior": 205
+    },
+    {
+     "date": "2026-10-30",
+     "firm": "Citigroup",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Raises",
+     "pt": 200,
+     "ptPrior": 195
+    },
+    {
+     "date": "2026-10-30",
+     "firm": "Goldman Sachs",
+     "action": "main",
+     "from": "Sell",
+     "to": "Sell",
+     "ptAction": "Raises",
+     "pt": 135,
+     "ptPrior": 120
+    },
+    {
+     "date": "2026-10-30",
+     "firm": "Truist Securities",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Raises",
+     "pt": 199,
+     "ptPrior": 190
+    },
+    {
+     "date": "2026-10-30",
+     "firm": "Barclays",
+     "action": "main",
+     "from": "Overweight",
+     "to": "Overweight",
+     "ptAction": "Raises",
+     "pt": 224,
+     "ptPrior": 212
+    },
+    {
+     "date": "2026-10-29",
+     "firm": "Needham",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Raises",
+     "pt": 185,
+     "ptPrior": 170
+    },
+    {
+     "date": "2026-10-20",
+     "firm": "Citigroup",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Raises",
+     "pt": 195,
+     "ptPrior": 170
+    },
+    {
+     "date": "2026-10-14",
+     "firm": "Truist Securities",
+     "action": "init",
+     "from": null,
+     "to": "Buy",
+     "ptAction": "Announces",
+     "pt": 190,
+     "ptPrior": null
+    }
+   ]
+  },
+  "nextEarnings": {
+   "date": "2027-02-04",
+   "upcoming": true,
+   "estimated": true
+  }
+ },
+ "chart": {
+  "lastBar": "2026-12-11",
+  "numbers": {
+   "price": 141.39,
+   "ma20": 143.88,
+   "ma50": 147.6,
+   "ma150": 144.69,
+   "distMA50": -4.21,
+   "periodHigh": 186.94,
+   "pullbackFromHigh": -24.37,
+   "volRatio20": 0.83,
+   "dryUpRatio": 0.84
+  },
+  "last10": [
+   {
+    "d": "2026-11-30",
+    "o": 139,
+    "h": 147.63,
+    "l": 138.87,
+    "c": 146.33,
+    "v": 3883800,
+    "clsPos": 85,
+    "gapPct": 2.21
+   },
+   {
+    "d": "2026-12-01",
+    "o": 148.8,
+    "h": 155.79,
+    "l": 146.72,
+    "c": 155.19,
+    "v": 3351200,
+    "clsPos": 93,
+    "gapPct": 1.69
+   },
+   {
+    "d": "2026-12-02",
+    "o": 151.17,
+    "h": 157.43,
+    "l": 149.25,
+    "c": 153.67,
+    "v": 2234800,
+    "clsPos": 54,
+    "gapPct": -2.59
+   },
+   {
+    "d": "2026-12-03",
+    "o": 156.23,
+    "h": 170.99,
+    "l": 155.48,
+    "c": 170.78,
+    "v": 4283400,
+    "clsPos": 99,
+    "gapPct": 1.67
+   },
+   {
+    "d": "2026-12-04",
+    "o": 159.95,
+    "h": 164.18,
+    "l": 154.8,
+    "c": 159.35,
+    "v": 3844000,
+    "clsPos": 49,
+    "gapPct": -6.34
+   },
+   {
+    "d": "2026-12-07",
+    "o": 152.4,
+    "h": 155.4,
+    "l": 150.81,
+    "c": 152.73,
+    "v": 2955400,
+    "clsPos": 42,
+    "gapPct": -4.36
+   },
+   {
+    "d": "2026-12-08",
+    "o": 153.45,
+    "h": 153.99,
+    "l": 146.01,
+    "c": 147.31,
+    "v": 2397400,
+    "clsPos": 16,
+    "gapPct": 0.47
+   },
+   {
+    "d": "2026-12-09",
+    "o": 144.67,
+    "h": 148.27,
+    "l": 139.79,
+    "c": 147.39,
+    "v": 2652200,
+    "clsPos": 90,
+    "gapPct": -1.79
+   },
+   {
+    "d": "2026-12-10",
+    "o": 143.09,
+    "h": 144.61,
+    "l": 134.38,
+    "c": 134.61,
+    "v": 2742400,
+    "clsPos": 2,
+    "gapPct": -2.92
+   },
+   {
+    "d": "2026-12-11",
+    "o": 136.14,
+    "h": 142.01,
+    "l": 132.47,
+    "c": 141.39,
+    "v": 2644087,
+    "clsPos": 94,
+    "gapPct": 1.14
+   }
+  ],
+  "png3m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/ENTG-3m.png",
+  "png6m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/ENTG-6m.png"
+ },
+ "market": {
+  "verdict": "yellow",
+  "ko": "🟡 10일선이 20일선을 막 넘음(1일째) — 보통 1주쯤 뒤가 더 좋았다. 지금은 지켜볼 때",
+  "finraKo": "🟢 빚내서 산 주식(마진부채)이 1년 전보다 +12.1% — 정상 범위",
+  "finraLevel": "normal"
+ },
+ "nDeep": null
+}

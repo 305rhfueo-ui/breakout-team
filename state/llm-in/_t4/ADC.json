@@ -1,0 +1,180 @@
+{
+ "ticker": "ADC",
+ "news": [
+  {
+   "title": "Agree Realty (ADC) Q3 2026 Earnings Call Transcript",
+   "url": "https://www.nasdaq.com/articles/agree-realty-adc-q3-2026-earnings-call-transcript",
+   "date": "2026-10-21",
+   "publisher": "The Motley Fool"
+  },
+  {
+   "title": "What Agree Realty (ADC) Said on Its Q3 Earnings Call",
+   "url": "https://www.nasdaq.com/articles/what-agree-realty-adc-said-its-q3-earnings-call",
+   "date": "2026-10-21",
+   "publisher": "MarketBeat"
+  },
+  {
+   "title": "Agree Realty (ADC) Beats Q3 FFO and Revenue Estimates",
+   "url": "https://www.nasdaq.com/articles/agree-realty-adc-beats-q3-ffo-and-revenue-estimates",
+   "date": "2026-10-20",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Agree Realty Declares Monthly Common and Preferred Dividends",
+   "url": "https://finance.yahoo.com/real-estate/articles/agree-realty-declares-monthly-common-210500488.html",
+   "date": "2026-12-10",
+   "publisher": "Business Wire",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Higher Rates, Bigger Opportunity: Is Realty Income a 2027 Buy?",
+   "url": "https://finance.yahoo.com/real-estate/articles/higher-rates-bigger-opportunity-realty-144000000.html",
+   "date": "2026-12-10",
+   "publisher": "Zacks",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Realty Income's Fifth Dividend Hike of 2026: More Growth Ahead?",
+   "url": "https://finance.yahoo.com/real-estate/articles/realty-incomes-fifth-dividend-hike-115700719.html",
+   "date": "2026-12-09",
+   "publisher": "Zacks",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Trump Says There Is “No Real Inflation” Ahead of Wednesday’s Expected Fed Hike. That’s a Big Test for Realty Income",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/trump-says-no-real-inflation-091428460.html",
+   "date": "2026-12-07",
+   "publisher": "TIKR",
+   "via": "Yahoo"
+  }
+ ],
+ "filings": [
+  {
+   "form": "8-K",
+   "filingDate": "2026-10-20",
+   "reportDate": "2026-10-20",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/917251/000091725126000075/adc-20261020.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-10-02",
+   "reportDate": "2026-10-02",
+   "items": [
+    "8.01"
+   ],
+   "itemsKo": [
+    "기타 중요사건"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/917251/000091725126000066/adc-20261002.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-09-22",
+   "reportDate": "2026-09-17",
+   "items": [
+    "1.01",
+    "2.03",
+    "8.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "중요 계약 체결",
+    "2.03",
+    "기타 중요사건",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/917251/000162828026063023/adc-20260917.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-07-30",
+   "reportDate": "2026-07-30",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/917251/000091725126000061/adc-20260730.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-07-02",
+   "reportDate": "2026-07-02",
+   "items": [
+    "8.01"
+   ],
+   "itemsKo": [
+    "기타 중요사건"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/917251/000091725126000054/adc-20260702.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-05-14",
+   "reportDate": "2026-05-14",
+   "items": [
+    "5.07",
+    "9.01"
+   ],
+   "itemsKo": [
+    "주주총회 표결",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/917251/000091725126000050/adc-20260514.htm",
+   "description": "8-K"
+  }
+ ],
+ "financials": null,
+ "krReports": null,
+ "site": {
+  "targetStatus": false,
+  "saleCy": 16.88,
+  "saleNy": 12.6,
+  "epsCy": 4.88,
+  "epsNy": 4.64,
+  "cyTrend": -0.18,
+  "nyTrend": 4.91,
+  "newHigh52": false,
+  "bbCenterBrk5d": false,
+  "fs": {
+   "sale": [
+    16.85,
+    18.71,
+    18.51
+   ],
+   "ni": [
+    11.52,
+    33.35,
+    24.89
+   ],
+   "opm": [
+    46.47,
+    49.08,
+    48.52
+   ],
+   "updated": "2026-09-08 07:38:55"
+  }
+ }
+}

@@ -1,0 +1,284 @@
+{
+ "ticker": "MTSI",
+ "sector": "Technology",
+ "industry": "Semiconductors",
+ "nameKo": "메이컴 테크놀로지 솔루션스 홀딩스",
+ "site": {
+  "targetStatus": true,
+  "saleCy": 46.09,
+  "saleNy": 17.08,
+  "epsCy": 75,
+  "epsNy": 17.59,
+  "est": {
+   "cyCur": 9.79988,
+   "cy30": 8.50082,
+   "nyCur": 11.52397,
+   "ny30": 10.03741
+  },
+  "newHigh52": false,
+  "bbCenterBrk5d": true,
+  "fs": {
+   "sale": [
+    35.77,
+    22.5,
+    24.52
+   ],
+   "ni": [
+    175.66,
+    46.31,
+    "흑자전환"
+   ],
+   "opm": [
+    22.53,
+    17.59,
+    15.94
+   ],
+   "updated": "2026-09-09 06:41:22"
+  },
+  "qualifiedBy": [],
+  "top2Since": {
+   "m1": null,
+   "m3": null,
+   "m6": null
+  },
+  "top2Streak": {
+   "m1": 0,
+   "m3": 0,
+   "m6": 0
+  }
+ },
+ "detail": {
+  "fetchedAt": "2026-12-12",
+  "nameKo": "메이컴 테크놀로지 솔루션스 홀딩스",
+  "nameEn": "MACOM TECHNOLOGY SOLUTIONS HOLDINGS",
+  "financials": {
+   "profitLabel": "영업이익",
+   "marginLabel": "영업이익률",
+   "unit": "USD",
+   "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001493594&type=10-Q",
+   "quarters": [
+    {
+     "periodEnd": "2026-10-02",
+     "derived": true,
+     "revenue": 424819000,
+     "profit": 134224000,
+     "netIncome": 139445000,
+     "margin": 31.6,
+     "yoy": {
+      "revenue": 62.7,
+      "profit": 239,
+      "netIncome": 209.1,
+      "priorEnd": "2025-10-03"
+     }
+    },
+    {
+     "periodEnd": "2026-07-03",
+     "derived": false,
+     "revenue": 342237000,
+     "profit": 77115000,
+     "netIncome": 100708000,
+     "margin": 22.5,
+     "yoy": {
+      "revenue": 35.8,
+      "profit": 104.8,
+      "netIncome": 175.7,
+      "priorEnd": "2025-07-04"
+     }
+    },
+    {
+     "periodEnd": "2026-04-03",
+     "derived": false,
+     "revenue": 288955000,
+     "profit": 50831000,
+     "netIncome": 46331000,
+     "margin": 17.6,
+     "yoy": {
+      "revenue": 22.5,
+      "profit": 45.8,
+      "netIncome": 46.3,
+      "priorEnd": "2025-04-04"
+     }
+    },
+    {
+     "periodEnd": "2026-01-02",
+     "derived": false,
+     "revenue": 271612000,
+     "profit": 43297000,
+     "netIncome": 48767000,
+     "margin": 15.9,
+     "yoy": {
+      "revenue": 24.5,
+      "profit": 147,
+      "netIncome": 129.1,
+      "priorEnd": "2025-01-03"
+     }
+    }
+   ]
+  },
+  "news": {
+   "items": [
+    {
+     "title": "Wall Street Analysts Believe M/A-Com (MTSI) Could Rally 46.81%: Here's is How to Trade",
+     "url": "https://www.nasdaq.com/articles/wall-street-analysts-believe-m-com-mtsi-could-rally-4681-heres-how-trade",
+     "date": "2026-12-01",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Here's Why M/A-Com (MTSI) Is a Great 'Buy the Bottom' Stock Now",
+     "url": "https://www.nasdaq.com/articles/heres-why-m-com-mtsi-great-buy-bottom-stock-now",
+     "date": "2026-11-24",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "M/A-Com (MTSI) International Revenue Performance Explored",
+     "url": "https://www.nasdaq.com/articles/m-com-mtsi-international-revenue-performance-explored",
+     "date": "2026-11-13",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "MTSI Q4 Earnings Call Highlights Data Center Growth and Margin Gains",
+     "url": "https://www.nasdaq.com/articles/mtsi-q4-earnings-call-highlights-data-center-growth-and-margin-gains",
+     "date": "2026-11-06",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "What MACOM Technology Solutions (MTSI) Said on Its Q4 Earnings Call",
+     "url": "https://www.nasdaq.com/articles/what-macom-technology-solutions-mtsi-said-its-q4-earnings-call",
+     "date": "2026-11-06",
+     "publisher": "MarketBeat"
+    }
+   ]
+  },
+  "filings": [
+   {
+    "form": "8-K",
+    "filingDate": "2026-11-05",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1493594/000149359426000041/mtsi-20261105.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-08-06",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1493594/000149359426000036/mtsi-20260806.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-05-07",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1493594/000149359426000024/mtsi-20260507.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-03-09",
+    "itemsKo": [
+     "주주총회 표결",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1493594/000149359426000021/mtsi-20260305.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-02-05",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1493594/000149359426000016/mtsi-20260205.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-01-12",
+    "itemsKo": [
+     "임원 변동",
+     "Reg FD 공시",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1493594/000149359426000002/mtsi-20260112.htm"
+   }
+  ],
+  "krReports": {
+   "total": 2,
+   "reports": [
+    {
+     "date": "2026-08-11",
+     "broker": "키움증권",
+     "analyst": "박기현",
+     "title": "[메이컴 테크놀로지 솔루션스 홀딩스 (NAS:MTSI)] 또다시 상향된 가이던스",
+     "summary": "- 가이던스 상단을 상회한 실적과 강한 4Q 가이던스가 만든 주가 상승- Data Center향 매출이 I&D향 매출을 처음 추월하며 최대 시장에 등극- 컨센서스 상향 폭이 주가 상승을 앞서며 12MF PER은 하락",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlxixxzzzmxlilgcgxegeg.pdf",
+     "pages": "7"
+    },
+    {
+     "date": "2026-07-16",
+     "broker": "키움증권",
+     "analyst": "박기현",
+     "title": "[메이컴 테크놀로지 솔루션스 홀딩스 (NAS:MTSI)] 세 개의 바람이 분다",
+     "summary": "- AI 데이터센터 광통신의 핵심 아날로그·포토닉스 부품 공급사- AI 데이터센터향 매출 가이던스 상향 및 방산(DPA)·LEO 위성 수혜의 동시 개화- 역대급 수주(Book-to-bill 1.5배)가 뒷받침하는 이익 컨센서스의 상향 모멘텀",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlkezxglkqxmllgcgxegeg.pdf",
+     "pages": "8"
+    }
+   ]
+  }
+ },
+ "cnbc": [
+  {
+   "title": "MACOM was briefly down 35% in October. Raymond James sees a buying opportunity",
+   "url": "https://www.cnbc.com/2026/10/27/macom-was-briefly-down-35percent-in-october-raymond-james-sees-a-buying-opportunity-.html",
+   "date": "2026-10-27",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Tuesday's biggest analyst calls: SpaceX, Apple, Broadcom, CoreWeave, Palantir, Intel & more",
+   "url": "https://www.cnbc.com/2026/10/27/biggest-calls-tuesday-on-wall-street-include-spacex-coreweave.html",
+   "date": "2026-10-27",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "This semiconductor stock is in the dumps. BMO says it can bounce back",
+   "url": "https://www.cnbc.com/2026/09/18/this-semiconductor-stock-is-in-the-dumps-bmo-says-it-can-bounce-back.html",
+   "date": "2026-09-18",
+   "publisher": "CNBC",
+   "kind": "article"
+  }
+ ],
+ "kis": {
+  "ticker": "MTSI",
+  "fetchedAt": "2026-12-12",
+  "source": "한국투자증권 Open API",
+  "per": 52.87,
+  "pbr": 10.23,
+  "eps": 4.3,
+  "bps": 22.21,
+  "shares": 76787600,
+  "marketCapM": 17453,
+  "high52": 418.9,
+  "high52Date": "2026-05-27",
+  "low52": 162.94,
+  "low52Date": "2025-12-17",
+  "last": 227.29,
+  "prevClose": 217.4,
+  "nameKo": "메이컴 테크놀로지 솔루션스 홀딩스",
+  "nameEn": "MACOM TECHNOLOGY SOLUTIONS HOLDINGS",
+  "listedOn": null,
+  "exchange": "나스닥",
+  "listedShares": 76787600
+ }
+}

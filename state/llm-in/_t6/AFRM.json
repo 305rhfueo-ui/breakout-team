@@ -1,0 +1,788 @@
+{
+ "ticker": "AFRM",
+ "date": "2026-12-12",
+ "session": "2026-12-11",
+ "source": "list",
+ "plan": {
+  "ticker": "AFRM",
+  "name": "어펌 홀딩스",
+  "sector": "Technology",
+  "industry": "Software - Infrastructure",
+  "price": 66.16999816894531,
+  "grade": "C",
+  "state": "pre",
+  "pivot": 78.22,
+  "stop": 74.81,
+  "distToPivotPct": -15.41,
+  "distToPivotAdr": -2.99,
+  "riskPerSharePct": 4.37,
+  "adrPct": 5.16,
+  "extensionAdr": 0.66,
+  "breakDate": null,
+  "metrics": {
+   "baseBars": 40,
+   "baseWeeks": 8,
+   "depthPct": 31.5,
+   "priorMovePct": 18.5,
+   "higherLows": 0,
+   "contraction": 0.93,
+   "closeRange10Adr": 1.5,
+   "surf10": 0.66,
+   "surf20": 1.27,
+   "slope20": -1.52,
+   "baseLow": 53.58,
+   "lastSwingLow": 53.58
+  },
+  "reasons": [
+   "✗ 선행 상승 +18%",
+   "베이스 8주",
+   "✗ 깊이 31.5%",
+   "✗ 저점 상승 0회",
+   "진폭 0.93배 · 10일 종가폭 1.5 ADR",
+   "10일선 +0.7 ADR · 20일선 +1.3 ADR",
+   "✗ 20일선 기울기 -1.52%"
+  ],
+  "earnings": null
+ },
+ "site": {
+  "rs": {
+   "m1": {
+    "v": 0.07418110034401373,
+    "pct": 74.52660054102796
+   },
+   "m3": {
+    "v": 0.04708577304181214,
+    "pct": 44.58972046889089
+   },
+   "m6": {
+    "v": 0.022670642281441722,
+    "pct": 38.458070333633906
+   }
+  },
+  "ret1m": 0.5,
+  "ret3m": -5.85,
+  "ret6m": -7.88,
+  "marketCap": "20.90B",
+  "volx": 2.03,
+  "volSurgeWk": 2.26,
+  "high52": 73.16,
+  "newHigh52": false,
+  "adr": 5.16,
+  "div50": -3.26,
+  "div200": -1.47,
+  "targetStatus": false,
+  "saleCy": 31.49,
+  "saleNy": 24.58,
+  "epsCy": -45.83,
+  "epsNy": 28.58,
+  "cyTrend": -1.39,
+  "nyTrend": -2.65,
+  "est": {
+   "cyCur": 3.79753,
+   "cy30": 3.85097,
+   "nyCur": 4.88294,
+   "ny30": 5.01587
+  },
+  "fs": {
+   "sale": [
+    33.04,
+    32.64,
+    29.62
+   ],
+   "ni": [
+    2234.66,
+    3569.76,
+    61.26
+   ],
+   "opm": [
+    12.63,
+    8.51,
+    10.47
+   ],
+   "updated": "2026-09-08 10:08:51"
+  },
+  "qualifiedBy": [],
+  "top2Since": {
+   "m1": null,
+   "m3": null,
+   "m6": null
+  },
+  "top2Streak": {
+   "m1": 0,
+   "m3": 0,
+   "m6": 0
+  }
+ },
+ "eye": null,
+ "detail": {
+  "fetchedAt": "2026-12-12",
+  "nameKo": "어펌 홀딩스",
+  "nameEn": "AFFIRM HLDGS INC",
+  "financials": {
+   "profitLabel": "영업이익",
+   "marginLabel": "영업이익률",
+   "unit": "USD",
+   "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001820953&type=10-Q",
+   "quarters": [
+    {
+     "periodEnd": "2026-09-30",
+     "derived": false,
+     "revenue": 393418000,
+     "profit": 187052000,
+     "netIncome": 164166000,
+     "margin": 47.5,
+     "yoy": {
+      "revenue": 22.8,
+      "profit": 193.8,
+      "netIncome": 103.4,
+      "priorEnd": "2025-09-30"
+     }
+    },
+    {
+     "periodEnd": "2026-06-30",
+     "derived": true,
+     "revenue": 387537000,
+     "profit": 147261000,
+     "netIncome": 1616613000,
+     "margin": 38,
+     "yoy": {
+      "revenue": 26.4,
+      "profit": 153.6,
+      "netIncome": 2234.7,
+      "priorEnd": "2025-06-30"
+     }
+    },
+    {
+     "periodEnd": "2026-03-31",
+     "derived": false,
+     "revenue": 334494000,
+     "profit": 88429000,
+     "netIncome": 102900000,
+     "margin": 26.4,
+     "yoy": {
+      "revenue": 22.7,
+      "profit": 1153.6,
+      "netIncome": 3569.8,
+      "priorEnd": "2025-03-31"
+     }
+    },
+    {
+     "periodEnd": "2025-12-31",
+     "derived": false,
+     "revenue": 401415000,
+     "profit": 117626000,
+     "netIncome": 129586000,
+     "margin": 29.3,
+     "yoy": {
+      "revenue": 32.5,
+      "profit": 2821.6,
+      "netIncome": 61.3,
+      "priorEnd": "2024-12-31"
+     }
+    }
+   ]
+  },
+  "news": {
+   "items": [
+    {
+     "title": "Affirm's Banking Move Could Unlock Cheaper Funding and Fuel Growth",
+     "url": "https://www.nasdaq.com/articles/affirms-banking-move-could-unlock-cheaper-funding-and-fuel-growth",
+     "date": "2026-12-11",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Affirm Wins FDIC Approval To Establish Affirm Bank",
+     "url": "https://www.nasdaq.com/articles/affirm-wins-fdic-approval-establish-affirm-bank",
+     "date": "2026-12-10",
+     "publisher": "RTTNews"
+    },
+    {
+     "title": "Affirm Sees November Growth Accelerate as Holiday Shopping Boosts Volume",
+     "url": "https://www.nasdaq.com/articles/affirm-sees-november-growth-accelerate-holiday-shopping-boosts-volume",
+     "date": "2026-12-05",
+     "publisher": "MarketBeat"
+    },
+    {
+     "title": "Wall Street Analysts Think Affirm Holdings (AFRM) Is a Good Investment: Is It?",
+     "url": "https://www.nasdaq.com/articles/wall-street-analysts-think-affirm-holdings-afrm-good-investment-it",
+     "date": "2026-12-03",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Is the Options Market Predicting a Spike in Affirm Holdings Stock?",
+     "url": "https://www.nasdaq.com/articles/options-market-predicting-spike-affirm-holdings-stock",
+     "date": "2026-12-02",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Affirm Holdings, Inc. (AFRM) is Attracting Investor Attention: Here is What You Should Know",
+     "url": "https://www.nasdaq.com/articles/affirm-holdings-inc-afrm-attracting-investor-attention-here-what-you-should-know-2",
+     "date": "2026-12-01",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "UBS Upgrades Affirm Holdings to Buy from Neutral",
+     "url": "https://www.nasdaq.com/articles/ubs-upgrades-affirm-holdings-buy-neutral",
+     "date": "2026-12-01",
+     "publisher": "Fintel"
+    },
+    {
+     "title": "Affirm Stock Down 16.9% YTD: Buy the Dip Now or Regret Later?",
+     "url": "https://www.nasdaq.com/articles/affirm-stock-down-169-ytd-buy-dip-now-or-regret-later",
+     "date": "2026-11-30",
+     "publisher": "Zacks"
+    }
+   ]
+  },
+  "filings": [
+   {
+    "form": "8-K",
+    "filingDate": "2026-11-05",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1820953/000162828026071005/afrm-20261105.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-08-27",
+    "itemsKo": [
+     "실적 발표",
+     "임원 변동",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1820953/000162828026059271/afrm-20260825.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-06-25",
+    "itemsKo": [
+     "중요 계약 체결",
+     "임원 변동",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1820953/000162828026045491/afrm-20260618.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-05-07",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1820953/000162828026032105/afrm-20260507.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-02-05",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1820953/000162828026005772/afrm-20260205.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-01-16",
+    "itemsKo": [
+     "임원 변동"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1820953/000162828026002442/afrm-20260113.htm"
+   }
+  ],
+  "krReports": {
+   "total": 0,
+   "reports": []
+  }
+ },
+ "detailNote": null,
+ "reportPdfs": [],
+ "cnbc": [
+  {
+   "title": "Affirm wins FDIC approval to establish its own bank as Fed raises interest rates",
+   "url": "https://www.cnbc.com/2026/12/10/affirm-fdic-bank-approval.html",
+   "date": "2026-12-10",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "This beaten-down payment stock has strong fundamentals. Buy it now, UBS says",
+   "url": "https://www.cnbc.com/2026/11/30/affirm-ubs-upgrade-buy.html",
+   "date": "2026-11-30",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Stocks making the biggest moves premarket: Intel, Marvell, CrowdStrike & more",
+   "url": "https://www.cnbc.com/2026/09/14/stocks-making-the-biggest-moves-premarket-intc-mrvl-crwd.html",
+   "date": "2026-09-14",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Fintech stocks slide as prospects of more Fed rate hikes and crypto losses weigh on the sector",
+   "url": "https://www.cnbc.com/video/2026/12/10/fintech-stocks-slide-as-prospects-of-more-fed-rate-hikes-and-crypto-losses-weigh-on-the-sector.html",
+   "date": "2026-12-10",
+   "publisher": "CNBC",
+   "kind": "video"
+  },
+  {
+   "title": "Affirm secures FDIC bank approval",
+   "url": "https://www.cnbc.com/video/2026/12/10/affirm-secures-fdic-bank-approval.html",
+   "date": "2026-12-10",
+   "publisher": "CNBC",
+   "kind": "video"
+  },
+  {
+   "title": "We don't push our card product, I think that is the right thing to do, says Affirm CEO",
+   "url": "https://www.cnbc.com/investingclub/video/2026/12/08/we-dont-push-our-card-product-i-think-that-is-the-right-thing-to-do-says-affirm-ceo.html",
+   "date": "2026-12-08",
+   "publisher": "CNBC",
+   "kind": "video"
+  },
+  {
+   "title": "Tuesday, December 8, 2026: Jim Cramer talks his latest trade and how to handle AI buildout winners",
+   "url": "https://www.cnbc.com/investingclub/video/2026/12/08/tuesday-december-8-2026-jim-cramer-talks-his-latest-trade-and-how-to-handle-ai-buildout-winners.html",
+   "date": "2026-12-08",
+   "publisher": "CNBC",
+   "kind": "video"
+  },
+  {
+   "title": "Affirm CEO Max Levchin on consumer, holiday spending: We're seeing incredible demand",
+   "url": "https://www.cnbc.com/video/2026/12/01/affirm-ceo-max-levchin-on-consumer-holiday-spending-were-seeing-incredible-demand.html",
+   "date": "2026-12-01",
+   "publisher": "CNBC",
+   "kind": "video"
+  }
+ ],
+ "kis": {
+  "ticker": "AFRM",
+  "fetchedAt": "2026-12-12",
+  "source": "한국투자증권 Open API",
+  "per": 11.45,
+  "pbr": 3.88,
+  "eps": 5.76,
+  "bps": 16.97,
+  "shares": 298485000,
+  "marketCapM": 19667,
+  "high52": 90.44,
+  "high52Date": "2026-08-28",
+  "low52": 42.095,
+  "low52Date": "2026-03-27",
+  "last": 65.891,
+  "prevClose": 61.64,
+  "nameKo": "어펌 홀딩스",
+  "nameEn": "AFFIRM HLDGS INC",
+  "listedOn": "2021-01-12",
+  "exchange": "나스닥",
+  "listedShares": 298485000
+ },
+ "estimates": {
+  "ticker": "AFRM",
+  "url": "https://finance.yahoo.com/quote/AFRM/analysis/",
+  "fetchedAt": "2026-12-12",
+  "source": "Yahoo Finance",
+  "periods": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "eps": 1.01,
+    "epsLow": 0.89,
+    "epsHigh": 1.17,
+    "epsYearAgo": 0.72,
+    "epsAnalysts": 5,
+    "epsGrowth": 39.8,
+    "epsCur": "USD",
+    "rev": 1459654540,
+    "revAnalysts": 26,
+    "revYearAgo": 1123019000,
+    "revGrowth": 30,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "eps": 0.85,
+    "epsLow": 0.69,
+    "epsHigh": 1.02,
+    "epsYearAgo": 0.62,
+    "epsAnalysts": 5,
+    "epsGrowth": 36.8,
+    "epsCur": "USD",
+    "rev": 1359016840,
+    "revAnalysts": 26,
+    "revYearAgo": 1038765000,
+    "revGrowth": 30.8,
+    "revCur": "USD"
+   },
+   {
+    "period": "0y",
+    "endDate": "2027-06-30",
+    "eps": 3.8,
+    "epsLow": 3.38,
+    "epsHigh": 4.41,
+    "epsYearAgo": 7.01,
+    "epsAnalysts": 6,
+    "epsGrowth": -45.8,
+    "epsCur": "USD",
+    "rev": 5608934350,
+    "revAnalysts": 29,
+    "revYearAgo": 4261082000,
+    "revGrowth": 31.6,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1y",
+    "endDate": "2028-06-30",
+    "eps": 4.88,
+    "epsLow": 3.9,
+    "epsHigh": 5.47,
+    "epsYearAgo": 3.8,
+    "epsAnalysts": 6,
+    "epsGrowth": 28.6,
+    "epsCur": "USD",
+    "rev": 6990889540,
+    "revAnalysts": 30,
+    "revYearAgo": 5608934350,
+    "revGrowth": 24.6,
+    "revCur": "USD"
+   }
+  ],
+  "changes": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "cur": "USD",
+    "now": 1.01,
+    "d7": -3.5,
+    "d30": -8.2,
+    "d90": -7.5,
+    "ago90": 1.09,
+    "up7": 0,
+    "up30": 1,
+    "down7": 0,
+    "down30": 3
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "cur": "USD",
+    "now": 0.85,
+    "d7": -7.5,
+    "d30": -6.9,
+    "d90": -10.4,
+    "ago90": 0.94,
+    "up7": 0,
+    "up30": 4,
+    "down7": 0,
+    "down30": 0
+   },
+   {
+    "period": "0y",
+    "endDate": "2027-06-30",
+    "cur": "USD",
+    "now": 3.8,
+    "d7": -4,
+    "d30": -1.4,
+    "d90": -4.1,
+    "ago90": 3.96,
+    "up7": 1,
+    "up30": 6,
+    "down7": 0,
+    "down30": 0
+   },
+   {
+    "period": "+1y",
+    "endDate": "2028-06-30",
+    "cur": "USD",
+    "now": 4.88,
+    "d7": -3.6,
+    "d30": -2.7,
+    "d90": -0.6,
+    "ago90": 4.91,
+    "up7": 1,
+    "up30": 5,
+    "down7": 0,
+    "down30": 0
+   }
+  ],
+  "surprises": [
+   {
+    "quarter": "2026-09-30",
+    "actual": 0.71,
+    "estimate": 0.86,
+    "surprisePct": -17.6,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-06-30",
+    "actual": 4.97,
+    "estimate": 0.85,
+    "surprisePct": 486.3,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-03-31",
+    "actual": 0.62,
+    "estimate": 0.73,
+    "surprisePct": -15,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2025-12-31",
+    "actual": 0.72,
+    "estimate": 0.84,
+    "surprisePct": -13.9,
+    "cur": "USD"
+   }
+  ],
+  "beats": 1,
+  "ratings": {
+   "upgrades": 3,
+   "downgrades": 0,
+   "initiations": 0,
+   "ptRaised": 3,
+   "ptLowered": 10,
+   "total": 18,
+   "recent": [
+    {
+     "date": "2026-12-11",
+     "firm": "RBC Capital",
+     "action": "up",
+     "from": "Sector Perform",
+     "to": "Outperform",
+     "ptAction": "Raises",
+     "pt": 96,
+     "ptPrior": 83
+    },
+    {
+     "date": "2026-11-30",
+     "firm": "UBS",
+     "action": "up",
+     "from": "Neutral",
+     "to": "Buy",
+     "ptAction": "Maintains",
+     "pt": 90,
+     "ptPrior": 90
+    },
+    {
+     "date": "2026-11-17",
+     "firm": "Truist Securities",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Lowers",
+     "pt": 86,
+     "ptPrior": 88
+    },
+    {
+     "date": "2026-11-09",
+     "firm": "Cantor Fitzgerald",
+     "action": "main",
+     "from": "Overweight",
+     "to": "Overweight",
+     "ptAction": "Lowers",
+     "pt": 84,
+     "ptPrior": 97
+    },
+    {
+     "date": "2026-11-07",
+     "firm": "JP Morgan",
+     "action": "main",
+     "from": "Overweight",
+     "to": "Overweight",
+     "ptAction": "Lowers",
+     "pt": 95,
+     "ptPrior": 105
+    },
+    {
+     "date": "2026-11-06",
+     "firm": "Stephens & Co.",
+     "action": "main",
+     "from": "Equal-Weight",
+     "to": "Equal-Weight",
+     "ptAction": "Lowers",
+     "pt": 80,
+     "ptPrior": 90
+    },
+    {
+     "date": "2026-11-06",
+     "firm": "Scotiabank",
+     "action": "main",
+     "from": "Sector Outperform",
+     "to": "Sector Outperform",
+     "ptAction": "Raises",
+     "pt": 97,
+     "ptPrior": 95
+    },
+    {
+     "date": "2026-11-06",
+     "firm": "RBC Capital",
+     "action": "main",
+     "from": "Sector Perform",
+     "to": "Sector Perform",
+     "ptAction": "Lowers",
+     "pt": 83,
+     "ptPrior": 96
+    },
+    {
+     "date": "2026-11-06",
+     "firm": "Barclays",
+     "action": "main",
+     "from": "Overweight",
+     "to": "Overweight",
+     "ptAction": "Lowers",
+     "pt": 100,
+     "ptPrior": 105
+    },
+    {
+     "date": "2026-11-06",
+     "firm": "Piper Sandler",
+     "action": "main",
+     "from": "Overweight",
+     "to": "Overweight",
+     "ptAction": "Lowers",
+     "pt": 105,
+     "ptPrior": 115
+    }
+   ]
+  },
+  "nextEarnings": {
+   "date": "2027-02-04",
+   "upcoming": true,
+   "estimated": true
+  }
+ },
+ "chart": {
+  "lastBar": "2026-12-11",
+  "numbers": {
+   "price": 66.17,
+   "ma20": 61.82,
+   "ma50": 68.4,
+   "ma150": 71.64,
+   "distMA50": -3.26,
+   "periodHigh": 100,
+   "pullbackFromHigh": -33.83,
+   "volRatio20": 1.9,
+   "dryUpRatio": 1.09
+  },
+  "last10": [
+   {
+    "d": "2026-11-30",
+    "o": 63.07,
+    "h": 63.44,
+    "l": 61.28,
+    "c": 63.02,
+    "v": 6414900,
+    "clsPos": 81,
+    "gapPct": 1.93
+   },
+   {
+    "d": "2026-12-01",
+    "o": 63.5,
+    "h": 66.27,
+    "l": 62.55,
+    "c": 65.53,
+    "v": 5868700,
+    "clsPos": 80,
+    "gapPct": 0.76
+   },
+   {
+    "d": "2026-12-02",
+    "o": 65.26,
+    "h": 67.8,
+    "l": 64.72,
+    "c": 66.8,
+    "v": 5326200,
+    "clsPos": 68,
+    "gapPct": -0.41
+   },
+   {
+    "d": "2026-12-03",
+    "o": 65.04,
+    "h": 65.3,
+    "l": 62.5,
+    "c": 64.11,
+    "v": 4545900,
+    "clsPos": 57,
+    "gapPct": -2.63
+   },
+   {
+    "d": "2026-12-04",
+    "o": 63.65,
+    "h": 64.65,
+    "l": 62.16,
+    "c": 62.9,
+    "v": 3245400,
+    "clsPos": 30,
+    "gapPct": -0.72
+   },
+   {
+    "d": "2026-12-07",
+    "o": 61.52,
+    "h": 63.8,
+    "l": 61.52,
+    "c": 62.98,
+    "v": 3826100,
+    "clsPos": 64,
+    "gapPct": -2.19
+   },
+   {
+    "d": "2026-12-08",
+    "o": 63.02,
+    "h": 64.03,
+    "l": 61.19,
+    "c": 63.46,
+    "v": 4223400,
+    "clsPos": 80,
+    "gapPct": 0.06
+   },
+   {
+    "d": "2026-12-09",
+    "o": 63.61,
+    "h": 64.45,
+    "l": 61.08,
+    "c": 62.4,
+    "v": 3923400,
+    "clsPos": 39,
+    "gapPct": 0.24
+   },
+   {
+    "d": "2026-12-10",
+    "o": 61.45,
+    "h": 62.4,
+    "l": 60.13,
+    "c": 61.64,
+    "v": 5786100,
+    "clsPos": 67,
+    "gapPct": -1.52
+   },
+   {
+    "d": "2026-12-11",
+    "o": 63.7,
+    "h": 67.12,
+    "l": 62.46,
+    "c": 66.17,
+    "v": 9492854,
+    "clsPos": 80,
+    "gapPct": 3.34
+   }
+  ],
+  "png3m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/AFRM-3m.png",
+  "png6m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/AFRM-6m.png"
+ },
+ "market": {
+  "verdict": "yellow",
+  "ko": "🟡 10일선이 20일선을 막 넘음(1일째) — 보통 1주쯤 뒤가 더 좋았다. 지금은 지켜볼 때",
+  "finraKo": "🟢 빚내서 산 주식(마진부채)이 1년 전보다 +12.1% — 정상 범위",
+  "finraLevel": "normal"
+ },
+ "nDeep": null
+}

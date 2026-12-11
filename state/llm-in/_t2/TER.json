@@ -1,0 +1,301 @@
+{
+ "ticker": "TER",
+ "sector": "Technology",
+ "industry": "Semiconductor Equipment & Materials",
+ "nameKo": "테라다인",
+ "site": {
+  "targetStatus": false,
+  "saleCy": 64.01,
+  "saleNy": 25.02,
+  "epsCy": 138.5,
+  "epsNy": 29.25,
+  "est": {
+   "cyCur": 9.44466,
+   "cy30": 9.44052,
+   "nyCur": 12.20701,
+   "ny30": 12.13798
+  },
+  "newHigh52": false,
+  "bbCenterBrk5d": false,
+  "fs": {
+   "sale": [
+    103.9,
+    87.04,
+    43.89
+   ],
+   "ni": [
+    377.89,
+    303.36,
+    75.87
+   ],
+   "opm": [
+    32.94,
+    36.88,
+    27.06
+   ],
+   "updated": "2026-09-08 09:42:59"
+  },
+  "qualifiedBy": [],
+  "top2Since": {
+   "m1": null,
+   "m3": null,
+   "m6": null
+  },
+  "top2Streak": {
+   "m1": 0,
+   "m3": 0,
+   "m6": 0
+  }
+ },
+ "detail": {
+  "fetchedAt": "2026-12-12",
+  "nameKo": "테라다인",
+  "nameEn": "TERADYNE INC",
+  "financials": {
+   "profitLabel": "영업이익",
+   "marginLabel": "영업이익률",
+   "unit": "USD",
+   "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000097210&type=10-Q",
+   "quarters": [
+    {
+     "periodEnd": "2026-09-27",
+     "derived": false,
+     "revenue": 1305950000,
+     "profit": 401968000,
+     "netIncome": 342407000,
+     "margin": 30.8,
+     "yoy": {
+      "revenue": 69.8,
+      "profit": 176.6,
+      "netIncome": 186.4,
+      "priorEnd": "2025-09-28"
+     }
+    },
+    {
+     "periodEnd": "2026-06-28",
+     "derived": false,
+     "revenue": 1328990000,
+     "profit": 437810000,
+     "netIncome": 374533000,
+     "margin": 32.9,
+     "yoy": {
+      "revenue": 103.9,
+      "profit": 382.5,
+      "netIncome": 377.9,
+      "priorEnd": "2025-06-29"
+     }
+    },
+    {
+     "periodEnd": "2026-03-29",
+     "derived": false,
+     "revenue": 1282494000,
+     "profit": 473002000,
+     "netIncome": 398908000,
+     "margin": 36.9,
+     "yoy": {
+      "revenue": 87,
+      "profit": 291.5,
+      "netIncome": 303.4,
+      "priorEnd": "2025-03-30"
+     }
+    },
+    {
+     "periodEnd": "2025-12-31",
+     "derived": true,
+     "revenue": 1083337000,
+     "profit": 293201000,
+     "netIncome": 257220000,
+     "margin": 27.1,
+     "yoy": {
+      "revenue": 43.9,
+      "profit": 90.9,
+      "netIncome": 75.9,
+      "priorEnd": "2024-12-31"
+     }
+    }
+   ]
+  },
+  "news": {
+   "items": [
+    {
+     "title": "Teradyne (TER) Stock Slides as Market Rises: Facts to Know Before You Trade",
+     "url": "https://www.nasdaq.com/articles/teradyne-ter-stock-slides-market-rises-facts-know-you-trade",
+     "date": "2026-12-08",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "3 Reasons Why Growth Investors Shouldn't Overlook Teradyne (TER)",
+     "url": "https://www.nasdaq.com/articles/3-reasons-why-growth-investors-shouldnt-overlook-teradyne-ter",
+     "date": "2026-12-07",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Teradyne Now #280 Largest Company, Surpassing United Airlines Holdings",
+     "url": "https://www.nasdaq.com/articles/teradyne-now-280-largest-company-surpassing-united-airlines-holdings",
+     "date": "2026-12-04",
+     "publisher": "BNK Invest"
+    },
+    {
+     "title": "Here's How Much a $1000 Investment in Teradyne Made 10 Years Ago Would Be Worth Today",
+     "url": "https://www.nasdaq.com/articles/heres-how-much-1000-investment-teradyne-made-10-years-ago-would-be-worth-today",
+     "date": "2026-12-04",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Teradyne Sees Record Backlog as AI Demand Fuels Growth Into 2027",
+     "url": "https://www.nasdaq.com/articles/teradyne-sees-record-backlog-ai-demand-fuels-growth-2027",
+     "date": "2026-12-01",
+     "publisher": "MarketBeat"
+    },
+    {
+     "title": "Brokers Suggest Investing in Teradyne (TER): Read This Before Placing a Bet",
+     "url": "https://www.nasdaq.com/articles/brokers-suggest-investing-teradyne-ter-read-placing-bet",
+     "date": "2026-11-30",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Why Is Teradyne (TER) Down 32.3% Since Last Earnings Report?",
+     "url": "https://www.nasdaq.com/articles/why-teradyne-ter-down-323-last-earnings-report",
+     "date": "2026-11-26",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "KLA Rides on Strong AI Infrastructure Demand: Can It Beat ALAB & TER?",
+     "url": "https://www.nasdaq.com/articles/kla-rides-strong-ai-infrastructure-demand-can-it-beat-alab-ter",
+     "date": "2026-11-25",
+     "publisher": "Zacks"
+    }
+   ]
+  },
+  "filings": [
+   {
+    "form": "8-K",
+    "filingDate": "2026-10-28",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/97210/000119312526434981/ter-20261027.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-08-10",
+    "itemsKo": [
+     "중요 계약 체결",
+     "2.03",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/97210/000119312526342367/ter-20260807.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-07-29",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/97210/000119312526321933/ter-20260728.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-05-11",
+    "itemsKo": [
+     "주주총회 표결"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/97210/000119312526215848/ter-20260508.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-04-29",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/97210/000119312526188706/ter-20260428.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-02-03",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/97210/000119312526034348/ter-20260202.htm"
+   }
+  ],
+  "krReports": {
+   "total": 2,
+   "reports": [
+    {
+     "date": "2026-02-19",
+     "broker": "iM증권",
+     "analyst": "이상수",
+     "title": "[테라다인 (NAS:TER)] 숫자로 낙수효과를 증명",
+     "summary": "- 4Q25 매출액 10.8억달러, 영업이익 3.1억달러로 실적 서프라이즈 시현- 주가의 발목을 잡고 있던 본업이 이제는 동사의 리레이팅 동인- 2026 체크 포인트: 반도체는 방향성을, 협동로봇은 상승 정도를 결정",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqqekzkqmxqcqlggcgxegeg.pdf",
+     "pages": "5"
+    },
+    {
+     "date": "2026-01-08",
+     "broker": "iM증권",
+     "analyst": "이상수",
+     "title": "[테라다인 (NAS:TER)] 반도체가 좋은데, 만약 로봇까지 붙어준다면",
+     "summary": "- 동사는 반도체 후공정 테스트 장비 시장을 과점하고 있는 업체로, 레거시 메모리부터 스마트폰 SoC 등 폭 넓은 매출처를 보유 중이다. 2015년 협동로봇 업체 Universal Robots, 2018년 AMR 업체 MiR 등 각 분야 선두 업체들을 인수하며, 본격적인 성장 국면에 돌입한 주요 로보틱스 시장을 선점하고 있다- Teradyne이 Universal Robots을 인수한 후 협동로봇 매출이 발생하기 시작한 시점은 2021년이다. 이후 동사 주가와 상관관계가 가장 높았던 내러티브는 협동로봇에 대한 기대감이었고, 본업의 경우 오히려 상방을 제한해왔다.- 동사의 본업은 주가의 방향성 (우상향)을 결정지을 것이고, 협동로봇이 구체화되는 정도에 따라 주가 상승의 폭이 크게 나타날 것이다. 동사 Robotics 사업부 (Universal Robots)의 경우 FY25.3Q 매출액 7,500만달러 (-15.4% YoY)의 실적을 보여주었고, 여전히 글로벌 협동로봇 수요 반등이 관찰되지는 않는 상황이다",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqxqlgzmcizkzkkgcgxegeg.pdf",
+     "pages": "5"
+    }
+   ]
+  }
+ },
+ "cnbc": [
+  {
+   "title": "Stocks making the biggest moves midday: Palo Alto Networks, Fervo, Apple & more",
+   "url": "https://www.cnbc.com/2026/09/01/stocks-making-the-biggest-moves-midday-panw-frvo-cvx-aapl.html",
+   "date": "2026-09-01",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Cramer's lightning round: 'I think Teradyne is right here'",
+   "url": "https://www.cnbc.com/2026/08/31/cramers-lightning-round-i-think-teradyne-is-right-here.html",
+   "date": "2026-08-31",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Stocks making the biggest moves midday: Meta, Amylyx, Coherent & more",
+   "url": "https://www.cnbc.com/2026/08/18/stocks-making-the-biggest-moves-midday-meta-amlx-bidu-klar.html",
+   "date": "2026-08-18",
+   "publisher": "CNBC",
+   "kind": "article"
+  }
+ ],
+ "kis": {
+  "ticker": "TER",
+  "fetchedAt": "2026-12-12",
+  "source": "한국투자증권 Open API",
+  "per": 26,
+  "pbr": 9.59,
+  "eps": 8.71,
+  "bps": 23.62,
+  "shares": 156125000,
+  "marketCapM": 35361,
+  "high52": 487.4129,
+  "high52Date": "2026-06-30",
+  "low52": 181.8296,
+  "low52Date": "2025-12-17",
+  "last": 226.49,
+  "prevClose": 211.44,
+  "nameKo": "테라다인",
+  "nameEn": "TERADYNE INC",
+  "listedOn": "2018-11-27",
+  "exchange": "나스닥",
+  "listedShares": 156125000
+ }
+}

@@ -1,0 +1,753 @@
+{
+ "ticker": "FLEX",
+ "date": "2026-12-12",
+ "session": "2026-12-11",
+ "source": "list",
+ "plan": {
+  "ticker": "FLEX",
+  "name": "플렉스",
+  "sector": "Technology",
+  "industry": "Electronic Components",
+  "price": 70.91000366210938,
+  "grade": "C",
+  "state": "pre",
+  "pivot": 97.15,
+  "stop": 92.2,
+  "distToPivotPct": -27.01,
+  "distToPivotAdr": -3.87,
+  "riskPerSharePct": 5.1,
+  "adrPct": 6.99,
+  "extensionAdr": -0.58,
+  "breakDate": null,
+  "metrics": {
+   "baseBars": 39,
+   "baseWeeks": 7.8,
+   "depthPct": 37.3,
+   "priorMovePct": 7.9,
+   "higherLows": 0,
+   "contraction": 0.68,
+   "closeRange10Adr": 2.9,
+   "surf10": -0.58,
+   "surf20": -0.36,
+   "slope20": -2.18,
+   "baseLow": 60.93,
+   "lastSwingLow": 60.93
+  },
+  "reasons": [
+   "✗ 선행 상승 +8%",
+   "베이스 7.8주",
+   "✗ 깊이 37.3%",
+   "✗ 저점 상승 0회",
+   "진폭 0.68배 · 10일 종가폭 2.9 ADR",
+   "✗ 10일선 -0.6 ADR · 20일선 -0.4 ADR",
+   "✗ 20일선 기울기 -2.18%"
+  ],
+  "earnings": null
+ },
+ "site": {
+  "rs": {
+   "m1": {
+    "v": -0.023124970259350786,
+    "pct": 28.71956717763751
+   },
+   "m3": {
+    "v": -0.2440026858242766,
+    "pct": 5.365193868349865
+   },
+   "m6": {
+    "v": -0.43155815594864244,
+    "pct": 2.479711451758341
+   }
+  },
+  "ret1m": -9.23,
+  "ret3m": -34.96,
+  "ret6m": -53.3,
+  "marketCap": "24.62B",
+  "volx": 1.2,
+  "volSurgeWk": 1.65,
+  "high52": 42.5,
+  "newHigh52": false,
+  "adr": 6.99,
+  "div50": -16.07,
+  "div200": -32.17,
+  "targetStatus": true,
+  "saleCy": 27.06,
+  "saleNy": 31.27,
+  "epsCy": 52.74,
+  "epsNy": 56.89,
+  "cyTrend": 8.98,
+  "nyTrend": 7.15,
+  "est": {
+   "cyCur": 5.04032,
+   "cy30": 4.625,
+   "nyCur": 7.90763,
+   "ny30": 7.38
+  },
+  "fs": {
+   "sale": [
+    20.58,
+    16.86,
+    7.66
+   ],
+   "ni": [
+    48.44,
+    12.61,
+    -9.13
+   ],
+   "opm": [
+    4.94,
+    4.98,
+    5.51
+   ],
+   "updated": "2026-09-08 06:08:43"
+  },
+  "qualifiedBy": [],
+  "top2Since": {
+   "m1": null,
+   "m3": null,
+   "m6": null
+  },
+  "top2Streak": {
+   "m1": 0,
+   "m3": 0,
+   "m6": 0
+  }
+ },
+ "eye": null,
+ "detail": {
+  "fetchedAt": "2026-12-12",
+  "nameKo": "플렉스",
+  "nameEn": "FLEX LTD",
+  "financials": {
+   "profitLabel": "영업이익",
+   "marginLabel": "영업이익률",
+   "unit": "USD",
+   "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000866374&type=10-Q",
+   "quarters": [
+    {
+     "periodEnd": "2026-09-25",
+     "derived": false,
+     "revenue": 8491000000,
+     "profit": 414000000,
+     "netIncome": 263000000,
+     "margin": 4.9,
+     "yoy": {
+      "revenue": 24.8,
+      "profit": 39.9,
+      "netIncome": 32.2,
+      "priorEnd": "2025-09-26"
+     }
+    },
+    {
+     "periodEnd": "2026-06-26",
+     "derived": false,
+     "revenue": 7928000000,
+     "profit": 392000000,
+     "netIncome": 285000000,
+     "margin": 4.9,
+     "yoy": {
+      "revenue": 20.6,
+      "profit": 26,
+      "netIncome": 48.4,
+      "priorEnd": "2025-06-27"
+     }
+    },
+    {
+     "periodEnd": "2026-03-31",
+     "derived": true,
+     "revenue": 7477000000,
+     "profit": 372000000,
+     "netIncome": null,
+     "margin": 5,
+     "yoy": {
+      "revenue": 16.9,
+      "profit": 22,
+      "netIncome": null,
+      "priorEnd": "2025-03-31"
+     }
+    },
+    {
+     "periodEnd": "2025-12-31",
+     "derived": false,
+     "revenue": 7058000000,
+     "profit": 389000000,
+     "netIncome": null,
+     "margin": 5.5,
+     "yoy": {
+      "revenue": 7.7,
+      "profit": 16.5,
+      "netIncome": null,
+      "priorEnd": "2024-12-31"
+     }
+    }
+   ]
+  },
+  "news": {
+   "items": [
+    {
+     "title": "Flex Ltd. Announces High Court of Singapore Approval and Record Date for the Spin-Off and Distribution of Axiom Solutions International, Inc.",
+     "url": "https://www.nasdaq.com/articles/flex-ltd-announces-high-court-singapore-approval-and-record-date-spin-and-distribution",
+     "date": "2026-12-11",
+     "publisher": "Fintel"
+    },
+    {
+     "title": "Will Flex's Six High-Value Markets Drive Its Next Growth Phase?",
+     "url": "https://www.nasdaq.com/articles/will-flexs-six-high-value-markets-drive-its-next-growth-phase",
+     "date": "2026-12-09",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Bears are Losing Control Over Flex (FLEX), Here's Why It's a 'Buy' Now",
+     "url": "https://www.nasdaq.com/articles/bears-are-losing-control-over-flex-flex-heres-why-its-buy-now",
+     "date": "2026-12-09",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Why Flex (FLEX) is a Top Value Stock for the Long-Term",
+     "url": "https://www.nasdaq.com/articles/why-flex-flex-top-value-stock-long-term-0",
+     "date": "2026-12-07",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Here's How Much You'd Have If You Invested $1000 in Flex a Decade Ago",
+     "url": "https://www.nasdaq.com/articles/heres-how-much-youd-have-if-you-invested-1000-flex-decade-ago",
+     "date": "2026-12-07",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Wall Street Analysts Think Flex (FLEX) Could Surge 78.95%: Read This Before Placing a Bet",
+     "url": "https://www.nasdaq.com/articles/wall-street-analysts-think-flex-flex-could-surge-7895-read-placing-bet",
+     "date": "2026-12-03",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Can Flex Sustain Its Gross Margin Expansion Amid Rapid Growth?",
+     "url": "https://www.nasdaq.com/articles/can-flex-sustain-its-gross-margin-expansion-amid-rapid-growth",
+     "date": "2026-12-03",
+     "publisher": "Zacks"
+    }
+   ]
+  },
+  "filings": [
+   {
+    "form": "8-K",
+    "filingDate": "2026-12-11",
+    "itemsKo": [
+     "기타 중요사건",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/866374/000086637426000048/flex-20261211.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-11-17",
+    "itemsKo": [
+     "중요 계약 체결",
+     "2.03",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/866374/000119312526465504/d356429d8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-11-10",
+    "itemsKo": [
+     "Reg FD 공시",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/866374/000119312526454502/d150156d8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-11-05",
+    "itemsKo": [
+     "주주총회 표결"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/866374/000086637426000045/flex-20261102.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-10-28",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/866374/000086637426000039/flex-20261028.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-10-14",
+    "itemsKo": [
+     "중요 계약 체결",
+     "2.01",
+     "2.03",
+     "기타 중요사건",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/866374/000119312526421058/d147467d8k.htm"
+   }
+  ],
+  "krReports": {
+   "total": 1,
+   "reports": [
+    {
+     "date": "2026-08-24",
+     "broker": "유안타증권",
+     "analyst": "황병준",
+     "title": "[플렉스 (NAS:FLEX)] 본업(전력) 모멘텀에 Custom Rack, 냉각이 가세",
+     "summary": "- Flex(FLEX)는 Hyperscaler, NeoCloud 업체를 대상으로 Grid-to-Chip(스위치기어→PowerPod→ PowerShelf), 수냉식 냉각 및 열관리 시스템, Custom Rack 시스템을 아우르는 AI 전력+냉각+ 시스템 통합 솔루션을 제공하는 ODM 업체. 중단기 핵심 모멘텀 요소는 1) 주요 고객 Amazon 및 NeoCloud향 전력 인프라 중심의 AI (서브)시스템 출하, 2) 27년부터 반영되기 시 작할 Google과 체결한 다년간 공급 계약 수주와 타 Hyperscaler향 추가 계약 수주- FY27 매출 가이던스 +65~75%yoy 제시. 예년 대비 +200% 확대된 올해 $15억 규모의 CapEx 집행이 올해 하반기 말부터 생산 Capa로 전환하며 내년 초 본격적으로 Ramp-Up이 진행됨에 따라 Google 다년간 공급 계약과 Cerebras의 CS-3 시스템 등 Compute – Power – Cooling Architecture가 통합된 제품 Mix 확대가 본격 반영될 것. 전력/냉각/컴퓨팅 통합 인프라 부문을 SpinCo로 분사해 자본 배분 효율성, 전방 수요 급증에 대한 기동성을 확보. 제 품 Mix가 통합 플랫폼과 모듈형 DC로 전환됨에 따른 자산회전율 둔화를 방어할 전망",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlqziiqczzeemlgcgxegeg.pdf",
+     "pages": "6"
+    }
+   ]
+  }
+ },
+ "detailNote": null,
+ "reportPdfs": [
+  {
+   "file": "FLEX-report1.pdf",
+   "broker": "유안타증권",
+   "analyst": "황병준",
+   "date": "2026-08-24",
+   "title": "[플렉스 (NAS:FLEX)] 본업(전력) 모멘텀에 Custom Rack, 냉각이 가세",
+   "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlqziiqczzeemlgcgxegeg.pdf",
+   "pages": "6"
+  }
+ ],
+ "cnbc": [
+  {
+   "title": "I was one of this stock's biggest shareholders in the 1990s. I'm bullish again",
+   "url": "https://www.cnbc.com/2026/10/13/paul-meeks-bullish-flex-because-of-ai.html",
+   "date": "2026-10-13",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Lightning Round: CoreWeave could bounce back to $60, says Jim Cramer",
+   "url": "https://www.cnbc.com/video/2026/12/09/lightning-round-coreweave-could-bounce-back-to-60-says-jim-cramer.html",
+   "date": "2026-12-09",
+   "publisher": "CNBC",
+   "kind": "video"
+  },
+  {
+   "title": "This upcoming AI infrastructure spin-off could boost investors of this electronics stock",
+   "url": "https://www.cnbc.com/video/2026/10/13/this-upcoming-ai-infrastructure-spin-off-could-boost-investors-of-this-electronics-stock.html",
+   "date": "2026-10-13",
+   "publisher": "CNBC",
+   "kind": "video"
+  },
+  {
+   "title": "Flex CEO Revathi Advaithi on Axiom spinoff: Our focus is deploying power in the most efficient way possible",
+   "url": "https://www.cnbc.com/video/2026/09/15/flex-ceo-revathi-advaithi-on-axiom-spinoff-our-focus-is-deploying-power-in-the-most-efficient-way-possible.html",
+   "date": "2026-09-15",
+   "publisher": "CNBC",
+   "kind": "video"
+  },
+  {
+   "title": "Watch CNBC's full interview with Flex CEO Revathi Advaithi",
+   "url": "https://www.cnbc.com/video/2026/09/15/watch-cnbcs-full-interview-with-flex-ceo-revathi-advaithi.html",
+   "date": "2026-09-15",
+   "publisher": "CNBC",
+   "kind": "video"
+  }
+ ],
+ "kis": {
+  "ticker": "FLEX",
+  "fetchedAt": "2026-12-12",
+  "source": "한국투자증권 Open API",
+  "per": 25.82,
+  "pbr": 4.55,
+  "eps": 2.77,
+  "bps": 15.72,
+  "shares": 369461000,
+  "marketCapM": 26416,
+  "high52": 166.86,
+  "high52Date": "2026-06-03",
+  "low52": 55.1601,
+  "low52Date": "2026-02-04",
+  "last": 71.5,
+  "prevClose": 66.63,
+  "nameKo": "플렉스",
+  "nameEn": "FLEX LTD",
+  "listedOn": null,
+  "exchange": "나스닥",
+  "listedShares": 369461000
+ },
+ "estimates": {
+  "ticker": "FLEX",
+  "url": "https://finance.yahoo.com/quote/FLEX/analysis/",
+  "fetchedAt": "2026-12-12",
+  "source": "Yahoo Finance",
+  "periods": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "eps": 1.25,
+    "epsLow": 1.2,
+    "epsHigh": 1.32,
+    "epsYearAgo": 0.87,
+    "epsAnalysts": 10,
+    "epsGrowth": 43.5,
+    "epsCur": "USD",
+    "rev": 9069210520,
+    "revAnalysts": 10,
+    "revYearAgo": 7058000000,
+    "revGrowth": 28.5,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "eps": 1.59,
+    "epsLow": 1.49,
+    "epsHigh": 1.63,
+    "epsYearAgo": 0.93,
+    "epsAnalysts": 9,
+    "epsGrowth": 70.8,
+    "epsCur": "USD",
+    "rev": 9968606690,
+    "revAnalysts": 9,
+    "revYearAgo": 7477000000,
+    "revGrowth": 33.3,
+    "revCur": "USD"
+   },
+   {
+    "period": "0y",
+    "endDate": "2027-03-31",
+    "eps": 5.04,
+    "epsLow": 4.86,
+    "epsHigh": 5.24,
+    "epsYearAgo": 3.3,
+    "epsAnalysts": 11,
+    "epsGrowth": 52.7,
+    "epsCur": "USD",
+    "rev": 35468094540,
+    "revAnalysts": 10,
+    "revYearAgo": 27914000000,
+    "revGrowth": 27.1,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1y",
+    "endDate": "2028-03-31",
+    "eps": 7.91,
+    "epsLow": 6.96,
+    "epsHigh": 8.8,
+    "epsYearAgo": 5.04,
+    "epsAnalysts": 11,
+    "epsGrowth": 56.9,
+    "epsCur": "USD",
+    "rev": 46559203730,
+    "revAnalysts": 10,
+    "revYearAgo": 35468094540,
+    "revGrowth": 31.3,
+    "revCur": "USD"
+   }
+  ],
+  "changes": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "cur": "USD",
+    "now": 1.25,
+    "d7": -0.4,
+    "d30": 6.3,
+    "d90": 0.9,
+    "ago90": 1.24,
+    "up7": 1,
+    "up30": 1,
+    "down7": 1,
+    "down30": 0
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "cur": "USD",
+    "now": 1.59,
+    "d7": -0.8,
+    "d30": 13.4,
+    "d90": 11.7,
+    "ago90": 1.42,
+    "up7": 2,
+    "up30": 1,
+    "down7": 0,
+    "down30": 0
+   },
+   {
+    "period": "0y",
+    "endDate": "2027-03-31",
+    "cur": "USD",
+    "now": 5.04,
+    "d7": -0.4,
+    "d30": 9,
+    "d90": 6.7,
+    "ago90": 4.72,
+    "up7": 1,
+    "up30": 1,
+    "down7": 0,
+    "down30": 0
+   },
+   {
+    "period": "+1y",
+    "endDate": "2028-03-31",
+    "cur": "USD",
+    "now": 7.91,
+    "d7": 0.8,
+    "d30": 7.1,
+    "d90": 11.2,
+    "ago90": 7.11,
+    "up7": 3,
+    "up30": 1,
+    "down7": 0,
+    "down30": 0
+   }
+  ],
+  "surprises": [
+   {
+    "quarter": "2026-09-30",
+    "actual": 1.18,
+    "estimate": 1.06,
+    "surprisePct": 11.5,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-06-30",
+    "actual": 1,
+    "estimate": 0.92,
+    "surprisePct": 8.9,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-03-31",
+    "actual": 0.93,
+    "estimate": 0.88,
+    "surprisePct": 6.1,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2025-12-31",
+    "actual": 0.87,
+    "estimate": 0.79,
+    "surprisePct": 10.5,
+    "cur": "USD"
+   }
+  ],
+  "beats": 4,
+  "ratings": {
+   "upgrades": 0,
+   "downgrades": 0,
+   "initiations": 1,
+   "ptRaised": 0,
+   "ptLowered": 4,
+   "total": 7,
+   "recent": [
+    {
+     "date": "2026-11-24",
+     "firm": "UBS",
+     "action": "init",
+     "from": null,
+     "to": "Buy",
+     "ptAction": "Announces",
+     "pt": 100,
+     "ptPrior": null
+    },
+    {
+     "date": "2026-11-23",
+     "firm": "Baird",
+     "action": "main",
+     "from": "Outperform",
+     "to": "Outperform",
+     "ptAction": "Lowers",
+     "pt": 84,
+     "ptPrior": 135
+    },
+    {
+     "date": "2026-11-12",
+     "firm": "Freedom Capital Markets",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Maintains",
+     "pt": 150,
+     "ptPrior": 150
+    },
+    {
+     "date": "2026-11-12",
+     "firm": "Keybanc",
+     "action": "main",
+     "from": "Overweight",
+     "to": "Overweight",
+     "ptAction": "Lowers",
+     "pt": 128,
+     "ptPrior": 180
+    },
+    {
+     "date": "2026-10-29",
+     "firm": "Barclays",
+     "action": "main",
+     "from": "Overweight",
+     "to": "Overweight",
+     "ptAction": "Lowers",
+     "pt": 128,
+     "ptPrior": 144
+    },
+    {
+     "date": "2026-10-27",
+     "firm": "B of A Securities",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Lowers",
+     "pt": 150,
+     "ptPrior": 180
+    },
+    {
+     "date": "2026-09-28",
+     "firm": "Freedom Capital Markets",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Maintains",
+     "pt": 150,
+     "ptPrior": 150
+    }
+   ]
+  },
+  "nextEarnings": {
+   "date": "2027-01-27",
+   "upcoming": true,
+   "estimated": true
+  }
+ },
+ "chart": {
+  "lastBar": "2026-12-11",
+  "numbers": {
+   "price": 70.91,
+   "ma20": 72.68,
+   "ma50": 84.49,
+   "ma150": 113.71,
+   "distMA50": -16.07,
+   "periodHigh": 166.86,
+   "pullbackFromHigh": -57.5,
+   "volRatio20": 1.22,
+   "dryUpRatio": 0.83
+  },
+  "last10": [
+   {
+    "d": "2026-11-30",
+    "o": 71.97,
+    "h": 76.03,
+    "l": 71.96,
+    "c": 75.27,
+    "v": 5363000,
+    "clsPos": 81,
+    "gapPct": 3.15
+   },
+   {
+    "d": "2026-12-01",
+    "o": 77.62,
+    "h": 81.91,
+    "l": 76.42,
+    "c": 80.89,
+    "v": 3798300,
+    "clsPos": 81,
+    "gapPct": 3.12
+   },
+   {
+    "d": "2026-12-02",
+    "o": 79.68,
+    "h": 81.53,
+    "l": 78.14,
+    "c": 79.05,
+    "v": 4024500,
+    "clsPos": 27,
+    "gapPct": -1.5
+   },
+   {
+    "d": "2026-12-03",
+    "o": 80.43,
+    "h": 83.61,
+    "l": 79.33,
+    "c": 80.14,
+    "v": 4399700,
+    "clsPos": 19,
+    "gapPct": 1.75
+   },
+   {
+    "d": "2026-12-04",
+    "o": 76.31,
+    "h": 76.89,
+    "l": 72.46,
+    "c": 73.98,
+    "v": 3976200,
+    "clsPos": 34,
+    "gapPct": -4.78
+   },
+   {
+    "d": "2026-12-07",
+    "o": 71.68,
+    "h": 71.81,
+    "l": 69.13,
+    "c": 69.55,
+    "v": 4029000,
+    "clsPos": 16,
+    "gapPct": -3.11
+   },
+   {
+    "d": "2026-12-08",
+    "o": 70.85,
+    "h": 70.85,
+    "l": 67.94,
+    "c": 69.98,
+    "v": 4587000,
+    "clsPos": 70,
+    "gapPct": 1.87
+   },
+   {
+    "d": "2026-12-09",
+    "o": 69.62,
+    "h": 71.79,
+    "l": 69.35,
+    "c": 71.66,
+    "v": 2687000,
+    "clsPos": 95,
+    "gapPct": -0.51
+   },
+   {
+    "d": "2026-12-10",
+    "o": 69.7,
+    "h": 72,
+    "l": 66.46,
+    "c": 66.63,
+    "v": 3025600,
+    "clsPos": 3,
+    "gapPct": -2.74
+   },
+   {
+    "d": "2026-12-11",
+    "o": 67.84,
+    "h": 71.98,
+    "l": 67.77,
+    "c": 70.91,
+    "v": 6030926,
+    "clsPos": 75,
+    "gapPct": 1.82
+   }
+  ],
+  "png3m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/FLEX-3m.png",
+  "png6m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/FLEX-6m.png"
+ },
+ "market": {
+  "verdict": "yellow",
+  "ko": "🟡 10일선이 20일선을 막 넘음(1일째) — 보통 1주쯤 뒤가 더 좋았다. 지금은 지켜볼 때",
+  "finraKo": "🟢 빚내서 산 주식(마진부채)이 1년 전보다 +12.1% — 정상 범위",
+  "finraLevel": "normal"
+ },
+ "nDeep": null
+}

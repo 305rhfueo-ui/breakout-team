@@ -1,0 +1,669 @@
+{
+ "ticker": "ASML",
+ "date": "2026-12-12",
+ "session": "2026-12-11",
+ "source": "list",
+ "plan": {
+  "ticker": "ASML",
+  "name": "ASML 홀딩(ADR)",
+  "sector": "Technology",
+  "industry": "Semiconductor Equipment & Materials",
+  "price": 1313.1099853515625,
+  "grade": "C",
+  "state": "pre",
+  "pivot": 1690.1,
+  "stop": 1641.47,
+  "distToPivotPct": -22.31,
+  "distToPivotAdr": -6.02,
+  "riskPerSharePct": 2.88,
+  "adrPct": 3.7,
+  "extensionAdr": -0.11,
+  "breakDate": null,
+  "metrics": {
+   "baseBars": 34,
+   "baseWeeks": 6.8,
+   "depthPct": 26.9,
+   "priorMovePct": 9,
+   "higherLows": 1,
+   "contraction": 0.75,
+   "closeRange10Adr": 2.5,
+   "surf10": -0.11,
+   "surf20": -0.59,
+   "slope20": -3.4,
+   "baseLow": 1235.1,
+   "lastSwingLow": 1289
+  },
+  "reasons": [
+   "✗ 선행 상승 +9%",
+   "베이스 6.8주",
+   "✗ 깊이 26.9%",
+   "저점 상승 1회",
+   "진폭 0.75배 · 10일 종가폭 2.5 ADR",
+   "✗ 10일선 -0.1 ADR · 20일선 -0.6 ADR",
+   "✗ 20일선 기울기 -3.4%"
+  ],
+  "earnings": null
+ },
+ "site": {
+  "rs": {
+   "m1": {
+    "v": -0.05374040456378337,
+    "pct": 17.808836789900813
+   },
+   "m3": {
+    "v": -0.08761881793035763,
+    "pct": 17.08746618575293
+   },
+   "m6": {
+    "v": -0.1582608998887473,
+    "pct": 13.570784490532011
+   }
+  },
+  "ret1m": -12.29,
+  "ret3m": -19.32,
+  "ret6m": -25.97,
+  "marketCap": "480.62B",
+  "volx": 0.94,
+  "volSurgeWk": 0.9,
+  "high52": 65.83,
+  "newHigh52": false,
+  "adr": 3.7,
+  "div50": -13.33,
+  "div200": -17.38,
+  "targetStatus": false,
+  "saleCy": 36.06,
+  "saleNy": 29.71,
+  "epsCy": 67.43,
+  "epsNy": 37.73,
+  "cyTrend": -0.02,
+  "nyTrend": 0.06,
+  "est": {
+   "cyCur": 41.37124,
+   "cy30": 41.38058,
+   "nyCur": 56.9816,
+   "ny30": 56.94492
+  },
+  "fs": {
+   "sale": [
+    24.19,
+    25.81,
+    13.94
+   ],
+   "ni": [
+    30.48,
+    30.05,
+    14.78
+   ],
+   "opm": [
+    37.06,
+    36.02,
+    35.37
+   ],
+   "updated": "2026-09-08 08:40:31"
+  },
+  "qualifiedBy": [],
+  "top2Since": {
+   "m1": null,
+   "m3": null,
+   "m6": null
+  },
+  "top2Streak": {
+   "m1": 0,
+   "m3": 0,
+   "m6": 0
+  }
+ },
+ "eye": null,
+ "detail": {
+  "fetchedAt": "2026-12-12",
+  "nameKo": "ASML 홀딩(ADR)",
+  "nameEn": "ASML HOLDING NV EUR0.09 NY REGISTRY SHS 2012",
+  "financialsError": "매출 태그 없음",
+  "news": {
+   "items": [
+    {
+     "title": "ASML (ASML) Registers a Bigger Fall Than the Market: Important Facts to Note",
+     "url": "https://www.nasdaq.com/articles/asml-asml-registers-bigger-fall-market-important-facts-note",
+     "date": "2026-12-10",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "ASML vs. Dell Technologies: Which Tech Stock Is a Better Buy for 2027?",
+     "url": "https://www.nasdaq.com/articles/asml-vs-dell-technologies-which-tech-stock-better-buy-2027",
+     "date": "2026-12-10",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "The Zacks Analyst Blog Highlights ASML, AbbVie, Tencent, Canterbury Park and Autoscope",
+     "url": "https://www.nasdaq.com/articles/zacks-analyst-blog-highlights-asml-abbvie-tencent-canterbury-park-and-autoscope",
+     "date": "2026-12-10",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Can ASML Capitalize on Growing Demand in the Global Smartphone Market?",
+     "url": "https://www.nasdaq.com/articles/can-asml-capitalize-growing-demand-global-smartphone-market",
+     "date": "2026-12-09",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Apple vs. ASML: Which Stock Is a Better Buy for 2027?",
+     "url": "https://www.nasdaq.com/articles/apple-vs-asml-which-stock-better-buy-2027",
+     "date": "2026-12-06",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "ASML Can't Build Enough Machines. Is the Stock Still Worth Holding?",
+     "url": "https://www.nasdaq.com/articles/asml-cant-build-enough-machines-stock-still-worth-holding",
+     "date": "2026-12-05",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "ASML (ASML) Sees a More Significant Dip Than Broader Market: Some Facts to Know",
+     "url": "https://www.nasdaq.com/articles/asml-asml-sees-more-significant-dip-broader-market-some-facts-know-0",
+     "date": "2026-12-04",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Taiwan Semiconductor vs. ASML: The AI Revolution Is Big Enough for Both. Here's the Better Buy.",
+     "url": "https://www.nasdaq.com/articles/taiwan-semiconductor-vs-asml-ai-revolution-big-enough-both-heres-better-buy",
+     "date": "2026-12-04",
+     "publisher": "The Motley Fool"
+    }
+   ]
+  },
+  "filings": [],
+  "krReports": {
+   "total": 9,
+   "reports": [
+    {
+     "date": "2026-11-23",
+     "broker": "한화증권",
+     "analyst": "신승윤",
+     "title": "[ASML 홀딩(ADR) (NAS:ASML)] AI 반도체의 선단 공정 투자와 EUV 수요 확대",
+     "summary": "- 매출액 117억 유로(YoY +55.2%, 컨센서스 117억 유로), EPS 12.95유로(YoY +135.9%, 컨센서스 10.7유로- 제품별 매출액: EUV 41.0억 유로(YoY +95.2%), DUV 40.2 억 유로(YoY +26.5%)- FY 4Q26 가이던스(중간값 기준): 매출 147억 유로, GPM 57%. 연간 매출 가이던스 445억 유로",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmzimgzizcczqqgcgxegeg.pdf",
+     "pages": "1"
+    },
+    {
+     "date": "2026-11-12",
+     "broker": "신한투자증권",
+     "analyst": "김형태, 송혜수",
+     "title": "[ASML 홀딩(ADR) (NAS:ASML)] EUV 장비를 독점 공급하는 반도체 노광 장비 1위 업체",
+     "summary": "- 네덜란드 소재 글로벌 반도체 노광 장비 1위 업체. 글로벌 반도체 장비 시장 점유율 2위로 EUV(극자외선) 장비 독점 생산. 글로벌 노광 장비 점유율 94%- 반도체 제조 과정의 75% 이상은 전공정이 차지. 전공정 장비 중에서도 EUV 장비는 대당 3,000억원(최신 High-NA EUV 기준)에 육박하는 초고가 장비- 반도체 8대 공정에서 포토 공정(감광액 도포 후 노광 및 현상)에 포함. 노광은 빛을 이용해 웨이퍼에 반도체 회로패턴을 그려 넣는 과정으로 품질 및 성능에 직접적 영향",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmkkxgkkimkexmgcgxegeg.pdf",
+     "pages": "1"
+    },
+    {
+     "date": "2026-10-22",
+     "broker": "키움증권",
+     "analyst": "박유악",
+     "title": "[ASML 홀딩(ADR) (NAS:ASML)] 2030년 장비 주문을 원하는 고객들",
+     "summary": "- 3Q26CY 메모리 장비 매출액 +98%YoY 급증, 중국향 판매 +110%QoQ 급증- 4Q26CY 가이던스 시장 컨센서스 상회. 중국 비중도 높은 수준 유지 예상- 2028년까지 장비 발주 대폭 증가. 메모리 수급 전망에는 부담 요인",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmgxgiqegixkikgcgxegeg.pdf",
+     "pages": "7"
+    },
+    {
+     "date": "2026-10-16",
+     "broker": "하나증권",
+     "analyst": "김록호",
+     "title": "[ASML 홀딩(ADR) (NAS:ASML)] 27, 28년 30%씩 증설",
+     "summary": "- 3Q26 Review: 수익성 서프라이즈- 4Q26 Preview: 생산능력 증대로 인한 비용 반영- 고객사 수요에 대응하기 위한 CAPA 증대 및 가격 인상",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmgcmmcgckxzzzgcgxegeg.pdf",
+     "pages": "6"
+    },
+    {
+     "date": "2026-07-16",
+     "broker": "한화증권",
+     "analyst": "박제인",
+     "title": "[ASML 홀딩(ADR) (NAS:ASML)] Earnings Flash",
+     "summary": "- 매출액 93.3억 유로(YoY +21.3%), 영업이익 29.2억 유로(YoY +27.4%), EPS 7.59 유로(YoY +28.6%)로 각각 예상치 5.4%, 10.6%, 10.9% 상회- 사업부별 매출액: 시스템 65.6억유로(YoY +17.3%), 장비 유지보수 27.6억유로(YoY +31.8%)- 시장 예상치를 웃돈 실적과 가이던스 상향, 2027~2028년 생산능력 확대 계획이 긍정적으로 작용해 2.2% 상승 마감",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlkelgxqxqmeqxgcgxegeg.pdf",
+     "pages": "1"
+    },
+    {
+     "date": "2026-07-16",
+     "broker": "유진투자증권",
+     "analyst": "박재환",
+     "title": "[ASML 홀딩(ADR) (NAS:ASML)] 모두의 증설이 향하는 곳",
+     "summary": "- ASML의 2분기 실적은 매출 93.3억 유로(+21% yoy), 시스템 매출 65.7 억 유로(+17% yoy), 설치기반 매출 27.6억 유로(+32% yoy)를 기록하며 컨센을 상회. 3분기 매출 가이던스도 115억 유로를 제시하며 컨센을 상회- 수익성 개선도 두드러지는 양상. 2분기 GPM은 54%를 기록하며 컨센을 2%p 상회하였으며, 3분기 GPM 가이던스는 56%를 제시하며 컨센을 3.5%p 상회. GPM 개선은 1) EUV 수요 강세로 인한 믹스 개선과 2) 장비 업그레이드 수요로 인한 고마진 설치기반 매출 성장이 주 원인으로 파악. 2026년 연간 매출 가이던스는 380억 유로에서 440억 유로로, GPM 가이 던스는 52%에서 55%로 큰 폭 상향 조정- 급증하는 AI 반도체 수요로 로직과 DRAM 고객사 모두 증설 기조에 진입했 으며, 이에 따라 리소그래피 장비 수요 강세가 포착. 로직의 경우 TSMC와 인텔 파운드리가 공격적으로 선단 노드 캐파를 확장 중. 특히 애플 칩 수주 와 서버 CPU 호조로 인해 인텔 파운드리의 구조적 턴어라운드 가능성이 높 아지고 있으며, 테라팹 향 업사이드 또한 기대가 가능한 상황. 이는 TSMC 의 증설에만 의존했던 로직 향 반도체 장비사들에게 신규 수요처가 확대되 는 효과.",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlkezqezemciimgcgxegeg.pdf",
+     "pages": "5"
+    },
+    {
+     "date": "2026-04-28",
+     "broker": "키움증권",
+     "analyst": "박유악",
+     "title": "[ASML 홀딩(ADR) (NAS:ASML)] EUV 장비 판매량 급증 전망",
+     "summary": "- 1Q26CY 메모리 실적 성장세 지속. 2Q26CY 실적 가이던스는 시장 기대치 하회- 그러나, 2026년 실적 가이던스는 지난 분기에 이어 또 한차례 상향 조정했음- EUV 판매량 가이던스: 25년 48대, 26년 60대, 27년 80대로 제시되며, 기대치 상회",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqqqiiexmcgmmzcgcgxegeg.pdf",
+     "pages": "7"
+    },
+    {
+     "date": "2026-04-17",
+     "broker": "신한투자증권",
+     "analyst": "김형태, 송혜수",
+     "title": "[ASML 홀딩(ADR) (NAS:ASML)] 하반기 성장 기대감 유효",
+     "summary": "- 4Q25 수주 급반등 → 리드타임 고려 시 2H26 강세 예상- 1Q26 Review: 메모리 비중 51%로 4년만에 로직/파운드리 비중 역전- 2Q26 가이던스는 다소 아쉽지만 2H26부터 이익 가시성 높아질 전망",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqqxileczglgixegcgxegeg.pdf",
+     "pages": "4"
+    }
+   ]
+  }
+ },
+ "detailNote": null,
+ "reportPdfs": [
+  {
+   "file": "ASML-report1.pdf",
+   "broker": "한화증권",
+   "analyst": "신승윤",
+   "date": "2026-11-23",
+   "title": "[ASML 홀딩(ADR) (NAS:ASML)] AI 반도체의 선단 공정 투자와 EUV 수요 확대",
+   "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmzimgzizcczqqgcgxegeg.pdf",
+   "pages": "1"
+  },
+  {
+   "file": "ASML-report2.pdf",
+   "broker": "신한투자증권",
+   "analyst": "김형태, 송혜수",
+   "date": "2026-11-12",
+   "title": "[ASML 홀딩(ADR) (NAS:ASML)] EUV 장비를 독점 공급하는 반도체 노광 장비 1위 업체",
+   "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmkkxgkkimkexmgcgxegeg.pdf",
+   "pages": "1"
+  }
+ ],
+ "cnbc": [
+  {
+   "title": "Chip stocks gain despite Nvidia investigating Jensen Huang's affair",
+   "url": "https://www.cnbc.com/2026/11/09/asia-chip-stocks-south-korea-taiwan-nvidia.html",
+   "date": "2026-11-09",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Nvidia, AMD, Dell sink in global tech rout on AI funding worries",
+   "url": "https://www.cnbc.com/2026/10/15/sk-hynix-samsung-softbank-stocks-asia-tech-rout-ai-funding-worries.html",
+   "date": "2026-10-15",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Jim Cramer says don't give up on this unpredictable market. Here's why",
+   "url": "https://www.cnbc.com/2026/10/14/cramer-stock-market-selloff-inflation.html",
+   "date": "2026-10-14",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Analyst explains why China cannot easily reverse-engineer Nvidia chips",
+   "url": "https://www.cnbc.com/video/2026/12/04/analyst-explains-why-china-cannot-easily-reverse-engineer-nvidia-chips.html",
+   "date": "2026-12-04",
+   "publisher": "CNBC",
+   "kind": "video"
+  },
+  {
+   "title": "AI trade is bumpy, but it's not over, says Glenview Trust's Bill Stone",
+   "url": "https://www.cnbc.com/video/2026/11/27/ai-trade-is-bumpy-but-its-not-over-says-glenview-trusts-bill-stone.html",
+   "date": "2026-11-27",
+   "publisher": "CNBC",
+   "kind": "video"
+  },
+  {
+   "title": "Global AI sell-off jolts European chip stocks",
+   "url": "https://www.cnbc.com/video/2026/10/15/global-ai-sell-off-jolts-european-chip-stocks.html",
+   "date": "2026-10-15",
+   "publisher": "CNBC",
+   "kind": "video"
+  },
+  {
+   "title": "Markets can stay irrational for longer than you can stay solvent, says Jim Cramer",
+   "url": "https://www.cnbc.com/video/2026/10/14/markets-can-stay-irrational-for-longer-than-you-can-stay-solvent-says-jim-cramer.html",
+   "date": "2026-10-14",
+   "publisher": "CNBC",
+   "kind": "video"
+  },
+  {
+   "title": "Final Trade: DAL, QQQ, JPM, ASML",
+   "url": "https://www.cnbc.com/video/2026/10/14/final-trade-dal-qqq-jpm-asml.html",
+   "date": "2026-10-14",
+   "publisher": "CNBC",
+   "kind": "video"
+  }
+ ],
+ "kis": {
+  "ticker": "ASML",
+  "fetchedAt": "2026-12-12",
+  "source": "한국투자증권 Open API",
+  "per": 32.33,
+  "pbr": 20.21,
+  "eps": 40.64,
+  "bps": 65.02,
+  "shares": 385417991,
+  "marketCapM": 506439,
+  "high52": 1994.7155,
+  "high52Date": "2026-06-30",
+  "low52": 1003.8416,
+  "low52Date": "2025-12-17",
+  "last": 1314,
+  "prevClose": 1247.01,
+  "nameKo": "ASML 홀딩(ADR)",
+  "nameEn": "ASML HOLDING NV EUR0.09 NY REGISTRY SHS 2012",
+  "listedOn": null,
+  "exchange": "나스닥",
+  "listedShares": 385417991
+ },
+ "estimates": {
+  "ticker": "ASML",
+  "url": "https://finance.yahoo.com/quote/ASML/analysis/",
+  "fetchedAt": "2026-12-12",
+  "source": "Yahoo Finance",
+  "periods": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "eps": 15.39,
+    "epsLow": 14.84,
+    "epsHigh": 16.11,
+    "epsYearAgo": 7.34,
+    "epsAnalysts": 7,
+    "epsGrowth": 109.7,
+    "epsCur": "EUR",
+    "rev": 14817753300,
+    "revAnalysts": 18,
+    "revYearAgo": 9718100000,
+    "revGrowth": 52.5,
+    "revCur": "EUR"
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "eps": 12.94,
+    "epsLow": 10.74,
+    "epsHigh": 14.37,
+    "epsYearAgo": 7.15,
+    "epsAnalysts": 8,
+    "epsGrowth": 81,
+    "epsCur": "EUR",
+    "rev": 13315536620,
+    "revAnalysts": 13,
+    "revYearAgo": 8767000000,
+    "revGrowth": 51.9,
+    "revCur": "EUR"
+   },
+   {
+    "period": "0y",
+    "endDate": "2026-12-31",
+    "eps": 41.37,
+    "epsLow": 37.12,
+    "epsHigh": 43.77,
+    "epsYearAgo": 24.71,
+    "epsAnalysts": 25,
+    "epsGrowth": 67.4,
+    "epsCur": "EUR",
+    "rev": 44448133140,
+    "revAnalysts": 36,
+    "revYearAgo": 32667300000,
+    "revGrowth": 36.1,
+    "revCur": "EUR"
+   },
+   {
+    "period": "+1y",
+    "endDate": "2027-12-31",
+    "eps": 56.98,
+    "epsLow": 37.43,
+    "epsHigh": 63.89,
+    "epsYearAgo": 41.37,
+    "epsAnalysts": 27,
+    "epsGrowth": 37.7,
+    "epsCur": "EUR",
+    "rev": 57653574920,
+    "revAnalysts": 37,
+    "revYearAgo": 44448133140,
+    "revGrowth": 29.7,
+    "revCur": "EUR"
+   }
+  ],
+  "changes": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "cur": "EUR",
+    "now": 15.39,
+    "d7": 16,
+    "d30": 17.1,
+    "d90": 17.1,
+    "ago90": 13.14,
+    "up7": 7,
+    "up30": 7,
+    "down7": 0,
+    "down30": 0
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "cur": "EUR",
+    "now": 12.94,
+    "d7": 7.1,
+    "d30": 7.1,
+    "d90": 7.1,
+    "ago90": 12.09,
+    "up7": 6,
+    "up30": 6,
+    "down7": 1,
+    "down30": 1
+   },
+   {
+    "period": "0y",
+    "endDate": "2026-12-31",
+    "cur": "EUR",
+    "now": 41.37,
+    "d7": 0,
+    "d30": 0,
+    "d90": 8.3,
+    "ago90": 38.19,
+    "up7": 1,
+    "up30": 20,
+    "down7": 0,
+    "down30": 0
+   },
+   {
+    "period": "+1y",
+    "endDate": "2027-12-31",
+    "cur": "EUR",
+    "now": 56.98,
+    "d7": 0.1,
+    "d30": 0.1,
+    "d90": 10.2,
+    "ago90": 51.71,
+    "up7": 1,
+    "up30": 22,
+    "down7": 0,
+    "down30": 0
+   }
+  ],
+  "surprises": [
+   {
+    "quarter": "2026-09-30",
+    "actual": 11.82,
+    "estimate": 10.76,
+    "surprisePct": 9.9,
+    "cur": "EUR"
+   },
+   {
+    "quarter": "2026-06-30",
+    "actual": 7.58,
+    "estimate": 6.95,
+    "surprisePct": 9.1,
+    "cur": "EUR"
+   },
+   {
+    "quarter": "2026-03-31",
+    "actual": 7.15,
+    "estimate": 6.62,
+    "surprisePct": 8,
+    "cur": "EUR"
+   },
+   {
+    "quarter": "2025-12-31",
+    "actual": 7.34,
+    "estimate": 7.55,
+    "surprisePct": -2.7,
+    "cur": "EUR"
+   }
+  ],
+  "beats": 3,
+  "ratings": {
+   "upgrades": 0,
+   "downgrades": 0,
+   "initiations": 0,
+   "ptRaised": 0,
+   "ptLowered": 1,
+   "total": 1,
+   "recent": [
+    {
+     "date": "2026-10-15",
+     "firm": "JP Morgan",
+     "action": "main",
+     "from": "Overweight",
+     "to": "Overweight",
+     "ptAction": "Lowers",
+     "pt": 2350,
+     "ptPrior": 2400
+    }
+   ]
+  },
+  "nextEarnings": {
+   "date": "2027-01-27",
+   "upcoming": true,
+   "estimated": false
+  }
+ },
+ "chart": {
+  "lastBar": "2026-12-11",
+  "numbers": {
+   "price": 1313.11,
+   "ma20": 1341.78,
+   "ma50": 1515.91,
+   "ma150": 1656.15,
+   "distMA50": -13.38,
+   "periodHigh": 1999.96,
+   "pullbackFromHigh": -34.34,
+   "volRatio20": 0.95,
+   "dryUpRatio": 1.03
+  },
+  "last10": [
+   {
+    "d": "2026-11-30",
+    "o": 1332.79,
+    "h": 1344.76,
+    "l": 1315.54,
+    "c": 1316.13,
+    "v": 1679800,
+    "clsPos": 2,
+    "gapPct": 0.53
+   },
+   {
+    "d": "2026-12-01",
+    "o": 1326.52,
+    "h": 1339.33,
+    "l": 1292.25,
+    "c": 1332.5,
+    "v": 2204200,
+    "clsPos": 85,
+    "gapPct": 0.79
+   },
+   {
+    "d": "2026-12-02",
+    "o": 1313.37,
+    "h": 1324.69,
+    "l": 1289,
+    "c": 1311.45,
+    "v": 1300700,
+    "clsPos": 63,
+    "gapPct": -1.44
+   },
+   {
+    "d": "2026-12-03",
+    "o": 1332.51,
+    "h": 1379.17,
+    "l": 1327.68,
+    "c": 1368.22,
+    "v": 1776800,
+    "clsPos": 79,
+    "gapPct": 1.61
+   },
+   {
+    "d": "2026-12-04",
+    "o": 1348.06,
+    "h": 1348.86,
+    "l": 1318.22,
+    "c": 1323.35,
+    "v": 1986800,
+    "clsPos": 17,
+    "gapPct": -1.47
+   },
+   {
+    "d": "2026-12-07",
+    "o": 1318.5,
+    "h": 1336.87,
+    "l": 1305.16,
+    "c": 1333.57,
+    "v": 2046400,
+    "clsPos": 90,
+    "gapPct": -0.37
+   },
+   {
+    "d": "2026-12-08",
+    "o": 1346.24,
+    "h": 1353.6,
+    "l": 1324.06,
+    "c": 1329.57,
+    "v": 1354800,
+    "clsPos": 19,
+    "gapPct": 0.95
+   },
+   {
+    "d": "2026-12-09",
+    "o": 1297.2,
+    "h": 1315.62,
+    "l": 1277.96,
+    "c": 1309.24,
+    "v": 2102100,
+    "clsPos": 83,
+    "gapPct": -2.43
+   },
+   {
+    "d": "2026-12-10",
+    "o": 1295.56,
+    "h": 1313.12,
+    "l": 1245.87,
+    "c": 1247.01,
+    "v": 2296500,
+    "clsPos": 2,
+    "gapPct": -1.04
+   },
+   {
+    "d": "2026-12-11",
+    "o": 1265.05,
+    "h": 1316.31,
+    "l": 1261.44,
+    "c": 1313.11,
+    "v": 1767299,
+    "clsPos": 94,
+    "gapPct": 1.45
+   }
+  ],
+  "png3m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/ASML-3m.png",
+  "png6m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/ASML-6m.png"
+ },
+ "market": {
+  "verdict": "yellow",
+  "ko": "🟡 10일선이 20일선을 막 넘음(1일째) — 보통 1주쯤 뒤가 더 좋았다. 지금은 지켜볼 때",
+  "finraKo": "🟢 빚내서 산 주식(마진부채)이 1년 전보다 +12.1% — 정상 범위",
+  "finraLevel": "normal"
+ },
+ "nDeep": {
+  "nVerdict": "충족",
+  "headline": "AI발 메모리 증설과 고마진 업그레이드 판매가 매출·마진을 함께 끌어올리는 중",
+  "researchedOn": "2026-11-07"
+ }
+}

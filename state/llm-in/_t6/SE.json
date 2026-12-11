@@ -1,0 +1,603 @@
+{
+ "ticker": "SE",
+ "date": "2026-12-12",
+ "session": "2026-12-11",
+ "source": "list",
+ "plan": {
+  "ticker": "SE",
+  "name": "SEA(ADR)",
+  "sector": "Consumer Cyclical",
+  "industry": "Internet Retail",
+  "price": 73.30000305175781,
+  "grade": "C",
+  "state": "pre",
+  "pivot": 100,
+  "stop": 96.68,
+  "distToPivotPct": -26.7,
+  "distToPivotAdr": -5.89,
+  "riskPerSharePct": 3.32,
+  "adrPct": 4.53,
+  "extensionAdr": 0.73,
+  "breakDate": null,
+  "metrics": {
+   "baseBars": 40,
+   "baseWeeks": 8,
+   "depthPct": 37.6,
+   "priorMovePct": 8.4,
+   "higherLows": 1,
+   "contraction": 1.12,
+   "closeRange10Adr": 1.3,
+   "surf10": 0.73,
+   "surf20": 1.16,
+   "slope20": -1.36,
+   "baseLow": 62.39,
+   "lastSwingLow": 68.1
+  },
+  "reasons": [
+   "✗ 선행 상승 +8%",
+   "베이스 8주",
+   "✗ 깊이 37.6%",
+   "저점 상승 1회",
+   "진폭 1.12배 · 10일 종가폭 1.3 ADR",
+   "10일선 +0.7 ADR · 20일선 +1.2 ADR",
+   "✗ 20일선 기울기 -1.36%"
+  ],
+  "earnings": null
+ },
+ "site": {
+  "rs": {
+   "m1": {
+    "v": 0.052797562940723256,
+    "pct": 63.976555455365194
+   },
+   "m3": {
+    "v": -0.17062615593798114,
+    "pct": 9.332732191163212
+   },
+   "m6": {
+    "v": -0.09997018864970769,
+    "pct": 18.710550045085665
+   }
+  },
+  "ret1m": -1.64,
+  "ret3m": -27.62,
+  "ret6m": -20.14,
+  "marketCap": "42.56B",
+  "volx": 1.07,
+  "volSurgeWk": 1.11,
+  "high52": 49.44,
+  "newHigh52": false,
+  "adr": 4.53,
+  "div50": -5.97,
+  "div200": -20.58,
+  "targetStatus": false,
+  "saleCy": 39.13,
+  "saleNy": 22.45,
+  "epsCy": 17.11,
+  "epsNy": 27.21,
+  "cyTrend": -4.71,
+  "nyTrend": -6.77,
+  "est": {
+   "cyCur": 3.71527,
+   "cy30": 3.89903,
+   "nyCur": 4.72605,
+   "ny30": 5.06899
+  },
+  "fs": {
+   "sale": [
+    48.07,
+    46.61,
+    38.41
+   ],
+   "ni": [
+    10.6,
+    6.17,
+    64.39
+   ],
+   "opm": [
+    8.35,
+    8.35,
+    8.25
+   ],
+   "updated": "2026-09-08 07:43:58"
+  },
+  "qualifiedBy": [],
+  "top2Since": {
+   "m1": null,
+   "m3": null,
+   "m6": null
+  },
+  "top2Streak": {
+   "m1": 0,
+   "m3": 0,
+   "m6": 0
+  }
+ },
+ "eye": null,
+ "detail": {
+  "fetchedAt": "2026-12-12",
+  "nameKo": "SEA(ADR)",
+  "nameEn": "SEA LIMITED ADS EACH REP ONE CLASS A ORD SHS",
+  "financials": {
+   "profitLabel": "영업이익",
+   "marginLabel": "영업이익률",
+   "unit": "USD",
+   "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001703399&type=10-Q",
+   "quarters": [
+    {
+     "periodEnd": "2020-12-31",
+     "derived": true,
+     "revenue": 1566550000,
+     "profit": -357325000,
+     "netIncome": -523592000,
+     "margin": -22.8,
+     "yoy": {
+      "revenue": 101.6,
+      "profit": -55.3,
+      "netIncome": -84.5,
+      "priorEnd": "2019-12-31"
+     }
+    },
+    {
+     "periodEnd": "2019-12-31",
+     "derived": true,
+     "revenue": 777224000,
+     "profit": -230045000,
+     "netIncome": -283789000,
+     "margin": -29.6,
+     "yoy": {
+      "revenue": null,
+      "profit": null,
+      "netIncome": null,
+      "priorEnd": null
+     }
+    }
+   ]
+  },
+  "news": {
+   "items": [
+    {
+     "title": "Sea Limited (SE) Is Considered a Good Investment by Brokers: Is That True?",
+     "url": "https://www.nasdaq.com/articles/sea-limited-se-considered-good-investment-brokers-true",
+     "date": "2026-12-02",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Investors Heavily Search Sea Limited Sponsored ADR (SE): Here is What You Need to Know",
+     "url": "https://www.nasdaq.com/articles/investors-heavily-search-sea-limited-sponsored-adr-se-here-what-you-need-know",
+     "date": "2026-12-02",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Sea Limited - Depositary Receipt Price Target Decreased by 11.03% to $137.51",
+     "url": "https://www.nasdaq.com/articles/sea-limited-depositary-receipt-price-target-decreased-1103-13751",
+     "date": "2026-11-24",
+     "publisher": "Fintel"
+    },
+    {
+     "title": "Should investors Buy Sea Limited Stock Instead of Mercado Libre Stock?",
+     "url": "https://www.nasdaq.com/articles/should-investors-buy-sea-limited-stock-instead-mercado-libre-stock",
+     "date": "2026-11-21",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "Here is What to Know Beyond Why Sea Limited Sponsored ADR (SE) is a Trending Stock",
+     "url": "https://www.nasdaq.com/articles/here-what-know-beyond-why-sea-limited-sponsored-adr-se-trending-stock",
+     "date": "2026-11-18",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Is It Worth Investing in Sea Limited (SE) Based on Wall Street's Bullish Views?",
+     "url": "https://www.nasdaq.com/articles/it-worth-investing-sea-limited-se-based-wall-streets-bullish-views-0",
+     "date": "2026-11-16",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Why Is Sea Limited Stock Falling, and is it a Buying Opportunity?",
+     "url": "https://www.nasdaq.com/articles/why-sea-limited-stock-falling-and-it-buying-opportunity",
+     "date": "2026-11-12",
+     "publisher": "The Motley Fool"
+    }
+   ]
+  },
+  "filings": [],
+  "krReports": {
+   "total": 0,
+   "reports": []
+  }
+ },
+ "detailNote": null,
+ "reportPdfs": [],
+ "cnbc": [
+  {
+   "title": "Lightning Round: Vicor is still a winner, says Jim Cramer",
+   "url": "https://www.cnbc.com/video/2026/10/28/lightning-round-vicor-is-still-a-winner-says-jim-cramer.html",
+   "date": "2026-10-28",
+   "publisher": "CNBC",
+   "kind": "video"
+  }
+ ],
+ "kis": {
+  "ticker": "SE",
+  "fetchedAt": "2026-12-12",
+  "source": "한국투자증권 Open API",
+  "per": 26.27,
+  "pbr": 3.32,
+  "eps": 2.79,
+  "bps": 22.12,
+  "shares": 555856729,
+  "marketCapM": 40783,
+  "high52": 148.26,
+  "high52Date": "2026-01-06",
+  "low52": 62.39,
+  "low52Date": "2026-11-20",
+  "last": 73.37,
+  "prevClose": 69.48,
+  "nameKo": "SEA(ADR)",
+  "nameEn": "SEA LIMITED ADS EACH REP ONE CLASS A ORD SHS",
+  "listedOn": null,
+  "exchange": "뉴욕거래소",
+  "listedShares": 555856729
+ },
+ "estimates": {
+  "ticker": "SE",
+  "url": "https://finance.yahoo.com/quote/SE/analysis/",
+  "fetchedAt": "2026-12-12",
+  "source": "Yahoo Finance",
+  "periods": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "eps": 0.97,
+    "epsLow": 0.8,
+    "epsHigh": 1.1,
+    "epsYearAgo": 0.77,
+    "epsAnalysts": 7,
+    "epsGrowth": 26.2,
+    "epsCur": "USD",
+    "rev": 9287118450,
+    "revAnalysts": 8,
+    "revYearAgo": 6851868000,
+    "revGrowth": 35.5,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "eps": 1.03,
+    "epsLow": 0.83,
+    "epsHigh": 1.22,
+    "epsYearAgo": 0.81,
+    "epsAnalysts": 4,
+    "epsGrowth": 26.4,
+    "epsCur": "USD",
+    "rev": 9463142220,
+    "revAnalysts": 3,
+    "revYearAgo": 7097489000,
+    "revGrowth": 33.3,
+    "revCur": "USD"
+   },
+   {
+    "period": "0y",
+    "endDate": "2026-12-31",
+    "eps": 3.72,
+    "epsLow": 3.39,
+    "epsHigh": 4.14,
+    "epsYearAgo": 3.17,
+    "epsAnalysts": 9,
+    "epsGrowth": 17.1,
+    "epsCur": "USD",
+    "rev": 31914399570,
+    "revAnalysts": 27,
+    "revYearAgo": 22938469000,
+    "revGrowth": 39.1,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1y",
+    "endDate": "2027-12-31",
+    "eps": 4.73,
+    "epsLow": 3.99,
+    "epsHigh": 5.48,
+    "epsYearAgo": 3.72,
+    "epsAnalysts": 12,
+    "epsGrowth": 27.2,
+    "epsCur": "USD",
+    "rev": 39078642230,
+    "revAnalysts": 27,
+    "revYearAgo": 31914399570,
+    "revGrowth": 22.5,
+    "revCur": "USD"
+   }
+  ],
+  "changes": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "cur": "USD",
+    "now": 0.97,
+    "d7": -1.7,
+    "d30": -1.1,
+    "d90": 0.2,
+    "ago90": 0.97,
+    "up7": 2,
+    "up30": 2,
+    "down7": 2,
+    "down30": 2
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "cur": "USD",
+    "now": 1.03,
+    "d7": 0.7,
+    "d30": -11.3,
+    "d90": -11.3,
+    "ago90": 1.16,
+    "up7": 0,
+    "up30": 0,
+    "down7": 3,
+    "down30": 3
+   },
+   {
+    "period": "0y",
+    "endDate": "2026-12-31",
+    "cur": "USD",
+    "now": 3.72,
+    "d7": 1.4,
+    "d30": -4.7,
+    "d90": -0.8,
+    "ago90": 3.75,
+    "up7": 2,
+    "up30": 1,
+    "down7": 5,
+    "down30": 6
+   },
+   {
+    "period": "+1y",
+    "endDate": "2027-12-31",
+    "cur": "USD",
+    "now": 4.73,
+    "d7": -0.9,
+    "d30": -6.8,
+    "d90": -8,
+    "ago90": 5.14,
+    "up7": 0,
+    "up30": 0,
+    "down7": 6,
+    "down30": 7
+   }
+  ],
+  "surprises": [
+   {
+    "quarter": "2026-09-30",
+    "actual": 0.92,
+    "estimate": 0.97,
+    "surprisePct": -5.9,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-06-30",
+    "actual": 0.84,
+    "estimate": 0.86,
+    "surprisePct": -2.9,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-03-31",
+    "actual": 0.81,
+    "estimate": 0.77,
+    "surprisePct": 5.1,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2025-12-31",
+    "actual": 0.77,
+    "estimate": 0.81,
+    "surprisePct": -5.5,
+    "cur": "USD"
+   }
+  ],
+  "beats": 1,
+  "ratings": {
+   "upgrades": 0,
+   "downgrades": 0,
+   "initiations": 0,
+   "ptRaised": 0,
+   "ptLowered": 6,
+   "total": 6,
+   "recent": [
+    {
+     "date": "2026-11-13",
+     "firm": "JP Morgan",
+     "action": "main",
+     "from": "Overweight",
+     "to": "Overweight",
+     "ptAction": "Lowers",
+     "pt": 132,
+     "ptPrior": 149
+    },
+    {
+     "date": "2026-11-12",
+     "firm": "Barclays",
+     "action": "main",
+     "from": "Overweight",
+     "to": "Overweight",
+     "ptAction": "Lowers",
+     "pt": 150,
+     "ptPrior": 156
+    },
+    {
+     "date": "2026-11-11",
+     "firm": "TD Cowen",
+     "action": "main",
+     "from": "Hold",
+     "to": "Hold",
+     "ptAction": "Lowers",
+     "pt": 90,
+     "ptPrior": 100
+    },
+    {
+     "date": "2026-11-11",
+     "firm": "StoneX",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Lowers",
+     "pt": 155,
+     "ptPrior": 175
+    },
+    {
+     "date": "2026-11-10",
+     "firm": "Jefferies",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Lowers",
+     "pt": 142,
+     "ptPrior": 164
+    },
+    {
+     "date": "2026-10-28",
+     "firm": "JP Morgan",
+     "action": "main",
+     "from": "Overweight",
+     "to": "Overweight",
+     "ptAction": "Lowers",
+     "pt": 149,
+     "ptPrior": 173
+    }
+   ]
+  },
+  "nextEarnings": {
+   "date": "2027-03-02",
+   "upcoming": true,
+   "estimated": true
+  }
+ },
+ "chart": {
+  "lastBar": "2026-12-11",
+  "numbers": {
+   "price": 73.3,
+   "ma20": 69.45,
+   "ma50": 77.95,
+   "ma150": 94.29,
+   "distMA50": -5.97,
+   "periodHigh": 199.3,
+   "pullbackFromHigh": -63.22,
+   "volRatio20": 1.01,
+   "dryUpRatio": 0.92
+  },
+  "last10": [
+   {
+    "d": "2026-11-30",
+    "o": 70.29,
+    "h": 70.56,
+    "l": 68.97,
+    "c": 70.34,
+    "v": 5791500,
+    "clsPos": 86,
+    "gapPct": 1.71
+   },
+   {
+    "d": "2026-12-01",
+    "o": 69.89,
+    "h": 71.15,
+    "l": 69.11,
+    "c": 69.73,
+    "v": 7584000,
+    "clsPos": 31,
+    "gapPct": -0.64
+   },
+   {
+    "d": "2026-12-02",
+    "o": 69.01,
+    "h": 70.24,
+    "l": 68.3,
+    "c": 69.92,
+    "v": 5501400,
+    "clsPos": 84,
+    "gapPct": -1.03
+   },
+   {
+    "d": "2026-12-03",
+    "o": 68.14,
+    "h": 71.13,
+    "l": 68.1,
+    "c": 70.01,
+    "v": 6401100,
+    "clsPos": 63,
+    "gapPct": -2.55
+   },
+   {
+    "d": "2026-12-04",
+    "o": 69.41,
+    "h": 71.11,
+    "l": 68.32,
+    "c": 69.02,
+    "v": 5216800,
+    "clsPos": 25,
+    "gapPct": -0.86
+   },
+   {
+    "d": "2026-12-07",
+    "o": 68.59,
+    "h": 72.61,
+    "l": 68.52,
+    "c": 70.66,
+    "v": 5402600,
+    "clsPos": 52,
+    "gapPct": -0.62
+   },
+   {
+    "d": "2026-12-08",
+    "o": 70.03,
+    "h": 73.7,
+    "l": 70,
+    "c": 73.4,
+    "v": 5033300,
+    "clsPos": 92,
+    "gapPct": -0.89
+   },
+   {
+    "d": "2026-12-09",
+    "o": 73.63,
+    "h": 74.4,
+    "l": 72,
+    "c": 72.98,
+    "v": 4755100,
+    "clsPos": 41,
+    "gapPct": 0.31
+   },
+   {
+    "d": "2026-12-10",
+    "o": 71.94,
+    "h": 73.19,
+    "l": 69.47,
+    "c": 69.48,
+    "v": 4715300,
+    "clsPos": 0,
+    "gapPct": -1.43
+   },
+   {
+    "d": "2026-12-11",
+    "o": 68.03,
+    "h": 75.04,
+    "l": 68,
+    "c": 73.3,
+    "v": 5587419,
+    "clsPos": 75,
+    "gapPct": -2.09
+   }
+  ],
+  "png3m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/SE-3m.png",
+  "png6m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/SE-6m.png"
+ },
+ "market": {
+  "verdict": "yellow",
+  "ko": "🟡 10일선이 20일선을 막 넘음(1일째) — 보통 1주쯤 뒤가 더 좋았다. 지금은 지켜볼 때",
+  "finraKo": "🟢 빚내서 산 주식(마진부채)이 1년 전보다 +12.1% — 정상 범위",
+  "finraLevel": "normal"
+ },
+ "nDeep": null
+}

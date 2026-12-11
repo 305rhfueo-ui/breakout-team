@@ -1,0 +1,806 @@
+{
+ "ticker": "COHR",
+ "date": "2026-12-12",
+ "session": "2026-12-11",
+ "source": "list",
+ "plan": {
+  "ticker": "COHR",
+  "name": "코히어런트",
+  "sector": "Technology",
+  "industry": "Scientific & Technical Instruments",
+  "price": 255.8300018310547,
+  "grade": "B",
+  "state": "pre",
+  "pivot": 276.75,
+  "stop": 253.03,
+  "distToPivotPct": -7.56,
+  "distToPivotAdr": -0.82,
+  "riskPerSharePct": 8.57,
+  "adrPct": 9.27,
+  "extensionAdr": 0.29,
+  "breakDate": null,
+  "metrics": {
+   "baseBars": 10,
+   "baseWeeks": 2,
+   "depthPct": 25.1,
+   "priorMovePct": 72.7,
+   "higherLows": 1,
+   "contraction": 0.87,
+   "closeRange10Adr": 1.7,
+   "surf10": 0.29,
+   "surf20": 1.16,
+   "slope20": 2.38,
+   "baseLow": 207.24,
+   "lastSwingLow": 218.67
+  },
+  "reasons": [
+   "선행 상승 +73%",
+   "베이스 2주",
+   "✗ 깊이 25.1%",
+   "저점 상승 1회",
+   "진폭 0.87배 · 10일 종가폭 1.7 ADR",
+   "10일선 +0.3 ADR · 20일선 +1.2 ADR",
+   "20일선 기울기 +2.38%"
+  ],
+  "earnings": null
+ },
+ "site": {
+  "rs": {
+   "m1": {
+    "v": 0.17150432236452892,
+    "pct": 94.99549143372408
+   },
+   "m3": {
+    "v": -0.030084936401398657,
+    "pct": 27.727682596934173
+   },
+   "m6": {
+    "v": -0.22744983145497605,
+    "pct": 10.324616771866546
+   }
+  },
+  "ret1m": 10.23,
+  "ret3m": -13.57,
+  "ret6m": -32.89,
+  "marketCap": "47.11B",
+  "volx": 1.05,
+  "volSurgeWk": 1.17,
+  "high52": 58.14,
+  "newHigh52": false,
+  "adr": 9.27,
+  "div50": 6.72,
+  "div200": -13.76,
+  "targetStatus": true,
+  "saleCy": 57.03,
+  "saleNy": 39.1,
+  "epsCy": 84.9,
+  "epsNy": 51.85,
+  "cyTrend": 10.5,
+  "nyTrend": 13.18,
+  "est": {
+   "cyCur": 10.3728,
+   "cy30": 9.38706,
+   "nyCur": 15.75139,
+   "ny30": 13.91719
+  },
+  "fs": {
+   "sale": [
+    33.74,
+    20.55,
+    17.49
+   ],
+   "ni": [
+    "흑자전환",
+    "흑자전환",
+    104
+   ],
+   "opm": [
+    14.58,
+    10.63,
+    11.57
+   ],
+   "updated": "2026-09-08 07:21:38"
+  },
+  "qualifiedBy": [],
+  "top2Since": {
+   "m1": null,
+   "m3": null,
+   "m6": null
+  },
+  "top2Streak": {
+   "m1": 0,
+   "m3": 0,
+   "m6": 0
+  }
+ },
+ "eye": null,
+ "detail": {
+  "fetchedAt": "2026-12-12",
+  "nameKo": "코히어런트",
+  "nameEn": "COHERENT CORP",
+  "financials": {
+   "profitLabel": "영업이익",
+   "marginLabel": "영업이익률",
+   "unit": "USD",
+   "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000820318&type=10-Q",
+   "quarters": [
+    {
+     "periodEnd": "2026-09-30",
+     "derived": false,
+     "revenue": 2370324000,
+     "profit": null,
+     "netIncome": 384673000,
+     "margin": null,
+     "yoy": {
+      "revenue": 49.9,
+      "profit": null,
+      "netIncome": 69.9,
+      "priorEnd": "2025-09-30"
+     }
+    },
+    {
+     "periodEnd": "2026-06-30",
+     "derived": true,
+     "revenue": 2045533000,
+     "profit": null,
+     "netIncome": 222532000,
+     "margin": null,
+     "yoy": {
+      "revenue": 33.7,
+      "profit": null,
+      "netIncome": 293.5,
+      "priorEnd": "2025-06-30"
+     }
+    },
+    {
+     "periodEnd": "2026-03-31",
+     "derived": false,
+     "revenue": 1805641000,
+     "profit": null,
+     "netIncome": 191402000,
+     "margin": null,
+     "yoy": {
+      "revenue": 20.5,
+      "profit": null,
+      "netIncome": 1118.3,
+      "priorEnd": "2025-03-31"
+     }
+    },
+    {
+     "periodEnd": "2025-12-31",
+     "derived": false,
+     "revenue": 1685629000,
+     "profit": null,
+     "netIncome": 146717000,
+     "margin": null,
+     "yoy": {
+      "revenue": 17.5,
+      "profit": null,
+      "netIncome": 41.9,
+      "priorEnd": "2024-12-31"
+     }
+    }
+   ]
+  },
+  "news": {
+   "items": []
+  },
+  "filings": [
+   {
+    "form": "8-K",
+    "filingDate": "2026-12-07",
+    "itemsKo": [
+     "임원 변동"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/820318/000119312526489658/d196243d8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-11-20",
+    "itemsKo": [
+     "주주총회 표결"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/820318/000119312526470356/d349041d8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-11-19",
+    "itemsKo": [
+     "Reg FD 공시"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/820318/000119312526467737/d867801d8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-11-04",
+    "itemsKo": [
+     "실적 발표",
+     "Reg FD 공시",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/820318/000119312526447200/d176836d8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-08-31",
+    "itemsKo": [
+     "임원 변동",
+     "기타 중요사건"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/820318/000119312526375462/d110649d8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-08-12",
+    "itemsKo": [
+     "실적 발표",
+     "Reg FD 공시",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/820318/000119312526346860/d128030d8k.htm"
+   }
+  ],
+  "krReports": {
+   "total": 5,
+   "reports": [
+    {
+     "date": "2026-11-30",
+     "broker": "키움증권",
+     "analyst": "박기현",
+     "title": "[코히어런트 (NYS:COHR)] 멀티플을 결정하는 것은 수요가 아닌 금리와 현금",
+     "summary": "- 매출 +50%, EPS $2.09로 컨센 4% 상회. 대형 AI 고객사와 ~$20B/5년 LITA 체결- FCF −$868M, 순차입금 $2.25B로 확대. 고금리 국면의 현금 유출은 할인 요인- GPM 개선은 판가 효과에 기인. 리레이팅은 금리 고점·설비투자 정점 확인 이후",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmxcqqzmcgexgggcgxegeg.pdf",
+     "pages": "7"
+    },
+    {
+     "date": "2026-08-19",
+     "broker": "키움증권",
+     "analyst": "박기현",
+     "title": "[코히어런트 (NYS:COHR)] 공급이 곧 매출, 다음 목표는 분기 $3.0B",
+     "summary": "- 사상 최대 실적 달성, InP 증설과 함께 분기 매출 $3.0B 목표 가시화- NVIDIA 3중 동맹 구축 및 광 밸류체인 전 계층 커버리지로 구조적 수혜- 피어 대비 15.5% 저평가, 체질 개선 및 디레버리징 기반 리레이팅 전망",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlqezeqxcmzxizgcgxegeg.pdf",
+     "pages": "5"
+    },
+    {
+     "date": "2026-05-14",
+     "broker": "키움증권",
+     "analyst": "박기현",
+     "title": "[코히어런트 (NYS:COHR)] 1.6T 전환 가속과 공정 혁신이 이끄는 마진 레버리지",
+     "summary": "- AI 인프라 수요가 견인한 '어닝 서프라이즈'와 시장 예상을 뛰어넘는 1.6T 보급 속도- 6인치 InP 공정 전환 및 부품 내재화를 통한 원가 절감과 수익성 개선 레버리지- 엔비디아 파트너십 기반의 CPO 시장 선점과 LTA를 통한 중장기 실적 가시성 확보",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqqlqkeiezxeigggcgxegeg.pdf",
+     "pages": "4"
+    },
+    {
+     "date": "2026-03-23",
+     "broker": "메리츠증권",
+     "analyst": "양승수",
+     "title": "[코히어런트 (NYS:COHR)] 독보적인광모듈경쟁력, CPO로의확장본격화",
+     "summary": "- 데이터센터 전력 소비 증가와 구리 인터커넥트의 구조적 한계로 인해 Scale-Out 연결부터 연산은 전자가 전송은 빛이 담당하는 광학 인터커넥트 방식 확대 시작 + 동시에 데이터센터 내 효율성 극대화를 위해 Scale-Out용 광트랜시버는 400G -> 800G -> 1.6T 등 고사양 광학 제품으로의 업그레이드 사이클에 진입- 2027년 출시되는 Vera Rubin Ultra 아키텍처부터 Kyber 랙을 통해 Scale-up에서도구리와 Optics를 동시에 지원하는 하이브리드 구조 도입이 예상되며, 2028년 이후 서버랙 내부 인터커넥트가 Lane당 400G를 상회할 경우 구리 케이블은 물리적 한계에 직면하기 때문에 랙 내부로의 CPO 적용 확대가 본격화될 전망",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqqkggzkikxmemigcgxegeg.pdf",
+     "pages": "3"
+    },
+    {
+     "date": "2026-03-05",
+     "broker": "키움증권",
+     "analyst": "박기현",
+     "title": "[코히어런트 (NYS:COHR)] 차세대 AI 인프라 광학 기술의 대표주자",
+     "summary": "- 1.6T 시장 선점 및 CPO/열관리 솔루션 기반의 차세대 AI 인프라 기술 리더십 확보- 압도적 수주 가시성을 바탕으로 한 가파른 EPS 성장 및 밸류에이션 정당화- 비핵심 자산 매각 및 수직 계열화 강화를 통한 운영 효율화와 중장기 마진 개선",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqqgxxzegxggklmgcgxegeg.pdf",
+     "pages": "4"
+    }
+   ]
+  }
+ },
+ "detailNote": null,
+ "reportPdfs": [
+  {
+   "file": "COHR-report1.pdf",
+   "broker": "키움증권",
+   "analyst": "박기현",
+   "date": "2026-11-30",
+   "title": "[코히어런트 (NYS:COHR)] 멀티플을 결정하는 것은 수요가 아닌 금리와 현금",
+   "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmxcqqzmcgexgggcgxegeg.pdf",
+   "pages": "7"
+  },
+  {
+   "file": "COHR-report2.pdf",
+   "broker": "키움증권",
+   "analyst": "박기현",
+   "date": "2026-08-19",
+   "title": "[코히어런트 (NYS:COHR)] 공급이 곧 매출, 다음 목표는 분기 $3.0B",
+   "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlqezeqxcmzxizgcgxegeg.pdf",
+   "pages": "5"
+  }
+ ],
+ "cnbc": [
+  {
+   "title": "Stocks making the biggest moves midday: Micron, Tesla, Tripadvisor, AppLovin",
+   "url": "https://www.cnbc.com/2026/11/05/stocks-making-the-biggest-moves-midday-mu-tsla-trip-app-nvda.html",
+   "date": "2026-11-05",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Stocks post back-to-back losses as oil surges, 10-year yield hits 19-year high",
+   "url": "https://www.cnbc.com/2026/09/14/stock-market-today-live-updates.html",
+   "date": "2026-09-14",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "AI infrastructure stocks rally on deal announcements from Qualcomm, Corning",
+   "url": "https://www.cnbc.com/2026/09/08/ai-infrastructure-stocks-rally-on-deal-from-qualcomm-and-corning.html",
+   "date": "2026-09-08",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Stocks making the biggest moves midday: Amgen, Qualcomm, Expedia, CoreWeave",
+   "url": "https://www.cnbc.com/2026/09/08/stocks-making-the-biggest-moves-midday-amgn-qcom-expe-crwv.html",
+   "date": "2026-09-08",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Hidden China risks are emerging in America’s multibillion-dollar AI data center boom",
+   "url": "https://www.cnbc.com/2026/09/03/us-ai-data-centers-china-supply-chain.html",
+   "date": "2026-09-03",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Stocks making the biggest moves midday: Palo Alto Networks, Fervo, Apple & more",
+   "url": "https://www.cnbc.com/2026/09/01/stocks-making-the-biggest-moves-midday-panw-frvo-cvx-aapl.html",
+   "date": "2026-09-01",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Jim Cramer's top 10 things to watch in the stock market Tuesday",
+   "url": "https://www.cnbc.com/investingclub/2026/09/01/jim-cramers-top-10-things-to-watch-in-the-stock-market-tuesday.html",
+   "date": "2026-09-01",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Stocks making the biggest moves midday: Meta, Amylyx, Coherent & more",
+   "url": "https://www.cnbc.com/2026/08/18/stocks-making-the-biggest-moves-midday-meta-amlx-bidu-klar.html",
+   "date": "2026-08-18",
+   "publisher": "CNBC",
+   "kind": "article"
+  }
+ ],
+ "kis": {
+  "ticker": "COHR",
+  "fetchedAt": "2026-12-12",
+  "source": "한국투자증권 Open API",
+  "per": 52.99,
+  "pbr": 4.45,
+  "eps": 4.83,
+  "bps": 57.53,
+  "shares": 196959000,
+  "marketCapM": 50402,
+  "high52": 440,
+  "high52Date": "2026-06-03",
+  "low52": 160.231,
+  "low52Date": "2026-11-05",
+  "last": 255.9,
+  "prevClose": 239.19,
+  "nameKo": "코히어런트",
+  "nameEn": "COHERENT CORP",
+  "listedOn": "2023-02-23",
+  "exchange": "뉴욕거래소",
+  "listedShares": 196959000
+ },
+ "estimates": {
+  "ticker": "COHR",
+  "url": "https://finance.yahoo.com/quote/COHR/analysis/",
+  "fetchedAt": "2026-12-12",
+  "source": "Yahoo Finance",
+  "periods": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "eps": 2.4,
+    "epsLow": 2.31,
+    "epsHigh": 2.52,
+    "epsYearAgo": 1.29,
+    "epsAnalysts": 21,
+    "epsGrowth": 86.3,
+    "epsCur": "USD",
+    "rev": 2654037670,
+    "revAnalysts": 17,
+    "revYearAgo": 1685600000,
+    "revGrowth": 57.5,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "eps": 2.76,
+    "epsLow": 2.39,
+    "epsHigh": 2.97,
+    "epsYearAgo": 1.41,
+    "epsAnalysts": 21,
+    "epsGrowth": 95.4,
+    "epsCur": "USD",
+    "rev": 2941366640,
+    "revAnalysts": 17,
+    "revYearAgo": 1805600000,
+    "revGrowth": 62.9,
+    "revCur": "USD"
+   },
+   {
+    "period": "0y",
+    "endDate": "2027-06-30",
+    "eps": 10.37,
+    "epsLow": 9.55,
+    "epsHigh": 11.12,
+    "epsYearAgo": 5.61,
+    "epsAnalysts": 25,
+    "epsGrowth": 84.9,
+    "epsCur": "USD",
+    "rev": 11177836910,
+    "revAnalysts": 23,
+    "revYearAgo": 7118200000,
+    "revGrowth": 57,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1y",
+    "endDate": "2028-06-30",
+    "eps": 15.75,
+    "epsLow": 12.47,
+    "epsHigh": 18.04,
+    "epsYearAgo": 10.37,
+    "epsAnalysts": 24,
+    "epsGrowth": 51.9,
+    "epsCur": "USD",
+    "rev": 15548830320,
+    "revAnalysts": 22,
+    "revYearAgo": 11177836910,
+    "revGrowth": 39.1,
+    "revCur": "USD"
+   }
+  ],
+  "changes": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "cur": "USD",
+    "now": 2.4,
+    "d7": 9.1,
+    "d30": 9.4,
+    "d90": 22.5,
+    "ago90": 1.96,
+    "up7": 12,
+    "up30": 12,
+    "down7": 0,
+    "down30": 0
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "cur": "USD",
+    "now": 2.76,
+    "d7": 11.2,
+    "d30": 11.5,
+    "d90": 29.2,
+    "ago90": 2.13,
+    "up7": 12,
+    "up30": 12,
+    "down7": 0,
+    "down30": 0
+   },
+   {
+    "period": "0y",
+    "endDate": "2027-06-30",
+    "cur": "USD",
+    "now": 10.37,
+    "d7": 0,
+    "d30": 10.5,
+    "d90": 10.3,
+    "ago90": 9.41,
+    "up7": 24,
+    "up30": 22,
+    "down7": 0,
+    "down30": 0
+   },
+   {
+    "period": "+1y",
+    "endDate": "2028-06-30",
+    "cur": "USD",
+    "now": 15.75,
+    "d7": -0.2,
+    "d30": 13.2,
+    "d90": 12.9,
+    "ago90": 13.95,
+    "up7": 20,
+    "up30": 18,
+    "down7": 0,
+    "down30": 0
+   }
+  ],
+  "surprises": [
+   {
+    "quarter": "2026-09-30",
+    "actual": 2.09,
+    "estimate": 1.97,
+    "surprisePct": 6,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-06-30",
+    "actual": 1.74,
+    "estimate": 1.62,
+    "surprisePct": 7.6,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-03-31",
+    "actual": 1.41,
+    "estimate": 1.39,
+    "surprisePct": 1.1,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2025-12-31",
+    "actual": 1.29,
+    "estimate": 1.21,
+    "surprisePct": 6.8,
+    "cur": "USD"
+   }
+  ],
+  "beats": 4,
+  "ratings": {
+   "upgrades": 0,
+   "downgrades": 0,
+   "initiations": 2,
+   "ptRaised": 1,
+   "ptLowered": 8,
+   "total": 13,
+   "recent": [
+    {
+     "date": "2026-11-06",
+     "firm": "Citigroup",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Raises",
+     "pt": 440,
+     "ptPrior": 420
+    },
+    {
+     "date": "2026-11-05",
+     "firm": "Rosenblatt",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Lowers",
+     "pt": 400,
+     "ptPrior": 500
+    },
+    {
+     "date": "2026-11-05",
+     "firm": "Needham",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Lowers",
+     "pt": 340,
+     "ptPrior": 380
+    },
+    {
+     "date": "2026-10-30",
+     "firm": "Morgan Stanley",
+     "action": "main",
+     "from": "Equal-Weight",
+     "to": "Equal-Weight",
+     "ptAction": "Lowers",
+     "pt": 325,
+     "ptPrior": 375
+    },
+    {
+     "date": "2026-10-30",
+     "firm": "B. Riley Securities",
+     "action": "main",
+     "from": "Neutral",
+     "to": "Neutral",
+     "ptAction": "Lowers",
+     "pt": 262,
+     "ptPrior": 297
+    },
+    {
+     "date": "2026-10-27",
+     "firm": "Needham",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Lowers",
+     "pt": 380,
+     "ptPrior": 420
+    },
+    {
+     "date": "2026-10-26",
+     "firm": "StoneX",
+     "action": "init",
+     "from": null,
+     "to": "Buy",
+     "ptAction": "Announces",
+     "pt": 425,
+     "ptPrior": null
+    },
+    {
+     "date": "2026-10-21",
+     "firm": "Susquehanna",
+     "action": "main",
+     "from": "Positive",
+     "to": "Positive",
+     "ptAction": "Lowers",
+     "pt": 350,
+     "ptPrior": 425
+    },
+    {
+     "date": "2026-10-19",
+     "firm": "TD Cowen",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Lowers",
+     "pt": 275,
+     "ptPrior": 395
+    },
+    {
+     "date": "2026-10-15",
+     "firm": "B. Riley Securities",
+     "action": "main",
+     "from": "Neutral",
+     "to": "Neutral",
+     "ptAction": "Lowers",
+     "pt": 297,
+     "ptPrior": 345
+    }
+   ]
+  },
+  "nextEarnings": {
+   "date": "2027-02-03",
+   "upcoming": true,
+   "estimated": true
+  }
+ },
+ "chart": {
+  "lastBar": "2026-12-11",
+  "numbers": {
+   "price": 255.83,
+   "ma20": 228.41,
+   "ma50": 239.72,
+   "ma150": 300.01,
+   "distMA50": 6.72,
+   "periodHigh": 440,
+   "pullbackFromHigh": -41.86,
+   "volRatio20": 0.93,
+   "dryUpRatio": 0.75
+  },
+  "last10": [
+   {
+    "d": "2026-11-30",
+    "o": 232,
+    "h": 247.36,
+    "l": 230.42,
+    "c": 242.64,
+    "v": 12961900,
+    "clsPos": 72,
+    "gapPct": 3.67
+   },
+   {
+    "d": "2026-12-01",
+    "o": 249.84,
+    "h": 271.11,
+    "l": 245.92,
+    "c": 265.86,
+    "v": 10020400,
+    "clsPos": 79,
+    "gapPct": 2.97
+   },
+   {
+    "d": "2026-12-02",
+    "o": 256,
+    "h": 269.81,
+    "l": 255.01,
+    "c": 260.64,
+    "v": 6819300,
+    "clsPos": 38,
+    "gapPct": -3.71
+   },
+   {
+    "d": "2026-12-03",
+    "o": 264.4,
+    "h": 276.75,
+    "l": 260.23,
+    "c": 270.04,
+    "v": 6095200,
+    "clsPos": 59,
+    "gapPct": 1.44
+   },
+   {
+    "d": "2026-12-04",
+    "o": 245.75,
+    "h": 254.4,
+    "l": 238.7,
+    "c": 244.3,
+    "v": 9747900,
+    "clsPos": 36,
+    "gapPct": -8.99
+   },
+   {
+    "d": "2026-12-07",
+    "o": 226.95,
+    "h": 241.38,
+    "l": 218.67,
+    "c": 238.95,
+    "v": 7497200,
+    "clsPos": 89,
+    "gapPct": -7.1
+   },
+   {
+    "d": "2026-12-08",
+    "o": 241.3,
+    "h": 241.65,
+    "l": 229.11,
+    "c": 230.5,
+    "v": 5174300,
+    "clsPos": 11,
+    "gapPct": 0.98
+   },
+   {
+    "d": "2026-12-09",
+    "o": 225.9,
+    "h": 244.07,
+    "l": 225.32,
+    "c": 240.76,
+    "v": 5673400,
+    "clsPos": 82,
+    "gapPct": -2
+   },
+   {
+    "d": "2026-12-10",
+    "o": 239.85,
+    "h": 253.57,
+    "l": 236.67,
+    "c": 239.19,
+    "v": 6482600,
+    "clsPos": 15,
+    "gapPct": -0.38
+   },
+   {
+    "d": "2026-12-11",
+    "o": 236.86,
+    "h": 259.41,
+    "l": 235.45,
+    "c": 255.83,
+    "v": 8100438,
+    "clsPos": 85,
+    "gapPct": -0.97
+   }
+  ],
+  "png3m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/COHR-3m.png",
+  "png6m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/COHR-6m.png"
+ },
+ "market": {
+  "verdict": "yellow",
+  "ko": "🟡 10일선이 20일선을 막 넘음(1일째) — 보통 1주쯤 뒤가 더 좋았다. 지금은 지켜볼 때",
+  "finraKo": "🟢 빚내서 산 주식(마진부채)이 1년 전보다 +12.1% — 정상 범위",
+  "finraLevel": "normal"
+ },
+ "nDeep": {
+  "nVerdict": "충족",
+  "headline": "AI 데이터센터 광 전환이 끌고, PhotonLink·DCI 신사업이 뒤를 받치는 가속 국면",
+  "researchedOn": "2026-11-07"
+ }
+}

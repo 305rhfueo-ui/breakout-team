@@ -1,0 +1,364 @@
+{
+ "ticker": "AVGO",
+ "sector": "Technology",
+ "industry": "Semiconductors",
+ "nameKo": "브로드컴",
+ "site": {
+  "targetStatus": false,
+  "saleCy": 67.93,
+  "saleNy": 55.78,
+  "epsCy": 68.05,
+  "epsNy": 55.68,
+  "est": {
+   "cyCur": 19.69583,
+   "cy30": 19.39767,
+   "nyCur": 30.66149,
+   "ny30": 30.36103
+  },
+  "newHigh52": false,
+  "bbCenterBrk5d": true,
+  "fs": {
+   "sale": [
+    85.5,
+    47.87,
+    29.47
+   ],
+   "ni": [
+    216.14,
+    87.51,
+    33.55
+   ],
+   "opm": [
+    53.92,
+    48.62,
+    44.34
+   ],
+   "updated": "2026-09-08 05:47:24"
+  },
+  "qualifiedBy": [],
+  "top2Since": {
+   "m1": null,
+   "m3": null,
+   "m6": null
+  },
+  "top2Streak": {
+   "m1": 0,
+   "m3": 0,
+   "m6": 0
+  }
+ },
+ "detail": {
+  "fetchedAt": "2026-12-12",
+  "nameKo": "브로드컴",
+  "nameEn": "BROADCOM INC",
+  "financials": {
+   "profitLabel": "영업이익",
+   "marginLabel": "영업이익률",
+   "unit": "USD",
+   "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001730168&type=10-Q",
+   "quarters": [
+    {
+     "periodEnd": "2026-08-02",
+     "derived": false,
+     "revenue": 29591000000,
+     "profit": 15955000000,
+     "netIncome": 13088000000,
+     "margin": 53.9,
+     "yoy": {
+      "revenue": 85.5,
+      "profit": 171,
+      "netIncome": 216.1,
+      "priorEnd": "2025-08-03"
+     }
+    },
+    {
+     "periodEnd": "2026-05-03",
+     "derived": false,
+     "revenue": 22187000000,
+     "profit": 10788000000,
+     "netIncome": 9310000000,
+     "margin": 48.6,
+     "yoy": {
+      "revenue": 47.9,
+      "profit": 85.1,
+      "netIncome": 87.5,
+      "priorEnd": "2025-05-04"
+     }
+    },
+    {
+     "periodEnd": "2026-02-01",
+     "derived": false,
+     "revenue": 19311000000,
+     "profit": 8563000000,
+     "netIncome": 7349000000,
+     "margin": 44.3,
+     "yoy": {
+      "revenue": 29.5,
+      "profit": 36.8,
+      "netIncome": 33.5,
+      "priorEnd": "2025-02-02"
+     }
+    },
+    {
+     "periodEnd": "2025-11-02",
+     "derived": true,
+     "revenue": 18015000000,
+     "profit": 7508000000,
+     "netIncome": 8518000000,
+     "margin": 41.7,
+     "yoy": {
+      "revenue": 28.2,
+      "profit": 62.3,
+      "netIncome": 97,
+      "priorEnd": "2024-11-03"
+     }
+    }
+   ]
+  },
+  "news": {
+   "items": [
+    {
+     "title": "Why Broadcom Stock Is Jumping Again",
+     "url": "https://www.nasdaq.com/articles/why-broadcom-stock-jumping-again",
+     "date": "2026-12-11",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "Broadcom Pays Its Next Dividend on Dec. 31. Here's How Much $20,000 Earns Each Year After the Latest 11% Raise",
+     "url": "https://www.nasdaq.com/articles/broadcom-pays-its-next-dividend-dec-31-heres-how-much-20000-earns-each-year-after-latest",
+     "date": "2026-12-11",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "Applied Materials vs. Broadcom: Which Tech Hardware Stock Is a Better Buy for 2027?",
+     "url": "https://www.nasdaq.com/articles/applied-materials-vs-broadcom-which-tech-hardware-stock-better-buy-2027",
+     "date": "2026-12-11",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "Remaining Bullish on AI Stocks: NVDA, VRT, AVGO",
+     "url": "https://www.nasdaq.com/articles/remaining-bullish-ai-stocks-nvda-vrt-avgo",
+     "date": "2026-12-11",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Why Broadcom’s Latest Earnings Beat Could Restore Confidence in the AI Trade",
+     "url": "https://www.nasdaq.com/articles/why-broadcoms-latest-earnings-beat-could-restore-confidence-ai-trade",
+     "date": "2026-12-11",
+     "publisher": "MarketBeat"
+    },
+    {
+     "title": "Zacks Investment Ideas feature highlights: Broadcom",
+     "url": "https://www.nasdaq.com/articles/zacks-investment-ideas-feature-highlights-broadcom",
+     "date": "2026-12-11",
+     "publisher": "Zacks"
+    }
+   ]
+  },
+  "filings": [
+   {
+    "form": "8-K",
+    "filingDate": "2026-12-09",
+    "itemsKo": [
+     "실적 발표",
+     "기타 중요사건",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-20261209.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-10-27",
+    "itemsKo": [
+     "2.03"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1730168/000119312526434271/d148323d8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-09-02",
+    "itemsKo": [
+     "실적 발표",
+     "기타 중요사건",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000076/avgo-20260902.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-07-06",
+    "itemsKo": [
+     "기타 중요사건"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1730168/000119312526295589/d84378d8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-06-18",
+    "itemsKo": [
+     "기타 중요사건",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1730168/000119312526275077/d149683d8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-06-11",
+    "itemsKo": [
+     "기타 중요사건",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1730168/000119312526266777/d152717d8k.htm"
+   }
+  ],
+  "krReports": {
+   "total": 22,
+   "reports": [
+    {
+     "date": "2026-12-10",
+     "broker": "신한투자증권",
+     "analyst": "김형태, 송혜수",
+     "title": "[브로드컴 (NAS:AVGO)] 보수적 가정에도 높은 성장성",
+     "summary": "- XPU 영업 레버리지 효과 확인되기 시작- FY4Q26 Review: 양호한 실적. 수익성 방어 위한 고객 다변화 초점- 데이터센터 증설 지연 우려 완화, 우호적인 주주환원정책 기조 유지",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmxllxqxkgiigzgcgxegeg.pdf",
+     "pages": "4"
+    },
+    {
+     "date": "2026-12-10",
+     "broker": "유진투자증권",
+     "analyst": "박재환",
+     "title": "[브로드컴 (NAS:AVGO)] 비관을 감안한 낙관",
+     "summary": "- F4Q26 매출은 354억달러(+97%yoy)로 컨센서스를 상회. XPU 믹스 확대 로 GPM은 72.6%에 그치며 컨센서스를 하회했으나, 영업 레버리지 효과로 OPM은 66.4%를 기록하며 컨센서스 상회. ASIC XPU와 네트워크 ASIC 수 요 호조로 AI 매출은 223억달러(+246%yoy)를 기록하며 성장세 가속.- F1Q27 매출 가이던스는 387억달러(+100% yoy) 제시. GPM 가이던스는 71%로 전분기 대비 추가 하락하며 컨센서스를 하회했으나, 비용 통제를 통 해 OPM을 66% 수준으로 방어한 점은 긍정적. F27 연간 AI 매출 가이던스 는 기존 1,150억달러에서 1,250억달러(+115%yoy)로 상향했으며, F28 AI 매출 2,300억달러(+84%yoy) 전망도 유지.- 중간선거 이후 부각된 데이터센터 구축 지연 우려도 반박. 2027년은 LPS(토지·전력·건물) 사이트가 대부분 확정되어 용량 변동이 제한적이며, 2028년은 계획된 사이트의 60%만 실제 배치된다는 보수적 가정을 가이던 스에 반영. 이는 F28 가이던스의 신뢰도를 높이는 요인.",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmxlqxlxlzikgggcgxegeg.pdf",
+     "pages": "6"
+    },
+    {
+     "date": "2026-12-01",
+     "broker": "대신증권",
+     "analyst": "조재운",
+     "title": "[브로드컴 (NAS:AVGO)] [4Q26 Preview] 매출 규모보다 매출총이익률 73% 유지 여부가 관건, 투자의견 매수 유지",
+     "summary": "- 12월 10일 FY26 4분기 실적 발표, 매출보다 매출총이익률 73% 가이던스 유지 여부가 관건- 4분기 AI 반도체 217억 달러(+236%) 가이던스, FY26 AI 매출 580억 달러 부합 가능- 630억 달러 외부 금융·430억 달러 보증 부담 속 가이던스 부합 시 주가 반응 제한 전망",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmxeekzelkmqlegcgxegeg.pdf",
+     "pages": "5"
+    },
+    {
+     "date": "2026-11-23",
+     "broker": "한화증권",
+     "analyst": "신승윤",
+     "title": "[브로드컴 (NAS:AVGO)] ASIC칩과 네트워크가 만드는 미래",
+     "summary": "- 매출액 296억 달러(YoY +85.5%, 컨센서스 295억 달러), 조정 EPS 3.32달러(YoY +96.4%, 컨센서스 3.23달러)- 사업부별 매출액: 반도체 솔루션 매출 208.4억 달러(YoY +127.4%) 중 AI 반도체 167억 달러(YoY +221.2%),  인프라 소프트웨어 87.5억 달러(YoY +29.0%)- FY 4Q26 가이던스: 매출 348억 달러 중 AI 반도체 매출 217억 달러. 조정 영업이익률 66%",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmzimgkzkxlgkkgcgxegeg.pdf",
+     "pages": "1"
+    },
+    {
+     "date": "2026-10-27",
+     "broker": "대신증권",
+     "analyst": "조재운",
+     "title": "[브로드컴 (NAS:AVGO)] [Issue & News] 앤트로픽용 XPU를 구매할 SPV가 630억 달러 조달 - 목적 미공시였던 대형 차입의 용도 확인",
+     "summary": "- BofA·블랙스톤·씨티·모건스탠리, 앤트로픽용 XPU 구매에 630억달러 파이낸싱 발표- 신설 SPV가 브로드컴 XPU·네트워킹 구매, 선순위·후순위로 분리 조달- 목적 미공시였던 600~700억 차입 보도, 앤트로픽向 용도로 확인",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmiczmeczzkiimgcgxegeg.pdf",
+     "pages": "4"
+    },
+    {
+     "date": "2026-10-08",
+     "broker": "대신증권",
+     "analyst": "조재운",
+     "title": "[브로드컴 (NAS:AVGO)] [Issue & News] OpenAI 맞춤 AI 칩 자금조달 500억 달러 추진 - 벤더파이낸싱 구조의 본격화",
+     "summary": "- 브로드컴, OpenAI 칩 구매자금 500억달러 조달 추진- 아폴로·블랙스톤 대출 참여, 오라클도 별도 자금조달 논의- 벤더파이낸싱 구조로 FY27 AI 가이던스 현실성 가늠 지표",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmekezkkqxllgzgcgxegeg.pdf",
+     "pages": "5"
+    },
+    {
+     "date": "2026-09-16",
+     "broker": "키움증권",
+     "analyst": "박유악",
+     "title": "[브로드컴 (NAS:AVGO)] AI 반도체, 고성장 가이던스 제시",
+     "summary": "- 3Q26FY 실적 기대치 소폭 상회, 4Q26FY 가이던스는 시장 컨센서스 소폭 하회- AI 반도체 매출액 가이던스(2026 $58B, 2027FY $115B, 2028 $230B) 제시- AI 산업을 둘러싼 매크로 환경의 불확실성 해소 필요하다고 판단",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlmzggqgczzigggcgxegeg.pdf",
+     "pages": "6"
+    },
+    {
+     "date": "2026-09-04",
+     "broker": "신한투자증권",
+     "analyst": "김형태, 송혜수",
+     "title": "[브로드컴 (NAS:AVGO)] AI 매출 성장 가속화",
+     "summary": "- 탑라인 성장 가속화. 반도체 매출 내 AI 비중 80%- FY3Q26 Review: 향후 2년 연속 AI 매출 2배 성장 가이던스 제시- 하이퍼스케일 고객사 6곳 확보, 100억달러 추가 자사주 매입 발표",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqllkqkzgekilemgcgxegeg.pdf",
+     "pages": "4"
+    }
+   ]
+  }
+ },
+ "cnbc": [
+  {
+   "title": "Jim Cramer's top 10 things to watch in the stock market Thursday",
+   "url": "https://www.cnbc.com/investingclub/2026/12/10/jim-cramers-top-10-things-to-watch-in-the-stock-market-thursday.html",
+   "date": "2026-12-10",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Stocks making the biggest moves Thursday: Caterpillar, Ciena, Strategy, Broadcom & more",
+   "url": "https://www.cnbc.com/2026/12/10/stocks-moving-the-most-today-live-updates.html",
+   "date": "2026-12-10",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Tech trade volatility: Nvidia falls, bitcoin bounces",
+   "url": "https://www.cnbc.com/2026/12/10/briefing-room-fed-rate-hike-cpi-nvidia.html",
+   "date": "2026-12-10",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Nvidia's bull case is 'kind of muted at the moment,' says Ray Wang",
+   "url": "https://www.cnbc.com/video/2026/12/11/nvidias-bull-case-is-kind-of-muted-at-the-moment-says-ray-wang.html",
+   "date": "2026-12-11",
+   "publisher": "CNBC",
+   "kind": "video"
+  },
+  {
+   "title": "December Monthly Meeting: Jim Cramer looks at how to fight your way out of problematic stocks",
+   "url": "https://www.cnbc.com/investingclub/video/2026/12/10/december-monthly-meeting-jim-cramer-looks-at-how-to-fight-your-way-out-of-problematic-stocks.html",
+   "date": "2026-12-10",
+   "publisher": "CNBC",
+   "kind": "video"
+  },
+  {
+   "title": "Trade Tracker: Stephanie Link buys more Broadcom",
+   "url": "https://www.cnbc.com/video/2026/12/10/trade-tracker-stephanie-link-buys-more-broadcom.html",
+   "date": "2026-12-10",
+   "publisher": "CNBC",
+   "kind": "video"
+  }
+ ],
+ "kis": {
+  "ticker": "AVGO",
+  "fetchedAt": "2026-12-12",
+  "source": "한국투자증권 Open API",
+  "per": 44.72,
+  "pbr": 16.78,
+  "eps": 7.83,
+  "bps": 20.88,
+  "shares": 4773630000,
+  "marketCapM": 1672367,
+  "high52": 493.3194,
+  "high52Date": "2026-06-03",
+  "low52": 278,
+  "low52Date": "2026-11-25",
+  "last": 350.3344,
+  "prevClose": 322.66,
+  "nameKo": "브로드컴",
+  "nameEn": "BROADCOM INC",
+  "listedOn": null,
+  "exchange": "나스닥",
+  "listedShares": 4773630000
+ }
+}

@@ -1,0 +1,196 @@
+{
+ "ticker": "WCN",
+ "news": [
+  {
+   "title": "WCN Stock Rises 15.6% in 6 Months: Here's What You Should Know",
+   "url": "https://www.nasdaq.com/articles/wcn-stock-rises-156-6-months-heres-what-you-should-know",
+   "date": "2026-12-04",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Can WCN's Cash Flow Strength Fuel Greater Shareholder Returns?",
+   "url": "https://www.nasdaq.com/articles/can-wcns-cash-flow-strength-fuel-greater-shareholder-returns",
+   "date": "2026-11-24",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Why Is Waste Connections (WCN) Down 2.4% Since Last Earnings Report?",
+   "url": "https://www.nasdaq.com/articles/why-waste-connections-wcn-down-24-last-earnings-report",
+   "date": "2026-11-20",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Here's Why Investors Must Hold WCN Stock in Their Portfolios Now",
+   "url": "https://www.nasdaq.com/articles/heres-why-investors-must-hold-wcn-stock-their-portfolios-now-1",
+   "date": "2026-11-11",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Rothschild & Co Redburn Initiates Waste Connections at Buy",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/rothschild-co-redburn-initiates-waste-102000863.html",
+   "date": "2026-12-07",
+   "publisher": "MT Newswires",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Looking for Stability in 2027? The Best S&P 500 Dividend Growth Stock to Put Your Mind at Ease",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/looking-stability-2027-best-p-205822514.html",
+   "date": "2026-12-03",
+   "publisher": "Motley Fool",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Waste Connections acquires South Dakota MRF operator",
+   "url": "https://finance.yahoo.com/small-business/articles/waste-connections-acquires-south-dakota-163200868.html",
+   "date": "2026-12-02",
+   "publisher": "Waste Dive",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Trash Day Never Gets Cancelled: $90,000 Across These 3 Waste Haulers Pays More Than $1,000 a Year",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/trash-day-never-gets-cancelled-145423587.html",
+   "date": "2026-12-02",
+   "publisher": "24/7 Wall St.",
+   "via": "Yahoo"
+  }
+ ],
+ "filings": [
+  {
+   "form": "8-K",
+   "filingDate": "2026-10-21",
+   "reportDate": "2026-10-21",
+   "items": [
+    "2.02",
+    "7.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "Reg FD 공시",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1318220/000110465926117838/wcn-20261021x8k.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-08-07",
+   "reportDate": "2026-08-07",
+   "items": [
+    "8.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "기타 중요사건",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1318220/000110465926092680/tm2622609d1_8k.htm",
+   "description": "FORM 8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-08-04",
+   "reportDate": "2026-08-04",
+   "items": [
+    "1.01",
+    "2.03",
+    "9.01"
+   ],
+   "itemsKo": [
+    "중요 계약 체결",
+    "2.03",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1318220/000110465926090339/tm2622128d1_8k.htm",
+   "description": "FORM 8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-07-28",
+   "reportDate": "2026-07-27",
+   "items": [
+    "1.01",
+    "7.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "중요 계약 체결",
+    "Reg FD 공시",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1318220/000110465926087330/tm2621340d6_8k.htm",
+   "description": "FORM 8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-07-22",
+   "reportDate": "2026-07-22",
+   "items": [
+    "2.02",
+    "7.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "Reg FD 공시",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1318220/000110465926085802/wcn-20260722x8k.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-05-15",
+   "reportDate": "2026-05-15",
+   "items": [
+    "5.07",
+    "8.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "주주총회 표결",
+    "기타 중요사건",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1318220/000110465926062507/tm2614785d1_8k.htm",
+   "description": "FORM 8-K"
+  }
+ ],
+ "financials": null,
+ "krReports": null,
+ "site": {
+  "targetStatus": false,
+  "saleCy": 6.65,
+  "saleNy": 5.99,
+  "epsCy": 10.66,
+  "epsNy": 8.3,
+  "cyTrend": 0.03,
+  "nyTrend": 0.05,
+  "newHigh52": false,
+  "bbCenterBrk5d": false,
+  "fs": {
+   "sale": [
+    6.42,
+    6.39,
+    5
+   ],
+   "ni": [
+    2.11,
+    -9.18,
+    "흑자전환"
+   ],
+   "opm": [
+    17.08,
+    15.36,
+    17.73
+   ],
+   "updated": "2026-09-09 06:31:01"
+  }
+ }
+}

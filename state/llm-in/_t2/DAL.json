@@ -1,0 +1,367 @@
+{
+ "ticker": "DAL",
+ "sector": "Industrials",
+ "industry": "Airlines",
+ "nameKo": "델타 에어라인스",
+ "site": {
+  "targetStatus": false,
+  "saleCy": 18.75,
+  "saleNy": 2.91,
+  "epsCy": -7.91,
+  "epsNy": 36.66,
+  "est": {
+   "cyCur": 5.35985,
+   "cy30": 5.38545,
+   "nyCur": 7.32467,
+   "ny30": 7.23911
+  },
+  "newHigh52": false,
+  "bbCenterBrk5d": true,
+  "fs": {
+   "sale": [
+    18.67,
+    12.92,
+    2.85
+   ],
+   "ni": [
+    -24.69,
+    -220.42,
+    44.48
+   ],
+   "opm": [
+    9.43,
+    3.16,
+    9.17
+   ],
+   "updated": "2026-09-08 09:51:56"
+  },
+  "qualifiedBy": [],
+  "top2Since": {
+   "m1": null,
+   "m3": null,
+   "m6": null
+  },
+  "top2Streak": {
+   "m1": 0,
+   "m3": 0,
+   "m6": 0
+  }
+ },
+ "detail": {
+  "fetchedAt": "2026-12-12",
+  "nameKo": "델타 에어라인스",
+  "nameEn": "DELTA AIR LINES INC",
+  "financials": {
+   "profitLabel": "영업이익",
+   "marginLabel": "영업이익률",
+   "unit": "USD",
+   "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000027904&type=10-Q",
+   "quarters": [
+    {
+     "periodEnd": "2026-09-30",
+     "derived": false,
+     "revenue": 20186000000,
+     "profit": 1454000000,
+     "netIncome": 756000000,
+     "margin": 7.2,
+     "yoy": {
+      "revenue": 21.1,
+      "profit": -13.7,
+      "netIncome": -46.6,
+      "priorEnd": "2025-09-30"
+     }
+    },
+    {
+     "periodEnd": "2026-06-30",
+     "derived": false,
+     "revenue": 19757000000,
+     "profit": 1864000000,
+     "netIncome": 1604000000,
+     "margin": 9.4,
+     "yoy": {
+      "revenue": 18.7,
+      "profit": -11.3,
+      "netIncome": -24.7,
+      "priorEnd": "2025-06-30"
+     }
+    },
+    {
+     "periodEnd": "2026-03-31",
+     "derived": false,
+     "revenue": 15854000000,
+     "profit": 501000000,
+     "netIncome": -289000000,
+     "margin": 3.2,
+     "yoy": {
+      "revenue": 12.9,
+      "profit": -12,
+      "netIncome": -220.4,
+      "priorEnd": "2025-03-31"
+     }
+    },
+    {
+     "periodEnd": "2025-12-31",
+     "derived": true,
+     "revenue": 16003000000,
+     "profit": 1467000000,
+     "netIncome": 1219000000,
+     "margin": 9.2,
+     "yoy": {
+      "revenue": 2.9,
+      "profit": -14.6,
+      "netIncome": 44.6,
+      "priorEnd": "2024-12-31"
+     }
+    }
+   ]
+  },
+  "news": {
+   "items": [
+    {
+     "title": "Delta Air Lines (DAL) Stock Moves -2.45%: What You Should Know",
+     "url": "https://www.nasdaq.com/articles/delta-air-lines-dal-stock-moves-245-what-you-should-know",
+     "date": "2026-12-10",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Brokers Suggest Investing in Delta (DAL): Read This Before Placing a Bet",
+     "url": "https://www.nasdaq.com/articles/brokers-suggest-investing-delta-dal-read-placing-bet",
+     "date": "2026-12-10",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Delta Expands Pacific Network With New Seattle-Singapore Route in 2027",
+     "url": "https://www.nasdaq.com/articles/delta-expands-pacific-network-new-seattle-singapore-route-2027",
+     "date": "2026-12-08",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Warren Buffett Sold All of Berkshire's Airline Stocks in 2020. Berkshire Now Owns About $5.4 Billion of Delta Air Lines.",
+     "url": "https://www.nasdaq.com/articles/warren-buffett-sold-all-berkshires-airline-stocks-2020-berkshire-now-owns-about-54-billion",
+     "date": "2026-12-08",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "Delta Air Lines (DAL) Beats Stock Market Upswing: What Investors Need to Know",
+     "url": "https://www.nasdaq.com/articles/delta-air-lines-dal-beats-stock-market-upswing-what-investors-need-know",
+     "date": "2026-12-03",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Delta Air Lines To Launch Flights From Seattle To Singapore In 2027",
+     "url": "https://www.nasdaq.com/articles/delta-air-lines-launch-flights-seattle-singapore-2027",
+     "date": "2026-12-03",
+     "publisher": "RTTNews"
+    },
+    {
+     "title": "Delta Air Lines Eyes New Financial Products as AmEx Partnership Nears $9 Billion Payout",
+     "url": "https://www.nasdaq.com/articles/delta-air-lines-eyes-new-financial-products-amex-partnership-nears-9-billion-payout",
+     "date": "2026-12-02",
+     "publisher": "MarketBeat"
+    },
+    {
+     "title": "Here's Why Delta Air Lines (DAL) Fell More Than Broader Market",
+     "url": "https://www.nasdaq.com/articles/heres-why-delta-air-lines-dal-fell-more-broader-market",
+     "date": "2026-11-25",
+     "publisher": "Zacks"
+    }
+   ]
+  },
+  "filings": [
+   {
+    "form": "8-K",
+    "filingDate": "2026-11-06",
+    "itemsKo": [
+     "중요 계약 체결",
+     "기타 중요사건",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/27904/000119312526451940/d164939d8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-10-09",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/27904/000002790426000035/dal-20261009.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-07-10",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/27904/000002790426000029/dal-20260710.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-06-22",
+    "itemsKo": [
+     "주주총회 표결"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/27904/000168316826005025/delta_8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-06-12",
+    "itemsKo": [
+     "중요 계약 체결",
+     "2.03"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/27904/000168316826004816/delta_8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-04-08",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/27904/000002790426000020/dal-20260408.htm"
+   }
+  ],
+  "krReports": {
+   "total": 7,
+   "reports": [
+    {
+     "date": "2026-11-26",
+     "broker": "iM증권",
+     "analyst": "배세호",
+     "title": "[델타 에어라인스 (NYS:DAL)] 마진 회복의 열쇠는 비용에 달렸다",
+     "summary": "- 3Q26, 역대 3분기 최대 매출에도 연료비 부담으로 이익률 하락- 프리미엄 성장세 지속, 일반석에서도 운임과 탑승률 동반 상승- 2027년 EPS +36.7% YoY 증가 전망",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmzxkqckkeziqxgcgxegeg.pdf",
+     "pages": "5"
+    },
+    {
+     "date": "2026-10-12",
+     "broker": "신한투자증권",
+     "analyst": "최민기",
+     "title": "[델타 에어라인스 (NYS:DAL)] 완전히 떨쳐내진 못한 비용 부담",
+     "summary": "- 고유가에도 운임 인상으로 이익 방어했으나 주가의 추세적 상승 위해서는 연료비 부담 완화 필요할 전망. 태평양 노선은 공급 8% 증가했음에도 운 임이 7% 상승, 대한항공 미주 노선 수요와 운임에도 긍정적으로 판단- 3Q26 조정 매출 175.9억달러(+16%, 이하 YoY), 영업이익 16.6억달러(- 2%) 기록. EPS 1.72달러로 컨센서스(1.77달러) 3% 하회. 공급이 전년 수준 에 머문 가운데 운임이 14% 상승해 연료비 증가(+62%) 부담 완충- 4Q26 가이던스는 매출 +20%, OPM 7~9%. 갤런당 4.25달러의 높은 연료 단가를 반영해 연간 EPS 가이던스 5.1~5.6달러로 하향(기존 6.5~7.5달 러). 4분기 예약은 이미 60% 이상 확보해 매출 성장 가시성 높은 상황",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmeqxcmcliezligcgxegeg.pdf",
+     "pages": "4"
+    },
+    {
+     "date": "2026-07-13",
+     "broker": "신한투자증권",
+     "analyst": "최민기",
+     "title": "[델타 에어라인스 (NYS:DAL)] 유가가 오르면 운임도 올리면 된다",
+     "summary": "- 미국 FSC들은 강한 가격 결정력을 바탕으로 유가 부담 우려를 덜어내며 3 월말 저점 이후 주가 상승세 시현. 델타항공은 향후 국제선 성장의 대부분 이 아시아와 중동에 집중될 것으로 전망. JV를 통해 동사의 미국 네트워크 를 공유할 수 있는 대한항공의 미주 노선 시너지에도 주목할 필요- 2Q26 조정 매출 177억달러(+14% 이하 YoY) 및 영업이익 16억달러(- 24%) 기록. 중동 사태로 조정 연료비 지출이 77% 급증했으나 여객 운임 상승과 화물·로열티·MRO(정비) 매출 증가로 이익 훼손 최소화.- 3Q26 가이던스 매출 +10% 중반 및 OPM 11~13% 제시. 경영진은 강한 수요와 비용 부담을 감안 시 미국 항공업계가 저가 운임 경쟁을 재개할 여 지가 제한적이라고 전망. 2분기 연료비 증가분의 60%를 운임으로 회수했 으며, 3분기에는 더 높은 회수율 예상",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlilmxkmlczkqggcgxegeg.pdf",
+     "pages": "4"
+    },
+    {
+     "date": "2026-05-21",
+     "broker": "iM증권",
+     "analyst": "배세호",
+     "title": "[델타 에어라인스 (NYS:DAL)] 유가 급등에도 수익성 방어 가능]",
+     "summary": "- 매크로 변수에도 견조한 주가 흐름 유지 중- 프리미엄 및 로열티 수익의 고성장이 이어지는 중- 매크로 이슈로 인한 영향은 불가피, 그럼에도 견조한 펀더멘탈",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqqmieqxlizclelgcgxegeg.pdf",
+     "pages": "5"
+    },
+    {
+     "date": "2026-04-13",
+     "broker": "신한투자증권",
+     "analyst": "최민기",
+     "title": "[델타 에어라인스 (NYS:DAL)] 위기 앞에서 드러날 격차",
+     "summary": "- 여전히 강했던 미국 항공 수요- 1Q26 Review: 프리미엄·로열티가 견인한 사상 최고 매출- Valuation & Risk: 고유가에도 상대적 방어력은 돋보일 것",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqqxcikeqgiemgzgcgxegeg.pdf",
+     "pages": "5"
+    },
+    {
+     "date": "2026-01-15",
+     "broker": "신한투자증권",
+     "analyst": "최민기",
+     "title": "[델타 에어라인스 (NYS:DAL)] 먹구름에도 안전 운항",
+     "summary": "- 견조한 프리미엄 소비 및 기업 고객 수요에 기반해 연간 기준 역대 최고 매출 달성. 미국의 항공 여객 산업에서도 소비 양극화가 심화됨에 따라 경 쟁사 대비 프리미엄 매출 비중이 높은 동사의 비교 우위 지속 전망- 4Q25 매출 160억달러(+2.9% 이하 YoY), 영업이익 14.7억달러(-14.6%) 기록. 여객 영업수익(+1%)은 프리미엄 매출(+9%) 비중이 44%까지 증가 하며 일반석 수익 감소(-7%)를 만회. 3분기 부진했던 국제선은 대서양·태 평양 노선 호조로 성장 전환(+2%). 미국 정부 셧다운에 따른 운항 감축으 로 세전 이익 기준 2억달러 가량의 비용이 발생하며 수익성은 다소 훼손- 미국 정부의 신용카드 이자율 10% 상한제 도입 추진으로 제휴사인 아메 리칸 익스프레스(Amex)의 마일리지 구매에서 발생하는 Loyalty Program 매출 감소 우려 제기",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqxlkieqeexllkggcgxegeg.pdf",
+     "pages": "5"
+    },
+    {
+     "date": "2026-01-14",
+     "broker": "키움증권",
+     "analyst": "김승혁",
+     "title": "[델타 에어라인스 (NYS:DAL)] 이자율 상한제라는 난기류",
+     "summary": "- 델타항공은 글로벌 네트워크를 통해 여객 및 화물 운송 서비스를 제공하는 항공사- FY4Q25은 프리미엄 사업부 호조에 따라 긍정적인 실적 공개- 다만, 정책적 불확실성에 따른 단기 노이즈를 감안할 필요성이 있음",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqxlkiigzggmglmgcgxegeg.pdf",
+     "pages": "5"
+    }
+   ]
+  }
+ },
+ "cnbc": [
+  {
+   "title": "Delta returns to Singapore with Seattle route in competition with SIA",
+   "url": "https://www.cnbc.com/2026/12/04/delta-singapore-airlines-premium-threat.html",
+   "date": "2026-12-04",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "International first class is over for U.S. airlines",
+   "url": "https://www.cnbc.com/2026/11/21/us-airlines-first-class-business-class.html",
+   "date": "2026-11-21",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Berkshire Hathaway raised its stake in Delta in the third quarter. It also trimmed a key bank holding",
+   "url": "https://www.cnbc.com/2026/11/16/berkshire-hathaway-raised-its-stake-in-delta-air-in-the-third-quarter.html",
+   "date": "2026-11-16",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Two ‘Best Stocks’ are pulling back from highs. Josh Brown on how to trade them",
+   "url": "https://www.cnbc.com/2026/11/16/moderna-delta-stock-pullbacks-josh-brown-says-watch-these-levels.html",
+   "date": "2026-11-16",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Final Trade: ZM, DAL, AVGO, UBER",
+   "url": "https://www.cnbc.com/video/2026/12/08/final-trade-zm-dal-avgo-uber.html",
+   "date": "2026-12-08",
+   "publisher": "CNBC",
+   "kind": "video"
+  },
+  {
+   "title": "Final Trades: Delta Air Lines, Cisco Systems, F5 Inc and the IBB",
+   "url": "https://www.cnbc.com/video/2026/12/08/final-trades-delta-air-lines-cisco-systems-f5-inc-and-the-ibb.html",
+   "date": "2026-12-08",
+   "publisher": "CNBC",
+   "kind": "video"
+  }
+ ],
+ "kis": {
+  "ticker": "DAL",
+  "fetchedAt": "2026-12-12",
+  "source": "한국투자증권 Open API",
+  "per": 17.15,
+  "pbr": 2.51,
+  "eps": 5,
+  "bps": 34.22,
+  "shares": 657912000,
+  "marketCapM": 56425,
+  "high52": 95.1766,
+  "high52Date": "2026-07-02",
+  "low52": 54.8441,
+  "low52Date": "2026-03-09",
+  "last": 85.7631,
+  "prevClose": 80.16,
+  "nameKo": "델타 에어라인스",
+  "nameEn": "DELTA AIR LINES INC",
+  "listedOn": null,
+  "exchange": "뉴욕거래소",
+  "listedShares": 657912000
+ }
+}

@@ -1,0 +1,276 @@
+{
+ "ticker": "ENTG",
+ "sector": "Technology",
+ "industry": "Semiconductor Equipment & Materials",
+ "nameKo": "인테그리스",
+ "site": {
+  "targetStatus": false,
+  "saleCy": 17.12,
+  "saleNy": 15.03,
+  "epsCy": 59.27,
+  "epsNy": 29.51,
+  "est": {
+   "cyCur": 4.37982,
+   "cy30": 4.38958,
+   "nyCur": 5.67238,
+   "ny30": 5.58796
+  },
+  "newHigh52": false,
+  "bbCenterBrk5d": false,
+  "fs": {
+   "sale": [
+    11.46,
+    5.01,
+    -3.05
+   ],
+   "ni": [
+    77.27,
+    46.26,
+    -51.71
+   ],
+   "opm": [
+    18.64,
+    17.44,
+    12.73
+   ],
+   "updated": "2026-09-08 09:32:17"
+  },
+  "qualifiedBy": [],
+  "top2Since": {
+   "m1": null,
+   "m3": null,
+   "m6": null
+  },
+  "top2Streak": {
+   "m1": 0,
+   "m3": 0,
+   "m6": 0
+  }
+ },
+ "detail": {
+  "fetchedAt": "2026-12-12",
+  "nameKo": "인테그리스",
+  "nameEn": "ENTEGRIS INC",
+  "financials": {
+   "profitLabel": "영업이익",
+   "marginLabel": "영업이익률",
+   "unit": "USD",
+   "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001101302&type=10-Q",
+   "quarters": [
+    {
+     "periodEnd": "2026-09-26",
+     "derived": false,
+     "revenue": 1005700000,
+     "profit": 230600000,
+     "netIncome": 157800000,
+     "margin": 22.9,
+     "yoy": {
+      "revenue": 24.6,
+      "profit": 88.1,
+      "netIncome": 123.8,
+      "priorEnd": "2025-09-27"
+     }
+    },
+    {
+     "periodEnd": "2026-06-27",
+     "derived": false,
+     "revenue": 883200000,
+     "profit": 164600000,
+     "netIncome": 93600000,
+     "margin": 18.6,
+     "yoy": {
+      "revenue": 11.5,
+      "profit": 55.1,
+      "netIncome": 77.3,
+      "priorEnd": "2025-06-28"
+     }
+    },
+    {
+     "periodEnd": "2026-03-28",
+     "derived": false,
+     "revenue": 811900000,
+     "profit": 141600000,
+     "netIncome": 92000000,
+     "margin": 17.4,
+     "yoy": {
+      "revenue": 5,
+      "profit": 15.8,
+      "netIncome": 46.3,
+      "priorEnd": "2025-03-29"
+     }
+    },
+    {
+     "periodEnd": "2025-12-31",
+     "derived": true,
+     "revenue": 823900000,
+     "profit": 104900000,
+     "netIncome": 49400000,
+     "margin": 12.7,
+     "yoy": {
+      "revenue": -3,
+      "profit": -30.1,
+      "netIncome": -51.7,
+      "priorEnd": "2024-12-31"
+     }
+    }
+   ]
+  },
+  "news": {
+   "items": [
+    {
+     "title": "Entegris: 3 Key Takeaways for Long-Term Investors",
+     "url": "https://www.nasdaq.com/articles/entegris-3-key-takeaways-long-term-investors",
+     "date": "2026-11-30",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "Surging Earnings Estimates Signal Upside for Entegris (ENTG) Stock",
+     "url": "https://www.nasdaq.com/articles/surging-earnings-estimates-signal-upside-entegris-entg-stock",
+     "date": "2026-11-16",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Wall Street Analysts Believe Entegris (ENTG) Could Rally 27.44%: Here's is How to Trade",
+     "url": "https://www.nasdaq.com/articles/wall-street-analysts-believe-entegris-entg-could-rally-2744-heres-how-trade",
+     "date": "2026-11-16",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "The Zacks Analyst Blog Highlights Entegris, Ultra Clean and FormFactor",
+     "url": "https://www.nasdaq.com/articles/zacks-analyst-blog-highlights-entegris-ultra-clean-and-formfactor",
+     "date": "2026-11-16",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Entegris Sets Long-Term Growth Targets; Announces $500 Mln Share Buyback Program; Lifts Dividend",
+     "url": "https://www.nasdaq.com/articles/entegris-sets-long-term-growth-targets-announces-500-mln-share-buyback-program-lifts",
+     "date": "2026-11-10",
+     "publisher": "RTTNews"
+    }
+   ]
+  },
+  "filings": [
+   {
+    "form": "8-K",
+    "filingDate": "2026-11-10",
+    "itemsKo": [
+     "Reg FD 공시",
+     "기타 중요사건",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1101302/000114036126042892/ef20085135_8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-10-29",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1101302/000110130226000159/entg-20261029.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-10-14",
+    "itemsKo": [
+     "기타 중요사건"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1101302/000110130226000154/entg-20261014.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-08-04",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1101302/000110130226000146/entg-20260804.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-07-29",
+    "itemsKo": [
+     "임원 변동"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1101302/000110130226000141/entg-20260728.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-07-15",
+    "itemsKo": [
+     "기타 중요사건"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1101302/000110130226000139/entg-20260715.htm"
+   }
+  ],
+  "krReports": {
+   "total": 0,
+   "reports": []
+  }
+ },
+ "cnbc": [
+  {
+   "title": "Wednesday's big analyst calls: SpaceX, Nvidia, Brinker, Kontoor Brands & more",
+   "url": "https://www.cnbc.com/2026/10/14/wednesday-top-analyst-calls-on-wall-street-like-spacex.html",
+   "date": "2026-10-14",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Thursday's big analyst calls: Nvidia, Palantir, Microsoft, Generac",
+   "url": "https://www.cnbc.com/2026/10/08/thursday-top-wall-street-analyst-calls.html",
+   "date": "2026-10-08",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "An overlooked AI winner names a new CFO — plus, Nvidia's key earnings loom",
+   "url": "https://www.cnbc.com/investingclub/2026/08/21/an-overlooked-ai-winner-taps-new-cfo-as-street-awaits-nvidia.html",
+   "date": "2026-08-21",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Opening Bell: November 9, 2026",
+   "url": "https://www.cnbc.com/video/2026/11/09/opening-bell-november-9-2026.html",
+   "date": "2026-11-09",
+   "publisher": "CNBC",
+   "kind": "video"
+  },
+  {
+   "title": "Take a tour inside the $25B business helping build AI chips of the future",
+   "url": "https://www.cnbc.com/investingclub/video/2026/10/14/take-a-tour-inside-the-25b-business-helping-build-ai-chips-of-the-future.html",
+   "date": "2026-10-14",
+   "publisher": "CNBC",
+   "kind": "video"
+  }
+ ],
+ "kis": {
+  "ticker": "ENTG",
+  "fetchedAt": "2026-12-12",
+  "source": "한국투자증권 Open API",
+  "per": 55.53,
+  "pbr": 5.01,
+  "eps": 2.56,
+  "bps": 28.36,
+  "shares": 152800000,
+  "marketCapM": 21714,
+  "high52": 186.6575,
+  "high52Date": "2026-06-22",
+  "low52": 83.1772,
+  "low52Date": "2025-12-19",
+  "last": 142.11,
+  "prevClose": 134.61,
+  "nameKo": "인테그리스",
+  "nameEn": "ENTEGRIS INC",
+  "listedOn": null,
+  "exchange": "나스닥",
+  "listedShares": 152800000
+ }
+}

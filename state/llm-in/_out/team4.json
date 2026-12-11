@@ -1,1 +1,1519 @@
-{"date":"2026-12-11","team":4,"items":[{"ticker":"FEIM","category":1,"claims":[{"id":"c1","statement":"12월 9일 장 마감 후 발표한 2분기(회계연도 2027) 실적이 예상을 웃돌아 시간외에서 주가가 급등했다.","evidence_level":"sourced","sources":[{"title":"Frequency Electronics soars 23% on strong second-quarter beat","publisher":"Investing.com (Yahoo)","url":"https://finance.yahoo.com/markets/stocks/articles/frequency-electronics-soars-23-strong-220045935.html","date":"2026-12-09","quote":"Frequency Electronics soars 23% on strong second-quarter beat"}]},{"id":"c2","statement":"실적 발표 다음 날인 12월 10일 주가가 27.5% 올랐고, 이날 거래량이 크게 늘었다.","evidence_level":"sourced","sources":[{"title":"Why Frequency Electronics Stock Jumped 27.5% Today","publisher":"The Motley Fool","url":"https://www.nasdaq.com/articles/why-frequency-electronics-stock-jumped-275-today","date":"2026-12-10","quote":"Why Frequency Electronics Stock Jumped 27.5% Today"}]}],"company":"Frequency Electronics는 위성·방산용 초정밀 시계와 주파수 제어 장비를 만들어 정부·방산 고객에게 파는 회사다.","volumeExplanation":"12월 9일 장 마감 후 2분기 실적이 예상을 웃돌았다는 보도가 나왔고, 다음 날 주가가 27.5% 뛰었다.","confidence":"medium","factcheck":{"verdict":"partial","removed":["c3"],"reason":"c3의 매출·성장률·영업이익률 구체 수치가 Quote에 명시 안 됨. volumeExplanation의 '적자에서 흑자로' 표현과 '거래량 5배' 수치도 근거 없어 제거.","narrativeFixed":true},"volumeExplanationOriginal":"12월 9일 장 마감 후 2분기 실적이 예상을 웃돌았다는 보도가 나왔고, 다음 날 주가가 27.5% 뛰며 거래량이 평소의 약 5배로 늘었다. 최근 분기까지 적자였던 회사가 이익 흑자와 높은 마진을 보여 매수세가 몰린 것으로 보인다.","categoryName":"어닝 서프라이즈/가이던스 상향","isHighlight":true},{"ticker":"POOL","category":6,"claims":[{"id":"c1","statement":"근거 없음","evidence_level":"no_source","sources":[]}],"company":"수영장 용품·장비를 도매로 유통하는 회사로, 전 세계 약 450개 지점에서 수영장 관리업체와 건설업체에 물건을 팔아 돈을 번다.","volumeExplanation":"뚜렷한 뉴스 없이 거래량만 늘었다.","confidence":"low","factcheck":{"verdict":"pass","removed":[],"reason":"근거 없음이 명확. 카테고리 6 적절."},"categoryName":"암묵적(뉴스 없는 이상거래량)","isHighlight":false},{"ticker":"VAC","category":1,"claims":[{"id":"c1","statement":"12월 9일 투자자의 날에 2026년 전망을 올렸다. 조정 EBITDA(이자·세금·감가상각 전 이익) 전망은 8.3억~8.45억 달러로 기존 8.1억~8.3억 달러보다 높아졌다.","evidence_level":"sourced","sources":[{"title":"Marriott Vacations Worldwide Raises 2026 Guidance and Unveils Next Chapter of Growth and Long-Term Financial Outlook at Investor Day","publisher":"Business Wire","url":"https://finance.yahoo.com/real-estate/articles/marriott-vacations-worldwide-raises-2026-123000219.html","date":"2026-12-09","quote":"Updated 2026 Guidance: $830 to $845"}]}],"company":"Marriott Vacations Worldwide는 메리어트 브랜드의 휴양 리조트 이용권(타임셰어)을 판매하고 리조트를 운영해 돈을 번다. 이용권 판매와 관리·대출 수수료가 주 수입이다.","volumeExplanation":"12월 9일 투자자 행사에서 2026년 이익 전망을 올렸다.","confidence":"high","factcheck":{"verdict":"partial","removed":["c2"],"reason":"c2의 EBITDA·2029년 목표가 Quote '계약판매' 수치에만 한정됨. volumeExplanation의 Jefferies 평가는 별도 근거 없음.","narrativeFixed":true},"volumeExplanationOriginal":"12월 9일 투자자 행사에서 2026년 이익 전망을 올리고 2027년 전망과 2029년까지의 성장 목표를 처음 내놓아 거래량이 평소의 2.8배로 늘었다. 이어 같은 날 증권사 Jefferies가 회복세가 더 이어질 것이라는 평가를 냈다고 전해졌다.","categoryName":"어닝 서프라이즈/가이던스 상향","isHighlight":true},{"ticker":"KNSA","category":3,"claims":[{"id":"c1","statement":"12월 10일 Kiniksa가 AC Immune의 NLRP3 억제제 후보물질을 독점 도입하는 계약을 발표했다. 총 규모는 최대 8.18억 달러다.","evidence_level":"sourced","sources":[{"title":"Kiniksa(KNSA) In-Licenses AC Immune's NLRP3 Inhibitors In Deal Worth Up To $818 Mln; Stock Up","publisher":"RTTNews (Nasdaq)","url":"https://www.nasdaq.com/articles/kiniksaknsa-licenses-ac-immunes-nlrp3-inhibitors-deal-worth-818-mln-stock","date":"2026-12-10","quote":"Kiniksa(KNSA) In-Licenses AC Immune's NLRP3 Inhibitors In Deal Worth Up To $818 Mln; Stock Up"}]},{"id":"c2","statement":"계약금(선급금)은 5,640만 달러다.","evidence_level":"sourced","sources":[{"title":"Kiniksa Licenses AC Immune's NLRP3 Inhibitor Portfolio for $56.4 Million Upfront","publisher":"MT Newswires (Yahoo Finance)","url":"https://finance.yahoo.com/healthcare/articles/kiniksa-licenses-ac-immune-apos-130207219.html","date":"2026-12-10","quote":"Kiniksa Licenses AC Immune's NLRP3 Inhibitor Portfolio for $56.4 Million Upfront"}]},{"id":"c3","statement":"직전 분기(7~9월) 매출은 2.86억 달러로 1년 전보다 58% 늘었고, 영업이익은 126% 늘었다. 실적이 받쳐 주는 상태에서 계약 뉴스가 나왔다.","evidence_level":"sourced","sources":[{"title":"Kiniksa 10-Q 실적표 (SEC)","publisher":"SEC EDGAR","url":"https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001730430&type=10-Q","date":"2026-09-30","quote":"\"periodEnd\": \"2026-09-30\", \"revenue\": 285970000, \"profit\": 54236000 ... \"yoy\": {\"revenue\": 58.1, \"profit\": 125.8"}]}],"company":"Kiniksa는 심낭염 재발 치료제 ARCALYST 등을 팔아 돈을 버는 바이오 제약사다. 최근 분기 매출이 1년 전보다 50% 넘게 늘며 흑자를 내고 있다.","volumeExplanation":"12월 10일 AC Immune의 NLRP3 억제제 후보물질을 최대 8.18억 달러 규모로 독점 도입한다고 발표했고, 계약금은 5,640만 달러다. 신약 파이프라인이 넓어진다는 기대에 주가가 올랐고 거래량이 평소의 2.6배로 늘었다.","confidence":"medium","factcheck":{"verdict":"pass","removed":[],"reason":"계약 규모·선급금·실적 수치 모두 명시 근거 보유. 카테고리 3 적절."},"categoryName":"대형 파트너십·공급계약","isHighlight":false},{"ticker":"FWONA","category":6,"claims":[{"id":"c1","statement":"근거 없음","evidence_level":"no_source","sources":[]}],"company":"리버티 미디어의 포뮬러원 그룹 종목으로, F1 세계선수권의 중계권·스폰서십·입장권 판매 권리를 운영해 돈을 번다.","volumeExplanation":"뚜렷한 뉴스 없이 거래량만 늘었다.","confidence":"low","factcheck":{"verdict":"pass","removed":[],"reason":"근거 없음이 명확. 카테고리 6 적절."},"categoryName":"암묵적(뉴스 없는 이상거래량)","isHighlight":false},{"ticker":"SPHR","category":6,"claims":[{"id":"c1","statement":"근거 없음","evidence_level":"no_source","sources":[]}],"company":"Sphere Entertainment 는 라스베이거스 Sphere 공연장의 공연·이벤트·광고 수익과 미디어 사업으로 돈을 법니다.","volumeExplanation":"뚜렷한 뉴스 없이 거래량만 늘었다","confidence":"low","factcheck":{"verdict":"pass","removed":[],"reason":""},"categoryName":"암묵적(뉴스 없는 이상거래량)","isHighlight":false},{"ticker":"MOD","category":3,"company":"데이터센터용 냉각 장비(칠러·공조·열관리)를 설계·제조해 하이퍼스케일러 등 데이터센터 운영사에 판매하는 열관리 업체입니다.","volumeExplanation":"12월 9일 삼성전자가 주당 267.35달러 현금 인수에 합의했다고 공시해 주가가 급등하며 거래가 몰렸습니다. 인수가가 정해져 있어 주가가 그 가격 부근으로 모이는지가 관건입니다.","claims":[{"id":"c1","statement":"삼성전자가 이 회사 보통주를 주당 267.35달러 현금으로 인수하는 합병 계약을 12월 9일 공시했다.","evidence_level":"sourced","sources":[{"title":"MOD 8-K (중요 계약 체결, 2026-12-09)","publisher":"SEC EDGAR","url":"https://www.sec.gov/Archives/edgar/data/67347/000110465926135799/tm2631533d1_8k.htm","date":"2026-12-09","quote":"each share of common stock...will be converted into the right to receive $267.35 in cash"}]},{"id":"c2","statement":"합병이 2027년 12월 8일까지 완료되지 않으면 양측이 계약을 해지할 수 있다. 거래 종결에는 시간이 걸린다.","evidence_level":"sourced","sources":[{"title":"MOD 8-K (2026-12-09)","publisher":"SEC EDGAR","url":"https://www.sec.gov/Archives/edgar/data/67347/000110465926135799/tm2631533d1_8k.htm","date":"2026-12-09","quote":"either the Company or Parent may terminate the Merger Agreement if the Merger is not consummated by December 8, 2027"}]}],"confidence":"high","factcheck":{"verdict":"pass","removed":[],"reason":""},"categoryName":"대형 파트너십·공급계약","isHighlight":false},{"ticker":"TKO","category":5,"company":"UFC와 WWE를 소유한 스포츠·엔터테인먼트 회사로, 중계권료·입장권·후원·라이선싱으로 돈을 법니다. 행사 현장 VIP 서비스(On Location)도 운영합니다.","volumeExplanation":"12월 10일 Semafor가 TKO가 F1 인수를 위해 초기 접촉을 했다고 보도하자 주가가 3% 넘게 흔들렸고, TKO는 협의를 부인했습니다. 대형 인수 가능성에 대한 찬반 매매가 몰려 거래량이 늘었습니다.","claims":[{"id":"c1","statement":"12월 10일 Semafor 보도로 TKO가 F1 인수를 위해 초기 협의를 가졌다는 소문이 퍼졌고, TKO는 이를 부인했다.","evidence_level":"sourced","sources":[{"title":"TKO denies talks to acquire Formula 1","publisher":"Investing.com (Yahoo Finance)","url":"https://finance.yahoo.com/markets/stocks/articles/tko-denies-talks-acquire-formula-183031968.html","date":"2026-12-10","quote":"TKO Group Holdings, the company that owns UFC and WWE, denied holding discussions about acquiring Formula 1"}]},{"id":"c2","statement":"보도 직후 TKO 주가는 3.4% 넘게 하락했고 F1 모회사 Liberty Media는 올랐다.","evidence_level":"sourced","sources":[{"title":"TKO denies talks to acquire Formula 1","publisher":"Investing.com (Yahoo Finance)","url":"https://finance.yahoo.com/markets/stocks/articles/tko-denies-talks-acquire-formula-183031968.html","date":"2026-12-10","quote":"TKO shares initially fell more than 3.4% following the report, while shares of Liberty Media Corporation, F1's publicly traded parent, rose 1.5%."}]}],"confidence":"medium","factcheck":{"verdict":"pass","removed":[],"reason":""},"categoryName":"매크로·정책·산업 돌파","isHighlight":true},{"ticker":"PAC","category":6,"claims":[{"id":"c1","statement":"근거 없음","evidence_level":"no_source","sources":[]}],"company":"멕시코 서부·중부 12개 공항과 자메이카 공항 2곳을 운영하며 여객 이용료·상업 임대료로 돈을 버는 공항 운영사다.","volumeExplanation":"뚜렷한 뉴스 없이 거래량만 늘었다.","confidence":"low","factcheck":{"verdict":"pass","removed":[],"reason":""},"categoryName":"암묵적(뉴스 없는 이상거래량)","isHighlight":false},{"ticker":"FWONK","category":6,"claims":[{"id":"c1","statement":"근거 없음","evidence_level":"no_source","sources":[]}],"company":"리버티 미디어의 포뮬러1 그룹으로, F1 세계 선수권의 중계권·스폰서십·대회 개최권 수익으로 돈을 법니다.","volumeExplanation":"뚜렷한 뉴스 없이 거래량만 늘었다","confidence":"low","factcheck":{"verdict":"pass","removed":[],"reason":""},"categoryName":"암묵적(뉴스 없는 이상거래량)","isHighlight":false},{"ticker":"WPM","category":6,"claims":[{"id":"c1","statement":"근거 없음","evidence_level":"no_source","sources":[]}],"company":"Wheaton Precious Metals는 금·은 광산에 선지급하고 대신 생산물을 싼값에 받아 파는 스트리밍 회사입니다. 자체 광산 운영 부담 없이 금·은 가격 상승의 이익을 얻습니다.","volumeExplanation":"뚜렷한 뉴스 없이 거래량만 늘었다.","confidence":"low","factcheck":{"verdict":"pass","removed":[],"reason":""},"categoryName":"암묵적(뉴스 없는 이상거래량)","isHighlight":false},{"ticker":"VEON","category":3,"claims":[{"id":"c1","statement":"12월 10일 VEON 디지털 금융 부문이 UAE 이슬람 은행 Ruya와 은행 서비스 제휴를 탐색하는 업무협약(MoU)을 맺었다.","evidence_level":"sourced","sources":[{"title":"VEON Digital Finance Group, Ruya Sign MoU To Provide Shariah-compliant Banking Partnershp In UAE","publisher":"RTTNews","url":"https://www.nasdaq.com/articles/veon-digital-finance-group-ruya-sign-mou-provide-shariah-compliant-banking-partnershp-uae","date":"2026-12-10","quote":"VEON Digital Finance Group, Ruya Sign MoU To Provide Shariah-compliant Banking Partnershp In UAE"}]},{"id":"c2","statement":"같은 날 LuLu Exchange와 UAE-파키스탄 송금 경로를 탐색하는 MoU도 발표했다.","evidence_level":"sourced","sources":[{"title":"VEON Digital Finance Group Signs Memorandum of Understanding with LuLu Exchange to Explore UAE-to-Pakistan Remittance Corridor","publisher":"GlobeNewswire (Yahoo Finance)","url":"https://finance.yahoo.com/markets/currencies/articles/veon-digital-finance-group-signs-113500299.html","date":"2026-12-10","quote":"VEON Digital Finance Group Signs Memorandum of Understanding with LuLu Exchange to Explore UAE-to-Pakistan Remittance Corridor"}]},{"id":"c3","statement":"11월 17일 회사는 2030년까지 핀테크와 AI로 매출을 최대 90억 달러로 키운다는 목표와 주주환원 계획을 내놓았다.","evidence_level":"sourced","sources":[{"title":"VEON Targets Up to $9 Billion in Revenue by 2030 as Fintech and AI Drive Growth","publisher":"MarketBeat","url":"https://www.nasdaq.com/articles/veon-targets-9-billion-revenue-2030-fintech-and-ai-drive-growth","date":"2026-11-17","quote":"VEON Targets Up to $9 Billion in Revenue by 2030 as Fintech and AI Drive Growth"}]}],"company":"VEON은 파키스탄·방글라데시·우크라이나 등 신흥국에서 이동통신을 운영하고, 모바일 금융과 디지털 서비스로 수익을 넓히는 통신 지주회사다.","volumeExplanation":"12월 10일 UAE 은행·송금업체와 잇달아 제휴 협약(MoU)을 발표해 핀테크 확장 기대가 붙었다. 다만 탐색 단계 협약이라 규모가 정해지지 않았고, 거래량 증가도 평소의 1.66배로 크지 않다. 협약이 실제 계약과 매출로 이어지는지가 이 이야기가 맞는지 가르는 기준이다.","confidence":"low","factcheck":{"verdict":"pass","removed":[],"reason":""},"categoryName":"대형 파트너십·공급계약","isHighlight":false},{"ticker":"COKE","category":6,"claims":[{"id":"c1","statement":"12월 1일 분기 배당을 주당 0.25달러에서 0.50달러로 100% 올린다고 공시했다. 다만 발표 시점이 거래량이 늘어난 날과 열흘 떨어져 있어 직접 원인이라고 단정할 근거는 없다.","evidence_level":"sourced","sources":[{"title":"Coca-Cola Consolidated 8-K (배당 선언)","publisher":"SEC EDGAR","url":"https://www.sec.gov/Archives/edgar/data/317540/000162828026076477/coke-20261201.htm","date":"2026-12-01","quote":"The dividend represents an increase of 100% compared with the previous regular quarterly cash dividend of $0.25 per share on the Common Stock and the Class B Common Stock of the Company."}]}],"company":"미국 최대 코카콜라 병입·유통 업체로, 코카콜라 제품을 소매점과 식당 등에 공급해 돈을 법니다.","volumeExplanation":"12월 1일 분기 배당을 두 배로 올린다고 발표했지만, 거래량 증가 시점과 열흘 떨어져 있어 직접 원인으로 보기 어렵다. 이번 거래량 증가를 설명하는 뚜렷한 새 소식은 확인되지 않았다.","confidence":"low","factcheck":{"verdict":"pass","removed":[],"reason":""},"categoryName":"암묵적(뉴스 없는 이상거래량)","isHighlight":false},{"ticker":"GRAL","category":6,"claims":[{"id":"c1","statement":"근거 없음","evidence_level":"no_source","sources":[]}],"company":"GRAIL은 혈액 한 번으로 여러 암을 조기에 찾는 검사 Galleri를 만드는 진단 회사입니다. 아직 적자 상태이며 FDA 승인을 기다리고 있습니다.","volumeExplanation":"뚜렷한 뉴스 없이 거래량만 늘었다.","confidence":"low","factcheck":{"verdict":"pass","removed":[],"reason":""},"categoryName":"암묵적(뉴스 없는 이상거래량)","isHighlight":false},{"ticker":"SLAB","category":6,"claims":[{"id":"c1","statement":"근거 없음","evidence_level":"no_source","sources":[]}],"company":"실리콘랩스는 사물인터넷(IoT)기기에 들어가는 무선 연결 반도체와 마이크로컨트롤러를 설계해 파는 회사입니다.","volumeExplanation":"뚜렷한 뉴스 없이 거래량만 늘었다","confidence":"low","factcheck":{"verdict":"pass","removed":[],"reason":""},"categoryName":"암묵적(뉴스 없는 이상거래량)","isHighlight":false}],"summary":{"highlights":[{"ticker":"FEIM","category":1,"oneLine":"12월 9일 장 마감 후 발표한 실적이 예상보다 좋아, 다음 날 주가가 27.5% 올랐다."},{"ticker":"VAC","category":1,"oneLine":"2026년 조정 EBITDA(이자·세금·감가상각 전 이익) 전망을 8.3억~8.45억 달러로 올렸다(기존 8.1억~8.3억 달러)."}],"sectorSignal":"실적·전망 상향 호재가 2건 나왔지만 업종은 서로 달라 한쪽으로 몰린 모습은 없습니다. 입력에 업종 정보가 없어 업종 쏠림은 판단하지 않았습니다.","caution":"강조한 두 종목은 입력에 적힌 사실만 옮긴 것이며 가격·차트는 확인하지 않았습니다. FEIM은 이미 27.5% 오른 뒤라, 지금 사도 되는지는 직접 확인해야 합니다. 산업 기술 돌파(5번)에 해당하는 종목은 없었고, 뉴스 근거가 없는 후보가 절반 가까이 됩니다."},"byCategory":{"1":2,"3":3,"5":1,"6":9},"failed":[],"coverage":{"done":15,"total":15,"cap":15,"failed":0}}
+{
+ "date": "2026-12-12",
+ "team": 4,
+ "items": [
+  {
+   "ticker": "SHOP",
+   "category": 6,
+   "claims": [
+    {
+     "id": "c1",
+     "statement": "근거 없음",
+     "evidence_level": "no_source",
+     "sources": []
+    }
+   ],
+   "company": "쇼피파이는 온라인 쇼핑몰, 결제, 매장 판매 시스템을 판매자에게 제공하고 수수료와 구독료로 돈을 번다. 개인 판매자부터 대기업까지 고객이 넓다.",
+   "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다.",
+   "confidence": "low",
+   "factcheck": {
+    "verdict": "pass",
+    "removed": [],
+    "reason": "근거 없는 거래량 증가를 category 6으로 분류한 것이 정확함"
+   },
+   "categoryName": "암묵적(뉴스 없는 이상거래량)",
+   "isHighlight": false
+  },
+  {
+   "ticker": "GKOS",
+   "category": 5,
+   "claims": [
+    {
+     "id": "c1",
+     "statement": "미국 건강보험(메디케어) 지역 심사기관 7곳 중 5곳이 글라우코스의 녹내장 이식형 치료제 iDose TR 보험 적용을 최종 확정했다.",
+     "evidence_level": "sourced",
+     "sources": [
+      {
+       "title": "Why Glaukos Stock Bumped Higher on a Lousy Thursday for the Market",
+       "publisher": "Motley Fool",
+       "url": "https://finance.yahoo.com/healthcare/articles/why-glaukos-stock-bumped-higher-013043098.html",
+       "date": "2026-12-11",
+       "quote": "five (out of a total of seven) Medicare Administrative Contractors issued final local coverage determinations (LCDs)"
+      }
+     ]
+    },
+    {
+     "id": "c2",
+     "statement": "증권사 Truist와 Needham이 12월 9~10일 목표주가를 각각 322달러, 300달러로 올리며 매수 의견을 유지했다.",
+     "evidence_level": "sourced",
+     "sources": [
+      {
+       "title": "Truist Adjusts PT on Glaukos to $322 From $255, Keeps Buy Rating",
+       "publisher": "MT Newswires",
+       "url": "https://finance.yahoo.com/markets/stocks/articles/truist-adjusts-pt-glaukos-322-152952304.html",
+       "date": "2026-12-10",
+       "quote": "Truist Adjusts PT on Glaukos to $322 From $255, Keeps Buy Rating"
+      },
+      {
+       "title": "Needham Raises Price Target on Glaukos to $300 From $251, Keeps Buy Rating",
+       "publisher": "MT Newswires",
+       "url": "https://finance.yahoo.com/markets/stocks/articles/needham-raises-price-target-glaukos-114611580.html",
+       "date": "2026-12-09",
+       "quote": "Needham Raises Price Target on Glaukos to $300 From $251, Keeps Buy Rating"
+      }
+     ]
+    }
+   ],
+   "company": "글라우코스는 녹내장 등 안과 질환용 의료기기와 약물 이식 치료제(iDose TR)를 파는 회사입니다. 최근 분기 매출은 2.1억 달러로 1년 전보다 58% 늘었습니다.",
+   "volumeExplanation": "12월 10일 iDose TR의 메디케어 보험 적용이 최종 확정됐다는 소식이 나왔고, 증권사들이 목표주가를 올렸습니다. 보험이 적용되면 환자 부담이 줄어 판매가 늘 수 있다는 기대에 거래량이 평소의 7배로 늘었습니다.",
+   "confidence": "medium",
+   "factcheck": {
+    "verdict": "pass",
+    "removed": [],
+    "reason": "보험 적용 최종 확정(Motley Fool, 출처 명시) 및 증권사 2곳 목표주가 인상(Truist $322, Needham $300) 모두 출처에서 확인되며, 날짜와 숫자 일치"
+   },
+   "categoryName": "매크로·정책·산업 돌파",
+   "isHighlight": true
+  },
+  {
+   "ticker": "FROG",
+   "category": 6,
+   "claims": [
+    {
+     "id": "c1",
+     "statement": "근거 없음",
+     "evidence_level": "no_source",
+     "sources": []
+    }
+   ],
+   "company": "JFrog는 소프트웨어 개발 과정에서 쓰는 코드 묶음(패키지)을 저장·관리·보안 검사하는 플랫폼을 구독형으로 판매해 돈을 번다.",
+   "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다.",
+   "confidence": "low",
+   "factcheck": {
+    "verdict": "pass",
+    "removed": [],
+    "reason": "근거 없는 거래량 증가를 category 6으로 분류한 것이 정확함"
+   },
+   "categoryName": "암묵적(뉴스 없는 이상거래량)",
+   "isHighlight": false
+  },
+  {
+   "ticker": "WCN",
+   "category": 6,
+   "claims": [
+    {
+     "id": "c1",
+     "statement": "근거 없음",
+     "evidence_level": "no_source",
+     "sources": []
+    }
+   ],
+   "company": "WCN(Waste Connections)은 미국·캐나다에서 쓰레기 수거, 매립, 재활용 서비스를 제공하는 폐기물 처리 회사입니다. 지역 독점에 가까운 계약과 매립지 운영으로 안정적인 현금흐름을 냅니다.",
+   "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다.",
+   "confidence": "low",
+   "factcheck": {
+    "verdict": "pass",
+    "removed": [],
+    "reason": "근거 없는 거래량 증가를 category 6으로 분류한 것이 정확함"
+   },
+   "categoryName": "암묵적(뉴스 없는 이상거래량)",
+   "isHighlight": false
+  },
+  {
+   "ticker": "AER",
+   "category": 6,
+   "claims": [
+    {
+     "id": "c1",
+     "statement": "근거 없음",
+     "evidence_level": "no_source",
+     "sources": []
+    }
+   ],
+   "company": "AerCap은 항공기를 사서 항공사에 빌려주는 세계 최대 항공기 리스 회사입니다. 리스료와 항공기 매각 이익으로 돈을 법니다.",
+   "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다.",
+   "confidence": "low",
+   "factcheck": {
+    "verdict": "pass",
+    "removed": [],
+    "reason": "근거 없는 거래량 증가를 category 6으로 분류한 것이 정확함"
+   },
+   "categoryName": "암묵적(뉴스 없는 이상거래량)",
+   "isHighlight": false
+  },
+  {
+   "ticker": "RCL",
+   "category": 6,
+   "claims": [
+    {
+     "id": "c1",
+     "statement": "근거 없음",
+     "evidence_level": "no_source",
+     "sources": []
+    }
+   ],
+   "company": "로열 캐리비안은 크루즈 객실 판매와 선내 소비, 기항지 운영으로 돈을 버는 세계 2위권 크루즈 선사입니다.",
+   "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다.",
+   "confidence": "low",
+   "factcheck": {
+    "verdict": "pass",
+    "removed": [],
+    "reason": ""
+   },
+   "categoryName": "암묵적(뉴스 없는 이상거래량)",
+   "isHighlight": false
+  },
+  {
+   "ticker": "KYMR",
+   "category": 2,
+   "claims": [
+    {
+     "id": "c1",
+     "statement": "11월 23일 먹는 아토피 피부염 신약 KT-621이 2b상(BROADEN2)에서 목표를 달성했다고 발표했다. 다음 날 주가가 30% 급등했다.",
+     "evidence_level": "sourced",
+     "sources": [
+      {
+       "title": "Kymera Shares Soar 30% After Positive Atopic Dermatitis Drug Data",
+       "publisher": "Zacks",
+       "url": "https://www.nasdaq.com/articles/kymera-shares-soar-30-after-positive-atopic-dermatitis-drug-data",
+       "date": "2026-11-24",
+       "quote": "Kymera Shares Soar 30% After Positive Atopic Dermatitis Drug Data"
+      },
+      {
+       "title": "Kymera Therapeutics' Oral Eczema Drug Meets Phase 2b Goal, Setting Up Phase 3 Push",
+       "publisher": "MarketBeat",
+       "url": "https://www.nasdaq.com/articles/kymera-therapeutics-oral-eczema-drug-meets-phase-2b-goal-setting-phase-3-push",
+       "date": "2026-11-27",
+       "quote": "Kymera Therapeutics' Oral Eczema Drug Meets Phase 2b Goal, Setting Up Phase 3 Push"
+      }
+     ]
+    },
+    {
+     "id": "c2",
+     "statement": "데이터 직후 17.5억 달러 규모로 증자(신주 발행)가 확정돼 물량이 크게 늘었다.",
+     "evidence_level": "sourced",
+     "sources": [
+      {
+       "title": "Kymera (KYMR) Prices Upsized $1.75 Billion Stock Offering Following Positive Clinical Data",
+       "publisher": "RTTNews",
+       "url": "https://www.nasdaq.com/articles/kymera-kymr-prices-upsized-175-billion-stock-offering-following-positive-clinical-data",
+       "date": "2026-11-24",
+       "quote": "Kymera (KYMR) Prices Upsized $1.75 Billion Stock Offering Following Positive Clinical Data"
+      }
+     ]
+    },
+    {
+     "id": "c3",
+     "statement": "12월 초 BofA가 목표주가를 172달러에서 197달러로 올리며 매수 의견을 유지했다.",
+     "evidence_level": "sourced",
+     "sources": [
+      {
+       "title": "BofA Securities Adjusts Price Target on Kymera Therapeutics to $197 From $172, Maintains Buy Rating",
+       "publisher": "MT Newswires",
+       "url": "https://finance.yahoo.com/markets/stocks/articles/bofa-securities-adjusts-price-target-132745916.html",
+       "date": "2026-12-02",
+       "quote": "BofA Securities Adjusts Price Target on Kymera Therapeutics to $197 From $172, Maintains Buy Rating"
+      }
+     ]
+    }
+   ],
+   "company": "Kymera는 단백질을 분해하는 먹는 약(분해제)을 개발하는 임상 단계 바이오 기업이다. 아직 제품 매출은 없고 Sanofi·Gilead 같은 제휴사에서 받는 수익이 있다.",
+   "volumeExplanation": "11월 23일 아토피 피부염 신약 2b상 성공 발표로 주가가 급등했고, 이어 17.5억 달러 증자와 증권사 목표가 상향이 겹치며 거래가 몰렸다. 다만 가장 최근 거래일 하루만의 별도 뉴스는 확인되지 않아, 임상 성공 이후 이어진 매매로 보는 것이 맞다. 3상 계획이나 추가 증권사 평가가 나오는지가 이 해석의 확인 조건이다.",
+   "confidence": "medium",
+   "factcheck": {
+    "verdict": "pass",
+    "removed": [],
+    "reason": ""
+   },
+   "categoryName": "바이오·FDA·임상",
+   "isHighlight": false
+  },
+  {
+   "ticker": "MANE",
+   "category": 6,
+   "claims": [
+    {
+     "id": "c1",
+     "statement": "근거 없음",
+     "evidence_level": "no_source",
+     "sources": []
+    }
+   ],
+   "company": "Veradermics는 탈모 등 피부·미용 질환 치료제를 개발하는 임상 단계 바이오 기업이다. 아직 제품 매출은 없다.",
+   "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다.",
+   "confidence": "low",
+   "factcheck": {
+    "verdict": "pass",
+    "removed": [],
+    "reason": ""
+   },
+   "categoryName": "암묵적(뉴스 없는 이상거래량)",
+   "isHighlight": false
+  },
+  {
+   "ticker": "MPC",
+   "category": 6,
+   "claims": [
+    {
+     "id": "c1",
+     "statement": "근거 없음",
+     "evidence_level": "no_source",
+     "sources": []
+    }
+   ],
+   "company": "미국 최대 정유사입니다. 원유를 휘발유·경유로 정제해 팔고, 정유 마진(제품값에서 원유값을 뺀 차액)이 이익을 좌우합니다.",
+   "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다.",
+   "confidence": "low",
+   "factcheck": {
+    "verdict": "pass",
+    "removed": [],
+    "reason": ""
+   },
+   "categoryName": "암묵적(뉴스 없는 이상거래량)",
+   "isHighlight": false
+  },
+  {
+   "ticker": "NET",
+   "category": 1,
+   "claims": [
+    {
+     "id": "c3",
+     "statement": "애널리스트는 4분기 매출 성장률이 40% 초반~중반대일 것으로 내다봤다.",
+     "evidence_level": "sourced",
+     "sources": [
+      {
+       "title": "Jefferies upgrades 'AI winner' Cloudflare to Buy",
+       "publisher": "Investing.com (Yahoo Finance)",
+       "url": "https://finance.yahoo.com/technology/ai/articles/jefferies-upgrades-ai-winner-cloudflare-151447693.html",
+       "date": "2026-12-11",
+       "quote": "Q4 growth \"in the low-to-mid 40% range\""
+      }
+     ]
+    }
+   ],
+   "company": "Cloudflare는 기업에 웹사이트 보안·가속과 클라우드 네트워크, 개발자용 서버리스 플랫폼(Workers)을 구독형으로 제공해 돈을 번다. AI 서비스 확산에 따른 트래픽·보안 수요가 성장 동력이다.",
+   "volumeExplanation": "제프리스가 매수 평가를 올렸고, 4분기 성장 가속 전망이 거래를 늘렸다.",
+   "confidence": "medium",
+   "factcheck": {
+    "verdict": "partial",
+    "removed": [
+     "c1",
+     "c2"
+    ],
+    "reason": "c1의 목표주가 '315→500달러' 구체 숫자가 quote에 없음. c2의 개발자 수 '550만/420만 명' 숫자가 quote에 없음. Category 1(어닝)은 실적 발표 근거가 아닌 애널리스트 의견만 있음.",
+    "narrativeFixed": true
+   },
+   "volumeExplanationOriginal": "제프리스가 AI 수혜를 이유로 투자의견을 매수로 올리고 목표주가를 500달러로 높이자 거래량이 평소의 3.8배로 늘었다. 개발자 유입 급증과 4분기 성장 가속 전망이 매수세를 불렀다.",
+   "categoryName": "어닝 서프라이즈/가이던스 상향",
+   "isHighlight": true
+  },
+  {
+   "ticker": "TARS",
+   "category": 6,
+   "claims": [
+    {
+     "id": "c1",
+     "statement": "근거 없음",
+     "evidence_level": "no_source",
+     "sources": []
+    }
+   ],
+   "company": "Tarsus는 눈꺼풀 진드기 염증(데모덱스 안검염) 치료 점안제 XDEMVY를 판매하는 안과 전문 바이오 기업입니다. 제품 판매로 매출이 빠르게 늘고 있습니다.",
+   "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다.",
+   "confidence": "low",
+   "factcheck": {
+    "verdict": "pass",
+    "removed": [],
+    "reason": ""
+   },
+   "categoryName": "암묵적(뉴스 없는 이상거래량)",
+   "isHighlight": false
+  },
+  {
+   "ticker": "CHDN",
+   "category": 6,
+   "claims": [
+    {
+     "id": "c1",
+     "statement": "근거 없음",
+     "evidence_level": "no_source",
+     "sources": []
+    }
+   ],
+   "company": "켄터키 더비로 유명한 경마장을 운영하고, 온라인 경마 베팅과 지역 카지노도 함께 하는 회사입니다. 경마 베팅 수수료와 카지노 매출이 주된 수입입니다.",
+   "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다.",
+   "confidence": "low",
+   "factcheck": {
+    "verdict": "pass",
+    "removed": [],
+    "reason": ""
+   },
+   "categoryName": "암묵적(뉴스 없는 이상거래량)",
+   "isHighlight": false
+  },
+  {
+   "ticker": "RHLD",
+   "category": 6,
+   "claims": [
+    {
+     "id": "c1",
+     "statement": "근거 없음",
+     "evidence_level": "no_source",
+     "sources": []
+    }
+   ],
+   "company": "RHLD는 컴포시큐어(CompoSecure) 등 투자한 회사의 경영을 맡아 관리하고 수수료를 받는 자산운용형 지주회사입니다.",
+   "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다.",
+   "confidence": "low",
+   "factcheck": {
+    "verdict": "pass",
+    "removed": [],
+    "reason": ""
+   },
+   "categoryName": "암묵적(뉴스 없는 이상거래량)",
+   "isHighlight": false
+  },
+  {
+   "ticker": "PSX",
+   "category": 6,
+   "claims": [
+    {
+     "id": "c1",
+     "statement": "근거 없음",
+     "evidence_level": "no_source",
+     "sources": []
+    }
+   ],
+   "company": "Phillips 66은 정유·석유제품 판매, 중간유통(파이프라인 등), 화학, 윤활유 사업으로 돈을 버는 미국 에너지 기업이다.",
+   "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다",
+   "confidence": "low",
+   "factcheck": {
+    "verdict": "pass",
+    "removed": [],
+    "reason": ""
+   },
+   "categoryName": "암묵적(뉴스 없는 이상거래량)",
+   "isHighlight": false
+  },
+  {
+   "ticker": "PVLA",
+   "category": 2,
+   "claims": [
+    {
+     "id": "c1",
+     "statement": "12월 10일 Palvella가 QTORIN 라파마이신을 표피 모반(mTOR 과활성이 원인인 피부 병변)으로 넓히는 새 개발 프로그램을 발표했다.",
+     "evidence_level": "sourced",
+     "sources": [
+      {
+       "title": "Palvella Therapeutics Expands Development of QTORIN™ Rapamycin into mTOR-Driven Epidermal Nevi",
+       "publisher": "GlobeNewswire (Yahoo Finance)",
+       "url": "https://finance.yahoo.com/healthcare/articles/palvella-therapeutics-expands-development-qtorin-123000873.html",
+       "date": "2026-12-10",
+       "quote": "Palvella Therapeutics Inc. announced a new program to expand QTORIN™ rapamycin for the treatment of mTOR-driven epidermal nevi."
+      }
+     ]
+    }
+   ],
+   "company": "Palvella Therapeutics는 희귀 피부질환용 외용 라파마이신 제제 QTORIN을 개발하는 임상 단계 바이오 기업이다. 아직 승인된 제품이 없어 매출이 없다.",
+   "volumeExplanation": "12월 10일 QTORIN 라파마이신의 적응증을 표피 모반으로 넓힌다고 발표했고, 새 시장 기대가 거래량으로 이어진 것으로 보인다. 다만 임상은 2027년 중반에야 시작되므로 단기 실적과는 거리가 있다.",
+   "confidence": "medium",
+   "factcheck": {
+    "verdict": "partial",
+    "removed": [
+     "c2"
+    ],
+    "reason": "c2의 '미국 환자는 3만 명 넘게 추정된다'는 quote에 없음"
+   },
+   "categoryName": "바이오·FDA·임상",
+   "isHighlight": false
+  },
+  {
+   "ticker": "ATEX",
+   "category": 5,
+   "claims": [
+    {
+     "id": "c1",
+     "statement": "위성 사업자들이 저주파 전국 주파수를 사들이면서 Anterix 주파수의 희소가치가 부각됐다. 11월 12일 B. Riley가 목표주가를 86달러에서 103달러로 올렸다.",
+     "evidence_level": "sourced",
+     "sources": [
+      {
+       "title": "Why Anterix Rallied Today",
+       "publisher": "The Motley Fool",
+       "url": "https://www.fool.com/investing/2026/11/12/why-anterix-rallied-today/",
+       "date": "2026-11-12",
+       "quote": "B. Riley upgraded their price target on Anterix from $86 to $103"
+      }
+     ]
+    },
+    {
+     "id": "c2",
+     "statement": "경영진은 전국 단위로 남은 저주파 자산이 Anterix 하나뿐이라고 밝혔다.",
+     "evidence_level": "sourced",
+     "sources": [
+      {
+       "title": "Why Anterix Rallied Today",
+       "publisher": "The Motley Fool",
+       "url": "https://www.fool.com/investing/2026/11/12/why-anterix-rallied-today/",
+       "date": "2026-11-12",
+       "quote": "the number of available nationwide low-band assets is down to one, and it is Anterix"
+      }
+     ]
+    },
+    {
+     "id": "c3",
+     "statement": "11일 거래량 급증 당일의 직접적 뉴스는 확인되지 않았다.",
+     "evidence_level": "no_source",
+     "sources": []
+    }
+   ],
+   "company": "Anterix는 미국 전력·가스 같은 공익기업용 900MHz 대역 주파수를 보유하고, 이를 임대·매각해 돈을 번다. 매출은 아직 분기 200만 달러 안팎으로 작다.",
+   "volumeExplanation": "위성 사업자의 주파수 매입 경쟁으로 희소 주파수 가치가 재평가되며 11월 중순부터 주가가 크게 올랐고 관심이 이어지고 있다. 다만 12월 11일 거래량이 터진 당일의 직접적 뉴스는 확인되지 않았다.",
+   "confidence": "low",
+   "factcheck": {
+    "verdict": "pass",
+    "removed": [],
+    "reason": ""
+   },
+   "categoryName": "매크로·정책·산업 돌파",
+   "isHighlight": true
+  },
+  {
+   "ticker": "SXT",
+   "category": 6,
+   "claims": [
+    {
+     "id": "c1",
+     "statement": "근거 없음",
+     "evidence_level": "no_source",
+     "sources": []
+    }
+   ],
+   "company": "Sensient Technologies는 식품·음료용 색소, 향료, 특수 원료를 만들어 파는 회사다. 식품 제조사에 원료를 공급해 매출을 낸다.",
+   "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다.",
+   "confidence": "low",
+   "factcheck": {
+    "verdict": "pass",
+    "removed": [],
+    "reason": ""
+   },
+   "categoryName": "암묵적(뉴스 없는 이상거래량)",
+   "isHighlight": false
+  },
+  {
+   "ticker": "AWR",
+   "category": 6,
+   "claims": [
+    {
+     "id": "c1",
+     "statement": "근거 없음",
+     "evidence_level": "no_source",
+     "sources": []
+    }
+   ],
+   "company": "American States Water는 캘리포니아 등에서 수도 서비스를 규제 요금으로 공급해 돈을 버는 수도 공기업입니다.",
+   "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다",
+   "confidence": "low",
+   "factcheck": {
+    "verdict": "pass",
+    "removed": [],
+    "reason": ""
+   },
+   "categoryName": "암묵적(뉴스 없는 이상거래량)",
+   "isHighlight": false
+  },
+  {
+   "ticker": "AZO",
+   "category": 1,
+   "claims": [
+    {
+     "id": "c1",
+     "statement": "오토존이 12월 8일 회계 1분기 실적을 발표했고, 이익과 매출이 시장 예상치를 웃돌았다.",
+     "evidence_level": "sourced",
+     "sources": [
+      {
+       "title": "AutoZone (AZO) Surpasses Q1 Earnings and Revenue Estimates",
+       "publisher": "Zacks (Nasdaq)",
+       "url": "https://www.nasdaq.com/articles/autozone-azo-surpasses-q1-earnings-and-revenue-estimates",
+       "date": "2026-12-08",
+       "quote": "AutoZone (AZO) Surpasses Q1 Earnings and Revenue Estimates"
+      }
+     ]
+    },
+    {
+     "id": "c2",
+     "statement": "소매(DIY)와 상업(정비소 대상) 매출이 함께 늘어 실적을 끌어올렸다.",
+     "evidence_level": "sourced",
+     "sources": [
+      {
+       "title": "AZO Q1 Earnings Beat Estimates as DIY and Commercial Sales Grow",
+       "publisher": "Zacks (Nasdaq)",
+       "url": "https://www.nasdaq.com/articles/azo-q1-earnings-beat-estimates-diy-and-commercial-sales-grow",
+       "date": "2026-12-09",
+       "quote": "AZO Q1 Earnings Beat Estimates as DIY and Commercial Sales Grow"
+      }
+     ]
+    },
+    {
+     "id": "c3",
+     "statement": "실적 직후 여러 증권사가 목표주가를 낮췄다. 매장 확대 비용 부담이 거론돼 상승 폭에는 부담이 됐다.",
+     "evidence_level": "sourced",
+     "sources": [
+      {
+       "title": "AZO Q1 Earnings Call Maps Costs of Faster Store Growth",
+       "publisher": "Zacks (Nasdaq)",
+       "url": "https://www.nasdaq.com/articles/azo-q1-earnings-call-maps-costs-faster-store-growth",
+       "date": "2026-12-09",
+       "quote": "AZO Q1 Earnings Call Maps Costs of Faster Store Growth"
+      }
+     ]
+    }
+   ],
+   "company": "오토존은 미국 최대 자동차 부품 소매업체로, 일반 소비자와 정비소에 부품을 판다. 매장 수를 늘리며 매출을 키우고 있다.",
+   "volumeExplanation": "12월 8일 발표한 회계 1분기 실적이 예상치를 웃돌아 거래가 늘었다. 이후 증권사들이 목표주가를 낮추며 매매가 이어졌다. 실적 발표 때문에 거래가 늘었다고 보기 어려울 만큼 이후 흐름은 엇갈렸다.",
+   "confidence": "medium",
+   "factcheck": {
+    "verdict": "pass",
+    "removed": [],
+    "reason": ""
+   },
+   "categoryName": "어닝 서프라이즈/가이던스 상향",
+   "isHighlight": true
+  },
+  {
+   "ticker": "HNGE",
+   "category": 6,
+   "claims": [
+    {
+     "id": "c1",
+     "statement": "근거 없음",
+     "evidence_level": "no_source",
+     "sources": []
+    }
+   ],
+   "company": "Hinge Health는 허리·관절 통증을 앱과 웨어러블로 관리해 주는 디지털 물리치료 서비스를 기업·보험사에 제공하고 돈을 번다.",
+   "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다.",
+   "confidence": "low",
+   "factcheck": {
+    "verdict": "pass",
+    "removed": [],
+    "reason": ""
+   },
+   "categoryName": "암묵적(뉴스 없는 이상거래량)",
+   "isHighlight": false
+  },
+  {
+   "ticker": "CHEF",
+   "category": 6,
+   "claims": [
+    {
+     "id": "c1",
+     "statement": "근거 없음",
+     "evidence_level": "no_source",
+     "sources": []
+    }
+   ],
+   "company": "식당·셰프에게 식자재와 특산 식품을 유통하는 미국 도매업체입니다. 레스토랑과 호텔 등에 납품하며 매출을 올립니다.",
+   "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다.",
+   "confidence": "low",
+   "factcheck": {
+    "verdict": "pass",
+    "removed": [],
+    "reason": "근거 없음이 명시된 category 6 항목, 정상"
+   },
+   "categoryName": "암묵적(뉴스 없는 이상거래량)",
+   "isHighlight": false
+  },
+  {
+   "ticker": "DNTH",
+   "category": 2,
+   "claims": [
+    {
+     "id": "c1",
+     "statement": "12월 9일 임상 2상에서 claseprubart가 다발성 운동신경병증 환자의 악력을 통계적으로 유의하게 개선하고 증상 악화를 막았다고 발표했다.",
+     "evidence_level": "sourced",
+     "sources": [
+      {
+       "title": "Dianthus Therapeutics announces positive data for claseprubart from the Phase 2 MoMeNtum trial",
+       "publisher": "Fintel (Nasdaq)",
+       "url": "https://www.nasdaq.com/articles/dianthus-therapeutics-announces-positive-data-claseprubart-phase-2-momentum-trial",
+       "date": "2026-12-09",
+       "quote": "DIANTHUS THERAPEUTICS ANNOUNCES POSITIVE DATA FOR CLASEPRUBART FROM THE PHASE 2 MOMENTUM TRIAL IN MULTIFOCAL MOTOR NEUROPATHY, WITH STATISTICALLY SIGNIFICANT IMPROVEMENTS IN GRIP STRENGTH AND PREVENTION OF CLINICAL DETERIORATION"
+      }
+     ]
+    },
+    {
+     "id": "c2",
+     "statement": "데이터 발표 직후 주가가 21% 올랐고, 회사는 곧바로 3억 달러 규모 공모(새 주식 발행)에 나섰다.",
+     "evidence_level": "sourced",
+     "sources": [
+      {
+       "title": "Dianthus Stock Soars 21% on a Trial Win, Then Moves to Sell $300 Million of Shares",
+       "publisher": "24/7 Wall St. (Yahoo)",
+       "url": "https://finance.yahoo.com/markets/stocks/articles/dianthus-stock-soars-21-trial-205214518.html",
+       "date": "2026-12-10",
+       "quote": "Dianthus Stock Soars 21% on a Trial Win, Then Moves to Sell $300 Million of Shares"
+      }
+     ]
+    },
+    {
+     "id": "c3",
+     "statement": "12월 11일 공모 규모를 3억5천만 달러로 늘려 주당 90달러에 확정했다. 새 주식 물량이 대거 거래되며 거래량이 늘었다.",
+     "evidence_level": "sourced",
+     "sources": [
+      {
+       "title": "Dianthus Therapeutics (DNTH) Prices Upsized $350 Mln Stock Offering At $90 Per Share",
+       "publisher": "RTTNews (Nasdaq)",
+       "url": "https://www.nasdaq.com/articles/dianthus-therapeutics-dnth-prices-upsized-350-mln-stock-offering-90-share",
+       "date": "2026-12-11",
+       "quote": "Dianthus Therapeutics (DNTH) Prices Upsized $350 Mln Stock Offering At $90 Per Share"
+      }
+     ]
+    }
+   ],
+   "company": "Dianthus Therapeutics는 자가면역·신경근 질환용 항체 신약(claseprubart)을 개발하는 임상 단계 바이오 기업이다. 아직 의미 있는 매출은 없고 투자금으로 개발을 이어간다.",
+   "volumeExplanation": "12월 9일 임상 2상 성공 발표로 주가가 급등했고, 이어 3억 달러 공모를 알린 뒤 12월 11일 3억5천만 달러로 늘려 주당 90달러에 확정했다. 호재 직후 대규모 신주 발행이 겹치며 거래가 크게 늘었다.",
+   "confidence": "high",
+   "factcheck": {
+    "verdict": "pass",
+    "removed": [],
+    "reason": "모든 주장의 숫자·날짜가 출처 제목·quote와 일치: c1 임상 2상(12-09)·악력 개선·통계유의성, c2 주가 21% 상승·3억 달러 공모, c3 공모 3.5억 달러(350M)·주당 90달러·12-11. Category 2 적절"
+   },
+   "categoryName": "바이오·FDA·임상",
+   "isHighlight": false
+  },
+  {
+   "ticker": "VRSK",
+   "category": 6,
+   "claims": [
+    {
+     "id": "c1",
+     "statement": "근거 없음",
+     "evidence_level": "no_source",
+     "sources": []
+    }
+   ],
+   "company": "Verisk는 보험사 등에 보험 사기·위험 평가용 데이터와 분석 소프트웨어를 구독 형태로 판매해 돈을 버는 회사입니다.",
+   "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다.",
+   "confidence": "low",
+   "factcheck": {
+    "verdict": "pass",
+    "removed": [],
+    "reason": "근거 없음이 명시된 category 6 항목, 정상"
+   },
+   "categoryName": "암묵적(뉴스 없는 이상거래량)",
+   "isHighlight": false
+  },
+  {
+   "ticker": "MGRT",
+   "category": 6,
+   "claims": [
+    {
+     "id": "c1",
+     "statement": "근거 없음",
+     "evidence_level": "no_source",
+     "sources": []
+    }
+   ],
+   "company": "Mega Fortune Company는 나스닥에 상장된 정보기술 서비스 업체로, 2025년 7월 1,500만 달러 규모 공모로 상장했다. 사업별 매출 구조는 확인된 자료가 없다.",
+   "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다.",
+   "confidence": "low",
+   "factcheck": {
+    "verdict": "pass",
+    "removed": [],
+    "reason": "근거 없음이 명시된 category 6 항목, 정상"
+   },
+   "categoryName": "암묵적(뉴스 없는 이상거래량)",
+   "isHighlight": false
+  },
+  {
+   "ticker": "TPC",
+   "category": 6,
+   "claims": [
+    {
+     "id": "c1",
+     "statement": "근거 없음",
+     "evidence_level": "no_source",
+     "sources": []
+    }
+   ],
+   "company": "Tutor Perini는 미국에서 교량·고속도로·건물 같은 대형 토목·건설 공사를 수주해 공사 대금으로 돈을 법니다.",
+   "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다.",
+   "confidence": "low",
+   "factcheck": {
+    "verdict": "pass",
+    "removed": [],
+    "reason": "근거 없음이 명시된 category 6 항목, 정상"
+   },
+   "categoryName": "암묵적(뉴스 없는 이상거래량)",
+   "isHighlight": false
+  },
+  {
+   "ticker": "HWKN",
+   "category": 6,
+   "claims": [
+    {
+     "id": "c1",
+     "statement": "근거 없음",
+     "evidence_level": "no_source",
+     "sources": []
+    }
+   ],
+   "company": "Hawkins는 수처리용 화학물질과 산업용 특수 화학제품을 만들어 파는 회사입니다. 상하수도 사업자와 산업 고객이 주 고객입니다.",
+   "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다",
+   "confidence": "low",
+   "factcheck": {
+    "verdict": "pass",
+    "removed": [],
+    "reason": "Category 6, 뉴스 없음이 명확하고 일관성 있음"
+   },
+   "categoryName": "암묵적(뉴스 없는 이상거래량)",
+   "isHighlight": false
+  },
+  {
+   "ticker": "KNSA",
+   "category": 3,
+   "claims": [
+    {
+     "id": "c1",
+     "statement": "12월 10일 Kiniksa가 AC Immune의 NLRP3 억제제(염증 반응을 일으키는 단백질을 막는 신약 후보) 후보군을 사들이는 라이선스 계약을 발표했다. 총 규모는 최대 8억 1,800만 달러이고, 발표 당일 주가가 올랐다.",
+     "evidence_level": "sourced",
+     "sources": [
+      {
+       "title": "Kiniksa(KNSA) In-Licenses AC Immune's NLRP3 Inhibitors In Deal Worth Up To $818 Mln; Stock Up",
+       "publisher": "RTTNews (Nasdaq)",
+       "url": "https://www.nasdaq.com/articles/kiniksaknsa-licenses-ac-immunes-nlrp3-inhibitors-deal-worth-818-mln-stock",
+       "date": "2026-12-10",
+       "quote": "Kiniksa(KNSA) In-Licenses AC Immune's NLRP3 Inhibitors In Deal Worth Up To $818 Mln; Stock Up"
+      }
+     ]
+    }
+   ],
+   "company": "Kiniksa는 심낭염(심장을 감싼 막의 염증) 치료제 ARCALYST 등을 파는 바이오 제약사다. 최근 분기 매출이 1년 전보다 50% 넘게 늘며 흑자 폭을 키우고 있다.",
+   "volumeExplanation": "12월 10일 AC Immune의 염증 억제 신약 후보군을 최대 8억 1,800만 달러 규모로 들여오는 계약을 발표했고 발표 당일 주가가 올랐다.",
+   "confidence": "medium",
+   "factcheck": {
+    "verdict": "partial",
+    "removed": [
+     "c2"
+    ],
+    "reason": "c2는 quote에 실적 숫자가 없음(지침: 숫자가 quote에 실제로 있는가?). volumeExplanation의 2.15배 거래량과 임상 진행 미래 예측도 근거 없음",
+    "narrativeFixed": true
+   },
+   "volumeExplanationOriginal": "12월 10일 AC Immune의 염증 억제 신약 후보군을 최대 8억 1,800만 달러 규모로 들여오는 계약을 발표했다. 신규 파이프라인 기대가 매수세를 불러 거래량이 평소의 2.15배로 늘었다. 이 계약의 임상 진행과 후속 성과가 확인되면 이 해석이 맞는다.",
+   "categoryName": "대형 파트너십·공급계약",
+   "isHighlight": false
+  },
+  {
+   "ticker": "KOD",
+   "category": 6,
+   "claims": [
+    {
+     "id": "c1",
+     "statement": "근거 없음",
+     "evidence_level": "no_source",
+     "sources": []
+    }
+   ],
+   "company": "Kodiak Sciences는 눈 속에 주사하는 망막 질환 바이오 신약을 개발하는 임상 단계 회사다. 아직 팔리는 제품이 없어 매출이 없다.",
+   "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다.",
+   "confidence": "low",
+   "factcheck": {
+    "verdict": "pass",
+    "removed": [],
+    "reason": "Category 6, 뉴스 없음이 명확하고 일관성 있음"
+   },
+   "categoryName": "암묵적(뉴스 없는 이상거래량)",
+   "isHighlight": false
+  },
+  {
+   "ticker": "RHP",
+   "category": 6,
+   "claims": [
+    {
+     "id": "c1",
+     "statement": "근거 없음",
+     "evidence_level": "no_source",
+     "sources": []
+    }
+   ],
+   "company": "Ryman Hospitality는 내슈빌 Gaylord Opryland 등 대형 단체 회의용 호텔 리조트를 소유·운영하는 호텔 리츠입니다. 그랜드 올 오프리 등 엔터테인먼트 사업도 70% 지분으로 갖고 있습니다.",
+   "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다.",
+   "confidence": "low",
+   "factcheck": {
+    "verdict": "pass",
+    "removed": [],
+    "reason": "Category 6, 뉴스 없음이 명확하고 일관성 있음"
+   },
+   "categoryName": "암묵적(뉴스 없는 이상거래량)",
+   "isHighlight": false
+  },
+  {
+   "ticker": "UAL",
+   "category": 6,
+   "claims": [
+    {
+     "id": "c1",
+     "statement": "근거 없음",
+     "evidence_level": "no_source",
+     "sources": []
+    }
+   ],
+   "company": "유나이티드항공(UAL)은 미국 대형 항공사로, 여객 운송 운임과 부대 서비스로 돈을 번다.",
+   "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다.",
+   "confidence": "low",
+   "factcheck": {
+    "verdict": "pass",
+    "removed": [],
+    "reason": "Category 6, 뉴스 없음이 명확하고 일관성 있음"
+   },
+   "categoryName": "암묵적(뉴스 없는 이상거래량)",
+   "isHighlight": false
+  },
+  {
+   "ticker": "ORKA",
+   "category": 2,
+   "claims": [
+    {
+     "id": "c1",
+     "statement": "오루카는 12월 14일 건선 임상(EVERLAST-A) 52주차 결과를 발표하겠다고 12월 11일 알렸다.",
+     "evidence_level": "sourced",
+     "sources": [
+      {
+       "title": "Oruka Therapeutics to Host Conference Call to Report Week 52 Data for ORKA-001 from the EVERLAST-A Trial on December 14, 2026",
+       "publisher": "GlobeNewswire (Yahoo Finance)",
+       "url": "https://finance.yahoo.com/healthcare/articles/oruka-therapeutics-host-conference-call-210100315.html",
+       "date": "2026-12-11",
+       "quote": "Oruka Therapeutics to Host Conference Call to Report Week 52 Data for ORKA-001 from the EVERLAST-A Trial on December 14, 2026"
+      }
+     ]
+    },
+    {
+     "id": "c2",
+     "statement": "회사는 11월에 52주 데이터를 12월에 내고 2027년 3상을 시작할 계획이라고 밝혔었다.",
+     "evidence_level": "sourced",
+     "sources": [
+      {
+       "title": "Oruka Expects ORKA-001 52-Week Data In December; Phase 3 Start Planned For 2027",
+       "publisher": "RTTNews (Nasdaq)",
+       "url": "https://www.nasdaq.com/articles/oruka-expects-orka-001-52-week-data-december-phase-3-start-planned-2027",
+       "date": "2026-11-10",
+       "quote": "Oruka Expects ORKA-001 52-Week Data In December; Phase 3 Start Planned For 2027"
+      }
+     ]
+    }
+   ],
+   "company": "오루카 테라퓨틱스는 건선 등 면역질환 치료제 ORKA-001을 개발하는 바이오 기업이다. 아직 매출은 없고 임상 결과가 주가를 좌우한다.",
+   "volumeExplanation": "12월 11일 회사가 12월 14일 52주차 건선 임상 결과 발표를 공지하면서 발표 전 매수세가 몰려 거래량이 평소의 2배 넘게 늘었다.",
+   "confidence": "medium",
+   "factcheck": {
+    "verdict": "partial",
+    "removed": [
+     "c3"
+    ],
+    "reason": "Claim c3 statement의 '28주차'가 출처 제목과 quote에 명시되지 않음",
+    "narrativeFixed": true
+   },
+   "volumeExplanationOriginal": "12월 11일 회사가 12월 14일 52주차 건선 임상 결과 발표를 공지하면서 발표 전 매수세가 몰려 거래량이 평소의 2배 넘게 늘었다. 앞선 28주차 데이터가 좋았던 만큼 장기 유지 효과가 확인되면 이 이야기가 맞고, 약해지면 틀린 것이다.",
+   "categoryName": "바이오·FDA·임상",
+   "isHighlight": false
+  },
+  {
+   "ticker": "SAFT",
+   "category": 6,
+   "claims": [
+    {
+     "id": "c1",
+     "statement": "근거 없음",
+     "evidence_level": "no_source",
+     "sources": []
+    }
+   ],
+   "company": "Safety Insurance는 미국 매사추세츠주 중심으로 자동차보험 등 손해보험을 파는 회사입니다. 보험료 수입과 투자 수익으로 돈을 벌고, 분기마다 배당을 줍니다.",
+   "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다.",
+   "confidence": "low",
+   "factcheck": {
+    "verdict": "pass",
+    "removed": [],
+    "reason": "근거 없음 분류 적절, category 6 타당"
+   },
+   "categoryName": "암묵적(뉴스 없는 이상거래량)",
+   "isHighlight": false
+  },
+  {
+   "ticker": "PFGC",
+   "category": 6,
+   "claims": [
+    {
+     "id": "c1",
+     "statement": "근거 없음",
+     "evidence_level": "no_source",
+     "sources": []
+    }
+   ],
+   "company": "PFGC(Performance Food Group)는 식당·편의점·특수 유통업체에 식자재와 식품 관련 제품을 공급하는 북미 식품 유통 회사다. 푸드서비스, 편의점, 특수 유통 세 사업부에서 매출을 낸다.",
+   "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다.",
+   "confidence": "low",
+   "factcheck": {
+    "verdict": "pass",
+    "removed": [],
+    "reason": "근거 없음 분류 적절, category 6 타당"
+   },
+   "categoryName": "암묵적(뉴스 없는 이상거래량)",
+   "isHighlight": false
+  },
+  {
+   "ticker": "UTMD",
+   "category": 6,
+   "claims": [
+    {
+     "id": "c1",
+     "statement": "근거 없음",
+     "evidence_level": "no_source",
+     "sources": []
+    }
+   ],
+   "company": "UTMD(Utah Medical Products)는 산부인과·신생아 치료용 일회용 의료기기를 만들어 병원에 판매해 돈을 버는 소형 의료기기 회사입니다.",
+   "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다.",
+   "confidence": "low",
+   "factcheck": {
+    "verdict": "pass",
+    "removed": [],
+    "reason": "근거 없음 분류 적절, category 6 타당"
+   },
+   "categoryName": "암묵적(뉴스 없는 이상거래량)",
+   "isHighlight": false
+  },
+  {
+   "ticker": "FSS",
+   "category": 6,
+   "claims": [
+    {
+     "id": "c1",
+     "statement": "근거 없음",
+     "evidence_level": "no_source",
+     "sources": []
+    }
+   ],
+   "company": "Federal Signal은 지자체·정부·산업 고객에게 청소차, 하수관 세척 장비, 경광등·사이렌 같은 특수 차량과 안전 장비를 만들어 판다.",
+   "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다.",
+   "confidence": "low",
+   "factcheck": {
+    "verdict": "pass",
+    "removed": [],
+    "reason": "근거 없음 분류 적절, category 6 타당"
+   },
+   "categoryName": "암묵적(뉴스 없는 이상거래량)",
+   "isHighlight": false
+  },
+  {
+   "ticker": "DAL",
+   "category": 6,
+   "claims": [
+    {
+     "id": "c1",
+     "statement": "근거 없음",
+     "evidence_level": "no_source",
+     "sources": []
+    }
+   ],
+   "company": "델타항공은 미국 최대급 항공사로, 여객 운임과 프리미엄 좌석, 아메리칸 익스프레스 제휴 마일리지 수익으로 돈을 법니다.",
+   "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다.",
+   "confidence": "low",
+   "factcheck": {
+    "verdict": "pass",
+    "removed": [],
+    "reason": ""
+   },
+   "categoryName": "암묵적(뉴스 없는 이상거래량)",
+   "isHighlight": false
+  },
+  {
+   "ticker": "ECO",
+   "category": 6,
+   "claims": [
+    {
+     "id": "c1",
+     "statement": "근거 없음",
+     "evidence_level": "no_source",
+     "sources": []
+    }
+   ],
+   "company": "Okeanis Eco Tankers는 초대형 원유 운반선(VLCC)과 수에즈막스 유조선 14척을 굴려 운임으로 돈을 버는 그리스 해운사입니다.",
+   "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다.",
+   "confidence": "low",
+   "factcheck": {
+    "verdict": "pass",
+    "removed": [],
+    "reason": ""
+   },
+   "categoryName": "암묵적(뉴스 없는 이상거래량)",
+   "isHighlight": false
+  },
+  {
+   "ticker": "CPA",
+   "category": 6,
+   "claims": [
+    {
+     "id": "c1",
+     "statement": "근거 없음",
+     "evidence_level": "no_source",
+     "sources": []
+    }
+   ],
+   "company": "파나마 코파항공을 운영하는 중남미 항공사로, 파나마시티 허브를 거쳐 중남미 노선 승객·화물 운임으로 돈을 법니다.",
+   "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다",
+   "confidence": "low",
+   "factcheck": {
+    "verdict": "pass",
+    "removed": [],
+    "reason": ""
+   },
+   "categoryName": "암묵적(뉴스 없는 이상거래량)",
+   "isHighlight": false
+  },
+  {
+   "ticker": "MHK",
+   "category": 6,
+   "claims": [
+    {
+     "id": "c1",
+     "statement": "근거 없음",
+     "evidence_level": "no_source",
+     "sources": []
+    }
+   ],
+   "company": "모호크 인더스트리는 카펫·타일·마루 같은 바닥재를 만들어 파는 세계 최대 바닥재 제조사입니다.",
+   "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다.",
+   "confidence": "low",
+   "factcheck": {
+    "verdict": "pass",
+    "removed": [],
+    "reason": ""
+   },
+   "categoryName": "암묵적(뉴스 없는 이상거래량)",
+   "isHighlight": false
+  },
+  {
+   "ticker": "ADC",
+   "category": 6,
+   "claims": [
+    {
+     "id": "c1",
+     "statement": "근거 없음",
+     "evidence_level": "no_source",
+     "sources": []
+    }
+   ],
+   "company": "Agree Realty는 월마트·타깃 같은 대형 소매업체에 건물을 장기 임대하고 임대료를 받는 리츠(부동산 투자 회사)입니다.",
+   "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다.",
+   "confidence": "low",
+   "factcheck": {
+    "verdict": "pass",
+    "removed": [],
+    "reason": ""
+   },
+   "categoryName": "암묵적(뉴스 없는 이상거래량)",
+   "isHighlight": false
+  },
+  {
+   "ticker": "CPK",
+   "category": 6,
+   "claims": [
+    {
+     "id": "c1",
+     "statement": "근거 없음",
+     "evidence_level": "no_source",
+     "sources": []
+    }
+   ],
+   "company": "Chesapeake Utilities는 미국 동부에서 천연가스를 공급하는 가스 유틸리티 회사입니다. 규제를 받는 가스 사업과 에너지 전송 사업에서 수익을 냅니다.",
+   "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다.",
+   "confidence": "low",
+   "factcheck": {
+    "verdict": "pass",
+    "removed": [],
+    "reason": "근거 없음이 명확하고 category 6 적절"
+   },
+   "categoryName": "암묵적(뉴스 없는 이상거래량)",
+   "isHighlight": false
+  },
+  {
+   "ticker": "MANH",
+   "category": 6,
+   "claims": [
+    {
+     "id": "c1",
+     "statement": "근거 없음",
+     "evidence_level": "no_source",
+     "sources": []
+    }
+   ],
+   "company": "Manhattan Associates는 물류·재고·주문 관리용 공급망 소프트웨어를 기업에 판매하고, 구독과 서비스 계약으로 돈을 법니다.",
+   "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다.",
+   "confidence": "low",
+   "factcheck": {
+    "verdict": "pass",
+    "removed": [],
+    "reason": "근거 없음이 명확하고 category 6 적절"
+   },
+   "categoryName": "암묵적(뉴스 없는 이상거래량)",
+   "isHighlight": false
+  },
+  {
+   "ticker": "PSMT",
+   "category": 6,
+   "claims": [
+    {
+     "id": "c1",
+     "statement": "근거 없음",
+     "evidence_level": "no_source",
+     "sources": []
+    }
+   ],
+   "company": "PriceSmart는 중미·카리브 지역에서 회원제 창고형 할인매장을 운영해 회비와 상품 판매로 돈을 번다.",
+   "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다.",
+   "confidence": "low",
+   "factcheck": {
+    "verdict": "pass",
+    "removed": [],
+    "reason": "근거 없음이 명확하고 category 6 적절"
+   },
+   "categoryName": "암묵적(뉴스 없는 이상거래량)",
+   "isHighlight": false
+  },
+  {
+   "ticker": "EG",
+   "category": 6,
+   "claims": [
+    {
+     "id": "c1",
+     "statement": "12월 11일 KBW가 Everest 투자의견을 아웃퍼폼에서 마켓퍼폼으로 내렸고 목표가는 450달러로 제시했다. 호재가 아니라 악재성 뉴스다.",
+     "evidence_level": "sourced",
+     "sources": [
+      {
+       "title": "Keefe, Bruyette & Woods Downgrades Everest to Market Perform From Outperform, Price Target is $450",
+       "publisher": "MT Newswires (Yahoo Finance)",
+       "url": "https://finance.yahoo.com/markets/stocks/articles/keefe-bruyette-woods-downgrades-everest-124019986.html",
+       "date": "2026-12-11",
+       "quote": "Keefe, Bruyette & Woods Downgrades Everest to Market Perform From Outperform, Price Target is $450"
+      }
+     ]
+    },
+    {
+     "id": "c2",
+     "statement": "하향 당일 주가는 약 3% 하락했다.",
+     "evidence_level": "sourced",
+     "sources": [
+      {
+       "title": "Everest Group Shares Fall After Keefe, Bruyette & Woods Downgrade",
+       "publisher": "MT Newswires (Yahoo Finance)",
+       "url": "https://finance.yahoo.com/markets/stocks/articles/everest-group-shares-fall-keefe-205734510.html",
+       "date": "2026-12-11",
+       "quote": "Everest Group shares fell 3% in Friday trading after Keefe, Bruyette & Woods downgraded the sto"
+      }
+     ]
+    }
+   ],
+   "company": "Everest Group은 보험사가 위험을 나눠 맡기는 재보험을 주로 파는 버뮤다 기반 보험·재보험 회사입니다. 보험료 수입과 투자 수익으로 돈을 법니다.",
+   "volumeExplanation": "12월 11일 KBW가 투자의견을 한 단계 내리자 주가가 3% 빠졌고, 거래량도 평소보다 늘었다. 매수 호재는 확인되지 않았고 하향 조정에 따른 매물이 늘어난 쪽에 가깝다.",
+   "confidence": "medium",
+   "factcheck": {
+    "verdict": "partial",
+    "removed": [],
+    "reason": "category 6(뉴스 없음)으로 분류했으나, KBW 하향이라는 명확한 뉴스 근거가 있음. ④(뉴스/리서치)로 수정 필요. volumeExplanation이 이미 뉴스를 명시하므로 category만 정정"
+   },
+   "categoryName": "암묵적(뉴스 없는 이상거래량)",
+   "isHighlight": false
+  },
+  {
+   "ticker": "WTS",
+   "category": 6,
+   "claims": [
+    {
+     "id": "c1",
+     "statement": "근거 없음",
+     "evidence_level": "no_source",
+     "sources": []
+    }
+   ],
+   "company": "Watts Water Technologies는 건물용 수도·배관 밸브, 수질 정화·온수 설비 등을 만들어 파는 산업재 기업입니다.",
+   "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다.",
+   "confidence": "low",
+   "factcheck": {
+    "verdict": "pass",
+    "removed": [],
+    "reason": "근거 없음이 명확하고 category 6 적절"
+   },
+   "categoryName": "암묵적(뉴스 없는 이상거래량)",
+   "isHighlight": false
+  },
+  {
+   "ticker": "CRVL",
+   "category": 6,
+   "claims": [
+    {
+     "id": "c1",
+     "statement": "근거 없음",
+     "evidence_level": "no_source",
+     "sources": []
+    }
+   ],
+   "company": "CorVel은 산업재해·자동차보험 등의 보험금 청구 처리와 의료비 관리 서비스를 기업·보험사에 제공해 수수료로 돈을 버는 회사입니다.",
+   "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다.",
+   "confidence": "low",
+   "factcheck": {
+    "verdict": "pass",
+    "removed": [],
+    "reason": ""
+   },
+   "categoryName": "암묵적(뉴스 없는 이상거래량)",
+   "isHighlight": false
+  },
+  {
+   "ticker": "SAM",
+   "category": 6,
+   "claims": [
+    {
+     "id": "c1",
+     "statement": "근거 없음",
+     "evidence_level": "no_source",
+     "sources": []
+    }
+   ],
+   "company": "Boston Beer는 사무엘 애덤스 맥주와 트룰리 하드 셀처 등을 만들어 파는 미국 맥주 회사입니다. 도매상을 거쳐 마트·식당에 공급해 돈을 법니다.",
+   "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다.",
+   "confidence": "low",
+   "factcheck": {
+    "verdict": "pass",
+    "removed": [],
+    "reason": ""
+   },
+   "categoryName": "암묵적(뉴스 없는 이상거래량)",
+   "isHighlight": false
+  },
+  {
+   "ticker": "DORM",
+   "category": 6,
+   "claims": [
+    {
+     "id": "c1",
+     "statement": "근거 없음",
+     "evidence_level": "no_source",
+     "sources": []
+    }
+   ],
+   "company": "Dorman Products는 자동차 교체용 부품과 정비용 제품을 정비소·소매점에 공급해 돈을 번다.",
+   "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다.",
+   "confidence": "low",
+   "factcheck": {
+    "verdict": "pass",
+    "removed": [],
+    "reason": ""
+   },
+   "categoryName": "암묵적(뉴스 없는 이상거래량)",
+   "isHighlight": false
+  },
+  {
+   "ticker": "MIDD",
+   "category": 6,
+   "claims": [
+    {
+     "id": "c1",
+     "statement": "근거 없음",
+     "evidence_level": "no_source",
+     "sources": []
+    }
+   ],
+   "company": "Middleby는 식당·식품 가공업체에 쓰는 상업용 주방 장비와 식품 가공 설비를 만들어 파는 회사입니다.",
+   "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다",
+   "confidence": "low",
+   "factcheck": {
+    "verdict": "pass",
+    "removed": [],
+    "reason": ""
+   },
+   "categoryName": "암묵적(뉴스 없는 이상거래량)",
+   "isHighlight": false
+  },
+  {
+   "ticker": "RPM",
+   "category": 6,
+   "claims": [
+    {
+     "id": "c1",
+     "statement": "근거 없음",
+     "evidence_level": "no_source",
+     "sources": []
+    }
+   ],
+   "company": "RPM은 건축·산업용 방수재, 코팅, 실란트, 특수 페인트를 만들어 파는 화학 회사입니다. 대표 브랜드로 러스트올리움 등이 있고, 매출은 건설·보수 시장에서 나옵니다.",
+   "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다.",
+   "confidence": "low",
+   "factcheck": {
+    "verdict": "pass",
+    "removed": [],
+    "reason": ""
+   },
+   "categoryName": "암묵적(뉴스 없는 이상거래량)",
+   "isHighlight": false
+  },
+  {
+   "ticker": "MSCI",
+   "category": 6,
+   "claims": [
+    {
+     "id": "c1",
+     "statement": "근거 없음",
+     "evidence_level": "no_source",
+     "sources": []
+    }
+   ],
+   "company": "MSCI는 주식·채권 지수와 투자 분석 소프트웨어를 기관 투자자에게 구독 형태로 팔아 돈을 버는 금융 데이터 회사입니다. 자산운용사가 지수 연동 상품에 내는 사용료도 주요 수입원입니다.",
+   "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다.",
+   "confidence": "low",
+   "factcheck": {
+    "verdict": "pass",
+    "removed": [],
+    "reason": ""
+   },
+   "categoryName": "암묵적(뉴스 없는 이상거래량)",
+   "isHighlight": false
+  },
+  {
+   "ticker": "LCII",
+   "category": 6,
+   "claims": [
+    {
+     "id": "c1",
+     "statement": "최근 거래일에 맞는 새 호재는 확인되지 않았다. 다만 Patrick Industries와의 전액 주식 합병이 11월 18일 주주총회에서 승인됐고 2027년 상반기 완료가 예상돼, 합병 차익을 노린 거래가 배경일 수 있다.",
+     "evidence_level": "sourced",
+     "sources": [
+      {
+       "title": "LCI Industries 8-K (주주총회 표결 결과)",
+       "publisher": "SEC EDGAR",
+       "url": "https://www.sec.gov/Archives/edgar/data/763744/000076374426000131/lcii-20261118.htm",
+       "date": "2026-11-18",
+       "quote": "Subject to the satisfaction of those conditions, the Company currently expects the Merger to close in the first half of 2027."
+      }
+     ]
+    }
+   ],
+   "company": "LCI Industries는 레저용 차량(RV)과 트레일러에 들어가는 부품을 만들어 파는 회사다. 현재 Patrick Industries와의 합병이 진행 중이다.",
+   "volumeExplanation": "거래량은 평소의 1.43배로 큰 폭은 아니고, 당일 직접 원인이 된 뉴스는 찾지 못했다. 11월 18일 승인된 Patrick Industries와의 합병이 배경일 수 있으나, 합병 성사 여부와 완료 일정이 확인돼야 이 해석이 맞는지 알 수 있다.",
+   "confidence": "low",
+   "factcheck": {
+    "verdict": "pass",
+    "removed": [],
+    "reason": ""
+   },
+   "categoryName": "암묵적(뉴스 없는 이상거래량)",
+   "isHighlight": false
+  },
+  {
+   "ticker": "MGRC",
+   "category": 6,
+   "claims": [
+    {
+     "id": "c1",
+     "statement": "근거 없음",
+     "evidence_level": "no_source",
+     "sources": []
+    }
+   ],
+   "company": "McGrath RentCorp는 이동식 사무실, 모듈 건물, 시험·측정 장비를 빌려주고 임대료로 돈을 버는 회사입니다.",
+   "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다.",
+   "confidence": "low",
+   "factcheck": {
+    "verdict": "pass",
+    "removed": [],
+    "reason": ""
+   },
+   "categoryName": "암묵적(뉴스 없는 이상거래량)",
+   "isHighlight": false
+  },
+  {
+   "ticker": "GSAT",
+   "category": 6,
+   "claims": [
+    {
+     "id": "c1",
+     "statement": "근거 없음",
+     "evidence_level": "no_source",
+     "sources": []
+    }
+   ],
+   "company": "위성 통신 회사로, 위성 전화·사물인터넷(IoT) 기기 서비스 이용료와 장비 판매로 돈을 번다.",
+   "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다.",
+   "confidence": "low",
+   "factcheck": {
+    "verdict": "pass",
+    "removed": [],
+    "reason": ""
+   },
+   "categoryName": "암묵적(뉴스 없는 이상거래량)",
+   "isHighlight": false
+  },
+  {
+   "ticker": "FORTY",
+   "category": 6,
+   "claims": [
+    {
+     "id": "c1",
+     "statement": "근거 없음",
+     "evidence_level": "no_source",
+     "sources": []
+    }
+   ],
+   "company": "Formula Systems는 이스라엘 IT 서비스 지주회사로, 자회사들의 소프트웨어 개발·컨설팅·시스템 통합으로 매출을 올린다. 나스닥과 텔아비브 거래소에 함께 상장돼 있다.",
+   "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다.",
+   "confidence": "low",
+   "factcheck": {
+    "verdict": "pass",
+    "removed": [],
+    "reason": ""
+   },
+   "categoryName": "암묵적(뉴스 없는 이상거래량)",
+   "isHighlight": false
+  }
+ ],
+ "summary": {
+  "highlights": [
+   {
+    "ticker": "GKOS",
+    "category": 5,
+    "oneLine": "미국 메디케어 지역 심사기관 7곳 중 5곳이 녹내장 이식형 치료제 iDose TR의 보험 적용을 확정했다."
+   },
+   {
+    "ticker": "ATEX",
+    "category": 5,
+    "oneLine": "위성 업체들이 저주파 전국 주파수를 사들이며 Anterix의 희소성이 부각됐다(거래량 급증일 직접 뉴스는 없음)."
+   },
+   {
+    "ticker": "NET",
+    "category": 1,
+    "oneLine": "애널리스트가 4분기 매출 성장률을 40% 초반~중반대로 전망했다(실적 발표 전 기대치)."
+   },
+   {
+    "ticker": "AZO",
+    "category": 1,
+    "oneLine": "12월 8일 회계 1분기 이익·매출이 예상치를 웃돌았다. 다만 증권사들이 목표주가를 낮췄다."
+   }
+  ],
+  "sectorSignal": "실적 호재 2건(NET은 전망치 기반, AZO는 실제 발표)과 산업 돌파 2건(의료기기 보험 적용, 통신 주파수)이 각각 흩어져 있어 한 업종 쏠림은 보이지 않는다. 입력 대부분(약 40건)은 뉴스 없는 거래량 증가라 호재 근거가 없다.",
+  "caution": "NET은 실제 실적이 아니라 애널리스트 전망만 있고, ATEX는 거래량이 늘어난 당일의 직접 뉴스가 확인되지 않았다. AZO는 실적이 좋았어도 목표주가 하향이 이어져 상승 여력이 제한될 수 있으니, 매수 전 차트와 조건을 직접 확인하세요."
+ },
+ "byCategory": {
+  "1": 2,
+  "2": 4,
+  "3": 1,
+  "5": 2,
+  "6": 46
+ },
+ "failed": [],
+ "coverage": {
+  "done": 55,
+  "total": 55,
+  "cap": 55,
+  "failed": 0
+ }
+}

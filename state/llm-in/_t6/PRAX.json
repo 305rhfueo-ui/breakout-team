@@ -1,0 +1,383 @@
+{
+ "ticker": "PRAX",
+ "date": "2026-12-12",
+ "session": "2026-12-11",
+ "source": "watch",
+ "plan": {
+  "ticker": "PRAX",
+  "name": null,
+  "sector": "Healthcare",
+  "industry": "Biotechnology",
+  "grade": "A",
+  "state": "pre",
+  "asOf": "2026-12-11",
+  "price": 385.18,
+  "pivot": 408.74,
+  "pivotDate": "2026-12-02",
+  "stop": 385.31,
+  "riskPerSharePct": 5.73,
+  "weightPct": 4.4,
+  "weightCapped": false,
+  "distToPivotPct": -5.76,
+  "distToPivotAdr": -0.95,
+  "extensionAdr": 0.09,
+  "chase": false,
+  "adrPct": 6.08,
+  "ma10": 383.09,
+  "dollarVol20M": 220,
+  "liquid": true,
+  "reasons": [
+   "선행 상승 +73%",
+   "베이스 2주",
+   "깊이 15%",
+   "저점 상승 1회",
+   "진폭 1.15배 · 10일 종가폭 1.4 ADR",
+   "10일선 +0.1 ADR · 20일선 +1.4 ADR",
+   "20일선 기울기 +4.01%"
+  ],
+  "fails": [],
+  "metrics": {
+   "baseBars": 10,
+   "baseWeeks": 2,
+   "depthPct": 15,
+   "priorMovePct": 72.6,
+   "higherLows": 1,
+   "contraction": 1.15,
+   "closeRange10Adr": 1.4,
+   "surf10": 0.09,
+   "surf20": 1.4,
+   "slope20": 4.01,
+   "baseLow": 347.5,
+   "lastSwingLow": 360.42
+  },
+  "catalyst": null,
+  "earnings": null,
+  "blocked": null,
+  "shadowBook": null,
+  "watch": true,
+  "score": 64.2
+ },
+ "site": null,
+ "eye": null,
+ "detail": {
+  "fetchedAt": "2026-12-12",
+  "nameKo": "프락시스 프리시전 메디신",
+  "nameEn": "PRAXIS PRECISION MEDICINES INC",
+  "financials": {
+   "profitLabel": "영업이익",
+   "marginLabel": "영업이익률",
+   "unit": "USD",
+   "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001689548&type=10-Q",
+   "quarters": [
+    {
+     "periodEnd": "2025-12-31",
+     "derived": true,
+     "revenue": 0,
+     "profit": -97044000,
+     "netIncome": -88643000,
+     "margin": null,
+     "yoy": {
+      "revenue": -100,
+      "profit": -51.7,
+      "netIncome": -51.1,
+      "priorEnd": "2024-12-31"
+     }
+    },
+    {
+     "periodEnd": "2025-09-30",
+     "derived": false,
+     "revenue": 0,
+     "profit": -78359000,
+     "netIncome": -73934000,
+     "margin": null,
+     "yoy": {
+      "revenue": -100,
+      "profit": -37.9,
+      "netIncome": -42.4,
+      "priorEnd": "2024-09-30"
+     }
+    },
+    {
+     "periodEnd": "2025-06-30",
+     "derived": false,
+     "revenue": 0,
+     "profit": -76067000,
+     "netIncome": -71127000,
+     "margin": null,
+     "yoy": {
+      "revenue": -100,
+      "profit": -102.9,
+      "netIncome": -117.7,
+      "priorEnd": "2024-06-30"
+     }
+    },
+    {
+     "periodEnd": "2025-03-31",
+     "derived": false,
+     "revenue": 0,
+     "profit": -74728000,
+     "netIncome": -69296000,
+     "margin": null,
+     "yoy": {
+      "revenue": -100,
+      "profit": -78.4,
+      "netIncome": -75.2,
+      "priorEnd": "2024-03-31"
+     }
+    }
+   ]
+  },
+  "news": {
+   "items": [
+    {
+     "title": "Praxis Precision Medicines, Inc. Reports Third Quarter 2026 Financial Results and Provides Regulatory Updates",
+     "url": "https://www.nasdaq.com/articles/praxis-precision-medicines-inc-reports-third-quarter-2026-financial-results-and-provides",
+     "date": "2026-11-09",
+     "publisher": "Fintel"
+    },
+    {
+     "title": "UBS Initiates Coverage of Praxis Precision Medicines with Buy",
+     "url": "https://www.nasdaq.com/articles/ubs-initiates-coverage-praxis-precision-medicines-buy",
+     "date": "2026-10-17",
+     "publisher": "Fintel"
+    },
+    {
+     "title": "JP Morgan Initiates Coverage of Praxis Precision Medicines at Overweight",
+     "url": "https://www.nasdaq.com/articles/jp-morgan-initiates-coverage-praxis-precision-medicines-overweight",
+     "date": "2026-10-17",
+     "publisher": "Fintel"
+    },
+    {
+     "title": "Praxis (PRAX) Q2 2026 Earnings Call Transcript",
+     "url": "https://www.nasdaq.com/articles/praxis-prax-q2-2026-earnings-call-transcript",
+     "date": "2026-08-13",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "Show Me The Money: After An 800%+ Gain, PRAX Enters A High-Stakes Stretch",
+     "url": "https://www.nasdaq.com/articles/show-me-money-after-800-gain-prax-enters-high-stakes-stretch",
+     "date": "2026-08-07",
+     "publisher": "RTTNews"
+    },
+    {
+     "title": "Praxis Precision Medicines Q2 Earnings Call Highlights",
+     "url": "https://www.nasdaq.com/articles/praxis-precision-medicines-q2-earnings-call-highlights",
+     "date": "2026-08-07",
+     "publisher": "MarketBeat"
+    },
+    {
+     "title": "FDA Extends Praxis' Relutrigine NDA Review; New PDUFA Date Set For December 27,2026",
+     "url": "https://www.nasdaq.com/articles/fda-extends-praxis-relutrigine-nda-review-new-pdufa-date-set-december-272026",
+     "date": "2026-06-30",
+     "publisher": "RTTNews"
+    },
+    {
+     "title": "Praxis Gains After FDA Grants Breakthrough Therapy Designation To Elsunersen For SCN2A-DEE",
+     "url": "https://www.nasdaq.com/articles/praxis-gains-after-fda-grants-breakthrough-therapy-designation-elsunersen-scn2a-dee",
+     "date": "2026-06-22",
+     "publisher": "RTTNews"
+    }
+   ]
+  },
+  "filings": [
+   {
+    "form": "8-K",
+    "filingDate": "2026-11-12",
+    "itemsKo": [
+     "Reg FD 공시",
+     "기타 중요사건",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1689548/000168954826000091/prax-20261112.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-11-09",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1689548/000168954826000086/prax-20261109.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-08-06",
+    "itemsKo": [
+     "실적 발표",
+     "Reg FD 공시",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1689548/000168954826000082/prax-20260806.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-07-07",
+    "itemsKo": [
+     "기타 중요사건"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1689548/000168954826000072/prax-20260707.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-07-02",
+    "itemsKo": [
+     "4.01",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1689548/000110465926080356/tm2619331d1_8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-06-29",
+    "itemsKo": [
+     "기타 중요사건"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1689548/000168954826000069/prax-20260629.htm"
+   }
+  ],
+  "krReports": {
+   "total": 0,
+   "reports": []
+  }
+ },
+ "detailNote": null,
+ "reportPdfs": [],
+ "cnbc": null,
+ "kis": null,
+ "estimates": null,
+ "chart": {
+  "lastBar": "2026-12-11",
+  "numbers": {
+   "price": 385.18,
+   "ma20": 352.45,
+   "ma50": 306.85,
+   "ma150": 317.2,
+   "distMA50": 25.53,
+   "periodHigh": 408.74,
+   "pullbackFromHigh": -5.76,
+   "volRatio20": 1.33,
+   "dryUpRatio": 0.91
+  },
+  "last10": [
+   {
+    "d": "2026-11-30",
+    "o": 365,
+    "h": 376.45,
+    "l": 362.32,
+    "c": 369.48,
+    "v": 718600,
+    "clsPos": 51,
+    "gapPct": 1.49
+   },
+   {
+    "d": "2026-12-01",
+    "o": 370,
+    "h": 394.58,
+    "l": 359.36,
+    "c": 389.36,
+    "v": 820500,
+    "clsPos": 85,
+    "gapPct": 0.14
+   },
+   {
+    "d": "2026-12-02",
+    "o": 394.27,
+    "h": 408.74,
+    "l": 390.33,
+    "c": 401.71,
+    "v": 1009900,
+    "clsPos": 62,
+    "gapPct": 1.26
+   },
+   {
+    "d": "2026-12-03",
+    "o": 401.71,
+    "h": 405.02,
+    "l": 385.68,
+    "c": 387.12,
+    "v": 702200,
+    "clsPos": 7,
+    "gapPct": 0
+   },
+   {
+    "d": "2026-12-04",
+    "o": 388.36,
+    "h": 402,
+    "l": 385.72,
+    "c": 392.43,
+    "v": 669000,
+    "clsPos": 41,
+    "gapPct": 0.32
+   },
+   {
+    "d": "2026-12-07",
+    "o": 384.53,
+    "h": 394.15,
+    "l": 376.22,
+    "c": 392.89,
+    "v": 473500,
+    "clsPos": 93,
+    "gapPct": -2.01
+   },
+   {
+    "d": "2026-12-08",
+    "o": 399.92,
+    "h": 399.92,
+    "l": 360.42,
+    "c": 371,
+    "v": 836300,
+    "clsPos": 27,
+    "gapPct": 1.79
+   },
+   {
+    "d": "2026-12-09",
+    "o": 372.49,
+    "h": 383.63,
+    "l": 366.84,
+    "c": 373.58,
+    "v": 401200,
+    "clsPos": 40,
+    "gapPct": 0.4
+   },
+   {
+    "d": "2026-12-10",
+    "o": 371.08,
+    "h": 384,
+    "l": 362.76,
+    "c": 368.11,
+    "v": 287600,
+    "clsPos": 25,
+    "gapPct": -0.67
+   },
+   {
+    "d": "2026-12-11",
+    "o": 368.91,
+    "h": 390.12,
+    "l": 368,
+    "c": 385.18,
+    "v": 825621,
+    "clsPos": 78,
+    "gapPct": 0.22
+   }
+  ],
+  "png3m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/PRAX-3m.png",
+  "png6m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/PRAX-6m.png"
+ },
+ "market": {
+  "verdict": "yellow",
+  "ko": "🟡 10일선이 20일선을 막 넘음(1일째) — 보통 1주쯤 뒤가 더 좋았다. 지금은 지켜볼 때",
+  "finraKo": "🟢 빚내서 산 주식(마진부채)이 1년 전보다 +12.1% — 정상 범위",
+  "finraLevel": "normal"
+ },
+ "nDeep": {
+  "nVerdict": "부분 충족",
+  "headline": "허가 대기 중인 신약 두 개가 전부 — 매출은 아직 0, 늘어난 건 출시 준비 비용뿐",
+  "researchedOn": "2026-11-10"
+ }
+}

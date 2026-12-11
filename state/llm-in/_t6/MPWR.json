@@ -1,0 +1,700 @@
+{
+ "ticker": "MPWR",
+ "date": "2026-12-12",
+ "session": "2026-12-11",
+ "source": "list",
+ "plan": {
+  "ticker": "MPWR",
+  "name": "모놀리식 파워 시스템",
+  "sector": "Technology",
+  "industry": "Semiconductors",
+  "price": 1361.2099609375,
+  "grade": "C",
+  "state": "pre",
+  "pivot": 1513.49,
+  "stop": 1429.98,
+  "distToPivotPct": -10.06,
+  "distToPivotAdr": -1.64,
+  "riskPerSharePct": 5.52,
+  "adrPct": 6.13,
+  "extensionAdr": 0.1,
+  "breakDate": null,
+  "metrics": {
+   "baseBars": 23,
+   "baseWeeks": 4.6,
+   "depthPct": 27.6,
+   "priorMovePct": 34.5,
+   "higherLows": 1,
+   "contraction": 0.78,
+   "closeRange10Adr": 2,
+   "surf10": 0.1,
+   "surf20": 0.57,
+   "slope20": -0.93,
+   "baseLow": 1096.23,
+   "lastSwingLow": 1283.3
+  },
+  "reasons": [
+   "선행 상승 +35%",
+   "베이스 4.6주",
+   "✗ 깊이 27.6%",
+   "저점 상승 1회",
+   "진폭 0.78배 · 10일 종가폭 2 ADR",
+   "10일선 +0.1 ADR · 20일선 +0.6 ADR",
+   "✗ 20일선 기울기 -0.93%"
+  ],
+  "earnings": null
+ },
+ "site": {
+  "rs": {
+   "m1": {
+    "v": 0.009620723422148966,
+    "pct": 42.786293958521185
+   },
+   "m3": {
+    "v": 0.27113035120490236,
+    "pct": 86.33904418394951
+   },
+   "m6": {
+    "v": 0.0604079446785858,
+    "pct": 45.40126239855726
+   }
+  },
+  "ret1m": -5.95,
+  "ret3m": 16.56,
+  "ret6m": -4.11,
+  "marketCap": "62.88B",
+  "volx": 0.93,
+  "volSurgeWk": 1.12,
+  "high52": 79.65,
+  "newHigh52": false,
+  "adr": 6.13,
+  "div50": 4.52,
+  "div200": 1.73,
+  "targetStatus": true,
+  "saleCy": 55.66,
+  "saleNy": 51.38,
+  "epsCy": 64.54,
+  "epsNy": 59.54,
+  "cyTrend": 6.49,
+  "nyTrend": 33.37,
+  "est": {
+   "cyCur": 29.23958,
+   "cy30": 27.45759,
+   "nyCur": 46.64835,
+   "ny30": 34.97536
+  },
+  "fs": {
+   "sale": [
+    47.56,
+    26.14,
+    20.83
+   ],
+   "ni": [
+    90.58,
+    43.08,
+    -86.2
+   ],
+   "opm": [
+    30.99,
+    29.99,
+    26.62
+   ],
+   "updated": "2026-09-07 07:12:49"
+  },
+  "qualifiedBy": [],
+  "top2Since": {
+   "m1": null,
+   "m3": null,
+   "m6": null
+  },
+  "top2Streak": {
+   "m1": 0,
+   "m3": 0,
+   "m6": 0
+  }
+ },
+ "eye": null,
+ "detail": {
+  "fetchedAt": "2026-12-12",
+  "nameKo": "모놀리식 파워 시스템",
+  "nameEn": "MONOLITHIC POWER SYSTEM INC",
+  "financials": {
+   "profitLabel": "영업이익",
+   "marginLabel": "영업이익률",
+   "unit": "USD",
+   "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001280452&type=10-Q",
+   "quarters": [
+    {
+     "periodEnd": "2026-09-30",
+     "derived": false,
+     "revenue": 1202409000,
+     "profit": 357687000,
+     "netIncome": 271067000,
+     "margin": 29.7,
+     "yoy": {
+      "revenue": 63.1,
+      "profit": 83.3,
+      "netIncome": 50.8,
+      "priorEnd": "2025-09-30"
+     }
+    },
+    {
+     "periodEnd": "2026-06-30",
+     "derived": false,
+     "revenue": 980642000,
+     "profit": 303894000,
+     "netIncome": 257298000,
+     "margin": 31,
+     "yoy": {
+      "revenue": 47.6,
+      "profit": 84.4,
+      "netIncome": 90.6,
+      "priorEnd": "2025-06-30"
+     }
+    },
+    {
+     "periodEnd": "2026-03-31",
+     "derived": false,
+     "revenue": 804185000,
+     "profit": 241152000,
+     "netIncome": 193226000,
+     "margin": 30,
+     "yoy": {
+      "revenue": 26.1,
+      "profit": 42.9,
+      "netIncome": 43.1,
+      "priorEnd": "2025-03-31"
+     }
+    },
+    {
+     "periodEnd": "2025-12-31",
+     "derived": true,
+     "revenue": 751155000,
+     "profit": 199936000,
+     "netIncome": 171656000,
+     "margin": 26.6,
+     "yoy": {
+      "revenue": 20.8,
+      "profit": 22.4,
+      "netIncome": -86.3,
+      "priorEnd": "2024-12-31"
+     }
+    }
+   ]
+  },
+  "news": {
+   "items": [
+    {
+     "title": "Monolithic Power Systems, Inc. Announces Fourth Quarter 2026 Dividend of $2.00 Per Share",
+     "url": "https://www.nasdaq.com/articles/monolithic-power-systems-inc-announces-fourth-quarter-2026-dividend-200-share",
+     "date": "2026-12-10",
+     "publisher": "Fintel"
+    },
+    {
+     "title": "Implied Volatility Surging for Monolithic Power Systems Stock Options",
+     "url": "https://www.nasdaq.com/articles/implied-volatility-surging-monolithic-power-systems-stock-options",
+     "date": "2026-12-03",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Monolithic Power: 3 Key Takeaways for Long-Term Investors",
+     "url": "https://www.nasdaq.com/articles/monolithic-power-3-key-takeaways-long-term-investors",
+     "date": "2026-11-14",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "Monolithic Power (MPWR) Recently Broke Out Above the 20-Day Moving Average",
+     "url": "https://www.nasdaq.com/articles/monolithic-power-mpwr-recently-broke-out-above-20-day-moving-average",
+     "date": "2026-11-10",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Monolithic Power (MPWR) Just Overtook the 50-Day Moving Average",
+     "url": "https://www.nasdaq.com/articles/monolithic-power-mpwr-just-overtook-50-day-moving-average",
+     "date": "2026-11-10",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Monolithic Power (MPWR) Crossed Above the 200-Day Moving Average: What That Means for Investors",
+     "url": "https://www.nasdaq.com/articles/monolithic-power-mpwr-crossed-above-200-day-moving-average-what-means-investors",
+     "date": "2026-11-10",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Here's How Much a $1000 Investment in Monolithic Power Made 10 Years Ago Would Be Worth Today",
+     "url": "https://www.nasdaq.com/articles/heres-how-much-1000-investment-monolithic-power-made-10-years-ago-would-be-worth-today",
+     "date": "2026-11-10",
+     "publisher": "Zacks"
+    }
+   ]
+  },
+  "filings": [
+   {
+    "form": "8-K",
+    "filingDate": "2026-12-10",
+    "itemsKo": [
+     "기타 중요사건",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1280452/000162828026078385/mpwr-20261210.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-10-29",
+    "itemsKo": [
+     "실적 발표",
+     "임원 변동",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1280452/000162828026068202/mpwr-20261027.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-09-10",
+    "itemsKo": [
+     "기타 중요사건",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1280452/000162828026061318/mpwr-20260910.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-07-30",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1280452/000162828026051029/mpwr-20260730.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-06-12",
+    "itemsKo": [
+     "주주총회 표결",
+     "기타 중요사건",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1280452/000162828026042820/mpwr-20260611.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-04-30",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1280452/000143774926014182/mpwr20260305_8k.htm"
+   }
+  ],
+  "krReports": {
+   "total": 1,
+   "reports": [
+    {
+     "date": "2026-06-26",
+     "broker": "키움증권",
+     "analyst": "박기현",
+     "title": "[모놀리식 파워 시스템 (NAS:MPWR)] 압도적 펀더멘털 위에 더해진 고전압 모멘텀",
+     "summary": "- 독보적인 단일 칩 통합 기술(BCD)을 바탕으로 전력 및 신호 종합 솔루션 기업 진화- AI 서버 수요 폭증과 800V 고전압 패러다임 전환에 따른 구조적 성장 및 수혜 기대- 고성장·고수익을 동반한 압도적 재무 건전성과 FCF 기반의 적극적인 주주환원",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlgkgxcecexcqegcgxegeg.pdf",
+     "pages": "6"
+    }
+   ]
+  }
+ },
+ "detailNote": null,
+ "reportPdfs": [
+  {
+   "file": "MPWR-report1.pdf",
+   "broker": "키움증권",
+   "analyst": "박기현",
+   "date": "2026-06-26",
+   "title": "[모놀리식 파워 시스템 (NAS:MPWR)] 압도적 펀더멘털 위에 더해진 고전압 모멘텀",
+   "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlgkgxcecexcqegcgxegeg.pdf",
+   "pages": "6"
+  }
+ ],
+ "cnbc": [],
+ "kis": {
+  "ticker": "MPWR",
+  "fetchedAt": "2026-12-12",
+  "source": "한국투자증권 Open API",
+  "per": 75.17,
+  "pbr": 17.8,
+  "eps": 18.12,
+  "bps": 76.52,
+  "shares": 48768000,
+  "marketCapM": 66425,
+  "high52": 1708.9549,
+  "high52Date": "2026-05-26",
+  "low52": 901.8121,
+  "low52Date": "2025-12-31",
+  "last": 1362.06,
+  "prevClose": 1289.46,
+  "nameKo": "모놀리식 파워 시스템",
+  "nameEn": "MONOLITHIC POWER SYSTEM INC",
+  "listedOn": null,
+  "exchange": "나스닥",
+  "listedShares": 48768000
+ },
+ "estimates": {
+  "ticker": "MPWR",
+  "url": "https://finance.yahoo.com/quote/MPWR/analysis/",
+  "fetchedAt": "2026-12-12",
+  "source": "Yahoo Finance",
+  "periods": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "eps": 9.42,
+    "epsLow": 9.37,
+    "epsHigh": 9.56,
+    "epsYearAgo": 4.79,
+    "epsAnalysts": 13,
+    "epsGrowth": 96.7,
+    "epsCur": "USD",
+    "rev": 1353822690,
+    "revAnalysts": 13,
+    "revYearAgo": 751155000,
+    "revGrowth": 80.2,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "eps": 9.94,
+    "epsLow": 9.27,
+    "epsHigh": 10.41,
+    "epsYearAgo": 5.1,
+    "epsAnalysts": 13,
+    "epsGrowth": 94.9,
+    "epsCur": "USD",
+    "rev": 1427826080,
+    "revAnalysts": 13,
+    "revYearAgo": 804185000,
+    "revGrowth": 77.6,
+    "revCur": "USD"
+   },
+   {
+    "period": "0y",
+    "endDate": "2026-12-31",
+    "eps": 29.24,
+    "epsLow": 29.15,
+    "epsHigh": 29.71,
+    "epsYearAgo": 17.77,
+    "epsAnalysts": 15,
+    "epsGrowth": 64.5,
+    "epsCur": "USD",
+    "rev": 4343611730,
+    "revAnalysts": 15,
+    "revYearAgo": 2790459000,
+    "revGrowth": 55.7,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1y",
+    "endDate": "2027-12-31",
+    "eps": 46.65,
+    "epsLow": 42.22,
+    "epsHigh": 50.9,
+    "epsYearAgo": 29.24,
+    "epsAnalysts": 15,
+    "epsGrowth": 59.5,
+    "epsCur": "USD",
+    "rev": 6575332870,
+    "revAnalysts": 15,
+    "revYearAgo": 4343611730,
+    "revGrowth": 51.4,
+    "revCur": "USD"
+   }
+  ],
+  "changes": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "cur": "USD",
+    "now": 9.42,
+    "d7": 15.5,
+    "d30": 16.6,
+    "d90": 16.7,
+    "ago90": 8.07,
+    "up7": 10,
+    "up30": 10,
+    "down7": 0,
+    "down30": 0
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "cur": "USD",
+    "now": 9.94,
+    "d7": 25.2,
+    "d30": 26.3,
+    "d90": 26.5,
+    "ago90": 7.86,
+    "up7": 9,
+    "up30": 9,
+    "down7": 0,
+    "down30": 0
+   },
+   {
+    "period": "0y",
+    "endDate": "2026-12-31",
+    "cur": "USD",
+    "now": 29.24,
+    "d7": 0,
+    "d30": 6.5,
+    "d90": 6.8,
+    "ago90": 27.39,
+    "up7": 10,
+    "up30": 10,
+    "down7": 0,
+    "down30": 0
+   },
+   {
+    "period": "+1y",
+    "endDate": "2027-12-31",
+    "cur": "USD",
+    "now": 46.65,
+    "d7": 0.7,
+    "d30": 33.4,
+    "d90": 34.1,
+    "ago90": 34.8,
+    "up7": 10,
+    "up30": 10,
+    "down7": 0,
+    "down30": 0
+   }
+  ],
+  "surprises": [
+   {
+    "quarter": "2026-09-30",
+    "actual": 8.19,
+    "estimate": 7.75,
+    "surprisePct": 5.7,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-06-30",
+    "actual": 6.5,
+    "estimate": 5.88,
+    "surprisePct": 10.5,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-03-31",
+    "actual": 5.1,
+    "estimate": 4.9,
+    "surprisePct": 4.1,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2025-12-31",
+    "actual": 4.79,
+    "estimate": 4.74,
+    "surprisePct": 1.1,
+    "cur": "USD"
+   }
+  ],
+  "beats": 4,
+  "ratings": {
+   "upgrades": 1,
+   "downgrades": 0,
+   "initiations": 0,
+   "ptRaised": 2,
+   "ptLowered": 3,
+   "total": 5,
+   "recent": [
+    {
+     "date": "2026-10-30",
+     "firm": "Truist Securities",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Raises",
+     "pt": 1906,
+     "ptPrior": 1889
+    },
+    {
+     "date": "2026-10-30",
+     "firm": "Rosenblatt",
+     "action": "up",
+     "from": "Neutral",
+     "to": "Buy",
+     "ptAction": "Raises",
+     "pt": 1700,
+     "ptPrior": 1575
+    },
+    {
+     "date": "2026-10-23",
+     "firm": "Oppenheimer",
+     "action": "main",
+     "from": "Outperform",
+     "to": "Outperform",
+     "ptAction": "Lowers",
+     "pt": 1500,
+     "ptPrior": 1700
+    },
+    {
+     "date": "2026-10-20",
+     "firm": "Wells Fargo",
+     "action": "main",
+     "from": "Overweight",
+     "to": "Overweight",
+     "ptAction": "Lowers",
+     "pt": 1550,
+     "ptPrior": 1800
+    },
+    {
+     "date": "2026-10-19",
+     "firm": "TD Cowen",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Lowers",
+     "pt": 1700,
+     "ptPrior": 1850
+    }
+   ]
+  },
+  "nextEarnings": {
+   "date": "2027-02-04",
+   "upcoming": true,
+   "estimated": true
+  }
+ },
+ "chart": {
+  "lastBar": "2026-12-11",
+  "numbers": {
+   "price": 1361.21,
+   "ma20": 1314.03,
+   "ma50": 1302.39,
+   "ma150": 1361.85,
+   "distMA50": 4.52,
+   "periodHigh": 1714.09,
+   "pullbackFromHigh": -20.59,
+   "volRatio20": 0.89,
+   "dryUpRatio": 0.77
+  },
+  "last10": [
+   {
+    "d": "2026-11-30",
+    "o": 1304.14,
+    "h": 1337.8,
+    "l": 1286.9,
+    "c": 1315.85,
+    "v": 855000,
+    "clsPos": 57,
+    "gapPct": 3.09
+   },
+   {
+    "d": "2026-12-01",
+    "o": 1333,
+    "h": 1438.03,
+    "l": 1332.44,
+    "c": 1425.77,
+    "v": 844300,
+    "clsPos": 88,
+    "gapPct": 1.3
+   },
+   {
+    "d": "2026-12-02",
+    "o": 1395.9,
+    "h": 1417.43,
+    "l": 1358.55,
+    "c": 1371.6,
+    "v": 533500,
+    "clsPos": 22,
+    "gapPct": -2.1
+   },
+   {
+    "d": "2026-12-03",
+    "o": 1379.5,
+    "h": 1464,
+    "l": 1375.2,
+    "c": 1458.09,
+    "v": 745200,
+    "clsPos": 93,
+    "gapPct": 0.58
+   },
+   {
+    "d": "2026-12-04",
+    "o": 1380,
+    "h": 1386.51,
+    "l": 1320,
+    "c": 1339.74,
+    "v": 858100,
+    "clsPos": 30,
+    "gapPct": -5.36
+   },
+   {
+    "d": "2026-12-07",
+    "o": 1296.7,
+    "h": 1320.99,
+    "l": 1283.3,
+    "c": 1307.28,
+    "v": 778900,
+    "clsPos": 64,
+    "gapPct": -3.21
+   },
+   {
+    "d": "2026-12-08",
+    "o": 1323.32,
+    "h": 1335.96,
+    "l": 1290,
+    "c": 1299.29,
+    "v": 495800,
+    "clsPos": 20,
+    "gapPct": 1.23
+   },
+   {
+    "d": "2026-12-09",
+    "o": 1291.54,
+    "h": 1359.89,
+    "l": 1287.61,
+    "c": 1357.8,
+    "v": 519100,
+    "clsPos": 97,
+    "gapPct": -0.6
+   },
+   {
+    "d": "2026-12-10",
+    "o": 1326.4,
+    "h": 1350.37,
+    "l": 1285.86,
+    "c": 1289.46,
+    "v": 744500,
+    "clsPos": 6,
+    "gapPct": -2.31
+   },
+   {
+    "d": "2026-12-11",
+    "o": 1303.27,
+    "h": 1370.63,
+    "l": 1285,
+    "c": 1361.21,
+    "v": 761992,
+    "clsPos": 89,
+    "gapPct": 1.07
+   }
+  ],
+  "png3m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/MPWR-3m.png",
+  "png6m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/MPWR-6m.png"
+ },
+ "market": {
+  "verdict": "yellow",
+  "ko": "🟡 10일선이 20일선을 막 넘음(1일째) — 보통 1주쯤 뒤가 더 좋았다. 지금은 지켜볼 때",
+  "finraKo": "🟢 빚내서 산 주식(마진부채)이 1년 전보다 +12.1% — 정상 범위",
+  "finraLevel": "normal"
+ },
+ "nDeep": {
+  "nVerdict": "충족",
+  "headline": "AI 서버용 전력 솔루션이 최대 부문으로 올라서며 매출 증가율을 3분기 연속 끌어올렸다",
+  "researchedOn": "2026-12-01"
+ }
+}

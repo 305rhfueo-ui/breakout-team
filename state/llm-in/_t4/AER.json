@@ -1,0 +1,99 @@
+{
+ "ticker": "AER",
+ "news": [
+  {
+   "title": "Are Transportation Stocks Lagging  Aercap (AER) This Year?",
+   "url": "https://www.nasdaq.com/articles/are-transportation-stocks-lagging-aercap-aer-year-1",
+   "date": "2026-12-07",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Norfolk Southern's Georgia Investments Strengthen Freight Operations",
+   "url": "https://finance.yahoo.com/economy/articles/norfolk-southerns-georgia-investments-strengthen-164300639.html",
+   "date": "2026-12-11",
+   "publisher": "Zacks",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Hertz Sees Rising Demand for Flexible Holiday Travel Options",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/hertz-sees-rising-demand-flexible-153900590.html",
+   "date": "2026-12-11",
+   "publisher": "Zacks",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Ryder Raises Record $1.18 Million in 2026 United Way Campaign",
+   "url": "https://finance.yahoo.com/small-business/articles/ryder-raises-record-1-18-163500952.html",
+   "date": "2026-12-10",
+   "publisher": "Zacks",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Freighter Lease Deal Could Be A Game Changer For AerCap Holdings (AER)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/freighter-lease-deal-could-game-232122453.html",
+   "date": "2026-12-09",
+   "publisher": "Simply Wall St.",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Korean Air takes smorgasbord approach to freighter fleet",
+   "url": "https://finance.yahoo.com/energy/articles/korean-air-takes-smorgasbord-approach-155728386.html",
+   "date": "2026-12-09",
+   "publisher": "FreightWaves",
+   "via": "Yahoo"
+  },
+  {
+   "title": "JetBlue Launches BlueFirst and Expands Premium First-Class Service",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/jetblue-launches-bluefirst-expands-premium-151600180.html",
+   "date": "2026-12-09",
+   "publisher": "Zacks",
+   "via": "Yahoo"
+  },
+  {
+   "title": "AerCap (AER) Stock Could Still Be A Bargain Following Its 206% Run",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/aercap-aer-stock-could-still-141726106.html",
+   "date": "2026-12-09",
+   "publisher": "Simply Wall St.",
+   "via": "Yahoo"
+  },
+  {
+   "title": "AerCap Holdings (AER) Signs Korean Air Freighter Leases, Is It Still 6% Undervalued?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/aercap-holdings-aer-signs-korean-121314927.html",
+   "date": "2026-12-09",
+   "publisher": "Simply Wall St.",
+   "via": "Yahoo"
+  }
+ ],
+ "filings": [],
+ "financials": null,
+ "krReports": null,
+ "site": {
+  "targetStatus": false,
+  "saleCy": 6.11,
+  "saleNy": -6.08,
+  "epsCy": 42.4,
+  "epsNy": -13.01,
+  "cyTrend": 16.92,
+  "nyTrend": 4.56,
+  "newHigh52": false,
+  "bbCenterBrk5d": false,
+  "fs": {
+   "sale": [
+    14.86,
+    7.93,
+    8.3
+   ],
+   "ni": [
+    -42.37,
+    27.26,
+    -5.72
+   ],
+   "opm": [
+    36.79,
+    39.85,
+    26.44
+   ],
+   "updated": "2026-09-08 08:16:21"
+  }
+ }
+}

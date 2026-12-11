@@ -1,0 +1,192 @@
+{
+ "ticker": "PSX",
+ "news": [
+  {
+   "title": "Phillips 66 (PSX) Stock Moves -1.46%: What You Should Know",
+   "url": "https://www.nasdaq.com/articles/phillips-66-psx-stock-moves-146-what-you-should-know",
+   "date": "2026-12-10",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Brokers Suggest Investing in Phillips 66 (PSX): Read This Before Placing a Bet",
+   "url": "https://www.nasdaq.com/articles/brokers-suggest-investing-phillips-66-psx-read-placing-bet",
+   "date": "2026-12-10",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "PSX: Midstream Strength and Tight Supply Support Business Outlook",
+   "url": "https://www.nasdaq.com/articles/psx-midstream-strength-and-tight-supply-support-business-outlook",
+   "date": "2026-12-04",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Phillips 66 Raised Its Dividend Twice in 2026. Here’s How Valero Compares",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/phillips-66-raised-dividend-twice-174724709.html",
+   "date": "2026-12-10",
+   "publisher": "24/7 Wall St.",
+   "via": "Yahoo"
+  },
+  {
+   "title": "How Is Delek's Balance Sheet Transformation Aiding Growth?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/deleks-balance-sheet-transformation-aiding-150100589.html",
+   "date": "2026-12-09",
+   "publisher": "Zacks",
+   "via": "Yahoo"
+  },
+  {
+   "title": "HF Sinclair Trades at Steep Discount: Is Now the Right Time to Buy?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/hf-sinclair-trades-steep-discount-143200608.html",
+   "date": "2026-12-08",
+   "publisher": "Zacks",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Is Phillips 66 Stock Outperforming the S&P 500?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/phillips-66-stock-outperforming-p-142037344.html",
+   "date": "2026-12-07",
+   "publisher": "Barchart",
+   "via": "Yahoo"
+  },
+  {
+   "title": "BMO Capital Markets Adjusts Price Target on Phillips 66 to $300 From $330",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/bmo-capital-markets-adjusts-price-115543944.html",
+   "date": "2026-12-07",
+   "publisher": "MT Newswires",
+   "via": "Yahoo"
+  },
+  {
+   "title": "A $6.9 Billion Fund Bought These 3 Dividend Stocks Last Quarter",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/6-9-billion-fund-bought-133555308.html",
+   "date": "2026-12-06",
+   "publisher": "TIKR",
+   "via": "Yahoo"
+  }
+ ],
+ "filings": [
+  {
+   "form": "8-K",
+   "filingDate": "2026-10-28",
+   "reportDate": "2026-10-28",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1534701/000153470126000035/psx-20261028.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-10-05",
+   "reportDate": "2026-09-29",
+   "items": [
+    "5.02"
+   ],
+   "itemsKo": [
+    "임원 변동"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1534701/000119312526413219/d76010d8k.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-08-21",
+   "reportDate": "2026-08-20",
+   "items": [
+    "1.01",
+    "2.03",
+    "9.01"
+   ],
+   "itemsKo": [
+    "중요 계약 체결",
+    "2.03",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1534701/000119312526361266/d131307d8k.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-08-05",
+   "reportDate": "2026-08-05",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1534701/000153470126000030/psx-20260805.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-05-14",
+   "reportDate": "2026-05-13",
+   "items": [
+    "5.07"
+   ],
+   "itemsKo": [
+    "주주총회 표결"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1534701/000119312526224232/d80109d8k.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-04-29",
+   "reportDate": "2026-04-29",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1534701/000153470126000020/psx-20260429.htm",
+   "description": "8-K"
+  }
+ ],
+ "financials": null,
+ "krReports": null,
+ "site": {
+  "targetStatus": false,
+  "saleCy": 29.93,
+  "saleNy": -15.12,
+  "epsCy": 432.42,
+  "epsNy": -12.46,
+  "cyTrend": -1.36,
+  "nyTrend": -7.01,
+  "newHigh52": false,
+  "bbCenterBrk5d": true,
+  "fs": {
+   "sale": [
+    53.06,
+    6.93,
+    1.26
+   ],
+   "ni": [
+    338.65,
+    -57.49,
+    36225
+   ],
+   "opm": [
+    9.14,
+    0.93,
+    10.66
+   ],
+   "updated": "2026-09-08 06:37:25"
+  }
+ }
+}

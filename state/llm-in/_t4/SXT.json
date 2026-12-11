@@ -1,0 +1,187 @@
+{
+ "ticker": "SXT",
+ "news": [
+  {
+   "title": "Notable Wednesday Option Activity: SG, SXT, SPCX",
+   "url": "https://www.nasdaq.com/articles/notable-wednesday-option-activity-sg-sxt-spcx",
+   "date": "2026-12-09",
+   "publisher": "BNK Invest"
+  },
+  {
+   "title": "Sensient Technologies (SXT) Shares Cross Below 200 DMA",
+   "url": "https://www.nasdaq.com/articles/sensient-technologies-sxt-shares-cross-below-200-dma",
+   "date": "2026-11-20",
+   "publisher": "BNK Invest"
+  },
+  {
+   "title": "SXT Ex-Dividend Reminder - 11/9/26",
+   "url": "https://www.nasdaq.com/articles/sxt-ex-dividend-reminder-11-9-26",
+   "date": "2026-11-05",
+   "publisher": "BNK Invest"
+  },
+  {
+   "title": "What Sensient Technologies (SXT) Said on Its Q3 Earnings Call",
+   "url": "https://www.nasdaq.com/articles/what-sensient-technologies-sxt-said-its-q3-earnings-call",
+   "date": "2026-10-31",
+   "publisher": "MarketBeat"
+  },
+  {
+   "title": "Sensient (SXT) Q3 2026 Earnings Call Transcript",
+   "url": "https://www.nasdaq.com/articles/sensient-sxt-q3-2026-earnings-call-transcript",
+   "date": "2026-10-30",
+   "publisher": "The Motley Fool"
+  },
+  {
+   "title": "Sensient Technologies (SXT) Beats Q3 Earnings and Revenue Estimates",
+   "url": "https://www.nasdaq.com/articles/sensient-technologies-sxt-beats-q3-earnings-and-revenue-estimates",
+   "date": "2026-10-30",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Sensient (SXT) Upgraded to Strong Buy: Here's Why",
+   "url": "https://www.nasdaq.com/articles/sensient-sxt-upgraded-strong-buy-heres-why",
+   "date": "2026-09-11",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Sensient (SXT) Stock Could Stay Above Fair Value As Guidance Holds",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/sensient-sxt-stock-could-stay-171341342.html",
+   "date": "2026-12-04",
+   "publisher": "Simply Wall St.",
+   "via": "Yahoo"
+  }
+ ],
+ "filings": [
+  {
+   "form": "8-K",
+   "filingDate": "2026-11-04",
+   "reportDate": "2026-10-29",
+   "items": [
+    "5.02"
+   ],
+   "itemsKo": [
+    "임원 변동"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/310142/000114036126041960/ef20084803_8k.htm",
+   "description": "CURRENT REPORT FILING"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-10-30",
+   "reportDate": "2026-10-30",
+   "items": [
+    "2.02",
+    "7.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "Reg FD 공시",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/310142/000114036126041223/ef20084537_8k.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-09-02",
+   "reportDate": "2026-08-31",
+   "items": [
+    "1.01",
+    "2.03",
+    "9.01"
+   ],
+   "itemsKo": [
+    "중요 계약 체결",
+    "2.03",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/310142/000114036126035504/ef20081499_8k.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-07-24",
+   "reportDate": "2026-07-24",
+   "items": [
+    "2.02",
+    "7.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "Reg FD 공시",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/310142/000114036126029501/ef20078569_8k.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-06-23",
+   "reportDate": "2026-06-18",
+   "items": [
+    "1.01",
+    "2.03",
+    "9.01"
+   ],
+   "itemsKo": [
+    "중요 계약 체결",
+    "2.03",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/310142/000114036126026110/ef20076497_8k.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-04-28",
+   "reportDate": "2026-04-23",
+   "items": [
+    "5.07"
+   ],
+   "itemsKo": [
+    "주주총회 표결"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/310142/000114036126017292/ef20071607_8k.htm",
+   "description": "8-K"
+  }
+ ],
+ "financials": null,
+ "krReports": null,
+ "site": {
+  "targetStatus": false,
+  "saleCy": 11.52,
+  "saleNy": 12.32,
+  "epsCy": 20.47,
+  "epsNy": 17.68,
+  "cyTrend": 0.19,
+  "nyTrend": -1.21,
+  "newHigh52": false,
+  "bbCenterBrk5d": false,
+  "fs": {
+   "sale": [
+    11.55,
+    11.09,
+    4.52
+   ],
+   "ni": [
+    36.64,
+    28.17,
+    -15.35
+   ],
+   "opm": [
+    16.6,
+    15.31,
+    9.71
+   ],
+   "updated": "2026-09-08 08:33:05"
+  }
+ }
+}

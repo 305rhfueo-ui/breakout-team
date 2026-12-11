@@ -1,0 +1,193 @@
+{
+ "ticker": "VRSK",
+ "news": [
+  {
+   "title": "Here's Why Verisk Analytics (VRSK) is a Strong Momentum Stock",
+   "url": "https://www.nasdaq.com/articles/heres-why-verisk-analytics-vrsk-strong-momentum-stock",
+   "date": "2026-12-02",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "What Verisk Analytics (VRSK) Said on Its Q3 Earnings Call",
+   "url": "https://www.nasdaq.com/articles/what-verisk-analytics-vrsk-said-its-q3-earnings-call",
+   "date": "2026-11-07",
+   "publisher": "MarketBeat"
+  },
+  {
+   "title": "Verisk (VRSK) Q3 2026 Earnings Call Transcript",
+   "url": "https://www.nasdaq.com/articles/verisk-vrsk-q3-2026-earnings-call-transcript",
+   "date": "2026-11-05",
+   "publisher": "The Motley Fool"
+  },
+  {
+   "title": "Verisk Analytics (VRSK) Surpasses Q3 Earnings and Revenue Estimates",
+   "url": "https://www.nasdaq.com/articles/verisk-analytics-vrsk-surpasses-q3-earnings-and-revenue-estimates",
+   "date": "2026-11-05",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "How Is VRSK’s Stock Performance Compared to Other Industrials Stocks",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/vrsk-stock-performance-compared-other-135123445.html",
+   "date": "2026-12-10",
+   "publisher": "Barchart",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Morgan Stanley Upgrades Verisk Analytics to Overweight From Equalweight, Price Target is $242",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/morgan-stanley-upgrades-verisk-analytics-103402552.html",
+   "date": "2026-12-10",
+   "publisher": "MT Newswires",
+   "via": "Yahoo"
+  },
+  {
+   "title": "RBC Raises Price Target on Verisk Analytics to $238 From $230, Keeps Outperform Rating",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/rbc-raises-price-target-verisk-120501794.html",
+   "date": "2026-12-08",
+   "publisher": "MT Newswires",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Verisk Analytics' AI Efficiencies, Subscription Pricing to Support 2027 Growth, RBC Says",
+   "url": "https://finance.yahoo.com/technology/ai/articles/verisk-analytics-apos-ai-efficiencies-164344307.html",
+   "date": "2026-12-07",
+   "publisher": "MT Newswires",
+   "via": "Yahoo"
+  },
+  {
+   "title": "What Are Verisk Analytics Investors Betting On?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/verisk-analytics-investors-betting-192239311.html",
+   "date": "2026-11-30",
+   "publisher": "Trefis",
+   "via": "Yahoo"
+  }
+ ],
+ "filings": [
+  {
+   "form": "8-K",
+   "filingDate": "2026-11-05",
+   "reportDate": "2026-11-05",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1442145/000143774926035082/vrsk20260820_8k.htm",
+   "description": "FORM 8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-10-29",
+   "reportDate": "2026-10-23",
+   "items": [
+    "8.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "기타 중요사건",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1442145/000095010326016441/dp255815_8k.htm",
+   "description": "FORM 8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-09-08",
+   "reportDate": "2026-09-02",
+   "items": [
+    "5.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "임원 변동",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1442145/000119312526385242/d133172d8k.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-08-18",
+   "reportDate": "2026-08-18",
+   "items": [
+    "8.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "기타 중요사건",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1442145/000119312526355652/d172499d8k.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-07-29",
+   "reportDate": "2026-07-29",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1442145/000143774926024748/vrsk20260526_8k.htm",
+   "description": "FORM 8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-07-28",
+   "reportDate": "2026-07-27",
+   "items": [
+    "5.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "임원 변동",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1442145/000119312526321243/d86289d8k.htm",
+   "description": "8-K"
+  }
+ ],
+ "financials": null,
+ "krReports": null,
+ "site": {
+  "targetStatus": false,
+  "saleCy": 4.72,
+  "saleNy": 6.78,
+  "epsCy": 7.5,
+  "epsNy": 13.05,
+  "cyTrend": -0.01,
+  "nyTrend": -0.08,
+  "newHigh52": false,
+  "bbCenterBrk5d": true,
+  "fs": {
+   "sale": [
+    4.36,
+    3.93,
+    5.87
+   ],
+   "ni": [
+    -9.75,
+    0.82,
+    -6.27
+   ],
+   "opm": [
+    45.11,
+    45,
+    40.27
+   ],
+   "updated": "2026-09-21 06:46:57"
+  }
+ }
+}

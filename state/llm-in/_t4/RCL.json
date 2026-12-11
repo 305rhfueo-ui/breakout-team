@@ -1,0 +1,224 @@
+{
+ "ticker": "RCL",
+ "news": [
+  {
+   "title": "RCL Stock Gains 27% in 3 Months: Should You Buy, Sell or Hold?",
+   "url": "https://www.nasdaq.com/articles/rcl-stock-gains-27-3-months-should-you-buy-sell-or-hold",
+   "date": "2026-12-09",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Can RCL's 35% Multiyear Yield Gain Narrow the Land-Based Pricing Gap?",
+   "url": "https://www.nasdaq.com/articles/can-rcls-35-multiyear-yield-gain-narrow-land-based-pricing-gap",
+   "date": "2026-12-07",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Can RCL's 100-Plus Destination Projects Expand Its Pricing Power?",
+   "url": "https://www.nasdaq.com/articles/can-rcls-100-plus-destination-projects-expand-its-pricing-power",
+   "date": "2026-12-01",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Investors Heavily Search Royal Caribbean Cruises Ltd. (RCL): Here is What You Need to Know",
+   "url": "https://www.nasdaq.com/articles/investors-heavily-search-royal-caribbean-cruises-ltd-rcl-here-what-you-need-know-1",
+   "date": "2026-12-01",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "2 Cruise Giants, RCL and NCLH: Which Is the Better Buy for Now?",
+   "url": "https://www.nasdaq.com/articles/2-cruise-giants-rcl-and-nclh-which-better-buy-now",
+   "date": "2026-11-30",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "3 Cruise Stocks to Watch as 2027 Bookings and Debt Trends Diverge",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/3-cruise-stocks-watch-2027-133700424.html",
+   "date": "2026-12-11",
+   "publisher": "Zacks",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Is Royal Caribbean Cruises Stock Outperforming the Nasdaq?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/royal-caribbean-cruises-stock-outperforming-012803470.html",
+   "date": "2026-12-11",
+   "publisher": "Barchart",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Carnival may start 2027 with cautious guidance, but UBS sees scope for upside",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/carnival-may-start-2027-cautious-211500243.html",
+   "date": "2026-12-10",
+   "publisher": "Proactive",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Carnival Could Start Yield Guidance at Lower Rate, UBS Says",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/carnival-could-start-yield-guidance-175524861.html",
+   "date": "2026-12-10",
+   "publisher": "MT Newswires",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Is Royal Caribbean Increasing Your Market Risk?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/royal-caribbean-increasing-market-risk-124941511.html",
+   "date": "2026-12-10",
+   "publisher": "Trefis",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Royal Caribbean Cruises (RCL) Raises Its Dividend And Expands, Is It Still 6% Undervalued?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/royal-caribbean-cruises-rcl-raises-081613622.html",
+   "date": "2026-12-10",
+   "publisher": "Simply Wall St.",
+   "via": "Yahoo"
+  },
+  {
+   "title": "What Royal Caribbean Cruises (RCL)'s New Dividend Means For Shareholders",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/royal-caribbean-cruises-rcl-dividend-072047510.html",
+   "date": "2026-12-10",
+   "publisher": "Simply Wall St.",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Royal Caribbean Group Declares Dividend",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/royal-caribbean-group-declares-dividend-213000335.html",
+   "date": "2026-12-09",
+   "publisher": "PR Newswire",
+   "via": "Yahoo"
+  }
+ ],
+ "filings": [
+  {
+   "form": "8-K",
+   "filingDate": "2026-10-27",
+   "reportDate": "2026-10-27",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/884887/000088488726000042/rcl-20261027.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-09-23",
+   "reportDate": "2026-09-23",
+   "items": [
+    "8.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "기타 중요사건",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/884887/000110465926109755/tm2625963d1_8k.htm",
+   "description": "FORM 8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-08-20",
+   "reportDate": "2026-08-20",
+   "items": [
+    "1.01",
+    "2.03",
+    "9.01"
+   ],
+   "itemsKo": [
+    "중요 계약 체결",
+    "2.03",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/884887/000110465926099245/tm2623517d1_8k.htm",
+   "description": "FORM 8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-08-07",
+   "reportDate": "2026-08-06",
+   "items": [
+    "1.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "중요 계약 체결",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/884887/000110465926092371/tm2622454d1_8k.htm",
+   "description": "FORM 8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-07-28",
+   "reportDate": "2026-07-28",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/884887/000088488726000036/rcl-20260728.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-07-20",
+   "reportDate": "2026-07-16",
+   "items": [
+    "5.02",
+    "7.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "임원 변동",
+    "Reg FD 공시",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/884887/000110465926085080/tm2620798d1_8k.htm",
+   "description": "FORM 8-K"
+  }
+ ],
+ "financials": null,
+ "krReports": null,
+ "site": {
+  "targetStatus": false,
+  "saleCy": 9.04,
+  "saleNy": 7.32,
+  "epsCy": 14.7,
+  "epsNy": 14.61,
+  "cyTrend": 0.05,
+  "nyTrend": 0.37,
+  "newHigh52": false,
+  "bbCenterBrk5d": false,
+  "fs": {
+   "sale": [
+    6.48,
+    11.33,
+    13.27
+   ],
+   "ni": [
+    -6.78,
+    28.9,
+    36.41
+   ],
+   "opm": [
+    27.07,
+    26.1,
+    21.88
+   ],
+   "updated": "2026-09-08 06:15:59"
+  }
+ }
+}

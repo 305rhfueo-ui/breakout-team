@@ -1,0 +1,211 @@
+{
+ "ticker": "MSCI",
+ "news": [
+  {
+   "title": "Why MSCI (MSCI) is a Top Stock for the Long-Term",
+   "url": "https://www.nasdaq.com/articles/why-msci-msci-top-stock-long-term",
+   "date": "2026-12-11",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Baird Initiates Coverage of MSCI with Outperform Rating",
+   "url": "https://www.nasdaq.com/articles/baird-initiates-coverage-msci-outperform-rating",
+   "date": "2026-12-03",
+   "publisher": "Fintel"
+  },
+  {
+   "title": "MSCI Sees Strong Year-End Momentum as Index and Private Capital Growth Accelerate",
+   "url": "https://www.nasdaq.com/articles/msci-sees-strong-year-end-momentum-index-and-private-capital-growth-accelerate",
+   "date": "2026-12-01",
+   "publisher": "MarketBeat"
+  },
+  {
+   "title": "MSCI Subscription Sales Jump 26% as AI and New Investment Tools Fuel Growth",
+   "url": "https://www.nasdaq.com/articles/msci-subscription-sales-jump-26-ai-and-new-investment-tools-fuel-growth",
+   "date": "2026-11-23",
+   "publisher": "MarketBeat"
+  },
+  {
+   "title": "MSCI Now #239 Largest Company, Surpassing Nike",
+   "url": "https://www.nasdaq.com/articles/msci-now-239-largest-company-surpassing-nike",
+   "date": "2026-11-19",
+   "publisher": "BNK Invest"
+  },
+  {
+   "title": "MSCI (MSCI) Up 5.4% Since Last Earnings Report: Can It Continue?",
+   "url": "https://www.nasdaq.com/articles/msci-msci-54-last-earnings-report-can-it-continue",
+   "date": "2026-11-19",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Zacks Investment Ideas feature highlights: Accenture, Hasbro and MSCI",
+   "url": "https://www.nasdaq.com/articles/zacks-investment-ideas-feature-highlights-accenture-hasbro-and-msci",
+   "date": "2026-10-22",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "MSCI: 3 Key Takeaways for Long-Term Investors",
+   "url": "https://www.nasdaq.com/articles/msci-3-key-takeaways-long-term-investors",
+   "date": "2026-10-21",
+   "publisher": "The Motley Fool"
+  },
+  {
+   "title": "3 Dividend Stocks That Make Money When Companies Borrow and Investors Buy ETFs",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/3-dividend-stocks-money-companies-161753321.html",
+   "date": "2026-12-11",
+   "publisher": "24/7 Wall St.",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Is MSCI Inc. Stock Outperforming the Dow?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/msci-inc-stock-outperforming-dow-115709956.html",
+   "date": "2026-12-10",
+   "publisher": "Barchart",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Planisware receives MSCI’s highest ESG Rating of AAA",
+   "url": "https://finance.yahoo.com/technology/ai/articles/planisware-receives-msci-highest-esg-070000974.html",
+   "date": "2026-12-08",
+   "publisher": "GlobeNewswire",
+   "via": "Yahoo"
+  },
+  {
+   "title": "The Bull Case for Strategy Stock Is About More Than Bitcoin",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/bull-case-strategy-stock-more-183310653.html",
+   "date": "2026-12-04",
+   "publisher": "24/7 Wall St.",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Strategy (MSTR) Hit By Crypto And Index Pressure, Is It Now A Bargain?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/strategy-mstr-hit-crypto-index-221342499.html",
+   "date": "2026-12-03",
+   "publisher": "Simply Wall St.",
+   "via": "Yahoo"
+  }
+ ],
+ "filings": [
+  {
+   "form": "8-K",
+   "filingDate": "2026-10-20",
+   "reportDate": "2026-10-20",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1408198/000140819826000054/msci-20261020.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-08-07",
+   "reportDate": "2026-08-07",
+   "items": [
+    "5.02"
+   ],
+   "itemsKo": [
+    "임원 변동"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1408198/000140819826000049/msci-20260807.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-07-21",
+   "reportDate": "2026-07-21",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1408198/000140819826000044/msci-20260721.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-04-23",
+   "reportDate": "2026-04-21",
+   "items": [
+    "5.07"
+   ],
+   "itemsKo": [
+    "주주총회 표결"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1408198/000140819826000038/msci-20260421.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-04-21",
+   "reportDate": "2026-04-21",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1408198/000140819826000032/msci-20260421.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-03-31",
+   "reportDate": "2026-03-27",
+   "items": [
+    "5.02"
+   ],
+   "itemsKo": [
+    "임원 변동"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1408198/000140819826000027/msci-20260327.htm",
+   "description": "8-K"
+  }
+ ],
+ "financials": null,
+ "krReports": null,
+ "site": {
+  "targetStatus": false,
+  "saleCy": 12.52,
+  "saleNy": 8.94,
+  "epsCy": 13.95,
+  "epsNy": 13.83,
+  "cyTrend": 0.05,
+  "nyTrend": -0.06,
+  "newHigh52": false,
+  "bbCenterBrk5d": false,
+  "fs": {
+   "sale": [
+    12.2,
+    14.08,
+    10.63
+   ],
+   "ni": [
+    12.61,
+    40.68,
+    -6.84
+   ],
+   "opm": [
+    56.23,
+    53.7,
+    56.36
+   ],
+   "updated": "2026-09-08 07:21:17"
+  }
+ }
+}

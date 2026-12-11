@@ -1,0 +1,220 @@
+{
+ "ticker": "EG",
+ "news": [
+  {
+   "title": "Everest Group (EG) Shares Cross 2% Yield Mark",
+   "url": "https://www.nasdaq.com/articles/everest-group-eg-shares-cross-2-yield-mark",
+   "date": "2026-12-11",
+   "publisher": "BNK Invest"
+  },
+  {
+   "title": "Why Is Everest Group (EG) Up 8.3% Since Last Earnings Report?",
+   "url": "https://www.nasdaq.com/articles/why-everest-group-eg-83-last-earnings-report",
+   "date": "2026-11-27",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "What Everest Group (EG) Said on Its Q3 Earnings Call",
+   "url": "https://www.nasdaq.com/articles/what-everest-group-eg-said-its-q3-earnings-call",
+   "date": "2026-10-30",
+   "publisher": "MarketBeat"
+  },
+  {
+   "title": "Everest Group Shares Fall After Keefe, Bruyette & Woods Downgrade",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/everest-group-shares-fall-keefe-205734510.html",
+   "date": "2026-12-11",
+   "publisher": "MT Newswires",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Keefe, Bruyette & Woods Downgrades Everest to Market Perform From Outperform, Price Target is $450",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/keefe-bruyette-woods-downgrades-everest-124019986.html",
+   "date": "2026-12-11",
+   "publisher": "MT Newswires",
+   "via": "Yahoo"
+  },
+  {
+   "title": "EXL recognized as a Leader in the Everest Group Insurance Claims Operations PEAK Matrix® Assessment 2026",
+   "url": "https://finance.yahoo.com/technology/ai/articles/exl-recognized-leader-everest-group-151600552.html",
+   "date": "2026-12-10",
+   "publisher": "GlobeNewswire",
+   "via": "Yahoo"
+  },
+  {
+   "title": "eClinical Solutions Recognized as Highest-Designated Leader in Everest Group’s Life Sciences Clinical Data and Analytics (D&A) Platforms PEAK Matrix® Assessment 2026",
+   "url": "https://finance.yahoo.com/healthcare/articles/eclinical-solutions-recognized-highest-designated-150000348.html",
+   "date": "2026-12-10",
+   "publisher": "Business Wire",
+   "via": "Yahoo"
+  },
+  {
+   "title": "CRScube named a Leader and Star Performer in Everest Group's Life Sciences EDC Products PEAK Matrix® Assessment 2026",
+   "url": "https://finance.yahoo.com/healthcare/articles/crscube-named-leader-star-performer-142500898.html",
+   "date": "2026-12-10",
+   "publisher": "PR Newswire",
+   "via": "Yahoo"
+  },
+  {
+   "title": "CRScube named a Leader and Star Performer in Everest Group's Life Sciences EDC Products PEAK Matrix® Assessment 2026",
+   "url": "https://finance.yahoo.com/healthcare/articles/crscube-named-leader-star-performer-142500224.html",
+   "date": "2026-12-10",
+   "publisher": "CNW Group",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Simform Recognized as the Highest Aspirant in Everest Group's Software Product Engineering Services (SPES) for Hi-tech PEAK Matrix® Assessment 2026",
+   "url": "https://finance.yahoo.com/technology/ai/articles/simform-recognized-highest-aspirant-everest-100300749.html",
+   "date": "2026-12-10",
+   "publisher": "PR Newswire",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Is Everest Group (EG) Still Undervalued As Its Portfolio Shift Supports Momentum?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/everest-group-eg-still-undervalued-090955151.html",
+   "date": "2026-12-10",
+   "publisher": "Simply Wall St.",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Backbase Closes 2026 With Kasisto Acquisition, Global Bank Launches and Top Analyst Recognition for Its AI-Native Banking OS.",
+   "url": "https://finance.yahoo.com/technology/ai/articles/backbase-closes-2026-kasisto-acquisition-090000790.html",
+   "date": "2026-12-10",
+   "publisher": "Business Wire",
+   "via": "Yahoo"
+  },
+  {
+   "title": "eClerx recognized as a Major Contender and Star Performer in Everest Group’s 2026 Integrated FAS PEAK Matrix®",
+   "url": "https://finance.yahoo.com/technology/ai/articles/eclerx-recognized-major-contender-star-100700233.html",
+   "date": "2026-12-09",
+   "publisher": "Business Wire",
+   "via": "Yahoo"
+  }
+ ],
+ "filings": [
+  {
+   "form": "8-K",
+   "filingDate": "2026-10-28",
+   "reportDate": "2026-10-28",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1095073/000109507326000041/everestre-20261028.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-10-19",
+   "reportDate": "2026-10-19",
+   "items": [
+    "7.01"
+   ],
+   "itemsKo": [
+    "Reg FD 공시"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1095073/000109507326000038/everestre-20261019.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-08-31",
+   "reportDate": "2026-08-31",
+   "items": [
+    "7.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "Reg FD 공시",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1095073/000109507326000035/everestre-20260831.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-07-29",
+   "reportDate": "2026-07-29",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1095073/000109507326000029/everestre-20260729.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-06-03",
+   "reportDate": "2026-06-03",
+   "items": [
+    "8.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "기타 중요사건",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1095073/000109507326000027/eg-20260603.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-05-15",
+   "reportDate": "2026-05-13",
+   "items": [
+    "5.02",
+    "5.07"
+   ],
+   "itemsKo": [
+    "임원 변동",
+    "주주총회 표결"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1095073/000109507326000023/everestre-20260513.htm",
+   "description": "8-K"
+  }
+ ],
+ "financials": null,
+ "krReports": null,
+ "site": {
+  "targetStatus": false,
+  "saleCy": -20.95,
+  "saleNy": -5.9,
+  "epsCy": 21.77,
+  "epsNy": 12.08,
+  "cyTrend": 0.11,
+  "nyTrend": 1.08,
+  "newHigh52": false,
+  "bbCenterBrk5d": false,
+  "fs": {
+   "sale": [
+    -11.8,
+    -4.57,
+    -4.59
+   ],
+   "ni": [
+    -17.79,
+    210.95,
+    "흑자전환"
+   ],
+   "opm": [
+    18.15,
+    18.98,
+    9.93
+   ],
+   "updated": "2026-09-08 07:24:42"
+  }
+ }
+}

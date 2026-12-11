@@ -1,0 +1,199 @@
+{
+ "ticker": "MIDD",
+ "news": [
+  {
+   "title": "Middleby (MIDD) Upgraded to Buy: Here's What You Should Know",
+   "url": "https://www.nasdaq.com/articles/middleby-midd-upgraded-buy-heres-what-you-should-know",
+   "date": "2026-12-01",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "What Middleby (MIDD) Said on Its Q3 Earnings Call",
+   "url": "https://www.nasdaq.com/articles/what-middleby-midd-said-its-q3-earnings-call",
+   "date": "2026-11-06",
+   "publisher": "MarketBeat"
+  },
+  {
+   "title": "Middleby Corp (MIDD) Q3 2026 Earnings Call Transcript",
+   "url": "https://www.nasdaq.com/articles/middleby-corp-midd-q3-2026-earnings-call-transcript",
+   "date": "2026-11-05",
+   "publisher": "The Motley Fool"
+  },
+  {
+   "title": "Middleby (MIDD) Q3 Earnings and Revenues Top Estimates",
+   "url": "https://www.nasdaq.com/articles/middleby-midd-q3-earnings-and-revenues-top-estimates",
+   "date": "2026-11-05",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Earnings Preview: Middleby (MIDD) Q3 Earnings Expected to Decline",
+   "url": "https://www.nasdaq.com/articles/earnings-preview-middleby-midd-q3-earnings-expected-decline",
+   "date": "2026-10-29",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Middleby (MIDD) Down 10.9% Since Last Earnings Report: Can It Rebound?",
+   "url": "https://www.nasdaq.com/articles/middleby-midd-down-109-last-earnings-report-can-it-rebound",
+   "date": "2026-09-10",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Middleby (MIDD) Q2 2026 Earnings Call Transcript",
+   "url": "https://www.nasdaq.com/articles/middleby-midd-q2-2026-earnings-call-transcript",
+   "date": "2026-08-19",
+   "publisher": "The Motley Fool"
+  },
+  {
+   "title": "Middleby (MIDD) Names A New COO, Is The Stock Still Undervalued?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/middleby-midd-names-coo-stock-081031792.html",
+   "date": "2026-12-05",
+   "publisher": "Simply Wall St.",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Middleby Names Amit Kakkar Chief Operating Officer",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/middleby-names-amit-kakkar-chief-122348325.html",
+   "date": "2026-11-30",
+   "publisher": "MT Newswires",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Middleby Appoints Amit Kakkar as Chief Operating Officer",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/middleby-appoints-amit-kakkar-chief-120000976.html",
+   "date": "2026-11-30",
+   "publisher": "Business Wire",
+   "via": "Yahoo"
+  }
+ ],
+ "filings": [
+  {
+   "form": "8-K",
+   "filingDate": "2026-11-30",
+   "reportDate": "2026-11-23",
+   "items": [
+    "5.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "임원 변동",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/769520/000110465926132613/tm2630763d1_8k.htm",
+   "description": "FORM 8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-11-05",
+   "reportDate": "2026-11-04",
+   "items": [
+    "5.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "임원 변동",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/769520/000110465926123057/tm2628847d2_8k.htm",
+   "description": "FORM 8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-11-05",
+   "reportDate": "2026-11-05",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/769520/000076952026000054/midd-20261105.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-11-04",
+   "reportDate": "2026-11-04",
+   "items": [
+    "1.01",
+    "2.03",
+    "9.01"
+   ],
+   "itemsKo": [
+    "중요 계약 체결",
+    "2.03",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/769520/000110465926122729/tm2628847d1_8k.htm",
+   "description": "FORM 8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-09-10",
+   "reportDate": "2026-09-10",
+   "items": [
+    "7.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "Reg FD 공시",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/769520/000110465926106538/tm2625101d1_8k.htm",
+   "description": "FORM 8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-09-09",
+   "reportDate": "2026-09-09",
+   "items": [
+    "7.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "Reg FD 공시",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/769520/000110465926106313/tm2625101d2_8k.htm",
+   "description": "FORM 8-K"
+  }
+ ],
+ "financials": null,
+ "krReports": null,
+ "site": {
+  "targetStatus": true,
+  "saleCy": -20.94,
+  "saleNy": 4.39,
+  "epsCy": -22.02,
+  "epsNy": 13.83,
+  "cyTrend": 5.96,
+  "nyTrend": 5.8,
+  "newHigh52": false,
+  "bbCenterBrk5d": false,
+  "fs": {
+   "sale": [
+    9.88,
+    14.96,
+    139.36
+   ],
+   "ni": [
+    -48.27,
+    -154.22,
+    -67.11
+   ],
+   "opm": [
+    16.87,
+    15.88,
+    123.16
+   ],
+   "updated": "2026-09-07 07:58:03"
+  }
+ }
+}

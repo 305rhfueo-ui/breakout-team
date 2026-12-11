@@ -1,0 +1,323 @@
+{
+ "ticker": "HWM",
+ "sector": "Industrials",
+ "industry": "Aerospace & Defense",
+ "nameKo": "하우멧 에어로스페이스",
+ "site": {
+  "targetStatus": false,
+  "saleCy": 24.86,
+  "saleNy": 13.49,
+  "epsCy": 45.95,
+  "epsNy": 20.8,
+  "est": {
+   "cyCur": 5.50233,
+   "cy30": 5.33752,
+   "nyCur": 6.6468,
+   "ny30": 6.46127
+  },
+  "newHigh52": false,
+  "bbCenterBrk5d": false,
+  "fs": {
+   "sale": [
+    24.06,
+    19.1,
+    14.65
+   ],
+   "ni": [
+    31.2,
+    69.1,
+    18.47
+   ],
+   "opm": [
+    27.92,
+    32.56,
+    22.56
+   ],
+   "updated": "2026-09-08 07:01:07"
+  },
+  "qualifiedBy": [],
+  "top2Since": {
+   "m1": null,
+   "m3": null,
+   "m6": null
+  },
+  "top2Streak": {
+   "m1": 0,
+   "m3": 0,
+   "m6": 0
+  }
+ },
+ "detail": {
+  "fetchedAt": "2026-12-12",
+  "nameKo": "하우멧 에어로스페이스",
+  "nameEn": "HOWMET AEROSPACE INC",
+  "financials": {
+   "profitLabel": "영업이익",
+   "marginLabel": "영업이익률",
+   "unit": "USD",
+   "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000004281&type=10-Q",
+   "quarters": [
+    {
+     "periodEnd": "2026-09-30",
+     "derived": false,
+     "revenue": 2703000000,
+     "profit": 777000000,
+     "netIncome": 567000000,
+     "margin": 28.7,
+     "yoy": {
+      "revenue": 29.4,
+      "profit": 43.4,
+      "netIncome": 47.3,
+      "priorEnd": "2025-09-30"
+     }
+    },
+    {
+     "periodEnd": "2026-06-30",
+     "derived": false,
+     "revenue": 2547000000,
+     "profit": 711000000,
+     "netIncome": 534000000,
+     "margin": 27.9,
+     "yoy": {
+      "revenue": 24.1,
+      "profit": 36.5,
+      "netIncome": 31.2,
+      "priorEnd": "2025-06-30"
+     }
+    },
+    {
+     "periodEnd": "2026-03-31",
+     "derived": false,
+     "revenue": 2313000000,
+     "profit": 753000000,
+     "netIncome": 580000000,
+     "margin": 32.6,
+     "yoy": {
+      "revenue": 19.1,
+      "profit": 52.4,
+      "netIncome": 68.6,
+      "priorEnd": "2025-03-31"
+     }
+    },
+    {
+     "periodEnd": "2025-12-31",
+     "derived": true,
+     "revenue": 2168000000,
+     "profit": 489000000,
+     "netIncome": 372000000,
+     "margin": 22.6,
+     "yoy": {
+      "revenue": 14.6,
+      "profit": 9.9,
+      "netIncome": 18.5,
+      "priorEnd": "2024-12-31"
+     }
+    }
+   ]
+  },
+  "news": {
+   "items": [
+    {
+     "title": "Howmet Rises 19.5% in Past Year: Right Time to Buy the Stock?",
+     "url": "https://www.nasdaq.com/articles/howmet-rises-195-past-year-right-time-buy-stock",
+     "date": "2026-12-09",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Can Howmet Sustain Growth as Commercial Aerospace Demand Surges?",
+     "url": "https://www.nasdaq.com/articles/can-howmet-sustain-growth-commercial-aerospace-demand-surges-0",
+     "date": "2026-12-02",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Fortinet Takes Over #135 Spot From Howmet Aerospace",
+     "url": "https://www.nasdaq.com/articles/fortinet-takes-over-135-spot-howmet-aerospace",
+     "date": "2026-12-01",
+     "publisher": "BNK Invest"
+    },
+    {
+     "title": "Howmet Aerospace Now #133 Largest Company, Surpassing Mondelez International",
+     "url": "https://www.nasdaq.com/articles/howmet-aerospace-now-133-largest-company-surpassing-mondelez-international",
+     "date": "2026-12-01",
+     "publisher": "BNK Invest"
+    },
+    {
+     "title": "Wall Street Bulls Look Optimistic About Howmet (HWM): Should You Buy?",
+     "url": "https://www.nasdaq.com/articles/wall-street-bulls-look-optimistic-about-howmet-hwm-should-you-buy",
+     "date": "2026-12-01",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "LMT or HWM: Which Is the Better Value Stock Right Now?",
+     "url": "https://www.nasdaq.com/articles/lmt-or-hwm-which-better-value-stock-right-now",
+     "date": "2026-11-30",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Wall Street Analysts Think Howmet (HWM) Could Surge 39.21%: Read This Before Placing a Bet",
+     "url": "https://www.nasdaq.com/articles/wall-street-analysts-think-howmet-hwm-could-surge-3921-read-placing-bet",
+     "date": "2026-11-27",
+     "publisher": "Zacks"
+    }
+   ]
+  },
+  "filings": [
+   {
+    "form": "8-K",
+    "filingDate": "2026-10-29",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/4281/000110465926119857/tm2628456d1_8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-08-06",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/4281/000110465926091610/tm2622325d1_8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-05-28",
+    "itemsKo": [
+     "기타 중요사건",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/4281/000110465926067497/hwm-20260528.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-05-26",
+    "itemsKo": [
+     "주주총회 표결"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/4281/000110465926066305/tm2615511d1_8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-05-07",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/4281/000110465926056645/tm2613779d1_8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-04-06",
+    "itemsKo": [
+     "Reg FD 공시"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/4281/000110465926039959/tm2611203d1_8k.htm"
+   }
+  ],
+  "krReports": {
+   "total": 3,
+   "reports": [
+    {
+     "date": "2026-11-12",
+     "broker": "신한투자증권",
+     "analyst": "이주은",
+     "title": "[하우멧 에어로스페이스 (NYS:HWM)] 높은 기술력 바탕으로 시장 점유율 확대",
+     "summary": "- 하우멧 에어로스페이스는 알코아(Alcoa)에서 분사한 항공우주&방산(71%), 발전(13%), 운송(16%) 분야의 고성능 엔지니어링 솔루선을 제공하는 기업- 1) 엔진 제품(55%): 주력 사업으로 항공기 엔진 및 산업용 가스터빈의 핵심 부품인 에어포일(터빈 블레이드·베인), 심리스 링, 디스크, 구조용 회전 부품 등을 생산. 항공엔진(GE, P&W)과 가스터빈(GEV, SIEMENS, MHI, Caterpillar) 주요 제조사를 고객사로 확보- 2) 고정 시스템(23%): 항공기 내 사용되는 특수 볼트, 리벳, 너트, 인서트와 같은 고정 장치 생산. 항공기 외 자동차, 풍력 터빈, 태양광 발전에도 공급. 항공우주, 북미 트럭, 유틸리티급 태양광에 사용되는 고정 시스템 글로벌 1위 기업. M&A를 통해 포트폴리오, 고객 확대",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmkkxieqlmxmiigcgxegeg.pdf",
+     "pages": "1"
+    },
+    {
+     "date": "2026-10-30",
+     "broker": "신한투자증권",
+     "analyst": "이주은",
+     "title": "[하우멧 에어로스페이스 (NYS:HWM)] 우려에도 성장은 오히려 가속화됐다",
+     "summary": "- GE와 스페이스X 투자에도 성장에 영향 없다- 3Q26 Review: 상업항공우주 +32%, 가스터빈 +45% 증가- GE의 CPP 인수와 스페이스X 블레이드 생산",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmizgkmkezcilqgcgxegeg.pdf",
+     "pages": "6"
+    },
+    {
+     "date": "2026-09-09",
+     "broker": "신한투자증권",
+     "analyst": "이주은",
+     "title": "[하우멧 에어로스페이스 (NYS:HWM)] 스페이스X에 이어 GE까지 내재화 발표",
+     "summary": "- 스페이스X와 GE의 가스터빈, 항공엔진 주조사업 내재화 발표 등으로 PE 는 48배에서 38배까지 하락. 대형 기업의 핵심 부품 내재화는 멀티플 하 락 요인.- GE 에어로스페이스는 117.5억달러에 정밀주조기업 CPP(Consolidated Precision Products) 인수 발표. 2H27 완료 예정. CPP는 GE와 15년 이상 협력해 온 기업으로, LEAP, GEnX, T700, F110, F404 엔진에 사용되는 터 빈 에어포일의 주조품 공급.- 1H26기준 매출에서 GE는 14%의 최대 고객이며, 시장별로 상업·방산 항 공우주 70%, 산업용 가스터빈 13% 차지. 엔진제품 매출은 55%. 최대 고 객인 GE의 핵심 에어포일 주조역량 내재화와 스페이스X의 가스터빈 주조 공장 건설로 중장기적 경쟁 심화는 우려",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqllmkixkxexemlgcgxegeg.pdf",
+     "pages": "6"
+    }
+   ]
+  }
+ },
+ "cnbc": [
+  {
+   "title": "It's time to buy the dip on this key aerospace supplier. Why the shares can rebound",
+   "url": "https://www.cnbc.com/2026/11/10/its-time-to-buy-the-dip-on-this-key-aerospace-supplier-why-im-buying.html",
+   "date": "2026-11-10",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Tuesday's biggest analyst calls of the day: Apple, SpaceX, Nvidia, Palantir & more",
+   "url": "https://www.cnbc.com/2026/11/03/big-wall-street-analyst-calls-tuesday-include-apple-spacex-palantir.html",
+   "date": "2026-11-03",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Cramer's lightning round: Buy Howmet Aerospace",
+   "url": "https://www.cnbc.com/2026/09/02/cramers-lightning-round-buy-howmet-aerospace.html",
+   "date": "2026-09-02",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Howmet was hit hard by a SpaceX move. Two analysts say buy the dip",
+   "url": "https://www.cnbc.com/2026/09/01/howmet-was-hit-hard-by-a-spacex-move-two-analysts-say-buy-the-dip.html",
+   "date": "2026-09-01",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Stocks making the biggest moves midday: PG&E, Apple, Howmet, Eli Lilly & more",
+   "url": "https://www.cnbc.com/2026/08/31/stocks-making-the-biggest-moves-midday-pcg-eix-agco-hwm-more-.html",
+   "date": "2026-08-31",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Steve Grasso dispels the concerns that are causing some to overlook Howmet Aerospace",
+   "url": "https://www.cnbc.com/video/2026/11/10/steve-grasso-dispels-the-concerns-that-are-causing-some-to-overlook-howmet-aerospace.html",
+   "date": "2026-11-10",
+   "publisher": "CNBC",
+   "kind": "video"
+  }
+ ],
+ "kis": {
+  "ticker": "HWM",
+  "fetchedAt": "2026-12-12",
+  "source": "한국투자증권 Open API",
+  "per": 45.88,
+  "pbr": 16.18,
+  "eps": 5.11,
+  "bps": 14.48,
+  "shares": 397661000,
+  "marketCapM": 93164,
+  "high52": 309.6343,
+  "high52Date": "2026-08-06",
+  "low52": 183.3921,
+  "low52Date": "2026-10-23",
+  "last": 234.28,
+  "prevClose": 222.01,
+  "nameKo": "하우멧 에어로스페이스",
+  "nameEn": "HOWMET AEROSPACE INC",
+  "listedOn": "2020-04-01",
+  "exchange": "뉴욕거래소",
+  "listedShares": 397661000
+ }
+}

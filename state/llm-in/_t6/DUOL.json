@@ -1,0 +1,783 @@
+{
+ "ticker": "DUOL",
+ "date": "2026-12-12",
+ "session": "2026-12-11",
+ "source": "list",
+ "plan": {
+  "ticker": "DUOL",
+  "name": "듀오링고",
+  "sector": "Technology",
+  "industry": "Software - Application",
+  "price": 166.3800048828125,
+  "grade": "A",
+  "state": "pre",
+  "pivot": 175.56,
+  "stop": 165.41,
+  "distToPivotPct": -5.23,
+  "distToPivotAdr": -0.86,
+  "riskPerSharePct": 5.78,
+  "adrPct": 6.1,
+  "extensionAdr": 0.64,
+  "breakDate": null,
+  "metrics": {
+   "baseBars": 26,
+   "baseWeeks": 5.2,
+   "depthPct": 19.2,
+   "priorMovePct": 40.3,
+   "higherLows": 1,
+   "contraction": 1.12,
+   "closeRange10Adr": 1.6,
+   "surf10": 0.64,
+   "surf20": 0.87,
+   "slope20": 0.87,
+   "baseLow": 141.93,
+   "lastSwingLow": 145.81
+  },
+  "reasons": [
+   "선행 상승 +40%",
+   "베이스 5.2주",
+   "깊이 19.2%",
+   "저점 상승 1회",
+   "진폭 1.12배 · 10일 종가폭 1.6 ADR",
+   "10일선 +0.6 ADR · 20일선 +0.9 ADR",
+   "20일선 기울기 +0.87%"
+  ],
+  "earnings": null
+ },
+ "site": {
+  "rs": {
+   "m1": {
+    "v": 0.1260867644149252,
+    "pct": 89.58521190261497
+   },
+   "m3": {
+    "v": 0.2366334344183294,
+    "pct": 81.19927862939585
+   },
+   "m6": {
+    "v": 0.3602060423356338,
+    "pct": 84.44544634806131
+   }
+  },
+  "ret1m": 5.69,
+  "ret3m": 13.11,
+  "ret6m": 25.87,
+  "marketCap": "7.43B",
+  "volx": 1.73,
+  "volSurgeWk": 1.72,
+  "high52": 79.67,
+  "newHigh52": false,
+  "adr": 6.1,
+  "div50": 10.59,
+  "div200": 29.93,
+  "targetStatus": false,
+  "saleCy": 17.76,
+  "saleNy": 14.26,
+  "epsCy": -43.66,
+  "epsNy": 16.29,
+  "cyTrend": 0.95,
+  "nyTrend": 2.33,
+  "est": {
+   "cyCur": 6.62925,
+   "cy30": 6.56675,
+   "nyCur": 7.70925,
+   "ny30": 7.53362
+  },
+  "fs": {
+   "sale": [
+    18.31,
+    26.53,
+    34.99
+   ],
+   "ni": [
+    -25.96,
+    23.69,
+    201.68
+   ],
+   "opm": [
+    11.37,
+    15.25,
+    15.36
+   ],
+   "updated": "2026-09-08 07:50:58"
+  },
+  "qualifiedBy": [],
+  "top2Since": {
+   "m1": null,
+   "m3": null,
+   "m6": null
+  },
+  "top2Streak": {
+   "m1": 0,
+   "m3": 0,
+   "m6": 0
+  }
+ },
+ "eye": null,
+ "detail": {
+  "fetchedAt": "2026-12-12",
+  "nameKo": "듀오링고",
+  "nameEn": "DUOLINGO INC",
+  "financials": {
+   "profitLabel": "영업이익",
+   "marginLabel": "영업이익률",
+   "unit": "USD",
+   "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001562088&type=10-Q",
+   "quarters": [
+    {
+     "periodEnd": "2026-09-30",
+     "derived": false,
+     "revenue": 309007000,
+     "profit": 24196000,
+     "netIncome": 27165000,
+     "margin": 7.8,
+     "yoy": {
+      "revenue": 13.7,
+      "profit": -31.2,
+      "netIncome": -90.7,
+      "priorEnd": "2025-09-30"
+     }
+    },
+    {
+     "periodEnd": "2026-06-30",
+     "derived": false,
+     "revenue": 298454000,
+     "profit": 33945000,
+     "netIncome": 33158000,
+     "margin": 11.4,
+     "yoy": {
+      "revenue": 18.3,
+      "profit": 1.7,
+      "netIncome": -26,
+      "priorEnd": "2025-06-30"
+     }
+    },
+    {
+     "periodEnd": "2026-03-31",
+     "derived": false,
+     "revenue": 291967000,
+     "profit": 44527000,
+     "netIncome": 43460000,
+     "margin": 15.3,
+     "yoy": {
+      "revenue": 26.5,
+      "profit": 88.7,
+      "netIncome": 23.7,
+      "priorEnd": "2025-03-31"
+     }
+    },
+    {
+     "periodEnd": "2025-12-31",
+     "derived": true,
+     "revenue": 282868000,
+     "profit": 43454000,
+     "netIncome": 41956000,
+     "margin": 15.4,
+     "yoy": {
+      "revenue": 35,
+      "profit": 213,
+      "netIncome": 208.2,
+      "priorEnd": "2024-12-31"
+     }
+    }
+   ]
+  },
+  "news": {
+   "items": [
+    {
+     "title": "Duolingo (DUOL) Down 6% Since Last Earnings Report: Can It Rebound?",
+     "url": "https://www.nasdaq.com/articles/duolingo-duol-down-6-last-earnings-report-can-it-rebound",
+     "date": "2026-12-03",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Duolingo, Inc. (DUOL) is Attracting Investor Attention: Here is What You Should Know",
+     "url": "https://www.nasdaq.com/articles/duolingo-inc-duol-attracting-investor-attention-here-what-you-should-know-3",
+     "date": "2026-12-01",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Duolingo's 2026 Outlook: AI Personalization Sustains Growth for 65 Million Daily Users",
+     "url": "https://www.nasdaq.com/articles/duolingos-2026-outlook-ai-personalization-sustains-growth-65-million-daily-users",
+     "date": "2026-11-23",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "Duolingo, Inc. (DUOL) Is a Trending Stock: Facts to Know Before Betting on It",
+     "url": "https://www.nasdaq.com/articles/duolingo-inc-duol-trending-stock-facts-know-betting-it-0",
+     "date": "2026-11-20",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Is Duolingo Stock a Buy?",
+     "url": "https://www.nasdaq.com/articles/duolingo-stock-buy",
+     "date": "2026-11-20",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "Duolingo's 29% User Growth Signals Stronger Subscription Momentum",
+     "url": "https://www.nasdaq.com/articles/duolingos-29-user-growth-signals-stronger-subscription-momentum",
+     "date": "2026-11-18",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Investors Heavily Search Duolingo, Inc. (DUOL): Here is What You Need to Know",
+     "url": "https://www.nasdaq.com/articles/investors-heavily-search-duolingo-inc-duol-here-what-you-need-know",
+     "date": "2026-11-09",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Duolingo Consensus Price Target Increased 10.65% to $150.18",
+     "url": "https://www.nasdaq.com/articles/duolingo-consensus-price-target-increased-1065-15018",
+     "date": "2026-11-09",
+     "publisher": "Fintel"
+    }
+   ]
+  },
+  "filings": [
+   {
+    "form": "8-K",
+    "filingDate": "2026-11-03",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1562088/000162828026069474/duol-20261103.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-08-19",
+    "itemsKo": [
+     "Reg FD 공시"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1562088/000162828026057818/duol-20260818.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-08-10",
+    "itemsKo": [
+     "임원 변동",
+     "Reg FD 공시",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1562088/000162828026055015/duol-20260810.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-08-05",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1562088/000162828026053299/duol-20260805.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-06-05",
+    "itemsKo": [
+     "주주총회 표결"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1562088/000162828026041280/duol-20260603.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-05-04",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1562088/000162828026029790/duol-20260504.htm"
+   }
+  ],
+  "krReports": {
+   "total": 0,
+   "reports": []
+  }
+ },
+ "detailNote": null,
+ "reportPdfs": [],
+ "cnbc": [
+  {
+   "title": "Stocks making the biggest moves after hours: Arista Networks, AMD, Super Micro",
+   "url": "https://www.cnbc.com/2026/11/03/stocks-making-the-biggest-moves-after-hours-anet-amd-smci-swks.html",
+   "date": "2026-11-03",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Inside the strategy wars to capture Gen Z's spending power",
+   "url": "https://www.cnbc.com/make-it/2026/10/13/gen-z-spending-power-brands.html",
+   "date": "2026-10-13",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "New data shows this language learning stock can bounce back, Evercore ISI says",
+   "url": "https://www.cnbc.com/2026/09/01/this-language-learning-stock-can-bounce-back-evercore-isi-data-shows.html",
+   "date": "2026-09-01",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Stocks making the biggest moves midday: Meta, Amylyx, Coherent & more",
+   "url": "https://www.cnbc.com/2026/08/18/stocks-making-the-biggest-moves-midday-meta-amlx-bidu-klar.html",
+   "date": "2026-08-18",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Popular language app is on the cusp of a big turnaround, D.A. Davidson says",
+   "url": "https://www.cnbc.com/2026/08/18/popular-app-is-on-the-cusp-of-a-big-turnaround-da-davidson-says.html",
+   "date": "2026-08-18",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Stocks making the biggest moves premarket: Home Depot, Tesla, Fabrinet, Duolingo & more",
+   "url": "https://www.cnbc.com/2026/08/18/stocks-making-the-biggest-moves-premarket-hd-tsla-fn-duol.html",
+   "date": "2026-08-18",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Why brands are getting so weird online",
+   "url": "https://www.cnbc.com/make-it/video/2026/10/13/how-companies-like-duolingo-are-targeting-gen-z-audiences.html",
+   "date": "2026-10-13",
+   "publisher": "CNBC",
+   "kind": "video"
+  }
+ ],
+ "kis": {
+  "ticker": "DUOL",
+  "fetchedAt": "2026-12-12",
+  "source": "한국투자증권 Open API",
+  "per": 56.7,
+  "pbr": 5.29,
+  "eps": 2.94,
+  "bps": 31.45,
+  "shares": 40779000,
+  "marketCapM": 6790,
+  "high52": 210.5,
+  "high52Date": "2025-12-10",
+  "low52": 87.89,
+  "low52Date": "2026-04-09",
+  "last": 166.5,
+  "prevClose": 157.59,
+  "nameKo": "듀오링고",
+  "nameEn": "DUOLINGO INC",
+  "listedOn": "2021-07-27",
+  "exchange": "나스닥",
+  "listedShares": 40779000
+ },
+ "estimates": {
+  "ticker": "DUOL",
+  "url": "https://finance.yahoo.com/quote/DUOL/analysis/",
+  "fetchedAt": "2026-12-12",
+  "source": "Yahoo Finance",
+  "periods": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "eps": 1.69,
+    "epsLow": 1.65,
+    "epsHigh": 1.77,
+    "epsYearAgo": 1.59,
+    "epsAnalysts": 5,
+    "epsGrowth": 6.7,
+    "epsCur": "USD",
+    "rev": 322432560,
+    "revAnalysts": 19,
+    "revYearAgo": 282868000,
+    "revGrowth": 14,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "eps": 1.8,
+    "epsLow": 1.69,
+    "epsHigh": 1.99,
+    "epsYearAgo": 1.45,
+    "epsAnalysts": 4,
+    "epsGrowth": 23.8,
+    "epsCur": "USD",
+    "rev": 329553840,
+    "revAnalysts": 13,
+    "revYearAgo": 291967000,
+    "revGrowth": 12.9,
+    "revCur": "USD"
+   },
+   {
+    "period": "0y",
+    "endDate": "2026-12-31",
+    "eps": 6.63,
+    "epsLow": 6.32,
+    "epsHigh": 7.06,
+    "epsYearAgo": 11.77,
+    "epsAnalysts": 8,
+    "epsGrowth": -43.7,
+    "epsCur": "USD",
+    "rev": 1221896700,
+    "revAnalysts": 21,
+    "revYearAgo": 1037589000,
+    "revGrowth": 17.8,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1y",
+    "endDate": "2027-12-31",
+    "eps": 7.7,
+    "epsLow": 6.88,
+    "epsHigh": 8.57,
+    "epsYearAgo": 6.63,
+    "epsAnalysts": 8,
+    "epsGrowth": 16.2,
+    "epsCur": "USD",
+    "rev": 1395845640,
+    "revAnalysts": 22,
+    "revYearAgo": 1221896700,
+    "revGrowth": 14.2,
+    "revCur": "USD"
+   }
+  ],
+  "changes": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "cur": "USD",
+    "now": 1.69,
+    "d7": -0.5,
+    "d30": -0.5,
+    "d90": 0.5,
+    "ago90": 1.69,
+    "up7": 2,
+    "up30": 2,
+    "down7": 2,
+    "down30": 2
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "cur": "USD",
+    "now": 1.8,
+    "d7": 0,
+    "d30": 1.6,
+    "d90": 1.6,
+    "ago90": 1.77,
+    "up7": 1,
+    "up30": 1,
+    "down7": 2,
+    "down30": 2
+   },
+   {
+    "period": "0y",
+    "endDate": "2026-12-31",
+    "cur": "USD",
+    "now": 6.63,
+    "d7": -0.1,
+    "d30": -0.2,
+    "d90": 0.9,
+    "ago90": 6.57,
+    "up7": 0,
+    "up30": 4,
+    "down7": 1,
+    "down30": 2
+   },
+   {
+    "period": "+1y",
+    "endDate": "2027-12-31",
+    "cur": "USD",
+    "now": 7.7,
+    "d7": -0.2,
+    "d30": 0,
+    "d90": 2.2,
+    "ago90": 7.53,
+    "up7": 1,
+    "up30": 3,
+    "down7": 0,
+    "down30": 3
+   }
+  ],
+  "surprises": [
+   {
+    "quarter": "2026-09-30",
+    "actual": 1.32,
+    "estimate": 1.57,
+    "surprisePct": -16.2,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-06-30",
+    "actual": 1.24,
+    "estimate": 1.54,
+    "surprisePct": -19.7,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-03-31",
+    "actual": 1.45,
+    "estimate": 1.63,
+    "surprisePct": -10.8,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2025-12-31",
+    "actual": 1.59,
+    "estimate": 1.68,
+    "surprisePct": -5.2,
+    "cur": "USD"
+   }
+  ],
+  "beats": 0,
+  "ratings": {
+   "upgrades": 2,
+   "downgrades": 0,
+   "initiations": 0,
+   "ptRaised": 14,
+   "ptLowered": 0,
+   "total": 16,
+   "recent": [
+    {
+     "date": "2026-12-11",
+     "firm": "JP Morgan",
+     "action": "up",
+     "from": "Neutral",
+     "to": "Overweight",
+     "ptAction": "Raises",
+     "pt": 200,
+     "ptPrior": 155
+    },
+    {
+     "date": "2026-11-09",
+     "firm": "Jefferies",
+     "action": "main",
+     "from": "Hold",
+     "to": "Hold",
+     "ptAction": "Raises",
+     "pt": 175,
+     "ptPrior": 145
+    },
+    {
+     "date": "2026-11-05",
+     "firm": "Truist Securities",
+     "action": "main",
+     "from": "Hold",
+     "to": "Hold",
+     "ptAction": "Raises",
+     "pt": 170,
+     "ptPrior": 120
+    },
+    {
+     "date": "2026-11-04",
+     "firm": "UBS",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Raises",
+     "pt": 180,
+     "ptPrior": 150
+    },
+    {
+     "date": "2026-11-04",
+     "firm": "Scotiabank",
+     "action": "main",
+     "from": "Sector Perform",
+     "to": "Sector Perform",
+     "ptAction": "Raises",
+     "pt": 140,
+     "ptPrior": 120
+    },
+    {
+     "date": "2026-11-04",
+     "firm": "Citigroup",
+     "action": "main",
+     "from": "Neutral",
+     "to": "Neutral",
+     "ptAction": "Raises",
+     "pt": 152,
+     "ptPrior": 140
+    },
+    {
+     "date": "2026-11-04",
+     "firm": "JP Morgan",
+     "action": "main",
+     "from": "Neutral",
+     "to": "Neutral",
+     "ptAction": "Raises",
+     "pt": 155,
+     "ptPrior": 135
+    },
+    {
+     "date": "2026-11-04",
+     "firm": "Barclays",
+     "action": "main",
+     "from": "Equal-Weight",
+     "to": "Equal-Weight",
+     "ptAction": "Raises",
+     "pt": 133,
+     "ptPrior": 115
+    },
+    {
+     "date": "2026-11-04",
+     "firm": "Morgan Stanley",
+     "action": "main",
+     "from": "Equal-Weight",
+     "to": "Equal-Weight",
+     "ptAction": "Raises",
+     "pt": 145,
+     "ptPrior": 140
+    },
+    {
+     "date": "2026-11-04",
+     "firm": "Wedbush",
+     "action": "main",
+     "from": "Neutral",
+     "to": "Neutral",
+     "ptAction": "Raises",
+     "pt": 155,
+     "ptPrior": 150
+    }
+   ]
+  },
+  "nextEarnings": {
+   "date": "2027-02-25",
+   "upcoming": true,
+   "estimated": true
+  }
+ },
+ "chart": {
+  "lastBar": "2026-12-11",
+  "numbers": {
+   "price": 166.38,
+   "ma20": 157.54,
+   "ma50": 150.45,
+   "ma150": 137.26,
+   "distMA50": 10.59,
+   "periodHigh": 544.93,
+   "pullbackFromHigh": -69.47,
+   "volRatio20": 1.65,
+   "dryUpRatio": 1.07
+  },
+  "last10": [
+   {
+    "d": "2026-11-30",
+    "o": 154.86,
+    "h": 155.07,
+    "l": 146.76,
+    "c": 151.73,
+    "v": 994500,
+    "clsPos": 60,
+    "gapPct": -0.31
+   },
+   {
+    "d": "2026-12-01",
+    "o": 150.09,
+    "h": 159.91,
+    "l": 149.13,
+    "c": 158.54,
+    "v": 746100,
+    "clsPos": 87,
+    "gapPct": -1.08
+   },
+   {
+    "d": "2026-12-02",
+    "o": 157.48,
+    "h": 158.1,
+    "l": 147.7,
+    "c": 151.66,
+    "v": 1255900,
+    "clsPos": 38,
+    "gapPct": -0.67
+   },
+   {
+    "d": "2026-12-03",
+    "o": 149,
+    "h": 157.14,
+    "l": 145.81,
+    "c": 155.98,
+    "v": 847200,
+    "clsPos": 90,
+    "gapPct": -1.75
+   },
+   {
+    "d": "2026-12-04",
+    "o": 155.09,
+    "h": 168.08,
+    "l": 155.05,
+    "c": 161.3,
+    "v": 1181400,
+    "clsPos": 48,
+    "gapPct": -0.57
+   },
+   {
+    "d": "2026-12-07",
+    "o": 164.68,
+    "h": 171.45,
+    "l": 161.4,
+    "c": 162.92,
+    "v": 1012800,
+    "clsPos": 15,
+    "gapPct": 2.1
+   },
+   {
+    "d": "2026-12-08",
+    "o": 160.75,
+    "h": 167.07,
+    "l": 159.4,
+    "c": 165.65,
+    "v": 1070400,
+    "clsPos": 82,
+    "gapPct": -1.33
+   },
+   {
+    "d": "2026-12-09",
+    "o": 166.61,
+    "h": 173.48,
+    "l": 165.1,
+    "c": 167.4,
+    "v": 1213400,
+    "clsPos": 27,
+    "gapPct": 0.58
+   },
+   {
+    "d": "2026-12-10",
+    "o": 165,
+    "h": 167.5,
+    "l": 155.56,
+    "c": 157.59,
+    "v": 703000,
+    "clsPos": 17,
+    "gapPct": -1.43
+   },
+   {
+    "d": "2026-12-11",
+    "o": 167.38,
+    "h": 170.99,
+    "l": 164.7,
+    "c": 166.38,
+    "v": 1779962,
+    "clsPos": 27,
+    "gapPct": 6.21
+   }
+  ],
+  "png3m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/DUOL-3m.png",
+  "png6m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/DUOL-6m.png"
+ },
+ "market": {
+  "verdict": "yellow",
+  "ko": "🟡 10일선이 20일선을 막 넘음(1일째) — 보통 1주쯤 뒤가 더 좋았다. 지금은 지켜볼 때",
+  "finraKo": "🟢 빚내서 산 주식(마진부채)이 1년 전보다 +12.1% — 정상 범위",
+  "finraLevel": "normal"
+ },
+ "nDeep": {
+  "nVerdict": "충족",
+  "headline": "AI 대화 연습 확대와 제품 실험이 사용자 29% 증가를 만들었지만 매출 증가율은 아직 둔화 중",
+  "researchedOn": "2026-11-14"
+ }
+}

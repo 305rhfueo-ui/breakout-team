@@ -513,8 +513,422 @@ window.TEAM1_DATA = {
     "note": ""
   },
   "news": {
-    "llm": false,
-    "digest": [],
-    "note": "LLM 뉴스 리서치 미실행 — start breakout 으로 실행하세요"
+    "llm": true,
+    "date": "2026-12-12",
+    "team": 1,
+    "digest": [
+      {
+        "headline": "엔비디아, 10월 고점 대비 47% 하락",
+        "easy": "지연됐던 엔비디아의 분기 보고서가 수요일에 공개됐고, 백악관 고위 참모가 이사회에 황 CEO 복귀에 안보 문제가 없다고 알렸다는 내용이 담겼다. 트럼프 대통령이 지난달 23일 복귀를 자신의 공으로 돌린 뒤 절차를 둘러싼 의혹이 커졌고 증권 당국 쪽 시선도 따라붙었다. 그 사이 주가는 올해 가장 낮은 수준으로 밀려 10월 고점 대비 47% 내려왔다. 시장 비중이 가장 큰 종목이 반 토막 난 셈이다.",
+        "whyMatters": "반도체와 AI 서버·전력 설비 업종에 그대로 부담이 되고, 지수에서 차지하는 비중이 커서 기술 업종 전체가 함께 눌린다. 반대로 자금이 빠져나오는 쪽인 건강관리·필수소비 업종은 상대적으로 버티기 쉽다.",
+        "impact": "down",
+        "sources": [
+          {
+            "title": "Trump’s role in Huang return draws increased scrutiny as Nvidia crisis deepens",
+            "publisher": "CNBC Top News",
+            "url": "https://www.cnbc.com/2026/12/11/nvidia-10-q-jensen-huang-reinstatement-trump-sec.html",
+            "date": "2026-12-11",
+            "quote": "Nvidia's stock trading near its lowest for the year and down 47% from its high in October.",
+            "verified": "ok",
+            "httpStatus": 200
+          },
+          {
+            "title": "Nvidia is changing the way it supplies its new chips. Here's what that could mean for revenue.",
+            "publisher": "MarketWatch",
+            "url": "https://www.marketwatch.com/story/nvidia-is-changing-the-way-it-supplies-its-new-chips-heres-what-that-could-mean-for-revenue-08c2ddaa?mod=mw_rss_topstories",
+            "date": "2026-12-11",
+            "quote": "Nvidia is changing the way it supplies its new chips. Here's what that could mean for revenue.",
+            "verified": "unverified",
+            "httpStatus": 401
+          }
+        ]
+      },
+      {
+        "headline": "정부 예산 합의, 서머타임 법안에 발목",
+        "easy": "미국 상원이 자정 마감 전에 예산안을 처리해야 하는데, 토론을 줄이려면 의원 전원의 동의가 필요하다. 스콧 상원의원이 자기 서머타임 법안을 이번 회기 안에 다루겠다는 약속을 받기 전까지 동의하지 않고 있다. 한 명이 버티면 표결이 미뤄지고 정부 업무가 멈추는 쪽으로 간다. 마감까지 시간이 거의 없다.",
+        "whyMatters": "정부 발주에 기대는 항공우주·방위 업종과 정부 지원금이 걸린 건강관리 업종이 먼저 흔들린다. 고용·물가 지표 발표가 늦어지면 시장 전체가 방향을 못 잡는다.",
+        "impact": "down",
+        "sources": [
+          {
+            "title": "Daylight saving push jeopardizes government funding deal",
+            "publisher": "CNBC Top News",
+            "url": "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html",
+            "date": "2026-12-11",
+            "quote": "To take a final vote on the bill before the 11:59 p.m. ET funding deadline, the Senate needs unanimous agreement to cut short debate.",
+            "verified": "ok",
+            "httpStatus": 200
+          }
+        ]
+      },
+      {
+        "headline": "10년 만기 국채 금리, 12월에 빠르게 하락",
+        "easy": "미국 10년 만기 국채 금리가 12월에 들어 빠른 속도로 내려가고 있다. 투자자들이 안도와 불안 사이를 오가면서 국채로 돈이 몰린 결과다. 금리가 내리면 빌리는 비용이 줄어 먼 미래 이익으로 평가받는 성장주에 유리하다. 다만 경기 둔화 걱정 때문에 내리는 것이면 좋은 신호가 아니다.",
+        "whyMatters": "금리에 민감한 소프트웨어·바이오테크와 주택건설 업종에는 숨통이 트이는 쪽이다. 반대로 예금·대출 이자 차이로 버는 은행 업종에는 불리하다.",
+        "impact": "neutral",
+        "sources": [
+          {
+            "title": "The 10-year Treasury yield is falling fast in December as investors flip between relief and fear",
+            "publisher": "MarketWatch",
+            "url": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-falling-fast-in-december-as-investors-flip-between-relief-and-fear-c25de9fb?mod=mw_rss_topstories",
+            "date": "2026-12-11",
+            "quote": "The 10-year Treasury yield is falling fast in December as investors flip between relief and fear",
+            "verified": "unverified",
+            "httpStatus": 401
+          }
+        ]
+      },
+      {
+        "headline": "FDA, 릴리 먹는 비만약을 당뇨에도 승인",
+        "easy": "미국 식품의약국이 일라이 릴리의 먹는 GLP-1 약 Foundayo 를 2형 당뇨에 쓸 수 있게 승인했다. 그동안 비만 치료로만 허가돼 있었는데 쓸 수 있는 환자가 크게 늘어난 것이다. 기사에 인용된 전문가는 2형 당뇨가 비만과 맞먹는 큰 시장이 될 수 있다고 봤다. 주사 대신 알약이라 거부감이 적다는 점이 판매에 유리하다.",
+        "whyMatters": "건강관리·제약 업종에 좋은 소식이고, 특히 비만·당뇨 신약을 가진 회사들의 기대치를 끌어올린다. 반대로 주사제나 혈당 측정 기기에 매출이 쏠린 의료기기 업종에는 불리한 방향이다.",
+        "impact": "up",
+        "sources": [
+          {
+            "title": "FDA approves Eli Lilly's Foundayo pill for Type 2 diabetes, expanding use beyond obesity",
+            "publisher": "CNBC Top News",
+            "url": "https://www.cnbc.com/2026/12/11/fda-approves-foundayo-for-type-2-diabetes.html",
+            "date": "2026-12-11",
+            "quote": "The Food and Drug Administration on Friday approved Eli Lilly's GLP-1 pill, Foundayo, for Type 2 diabetes",
+            "verified": "ok",
+            "httpStatus": 200
+          }
+        ]
+      },
+      {
+        "headline": "Principal 전산 사고로 401(k) 접속 막혔다",
+        "easy": "미국 최대 퇴직연금 운용사 중 하나인 Principal Financial 이 12월 2일 밤 전산망에서 수상한 활동을 발견했다고 밝혔다. 그 뒤 며칠째 장애가 이어져 수백만 명이 자기 퇴직연금 계좌에 들어가지 못하고 있다. American Express 와 McCormick 같은 큰 회사들이 직원들에게 장애를 알리는 공지를 냈다. 사고 범위가 드러나면서 Principal 주가도 떨어졌다.",
+        "whyMatters": "금융·보험 업종 중 연금·자산관리로 수수료를 받는 회사들에 직접 타격이고, 고객 이탈과 배상 부담이 걸린다. 반대로 보안 점검 수요가 늘어나는 보안 소프트웨어 업종에는 좋은 방향이다.",
+        "impact": "down",
+        "sources": [
+          {
+            "title": "Principal outage: American Express, McCormick warn of ongoing disruptions from 401(k) provider",
+            "publisher": "CNBC Top News",
+            "url": "https://www.cnbc.com/2026/12/11/principal-401k-outage-company-notices.html",
+            "date": "2026-12-11",
+            "quote": "Major companies including American Express and McCormick issued warnings to their employees this week about disruptions from a multiday outage at Principal Financial Group, one of the country's largest 401(k) providers.",
+            "verified": "ok",
+            "httpStatus": 200
+          },
+          {
+            "title": "Principal Financial's stock tumbles as Wall Street wakes up to cyber incident locking thousands of employees from their 401(k) plans",
+            "publisher": "MarketWatch",
+            "url": "https://www.marketwatch.com/story/principal-financial-stock-tumbles-as-wall-street-wakes-up-to-cyber-incident-that-is-locking-thousands-of-employees-from-their-401-k-plans-3fbba9ad?mod=mw_rss_topstories",
+            "date": "2026-12-11",
+            "quote": "Principal Financial's stock tumbles as Wall Street wakes up to cyber incident locking thousands of employees from their 401(k) plans",
+            "verified": "unverified",
+            "httpStatus": 401
+          }
+        ]
+      },
+      {
+        "headline": "이란 봉쇄 장기화, 유가는 아직 잠잠",
+        "easy": "미국이 7월에 다시 시작한 해상 봉쇄 때문에 이란은 그 뒤로 원유를 수출하지 못하고 있다. 석유 수입이 끊기면 이란이 호르무즈 해협에서 무리한 대응을 할 수 있다는 걱정이 나온다. 다만 미군 호송으로 해협 통행은 회복돼서 국제에너지기구는 오히려 공급이 남을 것으로 본다. 그래서 지금 유가에 걱정이 반영돼 있지는 않다.",
+        "whyMatters": "공급 과잉 전망은 정유·에너지 업종의 이익 기대를 낮추는 쪽이고, 연료비가 큰 항공·운송 업종에는 유리하다. 다만 해협에서 사고가 나면 방향이 하루 만에 뒤집힌다.",
+        "impact": "neutral",
+        "sources": [
+          {
+            "title": "U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue",
+            "publisher": "CNBC Top News",
+            "url": "https://www.cnbc.com/2026/12/11/iran-oil-trump-blockade-strait-hormuz.html",
+            "date": "2026-12-11",
+            "quote": "The regime has been unable to export oil since the U.S. reimposed its blockade in July, said Homayoun Falakshahi, head of crude oil analysis at Kpler.",
+            "verified": "ok",
+            "httpStatus": 200
+          }
+        ]
+      }
+    ],
+    "marketNarrative": "지금은 새로 사기보다 지켜볼 때다. 10일선이 20일선을 막 넘어 방향은 돌아섰지만 겨우 하루치 신호이고, QQQ 종가 640.57 은 그 두 선보다 아래에 있어 아직 반등을 확인하지 못한 상태다. 오늘 뉴스는 시장을 끌어온 엔비디아가 올해 최저 수준까지 밀렸다는 쪽이라, 기술 업종이 지수를 다시 들어 올리기 어렵다는 뜻이다. 빚내서 산 주식 규모가 1년 전보다 12.1% 늘어난 정도는 정상 범위지만, 주도주가 흔들릴 때는 하루 변동폭이 커지니 한 종목에 몰아넣지 않는 게 좋다. 이번 주는 자정 예산 마감 처리와 엔비디아의 반등 여부, 그리고 10일선이 20일선 위에 1주 동안 남아 있는지를 보면 된다.",
+    "keyRisks": [
+      "엔비디아 조정 심화: 지수 비중이 가장 큰 종목이 올해 최저 수준이라 반도체·AI 관련주가 함께 끌려 내려갈 수 있다.",
+      "정부 예산 마감: 상원에서 전원 동의가 안 되면 정부 업무가 멈추고 고용·물가 지표 발표도 늦어진다.",
+      "신호가 하루치뿐: 10일선이 20일선을 막 넘은 첫날은 되돌림이 자주 나온다. 보통 1주쯤 뒤가 더 좋았다.",
+      "업종 편중: 선정 종목의 3분의 1이 기술 업종이라 반도체·소프트웨어가 밀리면 후보 전체가 같이 밀린다."
+    ],
+    "easySummary": [
+      "엔비디아가 10월 고점 대비 47% 내려 올해 최저 수준이고, CEO 복귀 과정을 둘러싼 의혹이 아직 남아 있다.",
+      "자정 예산 마감이 상원 의원 한 명의 요구에 막혀 있어 정부 업무 중단 가능성이 열려 있다.",
+      "QQQ 는 10일선이 20일선을 막 넘었지만 지수가 아직 두 선 아래라, 새로 사기보다 확인할 때다."
+    ],
+    "candidateCount": 19,
+    "verified": {
+      "checked": 179,
+      "ok": 303,
+      "unverified": 3,
+      "dead": 0,
+      "stripped": 14,
+      "removed": [
+        {
+          "reason": "인용문 없음",
+          "url": "https://www.sec.gov/Archives/edgar/data/820318/000119312526489658/d196243d8k.htm"
+        }
+      ],
+      "numberCut": 41,
+      "numberCuts": [
+        {
+          "sentence": "주가수익비율이 약 472배로 매우 높고, 현재가는 52주 고점(약 300달러)의 절반 수준이다.",
+          "missing": [
+            "300"
+          ]
+        },
+        {
+          "sentence": "2026년 9월 분기 매출은 10억 5,700만 달러 수준으로 1년 전보다 24.6% 늘었다.",
+          "missing": [
+            "10억 5,700만 달러"
+          ]
+        },
+        {
+          "sentence": "3분기 매출이 117억 유로로 1년 전보다 55% 늘었고, 주당순이익은 2.4배 가까이 뛰었다.",
+          "missing": [
+            "2.4"
+          ]
+        },
+        {
+          "sentence": "EUV 장비 매출이 약 2배로 늘어난 영향이 컸다.",
+          "missing": [
+            "2"
+          ]
+        },
+        {
+          "sentence": "3분기 이익률이 시장 예상을 웃돌았고 4분기 매출총이익률 전망은 57%다.",
+          "missing": [
+            "57"
+          ]
+        },
+        {
+          "sentence": "3분기 잉여현금흐름이 처음 적자(-21.2억 달러)로 돌아섰다.",
+          "missing": [
+            "21.2억 달러"
+          ]
+        },
+        {
+          "sentence": "이후 반등했지만 고점(180.88달러)은 아직 넘지 못했다.",
+          "missing": [
+            "180.88"
+          ]
+        },
+        {
+          "sentence": "매출 증가율은 1분기 26.1%, 2분기 47.6%, 3분기 63.1%로 올라갔다.",
+          "missing": [
+            "63.1"
+          ]
+        },
+        {
+          "sentence": "주가는 6월 30일 고점(약 487달러)보다 50% 넘게 낮은 226달러 부근이다.",
+          "missing": [
+            "487",
+            "50",
+            "226"
+          ]
+        },
+        {
+          "sentence": "직전 분기 증가율 62%에서 성장 속도가 더 빨라졌다.",
+          "missing": [
+            "62"
+          ]
+        },
+        {
+          "sentence": "앤트로픽용 XPU 구매에 630억 달러, 오픈AI용에 500억 달러 조달이 추진되고 있어, 고객 자금 조달이 막히면 성장 계획이 흔들릴 수 있다.",
+          "missing": [
+            "500억 달러"
+          ]
+        },
+        {
+          "sentence": "다음 분기(2027년 1분기) 매출 가이던스는 387억 달러로 1년 전보다 약 2배다.",
+          "missing": [
+            "2"
+          ]
+        },
+        {
+          "sentence": "전일 종가 149.26달러 대비 하루 약 8.5% 상승이다.",
+          "missing": [
+            "8.5"
+          ]
+        },
+        {
+          "sentence": "주가는 2월 고점(300.5달러)에 비해 약 46% 낮은 수준이고, 예상 이익 대비 주가 배수(PER)는 38배다.",
+          "missing": [
+            "46"
+          ]
+        },
+        {
+          "sentence": "미국 건강보험(메디케어) 지역 심사기관 7곳 중 5곳이 글라우코스의 녹내장 이식형 치료제 iDose TR 보험 적용을 최종 확정했다.",
+          "missing": [
+            "7",
+            "5"
+          ]
+        },
+        {
+          "sentence": "11월 23일 먹는 아토피 피부염 신약 KT-621이 2b상(BROADEN2)에서 목표를 달성했다고 발표했다.",
+          "missing": [
+            "621"
+          ]
+        },
+        {
+          "sentence": "12월 11일 공모 규모를 3억5천만 달러로 늘려 주당 90달러에 확정했다.",
+          "missing": [
+            "3억5"
+          ]
+        },
+        {
+          "sentence": "12월 10일 Kiniksa가 AC Immune의 NLRP3 억제제(염증 반응을 일으키는 단백질을 막는 신약 후보) 후보군을 사들이는 라이선스 계약을 발표했다.",
+          "missing": [
+            "3 억"
+          ]
+        },
+        {
+          "sentence": "키움증권은 이 3상 결과를 안과 치료 기준을 바꾼 사건으로 보고, 3개 적응증 허가 신청이 4분기에 들어간다고 정리했다.",
+          "missing": [
+            "3"
+          ]
+        },
+        {
+          "sentence": "회사는 11월 3분기 발표에서 습성 황반변성·당뇨망막병증·망막정맥폐쇄 3개 적응증을 묶은 허가신청(BLA)을 4분기 안에 내겠다고 밝혔다.",
+          "missing": [
+            "3"
+          ]
+        },
+        {
+          "sentence": "다음 후보 물질 KSI-101의 3상 첫 결과가 12월 중에 나온다고 회사가 재확인했다.",
+          "missing": [
+            "101"
+          ]
+        },
+        {
+          "sentence": "같은 3상에서 또 다른 후보 KSI-501도 기준을 충족했지만, 염증 물질까지 함께 막아 얻는 추가 효과는 이번 시험에서 드러나지 않았다.",
+          "missing": [
+            "501"
+          ]
+        },
+        {
+          "sentence": "회사는 9월 말 현금 8,870만 달러로 2027년까지 운영을 이어갈 수 있다고 밝혔다.",
+          "missing": [
+            "8,870만 달러"
+          ]
+        },
+        {
+          "sentence": "KSI-101 3상 첫 결과가 12월 중 나온다.",
+          "missing": [
+            "101"
+          ]
+        },
+        {
+          "sentence": "분기 매출 중 941.3백만 달러가 이 부문이고 통신사업자용은 84.9백만 달러에 그쳤다.",
+          "missing": [
+            "84.9"
+          ]
+        },
+        {
+          "sentence": "총이익률이 직전 분기 45.8%에서 47.3%로 1.5%포인트 올랐다.",
+          "missing": [
+            "47.3"
+          ]
+        },
+        {
+          "sentence": "총이익률이 직전 분기 45.8%에서 47.3%로 올랐다.",
+          "missing": [
+            "47.3"
+          ]
+        },
+        {
+          "sentence": "11월 5~7일 JP Morgan이 목표가를 345달러에서 280달러로 낮추는 등 5곳이 목표가를 내렸다.",
+          "missing": [
+            "5"
+          ]
+        },
+        {
+          "sentence": "직전 두 분기 증가율은 35.8%, 22.5%.",
+          "missing": [
+            "35.8",
+            "22.5"
+          ]
+        },
+        {
+          "sentence": "직전 3개 분기도 22.7~32.5% 증가.",
+          "missing": [
+            "3",
+            "22.7",
+            "32.5"
+          ]
+        },
+        {
+          "sentence": "11월 실적 발표 이후 증권사 다수가 목표주가를 내렸다(최근 10건 중 목표가 하향 다수).",
+          "missing": [
+            "10"
+          ]
+        },
+        {
+          "sentence": "2026-12-05 SiTime이 정관 변경과 주식 분할 관련 공시를 냈다",
+          "missing": [
+            "12",
+            "05"
+          ]
+        },
+        {
+          "sentence": "6월 분기는 1.57억 달러(+126.5%)",
+          "missing": [
+            "1.57억 달러",
+            "126.5"
+          ]
+        },
+        {
+          "sentence": "주가가 고점(300.6달러) 대비 50.9% 내려와 있고 목표가 하향이 이어지고 있다",
+          "missing": [
+            "300.6",
+            "50.9"
+          ]
+        },
+        {
+          "sentence": "Zacks는 Flex의 고부가 6개 시장이 다음 성장 국면을 이끄는지 점검하는 기사를 냈다.",
+          "missing": [
+            "6"
+          ]
+        },
+        {
+          "sentence": "최근 4분기 증가율은 7.7%→16.9%→20.6%→24.8%로 가속했다.",
+          "missing": [
+            "7.7",
+            "16.9",
+            "20.6"
+          ]
+        },
+        {
+          "sentence": "2026-09-26 분기 매출 10.06억 달러, 1년 전보다 24.6% 증가 (6월 분기 +11.5%, 3월 분기 +5%)",
+          "missing": [
+            "11.5",
+            "5"
+          ]
+        },
+        {
+          "sentence": "GE는 1H26 기준 매출의 14%를 차지하는 최대 고객이다.",
+          "missing": [
+            "1",
+            "14"
+          ]
+        },
+        {
+          "sentence": "EUV 매출이 +95.2%로 성장을 이끌었다.",
+          "missing": [
+            "95.2"
+          ]
+        },
+        {
+          "sentence": "3분기 매출 117억 유로, 전년 대비 +55.2%.",
+          "missing": [
+            "117억",
+            "55.2"
+          ]
+        },
+        {
+          "sentence": "회사는 4분기 매출 성장률을 30%대 초반으로 제시했고, 시장 예상은 32.1%였다.",
+          "missing": [
+            "30"
+          ]
+        }
+      ],
+      "noQuote": 1
+    },
+    "reusedFrom": null,
+    "researchedOn": "2026-12-12"
   }
 };

@@ -1,0 +1,173 @@
+{
+ "ticker": "SE",
+ "sector": "Consumer Cyclical",
+ "industry": "Internet Retail",
+ "nameKo": "SEA(ADR)",
+ "site": {
+  "targetStatus": false,
+  "saleCy": 39.13,
+  "saleNy": 22.45,
+  "epsCy": 17.11,
+  "epsNy": 27.21,
+  "est": {
+   "cyCur": 3.71527,
+   "cy30": 3.89903,
+   "nyCur": 4.72605,
+   "ny30": 5.06899
+  },
+  "newHigh52": false,
+  "bbCenterBrk5d": true,
+  "fs": {
+   "sale": [
+    48.07,
+    46.61,
+    38.41
+   ],
+   "ni": [
+    10.6,
+    6.17,
+    64.39
+   ],
+   "opm": [
+    8.35,
+    8.35,
+    8.25
+   ],
+   "updated": "2026-09-08 07:43:58"
+  },
+  "qualifiedBy": [],
+  "top2Since": {
+   "m1": null,
+   "m3": null,
+   "m6": null
+  },
+  "top2Streak": {
+   "m1": 0,
+   "m3": 0,
+   "m6": 0
+  }
+ },
+ "detail": {
+  "fetchedAt": "2026-12-12",
+  "nameKo": "SEA(ADR)",
+  "nameEn": "SEA LIMITED ADS EACH REP ONE CLASS A ORD SHS",
+  "financials": {
+   "profitLabel": "영업이익",
+   "marginLabel": "영업이익률",
+   "unit": "USD",
+   "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001703399&type=10-Q",
+   "quarters": [
+    {
+     "periodEnd": "2020-12-31",
+     "derived": true,
+     "revenue": 1566550000,
+     "profit": -357325000,
+     "netIncome": -523592000,
+     "margin": -22.8,
+     "yoy": {
+      "revenue": 101.6,
+      "profit": -55.3,
+      "netIncome": -84.5,
+      "priorEnd": "2019-12-31"
+     }
+    },
+    {
+     "periodEnd": "2019-12-31",
+     "derived": true,
+     "revenue": 777224000,
+     "profit": -230045000,
+     "netIncome": -283789000,
+     "margin": -29.6,
+     "yoy": {
+      "revenue": null,
+      "profit": null,
+      "netIncome": null,
+      "priorEnd": null
+     }
+    }
+   ]
+  },
+  "news": {
+   "items": [
+    {
+     "title": "Sea Limited (SE) Is Considered a Good Investment by Brokers: Is That True?",
+     "url": "https://www.nasdaq.com/articles/sea-limited-se-considered-good-investment-brokers-true",
+     "date": "2026-12-02",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Investors Heavily Search Sea Limited Sponsored ADR (SE): Here is What You Need to Know",
+     "url": "https://www.nasdaq.com/articles/investors-heavily-search-sea-limited-sponsored-adr-se-here-what-you-need-know",
+     "date": "2026-12-02",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Sea Limited - Depositary Receipt Price Target Decreased by 11.03% to $137.51",
+     "url": "https://www.nasdaq.com/articles/sea-limited-depositary-receipt-price-target-decreased-1103-13751",
+     "date": "2026-11-24",
+     "publisher": "Fintel"
+    },
+    {
+     "title": "Should investors Buy Sea Limited Stock Instead of Mercado Libre Stock?",
+     "url": "https://www.nasdaq.com/articles/should-investors-buy-sea-limited-stock-instead-mercado-libre-stock",
+     "date": "2026-11-21",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "Here is What to Know Beyond Why Sea Limited Sponsored ADR (SE) is a Trending Stock",
+     "url": "https://www.nasdaq.com/articles/here-what-know-beyond-why-sea-limited-sponsored-adr-se-trending-stock",
+     "date": "2026-11-18",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Is It Worth Investing in Sea Limited (SE) Based on Wall Street's Bullish Views?",
+     "url": "https://www.nasdaq.com/articles/it-worth-investing-sea-limited-se-based-wall-streets-bullish-views-0",
+     "date": "2026-11-16",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Why Is Sea Limited Stock Falling, and is it a Buying Opportunity?",
+     "url": "https://www.nasdaq.com/articles/why-sea-limited-stock-falling-and-it-buying-opportunity",
+     "date": "2026-11-12",
+     "publisher": "The Motley Fool"
+    }
+   ]
+  },
+  "filings": [],
+  "krReports": {
+   "total": 0,
+   "reports": []
+  }
+ },
+ "cnbc": [
+  {
+   "title": "Lightning Round: Vicor is still a winner, says Jim Cramer",
+   "url": "https://www.cnbc.com/video/2026/10/28/lightning-round-vicor-is-still-a-winner-says-jim-cramer.html",
+   "date": "2026-10-28",
+   "publisher": "CNBC",
+   "kind": "video"
+  }
+ ],
+ "kis": {
+  "ticker": "SE",
+  "fetchedAt": "2026-12-12",
+  "source": "한국투자증권 Open API",
+  "per": 26.27,
+  "pbr": 3.32,
+  "eps": 2.79,
+  "bps": 22.12,
+  "shares": 555856729,
+  "marketCapM": 40783,
+  "high52": 148.26,
+  "high52Date": "2026-01-06",
+  "low52": 62.39,
+  "low52Date": "2026-11-20",
+  "last": 73.37,
+  "prevClose": 69.48,
+  "nameKo": "SEA(ADR)",
+  "nameEn": "SEA LIMITED ADS EACH REP ONE CLASS A ORD SHS",
+  "listedOn": null,
+  "exchange": "뉴욕거래소",
+  "listedShares": 555856729
+ }
+}

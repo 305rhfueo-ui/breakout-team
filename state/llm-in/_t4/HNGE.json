@@ -1,0 +1,195 @@
+{
+ "ticker": "HNGE",
+ "news": [
+  {
+   "title": "Why Is Hinge Health Inc. (HNGE) Down 7.2% Since Last Earnings Report?",
+   "url": "https://www.nasdaq.com/articles/why-hinge-health-inc-hnge-down-72-last-earnings-report",
+   "date": "2026-12-02",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Bull of the Day: Hinge Health, Inc. (HNGE)",
+   "url": "https://www.nasdaq.com/articles/bull-day-hinge-health-inc-hnge",
+   "date": "2026-11-10",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Earnings Estimates Rising for Hinge Health Inc. (HNGE): Will It Gain?",
+   "url": "https://www.nasdaq.com/articles/earnings-estimates-rising-hinge-health-inc-hnge-will-it-gain",
+   "date": "2026-11-09",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Hinge Health's Strong Q3 Performance Prompts 2026 Revenue Outlook Hike",
+   "url": "https://finance.yahoo.com/healthcare/articles/hinge-healths-strong-q3-performance-162800046.html",
+   "date": "2026-12-11",
+   "publisher": "Zacks",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Hinge: 3 Key Takeaways for Long-Term Investors",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/hinge-3-key-takeaways-long-181501657.html",
+   "date": "2026-12-10",
+   "publisher": "Motley Fool",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Investing Outside of AI: 2 Top-Ranked Healthcare Stocks to Buy Now for 2027",
+   "url": "https://finance.yahoo.com/healthcare/articles/investing-outside-ai-2-top-130000220.html",
+   "date": "2026-12-10",
+   "publisher": "Zacks",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Top 3 AI Healthcare Stocks To Watch In December 2026",
+   "url": "https://finance.yahoo.com/healthcare/articles/top-3-ai-healthcare-stocks-110924525.html",
+   "date": "2026-12-06",
+   "publisher": "Simply Wall St.",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Hinge Health, IBD Stock Of The Day, Pulling Back. Why Now's The Time To Pay Attention.",
+   "url": "https://finance.yahoo.com/m/0dcb1fb5-b810-3e12-bdee-02d8d292fba4/hinge-health%2C-ibd-stock-of.html",
+   "date": "2026-11-30",
+   "publisher": "Investor's Business Daily",
+   "via": "Yahoo"
+  }
+ ],
+ "filings": [
+  {
+   "form": "8-K",
+   "filingDate": "2026-11-02",
+   "reportDate": "2026-10-29",
+   "items": [
+    "2.02",
+    "5.02",
+    "7.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "임원 변동",
+    "Reg FD 공시",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1673743/000162828026068872/hnge-20261029.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-08-21",
+   "reportDate": "2026-08-18",
+   "items": [
+    "1.01",
+    "2.03"
+   ],
+   "itemsKo": [
+    "중요 계약 체결",
+    "2.03"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1673743/000162828026058439/hnge-20260818.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-08-04",
+   "reportDate": "2026-07-29",
+   "items": [
+    "2.02",
+    "7.01",
+    "8.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "Reg FD 공시",
+    "기타 중요사건",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1673743/000162828026052558/hnge-20260729.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-06-09",
+   "reportDate": "2026-06-09",
+   "items": [
+    "7.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "Reg FD 공시",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1673743/000162828026041886/hnge-20260609.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-06-04",
+   "reportDate": "2026-06-03",
+   "items": [
+    "5.07"
+   ],
+   "itemsKo": [
+    "주주총회 표결"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1673743/000162828026040802/hnge-20260603.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-05-05",
+   "reportDate": "2026-05-05",
+   "items": [
+    "2.02",
+    "7.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "Reg FD 공시",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1673743/000162828026030499/hnge-20260505.htm",
+   "description": "8-K"
+  }
+ ],
+ "financials": null,
+ "krReports": null,
+ "site": {
+  "targetStatus": true,
+  "saleCy": 49.58,
+  "saleNy": 27.12,
+  "epsCy": -1.54,
+  "epsNy": 26.82,
+  "cyTrend": 7.53,
+  "nyTrend": 7,
+  "newHigh52": false,
+  "bbCenterBrk5d": false,
+  "fs": {
+   "sale": [
+    53,
+    47.23,
+    null
+   ],
+   "ni": [
+    "흑자전환",
+    -71.96,
+    null
+   ],
+   "opm": [
+    19,
+    17.59,
+    15.96
+   ],
+   "updated": "2026-09-16 06:40:20"
+  }
+ }
+}

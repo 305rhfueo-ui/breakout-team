@@ -1,0 +1,743 @@
+{
+ "ticker": "MTSI",
+ "date": "2026-12-12",
+ "session": "2026-12-11",
+ "source": "list",
+ "plan": {
+  "ticker": "MTSI",
+  "name": "메이컴 테크놀로지 솔루션스 홀딩스",
+  "sector": "Technology",
+  "industry": "Semiconductors",
+  "price": 228.47999572753906,
+  "grade": "C",
+  "state": "pre",
+  "pivot": 276.81,
+  "stop": 259.81,
+  "distToPivotPct": -17.46,
+  "distToPivotAdr": -2.35,
+  "riskPerSharePct": 6.14,
+  "adrPct": 7.44,
+  "extensionAdr": -0.01,
+  "breakDate": null,
+  "metrics": {
+   "baseBars": 39,
+   "baseWeeks": 7.8,
+   "depthPct": 34.3,
+   "priorMovePct": 21.4,
+   "higherLows": 1,
+   "contraction": 0.79,
+   "closeRange10Adr": 1.8,
+   "surf10": -0.01,
+   "surf20": 0.38,
+   "slope20": -1.06,
+   "baseLow": 181.88,
+   "lastSwingLow": 209.86
+  },
+  "reasons": [
+   "✗ 선행 상승 +21%",
+   "베이스 7.8주",
+   "✗ 깊이 34.3%",
+   "저점 상승 1회",
+   "진폭 0.79배 · 10일 종가폭 1.8 ADR",
+   "10일선 0 ADR · 20일선 +0.4 ADR",
+   "✗ 20일선 기울기 -1.06%"
+  ],
+  "earnings": null
+ },
+ "site": {
+  "rs": {
+   "m1": {
+    "v": -0.0011435750182828414,
+    "pct": 36.47430117222723
+   },
+   "m3": {
+    "v": -0.0261508743255673,
+    "pct": 28.44905320108206
+   },
+   "m6": {
+    "v": -0.28458616067418196,
+    "pct": 7.709648331830478
+   }
+  },
+  "ret1m": -7.03,
+  "ret3m": -13.17,
+  "ret6m": -38.61,
+  "marketCap": "16.69B",
+  "volx": 1.1,
+  "volSurgeWk": 1.22,
+  "high52": 54.54,
+  "newHigh52": false,
+  "adr": 7.44,
+  "div50": -8.09,
+  "div200": -19.06,
+  "targetStatus": true,
+  "saleCy": 46.09,
+  "saleNy": 17.08,
+  "epsCy": 75,
+  "epsNy": 17.59,
+  "cyTrend": 15.28,
+  "nyTrend": 14.81,
+  "est": {
+   "cyCur": 9.79988,
+   "cy30": 8.50082,
+   "nyCur": 11.52397,
+   "ny30": 10.03741
+  },
+  "fs": {
+   "sale": [
+    35.77,
+    22.5,
+    24.52
+   ],
+   "ni": [
+    175.66,
+    46.31,
+    "흑자전환"
+   ],
+   "opm": [
+    22.53,
+    17.59,
+    15.94
+   ],
+   "updated": "2026-09-09 06:41:22"
+  },
+  "qualifiedBy": [],
+  "top2Since": {
+   "m1": null,
+   "m3": null,
+   "m6": null
+  },
+  "top2Streak": {
+   "m1": 0,
+   "m3": 0,
+   "m6": 0
+  }
+ },
+ "eye": null,
+ "detail": {
+  "fetchedAt": "2026-12-12",
+  "nameKo": "메이컴 테크놀로지 솔루션스 홀딩스",
+  "nameEn": "MACOM TECHNOLOGY SOLUTIONS HOLDINGS",
+  "financials": {
+   "profitLabel": "영업이익",
+   "marginLabel": "영업이익률",
+   "unit": "USD",
+   "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001493594&type=10-Q",
+   "quarters": [
+    {
+     "periodEnd": "2026-10-02",
+     "derived": true,
+     "revenue": 424819000,
+     "profit": 134224000,
+     "netIncome": 139445000,
+     "margin": 31.6,
+     "yoy": {
+      "revenue": 62.7,
+      "profit": 239,
+      "netIncome": 209.1,
+      "priorEnd": "2025-10-03"
+     }
+    },
+    {
+     "periodEnd": "2026-07-03",
+     "derived": false,
+     "revenue": 342237000,
+     "profit": 77115000,
+     "netIncome": 100708000,
+     "margin": 22.5,
+     "yoy": {
+      "revenue": 35.8,
+      "profit": 104.8,
+      "netIncome": 175.7,
+      "priorEnd": "2025-07-04"
+     }
+    },
+    {
+     "periodEnd": "2026-04-03",
+     "derived": false,
+     "revenue": 288955000,
+     "profit": 50831000,
+     "netIncome": 46331000,
+     "margin": 17.6,
+     "yoy": {
+      "revenue": 22.5,
+      "profit": 45.8,
+      "netIncome": 46.3,
+      "priorEnd": "2025-04-04"
+     }
+    },
+    {
+     "periodEnd": "2026-01-02",
+     "derived": false,
+     "revenue": 271612000,
+     "profit": 43297000,
+     "netIncome": 48767000,
+     "margin": 15.9,
+     "yoy": {
+      "revenue": 24.5,
+      "profit": 147,
+      "netIncome": 129.1,
+      "priorEnd": "2025-01-03"
+     }
+    }
+   ]
+  },
+  "news": {
+   "items": [
+    {
+     "title": "Wall Street Analysts Believe M/A-Com (MTSI) Could Rally 46.81%: Here's is How to Trade",
+     "url": "https://www.nasdaq.com/articles/wall-street-analysts-believe-m-com-mtsi-could-rally-4681-heres-how-trade",
+     "date": "2026-12-01",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Here's Why M/A-Com (MTSI) Is a Great 'Buy the Bottom' Stock Now",
+     "url": "https://www.nasdaq.com/articles/heres-why-m-com-mtsi-great-buy-bottom-stock-now",
+     "date": "2026-11-24",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "M/A-Com (MTSI) International Revenue Performance Explored",
+     "url": "https://www.nasdaq.com/articles/m-com-mtsi-international-revenue-performance-explored",
+     "date": "2026-11-13",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "MTSI Q4 Earnings Call Highlights Data Center Growth and Margin Gains",
+     "url": "https://www.nasdaq.com/articles/mtsi-q4-earnings-call-highlights-data-center-growth-and-margin-gains",
+     "date": "2026-11-06",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "What MACOM Technology Solutions (MTSI) Said on Its Q4 Earnings Call",
+     "url": "https://www.nasdaq.com/articles/what-macom-technology-solutions-mtsi-said-its-q4-earnings-call",
+     "date": "2026-11-06",
+     "publisher": "MarketBeat"
+    }
+   ]
+  },
+  "filings": [
+   {
+    "form": "8-K",
+    "filingDate": "2026-11-05",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1493594/000149359426000041/mtsi-20261105.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-08-06",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1493594/000149359426000036/mtsi-20260806.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-05-07",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1493594/000149359426000024/mtsi-20260507.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-03-09",
+    "itemsKo": [
+     "주주총회 표결",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1493594/000149359426000021/mtsi-20260305.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-02-05",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1493594/000149359426000016/mtsi-20260205.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-01-12",
+    "itemsKo": [
+     "임원 변동",
+     "Reg FD 공시",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1493594/000149359426000002/mtsi-20260112.htm"
+   }
+  ],
+  "krReports": {
+   "total": 2,
+   "reports": [
+    {
+     "date": "2026-08-11",
+     "broker": "키움증권",
+     "analyst": "박기현",
+     "title": "[메이컴 테크놀로지 솔루션스 홀딩스 (NAS:MTSI)] 또다시 상향된 가이던스",
+     "summary": "- 가이던스 상단을 상회한 실적과 강한 4Q 가이던스가 만든 주가 상승- Data Center향 매출이 I&D향 매출을 처음 추월하며 최대 시장에 등극- 컨센서스 상향 폭이 주가 상승을 앞서며 12MF PER은 하락",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlxixxzzzmxlilgcgxegeg.pdf",
+     "pages": "7"
+    },
+    {
+     "date": "2026-07-16",
+     "broker": "키움증권",
+     "analyst": "박기현",
+     "title": "[메이컴 테크놀로지 솔루션스 홀딩스 (NAS:MTSI)] 세 개의 바람이 분다",
+     "summary": "- AI 데이터센터 광통신의 핵심 아날로그·포토닉스 부품 공급사- AI 데이터센터향 매출 가이던스 상향 및 방산(DPA)·LEO 위성 수혜의 동시 개화- 역대급 수주(Book-to-bill 1.5배)가 뒷받침하는 이익 컨센서스의 상향 모멘텀",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlkezxglkqxmllgcgxegeg.pdf",
+     "pages": "8"
+    }
+   ]
+  }
+ },
+ "detailNote": null,
+ "reportPdfs": [
+  {
+   "file": "MTSI-report1.pdf",
+   "broker": "키움증권",
+   "analyst": "박기현",
+   "date": "2026-08-11",
+   "title": "[메이컴 테크놀로지 솔루션스 홀딩스 (NAS:MTSI)] 또다시 상향된 가이던스",
+   "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlxixxzzzmxlilgcgxegeg.pdf",
+   "pages": "7"
+  },
+  {
+   "file": "MTSI-report2.pdf",
+   "broker": "키움증권",
+   "analyst": "박기현",
+   "date": "2026-07-16",
+   "title": "[메이컴 테크놀로지 솔루션스 홀딩스 (NAS:MTSI)] 세 개의 바람이 분다",
+   "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlkezxglkqxmllgcgxegeg.pdf",
+   "pages": "8"
+  }
+ ],
+ "cnbc": [
+  {
+   "title": "MACOM was briefly down 35% in October. Raymond James sees a buying opportunity",
+   "url": "https://www.cnbc.com/2026/10/27/macom-was-briefly-down-35percent-in-october-raymond-james-sees-a-buying-opportunity-.html",
+   "date": "2026-10-27",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Tuesday's biggest analyst calls: SpaceX, Apple, Broadcom, CoreWeave, Palantir, Intel & more",
+   "url": "https://www.cnbc.com/2026/10/27/biggest-calls-tuesday-on-wall-street-include-spacex-coreweave.html",
+   "date": "2026-10-27",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "This semiconductor stock is in the dumps. BMO says it can bounce back",
+   "url": "https://www.cnbc.com/2026/09/18/this-semiconductor-stock-is-in-the-dumps-bmo-says-it-can-bounce-back.html",
+   "date": "2026-09-18",
+   "publisher": "CNBC",
+   "kind": "article"
+  }
+ ],
+ "kis": {
+  "ticker": "MTSI",
+  "fetchedAt": "2026-12-12",
+  "source": "한국투자증권 Open API",
+  "per": 52.87,
+  "pbr": 10.23,
+  "eps": 4.3,
+  "bps": 22.21,
+  "shares": 76787600,
+  "marketCapM": 17453,
+  "high52": 418.9,
+  "high52Date": "2026-05-27",
+  "low52": 162.94,
+  "low52Date": "2025-12-17",
+  "last": 227.29,
+  "prevClose": 217.4,
+  "nameKo": "메이컴 테크놀로지 솔루션스 홀딩스",
+  "nameEn": "MACOM TECHNOLOGY SOLUTIONS HOLDINGS",
+  "listedOn": null,
+  "exchange": "나스닥",
+  "listedShares": 76787600
+ },
+ "estimates": {
+  "ticker": "MTSI",
+  "url": "https://finance.yahoo.com/quote/MTSI/analysis/",
+  "fetchedAt": "2026-12-12",
+  "source": "Yahoo Finance",
+  "periods": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "eps": 2.25,
+    "epsLow": 2.23,
+    "epsHigh": 2.27,
+    "epsYearAgo": 1.02,
+    "epsAnalysts": 16,
+    "epsGrowth": 120.7,
+    "epsCur": "USD",
+    "rev": 455269490,
+    "revAnalysts": 15,
+    "revYearAgo": 271612000,
+    "revGrowth": 67.6,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "eps": 2.36,
+    "epsLow": 2.3,
+    "epsHigh": 2.5,
+    "epsYearAgo": 1.09,
+    "epsAnalysts": 16,
+    "epsGrowth": 116.3,
+    "epsCur": "USD",
+    "rev": 472123730,
+    "revAnalysts": 15,
+    "revYearAgo": 288955000,
+    "revGrowth": 63.4,
+    "revCur": "USD"
+   },
+   {
+    "period": "0y",
+    "endDate": "2027-09-30",
+    "eps": 9.8,
+    "epsLow": 9.52,
+    "epsHigh": 10.81,
+    "epsYearAgo": 5.6,
+    "epsAnalysts": 16,
+    "epsGrowth": 75,
+    "epsCur": "USD",
+    "rev": 1939576580,
+    "revAnalysts": 15,
+    "revYearAgo": 1327623000,
+    "revGrowth": 46.1,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1y",
+    "endDate": "2028-09-30",
+    "eps": 11.52,
+    "epsLow": 10.79,
+    "epsHigh": 12.37,
+    "epsYearAgo": 9.8,
+    "epsAnalysts": 12,
+    "epsGrowth": 17.6,
+    "epsCur": "USD",
+    "rev": 2270812180,
+    "revAnalysts": 12,
+    "revYearAgo": 1939576580,
+    "revGrowth": 17.1,
+    "revCur": "USD"
+   }
+  ],
+  "changes": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "cur": "USD",
+    "now": 2.25,
+    "d7": 10.8,
+    "d30": 11.2,
+    "d90": 11.4,
+    "ago90": 2.02,
+    "up7": 12,
+    "up30": 12,
+    "down7": 0,
+    "down30": 0
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "cur": "USD",
+    "now": 2.36,
+    "d7": 12.9,
+    "d30": 13.3,
+    "d90": 13.6,
+    "ago90": 2.08,
+    "up7": 12,
+    "up30": 12,
+    "down7": 0,
+    "down30": 0
+   },
+   {
+    "period": "0y",
+    "endDate": "2027-09-30",
+    "cur": "USD",
+    "now": 9.8,
+    "d7": 0,
+    "d30": 15.3,
+    "d90": 15.6,
+    "ago90": 8.48,
+    "up7": 13,
+    "up30": 13,
+    "down7": 0,
+    "down30": 0
+   },
+   {
+    "period": "+1y",
+    "endDate": "2028-09-30",
+    "cur": "USD",
+    "now": 11.52,
+    "d7": -0.6,
+    "d30": 14.8,
+    "d90": 14.6,
+    "ago90": 10.05,
+    "up7": 6,
+    "up30": 4,
+    "down7": 0,
+    "down30": 0
+   }
+  ],
+  "surprises": [
+   {
+    "quarter": "2026-09-30",
+    "actual": 2.09,
+    "estimate": 2,
+    "surprisePct": 4.5,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-06-30",
+    "actual": 1.4,
+    "estimate": 1.35,
+    "surprisePct": 3.9,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-03-31",
+    "actual": 1.09,
+    "estimate": 1.07,
+    "surprisePct": 1.6,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2025-12-31",
+    "actual": 1.02,
+    "estimate": 1,
+    "surprisePct": 2.2,
+    "cur": "USD"
+   }
+  ],
+  "beats": 4,
+  "ratings": {
+   "upgrades": 2,
+   "downgrades": 0,
+   "initiations": 0,
+   "ptRaised": 0,
+   "ptLowered": 5,
+   "total": 7,
+   "recent": [
+    {
+     "date": "2026-11-07",
+     "firm": "JP Morgan",
+     "action": "main",
+     "from": "Neutral",
+     "to": "Neutral",
+     "ptAction": "Lowers",
+     "pt": 280,
+     "ptPrior": 345
+    },
+    {
+     "date": "2026-11-06",
+     "firm": "Truist Securities",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Lowers",
+     "pt": 310,
+     "ptPrior": 375
+    },
+    {
+     "date": "2026-11-06",
+     "firm": "Evercore ISI Group",
+     "action": "main",
+     "from": "Outperform",
+     "to": "Outperform",
+     "ptAction": "Lowers",
+     "pt": 227,
+     "ptPrior": 475
+    },
+    {
+     "date": "2026-11-06",
+     "firm": "Susquehanna",
+     "action": "main",
+     "from": "Neutral",
+     "to": "Neutral",
+     "ptAction": "Lowers",
+     "pt": 220,
+     "ptPrior": 300
+    },
+    {
+     "date": "2026-11-05",
+     "firm": "Needham",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Lowers",
+     "pt": 300,
+     "ptPrior": 410
+    },
+    {
+     "date": "2026-10-27",
+     "firm": "Raymond James",
+     "action": "up",
+     "from": "Market Perform",
+     "to": "Outperform",
+     "ptAction": "Announces",
+     "pt": 300,
+     "ptPrior": null
+    },
+    {
+     "date": "2026-09-18",
+     "firm": "BMO Capital",
+     "action": "up",
+     "from": "Market Perform",
+     "to": "Outperform",
+     "ptAction": "Maintains",
+     "pt": 335,
+     "ptPrior": 335
+    }
+   ]
+  },
+  "nextEarnings": {
+   "date": "2027-02-04",
+   "upcoming": true,
+   "estimated": true
+  }
+ },
+ "chart": {
+  "lastBar": "2026-12-11",
+  "numbers": {
+   "price": 228.48,
+   "ma20": 222.07,
+   "ma50": 248.58,
+   "ma150": 292.07,
+   "distMA50": -8.09,
+   "periodHigh": 418.9,
+   "pullbackFromHigh": -45.46,
+   "volRatio20": 1.07,
+   "dryUpRatio": 0.87
+  },
+  "last10": [
+   {
+    "d": "2026-11-30",
+    "o": 216.75,
+    "h": 227.05,
+    "l": 213.73,
+    "c": 223.85,
+    "v": 1195000,
+    "clsPos": 76,
+    "gapPct": 3.44
+   },
+   {
+    "d": "2026-12-01",
+    "o": 230.3,
+    "h": 239.83,
+    "l": 226.45,
+    "c": 238.13,
+    "v": 1234300,
+    "clsPos": 87,
+    "gapPct": 2.88
+   },
+   {
+    "d": "2026-12-02",
+    "o": 230,
+    "h": 238.45,
+    "l": 220.17,
+    "c": 234.42,
+    "v": 1402900,
+    "clsPos": 78,
+    "gapPct": -3.41
+   },
+   {
+    "d": "2026-12-03",
+    "o": 238.67,
+    "h": 252.04,
+    "l": 237.26,
+    "c": 247.85,
+    "v": 1666600,
+    "clsPos": 72,
+    "gapPct": 1.81
+   },
+   {
+    "d": "2026-12-04",
+    "o": 233.81,
+    "h": 235.63,
+    "l": 223.85,
+    "c": 226.35,
+    "v": 1591900,
+    "clsPos": 21,
+    "gapPct": -5.66
+   },
+   {
+    "d": "2026-12-07",
+    "o": 216.76,
+    "h": 222.31,
+    "l": 209.86,
+    "c": 219.99,
+    "v": 1552300,
+    "clsPos": 81,
+    "gapPct": -4.24
+   },
+   {
+    "d": "2026-12-08",
+    "o": 222.99,
+    "h": 225.32,
+    "l": 217.45,
+    "c": 220.12,
+    "v": 1218500,
+    "clsPos": 34,
+    "gapPct": 1.36
+   },
+   {
+    "d": "2026-12-09",
+    "o": 218.21,
+    "h": 229.62,
+    "l": 214.6,
+    "c": 229.32,
+    "v": 725400,
+    "clsPos": 98,
+    "gapPct": -0.87
+   },
+   {
+    "d": "2026-12-10",
+    "o": 227.12,
+    "h": 229.19,
+    "l": 214.42,
+    "c": 217.4,
+    "v": 1248300,
+    "clsPos": 20,
+    "gapPct": -0.96
+   },
+   {
+    "d": "2026-12-11",
+    "o": 218.69,
+    "h": 231.88,
+    "l": 215.09,
+    "c": 228.48,
+    "v": 1544174,
+    "clsPos": 80,
+    "gapPct": 0.59
+   }
+  ],
+  "png3m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/MTSI-3m.png",
+  "png6m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/MTSI-6m.png"
+ },
+ "market": {
+  "verdict": "yellow",
+  "ko": "🟡 10일선이 20일선을 막 넘음(1일째) — 보통 1주쯤 뒤가 더 좋았다. 지금은 지켜볼 때",
+  "finraKo": "🟢 빚내서 산 주식(마진부채)이 1년 전보다 +12.1% — 정상 범위",
+  "finraLevel": "normal"
+ },
+ "nDeep": null
+}

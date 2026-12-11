@@ -1,0 +1,185 @@
+{
+ "ticker": "MPC",
+ "news": [
+  {
+   "title": "Marathon Petroleum (MPC) Outpaces Stock Market Gains: What You Should Know",
+   "url": "https://www.nasdaq.com/articles/marathon-petroleum-mpc-outpaces-stock-market-gains-what-you-should-know",
+   "date": "2026-12-09",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Marathon Petroleum Corporation (MPC) Is a Trending Stock: Facts to Know Before Betting on It",
+   "url": "https://www.nasdaq.com/articles/marathon-petroleum-corporation-mpc-trending-stock-facts-know-betting-it-0",
+   "date": "2026-12-09",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Marathon Petroleum (MPC) Down 3.6% Since Last Earnings Report: Can It Rebound?",
+   "url": "https://www.nasdaq.com/articles/marathon-petroleum-mpc-down-36-last-earnings-report-can-it-rebound",
+   "date": "2026-12-03",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "A Looming $1.4 Billion Debt Maturity Tests Icahn’s Two-Stock Strategy",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/looming-1-4-billion-debt-130943125.html",
+   "date": "2026-12-11",
+   "publisher": "24/7 Wall St.",
+   "via": "Yahoo"
+  },
+  {
+   "title": "TD Cowen’s Top Refining Pick: Marathon Petroleum",
+   "url": "https://finance.yahoo.com/energy/articles/td-cowen-top-refining-pick-141510299.html",
+   "date": "2026-12-09",
+   "publisher": "Investing.com",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Marathon Petroleum Corporation (MPC) Is a Trending Stock: Facts to Know Before Betting on It",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/marathon-petroleum-corporation-mpc-trending-130003243.html",
+   "date": "2026-12-09",
+   "publisher": "Zacks",
+   "via": "Yahoo"
+  },
+  {
+   "title": "BMO Capital Markets Adjusts Price Target on Marathon Petroleum to $425 From $450",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/bmo-capital-markets-adjusts-price-115530903.html",
+   "date": "2026-12-07",
+   "publisher": "MT Newswires",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Is Marathon Petroleum Stock Outperforming the Nasdaq?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/marathon-petroleum-stock-outperforming-nasdaq-063619829.html",
+   "date": "2026-12-07",
+   "publisher": "Barchart",
+   "via": "Yahoo"
+  }
+ ],
+ "filings": [
+  {
+   "form": "8-K",
+   "filingDate": "2026-11-03",
+   "reportDate": "2026-11-03",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1510295/000151029526000069/mpc-20261103.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-10-29",
+   "reportDate": "2026-10-28",
+   "items": [
+    "5.02",
+    "8.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "임원 변동",
+    "기타 중요사건",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1510295/000151029526000063/mpc-20261028.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-08-04",
+   "reportDate": "2026-08-04",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1510295/000151029526000060/mpc-20260804.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-06-29",
+   "reportDate": "2026-06-26",
+   "items": [
+    "8.01"
+   ],
+   "itemsKo": [
+    "기타 중요사건"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1510295/000151029526000055/mpc-20260626.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-05-05",
+   "reportDate": "2026-05-05",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1510295/000151029526000039/mpc-20260505.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-05-01",
+   "reportDate": "2026-04-29",
+   "items": [
+    "5.07"
+   ],
+   "itemsKo": [
+    "주주총회 표결"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1510295/000151029526000033/mpc-20260429.htm",
+   "description": "8-K"
+  }
+ ],
+ "financials": null,
+ "krReports": null,
+ "site": {
+  "targetStatus": false,
+  "saleCy": 37.61,
+  "saleNy": -18.3,
+  "epsCy": 516.61,
+  "epsNy": -16.81,
+  "cyTrend": -4.17,
+  "nyTrend": -10.63,
+  "newHigh52": false,
+  "bbCenterBrk5d": false,
+  "fs": {
+   "sale": [
+    53.83,
+    8.51,
+    -1.7
+   ],
+   "ni": [
+    322.53,
+    "흑자전환",
+    313.75
+   ],
+   "opm": [
+    14.08,
+    4.11,
+    8.27
+   ],
+   "updated": "2026-09-08 10:31:37"
+  }
+ }
+}

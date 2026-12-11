@@ -1,0 +1,276 @@
+{
+ "ticker": "HAS",
+ "sector": "Consumer Cyclical",
+ "industry": "Leisure",
+ "nameKo": "해즈브로",
+ "site": {
+  "targetStatus": false,
+  "saleCy": 9.82,
+  "saleNy": 7.85,
+  "epsCy": 28.36,
+  "epsNy": -1.43,
+  "est": {
+   "cyCur": 7.1111,
+   "cy30": 7.1162,
+   "nyCur": 7.0095,
+   "ny30": 6.97676
+  },
+  "newHigh52": false,
+  "bbCenterBrk5d": true,
+  "fs": {
+   "sale": [
+    16.19,
+    12.75,
+    31.25
+   ],
+   "ni": [
+    "흑자전환",
+    101.22,
+    "흑자전환"
+   ],
+   "opm": [
+    22.16,
+    27.02,
+    20.58
+   ],
+   "updated": "2026-09-08 06:41:57"
+  },
+  "qualifiedBy": [],
+  "top2Since": {
+   "m1": null,
+   "m3": "2026-12-11",
+   "m6": null
+  },
+  "top2Streak": {
+   "m1": 0,
+   "m3": 1,
+   "m6": 0
+  }
+ },
+ "detail": {
+  "fetchedAt": "2026-12-12",
+  "nameKo": "해즈브로",
+  "nameEn": "HASBRO INC",
+  "financials": {
+   "profitLabel": "영업이익",
+   "marginLabel": "영업이익률",
+   "unit": "USD",
+   "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000046080&type=10-Q",
+   "quarters": [
+    {
+     "periodEnd": "2026-09-27",
+     "derived": false,
+     "revenue": 1595300000,
+     "profit": 517300000,
+     "netIncome": 394500000,
+     "margin": 32.4,
+     "yoy": {
+      "revenue": 15,
+      "profit": 51.7,
+      "netIncome": 69.2,
+      "priorEnd": "2025-09-28"
+     }
+    },
+    {
+     "periodEnd": "2026-06-28",
+     "derived": false,
+     "revenue": 1139600000,
+     "profit": 252500000,
+     "netIncome": 160900000,
+     "margin": 22.2,
+     "yoy": {
+      "revenue": 16.2,
+      "profit": 131.6,
+      "netIncome": 118.8,
+      "priorEnd": "2025-06-29"
+     }
+    },
+    {
+     "periodEnd": "2026-03-29",
+     "derived": false,
+     "revenue": 1000200000,
+     "profit": 270300000,
+     "netIncome": 198400000,
+     "margin": 27,
+     "yoy": {
+      "revenue": 12.7,
+      "profit": 58.3,
+      "netIncome": 101.2,
+      "priorEnd": "2025-03-30"
+     }
+    },
+    {
+     "periodEnd": "2025-12-28",
+     "derived": true,
+     "revenue": 1445900000,
+     "profit": 297500000,
+     "netIncome": 201600000,
+     "margin": 20.6,
+     "yoy": {
+      "revenue": 31.3,
+      "profit": 397.5,
+      "netIncome": 687.8,
+      "priorEnd": "2024-12-29"
+     }
+    }
+   ]
+  },
+  "news": {
+   "items": [
+    {
+     "title": "Hasbro Takes Over #427 Spot From APA",
+     "url": "https://www.nasdaq.com/articles/hasbro-takes-over-427-spot-apa",
+     "date": "2026-12-09",
+     "publisher": "BNK Invest"
+    },
+    {
+     "title": "Hasbro Up 30% in 3 Months: Do Rising Estimates Signal More Upside?",
+     "url": "https://www.nasdaq.com/articles/hasbro-30-3-months-do-rising-estimates-signal-more-upside",
+     "date": "2026-12-09",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Hasbro Bets on Entertainment-Driven Toys: Is Its Strategy Paying Off?",
+     "url": "https://www.nasdaq.com/articles/hasbro-bets-entertainment-driven-toys-its-strategy-paying",
+     "date": "2026-12-08",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Hasbro's Wizards Of The Coast To Acquire Hero Forge Assets",
+     "url": "https://www.nasdaq.com/articles/hasbros-wizards-coast-acquire-hero-forge-assets",
+     "date": "2026-12-03",
+     "publisher": "RTTNews"
+    },
+    {
+     "title": "Can Hasbro Sustain Magic's 2027 Growth Outlook Despite a Q4 Decline?",
+     "url": "https://www.nasdaq.com/articles/can-hasbro-sustain-magics-2027-growth-outlook-despite-q4-decline",
+     "date": "2026-12-02",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Brokers Suggest Investing in Hasbro (HAS): Read This Before Placing a Bet",
+     "url": "https://www.nasdaq.com/articles/brokers-suggest-investing-hasbro-has-read-placing-bet",
+     "date": "2026-12-02",
+     "publisher": "Zacks"
+    }
+   ]
+  },
+  "filings": [
+   {
+    "form": "8-K",
+    "filingDate": "2026-10-27",
+    "itemsKo": [
+     "기타 중요사건",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/46080/000004608026000062/has-20261027.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-10-20",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/46080/000004608026000058/has-20261020.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-07-27",
+    "itemsKo": [
+     "임원 변동",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/46080/000004608026000047/has-20260727.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-07-21",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/46080/000004608026000044/has-20260721.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-06-15",
+    "itemsKo": [
+     "주주총회 표결"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/46080/000004608026000034/has-20260611.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-05-20",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/46080/000004608026000029/has-20260520.htm"
+   }
+  ],
+  "krReports": {
+   "total": 0,
+   "reports": []
+  }
+ },
+ "cnbc": [
+  {
+   "title": "Stocks making the biggest moves midday: Hasbro, Northrop Grumman, Equifax, GM",
+   "url": "https://www.cnbc.com/2026/10/20/stocks-making-the-biggest-moves-midday-has-noc-efx-gm.html",
+   "date": "2026-10-20",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Buy these high-quality dividend stocks with plenty of free cash flow, BofA says",
+   "url": "https://www.cnbc.com/2026/09/21/buy-these-high-quality-dividend-stocks-with-plenty-of-free-cash-flow.html",
+   "date": "2026-09-21",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Trading cards are now the biggest category in toys and games, says Hasbro CEO Chris Cocks",
+   "url": "https://www.cnbc.com/video/2026/10/20/trading-cards-are-now-the-biggest-category-in-toys-and-games-says-hasbro-ceo-chris-cocks.html",
+   "date": "2026-10-20",
+   "publisher": "CNBC",
+   "kind": "video"
+  },
+  {
+   "title": "Tuesday, October 20, 2026: Cramer still likes this tech giant despite a recent downgrade",
+   "url": "https://www.cnbc.com/investingclub/video/2026/10/20/tuesday-october-20-2026-cramer-still-likes-this-tech-giant-despite-a-recent-downgrade.html",
+   "date": "2026-10-20",
+   "publisher": "CNBC",
+   "kind": "video"
+  }
+ ],
+ "kis": {
+  "ticker": "HAS",
+  "fetchedAt": "2026-12-12",
+  "source": "한국투자증권 Open API",
+  "per": 17.76,
+  "pbr": 18.23,
+  "eps": 6.69,
+  "bps": 6.52,
+  "shares": 139863000,
+  "marketCapM": 16623,
+  "high52": 123.8829,
+  "high52Date": "2026-11-11",
+  "low52": 74.1885,
+  "low52Date": "2026-07-08",
+  "last": 118.85,
+  "prevClose": 117.33,
+  "nameKo": "해즈브로",
+  "nameEn": "HASBRO INC",
+  "listedOn": null,
+  "exchange": "나스닥",
+  "listedShares": 139863000
+ }
+}

@@ -1,0 +1,335 @@
+{
+  "date": "2026-12-12",
+  "items": [
+    {
+      "ticker": "SHOP",
+      "price": 161.27999877929688,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "GKOS",
+      "price": 255.85000610351562,
+      "category": 5,
+      "confidence": "medium"
+    },
+    {
+      "ticker": "FROG",
+      "price": 103.68000030517578,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "WCN",
+      "price": 175.94000244140625,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "AER",
+      "price": 171.83999633789062,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "RCL",
+      "price": 330.94000244140625,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "KYMR",
+      "price": 153.0500030517578,
+      "category": 2,
+      "confidence": "medium"
+    },
+    {
+      "ticker": "MANE",
+      "price": 127.30000305175781,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "MPC",
+      "price": 347.7099914550781,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "NET",
+      "price": 309.42999267578125,
+      "category": 1,
+      "confidence": "medium"
+    },
+    {
+      "ticker": "TARS",
+      "price": 75.08000183105469,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "CHDN",
+      "price": 92.5,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "RHLD",
+      "price": 169.5800018310547,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "PSX",
+      "price": 236.4199981689453,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "PVLA",
+      "price": 163.35000610351562,
+      "category": 2,
+      "confidence": "medium"
+    },
+    {
+      "ticker": "ATEX",
+      "price": 103.18000030517578,
+      "category": 5,
+      "confidence": "low"
+    },
+    {
+      "ticker": "SXT",
+      "price": 130.2899932861328,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "AWR",
+      "price": 92.19999694824219,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "AZO",
+      "price": 3165.590087890625,
+      "category": 1,
+      "confidence": "medium"
+    },
+    {
+      "ticker": "HNGE",
+      "price": 115.05999755859375,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "CHEF",
+      "price": 109.22000122070312,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "DNTH",
+      "price": 100.70999908447266,
+      "category": 2,
+      "confidence": "high"
+    },
+    {
+      "ticker": "VRSK",
+      "price": 211.0500030517578,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "MGRT",
+      "price": 170.61000061035156,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "TPC",
+      "price": 97.58999633789062,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "HWKN",
+      "price": 150.52999877929688,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "KNSA",
+      "price": 103.05000305175781,
+      "category": 3,
+      "confidence": "medium"
+    },
+    {
+      "ticker": "KOD",
+      "price": 118.6500015258789,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "RHP",
+      "price": 140.6199951171875,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "UAL",
+      "price": 113.19000244140625,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "ORKA",
+      "price": 94.06999969482422,
+      "category": 2,
+      "confidence": "medium"
+    },
+    {
+      "ticker": "SAFT",
+      "price": 103.93000030517578,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "PFGC",
+      "price": 113.16999816894531,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "UTMD",
+      "price": 70.87000274658203,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "FSS",
+      "price": 118.86000061035156,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "DAL",
+      "price": 85.58000183105469,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "ECO",
+      "price": 79.44999694824219,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "CPA",
+      "price": 158.17999267578125,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "MHK",
+      "price": 141.52000427246094,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "ADC",
+      "price": 72.56999969482422,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "CPK",
+      "price": 135.52000427246094,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "MANH",
+      "price": 244.00999450683594,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "PSMT",
+      "price": 180.80999755859375,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "EG",
+      "price": 388.29998779296875,
+      "category": 6,
+      "confidence": "medium"
+    },
+    {
+      "ticker": "WTS",
+      "price": 352.75,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "CRVL",
+      "price": 89.41999816894531,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "SAM",
+      "price": 222.0800018310547,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "DORM",
+      "price": 133.75999450683594,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "MIDD",
+      "price": 130.44000244140625,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "RPM",
+      "price": 105.94000244140625,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "MSCI",
+      "price": 640.4600219726562,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "LCII",
+      "price": 101.87000274658203,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "MGRC",
+      "price": 123.37000274658203,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "GSAT",
+      "price": 86.16999816894531,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "FORTY",
+      "price": 129.5,
+      "category": 6,
+      "confidence": "low"
+    }
+  ]
+}

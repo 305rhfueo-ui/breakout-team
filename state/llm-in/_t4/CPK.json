@@ -1,0 +1,201 @@
+{
+ "ticker": "CPK",
+ "news": [
+  {
+   "title": "Chesapeake Util (CPK) Q3 2026 Earnings Call Transcript",
+   "url": "https://www.nasdaq.com/articles/chesapeake-util-cpk-q3-2026-earnings-call-transcript",
+   "date": "2026-11-06",
+   "publisher": "The Motley Fool"
+  },
+  {
+   "title": "CPK Crosses Below Key Moving Average Level",
+   "url": "https://www.nasdaq.com/articles/cpk-crosses-below-key-moving-average-level",
+   "date": "2026-09-24",
+   "publisher": "BNK Invest"
+  },
+  {
+   "title": "Chesapeake Utilities (CPK) Q2 2026 Earnings Call Transcript",
+   "url": "https://www.nasdaq.com/articles/chesapeake-utilities-cpk-q2-2026-earnings-call-transcript",
+   "date": "2026-08-13",
+   "publisher": "The Motley Fool"
+  },
+  {
+   "title": "Chesapeake Utilities (CPK) Could Be a Great Choice",
+   "url": "https://www.nasdaq.com/articles/chesapeake-utilities-cpk-could-be-great-choice-0",
+   "date": "2026-06-24",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Cash Dividend On The Way From Chesapeake Utilities (CPK)",
+   "url": "https://www.nasdaq.com/articles/cash-dividend-way-chesapeake-utilities-cpk",
+   "date": "2026-06-12",
+   "publisher": "BNK Invest"
+  },
+  {
+   "title": "MDU vs. CPK: Which Gas Distributor Stock Delivers Better Returns?",
+   "url": "https://www.nasdaq.com/articles/mdu-vs-cpk-which-gas-distributor-stock-delivers-better-returns",
+   "date": "2026-06-10",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Why Chesapeake Utilities (CPK) is a Great Dividend Stock Right Now",
+   "url": "https://www.nasdaq.com/articles/why-chesapeake-utilities-cpk-great-dividend-stock-right-now",
+   "date": "2026-05-22",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Wells Fargo Initiates Coverage of Chesapeake Utilities (CPK) with Equal-Weight Recommendation",
+   "url": "https://www.nasdaq.com/articles/wells-fargo-initiates-coverage-chesapeake-utilities-cpk-equal-weight-recommendation",
+   "date": "2026-05-12",
+   "publisher": "Fintel"
+  },
+  {
+   "title": "Is Chesapeake Utilities (CPK) Fully Priced for Dividend Investors?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/chesapeake-utilities-cpk-fully-priced-231617214.html",
+   "date": "2026-12-04",
+   "publisher": "Simply Wall St.",
+   "via": "Yahoo"
+  }
+ ],
+ "filings": [
+  {
+   "form": "8-K",
+   "filingDate": "2026-11-10",
+   "reportDate": "2026-11-10",
+   "items": [
+    "1.01",
+    "2.03",
+    "9.01"
+   ],
+   "itemsKo": [
+    "중요 계약 체결",
+    "2.03",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/19745/000119312526455639/d188312d8k.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-11-05",
+   "reportDate": "2026-11-05",
+   "items": [
+    "2.02",
+    "7.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "Reg FD 공시",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/19745/000162828026071140/cpk-20261105.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-10-01",
+   "reportDate": "2026-09-30",
+   "items": [
+    "1.01",
+    "8.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "중요 계약 체결",
+    "기타 중요사건",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/19745/000119312526409820/d141334d8k.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-09-29",
+   "reportDate": "2026-09-28",
+   "items": [
+    "5.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "임원 변동",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/19745/000162828026063759/cpk-20260928.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-09-01",
+   "reportDate": "2026-08-28",
+   "items": [
+    "1.01",
+    "2.03",
+    "8.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "중요 계약 체결",
+    "2.03",
+    "기타 중요사건",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/19745/000119312526377589/d641124d8k.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-08-06",
+   "reportDate": "2026-08-06",
+   "items": [
+    "2.02",
+    "7.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "Reg FD 공시",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/19745/000162828026054425/cpk-20260806.htm",
+   "description": "8-K"
+  }
+ ],
+ "financials": null,
+ "krReports": null,
+ "site": {
+  "targetStatus": false,
+  "saleCy": 11.07,
+  "saleNy": 5.03,
+  "epsCy": 6.99,
+  "epsNy": 13.91,
+  "cyTrend": -0.03,
+  "nyTrend": 0,
+  "newHigh52": false,
+  "bbCenterBrk5d": false,
+  "fs": {
+   "sale": [
+    4.72,
+    18.21,
+    20.42
+   ],
+   "ni": [
+    6.28,
+    16.5,
+    25.61
+   ],
+   "opm": [
+    26.2,
+    28.15,
+    28.51
+   ],
+   "updated": "2026-09-08 06:47:06"
+  }
+ }
+}

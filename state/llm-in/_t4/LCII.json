@@ -1,0 +1,188 @@
+{
+ "ticker": "LCII",
+ "news": [
+  {
+   "title": "LCI Industries (LCII) Q3 2026 Earnings Call Transcript",
+   "url": "https://www.nasdaq.com/articles/lci-industries-lcii-q3-2026-earnings-call-transcript",
+   "date": "2026-11-05",
+   "publisher": "The Motley Fool"
+  },
+  {
+   "title": "LCI (LCII) Q3 Earnings Surpass Estimates",
+   "url": "https://www.nasdaq.com/articles/lci-lcii-q3-earnings-surpass-estimates",
+   "date": "2026-11-05",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "LCI (LCII) Q3 Earnings: Taking a Look at Key Metrics Versus Estimates",
+   "url": "https://www.nasdaq.com/articles/lci-lcii-q3-earnings-taking-look-key-metrics-versus-estimates",
+   "date": "2026-11-05",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "LCI (LCII) Earnings Expected to Grow: What to Know Ahead of Q3 Release",
+   "url": "https://www.nasdaq.com/articles/lci-lcii-earnings-expected-grow-what-know-ahead-q3-release",
+   "date": "2026-10-22",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "THO Q1 Earnings Miss Estimates as Weak RV Demand Dampens Margins",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/tho-q1-earnings-miss-estimates-134400140.html",
+   "date": "2026-12-09",
+   "publisher": "Zacks",
+   "via": "Yahoo"
+  },
+  {
+   "title": "LCI: 3 Key Takeaways for Long-Term Investors",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/lci-3-key-takeaways-long-185159046.html",
+   "date": "2026-12-04",
+   "publisher": "Motley Fool",
+   "via": "Yahoo"
+  },
+  {
+   "title": "3 Top Dividend Stocks With At Least 4% Yield",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/3-top-dividend-stocks-least-131056658.html",
+   "date": "2026-12-04",
+   "publisher": "Simply Wall St.",
+   "via": "Yahoo"
+  },
+  {
+   "title": "LCI Industries (LCII) Stock Looks About Right As Merger Approval Lands",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/lci-industries-lcii-stock-looks-110812895.html",
+   "date": "2026-11-29",
+   "publisher": "Simply Wall St.",
+   "via": "Yahoo"
+  }
+ ],
+ "filings": [
+  {
+   "form": "8-K",
+   "filingDate": "2026-11-18",
+   "reportDate": "2026-11-18",
+   "items": [
+    "5.07",
+    "8.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "주주총회 표결",
+    "기타 중요사건",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/763744/000076374426000131/lcii-20261118.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-11-13",
+   "reportDate": "2026-11-13",
+   "items": [
+    "5.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "임원 변동",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/763744/000076374426000125/lcii-20261113.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-11-12",
+   "reportDate": "2026-11-12",
+   "items": [
+    "8.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "기타 중요사건",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/763744/000076374426000123/lcii-20261112.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-11-10",
+   "reportDate": "2026-11-10",
+   "items": [
+    "8.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "기타 중요사건",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/763744/000121390026117756/ea0311613-8k425_lciindus.htm",
+   "description": "CURRENT REPORT"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-11-05",
+   "reportDate": "2026-11-05",
+   "items": [
+    "7.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "Reg FD 공시",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/763744/000076374426000118/lcii-20261105.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-11-05",
+   "reportDate": "2026-11-05",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/763744/000076374426000110/lcii-20261105.htm",
+   "description": "8-K"
+  }
+ ],
+ "financials": null,
+ "krReports": null,
+ "site": {
+  "targetStatus": false,
+  "saleCy": -4.19,
+  "saleNy": 3.41,
+  "epsCy": 12.79,
+  "epsNy": 6.93,
+  "cyTrend": 0.08,
+  "nyTrend": 0.72,
+  "newHigh52": false,
+  "bbCenterBrk5d": false,
+  "fs": {
+   "sale": [
+    -12.52,
+    4.3,
+    16.13
+   ],
+   "ni": [
+    16.49,
+    27.33,
+    95.71
+   ],
+   "opm": [
+    9.91,
+    8.73,
+    3.79
+   ],
+   "updated": "2026-09-08 10:17:37"
+  }
+ }
+}

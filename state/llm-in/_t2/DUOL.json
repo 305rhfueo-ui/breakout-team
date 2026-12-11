@@ -1,0 +1,302 @@
+{
+ "ticker": "DUOL",
+ "sector": "Technology",
+ "industry": "Software - Application",
+ "nameKo": "듀오링고",
+ "site": {
+  "targetStatus": false,
+  "saleCy": 17.76,
+  "saleNy": 14.26,
+  "epsCy": -43.66,
+  "epsNy": 16.29,
+  "est": {
+   "cyCur": 6.62925,
+   "cy30": 6.56675,
+   "nyCur": 7.70925,
+   "ny30": 7.53362
+  },
+  "newHigh52": false,
+  "bbCenterBrk5d": false,
+  "fs": {
+   "sale": [
+    18.31,
+    26.53,
+    34.99
+   ],
+   "ni": [
+    -25.96,
+    23.69,
+    201.68
+   ],
+   "opm": [
+    11.37,
+    15.25,
+    15.36
+   ],
+   "updated": "2026-09-08 07:50:58"
+  },
+  "qualifiedBy": [],
+  "top2Since": {
+   "m1": null,
+   "m3": null,
+   "m6": null
+  },
+  "top2Streak": {
+   "m1": 0,
+   "m3": 0,
+   "m6": 0
+  }
+ },
+ "detail": {
+  "fetchedAt": "2026-12-12",
+  "nameKo": "듀오링고",
+  "nameEn": "DUOLINGO INC",
+  "financials": {
+   "profitLabel": "영업이익",
+   "marginLabel": "영업이익률",
+   "unit": "USD",
+   "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001562088&type=10-Q",
+   "quarters": [
+    {
+     "periodEnd": "2026-09-30",
+     "derived": false,
+     "revenue": 309007000,
+     "profit": 24196000,
+     "netIncome": 27165000,
+     "margin": 7.8,
+     "yoy": {
+      "revenue": 13.7,
+      "profit": -31.2,
+      "netIncome": -90.7,
+      "priorEnd": "2025-09-30"
+     }
+    },
+    {
+     "periodEnd": "2026-06-30",
+     "derived": false,
+     "revenue": 298454000,
+     "profit": 33945000,
+     "netIncome": 33158000,
+     "margin": 11.4,
+     "yoy": {
+      "revenue": 18.3,
+      "profit": 1.7,
+      "netIncome": -26,
+      "priorEnd": "2025-06-30"
+     }
+    },
+    {
+     "periodEnd": "2026-03-31",
+     "derived": false,
+     "revenue": 291967000,
+     "profit": 44527000,
+     "netIncome": 43460000,
+     "margin": 15.3,
+     "yoy": {
+      "revenue": 26.5,
+      "profit": 88.7,
+      "netIncome": 23.7,
+      "priorEnd": "2025-03-31"
+     }
+    },
+    {
+     "periodEnd": "2025-12-31",
+     "derived": true,
+     "revenue": 282868000,
+     "profit": 43454000,
+     "netIncome": 41956000,
+     "margin": 15.4,
+     "yoy": {
+      "revenue": 35,
+      "profit": 213,
+      "netIncome": 208.2,
+      "priorEnd": "2024-12-31"
+     }
+    }
+   ]
+  },
+  "news": {
+   "items": [
+    {
+     "title": "Duolingo (DUOL) Down 6% Since Last Earnings Report: Can It Rebound?",
+     "url": "https://www.nasdaq.com/articles/duolingo-duol-down-6-last-earnings-report-can-it-rebound",
+     "date": "2026-12-03",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Duolingo, Inc. (DUOL) is Attracting Investor Attention: Here is What You Should Know",
+     "url": "https://www.nasdaq.com/articles/duolingo-inc-duol-attracting-investor-attention-here-what-you-should-know-3",
+     "date": "2026-12-01",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Duolingo's 2026 Outlook: AI Personalization Sustains Growth for 65 Million Daily Users",
+     "url": "https://www.nasdaq.com/articles/duolingos-2026-outlook-ai-personalization-sustains-growth-65-million-daily-users",
+     "date": "2026-11-23",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "Duolingo, Inc. (DUOL) Is a Trending Stock: Facts to Know Before Betting on It",
+     "url": "https://www.nasdaq.com/articles/duolingo-inc-duol-trending-stock-facts-know-betting-it-0",
+     "date": "2026-11-20",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Is Duolingo Stock a Buy?",
+     "url": "https://www.nasdaq.com/articles/duolingo-stock-buy",
+     "date": "2026-11-20",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "Duolingo's 29% User Growth Signals Stronger Subscription Momentum",
+     "url": "https://www.nasdaq.com/articles/duolingos-29-user-growth-signals-stronger-subscription-momentum",
+     "date": "2026-11-18",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Investors Heavily Search Duolingo, Inc. (DUOL): Here is What You Need to Know",
+     "url": "https://www.nasdaq.com/articles/investors-heavily-search-duolingo-inc-duol-here-what-you-need-know",
+     "date": "2026-11-09",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Duolingo Consensus Price Target Increased 10.65% to $150.18",
+     "url": "https://www.nasdaq.com/articles/duolingo-consensus-price-target-increased-1065-15018",
+     "date": "2026-11-09",
+     "publisher": "Fintel"
+    }
+   ]
+  },
+  "filings": [
+   {
+    "form": "8-K",
+    "filingDate": "2026-11-03",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1562088/000162828026069474/duol-20261103.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-08-19",
+    "itemsKo": [
+     "Reg FD 공시"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1562088/000162828026057818/duol-20260818.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-08-10",
+    "itemsKo": [
+     "임원 변동",
+     "Reg FD 공시",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1562088/000162828026055015/duol-20260810.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-08-05",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1562088/000162828026053299/duol-20260805.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-06-05",
+    "itemsKo": [
+     "주주총회 표결"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1562088/000162828026041280/duol-20260603.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-05-04",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1562088/000162828026029790/duol-20260504.htm"
+   }
+  ],
+  "krReports": {
+   "total": 0,
+   "reports": []
+  }
+ },
+ "cnbc": [
+  {
+   "title": "Stocks making the biggest moves after hours: Arista Networks, AMD, Super Micro",
+   "url": "https://www.cnbc.com/2026/11/03/stocks-making-the-biggest-moves-after-hours-anet-amd-smci-swks.html",
+   "date": "2026-11-03",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Inside the strategy wars to capture Gen Z's spending power",
+   "url": "https://www.cnbc.com/make-it/2026/10/13/gen-z-spending-power-brands.html",
+   "date": "2026-10-13",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "New data shows this language learning stock can bounce back, Evercore ISI says",
+   "url": "https://www.cnbc.com/2026/09/01/this-language-learning-stock-can-bounce-back-evercore-isi-data-shows.html",
+   "date": "2026-09-01",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Stocks making the biggest moves midday: Meta, Amylyx, Coherent & more",
+   "url": "https://www.cnbc.com/2026/08/18/stocks-making-the-biggest-moves-midday-meta-amlx-bidu-klar.html",
+   "date": "2026-08-18",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Popular language app is on the cusp of a big turnaround, D.A. Davidson says",
+   "url": "https://www.cnbc.com/2026/08/18/popular-app-is-on-the-cusp-of-a-big-turnaround-da-davidson-says.html",
+   "date": "2026-08-18",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Stocks making the biggest moves premarket: Home Depot, Tesla, Fabrinet, Duolingo & more",
+   "url": "https://www.cnbc.com/2026/08/18/stocks-making-the-biggest-moves-premarket-hd-tsla-fn-duol.html",
+   "date": "2026-08-18",
+   "publisher": "CNBC",
+   "kind": "article"
+  }
+ ],
+ "kis": {
+  "ticker": "DUOL",
+  "fetchedAt": "2026-12-12",
+  "source": "한국투자증권 Open API",
+  "per": 56.7,
+  "pbr": 5.29,
+  "eps": 2.94,
+  "bps": 31.45,
+  "shares": 40779000,
+  "marketCapM": 6790,
+  "high52": 210.5,
+  "high52Date": "2025-12-10",
+  "low52": 87.89,
+  "low52Date": "2026-04-09",
+  "last": 166.5,
+  "prevClose": 157.59,
+  "nameKo": "듀오링고",
+  "nameEn": "DUOLINGO INC",
+  "listedOn": "2021-07-27",
+  "exchange": "나스닥",
+  "listedShares": 40779000
+ }
+}

@@ -1,0 +1,266 @@
+{
+ "ticker": "MPWR",
+ "sector": "Technology",
+ "industry": "Semiconductors",
+ "nameKo": "모놀리식 파워 시스템",
+ "site": {
+  "targetStatus": true,
+  "saleCy": 55.66,
+  "saleNy": 51.38,
+  "epsCy": 64.54,
+  "epsNy": 59.54,
+  "est": {
+   "cyCur": 29.23958,
+   "cy30": 27.45759,
+   "nyCur": 46.64835,
+   "ny30": 34.97536
+  },
+  "newHigh52": false,
+  "bbCenterBrk5d": true,
+  "fs": {
+   "sale": [
+    47.56,
+    26.14,
+    20.83
+   ],
+   "ni": [
+    90.58,
+    43.08,
+    -86.2
+   ],
+   "opm": [
+    30.99,
+    29.99,
+    26.62
+   ],
+   "updated": "2026-09-07 07:12:49"
+  },
+  "qualifiedBy": [],
+  "top2Since": {
+   "m1": null,
+   "m3": null,
+   "m6": null
+  },
+  "top2Streak": {
+   "m1": 0,
+   "m3": 0,
+   "m6": 0
+  }
+ },
+ "detail": {
+  "fetchedAt": "2026-12-12",
+  "nameKo": "모놀리식 파워 시스템",
+  "nameEn": "MONOLITHIC POWER SYSTEM INC",
+  "financials": {
+   "profitLabel": "영업이익",
+   "marginLabel": "영업이익률",
+   "unit": "USD",
+   "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001280452&type=10-Q",
+   "quarters": [
+    {
+     "periodEnd": "2026-09-30",
+     "derived": false,
+     "revenue": 1202409000,
+     "profit": 357687000,
+     "netIncome": 271067000,
+     "margin": 29.7,
+     "yoy": {
+      "revenue": 63.1,
+      "profit": 83.3,
+      "netIncome": 50.8,
+      "priorEnd": "2025-09-30"
+     }
+    },
+    {
+     "periodEnd": "2026-06-30",
+     "derived": false,
+     "revenue": 980642000,
+     "profit": 303894000,
+     "netIncome": 257298000,
+     "margin": 31,
+     "yoy": {
+      "revenue": 47.6,
+      "profit": 84.4,
+      "netIncome": 90.6,
+      "priorEnd": "2025-06-30"
+     }
+    },
+    {
+     "periodEnd": "2026-03-31",
+     "derived": false,
+     "revenue": 804185000,
+     "profit": 241152000,
+     "netIncome": 193226000,
+     "margin": 30,
+     "yoy": {
+      "revenue": 26.1,
+      "profit": 42.9,
+      "netIncome": 43.1,
+      "priorEnd": "2025-03-31"
+     }
+    },
+    {
+     "periodEnd": "2025-12-31",
+     "derived": true,
+     "revenue": 751155000,
+     "profit": 199936000,
+     "netIncome": 171656000,
+     "margin": 26.6,
+     "yoy": {
+      "revenue": 20.8,
+      "profit": 22.4,
+      "netIncome": -86.3,
+      "priorEnd": "2024-12-31"
+     }
+    }
+   ]
+  },
+  "news": {
+   "items": [
+    {
+     "title": "Monolithic Power Systems, Inc. Announces Fourth Quarter 2026 Dividend of $2.00 Per Share",
+     "url": "https://www.nasdaq.com/articles/monolithic-power-systems-inc-announces-fourth-quarter-2026-dividend-200-share",
+     "date": "2026-12-10",
+     "publisher": "Fintel"
+    },
+    {
+     "title": "Implied Volatility Surging for Monolithic Power Systems Stock Options",
+     "url": "https://www.nasdaq.com/articles/implied-volatility-surging-monolithic-power-systems-stock-options",
+     "date": "2026-12-03",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Monolithic Power: 3 Key Takeaways for Long-Term Investors",
+     "url": "https://www.nasdaq.com/articles/monolithic-power-3-key-takeaways-long-term-investors",
+     "date": "2026-11-14",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "Monolithic Power (MPWR) Recently Broke Out Above the 20-Day Moving Average",
+     "url": "https://www.nasdaq.com/articles/monolithic-power-mpwr-recently-broke-out-above-20-day-moving-average",
+     "date": "2026-11-10",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Monolithic Power (MPWR) Just Overtook the 50-Day Moving Average",
+     "url": "https://www.nasdaq.com/articles/monolithic-power-mpwr-just-overtook-50-day-moving-average",
+     "date": "2026-11-10",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Monolithic Power (MPWR) Crossed Above the 200-Day Moving Average: What That Means for Investors",
+     "url": "https://www.nasdaq.com/articles/monolithic-power-mpwr-crossed-above-200-day-moving-average-what-means-investors",
+     "date": "2026-11-10",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Here's How Much a $1000 Investment in Monolithic Power Made 10 Years Ago Would Be Worth Today",
+     "url": "https://www.nasdaq.com/articles/heres-how-much-1000-investment-monolithic-power-made-10-years-ago-would-be-worth-today",
+     "date": "2026-11-10",
+     "publisher": "Zacks"
+    }
+   ]
+  },
+  "filings": [
+   {
+    "form": "8-K",
+    "filingDate": "2026-12-10",
+    "itemsKo": [
+     "기타 중요사건",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1280452/000162828026078385/mpwr-20261210.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-10-29",
+    "itemsKo": [
+     "실적 발표",
+     "임원 변동",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1280452/000162828026068202/mpwr-20261027.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-09-10",
+    "itemsKo": [
+     "기타 중요사건",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1280452/000162828026061318/mpwr-20260910.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-07-30",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1280452/000162828026051029/mpwr-20260730.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-06-12",
+    "itemsKo": [
+     "주주총회 표결",
+     "기타 중요사건",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1280452/000162828026042820/mpwr-20260611.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-04-30",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1280452/000143774926014182/mpwr20260305_8k.htm"
+   }
+  ],
+  "krReports": {
+   "total": 1,
+   "reports": [
+    {
+     "date": "2026-06-26",
+     "broker": "키움증권",
+     "analyst": "박기현",
+     "title": "[모놀리식 파워 시스템 (NAS:MPWR)] 압도적 펀더멘털 위에 더해진 고전압 모멘텀",
+     "summary": "- 독보적인 단일 칩 통합 기술(BCD)을 바탕으로 전력 및 신호 종합 솔루션 기업 진화- AI 서버 수요 폭증과 800V 고전압 패러다임 전환에 따른 구조적 성장 및 수혜 기대- 고성장·고수익을 동반한 압도적 재무 건전성과 FCF 기반의 적극적인 주주환원",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlgkgxcecexcqegcgxegeg.pdf",
+     "pages": "6"
+    }
+   ]
+  }
+ },
+ "cnbc": [],
+ "kis": {
+  "ticker": "MPWR",
+  "fetchedAt": "2026-12-12",
+  "source": "한국투자증권 Open API",
+  "per": 75.17,
+  "pbr": 17.8,
+  "eps": 18.12,
+  "bps": 76.52,
+  "shares": 48768000,
+  "marketCapM": 66425,
+  "high52": 1708.9549,
+  "high52Date": "2026-05-26",
+  "low52": 901.8121,
+  "low52Date": "2025-12-31",
+  "last": 1362.06,
+  "prevClose": 1289.46,
+  "nameKo": "모놀리식 파워 시스템",
+  "nameEn": "MONOLITHIC POWER SYSTEM INC",
+  "listedOn": null,
+  "exchange": "나스닥",
+  "listedShares": 48768000
+ }
+}

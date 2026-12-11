@@ -1,0 +1,304 @@
+{
+ "ticker": "AFRM",
+ "sector": "Technology",
+ "industry": "Software - Infrastructure",
+ "nameKo": "어펌 홀딩스",
+ "site": {
+  "targetStatus": false,
+  "saleCy": 31.49,
+  "saleNy": 24.58,
+  "epsCy": -45.83,
+  "epsNy": 28.58,
+  "est": {
+   "cyCur": 3.79753,
+   "cy30": 3.85097,
+   "nyCur": 4.88294,
+   "ny30": 5.01587
+  },
+  "newHigh52": false,
+  "bbCenterBrk5d": true,
+  "fs": {
+   "sale": [
+    33.04,
+    32.64,
+    29.62
+   ],
+   "ni": [
+    2234.66,
+    3569.76,
+    61.26
+   ],
+   "opm": [
+    12.63,
+    8.51,
+    10.47
+   ],
+   "updated": "2026-09-08 10:08:51"
+  },
+  "qualifiedBy": [],
+  "top2Since": {
+   "m1": null,
+   "m3": null,
+   "m6": null
+  },
+  "top2Streak": {
+   "m1": 0,
+   "m3": 0,
+   "m6": 0
+  }
+ },
+ "detail": {
+  "fetchedAt": "2026-12-12",
+  "nameKo": "어펌 홀딩스",
+  "nameEn": "AFFIRM HLDGS INC",
+  "financials": {
+   "profitLabel": "영업이익",
+   "marginLabel": "영업이익률",
+   "unit": "USD",
+   "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001820953&type=10-Q",
+   "quarters": [
+    {
+     "periodEnd": "2026-09-30",
+     "derived": false,
+     "revenue": 393418000,
+     "profit": 187052000,
+     "netIncome": 164166000,
+     "margin": 47.5,
+     "yoy": {
+      "revenue": 22.8,
+      "profit": 193.8,
+      "netIncome": 103.4,
+      "priorEnd": "2025-09-30"
+     }
+    },
+    {
+     "periodEnd": "2026-06-30",
+     "derived": true,
+     "revenue": 387537000,
+     "profit": 147261000,
+     "netIncome": 1616613000,
+     "margin": 38,
+     "yoy": {
+      "revenue": 26.4,
+      "profit": 153.6,
+      "netIncome": 2234.7,
+      "priorEnd": "2025-06-30"
+     }
+    },
+    {
+     "periodEnd": "2026-03-31",
+     "derived": false,
+     "revenue": 334494000,
+     "profit": 88429000,
+     "netIncome": 102900000,
+     "margin": 26.4,
+     "yoy": {
+      "revenue": 22.7,
+      "profit": 1153.6,
+      "netIncome": 3569.8,
+      "priorEnd": "2025-03-31"
+     }
+    },
+    {
+     "periodEnd": "2025-12-31",
+     "derived": false,
+     "revenue": 401415000,
+     "profit": 117626000,
+     "netIncome": 129586000,
+     "margin": 29.3,
+     "yoy": {
+      "revenue": 32.5,
+      "profit": 2821.6,
+      "netIncome": 61.3,
+      "priorEnd": "2024-12-31"
+     }
+    }
+   ]
+  },
+  "news": {
+   "items": [
+    {
+     "title": "Affirm's Banking Move Could Unlock Cheaper Funding and Fuel Growth",
+     "url": "https://www.nasdaq.com/articles/affirms-banking-move-could-unlock-cheaper-funding-and-fuel-growth",
+     "date": "2026-12-11",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Affirm Wins FDIC Approval To Establish Affirm Bank",
+     "url": "https://www.nasdaq.com/articles/affirm-wins-fdic-approval-establish-affirm-bank",
+     "date": "2026-12-10",
+     "publisher": "RTTNews"
+    },
+    {
+     "title": "Affirm Sees November Growth Accelerate as Holiday Shopping Boosts Volume",
+     "url": "https://www.nasdaq.com/articles/affirm-sees-november-growth-accelerate-holiday-shopping-boosts-volume",
+     "date": "2026-12-05",
+     "publisher": "MarketBeat"
+    },
+    {
+     "title": "Wall Street Analysts Think Affirm Holdings (AFRM) Is a Good Investment: Is It?",
+     "url": "https://www.nasdaq.com/articles/wall-street-analysts-think-affirm-holdings-afrm-good-investment-it",
+     "date": "2026-12-03",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Is the Options Market Predicting a Spike in Affirm Holdings Stock?",
+     "url": "https://www.nasdaq.com/articles/options-market-predicting-spike-affirm-holdings-stock",
+     "date": "2026-12-02",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Affirm Holdings, Inc. (AFRM) is Attracting Investor Attention: Here is What You Should Know",
+     "url": "https://www.nasdaq.com/articles/affirm-holdings-inc-afrm-attracting-investor-attention-here-what-you-should-know-2",
+     "date": "2026-12-01",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "UBS Upgrades Affirm Holdings to Buy from Neutral",
+     "url": "https://www.nasdaq.com/articles/ubs-upgrades-affirm-holdings-buy-neutral",
+     "date": "2026-12-01",
+     "publisher": "Fintel"
+    },
+    {
+     "title": "Affirm Stock Down 16.9% YTD: Buy the Dip Now or Regret Later?",
+     "url": "https://www.nasdaq.com/articles/affirm-stock-down-169-ytd-buy-dip-now-or-regret-later",
+     "date": "2026-11-30",
+     "publisher": "Zacks"
+    }
+   ]
+  },
+  "filings": [
+   {
+    "form": "8-K",
+    "filingDate": "2026-11-05",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1820953/000162828026071005/afrm-20261105.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-08-27",
+    "itemsKo": [
+     "실적 발표",
+     "임원 변동",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1820953/000162828026059271/afrm-20260825.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-06-25",
+    "itemsKo": [
+     "중요 계약 체결",
+     "임원 변동",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1820953/000162828026045491/afrm-20260618.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-05-07",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1820953/000162828026032105/afrm-20260507.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-02-05",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1820953/000162828026005772/afrm-20260205.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-01-16",
+    "itemsKo": [
+     "임원 변동"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1820953/000162828026002442/afrm-20260113.htm"
+   }
+  ],
+  "krReports": {
+   "total": 0,
+   "reports": []
+  }
+ },
+ "cnbc": [
+  {
+   "title": "Affirm wins FDIC approval to establish its own bank as Fed raises interest rates",
+   "url": "https://www.cnbc.com/2026/12/10/affirm-fdic-bank-approval.html",
+   "date": "2026-12-10",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "This beaten-down payment stock has strong fundamentals. Buy it now, UBS says",
+   "url": "https://www.cnbc.com/2026/11/30/affirm-ubs-upgrade-buy.html",
+   "date": "2026-11-30",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Stocks making the biggest moves premarket: Intel, Marvell, CrowdStrike & more",
+   "url": "https://www.cnbc.com/2026/09/14/stocks-making-the-biggest-moves-premarket-intc-mrvl-crwd.html",
+   "date": "2026-09-14",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Fintech stocks slide as prospects of more Fed rate hikes and crypto losses weigh on the sector",
+   "url": "https://www.cnbc.com/video/2026/12/10/fintech-stocks-slide-as-prospects-of-more-fed-rate-hikes-and-crypto-losses-weigh-on-the-sector.html",
+   "date": "2026-12-10",
+   "publisher": "CNBC",
+   "kind": "video"
+  },
+  {
+   "title": "Affirm secures FDIC bank approval",
+   "url": "https://www.cnbc.com/video/2026/12/10/affirm-secures-fdic-bank-approval.html",
+   "date": "2026-12-10",
+   "publisher": "CNBC",
+   "kind": "video"
+  },
+  {
+   "title": "We don't push our card product, I think that is the right thing to do, says Affirm CEO",
+   "url": "https://www.cnbc.com/investingclub/video/2026/12/08/we-dont-push-our-card-product-i-think-that-is-the-right-thing-to-do-says-affirm-ceo.html",
+   "date": "2026-12-08",
+   "publisher": "CNBC",
+   "kind": "video"
+  }
+ ],
+ "kis": {
+  "ticker": "AFRM",
+  "fetchedAt": "2026-12-12",
+  "source": "한국투자증권 Open API",
+  "per": 11.45,
+  "pbr": 3.88,
+  "eps": 5.76,
+  "bps": 16.97,
+  "shares": 298485000,
+  "marketCapM": 19667,
+  "high52": 90.44,
+  "high52Date": "2026-08-28",
+  "low52": 42.095,
+  "low52Date": "2026-03-27",
+  "last": 65.891,
+  "prevClose": 61.64,
+  "nameKo": "어펌 홀딩스",
+  "nameEn": "AFFIRM HLDGS INC",
+  "listedOn": "2021-01-12",
+  "exchange": "나스닥",
+  "listedShares": 298485000
+ }
+}
