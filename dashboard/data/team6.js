@@ -1424,7 +1424,44 @@ window.TEAM6_DATA = {
   "noBars": [
     "HPE-C"
   ],
-  "triggers": [],
+  "triggers": [
+    {
+      "ticker": "ANF",
+      "at": "1125",
+      "fired": false,
+      "grade": "A",
+      "ko": "대기 — 진입 창(120분) 종료 — 기준선 193.48 미돌파 (종가 184.69) (1125 ET 기준)",
+      "pace": 0.73,
+      "level": 193.48
+    },
+    {
+      "ticker": "HNGE",
+      "at": "1125",
+      "fired": false,
+      "grade": "B",
+      "ko": "대기 — 진입 창(120분) 종료 — 기준선 126.4 미돌파 (종가 117.88) (1125 ET 기준)",
+      "pace": 0.42,
+      "level": 126.4
+    },
+    {
+      "ticker": "OLLI",
+      "at": "1125",
+      "fired": false,
+      "grade": "B",
+      "ko": "대기 — 진입 창(120분) 종료 — 1045 에 기준선 100.42 을 넘었지만 거래량 페이스 0.86× < 1.5× (1125 ET 기준)",
+      "pace": 0.9,
+      "level": 100.71
+    },
+    {
+      "ticker": "TPC",
+      "at": "1125",
+      "fired": false,
+      "grade": "A",
+      "ko": "대기 — 진입 창(120분) 종료 — 기준선 101.99 미돌파 (종가 97.62) (1125 ET 기준)",
+      "pace": 1.29,
+      "level": 101.99
+    }
+  ],
   "positions": [],
   "trades": [
     {
@@ -1527,19 +1564,16 @@ window.TEAM6_DATA = {
     },
     "slipPct": 0.2,
     "open": 0,
-    "totalPct": -1.04,
-    "openPct": 0,
-    "observing": true,
-    "minSample": 30
+    "totalPct": -1.04
   },
   "health": {
-    "at": "2026-12-10T21:00:20.057Z",
-    "atKst": "2026-12-11 06:00 KST",
-    "atEt": "2026-12-10 1600",
+    "at": "2026-12-11T21:00:20.071Z",
+    "atKst": "2026-12-12 06:00 KST",
+    "atEt": "2026-12-11 1600",
     "phase": "post",
     "source": "kis",
     "status": "정상",
-    "watch": 0,
+    "watch": 4,
     "checked": 0,
     "errors": []
   },
