@@ -1,5 +1,5 @@
 window.HOLDINGS_DATA = {
-  "updated": "2026-12-11T13:00:03.872Z",
+  "updated": "2026-12-11T22:10:11.431Z",
   "source": "trades.json",
   "sourceUrl": "https://305rhfueo-ui.github.io/trading-journal/",
   "holdings": [
@@ -7,6 +7,51 @@ window.HOLDINGS_DATA = {
       "ticker": "PLTR",
       "side": "long",
       "items": [
+        {
+          "type": "news",
+          "title": "Palantir's Stock Is Flat in 2026. Is It a Buy for 2027?",
+          "url": "https://www.nasdaq.com/articles/palantirs-stock-flat-2026-it-buy-2027",
+          "date": "2026-12-11",
+          "publisher": "The Motley Fool",
+          "ko": "팔란티어 주가가 2026년 내내 제자리걸음이다",
+          "tone": "neutral",
+          "isNew": true,
+          "headline": "팔란티어 주가가 2026년 내내 제자리걸음이다",
+          "easy": "제목과 요약에 따르면 팔란티어 주가는 2026년 들어 거의 오르지 않았다. 요약은 매출 성장세가 투자자를 계속 놀라게 한다고 전한다. 본문은 제공되지 않아 2027년 전망에 대한 구체적 내용은 기사에 안 나왔다.",
+          "whyMatters": "주가가 올라야 이익인 보유자에게는 실적 성장과 주가 정체가 엇갈리는 상황이라는 점이 참고 사항이다.",
+          "quote": null,
+          "read": false
+        },
+        {
+          "type": "news",
+          "title": "Palantir Technologies Showcases New AI Partnerships and Real-World Uses at Conference",
+          "url": "https://www.nasdaq.com/articles/palantir-technologies-showcases-new-ai-partnerships-and-real-world-uses-conference",
+          "date": "2026-12-11",
+          "publisher": "MarketBeat",
+          "ko": "팔란티어가 행사에서 새 AI 파트너십을 선보였다",
+          "tone": "good",
+          "isNew": true,
+          "headline": "팔란티어가 행사에서 새 AI 파트너십을 선보였다",
+          "easy": "요약에 따르면 팔란티어는 회사 행사에서 새 AI 파트너십과 고객 활용 사례를 소개했다. 요약 제목은 기술주 매도세 속에서도 성장 스토리가 더 강해질 수 있다고 썼다. 본문은 없어 세부 내용은 기사에 안 나왔다.",
+          "whyMatters": "보유자에게는 사업 확장 소식이라 긍정적으로 볼 수 있다. 다만 구체적인 계약 규모나 실적 영향은 확인되지 않았다.",
+          "quote": null,
+          "read": false
+        },
+        {
+          "type": "cnbc",
+          "title": "Software stocks are breaking from the pack. This AI winner could lead the way",
+          "url": "https://www.cnbc.com/2026/12/11/software-stocks-are-breaking-from-the-pack-this-ai-winner-could-lead-the-way.html",
+          "date": "2026-12-11",
+          "publisher": "CNBC",
+          "ko": "CNBC가 소프트웨어주 중 AI 승자를 다뤘다",
+          "tone": "neutral",
+          "isNew": true,
+          "headline": "CNBC가 소프트웨어주 중 AI 승자를 다뤘다",
+          "easy": "제목은 소프트웨어 주식이 다른 종목들과 다르게 움직이고 있고, AI 승자 한 곳이 이를 이끌 수 있다고 말한다. 제공된 본문에는 저작권 문구와 데이터 지연 안내뿐이라 기사 내용을 알 수 없다. 이 AI 승자가 팔란티어인지도 확인되지 않았다.",
+          "whyMatters": "본문이 없어 보유 종목에 미치는 영향을 판단할 수 없다. 원문 확인이 필요하다.",
+          "quote": null,
+          "read": false
+        },
         {
           "type": "news",
           "title": "Palantir, Thinking Machines Partner To Offer AI Model Training Tools To Customers",
@@ -64,21 +109,6 @@ window.HOLDINGS_DATA = {
           "headline": "팔란티어, S&P500 분석가 선호 71위로 한 계단 상승",
           "easy": "S&P500 구성종목의 분석가 의견을 평균한 순위에서 팔란티어(PLTR)가 71위로 1계단 올랐다. 주요 증권사 의견을 집계한 결과다. 순위 외의 구체적 내용은 요약에 안 나왔다.",
           "whyMatters": "분석가 의견이 약간 나아졌다는 정도의 정보라, 보유 포지션에 큰 의미를 두기는 어렵다.",
-          "quote": null,
-          "read": false
-        },
-        {
-          "type": "news",
-          "title": "Palantir's U.S. Commercial Revenues Soar 148%: Will the Momentum Last?",
-          "url": "https://www.nasdaq.com/articles/palantirs-us-commercial-revenues-soar-148-will-momentum-last",
-          "date": "2026-12-08",
-          "publisher": "Zacks",
-          "ko": "팔란티어 미국 상업 매출이 3분기 148% 급증",
-          "tone": "good",
-          "isNew": false,
-          "headline": "팔란티어 미국 상업 매출이 3분기 148% 급증",
-          "easy": "제목과 요약 기준으로, 팔란티어(PLTR)의 2026년 3분기 미국 상업 부문 매출이 148% 늘었다. 기업의 AI 도입이 빨라지고 정부 수요도 탄탄하기 때문이라고 한다. 이 기세가 이어질지가 기사의 주제인데, 본문은 읽지 못해 세부 내용은 기사에 안 나왔다.",
-          "whyMatters": "PLTR을 보유한 입장에서는 성장 기대를 뒷받침하는 소식이다. 다만 이 성장세가 계속될지는 이 요약만으로 알 수 없다.",
           "quote": null,
           "read": false
         },
