@@ -1,5 +1,5 @@
 window.HOLDINGS_DATA = {
-  "updated": "2026-12-10T22:10:13.224Z",
+  "updated": "2026-12-11T13:00:03.872Z",
   "source": "trades.json",
   "sourceUrl": "https://305rhfueo-ui.github.io/trading-journal/",
   "holdings": [
@@ -15,7 +15,7 @@ window.HOLDINGS_DATA = {
           "publisher": "RTTNews",
           "ko": "팔란티어, 씽킹머신스와 AI 모델 훈련 도구 제공 제휴",
           "tone": "good",
-          "isNew": true,
+          "isNew": false,
           "headline": "팔란티어, 씽킹머신스와 AI 모델 훈련 도구 제공 제휴",
           "easy": "데이터 분석 소프트웨어 회사 팔란티어가 AI 스타트업 씽킹머신스랩과 손잡았다. 기업 고객이 AI 모델을 훈련하고 미세 조정하며 직접 소유할 수 있는 도구를 함께 제공하겠다는 내용이다. 기사 요약에는 계약 규모나 시작 시점 등 세부 내용이 나오지 않았다.",
           "whyMatters": "보유 중인 팔란티어가 기업용 AI 제품군을 넓히는 소식이라 우호적으로 볼 수 있다. 다만 실제 매출 기여는 요약만으로는 알 수 없다.",
