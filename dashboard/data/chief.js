@@ -1,5 +1,5 @@
 window.CHIEF_DATA = {
-  "generated": "2026-12-12",
+  "generated": "2026-12-13",
   "market": {
     "verdict": "yellow",
     "ko": "🟡 10일선이 20일선을 막 넘음(1일째) — 보통 1주쯤 뒤가 더 좋았다. 지금은 지켜볼 때",
@@ -17,10 +17,10 @@ window.CHIEF_DATA = {
       "unevaluated": [
         "HPE-C"
       ],
-      "reentryBlocked": 1
+      "reentryBlocked": 2
     },
     "breakouts": 8,
-    "epCandidates": 55,
+    "epCandidates": 56,
     "chartCheck": 16,
     "chartCheckShown": 10,
     "plans": {
@@ -31,8 +31,8 @@ window.CHIEF_DATA = {
       "B": 1,
       "blocked": 7,
       "post": 10,
-      "far": 38,
-      "noBase": 10,
+      "far": 39,
+      "noBase": 9,
       "noBars": 1
     }
   },
@@ -560,6 +560,7 @@ window.CHIEF_DATA = {
       "noQuote": 1
     },
     "reusedFrom": null,
-    "reuseAll": null
+    "reuseAll": null,
+    "carried": true
   }
 };

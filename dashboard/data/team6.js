@@ -1,5 +1,5 @@
 window.TEAM6_DATA = {
-  "generated": "2026-12-12",
+  "generated": "2026-12-13",
   "sessionDate": "2026-12-11",
   "rulesVersion": "0.3",
   "regime": "yellow",
@@ -57,7 +57,10 @@ window.TEAM6_DATA = {
         "baseLow": 100,
         "lastSwingLow": 111.8
       },
-      "catalyst": null,
+      "catalyst": {
+        "category": 6,
+        "researchedOn": "2026-12-12"
+      },
       "earnings": null,
       "blocked": null,
       "shadowBook": null,
@@ -498,7 +501,7 @@ window.TEAM6_DATA = {
         },
         "researchedOn": "2026-12-12",
         "session": "2026-12-11",
-        "carried": false
+        "carried": true
       }
     },
     {
@@ -512,7 +515,7 @@ window.TEAM6_DATA = {
       "price": 385.18,
       "pivot": 408.74,
       "pivotDate": "2026-12-02",
-      "stop": 385.31,
+      "stop": 385.3,
       "riskPerSharePct": 5.73,
       "weightPct": 4.4,
       "weightCapped": false,
@@ -520,9 +523,9 @@ window.TEAM6_DATA = {
       "distToPivotAdr": -0.95,
       "extensionAdr": 0.09,
       "chase": false,
-      "adrPct": 6.08,
+      "adrPct": 6.09,
       "ma10": 383.09,
-      "dollarVol20M": 220,
+      "dollarVol20M": 220.1,
       "liquid": true,
       "reasons": [
         "선행 상승 +73%",
@@ -946,7 +949,7 @@ window.TEAM6_DATA = {
         "consensus": null,
         "researchedOn": "2026-12-12",
         "session": "2026-12-11",
-        "carried": false
+        "carried": true
       }
     },
     {
@@ -960,15 +963,15 @@ window.TEAM6_DATA = {
       "price": 729.36,
       "pivot": 762.12,
       "pivotDate": "2026-12-04",
-      "stop": 727.39,
-      "riskPerSharePct": 4.56,
+      "stop": 727.29,
+      "riskPerSharePct": 4.57,
       "weightPct": 5.5,
       "weightCapped": false,
       "distToPivotPct": -4.3,
       "distToPivotAdr": -0.9,
       "extensionAdr": -0.02,
       "chase": false,
-      "adrPct": 4.76,
+      "adrPct": 4.78,
       "ma10": 730.12,
       "dollarVol20M": 57.4,
       "liquid": true,
@@ -977,7 +980,7 @@ window.TEAM6_DATA = {
         "✗ 베이스 1.6주",
         "깊이 11.4%",
         "저점 상승 1회",
-        "진폭 0.81배 · 10일 종가폭 2.5 ADR",
+        "진폭 0.82배 · 10일 종가폭 2.4 ADR",
         "10일선 0 ADR · 20일선 +1.1 ADR",
         "20일선 기울기 +2.63%"
       ],
@@ -990,10 +993,10 @@ window.TEAM6_DATA = {
         "depthPct": 11.4,
         "priorMovePct": 52.4,
         "higherLows": 1,
-        "contraction": 0.81,
-        "closeRange10Adr": 2.5,
+        "contraction": 0.82,
+        "closeRange10Adr": 2.4,
         "surf10": -0.02,
-        "surf20": 1.13,
+        "surf20": 1.12,
         "slope20": 2.63,
         "baseLow": 675,
         "lastSwingLow": 675
@@ -1345,7 +1348,7 @@ window.TEAM6_DATA = {
         "consensus": null,
         "researchedOn": "2026-12-12",
         "session": "2026-12-11",
-        "carried": false
+        "carried": true
       }
     },
     {
@@ -1413,15 +1416,15 @@ window.TEAM6_DATA = {
       "price": 108.63,
       "pivot": 111.82,
       "pivotDate": "2026-11-30",
-      "stop": 107.74,
-      "riskPerSharePct": 3.65,
+      "stop": 107.73,
+      "riskPerSharePct": 3.66,
       "weightPct": 6.8,
       "weightCapped": false,
       "distToPivotPct": -2.85,
       "distToPivotAdr": -0.76,
       "extensionAdr": 0.15,
       "chase": false,
-      "adrPct": 3.76,
+      "adrPct": 3.77,
       "ma10": 108.02,
       "dollarVol20M": 73,
       "liquid": true,
@@ -1451,7 +1454,7 @@ window.TEAM6_DATA = {
       },
       "catalyst": null,
       "earnings": null,
-      "blocked": "ADR 3.76% — 기준(4%) 미달",
+      "blocked": "ADR 3.77% — 기준(4%) 미달",
       "shadowBook": null,
       "watch": false,
       "score": 67.2
@@ -1467,12 +1470,12 @@ window.TEAM6_DATA = {
       "price": 97.59,
       "pivot": 101.99,
       "pivotDate": "2026-11-13",
-      "stop": 97.85,
-      "riskPerSharePct": 4.06,
-      "weightPct": 6.2,
+      "stop": 97.84,
+      "riskPerSharePct": 4.07,
+      "weightPct": 6.1,
       "weightCapped": false,
       "distToPivotPct": -4.31,
-      "distToPivotAdr": -1.02,
+      "distToPivotAdr": -1.01,
       "extensionAdr": -0.1,
       "chase": false,
       "adrPct": 4.25,
@@ -1503,9 +1506,12 @@ window.TEAM6_DATA = {
         "baseLow": 85.75,
         "lastSwingLow": 94.83
       },
-      "catalyst": null,
+      "catalyst": {
+        "category": 6,
+        "researchedOn": "2026-12-12"
+      },
       "earnings": null,
-      "blocked": "피벗까지 1.02 ADR — 1 ADR 넘게 떨어져 있음",
+      "blocked": "피벗까지 1.01 ADR — 1 ADR 넘게 떨어져 있음",
       "shadowBook": "far",
       "watch": false,
       "score": 65.7
@@ -1531,7 +1537,7 @@ window.TEAM6_DATA = {
       "chase": false,
       "adrPct": 5.54,
       "ma10": 181.8,
-      "dollarVol20M": 252.9,
+      "dollarVol20M": 253,
       "liquid": true,
       "reasons": [
         "선행 상승 +48%",
@@ -1575,15 +1581,15 @@ window.TEAM6_DATA = {
       "price": 106.38,
       "pivot": 113.23,
       "pivotDate": "2026-12-04",
-      "stop": 108.89,
-      "riskPerSharePct": 3.84,
+      "stop": 108.84,
+      "riskPerSharePct": 3.87,
       "weightPct": 6.5,
       "weightCapped": false,
       "distToPivotPct": -6.05,
-      "distToPivotAdr": -1.48,
+      "distToPivotAdr": -1.47,
       "extensionAdr": -0.35,
       "chase": false,
-      "adrPct": 4.08,
+      "adrPct": 4.12,
       "ma10": 107.91,
       "dollarVol20M": 12.5,
       "liquid": false,
@@ -1592,8 +1598,8 @@ window.TEAM6_DATA = {
         "✗ 베이스 1.8주",
         "깊이 9.9%",
         "저점 상승 1회",
-        "진폭 0.95배 · 10일 종가폭 1.7 ADR",
-        "10일선 -0.4 ADR · 20일선 +0.7 ADR",
+        "진폭 0.97배 · 10일 종가폭 1.7 ADR",
+        "10일선 -0.3 ADR · 20일선 +0.7 ADR",
         "20일선 기울기 +0.15%"
       ],
       "fails": [
@@ -1605,10 +1611,10 @@ window.TEAM6_DATA = {
         "depthPct": 9.9,
         "priorMovePct": 42.8,
         "higherLows": 1,
-        "contraction": 0.95,
+        "contraction": 0.97,
         "closeRange10Adr": 1.7,
         "surf10": -0.35,
-        "surf20": 0.71,
+        "surf20": 0.7,
         "slope20": 0.15,
         "baseLow": 101.97,
         "lastSwingLow": 101.97
@@ -1787,7 +1793,10 @@ window.TEAM6_DATA = {
         "baseLow": 126.74,
         "lastSwingLow": 126.74
       },
-      "catalyst": null,
+      "catalyst": {
+        "category": 6,
+        "researchedOn": "2026-12-12"
+      },
       "earnings": null,
       "breakDate": "2026-12-11",
       "barsSinceBreak": 0
@@ -1813,7 +1822,7 @@ window.TEAM6_DATA = {
       "chase": false,
       "adrPct": 6.79,
       "ma10": 64.35,
-      "dollarVol20M": 17.6,
+      "dollarVol20M": 17.7,
       "liquid": false,
       "reasons": [
         "선행 상승 +33%",
@@ -1976,7 +1985,7 @@ window.TEAM6_DATA = {
       "chase": true,
       "adrPct": 6.47,
       "ma10": 187.28,
-      "dollarVol20M": 994.2,
+      "dollarVol20M": 994.9,
       "liquid": true,
       "reasons": [
         "✗ 선행 상승 +9%",
@@ -2029,7 +2038,7 @@ window.TEAM6_DATA = {
       "distToPivotAdr": 0.45,
       "extensionAdr": 0.81,
       "chase": false,
-      "adrPct": 5.89,
+      "adrPct": 5.92,
       "ma10": 161.44,
       "dollarVol20M": 22.6,
       "liquid": true,
@@ -2059,7 +2068,10 @@ window.TEAM6_DATA = {
         "baseLow": 130.23,
         "lastSwingLow": 130.23
       },
-      "catalyst": null,
+      "catalyst": {
+        "category": 6,
+        "researchedOn": "2026-12-12"
+      },
       "earnings": null,
       "breakDate": "2026-12-04",
       "barsSinceBreak": 5
@@ -2085,7 +2097,7 @@ window.TEAM6_DATA = {
       "chase": false,
       "adrPct": 5.78,
       "ma10": 439.57,
-      "dollarVol20M": 3803.7,
+      "dollarVol20M": 3805.5,
       "liquid": true,
       "reasons": [
         "선행 상승 +37%",
@@ -2226,7 +2238,10 @@ window.TEAM6_DATA = {
         "baseLow": 66.06,
         "lastSwingLow": 66.68
       },
-      "catalyst": null,
+      "catalyst": {
+        "category": 5,
+        "researchedOn": "2026-12-12"
+      },
       "earnings": null,
       "breakDate": "2026-11-30",
       "barsSinceBreak": 9
@@ -2295,8 +2310,8 @@ window.TEAM6_DATA = {
     "B": 1,
     "blocked": 7,
     "post": 10,
-    "far": 38,
-    "noBase": 10,
+    "far": 39,
+    "noBase": 9,
     "noBars": 1
   },
   "noBars": [
@@ -2457,15 +2472,5 @@ window.TEAM6_DATA = {
     "watch": 4,
     "checked": 0,
     "errors": []
-  },
-  "deep_coverage": {
-    "done": 3,
-    "total": 3,
-    "cap": 17,
-    "pending": 0,
-    "failed": 0,
-    "carried": 0,
-    "ineligible": 0,
-    "note": "전 종목(3) 조사 완료"
   }
 };
