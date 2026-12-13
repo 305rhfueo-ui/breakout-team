@@ -1,5 +1,5 @@
 window.HOLDINGS_DATA = {
-  "updated": "2026-12-12T13:00:10.045Z",
+  "updated": "2026-12-13T22:10:10.940Z",
   "source": "trades.json",
   "sourceUrl": "https://305rhfueo-ui.github.io/trading-journal/",
   "holdings": [
@@ -7,6 +7,21 @@ window.HOLDINGS_DATA = {
       "ticker": "PLTR",
       "side": "long",
       "items": [
+        {
+          "type": "news",
+          "title": "Palantir Is Defying the Tech Sell-Off—and Its Growth Story Could Get Stronger",
+          "url": "https://www.nasdaq.com/articles/palantir-defying-tech-sell-and-its-growth-story-could-get-stronger",
+          "date": "2026-12-13",
+          "publisher": "MarketBeat",
+          "ko": "팔란티어, 기술주 약세 속에서도 올해 상승폭 유지",
+          "tone": "good",
+          "isNew": true,
+          "headline": "팔란티어, 기술주 약세 속에서도 올해 상승폭 유지",
+          "easy": "팔란티어 주가가 2026년 말이 다가오는 가운데 기술주 전반의 큰 변동성에도 연초 대비 소폭 오른 상태를 지키고 있다. 제목은 성장 스토리가 더 강해질 수 있다고 말한다. 다만 본문은 제공되지 않아 구체적인 이유와 수치는 기사 요약에 나오지 않았다.",
+          "whyMatters": "주가가 올라야 이익인 보유자에게는 시장 약세에도 버티고 있다는 점이 긍정적이다. 다만 상승폭이 크지 않고 근거를 확인하지 못했으니 이후 실적과 소식을 함께 볼 필요가 있다.",
+          "quote": null,
+          "read": false
+        },
         {
           "type": "news",
           "title": "Palantir's Stock Is Flat in 2026. Is It a Buy for 2027?",
