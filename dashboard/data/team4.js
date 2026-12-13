@@ -1,5 +1,5 @@
 window.TEAM4_DATA = {
-  "generated": "2026-12-13",
+  "generated": "2026-12-14",
   "filter": {
     "volXMin": 2,
     "volSurgeWkMin": 2,
@@ -74,6 +74,13 @@ window.TEAM4_DATA = {
         "carried": true
       },
       "yahooNews": [
+        {
+          "title": "Is Self-Improving AI an Investment Risk or Opportunity?",
+          "url": "https://finance.yahoo.com/technology/ai/articles/self-improving-ai-investment-risk-002802603.html",
+          "date": "2026-12-13",
+          "publisher": "Motley Fool",
+          "via": "Yahoo"
+        },
         {
           "title": "Shopify (SHOP) Jumps 10%, Is The Upside Already Priced In?",
           "url": "https://finance.yahoo.com/markets/stocks/articles/shopify-shop-jumps-10-upside-160742568.html",
@@ -199,36 +206,7 @@ window.TEAM4_DATA = {
         "researchedOn": "2026-12-12",
         "carried": true
       },
-      "yahooNews": [
-        {
-          "title": "Why Glaukos Stock Bumped Higher on a Lousy Thursday for the Market",
-          "url": "https://finance.yahoo.com/healthcare/articles/why-glaukos-stock-bumped-higher-013043098.html",
-          "date": "2026-12-11",
-          "publisher": "Motley Fool",
-          "via": "Yahoo"
-        },
-        {
-          "title": "Glaukos Granted Coverage for IDose TR Implant From Five Medicare Administrative Contractors",
-          "url": "https://finance.yahoo.com/healthcare/articles/glaukos-granted-coverage-idose-tr-185210438.html",
-          "date": "2026-12-10",
-          "publisher": "MT Newswires",
-          "via": "Yahoo"
-        },
-        {
-          "title": "Truist Adjusts PT on Glaukos to $322 From $255, Keeps Buy Rating",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/truist-adjusts-pt-glaukos-322-152952304.html",
-          "date": "2026-12-10",
-          "publisher": "MT Newswires",
-          "via": "Yahoo"
-        },
-        {
-          "title": "Needham Raises Price Target on Glaukos to $300 From $251, Keeps Buy Rating",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/needham-raises-price-target-glaukos-114611580.html",
-          "date": "2026-12-09",
-          "publisher": "MT Newswires",
-          "via": "Yahoo"
-        }
-      ]
+      "yahooNews": []
     },
     {
       "ticker": "FROG",
@@ -297,6 +275,13 @@ window.TEAM4_DATA = {
       },
       "yahooNews": [
         {
+          "title": "AI Safety Rules Are Creating New Demand For JFrog Stock And Its Peers",
+          "url": "https://finance.yahoo.com/technology/ai/articles/ai-safety-rules-creating-demand-170949350.html",
+          "date": "2026-12-13",
+          "publisher": "Simply Wall St.",
+          "via": "Yahoo"
+        },
+        {
           "title": "Jfrog Insider Sold Shares Worth $18,280,404, According to a Recent SEC Filing",
           "url": "https://finance.yahoo.com/markets/stocks/articles/jfrog-insider-sold-shares-worth-213719305.html",
           "date": "2026-12-03",
@@ -307,7 +292,7 @@ window.TEAM4_DATA = {
       "nameKo": "제이프로그",
       "nameEn": "JFROG LTD",
       "detail": {
-        "fetchedAt": "2026-12-13",
+        "fetchedAt": "2026-12-14",
         "nameKo": "제이프로그",
         "nameEn": "JFROG LTD",
         "financials": {
@@ -494,19 +479,19 @@ window.TEAM4_DATA = {
       },
       "kis": {
         "ticker": "FROG",
-        "fetchedAt": "2026-12-12",
+        "fetchedAt": "2026-12-14",
         "source": "한국투자증권 Open API",
-        "per": 577.61,
-        "pbr": 12.86,
+        "per": 574.72,
+        "pbr": 12.79,
         "eps": 0.18,
         "bps": 8.1,
         "shares": 124623000,
-        "marketCapM": 12986,
+        "marketCapM": 12921,
         "high52": 122.67,
         "high52Date": "2026-12-03",
         "low52": 34.05,
         "low52Date": "2026-02-24",
-        "last": 104.2,
+        "last": 103.68,
         "prevClose": 106.75,
         "nameKo": "제이프로그",
         "nameEn": "JFROG LTD",
@@ -547,7 +532,7 @@ window.TEAM4_DATA = {
       "estimates": {
         "ticker": "FROG",
         "url": "https://finance.yahoo.com/quote/FROG/analysis/",
-        "fetchedAt": "2026-12-12",
+        "fetchedAt": "2026-12-14",
         "source": "Yahoo Finance",
         "periods": [
           {
@@ -1052,7 +1037,7 @@ window.TEAM4_DATA = {
       "nameKo": "웨이스트 커넥션스",
       "nameEn": "WASTE CONNECTIONS INC (CA)",
       "detail": {
-        "fetchedAt": "2026-12-13",
+        "fetchedAt": "2026-12-14",
         "nameKo": "웨이스트 커넥션스",
         "nameEn": "WASTE CONNECTIONS INC (CA)",
         "financials": {
@@ -1227,7 +1212,7 @@ window.TEAM4_DATA = {
       },
       "kis": {
         "ticker": "WCN",
-        "fetchedAt": "2026-12-12",
+        "fetchedAt": "2026-12-14",
         "source": "한국투자증권 Open API",
         "per": 39.46,
         "pbr": 5.58,
@@ -1259,7 +1244,7 @@ window.TEAM4_DATA = {
       "estimates": {
         "ticker": "WCN",
         "url": "https://finance.yahoo.com/quote/WCN/analysis/",
-        "fetchedAt": "2026-12-12",
+        "fetchedAt": "2026-12-14",
         "source": "Yahoo Finance",
         "periods": [
           {
@@ -1792,7 +1777,7 @@ window.TEAM4_DATA = {
       "nameKo": "에어캡 홀딩스",
       "nameEn": "AERCAP HOLDINGS N.V.",
       "detail": {
-        "fetchedAt": "2026-12-13",
+        "fetchedAt": "2026-12-14",
         "nameKo": "에어캡 홀딩스",
         "nameEn": "AERCAP HOLDINGS N.V.",
         "financials": {
@@ -1877,7 +1862,7 @@ window.TEAM4_DATA = {
       },
       "kis": {
         "ticker": "AER",
-        "fetchedAt": "2026-12-12",
+        "fetchedAt": "2026-12-14",
         "source": "한국투자증권 Open API",
         "per": 8.68,
         "pbr": 1.4,
@@ -1909,7 +1894,7 @@ window.TEAM4_DATA = {
       "estimates": {
         "ticker": "AER",
         "url": "https://finance.yahoo.com/quote/AER/analysis/",
-        "fetchedAt": "2026-12-12",
+        "fetchedAt": "2026-12-14",
         "source": "Yahoo Finance",
         "periods": [
           {
@@ -2412,7 +2397,7 @@ window.TEAM4_DATA = {
       "nameKo": "로열 캐리비언 크루즈",
       "nameEn": "ROYAL CARIBBEAN GROUP",
       "detail": {
-        "fetchedAt": "2026-12-13",
+        "fetchedAt": "2026-12-14",
         "nameKo": "로열 캐리비언 크루즈",
         "nameEn": "ROYAL CARIBBEAN GROUP",
         "financials": {
@@ -2592,7 +2577,7 @@ window.TEAM4_DATA = {
               "analyst": "전규은",
               "title": "[로열 캐리비언 크루즈 (NYS:RCL)] 견조한 수요, 유가 정상화는 상방 시나리오",
               "summary": "- 여윳돈 200달러가 생기면 1순위 사용처는 여행(27%)이고, 경험소비 합계(64%)가 상품소비 (31%)의 약두배- 직전 실적 발표 이후 27년 항차 신규 예약은 10%대 후반 증가했고, 26·27년 누적 예약 포지션 모두 전년을 웃돌며 가격은 사상 최고- 27년 예상 연료 소비량의 53%를 톤당 약 405달러에 헤지. 3분기 실제 연료 단가(헤지 반영 후)가 톤당 778달러로 전년(694달러)보다 높아진 상황에서 연료비의 절반 이상을 현재 가격의 절반 수준에 묶어둠",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmzqimcegezclggcgxegei.pdf",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmzqimcegezclggcgxegek.pdf",
               "pages": "1"
             },
             {
@@ -2601,7 +2586,7 @@ window.TEAM4_DATA = {
               "analyst": "전규은",
               "title": "[로열 캐리비언 크루즈 (NYS:RCL)] 견조한 수요, 유가 정상화는 상방 시나리오",
               "summary": "- 크루즈, 전용 목적지(프라이빗 아일랜드), 육상 휴가를 아우르는 글로벌 휴가 기업- 100% 자회사인 로열캐리비안·셀러브리티·실버시 3개 브랜드와 TUI 크루즈 합작법인 지분 50%를 통해 약 70척의 선박으로 7대륙 1,000여 개 목적지 운항- 대중형(로열캐리비안)·프리미엄(셀러브리티)·럭셔리(실버시)로 가격대별 포트폴리오 구성. 고객의 약 절반이 재방문·40%가 로열티 회원. 브랜드간 등급·포인트 연동해 재구매 유도",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmkkxizqkxcxiggcgxegei.pdf",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmkkxizqkxcxiggcgxegek.pdf",
               "pages": "1"
             },
             {
@@ -2610,7 +2595,7 @@ window.TEAM4_DATA = {
               "analyst": "전규은",
               "title": "[로열 캐리비언 크루즈 (NYS:RCL)] 항로는 그대로, 속도는 하반기부터",
               "summary": "- 카니발(CCL)에 이어 견조한 수요 확인. 다가오는 Wave 시즌(연중 최대 예약 성수기로, 1~3월)을 거치며 주요 역풍은 27년에 걸쳐 완화될 전망- 매출 5,591백만달러(+8.8%YoY, 이하 전년대비), 조정 EPS 6.57달러 (+14.3%)로 각각 컨센서스 대비 -0.3%, +3.3%. Net Yield +0.6%(cc)로 가이던스를 60bp 상회, 유럽·카리브해 출항 임박 수요와 선내 매출 (+13.6%) 호조가 배경.- 카리브해 올인클루시브 리조트 업체 Sandals & Beaches 지분 50%를 약 30억달러에 인수. 고객 연간 휴가 지출 중 접근 비중을 20~25%→50%로 확대 전략(고객의 약 30%가 최근 2년 내 카리브해 올인클루시브 리조트 이용). 27년 초 거래 완료 예정",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmigglqecmmmkcgcgxegei.pdf",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmigglqecmmmkcgcgxegek.pdf",
               "pages": "4"
             },
             {
@@ -2619,7 +2604,7 @@ window.TEAM4_DATA = {
               "analyst": "김승혁",
               "title": "[로열 캐리비언 크루즈 (NYS:RCL)] ‘Q’와 ‘P’를 동시에 높이는 방법",
               "summary": "- 로열 캐리비언 크루즈는 세계 2위의 크루즈 운영사- FY4Q25 실적은 견조한 수요와 비용 효율화가 맞물려 시장 기대치를 상회- 높은 사전 예약률과 공급 및 수익성 동반 상승에 기반한 구조적 이익 성장을 전망",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqxmmmcimeqlkeggcgxegei.pdf",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqxmmmcimeqlkeggcgxegek.pdf",
               "pages": "5"
             }
           ]
@@ -2627,19 +2612,19 @@ window.TEAM4_DATA = {
       },
       "kis": {
         "ticker": "RCL",
-        "fetchedAt": "2026-12-12",
+        "fetchedAt": "2026-12-14",
         "source": "한국투자증권 Open API",
-        "per": 19.65,
-        "pbr": 7.58,
+        "per": 19.59,
+        "pbr": 7.56,
         "eps": 16.89,
         "bps": 43.79,
         "shares": 267471000,
-        "marketCapM": 88778,
+        "marketCapM": 88517,
         "high52": 350.5897,
         "high52Date": "2026-02-10",
         "low52": 222.22,
         "low52Date": "2026-09-23",
-        "last": 331.9179,
+        "last": 330.94,
         "prevClose": 326.47,
         "nameKo": "로열 캐리비언 크루즈",
         "nameEn": "ROYAL CARIBBEAN GROUP",
@@ -2708,7 +2693,7 @@ window.TEAM4_DATA = {
       "estimates": {
         "ticker": "RCL",
         "url": "https://finance.yahoo.com/quote/RCL/analysis/",
-        "fetchedAt": "2026-12-12",
+        "fetchedAt": "2026-12-14",
         "source": "Yahoo Finance",
         "periods": [
           {
@@ -2814,7 +2799,7 @@ window.TEAM4_DATA = {
             "d30": 0,
             "d90": 0.8,
             "ago90": 17.8,
-            "up7": 1,
+            "up7": 0,
             "up30": 23,
             "down7": 0,
             "down30": 1
@@ -3349,19 +3334,12 @@ window.TEAM4_DATA = {
           "date": "2026-11-30",
           "publisher": "Business Wire",
           "via": "Yahoo"
-        },
-        {
-          "title": "3 Biotech Stocks Trading At Least 73% Below Fair Value",
-          "url": "https://finance.yahoo.com/healthcare/articles/3-biotech-stocks-trading-least-081005663.html",
-          "date": "2026-11-28",
-          "publisher": "Simply Wall St.",
-          "via": "Yahoo"
         }
       ],
       "nameKo": "VERADERMICS INC",
       "nameEn": "VERADERMICS INC",
       "detail": {
-        "fetchedAt": "2026-12-13",
+        "fetchedAt": "2026-12-14",
         "nameKo": "VERADERMICS INC",
         "nameEn": "VERADERMICS INC",
         "financialsError": "매출 태그 없음",
@@ -3479,7 +3457,7 @@ window.TEAM4_DATA = {
               "analyst": "이희영",
               "title": "[VERADERMICS INC (NYS:MANE)] 확실한 효과, 관건은 약가",
               "summary": "- 남성 탈모 임상 2건 연속 성공, 위약 대비 모발 수 +22.0~29.9개/cm²- 2H26 12개월 장기 데이터, 1H27 여성 탈모 2/3상 결과 발표- 출시 후 관건은 약가와 처방 추이",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmixlmkiizgemegcgxegei.pdf",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmixlmkiizgemegcgxegek.pdf",
               "pages": "14"
             }
           ]
@@ -3487,19 +3465,19 @@ window.TEAM4_DATA = {
       },
       "kis": {
         "ticker": "MANE",
-        "fetchedAt": "2026-12-12",
+        "fetchedAt": "2026-12-14",
         "source": "한국투자증권 Open API",
-        "per": 49.63,
-        "pbr": 6.89,
+        "per": 48.6,
+        "pbr": 6.74,
         "eps": 2.62,
         "bps": 18.88,
         "shares": 42195473,
-        "marketCapM": 5485,
+        "marketCapM": 5371,
         "high52": 156.63,
         "high52Date": "2026-11-11",
         "low52": 32,
         "low52Date": "2026-02-04",
-        "last": 130,
+        "last": 127.3,
         "prevClose": 123.78,
         "nameKo": "VERADERMICS INC",
         "nameEn": "VERADERMICS INC",
@@ -3533,7 +3511,7 @@ window.TEAM4_DATA = {
       "estimates": {
         "ticker": "MANE",
         "url": "https://finance.yahoo.com/quote/MANE/analysis/",
-        "fetchedAt": "2026-12-12",
+        "fetchedAt": "2026-12-14",
         "source": "Yahoo Finance",
         "periods": [
           {
@@ -3970,45 +3948,31 @@ window.TEAM4_DATA = {
       },
       "yahooNews": [
         {
+          "title": "Marathon Petroleum (MPC) Dropped, So What Is Driving Attention Now?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/marathon-petroleum-mpc-dropped-driving-090713248.html",
+          "date": "2026-12-13",
+          "publisher": "Simply Wall St.",
+          "via": "Yahoo"
+        },
+        {
+          "title": "Marathon Petroleum (MPC) Stock May Be Undervalued Given Its Earnings Power",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/marathon-petroleum-mpc-stock-may-070825413.html",
+          "date": "2026-12-13",
+          "publisher": "Simply Wall St.",
+          "via": "Yahoo"
+        },
+        {
           "title": "A Looming $1.4 Billion Debt Maturity Tests Icahn’s Two-Stock Strategy",
           "url": "https://finance.yahoo.com/markets/stocks/articles/looming-1-4-billion-debt-130943125.html",
           "date": "2026-12-11",
           "publisher": "24/7 Wall St.",
-          "via": "Yahoo"
-        },
-        {
-          "title": "TD Cowen’s Top Refining Pick: Marathon Petroleum",
-          "url": "https://finance.yahoo.com/energy/articles/td-cowen-top-refining-pick-141510299.html",
-          "date": "2026-12-09",
-          "publisher": "Investing.com",
-          "via": "Yahoo"
-        },
-        {
-          "title": "Marathon Petroleum Corporation (MPC) Is a Trending Stock: Facts to Know Before Betting on It",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/marathon-petroleum-corporation-mpc-trending-130003243.html",
-          "date": "2026-12-09",
-          "publisher": "Zacks",
-          "via": "Yahoo"
-        },
-        {
-          "title": "BMO Capital Markets Adjusts Price Target on Marathon Petroleum to $425 From $450",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/bmo-capital-markets-adjusts-price-115530903.html",
-          "date": "2026-12-07",
-          "publisher": "MT Newswires",
-          "via": "Yahoo"
-        },
-        {
-          "title": "Is Marathon Petroleum Stock Outperforming the Nasdaq?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/marathon-petroleum-stock-outperforming-nasdaq-063619829.html",
-          "date": "2026-12-07",
-          "publisher": "Barchart",
           "via": "Yahoo"
         }
       ],
       "nameKo": "매러선 페트롤리엄",
       "nameEn": "MARATHON PETROLEUM CORP",
       "detail": {
-        "fetchedAt": "2026-12-13",
+        "fetchedAt": "2026-12-14",
         "nameKo": "매러선 페트롤리엄",
         "nameEn": "MARATHON PETROLEUM CORP",
         "financials": {
@@ -4173,7 +4137,7 @@ window.TEAM4_DATA = {
               "analyst": "노우호",
               "title": "[매러선 페트롤리엄 (NYS:MPC)] 베네수엘라 증질유 처리에 특화된 미국 정유사",
               "summary": "- 2026년 1월 미국 트럼프 행정부는 베네수엘라 석유 재건 사업을 전격 결정 및 관련 기업들에 투자 독려 중- 기존 베네수엘라→ 중국으로 판매되던 원유(40만배럴/일)이 미국 걸프만 지역으로 수출될 수 있어- 2026년 연초 미국의 베네수엘라 원유 수출 주도권 확보 및 재건 이후의 긍정적 효과를 고민해야할 시점",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqxmckecqxgkcxmgcgxegei.pdf",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqxmckecqxgkcxmgcgxegek.pdf",
               "pages": "1"
             }
           ]
@@ -4181,19 +4145,19 @@ window.TEAM4_DATA = {
       },
       "kis": {
         "ticker": "MPC",
-        "fetchedAt": "2026-12-12",
+        "fetchedAt": "2026-12-14",
         "source": "한국투자증권 Open API",
-        "per": 6.83,
-        "pbr": 4.14,
+        "per": 6.8,
+        "pbr": 4.12,
         "eps": 51.12,
         "bps": 84.4,
         "shares": 272282000,
-        "marketCapM": 95029,
+        "marketCapM": 94675,
         "high52": 492.6062,
         "high52Date": "2026-10-19",
         "low52": 159.6264,
         "low52Date": "2025-12-31",
-        "last": 349.01,
+        "last": 347.71,
         "prevClose": 358.23,
         "nameKo": "매러선 페트롤리엄",
         "nameEn": "MARATHON PETROLEUM CORP",
@@ -4262,7 +4226,7 @@ window.TEAM4_DATA = {
       "estimates": {
         "ticker": "MPC",
         "url": "https://finance.yahoo.com/quote/MPC/analysis/",
-        "fetchedAt": "2026-12-12",
+        "fetchedAt": "2026-12-14",
         "source": "Yahoo Finance",
         "periods": [
           {
@@ -4341,8 +4305,8 @@ window.TEAM4_DATA = {
             "d90": 57.4,
             "ago90": 12.45,
             "up7": 0,
-            "up30": 8,
-            "down7": 3,
+            "up30": 2,
+            "down7": 2,
             "down30": 5
           },
           {
@@ -4356,7 +4320,7 @@ window.TEAM4_DATA = {
             "ago90": 7.86,
             "up7": 0,
             "up30": 1,
-            "down7": 3,
+            "down7": 1,
             "down30": 10
           },
           {
@@ -4370,7 +4334,7 @@ window.TEAM4_DATA = {
             "ago90": 53.78,
             "up7": 0,
             "up30": 9,
-            "down7": 3,
+            "down7": 2,
             "down30": 4
           },
           {
@@ -4382,10 +4346,10 @@ window.TEAM4_DATA = {
             "d30": -11.6,
             "d90": 44.1,
             "ago90": 37.7,
-            "up7": 0,
-            "up30": 3,
-            "down7": 3,
-            "down30": 10
+            "up7": 1,
+            "up30": 2,
+            "down7": 1,
+            "down30": 9
           }
         ],
         "surprises": [
@@ -4423,9 +4387,9 @@ window.TEAM4_DATA = {
           "upgrades": 0,
           "downgrades": 2,
           "initiations": 0,
-          "ptRaised": 14,
+          "ptRaised": 12,
           "ptLowered": 4,
-          "total": 19,
+          "total": 17,
           "recent": [
             {
               "date": "2026-12-03",
@@ -4751,6 +4715,48 @@ window.TEAM4_DATA = {
       },
       "yahooNews": [
         {
+          "title": "Palo Alto and Cloudflare Are “the Next Generation AI Based Security,” per Ted Mortonson. Money Is Following",
+          "url": "https://finance.yahoo.com/technology/ai/articles/palo-alto-cloudflare-next-generation-215858186.html",
+          "date": "2026-12-13",
+          "publisher": "TIKR",
+          "via": "Yahoo"
+        },
+        {
+          "title": "The scariest thing about AI is that it finds ways to cheat: Richard Socher",
+          "url": "https://finance.yahoo.com/technology/article/the-scariest-thing-about-ai-is-that-it-finds-ways-to-cheat-richard-socher-160526966.html",
+          "date": "2026-12-13",
+          "publisher": "Yahoo Finance",
+          "via": "Yahoo"
+        },
+        {
+          "title": "Cloudflare (NET) Stock Gets Fair Value Bump As Analysts Debate AI And Security Upside",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/cloudflare-net-stock-gets-fair-020706619.html",
+          "date": "2026-12-13",
+          "publisher": "Simply Wall St.",
+          "via": "Yahoo"
+        },
+        {
+          "title": "Jefferies Just Upgraded Cloudflare With a $500 Target. Here’s What Changed",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/jefferies-just-upgraded-cloudflare-500-215028939.html",
+          "date": "2026-12-12",
+          "publisher": "TIKR",
+          "via": "Yahoo"
+        },
+        {
+          "title": "3 Cybersecurity Stocks to Buy Now for an Era of Post-Quantum Cryptography",
+          "url": "https://finance.yahoo.com/technology/ai/articles/3-cybersecurity-stocks-buy-now-170002456.html",
+          "date": "2026-12-12",
+          "publisher": "Barchart",
+          "via": "Yahoo"
+        },
+        {
+          "title": "As Cloudflare Teams Up With Nebius, Here’s How You Should Play NET Stock Now",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/cloudflare-teams-nebius-play-net-203755004.html",
+          "date": "2026-12-11",
+          "publisher": "Barchart",
+          "via": "Yahoo"
+        },
+        {
           "title": "Cloudflare is at a growth inflection point driven by AI demand, Jefferies says",
           "url": "https://finance.yahoo.com/technology/ai/articles/cloudflare-growth-inflection-point-driven-163200163.html",
           "date": "2026-12-11",
@@ -4763,26 +4769,12 @@ window.TEAM4_DATA = {
           "date": "2026-12-11",
           "publisher": "24/7 Wall St.",
           "via": "Yahoo"
-        },
-        {
-          "title": "Jefferies upgrades ’AI winner’ Cloudflare to Buy",
-          "url": "https://finance.yahoo.com/technology/ai/articles/jefferies-upgrades-ai-winner-cloudflare-151447693.html",
-          "date": "2026-12-11",
-          "publisher": "Investing.com",
-          "via": "Yahoo"
-        },
-        {
-          "title": "Updating Cryptography Will Be “Like a Y2K Event,” Says Palo Alto’s CEO. Security Budgets Get a Push",
-          "url": "https://finance.yahoo.com/technology/articles/updating-cryptography-y2k-event-says-150642399.html",
-          "date": "2026-12-11",
-          "publisher": "TIKR",
-          "via": "Yahoo"
         }
       ],
       "nameKo": "클라우드플레어",
       "nameEn": "CLOUDFLARE INC",
       "detail": {
-        "fetchedAt": "2026-12-13",
+        "fetchedAt": "2026-12-14",
         "nameKo": "클라우드플레어",
         "nameEn": "CLOUDFLARE INC",
         "financials": {
@@ -4953,19 +4945,19 @@ window.TEAM4_DATA = {
       },
       "kis": {
         "ticker": "NET",
-        "fetchedAt": "2026-12-12",
+        "fetchedAt": "2026-12-14",
         "source": "한국투자증권 Open API",
-        "per": 462.12,
-        "pbr": 76.23,
+        "per": 458.75,
+        "pbr": 75.68,
         "eps": 0.67,
         "bps": 4.09,
         "shares": 322619000,
-        "marketCapM": 100560,
+        "marketCapM": 99828,
         "high52": 389,
         "high52Date": "2026-12-03",
         "low52": 158.83,
         "low52Date": "2026-02-23",
-        "last": 311.7,
+        "last": 309.43,
         "prevClose": 330.87,
         "nameKo": "클라우드플레어",
         "nameEn": "CLOUDFLARE INC",
@@ -5034,7 +5026,7 @@ window.TEAM4_DATA = {
       "estimates": {
         "ticker": "NET",
         "url": "https://finance.yahoo.com/quote/NET/analysis/",
-        "fetchedAt": "2026-12-12",
+        "fetchedAt": "2026-12-14",
         "source": "Yahoo Finance",
         "periods": [
           {
@@ -5154,7 +5146,7 @@ window.TEAM4_DATA = {
             "d30": 1.1,
             "d90": 11.5,
             "ago90": 1.68,
-            "up7": 30,
+            "up7": 1,
             "up30": 30,
             "down7": 0,
             "down30": 0
@@ -5518,7 +5510,7 @@ window.TEAM4_DATA = {
       "nameKo": "타서스 파머슈티컬스",
       "nameEn": "TARSUS PHARMACEUTICALS INC",
       "detail": {
-        "fetchedAt": "2026-12-13",
+        "fetchedAt": "2026-12-14",
         "nameKo": "타서스 파머슈티컬스",
         "nameEn": "TARSUS PHARMACEUTICALS INC",
         "financials": {
@@ -5710,7 +5702,7 @@ window.TEAM4_DATA = {
       },
       "kis": {
         "ticker": "TARS",
-        "fetchedAt": "2026-12-12",
+        "fetchedAt": "2026-12-14",
         "source": "한국투자증권 Open API",
         "per": 4.95,
         "pbr": 35.58,
@@ -5734,7 +5726,7 @@ window.TEAM4_DATA = {
       "estimates": {
         "ticker": "TARS",
         "url": "https://finance.yahoo.com/quote/TARS/analysis/",
-        "fetchedAt": "2026-12-12",
+        "fetchedAt": "2026-12-14",
         "source": "Yahoo Finance",
         "periods": [
           {
@@ -6152,7 +6144,7 @@ window.TEAM4_DATA = {
       "nameKo": "처칠 다운스",
       "nameEn": "CHURCHILL DOWNS INC",
       "detail": {
-        "fetchedAt": "2026-12-13",
+        "fetchedAt": "2026-12-14",
         "nameKo": "처칠 다운스",
         "nameEn": "CHURCHILL DOWNS INC",
         "financials": {
@@ -6343,7 +6335,7 @@ window.TEAM4_DATA = {
       },
       "kis": {
         "ticker": "CHDN",
-        "fetchedAt": "2026-12-12",
+        "fetchedAt": "2026-12-14",
         "source": "한국투자증권 Open API",
         "per": 14.37,
         "pbr": 4.63,
@@ -6389,7 +6381,7 @@ window.TEAM4_DATA = {
       "estimates": {
         "ticker": "CHDN",
         "url": "https://finance.yahoo.com/quote/CHDN/analysis/",
-        "fetchedAt": "2026-12-12",
+        "fetchedAt": "2026-12-14",
         "source": "Yahoo Finance",
         "periods": [
           {
@@ -6963,19 +6955,12 @@ window.TEAM4_DATA = {
           "date": "2026-12-07",
           "publisher": "MT Newswires",
           "via": "Yahoo"
-        },
-        {
-          "title": "A $6.9 Billion Fund Bought These 3 Dividend Stocks Last Quarter",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/6-9-billion-fund-bought-133555308.html",
-          "date": "2026-12-06",
-          "publisher": "TIKR",
-          "via": "Yahoo"
         }
       ],
       "nameKo": "필립스 66",
       "nameEn": "PHILLIPS 66",
       "detail": {
-        "fetchedAt": "2026-12-13",
+        "fetchedAt": "2026-12-14",
         "nameKo": "필립스 66",
         "nameEn": "PHILLIPS 66",
         "financials": {
@@ -7138,19 +7123,19 @@ window.TEAM4_DATA = {
       },
       "kis": {
         "ticker": "PSX",
-        "fetchedAt": "2026-12-12",
+        "fetchedAt": "2026-12-14",
         "source": "한국투자증권 Open API",
-        "per": 7.52,
-        "pbr": 2.68,
+        "per": 7.55,
+        "pbr": 2.69,
         "eps": 31.32,
         "bps": 88.01,
         "shares": 390072000,
-        "marketCapM": 91862,
+        "marketCapM": 92221,
         "high52": 297.8622,
         "high52Date": "2026-10-19",
         "low52": 123.9173,
         "low52Date": "2025-12-29",
-        "last": 235.5,
+        "last": 236.42,
         "prevClose": 246.03,
         "nameKo": "필립스 66",
         "nameEn": "PHILLIPS 66",
@@ -7212,7 +7197,7 @@ window.TEAM4_DATA = {
       "estimates": {
         "ticker": "PSX",
         "url": "https://finance.yahoo.com/quote/PSX/analysis/",
-        "fetchedAt": "2026-12-12",
+        "fetchedAt": "2026-12-14",
         "source": "Yahoo Finance",
         "periods": [
           {
@@ -7291,9 +7276,9 @@ window.TEAM4_DATA = {
             "d90": 49.2,
             "ago90": 7.01,
             "up7": 0,
-            "up30": 11,
-            "down7": 2,
-            "down30": 6
+            "up30": 3,
+            "down7": 1,
+            "down30": 4
           },
           {
             "period": "+1q",
@@ -7305,9 +7290,9 @@ window.TEAM4_DATA = {
             "d90": 51,
             "ago90": 4.92,
             "up7": 0,
-            "up30": 8,
+            "up30": 3,
             "down7": 2,
-            "down30": 5
+            "down30": 3
           },
           {
             "period": "0y",
@@ -7319,9 +7304,9 @@ window.TEAM4_DATA = {
             "d90": 23.9,
             "ago90": 27.59,
             "up7": 0,
-            "up30": 11,
+            "up30": 4,
             "down7": 2,
-            "down30": 4
+            "down30": 3
           },
           {
             "period": "+1y",
@@ -7333,9 +7318,9 @@ window.TEAM4_DATA = {
             "d90": 30.8,
             "ago90": 22.65,
             "up7": 0,
-            "up30": 11,
+            "up30": 5,
             "down7": 2,
-            "down30": 6
+            "down30": 3
           }
         ],
         "surprises": [
@@ -7373,9 +7358,9 @@ window.TEAM4_DATA = {
           "upgrades": 2,
           "downgrades": 1,
           "initiations": 0,
-          "ptRaised": 17,
+          "ptRaised": 15,
           "ptLowered": 0,
-          "total": 17,
+          "total": 15,
           "recent": [
             {
               "date": "2026-12-02",
@@ -7732,7 +7717,7 @@ window.TEAM4_DATA = {
       "nameKo": "팔벨라 테라퓨틱스",
       "nameEn": "PALVELLA THERAPEUTICS INC",
       "detail": {
-        "fetchedAt": "2026-12-13",
+        "fetchedAt": "2026-12-14",
         "nameKo": "팔벨라 테라퓨틱스",
         "nameEn": "PALVELLA THERAPEUTICS INC",
         "financials": {
@@ -7924,19 +7909,19 @@ window.TEAM4_DATA = {
       },
       "kis": {
         "ticker": "PVLA",
-        "fetchedAt": "2026-12-12",
+        "fetchedAt": "2026-12-14",
         "source": "한국투자증권 Open API",
-        "per": 30.26,
-        "pbr": 13.34,
+        "per": 29.67,
+        "pbr": 13.08,
         "eps": 5.51,
         "bps": 12.49,
         "shares": 14618500,
-        "marketCapM": 2435,
+        "marketCapM": 2388,
         "high52": 179.95,
         "high52Date": "2026-11-09",
         "low52": 72.225,
         "low52Date": "2026-01-30",
-        "last": 166.6,
+        "last": 163.35,
         "prevClose": 153.73,
         "nameKo": "팔벨라 테라퓨틱스",
         "nameEn": "PALVELLA THERAPEUTICS INC",
@@ -7956,7 +7941,7 @@ window.TEAM4_DATA = {
       "estimates": {
         "ticker": "PVLA",
         "url": "https://finance.yahoo.com/quote/PVLA/analysis/",
-        "fetchedAt": "2026-12-12",
+        "fetchedAt": "2026-12-14",
         "source": "Yahoo Finance",
         "periods": [
           {
@@ -7986,7 +7971,7 @@ window.TEAM4_DATA = {
             "epsGrowth": -72.2,
             "epsCur": "USD",
             "rev": 0,
-            "revAnalysts": 7,
+            "revAnalysts": 8,
             "revYearAgo": 0,
             "revGrowth": 0,
             "revCur": "USD"
@@ -8010,14 +7995,14 @@ window.TEAM4_DATA = {
           {
             "period": "+1y",
             "endDate": "2027-12-31",
-            "eps": -7.69,
+            "eps": -7.74,
             "epsLow": -12.71,
             "epsHigh": -3.58,
             "epsYearAgo": -6.23,
             "epsAnalysts": 11,
-            "epsGrowth": -23.5,
+            "epsGrowth": -24.3,
             "epsCur": "USD",
-            "rev": 22943470,
+            "rev": 22319870,
             "revAnalysts": 15,
             "revYearAgo": 0,
             "revGrowth": 0,
@@ -8044,8 +8029,8 @@ window.TEAM4_DATA = {
             "endDate": "2027-03-31",
             "cur": "USD",
             "now": -2.07,
-            "d7": -1.6,
-            "d30": 5.4,
+            "d7": 0,
+            "d30": -1.6,
             "d90": 9.1,
             "ago90": -2.27,
             "up7": 0,
@@ -8071,10 +8056,10 @@ window.TEAM4_DATA = {
             "period": "+1y",
             "endDate": "2027-12-31",
             "cur": "USD",
-            "now": -7.69,
-            "d7": -0.4,
-            "d30": 3.6,
-            "d90": -2.6,
+            "now": -7.74,
+            "d7": -0.6,
+            "d30": -1,
+            "d90": -3.3,
             "ago90": -7.5,
             "up7": 3,
             "up30": 4,
@@ -8554,7 +8539,7 @@ window.TEAM4_DATA = {
       "nameKo": "센시언트 테크놀로지스",
       "nameEn": "SENSIENT TECHNOLOGIES CORP",
       "detail": {
-        "fetchedAt": "2026-12-13",
+        "fetchedAt": "2026-12-14",
         "nameKo": "센시언트 테크놀로지스",
         "nameEn": "SENSIENT TECHNOLOGIES CORP",
         "financials": {
@@ -8744,7 +8729,7 @@ window.TEAM4_DATA = {
       },
       "kis": {
         "ticker": "SXT",
-        "fetchedAt": "2026-12-12",
+        "fetchedAt": "2026-12-14",
         "source": "한국투자증권 Open API",
         "per": 32.88,
         "pbr": 4.31,
@@ -8768,7 +8753,7 @@ window.TEAM4_DATA = {
       "estimates": {
         "ticker": "SXT",
         "url": "https://finance.yahoo.com/quote/SXT/analysis/",
-        "fetchedAt": "2026-12-12",
+        "fetchedAt": "2026-12-14",
         "source": "Yahoo Finance",
         "periods": [
           {
@@ -9162,6 +9147,13 @@ window.TEAM4_DATA = {
       },
       "yahooNews": [
         {
+          "title": "How Many Shares of American Water Works or American States Water Pay $1,000 a Month in Dividends?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/many-shares-american-water-works-230612593.html",
+          "date": "2026-12-12",
+          "publisher": "TIKR",
+          "via": "Yahoo"
+        },
+        {
           "title": "How Many Shares of Essential Utilities, American Water Works or American States Water Pay $1,000 a Month in Dividends?",
           "url": "https://finance.yahoo.com/markets/stocks/articles/many-shares-essential-utilities-american-213625659.html",
           "date": "2026-12-11",
@@ -9179,7 +9171,7 @@ window.TEAM4_DATA = {
       "nameKo": "아메리칸 스테이츠 워터",
       "nameEn": "AMERICAN STATES WATER CO",
       "detail": {
-        "fetchedAt": "2026-12-13",
+        "fetchedAt": "2026-12-14",
         "nameKo": "아메리칸 스테이츠 워터",
         "nameEn": "AMERICAN STATES WATER CO",
         "financials": {
@@ -9349,7 +9341,7 @@ window.TEAM4_DATA = {
       },
       "kis": {
         "ticker": "AWR",
-        "fetchedAt": "2026-12-12",
+        "fetchedAt": "2026-12-14",
         "source": "한국투자증권 Open API",
         "per": 25.24,
         "pbr": 3.2,
@@ -9373,7 +9365,7 @@ window.TEAM4_DATA = {
       "estimates": {
         "ticker": "AWR",
         "url": "https://finance.yahoo.com/quote/AWR/analysis/",
-        "fetchedAt": "2026-12-12",
+        "fetchedAt": "2026-12-14",
         "source": "Yahoo Finance",
         "periods": [
           {
@@ -9839,19 +9831,12 @@ window.TEAM4_DATA = {
           "date": "2026-12-09",
           "publisher": "MT Newswires",
           "via": "Yahoo"
-        },
-        {
-          "title": "Truist Securities Adjusts Price Target on AutoZone to $3,593 From $3,648, Keeps Buy Rating",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/truist-securities-adjusts-price-target-101336283.html",
-          "date": "2026-12-09",
-          "publisher": "MT Newswires",
-          "via": "Yahoo"
         }
       ],
       "nameKo": "오토존",
       "nameEn": "AUTOZONE INC",
       "detail": {
-        "fetchedAt": "2026-12-13",
+        "fetchedAt": "2026-12-14",
         "nameKo": "오토존",
         "nameEn": "AUTOZONE INC",
         "financials": {
@@ -10040,7 +10025,7 @@ window.TEAM4_DATA = {
       },
       "kis": {
         "ticker": "AZO",
-        "fetchedAt": "2026-12-12",
+        "fetchedAt": "2026-12-14",
         "source": "한국투자증권 Open API",
         "per": 19.88,
         "pbr": 0,
@@ -10072,18 +10057,18 @@ window.TEAM4_DATA = {
       "estimates": {
         "ticker": "AZO",
         "url": "https://finance.yahoo.com/quote/AZO/analysis/",
-        "fetchedAt": "2026-12-12",
+        "fetchedAt": "2026-12-14",
         "source": "Yahoo Finance",
         "periods": [
           {
             "period": "0q",
             "endDate": "2027-02-28",
-            "eps": 30.15,
-            "epsLow": 28.38,
-            "epsHigh": 31.91,
+            "eps": 35.14,
+            "epsLow": 31.47,
+            "epsHigh": 38.86,
             "epsYearAgo": 27.63,
-            "epsAnalysts": 22,
-            "epsGrowth": 9.1,
+            "epsAnalysts": 23,
+            "epsGrowth": 27.2,
             "epsCur": "USD",
             "rev": 4534964870,
             "revAnalysts": 23,
@@ -10145,15 +10130,15 @@ window.TEAM4_DATA = {
             "period": "0q",
             "endDate": "2027-02-28",
             "cur": "USD",
-            "now": 30.15,
-            "d7": -4.4,
-            "d30": -4.8,
-            "d90": -6.4,
-            "ago90": 32.22,
+            "now": 35.14,
+            "d7": -0.5,
+            "d30": -0.7,
+            "d90": -7.7,
+            "ago90": 38.09,
             "up7": 0,
-            "up30": 0,
-            "down7": 1,
-            "down30": 1
+            "up30": 1,
+            "down7": 3,
+            "down30": 2
           },
           {
             "period": "+1q",
@@ -10166,8 +10151,8 @@ window.TEAM4_DATA = {
             "ago90": 42.43,
             "up7": 0,
             "up30": 0,
-            "down7": 1,
-            "down30": 1
+            "down7": 3,
+            "down30": 3
           },
           {
             "period": "0y",
@@ -10180,8 +10165,8 @@ window.TEAM4_DATA = {
             "ago90": 174.76,
             "up7": 0,
             "up30": 0,
-            "down7": 1,
-            "down30": 1
+            "down7": 3,
+            "down30": 3
           },
           {
             "period": "+1y",
@@ -10192,10 +10177,10 @@ window.TEAM4_DATA = {
             "d30": -1.4,
             "d90": -3.6,
             "ago90": 195.07,
-            "up7": 0,
-            "up30": 0,
-            "down7": 1,
-            "down30": 1
+            "up7": 1,
+            "up30": 1,
+            "down7": 3,
+            "down30": 4
           }
         ],
         "surprises": [
@@ -10214,13 +10199,6 @@ window.TEAM4_DATA = {
             "cur": "USD"
           },
           {
-            "quarter": "2026-05-31",
-            "actual": 38.07,
-            "estimate": 36.17,
-            "surprisePct": 5.3,
-            "cur": "USD"
-          },
-          {
             "quarter": "2026-02-28",
             "actual": 27.63,
             "estimate": 27.29,
@@ -10228,14 +10206,14 @@ window.TEAM4_DATA = {
             "cur": "USD"
           }
         ],
-        "beats": 4,
+        "beats": 3,
         "ratings": {
           "upgrades": 0,
           "downgrades": 0,
           "initiations": 2,
           "ptRaised": 3,
-          "ptLowered": 19,
-          "total": 25,
+          "ptLowered": 18,
+          "total": 24,
           "recent": [
             {
               "date": "2026-12-10",
@@ -10584,7 +10562,7 @@ window.TEAM4_DATA = {
       "nameKo": "힌지 헬스",
       "nameEn": "HINGE HEALTH INC",
       "detail": {
-        "fetchedAt": "2026-12-13",
+        "fetchedAt": "2026-12-14",
         "nameKo": "힌지 헬스",
         "nameEn": "HINGE HEALTH INC",
         "financials": {
@@ -10764,19 +10742,19 @@ window.TEAM4_DATA = {
       },
       "kis": {
         "ticker": "HNGE",
-        "fetchedAt": "2026-12-12",
+        "fetchedAt": "2026-12-14",
         "source": "한국투자증권 Open API",
-        "per": 58.68,
-        "pbr": 31.6,
+        "per": 57.95,
+        "pbr": 31.21,
         "eps": 1.99,
         "bps": 3.69,
         "shares": 68485050,
-        "marketCapM": 7979,
+        "marketCapM": 7880,
         "high52": 126.4,
         "high52Date": "2026-11-11",
         "low52": 30.08,
         "low52Date": "2026-02-09",
-        "last": 116.5,
+        "last": 115.06,
         "prevClose": 118.52,
         "nameKo": "힌지 헬스",
         "nameEn": "HINGE HEALTH INC",
@@ -10810,7 +10788,7 @@ window.TEAM4_DATA = {
       "estimates": {
         "ticker": "HNGE",
         "url": "https://finance.yahoo.com/quote/HNGE/analysis/",
-        "fetchedAt": "2026-12-12",
+        "fetchedAt": "2026-12-14",
         "source": "Yahoo Finance",
         "periods": [
           {
@@ -11286,7 +11264,7 @@ window.TEAM4_DATA = {
       "nameKo": "셰프스 웨어하우스",
       "nameEn": "CHEFS WAREHOUSE INC",
       "detail": {
-        "fetchedAt": "2026-12-13",
+        "fetchedAt": "2026-12-14",
         "nameKo": "셰프스 웨어하우스",
         "nameEn": "CHEFS WAREHOUSE INC",
         "financials": {
@@ -11470,7 +11448,7 @@ window.TEAM4_DATA = {
       },
       "kis": {
         "ticker": "CHEF",
-        "fetchedAt": "2026-12-12",
+        "fetchedAt": "2026-12-14",
         "source": "한국투자증권 Open API",
         "per": 46.97,
         "pbr": 6.49,
@@ -11502,7 +11480,7 @@ window.TEAM4_DATA = {
       "estimates": {
         "ticker": "CHEF",
         "url": "https://finance.yahoo.com/quote/CHEF/analysis/",
-        "fetchedAt": "2026-12-12",
+        "fetchedAt": "2026-12-14",
         "source": "Yahoo Finance",
         "periods": [
           {
@@ -12118,7 +12096,7 @@ window.TEAM4_DATA = {
       "nameKo": "베리스크 애널리틱스",
       "nameEn": "VERISK ANALYTICS INC",
       "detail": {
-        "fetchedAt": "2026-12-13",
+        "fetchedAt": "2026-12-14",
         "nameKo": "베리스크 애널리틱스",
         "nameEn": "VERISK ANALYTICS INC",
         "financials": {
@@ -12306,7 +12284,7 @@ window.TEAM4_DATA = {
       },
       "kis": {
         "ticker": "VRSK",
-        "fetchedAt": "2026-12-12",
+        "fetchedAt": "2026-12-14",
         "source": "한국투자증권 Open API",
         "per": 32.01,
         "pbr": 0,
@@ -12345,7 +12323,7 @@ window.TEAM4_DATA = {
       "estimates": {
         "ticker": "VRSK",
         "url": "https://finance.yahoo.com/quote/VRSK/analysis/",
-        "fetchedAt": "2026-12-12",
+        "fetchedAt": "2026-12-14",
         "source": "Yahoo Finance",
         "periods": [
           {
@@ -12887,7 +12865,7 @@ window.TEAM4_DATA = {
       "nameKo": "튜터 페리니",
       "nameEn": "TUTOR PERINI CORP",
       "detail": {
-        "fetchedAt": "2026-12-13",
+        "fetchedAt": "2026-12-14",
         "nameKo": "튜터 페리니",
         "nameEn": "TUTOR PERINI CORP",
         "financials": {
@@ -13075,7 +13053,7 @@ window.TEAM4_DATA = {
       },
       "kis": {
         "ticker": "TPC",
-        "fetchedAt": "2026-12-12",
+        "fetchedAt": "2026-12-14",
         "source": "한국투자증권 Open API",
         "per": 37.09,
         "pbr": 3.94,
@@ -13099,7 +13077,7 @@ window.TEAM4_DATA = {
       "estimates": {
         "ticker": "TPC",
         "url": "https://finance.yahoo.com/quote/TPC/analysis/",
-        "fetchedAt": "2026-12-12",
+        "fetchedAt": "2026-12-14",
         "source": "Yahoo Finance",
         "periods": [
           {
@@ -13521,7 +13499,7 @@ window.TEAM4_DATA = {
       "nameKo": "호킨스",
       "nameEn": "HAWKINS INC",
       "detail": {
-        "fetchedAt": "2026-12-13",
+        "fetchedAt": "2026-12-14",
         "nameKo": "호킨스",
         "nameEn": "HAWKINS INC",
         "financials": {
@@ -13703,7 +13681,7 @@ window.TEAM4_DATA = {
       },
       "kis": {
         "ticker": "HWKN",
-        "fetchedAt": "2026-12-12",
+        "fetchedAt": "2026-12-14",
         "source": "한국투자증권 Open API",
         "per": 36.54,
         "pbr": 5.52,
@@ -13727,7 +13705,7 @@ window.TEAM4_DATA = {
       "estimates": {
         "ticker": "HWKN",
         "url": "https://finance.yahoo.com/quote/HWKN/analysis/",
-        "fetchedAt": "2026-12-12",
+        "fetchedAt": "2026-12-14",
         "source": "Yahoo Finance",
         "periods": [
           {
@@ -14328,6 +14306,13 @@ window.TEAM4_DATA = {
       },
       "yahooNews": [
         {
+          "title": "Hampton Inns, Gaylord Resorts and Marriott Ballrooms: $90,000 Across These 3 Hotel REITs Pays More Than $3,300 a Year",
+          "url": "https://finance.yahoo.com/real-estate/articles/hampton-inns-gaylord-resorts-marriott-135638679.html",
+          "date": "2026-12-12",
+          "publisher": "24/7 Wall St.",
+          "via": "Yahoo"
+        },
+        {
           "title": "More Than Half of Host Hotels’ 6.6% Dividend Yield Comes From Special Payouts",
           "url": "https://finance.yahoo.com/real-estate/articles/more-half-host-hotels-6-204725279.html",
           "date": "2026-12-11",
@@ -14380,7 +14365,7 @@ window.TEAM4_DATA = {
       "nameKo": "라이먼 호스피털리티 프라퍼티스",
       "nameEn": "RYMAN HOSPITALITY PPTYS INC",
       "detail": {
-        "fetchedAt": "2026-12-13",
+        "fetchedAt": "2026-12-14",
         "nameKo": "라이먼 호스피털리티 프라퍼티스",
         "nameEn": "RYMAN HOSPITALITY PPTYS INC",
         "financials": {
@@ -14568,7 +14553,7 @@ window.TEAM4_DATA = {
       },
       "kis": {
         "ticker": "RHP",
-        "fetchedAt": "2026-12-12",
+        "fetchedAt": "2026-12-14",
         "source": "한국투자증권 Open API",
         "per": 34.07,
         "pbr": 7,
@@ -14592,7 +14577,7 @@ window.TEAM4_DATA = {
       "estimates": {
         "ticker": "RHP",
         "url": "https://finance.yahoo.com/quote/RHP/analysis/",
-        "fetchedAt": "2026-12-12",
+        "fetchedAt": "2026-12-14",
         "source": "Yahoo Finance",
         "periods": [
           {
@@ -14685,9 +14670,9 @@ window.TEAM4_DATA = {
             "d90": null,
             "ago90": 0,
             "up7": 0,
-            "up30": 1,
+            "up30": 0,
             "down7": 0,
-            "down30": 0
+            "down30": 1
           },
           {
             "period": "0y",
@@ -14699,7 +14684,7 @@ window.TEAM4_DATA = {
             "d90": null,
             "ago90": 0,
             "up7": 0,
-            "up30": 0,
+            "up30": 1,
             "down7": 0,
             "down30": 0
           },
@@ -14713,9 +14698,9 @@ window.TEAM4_DATA = {
             "d90": null,
             "ago90": 0,
             "up7": 0,
-            "up30": 1,
-            "down7": 0,
-            "down30": 0
+            "up30": 0,
+            "down7": 1,
+            "down30": 1
           }
         ],
         "surprises": [
@@ -15161,19 +15146,12 @@ window.TEAM4_DATA = {
           "date": "2026-12-03",
           "publisher": "MT Newswires",
           "via": "Yahoo"
-        },
-        {
-          "title": "Oruka Therapeutics (ORKA) Rallies On Phase 2 Psoriasis Data As Valuation Looks Pricey",
-          "url": "https://finance.yahoo.com/healthcare/articles/oruka-therapeutics-orka-rallies-phase-051543320.html",
-          "date": "2026-11-28",
-          "publisher": "Simply Wall St.",
-          "via": "Yahoo"
         }
       ],
       "nameKo": "오루카 테라퓨틱스",
       "nameEn": "ORUKA THERAPEUTICS INC",
       "detail": {
-        "fetchedAt": "2026-12-13",
+        "fetchedAt": "2026-12-14",
         "nameKo": "오루카 테라퓨틱스",
         "nameEn": "ORUKA THERAPEUTICS INC",
         "financials": {
@@ -15362,19 +15340,19 @@ window.TEAM4_DATA = {
       },
       "kis": {
         "ticker": "ORKA",
-        "fetchedAt": "2026-12-12",
+        "fetchedAt": "2026-12-14",
         "source": "한국투자증권 Open API",
-        "per": 39.57,
-        "pbr": 5.51,
+        "per": 38.03,
+        "pbr": 5.29,
         "eps": 2.47,
         "bps": 17.78,
         "shares": 67822400,
-        "marketCapM": 6638,
+        "marketCapM": 6380,
         "high52": 115.515,
         "high52Date": "2026-08-19",
         "low52": 25.23,
         "low52Date": "2026-01-05",
-        "last": 97.8772,
+        "last": 94.07,
         "prevClose": 94.72,
         "nameKo": "오루카 테라퓨틱스",
         "nameEn": "ORUKA THERAPEUTICS INC",
@@ -15386,7 +15364,7 @@ window.TEAM4_DATA = {
       "estimates": {
         "ticker": "ORKA",
         "url": "https://finance.yahoo.com/quote/ORKA/analysis/",
-        "fetchedAt": "2026-12-12",
+        "fetchedAt": "2026-12-14",
         "source": "Yahoo Finance",
         "periods": [
           {
@@ -15818,19 +15796,11 @@ window.TEAM4_DATA = {
         "researchedOn": "2026-12-12",
         "carried": true
       },
-      "yahooNews": [
-        {
-          "title": "Our Pick Of The Best Dividend Stocks In November 2026",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/pick-best-dividend-stocks-november-190813282.html",
-          "date": "2026-11-28",
-          "publisher": "Simply Wall St.",
-          "via": "Yahoo"
-        }
-      ],
+      "yahooNews": [],
       "nameKo": "세이프티 인슈어런스 그룹",
       "nameEn": "SAFETY INSURANCE GROUP INC",
       "detail": {
-        "fetchedAt": "2026-12-13",
+        "fetchedAt": "2026-12-14",
         "nameKo": "세이프티 인슈어런스 그룹",
         "nameEn": "SAFETY INSURANCE GROUP INC",
         "financials": {
@@ -16016,19 +15986,19 @@ window.TEAM4_DATA = {
       },
       "kis": {
         "ticker": "SAFT",
-        "fetchedAt": "2026-12-12",
+        "fetchedAt": "2026-12-14",
         "source": "한국투자증권 Open API",
-        "per": 21.66,
+        "per": 21.71,
         "pbr": 1.78,
         "eps": 4.79,
         "bps": 58.29,
         "shares": 14680500,
-        "marketCapM": 1523,
+        "marketCapM": 1526,
         "high52": 104.48,
         "high52Date": "2026-12-01",
         "low52": 66.7302,
         "low52Date": "2026-06-03",
-        "last": 103.73,
+        "last": 103.93,
         "prevClose": 104.02,
         "nameKo": "세이프티 인슈어런스 그룹",
         "nameEn": "SAFETY INSURANCE GROUP INC",
@@ -16040,7 +16010,7 @@ window.TEAM4_DATA = {
       "estimates": {
         "ticker": "SAFT",
         "url": "https://finance.yahoo.com/quote/SAFT/analysis/",
-        "fetchedAt": "2026-12-12",
+        "fetchedAt": "2026-12-14",
         "source": "Yahoo Finance",
         "periods": [
           {
@@ -16423,7 +16393,7 @@ window.TEAM4_DATA = {
       "nameKo": "퍼포먼스 푸드 그룹",
       "nameEn": "PERFORMANCE FOOD GROUP CO",
       "detail": {
-        "fetchedAt": "2026-12-13",
+        "fetchedAt": "2026-12-14",
         "nameKo": "퍼포먼스 푸드 그룹",
         "nameEn": "PERFORMANCE FOOD GROUP CO",
         "financials": {
@@ -16611,7 +16581,7 @@ window.TEAM4_DATA = {
       },
       "kis": {
         "ticker": "PFGC",
-        "fetchedAt": "2026-12-12",
+        "fetchedAt": "2026-12-14",
         "source": "한국투자증권 Open API",
         "per": 45.02,
         "pbr": 3.51,
@@ -16635,7 +16605,7 @@ window.TEAM4_DATA = {
       "estimates": {
         "ticker": "PFGC",
         "url": "https://finance.yahoo.com/quote/PFGC/analysis/",
-        "fetchedAt": "2026-12-12",
+        "fetchedAt": "2026-12-14",
         "source": "Yahoo Finance",
         "periods": [
           {
@@ -17047,7 +17017,7 @@ window.TEAM4_DATA = {
       "nameKo": "유타 메디컬 프라덕츠",
       "nameEn": "UTAH MEDICAL PRODUCTS",
       "detail": {
-        "fetchedAt": "2026-12-13",
+        "fetchedAt": "2026-12-14",
         "nameKo": "유타 메디컬 프라덕츠",
         "nameEn": "UTAH MEDICAL PRODUCTS",
         "financials": {
@@ -17233,7 +17203,7 @@ window.TEAM4_DATA = {
       },
       "kis": {
         "ticker": "UTMD",
-        "fetchedAt": "2026-12-12",
+        "fetchedAt": "2026-12-14",
         "source": "한국투자증권 Open API",
         "per": 21.22,
         "pbr": 1.83,
@@ -17257,7 +17227,7 @@ window.TEAM4_DATA = {
       "estimates": {
         "ticker": "UTMD",
         "url": "https://finance.yahoo.com/quote/UTMD/analysis/",
-        "fetchedAt": "2026-12-12",
+        "fetchedAt": "2026-12-14",
         "source": "Yahoo Finance",
         "periods": [
           {
@@ -17601,6 +17571,13 @@ window.TEAM4_DATA = {
       },
       "yahooNews": [
         {
+          "title": "How Is Delta Air Lines' Stock Performance Compared to Other Industrial Stocks?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/delta-air-lines-stock-performance-060728436.html",
+          "date": "2026-12-13",
+          "publisher": "Barchart",
+          "via": "Yahoo"
+        },
+        {
           "title": "The \"Airport Terminal\" Portfolio: 3 Stocks You Walk Past Every Time You Travel for the Holidays",
           "url": "https://finance.yahoo.com/markets/stocks/articles/airport-terminal-portfolio-3-stocks-155001022.html",
           "date": "2026-12-12",
@@ -17681,19 +17658,12 @@ window.TEAM4_DATA = {
           "date": "2026-12-01",
           "publisher": "Motley Fool",
           "via": "Yahoo"
-        },
-        {
-          "title": "Federal Signal (FSS) Stock May Be 15% Below Fair Value On Cash Flow",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/federal-signal-fss-stock-may-220740216.html",
-          "date": "2026-11-28",
-          "publisher": "Simply Wall St.",
-          "via": "Yahoo"
         }
       ],
       "nameKo": "페더럴 시그널",
       "nameEn": "FEDERAL SIGNAL CORP",
       "detail": {
-        "fetchedAt": "2026-12-13",
+        "fetchedAt": "2026-12-14",
         "nameKo": "페더럴 시그널",
         "nameEn": "FEDERAL SIGNAL CORP",
         "financials": {
@@ -17881,7 +17851,7 @@ window.TEAM4_DATA = {
       },
       "kis": {
         "ticker": "FSS",
-        "fetchedAt": "2026-12-12",
+        "fetchedAt": "2026-12-14",
         "source": "한국투자증권 Open API",
         "per": 24.62,
         "pbr": 4.59,
@@ -17905,7 +17875,7 @@ window.TEAM4_DATA = {
       "estimates": {
         "ticker": "FSS",
         "url": "https://finance.yahoo.com/quote/FSS/analysis/",
-        "fetchedAt": "2026-12-12",
+        "fetchedAt": "2026-12-14",
         "source": "Yahoo Finance",
         "periods": [
           {
@@ -18311,19 +18281,12 @@ window.TEAM4_DATA = {
           "date": "2026-12-02",
           "publisher": "Zacks",
           "via": "Yahoo"
-        },
-        {
-          "title": "Can Okeanis Eco Tankers (OB:OET) Justify Its Price On Future Cash Flow?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/okeanis-eco-tankers-ob-oet-011239854.html",
-          "date": "2026-11-29",
-          "publisher": "Simply Wall St.",
-          "via": "Yahoo"
         }
       ],
       "nameKo": "오케아니스 에코 탱커스",
       "nameEn": "OKEANIS ECO TANKERS CORP",
       "detail": {
-        "fetchedAt": "2026-12-13",
+        "fetchedAt": "2026-12-14",
         "nameKo": "오케아니스 에코 탱커스",
         "nameEn": "OKEANIS ECO TANKERS CORP",
         "financialsError": "매출 태그 없음",
@@ -18387,19 +18350,19 @@ window.TEAM4_DATA = {
       },
       "kis": {
         "ticker": "ECO",
-        "fetchedAt": "2026-12-12",
+        "fetchedAt": "2026-12-14",
         "source": "한국투자증권 Open API",
-        "per": 4.53,
-        "pbr": 3.21,
+        "per": 4.5,
+        "pbr": 3.19,
         "eps": 17.65,
         "bps": 24.9,
         "shares": 39044655,
-        "marketCapM": 3122,
+        "marketCapM": 3102,
         "high52": 94.097,
         "high52Date": "2026-10-29",
         "low52": 24.9664,
         "low52Date": "2026-01-02",
-        "last": 79.9481,
+        "last": 79.45,
         "prevClose": 85.57,
         "nameKo": "오케아니스 에코 탱커스",
         "nameEn": "OKEANIS ECO TANKERS CORP",
@@ -18419,7 +18382,7 @@ window.TEAM4_DATA = {
       "estimates": {
         "ticker": "ECO",
         "url": "https://finance.yahoo.com/quote/ECO/analysis/",
-        "fetchedAt": "2026-12-12",
+        "fetchedAt": "2026-12-14",
         "source": "Yahoo Finance",
         "periods": [
           {
@@ -18844,7 +18807,7 @@ window.TEAM4_DATA = {
       "nameKo": "코파 홀딩스",
       "nameEn": "COPA HOLDINGS SA",
       "detail": {
-        "fetchedAt": "2026-12-13",
+        "fetchedAt": "2026-12-14",
         "nameKo": "코파 홀딩스",
         "nameEn": "COPA HOLDINGS SA",
         "financialsError": "매출 태그 없음",
@@ -18908,7 +18871,7 @@ window.TEAM4_DATA = {
       },
       "kis": {
         "ticker": "CPA",
-        "fetchedAt": "2026-12-12",
+        "fetchedAt": "2026-12-14",
         "source": "한국투자증권 Open API",
         "per": 10.34,
         "pbr": 2.17,
@@ -18932,7 +18895,7 @@ window.TEAM4_DATA = {
       "estimates": {
         "ticker": "CPA",
         "url": "https://finance.yahoo.com/quote/CPA/analysis/",
-        "fetchedAt": "2026-12-12",
+        "fetchedAt": "2026-12-14",
         "source": "Yahoo Finance",
         "periods": [
           {
@@ -19013,7 +18976,7 @@ window.TEAM4_DATA = {
             "up7": 2,
             "up30": 2,
             "down7": 0,
-            "down30": 0
+            "down30": 1
           },
           {
             "period": "+1q",
@@ -19034,12 +18997,12 @@ window.TEAM4_DATA = {
             "endDate": "2026-12-31",
             "cur": "USD",
             "now": 15.14,
-            "d7": 0.1,
+            "d7": 0,
             "d30": 1.9,
             "d90": -8.6,
             "ago90": 16.57,
             "up7": 0,
-            "up30": 2,
+            "up30": 3,
             "down7": 0,
             "down30": 2
           },
@@ -19048,13 +19011,13 @@ window.TEAM4_DATA = {
             "endDate": "2027-12-31",
             "cur": "USD",
             "now": 19.01,
-            "d7": 0.9,
+            "d7": 0,
             "d30": 0.9,
             "d90": -1.6,
             "ago90": 19.33,
-            "up7": 3,
-            "up30": 3,
-            "down7": 1,
+            "up7": 2,
+            "up30": 4,
+            "down7": 0,
             "down30": 1
           }
         ],
@@ -19350,7 +19313,7 @@ window.TEAM4_DATA = {
       "nameKo": "모호크 인더스트리스",
       "nameEn": "MOHAWK INDUSTRIES",
       "detail": {
-        "fetchedAt": "2026-12-13",
+        "fetchedAt": "2026-12-14",
         "nameKo": "모호크 인더스트리스",
         "nameEn": "MOHAWK INDUSTRIES",
         "financials": {
@@ -19544,7 +19507,7 @@ window.TEAM4_DATA = {
       },
       "kis": {
         "ticker": "MHK",
-        "fetchedAt": "2026-12-12",
+        "fetchedAt": "2026-12-14",
         "source": "한국투자증권 Open API",
         "per": 16.62,
         "pbr": 1,
@@ -19576,7 +19539,7 @@ window.TEAM4_DATA = {
       "estimates": {
         "ticker": "MHK",
         "url": "https://finance.yahoo.com/quote/MHK/analysis/",
-        "fetchedAt": "2026-12-12",
+        "fetchedAt": "2026-12-14",
         "source": "Yahoo Finance",
         "periods": [
           {
@@ -20069,7 +20032,7 @@ window.TEAM4_DATA = {
       "nameKo": "도널드슨",
       "nameEn": "DONALDSON CO INC",
       "detail": {
-        "fetchedAt": "2026-12-13",
+        "fetchedAt": "2026-12-14",
         "nameKo": "도널드슨",
         "nameEn": "DONALDSON CO INC",
         "financials": {
@@ -20256,7 +20219,7 @@ window.TEAM4_DATA = {
       },
       "kis": {
         "ticker": "DCI",
-        "fetchedAt": "2026-12-13",
+        "fetchedAt": "2026-12-14",
         "source": "한국투자증권 Open API",
         "per": 22.2,
         "pbr": 5.47,
@@ -20280,7 +20243,7 @@ window.TEAM4_DATA = {
       "estimates": {
         "ticker": "DCI",
         "url": "https://finance.yahoo.com/quote/DCI/analysis/",
-        "fetchedAt": "2026-12-13",
+        "fetchedAt": "2026-12-14",
         "source": "Yahoo Finance",
         "periods": [
           {
@@ -20358,10 +20321,10 @@ window.TEAM4_DATA = {
             "d30": 2.4,
             "d90": 2.3,
             "ago90": 0.9,
-            "up7": 0,
-            "up30": 0,
-            "down7": 3,
-            "down30": 3
+            "up7": 3,
+            "up30": 3,
+            "down7": 1,
+            "down30": 1
           },
           {
             "period": "+1q",
@@ -20372,10 +20335,10 @@ window.TEAM4_DATA = {
             "d30": -2.1,
             "d90": -2.1,
             "ago90": 1.16,
-            "up7": 1,
-            "up30": 1,
-            "down7": 1,
-            "down30": 1
+            "up7": 0,
+            "up30": 0,
+            "down7": 5,
+            "down30": 5
           },
           {
             "period": "0y",
@@ -20386,10 +20349,10 @@ window.TEAM4_DATA = {
             "d30": 1.1,
             "d90": 1,
             "ago90": 4.33,
-            "up7": 0,
-            "up30": 0,
-            "down7": 0,
-            "down30": 0
+            "up7": 6,
+            "up30": 6,
+            "down7": 1,
+            "down30": 1
           },
           {
             "period": "+1y",
@@ -20400,9 +20363,9 @@ window.TEAM4_DATA = {
             "d30": 0.4,
             "d90": 0.5,
             "ago90": 4.85,
-            "up7": 1,
-            "up30": 1,
-            "down7": 0,
+            "up7": 4,
+            "up30": 4,
+            "down7": 1,
             "down30": 1
           }
         ],
@@ -20725,7 +20688,7 @@ window.TEAM4_DATA = {
       "nameKo": "어그리 리얼티",
       "nameEn": "AGREE REALTY CORP",
       "detail": {
-        "fetchedAt": "2026-12-13",
+        "fetchedAt": "2026-12-14",
         "nameKo": "어그리 리얼티",
         "nameEn": "AGREE REALTY CORP",
         "financials": {
@@ -20895,7 +20858,7 @@ window.TEAM4_DATA = {
       },
       "kis": {
         "ticker": "ADC",
-        "fetchedAt": "2026-12-12",
+        "fetchedAt": "2026-12-14",
         "source": "한국투자증권 Open API",
         "per": 37.41,
         "pbr": 1.4,
@@ -20919,7 +20882,7 @@ window.TEAM4_DATA = {
       "estimates": {
         "ticker": "ADC",
         "url": "https://finance.yahoo.com/quote/ADC/analysis/",
-        "fetchedAt": "2026-12-12",
+        "fetchedAt": "2026-12-14",
         "source": "Yahoo Finance",
         "periods": [
           {
@@ -20932,10 +20895,10 @@ window.TEAM4_DATA = {
             "epsAnalysts": 5,
             "epsGrowth": 3.8,
             "epsCur": "USD",
-            "rev": 219896940,
+            "rev": 219922270,
             "revAnalysts": 12,
             "revYearAgo": 190489000,
-            "revGrowth": 15.4,
+            "revGrowth": 15.5,
             "revCur": "USD"
           },
           {
@@ -20948,7 +20911,7 @@ window.TEAM4_DATA = {
             "epsAnalysts": 4,
             "epsGrowth": 0.9,
             "epsCur": "USD",
-            "rev": 229566820,
+            "rev": 229469720,
             "revAnalysts": 10,
             "revYearAgo": 200807000,
             "revGrowth": 14.3,
@@ -20964,7 +20927,7 @@ window.TEAM4_DATA = {
             "epsAnalysts": 2,
             "epsGrowth": 4.9,
             "epsCur": "USD",
-            "rev": 839637280,
+            "rev": 839709710,
             "revAnalysts": 14,
             "revYearAgo": 718398000,
             "revGrowth": 16.9,
@@ -20980,10 +20943,10 @@ window.TEAM4_DATA = {
             "epsAnalysts": 5,
             "epsGrowth": 4.6,
             "epsCur": "USD",
-            "rev": 945405690,
+            "rev": 945031330,
             "revAnalysts": 14,
-            "revYearAgo": 839637280,
-            "revGrowth": 12.6,
+            "revYearAgo": 839709710,
+            "revGrowth": 12.5,
             "revCur": "USD"
           }
         ],
@@ -21393,6 +21356,13 @@ window.TEAM4_DATA = {
       },
       "yahooNews": [
         {
+          "title": "How Many Shares of Atmos Energy or Chesapeake Utilities Pay $1,000 a Month in Dividends?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/many-shares-atmos-energy-chesapeake-202114967.html",
+          "date": "2026-12-12",
+          "publisher": "TIKR",
+          "via": "Yahoo"
+        },
+        {
           "title": "Is Chesapeake Utilities (CPK) Fully Priced for Dividend Investors?",
           "url": "https://finance.yahoo.com/markets/stocks/articles/chesapeake-utilities-cpk-fully-priced-231617214.html",
           "date": "2026-12-04",
@@ -21403,7 +21373,7 @@ window.TEAM4_DATA = {
       "nameKo": "체사피크 유틸리티스",
       "nameEn": "CHESAPEAKE UTILITIES CORP",
       "detail": {
-        "fetchedAt": "2026-12-13",
+        "fetchedAt": "2026-12-14",
         "nameKo": "체사피크 유틸리티스",
         "nameEn": "CHESAPEAKE UTILITIES CORP",
         "financials": {
@@ -21597,7 +21567,7 @@ window.TEAM4_DATA = {
       },
       "kis": {
         "ticker": "CPK",
-        "fetchedAt": "2026-12-12",
+        "fetchedAt": "2026-12-14",
         "source": "한국투자증권 Open API",
         "per": 21.39,
         "pbr": 1.92,
@@ -21621,7 +21591,7 @@ window.TEAM4_DATA = {
       "estimates": {
         "ticker": "CPK",
         "url": "https://finance.yahoo.com/quote/CPK/analysis/",
-        "fetchedAt": "2026-12-12",
+        "fetchedAt": "2026-12-14",
         "source": "Yahoo Finance",
         "periods": [
           {
@@ -22041,13 +22011,6 @@ window.TEAM4_DATA = {
           "date": "2026-12-03",
           "publisher": "PR Newswire",
           "via": "Yahoo"
-        },
-        {
-          "title": "Manhattan Associates (MANH) Stock Trades At A Premium To Cash Flow",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/manhattan-associates-manh-stock-trades-090558046.html",
-          "date": "2026-11-29",
-          "publisher": "Simply Wall St.",
-          "via": "Yahoo"
         }
       ]
     },
@@ -22128,7 +22091,7 @@ window.TEAM4_DATA = {
       "nameKo": "프라이스스마트",
       "nameEn": "PRICESMART INC",
       "detail": {
-        "fetchedAt": "2026-12-13",
+        "fetchedAt": "2026-12-14",
         "nameKo": "프라이스스마트",
         "nameEn": "PRICESMART INC",
         "financials": {
@@ -22318,19 +22281,19 @@ window.TEAM4_DATA = {
       },
       "kis": {
         "ticker": "PSMT",
-        "fetchedAt": "2026-12-12",
+        "fetchedAt": "2026-12-14",
         "source": "한국투자증권 Open API",
-        "per": 33.56,
-        "pbr": 3.84,
+        "per": 33.52,
+        "pbr": 3.83,
         "eps": 5.39,
         "bps": 47.17,
         "shares": 30928200,
-        "marketCapM": 5598,
+        "marketCapM": 5592,
         "high52": 199.0638,
         "high52Date": "2026-07-06",
         "low52": 120.1765,
         "low52Date": "2026-01-08",
-        "last": 181,
+        "last": 180.81,
         "prevClose": 172.62,
         "nameKo": "프라이스스마트",
         "nameEn": "PRICESMART INC",
@@ -22342,7 +22305,7 @@ window.TEAM4_DATA = {
       "estimates": {
         "ticker": "PSMT",
         "url": "https://finance.yahoo.com/quote/PSMT/analysis/",
-        "fetchedAt": "2026-12-12",
+        "fetchedAt": "2026-12-14",
         "source": "Yahoo Finance",
         "periods": [
           {
@@ -22739,82 +22702,11 @@ window.TEAM4_DATA = {
         "researchedOn": "2026-12-12",
         "carried": true
       },
-      "yahooNews": [
-        {
-          "title": "Everest Group Shares Fall After Keefe, Bruyette & Woods Downgrade",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/everest-group-shares-fall-keefe-205734510.html",
-          "date": "2026-12-11",
-          "publisher": "MT Newswires",
-          "via": "Yahoo"
-        },
-        {
-          "title": "Keefe, Bruyette & Woods Downgrades Everest to Market Perform From Outperform, Price Target is $450",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/keefe-bruyette-woods-downgrades-everest-124019986.html",
-          "date": "2026-12-11",
-          "publisher": "MT Newswires",
-          "via": "Yahoo"
-        },
-        {
-          "title": "EXL recognized as a Leader in the Everest Group Insurance Claims Operations PEAK Matrix® Assessment 2026",
-          "url": "https://finance.yahoo.com/technology/ai/articles/exl-recognized-leader-everest-group-151600552.html",
-          "date": "2026-12-10",
-          "publisher": "GlobeNewswire",
-          "via": "Yahoo"
-        },
-        {
-          "title": "eClinical Solutions Recognized as Highest-Designated Leader in Everest Group’s Life Sciences Clinical Data and Analytics (D&A) Platforms PEAK Matrix® Assessment 2026",
-          "url": "https://finance.yahoo.com/healthcare/articles/eclinical-solutions-recognized-highest-designated-150000348.html",
-          "date": "2026-12-10",
-          "publisher": "Business Wire",
-          "via": "Yahoo"
-        },
-        {
-          "title": "CRScube named a Leader and Star Performer in Everest Group's Life Sciences EDC Products PEAK Matrix® Assessment 2026",
-          "url": "https://finance.yahoo.com/healthcare/articles/crscube-named-leader-star-performer-142500898.html",
-          "date": "2026-12-10",
-          "publisher": "PR Newswire",
-          "via": "Yahoo"
-        },
-        {
-          "title": "CRScube named a Leader and Star Performer in Everest Group's Life Sciences EDC Products PEAK Matrix® Assessment 2026",
-          "url": "https://finance.yahoo.com/healthcare/articles/crscube-named-leader-star-performer-142500224.html",
-          "date": "2026-12-10",
-          "publisher": "CNW Group",
-          "via": "Yahoo"
-        },
-        {
-          "title": "Simform Recognized as the Highest Aspirant in Everest Group's Software Product Engineering Services (SPES) for Hi-tech PEAK Matrix® Assessment 2026",
-          "url": "https://finance.yahoo.com/technology/ai/articles/simform-recognized-highest-aspirant-everest-100300749.html",
-          "date": "2026-12-10",
-          "publisher": "PR Newswire",
-          "via": "Yahoo"
-        },
-        {
-          "title": "Is Everest Group (EG) Still Undervalued As Its Portfolio Shift Supports Momentum?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/everest-group-eg-still-undervalued-090955151.html",
-          "date": "2026-12-10",
-          "publisher": "Simply Wall St.",
-          "via": "Yahoo"
-        },
-        {
-          "title": "Backbase Closes 2026 With Kasisto Acquisition, Global Bank Launches and Top Analyst Recognition for Its AI-Native Banking OS.",
-          "url": "https://finance.yahoo.com/technology/ai/articles/backbase-closes-2026-kasisto-acquisition-090000790.html",
-          "date": "2026-12-10",
-          "publisher": "Business Wire",
-          "via": "Yahoo"
-        },
-        {
-          "title": "eClerx recognized as a Major Contender and Star Performer in Everest Group’s 2026 Integrated FAS PEAK Matrix®",
-          "url": "https://finance.yahoo.com/technology/ai/articles/eclerx-recognized-major-contender-star-100700233.html",
-          "date": "2026-12-09",
-          "publisher": "Business Wire",
-          "via": "Yahoo"
-        }
-      ],
+      "yahooNews": [],
       "nameKo": "에베레스트 그룹",
       "nameEn": "EVEREST GROUP LTD",
       "detail": {
-        "fetchedAt": "2026-12-13",
+        "fetchedAt": "2026-12-14",
         "nameKo": "에베레스트 그룹",
         "nameEn": "EVEREST GROUP LTD",
         "financials": {
@@ -22983,7 +22875,7 @@ window.TEAM4_DATA = {
       },
       "kis": {
         "ticker": "EG",
-        "fetchedAt": "2026-12-12",
+        "fetchedAt": "2026-12-14",
         "source": "한국투자증권 Open API",
         "per": 8.21,
         "pbr": 1.02,
@@ -23007,7 +22899,7 @@ window.TEAM4_DATA = {
       "estimates": {
         "ticker": "EG",
         "url": "https://finance.yahoo.com/quote/EG/analysis/",
-        "fetchedAt": "2026-12-12",
+        "fetchedAt": "2026-12-14",
         "source": "Yahoo Finance",
         "periods": [
           {
@@ -23082,7 +22974,7 @@ window.TEAM4_DATA = {
             "cur": "USD",
             "now": 13.94,
             "d7": 0,
-            "d30": 3.6,
+            "d30": 0,
             "d90": 4,
             "ago90": 13.4,
             "up7": 5,
@@ -23095,8 +22987,8 @@ window.TEAM4_DATA = {
             "endDate": "2027-03-31",
             "cur": "USD",
             "now": 16.51,
-            "d7": 0.4,
-            "d30": 0.5,
+            "d7": 0,
+            "d30": 0.4,
             "d90": 0.5,
             "ago90": 16.42,
             "up7": 7,
@@ -23109,8 +23001,8 @@ window.TEAM4_DATA = {
             "endDate": "2026-12-31",
             "cur": "USD",
             "now": 54.23,
-            "d7": 0.2,
-            "d30": 0.1,
+            "d7": 0,
+            "d30": 0.2,
             "d90": 0.9,
             "ago90": 53.77,
             "up7": 7,
@@ -23124,7 +23016,7 @@ window.TEAM4_DATA = {
             "cur": "USD",
             "now": 60.79,
             "d7": 0,
-            "d30": 1.1,
+            "d30": 0,
             "d90": 1.7,
             "ago90": 59.75,
             "up7": 2,
@@ -23512,7 +23404,7 @@ window.TEAM4_DATA = {
       "nameKo": "와츠 워터 테크놀로지스",
       "nameEn": "WATTS WATER TECHNOLOGIES INC",
       "detail": {
-        "fetchedAt": "2026-12-13",
+        "fetchedAt": "2026-12-14",
         "nameKo": "와츠 워터 테크놀로지스",
         "nameEn": "WATTS WATER TECHNOLOGIES INC",
         "financials": {
@@ -23699,19 +23591,19 @@ window.TEAM4_DATA = {
       },
       "kis": {
         "ticker": "WTS",
-        "fetchedAt": "2026-12-12",
+        "fetchedAt": "2026-12-14",
         "source": "한국투자증권 Open API",
-        "per": 25.91,
-        "pbr": 4.98,
+        "per": 26.44,
+        "pbr": 5.08,
         "eps": 13.34,
         "bps": 69.49,
         "shares": 27462700,
-        "marketCapM": 9494,
+        "marketCapM": 9687,
         "high52": 393.1678,
         "high52Date": "2026-06-30",
-        "low52": 264.6142,
-        "low52Date": "2025-12-10",
-        "last": 345.7,
+        "low52": 273.1782,
+        "low52Date": "2025-12-31",
+        "last": 352.75,
         "prevClose": 347.93,
         "nameKo": "와츠 워터 테크놀로지스",
         "nameEn": "WATTS WATER TECHNOLOGIES INC",
@@ -23723,7 +23615,7 @@ window.TEAM4_DATA = {
       "estimates": {
         "ticker": "WTS",
         "url": "https://finance.yahoo.com/quote/WTS/analysis/",
-        "fetchedAt": "2026-12-12",
+        "fetchedAt": "2026-12-14",
         "source": "Yahoo Finance",
         "periods": [
           {
@@ -24130,7 +24022,7 @@ window.TEAM4_DATA = {
       "nameKo": "코르벨",
       "nameEn": "CORVEL CORP",
       "detail": {
-        "fetchedAt": "2026-12-13",
+        "fetchedAt": "2026-12-14",
         "nameKo": "코르벨",
         "nameEn": "CORVEL CORP",
         "financials": {
@@ -24318,7 +24210,7 @@ window.TEAM4_DATA = {
       },
       "kis": {
         "ticker": "CRVL",
-        "fetchedAt": "2026-12-12",
+        "fetchedAt": "2026-12-14",
         "source": "한국투자증권 Open API",
         "per": 37.59,
         "pbr": 10.47,
@@ -24330,7 +24222,7 @@ window.TEAM4_DATA = {
         "high52Date": "2026-12-04",
         "low52": 44.83,
         "low52Date": "2026-02-11",
-        "last": 89.4176,
+        "last": 89.42,
         "prevClose": 88.295,
         "nameKo": "코르벨",
         "nameEn": "CORVEL CORP",
@@ -24342,7 +24234,7 @@ window.TEAM4_DATA = {
       "estimates": {
         "ticker": "CRVL",
         "url": "https://finance.yahoo.com/quote/CRVL/analysis/",
-        "fetchedAt": "2026-12-12",
+        "fetchedAt": "2026-12-14",
         "source": "Yahoo Finance",
         "periods": [
           {
@@ -24732,7 +24624,7 @@ window.TEAM4_DATA = {
       "nameKo": "보스턴 비어",
       "nameEn": "BOSTON BEER CO INC",
       "detail": {
-        "fetchedAt": "2026-12-13",
+        "fetchedAt": "2026-12-14",
         "nameKo": "보스턴 비어",
         "nameEn": "BOSTON BEER CO INC",
         "financials": {
@@ -24912,7 +24804,7 @@ window.TEAM4_DATA = {
       },
       "kis": {
         "ticker": "SAM",
-        "fetchedAt": "2026-12-12",
+        "fetchedAt": "2026-12-14",
         "source": "한국투자증권 Open API",
         "per": 32.54,
         "pbr": 3.07,
@@ -24944,7 +24836,7 @@ window.TEAM4_DATA = {
       "estimates": {
         "ticker": "SAM",
         "url": "https://finance.yahoo.com/quote/SAM/analysis/",
-        "fetchedAt": "2026-12-12",
+        "fetchedAt": "2026-12-14",
         "source": "Yahoo Finance",
         "periods": [
           {
@@ -25050,7 +24942,7 @@ window.TEAM4_DATA = {
             "d30": 0.3,
             "d90": 4.1,
             "ago90": 9.01,
-            "up7": 11,
+            "up7": 0,
             "up30": 10,
             "down7": 0,
             "down30": 0
@@ -25064,10 +24956,10 @@ window.TEAM4_DATA = {
             "d30": -0.6,
             "d90": -0.3,
             "ago90": 10.3,
-            "up7": 8,
-            "up30": 6,
-            "down7": 4,
-            "down30": 5
+            "up7": 0,
+            "up30": 0,
+            "down7": 1,
+            "down30": 1
           }
         ],
         "surprises": [
@@ -25378,6 +25270,13 @@ window.TEAM4_DATA = {
       },
       "yahooNews": [
         {
+          "title": "Dorman Products Beat the S&P 500 After Jim Cramer Passed on the Stock",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/dorman-products-beat-p-500-172107174.html",
+          "date": "2026-12-13",
+          "publisher": "Insider Monkey",
+          "via": "Yahoo"
+        },
+        {
           "title": "Dorman Products (DORM) Stock Looks Fairly Priced As Its 76% Run Continues",
           "url": "https://finance.yahoo.com/markets/stocks/articles/dorman-products-dorm-stock-looks-070614061.html",
           "date": "2026-12-01",
@@ -25388,7 +25287,7 @@ window.TEAM4_DATA = {
       "nameKo": "도먼 프라덕츠",
       "nameEn": "DORMAN PRODUCTS IN",
       "detail": {
-        "fetchedAt": "2026-12-13",
+        "fetchedAt": "2026-12-14",
         "nameKo": "도먼 프라덕츠",
         "nameEn": "DORMAN PRODUCTS IN",
         "financials": {
@@ -25576,7 +25475,7 @@ window.TEAM4_DATA = {
       },
       "kis": {
         "ticker": "DORM",
-        "fetchedAt": "2026-12-12",
+        "fetchedAt": "2026-12-14",
         "source": "한국투자증권 Open API",
         "per": 19.92,
         "pbr": 2.53,
@@ -25600,7 +25499,7 @@ window.TEAM4_DATA = {
       "estimates": {
         "ticker": "DORM",
         "url": "https://finance.yahoo.com/quote/DORM/analysis/",
-        "fetchedAt": "2026-12-12",
+        "fetchedAt": "2026-12-14",
         "source": "Yahoo Finance",
         "periods": [
           {
@@ -26028,7 +25927,7 @@ window.TEAM4_DATA = {
       "nameKo": "미들비",
       "nameEn": "MIDDLEBY CORP",
       "detail": {
-        "fetchedAt": "2026-12-13",
+        "fetchedAt": "2026-12-14",
         "nameKo": "미들비",
         "nameEn": "MIDDLEBY CORP",
         "financials": {
@@ -26217,7 +26116,7 @@ window.TEAM4_DATA = {
       },
       "kis": {
         "ticker": "MIDD",
-        "fetchedAt": "2026-12-12",
+        "fetchedAt": "2026-12-14",
         "source": "한국투자증권 Open API",
         "per": 43.94,
         "pbr": 4.34,
@@ -26249,7 +26148,7 @@ window.TEAM4_DATA = {
       "estimates": {
         "ticker": "MIDD",
         "url": "https://finance.yahoo.com/quote/MIDD/analysis/",
-        "fetchedAt": "2026-12-12",
+        "fetchedAt": "2026-12-14",
         "source": "Yahoo Finance",
         "periods": [
           {
@@ -26329,7 +26228,7 @@ window.TEAM4_DATA = {
             "ago90": 1.79,
             "up7": 1,
             "up30": 10,
-            "down7": 1,
+            "down7": 0,
             "down30": 0
           },
           {
@@ -26356,9 +26255,9 @@ window.TEAM4_DATA = {
             "d90": 4.8,
             "ago90": 6.9,
             "up7": 1,
-            "up30": 9,
+            "up30": 10,
             "down7": 0,
-            "down30": 1
+            "down30": 0
           },
           {
             "period": "+1y",
@@ -26683,6 +26582,13 @@ window.TEAM4_DATA = {
       },
       "yahooNews": [
         {
+          "title": "How Many Shares of RPM International, Air Products and Chemicals or Cabot Pay $1,000 a Month in Dividends?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/many-shares-rpm-international-air-113627091.html",
+          "date": "2026-12-12",
+          "publisher": "TIKR",
+          "via": "Yahoo"
+        },
+        {
           "title": "RPM to Announce Fiscal 2027 Second-Quarter Results on January 5, 2027",
           "url": "https://finance.yahoo.com/markets/stocks/articles/rpm-announce-fiscal-2027-second-114500137.html",
           "date": "2026-12-04",
@@ -26695,19 +26601,12 @@ window.TEAM4_DATA = {
           "date": "2026-12-01",
           "publisher": "TIKR",
           "via": "Yahoo"
-        },
-        {
-          "title": "How Many Shares of Air Products and Chemicals or RPM International Pay $1,000 a Month in Dividends?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/many-shares-air-products-chemicals-152030147.html",
-          "date": "2026-11-28",
-          "publisher": "TIKR",
-          "via": "Yahoo"
         }
       ],
       "nameKo": "RPM 인터내셔널",
       "nameEn": "RPM INTERNATIONAL INC",
       "detail": {
-        "fetchedAt": "2026-12-13",
+        "fetchedAt": "2026-12-14",
         "nameKo": "RPM 인터내셔널",
         "nameEn": "RPM INTERNATIONAL INC",
         "financials": {
@@ -26897,7 +26796,7 @@ window.TEAM4_DATA = {
       },
       "kis": {
         "ticker": "RPM",
-        "fetchedAt": "2026-12-12",
+        "fetchedAt": "2026-12-14",
         "source": "한국투자증권 Open API",
         "per": 19.62,
         "pbr": 3.88,
@@ -26921,7 +26820,7 @@ window.TEAM4_DATA = {
       "estimates": {
         "ticker": "RPM",
         "url": "https://finance.yahoo.com/quote/RPM/analysis/",
-        "fetchedAt": "2026-12-12",
+        "fetchedAt": "2026-12-14",
         "source": "Yahoo Finance",
         "periods": [
           {
@@ -27423,7 +27322,7 @@ window.TEAM4_DATA = {
       "nameKo": "MSCI",
       "nameEn": "MSCI INC",
       "detail": {
-        "fetchedAt": "2026-12-13",
+        "fetchedAt": "2026-12-14",
         "nameKo": "MSCI",
         "nameEn": "MSCI INC",
         "financials": {
@@ -27608,7 +27507,7 @@ window.TEAM4_DATA = {
       },
       "kis": {
         "ticker": "MSCI",
-        "fetchedAt": "2026-12-12",
+        "fetchedAt": "2026-12-14",
         "source": "한국투자증권 Open API",
         "per": 33.91,
         "pbr": 0,
@@ -27661,7 +27560,7 @@ window.TEAM4_DATA = {
       "estimates": {
         "ticker": "MSCI",
         "url": "https://finance.yahoo.com/quote/MSCI/analysis/",
-        "fetchedAt": "2026-12-12",
+        "fetchedAt": "2026-12-14",
         "source": "Yahoo Finance",
         "periods": [
           {
@@ -28164,19 +28063,12 @@ window.TEAM4_DATA = {
           "date": "2026-12-04",
           "publisher": "Simply Wall St.",
           "via": "Yahoo"
-        },
-        {
-          "title": "LCI Industries (LCII) Stock Looks About Right As Merger Approval Lands",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/lci-industries-lcii-stock-looks-110812895.html",
-          "date": "2026-11-29",
-          "publisher": "Simply Wall St.",
-          "via": "Yahoo"
         }
       ],
       "nameKo": "LCI 인더스트리스",
       "nameEn": "LCI INDUSTRIES",
       "detail": {
-        "fetchedAt": "2026-12-13",
+        "fetchedAt": "2026-12-14",
         "nameKo": "LCI 인더스트리스",
         "nameEn": "LCI INDUSTRIES",
         "financials": {
@@ -28365,7 +28257,7 @@ window.TEAM4_DATA = {
       },
       "kis": {
         "ticker": "LCII",
-        "fetchedAt": "2026-12-12",
+        "fetchedAt": "2026-12-14",
         "source": "한국투자증권 Open API",
         "per": 12.58,
         "pbr": 1.7,
@@ -28389,7 +28281,7 @@ window.TEAM4_DATA = {
       "estimates": {
         "ticker": "LCII",
         "url": "https://finance.yahoo.com/quote/LCII/analysis/",
-        "fetchedAt": "2026-12-12",
+        "fetchedAt": "2026-12-14",
         "source": "Yahoo Finance",
         "periods": [
           {
@@ -28820,7 +28712,7 @@ window.TEAM4_DATA = {
       "nameKo": "맥그래스 렌트코프",
       "nameEn": "MCGRATH RENTCORP",
       "detail": {
-        "fetchedAt": "2026-12-13",
+        "fetchedAt": "2026-12-14",
         "nameKo": "맥그래스 렌트코프",
         "nameEn": "MCGRATH RENTCORP",
         "financials": {
@@ -29010,7 +28902,7 @@ window.TEAM4_DATA = {
       },
       "kis": {
         "ticker": "MGRC",
-        "fetchedAt": "2026-12-12",
+        "fetchedAt": "2026-12-14",
         "source": "한국투자증권 Open API",
         "per": 19.01,
         "pbr": 2.35,
@@ -29034,7 +28926,7 @@ window.TEAM4_DATA = {
       "estimates": {
         "ticker": "MGRC",
         "url": "https://finance.yahoo.com/quote/MGRC/analysis/",
-        "fetchedAt": "2026-12-12",
+        "fetchedAt": "2026-12-14",
         "source": "Yahoo Finance",
         "periods": [
           {
@@ -29435,7 +29327,7 @@ window.TEAM4_DATA = {
       "nameKo": "글로벌스타",
       "nameEn": "GLOBALSTAR INC",
       "detail": {
-        "fetchedAt": "2026-12-13",
+        "fetchedAt": "2026-12-14",
         "nameKo": "글로벌스타",
         "nameEn": "GLOBALSTAR INC",
         "financials": {
@@ -29596,7 +29488,7 @@ window.TEAM4_DATA = {
               "analyst": "김승혁",
               "title": "[글로벌스타 (NAS:GSAT)] 새로운 별의 탄생",
               "summary": "- Apple iPhone 위성 긴급 SOS 기능을 지원하는 저궤도(LEO) 모바일 위성통신 기업- FY254Q 선제적 투자 영향으로 단기 수익성 둔화, 현금흐름 기반 투자여력은 견조- Amazon 피인수 확정 발표 후 인수 프리미엄 반영으로 주가 약 10% 상승",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqqxqixkixzqmgmgcgxegei.pdf",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqqxqixkixzqmgmgcgxegek.pdf",
               "pages": "10"
             }
           ]
@@ -29604,7 +29496,7 @@ window.TEAM4_DATA = {
       },
       "kis": {
         "ticker": "GSAT",
-        "fetchedAt": "2026-12-12",
+        "fetchedAt": "2026-12-14",
         "source": "한국투자증권 Open API",
         "per": 135.49,
         "pbr": 40.29,
@@ -29628,7 +29520,7 @@ window.TEAM4_DATA = {
       "estimates": {
         "ticker": "GSAT",
         "url": "https://finance.yahoo.com/quote/GSAT/analysis/",
-        "fetchedAt": "2026-12-12",
+        "fetchedAt": "2026-12-14",
         "source": "Yahoo Finance",
         "periods": [
           {
@@ -29999,19 +29891,11 @@ window.TEAM4_DATA = {
         "researchedOn": "2026-12-12",
         "carried": true
       },
-      "yahooNews": [
-        {
-          "title": "How Strong Earnings And Dividend Will Impact Formula Systems (1985) (TASE:FORTY) Investors",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/strong-earnings-dividend-impact-formula-031025864.html",
-          "date": "2026-11-28",
-          "publisher": "Simply Wall St.",
-          "via": "Yahoo"
-        }
-      ],
+      "yahooNews": [],
       "nameKo": "포뮬러 시스템스 1985(ADR)",
       "nameEn": "FORMULA SYSTEMS(1985) ADR EACH REP 1 ORD ILS1 LEVELII(BNY)",
       "detail": {
-        "fetchedAt": "2026-12-13",
+        "fetchedAt": "2026-12-14",
         "nameKo": "포뮬러 시스템스 1985(ADR)",
         "nameEn": "FORMULA SYSTEMS(1985) ADR EACH REP 1 ORD ILS1 LEVELII(BNY)",
         "financialsError": "매출 태그 없음",
@@ -30075,7 +29959,7 @@ window.TEAM4_DATA = {
       },
       "kis": {
         "ticker": "FORTY",
-        "fetchedAt": "2026-12-12",
+        "fetchedAt": "2026-12-14",
         "source": "한국투자증권 Open API",
         "per": 3.08,
         "pbr": 1.67,
@@ -30099,7 +29983,7 @@ window.TEAM4_DATA = {
       "estimates": {
         "ticker": "FORTY",
         "url": "https://finance.yahoo.com/quote/FORTY/analysis/",
-        "fetchedAt": "2026-12-12",
+        "fetchedAt": "2026-12-14",
         "source": "Yahoo Finance",
         "periods": [
           {
@@ -30450,32 +30334,5 @@ window.TEAM4_DATA = {
     "carried": 55,
     "ineligible": 0,
     "note": "56종목 중 55종목을 조사했습니다. 그중 55종목은 최근 조사분을 이월했습니다(조사일 표기). 나머지 1종목은 이번 실행의 LLM 단계에서 조사합니다. 150일선 위 거래량 급증 종목 전원이 대상입니다. 뉴스·8-K 자료가 그대로면 지난 결과를 이월합니다."
-  },
-  "llmCarried": {
-    "highlights": [
-      {
-        "ticker": "GKOS",
-        "category": 5,
-        "oneLine": "미국 메디케어 지역 심사기관 7곳 중 5곳이 녹내장 이식형 치료제 iDose TR의 보험 적용을 확정했다."
-      },
-      {
-        "ticker": "ATEX",
-        "category": 5,
-        "oneLine": "위성 업체들이 저주파 전국 주파수를 사들이며 Anterix의 희소성이 부각됐다(거래량 급증일 직접 뉴스는 없음)."
-      },
-      {
-        "ticker": "NET",
-        "category": 1,
-        "oneLine": "애널리스트가 4분기 매출 성장률을 40% 초반~중반대로 전망했다(실적 발표 전 기대치)."
-      },
-      {
-        "ticker": "AZO",
-        "category": 1,
-        "oneLine": "12월 8일 회계 1분기 이익·매출이 예상치를 웃돌았다. 다만 증권사들이 목표주가를 낮췄다."
-      }
-    ],
-    "sectorSignal": "실적 호재 2건(NET은 전망치 기반, AZO는 실제 발표)과 산업 돌파 2건(의료기기 보험 적용, 통신 주파수)이 각각 흩어져 있어 한 업종 쏠림은 보이지 않는다. 입력 대부분(약 40건)은 뉴스 없는 거래량 증가라 호재 근거가 없다.",
-    "caution": "NET은 실제 실적이 아니라 애널리스트 전망만 있고, ATEX는 거래량이 늘어난 당일의 직접 뉴스가 확인되지 않았다. AZO는 실적이 좋았어도 목표주가 하향이 이어져 상승 여력이 제한될 수 있으니, 매수 전 차트와 조건을 직접 확인하세요.",
-    "researchedOn": "2026-12-12"
   }
 };
