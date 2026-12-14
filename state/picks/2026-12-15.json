@@ -1,0 +1,315 @@
+{
+  "date": "2026-12-15",
+  "count": 27,
+  "tickers": [
+    "MRNA",
+    "KOD",
+    "SLGL",
+    "MOD",
+    "GKOS",
+    "ANF",
+    "QLYS",
+    "LSCC",
+    "WING",
+    "ZS",
+    "PANW",
+    "FTNT",
+    "SN",
+    "MGRT",
+    "RNG",
+    "FEIM",
+    "RHLD",
+    "APP",
+    "ACN",
+    "CHTR",
+    "DOCU",
+    "KNSA",
+    "ELF",
+    "ATEX",
+    "TXG",
+    "KYMR",
+    "FRHC"
+  ],
+  "criteria": {
+    "topPct": 2,
+    "adrMin": 4,
+    "requireMa150": true
+  },
+  "themes": [
+    {
+      "key": "Industry:Biotechnology",
+      "level": "Industry",
+      "name": "Biotechnology",
+      "count": 4,
+      "sharePct": 14.8,
+      "tickers": [
+        "MRNA",
+        "KOD",
+        "SLGL",
+        "KYMR"
+      ],
+      "concentration": "mid",
+      "periods": {
+        "m1": 2,
+        "m3": 3,
+        "m6": 3
+      }
+    },
+    {
+      "key": "Industry:Software - Infrastructure",
+      "level": "Industry",
+      "name": "Software - Infrastructure",
+      "count": 4,
+      "sharePct": 14.8,
+      "tickers": [
+        "QLYS",
+        "ZS",
+        "PANW",
+        "FTNT"
+      ],
+      "concentration": "mid",
+      "periods": {
+        "m1": 4,
+        "m3": 0,
+        "m6": 2
+      }
+    },
+    {
+      "key": "Industry:Medical Devices",
+      "level": "Industry",
+      "name": "Medical Devices",
+      "count": 2,
+      "sharePct": 7.4,
+      "tickers": [
+        "GKOS",
+        "TXG"
+      ],
+      "concentration": "low",
+      "periods": {
+        "m1": 0,
+        "m3": 1,
+        "m6": 2
+      }
+    },
+    {
+      "key": "Industry:Information Technology Services",
+      "level": "Industry",
+      "name": "Information Technology Services",
+      "count": 2,
+      "sharePct": 7.4,
+      "tickers": [
+        "MGRT",
+        "ACN"
+      ],
+      "concentration": "low",
+      "periods": {
+        "m1": 1,
+        "m3": 0,
+        "m6": 2
+      }
+    },
+    {
+      "key": "Industry:Software - Application",
+      "level": "Industry",
+      "name": "Software - Application",
+      "count": 2,
+      "sharePct": 7.4,
+      "tickers": [
+        "RNG",
+        "DOCU"
+      ],
+      "concentration": "low",
+      "periods": {
+        "m1": 0,
+        "m3": 0,
+        "m6": 2
+      }
+    },
+    {
+      "key": "Industry:Telecom Services",
+      "level": "Industry",
+      "name": "Telecom Services",
+      "count": 2,
+      "sharePct": 7.4,
+      "tickers": [
+        "CHTR",
+        "ATEX"
+      ],
+      "concentration": "low",
+      "periods": {
+        "m1": 2,
+        "m3": 1,
+        "m6": 0
+      }
+    }
+  ],
+  "byPeriod": {
+    "m1": [
+      "SLGL",
+      "MOD",
+      "ANF",
+      "QLYS",
+      "LSCC",
+      "ZS",
+      "PANW",
+      "FTNT",
+      "MGRT",
+      "FEIM",
+      "CHTR",
+      "ATEX",
+      "KYMR",
+      "FRHC"
+    ],
+    "m3": [
+      "MRNA",
+      "KOD",
+      "SLGL",
+      "GKOS",
+      "LSCC",
+      "WING",
+      "SN",
+      "RHLD",
+      "APP",
+      "CHTR",
+      "KNSA"
+    ],
+    "m6": [
+      "MRNA",
+      "KOD",
+      "SLGL",
+      "GKOS",
+      "ANF",
+      "QLYS",
+      "ZS",
+      "SN",
+      "MGRT",
+      "RNG",
+      "ACN",
+      "DOCU",
+      "KNSA",
+      "ELF",
+      "TXG"
+    ]
+  },
+  "cross": {
+    "persistent": [
+      "SLGL"
+    ],
+    "newEntrants": [
+      "MOD",
+      "PANW",
+      "FTNT",
+      "FEIM",
+      "ATEX",
+      "KYMR",
+      "FRHC"
+    ],
+    "midTerm": [
+      "MRNA",
+      "KOD",
+      "GKOS",
+      "WING",
+      "SN",
+      "RHLD",
+      "APP",
+      "KNSA"
+    ],
+    "fading": [
+      "RNG",
+      "ACN",
+      "DOCU",
+      "ELF",
+      "TXG"
+    ]
+  },
+  "lists": {
+    "dollar": [
+      "DDOG",
+      "ORKA",
+      "PFG",
+      "UTHR",
+      "INCY",
+      "TIGO",
+      "TMDX",
+      "TARS",
+      "NFEGP",
+      "WHLRL"
+    ],
+    "m1": [
+      "SLGL",
+      "MOD",
+      "NFEGP",
+      "INSM",
+      "LSCC",
+      "QLYS",
+      "PANW",
+      "FTNT",
+      "ZS",
+      "FEIM",
+      "FFIV",
+      "AKAM",
+      "CHTR",
+      "MGRT",
+      "CSCO",
+      "AXON",
+      "BAH",
+      "ATEX",
+      "ANF",
+      "IRTC",
+      "KYMR",
+      "FRHC"
+    ],
+    "m3": [
+      "KOD",
+      "SLGL",
+      "GKOS",
+      "FCN",
+      "WING",
+      "MRNA",
+      "PTC",
+      "SN",
+      "INSM",
+      "CRAI",
+      "RHLD",
+      "APP",
+      "BIIB",
+      "BAH",
+      "LSCC",
+      "EXPO",
+      "CHTR",
+      "CLX",
+      "IDXX",
+      "HAS",
+      "CBOE",
+      "KNSA"
+    ],
+    "m6": [
+      "MRNA",
+      "KOD",
+      "SLGL",
+      "ANF",
+      "QLYS",
+      "ZS",
+      "EPAM",
+      "MGRT",
+      "RNG",
+      "GKOS",
+      "HURN",
+      "PAYC",
+      "ACN",
+      "MANH",
+      "DOCU",
+      "KNSA",
+      "ELF",
+      "TXG",
+      "HAE",
+      "PTC",
+      "BAH",
+      "SN"
+    ],
+    "all": [
+      "SLGL",
+      "BAH"
+    ]
+  }
+}
