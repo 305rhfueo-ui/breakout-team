@@ -1,0 +1,754 @@
+{
+ "ticker": "UTHR",
+ "date": "2026-12-15",
+ "session": "2026-12-14",
+ "source": "list",
+ "plan": {
+  "ticker": "UTHR",
+  "name": "유나이티드 테라퓨틱스",
+  "sector": "Healthcare",
+  "industry": "Drug Manufacturers - Specialty & Generic",
+  "price": 569.9299926757812,
+  "grade": "B",
+  "state": "pre",
+  "pivot": 614.23,
+  "stop": 593.25,
+  "distToPivotPct": -7.21,
+  "distToPivotAdr": -1.96,
+  "riskPerSharePct": 3.42,
+  "adrPct": 3.68,
+  "extensionAdr": 0.81,
+  "breakDate": null,
+  "metrics": {
+   "baseBars": 37,
+   "baseWeeks": 7.4,
+   "depthPct": 14.5,
+   "priorMovePct": 31,
+   "higherLows": 1,
+   "contraction": 0.99,
+   "closeRange10Adr": 1.4,
+   "surf10": 0.81,
+   "surf20": 0.28,
+   "slope20": -1.64,
+   "baseLow": 525,
+   "lastSwingLow": 538.57
+  },
+  "reasons": [
+   "선행 상승 +31%",
+   "베이스 7.4주",
+   "깊이 14.5%",
+   "저점 상승 1회",
+   "진폭 0.99배 · 10일 종가폭 1.4 ADR",
+   "10일선 +0.8 ADR · 20일선 +0.3 ADR",
+   "✗ 20일선 기울기 -1.64%"
+  ],
+  "earnings": null
+ },
+ "site": {
+  "rs": {
+   "m1": {
+    "v": 0.034803332178666,
+    "pct": 60.00901713255185
+   },
+   "m3": {
+    "v": 0.275586118048897,
+    "pct": 85.1668169522092
+   },
+   "m6": {
+    "v": 0.14641557202311628,
+    "pct": 61.09107303877367
+   }
+  },
+  "ret1m": -3.59,
+  "ret3m": 15.22,
+  "ret6m": 3.64,
+  "marketCap": "23.00B",
+  "volx": 1.17,
+  "volSurgeWk": 1.54,
+  "high52": 92.79,
+  "newHigh52": false,
+  "adr": 3.68,
+  "div50": 0.43,
+  "div200": 4.45,
+  "targetStatus": false,
+  "saleCy": 2.31,
+  "saleNy": 9.21,
+  "epsCy": -15.3,
+  "epsNy": 26.04,
+  "cyTrend": -3.66,
+  "nyTrend": -2.57,
+  "est": {
+   "cyCur": 23.59631,
+   "cy30": 24.49244,
+   "nyCur": 29.74061,
+   "ny30": 30.52535
+  },
+  "fs": {
+   "sale": [
+    -1.92,
+    -1.62,
+    7.38
+   ],
+   "ni": [
+    7.59,
+    -14.68,
+    20.91
+   ],
+   "opm": [
+    42.23,
+    41.69,
+    45.14
+   ],
+   "updated": "2026-09-09 05:59:54"
+  },
+  "qualifiedBy": [],
+  "top2Since": {
+   "m1": null,
+   "m3": null,
+   "m6": null
+  },
+  "top2Streak": {
+   "m1": 0,
+   "m3": 0,
+   "m6": 0
+  }
+ },
+ "eye": null,
+ "detail": {
+  "fetchedAt": "2026-12-15",
+  "nameKo": "유나이티드 테라퓨틱스",
+  "nameEn": "UNITED THERAPEUTICS CORP",
+  "financials": {
+   "profitLabel": "영업이익",
+   "marginLabel": "영업이익률",
+   "unit": "USD",
+   "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001082554&type=10-Q",
+   "quarters": [
+    {
+     "periodEnd": "2026-09-30",
+     "derived": false,
+     "revenue": 832500000,
+     "profit": 307800000,
+     "netIncome": 258600000,
+     "margin": 37,
+     "yoy": {
+      "revenue": 4.1,
+      "profit": -20.8,
+      "netIncome": -23.6,
+      "priorEnd": "2025-09-30"
+     }
+    },
+    {
+     "periodEnd": "2026-06-30",
+     "derived": false,
+     "revenue": 783300000,
+     "profit": 330800000,
+     "netIncome": 333000000,
+     "margin": 42.2,
+     "yoy": {
+      "revenue": -1.9,
+      "profit": -9.2,
+      "netIncome": 7.6,
+      "priorEnd": "2025-06-30"
+     }
+    },
+    {
+     "periodEnd": "2026-03-31",
+     "derived": false,
+     "revenue": 781500000,
+     "profit": 325800000,
+     "netIncome": 274900000,
+     "margin": 41.7,
+     "yoy": {
+      "revenue": -1.6,
+      "profit": -14.9,
+      "netIncome": -14.7,
+      "priorEnd": "2025-03-31"
+     }
+    },
+    {
+     "periodEnd": "2025-12-31",
+     "derived": true,
+     "revenue": 790200000,
+     "profit": 356700000,
+     "netIncome": 364300000,
+     "margin": 45.1,
+     "yoy": {
+      "revenue": 7.4,
+      "profit": -0.3,
+      "netIncome": 20.9,
+      "priorEnd": "2024-12-31"
+     }
+    }
+   ]
+  },
+  "news": {
+   "items": [
+    {
+     "title": "SGIOY vs. UTHR: Which Stock Should Value Investors Buy Now?",
+     "url": "https://www.nasdaq.com/articles/sgioy-vs-uthr-which-stock-should-value-investors-buy-now",
+     "date": "2026-12-04",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "United Therapeutics Eyes Pivotal 2027 With Two FDA Decisions, Trial Results Ahead",
+     "url": "https://www.nasdaq.com/articles/united-therapeutics-eyes-pivotal-2027-two-fda-decisions-trial-results-ahead",
+     "date": "2026-11-24",
+     "publisher": "MarketBeat"
+    },
+    {
+     "title": "United Therapeutics Prepares for TYVASO Expansion After $833 Million Quarter",
+     "url": "https://www.nasdaq.com/articles/united-therapeutics-prepares-tyvaso-expansion-after-833-million-quarter",
+     "date": "2026-11-17",
+     "publisher": "MarketBeat"
+    },
+    {
+     "title": "SGIOY or UTHR: Which Is the Better Value Stock Right Now?",
+     "url": "https://www.nasdaq.com/articles/sgioy-or-uthr-which-better-value-stock-right-now-0",
+     "date": "2026-11-16",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "What United Therapeutics (UTHR) Said on Its Q3 Earnings Call",
+     "url": "https://www.nasdaq.com/articles/what-united-therapeutics-uthr-said-its-q3-earnings-call",
+     "date": "2026-11-04",
+     "publisher": "MarketBeat"
+    },
+    {
+     "title": "United Therapeutics (UTHR) Q3 2026 Earnings Call Transcript",
+     "url": "https://www.nasdaq.com/articles/united-therapeutics-uthr-q3-2026-earnings-call-transcript",
+     "date": "2026-11-04",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "United Therapeutics (UTHR) Q3 Earnings: How Key Metrics Compare to Wall Street Estimates",
+     "url": "https://www.nasdaq.com/articles/united-therapeutics-uthr-q3-earnings-how-key-metrics-compare-wall-street-estimates",
+     "date": "2026-11-04",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "United Therapeutics Corp Reports Drop In Q3 Profit",
+     "url": "https://www.nasdaq.com/articles/united-therapeutics-corp-reports-drop-q3-profit",
+     "date": "2026-11-04",
+     "publisher": "RTTNews"
+    }
+   ]
+  },
+  "filings": [
+   {
+    "form": "8-K",
+    "filingDate": "2026-11-04",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1082554/000108255426000036/uthr-20261104.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-10-22",
+    "itemsKo": [
+     "기타 중요사건",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1082554/000110465926117964/tm2628087d1_8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-10-14",
+    "itemsKo": [
+     "기타 중요사건",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1082554/000110465926115723/tm2627546d1_8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-09-08",
+    "itemsKo": [
+     "중요 계약 체결",
+     "Reg FD 공시",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1082554/000110465926105953/tm2624887d1_8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-08-05",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1082554/000108255426000028/uthr-20260805.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-07-23",
+    "itemsKo": [
+     "임원 변동",
+     "Reg FD 공시",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1082554/000110465926086068/tm2620809d1_8k.htm"
+   }
+  ],
+  "krReports": {
+   "total": 0,
+   "reports": []
+  }
+ },
+ "detailNote": null,
+ "reportPdfs": [],
+ "cnbc": [
+  {
+   "title": "Stocks making big moves midday: Accenture, Synopsys, United Therapeutics, Vicor and more",
+   "url": "https://www.cnbc.com/2026/10/01/stocks-making-the-biggest-moves-midday-acn-snps-uthr-vicr-.html",
+   "date": "2026-10-01",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "BofA's Jason Gerberry: Eli Lilly, Teva, United Therapeutics are top 2027 biopharma picks",
+   "url": "https://www.cnbc.com/video/2026/12/14/bank-of-americas-jason-gerberry-were-seeing-a-lot-of-momentum-with-eli-lilly.html",
+   "date": "2026-12-14",
+   "publisher": "CNBC",
+   "kind": "video"
+  },
+  {
+   "title": "Final Trades: Quest Diagnostics, Amazon, CrowdStrike and United Therapeutics",
+   "url": "https://www.cnbc.com/video/2026/11/24/final-trades-quest-diagnostics-amazon-crowdstrike-united-therapeutics.html",
+   "date": "2026-11-24",
+   "publisher": "CNBC",
+   "kind": "video"
+  }
+ ],
+ "kis": {
+  "ticker": "UTHR",
+  "fetchedAt": "2026-12-15",
+  "source": "한국투자증권 Open API",
+  "per": 21.51,
+  "pbr": 3.85,
+  "eps": 26.51,
+  "bps": 148.08,
+  "shares": 42588700,
+  "marketCapM": 24280,
+  "high52": 614.23,
+  "high52Date": "2026-11-04",
+  "low52": 455.63,
+  "low52Date": "2026-01-20",
+  "last": 570.1,
+  "prevClose": 539.97,
+  "nameKo": "유나이티드 테라퓨틱스",
+  "nameEn": "UNITED THERAPEUTICS CORP",
+  "listedOn": null,
+  "exchange": "나스닥",
+  "listedShares": 42588700
+ },
+ "estimates": {
+  "ticker": "UTHR",
+  "url": "https://finance.yahoo.com/quote/UTHR/analysis/",
+  "fetchedAt": "2026-12-15",
+  "source": "Yahoo Finance",
+  "periods": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "eps": 4.43,
+    "epsLow": 2.53,
+    "epsHigh": 8.68,
+    "epsYearAgo": 7.7,
+    "epsAnalysts": 16,
+    "epsGrowth": -42.5,
+    "epsCur": "USD",
+    "rev": 866959330,
+    "revAnalysts": 15,
+    "revYearAgo": 790200000,
+    "revGrowth": 9.7,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "eps": 6.11,
+    "epsLow": 4.36,
+    "epsHigh": 7.41,
+    "epsYearAgo": 5.82,
+    "epsAnalysts": 6,
+    "epsGrowth": 5,
+    "epsCur": "USD",
+    "rev": 789442430,
+    "revAnalysts": 7,
+    "revYearAgo": 781500000,
+    "revGrowth": 1,
+    "revCur": "USD"
+   },
+   {
+    "period": "0y",
+    "endDate": "2026-12-31",
+    "eps": 23.66,
+    "epsLow": 21.22,
+    "epsHigh": 28.86,
+    "epsYearAgo": 27.86,
+    "epsAnalysts": 16,
+    "epsGrowth": -15.1,
+    "epsCur": "USD",
+    "rev": 3260282420,
+    "revAnalysts": 16,
+    "revYearAgo": 3182700000,
+    "revGrowth": 2.4,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1y",
+    "endDate": "2027-12-31",
+    "eps": 29.64,
+    "epsLow": 19.26,
+    "epsHigh": 39.88,
+    "epsYearAgo": 23.66,
+    "epsAnalysts": 16,
+    "epsGrowth": 25.3,
+    "epsCur": "USD",
+    "rev": 3559622090,
+    "revAnalysts": 16,
+    "revYearAgo": 3260282420,
+    "revGrowth": 9.2,
+    "revCur": "USD"
+   }
+  ],
+  "changes": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "cur": "USD",
+    "now": 4.43,
+    "d7": -2.3,
+    "d30": -4.1,
+    "d90": -34,
+    "ago90": 6.71,
+    "up7": 1,
+    "up30": 1,
+    "down7": 2,
+    "down30": 1
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "cur": "USD",
+    "now": 6.11,
+    "d7": 0,
+    "d30": 0,
+    "d90": -3.5,
+    "ago90": 6.33,
+    "up7": 0,
+    "up30": 1,
+    "down7": 2,
+    "down30": 1
+   },
+   {
+    "period": "0y",
+    "endDate": "2026-12-31",
+    "cur": "USD",
+    "now": 23.66,
+    "d7": -1.5,
+    "d30": -3.4,
+    "d90": -9.2,
+    "ago90": 26.04,
+    "up7": 0,
+    "up30": 3,
+    "down7": 0,
+    "down30": 9
+   },
+   {
+    "period": "+1y",
+    "endDate": "2027-12-31",
+    "cur": "USD",
+    "now": 29.64,
+    "d7": -0.8,
+    "d30": -2.9,
+    "d90": 3.3,
+    "ago90": 28.69,
+    "up7": 0,
+    "up30": 5,
+    "down7": 1,
+    "down30": 8
+   }
+  ],
+  "surprises": [
+   {
+    "quarter": "2026-09-30",
+    "actual": 5.71,
+    "estimate": 6.04,
+    "surprisePct": -5.5,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-06-30",
+    "actual": 7.27,
+    "estimate": 6.86,
+    "surprisePct": 5.9,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-03-31",
+    "actual": 5.82,
+    "estimate": 6.86,
+    "surprisePct": -15.1,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2025-12-31",
+    "actual": 7.7,
+    "estimate": 6.76,
+    "surprisePct": 14,
+    "cur": "USD"
+   }
+  ],
+  "beats": 2,
+  "ratings": {
+   "upgrades": 2,
+   "downgrades": 0,
+   "initiations": 3,
+   "ptRaised": 9,
+   "ptLowered": 2,
+   "total": 15,
+   "recent": [
+    {
+     "date": "2026-12-14",
+     "firm": "B of A Securities",
+     "action": "up",
+     "from": "Neutral",
+     "to": "Buy",
+     "ptAction": "Raises",
+     "pt": 676,
+     "ptPrior": 650
+    },
+    {
+     "date": "2026-12-11",
+     "firm": "Chardan Capital",
+     "action": "init",
+     "from": null,
+     "to": "Buy",
+     "ptAction": "Announces",
+     "pt": 880,
+     "ptPrior": null
+    },
+    {
+     "date": "2026-12-09",
+     "firm": "Oppenheimer",
+     "action": "init",
+     "from": null,
+     "to": "Outperform",
+     "ptAction": "Announces",
+     "pt": 715,
+     "ptPrior": null
+    },
+    {
+     "date": "2026-12-07",
+     "firm": "JP Morgan",
+     "action": "main",
+     "from": "Overweight",
+     "to": "Overweight",
+     "ptAction": "Raises",
+     "pt": 710,
+     "ptPrior": 695
+    },
+    {
+     "date": "2026-11-05",
+     "firm": "TD Cowen",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Raises",
+     "pt": 700,
+     "ptPrior": 675
+    },
+    {
+     "date": "2026-11-05",
+     "firm": "RBC Capital",
+     "action": "main",
+     "from": "Outperform",
+     "to": "Outperform",
+     "ptAction": "Raises",
+     "pt": 725,
+     "ptPrior": 697
+    },
+    {
+     "date": "2026-11-05",
+     "firm": "Wells Fargo",
+     "action": "main",
+     "from": "Overweight",
+     "to": "Overweight",
+     "ptAction": "Raises",
+     "pt": 703,
+     "ptPrior": 700
+    },
+    {
+     "date": "2026-11-04",
+     "firm": "BTIG",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Raises",
+     "pt": 768,
+     "ptPrior": 728
+    },
+    {
+     "date": "2026-10-28",
+     "firm": "JP Morgan",
+     "action": "main",
+     "from": "Overweight",
+     "to": "Overweight",
+     "ptAction": "Lowers",
+     "pt": 695,
+     "ptPrior": 710
+    },
+    {
+     "date": "2026-10-22",
+     "firm": "RBC Capital",
+     "action": "main",
+     "from": "Outperform",
+     "to": "Outperform",
+     "ptAction": "Lowers",
+     "pt": 697,
+     "ptPrior": 708
+    }
+   ]
+  },
+  "nextEarnings": {
+   "date": "2027-02-24",
+   "upcoming": true,
+   "estimated": true
+  }
+ },
+ "chart": {
+  "lastBar": "2026-12-14",
+  "numbers": {
+   "price": 569.93,
+   "ma20": 564.01,
+   "ma50": 567.47,
+   "ma150": 542.93,
+   "distMA50": 0.43,
+   "periodHigh": 614.23,
+   "pullbackFromHigh": -7.21,
+   "volRatio20": 1.15,
+   "dryUpRatio": 0.81
+  },
+  "last10": [
+   {
+    "d": "2026-12-01",
+    "o": 554.81,
+    "h": 556.16,
+    "l": 525,
+    "c": 540.46,
+    "v": 926700,
+    "clsPos": 50,
+    "gapPct": 0.08
+   },
+   {
+    "d": "2026-12-02",
+    "o": 544.05,
+    "h": 556.71,
+    "l": 541.99,
+    "c": 553.09,
+    "v": 492300,
+    "clsPos": 75,
+    "gapPct": 0.66
+   },
+   {
+    "d": "2026-12-03",
+    "o": 548.47,
+    "h": 565.4,
+    "l": 541.69,
+    "c": 564.75,
+    "v": 518000,
+    "clsPos": 97,
+    "gapPct": -0.84
+   },
+   {
+    "d": "2026-12-04",
+    "o": 568.43,
+    "h": 571.69,
+    "l": 561.2,
+    "c": 565.24,
+    "v": 317100,
+    "clsPos": 39,
+    "gapPct": 0.65
+   },
+   {
+    "d": "2026-12-07",
+    "o": 559.87,
+    "h": 569.9,
+    "l": 541.72,
+    "c": 543.27,
+    "v": 353600,
+    "clsPos": 6,
+    "gapPct": -0.95
+   },
+   {
+    "d": "2026-12-08",
+    "o": 541.42,
+    "h": 555.84,
+    "l": 538.57,
+    "c": 553.26,
+    "v": 348800,
+    "clsPos": 85,
+    "gapPct": -0.34
+   },
+   {
+    "d": "2026-12-09",
+    "o": 556.46,
+    "h": 562.06,
+    "l": 550.71,
+    "c": 554.61,
+    "v": 304100,
+    "clsPos": 34,
+    "gapPct": 0.58
+   },
+   {
+    "d": "2026-12-10",
+    "o": 550.08,
+    "h": 553.85,
+    "l": 540.33,
+    "c": 545.08,
+    "v": 230800,
+    "clsPos": 35,
+    "gapPct": -0.82
+   },
+   {
+    "d": "2026-12-11",
+    "o": 544.12,
+    "h": 557.29,
+    "l": 538.85,
+    "c": 539.97,
+    "v": 386800,
+    "clsPos": 6,
+    "gapPct": -0.18
+   },
+   {
+    "d": "2026-12-14",
+    "o": 553.88,
+    "h": 572.96,
+    "l": 540.19,
+    "c": 569.93,
+    "v": 500307,
+    "clsPos": 91,
+    "gapPct": 2.58
+   }
+  ],
+  "png3m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/UTHR-3m.png",
+  "png6m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/UTHR-6m.png"
+ },
+ "market": {
+  "verdict": "yellow",
+  "ko": "🟡 10일선이 20일선을 막 넘음(2일째) — 보통 1주쯤 뒤가 더 좋았다. 지금은 지켜볼 때",
+  "finraKo": "🟢 빚내서 산 주식(마진부채)이 1년 전보다 +12.1% — 정상 범위",
+  "finraLevel": "normal"
+ },
+ "nDeep": null
+}

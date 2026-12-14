@@ -2,6 +2,12 @@
  "ticker": "ORKA",
  "news": [
   {
+   "title": "Oruka Therapeutics (ORKA) Targets Q1 2027 Phase 3 Start After Positive ORKA-001 Results",
+   "url": "https://www.nasdaq.com/articles/oruka-therapeutics-orka-targets-q1-2027-phase-3-start-after-positive-orka-001-results",
+   "date": "2026-12-14",
+   "publisher": "RTTNews"
+  },
+  {
    "title": "Oruka Therapeutics, Inc. (ORKA) Down 12.7% Since Last Earnings Report: Can It Rebound?",
    "url": "https://www.nasdaq.com/articles/oruka-therapeutics-inc-orka-down-127-last-earnings-report-can-it-rebound",
    "date": "2026-12-09",
@@ -18,6 +24,12 @@
    "url": "https://www.nasdaq.com/articles/orukas-orka-001-delivers-61-complete-skin-clearance-phase-iib-psoriasis-study",
    "date": "2026-10-27",
    "publisher": "MarketBeat"
+  },
+  {
+   "title": "Oruka's Experimental Drug Shows Strong Skin Clearance In Phase 2 Psoriasis Trial",
+   "url": "https://www.nasdaq.com/articles/orukas-experimental-drug-shows-strong-skin-clearance-phase-2-psoriasis-trial",
+   "date": "2026-10-26",
+   "publisher": "RTTNews"
   },
   {
    "title": "Oruka Advances ORKA-001 Toward Phase 3 After Positive Psoriasis Data",
@@ -38,135 +50,200 @@
    "publisher": "Zacks"
   },
   {
-   "title": "Show Me The Money: ORKA Makes A Splash With A 500%+ Gain; More Catalysts Ahead",
-   "url": "https://www.nasdaq.com/articles/show-me-money-orka-makes-splash-500-gain-more-catalysts-ahead",
-   "date": "2026-08-21",
-   "publisher": "RTTNews"
-  },
-  {
-   "title": "Oruka Therapeutics to Host Conference Call to Report Week 52 Data for ORKA-001 from the EVERLAST-A Trial on December 14, 2026",
-   "url": "https://finance.yahoo.com/healthcare/articles/oruka-therapeutics-host-conference-call-210100315.html",
-   "date": "2026-12-11",
-   "publisher": "GlobeNewswire",
+   "title": "Is Oruka Therapeutics (ORKA) Above Fair Value After Trial Results?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/oruka-therapeutics-orka-above-fair-220843969.html",
+   "date": "2026-12-14",
+   "publisher": "Simply Wall St.",
    "via": "Yahoo"
   },
   {
-   "title": "Oruka Therapeutics Insider Sold Shares Worth $2,652,898, According to a Recent SEC Filing",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/oruka-therapeutics-insider-sold-shares-090701607.html",
-   "date": "2026-12-03",
+   "title": "Oruka Therapeutics Proposes $500 Million Stock Offering",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/oruka-therapeutics-proposes-500-million-220748744.html",
+   "date": "2026-12-14",
    "publisher": "MT Newswires",
    "via": "Yahoo"
   },
   {
-   "title": "Oruka Therapeutics (ORKA) Rallies On Phase 2 Psoriasis Data As Valuation Looks Pricey",
-   "url": "https://finance.yahoo.com/healthcare/articles/oruka-therapeutics-orka-rallies-phase-051543320.html",
-   "date": "2026-11-28",
+   "title": "Oruka Therapeutics Announces Proposed $500 Million Public Offering of its Common Stock",
+   "url": "https://finance.yahoo.com/healthcare/articles/oruka-therapeutics-announces-proposed-500-215000661.html",
+   "date": "2026-12-14",
+   "publisher": "GlobeNewswire",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Oruka Scores A Whale Of A 'Home Run;' Is AbbVie Drenched?",
+   "url": "https://finance.yahoo.com/m/0b961d76-d5b2-3b7f-9dc8-cd002356bdc7/oruka-scores-a-whale-of-a.html",
+   "date": "2026-12-14",
+   "publisher": "Investor's Business Daily",
+   "via": "Yahoo"
+  },
+  {
+   "title": "5.3x P B Says Oruka Therapeutics (ORKA) Looks Fairly Valued On Psoriasis Trial Data",
+   "url": "https://finance.yahoo.com/healthcare/articles/5-3x-p-b-says-210921878.html",
+   "date": "2026-12-14",
    "publisher": "Simply Wall St.",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Oruka hits ‘home run’ as psoriasis drug shows potential for once-yearly dosing",
+   "url": "https://finance.yahoo.com/healthcare/articles/oruka-hits-home-run-psoriasis-200500536.html",
+   "date": "2026-12-14",
+   "publisher": "BioPharma Dive",
+   "via": "Yahoo"
+  },
+  {
+   "title": "ORKA Stock Hits 6.5-Year Highs – Oruka’s Psoriasis Trial Data Exceeds Clear Street’s ‘Bull-Case Threshold’",
+   "url": "https://finance.yahoo.com/healthcare/articles/orka-stock-hits-6-5-171632124.html",
+   "date": "2026-12-14",
+   "publisher": "Stocktwits",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Oruka Therapeutics climbs 20% psoriasis trial results",
+   "url": "https://finance.yahoo.com/healthcare/articles/oruka-therapeutics-climbs-20-psoriasis-162800902.html",
+   "date": "2026-12-14",
+   "publisher": "Proactive",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Why Is Oruka Therapeutics Stock Surging Today?",
+   "url": "https://finance.yahoo.com/healthcare/articles/why-oruka-therapeutics-stock-surging-144451130.html",
+   "date": "2026-12-14",
+   "publisher": "InvestorsHub",
    "via": "Yahoo"
   }
  ],
  "filings": [
   {
    "form": "8-K",
-   "filingDate": "2026-10-26",
-   "reportDate": "2026-10-26",
-   "items": [
-    "7.01",
-    "8.01",
-    "9.01"
-   ],
+   "filingDate": "2026-12-14",
    "itemsKo": [
     "Reg FD 공시",
     "기타 중요사건",
     "재무제표·첨부"
    ],
    "isEarnings": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/907654/000121390026112281/ea0309594-8k_oruka.htm",
-   "description": "CURRENT REPORT"
+   "url": "https://www.sec.gov/Archives/edgar/data/907654/000121390026129117/ea0315351-8k_oruka.htm"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-10-26",
+   "itemsKo": [
+    "Reg FD 공시",
+    "기타 중요사건",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/907654/000121390026112281/ea0309594-8k_oruka.htm"
   },
   {
    "form": "8-K",
    "filingDate": "2026-08-24",
-   "reportDate": "2026-08-24",
-   "items": [
-    "5.02",
-    "9.01"
-   ],
    "itemsKo": [
     "임원 변동",
     "재무제표·첨부"
    ],
    "isEarnings": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/907654/000121390026093021/ea0302923-8k_oruka.htm",
-   "description": "CURRENT REPORT"
+   "url": "https://www.sec.gov/Archives/edgar/data/907654/000121390026093021/ea0302923-8k_oruka.htm"
   },
   {
    "form": "8-K",
    "filingDate": "2026-08-10",
-   "reportDate": "2026-08-10",
-   "items": [
-    "2.02",
-    "9.01"
-   ],
    "itemsKo": [
     "실적 발표",
     "재무제표·첨부"
    ],
    "isEarnings": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/907654/000121390026086933/ea0301312-8k_oruka.htm",
-   "description": "CURRENT REPORT"
+   "url": "https://www.sec.gov/Archives/edgar/data/907654/000121390026086933/ea0301312-8k_oruka.htm"
   },
   {
    "form": "8-K",
    "filingDate": "2026-06-04",
-   "reportDate": "2026-06-02",
-   "items": [
-    "5.07"
-   ],
    "itemsKo": [
     "주주총회 표결"
    ],
    "isEarnings": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/907654/000121390026065294/ea0293648-8k_oruka.htm",
-   "description": "CURRENT REPORT"
+   "url": "https://www.sec.gov/Archives/edgar/data/907654/000121390026065294/ea0293648-8k_oruka.htm"
   },
   {
    "form": "8-K",
    "filingDate": "2026-06-01",
-   "reportDate": "2026-05-29",
-   "items": [
-    "8.01",
-    "9.01"
-   ],
    "itemsKo": [
     "기타 중요사건",
     "재무제표·첨부"
    ],
    "isEarnings": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/907654/000121390026063481/ea0292876-8k_oruka.htm",
-   "description": "CURRENT REPORT"
-  },
-  {
-   "form": "8-K",
-   "filingDate": "2026-04-30",
-   "reportDate": "2026-04-27",
-   "items": [
-    "2.02",
-    "8.01",
-    "9.01"
-   ],
-   "itemsKo": [
-    "실적 발표",
-    "기타 중요사건",
-    "재무제표·첨부"
-   ],
-   "isEarnings": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/907654/000121390026050249/ea0288461-8k_oruka.htm",
-   "description": "CURRENT REPORT"
+   "url": "https://www.sec.gov/Archives/edgar/data/907654/000121390026063481/ea0292876-8k_oruka.htm"
   }
  ],
- "financials": null,
- "krReports": null,
+ "financials": {
+  "profitLabel": "영업이익",
+  "marginLabel": "영업이익률",
+  "unit": "USD",
+  "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000907654&type=10-Q",
+  "quarters": [
+   {
+    "periodEnd": "2024-03-31",
+    "derived": false,
+    "revenue": 0,
+    "profit": -2482000,
+    "netIncome": -2009000,
+    "margin": null,
+    "yoy": {
+     "revenue": null,
+     "profit": -38.2,
+     "netIncome": -49.3,
+     "priorEnd": "2023-03-31"
+    }
+   },
+   {
+    "periodEnd": "2023-12-31",
+    "derived": true,
+    "revenue": 0,
+    "profit": -1590000,
+    "netIncome": -1089000,
+    "margin": null,
+    "yoy": {
+     "revenue": null,
+     "profit": -2.7,
+     "netIncome": 7.2,
+     "priorEnd": "2022-12-31"
+    }
+   },
+   {
+    "periodEnd": "2023-03-31",
+    "derived": false,
+    "revenue": 0,
+    "profit": -1796000,
+    "netIncome": -1346000,
+    "margin": null,
+    "yoy": {
+     "revenue": null,
+     "profit": 45.2,
+     "netIncome": 58.9,
+     "priorEnd": "2022-03-31"
+    }
+   },
+   {
+    "periodEnd": "2022-12-31",
+    "derived": true,
+    "revenue": 0,
+    "profit": -1548000,
+    "netIncome": -1174000,
+    "margin": null,
+    "yoy": {
+     "revenue": null,
+     "profit": 72.7,
+     "netIncome": 79.3,
+     "priorEnd": "2021-12-31"
+    }
+   }
+  ]
+ },
+ "krReports": {
+  "total": 0,
+  "reports": []
+ },
  "site": {
   "targetStatus": false,
   "saleCy": 0,
@@ -176,7 +253,7 @@
   "cyTrend": 10.01,
   "nyTrend": 2.25,
   "newHigh52": false,
-  "bbCenterBrk5d": false,
+  "bbCenterBrk5d": true,
   "fs": {
    "sale": [
     null,

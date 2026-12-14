@@ -66,21 +66,21 @@ window.TEAM6_DATA = {
       "deep": {
         "status": "done",
         "ticker": "KOD",
-        "company": "코디악 사이언시스는 눈 안쪽 망막 질환 치료제를 개발하는 미국 바이오 회사다. 아직 파는 약이 없고, 핵심 후보 젠쿠다(성분명 타코시맙)로 습성 황반변성·당뇨망막병증·망막정맥폐쇄 3개 적응증의 3상을 마쳤다. 매출이 없어 연구개발비는 주식을 새로 발행해 메운다.",
-        "lead": "9월 말 3상 성공 발표 한 번으로 주가가 석 달 만에 261% 오른 임상 단계 바이오다. 가장 강한 근거는 젠쿠다가 기존 표준약 아일리아와 같은 시력 개선을 내면서 환자 54%를 6개월에 한 번 주사로 유지했다는 3상 결과이고, 증권사 목표주가도 최근 7건이 올랐다. 가장 큰 걱정은 돈이다 — 9월 말 현금이 8,870만 달러뿐이라 분기 순손실 6,620만 달러를 메우려고 그 뒤 주식을 더 팔아 6,900만 달러를 조달했다. 12월 중 나올 KSI-101 3상 첫 결과가 실패로 나오면 이 그림은 한 번에 깨진다.",
-        "newsNarrative": "9월 28일 젠쿠다의 습성 황반변성 3상 성공 발표가 모든 것을 바꿨고 그날 주가가 두 배 넘게 뛰었다. 기존 표준약과 시력 개선 효과가 같은데 환자 절반 이상이 6개월에 한 번만 맞아도 됐다는 점이 핵심이었고, 증권사 목표주가 평균은 10월 초 117.50달러로 65% 올랐다. 11월 13일 3분기 발표에서 회사는 3개 적응증 허가신청(BLA)을 4분기 안에 내겠다고 했고, KSI-101의 3상 첫 결과는 12월에 나온다고 재확인했다. 즉 지금 주가는 실적이 아니라 허가 신청과 12월 임상 결과라는 두 일정 위에 서 있다.",
+        "company": "코디악 사이언시스는 눈 안쪽 망막 질환 치료제를 개발하는 임상 단계 바이오 회사다. 아직 판매하는 약이 없어 제품 매출이 없고, 주사 간격을 최대 6개월까지 늘린 습성 황반변성 치료제 젠쿠다(Zenkuda)가 회사 가치의 대부분이다. 2026년 9월 3상 다섯 건을 마치고 습성 황반변성·당뇨망막병증·망막정맥폐쇄 3개 적응증으로 미국 허가 신청을 준비 중이다.",
+        "lead": "임상 성공으로 3개월 만에 주가가 264% 오른 뒤 2.6주째 쉬고 있는 바이오 종목이다. 가장 강한 근거는 9월 말 3상에서 환자 54%가 6개월에 한 번 투여로 효과를 유지해 기존 표준치료제와 대등함을 보인 점이다. 12월 중 발표 예정인 KSI-101 3상 첫 결과가 빗나가면 이 그림은 한 번에 깨진다.",
+        "newsNarrative": "9월 28일 젠쿠다 3상 결과 발표가 이 종목의 출발점이다. 48주 시력 개선이 기존 표준치료제 아일리아와 대등했고 환자 절반 이상이 6개월에 한 번만 맞아도 됐다는 점이 평가받아 주가가 약 170% 뛰었다. 이후 증권사 목표주가가 줄줄이 올라 컨센서스(증권사 예상치 평균)가 10월 초 117.50달러로 65% 높아졌다. 11월 12일 3분기 실적에서는 4분기 중 3개 적응증 허가 신청과 12월 중 후속 약물 3상 결과 공개 계획을 밝혔고, 12월 11일에는 이사 한 명의 사임이 공시됐다.",
         "recentNews": [
           {
             "id": "n1",
-            "statement": "9월 28일 젠쿠다 3상 결과 발표로 주가가 하루에 두 배 넘게 올랐다. 기존 표준약 아일리아와 시력 개선이 같으면서 환자 절반 이상이 6개월에 한 번만 주사해도 됐기 때문이다.",
+            "statement": "9월 28일 젠쿠다 3상에서 환자 54%가 6개월 1회 투여로 효과를 유지하며 기존 표준치료제와 대등함을 입증해 주가가 약 170% 올랐다.",
             "evidence_level": "sourced",
             "sources": [
               {
-                "title": "Kodiak's Zenkuda matches Eylea in wet AMD Phase 3 study",
-                "publisher": "BioPharma Dive",
-                "url": "https://www.biopharmadive.com/news/kodiak-tabirafusp-wet-amd-daybreak-study-results/831467/",
-                "date": "2026-09-28",
-                "quote": "Zenkuda was able to match Eylea's eyesight improvement using an individualized dosing strategy that allowed more than half of trial participants to receive injections only once every six months",
+                "title": "[코디악 사이언시스 (NAS:KOD)] 6개월 지속성으로 높아진 안과 치료의 기준",
+                "publisher": "키움증권",
+                "url": "https://rreport.einfomax.co.kr/report/eqmcqgclimxgqmkgcgxegez.pdf",
+                "date": "2026-09-30",
+                "quote": "Zenkuda가 습성 황반변성 3상에서 환자 54%에 6개월에 1회 투여하며 아일리아 대비 비열등 입증하며 주가 약 170% 상승",
                 "verified": "ok",
                 "httpStatus": 200
               }
@@ -92,60 +92,60 @@ window.TEAM6_DATA = {
             "evidence_level": "no_source",
             "sources": [
               {
-                "title": "[코디악 사이언시스 (NAS:KOD)] 6개월 지속성으로 높아진 안과 치료의 기준",
-                "publisher": "키움증권",
-                "url": "https://rreport.einfomax.co.kr/report/eqmcqgclimxgqmkgcgxegcl.pdf",
-                "date": "2026-09-30",
-                "quote": "Zenkuda가 습성 황반변성 3상에서 환자 54%에 6개월에 1회 투여하며 아일리아 대비 비열등 입증하며 주가 약 170% 상승",
+                "title": "Kodiak Sciences 8-K Exhibit 99.1 — Third Quarter 2026 Financial Results",
+                "publisher": "SEC EDGAR",
+                "url": "https://www.sec.gov/Archives/edgar/data/1468748/000119312526458248/kod-ex99_1.htm",
+                "date": "2026-11-12",
+                "quote": "We are planning to submit a three-indication (wet AMD, DR, and RVO) biologics license application (\"BLA\") for Zenkuda in the fourth quarter of 2026.",
                 "verified": "ok",
                 "httpStatus": 200
               }
             ],
-            "statementOriginal": "키움증권은 이 3상 결과를 안과 치료 기준을 바꾼 사건으로 보고, 3개 적응증 허가 신청이 4분기에 들어간다고 정리했다.",
+            "statementOriginal": "회사는 11월 12일 실적 발표에서 젠쿠다를 3개 적응증으로 묶어 2026년 4분기 중 미국 허가를 신청하겠다고 밝혔다.",
             "stripped": true
           },
           {
             "id": "n3",
-            "statement": "허가 신청은 매출이 생기기 위한 첫 관문이다.",
-            "evidence_level": "sourced",
+            "statement": "근거 없음(출처에 없는 숫자라 제거됨)",
+            "evidence_level": "no_source",
             "sources": [
               {
-                "title": "Kodiak Sciences Announces Recent Business Highlights and Third Quarter 2026 Financial Results",
-                "publisher": "BioSpace",
-                "url": "https://biospace.com/press-releases/kodiak-sciences-announces-recent-business-highlights-and-third-quarter-2026-financial-results",
-                "date": "2026-11-13",
-                "quote": "We are planning to submit a three-indication (wet AMD, DR, and RVO) biologics license application (BLA) for Zenkuda in the fourth quarter of 2026.",
+                "title": "Kodiak Sciences 8-K Exhibit 99.1 — Third Quarter 2026 Financial Results",
+                "publisher": "SEC EDGAR",
+                "url": "https://www.sec.gov/Archives/edgar/data/1468748/000119312526458248/kod-ex99_1.htm",
+                "date": "2026-11-12",
+                "quote": "Enrollment of the first 300-patient cohort in the PEAK trial supporting Pivotal Analysis 1 has completed and topline results remain on track for a December 2026 release.",
                 "verified": "ok",
                 "httpStatus": 200
               }
             ],
-            "statementOriginal": "회사는 11월 3분기 발표에서 습성 황반변성·당뇨망막병증·망막정맥폐쇄 3개 적응증을 묶은 허가신청(BLA)을 4분기 안에 내겠다고 밝혔다. 허가 신청은 매출이 생기기 위한 첫 관문이다."
+            "statementOriginal": "후속 약물 KSI-101 의 3상 첫 300명 등록이 끝나 12월 중 첫 결과가 나올 예정이다.",
+            "stripped": true
           },
           {
             "id": "n4",
-            "statement": "지금 주가를 움직일 가장 가까운 사건이다.",
+            "statement": "3분기 순손실은 6,620만 달러, 주당 1.05달러였다.",
             "evidence_level": "sourced",
             "sources": [
               {
-                "title": "Kodiak Sciences Announces Recent Business Highlights and Third Quarter 2026 Financial Results",
-                "publisher": "BioSpace",
-                "url": "https://biospace.com/press-releases/kodiak-sciences-announces-recent-business-highlights-and-third-quarter-2026-financial-results",
-                "date": "2026-11-13",
-                "quote": "Topline results remain on track for a December 2026 release.",
+                "title": "Kodiak Sciences 8-K Exhibit 99.1 — Third Quarter 2026 Financial Results",
+                "publisher": "SEC EDGAR",
+                "url": "https://www.sec.gov/Archives/edgar/data/1468748/000119312526458248/kod-ex99_1.htm",
+                "date": "2026-11-12",
+                "quote": "Net loss for the third quarter of 2026 was $66.2 million, or $1.05 per share",
                 "verified": "ok",
                 "httpStatus": 200
               }
-            ],
-            "statementOriginal": "다음 후보 물질 KSI-101의 3상 첫 결과가 12월 중에 나온다고 회사가 재확인했다. 지금 주가를 움직일 가장 가까운 사건이다."
+            ]
           },
           {
             "id": "n5",
-            "statement": "증권사 목표주가 평균이 10월 초 117.50달러로 65% 올랐다. 3상 결과를 반영해 전망이 한 단계 올라선 것이다.",
+            "statement": "10월 초 증권사 컨센서스 목표주가가 65.16% 올라 117.50달러가 됐다.",
             "evidence_level": "sourced",
             "sources": [
               {
                 "title": "Kodiak Sciences Consensus Price Target Increased by 65.16% to $117.50",
-                "publisher": "Fintel",
+                "publisher": "Fintel (Nasdaq)",
                 "url": "https://www.nasdaq.com/articles/kodiak-sciences-consensus-price-target-increased-6516-11750",
                 "date": "2026-10-02",
                 "quote": "Kodiak Sciences Consensus Price Target Increased by 65.16% to $117.50",
@@ -156,36 +156,35 @@ window.TEAM6_DATA = {
           },
           {
             "id": "n6",
-            "statement": "차별화 여부는 진행 중인 당뇨황반부종 3상에서 갈린다.",
+            "statement": "12월 11일 리처드 레비 이사의 사임이 공시됐고, 회사와의 이견 때문은 아니라고 밝혔다.",
             "evidence_level": "sourced",
             "sources": [
               {
-                "title": "[코디악 사이언시스 (NAS:KOD)] 6개월 지속성으로 높아진 안과 치료의 기준",
-                "publisher": "키움증권",
-                "url": "https://rreport.einfomax.co.kr/report/eqmcqgclimxgqmkgcgxegcl.pdf",
-                "date": "2026-09-30",
-                "quote": "다만 VEGF 뿐 아니라 IL-6 까지 함께 억제함으로써 얻을 수 있는 추가적인 치료 효과는 이번 습성 황반변성 임상에서는 뚜렷하게 확인되지 않았다.",
+                "title": "Kodiak Sciences Inc. Form 8-K (Item 5.02)",
+                "publisher": "SEC EDGAR",
+                "url": "https://www.sec.gov/Archives/edgar/data/1468748/000119312526494471/d162426d8k.htm",
+                "date": "2026-12-11",
+                "quote": "Dr. Levy's resignation was not the result of any disagreement with the Company on any matter relating to its operations, policies or practices.",
                 "verified": "ok",
                 "httpStatus": 200
               }
-            ],
-            "statementOriginal": "같은 3상에서 또 다른 후보 KSI-501도 기준을 충족했지만, 염증 물질까지 함께 막아 얻는 추가 효과는 이번 시험에서 드러나지 않았다. 차별화 여부는 진행 중인 당뇨황반부종 3상에서 갈린다."
+            ]
           }
         ],
-        "financialsNarrative": "매출이 0인 회사다. 2026년 3분기 순손실은 6,620만 달러, 주당 -1.05달러였고 그중 연구개발비가 5,830만 달러로 거의 전부였다. 9월 말 현금은 8,870만 달러로 분기 손실 한 번 반 정도밖에 남지 않았고, 회사는 이 돈으로 2027년까지는 버틴다고 밝혔다. 키움증권 추정으로도 매출은 2027년에야 3,200만 달러가 생긴다.",
+        "financialsNarrative": "제품 매출이 없고 적자가 계속 커지는 전형적인 임상 단계 바이오 재무다. 3분기 순손실 6,620만 달러 가운데 연구개발비가 5,830만 달러로 대부분을 차지한다. 9월 말 현금은 8,870만 달러로, 한 분기 손실 규모와 비슷한 수준까지 줄었다. 회사는 시장에서 조금씩 신주를 파는 방식으로 6,900만 달러를 조달했고 현금이 2027년까지 버틴다고 밝혔는데, 이는 추가 조달이 멀지 않았다는 뜻이다.",
         "financials": {
           "revenueTrend": [
             {
               "id": "f1",
-              "statement": "제품 매출이 아직 없다. 키움증권 추정으로 2024~2026년 매출은 0이고 2027년에야 3,200만 달러가 잡힌다.",
+              "statement": "2024년부터 2026년까지 매출은 0 이고, 증권사 추정으로도 첫 매출은 2027년 3,200만 달러로 잡힌다.",
               "evidence_level": "sourced",
               "sources": [
                 {
                   "title": "[코디악 사이언시스 (NAS:KOD)] 6개월 지속성으로 높아진 안과 치료의 기준",
                   "publisher": "키움증권",
-                  "url": "https://rreport.einfomax.co.kr/report/eqmcqgclimxgqmkgcgxegcl.pdf",
+                  "url": "https://rreport.einfomax.co.kr/report/eqmcqgclimxgqmkgcgxegez.pdf",
                   "date": "2026-09-30",
-                  "quote": "매출액 0 0 0 32",
+                  "quote": "(백만 $) FY24 FY25 FY26E FY27E \n매출액 0 0 0 32",
                   "verified": "ok",
                   "httpStatus": 200
                 }
@@ -195,31 +194,33 @@ window.TEAM6_DATA = {
           "profitTrend": [
             {
               "id": "f2",
-              "statement": "2026년 3분기 순손실이 6,620만 달러, 주당 -1.05달러였다. 매출이 없으니 손실 폭은 연구개발 지출 속도가 결정한다.",
-              "evidence_level": "sourced",
+              "statement": "근거 없음(출처에 없는 숫자라 제거됨)",
+              "evidence_level": "no_source",
               "sources": [
                 {
-                  "title": "Kodiak Sciences Announces Recent Business Highlights and Third Quarter 2026 Financial Results",
-                  "publisher": "BioSpace",
-                  "url": "https://biospace.com/press-releases/kodiak-sciences-announces-recent-business-highlights-and-third-quarter-2026-financial-results",
-                  "date": "2026-11-13",
-                  "quote": "Net loss for the third quarter of 2026 was $66.2 million, or $1.05 per share on a basic and diluted basis.",
+                  "title": "Kodiak Sciences 8-K Exhibit 99.1 — Third Quarter 2026 Financial Results",
+                  "publisher": "SEC EDGAR",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1468748/000119312526458248/kod-ex99_1.htm",
+                  "date": "2026-11-12",
+                  "quote": "Research and development (R&D) expenses were $58.3 million for the third quarter of 2026",
                   "verified": "ok",
                   "httpStatus": 200
                 }
-              ]
+              ],
+              "statementOriginal": "3분기 순손실 6,620만 달러 중 연구개발비가 5,830만 달러로, 적자의 대부분이 임상 비용이다.",
+              "stripped": true
             },
             {
               "id": "f3",
-              "statement": "3분기 연구개발비는 5,830만 달러로 손실의 대부분을 차지했다. 3상 다섯 건과 허가 신청 준비에 돈이 몰린 결과다.",
+              "statement": "영업적자는 2024년 1억 8,700만 달러에서 2026년 2억 7,000만 달러로 매년 커지는 것으로 추정된다.",
               "evidence_level": "sourced",
               "sources": [
                 {
-                  "title": "Kodiak Sciences Announces Recent Business Highlights and Third Quarter 2026 Financial Results",
-                  "publisher": "BioSpace",
-                  "url": "https://biospace.com/press-releases/kodiak-sciences-announces-recent-business-highlights-and-third-quarter-2026-financial-results",
-                  "date": "2026-11-13",
-                  "quote": "Research and development (R&D) expenses were $58.3 million for the third quarter of 2026.",
+                  "title": "[코디악 사이언시스 (NAS:KOD)] 6개월 지속성으로 높아진 안과 치료의 기준",
+                  "publisher": "키움증권",
+                  "url": "https://rreport.einfomax.co.kr/report/eqmcqgclimxgqmkgcgxegez.pdf",
+                  "date": "2026-09-30",
+                  "quote": "영업이익 -187 -234 -270 -279",
                   "verified": "ok",
                   "httpStatus": 200
                 }
@@ -229,68 +230,53 @@ window.TEAM6_DATA = {
           "guidance": [
             {
               "id": "g1",
-              "statement": "그 이후 자금 계획은 제시하지 않았다.",
+              "statement": "회사는 보유 현금으로 2027년까지 운영이 가능하다고 밝혔다.",
               "evidence_level": "sourced",
               "sources": [
                 {
-                  "title": "Kodiak Sciences Announces Recent Business Highlights and Third Quarter 2026 Financial Results",
-                  "publisher": "BioSpace",
-                  "url": "https://biospace.com/press-releases/kodiak-sciences-announces-recent-business-highlights-and-third-quarter-2026-financial-results",
-                  "date": "2026-11-13",
+                  "title": "Kodiak Sciences 8-K Exhibit 99.1 — Third Quarter 2026 Financial Results",
+                  "publisher": "SEC EDGAR",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1468748/000119312526458248/kod-ex99_1.htm",
+                  "date": "2026-11-12",
                   "quote": "We expect that our current cash and cash equivalents will support our current and planned operations into 2027.",
                   "verified": "ok",
                   "httpStatus": 200
                 }
-              ],
-              "statementOriginal": "회사는 9월 말 현금 8,870만 달러로 2027년까지 운영을 이어갈 수 있다고 밝혔다. 그 이후 자금 계획은 제시하지 않았다."
+              ]
             },
             {
               "id": "g2",
-              "statement": "매출 전망 대신 일정을 제시했다 — 9월 말 현금은 8,870만 달러이고, 4분기 허가 신청과 12월 임상 결과가 다음 단계다.",
-              "evidence_level": "sourced",
+              "statement": "근거 없음(출처에 없는 숫자라 제거됨)",
+              "evidence_level": "no_source",
               "sources": [
                 {
-                  "title": "Kodiak Sciences Announces Recent Business Highlights and Third Quarter 2026 Financial Results",
-                  "publisher": "BioSpace",
-                  "url": "https://biospace.com/press-releases/kodiak-sciences-announces-recent-business-highlights-and-third-quarter-2026-financial-results",
-                  "date": "2026-11-13",
-                  "quote": "Kodiak ended the third quarter of 2026 with $88.7 million of cash and cash equivalents.",
+                  "title": "Kodiak Sciences 8-K Exhibit 99.1 — Third Quarter 2026 Financial Results",
+                  "publisher": "SEC EDGAR",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1468748/000119312526458248/kod-ex99_1.htm",
+                  "date": "2026-11-12",
+                  "quote": "Kodiak raised aggregate net proceeds of $69 million from sales of common stock under its at-the-market (ATM) equity offering facility",
                   "verified": "ok",
                   "httpStatus": 200
                 }
-              ]
+              ],
+              "statementOriginal": "9월 말 현금은 8,870만 달러이며, 시장에서 조금씩 신주를 파는 제도로 6,900만 달러를 조달했다.",
+              "stripped": true
             }
           ],
           "estimateRevisions": {
-            "direction": "mixed",
+            "direction": "raised",
             "claims": [
               {
                 "id": "e1",
-                "statement": "증권사 목표주가 평균이 10월 초 117.50달러로 65% 올랐다. 3상 성공이 전망치에 반영된 결과다.",
+                "statement": "3상 결과 이후 증권사 목표주가가 일제히 올라 컨센서스가 65.16% 상향된 117.50달러가 됐다.",
                 "evidence_level": "sourced",
                 "sources": [
                   {
                     "title": "Kodiak Sciences Consensus Price Target Increased by 65.16% to $117.50",
-                    "publisher": "Fintel",
+                    "publisher": "Fintel (Nasdaq)",
                     "url": "https://www.nasdaq.com/articles/kodiak-sciences-consensus-price-target-increased-6516-11750",
                     "date": "2026-10-02",
                     "quote": "Kodiak Sciences Consensus Price Target Increased by 65.16% to $117.50",
-                    "verified": "ok",
-                    "httpStatus": 200
-                  }
-                ]
-              },
-              {
-                "id": "e2",
-                "statement": "3상 발표 직전인 9월 28일만 해도 목표주가 평균은 90.6달러였다. 전망이 얼마나 빨리 뒤집혔는지 보여 준다.",
-                "evidence_level": "sourced",
-                "sources": [
-                  {
-                    "title": "[코디악 사이언시스 (NAS:KOD)] 6개월 지속성으로 높아진 안과 치료의 기준",
-                    "publisher": "키움증권",
-                    "url": "https://rreport.einfomax.co.kr/report/eqmcqgclimxgqmkgcgxegcl.pdf",
-                    "date": "2026-09-30",
-                    "quote": "목표주가 컨센서스: $90.6",
                     "verified": "ok",
                     "httpStatus": 200
                   }
@@ -299,17 +285,17 @@ window.TEAM6_DATA = {
             ]
           }
         },
-        "estimatesNarrative": "목표주가는 올리는데 이익 전망은 조금씩 더 나빠지는 엇갈린 그림이다. 최근 의견 8건 중 7건이 목표주가를 올렸고 내린 곳은 없으며, 12월 4일 HC Wainwright가 126달러에서 130달러로, 11월 13일 UBS가 120달러에서 150달러로 올렸다. 반면 올해 주당순손실 전망은 -4.03달러로 30일 전보다 1.1% 더 커졌고, 9월 분기 실적도 -1.05달러로 예상(-1.01달러)보다 나빴다. 매출 전망이 2027년에야 4,926만 달러로 처음 잡히는 데서 보듯 이번 상향은 실적이 아니라 임상 성공과 허가 기대를 반영한 것이다.",
+        "estimatesNarrative": "목표주가는 올라가는데 손익 추정은 조금씩 나빠지는 엇갈린 모습이다. 최근 목표주가 상향이 7건, 하향이 0건이고 11월 13일 UBS 는 120달러에서 150달러로 올렸다. 반면 올해 주당손실 추정치는 -4.03달러로 30일 전보다 1.1% 나빠졌고, 같은 기간 하향한 애널리스트가 3명·상향은 1명이다. 최근 두 분기 실적은 추정치를 각각 3.9%, 9.9% 밑돌았는데 매출이 없는 회사라 이 차이는 임상 비용 집행 속도에서 나온다.",
         "canslim": [
           {
             "item": "C 최근 분기 이익",
             "status": "미충족",
-            "evidence": "2026년 3분기 순손실 6,620만 달러, 주당 -1.05달러 · 매출 0 (순이익 기준, 주식 수 변동 미반영)"
+            "evidence": "3분기 순손실 6,620만 달러·주당 -1.05달러로 적자 지속 (순이익 기준, 주식 수 변동 미반영)"
           },
           {
             "item": "A 연간 이익 성장",
-            "status": "확인 불가",
-            "evidence": "근거 숫자를 입력 자료에서 찾지 못해 지웠다"
+            "status": "미충족",
+            "evidence": "영업적자가 2024년 1.87억 달러에서 2026년 2.70억 달러로 확대 추정 (순이익 기준, 주식 수 변동 미반영)"
           },
           {
             "item": "N 새로운 것",
@@ -319,12 +305,12 @@ window.TEAM6_DATA = {
           {
             "item": "S 수급",
             "status": "미충족",
-            "evidence": "최근 5일 거래량이 20일 평균의 1.01배로 줄지 않았다 · 거래대금은 20일 평균의 2.1배, 마지막 봉 거래량은 20일 평균의 1.97배 · 유통주식 수는 확인 불가"
+            "evidence": "최근 5일 거래량이 20일 평균의 1.04배, 거래대금도 20일 평균의 1.04배, 시총 77.6억 달러"
           },
           {
             "item": "L 주도주",
-            "status": "충족",
-            "evidence": "상대강도 3개월 상위 99.95%, 6개월 상위 99.86% · 3개월 수익률 261.19%"
+            "status": "확인 불가",
+            "evidence": "근거 숫자를 입력 자료에서 찾지 못해 지웠다"
           },
           {
             "item": "I 기관 보유",
@@ -334,96 +320,30 @@ window.TEAM6_DATA = {
           {
             "item": "M 시장 방향",
             "status": "미충족",
-            "evidence": "시장 노란불(보통) — 10일선이 20일선을 막 넘은 1일째 · 마진부채는 1년 전보다 +12.1%로 정상 범위"
+            "evidence": "시장 신호등 노랑(보통) — 10일선이 20일선을 넘은 지 2일째, 마진부채는 1년 전보다 +12.1% 로 정상"
           }
         ],
-        "risks": [
-          {
-            "id": "r1",
-            "statement": "9월 말 이후 주식을 더 팔아 6,900만 달러를 조달했다. 현금이 분기 손실 한 번 반 수준이라 추가 발행이 이어지면 기존 주주 몫이 줄어든다(희석).",
-            "evidence_level": "sourced",
-            "sources": [
-              {
-                "title": "Kodiak Sciences Announces Recent Business Highlights and Third Quarter 2026 Financial Results",
-                "publisher": "BioSpace",
-                "url": "https://biospace.com/press-releases/kodiak-sciences-announces-recent-business-highlights-and-third-quarter-2026-financial-results",
-                "date": "2026-11-13",
-                "quote": "Subsequent to September 30, 2026, Kodiak raised aggregate net proceeds of $69 million from sales of common stock under its at-the-market (ATM) equity offering facility.",
-                "verified": "ok",
-                "httpStatus": 200
-              }
-            ]
-          },
-          {
-            "id": "r2",
-            "statement": "결과 하나로 주가가 크게 움직일 수 있는 자리다.",
-            "evidence_level": "sourced",
-            "sources": [
-              {
-                "title": "Kodiak Sciences Announces Recent Business Highlights and Third Quarter 2026 Financial Results",
-                "publisher": "BioSpace",
-                "url": "https://biospace.com/press-releases/kodiak-sciences-announces-recent-business-highlights-and-third-quarter-2026-financial-results",
-                "date": "2026-11-13",
-                "quote": "Topline results remain on track for a December 2026 release.",
-                "verified": "ok",
-                "httpStatus": 200
-              }
-            ],
-            "statementOriginal": "KSI-101 3상 첫 결과가 12월 중 나온다. 결과 하나로 주가가 크게 움직일 수 있는 자리다."
-          },
-          {
-            "id": "r3",
-            "statement": "같은 약이 4년여 전 3상에서는 기존 표준약을 따라잡지 못했다. 이번 성공은 투약 기준을 바꿔 얻은 것이라 허가 심사에서 다시 검증을 받는다.",
-            "evidence_level": "sourced",
-            "sources": [
-              {
-                "title": "Kodiak's Zenkuda matches Eylea in wet AMD Phase 3 study",
-                "publisher": "BioPharma Dive",
-                "url": "https://www.biopharmadive.com/news/kodiak-tabirafusp-wet-amd-daybreak-study-results/831467/",
-                "date": "2026-09-28",
-                "quote": "This marks a turnaround for Kodiak and Zenkuda, which failed to match Eylea in a trial that read out more than four years ago",
-                "verified": "ok",
-                "httpStatus": 200
-              }
-            ]
-          },
-          {
-            "id": "r4",
-            "statement": "경쟁약도 투약 간격을 이미 늘려 놓았다. 아일리아 고용량은 16~20주, 로슈의 바비스모는 16주 간격이 가능해 6개월 간격의 우위가 생각보다 작을 수 있다.",
-            "evidence_level": "sourced",
-            "sources": [
-              {
-                "title": "Kodiak's Zenkuda matches Eylea in wet AMD Phase 3 study",
-                "publisher": "BioPharma Dive",
-                "url": "https://www.biopharmadive.com/news/kodiak-tabirafusp-wet-amd-daybreak-study-results/831467/",
-                "date": "2026-09-28",
-                "quote": "Eylea reduced the dosing interval to once every eight weeks after a loading period, and a high-dose version introduced later can be injected as seldom as once every 16 to 20 weeks. A newer Roche drug called Vabysmo also can be injected once every 16 weeks.",
-                "verified": "ok",
-                "httpStatus": 200
-              }
-            ]
-          }
-        ],
+        "risks": [],
         "structuralRisks": [
-          "제품 매출이 없는 임상 단계 회사라 연구개발비를 계속 외부 자금으로 메워야 한다.",
-          "회사 가치가 젠쿠다 한 약에 쏠려 있어 허가 결과 하나에 크게 좌우된다.",
-          "이미 널리 쓰이는 기존 안과 치료제들과 처음부터 경쟁해야 한다."
+          "제품 매출이 없어 연구개발비 전액을 외부 자금 조달에 의존한다.",
+          "회사 가치가 젠쿠다와 KSI-101 등 소수의 안과 신약에 집중돼 있다.",
+          "판매 개시 여부가 미국 FDA 허가 심사 결과에 전적으로 달려 있다."
         ],
         "chartCheck": [
           {
             "item": "선행 상승",
             "status": "충족",
-            "evidence": "선행 상승 312.6% · 3개월 수익률 261.19%"
+            "evidence": "선행 상승 312.6%, 3개월 상승률 263.93%"
           },
           {
             "item": "횡보 길이",
             "status": "충족",
-            "evidence": "횡보 13거래일(2.6주)로 2~8주 안"
+            "evidence": "베이스 13거래일(2.6주)"
           },
           {
             "item": "저점 높아짐",
             "status": "충족",
-            "evidence": "저점 상승 1회 · 진폭 0.75배로 좁아짐 · 베이스 저점 100.00 → 최근 저점 111.80"
+            "evidence": "저점 상승 1회, 진폭 0.67배"
           },
           {
             "item": "깊이",
@@ -433,61 +353,73 @@ window.TEAM6_DATA = {
           {
             "item": "이평선 위",
             "status": "충족",
-            "evidence": "현재가 118.65 > 20일선 111.14 > 50일선 101.51 · 150일선 60.37"
+            "evidence": "현재가 119.04, 20일선 111.54·50일선 102 위"
           },
           {
             "item": "거래량 마름",
             "status": "미충족",
-            "evidence": "최근 5일 거래량이 20일 평균의 1.01배 — 0.7 이하 기준 미달"
+            "evidence": "최근 5일 거래량이 20일 평균의 1.04배"
           },
           {
             "item": "돌파 거래량",
             "status": "확인 불가",
-            "evidence": "아직 피벗 123 아래 — 밤에 20일 평균의 2배가 실리는지 본다"
+            "evidence": "아직 피벗 123 아래, 직전 거래량은 20일 평균의 0.98배 — 밤에 2배가 실리는지 본다"
           },
           {
             "item": "피벗 거리",
             "status": "충족",
-            "evidence": "피벗 123까지 -3.54%, 하루 평균 변동폭의 0.59배로 1배 안"
+            "evidence": "피벗까지 -3.22%, 하루 평균 변동폭의 0.57배"
           },
           {
             "item": "손절 폭",
             "status": "충족",
-            "evidence": "예비 손절 115.91까지 5.76% ≤ 하루 평균 변동폭 5.97%"
+            "evidence": "예비 손절 폭 5.51% ≤ 하루 평균 변동폭 5.7%"
           },
           {
             "item": "10일선 이격",
             "status": "충족",
-            "evidence": "10일선 117.92 위로 하루 평균 변동폭의 0.1배 — 2배 이하"
+            "evidence": "10일선 117.99 위 0.15배"
           },
           {
             "item": "시장",
             "status": "미충족",
-            "evidence": "시장 노란불(보통) — 10일선이 20일선을 막 넘은 1일째"
+            "evidence": "시장 신호등 노랑(보통) — 10일선이 20일선을 넘은 지 2일째"
           }
         ],
         "chartObservation": {
-          "base": "9월 말 급등 이후 13거래일(2.6주)째 좁은 범위에서 오가고 있다. 베이스 저점 100.00에서 최근 저점 111.80으로 저점이 한 번 올라왔고, 최근 2주 가격 흔들림은 그 전 2주의 0.75배다.",
-          "volume": "횡보 중인데 거래량이 줄지 않았다 — 최근 5일 거래량이 20일 평균의 1.01배다. 마지막 10봉 중 9봉은 45만~88만 주였는데 12월 11일 하루만 152.7만 주로 뛰었고, 이는 20일 평균의 1.97배다. 주간 거래량도 평소의 2.51배다.",
-          "position": "현재가 118.65는 넘으면 사는 선 123보다 3.54% 아래이고, 하루 평균 변동폭으로는 0.59배 거리다. 10일선 117.92 바로 위에 붙어 있다(0.1배).",
-          "maStack": "가격이 20일선 111.14·50일선 101.51·150일선 60.37 위에 차례로 놓여 있고, 20일선 기울기는 +2.24%다. 50일선과의 거리는 16.88%다.",
-          "note": "그림에서 9월 말 갭 상승 막대 하나가 거래량 축을 다 차지해 최근 막대가 작아 보이는데, 숫자로는 최근 5일 거래량이 20일 평균과 같다. 횡보 구간과 이평선 배열은 숫자와 일치한다."
+          "base": "13거래일(2.6주)째 좁은 구간에서 움직이고 있다. 그 안에서 저점이 한 번 높아졌고, 최근 2주 흔들림 폭이 그 전 2주의 0.67배로 줄었다.",
+          "volume": "횡보 중 거래량이 마르지 않았다. 최근 5일 거래량은 20일 평균의 1.04배이고 직전 봉은 0.98배다. 최근 10봉 가운데 12월 11일 하루만 152.7만 주로 크게 늘었고 나머지는 45만~85만 주 사이다.",
+          "position": "현재가 119.04 는 피벗 123 보다 3.22% 아래로, 하루 평균 변동폭의 0.57배 거리다. 예비 손절 116.22 까지는 2.4% 남아 손절 폭이 5.51%로 계산된다. 10일선 117.99 바로 위에 붙어 있다(0.15배).",
+          "maStack": "현재가가 20일선 111.54, 50일선 102, 150일선 60.9 를 모두 위에 두고 있다. 20일선 기울기는 +1.8%로 올라가는 중이다.",
+          "note": "그림에서는 9월 말 긴 양봉과 거대한 거래량 막대 이후 막대가 눈에 띄게 작아져 보이지만, 숫자로는 최근 5일이 20일 평균의 1.04배로 줄지 않았다. 9월 말 거래량이 워낙 커서 최근 막대가 상대적으로 작게 보이는 것이다."
         },
         "entryChecklist": [
-          "피벗 123달러를 20일 평균 거래량의 2배 이상 실린 채 종가로 넘는지",
-          "12월 중 발표 예정인 KSI-101 3상 첫 결과가 나왔는지, 나왔다면 1차 평가지표를 충족했는지",
-          "젠쿠다 3개 적응증 허가신청(BLA)이 4분기 안에 실제로 접수됐다는 회사 발표가 있는지",
-          "추가 주식 발행 공시가 더 나오는지 — 9월 말 이후 이미 6,900만 달러를 조달했다",
-          "예비 손절 115.91달러 아래 종가나 10일선 117.92달러 이탈이 나오는지"
+          "피벗 $123 을 거래량 20일 평균 2배 이상으로 종가 돌파하는지",
+          "12월 중 예고된 KSI-101 3상 첫 결과가 발표되는지, 그 내용이 목표를 충족하는지",
+          "젠쿠다 3개 적응증 허가 신청이 2026년 4분기 안에 실제로 제출됐다는 회사 발표가 나오는지",
+          "추가 증자나 주식 발행 공시가 나오는지 — 9월 말 현금 8,870만 달러, 분기 순손실 6,620만 달러",
+          "횡보 중 거래량이 20일 평균 아래로 줄어드는지(현재 1.04배), 시장 신호등이 노랑에서 초록으로 바뀌는지"
         ],
-        "earningsRisk": "확정된 실적 발표 일정 없음(달력 기준) — 야후 추정으로는 다음 발표가 2027년 3월 30일이다. 대신 12월 중 KSI-101 3상 첫 결과가 예정돼 있어 실적보다 이 발표가 단기 위험이다.",
+        "earningsRisk": "확정된 실적 발표 일정 없음(달력 기준)이며, 야후 기준 다음 발표 추정일은 2027년 3월 30일이다. 다만 회사가 12월 중 KSI-101 3상 첫 결과 공개를 예고해, 실적보다 이 발표가 훨씬 큰 가격 변동 요인이다.",
         "confidence": "medium",
         "factcheck": {
-          "verdict": "pass",
-          "removed": [],
-          "reasons": []
+          "verdict": "partial",
+          "removed": [
+            "r1",
+            "r2",
+            "r3",
+            "r4"
+          ],
+          "reasons": [
+            "r1: 현금 $88.7M 근거가 2Q 말 $125.9M으로 불일치, 추가 증자 가능성은 근거 없는 해석",
+            "r2: '실패하면' 미래 가정, quote는 12월 중 결과 나올 것만 명시",
+            "r3: '당뇨황반부종 3상 결과가 경쟁력을 가른다' 예측이 quote에 없음",
+            "r4: 사임 유효일(12/31), 자문 기간(~6월) 세부사항이 quote에 없음"
+          ],
+          "leadFixed": true
         },
         "newDrivers": [],
+        "leadOriginal": "임상 성공으로 3개월 만에 주가가 264% 오른 뒤 2.6주째 쉬고 있는 바이오 종목이다. 가장 강한 근거는 9월 말 3상에서 환자 54%가 6개월에 한 번 투여로 효과를 유지해 기존 표준치료제와 대등함을 보인 점이다. 가장 큰 걱정은 돈으로, 9월 말 현금이 8,870만 달러인데 분기 순손실이 6,620만 달러여서 추가 증자 가능성이 높다. 12월 중 발표 예정인 KSI-101 3상 첫 결과가 빗나가면 이 그림은 한 번에 깨진다.",
         "consensus": {
           "saleCy": 0,
           "saleNy": 0,
@@ -496,9 +428,9 @@ window.TEAM6_DATA = {
           "cyTrend": 1.11,
           "nyTrend": 1.9
         },
-        "researchedOn": "2026-12-12",
-        "session": "2026-12-11",
-        "carried": true
+        "researchedOn": "2026-12-15",
+        "session": "2026-12-14",
+        "carried": false
       }
     },
     {
@@ -559,21 +491,21 @@ window.TEAM6_DATA = {
       "deep": {
         "status": "done",
         "ticker": "UI",
-        "company": "유비퀴티는 와이파이 공유기·스위치·보안 카메라 같은 네트워크 장비를 만들어 파는 회사다. 주 고객은 중소기업·학교·호텔 같은 곳이고, 이들을 한 번에 묶어 관리하는 UniFi 제품군이 주력이다. 영업 조직 대신 온라인 커뮤니티로 파는 구조라 판매비가 적고, 최근 성장은 통신사업자용이 아니라 이 기업용 제품 쪽에서 거의 다 나오고 있다.",
-        "lead": "UI 는 기업용 UniFi 제품이 실적을 끌어올린 뒤 피벗 바로 아래에서 쉬고 있는 종목이다. 가장 강한 근거는 11월 6일 실적으로, 분기 매출이 1,026.2백만 달러로 1년 전보다 39.9% 늘었고 순이익은 54.2% 늘어 매출보다 빠르게 증가했다. 가장 큰 걱정은 회사가 직접 밝힌 부품 원가 상승이며, 차트 쪽에서는 횡보가 1.6주로 기준인 2주에 못 미치고 거래량도 마르지 않았다. 피벗 762.12 를 거래량이 실린 종가로 넘지 못하거나 예비 손절 727.39 가 종가로 깨지면 이 그림은 틀린 것이 된다.",
-        "newsNarrative": "11월 6일 실적 발표가 흐름을 바꿨다. 성장은 UniFi 가 속한 기업용 부문(941.3백만 달러)에서 거의 다 나왔고, 총이익률도 직전 분기 45.8%에서 47.3%로 올랐다. 그 뒤 12월 1일 Zacks 가 투자의견을 Strong Buy 로 올렸고, 12월 2일에는 이사회에 신규 이사를 선임했다.",
+        "company": "유비퀴티(Ubiquiti)는 UniFi 브랜드로 공유기·스위치·무선 AP 같은 네트워크 장비를 만들어 파는 회사다. 대리점 대신 온라인 직판과 사용자 커뮤니티로 팔아 값을 낮춘 것이 강점이다. 최근 성장은 호텔·학교·중소기업이 쓰는 엔터프라이즈 장비에서 나오고, 통신사업자용 장비는 비중이 작다.",
+        "lead": "실적은 분기 사상 최대인데 주가는 아직 매수 기준선(피벗) 아래에서 쉬고 있는 종목이다. 가장 강한 근거는 9월 분기 매출 10억 2,620만 달러로 1년 전보다 39.9% 늘고 순이익이 54.2% 늘었다는 점이다. 가장 큰 걱정은 회사가 직접 부품값 상승과 공급 제약이 이어질 수 있다고 밝힌 것이다.",
+        "newsNarrative": "11월 6일 실적 발표가 최근 흐름의 출발점이다. 이 실적 뒤 증권가 평가가 올라가 12월 1일에는 투자의견이 '강력 매수'로 상향됐고, 주가는 12월 초 다시 올라 12월 4일 762.12달러까지 닿았다. 12월 5일에는 주주총회 결과와 신임 이사 선임이 공시됐는데, 사업 내용과는 직접 관련이 없는 지배구조 사안이다.",
         "recentNews": [
           {
             "id": "n1",
-            "statement": "11월 6일 발표한 분기 매출이 1,026.2백만 달러로 1년 전보다 39.9% 늘었다. 직전 분기보다도 9.5% 늘어 성장이 이어지고 있다.",
+            "statement": "9월 분기 매출이 10억 2,620만 달러로 분기 사상 최대를 기록했다.",
             "evidence_level": "sourced",
             "sources": [
               {
-                "title": "Ubiquiti Inc. Reports First Quarter Fiscal 2027 Financial Results",
-                "publisher": "SEC EDGAR (Ubiquiti Inc. 8-K Exhibit 99.1)",
-                "url": "https://www.sec.gov/Archives/edgar/data/1511737/000151173726000076/exhibit991-093026.htm",
+                "title": "Ubiquiti Inc. Reports First Quarter Fiscal 2027 Financial Results with Record Revenues of $1,026.2 million",
+                "publisher": "Fintel (Nasdaq)",
+                "url": "https://www.nasdaq.com/articles/ubiquiti-inc-reports-first-quarter-fiscal-2027-financial-results-record-revenues-10262",
                 "date": "2026-11-06",
-                "quote": "Revenues for the first quarter of fiscal 2027 were $1,026.2 million, representing an increase from the prior quarter of 9.5% and an increase from the comparable prior year period of 39.9%.",
+                "quote": "Ubiquiti Inc. Reports First Quarter Fiscal 2027 Financial Results with Record Revenues of $1,026.2 million",
                 "verified": "ok",
                 "httpStatus": 200
               }
@@ -581,78 +513,28 @@ window.TEAM6_DATA = {
           },
           {
             "id": "n2",
-            "statement": "성장은 UniFi 가 속한 기업용 부문에서 나왔다.",
+            "statement": "회사가 2026 회계연도 4분기부터 일부 부품 원가가 올랐고 앞으로도 오르거나 공급이 제한될 수 있다고 밝혔다.",
             "evidence_level": "sourced",
             "sources": [
               {
-                "title": "Ubiquiti Inc. Reports First Quarter Fiscal 2027 Financial Results",
-                "publisher": "SEC EDGAR (Ubiquiti Inc. 8-K Exhibit 99.1)",
+                "title": "Exhibit 99.1 — Ubiquiti Inc. Q1 FY2027 Press Release (8-K)",
+                "publisher": "SEC EDGAR",
                 "url": "https://www.sec.gov/Archives/edgar/data/1511737/000151173726000076/exhibit991-093026.htm",
                 "date": "2026-11-06",
-                "quote": "Enterprise Technology: $941.3 million",
+                "quote": "Since the fourth quarter of fiscal 2026, the Company has experienced an increase in certain component costs. Component costs may continue to rise, and availability may remain constrained.",
                 "verified": "ok",
                 "httpStatus": 200
               }
-            ],
-            "statementOriginal": "성장은 UniFi 가 속한 기업용 부문에서 나왔다. 분기 매출 중 941.3백만 달러가 이 부문이고 통신사업자용은 84.9백만 달러에 그쳤다."
+            ]
           },
           {
             "id": "n3",
-            "statement": "매출이 늘면서 남는 몫도 같이 늘었다는 뜻이다.",
-            "evidence_level": "sourced",
-            "sources": [
-              {
-                "title": "Ubiquiti Inc. Reports First Quarter Fiscal 2027 Financial Results",
-                "publisher": "SEC EDGAR (Ubiquiti Inc. 8-K Exhibit 99.1)",
-                "url": "https://www.sec.gov/Archives/edgar/data/1511737/000151173726000076/exhibit991-093026.htm",
-                "date": "2026-11-06",
-                "quote": "increased by 1.5 percentage points as compared to the prior quarter GAAP gross profit margin of 45.8%",
-                "verified": "ok",
-                "httpStatus": 200
-              }
-            ],
-            "statementOriginal": "총이익률이 직전 분기 45.8%에서 47.3%로 1.5%포인트 올랐다. 매출이 늘면서 남는 몫도 같이 늘었다는 뜻이다."
-          },
-          {
-            "id": "n4",
-            "statement": "주당 순이익은 5.29달러였다. 회계 기준을 조정한 값도 5.32달러로 거의 같아 일회성 항목이 크지 않았다.",
-            "evidence_level": "sourced",
-            "sources": [
-              {
-                "title": "Ubiquiti Inc. Reports First Quarter Fiscal 2027 Financial Results",
-                "publisher": "SEC EDGAR (Ubiquiti Inc. 8-K Exhibit 99.1)",
-                "url": "https://www.sec.gov/Archives/edgar/data/1511737/000151173726000076/exhibit991-093026.htm",
-                "date": "2026-11-06",
-                "quote": "First quarter fiscal 2027 GAAP earnings per diluted share was $5.29 and non-GAAP earnings per diluted share was $5.32.",
-                "verified": "ok",
-                "httpStatus": 200
-              }
-            ]
-          },
-          {
-            "id": "n5",
-            "statement": "12월 2일 이사회에 Ian M. Miller 를 신규 이사로 선임했다. 같은 공시에 주주총회 표결 결과도 함께 담겼다.",
-            "evidence_level": "sourced",
-            "sources": [
-              {
-                "title": "Ubiquiti Inc. Form 8-K — 임원 변동·주주총회 표결",
-                "publisher": "SEC EDGAR",
-                "url": "https://www.sec.gov/Archives/edgar/data/1511737/000151173726000089/ui-20261202.htm",
-                "date": "2026-12-04",
-                "quote": "Effective December 2, 2026, the Board of Directors (the \"Board\") of Ubiquiti Inc. (the \"Company\") appointed Ian M. Miller to serve as a Class II director on the Company's Board",
-                "verified": "ok",
-                "httpStatus": 200
-              }
-            ]
-          },
-          {
-            "id": "n6",
-            "statement": "12월 1일 Zacks 가 투자의견을 Strong Buy 로 올렸다. 이 등급은 증권사들의 이익 추정치가 올라갈 때 상향된다.",
+            "statement": "실적 뒤 증권가 평가가 올라, 12월 1일 투자의견이 '강력 매수'로 상향됐다.",
             "evidence_level": "sourced",
             "sources": [
               {
                 "title": "Ubiquiti (UI) Moves to Strong Buy: Rationale Behind the Upgrade",
-                "publisher": "Zacks (Nasdaq 제공)",
+                "publisher": "Zacks (Nasdaq)",
                 "url": "https://www.nasdaq.com/articles/ubiquiti-ui-moves-strong-buy-rationale-behind-upgrade",
                 "date": "2026-12-01",
                 "quote": "Ubiquiti (UI) Moves to Strong Buy: Rationale Behind the Upgrade",
@@ -660,22 +542,54 @@ window.TEAM6_DATA = {
                 "httpStatus": 200
               }
             ]
+          },
+          {
+            "id": "n4",
+            "statement": "매출 성장의 축이 UniFi 중심 엔터프라이즈 장비라는 점이 실적 발표 뒤 기사로 다뤄졌다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "UI's Enterprise Technology Sales Surge: Can UniFi Momentum Sustain?",
+                "publisher": "Zacks (Nasdaq)",
+                "url": "https://www.nasdaq.com/articles/uis-enterprise-technology-sales-surge-can-unifi-momentum-sustain",
+                "date": "2026-11-27",
+                "quote": "UI's Enterprise Technology Sales Surge: Can UniFi Momentum Sustain?",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "n5",
+            "statement": "12월 4일 공시로 신임 이사 선임과 주주총회 표결 결과가 알려졌다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Ubiquiti Inc. 8-K (임원 변동 · 주주총회 표결)",
+                "publisher": "SEC EDGAR",
+                "url": "https://www.sec.gov/Archives/edgar/data/1511737/000151173726000089/ui-20261202.htm",
+                "date": "2026-12-04",
+                "quote": "Ubiquiti Inc. Appoints New Director and Reports Voting Results from Annual Meeting of Stockholders",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
           }
         ],
-        "financialsNarrative": "매출과 이익이 같이 빨라지고 있다. 최근 분기 매출은 1,026.2백만 달러로 1년 전보다 39.9% 늘었고, 그 앞 세 분기 증가율은 각각 23.5%·18.7%·35.8%였다. 순이익은 1년 전보다 54.2% 늘어 매출보다 빠르게 증가했고, 영업이익률도 38.1%로 네 분기 중 가장 높다. 다만 회사는 부품 원가가 더 오르고 조달이 빡빡할 수 있어 총이익률이 단기적으로 눌릴 수 있다고 직접 밝혔다.",
+        "financialsNarrative": "매출과 이익이 같이, 그것도 점점 빠르게 늘고 있다. 9월 분기 매출은 10억 2,620만 달러로 1년 전보다 39.9% 늘었는데, 이는 직전 세 분기의 증가율(23.5%·18.7%·35.8%)보다 높다. 순이익은 3억 2,046만 달러로 1년 전보다 54.2% 늘어 매출보다 더 빨리 증가했다. 영업이익률도 38.1%로 직전 분기 36.3%보다 올라, 많이 파는 동시에 남기는 몫도 커졌다는 뜻이다.",
         "financials": {
           "revenueTrend": [
             {
               "id": "f1",
-              "statement": "최근 분기 매출 1,026.2백만 달러로 1년 전보다 39.9% 늘었다. 직전 분기보다도 9.5% 늘어 분기마다 금액이 커지고 있다.",
+              "statement": "9월 분기 매출은 10억 2,620만 달러로 1년 전보다 39.9% 늘었고, 직전 세 분기 증가율(23.5%·18.7%·35.8%)보다 빨라졌다.",
               "evidence_level": "sourced",
               "sources": [
                 {
-                  "title": "Ubiquiti Inc. Reports First Quarter Fiscal 2027 Financial Results",
-                  "publisher": "SEC EDGAR (Ubiquiti Inc. 8-K Exhibit 99.1)",
-                  "url": "https://www.sec.gov/Archives/edgar/data/1511737/000151173726000076/exhibit991-093026.htm",
+                  "title": "Ubiquiti Inc. 분기 실적 (SEC companyfacts)",
+                  "publisher": "SEC EDGAR",
+                  "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001511737&type=10-Q",
                   "date": "2026-11-06",
-                  "quote": "Revenues for the first quarter of fiscal 2027 were $1,026.2 million, representing an increase from the prior quarter of 9.5% and an increase from the comparable prior year period of 39.9%.",
+                  "quote": "periodEnd 2026-09-30 · revenue 1026248000 · yoy.revenue 39.9 / periodEnd 2026-06-30 · yoy.revenue 23.5 / periodEnd 2026-03-31 · yoy.revenue 18.7 / periodEnd 2025-12-31 · yoy.revenue 35.8",
                   "verified": "ok",
                   "httpStatus": 200
                 }
@@ -683,15 +597,15 @@ window.TEAM6_DATA = {
             },
             {
               "id": "f2",
-              "statement": "네 분기 연속 매출이 1년 전보다 늘었다. 증가율은 35.8%·18.7%·23.5%·39.9% 로 가장 최근이 가장 높다.",
+              "statement": "매출 성장은 UniFi 중심 엔터프라이즈 장비가 끌고 있고, 통신사업자용 장비는 비중이 작다.",
               "evidence_level": "sourced",
               "sources": [
                 {
-                  "title": "Ubiquiti Inc. 분기 실적 (SEC EDGAR 10-Q)",
-                  "publisher": "SEC EDGAR",
-                  "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001511737&type=10-Q",
-                  "date": "2026-11-06",
-                  "quote": "2026-09-30 매출 1,026,248,000 · 전년비 +39.9% / 2026-06-30 매출 937,323,000 · 전년비 +23.5% / 2026-03-31 매출 788,199,000 · 전년비 +18.7% / 2025-12-31 매출 814,867,000 · 전년비 +35.8%",
+                  "title": "UI's Enterprise Technology Sales Surge: Can UniFi Momentum Sustain?",
+                  "publisher": "Zacks (Nasdaq)",
+                  "url": "https://www.nasdaq.com/articles/uis-enterprise-technology-sales-surge-can-unifi-momentum-sustain",
+                  "date": "2026-11-27",
+                  "quote": "UI's Enterprise Technology Sales Surge: Can UniFi Momentum Sustain?",
                   "verified": "ok",
                   "httpStatus": 200
                 }
@@ -700,51 +614,67 @@ window.TEAM6_DATA = {
           ],
           "profitTrend": [
             {
-              "id": "p1",
-              "statement": "최근 분기 순이익이 1년 전보다 54.2% 늘어 매출 증가율보다 높다. 영업이익률도 38.1%로 네 분기 중 가장 높다.",
+              "id": "f3",
+              "statement": "9월 분기 순이익은 3억 2,046만 달러로 1년 전보다 54.2% 늘어 매출보다 빨리 증가했다.",
               "evidence_level": "sourced",
               "sources": [
                 {
-                  "title": "Ubiquiti Inc. 분기 실적 (SEC EDGAR 10-Q)",
+                  "title": "Ubiquiti Inc. 분기 실적 (SEC companyfacts)",
                   "publisher": "SEC EDGAR",
                   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001511737&type=10-Q",
                   "date": "2026-11-06",
-                  "quote": "2026-09-30 영업이익 391,467,000 · 순이익 320,463,000 · 영업이익률 38.1% · 전년비 영업이익 +49.6% · 순이익 +54.2%",
+                  "quote": "periodEnd 2026-09-30 · netIncome 320463000 · yoy.netIncome 54.2 · yoy.revenue 39.9",
                   "verified": "ok",
                   "httpStatus": 200
                 }
               ]
             },
             {
-              "id": "p2",
-              "statement": "가격이나 제품 구성이 좋아졌다는 신호다.",
+              "id": "f4",
+              "statement": "영업이익률이 38.1%로 직전 분기 36.3%보다 올라, 이익률이 확대되는 흐름이다.",
               "evidence_level": "sourced",
               "sources": [
                 {
-                  "title": "Ubiquiti Inc. Reports First Quarter Fiscal 2027 Financial Results",
-                  "publisher": "SEC EDGAR (Ubiquiti Inc. 8-K Exhibit 99.1)",
-                  "url": "https://www.sec.gov/Archives/edgar/data/1511737/000151173726000076/exhibit991-093026.htm",
+                  "title": "Ubiquiti Inc. 분기 실적 (SEC companyfacts)",
+                  "publisher": "SEC EDGAR",
+                  "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001511737&type=10-Q",
                   "date": "2026-11-06",
-                  "quote": "increased by 1.5 percentage points as compared to the prior quarter GAAP gross profit margin of 45.8%",
+                  "quote": "periodEnd 2026-09-30 · margin 38.1 (영업이익률) / periodEnd 2026-06-30 · margin 36.3",
                   "verified": "ok",
                   "httpStatus": 200
                 }
-              ],
-              "statementOriginal": "총이익률이 직전 분기 45.8%에서 47.3%로 올랐다. 가격이나 제품 구성이 좋아졌다는 신호다."
+              ]
             }
           ],
-          "guidance": [],
+          "guidance": [
+            {
+              "id": "g1",
+              "statement": "회사는 다음 분기 숫자 전망 대신, 부품 원가가 더 오르고 공급이 제한될 수 있다는 점을 밝혔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "Exhibit 99.1 — Ubiquiti Inc. Q1 FY2027 Press Release (8-K)",
+                  "publisher": "SEC EDGAR",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1511737/000151173726000076/exhibit991-093026.htm",
+                  "date": "2026-11-06",
+                  "quote": "Since the fourth quarter of fiscal 2026, the Company has experienced an increase in certain component costs. Component costs may continue to rise, and availability may remain constrained.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
           "estimateRevisions": {
             "direction": "raised",
             "claims": [
               {
                 "id": "e1",
-                "statement": "12월 1일 Zacks 투자의견이 Strong Buy 로 올라갔다. 이 등급은 증권사 이익 추정치가 상향될 때 매겨진다.",
+                "statement": "12월 1일 투자의견이 '강력 매수'로 상향됐다 — 평가가 올라가는 방향이다.",
                 "evidence_level": "sourced",
                 "sources": [
                   {
                     "title": "Ubiquiti (UI) Moves to Strong Buy: Rationale Behind the Upgrade",
-                    "publisher": "Zacks (Nasdaq 제공)",
+                    "publisher": "Zacks (Nasdaq)",
                     "url": "https://www.nasdaq.com/articles/ubiquiti-ui-moves-strong-buy-rationale-behind-upgrade",
                     "date": "2026-12-01",
                     "quote": "Ubiquiti (UI) Moves to Strong Buy: Rationale Behind the Upgrade",
@@ -756,17 +686,17 @@ window.TEAM6_DATA = {
             ]
           }
         },
-        "estimatesNarrative": "전망치 자료 없음.",
+        "estimatesNarrative": "전망치 자료 없음. 다만 12월 1일 투자의견이 '강력 매수'로 올라간 것은 확인되고, 이는 9월 분기 매출 39.9% 증가라는 실적 흐름과 방향이 같다. 그 상향이 일회성 요인 때문인지는 확인되지 않는다.",
         "canslim": [
           {
             "item": "C 최근 분기 이익",
             "status": "충족",
-            "evidence": "최근 분기 순이익 전년비 +54.2%, 매출 +39.9% (순이익 기준, 주식 수 변동 미반영)"
+            "evidence": "9월 분기 순이익 1년 전보다 54.2% 증가, 매출 39.9% 증가 (순이익 기준, 주식 수 변동 미반영)"
           },
           {
             "item": "A 연간 이익 성장",
             "status": "충족",
-            "evidence": "네 분기 모두 전년비 증가 +54.2%·+6.8%·+29.6%·+70.8%, 3년 추세·ROE 는 확인 불가 (순이익 기준, 주식 수 변동 미반영)"
+            "evidence": "최근 4개 분기 순이익 모두 전년비 증가(+54.2%·+6.8%·+29.6%·+70.8%), 3년 추세·ROE 는 확인 불가 (순이익 기준, 주식 수 변동 미반영)"
           },
           {
             "item": "N 새로운 것",
@@ -776,7 +706,7 @@ window.TEAM6_DATA = {
           {
             "item": "S 수급",
             "status": "미충족",
-            "evidence": "최근 5일 거래량이 20일 평균의 0.98배로 줄지 않음, 마지막 봉 1.03배. 유통주식 수는 확인 불가"
+            "evidence": "최근 5일 거래량이 20일 평균의 0.96배로 줄지 않음(기준 0.7 이하), 유통주식 수는 확인 불가"
           },
           {
             "item": "L 주도주",
@@ -791,113 +721,104 @@ window.TEAM6_DATA = {
           {
             "item": "M 시장 방향",
             "status": "미충족",
-            "evidence": "시장 노란불(10일선이 20일선을 넘은 1일째), 마진부채 1년 전보다 +12.1% 정상 범위"
+            "evidence": "시장 노란불 — 10일선이 20일선을 넘은 지 2일째, 마진부채는 1년 전보다 +12.1% 로 정상 범위"
           }
         ],
-        "risks": [
-          {
-            "id": "r1",
-            "statement": "회사가 부품 원가 상승과 조달 차질이 이어질 수 있다고 직접 밝혔다. 그 경우 지금 오르고 있는 총이익률이 다시 눌린다.",
-            "evidence_level": "sourced",
-            "sources": [
-              {
-                "title": "Ubiquiti Inc. Reports First Quarter Fiscal 2027 Financial Results",
-                "publisher": "SEC EDGAR (Ubiquiti Inc. 8-K Exhibit 99.1)",
-                "url": "https://www.sec.gov/Archives/edgar/data/1511737/000151173726000076/exhibit991-093026.htm",
-                "date": "2026-11-06",
-                "quote": "Component costs may continue to rise, and availability may remain constrained. These factors may result in near-term pressure on our gross profit margins.",
-                "verified": "ok",
-                "httpStatus": 200
-              }
-            ]
-          }
-        ],
+        "risks": [],
         "structuralRisks": [
-          "매출 대부분이 UniFi 중심의 기업용 제품 한 축에서 나온다.",
-          "부품 가격과 조달 상황에 원가가 바로 흔들리는 하드웨어 제조업이다."
+          "매출이 UniFi 중심 엔터프라이즈 장비 한 축에 쏠려 있어 그 수요가 꺾이면 받쳐 줄 다른 축이 얇다.",
+          "부품을 외부에서 사다 만드는 하드웨어 사업이라 공급망 사정에 이익률이 직접 흔들린다.",
+          "대리점 없이 온라인 직판과 사용자 커뮤니티에 기대는 구조라 판매 경로가 좁다."
         ],
         "chartCheck": [
           {
             "item": "선행 상승",
             "status": "충족",
-            "evidence": "선행 상승 52.4%"
+            "evidence": "횡보 전 선행 상승 52.4%"
           },
           {
             "item": "횡보 길이",
             "status": "미충족",
-            "evidence": "횡보 8거래일(1.6주) — 기준 2주에 못 미쳐 너무 짧음"
+            "evidence": "베이스 9봉(1.8주) — 기준 2주에 못 미침"
           },
           {
             "item": "저점 높아짐",
             "status": "충족",
-            "evidence": "저점 상승 1회, 진폭 직전의 0.81배로 좁아짐"
+            "evidence": "저점 상승 1회, 진폭 0.89배로 좁아짐"
           },
           {
             "item": "깊이",
-            "status": "충족",
-            "evidence": "깊이 11.4% = 하루 변동폭 4.76%의 2.4배, 선행 상승 52.4%의 절반 아래"
-          },
-          {
-            "item": "이평선 위",
-            "status": "충족",
-            "evidence": "현재가 729.36 > 20일선 690.21 > 50일선 641.85, 50일선 대비 +13.63%"
-          },
-          {
-            "item": "거래량 마름",
             "status": "확인 불가",
             "evidence": "근거 숫자를 입력 자료에서 찾지 못해 지웠다"
           },
           {
+            "item": "이평선 위",
+            "status": "충족",
+            "evidence": "현재가 728.8 이 20일선 693.16·50일선 644.02 위(50일선 대비 +13.16%)"
+          },
+          {
+            "item": "거래량 마름",
+            "status": "미충족",
+            "evidence": "최근 5일 거래량이 20일 평균의 0.96배 — 기준 0.7 이하 미달(보통 구간)"
+          },
+          {
             "item": "돌파 거래량",
             "status": "확인 불가",
-            "evidence": "아직 피벗 아래 — 밤에 20일 평균 2배가 실리는지 본다"
+            "evidence": "아직 피벗 아래 · 최근 거래량은 20일 평균의 0.68배 — 밤에 2배가 실리는지 본다"
           },
           {
             "item": "피벗 거리",
             "status": "충족",
-            "evidence": "피벗 762.12 대비 -4.3%, 하루 변동폭으로 0.9배 아래"
+            "evidence": "피벗 762.12 아래 4.37%, 하루 변동폭의 0.92배 아래"
           },
           {
             "item": "손절 폭",
             "status": "충족",
-            "evidence": "예비 손절 폭 4.56% ≤ 하루 변동폭 4.76%"
+            "evidence": "예비 손절 폭 4.55% ≤ 하루 변동폭 4.76%"
           },
           {
             "item": "10일선 이격",
             "status": "충족",
-            "evidence": "10일선 730.12 대비 0.02배 아래 — 붙어 있음"
+            "evidence": "10일선 735.72 대비 -0.2 ADR — 붙어 있음"
           },
           {
             "item": "시장",
             "status": "미충족",
-            "evidence": "시장 노란불 — 10일선이 20일선을 막 넘은 1일째"
+            "evidence": "시장 노란불 — 10일선이 20일선을 넘은 지 2일째(보통 구간)"
           }
         ],
         "chartObservation": {
-          "base": "횡보는 8거래일, 1.6주째로 기준인 2주를 아직 채우지 못했다. 그 안에서 저점이 한 번 높아졌고 가격 진폭은 직전의 0.81배로 좁아졌다. 횡보 고점에서 저점까지 깊이는 11.4%로, 하루 평균 변동폭 4.76%의 2.4배다.",
-          "volume": "최근 5일 거래량이 20일 평균의 0.98배로 거의 줄지 않았다. 마지막 봉 거래량도 20일 평균의 1.03배다. 최근 10봉 중에서는 12월 9일 11만 2,400주가 가장 많았고, 그날 종가는 그날 폭의 90% 지점에 놓였다.",
-          "position": "현재가 729.36 은 피벗 762.12 보다 4.3% 아래이고, 하루 변동폭으로는 0.9배 아래다. 예비 손절 727.39 와는 0.3% 차이로 거의 붙어 있다. 10일선 730.12 기준으로는 0.02배 아래에 있다.",
-          "maStack": "가격이 20일선 690.21·50일선 641.85·150일선 594.91 위에 모두 올라 있다. 20일선 기울기는 +2.63%로 오르는 중이고, 50일선과의 간격은 13.63%다.",
-          "note": "그림과 숫자가 일치한다. 6개월 그림에서 기간 고점 1,099.99 대비 -33.69% 지점에서 올라온 모습과, 마지막 8봉이 피벗 선 바로 아래에 좁게 모인 모습이 보인다. 다만 거래량 막대는 그 구간에서 눈에 띄게 낮아지지 않는다."
+          "base": "횡보는 9봉, 1.8주째로 기준인 2주에 아직 못 미친다. 그 사이 저점이 한 번 높아졌고 진폭은 직전의 0.89배로 좁아졌다.",
+          "volume": "횡보 중 거래량이 줄어야 하는데 그렇지 않다. 최근 5일 거래량은 20일 평균의 0.96배로, 기준인 0.7배와는 거리가 있다. 다만 최근 10봉 중 12월 9일에는 11만 2,400주가 실리며 종가가 그날 범위의 90% 지점에서 끝났고, 마지막 봉 12월 14일은 5만 6,371주로 가장 적었다.",
+          "position": "현재가 728.8 은 피벗 762.12 아래 4.37% 에 있고, 이는 하루 변동폭의 0.92배 거리다. 예비 손절 727.45 는 현재가 바로 아래라 지금 위치에서는 여유가 거의 없다. 10일선 735.72 보다는 0.2 ADR 아래에 있다.",
+          "maStack": "가격 728.8 이 20일선 693.16, 50일선 644.02, 150일선 594.84 를 모두 위에 두고 있다. 20일선 기울기는 +1.97% 로 올라가는 방향이다.",
+          "note": "3개월 그림에서 12월 초 급등 뒤 피벗 선 바로 아래 좁은 구간이 보이고, 그 구간 거래량 막대가 뚜렷이 줄지 않는 모습도 숫자(0.96배)와 맞는다. 그 밖에는 그림과 숫자가 일치한다."
         },
         "entryChecklist": [
           "피벗 762.12 를 거래량 20일 평균 2배 이상으로 종가 돌파하는지",
-          "횡보가 2주를 채우면서 저점이 한 번 더 높아지는지 (지금은 1.6주)",
-          "예비 손절 727.39 가 종가로 깨지지 않고 10일선 730.12 위를 지키는지",
+          "돌파한 날 그날 저가를 바로 깨고 내려오지 않는지",
+          "횡보가 2주를 채우면서 최근 5일 거래량이 20일 평균의 0.7배 아래로 줄어드는지",
+          "실제 진입 가격에서 다시 잰 손실 폭이 하루 변동폭 4.76% 안에 들어오는지",
           "시장 신호등이 노란불에서 초록불로 바뀌는지"
         ],
-        "earningsRisk": "확정된 실적 발표 일정 없음(달력 기준). 직전 발표가 11월 6일이었고 분기마다 발표해 왔으므로 2월 초에 다음 발표가 올 수 있다.",
+        "earningsRisk": "확정된 실적 발표 일정 없음(달력 기준). 직전 발표는 11월 6일이었고 그때 회사가 부품 원가 상승을 경고했기 때문에, 다음 발표에서 이익률이 유지되는지가 가장 큰 변수다.",
         "confidence": "medium",
         "factcheck": {
-          "verdict": "pass",
-          "removed": [],
-          "reasons": []
+          "verdict": "partial",
+          "removed": [
+            "r1"
+          ],
+          "reasons": [
+            "r1: '부품값 상승이 이익률을 깎는다' 인과관계가 quote에 없음, 회사는 부품값·공급만 언급"
+          ],
+          "leadFixed": true
         },
         "newDrivers": [],
+        "leadOriginal": "실적은 분기 사상 최대인데 주가는 아직 매수 기준선(피벗) 아래에서 쉬고 있는 종목이다. 가장 강한 근거는 9월 분기 매출 10억 2,620만 달러로 1년 전보다 39.9% 늘고 순이익이 54.2% 늘었다는 점이다. 가장 큰 걱정은 회사가 직접 부품값 상승과 공급 제약이 이어질 수 있다고 밝힌 것으로, 지금의 높은 이익률이 유지될지가 걸린다. 횡보가 1.8주로 짧고 횡보 중 거래량도 줄지 않아, 피벗 762.12를 거래량이 실린 채 넘지 못하면 이 그림은 성립하지 않는다.",
         "consensus": null,
-        "researchedOn": "2026-12-12",
-        "session": "2026-12-11",
-        "carried": true
+        "researchedOn": "2026-12-15",
+        "session": "2026-12-14",
+        "carried": false
       }
     },
     {
@@ -2212,5 +2133,15 @@ window.TEAM6_DATA = {
     "watch": 7,
     "checked": 0,
     "errors": []
+  },
+  "deep_coverage": {
+    "done": 2,
+    "total": 2,
+    "cap": 16,
+    "pending": 0,
+    "failed": 0,
+    "carried": 0,
+    "ineligible": 0,
+    "note": "전 종목(2) 조사 완료"
   }
 };

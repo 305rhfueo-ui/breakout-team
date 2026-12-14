@@ -51,15 +51,15 @@ window.TEAM4_DATA = {
         "claims": [
           {
             "id": "c1",
-            "statement": "오루카는 12월 14일 건선 임상(EVERLAST-A) 52주차 결과를 발표하겠다고 12월 11일 알렸다.",
+            "statement": "12월 14일 건선 치료제 ORKA-001의 52주 임상 결과가 나왔고, 회사는 2027년 1분기 3상 시작을 목표로 한다.",
             "evidence_level": "sourced",
             "sources": [
               {
-                "title": "Oruka Therapeutics to Host Conference Call to Report Week 52 Data for ORKA-001 from the EVERLAST-A Trial on December 14, 2026",
-                "publisher": "GlobeNewswire (Yahoo Finance)",
-                "url": "https://finance.yahoo.com/healthcare/articles/oruka-therapeutics-host-conference-call-210100315.html",
-                "date": "2026-12-11",
-                "quote": "Oruka Therapeutics to Host Conference Call to Report Week 52 Data for ORKA-001 from the EVERLAST-A Trial on December 14, 2026",
+                "title": "Oruka Therapeutics (ORKA) Targets Q1 2027 Phase 3 Start After Positive ORKA-001 Results",
+                "publisher": "RTTNews (Nasdaq)",
+                "url": "https://www.nasdaq.com/articles/oruka-therapeutics-orka-targets-q1-2027-phase-3-start-after-positive-orka-001-results",
+                "date": "2026-12-14",
+                "quote": "Oruka Therapeutics (ORKA) Targets Q1 2027 Phase 3 Start After Positive ORKA-001 Results",
                 "verified": "ok",
                 "httpStatus": 200
               }
@@ -67,37 +67,49 @@ window.TEAM4_DATA = {
           },
           {
             "id": "c2",
-            "statement": "회사는 11월에 52주 데이터를 12월에 내고 2027년 3상을 시작할 계획이라고 밝혔었다.",
+            "statement": "같은 날 회사는 최대 5억 달러 규모의 보통주 공모를 제안했다. 새 주식 발행은 기존 주주 몫을 줄일 수 있다.",
             "evidence_level": "sourced",
             "sources": [
               {
-                "title": "Oruka Expects ORKA-001 52-Week Data In December; Phase 3 Start Planned For 2027",
-                "publisher": "RTTNews (Nasdaq)",
-                "url": "https://www.nasdaq.com/articles/oruka-expects-orka-001-52-week-data-december-phase-3-start-planned-2027",
-                "date": "2026-11-10",
-                "quote": "Oruka Expects ORKA-001 52-Week Data In December; Phase 3 Start Planned For 2027",
+                "title": "Oruka Therapeutics Announces Proposed $500 Million Public Offering of its Common Stock",
+                "publisher": "GlobeNewswire (Yahoo Finance)",
+                "url": "https://finance.yahoo.com/healthcare/articles/oruka-therapeutics-announces-proposed-500-215000661.html",
+                "date": "2026-12-14",
+                "quote": "Oruka Therapeutics Announces Proposed $500 Million Public Offering of its Common Stock",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "c3",
+            "statement": "회사가 8-K로 같은 날 Reg FD 공시와 기타 중요사건을 공시했다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Oruka Therapeutics 8-K (2026-12-14)",
+                "publisher": "SEC EDGAR",
+                "url": "https://www.sec.gov/Archives/edgar/data/907654/000121390026129117/ea0315351-8k_oruka.htm",
+                "date": "2026-12-14",
+                "quote": "8-K 2026-12-14 · Reg FD 공시 · 기타 중요사건 · 재무제표·첨부",
                 "verified": "ok",
                 "httpStatus": 200
               }
             ]
           }
         ],
-        "company": "오루카 테라퓨틱스는 건선 등 면역질환 치료제 ORKA-001을 개발하는 바이오 기업이다. 아직 매출은 없고 임상 결과가 주가를 좌우한다.",
-        "volumeExplanation": "12월 11일 회사가 12월 14일 52주차 건선 임상 결과 발표를 공지하면서 발표 전 매수세가 몰려 거래량이 평소의 2배 넘게 늘었다.",
-        "confidence": "medium",
+        "company": "Oruka Therapeutics는 건선 등 염증성 피부질환 치료제를 개발하는 바이오텍으로, 아직 매출이 없다. 투약 간격이 긴 항체 신약 ORKA-001이 핵심 파이프라인이다.",
+        "volumeExplanation": "12월 14일 ORKA-001의 52주 건선 임상 결과가 긍정적으로 나오고 3상 계획이 공개되면서 매수세가 몰려 거래량이 평소의 4.5배로 늘었다. 같은 날 5억 달러 공모 제안도 나와 물량이 함께 오갔다.",
+        "confidence": "high",
         "factcheck": {
-          "verdict": "partial",
-          "removed": [
-            "c3"
-          ],
-          "reason": "Claim c3 statement의 '28주차'가 출처 제목과 quote에 명시되지 않음",
-          "narrativeFixed": true
+          "verdict": "pass",
+          "removed": [],
+          "reason": ""
         },
-        "volumeExplanationOriginal": "12월 11일 회사가 12월 14일 52주차 건선 임상 결과 발표를 공지하면서 발표 전 매수세가 몰려 거래량이 평소의 2배 넘게 늘었다. 앞선 28주차 데이터가 좋았던 만큼 장기 유지 효과가 확인되면 이 이야기가 맞고, 약해지면 틀린 것이다.",
         "categoryName": "바이오·FDA·임상",
         "isHighlight": false,
-        "researchedOn": "2026-12-12",
-        "carried": true
+        "researchedOn": "2026-12-15",
+        "carried": false
       },
       "yahooNews": [
         {
@@ -206,9 +218,56 @@ window.TEAM4_DATA = {
         "updated": "2026-09-08 08:32:42"
       },
       "catalyst": {
-        "status": "pending",
-        "category": null,
-        "note": "LLM 촉매 분류 대기"
+        "status": "done",
+        "ticker": "RYTM",
+        "category": 3,
+        "claims": [
+          {
+            "id": "c1",
+            "statement": "월스트리트저널 보도로, 아스트라제네카가 Rhythm에 주당 124달러(약 100억 달러 규모)의 인수를 제안한 사실이 알려졌다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "AstraZeneca makes $10 billion offer for obesity drugmaker Rhythm, WSJ reports",
+                "publisher": "investinglive",
+                "url": "https://investinglive.com/stocks/astrazeneca-makes-10-billion-offer-for-obesity-drugmaker-rhythm-wsj-reports/",
+                "date": "2026-12",
+                "quote": "AstraZeneca offered $124 a share for the US biotech last month",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "c2",
+            "statement": "보도 직후 Rhythm 주가는 28% 급등해 110달러 선에서 마감했고, 시가총액은 약 76억 달러가 됐다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "AstraZeneca makes $10 billion offer for obesity drugmaker Rhythm, WSJ reports",
+                "publisher": "investinglive",
+                "url": "https://investinglive.com/stocks/astrazeneca-makes-10-billion-offer-for-obesity-drugmaker-rhythm-wsj-reports/",
+                "date": "2026-12",
+                "quote": "closed up 28% at just over $110, valuing Rhythm at about $7.6 billion.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ],
+            "statementOriginal": "보도 직후 Rhythm 주가는 28% 급등해 110달러 선에서 마감했고, 시가총액은 약 76억 달러가 됐다. 제안가보다는 약 13% 낮다."
+          }
+        ],
+        "company": "Rhythm Pharmaceuticals는 희귀 유전성 비만 치료제 IMCIVREE(setmelanotide)를 팔아 매출을 올리는 바이오 기업이다. 아직 적자 상태다.",
+        "volumeExplanation": "아스트라제네카가 Rhythm 인수를 주당 124달러에 제안했다는 보도가 나오자 인수 기대로 매수세가 몰려 주가가 급등했고 거래량도 늘었다. 아직 구속력 없는 제안이라, 양사가 실제 계약을 발표하는지가 이 이야기가 맞는지 가르는 기준이다.",
+        "confidence": "medium",
+        "factcheck": {
+          "verdict": "pass",
+          "removed": [],
+          "reason": ""
+        },
+        "categoryName": "대형 파트너십·공급계약",
+        "isHighlight": false,
+        "researchedOn": "2026-12-15",
+        "carried": false
       },
       "yahooNews": [
         {
@@ -903,9 +962,59 @@ window.TEAM4_DATA = {
         "updated": "2026-09-06 06:05:30"
       },
       "catalyst": {
-        "status": "pending",
-        "category": null,
-        "note": "LLM 촉매 분류 대기"
+        "status": "done",
+        "ticker": "LSCC",
+        "category": 5,
+        "company": "Lattice는 소형·중형 프로그래머블 반도체(FPGA)를 만들어 팔고, 요즘은 AI 데이터센터용 매출이 가장 빠르게 늘고 있다.",
+        "volumeExplanation": "12월 14일 BofA가 투자의견을 '언더퍼폼'에서 '중립'으로 올렸고, 반도체 업종 전체도 올랐다. 업종 상승과 투자의견 상향이 겹치며 거래가 늘었다.",
+        "claims": [
+          {
+            "id": "c1",
+            "statement": "12월 14일 BofA증권이 Lattice 투자의견을 '언더퍼폼'에서 '중립'으로 올렸다. 가장 부정적인 의견이 풀렸다는 뜻이라 매수세가 붙기 쉬웠다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "BofA Securities Upgrades Lattice Semiconductor to Neutral From Underperform",
+                "publisher": "MT Newswires (Yahoo Finance)",
+                "url": "https://finance.yahoo.com/markets/stocks/articles/bofa-securities-upgrades-lattice-semiconductor-121218631.html",
+                "date": "2026-12-14",
+                "quote": "BofA Securities Upgrades Lattice Semiconductor to Neutral From Underperform",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "c3",
+            "statement": "AI 데이터센터용 칩 매출이 10월 초 끝난 분기에 1년 전보다 132% 늘어, AI 수혜 기대가 주가를 받치고 있다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "What Sent Lattice Semiconductor Stock Higher?",
+                "publisher": "Trefis (Yahoo Finance)",
+                "url": "https://finance.yahoo.com/markets/stocks/articles/sent-lattice-semiconductor-stock-higher-120311716.html",
+                "date": "2026-12-14",
+                "quote": "data center revenue rose 132% from a year earlier in the quarter that ended in early October.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "confidence": "low",
+        "factcheck": {
+          "verdict": "partial",
+          "removed": [
+            "c2"
+          ],
+          "reason": "c2의 '직전 거래일인 12월 11일'과 'Lattice도 9%'는 source quote에 없음. '12월 11일'은 추정이고 'Lattice 개별 상승률'은 근거 미제시",
+          "narrativeFixed": true
+        },
+        "volumeExplanationOriginal": "12월 14일 BofA가 투자의견을 '언더퍼폼'에서 '중립'으로 올렸고, 앞선 금요일에는 반도체 업종 전체가 올랐다. 업종 상승과 투자의견 상향이 겹치며 거래가 늘었다.",
+        "categoryName": "매크로·정책·산업 돌파",
+        "isHighlight": true,
+        "researchedOn": "2026-12-15",
+        "carried": false
       },
       "yahooNews": [
         {
@@ -1063,9 +1172,29 @@ window.TEAM4_DATA = {
         "updated": "2026-09-09 06:51:23"
       },
       "catalyst": {
-        "status": "pending",
-        "category": null,
-        "note": "LLM 촉매 분류 대기"
+        "status": "done",
+        "ticker": "MLAB",
+        "category": 6,
+        "claims": [
+          {
+            "id": "c1",
+            "statement": "근거 없음",
+            "evidence_level": "no_source",
+            "sources": []
+          }
+        ],
+        "company": "Mesa Labs는 제약·의료기기 업체의 품질관리에 쓰는 과학 계측 장비와 소모품을 만들어 판다. 장비 판매와 반복 구매되는 소모품·서비스에서 매출이 나온다.",
+        "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다.",
+        "confidence": "low",
+        "factcheck": {
+          "verdict": "pass",
+          "removed": [],
+          "reason": ""
+        },
+        "categoryName": "암묵적(뉴스 없는 이상거래량)",
+        "isHighlight": false,
+        "researchedOn": "2026-12-15",
+        "carried": false
       },
       "yahooNews": [
         {
@@ -2384,9 +2513,29 @@ window.TEAM4_DATA = {
         "updated": "2026-09-08 09:06:59"
       },
       "catalyst": {
-        "status": "pending",
-        "category": null,
-        "note": "LLM 촉매 분류 대기"
+        "status": "done",
+        "ticker": "EAT",
+        "category": 6,
+        "claims": [
+          {
+            "id": "c1",
+            "statement": "근거 없음",
+            "evidence_level": "no_source",
+            "sources": []
+          }
+        ],
+        "company": "칠리스(Chili's)와 마지아노스를 운영·프랜차이즈하는 미국 캐주얼 레스토랑 회사다. 매장 매출과 프랜차이즈 수익으로 돈을 번다.",
+        "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다.",
+        "confidence": "low",
+        "factcheck": {
+          "verdict": "pass",
+          "removed": [],
+          "reason": ""
+        },
+        "categoryName": "암묵적(뉴스 없는 이상거래량)",
+        "isHighlight": false,
+        "researchedOn": "2026-12-15",
+        "carried": false
       },
       "yahooNews": [
         {
@@ -3125,9 +3274,39 @@ window.TEAM4_DATA = {
         "updated": "2026-09-07 06:45:11"
       },
       "catalyst": {
-        "status": "pending",
-        "category": null,
-        "note": "LLM 촉매 분류 대기"
+        "status": "done",
+        "ticker": "MSGE",
+        "category": 6,
+        "claims": [
+          {
+            "id": "c1",
+            "statement": "12월 10일 이사회가 최대 1억 달러 규모 자사주 매입 프로그램을 승인했다. 6분류에 딱 맞는 호재는 아니고, 거래량 급증과의 직접 연결은 확인되지 않았다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "MSG Entertainment 8-K (주주총회 결과·자사주 매입 승인)",
+                "publisher": "SEC EDGAR",
+                "url": "https://www.sec.gov/Archives/edgar/data/1952073/000119312526493232/d130067d8k.htm",
+                "date": "2026-12-10",
+                "quote": "On December 10, 2026, the Board of Directors authorized a share repurchase program to repurchase up to $100 million of the Company's Class A common stock.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "company": "뉴욕 매디슨스퀘어가든·라디오시티 뮤직홀 등 공연장을 운영하며 공연·스포츠 이벤트 입장료와 후원 계약으로 돈을 번다.",
+        "volumeExplanation": "12월 10일 최대 1억 달러 자사주 매입이 승인됐지만, 오늘 거래량 급증의 직접 원인으로 확인된 뉴스는 없다. 뚜렷한 당일 뉴스 없이 거래량만 늘었다.",
+        "confidence": "low",
+        "factcheck": {
+          "verdict": "pass",
+          "removed": [],
+          "reason": ""
+        },
+        "categoryName": "암묵적(뉴스 없는 이상거래량)",
+        "isHighlight": false,
+        "researchedOn": "2026-12-15",
+        "carried": false
       },
       "yahooNews": [
         {
@@ -3758,7 +3937,7 @@ window.TEAM4_DATA = {
             "sources": []
           }
         ],
-        "company": "Formula Systems는 이스라엘 IT 서비스 지주회사로, 자회사들의 소프트웨어 개발·컨설팅·시스템 통합으로 매출을 올린다. 나스닥과 텔아비브 거래소에 함께 상장돼 있다.",
+        "company": "Formula Systems는 이스라엘 IT 서비스 지주회사입니다. 자회사들이 소프트웨어 개발과 IT 컨설팅을 하며 돈을 법니다.",
         "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다.",
         "confidence": "low",
         "factcheck": {
@@ -3768,8 +3947,8 @@ window.TEAM4_DATA = {
         },
         "categoryName": "암묵적(뉴스 없는 이상거래량)",
         "isHighlight": false,
-        "researchedOn": "2026-12-12",
-        "carried": true
+        "researchedOn": "2026-12-15",
+        "carried": false
       },
       "yahooNews": [],
       "nameKo": "포뮬러 시스템스 1985(ADR)",
@@ -4181,9 +4360,29 @@ window.TEAM4_DATA = {
         "updated": "2026-09-08 06:40:11"
       },
       "catalyst": {
-        "status": "pending",
-        "category": null,
-        "note": "LLM 촉매 분류 대기"
+        "status": "done",
+        "ticker": "OGS",
+        "category": 6,
+        "claims": [
+          {
+            "id": "c1",
+            "statement": "근거 없음",
+            "evidence_level": "no_source",
+            "sources": []
+          }
+        ],
+        "company": "ONE Gas는 오클라호마·캔자스·텍사스에서 도시가스를 공급하는 규제 대상 가스 유틸리티입니다. 정부가 허용한 요금으로 안정적으로 수익을 냅니다.",
+        "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다.",
+        "confidence": "low",
+        "factcheck": {
+          "verdict": "pass",
+          "removed": [],
+          "reason": ""
+        },
+        "categoryName": "암묵적(뉴스 없는 이상거래량)",
+        "isHighlight": false,
+        "researchedOn": "2026-12-15",
+        "carried": false
       },
       "yahooNews": [
         {
@@ -4838,9 +5037,29 @@ window.TEAM4_DATA = {
         "updated": "2026-09-08 09:54:16"
       },
       "catalyst": {
-        "status": "pending",
-        "category": null,
-        "note": "LLM 촉매 분류 대기"
+        "status": "done",
+        "ticker": "RACE",
+        "category": 6,
+        "claims": [
+          {
+            "id": "c1",
+            "statement": "근거 없음",
+            "evidence_level": "no_source",
+            "sources": []
+          }
+        ],
+        "company": "페라리는 고급 스포츠카를 만들어 파는 이탈리아 자동차 회사입니다. 차량 판매와 맞춤 제작, 브랜드·F1 관련 수익으로 돈을 법니다.",
+        "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다",
+        "confidence": "low",
+        "factcheck": {
+          "verdict": "pass",
+          "removed": [],
+          "reason": ""
+        },
+        "categoryName": "암묵적(뉴스 없는 이상거래량)",
+        "isHighlight": false,
+        "researchedOn": "2026-12-15",
+        "carried": false
       },
       "yahooNews": [
         {
@@ -5425,9 +5644,29 @@ window.TEAM4_DATA = {
         "updated": "2026-09-21 06:07:31"
       },
       "catalyst": {
-        "status": "pending",
-        "category": null,
-        "note": "LLM 촉매 분류 대기"
+        "status": "done",
+        "ticker": "LLYVA",
+        "category": 6,
+        "claims": [
+          {
+            "id": "c1",
+            "statement": "근거 없음",
+            "evidence_level": "no_source",
+            "sources": []
+          }
+        ],
+        "company": "Liberty Live Holdings는 라이브 음악 공연을 기획하고 아티스트·선수를 관리하며 공연장을 운영하는 엔터테인먼트 회사입니다.",
+        "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다.",
+        "confidence": "low",
+        "factcheck": {
+          "verdict": "pass",
+          "removed": [],
+          "reason": ""
+        },
+        "categoryName": "암묵적(뉴스 없는 이상거래량)",
+        "isHighlight": false,
+        "researchedOn": "2026-12-15",
+        "carried": false
       },
       "yahooNews": [
         {
@@ -5933,13 +6172,32 @@ window.TEAM4_DATA = {
   ],
   "excludedMa150Unknown": [],
   "research_coverage": {
-    "done": 4,
+    "done": 12,
     "total": 12,
-    "cap": null,
-    "pending": 8,
+    "cap": 10,
+    "pending": 0,
     "failed": 0,
-    "carried": 4,
+    "carried": 2,
     "ineligible": 0,
-    "note": "12종목 중 4종목을 조사했습니다. 그중 4종목은 최근 조사분을 이월했습니다(조사일 표기). 나머지 8종목은 이번 실행의 LLM 단계에서 조사합니다. 150일선 위 거래량 급증 종목 전원이 대상입니다. 뉴스·8-K 자료가 그대로면 지난 결과를 이월합니다."
+    "note": "그중 2종목은 최근 조사분을 이월했습니다(조사일 표기). 150일선 위 거래량 급증 종목 전원을 조사합니다. 뉴스·8-K 자료가 그대로면 지난 결과를 이월합니다."
+  },
+  "llm": {
+    "highlights": [
+      {
+        "ticker": "LSCC",
+        "category": 5,
+        "oneLine": "BofA증권이 투자의견을 '언더퍼폼'에서 '중립'으로 올렸고, AI 데이터센터 칩 매출은 1년 전보다 132% 늘었습니다."
+      }
+    ],
+    "sectorSignal": "오늘은 실적 호재(어닝 서프라이즈·가이던스 상향)가 0건이고 산업 기술 돌파로 분류된 종목은 1건뿐입니다. 한 업종에 호재가 몰렸다고 보기는 어렵고, 굳이 말하자면 AI 데이터센터 반도체 쪽 한 건입니다.",
+    "caution": "LSCC는 새 기술이 나온 것이 아니라 증권사 의견 상향이 계기라서, 5번 분류가 다소 느슨합니다. 하루짜리 의견 변경이 호재의 전부인지는 따로 확인해야 합니다. 나머지 종목 중 6번(뉴스 없는 거래량 급증) 대부분은 근거가 없다고 표시되어 있어 호재로 읽으면 안 됩니다.",
+    "researchedOn": "2026-12-15"
+  },
+  "reusedFrom": null,
+  "byCategory": {
+    "2": 1,
+    "3": 1,
+    "5": 1,
+    "6": 9
   }
 };

@@ -521,8 +521,437 @@ window.TEAM1_DATA = {
     "note": ""
   },
   "news": {
-    "llm": false,
-    "digest": [],
-    "note": "LLM 뉴스 리서치 미실행 — start breakout 으로 실행하세요"
+    "llm": true,
+    "date": "2026-12-15",
+    "team": 1,
+    "digest": [
+      {
+        "headline": "Oracle, 클라우드 매출 80% 늘며 실적·전망 모두 넘겼다",
+        "easy": "Oracle이 분기 실적과 다음 분기 가이던스(회사가 내놓은 실적 전망)를 모두 시장 기대보다 높게 내놨다. 클라우드 매출이 1년 전보다 80% 늘어난 것이 이유다. AI 데이터센터에 쏟아부은 돈이 실제 매출로 돌아오고 있다는 확인이어서, 발표 뒤 주가가 뛰었다. 새 클라우드 계약도 함께 공개됐다.",
+        "whyMatters": "클라우드 소프트웨어와 그 설비를 대는 반도체 업종에 좋은 소식이다. AI 투자가 과했다는 걱정을 매출 숫자로 받아친 쪽이라 같은 업종의 다른 종목에도 근거가 된다.",
+        "impact": "up",
+        "sources": [
+          {
+            "title": "Oracle beats on earnings and guidance as cloud revenue jumps 80%",
+            "publisher": "CNBC Top News",
+            "url": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
+            "date": "2026-12-14",
+            "quote": "Oracle beats on earnings and guidance as cloud revenue jumps 80%",
+            "verified": "ok",
+            "httpStatus": 200
+          },
+          {
+            "title": "Oracle’s shares jump after earnings beat and new cloud deals",
+            "publisher": "MarketWatch",
+            "url": "https://www.marketwatch.com/story/oracles-shares-jump-after-earnings-beat-and-new-cloud-deals-4f4eb981?mod=mw_rss_topstories",
+            "date": "2026-12-14",
+            "quote": "Oracle&#x2019;s shares jump after earnings beat and new cloud deals",
+            "verified": "unverified",
+            "httpStatus": 401
+          },
+          {
+            "title": "Options traders see big moves for Oracle's earnings. Here are the trades",
+            "publisher": "CNBC Top News",
+            "url": "https://www.cnbc.com/2026/12/14/options-traders-see-big-moves-for-oracles-earnings-here-are-the-trades.html",
+            "date": "2026-12-14",
+            "quote": "Options traders see big moves for Oracle's earnings. Here are the trades",
+            "verified": "ok",
+            "httpStatus": 200
+          }
+        ]
+      },
+      {
+        "headline": "신생 AI 데이터센터 자금난에 Nvidia 위험 커졌다는 분석",
+        "easy": "AI 전용 데이터센터를 새로 짓는 신생 업체들이 돈을 빌리기 어려워졌다는 분석이 나왔다. 이들이 Nvidia 칩을 대량으로 사들이던 고객이라, 자금 조달이 막히면 주문이 뒤로 밀린다는 지적이다. 그래서 Nvidia의 위험이 전보다 높아졌다고 본 것이다. 앞의 Oracle 실적과는 정반대 방향의 신호다.",
+        "whyMatters": "반도체와 AI 서버 업종에 나쁜 소식이며, 특히 Nvidia처럼 신생 데이터센터 매출 비중이 큰 쪽이 직접 영향을 받는다. AI 설비 투자가 빚으로 굴러가고 있다는 점을 다시 드러냈다.",
+        "impact": "down",
+        "sources": [
+          {
+            "title": "Nvidia could be at ‘higher risk’ as neoclouds struggle with financing, an analyst says",
+            "publisher": "MarketWatch",
+            "url": "https://www.marketwatch.com/story/nvidia-could-be-at-higher-risk-as-neoclouds-struggle-with-financing-an-analyst-says-27997abd?mod=mw_rss_topstories",
+            "date": "2026-12-14",
+            "quote": "Nvidia could be at &#x2018;higher risk&#x2019; as neoclouds struggle with financing, an analyst says",
+            "verified": "unverified",
+            "httpStatus": 401
+          }
+        ]
+      },
+      {
+        "headline": "상원의원들, Nvidia의 중국 AI 칩 판매 즉시 중단 요구",
+        "easy": "미국 상원의원들이 Nvidia의 AI 칩을 중국과 동남아시아에 파는 것을 즉시 멈추라고 압박했다. 중국이 동남아를 우회로로 쓴다는 의심이 배경이다. 요구가 규제로 이어지면 해당 지역 매출이 줄어든다. 아직 법으로 확정된 단계는 아니다.",
+        "whyMatters": "반도체 업종, 그중에서도 해외 매출 비중이 큰 Nvidia에 부담이다. 반대로 중국 수출과 무관한 미국 내 수요에 기댄 소프트웨어 업종에는 영향이 적다.",
+        "impact": "down",
+        "sources": [
+          {
+            "title": "Senators push for an immediate halt of Nvidia AI chip sales to China and Southeast Asia",
+            "publisher": "MarketWatch",
+            "url": "https://www.marketwatch.com/story/senators-push-for-an-immediate-halt-of-nvidia-ai-chip-sales-to-china-and-southeast-asia-66c2ec36?mod=mw_rss_topstories",
+            "date": "2026-12-14",
+            "quote": "Senators push for an immediate halt of Nvidia AI chip sales to China and Southeast Asia",
+            "verified": "unverified",
+            "httpStatus": 401
+          }
+        ]
+      },
+      {
+        "headline": "조정이 아직 바닥을 치지 않았다는 진단이 이어졌다",
+        "easy": "지금의 주가 하락이 아직 끝나지 않았다는 분석이 두 건 나왔다. 반등이 곧 올 신호를 찾기 어렵다는 것이 이유로, 매도 압력이 중요한 분기점에 가까워졌다고 봤다. 이런 진단이 쌓이면 기다리던 매수 자금이 더 늦게 들어온다. 돌파를 노리는 종목도 거래량을 못 받아 되밀릴 확률이 커진다.",
+        "whyMatters": "업종을 가리지 않고 새로 사는 자리를 불리하게 만드는 소식이며, 특히 기술·반도체처럼 많이 올랐던 쪽이 먼저 흔들린다. 지금은 신규 진입보다 들고 있는 종목의 손절선을 확인할 때다.",
+        "impact": "down",
+        "sources": [
+          {
+            "title": "Stock-market selloff is nearing a critical breaking point, as analysts see few signs of imminent rebound ahead",
+            "publisher": "MarketWatch",
+            "url": "https://www.marketwatch.com/story/stock-market-selloff-is-nearing-a-critical-breaking-point-as-analysts-see-few-signs-of-imminent-rebound-ahead-b7e7ef52?mod=mw_rss_topstories",
+            "date": "2026-12-14",
+            "quote": "Stock-market selloff is nearing a critical breaking point, as analysts see few signs of imminent rebound ahead",
+            "verified": "unverified",
+            "httpStatus": 401
+          },
+          {
+            "title": "Why this stock-market correction still hasn’t hit bottom",
+            "publisher": "MarketWatch",
+            "url": "https://www.marketwatch.com/story/why-this-stock-market-correction-still-hasnt-hit-bottom-98cd453f?mod=mw_rss_topstories",
+            "date": "2026-12-14",
+            "quote": "Why this stock-market correction still hasn&#x2019;t hit bottom",
+            "verified": "unverified",
+            "httpStatus": 401
+          }
+        ]
+      },
+      {
+        "headline": "뇌졸중 예방약 임상 실패에 바이오 주가 동반 하락",
+        "easy": "뇌졸중을 예방하는 신약이 임상에서 크게 실패했다. 그 결과가 같은 계열 약을 개발하던 여러 바이오 기업 주가로 번졌다. 한 회사의 실패가 그 치료 방식 전체에 대한 의심으로 옮겨붙은 것이다. 어느 회사가 얼마나 내렸는지는 기사 제목에 나오지 않았다.",
+        "whyMatters": "헬스케어·바이오 업종에 나쁜 소식이며, 임상 결과 하나에 주가가 통째로 걸린 신약 개발사일수록 타격이 크다. 반면 이미 파는 약으로 버는 대형 제약사는 영향이 덜하다.",
+        "impact": "down",
+        "sources": [
+          {
+            "title": "The ‘stunning’ failure of a stroke-prevention drug is rippling across several biopharma stocks",
+            "publisher": "MarketWatch",
+            "url": "https://www.marketwatch.com/story/the-stunning-failure-of-a-stroke-prevention-drug-is-rippling-across-several-biopharma-stocks-bf93c94e?mod=mw_rss_topstories",
+            "date": "2026-12-14",
+            "quote": "The &#x2018;stunning&#x2019; failure of a stroke-prevention drug is rippling across several biopharma stocks",
+            "verified": "ok",
+            "httpStatus": 200
+          }
+        ]
+      },
+      {
+        "headline": "Boeing 엔진 수리 문제로 현금 회복 계획 흔들렸다",
+        "easy": "Boeing이 엔진 결함을 손봐야 하면서 실적 회복 계획에 제동이 걸렸다. 수리에 시간과 돈이 들어가 벌어들이는 현금이 늘어나는 속도가 늦춰질 수 있다는 것이다. 인도가 밀리면 대금도 뒤로 밀린다. 함께 Stellantis는 재고와 비용을 줄이려 북미 생산을 축소한다고 밝혔다.",
+        "whyMatters": "항공기 부품·기계 같은 산업재 업종과 Boeing 협력사에 부담이고, 자동차 부품 업종도 Stellantis의 감산만큼 주문이 준다. 산업재가 주도 섹터 안에 있는 만큼 이 두 건은 역방향 신호다.",
+        "impact": "down",
+        "sources": [
+          {
+            "title": "Boeing’s turnaround hits turbulence as an engine fix threatens cash-flow ramp",
+            "publisher": "MarketWatch",
+            "url": "https://www.marketwatch.com/story/boeings-turnaround-hits-turbulence-as-an-engine-fix-threatens-cash-flow-ramp-30984bb0?mod=mw_rss_topstories",
+            "date": "2026-12-14",
+            "quote": "Boeing&#x2019;s turnaround hits turbulence as an engine fix threatens cash-flow ramp",
+            "verified": "unverified",
+            "httpStatus": 401
+          },
+          {
+            "title": "Stellantis stock falls as automaker cuts North American production to reduce inventories, costs",
+            "publisher": "CNBC Top News",
+            "url": "https://www.cnbc.com/2026/12/14/stellantis-idle-north-american-plants.html",
+            "date": "2026-12-14",
+            "quote": "Stellantis stock falls as automaker cuts North American production to reduce inventories, costs",
+            "verified": "ok",
+            "httpStatus": 200
+          }
+        ]
+      }
+    ],
+    "marketNarrative": "지금은 새로 사기보다 지켜볼 때다. 10일선이 20일선을 막 넘긴 이틀째라 신호는 켜졌지만, QQQ 종가 631.8은 10일·20일·50일선 모두 아래에 있어 방향이 아직 엇갈린다. 오늘 뉴스도 한쪽으로 모이지 않았다 — Oracle 실적은 AI 수요가 진짜라는 쪽이고, Nvidia의 고객 자금난·중국 판매 중단 요구는 그 수요가 빚과 규제에 걸려 있다는 쪽이다. 조정이 아직 바닥이 아니라는 진단이 이어지는 점, 빚내서 산 주식(마진부채)이 1년 전보다 12.1% 늘어 있는 점은 하락이 길어지면 매도가 매도를 부를 수 있다는 뜻이다. 이번 주는 Oracle 발표 뒤 반도체가 따라 오르는지, 그리고 QQQ가 이동평균 위로 되올라오는지 두 가지만 보면 된다.",
+    "keyRisks": [
+      "신호와 가격이 어긋남: 10일선이 20일선을 넘었는데 종가는 이동평균들 아래에 있어, 방향 전환이 아니라 잠깐 반등으로 끝날 수 있다.",
+      "AI 설비 투자가 빚에 걸려 있음: 신생 데이터센터의 자금 조달이 막히면 반도체 주문이 뒤로 밀리고, 실적 호조와 무관하게 주가가 먼저 빠진다.",
+      "중국 수출 규제: Nvidia의 중국·동남아 판매 중단 요구가 실제 규제로 바뀌면 반도체 업종 전체의 매출 전망이 내려간다.",
+      "바이오 임상 리스크: 약 하나의 실패가 같은 계열 회사들로 번지는 장이라, 헬스케어 비중이 큰 포트폴리오는 하루에 여러 종목이 함께 빠질 수 있다."
+    ],
+    "easySummary": [
+      "Oracle이 클라우드 매출 80% 증가로 실적·전망을 모두 넘기며 AI 수요가 살아 있음을 보여줬다.",
+      "반대로 Nvidia는 신생 데이터센터 고객의 자금난과 중국 판매 중단 요구로 이중 압박을 받았다.",
+      "시장 신호는 노란불 — 조정이 아직 끝나지 않았다는 진단이 많아 신규 매수보다 확인이 먼저다."
+    ],
+    "candidateCount": 22,
+    "verified": {
+      "checked": 212,
+      "ok": 340,
+      "unverified": 6,
+      "dead": 0,
+      "stripped": 15,
+      "removed": [],
+      "numberCut": 43,
+      "numberCuts": [
+        {
+          "sentence": "12월 1일 페루 통신사 Entel Peru 인수를 17억 1,400만 달러에 마쳤다.",
+          "missing": [
+            "17억 1,400만 달러"
+          ]
+        },
+        {
+          "sentence": "XDEMVY 분기 매출이 사상 최대인 1.95억 달러로 1년 전보다 64% 늘었다.",
+          "missing": [
+            "64"
+          ]
+        },
+        {
+          "sentence": "매출은 4개 분기 연속 늘었다.",
+          "missing": [
+            "4"
+          ]
+        },
+        {
+          "sentence": "3개월 전 매출 상승률이 한 단계 더 높아졌다는 점이 3~6개월 상대 강세를 받쳤다.",
+          "missing": [
+            "3"
+          ]
+        },
+        {
+          "sentence": "회사는 보안 사고와 신용공여 약정 변경·기업어음 프로그램을 같은 시기(12/11 공시)에 밝혔다.",
+          "missing": [
+            "11"
+          ]
+        },
+        {
+          "sentence": "주가수익비율이 약 249배로 매우 높고, 현대차증권도 12개월 선행 PER 83배의 부담을 인정했다.",
+          "missing": [
+            "249"
+          ]
+        },
+        {
+          "sentence": "2027년에 FDA 결정 2건과 임상 결과 발표가 예정돼 있어 기대감이 형성돼 있다.",
+          "missing": [
+            "2"
+          ]
+        },
+        {
+          "sentence": "52주째에도 완전 청정(PASI 100, 피부 병변 100% 사라짐)이 투약 없는 군 89%, 6개월 1회 투약군 79%에서 유지됐다.",
+          "missing": [
+            "1"
+          ]
+        },
+        {
+          "sentence": "2분기 증가율(20.7%)에서 크게 빨라졌다.",
+          "missing": [
+            "20.7"
+          ]
+        },
+        {
+          "sentence": "1분기 7.6%, 2분기 12.5%에서 계속 개선됐다.",
+          "missing": [
+            "7.6",
+            "12.5"
+          ]
+        },
+        {
+          "sentence": "12월 4일 하루 11.3%, 12월 7일 4.5% 연속 급등하며 12월 8일 52주 고점(112.59달러)을 찍었다.",
+          "missing": [
+            "112.59"
+          ]
+        },
+        {
+          "sentence": "8월 실적 직후에는 기대가 높아 시간외에서 4% 떨어졌다.",
+          "missing": [
+            "4"
+          ]
+        },
+        {
+          "sentence": "이후 12월 기사에서는 AI 관련 매출 전망이 90억 달러로 올랐다.",
+          "missing": [
+            "90억 달러"
+          ]
+        },
+        {
+          "sentence": "영업이익은 6,629만 달러(10.6% 증가), 영업이익률은 35.3%로 직전 분기보다 높아졌다.",
+          "missing": [
+            "10.6"
+          ]
+        },
+        {
+          "sentence": "매출 성장률은 분기마다 10% 안팎에 머물러, 기대가 실적보다 앞서 있을 수 있다.",
+          "missing": [
+            "10"
+          ]
+        },
+        {
+          "sentence": "주가는 4월 고점(254달러)보다 여전히 30% 넘게 낮다.",
+          "missing": [
+            "30"
+          ]
+        },
+        {
+          "sentence": "시가총액 약 38억 달러 대비 5% 남짓이라 주가를 받치는 힘이 있다.",
+          "missing": [
+            "38억 달러",
+            "5"
+          ]
+        },
+        {
+          "sentence": "3분기(9월 말) 영업적자가 3,255만 달러로 전 분기(254만 달러 적자)보다 크게 늘었다.",
+          "missing": [
+            "254만 달러"
+          ]
+        },
+        {
+          "sentence": "영업이익률은 -14.7%이고 매출 증가율도 20.1%에서 14.9%로 낮아졌다.",
+          "missing": [
+            "20.1"
+          ]
+        },
+        {
+          "sentence": "주가는 52주 고점(191.4달러, 1월)보다 여전히 약 41% 낮고 예상 이익 대비 주가 배수(PER)는 약 96배다.",
+          "missing": [
+            "41"
+          ]
+        },
+        {
+          "sentence": "최근 4개 분기 매출이 모두 10% 넘게 늘었다.",
+          "missing": [
+            "4",
+            "10"
+          ]
+        },
+        {
+          "sentence": "최근 1개월 상승률은 7.3%에 그치고, 52주 고점(203달러, 10월 23일)보다 낮은 182달러에 있다.",
+          "missing": [
+            "7.3"
+          ]
+        },
+        {
+          "sentence": "최근 세 분기 연속 매출 증가율이 14~21% 수준이다.",
+          "missing": [
+            "14",
+            "21"
+          ]
+        },
+        {
+          "sentence": "2026-01 마감 분기의 7.8%에서 가속된 흐름이다.",
+          "missing": [
+            "01",
+            "7.8"
+          ]
+        },
+        {
+          "sentence": "주가는 이미 그 위인 93.55달러에서 거래된다.",
+          "missing": [
+            "93.55"
+          ]
+        },
+        {
+          "sentence": "주가수익비율(PER) 약 40배로 부담이 크다.",
+          "missing": [
+            "40"
+          ]
+        },
+        {
+          "sentence": "직전 분기 영업이익률 16.9%에서 21%로 올라 수익성이 회복됐다.",
+          "missing": [
+            "16.9"
+          ]
+        },
+        {
+          "sentence": "실적 발표 이후 1개월 상승률은 3.3%에 그쳤고, 11월 중순에는 신제품 소식에도 주가가 내렸다.",
+          "missing": [
+            "3.3"
+          ]
+        },
+        {
+          "sentence": "습성 황반변성 치료제 2종이 표준 약 아일리아와 효과가 비슷하다는 결과였다.",
+          "missing": [
+            "2"
+          ]
+        },
+        {
+          "sentence": "12월 10일 메디케어 행정계약자 5곳이 iDose TR의 최종 보험 적용 결정을 냈다고 회사가 밝혔다.",
+          "missing": [
+            "5"
+          ]
+        },
+        {
+          "sentence": "제안가보다는 약 13% 낮다.",
+          "missing": [
+            "13"
+          ]
+        },
+        {
+          "sentence": "ORKA-001이 건선 2b상에서 61%의 완전 피부 청소 효과를 보였고, 2027년 1분기 3상 시작을 목표로 한다.",
+          "missing": [
+            "2b"
+          ]
+        },
+        {
+          "sentence": "신한투자증권은 엔터프라이즈·해외·오프라인·B2B 진출로 성장축이 넓어지고 있다고 짚었다.",
+          "missing": [
+            "2B"
+          ]
+        },
+        {
+          "sentence": "10x 지노믹스는 3분기 실적 발표에서 신제품 Atera 출시와 상향된 연간 전망을 내놓았다.",
+          "missing": [
+            "10"
+          ]
+        },
+        {
+          "sentence": "스테리스는 21억 달러 규모 Xodus Medical 인수를 마치고 2027 회계연도 전망을 조정했다.",
+          "missing": [
+            "21억 달러"
+          ]
+        },
+        {
+          "sentence": "21억 달러 Xodus Medical 인수를 완료하고 2027 회계연도 전망을 조정했다.",
+          "missing": [
+            "21억 달러"
+          ]
+        },
+        {
+          "sentence": "회사는 11월 12일 실적 발표에서 젠쿠다를 3개 적응증으로 묶어 2026년 4분기 중 미국 허가를 신청하겠다고 밝혔다.",
+          "missing": [
+            "3"
+          ]
+        },
+        {
+          "sentence": "후속 약물 KSI-101 의 3상 첫 300명 등록이 끝나 12월 중 첫 결과가 나올 예정이다.",
+          "missing": [
+            "101"
+          ]
+        },
+        {
+          "sentence": "3분기 순손실 6,620만 달러 중 연구개발비가 5,830만 달러로, 적자의 대부분이 임상 비용이다.",
+          "missing": [
+            "6,620만 달러"
+          ]
+        },
+        {
+          "sentence": "9월 말 현금은 8,870만 달러이며, 시장에서 조금씩 신주를 파는 제도로 6,900만 달러를 조달했다.",
+          "missing": [
+            "8,870만 달러"
+          ]
+        },
+        {
+          "sentence": "밀리콤이 페루 엔텔 인수를 17.14억 달러에 완료했다.",
+          "missing": [
+            "17.14억 달러"
+          ]
+        },
+        {
+          "sentence": "10월 26~27일 2b상 건선 시험에서 완전 피부 제거 61%를 기록했다.",
+          "missing": [
+            "2b"
+          ]
+        },
+        {
+          "sentence": "KIS 기준 PER 29.14배.",
+          "missing": [
+            "29.14"
+          ]
+        }
+      ]
+    },
+    "reusedFrom": null,
+    "researchedOn": "2026-12-15"
   }
 };

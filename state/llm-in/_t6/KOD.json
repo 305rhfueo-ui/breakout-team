@@ -1,7 +1,7 @@
 {
  "ticker": "KOD",
- "date": "2026-12-12",
- "session": "2026-12-11",
+ "date": "2026-12-15",
+ "session": "2026-12-14",
  "source": "watch",
  "plan": {
   "ticker": "KOD",
@@ -10,44 +10,44 @@
   "industry": "Biotechnology",
   "grade": "A",
   "state": "pre",
-  "asOf": "2026-12-11",
-  "price": 118.65,
+  "asOf": "2026-12-14",
+  "price": 119.04,
   "pivot": 123,
   "pivotDate": "2026-12-04",
-  "stop": 115.91,
-  "riskPerSharePct": 5.76,
-  "weightPct": 4.3,
+  "stop": 116.22,
+  "riskPerSharePct": 5.51,
+  "weightPct": 4.5,
   "weightCapped": false,
-  "distToPivotPct": -3.54,
-  "distToPivotAdr": -0.59,
-  "extensionAdr": 0.1,
+  "distToPivotPct": -3.22,
+  "distToPivotAdr": -0.57,
+  "extensionAdr": 0.15,
   "chase": false,
-  "adrPct": 5.97,
-  "ma10": 117.92,
-  "dollarVol20M": 86.4,
+  "adrPct": 5.7,
+  "ma10": 117.99,
+  "dollarVol20M": 85.4,
   "liquid": true,
   "reasons": [
    "선행 상승 +313%",
    "베이스 2.6주",
-   "깊이 18.7%",
+   "깊이 14.1%",
    "저점 상승 1회",
-   "진폭 0.75배 · 10일 종가폭 1 ADR",
-   "10일선 +0.1 ADR · 20일선 +1.1 ADR",
-   "20일선 기울기 +2.24%"
+   "진폭 0.67배 · 10일 종가폭 1.1 ADR",
+   "10일선 +0.2 ADR · 20일선 +1.1 ADR",
+   "20일선 기울기 +1.8%"
   ],
   "fails": [],
   "metrics": {
    "baseBars": 13,
    "baseWeeks": 2.6,
-   "depthPct": 18.7,
+   "depthPct": 14.1,
    "priorMovePct": 312.6,
    "higherLows": 1,
-   "contraction": 0.75,
-   "closeRange10Adr": 1,
-   "surf10": 0.1,
-   "surf20": 1.06,
-   "slope20": 2.24,
-   "baseLow": 100,
+   "contraction": 0.67,
+   "closeRange10Adr": 1.1,
+   "surf10": 0.15,
+   "surf20": 1.11,
+   "slope20": 1.8,
+   "baseLow": 105.63,
    "lastSwingLow": 111.8
   },
   "catalyst": null,
@@ -55,34 +55,34 @@
   "blocked": null,
   "shadowBook": null,
   "watch": true,
-  "score": 66.5
+  "score": 66.8
  },
  "site": {
   "rs": {
    "m1": {
-    "v": 0.16524283868445871,
-    "pct": 94.63480613165014
+    "v": 0.14133192697319896,
+    "pct": 92.01983769161407
    },
    "m3": {
-    "v": 2.7174385073390805,
+    "v": 2.7626053208865886,
     "pct": 99.95491433724075
    },
    "m6": {
-    "v": 2.303897108143624,
+    "v": 2.4166575189448065,
     "pct": 99.86474301172227
    }
   },
-  "ret1m": 9.61,
-  "ret3m": 261.19,
-  "ret6m": 220.24,
-  "marketCap": "7.64B",
-  "volx": 2.1,
-  "volSurgeWk": 2.51,
-  "high52": 96.46,
+  "ret1m": 7.06,
+  "ret3m": 263.93,
+  "ret6m": 230.67,
+  "marketCap": "7.76B",
+  "volx": 1.04,
+  "volSurgeWk": 0.96,
+  "high52": 96.78,
   "newHigh52": false,
-  "adr": 5.97,
-  "div50": 16.88,
-  "div200": 119.01,
+  "adr": 5.7,
+  "div50": 16.7,
+  "div200": 117.87,
   "targetStatus": false,
   "saleCy": 0,
   "saleNy": 0,
@@ -108,27 +108,33 @@
   },
   "top2Streak": {
    "m1": 0,
-   "m3": 45,
-   "m6": 33
+   "m3": 46,
+   "m6": 34
   }
  },
  "eye": {
   "score": 6,
   "reasons": [
-   "최근 2주 가격 흔들림이 그 전 2주의 0.75배로 줄었다",
-   "넘어야 할 선 $123 바로 아래(-3.54%)",
-   "최근 2주 종가가 1.99% 안에서만 움직였다",
-   "1년 최고가의 96.46% 자리"
+   "최근 2주 가격 흔들림이 그 전 2주의 0.67배로 줄었다",
+   "넘어야 할 선 $123 바로 아래(-3.22%)",
+   "최근 2주 종가가 2.01% 안에서만 움직였다",
+   "1년 최고가의 96.78% 자리"
   ],
   "resistance": 123
  },
  "detail": {
-  "fetchedAt": "2026-12-08",
+  "fetchedAt": "2026-12-15",
   "nameKo": "코디악 사이언시스",
   "nameEn": "KODIAK SCIENCES INC",
   "financialsError": "매출 태그 없음",
   "news": {
    "items": [
+    {
+     "title": "Kodiak Sciences Inc. Reports Resignation of Director Richard S. Levy, M.D.",
+     "url": "https://www.nasdaq.com/articles/kodiak-sciences-inc-reports-resignation-director-richard-s-levy-md",
+     "date": "2026-12-11",
+     "publisher": "Fintel"
+    },
     {
      "title": "Kodiak Sciences Inc. Reports Third Quarter 2026 Financial Results and Business Highlights",
      "url": "https://www.nasdaq.com/articles/kodiak-sciences-inc-reports-third-quarter-2026-financial-results-and-business-highlights",
@@ -174,6 +180,15 @@
    ]
   },
   "filings": [
+   {
+    "form": "8-K",
+    "filingDate": "2026-12-11",
+    "itemsKo": [
+     "임원 변동"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1468748/000119312526494471/d162426d8k.htm"
+   },
    {
     "form": "8-K",
     "filingDate": "2026-11-12",
@@ -222,16 +237,6 @@
     ],
     "isEarnings": true,
     "url": "https://www.sec.gov/Archives/edgar/data/1468748/000119312526211811/kod-20260507.htm"
-   },
-   {
-    "form": "8-K",
-    "filingDate": "2026-03-31",
-    "itemsKo": [
-     "실적 발표",
-     "재무제표·첨부"
-    ],
-    "isEarnings": true,
-    "url": "https://www.sec.gov/Archives/edgar/data/1468748/000119312526134854/kod-20260331.htm"
    }
   ],
   "krReports": {
@@ -243,7 +248,7 @@
      "analyst": "허혜민",
      "title": "[코디악 사이언시스 (NAS:KOD)] 6개월 지속성으로 높아진 안과 치료의 기준",
      "summary": "- Zenkuda가 습성 황반변성 3상에서 환자 54%에 6개월에 1회 투여하며 아일리아 대비 비열등 입증하며 주가 약 170% 상승- wAMD, 당뇨병망막병증(DR), 망막정맥폐쇄(RVO) 3개 적응증 4Q26 신약 신청(BLA)- 다만 2Q26말 현금은 $125.9M으로 상업화 전 증자 가능성 높음",
-     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmcqgclimxgqmkgcgxegcl.pdf",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmcqgclimxgqmkgcgxegez.pdf",
      "pages": "5"
     }
    ]
@@ -257,27 +262,27 @@
    "analyst": "허혜민",
    "date": "2026-09-30",
    "title": "[코디악 사이언시스 (NAS:KOD)] 6개월 지속성으로 높아진 안과 치료의 기준",
-   "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmcqgclimxgqmkgcgxegcl.pdf",
+   "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmcqgclimxgqmkgcgxegez.pdf",
    "pages": "5"
   }
  ],
  "cnbc": [],
  "kis": {
   "ticker": "KOD",
-  "fetchedAt": "2026-12-12",
+  "fetchedAt": "2026-12-15",
   "source": "한국투자증권 Open API",
-  "per": 29.06,
-  "pbr": 606.91,
+  "per": 31.16,
+  "pbr": 650.62,
   "eps": 4.08,
   "bps": 0.2,
   "shares": 65395600,
-  "marketCapM": 7759,
-  "high52": 123,
-  "high52Date": "2026-12-04",
+  "marketCapM": 8318,
+  "high52": 127.89,
+  "high52Date": "2026-12-14",
   "low52": 20.88,
   "low52Date": "2026-02-05",
-  "last": 118.65,
-  "prevClose": 116.82,
+  "last": 127.1957,
+  "prevClose": 118.65,
   "nameKo": "코디악 사이언시스",
   "nameEn": "KODIAK SCIENCES INC",
   "listedOn": "2018-10-03",
@@ -287,7 +292,7 @@
  "estimates": {
   "ticker": "KOD",
   "url": "https://finance.yahoo.com/quote/KOD/analysis/",
-  "fetchedAt": "2026-12-12",
+  "fetchedAt": "2026-12-15",
   "source": "Yahoo Finance",
   "periods": [
    {
@@ -365,9 +370,9 @@
     "d30": -0.1,
     "d90": 0.3,
     "ago90": -0.99,
-    "up7": 1,
+    "up7": 0,
     "up30": 1,
-    "down7": 2,
+    "down7": 1,
     "down30": 2
    },
    {
@@ -393,9 +398,9 @@
     "d30": -1.1,
     "d90": -1,
     "ago90": -3.99,
-    "up7": 1,
+    "up7": 0,
     "up30": 1,
-    "down7": 3,
+    "down7": 1,
     "down30": 3
    },
    {
@@ -407,9 +412,9 @@
     "d30": -1.9,
     "d90": 6.5,
     "ago90": -3.75,
-    "up7": 2,
+    "up7": 0,
     "up30": 2,
-    "down7": 2,
+    "down7": 1,
     "down30": 2
    }
   ],
@@ -541,29 +546,19 @@
   }
  },
  "chart": {
-  "lastBar": "2026-12-11",
+  "lastBar": "2026-12-14",
   "numbers": {
-   "price": 118.65,
-   "ma20": 111.14,
-   "ma50": 101.51,
-   "ma150": 60.37,
-   "distMA50": 16.88,
+   "price": 119.04,
+   "ma20": 111.54,
+   "ma50": 102,
+   "ma150": 60.9,
+   "distMA50": 16.7,
    "periodHigh": 123,
-   "pullbackFromHigh": -3.54,
-   "volRatio20": 1.97,
-   "dryUpRatio": 1.01
+   "pullbackFromHigh": -3.22,
+   "volRatio20": 0.98,
+   "dryUpRatio": 1.04
   },
   "last10": [
-   {
-    "d": "2026-11-30",
-    "o": 112.32,
-    "h": 118.47,
-    "l": 108.83,
-    "c": 118.26,
-    "v": 882800,
-    "clsPos": 98,
-    "gapPct": 0.73
-   },
    {
     "d": "2026-12-01",
     "o": 118.2,
@@ -646,13 +641,23 @@
    },
    {
     "d": "2026-12-11",
-    "o": 117.31,
+    "o": 117.16,
     "h": 120.06,
     "l": 115.21,
     "c": 118.65,
-    "v": 1527316,
+    "v": 1527400,
     "clsPos": 71,
-    "gapPct": 0.42
+    "gapPct": 0.29
+   },
+   {
+    "d": "2026-12-14",
+    "o": 118.81,
+    "h": 121.39,
+    "l": 116.97,
+    "c": 119.04,
+    "v": 747231,
+    "clsPos": 47,
+    "gapPct": 0.13
    }
   ],
   "png3m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/KOD-3m.png",
@@ -660,7 +665,7 @@
  },
  "market": {
   "verdict": "yellow",
-  "ko": "🟡 10일선이 20일선을 막 넘음(1일째) — 보통 1주쯤 뒤가 더 좋았다. 지금은 지켜볼 때",
+  "ko": "🟡 10일선이 20일선을 막 넘음(2일째) — 보통 1주쯤 뒤가 더 좋았다. 지금은 지켜볼 때",
   "finraKo": "🟢 빚내서 산 주식(마진부채)이 1년 전보다 +12.1% — 정상 범위",
   "finraLevel": "normal"
  },

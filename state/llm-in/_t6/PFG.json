@@ -1,0 +1,768 @@
+{
+ "ticker": "PFG",
+ "date": "2026-12-15",
+ "session": "2026-12-14",
+ "source": "list",
+ "plan": {
+  "ticker": "PFG",
+  "name": "프린서플 파이낸셜 그룹",
+  "sector": "Financial Services",
+  "industry": "Asset Management",
+  "price": 94.12000274658203,
+  "grade": "C",
+  "state": "pre",
+  "pivot": 119.12,
+  "stop": 115.98,
+  "distToPivotPct": -20.99,
+  "distToPivotAdr": -6.28,
+  "riskPerSharePct": 2.64,
+  "adrPct": 3.34,
+  "extensionAdr": -3.24,
+  "breakDate": null,
+  "metrics": {
+   "baseBars": 33,
+   "baseWeeks": 6.6,
+   "depthPct": 25.2,
+   "priorMovePct": 12.3,
+   "higherLows": 0,
+   "contraction": 1.54,
+   "closeRange10Adr": 6.4,
+   "surf10": -3.24,
+   "surf20": -4.02,
+   "slope20": -3.39,
+   "baseLow": 89.06,
+   "lastSwingLow": 104.25
+  },
+  "reasons": [
+   "✗ 선행 상승 +12%",
+   "베이스 6.6주",
+   "✗ 깊이 25.2%",
+   "✗ 저점 상승 0회",
+   "✗ 진폭 1.54배 · 10일 종가폭 6.4 ADR",
+   "✗ 10일선 -3.2 ADR · 20일선 -4 ADR",
+   "✗ 20일선 기울기 -3.39%"
+  ],
+  "earnings": null
+ },
+ "site": {
+  "rs": {
+   "m1": {
+    "v": -0.09392117296402373,
+    "pct": 9.062218214607755
+   },
+   "m3": {
+    "v": -0.07055018743375206,
+    "pct": 18.169522091974752
+   },
+   "m6": {
+    "v": 0.005725447403120559,
+    "pct": 36.023444544634806
+   }
+  },
+  "ret1m": -16.47,
+  "ret3m": -19.39,
+  "ret6m": -10.43,
+  "marketCap": "19.04B",
+  "volx": 3.2,
+  "volSurgeWk": 2.34,
+  "high52": 78.27,
+  "newHigh52": false,
+  "adr": 3.34,
+  "div50": -13.29,
+  "div200": -9.84,
+  "targetStatus": false,
+  "saleCy": 1.25,
+  "saleNy": 9.28,
+  "epsCy": 11.25,
+  "epsNy": 9.04,
+  "cyTrend": 0.08,
+  "nyTrend": -0.21,
+  "est": {
+   "cyCur": 9.20027,
+   "cy30": 9.19333,
+   "nyCur": 10.03184,
+   "ny30": 10.05282
+  },
+  "fs": {
+   "sale": [
+    6.39,
+    -4.51,
+    -3.69
+   ],
+   "ni": [
+    -0.69,
+    782.74,
+    -42.9
+   ],
+   "opm": [
+    12.71,
+    13.65,
+    13.89
+   ],
+   "updated": "2026-09-08 09:34:19"
+  },
+  "qualifiedBy": [],
+  "top2Since": {
+   "m1": null,
+   "m3": null,
+   "m6": null
+  },
+  "top2Streak": {
+   "m1": 0,
+   "m3": 0,
+   "m6": 0
+  }
+ },
+ "eye": null,
+ "detail": {
+  "fetchedAt": "2026-12-15",
+  "nameKo": "프린서플 파이낸셜 그룹",
+  "nameEn": "PRINCIPAL FINANCIAL GROUP",
+  "financials": {
+   "profitLabel": null,
+   "marginLabel": null,
+   "unit": "USD",
+   "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001126328&type=10-Q",
+   "quarters": [
+    {
+     "periodEnd": "2026-09-30",
+     "derived": false,
+     "revenue": 4616400000,
+     "profit": null,
+     "netIncome": 631900000,
+     "margin": null,
+     "yoy": {
+      "revenue": 25.4,
+      "profit": null,
+      "netIncome": 195.6,
+      "priorEnd": "2025-09-30"
+     }
+    },
+    {
+     "periodEnd": "2026-06-30",
+     "derived": false,
+     "revenue": 3905800000,
+     "profit": null,
+     "netIncome": 403400000,
+     "margin": null,
+     "yoy": {
+      "revenue": 6.4,
+      "profit": null,
+      "netIncome": -0.7,
+      "priorEnd": "2025-06-30"
+     }
+    },
+    {
+     "periodEnd": "2026-03-31",
+     "derived": false,
+     "revenue": 3529100000,
+     "profit": null,
+     "netIncome": 424600000,
+     "margin": null,
+     "yoy": {
+      "revenue": -4.5,
+      "profit": null,
+      "netIncome": 782.7,
+      "priorEnd": "2025-03-31"
+     }
+    },
+    {
+     "periodEnd": "2025-12-31",
+     "derived": true,
+     "revenue": 4576700000,
+     "profit": null,
+     "netIncome": 587400000,
+     "margin": null,
+     "yoy": {
+      "revenue": -3.7,
+      "profit": null,
+      "netIncome": -37,
+      "priorEnd": "2024-12-31"
+     }
+    }
+   ]
+  },
+  "news": {
+   "items": [
+    {
+     "title": "Principal Financial Group, Inc. Enters Credit Facility Amendment and Establishes Commercial Paper Program",
+     "url": "https://www.nasdaq.com/articles/principal-financial-group-inc-enters-credit-facility-amendment-and-establishes-commercial",
+     "date": "2026-12-12",
+     "publisher": "Fintel"
+    },
+    {
+     "title": "Principal Financial Group, Inc. Discloses Cybersecurity Incident and Response",
+     "url": "https://www.nasdaq.com/articles/principal-financial-group-inc-discloses-cybersecurity-incident-and-response",
+     "date": "2026-12-12",
+     "publisher": "Fintel"
+    },
+    {
+     "title": "Cash Dividend On The Way From Principal Financial Group (PFG)",
+     "url": "https://www.nasdaq.com/articles/cash-dividend-way-principal-financial-group-pfg",
+     "date": "2026-12-01",
+     "publisher": "BNK Invest"
+    },
+    {
+     "title": "Why Is Principal Financial (PFG) Down 2.9% Since Last Earnings Report?",
+     "url": "https://www.nasdaq.com/articles/why-principal-financial-pfg-down-29-last-earnings-report",
+     "date": "2026-11-25",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "PFG's Retirement Business Navigates Changing Market Conditions",
+     "url": "https://www.nasdaq.com/articles/pfgs-retirement-business-navigates-changing-market-conditions",
+     "date": "2026-11-13",
+     "publisher": "Zacks"
+    }
+   ]
+  },
+  "filings": [
+   {
+    "form": "8-K",
+    "filingDate": "2026-12-11",
+    "itemsKo": [
+     "기타 중요사건"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1126328/000110465926136606/tm2631756d1_8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-12-11",
+    "itemsKo": [
+     "기타 중요사건",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1126328/000110465926136587/tm2631756d2_8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-10-26",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1126328/000110465926118774/tm2628273d1_8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-10-19",
+    "itemsKo": [
+     "Reg FD 공시"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1126328/000110465926116869/tm2627739d1_8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-09-10",
+    "itemsKo": [
+     "중요 계약 체결",
+     "2.03",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1126328/000110465926106416/tm2625118d1_8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-07-27",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1126328/000110465926087091/tm2621379d1_8k.htm"
+   }
+  ],
+  "krReports": {
+   "total": 0,
+   "reports": []
+  }
+ },
+ "detailNote": null,
+ "reportPdfs": [],
+ "cnbc": [
+  {
+   "title": "Should you skip your 401(k)? What financial planners say",
+   "url": "https://www.cnbc.com/make-it/2026/12/14/should-you-contribute-to-your-employers-401k.html",
+   "date": "2026-12-14",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Principal: Customers can view accounts after outage; full functionality not yet restored",
+   "url": "https://www.cnbc.com/2026/12/14/principal-financial-401k-outage.html",
+   "date": "2026-12-14",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Principal outage: Darden, Stanley Black & Decker flag 401(k) disruption",
+   "url": "https://www.cnbc.com/2026/12/14/principal-outage-401k.html",
+   "date": "2026-12-14",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Principal customer: I haven’t been able to see my 401(k) for days. How a classic SNL skit is helping me make sense of it all",
+   "url": "https://www.cnbc.com/make-it/2026/12/12/principal-outage-401k-access-industry-regulations-concerns.html",
+   "date": "2026-12-12",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "The sell-off in these stocks may have gone too far after market’s pullback",
+   "url": "https://www.cnbc.com/2026/12/12/the-sell-off-in-these-stocks-may-have-gone-too-far.html",
+   "date": "2026-12-12",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Principal outage: American Express, McCormick warn of ongoing disruptions",
+   "url": "https://www.cnbc.com/2026/12/11/principal-401k-outage-company-notices.html",
+   "date": "2026-12-11",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Principal outage: What to know as millions of customers can’t access 401(k)s",
+   "url": "https://www.cnbc.com/2026/12/09/principal-outage-account-access.html",
+   "date": "2026-12-09",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Principal Financial CEO: Customers can now log in and view their accounts",
+   "url": "https://www.cnbc.com/video/2026/12/14/principal-financial-cio-customers-can-now-log-in-and-view-their-accounts.html",
+   "date": "2026-12-14",
+   "publisher": "CNBC",
+   "kind": "video"
+  }
+ ],
+ "kis": {
+  "ticker": "PFG",
+  "fetchedAt": "2026-12-15",
+  "source": "한국투자증권 Open API",
+  "per": 10.5,
+  "pbr": 1.7,
+  "eps": 9.01,
+  "bps": 55.54,
+  "shares": 212376000,
+  "marketCapM": 20100,
+  "high52": 120.2428,
+  "high52Date": "2026-09-03",
+  "low52": 82.9949,
+  "low52Date": "2026-03-20",
+  "last": 94.6439,
+  "prevClose": 89.64,
+  "nameKo": "프린서플 파이낸셜 그룹",
+  "nameEn": "PRINCIPAL FINANCIAL GROUP",
+  "listedOn": "2017-12-18",
+  "exchange": "나스닥",
+  "listedShares": 212376000
+ },
+ "estimates": {
+  "ticker": "PFG",
+  "url": "https://finance.yahoo.com/quote/PFG/analysis/",
+  "fetchedAt": "2026-12-15",
+  "source": "Yahoo Finance",
+  "periods": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "eps": 2.4,
+    "epsLow": 2.31,
+    "epsHigh": 2.46,
+    "epsYearAgo": 2.19,
+    "epsAnalysts": 11,
+    "epsGrowth": 9.5,
+    "epsCur": "USD",
+    "rev": 4534757250,
+    "revAnalysts": 4,
+    "revYearAgo": 4458200000,
+    "revGrowth": 1.7,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "eps": 2.23,
+    "epsLow": 2.14,
+    "epsHigh": 2.37,
+    "epsYearAgo": 2.07,
+    "epsAnalysts": 9,
+    "epsGrowth": 7.6,
+    "epsCur": "USD",
+    "rev": 4118159000,
+    "revAnalysts": 2,
+    "revYearAgo": 3515800000,
+    "revGrowth": 17.1,
+    "revCur": "USD"
+   },
+   {
+    "period": "0y",
+    "endDate": "2026-12-31",
+    "eps": 9.2,
+    "epsLow": 9.1,
+    "epsHigh": 9.3,
+    "epsYearAgo": 8.27,
+    "epsAnalysts": 12,
+    "epsGrowth": 11.2,
+    "epsCur": "USD",
+    "rev": 16256670420,
+    "revAnalysts": 7,
+    "revYearAgo": 16059100000,
+    "revGrowth": 1.2,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1y",
+    "endDate": "2027-12-31",
+    "eps": 10.01,
+    "epsLow": 9.63,
+    "epsHigh": 10.25,
+    "epsYearAgo": 9.2,
+    "epsAnalysts": 13,
+    "epsGrowth": 8.9,
+    "epsCur": "USD",
+    "rev": 17737522180,
+    "revAnalysts": 7,
+    "revYearAgo": 16256670420,
+    "revGrowth": 9.1,
+    "revCur": "USD"
+   }
+  ],
+  "changes": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "cur": "USD",
+    "now": 2.4,
+    "d7": -0.1,
+    "d30": -0.2,
+    "d90": -4.2,
+    "ago90": 2.5,
+    "up7": 1,
+    "up30": 0,
+    "down7": 1,
+    "down30": 10
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "cur": "USD",
+    "now": 2.23,
+    "d7": -0.2,
+    "d30": -0.4,
+    "d90": -4.2,
+    "ago90": 2.32,
+    "up7": 0,
+    "up30": 0,
+    "down7": 5,
+    "down30": 6
+   },
+   {
+    "period": "0y",
+    "endDate": "2026-12-31",
+    "cur": "USD",
+    "now": 9.2,
+    "d7": 0,
+    "d30": 0,
+    "d90": -3.7,
+    "ago90": 9.56,
+    "up7": 0,
+    "up30": 0,
+    "down7": 3,
+    "down30": 11
+   },
+   {
+    "period": "+1y",
+    "endDate": "2027-12-31",
+    "cur": "USD",
+    "now": 10.01,
+    "d7": -0.2,
+    "d30": -0.3,
+    "d90": -3.8,
+    "ago90": 10.41,
+    "up7": 1,
+    "up30": 0,
+    "down7": 3,
+    "down30": 12
+   }
+  ],
+  "surprises": [
+   {
+    "quarter": "2026-09-30",
+    "actual": 2.22,
+    "estimate": 2.43,
+    "surprisePct": -8.6,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-06-30",
+    "actual": 2.5,
+    "estimate": 2.33,
+    "surprisePct": 7.1,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-03-31",
+    "actual": 2.07,
+    "estimate": 2.01,
+    "surprisePct": 2.9,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2025-12-31",
+    "actual": 2.19,
+    "estimate": 2.22,
+    "surprisePct": -1.6,
+    "cur": "USD"
+   }
+  ],
+  "beats": 2,
+  "ratings": {
+   "upgrades": 0,
+   "downgrades": 0,
+   "initiations": 2,
+   "ptRaised": 1,
+   "ptLowered": 9,
+   "total": 12,
+   "recent": [
+    {
+     "date": "2026-11-23",
+     "firm": "Goldman Sachs",
+     "action": "init",
+     "from": null,
+     "to": "Neutral",
+     "ptAction": "Announces",
+     "pt": 112,
+     "ptPrior": null
+    },
+    {
+     "date": "2026-11-16",
+     "firm": "UBS",
+     "action": "init",
+     "from": null,
+     "to": "Sell",
+     "ptAction": "Announces",
+     "pt": 50,
+     "ptPrior": null
+    },
+    {
+     "date": "2026-10-28",
+     "firm": "Piper Sandler",
+     "action": "main",
+     "from": "Overweight",
+     "to": "Overweight",
+     "ptAction": "Lowers",
+     "pt": 125,
+     "ptPrior": 128
+    },
+    {
+     "date": "2026-10-28",
+     "firm": "Evercore ISI Group",
+     "action": "main",
+     "from": "In-Line",
+     "to": "In-Line",
+     "ptAction": "Lowers",
+     "pt": 111,
+     "ptPrior": 112
+    },
+    {
+     "date": "2026-10-28",
+     "firm": "Wells Fargo",
+     "action": "main",
+     "from": "Equal-Weight",
+     "to": "Equal-Weight",
+     "ptAction": "Lowers",
+     "pt": 109,
+     "ptPrior": 112
+    },
+    {
+     "date": "2026-10-27",
+     "firm": "UBS",
+     "action": "main",
+     "from": "Neutral",
+     "to": "Neutral",
+     "ptAction": "Lowers",
+     "pt": 112,
+     "ptPrior": 120
+    },
+    {
+     "date": "2026-10-20",
+     "firm": "Wells Fargo",
+     "action": "main",
+     "from": "Equal-Weight",
+     "to": "Equal-Weight",
+     "ptAction": "Lowers",
+     "pt": 112,
+     "ptPrior": 113
+    },
+    {
+     "date": "2026-10-15",
+     "firm": "JP Morgan",
+     "action": "main",
+     "from": "Neutral",
+     "to": "Neutral",
+     "ptAction": "Lowers",
+     "pt": 106,
+     "ptPrior": 107
+    },
+    {
+     "date": "2026-10-12",
+     "firm": "Wells Fargo",
+     "action": "main",
+     "from": "Equal-Weight",
+     "to": "Equal-Weight",
+     "ptAction": "Lowers",
+     "pt": 113,
+     "ptPrior": 115
+    },
+    {
+     "date": "2026-10-09",
+     "firm": "Keefe, Bruyette & Woods",
+     "action": "main",
+     "from": "Market Perform",
+     "to": "Market Perform",
+     "ptAction": "Lowers",
+     "pt": 115,
+     "ptPrior": 117
+    }
+   ]
+  },
+  "nextEarnings": {
+   "date": "2027-02-08",
+   "upcoming": true,
+   "estimated": true
+  }
+ },
+ "chart": {
+  "lastBar": "2026-12-14",
+  "numbers": {
+   "price": 94.12,
+   "ma20": 106.75,
+   "ma50": 109.24,
+   "ma150": 110.17,
+   "distMA50": -13.84,
+   "periodHigh": 121.18,
+   "pullbackFromHigh": -22.33,
+   "volRatio20": 3.47,
+   "dryUpRatio": 1.94
+  },
+  "last10": [
+   {
+    "d": "2026-12-01",
+    "o": 111.61,
+    "h": 111.79,
+    "l": 109.74,
+    "c": 109.9,
+    "v": 877200,
+    "clsPos": 8,
+    "gapPct": 1.47
+   },
+   {
+    "d": "2026-12-02",
+    "o": 109.58,
+    "h": 110.91,
+    "l": 108.7,
+    "c": 109.03,
+    "v": 1219200,
+    "clsPos": 15,
+    "gapPct": -0.29
+   },
+   {
+    "d": "2026-12-03",
+    "o": 107.19,
+    "h": 109.63,
+    "l": 106.42,
+    "c": 109.45,
+    "v": 1289400,
+    "clsPos": 94,
+    "gapPct": -1.69
+   },
+   {
+    "d": "2026-12-04",
+    "o": 110.94,
+    "h": 111.22,
+    "l": 109.5,
+    "c": 109.73,
+    "v": 881300,
+    "clsPos": 13,
+    "gapPct": 1.36
+   },
+   {
+    "d": "2026-12-07",
+    "o": 110.48,
+    "h": 110.9,
+    "l": 106.97,
+    "c": 107.19,
+    "v": 1906100,
+    "clsPos": 6,
+    "gapPct": 0.68
+   },
+   {
+    "d": "2026-12-08",
+    "o": 107.5,
+    "h": 108.74,
+    "l": 106.38,
+    "c": 108.41,
+    "v": 1195000,
+    "clsPos": 86,
+    "gapPct": 0.29
+   },
+   {
+    "d": "2026-12-09",
+    "o": 108.83,
+    "h": 109.24,
+    "l": 105.73,
+    "c": 107.47,
+    "v": 1415200,
+    "clsPos": 50,
+    "gapPct": 0.39
+   },
+   {
+    "d": "2026-12-10",
+    "o": 106.1,
+    "h": 106.32,
+    "l": 97.96,
+    "c": 98.11,
+    "v": 2121400,
+    "clsPos": 2,
+    "gapPct": -1.27
+   },
+   {
+    "d": "2026-12-11",
+    "o": 95.03,
+    "h": 95.52,
+    "l": 89.06,
+    "c": 89.64,
+    "v": 5497800,
+    "clsPos": 9,
+    "gapPct": -3.14
+   },
+   {
+    "d": "2026-12-14",
+    "o": 90.5,
+    "h": 97.06,
+    "l": 89.6,
+    "c": 94.12,
+    "v": 5689271,
+    "clsPos": 61,
+    "gapPct": 0.96
+   }
+  ],
+  "png3m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/PFG-3m.png",
+  "png6m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/PFG-6m.png"
+ },
+ "market": {
+  "verdict": "yellow",
+  "ko": "🟡 10일선이 20일선을 막 넘음(2일째) — 보통 1주쯤 뒤가 더 좋았다. 지금은 지켜볼 때",
+  "finraKo": "🟢 빚내서 산 주식(마진부채)이 1년 전보다 +12.1% — 정상 범위",
+  "finraLevel": "normal"
+ },
+ "nDeep": null
+}

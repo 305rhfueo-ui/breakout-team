@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-15",
+  "items": [
+    {
+      "ticker": "ORKA",
+      "price": 109.37000274658203,
+      "category": 2,
+      "confidence": "high"
+    },
+    {
+      "ticker": "RYTM",
+      "price": 127.75,
+      "category": 3,
+      "confidence": "medium"
+    },
+    {
+      "ticker": "LSCC",
+      "price": 153.72000122070312,
+      "category": 5,
+      "confidence": "low"
+    },
+    {
+      "ticker": "MLAB",
+      "price": 150.52000427246094,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "EAT",
+      "price": 216.72000122070312,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "MSGE",
+      "price": 84,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "FORTY",
+      "price": 126.22000122070312,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "OGS",
+      "price": 84.30000305175781,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "RACE",
+      "price": 392.1300048828125,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "LLYVA",
+      "price": 111.77999877929688,
+      "category": 6,
+      "confidence": "low"
+    }
+  ]
+}

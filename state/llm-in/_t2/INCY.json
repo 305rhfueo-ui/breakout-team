@@ -1,0 +1,257 @@
+{
+ "ticker": "INCY",
+ "sector": "Healthcare",
+ "industry": "Biotechnology",
+ "nameKo": "인사이트",
+ "site": {
+  "targetStatus": false,
+  "saleCy": 17.78,
+  "saleNy": 4.28,
+  "epsCy": -50.51,
+  "epsNy": 157.37,
+  "est": {
+   "cyCur": 3.36561,
+   "cy30": 3.46021,
+   "nyCur": 8.66193,
+   "ny30": 8.63881
+  },
+  "newHigh52": false,
+  "bbCenterBrk5d": true,
+  "fs": {
+   "sale": [
+    37.72,
+    20.87,
+    27.84
+   ],
+   "ni": [
+    44.59,
+    91.73,
+    48.74
+   ],
+   "opm": [
+    41.69,
+    23.66,
+    22.29
+   ],
+   "updated": "2026-09-07 07:10:23"
+  },
+  "qualifiedBy": [],
+  "top2Since": {
+   "m1": null,
+   "m3": null,
+   "m6": null
+  },
+  "top2Streak": {
+   "m1": 0,
+   "m3": 0,
+   "m6": 0
+  }
+ },
+ "detail": {
+  "fetchedAt": "2026-12-15",
+  "nameKo": "인사이트",
+  "nameEn": "INCYTE CORPORATION",
+  "financials": {
+   "profitLabel": "영업이익",
+   "marginLabel": "영업이익률",
+   "unit": "USD",
+   "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000879169&type=10-Q",
+   "quarters": [
+    {
+     "periodEnd": "2026-09-30",
+     "derived": false,
+     "revenue": 1557204000,
+     "profit": -708361000,
+     "netIncome": -784803000,
+     "margin": -45.5,
+     "yoy": {
+      "revenue": 14,
+      "profit": -259.7,
+      "netIncome": -285,
+      "priorEnd": "2025-09-30"
+     }
+    },
+    {
+     "periodEnd": "2026-06-30",
+     "derived": false,
+     "revenue": 1674039000,
+     "profit": 697898000,
+     "netIncome": 585605000,
+     "margin": 41.7,
+     "yoy": {
+      "revenue": 37.7,
+      "profit": 31.6,
+      "netIncome": 44.6,
+      "priorEnd": "2025-06-30"
+     }
+    },
+    {
+     "periodEnd": "2026-03-31",
+     "derived": false,
+     "revenue": 1272676000,
+     "profit": 301117000,
+     "netIncome": 303330000,
+     "margin": 23.7,
+     "yoy": {
+      "revenue": 20.9,
+      "profit": 46.8,
+      "netIncome": 91.7,
+      "priorEnd": "2025-03-31"
+     }
+    },
+    {
+     "periodEnd": "2025-12-31",
+     "derived": true,
+     "revenue": 1506835000,
+     "profit": 335859000,
+     "netIncome": 299329000,
+     "margin": 22.3,
+     "yoy": {
+      "revenue": 27.8,
+      "profit": 11.4,
+      "netIncome": 48.8,
+      "priorEnd": "2024-12-31"
+     }
+    }
+   ]
+  },
+  "news": {
+   "items": [
+    {
+     "title": "Incyte's Blood Cancer Drug Shows Early Promise as Phase 3 Trial Nears",
+     "url": "https://www.nasdaq.com/articles/incytes-blood-cancer-drug-shows-early-promise-phase-3-trial-nears",
+     "date": "2026-12-13",
+     "publisher": "MarketBeat"
+    },
+    {
+     "title": "Incyte: 3 Key Takeaways for Long-Term Investors",
+     "url": "https://www.nasdaq.com/articles/incyte-3-key-takeaways-long-term-investors",
+     "date": "2026-12-04",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "Incyte Bets on Drug Pipeline and Deals for Growth After Jakafi Exclusivity Ends",
+     "url": "https://www.nasdaq.com/articles/incyte-bets-drug-pipeline-and-deals-growth-after-jakafi-exclusivity-ends",
+     "date": "2026-11-21",
+     "publisher": "MarketBeat"
+    },
+    {
+     "title": "Incyte Maps Post-JAKAFI Growth as Key Drug Data and 2027 Launch Loom",
+     "url": "https://www.nasdaq.com/articles/incyte-maps-post-jakafi-growth-key-drug-data-and-2027-launch-loom",
+     "date": "2026-11-21",
+     "publisher": "MarketBeat"
+    },
+    {
+     "title": "Incyte Now #384 Largest Company, Surpassing SBA Communications",
+     "url": "https://www.nasdaq.com/articles/incyte-now-384-largest-company-surpassing-sba-communications",
+     "date": "2026-11-19",
+     "publisher": "BNK Invest"
+    },
+    {
+     "title": "INCY Wins European Commission Nod For Skin Disease Drug",
+     "url": "https://www.nasdaq.com/articles/incy-wins-european-commission-nod-skin-disease-drug",
+     "date": "2026-11-17",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Incyte Wins European Approval For Povofortay In Hidradentis Suppurativa",
+     "url": "https://www.nasdaq.com/articles/incyte-wins-european-approval-povofortay-hidradentis-suppurativa",
+     "date": "2026-11-17",
+     "publisher": "RTTNews"
+    },
+    {
+     "title": "Incyte Maps Post-Jakafi Growth, Targeting Up to $4 Billion in Other Sales by 2030",
+     "url": "https://www.nasdaq.com/articles/incyte-maps-post-jakafi-growth-targeting-4-billion-other-sales-2030",
+     "date": "2026-11-11",
+     "publisher": "MarketBeat"
+    }
+   ]
+  },
+  "filings": [
+   {
+    "form": "8-K",
+    "filingDate": "2026-11-13",
+    "itemsKo": [
+     "기타 중요사건"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/879169/000087916926000068/incy-20261113.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-10-29",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/879169/000087916926000063/incy-20261029.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-08-31",
+    "itemsKo": [
+     "기타 중요사건"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/879169/000087916926000058/incy-20260831.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-07-28",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/879169/000087916926000053/incy-20260728.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-07-06",
+    "itemsKo": [
+     "기타 중요사건",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/879169/000087916926000048/incy-20260706.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-06-22",
+    "itemsKo": [
+     "기타 중요사건"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/879169/000087916926000046/incy-20260622.htm"
+   }
+  ],
+  "krReports": {
+   "total": 0,
+   "reports": []
+  }
+ },
+ "cnbc": [],
+ "kis": {
+  "ticker": "INCY",
+  "fetchedAt": "2026-12-15",
+  "source": "한국투자증권 Open API",
+  "per": 65.05,
+  "pbr": 4.42,
+  "eps": 1.88,
+  "bps": 27.66,
+  "shares": 203832000,
+  "marketCapM": 24918,
+  "high52": 132.6,
+  "high52Date": "2026-07-28",
+  "low52": 89.25,
+  "low52Date": "2026-03-24",
+  "last": 122.25,
+  "prevClose": 116.58,
+  "nameKo": "인사이트",
+  "nameEn": "INCYTE CORPORATION",
+  "listedOn": null,
+  "exchange": "나스닥",
+  "listedShares": 203832000
+ }
+}

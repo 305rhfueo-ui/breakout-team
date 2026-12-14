@@ -1,0 +1,219 @@
+{
+ "ticker": "RYTM",
+ "news": [
+  {
+   "title": "Rhythm Pharma (RYTM) Q3 2026 Earnings Call Transcript",
+   "url": "https://www.nasdaq.com/articles/rhythm-pharma-rytm-q3-2026-earnings-call-transcript",
+   "date": "2026-11-03",
+   "publisher": "The Motley Fool"
+  },
+  {
+   "title": "Rhythm Pharmaceuticals, Inc. (RYTM) Reports Q3 Loss, Beats Revenue Estimates",
+   "url": "https://www.nasdaq.com/articles/rhythm-pharmaceuticals-inc-rytm-reports-q3-loss-beats-revenue-estimates",
+   "date": "2026-11-03",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Rhythm Pharmaceuticals, Inc. (RYTM) Expected to Beat Earnings Estimates: What to Know Ahead of Q3 Release",
+   "url": "https://www.nasdaq.com/articles/rhythm-pharmaceuticals-inc-rytm-expected-beat-earnings-estimates-what-know-ahead-q3",
+   "date": "2026-10-27",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Rhythm Pharmaceuticals (RYTM) Upgraded to Buy: Here's What You Should Know",
+   "url": "https://www.nasdaq.com/articles/rhythm-pharmaceuticals-rytm-upgraded-buy-heres-what-you-should-know",
+   "date": "2026-10-13",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Rhythm Pharmaceuticals Enters Oversold Territory (RYTM)",
+   "url": "https://www.nasdaq.com/articles/rhythm-pharmaceuticals-enters-oversold-territory-rytm",
+   "date": "2026-09-29",
+   "publisher": "BNK Invest"
+  },
+  {
+   "title": "AstraZeneca (LSE:AZN) Could Be 13% Undervalued Following Reported Rhythm Deal Talks",
+   "url": "https://finance.yahoo.com/healthcare/articles/astrazeneca-lse-azn-could-13-181203548.html",
+   "date": "2026-12-14",
+   "publisher": "Simply Wall St.",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Market Chatter: AstraZeneca Nears Deal to Acquire Rhythm Pharmaceuticals",
+   "url": "https://finance.yahoo.com/healthcare/articles/market-chatter-astrazeneca-nears-deal-173612414.html",
+   "date": "2026-12-14",
+   "publisher": "MT Newswires",
+   "via": "Yahoo"
+  },
+  {
+   "title": "AstraZeneca Stocks Move Lower 1.68% as It Nears a $10 Billion Rhythm Deal",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/astrazeneca-stocks-move-lower-1-173550350.html",
+   "date": "2026-12-14",
+   "publisher": "GuruFocus.com",
+   "via": "Yahoo"
+  },
+  {
+   "title": "What Could AstraZeneca (LSE:AZN) Gain From A $10.5 Billion Obesity Drug Deal?",
+   "url": "https://finance.yahoo.com/healthcare/articles/could-astrazeneca-lse-azn-gain-171048482.html",
+   "date": "2026-12-14",
+   "publisher": "Simply Wall St.",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Why Is Rhythm Pharmaceuticals Stock Surging Today?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/why-rhythm-pharmaceuticals-stock-surging-144956396.html",
+   "date": "2026-12-14",
+   "publisher": "InvestorsHub",
+   "via": "Yahoo"
+  },
+  {
+   "title": "AstraZeneca Is Close to a $10 Billion-Plus Deal for Rhythm Pharmaceuticals",
+   "url": "https://finance.yahoo.com/healthcare/articles/astrazeneca-close-10-billion-plus-130302025.html",
+   "date": "2026-12-14",
+   "publisher": "24/7 Wall St.",
+   "via": "Yahoo"
+  },
+  {
+   "title": "AstraZeneca Nears $10.5 Billion Takeover of Rhythm Pharmaceuticals",
+   "url": "https://finance.yahoo.com/healthcare/articles/astrazeneca-nears-10-5-billion-120426291.html",
+   "date": "2026-12-14",
+   "publisher": "GuruFocus.com",
+   "via": "Yahoo"
+  }
+ ],
+ "filings": [
+  {
+   "form": "8-K",
+   "filingDate": "2026-11-03",
+   "reportDate": "2026-11-03",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1649904/000162828026069106/rytm-20261103.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-08-04",
+   "reportDate": "2026-08-04",
+   "items": [
+    "2.02",
+    "7.01",
+    "8.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "Reg FD 공시",
+    "기타 중요사건",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1649904/000162828026052170/rytm-20260804.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-06-25",
+   "reportDate": "2026-06-24",
+   "items": [
+    "5.07"
+   ],
+   "itemsKo": [
+    "주주총회 표결"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1649904/000162828026045569/rytm-20260624.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-06-15",
+   "reportDate": "2026-06-13",
+   "items": [
+    "7.01",
+    "8.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "Reg FD 공시",
+    "기타 중요사건",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1649904/000162828026043170/rytm-20260613.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-05-05",
+   "reportDate": "2026-05-05",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1649904/000162828026030136/rytm-20260505.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-04-03",
+   "reportDate": "2026-04-01",
+   "items": [
+    "5.02",
+    "7.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "임원 변동",
+    "Reg FD 공시",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1649904/000162828026023606/rytm-20260401.htm",
+   "description": "8-K"
+  }
+ ],
+ "financials": null,
+ "krReports": null,
+ "site": {
+  "targetStatus": true,
+  "saleCy": 74.2,
+  "saleNy": 74.91,
+  "epsCy": 58.71,
+  "epsNy": -73.7,
+  "cyTrend": 62.15,
+  "nyTrend": 106.47,
+  "newHigh52": false,
+  "bbCenterBrk5d": false,
+  "fs": {
+   "sale": [
+    46.91,
+    83.81,
+    36.87
+   ],
+   "ni": [
+    "적자확대",
+    "적자확대",
+    "적자확대"
+   ],
+   "opm": [
+    -68.14,
+    -87.11,
+    -82.2
+   ],
+   "updated": "2026-09-08 08:32:42"
+  }
+ }
+}

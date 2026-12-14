@@ -1,7 +1,7 @@
 {
  "ticker": "UI",
- "date": "2026-12-12",
- "session": "2026-12-11",
+ "date": "2026-12-15",
+ "session": "2026-12-14",
  "source": "watch",
  "plan": {
   "ticker": "UI",
@@ -10,45 +10,45 @@
   "industry": "Communication Equipment",
   "grade": "B",
   "state": "pre",
-  "asOf": "2026-12-11",
-  "price": 729.36,
+  "asOf": "2026-12-14",
+  "price": 728.8,
   "pivot": 762.12,
   "pivotDate": "2026-12-04",
-  "stop": 727.39,
-  "riskPerSharePct": 4.56,
+  "stop": 727.45,
+  "riskPerSharePct": 4.55,
   "weightPct": 5.5,
   "weightCapped": false,
-  "distToPivotPct": -4.3,
-  "distToPivotAdr": -0.9,
-  "extensionAdr": -0.02,
+  "distToPivotPct": -4.37,
+  "distToPivotAdr": -0.92,
+  "extensionAdr": -0.2,
   "chase": false,
   "adrPct": 4.76,
-  "ma10": 730.12,
-  "dollarVol20M": 57.4,
+  "ma10": 735.72,
+  "dollarVol20M": 57.2,
   "liquid": true,
   "reasons": [
    "선행 상승 +52%",
-   "✗ 베이스 1.6주",
+   "✗ 베이스 1.8주",
    "깊이 11.4%",
    "저점 상승 1회",
-   "진폭 0.81배 · 10일 종가폭 2.5 ADR",
-   "10일선 0 ADR · 20일선 +1.1 ADR",
-   "20일선 기울기 +2.63%"
+   "진폭 0.89배 · 10일 종가폭 1.1 ADR",
+   "10일선 -0.2 ADR · 20일선 +1 ADR",
+   "20일선 기울기 +1.97%"
   ],
   "fails": [
    "baseLen"
   ],
   "metrics": {
-   "baseBars": 8,
-   "baseWeeks": 1.6,
+   "baseBars": 9,
+   "baseWeeks": 1.8,
    "depthPct": 11.4,
    "priorMovePct": 52.4,
    "higherLows": 1,
-   "contraction": 0.81,
-   "closeRange10Adr": 2.5,
-   "surf10": -0.02,
-   "surf20": 1.13,
-   "slope20": 2.63,
+   "contraction": 0.89,
+   "closeRange10Adr": 1.1,
+   "surf10": -0.2,
+   "surf20": 1.03,
+   "slope20": 1.97,
    "baseLow": 675,
    "lastSwingLow": 675
   },
@@ -57,12 +57,12 @@
   "blocked": null,
   "shadowBook": null,
   "watch": true,
-  "score": 55.7
+  "score": 55.6
  },
  "site": null,
  "eye": null,
  "detail": {
-  "fetchedAt": "2026-12-12",
+  "fetchedAt": "2026-12-15",
   "nameKo": "유비퀴티",
   "nameEn": "UBIQUITI INC",
   "financials": {
@@ -255,29 +255,19 @@
  "kis": null,
  "estimates": null,
  "chart": {
-  "lastBar": "2026-12-11",
+  "lastBar": "2026-12-14",
   "numbers": {
-   "price": 729.36,
-   "ma20": 690.21,
-   "ma50": 641.85,
-   "ma150": 594.91,
-   "distMA50": 13.63,
+   "price": 728.8,
+   "ma20": 693.16,
+   "ma50": 644.02,
+   "ma150": 594.84,
+   "distMA50": 13.16,
    "periodHigh": 1099.99,
-   "pullbackFromHigh": -33.69,
-   "volRatio20": 1.03,
-   "dryUpRatio": 0.98
+   "pullbackFromHigh": -33.74,
+   "volRatio20": 0.68,
+   "dryUpRatio": 0.96
   },
   "last10": [
-   {
-    "d": "2026-11-30",
-    "o": 674.16,
-    "h": 681.76,
-    "l": 663.86,
-    "c": 672.85,
-    "v": 93000,
-    "clsPos": 50,
-    "gapPct": 2.4
-   },
    {
     "d": "2026-12-01",
     "o": 675,
@@ -362,11 +352,21 @@
     "d": "2026-12-11",
     "o": 725.43,
     "h": 748.37,
-    "l": 725.19,
+    "l": 723.19,
     "c": 729.36,
-    "v": 85343,
-    "clsPos": 18,
+    "v": 85300,
+    "clsPos": 25,
     "gapPct": 0.15
+   },
+   {
+    "d": "2026-12-14",
+    "o": 740.55,
+    "h": 759.99,
+    "l": 728.31,
+    "c": 728.8,
+    "v": 56371,
+    "clsPos": 2,
+    "gapPct": 1.53
    }
   ],
   "png3m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/UI-3m.png",
@@ -374,7 +374,7 @@
  },
  "market": {
   "verdict": "yellow",
-  "ko": "🟡 10일선이 20일선을 막 넘음(1일째) — 보통 1주쯤 뒤가 더 좋았다. 지금은 지켜볼 때",
+  "ko": "🟡 10일선이 20일선을 막 넘음(2일째) — 보통 1주쯤 뒤가 더 좋았다. 지금은 지켜볼 때",
   "finraKo": "🟢 빚내서 산 주식(마진부채)이 1년 전보다 +12.1% — 정상 범위",
   "finraLevel": "normal"
  },

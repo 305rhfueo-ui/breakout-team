@@ -1,0 +1,681 @@
+{
+ "key": "Healthcare|Medical Devices",
+ "sector": "Healthcare",
+ "industry": "Medical Devices",
+ "industryKo": "의료기기",
+ "frank": 9,
+ "frank25dChg": 1,
+ "finalWrs": 0.3217,
+ "count": 22,
+ "winRatePct": 90.9,
+ "members": [
+  {
+   "ticker": "GKOS",
+   "rs1": 0.13478867794136454,
+   "rs3": 0.7194685650601641,
+   "rs6": 1.0079292841694543,
+   "rnk1": 8.79,
+   "rnk3": 0.23,
+   "rnk6": 0.86,
+   "ret1d": 2.19,
+   "high52": 94.62,
+   "dollarVolM": 332.3,
+   "marketCap": "15.15B",
+   "name": "글라우코스"
+  },
+  {
+   "ticker": "TXG",
+   "rs1": 0.10785184644186371,
+   "rs3": -0.08878985610448727,
+   "rs6": 0.8542105128465103,
+   "rnk1": 13.03,
+   "rnk3": 83.72,
+   "rnk6": 1.58,
+   "ret1d": 0.65,
+   "high52": 58.7,
+   "dollarVolM": 160.2,
+   "marketCap": "7.89B",
+   "name": "10X 지노믹스"
+  },
+  {
+   "ticker": "HAE",
+   "rs1": 0.10375628710921087,
+   "rs3": 0.2949378396639488,
+   "rs6": 0.8528204578770903,
+   "rnk1": 13.75,
+   "rnk3": 12.22,
+   "rnk6": 1.67,
+   "ret1d": 1.21,
+   "high52": 96.21,
+   "dollarVolM": 54,
+   "marketCap": "5.71B",
+   "name": "헤모네틱스"
+  },
+  {
+   "ticker": "BIO.B",
+   "rs1": 0.07073206815713494,
+   "rs3": 0.1915554388802751,
+   "rs6": 0.45474948542036997,
+   "rnk1": 24.12,
+   "rnk3": 28.63,
+   "rnk6": 8.97,
+   "ret1d": 0,
+   "high52": 100,
+   "dollarVolM": 0,
+   "marketCap": "10.49B",
+   "name": "바이오 래드 래브러토리스 B"
+  },
+  {
+   "ticker": "UFPT",
+   "rs1": 0.11908321258132948,
+   "rs3": 0.2791933996282244,
+   "rs6": 0.42635222456573774,
+   "rnk1": 10.87,
+   "rnk3": 14.29,
+   "rnk6": 10.23,
+   "ret1d": 0.02,
+   "high52": 93.48,
+   "dollarVolM": 41.6,
+   "marketCap": "2.48B",
+   "name": "UFP 테크놀로지스"
+  },
+  {
+   "ticker": "INSP",
+   "rs1": -0.0142106283456679,
+   "rs3": -0.14846442709483204,
+   "rs6": 0.4042037634210376,
+   "rnk1": 65.87,
+   "rnk3": 89.86,
+   "rnk6": 11.59,
+   "ret1d": 1.86,
+   "high52": 41.52,
+   "dollarVolM": 27.1,
+   "marketCap": "1.59B",
+   "name": "인스파이어 메디컬 시스템스"
+  },
+  {
+   "ticker": "BIO",
+   "rs1": 0.02640410963625294,
+   "rs3": 0.05350706523961213,
+   "rs6": 0.3601961843847049,
+   "rnk1": 45.58,
+   "rnk3": 57.3,
+   "rnk6": 14.02,
+   "ret1d": 0.33,
+   "high52": 88.36,
+   "dollarVolM": 54.8,
+   "marketCap": "9.39B",
+   "name": "바이오 래드 래브러토리스"
+  },
+  {
+   "ticker": "LIVN",
+   "rs1": 0.146016781505526,
+   "rs3": 0.38209998025575054,
+   "rs6": 0.33819599811648005,
+   "rnk1": 6.99,
+   "rnk3": 4.73,
+   "rnk6": 15.83,
+   "ret1d": -0.42,
+   "high52": 97.84,
+   "dollarVolM": 60.7,
+   "marketCap": "5.43B",
+   "name": "리바노바"
+  },
+  {
+   "ticker": "TMDX",
+   "rs1": 0.111660122496994,
+   "rs3": 0.22402233633073163,
+   "rs6": 0.33552719693778865,
+   "rnk1": 12.13,
+   "rnk3": 22.68,
+   "rnk6": 16.28,
+   "ret1d": 5.4,
+   "high52": 62.64,
+   "dollarVolM": 81.1,
+   "marketCap": "3.13B",
+   "name": "트랜스메딕스 그룹"
+  },
+  {
+   "ticker": "STE",
+   "rs1": 0.014084440465959934,
+   "rs3": 0.3394402606502167,
+   "rs6": 0.3172491553388477,
+   "rnk1": 52.34,
+   "rnk3": 7.08,
+   "rnk6": 17.36,
+   "ret1d": -1.05,
+   "high52": 93.26,
+   "dollarVolM": 183.3,
+   "marketCap": "24.41B",
+   "name": "스테리스"
+  },
+  {
+   "ticker": "MDT",
+   "rs1": -0.021626476890782786,
+   "rs3": 0.1450127118173376,
+   "rs6": 0.2952515697742988,
+   "rnk1": 68.85,
+   "rnk3": 38.91,
+   "rnk6": 19.43,
+   "ret1d": 2.26,
+   "high52": 87.91,
+   "dollarVolM": 987.3,
+   "marketCap": "111.97B",
+   "name": "메드트로닉"
+  },
+  {
+   "ticker": "ZBH",
+   "rs1": 0.10096172394880346,
+   "rs3": 0.24132645655206386,
+   "rs6": 0.2903510374145778,
+   "rnk1": 14.2,
+   "rnk3": 20.51,
+   "rnk6": 20.15,
+   "ret1d": -0.34,
+   "high52": 94.47,
+   "dollarVolM": 267.4,
+   "marketCap": "20.19B",
+   "name": "짐머 바이오멧 홀딩스"
+  },
+  {
+   "ticker": "EW",
+   "rs1": 0.05533308073406526,
+   "rs3": 0.31868308507089205,
+   "rs6": 0.28665818900291906,
+   "rnk1": 29.98,
+   "rnk3": 8.88,
+   "rnk6": 20.87,
+   "ret1d": -0.31,
+   "high52": 96.84,
+   "dollarVolM": 523.8,
+   "marketCap": "60.85B",
+   "name": null
+  },
+  {
+   "ticker": "ABT",
+   "rs1": 0.026039858203671294,
+   "rs3": 0.1399010630797481,
+   "rs6": 0.27091626020211224,
+   "rnk1": 45.94,
+   "rnk3": 40.44,
+   "rnk6": 22.77,
+   "ret1d": -0.41,
+   "high52": 81.96,
+   "dollarVolM": 687.1,
+   "marketCap": "180.30B",
+   "name": null
+  },
+  {
+   "ticker": "DXCM",
+   "rs1": 0.0012492793859773949,
+   "rs3": -0.008825667325166833,
+   "rs6": 0.2216754277862848,
+   "rnk1": 57.94,
+   "rnk3": 70.29,
+   "rnk6": 28.27,
+   "ret1d": -0.13,
+   "high52": 83.75,
+   "dollarVolM": 445.9,
+   "marketCap": "28.96B",
+   "name": null
+  },
+  {
+   "ticker": "PEN",
+   "rs1": 0.08565839793888066,
+   "rs3": 0.14885493735351005,
+   "rs6": 0.13951424095714404,
+   "rnk1": 18.98,
+   "rnk3": 37.38,
+   "rnk6": 39.81,
+   "ret1d": 0.73,
+   "high52": 89.87,
+   "dollarVolM": 95,
+   "marketCap": "12.74B",
+   "name": null
+  },
+  {
+   "ticker": "IRTC",
+   "rs1": 0.29399390936545966,
+   "rs3": 0.1517056488607172,
+   "rs6": 0.10963516831483223,
+   "rnk1": 1.76,
+   "rnk3": 36.65,
+   "rnk6": 45.04,
+   "ret1d": -0.66,
+   "high52": 58.74,
+   "dollarVolM": 82.9,
+   "marketCap": "3.80B",
+   "name": null
+  },
+  {
+   "ticker": "GMED",
+   "rs1": 0.15168582497298477,
+   "rs3": 0.17599694792187265,
+   "rs6": 0.05957680771406532,
+   "rnk1": 6.18,
+   "rnk3": 31.7,
+   "rnk6": 53.61,
+   "ret1d": -0.2,
+   "high52": 76.9,
+   "dollarVolM": 90.9,
+   "marketCap": "10.35B",
+   "name": null
+  },
+  {
+   "ticker": "SYK",
+   "rs1": 0.016798430975285897,
+   "rs3": 0.19149470485975753,
+   "rs6": 0.04933081116417896,
+   "rnk1": 50.81,
+   "rnk3": 28.72,
+   "rnk6": 55.68,
+   "ret1d": -2.55,
+   "high52": 75.89,
+   "dollarVolM": 806.5,
+   "marketCap": "114.44B",
+   "name": null
+  },
+  {
+   "ticker": "PODD",
+   "rs1": -0.029215404700923,
+   "rs3": 0.09945355519252018,
+   "rs6": 0.031807061345133586,
+   "rnk1": 71.46,
+   "rnk3": 48.83,
+   "rnk6": 59.56,
+   "ret1d": 1.81,
+   "high52": 45.78,
+   "dollarVolM": 206.6,
+   "marketCap": "9.35B",
+   "name": null
+  },
+  {
+   "ticker": "ITGR",
+   "rs1": 0.07246777798516749,
+   "rs3": 0.13748855494986334,
+   "rs6": 0,
+   "rnk1": 23.22,
+   "rnk3": 41.07,
+   "rnk6": 66.01,
+   "ret1d": 0.21,
+   "high52": 95.42,
+   "dollarVolM": 101.4,
+   "marketCap": "4.32B",
+   "name": null
+  },
+  {
+   "ticker": "IRMD",
+   "rs1": 0.03171622878293302,
+   "rs3": 0.12448259639799611,
+   "rs6": -0.01950426123506324,
+   "rnk1": 41.7,
+   "rnk3": 44.32,
+   "rnk6": 69.84,
+   "ret1d": 1.32,
+   "high52": 76.69,
+   "dollarVolM": 7.8,
+   "marketCap": "1.04B",
+   "name": null
+  }
+ ],
+ "evidence": {
+  "GKOS": {
+   "cnbc": [],
+   "reports": [],
+   "news": []
+  },
+  "TXG": {
+   "cnbc": [
+    {
+     "title": "We asked analysts what's behind the massive gains in biotech stocks",
+     "url": "https://www.cnbc.com/video/2026/10/24/we-asked-analysts-whats-behind-the-massive-gains-in-biotech-stocks.html",
+     "date": "2026-10-24",
+     "publisher": "CNBC",
+     "kind": "video"
+    }
+   ],
+   "reports": [],
+   "news": [
+    {
+     "title": "TXG Q3 Earnings Call Highlights Atera Launch and Raised Outlook",
+     "url": "https://www.nasdaq.com/articles/txg-q3-earnings-call-highlights-atera-launch-and-raised-outlook",
+     "date": "2026-11-06",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "What 10x Genomics (TXG) Said on Its Q3 Earnings Call",
+     "url": "https://www.nasdaq.com/articles/what-10x-genomics-txg-said-its-q3-earnings-call",
+     "date": "2026-11-06",
+     "publisher": "MarketBeat"
+    },
+    {
+     "title": "10x Genomics (TXG) Q3 2026 Earnings Call Transcript",
+     "url": "https://www.nasdaq.com/articles/10x-genomics-txg-q3-2026-earnings-call-transcript",
+     "date": "2026-11-06",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "Compared to Estimates, 10x Genomics (TXG) Q3 Earnings: A Look at Key Metrics",
+     "url": "https://www.nasdaq.com/articles/compared-estimates-10x-genomics-txg-q3-earnings-look-key-metrics",
+     "date": "2026-11-05",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "10x Genomics (TXG) Reports Q3 Loss, Beats Revenue Estimates",
+     "url": "https://www.nasdaq.com/articles/10x-genomics-txg-reports-q3-loss-beats-revenue-estimates",
+     "date": "2026-11-05",
+     "publisher": "Zacks"
+    }
+   ]
+  },
+  "HAE": {
+   "cnbc": [
+    {
+     "title": "Stocks making the biggest moves midday: Chipotle, Starbucks, Skydance & more",
+     "url": "https://www.cnbc.com/2026/10/08/stocks-making-the-biggest-moves-midday-cmg-sbux-skyd-mpc.html",
+     "date": "2026-10-08",
+     "publisher": "CNBC",
+     "kind": "article"
+    }
+   ],
+   "reports": [],
+   "news": [
+    {
+     "title": "International Markets and Haemonetics (HAE): A Deep Dive for Investors",
+     "url": "https://www.nasdaq.com/articles/international-markets-and-haemonetics-hae-deep-dive-investors",
+     "date": "2026-11-09",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Haemonetics (HAE) Q2 2027 Earnings Call Transcript",
+     "url": "https://www.nasdaq.com/articles/haemonetics-hae-q2-2027-earnings-call-transcript",
+     "date": "2026-11-05",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "Haemonetics (HAE) Q2 Earnings and Revenues Surpass Estimates",
+     "url": "https://www.nasdaq.com/articles/haemonetics-hae-q2-earnings-and-revenues-surpass-estimates",
+     "date": "2026-11-05",
+     "publisher": "Zacks"
+    }
+   ]
+  },
+  "BIO.B": {
+   "cnbc": [],
+   "reports": [],
+   "news": [
+    {
+     "title": "Citigroup Maintains Bio-Rad Laboratories (BIO.B) Buy Recommendation",
+     "url": "https://www.nasdaq.com/articles/citigroup-maintains-bio-rad-laboratories-biob-buy-recommendation",
+     "date": "2025-10-31",
+     "publisher": "Fintel"
+    },
+    {
+     "title": "Wells Fargo Maintains Bio-Rad Laboratories (BIO.B) Equal-Weight Recommendation",
+     "url": "https://www.nasdaq.com/articles/wells-fargo-maintains-bio-rad-laboratories-biob-equal-weight-recommendation",
+     "date": "2025-10-31",
+     "publisher": "Fintel"
+    },
+    {
+     "title": "Citigroup Upgrades Bio-Rad Laboratories (BIO.B)",
+     "url": "https://www.nasdaq.com/articles/citigroup-upgrades-bio-rad-laboratories-biob",
+     "date": "2024-10-02",
+     "publisher": "Fintel"
+    },
+    {
+     "title": "Wells Fargo Initiates Coverage of Bio-Rad Laboratories (BIO.B) with Equal-Weight Recommendation",
+     "url": "https://www.nasdaq.com/articles/wells-fargo-initiates-coverage-bio-rad-laboratories-biob-equal-weight-recommendation",
+     "date": "2024-08-29",
+     "publisher": "Fintel"
+    },
+    {
+     "title": "Bio-Rad Laboratories Inc (BIO) (BIO.B) Q2 2020 Earnings Call Transcript",
+     "url": "https://www.nasdaq.com/articles/bio-rad-laboratories-inc-bio-bio.b-q2-2020-earnings-call-transcript-2020-08-01",
+     "date": "2020-08-01",
+     "publisher": "The Motley Fool"
+    }
+   ]
+  },
+  "UFPT": {
+   "cnbc": [],
+   "reports": [],
+   "news": [
+    {
+     "title": "What UFP Technologies (UFPT) Said on Its Q3 Earnings Call",
+     "url": "https://www.nasdaq.com/articles/what-ufp-technologies-ufpt-said-its-q3-earnings-call",
+     "date": "2026-11-04",
+     "publisher": "MarketBeat"
+    },
+    {
+     "title": "UFP Technologies (UFPT) Q3 2026 Earnings Call Transcript",
+     "url": "https://www.nasdaq.com/articles/ufp-technologies-ufpt-q3-2026-earnings-call-transcript",
+     "date": "2026-11-04",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "UFP Technologies (UFPT) Q3 Earnings and Revenues Surpass Estimates",
+     "url": "https://www.nasdaq.com/articles/ufp-technologies-ufpt-q3-earnings-and-revenues-surpass-estimates",
+     "date": "2026-11-03",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "UFP Technologies (UFPT) Q2 2026 Earnings Call Transcript",
+     "url": "https://www.nasdaq.com/articles/ufp-technologies-ufpt-q2-2026-earnings-call-transcript",
+     "date": "2026-08-11",
+     "publisher": "The Motley Fool"
+    }
+   ]
+  },
+  "INSP": {
+   "cnbc": [],
+   "reports": [],
+   "news": [
+    {
+     "title": "Inspire Medical Systems (INSP) Taps Former Zimmer Biomet And Medtronic Executive For Board",
+     "url": "https://www.nasdaq.com/articles/inspire-medical-systems-insp-taps-former-zimmer-biomet-and-medtronic-executive-board",
+     "date": "2026-12-01",
+     "publisher": "RTTNews"
+    },
+    {
+     "title": "Inspire (INSP) Q3 2026 Earnings Call Transcript",
+     "url": "https://www.nasdaq.com/articles/inspire-insp-q3-2026-earnings-call-transcript",
+     "date": "2026-11-03",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "Inspire Medical Systems (INSP) Q3 Earnings and Revenues Beat Estimates",
+     "url": "https://www.nasdaq.com/articles/inspire-medical-systems-insp-q3-earnings-and-revenues-beat-estimates",
+     "date": "2026-11-02",
+     "publisher": "Zacks"
+    }
+   ]
+  },
+  "BIO": {
+   "cnbc": [],
+   "reports": [],
+   "news": [
+    {
+     "title": "Is BioRad Laboratories (BIO) Stock Outpacing Its Medical Peers This Year?",
+     "url": "https://www.nasdaq.com/articles/biorad-laboratories-bio-stock-outpacing-its-medical-peers-year",
+     "date": "2026-12-10",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Bio-Rad Laboratories, Inc. Announces Potential Share Sales by Chairman and CEO Norman Schwartz Related to Estate Tax Obligations",
+     "url": "https://www.nasdaq.com/articles/bio-rad-laboratories-inc-announces-potential-share-sales-chairman-and-ceo-norman-schwartz",
+     "date": "2026-12-08",
+     "publisher": "Fintel"
+    },
+    {
+     "title": "Is BioRad Laboratories (BIO) Outperforming Other Medical Stocks This Year?",
+     "url": "https://www.nasdaq.com/articles/biorad-laboratories-bio-outperforming-other-medical-stocks-year",
+     "date": "2026-11-24",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Why Bio-Rad (BIO) International Revenue Trends Deserve Your Attention",
+     "url": "https://www.nasdaq.com/articles/why-bio-rad-bio-international-revenue-trends-deserve-your-attention",
+     "date": "2026-11-09",
+     "publisher": "Zacks"
+    }
+   ]
+  },
+  "LIVN": {
+   "cnbc": [],
+   "reports": [],
+   "news": [
+    {
+     "title": "LivaNova (LIVN) Q3 2026 Earnings Call Transcript",
+     "url": "https://www.nasdaq.com/articles/livanova-livn-q3-2026-earnings-call-transcript",
+     "date": "2026-11-04",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "LivaNova (LIVN) Reports Q3 Earnings: What Key Metrics Have to Say",
+     "url": "https://www.nasdaq.com/articles/livanova-livn-reports-q3-earnings-what-key-metrics-have-say",
+     "date": "2026-11-04",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "LivaNova (LIVN) Surpasses Q3 Earnings and Revenue Estimates",
+     "url": "https://www.nasdaq.com/articles/livanova-livn-surpasses-q3-earnings-and-revenue-estimates",
+     "date": "2026-11-04",
+     "publisher": "Zacks"
+    }
+   ]
+  },
+  "TMDX": {
+   "cnbc": [],
+   "reports": [],
+   "news": [
+    {
+     "title": "TransMedics (TMDX) Just Reclaimed the 200-Day Moving Average",
+     "url": "https://www.nasdaq.com/articles/transmedics-tmdx-just-reclaimed-200-day-moving-average",
+     "date": "2026-11-10",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "TransMedics (TMDX) Just Flashed Golden Cross Signal: Do You Buy?",
+     "url": "https://www.nasdaq.com/articles/transmedics-tmdx-just-flashed-golden-cross-signal-do-you-buy",
+     "date": "2026-11-09",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "TransMedics (TMDX) Recently Broke Out Above the 50-Day Moving Average",
+     "url": "https://www.nasdaq.com/articles/transmedics-tmdx-recently-broke-out-above-50-day-moving-average",
+     "date": "2026-11-09",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "TransMedics (TMDX) Q3 2026 Earnings Call Transcript",
+     "url": "https://www.nasdaq.com/articles/transmedics-tmdx-q3-2026-earnings-call-transcript",
+     "date": "2026-11-06",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "TransMedics (TMDX) Q3 Earnings: How Key Metrics Compare to Wall Street Estimates",
+     "url": "https://www.nasdaq.com/articles/transmedics-tmdx-q3-earnings-how-key-metrics-compare-wall-street-estimates",
+     "date": "2026-11-06",
+     "publisher": "Zacks"
+    }
+   ]
+  },
+  "STE": {
+   "cnbc": [],
+   "reports": [],
+   "news": [
+    {
+     "title": "STERIS (STE) Completes $2.1 Bln Xodus Medical Acquisition, Updates Fiscal 2027 Outlook",
+     "url": "https://www.nasdaq.com/articles/steris-ste-completes-21-bln-xodus-medical-acquisition-updates-fiscal-2027-outlook",
+     "date": "2026-12-10",
+     "publisher": "RTTNews"
+    },
+    {
+     "title": "STE Ex-Dividend Reminder - 11/17/26",
+     "url": "https://www.nasdaq.com/articles/ste-ex-dividend-reminder-11-17-26",
+     "date": "2026-11-16",
+     "publisher": "BNK Invest"
+    },
+    {
+     "title": "What STERIS (STE) Said on Its Q2 Earnings Call",
+     "url": "https://www.nasdaq.com/articles/what-steris-ste-said-its-q2-earnings-call",
+     "date": "2026-11-07",
+     "publisher": "MarketBeat"
+    }
+   ]
+  },
+  "MDT": {
+   "cnbc": [
+    {
+     "title": "Five stocks to buy before year-end, according to Bank of America",
+     "url": "https://www.cnbc.com/2026/11/21/five-best-stocks-to-buy-before-year-end-according-to-bank-of-america.html",
+     "date": "2026-11-21",
+     "publisher": "CNBC",
+     "kind": "article"
+    },
+    {
+     "title": "Cramer's lightning round: 'I do not like MiniMed'",
+     "url": "https://www.cnbc.com/2026/10/07/cramers-lightning-round-i-do-not-like-minimed.html",
+     "date": "2026-10-07",
+     "publisher": "CNBC",
+     "kind": "article"
+    },
+    {
+     "title": "Jim Cramer says investors are too focused on AI stocks. Here’s where he says to look instead",
+     "url": "https://www.cnbc.com/2026/09/08/jim-cramer-investors-focused-ai-stocks.html",
+     "date": "2026-09-08",
+     "publisher": "CNBC",
+     "kind": "article"
+    },
+    {
+     "title": "Jim Cramer's top 10 things to watch in the stock market Wednesday",
+     "url": "https://www.cnbc.com/investingclub/2026/09/02/jim-cramers-top-10-things-to-watch-in-the-stock-market-wednesday.html",
+     "date": "2026-09-02",
+     "publisher": "CNBC",
+     "kind": "article"
+    },
+    {
+     "title": "This medical device stock looks like a gift for patient investors",
+     "url": "https://www.cnbc.com/2026/09/01/this-medical-device-stock-looks-like-a-gift-for-patient-investors.html",
+     "date": "2026-09-01",
+     "publisher": "CNBC",
+     "kind": "article"
+    },
+    {
+     "title": "Stocks making the biggest moves midday: Palo Alto Networks, Fervo, Apple & more",
+     "url": "https://www.cnbc.com/2026/09/01/stocks-making-the-biggest-moves-midday-panw-frvo-cvx-aapl.html",
+     "date": "2026-09-01",
+     "publisher": "CNBC",
+     "kind": "article"
+    }
+   ],
+   "reports": [],
+   "news": []
+  },
+  "ZBH": {
+   "cnbc": [],
+   "reports": [],
+   "news": [
+    {
+     "title": "What Zimmer Biomet (ZBH) Said on Its Q3 Earnings Call",
+     "url": "https://www.nasdaq.com/articles/what-zimmer-biomet-zbh-said-its-q3-earnings-call",
+     "date": "2026-11-08",
+     "publisher": "MarketBeat"
+    }
+   ]
+  }
+ },
+ "industryReports": [
+  {
+   "title": "[존슨앤드존슨 (XTR:JNJ)] [26Q3 Review] 의약품 7.9% 성장, 의료기기 네 분기 연속 둔화, 투자의견 매수 유지",
+   "broker": "대신증권",
+   "analyst": "조재운",
+   "date": "2026-10-13",
+   "summary": "- 매출 254억 달러, 가이던스 4분기 연속 상향- 조정 EPS 2.59달러, 딜 비용에 7.5% 역성장- MedTech +2.5%로 네 분기 연속 감속",
+   "url": "https://rreport.einfomax.co.kr/report/eqmemiiczemxllzgcgxegez.pdf",
+   "via": "연합인포맥스",
+   "keyword": "의료기기"
+  }
+ ],
+ "note": "members 는 이 업종 전 종목(6개월 RS 상위 순, rnk = 전체 종목 중 상위 몇 %). evidence 는 그중 상위 12종목의 기사·리포트. 리포트 url 은 연합인포맥스 PDF."
+}

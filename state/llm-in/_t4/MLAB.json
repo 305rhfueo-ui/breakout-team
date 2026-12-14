@@ -1,0 +1,177 @@
+{
+ "ticker": "MLAB",
+ "news": [
+  {
+   "title": "Ex-Div Reminder for Mesa Laboratories (MLAB)",
+   "url": "https://www.nasdaq.com/articles/ex-div-reminder-mesa-laboratories-mlab",
+   "date": "2026-11-27",
+   "publisher": "BNK Invest"
+  },
+  {
+   "title": "Mesa Labs (MLAB) Q2 2027 Earnings Call Transcript",
+   "url": "https://www.nasdaq.com/articles/mesa-labs-mlab-q2-2027-earnings-call-transcript",
+   "date": "2026-11-10",
+   "publisher": "The Motley Fool"
+  },
+  {
+   "title": "What Mesa Laboratories (MLAB) Said on Its Q2 Earnings Call",
+   "url": "https://www.nasdaq.com/articles/what-mesa-laboratories-mlab-said-its-q2-earnings-call",
+   "date": "2026-11-10",
+   "publisher": "MarketBeat"
+  },
+  {
+   "title": "MLAB Ex-Dividend Reminder - 8/31/26",
+   "url": "https://www.nasdaq.com/articles/mlab-ex-dividend-reminder-8-31-26",
+   "date": "2026-08-27",
+   "publisher": "BNK Invest"
+  },
+  {
+   "title": "Mesa Laboratories (MLAB) Q1 2027 Earnings Call Transcript",
+   "url": "https://www.nasdaq.com/articles/mesa-laboratories-mlab-q1-2027-earnings-call-transcript",
+   "date": "2026-08-17",
+   "publisher": "The Motley Fool"
+  },
+  {
+   "title": "MLAB Makes Bullish Cross Above Critical Moving Average",
+   "url": "https://www.nasdaq.com/articles/mlab-makes-bullish-cross-above-critical-moving-average",
+   "date": "2026-03-17",
+   "publisher": "BNK Invest"
+  },
+  {
+   "title": "Mesa Laboratories (MLAB) Stock Sees Fair Value Lift After Analysts Back Revenue Guidance",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/mesa-laboratories-mlab-stock-sees-130656889.html",
+   "date": "2026-12-13",
+   "publisher": "Simply Wall St.",
+   "via": "Yahoo"
+  }
+ ],
+ "filings": [
+  {
+   "form": "8-K",
+   "filingDate": "2026-11-09",
+   "reportDate": "2026-11-09",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/724004/000143774926035915/mlab20261106_8k.htm",
+   "description": "FORM 8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-10-13",
+   "reportDate": "2026-10-12",
+   "items": [
+    "2.05",
+    "7.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "2.05",
+    "Reg FD 공시",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/724004/000143774926032499/mlab20261013_8k.htm",
+   "description": "FORM 8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-09-08",
+   "reportDate": "2026-09-08",
+   "items": [
+    "5.07"
+   ],
+   "itemsKo": [
+    "주주총회 표결"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/724004/000143774926029813/mlab20260901_8k.htm",
+   "description": "FORM 8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-08-10",
+   "reportDate": "2026-08-10",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/724004/000143774926026769/mlab20260807_8k.htm",
+   "description": "FORM 8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-07-30",
+   "reportDate": "2026-07-30",
+   "items": [
+    "5.05",
+    "9.01"
+   ],
+   "itemsKo": [
+    "5.05",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/724004/000072400426000082/mlab20260729_8k.htm",
+   "description": "FORM 8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-06-15",
+   "reportDate": "2026-06-11",
+   "items": [
+    "5.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "임원 변동",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/724004/000072400426000056/mlab20260615_8k.htm",
+   "description": "FORM 8-K"
+  }
+ ],
+ "financials": null,
+ "krReports": null,
+ "site": {
+  "targetStatus": false,
+  "saleCy": 1.41,
+  "saleNy": 4.66,
+  "epsCy": 38.06,
+  "epsNy": 5.64,
+  "cyTrend": 0,
+  "nyTrend": 0,
+  "newHigh52": false,
+  "bbCenterBrk5d": false,
+  "fs": {
+   "sale": [
+    1,
+    2.56,
+    3.64
+   ],
+   "ni": [
+    -40.32,
+    "적자축소",
+    "흑자전환"
+   ],
+   "opm": [
+    11.69,
+    4.31,
+    12.25
+   ],
+   "updated": "2026-09-09 06:51:23"
+  }
+ }
+}
