@@ -5,16 +5,16 @@ window.BLOG_DATA = {
   "t13": {
     "posts": [],
     "lastScan": {
-      "session": "2026-12-11",
+      "session": "2026-12-14",
       "regime": {
         "verdict": "yellow",
-        "ko": "🟡 10일선이 20일선을 막 넘음(1일째) — 보통 1주쯤 뒤가 더 좋았다. 지금은 지켜볼 때"
+        "ko": "🟡 10일선이 20일선을 막 넘음(2일째) — 보통 1주쯤 뒤가 더 좋았다. 지금은 지켜볼 때"
       },
-      "snapDate": "2026-12-11",
-      "breakouts": 6,
+      "snapDate": "2026-12-14",
+      "breakouts": 1,
       "near": []
     },
     "list": []
   },
-  "updated": "2026-12-13T22:23:59.405Z"
+  "updated": "2026-12-14T22:57:37.437Z"
 };
