@@ -1,5 +1,5 @@
 window.HOLDINGS_DATA = {
-  "updated": "2026-12-14T13:00:08.243Z",
+  "updated": "2026-12-14T22:10:08.890Z",
   "source": "trades.json",
   "sourceUrl": "https://305rhfueo-ui.github.io/trading-journal/",
   "holdings": [
@@ -9,13 +9,28 @@ window.HOLDINGS_DATA = {
       "items": [
         {
           "type": "news",
+          "title": "3 AI Stocks Leading the Next Phase of the AI Boom (PLTR, ZETA, META)",
+          "url": "https://www.nasdaq.com/articles/3-ai-stocks-leading-next-phase-ai-boom-pltr-zeta-meta",
+          "date": "2026-12-14",
+          "publisher": "Zacks",
+          "ko": "AI 핵심주 조정 속에서도 팔란티어는 상대적으로 강세",
+          "tone": "good",
+          "isNew": true,
+          "headline": "AI 핵심주 조정 속에서도 팔란티어는 상대적으로 강세",
+          "easy": "기사 제목과 요약에 따르면 핵심 AI 종목들이 조정을 받는 가운데 팔란티어, 제타 글로벌, 메타 플랫폼 주가는 상대적으로 강한 모습을 보였다. 투자자들이 다음 AI 수혜 종목군으로 자금을 옮기고 있다는 설명이다. 본문은 확인하지 못해 구체적인 수치나 이유는 기사에 안 나왔다.",
+          "whyMatters": "팔란티어를 보유한 입장에서는 AI 시장 조정기에도 상대적으로 버틴다는 평가라 우호적이다. 다만 제목·요약만 본 내용이라 근거는 제한적이다.",
+          "quote": null,
+          "read": false
+        },
+        {
+          "type": "news",
           "title": "Will Palantir Be Paying a Dividend in 5 Years?",
           "url": "https://www.nasdaq.com/articles/will-palantir-be-paying-dividend-5-years",
           "date": "2026-12-14",
           "publisher": "The Motley Fool",
           "ko": "팔란티어, 5년 뒤 배당을 줄지 따져보는 기사",
           "tone": "neutral",
-          "isNew": true,
+          "isNew": false,
           "headline": "팔란티어, 5년 뒤 배당을 줄지 따져보는 기사",
           "easy": "팔란티어의 배당 가능성을 다룬 기사다. 제공된 요약에는 최근 4개 분기 동안 잉여현금흐름이 약 40억 달러였다는 내용만 나왔다. 본문은 없어서 배당 전망의 결론이나 근거는 기사에 안 나왔다.",
           "whyMatters": "보유 중이라면 현금 창출력이 탄탄하다는 점은 참고할 만하다. 다만 배당 여부는 이 요약만으로는 알 수 없고, 주가 방향과도 직접 관련이 없다.",
@@ -124,21 +139,6 @@ window.HOLDINGS_DATA = {
           "headline": "팔란티어, S&P500 분석가 선호 순위서 오라클 제치고 71위",
           "easy": "ETF Channel 조사에서 팔란티어(PLTR)가 S&P500 구성종목 중 분석가 추천 순위 71위로 올라 오라클을 앞질렀다. 여러 증권사 분석가 의견을 평균해 매긴 순위다. 기사에 나온 요약만 확인했고 세부 내용은 안 나왔다.",
           "whyMatters": "분석가 평가가 소폭 개선됐다는 참고 신호지만, 한 계단 변동이라 주가 방향을 말해 주지는 않는다.",
-          "quote": null,
-          "read": false
-        },
-        {
-          "type": "news",
-          "title": "S&P 500 Analyst Moves: PLTR",
-          "url": "https://www.nasdaq.com/articles/sp-500-analyst-moves-pltr",
-          "date": "2026-12-09",
-          "publisher": "BNK Invest",
-          "ko": "팔란티어, S&P500 분석가 선호 71위로 한 계단 상승",
-          "tone": "neutral",
-          "isNew": false,
-          "headline": "팔란티어, S&P500 분석가 선호 71위로 한 계단 상승",
-          "easy": "S&P500 구성종목의 분석가 의견을 평균한 순위에서 팔란티어(PLTR)가 71위로 1계단 올랐다. 주요 증권사 의견을 집계한 결과다. 순위 외의 구체적 내용은 요약에 안 나왔다.",
-          "whyMatters": "분석가 의견이 약간 나아졌다는 정도의 정보라, 보유 포지션에 큰 의미를 두기는 어렵다.",
           "quote": null,
           "read": false
         },
