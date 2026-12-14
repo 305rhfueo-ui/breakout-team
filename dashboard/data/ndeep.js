@@ -1,5 +1,5 @@
 window.NDEEP_DATA = {
-  "generated": "2026-12-12",
+  "generated": "2026-12-15",
   "v": 2,
   "items": {
     "MRNA": {
@@ -9194,23 +9194,26 @@ window.NDEEP_DATA = {
       }
     },
     "ANF": {
+      "ticker": "ANF",
+      "headline": "제3자 채널·신규 출점이 매출 가속을 더했지만, 이익 급증의 상당 부분은 일회성 관세 환급",
+      "nVerdict": "부분 충족",
       "drivers": [
         {
-          "what": "점포망 확장과 제3자 채널 — 프랜차이즈·도매·라이선스 파트너십과 신규 출점으로 기존점 밖에서 매출을 더하는 경로",
-          "kind": "service",
+          "what": "채널·카테고리 확장 — 프랜차이즈·도매·라이선스 제휴로 신규 시장을 넓히고 인접 제품 카테고리로 나가는 제3자 채널 전략",
+          "kind": "contract",
           "stage": "매출 발생 중",
           "since": "2026",
           "basis": [
             {
-              "id": "d1b1",
-              "statement": "회사는 올해 중점 과제로 프랜차이즈·도매·라이선스 파트너십을 통한 신규·선별 시장 진출과 인접 상품군 확장을 적었다.",
+              "id": "d1-b1",
+              "statement": "회사는 프랜차이즈·도매·라이선스 제휴로 신규·선별 시장의 매출을 늘리고 각 브랜드 고객에게 맞는 새 인접 제품 카테고리로 확장하는 것을 올해 중점 과제로 내걸었다.",
               "evidence_level": "sourced",
               "sources": [
                 {
-                  "title": "애버크롬비 앤드 피치 10-Q 경영진 설명 (2026-09-04)",
-                  "publisher": "Abercrombie & Fitch Co. (SEC 공시)",
-                  "url": "https://www.sec.gov/Archives/edgar/data/1018840/000101884026000047/anf-20260801.htm",
-                  "date": "2026-09-04",
+                  "title": "애버크롬비 앤드 피치 10-Q 경영진 설명",
+                  "publisher": "애버크롬비 앤드 피치 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1018840/000101884026000058/anf-20261031.htm",
+                  "date": "2026-12-04",
                   "quote": "• Expand Channels and Categories by increasing net sales growth in new and select markets through the use of franchise, wholesale, and licensing partnerships. The Company also plans to expand into new, adjacent product categories that resonate with each brand’s target customer.",
                   "verified": "ok",
                   "httpStatus": 200
@@ -9218,32 +9221,16 @@ window.NDEEP_DATA = {
               ]
             },
             {
-              "id": "d1b2",
-              "statement": "최고경영자는 2분기 실적 발표에서 파트너십·유통 채널·상품군에 걸쳐 성장 수단을 더하고 있다고 밝혔다.",
+              "id": "d1-b2",
+              "statement": "최고경영자는 제휴·유통 채널·제품 카테고리 전반에 걸쳐 성장 수단을 새로 더하고 있다고 밝혔다.",
               "evidence_level": "sourced",
               "sources": [
                 {
-                  "title": "애버크롬비 앤드 피치 2분기 실적 보도자료 (2026-08-26)",
-                  "publisher": "Abercrombie & Fitch Co. (SEC 공시)",
+                  "title": "애버크롬비 앤드 피치 실적 보도자료 (2026-08-26)",
+                  "publisher": "애버크롬비 앤드 피치 (SEC 공시)",
                   "url": "https://www.sec.gov/Archives/edgar/data/1018840/000101884026000041/q22026pressrelease.htm",
                   "date": "2026-08-26",
-                  "quote": "Importantly, we are adding incremental growth levers across partnerships, distribution channels and product categories.",
-                  "verified": "ok",
-                  "httpStatus": 200
-                }
-              ]
-            },
-            {
-              "id": "d1b3",
-              "statement": "상반기에 새 점포 24개를 열고 40개를 리모델했으며, 올해 계획은 약 50개 출점·약 20개 폐점으로 순증 약 30개다.",
-              "evidence_level": "sourced",
-              "sources": [
-                {
-                  "title": "애버크롬비 앤드 피치 10-Q 경영진 설명 (2026-09-04)",
-                  "publisher": "Abercrombie & Fitch Co. (SEC 공시)",
-                  "url": "https://www.sec.gov/Archives/edgar/data/1018840/000101884026000047/anf-20260801.htm",
-                  "date": "2026-09-04",
-                  "quote": "During the twenty-six weeks ended August 1, 2026, the Company opened 24 new stores, remodeled 40 stores and right-sized five stores, while closing seven stores. As part of this focus, the Company’s store investment plan includes delivering approximately 30 net store openings during Fiscal 2026 consisting of opening approximately 50 new stores, while closing approximately 20 stores, pending negotiations with our landlord partners.",
+                  "quote": "After a strong start to the year, we are updating our full-year sales and operating margin outlook and remain confident in our long-term growth path and investment priorities. Importantly, we are adding incremental growth levers across partnerships, distribution channels and product categories.",
                   "verified": "ok",
                   "httpStatus": 200
                 }
@@ -9252,213 +9239,52 @@ window.NDEEP_DATA = {
           ],
           "revenueImpact": [
             {
-              "id": "d1r1",
-              "statement": "3분기 보고 매출은 1년 전보다 11% 늘었지만 기존점(동일 점포·디지털) 기준으로는 6% 증가였다.",
-              "evidence_level": "sourced",
-              "sources": [
-                {
-                  "title": "애버크롬비 앤드 피치 3분기 실적 보도자료 (2026-11-24)",
-                  "publisher": "Abercrombie & Fitch Co. (SEC 공시)",
-                  "url": "https://www.sec.gov/Archives/edgar/data/1018840/000101884026000052/q32026pressrelease.htm",
-                  "date": "2026-11-24",
-                  "quote": "• Record third quarter net sales of $1.4 billion, up 11% to last year, the 16th consecutive quarter of growth, with comparable sales up 6%",
-                  "verified": "ok",
-                  "httpStatus": 200
-                }
-              ]
-            },
-            {
-              "id": "d1r2",
+              "id": "d1-r1",
               "statement": "근거 없음(출처에 없는 숫자라 제거됨)",
               "evidence_level": "no_source",
               "sources": [
                 {
-                  "title": "애버크롬비 앤드 피치 10-Q 경영진 설명 (2026-09-04)",
-                  "publisher": "Abercrombie & Fitch Co. (SEC 공시)",
-                  "url": "https://www.sec.gov/Archives/edgar/data/1018840/000101884026000047/anf-20260801.htm",
-                  "date": "2026-09-04",
-                  "quote": "The reported increase was primarily attributable to mid-single-digit AUR growth, driven by selected changes to tickets and promotions, and an increase in new owned and operated stores, which was partially offset by a low-single-digit decline in unit volume. The spread between net sales and comparable net sales is primarily attributable to net new store openings and third-party channel performance.",
+                  "title": "애버크롬비 앤드 피치 10-Q 경영진 설명",
+                  "publisher": "애버크롬비 앤드 피치 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1018840/000101884026000058/anf-20261031.htm",
+                  "date": "2026-12-04",
+                  "quote": "For the third quarter of Fiscal 2026, net sales increased 11% on a reported basis and 6% on a comparable sales basis, as compared to the third quarter of Fiscal 2025. The reported increase was primarily attributable to high-single-digit AUR growth, driven by selected changes to tickets and lower promotional activity, an increase in new owned and operated stores, and by low-single-digit growth in unit volume. The spread between net sales and comparable net sales is primarily attributable to net new store openings and third-party channel performance.",
                   "verified": "ok",
                   "httpStatus": 200
                 }
               ],
-              "statementOriginal": "회사는 보고 매출과 기존점 매출의 차이가 주로 신규 출점과 제3자 채널 성과 때문이라고 적었다.",
+              "statementOriginal": "3분기 매출은 보고 기준 11%, 기존점 기준 6% 늘었고, 회사는 그 차이를 주로 순신규 출점과 제3자 채널 실적 때문이라고 설명했다.",
               "stripped": true
             },
             {
-              "id": "d1r3",
+              "id": "d1-r2",
               "statement": "근거 없음(출처에 없는 숫자라 제거됨)",
               "evidence_level": "no_source",
               "sources": [
                 {
-                  "title": "애버크롬비 앤드 피치 3분기 실적 보도자료 (2026-11-24)",
-                  "publisher": "Abercrombie & Fitch Co. (SEC 공시)",
-                  "url": "https://www.sec.gov/Archives/edgar/data/1018840/000101884026000052/q32026pressrelease.htm",
-                  "date": "2026-11-24",
-                  "quote": "• Double-digit net sales growth across regions with Americas up 11%, EMEA up 12%, and APAC up 24%",
-                  "verified": "ok",
-                  "httpStatus": 200
-                },
-                {
-                  "title": "애버크롬비 앤드 피치 10-Q 경영진 설명 (2026-09-04)",
-                  "publisher": "Abercrombie & Fitch Co. (SEC 공시)",
-                  "url": "https://www.sec.gov/Archives/edgar/data/1018840/000101884026000047/anf-20260801.htm",
-                  "date": "2026-09-04",
-                  "quote": "• Net sales growth in the APAC region of 19% and 13% on a reported and comparable sales basis, respectively. The increase on a reported basis was led by low-double-digit AUR growth, lower promotional activity, higher third-party volume, and mid-single-digit growth in unit volume.",
+                  "title": "애버크롬비 앤드 피치 10-Q 경영진 설명",
+                  "publisher": "애버크롬비 앤드 피치 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1018840/000101884026000058/anf-20261031.htm",
+                  "date": "2026-12-04",
+                  "quote": "• Net sales growth in the APAC region of 24% on both a reported and comparable sales basis. The increase on a reported basis was led by low-single-digit AUR growth, lower promotional activity, higher third-party volume, and double-digit growth in unit volume.",
                   "verified": "ok",
                   "httpStatus": 200
                 }
               ],
-              "statementOriginal": "아시아·태평양 매출은 3분기에 24% 늘었고, 회사는 2분기 19% 증가의 원인 가운데 하나로 제3자 채널 물량 증가를 들었다.",
+              "statementOriginal": "아시아·태평양 매출은 3분기에 24% 늘었고, 회사는 제3자 물량 확대와 두 자릿수 수량 증가 등이 이를 이끌었다고 했다.",
               "stripped": true
             },
             {
-              "id": "d1r4",
-              "statement": "8월 1일 기준 직영 점포는 846개이고, 프랜차이즈 점포는 61개다.",
+              "id": "d1-r3",
+              "statement": "10월 31일 기준 직영 매장 858개와 별도로 프랜차이즈 운영 매장이 63개 있다.",
               "evidence_level": "sourced",
               "sources": [
                 {
-                  "title": "애버크롬비 앤드 피치 10-Q 경영진 설명 (2026-09-04)",
-                  "publisher": "Abercrombie & Fitch Co. (SEC 공시)",
-                  "url": "https://www.sec.gov/Archives/edgar/data/1018840/000101884026000047/anf-20260801.htm",
-                  "date": "2026-09-04",
-                  "quote": "As of August 1, 2026, the Company operated 846 retail stores and the Company’s franchisees operated 61 franchise stores across the Company’s regions and brands as detailed in the table below.",
-                  "verified": "ok",
-                  "httpStatus": 200
-                }
-              ]
-            }
-          ],
-          "profitImpact": [],
-          "expectedGrowth": [
-            {
-              "id": "d1e1",
-              "statement": "회사 가이던스(회사가 내놓은 전망)는 2026 회계연도 매출 성장률 약 6%, 4분기 약 7%다.",
-              "evidence_level": "sourced",
-              "sources": [
-                {
-                  "title": "애버크롬비 앤드 피치 3분기 실적 보도자료 (2026-11-24)",
-                  "publisher": "Abercrombie & Fitch Co. (SEC 공시)",
-                  "url": "https://www.sec.gov/Archives/edgar/data/1018840/000101884026000052/q32026pressrelease.htm",
-                  "date": "2026-11-24",
-                  "quote": "• Increases full-year outlook to net sales growth of around 6%, net income per diluted share of $13.70 to $13.90, and maintains outlook for share repurchases of at least $500 million … • Fourth quarter outlook of net sales growth of around 7%, net income per diluted share of $4.40 to $4.60, at least $120 million in share repurchases",
-                  "verified": "ok",
-                  "httpStatus": 200
-                }
-              ]
-            }
-          ],
-          "counter": [
-            {
-              "id": "d1c1",
-              "statement": "신규 출점 효과를 뺀 2분기 기존점 매출은 전사 기준 보합이었고 Hollister는 3% 감소였다.",
-              "evidence_level": "sourced",
-              "sources": [
-                {
-                  "title": "애버크롬비 앤드 피치 2분기 실적 보도자료 (2026-08-26)",
-                  "publisher": "Abercrombie & Fitch Co. (SEC 공시)",
-                  "url": "https://www.sec.gov/Archives/edgar/data/1018840/000101884026000041/q22026pressrelease.htm",
-                  "date": "2026-08-26",
-                  "quote": "• Net sales of $1.3 billion, up 5% as compared to last year, with comparable sales flat. … Hollister \n| 669,881 | 656,692 | 2% | (3)% |",
-                  "verified": "ok",
-                  "httpStatus": 200
-                }
-              ]
-            },
-            {
-              "id": "d1c2",
-              "statement": "회사는 남은 2026 회계연도에 미국으로 들여오는 모든 상품에 10~12.5%의 실효 관세율이 적용되는 것을 전망에 반영했다고 밝혔다.",
-              "evidence_level": "sourced",
-              "sources": [
-                {
-                  "title": "애버크롬비 앤드 피치 3분기 실적 보도자료 (2026-11-24)",
-                  "publisher": "Abercrombie & Fitch Co. (SEC 공시)",
-                  "url": "https://www.sec.gov/Archives/edgar/data/1018840/000101884026000052/q32026pressrelease.htm",
-                  "date": "2026-11-24",
-                  "quote": "(3) Reflects the estimated impact, net of planned mitigation efforts, of an effective 10% to 12.5% tariff rate on all goods imported into the United States for the remainder of fiscal 2026.",
-                  "verified": "ok",
-                  "httpStatus": 200
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "what": "두 브랜드 동반 가속 — 제품·마케팅에 대한 고객 반응으로 Abercrombie와 Hollister 성장률이 2분기보다 함께 빨라졌다",
-          "kind": "product",
-          "stage": "이익 기여 중",
-          "since": "2026",
-          "basis": [
-            {
-              "id": "d2b1",
-              "statement": "3분기에 두 브랜드 모두 역대 최고 3분기 매출을 냈고, Abercrombie 브랜드가 12%, Hollister가 11% 늘었다.",
-              "evidence_level": "sourced",
-              "sources": [
-                {
-                  "title": "애버크롬비 앤드 피치 3분기 실적 보도자료 (2026-11-24)",
-                  "publisher": "Abercrombie & Fitch Co. (SEC 공시)",
-                  "url": "https://www.sec.gov/Archives/edgar/data/1018840/000101884026000052/q32026pressrelease.htm",
-                  "date": "2026-11-24",
-                  "quote": "• Best-ever third quarter sales across brands, with Abercrombie brands up 12% and Hollister up 11%",
-                  "verified": "ok",
-                  "httpStatus": 200
-                }
-              ]
-            },
-            {
-              "id": "d2b2",
-              "statement": "최고경영자는 지역과 브랜드 모두 2분기보다 성장률이 빨라졌고 개학 시즌에 Hollister가 11% 성장했다고 밝혔다.",
-              "evidence_level": "sourced",
-              "sources": [
-                {
-                  "title": "애버크롬비 앤드 피치 3분기 실적 보도자료 (2026-11-24)",
-                  "publisher": "Abercrombie & Fitch Co. (SEC 공시)",
-                  "url": "https://www.sec.gov/Archives/edgar/data/1018840/000101884026000052/q32026pressrelease.htm",
-                  "date": "2026-11-24",
-                  "quote": "Growth was balanced across regions and brands, with each seeing growth rates accelerate from second quarter levels. Hollister grew 11% in the important back-to-school quarter, and Abercrombie brands grew 12%. Disciplined inventory management supported higher average unit retail with lower than expected promotions.",
-                  "verified": "ok",
-                  "httpStatus": 200
-                }
-              ]
-            }
-          ],
-          "revenueImpact": [
-            {
-              "id": "d2r1",
-              "statement": "3분기 전사 매출은 14억 달러로 1년 전보다 11% 늘어 16분기 연속 증가했다.",
-              "evidence_level": "sourced",
-              "sources": [
-                {
-                  "title": "애버크롬비 앤드 피치 3분기 실적 보도자료 (2026-11-24)",
-                  "publisher": "Abercrombie & Fitch Co. (SEC 공시)",
-                  "url": "https://www.sec.gov/Archives/edgar/data/1018840/000101884026000052/q32026pressrelease.htm",
-                  "date": "2026-11-24",
-                  "quote": "• Record third quarter net sales of $1.4 billion, up 11% to last year, the 16th consecutive quarter of growth, with comparable sales up 6%",
-                  "verified": "ok",
-                  "httpStatus": 200
-                }
-              ]
-            },
-            {
-              "id": "d2r2",
-              "statement": "2분기에는 Abercrombie 브랜드가 8%, Hollister가 2% 성장했는데 3분기에 Hollister가 11%로 뛰었다.",
-              "evidence_level": "sourced",
-              "sources": [
-                {
-                  "title": "애버크롬비 앤드 피치 2분기 실적 보도자료 (2026-08-26)",
-                  "publisher": "Abercrombie & Fitch Co. (SEC 공시)",
-                  "url": "https://www.sec.gov/Archives/edgar/data/1018840/000101884026000041/q22026pressrelease.htm",
-                  "date": "2026-08-26",
-                  "quote": "• Best-ever second quarter sales across brands, led by Abercrombie brands up 8%, with Hollister up 2%",
-                  "verified": "ok",
-                  "httpStatus": 200
-                },
-                {
-                  "title": "애버크롬비 앤드 피치 3분기 실적 보도자료 (2026-11-24)",
-                  "publisher": "Abercrombie & Fitch Co. (SEC 공시)",
-                  "url": "https://www.sec.gov/Archives/edgar/data/1018840/000101884026000052/q32026pressrelease.htm",
-                  "date": "2026-11-24",
-                  "quote": "• Best-ever third quarter sales across brands, with Abercrombie brands up 12% and Hollister up 11%",
+                  "title": "애버크롬비 앤드 피치 10-Q 경영진 설명",
+                  "publisher": "애버크롬비 앤드 피치 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1018840/000101884026000058/anf-20261031.htm",
+                  "date": "2026-12-04",
+                  "quote": "As of October 31, 2026, the Company operated 858 retail stores and the Company’s franchisees operated 63 franchise stores across the Company’s regions and brands as detailed in the table below.",
                   "verified": "ok",
                   "httpStatus": 200
                 }
@@ -9467,50 +9293,36 @@ window.NDEEP_DATA = {
           ],
           "profitImpact": [
             {
-              "id": "d2p1",
-              "statement": "재고 관리로 평균 판매가가 오르고 프로모션이 예상보다 적어, 3분기 영업이익률 15.5%와 주당순이익 3.82달러(1년 전보다 62% 증가)가 회사 전망을 넘었다.",
-              "evidence_level": "sourced",
+              "id": "d1-p1",
+              "statement": "근거 없음(출처에 없는 숫자라 제거됨)",
+              "evidence_level": "no_source",
               "sources": [
                 {
-                  "title": "애버크롬비 앤드 피치 3분기 실적 보도자료 (2026-11-24)",
-                  "publisher": "Abercrombie & Fitch Co. (SEC 공시)",
-                  "url": "https://www.sec.gov/Archives/edgar/data/1018840/000101884026000052/q32026pressrelease.htm",
-                  "date": "2026-11-24",
-                  "quote": "• Profitability exceeded outlook with operating margin of 15.5%, and 62% year-over-year growth in earnings per diluted share to $3.82 … Disciplined inventory management supported higher average unit retail with lower than expected promotions. Strong gross margin performance, coupled with operating expense leverage, led both operating margin and earnings per diluted share above our outlook.",
+                  "title": "애버크롬비 앤드 피치 10-Q 경영진 설명",
+                  "publisher": "애버크롬비 앤드 피치 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1018840/000101884026000058/anf-20261031.htm",
+                  "date": "2026-12-04",
+                  "quote": "• Operating (loss) for the APAC region improved $4 million or 1,220 basis points as a percentage of region net sales, as compared to the third quarter of Fiscal 2025. The decrease as a percent of sales was primarily attributed to leverage in cost of sales on higher AUR, as well as leverage of store-related and marketing expenses, partially offset by deleverage in administrative expenses, primarily associated with the review of strategic alternatives for the region.",
                   "verified": "ok",
                   "httpStatus": 200
                 }
-              ]
-            },
-            {
-              "id": "d2p2",
-              "statement": "다만 3분기 영업이익과 주당순이익에는 관세 환급 효과 약 2,000만 달러와 주당 0.40달러가 들어 있다.",
-              "evidence_level": "sourced",
-              "sources": [
-                {
-                  "title": "애버크롬비 앤드 피치 3분기 실적 보도자료 (2026-11-24)",
-                  "publisher": "Abercrombie & Fitch Co. (SEC 공시)",
-                  "url": "https://www.sec.gov/Archives/edgar/data/1018840/000101884026000052/q32026pressrelease.htm",
-                  "date": "2026-11-24",
-                  "quote": "• Consistent with outlook, operating income and earnings per diluted share include IEEPA tariff refund benefits of approximately $20 million on a pre-tax basis and $0.40 per diluted share, respectively",
-                  "verified": "ok",
-                  "httpStatus": 200
-                }
-              ]
+              ],
+              "statementOriginal": "제3자 물량이 늘어난 아시아·태평양의 영업손실은 3분기에 400만 달러 줄었지만, 회사는 그 개선을 주로 평균 판매단가 상승에 따른 매출원가 레버리지와 매장·마케팅 비용 레버리지 덕으로 돌렸다.",
+              "stripped": true
             }
           ],
           "expectedGrowth": [
             {
-              "id": "d2e1",
-              "statement": "회사 가이던스는 4분기 주당순이익 4.40~4.60달러, 연간 13.70~13.90달러다.",
+              "id": "d1-e1",
+              "statement": "회사 가이던스(회사가 내놓은 전망)는 연간 매출 증가율 약 6%와 주당순이익 13.70~13.90달러이고, 4분기는 매출 증가율 약 7%에 주당순이익 4.40~4.60달러다.",
               "evidence_level": "sourced",
               "sources": [
                 {
-                  "title": "애버크롬비 앤드 피치 3분기 실적 보도자료 (2026-11-24)",
-                  "publisher": "Abercrombie & Fitch Co. (SEC 공시)",
+                  "title": "애버크롬비 앤드 피치 실적 보도자료 (2026-11-24)",
+                  "publisher": "애버크롬비 앤드 피치 (SEC 공시)",
                   "url": "https://www.sec.gov/Archives/edgar/data/1018840/000101884026000052/q32026pressrelease.htm",
                   "date": "2026-11-24",
-                  "quote": "• Fourth quarter outlook of net sales growth of around 7%, net income per diluted share of $4.40 to $4.60, at least $120 million in share repurchases … • Increases full-year outlook to net sales growth of around 6%, net income per diluted share of $13.70 to $13.90, and maintains outlook for share repurchases of at least $500 million",
+                  "quote": "• Increases full-year outlook to net sales growth of around 6%, net income per diluted share of $13.70 to $13.90, and maintains outlook for share repurchases of at least $500 million \n• Fourth quarter outlook of net sales growth of around 7%, net income per diluted share of $4.40 to $4.60, at least $120 million in share repurchases",
                   "verified": "ok",
                   "httpStatus": 200
                 }
@@ -9519,32 +9331,171 @@ window.NDEEP_DATA = {
           ],
           "counter": [
             {
-              "id": "d2c1",
-              "statement": "10월 말 재고는 7.63억 달러로 1년 전 7.30억 달러보다 늘었다 — 프로모션 축소를 이어 가기 어려워질 수 있다.",
+              "id": "d1-c1",
+              "statement": "3분기 영업이익에는 약 2,000만 달러(주당 0.40달러), 2분기에는 약 1억 달러의 IEEPA 관세 환급이 매출원가 차감으로 들어 있었고, 누적 주당 효과는 2.10달러다.",
               "evidence_level": "sourced",
               "sources": [
                 {
-                  "title": "애버크롬비 앤드 피치 3분기 실적 보도자료 (2026-11-24)",
-                  "publisher": "Abercrombie & Fitch Co. (SEC 공시)",
+                  "title": "애버크롬비 앤드 피치 실적 보도자료 (2026-11-24)",
+                  "publisher": "애버크롬비 앤드 피치 (SEC 공시)",
                   "url": "https://www.sec.gov/Archives/edgar/data/1018840/000101884026000052/q32026pressrelease.htm",
                   "date": "2026-11-24",
-                  "quote": "• Inventories of $763 million compared to $601 million and $730 million as of January 31, 2026 and November 1, 2025, respectively.",
+                  "quote": "• Consistent with outlook, operating income and earnings per diluted share include IEEPA tariff refund benefits of approximately $20 million on a pre-tax basis and $0.40 per diluted share, respectively \nOperating income (in Millions) | $20 benefit | $120 benefit | \nNet Income per diluted share | $0.40 benefit | $2.10 benefit |",
+                  "verified": "ok",
+                  "httpStatus": 200
+                },
+                {
+                  "title": "애버크롬비 앤드 피치 실적 보도자료 (2026-08-26)",
+                  "publisher": "애버크롬비 앤드 피치 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1018840/000101884026000041/q22026pressrelease.htm",
+                  "date": "2026-08-26",
+                  "quote": "• Operating income of $253 million, including approximately $100 million in refunds of IEEPA tariffs reflected as a reduction of cost of sales as compared to operating income of $207 million and $168 million on a reported and adjusted non-GAAP basis, respectively, last year.",
                   "verified": "ok",
                   "httpStatus": 200
                 }
               ]
             },
             {
-              "id": "d2c2",
-              "statement": "회사는 고객 수요와 유행 변화를 읽지 못하고 재고·납품을 관리하지 못할 위험을 공시에 적었다.",
+              "id": "d1-c2",
+              "statement": "유럽·중동·아프리카는 누적 매출이 보고 기준 2% 늘었지만 기존점 기준으로는 4% 줄었다.",
               "evidence_level": "sourced",
               "sources": [
                 {
-                  "title": "애버크롬비 앤드 피치 3분기 실적 보도자료 (2026-11-24)",
-                  "publisher": "Abercrombie & Fitch Co. (SEC 공시)",
+                  "title": "애버크롬비 앤드 피치 10-Q 경영진 설명",
+                  "publisher": "애버크롬비 앤드 피치 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1018840/000101884026000058/anf-20261031.htm",
+                  "date": "2026-12-04",
+                  "quote": "• Net sales growth in the EMEA region of 2% on a reported basis and net sales decline of 4% on a comparable basis. The increase on a reported basis was attributable to low-single-digit AUR growth, favorable foreign currency, and higher third-party volume, partially offset by a low-single-digit decline in unit volume.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1-c3",
+              "statement": "회사는 가장 빨리 크고 있는 아시아·태평양 사업에 대해 전략적 대안을 검토 중이며 그에 따른 위험을 공시 위험 요인으로 적었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "애버크롬비 앤드 피치 10-Q 경영진 설명",
+                  "publisher": "애버크롬비 앤드 피치 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1018840/000101884026000058/anf-20261031.htm",
+                  "date": "2026-12-04",
+                  "quote": "• risks related to our ability to execute on, and maintain the success of, our current or any future strategic and growth initiatives, including risks related to the review of strategic alternatives for our APAC business;",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "what": "매장망 확장·현대화 — 신규 출점과 리모델·면적 조정으로 직영 매장 매출을 늘리는 작업",
+          "kind": "service",
+          "stage": "매출 발생 중",
+          "since": "2026",
+          "basis": [
+            {
+              "id": "d2-b1",
+              "statement": "회사는 올해 누적으로 신규 매장 40개를 열고 54개를 리모델했으며, 연간으로는 순증 약 30개 출점을 계획하고 있다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "애버크롬비 앤드 피치 10-Q 경영진 설명",
+                  "publisher": "애버크롬비 앤드 피치 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1018840/000101884026000058/anf-20261031.htm",
+                  "date": "2026-12-04",
+                  "quote": "During the thirty-nine weeks ended October 31, 2026, the Company opened 40 new stores, remodeled 54 stores and right-sized five stores, while closing 11 stores. As part of this focus, the Company’s store investment plan includes delivering approximately 30 net store openings during Fiscal 2026 consisting of opening approximately 50 new stores, while closing approximately 20 stores, pending negotiations with our landlord partners.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "revenueImpact": [
+            {
+              "id": "d2-r1",
+              "statement": "회사는 3분기 보고 매출 11% 증가의 요인으로 높은 한 자릿수 평균 판매단가 상승과 함께 신규 직영 매장 증가, 낮은 한 자릿수 수량 증가를 들었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "애버크롬비 앤드 피치 10-Q 경영진 설명",
+                  "publisher": "애버크롬비 앤드 피치 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1018840/000101884026000058/anf-20261031.htm",
+                  "date": "2026-12-04",
+                  "quote": "For the third quarter of Fiscal 2026, net sales increased 11% on a reported basis and 6% on a comparable sales basis, as compared to the third quarter of Fiscal 2025. The reported increase was primarily attributable to high-single-digit AUR growth, driven by selected changes to tickets and lower promotional activity, an increase in new owned and operated stores, and by low-single-digit growth in unit volume.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "profitImpact": [
+            {
+              "id": "d2-p1",
+              "statement": "근거 없음(출처에 없는 숫자라 제거됨)",
+              "evidence_level": "no_source",
+              "sources": [
+                {
+                  "title": "애버크롬비 앤드 피치 10-Q 경영진 설명",
+                  "publisher": "애버크롬비 앤드 피치 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1018840/000101884026000058/anf-20261031.htm",
+                  "date": "2026-12-04",
+                  "quote": "Selling expense as a percentage of net sales decreased 110 basis points, as compared to the third quarter of Fiscal 2025. The decrease in rate was primarily driven by expense leverage, including a 60 basis point decline in marketing, a 30 basis point decline in total fulfillment expense, and a 20 basis point decline in store occupancy and other controllable costs.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ],
+              "statementOriginal": "3분기 판매비는 매출 대비 110bp(1bp=0.01%p) 낮아졌고, 그중 매장 임차료 등 통제 가능 비용이 20bp 줄었다.",
+              "stripped": true
+            }
+          ],
+          "expectedGrowth": [
+            {
+              "id": "d2-e1",
+              "statement": "회사 전망으로 올해 자본 지출은 약 2.6억 달러이고, 10월 말까지 1.984억 달러를 집행했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "애버크롬비 앤드 피치 10-Q 경영진 설명",
+                  "publisher": "애버크롬비 앤드 피치 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1018840/000101884026000058/anf-20261031.htm",
+                  "date": "2026-12-04",
+                  "quote": "For the year-to-date period ended October 31, 2026, the Company invested $198.4 million towards capital expenditures. Total capital expenditures for Fiscal 2026 are expected to be around $260 million.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "counter": [
+            {
+              "id": "d2-c1",
+              "statement": "3분기 매출원가율은 250bp 낮아졌지만, 그 안에서 운임비가 약 120bp 늘어 일부를 상쇄했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "애버크롬비 앤드 피치 10-Q 경영진 설명",
+                  "publisher": "애버크롬비 앤드 피치 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1018840/000101884026000058/anf-20261031.htm",
+                  "date": "2026-12-04",
+                  "quote": "For the third quarter of Fiscal 2026, cost of sales, exclusive of depreciation and amortization, as a percentage of net sales decreased by approximately 250 basis points, as compared to the third quarter of Fiscal 2025. The percentage decrease was primarily attributable to cost of sales leverage from a 230 basis point net tariff benefit, which includes the impact of IEEPA tariff refunds and ongoing tariff expense, and AUR growth driven by selected changes to tickets and promotions, partially offset by an approximate 120 basis point increase in freight costs.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d2-c2",
+              "statement": "10월 31일 재고는 7.63억 달러로 1년 전 7.30억 달러보다 늘었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "애버크롬비 앤드 피치 실적 보도자료 (2026-11-24)",
+                  "publisher": "애버크롬비 앤드 피치 (SEC 공시)",
                   "url": "https://www.sec.gov/Archives/edgar/data/1018840/000101884026000052/q32026pressrelease.htm",
                   "date": "2026-11-24",
-                  "quote": "risks related to our failure to engage our customers, anticipate customer demand, expectations, and changing fashion trends, and manage our inventory and product delivery",
+                  "quote": "• Inventories of $763 million compared to $601 million and $730 million as of January 31, 2026 and November 1, 2025, respectively.",
                   "verified": "ok",
                   "httpStatus": 200
                 }
@@ -9553,26 +9504,19 @@ window.NDEEP_DATA = {
           ]
         }
       ],
-      "counter": "[{\"id\":\"c1\",\"statement\":\"관세 환급은 반복되지 않는다 — 회사는 2026 회계연도 환급을 1.2억 달러, 이자를 포함한 주당 효과를 2.15달러로 추정한다.\",\"evidence_level\":\"sourced\",\"sources\":[{\"title\":\"애버크롬비 앤드 피치 3분기 실적 보도자료 (2026-11-24)\",\"publisher\":\"Abercrombie & Fitch Co. (SEC 공시)\",\"url\":\"https://www.sec.gov/Archives/edgar/data/1018840/000101884026000052/q32026pressrelease.htm\",\"date\":\"2026-11-24\",\"quote\":\"(2) Reflects estimated International Emergency Economic Powers Act (“IEEPA”) tariff refunds of $120 million for full year fiscal 2026. Estimate excludes the assumed impact of accrued interest paid on tariff refunds. The company also estimates full year fiscal 2026 impact of tariff refunds on net income per diluted share, inclusive of interest, to be $2.15.\"}]},{\"id\":\"c2\",\"statement\":\"2분기 기존점 매출은 보합이었다 — 신규 출점과 채널을 빼면 수요 자체의 증가는 크지 않았다.\",\"evidence_level\":\"sourced\",\"sources\":[{\"title\":\"애버크롬비 앤드 피치 2분기 실적 보도자료 (2026-08-26)\",\"publisher\":\"Abercrombie & Fitch Co. (SEC 공시)\",\"url\":\"https://www.sec.gov/Archives/edgar/data/1018840/000101884026000041/q22026pressrelease.htm\",\"date\":\"2026-08-26\",\"quote\":\"• Net sales of $1.3 billion, up 5% as compared to last year, with comparable sales flat.\"}]},{\"id\":\"c3\",\"statement\":\"회사는 경쟁이 치열하고 끊임없이 변하는 산업에서 효과적으로 운영하지 못할 위험을 공시에 적었다.\",\"evidence_level\":\"sourced\",\"sources\":[{\"title\":\"애버크롬비 앤드 피치 3분기 실적 보도자료 (2026-11-24)\",\"publisher\":\"Abercrombie & Fitch Co. (SEC 공시)\",\"url\":\"https://www.sec.gov/Archives/edgar/data/1018840/000101884026000052/q32026pressrelease.htm\",\"date\":\"2026-11-24\",\"quote\":\"risks related to our failure to operate effectively in a highly competitive and constantly evolving industry\"}]}]",
-      "expectedGrowth": "[{\"id\":\"g1\",\"statement\":\"회사 가이던스는 2026 회계연도 매출 성장률 약 6%, 주당순이익 13.70~13.90달러이고 4분기는 매출 약 7% 성장·주당순이익 4.40~4.60달러다.\",\"evidence_level\":\"sourced\",\"sources\":[{\"title\":\"애버크롬비 앤드 피치 3분기 실적 보도자료 (2026-11-24)\",\"publisher\":\"Abercrombie & Fitch Co. (SEC 공시)\",\"url\":\"https://www.sec.gov/Archives/edgar/data/1018840/000101884026000052/q32026pressrelease.htm\",\"date\":\"2026-11-24\",\"quote\":\"• Increases full-year outlook to net sales growth of around 6%, net income per diluted share of $13.70 to $13.90, and maintains outlook for share repurchases of at least $500 million\"},{\"title\":\"애버크롬비 앤드 피치 3분기 실적 보도자료 (2026-11-24)\",\"publisher\":\"Abercrombie & Fitch Co. (SEC 공시)\",\"url\":\"https://www.sec.gov/Archives/edgar/data/1018840/000101884026000052/q32026pressrelease.htm\",\"date\":\"2026-11-24\",\"quote\":\"• Fourth quarter outlook of net sales growth of around 7%, net income per diluted share of $4.40 to $4.60, at least $120 million in share repurchases\"}]}]",
-      "profitImpact": "[{\"id\":\"p1\",\"statement\":\"3분기 영업이익률은 15.5%, 주당순이익은 1년 전보다 62% 증가한 3.82달러였고 회사는 총이익률 호조와 비용 레버리지를 이유로 들었다.\",\"evidence_level\":\"sourced\",\"sources\":[{\"title\":\"애버크롬비 앤드 피치 3분기 실적 보도자료 (2026-11-24)\",\"publisher\":\"Abercrombie & Fitch Co. (SEC 공시)\",\"url\":\"https://www.sec.gov/Archives/edgar/data/1018840/000101884026000052/q32026pressrelease.htm\",\"date\":\"2026-11-24\",\"quote\":\"• Profitability exceeded outlook with operating margin of 15.5%, and 62% year-over-year growth in earnings per diluted share to $3.82\"}]}]",
-      "revenueImpact": "[{\"id\":\"r1\",\"statement\":\"3분기 매출은 14억 달러로 1년 전보다 11% 늘었고 기존점 기준으로는 6% 증가였다.\",\"evidence_level\":\"sourced\",\"sources\":[{\"title\":\"애버크롬비 앤드 피치 3분기 실적 보도자료 (2026-11-24)\",\"publisher\":\"Abercrombie & Fitch Co. (SEC 공시)\",\"url\":\"https://www.sec.gov/Archives/edgar/data/1018840/000101884026000052/q32026pressrelease.htm\",\"date\":\"2026-11-24\",\"quote\":\"• Record third quarter net sales of $1.4 billion, up 11% to last year, the 16th consecutive quarter of growth, with comparable sales up 6%\"}]}]",
-      "ticker": "ANF",
-      "headline": "새 동력은 점포·제3자 채널 확장 — 올해 이익 급증의 상당 부분은 관세 환급",
-      "nVerdict": "부분 충족",
-      "growthLink": "코드 33으로 본 최근 3분기(2026년 1월·5월·8월 마감) 흐름은 매출 증가율 5.4%→1.5%→4.8%, 순이익 증가율 -2.9%→-16.5%→+29.9%, 순이익률 10.3%→6.0%→14.5%로 세 지표가 나란히 오르는 모양이 아니다. 10월 마감 3분기는 매출이 11%로 가속했고 회사는 그 이유로 제품·마케팅에 대한 고객 반응, 그리고 보고 매출과 기존점 매출의 차이를 만든 신규 출점·제3자 채널을 들었다.",
+      "growthLink": "코드 33은 매출 증가율이 1.5%→4.8%→11.2%로, 순이익 증가율이 -16.5%→29.9%→45.5%로 3분기 연속 올랐지만 순이익률은 6%→14.5%→11.4%로 오르지 못했다고 보여 준다. 매출 가속의 직접 원인으로 회사가 지목한 것은 평균 판매단가 상승과 신규 직영 매장 증가이며, 보고 기준과 기존점 기준의 격차는 순신규 출점과 제3자 채널 실적 때문이라고 적었다. 이익 가속에는 2분기 약 1억 달러, 3분기 약 2,000만 달러의 관세 환급이 섞여 있어, 순이익률이 2분기보다 3분기에 낮아진 것도 환급 규모 차이로 설명된다.",
       "quality": {
         "newProduct": [
           {
-            "id": "q1",
-            "statement": "회사는 인접 신규 상품군으로 확장하고 프랜차이즈·도매·라이선스 파트너십으로 채널을 넓히는 것을 올해 중점 과제로 적었다.",
+            "id": "q1-1",
+            "statement": "회사는 프랜차이즈·도매·라이선스 제휴로 신규 시장을 넓히고 각 브랜드 고객에게 맞는 새 인접 제품 카테고리로 확장하겠다고 밝혔다.",
             "evidence_level": "sourced",
             "sources": [
               {
-                "title": "애버크롬비 앤드 피치 10-Q 경영진 설명 (2026-09-04)",
-                "publisher": "Abercrombie & Fitch Co. (SEC 공시)",
-                "url": "https://www.sec.gov/Archives/edgar/data/1018840/000101884026000047/anf-20260801.htm",
-                "date": "2026-09-04",
+                "title": "애버크롬비 앤드 피치 10-Q 경영진 설명",
+                "publisher": "애버크롬비 앤드 피치 (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1018840/000101884026000058/anf-20261031.htm",
+                "date": "2026-12-04",
                 "quote": "• Expand Channels and Categories by increasing net sales growth in new and select markets through the use of franchise, wholesale, and licensing partnerships. The Company also plans to expand into new, adjacent product categories that resonate with each brand’s target customer.",
                 "verified": "ok",
                 "httpStatus": 200
@@ -9583,16 +9527,16 @@ window.NDEEP_DATA = {
         "marketShare": [],
         "marketStructure": [
           {
-            "id": "q2",
-            "statement": "회사 스스로 경쟁이 치열하고 끊임없이 변하는 산업이라고 적었다 — 소수가 지배하는 시장이라는 근거는 공시에 없다.",
+            "id": "q3-1",
+            "statement": "회사는 경쟁이 매우 치열하고 끊임없이 변하는 산업에서 효과적으로 영업하지 못할 위험을 위험 요인으로 적었다 — 소수 기업이 지배하는 구조라는 근거는 공시에 없다.",
             "evidence_level": "sourced",
             "sources": [
               {
-                "title": "애버크롬비 앤드 피치 3분기 실적 보도자료 (2026-11-24)",
-                "publisher": "Abercrombie & Fitch Co. (SEC 공시)",
-                "url": "https://www.sec.gov/Archives/edgar/data/1018840/000101884026000052/q32026pressrelease.htm",
-                "date": "2026-11-24",
-                "quote": "risks related to our failure to operate effectively in a highly competitive and constantly evolving industry",
+                "title": "애버크롬비 앤드 피치 10-Q 경영진 설명",
+                "publisher": "애버크롬비 앤드 피치 (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1018840/000101884026000058/anf-20261031.htm",
+                "date": "2026-12-04",
+                "quote": "• risks related to our failure to operate effectively in a highly competitive and constantly evolving industry;",
                 "verified": "ok",
                 "httpStatus": 200
               }
@@ -9601,34 +9545,32 @@ window.NDEEP_DATA = {
         ],
         "salesMargin": [
           {
-            "id": "q3",
-            "statement": "근거 없음(출처에 없는 숫자라 제거됨)",
-            "evidence_level": "no_source",
-            "sources": [
-              {
-                "title": "애버크롬비 앤드 피치 10-Q 경영진 설명 (2026-09-04)",
-                "publisher": "Abercrombie & Fitch Co. (SEC 공시)",
-                "url": "https://www.sec.gov/Archives/edgar/data/1018840/000101884026000047/anf-20260801.htm",
-                "date": "2026-09-04",
-                "quote": "For the second quarter of Fiscal 2026, cost of sales, exclusive of depreciation and amortization, as a percentage of net sales decreased by approximately 850 basis points, as compared to the second quarter of Fiscal 2025. The percentage decrease was primarily attributable to cost of sales leverage from 690 basis points net tariff benefit which includes the impact of IEEPA tariff refunds and ongoing tariff expense, AUR growth driven by selected changes to tickets and promotions, partially offset by an approximate 20 basis point increase in freight costs.",
-                "verified": "ok",
-                "httpStatus": 200
-              }
-            ],
-            "statementOriginal": "2분기 매출원가율은 약 850bp(8.5%p) 내려갔는데, 그 가운데 690bp는 관세 환급을 포함한 순 관세 효과이고 나머지는 가격표·프로모션 조정에 따른 평균 판매가 상승이다.",
-            "stripped": true
-          },
-          {
-            "id": "q4",
-            "statement": "회사는 조달 지역 재검토, 가격·프로모션 조정, 비용 절감으로 외부 비용 압력을 줄이겠다고 적었다.",
+            "id": "q4-1",
+            "statement": "회사는 재고를 엄격히 관리해 할인을 예상보다 줄이면서 평균 판매단가를 높였다고 설명했다.",
             "evidence_level": "sourced",
             "sources": [
               {
-                "title": "애버크롬비 앤드 피치 10-Q 경영진 설명 (2026-09-04)",
-                "publisher": "Abercrombie & Fitch Co. (SEC 공시)",
-                "url": "https://www.sec.gov/Archives/edgar/data/1018840/000101884026000047/anf-20260801.htm",
-                "date": "2026-09-04",
-                "quote": "• Execute a Multifaceted Strategy that includes evaluating sourcing footprint, adjusting pricing or promotions, and expense reduction initiatives to stabilize product and operating costs in attempt to meaningfully mitigate external cost pressure, including near-term tariff impacts.",
+                "title": "애버크롬비 앤드 피치 실적 보도자료 (2026-11-24)",
+                "publisher": "애버크롬비 앤드 피치 (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1018840/000101884026000052/q32026pressrelease.htm",
+                "date": "2026-11-24",
+                "quote": "Disciplined inventory management supported higher average unit retail with lower than expected promotions. Strong gross margin performance, coupled with operating expense leverage, led both operating margin and earnings per diluted share above our outlook.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "q4-2",
+            "statement": "관세 대응으로 공급망 거점 조정, 공급업체 협상, 판매·관리비 절감, 평균 판매단가 인상 방안을 실행하고 있다고 밝혔다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "애버크롬비 앤드 피치 10-Q 경영진 설명",
+                "publisher": "애버크롬비 앤드 피치 (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1018840/000101884026000058/anf-20261031.htm",
+                "date": "2026-12-04",
+                "quote": "We continue to execute against our playbook of mitigation strategies, which includes evaluating changes to our supply chain footprint, supply chain vendor negotiations, pursuing operating expense reductions, and determining ways to increase average unit retail (“AUR”).",
                 "verified": "ok",
                 "httpStatus": 200
               }
@@ -9637,15 +9579,15 @@ window.NDEEP_DATA = {
         ],
         "costProductivity": [
           {
-            "id": "q5",
-            "statement": "회사는 핵심 시스템을 현대화하고 기술을 활용해 운영 생산성을 높이겠다고 적었다.",
+            "id": "q5-1",
+            "statement": "회사는 핵심 시스템을 현대화하고 기술을 활용해 운영 생산성을 높이고 고객 경험을 개선하겠다고 했다.",
             "evidence_level": "sourced",
             "sources": [
               {
-                "title": "애버크롬비 앤드 피치 10-Q 경영진 설명 (2026-09-04)",
-                "publisher": "Abercrombie & Fitch Co. (SEC 공시)",
-                "url": "https://www.sec.gov/Archives/edgar/data/1018840/000101884026000047/anf-20260801.htm",
-                "date": "2026-09-04",
+                "title": "애버크롬비 앤드 피치 10-Q 경영진 설명",
+                "publisher": "애버크롬비 앤드 피치 (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1018840/000101884026000058/anf-20261031.htm",
+                "date": "2026-12-04",
                 "quote": "• Enhance and Modernize our Key Systems and Leverage Technology to support operational productivity and to improve the customer journey.",
                 "verified": "ok",
                 "httpStatus": 200
@@ -9653,15 +9595,15 @@ window.NDEEP_DATA = {
             ]
           },
           {
-            "id": "q6",
-            "statement": "최근 도입한 전사적 자원관리(ERP) 시스템에서 기대한 효과를 내지 못할 위험을 회사가 공시에 적었다 — 시스템 교체가 아직 진행 중이라는 뜻이다.",
+            "id": "q5-2",
+            "statement": "다만 최근 도입한 전사적 자원관리(ERP) 시스템이 기대한 효과를 내지 못할 위험을 회사 스스로 공시했다.",
             "evidence_level": "sourced",
             "sources": [
               {
-                "title": "애버크롬비 앤드 피치 10-Q 경영진 설명 (2026-09-04)",
-                "publisher": "Abercrombie & Fitch Co. (SEC 공시)",
-                "url": "https://www.sec.gov/Archives/edgar/data/1018840/000101884026000047/anf-20260801.htm",
-                "date": "2026-09-04",
+                "title": "애버크롬비 앤드 피치 10-Q 경영진 설명",
+                "publisher": "애버크롬비 앤드 피치 (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1018840/000101884026000058/anf-20261031.htm",
+                "date": "2026-12-04",
                 "quote": "• risks and uncertainties related to the effectiveness and optimization of recently implemented enterprise resource planning (“ERP”) systems, including the ability to realize expected benefits and manage post-implementation activities;",
                 "verified": "ok",
                 "httpStatus": 200
@@ -9670,14 +9612,15 @@ window.NDEEP_DATA = {
           }
         ]
       },
-      "narrative": "애버크롬비에서 새로운 것은 신제품이 아니라 판매 경로다. 회사는 올해 중점 과제로 프랜차이즈·도매·라이선스 파트너십을 통한 신규 시장 진출과 인접 상품군 확장을 적었고, 상반기에 새 점포 24개를 열었다(올해 계획은 약 50개 출점·20개 폐점). 3분기 보고 매출은 1년 전보다 11% 늘었지만 기존점(동일 점포·디지털) 기준으로는 6% 증가였고, 회사는 그 차이를 신규 출점과 제3자 채널 성과로 설명한다. 두 번째 동력은 두 브랜드의 동반 가속이다 — Abercrombie 브랜드 12%, Hollister 11%로 2분기(각각 8%·2%)보다 성장률이 빨라졌다. 이익 쪽은 재고 관리로 평균 판매가가 오르고 프로모션이 예상보다 줄어 3분기 영업이익률 15.5%, 주당순이익 3.82달러(1년 전보다 62% 증가)를 냈다. 다만 그 안에는 관세 환급 약 2,000만 달러와 주당 0.40달러가 들어 있고, 연간으로는 1.2억 달러·주당 2.15달러로 반복되지 않는 몫이다. 회사 가이던스(회사가 내놓은 전망)는 연간 매출 성장률 약 6%, 4분기 약 7%, 연간 주당순이익 13.70~13.90달러다. 이 그림을 꺾을 수 있는 것은 수요다 — 2분기 기존점 매출은 보합, Hollister 기존점은 3% 감소였고 10월 말 재고는 7.63억 달러로 1년 전 7.30억 달러보다 늘었다. 제3자 채널 매출을 회사가 따로 숫자로 떼어 밝히지 않아, 새 경로가 매출에 얼마를 보탰는지는 아직 확인되지 않는다.",
+      "narrative": "애버크롬비 앤드 피치의 3분기 매출은 보고 기준 11% 늘었고 기존점 기준으로는 6% 증가했다. 회사가 공시에서 밝힌 증가 원인은 높은 한 자릿수의 평균 판매단가 상승과 신규 직영 매장 증가, 낮은 한 자릿수의 수량 증가다. 보고 기준과 기존점 기준의 차이는 주로 순신규 출점과 제3자 채널, 즉 프랜차이즈·도매·라이선스 제휴에서 나왔다고 회사는 설명한다. 그러니까 지금 매출 가속을 만드는 새로운 요소는 신제품이 아니라 채널이다 — 올해 누적 신규 매장 40개, 프랜차이즈 운영 매장 63개, 그리고 아시아·태평양의 제3자 물량 확대다. 아시아·태평양은 3분기 매출이 24% 늘며 가장 빠르게 컸고 영업손실도 400만 달러 줄었지만, 회사는 그 개선을 주로 평균 판매단가와 비용 레버리지 덕으로 돌린다. 이익 쪽은 성격이 다르다 — 3분기 영업이익에는 약 2,000만 달러(주당 0.40달러), 2분기에는 약 1억 달러의 관세 환급이 들어 있고 누적 주당 효과는 2.10달러다. 회사 가이던스(회사가 내놓은 전망)는 연간 매출 증가율 약 6%에 주당순이익 13.70~13.90달러, 4분기는 매출 약 7% 증가에 주당순이익 4.40~4.60달러다. 이 그림을 꺾을 수 있는 것은 환급이 사라진 뒤의 이익률, 기존점 기준 4% 줄어든 유럽·중동·아프리카, 전략적 대안을 검토 중인 아시아·태평양, 약 120bp 늘어난 운임비다. 새로운 채널 자체는 공시로 확인되지만 그 채널이 매출과 이익에 얼마를 보탰는지 회사가 따로 숫자로 공개하지 않아 부분 충족으로 본다.",
       "watch": [
-        "4분기 기존점 매출 증가율이 3분기 6% 수준을 지키는지 — 신규 출점이 아니라 수요가 끌고 있는지 가린다",
-        "제3자 채널(프랜차이즈·도매·라이선스) 매출을 회사가 숫자로 공개하는지, 프랜차이즈 점포가 61개에서 늘어나는지",
-        "관세 환급(연간 1.2억 달러)이 빠진 2027 회계연도 영업이익률·주당순이익 가이던스가 두 자릿수 마진을 유지하는지",
-        "재고(10월 말 7.63억 달러)가 매출 증가율보다 빠르게 늘지 않는지 — 프로모션 축소를 이어 갈 수 있는지"
+        "4분기에 보고 매출 증가율과 기존점 기준 증가율의 차이가 더 벌어지는지 — 벌어지면 제3자 채널·신규 출점의 기여가 커졌다는 뜻이다",
+        "관세 환급이 사라지는 다음 회계연도에도 영업이익률이 두 자릿수를 지키는지, 그리고 회사가 환급 제외 기준 이익률을 제시하는지",
+        "유럽·중동·아프리카 기존점 매출이 감소에서 벗어나는지",
+        "아시아·태평양 전략적 대안 검토의 결론과, 그것이 제3자 채널 매출에 미치는 영향",
+        "회사가 새 인접 제품 카테고리나 라이선스 제휴의 구체적 이름·매출 규모를 처음으로 공개하는지"
       ],
-      "sourceGap": "2026-11-24 실적 발표 콜 원고는 유료 벽으로 열지 못했고, 키움증권 리포트는 원문 PDF를 변환할 도구가 없어 요약만 봤다. 3분기 경영진 설명(10-Q)은 아직 공시되지 않아 매출 증가 원인은 2분기 10-Q로 확인했다.",
+      "sourceGap": "실적 발표 콜 원고와 국내 증권사 리포트를 받지 못해, 제3자 채널·신규 카테고리의 매출 규모와 마진을 숫자로 확인하지 못했다",
       "factcheck": {
         "verdict": "pass",
         "removed": [],
@@ -9685,8 +9628,8 @@ window.NDEEP_DATA = {
       },
       "status": "done",
       "v": 2,
-      "researchedOn": "2026-11-25",
-      "asOf": "2026-11-24",
+      "researchedOn": "2026-12-15",
+      "asOf": "2026-12-04",
       "why": "새 공시",
       "docs": [
         {
@@ -9700,13 +9643,19 @@ window.NDEEP_DATA = {
           "filingDate": "2026-08-26"
         },
         {
-          "label": "10-Q 경영진 설명 (2026-09-04)",
-          "url": "https://www.sec.gov/Archives/edgar/data/1018840/000101884026000047/anf-20260801.htm",
-          "filingDate": "2026-09-04"
+          "label": "10-Q 경영진 설명 (2026-12-04)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1018840/000101884026000058/anf-20261031.htm",
+          "filingDate": "2026-12-04"
         }
       ],
       "code33": {
         "rows": [
+          {
+            "periodEnd": "2026-10-31",
+            "revenueYoy": 11.2,
+            "netIncomeYoy": 45.5,
+            "netMargin": 11.4
+          },
           {
             "periodEnd": "2026-08-01",
             "revenueYoy": 4.8,
@@ -9718,22 +9667,27 @@ window.NDEEP_DATA = {
             "revenueYoy": 1.5,
             "netIncomeYoy": -16.5,
             "netMargin": 6
-          },
-          {
-            "periodEnd": "2026-01-31",
-            "revenueYoy": 5.4,
-            "netIncomeYoy": -2.9,
-            "netMargin": 10.3
           }
         ],
         "rising": {
-          "revenue": false,
-          "netIncome": false,
+          "revenue": true,
+          "netIncome": true,
           "netMargin": false
         },
         "all": false
       },
       "quarters": [
+        {
+          "periodEnd": "2026-10-31",
+          "revenue": 1435441000,
+          "netIncome": 164355000,
+          "yoy": {
+            "revenue": 11.2,
+            "profit": 44,
+            "netIncome": 45.5,
+            "priorEnd": "2025-11-01"
+          }
+        },
         {
           "periodEnd": "2026-08-01",
           "revenue": 1266689000,
@@ -9766,24 +9720,13 @@ window.NDEEP_DATA = {
             "netIncome": -2.9,
             "priorEnd": "2025-02-01"
           }
-        },
-        {
-          "periodEnd": "2025-11-01",
-          "revenue": 1290619000,
-          "netIncome": 112995000,
-          "yoy": {
-            "revenue": 6.8,
-            "profit": -13.5,
-            "netIncome": -14.4,
-            "priorEnd": "2024-11-02"
-          }
         }
       ],
       "consensus": {
-        "saleCy": 5.03,
-        "saleNy": 4.48,
-        "epsCy": 29.67,
-        "epsNy": -3.04
+        "saleCy": 6.49,
+        "saleNy": 5.13,
+        "epsCy": 33.32,
+        "epsNy": -1.08
       }
     },
     "HNGE": {
@@ -46770,18 +46713,18 @@ window.NDEEP_DATA = {
     },
     "ZS": {
       "ticker": "ZS",
-      "headline": "AI 보안 신제품군과 Red Canary 인수가 성장을 끌지만, 피인수로 전망은 철회됐다",
+      "headline": "AI 보안 신제품과 Z-Flex 가 매출을 끌지만, 성장률은 20%대로 내려왔다",
       "nVerdict": "충족",
       "drivers": [
         {
-          "what": "좌석 수에 연동되지 않는 신제품군 — Zero Trust SASE·Agentic SecOps·데이터 보안·Security for AI 와 묶음 구매 방식 Z-Flex",
+          "what": "AI 시대 보안 신제품군 — Agentic SecOps(보안 운영 자동화)·Data Security(데이터 보안)·Security for AI(AI 보호). 기존 Zero Trust Exchange 플랫폼 위에 얹어 기존 고객에게 추가로 파는 구조다",
           "kind": "product",
           "stage": "매출 발생 중",
-          "since": "",
+          "since": "2026",
           "basis": [
             {
               "id": "d1-b1",
-              "statement": "회사 창업자 겸 최고경영자는 Zero Trust SASE·Agentic SecOps·데이터 보안·Security for AI 쪽 혁신이 플랫폼 채택을 늘리고 새로운 성장 경로를 만들고 있다고 밝혔다.",
+              "statement": "회사는 Zero Trust SASE·Agentic SecOps·Data Security·Security for AI 네 갈래의 혁신이 플랫폼 채택을 늘리고 새로운 성장 통로를 만들고 있다고 최고경영자 이름으로 적었다.",
               "evidence_level": "sourced",
               "sources": [
                 {
@@ -46797,7 +46740,167 @@ window.NDEEP_DATA = {
             },
             {
               "id": "d1-b2",
-              "statement": "재무책임자는 성장 엔진이 사용자 수 기반을 넘어 넓어지고 있다며 좌석 수에 연동되지 않는 솔루션과 Z-Flex, 대형 거래, 영업 생산성 개선을 이유로 들었다.",
+              "statement": "회사는 기존 ZIA·ZPA 고객에게 Data Security 나 Security for AI 를 새로 파는 것을 추가 판매 방식의 하나로 분류한다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "지스케일러 10-Q 경영진 설명",
+                  "publisher": "지스케일러(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1713683/000171368326000257/zs-20261031.htm",
+                  "date": "2026-12-02",
+                  "quote": "selling a new solution or product, such as selling Data Security or Security for AI solutions to an existing ZIA or ZPA customer, or selling ZIA or ZPA to an existing Zero Trust Branch customer.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "revenueImpact": [
+            {
+              "id": "d1-r1",
+              "statement": "2026 회계연도 4분기 실적 발표 콜에서 회사는 Security for AI 수주가 직전 분기보다 50% 넘게 늘었다고 밝혔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "지스케일러 FY26 4분기 실적 발표 콜 원고",
+                  "publisher": "TradingKey",
+                  "url": "https://www.tradingkey.com/news/transcripts/262150882-tradingkey",
+                  "date": "2026-09-03",
+                  "quote": "Security for AI bookings increased more than 50% sequentially in Q4",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1-r2",
+              "statement": "같은 콜에서 회사는 Zero Trust Everywhere 를 도입한 기업 수가 4분기 말 950곳을 넘어 직전 분기 700여 곳보다 늘었다고 했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "지스케일러 FY26 4분기 실적 발표 콜 원고",
+                  "publisher": "TradingKey",
+                  "url": "https://www.tradingkey.com/news/transcripts/262150882-tradingkey",
+                  "date": "2026-09-03",
+                  "quote": "We exited Q4 with more than 950 Zero Trust Everywhere enterprises versus over 700 in Q3",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "profitImpact": [
+            {
+              "id": "d1-p1",
+              "statement": "1분기 비GAAP(일회성을 뺀 회사 기준) 영업이익률은 24.3% 로 1년 전 21.8% 보다 올랐다 — 다만 회사가 이 개선을 신제품 덕분이라고 적지는 않았다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "지스케일러 실적 보도자료 (2026-11-23)",
+                  "publisher": "지스케일러(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1713683/000119312526470942/d255961dex991.htm",
+                  "date": "2026-11-23",
+                  "quote": "Non-GAAP income from operations was $230.2 million, or 24.3% of revenue, compared to $171.9 million, or 21.8% of revenue, in the first quarter of fiscal year 2026.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1-p2",
+              "statement": "1분기 비GAAP 매출총이익률은 80.8% 로 1년 전 79.9% 보다 소폭 올랐다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "지스케일러 실적 보도자료 (2026-11-23)",
+                  "publisher": "지스케일러(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1713683/000119312526470942/d255961dex991.htm",
+                  "date": "2026-11-23",
+                  "quote": "Gross Margin : GAAP gross margin was 77.1% compared to 76.6%, in the first quarter of fiscal year 2026. Non-GAAP Gross Margin was 80.8% compared to 79.9% in the first quarter of fiscal year 2026.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "expectedGrowth": [
+            {
+              "id": "d1-g1",
+              "statement": "회사가 2026년 9월 내놓은 2027 회계연도 가이던스(회사 전망)는 매출 39.08억~39.38억 달러로 16.6~17.5% 증가였다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "지스케일러 실적 보도자료 (2026-09-03)",
+                  "publisher": "지스케일러(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1713683/000171368326000156/zs-07312026_991.htm",
+                  "date": "2026-09-03",
+                  "quote": "Revenue of approximately $3.908 billion to $3.938 billion, growth of 16.6% to 17.5%.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1-g2",
+              "statement": "같은 전망에서 ARR(연간 반복 매출)은 2027 회계연도 43.96억~44.26억 달러로 약 16.6~17.4% 증가를 제시했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "지스케일러 실적 보도자료 (2026-09-03)",
+                  "publisher": "지스케일러(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1713683/000171368326000156/zs-07312026_991.htm",
+                  "date": "2026-09-03",
+                  "quote": "ARR of $4.396 billion to $4.426 billion, growth of approximately 16.6% to 17.4%.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "counter": [
+            {
+              "id": "d1-c1",
+              "statement": "회사는 크라우드스트라이크 피인수 합의 때문에 1분기 실적 발표 콜을 열지 않고 기존에 내놓은 재무 전망을 철회한다고 밝혔다 — 제품별 설명과 회사 전망이 끊겼다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "지스케일러 실적 보도자료 (2026-11-23)",
+                  "publisher": "지스케일러(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1713683/000119312526470942/d255961dex991.htm",
+                  "date": "2026-11-23",
+                  "quote": "As a result of the announced transaction with CRWD, the Company will not be holding its previously scheduled conference call to discuss its first quarter 2027 results and will not be providing and will be withdrawing its previously issued financial guidance.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1-c2",
+              "statement": "회사는 위험 요인에 신제품 출시 경험이 적다는 점과 신제품이 시장에서 받아들여지지 않을 위험을 직접 적었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "지스케일러 실적 보도자료 (2026-11-23)",
+                  "publisher": "지스케일러(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1713683/000119312526470942/d255961dex991.htm",
+                  "date": "2026-11-23",
+                  "quote": "our limited experience with new products and subscription and support introductions and the risks associated with new products and subscription and support offerings, including the discovery of software bugs; our ability to attract and retain new customers; the failure to timely develop and achieve market acceptance of new products and subscriptions as well as existing products and subscriptions and support",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "what": "Z-Flex — 고객이 한도를 미리 약정하고 필요한 제품을 골라 쓰는 유연 구매 약정. 좌석(사용자) 수가 아닌 사용량 기반 상품 판매를 늘리는 장치다",
+          "kind": "service",
+          "stage": "매출 발생 중",
+          "since": "",
+          "basis": [
+            {
+              "id": "d2-b1",
+              "statement": "최고재무책임자는 성장 동력이 사용자 수를 넘어 넓어지고 있다며 좌석 기반이 아닌 상품의 기여, Z-Flex 의 지속, 기록적인 대형 거래, 영업 생산성 개선을 꼽았다.",
               "evidence_level": "sourced",
               "sources": [
                 {
@@ -46814,133 +46917,51 @@ window.NDEEP_DATA = {
           ],
           "revenueImpact": [
             {
-              "id": "d1-r1",
-              "statement": "2026 회계연도 매출은 6.794억 달러(25%) 늘었고 그중 4.746억 달러가 기존 고객의 사용자 증가와 추가 구독 판매에서 나왔다고 회사가 직접 적었다.",
+              "id": "d2-r1",
+              "statement": "회사는 Z-Flex 가 4분기 총계약금액 7억 7,000만 달러를 넘겼고 직전 분기보다 60% 이상 늘었다고 밝혔다.",
               "evidence_level": "sourced",
               "sources": [
                 {
-                  "title": "지스케일러 10-K 경영진 설명 (2026-09-03)",
-                  "publisher": "지스케일러(SEC 공시)",
-                  "url": "https://www.sec.gov/Archives/edgar/data/1713683/000171368326000157/zs-20260731.htm",
+                  "title": "지스케일러 FY26 4분기 실적 발표 콜 원고",
+                  "publisher": "TradingKey",
+                  "url": "https://www.tradingkey.com/news/transcripts/262150882-tradingkey",
                   "date": "2026-09-03",
-                  "quote": "Revenue increased by $679.4 million , or 25% , in fiscal 2026, compared to fiscal 2025. The change in revenue was driven primarily by an increase in users and sales of additional subscriptions to existing customers, which contributed $474.6 million in additional revenue. The addition of new customers contributed the remaining $204.8 million in additional revenue, driven by acquisition and organic customer growth, as we grew our customer base b y 16% from fiscal 2025 to fiscal 2026 .",
+                  "quote": "Z-Flex generated more than $770 million in Q4 total contract value, up over 60% sequentially",
                   "verified": "ok",
                   "httpStatus": 200
                 }
               ]
             },
             {
-              "id": "d1-r2",
-              "statement": "2026년 10월 31일 기준 이미 계약했지만 아직 매출로 잡지 않은 금액(RPO)은 72.87억 달러로 23% 늘었다.",
+              "id": "d2-r2",
+              "statement": "좌석 수가 아닌 사용량 기반 상품이 신규·추가 연간 계약금액의 약 30% 를 차지했고, Z-Flex 를 쓴 고객의 ARR 은 2026 회계연도에 평균 30% 가까이 늘었다고 회사는 설명했다.",
               "evidence_level": "sourced",
               "sources": [
                 {
-                  "title": "지스케일러 실적 보도자료 (2026-11-23)",
-                  "publisher": "지스케일러(SEC 공시)",
-                  "url": "https://www.sec.gov/Archives/edgar/data/1713683/000119312526470942/d255961dex991.htm",
-                  "date": "2026-11-23",
-                  "quote": "Remaining Performance Obligations of $7,287 million as of October 31, 2026, grew 23%.",
+                  "title": "지스케일러 FY26 4분기 실적 발표 콜 원고",
+                  "publisher": "TradingKey",
+                  "url": "https://www.tradingkey.com/news/transcripts/262150882-tradingkey",
+                  "date": "2026-09-03",
+                  "quote": "Non-seat-based metered offerings generated approximately 30% of new and upsell annual contract value … For fiscal '26, Z-Flex customers saw an ARR uplift averaging nearly 30%",
                   "verified": "ok",
                   "httpStatus": 200
                 }
               ]
             }
           ],
-          "profitImpact": [
-            {
-              "id": "d1-p1",
-              "statement": "2027 회계연도 1분기 비GAAP(일회성을 뺀 회사 기준) 영업이익은 2.302억 달러로 매출의 24.3%였고, 1년 전 1.719억 달러·21.8%에서 올랐다.",
-              "evidence_level": "sourced",
-              "sources": [
-                {
-                  "title": "지스케일러 실적 보도자료 (2026-11-23)",
-                  "publisher": "지스케일러(SEC 공시)",
-                  "url": "https://www.sec.gov/Archives/edgar/data/1713683/000119312526470942/d255961dex991.htm",
-                  "date": "2026-11-23",
-                  "quote": "Income (loss) from operations: GAAP loss from operations was $33.2 million, or 3.5% of revenue, compared to $36.4 million, or 4.6% of revenue, in the first quarter of fiscal year 2026. Non-GAAP income from operations was $230.2 million, or 24.3% of revenue, compared to $171.9 million, or 21.8% of revenue, in the first quarter of fiscal year 2026.",
-                  "verified": "ok",
-                  "httpStatus": 200
-                }
-              ]
-            },
-            {
-              "id": "d1-p2",
-              "statement": "연간으로도 비GAAP 영업이익은 7.671억 달러로 매출의 23%, 1년 전 5.801억 달러·22%에서 개선됐다.",
-              "evidence_level": "sourced",
-              "sources": [
-                {
-                  "title": "지스케일러 실적 보도자료 (2026-09-03)",
-                  "publisher": "지스케일러(SEC 공시)",
-                  "url": "https://www.sec.gov/Archives/edgar/data/1713683/000171368326000156/zs-07312026_991.htm",
-                  "date": "2026-09-03",
-                  "quote": "• Income (loss) from operations: GAAP loss from operations was $133.3 million, or 4% of revenue, compared to $128.5 million, or 5% of revenue, in fiscal 2025. Non-GAAP income from operations was $767.1 million, or 23% of revenue, compared to $580.1 million, or 22% of revenue, in fiscal 2025.",
-                  "verified": "ok",
-                  "httpStatus": 200
-                }
-              ]
-            }
-          ],
-          "expectedGrowth": [
-            {
-              "id": "d1-e1",
-              "statement": "회사가 2026년 9월 내놓은 2027 회계연도 가이던스(회사 전망)는 매출 39.08~39.38억 달러, 16.6~17.5% 성장이었다.",
-              "evidence_level": "sourced",
-              "sources": [
-                {
-                  "title": "지스케일러 실적 보도자료 (2026-09-03)",
-                  "publisher": "지스케일러(SEC 공시)",
-                  "url": "https://www.sec.gov/Archives/edgar/data/1713683/000171368326000156/zs-07312026_991.htm",
-                  "date": "2026-09-03",
-                  "quote": "• Revenue of approximately $3.908 billion to $3.938 billion, growth of 16.6% to 17.5%.",
-                  "verified": "ok",
-                  "httpStatus": 200
-                }
-              ]
-            },
-            {
-              "id": "d1-e2",
-              "statement": "같은 회사 전망에서 2027 회계연도 비GAAP 영업이익은 9.24~9.32억 달러, 약 21% 성장으로 제시됐다.",
-              "evidence_level": "sourced",
-              "sources": [
-                {
-                  "title": "지스케일러 실적 보도자료 (2026-09-03)",
-                  "publisher": "지스케일러(SEC 공시)",
-                  "url": "https://www.sec.gov/Archives/edgar/data/1713683/000171368326000156/zs-07312026_991.htm",
-                  "date": "2026-09-03",
-                  "quote": "• Non-GAAP income from operations of $924 million to $932 million, growth of approximately 21%.",
-                  "verified": "ok",
-                  "httpStatus": 200
-                }
-              ]
-            }
-          ],
+          "profitImpact": [],
+          "expectedGrowth": [],
           "counter": [
             {
-              "id": "d1-c1",
-              "statement": "회사는 크라우드스트라이크와의 거래 발표로 1분기 실적 발표 콜을 열지 않고 기존 전망도 철회한다고 밝혔다.",
+              "id": "d2-c1",
+              "statement": "회사는 경기 불확실성 때문에 고객이 특히 큰 거래를 깐깐하게 보고 승인 절차가 복잡해진다고 적었다 — 대형 약정에 기댄 구조의 약점이다.",
               "evidence_level": "sourced",
               "sources": [
                 {
-                  "title": "지스케일러 실적 보도자료 (2026-11-23)",
+                  "title": "지스케일러 10-Q 경영진 설명",
                   "publisher": "지스케일러(SEC 공시)",
-                  "url": "https://www.sec.gov/Archives/edgar/data/1713683/000119312526470942/d255961dex991.htm",
-                  "date": "2026-11-23",
-                  "quote": "As a result of the announced transaction with CRWD, the Company will not be holding its previously scheduled conference call to discuss its first quarter 2027 results and will not be providing and will be withdrawing its previously issued financial guidance.",
-                  "verified": "ok",
-                  "httpStatus": 200
-                }
-              ]
-            },
-            {
-              "id": "d1-c2",
-              "statement": "회사는 경기 불확실성 속에 특히 대형 거래에서 고객의 심사와 승인 절차가 복잡해지는 것을 보고 있다고 적었다.",
-              "evidence_level": "sourced",
-              "sources": [
-                {
-                  "title": "지스케일러 10-K 경영진 설명 (2026-09-03)",
-                  "publisher": "지스케일러(SEC 공시)",
-                  "url": "https://www.sec.gov/Archives/edgar/data/1713683/000171368326000157/zs-20260731.htm",
-                  "date": "2026-09-03",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1713683/000171368326000257/zs-20261031.htm",
+                  "date": "2026-12-02",
                   "quote": "In response to uncertain economic conditions, we see customer scrutiny of, and complex approval processes for, transactions, particularly larger deals, as customers carefully consider purchasing decisions and require multiple approvals for large expenditures.",
                   "verified": "ok",
                   "httpStatus": 200
@@ -46950,14 +46971,14 @@ window.NDEEP_DATA = {
           ]
         },
         {
-          "what": "Red Canary 인수 — 보안 관제(탐지·대응) 서비스를 사들여 Agentic SecOps 라인을 붙였다",
+          "what": "Red Canary 인수 — 사람이 운영해 주는 위협 탐지·대응(MDR) 서비스를 사들여 Agentic SecOps 로 묶었다",
           "kind": "service",
           "stage": "매출 발생 중",
           "since": "2025",
           "basis": [
             {
-              "id": "d2-b1",
-              "statement": "2026 회계연도 말 ARR(연간 반복 매출) 37.71억 달러 가운데 1.41억 달러가 Red Canary 인수 몫이고, 이를 빼면 ARR 성장률은 25%가 아닌 20%였다.",
+              "id": "d3-b1",
+              "statement": "회사는 4분기 ARR 37.71억 달러 가운데 Red Canary 가 1.41억 달러를 보탰고, 이를 빼면 ARR 증가율이 25% 가 아니라 20% 라고 밝혔다.",
               "evidence_level": "sourced",
               "sources": [
                 {
@@ -46965,7 +46986,7 @@ window.NDEEP_DATA = {
                   "publisher": "지스케일러(SEC 공시)",
                   "url": "https://www.sec.gov/Archives/edgar/data/1713683/000171368326000156/zs-07312026_991.htm",
                   "date": "2026-09-03",
-                  "quote": "• ARR: Grew 25% year over year to $3,771 million, of which $246 million was net new ARR during the fourth quarter of fiscal 2026. Excluding the acquisition of Red Canary, which contributed ARR of $141 million, ARR grew 20% to $3,630 million and net new ARR grew 17%.",
+                  "quote": "ARR: Grew 25% year over year to $3,771 million, of which $246 million was net new ARR during the fourth quarter of fiscal 2026. Excluding the acquisition of Red Canary, which contributed ARR of $141 million, ARR grew 20% to $3,630 million and net new ARR grew 17%.",
                   "verified": "ok",
                   "httpStatus": 200
                 }
@@ -46974,94 +46995,30 @@ window.NDEEP_DATA = {
           ],
           "revenueImpact": [
             {
-              "id": "d2-r1",
-              "statement": "2026 회계연도 매출 33.53억 달러에서 인수 효과를 빼면 32.09억 달러이고, 성장률은 25%에서 20%로 내려간다.",
-              "evidence_level": "sourced",
+              "id": "d3-r1",
+              "statement": "근거 없음(출처에 없는 숫자라 제거됨)",
+              "evidence_level": "no_source",
               "sources": [
                 {
                   "title": "지스케일러 실적 보도자료 (2026-09-03)",
                   "publisher": "지스케일러(SEC 공시)",
                   "url": "https://www.sec.gov/Archives/edgar/data/1713683/000171368326000156/zs-07312026_991.htm",
                   "date": "2026-09-03",
-                  "quote": "• Revenue: Grew 25% year over year to $3,353 million. Excluding the acquisition of Red Canary, Revenue grew 20% to $3,209 million .",
+                  "quote": "Revenue: Grew 25% year over year to $3,353 million. Excluding the acquisition of Red Canary, Revenue grew 20% to $3,209 million .",
                   "verified": "ok",
                   "httpStatus": 200
                 }
-              ]
-            },
-            {
-              "id": "d2-r2",
-              "statement": "2027 회계연도 1분기 신규 순증 ARR 은 1.11억 달러로, 1년 전 Red Canary 가 보탠 9,800만 달러를 조정한 기준으로 22% 늘었다.",
-              "evidence_level": "sourced",
-              "sources": [
-                {
-                  "title": "지스케일러 실적 보도자료 (2026-11-23)",
-                  "publisher": "지스케일러(SEC 공시)",
-                  "url": "https://www.sec.gov/Archives/edgar/data/1713683/000119312526470942/d255961dex991.htm",
-                  "date": "2026-11-23",
-                  "quote": "Annual Recurring Revenue (“ARR”) grew 21% to $3,882 million from $3,204 million in the first quarter of fiscal year 2026. Net new ARR was $111 million and grew 22%, when adjusting for the $98 million net new ARR contribution from the acquisition of Red Canary in the first quarter of fiscal year 2026.",
-                  "verified": "ok",
-                  "httpStatus": 200
-                }
-              ]
+              ],
+              "statementOriginal": "2026 회계연도 매출은 33.53억 달러로 25% 늘었지만, Red Canary 를 빼면 32.09억 달러로 20% 증가였다 — 성장률 5%p 가 인수에서 나왔다는 뜻이다.",
+              "stripped": true
             }
           ],
-          "profitImpact": [
-            {
-              "id": "d2-p1",
-              "statement": "인수에 딸린 주식보상 비용이 2026 회계연도 5,740만 달러로 2025년 3,310만 달러보다 늘어 회계 기준 이익을 눌렀다.",
-              "evidence_level": "sourced",
-              "sources": [
-                {
-                  "title": "지스케일러 10-K 경영진 설명 (2026-09-03)",
-                  "publisher": "지스케일러(SEC 공시)",
-                  "url": "https://www.sec.gov/Archives/edgar/data/1713683/000171368326000157/zs-20260731.htm",
-                  "date": "2026-09-03",
-                  "quote": "(1) Includes acquisition-related stock-based compensation expense and related payroll taxes of $57.4 million, $33.1 million and $17.7 million for fiscal 2026, fiscal 2025 and fiscal 2024, respectively.",
-                  "verified": "ok",
-                  "httpStatus": 200
-                }
-              ]
-            },
-            {
-              "id": "d2-p2",
-              "statement": "2027 회계연도 1분기 회계 기준(GAAP) 순손실은 2,740만 달러로 1년 전 1,160만 달러보다 커졌고, 회사 기준 순이익은 2.084억 달러였다.",
-              "evidence_level": "sourced",
-              "sources": [
-                {
-                  "title": "지스케일러 실적 보도자료 (2026-11-23)",
-                  "publisher": "지스케일러(SEC 공시)",
-                  "url": "https://www.sec.gov/Archives/edgar/data/1713683/000119312526470942/d255961dex991.htm",
-                  "date": "2026-11-23",
-                  "quote": "Net income (loss): GAAP net loss was $27.4 million, compared to $11.6 million in the first quarter of fiscal year 2026. Non-GAAP net income was $208.4 million, compared to $159.5 million in the first quarter of fiscal year 2026.",
-                  "verified": "ok",
-                  "httpStatus": 200
-                }
-              ]
-            }
-          ],
-          "expectedGrowth": [
-            {
-              "id": "d2-e1",
-              "statement": "회사가 제시했던 2027 회계연도 ARR 전망은 43.96~44.26억 달러, 16.6~17.4% 성장이었다.",
-              "evidence_level": "sourced",
-              "sources": [
-                {
-                  "title": "지스케일러 실적 보도자료 (2026-09-03)",
-                  "publisher": "지스케일러(SEC 공시)",
-                  "url": "https://www.sec.gov/Archives/edgar/data/1713683/000171368326000156/zs-07312026_991.htm",
-                  "date": "2026-09-03",
-                  "quote": "• ARR of $4.396 billion to $4.426 billion, growth of approximately 16.6% to 17.4%.",
-                  "verified": "ok",
-                  "httpStatus": 200
-                }
-              ]
-            }
-          ],
+          "profitImpact": [],
+          "expectedGrowth": [],
           "counter": [
             {
-              "id": "d2-c1",
-              "statement": "2027 회계연도 1분기 ARR 은 38.82억 달러로 1년 전 32.04억 달러에서 21% 늘어, 인수가 보태 준 몫이 빠지며 증가율이 낮아졌다.",
+              "id": "d3-c1",
+              "statement": "1분기 순증 ARR 1.11억 달러는 전년 1분기 Red Canary 기여분 9,800만 달러를 감안해야 22% 증가가 된다 — 인수 효과가 한 바퀴 돌면서 외형 증가율이 내려가는 구간이다.",
               "evidence_level": "sourced",
               "sources": [
                 {
@@ -47070,22 +47027,6 @@ window.NDEEP_DATA = {
                   "url": "https://www.sec.gov/Archives/edgar/data/1713683/000119312526470942/d255961dex991.htm",
                   "date": "2026-11-23",
                   "quote": "Annual Recurring Revenue (“ARR”) grew 21% to $3,882 million from $3,204 million in the first quarter of fiscal year 2026. Net new ARR was $111 million and grew 22%, when adjusting for the $98 million net new ARR contribution from the acquisition of Red Canary in the first quarter of fiscal year 2026.",
-                  "verified": "ok",
-                  "httpStatus": 200
-                }
-              ]
-            },
-            {
-              "id": "d2-c2",
-              "statement": "회사는 신제품·신규 구독 서비스 경험이 많지 않다는 점과 소프트웨어 결함 발견 위험을 공시에 적었다.",
-              "evidence_level": "sourced",
-              "sources": [
-                {
-                  "title": "지스케일러 실적 보도자료 (2026-09-03)",
-                  "publisher": "지스케일러(SEC 공시)",
-                  "url": "https://www.sec.gov/Archives/edgar/data/1713683/000171368326000156/zs-07312026_991.htm",
-                  "date": "2026-09-03",
-                  "quote": "our limited experience with new products and subscription and support introductions and the risks associated with new products and subscription and support offerings, including the discovery of software bugs",
                   "verified": "ok",
                   "httpStatus": 200
                 }
@@ -47094,12 +47035,12 @@ window.NDEEP_DATA = {
           ]
         }
       ],
-      "growthLink": "코드 33 은 최근 3분기 매출 증가율이 조금씩 낮아지는 반면 순이익률은 꾸준히 개선되는 모습을 보여 준다. 매출 쪽 둔화는 회사 설명과 맞아떨어진다 — Red Canary 를 빼면 2026 회계연도 매출 성장률이 25%에서 20%로 내려가고, 1분기 ARR 증가율도 21%까지 내려왔기 때문에 인수가 보태 준 몫이 빠지는 구간이다. 이익률 개선은 비GAAP 영업이익률이 연간 22%에서 23%로, 1분기에는 21.8%에서 24.3%로 오른 것과 같은 방향이며, 회사는 매출 증가의 대부분(4.746억 달러)이 기존 고객의 사용자 증가와 추가 구독에서 왔다고 적었다.",
+      "growthLink": "코드 33 이 잰 매출 증가율은 25.4% → 24.9% → 20.5% 로 세 분기 연속 내려왔고, 순이익률은 -1.6% → -0.4% → -2.9% 로 적자를 벗어나지 못했다. 10-Q 경영진 설명은 1분기 매출 증가 1.612억 달러 가운데 1.197억 달러가 기존 고객의 사용자 증가와 추가 구독에서 왔다고 적었다 — 지금의 성장은 새 제품 자체보다 그 제품을 기존 고객에게 얹어 파는 데서 나온다. 증가율이 꺾인 쪽은 Red Canary 인수 기여가 전년 기준에 들어온 영향이 크다(1분기 순증 ARR 1.11억 달러는 전년 기여분 9,800만 달러를 감안해야 22% 증가).",
       "quality": {
         "newProduct": [
           {
             "id": "q1-1",
-            "statement": "회사는 Zero Trust SASE·Agentic SecOps·데이터 보안·Security for AI 혁신이 플랫폼 채택을 늘리고 새 성장 경로를 만들고 있다고 설명한다.",
+            "statement": "회사는 Zero Trust SASE·Agentic SecOps·Data Security·Security for AI 네 갈래의 혁신이 플랫폼 채택을 늘리고 새 성장 통로를 만들고 있다고 밝혔다.",
             "evidence_level": "sourced",
             "sources": [
               {
@@ -47117,15 +47058,15 @@ window.NDEEP_DATA = {
         "marketShare": [
           {
             "id": "q2-1",
-            "statement": "고객 수는 2026년 7월 말 약 11,000곳으로 1년 전 9,400곳에서 늘었고, 포브스 글로벌 2000 기업의 40% 이상이 고객이다.",
+            "statement": "고객 수는 2026 회계연도 말 약 1만 1,000곳으로 1년 전 9,400곳에서 늘었고, 포브스 글로벌 2000 기업의 40% 이상을 고객으로 두고 있다고 회사는 적었다.",
             "evidence_level": "sourced",
             "sources": [
               {
-                "title": "지스케일러 10-K 경영진 설명 (2026-09-03)",
+                "title": "지스케일러 10-Q 경영진 설명",
                 "publisher": "지스케일러(SEC 공시)",
-                "url": "https://www.sec.gov/Archives/edgar/data/1713683/000171368326000157/zs-20260731.htm",
-                "date": "2026-09-03",
-                "quote": "As of July 31, 2026, 2025 and 2024, we had approximately 11,000, 9,400 and 8,650 customers, respectively, across all major geographies and industries. As of July 31, 2026, we had over 40% of the Forbes Global 2000 as customers.",
+                "url": "https://www.sec.gov/Archives/edgar/data/1713683/000171368326000257/zs-20261031.htm",
+                "date": "2026-12-02",
+                "quote": "As of July 31, 2026 and 2025, we had approximately 11,000 and 9,400 customers, respectively, across all major geographies and industries. As of July 31, 2026, we had over 40% of the Forbes Global 2000 as customers.",
                 "verified": "ok",
                 "httpStatus": 200
               }
@@ -47133,14 +47074,14 @@ window.NDEEP_DATA = {
           },
           {
             "id": "q2-2",
-            "statement": "회사는 점유율을 더 가져올 여지가 크다고 보고 영업·마케팅에 계속 많이 투자할 계획이라고 밝혔다.",
+            "statement": "회사는 아직 점유율을 더 가져올 여지가 크다고 보고 영업·마케팅에 계속 많이 투자하겠다고 밝혔다.",
             "evidence_level": "sourced",
             "sources": [
               {
-                "title": "지스케일러 10-K 경영진 설명 (2026-09-03)",
+                "title": "지스케일러 10-Q 경영진 설명",
                 "publisher": "지스케일러(SEC 공시)",
-                "url": "https://www.sec.gov/Archives/edgar/data/1713683/000171368326000157/zs-20260731.htm",
-                "date": "2026-09-03",
+                "url": "https://www.sec.gov/Archives/edgar/data/1713683/000171368326000257/zs-20261031.htm",
+                "date": "2026-12-02",
                 "quote": "We believe that we have significant room to capture additional market share and intend to continue to invest significantly in sales and marketing to engage our prospective customers, increase brand awareness, further leverage our channel partnerships and drive adoption of our solution.",
                 "verified": "ok",
                 "httpStatus": 200
@@ -47151,15 +47092,31 @@ window.NDEEP_DATA = {
         "marketStructure": [
           {
             "id": "q3-1",
-            "statement": "회사는 200곳 넘는 공개 데이터센터를 바탕으로 자사 플랫폼이 세계에서 가장 큰 인라인 클라우드 보안 플랫폼이라고 설명한다.",
+            "statement": "회사는 전 세계 200곳이 넘는 공용 서비스 거점과 수천 개의 사설 거점을 깔아 둔 자사 플랫폼을 세계에서 가장 큰 인라인 클라우드 보안 플랫폼이라고 설명한다 — 같은 규모를 깔려면 큰 설비 투자가 필요하다.",
             "evidence_level": "sourced",
             "sources": [
               {
-                "title": "지스케일러 실적 보도자료 (2026-09-03)",
+                "title": "지스케일러 실적 보도자료 (2026-11-23)",
                 "publisher": "지스케일러(SEC 공시)",
-                "url": "https://www.sec.gov/Archives/edgar/data/1713683/000171368326000156/zs-07312026_991.htm",
-                "date": "2026-09-03",
-                "quote": "Distributed across over 200 public data centers globally and thousands of private sites at the edge, the SASE-based Zero Trust Exchange is the world’s largest in-line cloud security platform.",
+                "url": "https://www.sec.gov/Archives/edgar/data/1713683/000119312526470942/d255961dex991.htm",
+                "date": "2026-11-23",
+                "quote": "Distributed across 200+ public service locations globally and thousands of private sites at the edge, the SASE-based Zero Trust Exchange is the world’s largest in-line cloud security platform.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "q3-2",
+            "statement": "다만 회사 스스로 네트워크 보안 시장의 기술 변화가 빠르고 경쟁력 유지가 위험 요인이라고 적었다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "지스케일러 실적 보도자료 (2026-11-23)",
+                "publisher": "지스케일러(SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1713683/000119312526470942/d255961dex991.htm",
+                "date": "2026-11-23",
+                "quote": "rapidly evolving technological developments in the market for network security products and subscription and support offerings and our ability to remain competitive; length of sales cycles",
                 "verified": "ok",
                 "httpStatus": 200
               }
@@ -47169,15 +47126,15 @@ window.NDEEP_DATA = {
         "salesMargin": [
           {
             "id": "q4-1",
-            "statement": "기존 ZIA·ZPA 고객에게 데이터 보안이나 Security for AI 를 파는 식으로 고객 한 곳당 매출을 늘리고 있다고 회사가 설명한다.",
+            "statement": "회사는 기존 고객에게 사용자·서비스를 넓히고, 더 비싼 기능으로 올리고, 새 제품을 얹어 파는 세 가지 방식으로 추가 매출을 만든다고 설명했다.",
             "evidence_level": "sourced",
             "sources": [
               {
-                "title": "지스케일러 10-K 경영진 설명 (2026-09-03)",
+                "title": "지스케일러 10-Q 경영진 설명",
                 "publisher": "지스케일러(SEC 공시)",
-                "url": "https://www.sec.gov/Archives/edgar/data/1713683/000171368326000157/zs-20260731.htm",
-                "date": "2026-09-03",
-                "quote": "• selling a new solution or product, such as selling Data security or Security for AI solutions to an existing ZIA or ZPA customer, or selling ZIA or ZPA to an existing Zero Trust Branch customer.",
+                "url": "https://www.sec.gov/Archives/edgar/data/1713683/000171368326000257/zs-20261031.htm",
+                "date": "2026-12-02",
+                "quote": "expanding deployment of our cloud platform to cover additional users and services; • upgrading to more advanced capabilities; including AI-enabled features; and • selling a new solution or product, such as selling Data Security or Security for AI solutions to an existing ZIA or ZPA customer, or selling ZIA or ZPA to an existing Zero Trust Branch customer.",
                 "verified": "ok",
                 "httpStatus": 200
               }
@@ -47185,7 +47142,7 @@ window.NDEEP_DATA = {
           },
           {
             "id": "q4-2",
-            "statement": "1분기 매출총이익률은 회계 기준 77.1%로 1년 전 76.6%에서, 회사 기준 80.8%로 79.9%에서 올랐다.",
+            "statement": "이미 계약했지만 아직 매출로 잡지 않은 금액(RPO)은 10월 말 72.87억 달러로 23% 늘었다.",
             "evidence_level": "sourced",
             "sources": [
               {
@@ -47193,7 +47150,7 @@ window.NDEEP_DATA = {
                 "publisher": "지스케일러(SEC 공시)",
                 "url": "https://www.sec.gov/Archives/edgar/data/1713683/000119312526470942/d255961dex991.htm",
                 "date": "2026-11-23",
-                "quote": "Gross Margin : GAAP gross margin was 77.1% compared to 76.6%, in the first quarter of fiscal year 2026. Non-GAAP Gross Margin was 80.8% compared to 79.9% in the first quarter of fiscal year 2026.",
+                "quote": "Remaining Performance Obligations of $7,287 million as of October 31, 2026, grew 23%.",
                 "verified": "ok",
                 "httpStatus": 200
               }
@@ -47203,15 +47160,15 @@ window.NDEEP_DATA = {
         "costProductivity": [
           {
             "id": "q5-1",
-            "statement": "고객이 플랫폼을 더 많이 쓰면서 규모의 경제 효과를 계속 볼 것으로 본다고 회사가 적었다.",
+            "statement": "서버·네트워크 장비의 감가상각 기간을 5년에서 6년으로 늘려 2027 회계연도부터 매출원가 증가를 일부 상쇄했다.",
             "evidence_level": "sourced",
             "sources": [
               {
-                "title": "지스케일러 10-K 경영진 설명 (2026-09-03)",
+                "title": "지스케일러 10-Q 경영진 설명",
                 "publisher": "지스케일러(SEC 공시)",
-                "url": "https://www.sec.gov/Archives/edgar/data/1713683/000171368326000157/zs-20260731.htm",
-                "date": "2026-09-03",
-                "quote": "However, we expect to continue to benefit from economies of scale as our customers increase the use of our cloud platform.",
+                "url": "https://www.sec.gov/Archives/edgar/data/1713683/000171368326000257/zs-20261031.htm",
+                "date": "2026-12-02",
+                "quote": "The remainder of the increase was primarily attributable to depreciation and employee-related costs, partially offset by the impact of the change in useful life of servers, network equipment and related infrastructure from five to six years, effective beginning in fiscal 2027.",
                 "verified": "ok",
                 "httpStatus": 200
               }
@@ -47219,7 +47176,7 @@ window.NDEEP_DATA = {
           },
           {
             "id": "q5-2",
-            "statement": "운영을 간소화하고 인력·역할·프로젝트를 전략 우선순위에 맞추는 구조조정 계획에 따라 퇴직 관련 비용을 쓰고 있다.",
+            "statement": "회사는 조직을 간소화하고 인력·역할·프로젝트를 전략 우선순위에 맞추는 구조조정 계획에 따른 퇴직 비용을 따로 잡고 있다.",
             "evidence_level": "sourced",
             "sources": [
               {
@@ -47235,14 +47192,14 @@ window.NDEEP_DATA = {
           }
         ]
       },
-      "narrative": "새로운 것은 두 가지다. 첫째는 사용자(좌석) 수에 따라 돈을 받지 않는 신제품군 — Zero Trust SASE, Agentic SecOps, 데이터 보안, Security for AI — 와 묶음 구매 방식 Z-Flex 이고, 회사는 이 혁신이 플랫폼 채택을 늘리고 새 성장 경로를 만들고 있다고 설명한다. 둘째는 보안 관제 업체 Red Canary 인수로, 2026 회계연도 ARR(연간 반복 매출) 37.71억 달러 중 1.41억 달러가 여기서 나왔고 이를 빼면 성장률이 25%에서 20%로 내려간다. 매출 쪽 숫자는 기존 고객 확장이 중심이다 — 2026 회계연도 매출 증가분 6.794억 달러 가운데 4.746억 달러가 기존 고객의 사용자 증가와 추가 구독에서 왔고, 이미 계약했지만 아직 매출로 잡지 않은 금액(RPO)은 72.87억 달러로 23% 늘었다. 이익은 회사 기준으로는 분명히 좋아졌다 — 비GAAP 영업이익률이 연간 22%에서 23%로, 2027 회계연도 1분기에는 21.8%에서 24.3%로 올랐다. 다만 회계 기준으로는 여전히 적자로, 1분기 순손실이 2,740만 달러로 1년 전 1,160만 달러보다 커졌고 인수에 딸린 주식보상 비용도 5,740만 달러로 늘었다. 기대 성장률은 회사가 2026년 9월에 내놓은 2027 회계연도 전망이 기준이었다 — 매출 39.08~39.38억 달러(16.6~17.5% 성장), 비GAAP 영업이익 9.24~9.32억 달러(약 21% 성장). 그런데 이 그림을 가장 크게 흔든 것은 경쟁이 아니라 지배구조다. 회사는 크라우드스트라이크와의 거래 발표로 1분기 실적 발표 콜을 열지 않고 기존 전망도 철회했다. 성장 자체의 위험은 두 가지로, 인수가 보태 준 몫이 빠지며 1분기 ARR 증가율이 21%로 내려왔고, 회사는 대형 거래에서 고객 승인 절차가 복잡해지는 것을 보고 있다고 적었다.",
+      "narrative": "지스케일러의 새로운 것은 AI 시대 보안 제품군이다 — 회사는 Zero Trust SASE·Agentic SecOps·Data Security·Security for AI 네 갈래의 혁신이 플랫폼 채택을 늘리고 새 성장 통로를 만들고 있다고 실적 보도자료에 직접 적었다. 2026 회계연도 4분기 실적 발표 콜에서 회사는 Security for AI 수주가 직전 분기보다 50% 넘게 늘었고, Zero Trust Everywhere 도입 기업이 950곳을 넘어 직전 분기 700여 곳에서 늘었다고 밝혔다. 두 번째 동력은 Z-Flex 라는 유연 구매 약정으로, 4분기 총계약금액이 7억 7,000만 달러를 넘고 직전 분기보다 60% 이상 늘었으며 이용 고객의 ARR(연간 반복 매출)은 2026 회계연도에 평균 30% 가까이 올랐다. 좌석 수가 아닌 사용량 기반 상품이 신규·추가 연간 계약금액의 약 30% 를 차지해, 사용자 수에만 기대던 구조에서 벗어나고 있다. 세 번째는 2025년 인수한 Red Canary 로, 2026 회계연도 매출 33.53억 달러(25% 증가)에서 이를 빼면 32.09억 달러·20% 증가였다 — 성장률의 5%p 가 인수에서 나왔다는 뜻이다. 이익 쪽은 아직 회사 기준에서만 좋아진다: 1분기 비GAAP(일회성을 뺀 회사 기준) 영업이익률은 24.3% 로 1년 전 21.8% 보다 올랐지만 회계 기준(GAAP)으로는 여전히 적자다. 기대 성장률은 회사가 2026년 9월 내놓은 2027 회계연도 전망으로 매출 39.08억~39.38억 달러, 16.6~17.5% 증가 — 20% 대에서 한 단계 내려온 숫자다. 그런데 이 전망은 11월 크라우드스트라이크 피인수 합의와 함께 회사가 철회했고 실적 발표 콜도 열지 않아, 제품별 숫자를 회사 입으로 확인할 통로가 끊겼다. 꺾을 수 있는 것은 세 가지다 — 인수 효과가 한 바퀴 돌며 드러나는 자체 성장률 둔화, 경기 불확실성 때문에 큰 거래의 승인 절차가 복잡해지는 것, 그리고 합병 심사 결과다. 회사 스스로도 신제품 출시 경험이 적다는 점과 신제품이 시장에서 받아들여지지 않을 위험을 위험 요인에 적어 두었다.",
       "watch": [
-        "인수가 보태 준 몫이 빠진 뒤의 신규 순증 ARR — 1.11억 달러 수준을 유지하거나 늘면 신제품군이 받쳐 준다는 뜻이고, 줄면 성장은 인수 효과였다는 쪽이다",
-        "좌석 수에 연동되지 않는 솔루션·Z-Flex 의 기여를 금액이나 비중으로 공개하는지 — 지금은 '강한 기여'라는 말만 있고 숫자가 없다",
-        "비GAAP 영업이익률이 1분기 24.3%에서 더 오르는지, 아니면 데이터센터 투자 확대로 내려가는지",
-        "크라우드스트라이크 거래의 진행 — 전망 철회가 이어지는 동안 회사 실적 공시만 남으므로, 거래가 깨지면 철회된 2027 회계연도 전망(매출 16.6~17.5% 성장)이 다시 기준이 되는지"
+        "Red Canary 효과가 빠진 자체 ARR 증가율이 20% 선에서 버티는지 — 1분기 ARR 증가율은 이미 21% 로 내려왔다",
+        "Security for AI·Z-Flex 수주가 다음 분기에도 늘어 실제 ARR·매출로 들어오는지 (합병으로 실적 발표 콜이 없으면 10-Q 에서만 확인 가능)",
+        "GAAP 적자가 좁혀지는지 — 1분기는 세금 부담과 주식보상이 늘며 순손실이 커졌다",
+        "크라우드스트라이크 합병의 규제 심사 진행 상황과 종결 시점(회사는 2028 회계연도 상반기를 목표로 제시)"
       ],
-      "sourceGap": "크라우드스트라이크 피인수 발표로 2027 회계연도 1분기 실적 발표 콜이 열리지 않아 경영진 설명 원고를 읽지 못했고, 제품·부문별 매출 표와 국내 증권사 리포트도 없었다.",
+      "sourceGap": "크라우드스트라이크 피인수 때문에 2027 회계연도 1분기 실적 발표 콜이 취소돼 최신 분기의 제품별 설명을 회사 입으로 듣지 못했고, 국내 증권사 리포트·원문 PDF 도 없었다 — Z-Flex·Security for AI 수치는 2026-09-03 콜 원고(제3자 사이트)에서만 확인했다.",
       "factcheck": {
         "verdict": "pass",
         "removed": [],
@@ -47250,8 +47207,8 @@ window.NDEEP_DATA = {
       },
       "status": "done",
       "v": 2,
-      "researchedOn": "2026-12-01",
-      "asOf": "2026-11-23",
+      "researchedOn": "2026-12-15",
+      "asOf": "2026-12-02",
       "why": "새 공시",
       "docs": [
         {
@@ -47265,13 +47222,19 @@ window.NDEEP_DATA = {
           "filingDate": "2026-09-03"
         },
         {
-          "label": "10-K 경영진 설명 (2026-09-03)",
-          "url": "https://www.sec.gov/Archives/edgar/data/1713683/000171368326000157/zs-20260731.htm",
-          "filingDate": "2026-09-03"
+          "label": "10-Q 경영진 설명 (2026-12-02)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1713683/000171368326000257/zs-20261031.htm",
+          "filingDate": "2026-12-02"
         }
       ],
       "code33": {
         "rows": [
+          {
+            "periodEnd": "2026-10-31",
+            "revenueYoy": 20.5,
+            "netIncomeYoy": -136.2,
+            "netMargin": -2.9
+          },
           {
             "periodEnd": "2026-07-31",
             "revenueYoy": 24.9,
@@ -47283,22 +47246,27 @@ window.NDEEP_DATA = {
             "revenueYoy": 25.4,
             "netIncomeYoy": -236.6,
             "netMargin": -1.6
-          },
-          {
-            "periodEnd": "2026-01-31",
-            "revenueYoy": 25.9,
-            "netIncomeYoy": -344.2,
-            "netMargin": -4.2
           }
         ],
         "rising": {
           "revenue": false,
-          "netIncome": true,
-          "netMargin": true
+          "netIncome": false,
+          "netMargin": false
         },
         "all": false
       },
       "quarters": [
+        {
+          "periodEnd": "2026-10-31",
+          "revenue": 949326000,
+          "netIncome": -27435000,
+          "yoy": {
+            "revenue": 20.5,
+            "profit": 8.6,
+            "netIncome": -136.2,
+            "priorEnd": "2025-10-31"
+          }
+        },
         {
           "periodEnd": "2026-07-31",
           "revenue": 898185000,
@@ -47331,24 +47299,13 @@ window.NDEEP_DATA = {
             "netIncome": -344.2,
             "priorEnd": "2025-01-31"
           }
-        },
-        {
-          "periodEnd": "2025-10-31",
-          "revenue": 788112000,
-          "netIncome": -11615000,
-          "yoy": {
-            "revenue": 25.5,
-            "profit": -18.6,
-            "netIncome": 3.6,
-            "priorEnd": "2024-10-31"
-          }
         }
       ],
       "consensus": {
-        "saleCy": 17.68,
-        "saleNy": 16.51,
-        "epsCy": 17.99,
-        "epsNy": 14.47
+        "saleCy": 17.69,
+        "saleNy": 16.46,
+        "epsCy": 18.06,
+        "epsNy": 14.45
       }
     },
     "BLK": {
@@ -81597,36 +81554,24 @@ window.NDEEP_DATA = {
       }
     },
     "DOCU": {
-      "ticker": "DOCU",
-      "headline": "AI 계약관리 플랫폼 IAM 이 ARR 비중 15%를 넘기며 매출 재가속을 끌고 있다",
-      "nVerdict": "충족",
       "drivers": [
         {
-          "what": "IAM(Intelligent Agreement Management, 지능형 계약 관리) 플랫폼 — 전자서명 한 건을 받던 사업을 계약 작성·체결·보관·실행 전 과정을 다루는 AI 기반 플랫폼으로 넓힌 제품군",
+          "what": "IAM(Intelligent Agreement Management, 계약 통합 관리) — 서명 한 건이 아니라 회사 안의 계약서 전체를 한 저장소에 모아 검색·분석하고 업무 흐름까지 자동화하는 AI 기반 플랫폼",
           "kind": "product",
-          "stage": "매출 발생 중",
+          "stage": "이익 기여 중",
           "since": "2024-04",
           "basis": [
             {
               "id": "d1b1",
-              "statement": "IAM 플랫폼이 전체 ARR(연간 반복 매출)에서 차지하는 비중은 1월 말 10.8%, 4월 말 12.6%, 7월 말 15.1%로 두 분기 연속 올랐다.",
+              "statement": "회사는 장기 전략의 첫째로 IAM을 끝에서 끝까지 이어지는 플랫폼으로 바꾸는 것을, 둘째로 IAM을 'AI 에이전트가 일하는 기업의 계약 계층'으로 세우는 것을 들고 있다.",
               "evidence_level": "sourced",
               "sources": [
                 {
-                  "title": "도큐사인 실적 보도자료 (2026-09-03)",
-                  "publisher": "도큐사인 (SEC 공시)",
-                  "url": "https://www.sec.gov/Archives/edgar/data/1261333/000126133326000088/q227ex-991er.htm",
-                  "date": "2026-09-03",
-                  "quote": "Intelligent Agreement Management (“IAM”) represented 15.1% of our total Annual Recurring Revenue (“ARR”) as of July 31, 2026, compared to 12.6% of our total ARR as of April 30, 2026 .",
-                  "verified": "ok",
-                  "httpStatus": 200
-                },
-                {
                   "title": "도큐사인 10-Q 경영진 설명",
-                  "publisher": "도큐사인 (SEC 공시)",
-                  "url": "https://www.sec.gov/Archives/edgar/data/1261333/000126133326000099/docu-20260731.htm",
-                  "date": "2026-09-04",
-                  "quote": "IAM represented 15.1% of our total ARR as of July 31, 2026, and 10.8% of our total ARR as of January 31, 2026 .",
+                  "publisher": "Docusign, Inc. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1261333/000126133326000112/docu-20261031.htm",
+                  "date": "2026-12-04",
+                  "quote": "The first is to transform IAM into an end-to-end platform for customers. … Our second priority is to expand our AI data and innovation advantage by establishing IAM as the agreement layer for the agentic enterprise.",
                   "verified": "ok",
                   "httpStatus": 200
                 }
@@ -81634,15 +81579,15 @@ window.NDEEP_DATA = {
             },
             {
               "id": "d1b2",
-              "statement": "회사는 IAM 을 계약을 실제로 실행하는 시스템으로 만들겠다고 했고, 이번 분기에 AI 에이전트가 계약 업무를 처음부터 끝까지 수행했다고 밝혔다.",
+              "statement": "회사는 3분기 실적을 내면서 매출·ARR(연간 반복 매출)·IAM이 ARR에서 차지하는 비중 가이던스(회사가 내놓은 전망)를 한꺼번에 올렸다.",
               "evidence_level": "sourced",
               "sources": [
                 {
-                  "title": "도큐사인 실적 보도자료 (2026-09-03)",
-                  "publisher": "도큐사인 (SEC 공시)",
-                  "url": "https://www.sec.gov/Archives/edgar/data/1261333/000126133326000088/q227ex-991er.htm",
-                  "date": "2026-09-03",
-                  "quote": "“Docusign is raising its outlook as AI accelerates momentum across the business,” said Allan Thygesen, CEO of Docusign. \"We said IAM would be the agreement system of action, and this quarter we delivered. Our AI agents are now securely executing contract workflows end-to-end, and the IAM platform also ingested a record volume of agreements.”",
+                  "title": "도큐사인 실적 보도자료 (2026-12-03)",
+                  "publisher": "Docusign, Inc. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1261333/000126133326000108/q327ex-991er.htm",
+                  "date": "2026-12-03",
+                  "quote": "Docusign Announces Third Quarter Fiscal 2027 Financial Results; Company Increases Fiscal Year 2027 Guidance for Revenue, ARR and IAM's Percentage of Total ARR",
                   "verified": "ok",
                   "httpStatus": 200
                 }
@@ -81652,15 +81597,15 @@ window.NDEEP_DATA = {
           "revenueImpact": [
             {
               "id": "d1r1",
-              "statement": "2분기 매출은 8.757억 달러로 1년 전보다 9% 늘었고, 그 안에 환율 효과가 약 1.3%p 들어 있다.",
+              "statement": "IAM은 2026년 10월 31일 기준 전체 ARR(연간 반복 매출)의 17.4%로, 석 달 전 15.1%에서 올라갔다.",
               "evidence_level": "sourced",
               "sources": [
                 {
-                  "title": "도큐사인 실적 보도자료 (2026-09-03)",
-                  "publisher": "도큐사인 (SEC 공시)",
-                  "url": "https://www.sec.gov/Archives/edgar/data/1261333/000126133326000088/q227ex-991er.htm",
-                  "date": "2026-09-03",
-                  "quote": "▪ Revenue was $875.7 million, a 9% year-over-year increase including a benefit of approximately 1.3% from the impact of foreign exchange rates .",
+                  "title": "도큐사인 실적 보도자료 (2026-12-03)",
+                  "publisher": "Docusign, Inc. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1261333/000126133326000108/q327ex-991er.htm",
+                  "date": "2026-12-03",
+                  "quote": "Intelligent Agreement Management (“IAM”) represented 17.4% of our total Annual Recurring Revenue (“ARR”) as of October 31, 2026, compared to 15.1% of our total ARR as of July 31, 2026 .",
                   "verified": "ok",
                   "httpStatus": 200
                 }
@@ -81668,15 +81613,15 @@ window.NDEEP_DATA = {
             },
             {
               "id": "d1r2",
-              "statement": "회사는 2분기 매출이 7,510만 달러(9%) 늘어난 이유를 상업·대기업 고객과 디지털 판매 경로의 매출 확대라고 설명한다.",
+              "statement": "같은 비중이 회계연도 시작 시점인 2026년 1월 31일에는 10.8%였으니, 세 분기 만에 17.4%까지 올라온 셈이다.",
               "evidence_level": "sourced",
               "sources": [
                 {
                   "title": "도큐사인 10-Q 경영진 설명",
-                  "publisher": "도큐사인 (SEC 공시)",
-                  "url": "https://www.sec.gov/Archives/edgar/data/1261333/000126133326000099/docu-20260731.htm",
-                  "date": "2026-09-04",
-                  "quote": "Revenue increased by $75.1 million, or 9%, in the three months ended July 31, 2026 and by $141.7 million, or 9%, in the six months ended July 31, 2026. The increase was primarily due to the expansion of revenue from our commercial and enterprise accounts, as well as our digital channel.",
+                  "publisher": "Docusign, Inc. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1261333/000126133326000112/docu-20261031.htm",
+                  "date": "2026-12-04",
+                  "quote": "IAM represented 17.4% of our total ARR as of October 31, 2026, and 10.8% of our total ARR as of January 31, 2026 .",
                   "verified": "ok",
                   "httpStatus": 200
                 }
@@ -81686,15 +81631,15 @@ window.NDEEP_DATA = {
           "profitImpact": [
             {
               "id": "d1p1",
-              "statement": "영업이익률은 회계 기준(GAAP)으로 1년 전 8.1%에서 13.4%로, 일회성을 뺀 회사 기준(비GAAP)으로는 29.8%에서 31.6%로 올랐다.",
+              "statement": "3분기 GAAP(회계 기준) 영업이익률은 15.6%로 1년 전 10.4%에서 올랐고, 매출총이익률도 80.6%로 79.2%보다 높아졌다.",
               "evidence_level": "sourced",
               "sources": [
                 {
-                  "title": "도큐사인 실적 보도자료 (2026-09-03)",
-                  "publisher": "도큐사인 (SEC 공시)",
-                  "url": "https://www.sec.gov/Archives/edgar/data/1261333/000126133326000088/q227ex-991er.htm",
-                  "date": "2026-09-03",
-                  "quote": "GAAP operating margin | 13.4 | % | 8.1 | % | 13.4 | % | 8.0 | % | … Non-GAAP operating margin | 31.6 | % | 29.8 | % | 31.8 | % | 29.6 | % |",
+                  "title": "도큐사인 실적 보도자료 (2026-12-03)",
+                  "publisher": "Docusign, Inc. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1261333/000126133326000108/q327ex-991er.htm",
+                  "date": "2026-12-03",
+                  "quote": "GAAP operating margin was 15.6% compared to 10.4% in the same period last year. Non-GAAP operating margin was 33.4% compared to 31.4% in the same period last year. … GAAP gross margin was 80.6% compared to 79.2% in the same period last year. Non-GAAP gross margin was 82.5% compared to 81.8% in the same period last year.",
                   "verified": "ok",
                   "httpStatus": 200
                 }
@@ -81702,15 +81647,15 @@ window.NDEEP_DATA = {
             },
             {
               "id": "d1p2",
-              "statement": "잉여현금흐름은 2.958억 달러로 매출의 34%였고, 1년 전 2.176억 달러·27%에서 올라왔다.",
+              "statement": "반대 방향 비용도 있다 — IAM 확장과 고객 데이터의 클라우드 이전을 뒷받침하느라 9개월 누적 정보기술·호스팅 비용이 1,500만 달러 늘었다.",
               "evidence_level": "sourced",
               "sources": [
                 {
-                  "title": "도큐사인 실적 보도자료 (2026-09-03)",
-                  "publisher": "도큐사인 (SEC 공시)",
-                  "url": "https://www.sec.gov/Archives/edgar/data/1261333/000126133326000088/q227ex-991er.htm",
-                  "date": "2026-09-03",
-                  "quote": "▪ Free cash flow was $295.8 million, or a 34% margin, compared to $217.6 million, or a 27% margin, in the same period last year.",
+                  "title": "도큐사인 10-Q 경영진 설명",
+                  "publisher": "Docusign, Inc. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1261333/000126133326000112/docu-20261031.htm",
+                  "date": "2026-12-04",
+                  "quote": "• $15.0 million increase in information technology costs, particularly hosting costs, increased to support the expansion of IAM and to continue our migration of customer data to cloud storage;",
                   "verified": "ok",
                   "httpStatus": 200
                 }
@@ -81720,15 +81665,15 @@ window.NDEEP_DATA = {
           "expectedGrowth": [
             {
               "id": "d1e1",
-              "statement": "회사 가이던스(회사가 내놓은 전망)는 2027 회계연도 매출 34.99억~35.07억 달러로 중간값 기준 9% 증가이며, 회사는 이 전망을 직전보다 올렸다.",
+              "statement": "회사 가이던스는 2027년 1월 말로 끝나는 회계연도의 ARR 성장률을 9.00~9.25%로 본다.",
               "evidence_level": "sourced",
               "sources": [
                 {
-                  "title": "도큐사인 실적 보도자료 (2026-09-03)",
-                  "publisher": "도큐사인 (SEC 공시)",
-                  "url": "https://www.sec.gov/Archives/edgar/data/1261333/000126133326000088/q227ex-991er.htm",
-                  "date": "2026-09-03",
-                  "quote": "Company Increases Fiscal Year 2027 Guidance for Revenue, ARR and IAM’s Percentage of Total ARR … | $3,499 | to | $3,507 | 9% |",
+                  "title": "도큐사인 실적 보도자료 (2026-12-03)",
+                  "publisher": "Docusign, Inc. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1261333/000126133326000108/q327ex-991er.htm",
+                  "date": "2026-12-03",
+                  "quote": "Annual recurring revenue year-over-year growth rate [2] | 9.00% | to | 9.25% | 9.13% |",
                   "verified": "ok",
                   "httpStatus": 200
                 }
@@ -81736,15 +81681,15 @@ window.NDEEP_DATA = {
             },
             {
               "id": "d1e2",
-              "statement": "회사는 2027 회계연도 마지막 분기를 지날 때 IAM 이 전체 ARR 의 약 18~19%를 차지하고 ARR 증가율은 8.50~9.00%가 될 것으로 본다.",
+              "statement": "회사는 4분기를 마칠 때 IAM이 전체 ARR의 19~20%를 차지할 것으로 본다.",
               "evidence_level": "sourced",
               "sources": [
                 {
-                  "title": "도큐사인 실적 보도자료 (2026-09-03)",
-                  "publisher": "도큐사인 (SEC 공시)",
-                  "url": "https://www.sec.gov/Archives/edgar/data/1261333/000126133326000088/q227ex-991er.htm",
-                  "date": "2026-09-03",
-                  "quote": "[2] We expect that IAM will represent approximately 18% to 19% of total ARR exiting Q4 of Fiscal 2027. … Annual recurring revenue year-over-year growth rate [2] | 8.50% | to | 9.00% | 8.75% |",
+                  "title": "도큐사인 실적 보도자료 (2026-12-03)",
+                  "publisher": "Docusign, Inc. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1261333/000126133326000108/q327ex-991er.htm",
+                  "date": "2026-12-03",
+                  "quote": "[2] We expect that IAM will represent approximately 19% to 20% of total ARR exiting Q4 of fiscal 2027.",
                   "verified": "ok",
                   "httpStatus": 200
                 }
@@ -81754,47 +81699,15 @@ window.NDEEP_DATA = {
           "counter": [
             {
               "id": "d1c1",
-              "statement": "환율 효과를 빼면 회사 전망의 매출 증가율은 10월 말 끝나는 분기가 약 1.0%p, 2027 회계연도가 약 1.2%p 낮아진다.",
+              "statement": "회사 스스로 위험 요인에 IAM 솔루션을 성공적으로 개발·출시·판매하고 계속 확산시킬 수 있을지를 적어 두었다.",
               "evidence_level": "sourced",
               "sources": [
                 {
-                  "title": "도큐사인 실적 보도자료 (2026-09-03)",
-                  "publisher": "도큐사인 (SEC 공시)",
-                  "url": "https://www.sec.gov/Archives/edgar/data/1261333/000126133326000088/q227ex-991er.htm",
-                  "date": "2026-09-03",
-                  "quote": "[1] Excluding the impact of foreign currency exchange rates on year-over-year guided revenue growth, revenue guidance range would be approximately 1.0% points lower for the quarter ending October 31, 2026 and 1.2% points lower for the fiscal year ending January 31, 2027.",
-                  "verified": "ok",
-                  "httpStatus": 200
-                }
-              ]
-            },
-            {
-              "id": "d1c2",
-              "statement": "법인세 비용이 2분기에 3,380만 달러(250%) 늘어, 영업 단계에서 좋아진 이익이 순이익까지 그대로 내려오지 못했다.",
-              "evidence_level": "sourced",
-              "sources": [
-                {
-                  "title": "도큐사인 10-Q 경영진 설명",
-                  "publisher": "도큐사인 (SEC 공시)",
-                  "url": "https://www.sec.gov/Archives/edgar/data/1261333/000126133326000099/docu-20260731.htm",
-                  "date": "2026-09-04",
-                  "quote": "Provision for income taxes increased by $33.8 million, or 250%, in the three months ended July 31, 2026 and $71.6 million, or 471%, in the six months ended July 31, 2026. The increase in the three months and six months ended July 31, 2026 is primarily attributable to higher profit before taxes and an increase in tax expense related to shortfalls from stock-based compensation in fiscal 2027 compared to windfalls in fiscal 2026.",
-                  "verified": "ok",
-                  "httpStatus": 200
-                }
-              ]
-            },
-            {
-              "id": "d1c3",
-              "statement": "회사는 경쟁이 심해지는 시장에서 효과적으로 싸우는 것, IAM 제품을 제대로 개발·출시·판매하는 것 자체를 위험 요인으로 적어 두었다.",
-              "evidence_level": "sourced",
-              "sources": [
-                {
-                  "title": "도큐사인 실적 보도자료 (2026-09-03)",
-                  "publisher": "도큐사인 (SEC 공시)",
-                  "url": "https://www.sec.gov/Archives/edgar/data/1261333/000126133326000088/q227ex-991er.htm",
-                  "date": "2026-09-03",
-                  "quote": "our ability to compete effectively in an evolving and competitive market … our ability to successfully develop, launch, and sell IAM solutions; our ability to expand use cases within existing customers and vertical solutions",
+                  "title": "도큐사인 실적 보도자료 (2026-12-03)",
+                  "publisher": "Docusign, Inc. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1261333/000126133326000108/q327ex-991er.htm",
+                  "date": "2026-12-03",
+                  "quote": "our ability to successfully develop, launch, and sell IAM solutions and to drive their continued adoption; our ability to expand use cases within existing customers and vertical solutions;",
                   "verified": "ok",
                   "httpStatus": 200
                 }
@@ -81803,22 +81716,22 @@ window.NDEEP_DATA = {
           ]
         },
         {
-          "what": "Iris(계약 전용 AI) 기반 에이전트 도구·Agent Studio·MCP 서버 — 계약서를 읽고 검토·수정하고 승인까지 자동으로 돌리는 AI 기능, 그리고 고객이 쓰는 외부 AI 도구에 계약 기능을 연결하는 통로",
+          "what": "에이전트형 AI 묶음 — 계약 전용 AI 'Iris' 기반의 AI 비서·사전 제작 에이전트·Agent Studio, 그리고 외부 AI 도구와 연결하는 MCP 서버",
           "kind": "product",
           "stage": "출시",
-          "since": "2026-05",
+          "since": "2026-09",
           "basis": [
             {
               "id": "d2b1",
-              "statement": "회사는 2분기에 계약 전용 AI Iris 를 쓰는 에이전트 도구를 출시해 계약 내용 파악·업무 자동화·실행을 맡겼고, 고객이 직접 에이전트를 만드는 Agent Studio 도 내놓았다.",
+              "statement": "회사는 9월 30일 MCP 서버를 일반 공급해 고객이 쓰는 AI 에이전트가 도큐사인 플랫폼에 바로 접속하게 했다.",
               "evidence_level": "sourced",
               "sources": [
                 {
-                  "title": "도큐사인 실적 보도자료 (2026-09-03)",
-                  "publisher": "도큐사인 (SEC 공시)",
-                  "url": "https://www.sec.gov/Archives/edgar/data/1261333/000126133326000088/q227ex-991er.htm",
-                  "date": "2026-09-03",
-                  "quote": "Launched new agentic tools, powered by Iris, Docusign’s contract-specific AI, to help organizations understand what’s inside agreements, automate work, and take action. … • An Agent Studio where customers can build, govern, and deploy custom agents for specialized use cases like executing business playbooks, auditing compliance, and evaluating vendor pricing.",
+                  "title": "도큐사인 실적 보도자료 (2026-12-03)",
+                  "publisher": "Docusign, Inc. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1261333/000126133326000108/q327ex-991er.htm",
+                  "date": "2026-12-03",
+                  "quote": "Announced the general availability of our Model Context Protocol (“MCP”) server on September 30 to connect Docusign’s AI-native platform with agents that customers use to get work done.",
                   "verified": "ok",
                   "httpStatus": 200
                 }
@@ -81826,15 +81739,15 @@ window.NDEEP_DATA = {
             },
             {
               "id": "d2b2",
-              "statement": "MCP 서버를 공개해 고객이 이미 쓰는 AI 도구 안에서 계약 정보와 실행을 다룰 수 있게 했고, Slack·Perplexity·Google Cloud 의 Gemini Enterprise 로 연결을 넓혔다.",
+              "statement": "직전 분기에는 계약 조항을 분석하고 수정 표시까지 하는 AI 비서, 계약 접수·협력사 갱신용 사전 제작 에이전트, 고객이 직접 에이전트를 만드는 Agent Studio를 내놓았다.",
               "evidence_level": "sourced",
               "sources": [
                 {
                   "title": "도큐사인 실적 보도자료 (2026-09-03)",
-                  "publisher": "도큐사인 (SEC 공시)",
+                  "publisher": "Docusign, Inc. (SEC 공시)",
                   "url": "https://www.sec.gov/Archives/edgar/data/1261333/000126133326000088/q227ex-991er.htm",
                   "date": "2026-09-03",
-                  "quote": "Released the Docusign Model Context Protocol (MCP) server , enabling organizations to securely bring Docusign agreement intelligence and actions into the AI tools that they already use, while maintaining enterprise-grade security, permissions, and governance. … Expanded MCP server integrations with the Docusign app for the Slack Marketplace, which brings agentic contract workflows directly in Slack, as well as an integration with Perplexity to help teams automate contracting workflows and collaborate across their business partners. The Docusign connector for Gemini Enterprise is also now part of Google Cloud’s Gemini Enterprise for Legal solution.",
+                  "quote": "• An AI assistant that analyzes agreement terms, reviews and redlines contracts, generates contract language, and triggers agentic workflows. • Pre-built agents for common use cases, including agreement intake and vendor renewal. • An Agent Studio where customers can build, govern, and deploy custom agents for specialized use cases like executing business playbooks, auditing compliance, and evaluating vendor pricing.",
                   "verified": "ok",
                   "httpStatus": 200
                 }
@@ -81844,15 +81757,15 @@ window.NDEEP_DATA = {
           "revenueImpact": [
             {
               "id": "d2r1",
-              "statement": "회사는 1분기에 AI 기반 IAM 플랫폼을 쓰는 고객이 4만 곳이라고 밝혔다.",
+              "statement": "Iris 기반 AI 비서와 에이전트를 쓰는 월간 활성 계정이 7월에서 10월 사이 10배 넘게 늘었다고 회사는 밝혔다.",
               "evidence_level": "sourced",
               "sources": [
                 {
-                  "title": "도큐사인 실적 보도자료 (2026-06-04)",
-                  "publisher": "도큐사인 (SEC 공시)",
-                  "url": "https://www.sec.gov/Archives/edgar/data/1261333/000126133326000072/q127ex-991er.htm",
-                  "date": "2026-06-04",
-                  "quote": "\"In Q1, we saw continued growing demand for Docusign’s AI-native IAM platform with 40,000 customers investing in our rapidly expanding roadmap,” said Allan Thygesen, CEO of Docusign.",
+                  "title": "도큐사인 실적 보도자료 (2026-12-03)",
+                  "publisher": "Docusign, Inc. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1261333/000126133326000108/q327ex-991er.htm",
+                  "date": "2026-12-03",
+                  "quote": "Monthly active accounts using the Iris AI assistant, pre-built agents, and custom agents built in Agent Studio have increased more than 10x from July 2026 to October 2026.",
                   "verified": "ok",
                   "httpStatus": 200
                 }
@@ -81860,15 +81773,15 @@ window.NDEEP_DATA = {
             },
             {
               "id": "d2r2",
-              "statement": "회사는 IAM 플랫폼이 사상 최대 분량의 계약을 받아들였다고만 밝혔고, 에이전트 기능에서 나온 매출을 따로 떼어 낸 숫자는 공시에 없다.",
+              "statement": "MCP 서버를 쓰는 월간 활성 계정도 같은 기간 세 배가 됐지만, 회사는 이 기능들이 만든 매출 금액은 따로 밝히지 않았다.",
               "evidence_level": "sourced",
               "sources": [
                 {
-                  "title": "도큐사인 실적 보도자료 (2026-09-03)",
-                  "publisher": "도큐사인 (SEC 공시)",
-                  "url": "https://www.sec.gov/Archives/edgar/data/1261333/000126133326000088/q227ex-991er.htm",
-                  "date": "2026-09-03",
-                  "quote": "Our AI agents are now securely executing contract workflows end-to-end, and the IAM platform also ingested a record volume of agreements.",
+                  "title": "도큐사인 실적 보도자료 (2026-12-03)",
+                  "publisher": "Docusign, Inc. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1261333/000126133326000108/q327ex-991er.htm",
+                  "date": "2026-12-03",
+                  "quote": "MCP adoption was strong in Q3 of Fiscal 2027, with monthly active accounts tripling from July 2026 to October 2026.",
                   "verified": "ok",
                   "httpStatus": 200
                 }
@@ -81878,76 +81791,34 @@ window.NDEEP_DATA = {
           "profitImpact": [
             {
               "id": "d2p1",
-              "statement": "매출총이익률은 회계 기준으로 79.3%에서 79.7%로 올랐지만 회사 기준으로는 82.0%에서 81.7%로 내려갔고, 회사는 IAM 확장과 고객 데이터의 클라우드 이전을 뒷받침하려 정보기술·호스팅 비용이 650만 달러 늘었다고 설명한다.",
-              "evidence_level": "sourced",
-              "sources": [
-                {
-                  "title": "도큐사인 실적 보도자료 (2026-09-03)",
-                  "publisher": "도큐사인 (SEC 공시)",
-                  "url": "https://www.sec.gov/Archives/edgar/data/1261333/000126133326000088/q227ex-991er.htm",
-                  "date": "2026-09-03",
-                  "quote": "▪ GAAP gross margin was 79.7% compared to 79.3% in the same period last year. Non-GAAP gross margin was 81.7% compared to 82.0% in the same period last year.",
-                  "verified": "ok",
-                  "httpStatus": 200
-                },
-                {
-                  "title": "도큐사인 10-Q 경영진 설명",
-                  "publisher": "도큐사인 (SEC 공시)",
-                  "url": "https://www.sec.gov/Archives/edgar/data/1261333/000126133326000099/docu-20260731.htm",
-                  "date": "2026-09-04",
-                  "quote": "• $6.5 million and $12.8 million increase in information technology costs, particularly hosting costs, increased to support the expansion of IAM and to continue our migration of customer data to cloud storage; and",
-                  "verified": "ok",
-                  "httpStatus": 200
-                }
-              ]
-            }
-          ],
-          "expectedGrowth": [
-            {
-              "id": "d2e1",
-              "statement": "회사는 AI 가 사업 전반의 성장 속도를 올리고 있어 전망을 상향한다고 밝혔다.",
-              "evidence_level": "sourced",
-              "sources": [
-                {
-                  "title": "도큐사인 실적 보도자료 (2026-09-03)",
-                  "publisher": "도큐사인 (SEC 공시)",
-                  "url": "https://www.sec.gov/Archives/edgar/data/1261333/000126133326000088/q227ex-991er.htm",
-                  "date": "2026-09-03",
-                  "quote": "“Docusign is raising its outlook as AI accelerates momentum across the business,” said Allan Thygesen, CEO of Docusign.",
-                  "verified": "ok",
-                  "httpStatus": 200
-                }
-              ]
-            }
-          ],
-          "counter": [
-            {
-              "id": "d2c1",
-              "statement": "외부 AI 인프라 비용과 호스팅 비용이 매출원가에 들어 있어, 에이전트 사용이 늘어날수록 원가도 같이 늘어난다.",
+              "statement": "회사는 외부 AI 인프라 비용이 매출원가에 들어간다고 밝혀, 에이전트 사용이 늘수록 원가도 함께 붙는 구조임을 보여 준다.",
               "evidence_level": "sourced",
               "sources": [
                 {
                   "title": "도큐사인 10-Q 경영진 설명",
-                  "publisher": "도큐사인 (SEC 공시)",
-                  "url": "https://www.sec.gov/Archives/edgar/data/1261333/000126133326000099/docu-20260731.htm",
-                  "date": "2026-09-04",
+                  "publisher": "Docusign, Inc. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1261333/000126133326000112/docu-20261031.htm",
+                  "date": "2026-12-04",
                   "quote": "These expenses also consist of software and maintenance costs, third-party hosting fees, third-party AI infrastructure costs, outside services associated with the delivery of our subscription services, amortization expense associated with capitalized internal-use software and acquired intangible assets, credit card processing fees and allocated overhead costs.",
                   "verified": "ok",
                   "httpStatus": 200
                 }
               ]
-            },
+            }
+          ],
+          "expectedGrowth": [],
+          "counter": [
             {
-              "id": "d2c2",
-              "statement": "회사는 인공지능을 기존·신규 제품에 제대로 담아 실제로 쓰이게 만드는 일 자체를 위험 요인으로 적어 두었다.",
+              "id": "d2c1",
+              "statement": "회사는 인공지능을 기존·신규 제품에 제대로 넣어 내놓을 수 있을지를 위험 요인으로 적었다.",
               "evidence_level": "sourced",
               "sources": [
                 {
-                  "title": "도큐사인 실적 보도자료 (2026-09-03)",
-                  "publisher": "도큐사인 (SEC 공시)",
-                  "url": "https://www.sec.gov/Archives/edgar/data/1261333/000126133326000088/q227ex-991er.htm",
-                  "date": "2026-09-03",
-                  "quote": "our ability to scale and update our platform to respond to customers’ needs and rapid technological change, including our ability to successfully incorporate artificial intelligence into our existing and future products and to successfully deploy them",
+                  "title": "도큐사인 실적 보도자료 (2026-12-03)",
+                  "publisher": "Docusign, Inc. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1261333/000126133326000108/q327ex-991er.htm",
+                  "date": "2026-12-03",
+                  "quote": "our ability to scale and update our platform to respond to customers’ needs and rapid technological change, including our ability to successfully incorporate artificial intelligence into our existing and future products and to successfully deploy them;",
                   "verified": "ok",
                   "httpStatus": 200
                 }
@@ -81956,43 +81827,109 @@ window.NDEEP_DATA = {
           ]
         },
         {
-          "what": "신임 최고제품책임자 Graham Sheldon 선임 — AI 자동화 업체 UiPath 의 제품 총괄 출신",
-          "kind": "management",
-          "stage": "발표만",
-          "since": "2026-06",
+          "what": "판매 경로 개편 — 직판 한 축에서 파트너 채널·디지털 셀프서비스를 더한 3개 경로로, SAP 솔루션 확장 상품으로도 IAM을 판다",
+          "kind": "contract",
+          "stage": "매출 발생 중",
+          "since": "2026",
           "basis": [
             {
               "id": "d3b1",
-              "statement": "회사는 UiPath 의 최고제품책임자였고 그 전에 마이크로소프트에서 Teams 제품 총괄을 맡았던 Graham Sheldon 을 신임 최고제품책임자로 선임했다고 밝혔다.",
+              "statement": "회사는 직판 중심이던 판매 방식을 직판·파트너 채널·디지털 셀프서비스 세 경로로 넓히는 중이며 IAM을 세 경로 모두에서 팔 계획이라고 밝혔다.",
               "evidence_level": "sourced",
               "sources": [
                 {
-                  "title": "도큐사인 실적 보도자료 (2026-06-04)",
-                  "publisher": "도큐사인 (SEC 공시)",
-                  "url": "https://www.sec.gov/Archives/edgar/data/1261333/000126133326000072/q127ex-991er.htm",
-                  "date": "2026-06-04",
-                  "quote": "Executive Appointment: Docusign announced Graham Sheldon as its incoming Chief Product Officer. Most recently, Sheldon served as Chief Product Officer at UiPath Inc., a leading enterprise-grade agentic automation platform. Before that, Sheldon spent more than 20 years at Microsoft Corp., including as Corporate Vice President of Product for Microsoft Teams.",
+                  "title": "도큐사인 10-Q 경영진 설명",
+                  "publisher": "Docusign, Inc. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1261333/000126133326000112/docu-20261031.htm",
+                  "date": "2026-12-04",
+                  "quote": "One pillar of our long-term strategy is to evolve our go-to-market (“GTM”) channels from the historically direct sales-driven approach. We are currently investing in three routes to market, including direct sales, our partner channel, and digital self-service purchasing. We expect that Docusign’s IAM platform will increasingly be offered across all three channels.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d3b2",
+              "statement": "3분기에는 IAM을 SAP 솔루션 확장 상품으로 판매한다고 발표해, 고객이 SAP 화면을 떠나지 않고 계약을 만들고 서명·관리할 수 있게 했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "도큐사인 실적 보도자료 (2026-12-03)",
+                  "publisher": "Docusign, Inc. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1261333/000126133326000108/q327ex-991er.htm",
+                  "date": "2026-12-03",
+                  "quote": "• Announced Docusign IAM will be sold as SAP Solution Extensions. The offerings embed Docusign IAM directly into everyday sales and HR workflows, enabling customers to create, sign, and manage contracts, and automatically sync data back into SAP solutions, without ever leaving the system they already use.",
                   "verified": "ok",
                   "httpStatus": 200
                 }
               ]
             }
           ],
-          "revenueImpact": [],
-          "profitImpact": [],
+          "revenueImpact": [
+            {
+              "id": "d3r1",
+              "statement": "3분기 매출은 7,860만 달러, 10% 늘었고 회사는 그 증가가 주로 상업·기업 고객 매출 확대와 디지털 채널 덕분이라고 설명했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "도큐사인 10-Q 경영진 설명",
+                  "publisher": "Docusign, Inc. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1261333/000126133326000112/docu-20261031.htm",
+                  "date": "2026-12-04",
+                  "quote": "Revenue increased by $78.6 million, or 10%, in the three months ended October 31, 2026 and by $220.2 million, or 9%, in the nine months ended October 31, 2026. The increase was primarily due to the expansion of revenue from our commercial and enterprise accounts, as well as our digital channel.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d3r2",
+              "statement": "직접 영업이 담당하는 고객은 2026년 10월 31일 기준 약 292,000곳으로 1년 전 약 276,000곳에서 늘었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "도큐사인 10-Q 경영진 설명",
+                  "publisher": "Docusign, Inc. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1261333/000126133326000112/docu-20261031.htm",
+                  "date": "2026-12-04",
+                  "quote": "As of October 31, 2026, we had over 1.9 million total customers, including approximately 292,000 direct customers across our large enterprise, commercial, and small and medium-sized business segments, served by our direct sales force. We had nearly 1.8 million customers, including approximately 276,000 direct customers as of October 31, 2025.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "profitImpact": [
+            {
+              "id": "d3p1",
+              "statement": "9개월 누적 파트너·재판매 수수료가 거래량과 결제 처리 수수료 증가로 1,160만 달러 늘어, 채널 판매가 늘수록 원가도 같이 는다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "도큐사인 10-Q 경영진 설명",
+                  "publisher": "Docusign, Inc. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1261333/000126133326000112/docu-20261031.htm",
+                  "date": "2026-12-04",
+                  "quote": "• $11.6 million increase in partner and reseller fees due to higher transaction volume and merchant processing fees;",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
           "expectedGrowth": [],
           "counter": [
             {
               "id": "d3c1",
-              "statement": "회사는 경영진 교체를 무리 없이 소화하고 조직에 녹여 내는 일을 위험 요인으로 함께 적어 두었다.",
+              "statement": "회사는 영업 조직과 판매 전략 변경이 실제로 효과를 낼지를 불확실한 항목으로 적어 두었다.",
               "evidence_level": "sourced",
               "sources": [
                 {
-                  "title": "도큐사인 실적 보도자료 (2026-09-03)",
-                  "publisher": "도큐사인 (SEC 공시)",
-                  "url": "https://www.sec.gov/Archives/edgar/data/1261333/000126133326000088/q227ex-991er.htm",
-                  "date": "2026-09-03",
-                  "quote": "our ability to hire, retain and motivate qualified personnel, including executive level management; our ability to successfully manage and integrate executive management transitions",
+                  "title": "도큐사인 실적 보도자료 (2026-12-03)",
+                  "publisher": "Docusign, Inc. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1261333/000126133326000108/q327ex-991er.htm",
+                  "date": "2026-12-03",
+                  "quote": "the timing and extent of customer renewals; the effectiveness of changes to our sales force and go-to-market strategy; the effects of seasonality; the timing and impact of our cloud migration transition;",
                   "verified": "ok",
                   "httpStatus": 200
                 }
@@ -82001,20 +81938,23 @@ window.NDEEP_DATA = {
           ]
         }
       ],
-      "growthLink": "코드 33 계산으로 최근 3분기 매출 증가율은 7.8% → 8.7% → 9.4%, 순이익 증가율은 8.2% → 8.5% → 23.4%로 가팔라졌지만 순이익률은 10.8% → 9.4% → 8.9%로 내려갔다. 매출 가속에 대해 회사가 직접 쓴 원인은 상업·대기업 고객과 디지털 판매 경로의 매출 확대이고, 같은 기간 IAM 의 ARR 비중이 10.8%에서 15.1%로 오른 것이 그 확대의 내용이다. 순이익률 하락은 영업 단계가 아니라 세금에서 왔다 — 영업이익률은 8.1%에서 13.4%로 올랐는데 법인세 비용이 250% 늘었다.",
+      "growthLink": "코드 33은 매출 증가율이 7.8%→8.7%→9.4%로, 순이익 증가율이 8.2%→8.5%→23.4%로 세 분기 연속 올랐지만 순이익률은 10.8%→9.4%→8.9%로 내려갔다고 보여 준다. 매출 가속에 대해 회사는 10-Q 경영진 설명에서 \"주로 상업·기업 고객 매출 확대와 디지털 채널\" 때문이라고 썼고, 같은 기간 IAM이 전체 ARR(연간 반복 매출)에서 차지하는 비중은 10.8%에서 17.4%로 올랐다 — 이 두 숫자가 가속과 동력을 잇는 가장 직접적인 연결이다. 순이익률 하락은 제품 탓이 아니라 법인세 비용이 3분기에 209% 늘어난 영향이 크다. 회사가 밝힌 영업이익률은 오히려 10.4%에서 15.6%로 올랐다.",
+      "headline": "계약 전체를 다루는 AI 플랫폼 IAM이 매출 비중을 키우며 성장률을 끌어올리는 중",
+      "nVerdict": "충족",
+      "narrative": "새로운 것은 전자서명 한 건이 아니라 회사 안의 계약서 전체를 모아 분석·자동화하는 AI 기반 플랫폼 IAM(계약 통합 관리)이다. IAM이 전체 ARR(연간 반복 매출)에서 차지하는 비중은 2026년 1월 31일 10.8%에서 10월 31일 17.4%로, 석 달 전 15.1%에서도 또 올랐다. 그 위에 계약 전용 AI 'Iris' 기반의 AI 비서와 Agent Studio, 외부 AI 도구를 연결하는 MCP 서버가 얹혔고, 이를 쓰는 월간 활성 계정은 7월에서 10월 사이 10배 넘게 늘었다. 다만 회사는 이 에이전트 기능들이 만든 매출 금액은 따로 밝히지 않아 아직 사용량 지표 단계다. 이익 쪽에서는 3분기 GAAP(회계 기준) 영업이익률이 15.6%로 1년 전 10.4%에서 올랐고 매출총이익률도 80.6%로 79.2%보다 높아졌다. 반대로 IAM 확장과 클라우드 이전 때문에 9개월 누적 정보기술·호스팅 비용이 1,500만 달러 늘었고, 외부 AI 인프라 비용은 매출원가에 들어간다. 매출 가속의 원인에 대해 회사는 상업·기업 고객과 디지털 채널의 매출 확대를 꼽았는데, 이는 직판 한 축에서 파트너·디지털 셀프서비스로 넓힌 판매 경로 개편과 맞물린다. 기대치는 회사 가이던스(회사가 내놓은 전망) 기준으로 2027년 1월 말 종료 회계연도 ARR 성장률 9.00~9.25%, 4분기 말 IAM 비중 19~20%다. 꺾을 수 있는 요인은 환율로, 3분기 매출 9.6% 증가에는 환율 효과가 약 1.0%p 들어 있고 연간 가이던스도 환율을 빼면 약 1.1%p 낮아진다. 회사 자신도 IAM을 개발·출시·판매해 계속 확산시킬 수 있을지를 위험 요인으로 적어 두었다.",
       "quality": {
         "newProduct": [
           {
             "id": "q1a",
-            "statement": "AI 기반 계약관리 플랫폼 IAM 의 ARR 비중이 4월 말 12.6%에서 7월 말 15.1%로 올라, 새 제품이 이미 매출에 잡히는 단계다.",
+            "statement": "AI 기반 IAM 플랫폼이 전체 ARR(연간 반복 매출)의 17.4%까지 올라왔고, 회계연도 시작 때는 10.8%였다.",
             "evidence_level": "sourced",
             "sources": [
               {
-                "title": "도큐사인 실적 보도자료 (2026-09-03)",
-                "publisher": "도큐사인 (SEC 공시)",
-                "url": "https://www.sec.gov/Archives/edgar/data/1261333/000126133326000088/q227ex-991er.htm",
-                "date": "2026-09-03",
-                "quote": "Intelligent Agreement Management (“IAM”) represented 15.1% of our total Annual Recurring Revenue (“ARR”) as of July 31, 2026, compared to 12.6% of our total ARR as of April 30, 2026 .",
+                "title": "도큐사인 10-Q 경영진 설명",
+                "publisher": "Docusign, Inc. (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1261333/000126133326000112/docu-20261031.htm",
+                "date": "2026-12-04",
+                "quote": "IAM represented 17.4% of our total ARR as of October 31, 2026, and 10.8% of our total ARR as of January 31, 2026 .",
                 "verified": "ok",
                 "httpStatus": 200
               }
@@ -82024,15 +81964,15 @@ window.NDEEP_DATA = {
         "marketShare": [
           {
             "id": "q2a",
-            "statement": "연간 계약금액 30만 달러를 넘는 고객이 1년 전 1,137곳에서 1,296곳으로 늘었다 — 점유율 자체를 보여 주는 수치는 공시에 없다.",
+            "statement": "연간 계약금액이 30만 달러를 넘는 고객이 2026년 10월 31일 1,336곳으로 1년 전 1,165곳에서 늘었다.",
             "evidence_level": "sourced",
             "sources": [
               {
                 "title": "도큐사인 10-Q 경영진 설명",
-                "publisher": "도큐사인 (SEC 공시)",
-                "url": "https://www.sec.gov/Archives/edgar/data/1261333/000126133326000099/docu-20260731.htm",
-                "date": "2026-09-04",
-                "quote": "The number of our customers with greater than $300,000 in annualized contract value was 1,296 customers as of July 31, 2026 compared to 1,137 customers as of July 31, 2025.",
+                "publisher": "Docusign, Inc. (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1261333/000126133326000112/docu-20261031.htm",
+                "date": "2026-12-04",
+                "quote": "The number of our customers with greater than $300,000 in annualized contract value was 1,336 customers as of October 31, 2026 compared to 1,165 customers as of October 31, 2025.",
                 "verified": "ok",
                 "httpStatus": 200
               }
@@ -82040,15 +81980,15 @@ window.NDEEP_DATA = {
           },
           {
             "id": "q2b",
-            "statement": "해외 매출은 상반기에 17% 늘어 전체 매출의 31%를 차지했다(1년 전 29%).",
+            "statement": "9개월 누적 해외 매출이 16% 늘어 전체 매출의 31%를 차지했다.",
             "evidence_level": "sourced",
             "sources": [
               {
                 "title": "도큐사인 10-Q 경영진 설명",
-                "publisher": "도큐사인 (SEC 공시)",
-                "url": "https://www.sec.gov/Archives/edgar/data/1261333/000126133326000099/docu-20260731.htm",
-                "date": "2026-09-04",
-                "quote": "International revenue increased by 17% in the six months ended July 31, 2026, compared to the six months ended July 31, 2025. Additionally, our international revenue represented 31% of our total revenue in the three and six month periods ended July 31, 2026, compared to 29% of our total revenue in the three and six month periods ended July 31, 2025.",
+                "publisher": "Docusign, Inc. (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1261333/000126133326000112/docu-20261031.htm",
+                "date": "2026-12-04",
+                "quote": "International revenue increased by 16% in the nine months ended October 31, 2026, compared to the nine months ended October 31, 2025. Additionally, our international revenue represented 31% of our total revenue in the three and nine month periods ended October 31, 2026, compared to 30% of our total revenue in the three months ended October 31, 2025, and 29% of our total revenue in the nine months ended October 31, 2025.",
                 "verified": "ok",
                 "httpStatus": 200
               }
@@ -82058,23 +81998,14 @@ window.NDEEP_DATA = {
         "marketStructure": [
           {
             "id": "q3a",
-            "statement": "회사는 스스로를 전자서명과 계약 생애주기 관리 분야 1위라고 적고, 고객이 이미 쓰는 앱과의 제휴 연동을 1,100개 넘게 갖췄다고 밝힌다 — 경쟁사와 점유율을 비교한 자료는 공시에 없다.",
+            "statement": "고객이 이미 쓰는 앱과 붙는 활성 파트너 연동이 1,100개를 넘어, 다른 제품으로 갈아타기 어렵게 만드는 요소가 된다.",
             "evidence_level": "sourced",
             "sources": [
               {
-                "title": "도큐사인 실적 보도자료 (2026-09-03)",
-                "publisher": "도큐사인 (SEC 공시)",
-                "url": "https://www.sec.gov/Archives/edgar/data/1261333/000126133326000088/q227ex-991er.htm",
-                "date": "2026-09-03",
-                "quote": "Using Docusign’s AI-native IAM platform, companies can create, commit, and manage agreements with solutions created by the #1 company in e-signature and CLM.",
-                "verified": "ok",
-                "httpStatus": 200
-              },
-              {
                 "title": "도큐사인 10-Q 경영진 설명",
-                "publisher": "도큐사인 (SEC 공시)",
-                "url": "https://www.sec.gov/Archives/edgar/data/1261333/000126133326000099/docu-20260731.htm",
-                "date": "2026-09-04",
+                "publisher": "Docusign, Inc. (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1261333/000126133326000112/docu-20261031.htm",
+                "date": "2026-12-04",
                 "quote": "We offer more than 1,100 active partner integrations with the applications that many of our customers already use so that they can create, commit and manage agreements directly within these applications.",
                 "verified": "ok",
                 "httpStatus": 200
@@ -82083,15 +82014,15 @@ window.NDEEP_DATA = {
           },
           {
             "id": "q3b",
-            "statement": "고객 한 곳이 전체 매출의 10%를 넘은 적이 없어 특정 고객에 매출이 쏠려 있지 않다.",
+            "statement": "조사기관 IDC의 서명 워크플로와 법무용 계약 관리 두 분야 평가에서 리더로 선정됐다.",
             "evidence_level": "sourced",
             "sources": [
               {
-                "title": "도큐사인 10-Q 경영진 설명",
-                "publisher": "도큐사인 (SEC 공시)",
-                "url": "https://www.sec.gov/Archives/edgar/data/1261333/000126133326000099/docu-20260731.htm",
-                "date": "2026-09-04",
-                "quote": "We have a diverse customer base spanning across virtually all industries and around the world with no significant customer concentration. No single customer accounted for more than 10% of total revenue in any of the periods presented.",
+                "title": "도큐사인 실적 보도자료 (2026-12-03)",
+                "publisher": "Docusign, Inc. (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1261333/000126133326000108/q327ex-991er.htm",
+                "date": "2026-12-03",
+                "quote": "• Docusign was named a Leader in both the IDC MarketScape for Worldwide Integrated Signing Workflow Software 2026 and IDC MarketScape for Worldwide CLM Software for Corporate Legal 2026-2027 analyst reports.",
                 "verified": "ok",
                 "httpStatus": 200
               }
@@ -82101,15 +82032,15 @@ window.NDEEP_DATA = {
         "salesMargin": [
           {
             "id": "q4a",
-            "statement": "회사는 직접 영업에 기대던 판매 방식을 직접 영업·파트너 채널·고객이 직접 결제하는 디지털 경로 세 갈래로 넓히고, IAM 을 그 세 경로 모두에 올리겠다고 밝힌다.",
+            "statement": "회사는 연간 비GAAP(일회성을 뺀 회사 기준) 영업이익률 가이던스를 31.9~32.1%로 제시했다.",
             "evidence_level": "sourced",
             "sources": [
               {
-                "title": "도큐사인 10-Q 경영진 설명",
-                "publisher": "도큐사인 (SEC 공시)",
-                "url": "https://www.sec.gov/Archives/edgar/data/1261333/000126133326000099/docu-20260731.htm",
-                "date": "2026-09-04",
-                "quote": "One pillar of our long-term strategy is to evolve our go-to-market (“GTM”) channels from the historically direct sales-driven approach. We are currently investing in three routes to market, including direct sales, our partner channel, and digital self-service purchasing. We expect that Docusign’s IAM platform will increasingly be offered across all three channels.",
+                "title": "도큐사인 실적 보도자료 (2026-12-03)",
+                "publisher": "Docusign, Inc. (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1261333/000126133326000108/q327ex-991er.htm",
+                "date": "2026-12-03",
+                "quote": "Non-GAAP operating margin | 31.9% | to | 32.1% | NA |",
                 "verified": "ok",
                 "httpStatus": 200
               }
@@ -82117,15 +82048,15 @@ window.NDEEP_DATA = {
           },
           {
             "id": "q4b",
-            "statement": "일회성을 뺀 판매·마케팅비는 매출의 31.2%에서 29.9%로 낮아져, 매출이 늘면서 영업비 비중은 줄었다.",
+            "statement": "유럽처럼 서명 제도가 다른 나라를 겨냥해 eIDAS 규정에 맞춘 표준 기반 서명 기술을 따로 제공한다.",
             "evidence_level": "sourced",
             "sources": [
               {
-                "title": "도큐사인 실적 보도자료 (2026-09-03)",
-                "publisher": "도큐사인 (SEC 공시)",
-                "url": "https://www.sec.gov/Archives/edgar/data/1261333/000126133326000088/q227ex-991er.htm",
-                "date": "2026-09-03",
-                "quote": "Non-GAAP sales and marketing as a percentage of revenue | 29.9 | % | 31.2 | % | 29.8 | % | 31.6 | % |",
+                "title": "도큐사인 10-Q 경영진 설명",
+                "publisher": "Docusign, Inc. (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1261333/000126133326000112/docu-20261031.htm",
+                "date": "2026-12-04",
+                "quote": "For example, in Europe, we offer Standards-Based Signature (“SBS”) technology tailored for the European Union’s (“EU”) electronic Identification, Authentication, and Trust Services (“eIDAS”) regulations.",
                 "verified": "ok",
                 "httpStatus": 200
               }
@@ -82135,15 +82066,15 @@ window.NDEEP_DATA = {
         "costProductivity": [
           {
             "id": "q5a",
-            "statement": "연구개발비는 2분기에 600만 달러(4%) 줄었고, 줄어든 대부분은 인건비와 주식보상이다.",
+            "statement": "3분기 연구개발비가 770만 달러, 5% 줄었는데 주된 이유는 소프트웨어 개발비를 자산으로 잡은 금액이 늘었기 때문이다.",
             "evidence_level": "sourced",
             "sources": [
               {
                 "title": "도큐사인 10-Q 경영진 설명",
-                "publisher": "도큐사인 (SEC 공시)",
-                "url": "https://www.sec.gov/Archives/edgar/data/1261333/000126133326000099/docu-20260731.htm",
-                "date": "2026-09-04",
-                "quote": "Research and development expenses decreased by $6.0 million, or 4%, in the three months ended July 31, 2026 and by $5.9 million, or 2%, in the six months ended July 31, 2026. The decrease in both the three months and six months ended July 31, 2026 primarily consisted of personnel costs, including stock-based compensation.",
+                "publisher": "Docusign, Inc. (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1261333/000126133326000112/docu-20261031.htm",
+                "date": "2026-12-04",
+                "quote": "Research and development expenses decreased by $7.7 million, or 5%, in the three months ended October 31, 2026 and by $13.6 million, or 3%, in the nine months ended October 31, 2026. The decrease in both the three months and nine months ended October 31, 2026 primarily consisted of personnel costs, including stock-based compensation. … The decrease was primarily due to an increase in capitalized software development costs which was partially offset by higher personnel costs due to increased headcount, annual merit increases, and incentive compensation, higher stock-based compensation expense from annual grants, and higher information technology costs, which increased by $5.7 million in the nine months ended October 31, 2026 due to higher software subscription costs.",
                 "verified": "ok",
                 "httpStatus": 200
               }
@@ -82151,15 +82082,15 @@ window.NDEEP_DATA = {
           },
           {
             "id": "q5b",
-            "statement": "일회성을 뺀 연구개발비 비중도 매출의 13.1%에서 12.1%로 내려갔다.",
+            "statement": "비GAAP 기준 판매·마케팅비가 매출의 29.4%로 1년 전 29.7%에서 내려갔다.",
             "evidence_level": "sourced",
             "sources": [
               {
-                "title": "도큐사인 실적 보도자료 (2026-09-03)",
-                "publisher": "도큐사인 (SEC 공시)",
-                "url": "https://www.sec.gov/Archives/edgar/data/1261333/000126133326000088/q227ex-991er.htm",
-                "date": "2026-09-03",
-                "quote": "Non-GAAP research and development as a percentage of revenue | 12.1 | % | 13.1 | % | 12.2 | % | 13.1 | % |",
+                "title": "도큐사인 실적 보도자료 (2026-12-03)",
+                "publisher": "Docusign, Inc. (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1261333/000126133326000108/q327ex-991er.htm",
+                "date": "2026-12-03",
+                "quote": "Non-GAAP sales and marketing as a percentage of revenue | 29.4 | % | 29.7 | % | 29.7 | % | 30.9 | % |",
                 "verified": "ok",
                 "httpStatus": 200
               }
@@ -82167,41 +82098,40 @@ window.NDEEP_DATA = {
           }
         ]
       },
-      "narrative": "새로운 것은 전자서명 한 건을 받던 사업을 계약 작성부터 보관·실행까지 묶은 AI 플랫폼 IAM 이다. IAM 이 전체 ARR(연간 반복 매출)에서 차지하는 비중은 1월 말 10.8%, 4월 말 12.6%, 7월 말 15.1%로 두 분기 연속 올랐다. 그 위에 2분기에는 계약 전용 AI Iris 를 쓰는 에이전트 도구와 고객이 직접 에이전트를 만드는 Agent Studio, 외부 AI 도구와 연결하는 MCP 서버가 얹혔다. 전체 매출은 8.757억 달러로 1년 전보다 9% 늘었고, 회사가 공시에 쓴 증가 원인은 상업·대기업 고객과 디지털 판매 경로의 매출 확대다. 이익에서는 영업이익률이 8.1%에서 13.4%로, 일회성을 뺀 기준으로 29.8%에서 31.6%로 올랐고 잉여현금흐름은 매출의 34%였다. 다만 회사 기준 매출총이익률은 82.0%에서 81.7%로 내려갔는데, IAM 확장과 클라우드 이전을 뒷받침하는 정보기술·호스팅 비용이 650만 달러 늘어난 것이 한 몫이다. 기대치는 회사 가이던스 기준으로 2027 회계연도 매출 34.99억~35.07억 달러(중간값 9% 증가)이며, IAM 은 그해 마지막 분기를 지날 때 전체 ARR 의 약 18~19%가 될 것으로 본다. 꺾을 수 있는 것은 세 가지다 — 9% 성장에 섞인 환율 효과(전망에서 환율을 빼면 2027 회계연도가 약 1.2%p 낮다), 에이전트가 쓰일수록 함께 늘어나는 외부 AI 인프라·호스팅 원가, 그리고 회사가 직접 위험으로 적은 경쟁 심화와 IAM 판매 실행이다. 순이익률이 내려간 것은 영업 때문이 아니라 법인세 비용이 250% 늘어난 결과라는 점도 같이 봐야 한다.",
+      "sourceGap": "실적 발표 콜 원고와 국내 증권사 리포트가 없어, 회사 가이던스 말고 외부 추정 성장률은 담지 못했다.",
+      "ticker": "DOCU",
       "watch": [
-        "IAM 의 ARR 비중이 15.1%에서 더 올라 회사가 말한 2027 회계연도 4분기 18~19% 경로에 올라서는지",
-        "매출 증가율이 환율 효과를 뺀 기준으로도 올라가는지 — 회사 전망은 환율을 빼면 2027 회계연도가 약 1.2%p 낮다",
-        "회사 기준 매출총이익률이 81.7%에서 더 내려가는지 — AI 인프라·호스팅 비용이 에이전트 확산의 대가로 마진에 나타나는 자리다",
-        "연간 계약금액 30만 달러를 넘는 고객(1,296곳)과 직접 영업 고객(약 28만 9,000곳)이 계속 늘어나는지"
+        "4분기(2027년 1월 말) 실적에서 IAM이 전체 ARR의 19~20%에 실제로 닿는지 — 못 닿으면 확산 속도가 꺾인 것이다",
+        "환율 도움을 뺀 매출 성장률이 9%대를 지키는지 — 회사는 연간 가이던스가 환율 제외 시 약 1.1%p 낮아진다고 밝혔다",
+        "에이전트·MCP 사용 계정 증가가 금액(ARR·계약금액)으로 공시되기 시작하는지",
+        "호스팅·외부 AI 인프라 비용이 느는데도 비GAAP 영업이익률 31.9~32.1% 가이던스를 지키는지",
+        "SAP 솔루션 확장 판매와 Suplari 인수가 다음 분기에 매출·고객 수로 언급되는지"
       ],
-      "sourceGap": "실적 발표 콜 원고(prepared remarks)와 국내 증권사 리포트가 자료에 없어, IAM 과 에이전트 제품의 매출액·이익률을 따로 떼어 낸 수치는 확인하지 못했다 — 공시는 ARR 비중까지만 공개한다.",
       "factcheck": {
         "verdict": "pass",
         "removed": [],
-        "reasons": [
-          "All 25 claims verified against SEC filings. ARR percentages, revenue, margins, guidance, and FX adjustments all confirmed in quotes."
-        ]
+        "reasons": []
       },
       "status": "done",
       "v": 2,
-      "researchedOn": "2026-11-17",
-      "asOf": "2026-09-04",
-      "why": "신규",
+      "researchedOn": "2026-12-15",
+      "asOf": "2026-12-04",
+      "why": "새 공시",
       "docs": [
+        {
+          "label": "실적 보도자료 (2026-12-03)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1261333/000126133326000108/q327ex-991er.htm",
+          "filingDate": "2026-12-03"
+        },
         {
           "label": "실적 보도자료 (2026-09-03)",
           "url": "https://www.sec.gov/Archives/edgar/data/1261333/000126133326000088/q227ex-991er.htm",
           "filingDate": "2026-09-03"
         },
         {
-          "label": "실적 보도자료 (2026-06-04)",
-          "url": "https://www.sec.gov/Archives/edgar/data/1261333/000126133326000072/q127ex-991er.htm",
-          "filingDate": "2026-06-04"
-        },
-        {
-          "label": "10-Q 경영진 설명 (2026-09-04)",
-          "url": "https://www.sec.gov/Archives/edgar/data/1261333/000126133326000099/docu-20260731.htm",
-          "filingDate": "2026-09-04"
+          "label": "10-Q 경영진 설명 (2026-12-04)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1261333/000126133326000112/docu-20261031.htm",
+          "filingDate": "2026-12-04"
         }
       ],
       "code33": {
@@ -82279,10 +82209,10 @@ window.NDEEP_DATA = {
         }
       ],
       "consensus": {
-        "saleCy": 8.86,
-        "saleNy": 8,
-        "epsCy": 20.34,
-        "epsNy": 12.88
+        "saleCy": 9.16,
+        "saleNy": 8.16,
+        "epsCy": 22.08,
+        "epsNy": 10.82
       }
     },
     "MGRT": {
@@ -164533,6 +164463,3398 @@ window.NDEEP_DATA = {
         "saleNy": 17.08,
         "epsCy": 75,
         "epsNy": 17.59
+      }
+    },
+    "PFG": {
+      "drivers": [
+        {
+          "what": "Beam Benefits 인수 — 치과·안과 등 소기업 단체복지 보험사를 2026년 9월 1일 인수해 Specialty Benefits(단체보험) 부문에 붙였다",
+          "kind": "service",
+          "stage": "매출 발생 중",
+          "since": "2026-07",
+          "basis": [
+            {
+              "id": "d1b1",
+              "statement": "회사는 2026년 9월 1일 소기업 2만 6,000곳 이상에 치과·안과 등 복지보험을 파는 Beam 인수를 마쳤고, Beam 의 2025년 보험료 수입은 약 1.75억 달러였다고 밝혔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "프린서플 파이낸셜 그룹 10-Q 경영진 설명",
+                  "publisher": "Principal Financial Group (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1126328/000110465926120103/pfg-20260930x10q.htm",
+                  "date": "2026-10-29",
+                  "quote": "Beam Benefits. On September 1, 2026, we closed on our agreement to acquire Beam, an employee benefits company serving over 26,000 small businesses. Beam offers dental, vision and ancillary benefits supported by a cloud-native technology stack with artificial intelligence at its core, generating approximately $175.0 million in premiums in 2025.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "revenueImpact": [
+            {
+              "id": "d1r1",
+              "statement": "3분기 Specialty Benefits 보험료·수수료는 1년 전보다 5,020만 달러 늘었는데, 회사는 증가의 대부분이 기존 사업 성장이고 9월 1일 인수한 Beam 의 기여는 작다고 썼다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "프린서플 파이낸셜 그룹 3분기 실적 보도자료 (2026-10-26)",
+                  "publisher": "Principal Financial Group (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1126328/000110465926118774/tm2628273d1_ex99.htm",
+                  "date": "2026-10-26",
+                  "quote": "Premium and fees increased $50.2 million driven primarily from growth in the business, with a modest contribution from the 9/1 Beam Benefits acquisition.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1r2",
+              "statement": "같은 분기 Specialty Benefits 보험료·수수료는 6%, 신계약 판매는 10% 늘었고 발생손해율은 59%로 회사가 정한 목표 범위 60~64%를 밑돌았다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "프린서플 파이낸셜 그룹 3분기 실적 보도자료 (2026-10-26)",
+                  "publisher": "Principal Financial Group (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1126328/000110465926118774/tm2628273d1_ex99.htm",
+                  "date": "2026-10-26",
+                  "quote": "Specialty Benefits premium & fees increased 6% with sales up 10 %; strong underwriting results with loss ratio of 59% which remains below targeted range of 60-64%.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "profitImpact": [
+            {
+              "id": "d1p1",
+              "statement": "3분기 Specialty Benefits 세전 영업이익은 2025년 보험수리 가정 변경의 기저효과로 1,430만 달러, Beam 통합 비용으로 550만 달러 줄었다 — 인수는 아직 이익을 깎는 쪽이다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "프린서플 파이낸셜 그룹 10-Q 경영진 설명",
+                  "publisher": "Principal Financial Group (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1126328/000110465926120103/pfg-20260930x10q.htm",
+                  "date": "2026-10-29",
+                  "quote": "Pre-tax operating earnings in our Specialty Benefits business decreased $14.3 million due to favorable actuarial assumption updates in 2025 with no corresponding impact in 2026 and $5.5 million due to integration costs related to the Beam acquisition.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "expectedGrowth": [
+            {
+              "id": "d1e1",
+              "statement": "회사는 이 인수가 2027년 Specialty Benefits 보험료·수수료 성장률을 중기 목표 범위 5~9%의 상단 이상으로 끌어올릴 것으로 기대한다고 발표했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "Principal to acquire employee benefits company Beam Benefits",
+                  "publisher": "Principal Financial Group",
+                  "url": "https://www.principal.com/about-us/news-room/news-releases/principal-acquire-employee-benefits-company-beam-benefits",
+                  "date": "2026-07-07",
+                  "quote": "expects this acquisition to accelerate premium and fee growth for Specialty Benefits to at or above the high-end of the 5 – 9% medium-term target range in 2027",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "counter": [
+            {
+              "id": "d1c1",
+              "statement": "사업이 커지는 만큼 보험금도 늘어, 3분기 Specialty Benefits 보험금·사고처리 비용은 성장으로 2,910만 달러, 불리한 클레임 경험으로 830만 달러 증가했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "프린서플 파이낸셜 그룹 10-Q 경영진 설명",
+                  "publisher": "Principal Financial Group (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1126328/000110465926120103/pfg-20260930x10q.htm",
+                  "date": "2026-10-29",
+                  "quote": "Benefits, claims and settlement expenses in our Specialty Benefits business increased $29.1 million due to growth in the business and $8.3 million due to unfavorable claims experience.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1c2",
+              "statement": "통합 비용은 판매·관리비에도 550만 달러 더해졌고, 사업 성장에 따른 비용도 1,580만 달러 늘었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "프린서플 파이낸셜 그룹 10-Q 경영진 설명",
+                  "publisher": "Principal Financial Group (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1126328/000110465926120103/pfg-20260930x10q.htm",
+                  "date": "2026-10-29",
+                  "quote": "Operating expenses in our Specialty Benefits business increased $15.8 million due to growth in the business and $5.5 million due to integration costs related to the Beam acquisition.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "what": "소기업·중견기업(SMB) 퇴직연금 공략 — 다른 회사에서 넘어오는 전환 예치금과 매월 들어오는 정기 예치금을 늘리는 영업",
+          "kind": "service",
+          "stage": "매출 발생 중",
+          "since": "",
+          "basis": [
+            {
+              "id": "d2b1",
+              "statement": "3분기 소기업·중견기업에서 전환 예치금이 21%, 정기 예치금이 7% 늘었다고 회사가 분기 하이라이트에 적었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "프린서플 파이낸셜 그룹 3분기 실적 보도자료 (2026-10-26)",
+                  "publisher": "Principal Financial Group (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1126328/000110465926118774/tm2628273d1_ex99.htm",
+                  "date": "2026-10-26",
+                  "quote": "SMB momentum with transfer deposits up 21% and recurring deposits up 7%.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d2b2",
+              "statement": "근거 없음(출처에 없는 숫자라 제거됨)",
+              "evidence_level": "no_source",
+              "sources": [
+                {
+                  "title": "프린서플 파이낸셜 그룹 2분기 실적 보도자료 (2026-07-27)",
+                  "publisher": "Principal Financial Group (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1126328/000110465926087091/tm2621379d1_ex99.htm",
+                  "date": "2026-07-27",
+                  "quote": "transfer deposits of $9 billion, up 30%; operating margin 3 improved 60 bps |",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ],
+              "statementOriginal": "2분기에는 퇴직연금 부문 전환 예치금이 90억 달러로 30% 늘었고 영업이익률이 60bp(0.01%p 단위) 개선됐다고 밝혔다.",
+              "stripped": true
+            }
+          ],
+          "revenueImpact": [
+            {
+              "id": "d2r1",
+              "statement": "3분기 퇴직연금 부문 순수익은 560만 달러 느는 데 그쳤다 — 시장 호조와 사업 성장을 변동투자수익 감소와 2025년 보험수리 가정 변경 기저효과가 거의 상쇄했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "프린서플 파이낸셜 그룹 3분기 실적 보도자료 (2026-10-26)",
+                  "publisher": "Principal Financial Group (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1126328/000110465926118774/tm2628273d1_ex99.htm",
+                  "date": "2026-10-26",
+                  "quote": "Net revenue increased $5.6 million as favorable market performance and growth in the business was partially offset by lower variable investment income and the impacts of the 3Q25 actuarial assumption review.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d2r2",
+              "statement": "부문 순수익 안에서 사업 성장이 더한 몫은 1,380만 달러, 계좌 평잔 증가에 따른 수수료 수입은 1,270만 달러였다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "프린서플 파이낸셜 그룹 10-Q 경영진 설명",
+                  "publisher": "Principal Financial Group (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1126328/000110465926120103/pfg-20260930x10q.htm",
+                  "date": "2026-10-29",
+                  "quote": "Net revenue increased primarily due to a $13.8 million impact from growth in the business and a $12.7 million increase in fee revenue primarily due to an increase in average monthly account values, which largely resulted from more favorable financial markets.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "profitImpact": [
+            {
+              "id": "d2p1",
+              "statement": "3분기 퇴직연금 부문 세전 영업이익은 변동투자수익 감소와 2025년 보험수리 가정 변경 기저효과로 1,250만 달러 줄었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "프린서플 파이낸셜 그룹 3분기 실적 보도자료 (2026-10-26)",
+                  "publisher": "Principal Financial Group (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1126328/000110465926118774/tm2628273d1_ex99.htm",
+                  "date": "2026-10-26",
+                  "quote": "Pre-tax operating earnings decreased $12.5 million primarily due to lower variable investment income and the impacts of the 3Q25 actuarial assumption review.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "expectedGrowth": [
+            {
+              "id": "d2e1",
+              "statement": "회사 가이던스(회사가 내놓은 전망)에 대해 CEO 는 2026년 전망을 달성할 자신이 있다고만 말했고, 보도자료에 퇴직연금 부문의 숫자 목표는 없다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "프린서플 파이낸셜 그룹 3분기 실적 보도자료 (2026-10-26)",
+                  "publisher": "Principal Financial Group (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1126328/000110465926118774/tm2628273d1_ex99.htm",
+                  "date": "2026-10-26",
+                  "quote": "As the environment evolves, our priorities remain clear. We re confident in delivering on our 2026 outlook and continuing to create long-term value for our customers, employees, and shareholders.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "counter": [
+            {
+              "id": "d2c1",
+              "statement": "12월 사이버 침해로 고객이 약 12일 동안 퇴직연금 계좌에 접속하지 못했고, 이 사업은 확정기여형 연금 4만 2,000개·가입자 약 1,130만 명·자산 6,253억 달러 규모다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "Principal: Customers can view accounts after outage; full functionality not yet restored",
+                  "publisher": "CNBC",
+                  "url": "https://www.cnbc.com/2026/12/14/principal-financial-401k-outage.html",
+                  "date": "2026-12-14",
+                  "quote": "an outage lasting roughly 12 days … The company served 42,000 defined contribution retirement plans, covering about 11.3 million eligible participants and $625.3 billion in assets, as of Dec. 31, 2025",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d2c2",
+              "statement": "근거 없음(출처에 없는 숫자라 제거됨)",
+              "evidence_level": "no_source",
+              "sources": [
+                {
+                  "title": "프린서플 파이낸셜 그룹 3분기 실적 보도자료 (2026-10-26)",
+                  "publisher": "Principal Financial Group (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1126328/000110465926118774/tm2628273d1_ex99.htm",
+                  "date": "2026-10-26",
+                  "quote": "AUM net cash flow (billions) | $(10.7) | $0.4 | $(11.1) | $(25.5) | $(7.8) | $(17.7) |",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ],
+              "statementOriginal": "예치금이 늘어도 전사 운용자산 순현금흐름은 3분기 마이너스 107억 달러로 1년 전 플러스 4억 달러에서 돌아섰다.",
+              "stripped": true
+            }
+          ]
+        },
+        {
+          "what": "액티브 ETF·사모시장(private markets) 자금 유입 — Principal Asset Management 이 새로 키우는 자금 통로",
+          "kind": "product",
+          "stage": "매출 발생 중",
+          "since": "",
+          "basis": [
+            {
+              "id": "d3b1",
+              "statement": "3분기 사모시장 운용자산이 6% 늘었고 기관 사모 자금 8억 달러, 액티브 ETF 순유입 5억 달러가 들어왔다고 회사가 밝혔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "프린서플 파이낸셜 그룹 3분기 실적 보도자료 (2026-10-26)",
+                  "publisher": "Principal Financial Group (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1126328/000110465926118774/tm2628273d1_ex99.htm",
+                  "date": "2026-10-26",
+                  "quote": "Investment Management private markets AUM up 6%, supported\nby $0.8 billion private institutional inflows in the quarter; active ETF net inflows of $0.5 billion.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "revenueImpact": [
+            {
+              "id": "d3r1",
+              "statement": "그래도 Investment Management 의 통과비용 제외 영업수익은 운용보수 감소로 790만 달러 줄었다 — 신규 유입이 아직 부문 매출을 돌려세우지 못했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "프린서플 파이낸셜 그룹 3분기 실적 보도자료 (2026-10-26)",
+                  "publisher": "Principal Financial Group (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1126328/000110465926118774/tm2628273d1_ex99.htm",
+                  "date": "2026-10-26",
+                  "quote": "Operating revenues less pass-through expenses decreased $7.9 million\nprimarily due to lower management fees.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "profitImpact": [
+            {
+              "id": "d3p1",
+              "statement": "같은 이유로 이 부문 세전 영업이익도 540만 달러 감소했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "프린서플 파이낸셜 그룹 3분기 실적 보도자료 (2026-10-26)",
+                  "publisher": "Principal Financial Group (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1126328/000110465926118774/tm2628273d1_ex99.htm",
+                  "date": "2026-10-26",
+                  "quote": "Pre-tax operating earnings decreased $5.4 million primarily due to\nlower operating revenues less pass-through expenses.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "expectedGrowth": [],
+          "counter": [
+            {
+              "id": "d3c1",
+              "statement": "근거 없음(출처에 없는 숫자라 제거됨)",
+              "evidence_level": "no_source",
+              "sources": [
+                {
+                  "title": "프린서플 파이낸셜 그룹 3분기 실적 보도자료 (2026-10-26)",
+                  "publisher": "Principal Financial Group (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1126328/000110465926118774/tm2628273d1_ex99.htm",
+                  "date": "2026-10-26",
+                  "quote": "Assets under management (billions) | \n$581.7 | \n$601.6 | \n(3)% |",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ],
+              "statementOriginal": "Investment Management 운용자산은 5,817억 달러로 1년 전 6,016억 달러보다 3% 줄어, 사모·ETF 유입보다 기존 자산 이탈이 컸다.",
+              "stripped": true
+            }
+          ]
+        }
+      ],
+      "quality": {
+        "newProduct": [
+          {
+            "id": "q1a",
+            "statement": "가장 뚜렷한 새 사업은 2026년 9월 1일 마무리한 Beam 인수로, 소기업 2만 6,000곳 이상에 치과·안과 복지보험을 팔고 2025년 보험료가 약 1.75억 달러였다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "프린서플 파이낸셜 그룹 10-Q 경영진 설명",
+                "publisher": "Principal Financial Group (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1126328/000110465926120103/pfg-20260930x10q.htm",
+                "date": "2026-10-29",
+                "quote": "Beam Benefits. On September 1, 2026, we closed on our agreement to acquire Beam, an employee benefits company serving over 26,000 small businesses. Beam offers dental, vision and ancillary benefits supported by a cloud-native technology stack with artificial intelligence at its core, generating approximately $175.0 million in premiums in 2025.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "marketShare": [
+          {
+            "id": "q2a",
+            "statement": "소기업·중견기업 쪽에서는 타사에서 넘어온 전환 예치금이 21%, 정기 예치금이 7% 늘며 점유율을 가져오는 모습이 보인다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "프린서플 파이낸셜 그룹 3분기 실적 보도자료 (2026-10-26)",
+                "publisher": "Principal Financial Group (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1126328/000110465926118774/tm2628273d1_ex99.htm",
+                "date": "2026-10-26",
+                "quote": "SMB momentum with transfer deposits up 21% and recurring deposits up 7%.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "q2b",
+            "statement": "근거 없음(출처에 없는 숫자라 제거됨)",
+            "evidence_level": "no_source",
+            "sources": [
+              {
+                "title": "프린서플 파이낸셜 그룹 3분기 실적 보도자료 (2026-10-26)",
+                "publisher": "Principal Financial Group (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1126328/000110465926118774/tm2628273d1_ex99.htm",
+                "date": "2026-10-26",
+                "quote": "AUM net cash flow (billions) | $(10.7) | $0.4 | $(11.1) | $(25.5) | $(7.8) | $(17.7) |",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ],
+            "statementOriginal": "반대로 돈 기준으로는 밀리고 있다 — 3분기 전사 운용자산 순현금흐름이 마이너스 107억 달러로 1년 전 플러스 4억 달러에서 뒤집혔다.",
+            "stripped": true
+          }
+        ],
+        "marketStructure": [],
+        "salesMargin": [
+          {
+            "id": "q4a",
+            "statement": "근거 없음(출처에 없는 숫자라 제거됨)",
+            "evidence_level": "no_source",
+            "sources": [
+              {
+                "title": "프린서플 파이낸셜 그룹 3분기 실적 보도자료 (2026-10-26)",
+                "publisher": "Principal Financial Group (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1126328/000110465926118774/tm2628273d1_ex99.htm",
+                "date": "2026-10-26",
+                "quote": "Incurred loss ratio remains below targeted range of 60%-64%, with\nimproved results in dental and group life.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ],
+            "statementOriginal": "단체보험은 인수심사를 조여 발생손해율 59%로 목표 범위 60~64%를 밑돌았고, 치과와 단체생명에서 결과가 좋아졌다.",
+            "stripped": true
+          },
+          {
+            "id": "q4b",
+            "statement": "근거 없음(출처에 없는 숫자라 제거됨)",
+            "evidence_level": "no_source",
+            "sources": [
+              {
+                "title": "프린서플 파이낸셜 그룹 2분기 실적 보도자료 (2026-07-27)",
+                "publisher": "Principal Financial Group (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1126328/000110465926087091/tm2621379d1_ex99.htm",
+                "date": "2026-07-27",
+                "quote": "Benefits sales up 11%; operating margin 5 improved\n300 bps |",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ],
+            "statementOriginal": "2분기에는 단체보험 판매가 11% 늘면서 영업이익률이 300bp(0.01%p 단위), 생명보험 영업이익률이 280bp 개선됐다.",
+            "stripped": true
+          }
+        ],
+        "costProductivity": [
+          {
+            "id": "q5a",
+            "statement": "Beam 은 클라우드 기반 기술과 인공지능을 핵심에 둔 구조라 회사는 이를 소기업 영업의 생산성 수단으로 설명한다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "프린서플 파이낸셜 그룹 10-Q 경영진 설명",
+                "publisher": "Principal Financial Group (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1126328/000110465926120103/pfg-20260930x10q.htm",
+                "date": "2026-10-29",
+                "quote": "Beam offers dental, vision and ancillary benefits supported by a cloud-native technology stack with artificial intelligence at its core, generating approximately $175.0 million in premiums in 2025.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "q5b",
+            "statement": "다만 지금은 비용을 줄이는 국면이 아니다 — 3분기 퇴직연금 부문 판매·관리비는 사업 투자로 990만 달러, 사업 성장으로 810만 달러 늘었다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "프린서플 파이낸셜 그룹 10-Q 경영진 설명",
+                "publisher": "Principal Financial Group (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1126328/000110465926120103/pfg-20260930x10q.htm",
+                "date": "2026-10-29",
+                "quote": "Operating expenses increased primarily due to a $9.9 million impact from investments in the business and an $8.1 million increase related to growth in the business.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ]
+      },
+      "ticker": "PFG",
+      "headline": "Beam 인수로 소기업 복지보험을 키우지만, 지금 이익 급증은 철수 사업 평가이익에서 왔다",
+      "nVerdict": "부분 충족",
+      "growthLink": "코드 33 이 보여 주는 가속(매출 증가율 -4.5% → 6.4% → 25.4%, 3분기 순이익 1년 전보다 195.6% 증가)은 새 제품이 만든 것이 아니다. 회사는 3분기 순이익 증가를 \"철수 사업에서 나온 세후 이익이 5.289억 달러 늘었고, 주로 펀드위드홀드 내재파생상품 평가액이 8.565억 달러 바뀐 덕\"이라고 직접 썼고, 매출 급증은 퇴직연금 부문의 일시납 단체연금(연금 이전 거래) 판매가 늘어 보험료가 3.231억 달러 증가한 것이라고 설명했다. 같은 분기 일회성을 뺀 비GAAP 영업이익은 2% 증가에 그쳤으니, Beam·소기업 영업·액티브 ETF 같은 새 동력이 숫자의 가속을 만들었다는 근거는 공시에 없다.",
+      "narrative": "새로운 것은 하나 분명하다. 회사는 2026년 9월 1일 소기업 2만 6,000곳 이상에 치과·안과 복지보험을 파는 Beam 인수를 마쳤고, Beam 의 2025년 보험료는 약 1.75억 달러였다. 다만 매출 기여는 아직 작다 — 3분기 단체보험 보험료·수수료가 5,020만 달러 늘었는데 회사는 그 대부분이 기존 사업 성장이고 Beam 의 몫은 작다고 못박았다. 이익에는 오히려 마이너스다. 같은 분기 단체보험 세전 영업이익은 통합 비용으로 550만 달러 깎였다. 기대치는 회사가 직접 말했다 — 이 인수가 2027년 단체보험 보험료·수수료 성장률을 중기 목표 범위 5~9%의 상단 이상으로 끌어올릴 것으로 본다. 두 번째 동력인 소기업·중견기업 퇴직연금 영업은 전환 예치금 21%, 정기 예치금 7% 증가로 숫자가 보이지만, 부문 순수익은 560만 달러 늘고 세전 영업이익은 1,250만 달러 줄었다. 세 번째로 사모시장 운용자산 6% 증가와 액티브 ETF 순유입 5억 달러가 들어왔지만, Investment Management 운용자산은 1년 전보다 3% 줄었고 통과비용 제외 영업수익도 운용보수 감소로 790만 달러 빠졌다. 이 그림을 꺾을 수 있는 건 12월에 터졌다 — 사이버 침해로 고객이 약 12일간 퇴직연금 계좌에 접속하지 못했고, 해당 사업은 확정기여형 연금 4만 2,000개·가입자 약 1,130만 명 규모다. 정리하면 새 동력은 확인되지만 지금의 이익 급증을 만든 주체는 아니며, 숫자로 증명될 시점은 2027년 단체보험 성장률이다.",
+      "watch": [
+        "4분기 단체보험 보험료·수수료 증가율이 Beam 을 온전히 반영해 3분기의 6%를 넘어서는지 — 넘지 못하면 인수 효과가 아직 매출로 오지 않은 것이다",
+        "회사가 말한 2027년 단체보험 보험료·수수료 성장률 5~9% 상단 이상 달성을 4분기 실적에서 다시 확인해 주는지, 통합 비용 규모를 얼마로 제시하는지",
+        "12월 접속 중단 뒤 4분기 운용자산 순현금흐름과 퇴직연금 해지·이탈이 3분기보다 더 나빠지는지, 사고 관련 비용·소송을 공시에 적는지",
+        "일회성을 뺀 비GAAP 영업이익 증가율이 3분기의 3%에서 다시 두 자릿수로 돌아오는지 — 돌아오지 않으면 이익 급증은 철수 사업 평가이익 하나였다는 뜻이다"
+      ],
+      "sourceGap": "실적 발표 콜 원고와 국내 증권사 리포트는 자료에 없었고, 12월 사이버 침해의 재무 영향을 담은 회사 공시도 아직 없다",
+      "factcheck": {
+        "verdict": "pass",
+        "removed": [],
+        "reasons": []
+      },
+      "status": "done",
+      "v": 2,
+      "researchedOn": "2026-12-15",
+      "asOf": "2026-10-29",
+      "why": "신규",
+      "docs": [
+        {
+          "label": "실적 보도자료 (2026-10-26)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1126328/000110465926118774/tm2628273d1_ex99.htm",
+          "filingDate": "2026-10-26"
+        },
+        {
+          "label": "실적 보도자료 (2026-07-27)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1126328/000110465926087091/tm2621379d1_ex99.htm",
+          "filingDate": "2026-07-27"
+        },
+        {
+          "label": "10-Q 경영진 설명 (2026-10-29)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1126328/000110465926120103/pfg-20260930x10q.htm",
+          "filingDate": "2026-10-29"
+        }
+      ],
+      "code33": {
+        "rows": [
+          {
+            "periodEnd": "2026-09-30",
+            "revenueYoy": 25.4,
+            "netIncomeYoy": 195.6,
+            "netMargin": 13.7
+          },
+          {
+            "periodEnd": "2026-06-30",
+            "revenueYoy": 6.4,
+            "netIncomeYoy": -0.7,
+            "netMargin": 10.3
+          },
+          {
+            "periodEnd": "2026-03-31",
+            "revenueYoy": -4.5,
+            "netIncomeYoy": 782.7,
+            "netMargin": 12
+          }
+        ],
+        "rising": {
+          "revenue": true,
+          "netIncome": false,
+          "netMargin": false
+        },
+        "all": false
+      },
+      "quarters": [
+        {
+          "periodEnd": "2026-09-30",
+          "revenue": 4616400000,
+          "netIncome": 631900000,
+          "yoy": {
+            "revenue": 25.4,
+            "profit": null,
+            "netIncome": 195.6,
+            "priorEnd": "2025-09-30"
+          }
+        },
+        {
+          "periodEnd": "2026-06-30",
+          "revenue": 3905800000,
+          "netIncome": 403400000,
+          "yoy": {
+            "revenue": 6.4,
+            "profit": null,
+            "netIncome": -0.7,
+            "priorEnd": "2025-06-30"
+          }
+        },
+        {
+          "periodEnd": "2026-03-31",
+          "revenue": 3529100000,
+          "netIncome": 424600000,
+          "yoy": {
+            "revenue": -4.5,
+            "profit": null,
+            "netIncome": 782.7,
+            "priorEnd": "2025-03-31"
+          }
+        },
+        {
+          "periodEnd": "2025-12-31",
+          "revenue": 4576700000,
+          "netIncome": 587400000,
+          "yoy": {
+            "revenue": -3.7,
+            "profit": null,
+            "netIncome": -37,
+            "priorEnd": "2024-12-31"
+          }
+        }
+      ],
+      "consensus": {
+        "saleCy": 1.25,
+        "saleNy": 9.28,
+        "epsCy": 11.25,
+        "epsNy": 9.04
+      }
+    },
+    "UTHR": {
+      "ticker": "UTHR",
+      "headline": "Tyvaso DPI 가 매출을 되살렸고, 경쟁약 Yutrepia 의 PH-ILD 적응증 삭제가 다음 가속 장치다",
+      "nVerdict": "충족",
+      "drivers": [
+        {
+          "what": "Tyvaso DPI — 트레프로스티닐을 가루약으로 들이마시는 흡입기(DPI) 제품. 2022년 5월 FDA 승인 뒤 지금 회사 매출 증가를 사실상 혼자 끌고 있다",
+          "kind": "product",
+          "stage": "매출 발생 중",
+          "since": "2022-05",
+          "basis": [
+            {
+              "id": "d1b1",
+              "statement": "Tyvaso DPI 는 2022년 5월 FDA 승인을 받은, 트레프로스티닐을 가루로 들이마시는 흡입 제품이다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "유나이티드 테라퓨틱스 10-Q 경영진 설명 (2026-11-04)",
+                  "publisher": "United Therapeutics Corporation (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1082554/000108255426000035/uthr-20260930.htm",
+                  "date": "2026-11-04",
+                  "quote": "• Tyvaso DPI, a dry powder inhaled formulation of the prostacyclin analogue treprostinil, approved by the FDA in May 2022 to improve exercise ability in patients with pulmonary arterial hypertension ( PAH ) and PH-ILD.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1b2",
+              "statement": "회사는 2분기 말 기준으로 Tyvaso DPI 의 신규 투약 개시·의뢰·상업 환자·전체 환자 수가 모두 사상 최고였다고 밝혔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "유나이티드 테라퓨틱스 2분기 실적 보도자료 (2026-08-05)",
+                  "publisher": "United Therapeutics Corporation (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1082554/000108255426000028/uthrq22026-ex991.htm",
+                  "date": "2026-08-05",
+                  "quote": "“Tyvaso DPI exited the second quarter at record levels of starts, referrals, commercial patients, and total patients, reflecting strong underlying demand,” said Michael Benkowitz , President and Chief Operating Officer of United Therapeutics.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "revenueImpact": [
+            {
+              "id": "d1r1",
+              "statement": "3분기 Tyvaso DPI 매출 증가는 주로 판매량이 4,390만 달러어치 늘어난 것과 가격 인상에서 나왔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "유나이티드 테라퓨틱스 3분기 실적 보도자료 (2026-11-04)",
+                  "publisher": "United Therapeutics Corporation (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1082554/000108255426000036/uthrq32026-ex991.htm",
+                  "date": "2026-11-04",
+                  "quote": "The growth in Tyvaso DPI revenues resulted primarily from an increase in quantities sold of $43.9 million and a price increase, partially offset by higher gross-to-net deductions.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1r2",
+              "statement": "Tyvaso 계열 전체 매출은 3분기 5.038억 달러로 1년 전 4.780억 달러보다 5% 늘었는데, Tyvaso DPI 증가가 네뷸라이저형 Tyvaso 감소를 덮었기 때문이다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "유나이티드 테라퓨틱스 3분기 실적 보도자료 (2026-11-04)",
+                  "publisher": "United Therapeutics Corporation (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1082554/000108255426000036/uthrq32026-ex991.htm",
+                  "date": "2026-11-04",
+                  "quote": "Total Tyvaso revenues increased by five percent to $503.8 million in the third quarter of 2026, as compared to $478.0 million in the third quarter of 2025, driven by growth in Tyvaso DPI revenues, partially offset by a decrease in Nebulized Tyvaso revenues.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1r3",
+              "statement": "그 결과 3분기 전체 매출은 8.325억 달러로 1년 전 7.995억 달러보다 4% 늘었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "유나이티드 테라퓨틱스 3분기 실적 보도자료 (2026-11-04)",
+                  "publisher": "United Therapeutics Corporation (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1082554/000108255426000036/uthrq32026-ex991.htm",
+                  "date": "2026-11-04",
+                  "quote": "Total revenues in the third quarter of 2026 increased by four percent year-over-year to $832.5 million, compared to $799.5 million in the third quarter of 2025.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "profitImpact": [
+            {
+              "id": "d1p1",
+              "statement": "2분기에는 Tyvaso DPI 재고를 환자 수요에 맞춰 확보하려던 공급 계약에서 750만 달러의 예상 손실이 재고충당금으로 잡혀 매출원가를 밀어 올렸다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "유나이티드 테라퓨틱스 2분기 실적 보도자료 (2026-08-05)",
+                  "publisher": "United Therapeutics Corporation (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1082554/000108255426000028/uthrq22026-ex991.htm",
+                  "date": "2026-08-05",
+                  "quote": "Of this increased amount, $7.5 million related to estimated losses under a commercial supply agreement intended to provide sufficient Tyvaso DPI inventory to meet the needs of our patients.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "expectedGrowth": [
+            {
+              "id": "d1e1",
+              "statement": "회사는 가까운 장래의 매출 성장이 무엇보다 Tyvaso DPI 판매의 계속된 증가에서 올 것이라고 10-Q 경영진 설명에 적었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "유나이티드 테라퓨틱스 10-Q 경영진 설명 (2026-11-04)",
+                  "publisher": "United Therapeutics Corporation (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1082554/000108255426000035/uthr-20260930.htm",
+                  "date": "2026-11-04",
+                  "quote": "We anticipate that revenue growth over the near-term will be driven primarily by: (1) continued growth in sales of Tyvaso DPI, including as a result of the expected removal of PH-ILD from the Yutrepia label;",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "counter": [
+            {
+              "id": "d1c1",
+              "statement": "회사는 경쟁 약이 나와 있어 3분기와 1~9월에 네뷸라이저형 Tyvaso·Tyvaso DPI·Remodulin 판매가 부정적 영향을 받았다고 스스로 적었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "유나이티드 테라퓨틱스 10-Q 경영진 설명 (2026-11-04)",
+                  "publisher": "United Therapeutics Corporation (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1082554/000108255426000035/uthr-20260930.htm",
+                  "date": "2026-11-04",
+                  "quote": "We believe the availability of competitive therapies negatively impacted sales of Nebulized Tyvaso, Tyvaso DPI, and Remodulin for the three and nine months ended September 30, 2026.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1c2",
+              "statement": "회사는 Insmed 의 트레프로스티닐 팔미틸 흡입분말(TPIP)과 Liquidia 의 L606 같은 신규 브랜드·복제 치료제가 나올 가능성을 위험으로 꼽았다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "유나이티드 테라퓨틱스 10-Q 경영진 설명 (2026-11-04)",
+                  "publisher": "United Therapeutics Corporation (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1082554/000108255426000035/uthr-20260930.htm",
+                  "date": "2026-11-04",
+                  "quote": "the potential launch of new branded and generic therapies for PAH, PH-ILD, IPF, and/or PPF, such as Insmed Incorporated’s treprostinil palmitil inhalation powder ( TPIP ) and Liquidia’s L606",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "what": "Liquidia 와의 특허 소송 합의 — 경쟁약 Yutrepia 의 라벨에서 PH-ILD(간질성 폐질환에 동반된 폐고혈압) 적응증이 빠지고, 손해배상 3.304억 달러를 받기로 했다",
+          "kind": "contract",
+          "stage": "출시",
+          "since": "2026-10",
+          "basis": [
+            {
+              "id": "d2b1",
+              "statement": "2026년 9월 30일 법원이 Yutrepia 가 회사의 PH-ILD 치료 특허 중 유효한 청구항 두 개를 침해했다고 판단했고, 10월 1일 Liquidia 는 라벨에서 PH-ILD 적응증을 빼는 보충 신청서를 FDA 에 냈다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "유나이티드 테라퓨틱스 10-Q 경영진 설명 (2026-11-04)",
+                  "publisher": "United Therapeutics Corporation (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1082554/000108255426000035/uthr-20260930.htm",
+                  "date": "2026-11-04",
+                  "quote": "On September 30, 2026, the District Court ruled that Liquidia’s product infringes two valid claims of this patent. As a result of this decision, on October 1, 2026, Liquidia filed a supplement to its NDA to remove the PH-ILD indication from the Yutrepia labeling.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d2b2",
+              "statement": "합의에 따라 Liquidia 는 침해 판매에 대한 과거·장래 손해배상 추정액으로 3.304억 달러를 회사에 지급하기로 했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "유나이티드 테라퓨틱스 10-Q 경영진 설명 (2026-11-04)",
+                  "publisher": "United Therapeutics Corporation (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1082554/000108255426000035/uthr-20260930.htm",
+                  "date": "2026-11-04",
+                  "quote": "Under our settlement agreement, Liquidia also agreed to pay us $330.4 million as an estimate of past and future damages resulting from infringing sales of its product.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "revenueImpact": [
+            {
+              "id": "d2r1",
+              "statement": "회사는 이 결과로 PH-ILD 환자에게 네뷸라이저형 Tyvaso 와 Tyvaso DPI 가 처방되는 수가 늘 것으로 보면서도, 시기와 크기는 불확실하다고 밝혔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "유나이티드 테라퓨틱스 10-Q 경영진 설명 (2026-11-04)",
+                  "publisher": "United Therapeutics Corporation (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1082554/000108255426000035/uthr-20260930.htm",
+                  "date": "2026-11-04",
+                  "quote": "We believe this outcome will result in an increase in the number of patients being prescribed Nebulized Tyvaso and Tyvaso DPI for PH-ILD, although the timing and extent of this impact is uncertain as it is unclear to what extent Yutrepia will continue to be used off-label to treat PH-ILD.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d2r2",
+              "statement": "2026년 10월 Liquidia 에서 1.85억 달러를 이미 받았고, 남은 1.454억 달러는 2027년 상반기에 두 번에 나눠 받는다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "유나이티드 테라퓨틱스 10-Q 경영진 설명 (2026-11-04)",
+                  "publisher": "United Therapeutics Corporation (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1082554/000108255426000035/uthr-20260930.htm",
+                  "date": "2026-11-04",
+                  "quote": "In October 2026, we received $185.0 million from Liquidia under the Settlement Agreement. Liquidia is obligated to pay us an additional $145.4 million in two equal installments in the first half of 2027.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "profitImpact": [
+            {
+              "id": "d2p1",
+              "statement": "3분기 판매·관리비(SG&A) 감소는 주로 Liquidia 합의와 함께 정리한 Sandoz 소송의 기존 충당금을 되돌린 데서 나왔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "유나이티드 테라퓨틱스 3분기 실적 보도자료 (2026-11-04)",
+                  "publisher": "United Therapeutics Corporation (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1082554/000108255426000036/uthrq32026-ex991.htm",
+                  "date": "2026-11-04",
+                  "quote": "The change in litigation accrual for the three months ended September 30, 2026, as compared to the same period in 2025, was primarily due to the reversal of a previously accrued liability related to the Sandoz litigation matter, which we agreed to settle in October 2026 in connection with our settlement with Liquidia Technologies, Inc.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "expectedGrowth": [
+            {
+              "id": "d2e1",
+              "statement": "회사는 Yutrepia 라벨에서 PH-ILD 가 빠지면 Tyvaso DPI 와 네뷸라이저형 Tyvaso 를 처방받는 PH-ILD 환자 증가가 더 빨라질 것으로 본다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "유나이티드 테라퓨틱스 10-Q 경영진 설명 (2026-11-04)",
+                  "publisher": "United Therapeutics Corporation (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1082554/000108255426000035/uthr-20260930.htm",
+                  "date": "2026-11-04",
+                  "quote": "(2) growth in the number of PH-ILD patients prescribed Tyvaso DPI and Nebulized Tyvaso, which we believe will accelerate as a result of the anticipated removal of PH-ILD from the Yutrepia label ;",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "counter": [
+            {
+              "id": "d2c1",
+              "statement": "합의는 FDA 가 라벨 수정을 승인하기 전까지 Liquidia 가 지금 라벨 그대로 Yutrepia 를 계속 팔 수 있도록 허용한다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "유나이티드 테라퓨틱스 10-Q 경영진 설명 (2026-11-04)",
+                  "publisher": "United Therapeutics Corporation (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1082554/000108255426000035/uthr-20260930.htm",
+                  "date": "2026-11-04",
+                  "quote": "In addition, our Settlement Agreement permits Liquidia to continue to sell Yutrepia under its current labeling, but must immediately cease, desist, and terminate all activities related to the marketing, advertising, promotion, proactive medical education, and detailing of Yutrepia for the treatment of PH-ILD.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d2c2",
+              "statement": "PAH 쪽에서는 머크의 Winrevair 가 2024년, Liquidia 의 Yutrepia 가 2025년 미국에서 출시돼 경쟁이 남아 있다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "유나이티드 테라퓨틱스 10-Q 경영진 설명 (2026-11-04)",
+                  "publisher": "United Therapeutics Corporation (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1082554/000108255426000035/uthr-20260930.htm",
+                  "date": "2026-11-04",
+                  "quote": "competition from Winrevair and Yutrepia, which launched in the United States in 2024 and 2025, respectively",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "what": "네뷸라이저형 Tyvaso 의 특발성 폐섬유증(IPF) 적응증 추가와 먹는 PAH 신약 ralinepag 서방정 — 둘 다 임상 3상 성공 후 FDA 심사 중",
+          "kind": "product",
+          "stage": "발표만",
+          "since": "2026-06",
+          "basis": [
+            {
+              "id": "d3b1",
+              "statement": "2026년 6월 네뷸라이저형 Tyvaso 에 IPF 적응증을 더하는 보충 신약 신청을 냈고, 9월 FDA 가 접수하면서 심사 목표일을 2027년 4월 26일로 정했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "유나이티드 테라퓨틱스 10-Q 경영진 설명 (2026-11-04)",
+                  "publisher": "United Therapeutics Corporation (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1082554/000108255426000035/uthr-20260930.htm",
+                  "date": "2026-11-04",
+                  "quote": "In June 2026, we submitted a supplemental NDA ( sNDA ) to the FDA to add IPF to the labeled indications for Nebulized Tyvaso. In September 2026, we were notified that the FDA had accepted our sNDA with a user fee goal date of April 26, 2027. We believe there are approximately 100,000 IPF patients in the United States.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d3b2",
+              "statement": "2026년 6월 ralinepag 서방정의 신약 신청을 냈고, 8월 FDA 가 접수하면서 심사 목표일을 2027년 6월 24일로 정했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "유나이티드 테라퓨틱스 10-Q 경영진 설명 (2026-11-04)",
+                  "publisher": "United Therapeutics Corporation (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1082554/000108255426000035/uthr-20260930.htm",
+                  "date": "2026-11-04",
+                  "quote": "In June 2026, we submitted an NDA to the FDA seeking approval to market ralinepag extended-release tablets for PAH. In August 2026, we were notified that the FDA had accepted our NDA and established a user fee goal date of June 24, 2027.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "revenueImpact": [
+            {
+              "id": "d3r1",
+              "statement": "아직 매출은 없고, 회사는 미국 IPF 환자를 약 10만 명으로 본다고만 밝혔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "유나이티드 테라퓨틱스 10-Q 경영진 설명 (2026-11-04)",
+                  "publisher": "United Therapeutics Corporation (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1082554/000108255426000035/uthr-20260930.htm",
+                  "date": "2026-11-04",
+                  "quote": "In September 2026, we were notified that the FDA had accepted our sNDA with a user fee goal date of April 26, 2027. We believe there are approximately 100,000 IPF patients in the United States.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d3r2",
+              "statement": "ralinepag 의 비교 대상인 존슨앤드존슨의 Uptravi 는 2025년 세계 매출 19억 달러가 넘었고 그중 미국이 15억 달러가 넘었다고 회사가 적었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "유나이티드 테라퓨틱스 10-Q 경영진 설명 (2026-11-04)",
+                  "publisher": "United Therapeutics Corporation (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1082554/000108255426000035/uthr-20260930.htm",
+                  "date": "2026-11-04",
+                  "quote": "In 2025, Johnson & Johnson reported global sales of Uptravi of over $1.9 billion, including over $1.5 billion in U.S. sales, reflecting a growth rate of approximately 5 percent over 2024.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "profitImpact": [],
+          "expectedGrowth": [
+            {
+              "id": "d3e1",
+              "statement": "CEO 는 IPF 용 네뷸라이저형 Tyvaso 와 PAH 용 ralinepag 정제를 내년 승인 가능성이 있는, 성장 구도를 크게 바꿀 수 있는 수십억 달러 규모의 두 촉매라고 표현했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "유나이티드 테라퓨틱스 2분기 실적 보도자료 (2026-08-05)",
+                  "publisher": "United Therapeutics Corporation (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1082554/000108255426000028/uthrq22026-ex991.htm",
+                  "date": "2026-08-05",
+                  "quote": "By next year, we expect potential approvals for Nebulized Tyvaso in IPF and ralinepag tablets in PAH, two potentially transformative, multi-billion-dollar catalysts that could significantly enhance our growth profile.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d3e2",
+              "statement": "회사는 세 건의 3상 성공으로 두 제품의 FDA 승인을 가까운 장래에 예상하며, 이것이 이번 10년 말과 그 이후까지 상당한 매출 기회를 준다고 10-Q 경영진 설명에 적었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "유나이티드 테라퓨틱스 10-Q 경영진 설명 (2026-11-04)",
+                  "publisher": "United Therapeutics Corporation (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1082554/000108255426000035/uthr-20260930.htm",
+                  "date": "2026-11-04",
+                  "quote": "In addition, with the successful results of our ADVANCE OUTCOMES , TETON-1 , and TETON-2 studies, we anticipate FDA approval of ralinepag extended-release tablets for PAH and Nebulized Tyvaso for the treatment of IPF in the near-term, subject, in the case of ralinepag, to resolution of the API manufacturing issues described above, providing the opportunity for significant revenue through the end of the decade and beyond.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "counter": [
+            {
+              "id": "d3c1",
+              "statement": "ralinepag 원료를 단독으로 만드는 ScinoPharm 공장이 2026년 9월 말 FDA 실사에서 '시정 조치 필요' 등급을 받아, 이 문제가 풀리기 전에는 FDA 가 신약 신청을 승인할 수 없다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "유나이티드 테라퓨틱스 10-Q 경영진 설명 (2026-11-04)",
+                  "publisher": "United Therapeutics Corporation (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1082554/000108255426000035/uthr-20260930.htm",
+                  "date": "2026-11-04",
+                  "quote": "In late September 2026, we were notified that the FDA had classified the outcome of a current Good Manufacturing Practices ( cGMP ) inspection of ScinoPharm’s facility as “Official Action Indicated” ( OAI ), meaning that the facility is in an unacceptable state of compliance, and that the FDA may consider regulatory and/or administrative actions. The FDA has indicated that satisfactory resolution of the deficiencies identified in this inspection of the ScinoPharm facility, likely confirmed by the FDA after a cGMP reinspection and/or a preapproval inspection, will be required before the FDA can approve our NDA for ralinepag tablets.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d3c2",
+              "statement": "대체 생산처를 새로 적격화하는 일은 길고 불확실해 2027년 6월 심사 목표일 전에 끝나지 않을 가능성이 크다고 회사가 적었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "유나이티드 테라퓨틱스 10-Q 경영진 설명 (2026-11-04)",
+                  "publisher": "United Therapeutics Corporation (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1082554/000108255426000035/uthr-20260930.htm",
+                  "date": "2026-11-04",
+                  "quote": "However, qualifying any new manufacturing source is a lengthy and uncertain process that likely will not be completed in advance of the anticipated June 2027 action date for our ralinepag NDA.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d3c3",
+              "statement": "IPF·PPF 쪽에서는 베링거인겔하임의 Jascayd 가 2025년 4분기에 이미 승인됐다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "유나이티드 테라퓨틱스 10-Q 경영진 설명 (2026-11-04)",
+                  "publisher": "United Therapeutics Corporation (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1082554/000108255426000035/uthr-20260930.htm",
+                  "date": "2026-11-04",
+                  "quote": "competition from Boehringer’s Jascayd, which was approved for IPF and PPF in the fourth quarter of 2025",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "growthLink": "코드 33 으로 본 최근 3분기는 매출 증가율이 -1.6% → -1.9% → +4.1% 로 3분기 만에 플러스로 돌아섰지만, 순이익 증가율(-14.7% → +7.6% → -23.6%)과 순이익률(35.2% → 42.5% → 31.1%)은 오르내려 세 지표가 함께 오르는 조건은 채우지 못했다. 매출이 다시 늘어난 원인은 회사 설명대로 Tyvaso DPI 판매량이 4,390만 달러, Orenitram 판매량이 1,490만 달러 늘어난 것이다. 반면 3분기 순이익이 줄어든 것은 Thymmune 인수로 생긴 개발 중 연구자산 비용 때문에 연구개발비가 크게 늘고 그 비용이 세금에서 공제되지 않아 세율이 올라간 탓으로, 새 동력이 꺾여서가 아니다.",
+      "quality": {
+        "newProduct": [
+          {
+            "id": "q1a",
+            "statement": "가장 중요한 새 제품은 기존 네뷸라이저형 Tyvaso 에 특발성 폐섬유증(IPF) 적응증을 더하는 보충 신청으로, FDA 가 2027년 4월 26일을 심사 목표일로 잡았고 회사는 미국 IPF 환자를 약 10만 명으로 본다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "유나이티드 테라퓨틱스 10-Q 경영진 설명 (2026-11-04)",
+                "publisher": "United Therapeutics Corporation (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1082554/000108255426000035/uthr-20260930.htm",
+                "date": "2026-11-04",
+                "quote": "In June 2026, we submitted a supplemental NDA ( sNDA ) to the FDA to add IPF to the labeled indications for Nebulized Tyvaso. In September 2026, we were notified that the FDA had accepted our sNDA with a user fee goal date of April 26, 2027. We believe there are approximately 100,000 IPF patients in the United States.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "marketShare": [
+          {
+            "id": "q2a",
+            "statement": "회사는 차별화된 기기와 축적된 임상 경험, PH-ILD 에 남은 기회를 들어 흡입 프로스타사이클린 계열에서 선두 자리를 넓힐 수 있다고 본다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "유나이티드 테라퓨틱스 2분기 실적 보도자료 (2026-08-05)",
+                "publisher": "United Therapeutics Corporation (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1082554/000108255426000028/uthrq22026-ex991.htm",
+                "date": "2026-08-05",
+                "quote": "Supported by our competitively differentiated device, deep clinical experience, and significant remaining opportunity in PH-ILD, we are confident in our ability to extend our leadership position in the inhaled prostacyclin class.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "q2b",
+            "statement": "회사는 Yutrepia 가 라벨 수정 승인 뒤 PH-ILD 적응증으로 팔리지 못하게 되면서 자사 제품의 PH-ILD 처방이 늘어날 것으로 본다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "유나이티드 테라퓨틱스 10-Q 경영진 설명 (2026-11-04)",
+                "publisher": "United Therapeutics Corporation (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1082554/000108255426000035/uthr-20260930.htm",
+                "date": "2026-11-04",
+                "quote": "We believe revenues from our existing product portfolio will grow, particularly given the addressable U.S. market opportunity for Tyvaso DPI and Nebulized Tyvaso in patients with PH-ILD, and given that Yutrepia will no longer be indicated for the treatment of PH-ILD following FDA approval of Liquidia’s label amendment.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "marketStructure": [
+          {
+            "id": "q3a",
+            "statement": "회사는 몇몇 대형 제약사가 쓸 수 있는 PAH 치료제의 상당수를 쥐고 있는 경쟁이 심한 시장이라고 적었다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "유나이티드 테라퓨틱스 10-Q 경영진 설명 (2026-11-04)",
+                "publisher": "United Therapeutics Corporation (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1082554/000108255426000035/uthr-20260930.htm",
+                "date": "2026-11-04",
+                "quote": "We operate in a highly competitive market in which several large pharmaceutical companies control many of the available PAH therapies, including Merck, which received FDA approval for Winrevair (sotatercept-csrk) to treat PAH in March 2024.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "q3b",
+            "statement": "다만 복제약 진입에도 2026년 9월 30일까지 미국 Remodulin 매출 잠식은 제한적이었다고 회사는 밝혔다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "유나이티드 테라퓨틱스 10-Q 경영진 설명 (2026-11-04)",
+                "publisher": "United Therapeutics Corporation (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1082554/000108255426000035/uthr-20260930.htm",
+                "date": "2026-11-04",
+                "quote": "Through September 30, 2026, we have seen limited erosion of Remodulin sales as a result of generic treprostinil competition in the United States.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "salesMargin": [
+          {
+            "id": "q4a",
+            "statement": "3분기 영업·마케팅비 증가는 주로 인력이 늘어난 데서 나왔다고 회사는 설명했다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "유나이티드 테라퓨틱스 3분기 실적 보도자료 (2026-11-04)",
+                "publisher": "United Therapeutics Corporation (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1082554/000108255426000036/uthrq32026-ex991.htm",
+                "date": "2026-11-04",
+                "quote": "The increase in sales and marketing expense for the three months ended September 30, 2026, as compared to the same period in 2025, was primarily due to an increase in personnel expense due to growth in headcount.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "q4b",
+            "statement": "가격 인상은 보통 연 한 자릿수 퍼센트였고, Adcirca 만 릴리가 가격을 정한다고 회사는 밝혔다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "유나이티드 테라퓨틱스 10-Q 경영진 설명 (2026-11-04)",
+                "publisher": "United Therapeutics Corporation (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1082554/000108255426000035/uthr-20260930.htm",
+                "date": "2026-11-04",
+                "quote": "To the extent we have increased the price of any of our products, increases have typically been in the single-digit percentages per year, except for Adcirca, the price of which is set solely by Lilly.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "costProductivity": [
+          {
+            "id": "q5a",
+            "statement": "ralinepag 원료를 자체 생산하려고 메릴랜드 실버스프링 공장의 적격성 확보를 진행하면서 대체 위탁 생산처도 함께 보고 있다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "유나이티드 테라퓨틱스 10-Q 경영진 설명 (2026-11-04)",
+                "publisher": "United Therapeutics Corporation (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1082554/000108255426000035/uthr-20260930.htm",
+                "date": "2026-11-04",
+                "quote": "We are working to qualify our Silver Spring, Maryland facility to manufacture our primary commercial supply of ralinepag API, and also evaluating alternative third-party manufacturers.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "q5b",
+            "statement": "2026년 10월 ralinepag DPI 를 만들 노스캐롤라이나 리서치트라이앵글파크 공장 건설을 마쳤다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "유나이티드 테라퓨틱스 10-Q 경영진 설명 (2026-11-04)",
+                "publisher": "United Therapeutics Corporation (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1082554/000108255426000035/uthr-20260930.htm",
+                "date": "2026-11-04",
+                "quote": "In October 2026, we completed construction of a manufacturing facility in Research Triangle Park, North Carolina, which we plan to use to manufacture ralinepag DPI.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ]
+      },
+      "narrative": "지금 이 회사의 매출을 다시 늘리고 있는 것은 가루약 흡입기형 제품 Tyvaso DPI 하나다. 3분기 Tyvaso DPI 매출 증가는 주로 판매량이 4,390만 달러어치 늘고 가격이 오른 데서 나왔고, 그 덕에 Tyvaso 계열 전체 매출이 5.038억 달러로 1년 전 4.780억 달러보다 5% 늘면서 회사 전체 매출도 8.325억 달러로 4% 증가했다. 두 번째 동력은 제품이 아니라 소송 합의다 — 2026년 9월 30일 법원이 경쟁약 Yutrepia 의 특허 침해를 인정하자 Liquidia 는 10월 1일 라벨에서 PH-ILD 적응증을 빼는 신청을 냈고, 손해배상 3.304억 달러 중 1.85억 달러는 10월에 이미 들어왔다. 이익 쪽에서 당장 드러난 효과는 3분기 판매·관리비 감소인데, 회사는 이를 Liquidia 합의와 함께 정리한 Sandoz 소송 충당금을 되돌린 결과라고 설명했다. 반대로 2분기에는 Tyvaso DPI 재고 확보용 공급 계약에서 750만 달러의 예상 손실이 재고충당금으로 잡혀 원가를 밀어 올린 적이 있다. 기대 성장률은 회사 자신의 전망뿐이다 — 경영진은 가까운 장래 성장이 Tyvaso DPI 판매 증가와 Yutrepia 라벨에서 PH-ILD 가 빠지는 데서 올 것이라고 적었고, CEO 는 IPF 용 네뷸라이저형 Tyvaso 와 PAH 용 ralinepag 정제를 수십억 달러 규모의 두 촉매라고 표현했다. 다만 이 둘은 아직 심사 중이라 매출이 전혀 없고, 회사는 미국 IPF 환자 약 10만 명과 Uptravi 의 2025년 세계 매출 19억 달러 초과를 규모의 가늠자로 제시했을 뿐이다. 이 그림을 꺾을 수 있는 것은 셋이다 — 회사 스스로 경쟁 약 때문에 네뷸라이저형 Tyvaso·Tyvaso DPI·Remodulin 판매가 깎였다고 적었고, ralinepag 원료를 단독으로 만드는 ScinoPharm 공장이 FDA 실사에서 시정 조치 필요 등급을 받아 승인이 밀릴 수 있으며, Yutrepia 는 라벨 수정이 승인될 때까지 지금 라벨로 계속 팔린다. 숫자로 보면 매출은 3분기 만에 플러스로 돌아섰지만 순이익은 Thymmune 인수 비용 때문에 줄어, 매출·이익·이익률이 함께 오르는 조건은 아직 아니다.",
+      "watch": [
+        "4분기와 2027년 1분기에 Tyvaso DPI 매출이 3분기처럼 두 자릿수 증가를 이어 가는지, 네뷸라이저형 Tyvaso 의 감소가 멈추는지",
+        "Yutrepia 라벨 수정이 FDA 승인을 받는지, 그리고 회사가 PH-ILD 처방 환자 수 증가를 숫자로 밝히는지",
+        "ralinepag 원료 공장(ScinoPharm)의 FDA 재실사 결과가 2027년 6월 24일 심사 목표일 전에 정리되는지",
+        "2027년 4월 26일 IPF 적응증 결정과, 그 뒤 IPF 용 네뷸라이저형 Tyvaso 의 메디케어 보험 적용을 확보하는지"
+      ],
+      "sourceGap": "국내 증권사 리포트와 리포트 원문 PDF 가 없었고, 3분기 실적 발표 콜 원고도 원문으로 열지 못해 회사·증권사의 매출 가이던스 수치는 공시 문장에 있는 것만 썼다.",
+      "factcheck": {
+        "verdict": "pass",
+        "removed": [],
+        "reasons": []
+      },
+      "status": "done",
+      "v": 2,
+      "researchedOn": "2026-12-15",
+      "asOf": "2026-11-04",
+      "why": "신규",
+      "docs": [
+        {
+          "label": "실적 보도자료 (2026-11-04)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1082554/000108255426000036/uthrq32026-ex991.htm",
+          "filingDate": "2026-11-04"
+        },
+        {
+          "label": "실적 보도자료 (2026-08-05)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1082554/000108255426000028/uthrq22026-ex991.htm",
+          "filingDate": "2026-08-05"
+        },
+        {
+          "label": "10-Q 경영진 설명 (2026-11-04)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1082554/000108255426000035/uthr-20260930.htm",
+          "filingDate": "2026-11-04"
+        }
+      ],
+      "code33": {
+        "rows": [
+          {
+            "periodEnd": "2026-09-30",
+            "revenueYoy": 4.1,
+            "netIncomeYoy": -23.6,
+            "netMargin": 31.1
+          },
+          {
+            "periodEnd": "2026-06-30",
+            "revenueYoy": -1.9,
+            "netIncomeYoy": 7.6,
+            "netMargin": 42.5
+          },
+          {
+            "periodEnd": "2026-03-31",
+            "revenueYoy": -1.6,
+            "netIncomeYoy": -14.7,
+            "netMargin": 35.2
+          }
+        ],
+        "rising": {
+          "revenue": false,
+          "netIncome": false,
+          "netMargin": false
+        },
+        "all": false
+      },
+      "quarters": [
+        {
+          "periodEnd": "2026-09-30",
+          "revenue": 832500000,
+          "netIncome": 258600000,
+          "yoy": {
+            "revenue": 4.1,
+            "profit": -20.8,
+            "netIncome": -23.6,
+            "priorEnd": "2025-09-30"
+          }
+        },
+        {
+          "periodEnd": "2026-06-30",
+          "revenue": 783300000,
+          "netIncome": 333000000,
+          "yoy": {
+            "revenue": -1.9,
+            "profit": -9.2,
+            "netIncome": 7.6,
+            "priorEnd": "2025-06-30"
+          }
+        },
+        {
+          "periodEnd": "2026-03-31",
+          "revenue": 781500000,
+          "netIncome": 274900000,
+          "yoy": {
+            "revenue": -1.6,
+            "profit": -14.9,
+            "netIncome": -14.7,
+            "priorEnd": "2025-03-31"
+          }
+        },
+        {
+          "periodEnd": "2025-12-31",
+          "revenue": 790200000,
+          "netIncome": 364300000,
+          "yoy": {
+            "revenue": 7.4,
+            "profit": -0.3,
+            "netIncome": 20.9,
+            "priorEnd": "2024-12-31"
+          }
+        }
+      ],
+      "consensus": {
+        "saleCy": 2.31,
+        "saleNy": 9.21,
+        "epsCy": -15.3,
+        "epsNy": 26.04
+      }
+    },
+    "INCY": {
+      "ticker": "INCY",
+      "headline": "Opzelura와 새 혈액·종양 3종이 Jakafi 밖 성장을 만들고 있다",
+      "nVerdict": "충족",
+      "drivers": [
+        {
+          "id": "d1",
+          "what": "Opzelura(룩솔리티닙 크림) — 아토피 피부염·백반증에 바르는 스테로이드 없는 연고형 JAK 억제제. 소아 적용 확대와 유럽 중등도 아토피 승인으로 판매 범위를 계속 넓히는 중",
+          "kind": "product",
+          "stage": "매출 발생 중",
+          "since": "2021-09",
+          "basis": [
+            {
+              "id": "d1b1",
+              "statement": "유럽연합에서는 지난 7월 중등도 아토피 피부염 성인 치료로 승인받아, 회사 설명으로는 유럽 최초의 스테로이드 없는 바르는 JAK 억제제가 됐다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "인사이트 10-Q 경영진 설명",
+                  "publisher": "인사이트 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/879169/000087916926000066/incy-20260930.htm",
+                  "date": "2026-10-29",
+                  "quote": "In July 2026, the European Commission approved OPZELURA for the treatment of moderate AD in adult patients for whom topical corticosteroids (“TCSs”) and topical calcineurin inhibitors (“TCIs”) are inadequate or inappropriate. OPZELURA is the first steroid-free topical JAK inhibitor approved in the EU for adults with moderate AD. This approval represents OPZELURA’s second approved indication in the EU.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1b2",
+              "statement": "미국에서는 2025년 9월 두 살 이상 소아까지 쓸 수 있도록 적응증이 넓어졌다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "인사이트 10-Q 경영진 설명",
+                  "publisher": "인사이트 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/879169/000087916926000066/incy-20260930.htm",
+                  "date": "2026-10-29",
+                  "quote": "In September 2025, the FDA approved the supplemental New Drug Application (“NDA”) for OPZELURA for the short-term and non-continuous chronic treatment of mild to moderate AD in non-immunocompromised children two years of age and older whose disease is not well controlled with topical prescription therapies, or when those therapies are not advisable.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "revenueImpact": [
+            {
+              "id": "d1r1",
+              "statement": "3분기 Opzelura 순매출은 2.55억 달러로 1년 전보다 36% 늘었고, 회사는 아토피·백반증 환자 수요 증가와 순단가 개선을 원인으로 들었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "인사이트 3분기 실적 보도자료 (2026-10-29)",
+                  "publisher": "인사이트 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/879169/000087916926000063/incy-q32026xexx991.htm",
+                  "date": "2026-10-29",
+                  "quote": "Opzelura net sales increased 36% in the third quarter of 2026 versus the prior year comparable period to $255 million. Net growth was driven by increased patient demand in both AD and vitiligo and improvements in net pricing resulting from the Opzelura line extension settlement in the second quarter.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1r2",
+              "statement": "3분기 증가분은 수량에서 4,850만 달러, 가격에서 1,840만 달러로 나뉘며, 수량 증가는 미국 내 아토피·백반증 환자 수요가 늘어서라고 회사가 밝혔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "인사이트 10-Q 경영진 설명",
+                  "publisher": "인사이트 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/879169/000087916926000066/incy-20260930.htm",
+                  "date": "2026-10-29",
+                  "quote": "The increase in OPZELURA net sales for the three months ended September 30, 2026 as compared to the corresponding period in 2025 was comprised of a volume increase of $48.5 million and a price increase of $18.4 million.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1r3",
+              "statement": "2분기에는 전체 순매출이 40% 늘었지만 Opzelura 관련 일회성 이익을 빼면 증가율은 17%였다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "인사이트 2분기 실적 보도자료 (2026-07-28)",
+                  "publisher": "인사이트 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/879169/000087916926000053/incy-q22026xexx991.htm",
+                  "date": "2026-07-28",
+                  "quote": "Total revenue of $1.67 billion and total net sales of $1.49 billion in the second quarter of 2026, an increase of 38% and 40%, respectively, compared to the second quarter of 2025 … Total net sales, excluding the one-time, non-cash benefit for Opzelura ® (ruxolitinib) cream related to the CMS settlement, * grew 17% compared to the prior year period",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "profitImpact": [
+            {
+              "id": "d1p1",
+              "statement": "메디케이드 리베이트 소송을 CMS와 합의하면서 앞으로는 관련 충당금을 쌓지 않게 됐고, 회사는 Opzelura의 실수령 단가(총매출 대비 순매출 비율)가 개선된다고 밝혔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "인사이트 10-Q 경영진 설명",
+                  "publisher": "인사이트 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/879169/000087916926000066/incy-20260930.htm",
+                  "date": "2026-10-29",
+                  "quote": "We will no longer accrue for the potential application of the line extension regulations to OPZELURA and we expect an improvement to OPZELURA’s gross-to-net on a go-forward basis.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1p2",
+              "statement": "근거 없음(출처에 없는 숫자라 제거됨)",
+              "evidence_level": "no_source",
+              "sources": [
+                {
+                  "title": "인사이트 2분기 실적 보도자료 (2026-07-28)",
+                  "publisher": "인사이트 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/879169/000087916926000053/incy-q22026xexx991.htm",
+                  "date": "2026-07-28",
+                  "quote": "Estimated impact on third and fourth quarters of 2026 net sales from improved GTN | $40 - $50 million |",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ],
+              "statementOriginal": "회사는 이 합의로 하반기 순매출이 4,000만~5,000만 달러 늘어나는 효과를 추정했다.",
+              "stripped": true
+            }
+          ],
+          "expectedGrowth": [
+            {
+              "id": "d1g1",
+              "statement": "회사 가이던스(회사가 내놓은 전망) 기준 2026년 연간 Opzelura 순매출은 11.0억~11.2억 달러로, 직전 전망보다 올라갔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "인사이트 3분기 실적 보도자료 (2026-10-29)",
+                  "publisher": "인사이트 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/879169/000087916926000063/incy-q32026xexx991.htm",
+                  "date": "2026-10-29",
+                  "quote": "Incyte is raising its full year 2026 net sales guidance for Opzelura to $1,100 - $1,120 million, Hematology and Oncology to $890 - $910 million and total net sales to $5,210 - $5,300 million to reflect continued strong performance across the portfolio.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "counter": [
+            {
+              "id": "d1c1",
+              "statement": "회사는 약값 인상률이 물가 상승률을 넘으면 정부 리베이트와 환급이 더 늘어 보고 순매출이 깎인다고 공시에 적었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "인사이트 10-Q 경영진 설명",
+                  "publisher": "인사이트 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/879169/000087916926000066/incy-20260930.htm",
+                  "date": "2026-10-29",
+                  "quote": "We expect government rebates and chargebacks as a percentage of our gross product sales will continue to increase in connection with any future product price increases greater than the rate of inflation, and any such increase in these government rebates and chargebacks will have a negative impact on our reported net sales.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1c2",
+              "statement": "환자 본인부담을 회사가 대신 내 주는 지원 프로그램 비용이 보험 환경에 따라 출렁일 수 있고, 특히 Opzelura 같은 약에 영향이 크다고 회사가 밝혔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "인사이트 10-Q 경영진 설명",
+                  "publisher": "인사이트 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/879169/000087916926000066/incy-20260930.htm",
+                  "date": "2026-10-29",
+                  "quote": "Our company-sponsored patient savings program in which we provide financial assistance to enable commercially-insured patients to afford their insurance premium and co-pays may fluctuate as the commercial insurance landscape evolves and may impact net sales, particularly for drugs like OPZELURA.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "d2",
+          "what": "혈액·종양 신제품 3종 — Niktimvo(만성 이식편대숙주병), Zynyz(항문관 편평세포암 등), Monjuvi/Minjuvi(림프종). 2024~2025년에 승인·출시돼 지금 매출이 가장 빠르게 늘고 있는 묶음",
+          "kind": "product",
+          "stage": "매출 발생 중",
+          "since": "2024-08",
+          "basis": [
+            {
+              "id": "d2b1",
+              "statement": "Niktimvo는 2024년 8월 미국 승인을 받아 2025년 1월 판매를 시작했고, 회사는 만성 이식편대숙주병에서 처음 승인된 anti-CSF-1R 항체라고 밝혔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "인사이트 10-Q 경영진 설명",
+                  "publisher": "인사이트 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/879169/000087916926000066/incy-20260930.htm",
+                  "date": "2026-10-29",
+                  "quote": "In August 2024, the FDA approved NIKTIMVO (axatilimab-csfr) for the treatment of chronic GVHD after failure of at least two prior lines of systemic therapy in adult and pediatric patients. NIKTIMVO is the first approved anti-CSF-1R antibody targeting the drivers of inflammation and fibrosis seen in chronic GVHD. The U.S. commercial launch of NIKTIMVO commenced in January 2025.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d2b2",
+              "statement": "Zynyz는 2025년 5월 미국에서 항문관 편평세포암 적응증을 받은 뒤 일본·유럽으로 승인이 이어졌다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "인사이트 10-Q 경영진 설명",
+                  "publisher": "인사이트 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/879169/000087916926000066/incy-20260930.htm",
+                  "date": "2026-10-29",
+                  "quote": "In May 2025, the FDA approved ZYNYZ for the treatment of adult patients with advanced squamous cell carcinoma of the anal canal (“SCAC”) in combination with chemotherapy and as a single agent. In December 2025, the MHLW approved ZYNYZ in combination with carboplatin and paclitaxel (platinum-based chemotherapy) for the first-line treatment of advanced SCAC. In March 2026, the European Commission approved ZYNYZ in combination with carboplatin and paclitaxel (platinum-based chemotherapy) for the first-line treatment of adult patients with metastatic or with inoperable locally recurrent SCAC.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "revenueImpact": [
+            {
+              "id": "d2r1",
+              "statement": "3분기 혈액·종양 부문 순매출은 2.35억 달러로 1년 전보다 38% 늘었고, 회사는 Niktimvo·Zynyz·Monjuvi/Minjuvi 수요 증가를 원인으로 들었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "인사이트 3분기 실적 보도자료 (2026-10-29)",
+                  "publisher": "인사이트 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/879169/000087916926000063/incy-q32026xexx991.htm",
+                  "date": "2026-10-29",
+                  "quote": "Hematology and oncology net sales increased 38% in the third quarter of 2026 versus the prior year comparable period to $235 million, driven by increased demand for Niktimvo, Zynyz and Monjuvi/Minjuvi.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d2r2",
+              "statement": "Zynyz 순매출은 3분기에 1년 전보다 157%, 1~9월 누적으로는 333% 늘었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "인사이트 3분기 실적 보도자료 (2026-10-29) 매출 상세표",
+                  "publisher": "인사이트 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/879169/000087916926000063/incy-q32026xexx991.htm",
+                  "date": "2026-10-29",
+                  "quote": "Zynyz | 58,328 | 22,674 | 157 | % | 158 | % | 149,668 | 34,604 | 333 | % | 331 | % |",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d2r3",
+              "statement": "Niktimvo 순매출은 1~9월 누적으로 1년 전보다 91% 늘었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "인사이트 3분기 실적 보도자료 (2026-10-29) 매출 상세표",
+                  "publisher": "인사이트 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/879169/000087916926000063/incy-q32026xexx991.htm",
+                  "date": "2026-10-29",
+                  "quote": "Niktimvo | 67,368 | 45,830 | 47 | % | 47 | % | 182,765 | 95,597 | 91 | % | 91 | % |",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "profitImpact": [
+            {
+              "id": "d2p1",
+              "statement": "회사는 매출원가가 늘어난 주된 이유로 로열티 비용 증가와 Niktimvo 이익 배분을 들었다 — 새 제품이 팔릴수록 파트너와 나눌 몫도 커진다는 뜻이다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "인사이트 10-Q 경영진 설명",
+                  "publisher": "인사이트 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/879169/000087916926000066/incy-20260930.htm",
+                  "date": "2026-10-29",
+                  "quote": "The increase in cost of sales for the three and nine months ended September 30, 2026 as compared to the corresponding periods in 2025 was primarily driven by increased royalty expense and NIKTIMVO profit share.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d2p2",
+              "statement": "그래도 3분기 매출원가는 총 순매출의 8% 수준이다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "인사이트 3분기 실적 보도자료 (2026-10-29)",
+                  "publisher": "인사이트 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/879169/000087916926000063/incy-q32026xexx991.htm",
+                  "date": "2026-10-29",
+                  "quote": "Cost of sales: GAAP and non-GAAP cost of sales were $108.7 million and $102.2 million, respectively, representing 8% of total net sales.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "expectedGrowth": [
+            {
+              "id": "d2g1",
+              "statement": "회사 가이던스 기준 2026년 연간 혈액·종양 부문 순매출은 8.9억~9.1억 달러로 올라갔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "인사이트 3분기 실적 보도자료 (2026-10-29)",
+                  "publisher": "인사이트 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/879169/000087916926000063/incy-q32026xexx991.htm",
+                  "date": "2026-10-29",
+                  "quote": "Incyte is raising its full year 2026 net sales guidance for Opzelura to $1,100 - $1,120 million, Hematology and Oncology to $890 - $910 million and total net sales to $5,210 - $5,300 million to reflect continued strong performance across the portfolio.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "counter": [
+            {
+              "id": "d2c1",
+              "statement": "회사는 주력 Jakafi 성분의 물질·용도 특허가 2028년 중후반에 만료된다고 밝혔다 — 새 제품이 그 공백을 메워야 한다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "인사이트 10-Q 경영진 설명",
+                  "publisher": "인사이트 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/879169/000087916926000066/incy-20260930.htm",
+                  "date": "2026-10-29",
+                  "quote": "We hold patents that cover the composition of matter and use of ruxolitinib and its salt. These patents, including applicable extensions, currently expire in mid and late 2028, respectively.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d2c2",
+              "statement": "회사는 제품 간 경쟁이 매출 감소로 이어질 수 있다는 점을 주요 위험으로 적었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "인사이트 10-Q 경영진 설명",
+                  "publisher": "인사이트 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/879169/000087916926000066/incy-20260930.htm",
+                  "date": "2026-10-29",
+                  "quote": "• Competition for our products could harm our business and result in a decrease in our revenue.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "d3",
+          "what": "Vega Therapeutics 인수로 들여온 latarcibart — 폰빌레브란트병(가장 흔한 유전성 출혈질환)에 한 달에 한 번 피하주사하는 항체, 3상 진행 중",
+          "kind": "contract",
+          "stage": "발표만",
+          "since": "2026-07",
+          "basis": [
+            {
+              "id": "d3b1",
+              "statement": "회사는 7월에 Vega Therapeutics 지분 전부를 12.5억 달러에 사들였고, 매출 달성 조건으로 최대 7.5억 달러를 더 줄 수 있다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "인사이트 3분기 실적 보도자료 (2026-10-29)",
+                  "publisher": "인사이트 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/879169/000087916926000063/incy-q32026xexx991.htm",
+                  "date": "2026-10-29",
+                  "quote": "Under the terms of the parties’ stock purchase agreement, Incyte acquired all outstanding shares of Vega Therapeutics for $1.25 billion. Star Therapeutics will be eligible to receive up to $750 million in additional payments upon the achievement of sales milestones.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d3b2",
+              "statement": "1/2상에서는 한 달에 한 번 주사로 연간 출혈 횟수가 중앙값 기준 81% 줄었다고 회사가 밝혔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "인사이트 2분기 실적 보도자료 (2026-07-28)",
+                  "publisher": "인사이트 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/879169/000087916926000053/incy-q22026xexx991.htm",
+                  "date": "2026-07-28",
+                  "quote": "In July, data from the Phase 1/2 multidose study of latarcibart in patients with von Willebrand disease (VWD) were presented at the 2026 International Society on Thrombosis and Haemostasis (ISTH) Congress, demonstrating that once-monthly SC treatment with latarcibart resulted in an 81% median reduction in annualized bleeding rate (ABR) across all bleeding categories and VWD types.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "revenueImpact": [],
+          "profitImpact": [
+            {
+              "id": "d3p1",
+              "statement": "인수 대금이 일회성 연구개발비 12.3억 달러로 한 번에 비용 처리되면서 3분기 연구개발비가 1년 전보다 254% 늘었고, 이 비용을 빼면 증가율은 11%였다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "인사이트 3분기 실적 보도자료 (2026-10-29)",
+                  "publisher": "인사이트 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/879169/000087916926000063/incy-q32026xexx991.htm",
+                  "date": "2026-10-29",
+                  "quote": "Research and development (R&D) expenses: GAAP and non-GAAP R&D expenses were $1.79 billion and $1.75 billion, an increase of 254% and 274%, respectively, compared to the prior year period, primarily driven by a one-time $1.23 billion IPR&D expense related to the acquisition of Vega Therapeutics. Excluding the Vega IPR&D expense, GAAP research and development expenses increased 11% as compared to the same period in 2025 primarily driven by late-stage development efforts.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "expectedGrowth": [],
+          "counter": [
+            {
+              "id": "d3c1",
+              "statement": "3상(VIVID-6) 결과가 2029년 초에야 나올 예정이라 매출로 이어지기까지 시간이 많이 남았다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "인사이트 3분기 실적 보도자료 (2026-10-29)",
+                  "publisher": "인사이트 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/879169/000087916926000063/incy-q32026xexx991.htm",
+                  "date": "2026-10-29",
+                  "quote": "The Phase 3 study (VIVID-6) evaluating once-monthly subcutaneous (SC) administration of latarcibart as bleeding prophylaxis in patients with all types of von Willebrand disease (VWD) is ongoing. Topline data from the VIVID-6 study are anticipated in early 2029.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "growthLink": "코드 33으로 보면 매출 증가율은 2분기 38%에서 3분기 14%로 내려갔는데, 2분기에 Opzelura 관련 일회성 비현금 이익이 들어 있었기 때문이다. 같은 일회성 이익을 뺀 2분기 증가율은 17%였고, 3분기에는 Jakafi가 4% 느는 데 그친 반면 Opzelura 36%와 혈액·종양 38%가 전체 14% 증가를 끌었다. 3분기 순손실과 순이익률 급락은 Vega Therapeutics 인수 대금을 일회성 연구개발비 12.3억 달러로 한 번에 털어 낸 결과이고, 이 비용을 빼면 연구개발비 증가율은 11%였다.",
+      "quality": {
+        "newProduct": [
+          {
+            "id": "q1a",
+            "statement": "Jakafi를 뺀 본업에서 Opzelura 순매출 2.55억 달러, 혈액·종양 순매출 2.35억 달러로 각각 36%·38% 늘었다고 회사가 3분기 실적 첫머리에 내세웠다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "인사이트 3분기 실적 보도자료 (2026-10-29)",
+                "publisher": "인사이트 (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/879169/000087916926000063/incy-q32026xexx991.htm",
+                "date": "2026-10-29",
+                "quote": "Continued growth in core business (ex-Jakafi), with Opzelura ® (ruxolitinib) cream net sales of $255 million and Hematology and Oncology net sales of $235 million, an increase of 36% and 38%, respectively, versus the prior year period",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "marketShare": [
+          {
+            "id": "q2a",
+            "statement": "회사는 Niktimvo·Monjuvi/Minjuvi·Zynyz가 미국에서 처방을 꾸준히 늘리고 미국 밖 새 시장에도 들어가면서 매출이 늘었고, 가격 영향은 크지 않았다고 설명한다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "인사이트 10-Q 경영진 설명",
+                "publisher": "인사이트 (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/879169/000087916926000066/incy-20260930.htm",
+                "date": "2026-10-29",
+                "quote": "The increase in other hematology and oncology net sales for the three and nine months ended September 30, 2026 as compared to the corresponding periods in 2025 was primarily driven by increased demand of NIKTIMVO, MONJUVI/MINJUVI and ZYNYZ, reflecting continued strong uptake of these products in the U.S. and their entry into new markets outside of the U.S. The impact from changes in price was not material.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "q2b",
+            "statement": "주력 Jakafi도 가격이 내려가는 가운데 실제로 값을 받고 나간 수요가 3분기 12% 늘었다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "인사이트 10-Q 경영진 설명",
+                "publisher": "인사이트 (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/879169/000087916926000066/incy-20260930.htm",
+                "date": "2026-10-29",
+                "quote": "The volume increase was primarily driven by an increase in paid demand of 12% and 9% for the three and nine months ended September 30, 2026, respectively, reflecting continued demand growth across all indications.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "marketStructure": [
+          {
+            "id": "q3a",
+            "statement": "Niktimvo는 만성 이식편대숙주병의 염증·섬유화를 겨냥해 처음 승인된 anti-CSF-1R 항체라고 회사가 밝혔다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "인사이트 10-Q 경영진 설명",
+                "publisher": "인사이트 (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/879169/000087916926000066/incy-20260930.htm",
+                "date": "2026-10-29",
+                "quote": "NIKTIMVO is the first approved anti-CSF-1R antibody targeting the drivers of inflammation and fibrosis seen in chronic GVHD.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "q3b",
+            "statement": "Jakafi는 세 적응증 모두 희귀의약품 지위를 받아, 메디케어 약값 협상 대상에 오르는 시점이 뒤로 밀렸다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "인사이트 10-Q 경영진 설명",
+                "publisher": "인사이트 (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/879169/000087916926000066/incy-20260930.htm",
+                "date": "2026-10-29",
+                "quote": "The FDA has granted JAKAFI orphan drug status for MF, PV and GVHD. Because of these orphan designations, the ORPHAN Cures Act extended the period before ruxolitinib phosphate becomes eligible for selection for Medicare drug price negotiation under the Inflation Reduction Act.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "salesMargin": [
+          {
+            "id": "q4a",
+            "statement": "CMS와의 합의로 Opzelura에 더 이상 리베이트 충당금을 쌓지 않게 돼 실수령 단가가 좋아진다고 회사가 밝혔다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "인사이트 10-Q 경영진 설명",
+                "publisher": "인사이트 (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/879169/000087916926000066/incy-20260930.htm",
+                "date": "2026-10-29",
+                "quote": "We will no longer accrue for the potential application of the line extension regulations to OPZELURA and we expect an improvement to OPZELURA’s gross-to-net on a go-forward basis.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "q4b",
+            "statement": "회사는 3분기에 Opzelura·혈액종양·전체 순매출 전망을 한꺼번에 올리면서 전체 순매출 가이던스를 52.1억~53.0억 달러로 제시했다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "인사이트 3분기 실적 보도자료 (2026-10-29)",
+                "publisher": "인사이트 (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/879169/000087916926000063/incy-q32026xexx991.htm",
+                "date": "2026-10-29",
+                "quote": "Incyte is raising its full year 2026 net sales guidance for Opzelura to $1,100 - $1,120 million, Hematology and Oncology to $890 - $910 million and total net sales to $5,210 - $5,300 million to reflect continued strong performance across the portfolio.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "costProductivity": [
+          {
+            "id": "q5a",
+            "statement": "회사는 신약 탐색을 빨리 하려고 AI 협업을 넓혀 Edison Scientific의 AI 연구원 Kosmos를 쓰기로 했고 Genesis Molecular AI와의 협업도 확대했다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "인사이트 2분기 실적 보도자료 (2026-07-28)",
+                "publisher": "인사이트 (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/879169/000087916926000053/incy-q22026xexx991.htm",
+                "date": "2026-07-28",
+                "quote": "In May, the Company expanded its use of artificial intelligence (AI) across its discovery and development pipeline, entering a strategic collaboration with Edison Scientific to employ their AI scientist Kosmos, and expanding its existing collaboration with Genesis Molecular AI to build and deploy state-of-the-art AI models to accelerate discovery of novel molecules for collaboration targets selected by Incyte.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "q5b",
+            "statement": "근거 없음(출처에 없는 숫자라 제거됨)",
+            "evidence_level": "no_source",
+            "sources": [
+              {
+                "title": "인사이트 3분기 실적 보도자료 (2026-10-29)",
+                "publisher": "인사이트 (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/879169/000087916926000063/incy-q32026xexx991.htm",
+                "date": "2026-10-29",
+                "quote": "Selling, general and administrative (SG&A) expenses: GAAP and non-GAAP SG&A expenses were $364.3 million and $339.1 million, an increase of 11% and 10%, respectively, compared to the prior year period.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ],
+            "statementOriginal": "3분기 판매·관리비(SG&A)는 1년 전보다 11% 늘어, 총 순매출 증가율 14%보다 느리게 늘었다.",
+            "stripped": true
+          }
+        ]
+      },
+      "narrative": "인사이트의 새로운 것은 두 가지다. 하나는 바르는 JAK 억제제 Opzelura로, 2025년 9월 미국에서 두 살 이상 소아까지 적응증이 넓어졌고 올해 7월에는 유럽에서 중등도 아토피 피부염 승인을 받았다. 다른 하나는 2024~2025년에 잇따라 승인·출시된 혈액·종양 3종(Niktimvo·Zynyz·Monjuvi/Minjuvi)이다. 숫자로도 확인된다 — 3분기 Opzelura 순매출은 2.55억 달러로 36%, 혈액·종양 부문은 2.35억 달러로 38% 늘었고, 같은 분기 주력 Jakafi는 4% 느는 데 그쳤다. 이익 쪽은 양면이다. CMS와의 합의로 Opzelura 리베이트 충당금을 더 쌓지 않게 돼 실수령 단가가 좋아지고 하반기 순매출에 4,000만~5,000만 달러가 더해지는 반면, 새 제품이 팔릴수록 로열티와 Niktimvo 이익 배분이 늘어 매출원가가 커진다. 3분기에 큰 순손실이 난 것은 영업이 꺾여서가 아니라 Vega Therapeutics 인수 대금을 일회성 연구개발비 12.3억 달러로 한 번에 털었기 때문이고, 그 비용을 빼면 연구개발비 증가율은 11%였다. 기대 성장률은 회사 가이던스가 기준이다 — 2026년 Opzelura 11.0억~11.2억 달러, 혈액·종양 8.9억~9.1억 달러로 둘 다 직전 전망보다 올렸다. 꺾을 수 있는 것은 Jakafi다. 회사 스스로 룩솔리티닙 물질·용도 특허가 2028년 중후반에 만료된다고 적었고, 약값 인상률이 물가를 넘으면 정부 리베이트가 더 늘어 순매출이 깎인다는 점도 위험으로 들었다. Vega에서 들여온 latarcibart는 3상 결과가 2029년 초에야 나와 지금 매출과는 무관하다.",
+      "watch": [
+        "4분기 Opzelura 순매출이 일회성 이익 없이도 두 자릿수 증가를 이어 가며 연간 가이던스 11.0억~11.2억 달러를 채우는지",
+        "혈액·종양 부문이 연간 8.9억~9.1억 달러 가이던스를 넘기는지, 그리고 로열티·Niktimvo 이익 배분으로 매출원가 비율이 8%보다 올라가는지",
+        "2027년 1분기로 예고된 povorcitinib(중등도~중증 화농성 한선염)과 Monjuvi 1차 치료 적응증의 미국 승인·출시가 일정대로 이뤄지는지 — 미뤄지면 Jakafi 특허 만료 전 매출 공백이 커진다",
+        "Jakafi에서 가격 하락이 수량 증가를 계속 상쇄하는지 — 3분기에는 수량이 1억 달러 넘게 늘었지만 가격 하락이 그중 상당 부분을 깎았다"
+      ],
+      "sourceGap": "실적 발표 콜 원고와 국내 증권사 리포트는 없었다 — 2030년 비(非)Jakafi 매출 목표 같은 장기 전망은 기사 제목으로만 보여 쓰지 않았다.",
+      "factcheck": {
+        "verdict": "pass",
+        "removed": [],
+        "reasons": []
+      },
+      "status": "done",
+      "v": 2,
+      "researchedOn": "2026-12-15",
+      "asOf": "2026-10-29",
+      "why": "신규",
+      "docs": [
+        {
+          "label": "실적 보도자료 (2026-10-29)",
+          "url": "https://www.sec.gov/Archives/edgar/data/879169/000087916926000063/incy-q32026xexx991.htm",
+          "filingDate": "2026-10-29"
+        },
+        {
+          "label": "실적 보도자료 (2026-07-28)",
+          "url": "https://www.sec.gov/Archives/edgar/data/879169/000087916926000053/incy-q22026xexx991.htm",
+          "filingDate": "2026-07-28"
+        },
+        {
+          "label": "10-Q 경영진 설명 (2026-10-29)",
+          "url": "https://www.sec.gov/Archives/edgar/data/879169/000087916926000066/incy-20260930.htm",
+          "filingDate": "2026-10-29"
+        }
+      ],
+      "code33": {
+        "rows": [
+          {
+            "periodEnd": "2026-09-30",
+            "revenueYoy": 14,
+            "netIncomeYoy": -285,
+            "netMargin": -50.4
+          },
+          {
+            "periodEnd": "2026-06-30",
+            "revenueYoy": 37.7,
+            "netIncomeYoy": 44.6,
+            "netMargin": 35
+          },
+          {
+            "periodEnd": "2026-03-31",
+            "revenueYoy": 20.9,
+            "netIncomeYoy": 91.7,
+            "netMargin": 23.8
+          }
+        ],
+        "rising": {
+          "revenue": false,
+          "netIncome": false,
+          "netMargin": false
+        },
+        "all": false
+      },
+      "quarters": [
+        {
+          "periodEnd": "2026-09-30",
+          "revenue": 1557204000,
+          "netIncome": -784803000,
+          "yoy": {
+            "revenue": 14,
+            "profit": -259.7,
+            "netIncome": -285,
+            "priorEnd": "2025-09-30"
+          }
+        },
+        {
+          "periodEnd": "2026-06-30",
+          "revenue": 1674039000,
+          "netIncome": 585605000,
+          "yoy": {
+            "revenue": 37.7,
+            "profit": 31.6,
+            "netIncome": 44.6,
+            "priorEnd": "2025-06-30"
+          }
+        },
+        {
+          "periodEnd": "2026-03-31",
+          "revenue": 1272676000,
+          "netIncome": 303330000,
+          "yoy": {
+            "revenue": 20.9,
+            "profit": 46.8,
+            "netIncome": 91.7,
+            "priorEnd": "2025-03-31"
+          }
+        },
+        {
+          "periodEnd": "2025-12-31",
+          "revenue": 1506835000,
+          "netIncome": 299329000,
+          "yoy": {
+            "revenue": 27.8,
+            "profit": 11.4,
+            "netIncome": 48.8,
+            "priorEnd": "2024-12-31"
+          }
+        }
+      ],
+      "consensus": {
+        "saleCy": 17.78,
+        "saleNy": 4.28,
+        "epsCy": -50.51,
+        "epsNy": 157.37
+      }
+    },
+    "TIGO": {
+      "drivers": [
+        {
+          "what": "콜롬비아 Coltel(모비스타 콜롬비아) 지배지분 인수와 에콰도르·우루과이 텔레포니카 사업 인수 — 중남미 가입자 기반을 한 번에 키운 세 건의 인수",
+          "kind": "contract",
+          "stage": "이익 기여 중",
+          "since": "2025-10",
+          "basis": [
+            {
+              "id": "d1b1",
+              "statement": "회사는 2026년 2월 6일 콜롬비아 Coltel 지배지분 67.5% 인수를 끝냈다고 밝혔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "밀리콤 Q3 2026 실적 보도자료 (2026-11-05)",
+                  "publisher": "밀리콤 인터내셔널 셀룰러(SEC 6-K)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/912958/000095010326017042/dp256407_6k.htm",
+                  "date": "2026-11-05",
+                  "quote": "On February 6, 2026, Millicom closed the acquisition of Telefónica's controlling 67.5% equity stake in Colombia Telecomunicaciones S.A. E.S.P. (\"Coltel)",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1b2",
+              "statement": "그에 앞서 2025년 10월에 우루과이와 에콰도르의 텔레포니카 사업을 각각 100% 인수 완료했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "밀리콤 Q3 2026 실적 보도자료 (2026-11-05)",
+                  "publisher": "밀리콤 인터내셔널 셀룰러(SEC 6-K)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/912958/000095010326017042/dp256407_6k.htm",
+                  "date": "2026-11-05",
+                  "quote": "On October 7, 2025, Millicom completed the acquisition of 100% of Telefonica Moviles del Uruguay S.A. (Movistar) … Millicom completed the acquisition of 100% of Telefónica's telecommunications operations in Ecuador on October 30, 2025",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "revenueImpact": [
+            {
+              "id": "d1r1",
+              "statement": "3분기 매출은 22.8억 달러로 1년 전보다 60.8% 늘었는데, 인수 효과를 뺀 유기 성장은 4.8%였다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "밀리콤 Q3 2026 실적 보도자료 (2026-11-05)",
+                  "publisher": "밀리콤 인터내셔널 셀룰러(SEC 6-K)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/912958/000095010326017042/dp256407_6k.htm",
+                  "date": "2026-11-05",
+                  "quote": "Revenue $2.28 billion, up 60.8% year-on-year and 4.8% organically",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1r2",
+              "statement": "콜롬비아 한 나라의 3분기 서비스 매출이 9.08억 달러로 1년 전보다 149% 늘었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "밀리콤 Q3 2026 실적 보도자료 (2026-11-05)",
+                  "publisher": "밀리콤 인터내셔널 셀룰러(SEC 6-K)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/912958/000095010326017042/dp256407_6k.htm",
+                  "date": "2026-11-05",
+                  "quote": "Colombia reported service revenue of $908 million increasing 149% year-on-year",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1r3",
+              "statement": "회사는 이 성장이 주로 Coltel 과 에콰도르·우루과이 사업이 연결 실적에 들어온 덕이라고 직접 밝혔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "밀리콤 Q3 2026 실적 보도자료 (2026-11-05)",
+                  "publisher": "밀리콤 인터내셔널 셀룰러(SEC 6-K)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/912958/000095010326017042/dp256407_6k.htm",
+                  "date": "2026-11-05",
+                  "quote": "This growth was primarily driven by the inclusion of Coltel and our operations in Ecuador and Uruguay",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "profitImpact": [
+            {
+              "id": "d1p1",
+              "statement": "3분기 조정 EBITDA(영업이익에 감가상각을 더한 회사 기준 이익)는 10.9억 달러로 1년 전보다 57.7% 늘었고 영업이익은 6억 달러였다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "밀리콤 Q3 2026 실적 보도자료 (2026-11-05)",
+                  "publisher": "밀리콤 인터내셔널 셀룰러(SEC 6-K)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/912958/000095010326017042/dp256407_6k.htm",
+                  "date": "2026-11-05",
+                  "quote": "Operating profit $600 million, and Adjusted EBITDA of $1.09 billion, up 57.7% year-on-year",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1p2",
+              "statement": "콜롬비아 조정 EBITDA 는 4.17억 달러였고, 여기에는 통합 과정에서 생긴 구조조정 비용 0.2억 달러가 들어 있다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "밀리콤 Q3 2026 실적 보도자료 (2026-11-05)",
+                  "publisher": "밀리콤 인터내셔널 셀룰러(SEC 6-K)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/912958/000095010326017042/dp256407_6k.htm",
+                  "date": "2026-11-05",
+                  "quote": "Adjusted EBITDA totaled $417 million, including $20 million of restructuring costs.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1p3",
+              "statement": "인수 직후 Coltel 에서 효율 중심의 비용 절감을 벌이며 퇴직 보상 비용으로 약 0.65억 달러를 썼다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "밀리콤 Q3 2026 실적 보도자료 (2026-11-05)",
+                  "publisher": "밀리콤 인터내셔널 셀룰러(SEC 6-K)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/912958/000095010326017042/dp256407_6k.htm",
+                  "date": "2026-11-05",
+                  "quote": "Coltel carried out cost reduction projects with a focus on efficiency after acquisition with severance expenses related to this plan of approximately $65 million",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "expectedGrowth": [
+            {
+              "id": "d1e1",
+              "statement": "회사 가이던스(회사가 내놓은 전망)는 2026년 연간 주주 귀속 잉여현금흐름 약 11억 달러를 그대로 유지한다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "밀리콤 Q3 2026 실적 보도자료 (2026-11-05)",
+                  "publisher": "밀리콤 인터내셔널 셀룰러(SEC 6-K)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/912958/000095010326017042/dp256407_6k.htm",
+                  "date": "2026-11-05",
+                  "quote": "Millicom maintains its full-year 2026 EFCF of around $1.1 billion",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1e2",
+              "statement": "같은 전망에서 회사는 연말 레버리지(순부채를 EBITDA 로 나눈 배수) 목표인 2.5배 미만을 향해 가고 있다고 밝혔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "밀리콤 Q3 2026 실적 보도자료 (2026-11-05)",
+                  "publisher": "밀리콤 인터내셔널 셀룰러(SEC 6-K)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/912958/000095010326017042/dp256407_6k.htm",
+                  "date": "2026-11-05",
+                  "quote": "the Company remains on track toward its previously communicated year-end leverage target of below 2.5x",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "counter": [
+            {
+              "id": "d1c1",
+              "statement": "인수를 빼고 보면 3분기 유기 성장은 4.8%에 그쳐, 인수 효과가 사라지는 시점부터는 증가율이 급격히 낮아진다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "밀리콤 Q3 2026 실적 보도자료 (2026-11-05)",
+                  "publisher": "밀리콤 인터내셔널 셀룰러(SEC 6-K)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/912958/000095010326017042/dp256407_6k.htm",
+                  "date": "2026-11-05",
+                  "quote": "Revenue $2.28 billion, up 60.8% year-on-year and 4.8% organically",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1c2",
+              "statement": "볼리비아는 고정 환율제를 버리고 시장 환율로 바꾼 뒤 환율 변동성과 거시 불확실성이 높은 상태라고 회사가 적었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "밀리콤 Q3 2026 실적 보도자료 (2026-11-05)",
+                  "publisher": "밀리콤 인터내셔널 셀룰러(SEC 6-K)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/912958/000095010326017042/dp256407_6k.htm",
+                  "date": "2026-11-05",
+                  "quote": "In Bolivia, following the transition from a fixed exchange rate peg to a more flexible, market-driven regime, foreign exchange volatility and macroeconomic uncertainty remained elevated",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1c3",
+              "statement": "9월 말 순부채가 80억 달러로 직전 분기와 거의 같아, 인수로 불어난 빚 부담이 그대로 남아 있다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "밀리콤 Q3 2026 실적 보도자료 (2026-11-05)",
+                  "publisher": "밀리콤 인터내셔널 셀룰러(SEC 6-K)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/912958/000095010326017042/dp256407_6k.htm",
+                  "date": "2026-11-05",
+                  "quote": "Net debt was $8.0 billion as of September 30, 2026, essentially unchanged from the prior quarter",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "what": "엔텔 페루(Entel Perú) 인수 — 13번째 시장인 페루 진출",
+          "kind": "contract",
+          "stage": "출시",
+          "since": "2026-11",
+          "basis": [
+            {
+              "id": "d2b1",
+              "statement": "회사는 엔텔 페루를 17.14억 달러에 인수하는 계약을 맺었다고 발표했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "밀리콤 엔텔 페루 인수 계약 보도자료 (2026-11-16)",
+                  "publisher": "밀리콤 인터내셔널 셀룰러(SEC 6-K)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/0000912958/000095010326017525/dp256915_6k.htm",
+                  "date": "2026-11-16",
+                  "quote": "Millicom (NASDAQ: TIGO) today announced that it has signed an agreement to acquire Entel Peru for US$1,714 million",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d2b2",
+              "statement": "거래는 2026년 12월 초에 끝날 예정이라고 밝혔고, 완료 발표에서 CEO 는 페루를 더해 과테말라에서 칠레까지 영업권을 잇게 됐다고 말했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "밀리콤 엔텔 페루 인수 계약 보도자료 (2026-11-16)",
+                  "publisher": "밀리콤 인터내셔널 셀룰러(SEC 6-K)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/0000912958/000095010326017525/dp256915_6k.htm",
+                  "date": "2026-11-16",
+                  "quote": "The transaction is expected to close in early December 2026, subject to satisfaction of certain closing conditions.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                },
+                {
+                  "title": "밀리콤 엔텔 페루 인수 완료 보도자료 (2026-12-01)",
+                  "publisher": "밀리콤 인터내셔널 셀룰러(GlobeNewswire 배포)",
+                  "url": "https://finviz.com/news/428742/millicom-tigo-completes-acquisition-of-entel-peru-strengthening-its-regional-footprint-across-13-markets",
+                  "date": "2026-12-01",
+                  "quote": "Today marks another defining milestone in Millicom's growth journey. With Peru, we connect our regional footprint from Guatemala to Chile.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "revenueImpact": [
+            {
+              "id": "d2r1",
+              "statement": "회사가 밝힌 숫자는 페루가 인구 3,400만 명이 넘는 시장이라는 것뿐이고, 엔텔 페루의 매출 기여액은 아직 공시되지 않았다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "밀리콤 엔텔 페루 인수 계약 보도자료 (2026-11-16)",
+                  "publisher": "밀리콤 인터내셔널 셀룰러(SEC 6-K)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/0000912958/000095010326017525/dp256915_6k.htm",
+                  "date": "2026-11-16",
+                  "quote": "Peru, which holds investment-grade sovereign ratings from Moody's, S&P and Fitch, offers a market of more than 34 million people",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "profitImpact": [
+            {
+              "id": "d2p1",
+              "statement": "인수 가격은 2026년 추정 EBITDA 의 5.0배이며, 시너지와 통합 비용을 반영하기 전 기준이라고 회사가 밝혔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "밀리콤 엔텔 페루 인수 계약 보도자료 (2026-11-16)",
+                  "publisher": "밀리콤 인터내셔널 셀룰러(SEC 6-K)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/0000912958/000095010326017525/dp256915_6k.htm",
+                  "date": "2026-11-16",
+                  "quote": "implying a transaction multiple of 5.0x estimated 2026 EBITDA, before synergies and integration costs",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "expectedGrowth": [
+            {
+              "id": "d2e1",
+              "statement": "회사 전망으로는 완료 후 첫 해부터 주주 귀속 잉여현금흐름이 늘어난다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "밀리콤 엔텔 페루 인수 계약 보도자료 (2026-11-16)",
+                  "publisher": "밀리콤 인터내셔널 셀룰러(SEC 6-K)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/0000912958/000095010326017525/dp256915_6k.htm",
+                  "date": "2026-11-16",
+                  "quote": "Millicom expects the transaction to be accretive to equity free cash flow in its first year following completion",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d2e2",
+              "statement": "같은 발표에서 회사는 이 인수를 넣어도 2026년 말 레버리지가 2.5배 안팎에 머물 것으로 본다고 밝혔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "밀리콤 엔텔 페루 인수 계약 보도자료 (2026-11-16)",
+                  "publisher": "밀리콤 인터내셔널 셀룰러(SEC 6-K)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/0000912958/000095010326017525/dp256915_6k.htm",
+                  "date": "2026-11-16",
+                  "quote": "the Group expects year-end 2026 leverage to remain around 2.5x, including the acquisition",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "counter": [
+            {
+              "id": "d2c1",
+              "statement": "인수 대금은 완료 시 65%, 12개월 뒤 10%, 18개월 뒤 25%로 나눠 내기로 해 남은 대금이 앞으로 현금 부담으로 남는다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "밀리콤 엔텔 페루 인수 계약 보도자료 (2026-11-16)",
+                  "publisher": "밀리콤 인터내셔널 셀룰러(SEC 6-K)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/0000912958/000095010326017525/dp256915_6k.htm",
+                  "date": "2026-11-16",
+                  "quote": "The purchase price will be paid in three installments: 65% at closing, 10% twelve months after closing, and 25% eighteen months after closing.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "what": "'더블 E' 운영 전략 — 고객 경험(Experience)과 효율(Efficiency)을 동시에 밀어 인수한 사업의 비용을 줄이는 경영 방식",
+          "kind": "management",
+          "stage": "이익 기여 중",
+          "since": "",
+          "basis": [
+            {
+              "id": "d3b1",
+              "statement": "CEO 는 더블 E 전략이 작동하고 있으며 더 나은 고객 경험과 더 효율적인 운영이 수익성과 현금흐름을 끌어올린다고 말했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "밀리콤 Q3 2026 실적 보도자료 (2026-11-05)",
+                  "publisher": "밀리콤 인터내셔널 셀룰러(SEC 6-K)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/912958/000095010326017042/dp256407_6k.htm",
+                  "date": "2026-11-05",
+                  "quote": "Our Double-E strategy is working: delivering a better customer Experience while operating more Efficiently, driving sustainable growth, stronger profitability, and cash flow generation.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "revenueImpact": [
+            {
+              "id": "d3r1",
+              "statement": "회사는 영업 실행과 선불에서 후불로의 전환, B2B(기업 대상 사업) 성장이 계속되고 있다고 설명했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "밀리콤 Q3 2026 실적 보도자료 (2026-11-05)",
+                  "publisher": "밀리콤 인터내셔널 셀룰러(SEC 6-K)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/912958/000095010326017042/dp256407_6k.htm",
+                  "date": "2026-11-05",
+                  "quote": "robust commercial execution, ongoing pre to postpaid conversion and continued growth in B2B",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "profitImpact": [
+            {
+              "id": "d3p1",
+              "statement": "3분기 주주 귀속 잉여현금흐름은 3.16억 달러로 1년 전보다 27.1% 늘었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "밀리콤 Q3 2026 실적 보도자료 (2026-11-05)",
+                  "publisher": "밀리콤 인터내셔널 셀룰러(SEC 6-K)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/912958/000095010326017042/dp256407_6k.htm",
+                  "date": "2026-11-05",
+                  "quote": "Equity free cash flow of $316 million, up 27.1% year-on-year",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "expectedGrowth": [],
+          "counter": [
+            {
+              "id": "d3c1",
+              "statement": "효율화에는 돈이 먼저 든다 — 콜롬비아 통합 과정의 구조조정 비용 0.2억 달러가 이번 분기 영업비용에 그대로 들어갔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "밀리콤 Q3 2026 실적 보도자료 (2026-11-05)",
+                  "publisher": "밀리콤 인터내셔널 셀룰러(SEC 6-K)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/912958/000095010326017042/dp256407_6k.htm",
+                  "date": "2026-11-05",
+                  "quote": "operating expenses reflecting the integration of operations in Colombia including $20 million in related restructuring charges",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "growthLink": "코드 33(최근 3분기 매출·이익 증가율과 순이익률이 함께 오르고 있는지)은 이번에 계산되지 않았다 — 분기 재무자료가 비어 있어 가속·둔화를 코드로 확인할 수 없다. 대신 회사가 직접 쓴 문장이 원인을 분명히 말한다: 3분기 매출 22.8억 달러(1년 전 대비 60.8% 증가)의 증가는 \"주로 Coltel 과 에콰도르·우루과이 사업이 연결 실적에 들어온 덕\"이고, 같은 기간 조정 EBITDA 10.9억 달러(57.7% 증가)도 같은 뿌리에서 나왔다. 다만 인수를 뺀 유기 성장은 4.8%여서, 지금의 숫자 가속은 사업 자체가 빨라진 결과라기보다 인수한 사업이 장부에 더해진 결과에 가깝다.",
+      "headline": "콜롬비아·에콰도르·우루과이 인수가 매출을 60.8% 끌어올렸고 다음 차례는 페루",
+      "nVerdict": "충족",
+      "quality": {
+        "newProduct": [
+          {
+            "id": "q1a",
+            "statement": "새로운 것은 신제품이 아니라 새 시장이다 — 2026년 2월 콜롬비아 Coltel 지배지분 67.5% 인수를 끝냈다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "밀리콤 Q3 2026 실적 보도자료 (2026-11-05)",
+                "publisher": "밀리콤 인터내셔널 셀룰러(SEC 6-K)",
+                "url": "https://www.sec.gov/Archives/edgar/data/912958/000095010326017042/dp256407_6k.htm",
+                "date": "2026-11-05",
+                "quote": "On February 6, 2026, Millicom closed the acquisition of Telefónica's controlling 67.5% equity stake in Colombia Telecomunicaciones S.A. E.S.P. (\"Coltel)",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "marketShare": [
+          {
+            "id": "q2a",
+            "statement": "유선 쪽 가입 기반이 늘었다 — 광동축·광케이블 가입 가구가 140만 늘고 서비스 회선 수는 240만 늘었다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "밀리콤 Q3 2026 실적 보도자료 (2026-11-05)",
+                "publisher": "밀리콤 인터내셔널 셀룰러(SEC 6-K)",
+                "url": "https://www.sec.gov/Archives/edgar/data/912958/000095010326017042/dp256407_6k.htm",
+                "date": "2026-11-05",
+                "quote": "HFC/FTTH customer relationships increased 1.4 million while HFC/FTTH revenue-generating units grew by 2.4 million",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "q2b",
+            "statement": "근거 없음(출처에 없는 숫자라 제거됨)",
+            "evidence_level": "no_source",
+            "sources": [
+              {
+                "title": "밀리콤 Q3 2026 실적 보도자료 (2026-11-05)",
+                "publisher": "밀리콤 인터내셔널 셀룰러(SEC 6-K)",
+                "url": "https://www.sec.gov/Archives/edgar/data/912958/000095010326017042/dp256407_6k.htm",
+                "date": "2026-11-05",
+                "quote": "Mobile customers 55,845 thousand",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ],
+            "statementOriginal": "3분기 말 이동통신 가입자는 5,584.5만 명, 그중 후불 가입자는 1,719.4만 명이다.",
+            "stripped": true
+          }
+        ],
+        "marketStructure": [
+          {
+            "id": "q3a",
+            "statement": "회사는 시장 안에서의 규모와 통합이 가치 창출의 핵심 동력이라고 말하며, 코스타리카 사업을 과테말라·온두라스 광케이블 자산과 맞바꾸기로 했다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "밀리콤 중미 자산 교환 보도자료 (2026-12-09)",
+                "publisher": "밀리콤 인터내셔널 셀룰러(SEC 6-K)",
+                "url": "https://www.sec.gov/Archives/edgar/data/912958/000095010326019020/dp258334_6k.htm",
+                "date": "2026-12-09",
+                "quote": "Scale and consolidation within our markets are key drivers of value creation.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "salesMargin": [
+          {
+            "id": "q4a",
+            "statement": "매출과 마진을 같이 올리는 방법으로 선불에서 후불로의 전환과 B2B 성장을 밀고 있다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "밀리콤 Q3 2026 실적 보도자료 (2026-11-05)",
+                "publisher": "밀리콤 인터내셔널 셀룰러(SEC 6-K)",
+                "url": "https://www.sec.gov/Archives/edgar/data/912958/000095010326017042/dp256407_6k.htm",
+                "date": "2026-11-05",
+                "quote": "robust commercial execution, ongoing pre to postpaid conversion and continued growth in B2B",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "q4b",
+            "statement": "그 결과 3분기 조정 EBITDA 는 10.9억 달러로 1년 전보다 57.7% 늘었다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "밀리콤 Q3 2026 실적 보도자료 (2026-11-05)",
+                "publisher": "밀리콤 인터내셔널 셀룰러(SEC 6-K)",
+                "url": "https://www.sec.gov/Archives/edgar/data/912958/000095010326017042/dp256407_6k.htm",
+                "date": "2026-11-05",
+                "quote": "Operating profit $600 million, and Adjusted EBITDA of $1.09 billion, up 57.7% year-on-year",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "costProductivity": [
+          {
+            "id": "q5a",
+            "statement": "인수 직후 Coltel 에서 효율 중심 비용 절감을 진행하며 퇴직 보상에 약 0.65억 달러를 썼다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "밀리콤 Q3 2026 실적 보도자료 (2026-11-05)",
+                "publisher": "밀리콤 인터내셔널 셀룰러(SEC 6-K)",
+                "url": "https://www.sec.gov/Archives/edgar/data/912958/000095010326017042/dp256407_6k.htm",
+                "date": "2026-11-05",
+                "quote": "Coltel carried out cost reduction projects with a focus on efficiency after acquisition with severance expenses related to this plan of approximately $65 million",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "q5b",
+            "statement": "CEO 는 더 효율적으로 운영하는 것이 수익성과 현금흐름을 끌어올리고 있다고 설명했다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "밀리콤 Q3 2026 실적 보도자료 (2026-11-05)",
+                "publisher": "밀리콤 인터내셔널 셀룰러(SEC 6-K)",
+                "url": "https://www.sec.gov/Archives/edgar/data/912958/000095010326017042/dp256407_6k.htm",
+                "date": "2026-11-05",
+                "quote": "Our Double-E strategy is working: delivering a better customer Experience while operating more Efficiently, driving sustainable growth, stronger profitability, and cash flow generation.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ]
+      },
+      "narrative": "밀리콤에서 새로운 것은 신제품이 아니라 새 나라다. 2025년 10월 우루과이·에콰도르의 텔레포니카 사업을 각각 100% 사들였고, 2026년 2월 6일에는 콜롬비아 Coltel 지배지분 67.5% 인수를 끝냈다. 그 효과가 지금 숫자에 그대로 찍힌다 — 3분기 매출 22.8억 달러로 1년 전보다 60.8% 증가, 콜롬비아 한 나라의 서비스 매출만 9.08억 달러로 149% 증가다. 이익에서도 조정 EBITDA 10.9억 달러(57.7% 증가), 영업이익 6억 달러, 주주 귀속 잉여현금흐름 3.16억 달러(27.1% 증가)가 나왔고, 콜롬비아 EBITDA 4.17억 달러에는 통합 구조조정 비용 0.2억 달러가 이미 들어 있다. 비용 쪽에서는 인수 직후 Coltel 에서 퇴직 보상 약 0.65억 달러를 쓰며 효율화를 밀었다. 다음 차례는 페루다 — 17.14억 달러에 엔텔 페루를 사기로 하고 12월 초 완료했으며, 가격은 2026년 추정 EBITDA 의 5.0배(시너지·통합 비용 반영 전)다. 회사 전망으로는 이 인수가 첫 해부터 잉여현금흐름을 늘리고, 2026년 연간 잉여현금흐름 가이던스 약 11억 달러와 연말 레버리지 2.5배 미만 목표는 그대로다. 꺾을 수 있는 것도 분명하다: 인수를 뺀 유기 성장은 4.8%뿐이어서 인수 효과가 비교 기준에서 사라지면 증가율이 뚝 떨어지고, 9월 말 순부채 80억 달러에 페루 대금 중 10%와 25%가 각각 12개월·18개월 뒤에 남아 있다. 볼리비아는 고정 환율제를 푼 뒤 환율 변동성이 높은 상태라고 회사가 직접 적었다.",
+      "sourceGap": "분기 재무자료가 비어 코드 33(3분기 가속 여부)을 계산하지 못했고, 실적 발표 콜 원고와 국내 증권사 리포트는 받지 못했다.",
+      "ticker": "TIGO",
+      "watch": [
+        "4분기·2027년 1분기 실적에서 인수 효과를 뺀 유기 매출 성장률이 4.8%보다 올라오는가 — 떨어지면 성장의 대부분이 인수 회계였다는 뜻이다",
+        "엔텔 페루가 연결로 들어온 뒤 페루 부문 매출·EBITDA 가 얼마로 공시되는가, 그리고 5.0배 가격에 깔린 EBITDA 추정이 맞는지",
+        "콜롬비아 구조조정 비용이 끝나면서 콜롬비아 EBITDA 마진이 올라오는가 — 통합 효율화가 실제 이익으로 바뀌는지의 증거다",
+        "연말 레버리지가 목표대로 2.5배 미만으로 내려오는가, 그리고 2026년 잉여현금흐름이 가이던스 약 11억 달러를 채우는가",
+        "2027년 중 중미 자산 교환(코스타리카 매각 ↔ 과테말라·온두라스 광케이블)의 규제 승인이 나오는가"
+      ],
+      "factcheck": {
+        "verdict": "pass",
+        "removed": [],
+        "reasons": []
+      },
+      "status": "done",
+      "v": 2,
+      "researchedOn": "2026-12-15",
+      "asOf": null,
+      "why": "신규",
+      "docs": [],
+      "code33": null,
+      "quarters": [],
+      "consensus": {
+        "saleCy": 49.95,
+        "saleNy": 9.35,
+        "epsCy": 14.06,
+        "epsNy": 74.66
+      }
+    },
+    "TARS": {
+      "ticker": "TARS",
+      "headline": "데모덱스 안검염 유일 승인약 XDEMVY, 3년 만에 누적 10억 달러 — 성장률은 60%대로 둔화",
+      "nVerdict": "충족",
+      "growthLink": "코드 33 은 매출 증가율이 2026년 1분기 106.9%에서 2분기 69.4%, 3분기 63.9%로 세 분기 연속 낮아졌고 순이익률도 악화돼 세 항목 모두 '상승'이 아니다. 둔화의 방향과 달리 증가분 자체의 원인은 회사가 분명히 적었다 — 매출 증가는 판매량 증가와 총매출 대비 실수령률(gross-to-net, 할인·리베이트를 뺀 뒤 실제로 받는 비율) 개선에서 나왔다고 10-Q 경영진 설명이 밝힌다. 3분기 순이익률이 무너진 것은 영업이 나빠져서가 아니라 iRenix·Alkeus 인수로 취득한 연구개발 자산 6.322억 달러를 전액 비용 처리했기 때문이고, 이 금액을 뺀 2분기까지는 적자 폭이 1년 전보다 줄고 있었다.",
+      "narrative": "새로운 것은 XDEMVY(로틸라너 점안액 0.25%)다. 데모덱스 안검염, 즉 눈꺼풀 가장자리에 모낭충이 번져 생기는 염증에 FDA 가 승인한 최초이자 유일한 치료제로 2023년 7월 승인, 8월 출시됐다. 매출 규모는 3분기 순매출 1.946억 달러, 1년 전보다 약 64% 증가이고 출시 이후 누적 순매출이 10억 달러, 처방된 약병이 100만 개를 넘었다. 이익 쪽은 매출총이익률이 약 93%로 1년 전과 같게 유지돼 외형이 커지는 만큼 총이익도 따라 커지는 구조다. 다만 판매·관리비(SG&A)가 3분기에 1.68억 달러로 불어 영업 단계에서는 아직 흑자가 아니다. 성장을 밀어 올리는 두 번째 축은 소비자 직접 광고(DTC)다 — 존 시나 캠페인과 'Barry the Cat' 비브랜드 TV 광고를 2026년에 시작해 고가치 행동이 75% 늘었고, 재치료 처방(리필)이 3분기 처방의 약 20%를 차지하며 반복 수요로 자리 잡는 중이다. 기대 성장률은 회사 가이던스(회사가 내놓은 전망)로, 2026년 연간 XDEMVY 순매출을 6.85억~7.05억 달러로 올려 잡았다. 세 번째 축인 망막 파이프라인(IRX-101·ALK-001)은 2026년 7월 iRenix, 9월 Alkeus 인수로 들어왔지만 아직 매출이 없고 임상 3상 결과가 2028년·2029년이라 지금의 성장과는 무관하다. 그 인수가 남긴 것은 6.322억 달러 비용 처리와 3분기 순손실 6.683억 달러, 그리고 줄어든 현금 3.096억 달러다. 꺾일 수 있는 지점은 선도 제품 하나에 기댄 구조, 시장 교육이 끝내 안 먹힐 가능성, 그리고 최혜국 대우 규제 때문에 미뤄진 유럽·일본 허가 신청이다.",
+      "drivers": [
+        {
+          "what": "XDEMVY(로틸라너 점안액 0.25%) — 데모덱스 안검염에 FDA 가 승인한 최초이자 유일한 처방 점안액",
+          "kind": "product",
+          "stage": "매출 발생 중",
+          "since": "2023-08",
+          "basis": [
+            {
+              "id": "d1b1",
+              "statement": "XDEMVY 는 2023년 7월 FDA 승인을 받고 2023년 8월 데모덱스 안검염 치료제로 출시됐다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "타서스 파머슈티컬스 10-Q 경영진 설명 (2026-11-03)",
+                  "publisher": "Tarsus Pharmaceuticals (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1819790/000181979026000076/tars-20260930.htm",
+                  "date": "2026-11-03",
+                  "quote": "We launched XDEMVY ® (lotilaner ophthalmic solution) 0.25%, formerly known as TP-03, for the treatment of Demodex blepharitis, in August 2023 after receiving U.S. Food and Drug Administration (“FDA”) approval in July 2023.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1b2",
+              "statement": "회사는 XDEMVY 가 FDA 가 승인한 유일한 데모덱스 안검염 치료제이며 사실상의 표준 치료라고 밝혔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "타서스 파머슈티컬스 10-Q 경영진 설명 (2026-11-03)",
+                  "publisher": "Tarsus Pharmaceuticals (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1819790/000181979026000076/tars-20260930.htm",
+                  "date": "2026-11-03",
+                  "quote": "XDEMVY is the first and only therapeutic approved by the FDA and we believe is the definitive standard of care for the treatment of Demodex blepharitis.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "revenueImpact": [
+            {
+              "id": "d1r1",
+              "statement": "3분기 XDEMVY 순매출은 1.946억 달러로 1년 전보다 약 64% 늘었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "타서스 파머슈티컬스 3분기 실적 보도자료 (2026-11-03)",
+                  "publisher": "Tarsus Pharmaceuticals (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1819790/000181979026000074/exhibit991tarsus1132026.htm",
+                  "date": "2026-11-03",
+                  "quote": "XDEMVY generated third quarter 2026 net product sales of $194.6 million, a year-over-year increase of approximately 64%.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1r2",
+              "statement": "근거 없음(출처에 없는 숫자라 제거됨)",
+              "evidence_level": "no_source",
+              "sources": [
+                {
+                  "title": "타서스 파머슈티컬스 3분기 실적 보도자료 (2026-11-03)",
+                  "publisher": "Tarsus Pharmaceuticals (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1819790/000181979026000074/exhibit991tarsus1132026.htm",
+                  "date": "2026-11-03",
+                  "quote": "Since launch, more than one million bottles of XDEMVY have been dispensed and cumulative net product sales have surpassed $1 billion, as the first and only FDA-approved treatment for Demodex blepharitis (DB) reaches more patients.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ],
+              "statementOriginal": "출시 이후 누적 순매출이 10억 달러를 넘었고 처방된 약병이 100만 개를 넘어섰다.",
+              "stripped": true
+            }
+          ],
+          "profitImpact": [
+            {
+              "id": "d1p1",
+              "statement": "3분기 매출원가는 1,390만 달러로 1년 전 830만 달러에서 늘었지만 매출총이익률은 두 기간 모두 약 93%로 유지됐다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "타서스 파머슈티컬스 3분기 실적 보도자료 (2026-11-03)",
+                  "publisher": "Tarsus Pharmaceuticals (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1819790/000181979026000074/exhibit991tarsus1132026.htm",
+                  "date": "2026-11-03",
+                  "quote": "Cost of sales: were $13.9 million compared to $8.3 million for the same period in 2025, due to manufacturing costs related to XDEMVY, the royalty Tarsus pays on net product sales, and amortization expense for the milestone payments made to the Company’s licensor, which are being amortized over its remaining useful life. Gross margins remained consistent at approximately 93% for both periods.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1p2",
+              "statement": "다만 3분기 판매·관리비(SG&A)가 1.68억 달러로 1년 전 1.086억 달러에서 늘어 영업 단계에서는 아직 적자다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "타서스 파머슈티컬스 3분기 실적 보도자료 (2026-11-03)",
+                  "publisher": "Tarsus Pharmaceuticals (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1819790/000181979026000074/exhibit991tarsus1132026.htm",
+                  "date": "2026-11-03",
+                  "quote": "Selling, general and administrative (SG&A) expenses: were $168.0 million compared to $108.6 million for the same period in 2025.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "expectedGrowth": [
+            {
+              "id": "d1e1",
+              "statement": "회사는 2026년 연간 XDEMVY 순매출 가이던스(회사가 내놓은 전망)를 6.85억~7.05억 달러로 올려 잡았다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "타서스 파머슈티컬스 2분기 실적 보도자료 (2026-08-06)",
+                  "publisher": "Tarsus Pharmaceuticals (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1819790/000181979026000063/exhibit991tarsus862026.htm",
+                  "date": "2026-08-06",
+                  "quote": "Increased full-year 2026 XDEMVY net product sales guidance to $685-705 million",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "counter": [
+            {
+              "id": "d1c1",
+              "statement": "회사는 선도 제품 XDEMVY 의 상업화 성공에 크게 의존하고 있다고 위험 요인에 적었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "타서스 파머슈티컬스 2분기 실적 보도자료 (2026-08-06)",
+                  "publisher": "Tarsus Pharmaceuticals (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1819790/000181979026000063/exhibit991tarsus862026.htm",
+                  "date": "2026-08-06",
+                  "quote": "Tarsus is heavily dependent on the continued successful commercialization of its lead product, XDEMVY for the treatment of Demodex blepharitis and the successful development, regulatory approval and commercialization of its current and future product candidates",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1c2",
+              "statement": "회사는 3분기 중 최혜국 대우 규제의 영향을 고려해 유럽과 일본에서의 TP-03 허가 신청을 미뤘다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "타서스 파머슈티컬스 10-Q 경영진 설명 (2026-11-03)",
+                  "publisher": "Tarsus Pharmaceuticals (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1819790/000181979026000076/tars-20260930.htm",
+                  "date": "2026-11-03",
+                  "quote": "During the third quarter of 2026, we decided to defer regulatory filings for TP-03 for the treatment of Demodex blepharitis in Europe and Japan in light of the current implications of the most-favored-nation regulations.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "what": "소비자 직접 광고(DTC) 캠페인과 재치료(리필) 정착 — 질환 인지도를 키워 처방을 끌어내는 판매 방식",
+          "kind": "service",
+          "stage": "매출 발생 중",
+          "since": "2026",
+          "basis": [
+            {
+              "id": "d2b1",
+              "statement": "회사는 존 시나와 함께한 유명인 캠페인과 'Barry the Cat' 이 나오는 비브랜드 TV 캠페인을 시작했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "타서스 파머슈티컬스 2분기 실적 보도자료 (2026-08-06)",
+                  "publisher": "Tarsus Pharmaceuticals (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1819790/000181979026000063/exhibit991tarsus862026.htm",
+                  "date": "2026-08-06",
+                  "quote": "Launched celebrity campaign in partnership with John Cena and unbranded television campaign featuring “Barry the Cat”.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d2b2",
+              "statement": "회사는 2026년 10월 니라 클라세를 정식 최고상업책임자로 선임하면서 그가 XDEMVY 의 새 시장을 만들고 영업 조직과 보험 적용을 구축했다고 밝혔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "타서스 파머슈티컬스 10-Q 경영진 설명 (2026-11-03)",
+                  "publisher": "Tarsus Pharmaceuticals (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1819790/000181979026000076/tars-20260930.htm",
+                  "date": "2026-11-03",
+                  "quote": "In October 2026 we appointed Neera Clase, formerly Interim Chief Commercial Officer, as Chief Commercial Officer. Ms. Clase has been instrumental in creating a new market for XDEMVY, building our commercial team, and securing broad coverage for patients.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "revenueImpact": [
+            {
+              "id": "d2r1",
+              "statement": "소비자 직접 광고가 고가치 행동(상담 예약 등 처방으로 이어지는 행동)을 75% 늘렸고, 처방 전환율도 1년 전보다 높았다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "타서스 파머슈티컬스 3분기 실적 보도자료 (2026-11-03)",
+                  "publisher": "Tarsus Pharmaceuticals (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1819790/000181979026000074/exhibit991tarsus1132026.htm",
+                  "date": "2026-11-03",
+                  "quote": "Direct-to-consumer initiatives drove a 75% increase in high-value actions and we saw a higher prescription conversion than last year.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d2r2",
+              "statement": "재치료가 자리를 잡으면서 리필이 3분기 XDEMVY 처방의 약 20%를 차지했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "타서스 파머슈티컬스 3분기 실적 보도자료 (2026-11-03)",
+                  "publisher": "Tarsus Pharmaceuticals (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1819790/000181979026000074/exhibit991tarsus1132026.htm",
+                  "date": "2026-11-03",
+                  "quote": "Retreatment continued to become a more established part of care, with refills accounting for approximately 20% of XDEMVY prescriptions in the third quarter.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "profitImpact": [
+            {
+              "id": "d2p1",
+              "statement": "광고를 늘린 대가로 소비자 직접 광고비를 포함한 상업·마케팅 비용이 3분기에 1,170만 달러 늘었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "타서스 파머슈티컬스 10-Q 경영진 설명 (2026-11-03)",
+                  "publisher": "Tarsus Pharmaceuticals (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1819790/000181979026000076/tars-20260930.htm",
+                  "date": "2026-11-03",
+                  "quote": "The remaining increase of $29.6 million was primarily attributable to (i) an $11.7 million increase in commercial and marketing costs, including DTC advertising costs, as we continued to expand our promotional activities for XDEMVY",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "expectedGrowth": [],
+          "counter": [
+            {
+              "id": "d2c1",
+              "statement": "회사는 데모덱스 안검염 치료의 필요성을 의료진과 시장에 교육하는 데 끝내 성공하지 못할 수도 있다고 적었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "타서스 파머슈티컬스 2분기 실적 보도자료 (2026-08-06)",
+                  "publisher": "Tarsus Pharmaceuticals (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1819790/000181979026000063/exhibit991tarsus862026.htm",
+                  "date": "2026-08-06",
+                  "quote": "Tarsus may not ultimately be successful in educating healthcare professionals and the market about the need for treatments specifically for Demodex blepharitis and other diseases targeted by XDEMVY or our product candidates",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "what": "망막 파이프라인 인수 — iRenix 의 IRX-101(안구 소독제)과 Alkeus 의 ALK-001(스타가르트병 경구제)",
+          "kind": "product",
+          "stage": "발표만",
+          "since": "2026-07",
+          "basis": [
+            {
+              "id": "d3b1",
+              "statement": "회사는 2026년 7월 iRenix, 9월 Alkeus 를 인수해 IRX-101 과 ALK-001 을 확보하며 망막 질환으로 영역을 넓혔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "타서스 파머슈티컬스 10-Q 경영진 설명 (2026-11-03)",
+                  "publisher": "Tarsus Pharmaceuticals (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1819790/000181979026000076/tars-20260930.htm",
+                  "date": "2026-11-03",
+                  "quote": "IRX-101 and ALK-001 were acquired through the acquisitions of iRenix in July 2026 (the “iRenix Acquisition”) and Alkeus in September 2026 (the “Alkeus Acquisition”), respectively, as part of our expansion into retina.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d3b2",
+              "statement": "근거 없음(출처에 없는 숫자라 제거됨)",
+              "evidence_level": "no_source",
+              "sources": [
+                {
+                  "title": "타서스 파머슈티컬스 10-Q 경영진 설명 (2026-11-03)",
+                  "publisher": "Tarsus Pharmaceuticals (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1819790/000181979026000076/tars-20260930.htm",
+                  "date": "2026-11-03",
+                  "quote": "• Pain reduction: Approximately 50% relative reduction in post-procedural pain scores (p=0.0003), with half of the patients in the IRX-101 group reporting a pain score of zero.\n• Corneal fluorescein staining: Approximately 25% relative reduction in corneal staining in the IRX-101 group (p=0.0003), reflecting less corneal surface damage.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ],
+              "statementOriginal": "인수 전 iRenix 가 끝낸 임상 2b/3상에서 IRX-101 은 시술 후 통증을 약 50% 줄이고 각막 염색을 약 25% 줄이는 두 개의 주평가지표를 충족했다.",
+              "stripped": true
+            }
+          ],
+          "revenueImpact": [
+            {
+              "id": "d3r1",
+              "statement": "근거 없음(출처에 없는 숫자라 제거됨)",
+              "evidence_level": "no_source",
+              "sources": [
+                {
+                  "title": "타서스 파머슈티컬스 10-Q 경영진 설명 (2026-11-03)",
+                  "publisher": "Tarsus Pharmaceuticals (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1819790/000181979026000076/tars-20260930.htm",
+                  "date": "2026-11-03",
+                  "quote": "More than 11 million intravitreal injections are performed in the U.S. each year, the vast majority of which rely on povidone-iodine as a pre-procedural antiseptic.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ],
+              "statementOriginal": "두 후보물질은 아직 매출이 없고, 회사는 미국에서 연간 1,100만 건 넘게 시행되는 유리체내 주사를 IRX-101 의 대상 시장으로 제시했다.",
+              "stripped": true
+            }
+          ],
+          "profitImpact": [
+            {
+              "id": "d3p1",
+              "statement": "인수로 취득한 연구개발 자산 6.322억 달러를 전액 비용 처리해 3분기 순손실이 6.683억 달러로 1년 전 1,260만 달러에서 급증했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "타서스 파머슈티컬스 3분기 실적 보도자료 (2026-11-03)",
+                  "publisher": "Tarsus Pharmaceuticals (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1819790/000181979026000074/exhibit991tarsus1132026.htm",
+                  "date": "2026-11-03",
+                  "quote": "• Acquired in-process research and development (IPR&D) expenses : were $632.2 million for the period, consisting of $81.0 million related to the acquisition of iRenix and $551.2 million related to the acquisition of Alkeus, representing the acquisition-date fair value of the IRX-101 and gildeuretinol IPR&D that were\nexpensed because they have no alternative future use. … • Net loss: was $668.3 million, compared to $12.6 million for the same period in 2025. Basic and diluted net loss per share was $(14.40), compared with $(0.30) for the same period in 2025.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "expectedGrowth": [
+            {
+              "id": "d3e1",
+              "statement": "근거 없음(출처에 없는 숫자라 제거됨)",
+              "evidence_level": "no_source",
+              "sources": [
+                {
+                  "title": "타서스 파머슈티컬스 3분기 실적 보도자료 (2026-11-03)",
+                  "publisher": "Tarsus Pharmaceuticals (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1819790/000181979026000074/exhibit991tarsus1132026.htm",
+                  "date": "2026-11-03",
+                  "quote": "◦ IRX-101: Plan to initiate the Phase 3 Comfort study evaluating an investigational ocular antiseptic for patients receiving intravitreal injections in the first half of 2027, with topline results expected in 2028.\n◦ Gildeuretinol: Enrollment continues to progress in the global Phase 3 Northstar trial for the potential treatment of Stargardt disease, with topline results expected in 2029.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ],
+              "statementOriginal": "회사 일정으로는 IRX-101 의 임상 3상 Comfort 시험이 2027년 상반기 시작돼 2028년에 결과가 나오고, ALK-001 의 임상 3상 Northstar 시험 결과는 2029년에 나온다.",
+              "stripped": true
+            }
+          ],
+          "counter": [
+            {
+              "id": "d3c1",
+              "statement": "회사는 인수에 딸린 조건부 마일스톤이 달성되면 지급액이 크고 현금 여력을 줄일 것이라고 밝혔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "타서스 파머슈티컬스 10-Q 경영진 설명 (2026-11-03)",
+                  "publisher": "Tarsus Pharmaceuticals (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1819790/000181979026000076/tars-20260930.htm",
+                  "date": "2026-11-03",
+                  "quote": "Our cash runway estimate does not assume the payment of any of the contingent milestone or royalty obligations under the iRenix Acquisition or the Alkeus Acquisition, none of which we currently consider probable of becoming payable in the near term. If any of these milestones were to be achieved, the related payments would be significant and would reduce our cash runway.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d3c2",
+              "statement": "인수 대금을 치르면서 9월 말 현금·현금성자산·시장성증권이 3.096억 달러로 6월 말 4.497억 달러에서 줄었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "타서스 파머슈티컬스 3분기 실적 보도자료 (2026-11-03)",
+                  "publisher": "Tarsus Pharmaceuticals (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1819790/000181979026000074/exhibit991tarsus1132026.htm",
+                  "date": "2026-11-03",
+                  "quote": "• Cash position: As of September 30, 2026, cash, cash equivalents and marketable securities were $309.6 million.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                },
+                {
+                  "title": "타서스 파머슈티컬스 2분기 실적 보도자료 (2026-08-06)",
+                  "publisher": "Tarsus Pharmaceuticals (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1819790/000181979026000063/exhibit991tarsus862026.htm",
+                  "date": "2026-08-06",
+                  "quote": "• Cash position: As of June 30, 2026, cash, cash equivalents and marketable securities were $449.7 million.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "quality": {
+        "newProduct": [
+          {
+            "id": "q1a",
+            "statement": "XDEMVY 는 데모덱스 안검염에 FDA 가 승인한 최초이자 유일한 치료제이며, 3분기 순매출 1.946억 달러로 1년 전보다 약 64% 늘었다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "타서스 파머슈티컬스 3분기 실적 보도자료 (2026-11-03)",
+                "publisher": "Tarsus Pharmaceuticals (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1819790/000181979026000074/exhibit991tarsus1132026.htm",
+                "date": "2026-11-03",
+                "quote": "XDEMVY generated third quarter 2026 net product sales of $194.6 million, a year-over-year increase of approximately 64%.",
+                "verified": "ok",
+                "httpStatus": 200
+              },
+              {
+                "title": "타서스 파머슈티컬스 10-Q 경영진 설명 (2026-11-03)",
+                "publisher": "Tarsus Pharmaceuticals (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1819790/000181979026000076/tars-20260930.htm",
+                "date": "2026-11-03",
+                "quote": "XDEMVY is the first and only therapeutic approved by the FDA and we believe is the definitive standard of care for the treatment of Demodex blepharitis.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "marketShare": [
+          {
+            "id": "q2a",
+            "statement": "하루 한 번 이상 XDEMVY 를 처방하는 안과·검안 전문의 평균 수가 3분기 초에서 말 사이에 약 20% 늘었다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "타서스 파머슈티컬스 3분기 실적 보도자료 (2026-11-03)",
+                "publisher": "Tarsus Pharmaceuticals (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1819790/000181979026000074/exhibit991tarsus1132026.htm",
+                "date": "2026-11-03",
+                "quote": "The average number of Eye Care Professionals (ECPs) prescribing XDEMVY at least daily increased approximately 20% from the beginning to the end of the third quarter, amidst a seasonally softer quarter in prescription eye care.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "q2b",
+            "statement": "근거 없음(출처에 없는 숫자라 제거됨)",
+            "evidence_level": "no_source",
+            "sources": [
+              {
+                "title": "타서스 파머슈티컬스 2분기 실적 보도자료 (2026-08-06)",
+                "publisher": "Tarsus Pharmaceuticals (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1819790/000181979026000063/exhibit991tarsus862026.htm",
+                "date": "2026-08-06",
+                "quote": "The number of eye care professionals (ECPs) prescribing XDEMVY five or more times per week has doubled year-over-year, demonstrating depth of adoption.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ],
+            "statementOriginal": "주 5회 이상 처방하는 안과·검안 전문의 수는 1년 만에 두 배가 됐다.",
+            "stripped": true
+          }
+        ],
+        "marketStructure": [
+          {
+            "id": "q3a",
+            "statement": "미국에 데모덱스 안검염 환자가 2,500만 명가량 있을 수 있는데 FDA 승인 치료제는 XDEMVY 하나뿐이다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "타서스 파머슈티컬스 10-Q 경영진 설명 (2026-11-03)",
+                "publisher": "Tarsus Pharmaceuticals (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1819790/000181979026000076/tars-20260930.htm",
+                "date": "2026-11-03",
+                "quote": "There may be as many as approximately 25 million people in the U.S. who suffer from Demodex blepharitis. XDEMVY is the first and only therapeutic approved by the FDA and we believe is the definitive standard of care for the treatment of Demodex blepharitis.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "q3b",
+            "statement": "다만 독점의 토대인 지식재산은 자기 것이 아니라 Elanco Tiergesundheit AG 에서 라이선스한 것이다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "타서스 파머슈티컬스 2분기 실적 보도자료 (2026-08-06)",
+                "publisher": "Tarsus Pharmaceuticals (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1819790/000181979026000063/exhibit991tarsus862026.htm",
+                "date": "2026-08-06",
+                "quote": "the development and commercialization of Tarsus products and product candidates is dependent on intellectual property it licenses from Elanco Tiergesundheit AG",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "salesMargin": [
+          {
+            "id": "q4a",
+            "statement": "회사는 매출 증가가 판매량 증가와 총매출 대비 실수령률(gross-to-net) 개선에서 나왔다고 설명했다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "타서스 파머슈티컬스 10-Q 경영진 설명 (2026-11-03)",
+                "publisher": "Tarsus Pharmaceuticals (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1819790/000181979026000076/tars-20260930.htm",
+                "date": "2026-11-03",
+                "quote": "During the three months ended September 30, 2026 and 2025, we recognized revenue of $194.6 million and $118.7 million, respectively, from product sales, net of rebates, chargebacks, discounts, and other adjustments, an increase of approximately 64% compared to the prior year period. This increase in revenue was driven by higher volume and improvement in the gross-to-net discounts.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "q4b",
+            "statement": "중국 출시 파트너 GrandPharma 로부터 추가 허가 마일스톤 500만 달러, 매출 기준 마일스톤 최대 1억 달러, 중국 매출에 대한 로열티를 받을 자격이 남아 있다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "타서스 파머슈티컬스 10-Q 경영진 설명 (2026-11-03)",
+                "publisher": "Tarsus Pharmaceuticals (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1819790/000181979026000076/tars-20260930.htm",
+                "date": "2026-11-03",
+                "quote": "As of the date of this filing, we are eligible to receive further consideration from GrandPharma upon the achievement of additional TP-03 events, including: (i) an additional regulatory approval milestone and one-time payment of $5.0 million; (ii) China-based TP-03 sales threshold milestones of up to an aggregate of $100.0 million; and (iii) tiered low to high-teen royalties for China Territory TP-03 product sales.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "costProductivity": [
+          {
+            "id": "q5a",
+            "statement": "9개월 영업활동 현금흐름이 3,060만 달러 순유입으로 돌아서, 1년 전 3,180만 달러 순유출에서 바뀌었다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "타서스 파머슈티컬스 10-Q 경영진 설명 (2026-11-03)",
+                "publisher": "Tarsus Pharmaceuticals (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1819790/000181979026000076/tars-20260930.htm",
+                "date": "2026-11-03",
+                "quote": "Net cash provided by operating activities was $30.6 million for the nine months ended September 30, 2026, which primarily consisted of a net loss of $693.9 million, offset by a net increase in operating assets and liabilities of $36.5 million and non-cash charges of $687.9 million. … Net cash used in operating activities was $31.8 million for the nine months ended September 30, 2025, which primarily consisted of a net loss of $58.0 million, partially offset by non-cash charges of $25.2 million and a net increase in operating assets and liabilities of $1.1 million.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "q5b",
+            "statement": "회사는 관세 영향을 줄이려고 미국 상무부와 협약을 맺었으나, 국내 생산 이전 진척이 부족해 협약을 어기면 인하된 관세율이 취소될 수 있다고 밝혔다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "타서스 파머슈티컬스 10-Q 경영진 설명 (2026-11-03)",
+                "publisher": "Tarsus Pharmaceuticals (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1819790/000181979026000076/tars-20260930.htm",
+                "date": "2026-11-03",
+                "quote": "While we have attempted to mitigate the effects of tariffs by entering into an agreement with the U.S. Department of Commerce, if we\nmaterially breach such agreement, including by making insufficient onshoring progress, the U.S. Department of Commerce may terminate the agreement and any tariff rate reductions we have been granted.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ]
+      },
+      "watch": [
+        "4분기 XDEMVY 순매출이 연간 가이던스 6.85억~7.05억 달러의 하단을 넘는지 — 3분기까지 누적이 5.139억 달러라 4분기에 1.7억 달러대가 필요하다",
+        "매출 증가율 둔화(1분기 106.9% → 2분기 69.4% → 3분기 63.9%)가 4분기에 멈추는지, 아니면 50%대로 더 내려가는지",
+        "리필 비중(3분기 약 20%)이 더 올라가는지 — 반복 처방이 늘면 신규 환자 확보 속도가 떨어져도 매출이 유지된다",
+        "인수 관련 일회성 비용을 뺀 뒤 영업 단계가 흑자로 돌아서는지, 그리고 영업활동 현금 순유입이 이어지는지",
+        "유럽·일본 허가 신청 재개 여부와 중국 추가 마일스톤 수령 여부"
+      ],
+      "sourceGap": "실적 발표 콜 원고 원문을 열지 못해 4분기 가이던스 갱신 여부와 경영진의 추가 설명은 확인하지 못했고, 국내 증권사 리포트는 없었다.",
+      "factcheck": {
+        "verdict": "pass",
+        "removed": [],
+        "reasons": []
+      },
+      "status": "done",
+      "v": 2,
+      "researchedOn": "2026-12-15",
+      "asOf": "2026-11-03",
+      "why": "신규",
+      "docs": [
+        {
+          "label": "실적 보도자료 (2026-11-03)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1819790/000181979026000074/exhibit991tarsus1132026.htm",
+          "filingDate": "2026-11-03"
+        },
+        {
+          "label": "실적 보도자료 (2026-08-06)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1819790/000181979026000063/exhibit991tarsus862026.htm",
+          "filingDate": "2026-08-06"
+        },
+        {
+          "label": "10-Q 경영진 설명 (2026-11-03)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1819790/000181979026000076/tars-20260930.htm",
+          "filingDate": "2026-11-03"
+        }
+      ],
+      "code33": {
+        "rows": [
+          {
+            "periodEnd": "2026-09-30",
+            "revenueYoy": 63.9,
+            "netIncomeYoy": -5210.6,
+            "netMargin": -343.5
+          },
+          {
+            "periodEnd": "2026-06-30",
+            "revenueYoy": 69.4,
+            "netIncomeYoy": 8.8,
+            "netMargin": -10.7
+          },
+          {
+            "periodEnd": "2026-03-31",
+            "revenueYoy": 106.9,
+            "netIncomeYoy": 72.3,
+            "netMargin": -4.3
+          }
+        ],
+        "rising": {
+          "revenue": false,
+          "netIncome": false,
+          "netMargin": false
+        },
+        "all": false
+      },
+      "quarters": [
+        {
+          "periodEnd": "2026-09-30",
+          "revenue": 194569000,
+          "netIncome": -668334000,
+          "yoy": {
+            "revenue": 63.9,
+            "profit": -4457.1,
+            "netIncome": -5210.6,
+            "priorEnd": "2025-09-30"
+          }
+        },
+        {
+          "periodEnd": "2026-06-30",
+          "revenue": 173912000,
+          "netIncome": -18551000,
+          "yoy": {
+            "revenue": 69.4,
+            "profit": 10.3,
+            "netIncome": 8.8,
+            "priorEnd": "2025-06-30"
+          }
+        },
+        {
+          "periodEnd": "2026-03-31",
+          "revenue": 162054000,
+          "netIncome": -6967000,
+          "yoy": {
+            "revenue": 106.9,
+            "profit": 76.7,
+            "netIncome": 72.3,
+            "priorEnd": "2025-03-31"
+          }
+        },
+        {
+          "periodEnd": "2025-12-31",
+          "revenue": 151668000,
+          "netIncome": -7955000,
+          "yoy": {
+            "revenue": 128.4,
+            "profit": 67.3,
+            "netIncome": 66.2,
+            "priorEnd": "2024-12-31"
+          }
+        }
+      ],
+      "consensus": {
+        "saleCy": 64.28,
+        "saleNy": 27.05,
+        "epsCy": 863.31,
+        "epsNy": -101.4
       }
     }
   }
