@@ -1,3 +1,73 @@
 {
-  "positions": []
+  "positions": [
+    {
+      "id": "LSCC-2026-12-14-gradeC",
+      "book": "gradeC",
+      "ticker": "LSCC",
+      "grade": "C",
+      "ruleVersion": "0.3",
+      "entryDate": "2026-12-14",
+      "entryAt": "0940",
+      "entry": 156.09,
+      "stop": 149.2,
+      "stop0": 149.2,
+      "risk": 6.89,
+      "riskPerSharePct": 4.41,
+      "weightPct": 5.7,
+      "left": 1,
+      "realR": 0,
+      "realPct": 0,
+      "partial": false,
+      "days": 0,
+      "mfe": 1.030464441219157,
+      "mae": -0.3918432510885356,
+      "last": 153.72,
+      "lastDate": "2026-12-14",
+      "regime": "yellow",
+      "fills": [
+        {
+          "date": "2026-12-14",
+          "at": "0940",
+          "side": "buy",
+          "frac": 1,
+          "px": 156.09,
+          "why": "진입"
+        }
+      ],
+      "ctx": {
+        "orh": 5,
+        "pace": 2.7,
+        "ext": 1.75,
+        "levelIs": "pivot",
+        "stopIs": "lod",
+        "at": "0935",
+        "pivot": 155.74,
+        "sector": "Technology",
+        "industry": "Semiconductors",
+        "baseWeeks": 1.2,
+        "depthPct": 13.3,
+        "priorMovePct": 73.1,
+        "catalyst": null,
+        "flow": null,
+        "regime": "yellow",
+        "source": "kis",
+        "metrics": {
+          "baseBars": 6,
+          "baseWeeks": 1.2,
+          "depthPct": 13.3,
+          "priorMovePct": 73.1,
+          "higherLows": 1,
+          "contraction": 1.37,
+          "closeRange10Adr": 2.9,
+          "surf10": 1.18,
+          "surf20": 2.38,
+          "slope20": 5.79,
+          "baseLow": 135.1,
+          "lastSwingLow": 135.1
+        },
+        "score": 45.7
+      },
+      "lastBarT": 1797281700000
+    }
+  ]
 }

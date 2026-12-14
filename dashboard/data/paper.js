@@ -1,5 +1,5 @@
 window.PAPER_DATA = {
-  "generated": "2026-12-13T22:23:37.775Z",
+  "generated": "2026-12-14T21:00:21.663Z",
   "rulesVersion": "0.3",
   "slipPct": 0.2,
   "minSample": 30,
@@ -105,7 +105,7 @@ window.PAPER_DATA = {
       "avgDays": 0,
       "sameDayStopPct": 0,
       "equityPct": -0.53,
-      "open": 0
+      "open": 1
     },
     "far": {
       "ko": "피벗에서 1~1.5 ADR",
@@ -325,6 +325,10 @@ window.PAPER_DATA = {
     {
       "date": "2026-12-11",
       "pct": -1.04
+    },
+    {
+      "date": "2026-12-14",
+      "pct": -1.04
     }
   ],
   "positions": [],
@@ -427,13 +431,13 @@ window.PAPER_DATA = {
     }
   ],
   "health": {
-    "at": "2026-12-11T21:00:20.071Z",
-    "atKst": "2026-12-12 06:00 KST",
-    "atEt": "2026-12-11 1600",
+    "at": "2026-12-14T21:00:20.056Z",
+    "atKst": "2026-12-15 06:00 KST",
+    "atEt": "2026-12-14 1600",
     "phase": "post",
     "source": "kis",
     "status": "정상",
-    "watch": 4,
+    "watch": 7,
     "checked": 0,
     "errors": []
   }
