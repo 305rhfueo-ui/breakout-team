@@ -1,213 +1,113 @@
 window.MOVERS_DATA = {
-  "updated": "2026-12-14T15:33:45.120Z",
-  "basis": "12/14 10:30 ET 기준",
+  "updated": "2026-12-15T15:33:03.824Z",
+  "basis": "12/15 10:30 ET 기준",
   "exact": true,
-  "amtMinK": 30000,
-  "themes": [
-    {
-      "name": "하드디스크 공급 부족·가격 결정력",
-      "why": "시게이트 CFO와 웨스턴디지털 CEO가 하드디스크가 모두 팔리고 공급이 수요보다 빠듯하며 이익률 여력이 있다고 밝혔다.",
-      "members": [
-        {
-          "ticker": "WDC",
-          "n": 0
-        },
-        {
-          "ticker": "STX",
-          "n": 0
-        }
-      ]
-    }
-  ],
+  "amtMinK": 3000,
+  "themes": [],
   "groups": [
     {
-      "industry": "Computer Hardware",
-      "ko": "컴퓨터 하드웨어",
+      "industry": "Software - Infrastructure",
+      "ko": "인프라 소프트웨어",
       "tickers": [
-        "SNDK",
-        "WDC",
-        "STX",
-        "ANET"
+        "ORCL",
+        "NET",
+        "RBRK"
+      ]
+    },
+    {
+      "industry": "Biotechnology",
+      "ko": "바이오테크",
+      "tickers": [
+        "KOD",
+        "MANE",
+        "ABVX"
       ]
     },
     {
       "industry": "Semiconductors",
       "ko": "반도체",
       "tickers": [
-        "MU",
-        "MRVL",
-        "LSCC"
-      ]
-    },
-    {
-      "industry": "Software - Infrastructure",
-      "ko": "인프라 소프트웨어",
-      "tickers": [
-        "ORCL",
-        "CRWV",
-        "NET"
-      ]
-    },
-    {
-      "industry": "Communication Equipment",
-      "ko": "통신장비",
-      "tickers": [
-        "CSCO",
-        "LITE"
-      ]
-    },
-    {
-      "industry": "Software - Application",
-      "ko": "응용 소프트웨어",
-      "tickers": [
-        "SNOW",
-        "DDOG"
+        "CBRS",
+        "ARM"
       ]
     }
   ],
   "items": [
     {
-      "ticker": "MU",
-      "nameKo": "마이크론 테크놀로지",
-      "nameEn": "MICRON TECHNOLOGY INC",
-      "ratePct": 5.5,
-      "price": 798.39,
-      "amountUsd": 7399910449,
-      "industry": "Semiconductors",
-      "industryKo": "반도체",
+      "ticker": "ANT",
+      "nameKo": "앤트로픽",
+      "nameEn": "ANTHROPIC PBC",
+      "ratePct": 5.02,
+      "price": 129.4,
+      "amountUsd": 5670741619,
+      "industry": null,
+      "industryKo": null,
       "story": {
-        "headline": "",
-        "detail": "기사로는 이유를 찾지 못했다",
-        "quote": "",
-        "quoteFrom": -1,
-        "others": [],
-        "refs": []
-      },
-      "news": [
-        {
-          "title": "Gil Luria: “Nvidia Is Still a Buy,” Even as He Calls Huang’s Return a Mistake",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/gil-luria-nvidia-still-buy-143652629.html",
-          "date": "2026-12-14",
-          "publisher": "TIKR"
-        },
-        {
-          "title": "4 big things we're watching in the stock market this week",
-          "url": "https://www.cnbc.com/investingclub/2026/12/13/4-big-things-were-watching-in-the-stock-market-this-week.html",
-          "date": "2026-12-13",
-          "publisher": "CNBC"
-        },
-        {
-          "title": "AI financing fears and a hawkish Fed hammer stocks. What we're buying and selling",
-          "url": "https://www.cnbc.com/investingclub/2026/12/12/ai-financing-fears-and-a-hawkish-fed-hammer-stocks-heres-what-were-buying-and-selling.html",
-          "date": "2026-12-12",
-          "publisher": "CNBC"
-        },
-        {
-          "title": "More inflation data, AI earnings next week as hopes of a year-end rally dim",
-          "url": "https://www.cnbc.com/2026/12/11/stock-market-next-week-outlook-for-dec-14-18-2026-.html",
-          "date": "2026-12-11",
-          "publisher": "CNBC"
-        }
-      ]
-    },
-    {
-      "ticker": "SNDK",
-      "nameKo": "샌디스크",
-      "nameEn": "SANDISK CORP",
-      "ratePct": 7.98,
-      "price": 92.42,
-      "amountUsd": 2504509543,
-      "industry": "Computer Hardware",
-      "industryKo": "컴퓨터 하드웨어",
-      "story": {
-        "headline": "",
-        "detail": "기사로는 이유를 찾지 못했다",
-        "quote": "",
-        "quoteFrom": -1,
+        "headline": "모건스탠리 매수 등급 개시와 호주 데이터센터 임대 계약",
+        "detail": "IPO 주관사인 모건스탠리가 IPO 관련 리서치 제한 기간이 끝난 뒤 앤트로픽에 대해 매수에 해당하는 등급으로 분석을 시작했다. 여러 대형 은행이 잇따라 커버리지를 개시했다는 기사도 있었다. 또 호주에서 2042년까지 15년간, 55MW 규모의 데이터센터를 임대하는 계약이 알려져 주가가 뛰었다는 보도가 나왔다. 컨설팅사 킨드릴이 앤트로픽의 Claude Mythos 기반 보안 서비스를 내놓은 것도 재료였다. 다만 국방부가 앤트로픽을 공급망 위험 기업으로 지정한 법적 분쟁이 이어지고 있어 불확실성은 남아 있다.",
+        "quote": "Morgan Stanley (NYSE:MS) has initiated analyst coverage on Anthropic with a buy-equivalent rating after IPO research restrictions expired.",
+        "quoteFrom": 0,
         "others": [
           {
-            "n": 2,
-            "line": "중국의 신규 낸드(NAND, 저장용 메모리) 공장 보도로 공급 과잉 우려가 커졌고 샌디스크가 더 취약하다는 분석."
-          }
-        ],
-        "refs": []
-      },
-      "news": [
-        {
-          "title": "SanDisk Stock Could Be Entering a Different Kind of Memory Supercycle",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/sandisk-stock-could-entering-different-144755707.html",
-          "date": "2026-12-14",
-          "publisher": "24/7 Wall St."
-        },
-        {
-          "title": "YMTC Is “Starting to Rapidly Take Share” in NAND, per Ankur Crawford. Sandisk Has a Chinese Problem",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/ymtc-starting-rapidly-share-nand-142415910.html",
-          "date": "2026-12-14",
-          "publisher": "TIKR"
-        },
-        {
-          "title": "Micron Guides $61.5B at 3x Forward Earnings—SanDisk Faces a China NAND Flood",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/micron-guides-61-5b-3x-134520692.html",
-          "date": "2026-12-14",
-          "publisher": "24/7 Wall St."
-        },
-        {
-          "title": "“Mid- to High-Teens Bit Growth” for Years, Says Sandisk’s CEO. SemiAnalysis Sees NAND Peaking First. Who’s Right?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/mid-high-teens-bit-growth-134135145.html",
-          "date": "2026-12-14",
-          "publisher": "TIKR"
-        }
-      ]
-    },
-    {
-      "ticker": "MRVL",
-      "nameKo": "마벨 테크놀로지 그룹",
-      "nameEn": "MARVELL TECHNOLOGY INC",
-      "ratePct": 5.52,
-      "price": 157.08,
-      "amountUsd": 804340078,
-      "industry": "Semiconductors",
-      "industryKo": "반도체",
-      "story": {
-        "headline": "BofA, 마벨 투자의견을 매수로 상향(목표가 180달러)",
-        "detail": "BofA 증권이 마벨 테크놀로지의 투자의견을 '보유(Hold)'에서 '매수(Buy)'로 올리고 목표주가를 180달러로 제시했다. 증권사 상향 소식이 이날 상승의 직접 재료로 보인다. 같은 기사에서 월가 평균 목표가는 251.26달러로 소개됐다. 다만 본문이 일부만 있어 상향 근거는 확인되지 않는다.",
-        "quote": "Marvell Technology (MRVL) has an average rating of buy and mean price target of $251.26, according t",
-        "quoteFrom": 1,
-        "others": [
-          {
-            "n": 2,
-            "line": "마벨이 8% 하락했다가 가이던스(회사의 실적 전망)를 올렸고, 브로드컴은 AI 매출 연환산 1,250억 달러를 기록했다는 분석."
+            "n": 6,
+            "line": "트럼프 정부의 사이버 국장 지명자가 앤트로픽 주식을 보유하고 있다는 CNBC 보도다."
           }
         ],
         "refs": [
           0,
-          1
+          4,
+          1,
+          7
         ]
       },
       "news": [
         {
-          "title": "Update: BofA Securities Upgrades Marvell Technology to Buy From Hold, Price Target is $180",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/bofa-securities-upgrades-marvell-technology-152201394.html",
-          "date": "2026-12-14",
+          "title": "Morgan Stanley (MS) Starts Coverage After Lead IPO Role Signals Tech Market Momentum",
+          "url": "https://finance.yahoo.com/technology/ai/articles/morgan-stanley-ms-starts-coverage-151328142.html",
+          "date": "2026-12-15",
+          "publisher": "Simply Wall St."
+        },
+        {
+          "title": "Kyndryl Launches AI-Enhanced Security Service Using Anthropic's Claude Mythos",
+          "url": "https://finance.yahoo.com/technology/ai/articles/kyndryl-launches-ai-enhanced-security-145359391.html",
+          "date": "2026-12-15",
           "publisher": "MT Newswires"
         },
         {
-          "title": "BofA Securities Upgrades Marvell Technology to Buy From Hold",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/bofa-securities-upgrades-marvell-technology-121538892.html",
-          "date": "2026-12-14",
-          "publisher": "MT Newswires"
+          "title": "Kyndryl launches AI security service powered by Anthropic’s Claude Mythos",
+          "url": "https://finance.yahoo.com/technology/ai/articles/kyndryl-launches-ai-security-powered-143001728.html",
+          "date": "2026-12-15",
+          "publisher": "Investing.com"
         },
         {
-          "title": "Marvell Drops 8% Before Raising Guidance While Broadcom Rides a $125B AI Run Rate",
-          "url": "https://finance.yahoo.com/technology/articles/marvell-drops-8-raising-guidance-121531277.html",
-          "date": "2026-12-14",
-          "publisher": "24/7 Wall St."
+          "title": "Piper Sandler cuts Figma rating as growth comparisons toughen",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/piper-sandler-cuts-figma-rating-142504890.html",
+          "date": "2026-12-15",
+          "publisher": "Investing.com"
         },
         {
-          "title": "Get Paid Now To Buy Marvell Stock Much Lower",
-          "url": "https://finance.yahoo.com/markets/options/articles/paid-now-buy-marvell-stock-113256519.html",
+          "title": "Anthropic Stock Jumps on Massive 15-Year Australian Data Center Deal",
+          "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-stock-jumps-massive-15-140035623.html",
+          "date": "2026-12-15",
+          "publisher": "GuruFocus.com"
+        },
+        {
+          "title": "Kyndryl Launches Security Service for Mission-Critical Systems with Anthropic's Claude Mythos",
+          "url": "https://finance.yahoo.com/technology/ai/articles/kyndryl-launches-security-mission-critical-140000469.html",
+          "date": "2026-12-15",
+          "publisher": "PR Newswire"
+        },
+        {
+          "title": "Trump cyber chief pick holds stock in blacklisted Anthropic",
+          "url": "https://www.cnbc.com/2026/12/15/trump-kirsten-davies-anthropic-stock-pentagon-ban.html",
+          "date": "2026-12-15",
+          "publisher": "CNBC"
+        },
+        {
+          "title": "Major banks are initiating coverage of Anthropic. Here's why they say it's a buy",
+          "url": "https://www.cnbc.com/2026/12/14/anthropic-stock-analyst-ratings-price-targets.html",
           "date": "2026-12-14",
-          "publisher": "Trefis"
+          "publisher": "CNBC"
         }
       ]
     },
@@ -215,23 +115,61 @@ window.MOVERS_DATA = {
       "ticker": "ORCL",
       "nameKo": "오라클",
       "nameEn": "ORACLE CORP",
-      "ratePct": 5.89,
-      "price": 102.8999,
-      "amountUsd": 736993677,
+      "ratePct": 9.11,
+      "price": 107.5799,
+      "amountUsd": 2558971345,
       "industry": "Software - Infrastructure",
       "industryKo": "인프라 소프트웨어",
       "story": {
-        "headline": "오라클, 장 마감 후 실적 발표 앞두고 기대감",
-        "detail": "오라클은 12월 14일 장 마감 후 2027 회계연도 2분기 실적을 발표할 예정이다. 투자 매체는 차트가 부진하고 좋은 실적에도 하락하는 패턴이 있었다고 짚었다. 한편 CNBC는 시간외에서 오라클이 오르고 있다고 전했고, 시티의 타일러 라드케가 '시장이 오라클의 실행력을 과소평가한다'고 말했다고 전했다. 실적 발표 결과에 따라 방향이 갈릴 수 있어 주의가 필요하다. 상승을 직접 설명한 기사는 없다.",
-        "quote": "Oracle shares are higher in extended trading as investors await the latest earnings report, due later today.",
-        "quoteFrom": 3,
+        "headline": "2분기 실적이 시장 예상을 웃돌며 AI 서버 증설이 앞당겨짐",
+        "detail": "오라클이 회계연도 2분기 실적을 발표했고 매출은 220억 달러로 전년 대비 38% 늘었다. 주당순이익은 예상치를 8.51%, 매출은 3.68% 웃돌았다. 회사는 AI 컴퓨팅 용량을 예상보다 일찍 가동했다고 밝혔다. 실적 발표 전에는 좋은 숫자에도 주가가 빠지는 패턴이 있었다는 분석이 있었는데, 이번에는 예상 상회로 주가가 크게 올랐다. AI 투자 자금이 차입에 의존한다는 우려는 여전하다.",
+        "quote": "",
+        "quoteFrom": -1,
         "others": [],
         "refs": [
           1,
+          5,
+          7,
           3
         ]
       },
       "news": [
+        {
+          "title": "Oracle (ORCL) Q2 2027 Earnings Call Transcript",
+          "url": "https://www.nasdaq.com/articles/oracle-orcl-q2-2027-earnings-call-transcript",
+          "date": "2026-12-15",
+          "publisher": "The Motley Fool"
+        },
+        {
+          "title": "What Oracle (ORCL) Said on Its Q2 Earnings Call",
+          "url": "https://www.nasdaq.com/articles/what-oracle-orcl-said-its-q2-earnings-call",
+          "date": "2026-12-15",
+          "publisher": "MarketBeat"
+        },
+        {
+          "title": "Jim Cramer's top 10 things to watch in the stock market Tuesday",
+          "url": "https://www.cnbc.com/investingclub/2026/12/15/jim-cramers-top-10-things-to-watch-in-the-stock-market-tuesday.html",
+          "date": "2026-12-15",
+          "publisher": "CNBC"
+        },
+        {
+          "title": "Oracle earnings beat the Street. What analysts are saying",
+          "url": "https://www.cnbc.com/2026/12/15/oracle-earnings-beat-estimates-analyst-price-targets.html",
+          "date": "2026-12-15",
+          "publisher": "CNBC"
+        },
+        {
+          "title": "Compared to Estimates, Oracle (ORCL) Q2 Earnings: A Look at Key Metrics",
+          "url": "https://www.nasdaq.com/articles/compared-estimates-oracle-orcl-q2-earnings-look-key-metrics",
+          "date": "2026-12-14",
+          "publisher": "Zacks"
+        },
+        {
+          "title": "Oracle (ORCL) Q2 Earnings and Revenues Top Estimates",
+          "url": "https://www.nasdaq.com/articles/oracle-orcl-q2-earnings-and-revenues-top-estimates",
+          "date": "2026-12-14",
+          "publisher": "Zacks"
+        },
         {
           "title": "Business Applications and Development Market Forecast to Grow from $56.74 Billion (2026) to $99.06 Billion by 2030, Profiling Microsoft, Oracle, SAP & 21 Other Key Players",
           "url": "https://finance.yahoo.com/technology/articles/business-applications-development-market-forecast-150200895.html",
@@ -243,232 +181,6 @@ window.MOVERS_DATA = {
           "url": "https://finance.yahoo.com/markets/stocks/articles/oracle-stock-setup-analysis-today-144419329.html",
           "date": "2026-12-14",
           "publisher": "Investing.com"
-        },
-        {
-          "title": "Goldman Sees AWS Earning About $126 Billion by 2028, $41 Billion From AI. That’s Great News for Amazon",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/goldman-sees-aws-earning-126-140605897.html",
-          "date": "2026-12-14",
-          "publisher": "TIKR"
-        },
-        {
-          "title": "Oracle and Anthropic divide the tech trade",
-          "url": "https://www.cnbc.com/2026/12/14/oracle-anthropic-divide-tech-trade.html",
-          "date": "2026-12-14",
-          "publisher": "CNBC"
-        },
-        {
-          "title": "More inflation data, AI earnings next week as hopes of a year-end rally dim",
-          "url": "https://www.cnbc.com/2026/12/11/stock-market-next-week-outlook-for-dec-14-18-2026-.html",
-          "date": "2026-12-11",
-          "publisher": "CNBC"
-        }
-      ]
-    },
-    {
-      "ticker": "CSCO",
-      "nameKo": "시스코 시스템즈",
-      "nameEn": "CISCO SYSTEMS INC",
-      "ratePct": 5.26,
-      "price": 123.77,
-      "amountUsd": 604180161,
-      "industry": "Communication Equipment",
-      "industryKo": "통신장비",
-      "story": {
-        "headline": "",
-        "detail": "기사로는 이유를 찾지 못했다",
-        "quote": "",
-        "quoteFrom": -1,
-        "others": [
-          {
-            "n": 1,
-            "line": "HPE의 AI 네트워킹 주문이 사상 최고이며 주가가 1년간 75.3% 올랐다는 기사."
-          }
-        ],
-        "refs": []
-      },
-      "news": [
-        {
-          "title": "Partner Incentive Optimization AI Market Forecast to Grow from $2.11 Billion (2026) to $4.63 Billion by 2030, Profiling Cisco, SAP, Salesforce & 17 Other Key Players",
-          "url": "https://finance.yahoo.com/technology/ai/articles/partner-incentive-optimization-ai-market-145100785.html",
-          "date": "2026-12-14",
-          "publisher": "GlobeNewswire"
-        },
-        {
-          "title": "Can Rising AI-Driven Networking Demand Help HPE Stock Move Higher?",
-          "url": "https://finance.yahoo.com/technology/articles/rising-ai-driven-networking-demand-142000119.html",
-          "date": "2026-12-14",
-          "publisher": "Zacks"
-        },
-        {
-          "title": "‘The Majority of AI Companies Will Fail,’ Former Cisco CEO John Chambers Just Said. He Ran It Through the Dot-Com Crash. Here’s What the Wilder Market He Expects Means for a 65-Year-Old With $1 Million",
-          "url": "https://finance.yahoo.com/technology/ai/articles/majority-ai-companies-fail-former-011700111.html",
-          "date": "2026-12-13",
-          "publisher": "24/7 Wall St."
-        }
-      ]
-    },
-    {
-      "ticker": "CRWV",
-      "nameKo": "코어위브",
-      "nameEn": "COREWEAVE INC",
-      "ratePct": 5.82,
-      "price": 43.12,
-      "amountUsd": 558918637,
-      "industry": "Software - Infrastructure",
-      "industryKo": "인프라 소프트웨어",
-      "story": {
-        "headline": "코어위브, 43억 달러 투자등급 대출 확보",
-        "detail": "코어위브가 투자등급 신용평가를 받은 43억 달러 규모 지연인출 정기대출(필요할 때 나눠 빌리는 대출)을 마무리했다. 내재 금리는 7.4%이고, 3분기 말 가중평균 부채비용은 7.9%로 2025년 3월 IPO 때의 12.2%에서 낮아졌다. 자금 조달 불안이 컸던 터라 이 소식이 안도감을 준 것으로 보인다. 다만 9월 말 부채가 약 470억 달러에 달하고 올해 설비투자가 매출의 약 3배라는 부담은 여전하다.",
-        "quote": "CoreWeave, Inc. (Nasdaq: CRWV), The Essential Cloud for AI®, today announced it has closed a $4.3 billion investment-grade rated delayed draw term loan facility (\"DDTL 4.5 Facility\").",
-        "quoteFrom": 1,
-        "others": [
-          {
-            "n": 3,
-            "line": "에버코어가 네오클라우드 자금 조달 위험을 이유로 엔비디아 목표가를 151달러로 낮췄다."
-          },
-          {
-            "n": 2,
-            "line": "코어위브가 2026년 나스닥 100 지수에서 제외될 예정이라는 소식."
-          }
-        ],
-        "refs": [
-          0,
-          1,
-          4
-        ]
-      },
-      "news": [
-        {
-          "title": "CoreWeave Closes $4.3 Billion Financing Facility",
-          "url": "https://finance.yahoo.com/technology/ai/articles/coreweave-closes-4-3-billion-140538836.html",
-          "date": "2026-12-14",
-          "publisher": "MT Newswires"
-        },
-        {
-          "title": "CoreWeave Closes $4.3 Billion Investment-Grade Financing Facility, Further Capitalizing on the Strength of its Contracted Customer Demand",
-          "url": "https://finance.yahoo.com/technology/ai/articles/coreweave-closes-4-3-billion-133000966.html",
-          "date": "2026-12-14",
-          "publisher": "Business Wire"
-        },
-        {
-          "title": "CoreWeave (CRWV) Set To Leave The Nasdaq 100 In 2026",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/coreweave-crwv-set-leave-nasdaq-130711759.html",
-          "date": "2026-12-14",
-          "publisher": "Simply Wall St."
-        },
-        {
-          "title": "Evercore Lowers Nvidia Price Target to $151 as Neocloud Financing Risks Increase",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/evercore-lowers-nvidia-price-target-105753913.html",
-          "date": "2026-12-14",
-          "publisher": "InvestorsHub"
-        },
-        {
-          "title": "The CoreWeave panic is overdone. Here's why",
-          "url": "https://www.cnbc.com/2026/12/11/the-coreweave-panic-is-overdone-heres-why.html",
-          "date": "2026-12-11",
-          "publisher": "CNBC"
-        },
-        {
-          "title": "Nscale signed $100 billion in AI deals. Now it’s scrambling for financing",
-          "url": "https://www.cnbc.com/2026/12/11/the-tech-download-nscale-financing.html",
-          "date": "2026-12-11",
-          "publisher": "CNBC"
-        }
-      ]
-    },
-    {
-      "ticker": "LITE",
-      "nameKo": "루멘텀 홀딩스",
-      "nameEn": "LUMENTUM HLDGS INC",
-      "ratePct": 6.08,
-      "price": 609.7,
-      "amountUsd": 506557661,
-      "industry": "Communication Equipment",
-      "industryKo": "통신장비",
-      "story": {
-        "headline": "",
-        "detail": "기사로는 이유를 찾지 못했다",
-        "quote": "",
-        "quoteFrom": -1,
-        "others": [
-          {
-            "n": 2,
-            "line": "하이퍼스케일러가 맞춤형 AI 반도체를 충분히 못 구하고 있다는 마벨·브로드컴 분석."
-          }
-        ],
-        "refs": []
-      },
-      "news": [
-        {
-          "title": "IT and Telecom Optoelectronics Market Forecast to Grow from $7.93 Billion (2026) to $10.28 Billion by 2030, Profiling Hamamatsu Photonics, Broadcom, Lumentum & 17 Other Key Players",
-          "url": "https://finance.yahoo.com/technology/articles/telecom-optoelectronics-market-forecast-grow-145800317.html",
-          "date": "2026-12-14",
-          "publisher": "GlobeNewswire"
-        },
-        {
-          "title": "Third-Party Optical Transceivers Market Forecast to Grow from $3.43 Billion (2026) to $6.34 Billion by 2032, Profiling Broadcom, Coherent, Lumentum & 24 Other Key Players",
-          "url": "https://finance.yahoo.com/technology/articles/third-party-optical-transceivers-market-144100634.html",
-          "date": "2026-12-14",
-          "publisher": "GlobeNewswire"
-        },
-        {
-          "title": "Marvell Drops 8% Before Raising Guidance While Broadcom Rides a $125B AI Run Rate",
-          "url": "https://finance.yahoo.com/technology/articles/marvell-drops-8-raising-guidance-121531277.html",
-          "date": "2026-12-14",
-          "publisher": "24/7 Wall St."
-        },
-        {
-          "title": "Marvell Technology (MRVL) Tests Its AI Story On A Valuation That Still Looks Cheap",
-          "url": "https://finance.yahoo.com/technology/ai/articles/marvell-technology-mrvl-tests-ai-211357128.html",
-          "date": "2026-12-11",
-          "publisher": "Simply Wall St."
-        }
-      ]
-    },
-    {
-      "ticker": "NBIS",
-      "nameKo": "네비우스 그룹",
-      "nameEn": "NEBIUS GROUP N V",
-      "ratePct": 5.49,
-      "price": 88.92,
-      "amountUsd": 504746022,
-      "industry": "Internet Content & Information",
-      "industryKo": "인터넷 콘텐츠",
-      "story": {
-        "headline": "",
-        "detail": "기사로는 이유를 찾지 못했다",
-        "quote": "",
-        "quoteFrom": -1,
-        "others": [
-          {
-            "n": 1,
-            "line": "네비우스가 400억 달러 계약 매출 주장과 관련해 조사를 받고 있다는 소식."
-          },
-          {
-            "n": 0,
-            "line": "에버코어가 네오클라우드 자금 조달 위험을 이유로 엔비디아 목표가를 낮췄다."
-          }
-        ],
-        "refs": []
-      },
-      "news": [
-        {
-          "title": "Evercore Lowers Nvidia Price Target to $151 as Neocloud Financing Risks Increase",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/evercore-lowers-nvidia-price-target-105753913.html",
-          "date": "2026-12-14",
-          "publisher": "InvestorsHub"
-        },
-        {
-          "title": "Nebius Group (NBIS) Draws Investigation Over $40 Billion AI Cloud Revenue Claims",
-          "url": "https://finance.yahoo.com/technology/ai/articles/nebius-group-nbis-draws-investigation-140533522.html",
-          "date": "2026-12-13",
-          "publisher": "Simply Wall St."
-        },
-        {
-          "title": "Nscale signed $100 billion in AI deals. Now it’s scrambling for financing",
-          "url": "https://www.cnbc.com/2026/12/11/the-tech-download-nscale-financing.html",
-          "date": "2026-12-11",
-          "publisher": "CNBC"
         }
       ]
     },
@@ -476,457 +188,468 @@ window.MOVERS_DATA = {
       "ticker": "NET",
       "nameKo": "클라우드플레어",
       "nameEn": "CLOUDFLARE INC",
-      "ratePct": 6.65,
-      "price": 330.01,
-      "amountUsd": 346454728,
+      "ratePct": 7.59,
+      "price": 335.19,
+      "amountUsd": 811121588,
       "industry": "Software - Infrastructure",
       "industryKo": "인프라 소프트웨어",
       "story": {
-        "headline": "제프리스 상향 등 AI 보안 기대 이어져",
-        "detail": "제프리스가 12월 11일 클라우드플레어를 '매수'로 올리고 목표가를 315달러에서 500달러로 높였다. 이는 직전 종가보다 62% 높은 수준이다. 베어드의 테드 모턴슨은 클라우드플레어와 팰로알토가 분기 매출이 각각 39% 늘었다며 AI 보안 선도주로 꼽았다. 이날 상승을 직접 설명한 기사는 없고, 앞선 호재가 이어진 것으로 보인다.",
-        "quote": "Jefferies upgraded Cloudflare to Buy from Hold on Dec. 11 and raised its price target to $500 from $315, 62% above the last close.",
-        "quoteFrom": 3,
-        "others": [
-          {
-            "n": 7,
-            "line": "클라우드플레어 사장이 해킹 소문 속에 3,500만 달러어치 주식을 팔았다."
-          }
-        ],
+        "headline": "86억 달러 규모 AI 컴퓨팅 계약 체결",
+        "detail": "클라우드플레어가 미국의 비공개 AI 기업과 7년간 86억 달러 이상 규모의 계약을 맺었다. 연간 약 12억 달러 수준이다. 최고재무책임자(CFO)는 이 계약이 수익성에 크게 기여할 것이라고 밝혔다. UBS는 목표주가를 300달러에서 345달러로 올렸고, JP모건도 목표가를 올렸다. 다만 고객사가 공개되지 않았다는 점은 주의할 부분이다.",
+        "quote": "Cloudflare's management expects the AI customer to quickly \"blow through\" its $750 million software commitment, Citi said after discussions with the company's CEO and CFO.",
+        "quoteFrom": 2,
+        "others": [],
         "refs": [
-          3,
-          0
+          0,
+          2,
+          1,
+          4
         ]
       },
       "news": [
         {
-          "title": "Palo Alto and Cloudflare Are “the Next Generation AI Based Security,” per Ted Mortonson. Money Is Following",
-          "url": "https://finance.yahoo.com/technology/ai/articles/palo-alto-cloudflare-next-generation-215858186.html",
-          "date": "2026-12-13",
+          "title": "Cloudflare Soars 6% on $8.6 Billion AI Compute Deal That CFO Calls “Significantly Accretive”",
+          "url": "https://finance.yahoo.com/technology/ai/articles/cloudflare-soars-6-8-6-145124545.html",
+          "date": "2026-12-15",
           "publisher": "TIKR"
         },
         {
-          "title": "The scariest thing about AI is that it finds ways to cheat: Richard Socher",
-          "url": "https://finance.yahoo.com/technology/article/the-scariest-thing-about-ai-is-that-it-finds-ways-to-cheat-richard-socher-160526966.html",
-          "date": "2026-12-13",
-          "publisher": "Yahoo Finance"
+          "title": "UBS Adjusts Price Target on Cloudflare to $345 From $300, Maintains Neutral Rating",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/ubs-adjusts-price-target-cloudflare-143919814.html",
+          "date": "2026-12-15",
+          "publisher": "MT Newswires"
         },
         {
-          "title": "Cloudflare (NET) Stock Gets Fair Value Bump As Analysts Debate AI And Security Upside",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/cloudflare-net-stock-gets-fair-020706619.html",
-          "date": "2026-12-13",
-          "publisher": "Simply Wall St."
+          "title": "NET Stock Could Rally Nearly 40% As JPMorgan Raises Target — Citi Sees $8.6B AI Deal Boosting Profit Margins",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/net-stock-could-rally-nearly-141352652.html",
+          "date": "2026-12-15",
+          "publisher": "Stocktwits"
         },
         {
-          "title": "Jefferies Just Upgraded Cloudflare With a $500 Target. Here’s What Changed",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/jefferies-just-upgraded-cloudflare-500-215028939.html",
-          "date": "2026-12-12",
-          "publisher": "TIKR"
-        },
-        {
-          "title": "3 Cybersecurity Stocks to Buy Now for an Era of Post-Quantum Cryptography",
-          "url": "https://finance.yahoo.com/technology/ai/articles/3-cybersecurity-stocks-buy-now-170002456.html",
-          "date": "2026-12-12",
-          "publisher": "Barchart"
-        },
-        {
-          "title": "As Cloudflare Teams Up With Nebius, Here’s How You Should Play NET Stock Now",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/cloudflare-teams-nebius-play-net-203755004.html",
-          "date": "2026-12-11",
-          "publisher": "Barchart"
-        },
-        {
-          "title": "Cloudflare is at a growth inflection point driven by AI demand, Jefferies says",
-          "url": "https://finance.yahoo.com/technology/ai/articles/cloudflare-growth-inflection-point-driven-163200163.html",
-          "date": "2026-12-11",
+          "title": "Cloudflare lands record $8.6B AI infrastructure deal",
+          "url": "https://finance.yahoo.com/technology/ai/articles/cloudflare-lands-record-8-6b-141000528.html",
+          "date": "2026-12-15",
           "publisher": "Proactive"
         },
         {
-          "title": "Cloudflare’s President Sold $35 Million of Stock as Hack Rumors Hit",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/cloudflare-president-sold-35-million-155714083.html",
-          "date": "2026-12-11",
+          "title": "A Mystery AI Company Will Pay Cloudflare $1.2 Billion a Year",
+          "url": "https://finance.yahoo.com/technology/ai/articles/mystery-ai-company-pay-cloudflare-140702503.html",
+          "date": "2026-12-15",
           "publisher": "24/7 Wall St."
+        },
+        {
+          "title": "Jim Cramer's top 10 things to watch in the stock market Tuesday",
+          "url": "https://www.cnbc.com/investingclub/2026/12/15/jim-cramers-top-10-things-to-watch-in-the-stock-market-tuesday.html",
+          "date": "2026-12-15",
+          "publisher": "CNBC"
+        },
+        {
+          "title": "Cloudflare CEO: AI will make the internet safer, but expect some disruption first",
+          "url": "https://www.cnbc.com/2026/12/14/cloudflare-ceo-ai-will-make-the-internet-safer-but-expect-some-disruption-first.html",
+          "date": "2026-12-14",
+          "publisher": "CNBC"
         }
       ]
     },
     {
-      "ticker": "SNOW",
-      "nameKo": "스노우플레이크",
-      "nameEn": "SNOWFLAKE INC",
-      "ratePct": 7.8,
-      "price": 285.665,
-      "amountUsd": 320993762,
-      "industry": "Software - Application",
-      "industryKo": "응용 소프트웨어",
-      "story": {
-        "headline": "",
-        "detail": "기사로는 이유를 찾지 못했다",
-        "quote": "",
-        "quoteFrom": -1,
-        "others": [
-          {
-            "n": 4,
-            "line": "TD 카우언이 스노우플레이크를 2027년 소프트웨어 최선호주로 꼽았다."
-          },
-          {
-            "n": 0,
-            "line": "매출 성장이 4분기 연속 빨라졌지만 주가는 연중 고점보다 28% 낮다는 분석."
-          }
-        ],
-        "refs": []
-      },
-      "news": [
-        {
-          "title": "Is Snowflake Stock's Next Big Thing Already Here?",
-          "url": "https://finance.yahoo.com/technology/ai/articles/snowflake-stocks-next-big-thing-121814509.html",
-          "date": "2026-12-14",
-          "publisher": "Trefis"
-        },
-        {
-          "title": "Palantir Has “the Best Financials” of Any Company in the Market, Says CEO Alex Karp. Is He Right?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/palantir-best-financials-company-market-163547166.html",
-          "date": "2026-12-12",
-          "publisher": "TIKR"
-        },
-        {
-          "title": "Value Is “Not in Writing the Code Anymore,” Says Datadog’s CEO. That Plays to Datadog’s Strength",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/value-not-writing-code-anymore-064650743.html",
-          "date": "2026-12-12",
-          "publisher": "TIKR"
-        },
-        {
-          "title": "Snowflake (SNOW) Adds Private Markets Data To Its Platform",
-          "url": "https://finance.yahoo.com/technology/ai/articles/snowflake-snow-adds-private-markets-031714828.html",
-          "date": "2026-12-12",
-          "publisher": "Simply Wall St."
-        },
-        {
-          "title": "Snowflake named TD Cowen’s top software pick for 2027 as AI demand drives growth",
-          "url": "https://finance.yahoo.com/technology/ai/articles/snowflake-named-td-cowen-top-220139853.html",
-          "date": "2026-12-11",
-          "publisher": "Investing.com"
-        }
-      ]
-    },
-    {
-      "ticker": "WDC",
-      "nameKo": "웨스턴 디지털",
-      "nameEn": "WESTERN DIGITAL CORP",
-      "ratePct": 7.11,
-      "price": 325.5095,
-      "amountUsd": 310368100,
-      "industry": "Computer Hardware",
-      "industryKo": "컴퓨터 하드웨어",
-      "story": {
-        "headline": "하드디스크 공급 부족·가격 결정력 부각",
-        "detail": "시게이트 CFO는 업계가 만드는 하드디스크가 모두 팔린다며, 두 업체가 공급을 수요보다 조금 적게 유지할 수 있다고 말했다. 웨스턴디지털 CEO는 공급이 연 25% 늘 때 수요는 25% 이상이라고 밝혔고, 자체 헤드로 40테라바이트 이상 드라이브를 만들 수 있다고 했다. 이런 발언이 이익률 기대를 키운 것으로 보인다. 다만 시게이트 CFO는 가격 인상 폭이 완화될 것이라고도 했다. 오늘 상승을 직접 설명한 기사는 없다.",
-        "quote": "With only two suppliers that matter, Seagate and Western Digital (WDC:NASDAQ) can keep supply a little below demand, and both have more than doubled their gross margins since fiscal 2023.",
-        "quoteFrom": 0,
-        "others": [
-          {
-            "n": 5,
-            "line": "시게이트 CFO가 가격 인상을 다소 완화할 것이며 가장 큰 인상은 끝난 듯하다고 말했다."
-          }
-        ],
-        "refs": [
-          0,
-          1,
-          2
-        ]
-      },
-      "news": [
-        {
-          "title": "Seagate’s CFO Calls the Third Hard Drive Maker’s Relevance “Fairly, Fairly Small.” A Two-Horse Race Suits Western Digital Too",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/seagate-cfo-calls-third-hard-145040834.html",
-          "date": "2026-12-14",
-          "publisher": "TIKR"
-        },
-        {
-          "title": "“With Our Own Internal Heads, We Can Get to 40,” Says Western Digital’s CEO. Customers Want Exactly That",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/own-internal-heads-40-says-142147060.html",
-          "date": "2026-12-14",
-          "publisher": "TIKR"
-        },
-        {
-          "title": "Supply Grows “on a 25% CAGR Basis” While Demand Runs 25% Plus, Says Western Digital’s CEO. Seagate’s Pricing Holds Too",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/supply-grows-25-cagr-basis-123647332.html",
-          "date": "2026-12-14",
-          "publisher": "TIKR"
-        },
-        {
-          "title": "“We Don’t Have a Ceiling” on Hard Drive Margins, Says Western Digital’s CEO. Seagate Gets the Same Room",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/don-t-ceiling-hard-drive-223640768.html",
-          "date": "2026-12-13",
-          "publisher": "TIKR"
-        },
-        {
-          "title": "How Investors Are Reacting To Western Digital (WDC) Strong Demand Signals",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/investors-reacting-western-digital-wdc-170905139.html",
-          "date": "2026-12-13",
-          "publisher": "Simply Wall St."
-        },
-        {
-          "title": "Seagate Will “Probably Moderate Our Price Increase”, Says Its CFO. The Steepest Hard Drive Hikes Look Done",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/seagate-probably-moderate-price-increase-100531034.html",
-          "date": "2026-12-13",
-          "publisher": "TIKR"
-        },
-        {
-          "title": "Here's What $1,000 Invested in Sandisk Could Be Worth by the End of 2030",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/heres-1-000-invested-sandisk-155001186.html",
-          "date": "2026-12-12",
-          "publisher": "Motley Fool"
-        }
-      ]
-    },
-    {
-      "ticker": "STX",
-      "nameKo": "시게이트 테크놀로지 홀딩스",
-      "nameEn": "SEAGATE TECHNOLOGY HOLDINGS PLC",
-      "ratePct": 6.33,
-      "price": 541.795,
-      "amountUsd": 308484528,
-      "industry": "Computer Hardware",
-      "industryKo": "컴퓨터 하드웨어",
-      "story": {
-        "headline": "하드디스크 공급 부족·가격 결정력 부각",
-        "detail": "시게이트 CFO는 업계가 만드는 하드디스크가 모두 팔리며, 시게이트와 웨스턴디지털 두 업체가 공급을 수요보다 조금 적게 유지할 수 있다고 말했다. 두 회사 모두 매출총이익률이 2023 회계연도 이후 두 배 넘게 올랐다. 2027년 공급이 매진됐다는 보도도 있었다. 다만 CFO는 가격 인상 폭을 다소 완화할 것이라고 했다. 오늘 상승을 직접 설명한 기사는 없다.",
-        "quote": "With only two suppliers that matter, Seagate and Western Digital (WDC:NASDAQ) can keep supply a little below demand, and both have more than doubled their gross margins since fiscal 2023.",
-        "quoteFrom": 0,
-        "others": [
-          {
-            "n": 4,
-            "line": "시게이트 CFO가 가격 인상을 완화할 것이라고 밝혔다."
-          }
-        ],
-        "refs": [
-          0,
-          1,
-          2,
-          3
-        ]
-      },
-      "news": [
-        {
-          "title": "Seagate’s CFO Calls the Third Hard Drive Maker’s Relevance “Fairly, Fairly Small.” A Two-Horse Race Suits Western Digital Too",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/seagate-cfo-calls-third-hard-145040834.html",
-          "date": "2026-12-14",
-          "publisher": "TIKR"
-        },
-        {
-          "title": "Supply Grows “on a 25% CAGR Basis” While Demand Runs 25% Plus, Says Western Digital’s CEO. Seagate’s Pricing Holds Too",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/supply-grows-25-cagr-basis-123647332.html",
-          "date": "2026-12-14",
-          "publisher": "TIKR"
-        },
-        {
-          "title": "“We Don’t Have a Ceiling” on Hard Drive Margins, Says Western Digital’s CEO. Seagate Gets the Same Room",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/don-t-ceiling-hard-drive-223640768.html",
-          "date": "2026-12-13",
-          "publisher": "TIKR"
-        },
-        {
-          "title": "What Is Seagate Technology Holdings (STX) Signaling By Selling Out 2027 Supply?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/seagate-technology-holdings-stx-signaling-160526803.html",
-          "date": "2026-12-13",
-          "publisher": "Simply Wall St."
-        },
-        {
-          "title": "Seagate Will “Probably Moderate Our Price Increase”, Says Its CFO. The Steepest Hard Drive Hikes Look Done",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/seagate-probably-moderate-price-increase-100531034.html",
-          "date": "2026-12-13",
-          "publisher": "TIKR"
-        },
-        {
-          "title": "Buyers Make “a 10-Year, 15-Year Commitment” on Land and Power, Says Sandisk’s CEO. His Memory Contracts Should Hold Too",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/buyers-10-15-commitment-land-152830255.html",
-          "date": "2026-12-12",
-          "publisher": "TIKR"
-        }
-      ]
-    },
-    {
-      "ticker": "DDOG",
-      "nameKo": "데이터도그",
-      "nameEn": "DATADOG INC",
-      "ratePct": 10.13,
-      "price": 182.1,
-      "amountUsd": 227830409,
-      "industry": "Software - Application",
-      "industryKo": "응용 소프트웨어",
-      "story": {
-        "headline": "",
-        "detail": "기사로는 이유를 찾지 못했다",
-        "quote": "",
-        "quoteFrom": -1,
-        "others": [
-          {
-            "n": 0,
-            "line": "데이터도그가 12월 11일 5.2% 하락했고, 응용 소프트웨어 63개사 중 46개가 함께 떨어졌다."
-          },
-          {
-            "n": 1,
-            "line": "CEO가 코딩 에이전트 시대에 가치가 코드 작성에서 검증·운영으로 옮겨간다고 말했다."
-          }
-        ],
-        "refs": []
-      },
-      "news": [
-        {
-          "title": "Why Did Datadog Stock Fall On Friday?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/why-did-datadog-stock-fall-110921810.html",
-          "date": "2026-12-14",
-          "publisher": "Trefis"
-        },
-        {
-          "title": "Value Is “Not in Writing the Code Anymore,” Says Datadog’s CEO. That Plays to Datadog’s Strength",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/value-not-writing-code-anymore-064650743.html",
-          "date": "2026-12-12",
-          "publisher": "TIKR"
-        },
-        {
-          "title": "Palo Alto Networks Heads These 3 Top Cybersecurity Stocks To Watch",
-          "url": "https://finance.yahoo.com/technology/ai/articles/palo-alto-networks-heads-3-021213319.html",
-          "date": "2026-12-12",
-          "publisher": "Simply Wall St."
-        }
-      ]
-    },
-    {
-      "ticker": "ANET",
-      "nameKo": "아리스타 네트웍스",
-      "nameEn": "ARISTA NETWORKS INC",
-      "ratePct": 5.06,
-      "price": 199.155,
-      "amountUsd": 207234121,
-      "industry": "Computer Hardware",
-      "industryKo": "컴퓨터 하드웨어",
-      "story": {
-        "headline": "",
-        "detail": "기사로는 이유를 찾지 못했다",
-        "quote": "",
-        "quoteFrom": -1,
-        "others": [
-          {
-            "n": 4,
-            "line": "브로드컴 4분기 매출이 97% 늘었고 AI 칩 매출은 245% 증가했다."
-          },
-          {
-            "n": 2,
-            "line": "아리스타를 할인된 가격에 살 수 있을지 다룬 분석."
-          }
-        ],
-        "refs": []
-      },
-      "news": [
-        {
-          "title": "Broadcom “Needs to Keep Going to $350” for the Market’s Biggest Trade to Pay Off, per CNBC’s Oliver Rennick",
-          "url": "https://finance.yahoo.com/markets/options/articles/broadcom-needs-keep-going-350-143613479.html",
-          "date": "2026-12-14",
-          "publisher": "TIKR"
-        },
-        {
-          "title": "Can Rising AI-Driven Networking Demand Help HPE Stock Move Higher?",
-          "url": "https://finance.yahoo.com/technology/articles/rising-ai-driven-networking-demand-142000119.html",
-          "date": "2026-12-14",
-          "publisher": "Zacks"
-        },
-        {
-          "title": "Would You Love To Own Arista Stock At A Discount?",
-          "url": "https://finance.yahoo.com/markets/options/articles/love-own-arista-stock-discount-113256027.html",
-          "date": "2026-12-14",
-          "publisher": "Trefis"
-        },
-        {
-          "title": "Elite Founder Led Stocks To Own In December 2026",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/elite-founder-led-stocks-own-181327883.html",
-          "date": "2026-12-12",
-          "publisher": "Simply Wall St."
-        },
-        {
-          "title": "Broadcom’s AI Chips Beat by $600 Million. Nothing Else Moved the Needle",
-          "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-ai-chips-beat-600-123836227.html",
-          "date": "2026-12-12",
-          "publisher": "TIKR"
-        },
-        {
-          "title": "“Proprietary Equals Lock-In, Which Equals Super Expensive,” Says Broadcom. Warning for Nvidia’s NVLink",
-          "url": "https://finance.yahoo.com/technology/articles/proprietary-equals-lock-equals-super-030450249.html",
-          "date": "2026-12-12",
-          "publisher": "TIKR"
-        },
-        {
-          "title": "Arista Networks Offers Growth at a Reasonable Price",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/arista-networks-offers-growth-reasonable-223501958.html",
-          "date": "2026-12-11",
-          "publisher": "Motley Fool"
-        }
-      ]
-    },
-    {
-      "ticker": "LSCC",
-      "nameKo": "래티스 세미컨덕터",
-      "nameEn": "LATTICE SEMICONDUCTOR",
-      "ratePct": 8.54,
-      "price": 161.76,
-      "amountUsd": 190439724,
+      "ticker": "CBRS",
+      "nameKo": "세레브라스 시스템스",
+      "nameEn": "CEREBRAS SYSTEMS INC",
+      "ratePct": 5.11,
+      "price": 107.245,
+      "amountUsd": 210313987,
       "industry": "Semiconductors",
       "industryKo": "반도체",
       "story": {
-        "headline": "BofA, 래티스 투자의견 '중립'으로 상향",
-        "detail": "BofA 증권이 래티스 세미컨덕터의 투자의견을 '비중축소(Underperform)'에서 '중립(Neutral)'으로 올렸다. 12월 11일에는 반도체주가 강세를 보여 같은 규모 반도체 30개사 중 29개가 올랐고, 래티스는 9% 상승했다. 또 IBD는 래티스를 2027년 '최선호주'로 소개했다. 다만 이번 상향은 매수가 아닌 중립이라는 점에 유의해야 한다.",
-        "quote": "Lattice Semiconductor stock rose 9% on Friday, December 11.",
+        "headline": "",
+        "detail": "기사로는 이유를 찾지 못했다",
+        "quote": "",
+        "quoteFrom": -1,
+        "others": [],
+        "refs": []
+      },
+      "news": [
+        {
+          "title": "Cerebras Is Down 73% From Its May High. Barclays Still Sees $280",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/cerebras-down-73-may-high-163601498.html",
+          "date": "2026-12-12",
+          "publisher": "TIKR"
+        },
+        {
+          "title": "“It’s Crazy Important That Nvidia Works,” Says Palantir’s Alex Karp. Nvidia’s Open Models Are a Big Reason Why",
+          "url": "https://finance.yahoo.com/technology/ai/articles/crazy-important-nvidia-works-says-122045471.html",
+          "date": "2026-12-12",
+          "publisher": "TIKR"
+        }
+      ]
+    },
+    {
+      "ticker": "ARM",
+      "nameKo": "에이알엠 홀딩스(ADR)",
+      "nameEn": "ARM HOLDINGS PLC SPON ADS EACH REP 1 ORD SHS",
+      "ratePct": 5.76,
+      "price": 160.655,
+      "amountUsd": 131527124,
+      "industry": "Semiconductors",
+      "industryKo": "반도체",
+      "story": {
+        "headline": "",
+        "detail": "기사로는 이유를 찾지 못했다",
+        "quote": "",
+        "quoteFrom": -1,
+        "others": [],
+        "refs": []
+      },
+      "news": [
+        {
+          "title": "“SoftBank Is Their Own Lehman,” per the RiskReversal Pod. Arm Holders Own the Fallout",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/softbank-own-lehman-per-riskreversal-041844318.html",
+          "date": "2026-12-12",
+          "publisher": "TIKR"
+        }
+      ]
+    },
+    {
+      "ticker": "KOD",
+      "nameKo": "코디악 사이언시스",
+      "nameEn": "KODIAK SCIENCES INC",
+      "ratePct": 7.35,
+      "price": 127.785,
+      "amountUsd": 108488187,
+      "industry": "Biotechnology",
+      "industryKo": "바이오테크",
+      "story": {
+        "headline": "안과 신약 Keyzelody 3상 1차 결과 성공",
+        "detail": "코디악 사이언시스의 눈 질환 치료제 Keyzelody(KSI-101)가 염증성 황반부종 환자 대상 3상 PEAK 시험의 첫 번째 핵심 코호트에서 1차·주요 2차 평가변수를 모두 충족했다. 평가한 두 용량 모두 목표를 달성했다. 시력 개선 폭이 컸고 눈 염증 부작용은 없었다고 전해졌다. 올해 네 번째 대형 3상 성공이라는 평가가 나오며 주가가 장 초반 크게 올랐다. 다만 이 결과는 첫 코호트 데이터라는 점을 감안해야 한다.",
+        "quote": "Kodiak Sciences (NASDAQ:KOD) shares advanced 14% on Tuesday morning after the biotechnology company reported Phase 3 clinical trial results for its investigational eye treatment Keyzelody (KSI-101), with both evaluated doses meeting the study's primary and key secondary endpoints.",
         "quoteFrom": 1,
         "others": [],
         "refs": [
           0,
           1,
+          2,
           6
         ]
       },
       "news": [
         {
-          "title": "BofA Securities Upgrades Lattice Semiconductor to Neutral From Underperform",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/bofa-securities-upgrades-lattice-semiconductor-121218631.html",
+          "title": "Kodiak Sciences Soars 6% on Pivotal Phase 3 Win for Eye Drug Keyzelody: “Fast and Powerful”",
+          "url": "https://finance.yahoo.com/healthcare/articles/kodiak-sciences-soars-6-pivotal-145201021.html",
+          "date": "2026-12-15",
+          "publisher": "TIKR"
+        },
+        {
+          "title": "Kodiak Sciences Shares Rise 14% as Keyzelody Meets Primary and Secondary Endpoints in Phase 3 Trial",
+          "url": "https://finance.yahoo.com/healthcare/articles/kodiak-sciences-shares-rise-14-140007433.html",
+          "date": "2026-12-15",
+          "publisher": "InvestorsHub"
+        },
+        {
+          "title": "KOD Stock On Track To Hit Over 5-Year High After Kodiak Sciences Scores ‘Fourth Major Phase 3 Win’ Of 2026",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/kod-stock-track-hit-over-134115320.html",
+          "date": "2026-12-15",
+          "publisher": "Stocktwits"
+        },
+        {
+          "title": "Sector Update: Healthcare",
+          "url": "https://finance.yahoo.com/healthcare/articles/sector-healthcare-132835919.html",
+          "date": "2026-12-15",
+          "publisher": "MT Newswires"
+        },
+        {
+          "title": "Kodiak Sciences jumps 14% after Keyzelody meets Phase 3 trial goals",
+          "url": "https://finance.yahoo.com/healthcare/articles/kodiak-sciences-jumps-14-keyzelody-124629344.html",
+          "date": "2026-12-15",
+          "publisher": "Investing.com"
+        },
+        {
+          "title": "Kodiak Sciences Says Keyzelody Meets Primary Endpoint in Late-Stage MESI Diseases Trial; Shares Up Pre-Bell",
+          "url": "https://finance.yahoo.com/healthcare/articles/kodiak-sciences-says-keyzelody-meets-122348042.html",
+          "date": "2026-12-15",
+          "publisher": "MT Newswires"
+        },
+        {
+          "title": "Keyzelody™ (KSI-101) Meets Primary and Key Secondary Endpoints in Phase 3 PEAK Study in Patients with Macular Edema Secondary to Inflammation (MESI), Demonstrating a Potential New Intravitreal Biologic Therapy with a Fast and Powerful Efficacy Profile",
+          "url": "https://finance.yahoo.com/healthcare/articles/keyzelody-ksi-101-meets-primary-114200049.html",
+          "date": "2026-12-15",
+          "publisher": "PR Newswire"
+        },
+        {
+          "title": "Kodiak Sciences to Present Topline Results on December 15, 2026 from PEAK Pivotal Phase 3 Study of Keyzelody™ (KSI-101) in Patients with Macular Edema Secondary to Inflammation (MESI)",
+          "url": "https://finance.yahoo.com/healthcare/articles/kodiak-sciences-present-topline-results-211000435.html",
+          "date": "2026-12-14",
+          "publisher": "PR Newswire"
+        }
+      ]
+    },
+    {
+      "ticker": "AUUD",
+      "nameKo": "오디아",
+      "nameEn": "AUDDIA INC",
+      "ratePct": 116.54,
+      "price": 2.75,
+      "amountUsd": 92851858,
+      "industry": null,
+      "industryKo": null,
+      "story": {
+        "headline": "AI 인프라용 텍사스 목장 계약 발표",
+        "detail": "오디아의 LT350이 텍사스 목장 계약을 발표했다. PowerCanopy 기술을 주차장 밖으로 확장해 농지가 AI 컴퓨팅, 목축, 재생에너지를 함께 지원하는 모델이다. 농민이 AI 수혜에 참여하며 농지를 보존할 수 있다는 내용이다. 소형주라 변동성이 매우 크다.",
+        "quote": "",
+        "quoteFrom": -1,
+        "others": [],
+        "refs": [
+          0
+        ]
+      },
+      "news": [
+        {
+          "title": "Auddia Announces LT350 Texas Ranch Agreement Creating New Model for AI Infrastructure That Preserves Agricultural Land",
+          "url": "https://finance.yahoo.com/technology/ai/articles/auddia-announces-lt350-texas-ranch-120000415.html",
+          "date": "2026-12-15",
+          "publisher": "GlobeNewswire"
+        }
+      ]
+    },
+    {
+      "ticker": "BZAI",
+      "nameKo": "블레이즈 홀딩스",
+      "nameEn": "BLAIZE HOLDINGS INC",
+      "ratePct": 183.84,
+      "price": 0.2353,
+      "amountUsd": 86606387,
+      "industry": null,
+      "industryKo": null,
+      "story": {
+        "headline": "X600M AI 가속기가 미 육군 드론 장터에 잠정 승인",
+        "detail": "블레이즈의 X600M M.2 AI 가속기가 미 육군 UAS(무인항공기) 마켓플레이스의 잠정 단계에 승인됐다. 잠정 상태라 육군 부대가 제한적으로만 구매할 수 있다. 구매 규모는 기사에 나와 있지 않다. 제한적 승인이라 실제 매출 기여는 불확실하다.",
+        "quote": "Provisional status lets U.S. Army units buy the X600M M.2 on a restricted basis",
+        "quoteFrom": 0,
+        "others": [],
+        "refs": [
+          0
+        ]
+      },
+      "news": [
+        {
+          "title": "Blaize X600M M.2 AI Accelerator Approved into U.S. Army UAS Marketplace Provisional Phase",
+          "url": "https://finance.yahoo.com/technology/ai/articles/blaize-x600m-m-2-ai-130000410.html",
+          "date": "2026-12-15",
+          "publisher": "GlobeNewswire"
+        }
+      ]
+    },
+    {
+      "ticker": "LAES",
+      "nameKo": "실SQ",
+      "nameEn": "SEALSQ CORP",
+      "ratePct": 6.55,
+      "price": 4.23,
+      "amountUsd": 75099378,
+      "industry": null,
+      "industryKo": null,
+      "story": {
+        "headline": "AI 에이전트용 양자내성 암호 보안 전략 발표",
+        "detail": "실SQ가 AI 에이전트를 위한 하드웨어 내장 양자내성 암호(양자컴퓨터 공격에도 견디는 암호)와 디지털 신원 전략을 발표했다. 보안 반도체와 인증 기술을 묶어 수십억 AI 에이전트의 신뢰 계층을 만든다는 구상이다. 양자 보안 종목을 다룬 기사도 나왔다. 다만 직접적인 수주나 실적 숫자는 없어 전략 발표 수준이다.",
+        "quote": "Combining Quantum Shield secure semiconductors, digital identity, cryptographic authentication and secure autonomous transactions form a unified trust layer for billions of AI Agents",
+        "quoteFrom": 0,
+        "others": [],
+        "refs": [
+          0,
+          1
+        ]
+      },
+      "news": [
+        {
+          "title": "SEALSQ Targets the Next Generation of AI Agents with Hardware-Embedded Post-Quantum Cryptography and Trusted Digital Identities",
+          "url": "https://finance.yahoo.com/technology/ai/articles/sealsq-targets-next-generation-ai-135000328.html",
+          "date": "2026-12-15",
+          "publisher": "GlobeNewswire"
+        },
+        {
+          "title": "3 Quantum Security Stocks With Cash Runway Over 3 Years",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/3-quantum-security-stocks-cash-190849775.html",
+          "date": "2026-12-14",
+          "publisher": "Simply Wall St."
+        }
+      ]
+    },
+    {
+      "ticker": "RLAY",
+      "nameKo": "릴레이 테라퓨틱스",
+      "nameEn": "RELAY THERAPEUTICS INC",
+      "ratePct": 17.21,
+      "price": 22.95,
+      "amountUsd": 55866956,
+      "industry": null,
+      "industryKo": null,
+      "story": {
+        "headline": "혈관 이상 치료제 가속 승인 경로 확인",
+        "detail": "릴레이 테라퓨틱스가 PIK3CA 변이 혈관 기형 환자 대상 2상 중간 결과를 ASH 학회에서 공개했다. 용량 무작위 배정군의 부피 반응률은 75%로 올랐고, 400mg 하루 한 번 용량은 12주 스캔 기준 61%였다. FDA와 회의에서 PROS와 림프관 기형 환자를 합친 집단으로 가속 승인이 가능함을 확인했다. 등록용 톱라인 데이터는 2027년 말 예상이다. 승인까지는 시간이 남았다.",
+        "quote": "FDA meeting confirmed eligibility for potential accelerated approval pathway for zovegalisib in a pooled patient population across PIK3CA-related overgrowth spectrum (PROS) and lymphatic malformations (LMs)",
+        "quoteFrom": 1,
+        "others": [],
+        "refs": [
+          1,
+          0
+        ]
+      },
+      "news": [
+        {
+          "title": "Relay Therapeutics Outlines Accelerated FDA Approval Path For Zovegalisib in Rare Vascular Conditions",
+          "url": "https://finance.yahoo.com/healthcare/articles/relay-therapeutics-outlines-accelerated-fda-123349112.html",
+          "date": "2026-12-15",
+          "publisher": "Benzinga"
+        },
+        {
+          "title": "Relay Therapeutics Announces Updated Interim Clinical Data for Zovegalisib in Patients with PIK3CA-Driven Vascular Anomalies at the 68th ASH Annual Meeting",
+          "url": "https://finance.yahoo.com/healthcare/articles/relay-therapeutics-announces-updated-interim-210000047.html",
+          "date": "2026-12-14",
+          "publisher": "GlobeNewswire"
+        }
+      ]
+    },
+    {
+      "ticker": "MANE",
+      "nameKo": "VERADERMICS INC",
+      "nameEn": "VERADERMICS INC",
+      "ratePct": 12.19,
+      "price": 144.4501,
+      "amountUsd": 38636502,
+      "industry": "Biotechnology",
+      "industryKo": "바이오테크",
+      "story": {
+        "headline": "경쟁사 Absci의 탈모 데이터 부진에 반사 수혜",
+        "detail": "탈모 치료제를 개발하는 Absci가 엇갈린 데이터로 급락하면서 경쟁사 베라더믹스가 반사적으로 크게 올랐다는 보도다. 숫자는 기사에 제시되지 않았다. 경쟁사 악재에 따른 상승이라 자체 호재는 아니다.",
+        "quote": "",
+        "quoteFrom": -1,
+        "others": [],
+        "refs": [
+          0
+        ]
+      },
+      "news": [
+        {
+          "title": "Absci Plummets On Mixed Hair-Loss Data, Sending Rival Veradermics Flying",
+          "url": "https://finance.yahoo.com/m/6abee3c6-6918-3f2f-9a38-d2c5242958d9/absci-plummets-on-mixed.html",
+          "date": "2026-12-15",
+          "publisher": "Investor's Business Daily"
+        }
+      ]
+    },
+    {
+      "ticker": "RBRK",
+      "nameKo": "루브릭",
+      "nameEn": "RUBRIK INC",
+      "ratePct": 5.98,
+      "price": 105.5,
+      "amountUsd": 34166281,
+      "industry": "Software - Infrastructure",
+      "industryKo": "인프라 소프트웨어",
+      "story": {
+        "headline": "",
+        "detail": "기사로는 이유를 찾지 못했다",
+        "quote": "",
+        "quoteFrom": -1,
+        "others": [],
+        "refs": []
+      },
+      "news": []
+    },
+    {
+      "ticker": "ABVX",
+      "nameKo": "아비박스(ADR)",
+      "nameEn": "ABIVAX SPON ADS EACH REP 1 ORD SHS",
+      "ratePct": 8.8,
+      "price": 77.54,
+      "amountUsd": 33689579,
+      "industry": "Biotechnology",
+      "industryKo": "바이오테크",
+      "story": {
+        "headline": "3분기 실적과 규제 일정 유지, 현금 10.4억 유로",
+        "detail": "영업비용은 늘었지만 손실은 줄었다. 그 추가 상승 이유는 기사로 설명되지 않는다. 직접 설명한 기사는 없다.",
+        "quote": "",
+        "quoteFrom": -1,
+        "others": [
+          {
+            "n": 3,
+            "line": "아비박스의 3분기 손실이 줄었다는 기사다."
+          }
+        ],
+        "refs": [
+          0,
+          2
+        ]
+      },
+      "news": [
+        {
+          "title": "Abivax Maintains Obefazimod Regulatory Timeline as Cash Reserves Reach €1.04 Billion and Shares Rise",
+          "url": "https://finance.yahoo.com/healthcare/articles/abivax-maintains-obefazimod-regulatory-timeline-110340999.html",
+          "date": "2026-12-15",
+          "publisher": "InvestorsHub"
+        },
+        {
+          "title": "Abivax (ENXTPA:ABVX) Stock Could Be 20% Undervalued On Future Cash Flow Hope",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/abivax-enxtpa-abvx-stock-could-231829778.html",
+          "date": "2026-12-14",
+          "publisher": "Simply Wall St."
+        },
+        {
+          "title": "Abivax holds NDA timeline steady as Q3 cash reserves reach €1.04 bln; shares gain",
+          "url": "https://finance.yahoo.com/healthcare/articles/abivax-holds-nda-timeline-steady-220340811.html",
+          "date": "2026-12-14",
+          "publisher": "Investing.com"
+        },
+        {
+          "title": "Abivax Q3 Loss Narrows",
+          "url": "https://finance.yahoo.com/healthcare/articles/abivax-q3-loss-narrows-220302657.html",
           "date": "2026-12-14",
           "publisher": "MT Newswires"
         },
         {
-          "title": "What Sent Lattice Semiconductor Stock Higher?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/sent-lattice-semiconductor-stock-higher-120311716.html",
+          "title": "Abivax Presents Business Updates and Q3 2026 Financial Results",
+          "url": "https://finance.yahoo.com/healthcare/articles/abivax-presents-business-updates-q3-210500787.html",
           "date": "2026-12-14",
-          "publisher": "Trefis"
-        },
-        {
-          "title": "Lattice Semiconductor (LSCC) Stock May Be 23% Overvalued As Cybersecurity Demand Builds",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/lattice-semiconductor-lscc-stock-may-231334400.html",
-          "date": "2026-12-12",
-          "publisher": "Simply Wall St."
-        },
-        {
-          "title": "6% Undervalued? Lattice Semiconductor (LSCC) After Post Quantum Cryptography Buzz",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/6-undervalued-lattice-semiconductor-lscc-221205782.html",
-          "date": "2026-12-12",
-          "publisher": "Simply Wall St."
-        },
-        {
-          "title": "Lattice Semiconductor (LSCC) Is Leaving the Market Behind",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/lattice-semiconductor-lscc-leaving-market-023022429.html",
-          "date": "2026-12-12",
-          "publisher": "Insider Monkey"
-        },
-        {
-          "title": "Lattice Wins 2026 Global Semiconductor Alliance Award",
-          "url": "https://finance.yahoo.com/technology/articles/lattice-wins-2026-global-semiconductor-002300822.html",
-          "date": "2026-12-12",
-          "publisher": "Business Wire"
-        },
-        {
-          "title": "Lattice Semiconductor Called 'Top Pick' For 2027",
-          "url": "https://finance.yahoo.com/m/15faa098-bddd-3baf-a838-a83cab3ba086/lattice-semiconductor-called.html",
-          "date": "2026-12-11",
-          "publisher": "Investor's Business Daily"
+          "publisher": "GlobeNewswire"
         }
       ]
+    },
+    {
+      "ticker": "PPCB",
+      "nameKo": "프로팽크 바이오파머",
+      "nameEn": "PROPANC BIOPHARMA INC",
+      "ratePct": 51.39,
+      "price": 2.83,
+      "amountUsd": 32007444,
+      "industry": null,
+      "industryKo": null,
+      "story": {
+        "headline": "",
+        "detail": "기사로는 이유를 찾지 못했다",
+        "quote": "",
+        "quoteFrom": -1,
+        "others": [],
+        "refs": []
+      },
+      "news": []
+    },
+    {
+      "ticker": "YAAS",
+      "nameKo": "유신 테크놀로지",
+      "nameEn": "YOUXIN TECHNOLOGY LTD",
+      "ratePct": 36.71,
+      "price": 3.2401,
+      "amountUsd": 27643331,
+      "industry": null,
+      "industryKo": null,
+      "story": {
+        "headline": "",
+        "detail": "기사로는 이유를 찾지 못했다",
+        "quote": "",
+        "quoteFrom": -1,
+        "others": [],
+        "refs": []
+      },
+      "news": []
     }
   ]
 };
