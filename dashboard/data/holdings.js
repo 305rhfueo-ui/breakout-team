@@ -1,5 +1,5 @@
 window.HOLDINGS_DATA = {
-  "updated": "2026-12-14T22:10:08.890Z",
+  "updated": "2026-12-15T13:00:05.776Z",
   "source": "trades.json",
   "sourceUrl": "https://305rhfueo-ui.github.io/trading-journal/",
   "holdings": [
@@ -15,7 +15,7 @@ window.HOLDINGS_DATA = {
           "publisher": "Zacks",
           "ko": "AI 핵심주 조정 속에서도 팔란티어는 상대적으로 강세",
           "tone": "good",
-          "isNew": true,
+          "isNew": false,
           "headline": "AI 핵심주 조정 속에서도 팔란티어는 상대적으로 강세",
           "easy": "기사 제목과 요약에 따르면 핵심 AI 종목들이 조정을 받는 가운데 팔란티어, 제타 글로벌, 메타 플랫폼 주가는 상대적으로 강한 모습을 보였다. 투자자들이 다음 AI 수혜 종목군으로 자금을 옮기고 있다는 설명이다. 본문은 확인하지 못해 구체적인 수치나 이유는 기사에 안 나왔다.",
           "whyMatters": "팔란티어를 보유한 입장에서는 AI 시장 조정기에도 상대적으로 버틴다는 평가라 우호적이다. 다만 제목·요약만 본 내용이라 근거는 제한적이다.",
