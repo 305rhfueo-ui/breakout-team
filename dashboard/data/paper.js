@@ -1,5 +1,5 @@
 window.PAPER_DATA = {
-  "generated": "2026-12-14T22:36:40.970Z",
+  "generated": "2026-12-15T21:00:21.673Z",
   "rulesVersion": "0.3",
   "slipPct": 0.2,
   "minSample": 30,
@@ -91,7 +91,7 @@ window.PAPER_DATA = {
       "avgDays": 0.7,
       "sameDayStopPct": 66.7,
       "equityPct": -1.55,
-      "open": 0
+      "open": 1
     },
     "gradeC": {
       "ko": "등급 C",
@@ -329,6 +329,10 @@ window.PAPER_DATA = {
     {
       "date": "2026-12-14",
       "pct": -1.04
+    },
+    {
+      "date": "2026-12-15",
+      "pct": -1.04
     }
   ],
   "positions": [],
@@ -431,13 +435,13 @@ window.PAPER_DATA = {
     }
   ],
   "health": {
-    "at": "2026-12-14T21:00:20.056Z",
-    "atKst": "2026-12-15 06:00 KST",
-    "atEt": "2026-12-14 1600",
+    "at": "2026-12-15T21:00:20.055Z",
+    "atKst": "2026-12-16 06:00 KST",
+    "atEt": "2026-12-15 1600",
     "phase": "post",
     "source": "kis",
     "status": "정상",
-    "watch": 7,
+    "watch": 10,
     "checked": 0,
     "errors": []
   }
