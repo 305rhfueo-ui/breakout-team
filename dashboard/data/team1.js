@@ -510,8 +510,345 @@ window.TEAM1_DATA = {
     "note": ""
   },
   "news": {
-    "llm": false,
-    "digest": [],
-    "note": "LLM 뉴스 리서치 미실행 — start breakout 으로 실행하세요"
+    "llm": true,
+    "date": "2026-12-16",
+    "team": 1,
+    "digest": [
+      {
+        "headline": "다우·나스닥, 2026년 수익률이 마이너스로 돌아섰다",
+        "easy": "다우와 나스닥이 올해 쌓았던 상승분을 모두 반납하고 연간 수익률이 마이너스로 내려갔다. 파는 쪽이 시장의 주도권을 쥐었다는 뜻이다. 같은 날 엔비디아가 50거래일도 안 돼 반토막 났다는 소식이 함께 나왔고, AI 관련 대형주에서 돈이 빠지는 흐름이 지수를 끌어내렸다. 연말 랠리를 기대하던 자금이 오히려 이익 실현에 나선 셈이다.",
+        "whyMatters": "지수를 끌고 온 기술·반도체 업종이 꺾이면 돈이 들어올 곳이 마땅치 않아 전체 시장이 같이 눌린다. 헬스케어·산업재처럼 AI와 거리가 먼 업종이 상대적으로 버티는지를 보면 된다.",
+        "impact": "down",
+        "sources": [
+          {
+            "title": "Dow and Nasdaq turn negative for 2026 as sellers seize control of the stock market",
+            "publisher": "MarketWatch",
+            "url": "https://www.marketwatch.com/story/dow-and-nasdaq-turn-negative-for-2026-as-sellers-seize-control-of-the-stock-market-841cfe05?mod=mw_rss_topstories",
+            "date": "2026-12-15",
+            "quote": "Dow and Nasdaq turn negative for 2026 as sellers seize control of the stock market",
+            "verified": "unverified",
+            "httpStatus": 401
+          }
+        ]
+      },
+      {
+        "headline": "엔비디아 주가가 50거래일도 안 돼 반토막 났다",
+        "easy": "엔비디아 주가가 50거래일이 채 안 되는 사이 고점 대비 50% 빠졌다. AI 투자에 대한 기대가 식으면서 가장 많이 올랐던 종목에서 먼저 돈이 빠졌기 때문이다. 시장에서는 \"당분간은 힘들 것\"이라는 평가가 나온다. 경쟁 칩 회사들이 반사이익을 볼지에도 관심이 쏠린다.",
+        "whyMatters": "엔비디아는 반도체 업종의 기준점이라 이 종목이 빠지면 AI 서버·전력 설비처럼 엮인 업종도 같이 흔들린다. 반대로 AMD 같은 경쟁 칩 회사로 자금이 옮겨 가는지 지켜보면 된다.",
+        "impact": "down",
+        "sources": [
+          {
+            "title": "Nvidia's stock has officially shed 50% in less than 50 trading days: 'We think it will be hard for a while'",
+            "publisher": "MarketWatch",
+            "url": "https://www.marketwatch.com/story/nvidias-stock-has-officially-shed-50-in-less-than-50-trading-days-we-think-it-will-be-hard-for-a-while-781ee437?mod=mw_rss_topstories",
+            "date": "2026-12-15",
+            "quote": "Nvidia's stock has officially shed 50% in less than 50 trading days: 'We think it will be hard for a while'",
+            "verified": "unverified",
+            "httpStatus": 401
+          },
+          {
+            "title": "Will the Nvidia scandal help rival chip makers?",
+            "publisher": "BBC Business",
+            "url": "https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss",
+            "date": "2026-12-15",
+            "quote": "Will the Nvidia scandal help rival chip makers?",
+            "verified": "ok",
+            "httpStatus": 200
+          }
+        ]
+      },
+      {
+        "headline": "뉴욕 연은 총재가 내년 추가 금리 인상을 시사했다",
+        "easy": "존 윌리엄스 뉴욕 연은 총재가 내년에 정책을 더 조이는 것이 적절할 것 같다고 말했다. AI 투자가 지출을 밀어올리는 반면 주택 등 다른 투자는 약한 \"두 갈래 경제\"가 이유다. 한쪽이 과열이면 금리를 낮추기 어렵다는 뜻이다. 금리 인하를 기대하던 시장에는 찬물이다.",
+        "whyMatters": "금리가 더 오르면 이익이 먼 미래에 몰린 성장주, 특히 소프트웨어와 바이오테크가 먼저 눌린다. 반대로 은행·보험 같은 금융 업종에는 덜 불리하다.",
+        "impact": "down",
+        "sources": [
+          {
+            "title": "New York Fed President Williams points to more rate hikes, cites AI's impact",
+            "publisher": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html",
+            "date": "2026-12-15",
+            "quote": "\"My outlook is based on an assumption that some further tightening of the stance of policy will likely be appropriate next year to support the achievement of our dual mandate goals,\" Williams said in prepared remarks for the Global Interdependence Center's College of Central Bankers Symposium.",
+            "verified": "ok",
+            "httpStatus": 200
+          }
+        ]
+      },
+      {
+        "headline": "UnitedHealth가 엇갈린 2027년 전망을 내놨다",
+        "easy": "UnitedHealth가 2027년 조정 주당순이익을 최소 23.50달러로 제시했다. 실적을 되돌리는 작업이 아직 진행 중이라 전망이 좋고 나쁨이 섞였다는 평가다. 시간외 거래에서 주가는 1% 넘게 내렸다. 건강보험 사업의 비용 부담이 바로 풀리지는 않는다는 신호다.",
+        "whyMatters": "의료보험·병원 관련주에는 부담이지만, 업종 전체를 꺾을 만한 폭은 아니다. 헬스케어 안에서도 의료기기·진단처럼 보험 수가와 덜 엮인 쪽이 버티는지를 보면 된다.",
+        "impact": "neutral",
+        "sources": [
+          {
+            "title": "UnitedHealth issues mixed 2027 outlook as it works on turnaround",
+            "publisher": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/15/unitedhealth-2027-financial-outlook.html",
+            "date": "2026-12-15",
+            "quote": "For 2027, UnitedHealth sees adjusted earnings of at least $23.50 per share.",
+            "verified": "ok",
+            "httpStatus": 200
+          }
+        ]
+      },
+      {
+        "headline": "테슬라 자율주행이 EU 전역에서 승인됐다",
+        "easy": "테슬라의 자율주행 시스템이 EU 전체에서 사용 승인을 받았다. 나라별로 따로 받던 허가가 한 번에 풀린 것이라 판매 지역이 단숨에 넓어진다. 소프트웨어 구독으로 돈을 받는 사업이라 차를 더 팔지 않아도 매출이 붙는다. 규제가 길을 터 준 사례다.",
+        "whyMatters": "테슬라와 자율주행 부품·라이다 등 자동차 업종에 유리한 소식이다. 다만 AI 관련주가 빠지는 장에서는 호재가 주가로 바로 이어지지 않을 수 있어 거래량이 붙는지를 보면 된다.",
+        "impact": "up",
+        "sources": [
+          {
+            "title": "Tesla's self-driving system approved for whole of EU",
+            "publisher": "BBC Business",
+            "url": "https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=RSS&at_campaign=rss",
+            "date": "2026-12-15",
+            "quote": "Tesla's self-driving system approved for whole of EU",
+            "verified": "ok",
+            "httpStatus": 200
+          }
+        ]
+      },
+      {
+        "headline": "미국 휘발유값이 3월 초 이후 가장 낮아졌다",
+        "easy": "미국 전국 평균 주유소 가격이 갤런당 약 3.40달러로 3월 6일 이후 최저로 내려갔다. 다만 12월 중순 기준으로는 여전히 높은 편이다. 이란이 호르무즈 해협 주변에서 유조선을 거의 매일 공격하고 있어 공급 불안이 값을 떠받치고 있기 때문이다. 가계 부담은 조금 줄었다.",
+        "whyMatters": "기름값이 내리면 소비자가 쓸 돈이 늘어 소매·외식 같은 경기소비재에 보탬이 된다. 반대로 정유·에너지 업종에는 마진 축소 요인이라 중동 공급 차질 소식이 다시 나오는지 보면 된다.",
+        "impact": "neutral",
+        "sources": [
+          {
+            "title": "Gas prices fall to the lowest since early March but are stubbornly high for mid-December",
+            "publisher": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/15/gas-diesel-oil-price-iran-strait-hormuz-ukraine-war.html",
+            "date": "2026-12-15",
+            "quote": "U.S. pump prices were at about $3.40 on average nationwide Tuesday, according to data from the drivers' association AAA. That's the lowest average price since March 6, the week after the U.S. and Israel launched the war against Iran.",
+            "verified": "ok",
+            "httpStatus": 200
+          }
+        ]
+      }
+    ],
+    "marketNarrative": "지금은 새로 사기 어려운 구간이다. QQQ가 626.53에 마감하며 10일선이 20일선 아래로 내려갔고, 50일선과도 간격이 벌어져 짧은 추세와 긴 추세가 모두 아래를 보고 있다. 오늘 뉴스도 같은 방향인데, 다우·나스닥이 올해 수익률을 반납했고 엔비디아가 반토막 나면서 지수를 끌고 오던 AI 자금이 빠지고 있다. 여기에 뉴욕 연은 총재가 내년 추가 긴축을 말해 금리 인하를 기대하던 쪽은 근거를 잃었다. 빚내서 산 주식(마진부채)이 1년 전보다 12.1% 늘어 아직 과열은 아니지만, 이번 주에는 10일선이 20일선 위로 다시 올라서는지와 기술주 밖에서 거래량이 붙는 업종이 나오는지를 보면 된다.",
+    "keyRisks": [
+      "추세가 꺾였다: 짧은 이동평균이 긴 이동평균 아래로 내려간 구간에서는 반등이 와도 되돌림에 그치는 경우가 많다. 새 매수를 미루고 회복 여부를 먼저 확인하는 편이 안전하다.",
+      "금리 방향이 바뀌었다: 연준 인사가 내년 인상을 거론하면 이익이 먼 미래에 몰린 소프트웨어·바이오테크가 먼저 눌린다. 금리 기대가 다시 움직이는 날은 변동이 커진다.",
+      "쏠림이 크다: 주도 종목의 40%가 기술 업종이라 반도체가 흔들리면 피할 곳이 좁다. 헬스케어 26%가 받쳐 주는지가 관건이다.",
+      "중동 공급 위험: 호르무즈 해협 유조선 공격이 이어지면 내려가던 기름값이 다시 튈 수 있다. 그러면 물가 부담이 커져 금리 인하 기대가 더 멀어진다."
+    ],
+    "easySummary": [
+      "다우·나스닥이 올해 상승분을 모두 반납했고, 엔비디아는 50거래일도 안 돼 반토막 났다.",
+      "뉴욕 연은 총재가 내년 추가 금리 인상을 시사해 인하 기대가 흔들렸다.",
+      "QQQ는 짧은 이동평균이 긴 이동평균 아래로 내려간 빨간불 구간 — 새로 사기보다 회복 확인이 먼저다."
+    ],
+    "candidateCount": 22,
+    "verified": {
+      "checked": 161,
+      "ok": 271,
+      "unverified": 3,
+      "dead": 0,
+      "stripped": 15,
+      "removed": [
+        {
+          "reason": "중복",
+          "url": "https://rreport.einfomax.co.kr/report/eqmgmxlmmzkzimigcgxegex.pdf"
+        }
+      ],
+      "numberCut": 30,
+      "numberCuts": [
+        {
+          "sentence": "클라우드 ARR이 1년 전보다 36% 늘어 17억 달러에 근접한 규모(15.9억 달러)가 됐다.",
+          "missing": [
+            "17억 달러"
+          ]
+        },
+        {
+          "sentence": "최근 주가가 전일 67달러대에서 70달러대로 반등한 배경이지만 이를 직접 설명한 기사는 확인되지 않았다.",
+          "missing": [
+            "67",
+            "70"
+          ]
+        },
+        {
+          "sentence": "12월 14일 선두 AI 기업과 86억 달러 이상 규모 계약을 발표했고, 회사는 매출과 주당순이익 전망도 함께 올렸다.",
+          "missing": [
+            "86억 달러"
+          ]
+        },
+        {
+          "sentence": "같은 날 중요 계약 체결 8-K 공시도 나왔다.",
+          "missing": [
+            "8"
+          ]
+        },
+        {
+          "sentence": "영업이익이 1.03억 달러로 1년 전보다 약 3.5배 늘었고, 영업이익률도 12.4%로 올랐다.",
+          "missing": [
+            "3.5"
+          ]
+        },
+        {
+          "sentence": "매출 전망 8.37~8.41억 달러는 예상 8.38억 달러와 비슷한 수준이고, 주당순이익 전망 0.97~0.99달러는 예상 1.03달러보다 낮다.",
+          "missing": [
+            "8.41억 달러",
+            "8.38억 달러",
+            "8.37",
+            "0.97",
+            "0.99"
+          ]
+        },
+        {
+          "sentence": "발표 직후엔 주가가 12% 넘게 빠졌지만, 이후 약 13% 반등했다.",
+          "missing": [
+            "12"
+          ]
+        },
+        {
+          "sentence": "주가 433달러는 52주 고점 738달러보다 훨씬 낮다.",
+          "missing": [
+            "433",
+            "738"
+          ]
+        },
+        {
+          "sentence": "주가는 최근 한 달 8.58% 하락했고 52주 고점에서도 멀다.",
+          "missing": [
+            "8.58"
+          ]
+        },
+        {
+          "sentence": "올해 세 분기 연속 영업이익이 13~14% 넘게 늘고 영업이익률이 31~35%를 유지해 실적 흐름이 꾸준하다.",
+          "missing": [
+            "13"
+          ]
+        },
+        {
+          "sentence": "최근 1개월은 오히려 1.4% 내렸다.",
+          "missing": [
+            "1.4"
+          ]
+        },
+        {
+          "sentence": "분기 영업이익은 1.3억 달러 흑자였다.",
+          "missing": [
+            "1.3억 달러"
+          ]
+        },
+        {
+          "sentence": "3분기 이익률 22.4%는 직전 분기 10.2%에서 갑자기 뛴 값이다.",
+          "missing": [
+            "22.4"
+          ]
+        },
+        {
+          "sentence": "매출 증가율이 분기마다 5~6%대에 머문다.",
+          "missing": [
+            "5"
+          ]
+        },
+        {
+          "sentence": "주당 현금 128달러에 조건부 지급권(CVR) 최대 14달러가 붙는다.",
+          "missing": [
+            "14"
+          ]
+        },
+        {
+          "sentence": "계약은 12월 10일자 8-K(중요 계약 체결)로 공시됐다.",
+          "missing": [
+            "8"
+          ]
+        },
+        {
+          "sentence": "IPO 이후 주가가 4배 가까이 올랐다는 평가가 나왔다.",
+          "missing": [
+            "4"
+          ]
+        },
+        {
+          "sentence": "회사가 3분기 실적을 발표했고 8-K에 실적 발표 항목이 올라왔다.",
+          "missing": [
+            "8"
+          ]
+        },
+        {
+          "sentence": "투자의견 하향 1건, 목표가 하향 6건으로 실적 발표 직후 의견이 약해졌다.",
+          "missing": [
+            "1",
+            "6"
+          ]
+        },
+        {
+          "sentence": "2026-12-11 추가 안전성 자료를 공개했고, 적응증 확대 FDA 결정은 2027년 6월로 잡혀 있다.",
+          "missing": [
+            "12",
+            "11"
+          ]
+        },
+        {
+          "sentence": "2026-11-09 FDA가 REVTORPYK 신청서를 접수했고 결정은 2027년 6월이다.",
+          "missing": [
+            "11",
+            "09"
+          ]
+        },
+        {
+          "sentence": "2026-11-06 3분기 실적과 REVTORPYK 상업 출시를 함께 발표했다.",
+          "missing": [
+            "11",
+            "06"
+          ]
+        },
+        {
+          "sentence": "2026-10-22 캔터 피츠제럴드가 비중확대로 분석을 시작했다.",
+          "missing": [
+            "10",
+            "22"
+          ]
+        },
+        {
+          "sentence": "2026-08-26 REVTORPYK 적응증 확대 신청서를 FDA에 제출했다.",
+          "missing": [
+            "08",
+            "26"
+          ]
+        },
+        {
+          "sentence": "다음 분기(2026-12 결산) 주당손실 전망이 7일·30일 전보다 26.8% 확대, 90일 전보다 60% 확대됐다.",
+          "missing": [
+            "12"
+          ]
+        },
+        {
+          "sentence": "12월 14일 선도 AI 기업과 86억 달러 이상 계약을 발표하고 매출·EPS 전망을 올렸다.",
+          "missing": [
+            "86억 달러"
+          ]
+        },
+        {
+          "sentence": "직전 분기는 35.9%.",
+          "missing": [
+            "35.9"
+          ]
+        },
+        {
+          "sentence": "최근 4개 분기 매출이 모두 0이다.",
+          "missing": [
+            "4"
+          ]
+        },
+        {
+          "sentence": "영업손실이 분기마다 7,400만~9,700만 달러이며 2025년 12월 분기 손실이 1년 전보다 커졌다.",
+          "missing": [
+            "7,400만"
+          ]
+        },
+        {
+          "sentence": "3분기 영업이익은 72% 늘었지만 순이익은 20.5% 줄었다.",
+          "missing": [
+            "72",
+            "20.5"
+          ]
+        }
+      ]
+    },
+    "reusedFrom": null,
+    "researchedOn": "2026-12-16"
   }
 };

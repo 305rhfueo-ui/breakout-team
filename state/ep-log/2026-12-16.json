@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-16",
+  "items": [
+    {
+      "ticker": "RYTM",
+      "price": 127.58000183105469,
+      "category": 6,
+      "confidence": "high"
+    },
+    {
+      "ticker": "KOD",
+      "price": 123.08999633789062,
+      "category": 2,
+      "confidence": "high"
+    },
+    {
+      "ticker": "MANE",
+      "price": 147.1699981689453,
+      "category": 2,
+      "confidence": "medium"
+    },
+    {
+      "ticker": "NET",
+      "price": 343.5400085449219,
+      "category": 3,
+      "confidence": "medium"
+    },
+    {
+      "ticker": "TTC",
+      "price": 99.20999908447266,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "APPF",
+      "price": 198.3300018310547,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "GVA",
+      "price": 131.02000427246094,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "MTD",
+      "price": 1599.989990234375,
+      "category": 4,
+      "confidence": "medium"
+    },
+    {
+      "ticker": "ICLR",
+      "price": 197.27000427246094,
+      "category": 6,
+      "confidence": "low"
+    }
+  ]
+}

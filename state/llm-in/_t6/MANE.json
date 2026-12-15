@@ -1,0 +1,653 @@
+{
+ "ticker": "MANE",
+ "date": "2026-12-16",
+ "session": "2026-12-15",
+ "source": "list",
+ "plan": {
+  "ticker": "MANE",
+  "name": "VERADERMICS INC",
+  "sector": "Healthcare",
+  "industry": "Biotechnology",
+  "price": 147.1699981689453,
+  "grade": "C",
+  "state": "pre",
+  "pivot": 156.63,
+  "stop": 149.15,
+  "distToPivotPct": -6.04,
+  "distToPivotAdr": -1.19,
+  "riskPerSharePct": 4.77,
+  "adrPct": 5.08,
+  "extensionAdr": 1.99,
+  "breakDate": null,
+  "metrics": {
+   "baseBars": 26,
+   "baseWeeks": 5.2,
+   "depthPct": 24,
+   "priorMovePct": 67,
+   "higherLows": 1,
+   "contraction": 1.05,
+   "closeRange10Adr": 3.1,
+   "surf10": 1.99,
+   "surf20": 2.28,
+   "slope20": -1.56,
+   "baseLow": 118.99,
+   "lastSwingLow": 121.19
+  },
+  "reasons": [
+   "선행 상승 +67%",
+   "베이스 5.2주",
+   "깊이 24%",
+   "저점 상승 1회",
+   "✗ 진폭 1.05배 · 10일 종가폭 3.1 ADR",
+   "✗ 10일선 +2 ADR · 20일선 +2.3 ADR",
+   "✗ 20일선 기울기 -1.56%"
+  ],
+  "earnings": null
+ },
+ "site": {
+  "rs": {
+   "m1": {
+    "v": 0.20253910326796323,
+    "pct": 96.16771866546439
+   },
+   "m3": {
+    "v": 0.4597148434982886,
+    "pct": 97.79080252479712
+   },
+   "m6": {
+    "v": 0.35740016417016174,
+    "pct": 85.52750225428314
+   }
+  },
+  "ret1m": 14.93,
+  "ret3m": 30.47,
+  "ret6m": 23.29,
+  "marketCap": "5.37B",
+  "volx": 2.94,
+  "volSurgeWk": 1.91,
+  "high52": 93.96,
+  "newHigh52": false,
+  "adr": 5.08,
+  "div50": 12.61,
+  "div200": 40.96,
+  "targetStatus": false,
+  "saleCy": 0,
+  "saleNy": 0,
+  "epsCy": -97.55,
+  "epsNy": -10.47,
+  "cyTrend": -1.99,
+  "nyTrend": -4.46,
+  "est": {
+   "cyCur": -2.7423,
+   "cy30": -2.7979,
+   "nyCur": -2.45505,
+   "ny30": -2.56967
+  },
+  "fs": {
+   "sale": [
+    null,
+    null,
+    null
+   ],
+   "ni": [
+    "적자확대",
+    null,
+    null
+   ],
+   "opm": null,
+   "updated": "2026-09-21 06:49:32"
+  },
+  "qualifiedBy": [],
+  "top2Since": {
+   "m1": null,
+   "m3": null,
+   "m6": null
+  },
+  "top2Streak": {
+   "m1": 0,
+   "m3": 0,
+   "m6": 0
+  }
+ },
+ "eye": null,
+ "detail": {
+  "fetchedAt": "2026-12-16",
+  "nameKo": "VERADERMICS INC",
+  "nameEn": "VERADERMICS INC",
+  "financialsError": "매출 태그 없음",
+  "news": {
+   "items": [
+    {
+     "title": "Veradermics Phase III Hair Loss Trial Meets All Endpoints, Posts Strong Growth Results",
+     "url": "https://www.nasdaq.com/articles/veradermics-phase-iii-hair-loss-trial-meets-all-endpoints-posts-strong-growth-results",
+     "date": "2026-10-19",
+     "publisher": "MarketBeat"
+    },
+    {
+     "title": "Veradermics To Review Phase 3 Study 304 Results For VDPHL01 In Male Pattern Hair Loss; Stock Up",
+     "url": "https://www.nasdaq.com/articles/veradermics-review-phase-3-study-304-results-vdphl01-male-pattern-hair-loss-stock",
+     "date": "2026-10-19",
+     "publisher": "RTTNews"
+    },
+    {
+     "title": "Veradermics Hair Loss Pill Shows Strong Phase II Signal in Women",
+     "url": "https://www.nasdaq.com/articles/veradermics-hair-loss-pill-shows-strong-phase-ii-signal-women",
+     "date": "2026-07-15",
+     "publisher": "MarketBeat"
+    },
+    {
+     "title": "Can Veradermics (MANE) Climb 27.65% to Reach the Level Wall Street Analysts Expect?",
+     "url": "https://www.nasdaq.com/articles/can-veradermics-mane-climb-2765-reach-level-wall-street-analysts-expect",
+     "date": "2026-06-24",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Veradermics (MANE) Price Target Increased by 39.48% to 128.52",
+     "url": "https://www.nasdaq.com/articles/veradermics-mane-price-target-increased-3948-12852",
+     "date": "2026-05-14",
+     "publisher": "Fintel"
+    },
+    {
+     "title": "Veradermics (MANE) Price Target Increased by 15.32% to 92.14",
+     "url": "https://www.nasdaq.com/articles/veradermics-mane-price-target-increased-1532-9214",
+     "date": "2026-04-29",
+     "publisher": "Fintel"
+    }
+   ]
+  },
+  "filings": [
+   {
+    "form": "8-K",
+    "filingDate": "2026-11-10",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1827635/000182763526000041/mane-20261110.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-11-09",
+    "itemsKo": [
+     "Reg FD 공시",
+     "기타 중요사건",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1827635/000182763526000038/mane-20261109.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-10-19",
+    "itemsKo": [
+     "Reg FD 공시",
+     "기타 중요사건",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1827635/000182763526000036/mane-20261019.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-08-11",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1827635/000182763526000028/mane-20260811.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-07-15",
+    "itemsKo": [
+     "Reg FD 공시",
+     "기타 중요사건",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1827635/000182763526000023/mane-20260715.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-05-12",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1827635/000182763526000016/mane-20260512.htm"
+   }
+  ],
+  "krReports": {
+   "total": 1,
+   "reports": [
+    {
+     "date": "2026-11-04",
+     "broker": "대신증권",
+     "analyst": "이희영",
+     "title": "[VERADERMICS INC (NYS:MANE)] 확실한 효과, 관건은 약가",
+     "summary": "- 남성 탈모 임상 2건 연속 성공, 위약 대비 모발 수 +22.0~29.9개/cm²- 2H26 12개월 장기 데이터, 1H27 여성 탈모 2/3상 결과 발표- 출시 후 관건은 약가와 처방 추이",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmixlmkiizgemegcgxegex.pdf",
+     "pages": "14"
+    }
+   ]
+  }
+ },
+ "detailNote": null,
+ "reportPdfs": [],
+ "cnbc": [
+  {
+   "title": "This hair loss stock is up 600% since its IPO. Why Cramer sees more upside",
+   "url": "https://www.cnbc.com/2026/12/09/this-stock-is-up-600percent-since-its-ipo-why-cramer-sees-more-upside.html",
+   "date": "2026-12-09",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Jim Cramer on Veradermics: I wish I had found my way to this story earlier",
+   "url": "https://www.cnbc.com/video/2026/12/09/jim-cramer-on-veradermics-i-wish-i-had-found-my-way-to-this-story-earlier.html",
+   "date": "2026-12-09",
+   "publisher": "CNBC",
+   "kind": "video"
+  },
+  {
+   "title": "I'm willing to bless Veradermics as a spec position here, says Jim Cramer",
+   "url": "https://www.cnbc.com/video/2026/12/09/im-willing-to-bless-veradermics-as-a-spec-position-here-says-jim-cramer.html",
+   "date": "2026-12-09",
+   "publisher": "CNBC",
+   "kind": "video"
+  }
+ ],
+ "kis": {
+  "ticker": "MANE",
+  "fetchedAt": "2026-12-16",
+  "source": "한국투자증권 Open API",
+  "per": 56.2,
+  "pbr": 7.8,
+  "eps": 2.62,
+  "bps": 18.88,
+  "shares": 42195473,
+  "marketCapM": 6211,
+  "high52": 156.63,
+  "high52Date": "2026-11-11",
+  "low52": 32,
+  "low52Date": "2026-02-04",
+  "last": 147.2,
+  "prevClose": 128.75,
+  "nameKo": "VERADERMICS INC",
+  "nameEn": "VERADERMICS INC",
+  "listedOn": "2026-02-04",
+  "exchange": "뉴욕거래소",
+  "listedShares": 42195473
+ },
+ "estimates": {
+  "ticker": "MANE",
+  "url": "https://finance.yahoo.com/quote/MANE/analysis/",
+  "fetchedAt": "2026-12-16",
+  "source": "Yahoo Finance",
+  "periods": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "eps": -0.62,
+    "epsLow": -0.72,
+    "epsHigh": -0.51,
+    "epsYearAgo": -104.54,
+    "epsAnalysts": 6,
+    "epsGrowth": 99.4,
+    "epsCur": "USD",
+    "rev": 0,
+    "revAnalysts": 6,
+    "revYearAgo": 0,
+    "revGrowth": 0,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "eps": -0.54,
+    "epsLow": -0.56,
+    "epsHigh": -0.53,
+    "epsYearAgo": null,
+    "epsAnalysts": 3,
+    "epsGrowth": null,
+    "epsCur": "USD",
+    "rev": 0,
+    "revAnalysts": 4,
+    "revYearAgo": null,
+    "revGrowth": null,
+    "revCur": "USD"
+   },
+   {
+    "period": "0y",
+    "endDate": "2026-12-31",
+    "eps": -2.74,
+    "epsLow": -3,
+    "epsHigh": -2.61,
+    "epsYearAgo": -111.91,
+    "epsAnalysts": 7,
+    "epsGrowth": 97.6,
+    "epsCur": "USD",
+    "rev": 0,
+    "revAnalysts": 6,
+    "revYearAgo": 0,
+    "revGrowth": 0,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1y",
+    "endDate": "2027-12-31",
+    "eps": -2.46,
+    "epsLow": -2.96,
+    "epsHigh": -2,
+    "epsYearAgo": -2.74,
+    "epsAnalysts": 7,
+    "epsGrowth": 10.5,
+    "epsCur": "USD",
+    "rev": 8905120,
+    "revAnalysts": 7,
+    "revYearAgo": 0,
+    "revGrowth": 0,
+    "revCur": "USD"
+   }
+  ],
+  "changes": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "cur": "USD",
+    "now": -0.62,
+    "d7": 7,
+    "d30": -1.7,
+    "d90": -2.4,
+    "ago90": -0.61,
+    "up7": 0,
+    "up30": 0,
+    "down7": 1,
+    "down30": 1
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "cur": "USD",
+    "now": -0.54,
+    "d7": -2.5,
+    "d30": -2.5,
+    "d90": -2.5,
+    "ago90": -0.53,
+    "up7": 0,
+    "up30": 0,
+    "down7": 0,
+    "down30": 0
+   },
+   {
+    "period": "0y",
+    "endDate": "2026-12-31",
+    "cur": "USD",
+    "now": -2.74,
+    "d7": 3.2,
+    "d30": 2,
+    "d90": 6.7,
+    "ago90": -2.94,
+    "up7": 0,
+    "up30": 0,
+    "down7": 1,
+    "down30": 1
+   },
+   {
+    "period": "+1y",
+    "endDate": "2027-12-31",
+    "cur": "USD",
+    "now": -2.46,
+    "d7": 1.4,
+    "d30": 4.5,
+    "d90": 8.6,
+    "ago90": -2.69,
+    "up7": 0,
+    "up30": 0,
+    "down7": 1,
+    "down30": 1
+   }
+  ],
+  "surprises": [
+   {
+    "quarter": "2026-09-30",
+    "actual": -0.5,
+    "estimate": -0.62,
+    "surprisePct": 18.8,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-06-30",
+    "actual": -0.58,
+    "estimate": -0.64,
+    "surprisePct": 9.6,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2025-12-31",
+    "actual": -104.54,
+    "estimate": -18.24,
+    "surprisePct": -473.1,
+    "cur": "USD"
+   }
+  ],
+  "beats": 2,
+  "ratings": {
+   "upgrades": 0,
+   "downgrades": 0,
+   "initiations": 2,
+   "ptRaised": 4,
+   "ptLowered": 0,
+   "total": 7,
+   "recent": [
+    {
+     "date": "2026-12-11",
+     "firm": "Piper Sandler",
+     "action": "init",
+     "from": null,
+     "to": "Overweight",
+     "ptAction": "Announces",
+     "pt": 230,
+     "ptPrior": null
+    },
+    {
+     "date": "2026-12-08",
+     "firm": "BTIG",
+     "action": "init",
+     "from": null,
+     "to": "Buy",
+     "ptAction": "Announces",
+     "pt": 191,
+     "ptPrior": null
+    },
+    {
+     "date": "2026-11-10",
+     "firm": "Citigroup",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Raises",
+     "pt": 175,
+     "ptPrior": 160
+    },
+    {
+     "date": "2026-11-09",
+     "firm": "Leerink Partners",
+     "action": "main",
+     "from": "Outperform",
+     "to": "Outperform",
+     "ptAction": "Raises",
+     "pt": 150,
+     "ptPrior": 135
+    },
+    {
+     "date": "2026-10-22",
+     "firm": "B. Riley Securities",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Raises",
+     "pt": 204,
+     "ptPrior": 170
+    },
+    {
+     "date": "2026-10-19",
+     "firm": "Cantor Fitzgerald",
+     "action": "reit",
+     "from": "Overweight",
+     "to": "Overweight",
+     "ptAction": null,
+     "pt": null,
+     "ptPrior": null
+    },
+    {
+     "date": "2026-10-19",
+     "firm": "Needham",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Raises",
+     "pt": 172,
+     "ptPrior": 164
+    }
+   ]
+  },
+  "nextEarnings": {
+   "date": "2027-03-29",
+   "upcoming": true,
+   "estimated": true
+  }
+ },
+ "chart": {
+  "lastBar": "2026-12-15",
+  "numbers": {
+   "price": 147.17,
+   "ma20": 130.15,
+   "ma50": 130.69,
+   "ma150": 115.1,
+   "distMA50": 12.61,
+   "periodHigh": 156.63,
+   "pullbackFromHigh": -6.04,
+   "volRatio20": 2.63,
+   "dryUpRatio": 1.78
+  },
+  "last10": [
+   {
+    "d": "2026-12-02",
+    "o": 135.45,
+    "h": 137.72,
+    "l": 133.89,
+    "c": 135.85,
+    "v": 455000,
+    "clsPos": 51,
+    "gapPct": -0.76
+   },
+   {
+    "d": "2026-12-03",
+    "o": 135.55,
+    "h": 138.25,
+    "l": 133.21,
+    "c": 136.12,
+    "v": 283400,
+    "clsPos": 58,
+    "gapPct": -0.22
+   },
+   {
+    "d": "2026-12-04",
+    "o": 135,
+    "h": 137.06,
+    "l": 131.13,
+    "c": 134.98,
+    "v": 272400,
+    "clsPos": 65,
+    "gapPct": -0.82
+   },
+   {
+    "d": "2026-12-07",
+    "o": 135.13,
+    "h": 135.4,
+    "l": 129.21,
+    "c": 131.75,
+    "v": 228200,
+    "clsPos": 41,
+    "gapPct": 0.11
+   },
+   {
+    "d": "2026-12-08",
+    "o": 132.45,
+    "h": 133.08,
+    "l": 125.84,
+    "c": 127.19,
+    "v": 300200,
+    "clsPos": 19,
+    "gapPct": 0.53
+   },
+   {
+    "d": "2026-12-09",
+    "o": 127.97,
+    "h": 132.01,
+    "l": 127.81,
+    "c": 129.7,
+    "v": 314200,
+    "clsPos": 45,
+    "gapPct": 0.61
+   },
+   {
+    "d": "2026-12-10",
+    "o": 131.58,
+    "h": 132.5,
+    "l": 121.19,
+    "c": 123.78,
+    "v": 471100,
+    "clsPos": 23,
+    "gapPct": 1.45
+   },
+   {
+    "d": "2026-12-11",
+    "o": 125.08,
+    "h": 128.26,
+    "l": 124.41,
+    "c": 127.3,
+    "v": 2021200,
+    "clsPos": 75,
+    "gapPct": 1.05
+   },
+   {
+    "d": "2026-12-14",
+    "o": 128.52,
+    "h": 130.66,
+    "l": 125.82,
+    "c": 128.75,
+    "v": 390600,
+    "clsPos": 61,
+    "gapPct": 0.96
+   },
+   {
+    "d": "2026-12-15",
+    "o": 135.39,
+    "h": 149.38,
+    "l": 135.93,
+    "c": 147.17,
+    "v": 1336320,
+    "clsPos": 84,
+    "gapPct": 5.16
+   }
+  ],
+  "png3m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/MANE-3m.png",
+  "png6m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/MANE-6m.png"
+ },
+ "market": {
+  "verdict": "red",
+  "ko": "🔴 10일선이 20일선 아래 0일째(2026-12-15부터) — 새로 사지 않고, 들고 있는 것도 정리 검토",
+  "finraKo": "🟢 빚내서 산 주식(마진부채)이 1년 전보다 +12.1% — 정상 범위",
+  "finraLevel": "normal"
+ },
+ "nDeep": {
+  "nVerdict": "부분 충족",
+  "headline": "먹는 탈모약 VDPHL01 임상 3상 성공 — 새롭지만 아직 매출은 0",
+  "researchedOn": "2026-11-11"
+ }
+}

@@ -1,0 +1,300 @@
+{
+ "ticker": "SN",
+ "sector": "Consumer Cyclical",
+ "industry": "Furnishings, Fixtures & Appliances",
+ "nameKo": "샤크닌자",
+ "site": {
+  "targetStatus": false,
+  "saleCy": 19.43,
+  "saleNy": 14.37,
+  "epsCy": 28.25,
+  "epsNy": 16.71,
+  "est": {
+   "cyCur": 6.77154,
+   "cy30": 6.76988,
+   "nyCur": 7.90286,
+   "ny30": 7.86084
+  },
+  "newHigh52": false,
+  "bbCenterBrk5d": false,
+  "fs": {
+   "sale": [
+    22.19,
+    15.55,
+    17.58
+   ],
+   "ni": [
+    -7.01,
+    3.08,
+    98.28
+   ],
+   "opm": [
+    10.16,
+    11.65,
+    16.36
+   ],
+   "updated": "2026-09-08 06:22:32"
+  },
+  "qualifiedBy": [
+   "3mo",
+   "6mo"
+  ],
+  "top2Since": {
+   "m1": null,
+   "m3": "2026-11-25",
+   "m6": "2026-12-10"
+  },
+  "top2Streak": {
+   "m1": 0,
+   "m3": 15,
+   "m6": 4
+  }
+ },
+ "detail": {
+  "fetchedAt": "2026-12-11",
+  "nameKo": "샤크닌자",
+  "nameEn": "SHARKNINJA INC",
+  "financials": {
+   "profitLabel": "영업이익",
+   "marginLabel": "영업이익률",
+   "unit": "USD",
+   "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001957132&type=10-Q",
+   "quarters": [
+    {
+     "periodEnd": "2026-09-30",
+     "derived": false,
+     "revenue": 1976427000,
+     "profit": 442859000,
+     "netIncome": 338361000,
+     "margin": 22.4,
+     "yoy": {
+      "revenue": 21.2,
+      "profit": 68.5,
+      "netIncome": 79.3,
+      "priorEnd": "2025-09-30"
+     }
+    },
+    {
+     "periodEnd": "2026-06-30",
+     "derived": false,
+     "revenue": 1765476000,
+     "profit": 179380000,
+     "netIncome": 129816000,
+     "margin": 10.2,
+     "yoy": {
+      "revenue": 22.2,
+      "profit": 6.4,
+      "netIncome": -7,
+      "priorEnd": "2025-06-30"
+     }
+    },
+    {
+     "periodEnd": "2026-03-31",
+     "derived": false,
+     "revenue": 1412806000,
+     "profit": 164525000,
+     "netIncome": 121462000,
+     "margin": 11.6,
+     "yoy": {
+      "revenue": 15.6,
+      "profit": 13.5,
+      "netIncome": 3.1,
+      "priorEnd": "2025-03-31"
+     }
+    },
+    {
+     "periodEnd": "2025-12-31",
+     "derived": true,
+     "revenue": 2101434000,
+     "profit": 343797000,
+     "netIncome": 255238000,
+     "margin": 16.4,
+     "yoy": {
+      "revenue": null,
+      "profit": null,
+      "netIncome": null,
+      "priorEnd": null
+     }
+    }
+   ]
+  },
+  "news": {
+   "items": [
+    {
+     "title": "ASAIY or SN: Which Is the Better Value Stock Right Now?",
+     "url": "https://www.nasdaq.com/articles/asaiy-or-sn-which-better-value-stock-right-now-0",
+     "date": "2026-12-08",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Why Is SharkNinja, Inc. (SN) Up 18.8% Since Last Earnings Report?",
+     "url": "https://www.nasdaq.com/articles/why-sharkninja-inc-sn-188-last-earnings-report",
+     "date": "2026-12-04",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "SharkNinja To Join S&P 500 Index",
+     "url": "https://www.nasdaq.com/articles/sharkninja-join-sp-500-index",
+     "date": "2026-11-24",
+     "publisher": "RTTNews"
+    },
+    {
+     "title": "ACCO vs. SN: Which Stock Is the Better Value Option?",
+     "url": "https://www.nasdaq.com/articles/acco-vs-sn-which-stock-better-value-option",
+     "date": "2026-11-19",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Brokers Suggest Investing in SharkNinja, Inc. (SN): Read This Before Placing a Bet",
+     "url": "https://www.nasdaq.com/articles/brokers-suggest-investing-sharkninja-inc-sn-read-placing-bet",
+     "date": "2026-11-11",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "SharkNinja Consensus Price Target Increased 13.17% to $247.39",
+     "url": "https://www.nasdaq.com/articles/sharkninja-consensus-price-target-increased-1317-24739",
+     "date": "2026-11-09",
+     "publisher": "Fintel"
+    },
+    {
+     "title": "SharkNinja Q3 Earnings Call Highlights",
+     "url": "https://www.nasdaq.com/articles/sharkninja-q3-earnings-call-highlights",
+     "date": "2026-11-08",
+     "publisher": "MarketBeat"
+    }
+   ]
+  },
+  "filings": [
+   {
+    "form": "8-K",
+    "filingDate": "2026-11-04",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1957132/000195713226000055/sharkninja-20261104.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-08-05",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1957132/000195713226000047/sharkninja-20260805.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-07-13",
+    "itemsKo": [
+     "기타 중요사건"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1957132/000110465926082783/tm2620293d1_8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-06-18",
+    "itemsKo": [
+     "5.03",
+     "주주총회 표결",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1957132/000195713226000040/sharkninja-20260618.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-05-06",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1957132/000195713226000033/sharkninja-20260506.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-02-11",
+    "itemsKo": [
+     "실적 발표",
+     "기타 중요사건"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1957132/000195713226000009/sharkninja-20260211.htm"
+   }
+  ],
+  "krReports": {
+   "total": 0,
+   "reports": []
+  }
+ },
+ "cnbc": [
+  {
+   "title": "These three retail stocks on Josh Brown’s list are bucking the market volatility",
+   "url": "https://www.cnbc.com/2026/11/23/sharkninja-target-ebay-retail-stocks.html",
+   "date": "2026-11-23",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Three consumer stocks to buy after the midterm elections",
+   "url": "https://www.cnbc.com/2026/11/05/three-consumer-stocks-to-buy-after-the-midterm-elections.html",
+   "date": "2026-11-05",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Earnings season is heating up. UBS thinks these stocks could beat expectations",
+   "url": "https://www.cnbc.com/2026/10/14/ubs-thinks-these-stocks-could-beat-expectations-this-earnings-season.html",
+   "date": "2026-10-14",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "A household appliance maker made it into Josh Brown's list. It's soaring in 2026",
+   "url": "https://www.cnbc.com/2026/08/20/a-household-appliance-maker-made-it-into-josh-browns-best-stocks-list-this-month.html",
+   "date": "2026-08-20",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Josh Brown's best stocks in the market: SharkNinja, Target and eBay",
+   "url": "https://www.cnbc.com/video/2026/11/24/josh-browns-best-stocks-in-the-market-sharkninja-target-and-ebay.html",
+   "date": "2026-11-24",
+   "publisher": "CNBC",
+   "kind": "video"
+  },
+  {
+   "title": "Lightning Round: Buy some SharkNinja here, says Jim Cramer",
+   "url": "https://www.cnbc.com/video/2026/11/10/lightning-round-buy-some-sharkninja-here-says-jim-cramer.html",
+   "date": "2026-11-10",
+   "publisher": "CNBC",
+   "kind": "video"
+  }
+ ],
+ "kis": {
+  "ticker": "SN",
+  "fetchedAt": "2026-12-15",
+  "source": "한국투자증권 Open API",
+  "per": 40.3,
+  "pbr": 10.7,
+  "eps": 5.96,
+  "bps": 22.44,
+  "shares": 140911500,
+  "marketCapM": 33829,
+  "high52": 269.33,
+  "high52Date": "2026-12-07",
+  "low52": 96.86,
+  "low52Date": "2026-03-20",
+  "last": 240.07,
+  "prevClose": 241.23,
+  "nameKo": "샤크닌자",
+  "nameEn": "SHARKNINJA INC",
+  "listedOn": null,
+  "exchange": "뉴욕거래소",
+  "listedShares": 140911500
+ }
+}

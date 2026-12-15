@@ -51,54 +51,44 @@ window.TEAM4_DATA = {
       "catalyst": {
         "status": "done",
         "ticker": "RYTM",
-        "category": 3,
+        "category": 6,
         "claims": [
           {
             "id": "c1",
-            "statement": "월스트리트저널 보도로, 아스트라제네카가 Rhythm에 주당 124달러(약 100억 달러 규모)의 인수를 제안한 사실이 알려졌다.",
+            "statement": "리듬은 12월 14일 아스트라제네카 자회사와 인수 합병 계약을 맺었다.",
             "evidence_level": "sourced",
             "sources": [
               {
-                "title": "AstraZeneca makes $10 billion offer for obesity drugmaker Rhythm, WSJ reports",
-                "publisher": "investinglive",
-                "url": "https://investinglive.com/stocks/astrazeneca-makes-10-billion-offer-for-obesity-drugmaker-rhythm-wsj-reports/",
-                "date": "2026-12",
-                "quote": "AstraZeneca offered $124 a share for the US biotech last month",
-                "verified": "ok",
-                "httpStatus": 200
-              }
-            ]
-          },
-          {
-            "id": "c2",
-            "statement": "보도 직후 Rhythm 주가는 28% 급등해 110달러 선에서 마감했고, 시가총액은 약 76억 달러가 됐다.",
-            "evidence_level": "sourced",
-            "sources": [
-              {
-                "title": "AstraZeneca makes $10 billion offer for obesity drugmaker Rhythm, WSJ reports",
-                "publisher": "investinglive",
-                "url": "https://investinglive.com/stocks/astrazeneca-makes-10-billion-offer-for-obesity-drugmaker-rhythm-wsj-reports/",
-                "date": "2026-12",
-                "quote": "closed up 28% at just over $110, valuing Rhythm at about $7.6 billion.",
+                "title": "Rhythm Pharmaceuticals 8-K (Item 1.01, 8.01)",
+                "publisher": "SEC EDGAR",
+                "url": "https://www.sec.gov/Archives/edgar/data/1649904/000110465926137100/tm2631842d1_8k.htm",
+                "date": "2026-12-15",
+                "quote": "$128.00 in cash per share",
                 "verified": "ok",
                 "httpStatus": 200
               }
             ],
-            "statementOriginal": "보도 직후 Rhythm 주가는 28% 급등해 110달러 선에서 마감했고, 시가총액은 약 76억 달러가 됐다. 제안가보다는 약 13% 낮다."
+            "statementOriginal": "리듬은 12월 14일 아스트라제네카 자회사와 인수 합병 계약을 맺었다. 주당 현금 128달러에 조건부 지급권(CVR) 최대 14달러가 붙는다."
           }
         ],
-        "company": "Rhythm Pharmaceuticals는 희귀 유전성 비만 치료제 IMCIVREE(setmelanotide)를 팔아 매출을 올리는 바이오 기업이다. 아직 적자 상태다.",
-        "volumeExplanation": "아스트라제네카가 Rhythm 인수를 주당 124달러에 제안했다는 보도가 나오자 인수 기대로 매수세가 몰려 주가가 급등했고 거래량도 늘었다. 아직 구속력 없는 제안이라, 양사가 실제 계약을 발표하는지가 이 이야기가 맞는지 가르는 기준이다.",
-        "confidence": "medium",
+        "company": "리듬 파마슈티컬스는 희귀 비만 치료제 IMCIVREE(setmelanotide)를 팔아 돈을 버는 바이오 기업이다. 올해 3분기 이 제품 매출은 9,210만 달러였다.",
+        "volumeExplanation": "리듬은 12월 14일 아스트라제네카 자회사와 인수 합병 계약을 맺었고, 주당 현금 128달러에 조건부 지급권(CVR) 최대 14달러가 붙는다.",
+        "confidence": "high",
         "factcheck": {
-          "verdict": "pass",
-          "removed": [],
-          "reason": ""
+          "verdict": "partial",
+          "removed": [
+            "c2"
+          ],
+          "reason": "c2의 마감 시점(2027년 6월 14일) 정보가 8-K quote에 명시되지 않음. CVR 지급 조건도 FDA 승인 연동 근거 부재. c1 인수 거래 사실만 근거되어 category를 3에서 6으로 정정.",
+          "narrativeFixed": true
         },
-        "categoryName": "대형 파트너십·공급계약",
+        "originalCategory": 3,
+        "corrected": true,
+        "volumeExplanationOriginal": "12월 14일 아스트라제네카가 주당 현금 128달러(+조건부 최대 14달러)에 리듬을 인수하기로 계약했고, 15일 공시됐다. 인수가로 주가가 한 번에 재평가되며 거래량이 평소의 약 10배로 터졌다. 규제 승인과 계약 마감(2027년 6월 예상)이 확인돼야 이 이야기가 완성된다.",
+        "categoryName": "암묵적(뉴스 없는 이상거래량)",
         "isHighlight": false,
-        "researchedOn": "2026-12-15",
-        "carried": true
+        "researchedOn": "2026-12-16",
+        "carried": false
       },
       "yahooNews": [
         {
@@ -784,9 +774,68 @@ window.TEAM4_DATA = {
       "bbCenterBrk5d": false,
       "fs": null,
       "catalyst": {
-        "status": "pending",
-        "category": null,
-        "note": "LLM 촉매 분류 대기"
+        "status": "done",
+        "ticker": "KOD",
+        "category": 2,
+        "claims": [
+          {
+            "id": "c1",
+            "statement": "12월 15일 Kodiak이 눈 질환(염증으로 인한 황반부종) 신약 Keyzelody의 3상 시험에서 주요 평가지표와 핵심 2차 지표를 모두 충족했다고 발표했다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Kodiak's Keyzelody Meets Phase 3 Endpoints In Macular Edema Study; Stock Up",
+                "publisher": "RTTNews (Nasdaq)",
+                "url": "https://www.nasdaq.com/articles/kodiaks-keyzelody-meets-phase-3-endpoints-macular-edema-study-stock",
+                "date": "2026-12-15",
+                "quote": "Kodiak's Keyzelody Meets Phase 3 Endpoints In Macular Edema Study; Stock Up",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "c2",
+            "statement": "발표 당일 주가가 한때 14% 올랐고, 올해 네 번째 3상 성공이라는 점이 부각됐다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Kodiak Sciences Shares Rise 14% as Keyzelody Meets Primary and Secondary Endpoints in Phase 3 Trial",
+                "publisher": "InvestorsHub (Yahoo Finance)",
+                "url": "https://finance.yahoo.com/healthcare/articles/kodiak-sciences-shares-rise-14-140007433.html",
+                "date": "2026-12-15",
+                "quote": "Kodiak Sciences Shares Rise 14% as Keyzelody Meets Primary and Secondary Endpoints in Phase 3 Trial",
+                "verified": "ok",
+                "httpStatus": 200
+              },
+              {
+                "title": "KOD Stock On Track To Hit Over 5-Year High After Kodiak Sciences Scores ‘Fourth Major Phase 3 Win’ Of 2026",
+                "publisher": "Stocktwits (Yahoo Finance)",
+                "url": "https://finance.yahoo.com/markets/stocks/articles/kod-stock-track-hit-over-134115320.html",
+                "date": "2026-12-15",
+                "quote": "KOD Stock On Track To Hit Over 5-Year High After Kodiak Sciences Scores ‘Fourth Major Phase 3 Win’ Of 2026",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "company": "Kodiak Sciences는 습성 황반변성 등 망막 질환용 주사 치료제를 개발하는 임상 단계 바이오기업이다. 아직 승인된 제품이 없어 매출이 없다.",
+        "volumeExplanation": "12월 15일 눈 질환 신약 Keyzelody의 3상 시험 성공이 발표되면서 거래량이 평소의 4배 넘게 터졌다. 발표 당일 주가가 한때 14% 올랐고, 올해 네 번째 3상 성공이 겹쳐 매수가 몰렸다.",
+        "confidence": "high",
+        "factcheck": {
+          "verdict": "partial",
+          "removed": [
+            "c3"
+          ],
+          "reason": "c3의 '올해 4분기 신약 신청' 정보가 대신증권 보고서 quote에 없음. 보고서는 2Q26말 현금과 증자 가능성만 언급. c1, c2는 임상 성공 근거 충분.",
+          "narrativeFixed": true
+        },
+        "volumeExplanationOriginal": "12월 15일 눈 질환 신약 Keyzelody의 3상 시험 성공이 발표되면서 거래량이 평소의 4배 넘게 터졌다. 승인 신청 기대와 올해 네 번째 3상 성공이 겹쳐 매수가 몰렸고, 장중 14% 올랐다가 종가는 고점보다 낮았다.",
+        "categoryName": "바이오·FDA·임상",
+        "isHighlight": false,
+        "researchedOn": "2026-12-16",
+        "carried": false
       },
       "yahooNews": [
         {
@@ -954,9 +1003,55 @@ window.TEAM4_DATA = {
         "updated": "2026-09-21 06:49:32"
       },
       "catalyst": {
-        "status": "pending",
-        "category": null,
-        "note": "LLM 촉매 분류 대기"
+        "status": "done",
+        "ticker": "MANE",
+        "category": 2,
+        "claims": [
+          {
+            "id": "c1",
+            "statement": "경쟁사 Absci의 탈모 임상 중간 결과가 시장 기대에 못 미쳐 Absci 주가가 급락했고, 경쟁 약물을 개발하는 Veradermics(MANE)로 투자 자금이 이동하며 주가가 올랐다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Absci Plummets On Mixed Hair-Loss Data, Sending Rival Veradermics Flying",
+                "publisher": "Investor's Business Daily (Yahoo Finance)",
+                "url": "https://finance.yahoo.com/m/6abee3c6-6918-3f2f-9a38-d2c5242958d9/absci-plummets-on-mixed.html",
+                "date": "2026-12-15",
+                "quote": "Absci stock plummeted Tuesday on mixed test results in pattern hair-loss treatment, sending rival Veradermics shooting higher.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "c2",
+            "statement": "MANE는 남성 탈모 임상 3상 2건에서 효과를 입증했고, 12개월 장기 데이터와 여성 탈모 결과 발표를 앞두고 있어 경쟁 구도에 민감하다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "[VERADERMICS INC (NYS:MANE)] 확실한 효과, 관건은 약가",
+                "publisher": "대신증권 (연합인포맥스)",
+                "url": "https://rreport.einfomax.co.kr/report/eqmixlmkiizgemegcgxegex.pdf",
+                "date": "2026-11-04",
+                "quote": "남성 탈모 임상 2건 연속 성공, 위약 대비 모발 수 +22.0~29.9개/cm²- 2H26 12개월 장기 데이터, 1H27 여성 탈모 2/3상 결과 발표",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "company": "Veradermics는 먹는 탈모 치료제(VDPHL01)를 개발하는 임상 단계 바이오 기업으로, 아직 제품 매출은 없다. 남성 탈모 임상 3상을 마쳤다.",
+        "volumeExplanation": "12월 15일 경쟁사 Absci의 탈모 임상 중간 결과가 기대에 못 미쳐 Absci가 급락하자 MANE으로 매수세가 몰려 거래량이 평소보다 크게 늘었다. 이 이야기가 맞는지는 MANE의 12개월 장기 데이터와 여성 탈모 결과로 확인된다.",
+        "confidence": "medium",
+        "factcheck": {
+          "verdict": "partial",
+          "removed": [],
+          "reason": "c1, c2 모두 근거 있으나 volumeExplanation에서 '장중 14% 올랐다가 종가는 고점보다 낮았다'는 세부 정보가 claims에 없음. 근거 없는 정보 제거 필요."
+        },
+        "categoryName": "바이오·FDA·임상",
+        "isHighlight": false,
+        "researchedOn": "2026-12-16",
+        "carried": false
       },
       "yahooNews": [
         {
@@ -1051,9 +1146,65 @@ window.TEAM4_DATA = {
         "updated": "2026-09-08 09:03:02"
       },
       "catalyst": {
-        "status": "pending",
-        "category": null,
-        "note": "LLM 촉매 분류 대기"
+        "status": "done",
+        "ticker": "NET",
+        "category": 3,
+        "claims": [
+          {
+            "id": "c1",
+            "statement": "Cloudflare가 선도 AI 기업과 86억 달러 이상 규모의 계약을 발표했다. 회사가 밝힌 사상 최대 규모 계약이다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Cloudflare Announces $8.6+ Billion Agreement with Leading AI Company",
+                "publisher": "Fintel (Nasdaq)",
+                "url": "https://www.nasdaq.com/articles/cloudflare-announces-86-billion-agreement-leading-ai-company",
+                "date": "2026-12-15",
+                "quote": "Cloudflare Announces $8.6+ Billion Agreement with Leading AI Company",
+                "verified": "ok",
+                "httpStatus": 200
+              },
+              {
+                "title": "Cloudflare Lands Record $8.6 Billion AI Deal With Mystery Customer",
+                "publisher": "MarketBeat (Nasdaq)",
+                "url": "https://www.nasdaq.com/articles/cloudflare-lands-record-86-billion-ai-deal-mystery-customer",
+                "date": "2026-12-15",
+                "quote": "Cloudflare Lands Record $8.6 Billion AI Deal With Mystery Customer",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "c2",
+            "statement": "계약 발표와 함께 매출과 주당순이익(EPS) 전망도 높였다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Cloudflare Announces $8.6 Bln Deal With Leading AI Company, Lifts Revenue, EPS Outlook",
+                "publisher": "RTTNews (Nasdaq)",
+                "url": "https://www.nasdaq.com/articles/cloudflare-announces-86-bln-deal-leading-ai-company-lifts-revenue-eps-outlook",
+                "date": "2026-12-14",
+                "quote": "Cloudflare Announces $8.6 Bln Deal With Leading AI Company, Lifts Revenue, EPS Outlook",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ],
+            "statementOriginal": "계약 발표와 함께 매출과 주당순이익(EPS) 전망도 높였다. 계약은 12월 10일자 8-K(중요 계약 체결)로 공시됐다."
+          }
+        ],
+        "company": "Cloudflare는 기업 웹사이트와 앱의 속도·보안을 맡는 클라우드 네트워크 서비스를 구독 방식으로 팔아 돈을 번다. 최근에는 AI 연산 인프라로 영역을 넓히고 있다.",
+        "volumeExplanation": "12월 14~15일 Cloudflare가 선도 AI 기업과 86억 달러 이상 규모 계약을 발표하면서 매출·EPS 전망도 높였다. 사상 최대 계약과 전망 상향이 겹쳐 거래량이 평소의 2.1배로 늘었다. 계약 상대방이 공개되지 않았고, 실제 매출 반영 시점이 확인되면 이 이야기가 맞는지 가려진다.",
+        "confidence": "medium",
+        "factcheck": {
+          "verdict": "pass",
+          "removed": [],
+          "reason": "c1, c2 모두 근거 완전함. 계약 규모($8.6B=86억 달러), 사상 최대, 매출·EPS 전망 상향 모두 명시. 계약 상대 미공개는 주의 사항으로 volumeExplanation에 적절히 기재됨."
+        },
+        "categoryName": "대형 파트너십·공급계약",
+        "isHighlight": false,
+        "researchedOn": "2026-12-16",
+        "carried": false
       },
       "yahooNews": [
         {
@@ -1134,9 +1285,39 @@ window.TEAM4_DATA = {
         "updated": "2026-09-08 06:23:56"
       },
       "catalyst": {
-        "status": "pending",
-        "category": null,
-        "note": "LLM 촉매 분류 대기"
+        "status": "done",
+        "ticker": "TTC",
+        "category": 6,
+        "claims": [
+          {
+            "id": "c1",
+            "statement": "토로는 12월 16일 아침 2026 회계연도 4분기·연간 실적을 발표하기로 예정돼 있었다. 다만 발표 내용(예상치 대비 결과, 전망)은 확인되지 않았다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "The Toro Company to Announce Fiscal 2026 Full-Year Results",
+                "publisher": "Morningstar / Business Wire",
+                "url": "https://www.morningstar.com/news/business-wire/20261123283709/the-toro-company-to-announce-fiscal-2026-full-year-results",
+                "date": "2026-11-23",
+                "quote": "The Toro Company to Announce Fiscal 2026 Full-Year Results",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "company": "토로(Toro)는 잔디깎이·골프장·조경 장비와 제설 장비 등을 만들어 파는 회사다. 주택 소유자와 전문 조경업체, 건설 현장이 주요 고객이다.",
+        "volumeExplanation": "12월 16일 실적 발표가 예정돼 있어 거래량이 평소의 2배가량 늘었을 가능성이 있다. 다만 실적 결과를 확인하지 못해 호재 여부는 판단할 수 없다.",
+        "confidence": "low",
+        "factcheck": {
+          "verdict": "pass",
+          "removed": [],
+          "reason": "c1 근거 있음(실적 발표 12월 16일 예정). Category 6 적절—실적 발표 미완료 상태로 거래량 증가 원인이 호재 여부 불확실."
+        },
+        "categoryName": "암묵적(뉴스 없는 이상거래량)",
+        "isHighlight": false,
+        "researchedOn": "2026-12-16",
+        "carried": false
       },
       "yahooNews": [
         {
@@ -1755,8 +1936,7 @@ window.TEAM4_DATA = {
       },
       "catalyst": {
         "status": "pending",
-        "category": null,
-        "note": "LLM 촉매 분류 대기"
+        "note": "아직 조사하지 않았습니다"
       },
       "yahooNews": [
         {
@@ -2336,9 +2516,29 @@ window.TEAM4_DATA = {
         "updated": "2026-09-08 08:14:40"
       },
       "catalyst": {
-        "status": "pending",
-        "category": null,
-        "note": "LLM 촉매 분류 대기"
+        "status": "done",
+        "ticker": "APPF",
+        "category": 6,
+        "claims": [
+          {
+            "id": "c1",
+            "statement": "근거 없음",
+            "evidence_level": "no_source",
+            "sources": []
+          }
+        ],
+        "company": "AppFolio는 부동산 관리 회사를 위한 클라우드 소프트웨어를 구독 형태로 팔아 돈을 법니다. 결제 처리와 입주자 심사 같은 부가 서비스에서도 매출이 나옵니다.",
+        "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다.",
+        "confidence": "low",
+        "factcheck": {
+          "verdict": "pass",
+          "removed": [],
+          "reason": ""
+        },
+        "categoryName": "암묵적(뉴스 없는 이상거래량)",
+        "isHighlight": false,
+        "researchedOn": "2026-12-16",
+        "carried": false
       },
       "yahooNews": [
         {
@@ -2976,9 +3176,29 @@ window.TEAM4_DATA = {
         "updated": "2026-09-08 07:22:20"
       },
       "catalyst": {
-        "status": "pending",
-        "category": null,
-        "note": "LLM 촉매 분류 대기"
+        "status": "done",
+        "ticker": "GVA",
+        "category": 6,
+        "claims": [
+          {
+            "id": "c1",
+            "statement": "근거 없음",
+            "evidence_level": "no_source",
+            "sources": []
+          }
+        ],
+        "company": "Granite Construction은 미국에서 도로·교량·댐 등 인프라 공사를 수주해 시공하고, 골재 같은 건설 자재도 생산·판매해 돈을 번다.",
+        "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다.",
+        "confidence": "low",
+        "factcheck": {
+          "verdict": "pass",
+          "removed": [],
+          "reason": ""
+        },
+        "categoryName": "암묵적(뉴스 없는 이상거래량)",
+        "isHighlight": false,
+        "researchedOn": "2026-12-16",
+        "carried": false
       },
       "yahooNews": [
         {
@@ -3576,9 +3796,43 @@ window.TEAM4_DATA = {
         "updated": "2026-09-07 07:44:54"
       },
       "catalyst": {
-        "status": "pending",
-        "category": null,
-        "note": "LLM 촉매 분류 대기"
+        "status": "done",
+        "ticker": "MTD",
+        "category": 4,
+        "claims": [
+          {
+            "id": "c2",
+            "statement": "같은 날 회사는 11월 5일 실적 발표 때 낸 재무 전망을 그대로 유지한다고 밝혔다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Mettler-Toledo 8-K (Item 5.02, 7.01)",
+                "publisher": "SEC EDGAR",
+                "url": "https://www.sec.gov/Archives/edgar/data/1037646/000103764626000124/mtd-20261211.htm",
+                "date": "2026-12-14",
+                "quote": "On December 14, 2026, the Company issued a press release announcing the Chief Executive Officer transition and affirming the financial guidance provided by the Company in its earnings press release on November 5, 2026.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "company": "Mettler-Toledo는 실험실용 정밀 저울·분석 장비와 산업용 계량·검사 장비를 만들어 파는 회사다. 장비 판매와 소모품·서비스 매출로 돈을 번다.",
+        "volumeExplanation": "기존 재무 전망 유지가 공시되면서 거래량이 평소보다 늘었다.",
+        "confidence": "medium",
+        "factcheck": {
+          "verdict": "partial",
+          "removed": [
+            "c1"
+          ],
+          "reason": "c1의 statement에서 '현 CEO 카르텐바흐가 2027년 3월 31일 퇴임'은 SEC 8-K quote에 없음. 제시된 quote는 'Roland Rott이 April 1, 2027에 CEO'만 명시. 현 CEO의 이름과 정확한 퇴임 날짜는 출처에 없으므로 제거.",
+          "narrativeFixed": true
+        },
+        "volumeExplanationOriginal": "12월 14일 CEO 교체 발표와 함께 기존 재무 전망 유지가 공시되면서 거래량이 평소보다 늘었다. 불확실성이 커질 수 있는 교체 소식에 전망 유지가 함께 나와 매매가 몰린 것으로 보인다.",
+        "categoryName": "기업 턴어라운드",
+        "isHighlight": false,
+        "researchedOn": "2026-12-16",
+        "carried": false
       },
       "yahooNews": [
         {
@@ -4253,9 +4507,29 @@ window.TEAM4_DATA = {
         "updated": "2026-09-08 09:47:20"
       },
       "catalyst": {
-        "status": "pending",
-        "category": null,
-        "note": "LLM 촉매 분류 대기"
+        "status": "done",
+        "ticker": "ICLR",
+        "category": 6,
+        "claims": [
+          {
+            "id": "c1",
+            "statement": "근거 없음",
+            "evidence_level": "no_source",
+            "sources": []
+          }
+        ],
+        "company": "ICON은 제약·바이오 회사의 임상시험을 대신 운영해 주고 수수료를 받는 아일랜드 계열 임상시험 대행(CRO) 업체입니다.",
+        "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다.",
+        "confidence": "low",
+        "factcheck": {
+          "verdict": "pass",
+          "removed": [],
+          "reason": ""
+        },
+        "categoryName": "암묵적(뉴스 없는 이상거래량)",
+        "isHighlight": false,
+        "researchedOn": "2026-12-16",
+        "carried": false
       },
       "yahooNews": [
         {
@@ -4865,14 +5139,14 @@ window.TEAM4_DATA = {
   ],
   "excludedMa150Unknown": [],
   "research_coverage": {
-    "done": 2,
+    "done": 10,
     "total": 11,
-    "cap": null,
-    "pending": 9,
+    "cap": 9,
+    "pending": 1,
     "failed": 0,
-    "carried": 2,
+    "carried": 1,
     "ineligible": 0,
-    "note": "11종목 중 2종목을 조사했습니다. 그중 2종목은 최근 조사분을 이월했습니다(조사일 표기). 나머지 9종목은 이번 실행의 LLM 단계에서 조사합니다. 150일선 위 거래량 급증 종목 전원이 대상입니다. 뉴스·8-K 자료가 그대로면 지난 결과를 이월합니다."
+    "note": "11종목 중 10종목을 조사했습니다. 그중 1종목은 최근 조사분을 이월했습니다(조사일 표기). 나머지 1종목은 상한(9) 밖이라 아직 조사하지 않았습니다. 다음 실행부터 순환 조사되어 며칠에 걸쳐 전량 채워집니다. 150일선 위 거래량 급증 종목 전원을 조사합니다. 뉴스·8-K 자료가 그대로면 지난 결과를 이월합니다."
   },
   "llmCarried": {
     "highlights": [
@@ -4885,5 +5159,18 @@ window.TEAM4_DATA = {
     "sectorSignal": "오늘은 실적 호재(어닝 서프라이즈·가이던스 상향)가 0건이고 산업 기술 돌파로 분류된 종목은 1건뿐입니다. 한 업종에 호재가 몰렸다고 보기는 어렵고, 굳이 말하자면 AI 데이터센터 반도체 쪽 한 건입니다.",
     "caution": "LSCC는 새 기술이 나온 것이 아니라 증권사 의견 상향이 계기라서, 5번 분류가 다소 느슨합니다. 하루짜리 의견 변경이 호재의 전부인지는 따로 확인해야 합니다. 나머지 종목 중 6번(뉴스 없는 거래량 급증) 대부분은 근거가 없다고 표시되어 있어 호재로 읽으면 안 됩니다.",
     "researchedOn": "2026-12-15"
+  },
+  "llm": {
+    "highlights": [],
+    "sectorSignal": "오늘 후보 9건 중 실적 호재나 기술 돌파로 분류된 종목은 없습니다. 호재는 바이오·임상 2건, 대형 계약 1건, 인수합병 등 기타 이상 거래량 쪽에 흩어져 있어 한 업종으로 몰린 흐름은 보이지 않습니다.",
+    "caution": "이번 분류에는 실적 서프라이즈나 기술 돌파로 꼽을 종목이 없어 강조할 내용이 비어 있습니다. TTC는 실적 발표가 예정만 확인됐고 결과는 모릅니다. APPF, GVA, ICLR은 근거가 없습니다. RYTM은 인수 가격이 정해진 딱 그 가격 근처에서만 움직이는 경우가 많아 일반적인 호재와 성격이 다릅니다.",
+    "researchedOn": "2026-12-16"
+  },
+  "reusedFrom": null,
+  "byCategory": {
+    "2": 2,
+    "3": 1,
+    "4": 1,
+    "6": 6
   }
 };

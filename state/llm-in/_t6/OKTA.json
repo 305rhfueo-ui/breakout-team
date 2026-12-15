@@ -1,0 +1,817 @@
+{
+ "ticker": "OKTA",
+ "date": "2026-12-16",
+ "session": "2026-12-15",
+ "source": "list",
+ "plan": {
+  "ticker": "OKTA",
+  "name": "옥타",
+  "sector": "Technology",
+  "industry": "Software - Infrastructure",
+  "price": 206.5399932861328,
+  "grade": "A",
+  "state": "pre",
+  "pivot": 244.99,
+  "stop": 228.46,
+  "distToPivotPct": -15.69,
+  "distToPivotAdr": -1.96,
+  "riskPerSharePct": 6.75,
+  "adrPct": 8,
+  "extensionAdr": -0.25,
+  "breakDate": null,
+  "metrics": {
+   "baseBars": 12,
+   "baseWeeks": 2.4,
+   "depthPct": 22.4,
+   "priorMovePct": 55.3,
+   "higherLows": 1,
+   "contraction": 1.25,
+   "closeRange10Adr": 2.2,
+   "surf10": -0.25,
+   "surf20": 0.06,
+   "slope20": 2.47,
+   "baseLow": 190,
+   "lastSwingLow": 190
+  },
+  "reasons": [
+   "선행 상승 +55%",
+   "베이스 2.4주",
+   "깊이 22.4%",
+   "저점 상승 1회",
+   "진폭 1.25배 · 10일 종가폭 2.2 ADR",
+   "10일선 -0.2 ADR · 20일선 +0.1 ADR",
+   "20일선 기울기 +2.47%"
+  ],
+  "earnings": null
+ },
+ "site": {
+  "rs": {
+   "m1": {
+    "v": 0.21212715067229096,
+    "pct": 96.43823264201984
+   },
+   "m3": {
+    "v": 0.23451242651706616,
+    "pct": 76.33002705139765
+   },
+   "m6": {
+    "v": 0.8563571709277769,
+    "pct": 98.33183047790803
+   }
+  },
+  "ret1m": 15.89,
+  "ret3m": 7.95,
+  "ret6m": 73.18,
+  "marketCap": "34.21B",
+  "volx": 0.54,
+  "volSurgeWk": 0.62,
+  "high52": 84.31,
+  "newHigh52": false,
+  "adr": 8,
+  "div50": 1.7,
+  "div200": 45.46,
+  "targetStatus": false,
+  "saleCy": 11.14,
+  "saleNy": 11.11,
+  "epsCy": 13.89,
+  "epsNy": 11.75,
+  "cyTrend": 1.44,
+  "nyTrend": 1.74,
+  "est": {
+   "cyCur": 3.98598,
+   "cy30": 3.92924,
+   "nyCur": 4.45452,
+   "ny30": 4.37825
+  },
+  "fs": {
+   "sale": [
+    10.58,
+    11.19,
+    11.58
+   ],
+   "ni": [
+    73.13,
+    19.35,
+    173.91
+   ],
+   "opm": [
+    13.29,
+    7.32,
+    6.04
+   ],
+   "updated": "2026-09-08 08:34:04"
+  },
+  "qualifiedBy": [
+   "6mo"
+  ],
+  "top2Since": {
+   "m1": null,
+   "m3": null,
+   "m6": "2026-12-15"
+  },
+  "top2Streak": {
+   "m1": 0,
+   "m3": 0,
+   "m6": 1
+  }
+ },
+ "eye": {
+  "score": 5,
+  "reasons": [
+   "최근 1주는 더 조용하다(그 전 1주의 0.67배)",
+   "가격 변동폭이 최근 석 달 중 가장 좁은 수준(0.26, 최저 0.23)",
+   "넘어야 할 선 $214.89 바로 아래(-3.89%)"
+  ],
+  "resistance": 214.89
+ },
+ "detail": {
+  "fetchedAt": "2026-12-16",
+  "nameKo": "옥타",
+  "nameEn": "OKTA INC",
+  "financials": {
+   "profitLabel": "영업이익",
+   "marginLabel": "영업이익률",
+   "unit": "USD",
+   "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001660134&type=10-Q",
+   "quarters": [
+    {
+     "periodEnd": "2026-10-31",
+     "derived": false,
+     "revenue": 834000000,
+     "profit": 103000000,
+     "netIncome": 121000000,
+     "margin": 12.4,
+     "yoy": {
+      "revenue": 12.4,
+      "profit": 347.8,
+      "netIncome": 181.4,
+      "priorEnd": "2025-10-31"
+     }
+    },
+    {
+     "periodEnd": "2026-07-31",
+     "derived": false,
+     "revenue": 805000000,
+     "profit": 107000000,
+     "netIncome": 116000000,
+     "margin": 13.3,
+     "yoy": {
+      "revenue": 10.6,
+      "profit": 161,
+      "netIncome": 73.1,
+      "priorEnd": "2025-07-31"
+     }
+    },
+    {
+     "periodEnd": "2026-04-30",
+     "derived": false,
+     "revenue": 765000000,
+     "profit": 56000000,
+     "netIncome": 74000000,
+     "margin": 7.3,
+     "yoy": {
+      "revenue": 11.2,
+      "profit": 43.6,
+      "netIncome": 19.4,
+      "priorEnd": "2025-04-30"
+     }
+    },
+    {
+     "periodEnd": "2026-01-31",
+     "derived": true,
+     "revenue": 761000000,
+     "profit": 46000000,
+     "netIncome": 63000000,
+     "margin": 6,
+     "yoy": {
+      "revenue": 11.6,
+      "profit": 475,
+      "netIncome": 173.9,
+      "priorEnd": "2025-01-31"
+     }
+    }
+   ]
+  },
+  "news": {
+   "items": [
+    {
+     "title": "Can Identity Governance Become a Bigger Growth Engine for Okta?",
+     "url": "https://www.nasdaq.com/articles/can-identity-governance-become-bigger-growth-engine-okta",
+     "date": "2026-12-15",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "ServiceNow vs. Okta: Which Enterprise Software Stock Is a Better Buy for 2027?",
+     "url": "https://www.nasdaq.com/articles/servicenow-vs-okta-which-enterprise-software-stock-better-buy-2027",
+     "date": "2026-12-11",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "Here's Why Okta (OKTA) is a Strong Momentum Stock",
+     "url": "https://www.nasdaq.com/articles/heres-why-okta-okta-strong-momentum-stock",
+     "date": "2026-12-11",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Why Okta Stock Rallied on Tuesday",
+     "url": "https://www.nasdaq.com/articles/why-okta-stock-rallied-tuesday",
+     "date": "2026-12-08",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "Datadog vs. Okta: Which Tech Stock Is a Better Buy for 2027?",
+     "url": "https://www.nasdaq.com/articles/datadog-vs-okta-which-tech-stock-better-buy-2027",
+     "date": "2026-12-08",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "Here is What to Know Beyond Why Okta, Inc. (OKTA) is a Trending Stock",
+     "url": "https://www.nasdaq.com/articles/here-what-know-beyond-why-okta-inc-okta-trending-stock",
+     "date": "2026-12-08",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Okta Q3 Earnings Call Details Spending Plans After Record Deals",
+     "url": "https://www.nasdaq.com/articles/okta-q3-earnings-call-details-spending-plans-after-record-deals",
+     "date": "2026-12-07",
+     "publisher": "Zacks"
+    }
+   ]
+  },
+  "filings": [
+   {
+    "form": "8-K",
+    "filingDate": "2026-12-01",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1660134/000166013426000086/okta-20261201.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-09-18",
+    "itemsKo": [
+     "임원 변동",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1660134/000166013426000072/okta-20260914.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-08-26",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1660134/000166013426000068/okta-20260826.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-06-23",
+    "itemsKo": [
+     "임원 변동",
+     "주주총회 표결",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1660134/000166013426000054/okta-20260618.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-05-28",
+    "itemsKo": [
+     "실적 발표",
+     "Reg FD 공시",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1660134/000166013426000050/okta-20260528.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-04-22",
+    "itemsKo": [
+     "임원 변동",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1660134/000119312526170498/d118360d8k.htm"
+   }
+  ],
+  "krReports": {
+   "total": 1,
+   "reports": [
+    {
+     "date": "2026-09-17",
+     "broker": "키움증권",
+     "analyst": "김승혁",
+     "title": "[옥타 (NAS:OKTA)] AI 에이전트 시대가 여는 기회",
+     "summary": "- Okta는 기업용 Identity 보안 플랫폼, 벤더 중립성과 폭넓은 연동 생태계가 강점- 대형 고객 강세와 OIG 중심 신제품 판매 증가로 Q2 호실적 및 cRPO 성장 재가속- AI 에이전트는 초기 대형 계약과 개방형 표준 선점 진행 중, 중장기 성장 동력 기대",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlmxlzgkgmikeggcgxegex.pdf",
+     "pages": "6"
+    }
+   ]
+  }
+ },
+ "detailNote": null,
+ "reportPdfs": [
+  {
+   "file": "OKTA-report1.pdf",
+   "broker": "키움증권",
+   "analyst": "김승혁",
+   "date": "2026-09-17",
+   "title": "[옥타 (NAS:OKTA)] AI 에이전트 시대가 여는 기회",
+   "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlmxlzgkgmikeggcgxegex.pdf",
+   "pages": "6"
+  }
+ ],
+ "cnbc": [
+  {
+   "title": "AI cyberattacks are overwhelming the firms meant to stop them",
+   "url": "https://www.cnbc.com/2026/12/03/ai-cybersecurity-post-quantum-encryption.html",
+   "date": "2026-12-03",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Okta sinks 8% as Q3 earnings beat but guidance comes in light",
+   "url": "https://www.cnbc.com/2026/12/01/okta-okta-earnings-q3-2027-.html",
+   "date": "2026-12-01",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "These stocks on Josh Brown's list got washed out in last week's sell-off. Where to go from here",
+   "url": "https://www.cnbc.com/2026/11/09/these-stocks-on-josh-browns-list-got-washed-out-in-last-weeks-sell-off-where-to-go-from-here.html",
+   "date": "2026-11-09",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Watch CNBC's full interview with Okta CEO Todd McKinnon",
+   "url": "https://www.cnbc.com/video/2026/12/04/watch-cnbcs-full-interview-with-okta-ceo-todd-mckinnon.html",
+   "date": "2026-12-04",
+   "publisher": "CNBC",
+   "kind": "video"
+  },
+  {
+   "title": "Okta CEO Todd McKinnon: The entire industry has to upgrade and Okta is no exception",
+   "url": "https://www.cnbc.com/video/2026/12/04/okta-ceo-todd-mckinnon-the-entire-industry-has-to-upgrade-and-okta-is-no-exception.html",
+   "date": "2026-12-04",
+   "publisher": "CNBC",
+   "kind": "video"
+  },
+  {
+   "title": "Cramer's Mad Dash: Okta, Inc.",
+   "url": "https://www.cnbc.com/video/2026/12/02/cramers-mad-dash-okta-inc.html",
+   "date": "2026-12-02",
+   "publisher": "CNBC",
+   "kind": "video"
+  },
+  {
+   "title": "Identity security is foundational as AI grows, says Okta CEO Todd McKinnon",
+   "url": "https://www.cnbc.com/video/2026/12/01/identity-security-is-foundational-as-ai-grows-says-okta-ceo-todd-mckinnon.html",
+   "date": "2026-12-01",
+   "publisher": "CNBC",
+   "kind": "video"
+  },
+  {
+   "title": "Todd McKinnon, Okta CEO: A Fortt Knox Update",
+   "url": "https://www.cnbc.com/video/2026/11/20/todd-mckinnon-okta-ceo-a-fortt-knox-update.html",
+   "date": "2026-11-20",
+   "publisher": "CNBC",
+   "kind": "video"
+  }
+ ],
+ "kis": {
+  "ticker": "OKTA",
+  "fetchedAt": "2026-12-16",
+  "source": "한국투자증권 Open API",
+  "per": 99.23,
+  "pbr": 5.12,
+  "eps": 2.08,
+  "bps": 40.35,
+  "shares": 167333000,
+  "marketCapM": 34571,
+  "high52": 244.9899,
+  "high52Date": "2026-12-03",
+  "low52": 62.66,
+  "low52Date": "2026-04-10",
+  "last": 206.6,
+  "prevClose": 196.33,
+  "nameKo": "옥타",
+  "nameEn": "OKTA INC",
+  "listedOn": "2017-04-04",
+  "exchange": "나스닥",
+  "listedShares": 167333000
+ },
+ "estimates": {
+  "ticker": "OKTA",
+  "url": "https://finance.yahoo.com/quote/OKTA/analysis/",
+  "fetchedAt": "2026-12-16",
+  "source": "Yahoo Finance",
+  "periods": [
+   {
+    "period": "0q",
+    "endDate": "2027-01-31",
+    "eps": 0.98,
+    "epsLow": 0.96,
+    "epsHigh": 1.05,
+    "epsYearAgo": 0.9,
+    "epsAnalysts": 41,
+    "epsGrowth": 9.2,
+    "epsCur": "USD",
+    "rev": 840090830,
+    "revAnalysts": 39,
+    "revYearAgo": 761000000,
+    "revGrowth": 10.4,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-04-30",
+    "eps": 1,
+    "epsLow": 0.91,
+    "epsHigh": 1.07,
+    "epsYearAgo": 0.91,
+    "epsAnalysts": 34,
+    "epsGrowth": 10.4,
+    "epsCur": "USD",
+    "rev": 846871140,
+    "revAnalysts": 32,
+    "revYearAgo": 765000000,
+    "revGrowth": 10.7,
+    "revCur": "USD"
+   },
+   {
+    "period": "0y",
+    "endDate": "2027-01-31",
+    "eps": 3.99,
+    "epsLow": 3.96,
+    "epsHigh": 4.06,
+    "epsYearAgo": 3.5,
+    "epsAnalysts": 42,
+    "epsGrowth": 13.9,
+    "epsCur": "USD",
+    "rev": 3244231950,
+    "revAnalysts": 41,
+    "revYearAgo": 2919000000,
+    "revGrowth": 11.1,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1y",
+    "endDate": "2028-01-31",
+    "eps": 4.45,
+    "epsLow": 4.16,
+    "epsHigh": 5.82,
+    "epsYearAgo": 3.99,
+    "epsAnalysts": 43,
+    "epsGrowth": 11.8,
+    "epsCur": "USD",
+    "rev": 3604683370,
+    "revAnalysts": 42,
+    "revYearAgo": 3244231950,
+    "revGrowth": 11.1,
+    "revCur": "USD"
+   }
+  ],
+  "changes": [
+   {
+    "period": "0q",
+    "endDate": "2027-01-31",
+    "cur": "USD",
+    "now": 0.98,
+    "d7": 0.1,
+    "d30": -4.4,
+    "d90": -4.4,
+    "ago90": 1.03,
+    "up7": 0,
+    "up30": 0,
+    "down7": 40,
+    "down30": 40
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-04-30",
+    "cur": "USD",
+    "now": 1,
+    "d7": -0.3,
+    "d30": -0.3,
+    "d90": -0.3,
+    "ago90": 1.01,
+    "up7": 11,
+    "up30": 11,
+    "down7": 13,
+    "down30": 12
+   },
+   {
+    "period": "0y",
+    "endDate": "2027-01-31",
+    "cur": "USD",
+    "now": 3.99,
+    "d7": 0,
+    "d30": 1.4,
+    "d90": 1.5,
+    "ago90": 3.93,
+    "up7": 41,
+    "up30": 41,
+    "down7": 0,
+    "down30": 0
+   },
+   {
+    "period": "+1y",
+    "endDate": "2028-01-31",
+    "cur": "USD",
+    "now": 4.45,
+    "d7": 0,
+    "d30": 1.7,
+    "d90": 1.7,
+    "ago90": 4.38,
+    "up7": 33,
+    "up30": 34,
+    "down7": 6,
+    "down30": 6
+   }
+  ],
+  "surprises": [
+   {
+    "quarter": "2026-10-31",
+    "actual": 1.04,
+    "estimate": 0.93,
+    "surprisePct": 11.3,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-07-31",
+    "actual": 1.05,
+    "estimate": 0.96,
+    "surprisePct": 8.9,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-04-30",
+    "actual": 0.91,
+    "estimate": 0.85,
+    "surprisePct": 6.7,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-01-31",
+    "actual": 0.9,
+    "estimate": 0.85,
+    "surprisePct": 6.3,
+    "cur": "USD"
+   }
+  ],
+  "beats": 4,
+  "ratings": {
+   "upgrades": 0,
+   "downgrades": 1,
+   "initiations": 1,
+   "ptRaised": 45,
+   "ptLowered": 1,
+   "total": 54,
+   "recent": [
+    {
+     "date": "2026-12-11",
+     "firm": "Jefferies",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Raises",
+     "pt": 260,
+     "ptPrior": 250
+    },
+    {
+     "date": "2026-12-07",
+     "firm": "Mizuho",
+     "action": "main",
+     "from": "Neutral",
+     "to": "Neutral",
+     "ptAction": "Raises",
+     "pt": 230,
+     "ptPrior": 210
+    },
+    {
+     "date": "2026-12-03",
+     "firm": "Citigroup",
+     "action": "main",
+     "from": "Neutral",
+     "to": "Neutral",
+     "ptAction": "Raises",
+     "pt": 220,
+     "ptPrior": 215
+    },
+    {
+     "date": "2026-12-02",
+     "firm": "Canaccord Genuity",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Raises",
+     "pt": 215,
+     "ptPrior": 175
+    },
+    {
+     "date": "2026-12-02",
+     "firm": "Raymond James",
+     "action": "main",
+     "from": "Outperform",
+     "to": "Outperform",
+     "ptAction": "Raises",
+     "pt": 215,
+     "ptPrior": 185
+    },
+    {
+     "date": "2026-12-02",
+     "firm": "Macquarie",
+     "action": "main",
+     "from": "Outperform",
+     "to": "Outperform",
+     "ptAction": "Raises",
+     "pt": 245,
+     "ptPrior": 240
+    },
+    {
+     "date": "2026-12-02",
+     "firm": "Stifel",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Raises",
+     "pt": 225,
+     "ptPrior": 215
+    },
+    {
+     "date": "2026-12-02",
+     "firm": "Piper Sandler",
+     "action": "main",
+     "from": "Neutral",
+     "to": "Neutral",
+     "ptAction": "Raises",
+     "pt": 180,
+     "ptPrior": 160
+    },
+    {
+     "date": "2026-12-02",
+     "firm": "JP Morgan",
+     "action": "main",
+     "from": "Overweight",
+     "to": "Overweight",
+     "ptAction": "Raises",
+     "pt": 220,
+     "ptPrior": 214
+    },
+    {
+     "date": "2026-12-02",
+     "firm": "UBS",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Raises",
+     "pt": 230,
+     "ptPrior": 200
+    }
+   ]
+  },
+  "nextEarnings": {
+   "date": "2027-03-03",
+   "upcoming": true,
+   "estimated": true
+  }
+ },
+ "chart": {
+  "lastBar": "2026-12-15",
+  "numbers": {
+   "price": 206.54,
+   "ma20": 205.55,
+   "ma50": 203.09,
+   "ma150": 163.81,
+   "distMA50": 1.7,
+   "periodHigh": 244.99,
+   "pullbackFromHigh": -15.69,
+   "volRatio20": 0.55,
+   "dryUpRatio": 0.77
+  },
+  "last10": [
+   {
+    "d": "2026-12-02",
+    "o": 202.45,
+    "h": 216.82,
+    "l": 190,
+    "c": 210.34,
+    "v": 8313300,
+    "clsPos": 76,
+    "gapPct": -1.86
+   },
+   {
+    "d": "2026-12-03",
+    "o": 229.57,
+    "h": 244.99,
+    "l": 228.56,
+    "c": 232.17,
+    "v": 6010700,
+    "clsPos": 22,
+    "gapPct": 9.14
+   },
+   {
+    "d": "2026-12-04",
+    "o": 231.25,
+    "h": 238.89,
+    "l": 226.11,
+    "c": 228.41,
+    "v": 3301100,
+    "clsPos": 18,
+    "gapPct": -0.4
+   },
+   {
+    "d": "2026-12-07",
+    "o": 231.69,
+    "h": 231.69,
+    "l": 205.01,
+    "c": 208.74,
+    "v": 4700500,
+    "clsPos": 14,
+    "gapPct": 1.44
+   },
+   {
+    "d": "2026-12-08",
+    "o": 210.12,
+    "h": 232.27,
+    "l": 210.12,
+    "c": 223.47,
+    "v": 4689900,
+    "clsPos": 60,
+    "gapPct": 0.66
+   },
+   {
+    "d": "2026-12-09",
+    "o": 216.99,
+    "h": 221.71,
+    "l": 208.25,
+    "c": 208.56,
+    "v": 3229400,
+    "clsPos": 2,
+    "gapPct": -2.9
+   },
+   {
+    "d": "2026-12-10",
+    "o": 211.42,
+    "h": 213.48,
+    "l": 194.36,
+    "c": 196.28,
+    "v": 4282200,
+    "clsPos": 10,
+    "gapPct": 1.37
+   },
+   {
+    "d": "2026-12-11",
+    "o": 193.93,
+    "h": 199.98,
+    "l": 191.36,
+    "c": 195.5,
+    "v": 4154600,
+    "clsPos": 48,
+    "gapPct": -1.2
+   },
+   {
+    "d": "2026-12-14",
+    "o": 194,
+    "h": 205.8,
+    "l": 192.35,
+    "c": 196.33,
+    "v": 2309600,
+    "clsPos": 30,
+    "gapPct": -0.77
+   },
+   {
+    "d": "2026-12-15",
+    "o": 201.22,
+    "h": 209.77,
+    "l": 194.05,
+    "c": 206.54,
+    "v": 2296258,
+    "clsPos": 79,
+    "gapPct": 2.49
+   }
+  ],
+  "png3m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/OKTA-3m.png",
+  "png6m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/OKTA-6m.png"
+ },
+ "market": {
+  "verdict": "red",
+  "ko": "🔴 10일선이 20일선 아래 0일째(2026-12-15부터) — 새로 사지 않고, 들고 있는 것도 정리 검토",
+  "finraKo": "🟢 빚내서 산 주식(마진부채)이 1년 전보다 +12.1% — 정상 범위",
+  "finraLevel": "normal"
+ },
+ "nDeep": {
+  "nVerdict": "충족",
+  "headline": "OIG 신제품과 대형 고객이 수주잔고를 가속시켰지만 매출 증가율은 아직 10%대 초반",
+  "researchedOn": "2026-11-07"
+ }
+}
