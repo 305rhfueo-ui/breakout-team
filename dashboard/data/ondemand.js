@@ -1,6 +1,1278 @@
 window.ONDEMAND_DATA = {
   "items": [
     {
+      "ticker": "KOD",
+      "nameKo": "코디악 사이언시스",
+      "sector": "Healthcare",
+      "industry": "Biotechnology",
+      "industryRank": {
+        "frank": 1,
+        "frank25dChg": 2,
+        "headline": "대형 제약사의 인수 움직임과 신약 임상·실적 호재가 겹치며 바이오테크가 업종 순위 1위에 올랐다.",
+        "asOf": "2026-12-16"
+      },
+      "requestedOn": "2026-12-16",
+      "session": "2026-12-15",
+      "at": "2026-12-15T23:09:59.199Z",
+      "verdict": "조건부",
+      "verdictLine": "임상 네 번 성공으로 재료는 강하지만 시장이 빨간불이고 12월 15일 이미 피벗 123 을 넘어선 추격 구간이라 지금은 조건부다.",
+      "basis": [
+        {
+          "point": "12월 15일 Keyzelody 3상에서 24주 시력이 +15.2글자로 가짜주사 +2.2글자를 크게 앞섰다.",
+          "side": "for",
+          "checkRef": "n1"
+        },
+        {
+          "point": "상대강도가 6개월 기준 상위 0.14%이고 바이오테크 업종 순위가 1위다.",
+          "side": "for",
+          "checkRef": "CANSLIM:L"
+        },
+        {
+          "point": "2026-12-15 에 이미 피벗 123 을 넘어 지금 사는 것은 추격이다.",
+          "side": "against",
+          "checkRef": "차트:피벗 거리"
+        },
+        {
+          "point": "시장 판정이 빨간불이라 새로 사는 구간이 아니다.",
+          "side": "against",
+          "checkRef": "차트:시장"
+        }
+      ],
+      "conditions": [
+        "시장 판정이 빨간불에서 벗어나 10일선이 20일선 위로 복귀하는 것",
+        "12월 15일 저가 118.16을 지킨 채 피벗 123 위에서 거래량 20일 평균 2배 이상으로 마감하는 것",
+        "추격이 아닌 자리가 되도록 2주 이상 다시 쉬는 구간이 만들어지는 것",
+        "Zenkuda 3개 적응증 허가신청이 2026년 4분기 안에 접수됐다는 발표가 나오는 것"
+      ],
+      "invalidation": "12월 15일 저가 118.16 또는 예비 손절 116.22 아래에서 마감하면 이 판단은 틀린 것으로 본다. 새 주식 발행이 발표되는 경우도 같다.",
+      "dataLimits": "기관 보유 자료가 없고 SEC 분기 매출 자료가 잡히지 않아 체크표의 C·A 를 숫자로 다 세우지 못했다. 국내 증권사 리포트는 2026년 9월 30일 1건뿐이라 12월 임상 결과가 반영된 추정치는 없다.",
+      "verdictAdjusted": [
+        "근거 1개 삭제 — 가리키는 체크표·출처와 맞지 않음"
+      ],
+      "verdictOriginal": null,
+      "gates": {
+        "blocked": true,
+        "reasons": [
+          {
+            "key": "market_red",
+            "ko": "시장 판정이 빨간불이다 (신규 매수 금지 구간)"
+          },
+          {
+            "key": "post_breakout",
+            "ko": "이미 피벗 123 을 넘었다(2026-12-15) — 넘은 뒤에 사는 것은 추격이다"
+          }
+        ],
+        "asOf": {
+          "bar": "2026-12-15",
+          "market": "2026-12-15"
+        }
+      },
+      "setup": {
+        "state": "post",
+        "grade": "A",
+        "pivot": 123,
+        "stop": 116.22,
+        "distToPivotPct": 0.07,
+        "distToPivotAdr": 0.01,
+        "riskPerSharePct": 5.51,
+        "extensionAdr": 0.65,
+        "adrPct": 5.9,
+        "breakDate": "2026-12-15",
+        "chase": false,
+        "metrics": {
+          "baseBars": 13,
+          "baseWeeks": 2.6,
+          "depthPct": 14.1,
+          "priorMovePct": 312.6,
+          "higherLows": 1,
+          "contraction": 0.67,
+          "closeRange10Adr": 1.1,
+          "surf10": 0.15,
+          "surf20": 1.11,
+          "slope20": 1.8,
+          "baseLow": 105.63,
+          "lastSwingLow": 111.8
+        },
+        "reasons": [
+          "선행 상승 +313%",
+          "베이스 2.6주",
+          "깊이 14.1%",
+          "저점 상승 1회",
+          "진폭 0.67배 · 10일 종가폭 1.1 ADR",
+          "10일선 +0.2 ADR · 20일선 +1.1 ADR",
+          "20일선 기울기 +1.8%"
+        ],
+        "earnings": null
+      },
+      "checks": {
+        "qm": [
+          {
+            "item": "선행 상승",
+            "status": "충족",
+            "evidence": "선행 상승 313% · 기준 30%↑"
+          },
+          {
+            "item": "횡보 길이",
+            "status": "충족",
+            "evidence": "베이스 2.6주 · 기준 2~8주"
+          },
+          {
+            "item": "저점 높아짐",
+            "status": "충족",
+            "evidence": "저점 상승 1회 · 진폭 0.67배(1 미만이면 좁아짐)"
+          },
+          {
+            "item": "깊이",
+            "status": "충족",
+            "evidence": "베이스 깊이 14.1% · ADR 5.9%의 2.4배 · 선행 상승의 절반 156%"
+          },
+          {
+            "item": "이평선 위",
+            "status": "충족",
+            "evidence": "종가 123.09 · 20일선 112.65 · 50일선 102.59"
+          },
+          {
+            "item": "거래량 마름",
+            "status": "미충족",
+            "evidence": "최근 5일 거래량 = 20일 평균의 1.56배 · 기준 0.7 이하"
+          },
+          {
+            "item": "돌파 거래량",
+            "status": "충족",
+            "evidence": "2026-12-15 돌파봉 거래량 = 20일 평균의 4.65배 · 기준 2배"
+          },
+          {
+            "item": "피벗 거리",
+            "status": "미충족",
+            "evidence": "이미 2026-12-15 피벗 123 돌파 — 추격 구간"
+          },
+          {
+            "item": "손절 폭",
+            "status": "충족",
+            "evidence": "예비 손절 폭 5.51% · ADR 5.9%"
+          },
+          {
+            "item": "10일선 이격",
+            "status": "충족",
+            "evidence": "10일선 위 0.7 ADR · 기준 2 ADR 이하"
+          },
+          {
+            "item": "시장",
+            "status": "미충족",
+            "evidence": "한별 판정 빨강"
+          }
+        ],
+        "canslim": [
+          {
+            "item": "C 최근 분기 이익",
+            "status": "확인 불가",
+            "evidence": "분기 이익 자료 없음"
+          },
+          {
+            "item": "A 연간 이익 성장",
+            "status": "확인 불가",
+            "evidence": "최근 분기 이익 자료가 3개 미만 — 3년 추세·ROE 자료 없음"
+          },
+          {
+            "item": "N 신제품·신서비스",
+            "status": "확인 불가",
+            "evidence": "N 분석 대기 — N 심층분석이 회사 공시 원문(실적 보도자료·10-Q 경영진 설명)으로 신제품·신서비스와 그 매출·이익 영향을 조사한다 · 참고: 52주 고점의 91%"
+          },
+          {
+            "item": "S 수급",
+            "status": "충족",
+            "evidence": "최근 5일 거래량 1.56배(20일 평균 대비) · 오늘 거래대금 4.28배(상승일) · 상장주식 65M주(한국투자증권) · 유통주식은 확인 불가"
+          },
+          {
+            "item": "L 주도주",
+            "status": "충족",
+            "evidence": "상대강도 상위 1M 1.85% · 3M 0.14% · 6M 0.14% · 기준 상위 20%"
+          },
+          {
+            "item": "I 기관 보유",
+            "status": "확인 불가",
+            "evidence": "기관 보유 자료를 받지 않는다"
+          },
+          {
+            "item": "M 시장 방향",
+            "status": "미충족",
+            "evidence": "한별 판정 빨강"
+          }
+        ]
+      },
+      "kis": {
+        "ticker": "KOD",
+        "fetchedAt": "2026-12-16",
+        "source": "한국투자증권 Open API",
+        "per": 28.9,
+        "pbr": 603.58,
+        "eps": 4.08,
+        "bps": 0.2,
+        "shares": 65395600,
+        "marketCapM": 7717,
+        "high52": 135,
+        "high52Date": "2026-12-15",
+        "low52": 20.88,
+        "low52Date": "2026-02-05",
+        "last": 118,
+        "prevClose": 119.04,
+        "nameKo": "코디악 사이언시스",
+        "nameEn": "KODIAK SCIENCES INC",
+        "listedOn": "2018-10-03",
+        "exchange": "나스닥",
+        "listedShares": 65395600
+      },
+      "estimates": {
+        "ticker": "KOD",
+        "url": "https://finance.yahoo.com/quote/KOD/analysis/",
+        "fetchedAt": "2026-12-16",
+        "source": "Yahoo Finance",
+        "periods": [
+          {
+            "period": "0q",
+            "endDate": "2026-12-31",
+            "eps": -0.99,
+            "epsLow": -1.08,
+            "epsHigh": -0.89,
+            "epsYearAgo": -1.04,
+            "epsAnalysts": 5,
+            "epsGrowth": 5.3,
+            "epsCur": "USD",
+            "rev": 0,
+            "revAnalysts": 3,
+            "revYearAgo": 0,
+            "revGrowth": 0,
+            "revCur": "USD"
+          },
+          {
+            "period": "+1q",
+            "endDate": "2027-03-31",
+            "eps": -1.08,
+            "epsLow": -1.08,
+            "epsHigh": -1.08,
+            "epsYearAgo": -0.94,
+            "epsAnalysts": 1,
+            "epsGrowth": -14.9,
+            "epsCur": "USD",
+            "rev": 0,
+            "revAnalysts": 0,
+            "revYearAgo": null,
+            "revGrowth": null,
+            "revCur": null
+          },
+          {
+            "period": "0y",
+            "endDate": "2026-12-31",
+            "eps": -4.03,
+            "epsLow": -4.12,
+            "epsHigh": -3.91,
+            "epsYearAgo": -4.32,
+            "epsAnalysts": 5,
+            "epsGrowth": 6.8,
+            "epsCur": "USD",
+            "rev": 0,
+            "revAnalysts": 4,
+            "revYearAgo": 0,
+            "revGrowth": 0,
+            "revCur": "USD"
+          },
+          {
+            "period": "+1y",
+            "endDate": "2027-12-31",
+            "eps": -3.5,
+            "epsLow": -4.47,
+            "epsHigh": -1.98,
+            "epsYearAgo": -4.03,
+            "epsAnalysts": 4,
+            "epsGrowth": 13,
+            "epsCur": "USD",
+            "rev": 49263670,
+            "revAnalysts": 5,
+            "revYearAgo": 0,
+            "revGrowth": 0,
+            "revCur": "USD"
+          }
+        ],
+        "changes": [
+          {
+            "period": "0q",
+            "endDate": "2026-12-31",
+            "cur": "USD",
+            "now": -0.99,
+            "d7": -0.8,
+            "d30": -0.1,
+            "d90": 0.3,
+            "ago90": -0.99,
+            "up7": 0,
+            "up30": 1,
+            "down7": 1,
+            "down30": 2
+          },
+          {
+            "period": "+1q",
+            "endDate": "2027-03-31",
+            "cur": "USD",
+            "now": -1.08,
+            "d7": null,
+            "d30": 6.9,
+            "d90": null,
+            "ago90": 0,
+            "up7": 0,
+            "up30": 0,
+            "down7": 0,
+            "down30": 0
+          },
+          {
+            "period": "0y",
+            "endDate": "2026-12-31",
+            "cur": "USD",
+            "now": -4.03,
+            "d7": -0.2,
+            "d30": -1.1,
+            "d90": -1,
+            "ago90": -3.99,
+            "up7": 0,
+            "up30": 1,
+            "down7": 1,
+            "down30": 3
+          },
+          {
+            "period": "+1y",
+            "endDate": "2027-12-31",
+            "cur": "USD",
+            "now": -3.5,
+            "d7": -0.1,
+            "d30": -1.9,
+            "d90": 6.5,
+            "ago90": -3.75,
+            "up7": 0,
+            "up30": 2,
+            "down7": 1,
+            "down30": 2
+          }
+        ],
+        "surprises": [
+          {
+            "quarter": "2026-09-30",
+            "actual": -1.05,
+            "estimate": -1.01,
+            "surprisePct": -3.9,
+            "cur": "USD"
+          },
+          {
+            "quarter": "2026-06-30",
+            "actual": -1.05,
+            "estimate": -0.96,
+            "surprisePct": -9.9,
+            "cur": "USD"
+          },
+          {
+            "quarter": "2026-03-31",
+            "actual": -0.94,
+            "estimate": -1.01,
+            "surprisePct": 7.1,
+            "cur": "USD"
+          },
+          {
+            "quarter": "2025-12-31",
+            "actual": -1.04,
+            "estimate": -1.05,
+            "surprisePct": 1.3,
+            "cur": "USD"
+          }
+        ],
+        "beats": 2,
+        "ratings": {
+          "upgrades": 0,
+          "downgrades": 0,
+          "initiations": 0,
+          "ptRaised": 7,
+          "ptLowered": 0,
+          "total": 8,
+          "recent": [
+            {
+              "date": "2026-12-04",
+              "firm": "HC Wainwright & Co.",
+              "action": "main",
+              "from": "Buy",
+              "to": "Buy",
+              "ptAction": "Raises",
+              "pt": 130,
+              "ptPrior": 126
+            },
+            {
+              "date": "2026-11-19",
+              "firm": "JP Morgan",
+              "action": "main",
+              "from": "Overweight",
+              "to": "Overweight",
+              "ptAction": "Raises",
+              "pt": 128,
+              "ptPrior": 124
+            },
+            {
+              "date": "2026-11-13",
+              "firm": "UBS",
+              "action": "main",
+              "from": "Buy",
+              "to": "Buy",
+              "ptAction": "Raises",
+              "pt": 150,
+              "ptPrior": 120
+            },
+            {
+              "date": "2026-10-12",
+              "firm": "HC Wainwright & Co.",
+              "action": "main",
+              "from": "Buy",
+              "to": "Buy",
+              "ptAction": "Raises",
+              "pt": 126,
+              "ptPrior": 96
+            },
+            {
+              "date": "2026-09-28",
+              "firm": "LifeSci Capital",
+              "action": "main",
+              "from": "Outperform",
+              "to": "Outperform",
+              "ptAction": "Raises",
+              "pt": 145,
+              "ptPrior": 85
+            },
+            {
+              "date": "2026-09-28",
+              "firm": "UBS",
+              "action": "main",
+              "from": "Buy",
+              "to": "Buy",
+              "ptAction": "Raises",
+              "pt": 120,
+              "ptPrior": 80
+            },
+            {
+              "date": "2026-09-28",
+              "firm": "HC Wainwright & Co.",
+              "action": "main",
+              "from": "Buy",
+              "to": "Buy",
+              "ptAction": "Raises",
+              "pt": 96,
+              "ptPrior": 58
+            },
+            {
+              "date": "2026-09-17",
+              "firm": "HC Wainwright & Co.",
+              "action": "reit",
+              "from": "Buy",
+              "to": "Buy",
+              "ptAction": "Maintains",
+              "pt": 58,
+              "ptPrior": 58
+            }
+          ]
+        },
+        "nextEarnings": {
+          "date": "2027-03-30",
+          "upcoming": true,
+          "estimated": true
+        }
+      },
+      "cnbc": [],
+      "detail": {
+        "fetchedAt": "2026-12-16",
+        "nameKo": "코디악 사이언시스",
+        "nameEn": "KODIAK SCIENCES INC",
+        "financialsError": "매출 태그 없음",
+        "news": {
+          "items": [
+            {
+              "title": "Kodiak's Keyzelody Meets Phase 3 Endpoints In Macular Edema Study; Stock Up",
+              "url": "https://www.nasdaq.com/articles/kodiaks-keyzelody-meets-phase-3-endpoints-macular-edema-study-stock",
+              "date": "2026-12-15",
+              "publisher": "RTTNews"
+            },
+            {
+              "title": "Kodiak Sciences Inc. Reports Resignation of Director Richard S. Levy, M.D.",
+              "url": "https://www.nasdaq.com/articles/kodiak-sciences-inc-reports-resignation-director-richard-s-levy-md",
+              "date": "2026-12-11",
+              "publisher": "Fintel"
+            },
+            {
+              "title": "Kodiak Sciences Inc. Reports Third Quarter 2026 Financial Results and Business Highlights",
+              "url": "https://www.nasdaq.com/articles/kodiak-sciences-inc-reports-third-quarter-2026-financial-results-and-business-highlights",
+              "date": "2026-11-13",
+              "publisher": "Fintel"
+            },
+            {
+              "title": "Can Zenkuda's Multi-Indication Potential Drive KOD Stock Higher?",
+              "url": "https://www.nasdaq.com/articles/can-zenkudas-multi-indication-potential-drive-kod-stock-higher",
+              "date": "2026-10-19",
+              "publisher": "Zacks"
+            },
+            {
+              "title": "Kodiak Sciences Consensus Price Target Increased by 65.16% to $117.50",
+              "url": "https://www.nasdaq.com/articles/kodiak-sciences-consensus-price-target-increased-6516-11750",
+              "date": "2026-10-02",
+              "publisher": "Fintel"
+            },
+            {
+              "title": "Kodiak Sciences’ Two Wet AMD Treatments Match Aflibercept in Phase III Study",
+              "url": "https://www.nasdaq.com/articles/kodiak-sciences-two-wet-amd-treatments-match-aflibercept-phase-iii-study",
+              "date": "2026-10-02",
+              "publisher": "MarketBeat"
+            },
+            {
+              "title": "Show Me The Money: Kodiak Sciences Shares Deliver More Than 500% Return In Just Over A Year",
+              "url": "https://www.nasdaq.com/articles/show-me-money-kodiak-sciences-shares-deliver-more-500-return-just-over-year",
+              "date": "2026-10-02",
+              "publisher": "RTTNews"
+            }
+          ]
+        },
+        "filings": [
+          {
+            "form": "8-K",
+            "filingDate": "2026-12-11",
+            "itemsKo": [
+              "임원 변동"
+            ],
+            "isEarnings": false,
+            "url": "https://www.sec.gov/Archives/edgar/data/1468748/000119312526494471/d162426d8k.htm"
+          },
+          {
+            "form": "8-K",
+            "filingDate": "2026-11-12",
+            "itemsKo": [
+              "실적 발표",
+              "재무제표·첨부"
+            ],
+            "isEarnings": true,
+            "url": "https://www.sec.gov/Archives/edgar/data/1468748/000119312526458248/kod-20261112.htm"
+          },
+          {
+            "form": "8-K",
+            "filingDate": "2026-09-28",
+            "itemsKo": [
+              "기타 중요사건",
+              "재무제표·첨부"
+            ],
+            "isEarnings": false,
+            "url": "https://www.sec.gov/Archives/edgar/data/1468748/000119312526403481/d185059d8k.htm"
+          },
+          {
+            "form": "8-K",
+            "filingDate": "2026-08-13",
+            "itemsKo": [
+              "실적 발표",
+              "재무제표·첨부"
+            ],
+            "isEarnings": true,
+            "url": "https://www.sec.gov/Archives/edgar/data/1468748/000119312526349107/kod-20260813.htm"
+          },
+          {
+            "form": "8-K",
+            "filingDate": "2026-06-04",
+            "itemsKo": [
+              "주주총회 표결"
+            ],
+            "isEarnings": false,
+            "url": "https://www.sec.gov/Archives/edgar/data/1468748/000119312526257766/d146405d8k.htm"
+          },
+          {
+            "form": "8-K",
+            "filingDate": "2026-05-07",
+            "itemsKo": [
+              "실적 발표",
+              "재무제표·첨부"
+            ],
+            "isEarnings": true,
+            "url": "https://www.sec.gov/Archives/edgar/data/1468748/000119312526211811/kod-20260507.htm"
+          }
+        ],
+        "krReports": {
+          "total": 1,
+          "reports": [
+            {
+              "date": "2026-09-30",
+              "broker": "키움증권",
+              "analyst": "허혜민",
+              "title": "[코디악 사이언시스 (NAS:KOD)] 6개월 지속성으로 높아진 안과 치료의 기준",
+              "summary": "- Zenkuda가 습성 황반변성 3상에서 환자 54%에 6개월에 1회 투여하며 아일리아 대비 비열등 입증하며 주가 약 170% 상승- wAMD, 당뇨병망막병증(DR), 망막정맥폐쇄(RVO) 3개 적응증 4Q26 신약 신청(BLA)- 다만 2Q26말 현금은 $125.9M으로 상업화 전 증자 가능성 높음",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmcqgclimxgqmkgcgxegex.pdf",
+              "pages": "5"
+            }
+          ]
+        }
+      },
+      "rank": {
+        "m1": 1.85,
+        "m3": 0.14,
+        "m6": 0.14
+      },
+      "yahooNews": [
+        {
+          "title": "Kodiak Sciences Soars 6% on Pivotal Phase 3 Win for Eye Drug Keyzelody: “Fast and Powerful”",
+          "url": "https://finance.yahoo.com/healthcare/articles/kodiak-sciences-soars-6-pivotal-145201021.html",
+          "date": "2026-12-15",
+          "publisher": "TIKR",
+          "via": "Yahoo"
+        },
+        {
+          "title": "Kodiak Sciences Shares Rise 14% as Keyzelody Meets Primary and Secondary Endpoints in Phase 3 Trial",
+          "url": "https://finance.yahoo.com/healthcare/articles/kodiak-sciences-shares-rise-14-140007433.html",
+          "date": "2026-12-15",
+          "publisher": "InvestorsHub",
+          "via": "Yahoo"
+        },
+        {
+          "title": "KOD Stock On Track To Hit Over 5-Year High After Kodiak Sciences Scores ‘Fourth Major Phase 3 Win’ Of 2026",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/kod-stock-track-hit-over-134115320.html",
+          "date": "2026-12-15",
+          "publisher": "Stocktwits",
+          "via": "Yahoo"
+        },
+        {
+          "title": "Sector Update: Healthcare",
+          "url": "https://finance.yahoo.com/healthcare/articles/sector-healthcare-132835919.html",
+          "date": "2026-12-15",
+          "publisher": "MT Newswires",
+          "via": "Yahoo"
+        },
+        {
+          "title": "Kodiak Sciences jumps 14% after Keyzelody meets Phase 3 trial goals",
+          "url": "https://finance.yahoo.com/healthcare/articles/kodiak-sciences-jumps-14-keyzelody-124629344.html",
+          "date": "2026-12-15",
+          "publisher": "Investing.com",
+          "via": "Yahoo"
+        },
+        {
+          "title": "Kodiak Sciences Says Keyzelody Meets Primary Endpoint in Late-Stage MESI Diseases Trial; Shares Up Pre-Bell",
+          "url": "https://finance.yahoo.com/healthcare/articles/kodiak-sciences-says-keyzelody-meets-122348042.html",
+          "date": "2026-12-15",
+          "publisher": "MT Newswires",
+          "via": "Yahoo"
+        }
+      ],
+      "teamView": {
+        "seojun": {
+          "asOf": "2026-12-16",
+          "grade": "A",
+          "state": "post",
+          "watch": false,
+          "blocked": null,
+          "distToPivotPct": 0.07
+        },
+        "doyun": {
+          "lists": [
+            "RS(1MO)",
+            "RS(3MO)",
+            "RS(6MO)",
+            "RS(1~6MO)"
+          ],
+          "lead": "KOD는 9월 말 습성 황반변성 3상 임상에서 기존 표준 약(아일리아)과 효과가 비슷하다는 결과가 나오며 급등했다. 증권사들이 목표주가를 크게 올렸고 3개 적응증의 신약 신청이 올해 4분기로 잡혀 있다. 다만 현금이 넉넉하지 않아 증자(새 주식 발행) 소식이 나오면 이야기가 흔들릴 수 있다.",
+          "researchedOn": "2026-12-15"
+        },
+        "jaemin": {
+          "category": "바이오·FDA·임상",
+          "why": "12월 15일 눈 질환 신약 Keyzelody의 3상 시험 성공이 발표되면서 거래량이 평소의 4배 넘게 터졌다. 발표 당일 주가가 한때 14% 올랐고, 올해 네 번째 3상 성공이 겹쳐 매수가 몰렸다.",
+          "researchedOn": "2026-12-16"
+        },
+        "holding": null
+      },
+      "market": {
+        "verdict": "red",
+        "ko": "🔴 10일선이 20일선 아래 0일째(2026-12-15부터) — 새로 사지 않고, 들고 있는 것도 정리 검토",
+        "finra": "normal",
+        "finraKo": "🟢 빚내서 산 주식(마진부채)이 1년 전보다 +12.1% — 정상 범위"
+      },
+      "verified": {
+        "checked": 6,
+        "ok": 24,
+        "unverified": 0,
+        "dead": 0,
+        "stripped": 5
+      },
+      "numberCut": 6,
+      "deep": {
+        "status": "done",
+        "ticker": "KOD",
+        "company": "코디악 사이언시스는 눈 안쪽 망막 질환을 치료하는 주사제를 개발하는 미국 바이오 회사다. 주력 후보는 습성 황반변성·당뇨망막병증·망막정맥폐쇄에 쓰는 Zenkuda와 염증성 황반부종에 쓰는 Keyzelody(KSI-101)다. 아직 허가받아 파는 약이 없어 매출이 없고, 돈은 전부 임상 개발에 쓰고 있다.",
+        "lead": "코디악은 올해 안과 3상 임상을 네 번 성공시키며 3개월 새 주가가 313% 오른 바이오 종목이다. 12월 15일 Keyzelody 3상에서 24주 시력이 +15.2글자로 가짜주사(+2.2글자)를 크게 앞섰고, 주력 약 Zenkuda는 3개 적응증 허가신청이 4분기로 잡혀 있다. 가장 큰 걱정은 돈이다 — 매출이 없는데 3분기에만 6,620만 달러를 잃었고 9월 말 현금은 8,870만 달러뿐이다. 새 주식을 찍는다는 발표가 나오거나 12월 15일 저가 118.16 아래로 밀리면 이 그림은 다시 봐야 한다.",
+        "newsNarrative": "12월 15일 염증성 황반부종 신약 Keyzelody의 3상 결과가 나오면서 주가가 장중 14% 뛰었다. 24주 시력 개선이 +15.2글자로 가짜주사 +2.2글자를 크게 앞섰고, 회사 대표는 올해 네 번째 대형 3상 성공이라고 밝혔다. 앞서 9월 말에는 주력 약 Zenkuda가 6개월 간격 투여로 기존 표준약과 비슷한 효과를 내며 주가가 약 170% 올랐다. 회사는 이 결과들을 모아 3개 적응증 허가신청을 2026년 4분기에 내겠다고 밝혔다.",
+        "recentNews": [
+          {
+            "id": "n1",
+            "statement": "12월 15일 Keyzelody(KSI-101) 3상 PEAK 시험에서 24주 시력 개선이 5mg +15.2글자·10mg +12.3글자로 가짜주사 +2.2글자를 앞서며 1차 평가지표를 충족했다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Keyzelody™ (KSI-101) Meets Primary and Key Secondary Endpoints in Phase 3 PEAK Study in Patients with Macular Edema Secondary to Inflammation (MESI)",
+                "publisher": "PR Newswire(야후 파이낸스)",
+                "url": "https://finance.yahoo.com/healthcare/articles/keyzelody-ksi-101-meets-primary-114200049.html",
+                "date": "2026-12-15",
+                "quote": "The primary endpoint of mean change in best-corrected visual acuity from baseline, averaged over Weeks 20 and 24, was met with Keyzelody 5 mg (p<0.0001 vs. sham) and 10 mg (p<0.0001 vs. sham). At Week 24, gains were +15.2 letters and +12.3 letters, respectively (vs. 2.2 letters with sham).",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "n2",
+            "statement": "회사 대표는 이번 결과를 올해 네 번째 대형 3상 성공이라고 밝혔다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Keyzelody™ (KSI-101) Meets Primary and Key Secondary Endpoints in Phase 3 PEAK Study in Patients with Macular Edema Secondary to Inflammation (MESI)",
+                "publisher": "PR Newswire(야후 파이낸스)",
+                "url": "https://finance.yahoo.com/healthcare/articles/keyzelody-ksi-101-meets-primary-114200049.html",
+                "date": "2026-12-15",
+                "quote": "This has been an exceptional year for Kodiak. With these phenomenal results in PEAK, we close the year with a fourth major Phase 3 win.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "n3",
+            "statement": "발표 당일 주가는 장중 14% 올랐다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Kodiak Sciences Shares Rise 14% as Keyzelody Meets Primary and Secondary Endpoints in Phase 3 Trial",
+                "publisher": "InvestorsHub(야후 파이낸스)",
+                "url": "https://finance.yahoo.com/healthcare/articles/kodiak-sciences-shares-rise-14-140007433.html",
+                "date": "2026-12-15",
+                "quote": "Kodiak Sciences Shares Rise 14% as Keyzelody Meets Primary and Secondary Endpoints in Phase 3 Trial",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "n4",
+            "statement": "Keyzelody의 다음 3상 결과는 2027년 2분기로 예정돼 있어 이번 발표로 임상이 끝난 것은 아니다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Keyzelody™ (KSI-101) Meets Primary and Key Secondary Endpoints in Phase 3 PEAK Study in Patients with Macular Edema Secondary to Inflammation (MESI)",
+                "publisher": "PR Newswire(야후 파이낸스)",
+                "url": "https://finance.yahoo.com/healthcare/articles/keyzelody-ksi-101-meets-primary-114200049.html",
+                "date": "2026-12-15",
+                "quote": "Topline results for Pivotal Analysis 2 (PEAK+PINNACLE) are expected in 2Q 2027.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "n5",
+            "statement": "근거 없음(출처에 없는 숫자라 제거됨)",
+            "evidence_level": "no_source",
+            "sources": [
+              {
+                "title": "Kodiak Sciences Announces Recent Business Highlights and Third Quarter 2026 Financial Results (8-K 첨부 EX-99.1)",
+                "publisher": "미국 증권거래위원회(SEC)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1468748/000119312526458248/kod-ex99_1.htm",
+                "date": "2026-11-12",
+                "quote": "Kodiak ended the third quarter of 2026 with $88.7 million of cash and cash equivalents.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ],
+            "statementOriginal": "11월 12일 공시한 3분기 실적에서 9월 말 현금은 8,870만 달러, 분기 순손실은 6,620만 달러(주당 1.05달러)였다.",
+            "stripped": true
+          },
+          {
+            "id": "n6",
+            "statement": "근거 없음(출처에 없는 숫자라 제거됨)",
+            "evidence_level": "no_source",
+            "sources": [
+              {
+                "title": "Kodiak Sciences Announces Recent Business Highlights and Third Quarter 2026 Financial Results (8-K 첨부 EX-99.1)",
+                "publisher": "미국 증권거래위원회(SEC)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1468748/000119312526458248/kod-ex99_1.htm",
+                "date": "2026-11-12",
+                "quote": "We are planning to submit a three-indication (wet AMD, DR, and RVO) biologics license application (\"BLA\") for Zenkuda in the fourth quarter of 2026.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ],
+            "statementOriginal": "회사는 Zenkuda의 습성 황반변성·당뇨망막병증·망막정맥폐쇄 3개 적응증 허가신청(BLA)을 2026년 4분기에 내겠다고 밝혔다.",
+            "stripped": true
+          }
+        ],
+        "financialsNarrative": "코디악은 아직 파는 약이 없어 매출이 없고, 돈은 연구개발로만 나간다. 2026년 3분기 순손실은 6,620만 달러(주당 1.05달러)였고, 연구개발비는 5,830만 달러로 1년 전 5,050만 달러보다 늘었다. 9월 말 현금은 8,870만 달러이고 회사는 이 돈이 2027년까지 버틴다고 밝혔다.",
+        "financials": {
+          "revenueTrend": [
+            {
+              "id": "f1",
+              "statement": "회사는 아직 허가받은 약이 없는 상업화 전 단계로 제품 매출이 없다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "Kodiak Sciences Announces Pricing of Upsized Public Offering of Common Stock",
+                  "publisher": "PR Newswire",
+                  "url": "https://prnewswire.com/news-releases/kodiak-sciences-announces-pricing-of-upsized-public-offering-of-common-stock-302644213.html",
+                  "date": "2025-12-16",
+                  "quote": "Kodiak Sciences Inc. (Nasdaq: KOD), a precommercial retina focused biotechnology company committed to researching, developing and commercializing transformative therapeutics, today announced the pricing of an upsized underwritten public offering of 6,956,522 shares of its common stock at a price to the public of $23.00 per share.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "profitTrend": [
+            {
+              "id": "f2",
+              "statement": "2026년 3분기 순손실은 6,620만 달러, 주당 1.05달러였다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "Kodiak Sciences Announces Recent Business Highlights and Third Quarter 2026 Financial Results (8-K 첨부 EX-99.1)",
+                  "publisher": "미국 증권거래위원회(SEC)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1468748/000119312526458248/kod-ex99_1.htm",
+                  "date": "2026-11-12",
+                  "quote": "Net loss for the third quarter of 2026 was $66.2 million, or $1.05 per share on a basic and diluted basis.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "f3",
+              "statement": "임상이 늘면서 3분기 연구개발비가 5,830만 달러로 1년 전 5,050만 달러보다 커졌고, 손실 폭도 같이 벌어졌다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "Kodiak Sciences Announces Recent Business Highlights and Third Quarter 2026 Financial Results (8-K 첨부 EX-99.1)",
+                  "publisher": "미국 증권거래위원회(SEC)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1468748/000119312526458248/kod-ex99_1.htm",
+                  "date": "2026-11-12",
+                  "quote": "Research and development (R&D) expenses were $58.3 million for the third quarter of 2026, as compared to $50.5 million for the third quarter of 2025.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "guidance": [
+            {
+              "id": "f4",
+              "statement": "회사는 보유 현금이 2027년까지의 계획된 활동을 지탱한다고 밝혔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "Kodiak Sciences Announces Recent Business Highlights and Third Quarter 2026 Financial Results (8-K 첨부 EX-99.1)",
+                  "publisher": "미국 증권거래위원회(SEC)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1468748/000119312526458248/kod-ex99_1.htm",
+                  "date": "2026-11-12",
+                  "quote": "We expect that our current cash and cash equivalents will support our current and planned operations into 2027.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "f5",
+              "statement": "Keyzelody의 PEAK 시험 첫 300명 등록이 끝나 12월 결과 발표 일정을 지키겠다고 밝혔고, 실제로 12월 15일에 나왔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "Kodiak Sciences Announces Recent Business Highlights and Third Quarter 2026 Financial Results (8-K 첨부 EX-99.1)",
+                  "publisher": "미국 증권거래위원회(SEC)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1468748/000119312526458248/kod-ex99_1.htm",
+                  "date": "2026-11-12",
+                  "quote": "Enrollment of the first 300-patient cohort in the PEAK trial supporting Pivotal Analysis 1 has completed and topline results remain on track for a December 2026 release.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "estimateRevisions": {
+            "direction": "mixed",
+            "claims": [
+              {
+                "id": "f6",
+                "statement": "9월 말 3상 성공 뒤 증권사 목표주가 평균이 117.50달러로 65.16% 올랐다.",
+                "evidence_level": "sourced",
+                "sources": [
+                  {
+                    "title": "Kodiak Sciences Consensus Price Target Increased by 65.16% to $117.50",
+                    "publisher": "Fintel(나스닥)",
+                    "url": "https://www.nasdaq.com/articles/kodiak-sciences-consensus-price-target-increased-6516-11750",
+                    "date": "2026-10-02",
+                    "quote": "Kodiak Sciences Consensus Price Target Increased by 65.16% to $117.50",
+                    "verified": "ok",
+                    "httpStatus": 200
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "estimatesNarrative": "애널리스트들은 최근 목표주가를 7번 올렸고 내린 곳은 없지만, 손실 전망 자체는 조금씩 더 나빠지고 있다. 2026년 주당손실 전망은 -4.03달러로 30일 전보다 1.1% 내려갔고 2027년 전망도 30일 새 1.9% 내려갔다. 매출 추정은 2027년 4,926만 달러(애널리스트 5명)로, 허가가 나야 생기는 첫 매출이라 임상·허가 일정에 그대로 달려 있다.",
+        "newDrivers": [
+          {
+            "what": "Keyzelody(KSI-101) — 염증으로 생긴 황반부종(MESI)에 눈 안으로 주사하는 신약 후보",
+            "kind": "product",
+            "stage": "발표만",
+            "since": "2026-12-15",
+            "basis": [
+              {
+                "id": "d1",
+                "statement": "12월 15일 3상 PEAK 시험에서 24주 시력 개선이 5mg +15.2글자·10mg +12.3글자로 가짜주사 +2.2글자를 앞서며 1차 평가지표를 충족했다.",
+                "evidence_level": "sourced",
+                "sources": [
+                  {
+                    "title": "Keyzelody™ (KSI-101) Meets Primary and Key Secondary Endpoints in Phase 3 PEAK Study in Patients with Macular Edema Secondary to Inflammation (MESI)",
+                    "publisher": "PR Newswire(야후 파이낸스)",
+                    "url": "https://finance.yahoo.com/healthcare/articles/keyzelody-ksi-101-meets-primary-114200049.html",
+                    "date": "2026-12-15",
+                    "quote": "The primary endpoint of mean change in best-corrected visual acuity from baseline, averaged over Weeks 20 and 24, was met with Keyzelody 5 mg (p<0.0001 vs. sham) and 10 mg (p<0.0001 vs. sham). At Week 24, gains were +15.2 letters and +12.3 letters, respectively (vs. 2.2 letters with sham).",
+                    "verified": "ok",
+                    "httpStatus": 200
+                  }
+                ]
+              },
+              {
+                "id": "d2",
+                "statement": "망막 두께도 5mg -243마이크론·10mg -236마이크론 줄어 가짜주사 -35마이크론과 차이가 컸다.",
+                "evidence_level": "sourced",
+                "sources": [
+                  {
+                    "title": "Keyzelody™ (KSI-101) Meets Primary and Key Secondary Endpoints in Phase 3 PEAK Study in Patients with Macular Edema Secondary to Inflammation (MESI)",
+                    "publisher": "PR Newswire(야후 파이낸스)",
+                    "url": "https://finance.yahoo.com/healthcare/articles/keyzelody-ksi-101-meets-primary-114200049.html",
+                    "date": "2026-12-15",
+                    "quote": "Keyzelody 5 mg (p<0.0001 vs. sham) and 10 mg (p<0.0001 vs. sham), achieving a -243 micron and -236 micron improvement at Week 24, respectively (vs. -35 microns with sham).",
+                    "verified": "ok",
+                    "httpStatus": 200
+                  }
+                ]
+              }
+            ],
+            "revenueImpact": [],
+            "profitImpact": [],
+            "expectedGrowth": [],
+            "counter": [
+              {
+                "id": "d3",
+                "statement": "두 번째 3상 묶음 결과가 2027년 2분기에 남아 있어 그 결과가 나빠지면 기대가 꺾인다.",
+                "evidence_level": "sourced",
+                "sources": [
+                  {
+                    "title": "Keyzelody™ (KSI-101) Meets Primary and Key Secondary Endpoints in Phase 3 PEAK Study in Patients with Macular Edema Secondary to Inflammation (MESI)",
+                    "publisher": "PR Newswire(야후 파이낸스)",
+                    "url": "https://finance.yahoo.com/healthcare/articles/keyzelody-ksi-101-meets-primary-114200049.html",
+                    "date": "2026-12-15",
+                    "quote": "Topline results for Pivotal Analysis 2 (PEAK+PINNACLE) are expected in 2Q 2027.",
+                    "verified": "ok",
+                    "httpStatus": 200
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "what": "Zenkuda(tarcocimab tedromer) — 환자 절반이 6개월에 한 번만 맞으면 되는 습성 황반변성 치료제, 3개 적응증 허가신청 예정",
+            "kind": "product",
+            "stage": "발표만",
+            "since": "2026-09-28",
+            "basis": [
+              {
+                "id": "d4",
+                "statement": "9월 말 3상에서 환자 54%가 6개월에 한 번 투여로 효과를 유지했고, 48주 시력 개선은 +7.2글자로 기존 표준약 아일리아 +7.6글자와 비슷했다.",
+                "evidence_level": "sourced",
+                "sources": [
+                  {
+                    "title": "[코디악 사이언시스 (NAS:KOD)] 6개월 지속성으로 높아진 안과 치료의 기준",
+                    "publisher": "키움증권(연합인포맥스)",
+                    "url": "https://rreport.einfomax.co.kr/report/eqmcqgclimxgqmkgcgxegex.pdf",
+                    "date": "2026-09-30",
+                    "quote": "48 주차 시력개선 정도는 +7.2 글자로 아일리아 +7.6 글자와 유사해 비열등성을 충족했다. 망막의 부종 정도를 보여주는 중심망막두께(CST) 감소 역시 각각 -132µm, -138µm 로 유사했다. 특히 초기 치료부터 시력 개선과 망막 부종 감소가 아일리아와 거의 비슷하게 나타나 빠른 치료 효과도 확인했다. 가장 주목할 점은 환자의 54%가 6 개월에 한 번만 투여해도 치료 효과를 유지했다는 점이다.",
+                    "verified": "ok",
+                    "httpStatus": 200
+                  }
+                ]
+              },
+              {
+                "id": "d5",
+                "statement": "근거 없음(출처에 없는 숫자라 제거됨)",
+                "evidence_level": "no_source",
+                "sources": [
+                  {
+                    "title": "Kodiak Sciences Announces Recent Business Highlights and Third Quarter 2026 Financial Results (8-K 첨부 EX-99.1)",
+                    "publisher": "미국 증권거래위원회(SEC)",
+                    "url": "https://www.sec.gov/Archives/edgar/data/1468748/000119312526458248/kod-ex99_1.htm",
+                    "date": "2026-11-12",
+                    "quote": "We are planning to submit a three-indication (wet AMD, DR, and RVO) biologics license application (\"BLA\") for Zenkuda in the fourth quarter of 2026.",
+                    "verified": "ok",
+                    "httpStatus": 200
+                  }
+                ],
+                "statementOriginal": "회사는 이 결과들을 묶어 3개 적응증 허가신청을 2026년 4분기에 내겠다고 밝혔다.",
+                "stripped": true
+              }
+            ],
+            "revenueImpact": [],
+            "profitImpact": [],
+            "expectedGrowth": [],
+            "counter": [
+              {
+                "id": "d6",
+                "statement": "Zenkuda는 기존 표준약보다 효과가 더 좋다는 것이 아니라 비슷하다는 것을 보인 결과라, 투여 횟수를 줄이는 편의성이 실제 처방으로 이어질지는 아직 남은 문제다.",
+                "evidence_level": "sourced",
+                "sources": [
+                  {
+                    "title": "[코디악 사이언시스 (NAS:KOD)] 6개월 지속성으로 높아진 안과 치료의 기준",
+                    "publisher": "키움증권(연합인포맥스)",
+                    "url": "https://rreport.einfomax.co.kr/report/eqmcqgclimxgqmkgcgxegex.pdf",
+                    "date": "2026-09-30",
+                    "quote": "Zenkuda가 습성 황반변성 3상에서 환자 54%에 6개월에 1회 투여하며 아일리아 대비 비열등 입증하며 주가 약 170% 상승",
+                    "verified": "ok",
+                    "httpStatus": 200
+                  }
+                ]
+              },
+              {
+                "id": "d7",
+                "statement": "상업화 전에 새 주식을 찍어 돈을 구할 가능성이 높다는 것이 증권사 판단이다.",
+                "evidence_level": "sourced",
+                "sources": [
+                  {
+                    "title": "[코디악 사이언시스 (NAS:KOD)] 6개월 지속성으로 높아진 안과 치료의 기준",
+                    "publisher": "키움증권(연합인포맥스)",
+                    "url": "https://rreport.einfomax.co.kr/report/eqmcqgclimxgqmkgcgxegex.pdf",
+                    "date": "2026-09-30",
+                    "quote": "다만 2Q26말 현금은 $125.9M으로 상업화 전 증자 가능성 높음.",
+                    "verified": "ok",
+                    "httpStatus": 200
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "nNarrative": "새로운 것은 분명하다 — 올해 안과 3상을 네 번 성공시켰고, 12월 15일 Keyzelody가 24주 시력 +15.2글자로 가짜주사 +2.2글자를 앞섰다. 주력 약 Zenkuda는 환자 54%가 6개월에 한 번만 맞아도 효과가 유지돼 기존 표준약과 비슷한 성적을 냈다. 회사는 이 결과로 습성 황반변성·당뇨망막병증·망막정맥폐쇄 3개 적응증 허가신청을 2026년 4분기에 내겠다고 밝혔다. 다만 아직 허가 전이라 이 약들이 얼마를 벌고 마진이 어떨지 보여 주는 숫자 근거가 없다. 지금 확인되는 재무 숫자는 분기 연구개발비 5,830만 달러처럼 쓰는 돈뿐이다. 허가 접수와 승인, 그리고 첫 처방 실적이 나와야 이 기대가 매출 숫자로 바뀐다.",
+        "nVerdict": "부분 충족",
+        "canslim": [
+          {
+            "item": "C 최근 분기 이익",
+            "status": "미충족",
+            "evidence": "2026년 3분기 실제 주당 -1.05달러 · 전망치 -1.01달러 대비 -3.9% · 매출 0 (순이익 기준, 주식 수 변동 미반영)"
+          },
+          {
+            "item": "A 연간 이익 성장",
+            "status": "확인 불가",
+            "evidence": "분기 이익 자료가 3개 미만이라 3년 추세·ROE 를 볼 수 없다 (순이익 기준, 주식 수 변동 미반영)"
+          },
+          {
+            "item": "N 신제품·신서비스",
+            "status": "미충족",
+            "evidence": "부분 충족 — Keyzelody 3상 성공과 Zenkuda 3개 적응증 허가신청은 확인되나 매출·마진 영향 근거가 없다"
+          },
+          {
+            "item": "S 수급",
+            "status": "충족",
+            "evidence": "상승일 거래대금이 20일 평균의 4.28배 · 돌파봉 거래량 20일 평균의 4.65배 · 상장주식 6,540만 주 · 유통주식은 확인 불가"
+          },
+          {
+            "item": "L 주도주",
+            "status": "충족",
+            "evidence": "상대강도 상위 1개월 1.85% · 3개월 0.14% · 6개월 0.14% · 바이오테크 업종 순위 1위"
+          },
+          {
+            "item": "I 기관 보유",
+            "status": "확인 불가",
+            "evidence": "기관 보유 자료를 받지 않는다"
+          },
+          {
+            "item": "M 시장 방향",
+            "status": "미충족",
+            "evidence": "시장 판정 빨간불 · 빚내서 산 주식은 1년 전보다 +12.1% 로 정상 범위"
+          }
+        ],
+        "risks": [
+          {
+            "id": "r1",
+            "statement": "근거 없음(출처에 없는 숫자라 제거됨)",
+            "evidence_level": "no_source",
+            "sources": [
+              {
+                "title": "[코디악 사이언시스 (NAS:KOD)] 6개월 지속성으로 높아진 안과 치료의 기준",
+                "publisher": "키움증권(연합인포맥스)",
+                "url": "https://rreport.einfomax.co.kr/report/eqmcqgclimxgqmkgcgxegex.pdf",
+                "date": "2026-09-30",
+                "quote": "다만 2Q26말 현금은 $125.9M으로 상업화 전 증자 가능성 높음.",
+                "verified": "ok",
+                "httpStatus": 200
+              },
+              {
+                "title": "Kodiak Sciences Announces Recent Business Highlights and Third Quarter 2026 Financial Results (8-K 첨부 EX-99.1)",
+                "publisher": "미국 증권거래위원회(SEC)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1468748/000119312526458248/kod-ex99_1.htm",
+                "date": "2026-11-12",
+                "quote": "Kodiak ended the third quarter of 2026 with $88.7 million of cash and cash equivalents.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ],
+            "statementOriginal": "9월 말 현금 8,870만 달러에 분기 순손실이 6,620만 달러라, 허가·판매 전에 새 주식을 찍어 돈을 구할 가능성이 높다.",
+            "stripped": true
+          },
+          {
+            "id": "r2",
+            "statement": "1년 전인 2025년 12월 16일에도 임상 재료가 나온 직후 주당 23달러로 695만 6,522주를 찍은 전례가 있다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Kodiak Sciences Announces Pricing of Upsized Public Offering of Common Stock",
+                "publisher": "PR Newswire",
+                "url": "https://prnewswire.com/news-releases/kodiak-sciences-announces-pricing-of-upsized-public-offering-of-common-stock-302644213.html",
+                "date": "2025-12-16",
+                "quote": "Kodiak Sciences Inc. (Nasdaq: KOD), a precommercial retina focused biotechnology company committed to researching, developing and commercializing transformative therapeutics, today announced the pricing of an upsized underwritten public offering of 6,956,522 shares of its common stock at a price to the public of $23.00 per share.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "r3",
+            "statement": "근거 없음(출처에 없는 숫자라 제거됨)",
+            "evidence_level": "no_source",
+            "sources": [
+              {
+                "title": "[코디악 사이언시스 (NAS:KOD)] 6개월 지속성으로 높아진 안과 치료의 기준",
+                "publisher": "키움증권(연합인포맥스)",
+                "url": "https://rreport.einfomax.co.kr/report/eqmcqgclimxgqmkgcgxegex.pdf",
+                "date": "2026-09-30",
+                "quote": "48 주차 시력 개선은 +6.3 글자로 아일리아 +7.6 글자보다 수치상 낮았지만 통계적으로는 비열등성을 달성했으며, 망막 부종 감소 효과도 유사했다. 다만 VEGF 뿐 아니라 IL-6 까지 함께 억제함으로써 얻을 수 있는 추가적인 치료 효과는 이번 습성 황반변성 임상에서는 뚜렷하게 확인되지 않았다.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ],
+            "statementOriginal": "또 다른 후보 KSI-501은 48주 시력 개선이 +6.3글자로 기존 표준약 +7.6글자보다 낮았고, 염증 물질까지 막아 얻는 추가 효과는 이번 임상에서 확인되지 않았다.",
+            "stripped": true
+          },
+          {
+            "id": "r4",
+            "statement": "연구개발비가 3분기 5,830만 달러로 1년 전 5,050만 달러보다 늘어 손실 속도가 빨라지고 있다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Kodiak Sciences Announces Recent Business Highlights and Third Quarter 2026 Financial Results (8-K 첨부 EX-99.1)",
+                "publisher": "미국 증권거래위원회(SEC)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1468748/000119312526458248/kod-ex99_1.htm",
+                "date": "2026-11-12",
+                "quote": "Research and development (R&D) expenses were $58.3 million for the third quarter of 2026, as compared to $50.5 million for the third quarter of 2025.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "structuralRisks": [
+          "매출이 없는 상업화 전 단계라 운영 자금을 외부 조달에 기댄다.",
+          "회사 가치가 안과 파이프라인 한 갈래에 몰려 있어 임상 한 건의 결과가 전체를 흔든다.",
+          "허가 여부와 시점을 규제당국이 결정하므로 회사가 일정을 통제할 수 없다."
+        ],
+        "chartCheck": [
+          {
+            "item": "선행 상승",
+            "status": "충족",
+            "evidence": "선행 상승 313% · 기준 30% 이상"
+          },
+          {
+            "item": "횡보 길이",
+            "status": "충족",
+            "evidence": "베이스 13봉 = 2.6주 · 기준 2~8주"
+          },
+          {
+            "item": "저점 높아짐",
+            "status": "충족",
+            "evidence": "저점 상승 1회 · 진폭 0.67배(1 미만이면 폭이 좁아짐)"
+          },
+          {
+            "item": "깊이",
+            "status": "충족",
+            "evidence": "베이스 깊이 14.1% · 하루 변동폭 5.9%의 2.4배 · 선행 상승 313%의 절반보다 얕다"
+          },
+          {
+            "item": "이평선 위",
+            "status": "충족",
+            "evidence": "종가 123.09 · 20일선 112.65 · 50일선 102.59 모두 위"
+          },
+          {
+            "item": "거래량 마름",
+            "status": "미충족",
+            "evidence": "최근 5일 거래량이 20일 평균의 1.56배 · 기준 0.7 이하"
+          },
+          {
+            "item": "돌파 거래량",
+            "status": "충족",
+            "evidence": "2026-12-15 돌파봉 거래량이 20일 평균의 4.65배 · 기준 2배"
+          },
+          {
+            "item": "피벗 거리",
+            "status": "미충족",
+            "evidence": "2026-12-15 에 이미 피벗 123 을 넘었다 · 현재가 123.09 로 0.07% 위"
+          },
+          {
+            "item": "손절 폭",
+            "status": "충족",
+            "evidence": "예비 손절 116.22 까지 5.51% · 하루 변동폭 5.9% 이내"
+          },
+          {
+            "item": "10일선 이격",
+            "status": "충족",
+            "evidence": "10일선 위 0.65 ADR(하루 변동폭 기준) · 기준 2 ADR 이하"
+          },
+          {
+            "item": "시장",
+            "status": "미충족",
+            "evidence": "시장 판정 빨간불 — 10일선이 20일선 아래"
+          }
+        ],
+        "chartObservation": {
+          "base": "돌파 직전까지 13거래일, 2.6주 동안 옆으로 움직였다. 구간 깊이는 14.1%로 하루 변동폭 5.9%의 2.4배이고, 저점이 한 번 높아지면서 움직이는 폭이 직전 구간의 0.67배로 좁아졌다. 최근 10봉에서 가장 낮은 저가는 12월 8일 111.80이고 12월 14일 저가는 116.98이다.",
+          "volume": "횡보 중에는 하루 45만~68만 주로 줄었다가, 12월 11일 152만 주, 12월 15일 356만 주로 늘었다. 12월 15일 거래량은 20일 평균의 4.65배다. 다만 최근 5일 평균으로 보면 20일 평균의 1.56배라 거래량이 마른 상태는 아니다.",
+          "position": "현재가 123.09는 피벗 123 보다 0.07% 위로, 이미 넘어선 자리다. 예비 손절 116.22 까지는 5.51% 아래이고, 이 폭은 하루 변동폭 5.9% 안에 들어온다. 10일선 위로는 0.65 ADR 떨어져 있다.",
+          "maStack": "종가 123.09가 20일선 112.65, 50일선 102.59, 150일선 61.46 위에 있고 50일선과는 19.98% 벌어져 있다. 20일선 기울기는 +1.8%로 올라가는 방향이다.",
+          "note": "12월 15일 봉은 시가 129.50 · 고가 135.00 · 종가 123.09로 위꼬리가 길고, 종가는 그날 폭의 29% 자리다. 그림에서도 마지막 봉의 긴 위꼬리와 크게 솟은 거래량 막대가 그대로 보여 숫자와 일치한다."
+        },
+        "entryChecklist": [
+          "시장 판정이 빨간불에서 벗어나 10일선이 20일선 위로 올라오는지",
+          "12월 15일 저가 118.16과 피벗 123 을 지키며 거래량 20일 평균 2배 이상으로 마감하는 날이 나오는지",
+          "다시 2주 이상 쉬는 구간이 만들어져 피벗 아래에서 들어갈 자리가 생기는지",
+          "Zenkuda 3개 적응증 허가신청(BLA)이 2026년 4분기 안에 접수됐다는 발표가 나오는지",
+          "현금 8,870만 달러 상태에서 새 주식 발행 발표가 나오는지"
+        ],
+        "earningsRisk": "확정된 실적 발표 일정 없음(달력 기준)이며, 야후 추정 발표일은 2027년 3월 30일이다. 매출이 없는 회사라 실적보다 임상·허가 일정이 더 큰 변수이고, 다음 고비는 2027년 2분기로 예정된 Keyzelody 추가 3상 결과다.",
+        "confidence": "medium",
+        "factcheck": {
+          "verdict": "partial",
+          "removed": [],
+          "reasons": [
+            "Lead에 근거 없는 숫자 2개 발견: '3개월 새 주가 313% 상승' (claims에 없음), '저가 118.16' (sources에 없음)"
+          ]
+        },
+        "consensus": {
+          "saleCy": 0,
+          "saleNy": 0,
+          "epsCy": -6.83,
+          "epsNy": -13.02,
+          "cyTrend": 1.11,
+          "nyTrend": 1.9
+        },
+        "researchedOn": "2026-12-16",
+        "session": "2026-12-15",
+        "carried": false,
+        "source": "ondemand"
+      }
+    },
+    {
       "ticker": "DOCU",
       "nameKo": "도큐사인",
       "sector": "Technology",
@@ -15038,5 +16310,5 @@ window.ONDEMAND_DATA = {
       }
     }
   ],
-  "updated": "2026-12-07T12:02:58.504Z"
+  "updated": "2026-12-15T23:09:59.204Z"
 };
