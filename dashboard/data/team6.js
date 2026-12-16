@@ -1195,98 +1195,7 @@ window.TEAM6_DATA = {
   "noBars": [
     "HPE-C"
   ],
-  "triggers": [
-    {
-      "ticker": "ANF",
-      "at": "1125",
-      "fired": false,
-      "grade": "A",
-      "ko": "대기 — 진입 창(120분) 종료 — 기준선 193.48 미돌파 (종가 179.16) (1125 ET 기준)",
-      "pace": 0.46,
-      "level": 193.48
-    },
-    {
-      "ticker": "BH.A",
-      "at": "1125",
-      "fired": false,
-      "grade": "B",
-      "ko": "대기 — 진입 창(120분) 종료 — 기준선 2228.47 미돌파 (종가 2038) (1125 ET 기준)",
-      "pace": 2.61,
-      "level": 2228.47
-    },
-    {
-      "ticker": "GKOS",
-      "at": "1125",
-      "fired": false,
-      "grade": "A",
-      "ko": "대기 — 진입 창(120분) 종료 — 기준선 276.33 미돌파 (종가 268.06) (1125 ET 기준)",
-      "pace": 0.49,
-      "level": 276.33
-    },
-    {
-      "ticker": "HNGE",
-      "at": "1125",
-      "fired": false,
-      "grade": "C",
-      "ko": "대기 — 진입 창(120분) 종료 — 기준선 126.4 미돌파 (종가 120.06) (1125 ET 기준)",
-      "pace": 1.13,
-      "level": 126.4
-    },
-    {
-      "ticker": "KOD",
-      "at": "1125",
-      "fired": false,
-      "grade": "A",
-      "ko": "대기 — 진입 창(120분) 종료 — 기준선 135 미돌파 (종가 126.27) (1125 ET 기준)",
-      "pace": 7.57,
-      "level": 135
-    },
-    {
-      "ticker": "PVH",
-      "at": "1125",
-      "fired": false,
-      "grade": "C",
-      "ko": "대기 — 진입 창(120분) 종료 — 기준선 100.6 미돌파 (종가 91.47) (1125 ET 기준)",
-      "pace": 0.73,
-      "level": 100.6
-    },
-    {
-      "ticker": "SYRE",
-      "at": "1125",
-      "fired": false,
-      "grade": "B",
-      "ko": "대기 — 진입 창(120분) 종료 — 기준선 110.64 미돌파 (종가 103.42) (1125 ET 기준)",
-      "pace": 1.26,
-      "level": 110.64
-    },
-    {
-      "ticker": "TMDX",
-      "at": "1125",
-      "fired": false,
-      "grade": "C",
-      "ko": "대기 — 진입 창(120분) 종료 — 기준선 99 미돌파 (종가 95.72) (1125 ET 기준)",
-      "pace": 0.6,
-      "level": 99
-    },
-    {
-      "ticker": "TPC",
-      "at": "1125",
-      "fired": false,
-      "grade": "B",
-      "ko": "대기 — 진입 창(120분) 종료 — 기준선 101.99 미돌파 (종가 95.49) (1125 ET 기준)",
-      "pace": 0.63,
-      "level": 101.99
-    },
-    {
-      "ticker": "UI",
-      "at": "1125",
-      "fired": false,
-      "grade": "B",
-      "ko": "대기 — 진입 창(120분) 종료 — 기준선 762.12 미돌파 (종가 728.94) (1125 ET 기준)",
-      "pace": 0.92,
-      "level": 762.12
-    }
-  ],
+  "triggers": [],
   "positions": [],
   "trades": [
     {
@@ -1389,19 +1298,16 @@ window.TEAM6_DATA = {
     },
     "slipPct": 0.2,
     "open": 0,
-    "totalPct": -1.04,
-    "openPct": 0,
-    "observing": true,
-    "minSample": 30
+    "totalPct": -1.04
   },
   "health": {
-    "at": "2026-12-15T21:00:20.055Z",
-    "atKst": "2026-12-16 06:00 KST",
-    "atEt": "2026-12-15 1600",
+    "at": "2026-12-16T21:00:20.040Z",
+    "atKst": "2026-12-17 06:00 KST",
+    "atEt": "2026-12-16 1600",
     "phase": "post",
     "source": "kis",
     "status": "정상",
-    "watch": 10,
+    "watch": 0,
     "checked": 0,
     "errors": []
   },
