@@ -1,6 +1,1146 @@
 window.ONDEMAND_DATA = {
   "items": [
     {
+      "ticker": "ORKA",
+      "nameKo": "오루카 테라퓨틱스",
+      "sector": "Healthcare",
+      "industry": "Biotechnology",
+      "industryRank": {
+        "frank": 2,
+        "frank25dChg": 0,
+        "headline": "대형 제약사의 인수 움직임과 신약 임상·실적 호재가 겹치며 바이오테크가 업종 순위 1위에 올랐다.",
+        "asOf": "2026-12-17"
+      },
+      "requestedOn": "2026-12-17",
+      "session": "2026-12-16",
+      "at": "2026-12-16T23:06:40.048Z",
+      "verdict": "아니다",
+      "verdictLine": "시장이 빨간불인 데다 쉬는 구간이 없어 넘으면 사는 선 자체가 없다 — 임상 호재로 이틀 만에 올라온 고점권이라 기준에 맞지 않는다.",
+      "basis": [
+        {
+          "point": "추가 투여 없이 1년 뒤에도 완전히 깨끗한 피부를 유지한 환자가 89%로 나와 신약의 차별점이 확인됐다.",
+          "side": "for",
+          "checkRef": "n1"
+        },
+        {
+          "point": "상대강도가 1개월 상위 1.67%로 업종 안에서 주도주 자리에 있다.",
+          "side": "for",
+          "checkRef": "CANSLIM:L"
+        },
+        {
+          "point": "시장 판정이 빨강이라 새로 사는 구간이 아니다.",
+          "side": "against",
+          "checkRef": "차트:시장"
+        },
+        {
+          "point": "쉬는 구간(베이스)이 없어 넘으면 사는 선과 예비 손절을 잡을 수 없다.",
+          "side": "against",
+          "checkRef": "차트:횡보 길이"
+        },
+        {
+          "point": "10일선 위 이격이 2.5 ADR 로 기준 2 ADR 을 넘어 이미 떠 있다.",
+          "side": "against",
+          "checkRef": "차트:10일선 이격"
+        }
+      ],
+      "conditions": [],
+      "invalidation": "12월 16일 고가 123.79달러 위에서 2~8주 쉬는 구간이 만들어지고 거래량이 20일 평균의 0.7배 이하로 마르면서 시장 판정이 초록불로 바뀌면, 이 판단은 더 이상 맞지 않는다. 쉬는 구간이 없어 예비 손절 값은 계산되지 않았다.",
+      "dataLimits": "SEC 분기 실적표가 2024년 3월까지만 있어 현재 손익을 담지 못하고, 국내 증권사 리포트 0건에 기관 보유 자료도 없다.",
+      "verdictAdjusted": null,
+      "verdictOriginal": null,
+      "gates": {
+        "blocked": true,
+        "reasons": [
+          {
+            "key": "market_red",
+            "ko": "시장 판정이 빨간불이다 (신규 매수 금지 구간)"
+          },
+          {
+            "key": "no_base",
+            "ko": "쉬는 구간(베이스)이 없어 넘으면 사는 선(피벗)이 없다"
+          }
+        ],
+        "asOf": {
+          "bar": "2026-12-16",
+          "market": "2026-12-16"
+        }
+      },
+      "setup": {
+        "state": "none",
+        "grade": null,
+        "pivot": null,
+        "stop": null,
+        "distToPivotPct": null,
+        "distToPivotAdr": null,
+        "riskPerSharePct": null,
+        "extensionAdr": 2.48,
+        "adrPct": 6.36,
+        "breakDate": null,
+        "chase": false,
+        "metrics": null,
+        "reasons": [
+          "쉬는 구간 없음"
+        ],
+        "earnings": null
+      },
+      "checks": {
+        "qm": [
+          {
+            "item": "선행 상승",
+            "status": "충족",
+            "evidence": "3개월 최대상승 76% · 기준 30%↑"
+          },
+          {
+            "item": "횡보 길이",
+            "status": "확인 불가",
+            "evidence": "쉬는 구간(베이스)이 없다"
+          },
+          {
+            "item": "저점 높아짐",
+            "status": "확인 불가",
+            "evidence": "쉬는 구간(베이스)이 없다"
+          },
+          {
+            "item": "깊이",
+            "status": "확인 불가",
+            "evidence": "쉬는 구간(베이스)이 없다"
+          },
+          {
+            "item": "이평선 위",
+            "status": "충족",
+            "evidence": "종가 121.75 · 20일선 102.62 · 50일선 95.3"
+          },
+          {
+            "item": "거래량 마름",
+            "status": "미충족",
+            "evidence": "최근 5일 거래량 = 20일 평균의 2.03배 · 기준 0.7 이하"
+          },
+          {
+            "item": "돌파 거래량",
+            "status": "확인 불가",
+            "evidence": "쉬는 구간(베이스)이 없다"
+          },
+          {
+            "item": "피벗 거리",
+            "status": "확인 불가",
+            "evidence": "쉬는 구간(베이스)이 없다"
+          },
+          {
+            "item": "손절 폭",
+            "status": "확인 불가",
+            "evidence": "쉬는 구간(베이스)이 없다"
+          },
+          {
+            "item": "10일선 이격",
+            "status": "미충족",
+            "evidence": "10일선 위 2.5 ADR · 기준 2 ADR 이하"
+          },
+          {
+            "item": "시장",
+            "status": "미충족",
+            "evidence": "한별 판정 빨강"
+          }
+        ],
+        "canslim": [
+          {
+            "item": "C 최근 분기 이익",
+            "status": "미충족",
+            "evidence": "최근 분기 적자확대 (순이익 기준)"
+          },
+          {
+            "item": "A 연간 이익 성장",
+            "status": "미충족",
+            "evidence": "사이트 최근 3분기 순이익 적자확대/적자확대/적자축소 — 모두 늘었으면 최근 1년 성장(부분 충족). 3년 추세·ROE 는 확인 불가"
+          },
+          {
+            "item": "N 신제품·신서비스",
+            "status": "확인 불가",
+            "evidence": "N 분석 대기 — N 심층분석이 회사 공시 원문(실적 보도자료·10-Q 경영진 설명)으로 신제품·신서비스와 그 매출·이익 영향을 조사한다 · 참고: 52주 고점의 98%"
+          },
+          {
+            "item": "S 수급",
+            "status": "충족",
+            "evidence": "최근 5일 거래량 2.03배(20일 평균 대비) · 오늘 거래대금 4.15배(상승일) · 상장주식 68M주(한국투자증권) · 유통주식은 확인 불가"
+          },
+          {
+            "item": "L 주도주",
+            "status": "충족",
+            "evidence": "상대강도 상위 1M 1.67% · 3M 2.66% · 6M 7.44% · 기준 상위 20%"
+          },
+          {
+            "item": "I 기관 보유",
+            "status": "확인 불가",
+            "evidence": "기관 보유 자료를 받지 않는다"
+          },
+          {
+            "item": "M 시장 방향",
+            "status": "미충족",
+            "evidence": "한별 판정 빨강"
+          }
+        ]
+      },
+      "kis": {
+        "ticker": "ORKA",
+        "fetchedAt": "2026-12-17",
+        "source": "한국투자증권 Open API",
+        "per": 48.81,
+        "pbr": 6.79,
+        "eps": 2.47,
+        "bps": 17.78,
+        "shares": 67822400,
+        "marketCapM": 8189,
+        "high52": 123.795,
+        "high52Date": "2026-12-16",
+        "low52": 25.23,
+        "low52Date": "2026-01-05",
+        "last": 120.74,
+        "prevClose": 105.29,
+        "nameKo": "오루카 테라퓨틱스",
+        "nameEn": "ORUKA THERAPEUTICS INC",
+        "listedOn": "2024-09-03",
+        "exchange": "나스닥",
+        "listedShares": 67822400
+      },
+      "estimates": {
+        "ticker": "ORKA",
+        "url": "https://finance.yahoo.com/quote/ORKA/analysis/",
+        "fetchedAt": "2026-12-17",
+        "source": "Yahoo Finance",
+        "periods": [
+          {
+            "period": "0q",
+            "endDate": "2026-12-31",
+            "eps": -0.76,
+            "epsLow": -1,
+            "epsHigh": -0.6,
+            "epsYearAgo": -0.45,
+            "epsAnalysts": 9,
+            "epsGrowth": -69.6,
+            "epsCur": "USD",
+            "rev": 0,
+            "revAnalysts": 9,
+            "revYearAgo": 0,
+            "revGrowth": 0,
+            "revCur": "USD"
+          },
+          {
+            "period": "+1q",
+            "endDate": "2027-03-31",
+            "eps": -0.72,
+            "epsLow": -0.8,
+            "epsHigh": -0.61,
+            "epsYearAgo": -0.48,
+            "epsAnalysts": 5,
+            "epsGrowth": -50.1,
+            "epsCur": "USD",
+            "rev": 0,
+            "revAnalysts": 6,
+            "revYearAgo": 0,
+            "revGrowth": 0,
+            "revCur": "USD"
+          },
+          {
+            "period": "0y",
+            "endDate": "2026-12-31",
+            "eps": -2.6,
+            "epsLow": -3.08,
+            "epsHigh": -2.28,
+            "epsYearAgo": -1.85,
+            "epsAnalysts": 9,
+            "epsGrowth": -40.7,
+            "epsCur": "USD",
+            "rev": 0,
+            "revAnalysts": 9,
+            "revYearAgo": 0,
+            "revGrowth": 0,
+            "revCur": "USD"
+          },
+          {
+            "period": "+1y",
+            "endDate": "2027-12-31",
+            "eps": -2.93,
+            "epsLow": -3.55,
+            "epsHigh": -2.14,
+            "epsYearAgo": -2.6,
+            "epsAnalysts": 9,
+            "epsGrowth": -12.4,
+            "epsCur": "USD",
+            "rev": 0,
+            "revAnalysts": 9,
+            "revYearAgo": 0,
+            "revGrowth": 0,
+            "revCur": "USD"
+          }
+        ],
+        "changes": [
+          {
+            "period": "0q",
+            "endDate": "2026-12-31",
+            "cur": "USD",
+            "now": -0.76,
+            "d7": 0,
+            "d30": 0,
+            "d90": -15.2,
+            "ago90": -0.66,
+            "up7": 0,
+            "up30": 0,
+            "down7": 3,
+            "down30": 3
+          },
+          {
+            "period": "+1q",
+            "endDate": "2027-03-31",
+            "cur": "USD",
+            "now": -0.72,
+            "d7": 0,
+            "d30": 0,
+            "d90": 0.5,
+            "ago90": -0.72,
+            "up7": 0,
+            "up30": 0,
+            "down7": 1,
+            "down30": 1
+          },
+          {
+            "period": "0y",
+            "endDate": "2026-12-31",
+            "cur": "USD",
+            "now": -2.6,
+            "d7": 0,
+            "d30": 0,
+            "d90": -10,
+            "ago90": -2.37,
+            "up7": 0,
+            "up30": 0,
+            "down7": 3,
+            "down30": 3
+          },
+          {
+            "period": "+1y",
+            "endDate": "2027-12-31",
+            "cur": "USD",
+            "now": -2.93,
+            "d7": 0,
+            "d30": 0,
+            "d90": -2.2,
+            "ago90": -2.86,
+            "up7": 1,
+            "up30": 1,
+            "down7": 2,
+            "down30": 2
+          }
+        ],
+        "surprises": [
+          {
+            "quarter": "2026-09-30",
+            "actual": -0.63,
+            "estimate": -0.62,
+            "surprisePct": -1.9,
+            "cur": "USD"
+          },
+          {
+            "quarter": "2026-06-30",
+            "actual": -0.55,
+            "estimate": -0.5,
+            "surprisePct": -10,
+            "cur": "USD"
+          },
+          {
+            "quarter": "2026-03-31",
+            "actual": -0.48,
+            "estimate": -0.54,
+            "surprisePct": 10.6,
+            "cur": "USD"
+          },
+          {
+            "quarter": "2025-12-31",
+            "actual": -0.45,
+            "estimate": -0.62,
+            "surprisePct": 26.9,
+            "cur": "USD"
+          }
+        ],
+        "beats": 2,
+        "ratings": {
+          "upgrades": 0,
+          "downgrades": 0,
+          "initiations": 0,
+          "ptRaised": 2,
+          "ptLowered": 0,
+          "total": 8,
+          "recent": [
+            {
+              "date": "2026-12-15",
+              "firm": "Stifel",
+              "action": "main",
+              "from": "Buy",
+              "to": "Buy",
+              "ptAction": "Raises",
+              "pt": 180,
+              "ptPrior": 150
+            },
+            {
+              "date": "2026-12-14",
+              "firm": "BTIG",
+              "action": "main",
+              "from": "Buy",
+              "to": "Buy",
+              "ptAction": "Raises",
+              "pt": 179,
+              "ptPrior": 151
+            },
+            {
+              "date": "2026-11-10",
+              "firm": "BTIG",
+              "action": "reit",
+              "from": "Buy",
+              "to": "Buy",
+              "ptAction": "Maintains",
+              "pt": 151,
+              "ptPrior": 151
+            },
+            {
+              "date": "2026-10-27",
+              "firm": "Guggenheim",
+              "action": "reit",
+              "from": "Buy",
+              "to": "Buy",
+              "ptAction": "Maintains",
+              "pt": 200,
+              "ptPrior": 200
+            },
+            {
+              "date": "2026-10-27",
+              "firm": "Wedbush",
+              "action": "reit",
+              "from": "Outperform",
+              "to": "Outperform",
+              "ptAction": "Maintains",
+              "pt": 165,
+              "ptPrior": 165
+            },
+            {
+              "date": "2026-10-19",
+              "firm": "BTIG",
+              "action": "reit",
+              "from": "Buy",
+              "to": "Buy",
+              "ptAction": "Maintains",
+              "pt": 151,
+              "ptPrior": 151
+            },
+            {
+              "date": "2026-09-24",
+              "firm": "Wedbush",
+              "action": "reit",
+              "from": "Outperform",
+              "to": "Outperform",
+              "ptAction": "Maintains",
+              "pt": 165,
+              "ptPrior": 165
+            },
+            {
+              "date": "2026-09-24",
+              "firm": "HC Wainwright & Co.",
+              "action": "reit",
+              "from": "Buy",
+              "to": "Buy",
+              "ptAction": "Maintains",
+              "pt": 120,
+              "ptPrior": 120
+            }
+          ]
+        },
+        "nextEarnings": {
+          "date": "2027-03-11",
+          "upcoming": true,
+          "estimated": true
+        }
+      },
+      "cnbc": [],
+      "detail": {
+        "fetchedAt": "2026-12-17",
+        "nameKo": "오루카 테라퓨틱스",
+        "nameEn": "ORUKA THERAPEUTICS INC",
+        "financials": {
+          "profitLabel": "영업이익",
+          "marginLabel": "영업이익률",
+          "unit": "USD",
+          "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000907654&type=10-Q",
+          "quarters": [
+            {
+              "periodEnd": "2024-03-31",
+              "derived": false,
+              "revenue": 0,
+              "profit": -2482000,
+              "netIncome": -2009000,
+              "margin": null,
+              "yoy": {
+                "revenue": null,
+                "profit": -38.2,
+                "netIncome": -49.3,
+                "priorEnd": "2023-03-31"
+              }
+            },
+            {
+              "periodEnd": "2023-12-31",
+              "derived": true,
+              "revenue": 0,
+              "profit": -1590000,
+              "netIncome": -1089000,
+              "margin": null,
+              "yoy": {
+                "revenue": null,
+                "profit": -2.7,
+                "netIncome": 7.2,
+                "priorEnd": "2022-12-31"
+              }
+            },
+            {
+              "periodEnd": "2023-03-31",
+              "derived": false,
+              "revenue": 0,
+              "profit": -1796000,
+              "netIncome": -1346000,
+              "margin": null,
+              "yoy": {
+                "revenue": null,
+                "profit": 45.2,
+                "netIncome": 58.9,
+                "priorEnd": "2022-03-31"
+              }
+            },
+            {
+              "periodEnd": "2022-12-31",
+              "derived": true,
+              "revenue": 0,
+              "profit": -1548000,
+              "netIncome": -1174000,
+              "margin": null,
+              "yoy": {
+                "revenue": null,
+                "profit": 72.7,
+                "netIncome": 79.3,
+                "priorEnd": "2021-12-31"
+              }
+            }
+          ]
+        },
+        "news": {
+          "items": [
+            {
+              "title": "Oruka Therapeutics (ORKA) Prices Upsized $800 Mln Public Offering At $100/Shr",
+              "url": "https://www.nasdaq.com/articles/oruka-therapeutics-orka-prices-upsized-800-mln-public-offering-100-shr",
+              "date": "2026-12-16",
+              "publisher": "RTTNews"
+            },
+            {
+              "title": "Oruka (ORKA) Unveils $500 Mln Offering After Positive Phase 2a Psoriasis Results",
+              "url": "https://www.nasdaq.com/articles/oruka-orka-unveils-500-mln-offering-after-positive-phase-2a-psoriasis-results",
+              "date": "2026-12-15",
+              "publisher": "RTTNews"
+            },
+            {
+              "title": "Oruka Therapeutics (ORKA) Targets Q1 2027 Phase 3 Start After Positive ORKA-001 Results",
+              "url": "https://www.nasdaq.com/articles/oruka-therapeutics-orka-targets-q1-2027-phase-3-start-after-positive-orka-001-results",
+              "date": "2026-12-14",
+              "publisher": "RTTNews"
+            },
+            {
+              "title": "Oruka Therapeutics, Inc. (ORKA) Down 12.7% Since Last Earnings Report: Can It Rebound?",
+              "url": "https://www.nasdaq.com/articles/oruka-therapeutics-inc-orka-down-127-last-earnings-report-can-it-rebound",
+              "date": "2026-12-09",
+              "publisher": "Zacks"
+            },
+            {
+              "title": "Oruka Expects ORKA-001 52-Week Data In December; Phase 3 Start Planned For 2027",
+              "url": "https://www.nasdaq.com/articles/oruka-expects-orka-001-52-week-data-december-phase-3-start-planned-2027",
+              "date": "2026-11-10",
+              "publisher": "RTTNews"
+            },
+            {
+              "title": "Oruka’s ORKA-001 Delivers 61% Complete Skin Clearance in Phase IIb Psoriasis Study",
+              "url": "https://www.nasdaq.com/articles/orukas-orka-001-delivers-61-complete-skin-clearance-phase-iib-psoriasis-study",
+              "date": "2026-10-27",
+              "publisher": "MarketBeat"
+            },
+            {
+              "title": "Oruka's Experimental Drug Shows Strong Skin Clearance In Phase 2 Psoriasis Trial",
+              "url": "https://www.nasdaq.com/articles/orukas-experimental-drug-shows-strong-skin-clearance-phase-2-psoriasis-trial",
+              "date": "2026-10-26",
+              "publisher": "RTTNews"
+            },
+            {
+              "title": "Oruka Advances ORKA-001 Toward Phase 3 After Positive Psoriasis Data",
+              "url": "https://www.nasdaq.com/articles/oruka-advances-orka-001-toward-phase-3-after-positive-psoriasis-data",
+              "date": "2026-10-26",
+              "publisher": "RTTNews"
+            }
+          ]
+        },
+        "filings": [
+          {
+            "form": "8-K",
+            "filingDate": "2026-12-14",
+            "itemsKo": [
+              "Reg FD 공시",
+              "기타 중요사건",
+              "재무제표·첨부"
+            ],
+            "isEarnings": false,
+            "url": "https://www.sec.gov/Archives/edgar/data/907654/000121390026129117/ea0315351-8k_oruka.htm"
+          },
+          {
+            "form": "8-K",
+            "filingDate": "2026-10-26",
+            "itemsKo": [
+              "Reg FD 공시",
+              "기타 중요사건",
+              "재무제표·첨부"
+            ],
+            "isEarnings": false,
+            "url": "https://www.sec.gov/Archives/edgar/data/907654/000121390026112281/ea0309594-8k_oruka.htm"
+          },
+          {
+            "form": "8-K",
+            "filingDate": "2026-08-24",
+            "itemsKo": [
+              "임원 변동",
+              "재무제표·첨부"
+            ],
+            "isEarnings": false,
+            "url": "https://www.sec.gov/Archives/edgar/data/907654/000121390026093021/ea0302923-8k_oruka.htm"
+          },
+          {
+            "form": "8-K",
+            "filingDate": "2026-08-10",
+            "itemsKo": [
+              "실적 발표",
+              "재무제표·첨부"
+            ],
+            "isEarnings": true,
+            "url": "https://www.sec.gov/Archives/edgar/data/907654/000121390026086933/ea0301312-8k_oruka.htm"
+          },
+          {
+            "form": "8-K",
+            "filingDate": "2026-06-04",
+            "itemsKo": [
+              "주주총회 표결"
+            ],
+            "isEarnings": false,
+            "url": "https://www.sec.gov/Archives/edgar/data/907654/000121390026065294/ea0293648-8k_oruka.htm"
+          },
+          {
+            "form": "8-K",
+            "filingDate": "2026-06-01",
+            "itemsKo": [
+              "기타 중요사건",
+              "재무제표·첨부"
+            ],
+            "isEarnings": false,
+            "url": "https://www.sec.gov/Archives/edgar/data/907654/000121390026063481/ea0292876-8k_oruka.htm"
+          }
+        ],
+        "krReports": {
+          "total": 0,
+          "reports": []
+        }
+      },
+      "rank": {
+        "m1": 1.67,
+        "m3": 2.66,
+        "m6": 7.44
+      },
+      "yahooNews": [
+        {
+          "title": "Top Midday Gainers",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/top-midday-gainers-175032409.html",
+          "date": "2026-12-16",
+          "publisher": "MT Newswires",
+          "via": "Yahoo"
+        },
+        {
+          "title": "Oruka Therapeutics Soars 15% as “Upsized” $800 Million Offering Prices at $100",
+          "url": "https://finance.yahoo.com/healthcare/articles/oruka-therapeutics-soars-15-upsized-162229361.html",
+          "date": "2026-12-16",
+          "publisher": "TIKR",
+          "via": "Yahoo"
+        },
+        {
+          "title": "Oruka Therapeutics Insider Sold Shares Worth $952,109, According to a Recent SEC Filing",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/oruka-therapeutics-insider-sold-shares-091220730.html",
+          "date": "2026-12-16",
+          "publisher": "MT Newswires",
+          "via": "Yahoo"
+        },
+        {
+          "title": "Oruka Therapeutics Prices $800 Million Common Stock Offering",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/oruka-therapeutics-prices-800-million-085858602.html",
+          "date": "2026-12-16",
+          "publisher": "MT Newswires",
+          "via": "Yahoo"
+        },
+        {
+          "title": "Oruka Therapeutics Announces Pricing of Upsized $800 Million Underwritten Public Offering",
+          "url": "https://finance.yahoo.com/healthcare/articles/oruka-therapeutics-announces-pricing-upsized-034000770.html",
+          "date": "2026-12-16",
+          "publisher": "GlobeNewswire",
+          "via": "Yahoo"
+        },
+        {
+          "title": "AbbVie’s Skyrizi Is Dosed Quarterly. Oruka’s Once-a-Year Data Is “A New Treatment Paradigm”",
+          "url": "https://finance.yahoo.com/healthcare/articles/abbvie-skyrizi-dosed-quarterly-oruka-122641761.html",
+          "date": "2026-12-15",
+          "publisher": "TIKR",
+          "via": "Yahoo"
+        }
+      ],
+      "teamView": {
+        "seojun": null,
+        "doyun": {
+          "lists": [
+            "RS(1MO)"
+          ],
+          "lead": null,
+          "researchedOn": null
+        },
+        "jaemin": {
+          "category": "바이오·FDA·임상",
+          "why": "12월 14일 건선 임상에서 연 1회 투여 가능성을 보인 데이터가 나왔고, 이어 5억 달러 공모가 8억 달러로 늘어 주당 100달러에 확정됐다. 임상 호재와 대규모 자금 조달이 겹치며 거래량이 평소의 4배 넘게 늘었다.",
+          "researchedOn": "2026-12-17"
+        },
+        "holding": null
+      },
+      "market": {
+        "verdict": "red",
+        "ko": "🔴 10일선이 20일선 아래 1일째(2026-12-15부터) — 새로 사지 않고, 들고 있는 것도 정리 검토",
+        "finra": "normal",
+        "finraKo": "🟢 빚내서 산 주식(마진부채)이 1년 전보다 +12.1% — 정상 범위"
+      },
+      "verified": {
+        "checked": 5,
+        "ok": 14,
+        "unverified": 0,
+        "dead": 0,
+        "stripped": 0
+      },
+      "numberCut": 0,
+      "deep": {
+        "status": "done",
+        "ticker": "ORKA",
+        "company": "오루카 테라퓨틱스는 건선 같은 만성 피부·염증 질환 치료용 항체를 개발하는 미국 바이오 회사다. 아직 파는 약이 없어 매출이 없고, 주력은 임상 2상 단계의 건선 치료제 ORKA-001 이다. 3개월마다 맞아야 하는 기존 약과 달리 1년에 한 번 맞는 약을 목표로 한다.",
+        "lead": "지금 ORKA 는 임상 결과 하나로 단숨에 올라온 종목이지, 쉬는 구간을 만들고 기다린 종목이 아니다. 가장 강한 근거는 1년에 한 번 투여를 뒷받침한 ORKA-001 의 52주 임상 데이터다. 가장 큰 걱정은 매출이 전혀 없는 상태에서 주당 100달러에 8억 달러어치 주식을 새로 찍어 기존 주주 몫이 줄어든다는 점이다. 2027년 1분기로 잡힌 임상 3상 시작이 미뤄지거나 결과가 2상만 못하면 지금 가격의 근거가 사라진다.",
+        "newsNarrative": "12월 14일 ORKA-001 의 1년치 임상 결과가 나오면서 주가가 크게 움직였다. 초기 투여만 받고 추가 투여 없이 1년 뒤에도 피부가 완전히 깨끗한 상태를 유지한 환자가 89%였다. 회사는 같은 날 5억 달러 공모를 발표했고, 이틀 뒤 규모를 8억 달러로 키워 주당 100달러에 확정했다. 임상 호재와 대규모 증자가 한 주에 겹치면서 거래량이 평소의 몇 배로 뛰었다.",
+        "recentNews": [
+          {
+            "id": "n1",
+            "statement": "12월 14일 공시된 ORKA-001 의 52주 임상 결과에서, 추가 투여 없이 1년 뒤에도 완전히 깨끗한 피부를 유지한 환자가 89%로 6개월마다 맞은 집단(79%)보다 높았다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Oruka Therapeutics 8-K (2026-12-14) — Week 52 results from Phase 2a EVERLAST-A trial of ORKA-001",
+                "publisher": "SEC EDGAR",
+                "url": "https://www.sec.gov/Archives/edgar/data/907654/000121390026129117/ea0315351-8k_oruka.htm",
+                "date": "2026-12-14",
+                "quote": "89% in the no-dose arm and 79% in the Q6M arm maintained PASI 100 at Week 52",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "n2",
+            "statement": "같은 임상에서 52주 시점에 환자의 71%가 피부가 완전히 깨끗해졌고 90%가 거의 깨끗한 수준에 도달했다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Oruka Therapeutics 8-K (2026-12-14) — Week 52 results from Phase 2a EVERLAST-A trial of ORKA-001",
+                "publisher": "SEC EDGAR",
+                "url": "https://www.sec.gov/Archives/edgar/data/907654/000121390026129117/ea0315351-8k_oruka.htm",
+                "date": "2026-12-14",
+                "quote": "71% achieved PASI 100, 90% achieved PASI 90 and 100% achieved PASI 75 at Week 52",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "n3",
+            "statement": "회사는 이 결과를 근거로 임상 3상을 2027년 1분기에 시작할 계획이라고 밝혔다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Oruka psoriasis drug keeps skin clear for a year in long-term results",
+                "publisher": "BioPharma Dive",
+                "url": "https://www.biopharmadive.com/news/oruka-psoriasis-drug-long-term-results-everlast-skyrizi/877202/",
+                "date": "2026-12-15",
+                "quote": "Phase 3 testing should begin in the first quarter of 2027.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "n4",
+            "statement": "임상 결과 발표 직후 회사는 5억 달러 규모의 공모 증자를 내놨다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Oruka (ORKA) Unveils $500 Mln Offering After Positive Phase 2a Psoriasis Results",
+                "publisher": "RTTNews (Nasdaq)",
+                "url": "https://www.nasdaq.com/articles/oruka-orka-unveils-500-mln-offering-after-positive-phase-2a-psoriasis-results",
+                "date": "2026-12-15",
+                "quote": "Oruka (ORKA) Unveils $500 Mln Offering After Positive Phase 2a Psoriasis Results",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "n5",
+            "statement": "이틀 만에 공모 규모가 8억 달러로 커졌고 발행가는 주당 100달러로 확정됐다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Oruka Therapeutics (ORKA) Prices Upsized $800 Mln Public Offering At $100/Shr",
+                "publisher": "RTTNews (Nasdaq)",
+                "url": "https://www.nasdaq.com/articles/oruka-therapeutics-orka-prices-upsized-800-mln-public-offering-100-shr",
+                "date": "2026-12-16",
+                "quote": "Oruka Therapeutics (ORKA) Prices Upsized $800 Mln Public Offering At $100/Shr",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "n6",
+            "statement": "증권사 분석에서는 애브비의 기존 건선 치료제 스카이리치가 같은 기준으로 약 80%였다고 비교됐다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Oruka psoriasis drug keeps skin clear for a year in long-term results",
+                "publisher": "BioPharma Dive",
+                "url": "https://www.biopharmadive.com/news/oruka-psoriasis-drug-long-term-results-everlast-skyrizi/877202/",
+                "date": "2026-12-15",
+                "quote": "around 80% of patients with totally clear skin after 16 weeks maintained those results a year after testing began",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "financialsNarrative": "오루카는 아직 약을 팔지 않는 임상 단계 회사라 매출이 없고 연구개발비만 나간다. 그래서 손익 흐름보다 임상 결과와 남은 현금이 회사의 가치를 결정한다. 필요한 자금은 주식을 새로 찍어 조달하며, 12월에도 대규모 공모가 확정됐다. 이익 지표로 이 회사를 판단할 수 있는 단계가 아니다.",
+        "financials": {
+          "revenueTrend": [
+            {
+              "id": "f1",
+              "statement": "근거 없음",
+              "evidence_level": "no_source",
+              "sources": []
+            }
+          ],
+          "profitTrend": [
+            {
+              "id": "f2",
+              "statement": "근거 없음",
+              "evidence_level": "no_source",
+              "sources": []
+            }
+          ],
+          "guidance": [],
+          "estimateRevisions": {
+            "direction": "lowered",
+            "claims": []
+          }
+        },
+        "estimatesNarrative": "애널리스트들은 오루카의 적자 전망을 오히려 키우고 있다. 2026년 주당손실 전망은 90일 전보다 10% 깊어진 -2.60달러이고, 최근 30일 사이 하향 3명·상향 0명이다. 매출 추정은 올해와 내년 모두 0달러여서 전망치가 말해 주는 것은 손실 규모와 자금 소요뿐이다. 최근 4개 분기 중 예상보다 나았던 분기는 2개로 절반이다.",
+        "newDrivers": [
+          {
+            "what": "ORKA-001 — 1년에 한 번 투여를 노리는 건선 치료 항체 신약",
+            "kind": "product",
+            "stage": "발표만",
+            "since": "2026-12-14",
+            "basis": [
+              {
+                "id": "d1",
+                "statement": "초기 투여만 받고 추가 투여 없이 1년 뒤에도 완전히 깨끗한 피부를 유지한 환자가 89%로, 1년 1회 투여 가능성을 뒷받침했다.",
+                "evidence_level": "sourced",
+                "sources": [
+                  {
+                    "title": "Oruka Therapeutics 8-K (2026-12-14) — Week 52 results from Phase 2a EVERLAST-A trial of ORKA-001",
+                    "publisher": "SEC EDGAR",
+                    "url": "https://www.sec.gov/Archives/edgar/data/907654/000121390026129117/ea0315351-8k_oruka.htm",
+                    "date": "2026-12-14",
+                    "quote": "89% in the no-dose arm and 79% in the Q6M arm maintained PASI 100 at Week 52",
+                    "verified": "ok",
+                    "httpStatus": 200
+                  }
+                ]
+              },
+              {
+                "id": "d2",
+                "statement": "회사는 이 결과를 바탕으로 임상 3상을 2027년 1분기에 시작할 계획이다.",
+                "evidence_level": "sourced",
+                "sources": [
+                  {
+                    "title": "Oruka psoriasis drug keeps skin clear for a year in long-term results",
+                    "publisher": "BioPharma Dive",
+                    "url": "https://www.biopharmadive.com/news/oruka-psoriasis-drug-long-term-results-everlast-skyrizi/877202/",
+                    "date": "2026-12-15",
+                    "quote": "Phase 3 testing should begin in the first quarter of 2027.",
+                    "verified": "ok",
+                    "httpStatus": 200
+                  }
+                ]
+              }
+            ],
+            "revenueImpact": [],
+            "profitImpact": [],
+            "expectedGrowth": [],
+            "counter": [
+              {
+                "id": "d3",
+                "statement": "이미 팔리고 있는 애브비 스카이리치가 같은 기준으로 약 80%여서, 기존 약과의 차이가 생각만큼 크지 않을 수 있다.",
+                "evidence_level": "sourced",
+                "sources": [
+                  {
+                    "title": "Oruka psoriasis drug keeps skin clear for a year in long-term results",
+                    "publisher": "BioPharma Dive",
+                    "url": "https://www.biopharmadive.com/news/oruka-psoriasis-drug-long-term-results-everlast-skyrizi/877202/",
+                    "date": "2026-12-15",
+                    "quote": "around 80% of patients with totally clear skin after 16 weeks maintained those results a year after testing began",
+                    "verified": "ok",
+                    "httpStatus": 200
+                  }
+                ]
+              },
+              {
+                "id": "d4",
+                "statement": "임상 3상 비용을 주식 발행으로 대고 있어, 주당 100달러에 8억 달러를 찍은 만큼 기존 주주 몫이 줄어든다.",
+                "evidence_level": "sourced",
+                "sources": [
+                  {
+                    "title": "Oruka Therapeutics (ORKA) Prices Upsized $800 Mln Public Offering At $100/Shr",
+                    "publisher": "RTTNews (Nasdaq)",
+                    "url": "https://www.nasdaq.com/articles/oruka-therapeutics-orka-prices-upsized-800-mln-public-offering-100-shr",
+                    "date": "2026-12-16",
+                    "quote": "Oruka Therapeutics (ORKA) Prices Upsized $800 Mln Public Offering At $100/Shr",
+                    "verified": "ok",
+                    "httpStatus": 200
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "nNarrative": "새로운 것은 ORKA-001 이라는 건선 치료 항체다. 초기 투여만 받고 추가 투여 없이 1년 뒤에도 피부가 완전히 깨끗한 환자가 89%로 나왔다. 1년에 한 번 맞는 약이 되면 3개월마다 맞는 기존 약보다 환자 부담이 크게 줄어든다. 다만 아직 임상 2상 단계이고 3상은 2027년 1분기에 시작할 계획이라 매출은 한 푼도 없다. 회사가 내놓은 매출·이익 전망도 없어 이 약이 얼마를 벌지는 숫자로 확인되지 않는다. 그래서 새로운 것은 분명하지만 돈이 되는지는 아직 증명 전이다.",
+        "nVerdict": "부분 충족",
+        "canslim": [
+          {
+            "item": "C 최근 분기 이익",
+            "status": "미충족",
+            "evidence": "최근 분기 적자 확대 · 2026년 12월 결산분기 주당손실 전망 -0.76달러, 1년 전 -0.45달러 (순이익 기준, 주식 수 변동 미반영)"
+          },
+          {
+            "item": "A 연간 이익 성장",
+            "status": "미충족",
+            "evidence": "2026년 연간 주당손실 전망 -2.60달러로 전년 -1.85달러보다 확대 · 3년 추세·ROE 는 확인 불가 (순이익 기준, 주식 수 변동 미반영)"
+          },
+          {
+            "item": "N 신제품·신서비스",
+            "status": "미충족",
+            "evidence": "ORKA-001 의 52주 임상 결과는 확인되나 매출·이익 영향 숫자가 없어 부분 충족"
+          },
+          {
+            "item": "S 수급",
+            "status": "충족",
+            "evidence": "최근 5일 거래량 20일 평균의 2.03배 · 오늘 거래대금 4.15배(상승일) · 상장주식 68M주 · 유통주식은 확인 불가"
+          },
+          {
+            "item": "L 주도주",
+            "status": "충족",
+            "evidence": "상대강도 상위 1개월 1.67% · 3개월 2.66% · 6개월 7.44% · 기준 상위 20%"
+          },
+          {
+            "item": "I 기관 보유",
+            "status": "확인 불가",
+            "evidence": "기관 보유 자료를 받지 않는다"
+          },
+          {
+            "item": "M 시장 방향",
+            "status": "미충족",
+            "evidence": "시장 판정 빨강 — 10일선이 20일선 아래 1일째 · 마진부채는 1년 전보다 +12.1% 로 정상 범위"
+          }
+        ],
+        "risks": [
+          {
+            "id": "r1",
+            "statement": "주당 100달러에 8억 달러 규모 공모가 확정돼 기존 주주 몫이 줄어든다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Oruka Therapeutics (ORKA) Prices Upsized $800 Mln Public Offering At $100/Shr",
+                "publisher": "RTTNews (Nasdaq)",
+                "url": "https://www.nasdaq.com/articles/oruka-therapeutics-orka-prices-upsized-800-mln-public-offering-100-shr",
+                "date": "2026-12-16",
+                "quote": "Oruka Therapeutics (ORKA) Prices Upsized $800 Mln Public Offering At $100/Shr",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "r2",
+            "statement": "핵심 임상 3상이 아직 시작 전이라, 2027년 1분기 일정이 밀리면 지금 가격의 전제가 흔들린다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Oruka psoriasis drug keeps skin clear for a year in long-term results",
+                "publisher": "BioPharma Dive",
+                "url": "https://www.biopharmadive.com/news/oruka-psoriasis-drug-long-term-results-everlast-skyrizi/877202/",
+                "date": "2026-12-15",
+                "quote": "Phase 3 testing should begin in the first quarter of 2027.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "r3",
+            "statement": "이미 시장을 잡고 있는 애브비 스카이리치의 1년 유지율이 약 80%로 비교돼, 경쟁 우위 폭이 좁을 수 있다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Oruka psoriasis drug keeps skin clear for a year in long-term results",
+                "publisher": "BioPharma Dive",
+                "url": "https://www.biopharmadive.com/news/oruka-psoriasis-drug-long-term-results-everlast-skyrizi/877202/",
+                "date": "2026-12-15",
+                "quote": "around 80% of patients with totally clear skin after 16 weeks maintained those results a year after testing began",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "r4",
+            "statement": "직전 실적 발표 뒤 주가가 12.7% 밀린 적이 있어, 소식에 따라 출렁이는 폭이 크다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Oruka Therapeutics, Inc. (ORKA) Down 12.7% Since Last Earnings Report: Can It Rebound?",
+                "publisher": "Zacks (Nasdaq)",
+                "url": "https://www.nasdaq.com/articles/oruka-therapeutics-inc-orka-down-127-last-earnings-report-can-it-rebound",
+                "date": "2026-12-09",
+                "quote": "Oruka Therapeutics, Inc. (ORKA) Down 12.7% Since Last Earnings Report: Can It Rebound?",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "structuralRisks": [
+          "매출이 전혀 없는 임상 단계 회사라 운영 자금을 계속 주식 발행으로 조달해야 한다.",
+          "회사 가치가 사실상 건선 치료제 ORKA-001 하나에 걸려 있다.",
+          "신약은 규제 당국 심사를 통과해야 팔 수 있어 결과가 한 번에 뒤집힐 수 있다."
+        ],
+        "chartCheck": [
+          {
+            "item": "선행 상승",
+            "status": "충족",
+            "evidence": "3개월 최대상승 76% · 기준 30% 이상"
+          },
+          {
+            "item": "횡보 길이",
+            "status": "확인 불가",
+            "evidence": "쉬는 구간(베이스)이 없다"
+          },
+          {
+            "item": "저점 높아짐",
+            "status": "확인 불가",
+            "evidence": "쉬는 구간(베이스)이 없다"
+          },
+          {
+            "item": "깊이",
+            "status": "확인 불가",
+            "evidence": "쉬는 구간(베이스)이 없다"
+          },
+          {
+            "item": "이평선 위",
+            "status": "충족",
+            "evidence": "종가 121.75 · 20일선 102.62 · 50일선 95.3"
+          },
+          {
+            "item": "거래량 마름",
+            "status": "미충족",
+            "evidence": "최근 5일 거래량 = 20일 평균의 2.03배 · 기준 0.7 이하"
+          },
+          {
+            "item": "돌파 거래량",
+            "status": "확인 불가",
+            "evidence": "쉬는 구간(베이스)이 없다"
+          },
+          {
+            "item": "피벗 거리",
+            "status": "확인 불가",
+            "evidence": "쉬는 구간(베이스)이 없다"
+          },
+          {
+            "item": "손절 폭",
+            "status": "확인 불가",
+            "evidence": "쉬는 구간(베이스)이 없다"
+          },
+          {
+            "item": "10일선 이격",
+            "status": "미충족",
+            "evidence": "10일선 위 2.5 ADR · 기준 2 ADR 이하 (ADR 6.36%)"
+          },
+          {
+            "item": "시장",
+            "status": "미충족",
+            "evidence": "시장 판정 빨강 — 10일선이 20일선 아래 1일째"
+          }
+        ],
+        "chartObservation": {
+          "base": "쉬는 구간(베이스)이 잡히지 않아 넘으면 사는 선과 예비 손절이 계산되지 않았다. 최근 10거래일만 봐도 12월 11일 종가 94.07달러에서 12월 16일 121.75달러까지 올라 폭이 매우 넓다. 저점이 높아지는지, 폭이 좁아지는지도 쉬는 구간이 없어 확인되지 않는다.",
+          "volume": "거래량은 마르는 게 아니라 늘고 있다. 최근 5일 거래량이 20일 평균의 2.03배이고, 12월 16일 거래량은 20일 평균의 3.61배인 621만주다. 임상 결과가 나온 12월 14일에도 596만주가 실려 직전 열흘 가운데 두 번째로 많았다.",
+          "position": "쉬는 구간이 없어 넘으면 사는 선도, 예비 손절 값도 없다. 종가 121.75달러는 기간 최고가 123.79달러의 1.65% 아래로 사실상 고점권이다. 10일선 위 이격이 2.5 ADR 로, 기준인 2 ADR 보다 벌어져 있다.",
+          "maStack": "종가 121.75달러가 20일선 102.62달러·50일선 95.3달러·150일선 88.68달러를 모두 위에 두고 있는 배열이다. 50일선보다 27.75% 위여서 평균선과의 거리가 멀다.",
+          "note": "그림에서도 12월 중순 긴 양봉 두 개와 그 아래 큰 거래량 막대 두 개가 보이고, 그 앞에 평평한 구간은 보이지 않는다. 그림과 숫자가 일치한다."
+        },
+        "entryChecklist": [
+          "12월 16일 고가 123.79달러 위에서 2~8주짜리 쉬는 구간이 새로 만들어지고 저점이 점점 높아지는지",
+          "그 쉬는 구간에서 최근 5일 거래량이 20일 평균의 0.7배 이하로 마르는지 (지금은 2.03배)",
+          "10일선 위 이격이 2 ADR(ADR 6.36%) 이내로 좁혀지는지 (지금은 2.5 ADR)",
+          "시장 판정이 빨간불에서 벗어나 지수의 10일선이 20일선 위로 다시 올라오는지",
+          "8억 달러 공모 물량이 소화된 뒤에도 20일선 102.62달러를 종가로 지키는지"
+        ],
+        "earningsRisk": "확정된 실적 발표 일정 없음(달력 기준)이며, 야후 파이낸스는 다음 발표를 2027년 3월 11일로 추정한다. 매출이 없는 회사라 실적보다 2027년 1분기로 예고된 임상 3상 시작 여부가 더 큰 변수다.",
+        "confidence": "medium",
+        "factcheck": {
+          "verdict": "pass",
+          "removed": [],
+          "reasons": [
+            "모든 숫자(89%, 79%, 71%, 90%, 5억 달러, 8억 달러, 주당 100달러, 12.7%)가 출처 제목·quote와 정확히 일치",
+            "날짜(12월 14일, 2026-12-14~16, 2027년 1분기)가 출처와 일치",
+            "리스크 주장(일정 지연 가능성, 경쟁 우위 평가)이 출처의 사실 근거 위에 타당한 분석",
+            "서술문이 근거 있는 사실만 포함, 별도 수정 필요 없음"
+          ]
+        },
+        "consensus": {
+          "saleCy": 0,
+          "saleNy": 0,
+          "epsCy": 40.71,
+          "epsNy": 12.42,
+          "cyTrend": 10.01,
+          "nyTrend": 2.25
+        },
+        "researchedOn": "2026-12-17",
+        "session": "2026-12-16",
+        "carried": false,
+        "source": "ondemand"
+      }
+    },
+    {
       "ticker": "KOD",
       "nameKo": "코디악 사이언시스",
       "sector": "Healthcare",
@@ -16310,5 +17450,5 @@ window.ONDEMAND_DATA = {
       }
     }
   ],
-  "updated": "2026-12-15T23:09:59.204Z"
+  "updated": "2026-12-16T23:06:40.056Z"
 };
