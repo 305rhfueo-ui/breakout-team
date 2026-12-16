@@ -1,5 +1,5 @@
 window.HOLDINGS_DATA = {
-  "updated": "2026-12-16T13:00:11.047Z",
+  "updated": "2026-12-16T22:10:13.222Z",
   "source": "trades.json",
   "sourceUrl": "https://305rhfueo-ui.github.io/trading-journal/",
   "holdings": [
@@ -9,13 +9,28 @@ window.HOLDINGS_DATA = {
       "items": [
         {
           "type": "news",
+          "title": "Prediction: Here's What a $5,000 Investment in Palantir Stock Could Be Worth in 2031",
+          "url": "https://www.nasdaq.com/articles/prediction-heres-what-5000-investment-palantir-stock-could-be-worth-2031",
+          "date": "2026-12-16",
+          "publisher": "The Motley Fool",
+          "ko": null,
+          "tone": null,
+          "isNew": true,
+          "headline": null,
+          "easy": null,
+          "whyMatters": null,
+          "quote": null,
+          "read": false
+        },
+        {
+          "type": "news",
           "title": "Palantir Technologies Inc. (PLTR) Increases Despite Market Slip: Here's What You Need to Know",
           "url": "https://www.nasdaq.com/articles/palantir-technologies-inc-pltr-increases-despite-market-slip-heres-what-you-need-know-0",
           "date": "2026-12-15",
           "publisher": "Zacks",
           "ko": "팔란티어 주가, 시장 약세 속에서도 1.18% 상승 마감",
           "tone": "good",
-          "isNew": true,
+          "isNew": false,
           "headline": "팔란티어 주가, 시장 약세 속에서도 1.18% 상승 마감",
           "easy": "직전 거래 세션에서 팔란티어(PLTR)가 177.96달러로 마감해 전일보다 1.18% 올랐다. 시장 전반이 밀리는 가운데서도 오른 것이다. 기사 요약만 확인됐고, 상승 이유는 나오지 않았다.",
           "whyMatters": "보유 중이라면 하루 단위로는 평가액이 소폭 늘어난 소식이다. 다만 상승 원인은 기사에 안 나와 있어 이것만으로 흐름을 판단하기는 어렵다.",
@@ -109,21 +124,6 @@ window.HOLDINGS_DATA = {
           "headline": "팔란티어 주가가 2026년 내내 제자리걸음이다",
           "easy": "제목과 요약에 따르면 팔란티어 주가는 2026년 들어 거의 오르지 않았다. 요약은 매출 성장세가 투자자를 계속 놀라게 한다고 전한다. 본문은 제공되지 않아 2027년 전망에 대한 구체적 내용은 기사에 안 나왔다.",
           "whyMatters": "주가가 올라야 이익인 보유자에게는 실적 성장과 주가 정체가 엇갈리는 상황이라는 점이 참고 사항이다.",
-          "quote": null,
-          "read": false
-        },
-        {
-          "type": "news",
-          "title": "Palantir Technologies Showcases New AI Partnerships and Real-World Uses at Conference",
-          "url": "https://www.nasdaq.com/articles/palantir-technologies-showcases-new-ai-partnerships-and-real-world-uses-conference",
-          "date": "2026-12-11",
-          "publisher": "MarketBeat",
-          "ko": "팔란티어가 행사에서 새 AI 파트너십을 선보였다",
-          "tone": "good",
-          "isNew": false,
-          "headline": "팔란티어가 행사에서 새 AI 파트너십을 선보였다",
-          "easy": "요약에 따르면 팔란티어는 회사 행사에서 새 AI 파트너십과 고객 활용 사례를 소개했다. 요약 제목은 기술주 매도세 속에서도 성장 스토리가 더 강해질 수 있다고 썼다. 본문은 없어 세부 내용은 기사에 안 나왔다.",
-          "whyMatters": "보유자에게는 사업 확장 소식이라 긍정적으로 볼 수 있다. 다만 구체적인 계약 규모나 실적 영향은 확인되지 않았다.",
           "quote": null,
           "read": false
         },
