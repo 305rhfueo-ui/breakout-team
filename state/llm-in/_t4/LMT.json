@@ -1,0 +1,166 @@
+{
+ "ticker": "LMT",
+ "news": [
+  {
+   "title": "LMT vs. HWM: Which Stock Is the Better Value Option?",
+   "url": "https://www.nasdaq.com/articles/lmt-vs-hwm-which-stock-better-value-option-1",
+   "date": "2026-12-16",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Why Lockheed Martin Stock Dropped Today",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/why-lockheed-martin-stock-dropped-192147913.html",
+   "date": "2026-12-16",
+   "publisher": "Motley Fool",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Can B-2 Repair Work Support Northrop Grumman's Growth?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/b-2-repair-support-northrop-153700809.html",
+   "date": "2026-12-16",
+   "publisher": "Zacks",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Morgan Stanley Adjusts Price Target on Lockheed Martin to $696 From $835, Keeps Overweight Rating",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/morgan-stanley-adjusts-price-target-140105211.html",
+   "date": "2026-12-16",
+   "publisher": "MT Newswires",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Leidos missile sensor advances U.S. Army precision strike capabilities",
+   "url": "https://finance.yahoo.com/technology/articles/leidos-missile-sensor-advances-u-140000968.html",
+   "date": "2026-12-16",
+   "publisher": "PR Newswire",
+   "via": "Yahoo"
+  }
+ ],
+ "filings": [
+  {
+   "form": "8-K",
+   "filingDate": "2026-10-22",
+   "reportDate": "2026-10-22",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000162828026066780/lmt-20261022.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-08-28",
+   "reportDate": "2026-08-24",
+   "items": [
+    "1.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "중요 계약 체결",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000119312526371750/d177255d8k.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-07-23",
+   "reportDate": "2026-07-23",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000162828026049277/lmt-20260723.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-05-13",
+   "reportDate": "2026-05-12",
+   "items": [
+    "5.07"
+   ],
+   "itemsKo": [
+    "주주총회 표결"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000093646826000011/lmt-20260512.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-04-23",
+   "reportDate": "2026-04-23",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000162828026026683/lmt-20260423.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-01-29",
+   "reportDate": "2026-01-29",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000162828026003970/lmt-20260129.htm",
+   "description": "8-K"
+  }
+ ],
+ "financials": null,
+ "krReports": null,
+ "site": {
+  "targetStatus": false,
+  "saleCy": 8.46,
+  "saleNy": 7.21,
+  "epsCy": 42.48,
+  "epsNy": 8.88,
+  "cyTrend": -0.01,
+  "nyTrend": 0.07,
+  "newHigh52": false,
+  "bbCenterBrk5d": false,
+  "fs": {
+   "sale": [
+    10.51,
+    0.32,
+    9.12
+   ],
+   "ni": [
+    436.84,
+    -13.08,
+    155.03
+   ],
+   "opm": [
+    12.36,
+    11.45,
+    11.47
+   ],
+   "updated": "2026-09-08 07:56:35"
+  }
+ }
+}

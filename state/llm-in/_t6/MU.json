@@ -1,0 +1,883 @@
+{
+ "ticker": "MU",
+ "date": "2026-12-17",
+ "session": "2026-12-16",
+ "source": "list",
+ "plan": {
+  "ticker": "MU",
+  "name": "마이크론 테크놀로지",
+  "sector": "Technology",
+  "industry": "Semiconductors",
+  "price": 801.7899780273438,
+  "grade": "C",
+  "state": "pre",
+  "pivot": 990,
+  "stop": 930.41,
+  "distToPivotPct": -19.01,
+  "distToPivotAdr": -2.56,
+  "riskPerSharePct": 6.02,
+  "adrPct": 7.43,
+  "extensionAdr": 1.17,
+  "breakDate": null,
+  "metrics": {
+   "baseBars": 40,
+   "baseWeeks": 8,
+   "depthPct": 44.6,
+   "priorMovePct": 34.2,
+   "higherLows": 1,
+   "contraction": 0.87,
+   "closeRange10Adr": 2.3,
+   "surf10": 1.17,
+   "surf20": 1.68,
+   "slope20": -0.48,
+   "baseLow": 548.13,
+   "lastSwingLow": 653.88
+  },
+  "reasons": [
+   "선행 상승 +34%",
+   "베이스 8주",
+   "✗ 깊이 44.6%",
+   "저점 상승 1회",
+   "진폭 0.87배 · 10일 종가폭 2.3 ADR",
+   "10일선 +1.2 ADR · 20일선 +1.7 ADR",
+   "✗ 20일선 기울기 -0.48%"
+  ],
+  "earnings": "2026-12-17"
+ },
+ "site": {
+  "rs": {
+   "m1": {
+    "v": 0.152860241904334,
+    "pct": 93.55275022542831
+   },
+   "m3": {
+    "v": -0.12324644155751174,
+    "pct": 10.595130748422003
+   },
+   "m6": {
+    "v": -0.19698142722597062,
+    "pct": 12.84941388638413
+   }
+  },
+  "ret1m": 12.54,
+  "ret3m": -26.84,
+  "ret6m": -29.17,
+  "marketCap": "858.86B",
+  "volx": 1.22,
+  "volSurgeWk": 0.94,
+  "high52": 63.91,
+  "newHigh52": false,
+  "adr": 7.43,
+  "div50": 0.1,
+  "div200": 0.48,
+  "targetStatus": false,
+  "saleCy": 107.53,
+  "saleNy": 13.73,
+  "epsCy": 132.41,
+  "epsNy": 15.72,
+  "cyTrend": 0.06,
+  "nyTrend": -2.24,
+  "est": {
+   "cyCur": 175.5143,
+   "cy30": 175.4103,
+   "nyCur": 203.1113,
+   "ny30": 207.76048
+  },
+  "fs": {
+   "sale": [
+    345.72,
+    196.29,
+    56.65
+   ],
+   "ni": [
+    1398.3,
+    770.81,
+    180.21
+   ],
+   "opm": [
+    80.37,
+    67.62,
+    44.98
+   ],
+   "updated": "2026-09-08 10:18:42"
+  },
+  "qualifiedBy": [],
+  "top2Since": {
+   "m1": null,
+   "m3": null,
+   "m6": null
+  },
+  "top2Streak": {
+   "m1": 0,
+   "m3": 0,
+   "m6": 0
+  }
+ },
+ "eye": null,
+ "detail": {
+  "fetchedAt": "2026-12-17",
+  "nameKo": "마이크론 테크놀로지",
+  "nameEn": "MICRON TECHNOLOGY INC",
+  "financials": {
+   "profitLabel": "영업이익",
+   "marginLabel": "영업이익률",
+   "unit": "USD",
+   "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000723125&type=10-Q",
+   "quarters": [
+    {
+     "periodEnd": "2026-09-03",
+     "derived": true,
+     "revenue": 54229000000,
+     "profit": 43751000000,
+     "netIncome": 37701000000,
+     "margin": 80.7,
+     "yoy": {
+      "revenue": 379.3,
+      "profit": 1097.3,
+      "netIncome": 1077.8,
+      "priorEnd": "2025-08-28"
+     }
+    },
+    {
+     "periodEnd": "2026-05-28",
+     "derived": false,
+     "revenue": 41456000000,
+     "profit": 33318000000,
+     "netIncome": 28243000000,
+     "margin": 80.4,
+     "yoy": {
+      "revenue": 345.7,
+      "profit": 1436.1,
+      "netIncome": 1398.3,
+      "priorEnd": "2025-05-29"
+     }
+    },
+    {
+     "periodEnd": "2026-02-26",
+     "derived": false,
+     "revenue": 23860000000,
+     "profit": 16135000000,
+     "netIncome": 13785000000,
+     "margin": 67.6,
+     "yoy": {
+      "revenue": 196.3,
+      "profit": 810,
+      "netIncome": 770.8,
+      "priorEnd": "2025-02-27"
+     }
+    },
+    {
+     "periodEnd": "2025-11-27",
+     "derived": false,
+     "revenue": 13643000000,
+     "profit": 6136000000,
+     "netIncome": 5240000000,
+     "margin": 45,
+     "yoy": {
+      "revenue": 56.7,
+      "profit": 182.2,
+      "netIncome": 180.2,
+      "priorEnd": "2024-11-28"
+     }
+    }
+   ]
+  },
+  "news": {
+   "items": [
+    {
+     "title": "Apple's $8.5 Billion Bet on Micron Could Help Rewrite the Memory Chip Cycle",
+     "url": "https://www.nasdaq.com/articles/apples-85-billion-bet-micron-could-help-rewrite-memory-chip-cycle",
+     "date": "2026-12-16",
+     "publisher": "MarketBeat"
+    },
+    {
+     "title": "Micron & 2 Profitable Stocks With Huge 2027 Upside",
+     "url": "https://www.nasdaq.com/articles/micron-2-profitable-stocks-huge-2027-upside",
+     "date": "2026-12-16",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Micron Stock at a Crossroads: Massive Rally or Brutal Sell-Off Ahead?",
+     "url": "https://www.nasdaq.com/articles/micron-stock-crossroads-massive-rally-or-brutal-sell-ahead",
+     "date": "2026-12-16",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Is Micron the Best High-Growth Memory Chip Stock as Q1 Earnings Approach?",
+     "url": "https://www.nasdaq.com/articles/micron-best-high-growth-memory-chip-stock-q1-earnings-approach",
+     "date": "2026-12-16",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Why Apple's $8.5 Billion Deal Matters for Micron",
+     "url": "https://www.nasdaq.com/articles/why-apples-85-billion-deal-matters-micron",
+     "date": "2026-12-16",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "Why Micron Stock Popped Again Today",
+     "url": "https://www.nasdaq.com/articles/why-micron-stock-popped-again-today-0",
+     "date": "2026-12-16",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "Micron Lands $8.5 Billion Deal With Apple a Day Before Earnings. Is the Stock a Buy?",
+     "url": "https://www.nasdaq.com/articles/micron-lands-85-billion-deal-apple-day-earnings-stock-buy",
+     "date": "2026-12-16",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "Micron vs. Sandisk: Which Memory Stock Is the Better Buy for 2027?",
+     "url": "https://www.nasdaq.com/articles/micron-vs-sandisk-which-memory-stock-better-buy-2027",
+     "date": "2026-12-16",
+     "publisher": "The Motley Fool"
+    }
+   ]
+  },
+  "filings": [
+   {
+    "form": "8-K",
+    "filingDate": "2026-11-05",
+    "itemsKo": [
+     "임원 변동",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/723125/000110465926123389/tm2629062d1_8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-09-30",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000018/mu-20260930.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-08-26",
+    "itemsKo": [
+     "임원 변동",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/723125/000110465926101067/tm2624017d1_8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-06-24",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000013/mu-20260624.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-06-09",
+    "itemsKo": [
+     "임원 변동",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/723125/000110465926071845/tm2617112d1_8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-04-01",
+    "itemsKo": [
+     "기타 중요사건",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/723125/000110465926038249/tm2610810d1_8k.htm"
+   }
+  ],
+  "krReports": {
+   "total": 21,
+   "reports": [
+    {
+     "date": "2026-11-12",
+     "broker": "신한투자증권",
+     "analyst": "김형태, 송혜수",
+     "title": "[마이크론 테크놀로지 (NAS:MU)] 초과 수요 환경 지속",
+     "summary": "- '78년 설립된 미국의 IDM(종합 반도체 업체)로 DRAM과 NAND를 포함한 메모리 반도체 생산. 한국의 삼성전자, SK하이닉스와 DRAM 업계 3강 구도 구축- FY26 매출 1,332억달러 중 DRAM 1,007억달러(76%), NAND 318억달러(24%). Al 서버용 HBM, 고용량 DRAM과 SSD가 성장을 주도- 판가 주도 성장. DRAM 397.7억달러(B/G +5%, ASP +19%), NAND 141억달러(B/G +10%, ASP +30%). SSD가 NAND 매출의 70%를 넘어 믹스 개선 효과",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmkkxgilxmizelgcgxegeq.pdf",
+     "pages": "1"
+    },
+    {
+     "date": "2026-10-30",
+     "broker": "SK증권",
+     "analyst": "한동희",
+     "title": "[마이크론 테크놀로지 (NAS:MU)] 실적 Duration 장기화와 주주환원의 동반",
+     "summary": "- AI 인프라 투자 가속과 공급 후행으로 메모리 공급부족 심화, FY2027·2028 수급 더 타이트해질 전망- FY4Q26 콜에서 Take-or-pay 계약 26건 체결, 2030년 예상 매출액 35% 이상 커버로 SCA 장기화·가시성 제고- 실적 상향 지속과 FY1Q27 주주환원 본격화 전망, 12MF P/E 5.4X로 다운턴 선반영 상태",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmiiekqxezeeicgcgxegeq.pdf",
+     "pages": "5"
+    },
+    {
+     "date": "2026-10-06",
+     "broker": "대신증권",
+     "analyst": "조재운",
+     "title": "[마이크론 테크놀로지 (NAS:MU)] [Issue & News] Netlist와 특허소송 6억 달러 합의 - ITC 수입금지 리스크 해소, 분기당 3천만 달러 5년 분할 지급",
+     "summary": "- Netlist와 특허소송 6억달러 합의, 20개 분기 분할지급- ITC 수입금지 리스크로 이어졌던 소송 해소- 영향 미미, 가이던스·밸류에이션 변수 아님",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmeiglzlkzqqiegcgxegeq.pdf",
+     "pages": "5"
+    },
+    {
+     "date": "2026-10-02",
+     "broker": "한화증권",
+     "analyst": "신승윤",
+     "title": "[마이크론 테크놀로지 (NAS:MU)] 초과 공급 우려는 제한적, 메모리 비중확대 유지",
+     "summary": "- 마이크론의 FY 4Q26 매출액은 542억 달러(YoY +379%), EPS는 33.42달러(YoY +1,003%)로 최고 실적을 경신했다. 각각 컨센서스를 5.3%, 5% 상회했다. 영업이익은 446억 달러(YoY +1,029%)로, 예상치 대비 4.4% 견조했다. 매출총이익률은 87.0%(YoY +41.3%p), 영업이 익률은 82.3%(YoY +47.3%p)를 기록했다. DRAM과 NAND ASP가 전분기 대비 각각 10%대 후반, 약 30% 상승하며 실적 개선을 견인했 다. 분기 영업현금흐름 440억 달러(YoY +667%), 잉여현금흐름 332억 달러(YoY +4,034%), 기말 순현금 683억 달러(흑자 전환)로 확대됐다. 분기 배당금은 주당 0.15달러로 유지했고, 4분기 신용평가사 2곳의 등 급 상향으로 주요 3사 모두 BBB+ 또는 이에 상응하는 신용등급을 확 보했다- 마이크론은 FY 1Q27 가이던스로 중간값 기준 매출액 615억 달러 (YoY +351%, vs. 컨센서스 568억 달러), EPS 38.15 달러(YoY +698%, vs. 컨센서스 36.02 달러)를 제시했다. FY 2027에는 매 분기 매출 증가 와 연간 최고 실적 경신을 전망했다. 매출총이익률은 약 86.25%로, 성 과급·신규 시설 가동 비용 영향으로 1분기 저점 이후 개선될 것으로 예상했다. 메모리 수급은 더욱 타이트해질 전망이며, FY2027 출하 예 정 물량의 75% 이상에 대한 고객 구매 약정을 확보했다. CAPEX는 FY 1Q27 약 115억 달러, 상반기 약 250억 달러이며 하반기에 더욱 확대할 계획이다. 증액분은 주로 CY 2028년 말 이후 클린룸 공간 확 보를 앞당기기 위한 건설에 투입하며, 싱가포르 신규 NAND 팹은 CY 2028년 하반기 초기 생산을 예상했다",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmclmxlxmgqlqzgcgxegeq.pdf",
+     "pages": "7"
+    },
+    {
+     "date": "2026-10-01",
+     "broker": "신한투자증권",
+     "analyst": "김형태, 송혜수",
+     "title": "[마이크론 테크놀로지 (NAS:MU)] 밸류체인 전반의 훈풍 기대",
+     "summary": "- 3~5년 단위의 SCA(Strategic Customer Agreement, 장기계약) 26건으로 전 분기대비 10건 추가. 2030년까지 전체 매출의 35% 이상이 다년 계약 기 반으로 창출 예상. 전체 물량의 1/4는 시장가격 반영하며 기존 방식의 주 기적 협상 구조 유지될 전망- FY4Q26 매출 542.3억달러(+30.8%, 이하 전분기대비), EPS 33.42달러로 컨센서스(513.3억달러, 31.72달러) 각각 5.6%, 5.4% 상회. 제품별 매출은 DRAM 397.7억달러(B/G +5%%, ASP +19%). NAND 141억달러(B/G +10%, ASP +30%), 기타 3.6억달러.- 2027~2028년 DRAM/NAND 연간 B/G 가이던스 각각 20%대 초반/중 반. FY2026 최종 CapEx 274억달러 기록. FY2027 CapEx 추가 확대 계획 (상반기 250억달러, 하반기 250억달러 이상). FY2027 CapEx 증가율 최소 80%를 상회하나 초기 비용은 인프라 비중 높아 제한적 공급 환경 지속 전망",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmclkiieqxiceigcgxegeq.pdf",
+     "pages": "4"
+    },
+    {
+     "date": "2026-10-01",
+     "broker": "키움증권",
+     "analyst": "박유악",
+     "title": "[마이크론 테크놀로지 (NAS:MU)] 2028년에도 메모리 호황이 이어질 수 있을까",
+     "summary": "- 3Q26CY, 4Q26CY 실적 모두 시장 컨센서스 상회. 당사 전망에는 대체로 부합- SCA 26개, RPO $150B, 재무적 약정 금액 $32B로 당사의 시장 전망치에 부합- 단기 실적보다는 '28~'29년에도 메모리 호황이 이어질지 여부에 더 관심 가질 필요",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmclelkeqxzexmgcgxegeq.pdf",
+     "pages": "6"
+    },
+    {
+     "date": "2026-10-01",
+     "broker": "메리츠증권",
+     "analyst": "김선우",
+     "title": "[마이크론 테크놀로지 (NAS:MU)] FY4Q26리뷰 (1) 더 높고, 더 긴 사이클",
+     "summary": "- 마이크론은 FY4Q26 실적 컨퍼런스 (=CY3Q26)를 통해 시장 기대치를 큰폭으로 능가하는 실적과 차분기 가이던스를 발표. 메모리 업황에 대한 높은 기대감으로 실적 눈높이 역시 크게 상향되어 왔음에도, 분기 실적과 가이던스는 서프라이즈 수준으로 제시됨. 다만, 국내 메모리 업체들의 실적 성과급 반영 결정과 마찬가지 로, 동사 역시 차분기 성과급 지급을 위한 비용반영을 결정하며 CY4Q26을 이익률 개선이 정체된 후 내년말까지 지속 상승할 것으로 전망함. 이에 기반해 긍정적인 실적 및 산업 전망에도 불구하고 동사 주가는 시간외 강보합 수준에 머무르는 중- 동사는 지난분기부터 SCA(구속력 있는 장기공급계약, Strategic Customer Agreement)의 구체적인 내용을 공개하며 업사이클 장기화 및 메모리 산업의 구 조적 변화를 선제적으로 주장함. 금번 설명회에서는 SCA 내용이 더욱 긍정적으로 변모함. 지난분기 공개했던 16건의 SCA 계약은 26개로 증가했으며, 일부 기존 계 약은 기간이 연장되고 더 우호적인 조건으로 변모했음. 또한 총 SCA 계약으로 인 한 선수금은 320억달러에 달하며 대부분 현금 납입 보증금 형태임",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmclegmzkeiixkgcgxegeq.pdf",
+     "pages": "8"
+    },
+    {
+     "date": "2026-09-01",
+     "broker": "대신증권",
+     "analyst": "조재운",
+     "title": "[마이크론 테크놀로지 (NAS:MU)] [Issue & News] 대만 노조 파업 초읽기 - AI 슈퍼사이클 이익배분 갈등 표면화",
+     "summary": "- 대만 노조 80%, 파업 찬성 설문 결과 공개- 영업이익 15% 분기 배분 신제도 요구- HBM4 핵심 거점, 파업 시 로드맵 변수",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqllicxlicgcexmgcgxegeq.pdf",
+     "pages": "5"
+    }
+   ]
+  }
+ },
+ "detailNote": null,
+ "reportPdfs": [
+  {
+   "file": "MU-report1.pdf",
+   "broker": "신한투자증권",
+   "analyst": "김형태, 송혜수",
+   "date": "2026-11-12",
+   "title": "[마이크론 테크놀로지 (NAS:MU)] 초과 수요 환경 지속",
+   "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmkkxgilxmizelgcgxegeq.pdf",
+   "pages": "1"
+  },
+  {
+   "file": "MU-report2.pdf",
+   "broker": "SK증권",
+   "analyst": "한동희",
+   "date": "2026-10-30",
+   "title": "[마이크론 테크놀로지 (NAS:MU)] 실적 Duration 장기화와 주주환원의 동반",
+   "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmiiekqxezeeicgcgxegeq.pdf",
+   "pages": "5"
+  }
+ ],
+ "cnbc": [
+  {
+   "title": "Micron's Apple memory deal is the latest in a string of wins. Now comes the big test",
+   "url": "https://www.cnbc.com/investingclub/2026/12/16/microns-apple-deal-is-the-latest-in-a-string-of-wins-now-the-big-test.html",
+   "date": "2026-12-16",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Apple announces $8.5 billion deal with Micron for memory",
+   "url": "https://www.cnbc.com/2026/12/16/apple-micron-memory-deal.html",
+   "date": "2026-12-16",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "4 big things we're watching in the stock market this week",
+   "url": "https://www.cnbc.com/investingclub/2026/12/13/4-big-things-were-watching-in-the-stock-market-this-week.html",
+   "date": "2026-12-13",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "CNBC Markets Now: December 16, 2026",
+   "url": "https://www.cnbc.com/video/2026/12/16/cnbc-markets-now-december-16-2026.html",
+   "date": "2026-12-16",
+   "publisher": "CNBC",
+   "kind": "video"
+  },
+  {
+   "title": "Apple and Micron deepen ties with $8.5 billion memory deal",
+   "url": "https://www.cnbc.com/video/2026/12/16/apple-and-micron-deepen-ties-with-8-point-5-billion-memory-deal.html",
+   "date": "2026-12-16",
+   "publisher": "CNBC",
+   "kind": "video"
+  },
+  {
+   "title": "Options Action: Micron reports earnings tomorrow",
+   "url": "https://www.cnbc.com/video/2026/12/16/options-action-micron-reports-earnings-tomorrow.html",
+   "date": "2026-12-16",
+   "publisher": "CNBC",
+   "kind": "video"
+  },
+  {
+   "title": "Apple, Micron announce $8.5 billion deal to make memory chips in Virginia",
+   "url": "https://www.cnbc.com/video/2026/12/16/apple-and-micron-announce-8-point-5-billion-deal-to-make-memory-chips-in-virginia.html",
+   "date": "2026-12-16",
+   "publisher": "CNBC",
+   "kind": "video"
+  },
+  {
+   "title": "Watch CNBC’s full discussion with the ‘Squawk on the Street’ crew on new reported Jensen Huang affairs",
+   "url": "https://www.cnbc.com/video/2026/12/16/watch-cnbcas-full-discussion-with-the-asquawk-on-the-streeta-crew-on-new-reported-jensen-huang-affairs.html",
+   "date": "2026-12-16",
+   "publisher": "CNBC",
+   "kind": "video"
+  }
+ ],
+ "kis": {
+  "ticker": "MU",
+  "fetchedAt": "2026-12-17",
+  "source": "한국투자증권 Open API",
+  "per": 10.94,
+  "pbr": 6.63,
+  "eps": 74.21,
+  "bps": 122.35,
+  "shares": 1280930000,
+  "marketCapM": 1039833,
+  "high52": 1254.6097,
+  "high52Date": "2026-06-25",
+  "low52": 221.4385,
+  "low52Date": "2025-12-17",
+  "last": 811.78,
+  "prevClose": 743.26,
+  "nameKo": "마이크론 테크놀로지",
+  "nameEn": "MICRON TECHNOLOGY INC",
+  "listedOn": null,
+  "exchange": "나스닥",
+  "listedShares": 1280930000
+ },
+ "estimates": {
+  "ticker": "MU",
+  "url": "https://finance.yahoo.com/quote/MU/analysis/",
+  "fetchedAt": "2026-12-17",
+  "source": "Yahoo Finance",
+  "periods": [
+   {
+    "period": "0q",
+    "endDate": "2026-11-30",
+    "eps": 38.44,
+    "epsLow": 37.79,
+    "epsHigh": 40.2,
+    "epsYearAgo": 4.78,
+    "epsAnalysts": 31,
+    "epsGrowth": "n/m",
+    "epsCur": "USD",
+    "rev": 62160857510,
+    "revAnalysts": 34,
+    "revYearAgo": 13643000000,
+    "revGrowth": 355.6,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-02-28",
+    "eps": 42.25,
+    "epsLow": 39.3,
+    "epsHigh": 49.79,
+    "epsYearAgo": 12.2,
+    "epsAnalysts": 30,
+    "epsGrowth": 246.3,
+    "epsCur": "USD",
+    "rev": 67380466420,
+    "revAnalysts": 32,
+    "revYearAgo": 23860000000,
+    "revGrowth": 182.4,
+    "revCur": "USD"
+   },
+   {
+    "period": "0y",
+    "endDate": "2027-08-31",
+    "eps": 175.05,
+    "epsLow": 155.51,
+    "epsHigh": 208.07,
+    "epsYearAgo": 75.52,
+    "epsAnalysts": 37,
+    "epsGrowth": 131.8,
+    "epsCur": "USD",
+    "rev": 275708046240,
+    "revAnalysts": 43,
+    "revYearAgo": 133188000000,
+    "revGrowth": 107,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1y",
+    "endDate": "2028-08-31",
+    "eps": 203.77,
+    "epsLow": 128.49,
+    "epsHigh": 318.18,
+    "epsYearAgo": 175.05,
+    "epsAnalysts": 35,
+    "epsGrowth": 16.4,
+    "epsCur": "USD",
+    "rev": 315354321990,
+    "revAnalysts": 42,
+    "revYearAgo": 275708046240,
+    "revGrowth": 14.4,
+    "revCur": "USD"
+   }
+  ],
+  "changes": [
+   {
+    "period": "0q",
+    "endDate": "2026-11-30",
+    "cur": "USD",
+    "now": 38.44,
+    "d7": 0.5,
+    "d30": 0.4,
+    "d90": 10,
+    "ago90": 34.95,
+    "up7": 0,
+    "up30": 2,
+    "down7": 1,
+    "down30": 1
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-02-28",
+    "cur": "USD",
+    "now": 42.25,
+    "d7": 0.2,
+    "d30": 0,
+    "d90": 11.5,
+    "ago90": 37.89,
+    "up7": 0,
+    "up30": 1,
+    "down7": 2,
+    "down30": 3
+   },
+   {
+    "period": "0y",
+    "endDate": "2027-08-31",
+    "cur": "USD",
+    "now": 175.05,
+    "d7": 0,
+    "d30": -0.2,
+    "d90": 11.6,
+    "ago90": 156.8,
+    "up7": 0,
+    "up30": 1,
+    "down7": 2,
+    "down30": 4
+   },
+   {
+    "period": "+1y",
+    "endDate": "2028-08-31",
+    "cur": "USD",
+    "now": 203.77,
+    "d7": -0.4,
+    "d30": -1.9,
+    "d90": 18.8,
+    "ago90": 171.59,
+    "up7": 0,
+    "up30": 1,
+    "down7": 2,
+    "down30": 4
+   }
+  ],
+  "surprises": [
+   {
+    "quarter": "2026-08-31",
+    "actual": 33.42,
+    "estimate": 31.82,
+    "surprisePct": 5,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-05-31",
+    "actual": 25.11,
+    "estimate": 20.69,
+    "surprisePct": 21.4,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-02-28",
+    "actual": 12.2,
+    "estimate": 9.16,
+    "surprisePct": 33.2,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2025-11-30",
+    "actual": 4.78,
+    "estimate": 3.96,
+    "surprisePct": 20.6,
+    "cur": "USD"
+   }
+  ],
+  "beats": 4,
+  "ratings": {
+   "upgrades": 1,
+   "downgrades": 1,
+   "initiations": 0,
+   "ptRaised": 6,
+   "ptLowered": 11,
+   "total": 30,
+   "recent": [
+    {
+     "date": "2026-12-14",
+     "firm": "Susquehanna",
+     "action": "main",
+     "from": "Positive",
+     "to": "Positive",
+     "ptAction": "Lowers",
+     "pt": 1750,
+     "ptPrior": 2000
+    },
+    {
+     "date": "2026-12-14",
+     "firm": "B of A Securities",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Lowers",
+     "pt": 950,
+     "ptPrior": 1550
+    },
+    {
+     "date": "2026-12-14",
+     "firm": "Wedbush",
+     "action": "main",
+     "from": "Outperform",
+     "to": "Outperform",
+     "ptAction": "Lowers",
+     "pt": 1200,
+     "ptPrior": 1400
+    },
+    {
+     "date": "2026-12-14",
+     "firm": "Rosenblatt",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Maintains",
+     "pt": 1900,
+     "ptPrior": 1900
+    },
+    {
+     "date": "2026-12-14",
+     "firm": "Cantor Fitzgerald",
+     "action": "main",
+     "from": "Overweight",
+     "to": "Overweight",
+     "ptAction": "Lowers",
+     "pt": 1500,
+     "ptPrior": 2000
+    },
+    {
+     "date": "2026-12-10",
+     "firm": "Citigroup",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Lowers",
+     "pt": 1000,
+     "ptPrior": 1300
+    },
+    {
+     "date": "2026-12-09",
+     "firm": "RBC Capital",
+     "action": "main",
+     "from": "Outperform",
+     "to": "Outperform",
+     "ptAction": "Lowers",
+     "pt": 1000,
+     "ptPrior": 1500
+    },
+    {
+     "date": "2026-12-08",
+     "firm": "Stifel",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Lowers",
+     "pt": 1000,
+     "ptPrior": 1500
+    },
+    {
+     "date": "2026-12-07",
+     "firm": "Mizuho",
+     "action": "main",
+     "from": "Outperform",
+     "to": "Outperform",
+     "ptAction": "Lowers",
+     "pt": 1100,
+     "ptPrior": 1400
+    },
+    {
+     "date": "2026-12-07",
+     "firm": "Bernstein",
+     "action": "down",
+     "from": "Outperform",
+     "to": "Market Perform",
+     "ptAction": "Lowers",
+     "pt": 760,
+     "ptPrior": 1300
+    }
+   ]
+  },
+  "nextEarnings": {
+   "date": "2026-12-17",
+   "upcoming": true,
+   "estimated": false
+  }
+ },
+ "chart": {
+  "lastBar": "2026-12-16",
+  "numbers": {
+   "price": 801.79,
+   "ma20": 701.96,
+   "ma50": 801,
+   "ma150": 906.71,
+   "distMA50": 0.1,
+   "periodHigh": 1255,
+   "pullbackFromHigh": -36.11,
+   "volRatio20": 1.06,
+   "dryUpRatio": 1.09
+  },
+  "last10": [
+   {
+    "d": "2026-12-03",
+    "o": 738.47,
+    "h": 774.8,
+    "l": 736.01,
+    "c": 761.1,
+    "v": 34951600,
+    "clsPos": 65,
+    "gapPct": 2.64
+   },
+   {
+    "d": "2026-12-04",
+    "o": 719.5,
+    "h": 743.43,
+    "l": 705.61,
+    "c": 727.08,
+    "v": 36436000,
+    "clsPos": 57,
+    "gapPct": -5.47
+   },
+   {
+    "d": "2026-12-07",
+    "o": 682.13,
+    "h": 682.13,
+    "l": 653.88,
+    "c": 678.12,
+    "v": 31010300,
+    "clsPos": 86,
+    "gapPct": -6.18
+   },
+   {
+    "d": "2026-12-08",
+    "o": 682.31,
+    "h": 688.56,
+    "l": 658.35,
+    "c": 665.15,
+    "v": 25325500,
+    "clsPos": 23,
+    "gapPct": 0.62
+   },
+   {
+    "d": "2026-12-09",
+    "o": 664.65,
+    "h": 739.76,
+    "l": 664.01,
+    "c": 739.08,
+    "v": 50280700,
+    "clsPos": 99,
+    "gapPct": -0.08
+   },
+   {
+    "d": "2026-12-10",
+    "o": 725.61,
+    "h": 776.73,
+    "l": 705,
+    "c": 709.77,
+    "v": 46810900,
+    "clsPos": 7,
+    "gapPct": -1.82
+   },
+   {
+    "d": "2026-12-11",
+    "o": 727.78,
+    "h": 764.42,
+    "l": 719.56,
+    "c": 756.75,
+    "v": 43519000,
+    "clsPos": 83,
+    "gapPct": 2.54
+   },
+   {
+    "d": "2026-12-14",
+    "o": 765.26,
+    "h": 806.34,
+    "l": 738.27,
+    "c": 739.65,
+    "v": 42058300,
+    "clsPos": 2,
+    "gapPct": 1.12
+   },
+   {
+    "d": "2026-12-15",
+    "o": 757.4,
+    "h": 776.59,
+    "l": 742,
+    "c": 743.26,
+    "v": 42411300,
+    "clsPos": 4,
+    "gapPct": 2.4
+   },
+   {
+    "d": "2026-12-16",
+    "o": 788.7,
+    "h": 811.11,
+    "l": 777.7,
+    "c": 801.79,
+    "v": 42403404,
+    "clsPos": 72,
+    "gapPct": 6.11
+   }
+  ],
+  "png3m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/MU-3m.png",
+  "png6m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/MU-6m.png"
+ },
+ "market": {
+  "verdict": "red",
+  "ko": "🔴 10일선이 20일선 아래 1일째(2026-12-15부터) — 새로 사지 않고, 들고 있는 것도 정리 검토",
+  "finraKo": "🟢 빚내서 산 주식(마진부채)이 1년 전보다 +12.1% — 정상 범위",
+  "finraLevel": "normal"
+ },
+ "nDeep": {
+  "nVerdict": "충족",
+  "headline": "AI 데이터센터 메모리 품귀와 다년 의무구매 장기계약이 사상 최대 이익을 끌고 있다",
+  "researchedOn": "2026-11-07"
+ }
+}

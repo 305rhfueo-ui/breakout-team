@@ -1,0 +1,817 @@
+{
+ "ticker": "TMO",
+ "date": "2026-12-17",
+ "session": "2026-12-16",
+ "source": "list",
+ "plan": {
+  "ticker": "TMO",
+  "name": "써모 피셔 사이언티픽",
+  "sector": "Healthcare",
+  "industry": "Diagnostics & Research",
+  "price": 698.4500122070312,
+  "grade": "C",
+  "state": "pre",
+  "pivot": 727.56,
+  "stop": 707.84,
+  "distToPivotPct": -4,
+  "distToPivotAdr": -1.42,
+  "riskPerSharePct": 2.71,
+  "adrPct": 2.82,
+  "extensionAdr": 0.43,
+  "breakDate": null,
+  "metrics": {
+   "baseBars": 27,
+   "baseWeeks": 5.4,
+   "depthPct": 10.4,
+   "priorMovePct": 25.4,
+   "higherLows": 0,
+   "contraction": 1.01,
+   "closeRange10Adr": 2.6,
+   "surf10": 0.43,
+   "surf20": 0.51,
+   "slope20": -0.84,
+   "baseLow": 651.91,
+   "lastSwingLow": 667.94
+  },
+  "reasons": [
+   "✗ 선행 상승 +25%",
+   "베이스 5.4주",
+   "깊이 10.4%",
+   "✗ 저점 상승 0회",
+   "✗ 진폭 1.01배 · 10일 종가폭 2.6 ADR",
+   "10일선 +0.4 ADR · 20일선 +0.5 ADR",
+   "✗ 20일선 기울기 -0.84%"
+  ],
+  "earnings": null
+ },
+ "site": {
+  "rs": {
+   "m1": {
+    "v": 0.04510349310859343,
+    "pct": 76.51036970243462
+   },
+   "m3": {
+    "v": 0.2065628467468751,
+    "pct": 73.6248872858431
+   },
+   "m6": {
+    "v": 0.45812753389483785,
+    "pct": 93.55275022542831
+   }
+  },
+  "ret1m": 1.77,
+  "ret3m": 6.14,
+  "ret6m": 36.34,
+  "marketCap": "248.74B",
+  "volx": 1.27,
+  "volSurgeWk": 1.26,
+  "high52": 96.07,
+  "newHigh52": false,
+  "adr": 2.82,
+  "div50": 1.53,
+  "div200": 22.11,
+  "targetStatus": false,
+  "saleCy": 7.73,
+  "saleNy": 5.25,
+  "epsCy": 10.52,
+  "epsNy": 9.94,
+  "cyTrend": -0.02,
+  "nyTrend": 0,
+  "est": {
+   "cyCur": 25.27592,
+   "cy30": 25.28017,
+   "nyCur": 27.78715,
+   "ny30": 27.78648
+  },
+  "fs": {
+   "sale": [
+    10.49,
+    6.18,
+    7.2
+   ],
+   "ni": [
+    7.36,
+    9.56,
+    7.38
+   ],
+   "opm": [
+    17.4,
+    16.94,
+    18.46
+   ],
+   "updated": "2026-09-07 06:34:44"
+  },
+  "qualifiedBy": [],
+  "top2Since": {
+   "m1": null,
+   "m3": null,
+   "m6": null
+  },
+  "top2Streak": {
+   "m1": 0,
+   "m3": 0,
+   "m6": 0
+  }
+ },
+ "eye": null,
+ "detail": {
+  "fetchedAt": "2026-12-17",
+  "nameKo": "써모 피셔 사이언티픽",
+  "nameEn": "THERMO FISHER SCIENTIFIC INC",
+  "financials": {
+   "profitLabel": "영업이익",
+   "marginLabel": "영업이익률",
+   "unit": "USD",
+   "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000097745&type=10-Q",
+   "quarters": [
+    {
+     "periodEnd": "2026-09-26",
+     "derived": false,
+     "revenue": 12137000000,
+     "profit": 2263000000,
+     "netIncome": 1721000000,
+     "margin": 18.6,
+     "yoy": {
+      "revenue": 9.1,
+      "profit": 16.6,
+      "netIncome": 6.5,
+      "priorEnd": "2025-09-27"
+     }
+    },
+    {
+     "periodEnd": "2026-06-27",
+     "derived": false,
+     "revenue": 11994000000,
+     "profit": 2087000000,
+     "netIncome": 1736000000,
+     "margin": 17.4,
+     "yoy": {
+      "revenue": 10.5,
+      "profit": 13.8,
+      "netIncome": 7.4,
+      "priorEnd": "2025-06-28"
+     }
+    },
+    {
+     "periodEnd": "2026-03-28",
+     "derived": false,
+     "revenue": 11005000000,
+     "profit": 1863000000,
+     "netIncome": 1651000000,
+     "margin": 16.9,
+     "yoy": {
+      "revenue": 6.2,
+      "profit": 8.6,
+      "netIncome": 9.6,
+      "priorEnd": "2025-03-29"
+     }
+    },
+    {
+     "periodEnd": "2025-12-31",
+     "derived": true,
+     "revenue": 12215000000,
+     "profit": 2255000000,
+     "netIncome": 1981000000,
+     "margin": 18.5,
+     "yoy": {
+      "revenue": 7.2,
+      "profit": 11.9,
+      "netIncome": 8.1,
+      "priorEnd": "2024-12-31"
+     }
+    }
+   ]
+  },
+  "news": {
+   "items": [
+    {
+     "title": "ABT vs. TMO: Which Clinical Diagnostics Stock Is the Better Bet Now?",
+     "url": "https://www.nasdaq.com/articles/abt-vs-tmo-which-clinical-diagnostics-stock-better-bet-now",
+     "date": "2026-11-26",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Thermo Fisher (TMO) Up 1.8% Since Last Earnings Report: Can It Continue?",
+     "url": "https://www.nasdaq.com/articles/thermo-fisher-tmo-18-last-earnings-report-can-it-continue",
+     "date": "2026-11-20",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Thermo Fisher Scientific Sees Faster 2027 Growth as Biotech Spending Recovers",
+     "url": "https://www.nasdaq.com/articles/thermo-fisher-scientific-sees-faster-2027-growth-biotech-spending-recovers",
+     "date": "2026-11-19",
+     "publisher": "MarketBeat"
+    },
+    {
+     "title": "If You Invested $1000 in Thermo Fisher Scientific a Decade Ago, This is How Much It'd Be Worth Now",
+     "url": "https://www.nasdaq.com/articles/if-you-invested-1000-thermo-fisher-scientific-decade-ago-how-much-itd-be-worth-now-0",
+     "date": "2026-11-02",
+     "publisher": "Zacks"
+    }
+   ]
+  },
+  "filings": [
+   {
+    "form": "8-K",
+    "filingDate": "2026-10-30",
+    "itemsKo": [
+     "임원 변동"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/97745/000009774526000181/tmo-20261027.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-10-21",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/97745/000009774526000173/tmo-20261021.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-07-23",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/97745/000009774526000138/tmo-20260723.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-05-26",
+    "itemsKo": [
+     "주주총회 표결"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/97745/000009774526000117/tmo-20260520.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-04-23",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/97745/000009774526000086/tmo-20260423.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-03-24",
+    "itemsKo": [
+     "기타 중요사건",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/97745/000009774526000066/tmo-20260324.htm"
+   }
+  ],
+  "krReports": {
+   "total": 4,
+   "reports": [
+    {
+     "date": "2026-11-03",
+     "broker": "유안타증권",
+     "analyst": "하현수",
+     "title": "[써모 피셔 사이언티픽 (NYS:TMO)] 생명과학 AI 확대의 최대 수혜주",
+     "summary": "- 생성형 AI 모델과 자동화 실험실을 통한 closed-loop 구조의 자율 실험실 구축이 본격화되 면서 가설 검증을 위한 wet lab에서의 실험량도 빠르게 증가할 것으로 전망. AI 실험실은 생 명 과학 솔루션 기업 전반에 걸쳐 수요 증가가 예상되나 연구 부문 비중이 큰 thermo fisher의 수혜 강도 높을 것으로 기대.- Olink는 DNA tag을 결합한 2개의 이중 항체를 활용한 단백질 분석법으로 기존 단백질 분 석의 단점을 보완할 수 있을 것. 유전체 분석이 PCR, NGS 등을 거치며 대량의 샘플을 빠 르게 고속 처리가 가능해면서 분석 비용이 빠르게 낮아진 반면 단백질은 분석법의 한계로 느린 비용 감소 추세.",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmixxgkqkleexzgcgxegeq.pdf",
+     "pages": "7"
+    },
+    {
+     "date": "2026-10-21",
+     "broker": "대신증권",
+     "analyst": "조재운",
+     "title": "[써모 피셔 사이언티픽 (NYS:TMO)] [26Q3 Review] 유기 성장률 6%로 가속, 가이던스 상향폭은 제한적, 투자의견 매수 하향",
+     "summary": "- 조정 EPS 6.68달러·유기 6%로 두 분기 연속 가속- 가이던스 상향폭은 Q3 서프라이즈의 절반 수준- NTM PE 25.4배·목표가 근접, 프리마켓 -3.6%",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmgxgielxgmxklgcgxegeq.pdf",
+     "pages": "7"
+    },
+    {
+     "date": "2026-10-12",
+     "broker": "대신증권",
+     "analyst": "조재운",
+     "title": "[써모 피셔 사이언티픽 (NYS:TMO)] [3Q26 Preview] 2분기의 반등은 추세였을까, 한 번이었을까, 투자의견 적극 매수 유지",
+     "summary": "- 3Q26는 2분기 유기 성장률 5%와 네 사업부 동반 반등이 추세로 이어지는지 확인이 핵심- 달러 강세와 이자수익 감소는 부담이지만 주문 증가와 잉여현금흐름 개선이 실적 상회를 뒷받침할 가능성- 유기 성장률 5% 재확인 시 재평가 여지가 있으나 최근 급등으로 부합 수준에서는 차익실현 가능성",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmeqxzeqlzxcgzgcgxegeq.pdf",
+     "pages": "5"
+    },
+    {
+     "date": "2026-07-31",
+     "broker": "키움증권",
+     "analyst": "신민수",
+     "title": "[써모 피셔 사이언티픽 (NYS:TMO)] 베켄바워, 칸나바로, 김민재, 써모 피셔 Let`s go",
+     "summary": "- 생명과학 도구·진단·바이오 서비스 아우르는 업체, 2Q26 매출 YoY +10.5%- 4개 전방 시장 모두 수요 개선, 분석 장비 이익률 +4.2%p·중국 성장 전환 성공- ‘26년 조정 EPS $24.93~25.33로 재상향, 매출 성장률 3~4% 중 상단(약 4%) 제시",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlzkzggqkikixegcgxegeq.pdf",
+     "pages": "14"
+    }
+   ]
+  }
+ },
+ "detailNote": null,
+ "reportPdfs": [
+  {
+   "file": "TMO-report1.pdf",
+   "broker": "유안타증권",
+   "analyst": "하현수",
+   "date": "2026-11-03",
+   "title": "[써모 피셔 사이언티픽 (NYS:TMO)] 생명과학 AI 확대의 최대 수혜주",
+   "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmixxgkqkleexzgcgxegeq.pdf",
+   "pages": "7"
+  },
+  {
+   "file": "TMO-report2.pdf",
+   "broker": "대신증권",
+   "analyst": "조재운",
+   "date": "2026-10-21",
+   "title": "[써모 피셔 사이언티픽 (NYS:TMO)] [26Q3 Review] 유기 성장률 6%로 가속, 가이던스 상향폭은 제한적, 투자의견 매수 하향",
+   "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmgxgielxgmxklgcgxegeq.pdf",
+   "pages": "7"
+  }
+ ],
+ "cnbc": [
+  {
+   "title": "Wednesday's biggest analyst calls: Nvidia, SpaceX, Oracle, Citi, GE Aerospace",
+   "url": "https://www.cnbc.com/2026/12/09/biggest-street-analyst-calls-wednesday-like-nvidia.html",
+   "date": "2026-12-09",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Cramer's lightning round: Revolution Medicines is worth owning",
+   "url": "https://www.cnbc.com/2026/12/02/cramers-lightning-round-revolution-medicines-is-worth-owning.html",
+   "date": "2026-12-02",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Josh Brown's list includes two names that can benefit from rotation out of AI",
+   "url": "https://www.cnbc.com/2026/10/19/josh-browns-list-includes-two-names-that-can-benefit-from-rotation-out-of-ai.html",
+   "date": "2026-10-19",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "JPMorgan’s best stock ideas heading into October",
+   "url": "https://www.cnbc.com/2026/10/04/jpmorgans-best-stock-ideas-heading-into-october.html",
+   "date": "2026-10-04",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Lightning Round: My only problem with AppLovin is it is expensive, say Jim Cramer",
+   "url": "https://www.cnbc.com/video/2026/12/02/lightning-round-my-only-problem-with-applovin-is-it-is-expensive-say-jim-cramer.html",
+   "date": "2026-12-02",
+   "publisher": "CNBC",
+   "kind": "video"
+  },
+  {
+   "title": "Final Trades: Celestica, Charles Schwab, Thermo Fisher and Eli Lilly",
+   "url": "https://www.cnbc.com/video/2026/12/02/final-trades-celestica-charles-schwab-thermo-fisher-and-eli-lilly.html",
+   "date": "2026-12-02",
+   "publisher": "CNBC",
+   "kind": "video"
+  },
+  {
+   "title": "Jim Cramer shares his favorite names in the life sciences space",
+   "url": "https://www.cnbc.com/investingclub/video/2026/11/03/jim-cramer-shares-his-favorite-names-in-the-life-sciences-space.html",
+   "date": "2026-11-03",
+   "publisher": "CNBC",
+   "kind": "video"
+  },
+  {
+   "title": "The pharmaceutical and biotech customer base is very healthy, says Thermo Fisher CEO",
+   "url": "https://www.cnbc.com/investingclub/video/2026/10/26/the-pharmaceutical-and-biotech-customer-base-is-very-healthy-says-thermo-fisher-ceo.html",
+   "date": "2026-10-26",
+   "publisher": "CNBC",
+   "kind": "video"
+  }
+ ],
+ "kis": {
+  "ticker": "TMO",
+  "fetchedAt": "2026-12-17",
+  "source": "한국투자증권 Open API",
+  "per": 36.85,
+  "pbr": 4.73,
+  "eps": 18.95,
+  "bps": 147.8,
+  "shares": 370516000,
+  "marketCapM": 258787,
+  "high52": 727.0514,
+  "high52Date": "2026-11-11",
+  "low52": 434.1975,
+  "low52Date": "2026-05-18",
+  "last": 698.45,
+  "prevClose": 662.67,
+  "nameKo": "써모 피셔 사이언티픽",
+  "nameEn": "THERMO FISHER SCIENTIFIC INC",
+  "listedOn": null,
+  "exchange": "뉴욕거래소",
+  "listedShares": 370516000
+ },
+ "estimates": {
+  "ticker": "TMO",
+  "url": "https://finance.yahoo.com/quote/TMO/analysis/",
+  "fetchedAt": "2026-12-17",
+  "source": "Yahoo Finance",
+  "periods": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "eps": 7.12,
+    "epsLow": 7,
+    "epsHigh": 7.26,
+    "epsYearAgo": 6.57,
+    "epsAnalysts": 22,
+    "epsGrowth": 8.4,
+    "epsCur": "USD",
+    "rev": 12844027580,
+    "revAnalysts": 21,
+    "revYearAgo": 12215000000,
+    "revGrowth": 5.1,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "eps": 6.06,
+    "epsLow": 5.78,
+    "epsHigh": 6.53,
+    "epsYearAgo": 5.44,
+    "epsAnalysts": 14,
+    "epsGrowth": 11.4,
+    "epsCur": "USD",
+    "rev": 11743452300,
+    "revAnalysts": 12,
+    "revYearAgo": 11005000000,
+    "revGrowth": 6.7,
+    "revCur": "USD"
+   },
+   {
+    "period": "0y",
+    "endDate": "2026-12-31",
+    "eps": 25.28,
+    "epsLow": 25.15,
+    "epsHigh": 25.4,
+    "epsYearAgo": 22.87,
+    "epsAnalysts": 29,
+    "epsGrowth": 10.5,
+    "epsCur": "USD",
+    "rev": 48000902320,
+    "revAnalysts": 27,
+    "revYearAgo": 44556000000,
+    "revGrowth": 7.7,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1y",
+    "endDate": "2027-12-31",
+    "eps": 27.79,
+    "epsLow": 27.05,
+    "epsHigh": 29.31,
+    "epsYearAgo": 25.28,
+    "epsAnalysts": 29,
+    "epsGrowth": 10,
+    "epsCur": "USD",
+    "rev": 50520179450,
+    "revAnalysts": 27,
+    "revYearAgo": 48000902320,
+    "revGrowth": 5.3,
+    "revCur": "USD"
+   }
+  ],
+  "changes": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "cur": "USD",
+    "now": 7.12,
+    "d7": 0,
+    "d30": 0,
+    "d90": -2,
+    "ago90": 7.26,
+    "up7": 1,
+    "up30": 1,
+    "down7": 0,
+    "down30": 0
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "cur": "USD",
+    "now": 6.06,
+    "d7": 0.2,
+    "d30": 0.2,
+    "d90": 1,
+    "ago90": 6,
+    "up7": 4,
+    "up30": 6,
+    "down7": 3,
+    "down30": 3
+   },
+   {
+    "period": "0y",
+    "endDate": "2026-12-31",
+    "cur": "USD",
+    "now": 25.28,
+    "d7": 0,
+    "d30": 0,
+    "d90": 0.6,
+    "ago90": 25.13,
+    "up7": 1,
+    "up30": 1,
+    "down7": 0,
+    "down30": 1
+   },
+   {
+    "period": "+1y",
+    "endDate": "2027-12-31",
+    "cur": "USD",
+    "now": 27.79,
+    "d7": 0,
+    "d30": 0,
+    "d90": 0.9,
+    "ago90": 27.53,
+    "up7": 1,
+    "up30": 1,
+    "down7": 0,
+    "down30": 1
+   }
+  ],
+  "surprises": [
+   {
+    "quarter": "2026-09-30",
+    "actual": 6.68,
+    "estimate": 6.4,
+    "surprisePct": 4.3,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-06-30",
+    "actual": 6.03,
+    "estimate": 5.71,
+    "surprisePct": 5.6,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-03-31",
+    "actual": 5.44,
+    "estimate": 5.24,
+    "surprisePct": 3.8,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2025-12-31",
+    "actual": 6.57,
+    "estimate": 6.45,
+    "surprisePct": 1.9,
+    "cur": "USD"
+   }
+  ],
+  "beats": 4,
+  "ratings": {
+   "upgrades": 0,
+   "downgrades": 0,
+   "initiations": 1,
+   "ptRaised": 12,
+   "ptLowered": 0,
+   "total": 13,
+   "recent": [
+    {
+     "date": "2026-12-10",
+     "firm": "HSBC",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Raises",
+     "pt": 780,
+     "ptPrior": 740
+    },
+    {
+     "date": "2026-12-09",
+     "firm": "Wells Fargo",
+     "action": "init",
+     "from": null,
+     "to": "Overweight",
+     "ptAction": "Announces",
+     "pt": 850,
+     "ptPrior": null
+    },
+    {
+     "date": "2026-12-07",
+     "firm": "JP Morgan",
+     "action": "main",
+     "from": "Overweight",
+     "to": "Overweight",
+     "ptAction": "Raises",
+     "pt": 850,
+     "ptPrior": 820
+    },
+    {
+     "date": "2026-10-30",
+     "firm": "Argus Research",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Raises",
+     "pt": 780,
+     "ptPrior": 560
+    },
+    {
+     "date": "2026-10-23",
+     "firm": "Citigroup",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Raises",
+     "pt": 800,
+     "ptPrior": 685
+    },
+    {
+     "date": "2026-10-22",
+     "firm": "Barclays",
+     "action": "main",
+     "from": "Overweight",
+     "to": "Overweight",
+     "ptAction": "Raises",
+     "pt": 775,
+     "ptPrior": 750
+    },
+    {
+     "date": "2026-10-22",
+     "firm": "RBC Capital",
+     "action": "main",
+     "from": "Sector Perform",
+     "to": "Sector Perform",
+     "ptAction": "Raises",
+     "pt": 730,
+     "ptPrior": 580
+    },
+    {
+     "date": "2026-10-22",
+     "firm": "TD Cowen",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Raises",
+     "pt": 810,
+     "ptPrior": 760
+    },
+    {
+     "date": "2026-10-22",
+     "firm": "Stifel",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Raises",
+     "pt": 775,
+     "ptPrior": 650
+    },
+    {
+     "date": "2026-10-22",
+     "firm": "Baird",
+     "action": "main",
+     "from": "Outperform",
+     "to": "Outperform",
+     "ptAction": "Raises",
+     "pt": 756,
+     "ptPrior": 723
+    }
+   ]
+  },
+  "nextEarnings": {
+   "date": "2027-01-28",
+   "upcoming": true,
+   "estimated": true
+  }
+ },
+ "chart": {
+  "lastBar": "2026-12-16",
+  "numbers": {
+   "price": 698.45,
+   "ma20": 688.49,
+   "ma50": 688.41,
+   "ma150": 601.41,
+   "distMA50": 1.46,
+   "periodHigh": 727.56,
+   "pullbackFromHigh": -4,
+   "volRatio20": 1.25,
+   "dryUpRatio": 1.06
+  },
+  "last10": [
+   {
+    "d": "2026-12-03",
+    "o": 696.67,
+    "h": 704.07,
+    "l": 694,
+    "c": 694.51,
+    "v": 2118500,
+    "clsPos": 5,
+    "gapPct": -0.83
+   },
+   {
+    "d": "2026-12-04",
+    "o": 694.5,
+    "h": 706.28,
+    "l": 690,
+    "c": 705.92,
+    "v": 1804600,
+    "clsPos": 98,
+    "gapPct": 0
+   },
+   {
+    "d": "2026-12-07",
+    "o": 702.02,
+    "h": 711.89,
+    "l": 697.02,
+    "c": 709.34,
+    "v": 1729500,
+    "clsPos": 83,
+    "gapPct": -0.55
+   },
+   {
+    "d": "2026-12-08",
+    "o": 707.79,
+    "h": 717.64,
+    "l": 705.65,
+    "c": 714.15,
+    "v": 1629300,
+    "clsPos": 71,
+    "gapPct": -0.22
+   },
+   {
+    "d": "2026-12-09",
+    "o": 709.33,
+    "h": 709.43,
+    "l": 688.77,
+    "c": 696.4,
+    "v": 1716500,
+    "clsPos": 37,
+    "gapPct": -0.67
+   },
+   {
+    "d": "2026-12-10",
+    "o": 692.27,
+    "h": 695.68,
+    "l": 671.83,
+    "c": 673.88,
+    "v": 2157000,
+    "clsPos": 9,
+    "gapPct": -0.59
+   },
+   {
+    "d": "2026-12-11",
+    "o": 670.99,
+    "h": 684.49,
+    "l": 665.45,
+    "c": 671.34,
+    "v": 1834100,
+    "clsPos": 31,
+    "gapPct": -0.43
+   },
+   {
+    "d": "2026-12-14",
+    "o": 672.54,
+    "h": 678.51,
+    "l": 669.61,
+    "c": 672.39,
+    "v": 1614200,
+    "clsPos": 31,
+    "gapPct": 0.18
+   },
+   {
+    "d": "2026-12-15",
+    "o": 676.45,
+    "h": 676.45,
+    "l": 659.57,
+    "c": 662.67,
+    "v": 2041000,
+    "clsPos": 18,
+    "gapPct": 0.6
+   },
+   {
+    "d": "2026-12-16",
+    "o": 663.03,
+    "h": 700.98,
+    "l": 651.91,
+    "c": 698.45,
+    "v": 2361166,
+    "clsPos": 95,
+    "gapPct": 0.05
+   }
+  ],
+  "png3m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/TMO-3m.png",
+  "png6m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/TMO-6m.png"
+ },
+ "market": {
+  "verdict": "red",
+  "ko": "🔴 10일선이 20일선 아래 1일째(2026-12-15부터) — 새로 사지 않고, 들고 있는 것도 정리 검토",
+  "finraKo": "🟢 빚내서 산 주식(마진부채)이 1년 전보다 +12.1% — 정상 범위",
+  "finraLevel": "normal"
+ },
+ "nDeep": null
+}

@@ -513,8 +513,262 @@ window.TEAM1_DATA = {
     "note": ""
   },
   "news": {
-    "llm": false,
-    "digest": [],
-    "note": "LLM 뉴스 리서치 미실행 — start breakout 으로 실행하세요"
+    "llm": true,
+    "date": "2026-12-17",
+    "team": 1,
+    "digest": [
+      {
+        "headline": "은행주가 12일 연속 하락해 베어마켓에 들어갔다",
+        "easy": "은행주를 모아 담은 ETF(KBE)가 12거래일 연속 내려 그 기간 13% 빠졌다. 이유는 두 가지다 — 장단기 금리차가 거의 없어져 싸게 빌려 비싸게 빌려주는 이자 마진이 줄었고, 금융권 해킹 우려가 커졌다. 그래서 은행은 보안에 돈을 더 쓰면서 이익 전망은 깎이는 상황이 됐다.",
+        "whyMatters": "은행·보험 같은 금융 업종에 직접 나쁘고, 금융주 비중이 큰 포트폴리오는 더 눌릴 수 있다. 반대로 해킹 방어 수요가 늘어 보안 소프트웨어 업종에는 우호적이다.",
+        "impact": "down",
+        "sources": [
+          {
+            "title": "Banks' record losing streak plunges sector into bear market. Two major worries plague the industry",
+            "publisher": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html",
+            "date": "2026-12-16",
+            "quote": "Tuesday marked a record 12th consecutive losing session for the SPDR S&P Bank ETF (KBE), which fell 13% over that period for its worst 12-day stretch going back to April 2025.",
+            "verified": "ok",
+            "httpStatus": 200
+          }
+        ]
+      },
+      {
+        "headline": "S&P500이 1941년 이후 처음 넉 달 연속 하락을 향한다",
+        "easy": "S&P500 지수가 9월부터 12월까지 넉 달 내리 하락 마감할 가능성이 커졌다. 한 해의 마지막 넉 달을 모두 하락으로 끝내는 건 1941년 이후 처음이다. 연말에 오른다는 통념과 정반대 흐름이라, 지수를 따라 사는 전략이 계속 손실을 보고 있다는 뜻이다. 왜 이렇게 됐는지 구체적 이유는 기사에 안 나왔다.",
+        "whyMatters": "특정 업종 문제가 아니라 지수 전체가 약하다는 신호여서, 지수를 따라가는 상품과 기대가 많이 실린 성장주에 불리하다. 개별 종목이 잘해도 끌려 내려가기 쉽다.",
+        "impact": "down",
+        "sources": [
+          {
+            "title": "For the first time since 1941, the S&P 500 is on pace to book losses in each of the final four months of a year",
+            "publisher": "MarketWatch",
+            "url": "https://www.marketwatch.com/story/for-the-first-time-since-1941-the-s-p-500-is-on-pace-to-book-losses-in-each-of-the-final-four-months-of-a-year-55e93c38?mod=mw_rss_topstories",
+            "date": "2026-12-16",
+            "quote": "For the first time since 1941, the S&P 500 is on pace to book losses in each of the final four months of a year",
+            "verified": "unverified",
+            "httpStatus": 401
+          }
+        ]
+      },
+      {
+        "headline": "주택건설 체감경기가 15년 만에 가장 낮아졌다",
+        "easy": "12월 주택건설업체 체감지수가 1포인트 내린 24로 15년 만에 최저였다. 높은 금리와 소득 대비 비싼 집값, 오른 공사비 탓에 집을 사려는 수요가 얼어붙었다. 주택은 보통 경기보다 먼저 움직이기 때문에, 건설업계는 이를 2027년 경기 둔화 경고로 보고 있다.",
+        "whyMatters": "주택건설과 건자재 업종에 나쁘고, 집을 사고 꾸미는 수요에 기대는 유통 업종에도 부담이다. 금리가 실제로 내려가는지가 반전의 조건이다.",
+        "impact": "down",
+        "sources": [
+          {
+            "title": "Homebuilders warn frozen housing market could impact 2027 economy, as sentiment drops to 15-year low",
+            "publisher": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/16/homebuilders-warn-frozen-housing-market-could-impact-2027-economy.html",
+            "date": "2026-12-16",
+            "quote": "Builder confidence hit a 15-year low in December, falling 1 point to 24 on the National Association of Home Builders/Wells Fargo Housing Market Index.",
+            "verified": "ok",
+            "httpStatus": 200
+          }
+        ]
+      },
+      {
+        "headline": "마이크론 실적 발표를 앞두고 월가가 긴장하고 있다",
+        "easy": "메모리 반도체 업체 마이크론의 분기 실적 발표가 임박했다. 시장은 큰 폭의 성장을 예상하는데도 월가는 오히려 불안해하고 있다. 기대가 큰 만큼 숫자가 조금만 모자라도 AI 기대로 올라온 반도체주 전반이 흔들릴 수 있다. 불안의 구체적 이유는 기사에 안 나왔다.",
+        "whyMatters": "반도체 업종, 특히 메모리와 AI 서버에 납품하는 종목의 단기 방향을 가르는 이벤트다. 결과에 따라 기술 업종 전체의 분위기가 함께 움직인다.",
+        "impact": "neutral",
+        "sources": [
+          {
+            "title": "Micron's earnings report is expected to show major growth — but Wall Street is jittery",
+            "publisher": "MarketWatch",
+            "url": "https://www.marketwatch.com/story/microns-earnings-report-is-expected-to-show-major-growth-but-wall-street-is-jittery-beea1707?mod=mw_rss_topstories",
+            "date": "2026-12-16",
+            "quote": "Micron's earnings report is expected to show major growth — but Wall Street is jittery",
+            "verified": "unverified",
+            "httpStatus": 401
+          }
+        ]
+      },
+      {
+        "headline": "AI를 쓴 해킹에 퇴직연금 운용사가 12일 멈췄다",
+        "easy": "미국 대형 퇴직연금(401k) 운용사 Principal Financial Group 의 서비스가 약 12일간 멈췄다. 회사 CEO 는 해킹이었고 AI 가 쓰인 정황이 있다고 밝혔다. 그 여파로 American Express·McCormick·Darden Restaurants·Stanley Black & Decker 등이 퇴직계좌 거래 중지를 공지했다. 금융 인프라가 해킹 하나로 멈출 수 있다는 점이 드러났다.",
+        "whyMatters": "금융 업종 전반의 위험 비용을 올리는 소식이고, 같은 날 은행주가 내린 이유에도 해킹 우려가 들어 있다. 반대로 보안 소프트웨어 업종에는 수요가 늘어나는 재료다.",
+        "impact": "down",
+        "sources": [
+          {
+            "title": "Principal CEO: Signs 'AI was involved' in cyberattack",
+            "publisher": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/16/principal-ceo-cyberattack-ai.html",
+            "date": "2026-12-16",
+            "quote": "An artificial intelligence cyberattack led to the roughly 12-day outage at Principal Financial Group, one of the country's largest 401(k) providers.",
+            "verified": "ok",
+            "httpStatus": 200
+          }
+        ]
+      },
+      {
+        "headline": "우버가 9일 연속 하락을 끊고 반등했다",
+        "easy": "우버 주가가 기록적인 9거래일 연속 하락을 끝내고 상승 마감했다. 12월 2일 이후 약 12% 빠졌는데, 증권사들의 투자의견·전망 하향이 줄줄이 나온 탓이다. 투자자들은 Tesla 와 Alphabet 의 Waymo 가 굴리는 로보택시가 우버 점유율을 잠식할까 걱정한다.",
+        "whyMatters": "차량호출 같은 플랫폼 업종에는 부담이고, 자율주행에 돈을 쓰는 Tesla·Alphabet 쪽으로 기대가 옮겨가는 흐름이다. 반등이 하루로 끝나는지가 확인 포인트다.",
+        "impact": "neutral",
+        "sources": [
+          {
+            "title": "Uber snaps record losing streak as robotaxi pressure drags on the stock",
+            "publisher": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/16/uber-stock-robotaxi-pressures.html",
+            "date": "2026-12-16",
+            "quote": "The stock has lost about 12% since Dec. 2 as a string of downgrades and diminished forecasts from analysts hit Uber's shares.",
+            "verified": "ok",
+            "httpStatus": 200
+          }
+        ]
+      }
+    ],
+    "marketNarrative": "지금은 새로 사기 좋은 때가 아니다. QQQ 종가 638.94 기준으로 10일선이 20일선 아래로 막 내려왔고 50일선도 밑돌아, 쿨라매기 기준으로는 새 매수를 멈추고 보유분을 점검하는 구간이다. 오늘 뉴스도 같은 방향을 가리킨다 — 은행주가 베어마켓에 들어갔고, 주택 체감경기는 15년 만에 최저로 떨어졌다. 다만 빚내서 산 주식(마진부채)이 1년 전보다 12.1% 늘어난 정상 범위라, 빚 때문에 강제로 팔아야 하는 국면은 아직 아니다. 이번 주는 마이크론 실적과 10일선이 20일선 위로 다시 올라서는지를 지켜보면 된다.",
+    "keyRisks": [
+      "금융 업종 연쇄 약세: 은행 ETF가 12거래일 연속 내릴 만큼 매도가 길어졌다. 이자 마진 압박과 해킹 우려 둘 다 단기에 풀릴 성격이 아니다.",
+      "반도체 실적 한 건에 쏠림: 마이크론 결과 하나로 반도체·AI 관련주가 함께 움직인다. 기대가 큰 만큼 실망했을 때 낙폭도 커진다.",
+      "주택이 보내는 경기 신호: 체감경기가 15년 최저인데, 주택은 보통 경기보다 먼저 움직인다. 내년 소비·고용 둔화로 번질 수 있다.",
+      "지수 자체가 약하다: 넉 달 연속 하락은 개별 종목이 잘해도 끌려 내려간다는 뜻이다. 돌파 매수가 실패로 끝나는 비율이 올라가는 환경이다."
+    ],
+    "easySummary": [
+      "QQQ 10일선이 20일선 아래로 내려왔다 — 새로 사기보다 들고 있는 것을 점검할 때다.",
+      "은행주는 베어마켓, 주택 체감경기는 15년 최저 — 경기 쪽 신호가 나쁘다.",
+      "이번 주 최대 변수는 마이크론 실적이다 — 반도체·AI 관련주의 방향을 가른다."
+    ],
+    "candidateCount": 14,
+    "verified": {
+      "checked": 167,
+      "ok": 286,
+      "unverified": 2,
+      "dead": 0,
+      "stripped": 12,
+      "removed": [
+        {
+          "reason": "인용문 없음",
+          "url": "https://www.sec.gov/Archives/edgar/data/1137789/000113778926000300/stx-20261027.htm"
+        }
+      ],
+      "numberCut": 19,
+      "numberCuts": [
+        {
+          "sentence": "약 90억 달러 규모 Trench 인수 자금 조달(부채 45억 달러) 부담이 주가에 부담으로 작용했다.",
+          "missing": [
+            "90억 달러"
+          ]
+        },
+        {
+          "sentence": "증권사들은 다음 분기 매출 가이던스를 전 분기 대비 27% 증가로 제시한 점을 근거로 실적 전망을 높게 유지하고 있다.",
+          "missing": [
+            "27"
+          ]
+        },
+        {
+          "sentence": "영업이익은 약 3배가 됐다.",
+          "missing": [
+            "3"
+          ]
+        },
+        {
+          "sentence": "2월 전망은 매출 1,400억 달러였다.",
+          "missing": [
+            "1,400억 달러"
+          ]
+        },
+        {
+          "sentence": "확보한 전력 용량도 계약 기준 4.6GW로 커졌다.",
+          "missing": [
+            "4.6"
+          ]
+        },
+        {
+          "sentence": "신한투자증권은 2027년 매출 성장률을 80% 넘게 제시했고 2027년 주당순이익이 120% 늘 것으로 봤다.",
+          "missing": [
+            "80"
+          ]
+        },
+        {
+          "sentence": "9월 분기 매출 82억 달러, 1년 전보다 54% 증가.",
+          "missing": [
+            "54"
+          ]
+        },
+        {
+          "sentence": "직전 분기(7~9월) 매출이 43.8억 달러로 1년 전보다 55.5% 늘었고, 영업이익은 158% 늘었다.",
+          "missing": [
+            "158"
+          ]
+        },
+        {
+          "sentence": "주가도 3개월 -25%, 6개월 -41%로 6월 고점의 절반 남짓이라 이번 반등은 아직 추세 전환으로 보기 어렵다.",
+          "missing": [
+            "25",
+            "41"
+          ]
+        },
+        {
+          "sentence": "9월 분기 영업손실이 2.2억 달러(영업이익률 -106%)로 적자 폭이 크다.",
+          "missing": [
+            "2.2억 달러"
+          ]
+        },
+        {
+          "sentence": "12월 14일 회사가 건선 임상 2a상에서 연 1회 투여 데이터를 내놓았고, 2027년 1분기 3상 시작을 목표로 밝혔다.",
+          "missing": [
+            "2"
+          ]
+        },
+        {
+          "sentence": "데이터 직후 5억 달러 규모 공모를 제안했고, 12월 16일 8억 달러, 주당 100달러로 확대해 가격을 확정했다.",
+          "missing": [
+            "5억 달러"
+          ]
+        },
+        {
+          "sentence": "12월 15일 장 마감 후 분기 실적(8-K 실적 발표 항목)을 냈고, 매출과 주당순이익 모두 증권사 예상치를 웃돌았다.",
+          "missing": [
+            "8"
+          ]
+        },
+        {
+          "sentence": "11월 매출이 1년 전보다 63.5% 증가했고 1~11월 누적은 45.3% 증가했다.",
+          "missing": [
+            "45.3"
+          ]
+        },
+        {
+          "sentence": "11월 매출 63.5%, 1~11월 누적 매출 45.3% 증가.",
+          "missing": [
+            "63.5"
+          ]
+        },
+        {
+          "sentence": "2026-11-25 에 TD Cowen 이 목표가를 550달러에서 325달러로 낮추는 등 증권사 다수가 목표가를 내렸다.",
+          "missing": [
+            "11",
+            "25"
+          ]
+        },
+        {
+          "sentence": "올해(2027-01-31 결산) EPS 전망치가 30일 전보다 15.3% 올랐고 30일간 상향 26명, 하향 0명이다.",
+          "missing": [
+            "01",
+            "31"
+          ]
+        },
+        {
+          "sentence": "최근 분기(2026-09-27 마감) 매출 103.2억 달러, 전년 동기 대비 8.4% 감소.",
+          "missing": [
+            "09",
+            "27"
+          ]
+        },
+        {
+          "sentence": "3분기 총마진 가이던스가 58.0%로 이전보다 0.9%p 낮아져 마진이 숙제로 지적됐다.",
+          "missing": [
+            "0.9"
+          ]
+        }
+      ],
+      "noQuote": 1
+    },
+    "reusedFrom": null,
+    "researchedOn": "2026-12-17"
   }
 };

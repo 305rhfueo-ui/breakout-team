@@ -1,0 +1,181 @@
+{
+ "ticker": "PAG",
+ "news": [
+  {
+   "title": "Why Is Penske (PAG) Up 0.4% Since Last Earnings Report?",
+   "url": "https://www.nasdaq.com/articles/why-penske-pag-04-last-earnings-report",
+   "date": "2026-11-27",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Penske (PAG) Q3 Earnings: Taking a Look at Key Metrics Versus Estimates",
+   "url": "https://www.nasdaq.com/articles/penske-pag-q3-earnings-taking-look-key-metrics-versus-estimates",
+   "date": "2026-10-28",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Penske Automotive (PAG) Misses Q3 Earnings Estimates",
+   "url": "https://www.nasdaq.com/articles/penske-automotive-pag-misses-q3-earnings-estimates",
+   "date": "2026-10-28",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Penske (PAG) Surges 8.8%: Is This an Indication of Further Gains?",
+   "url": "https://www.nasdaq.com/articles/penske-pag-surges-88-indication-further-gains",
+   "date": "2026-10-16",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Penske Automotive Inks $16.3 Bln Merger Deal With Penske, Mitsui To Go Private; PAG Shares Up 8%",
+   "url": "https://www.nasdaq.com/articles/penske-automotive-inks-163-bln-merger-deal-penske-mitsui-go-private-pag-shares-8",
+   "date": "2026-10-15",
+   "publisher": "RTTNews"
+  },
+  {
+   "title": "The Bet Penske Automotive Group Holders Made",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/bet-penske-automotive-group-holders-110936723.html",
+   "date": "2026-12-12",
+   "publisher": "Simply Wall St.",
+   "via": "Yahoo"
+  }
+ ],
+ "filings": [
+  {
+   "form": "8-K",
+   "filingDate": "2026-12-15",
+   "reportDate": "2026-12-09",
+   "items": [
+    "5.04",
+    "9.01"
+   ],
+   "itemsKo": [
+    "5.04",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1019849/000162828026079324/pag-20261209.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-10-28",
+   "reportDate": "2026-10-28",
+   "items": [
+    "2.02",
+    "7.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "Reg FD 공시",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1019849/000162828026067753/pag-20261028.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-10-15",
+   "reportDate": "2026-10-15",
+   "items": [
+    "1.01",
+    "2.03",
+    "5.02",
+    "8.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "중요 계약 체결",
+    "2.03",
+    "임원 변동",
+    "기타 중요사건",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1019849/000114036126039664/ef20083688_8k.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-10-15",
+   "reportDate": "2026-10-15",
+   "items": [
+    "8.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "기타 중요사건",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1019849/000114036126039661/ef20083686_8k.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-08-10",
+   "reportDate": "2026-08-10",
+   "items": [
+    "8.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "기타 중요사건",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1019849/000162828026055334/pag-20260810.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-07-29",
+   "reportDate": "2026-07-29",
+   "items": [
+    "2.02",
+    "7.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "Reg FD 공시",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1019849/000162828026050469/pag-20260729.htm",
+   "description": "8-K"
+  }
+ ],
+ "financials": null,
+ "krReports": null,
+ "site": {
+  "targetStatus": false,
+  "saleCy": 7.48,
+  "saleNy": 2.2,
+  "epsCy": -0.21,
+  "epsNy": 4.78,
+  "cyTrend": -0.56,
+  "nyTrend": -0.77,
+  "newHigh52": false,
+  "bbCenterBrk5d": false,
+  "fs": {
+   "sale": [
+    5.98,
+    -1.13,
+    -10.98
+   ],
+   "ni": [
+    -2.33,
+    -9,
+    -30.83
+   ],
+   "opm": [
+    3.97,
+    3.68,
+    3.54
+   ],
+   "updated": "2026-09-07 06:54:32"
+  }
+ }
+}

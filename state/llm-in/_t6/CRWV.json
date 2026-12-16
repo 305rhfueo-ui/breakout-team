@@ -1,0 +1,852 @@
+{
+ "ticker": "CRWV",
+ "date": "2026-12-17",
+ "session": "2026-12-16",
+ "source": "list",
+ "plan": {
+  "ticker": "CRWV",
+  "name": "코어위브",
+  "sector": "Technology",
+  "industry": "Software - Infrastructure",
+  "price": 47.15999984741211,
+  "grade": "C",
+  "state": "pre",
+  "pivot": 64.58,
+  "stop": 59.72,
+  "distToPivotPct": -26.97,
+  "distToPivotAdr": -2.62,
+  "riskPerSharePct": 7.53,
+  "adrPct": 10.31,
+  "extensionAdr": 0.4,
+  "breakDate": null,
+  "metrics": {
+   "baseBars": 40,
+   "baseWeeks": 8,
+   "depthPct": 42.1,
+   "priorMovePct": 12.8,
+   "higherLows": 0,
+   "contraction": 0.69,
+   "closeRange10Adr": 3.1,
+   "surf10": 0.4,
+   "surf20": 0.31,
+   "slope20": -5.94,
+   "baseLow": 37.4,
+   "lastSwingLow": 37.4
+  },
+  "reasons": [
+   "✗ 선행 상승 +13%",
+   "베이스 8주",
+   "✗ 깊이 42.1%",
+   "✗ 저점 상승 0회",
+   "진폭 0.69배 · 10일 종가폭 3.1 ADR",
+   "10일선 +0.4 ADR · 20일선 +0.3 ADR",
+   "✗ 20일선 기울기 -5.94%"
+  ],
+  "earnings": null
+ },
+ "site": {
+  "rs": {
+   "m1": {
+    "v": -0.027305794666283943,
+    "pct": 37.82687105500451
+   },
+   "m3": {
+    "v": -0.3112465019266119,
+    "pct": 2.299368800721371
+   },
+   "m6": {
+    "v": -0.4169905179884617,
+    "pct": 2.028854824165915
+   }
+  },
+  "ret1m": -5.47,
+  "ret3m": -45.64,
+  "ret6m": -51.17,
+  "marketCap": "22.95B",
+  "volx": 1.21,
+  "volSurgeWk": 1.36,
+  "high52": 34.11,
+  "newHigh52": false,
+  "adr": 10.31,
+  "div50": -13.3,
+  "div200": -43.93,
+  "targetStatus": false,
+  "saleCy": 155.54,
+  "saleNy": 107.72,
+  "epsCy": 69.61,
+  "epsNy": -30.13,
+  "cyTrend": -1.84,
+  "nyTrend": -10.53,
+  "est": {
+   "cyCur": -4.66432,
+   "cy30": -4.75159,
+   "nyCur": -3.25876,
+   "ny30": -3.64231
+  },
+  "fs": {
+   "sale": [
+    112.46,
+    111.61,
+    110.48
+   ],
+   "ni": [
+    "적자확대",
+    "적자확대",
+    "적자확대"
+   ],
+   "opm": [
+    -1.9,
+    -6.93,
+    -5.71
+   ],
+   "updated": "2026-09-08 09:13:47"
+  },
+  "qualifiedBy": [],
+  "top2Since": {
+   "m1": null,
+   "m3": null,
+   "m6": null
+  },
+  "top2Streak": {
+   "m1": 0,
+   "m3": 0,
+   "m6": 0
+  }
+ },
+ "eye": null,
+ "detail": {
+  "fetchedAt": "2026-12-17",
+  "nameKo": "코어위브",
+  "nameEn": "COREWEAVE INC",
+  "financials": {
+   "profitLabel": "영업이익",
+   "marginLabel": "영업이익률",
+   "unit": "USD",
+   "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001769628&type=10-Q",
+   "quarters": [
+    {
+     "periodEnd": "2026-09-30",
+     "derived": false,
+     "revenue": 3661000000,
+     "profit": 207000000,
+     "netIncome": -709000000,
+     "margin": 5.7,
+     "yoy": {
+      "revenue": 168.2,
+      "profit": 298.1,
+      "netIncome": -544.5,
+      "priorEnd": "2025-09-30"
+     }
+    },
+    {
+     "periodEnd": "2026-06-30",
+     "derived": false,
+     "revenue": 2575000000,
+     "profit": -49000000,
+     "netIncome": -626000000,
+     "margin": -1.9,
+     "yoy": {
+      "revenue": 112.5,
+      "profit": -357.9,
+      "netIncome": -115.9,
+      "priorEnd": "2025-06-30"
+     }
+    },
+    {
+     "periodEnd": "2026-03-31",
+     "derived": false,
+     "revenue": 2078000000,
+     "profit": -144000000,
+     "netIncome": -740000000,
+     "margin": -6.9,
+     "yoy": {
+      "revenue": 111.6,
+      "profit": -433.3,
+      "netIncome": -134.9,
+      "priorEnd": "2025-03-31"
+     }
+    },
+    {
+     "periodEnd": "2025-12-31",
+     "derived": true,
+     "revenue": 1572000000,
+     "profit": -90000000,
+     "netIncome": -453000000,
+     "margin": -5.7,
+     "yoy": {
+      "revenue": 110.4,
+      "profit": -180.1,
+      "netIncome": -789.6,
+      "priorEnd": "2024-12-31"
+     }
+    }
+   ]
+  },
+  "news": {
+   "items": [
+    {
+     "title": "CoreWeave Is About to Be Dropped From the Nasdaq-100. Here's Where I Stand on the Stock.",
+     "url": "https://www.nasdaq.com/articles/coreweave-about-be-dropped-nasdaq-100-heres-where-i-stand-stock",
+     "date": "2026-12-16",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "CoreWeave Closes $4.3 Billion Investment-Grade Financing Facility, Further Capitalizing on the Strength of its Contracted Customer Demand",
+     "url": "https://www.nasdaq.com/articles/coreweave-closes-43-billion-investment-grade-financing-facility-further-capitalizing",
+     "date": "2026-12-15",
+     "publisher": "Fintel"
+    }
+   ]
+  },
+  "filings": [
+   {
+    "form": "8-K",
+    "filingDate": "2026-12-14",
+    "itemsKo": [
+     "중요 계약 체결",
+     "2.03",
+     "Reg FD 공시",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000496/crwv-20261211.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-12-09",
+    "itemsKo": [
+     "기타 중요사건",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000490/crwv-20261207.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-11-10",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000461/crwv-20261110.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-09-22",
+    "itemsKo": [
+     "중요 계약 체결",
+     "3.02",
+     "기타 중요사건",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000432/crwv-20260917.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-09-17",
+    "itemsKo": [
+     "Reg FD 공시",
+     "기타 중요사건",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000429/crwv-20260917.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-08-11",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000362/crwv-20260811.htm"
+   }
+  ],
+  "krReports": {
+   "total": 8,
+   "reports": [
+    {
+     "date": "2026-11-13",
+     "broker": "키움증권",
+     "analyst": "김진구",
+     "title": "[코어위브 (NAS:CRWV)] 대마는 쉽게 죽지 않는다",
+     "summary": "- 데이터센터 규제에 따른 액티브 파워 보유 업체의 바게닝 파워 증대- 동사는 선두 네오클라우드 업체로 액티브 파워 기반 가격 협상력 확보- 오픈AI와 사업적 협력을 통한 장기 컨트랙트 중심 완충 작동도 긍정적",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmkqleizkizlxqgcgxegeq.pdf",
+     "pages": "8"
+    },
+    {
+     "date": "2026-11-11",
+     "broker": "유진투자증권",
+     "analyst": "박재환",
+     "title": "[코어위브 (NAS:CRWV)] 수요는 확신, 매수는 아직",
+     "summary": "- 3분기 매출은 36.6억달러(+168%yoy)로 컨센서스를 상회. EBITDA 마진 62%, OPM 10.4%로 전분기 대비 각각 3%p, 5.4%p 개선되며 외형 성장 에 따른 영업 레버리지가 본격화- 어닝콜 시점 활성용량은 1.7GW, 계약용량은 4.6GW로 확대되었으며, 연말 활성용량 목표 1.85GW는 유지. 최근 민주당이 탈환한 텍사스에서도 확보 용량 대부분의 인허가가 이미 완료된 상태로, 시장의 AI 데이터센터 지연 우 려를 일축- 코어위브 실적은 AI 인프라 수요의 견조함을 재확인하고 데이터센터 지연 우려를 상당 부분 덜어냈다는 점에서 AI 밸류체인 전반에 매우 긍정적. 다만 개별 기업 단에서는 파격적인 성장 지표에도 재무 부담이 여전",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmkiqikeezmiecgcgxegeq.pdf",
+     "pages": "5"
+    },
+    {
+     "date": "2026-11-11",
+     "broker": "SK증권",
+     "analyst": "박제민",
+     "title": "[코어위브 (NAS:CRWV)] 3종 우려 불식",
+     "summary": "- 장기계약 GPU 임대료 W당 $20~25(+10% QoQ 추정), 2028년 용량 판매 보류로 강한 가격 결정력 확인- 이자/EBITDA 비중 46%에서 37%, 조달금리 9%에서 7.9%로 개선, 부족 자금은 $4.5B 수준으로 한정- 활성 전력 QoQ +200MW 가동과 연말 GW 계획 유지, 2027년 납품 중대 리스크 없다고 언급",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmkixiqgiiekzzgcgxegeq.pdf",
+     "pages": "3"
+    },
+    {
+     "date": "2026-10-26",
+     "broker": "유진투자증권",
+     "analyst": "박재환",
+     "title": "[코어위브 (NAS:CRWV)] 선점의 해자, 선점의 대가",
+     "summary": "- 미국 뉴저지에 본사를 둔 GPU 특화 네오클라우드 기업. 2Q26 매출 25.8억달러(+112% yoy), EBITDA 마진 59%, OPM 5%를 기록 했으며 RPO는  1,042억달러(+246%  yoy)로  확대.  계약용량 4.2GW, 활성용량 1.5GW이며 연말 활성용량 가이던스는 1.7GW 에서 1.85GW로 상향- 대규모 클러스터 보유가 곧 해자: 전력·부지 등 데이터센터 기초 인 프라 병목으로 가동 중인 클러스터 자체가 진입장벽으로 작용. 활성 용량 1.5GW로 네오클라우드 중 최대 규모를 확보해 상대적 가치가 높아지는 구조- GPU 단가 상승: H100·B200 렌탈가는 상승 추세를 유지 중이며 코 어위브의 블랙웰·루빈 가격은 사상 최고치를 경신. 루빈 도입으로 신 규 계약 마진이 5~10%p 개선 중이며, 3Q 매출 가이던스는 35.3억 달러(+158% yoy), 4Q OPM은 10%대 초반까지 확대될 전망",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmgmqeggeicqxegcgxegeq.pdf",
+     "pages": "2"
+    },
+    {
+     "date": "2026-10-16",
+     "broker": "키움증권",
+     "analyst": "김진구",
+     "title": "[코어위브 (NAS:CRWV)] 중심을 잡고 긍정적으로 조망해야 할 때",
+     "summary": "- 동사는 GPU 컴퓨팅 인프라 기반의 AI 특화 네오클라우드 업체- 오픈AI 등 프런티어 업체향 계약 확장이 가시성과 성장성을 동인- 동사 내재가치 시뮬레이션 결과로 571억달러 제시, 업사이드 충분",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmgeczgkkigcxegcgxegeq.pdf",
+     "pages": "8"
+    },
+    {
+     "date": "2026-09-07",
+     "broker": "유진투자증권",
+     "analyst": "박재환",
+     "title": "[코어위브 (NAS:CRWV)] 빠른 길, 더 무거운 짐",
+     "summary": "- 2분기 캐팩스는 94억달러, 계약용량은 4.2GW를 확보. 활성용량은 1.5GW 로 전분기 실적발표 시점 대비 500MW 증가하며 실행력을 재확인,  연말 활성용량 가이던스도 기존 1.7GW에서 1.85GW로 상향 조정. 3분기 가이 던스는 매출 35.3억달러(+158%yoy), OPM 6.5%로 외형성장 가속화와 마 진 개선을 동시에 제시했으며, 4분기에는 OPM이 10%대 초반까지 확대될 것으로 언급- GPU 렌탈가 상승 기조 지속. 블랙웰과 루빈 플랫폼 가격은 사상 최고치를 기록했으며, 레거시 A100까지 전년과 유사한 ASP로 2029년까지 계약이 연장. 루빈 플랫폼 도입으로 신규 계약 마진은 5~10%p 개선되며, 하반기 본격 램프 시 추가 개선을 기대 가능. 레거시 GPU는 감가상각 종료, 선단 GPU는 ASP 상승으로 수익성이 극대화되는 구조- 코어위브는 ① 우호적인 컴퓨팅 수요로 인한 MW 당 ACV 증가와 ② 오픈 웨이트 확산 수혜라는 업종 공통의 포인트를 공유. 다만 이자비용 부담이 경 쟁사 대비 높아 매크로 환경에 민감하며, 대형 고객사 의존도가 높아 하이 퍼스케일러 및 프론티어 모델랩의 컴퓨트 수요 환경 변동에 따른 실적 변동 성이 크다는 개별적 특성은 부담 요인으로 작용. 업종 내에서는 네비우스가 코어위브 대비 매력적이라고 판단",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqllqiqmxczkkxcgcgxegeq.pdf",
+     "pages": "5"
+    },
+    {
+     "date": "2026-08-12",
+     "broker": "유진투자증권",
+     "analyst": "박재환",
+     "title": "[코어위브 (NAS:CRWV)] AI 인프라를 넘어 서비스로",
+     "summary": "- 코어위브의 2분기 매출은 25.8억달러(+112%yoy)를 기록하며 컨센을 상 회.EBITDA 마진은 59%, OPM은 5%를 기록하며 전분기 대비 뚜렷한 개선 세를 보임. 순손실은 5.67억달러로 전분기 대비 소폭 축소. 급증하는 AI 컴 퓨팅 수요로 인해 RPO는 1,042억달러(+246%yoy)로 증가.- 2분기 캐팩스는 94억달러를 기록. 계약용량은 1분기 실적발표 시점의 3.5GW 대비 700MW 증가한 4.2GW를 확보. 활성용량은 1.5GW를 기록 했는데, 이는 전분기 실적 발표 시점 대비 500MW 증가한 수치로 코어위 브의 실행력을 다시 한번 증명.- GPU 렌탈가 상승 기조 지속. H100과 B200 렌탈가는 저점대비 각각 40%, 27% 상승. 블랙웰과 루빈 플랫폼의 가격은 사상 최고치를 기록했으 며, 레거시 A100 GPU까지 전년과 유사한 수준의 ASP로 2029년까지 계 약이 연장됨",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlxzeemegcxxeggcgxegeq.pdf",
+     "pages": "7"
+    },
+    {
+     "date": "2026-08-12",
+     "broker": "한화증권",
+     "analyst": "박제인",
+     "title": "[코어위브 (NAS:CRWV)] Earnings Flash",
+     "summary": "- 매출액 25.8억 달러(YoY +112.3%)로 예상치 0.5% 상회. 조정 EPS는 -1.03달러로 예상치(-1.18달러) 대비 적자폭 축소- 업계 최초로 엔비디아 베라 루빈 NVL72의 초기 구동·검증 완료. GPU 외 스토리지·CPU·네트워크·소프트웨어 연환산 매출- 수주잔고 급증·가이던스 상향으로 시간외 15.7% 상승. 네오클라우드주 동반 상승(네비우스 +7.9%, 아이렌 +4.4%)",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlxzeeliigxgzqgcgxegeq.pdf",
+     "pages": "1"
+    }
+   ]
+  }
+ },
+ "detailNote": null,
+ "reportPdfs": [
+  {
+   "file": "CRWV-report1.pdf",
+   "broker": "키움증권",
+   "analyst": "김진구",
+   "date": "2026-11-13",
+   "title": "[코어위브 (NAS:CRWV)] 대마는 쉽게 죽지 않는다",
+   "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmkqleizkizlxqgcgxegeq.pdf",
+   "pages": "8"
+  },
+  {
+   "file": "CRWV-report2.pdf",
+   "broker": "유진투자증권",
+   "analyst": "박재환",
+   "date": "2026-11-11",
+   "title": "[코어위브 (NAS:CRWV)] 수요는 확신, 매수는 아직",
+   "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmkiqikeezmiecgcgxegeq.pdf",
+   "pages": "5"
+  }
+ ],
+ "cnbc": [
+  {
+   "title": "Tuesday's top analyst calls: Nvidia, CoreWeave, Microsoft, Oracle, Broadcom",
+   "url": "https://www.cnbc.com/2026/12/15/big-tuesday-wall-street-calls-like-nvidia.html",
+   "date": "2026-12-15",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "The CoreWeave panic is overdone. Here's why",
+   "url": "https://www.cnbc.com/2026/12/11/the-coreweave-panic-is-overdone-heres-why.html",
+   "date": "2026-12-11",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Nscale signed $100 billion in AI deals. Now it’s scrambling for financing",
+   "url": "https://www.cnbc.com/2026/12/11/the-tech-download-nscale-financing.html",
+   "date": "2026-12-11",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "The stock at the center of the AI collapse is cracking. Options traders are pouncing",
+   "url": "https://www.cnbc.com/2026/12/10/the-stock-at-the-center-of-the-ai-collapse-is-cracking-options-traders-are-pouncing.html",
+   "date": "2026-12-10",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Nvidia and this beaten-down neocloud stock are buys, Canaccord says",
+   "url": "https://www.cnbc.com/2026/12/09/nvidia-and-this-beaten-down-neocloud-stock-are-buys-canaccord-says.html",
+   "date": "2026-12-09",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Wednesday's biggest analyst calls: Nvidia, SpaceX, Oracle, Citi, GE Aerospace",
+   "url": "https://www.cnbc.com/2026/12/09/biggest-street-analyst-calls-wednesday-like-nvidia.html",
+   "date": "2026-12-09",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Dow gains 300 points to end three-day slide, aided by tech sector",
+   "url": "https://www.cnbc.com/2026/12/07/stock-market-today-live-updates.html",
+   "date": "2026-12-07",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Mike Khouw says options traders are too pessimistic on CoreWeave. Here's how he's playing the stock",
+   "url": "https://www.cnbc.com/video/2026/12/11/mike-khouw-says-options-traders-are-too-pessimistic-on-coreweave-heres-how-hes-playing-the-stock.html",
+   "date": "2026-12-11",
+   "publisher": "CNBC",
+   "kind": "video"
+  }
+ ],
+ "kis": {
+  "ticker": "CRWV",
+  "fetchedAt": "2026-12-17",
+  "source": "한국투자증권 Open API",
+  "per": 10.06,
+  "pbr": 6.52,
+  "eps": 4.71,
+  "bps": 7.27,
+  "shares": 472847720,
+  "marketCapM": 22413,
+  "high52": 138.25,
+  "high52Date": "2026-05-06",
+  "low52": 37.4,
+  "low52Date": "2026-11-25",
+  "last": 47.4,
+  "prevClose": 41.24,
+  "nameKo": "코어위브",
+  "nameEn": "COREWEAVE INC",
+  "listedOn": "2025-03-28",
+  "exchange": "나스닥",
+  "listedShares": 472847720
+ },
+ "estimates": {
+  "ticker": "CRWV",
+  "url": "https://finance.yahoo.com/quote/CRWV/analysis/",
+  "fetchedAt": "2026-12-17",
+  "source": "Yahoo Finance",
+  "periods": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "eps": -0.89,
+    "epsLow": -1.3,
+    "epsHigh": 0.07,
+    "epsYearAgo": -0.89,
+    "epsAnalysts": 20,
+    "epsGrowth": -0.2,
+    "epsCur": "USD",
+    "rev": 4844696150,
+    "revAnalysts": 36,
+    "revYearAgo": 1572000000,
+    "revGrowth": 208.2,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "eps": -0.86,
+    "epsLow": -1.68,
+    "epsHigh": -0.18,
+    "epsYearAgo": -1.4,
+    "epsAnalysts": 16,
+    "epsGrowth": 38.3,
+    "epsCur": "USD",
+    "rev": 5428003470,
+    "revAnalysts": 31,
+    "revYearAgo": 2078000000,
+    "revGrowth": 161.2,
+    "revCur": "USD"
+   },
+   {
+    "period": "0y",
+    "endDate": "2026-12-31",
+    "eps": -4.66,
+    "epsLow": -5.4,
+    "epsHigh": -3.52,
+    "epsYearAgo": -2.75,
+    "epsAnalysts": 25,
+    "epsGrowth": -69.6,
+    "epsCur": "USD",
+    "rev": 13111817840,
+    "revAnalysts": 44,
+    "revYearAgo": 5131000000,
+    "revGrowth": 155.5,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1y",
+    "endDate": "2027-12-31",
+    "eps": -3.26,
+    "epsLow": -10.47,
+    "epsHigh": -0.07,
+    "epsYearAgo": -4.66,
+    "epsAnalysts": 26,
+    "epsGrowth": 30.1,
+    "epsCur": "USD",
+    "rev": 27235798750,
+    "revAnalysts": 44,
+    "revYearAgo": 13111817840,
+    "revGrowth": 107.7,
+    "revCur": "USD"
+   }
+  ],
+  "changes": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "cur": "USD",
+    "now": -0.89,
+    "d7": 5,
+    "d30": 5.3,
+    "d90": 14.1,
+    "ago90": -1.04,
+    "up7": 1,
+    "up30": 13,
+    "down7": 1,
+    "down30": 5
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "cur": "USD",
+    "now": -0.86,
+    "d7": 8.1,
+    "d30": 7.8,
+    "d90": 20,
+    "ago90": -1.08,
+    "up7": 1,
+    "up30": 9,
+    "down7": 1,
+    "down30": 4
+   },
+   {
+    "period": "0y",
+    "endDate": "2026-12-31",
+    "cur": "USD",
+    "now": -4.66,
+    "d7": 1.1,
+    "d30": 1.8,
+    "d90": 10,
+    "ago90": -5.18,
+    "up7": 2,
+    "up30": 20,
+    "down7": 0,
+    "down30": 2
+   },
+   {
+    "period": "+1y",
+    "endDate": "2027-12-31",
+    "cur": "USD",
+    "now": -3.26,
+    "d7": 7.8,
+    "d30": 10.5,
+    "d90": 23.1,
+    "ago90": -4.24,
+    "up7": 2,
+    "up30": 16,
+    "down7": 0,
+    "down30": 6
+   }
+  ],
+  "surprises": [
+   {
+    "quarter": "2026-09-30",
+    "actual": -1.27,
+    "estimate": -1.55,
+    "surprisePct": 18.2,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-06-30",
+    "actual": -1.14,
+    "estimate": -1.47,
+    "surprisePct": 22.5,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-03-31",
+    "actual": -1.4,
+    "estimate": -1.2,
+    "surprisePct": -16.3,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2025-12-31",
+    "actual": -0.89,
+    "estimate": -0.68,
+    "surprisePct": -30,
+    "cur": "USD"
+   }
+  ],
+  "beats": 2,
+  "ratings": {
+   "upgrades": 2,
+   "downgrades": 0,
+   "initiations": 4,
+   "ptRaised": 2,
+   "ptLowered": 19,
+   "total": 36,
+   "recent": [
+    {
+     "date": "2026-12-16",
+     "firm": "Mizuho",
+     "action": "main",
+     "from": "Neutral",
+     "to": "Neutral",
+     "ptAction": "Lowers",
+     "pt": 50,
+     "ptPrior": 60
+    },
+    {
+     "date": "2026-12-09",
+     "firm": "Macquarie",
+     "action": "main",
+     "from": "Outperform",
+     "to": "Outperform",
+     "ptAction": "Lowers",
+     "pt": 110,
+     "ptPrior": 120
+    },
+    {
+     "date": "2026-12-09",
+     "firm": "Canaccord Genuity",
+     "action": "init",
+     "from": null,
+     "to": "Buy",
+     "ptAction": "Announces",
+     "pt": 80,
+     "ptPrior": null
+    },
+    {
+     "date": "2026-12-09",
+     "firm": "Rosenblatt",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Lowers",
+     "pt": 130,
+     "ptPrior": 160
+    },
+    {
+     "date": "2026-12-03",
+     "firm": "Rosenblatt",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Maintains",
+     "pt": 160,
+     "ptPrior": 160
+    },
+    {
+     "date": "2026-11-24",
+     "firm": "Evercore ISI Group",
+     "action": "main",
+     "from": "Outperform",
+     "to": "Outperform",
+     "ptAction": "Lowers",
+     "pt": 80,
+     "ptPrior": 100
+    },
+    {
+     "date": "2026-11-23",
+     "firm": "Freedom Capital Markets",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Maintains",
+     "pt": 151,
+     "ptPrior": 151
+    },
+    {
+     "date": "2026-11-23",
+     "firm": "Citizens",
+     "action": "reit",
+     "from": "Market Outperform",
+     "to": "Market Outperform",
+     "ptAction": "Maintains",
+     "pt": 180,
+     "ptPrior": 180
+    },
+    {
+     "date": "2026-11-12",
+     "firm": "Barclays",
+     "action": "main",
+     "from": "Equal-Weight",
+     "to": "Equal-Weight",
+     "ptAction": "Lowers",
+     "pt": 85,
+     "ptPrior": 105
+    },
+    {
+     "date": "2026-11-12",
+     "firm": "Macquarie",
+     "action": "main",
+     "from": "Outperform",
+     "to": "Outperform",
+     "ptAction": "Lowers",
+     "pt": 120,
+     "ptPrior": 130
+    }
+   ]
+  },
+  "nextEarnings": {
+   "date": "2027-02-25",
+   "upcoming": true,
+   "estimated": true
+  }
+ },
+ "chart": {
+  "lastBar": "2026-12-16",
+  "numbers": {
+   "price": 47.16,
+   "ma20": 45.66,
+   "ma50": 54.4,
+   "ma150": 79.53,
+   "distMA50": -13.3,
+   "periodHigh": 187,
+   "pullbackFromHigh": -74.78,
+   "volRatio20": 1.17,
+   "dryUpRatio": 0.93
+  },
+  "last10": [
+   {
+    "d": "2026-12-03",
+    "o": 52.67,
+    "h": 56.93,
+    "l": 51.53,
+    "c": 54.62,
+    "v": 47075600,
+    "clsPos": 57,
+    "gapPct": 1.07
+   },
+   {
+    "d": "2026-12-04",
+    "o": 50.52,
+    "h": 50.83,
+    "l": 46.98,
+    "c": 47.94,
+    "v": 53778200,
+    "clsPos": 25,
+    "gapPct": -7.51
+   },
+   {
+    "d": "2026-12-07",
+    "o": 46.06,
+    "h": 47.11,
+    "l": 44.8,
+    "c": 45.23,
+    "v": 58889000,
+    "clsPos": 19,
+    "gapPct": -3.92
+   },
+   {
+    "d": "2026-12-08",
+    "o": 45.88,
+    "h": 46.41,
+    "l": 44.48,
+    "c": 44.87,
+    "v": 39417200,
+    "clsPos": 20,
+    "gapPct": 1.44
+   },
+   {
+    "d": "2026-12-09",
+    "o": 44.65,
+    "h": 47.8,
+    "l": 44.58,
+    "c": 46.94,
+    "v": 46233000,
+    "clsPos": 73,
+    "gapPct": -0.49
+   },
+   {
+    "d": "2026-12-10",
+    "o": 45.22,
+    "h": 47.28,
+    "l": 43.78,
+    "c": 43.93,
+    "v": 43223200,
+    "clsPos": 4,
+    "gapPct": -3.66
+   },
+   {
+    "d": "2026-12-11",
+    "o": 44.56,
+    "h": 44.64,
+    "l": 40.62,
+    "c": 40.75,
+    "v": 54373700,
+    "clsPos": 3,
+    "gapPct": 1.43
+   },
+   {
+    "d": "2026-12-14",
+    "o": 40.24,
+    "h": 44.71,
+    "l": 39.52,
+    "c": 39.55,
+    "v": 55131700,
+    "clsPos": 1,
+    "gapPct": -1.25
+   },
+   {
+    "d": "2026-12-15",
+    "o": 40.25,
+    "h": 42.67,
+    "l": 39.97,
+    "c": 41.24,
+    "v": 53676800,
+    "clsPos": 47,
+    "gapPct": 1.77
+   },
+   {
+    "d": "2026-12-16",
+    "o": 43.69,
+    "h": 47.47,
+    "l": 42.96,
+    "c": 47.16,
+    "v": 68934023,
+    "clsPos": 93,
+    "gapPct": 5.94
+   }
+  ],
+  "png3m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/CRWV-3m.png",
+  "png6m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/CRWV-6m.png"
+ },
+ "market": {
+  "verdict": "red",
+  "ko": "🔴 10일선이 20일선 아래 1일째(2026-12-15부터) — 새로 사지 않고, 들고 있는 것도 정리 검토",
+  "finraKo": "🟢 빚내서 산 주식(마진부채)이 1년 전보다 +12.1% — 정상 범위",
+  "finraLevel": "normal"
+ },
+ "nDeep": {
+  "nVerdict": "충족",
+  "headline": "활성 전력 2배 확대와 장기계약 단가 90% 상승이 매출 168% 증가를 끌고 있다",
+  "researchedOn": "2026-12-02"
+ }
+}

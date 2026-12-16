@@ -1,0 +1,137 @@
+{
+  "date": "2026-12-17",
+  "items": [
+    {
+      "ticker": "ORKA",
+      "price": 121.75,
+      "category": 2,
+      "confidence": "medium"
+    },
+    {
+      "ticker": "PRAX",
+      "price": 355.3500061035156,
+      "category": 2,
+      "confidence": "medium"
+    },
+    {
+      "ticker": "KOD",
+      "price": 132.73500061035156,
+      "category": 2,
+      "confidence": "medium"
+    },
+    {
+      "ticker": "HEI",
+      "price": 336.54998779296875,
+      "category": 1,
+      "confidence": "medium"
+    },
+    {
+      "ticker": "PVLA",
+      "price": 181.1999969482422,
+      "category": 2,
+      "confidence": "low"
+    },
+    {
+      "ticker": "NDSN",
+      "price": 325.6000061035156,
+      "category": 1,
+      "confidence": "medium"
+    },
+    {
+      "ticker": "ACN",
+      "price": 220.89999389648438,
+      "category": 1,
+      "confidence": "low"
+    },
+    {
+      "ticker": "GRAL",
+      "price": 99.33000183105469,
+      "category": 2,
+      "confidence": "medium"
+    },
+    {
+      "ticker": "PAC",
+      "price": 218.1699981689453,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "NOC",
+      "price": 544.3599853515625,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "MKTX",
+      "price": 166.92999267578125,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "HEI.A",
+      "price": 246.1300048828125,
+      "category": 1,
+      "confidence": "medium"
+    },
+    {
+      "ticker": "RYTM",
+      "price": 128.00999450683594,
+      "category": 3,
+      "confidence": "high"
+    },
+    {
+      "ticker": "SHOP",
+      "price": 168.25999450683594,
+      "category": 5,
+      "confidence": "medium"
+    },
+    {
+      "ticker": "FFIV",
+      "price": 436.95001220703125,
+      "category": 5,
+      "confidence": "low"
+    },
+    {
+      "ticker": "FDS",
+      "price": 302.510009765625,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "ERIE",
+      "price": 249.92999267578125,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "HAE",
+      "price": 131.07000732421875,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "PAG",
+      "price": 212,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "SBAC",
+      "price": 184.02999877929688,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "JJSF",
+      "price": 91.51000213623047,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "LMT",
+      "price": 578.2999877929688,
+      "category": 6,
+      "confidence": "low"
+    }
+  ]
+}

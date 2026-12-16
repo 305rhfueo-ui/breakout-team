@@ -1,0 +1,778 @@
+{
+ "ticker": "TXN",
+ "date": "2026-12-17",
+ "session": "2026-12-16",
+ "source": "list",
+ "plan": {
+  "ticker": "TXN",
+  "name": "텍사스 인스트루먼츠",
+  "sector": "Technology",
+  "industry": "Semiconductors",
+  "price": 273.260009765625,
+  "grade": "C",
+  "state": "pre",
+  "pivot": 317.2,
+  "stop": 304.69,
+  "distToPivotPct": -13.85,
+  "distToPivotAdr": -3.03,
+  "riskPerSharePct": 3.94,
+  "adrPct": 4.58,
+  "extensionAdr": -0.15,
+  "breakDate": null,
+  "metrics": {
+   "baseBars": 36,
+   "baseWeeks": 7.2,
+   "depthPct": 22.8,
+   "priorMovePct": 27.8,
+   "higherLows": 0,
+   "contraction": 0.66,
+   "closeRange10Adr": 2.8,
+   "surf10": -0.15,
+   "surf20": -0.38,
+   "slope20": -3.07,
+   "baseLow": 244.81,
+   "lastSwingLow": 244.81
+  },
+  "reasons": [
+   "✗ 선행 상승 +28%",
+   "베이스 7.2주",
+   "깊이 22.8%",
+   "✗ 저점 상승 0회",
+   "진폭 0.66배 · 10일 종가폭 2.8 ADR",
+   "✗ 10일선 -0.2 ADR · 20일선 -0.4 ADR",
+   "✗ 20일선 기울기 -3.07%"
+  ],
+  "earnings": null
+ },
+ "site": {
+  "rs": {
+   "m1": {
+    "v": -0.04897282015384248,
+    "pct": 27.637511271415686
+   },
+   "m3": {
+    "v": 0.15691552513839466,
+    "pct": 61.81244364292156
+   },
+   "m6": {
+    "v": 0.061670785643912485,
+    "pct": 54.95942290351669
+   }
+  },
+  "ret1m": -7.64,
+  "ret3m": 1.17,
+  "ret6m": -3.3,
+  "marketCap": "252.06B",
+  "volx": 0.97,
+  "volSurgeWk": 1.21,
+  "high52": 82.63,
+  "newHigh52": false,
+  "adr": 4.58,
+  "div50": -4.65,
+  "div200": 1.43,
+  "targetStatus": false,
+  "saleCy": 26.78,
+  "saleNy": 17.73,
+  "epsCy": 66.16,
+  "epsNy": 28.04,
+  "cyTrend": 0,
+  "nyTrend": 0.35,
+  "est": {
+   "cyCur": 9.05591,
+   "cy30": 9.05576,
+   "nyCur": 11.59545,
+   "ny30": 11.55494
+  },
+  "fs": {
+   "sale": [
+    22.82,
+    18.58,
+    10.38
+   ],
+   "ni": [
+    52.9,
+    31.04,
+    -4.67
+   ],
+   "opm": [
+    42.28,
+    37.47,
+    33.3
+   ],
+   "updated": "2026-09-07 07:04:52"
+  },
+  "qualifiedBy": [],
+  "top2Since": {
+   "m1": null,
+   "m3": null,
+   "m6": null
+  },
+  "top2Streak": {
+   "m1": 0,
+   "m3": 0,
+   "m6": 0
+  }
+ },
+ "eye": null,
+ "detail": {
+  "fetchedAt": "2026-12-17",
+  "nameKo": "텍사스 인스트루먼츠",
+  "nameEn": "TEXAS INSTRUMENTS INC",
+  "financials": {
+   "profitLabel": "영업이익",
+   "marginLabel": "영업이익률",
+   "unit": "USD",
+   "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000097476&type=10-Q",
+   "quarters": [
+    {
+     "periodEnd": "2026-09-30",
+     "derived": false,
+     "revenue": 6055000000,
+     "profit": 2874000000,
+     "netIncome": 2425000000,
+     "margin": 47.5,
+     "yoy": {
+      "revenue": 27.7,
+      "profit": 72.8,
+      "netIncome": 77.8,
+      "priorEnd": "2025-09-30"
+     }
+    },
+    {
+     "periodEnd": "2026-06-30",
+     "derived": false,
+     "revenue": 5463000000,
+     "profit": 2310000000,
+     "netIncome": 1980000000,
+     "margin": 42.3,
+     "yoy": {
+      "revenue": 22.8,
+      "profit": 47.8,
+      "netIncome": 52.9,
+      "priorEnd": "2025-06-30"
+     }
+    },
+    {
+     "periodEnd": "2026-03-31",
+     "derived": false,
+     "revenue": 4825000000,
+     "profit": 1808000000,
+     "netIncome": 1545000000,
+     "margin": 37.5,
+     "yoy": {
+      "revenue": 18.6,
+      "profit": 36.6,
+      "netIncome": 31,
+      "priorEnd": "2025-03-31"
+     }
+    },
+    {
+     "periodEnd": "2025-12-31",
+     "derived": true,
+     "revenue": 4423000000,
+     "profit": 1473000000,
+     "netIncome": 1163000000,
+     "margin": 33.3,
+     "yoy": {
+      "revenue": 10.4,
+      "profit": 7,
+      "netIncome": -3.5,
+      "priorEnd": "2024-12-31"
+     }
+    }
+   ]
+  },
+  "news": {
+   "items": [
+    {
+     "title": "Texas Instruments (TXN) Stock Moves -1.12%: What You Should Know",
+     "url": "https://www.nasdaq.com/articles/texas-instruments-txn-stock-moves-112-what-you-should-know",
+     "date": "2026-12-15",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "1 Reason Texas Instruments Stock Could Outperform in 2027",
+     "url": "https://www.nasdaq.com/articles/1-reason-texas-instruments-stock-could-outperform-2027",
+     "date": "2026-12-14",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "Investors Heavily Search Texas Instruments Incorporated (TXN): Here is What You Need to Know",
+     "url": "https://www.nasdaq.com/articles/investors-heavily-search-texas-instruments-incorporated-txn-here-what-you-need-know",
+     "date": "2026-12-10",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Can TXN's Embedded Processing Segment Sustain Its Recovery?",
+     "url": "https://www.nasdaq.com/articles/can-txns-embedded-processing-segment-sustain-its-recovery",
+     "date": "2026-12-09",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Texas Instruments (TXN) Stock Slides as Market Rises: Facts to Know Before You Trade",
+     "url": "https://www.nasdaq.com/articles/texas-instruments-txn-stock-slides-market-rises-facts-know-you-trade",
+     "date": "2026-12-08",
+     "publisher": "Zacks"
+    }
+   ]
+  },
+  "filings": [
+   {
+    "form": "8-K",
+    "filingDate": "2026-11-09",
+    "itemsKo": [
+     "기타 중요사건",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/97476/000119312526453606/d180182d8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-10-21",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/97476/000009747626000165/txn-20261021.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-09-17",
+    "itemsKo": [
+     "Reg FD 공시",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/97476/000095010326014118/dp253473_8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-07-22",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/97476/000009747626000148/txn-20260722.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-06-02",
+    "itemsKo": [
+     "임원 변동"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/97476/000095010326008325/dp247795_8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-04-22",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/97476/000009747626000097/txn-20260422.htm"
+   }
+  ],
+  "krReports": {
+   "total": 2,
+   "reports": [
+    {
+     "date": "2026-07-24",
+     "broker": "신한투자증권",
+     "analyst": "고준혁",
+     "title": "[텍사스 인스트루먼츠 (NAS:TXN)] 견조한 본업, 800VDC는 실적 증명 필요",
+     "summary": "- 당분기 가격 인상 없이도 판매량 증가, 공장 가동률 상승 등을 통해 외형 성장과 GPM 61.4% 기록. 800VDC 기대감에 대한 수익화 지연이 리스크- 2Q26 매출액 54.6억달러(YoY+22.8% 이하 전년동기대비), 영업이익 23.1 억달러(+47.8%, OPM 42.3%)로 컨센서스를 각각 4.2%, 8.9% 상회. 최종 수요처별 매출은 데이터센터가 전년대비 두 배 이상, 산업용 +30%, 전장 10% 중반대 증가해 전방산업의 수요 증대 확인. 판매량 증가와 생산 가동 확대에 따른 레버리지 효과와 300mm 생산 비중 확대로 수익성도 개선- 재고는 46.1억달러로 전분기대비 0.9억달러 감소. 재고일수도 209일에서 196일로 13일 하락. 안정적 현금흐름도 확인. 영업현금흐름은 전반적 수요 증가로 27억달러, 잉여현금흐름도 설비투자 감소와 CHIPS Act 인센티브 5.5억달러 포함 27억달러 기록. 주주환원도 확대해 배당금 13억달러 지급",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlklkqkgkmxgkggcgxegeq.pdf",
+     "pages": "5"
+    },
+    {
+     "date": "2026-04-24",
+     "broker": "하나증권",
+     "analyst": "김록호",
+     "title": "[텍사스 인스트루먼츠 (NAS:TXN)] 데이터센터향 매출액 증가폭 지속 확대",
+     "summary": "- 1Q26 Review: 데이터센터향 매출액 전년동기대비 90% 증가- 2Q26 가이던스: 데이터센터 및 산업향 수요가 컨센서스 상회 요인- 향후 관전 포인트는 데이터센터/산업용 성장 지속과 자동차향 뚜렷한 회복세",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqqxmlezzgkzziigcgxegeq.pdf",
+     "pages": "4"
+    }
+   ]
+  }
+ },
+ "detailNote": null,
+ "reportPdfs": [
+  {
+   "file": "TXN-report1.pdf",
+   "broker": "신한투자증권",
+   "analyst": "고준혁",
+   "date": "2026-07-24",
+   "title": "[텍사스 인스트루먼츠 (NAS:TXN)] 견조한 본업, 800VDC는 실적 증명 필요",
+   "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlklkqkgkmxgkggcgxegeq.pdf",
+   "pages": "5"
+  },
+  {
+   "file": "TXN-report2.pdf",
+   "broker": "하나증권",
+   "analyst": "김록호",
+   "date": "2026-04-24",
+   "title": "[텍사스 인스트루먼츠 (NAS:TXN)] 데이터센터향 매출액 증가폭 지속 확대",
+   "pdfUrl": "https://rreport.einfomax.co.kr/report/eqqxmlezzgkzziigcgxegeq.pdf",
+   "pages": "4"
+  }
+ ],
+ "cnbc": [
+  {
+   "title": "I'm buying Texas Instruments after the chip sell-off. Here's why I see growth and income",
+   "url": "https://www.cnbc.com/2026/11/23/im-buying-texas-instruments-after-the-chip-sell-off-heres-why-i-see-growth-and-income.html",
+   "date": "2026-11-23",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Monday's biggest analyst calls: Anthropic, SpaceX, Apple, Nvidia, Evercore ISI",
+   "url": "https://www.cnbc.com/2026/11/23/big-monday-wall-street-calls-like-anthropic.html",
+   "date": "2026-11-23",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Kevin Simpson is initiating a position in Texas Instruments. Here's why",
+   "url": "https://www.cnbc.com/video/2026/11/23/kevin-simpson-is-initiating-a-position-in-texas-instruments-heres-why.html",
+   "date": "2026-11-23",
+   "publisher": "CNBC",
+   "kind": "video"
+  },
+  {
+   "title": "Trade Tracker: Kevin Simpson buys Texas Instruments",
+   "url": "https://www.cnbc.com/video/2026/11/20/trade-tracker-kevin-simpson-buys-texas-instruments.html",
+   "date": "2026-11-20",
+   "publisher": "CNBC",
+   "kind": "video"
+  }
+ ],
+ "kis": {
+  "ticker": "TXN",
+  "fetchedAt": "2026-12-17",
+  "source": "한국투자증권 Open API",
+  "per": 35.56,
+  "pbr": 13.06,
+  "eps": 7.71,
+  "bps": 20.99,
+  "shares": 913770000,
+  "marketCapM": 250429,
+  "high52": 330.7143,
+  "high52Date": "2026-06-22",
+  "low52": 169.7424,
+  "low52Date": "2025-12-31",
+  "last": 274.0615,
+  "prevClose": 259.04,
+  "nameKo": "텍사스 인스트루먼츠",
+  "nameEn": "TEXAS INSTRUMENTS INC",
+  "listedOn": null,
+  "exchange": "나스닥",
+  "listedShares": 913770000
+ },
+ "estimates": {
+  "ticker": "TXN",
+  "url": "https://finance.yahoo.com/quote/TXN/analysis/",
+  "fetchedAt": "2026-12-17",
+  "source": "Yahoo Finance",
+  "periods": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "eps": 2.62,
+    "epsLow": 2.31,
+    "epsHigh": 2.68,
+    "epsYearAgo": 1.27,
+    "epsAnalysts": 24,
+    "epsGrowth": 106.4,
+    "epsCur": "USD",
+    "rev": 6067507350,
+    "revAnalysts": 23,
+    "revYearAgo": 4423000000,
+    "revGrowth": 37.2,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "eps": 2.62,
+    "epsLow": 2.29,
+    "epsHigh": 2.88,
+    "epsYearAgo": 1.68,
+    "epsAnalysts": 22,
+    "epsGrowth": 56,
+    "epsCur": "USD",
+    "rev": 6105141850,
+    "revAnalysts": 23,
+    "revYearAgo": 4825000000,
+    "revGrowth": 26.5,
+    "revCur": "USD"
+   },
+   {
+    "period": "0y",
+    "endDate": "2026-12-31",
+    "eps": 9.06,
+    "epsLow": 8.55,
+    "epsHigh": 9.19,
+    "epsYearAgo": 5.45,
+    "epsAnalysts": 28,
+    "epsGrowth": 66.2,
+    "epsCur": "USD",
+    "rev": 22417148500,
+    "revAnalysts": 29,
+    "revYearAgo": 17682000000,
+    "revGrowth": 26.8,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1y",
+    "endDate": "2027-12-31",
+    "eps": 11.6,
+    "epsLow": 9.79,
+    "epsHigh": 13.5,
+    "epsYearAgo": 9.06,
+    "epsAnalysts": 27,
+    "epsGrowth": 28,
+    "epsCur": "USD",
+    "rev": 26382940550,
+    "revAnalysts": 31,
+    "revYearAgo": 22417148500,
+    "revGrowth": 17.7,
+    "revCur": "USD"
+   }
+  ],
+  "changes": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "cur": "USD",
+    "now": 2.62,
+    "d7": 0,
+    "d30": 0,
+    "d90": 14.9,
+    "ago90": 2.28,
+    "up7": 20,
+    "up30": 21,
+    "down7": 0,
+    "down30": 0
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "cur": "USD",
+    "now": 2.62,
+    "d7": 0.1,
+    "d30": 0.2,
+    "d90": 15.8,
+    "ago90": 2.26,
+    "up7": 1,
+    "up30": 1,
+    "down7": 0,
+    "down30": 0
+   },
+   {
+    "period": "0y",
+    "endDate": "2026-12-31",
+    "cur": "USD",
+    "now": 9.06,
+    "d7": 0,
+    "d30": 0,
+    "d90": 6.4,
+    "ago90": 8.51,
+    "up7": 0,
+    "up30": 25,
+    "down7": 0,
+    "down30": 0
+   },
+   {
+    "period": "+1y",
+    "endDate": "2027-12-31",
+    "cur": "USD",
+    "now": 11.6,
+    "d7": 0,
+    "d30": 0.1,
+    "d90": 14.8,
+    "ago90": 10.1,
+    "up7": 1,
+    "up30": 2,
+    "down7": 0,
+    "down30": 1
+   }
+  ],
+  "surprises": [
+   {
+    "quarter": "2026-09-30",
+    "actual": 2.62,
+    "estimate": 2.43,
+    "surprisePct": 7.9,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-06-30",
+    "actual": 2.14,
+    "estimate": 1.94,
+    "surprisePct": 10.5,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-03-31",
+    "actual": 1.68,
+    "estimate": 1.37,
+    "surprisePct": 22.8,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2025-12-31",
+    "actual": 1.27,
+    "estimate": 1.31,
+    "surprisePct": -2.9,
+    "cur": "USD"
+   }
+  ],
+  "beats": 3,
+  "ratings": {
+   "upgrades": 3,
+   "downgrades": 0,
+   "initiations": 0,
+   "ptRaised": 9,
+   "ptLowered": 4,
+   "total": 13,
+   "recent": [
+    {
+     "date": "2026-12-03",
+     "firm": "Goldman Sachs",
+     "action": "up",
+     "from": "Sell",
+     "to": "Neutral",
+     "ptAction": "Raises",
+     "pt": 325,
+     "ptPrior": 250
+    },
+    {
+     "date": "2026-11-23",
+     "firm": "Cantor Fitzgerald",
+     "action": "up",
+     "from": "Neutral",
+     "to": "Overweight",
+     "ptAction": "Raises",
+     "pt": 385,
+     "ptPrior": 340
+    },
+    {
+     "date": "2026-10-22",
+     "firm": "Jefferies",
+     "action": "main",
+     "from": "Hold",
+     "to": "Hold",
+     "ptAction": "Raises",
+     "pt": 300,
+     "ptPrior": 260
+    },
+    {
+     "date": "2026-10-22",
+     "firm": "Freedom Broker",
+     "action": "up",
+     "from": "Hold",
+     "to": "Buy",
+     "ptAction": "Raises",
+     "pt": 330,
+     "ptPrior": 260
+    },
+    {
+     "date": "2026-10-22",
+     "firm": "UBS",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Lowers",
+     "pt": 360,
+     "ptPrior": 380
+    },
+    {
+     "date": "2026-10-22",
+     "firm": "Morgan Stanley",
+     "action": "main",
+     "from": "Underweight",
+     "to": "Underweight",
+     "ptAction": "Raises",
+     "pt": 278,
+     "ptPrior": 255
+    },
+    {
+     "date": "2026-10-22",
+     "firm": "Barclays",
+     "action": "main",
+     "from": "Equal-Weight",
+     "to": "Equal-Weight",
+     "ptAction": "Raises",
+     "pt": 280,
+     "ptPrior": 250
+    },
+    {
+     "date": "2026-10-22",
+     "firm": "JP Morgan",
+     "action": "main",
+     "from": "Overweight",
+     "to": "Overweight",
+     "ptAction": "Raises",
+     "pt": 365,
+     "ptPrior": 340
+    },
+    {
+     "date": "2026-10-22",
+     "firm": "Stifel",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Raises",
+     "pt": 370,
+     "ptPrior": 360
+    },
+    {
+     "date": "2026-10-22",
+     "firm": "Rosenblatt",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Raises",
+     "pt": 360,
+     "ptPrior": 350
+    }
+   ]
+  },
+  "nextEarnings": {
+   "date": "2027-01-26",
+   "upcoming": true,
+   "estimated": true
+  }
+ },
+ "chart": {
+  "lastBar": "2026-12-16",
+  "numbers": {
+   "price": 273.26,
+   "ma20": 277.98,
+   "ma50": 287.07,
+   "ma150": 286.21,
+   "distMA50": -4.81,
+   "periodHigh": 334.03,
+   "pullbackFromHigh": -18.19,
+   "volRatio20": 0.98,
+   "dryUpRatio": 0.87
+  },
+  "last10": [
+   {
+    "d": "2026-12-03",
+    "o": 283.8,
+    "h": 297.61,
+    "l": 283.8,
+    "c": 294.63,
+    "v": 5569100,
+    "clsPos": 78,
+    "gapPct": -0.37
+   },
+   {
+    "d": "2026-12-04",
+    "o": 286.51,
+    "h": 288.98,
+    "l": 281.62,
+    "c": 282.19,
+    "v": 7013500,
+    "clsPos": 8,
+    "gapPct": -2.76
+   },
+   {
+    "d": "2026-12-07",
+    "o": 276.01,
+    "h": 277.57,
+    "l": 272.23,
+    "c": 274.31,
+    "v": 6687400,
+    "clsPos": 39,
+    "gapPct": -2.19
+   },
+   {
+    "d": "2026-12-08",
+    "o": 277.67,
+    "h": 279.71,
+    "l": 274.9,
+    "c": 276.17,
+    "v": 5420100,
+    "clsPos": 26,
+    "gapPct": 1.22
+   },
+   {
+    "d": "2026-12-09",
+    "o": 275.53,
+    "h": 284.67,
+    "l": 274.56,
+    "c": 284.52,
+    "v": 5626100,
+    "clsPos": 99,
+    "gapPct": -0.23
+   },
+   {
+    "d": "2026-12-10",
+    "o": 277.1,
+    "h": 282.26,
+    "l": 269.52,
+    "c": 269.79,
+    "v": 6889100,
+    "clsPos": 2,
+    "gapPct": -2.61
+   },
+   {
+    "d": "2026-12-11",
+    "o": 272.74,
+    "h": 279.79,
+    "l": 269.25,
+    "c": 275.85,
+    "v": 7147100,
+    "clsPos": 63,
+    "gapPct": 1.09
+   },
+   {
+    "d": "2026-12-14",
+    "o": 274.66,
+    "h": 275.96,
+    "l": 261.8,
+    "c": 261.85,
+    "v": 6761800,
+    "clsPos": 0,
+    "gapPct": -0.43
+   },
+   {
+    "d": "2026-12-15",
+    "o": 265.71,
+    "h": 268.11,
+    "l": 258.73,
+    "c": 259.04,
+    "v": 6246100,
+    "clsPos": 3,
+    "gapPct": 1.47
+   },
+   {
+    "d": "2026-12-16",
+    "o": 267.73,
+    "h": 275.8,
+    "l": 266.11,
+    "c": 273.26,
+    "v": 7893908,
+    "clsPos": 74,
+    "gapPct": 3.35
+   }
+  ],
+  "png3m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/TXN-3m.png",
+  "png6m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/TXN-6m.png"
+ },
+ "market": {
+  "verdict": "red",
+  "ko": "🔴 10일선이 20일선 아래 1일째(2026-12-15부터) — 새로 사지 않고, 들고 있는 것도 정리 검토",
+  "finraKo": "🟢 빚내서 산 주식(마진부채)이 1년 전보다 +12.1% — 정상 범위",
+  "finraLevel": "normal"
+ },
+ "nDeep": null
+}

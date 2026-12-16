@@ -1,0 +1,169 @@
+{
+ "ticker": "ERIE",
+ "news": [
+  {
+   "title": "Erie Indemnity Company Discloses Interim CEO Compensation Details on December 9, 2026",
+   "url": "https://www.nasdaq.com/articles/erie-indemnity-company-discloses-interim-ceo-compensation-details-december-9-2026",
+   "date": "2026-12-15",
+   "publisher": "Fintel"
+  },
+  {
+   "title": "Erie Indemnity Company Announces Management Fee Rate, Dividend Increase, and Board Resignation",
+   "url": "https://www.nasdaq.com/articles/erie-indemnity-company-announces-management-fee-rate-dividend-increase-and-board",
+   "date": "2026-12-10",
+   "publisher": "Fintel"
+  },
+  {
+   "title": "Erie Indemnity Company Announces Retirement of CEO Timothy G. NeCastro on November 2, 2026",
+   "url": "https://www.nasdaq.com/articles/erie-indemnity-company-announces-retirement-ceo-timothy-g-necastro-november-2-2026",
+   "date": "2026-11-04",
+   "publisher": "Fintel"
+  },
+  {
+   "title": "Erie Indemnity Reports Third Quarter 2026 Results",
+   "url": "https://www.nasdaq.com/articles/erie-indemnity-reports-third-quarter-2026-results",
+   "date": "2026-10-30",
+   "publisher": "Fintel"
+  },
+  {
+   "title": "Erie Indemnity Approves Management Fee Rate and Dividend Increase, Declares Regular Dividends",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/erie-indemnity-approves-management-fee-210500916.html",
+   "date": "2026-12-10",
+   "publisher": "PR Newswire",
+   "via": "Yahoo"
+  }
+ ],
+ "filings": [
+  {
+   "form": "8-K",
+   "filingDate": "2026-12-10",
+   "reportDate": "2026-12-04",
+   "items": [
+    "5.02",
+    "8.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "임원 변동",
+    "기타 중요사건",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/922621/000162828026078401/erie-20261204.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-11-03",
+   "reportDate": "2026-11-02",
+   "items": [
+    "5.02"
+   ],
+   "itemsKo": [
+    "임원 변동"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/922621/000162828026069468/erie-20261102.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-10-29",
+   "reportDate": "2026-10-29",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/922621/000162828026068265/erie-20261029.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-07-30",
+   "reportDate": "2026-07-28",
+   "items": [
+    "2.02",
+    "8.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "기타 중요사건",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/922621/000162828026051071/erie-20260728.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-05-21",
+   "reportDate": "2026-05-21",
+   "items": [
+    "5.02"
+   ],
+   "itemsKo": [
+    "임원 변동"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/922621/000162828026037267/erie-20260521.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-04-23",
+   "reportDate": "2026-04-21",
+   "items": [
+    "2.02",
+    "5.07",
+    "8.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "주주총회 표결",
+    "기타 중요사건",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/922621/000162828026026857/erie-20260421.htm",
+   "description": "8-K"
+  }
+ ],
+ "financials": null,
+ "krReports": null,
+ "site": {
+  "targetStatus": false,
+  "saleCy": 1.56,
+  "saleNy": 0.15,
+  "epsCy": 4.99,
+  "epsNy": 3.65,
+  "cyTrend": 1.26,
+  "nyTrend": 0,
+  "newHigh52": false,
+  "bbCenterBrk5d": false,
+  "fs": {
+   "sale": [
+    2.8,
+    2.28,
+    2.91
+   ],
+   "ni": [
+    3.21,
+    8.71,
+    -58.31
+   ],
+   "opm": [
+    18.73,
+    16.48,
+    16.58
+   ],
+   "updated": "2026-09-08 10:01:23"
+  }
+ }
+}

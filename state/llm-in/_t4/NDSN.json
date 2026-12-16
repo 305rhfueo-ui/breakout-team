@@ -1,0 +1,238 @@
+{
+ "ticker": "NDSN",
+ "news": [
+  {
+   "title": "Nordson (NDSN) Q4 2026 Earnings Call Transcript",
+   "url": "https://www.nasdaq.com/articles/nordson-ndsn-q4-2026-earnings-call-transcript",
+   "date": "2026-12-16",
+   "publisher": "The Motley Fool"
+  },
+  {
+   "title": "Compared to Estimates, Nordson (NDSN) Q4 Earnings: A Look at Key Metrics",
+   "url": "https://www.nasdaq.com/articles/compared-estimates-nordson-ndsn-q4-earnings-look-key-metrics",
+   "date": "2026-12-15",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Nordson (NDSN) Q4 Earnings and Revenues Beat Estimates",
+   "url": "https://www.nasdaq.com/articles/nordson-ndsn-q4-earnings-and-revenues-beat-estimates",
+   "date": "2026-12-15",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Seeking Clues to Nordson (NDSN) Q4 Earnings? A Peek Into Wall Street Projections for Key Metrics",
+   "url": "https://www.nasdaq.com/articles/seeking-clues-nordson-ndsn-q4-earnings-peek-wall-street-projections-key-metrics",
+   "date": "2026-12-10",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "MWA or NDSN: Which Is the Better Value Stock Right Now?",
+   "url": "https://www.nasdaq.com/articles/mwa-or-ndsn-which-better-value-stock-right-now-1",
+   "date": "2026-10-02",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Nordson earnings analysis: questions answered and next catalysts",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/nordson-earnings-analysis-questions-answered-210019133.html",
+   "date": "2026-12-16",
+   "publisher": "Investing.com",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Nordson (NDSN) Q4 2026 Earnings Call Transcript",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/nordson-ndsn-q4-2026-earnings-202823680.html",
+   "date": "2026-12-16",
+   "publisher": "Motley Fool",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Nordson Q4 Earnings Call Highlights",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/nordson-q4-earnings-call-highlights-171308604.html",
+   "date": "2026-12-16",
+   "publisher": "MarketBeat",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Nordson Corp (NDSN) (Q4 2026) Earnings Call Highlights: Record Quarterly Sales of $848 Million ...",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/nordson-corp-ndsn-q4-2026-152027807.html",
+   "date": "2026-12-16",
+   "publisher": "GuruFocus.com",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Nordson Corporation Q4 2026 Earnings Call Summary",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/nordson-corporation-q4-2026-earnings-133000697.html",
+   "date": "2026-12-16",
+   "publisher": "Moby",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Nordson beats Q4 estimates, stock rises after-hours",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/nordson-beats-q4-estimates-stock-224208827.html",
+   "date": "2026-12-15",
+   "publisher": "Investing.com",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Compared to Estimates, Nordson (NDSN) Q4 Earnings: A Look at Key Metrics",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/compared-estimates-nordson-ndsn-q4-220002671.html",
+   "date": "2026-12-15",
+   "publisher": "Zacks",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Nordson: Fiscal Q4 Earnings Snapshot",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/nordson-fiscal-q4-earnings-snapshot-214925422.html",
+   "date": "2026-12-15",
+   "publisher": "Associated Press",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Nordson (NDSN) Q4 Earnings and Revenues Beat Estimates",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/nordson-ndsn-q4-earnings-revenues-214001043.html",
+   "date": "2026-12-15",
+   "publisher": "Zacks",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Nordson Fiscal Q4 Adjusted Earnings, Revenue Rise; Issues Outlook",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/nordson-fiscal-q4-adjusted-earnings-213955010.html",
+   "date": "2026-12-15",
+   "publisher": "MT Newswires",
+   "via": "Yahoo"
+  }
+ ],
+ "filings": [
+  {
+   "form": "8-K",
+   "filingDate": "2026-12-15",
+   "reportDate": "2026-12-15",
+   "items": [
+    "2.02",
+    "7.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "Reg FD 공시",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/72331/000007233126000085/ndsn-20261215.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-10-23",
+   "reportDate": "2026-10-23",
+   "items": [
+    "7.01",
+    "8.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "Reg FD 공시",
+    "기타 중요사건",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/72331/000007233126000063/ndsn-20261023.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-08-19",
+   "reportDate": "2026-08-19",
+   "items": [
+    "2.02",
+    "7.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "Reg FD 공시",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/72331/000007233126000052/ndsn-20260819.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-06-03",
+   "reportDate": "2026-06-02",
+   "items": [
+    "2.03"
+   ],
+   "itemsKo": [
+    "2.03"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/72331/000007233126000034/ndsn-20260602.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-05-20",
+   "reportDate": "2026-05-20",
+   "items": [
+    "2.02",
+    "7.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "Reg FD 공시",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/72331/000007233126000022/ndsn-20260520.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-03-04",
+   "reportDate": "2026-03-02",
+   "items": [
+    "5.07"
+   ],
+   "itemsKo": [
+    "주주총회 표결"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/72331/000007233126000017/ndsn-20260302.htm",
+   "description": "8-K"
+  }
+ ],
+ "financials": null,
+ "krReports": null,
+ "site": {
+  "targetStatus": false,
+  "saleCy": 9.52,
+  "saleNy": 5.26,
+  "epsCy": 16.67,
+  "epsNy": 8.69,
+  "cyTrend": 0.01,
+  "nyTrend": 0.03,
+  "newHigh52": false,
+  "bbCenterBrk5d": true,
+  "fs": {
+   "sale": [
+    10.27,
+    8.48,
+    8.78
+   ],
+   "ni": [
+    21.51,
+    4.37,
+    40.92
+   ],
+   "opm": [
+    27.28,
+    26.62,
+    24.86
+   ],
+   "updated": "2026-09-07 06:11:11"
+  }
+ }
+}

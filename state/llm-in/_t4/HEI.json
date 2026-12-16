@@ -1,0 +1,217 @@
+{
+ "ticker": "HEI",
+ "news": [
+  {
+   "title": "Heico (HEI) Q4 Earnings: Taking a Look at Key Metrics Versus Estimates",
+   "url": "https://www.nasdaq.com/articles/heico-hei-q4-earnings-taking-look-key-metrics-versus-estimates",
+   "date": "2026-12-15",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Heico Corporation (HEI) Beats Q4 Earnings and Revenue Estimates",
+   "url": "https://www.nasdaq.com/articles/heico-corporation-hei-beats-q4-earnings-and-revenue-estimates",
+   "date": "2026-12-15",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Curious about Heico (HEI) Q4 Performance? Explore Wall Street Estimates for Key Metrics",
+   "url": "https://www.nasdaq.com/articles/curious-about-heico-hei-q4-performance-explore-wall-street-estimates-key-metrics",
+   "date": "2026-12-11",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "RTX vs. HEI: Which Defense Stock Has Greater Upside Potential?",
+   "url": "https://www.nasdaq.com/articles/rtx-vs-hei-which-defense-stock-has-greater-upside-potential",
+   "date": "2026-11-26",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Has Heico (HEI) Outpaced Other Aerospace Stocks This Year?",
+   "url": "https://www.nasdaq.com/articles/has-heico-hei-outpaced-other-aerospace-stocks-year",
+   "date": "2026-11-19",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Heico, F-16 Supplier, Skids From Buy Zone. Analysts React To Q4 Beat.",
+   "url": "https://finance.yahoo.com/m/45f8fe26-bb77-3031-9b1c-5819d1ce231c/heico%2C-f-16-supplier%2C-skids.html",
+   "date": "2026-12-16",
+   "publisher": "Investor's Business Daily",
+   "via": "Yahoo"
+  },
+  {
+   "title": "HEICO earnings analysis: questions answered and next catalysts",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/heico-earnings-analysis-questions-answered-205939953.html",
+   "date": "2026-12-16",
+   "publisher": "Investing.com",
+   "via": "Yahoo"
+  },
+  {
+   "title": "HEICO (HEI) Acquires Medical Imaging Components Specialist In Push Beyond Aerospace",
+   "url": "https://finance.yahoo.com/healthcare/articles/heico-hei-acquires-medical-imaging-191559194.html",
+   "date": "2026-12-16",
+   "publisher": "Simply Wall St.",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Heico Q4 Earnings Call Highlights",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/heico-q4-earnings-call-highlights-181323519.html",
+   "date": "2026-12-16",
+   "publisher": "MarketBeat",
+   "via": "Yahoo"
+  },
+  {
+   "title": "HEICO Stock In Focus After Record Earnings And Acquisitions",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/heico-stock-focus-record-earnings-181129102.html",
+   "date": "2026-12-16",
+   "publisher": "Simply Wall St.",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Heico Corp (HEI) (Q4 2026) Earnings Call Highlights: Record Q4 and Full-Year Results With 33% ...",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/heico-corp-hei-q4-2026-162018024.html",
+   "date": "2026-12-16",
+   "publisher": "GuruFocus.com",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Is the Aerospace Aftermarket Peaking? HEICO Stock Slips After Record Results",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/aerospace-aftermarket-peaking-heico-stock-150812518.html",
+   "date": "2026-12-16",
+   "publisher": "24/7 Wall St.",
+   "via": "Yahoo"
+  }
+ ],
+ "filings": [
+  {
+   "form": "8-K",
+   "filingDate": "2026-12-15",
+   "reportDate": "2026-12-15",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/46619/000004661926000023/hei-20261215.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-08-25",
+   "reportDate": "2026-08-25",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/46619/000004661926000018/hei-20260825.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-07-16",
+   "reportDate": "2026-07-13",
+   "items": [
+    "1.01",
+    "2.03",
+    "7.01",
+    "8.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "중요 계약 체결",
+    "2.03",
+    "Reg FD 공시",
+    "기타 중요사건",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/46619/000121390026078776/ea0298133-8k_heico.htm",
+   "description": "CURRENT REPORT"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-06-17",
+   "reportDate": "2026-06-11",
+   "items": [
+    "1.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "중요 계약 체결",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/46619/000121390026069674/ea0294696-8k_heico.htm",
+   "description": "CURRENT REPORT"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-05-27",
+   "reportDate": "2026-05-27",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/46619/000004661926000012/hei-20260527.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-03-17",
+   "reportDate": "2026-03-13",
+   "items": [
+    "5.07"
+   ],
+   "itemsKo": [
+    "주주총회 표결"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/46619/000004661926000007/hei-20260313.htm",
+   "description": "8-K"
+  }
+ ],
+ "financials": null,
+ "krReports": null,
+ "site": {
+  "targetStatus": false,
+  "saleCy": 20.58,
+  "saleNy": 11.42,
+  "epsCy": 29.84,
+  "epsNy": 13.76,
+  "cyTrend": 0.03,
+  "nyTrend": 0.13,
+  "newHigh52": false,
+  "bbCenterBrk5d": false,
+  "fs": {
+   "sale": [
+    23.13,
+    25.31,
+    14.4
+   ],
+   "ni": [
+    32.76,
+    49.11,
+    13.24
+   ],
+   "opm": [
+    25.14,
+    25.47,
+    22.05
+   ],
+   "updated": "2026-09-08 09:45:51"
+  }
+ }
+}

@@ -1,0 +1,218 @@
+{
+ "ticker": "SBAC",
+ "news": [
+  {
+   "title": "SBA Communications (SBAC) Down 4.5% Since Last Earnings Report: Can It Rebound?",
+   "url": "https://www.nasdaq.com/articles/sba-communications-sbac-down-45-last-earnings-report-can-it-rebound",
+   "date": "2026-12-02",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "SBAC Q3 FFO Top Estimates on International Leasing Gains",
+   "url": "https://www.nasdaq.com/articles/sbac-q3-ffo-top-estimates-international-leasing-gains",
+   "date": "2026-11-03",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "SBA Communications (SBAC) Q3 2026 Earnings Call Transcript",
+   "url": "https://www.nasdaq.com/articles/sba-communications-sbac-q3-2026-earnings-call-transcript",
+   "date": "2026-11-03",
+   "publisher": "The Motley Fool"
+  },
+  {
+   "title": "SBA Communications (SBAC) Reports Q3 Earnings: What Key Metrics Have to Say",
+   "url": "https://www.nasdaq.com/articles/sba-communications-sbac-reports-q3-earnings-what-key-metrics-have-say",
+   "date": "2026-11-02",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "SBA Communications (SBAC) Tops Q3 FFO Estimates",
+   "url": "https://www.nasdaq.com/articles/sba-communications-sbac-tops-q3-ffo-estimates",
+   "date": "2026-11-02",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "SBA Communications to Report Q3 Earnings: What to Expect From SBAC?",
+   "url": "https://www.nasdaq.com/articles/sba-communications-report-q3-earnings-what-expect-sbac",
+   "date": "2026-10-29",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "How a Roth IRA Could Protect Thousands in Annual Dividends From These 2 Tower REITs",
+   "url": "https://finance.yahoo.com/real-estate/articles/roth-ira-could-protect-thousands-151740944.html",
+   "date": "2026-12-15",
+   "publisher": "24/7 Wall St.",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Jefferies & Co Adjusts SBA Communications Price Target to $171 From $165",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/jefferies-co-adjusts-sba-communications-164118231.html",
+   "date": "2026-12-11",
+   "publisher": "MT Newswires",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Morgan Stanley Adjusts Price Target on SBA Communications to $195 From $205",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/morgan-stanley-adjusts-price-target-153513260.html",
+   "date": "2026-12-11",
+   "publisher": "MT Newswires",
+   "via": "Yahoo"
+  },
+  {
+   "title": "SBA Communications Appoints Nicki Palmer to Board of Directors",
+   "url": "https://finance.yahoo.com/real-estate/articles/sba-communications-appoints-nicki-palmer-134900384.html",
+   "date": "2026-12-10",
+   "publisher": "Business Wire",
+   "via": "Yahoo"
+  },
+  {
+   "title": "American Tower Has More Than 3 Times SBA’s Communications Sites, but Bigger Isn’t Necessarily Better",
+   "url": "https://finance.yahoo.com/real-estate/articles/american-tower-more-3-times-131706495.html",
+   "date": "2026-12-10",
+   "publisher": "24/7 Wall St.",
+   "via": "Yahoo"
+  },
+  {
+   "title": "SBA Communications: 3 Key Takeaways for Long-Term Investors",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/sba-communications-3-key-takeaways-023835573.html",
+   "date": "2026-12-09",
+   "publisher": "Motley Fool",
+   "via": "Yahoo"
+  }
+ ],
+ "filings": [
+  {
+   "form": "8-K",
+   "filingDate": "2026-12-10",
+   "reportDate": "2026-12-09",
+   "items": [
+    "5.02",
+    "7.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "임원 변동",
+    "Reg FD 공시",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1034054/000119312526492731/d332725d8k.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-11-09",
+   "reportDate": "2026-11-06",
+   "items": [
+    "1.01",
+    "2.03",
+    "9.01"
+   ],
+   "itemsKo": [
+    "중요 계약 체결",
+    "2.03",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1034054/000119312526452559/d165122d8k.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-11-02",
+   "reportDate": "2026-11-02",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1034054/000119312526443666/d185668d8k.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-09-25",
+   "reportDate": "2026-09-25",
+   "items": [
+    "2.03"
+   ],
+   "itemsKo": [
+    "2.03"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1034054/000119312526402918/d152825d8k.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-08-03",
+   "reportDate": "2026-08-03",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1034054/000119312526330639/d154311d8k.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-07-24",
+   "reportDate": "2026-07-23",
+   "items": [
+    "1.01",
+    "1.02",
+    "2.03",
+    "9.01"
+   ],
+   "itemsKo": [
+    "중요 계약 체결",
+    "1.02",
+    "2.03",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1034054/000119312526315142/d130705d8k.htm",
+   "description": "8-K"
+  }
+ ],
+ "financials": null,
+ "krReports": null,
+ "site": {
+  "targetStatus": false,
+  "saleCy": 1.05,
+  "saleNy": 1.78,
+  "epsCy": -20.74,
+  "epsNy": 1.9,
+  "cyTrend": -0.01,
+  "nyTrend": -0.06,
+  "newHigh52": false,
+  "bbCenterBrk5d": false,
+  "fs": {
+   "sale": [
+    2.33,
+    5.9,
+    3.73
+   ],
+   "ni": [
+    -11.97,
+    -16.26,
+    113.27
+   ],
+   "opm": [
+    49.19,
+    48.74,
+    41.54
+   ],
+   "updated": "2026-09-08 07:35:56"
+  }
+ }
+}

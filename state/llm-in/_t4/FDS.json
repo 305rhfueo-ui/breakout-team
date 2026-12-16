@@ -1,0 +1,232 @@
+{
+ "ticker": "FDS",
+ "news": [
+  {
+   "title": "Insights Into FactSet (FDS) Q1: Wall Street Projections for Key Metrics",
+   "url": "https://www.nasdaq.com/articles/insights-factset-fds-q1-wall-street-projections-key-metrics",
+   "date": "2026-12-15",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "FactSet Research (FDS) Earnings Expected to Grow: Should You Buy?",
+   "url": "https://www.nasdaq.com/articles/factset-research-fds-earnings-expected-grow-should-you-buy",
+   "date": "2026-12-10",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Will FactSet (FDS) Beat Estimates Again in Its Next Earnings Report?",
+   "url": "https://www.nasdaq.com/articles/will-factset-fds-beat-estimates-again-its-next-earnings-report",
+   "date": "2026-12-01",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "FactSet (FDS) Up 15.3% Since Last Earnings Report: Can It Continue?",
+   "url": "https://www.nasdaq.com/articles/factset-fds-153-last-earnings-report-can-it-continue",
+   "date": "2026-10-30",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Steel Dynamics Expects Higher Q4 Earnings, but Below Consensus",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/steel-dynamics-expects-higher-q4-215023138.html",
+   "date": "2026-12-16",
+   "publisher": "MT Newswires",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Lennar Fiscal Q4 Adjusted Earnings, Revenue Decline",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/lennar-fiscal-q4-adjusted-earnings-213539788.html",
+   "date": "2026-12-16",
+   "publisher": "MT Newswires",
+   "via": "Yahoo"
+  },
+  {
+   "title": "MillerKnoll Fiscal Q2 Adjusted Earnings Unchanged, Net Sales Fall; Shares Drop After Hours",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/millerknoll-fiscal-q2-adjusted-earnings-211739943.html",
+   "date": "2026-12-16",
+   "publisher": "MT Newswires",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Update: Worthington Enterprises Shares Climb After Posting Fiscal Q2 Adjusted Earnings, Revenue Beat",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/worthington-enterprises-shares-climb-posting-192747521.html",
+   "date": "2026-12-16",
+   "publisher": "MT Newswires",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Jabil Lifts Full-Year Guidance Amid Surging AI Demand; Shares Soar",
+   "url": "https://finance.yahoo.com/technology/ai/articles/jabil-lifts-full-guidance-amid-163745257.html",
+   "date": "2026-12-16",
+   "publisher": "MT Newswires",
+   "via": "Yahoo"
+  },
+  {
+   "title": "ABM Industries Tops Fiscal Fourth-Quarter Estimates; Projects Full-Year Earnings Growth",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/abm-industries-tops-fiscal-fourth-144554815.html",
+   "date": "2026-12-16",
+   "publisher": "MT Newswires",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Toro Fiscal Q4 Adjusted Earnings, Net Sales Rise; Fiscal 2027 Adjusted EPS Outlook Issued",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/toro-fiscal-q4-adjusted-earnings-133024730.html",
+   "date": "2026-12-16",
+   "publisher": "MT Newswires",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Update: Jabil's Fiscal Q1 Core Earnings, Net Revenue Rise; Raises Fiscal 2027 Outlook",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/jabil-apos-fiscal-q1-core-130615428.html",
+   "date": "2026-12-16",
+   "publisher": "MT Newswires",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Jabil's Fiscal Q1 Core Earnings, Net Revenue Rise",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/jabil-apos-fiscal-q1-core-125407162.html",
+   "date": "2026-12-16",
+   "publisher": "MT Newswires",
+   "via": "Yahoo"
+  },
+  {
+   "title": "TIC Solutions Reaffirms 2026 Revenue Outlook, Reports $1.3 Billion Backlog",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/tic-solutions-reaffirms-2026-revenue-122908699.html",
+   "date": "2026-12-16",
+   "publisher": "MT Newswires",
+   "via": "Yahoo"
+  }
+ ],
+ "filings": [
+  {
+   "form": "8-K",
+   "filingDate": "2026-11-10",
+   "reportDate": "2026-11-10",
+   "items": [
+    "7.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "Reg FD 공시",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1013237/000162828026072750/fds-20261110.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-09-30",
+   "reportDate": "2026-09-24",
+   "items": [
+    "2.02",
+    "5.03",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "5.03",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1013237/000162828026063888/fds-20260924.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-09-25",
+   "reportDate": "2026-09-23",
+   "items": [
+    "5.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "임원 변동",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1013237/000162828026063495/fds-20260923.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-08-31",
+   "reportDate": "2026-08-28",
+   "items": [
+    "1.01",
+    "2.03",
+    "9.01"
+   ],
+   "itemsKo": [
+    "중요 계약 체결",
+    "2.03",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1013237/000095015726000966/form8-k.htm",
+   "description": "CURRENT REPORT"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-07-01",
+   "reportDate": "2026-07-01",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1013237/000162828026046338/fds-20260701.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-04-08",
+   "reportDate": "2026-04-02",
+   "items": [
+    "5.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "임원 변동",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1013237/000095010326005447/dp244995_8k.htm",
+   "description": "FORM 8-K"
+  }
+ ],
+ "financials": null,
+ "krReports": null,
+ "site": {
+  "targetStatus": false,
+  "saleCy": 5.81,
+  "saleNy": 5.98,
+  "epsCy": 8.99,
+  "epsNy": 10.79,
+  "cyTrend": -0.01,
+  "nyTrend": 0.01,
+  "newHigh52": false,
+  "bbCenterBrk5d": false,
+  "fs": {
+   "sale": [
+    6.39,
+    7.07,
+    6.85
+   ],
+   "ni": [
+    -14.69,
+    -8.15,
+    1.71
+   ],
+   "opm": [
+    26.7,
+    30.27,
+    31.61
+   ],
+   "updated": "2026-09-08 06:16:57"
+  }
+ }
+}

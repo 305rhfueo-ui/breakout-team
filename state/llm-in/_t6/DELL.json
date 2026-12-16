@@ -1,0 +1,860 @@
+{
+ "ticker": "DELL",
+ "date": "2026-12-17",
+ "session": "2026-12-16",
+ "source": "list",
+ "plan": {
+  "ticker": "DELL",
+  "name": "델 테크놀로지스",
+  "sector": "Technology",
+  "industry": "Computer Hardware",
+  "price": 322.70001220703125,
+  "grade": "C",
+  "state": "pre",
+  "pivot": 507.39,
+  "stop": 483.95,
+  "distToPivotPct": -36.4,
+  "distToPivotAdr": -5.01,
+  "riskPerSharePct": 4.62,
+  "adrPct": 7.26,
+  "extensionAdr": -0.36,
+  "breakDate": null,
+  "metrics": {
+   "baseBars": 40,
+   "baseWeeks": 8,
+   "depthPct": 47.8,
+   "priorMovePct": 41.4,
+   "higherLows": 0,
+   "contraction": 0.7,
+   "closeRange10Adr": 3.3,
+   "surf10": -0.36,
+   "surf20": -0.09,
+   "slope20": -2.73,
+   "baseLow": 265,
+   "lastSwingLow": 295.01
+  },
+  "reasons": [
+   "선행 상승 +41%",
+   "베이스 8주",
+   "✗ 깊이 47.8%",
+   "✗ 저점 상승 0회",
+   "진폭 0.7배 · 10일 종가폭 3.3 ADR",
+   "✗ 10일선 -0.4 ADR · 20일선 -0.1 ADR",
+   "✗ 20일선 기울기 -2.73%"
+  ],
+  "earnings": null
+ },
+ "site": {
+  "rs": {
+   "m1": {
+    "v": 0.027135773980483193,
+    "pct": 68.8458070333634
+   },
+   "m3": {
+    "v": -0.2661188905575658,
+    "pct": 3.2912533814247067
+   },
+   "m6": {
+    "v": -0.09505477075821324,
+    "pct": 24.12082957619477
+   }
+  },
+  "ret1m": -0.03,
+  "ret3m": -41.13,
+  "ret6m": -18.98,
+  "marketCap": "187.56B",
+  "volx": 0.69,
+  "volSurgeWk": 0.84,
+  "high52": 54.26,
+  "newHigh52": false,
+  "adr": 7.26,
+  "div50": -18.18,
+  "div200": -11.55,
+  "targetStatus": true,
+  "saleCy": 78.69,
+  "saleNy": 22.01,
+  "epsCy": 190.05,
+  "epsNy": 2.06,
+  "cyTrend": 15.29,
+  "nyTrend": 8.11,
+  "est": {
+   "cyCur": 29.87503,
+   "cy30": 25.91371,
+   "nyCur": 30.48959,
+   "ny30": 28.20132
+  },
+  "fs": {
+   "sale": [
+    57.75,
+    87.54,
+    39.48
+   ],
+   "ni": [
+    255.07,
+    256.27,
+    47.36
+   ],
+   "opm": [
+    11.46,
+    8.34,
+    9.26
+   ],
+   "updated": "2026-09-08 06:01:32"
+  },
+  "qualifiedBy": [],
+  "top2Since": {
+   "m1": null,
+   "m3": null,
+   "m6": null
+  },
+  "top2Streak": {
+   "m1": 0,
+   "m3": 0,
+   "m6": 0
+  }
+ },
+ "eye": null,
+ "detail": {
+  "fetchedAt": "2026-12-17",
+  "nameKo": "델 테크놀로지스",
+  "nameEn": "DELL TECHNOLOGIES INC",
+  "financials": {
+   "profitLabel": "영업이익",
+   "marginLabel": "영업이익률",
+   "unit": "USD",
+   "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001571996&type=10-Q",
+   "quarters": [
+    {
+     "periodEnd": "2026-07-31",
+     "derived": false,
+     "revenue": 46971000000,
+     "profit": 5385000000,
+     "netIncome": 4133000000,
+     "margin": 11.5,
+     "yoy": {
+      "revenue": 57.7,
+      "profit": 203.7,
+      "netIncome": 255.1,
+      "priorEnd": "2025-08-01"
+     }
+    },
+    {
+     "periodEnd": "2026-05-01",
+     "derived": false,
+     "revenue": 43842000000,
+     "profit": 3656000000,
+     "netIncome": 3438000000,
+     "margin": 8.3,
+     "yoy": {
+      "revenue": 87.5,
+      "profit": 213.8,
+      "netIncome": 256.3,
+      "priorEnd": "2025-05-02"
+     }
+    },
+    {
+     "periodEnd": "2026-01-30",
+     "derived": true,
+     "revenue": 33379000000,
+     "profit": 3092000000,
+     "netIncome": 2259000000,
+     "margin": 9.3,
+     "yoy": {
+      "revenue": 39.5,
+      "profit": 43.2,
+      "netIncome": 47.4,
+      "priorEnd": "2025-01-31"
+     }
+    },
+    {
+     "periodEnd": "2025-10-31",
+     "derived": false,
+     "revenue": 27005000000,
+     "profit": 2119000000,
+     "netIncome": 1548000000,
+     "margin": 7.8,
+     "yoy": {
+      "revenue": 10.8,
+      "profit": 23.1,
+      "netIncome": 31.7,
+      "priorEnd": "2024-11-01"
+     }
+    }
+   ]
+  },
+  "news": {
+   "items": [
+    {
+     "title": "Dell Technologies vs. Marvell Technology: Which Tech Stock Is a Better Buy for 2027?",
+     "url": "https://www.nasdaq.com/articles/dell-technologies-vs-marvell-technology-which-tech-stock-better-buy-2027",
+     "date": "2026-12-15",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "Dell Technologies Inc. (DELL) is Attracting Investor Attention: Here is What You Should Know",
+     "url": "https://www.nasdaq.com/articles/dell-technologies-inc-dell-attracting-investor-attention-here-what-you-should-know-0",
+     "date": "2026-12-11",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Why Is Dell Stock Trading at Such a Discount Despite Its Record AI Backlog?",
+     "url": "https://www.nasdaq.com/articles/why-dell-stock-trading-such-discount-despite-its-record-ai-backlog",
+     "date": "2026-12-11",
+     "publisher": "MarketBeat"
+    },
+    {
+     "title": "ASML vs. Dell Technologies: Which Tech Stock Is a Better Buy for 2027?",
+     "url": "https://www.nasdaq.com/articles/asml-vs-dell-technologies-which-tech-stock-better-buy-2027",
+     "date": "2026-12-10",
+     "publisher": "The Motley Fool"
+    }
+   ]
+  },
+  "filings": [
+   {
+    "form": "8-K",
+    "filingDate": "2026-11-24",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000050/dell-20261124.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-10-21",
+    "itemsKo": [
+     "임원 변동"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1571996/000119312526427920/d163575d8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-09-15",
+    "itemsKo": [
+     "중요 계약 체결",
+     "2.03",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1571996/000119312526391976/d172674d8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-09-10",
+    "itemsKo": [
+     "기타 중요사건",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1571996/000119312526387958/d150030d8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-09-01",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000039/dell-20260901.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-07-06",
+    "itemsKo": [
+     "3.03",
+     "5.03",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1571996/000119312526296224/d32716d8k.htm"
+   }
+  ],
+  "krReports": {
+   "total": 8,
+   "reports": [
+    {
+     "date": "2026-12-16",
+     "broker": "신한투자증권",
+     "analyst": "함형도",
+     "title": "[델 테크놀로지스 (NYS:DELL)] 기업의 AI 수요가 델의 실적으로",
+     "summary": "- 델은 기업용 AI 플랫폼을 통해 온프레미스 환경에서 AI 도입을 유도. 기 업의 AI 도입은 전통 서버의 교체 수요로 연결되는 중- 델은 PC(CSG)와 서버·스토리지(ISG)  판매 회사에서 24년부터 AI  서버 실적이 성장을 견인. 1) AI 서버 부문 FY28 핀매까지 확보. AI 서버 수주잔 고는 Q3FY26 184에서 Q3FY27 1,323억달러로 7배, 매출액은 56에서 220 억달러로 4배 증가(TTM 기준 Book-to-bill 2.1배).- AI  매출 가이던스 Q4FY27  235억달러(+293%  YoY), FY27  780억달러 (+211%) 제시. AI 서버 수익성에 대한 우려에도 FY27 ISG 사업부 OPM  14.5%(+2.8%p)로 개선 예상. 매출 증가에 따른 영업 레버리지 확대",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmqiqqgmgexiqlgcgxegeq.pdf",
+     "pages": "3"
+    },
+    {
+     "date": "2026-11-26",
+     "broker": "키움증권",
+     "analyst": "박기현",
+     "title": "[델 테크놀로지스 (NYS:DELL)] 관건은 이익의 지속성, 메모리 가격에 달린 멀티플",
+     "summary": "- 매출 +103%, EPS $9.45로 컨센서스 43% 상회. AI 수주잔고 $132.3B- 이익은 P에서 나왔고 AI 수주는 2개 분기째 제자리. 4Q EPS 가이던스 QoQ -11%- 마진 정점은 가이던스·컨센서스에 기반영, 이익 정점은 메모리 가격이 결정",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmzqiemlzggcqigcgxegeq.pdf",
+     "pages": "4"
+    },
+    {
+     "date": "2026-09-07",
+     "broker": "유진투자증권",
+     "analyst": "박재환",
+     "title": "[델 테크놀로지스 (NYS:DELL)] 온프레미스 AI 의 관문",
+     "summary": "- 델의  2분기  매출은  470억달러(+58%yoy), GPM 21.1%, OPM 12.6%, EPS 7.04로 컨센을 상회. AI 서버발 탑라인 성장으로 인한 영업 레버리지, 스토리지 믹스 개선으로 수익성 개선이 두드러짐. 3분기 가이던스도 매출 490억달러(+81%yoy), EPS 6.5달러를 제시하며 컨센을 상회했으며, F27 연간 가이던스는 매출 1,920억달러, EPS 25.5달러로 상향 조정- AI 서버 매출은 164억달러(+100%yoy)를 기록하며 탑라인 성장을 견인. 전방위적 AI 수요 강세로 인해 델이 강점을 가진 네오클라우드·엔터프라이 즈·소버린이 가파르게 성장 중. AI 서버 주문은 609억달러로 전분기 대비 150% 증가하며 역대 최고치를 달성했고, 분기말 AI 서버 백로그는 950억 달러로 전년비 7배 이상 증가- 델의 12M Fwd PER은 18.6배 수준으로 경쟁사(HPE, SMCI 등) 대비 높은 밸류에이션을 받고 있음. 델 역시 서버 ODM의 고질적 리스크인 메모리 인 플레이션으로 인한 잠재적 마진 부담, 백로그 이행 속도 등에서 자유롭지는 못함. 다만 견조한 대형 AI 고객사의 캐팩스 투자와 더불어 엔터프라이즈향 오픈웨이트 모델 확산 수혜에 가장 크게 노출되어 있다고 판단하며, 리스크 에도 불구하고 가장 높은 성장 포텐셜을 보유하였다고 판단.",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqllqiqlqlgmmxqgcgxegeq.pdf",
+     "pages": "6"
+    },
+    {
+     "date": "2026-09-04",
+     "broker": "키움증권",
+     "analyst": "박기현",
+     "title": "[델 테크놀로지스 (NYS:DELL)] 이유 있는 독주, 엔터프라이즈 DC 현대화가 연 리레이팅",
+     "summary": "- Non-AI가 견인한 실적 서프라이즈와 GPM 개선으로 마진 희석 우려 해소- 연간 가이던스 상향 및 이익 급증으로 주가 급등에도 밸류에이션 매력 지속- 풍부한 AI 수주잔고 속 하반기 영업현금흐름 정상화와 마진 지속성이 핵심- 리스크 요인: 부품가 사이클 변동성, 수주 이행력, 그리고 현금흐름의 질",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqllkqkqezillqegcgxegeq.pdf",
+     "pages": "6"
+    },
+    {
+     "date": "2026-06-02",
+     "broker": "키움증권",
+     "analyst": "박기현",
+     "title": "[델 테크놀로지스 (NYS:DELL)] 전통 서버의 부활과 Agentic AI가 이끄는 멀티플 리레이팅",
+     "summary": "- 매출 $43.8B(+88%), EPS $4.86(+214%)로 컨센서스 60% 이상 상회- AI 수요의 전통 IT 전방 확산 및 Agentic AI발 CPU TAM 구조적 확장- 주가 급등에도 Fwd P/E 22.8배로 업종(26.0배) 하회, 대규모 주주환원 안전판",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlciziegxilkkggcgxegeq.pdf",
+     "pages": "6"
+    },
+    {
+     "date": "2026-05-29",
+     "broker": "신한투자증권",
+     "analyst": "고준혁",
+     "title": "[델 테크놀로지스 (NYS:DELL)] Go out and buy a Dell",
+     "summary": "- 실적발표 이후 40% 주가 상승. 단순 AI 서버 OEM에서 플랫폼 기업으로 확장. 기대를 서프라이즈 실적으로 증명. 커버리지 내 최선호주 제시- FY1Q27 매출액 438억달러(YoY+87.5%, 이하 전년동기대비), 영업이익 42억달러(+154.2%, OPM 9.7%)로 컨센서스를 각각 23.4%, 52.8% 상회. AI 서버 매출은 161억달러(+757%) 기록. 1분기 AI 서버 주문 244억달러, 백로그 513억달러 달성. FY27 AI 서버 매출 가이던스 600억달러로 상향- 전통 서버 매출도 85억달러(+92%) 기록. Agentic AI 확산으로 전통 서버 의 AI 추론 및 내부 워크로드 처리 역할 확대. 14세대 이하 서버 설치 기 반이 여전히 큰 상황에서, 18세대 서버는 14세대 13대 통합 효과 제공. 평 균단가 상승에도 비용 절감 효과가 커서 교체 수요 기반 매출 확대 전망. CSG 부문(+17%)도 점유율과 수익성 개선(+2.6%p)으로 하방을 뒷받침",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlcciqxcilleikgcgxegeq.pdf",
+     "pages": "5"
+    },
+    {
+     "date": "2026-04-27",
+     "broker": "신한투자증권",
+     "analyst": "고준혁",
+     "title": "[델 테크놀로지스 (NYS:DELL)] AI 인프라 기업으로 재평가",
+     "summary": "- 시장은 델을 AI 인프라 기업으로 바라보기 시작- PC와 전통 서버 판매에 AI가 더해졌다- 전통 PC OEM에서 AI 인프라 기업으로 멀티플 확장 국면 진입",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqqqglcgmceemikgcgxegeq.pdf",
+     "pages": "22"
+    },
+    {
+     "date": "2026-02-27",
+     "broker": "한화증권",
+     "analyst": "임해인",
+     "title": "[델 테크놀로지스 (NYS:DELL)] AI 고성장, 메모리 가격은 관리 가능 수준",
+     "summary": "- 델의 FY 4Q26 매출액은 334억 달러(YoY +39.5%), EPS는 3.89 달러 (YoY +45.1%)를 기록해 컨센서스를 각각 5.2%, 10.5% 상회했다. 각 각 가이던스 상단(320억 달러, 3.50 달러)을 초과했다.- 델은 FY 1Q27 가이던스를 중간값 기준 매출액 352억 달러(YoY +50.6%, vs. 컨센서스 293억 달러), EPS 2.9 달러(YoY +87.1%, vs. 컨 센서스 2.4 달러)로 제시했다- 2027 연간으로는 매출액 1,400억 달러 (YoY +23.3%, vs. 컨센서스 1,263억 달러), EPS 12.90 달러(YoY +25.2%, vs. 컨센서스 11.56 달러)를 기록할 것으로 예상했다. 현재 AI 서버 수주잔고는 엔비디아 그레이스 블랙웰 제품 비중이 압도적이며, 차세대 베라루빈 아키텍처는 회계연도 하반기 출하가 예정돼 있다",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqqgeligkiqmcgqgcgxegeq.pdf",
+     "pages": "7"
+    }
+   ]
+  }
+ },
+ "detailNote": null,
+ "reportPdfs": [
+  {
+   "file": "DELL-report1.pdf",
+   "broker": "신한투자증권",
+   "analyst": "함형도",
+   "date": "2026-12-16",
+   "title": "[델 테크놀로지스 (NYS:DELL)] 기업의 AI 수요가 델의 실적으로",
+   "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmqiqqgmgexiqlgcgxegeq.pdf",
+   "pages": "3"
+  },
+  {
+   "file": "DELL-report2.pdf",
+   "broker": "키움증권",
+   "analyst": "박기현",
+   "date": "2026-11-26",
+   "title": "[델 테크놀로지스 (NYS:DELL)] 관건은 이익의 지속성, 메모리 가격에 달린 멀티플",
+   "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmzqiemlzggcqigcgxegeq.pdf",
+   "pages": "4"
+  }
+ ],
+ "cnbc": [
+  {
+   "title": "Trump Account 'Invest America Fund' will allow donors to pool funds",
+   "url": "https://www.cnbc.com/2026/12/01/trump-account-invest-america-fund.html",
+   "date": "2026-12-01",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Trump Accounts get billions from donors, but most kids haven’t claimed funds",
+   "url": "https://www.cnbc.com/2026/12/01/trump-accounts-unclaimed-donations.html",
+   "date": "2026-12-01",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Walmart is crushing SpaceX. Only one is a bargain",
+   "url": "https://www.cnbc.com/2026/11/27/walmart-costco-valuations-ai-stocks.html",
+   "date": "2026-11-27",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Stocks making the biggest moves Wednesday: HP Inc, Ambarella, Nvidia, Sandisk & more",
+   "url": "https://www.cnbc.com/2026/11/25/stocks-moving-the-most-today-live-updates.html",
+   "date": "2026-11-25",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Dell Technologies CEO Michael Dell goes one-on-one with Jim Cramer",
+   "url": "https://www.cnbc.com/investingclub/video/2026/12/01/dell-technologies-ceo-michael-dell-goes-one-on-one-with-jim-cramer.html",
+   "date": "2026-12-01",
+   "publisher": "CNBC",
+   "kind": "video"
+  },
+  {
+   "title": "'Very bullish on ASEAN' despite Nvidia chip export curbs to the region: BNY",
+   "url": "https://www.cnbc.com/video/2026/11/27/bullish-on-asean-despite-nvidia-chip-export-curbs-to-the-region-bny.html",
+   "date": "2026-11-27",
+   "publisher": "CNBC",
+   "kind": "video"
+  },
+  {
+   "title": "This is the time to feast on some tech names, says KKM's Jeff Kilburg",
+   "url": "https://www.cnbc.com/video/2026/11/25/this-is-the-time-to-feast-on-some-tech-names-says-kkms-jeff-kilburg.html",
+   "date": "2026-11-25",
+   "publisher": "CNBC",
+   "kind": "video"
+  },
+  {
+   "title": "Dell had an great earnings report - and nobody cares, says Solus' Dan Greenhaus",
+   "url": "https://www.cnbc.com/video/2026/11/25/dell-had-an-great-earnings-report--and-nobody-cares-says-solus-dan-greenhaus.html",
+   "date": "2026-11-25",
+   "publisher": "CNBC",
+   "kind": "video"
+  }
+ ],
+ "kis": {
+  "ticker": "DELL",
+  "fetchedAt": "2026-12-17",
+  "source": "한국투자증권 Open API",
+  "per": 13.67,
+  "pbr": 0,
+  "eps": 23.77,
+  "bps": 0,
+  "shares": 305576000,
+  "marketCapM": 99312,
+  "high52": 594.6864,
+  "high52Date": "2026-09-18",
+  "low52": 109.547,
+  "low52Date": "2026-01-21",
+  "last": 325,
+  "prevClose": 298.3,
+  "nameKo": "델 테크놀로지스",
+  "nameEn": "DELL TECHNOLOGIES INC",
+  "listedOn": "2018-12-28",
+  "exchange": "뉴욕거래소",
+  "listedShares": 305576000
+ },
+ "estimates": {
+  "ticker": "DELL",
+  "url": "https://finance.yahoo.com/quote/DELL/analysis/",
+  "fetchedAt": "2026-12-17",
+  "source": "Yahoo Finance",
+  "periods": [
+   {
+    "period": "0q",
+    "endDate": "2027-01-31",
+    "eps": 8.59,
+    "epsLow": 8.4,
+    "epsHigh": 10.03,
+    "epsYearAgo": 3.89,
+    "epsAnalysts": 24,
+    "epsGrowth": 120.7,
+    "epsCur": "USD",
+    "rev": 56833243550,
+    "revAnalysts": 21,
+    "revYearAgo": 33379000000,
+    "revGrowth": 70.3,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-04-30",
+    "eps": 7,
+    "epsLow": 5.99,
+    "epsHigh": 7.57,
+    "epsYearAgo": 5.24,
+    "epsAnalysts": 3,
+    "epsGrowth": 33.5,
+    "epsCur": "USD",
+    "rev": 58109893270,
+    "revAnalysts": 17,
+    "revYearAgo": 43842000000,
+    "revGrowth": 32.5,
+    "revCur": "USD"
+   },
+   {
+    "period": "0y",
+    "endDate": "2027-01-31",
+    "eps": 29.88,
+    "epsLow": 29.64,
+    "epsHigh": 31.29,
+    "epsYearAgo": 10.3,
+    "epsAnalysts": 26,
+    "epsGrowth": 190.1,
+    "epsCur": "USD",
+    "rev": 202883191690,
+    "revAnalysts": 24,
+    "revYearAgo": 113538000000,
+    "revGrowth": 78.7,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1y",
+    "endDate": "2028-01-31",
+    "eps": 30.49,
+    "epsLow": 27.92,
+    "epsHigh": 33.48,
+    "epsYearAgo": 28.34,
+    "epsAnalysts": 8,
+    "epsGrowth": 7.6,
+    "epsCur": "USD",
+    "rev": 247730087050,
+    "revAnalysts": 26,
+    "revYearAgo": 202883191690,
+    "revGrowth": 22.1,
+    "revCur": "USD"
+   }
+  ],
+  "changes": [
+   {
+    "period": "0q",
+    "endDate": "2027-01-31",
+    "cur": "USD",
+    "now": 8.59,
+    "d7": 0,
+    "d30": 15,
+    "d90": 15.5,
+    "ago90": 7.43,
+    "up7": 21,
+    "up30": 23,
+    "down7": 1,
+    "down30": 0
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-04-30",
+    "cur": "USD",
+    "now": 7,
+    "d7": 0,
+    "d30": 14.7,
+    "d90": 14.6,
+    "ago90": 6.11,
+    "up7": 3,
+    "up30": 3,
+    "down7": 0,
+    "down30": 0
+   },
+   {
+    "period": "0y",
+    "endDate": "2027-01-31",
+    "cur": "USD",
+    "now": 29.88,
+    "d7": 0,
+    "d30": 15.3,
+    "d90": 15.3,
+    "ago90": 25.91,
+    "up7": 25,
+    "up30": 26,
+    "down7": 0,
+    "down30": 0
+   },
+   {
+    "period": "+1y",
+    "endDate": "2028-01-31",
+    "cur": "USD",
+    "now": 30.49,
+    "d7": 0,
+    "d30": 7,
+    "d90": 23.6,
+    "ago90": 24.66,
+    "up7": 5,
+    "up30": 6,
+    "down7": 1,
+    "down30": 1
+   }
+  ],
+  "surprises": [
+   {
+    "quarter": "2026-10-31",
+    "actual": 9.45,
+    "estimate": 6.59,
+    "surprisePct": 43.5,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-07-31",
+    "actual": 7.04,
+    "estimate": 4.92,
+    "surprisePct": 43.1,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-04-30",
+    "actual": 4.86,
+    "estimate": 2.97,
+    "surprisePct": 63.8,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-01-31",
+    "actual": 3.89,
+    "estimate": 3.51,
+    "surprisePct": 10.7,
+    "cur": "USD"
+   }
+  ],
+  "beats": 4,
+  "ratings": {
+   "upgrades": 0,
+   "downgrades": 1,
+   "initiations": 0,
+   "ptRaised": 5,
+   "ptLowered": 13,
+   "total": 18,
+   "recent": [
+    {
+     "date": "2026-12-07",
+     "firm": "Morgan Stanley",
+     "action": "main",
+     "from": "Equal-Weight",
+     "to": "Equal-Weight",
+     "ptAction": "Raises",
+     "pt": 435,
+     "ptPrior": 408
+    },
+    {
+     "date": "2026-11-25",
+     "firm": "TD Cowen",
+     "action": "main",
+     "from": "Hold",
+     "to": "Hold",
+     "ptAction": "Lowers",
+     "pt": 325,
+     "ptPrior": 550
+    },
+    {
+     "date": "2026-11-25",
+     "firm": "RBC Capital",
+     "action": "main",
+     "from": "Outperform",
+     "to": "Outperform",
+     "ptAction": "Lowers",
+     "pt": 550,
+     "ptPrior": 640
+    },
+    {
+     "date": "2026-11-25",
+     "firm": "B of A Securities",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Lowers",
+     "pt": 500,
+     "ptPrior": 600
+    },
+    {
+     "date": "2026-11-25",
+     "firm": "Deutsche Bank",
+     "action": "main",
+     "from": "Hold",
+     "to": "Hold",
+     "ptAction": "Lowers",
+     "pt": 400,
+     "ptPrior": 520
+    },
+    {
+     "date": "2026-11-25",
+     "firm": "Raymond James",
+     "action": "main",
+     "from": "Outperform",
+     "to": "Outperform",
+     "ptAction": "Lowers",
+     "pt": 570,
+     "ptPrior": 617
+    },
+    {
+     "date": "2026-11-25",
+     "firm": "Bernstein",
+     "action": "main",
+     "from": "Outperform",
+     "to": "Outperform",
+     "ptAction": "Lowers",
+     "pt": 580,
+     "ptPrior": 650
+    },
+    {
+     "date": "2026-11-25",
+     "firm": "Mizuho",
+     "action": "main",
+     "from": "Outperform",
+     "to": "Outperform",
+     "ptAction": "Lowers",
+     "pt": 500,
+     "ptPrior": 650
+    },
+    {
+     "date": "2026-11-25",
+     "firm": "Morgan Stanley",
+     "action": "main",
+     "from": "Equal-Weight",
+     "to": "Equal-Weight",
+     "ptAction": "Raises",
+     "pt": 408,
+     "ptPrior": 403
+    },
+    {
+     "date": "2026-11-25",
+     "firm": "Piper Sandler",
+     "action": "reit",
+     "from": "Overweight",
+     "to": "Overweight",
+     "ptAction": "Lowers",
+     "pt": 555,
+     "ptPrior": 558
+    }
+   ]
+  },
+  "nextEarnings": {
+   "date": "2027-02-25",
+   "upcoming": true,
+   "estimated": true
+  }
+ },
+ "chart": {
+  "lastBar": "2026-12-16",
+  "numbers": {
+   "price": 322.7,
+   "ma20": 324.92,
+   "ma50": 394.55,
+   "ma150": 425.19,
+   "distMA50": -18.21,
+   "periodHigh": 595.51,
+   "pullbackFromHigh": -45.81,
+   "volRatio20": 0.68,
+   "dryUpRatio": 0.83
+  },
+  "last10": [
+   {
+    "d": "2026-12-03",
+    "o": 365.45,
+    "h": 387.49,
+    "l": 365,
+    "c": 376.18,
+    "v": 7371100,
+    "clsPos": 50,
+    "gapPct": 2.32
+   },
+   {
+    "d": "2026-12-04",
+    "o": 357.17,
+    "h": 364.9,
+    "l": 347.06,
+    "c": 355.17,
+    "v": 6911100,
+    "clsPos": 45,
+    "gapPct": -5.05
+   },
+   {
+    "d": "2026-12-07",
+    "o": 333.96,
+    "h": 336.52,
+    "l": 318.88,
+    "c": 334.14,
+    "v": 8195300,
+    "clsPos": 87,
+    "gapPct": -5.97
+   },
+   {
+    "d": "2026-12-08",
+    "o": 336.23,
+    "h": 345.28,
+    "l": 331.12,
+    "c": 341.99,
+    "v": 6251600,
+    "clsPos": 77,
+    "gapPct": 0.63
+   },
+   {
+    "d": "2026-12-09",
+    "o": 338.98,
+    "h": 355.99,
+    "l": 336.72,
+    "c": 354.01,
+    "v": 5764900,
+    "clsPos": 90,
+    "gapPct": -0.88
+   },
+   {
+    "d": "2026-12-10",
+    "o": 347.98,
+    "h": 360.67,
+    "l": 328.9,
+    "c": 329.99,
+    "v": 6662100,
+    "clsPos": 3,
+    "gapPct": -1.7
+   },
+   {
+    "d": "2026-12-11",
+    "o": 302.23,
+    "h": 311.88,
+    "l": 295.01,
+    "c": 300.8,
+    "v": 14600600,
+    "clsPos": 34,
+    "gapPct": -8.41
+   },
+   {
+    "d": "2026-12-14",
+    "o": 300.6,
+    "h": 315.34,
+    "l": 298.31,
+    "c": 298.61,
+    "v": 8288300,
+    "clsPos": 2,
+    "gapPct": -0.07
+   },
+   {
+    "d": "2026-12-15",
+    "o": 302.57,
+    "h": 310.68,
+    "l": 297.8,
+    "c": 298.3,
+    "v": 6063900,
+    "clsPos": 4,
+    "gapPct": 1.33
+   },
+   {
+    "d": "2026-12-16",
+    "o": 311.81,
+    "h": 324.82,
+    "l": 309.24,
+    "c": 322.7,
+    "v": 6962285,
+    "clsPos": 86,
+    "gapPct": 4.53
+   }
+  ],
+  "png3m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/DELL-3m.png",
+  "png6m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/DELL-6m.png"
+ },
+ "market": {
+  "verdict": "red",
+  "ko": "🔴 10일선이 20일선 아래 1일째(2026-12-15부터) — 새로 사지 않고, 들고 있는 것도 정리 검토",
+  "finraKo": "🟢 빚내서 산 주식(마진부채)이 1년 전보다 +12.1% — 정상 범위",
+  "finraLevel": "normal"
+ },
+ "nDeep": {
+  "nVerdict": "충족",
+  "headline": "AI 전용 서버와 값이 오른 범용 서버가 ISG 이익을 3배로 밀어올린 단계",
+  "researchedOn": "2026-12-01"
+ }
+}

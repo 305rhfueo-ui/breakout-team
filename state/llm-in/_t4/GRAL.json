@@ -1,0 +1,196 @@
+{
+ "ticker": "GRAL",
+ "news": [
+  {
+   "title": "Insider Sale: Chief Financial Officer of $GRAL Sells 8,000 Shares",
+   "url": "https://www.nasdaq.com/articles/insider-sale-chief-financial-officer-gral-sells-8000-shares",
+   "date": "2025-07-17",
+   "publisher": "Quiver Quantitative"
+  },
+  {
+   "title": "GRAIL Earnings Results: $GRAL Reports Quarterly Earnings",
+   "url": "https://www.nasdaq.com/articles/grail-earnings-results-gral-reports-quarterly-earnings",
+   "date": "2025-05-13",
+   "publisher": "Quiver Quantitative"
+  },
+  {
+   "title": "New Analyst Forecast: $GRAL Given $32.0 Price Target",
+   "url": "https://www.nasdaq.com/articles/new-analyst-forecast-gral-given-320-price-target",
+   "date": "2025-04-23",
+   "publisher": "Quiver Quantitative"
+  },
+  {
+   "title": "GRAIL Launches Underwritten Offering of Common Stock and Pre-Funded Warrants",
+   "url": "https://finance.yahoo.com/healthcare/articles/grail-launches-underwritten-offering-common-210100013.html",
+   "date": "2026-12-16",
+   "publisher": "PR Newswire",
+   "via": "Yahoo"
+  },
+  {
+   "title": "GRAIL Stocks Jump 11.9% as Galleri Approval Outweighs Price Cut",
+   "url": "https://finance.yahoo.com/healthcare/articles/grail-stocks-jump-11-9-190100258.html",
+   "date": "2026-12-16",
+   "publisher": "GuruFocus.com",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Does GRAIL Stock's Climb Since March Change Your View?",
+   "url": "https://finance.yahoo.com/healthcare/articles/does-grail-stocks-climb-since-180948178.html",
+   "date": "2026-12-16",
+   "publisher": "Trefis",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Grail Wins Approval For Cancer-Detecting Blood Test; Why The Stock Looks Gory",
+   "url": "https://finance.yahoo.com/m/1f37dfc6-9aa4-3ae0-92e8-ec9f0c804dcf/grail-wins-approval-for.html",
+   "date": "2026-12-15",
+   "publisher": "Investor's Business Daily",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Grail’s FDA Win Comes With a Catch: Lower Prices and Slower Revenue Growth",
+   "url": "https://finance.yahoo.com/m/d5bd15ed-aef6-30b0-98bd-a359688f761c/grail%E2%80%99s-fda-win-comes-with-a.html",
+   "date": "2026-12-15",
+   "publisher": "Barrons.com",
+   "via": "Yahoo"
+  },
+  {
+   "title": "First-Ever Blood Test That Looks for Dozens of Cancers Gets U.S. Approval",
+   "url": "https://finance.yahoo.com/m/883bee21-0fb2-3acb-80f5-65fcc6fc0525/first-ever-blood-test-that.html",
+   "date": "2026-12-15",
+   "publisher": "The Wall Street Journal",
+   "via": "Yahoo"
+  }
+ ],
+ "filings": [
+  {
+   "form": "8-K",
+   "filingDate": "2026-12-15",
+   "reportDate": "2026-12-15",
+   "items": [
+    "7.01",
+    "8.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "Reg FD 공시",
+    "기타 중요사건",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1699031/000162828026079335/gral-20261215.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-11-04",
+   "reportDate": "2026-11-04",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1699031/000162828026070118/gral-20261104.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-08-05",
+   "reportDate": "2026-08-05",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1699031/000162828026053341/gral-20260805.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-06-22",
+   "reportDate": "2026-06-18",
+   "items": [
+    "5.07"
+   ],
+   "itemsKo": [
+    "주주총회 표결"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1699031/000162828026044693/gral-20260618.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-06-01",
+   "reportDate": "2026-06-01",
+   "items": [
+    "5.02",
+    "8.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "임원 변동",
+    "기타 중요사건",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1699031/000162828026039461/gral-20260601.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-05-05",
+   "reportDate": "2026-05-05",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1699031/000162828026030495/gral-20260505.htm",
+   "description": "8-K"
+  }
+ ],
+ "financials": null,
+ "krReports": null,
+ "site": {
+  "targetStatus": false,
+  "saleCy": 14.34,
+  "saleNy": 25.59,
+  "epsCy": -50.84,
+  "epsNy": 41.66,
+  "cyTrend": 0,
+  "nyTrend": 0,
+  "newHigh52": false,
+  "bbCenterBrk5d": false,
+  "fs": {
+   "sale": [
+    25.72,
+    28.11,
+    13.97
+   ],
+   "ni": [
+    "적자축소",
+    "적자축소",
+    "적자확대"
+   ],
+   "opm": [
+    -388.89,
+    -332.88,
+    -285.37
+   ],
+   "updated": "2026-09-08 08:36:46"
+  }
+ }
+}

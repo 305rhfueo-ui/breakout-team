@@ -1,5 +1,5 @@
 window.NDEEP_DATA = {
-  "generated": "2026-12-16",
+  "generated": "2026-12-17",
   "v": 2,
   "items": {
     "MRNA": {
@@ -23003,25 +23003,26 @@ window.NDEEP_DATA = {
     },
     "MRVL": {
       "ticker": "MRVL",
-      "headline": "AI 데이터센터 제품이 매출을 끌고, 루멘텀 인수로 광학까지 넓히려는 국면",
+      "headline": "AI 데이터센터 커스텀·연결 칩이 매출 증가를 분기마다 더 빠르게 만들고 있다",
       "nVerdict": "충족",
       "drivers": [
         {
-          "what": "AI 데이터센터용 제품군(전기광학·커스텀 실리콘·스토리지·스위칭) — 회사가 매출 증가의 원인으로 직접 지목한 묶음",
+          "id": "d1",
+          "what": "AI 데이터센터용 제품군 — 커스텀 칩(고객 전용 반도체), 전기·광 인터커넥트, 스토리지, 스위칭이 묶여 데이터센터 매출을 끌어올리고 있다",
           "kind": "product",
           "stage": "이익 기여 중",
           "since": "",
           "basis": [
             {
               "id": "d1b1",
-              "statement": "회사는 데이터센터 매출 증가가 전기광학·커스텀·스토리지·스위칭을 아우르는 AI 수요에서 나왔다고 10-Q 경영진 설명에 적었다.",
+              "statement": "회사는 데이터센터 매출 증가가 전기·광 부품, 커스텀 칩, 스토리지, 스위칭 등 폭넓은 제품에 대한 AI 수요에서 왔다고 직접 밝혔다.",
               "evidence_level": "sourced",
               "sources": [
                 {
-                  "title": "마벨 테크놀로지 10-Q 경영진 설명",
-                  "publisher": "Marvell Technology (SEC 공시)",
-                  "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000025/mrvl-20260801.htm",
-                  "date": "2026-08-28",
+                  "title": "10-Q 경영진 설명 (2026-12-01)",
+                  "publisher": "마벨 테크놀로지(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000034/mrvl-20261031.htm",
+                  "date": "2026-12-01",
                   "quote": "Strong revenue growth from our data center market was driven by AI-related demand for a broad range of our products, including electro-optics, custom, storage, and switching.",
                   "verified": "ok",
                   "httpStatus": 200
@@ -23030,15 +23031,15 @@ window.NDEEP_DATA = {
             },
             {
               "id": "d1b2",
-              "statement": "회사는 데이터센터와 통신·기타 두 개의 최종 시장으로 나눠 매출을 공시하며, 데이터센터에는 클라우드·온프레미스 AI 시스템과 AI 서버가 들어간다.",
+              "statement": "회사는 스케일업 연결 방식의 축을 전용 규격에서 이더넷으로 옮기면서 전용 UAL 스위치 개발을 멈추고 인력을 이더넷으로 돌렸다.",
               "evidence_level": "sourced",
               "sources": [
                 {
-                  "title": "마벨 테크놀로지 실적 보도자료 (2026-08-27)",
-                  "publisher": "Marvell Technology (SEC 공시)",
-                  "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000022/q227_8kx812026ex-991.htm",
-                  "date": "2026-08-27",
-                  "quote": "Our product solutions serve two end markets: (i) data center and (ii) communications and other.",
+                  "title": "[마벨 테크놀로지 그룹 (NAS:MRVL)] 매출은 컨센서스 부합, 4분기 매출 가이던스 39억달러로 컨센서스 3.9% 상회, 투자의견 매수 유지",
+                  "publisher": "대신증권",
+                  "url": "https://rreport.einfomax.co.kr/report/eqmxgccxzglgqxkgcgxegeq.pdf",
+                  "date": "2026-12-01",
+                  "quote": "스케일업 전략의 축은 전용 규격에서 이더넷으로 바뀌었다. 주요 고객이 이더넷 기반 scale-up 구조로 옮겨가면서 전용 시장이 사라졌다는 판단에 따라 회사는 전용 UAL 스위치 개발을 중단하고 엔지니어링 인력을 이더넷으로 재배치했으며, 질의응답에서는 UAL 고객을 일정 차질 없이 이더넷으로 전환하고 있다고 설명했다.",
                   "verified": "ok",
                   "httpStatus": 200
                 }
@@ -23048,15 +23049,24 @@ window.NDEEP_DATA = {
           "revenueImpact": [
             {
               "id": "d1r1",
-              "statement": "2026년 8월 1일로 끝난 분기 데이터센터 매출은 21.715억 달러로 1년 전보다 46% 늘었고, 전체 매출에서 차지하는 비중은 79%로 1년 전 74%보다 높아졌다.",
+              "statement": "3분기 데이터센터 매출 26.50억 달러는 1년 전보다 75% 늘었고, 전사 매출에서 차지하는 비중이 84.0%로 올랐다.",
               "evidence_level": "sourced",
               "sources": [
                 {
-                  "title": "마벨 테크놀로지 실적 보도자료 (2026-08-27)",
-                  "publisher": "Marvell Technology (SEC 공시)",
-                  "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000022/q227_8kx812026ex-991.htm",
-                  "date": "2026-08-27",
-                  "quote": "Data center | $ | 2,171.5 | $ | 1,832.7 | $ | 1,490.5 | 46 | % | 18 | % | … Data center | 79 | % | 76 | % | 74 | % |",
+                  "title": "[마벨 테크놀로지 그룹 (NAS:MRVL)] 매출은 컨센서스 부합, 4분기 매출 가이던스 39억달러로 컨센서스 3.9% 상회, 투자의견 매수 유지",
+                  "publisher": "대신증권",
+                  "url": "https://rreport.einfomax.co.kr/report/eqmxgccxzglgqxkgcgxegeq.pdf",
+                  "date": "2026-12-01",
+                  "quote": "데이터센터 매출이 전사 성장을 견인했다. 데이터센터 매출 26.50억달러는 전년 대비 75%, 전분기 대비 22.0% 늘어 전사 비중이 79.3%에서 84.0%로 올랐다.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                },
+                {
+                  "title": "3분기 실적 보도자료 (2026-12-01)",
+                  "publisher": "마벨 테크놀로지(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1835632/000110465926133339/tm2630963d1_ex99-1.htm",
+                  "date": "2026-12-01",
+                  "quote": "Data center | $ | 2,650.4 | $ | 2,171.5 | $ | 1,517.9 | | 75 | % | | 22 | % |",
                   "verified": "ok",
                   "httpStatus": 200
                 }
@@ -23064,15 +23074,24 @@ window.NDEEP_DATA = {
             },
             {
               "id": "d1r2",
-              "statement": "같은 분기 전체 매출 증가액 7.332억 달러(1년 전 대비 37% 증가)는 주로 데이터센터 매출이 46% 늘어난 데서 나왔다.",
+              "statement": "3분기 전사 매출은 31.6억 달러로 1년 전보다 52.1%, 직전 분기보다 15.2% 늘어 분기 최고치였다.",
               "evidence_level": "sourced",
               "sources": [
                 {
-                  "title": "마벨 테크놀로지 10-Q 경영진 설명",
-                  "publisher": "Marvell Technology (SEC 공시)",
-                  "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000025/mrvl-20260801.htm",
-                  "date": "2026-08-28",
-                  "quote": "Our net revenue for the three months ended August 1, 2026 increased by $733.2 million, or 37%, compared to net revenue for the three months ended August 2, 2025. This was primarily due to a 46% increase in sales from the data center end market which benefited from strong AI-related demand.",
+                  "title": "[마벨 테크놀로지 그룹 (NAS:MRVL)] 매출은 컨센서스 부합, 4분기 매출 가이던스 39억달러로 컨센서스 3.9% 상회, 투자의견 매수 유지",
+                  "publisher": "대신증권",
+                  "url": "https://rreport.einfomax.co.kr/report/eqmxgccxzglgqxkgcgxegeq.pdf",
+                  "date": "2026-12-01",
+                  "quote": "매출은 31.6억달러로 전년 대비 52.1%, 전분기 대비 15.2% 늘어 분기 최고치를 기록했지만 컨센서스에는 부합하는 수준이었다.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                },
+                {
+                  "title": "10-Q 경영진 설명 (2026-12-01)",
+                  "publisher": "마벨 테크놀로지(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000034/mrvl-20261031.htm",
+                  "date": "2026-12-01",
+                  "quote": "Our net revenue for the three months ended October 31, 2026 increased by $1.1 billion, or 52%, compared to net revenue for the three months ended November 1, 2025. This was primarily due to a 75% increase in sales from the data center end market which benefited from strong AI-related demand.",
                   "verified": "ok",
                   "httpStatus": 200
                 }
@@ -23082,24 +23101,15 @@ window.NDEEP_DATA = {
           "profitImpact": [
             {
               "id": "d1p1",
-              "statement": "회계기준 매출총이익률은 53.1%로 1년 전보다 2.7%p 올랐고, 회사는 매출이 늘면서 고정비를 더 잘 흡수했고 제품 구성이 좋아진 덕이라고 설명했다.",
+              "statement": "회사는 매출이 늘어 고정비 흡수가 좋아진 덕에 매출총이익률이 1년 전보다 1.2%p 올랐다고 설명했다.",
               "evidence_level": "sourced",
               "sources": [
                 {
-                  "title": "마벨 테크놀로지 10-Q 경영진 설명",
-                  "publisher": "Marvell Technology (SEC 공시)",
-                  "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000025/mrvl-20260801.htm",
-                  "date": "2026-08-28",
-                  "quote": "Cost of goods sold as a percentage of net revenue decreased for the three and six months ended August 1, 2026, compared to the three and six months ended August 2, 2025, which was primarily due to better cost absorption driven by higher revenues and better product mix. As a result, gross margin for the three and six months ended August 1, 2026, increased by 2.7 and 2.4 percentage points, respectively compared to the three and six months ended August 2, 2025.",
-                  "verified": "ok",
-                  "httpStatus": 200
-                },
-                {
-                  "title": "마벨 테크놀로지 실적 보도자료 (2026-08-27)",
-                  "publisher": "Marvell Technology (SEC 공시)",
-                  "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000022/q227_8kx812026ex-991.htm",
-                  "date": "2026-08-27",
-                  "quote": "GAAP gross margin | 53.1 | % | 52.1 | % | 50.4 | % | 52.7 | % | 50.3 | % |",
+                  "title": "10-Q 경영진 설명 (2026-12-01)",
+                  "publisher": "마벨 테크놀로지(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000034/mrvl-20261031.htm",
+                  "date": "2026-12-01",
+                  "quote": "Gross margin increased for the three and nine months ended October 31, 2026, compared to the three and nine months ended November 1, 2025, primarily due to better cost absorption driven by higher revenues. As a result, gross margin for the three and nine months ended October 31, 2026, increased by 1.2 and 1.9 percentage points, respectively, compared to the three and nine months ended November 1, 2025.",
                   "verified": "ok",
                   "httpStatus": 200
                 }
@@ -23107,15 +23117,15 @@ window.NDEEP_DATA = {
             },
             {
               "id": "d1p2",
-              "statement": "회계기준 영업이익률도 16.8%로 1년 전 14.5%보다 올라갔다.",
+              "statement": "일회성을 뺀 회사 기준 영업이익률(비GAAP)은 37.5%로 세 분기 연속 올랐고, 잉여현금흐름은 5.94억 달러로 사상 최고였다.",
               "evidence_level": "sourced",
               "sources": [
                 {
-                  "title": "마벨 테크놀로지 실적 보도자료 (2026-08-27)",
-                  "publisher": "Marvell Technology (SEC 공시)",
-                  "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000022/q227_8kx812026ex-991.htm",
-                  "date": "2026-08-27",
-                  "quote": "GAAP operating margin | 16.8 | % | 14.0 | % | 14.5 | % | 15.5 | % | 14.4 | % |",
+                  "title": "[마벨 테크놀로지 그룹 (NAS:MRVL)] 매출은 컨센서스 부합, 4분기 매출 가이던스 39억달러로 컨센서스 3.9% 상회, 투자의견 매수 유지",
+                  "publisher": "대신증권",
+                  "url": "https://rreport.einfomax.co.kr/report/eqmxgccxzglgqxkgcgxegeq.pdf",
+                  "date": "2026-12-01",
+                  "quote": "투자의견은 매수를 유지한다(확신도 중간). 조정 영업이익률이 37.5%로 3개 분기 연속 개선됐고, 잉여현금흐름도 5.94억달러로 사상 최고치를 기록했다.",
                   "verified": "ok",
                   "httpStatus": 200
                 }
@@ -23125,15 +23135,24 @@ window.NDEEP_DATA = {
           "expectedGrowth": [
             {
               "id": "d1e1",
-              "statement": "회사 가이던스(회사가 내놓은 전망)는 2026년 10월 31일로 끝나는 분기 매출을 31.5억 달러 ±5%로 제시했다.",
+              "statement": "회사 가이던스로 4분기 매출은 39.00억 달러이며, 이는 증권사 추정 역산치 37.5억 달러를 3.9% 웃도는 수준이다.",
               "evidence_level": "sourced",
               "sources": [
                 {
-                  "title": "마벨 테크놀로지 실적 보도자료 (2026-08-27)",
-                  "publisher": "Marvell Technology (SEC 공시)",
-                  "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000022/q227_8kx812026ex-991.htm",
-                  "date": "2026-08-27",
-                  "quote": "• Net revenue is expected to be $3.150 billion +/- 5%.",
+                  "title": "[마벨 테크놀로지 그룹 (NAS:MRVL)] 매출은 컨센서스 부합, 4분기 매출 가이던스 39억달러로 컨센서스 3.9% 상회, 투자의견 매수 유지",
+                  "publisher": "대신증권",
+                  "url": "https://rreport.einfomax.co.kr/report/eqmxgccxzglgqxkgcgxegeq.pdf",
+                  "date": "2026-12-01",
+                  "quote": "4분기 매출 가이던스 39.00억달러는 FY27 컨센서스에서 역산한 37.5억달러를 3.9% 웃돈다.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                },
+                {
+                  "title": "3분기 실적 보도자료 (2026-12-01)",
+                  "publisher": "마벨 테크놀로지(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1835632/000110465926133339/tm2630963d1_ex99-1.htm",
+                  "date": "2026-12-01",
+                  "quote": "“AI-related bookings remain exceptionally strong, and we expect our revenue growth to accelerate further in the fourth fiscal quarter, with our Data Center business more than doubling year over year.",
                   "verified": "ok",
                   "httpStatus": 200
                 }
@@ -23141,15 +23160,15 @@ window.NDEEP_DATA = {
             },
             {
               "id": "d1e2",
-              "statement": "경영진은 AI 관련 수주가 매우 견조해 2027 회계연도 남은 기간 매출 성장이 더 빨라질 것으로 보고, 2027·2028 회계연도 매출 전망을 지난 분기보다 다시 올렸다고 밝혔다.",
+              "statement": "회사는 FY2028 매출 목표를 10월 투자자의 날에 제시한 200억 달러에서 두 달 만에 220억 달러 이상으로 올렸다.",
               "evidence_level": "sourced",
               "sources": [
                 {
-                  "title": "마벨 테크놀로지 실적 보도자료 (2026-08-27)",
-                  "publisher": "Marvell Technology (SEC 공시)",
-                  "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000022/q227_8kx812026ex-991.htm",
-                  "date": "2026-08-27",
-                  "quote": "AI-related bookings remain exceptionally robust, and we expect our revenue growth to accelerate further through the remainder of fiscal 2027. Given this strength, we are again raising our revenue outlook for both fiscal 2027 and fiscal 2028 compared with the guidance we provided last quarter.",
+                  "title": "[마벨 테크놀로지 그룹 (NAS:MRVL)] 매출은 컨센서스 부합, 4분기 매출 가이던스 39억달러로 컨센서스 3.9% 상회, 투자의견 매수 유지",
+                  "publisher": "대신증권",
+                  "url": "https://rreport.einfomax.co.kr/report/eqmxgccxzglgqxkgcgxegeq.pdf",
+                  "date": "2026-12-01",
+                  "quote": "FY2028 매출 목표도 인베스터데이의 200억달러에서 2개월 만에 220억달러 이상으로 상향됐다.",
                   "verified": "ok",
                   "httpStatus": 200
                 }
@@ -23159,15 +23178,15 @@ window.NDEEP_DATA = {
           "counter": [
             {
               "id": "d1c1",
-              "statement": "한 유통 경로가 분기 매출의 44%를 차지해 1년 전 34%보다 높아졌고, 회사도 소수 고객 의존을 위험으로 적고 있다.",
+              "statement": "회사 스스로 소수 고객과 데이터센터 한 시장에 매출이 쏠려 있는 것을 위험으로 적었다.",
               "evidence_level": "sourced",
               "sources": [
                 {
-                  "title": "마벨 테크놀로지 10-Q 경영진 설명",
-                  "publisher": "Marvell Technology (SEC 공시)",
-                  "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000025/mrvl-20260801.htm",
-                  "date": "2026-08-28",
-                  "quote": "Distributor A | 44% | 34% | 45% | 35% | … risks related to our dependence on a few customers for a significant portion of our revenue, particularly as our major customers comprise an increasing percentage of our revenue, as well as risks related to a significant portion of our sales being concentrated in the data center end market, and risks related to the gain or loss of design wins with our key customers",
+                  "title": "10-Q 경영진 설명 (2026-12-01)",
+                  "publisher": "마벨 테크놀로지(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000034/mrvl-20261031.htm",
+                  "date": "2026-12-01",
+                  "quote": "• risks related to our dependence on a few customers for a significant portion of our revenue, particularly as our major customers comprise an increasing percentage of our revenue, as well as risks related to a significant portion of our sales being concentrated in the data center end market, and risks related to the gain or loss of design wins with our key customers;",
                   "verified": "ok",
                   "httpStatus": 200
                 }
@@ -23175,15 +23194,24 @@ window.NDEEP_DATA = {
             },
             {
               "id": "d1c2",
-              "statement": "다음 분기 비GAAP(일회성을 뺀 회사 기준) 매출총이익률 가이던스는 57.5~58.5%로, 2분기 실적 58.9%보다 낮다.",
+              "statement": "데이터센터를 뺀 커뮤니케이션·기타 매출은 5.05억 달러로 1년 전보다 9% 줄어 전사 성장을 깎았다.",
               "evidence_level": "sourced",
               "sources": [
                 {
-                  "title": "마벨 테크놀로지 실적 보도자료 (2026-08-27)",
-                  "publisher": "Marvell Technology (SEC 공시)",
-                  "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000022/q227_8kx812026ex-991.htm",
-                  "date": "2026-08-27",
-                  "quote": "• Non-GAAP gross margin is expected to be 57.5% to 58.5%. … Non-GAAP gross margin | 58.9 | % | 58.9 | % | 59.4 | % | 59.0 | % | 59.6 | % |",
+                  "title": "[마벨 테크놀로지 그룹 (NAS:MRVL)] 매출은 컨센서스 부합, 4분기 매출 가이던스 39억달러로 컨센서스 3.9% 상회, 투자의견 매수 유지",
+                  "publisher": "대신증권",
+                  "url": "https://rreport.einfomax.co.kr/report/eqmxgccxzglgqxkgcgxegeq.pdf",
+                  "date": "2026-12-01",
+                  "quote": "반면 커뮤니케이션·기타는 5.05억달러로 전년 대비 9% 줄었다.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                },
+                {
+                  "title": "10-Q 경영진 설명 (2026-12-01)",
+                  "publisher": "마벨 테크놀로지(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000034/mrvl-20261031.htm",
+                  "date": "2026-12-01",
+                  "quote": "Sales from the communications and other end market decreased by 9%, primarily due to temporary softness and product transitions.",
                   "verified": "ok",
                   "httpStatus": 200
                 }
@@ -23192,21 +23220,22 @@ window.NDEEP_DATA = {
           ]
         },
         {
-          "what": "커스텀 XPU(고객 맞춤형 AI 연산 칩) — 엔비디아와의 전략적 제휴와 대형 고객 상업 계약",
+          "id": "d2",
+          "what": "대형 고객과의 장기 묶기 — 엔비디아 전략적 제휴·전환우선주 발행과, 커스텀 반도체 고객에게 준 주식 워런트",
           "kind": "contract",
           "stage": "매출 발생 중",
           "since": "2026-03",
           "basis": [
             {
               "id": "d2b1",
-              "statement": "회사는 2027 회계연도 1분기에 엔비디아와 커스텀 XPU 및 스케일업 네트워킹을 엔비디아 AI 인프라 생태계에 연결하는 전략적 제휴를 발표했고, 3월 31일 엔비디아에 전환우선주를 발행해 20억 달러를 받았다.",
+              "statement": "회사는 커스텀 칩과 스케일업 네트워킹을 엔비디아 AI 인프라 생태계에 연결하는 전략적 제휴를 발표했고, 3월 31일 엔비디아에 전환우선주 발행을 마쳤다.",
               "evidence_level": "sourced",
               "sources": [
                 {
-                  "title": "마벨 테크놀로지 10-Q 경영진 설명",
-                  "publisher": "Marvell Technology (SEC 공시)",
-                  "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000025/mrvl-20260801.htm",
-                  "date": "2026-08-28",
+                  "title": "10-Q 경영진 설명 (2026-12-01)",
+                  "publisher": "마벨 테크놀로지(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000034/mrvl-20261031.htm",
+                  "date": "2026-12-01",
                   "quote": "During the first quarter of fiscal 2027, Marvell and NVIDIA Corporation (“NVIDIA”) announced a strategic partnership to connect our custom XPUs and compatible scale-up networking with NVIDIA’s AI infrastructure ecosystem. On March 31, 2026, we completed the issuance of Series A Convertible Preferred Stock to NVIDIA for an aggregate purchase price of $2.0 billion.",
                   "verified": "ok",
                   "httpStatus": 200
@@ -23215,15 +23244,24 @@ window.NDEEP_DATA = {
             },
             {
               "id": "d2b2",
-              "statement": "분기 종료 뒤 회사는 한 고객에게 행사가 206.58달러로 최대 5,900만 주를 살 수 있는 워런트를 줬고, 이 권리는 매출 달성 조건 등을 채워야 확정된다.",
+              "statement": "회사는 3분기에 한 고객에게 행사가 206.58달러짜리 주식 워런트를 줬고, 이 워런트의 권리 확정은 매출 목표 달성 조건에 걸려 있다.",
               "evidence_level": "sourced",
               "sources": [
                 {
-                  "title": "마벨 테크놀로지 10-Q 경영진 설명",
-                  "publisher": "Marvell Technology (SEC 공시)",
-                  "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000025/mrvl-20260801.htm",
-                  "date": "2026-08-28",
-                  "quote": "Subsequent to quarter end, we issued a warrant to a customer to purchase an aggregate of up to 59.0 million of our common stock at an exercise price of $206.58 per share over a seven year term expiring in August 2033. The warrant is eligible for vesting from our third quarter of fiscal 2027 through the end of fiscal 2033, upon meeting certain revenue milestone conditions or time-based conditions.",
+                  "title": "10-Q 경영진 설명 (2026-12-01)",
+                  "publisher": "마벨 테크놀로지(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000034/mrvl-20261031.htm",
+                  "date": "2026-12-01",
+                  "quote": "During the third quarter of fiscal 2027, we issued a warrant to a customer for the purchase of up to 59.0 million shares of our common stock at an exercise price of $206.58 per share over a seven-year term and 6.5 years vesting term, expiring in August 2033. The warrant is eligible for vesting from our third quarter of fiscal 2027 through the end of fiscal 2033, upon meeting certain revenue milestone conditions or time-based conditions.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                },
+                {
+                  "title": "[마벨 테크놀로지 그룹 (NAS:MRVL)] [Issue & News] 구글과 커스텀 반도체 상업 계약 체결, 워런트 5,897만 주 발행",
+                  "publisher": "대신증권",
+                  "url": "https://rreport.einfomax.co.kr/report/eqlqeqmkggkqgezgcgxegeq.pdf",
+                  "date": "2026-08-19",
+                  "quote": "- 구글과 7월29일 커스텀 반도체 상업계약 체결- 워런트 최대 5,897만주, 행사가 206.58달러- 1년 확정베스팅 544만주뿐, 잔여조건 미공개",
                   "verified": "ok",
                   "httpStatus": 200
                 }
@@ -23233,15 +23271,31 @@ window.NDEEP_DATA = {
           "revenueImpact": [
             {
               "id": "d2r1",
-              "statement": "회사는 커스텀 사업이 2027 회계연도 하반기부터 뚜렷하게 가속될 것이라고 밝혔지만, 커스텀 부문의 분기 매출 금액은 따로 공시하지 않는다.",
+              "statement": "직접 고객 한 곳이 전사 매출에서 차지하는 비중이 3분기에 22%로, 1년 전 11%의 두 배가 됐다.",
               "evidence_level": "sourced",
               "sources": [
                 {
-                  "title": "마벨 테크놀로지 실적 보도자료 (2026-08-27)",
-                  "publisher": "Marvell Technology (SEC 공시)",
-                  "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000022/q227_8kx812026ex-991.htm",
-                  "date": "2026-08-27",
-                  "quote": "We are seeing broad-based strength across our Data Center portfolio, including strong demand in Connectivity and a significant acceleration in our Custom business beginning in the second half of fiscal 2027.",
+                  "title": "10-Q 경영진 설명 (2026-12-01)",
+                  "publisher": "마벨 테크놀로지(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000034/mrvl-20261031.htm",
+                  "date": "2026-12-01",
+                  "quote": "Customer A | 22% | 11% | 18% | 14% |",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d2r2",
+              "statement": "매출 채권은 네 고객에 72% 몰려 있어, 1년 전 세 고객 70%보다 집중도가 더 높아졌다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "10-Q 경영진 설명 (2026-12-01)",
+                  "publisher": "마벨 테크놀로지(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000034/mrvl-20261031.htm",
+                  "date": "2026-12-01",
+                  "quote": "Our accounts receivable were concentrated with four customers at October 31, 2026, who represented a total of 72% of gross accounts receivable, compared with three customers at November 1, 2025, who represented a total of 70% of gross accounts receivable.",
                   "verified": "ok",
                   "httpStatus": 200
                 }
@@ -23252,15 +23306,15 @@ window.NDEEP_DATA = {
           "expectedGrowth": [
             {
               "id": "d2e1",
-              "statement": "키움증권은 커스텀 부문이 2027년에 두 배 수준으로 성장할 것으로 봤다.",
+              "statement": "회사는 커스텀 칩 매출이 FY2028에 2배 이상, FY2029에는 3배 이상 늘어 120억 달러를 넘을 것으로 전망했다.",
               "evidence_level": "sourced",
               "sources": [
                 {
-                  "title": "[마블 테크놀로지 그룹 (NAS:MRVL)] Custom Chip 부문 실적 강세 전환 예상",
-                  "publisher": "키움증권",
-                  "url": "https://rreport.einfomax.co.kr/report/eqxkmekziimlmgxgcgxeecq.pdf",
-                  "date": "2025-12-05",
-                  "quote": "다만 커스텀 부문의 성장세가 가속화되며, 2027년 2배 수준의 성장을 보일 전망",
+                  "title": "[마벨 테크놀로지 그룹 (NAS:MRVL)] 매출은 컨센서스 부합, 4분기 매출 가이던스 39억달러로 컨센서스 3.9% 상회, 투자의견 매수 유지",
+                  "publisher": "대신증권",
+                  "url": "https://rreport.einfomax.co.kr/report/eqmxgccxzglgqxkgcgxegeq.pdf",
+                  "date": "2026-12-01",
+                  "quote": "커스텀: FY2027 +20% 이상 유지, FY2028 2배 이상, FY2029 3배 이상으로 120억달러 초과 전망, 신규 Tier 1 XPU는 내년 하반기 양산 확대 계획",
                   "verified": "ok",
                   "httpStatus": 200
                 }
@@ -23270,31 +23324,15 @@ window.NDEEP_DATA = {
           "counter": [
             {
               "id": "d2c1",
-              "statement": "회사는 고객이 스스로 설계하거나 수직 계열화해 자사 제품 수요가 줄어들 위험을 공시에 적고 있다.",
+              "statement": "회사는 고객이 자체 해법을 만들거나 수직 통합하면 자사 제품 수요가 줄 수 있다고 위험으로 적었다.",
               "evidence_level": "sourced",
               "sources": [
                 {
-                  "title": "마벨 테크놀로지 실적 보도자료 (2026-08-27)",
-                  "publisher": "Marvell Technology (SEC 공시)",
-                  "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000022/q227_8kx812026ex-991.htm",
-                  "date": "2026-08-27",
-                  "quote": "risks that our customers develop their own solutions, vertically integrate which may reduce the need for our products, or acquire fully developed solutions from third parties",
-                  "verified": "ok",
-                  "httpStatus": 200
-                }
-              ]
-            },
-            {
-              "id": "d2c2",
-              "statement": "대신증권은 구글에 준 워런트 가운데 1년 뒤 확정되는 물량은 544만 주뿐이고 나머지 조건은 공개되지 않았다고 지적했다.",
-              "evidence_level": "sourced",
-              "sources": [
-                {
-                  "title": "[마벨 테크놀로지 그룹 (NAS:MRVL)] [Issue & News] 구글과 커스텀 반도체 상업 계약 체결, 워런트 5,897만 주 발행",
-                  "publisher": "대신증권",
-                  "url": "https://rreport.einfomax.co.kr/report/eqlqeqmkggkqgezgcgxeecq.pdf",
-                  "date": "2026-08-19",
-                  "quote": "- 구글과 7월29일 커스텀 반도체 상업계약 체결- 워런트 최대 5,897만주, 행사가 206.58달러- 1년 확정베스팅 544만주뿐, 잔여조건 미공개",
+                  "title": "10-Q 경영진 설명 (2026-12-01)",
+                  "publisher": "마벨 테크놀로지(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000034/mrvl-20261031.htm",
+                  "date": "2026-12-01",
+                  "quote": "• risks related to tariffs, export controls, other national security-related regulations and trade restrictions with China and other foreign nations including risks related to the ability of our customers, particularly in jurisdictions such as China that may be subject to trade restrictions (including the need to obtain export licenses) to develop their own solutions, vertically integrate which may reduce the need for our products, or acquire fully developed solutions from third parties;",
                   "verified": "ok",
                   "httpStatus": 200
                 }
@@ -23303,22 +23341,23 @@ window.NDEEP_DATA = {
           ]
         },
         {
-          "what": "루멘텀 전액 주식 인수 — 레이저·광트랜시버를 붙여 AI 연결 전 구간을 묶겠다는 계약",
+          "id": "d3",
+          "what": "광 연결로 축 넓히기 — Celestial AI·XConn 인수 완료(2026년 2월)와 Lumentum 전액 주식 인수 합의(2026년 11월)",
           "kind": "contract",
-          "stage": "발표만",
-          "since": "2026-11",
+          "stage": "출시",
+          "since": "2026-02",
           "basis": [
             {
               "id": "d3b1",
-              "statement": "두 회사는 2026년 11월 2일 전액 주식 방식의 인수 계약을 맺었고, 루멘텀 주주는 1주당 마벨 주식 4.500주를 받는다.",
+              "statement": "회사는 차세대 스케일업 연결용 Photonic Fabric 기술을 가진 Celestial AI 인수를 2월 2일, PCIe·CXL 스위칭 칩 회사 XConn 인수를 2월 10일에 끝냈다.",
               "evidence_level": "sourced",
               "sources": [
                 {
-                  "title": "마벨·루멘텀 합병 보도자료 (2026-11-02)",
-                  "publisher": "Marvell Technology (SEC 공시)",
-                  "url": "https://www.sec.gov/Archives/edgar/data/1835632/000119312526442714/d81187dex991.htm",
-                  "date": "2026-11-02",
-                  "quote": "Marvell Technology, Inc. (NASDAQ: MRVL) and Lumentum (NASDAQ: LITE) today announced that they have entered into a definitive agreement for Marvell to acquire Lumentum in an all-stock transaction. Under the terms of the agreement, Lumentum stockholders will receive a fixed exchange ratio of 4.500 shares of Marvell common stock for each share of Lumentum common stock they own.",
+                  "title": "10-Q 경영진 설명 (2026-12-01)",
+                  "publisher": "마벨 테크놀로지(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000034/mrvl-20261031.htm",
+                  "date": "2026-12-01",
+                  "quote": "On February 2, 2026, we completed the acquisition of Celestial AI, Inc., a provider of a Photonic Fabric TM technology platform purpose-built for next-generation scale-up interconnect. The acquisition of Celestial is expected to accelerate our connectivity strategy for next-generation AI and cloud data centers. … On February 10, 2026, we completed the acquisition of XConn Technologies Holdings, Ltd., a provider of advanced PCIe and CXL switching silicon. The acquisition of XConn expands our switching portfolio and accelerates opportunities of our scale-up switch programs.",
                   "verified": "ok",
                   "httpStatus": 200
                 }
@@ -23326,15 +23365,15 @@ window.NDEEP_DATA = {
             },
             {
               "id": "d3b2",
-              "statement": "거래는 2028년 상반기 종결을 목표로 하며 양사 주주 승인과 규제 승인이 조건이다.",
+              "statement": "회사는 11월 2일 고성능 레이저·광 트랜시버·광 회선 교환기를 만드는 Lumentum을 전액 주식으로 인수하는 확정 계약을 맺었다고 발표했다.",
               "evidence_level": "sourced",
               "sources": [
                 {
-                  "title": "마벨·루멘텀 합병 보도자료 (2026-11-02)",
-                  "publisher": "Marvell Technology (SEC 공시)",
+                  "title": "루멘텀 인수 발표 보도자료 (2026-11-02)",
+                  "publisher": "마벨 테크놀로지(SEC 공시)",
                   "url": "https://www.sec.gov/Archives/edgar/data/1835632/000119312526442714/d81187dex991.htm",
                   "date": "2026-11-02",
-                  "quote": "The transaction is expected to close in the first half of calendar year 2028, subject to approval by Marvell and Lumentum stockholders, receipt of regulatory approvals and other customary closing conditions.",
+                  "quote": "SANTA CLARA, Calif. and SAN JOSE, Calif. – November 2, 2026 – Marvell Technology, Inc. (NASDAQ: MRVL) and Lumentum (NASDAQ: LITE) today announced that they have entered into a definitive agreement for Marvell to acquire Lumentum in an all-stock transaction.",
                   "verified": "ok",
                   "httpStatus": 200
                 }
@@ -23344,33 +23383,31 @@ window.NDEEP_DATA = {
           "revenueImpact": [
             {
               "id": "d3r1",
-              "statement": "근거 없음(출처에 없는 숫자라 제거됨)",
-              "evidence_level": "no_source",
-              "sources": [
-                {
-                  "title": "마벨·루멘텀 합병 설명자료 (2026-11-02)",
-                  "publisher": "Marvell Technology (SEC 공시)",
-                  "url": "https://www.sec.gov/Archives/edgar/data/1835632/000119312526442714/d81187dex992.htm",
-                  "date": "2026-11-02",
-                  "quote": "(in $ billions) Line of sight to $1B+ in Revenue $12.6 $5.1 $17.7 run-rate synergies, (MRQ Annualized) primarily COGS Gross Margin* 58% 53% 57%",
-                  "verified": "ok",
-                  "httpStatus": 200
-                }
-              ],
-              "statementOriginal": "회사가 제시한 합산 기준(가장 최근 분기를 1년치로 환산)으로 매출은 마벨 126억 달러에 루멘텀 51억 달러를 더한 177억 달러다.",
-              "stripped": true
-            },
-            {
-              "id": "d3r2",
-              "statement": "회사는 합병으로 전체 시장 규모가 5,500억 달러로 넓어진다고 밝혔다.",
+              "statement": "회사는 스케일업 광학 매출이 올해 0에서 FY2028 말 연환산 10억 달러를 넘고 FY2029에는 수십억 달러로 커진다고 전망했다.",
               "evidence_level": "sourced",
               "sources": [
                 {
-                  "title": "마벨·루멘텀 합병 보도자료 (2026-11-02)",
-                  "publisher": "Marvell Technology (SEC 공시)",
-                  "url": "https://www.sec.gov/Archives/edgar/data/1835632/000119312526442714/d81187dex991.htm",
-                  "date": "2026-11-02",
-                  "quote": "Expected to expand the combined company’s total addressable market to $550 billion",
+                  "title": "[마벨 테크놀로지 그룹 (NAS:MRVL)] 매출은 컨센서스 부합, 4분기 매출 가이던스 39억달러로 컨센서스 3.9% 상회, 투자의견 매수 유지",
+                  "publisher": "대신증권",
+                  "url": "https://rreport.einfomax.co.kr/report/eqmxgccxzglgqxkgcgxegeq.pdf",
+                  "date": "2026-12-01",
+                  "quote": "scale-up 광학: 올해 매출 0에서 FY2028말 연환산 10억달러 초과, FY2029 수십억달러 규모 성장 전망",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d3r2",
+              "statement": "떨어진 데이터센터끼리 잇는 인터커넥트 매출은 이미 연환산 10억 달러에 가까워 당초 FY2028 목표보다 일찍 도달했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "[마벨 테크놀로지 그룹 (NAS:MRVL)] 매출은 컨센서스 부합, 4분기 매출 가이던스 39억달러로 컨센서스 3.9% 상회, 투자의견 매수 유지",
+                  "publisher": "대신증권",
+                  "url": "https://rreport.einfomax.co.kr/report/eqmxgccxzglgqxkgcgxegeq.pdf",
+                  "date": "2026-12-01",
+                  "quote": "scale-across 인터커넥트 매출은 이미 연환산 10억달러에 근접해 당초 FY2028 목표 시점보다 일찍 도달했다.",
                   "verified": "ok",
                   "httpStatus": 200
                 }
@@ -23380,15 +23417,31 @@ window.NDEEP_DATA = {
           "profitImpact": [
             {
               "id": "d3p1",
-              "statement": "회사는 이 거래가 장기 매출 성장과 비GAAP 매출총이익률·영업이익률을 개선하고, 연 10억 달러가 넘는 비용 절감 여지를 주며, 종결 뒤 1년 안에 비GAAP 주당순이익을 늘릴 것으로 기대한다고 밝혔다.",
+              "statement": "회사는 Lumentum 결합이 종결 뒤 첫 온전한 1년부터 매출과 회사 기준 매출총이익률·영업이익률·주당순이익에 모두 보탬이 된다고 밝혔다.",
               "evidence_level": "sourced",
               "sources": [
                 {
-                  "title": "마벨·루멘텀 합병 보도자료 (2026-11-02)",
-                  "publisher": "Marvell Technology (SEC 공시)",
-                  "url": "https://www.sec.gov/Archives/edgar/data/1835632/000119312526442714/d81187dex991.htm",
-                  "date": "2026-11-02",
-                  "quote": "The transaction is expected to enhance the combined company’s long-term revenue growth, non-GAAP gross margin and non-GAAP operating margin profile, provide line of sight to more than $1 billion in annual run-rate cost synergies, and is expected to be accretive to Marvell non-GAAP earnings per share in year one post-close",
+                  "title": "3분기 실적 보도자료 (2026-12-01)",
+                  "publisher": "마벨 테크놀로지(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1835632/000110465926133339/tm2630963d1_ex99-1.htm",
+                  "date": "2026-12-01",
+                  "quote": "“The Form S-4 we are filing today highlights the significant expected financial synergies of the combination of Marvell and Lumentum. In addition to being accretive to revenue, non-GAAP gross margins, non-GAAP operating margins and non-GAAP EPS in the first full year post close, we see opportunities for significantly greater revenue synergies and non-GAAP EPS accretion in the subsequent years,” said Matt Murphy, Marvell’s Chairman and CEO.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d3p2",
+              "statement": "반대로 Celestial 인수에 딸린 조건부 대가의 가치가 올라 9개월 동안 3.861억 달러 평가손실이 회계상 이익을 깎았다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "10-Q 경영진 설명 (2026-12-01)",
+                  "publisher": "마벨 테크놀로지(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000034/mrvl-20261031.htm",
+                  "date": "2026-12-01",
+                  "quote": "The change was primarily due to the $1.8 billion gain on sale of our automotive ethernet business in the third quarter of fiscal 2026 as well as $386.1 million remeasurement loss from an increase in fair value of the contingent consideration liability associated with the Celestial acquisition, partially offset by an unrealized gain of $148.2 million from the forward stock purchase contract and $146.0 million net unrealized gains from equity investments in the nine months ended October 31, 2026.",
                   "verified": "ok",
                   "httpStatus": 200
                 }
@@ -23398,35 +23451,42 @@ window.NDEEP_DATA = {
           "expectedGrowth": [
             {
               "id": "d3e1",
-              "statement": "근거 없음(출처에 없는 숫자라 제거됨)",
-              "evidence_level": "no_source",
+              "statement": "회사 목표는 FY2031 합병 후 회사 기준 주당순이익 35달러 초과로, 합병하지 않을 때의 30달러 초과보다 높다.",
+              "evidence_level": "sourced",
               "sources": [
                 {
-                  "title": "[마벨 테크놀로지 그룹 (NAS:MRVL)] [Issue & News] 루멘텀 전액 주식 교환 방식 인수, 거래 종결 2028년 상반기",
+                  "title": "3분기 실적 보도자료 (2026-12-01)",
+                  "publisher": "마벨 테크놀로지(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1835632/000110465926133339/tm2630963d1_ex99-1.htm",
+                  "date": "2026-12-01",
+                  "quote": "By our fiscal year 2031, we are targeting combined company non-GAAP EPS of over $35, meaningfully higher than our stand-alone target of over $30.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                },
+                {
+                  "title": "[마벨 테크놀로지 그룹 (NAS:MRVL)] 매출은 컨센서스 부합, 4분기 매출 가이던스 39억달러로 컨센서스 3.9% 상회, 투자의견 매수 유지",
                   "publisher": "대신증권",
-                  "url": "https://rreport.einfomax.co.kr/report/eqmiqimxmcekmkegcgxeecq.pdf",
-                  "date": "2026-11-03",
-                  "quote": "매출 (Revenue) 5.77 8.19 12.07 20.69 32.66 ↳ 증가율 4.71% 42.09% 47.32% 71.37% 57.86%",
+                  "url": "https://rreport.einfomax.co.kr/report/eqmxgccxzglgqxkgcgxegeq.pdf",
+                  "date": "2026-12-01",
+                  "quote": "Lumentum 결합: 클로징 후 첫 온기에 매출·non-GAAP 매출총이익률·영업이익률·EPS 모두 가산, FY2031 합산 매출 1,150억달러·매출 시너지 110억달러, non-GAAP EPS 35달러 이상 제시",
                   "verified": "ok",
                   "httpStatus": 200
                 }
-              ],
-              "statementOriginal": "대신증권이 전한 I/B/E/S 컨센서스는 2028년 1월 결산 매출을 206.9억 달러, 전년 대비 71.37% 증가로 본다.",
-              "stripped": true
+              ]
             }
           ],
           "counter": [
             {
               "id": "d3c1",
-              "statement": "대신증권은 중국 반독점 심사 때문에 불확실성이 수년간 이어질 수 있고 승인이 늦어지면 종결이 2028년 8월까지 밀릴 수 있다고 지적했다.",
+              "statement": "인수는 양사 주주와 규제 승인에 달려 있고, 계약이 깨지면 회사가 58억 달러 해지 수수료를 물어야 할 수 있다.",
               "evidence_level": "sourced",
               "sources": [
                 {
-                  "title": "[마벨 테크놀로지 그룹 (NAS:MRVL)] [Issue & News] 루멘텀 전액 주식 교환 방식 인수, 거래 종결 2028년 상반기",
-                  "publisher": "대신증권",
-                  "url": "https://rreport.einfomax.co.kr/report/eqmiqimxmcekmkegcgxeecq.pdf",
-                  "date": "2026-11-03",
-                  "quote": "마벨은 거래 종결 시점을 2028년 상반기로, 규제 승인이 늦어지면 2028년 8월까지 연장될 수 있다고 밝혔다. 로이터 브레이킹뷰스는 베이징이 승인 조건으로 양보를 요구할 수 있어 수년간 불확실성이 이어질 가능성을 지적했고",
+                  "title": "10-Q 경영진 설명 (2026-12-01)",
+                  "publisher": "마벨 테크놀로지(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000034/mrvl-20261031.htm",
+                  "date": "2026-12-01",
+                  "quote": "The Merger Agreement may be terminated by either party under certain circumstances, whereby we may be required to pay a termination fee of $5.8 billion or Lumentum may be required to pay a termination fee of $2.9 billion, as more fully described in the Merger Agreement.",
                   "verified": "ok",
                   "httpStatus": 200
                 }
@@ -23434,15 +23494,31 @@ window.NDEEP_DATA = {
             },
             {
               "id": "d3c2",
-              "statement": "전액 주식 거래여서 종결 뒤 기존 마벨 주주 지분은 약 67%로 줄고 루멘텀 주주가 약 33%를 갖게 된다.",
+              "statement": "대신증권은 중국 규제와 2028년까지 종결이 늦어질 가능성을 변수로 꼽았다.",
               "evidence_level": "sourced",
               "sources": [
                 {
-                  "title": "마벨·루멘텀 합병 보도자료 (2026-11-02)",
-                  "publisher": "Marvell Technology (SEC 공시)",
-                  "url": "https://www.sec.gov/Archives/edgar/data/1835632/000119312526442714/d81187dex991.htm",
-                  "date": "2026-11-02",
-                  "quote": "Post-closing, current Marvell stockholders will own approximately 67% of the combined company on a fully diluted basis, while Lumentum stockholders will own approximately 33%.",
+                  "title": "[마벨 테크놀로지 그룹 (NAS:MRVL)] [Issue & News] 루멘텀 전액 주식 교환 방식 인수, 거래 종결 2028년 상반기",
+                  "publisher": "대신증권",
+                  "url": "https://rreport.einfomax.co.kr/report/eqmiqimxmcekmkegcgxegeq.pdf",
+                  "date": "2026-11-03",
+                  "quote": "- 마벨, 루멘텀 전액주식 인수(로이터 1150억·WSJ 800억 달러)- 광학부품+커스텀칩 결합, 데이터센터 의존 분산 시도- 중국 규제·2028년 종결 지연 가능성이 변수",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d3c3",
+              "statement": "전액 주식으로 치르는 인수 때문에 주식 희석 우려가 남아 있고, 목표주가를 내린 보고서가 16건이었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "[마벨 테크놀로지 그룹 (NAS:MRVL)] 매출은 컨센서스 부합, 4분기 매출 가이던스 39억달러로 컨센서스 3.9% 상회, 투자의견 매수 유지",
+                  "publisher": "대신증권",
+                  "url": "https://rreport.einfomax.co.kr/report/eqmxgccxzglgqxkgcgxegeq.pdf",
+                  "date": "2026-12-01",
+                  "quote": "데이터센터 비중이 84.0%까지 올라 특정 부문 의존도가 높아졌고, 전액 주식으로 지급하는 Lumentum 인수에 따른 주식 희석 우려와 목표주가를 하향한 보고서가 16건에 달하는 등 전망치 수정이 부정적으로 돌아선 점은 시장의 의심이 남아 있음을 보여준다.",
                   "verified": "ok",
                   "httpStatus": 200
                 }
@@ -23451,20 +23527,36 @@ window.NDEEP_DATA = {
           ]
         }
       ],
-      "growthLink": "코드 33으로 보면 분기 매출 증가율은 22.1% → 27.6% → 36.5%로 세 분기 연속 빨라졌고, 회사는 그 원인을 데이터센터 매출 46% 증가와 AI 수요라고 직접 적었다. 반면 순이익률은 17.9% → 1.4% → 11.2%로 들쭉날쭉한데, 회사 설명에 따르면 Celestial AI 인수와 엮인 조건부 대가의 공정가치가 상반기에 4.337억 달러 늘어난 탓이 크다. 즉 매출 가속은 AI 데이터센터 제품이 만든 것이고, 이익률의 흔들림은 영업이 아니라 인수 관련 비현금 평가 항목에서 왔다.",
+      "growthLink": "코드 33이 잡은 세 분기(2026-01-31 ~ 2026-08-01)를 보면 매출 증가율이 22.1% → 27.6% → 36.5%로 계단처럼 올라가지만, 순이익 증가율과 순이익률은 들쭉날쭉하다. 이익 쪽이 흔들린 이유는 사업 자체가 아니라 두 가지 일회성 때문이다 — 1년 전 같은 분기에 자동차 이더넷 사업을 팔아 생긴 18억 달러 차익이 비교 기준을 높여 놨고, Celestial 인수에 딸린 조건부 대가 평가손실 3.861억 달러가 올해 이익을 깎았다. 매출 가속 쪽은 회사가 원인을 직접 적어 두었다. 데이터센터 매출 증가가 전기·광 부품, 커스텀 칩, 스토리지, 스위칭에 대한 AI 수요에서 왔다는 문장이 그것이고, 가장 최근 분기(2026-10-31 종료)에는 매출이 1년 전보다 52% 늘고 회계상 순이익률도 22.0%로 돌아왔다.",
       "quality": {
         "newProduct": [
           {
-            "id": "q1",
-            "statement": "회사가 꼽은 새로운 성장 묶음은 AI 수요에 걸린 전기광학·커스텀·스토리지·스위칭 제품군이다.",
+            "id": "q1a",
+            "statement": "회사는 데이터센터 매출 증가가 전기·광 부품, 커스텀 칩, 스토리지, 스위칭 등 폭넓은 제품에 대한 AI 수요에서 왔다고 밝혔다.",
             "evidence_level": "sourced",
             "sources": [
               {
-                "title": "마벨 테크놀로지 10-Q 경영진 설명",
-                "publisher": "Marvell Technology (SEC 공시)",
-                "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000025/mrvl-20260801.htm",
-                "date": "2026-08-28",
+                "title": "10-Q 경영진 설명 (2026-12-01)",
+                "publisher": "마벨 테크놀로지(SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000034/mrvl-20261031.htm",
+                "date": "2026-12-01",
                 "quote": "Strong revenue growth from our data center market was driven by AI-related demand for a broad range of our products, including electro-optics, custom, storage, and switching.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "q1b",
+            "statement": "업계 자체가 구리 연결의 물리적 한계 때문에 광 기술로 넘어가는 변곡점에 있다는 것이 회사 설명이다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "루멘텀 인수 발표 보도자료 (2026-11-02)",
+                "publisher": "마벨 테크놀로지(SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1835632/000119312526442714/d81187dex991.htm",
+                "date": "2026-11-02",
+                "quote": "The AI infrastructure industry is at an inflection point. Rapidly growing bandwidth requirements and the physical limitations of copper-based connectivity are accelerating the transition toward optical technologies.",
                 "verified": "ok",
                 "httpStatus": 200
               }
@@ -23475,15 +23567,15 @@ window.NDEEP_DATA = {
         "marketStructure": [
           {
             "id": "q3a",
-            "statement": "회사는 자사가 속한 반도체·인프라 시장을 경쟁이 매우 치열한 곳이라고 공시에 적고 있어, 소수 기업이 지배하는 구조라고 볼 근거는 공시에 없다.",
+            "statement": "수요가 소수 대형 고객에 몰린 구조로, 회사는 트랜시버·모듈의 85~90%가 미국 4대 하이퍼스케일러로 간다고 설명했다.",
             "evidence_level": "sourced",
             "sources": [
               {
-                "title": "마벨 테크놀로지 10-Q 경영진 설명",
-                "publisher": "Marvell Technology (SEC 공시)",
-                "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000025/mrvl-20260801.htm",
-                "date": "2026-08-28",
-                "quote": "risks related to the highly competitive nature of the end markets we serve, particularly within the semiconductor and infrastructure industries",
+                "title": "[마벨 테크놀로지 그룹 (NAS:MRVL)] 매출은 컨센서스 부합, 4분기 매출 가이던스 39억달러로 컨센서스 3.9% 상회, 투자의견 매수 유지",
+                "publisher": "대신증권",
+                "url": "https://rreport.einfomax.co.kr/report/eqmxgccxzglgqxkgcgxegeq.pdf",
+                "date": "2026-12-01",
+                "quote": "중국 규제(Raymond James): 수출 규제 영향 → 트랜시버·모듈의 85~90%가 미국 4대 하이퍼스케일러향, 제품 대부분 수출통제 대상 아님, 중국 모듈 파트너도 거래 지지",
                 "verified": "ok",
                 "httpStatus": 200
               }
@@ -23491,15 +23583,15 @@ window.NDEEP_DATA = {
           },
           {
             "id": "q3b",
-            "statement": "다만 회사는 구리 연결의 물리적 한계 때문에 AI 인프라가 광학으로 넘어가는 변곡점에 있다고 본다.",
+            "statement": "회사는 고객이 이미 스스로 하고 있는 일을 왜 맡기겠느냐는 질문에, 고객의 스케일업 광학 역량이 아직 초기 단계라 통합 공급을 요청하고 있다고 답했다.",
             "evidence_level": "sourced",
             "sources": [
               {
-                "title": "마벨·루멘텀 합병 보도자료 (2026-11-02)",
-                "publisher": "Marvell Technology (SEC 공시)",
-                "url": "https://www.sec.gov/Archives/edgar/data/1835632/000119312526442714/d81187dex991.htm",
-                "date": "2026-11-02",
-                "quote": "The AI infrastructure industry is at an inflection point. Rapidly growing bandwidth requirements and the physical limitations of copper-based connectivity are accelerating the transition toward optical technologies.",
+                "title": "[마벨 테크놀로지 그룹 (NAS:MRVL)] 매출은 컨센서스 부합, 4분기 매출 가이던스 39억달러로 컨센서스 3.9% 상회, 투자의견 매수 유지",
+                "publisher": "대신증권",
+                "url": "https://rreport.einfomax.co.kr/report/eqmxgccxzglgqxkgcgxegeq.pdf",
+                "date": "2026-12-01",
+                "quote": "결합 필요성(뱅크오브아메리카): 하이퍼스케일러가 이미 자체 co-optimization 수행, 자력으로 30달러 도달 가능한데 리스크 감수할 이유 → 고객의 scale-up 광학 역량은 초기 단계로 통합 공급을 요청 중, 아날로그·포토닉스 공동설계는 공정 레벨 조율이 필요한 영역",
                 "verified": "ok",
                 "httpStatus": 200
               }
@@ -23509,15 +23601,24 @@ window.NDEEP_DATA = {
         "salesMargin": [
           {
             "id": "q4a",
-            "statement": "연구개발비를 1년 전보다 2.221억 달러 늘렸고, 인수로 들어온 인력을 포함한 인원 증가가 그 대부분이다.",
+            "statement": "회사는 4분기 회사 기준 매출총이익률을 59.0~60.0%로 제시해 3분기 실적 58.4%보다 높게 잡았다.",
             "evidence_level": "sourced",
             "sources": [
               {
-                "title": "마벨 테크놀로지 10-Q 경영진 설명",
-                "publisher": "Marvell Technology (SEC 공시)",
-                "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000025/mrvl-20260801.htm",
-                "date": "2026-08-28",
-                "quote": "Research and development expense increased by $222.1 million in the three months ended August 1, 2026 compared to the three months ended August 2, 2025. The increase was primarily due to higher overall spending to support our R&D initiatives, including increased employee compensation and related costs, primarily driven by growth in headcount including the addition of new employees from our recent acquisitions.",
+                "title": "[마벨 테크놀로지 그룹 (NAS:MRVL)] 매출은 컨센서스 부합, 4분기 매출 가이던스 39억달러로 컨센서스 3.9% 상회, 투자의견 매수 유지",
+                "publisher": "대신증권",
+                "url": "https://rreport.einfomax.co.kr/report/eqmxgccxzglgqxkgcgxegeq.pdf",
+                "date": "2026-12-01",
+                "quote": "4분기 조정 매출총이익률 가이던스 59.0~60.0%는 3분기 실적 58.4%보다 높고, GAAP 매출총이익률도 52.8%에서 55.3~56.3%로 올라갈 전망이다.",
+                "verified": "ok",
+                "httpStatus": 200
+              },
+              {
+                "title": "3분기 실적 보도자료 (2026-12-01)",
+                "publisher": "마벨 테크놀로지(SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1835632/000110465926133339/tm2630963d1_ex99-1.htm",
+                "date": "2026-12-01",
+                "quote": "| Non-GAAP gross margin is expected to be 59.0% to 60.0%. |",
                 "verified": "ok",
                 "httpStatus": 200
               }
@@ -23525,15 +23626,15 @@ window.NDEEP_DATA = {
           },
           {
             "id": "q4b",
-            "statement": "장기 생산능력을 확보하려고 파운드리·협력사와 생산능력 예약 계약을 맺어 두었다.",
+            "statement": "물량을 늘리려고 생산 능력을 먼저 사 두는 쪽을 택해, 공급업체 생산능력 선급금과 공급 약정에 약 10억 달러를 쓰는 계획을 유지했다.",
             "evidence_level": "sourced",
             "sources": [
               {
-                "title": "마벨 테크놀로지 10-Q 경영진 설명",
-                "publisher": "Marvell Technology (SEC 공시)",
-                "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000025/mrvl-20260801.htm",
-                "date": "2026-08-28",
-                "quote": "To secure capacity over the long term, we have entered into capacity reservation arrangements with certain foundries and partners.",
+                "title": "[마벨 테크놀로지 그룹 (NAS:MRVL)] 매출은 컨센서스 부합, 4분기 매출 가이던스 39억달러로 컨센서스 3.9% 상회, 투자의견 매수 유지",
+                "publisher": "대신증권",
+                "url": "https://rreport.einfomax.co.kr/report/eqmxgccxzglgqxkgcgxegeq.pdf",
+                "date": "2026-12-01",
+                "quote": "3분기 자사주 2억달러 매입·배당 5,400만 달러 지급, FY2028 공급업체 캐파 선급금·공급 약정 약 10억달러 집행 계획 유지",
                 "verified": "ok",
                 "httpStatus": 200
               }
@@ -23543,15 +23644,15 @@ window.NDEEP_DATA = {
         "costProductivity": [
           {
             "id": "q5a",
-            "statement": "회사는 운영 효율을 높이고 비용을 줄이려 기존 사업을 계속 재점검하고 있으며, 그 과정에서 상반기에 790만 달러의 구조조정 비용을 잡았다.",
+            "statement": "회사는 FY2028에 회사 기준 영업비용 증가율을 매출 증가율의 절반 수준으로 묶어 영업이익률을 장기 목표 38~40%에 가깝게 끌어올린다는 계획이다.",
             "evidence_level": "sourced",
             "sources": [
               {
-                "title": "마벨 테크놀로지 10-Q 경영진 설명",
-                "publisher": "Marvell Technology (SEC 공시)",
-                "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000025/mrvl-20260801.htm",
-                "date": "2026-08-28",
-                "quote": "We recognized net restructuring related gain of $2.8 million in the three months ended August 1, 2026 and net restructuring related charges of $7.9 million in the six months ended August 1, 2026 as we continued to evaluate our existing operations to increase operational efficiency, decrease costs and increase profitability.",
+                "title": "[마벨 테크놀로지 그룹 (NAS:MRVL)] 매출은 컨센서스 부합, 4분기 매출 가이던스 39억달러로 컨센서스 3.9% 상회, 투자의견 매수 유지",
+                "publisher": "대신증권",
+                "url": "https://rreport.einfomax.co.kr/report/eqmxgccxzglgqxkgcgxegeq.pdf",
+                "date": "2026-12-01",
+                "quote": "FY2028 non-GAAP 영업비용 증가율은 매출 증가율의 절반 수준 유지, 영업이익률은 연말까지 장기 목표 38~40%에 근접 전망",
                 "verified": "ok",
                 "httpStatus": 200
               }
@@ -23559,15 +23660,15 @@ window.NDEEP_DATA = {
           },
           {
             "id": "q5b",
-            "statement": "루멘텀 합병에서 기대하는 연 10억 달러 넘는 비용 절감은 주로 매출원가 쪽이라고 회사가 밝혔다.",
+            "statement": "팔리지 않을 시장이라고 본 전용 스위치 개발을 접고 그 인력을 이더넷 쪽으로 옮겨 개발 자원을 재배치했다.",
             "evidence_level": "sourced",
             "sources": [
               {
-                "title": "마벨·루멘텀 합병 설명자료 (2026-11-02)",
-                "publisher": "Marvell Technology (SEC 공시)",
-                "url": "https://www.sec.gov/Archives/edgar/data/1835632/000119312526442714/d81187dex992.htm",
-                "date": "2026-11-02",
-                "quote": "► Line of sight to $1 billion+ in run-rate synergies, primarily COGS",
+                "title": "[마벨 테크놀로지 그룹 (NAS:MRVL)] 매출은 컨센서스 부합, 4분기 매출 가이던스 39억달러로 컨센서스 3.9% 상회, 투자의견 매수 유지",
+                "publisher": "대신증권",
+                "url": "https://rreport.einfomax.co.kr/report/eqmxgccxzglgqxkgcgxegeq.pdf",
+                "date": "2026-12-01",
+                "quote": "UAL 중단: 주요 고객이 이더넷 기반 scale-up 구조로 전환, 전용 UAL 스위치 시장 소멸 판단으로 엔지니어링 인력 이더넷으로 재배치",
                 "verified": "ok",
                 "httpStatus": 200
               }
@@ -23575,14 +23676,15 @@ window.NDEEP_DATA = {
           }
         ]
       },
-      "narrative": "지금 마벨의 성장을 끌고 있는 것은 AI 데이터센터용 제품군이다. 회사는 10-Q 경영진 설명에서 매출 증가가 전기광학·커스텀 칩·스토리지·스위칭에 걸친 AI 수요 때문이라고 직접 적었다. 숫자로는 8월 1일로 끝난 분기 데이터센터 매출이 21.715억 달러로 1년 전보다 46% 늘었고, 전체 매출에서 차지하는 비중은 79%까지 올라갔다. 전체 매출 증가액 7.332억 달러(1년 전 대비 37% 증가)의 대부분이 여기서 나왔다. 이익 쪽에서도 매출총이익률이 53.1%로 1년 전보다 2.7%p 올랐는데, 회사는 매출이 늘며 고정비를 더 잘 흡수했고 제품 구성이 좋아진 덕이라고 설명했다. 두 번째 동력은 커스텀 XPU로, 1분기에 엔비디아와 전략적 제휴를 맺고 20억 달러 규모의 전환우선주를 발행했으며 분기 뒤에는 한 고객에게 매출 조건부 워런트를 줬다 — 다만 커스텀 부문 매출 금액은 따로 공시되지 않아 아직 숫자로 확인되지 않는다. 세 번째는 11월 2일 발표한 루멘텀 전액 주식 인수인데, 회사는 합산 매출 177억 달러와 연 10억 달러 넘는 비용 절감 여지를 제시했지만 종결 목표가 2028년 상반기라 당장의 매출과는 무관한 발표 단계다. 기대 성장률은 회사 가이던스가 다음 분기 매출 31.5억 달러 ±5%이고, 대신증권이 전한 컨센서스는 2028년 1월 결산 매출을 206.9억 달러(전년 대비 71.37% 증가)로 본다. 꺾을 수 있는 것도 뚜렷하다 — 한 유통 경로가 분기 매출의 44%를 차지할 만큼 고객이 몰려 있고, 다음 분기 비GAAP 매출총이익률 가이던스 57.5~58.5%는 2분기 58.9%보다 낮으며, 루멘텀 인수는 중국 반독점 심사로 수년간 불확실성이 이어질 수 있다고 대신증권이 지적했다.",
+      "narrative": "새로운 것은 하나가 아니라 세 겹이다. 첫째는 AI 데이터센터용 제품군으로, 회사는 데이터센터 매출 증가가 전기·광 부품, 커스텀 칩, 스토리지, 스위칭에 대한 AI 수요에서 왔다고 공시에 직접 적었다. 숫자로 보면 3분기 데이터센터 매출 26.50억 달러는 1년 전보다 75% 늘었고, 전사 비중이 84.0%까지 올라 전사 매출 31.6억 달러를 혼자 끌었다. 둘째는 대형 고객을 길게 묶는 계약으로, 엔비디아와 커스텀 칩 연결 제휴를 맺고 전환우선주를 발행했으며 커스텀 반도체 고객에게는 매출 목표를 채워야 권리가 생기는 주식 워런트를 줬다 — 그 사이 직접 고객 한 곳의 매출 비중이 11%에서 22%로 두 배가 됐다. 셋째는 광 연결로의 확장이다. Celestial AI와 XConn 인수를 2월에 끝냈고, 11월 2일에는 Lumentum 전액 주식 인수에 합의했다. 이익 쪽에서는 매출이 늘어 고정비 흡수가 좋아지며 매출총이익률이 1년 전보다 1.2%p 올랐고, 일회성을 뺀 회사 기준 영업이익률은 37.5%로 세 분기 연속 개선됐다. 기대치는 회사 가이던스가 가장 공격적이다 — 4분기 매출 39.00억 달러, FY2028 매출 목표는 투자자의 날의 200억 달러에서 220억 달러 이상으로 올렸고, 커스텀 칩은 FY2029에 3배 이상 늘어 120억 달러를 넘는다고 본다. 꺾일 수 있는 지점도 분명하다. 회사 스스로 소수 고객과 데이터센터 한 시장에 쏠린 것을 위험으로 적었고, 커뮤니케이션·기타 매출은 5.05억 달러로 1년 전보다 9% 줄었다. Lumentum 인수는 주주·규제 승인에 달려 있어 깨지면 58억 달러 해지 수수료가 걸려 있고, 전액 주식 지급에 따른 희석 우려로 목표주가를 내린 보고서가 16건이었다.",
       "watch": [
-        "다음 실적에서 매출이 가이던스 31.5억 달러 ±5%를 채우는지, 데이터센터 매출 증가율이 직전 46%보다 더 빨라지는지",
-        "회사가 말한 커스텀 사업의 2027 회계연도 하반기 가속이 데이터센터 매출 설명에서 실제로 확인되는지",
-        "비GAAP 매출총이익률이 가이던스 57.5~58.5% 안에 들어오는지, 하단 밑으로 내려가는지",
-        "루멘텀 인수의 각국 반독점 심사 진행 상황과 2028년 상반기 종결 목표가 유지되는지"
+        "4분기(2027-01-30 종료) 실적에서 매출이 가이던스 39.00억 달러에 닿는지, 데이터센터가 회사 말대로 직전 분기보다 30% 가까이 늘고 1년 전의 2배를 넘는지",
+        "회사 기준 매출총이익률이 가이던스 59.0~60.0% 안에 들어오는지 — 3분기 58.4%보다 실제로 올라가야 매출 증가가 마진으로도 이어지는 그림이 맞는다",
+        "FY2028 매출 목표 220억 달러 이상과 데이터센터 2배 전망이 다음 분기에도 유지되는지, 아니면 조용히 내려가는지",
+        "커뮤니케이션·기타 매출이 9% 감소에서 반등하는지 — 데이터센터 한 곳 의존이 더 깊어지는지 여부",
+        "Lumentum 거래가 2027년 말 종결 목표를 지키는지, 중국을 포함한 규제 심사에서 일정이 밀리는지"
       ],
-      "sourceGap": "실적 발표 콜 원고와 10월 6일 투자자의 날 발표 자료를 읽지 못해 커스텀·인터커넥트 부문별 매출과 회사가 제시한 FY27·FY28 매출 목표 금액은 확인하지 못했다",
+      "sourceGap": "실적 발표 콜 원문 녹취는 받지 못했고, 대신증권이 정리한 콜 요약으로 대신했다. 또 코드 33은 2026-08-01 종료 분기까지만 반영돼 있어 가장 최근 분기(2026-10-31 종료)는 빠져 있다.",
       "factcheck": {
         "verdict": "pass",
         "removed": [],
@@ -23590,10 +23692,15 @@ window.NDEEP_DATA = {
       },
       "status": "done",
       "v": 2,
-      "researchedOn": "2026-11-07",
-      "asOf": "2026-11-02",
-      "why": "지정",
+      "researchedOn": "2026-12-17",
+      "asOf": "2026-12-01",
+      "why": "새 공시",
       "docs": [
+        {
+          "label": "실적 보도자료 (2026-12-01)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1835632/000110465926133339/tm2630963d1_ex99-1.htm",
+          "filingDate": "2026-12-01"
+        },
         {
           "label": "실적 보도자료 (2026-11-02)",
           "url": "https://www.sec.gov/Archives/edgar/data/1835632/000119312526442714/d81187dex991.htm",
@@ -23605,14 +23712,9 @@ window.NDEEP_DATA = {
           "filingDate": "2026-11-02"
         },
         {
-          "label": "실적 보도자료 (2026-08-27)",
-          "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000022/q227_8kx812026ex-991.htm",
-          "filingDate": "2026-08-27"
-        },
-        {
-          "label": "10-Q 경영진 설명 (2026-08-28)",
-          "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000025/mrvl-20260801.htm",
-          "filingDate": "2026-08-28"
+          "label": "10-Q 경영진 설명 (2026-12-01)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000034/mrvl-20261031.htm",
+          "filingDate": "2026-12-01"
         }
       ],
       "code33": {
@@ -23690,10 +23792,10 @@ window.NDEEP_DATA = {
         }
       ],
       "consensus": {
-        "saleCy": 47.3,
-        "saleNy": 63.7,
-        "epsCy": 48.68,
-        "epsNy": 73.9
+        "saleCy": 48.92,
+        "saleNy": 80.08,
+        "epsCy": 52.95,
+        "epsNy": 99.44
       }
     },
     "LRCX": {
@@ -64306,23 +64408,57 @@ window.NDEEP_DATA = {
     },
     "DELL": {
       "ticker": "DELL",
-      "headline": "AI 전용 서버와 값이 오른 범용 서버가 ISG 이익을 3배로 밀어올린 단계",
+      "headline": "AI 서버와 뒤따른 전통 서버 교체 수요가 분기 매출 103% 증가를 만들고 있다",
       "nVerdict": "충족",
       "drivers": [
         {
           "id": "d1",
-          "what": "AI 전용 서버와 이를 묶어 파는 Dell AI Factory — 서버·스토리지·네트워킹·설치 서비스를 한 덩어리로 납품하는 AI 인프라 사업",
+          "what": "AI 최적화 서버와 Dell AI Factory — AI 학습·추론 전용 서버를 랙 단위로 묶어 납품하는 사업",
           "kind": "product",
           "stage": "이익 기여 중",
-          "since": "",
+          "since": "2024",
           "basis": [
             {
               "id": "d1-b1",
-              "statement": "3분기 AI 전용 서버 매출이 220억 달러로 1년 전보다 291% 늘었다.",
+              "statement": "회사는 3분기에 602억 달러를 수주해 분기 말 AI 수주잔고가 1,323억 달러로 최대치였고, Dell AI Factory를 쓰는 고객이 7,500곳을 넘었다고 밝혔다.",
               "evidence_level": "sourced",
               "sources": [
                 {
-                  "title": "델 테크놀로지스 3분기 실적 보도자료 (2026-11-24)",
+                  "title": "델 테크놀로지스 실적 보도자료 (2026-11-24)",
+                  "publisher": "델 테크놀로지스(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000050/exhibit991earnings8kq3fy27.htm",
+                  "date": "2026-11-24",
+                  "quote": "We ended the quarter with a record $132.3 billion AI backlog after booking $60.2 billion of orders, each rigorously vetted for customer quality and access to capital , land and power. Customers turn that backlog into revenue sooner because we test the complete rack before it ships and stand it up within six hours of delivery, which shortens time-to-first-token. Demand continues to accelerate and broaden globally, with more than 7,500 customers deploying Dell AI Factories.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1-b2",
+              "statement": "국내 증권사는 델이 PC와 서버·스토리지를 팔던 회사에서 2024년부터 AI 서버가 성장을 끌고 가는 회사로 바뀌었다고 본다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "[델 테크놀로지스 (NYS:DELL)] 기업의 AI 수요가 델의 실적으로",
+                  "publisher": "신한투자증권",
+                  "url": "https://rreport.einfomax.co.kr/report/eqmqiqqgmgexiqlgcgxegeq.pdf",
+                  "date": "2026-12-16",
+                  "quote": "델은 PC(CSG)와 서버·스토리지(ISG) 판매 회사에서 24년부터 AI 서버 실적이 성장을 견인.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "revenueImpact": [
+            {
+              "id": "d1-r1",
+              "statement": "3분기 AI 최적화 서버 매출은 220억 달러로 1년 전보다 291% 늘었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "델 테크놀로지스 실적 보도자료 (2026-11-24)",
                   "publisher": "델 테크놀로지스(SEC 공시)",
                   "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000050/exhibit991earnings8kq3fy27.htm",
                   "date": "2026-11-24",
@@ -64333,50 +64469,16 @@ window.NDEEP_DATA = {
               ]
             },
             {
-              "id": "d1-b2",
-              "statement": "회사는 7,500곳이 넘는 고객이 Dell AI Factory를 쓰고 있다고 밝혔다.",
-              "evidence_level": "sourced",
-              "sources": [
-                {
-                  "title": "델 테크놀로지스 3분기 실적 보도자료 (2026-11-24)",
-                  "publisher": "델 테크놀로지스(SEC 공시)",
-                  "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000050/exhibit991earnings8kq3fy27.htm",
-                  "date": "2026-11-24",
-                  "quote": "Demand continues to accelerate and broaden globally, with more than 7,500 customers deploying Dell AI Factories.",
-                  "verified": "ok",
-                  "httpStatus": 200
-                }
-              ]
-            }
-          ],
-          "revenueImpact": [
-            {
-              "id": "d1-r1",
-              "statement": "분기 중 602억 달러를 새로 수주해 분기 말 AI 수주잔고(이미 계약했지만 아직 매출로 잡지 않은 금액)가 1,323억 달러가 됐다.",
-              "evidence_level": "sourced",
-              "sources": [
-                {
-                  "title": "델 테크놀로지스 3분기 실적 보도자료 (2026-11-24)",
-                  "publisher": "델 테크놀로지스(SEC 공시)",
-                  "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000050/exhibit991earnings8kq3fy27.htm",
-                  "date": "2026-11-24",
-                  "quote": "We ended the quarter with a record $132.3 billion AI backlog after booking $60.2 billion of orders, each rigorously vetted for customer quality and access to capital , land and power.",
-                  "verified": "ok",
-                  "httpStatus": 200
-                }
-              ]
-            },
-            {
               "id": "d1-r2",
-              "statement": "AI 전용 서버가 속한 인프라 부문(ISG) 매출은 3분기 420억 달러로 198% 늘었다.",
+              "statement": "회사는 이 291% 증가가 수요가 크게 늘어 판매 대수가 증가한 덕이 가장 크고 대당 판매 가격 상승이 그다음이라고 설명하며, 9개월 누적으로는 247% 늘었다고 적었다.",
               "evidence_level": "sourced",
               "sources": [
                 {
-                  "title": "델 테크놀로지스 3분기 실적 보도자료 (2026-11-24)",
+                  "title": "델 테크놀로지스 10-Q 경영진 설명",
                   "publisher": "델 테크놀로지스(SEC 공시)",
-                  "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000050/exhibit991earnings8kq3fy27.htm",
-                  "date": "2026-11-24",
-                  "quote": "• Record revenue: $42.0 billion, up 198% year over year",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000054/dell-20261030.htm",
+                  "date": "2026-12-08",
+                  "quote": "AI-optimized servers net revenue increased 291% and 247% during the third quarter and first nine months of Fiscal 2027, respectively, primarily driven by an increase in units sold as a result of significant increased demand for our AI-optimized servers offerings and, to a lesser extent, an increase in the average selling prices of these offerings. The increase in average selling prices was driven by richer configurations and, to a lesser extent, disciplined pricing.",
                   "verified": "ok",
                   "httpStatus": 200
                 }
@@ -64386,15 +64488,15 @@ window.NDEEP_DATA = {
           "profitImpact": [
             {
               "id": "d1-p1",
-              "statement": "인프라 부문 영업이익은 71억 달러로 308% 늘었고, 부문 영업이익률은 17.0%로 1년 전 12.4%에서 올라갔다.",
+              "statement": "서버·스토리지를 담는 ISG 부문의 3분기 영업이익은 71억 달러로 308% 늘었다.",
               "evidence_level": "sourced",
               "sources": [
                 {
-                  "title": "델 테크놀로지스 3분기 실적 보도자료 (2026-11-24)",
+                  "title": "델 테크놀로지스 실적 보도자료 (2026-11-24)",
                   "publisher": "델 테크놀로지스(SEC 공시)",
                   "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000050/exhibit991earnings8kq3fy27.htm",
                   "date": "2026-11-24",
-                  "quote": "• Record operating income: $7.1 billion, up 308% year over year … % of ISG net revenue | 17.0 | % | 12.4 | % | 14.6 | % | 10.2 | % |",
+                  "quote": "• Record operating income: $7.1 billion, up 308% year over year",
                   "verified": "ok",
                   "httpStatus": 200
                 }
@@ -64402,19 +64504,21 @@ window.NDEEP_DATA = {
             },
             {
               "id": "d1-p2",
-              "statement": "다만 AI 전용 서버 자체 영업이익률은 한 자릿수 중반이라는 회사 언급을 근거로, 키움증권은 영업이익 증가분의 80% 이상이 범용 서버와 스토리지 몫이라고 봤다.",
-              "evidence_level": "sourced",
+              "statement": "근거 없음(출처에 없는 숫자라 제거됨)",
+              "evidence_level": "no_source",
               "sources": [
                 {
-                  "title": "[델 테크놀로지스] 관건은 이익의 지속성, 메모리 가격에 달린 멀티플",
-                  "publisher": "키움증권",
-                  "url": "https://rreport.einfomax.co.kr/report/eqmzqiemlzggcqigcgxegce.pdf",
-                  "date": "2026-11-26",
-                  "quote": "범용 서버 매출 $15.0B(+235%)는 출하 대수 감소에도(회사 확인) 대당 판가가 만든 숫자고, AI 서버 영업이익률을 mid-single digit(회사 언급)으로 보면 영업이익 증가분의 80% 이상이 범용 서버와 스토리지 몫이다.",
+                  "title": "델 테크놀로지스 10-Q 경영진 설명",
+                  "publisher": "델 테크놀로지스(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000054/dell-20261030.htm",
+                  "date": "2026-12-08",
+                  "quote": "Operating Income — During the third quarter and first nine months of Fiscal 2027, ISG operating income as a percentage of net revenue increased 460 basis points to 17.0% and 440 basis points to 14.6%, respectively, due to a decline in operating expense rate that outpaced the decline in gross margin rate. Operating expense rate declined primarily due to substantial ISG net revenue growth. Gross margin rate decreased primarily as the result of a shift in mix towards our AI-optimized servers offerings, partially offset by disciplined pricing.",
                   "verified": "ok",
                   "httpStatus": 200
                 }
-              ]
+              ],
+              "statementOriginal": "회사는 ISG 부문 영업이익률이 17.0%로 460bp(0.01%p) 오른 것은 매출이 크게 늘어 영업비용률이 더 많이 내려간 덕이고, AI 최적화 서버 비중이 커지면서 매출총이익률 자체는 오히려 내려갔다고 설명한다.",
+              "stripped": true
             }
           ],
           "expectedGrowth": [
@@ -64424,7 +64528,7 @@ window.NDEEP_DATA = {
               "evidence_level": "no_source",
               "sources": [
                 {
-                  "title": "델 테크놀로지스 3분기 실적 보도자료 (2026-11-24)",
+                  "title": "델 테크놀로지스 실적 보도자료 (2026-11-24)",
                   "publisher": "델 테크놀로지스(SEC 공시)",
                   "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000050/exhibit991earnings8kq3fy27.htm",
                   "date": "2026-11-24",
@@ -64433,20 +64537,20 @@ window.NDEEP_DATA = {
                   "httpStatus": 200
                 }
               ],
-              "statementOriginal": "회사 가이던스(전망)는 FY27 연간 AI 전용 서버 매출 780억 달러로, 1년 전보다 216% 증가이며 직전 740억 달러에서 올린 수치다.",
+              "statementOriginal": "회사 가이던스(회사가 내놓은 전망)는 2027회계연도 AI 최적화 서버 매출 780억 달러로, 1년 전보다 216% 증가이며 직전 전망 740억 달러에서 올린 것이다.",
               "stripped": true
             },
             {
               "id": "d1-e2",
-              "statement": "키움증권은 블룸버그 컨센서스가 다음 회계연도 영업이익률을 11.1%로 낮춰 잡았지만 매출 성장이 이를 메워 주당순이익은 14% 늘어난다고 본다고 적었다.",
+              "statement": "신한투자증권은 회사가 제시한 4분기 AI 매출 235억 달러(+293%)와 연간 780억 달러(+211%) 가이던스를 근거로 2027회계연도 ISG 영업이익률이 14.5%로 2.8%p 개선될 것으로 본다.",
               "evidence_level": "sourced",
               "sources": [
                 {
-                  "title": "[델 테크놀로지스] 관건은 이익의 지속성, 메모리 가격에 달린 멀티플",
-                  "publisher": "키움증권",
-                  "url": "https://rreport.einfomax.co.kr/report/eqmzqiemlzggcqigcgxegce.pdf",
-                  "date": "2026-11-26",
-                  "quote": "컨센서스도 FY28 영업이익률을 11.1%(FY27 가이던스 약 12.3%)로 낮춰 잡았지만, 매출 성장이 이를 메워 EPS 는 14% 늘어난다고 본다.",
+                  "title": "[델 테크놀로지스 (NYS:DELL)] 기업의 AI 수요가 델의 실적으로",
+                  "publisher": "신한투자증권",
+                  "url": "https://rreport.einfomax.co.kr/report/eqmqiqqgmgexiqlgcgxegeq.pdf",
+                  "date": "2026-12-16",
+                  "quote": "AI 매출 가이던스 Q4FY27 235억달러(+293% YoY), FY27 780억달러(+211%) 제시. AI 서버 수익성에 대한 우려에도 FY27 ISG 사업부 OPM 14.5%(+2.8%p)로 개선 예상. 매출 증가에 따른 영업 레버리지 확대",
                   "verified": "ok",
                   "httpStatus": 200
                 }
@@ -64456,15 +64560,15 @@ window.NDEEP_DATA = {
           "counter": [
             {
               "id": "d1-c1",
-              "statement": "새로 들어온 AI 수주가 2개 분기째 제자리이고, 수주를 출하로 나눈 비율은 3.7배에서 2.7배로 떨어졌다.",
+              "statement": "키움증권은 AI 신규 수주가 2분기 609억 달러, 3분기 602억 달러로 두 분기째 제자리이고 수주 대 매출 비율이 3.7배에서 2.7배로 떨어졌다고 지적한다.",
               "evidence_level": "sourced",
               "sources": [
                 {
-                  "title": "[델 테크놀로지스] 관건은 이익의 지속성, 메모리 가격에 달린 멀티플",
+                  "title": "[델 테크놀로지스 (NYS:DELL)] 관건은 이익의 지속성, 메모리 가격에 달린 멀티플",
                   "publisher": "키움증권",
-                  "url": "https://rreport.einfomax.co.kr/report/eqmzqiemlzggcqigcgxegce.pdf",
+                  "url": "https://rreport.einfomax.co.kr/report/eqmzqiemlzggcqigcgxegeq.pdf",
                   "date": "2026-11-26",
-                  "quote": "문제는 신규 수주다. 2Q $60.9B, 3Q $60.2B 로 제자리이고 book-to-bill 은 3.7 배에서 2.7 배로 떨어졌다.",
+                  "quote": "문제는 신규 수주다. 2Q $60.9B, 3Q $60.2B 로 제자리이고 book-to-bill 은 3.7 배에서 2.7 배로 떨어졌다. 물량 기준으로는 더 약할 수 있다.",
                   "verified": "ok",
                   "httpStatus": 200
                 }
@@ -64472,15 +64576,31 @@ window.NDEEP_DATA = {
             },
             {
               "id": "d1-c2",
-              "statement": "고객 수는 많아도 지난 회계연도 전사 매출의 12%가 단일 고객에서 나올 만큼 쏠림이 있다.",
+              "statement": "회사도 고객의 준비 상태와 잦은 부품 전환 때문에 AI 서버는 수요와 출하 시점이 고르지 않아 매출이 들쭉날쭉하다고 공시에 적었다.",
               "evidence_level": "sourced",
               "sources": [
                 {
-                  "title": "[델 테크놀로지스] 관건은 이익의 지속성, 메모리 가격에 달린 멀티플",
+                  "title": "델 테크놀로지스 10-Q 경영진 설명",
+                  "publisher": "델 테크놀로지스(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000054/dell-20261030.htm",
+                  "date": "2026-12-08",
+                  "quote": "Given the scale of the AI opportunities, the varying stages of customer readiness, and the frequency of component part updates or transitions, there is inherent non-linearity in the timing of demand and subsequent shipments for our AI-optimized servers offerings, which continues to drive variability in our revenue.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1-c3",
+              "statement": "키움증권은 AI 고객이 7,500곳을 넘어도 2026회계연도 전사 매출의 12%가 단일 고객에서 나왔다는 점을 고객 집중 위험으로 든다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "[델 테크놀로지스 (NYS:DELL)] 관건은 이익의 지속성, 메모리 가격에 달린 멀티플",
                   "publisher": "키움증권",
-                  "url": "https://rreport.einfomax.co.kr/report/eqmzqiemlzggcqigcgxegce.pdf",
+                  "url": "https://rreport.einfomax.co.kr/report/eqmzqiemlzggcqigcgxegeq.pdf",
                   "date": "2026-11-26",
-                  "quote": "고객 집중도도 높아, AI 고객은 7,500 곳을 넘지만 FY26 전사 매출의 12%는 단일 고객에서 나왔다(10-K).",
+                  "quote": "고객 집중도도 높아, AI 고객은 7,500 곳을 넘지만 FY26 전사 매출의 12%는 단일 고객에서 나왔다(10-K). 데이터센터 건설 지연 시 재고와 가격 재협상 위험을 누가 부담하느냐는 질문에도 회사는 답하지 않았다.",
                   "verified": "ok",
                   "httpStatus": 200
                 }
@@ -64490,18 +64610,52 @@ window.NDEEP_DATA = {
         },
         {
           "id": "d2",
-          "what": "범용 서버·네트워킹 — 데이터센터 현대화와 추론 워크로드가 겹치며 AI 전용기가 아닌 일반 서버까지 교체 수요가 붙은 것",
+          "what": "AI 도입이 당긴 전통 서버·네트워킹 교체 수요 — 기업이 노후 데이터센터를 차세대 장비로 바꾸면서 늘어난 일반 서버·네트워크 장비 매출",
           "kind": "industry",
           "stage": "이익 기여 중",
-          "since": "",
+          "since": "2026",
           "basis": [
             {
               "id": "d2-b1",
-              "statement": "3분기 범용 서버·네트워킹 매출이 150억 달러로 235% 늘었다.",
+              "statement": "회사는 고객들이 데이터센터를 차세대 제품으로 바꾸고 통합하면서 전통 서버·네트워킹과 스토리지에 상당한 수요가 생겼다고 공시에 적었다.",
               "evidence_level": "sourced",
               "sources": [
                 {
-                  "title": "델 테크놀로지스 3분기 실적 보도자료 (2026-11-24)",
+                  "title": "델 테크놀로지스 10-Q 경영진 설명",
+                  "publisher": "델 테크놀로지스(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000054/dell-20261030.htm",
+                  "date": "2026-12-08",
+                  "quote": "• Technology refresh: Within our ISG business, we continue to see customers modernize and consolidate their data centers as more customers transition to next-generation products and expand capacity to support growing workloads, which has resulted in significant demand within our traditional servers and networking offerings and our storage offerings.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d2-b2",
+              "statement": "신한투자증권은 기업들이 노후 서버를 교체하고 있고 AI 도입이 그 교체를 앞당기고 있다고 본다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "[델 테크놀로지스 (NYS:DELL)] 기업의 AI 수요가 델의 실적으로",
+                  "publisher": "신한투자증권",
+                  "url": "https://rreport.einfomax.co.kr/report/eqmqiqqgmgexiqlgcgxegeq.pdf",
+                  "date": "2026-12-16",
+                  "quote": "2) 전통 서버도 세자릿수 매출 증가율을 기록. Q3FY26 +27%, 3QFY27 +235%이며, 4Q에도 세자릿수 성장률 목표 제시. 기업들은 노후화된 서버를 교체하고 있으며, AI 도입은 이러한 교체를 가속화하는 중.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "revenueImpact": [
+            {
+              "id": "d2-r1",
+              "statement": "3분기 전통 서버·네트워킹 매출은 150억 달러로 1년 전보다 235% 늘었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "델 테크놀로지스 실적 보도자료 (2026-11-24)",
                   "publisher": "델 테크놀로지스(SEC 공시)",
                   "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000050/exhibit991earnings8kq3fy27.htm",
                   "date": "2026-11-24",
@@ -64512,34 +64666,16 @@ window.NDEEP_DATA = {
               ]
             },
             {
-              "id": "d2-b2",
-              "statement": "회사는 고객들이 데이터센터를 현대화·통합하면서 범용 서버·네트워킹과 스토리지 수요가 크게 늘었다고 설명했다.",
+              "id": "d2-r2",
+              "statement": "다만 회사는 이 증가가 주로 대당 판매 가격이 올라서 생긴 것이고 판매 대수는 오히려 줄었다고 설명한다.",
               "evidence_level": "sourced",
               "sources": [
                 {
                   "title": "델 테크놀로지스 10-Q 경영진 설명",
                   "publisher": "델 테크놀로지스(SEC 공시)",
-                  "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000046/dell-20260731.htm",
-                  "date": "2026-09-08",
-                  "quote": "• Technology refresh: Within our ISG business, we continue to see customers modernize and consolidate their data centers as more customers transition to next-generation products and expand capacity to support growing workloads, which has resulted in significant demand within our traditional servers and networking offerings and our storage offerings.",
-                  "verified": "ok",
-                  "httpStatus": 200
-                }
-              ]
-            }
-          ],
-          "revenueImpact": [
-            {
-              "id": "d2-r1",
-              "statement": "범용 서버·네트워킹 매출은 3분기 누적으로도 340억 8,700만 달러로 1년 전 136억 5,900만 달러에서 150% 늘었다.",
-              "evidence_level": "sourced",
-              "sources": [
-                {
-                  "title": "델 테크놀로지스 3분기 실적 보도자료 (2026-11-24)",
-                  "publisher": "델 테크놀로지스(SEC 공시)",
-                  "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000050/exhibit991earnings8kq3fy27.htm",
-                  "date": "2026-11-24",
-                  "quote": "Traditional Servers and Networking | 15,013 | 4,484 | 235% | 34,087 | 13,659 | 150% |",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000054/dell-20261030.htm",
+                  "date": "2026-12-08",
+                  "quote": "Traditional servers and networking net revenue increased 235% and 150% during the third quarter and first nine months of Fiscal 2027, respectively, primarily driven by an increase in the average selling prices of these offerings, partially offset by a decrease in units sold. The increase in average selling prices was primarily driven by disciplined pricing and, to a lesser extent, richer configurations.",
                   "verified": "ok",
                   "httpStatus": 200
                 }
@@ -64549,31 +64685,15 @@ window.NDEEP_DATA = {
           "profitImpact": [
             {
               "id": "d2-p1",
-              "statement": "회사는 인프라 부문 영업이익 증가가 서버·네트워킹에서 나왔고 스토리지가 그다음이라고 적었다.",
+              "statement": "키움증권은 AI 서버의 영업이익률을 한 자릿수 중반으로 보면 영업이익 증가분의 80% 이상이 범용 서버와 스토리지 몫이라고 추정한다.",
               "evidence_level": "sourced",
               "sources": [
                 {
-                  "title": "델 테크놀로지스 10-Q 경영진 설명",
-                  "publisher": "델 테크놀로지스(SEC 공시)",
-                  "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000046/dell-20260731.htm",
-                  "date": "2026-09-08",
-                  "quote": "The increase in ISG operating income was driven by our servers and networking offerings and, to a lesser extent, our storage offerings.",
-                  "verified": "ok",
-                  "httpStatus": 200
-                }
-              ]
-            },
-            {
-              "id": "d2-p2",
-              "statement": "다만 이 매출은 대수가 아니라 대당 가격이 만든 것으로, 출하 대수는 오히려 줄었다고 회사가 확인했다.",
-              "evidence_level": "sourced",
-              "sources": [
-                {
-                  "title": "[델 테크놀로지스] 관건은 이익의 지속성, 메모리 가격에 달린 멀티플",
+                  "title": "[델 테크놀로지스 (NYS:DELL)] 관건은 이익의 지속성, 메모리 가격에 달린 멀티플",
                   "publisher": "키움증권",
-                  "url": "https://rreport.einfomax.co.kr/report/eqmzqiemlzggcqigcgxegce.pdf",
+                  "url": "https://rreport.einfomax.co.kr/report/eqmzqiemlzggcqigcgxegeq.pdf",
                   "date": "2026-11-26",
-                  "quote": "범용 서버 대수 감소의 원인은 HBM 에 밀린 메모리 부족이지만, 비용 상승이 물량을 누른다는 사실은 분명하다. 회사 스스로 인플레이션이 서버 물량 시장을 위축시켰다고 밝혔고, 고객은 예산을 다 쓰고도 예전만큼 사지 못하며 PC 교체도 미뤄지고 있다.",
+                  "quote": "범용 서버 매출 $15.0B(+235%)는 출하 대수 감소에도(회사 확인) 대당 판가가 만든 숫자고, AI 서버 영업이익률을 mid-single digit(회사 언급)으로 보면 영업이익 증가분의 80% 이상이 범용 서버와 스토리지 몫이다.",
                   "verified": "ok",
                   "httpStatus": 200
                 }
@@ -64583,15 +64703,31 @@ window.NDEEP_DATA = {
           "expectedGrowth": [
             {
               "id": "d2-e1",
-              "statement": "회사는 인프라 부문 매출 성장이 주로 서버·네트워킹 수요에서 나올 것이라고 전망했다.",
+              "statement": "신한투자증권은 회사가 4분기에도 전통 서버의 세 자릿수 매출 증가율 목표를 제시했다고 전한다.",
               "evidence_level": "sourced",
               "sources": [
                 {
-                  "title": "델 테크놀로지스 10-Q 경영진 설명",
-                  "publisher": "델 테크놀로지스(SEC 공시)",
-                  "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000046/dell-20260731.htm",
-                  "date": "2026-09-08",
-                  "quote": "We expect ISG net revenue growth will be driven largely by increased demand for our servers and networking offerings and, to a lesser extent, our storage offerings.",
+                  "title": "[델 테크놀로지스 (NYS:DELL)] 기업의 AI 수요가 델의 실적으로",
+                  "publisher": "신한투자증권",
+                  "url": "https://rreport.einfomax.co.kr/report/eqmqiqqgmgexiqlgcgxegeq.pdf",
+                  "date": "2026-12-16",
+                  "quote": "2) 전통 서버도 세자릿수 매출 증가율을 기록. Q3FY26 +27%, 3QFY27 +235%이며, 4Q에도 세자릿수 성장률 목표 제시.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d2-e2",
+              "statement": "반면 회사는 4분기 ISG 영업이익률을 14.8%로, 범용 서버 매출은 직전 분기보다 8% 감소로 제시했다고 키움증권은 전한다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "[델 테크놀로지스 (NYS:DELL)] 관건은 이익의 지속성, 메모리 가격에 달린 멀티플",
+                  "publisher": "키움증권",
+                  "url": "https://rreport.einfomax.co.kr/report/eqmzqiemlzggcqigcgxegeq.pdf",
+                  "date": "2026-11-26",
+                  "quote": "회사는 4Q ISG 영업이익률을 14.8%(3Q 17.0%)로, 범용 서버 매출을 QoQ 8% 감소로 제시했다. 3Q 에도 13%대 중반을 제시했으나 실제는 17.0%였다.",
                   "verified": "ok",
                   "httpStatus": 200
                 }
@@ -64601,15 +64737,15 @@ window.NDEEP_DATA = {
           "counter": [
             {
               "id": "d2-c1",
-              "statement": "회사가 내놓은 4분기 전망은 인프라 부문 영업이익률 14.8%(3분기 17.0%)에 범용 서버 매출은 직전 분기 대비 8% 감소다.",
+              "statement": "회사는 AI 수요와 메모리 생산능력 한계가 겹쳐 전 세계 공급 제약과 메모리 부품 원가의 큰 폭 상승을 겪고 있다고 공시에 적었다.",
               "evidence_level": "sourced",
               "sources": [
                 {
-                  "title": "[델 테크놀로지스] 관건은 이익의 지속성, 메모리 가격에 달린 멀티플",
-                  "publisher": "키움증권",
-                  "url": "https://rreport.einfomax.co.kr/report/eqmzqiemlzggcqigcgxegce.pdf",
-                  "date": "2026-11-26",
-                  "quote": "회사는 4Q ISG 영업이익률을 14.8%(3Q 17.0%)로, 범용 서버 매출을 QoQ 8% 감소로 제시했다.",
+                  "title": "델 테크놀로지스 10-Q 경영진 설명",
+                  "publisher": "델 테크놀로지스(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000054/dell-20261030.htm",
+                  "date": "2026-12-08",
+                  "quote": "• Supply chain: We continued to experience an increase in input costs, driven by higher component costs. Strong and accelerating industry demand for AI‑optimized solutions, together with current limitations in capacity from memory manufacturers, has resulted in global supply constraints and substantial inflation in memory component costs.",
                   "verified": "ok",
                   "httpStatus": 200
                 }
@@ -64617,112 +64753,31 @@ window.NDEEP_DATA = {
             },
             {
               "id": "d2-c2",
-              "statement": "회사는 메모리 업체의 생산능력 한계로 부품값이 크게 올랐다고 공시했다.",
+              "statement": "키움증권은 지금의 이익 전제가 가격 인상 둔화에 그칠 때만 유효하고 가격이 하락으로 돌아서면 깨진다고 본다.",
               "evidence_level": "sourced",
               "sources": [
                 {
-                  "title": "델 테크놀로지스 10-Q 경영진 설명",
-                  "publisher": "델 테크놀로지스(SEC 공시)",
-                  "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000046/dell-20260731.htm",
-                  "date": "2026-09-08",
-                  "quote": "• Supply chain: We experienced an increase in input costs, driven by higher component costs. Strong and accelerating industry demand for AI‑optimized solutions, together with current limitations in capacity from memory manufacturers, has resulted in global supply constraints and substantial inflation in memory component costs.",
+                  "title": "[델 테크놀로지스 (NYS:DELL)] 관건은 이익의 지속성, 메모리 가격에 달린 멀티플",
+                  "publisher": "키움증권",
+                  "url": "https://rreport.einfomax.co.kr/report/eqmzqiemlzggcqigcgxegeq.pdf",
+                  "date": "2026-11-26",
+                  "quote": "이 가정은 가격 인상 둔화에 그치면 유효하지만, 하락으로 돌아서 매출과 영업비용 레버리지까지 꺾이면 깨진다. 회사는 2027 년에도 인상(폭은 둔화)을 전망했고, 하락 시 대응을 묻는 질문에는 답하지 않았다.",
                   "verified": "ok",
                   "httpStatus": 200
                 }
               ]
-            }
-          ]
-        },
-        {
-          "id": "d3",
-          "what": "자체 기술(Dell-IP) 스토리지로의 제품 교체 — 남의 제품을 되파는 대신 자사 설계 제품 비중을 올리는 중",
-          "kind": "product",
-          "stage": "매출 발생 중",
-          "since": "",
-          "basis": [
+            },
             {
-              "id": "d3-b1",
-              "statement": "회사는 스토리지 매출 증가가 주로 자체 기술 스토리지 제품 수요와 가격 규율 덕분이라고 설명했다.",
+              "id": "d2-c3",
+              "statement": "키움증권은 재고가 294억 달러로 한 분기에 82억 달러 늘고 재고일수가 30일에서 62일로 길어진 점을 짚는다.",
               "evidence_level": "sourced",
               "sources": [
                 {
-                  "title": "델 테크놀로지스 10-Q 경영진 설명",
-                  "publisher": "델 테크놀로지스(SEC 공시)",
-                  "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000046/dell-20260731.htm",
-                  "date": "2026-09-08",
-                  "quote": "During the second quarter and first six months of Fiscal 2027, storage net revenue increased 26% and 17%, respectively, primarily due to growth in demand for our Dell-IP storage offerings and disciplined pricing.",
-                  "verified": "ok",
-                  "httpStatus": 200
-                }
-              ]
-            }
-          ],
-          "revenueImpact": [
-            {
-              "id": "d3-r1",
-              "statement": "3분기 스토리지 매출은 49억 달러로 24% 늘었다.",
-              "evidence_level": "sourced",
-              "sources": [
-                {
-                  "title": "델 테크놀로지스 3분기 실적 보도자료 (2026-11-24)",
-                  "publisher": "델 테크놀로지스(SEC 공시)",
-                  "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000050/exhibit991earnings8kq3fy27.htm",
-                  "date": "2026-11-24",
-                  "quote": "• Record third-quarter Storage revenue: $4.9 billion, up 24% year over year",
-                  "verified": "ok",
-                  "httpStatus": 200
-                }
-              ]
-            }
-          ],
-          "profitImpact": [
-            {
-              "id": "d3-p1",
-              "statement": "유진투자증권은 추론 작업이 늘며 스토리지 중요성이 커지는 가운데 자체 기술 스토리지로의 교체가 인프라 부문 영업이익률을 15%로 끌어올린 요인이라고 봤다.",
-              "evidence_level": "sourced",
-              "sources": [
-                {
-                  "title": "[델 테크놀로지스] 온프레미스 AI 의 관문",
-                  "publisher": "유진투자증권",
-                  "url": "https://rreport.einfomax.co.kr/report/eqllqiqlqlgmmxqgcgxegce.pdf",
-                  "date": "2026-09-07",
-                  "quote": "이에 더해 추론 워크로드의 KV 캐시 급증으로 인해 스토리지의 중요성이 상승하는 가운데, Dell-IP 기반 스토리지로의 믹스 전환이 이루어지는 중. AI 서버 외 매출까지 강세를 보이는 동시에 스토리지 믹스 개선이 이루어지며 ISG OPM은 15%로 전분기 대비 4%p 개선.",
-                  "verified": "ok",
-                  "httpStatus": 200
-                }
-              ]
-            }
-          ],
-          "expectedGrowth": [
-            {
-              "id": "d3-e1",
-              "statement": "회사는 데이터 증가가 스토리지 수요를 길게 만들어 줄 것으로 본다고 적었다.",
-              "evidence_level": "sourced",
-              "sources": [
-                {
-                  "title": "델 테크놀로지스 10-Q 경영진 설명",
-                  "publisher": "델 테크놀로지스(SEC 공시)",
-                  "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000046/dell-20260731.htm",
-                  "date": "2026-09-08",
-                  "quote": "We expect that growth in data will continue to generate long-term demand for our storage solutions and services.",
-                  "verified": "ok",
-                  "httpStatus": 200
-                }
-              ]
-            }
-          ],
-          "counter": [
-            {
-              "id": "d3-c1",
-              "statement": "회사는 스토리지 사업이 계절성을 타며 인프라 부문 실적에 영향을 줄 수 있다고 적었다.",
-              "evidence_level": "sourced",
-              "sources": [
-                {
-                  "title": "델 테크놀로지스 10-Q 경영진 설명",
-                  "publisher": "델 테크놀로지스(SEC 공시)",
-                  "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000046/dell-20260731.htm",
-                  "date": "2026-09-08",
-                  "quote": "Our storage business is subject to seasonal trends, which may continue to impact ISG results.",
+                  "title": "[델 테크놀로지스 (NYS:DELL)] 관건은 이익의 지속성, 메모리 가격에 달린 멀티플",
+                  "publisher": "키움증권",
+                  "url": "https://rreport.einfomax.co.kr/report/eqmzqiemlzggcqigcgxegeq.pdf",
+                  "date": "2026-11-26",
+                  "quote": "반면 재고는 $29.4B 로 한 분기에 $8.2B 늘어 전년의 4.2 배가 됐고, 재고일수는 30 일에서 62 일로 불어났다. 공급이 수요를 못 따라간다는 회사 설명과는 결이 다른 숫자다.",
                   "verified": "ok",
                   "httpStatus": 200
                 }
@@ -64731,16 +64786,16 @@ window.NDEEP_DATA = {
           ]
         }
       ],
-      "growthLink": "코드 33을 보면 순이익률은 6.8% → 7.8% → 8.8%로 세 분기 내리 올랐지만, 매출과 이익 증가율은 들쭉날쭉해 세 줄이 모두 오르지는 않았다. 회사는 매출 증가가 인프라 부문, 그중에서도 AI 전용 서버 때문이고 이익률 상승은 매출이 크게 늘면서 영업비용 비율이 내려간 덕이라고 직접 설명했다. 코드 33에 아직 안 들어간 10월 말 분기에는 매출이 103% 늘고 순이익이 매출의 10.3%까지 올라, 가속이 더 이어진 모습이다.",
+      "growthLink": "코드 33으로 보면 순이익률은 6.8% → 7.8% → 8.8%로 세 분기 연속 올랐지만, 매출 증가율은 39.5% → 87.5% → 57.7%로 계속 오르지는 않았다. 회사는 이 이익률 상승을 매출이 크게 늘어 영업비용률이 내려간 결과라고 적었고, 매출 증가 자체는 AI 최적화 서버가 끌었다고 설명한다. 즉 이익률 개선은 새 제품이 만든 매출 규모에서 나온 것이지 별도의 비용 절감 프로그램에서 나온 것이 아니다.",
       "quality": {
         "newProduct": [
           {
             "id": "q1-1",
-            "statement": "AI 인프라를 한 덩어리로 묶어 파는 Dell AI Factory를 7,500곳이 넘는 고객이 쓰고 있다고 회사가 밝혔다.",
+            "statement": "AI 학습·추론 전용 서버를 랙 단위로 묶어 파는 Dell AI Factory가 새 제품이고, 고객 수가 7,500곳을 넘었다고 회사는 밝혔다.",
             "evidence_level": "sourced",
             "sources": [
               {
-                "title": "델 테크놀로지스 3분기 실적 보도자료 (2026-11-24)",
+                "title": "델 테크놀로지스 실적 보도자료 (2026-11-24)",
                 "publisher": "델 테크놀로지스(SEC 공시)",
                 "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000050/exhibit991earnings8kq3fy27.htm",
                 "date": "2026-11-24",
@@ -64754,11 +64809,11 @@ window.NDEEP_DATA = {
         "marketShare": [
           {
             "id": "q2-1",
-            "statement": "최고재무책임자는 2분기에 회사의 강점을 써서 성장과 점유율 확대, 수익성, 현금 창출을 모두 끌어냈다고 말했다.",
+            "statement": "회사는 2분기에 자사 강점을 써서 성장과 점유율 확대, 수익성, 현금 창출을 함께 이뤘다고 밝혔지만 점유율 수치는 공시에 없다.",
             "evidence_level": "sourced",
             "sources": [
               {
-                "title": "델 테크놀로지스 2분기 실적 보도자료 (2026-09-01)",
+                "title": "델 테크놀로지스 실적 보도자료 (2026-09-01)",
                 "publisher": "델 테크놀로지스(SEC 공시)",
                 "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000039/exhibit991earnings8kq2fy27.htm",
                 "date": "2026-09-01",
@@ -64770,15 +64825,15 @@ window.NDEEP_DATA = {
           },
           {
             "id": "q2-2",
-            "statement": "유진투자증권은 AI Factory 누적 고객이 2분기 기준 6,500개사를 넘었고, 첫 3,200개를 모으는 데 8개 분기가 걸린 반면 이후 3,300개는 3개 분기 만에 늘었다고 집계했다.",
+            "statement": "PC 부문에서는 점유율 확대와 수익성의 균형을 전략으로 내세우고 있다고 경영진 설명에 적혀 있다.",
             "evidence_level": "sourced",
             "sources": [
               {
-                "title": "[델 테크놀로지스] 온프레미스 AI 의 관문",
-                "publisher": "유진투자증권",
-                "url": "https://rreport.einfomax.co.kr/report/eqllqiqlqlgmmxqgcgxegce.pdf",
-                "date": "2026-09-07",
-                "quote": "AI Factory 누적 고객 수는 2분기 기준 6,500개사를 돌파했는데, 첫 3,200개 확보에 8개 분기가 소요된 반면 이후 3,300개는 3개 분기 만에 추가. 경영진 또한 가속의 주체가 엔터프라이즈임을 명시.",
+                "title": "델 테크놀로지스 10-Q 경영진 설명",
+                "publisher": "델 테크놀로지스(SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000054/dell-20261030.htm",
+                "date": "2026-12-08",
+                "quote": "Our strategic focus is on driving share gain while balancing profitability across all segments, enhancing our product portfolio to address evolving customer needs, and expanding our presence across the broader PC ecosystem through branded peripherals.",
                 "verified": "ok",
                 "httpStatus": 200
               }
@@ -64788,15 +64843,15 @@ window.NDEEP_DATA = {
         "marketStructure": [
           {
             "id": "q3-1",
-            "statement": "유진투자증권은 델이 가중치가 공개된 AI 모델을 고객 서버에 바로 깔 수 있게 상품화한 유일한 서버 사업자라고 평가했다.",
+            "statement": "회사는 IT 인프라 시장을 변화가 빠르고 경쟁이 치열한 시장으로 쓰면서 자신의 규모와 포트폴리오를 강점으로 들 뿐, 소수 기업이 지배한다는 근거는 공시에 없다.",
             "evidence_level": "sourced",
             "sources": [
               {
-                "title": "[델 테크놀로지스] 온프레미스 AI 의 관문",
-                "publisher": "유진투자증권",
-                "url": "https://rreport.einfomax.co.kr/report/eqllqiqlqlgmmxqgcgxegce.pdf",
-                "date": "2026-09-07",
-                "quote": "델은 오픈웨이트 온프레미스 배포를 상품화한 유일한 서버 사업자로, 자체 IP 및 설계 역량으로 직접 아키텍처 설계가 어려운 네오클라우드·엔터프라이즈 고객 대응이 용이하다는 점도 AI Factory와의 시너지 요인.",
+                "title": "델 테크놀로지스 10-Q 경영진 설명",
+                "publisher": "델 테크놀로지스(SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000054/dell-20261030.htm",
+                "date": "2026-12-08",
+                "quote": "ISG — We expect that ISG will be influenced by the dynamic nature of the IT infrastructure market and the competitive landscape. With our extensive scale and market-leading solutions portfolio, we believe we are well-positioned to navigate these competitive dynamics and evolving technology trends to meet customer needs.",
                 "verified": "ok",
                 "httpStatus": 200
               }
@@ -64804,11 +64859,11 @@ window.NDEEP_DATA = {
           },
           {
             "id": "q3-2",
-            "statement": "회사는 랙 전체를 출하 전에 시험하고 배송 여섯 시간 안에 세워 주기 때문에 수주잔고가 더 빨리 매출로 바뀐다고 설명했다.",
+            "statement": "회사가 내세우는 차별점은 랙 전체를 출하 전에 시험하고 배송 6시간 안에 가동시켜 수주잔고를 더 빨리 매출로 바꾼다는 것이다.",
             "evidence_level": "sourced",
             "sources": [
               {
-                "title": "델 테크놀로지스 3분기 실적 보도자료 (2026-11-24)",
+                "title": "델 테크놀로지스 실적 보도자료 (2026-11-24)",
                 "publisher": "델 테크놀로지스(SEC 공시)",
                 "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000050/exhibit991earnings8kq3fy27.htm",
                 "date": "2026-11-24",
@@ -64828,27 +64883,27 @@ window.NDEEP_DATA = {
               {
                 "title": "델 테크놀로지스 10-Q 경영진 설명",
                 "publisher": "델 테크놀로지스(SEC 공시)",
-                "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000046/dell-20260731.htm",
-                "date": "2026-09-08",
-                "quote": "During the second quarter of Fiscal 2027, gross margin percentage and non-GAAP gross margin percentage increased 260 basis points to 20.9% and 240 basis points to 21.1%, respectively, driven by disciplined pricing.",
+                "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000054/dell-20261030.htm",
+                "date": "2026-12-08",
+                "quote": "During the third quarter of Fiscal 2027, product gross margin percentage and non-GAAP product gross margin percentage increased 400 basis points to 18.0% and 390 basis points to 18.2%, respectively. During the first nine months of Fiscal 2027, product gross margin percentage and non-GAAP product gross margin percentage increased 320 basis points to 16.5% and 310 basis points to 16.7%, respectively. The increases were primarily due to disciplined pricing, partially offset by a shift in mix towards our AI-optimized servers offerings.",
                 "verified": "ok",
                 "httpStatus": 200
               }
             ],
-            "statementOriginal": "회사는 2분기 매출총이익률이 20.9%로 260bp(0.01%p 단위) 올랐고 그 이유가 가격 규율이라고 적었다.",
+            "statementOriginal": "회사는 가격 규율 덕에 3분기 제품 매출총이익률이 400bp(0.01%p) 올라 18.0%가 됐고, AI 서버 비중 확대가 그 일부를 깎았다고 설명한다.",
             "stripped": true
           },
           {
             "id": "q4-2",
-            "statement": "회사는 마진율 압박을 가격 규율로 상쇄하면서 수익성과 성장을 함께 가져가겠다고 밝혔다.",
+            "statement": "회사는 부품 원가 상승이 회계연도 내내 이어질 것으로 보면서도 가격 규율을 지켜 수익성과 성장을 함께 잡겠다고 밝혔다.",
             "evidence_level": "sourced",
             "sources": [
               {
                 "title": "델 테크놀로지스 10-Q 경영진 설명",
                 "publisher": "델 테크놀로지스(SEC 공시)",
-                "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000046/dell-20260731.htm",
-                "date": "2026-09-08",
-                "quote": "We continue to monitor the rapidly evolving commodity supply environment and will leverage the agility and scale of our world-class supply chain as we seek to maintain disciplined pricing while balancing profitability and growth.",
+                "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000054/dell-20261030.htm",
+                "date": "2026-12-08",
+                "quote": "We expect the notable inflationary environment for component costs will persist throughout the remainder of Fiscal 2027. We continue to monitor the rapidly evolving commodity supply environment and will leverage the agility and scale of our world-class supply chain as we seek to maintain disciplined pricing while balancing profitability and growth.",
                 "verified": "ok",
                 "httpStatus": 200
               }
@@ -64858,15 +64913,15 @@ window.NDEEP_DATA = {
         "costProductivity": [
           {
             "id": "q5-1",
-            "statement": "최고재무책임자는 회사 기준 영업비용이 매출의 7%로 42년 역사상 가장 낮아졌다고 말했다.",
+            "statement": "최고재무책임자는 비GAAP(일회성을 뺀 회사 기준) 영업비용이 매출의 7%로 42년 회사 역사상 가장 낮아졌다고 밝혔다.",
             "evidence_level": "sourced",
             "sources": [
               {
-                "title": "델 테크놀로지스 3분기 실적 보도자료 (2026-11-24)",
+                "title": "델 테크놀로지스 실적 보도자료 (2026-11-24)",
                 "publisher": "델 테크놀로지스(SEC 공시)",
                 "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000050/exhibit991earnings8kq3fy27.htm",
                 "date": "2026-11-24",
-                "quote": "Operating expenses as a percentage of revenue continues to decline, while non-GAAP operating expenses fell to 7% of revenue, the lowest in our 42-year history.",
+                "quote": "Operating expenses as a percentage of revenue continues to decline, while non-GAAP operating expenses fell to 7% of revenue, the lowest in our 42-year history. We’ve continued to run the company more efficiently as we’ve grown, and that is driving higher profitability, even as AI servers become a larger part of our business.",
                 "verified": "ok",
                 "httpStatus": 200
               }
@@ -64874,15 +64929,15 @@ window.NDEEP_DATA = {
           },
           {
             "id": "q5-2",
-            "statement": "회사는 업무 현대화 작업이 영업비용 비율을 낮추는 데 일부 기여했다고 적었다.",
+            "statement": "회사는 조직 개편과 외부 채용 제한을 포함한 비용 관리와 업무 현대화를 계속하겠다고 적었다.",
             "evidence_level": "sourced",
             "sources": [
               {
                 "title": "델 테크놀로지스 10-Q 경영진 설명",
                 "publisher": "델 테크놀로지스(SEC 공시)",
-                "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000046/dell-20260731.htm",
-                "date": "2026-09-08",
-                "quote": "• Business modernization initiatives: We continue to prioritize ongoing modernization initiatives to achieve greater efficiencies and streamline our processes, while also continuing to make strategic investments designed to enable growth and innovation. These initiatives have partially contributed to a net reduction in our operating expense rate.",
+                "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000054/dell-20261030.htm",
+                "date": "2026-12-08",
+                "quote": "We remain committed to disciplined cost management in coordination with our ongoing business modernization initiatives, and expect to continue to scale operating expenses as we take targeted measures to manage costs, including employee reorganizations, limitation of external hiring, and other actions to align our investments with our strategic priorities and customer needs.",
                 "verified": "ok",
                 "httpStatus": 200
               }
@@ -64890,15 +64945,14 @@ window.NDEEP_DATA = {
           }
         ]
       },
-      "narrative": "델에서 새로운 것은 AI 전용 서버와 그것을 서버·스토리지·설치 서비스까지 묶어 파는 Dell AI Factory다. 3분기 AI 전용 서버 매출은 220억 달러로 1년 전보다 291% 늘었고, 7,500곳이 넘는 고객이 이 묶음을 깔고 있다. 더 중요한 변화는 AI 수요가 일반 장비로 번진 것으로, 범용 서버·네트워킹 매출이 150억 달러로 235% 늘었다. 이익에서는 인프라 부문 영업이익이 71억 달러로 308% 늘고 부문 영업이익률이 1년 전 12.4%에서 17.0%로 올라갔다. 다만 AI 전용 서버 자체 영업이익률은 한 자릿수 중반이라는 회사 언급을 근거로 키움증권은 영업이익 증가분의 80% 이상이 범용 서버와 스토리지 몫이라고 봤다 — 이익은 AI 서버 대수보다 값이 오른 일반 장비에서 나왔다는 뜻이다. 회사 전망(가이던스)은 FY27 연간 AI 전용 서버 매출 780억 달러(+216%)이고, 키움증권은 다음 회계연도 컨센서스 영업이익률이 11.1%로 내려가도 매출 성장으로 주당순이익은 14% 늘어난다고 적었다. 이 그림을 꺾을 수 있는 것은 먼저 수주다 — 새로 들어온 AI 수주가 2개 분기째 제자리이고 수주 대비 출하 비율은 3.7배에서 2.7배로 떨어졌다. 회사가 내놓은 4분기 전망도 인프라 부문 영업이익률 14.8%에 범용 서버 매출 직전 분기 대비 8% 감소로, 가격이 만든 이익이 한 번 쉬어 간다는 뜻이다. 회사 스스로 메모리 업체의 생산능력 한계로 부품값이 크게 올랐다고 공시했고, 지난 회계연도 전사 매출의 12%가 단일 고객에서 나올 만큼 쏠림도 있다.",
+      "narrative": "델의 새로운 동력은 둘이다. AI 학습·추론 전용 서버이고, 그 뒤를 따라온 전통 서버 교체 수요다. 3분기 AI 최적화 서버 매출은 220억 달러로 1년 전보다 291% 늘었고 회사 전체 매출은 103% 증가했으며, 분기 말 AI 수주잔고는 1,323억 달러, Dell AI Factory를 쓰는 고객은 7,500곳을 넘었다고 회사는 밝혔다. 전통 서버·네트워킹도 150억 달러로 235% 늘었는데, 회사는 이것이 판매 대수가 아니라 대당 가격이 올라 생긴 증가라고 설명한다. 이익 쪽에서는 서버·스토리지 부문 영업이익률이 17.0%로 올랐지만, 회사는 AI 서버 비중이 커져 매출총이익률 자체는 내려갔고 매출이 급증해 영업비용률이 더 크게 떨어진 덕이라고 적었다. 회사가 내놓은 전망은 2027회계연도 AI 최적화 서버 매출 780억 달러로 216% 증가이고, 신한투자증권은 같은 기간 서버·스토리지 부문 영업이익률이 14.5%로 개선될 것으로 본다. 꺾일 수 있는 자리는 세 군데다. AI 신규 수주가 602억 달러로 두 분기째 제자리라는 점, 회사가 직접 공시에 쓴 메모리 부품 원가의 큰 폭 상승, 그리고 294억 달러까지 불어난 재고다. 이익의 상당 부분이 가격에서 나온 만큼, 메모리 가격이 오름세를 멈추거나 내려가면 지금의 마진 그림은 다시 따져봐야 한다.",
       "watch": [
-        "새로 들어오는 AI 수주 금액 — 2개 분기째 제자리인 602억 달러 선을 넘는지, 수주 대비 출하 비율이 2.7배에서 더 떨어지는지",
-        "4분기 인프라 부문 영업이익률이 회사가 제시한 14.8%를 넘기는지 — 3분기에는 제시치를 크게 넘겨 17.0%가 나왔다",
-        "범용 서버 매출이 회사 전망대로 직전 분기 대비 8% 줄어드는 데 그치는지, 그리고 출하 대수가 다시 느는지",
-        "재고와 메모리 계약가 — 가격이 꺾이면 비싸게 쌓은 부품이 마진을 되돌릴 수 있다",
-        "2월 말 나올 다음 회계연도 가이던스가 컨센서스를 넘는지"
+        "4분기 AI 최적화 서버 매출이 회사 가이던스인 연간 780억 달러를 채우는지 — 못 채우면 수주잔고의 매출 전환 속도가 늦다는 뜻이다",
+        "AI 신규 수주가 602억 달러에서 다시 늘어나는지 — 세 분기째 제자리면 수요 정점 신호로 읽힌다",
+        "4분기 서버·스토리지 부문 영업이익률이 회사가 제시한 14.8%보다 높게 나오는지 — 넘으면 가격 전가가 아직 작동하는 것이다",
+        "재고 294억 달러와 재고일수 62일이 줄어드는지, 그리고 메모리 계약 가격이 하락으로 돌아서는지"
       ],
-      "sourceGap": "3분기 실적 발표 콜 원고는 기사 제목으로만 확인했고 원문을 읽지 못했다. 10월 말 분기의 10-Q 경영진 설명도 아직 없어 부문별 원인 설명은 7월 말 분기 기준이다.",
+      "sourceGap": "실적 발표 콜 원고(prepared remarks)와 발표 자료 원문은 받지 못해, 경영진 발언 인용은 실적 보도자료 안의 문장과 증권사 리포트가 전한 내용으로만 했다.",
       "factcheck": {
         "verdict": "pass",
         "removed": [],
@@ -64906,8 +64960,8 @@ window.NDEEP_DATA = {
       },
       "status": "done",
       "v": 2,
-      "researchedOn": "2026-12-01",
-      "asOf": "2026-11-24",
+      "researchedOn": "2026-12-17",
+      "asOf": "2026-12-08",
       "why": "새 공시",
       "docs": [
         {
@@ -64921,9 +64975,9 @@ window.NDEEP_DATA = {
           "filingDate": "2026-09-01"
         },
         {
-          "label": "10-Q 경영진 설명 (2026-09-08)",
-          "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000046/dell-20260731.htm",
-          "filingDate": "2026-09-08"
+          "label": "10-Q 경영진 설명 (2026-12-08)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000054/dell-20261030.htm",
+          "filingDate": "2026-12-08"
         }
       ],
       "code33": {
@@ -65002,9 +65056,9 @@ window.NDEEP_DATA = {
       ],
       "consensus": {
         "saleCy": 78.69,
-        "saleNy": 21.23,
-        "epsCy": 189.96,
-        "epsNy": 2.09
+        "saleNy": 22.01,
+        "epsCy": 190.05,
+        "epsNy": 2.06
       }
     },
     "SKHY": {
@@ -65553,40 +65607,43 @@ window.NDEEP_DATA = {
       }
     },
     "AMAT": {
+      "ticker": "AMAT",
+      "headline": "AI용 선단 장비와 DRAM·HBM 패키징 신제품이 매출 가속을 끌고, 서비스가 마진을 받친다",
+      "nVerdict": "충족",
       "drivers": [
         {
-          "what": "AI 데이터센터 투자가 만든 선단 로직·DRAM 장비 수요 — 메모리 고객의 DRAM 기술 전환 투자와 선단 파운드리·로직 투자가 동시에 늘고 있다",
-          "kind": "industry",
+          "what": "AI 칩을 만드는 선단 파운드리·로직 공정과 DRAM·HBM(고대역폭 메모리) 첨단 패키징을 겨냥한 신규 장비군",
+          "kind": "product",
           "stage": "이익 기여 중",
-          "since": "2026-05",
+          "since": "2026-08",
           "basis": [
             {
-              "id": "d1b1",
-              "statement": "회사 재무책임자는 2026년 5월 실적 보도자료에서 그동안 투자해 온 AI 수요가 이제 본격화됐다고 밝혔다.",
+              "id": "d1-b1",
+              "statement": "회사는 2026년 8월 DRAM 과 첨단 패키징 전용 신규 장비를 한꺼번에 내놨다.",
               "evidence_level": "sourced",
               "sources": [
                 {
-                  "title": "어플라이드 머티어리얼즈 실적 보도자료 (2026-05-14)",
+                  "title": "어플라이드 머티어리얼즈 실적 보도자료 (2026-08-13)",
                   "publisher": "어플라이드 머티어리얼즈 (SEC 공시)",
-                  "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026035071/exhibit991q22026earningsre.htm",
-                  "date": "2026-05-14",
-                  "quote": "“The growth in AI that Applied has been investing for is now in full force,” said Brice Hill, Senior Vice President and CFO.",
+                  "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026056699/exhibit991q32026earningsre.htm",
+                  "date": "2026-08-13",
+                  "quote": "Introduced six new chipmaking systems for DRAM and advanced packaging.",
                   "verified": "ok",
                   "httpStatus": 200
                 }
               ]
             },
             {
-              "id": "d1b2",
-              "statement": "회사는 10-Q 경영진 설명에서 메모리 고객의 지출 증가가 DRAM 기술 전환 투자 확대 때문이라고 적었고, 파운드리·로직 지출 증가는 선단 제조 기술 수요가 강해진 결과라고 적었다.",
+              "id": "d1-b2",
+              "statement": "그중 Producer Avila 2 PECVD 는 얇은 DRAM 칩을 쌓아 올리는 HBM 구조의 안정성을 높이는 장비다.",
               "evidence_level": "sourced",
               "sources": [
                 {
-                  "title": "어플라이드 머티어리얼즈 10-Q 경영진 설명",
+                  "title": "어플라이드 머티어리얼즈 실적 보도자료 (2026-08-13)",
                   "publisher": "어플라이드 머티어리얼즈 (SEC 공시)",
-                  "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026058235/amat-20260726.htm",
-                  "date": "2026-08-20",
-                  "quote": "The increase in foundry and logic customers’ spending for the three and nine months ended July 26, 2026 reflected stronger demand for leading-edge manufacturing technologies. ... Memory customers’ spending in the three and nine months ended July 26, 2026 was higher compared to the same periods in the prior year due to increased customer investments in DRAM technology transitions.",
+                  "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026056699/exhibit991q32026earningsre.htm",
+                  "date": "2026-08-13",
+                  "quote": "Producer™ Avila™ 2 PECVD: improves the mechanical stability of ultra-thin DRAM dies by depositing stress-balanced dielectric films around TSVs, enabling reliable stacking of 12, 16 and future high-layer-count HBM designs.",
                   "verified": "ok",
                   "httpStatus": 200
                 }
@@ -65595,48 +65652,32 @@ window.NDEEP_DATA = {
           ],
           "revenueImpact": [
             {
-              "id": "d1r1",
-              "statement": "반도체 장비 부문 매출이 70.4억 달러로 1년 전 55.6억 달러보다 27% 늘어 전체 매출의 77%를 차지했다.",
+              "id": "d1-r1",
+              "statement": "반도체 시스템 부문 2026 회계연도 4분기 매출은 79.96억 달러로 1년 전 48.79억 달러보다 늘었고, 그 안에서 DRAM 비중은 28%에서 33%로 커졌다.",
               "evidence_level": "sourced",
               "sources": [
                 {
-                  "title": "어플라이드 머티어리얼즈 10-Q 경영진 설명",
+                  "title": "어플라이드 머티어리얼즈 실적 보도자료 (2026-11-12)",
                   "publisher": "어플라이드 머티어리얼즈 (SEC 공시)",
-                  "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026058235/amat-20260726.htm",
-                  "date": "2026-08-20",
-                  "quote": "Semiconductor Systems | $ | 7,040 | 77 | % | $ | 5,564 | 76 | % | 27 | % | $ | 18,146 | 75 | % | $ | 16,562 | 77 | % | 10 | % |",
+                  "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026073360/exhibit991q42026earningsre.htm",
+                  "date": "2026-11-12",
+                  "quote": "Revenue | $ | 7,996 | $ | 4,879 | $ | 26,142 | $ | 21,441 | \nFoundry and logic | 58 | % | 66 | % | 63 | % | 68 | % | \nDRAM | 33 | % | 28 | % | 30 | % | 26 | % |",
                   "verified": "ok",
                   "httpStatus": 200
                 }
               ]
             },
             {
-              "id": "d1r2",
-              "statement": "반도체 장비 매출에서 DRAM 비중이 26%로 1년 전 22%에서 올랐고, 파운드리·로직 비중은 69%에서 67%로 내려갔다.",
+              "id": "d1-r2",
+              "statement": "회사는 매출 증가의 원인으로 선단 제조 기술에 대한 파운드리·로직 고객의 지출 증가와 DRAM 기술 전환 투자 확대를 직접 들었고, 구형 로직 장비 수요는 줄었다고 적었다.",
               "evidence_level": "sourced",
               "sources": [
                 {
-                  "title": "어플라이드 머티어리얼즈 실적 보도자료 (2026-08-13)",
+                  "title": "어플라이드 머티어리얼즈 10-K 경영진 설명 (2026-12-11)",
                   "publisher": "어플라이드 머티어리얼즈 (SEC 공시)",
-                  "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026056699/exhibit991q32026earningsre.htm",
-                  "date": "2026-08-13",
-                  "quote": "Foundry, logic and other | 67 | % | 69 | % | \nDRAM | 26 | % | 22 | % | \nFlash memory | 7 | % | 9 | % |",
-                  "verified": "ok",
-                  "httpStatus": 200
-                }
-              ]
-            },
-            {
-              "id": "d1r3",
-              "statement": "미국 매출은 13.7억 달러로 1년 전보다 100% 늘었고 유럽은 4.8억 달러로 202% 늘어, 아시아 밖 지역이 증가분의 상당 부분을 만들었다.",
-              "evidence_level": "sourced",
-              "sources": [
-                {
-                  "title": "어플라이드 머티어리얼즈 10-Q 경영진 설명",
-                  "publisher": "어플라이드 머티어리얼즈 (SEC 공시)",
-                  "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026058235/amat-20260726.htm",
-                  "date": "2026-08-20",
-                  "quote": "United States | $ | 1,367 | 15 | % | $ | 683 | 9 | % | 100 | % | $ | 2,964 | 12 | % | $ | 2,408 | 11 | % | 23 | % | \nEurope | $ | 483 | 5 | % | $ | 160 | 2 | % | 202 | % | $ | 1,051 | 4 | % | $ | 742 | 4 | % | 42 | % |",
+                  "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026078645/amat-20261025.htm",
+                  "date": "2026-12-11",
+                  "quote": "The increase in foundry and logic customers’ spending reflected stronger demand for leading-edge manufacturing technologies, partially offset by lower customer demand for trailing-edge logic systems. Memory customers’ spending was higher compared to the prior year primarily due to increased customer investments in DRAM technology transitions.",
                   "verified": "ok",
                   "httpStatus": 200
                 }
@@ -65645,32 +65686,32 @@ window.NDEEP_DATA = {
           ],
           "profitImpact": [
             {
-              "id": "d1p1",
-              "statement": "반도체 장비 부문 영업이익률이 37.7%로 1년 전 33.0%에서 올랐다.",
+              "id": "d1-p1",
+              "statement": "반도체 시스템 부문 영업이익률은 2026 회계연도 4분기 38.8%로 1년 전 29.3%에서 올라갔다.",
               "evidence_level": "sourced",
               "sources": [
                 {
-                  "title": "어플라이드 머티어리얼즈 실적 보도자료 (2026-08-13)",
+                  "title": "어플라이드 머티어리얼즈 실적 보도자료 (2026-11-12)",
                   "publisher": "어플라이드 머티어리얼즈 (SEC 공시)",
-                  "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026056699/exhibit991q32026earningsre.htm",
-                  "date": "2026-08-13",
-                  "quote": "Revenue | $ | 7,040 | $ | 5,564 | \nGross margin | 55.3 | % | 53.4 | % | \nOperating income | $ | 2,657 | $ | 1,837 | \nOperating margin | 37.7 | % | 33.0 | % |",
+                  "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026073360/exhibit991q42026earningsre.htm",
+                  "date": "2026-11-12",
+                  "quote": "Gross margin | 55.0 | % | 52.7 | % | 54.9 | % | 53.2 | % | \nOperating income | $ | 3,101 | $ | 1,430 | $ | 9,277 | $ | 6,909 | \nOperating margin | 38.8 | % | 29.3 | % | 35.5 | % | 32.2 | % |",
                   "verified": "ok",
                   "httpStatus": 200
                 }
               ]
             },
             {
-              "id": "d1p2",
-              "statement": "회사는 이 이익률 개선의 원인으로 매출 증가, 제품 구성 변화, 평균판매단가 상승, 재료·제조 원가 하락을 들었고 연구개발비 증가가 일부를 상쇄했다고 적었다.",
+              "id": "d1-p2",
+              "statement": "회사는 이 부문 영업이익이 늘어난 이유로 매출 증가와 평균판매가격 인상, 재료·제조원가 하락을 들었고, 연구개발비 증가와 수출 규제 관련 합의금이 일부를 깎았다고 설명했다.",
               "evidence_level": "sourced",
               "sources": [
                 {
-                  "title": "어플라이드 머티어리얼즈 10-Q 경영진 설명",
+                  "title": "어플라이드 머티어리얼즈 10-K 경영진 설명 (2026-12-11)",
                   "publisher": "어플라이드 머티어리얼즈 (SEC 공시)",
-                  "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026058235/amat-20260726.htm",
-                  "date": "2026-08-20",
-                  "quote": "Semiconductor Systems’ operating margin for the three months ended July 26, 2026 increased compared to the same period in the prior year primarily driven by higher revenue, favorable changes in product mix, increases in average selling prices and lower material and manufacturing costs, partially offset by increased RD&E expenses.",
+                  "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026078645/amat-20261025.htm",
+                  "date": "2026-12-11",
+                  "quote": "Semiconductor Systems’ operating income for fiscal 2026 increased compared to the prior year primarily driven by higher revenue, increases in average selling prices and lower material and manufacturing costs, partially offset by increased RD&E expenses and a legal settlement charge related to a previously disclosed export controls compliance matter.",
                   "verified": "ok",
                   "httpStatus": 200
                 }
@@ -65679,48 +65720,48 @@ window.NDEEP_DATA = {
           ],
           "expectedGrowth": [
             {
-              "id": "d1e1",
-              "statement": "회사 가이던스(회사가 내놓은 전망)는 2026 회계연도 4분기 매출 102.5억 달러(±5억 달러), 비GAAP(일회성을 뺀 회사 기준) 주당순이익 4.02달러다.",
+              "id": "d1-e1",
+              "statement": "회사 CEO 는 캘린더 2026년에 반도체 시스템 사업을 40% 넘게 키우는 경로에 있다고 밝혔다.",
               "evidence_level": "sourced",
               "sources": [
                 {
-                  "title": "어플라이드 머티어리얼즈 실적 보도자료 (2026-08-13)",
+                  "title": "어플라이드 머티어리얼즈 실적 보도자료 (2026-11-12)",
                   "publisher": "어플라이드 머티어리얼즈 (SEC 공시)",
-                  "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026056699/exhibit991q32026earningsre.htm",
-                  "date": "2026-08-13",
-                  "quote": "Total revenue | $ | 10,250 | +/- | $ | 500 | \nNon-GAAP diluted EPS | $ | 4.02 | +/- | $ | 0.20 |",
+                  "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026073360/exhibit991q42026earningsre.htm",
+                  "date": "2026-11-12",
+                  "quote": "“Applied Materials delivered record results in fiscal 2026, and we are on track to grow our Semiconductor Systems business more than 40 percent in our calendar 2026,” said Gary Dickerson, President and CEO.",
                   "verified": "ok",
                   "httpStatus": 200
                 }
               ]
             },
             {
-              "id": "d1e2",
-              "statement": "회사 최고경영자는 2026년 5월에 반도체 장비 사업이 달력연도 2026년에 30% 넘게 성장할 것으로 본다고 밝혔다.",
+              "id": "d1-e2",
+              "statement": "회사 가이던스(회사가 내놓은 전망)는 2027 회계연도 1분기 매출 111억 달러(±5억 달러), 비GAAP 주당순이익 4.35달러(±0.20달러)다.",
               "evidence_level": "sourced",
               "sources": [
                 {
-                  "title": "어플라이드 머티어리얼즈 실적 보도자료 (2026-05-14)",
+                  "title": "어플라이드 머티어리얼즈 실적 보도자료 (2026-11-12)",
                   "publisher": "어플라이드 머티어리얼즈 (SEC 공시)",
-                  "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026035071/exhibit991q22026earningsre.htm",
-                  "date": "2026-05-14",
-                  "quote": "“Applied Materials delivered record quarterly performance, and we now expect our semiconductor equipment business to grow more than 30 percent in calendar 2026,” said Gary Dickerson, President and CEO.",
+                  "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026073360/exhibit991q42026earningsre.htm",
+                  "date": "2026-11-12",
+                  "quote": "Total revenue | $ | 11,100 | +/- | $ | 500 | \nNon-GAAP diluted EPS | $ | 4.35 | +/- | $ | 0.20 |",
                   "verified": "ok",
                   "httpStatus": 200
                 }
               ]
             },
             {
-              "id": "d1e3",
-              "statement": "회사 최고경영자는 2026년 8월에 반도체 장비 부문 매출 기대치를 또 올렸고, 고객에게서 받은 수요 가시성을 근거로 2027년에도 강한 성장을 예상한다고 밝혔다.",
+              "id": "d1-e3",
+              "statement": "한화투자증권은 회사 전망을 전하며 캘린더 2026년 어드밴스드 패키징 매출이 70% 이상, 광학 계측·검사(PDC) 매출이 50% 이상 늘 것으로 적었다.",
               "evidence_level": "sourced",
               "sources": [
                 {
-                  "title": "어플라이드 머티어리얼즈 실적 보도자료 (2026-08-13)",
-                  "publisher": "어플라이드 머티어리얼즈 (SEC 공시)",
-                  "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026056699/exhibit991q32026earningsre.htm",
-                  "date": "2026-08-13",
-                  "quote": "As the rapid global adoption of AI drives unprecedented demand for our materials engineering solutions, we are further raising our Semiconductor Systems revenue expectations for calendar 2026 and are confident we will grow faster than the market this year. Based on the increased demand visibility we are receiving from our customers, we expect another strong growth year for Applied Materials in 2027.",
+                  "title": "[어플라이드 머티어리얼즈 (NAS:AMAT)] Earnings Flash",
+                  "publisher": "한화투자증권",
+                  "url": "https://rreport.einfomax.co.kr/report/eqlxxlicgcxgcligcgxegeq.pdf",
+                  "date": "2026-08-14",
+                  "quote": "- CY 2026 어드밴스드 패키징 70% 이상, *PDC 매출 50% 이상 성장 전망",
                   "verified": "ok",
                   "httpStatus": 200
                 }
@@ -65729,32 +65770,48 @@ window.NDEEP_DATA = {
           ],
           "counter": [
             {
-              "id": "d1c1",
-              "statement": "중국 매출은 25.1억 달러로 1년 전보다 2% 줄었고 전체 비중이 35%에서 28%로 낮아졌다.",
+              "id": "d1-c1",
+              "statement": "한화투자증권은 저마진 디스플레이 매출 증가와 인력 확충 비용 때문에 수익성 개선이 완만할 것으로 봤다.",
               "evidence_level": "sourced",
               "sources": [
                 {
-                  "title": "어플라이드 머티어리얼즈 10-Q 경영진 설명",
-                  "publisher": "어플라이드 머티어리얼즈 (SEC 공시)",
-                  "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026058235/amat-20260726.htm",
-                  "date": "2026-08-20",
-                  "quote": "China | $ | 2,506 | 28 | % | $ | 2,548 | 35 | % | (2) | % | $ | 6,688 | 28 | % | $ | 6,565 | 30 | % | 2 | % |",
+                  "title": "[어플라이드 머티어리얼즈 (NAS:AMAT)] Earnings Flash",
+                  "publisher": "한화투자증권",
+                  "url": "https://rreport.einfomax.co.kr/report/eqlxxlicgcxgcligcgxegeq.pdf",
+                  "date": "2026-08-14",
+                  "quote": "- 4분기 GPM QoQ 보합 전망. 상대적으로 저마진인 디스플레이 매출 증가와 인력 확충에 따른 비용 증가가 주요 원인. 향후에도 인력 확충이 이어져 수익성 개선은 완만할 전망",
                   "verified": "ok",
                   "httpStatus": 200
                 }
               ]
             },
             {
-              "id": "d1c2",
-              "statement": "회사는 미국 정부의 수출 규제가 중국 고객에게 일부 제품·서비스를 공급할 능력을 제한해 왔고 규제가 계속 추가되고 있다고 적었다.",
+              "id": "d1-c2",
+              "statement": "매출의 27%가 중국에서 나오는데, 미국의 대중국 수출 규제가 중국 고객에 대한 제품·서비스 공급을 제한해 왔다고 회사는 밝혔다.",
               "evidence_level": "sourced",
               "sources": [
                 {
-                  "title": "어플라이드 머티어리얼즈 10-Q 경영진 설명",
+                  "title": "어플라이드 머티어리얼즈 10-K 경영진 설명 (2026-12-11)",
                   "publisher": "어플라이드 머티어리얼즈 (SEC 공시)",
-                  "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026058235/amat-20260726.htm",
-                  "date": "2026-08-20",
-                  "quote": "The United States government has implemented export regulations for U.S. semiconductor technology sold or provided to customers in China, which have limited our ability to provide certain products and services to customers in China, over the past several years. The U.S. government continues to issue new export licensing requirements, and additional updates and other requirements that have had the effect of further limiting our ability to provide certain products and services to customers outside the U.S., including in China.",
+                  "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026078645/amat-20261025.htm",
+                  "date": "2026-12-11",
+                  "quote": "China | $ | 9,330 | 27% | $ | 8,529 | 30% | 9 | % | \nThe United States government has implemented export regulations for U.S. semiconductor technology sold or provided to customers in China, which have limited our ability to provide certain products and services to customers in China, over the past several years.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1-c3",
+              "statement": "한화투자증권은 캘린더 2027년 장비 출하량이 고객사가 얼마나 빨리 클린룸을 확보하는지에 좌우될 것으로 봤다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "[어플라이드 머티어리얼즈 (NAS:AMAT)] Earnings Flash",
+                  "publisher": "한화투자증권",
+                  "url": "https://rreport.einfomax.co.kr/report/eqlxxlicgcxgcligcgxegeq.pdf",
+                  "date": "2026-08-14",
+                  "quote": "- CY 2027 장비 출하량은 고객사들이 얼마나 빠르게 클린룸을 확보하는지에 좌우될 것으로 예상",
                   "verified": "ok",
                   "httpStatus": 200
                 }
@@ -65763,14 +65820,158 @@ window.NDEEP_DATA = {
           ]
         },
         {
-          "what": "DRAM·첨단 패키징 전용 신장비 여섯 종과 전자빔 계측·결함검사 신제품 — Centura Prime Epi, Opta Quad CMP, Nokota VMax 2 ECD, Producer Avila 2 PECVD, VeritySEM 7AP, SEMVision G7AP",
+          "what": "장비 설치 뒤 유지·보수와 부품을 맡는 서비스 부문(AGS)의 구독형 장기계약 전환과 2030년 목표 제시",
+          "kind": "service",
+          "stage": "이익 기여 중",
+          "since": "2026-10",
+          "basis": [
+            {
+              "id": "d2-b1",
+              "statement": "회사는 서비스·부품 사업을 구독 계약 모델로 옮겨 매출을 더 예측 가능하게 만들겠다고 밝혔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "어플라이드 머티어리얼즈 10-K 경영진 설명 (2026-12-11)",
+                  "publisher": "어플라이드 머티어리얼즈 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026078645/amat-20261025.htm",
+                  "date": "2026-12-11",
+                  "quote": "Our strategy is to continue to shift the AGS’ service and spares business to a subscription agreement model, improving customer factory performance and optimizing operating costs, and providing us a more predictable revenue stream.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d2-b2",
+              "statement": "회사는 투자자설명회에서 서비스·전자빔 부문의 중장기 목표를 새로 내놨다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "[어플라이드 머티어리얼즈 (NAS:AMAT)] 서비스·전자빔 부문 2030년 목표 제시",
+                  "publisher": "대신증권",
+                  "url": "https://rreport.einfomax.co.kr/report/eqmemigmqczqqlmgcgxegeq.pdf",
+                  "date": "2026-10-14",
+                  "quote": "어플라이드 머티어리얼즈가 투자자설명회에서 2026 년 서비스 부문(AGS) 매출이 전년 대비 20%를 넘는 속도로 늘고, 2030 년에는 120 억 달러를 웃돌 것이라는 중장기 목표를 내놨다.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "revenueImpact": [
+            {
+              "id": "d2-r1",
+              "statement": "서비스 부문 매출은 2026 회계연도 69.01억 달러로 1년 전보다 20% 늘었고, 회사는 장기 서비스 계약 매출과 부품 지출 증가를 원인으로 들었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "어플라이드 머티어리얼즈 10-K 경영진 설명 (2026-12-11)",
+                  "publisher": "어플라이드 머티어리얼즈 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026078645/amat-20261025.htm",
+                  "date": "2026-12-11",
+                  "quote": "Applied Global Services | 6,901 | 20% | 5,742 | 20% | 20 | % | \nAGS revenue in fiscal 2026 increased compared to the prior year primarily due to higher long-term service agreement revenue and higher customer spending on spares.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "profitImpact": [
+            {
+              "id": "d2-p1",
+              "statement": "서비스 부문 영업이익률은 2026 회계연도 29.5%로 1년 전 26.9%에서 올랐다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "어플라이드 머티어리얼즈 실적 보도자료 (2026-11-12)",
+                  "publisher": "어플라이드 머티어리얼즈 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026073360/exhibit991q42026earningsre.htm",
+                  "date": "2026-11-12",
+                  "quote": "Revenue | $ | 1,896 | $ | 1,506 | $ | 6,901 | $ | 5,742 | \nGross margin | 35.1 | % | 34.1 | % | 35.0 | % | 33.5 | % | \nOperating margin | 30.5 | % | 28.8 | % | 29.5 | % | 26.9 | % |",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d2-p2",
+              "statement": "한화투자증권은 AI 와 창고 자동화를 통한 효율화로 서비스 부문 영업이익률이 30.1%까지 올랐다고 적었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "[어플라이드 머티어리얼즈 (NAS:AMAT)] Earnings Flash",
+                  "publisher": "한화투자증권",
+                  "url": "https://rreport.einfomax.co.kr/report/eqlxxlicgcxgcligcgxegeq.pdf",
+                  "date": "2026-08-14",
+                  "quote": "- *AGS 부문 매출액 17.8억 달러(YoY +21.7%). AI 및 창고 자동화를 통한 효율화로 영업이익률 30.1%(YoY +2.8%p) 까지 상승",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "expectedGrowth": [
+            {
+              "id": "d2-e1",
+              "statement": "대신증권은 회사가 2030년 서비스 매출 120억 달러 초과와 비GAAP 매출총이익률 54%·영업이익률 40%를 목표로 제시했다고 전했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "[어플라이드 머티어리얼즈 (NAS:AMAT)] 서비스·전자빔 부문 2030년 목표 제시",
+                  "publisher": "대신증권",
+                  "url": "https://rreport.einfomax.co.kr/report/eqmemigmqczqqlmgcgxegeq.pdf",
+                  "date": "2026-10-14",
+                  "quote": "어플라이드 머티어리얼즈가 투자자설명회에서 2026 년 서비스 부문(AGS) 매출이 전년 대비 20%를 넘는 속도로 늘고, 2030 년에는 120 억 달러를 웃돌 것이라는 중장기 목표를 내놨다. 전자빔(e-beam) 계측·검사 장비 포트폴리오만으로도 2026 년 매출 20 억 달러를 낼 것으로 제시했고, 2030 년 non-GAAP 매출총이익률 54%·영업이익률 40%라는 장기 수익성 목표도 함께 걸었다.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "counter": [
+            {
+              "id": "d2-c1",
+              "statement": "대신증권은 2030년 목표가 지금보다 매출총이익률 3.6%포인트·영업이익률 6.0%포인트 높아 램프업 비용 부담을 어떻게 흡수하느냐가 관건이라고 봤다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "[어플라이드 머티어리얼즈 (NAS:AMAT)] 서비스·전자빔 부문 2030년 목표 제시",
+                  "publisher": "대신증권",
+                  "url": "https://rreport.einfomax.co.kr/report/eqmemigmqczqqlmgcgxegeq.pdf",
+                  "date": "2026-10-14",
+                  "quote": "다만 54%·40%라는 2030 년 목표는 현재 수준보다 각각 3.6%포인트, 6.0%포인트 높아 매출총이익률 가이던스가 횡보할 수 있다는 최근 애널리스트 질의와 맞물려, 램프업 비용 부담을 어떻게 흡수하느냐가 관전 포인트로 남는다.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "what": "전자빔(e-beam) 계측·검사 장비군 — VeritySEM 20·7AP 와 SEMVision G7AP 로 고NA EUV 와 첨단 패키징 검사까지 확장",
           "kind": "product",
-          "stage": "출시",
+          "stage": "매출 발생 중",
           "since": "2026-08",
           "basis": [
             {
-              "id": "d2b1",
-              "statement": "회사는 2026년 8월 실적 보도자료에서 DRAM 과 첨단 패키징용 신장비 여섯 종을 내놨다고 밝혔다.",
+              "id": "d3-b1",
+              "statement": "회사는 고NA EUV 공정의 패턴 계측을 겨냥한 전자빔 계측 장비 VeritySEM 20 을 새로 내놨다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "어플라이드 머티어리얼즈 실적 보도자료 (2026-11-12)",
+                  "publisher": "어플라이드 머티어리얼즈 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026073360/exhibit991q42026earningsre.htm",
+                  "date": "2026-11-12",
+                  "quote": "Introduced the VeritySEM™ 20 metrology system, a next-generation critical dimension scanning electron microscope (CD-SEM). The VeritySEM 20 system is engineered to address the patterning control challenges of high-NA EUV by using advanced eBeam metrology innovations and AI-driven process efficiencies to accurately measure thinner photoresists, support tighter process windows and enable faster recipe creation.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d3-b2",
+              "statement": "앞서 2026년 8월에는 전자빔 결함 분석 장비 SEMVision G7AP 로 첨단 패키징 검사까지 영역을 넓혔다.",
               "evidence_level": "sourced",
               "sources": [
                 {
@@ -65778,39 +65979,7 @@ window.NDEEP_DATA = {
                   "publisher": "어플라이드 머티어리얼즈 (SEC 공시)",
                   "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026056699/exhibit991q32026earningsre.htm",
                   "date": "2026-08-13",
-                  "quote": "• Introduced six new chipmaking systems for DRAM and advanced packaging.",
-                  "verified": "ok",
-                  "httpStatus": 200
-                }
-              ]
-            },
-            {
-              "id": "d2b2",
-              "statement": "신제품은 고대역폭 메모리(HBM) 적층과 하이브리드 본딩을 겨냥한다 — Producer Avila 2 PECVD 는 얇은 DRAM 칩의 기계적 안정성을 높여 고단 적층을 가능하게 하고, VeritySEM 7AP 는 휘어진 기판의 미세 치수를 광학 장비보다 훨씬 정밀하게 잰다고 회사가 설명했다.",
-              "evidence_level": "sourced",
-              "sources": [
-                {
-                  "title": "어플라이드 머티어리얼즈 실적 보도자료 (2026-08-13)",
-                  "publisher": "어플라이드 머티어리얼즈 (SEC 공시)",
-                  "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026056699/exhibit991q32026earningsre.htm",
-                  "date": "2026-08-13",
-                  "quote": "• Producer™ Avila™ 2 PECVD: improves the mechanical stability of ultra-thin DRAM dies by depositing stress-balanced dielectric films around TSVs, enabling reliable stacking of 12, 16 and future high-layer-count HBM designs.\n• VeritySEM™ 7AP Metrology: critical dimension eBeam metrology enables precise measurement of features on thick, heterogeneous and highly warped substrates common in HBM and chiplet architectures.",
-                  "verified": "ok",
-                  "httpStatus": 200
-                }
-              ]
-            },
-            {
-              "id": "d2b3",
-              "statement": "앞선 2026년 5월에는 3D 게이트올어라운드 트랜지스터용 신장비(Precision Selective Nitride PECVD, Trillium ALD)를 내놨다.",
-              "evidence_level": "sourced",
-              "sources": [
-                {
-                  "title": "어플라이드 머티어리얼즈 실적 보도자료 (2026-05-14)",
-                  "publisher": "어플라이드 머티어리얼즈 (SEC 공시)",
-                  "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026035071/exhibit991q22026earningsre.htm",
-                  "date": "2026-05-14",
-                  "quote": "• Introduced chip-making systems designed to create the smallest atomic-scale features in 3D Gate-All-Around transistors for the world’s most advanced logic chips.",
+                  "quote": "SEMVision™ G7AP Defect Analysis: extends Applied’s leadership in eBeam defect analysis into advanced packaging, enabling high-resolution defect review and automated classification across silicon, organic and glass substrates.",
                   "verified": "ok",
                   "httpStatus": 200
                 }
@@ -65818,68 +65987,19 @@ window.NDEEP_DATA = {
             }
           ],
           "revenueImpact": [],
-          "profitImpact": [
-            {
-              "id": "d2p1",
-              "statement": "한화증권은 매출총이익률이 50.4%로 13개 분기 연속 개선됐고, 신제품뿐 아니라 기존 제품에서도 가격과 마진이 올랐다고 적었다.",
-              "evidence_level": "sourced",
-              "sources": [
-                {
-                  "title": "[어플라이드 머티어리얼즈 (NAS:AMAT)] Earnings Flash",
-                  "publisher": "한화증권",
-                  "url": "https://rreport.einfomax.co.kr/report/eqlxxlicgcxgcligcgxeeeg.pdf",
-                  "date": "2026-08-14",
-                  "quote": "- 매출총이익률은 50.4%(YoY +1.5%)로 13개 분기 연속 개선. 신제품뿐 아니라 기존 제품에서도 가격 및 마진 상승",
-                  "verified": "ok",
-                  "httpStatus": 200
-                }
-              ]
-            },
-            {
-              "id": "d2p2",
-              "statement": "회사 재무책임자는 매출총이익률이 13개 분기 연속으로 1년 전보다 개선됐고, 이는 더 나은 칩·장비·공장 수익을 가능하게 해 만들어 내는 가치가 커진 결과라고 밝혔다.",
-              "evidence_level": "sourced",
-              "sources": [
-                {
-                  "title": "어플라이드 머티어리얼즈 실적 보도자료 (2026-08-13)",
-                  "publisher": "어플라이드 머티어리얼즈 (SEC 공시)",
-                  "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026056699/exhibit991q32026earningsre.htm",
-                  "date": "2026-08-13",
-                  "quote": "“Applied Materials achieved its 13th consecutive quarter of year-over-year gross margin expansion, demonstrating the increasing value we create by enabling better chips, systems and fab returns,” said Brice Hill, Senior Vice President and CFO.",
-                  "verified": "ok",
-                  "httpStatus": 200
-                }
-              ]
-            }
-          ],
+          "profitImpact": [],
           "expectedGrowth": [
             {
-              "id": "d2e1",
-              "statement": "대신증권은 전자빔 장비만으로 2026년 매출 20억 달러를 전망했다.",
+              "id": "d3-e1",
+              "statement": "대신증권은 회사가 전자빔 계측·검사 장비만으로 2026년 매출 20억 달러를 낼 것으로 제시했다고 전했다.",
               "evidence_level": "sourced",
               "sources": [
                 {
-                  "title": "[어플라이드 머티어리얼즈 (NAS:AMAT)] [Issue & News] 서비스·전자빔 부문 2030년 목표 제시",
+                  "title": "[어플라이드 머티어리얼즈 (NAS:AMAT)] 서비스·전자빔 부문 2030년 목표 제시",
                   "publisher": "대신증권",
-                  "url": "https://rreport.einfomax.co.kr/report/eqmemigmqczqqlmgcgxeeeg.pdf",
+                  "url": "https://rreport.einfomax.co.kr/report/eqmemigmqczqqlmgcgxegeq.pdf",
                   "date": "2026-10-14",
-                  "quote": "- 2030년 서비스 매출 120억 달러·마진 54%/40% 목표 제시- 전자빔 장비만 2026년 매출 20억 달러 전망- 밸류에이션 선반영 가능성 커 주가 반응은 제한적",
-                  "verified": "ok",
-                  "httpStatus": 200
-                }
-              ]
-            },
-            {
-              "id": "d2e2",
-              "statement": "회사 재무책임자는 하반기에도 특히 DRAM 과 선단 파운드리·로직, 첨단 패키징에서 매출이 강하게 늘 것으로 보며, 10년 말까지의 예상 수요에 맞춰 생산능력 투자를 더 한다고 밝혔다.",
-              "evidence_level": "sourced",
-              "sources": [
-                {
-                  "title": "어플라이드 머티어리얼즈 실적 보도자료 (2026-08-13)",
-                  "publisher": "어플라이드 머티어리얼즈 (SEC 공시)",
-                  "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026056699/exhibit991q32026earningsre.htm",
-                  "date": "2026-08-13",
-                  "quote": "We expect continued strong revenue growth in the second half of the calendar year, particularly in DRAM as well as leading-edge foundry-logic and advanced packaging. Looking further ahead, we are making additional manufacturing capacity investments to support projected demand through the end of the decade.",
+                  "quote": "전자빔(e-beam) 계측·검사 장비 포트폴리오만으로도 2026 년 매출 20 억 달러를 낼 것으로 제시했고, 2030 년 non-GAAP 매출총이익률 54%·영업이익률 40%라는 장기 수익성 목표도 함께 걸었다.",
                   "verified": "ok",
                   "httpStatus": 200
                 }
@@ -65888,176 +66008,16 @@ window.NDEEP_DATA = {
           ],
           "counter": [
             {
-              "id": "d2c1",
-              "statement": "한화증권은 램리서치·KLA 실적 발표로 시장 기대치가 이미 높아졌고 마진 개선이 늦어질 전망이라고 적었다.",
+              "id": "d3-c1",
+              "statement": "회사는 새로 개발한 제품이 시장에서 받아들여질지와 고객이 소수에 몰려 있다는 점을 실적이 달라질 수 있는 요인으로 공시에 적었다.",
               "evidence_level": "sourced",
               "sources": [
                 {
-                  "title": "[어플라이드 머티어리얼즈 (NAS:AMAT)] Earnings Flash",
-                  "publisher": "한화증권",
-                  "url": "https://rreport.einfomax.co.kr/report/eqlxxlicgcxgcligcgxeeeg.pdf",
-                  "date": "2026-08-14",
-                  "quote": "- Lam Research, KLA 실적발표로 이미 높아진 시장 기대치와 마진 개선 지연 전망으로 시간 외 -5%",
-                  "verified": "ok",
-                  "httpStatus": 200
-                }
-              ]
-            },
-            {
-              "id": "d2c2",
-              "statement": "디스플레이 등 신규 영역이 묶인 Other 부문은 영업손실이 1.18억 달러로 1년 전 0.04억 달러에서 커졌다.",
-              "evidence_level": "sourced",
-              "sources": [
-                {
-                  "title": "어플라이드 머티어리얼즈 실적 보도자료 (2026-08-13)",
+                  "title": "어플라이드 머티어리얼즈 실적 보도자료 (2026-11-12)",
                   "publisher": "어플라이드 머티어리얼즈 (SEC 공시)",
-                  "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026056699/exhibit991q32026earningsre.htm",
-                  "date": "2026-08-13",
-                  "quote": "Revenue | $ | 294 | $ | 275 | \nCost of products sold and expenses | (412) | (279) | \nOperating income (loss) | $ | (118) | $ | (4) |",
-                  "verified": "ok",
-                  "httpStatus": 200
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "what": "서비스 부문(AGS)의 장기 서비스 계약 — 부품·서비스를 구독형 계약으로 바꿔 매출을 예측 가능하게 만드는 전환",
-          "kind": "service",
-          "stage": "이익 기여 중",
-          "since": "",
-          "basis": [
-            {
-              "id": "d3b1",
-              "statement": "회사는 서비스·부품 사업을 구독 계약 모델로 계속 바꿔 더 예측 가능한 매출을 만드는 것이 전략이라고 10-Q 경영진 설명에 적었다.",
-              "evidence_level": "sourced",
-              "sources": [
-                {
-                  "title": "어플라이드 머티어리얼즈 10-Q 경영진 설명",
-                  "publisher": "어플라이드 머티어리얼즈 (SEC 공시)",
-                  "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026058235/amat-20260726.htm",
-                  "date": "2026-08-20",
-                  "quote": "Our strategy is to continue to shift the AGS’ service and spares business to a subscription agreement model, improving customer factory performance and optimizing operating costs, and providing us a more predictable revenue stream.",
-                  "verified": "ok",
-                  "httpStatus": 200
-                }
-              ]
-            }
-          ],
-          "revenueImpact": [
-            {
-              "id": "d3r1",
-              "statement": "서비스 부문 매출이 17.8억 달러로 1년 전보다 22% 늘어 전체 매출의 20%를 차지했다.",
-              "evidence_level": "sourced",
-              "sources": [
-                {
-                  "title": "어플라이드 머티어리얼즈 10-Q 경영진 설명",
-                  "publisher": "어플라이드 머티어리얼즈 (SEC 공시)",
-                  "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026058235/amat-20260726.htm",
-                  "date": "2026-08-20",
-                  "quote": "Applied Global Services | 1,781 | 20 | % | 1,463 | 20 | % | 22 | % | 5,005 | 21 | % | 4,236 | 20 | % | 18 | % |",
-                  "verified": "ok",
-                  "httpStatus": 200
-                }
-              ]
-            },
-            {
-              "id": "d3r2",
-              "statement": "회사는 서비스 부문 매출 증가의 원인으로 장기 서비스 계약 매출 증가와 고객의 부품 구매 증가를 들었다.",
-              "evidence_level": "sourced",
-              "sources": [
-                {
-                  "title": "어플라이드 머티어리얼즈 10-Q 경영진 설명",
-                  "publisher": "어플라이드 머티어리얼즈 (SEC 공시)",
-                  "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026058235/amat-20260726.htm",
-                  "date": "2026-08-20",
-                  "quote": "Our AGS revenue increased in the three and nine months ended July 26, 2026 compared to the same periods in the prior year primarily due to higher long-term service agreement revenue and customer spending on spares.",
-                  "verified": "ok",
-                  "httpStatus": 200
-                }
-              ]
-            }
-          ],
-          "profitImpact": [
-            {
-              "id": "d3p1",
-              "statement": "서비스 부문 영업이익률이 30.1%로 1년 전 27.3%에서 올랐다.",
-              "evidence_level": "sourced",
-              "sources": [
-                {
-                  "title": "어플라이드 머티어리얼즈 실적 보도자료 (2026-08-13)",
-                  "publisher": "어플라이드 머티어리얼즈 (SEC 공시)",
-                  "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026056699/exhibit991q32026earningsre.htm",
-                  "date": "2026-08-13",
-                  "quote": "Revenue | $ | 1,781 | $ | 1,463 | \nGross margin | 35.6 | % | 33.8 | % | \nOperating income | $ | 536 | $ | 400 | \nOperating margin | 30.1 | % | 27.3 | % |",
-                  "verified": "ok",
-                  "httpStatus": 200
-                }
-              ]
-            },
-            {
-              "id": "d3p2",
-              "statement": "회사는 서비스 부문 이익률 상승의 원인으로 서비스·부품 매출 증가와 고객·제품 구성 개선을 들었다.",
-              "evidence_level": "sourced",
-              "sources": [
-                {
-                  "title": "어플라이드 머티어리얼즈 10-Q 경영진 설명",
-                  "publisher": "어플라이드 머티어리얼즈 (SEC 공시)",
-                  "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026058235/amat-20260726.htm",
-                  "date": "2026-08-20",
-                  "quote": "AGS’ operating margin for the three and nine months ended July 26, 2026 increased compared to the same periods in the prior year primarily due to higher revenue from services and spares and favorable changes in customer and product mix.",
-                  "verified": "ok",
-                  "httpStatus": 200
-                }
-              ]
-            }
-          ],
-          "expectedGrowth": [
-            {
-              "id": "d3e1",
-              "statement": "대신증권 정리에 따르면 회사는 2030년 서비스 매출 120억 달러 목표와 마진 목표를 제시했다.",
-              "evidence_level": "sourced",
-              "sources": [
-                {
-                  "title": "[어플라이드 머티어리얼즈 (NAS:AMAT)] [Issue & News] 서비스·전자빔 부문 2030년 목표 제시",
-                  "publisher": "대신증권",
-                  "url": "https://rreport.einfomax.co.kr/report/eqmemigmqczqqlmgcgxeeeg.pdf",
-                  "date": "2026-10-14",
-                  "quote": "- 2030년 서비스 매출 120억 달러·마진 54%/40% 목표 제시- 전자빔 장비만 2026년 매출 20억 달러 전망- 밸류에이션 선반영 가능성 커 주가 반응은 제한적",
-                  "verified": "ok",
-                  "httpStatus": 200
-                }
-              ]
-            }
-          ],
-          "counter": [
-            {
-              "id": "d3c1",
-              "statement": "회사는 서비스·부품 매출이 고객 공장의 웨이퍼 투입량과 가동률 변화에 좌우된다고 적었다 — 장비 투자가 멈추면 서비스도 같이 흔들린다는 뜻이다.",
-              "evidence_level": "sourced",
-              "sources": [
-                {
-                  "title": "어플라이드 머티어리얼즈 10-Q 경영진 설명",
-                  "publisher": "어플라이드 머티어리얼즈 (SEC 공시)",
-                  "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026058235/amat-20260726.htm",
-                  "date": "2026-08-20",
-                  "quote": "Industry conditions that affect AGS’ sales of spares and services are primarily characterized by changes in semiconductor manufacturers’ wafer starts and utilization rates, growth of the installed base of equipment and growing service intensity of newer tools.",
-                  "verified": "ok",
-                  "httpStatus": 200
-                }
-              ]
-            },
-            {
-              "id": "d3c2",
-              "statement": "대신증권은 2030년 목표 제시가 기존 중장기 투자 논리의 재확인에 그칠 전망이며 밸류에이션에 이미 반영됐을 가능성이 크다고 적었다.",
-              "evidence_level": "sourced",
-              "sources": [
-                {
-                  "title": "[어플라이드 머티어리얼즈 (NAS:AMAT)] [Issue & News] 서비스·전자빔 부문 2030년 목표 제시 - 단기 모멘텀보다 기존 중장기 투자 논리의 재확인에 그칠 전망",
-                  "publisher": "대신증권",
-                  "url": "https://rreport.einfomax.co.kr/report/eqmemigmqczqqlmgcgxeeeg.pdf",
-                  "date": "2026-10-14",
-                  "quote": "- 밸류에이션 선반영 가능성 커 주가 반응은 제한적",
+                  "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026073360/exhibit991q42026earningsre.htm",
+                  "date": "2026-11-12",
+                  "quote": "our ability to develop, deliver and support new products and technologies; the concentrated nature of our customer base; our ability to expand our current markets, increase market share and develop new markets; market acceptance of existing and newly developed products",
                   "verified": "ok",
                   "httpStatus": 200
                 }
@@ -66066,15 +66026,12 @@ window.NDEEP_DATA = {
           ]
         }
       ],
-      "growthLink": "코드 33 으로 보면 1년 전 대비 매출 증가율이 -2.1% → 11.4% → 24.8% 로 3분기 연속 빨라졌다. 회사는 그 원인을 선단 로직·파운드리 수요 강화와 DRAM 기술 전환 투자 확대로 적었고, 실제로 반도체 장비 부문 매출이 27% 늘어 가속의 대부분을 만들었다. 반면 순이익 증가율(71% → 31.3% → 42.7%)과 순이익률(28.9% → 35.5% → 27.8%)은 오르지 않았는데, 이는 전략투자 평가손익과 실효세율 변동(이번 분기 12.7% 대 1년 전 30.6%) 때문이고 영업이익률 자체는 30.6%에서 33.7%로 올랐다.",
-      "headline": "AI 수요가 끌어올린 DRAM·선단 로직 장비와 신장비 여섯 종이 매출 가속을 만들고 있다",
-      "nVerdict": "충족",
-      "narrative": "새로운 것은 세 갈래다. 첫째, AI 데이터센터 투자가 메모리 고객의 DRAM 기술 전환 투자와 선단 파운드리·로직 투자를 동시에 끌어올렸다 — 회사 재무책임자는 그동안 투자해 온 AI 수요가 이제 본격화됐다고 밝혔다. 둘째, DRAM 과 첨단 패키징 전용 신장비 여섯 종과 전자빔 계측·결함검사 신제품을 내놨고, 고대역폭 메모리(HBM) 적층과 하이브리드 본딩을 겨냥한다. 셋째, 서비스 부문(AGS)을 부품·서비스 구독형 장기 계약으로 바꾸는 전환이 이익률을 밀어 올리고 있다. 매출로는 반도체 장비 부문이 70.4억 달러로 1년 전보다 27% 늘어 전체의 77%를 차지했고, 그 안에서 DRAM 비중이 22%에서 26%로 올랐다. 서비스 부문은 17.8억 달러로 22% 늘었다. 이익에서는 반도체 장비 영업이익률이 33.0%에서 37.7%로, 서비스 영업이익률이 27.3%에서 30.1%로 올랐고, 회사는 평균판매단가 상승과 재료·제조 원가 하락, 제품 구성 변화를 원인으로 들었다. 기대 성장률은 회사 가이던스가 4분기 매출 102.5억 달러·비GAAP 주당순이익 4.02달러이고, 최고경영자는 2027년에도 강한 성장을 예상한다고 밝혔으며, 대신증권은 전자빔 장비만으로 2026년 매출 20억 달러를 전망했다. 꺾을 수 있는 것은 중국이다 — 중국 매출은 25.1억 달러로 1년 전보다 2% 줄고 비중이 35%에서 28%로 낮아졌으며, 회사는 수출 규제가 공급 능력을 제한해 왔다고 적었다. 한화증권은 램리서치·KLA 실적으로 기대치가 이미 높아졌고 마진 개선이 늦어질 수 있다고 봤다.",
+      "growthLink": "최근 3분기 매출 증가율이 11.4% → 24.8% → 53.1% 로 빨라졌고 순이익 증가율도 31.3% → 42.7% → 43.3% 로 올라갔다. 회사는 이 가속의 원인을 선단 파운드리·로직 수요 강세와 DRAM 기술 전환 투자 증가라고 10-K 경영진 설명에서 직접 밝혔고, 서비스 부문은 장기 서비스 계약 매출 증가가 원인이라고 따로 적었다. 순이익률만 35.5% → 27.8% → 26.1% 로 내려갔지만 4분기 영업이익률은 35.1%로 1년 전 25.2%보다 올랐다 — 순이익률 하락은 영업 밖 투자 평가손익과 세금 변동에서 온 것이지 본업 마진이 꺾인 것이 아니다.",
       "quality": {
         "newProduct": [
           {
-            "id": "q1a",
-            "statement": "회사는 DRAM 과 첨단 패키징용 신장비 여섯 종을 새로 내놨다고 밝혔다.",
+            "id": "q-np1",
+            "statement": "회사는 DRAM 과 첨단 패키징 전용 신규 장비를 한꺼번에 출시했다.",
             "evidence_level": "sourced",
             "sources": [
               {
@@ -66082,23 +66039,7 @@ window.NDEEP_DATA = {
                 "publisher": "어플라이드 머티어리얼즈 (SEC 공시)",
                 "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026056699/exhibit991q32026earningsre.htm",
                 "date": "2026-08-13",
-                "quote": "• Introduced six new chipmaking systems for DRAM and advanced packaging.",
-                "verified": "ok",
-                "httpStatus": 200
-              }
-            ]
-          },
-          {
-            "id": "q1b",
-            "statement": "연구개발 협력 거점인 EPIC Center 참여가 11건으로 늘었고, 브로드컴이 첨단 패키징 기술 개발을 위해 혁신 파트너로 합류했다.",
-            "evidence_level": "sourced",
-            "sources": [
-              {
-                "title": "어플라이드 머티어리얼즈 실적 보도자료 (2026-08-13)",
-                "publisher": "어플라이드 머티어리얼즈 (SEC 공시)",
-                "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026056699/exhibit991q32026earningsre.htm",
-                "date": "2026-08-13",
-                "quote": "• EPIC Center R&D partnerships expand to 11 engagements with leading chipmakers, universities and innovation partners\n• Broadcom Inc. will join EPIC as an innovation partner to accelerate development of advanced chip packaging technologies critical to next-generation AI systems.",
+                "quote": "Introduced six new chipmaking systems for DRAM and advanced packaging.",
                 "verified": "ok",
                 "httpStatus": 200
               }
@@ -66107,8 +66048,8 @@ window.NDEEP_DATA = {
         ],
         "marketShare": [
           {
-            "id": "q2a",
-            "statement": "회사 최고경영자는 올해 시장보다 빠르게 성장할 것으로 확신한다고 밝혔다.",
+            "id": "q-ms1",
+            "statement": "회사 CEO 는 올해 시장보다 빠르게 성장할 것이라고 자신한다고 밝혔다.",
             "evidence_level": "sourced",
             "sources": [
               {
@@ -66116,23 +66057,23 @@ window.NDEEP_DATA = {
                 "publisher": "어플라이드 머티어리얼즈 (SEC 공시)",
                 "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026056699/exhibit991q32026earningsre.htm",
                 "date": "2026-08-13",
-                "quote": "we are further raising our Semiconductor Systems revenue expectations for calendar 2026 and are confident we will grow faster than the market this year",
+                "quote": "As the rapid global adoption of AI drives unprecedented demand for our materials engineering solutions, we are further raising our Semiconductor Systems revenue expectations for calendar 2026 and are confident we will grow faster than the market this year.",
                 "verified": "ok",
                 "httpStatus": 200
               }
             ]
           },
           {
-            "id": "q2b",
-            "statement": "회사는 선단 로직·DRAM·첨단 패키징에서 강한 주도적 위치를 갖고 있어 수년간의 매출·이익 성장 기반이 된다고 밝혔다.",
+            "id": "q-ms2",
+            "statement": "회사는 재료공학 기술 우위 덕분에 앞으로 수년간 웨이퍼 팹 장비 시장보다 나은 성장을 할 수 있다고 투자자 행사에서 설명했다.",
             "evidence_level": "sourced",
             "sources": [
               {
-                "title": "어플라이드 머티어리얼즈 실적 보도자료 (2026-05-14)",
+                "title": "어플라이드 머티어리얼즈 실적 보도자료 (2026-11-12)",
                 "publisher": "어플라이드 머티어리얼즈 (SEC 공시)",
-                "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026035071/exhibit991q22026earningsre.htm",
-                "date": "2026-05-14",
-                "quote": "The rapid global build-out of AI computing infrastructure combined with Applied’s strong leadership positions in leading-edge logic, DRAM and advanced packaging provide an exceptionally strong foundation for sustained, multi-year revenue and profit growth.",
+                "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026073360/exhibit991q42026earningsre.htm",
+                "date": "2026-11-12",
+                "quote": "Hosted an Investor Breakfast Presentation during SEMICON West, where Applied executives presented the company’s longer-term growth expectations and outlined how our leadership in materials engineering positions the company to outperform the wafer fab equipment (WFE) market over the coming years.",
                 "verified": "ok",
                 "httpStatus": 200
               }
@@ -66141,24 +66082,24 @@ window.NDEEP_DATA = {
         ],
         "marketStructure": [
           {
-            "id": "q3a",
-            "statement": "회사 재무책임자는 자사를 가장 빠르게 성장하는 시장에서 가장 큰 공정장비 회사라고 밝혔다.",
+            "id": "q-mt1",
+            "statement": "회사 CFO 는 웨이퍼 팹 장비 시장에서 가장 중요한 영역의 기술 주도권을 갖고 있다고 말했다.",
             "evidence_level": "sourced",
             "sources": [
               {
-                "title": "어플라이드 머티어리얼즈 실적 보도자료 (2026-05-14)",
+                "title": "어플라이드 머티어리얼즈 실적 보도자료 (2026-11-12)",
                 "publisher": "어플라이드 머티어리얼즈 (SEC 공시)",
-                "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026035071/exhibit991q22026earningsre.htm",
-                "date": "2026-05-14",
-                "quote": "As the largest process equipment company in the fastest growing markets, our top priority is ensuring we have the operational and supply chain readiness to support our customers’ growth.",
+                "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026073360/exhibit991q42026earningsre.htm",
+                "date": "2026-11-12",
+                "quote": "“With technology leadership in the most critical areas of the wafer fab equipment market, Applied Materials increased fiscal fourth quarter revenue by 53 percent year over year and non-GAAP earnings per share by 92 percent,” said Brice Hill, Senior Vice President and CFO.",
                 "verified": "ok",
                 "httpStatus": 200
               }
             ]
           },
           {
-            "id": "q3b",
-            "statement": "다만 회사는 고객 기반이 소수에 집중돼 있다는 점을 위험 요인으로 적었다 — 공급자도 고객도 적은 시장이다.",
+            "id": "q-mt2",
+            "statement": "회사는 자사를 거의 모든 신규 반도체의 토대가 되는 재료공학 솔루션의 선두 업체로 소개한다.",
             "evidence_level": "sourced",
             "sources": [
               {
@@ -66166,7 +66107,7 @@ window.NDEEP_DATA = {
                 "publisher": "어플라이드 머티어리얼즈 (SEC 공시)",
                 "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026056699/exhibit991q32026earningsre.htm",
                 "date": "2026-08-13",
-                "quote": "our ability to meet customer demand, and our suppliers’ ability to meet our demand requirements; the concentrated nature of our customer base; our ability to expand our current markets, increase market share and develop new markets",
+                "quote": "Applied Materials, Inc. (Nasdaq: AMAT) is the leader in materials engineering solutions that are at the foundation of virtually every new semiconductor and advanced display in the world.",
                 "verified": "ok",
                 "httpStatus": 200
               }
@@ -66175,30 +66116,30 @@ window.NDEEP_DATA = {
         ],
         "salesMargin": [
           {
-            "id": "q4a",
-            "statement": "회사는 매출총이익률 상승의 원인으로 매출 증가와 평균판매단가 상승, 재료·제조 원가 하락을 들었고 이번 분기에는 제품 구성 개선도 보탰다고 적었다.",
+            "id": "q-sm1",
+            "statement": "회사는 매출총이익률이 오른 이유로 서비스보다 반도체 시스템 비중이 커진 제품 구성 변화와 평균판매가격 인상을 들었다.",
             "evidence_level": "sourced",
             "sources": [
               {
-                "title": "어플라이드 머티어리얼즈 10-Q 경영진 설명",
+                "title": "어플라이드 머티어리얼즈 10-K 경영진 설명 (2026-12-11)",
                 "publisher": "어플라이드 머티어리얼즈 (SEC 공시)",
-                "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026058235/amat-20260726.htm",
-                "date": "2026-08-20",
-                "quote": "Gross margin in the three and nine months ended July 26, 2026 increased compared to the same periods in the prior year primarily driven by higher revenue, increases in average selling prices, and lower material and manufacturing costs. The increase in gross margin in the three months ended July 26, 2026 was also driven by favorable changes in product mix.",
+                "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026078645/amat-20261025.htm",
+                "date": "2026-12-11",
+                "quote": "Gross margin increased primarily driven by higher revenue, a favorable segment mix resulting from a greater contribution from Semiconductor Systems relative to AGS and increases in average selling prices.",
                 "verified": "ok",
                 "httpStatus": 200
               }
             ]
           },
           {
-            "id": "q4b",
-            "statement": "한화증권은 매출총이익률이 50.4%로 13개 분기 연속 개선됐고 신제품과 기존 제품 양쪽에서 가격·마진이 올랐다고 적었다.",
+            "id": "q-sm2",
+            "statement": "한화투자증권은 매출총이익률이 50.4%로 13개 분기 연속 개선됐고 신제품뿐 아니라 기존 제품에서도 가격과 마진이 올랐다고 적었다.",
             "evidence_level": "sourced",
             "sources": [
               {
                 "title": "[어플라이드 머티어리얼즈 (NAS:AMAT)] Earnings Flash",
-                "publisher": "한화증권",
-                "url": "https://rreport.einfomax.co.kr/report/eqlxxlicgcxgcligcgxeeeg.pdf",
+                "publisher": "한화투자증권",
+                "url": "https://rreport.einfomax.co.kr/report/eqlxxlicgcxgcligcgxegeq.pdf",
                 "date": "2026-08-14",
                 "quote": "- 매출총이익률은 50.4%(YoY +1.5%)로 13개 분기 연속 개선. 신제품뿐 아니라 기존 제품에서도 가격 및 마진 상승",
                 "verified": "ok",
@@ -66209,32 +66150,32 @@ window.NDEEP_DATA = {
         ],
         "costProductivity": [
           {
-            "id": "q5a",
-            "statement": "회사 재무책임자는 생산 계획·재고·물류 능력을 늘렸고 회사 전반에서 영업이익과 생산성을 끌어올리고 있다고 밝혔다.",
+            "id": "q-cp1",
+            "statement": "회사는 실리콘밸리 EPIC 센터에서 고객·장비 파트너·대학 연구진을 한 건물에 모아 순차 개발을 병렬 개발로 바꿔 학습 주기를 줄이겠다고 밝혔다.",
             "evidence_level": "sourced",
             "sources": [
               {
-                "title": "어플라이드 머티어리얼즈 실적 보도자료 (2026-05-14)",
+                "title": "어플라이드 머티어리얼즈 실적 보도자료 (2026-11-12)",
                 "publisher": "어플라이드 머티어리얼즈 (SEC 공시)",
-                "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026035071/exhibit991q22026earningsre.htm",
-                "date": "2026-05-14",
-                "quote": "We have increased our build plan, inventory positions and logistics capacity, and we are driving higher operating profit and productivity across the company.",
+                "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026073360/exhibit991q42026earningsre.htm",
+                "date": "2026-11-12",
+                "quote": "By bringing chipmakers, equipment partners and university researchers into the same building as Applied’s scientists and engineers, EPIC enables parallel rather than sequential development of materials, equipment and process technology, resulting in shorter learning cycles and faster commercialization of the innovations that will power the AI era.",
                 "verified": "ok",
                 "httpStatus": 200
               }
             ]
           },
           {
-            "id": "q5b",
-            "statement": "판매·관리비 가운데 일반관리비는 전사 지원비용 감소로 1년 전보다 줄었고, 같은 기간 연구개발비는 제품 개발 인력 충원으로 늘었다.",
+            "id": "q-cp2",
+            "statement": "회사는 반도체 시스템 부문 영업이익이 늘어난 원인 중 하나로 재료·제조원가 하락을 꼽았다.",
             "evidence_level": "sourced",
             "sources": [
               {
-                "title": "어플라이드 머티어리얼즈 10-Q 경영진 설명",
+                "title": "어플라이드 머티어리얼즈 10-K 경영진 설명 (2026-12-11)",
                 "publisher": "어플라이드 머티어리얼즈 (SEC 공시)",
-                "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026058235/amat-20260726.htm",
-                "date": "2026-08-20",
-                "quote": "RD&E expenses for the three and nine months ended July 26, 2026 increased compared to the same periods in the prior year, primarily due to additional headcount to support our ongoing investments in product development initiatives and higher depreciation expenses, consistent with our growth strategy. ... G&A expenses for the three and nine months ended July 26, 2026 decreased compared to the same periods in the prior year primarily due to lower corporate support costs.",
+                "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026078645/amat-20261025.htm",
+                "date": "2026-12-11",
+                "quote": "Semiconductor Systems’ operating income for fiscal 2026 increased compared to the prior year primarily driven by higher revenue, increases in average selling prices and lower material and manufacturing costs, partially offset by increased RD&E expenses and a legal settlement charge related to a previously disclosed export controls compliance matter.",
                 "verified": "ok",
                 "httpStatus": 200
               }
@@ -66242,15 +66183,14 @@ window.NDEEP_DATA = {
           }
         ]
       },
-      "sourceGap": "증권사 리포트 원문 PDF 는 이 기계에 PDF 변환 도구가 없어 열지 못해 요약 문장만 인용했고, 실적 발표 콜 원고도 보지 못했다 — 또한 회사는 제품별 매출을 공개하지 않아 신장비의 매출 기여 금액은 확인할 수 없다.",
-      "ticker": "AMAT",
+      "narrative": "어플라이드 머티어리얼즈의 지금 성장은 AI 칩을 만드는 선단 공정 장비와 DRAM·HBM(고대역폭 메모리) 패키징 장비에서 나오고 있다. 회사는 2026년 8월 DRAM·첨단 패키징 전용 장비를 한꺼번에 내놨고, 11월에는 고NA EUV 계측용 전자빔 장비 VeritySEM 20 을 추가했다. 반도체 시스템 부문 4분기 매출은 1년 전보다 크게 늘었고 그 안에서 DRAM 비중은 28%에서 33%로 올라갔으며, 전사 4분기 매출은 1년 전보다 53% 늘었다. 이익 쪽에서도 반도체 시스템 영업이익률이 38.8%로 1년 전 29.3%에서 올랐고, 서비스 부문은 29.5%로 26.9%에서 올랐다. 회사는 매출총이익률 상승의 원인으로 반도체 시스템 비중 확대와 평균판매가격 인상을 들었다 — 비용을 깎아서가 아니라 값을 더 받아서 올라간 마진이다. 기대 성장률의 1차 근거는 회사 가이던스다: CEO 는 캘린더 2026년 반도체 시스템 부문을 40% 넘게 키우는 경로라고 했고, 2027 회계연도 1분기 매출 가이던스는 111억 달러다. 서비스 쪽은 대신증권이 전한 회사 목표로 2030년 매출 120억 달러 초과이고, 전자빔 장비는 2026년 매출 20억 달러다. 이 그림을 꺾을 수 있는 것은 고객사의 클린룸 확보 속도, 인력 확충 비용에 따른 마진 개선 지연, 그리고 매출의 27%를 차지하는 중국에 대한 수출 규제다.",
       "watch": [
-        "2026 회계연도 4분기 매출이 회사 가이던스 102.5억 달러 선에 닿는지, 매출총이익률 개선이 또 한 분기 이어지는지",
-        "반도체 장비 매출에서 DRAM 비중이 26%보다 더 올라가는지 — 이번 가속의 핵심은 DRAM·고대역폭 메모리 투자다",
-        "중국 비중이 28%에서 더 내려갈 때 미국·유럽·한국 매출이 그 자리를 메우는지",
-        "서비스 부문 매출 증가율과 영업이익률 30.1% 수준이 유지되는지 — 구독형 전환이 진짜 안정적 매출인지 가늠할 수 있다",
-        "회사가 2027년 성장 전망을 숫자로 구체화하는지, 첨단 패키징 신장비 수주가 언급되는지"
+        "2027 회계연도 1분기 매출이 회사 가이던스 111억 달러 안팎에 닿는지",
+        "반도체 시스템 부문의 캘린더 2026년 성장률이 회사가 말한 40%를 넘는지",
+        "DRAM 비중이 4분기 33%에서 더 올라가는지, 아니면 되돌아가는지",
+        "서비스 부문 영업이익률이 29.5%에서 더 오르는지 — 구독형 전환 효과가 실제로 마진에 남는지"
       ],
+      "sourceGap": "실적 발표 콜 원고와 2026년 10월 투자자설명회 원본 자료는 읽지 못했고, 서비스·전자빔 목표 수치는 국내 증권사 리포트를 통해서만 확인했다.",
       "factcheck": {
         "verdict": "pass",
         "removed": [],
@@ -66258,28 +66198,34 @@ window.NDEEP_DATA = {
       },
       "status": "done",
       "v": 2,
-      "researchedOn": "2026-11-12",
-      "asOf": "2026-08-20",
-      "why": "신규",
+      "researchedOn": "2026-12-17",
+      "asOf": "2026-12-11",
+      "why": "새 공시",
       "docs": [
+        {
+          "label": "실적 보도자료 (2026-11-12)",
+          "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026073360/exhibit991q42026earningsre.htm",
+          "filingDate": "2026-11-12"
+        },
         {
           "label": "실적 보도자료 (2026-08-13)",
           "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026056699/exhibit991q32026earningsre.htm",
           "filingDate": "2026-08-13"
         },
         {
-          "label": "실적 보도자료 (2026-05-14)",
-          "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026035071/exhibit991q22026earningsre.htm",
-          "filingDate": "2026-05-14"
-        },
-        {
-          "label": "10-Q 경영진 설명 (2026-08-20)",
-          "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026058235/amat-20260726.htm",
-          "filingDate": "2026-08-20"
+          "label": "10-K 경영진 설명 (2026-12-11)",
+          "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026078645/amat-20261025.htm",
+          "filingDate": "2026-12-11"
         }
       ],
       "code33": {
         "rows": [
+          {
+            "periodEnd": "2026-10-25",
+            "revenueYoy": 53.1,
+            "netIncomeYoy": 43.3,
+            "netMargin": 26.1
+          },
           {
             "periodEnd": "2026-07-26",
             "revenueYoy": 24.8,
@@ -66291,22 +66237,27 @@ window.NDEEP_DATA = {
             "revenueYoy": 11.4,
             "netIncomeYoy": 31.3,
             "netMargin": 35.5
-          },
-          {
-            "periodEnd": "2026-01-25",
-            "revenueYoy": -2.1,
-            "netIncomeYoy": 71,
-            "netMargin": 28.9
           }
         ],
         "rising": {
           "revenue": true,
-          "netIncome": false,
+          "netIncome": true,
           "netMargin": false
         },
         "all": false
       },
       "quarters": [
+        {
+          "periodEnd": "2026-10-25",
+          "revenue": 10409000000,
+          "netIncome": 2718000000,
+          "yoy": {
+            "revenue": 53.1,
+            "profit": 113.7,
+            "netIncome": 43.3,
+            "priorEnd": "2025-10-26"
+          }
+        },
         {
           "periodEnd": "2026-07-26",
           "revenue": 9115000000,
@@ -66339,24 +66290,13 @@ window.NDEEP_DATA = {
             "netIncome": 71,
             "priorEnd": "2025-01-26"
           }
-        },
-        {
-          "periodEnd": "2025-10-26",
-          "revenue": 6800000000,
-          "netIncome": 1897000000,
-          "yoy": {
-            "revenue": -3.5,
-            "profit": -16.3,
-            "netIncome": 9.6,
-            "priorEnd": "2024-10-27"
-          }
         }
       ],
       "consensus": {
-        "saleCy": 20.73,
-        "saleNy": 35.41,
-        "epsCy": 35.82,
-        "epsNy": 45.04
+        "saleCy": 39.94,
+        "saleNy": 21.07,
+        "epsCy": 50.52,
+        "epsNy": 28.52
       }
     },
     "WDC": {
@@ -169891,6 +169831,2819 @@ window.NDEEP_DATA = {
         "saleNy": 27.85,
         "epsCy": 16.8,
         "epsNy": 16.49
+      }
+    },
+    "P": {
+      "ticker": "P",
+      "headline": "하이퍼스케일러 2곳 설계 수주와 데이터 인텔리전스가 새 축, 다만 매출 급증의 주역은 아직 기존 제품",
+      "nVerdict": "부분 충족",
+      "drivers": [
+        {
+          "id": "d1",
+          "what": "상위 5위권 하이퍼스케일러 2곳의 설계 수주 — DirectFlash 자체 플래시 기술을 세계 최대 클라우드 데이터센터에 넣는 계약으로, 공급망 파트너 출하분에 로열티를 받는 구조",
+          "kind": "contract",
+          "stage": "매출 발생 중",
+          "since": "2026-08",
+          "basis": [
+            {
+              "id": "d1b1",
+              "statement": "회사는 2026년 8월 10일 상위 5위권 하이퍼스케일러 중 두 번째 고객의 설계 수주를 따냈다고 발표했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "에버퓨어 2분기 실적 보도자료 (2026-08-26)",
+                  "publisher": "에버퓨어(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1474432/000147443226000084/everpure-ex991q2fy2027xpre.htm",
+                  "date": "2026-08-26",
+                  "quote": "Announced on August 10 a landmark design win with a second top-five hyperscaler , leveraging Everpure's advanced DirectFlash® architecture to drastically lower operational costs and reclaim vital power and rack space for hyperscale workloads.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1b2",
+              "statement": "3분기 보도자료에서도 두 번째 상위 5위권 하이퍼스케일러 설계 수주가 DirectFlash 기술을 세계 최대 클라우드 환경에서 검증한 것이라고 밝혔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "에버퓨어 3분기 실적 보도자료 (2026-11-18)",
+                  "publisher": "에버퓨어(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1474432/000147443226000110/everpure-ex991q3fy2027xpre.htm",
+                  "date": "2026-11-18",
+                  "quote": "Secured a design win with a second top-five hyperscaler , validating Everpure DirectFlash® technology in the world’s largest cloud environments.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1b3",
+              "statement": "하이퍼스케일러 출하 로열티는 회사가 제품 매출로 잡는 항목에 들어가 있다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "에버퓨어 10-Q 경영진 설명",
+                  "publisher": "에버퓨어(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1474432/000147443226000114/pstg-20261101.htm",
+                  "date": "2026-12-09",
+                  "quote": "Product revenue includes sales of our FlashArray and FlashBlade solutions, royalties from hyperscaler shipments, and sales of Portworx by Everpure term software licenses.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "revenueImpact": [
+            {
+              "id": "d1r1",
+              "statement": "3분기 제품 매출은 9.48억 달러로 1년 전보다 77% 늘었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "에버퓨어 3분기 실적 보도자료 (2026-11-18)",
+                  "publisher": "에버퓨어(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1474432/000147443226000110/everpure-ex991q3fy2027xpre.htm",
+                  "date": "2026-11-18",
+                  "quote": "Product revenue $948 million, up 77% year-over-year",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1r2",
+              "statement": "회사는 제품 매출 증가의 주된 원인으로 FlashArray·FlashBlade 수요 증가를 들었고, 하이퍼스케일러 출하 로열티는 가격 인상·고성능 구성 비중 이동보다도 작은 기여라고 적었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "에버퓨어 10-Q 경영진 설명",
+                  "publisher": "에버퓨어(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1474432/000147443226000114/pstg-20261101.htm",
+                  "date": "2026-12-09",
+                  "quote": "The increase in product revenue during the third quarter and first three quarters of fiscal 2027 compared to the third quarter and first three quarters of fiscal 2026 was primarily driven by an increase in product shipments reflecting higher customer demand for our FlashArray and FlashBlade solutions across all of our key geographic areas and customer base. Increased pricing, a mix shift to higher performance configurations and to a lesser extent, royalties from hyperscaler shipments also contributed to the increase in product revenue.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "profitImpact": [
+            {
+              "id": "d1p1",
+              "statement": "제품 부문 매출총이익률은 1년 전 72%에서 67%로 내려갔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "에버퓨어 10-Q 경영진 설명",
+                  "publisher": "에버퓨어(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1474432/000147443226000114/pstg-20261101.htm",
+                  "date": "2026-12-09",
+                  "quote": "Product gross margin | 72 | % | 67 | % | 67 | % | 66 | % |",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1p2",
+              "statement": "회사는 제품 매출총이익률 하락의 주된 원인을 부품 가격 상승이라고 설명했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "에버퓨어 10-Q 경영진 설명",
+                  "publisher": "에버퓨어(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1474432/000147443226000114/pstg-20261101.htm",
+                  "date": "2026-12-09",
+                  "quote": "The decrease in product gross margin during the third quarter and first three quarters of fiscal 2027 when compared to the third quarter and first three quarters of fiscal 2026 was primarily due to increase in component pricing.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1p3",
+              "statement": "그럼에도 3분기 영업이익은 회계 기준 1.5억 달러, 일회성을 뺀 회사 기준 3.45억 달러였다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "에버퓨어 3분기 실적 보도자료 (2026-11-18)",
+                  "publisher": "에버퓨어(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1474432/000147443226000110/everpure-ex991q3fy2027xpre.htm",
+                  "date": "2026-11-18",
+                  "quote": "GAAP operating income $150 million; non-GAAP operating income $345 million",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "expectedGrowth": [
+            {
+              "id": "d1g1",
+              "statement": "회사 가이던스(회사가 내놓은 전망)는 2027 회계연도 매출을 52.0억~52.1억 달러, 증가율 42%로 올려 잡았다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "에버퓨어 3분기 실적 보도자료 (2026-11-18)",
+                  "publisher": "에버퓨어(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1474432/000147443226000110/everpure-ex991q3fy2027xpre.htm",
+                  "date": "2026-11-18",
+                  "quote": "Revenue | $5.03B to $5.07B | $5.20B to $5.21B | \nRevenue YoY Growth Rate | 37% to 38% | 42% | ",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1g2",
+              "statement": "같은 가이던스에서 회사 기준 영업이익은 10.8억~10.9억 달러, 증가율 71~72%로 상향됐다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "에버퓨어 3분기 실적 보도자료 (2026-11-18)",
+                  "publisher": "에버퓨어(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1474432/000147443226000110/everpure-ex991q3fy2027xpre.htm",
+                  "date": "2026-11-18",
+                  "quote": "Non-GAAP Operating Income | $940M to $960M | $1.08B to $1.09B | \nNon-GAAP Operating Income YoY Growth Rate \n| 48% to 51% | 71% to 72% | ",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1g3",
+              "statement": "근거 없음(출처에 없는 숫자라 제거됨)",
+              "evidence_level": "no_source",
+              "sources": [
+                {
+                  "title": "에버퓨어 3분기 실적 보도자료 (2026-11-18)",
+                  "publisher": "에버퓨어(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1474432/000147443226000110/everpure-ex991q3fy2027xpre.htm",
+                  "date": "2026-11-18",
+                  "quote": "We are raising full-year guidance for the third consecutive quarter and reiterating our strong preliminary FY28 outlook, underscoring confidence in our durable business model and broad-based momentum.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ],
+              "statementOriginal": "최고재무책임자는 3개 분기 연속 연간 가이던스를 올렸고 2028 회계연도 예비 전망도 그대로 유지한다고 말했다.",
+              "stripped": true
+            }
+          ],
+          "counter": [
+            {
+              "id": "d1c1",
+              "statement": "회사는 하이퍼스케일러가 요구하는 성능·가격 조건을 맞추지 못할 위험, 대형 주문의 시점과 규모가 흔들릴 위험을 위험 요인으로 적었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "에버퓨어 3분기 실적 보도자료 (2026-11-18)",
+                  "publisher": "에버퓨어(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1474432/000147443226000110/everpure-ex991q3fy2027xpre.htm",
+                  "date": "2026-11-18",
+                  "quote": "our ability to meet hyperscalers' performance, price and other requirements, our ability to expand with our existing hyperscale customers and land new hyperscale customers, our ability to meet the needs of hyperscalers for the entire spectrum of their online storage use cases, the timing and magnitude of large orders, including sales to hyperscalers and large enterprises, the timing and amount of hyperscale customer revenue",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1c2",
+              "statement": "최고재무책임자는 2027 회계연도 상반기에 업계 역사상 유례없는 가격 인상이 있었다고 밝혔다 — 부품값 상승이 마진을 계속 누를 수 있다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "에버퓨어 2분기 실적 보도자료 (2026-08-26)",
+                  "publisher": "에버퓨어(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1474432/000147443226000084/everpure-ex991q2fy2027xpre.htm",
+                  "date": "2026-08-26",
+                  "quote": "Demand remains strong across our solutions portfolio despite historic industry price increases in the first half of FY’27.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "d2",
+          "what": "Everpure Data Intelligence·Data Primacy 구조 — 데이터를 자동으로 찾아 관리하고 AI 에이전트에 안전하게 열어 주는 신규 소프트웨어 묶음(1touch 인수 포함)",
+          "kind": "product",
+          "stage": "출시",
+          "since": "2026-08",
+          "basis": [
+            {
+              "id": "d2b1",
+              "statement": "회사는 2026년 연례 행사에서 Data Primacy 구조와 데이터 자동 탐색·거버넌스 제품인 Everpure Data Intelligence를 공개했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "에버퓨어 2분기 실적 보도자료 (2026-08-26)",
+                  "publisher": "에버퓨어(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1474432/000147443226000084/everpure-ex991q2fy2027xpre.htm",
+                  "date": "2026-08-26",
+                  "quote": "Unveiled the Data Primacy architecture at //Accelerate 2026, Everpure Data Intelligence for automated data discovery and governance.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d2b2",
+              "statement": "3분기에는 여기에 Model Context Protocol 연동과 파일 단위 보안 기능을 더해 AI 에이전트가 사내 데이터에 통제된 상태로 접근하도록 확장했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "에버퓨어 3분기 실적 보도자료 (2026-11-18)",
+                  "publisher": "에버퓨어(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1474432/000147443226000110/everpure-ex991q3fy2027xpre.htm",
+                  "date": "2026-11-18",
+                  "quote": "Expanded Everpure Data Intelligence with native Model Context Protocol (MCP) integration and privacy-first file intelligence, giving AI agents secure, governed access to live enterprise data context.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d2b3",
+              "statement": "이 묶음의 바탕이 된 1touch 인수는 2026년 5월 7일 끝났다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "에버퓨어 10-Q 경영진 설명",
+                  "publisher": "에버퓨어(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1474432/000147443226000114/pstg-20261101.htm",
+                  "date": "2026-12-09",
+                  "quote": "For example, on May 7, 2026, we completed the acquisition of 1touch.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d2b4",
+              "statement": "대규모 언어모델 추론의 첫 응답을 앞당긴다는 PureKVA를 FlashBlade에 올렸다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "에버퓨어 3분기 실적 보도자료 (2026-11-18)",
+                  "publisher": "에버퓨어(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1474432/000147443226000110/everpure-ex991q3fy2027xpre.htm",
+                  "date": "2026-11-18",
+                  "quote": "Introduced PureKVA on FlashBlade , delivering faster time to first token for large language model inference.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "revenueImpact": [
+            {
+              "id": "d2r1",
+              "statement": "최고재무책임자는 핵심 제품과 핵심 AI 제품에 신규 사업의 기여가 점점 더해지고 있다고만 말했고, 신규 사업의 매출 금액은 따로 공개하지 않았다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "에버퓨어 3분기 실적 보도자료 (2026-11-18)",
+                  "publisher": "에버퓨어(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1474432/000147443226000110/everpure-ex991q3fy2027xpre.htm",
+                  "date": "2026-11-18",
+                  "quote": "Our results reflect the strength of our diversified portfolio, with our core and core AI offerings complemented by increasing contributions from our new businesses.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "profitImpact": [
+            {
+              "id": "d2p1",
+              "statement": "구독 서비스 매출총이익률 하락 원인 가운데 하나로 Everpure Fusion·Everpure Cloud Azure Native 개발에 쓴 소프트웨어 비용의 상각이 꼽혔다 — 신제품이 아직 비용 쪽에 먼저 나타난다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "에버퓨어 10-Q 경영진 설명",
+                  "publisher": "에버퓨어(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1474432/000147443226000114/pstg-20261101.htm",
+                  "date": "2026-12-09",
+                  "quote": "The decrease in subscription services gross margin during the third quarter and first three quarters of fiscal 2027 when compared to the third quarter and first three quarters of fiscal 2026 was primarily driven by higher part replacements cost, employee compensation including corporate bonus, depreciation of assets supporting the growth of our Evergreen//One offering , amortization of capitalized software costs for the development of Everpure Fusion and Everpure Cloud Azure Native.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d2p2",
+              "statement": "법인세 비용이 362% 늘었는데, 회사는 그 주된 원인을 3분기 1touch 통합에 따른 세무 영향이라고 설명했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "에버퓨어 10-Q 경영진 설명",
+                  "publisher": "에버퓨어(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1474432/000147443226000114/pstg-20261101.htm",
+                  "date": "2026-12-09",
+                  "quote": "Provision for income taxes | $ | 10,902 | $ | 50,323 | $ | 39,421 | 362 | % | $ | 28,834 | $ | 58,127 | $ | 29,293 | 102% | \nThe increase in provision for income taxes during the third quarter and first three quarters of fiscal 2027 when compared to the third quarter and first three quarters of fiscal 2026 was primarily due to third quarter of fiscal 2027 tax impact resulting from the integration of 1touch.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "expectedGrowth": [],
+          "counter": [
+            {
+              "id": "d2c1",
+              "statement": "회사는 신제품 개발과 고객 채택, 데이터 인텔리전스 확장 자체가 뜻대로 되지 않을 수 있다고 위험 요인에 적었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "에버퓨어 3분기 실적 보도자료 (2026-11-18)",
+                  "publisher": "에버퓨어(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1474432/000147443226000110/everpure-ex991q3fy2027xpre.htm",
+                  "date": "2026-11-18",
+                  "quote": "our technology and product strategy, specifically ongoing development and customer adoption of new products and the Enterprise Data Cloud architecture (including Fusion TM ) and our expansion into data intelligence",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "d3",
+          "what": "Evergreen//One 등 서비스형 스토리지(쓴 만큼 내는 구독) — 장비를 파는 대신 구독으로 돌리는 판매 방식이 아직 퍼지는 중",
+          "kind": "service",
+          "stage": "매출 발생 중",
+          "since": "",
+          "basis": [
+            {
+              "id": "d3b1",
+              "statement": "구독 서비스 매출에는 Evergreen, Portworx by Everpure, Everpure Cloud의 소비형·구독형 상품과 지원·전문 서비스가 들어간다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "에버퓨어 10-Q 경영진 설명",
+                  "publisher": "에버퓨어(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1474432/000147443226000114/pstg-20261101.htm",
+                  "date": "2026-12-09",
+                  "quote": "Subscription services revenue includes sales of our portfolio of Evergreen , Portworx by Everpure, and Everpure Cloud consumption and subscription-based offerings, support and maintenance, and professional services such as installation and implementation services.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d3b2",
+              "statement": "2분기에는 Everpure Cloud Azure Native를 애저 가상머신용으로 정식 출시해 이 방식을 퍼블릭 클라우드까지 넓혔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "에버퓨어 2분기 실적 보도자료 (2026-08-26)",
+                  "publisher": "에버퓨어(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1474432/000147443226000084/everpure-ex991q2fy2027xpre.htm",
+                  "date": "2026-08-26",
+                  "quote": "Announced general availability of Everpure Cloud Azure Native for Azure Virtual Machines , extending the fully managed enterprise block storage service across public cloud environments.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "revenueImpact": [
+            {
+              "id": "d3r1",
+              "statement": "구독 ARR(연간 반복 매출)은 22억 달러로 1년 전보다 20%, RPO(이미 계약했지만 아직 매출로 잡지 않은 금액)는 42억 달러로 44% 늘었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "에버퓨어 3분기 실적 보도자료 (2026-11-18)",
+                  "publisher": "에버퓨어(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1474432/000147443226000110/everpure-ex991q3fy2027xpre.htm",
+                  "date": "2026-11-18",
+                  "quote": "Subscription annual recurring revenue (ARR) $2.2 billion, up 20% year-over-year \nRemaining performance obligations (RPO) $4.2 billion, up 44% year-over-year ",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d3r2",
+              "statement": "ARR 증가율이 1년 전 17%에서 20%로 올라간 것을 회사는 Evergreen//One 소비형 상품의 성장과 기존 고객 갱신 덕분이라고 설명했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "에버퓨어 10-Q 경영진 설명",
+                  "publisher": "에버퓨어(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1474432/000147443226000114/pstg-20261101.htm",
+                  "date": "2026-12-09",
+                  "quote": "The year-over-year growth in our Subscription ARR at the end of the third quarter of fiscal 2026 was 17%. The increase in year-over-year growth to 20% at the end of the third quarter of fiscal 2027 was driven by our continued growth of Evergreen //One consumption, subscription-based offerings and renewals of our Evergreen subscription services across our installed base.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d3r3",
+              "statement": "RPO 증가율도 직전 회계연도 말 40%에서 44%로 올라갔고, 회사는 서비스형 스토리지 수주와 갱신이 그 원인이라고 적었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "에버퓨어 10-Q 경영진 설명",
+                  "publisher": "에버퓨어(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1474432/000147443226000114/pstg-20261101.htm",
+                  "date": "2026-12-09",
+                  "quote": "Year-over-year growth in RPO was 44% at the end of the third quarter of fiscal 2027 when compared to 40% at the end of fiscal 2026 was driven by both growth of TCV sales for our storage-as-a-service offerings, and strong renewals of our Evergreen subscriptions.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "profitImpact": [
+            {
+              "id": "d3p1",
+              "statement": "구독 서비스 매출총이익률은 1년 전 73%에서 70%로 내려갔고, 원인에는 Evergreen//One 성장에 쓰인 장비의 감가상각이 들어 있다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "에버퓨어 10-Q 경영진 설명",
+                  "publisher": "에버퓨어(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1474432/000147443226000114/pstg-20261101.htm",
+                  "date": "2026-12-09",
+                  "quote": "Subscription services gross margin | 73 | % | 70 | % | 74 | % | 72 | % | … The decrease in subscription services gross margin during the third quarter and first three quarters of fiscal 2027 when compared to the third quarter and first three quarters of fiscal 2026 was primarily driven by higher part replacements cost, employee compensation including corporate bonus, depreciation of assets supporting the growth of our Evergreen//One offering , amortization of capitalized software costs for the development of Everpure Fusion and Everpure Cloud Azure Native.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "expectedGrowth": [
+            {
+              "id": "d3g1",
+              "statement": "회사는 RPO의 약 43%를 앞으로 12개월 안에 매출로 인식할 것으로 본다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "에버퓨어 10-Q 경영진 설명",
+                  "publisher": "에버퓨어(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1474432/000147443226000114/pstg-20261101.htm",
+                  "date": "2026-12-09",
+                  "quote": "We expect to recognize approximately 43% of total RPO over the next 12 months, and the remainder thereafter.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "counter": [
+            {
+              "id": "d3c1",
+              "statement": "회사 스스로 ARR은 미래 매출을 가리키는 지표가 아니라고 못 박았다 — 갱신 실패·고객 이탈·사용량 감소가 반영되지 않는다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "에버퓨어 10-Q 경영진 설명",
+                  "publisher": "에버퓨어(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1474432/000147443226000114/pstg-20261101.htm",
+                  "date": "2026-12-09",
+                  "quote": "Subscription ARR is not indicative of future revenue as events or circumstances that impact future revenue such as (i) future non-renewals or cancellations of existing contracts or renewals of expired contracts, (ii) expansion, contraction and churn of existing customers or the acquisition of new customers, and (iii) changes in customers' on-demand consumption of our subscription services are not reflected in Subscription ARR.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d3c2",
+              "statement": "제품 주문은 납품 전까지 취소할 수 있어 RPO에서 빠지므로, 수주잔고 숫자가 장비 수요 전체를 보여 주지는 않는다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "에버퓨어 10-Q 경영진 설명",
+                  "publisher": "에버퓨어(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1474432/000147443226000114/pstg-20261101.htm",
+                  "date": "2026-12-09",
+                  "quote": "Product orders are generally cancelable until delivery has occurred, and as such, unfulfilled product orders that are cancelable are excluded from RPO. Cancelable orders will fluctuate depending on numerous factors.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "growthLink": "코드 33은 최근 3분기 동안 매출 증가율과 순이익률이 나란히 올라가는 그림을 보여 주고, 순이익 증가율만 들쭉날쭉하다. 이 가속의 직접적인 원인으로 회사가 지목한 것은 FlashArray·FlashBlade 수요 증가이고, 가격 인상과 고성능 구성 비중 이동이 뒤를 잇고, 하이퍼스케일러 출하 로열티는 그보다 작은 기여라고 적었다 — 즉 새 동력이 숫자를 끌고 있다는 증거는 아직 부분적이다. 이익률 쪽은 반대로 제품 매출총이익률이 72%에서 67%로 내려갔으므로, 순이익률 개선은 마진이 아니라 매출이 커지면서 판매·관리비 부담이 희석된 데서 나왔다고 보는 편이 공시와 맞는다.",
+      "quality": {
+        "newProduct": [],
+        "marketShare": [
+          {
+            "id": "q2a",
+            "statement": "회사는 점유율 수치를 공시하지 않았지만, 상위 5위권 하이퍼스케일러 중 두 번째 고객의 설계 수주를 따냈다고 밝혔다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "에버퓨어 3분기 실적 보도자료 (2026-11-18)",
+                "publisher": "에버퓨어(SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1474432/000147443226000110/everpure-ex991q3fy2027xpre.htm",
+                "date": "2026-11-18",
+                "quote": "Secured a design win with a second top-five hyperscaler , validating Everpure DirectFlash® technology in the world’s largest cloud environments.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "q2b",
+            "statement": "3분기 미국 매출은 6.832억 달러에서 9.718억 달러로 42% 늘었고, 미국 밖 매출은 2.813억 달러에서 4.880억 달러로 73% 늘어 해외 성장이 더 빨랐다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "에버퓨어 10-Q 경영진 설명",
+                "publisher": "에버퓨어(SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1474432/000147443226000114/pstg-20261101.htm",
+                "date": "2026-12-09",
+                "quote": "During the third quarter of fiscal 2027 compared to the third quarter of fiscal 2026, total revenue in the United States grew 42% from $683.2 million to $971.8 million while total rest of the world revenue grew 73% from $281.3 million to $488.0 million.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "marketStructure": [
+          {
+            "id": "q3a",
+            "statement": "가트너 엔터프라이즈 스토리지 플랫폼 매직 쿼드런트에서 2년 연속 리더로, 실행력 최상·비전 최장 자리에 올랐다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "에버퓨어 3분기 실적 보도자료 (2026-11-18)",
+                "publisher": "에버퓨어(SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1474432/000147443226000110/everpure-ex991q3fy2027xpre.htm",
+                "date": "2026-11-18",
+                "quote": "Named a Leader in the 2026 Gartner® Magic Quadrant™ for Enterprise Storage Platforms , positioned highest in execution and furthest in vision for the second consecutive year.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "q3b",
+            "statement": "하이퍼스케일러 쪽 매출은 고객 수가 극히 적은 구조라, 회사도 기존 하이퍼스케일러 확대와 신규 고객 확보를 따로 위험 요인에 적었다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "에버퓨어 3분기 실적 보도자료 (2026-11-18)",
+                "publisher": "에버퓨어(SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1474432/000147443226000110/everpure-ex991q3fy2027xpre.htm",
+                "date": "2026-11-18",
+                "quote": "our ability to expand with our existing hyperscale customers and land new hyperscale customers, our ability to meet the needs of hyperscalers for the entire spectrum of their online storage use cases",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "salesMargin": [
+          {
+            "id": "q4a",
+            "statement": "가격 인상과 고성능 구성 쪽으로의 비중 이동이 제품 매출 증가에 보탬이 됐다고 회사가 직접 적었다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "에버퓨어 10-Q 경영진 설명",
+                "publisher": "에버퓨어(SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1474432/000147443226000114/pstg-20261101.htm",
+                "date": "2026-12-09",
+                "quote": "Increased pricing, a mix shift to higher performance configurations and to a lesser extent, royalties from hyperscaler shipments also contributed to the increase in product revenue.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "q4b",
+            "statement": "회사는 특히 대기업 시장을 겨냥해 판매·마케팅비를 금액 기준으로 더 늘리겠다고 밝혔다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "에버퓨어 10-Q 경영진 설명",
+                "publisher": "에버퓨어(SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1474432/000147443226000114/pstg-20261101.htm",
+                "date": "2026-12-09",
+                "quote": "We expect our sales and marketing expenses to increase in absolute dollars, including investments to capture additional growth opportunities, in particular, in the enterprise market.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "costProductivity": [
+          {
+            "id": "q5a",
+            "statement": "연구개발 투자의 핵심을 자체 플래시 모듈의 집적도 향상과 하이퍼스케일러 대량 양산을 받쳐 줄 공급망 파트너의 생산 규모 확대에 두겠다고 했다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "에버퓨어 10-Q 경영진 설명",
+                "publisher": "에버퓨어(SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1474432/000147443226000114/pstg-20261101.htm",
+                "date": "2026-12-09",
+                "quote": "Key incremental investments will focus on accelerating density of our direct flash modules, increasing the operational scale of our supply chain partners to support large production deployments for our hyperscaler customer, and accelerating product development.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "q5b",
+            "statement": "부품 공급을 묶어 두려고 3분기에 1억 달러짜리 신용장을 발행했고, 전략적 부품 선구매로 영업현금흐름이 줄었다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "에버퓨어 10-Q 경영진 설명",
+                "publisher": "에버퓨어(SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1474432/000147443226000114/pstg-20261101.htm",
+                "date": "2026-12-09",
+                "quote": "In the third quarter of fiscal 2027, we issued a $100.0 million letter of credit related to component purchases, which expires in September 2027. … The decrease from changes in operating assets and liabilities were primarily impacted by strategic component purchases to support customer demand and secure component supply to support the growth of our business.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ]
+      },
+      "narrative": "새로운 것은 분명히 있다. 상위 5위권 하이퍼스케일러 두 곳이 이 회사의 DirectFlash 기술을 쓰기로 했고, 두 번째 수주는 2026년 8월 10일에 발표됐다. 여기에 데이터를 자동으로 찾아 관리하고 AI 에이전트에 안전하게 열어 주는 Everpure Data Intelligence, 추론 속도를 겨냥한 PureKVA 같은 신규 소프트웨어가 붙었다. 매출 쪽 숫자는 크다 — 3분기 제품 매출 9.48억 달러로 1년 전보다 77% 늘었고, RPO는 42억 달러로 44% 증가했다. 다만 회사 스스로 제품 매출 급증의 주된 원인을 FlashArray·FlashBlade 수요 증가로 적었고, 하이퍼스케일러 로열티는 가격 인상이나 고성능 구성 비중 이동보다도 작은 기여라고 했다. 신규 사업의 매출 금액은 따로 공개하지 않았고 \"기여가 늘고 있다\"는 말에 그쳤다 — 그래서 판정을 부분 충족으로 둔다. 이익 쪽은 오히려 역풍이다. 제품 매출총이익률이 72%에서 67%로, 구독 쪽도 73%에서 70%로 내려갔고 회사는 부품 가격 상승과 신제품 개발비 상각을 원인으로 들었다. 그래도 회사 가이던스는 2027 회계연도 매출을 52.0억~52.1억 달러(42% 증가), 회사 기준 영업이익을 10.8억~10.9억 달러(71~72% 증가)로 올려 잡았고 3개 분기 연속 상향이다. 꺾일 수 있는 지점은 회사가 직접 적어 뒀다 — 하이퍼스케일러가 요구하는 성능·가격 조건을 맞추지 못하거나, 대형 주문의 시점이 밀리거나, 부품값이 계속 오르는 경우다.",
+      "watch": [
+        "하이퍼스케일러 매출·로열티를 금액이나 비중으로 따로 공개하는지 — 숫자가 나오면 새 동력이 실제로 성장을 끌고 있다는 확인이 된다",
+        "제품 매출총이익률이 67%에서 더 내려가는지, 아니면 가격 인상 전가로 돌아서는지 — 부품값이 마진을 계속 깎으면 이익 성장은 매출 성장보다 느려진다",
+        "RPO 44%·ARR 20% 증가율이 다음 분기에도 유지되는지 — 꺾이면 서비스형 전환 동력이 식고 있다는 신호다",
+        "두 번째 하이퍼스케일러의 실제 양산 출하 시점과, 세 번째 고객 수주 발표가 나오는지"
+      ],
+      "sourceGap": "실적 발표 콜 원고와 국내 증권사 리포트를 받지 못해, 하이퍼스케일러·데이터 인텔리전스의 매출 금액과 2028 회계연도 예비 전망의 세부 숫자는 확인하지 못했다.",
+      "factcheck": {
+        "verdict": "partial",
+        "removed": [
+          "q1a",
+          "q1b"
+        ],
+        "reasons": [
+          "q1a: Statement claims Everpure Data Intelligence is 'most important' new product, but quote only mentions it was 'expanded' - no source says it's most important",
+          "q1b: Statement says 'closed division' (공개 부문=public division) but quote says 'closed division' - different regulatory categories"
+        ]
+      },
+      "status": "done",
+      "v": 2,
+      "researchedOn": "2026-12-17",
+      "asOf": "2026-12-09",
+      "why": "신규",
+      "docs": [
+        {
+          "label": "실적 보도자료 (2026-11-18)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1474432/000147443226000110/everpure-ex991q3fy2027xpre.htm",
+          "filingDate": "2026-11-18"
+        },
+        {
+          "label": "실적 보도자료 (2026-08-26)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1474432/000147443226000084/everpure-ex991q2fy2027xpre.htm",
+          "filingDate": "2026-08-26"
+        },
+        {
+          "label": "10-Q 경영진 설명 (2026-12-09)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1474432/000147443226000114/pstg-20261101.htm",
+          "filingDate": "2026-12-09"
+        }
+      ],
+      "code33": {
+        "rows": [
+          {
+            "periodEnd": "2026-11-01",
+            "revenueYoy": 51.4,
+            "netIncomeYoy": 83.2,
+            "netMargin": 6.9
+          },
+          {
+            "periodEnd": "2026-08-02",
+            "revenueYoy": 37.7,
+            "netIncomeYoy": 57.4,
+            "netMargin": 6.3
+          },
+          {
+            "periodEnd": "2026-05-03",
+            "revenueYoy": 35.2,
+            "netIncomeYoy": 272,
+            "netMargin": 2.3
+          }
+        ],
+        "rising": {
+          "revenue": true,
+          "netIncome": false,
+          "netMargin": true
+        },
+        "all": false
+      },
+      "quarters": [
+        {
+          "periodEnd": "2026-11-01",
+          "revenue": 1459791000,
+          "netIncome": 100395000,
+          "yoy": {
+            "revenue": 51.4,
+            "profit": 178.3,
+            "netIncome": 83.2,
+            "priorEnd": "2025-11-02"
+          }
+        },
+        {
+          "periodEnd": "2026-08-02",
+          "revenue": 1185898000,
+          "netIncome": 74149000,
+          "yoy": {
+            "revenue": 37.7,
+            "profit": 1196.6,
+            "netIncome": 57.4,
+            "priorEnd": "2025-08-03"
+          }
+        },
+        {
+          "periodEnd": "2026-05-03",
+          "revenue": 1052896000,
+          "netIncome": 24078000,
+          "yoy": {
+            "revenue": 35.2,
+            "profit": 164,
+            "netIncome": 272,
+            "priorEnd": "2025-05-04"
+          }
+        },
+        {
+          "periodEnd": "2026-02-01",
+          "revenue": 1058903000,
+          "netIncome": 100252000,
+          "yoy": {
+            "revenue": 20.4,
+            "profit": 105.3,
+            "netIncome": 136.2,
+            "priorEnd": "2025-02-02"
+          }
+        }
+      ],
+      "consensus": {
+        "saleCy": 42.28,
+        "saleNy": 37.68,
+        "epsCy": 48.85,
+        "epsNy": 45.14
+      }
+    },
+    "GEV": {
+      "drivers": [
+        {
+          "what": "AI 데이터센터 전력 수요로 가스터빈이 공급자 우위 시장이 되면서, 늘린 생산능력과 높아진 가격에 받은 수주가 실적으로 들어오고 있다",
+          "kind": "industry",
+          "stage": "이익 기여 중",
+          "since": "2025",
+          "basis": [
+            {
+              "id": "d1-b1",
+              "statement": "3분기에 가스 장비 신규 계약 11GW를 맺고 5GW를 출하하면서 확정 수주잔고가 53GW에서 64GW로 늘었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "GE 버노바 3분기 실적 보도자료 (2026-10-28)",
+                  "publisher": "GE Vernova (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1996810/000199681026000162/gevpressrelease3q26.htm",
+                  "date": "2026-10-28",
+                  "quote": "Signed 11 gigawatts (GW) of new gas equipment contracts, including 8 GW of slot reservation agreements and 3 GW of orders. Converted 13 GW of existing slot reservation agreements to orders and shipped 5 GW of equipment; resulting in backlog growth from 53 to 64 GW and a decrease in slot reservation agreements from 63 to 58 GW .",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1-b2",
+              "statement": "회사는 가스터빈 연간 생산량을 2026년 3분기 20GW로 올리고 2028년 24GW, 2030년 30GW까지 늘리는 중이라고 밝혔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "GE 버노바 2분기 실적 보도자료 (2026-07-22)",
+                  "publisher": "GE Vernova (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1996810/000199681026000147/gevpressrelease2q26.htm",
+                  "date": "2026-07-22",
+                  "quote": "We now expect to have at least 125 GW of gas equipment under contract by year-end 2026. To meet this demand, we remain on track to deliver 20 GW of annual gas turbine output in the third quarter of 2026, with 24 GW in 2028, and we are implementing actions to produce 30 GW in 2030 .",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "revenueImpact": [
+            {
+              "id": "d1-r1",
+              "statement": "3분기 파워 부문 수주는 218억 달러로 유기 기준(인수 효과를 뺀 성장) 178%, 매출은 61억 달러로 25% 늘었고 회사는 가스 파워 장비가 이끌었다고 썼다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "GE 버노바 3분기 실적 보도자료 (2026-10-28)",
+                  "publisher": "GE Vernova (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1996810/000199681026000162/gevpressrelease3q26.htm",
+                  "date": "2026-10-28",
+                  "quote": "Orders of $21.8 billion increased + 178% organically and revenues of $6.1 billion increased + 25% on a U.S. GAAP basis and organically*, led by Gas Power equipment.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1-r2",
+              "statement": "가스 파워 장비 수주잔고와 슬롯예약계약을 합한 규모는 116GW에서 122GW로 늘었고, 회사는 연말까지 최소 130GW에 이를 것으로 본다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "GE 버노바 3분기 실적 보도자료 (2026-10-28)",
+                  "publisher": "GE Vernova (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1996810/000199681026000162/gevpressrelease3q26.htm",
+                  "date": "2026-10-28",
+                  "quote": "Gas Power equipment backlog and slot reservation agreements grew from 116 to 122 GW; now anticipate reaching at least 130 GW by year-end 2026",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "profitImpact": [
+            {
+              "id": "d1-p1",
+              "statement": "근거 없음(출처에 없는 숫자라 제거됨)",
+              "evidence_level": "no_source",
+              "sources": [
+                {
+                  "title": "GE 버노바 3분기 실적 보도자료 (2026-10-28)",
+                  "publisher": "GE Vernova (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1996810/000199681026000162/gevpressrelease3q26.htm",
+                  "date": "2026-10-28",
+                  "quote": "Segment EBITDA was $1.3 billion and segment EBITDA margin was 21.4% , up +800 basis points , +830 basis points organically*, primarily driven by favorable price and higher volume at Gas Power, partially offset by the impact of inflation.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ],
+              "statementOriginal": "파워 부문 EBITDA 마진은 21.4%로 1년 전보다 800bp(8%p) 올랐고, 회사는 가스 파워의 유리한 가격과 늘어난 물량이 주된 이유라고 적었다.",
+              "stripped": true
+            },
+            {
+              "id": "d1-p2",
+              "statement": "iM증권은 3분기에 수주한 가스터빈 가격이 2025년 4분기보다 kW당 20% 이상 높다고 분석했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "[GE베르노바 (NYS:GEV)] 가격인상 효과 본격화 되면서 수익성 개선 가속화",
+                  "publisher": "iM증권",
+                  "url": "https://rreport.einfomax.co.kr/report/eqmixxczeciielqgcgxegeq.pdf",
+                  "date": "2026-11-03",
+                  "quote": "무엇보다 올해 3분기 수주한 가스터빈 가격의 경우 2025년 4분기 대비 kW당 20% 이상 높은 수준이다.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "expectedGrowth": [
+            {
+              "id": "d1-e1",
+              "statement": "회사의 2026년 가이던스(회사가 내놓은 전망)는 파워 부문 유기 매출 19~21% 성장과 부문 EBITDA 마진 19~21%로, 직전 전망보다 올려 잡은 것이다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "GE 버노바 3분기 실적 보도자료 (2026-10-28)",
+                  "publisher": "GE Vernova (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1996810/000199681026000162/gevpressrelease3q26.htm",
+                  "date": "2026-10-28",
+                  "quote": "Power : 19%-21% organic revenue* growth, up from 18%-20%, and 19%-21% segment EBITDA margin, up from 17%-19%.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1-e2",
+              "statement": "한화투자증권은 높아진 가격에 수주한 장비가 실적에 반영되고 생산성이 더해지면서 발전·전력화 부문 이익률이 오를 것으로 봤다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "[GE 버노바 (NYS:GEV)] 발전 설비부터 송배전까지",
+                  "publisher": "한화투자증권",
+                  "url": "https://rreport.einfomax.co.kr/report/eqmzimglcixxgmlgcgxegeq.pdf",
+                  "date": "2026-11-23",
+                  "quote": "- 높아진 가격에 수주한 장비가 실적에 반영되고 생산성 개선이 더해지면서 발전·전력화 부문의 이익률 상승 기대",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "counter": [
+            {
+              "id": "d1-c1",
+              "statement": "JP모건은 파워 부문 장비 수주가 이미 정점에 있고 앞으로 몇 해 동안 줄어들 것으로 본다며 투자의견을 내렸다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "JPMorgan downgrades GE Vernova, citing expected peak in AI capex",
+                  "publisher": "CNBC",
+                  "url": "https://www.cnbc.com/2026/12/07/jpmorgan-downgrades-ge-vernova-citing-expected-peak-in-ai-capex.html",
+                  "date": "2026-12-07",
+                  "quote": "Equipment orders are likely at a peak in the Power business, and we expect several years of declines ahead",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1-c2",
+              "statement": "키움증권은 신규 슬롯 둔화가 주가를 눌렀다며, 문제는 수요가 아니라 납기라고 적었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "[GE베르노바 (NYS:GEV)] 이제는 수주보다 이익을 볼 때",
+                  "publisher": "키움증권",
+                  "url": "https://rreport.einfomax.co.kr/report/eqmigxelmlxemqmgcgxegeq.pdf",
+                  "date": "2026-10-29",
+                  "quote": "- 신규 슬롯 둔화에 주가 하락, ‘32년 슬롯까지 판매되는 등 수요가 아닌 납기의 문제",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "what": "변압기 업체 Prolec GE 잔여 50% 지분 인수 — 전력화 부문에 통째로 들어오면서 변압기·스위치기어 매출을 키웠다",
+          "kind": "contract",
+          "stage": "이익 기여 중",
+          "since": "2026-02",
+          "basis": [
+            {
+              "id": "d2-b1",
+              "statement": "회사는 2026년 2월 2일 합작사였던 Prolec GE의 남은 50% 지분을 현금 52억 달러에 사들여 인수를 끝냈다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "GE 버노바 10-Q 경영진 설명 (2026-10-28)",
+                  "publisher": "GE Vernova (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1996810/000199681026000163/gev-20260930.htm",
+                  "date": "2026-10-28",
+                  "quote": "Prolec GE. On February 2, 2026, we completed the acquisition of the remaining 50% stake of Prolec GE, our former unconsolidated joint venture with Xignux. We paid cash consideration of $5.2 billion for this acquisition.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d2-b2",
+              "statement": "Prolec GE 는 발전·송전·배전용 변압기와 부품을 만드는 회사로, 2026년 2월 2일부터 전력화 부문 실적에 들어온다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "GE 버노바 10-Q 경영진 설명 (2026-10-28)",
+                  "publisher": "GE Vernova (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1996810/000199681026000163/gev-20260930.htm",
+                  "date": "2026-10-28",
+                  "quote": "It produces a wide variety of transformers and transformer components for the generation, transmission, and distribution of electricity, complemented by its broad transformer services offering. Net assets and results of operations of Prolec GE are included in our results commencing on February 2, 2026 and are reported within the Electrification segment.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "revenueImpact": [
+            {
+              "id": "d2-r1",
+              "statement": "전력화 부문 3분기 매출은 39억 달러로 51% 늘었고, 인수 효과를 뺀 유기 기준으로는 16% 증가했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "GE 버노바 3분기 실적 보도자료 (2026-10-28)",
+                  "publisher": "GE Vernova (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1996810/000199681026000162/gevpressrelease3q26.htm",
+                  "date": "2026-10-28",
+                  "quote": "Revenues of $3.9 billion increased + 51% , + 16% organically*, driven by Grid Systems Integration and Power Transmission .",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d2-r2",
+              "statement": "전력화 장비 수주잔고는 422억 달러로 1년 전보다 157억 달러(60%) 늘었고, 이 가운데 50억 달러가 Prolec GE 몫이다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "GE 버노바 3분기 실적 보도자료 (2026-10-28)",
+                  "publisher": "GE Vernova (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1996810/000199681026000162/gevpressrelease3q26.htm",
+                  "date": "2026-10-28",
+                  "quote": "Increased equipment backlog to $ 42.2 billion, up $ 15.7 billion, or 60% year-over-year, including $5 billion from Prolec GE .",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "profitImpact": [
+            {
+              "id": "d2-p1",
+              "statement": "근거 없음(출처에 없는 숫자라 제거됨)",
+              "evidence_level": "no_source",
+              "sources": [
+                {
+                  "title": "GE 버노바 3분기 실적 보도자료 (2026-10-28)",
+                  "publisher": "GE Vernova (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1996810/000199681026000162/gevpressrelease3q26.htm",
+                  "date": "2026-10-28",
+                  "quote": "Segment EBITDA was $0.7 billion and segment EBITDA margin was 19.1% , up + 400 basis points , + 470 basis points organically*, due to higher volume and productivity at Grid Systems Integration and higher volume, productivity, and fa vorable price at Power Transmission.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ],
+              "statementOriginal": "전력화 부문 EBITDA 마진은 19.1%로 1년 전보다 400bp(4%p) 올랐다.",
+              "stripped": true
+            },
+            {
+              "id": "d2-p2",
+              "statement": "회사는 3분기 영업이익 증가분 가운데 전력화에서 4억 달러가 나왔고, Power Transmission 의 Prolec GE 인수와 물량·생산성·가격이 이유라고 설명했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "GE 버노바 10-Q 경영진 설명 (2026-10-28)",
+                  "publisher": "GE Vernova (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1996810/000199681026000163/gev-20260930.htm",
+                  "date": "2026-10-28",
+                  "quote": "at Electrification of $0.4 billion , primarily at Power Transmission due to the acquisition of Prolec GE, higher volume, productivity, and favorable price, and at Grid Systems Integration due to higher volume and productivity ;",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "expectedGrowth": [
+            {
+              "id": "d2-e1",
+              "statement": "근거 없음(출처에 없는 숫자라 제거됨)",
+              "evidence_level": "no_source",
+              "sources": [
+                {
+                  "title": "GE 버노바 3분기 실적 보도자료 (2026-10-28)",
+                  "publisher": "GE Vernova (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1996810/000199681026000162/gevpressrelease3q26.htm",
+                  "date": "2026-10-28",
+                  "quote": "Electrification : Revenue of $14.5-$15.0 billion, including approximately $3.1 billion from Prolec GE , and 18%-20% segment EBITDA margin, now trending toward the higher end of the range.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ],
+              "statementOriginal": "회사의 2026년 가이던스는 전력화 매출 145억~150억 달러(이 가운데 Prolec GE 약 31억 달러)와 부문 EBITDA 마진 18~20%이며, 마진은 범위 위쪽으로 가고 있다고 밝혔다.",
+              "stripped": true
+            }
+          ],
+          "counter": [
+            {
+              "id": "d2-c1",
+              "statement": "판매·관리비(SG&A)는 분기 1억 달러, 연초 이후 4억 달러 늘었고 회사는 Prolec GE 인수에 따른 비용과 인건비 상승을 이유로 들었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "GE 버노바 10-Q 경영진 설명 (2026-10-28)",
+                  "publisher": "GE Vernova (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1996810/000199681026000163/gev-20260930.htm",
+                  "date": "2026-10-28",
+                  "quote": "Selling, general, and administrative costs increased $0.1 billion for the quarter and $0.4 billion for the year , p rimarily due to incremental costs associated with the acquisition of Prolec GE and labor inflation, partially offset by cost reduction activities.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d2-c2",
+              "statement": "전력화 수주는 54억 달러로 유기 기준 9% 줄었는데, 회사는 지난해 3분기의 대형 동기조상기 수주 때문이라고 설명했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "GE 버노바 3분기 실적 보도자료 (2026-10-28)",
+                  "publisher": "GE Vernova (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1996810/000199681026000162/gevpressrelease3q26.htm",
+                  "date": "2026-10-28",
+                  "quote": "Orders of $5.4 billion decreased (9)% organically, given large synchronous condenser orders in the third quarter of last year, with continued strong demand for grid equipment and a book-to-bill ratio of approximately 1.4 .",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "what": "AI 데이터센터용 차세대 전력 규격 800VDC 제품군 — 하이퍼스케일러로부터 첫 MV-UPS 수주",
+          "kind": "product",
+          "stage": "출시",
+          "since": "2026",
+          "basis": [
+            {
+              "id": "d3-b1",
+              "statement": "iM증권은 회사가 차세대 AI 데이터센터 전력 규격인 800VDC 제품을 개발 중이고 하이퍼스케일러로부터 첫 MV-UPS 제품을 수주했다고 적었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "[GE베르노바 (NYS:GEV)] 가격인상 효과 본격화 되면서 수익성 개선 가속화",
+                  "publisher": "iM증권",
+                  "url": "https://rreport.einfomax.co.kr/report/eqmixxczeciielqgcgxegeq.pdf",
+                  "date": "2026-11-03",
+                  "quote": "한편, 차세대 AI 데이터센터 전력 패러다임 800VDC 관련하여 제품 개발이 순조롭게 진행 중에 있다. 즉, 하이퍼스케일러로부터 첫 MV-UPS 제품 등을 수주 받았을 뿐만 아니라, SST 제품의 경우 올해 4분기에 수주가 가시화 될 것이다.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d3-b2",
+              "statement": "회사 최고경영자는 전력회사와 데이터센터 고객을 위한 새 해법을 계속 개발하고 있다고 밝혔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "GE 버노바 3분기 실적 보도자료 (2026-10-28)",
+                  "publisher": "GE Vernova (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1996810/000199681026000162/gevpressrelease3q26.htm",
+                  "date": "2026-10-28",
+                  "quote": "We continue to innovate and develop new solutions for utility and data center customers to meet growing demand , including electrification technologies that support integration and resiliency .",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "revenueImpact": [
+            {
+              "id": "d3-r1",
+              "statement": "회사는 2분기까지 데이터센터 수주가 50억 달러를 넘어 2025년 연간 합계의 두 배를 웃돈다고 밝혔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "GE 버노바 2분기 실적 보도자료 (2026-07-22)",
+                  "publisher": "GE Vernova (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1996810/000199681026000147/gevpressrelease2q26.htm",
+                  "date": "2026-07-22",
+                  "quote": "We are also seeing continued demand growth in Electrification, with data center orders reaching over $5 billion year-to-date , more than double our 2025 total.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d3-r2",
+              "statement": "iM증권은 3분기까지 데이터센터 관련 수주가 60억 달러를 넘어섰다고 적었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "[GE베르노바 (NYS:GEV)] 가격인상 효과 본격화 되면서 수익성 개선 가속화",
+                  "publisher": "iM증권",
+                  "url": "https://rreport.einfomax.co.kr/report/eqmixxczeciielqgcgxegeq.pdf",
+                  "date": "2026-11-03",
+                  "quote": "특히 올해 3분기까지 데이터센터 관련 수주의 경우 60억달러를 상회하면서 확대되고 있는 중이다.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "profitImpact": [],
+          "expectedGrowth": [],
+          "counter": [
+            {
+              "id": "d3-c1",
+              "statement": "같은 전력화 부문 안에서도 Grid Systems Integration 의 고압직류 솔루션 수주잔고는 줄었다고 회사가 적었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "GE 버노바 10-Q 경영진 설명 (2026-10-28)",
+                  "publisher": "GE Vernova (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1996810/000199681026000163/gev-20260930.htm",
+                  "date": "2026-10-28",
+                  "quote": "RPO as of September 30, 2026 increased $11.9 billion ( 35% ) from December 31, 2025 , primarily due to the acquisition of P rolec GE of $5.0 billion and demand for switchgear and transformers at Power Transmission, and demand for alternating current substation solutions, partially offset by decreases in high-voltage direct current solutions at Grid Systems Integration.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "growthLink": "코드 33 으로 본 매출 증가율은 1분기 16.3%, 2분기 21.9%, 3분기 26.8%로 세 분기 연속 빨라졌다. 회사는 그 이유를 가스 파워의 에어로데리버티브·중대형 가스터빈 출하 증가와 유리한 가격, 그리고 전력화의 Prolec GE 편입과 변압기·스위치기어 물량 증가라고 적었다 — 가속의 원인이 공시 문장으로 그대로 확인된다. 순이익률은 1분기 50.8%에서 3분기 10.2%로 내려온 것처럼 보이지만, 1분기 숫자에는 Prolec GE 지분 재평가 차익이 들어 있어 본업 흐름과 다르게 읽어야 한다.",
+      "headline": "AI 데이터센터발 가스터빈 가격·물량 상승이 파워 마진 21.4%를 만들었다",
+      "nVerdict": "충족",
+      "quality": {
+        "newProduct": [
+          {
+            "id": "q1-1",
+            "statement": "회사는 AI 전력 수요에 맞춰 가스터빈 연간 생산량을 2026년 3분기 20GW로 올렸고 2028년 24GW, 2030년 30GW까지 늘릴 계획이다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "GE 버노바 2분기 실적 보도자료 (2026-07-22)",
+                "publisher": "GE Vernova (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1996810/000199681026000147/gevpressrelease2q26.htm",
+                "date": "2026-07-22",
+                "quote": "We now expect to have at least 125 GW of gas equipment under contract by year-end 2026. To meet this demand, we remain on track to deliver 20 GW of annual gas turbine output in the third quarter of 2026, with 24 GW in 2028, and we are implementing actions to produce 30 GW in 2030 .",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "marketShare": [],
+        "marketStructure": [
+          {
+            "id": "q3-1",
+            "statement": "iM증권은 가스터빈이 공급이 수요를 따라가지 못하는 공급자 우위 시장이 됐고 앞으로 판매가를 더 올릴 환경이라고 봤다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "[GE베르노바 (NYS:GEV)] 가격인상 효과 본격화 되면서 수익성 개선 가속화",
+                "publisher": "iM증권",
+                "url": "https://rreport.einfomax.co.kr/report/eqmixxczeciielqgcgxegeq.pdf",
+                "date": "2026-11-03",
+                "quote": "이는 공급이 수요를 따라가지 못하는 공급자 우위 시장 구조가 도래한 것을 의미하는 것으로 향후 판매 가격을 더욱 더 인상할 수 있는 환경 등이 조성될 것이다.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "q3-2",
+            "statement": "키움증권은 2032년 슬롯까지 팔렸다며 지금 문제는 수요가 아니라 납기라고 적었다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "[GE베르노바 (NYS:GEV)] 이제는 수주보다 이익을 볼 때",
+                "publisher": "키움증권",
+                "url": "https://rreport.einfomax.co.kr/report/eqmigxelmlxemqmgcgxegeq.pdf",
+                "date": "2026-10-29",
+                "quote": "- 신규 슬롯 둔화에 주가 하락, ‘32년 슬롯까지 판매되는 등 수요가 아닌 납기의 문제",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "salesMargin": [
+          {
+            "id": "q4-1",
+            "statement": "회사는 3분기에 설비투자로 6억 달러를 썼고, 2025~2028년 60억 달러 설비투자 계획의 일부로 파워·전력화 생산능력을 늘리고 있다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "GE 버노바 3분기 실적 보도자료 (2026-10-28)",
+                "publisher": "GE Vernova (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1996810/000199681026000162/gevpressrelease3q26.htm",
+                "date": "2026-10-28",
+                "quote": "Invested $0.6 billion in capital expenditures, including to increase production in Power and Electrification, as part of its commitment to invest $6 billion in capex from 2025 through 2028, including $1 billion from Prolec GE from 2026 to 2028.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "q4-2",
+            "statement": "회사 최고재무책임자는 수주잔고가 유리한 가격과 신중한 수주 심사 덕에 더 나은 마진으로 늘고 있다고 말했다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "GE 버노바 3분기 실적 보도자료 (2026-10-28)",
+                "publisher": "GE Vernova (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1996810/000199681026000162/gevpressrelease3q26.htm",
+                "date": "2026-10-28",
+                "quote": "Our backlog continues to expand driven by equipment growth at Power and Electrification, at improved margins from favorable price and disciplined underwriting, and services growth at Power ,” said GE Vernova CFO Ken Park s.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "costProductivity": [
+          {
+            "id": "q5-1",
+            "statement": "SK증권은 약 90억 달러 규모 Trench 인수로 부품 내재화를 추진한다고 적었다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "[GE베르노바 (NYS:GEV)] 가스터빈 마진상승효과 본격화",
+                "publisher": "SK증권",
+                "url": "https://rreport.einfomax.co.kr/report/eqmiiexmqeqmzxigcgxegeq.pdf",
+                "date": "2026-10-30",
+                "quote": "- 약 90억달러 Trench 인수로 부품 내재화 추진, 풍력은 흑자전환에도 수주 회복 시점 관망 필요",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "q5-2",
+            "statement": "회사는 3분기 연구개발에 4억 달러를 썼고 이는 2025~2028년 50억 달러 연구개발 계획의 일부라고 밝혔다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "GE 버노바 3분기 실적 보도자료 (2026-10-28)",
+                "publisher": "GE Vernova (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1996810/000199681026000162/gevpressrelease3q26.htm",
+                "date": "2026-10-28",
+                "quote": "Funded $0.4 billion in research and development (R&D) spending, to advance breakthrough energy tr ans ition technologies, as part of its commitment to invest $5 billion in R&D from 2025 through 2028.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ]
+      },
+      "narrative": "지금 GE 버노바의 이익을 만들고 있는 새로운 것은 AI 데이터센터가 불러온 가스터빈 수요, 그리고 그 수요에 맞춘 생산능력 증설과 가격 인상이다. 3분기에 가스 장비 신규 계약 11GW를 맺고 5GW를 출하하면서 확정 수주잔고가 53GW에서 64GW로 늘었고, 가스 장비 수주잔고와 슬롯예약계약 합계는 116GW에서 122GW가 됐다. 그 결과 파워 부문 매출은 61억 달러로 25% 늘었고, 회사는 가스 파워 장비가 이끌었다고 적었다. 이익 쪽이 더 크게 움직였다 — 파워 부문 EBITDA 마진은 21.4%로 1년 전보다 800bp 올랐으며 회사는 유리한 가격과 늘어난 물량을 이유로 들었고, iM증권은 3분기 수주 가격이 2025년 4분기보다 kW당 20% 이상 높다고 봤다. 두 번째 동력은 2026년 2월에 현금 52억 달러로 끝낸 Prolec GE 잔여 지분 인수로, 전력화 부문 매출은 39억 달러(+51%)로 뛰었지만 인수 효과를 뺀 유기 성장은 16%였다는 점은 구분해 봐야 한다. 세 번째인 데이터센터용 800VDC 제품군은 아직 초기다 — 하이퍼스케일러로부터 첫 MV-UPS를 수주했다는 증권사 설명은 있지만 매출·이익 숫자는 없다. 기대 성장률은 회사 가이던스로 파워 유기 매출 19~21% 성장·부문 EBITDA 마진 19~21%, 전력화 매출 145억~150억 달러·부문 마진 18~20%다. 이 그림을 꺾을 수 있는 것은 수요 자체보다 주기다 — JP모건은 파워 부문 장비 수주가 이미 정점이고 앞으로 몇 해 줄어들 것으로 봤다. 실제로 전력화 수주는 3분기에 유기 기준 9% 감소했고, Prolec GE 인수 비용과 인건비로 판매·관리비가 분기 1억 달러 늘었다.",
+      "sourceGap": "3분기 실적 발표 콜 원고를 읽지 못해 800VDC·MV-UPS 신제품의 매출 규모는 증권사 리포트 설명 외에 확인할 자료가 없었다.",
+      "ticker": "GEV",
+      "watch": [
+        "가스 장비 수주잔고와 슬롯예약계약 합계가 회사가 말한 연말 최소 130GW에 닿는지 (3분기 122GW)",
+        "파워 부문 EBITDA 마진이 가이던스 상단인 21% 선을 4분기에도 지키는지 (3분기 21.4%)",
+        "전력화 부문 유기 매출 성장률이 3분기 16%에서 다시 올라오는지, 데이터센터 수주가 계속 쌓이는지",
+        "JP모건이 지적한 대로 파워 부문 장비 수주가 꺾이는지 — 4분기 신규 가스 장비 계약 GW 와 수주 금액",
+        "풍력 부문이 3분기의 분기 흑자(EBITDA 마진 2.6%)를 이어가는지"
+      ],
+      "factcheck": {
+        "verdict": "pass",
+        "removed": [],
+        "reasons": []
+      },
+      "status": "done",
+      "v": 2,
+      "researchedOn": "2026-12-17",
+      "asOf": "2026-10-28",
+      "why": "신규",
+      "docs": [
+        {
+          "label": "실적 보도자료 (2026-10-28)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1996810/000199681026000162/gevpressrelease3q26.htm",
+          "filingDate": "2026-10-28"
+        },
+        {
+          "label": "실적 보도자료 (2026-07-22)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1996810/000199681026000147/gevpressrelease2q26.htm",
+          "filingDate": "2026-07-22"
+        },
+        {
+          "label": "10-Q 경영진 설명 (2026-10-28)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1996810/000199681026000163/gev-20260930.htm",
+          "filingDate": "2026-10-28"
+        }
+      ],
+      "code33": {
+        "rows": [
+          {
+            "periodEnd": "2026-09-30",
+            "revenueYoy": 26.8,
+            "netIncomeYoy": 185.6,
+            "netMargin": 10.2
+          },
+          {
+            "periodEnd": "2026-06-30",
+            "revenueYoy": 21.9,
+            "netIncomeYoy": 30,
+            "netMargin": 6
+          },
+          {
+            "periodEnd": "2026-03-31",
+            "revenueYoy": 16.3,
+            "netIncomeYoy": 1768.1,
+            "netMargin": 50.8
+          }
+        ],
+        "rising": {
+          "revenue": true,
+          "netIncome": false,
+          "netMargin": false
+        },
+        "all": false
+      },
+      "quarters": [
+        {
+          "periodEnd": "2026-09-30",
+          "revenue": 12642000000,
+          "netIncome": 1291000000,
+          "yoy": {
+            "revenue": 26.8,
+            "profit": 280.9,
+            "netIncome": 185.6,
+            "priorEnd": "2025-09-30"
+          }
+        },
+        {
+          "periodEnd": "2026-06-30",
+          "revenue": 11104000000,
+          "netIncome": 668000000,
+          "yoy": {
+            "revenue": 21.9,
+            "profit": 72.8,
+            "netIncome": 30,
+            "priorEnd": "2025-06-30"
+          }
+        },
+        {
+          "periodEnd": "2026-03-31",
+          "revenue": 9339000000,
+          "netIncome": 4745000000,
+          "yoy": {
+            "revenue": 16.3,
+            "profit": 316.3,
+            "netIncome": 1768.1,
+            "priorEnd": "2025-03-31"
+          }
+        },
+        {
+          "periodEnd": "2025-12-31",
+          "revenue": 10956000000,
+          "netIncome": 3664000000,
+          "yoy": {
+            "revenue": 3.8,
+            "profit": 1.3,
+            "netIncome": 657,
+            "priorEnd": "2024-12-31"
+          }
+        }
+      ],
+      "consensus": {
+        "saleCy": 23.73,
+        "saleNy": 14.26,
+        "epsCy": 79.79,
+        "epsNy": -17.47
+      }
+    },
+    "TXN": {
+      "ticker": "TXN",
+      "headline": "AI 데이터센터용 아날로그 칩 수요가 300mm 원가 우위와 겹쳐 이익률을 밀어 올리는 중",
+      "nVerdict": "충족",
+      "drivers": [
+        {
+          "what": "AI 데이터센터향 아날로그 반도체 — 랙 단위로 파는 AI 서버에 들어가는 전력·신호 칩이 새 전방시장이 됐다",
+          "kind": "industry",
+          "stage": "이익 기여 중",
+          "since": "2025",
+          "basis": [
+            {
+              "id": "d1b1",
+              "statement": "AI 서버를 랙 단위로 파는 방식이 퍼지면서 데이터센터용 아날로그 반도체 수요가 2025년 상반기를 기점으로 분기마다 성장폭을 키우고 있다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "[텍사스 인스트루먼츠 (NAS:TXN)] 데이터센터향 매출액 증가폭 지속 확대",
+                  "publisher": "하나증권",
+                  "url": "https://rreport.einfomax.co.kr/report/eqqxmlezzgkzziigcgxegeq.pdf",
+                  "date": "2026-04-24",
+                  "quote": "AI용 서버의 랙 스케일 판매가 아날로그 반도체 수요를 증가시키고 있다. 이를 반증하듯 GB200 NVL72 출하가 시작된 2025년 상반기를 기점으로 데이터센터향 매출액의 전년동기대비 성장폭이 매분기 확대되고 있다.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1b2",
+              "statement": "회사는 가장 최근 분기 매출이 1년 전보다 28% 늘었고, 산업·자동차와 함께 데이터센터에서 성장이 이어졌다고 밝혔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "텍사스 인스트루먼츠 실적 보도자료 (2026-10-21)",
+                  "publisher": "텍사스 인스트루먼츠 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/97476/000009747626000165/q32026txnex99-eredgar.htm",
+                  "date": "2026-10-21",
+                  "quote": "• \"Revenue increased 11% sequentially and 28% from the same quarter a year ago with continued broad growth in industrial, automotive and data center.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "revenueImpact": [
+            {
+              "id": "d1r1",
+              "statement": "하나증권은 데이터센터용 매출이 2026년 1분기에 1년 전보다 90% 늘었고 2025년 기준 전체 매출의 9%를 차지해 2024년보다 4%p 커졌다고 추정했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "[텍사스 인스트루먼츠 (NAS:TXN)] 데이터센터향 매출액 증가폭 지속 확대",
+                  "publisher": "하나증권",
+                  "url": "https://rreport.einfomax.co.kr/report/eqqxmlezzgkzziigcgxegeq.pdf",
+                  "date": "2026-04-24",
+                  "quote": "전사 매출의 33%를 차지하는 산업용 매출 회복에 더해 데이터센터 매출액이 빠르게 증가하고 있다. 2025년 기준 데이터센터용 매출비중은 9%로 2024년 대비 4%p 성장했다. 데이터센터향 매출액은 26년 1분기 기준 전년동기대비 90% 성장했고, 견조한 AI 수요를 감안하면 2분기에도 증가세를 시현할 것으로 추정된다.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1r2",
+              "statement": "신한투자증권은 2분기 매출 54.6억 달러가 1년 전보다 22.8% 늘었고 데이터센터 매출은 전년 대비 두 배를 넘었다고 적었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "[텍사스 인스트루먼츠 (NAS:TXN)] 견조한 본업, 800VDC는 실적 증명 필요",
+                  "publisher": "신한투자증권",
+                  "url": "https://rreport.einfomax.co.kr/report/eqlklkqkgkmxgkggcgxegeq.pdf",
+                  "date": "2026-07-24",
+                  "quote": "2Q26 매출액 54.6억달러(YoY+22.8% 이하 전년동기대비), 영업이익 23.1 억달러(+47.8%, OPM 42.3%)로 컨센서스를 각각 4.2%, 8.9% 상회. 최종 수요처별 매출은 데이터센터가 전년대비 두 배 이상, 산업용 +30%, 전장 10% 중반대 증가해 전방산업의 수요 증대 확인.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "profitImpact": [
+            {
+              "id": "d1p1",
+              "statement": "아날로그 부문 영업이익률은 51.0%로 1년 전 39.8%에서 올라갔고, 같은 부문 매출은 32% 늘었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "텍사스 인스트루먼츠 10-Q 경영진 설명",
+                  "publisher": "텍사스 인스트루먼츠 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/97476/000009747626000169/txn-20260930.htm",
+                  "date": "2026-10-23",
+                  "quote": "Analog (includes Power and Signal Chain product lines) \nQ3 2026 | Q3 2025 | Change | \nRevenue | $ | 4,911 | $ | 3,729 | 32 | % | \nOperating profit | 2,505 | 1,486 | 69 | % | \nOperating profit % of revenue | 51.0 | % | 39.8 | % |",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1p2",
+              "statement": "매출총이익률은 64.2%로 1년 전 57.4%에서 올랐고, 회사는 그 이유를 매출 증가로 설명했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "텍사스 인스트루먼츠 10-Q 경영진 설명",
+                  "publisher": "텍사스 인스트루먼츠 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/97476/000009747626000169/txn-20260930.htm",
+                  "date": "2026-10-23",
+                  "quote": "Gross profit of $3.89 billion was up $1.16 billion, or 43%, primarily due to higher revenue. As a percentage of revenue, gross profit increased to 64.2% from 57.4%.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "expectedGrowth": [
+            {
+              "id": "d1e1",
+              "statement": "회사가 내놓은 다음 분기 전망(가이던스)은 매출 58.0억~63.0억 달러, 주당순이익 2.45~2.79달러다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "텍사스 인스트루먼츠 실적 보도자료 (2026-10-21)",
+                  "publisher": "텍사스 인스트루먼츠 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/97476/000009747626000165/q32026txnex99-eredgar.htm",
+                  "date": "2026-10-21",
+                  "quote": "• \"TI's fourth quarter outlook is for revenue in the range of $5.80 billion to $6.30 billion and earnings per share between $2.45 and $2.79.\"",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1e2",
+              "statement": "신한투자증권은 2026년 매출이 21.1%, 2027년 매출이 11.1% 늘어날 것으로 추정했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "[텍사스 인스트루먼츠 (NAS:TXN)] 견조한 본업, 800VDC는 실적 증명 필요",
+                  "publisher": "신한투자증권",
+                  "url": "https://rreport.einfomax.co.kr/report/eqlklkqkgkmxgkggcgxegeq.pdf",
+                  "date": "2026-07-24",
+                  "quote": "2026F 21,408 21.1 8,750 40.9 7,388 8.08 49.5 37.3 39.3 14.7 25.2 \n2027F 23,784 11.1 10,015 42.1 8,404 9.24 14.3 31.8 43.0 13.7 21.6",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "counter": [
+            {
+              "id": "d1c1",
+              "statement": "신한투자증권은 데이터센터 전력 구조를 800VDC(고전압 직류)로 바꾸는 전환과 상용화가 늦어지면 이미 주가에 반영된 성장 기대가 흔들릴 수 있다고 봤다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "[텍사스 인스트루먼츠 (NAS:TXN)] 견조한 본업, 800VDC는 실적 증명 필요",
+                  "publisher": "신한투자증권",
+                  "url": "https://rreport.einfomax.co.kr/report/eqlklkqkgkmxgkggcgxegeq.pdf",
+                  "date": "2026-07-24",
+                  "quote": "긍정적 펀더멘털 전망에도 800VDC 전환과 상용화 지연에 따른 멀티플 디레이팅 우려 존재. 기존 48V·54V 전력 구조와 *전력 사이드카향 범용 아날로그 수요가 공백을 일부 보완해 성장 기대는 유효하지만, 현재 주가는 800VDC 전환 이후의 성장 기대감이 이미 반영.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1c2",
+              "statement": "회사는 품목 수가 워낙 많아 신제품 하나가 특정 기간 매출을 크게 흔들지는 않는다고 설명한다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "텍사스 인스트루먼츠 10-Q 경영진 설명",
+                  "publisher": "텍사스 인스트루먼츠 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/97476/000009747626000169/txn-20260930.htm",
+                  "date": "2026-10-23",
+                  "quote": "◦ New products do not tend to have a significant impact on our revenue in any given period because we sell such a large number of products.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1c3",
+              "statement": "회사는 산업·자동차 시장의 수요가 전망과 다르게 움직이거나 주요 고객이 재고를 조정하면 실적이 달라질 수 있다고 공시했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "텍사스 인스트루먼츠 실적 보도자료 (2026-10-21)",
+                  "publisher": "텍사스 인스트루먼츠 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/97476/000009747626000165/q32026txnex99-eredgar.htm",
+                  "date": "2026-10-21",
+                  "quote": "• Market demand for semiconductors, particularly in the industrial and automotive markets, and customer demand that differs from forecasts; \n• Losses or curtailments of purchases from key customers or the timing and amount of customer inventory adjustments;",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "what": "300mm 웨이퍼 자체 생산 확대 — 새 공장을 올리며 칩 한 개당 원가를 구조적으로 낮추는 생산 전환",
+          "kind": "product",
+          "stage": "이익 기여 중",
+          "since": "2021",
+          "basis": [
+            {
+              "id": "d2b1",
+              "statement": "회사는 300mm 웨이퍼 생산에 투자해 구조적 원가 우위를 만들고 있으며, 300mm로 만든 칩은 200mm 칩보다 원가가 약 40% 낮다고 설명한다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "텍사스 인스트루먼츠 10-Q 경영진 설명",
+                  "publisher": "텍사스 인스트루먼츠 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/97476/000009747626000169/txn-20260930.htm",
+                  "date": "2026-10-23",
+                  "quote": "We have focused on creating a competitive structural cost advantage by investing in our 300mm wafer production, which describes the diameter of the wafer on which our chips are produced, and costs about 40% less than a chip built on a 200mm wafer.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "revenueImpact": [],
+          "profitImpact": [
+            {
+              "id": "d2p1",
+              "statement": "근거 없음(출처에 없는 숫자라 제거됨)",
+              "evidence_level": "no_source",
+              "sources": [
+                {
+                  "title": "[텍사스 인스트루먼츠 (NAS:TXN)] 견조한 본업, 800VDC는 실적 증명 필요",
+                  "publisher": "신한투자증권",
+                  "url": "https://rreport.einfomax.co.kr/report/eqlklkqkgkmxgkggcgxegeq.pdf",
+                  "date": "2026-07-24",
+                  "quote": "당분기 가격 인상 없이도 판매량 증가, 공장 가동률 상승 등을 통해 외형 성장과 GPM 61.4% 기록. 800VDC 기대감에 대한 수익화 지연이 리스크",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ],
+              "statementOriginal": "신한투자증권은 가격 인상 없이도 매출총이익률 61.4%를 기록했고 300mm 생산 비중 확대가 수익성 개선에 기여했다고 적었다.",
+              "stripped": true
+            },
+            {
+              "id": "d2p2",
+              "statement": "회사는 최근 12개월 영업현금흐름 99억 달러와 잉여현금흐름 84억 달러를 사업 모델과 300mm 생산의 효과로 설명했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "텍사스 인스트루먼츠 실적 보도자료 (2026-10-21)",
+                  "publisher": "텍사스 인스트루먼츠 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/97476/000009747626000165/q32026txnex99-eredgar.htm",
+                  "date": "2026-10-21",
+                  "quote": "• \"Our cash flow from operations of $9.9 billion for the trailing 12 months again underscored the strength of our business model, the quality of our product portfolio and the benefit of 300mm production. Free cash flow for the same period was $8.4 billion.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "expectedGrowth": [
+            {
+              "id": "d2e1",
+              "statement": "회사 계획으로 내부 웨이퍼 중 300mm 비중은 2022년 40%에서 2026년 70% 이상으로, 내부 생산 웨이퍼 비중은 80%에서 90% 이상으로 올라간다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "[텍사스 인스트루먼츠 (NAS:TXN)] 견조한 본업, 800VDC는 실적 증명 필요",
+                  "publisher": "신한투자증권",
+                  "url": "https://rreport.einfomax.co.kr/report/eqlklkqkgkmxgkggcgxegeq.pdf",
+                  "date": "2026-07-24",
+                  "quote": "지표 2022년 2026년 계획 2030년 목표\n내부 생산 웨이퍼 비중 80% 90% + 95% +\n내부 웨이퍼 중\n300mm 비중 40% 70% + 70% +\n내부 조립 비중 60% 85% + 90% +",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "counter": [
+            {
+              "id": "d2c1",
+              "statement": "회사는 생산설비를 직접 보유해 고정비 비중이 크기 때문에, 공장 가동이 줄면 고정비가 적은 생산량에 나뉘어 마진이 내려간다고 설명한다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "텍사스 인스트루먼츠 10-Q 경영진 설명",
+                  "publisher": "텍사스 인스트루먼츠 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/97476/000009747626000169/txn-20260930.htm",
+                  "date": "2026-10-23",
+                  "quote": "◦ Because we own much of our manufacturing capacity, a significant portion of our operating cost is fixed. When factory loadings decrease, our fixed costs are spread over reduced output and, absent other circumstances, our profit margins decrease.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "what": "실리콘랩스(Silicon Labs) 인수 — 무선 연결용 칩 업체를 전액 현금으로 사들이는 계약",
+          "kind": "contract",
+          "stage": "발표만",
+          "since": "2026-02",
+          "basis": [
+            {
+              "id": "d3b1",
+              "statement": "회사는 2026년 2월 4일 실리콘랩스를 주당 231.00달러, 기업가치 약 75억 달러에 전액 현금으로 인수하는 확정 계약을 맺었다고 공시했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "텍사스 인스트루먼츠 10-Q 경영진 설명",
+                  "publisher": "텍사스 인스트루먼츠 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/97476/000009747626000169/txn-20260930.htm",
+                  "date": "2026-10-23",
+                  "quote": "As announced on February 4, 2026, we have entered into a definitive agreement to acquire Silicon Labs for $231.00 per share in an all-cash transaction, representing a total enterprise value of approximately $7.5 billion.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "revenueImpact": [],
+          "profitImpact": [
+            {
+              "id": "d3p1",
+              "statement": "아직 매출 기여는 없고, 올해 누적으로 인수 관련 비용 0.41억 달러가 비용으로 잡혔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "텍사스 인스트루먼츠 10-Q 경영진 설명",
+                  "publisher": "텍사스 인스트루먼츠 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/97476/000009747626000169/txn-20260930.htm",
+                  "date": "2026-10-23",
+                  "quote": "Acquisition charges were $41 million due to transaction-related costs associated with our planned acquisition of Silicon Labs.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "expectedGrowth": [
+            {
+              "id": "d3e1",
+              "statement": "회사는 거래 종결 시점을 2027년 상반기로 보고 있으며 규제 승인이 조건이라고 밝혔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "텍사스 인스트루먼츠 10-Q 경영진 설명",
+                  "publisher": "텍사스 인스트루먼츠 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/97476/000009747626000169/txn-20260930.htm",
+                  "date": "2026-10-23",
+                  "quote": "Under the terms of the agreement, Silicon Labs stockholders will receive $231.00 in cash for each share of Silicon Labs common stock they hold at the time of closing, which is expected in the first half of 2027, subject to receipt of regulatory approvals and other customary closing conditions.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "counter": [
+            {
+              "id": "d3c1",
+              "statement": "자금은 보유 현금과 차입으로 조달할 계획이며, 회사는 이를 위해 최대 50억 달러 한도의 대출 약정을 맺었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "텍사스 인스트루먼츠 10-Q 경영진 설명",
+                  "publisher": "텍사스 인스트루먼츠 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/97476/000009747626000169/txn-20260930.htm",
+                  "date": "2026-10-23",
+                  "quote": "In June 2026, we entered into a 364-day delayed draw term loan credit facility for borrowings up to $5 billion to support the Silicon Labs acquisition consideration and related transaction expenses.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "growthLink": "코드 33에서 매출 증가율은 18.6%→22.8%→27.7%, 순이익 증가율은 31%→52.9%→77.8%, 순이익률은 32%→36.2%→40%로 최근 3분기 연속 올라갔다. 회사는 이 가속의 원인을 아날로그 부문의 수요 증가로 못 박았고, 매출총이익이 늘어난 이유도 주로 매출 증가 때문이라고 썼다 — 비용을 깎아서 만든 이익이 아니라는 뜻이다. 그 수요가 어디서 왔는지를 회사가 숫자로 공개하지는 않지만, 증권사 두 곳은 데이터센터용 매출의 급증을 가속의 중심으로 지목한다.",
+      "quality": {
+        "newProduct": [
+          {
+            "id": "q1a",
+            "statement": "AI 서버를 랙 단위로 파는 방식이 퍼지면서 데이터센터용 아날로그 반도체 수요가 2025년 상반기를 기점으로 분기마다 성장폭을 키우고 있다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "[텍사스 인스트루먼츠 (NAS:TXN)] 데이터센터향 매출액 증가폭 지속 확대",
+                "publisher": "하나증권",
+                "url": "https://rreport.einfomax.co.kr/report/eqqxmlezzgkzziigcgxegeq.pdf",
+                "date": "2026-04-24",
+                "quote": "AI용 서버의 랙 스케일 판매가 아날로그 반도체 수요를 증가시키고 있다. 이를 반증하듯 GB200 NVL72 출하가 시작된 2025년 상반기를 기점으로 데이터센터향 매출액의 전년동기대비 성장폭이 매분기 확대되고 있다.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "marketShare": [
+          {
+            "id": "q2a",
+            "statement": "하나증권은 TI가 아날로그 반도체 1위 업체로서 랙 스케일 서버에 필요한 거의 모든 아날로그 칩을 공급할 수 있다고 봤다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "[텍사스 인스트루먼츠 (NAS:TXN)] 데이터센터향 매출액 증가폭 지속 확대",
+                "publisher": "하나증권",
+                "url": "https://rreport.einfomax.co.kr/report/eqqxmlezzgkzziigcgxegeq.pdf",
+                "date": "2026-04-24",
+                "quote": "아날로그 업체 1위답게 수많은 제품 포트폴리오를 기반으로 랙 스케일 서버에 필요한 거의 모든 아날로그 반도체를 공급할 수 있는 것으로 보인다.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "q2b",
+            "statement": "하나증권은 산업용 매출이 아직 코로나 시기 수요의 85% 수준이어서 더 늘어날 여력이 있다고 판단했다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "[텍사스 인스트루먼츠 (NAS:TXN)] 데이터센터향 매출액 증가폭 지속 확대",
+                "publisher": "하나증권",
+                "url": "https://rreport.einfomax.co.kr/report/eqqxmlezzgkzziigcgxegeq.pdf",
+                "date": "2026-04-24",
+                "quote": "산업용 매출액은 아직 코로나 시절 수요의 85% 수준이기 때문에, 추가적인 수요 확대 여력은 충분하다고 판단된다.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "marketStructure": [
+          {
+            "id": "q3a",
+            "statement": "회사는 생산·기술 기반, 넓은 제품군, 판매 채널의 도달 범위, 제품·시장의 다양성과 수명을 지속 가능한 경쟁 우위로 든다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "텍사스 인스트루먼츠 10-Q 경영진 설명",
+                "publisher": "텍사스 인스트루먼츠 (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/97476/000009747626000169/txn-20260930.htm",
+                "date": "2026-10-23",
+                "quote": "(a) A strong foundation of manufacturing and technology that provides lower costs and greater control of our supply chain. \n(b) A broad portfolio of analog and embedded processing products that offers more opportunity per customer and more value for our investments. \n(c) The reach of our market channels that gives access to more customers and more of their design projects, leading to better insight and knowledge of customer needs and the opportunity to sell more of our products into each design. \n(d) Diversity and longevity of our products, markets and customer positions that provide less single point dependency and longer returns on our investments.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "q3b",
+            "statement": "다만 회사 스스로는 제품과 가격 양쪽에서 경쟁이 치열한 산업이라고 위험 요인에 적고 있다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "텍사스 인스트루먼츠 실적 보도자료 (2026-10-21)",
+                "publisher": "텍사스 인스트루먼츠 (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/97476/000009747626000165/q32026txnex99-eredgar.htm",
+                "date": "2026-10-21",
+                "quote": "• Our ability to compete in products and prices in an intensely competitive industry;",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "salesMargin": [
+          {
+            "id": "q4a",
+            "statement": "신한투자증권은 가격 인상분이 3분기부터 일부 반영되고 4분기와 내년 이후 본격적으로 반영되면서 이익 추정치가 계속 올라갈 것으로 봤다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "[텍사스 인스트루먼츠 (NAS:TXN)] 견조한 본업, 800VDC는 실적 증명 필요",
+                "publisher": "신한투자증권",
+                "url": "https://rreport.einfomax.co.kr/report/eqlklkqkgkmxgkggcgxegeq.pdf",
+                "date": "2026-07-24",
+                "quote": "해당 가이던스는 판매량 증가를 전제로 제시된 숫자로, 가격 인상분이 3분기부터 일부 반영되어 4분기~내년 이후에 본격적으로 반영됨에 따라 이익 추정치는 계속해서 상향할 것으로 판단",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "q4b",
+            "statement": "회사는 임베디드 사업을 주로 맡는 LFAB 공장의 가동이 올라가면 임베디드 부문 영업이익이 아날로그보다 더 크게 좋아질 것으로 본다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "텍사스 인스트루먼츠 10-Q 경영진 설명",
+                "publisher": "텍사스 인스트루먼츠 (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/97476/000009747626000169/txn-20260930.htm",
+                "date": "2026-10-23",
+                "quote": "Our LFAB facility, which primarily supports our Embedded Processing business, was purchased as an operating fab and is continuing to ramp production, so we expect factory loadings to increase over time. As LFAB ramps, we expect Embedded to carry manufacturing costs that disproportionately benefit Embedded Processing operating profit as compared to Analog.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "costProductivity": [
+          {
+            "id": "q5a",
+            "statement": "회사는 300mm 웨이퍼 생산 투자로 구조적 원가 우위를 만들고 있으며, 300mm 칩의 원가는 200mm 칩보다 약 40% 낮다고 설명한다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "텍사스 인스트루먼츠 10-Q 경영진 설명",
+                "publisher": "텍사스 인스트루먼츠 (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/97476/000009747626000169/txn-20260930.htm",
+                "date": "2026-10-23",
+                "quote": "We have focused on creating a competitive structural cost advantage by investing in our 300mm wafer production, which describes the diameter of the wafer on which our chips are produced, and costs about 40% less than a chip built on a 200mm wafer.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "q5b",
+            "statement": "재고일수는 194일로 2025년 말 222일에서 줄었고, 회사는 이를 재고 전략을 이어 간 결과로 설명했다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "텍사스 인스트루먼츠 10-Q 경영진 설명",
+                "publisher": "텍사스 인스트루먼츠 (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/97476/000009747626000169/txn-20260930.htm",
+                "date": "2026-10-23",
+                "quote": "Inventory was $4.67 billion, a decrease of $132 million from the end of 2025. Days of inventory for the third quarter of 2026 were 194 compared with 222 at the end of 2025, which reflects the continued execution of our inventory strategy.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ]
+      },
+      "narrative": "TXN에서 지금 실적을 끌고 있는 새로운 것은 AI 데이터센터라는 전방시장이다. AI 서버를 랙 단위로 통째로 파는 방식이 퍼지면서 랙 안에 들어가는 전력·신호 아날로그 칩 수요가 늘었고, 하나증권은 데이터센터용 매출이 2026년 1분기에 1년 전보다 90% 늘어 2025년 기준 전체의 9%를 차지한다고 추정했다. 신한투자증권은 그다음 분기에 이 매출이 전년 대비 두 배를 넘었다고 적었다. 회사 공시에는 수요처별 매출 표가 없지만, 아날로그 부문 매출이 1년 전보다 32% 늘었고 회사가 전체 매출 증가의 원인을 아날로그 수요 증가로 지목한 것이 같은 방향을 가리킨다. 이익 쪽에서는 아날로그 부문 영업이익률이 51.0%로 1년 전 39.8%에서 크게 올랐고, 매출총이익률도 64.2%로 57.4%에서 뛰었는데 회사는 그 이유를 주로 매출 증가라고 설명한다. 여기에 두 번째 동력인 300mm 웨이퍼 전환이 겹친다 — 300mm로 만든 칩은 200mm보다 원가가 약 40% 낮고, 공장이 바쁘게 돌수록 고정비가 더 많은 생산량에 나뉘어 마진이 더 벌어지는 구조다. 세 번째로 실리콘랩스 인수가 있으나 아직 종결 전이라 매출 기여는 없고 인수 관련 비용만 잡혔다. 기대 성장률은 회사 가이던스로 다음 분기 매출 58.0억~63.0억 달러, 신한투자증권 추정으로 2026년 21.1%·2027년 11.1% 증가다. 꺾을 수 있는 것은 셋이다 — 데이터센터 전력 구조의 800VDC 전환이 늦어지면 이미 주가에 반영된 기대가 흔들리고, 고객이 재고를 조정하면 수요가 빠지며, 공장 가동이 줄면 고정비 구조 때문에 마진이 빠르게 내려간다. 회사 스스로 품목이 워낙 많아 신제품 하나가 매출을 크게 흔들지 않는다고 적는 회사라는 점도 함께 봐야 한다 — 여기서의 N은 신제품이 아니라 전방 수요의 변화와 생산 구조의 변화다.",
+      "watch": [
+        "다음 실적에서 데이터센터 매출 증가율이 계속 확대되는지 — 회사는 수요처별 매출을 표로 공개하지 않으므로 실적 발표 콜 발언과 증권사 추정으로 확인해야 한다",
+        "아날로그 부문 영업이익률이 51.0%에서 더 오르는지, 아니면 공장 가동률이 꺾이며 내려가는지",
+        "800VDC 고전압 직류 전력 구조 채택이 실제 매출로 잡히기 시작했다는 회사 언급이 나오는지",
+        "실리콘랩스 인수가 2027년 상반기에 규제 승인을 받고 종결되는지, 종결 시 임베디드 부문 매출·마진 전망을 회사가 제시하는지"
+      ],
+      "sourceGap": "실적 발표 콜 원고를 받지 못했고 회사 공시에는 수요처별(데이터센터·산업·자동차) 매출 표가 없어 데이터센터 매출 숫자는 국내 증권사 추정에만 의존했다",
+      "factcheck": {
+        "verdict": "pass",
+        "removed": [],
+        "reasons": []
+      },
+      "status": "done",
+      "v": 2,
+      "researchedOn": "2026-12-17",
+      "asOf": "2026-10-23",
+      "why": "신규",
+      "docs": [
+        {
+          "label": "실적 보도자료 (2026-10-21)",
+          "url": "https://www.sec.gov/Archives/edgar/data/97476/000009747626000165/q32026txnex99-eredgar.htm",
+          "filingDate": "2026-10-21"
+        },
+        {
+          "label": "실적 보도자료 (2026-07-22)",
+          "url": "https://www.sec.gov/Archives/edgar/data/97476/000009747626000148/q22026txnex99-eredgar.htm",
+          "filingDate": "2026-07-22"
+        },
+        {
+          "label": "10-Q 경영진 설명 (2026-10-23)",
+          "url": "https://www.sec.gov/Archives/edgar/data/97476/000009747626000169/txn-20260930.htm",
+          "filingDate": "2026-10-23"
+        }
+      ],
+      "code33": {
+        "rows": [
+          {
+            "periodEnd": "2026-09-30",
+            "revenueYoy": 27.7,
+            "netIncomeYoy": 77.8,
+            "netMargin": 40
+          },
+          {
+            "periodEnd": "2026-06-30",
+            "revenueYoy": 22.8,
+            "netIncomeYoy": 52.9,
+            "netMargin": 36.2
+          },
+          {
+            "periodEnd": "2026-03-31",
+            "revenueYoy": 18.6,
+            "netIncomeYoy": 31,
+            "netMargin": 32
+          }
+        ],
+        "rising": {
+          "revenue": true,
+          "netIncome": true,
+          "netMargin": true
+        },
+        "all": true
+      },
+      "quarters": [
+        {
+          "periodEnd": "2026-09-30",
+          "revenue": 6055000000,
+          "netIncome": 2425000000,
+          "yoy": {
+            "revenue": 27.7,
+            "profit": 72.8,
+            "netIncome": 77.8,
+            "priorEnd": "2025-09-30"
+          }
+        },
+        {
+          "periodEnd": "2026-06-30",
+          "revenue": 5463000000,
+          "netIncome": 1980000000,
+          "yoy": {
+            "revenue": 22.8,
+            "profit": 47.8,
+            "netIncome": 52.9,
+            "priorEnd": "2025-06-30"
+          }
+        },
+        {
+          "periodEnd": "2026-03-31",
+          "revenue": 4825000000,
+          "netIncome": 1545000000,
+          "yoy": {
+            "revenue": 18.6,
+            "profit": 36.6,
+            "netIncome": 31,
+            "priorEnd": "2025-03-31"
+          }
+        },
+        {
+          "periodEnd": "2025-12-31",
+          "revenue": 4423000000,
+          "netIncome": 1163000000,
+          "yoy": {
+            "revenue": 10.4,
+            "profit": 7,
+            "netIncome": -3.5,
+            "priorEnd": "2024-12-31"
+          }
+        }
+      ],
+      "consensus": {
+        "saleCy": 26.78,
+        "saleNy": 17.73,
+        "epsCy": 66.16,
+        "epsNy": 28.04
+      }
+    },
+    "TMO": {
+      "ticker": "TMO",
+      "headline": "임상시험 데이터 회사 Clario 인수와 고성능 신제품이 매출·부문 마진을 함께 끌어올리는 중",
+      "nVerdict": "충족",
+      "drivers": [
+        {
+          "id": "d1",
+          "what": "Clario Holdings 인수 — 임상시험 엔드포인트 데이터 서비스를 실험실제품·바이오파마서비스 부문에 붙였다",
+          "kind": "service",
+          "stage": "이익 기여 중",
+          "since": "2026-03",
+          "basis": [
+            {
+              "id": "d1-b1",
+              "statement": "2026년 3월 24일 임상시험 엔드포인트 데이터 회사 Clario Holdings 를 인수해 실험실제품·바이오파마서비스 부문에 넣었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "써모 피셔 사이언티픽 10-Q 경영진 설명",
+                  "publisher": "Thermo Fisher Scientific (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/97745/000009774526000179/tmo-20260926.htm",
+                  "date": "2026-10-30",
+                  "quote": "On March 24, 2026, the company acquired, within the Laboratory Products and Biopharma Services segment, Clario Holdings, Inc., a U.S.-based leading provider of endpoint data solutions for clinical trials. The acquisition expands the segment's portfolio with the addition of highly complementary clinical research offerings, enabling customers to gain critical insights from clinical data to improve decision-making, accelerate innovation and drive greater productivity.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1-b2",
+              "statement": "증권사는 이 인수로 신약 개발 초기 실험장비부터 위탁생산·임상시험 수탁까지 전 과정을 잇는 서비스 묶음이 완성됐다고 본다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "[써모 피셔 사이언티픽 (NYS:TMO)] 생명과학 AI 확대의 최대 수혜주",
+                  "publisher": "유안타증권",
+                  "url": "https://rreport.einfomax.co.kr/report/eqmixxgkqkleexzgcgxegeq.pdf",
+                  "date": "2026-11-03",
+                  "quote": "17년 Patheon(CDMO), 21년 PPD(CRO)를 인수한데 이어 26년 임상 데이터 분석 업체인 Clario holdings를 인수하며 신약 개발 전과정에 걸친 서비스 포트폴리오 구축. 이는 경쟁 기업들인 Lonza, IQVIA 등과 차별화되는 경쟁력이 될 수 있을 것.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "revenueImpact": [
+            {
+              "id": "d1-r1",
+              "statement": "3분기 임상연구 사업 매출이 4.25억 달러 늘어 부문 보고 성장률에 7%p 를 보탰고, 회사는 그 주된 원인을 Clario 인수로 적었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "써모 피셔 사이언티픽 10-Q 경영진 설명",
+                  "publisher": "Thermo Fisher Scientific (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/97745/000009774526000179/tmo-20260926.htm",
+                  "date": "2026-10-30",
+                  "quote": "The increase in organic revenues in the third quarter of 2026 was primarily due to growth in the pharma services business, research and safety market channel, and the clinical research business. On a reported basis, the clinical research business grew $425 million, which contributed 7 percentage points of reported growth in the segment, primarily driven by the impact of the Clario acquisition. The pharma services business and research and safety market channel grew $306 million and $169 million, respectively, which contributed 5 percentage points and 3 percentage points, respectively, of reported growth in the segment. The increase in segment income margin was primarily due to strong productivity improvements, the impact of the Clario acquisition, partially offset by strategic investments.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1-r2",
+              "statement": "9개월 누적으로는 임상연구 사업이 약 10.5억 달러 늘어 부문 보고 성장률에 6%p 를 보탰다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "써모 피셔 사이언티픽 10-Q 경영진 설명",
+                  "publisher": "Thermo Fisher Scientific (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/97745/000009774526000179/tmo-20260926.htm",
+                  "date": "2026-10-30",
+                  "quote": "The increase in organic revenues in the first nine months of 2026 was primarily due to growth in the clinical research business, research and safety market channel, and pharma services business. On a reported basis, the clinical research business grew approximately $1.05 billion, which contributed 6 percentage points of reported growth in the segment, primarily driven by the impact of the Clario acquisition.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "profitImpact": [
+            {
+              "id": "d1-p1",
+              "statement": "같은 부문의 3분기 영업이익률은 1년 전 14.5%에서 15.5%로 1.0%p 올랐다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "써모 피셔 사이언티픽 10-Q 경영진 설명",
+                  "publisher": "Thermo Fisher Scientific (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/97745/000009774526000179/tmo-20260926.htm",
+                  "date": "2026-10-30",
+                  "quote": "Segment income margin | 15.5 | % | 14.5 | % | 1.0 | pt |",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1-p2",
+              "statement": "회사는 이 마진 상승의 이유로 생산성 개선과 Clario 인수 효과를 들면서, 상업 역량에 쓰는 전략적 투자가 일부를 깎았다고 밝혔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "써모 피셔 사이언티픽 10-Q 경영진 설명",
+                  "publisher": "Thermo Fisher Scientific (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/97745/000009774526000179/tmo-20260926.htm",
+                  "date": "2026-10-30",
+                  "quote": "The increase in segment income margin was primarily due to strong productivity improvements, the impact of the Clario acquisition, partially offset by strategic investments.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "expectedGrowth": [
+            {
+              "id": "d1-e1",
+              "statement": "대신증권은 회사가 2026년 연간 매출 전망을 477억~482억 달러, 조정 주당순이익(일회성을 뺀 회사 기준 이익)을 25.13~25.43달러로 올렸으나 4분기 유기 성장(인수 효과를 뺀 성장) 가정은 4%로 그대로 뒀다고 정리했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "[써모 피셔 사이언티픽 (NYS:TMO)] [26Q3 Review] 유기 성장률 6%로 가속, 가이던스 상향폭은 제한적, 투자의견 매수 하향",
+                  "publisher": "대신증권",
+                  "url": "https://rreport.einfomax.co.kr/report/eqmgxgielxgmxklgcgxegeq.pdf",
+                  "date": "2026-10-21",
+                  "quote": "문제는 가이던스 상향의 폭이다. 연간 매출 전망은 477 억~482 억, 조정 주당순이익은 25.13~25.43 달러로 올랐는데, 주당순이익 중간값 상향폭은 0.15 달러다. 3 분기 서프라이즈 0.277 달러의 절반만 연간으로 넘긴 셈이다. 4 분기 유기 성장 가정도 4%로 그대로 뒀다.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "counter": [
+            {
+              "id": "d1-c1",
+              "statement": "Clario 인수와 자사주 매입에 쓴 차입이 늘면서 3분기와 9개월 누적 순이자비용이 증가했다고 회사가 밝혔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "써모 피셔 사이언티픽 10-Q 경영진 설명",
+                  "publisher": "Thermo Fisher Scientific (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/97745/000009774526000179/tmo-20260926.htm",
+                  "date": "2026-10-30",
+                  "quote": "Net interest expense (interest expense less interest income) in the third quarter and first nine months of 2026 increased, due primarily to the increase in debt for general corporate purposes and the company's capital deployment initiatives, which included financing stock buybacks, paying dividends, and acquiring Clario (Note 12).",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1-c2",
+              "statement": "인수를 합산한 효과는 시간이 지나면 빠지며, 증권사는 생명과학솔루션에서 이미 보고 성장률이 12.6%에서 5.1%로 내려온 것을 그 사례로 들었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "[써모 피셔 사이언티픽 (NYS:TMO)] [26Q3 Review] 유기 성장률 6%로 가속, 가이던스 상향폭은 제한적, 투자의견 매수 하향",
+                  "publisher": "대신증권",
+                  "url": "https://rreport.einfomax.co.kr/report/eqmgxgielxgmxklgcgxegeq.pdf",
+                  "date": "2026-10-21",
+                  "quote": "2 분기 12.6%에서 5.1%로 내려온 보고 성장률은 인수 연결 효과가 빠지는 구간임을 보여준다.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "d2",
+          "what": "고성능 신제품 공세 — 동위원소 분석용 Orbitrap Isora 질량분석기, EMPAD G2 전자검출기 등 분석장비 신형",
+          "kind": "product",
+          "stage": "이익 기여 중",
+          "since": "2026",
+          "basis": [
+            {
+              "id": "d2-b1",
+              "statement": "3분기에 동위원소 비율 분석용으로는 처음인 Orbitrap Isora 질량분석기와 EMPAD G2 전자검출기, 미국 FDA 허가를 받은 자가면역 검사 EliA CTD 13 Screen 등을 한꺼번에 내놨다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "써모 피셔 사이언티픽 3분기 실적 보도자료 (2026-10-21)",
+                  "publisher": "Thermo Fisher Scientific (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/97745/000009774526000173/q32026earnings8kex99_1.htm",
+                  "date": "2026-10-21",
+                  "quote": "Advanced our proven growth strategy, launching a range of high-impact, innovative new products during the quarter. Highlights include the Thermo Scientific™ Orbitrap™ Isora™ mass spectrometer, the first Orbitrap system designed for isotope ratio analysis, enabling faster, simplified workflows and providing deeper insights into the origin and composition of samples for environmental and life sciences research; the Thermo Scientific™ EMPAD™ G2 electron detector enabling faster, more detailed electron microscopy characterization of advanced materials to support the development of next-generation electronics, memory and energy technologies; the FDA-cleared EliA™ CTD 13 Screen in the U.S., a new autoimmune test for systemic connective tissue diseases, including lupus, helping laboratories streamline testing and providing clinicians with reliable information to inform patient care; and the Ion 560 Chip, the highest-throughput sequencing chip for the Ion",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d2-b2",
+              "statement": "직전 분기에는 여러 생물학 분석을 한 장비에서 하는 Orbitrap Tribrid Apex 와 찾기 어려운 분자를 잡아내는 Orbitrap Excedion 등 AI 분석을 붙인 차세대 Orbitrap 을 내놨다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "써모 피셔 사이언티픽 2분기 실적 보도자료 (2026-07-23)",
+                  "publisher": "Thermo Fisher Scientific (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/97745/000009774526000138/q22026earnings8kex99_1.htm",
+                  "date": "2026-07-23",
+                  "quote": "At the American Society for Mass Spectrometry conference, we introduced next-generation Orbitrap platforms with AI-driven analytics. Highlights include the Thermo Scientific™ Orbitrap™ Tribrid™ Apex Mass Spectrometer, which enables researchers to study complex biology across multiomics, structural biology, biopharma characterization and small-molecule analysis on a single system, and the Thermo Scientific™ Orbitrap™ Excedion™ Mass Spectrometer, which enables scientists to identify hard-to-detect molecules in drug development, reducing risk and accelerating time to market.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "revenueImpact": [
+            {
+              "id": "d2-r1",
+              "statement": "3분기 전자현미경 사업 매출이 9,400만 달러, 크로마토그래피·질량분석 사업이 1,800만 달러 늘어 분석장비 부문 보고 성장률에 각각 5%p 와 1%p 를 보탰다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "써모 피셔 사이언티픽 10-Q 경영진 설명",
+                  "publisher": "Thermo Fisher Scientific (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/97745/000009774526000179/tmo-20260926.htm",
+                  "date": "2026-10-30",
+                  "quote": "The increase in organic revenues in the third quarter of 2026 was driven by growth in the electron microscopy and chromatography and mass spectrometry businesses. On a reported basis, the electron microscopy and chromatography and mass spectrometry businesses increased $94 million and $18 million, respectively, which contributed 5 percentage points and 1 percentage point of reported growth in the segment, respectively.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d2-r2",
+              "statement": "회사는 산업·응용 시장 매출이 매우 강했고 그 원인이 고성능 장비에 대한 고객 수요라고 적었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "써모 피셔 사이언티픽 10-Q 경영진 설명",
+                  "publisher": "Thermo Fisher Scientific (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/97745/000009774526000179/tmo-20260926.htm",
+                  "date": "2026-10-30",
+                  "quote": "Revenue in the industrial and applied market was very strong, driven by customer demand for our innovative high-end instruments.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "profitImpact": [
+            {
+              "id": "d2-p1",
+              "statement": "분석장비 부문 3분기 영업이익률이 1년 전 22.6%에서 26.9%로 4.3%p 뛰었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "써모 피셔 사이언티픽 10-Q 경영진 설명",
+                  "publisher": "Thermo Fisher Scientific (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/97745/000009774526000179/tmo-20260926.htm",
+                  "date": "2026-10-30",
+                  "quote": "Segment income margin | 26.9 | % | 22.6 | % | 4.3 | pt |",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d2-p2",
+              "statement": "회사는 그 이유로 생산성 개선과 물량 증가에 따른 고정비 분산, 제품 구성 개선을 들었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "써모 피셔 사이언티픽 10-Q 경영진 설명",
+                  "publisher": "Thermo Fisher Scientific (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/97745/000009774526000179/tmo-20260926.htm",
+                  "date": "2026-10-30",
+                  "quote": "The increase in segment income margin was driven by very strong productivity improvements, favorable volume leverage and business mix, offset in part by strategic investments.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "expectedGrowth": [
+            {
+              "id": "d2-e1",
+              "statement": "유안타증권은 자율 실험실이 퍼지면서 실험량 자체가 늘어 연구 비중이 큰 이 회사의 수혜가 가장 클 것으로 전망했다(기간은 밝히지 않음).",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "[써모 피셔 사이언티픽 (NYS:TMO)] 생명과학 AI 확대의 최대 수혜주",
+                  "publisher": "유안타증권",
+                  "url": "https://rreport.einfomax.co.kr/report/eqmixxgkqkleexzgcgxegeq.pdf",
+                  "date": "2026-11-03",
+                  "quote": "생성형 AI 모델과 자동화 실험실을 통한 closed-loop 구조의 자율 실험실 구축이 본격화되면서 가설 검증을 위한 wet lab에서의 실험량도 빠르게 증가할 것으로 전망. AI 실험실은 생명 과학 솔루션 기업 전반에 걸쳐 수요 증가가 예상되나 연구 부문 비중이 큰 thermo fisher의 수혜 강도 높을 것으로 기대.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "counter": [
+            {
+              "id": "d2-c1",
+              "statement": "장비를 많이 사는 학계·정부 시장 매출은 3분기에도 제자리였다고 회사가 밝혔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "써모 피셔 사이언티픽 10-Q 경영진 설명",
+                  "publisher": "Thermo Fisher Scientific (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/97745/000009774526000179/tmo-20260926.htm",
+                  "date": "2026-10-30",
+                  "quote": "Revenues in the academic and government market were flat.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "d3",
+          "what": "Solventum 에서 사들인 여과·분리 사업 — 바이오의약품 생산용 정제·여과 기술",
+          "kind": "product",
+          "stage": "매출 발생 중",
+          "since": "2025-09",
+          "basis": [
+            {
+              "id": "d3-b1",
+              "statement": "2025년 9월 1일 Solventum 으로부터 바이오의약품 생산에 쓰는 정제·여과 사업을 사들여 생명과학솔루션 부문에 넣었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "써모 피셔 사이언티픽 10-Q 경영진 설명",
+                  "publisher": "Thermo Fisher Scientific (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/97745/000009774526000179/tmo-20260926.htm",
+                  "date": "2026-10-30",
+                  "quote": "On September 1, 2025, the company acquired, within the Life Sciences Solutions segment, our filtration and separation business, a leading provider of purification and filtration technologies used in the production of biologics as well as in medical technologies and industrial applications, from Solventum Corporation. The business strengthens the segment's bioproduction offerings with advanced filtration technologies that improve quality and efficiency across upstream and downstream workflows. In addition, its industrial filtration and membrane solutions will expand our reach into industries including battery, semiconductor and medical device manufacturing.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "revenueImpact": [
+            {
+              "id": "d3-r1",
+              "statement": "3분기 바이오프로덕션 사업 매출이 7,900만 달러 늘어 생명과학솔루션 부문 보고 성장률에 3%p 를 보탰고, 회사는 제약·바이오 고객의 수요 증가와 이 인수를 원인으로 들었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "써모 피셔 사이언티픽 10-Q 경영진 설명",
+                  "publisher": "Thermo Fisher Scientific (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/97745/000009774526000179/tmo-20260926.htm",
+                  "date": "2026-10-30",
+                  "quote": "The increase in organic revenues in the third quarter of 2026 was primarily driven by the bioproduction business. On a reported basis, the bioproduction business grew $79 million, which contributed 3 percentage points of reported growth in the segment, driven by higher demand from pharma and biotech customers, as well as the impact from the 2025 acquisition of the filtration and separation business.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d3-r2",
+              "statement": "9개월 누적으로는 바이오프로덕션 사업이 4.96억 달러 늘었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "써모 피셔 사이언티픽 10-Q 경영진 설명",
+                  "publisher": "Thermo Fisher Scientific (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/97745/000009774526000179/tmo-20260926.htm",
+                  "date": "2026-10-30",
+                  "quote": "The increase in organic revenues in the first nine months of 2026 was driven by the bioproduction business. On a reported basis, the bioproduction business grew $496 million, driven by higher demand from pharma and biotech customers, as well as the impact from the 2025 acquisition of the filtration and separation business.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "profitImpact": [
+            {
+              "id": "d3-p1",
+              "statement": "생명과학솔루션 부문 마진 상승은 생산성 개선이 만들었고, 이 여과·분리 사업 인수는 오히려 마진을 깎는 쪽으로 작용했다고 회사가 적었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "써모 피셔 사이언티픽 10-Q 경영진 설명",
+                  "publisher": "Thermo Fisher Scientific (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/97745/000009774526000179/tmo-20260926.htm",
+                  "date": "2026-10-30",
+                  "quote": "The increase in segment income margin resulted primarily from exceptionally strong productivity improvements, offset in part by unfavorable business mix, and the impact from the acquisition of the filtration and separation business.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "expectedGrowth": [],
+          "counter": [
+            {
+              "id": "d3-c1",
+              "statement": "같은 부문의 시약 수요는 아직 살아나지 않아 유기 매출 성장은 1%에 그쳤다고 증권사가 정리했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "[써모 피셔 사이언티픽 (NYS:TMO)] [26Q3 Review] 유기 성장률 6%로 가속, 가이던스 상향폭은 제한적, 투자의견 매수 하향",
+                  "publisher": "대신증권",
+                  "url": "https://rreport.einfomax.co.kr/report/eqmgxgielxgmxklgcgxegeq.pdf",
+                  "date": "2026-10-21",
+                  "quote": "반면 생명과학솔루션은 \"유기 매출 성장 1%, 바이오사이언스·유전과학 시약 수요는 여전히 다소 가라앉은 환경\"이라는 설명대로 둔화됐다.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "growthLink": "코드 33(최근 3분기 매출 증가율·이익 증가율·순이익률이 함께 오르는지)은 세 줄 모두 아래를 향한다 — 매출 증가율 6.2%→10.5%→9.1%, 순이익 증가율 9.6%→7.4%→6.5%, 순이익률 15.0%→14.5%→14.2%. 보고 매출을 끌어올린 것은 Clario 인수로, 회사는 3분기 임상연구 사업 매출이 4.25억 달러 늘어 부문 성장률에 7%p 를 보탰다고 적었다. 반대로 순이익률을 누른 것도 같은 인수다 — 회사는 Clario 인수와 자사주 매입 차입으로 순이자비용이 늘었다고 밝혔고, 인수로 생긴 무형자산 상각도 GAAP 이익에서 빠져나간다.",
+      "quality": {
+        "newProduct": [
+          {
+            "id": "q1-1",
+            "statement": "3분기에만 동위원소 분석용 Orbitrap Isora 질량분석기, EMPAD G2 전자검출기, FDA 허가 자가면역 검사 EliA CTD 13 Screen 등 신제품을 한꺼번에 내놨다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "써모 피셔 사이언티픽 3분기 실적 보도자료 (2026-10-21)",
+                "publisher": "Thermo Fisher Scientific (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/97745/000009774526000173/q32026earnings8kex99_1.htm",
+                "date": "2026-10-21",
+                "quote": "Advanced our proven growth strategy, launching a range of high-impact, innovative new products during the quarter. Highlights include the Thermo Scientific™ Orbitrap™ Isora™ mass spectrometer, the first Orbitrap system designed for isotope ratio analysis, enabling faster, simplified workflows and providing deeper insights into the origin and composition of samples for environmental and life sciences research; the Thermo Scientific™ EMPAD™ G2 electron detector enabling faster, more detailed electron microscopy characterization of advanced materials to support the development of next-generation electronics, memory and energy technologies; the FDA-cleared EliA™ CTD 13 Screen in the U.S., a new autoimmune test for systemic connective tissue diseases, including lupus, helping laboratories streamline testing and providing clinicians with reliable information to inform patient care; and the Ion 560 Chip, the highest-throughput sequencing chip for the Ion",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "marketShare": [
+          {
+            "id": "q2-1",
+            "statement": "인수한 Clario 는 지난 10년간 FDA 승인 의약품의 약 70%의 임상 분석을 맡았다고 증권사가 정리했다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "[써모 피셔 사이언티픽 (NYS:TMO)] 생명과학 AI 확대의 최대 수혜주",
+                "publisher": "유안타증권",
+                "url": "https://rreport.einfomax.co.kr/report/eqmixxgkqkleexzgcgxegeq.pdf",
+                "date": "2026-11-03",
+                "quote": "26년에는 Clario holdings 인수로 임상 데이터 수집과 분석 등의 서비스를 강화했다. Clario는 지난 10년간 FDA 승인 의약품의 약 70%의 임상 분석을 수행하면서 높은 시장점유율을 보유하고 있다.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "q2-2",
+            "statement": "최고경영자는 고객과의 신뢰 관계가 깊어지면서 점유율이 계속 늘고 있다고 말했다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "써모 피셔 사이언티픽 2분기 실적 보도자료 (2026-07-23)",
+                "publisher": "Thermo Fisher Scientific (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/97745/000009774526000138/q22026earnings8kex99_1.htm",
+                "date": "2026-07-23",
+                "quote": "Our end markets continue to strengthen and we're making great progress enhancing our capabilities, and further advancing our trusted partner status with customers, leading to continued share gain.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "marketStructure": [
+          {
+            "id": "q3-1",
+            "statement": "증권사는 경쟁사인 IQVIA·Lonza 가 특정 단계만 맡는 것과 달리 이 회사는 신약 개발 전 과정을 한 번에 맡을 수 있다고 봤다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "[써모 피셔 사이언티픽 (NYS:TMO)] 생명과학 AI 확대의 최대 수혜주",
+                "publisher": "유안타증권",
+                "url": "https://rreport.einfomax.co.kr/report/eqmixxgkqkleexzgcgxegeq.pdf",
+                "date": "2026-11-03",
+                "quote": "공격적인 M&A를 통해 신약 개발 초기 단계에서의 실험 장비부터 위탁개발 생산, CRO 서비스까지 신약 개발 전반에 걸친 end-to-end 서비스를 제공이 가능하다. 경쟁 기업인 IQVIA, Lonza 등이 특정 단계에서의 서비스 제공이 가능한 것과 달리 전과정에서의 서비스 제공으로 신약 개발 인프라가 부족한 바이오테크 등에서 Thermo fisher 경쟁력이 더욱 부각될 것으로 판단한다.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "q3-2",
+            "statement": "2025년 매출 446억 달러로 생명과학 연구 솔루션 기업 중 규모가 가장 크고, 매출의 84%가 시약·소모품에서 반복해 나온다고 증권사가 적었다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "[써모 피셔 사이언티픽 (NYS:TMO)] 생명과학 AI 확대의 최대 수혜주",
+                "publisher": "유안타증권",
+                "url": "https://rreport.einfomax.co.kr/report/eqmixxgkqkleexzgcgxegeq.pdf",
+                "date": "2026-11-03",
+                "quote": "25년 기준 매출액은 446억 달러로 생명 과학 연구 솔루션 기업 중 가장 매출 규모가 크다. 전체 매출에서 연구 장비 매출 비중은 16%에 불과하며 84%가 시약과 소모품에서 발생하는 반복 매출로 구성되어 있다.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "salesMargin": [
+          {
+            "id": "q4-1",
+            "statement": "근거 없음(출처에 없는 숫자라 제거됨)",
+            "evidence_level": "no_source",
+            "sources": [
+              {
+                "title": "써모 피셔 사이언티픽 3분기 실적 보도자료 (2026-10-21)",
+                "publisher": "Thermo Fisher Scientific (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/97745/000009774526000173/q32026earnings8kex99_1.htm",
+                "date": "2026-10-21",
+                "quote": "Strengthened our industry-leading commercial engine and deepened our trusted partner status with customers. In partnership with Mayo Clinic, we launched Precure, a pioneering initiative that will combine data from more than one million patient samples with our differentiated proteomics ecosystem, including Orbitrap™ mass spectrometry and Olink™ technologies, to generate new insights into disease progression, enable earlier detection and advance precision medicine. In South Korea, we opened our first AI-Automation Innovation Center, bringing together our advanced analytical technologies, automation and AI to enable our customers to accelerate innovation and enhance R&D productivity. In our channel businesses, we also opened a highly automated distribution center in Kentucky, to enhance speed, flexibility and assurance of supply for our customers across North America.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ],
+            "statementOriginal": "3분기에 메이요 클리닉과 100만 건 넘는 환자 검체 데이터를 쓰는 Precure 를 시작했고, 한국에 첫 AI·자동화 혁신센터를, 켄터키에 자동화 물류센터를 열었다.",
+            "stripped": true
+          },
+          {
+            "id": "q4-2",
+            "statement": "회사가 말하는 전략적 투자는 영업망 확대, 전자상거래, 마케팅, 서비스망, 연구개발에 쓰는 돈을 가리킨다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "써모 피셔 사이언티픽 10-Q 경영진 설명",
+                "publisher": "Thermo Fisher Scientific (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/97745/000009774526000179/tmo-20260926.htm",
+                "date": "2026-10-30",
+                "quote": "The company's references to strategic investments generally refer to targeted spending for enhancing commercial capabilities, including expansion of geographic sales reach and e-commerce platforms, marketing initiatives, expanded service and operational infrastructure, research and development projects and other expenditures to enhance the customer experience, as well as incentive compensation and recognition for employees.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "costProductivity": [
+          {
+            "id": "q5-1",
+            "statement": "3분기 영업이익률 상승의 주된 이유는 매우 강한 생산성 개선과 관세 환급이었다고 회사가 밝혔다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "써모 피셔 사이언티픽 10-Q 경영진 설명",
+                "publisher": "Thermo Fisher Scientific (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/97745/000009774526000179/tmo-20260926.htm",
+                "date": "2026-10-30",
+                "quote": "GAAP operating income margin and adjusted operating income margin increased in the third quarter of 2026 due primarily to very strong productivity improvements, including tariff refunds realized, offset in part by strategic investments.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "q5-2",
+            "statement": "회사의 PPI 경영 체계는 가격 실현, 글로벌 구매, 인력·시설 통합, 저비용 지역 생산으로 원가를 낮추는 것을 뜻한다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "써모 피셔 사이언티픽 10-Q 경영진 설명",
+                "publisher": "Thermo Fisher Scientific (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/97745/000009774526000179/tmo-20260926.htm",
+                "date": "2026-10-30",
+                "quote": "The benefits of PPI include optimized price realization, reduced costs resulting from implementing continuous improvement methodologies, global sourcing initiatives, a lower cost structure following restructuring actions including headcount reductions and consolidation of facilities, and low cost region manufacturing.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ]
+      },
+      "narrative": "지금 이 회사의 성장을 끌고 있는 새것은 2026년 3월 인수한 임상시험 데이터 회사 Clario 다. 3분기 임상연구 사업 매출이 4.25억 달러 늘어 실험실제품·바이오파마서비스 부문 보고 성장률에 7%p 를 보탰고, 9개월 누적으로는 약 10.5억 달러로 6%p 였다. 같은 부문 영업이익률은 14.5%에서 15.5%로 올랐고 회사는 생산성 개선과 Clario 효과를 이유로 들었다. 두 번째 동력은 고성능 분석장비 신제품으로, 3분기에 동위원소 분석용 Orbitrap Isora 와 EMPAD G2 전자검출기를, 직전 분기에는 Orbitrap Tribrid Apex·Excedion 을 내놨다. 전자현미경 사업 매출이 9,400만 달러 늘며 분석장비 부문 성장률에 5%p 를 보탰고 부문 영업이익률은 22.6%에서 26.9%로 4.3%p 뛰었다. 세 번째는 2025년 9월 Solventum 에서 사들인 여과·분리 사업으로 바이오프로덕션 매출이 3분기 7,900만 달러 늘었지만, 이 인수 자체는 생명과학솔루션 부문 마진을 깎는 쪽으로 작용했다고 회사가 적었다. 숫자 흐름은 엇갈린다 — 매출 증가율은 6.2%→10.5%→9.1%로 꺾였고 순이익률은 15.0%→14.5%→14.2%로 세 분기 내리 내려왔는데, 인수로 늘어난 차입 이자와 무형자산 상각이 GAAP 이익을 눌렀기 때문이다. 기대치로는 대신증권이 회사의 2026년 매출 전망 477억~482억 달러, 조정 주당순이익 25.13~25.43달러를 전하면서 4분기 유기 성장 가정은 4%로 그대로 뒀다고 지적했다. 유안타증권은 자율 실험실이 퍼지면 실험량이 늘어 연구 비중이 큰 이 회사의 수혜가 가장 클 것으로 봤다. 꺾을 수 있는 것은 제자리인 학계·정부 시장, 아직 가라앉은 시약 수요(생명과학솔루션 유기 성장 1%), 그리고 인수 합산 효과가 1년을 넘기면 사라진다는 점이다.",
+      "watch": [
+        "4분기에도 임상연구 사업 매출 증가분이 3분기(4.25억 달러·부문 성장률 7%p)에 가깝게 유지되는지 — 인수 1년이 지나는 2027년 1분기부터는 합산 효과가 빠진다",
+        "분석장비 부문 영업이익률이 26.9% 수준을 지키는지, 전자현미경 사업의 매출 증가가 이어지는지",
+        "생명과학솔루션 유기 성장률이 1%에서 올라오는지 — 시약 수요 회복 여부",
+        "회사가 4분기 유기 성장 가정 4%를 실제로 넘기는지, 학계·정부 시장이 제자리에서 벗어나는지"
+      ],
+      "sourceGap": "실적 발표 콜 원고 전문을 받지 못해 4분기·2027년 회사 전망은 증권사 리포트가 옮긴 문장으로만 확인했다.",
+      "factcheck": {
+        "verdict": "pass",
+        "removed": [],
+        "reasons": []
+      },
+      "status": "done",
+      "v": 2,
+      "researchedOn": "2026-12-17",
+      "asOf": "2026-10-30",
+      "why": "신규",
+      "docs": [
+        {
+          "label": "실적 보도자료 (2026-10-21)",
+          "url": "https://www.sec.gov/Archives/edgar/data/97745/000009774526000173/q32026earnings8kex99_1.htm",
+          "filingDate": "2026-10-21"
+        },
+        {
+          "label": "실적 보도자료 (2026-07-23)",
+          "url": "https://www.sec.gov/Archives/edgar/data/97745/000009774526000138/q22026earnings8kex99_1.htm",
+          "filingDate": "2026-07-23"
+        },
+        {
+          "label": "10-Q 경영진 설명 (2026-10-30)",
+          "url": "https://www.sec.gov/Archives/edgar/data/97745/000009774526000179/tmo-20260926.htm",
+          "filingDate": "2026-10-30"
+        }
+      ],
+      "code33": {
+        "rows": [
+          {
+            "periodEnd": "2026-09-26",
+            "revenueYoy": 9.1,
+            "netIncomeYoy": 6.5,
+            "netMargin": 14.2
+          },
+          {
+            "periodEnd": "2026-06-27",
+            "revenueYoy": 10.5,
+            "netIncomeYoy": 7.4,
+            "netMargin": 14.5
+          },
+          {
+            "periodEnd": "2026-03-28",
+            "revenueYoy": 6.2,
+            "netIncomeYoy": 9.6,
+            "netMargin": 15
+          }
+        ],
+        "rising": {
+          "revenue": false,
+          "netIncome": false,
+          "netMargin": false
+        },
+        "all": false
+      },
+      "quarters": [
+        {
+          "periodEnd": "2026-09-26",
+          "revenue": 12137000000,
+          "netIncome": 1721000000,
+          "yoy": {
+            "revenue": 9.1,
+            "profit": 16.6,
+            "netIncome": 6.5,
+            "priorEnd": "2025-09-27"
+          }
+        },
+        {
+          "periodEnd": "2026-06-27",
+          "revenue": 11994000000,
+          "netIncome": 1736000000,
+          "yoy": {
+            "revenue": 10.5,
+            "profit": 13.8,
+            "netIncome": 7.4,
+            "priorEnd": "2025-06-28"
+          }
+        },
+        {
+          "periodEnd": "2026-03-28",
+          "revenue": 11005000000,
+          "netIncome": 1651000000,
+          "yoy": {
+            "revenue": 6.2,
+            "profit": 8.6,
+            "netIncome": 9.6,
+            "priorEnd": "2025-03-29"
+          }
+        },
+        {
+          "periodEnd": "2025-12-31",
+          "revenue": 12215000000,
+          "netIncome": 1981000000,
+          "yoy": {
+            "revenue": 7.2,
+            "profit": 11.9,
+            "netIncome": 8.1,
+            "priorEnd": "2024-12-31"
+          }
+        }
+      ],
+      "consensus": {
+        "saleCy": 7.73,
+        "saleNy": 5.25,
+        "epsCy": 10.52,
+        "epsNy": 9.94
       }
     }
   }

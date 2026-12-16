@@ -1,0 +1,847 @@
+{
+ "ticker": "GEV",
+ "date": "2026-12-17",
+ "session": "2026-12-16",
+ "source": "list",
+ "plan": {
+  "ticker": "GEV",
+  "name": "GE 버노바",
+  "sector": "Industrials",
+  "industry": "Specialty Industrial Machinery",
+  "price": 767.0700073242188,
+  "grade": "C",
+  "state": "pre",
+  "pivot": 935.16,
+  "stop": 899.83,
+  "distToPivotPct": -17.97,
+  "distToPivotAdr": -3.9,
+  "riskPerSharePct": 3.78,
+  "adrPct": 4.61,
+  "extensionAdr": 0.79,
+  "breakDate": null,
+  "metrics": {
+   "baseBars": 40,
+   "baseWeeks": 8,
+   "depthPct": 28.2,
+   "priorMovePct": 7.7,
+   "higherLows": 1,
+   "contraction": 0.85,
+   "closeRange10Adr": 4.4,
+   "surf10": 0.79,
+   "surf20": 0.56,
+   "slope20": -2.73,
+   "baseLow": 671.79,
+   "lastSwingLow": 681.8
+  },
+  "reasons": [
+   "✗ 선행 상승 +8%",
+   "베이스 8주",
+   "✗ 깊이 28.2%",
+   "저점 상승 1회",
+   "진폭 0.85배 · 10일 종가폭 4.4 ADR",
+   "10일선 +0.8 ADR · 20일선 +0.6 ADR",
+   "✗ 20일선 기울기 -2.73%"
+  ],
+  "earnings": null
+ },
+ "site": {
+  "rs": {
+   "m1": {
+    "v": 0.010951186843622507,
+    "pct": 60.64021641118125
+   },
+   "m3": {
+    "v": -0.04713849779400975,
+    "pct": 19.341749323715057
+   },
+   "m6": {
+    "v": -0.1709421475622666,
+    "pct": 13.931469792605952
+   }
+  },
+  "ret1m": -1.65,
+  "ret3m": -19.23,
+  "ret6m": -26.57,
+  "marketCap": "181.29B",
+  "volx": 1.08,
+  "volSurgeWk": 1.03,
+  "high52": 64.18,
+  "newHigh52": false,
+  "adr": 4.61,
+  "div50": -6.97,
+  "div200": -18.74,
+  "targetStatus": false,
+  "saleCy": 23.73,
+  "saleNy": 14.26,
+  "epsCy": 79.79,
+  "epsNy": -17.47,
+  "cyTrend": 0.23,
+  "nyTrend": 1.56,
+  "est": {
+   "cyCur": 31.80436,
+   "cy30": 31.73104,
+   "nyCur": 26.24713,
+   "ny30": 25.84496
+  },
+  "fs": {
+   "sale": [
+    21.87,
+    16.27,
+    3.77
+   ],
+   "ni": [
+    29.96,
+    1768.11,
+    657.02
+   ],
+   "opm": [
+    5.9,
+    1.93,
+    5.48
+   ],
+   "updated": "2026-09-08 08:58:56"
+  },
+  "qualifiedBy": [],
+  "top2Since": {
+   "m1": null,
+   "m3": null,
+   "m6": null
+  },
+  "top2Streak": {
+   "m1": 0,
+   "m3": 0,
+   "m6": 0
+  }
+ },
+ "eye": null,
+ "detail": {
+  "fetchedAt": "2026-12-17",
+  "nameKo": "GE 버노바",
+  "nameEn": "GE VERNOVA INC",
+  "financials": {
+   "profitLabel": "영업이익",
+   "marginLabel": "영업이익률",
+   "unit": "USD",
+   "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001996810&type=10-Q",
+   "quarters": [
+    {
+     "periodEnd": "2026-09-30",
+     "derived": false,
+     "revenue": 12642000000,
+     "profit": 1394000000,
+     "netIncome": 1291000000,
+     "margin": 11,
+     "yoy": {
+      "revenue": 26.8,
+      "profit": 280.9,
+      "netIncome": 185.6,
+      "priorEnd": "2025-09-30"
+     }
+    },
+    {
+     "periodEnd": "2026-06-30",
+     "derived": false,
+     "revenue": 11104000000,
+     "profit": 653000000,
+     "netIncome": 668000000,
+     "margin": 5.9,
+     "yoy": {
+      "revenue": 21.9,
+      "profit": 72.8,
+      "netIncome": 30,
+      "priorEnd": "2025-06-30"
+     }
+    },
+    {
+     "periodEnd": "2026-03-31",
+     "derived": false,
+     "revenue": 9339000000,
+     "profit": 179000000,
+     "netIncome": 4745000000,
+     "margin": 1.9,
+     "yoy": {
+      "revenue": 16.3,
+      "profit": 316.3,
+      "netIncome": 1768.1,
+      "priorEnd": "2025-03-31"
+     }
+    },
+    {
+     "periodEnd": "2025-12-31",
+     "derived": true,
+     "revenue": 10956000000,
+     "profit": 601000000,
+     "netIncome": 3664000000,
+     "margin": 5.5,
+     "yoy": {
+      "revenue": 3.8,
+      "profit": 1.3,
+      "netIncome": 657,
+      "priorEnd": "2024-12-31"
+     }
+    }
+   ]
+  },
+  "news": {
+   "items": [
+    {
+     "title": "Wednesday 12/16 Insider Buying Report: GEV",
+     "url": "https://www.nasdaq.com/articles/wednesday-12-16-insider-buying-report-gev",
+     "date": "2026-12-16",
+     "publisher": "BNK Invest"
+    },
+    {
+     "title": "GE Vernova Inc. (GEV) Is a Trending Stock: Facts to Know Before Betting on It",
+     "url": "https://www.nasdaq.com/articles/ge-vernova-inc-gev-trending-stock-facts-know-betting-it-0",
+     "date": "2026-12-16",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Here's Why GE Vernova (GEV) Fell More Than Broader Market",
+     "url": "https://www.nasdaq.com/articles/heres-why-ge-vernova-gev-fell-more-broader-market",
+     "date": "2026-12-10",
+     "publisher": "Zacks"
+    }
+   ]
+  },
+  "filings": [
+   {
+    "form": "8-K",
+    "filingDate": "2026-10-28",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1996810/000199681026000162/gev-20261028.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-08-27",
+    "itemsKo": [
+     "임원 변동"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1996810/000199681026000153/gev-20260825.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-07-22",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1996810/000199681026000147/gev-20260722.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-05-22",
+    "itemsKo": [
+     "주주총회 표결"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1996810/000199681026000115/gev-20260520.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-04-22",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1996810/000199681026000063/gev-20260422.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-02-04",
+    "itemsKo": [
+     "기타 중요사건",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1996810/000114036126003735/ef20064707_8k.htm"
+   }
+  ],
+  "krReports": {
+   "total": 21,
+   "reports": [
+    {
+     "date": "2026-11-23",
+     "broker": "한화증권",
+     "analyst": "신승윤",
+     "title": "[GE 버노바 (NYS:GEV)] 발전 설비부터 송배전까지",
+     "summary": "- AI 전력 수요 확대에 대응한 가스터빈 생산능력 확충에 따른 납품 증가가 매출 성장을 견인- 높아진 가격에 수주한 장비가 실적에 반영되고 생산성 개선이 더해지면서 발전·전력화 부문의 이익률 상승 기대- 가스터빈 신규 설치가 늘수록 수익성이 높은 정비·부품 교체 매출이 장기간 누적. 서비스 사업의 중장기 성장성 확보",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmzimglcixxgmlgcgxegeq.pdf",
+     "pages": "1"
+    },
+    {
+     "date": "2026-11-03",
+     "broker": "iM증권",
+     "analyst": "이상헌",
+     "title": "[GE베르노바 (NYS:GEV)] 가격인상 효과 본격화 되면서 수익성 개선 가속화",
+     "summary": "- 올해 3분기 파워 및 전력부문 등이 매출 성장을 이끌면서 분기 최고 매출을 경신함⇒ 수익성 개선 가속화- 가스터빈 공급자 우위 시장 구조에서 판매가격 우상향 중 ⇒ 해를 거듭할수록 가스터빈 CAPA 증설효과 가시화 되면서 실적개선 가속화- 전력부문 테이터센터 수주증가로 수주잔고 확대되면서 수익성 개선 본격화 & 차세대 전력 패러다임 800VDC 관련하여 수주 가시화",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmixxczeciielqgcgxegeq.pdf",
+     "pages": "6"
+    },
+    {
+     "date": "2026-10-30",
+     "broker": "SK증권",
+     "analyst": "나민식",
+     "title": "[GE베르노바 (NYS:GEV)] 가스터빈 마진상승효과 본격화",
+     "summary": "- 3Q26 발전부문 매출 60.7억달러(YoY +25%), EBITDA 마진 21.4%로 2026년 마진 가이던스 19~21%로 상향- 가스터빈 출하 확대와 신규 수주 kW당 가격 약 50% 상승으로 수주잔고·SRA 122GW, 연말 130GW 전망- 약 90억달러 Trench 인수로 부품 내재화 추진, 풍력은 흑자전환에도 수주 회복 시점 관망 필요",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmiiexmqeqmzxigcgxegeq.pdf",
+     "pages": "2"
+    },
+    {
+     "date": "2026-10-30",
+     "broker": "신한투자증권",
+     "analyst": "함형도",
+     "title": "[GE베르노바 (NYS:GEV)] 자금조달 우려에도 실적 방향성에 주목",
+     "summary": "- 초고압 변압기 부품 기업인 Trench Group 인수에 45억달러 부채 조달 이 슈로 주가는 하락. 하지만 인수 후 영업 시너지 기대와, 본업 성장성으로 결국 실적 방향성에 주목할 것. 27년 가이던스에 배팅 할 시점- 에너지 기자재 회사인 GE베르노바의 3분기 실적은 매출액 126억달러 (+27% YoY, 이하 YoY), Adj-EBITDA 마진율 +15.4%(+7.3%p), AdjEPS 4.81달러(+193%)로 컨센 대비 각각 +5%, +1.3%p, +22% 기록- [파워] 매출액 61억달러(+25%), 마진율 +21.4%(+8.0%p). 가스터빈 판매 5GW 달성, ASP 상승으로 수익성 향상. 가스터빈 수주 17GW(24년 20GW, 25년 30GW, 3Q26 누적 37GW) 기록. 수주잔고는 122GW(확정 64, 예약 58)이며, 연말 최소 130GW 목표",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmiieximxqxzkegcgxegeq.pdf",
+     "pages": "5"
+    },
+    {
+     "date": "2026-10-29",
+     "broker": "키움증권",
+     "analyst": "박기현",
+     "title": "[GE베르노바 (NYS:GEV)] 이제는 수주보다 이익을 볼 때",
+     "summary": "- 컨센서스 상회 및 가이던스 재상향, 고단가 가스터빈 출하로 Power 마진 21.4%- 신규 슬롯 둔화에 주가 하락, ‘32년 슬롯까지 판매되는 등 수요가 아닌 납기의 문제- P/E는 1년 평균 하회, 수주 단가 상승과 Trench 인수로 이익 사이클은 이제 시작",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmigxelmlxemqmgcgxegeq.pdf",
+     "pages": "5"
+    },
+    {
+     "date": "2026-10-20",
+     "broker": "대신증권",
+     "analyst": "조재운",
+     "title": "[GE베르노바 (NYS:GEV)] [Issue & News] 코트디부아르 송공 발전소 372MW 수주 - 회사 전체 마진 전환 속도를 바꿀 변수는 아님",
+     "summary": "- 코트디부아르 송공 발전소 372MW 수주, 2026년 3분기 수주 반영- 500만 가구 공급 규모, 2029년 전력 기반 최대 12% 차지 전망- 계약 금액 미제공, Power 수주 모멘텀 연장선 수준으로 해석",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmgzgmmgllqmzegcgxegeq.pdf",
+     "pages": "5"
+    },
+    {
+     "date": "2026-10-19",
+     "broker": "대신증권",
+     "analyst": "조재운",
+     "title": "[GE베르노바 (NYS:GEV)] [26Q3 Preview] 풍력 적자 축소와 전력화 부문 마진 유지가 관건, 투자의견 적극 매수 유지",
+     "summary": "- 10월 28일, 시장이 확인하려는 건 매출이 아니라 수익성- 수주와 수주잔고는 이미 의심의 영역을 벗어났다- 전력화 마진은 지켜지고, 풍력 적자는 줄어드는지가 관건",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmgilkkizqgeeqgcgxegeq.pdf",
+     "pages": "6"
+    },
+    {
+     "date": "2026-09-17",
+     "broker": "대신증권",
+     "analyst": "조재운",
+     "title": "[GE베르노바 (NYS:GEV)] [Issue & News] 비니어드윈드 해상풍력 소송 합의 - Wind 부문 리스크의 부분적 해소",
+     "summary": "- 비니어드윈드 해상풍력 소송 합의로 종결- Wind 상반기 손실 6.57 억달러, 연간 가이던스 초과- 하반기 Wind 부문 손익 개선 여부 주시 필요",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlmxcqlmxlklkegcgxegeq.pdf",
+     "pages": "5"
+    }
+   ]
+  }
+ },
+ "detailNote": null,
+ "reportPdfs": [
+  {
+   "file": "GEV-report1.pdf",
+   "broker": "한화증권",
+   "analyst": "신승윤",
+   "date": "2026-11-23",
+   "title": "[GE 버노바 (NYS:GEV)] 발전 설비부터 송배전까지",
+   "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmzimglcixxgmlgcgxegeq.pdf",
+   "pages": "1"
+  },
+  {
+   "file": "GEV-report2.pdf",
+   "broker": "iM증권",
+   "analyst": "이상헌",
+   "date": "2026-11-03",
+   "title": "[GE베르노바 (NYS:GEV)] 가격인상 효과 본격화 되면서 수익성 개선 가속화",
+   "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmixxczeciielqgcgxegeq.pdf",
+   "pages": "6"
+  }
+ ],
+ "cnbc": [
+  {
+   "title": "We're making 2 buys into Thursday's ugly tape — an AI name and a self-help story",
+   "url": "https://www.cnbc.com/investingclub/2026/12/10/were-making-two-buys-into-thursdays-ugly-tape-an-ai-name-and-a-self-help-story.html",
+   "date": "2026-12-10",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Cramer's advice on AMD shares — plus, J&J offers upbeat targets at investor day",
+   "url": "https://www.cnbc.com/investingclub/2026/12/08/jim-cramers-advice-on-amd-plus-jjs-upbeat-targets-at-investor-day.html",
+   "date": "2026-12-08",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "JPMorgan downgrades GE Vernova, citing expected peak in AI capex",
+   "url": "https://www.cnbc.com/2026/12/07/jpmorgan-downgrades-ge-vernova-citing-expected-peak-in-ai-capex.html",
+   "date": "2026-12-07",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "GE Vernova shares climb after bullish CEO updates on SoftBank exposure, orders",
+   "url": "https://www.cnbc.com/investingclub/2026/12/03/homestretch-nsa-nvidia-ge-vernova.html",
+   "date": "2026-12-03",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "December Monthly Meeting: Jim Cramer looks at how to fight your way out of problematic stocks",
+   "url": "https://www.cnbc.com/investingclub/video/2026/12/10/december-monthly-meeting-jim-cramer-looks-at-how-to-fight-your-way-out-of-problematic-stocks.html",
+   "date": "2026-12-10",
+   "publisher": "CNBC",
+   "kind": "video"
+  },
+  {
+   "title": "Tuesday, December 8, 2026: Jim Cramer talks his latest trade and how to handle AI buildout winners",
+   "url": "https://www.cnbc.com/investingclub/video/2026/12/08/tuesday-december-8-2026-jim-cramer-talks-his-latest-trade-and-how-to-handle-ai-buildout-winners.html",
+   "date": "2026-12-08",
+   "publisher": "CNBC",
+   "kind": "video"
+  },
+  {
+   "title": "There’s a risk power orders start to decline, says JPMorgan’s Julian Mitchell",
+   "url": "https://www.cnbc.com/video/2026/12/08/theres-a-risk-power-orders-start-to-decline-says-jpmorgans-julian-mitchell.html",
+   "date": "2026-12-08",
+   "publisher": "CNBC",
+   "kind": "video"
+  },
+  {
+   "title": "Monday, December 7, 2026: Here's The Club's latest move with its Nvidia holdings",
+   "url": "https://www.cnbc.com/investingclub/video/2026/12/07/monday-december-7-2026-heres-the-clubs-latest-move-with-its-nvidia-holdings.html",
+   "date": "2026-12-07",
+   "publisher": "CNBC",
+   "kind": "video"
+  }
+ ],
+ "kis": {
+  "ticker": "GEV",
+  "fetchedAt": "2026-12-17",
+  "source": "한국투자증권 Open API",
+  "per": 20.27,
+  "pbr": 17.96,
+  "eps": 38.11,
+  "bps": 43,
+  "shares": 264677060,
+  "marketCapM": 204434,
+  "high52": 1195.2404,
+  "high52Date": "2026-07-06",
+  "low52": 611.5979,
+  "low52Date": "2025-12-17",
+  "last": 772.3895,
+  "prevClose": 706.16,
+  "nameKo": "GE 버노바",
+  "nameEn": "GE VERNOVA INC",
+  "listedOn": "2024-04-02",
+  "exchange": "뉴욕거래소",
+  "listedShares": 264677060
+ },
+ "estimates": {
+  "ticker": "GEV",
+  "url": "https://finance.yahoo.com/quote/GEV/analysis/",
+  "fetchedAt": "2026-12-17",
+  "source": "Yahoo Finance",
+  "periods": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "eps": 6.98,
+    "epsLow": 5.1,
+    "epsHigh": 7.85,
+    "epsYearAgo": 13.39,
+    "epsAnalysts": 14,
+    "epsGrowth": -47.8,
+    "epsCur": "USD",
+    "rev": 14030985080,
+    "revAnalysts": 20,
+    "revYearAgo": 10956000000,
+    "revGrowth": 28.1,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "eps": 4.97,
+    "epsLow": 4.48,
+    "epsHigh": 5.33,
+    "epsYearAgo": 17.44,
+    "epsAnalysts": 6,
+    "epsGrowth": -71.5,
+    "epsCur": "USD",
+    "rev": 11355495740,
+    "revAnalysts": 10,
+    "revYearAgo": 9339000000,
+    "revGrowth": 21.6,
+    "revCur": "USD"
+   },
+   {
+    "period": "0y",
+    "endDate": "2026-12-31",
+    "eps": 31.8,
+    "epsLow": 30.03,
+    "epsHigh": 32.73,
+    "epsYearAgo": 17.69,
+    "epsAnalysts": 20,
+    "epsGrowth": 79.8,
+    "epsCur": "USD",
+    "rev": 47100735640,
+    "revAnalysts": 34,
+    "revYearAgo": 38068000000,
+    "revGrowth": 23.7,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1y",
+    "endDate": "2027-12-31",
+    "eps": 26.25,
+    "epsLow": 22.22,
+    "epsHigh": 31.87,
+    "epsYearAgo": 31.8,
+    "epsAnalysts": 23,
+    "epsGrowth": -17.5,
+    "epsCur": "USD",
+    "rev": 53717528160,
+    "revAnalysts": 31,
+    "revYearAgo": 47100735640,
+    "revGrowth": 14.1,
+    "revCur": "USD"
+   }
+  ],
+  "changes": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "cur": "USD",
+    "now": 6.98,
+    "d7": 0.1,
+    "d30": 0.5,
+    "d90": 7.9,
+    "ago90": 6.47,
+    "up7": 11,
+    "up30": 10,
+    "down7": 1,
+    "down30": 1
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "cur": "USD",
+    "now": 4.97,
+    "d7": -0.9,
+    "d30": -0.9,
+    "d90": 3.1,
+    "ago90": 4.82,
+    "up7": 5,
+    "up30": 4,
+    "down7": 0,
+    "down30": 2
+   },
+   {
+    "period": "0y",
+    "endDate": "2026-12-31",
+    "cur": "USD",
+    "now": 31.8,
+    "d7": 0,
+    "d30": 0,
+    "d90": 3.4,
+    "ago90": 30.76,
+    "up7": 17,
+    "up30": 16,
+    "down7": 2,
+    "down30": 4
+   },
+   {
+    "period": "+1y",
+    "endDate": "2027-12-31",
+    "cur": "USD",
+    "now": 26.25,
+    "d7": 0,
+    "d30": 1.1,
+    "d90": 6.7,
+    "ago90": 24.6,
+    "up7": 19,
+    "up30": 19,
+    "down7": 3,
+    "down30": 4
+   }
+  ],
+  "surprises": [
+   {
+    "quarter": "2026-09-30",
+    "actual": 4.81,
+    "estimate": 4.01,
+    "surprisePct": 19.9,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-06-30",
+    "actual": 2.47,
+    "estimate": 3.18,
+    "surprisePct": -22.4,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-03-31",
+    "actual": 17.44,
+    "estimate": 2,
+    "surprisePct": 771.6,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2025-12-31",
+    "actual": 13.39,
+    "estimate": 3.22,
+    "surprisePct": 316.1,
+    "cur": "USD"
+   }
+  ],
+  "beats": 3,
+  "ratings": {
+   "upgrades": 2,
+   "downgrades": 2,
+   "initiations": 0,
+   "ptRaised": 3,
+   "ptLowered": 12,
+   "total": 18,
+   "recent": [
+    {
+     "date": "2026-12-14",
+     "firm": "Citigroup",
+     "action": "up",
+     "from": "Neutral",
+     "to": "Buy",
+     "ptAction": "Lowers",
+     "pt": 988,
+     "ptPrior": 1000
+    },
+    {
+     "date": "2026-12-07",
+     "firm": "JP Morgan",
+     "action": "down",
+     "from": "Overweight",
+     "to": "Neutral",
+     "ptAction": "Lowers",
+     "pt": 950,
+     "ptPrior": 1000
+    },
+    {
+     "date": "2026-12-04",
+     "firm": "Rothschild & Co",
+     "action": "down",
+     "from": "Buy",
+     "to": "Neutral",
+     "ptAction": "Lowers",
+     "pt": 590,
+     "ptPrior": 1200
+    },
+    {
+     "date": "2026-11-11",
+     "firm": "JP Morgan",
+     "action": "main",
+     "from": "Overweight",
+     "to": "Overweight",
+     "ptAction": "Lowers",
+     "pt": 1000,
+     "ptPrior": 1035
+    },
+    {
+     "date": "2026-11-10",
+     "firm": "GLJ Research",
+     "action": "reit",
+     "from": "Sell",
+     "to": "Sell",
+     "ptAction": "Maintains",
+     "pt": 540,
+     "ptPrior": 540
+    },
+    {
+     "date": "2026-11-03",
+     "firm": "Argus Research",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Lowers",
+     "pt": 1100,
+     "ptPrior": 1300
+    },
+    {
+     "date": "2026-11-02",
+     "firm": "Guggenheim",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Lowers",
+     "pt": 1400,
+     "ptPrior": 1450
+    },
+    {
+     "date": "2026-10-30",
+     "firm": "HSBC",
+     "action": "up",
+     "from": "Hold",
+     "to": "Buy",
+     "ptAction": "Raises",
+     "pt": 1100,
+     "ptPrior": 1040
+    },
+    {
+     "date": "2026-10-30",
+     "firm": "GLJ Research",
+     "action": "main",
+     "from": "Sell",
+     "to": "Sell",
+     "ptAction": "Raises",
+     "pt": 540,
+     "ptPrior": 470
+    },
+    {
+     "date": "2026-10-29",
+     "firm": "JP Morgan",
+     "action": "main",
+     "from": "Overweight",
+     "to": "Overweight",
+     "ptAction": "Lowers",
+     "pt": 1035,
+     "ptPrior": 1150
+    }
+   ]
+  },
+  "nextEarnings": {
+   "date": "2027-01-27",
+   "upcoming": true,
+   "estimated": false
+  }
+ },
+ "chart": {
+  "lastBar": "2026-12-16",
+  "numbers": {
+   "price": 767.07,
+   "ma20": 747.31,
+   "ma50": 824.73,
+   "ma150": 940.57,
+   "distMA50": -6.99,
+   "periodHigh": 1195.94,
+   "pullbackFromHigh": -35.86,
+   "volRatio20": 1.05,
+   "dryUpRatio": 1.07
+  },
+  "last10": [
+   {
+    "d": "2026-12-03",
+    "o": 830.03,
+    "h": 869.93,
+    "l": 830.03,
+    "c": 841.39,
+    "v": 2807900,
+    "clsPos": 28,
+    "gapPct": 1.31
+   },
+   {
+    "d": "2026-12-04",
+    "o": 802.98,
+    "h": 809.28,
+    "l": 772.74,
+    "c": 785.17,
+    "v": 3377700,
+    "clsPos": 34,
+    "gapPct": -4.57
+   },
+   {
+    "d": "2026-12-07",
+    "o": 729,
+    "h": 740,
+    "l": 719.63,
+    "c": 731.42,
+    "v": 4159100,
+    "clsPos": 58,
+    "gapPct": -7.15
+   },
+   {
+    "d": "2026-12-08",
+    "o": 738,
+    "h": 741.21,
+    "l": 716.38,
+    "c": 739.55,
+    "v": 3102000,
+    "clsPos": 93,
+    "gapPct": 0.9
+   },
+   {
+    "d": "2026-12-09",
+    "o": 729.82,
+    "h": 747.92,
+    "l": 728,
+    "c": 741.49,
+    "v": 3056700,
+    "clsPos": 68,
+    "gapPct": -1.32
+   },
+   {
+    "d": "2026-12-10",
+    "o": 721.89,
+    "h": 738.27,
+    "l": 689.77,
+    "c": 691.76,
+    "v": 3978000,
+    "clsPos": 4,
+    "gapPct": -2.64
+   },
+   {
+    "d": "2026-12-11",
+    "o": 691.39,
+    "h": 700.88,
+    "l": 681.8,
+    "c": 684.93,
+    "v": 5271000,
+    "clsPos": 16,
+    "gapPct": -0.05
+   },
+   {
+    "d": "2026-12-14",
+    "o": 701,
+    "h": 726.59,
+    "l": 684.66,
+    "c": 703.58,
+    "v": 3833500,
+    "clsPos": 45,
+    "gapPct": 2.35
+   },
+   {
+    "d": "2026-12-15",
+    "o": 711.99,
+    "h": 730.61,
+    "l": 706.16,
+    "c": 706.16,
+    "v": 3011200,
+    "clsPos": 0,
+    "gapPct": 1.2
+   },
+   {
+    "d": "2026-12-16",
+    "o": 737,
+    "h": 769.63,
+    "l": 737,
+    "c": 767.07,
+    "v": 3936471,
+    "clsPos": 92,
+    "gapPct": 4.37
+   }
+  ],
+  "png3m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/GEV-3m.png",
+  "png6m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/GEV-6m.png"
+ },
+ "market": {
+  "verdict": "red",
+  "ko": "🔴 10일선이 20일선 아래 1일째(2026-12-15부터) — 새로 사지 않고, 들고 있는 것도 정리 검토",
+  "finraKo": "🟢 빚내서 산 주식(마진부채)이 1년 전보다 +12.1% — 정상 범위",
+  "finraLevel": "normal"
+ },
+ "nDeep": null
+}

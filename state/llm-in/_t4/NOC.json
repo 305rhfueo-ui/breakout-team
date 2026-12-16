@@ -1,0 +1,192 @@
+{
+ "ticker": "NOC",
+ "news": [
+  {
+   "title": "Why Northrop Grumman (NOC) is a Top Momentum Stock for the Long-Term",
+   "url": "https://www.nasdaq.com/articles/why-northrop-grumman-noc-top-momentum-stock-long-term",
+   "date": "2026-12-16",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "He Took Early Retirement From Northrop Grumman and His Wife Was Laid Off a Month Later. After They Filed for Bankruptcy, the Supreme Court Ruled 9-0 Their IRAs Could Be Shielded From Creditors",
+   "url": "https://finance.yahoo.com/economy/policy/articles/took-early-retirement-northrop-grumman-164410935.html",
+   "date": "2026-12-15",
+   "publisher": "24/7 Wall St.",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Missile Propulsion Systems Market Forecast to Grow from $5.83 Billion (2026) to $8.34 Billion by 2030, Profiling RTX, Lockheed Martin, Northrop Grumman & 22 Other Key Players",
+   "url": "https://finance.yahoo.com/markets/articles/missile-propulsion-systems-market-forecast-143000669.html",
+   "date": "2026-12-15",
+   "publisher": "GlobeNewswire",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Can AVAV's Record Backlog Drive Growth Amid Rising Defense Spending?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/avavs-record-backlog-drive-growth-135700304.html",
+   "date": "2026-12-15",
+   "publisher": "Zacks",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Can FLY Turn Its Lunar South-Pole Milestone Into Profitable Growth?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/fly-turn-lunar-south-pole-135100665.html",
+   "date": "2026-12-15",
+   "publisher": "Zacks",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Should Investors Buy FLY as Engine Licensing Meets Heavy Cash Burn?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/investors-buy-fly-engine-licensing-135000147.html",
+   "date": "2026-12-15",
+   "publisher": "Zacks",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Exclusive: Hermeus-DIU deal tops $1B as Quarterhorse matures",
+   "url": "https://finance.yahoo.com/technology/articles/exclusive-hermeus-diu-deal-tops-111504637.html",
+   "date": "2026-12-15",
+   "publisher": "Axios",
+   "via": "Yahoo"
+  },
+  {
+   "title": "LMT, NOC, RTX Stocks In Focus: Turkey Moves To Resolve S-400 Dispute With Trump, Opening Door For F-35 Deal",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/lmt-noc-rtx-stocks-focus-093948657.html",
+   "date": "2026-12-15",
+   "publisher": "Stocktwits",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Can Dreadnought Launcher Production Support Northrop Grumman's Growth?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/dreadnought-launcher-production-support-northrop-150300067.html",
+   "date": "2026-12-14",
+   "publisher": "Zacks",
+   "via": "Yahoo"
+  }
+ ],
+ "filings": [
+  {
+   "form": "8-K",
+   "filingDate": "2026-11-30",
+   "reportDate": "2026-11-23",
+   "items": [
+    "5.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "임원 변동",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1133421/000162828026076247/noc-20261123.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-10-20",
+   "reportDate": "2026-10-20",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1133421/000113342126000037/noc-20261020.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-08-21",
+   "reportDate": "2026-08-19",
+   "items": [
+    "5.02"
+   ],
+   "itemsKo": [
+    "임원 변동"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1133421/000162828026058480/noc-20260819.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-07-21",
+   "reportDate": "2026-07-21",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1133421/000113342126000033/noc-20260721.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-05-21",
+   "reportDate": "2026-05-20",
+   "items": [
+    "5.07"
+   ],
+   "itemsKo": [
+    "주주총회 표결"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1133421/000162828026037375/noc-20260520.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-04-21",
+   "reportDate": "2026-04-21",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1133421/000113342126000015/noc-20260421.htm",
+   "description": "8-K"
+  }
+ ],
+ "financials": null,
+ "krReports": null,
+ "site": {
+  "targetStatus": false,
+  "saleCy": 5.02,
+  "saleNy": 6.47,
+  "epsCy": 12.94,
+  "epsNy": 0.61,
+  "cyTrend": -0.01,
+  "nyTrend": -0.03,
+  "newHigh52": false,
+  "bbCenterBrk5d": false,
+  "fs": {
+   "sale": [
+    5.07,
+    4.36,
+    9.6
+   ],
+   "ni": [
+    -6.81,
+    81.91,
+    12.9
+   ],
+   "opm": [
+    10.08,
+    10.01,
+    10.85
+   ],
+   "updated": "2026-09-08 09:22:14"
+  }
+ }
+}
