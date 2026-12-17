@@ -1,6 +1,1308 @@
 window.ONDEMAND_DATA = {
   "items": [
     {
+      "ticker": "HAE",
+      "nameKo": "헤모네틱스",
+      "sector": "Healthcare",
+      "industry": "Medical Devices",
+      "industryRank": {
+        "frank": 9,
+        "frank25dChg": 2,
+        "headline": "의료기기 업종은 3분기 실적이 시장 예상을 웃돈 기업이 잇따르며 업종 순위 9위까지 올랐다.",
+        "asOf": "2026-12-17"
+      },
+      "requestedOn": "2026-12-17",
+      "session": "2026-12-16",
+      "at": "2026-12-17T07:47:18.515Z",
+      "verdict": "조건부",
+      "verdictLine": "시장이 빨간불이라 신규 매수가 막힌 구간 — 차트는 피벗 132 바로 아래 0.7%에 모였지만 거래량이 마르지 않아 조건부다.",
+      "basis": [
+        {
+          "point": "현재가 131.07이 피벗 132보다 0.7%, 하루 변동폭의 0.26배만 아래에 있어 아직 추격 구간이 아니다.",
+          "side": "for",
+          "checkRef": "차트:피벗 거리"
+        },
+        {
+          "point": "상대강도가 6개월 기준 상위 1.85%로 업종 주도주 기준을 넘는다.",
+          "side": "for",
+          "checkRef": "CANSLIM:L"
+        },
+        {
+          "point": "CSL 전면 전환으로 9월 마감 분기 혈장 매출이 16.5% 늘었다.",
+          "side": "for",
+          "checkRef": "d3"
+        },
+        {
+          "point": "시장 판정이 빨강(10일선이 20일선 아래)이라 신규 매수가 막힌다.",
+          "side": "against",
+          "checkRef": "차트:시장"
+        },
+        {
+          "point": "횡보 중 거래량이 20일 평균의 1.03배로 마르지 않아 수급 조건을 못 넘겼다.",
+          "side": "against",
+          "checkRef": "차트:거래량 마름"
+        }
+      ],
+      "conditions": [
+        "시장 판정이 빨강에서 벗어나 10일선이 20일선 위로 올라오는 것",
+        "피벗 132를 거래량 20일 평균 2배 이상으로 종가 돌파하는 것",
+        "최근 5일 거래량 비율이 1.03배에서 0.7배 이하로 줄어드는 것",
+        "다음 실적 발표일(전망 자료상 2027-02-04 추정)이 달력에 확정돼 발표 전 진입 여부를 가릴 수 있는 것"
+      ],
+      "invalidation": "종가가 예비 손절 128.47 아래로 내려가면 이 판단은 틀린 것으로 본다. 50일선 121.43 아래로 밀리는 경우도 같다.",
+      "dataLimits": "기관 보유 자료 없음, 국내 증권사 리포트 0건, 증권사 리포트 원문 PDF 없음. 사이트 분기 요약은 2026-09-08 기준이라 SEC 최신 분기(2026-09-26 마감)와 달라 C 판정은 SEC 숫자로 했다. 재민은 '뉴스 없는 이상거래량'으로 분류했으나 11월 실적·계약 공시라는 재료가 확인된다.",
+      "verdictAdjusted": null,
+      "verdictOriginal": null,
+      "gates": {
+        "blocked": true,
+        "reasons": [
+          {
+            "key": "market_red",
+            "ko": "시장 판정이 빨간불이다 (신규 매수 금지 구간)"
+          }
+        ],
+        "asOf": {
+          "bar": "2026-12-16",
+          "market": "2026-12-16"
+        }
+      },
+      "setup": {
+        "state": "pre",
+        "grade": "A",
+        "pivot": 132,
+        "stop": 128.47,
+        "distToPivotPct": -0.7,
+        "distToPivotAdr": -0.26,
+        "riskPerSharePct": 2.67,
+        "extensionAdr": 1.21,
+        "adrPct": 2.69,
+        "breakDate": null,
+        "chase": false,
+        "metrics": {
+          "baseBars": 29,
+          "baseWeeks": 5.8,
+          "depthPct": 11.6,
+          "priorMovePct": 53.3,
+          "higherLows": 2,
+          "contraction": 0.87,
+          "closeRange10Adr": 2.3,
+          "surf10": 1.21,
+          "surf20": 1.99,
+          "slope20": 1.13,
+          "baseLow": 116.68,
+          "lastSwingLow": 122.37
+        },
+        "reasons": [
+          "선행 상승 +53%",
+          "베이스 5.8주",
+          "깊이 11.6%",
+          "저점 상승 2회",
+          "진폭 0.87배 · 10일 종가폭 2.3 ADR",
+          "10일선 +1.2 ADR · 20일선 +2 ADR",
+          "20일선 기울기 +1.13%"
+        ],
+        "earnings": null
+      },
+      "checks": {
+        "qm": [
+          {
+            "item": "선행 상승",
+            "status": "충족",
+            "evidence": "선행 상승 53% · 기준 30%↑"
+          },
+          {
+            "item": "횡보 길이",
+            "status": "충족",
+            "evidence": "베이스 5.8주 · 기준 2~8주"
+          },
+          {
+            "item": "저점 높아짐",
+            "status": "충족",
+            "evidence": "저점 상승 2회 · 진폭 0.87배(1 미만이면 좁아짐)"
+          },
+          {
+            "item": "깊이",
+            "status": "충족",
+            "evidence": "베이스 깊이 11.6% · ADR 2.69%의 4.3배 · 선행 상승의 절반 27%"
+          },
+          {
+            "item": "이평선 위",
+            "status": "충족",
+            "evidence": "종가 131.07 · 20일선 124.03 · 50일선 121.43"
+          },
+          {
+            "item": "거래량 마름",
+            "status": "미충족",
+            "evidence": "최근 5일 거래량 = 20일 평균의 1.03배 · 기준 0.7 이하"
+          },
+          {
+            "item": "돌파 거래량",
+            "status": "확인 불가",
+            "evidence": "아직 돌파 전 — 돌파일에 20일 평균 2배가 실리는지 본다"
+          },
+          {
+            "item": "피벗 거리",
+            "status": "충족",
+            "evidence": "피벗 132까지 -0.7% (-0.26 ADR) · 기준 1 ADR 이내"
+          },
+          {
+            "item": "손절 폭",
+            "status": "충족",
+            "evidence": "예비 손절 폭 2.67% · ADR 2.69%"
+          },
+          {
+            "item": "10일선 이격",
+            "status": "충족",
+            "evidence": "10일선 위 1.2 ADR · 기준 2 ADR 이하"
+          },
+          {
+            "item": "시장",
+            "status": "미충족",
+            "evidence": "한별 판정 빨강"
+          }
+        ],
+        "canslim": [
+          {
+            "item": "C 최근 분기 이익",
+            "status": "미충족",
+            "evidence": "최근 분기 순이익 전년비 -3% · 기준 +25% (순이익 기준, 주식 수 변동 미반영)"
+          },
+          {
+            "item": "A 연간 이익 성장",
+            "status": "미충족",
+            "evidence": "사이트 최근 3분기 순이익 -3%/-135%/19% — 모두 늘었으면 최근 1년 성장(부분 충족). 3년 추세·ROE 는 확인 불가"
+          },
+          {
+            "item": "N 신제품·신서비스",
+            "status": "확인 불가",
+            "evidence": "N 분석 대기 — N 심층분석이 회사 공시 원문(실적 보도자료·10-Q 경영진 설명)으로 신제품·신서비스와 그 매출·이익 영향을 조사한다 · 참고: 52주 고점의 99%"
+          },
+          {
+            "item": "S 수급",
+            "status": "미충족",
+            "evidence": "최근 5일 거래량 1.03배(20일 평균 대비) · 오늘 거래대금 1.93배(상승일) · 상장주식 46M주(한국투자증권) · 유통주식은 확인 불가"
+          },
+          {
+            "item": "L 주도주",
+            "status": "충족",
+            "evidence": "상대강도 상위 1M 10.5% · 3M 5.73% · 6M 1.85% · 기준 상위 20%"
+          },
+          {
+            "item": "I 기관 보유",
+            "status": "확인 불가",
+            "evidence": "기관 보유 자료를 받지 않는다"
+          },
+          {
+            "item": "M 시장 방향",
+            "status": "미충족",
+            "evidence": "한별 판정 빨강"
+          }
+        ]
+      },
+      "kis": {
+        "ticker": "HAE",
+        "fetchedAt": "2026-12-17",
+        "source": "한국투자증권 Open API",
+        "per": 58.64,
+        "pbr": 6.64,
+        "eps": 2.24,
+        "bps": 19.74,
+        "shares": 45537500,
+        "marketCapM": 5969,
+        "high52": 133.63,
+        "high52Date": "2026-12-16",
+        "low52": 51,
+        "low52Date": "2026-05-08",
+        "last": 131.07,
+        "prevClose": 127.62,
+        "nameKo": "헤모네틱스",
+        "nameEn": "HAEMONETICS CORP",
+        "listedOn": null,
+        "exchange": "뉴욕거래소",
+        "listedShares": 45537500
+      },
+      "estimates": {
+        "ticker": "HAE",
+        "url": "https://finance.yahoo.com/quote/HAE/analysis/",
+        "fetchedAt": "2026-12-17",
+        "source": "Yahoo Finance",
+        "periods": [
+          {
+            "period": "0q",
+            "endDate": "2026-12-31",
+            "eps": 1.25,
+            "epsLow": 1.14,
+            "epsHigh": 1.35,
+            "epsYearAgo": 1.31,
+            "epsAnalysts": 12,
+            "epsGrowth": -4.7,
+            "epsCur": "USD",
+            "rev": 356299620,
+            "revAnalysts": 12,
+            "revYearAgo": 338967000,
+            "revGrowth": 5.1,
+            "revCur": "USD"
+          },
+          {
+            "period": "+1q",
+            "endDate": "2027-03-31",
+            "eps": 1.59,
+            "epsLow": 1.49,
+            "epsHigh": 1.66,
+            "epsYearAgo": 1.29,
+            "epsAnalysts": 12,
+            "epsGrowth": 23.2,
+            "epsCur": "USD",
+            "rev": 387994200,
+            "revAnalysts": 12,
+            "revYearAgo": 346351000,
+            "revGrowth": 12,
+            "revCur": "USD"
+          },
+          {
+            "period": "0y",
+            "endDate": "2027-03-31",
+            "eps": 5.34,
+            "epsLow": 5.25,
+            "epsHigh": 5.42,
+            "epsYearAgo": 4.96,
+            "epsAnalysts": 12,
+            "epsGrowth": 7.8,
+            "epsCur": "USD",
+            "rev": 1443042620,
+            "revAnalysts": 12,
+            "revYearAgo": 1334027000,
+            "revGrowth": 8.2,
+            "revCur": "USD"
+          },
+          {
+            "period": "+1y",
+            "endDate": "2028-03-31",
+            "eps": 6.27,
+            "epsLow": 5.59,
+            "epsHigh": 6.94,
+            "epsYearAgo": 5.34,
+            "epsAnalysts": 12,
+            "epsGrowth": 17.3,
+            "epsCur": "USD",
+            "rev": 1599201410,
+            "revAnalysts": 12,
+            "revYearAgo": 1443042620,
+            "revGrowth": 10.8,
+            "revCur": "USD"
+          }
+        ],
+        "changes": [
+          {
+            "period": "0q",
+            "endDate": "2026-12-31",
+            "cur": "USD",
+            "now": 1.25,
+            "d7": -0.9,
+            "d30": -2,
+            "d90": -8.3,
+            "ago90": 1.36,
+            "up7": 0,
+            "up30": 0,
+            "down7": 1,
+            "down30": 10
+          },
+          {
+            "period": "+1q",
+            "endDate": "2027-03-31",
+            "cur": "USD",
+            "now": 1.59,
+            "d7": 0,
+            "d30": 0.5,
+            "d90": 6.2,
+            "ago90": 1.5,
+            "up7": 1,
+            "up30": 8,
+            "down7": 0,
+            "down30": 1
+          },
+          {
+            "period": "0y",
+            "endDate": "2027-03-31",
+            "cur": "USD",
+            "now": 5.34,
+            "d7": 0,
+            "d30": 0.1,
+            "d90": 0.9,
+            "ago90": 5.3,
+            "up7": 1,
+            "up30": 7,
+            "down7": 0,
+            "down30": 3
+          },
+          {
+            "period": "+1y",
+            "endDate": "2028-03-31",
+            "cur": "USD",
+            "now": 6.27,
+            "d7": 0,
+            "d30": 1.1,
+            "d90": 9.2,
+            "ago90": 5.74,
+            "up7": 1,
+            "up30": 9,
+            "down7": 0,
+            "down30": 2
+          }
+        ],
+        "surprises": [
+          {
+            "quarter": "2026-09-30",
+            "actual": 1.35,
+            "estimate": 1.29,
+            "surprisePct": 4.6,
+            "cur": "USD"
+          },
+          {
+            "quarter": "2026-06-30",
+            "actual": 1.14,
+            "estimate": 1.08,
+            "surprisePct": 5.9,
+            "cur": "USD"
+          },
+          {
+            "quarter": "2026-03-31",
+            "actual": 1.29,
+            "estimate": 1.27,
+            "surprisePct": 1.4,
+            "cur": "USD"
+          },
+          {
+            "quarter": "2025-12-31",
+            "actual": 1.31,
+            "estimate": 1.25,
+            "surprisePct": 4.8,
+            "cur": "USD"
+          }
+        ],
+        "beats": 4,
+        "ratings": {
+          "upgrades": 0,
+          "downgrades": 0,
+          "initiations": 1,
+          "ptRaised": 7,
+          "ptLowered": 0,
+          "total": 8,
+          "recent": [
+            {
+              "date": "2026-11-16",
+              "firm": "Citizens",
+              "action": "main",
+              "from": "Market Outperform",
+              "to": "Market Outperform",
+              "ptAction": "Raises",
+              "pt": 144,
+              "ptPrior": 115
+            },
+            {
+              "date": "2026-11-13",
+              "firm": "Jefferies",
+              "action": "init",
+              "from": null,
+              "to": "Buy",
+              "ptAction": "Announces",
+              "pt": 150,
+              "ptPrior": null
+            },
+            {
+              "date": "2026-11-06",
+              "firm": "Citigroup",
+              "action": "main",
+              "from": "Buy",
+              "to": "Buy",
+              "ptAction": "Raises",
+              "pt": 149,
+              "ptPrior": 123
+            },
+            {
+              "date": "2026-11-06",
+              "firm": "Barrington Research",
+              "action": "main",
+              "from": "Outperform",
+              "to": "Outperform",
+              "ptAction": "Raises",
+              "pt": 145,
+              "ptPrior": 140
+            },
+            {
+              "date": "2026-11-05",
+              "firm": "BTIG",
+              "action": "main",
+              "from": "Buy",
+              "to": "Buy",
+              "ptAction": "Raises",
+              "pt": 142,
+              "ptPrior": 130
+            },
+            {
+              "date": "2026-10-09",
+              "firm": "Barrington Research",
+              "action": "main",
+              "from": "Outperform",
+              "to": "Outperform",
+              "ptAction": "Raises",
+              "pt": 140,
+              "ptPrior": 118
+            },
+            {
+              "date": "2026-10-09",
+              "firm": "Mizuho",
+              "action": "main",
+              "from": "Outperform",
+              "to": "Outperform",
+              "ptAction": "Raises",
+              "pt": 140,
+              "ptPrior": 95
+            },
+            {
+              "date": "2026-10-08",
+              "firm": "BTIG",
+              "action": "main",
+              "from": "Buy",
+              "to": "Buy",
+              "ptAction": "Raises",
+              "pt": 130,
+              "ptPrior": 110
+            }
+          ]
+        },
+        "nextEarnings": {
+          "date": "2027-02-04",
+          "upcoming": true,
+          "estimated": true
+        }
+      },
+      "cnbc": [
+        {
+          "title": "Stocks making the biggest moves midday: Chipotle, Starbucks, Skydance & more",
+          "url": "https://www.cnbc.com/2026/10/08/stocks-making-the-biggest-moves-midday-cmg-sbux-skyd-mpc.html",
+          "date": "2026-10-08",
+          "publisher": "CNBC",
+          "kind": "article"
+        }
+      ],
+      "detail": {
+        "fetchedAt": "2026-12-17",
+        "nameKo": "헤모네틱스",
+        "nameEn": "HAEMONETICS CORP",
+        "financials": {
+          "profitLabel": "영업이익",
+          "marginLabel": "영업이익률",
+          "unit": "USD",
+          "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000313143&type=10-Q",
+          "quarters": [
+            {
+              "periodEnd": "2026-09-26",
+              "derived": false,
+              "revenue": 357759000,
+              "profit": 75120000,
+              "netIncome": 46305000,
+              "margin": 21,
+              "yoy": {
+                "revenue": 9.3,
+                "profit": 28.4,
+                "netIncome": 19.7,
+                "priorEnd": "2025-09-27"
+              }
+            },
+            {
+              "periodEnd": "2026-06-27",
+              "derived": false,
+              "revenue": 339380000,
+              "profit": 57458000,
+              "netIncome": 33010000,
+              "margin": 16.9,
+              "yoy": {
+                "revenue": 5.6,
+                "profit": 6.7,
+                "netIncome": -3,
+                "priorEnd": "2025-06-28"
+              }
+            },
+            {
+              "periodEnd": "2026-03-28",
+              "derived": true,
+              "revenue": 346351000,
+              "profit": -23025000,
+              "netIncome": -117357692,
+              "margin": -6.6,
+              "yoy": {
+                "revenue": 4.8,
+                "profit": -132.3,
+                "netIncome": -7.1,
+                "priorEnd": "2025-03-29"
+              }
+            },
+            {
+              "periodEnd": "2025-12-27",
+              "derived": false,
+              "revenue": 338967000,
+              "profit": 67396000,
+              "netIncome": 44740000,
+              "margin": 19.9,
+              "yoy": {
+                "revenue": -2.7,
+                "profit": 14.2,
+                "netIncome": 19.3,
+                "priorEnd": "2024-12-28"
+              }
+            }
+          ]
+        },
+        "news": {
+          "items": [
+            {
+              "title": "Here's Why Haemonetics (HAE) is a Strong Momentum Stock",
+              "url": "https://www.nasdaq.com/articles/heres-why-haemonetics-hae-strong-momentum-stock",
+              "date": "2026-11-27",
+              "publisher": "Zacks"
+            },
+            {
+              "title": "Haemonetics Reports First European Use Of Newly CE-Marked VASCADE MVP XL; Stock Down",
+              "url": "https://www.nasdaq.com/articles/haemonetics-reports-first-european-use-newly-ce-marked-vascade-mvp-xl-stock-down",
+              "date": "2026-11-18",
+              "publisher": "RTTNews"
+            },
+            {
+              "title": "International Markets and Haemonetics (HAE): A Deep Dive for Investors",
+              "url": "https://www.nasdaq.com/articles/international-markets-and-haemonetics-hae-deep-dive-investors",
+              "date": "2026-11-09",
+              "publisher": "Zacks"
+            },
+            {
+              "title": "Haemonetics Q2 Earnings Call Highlights",
+              "url": "https://www.nasdaq.com/articles/haemonetics-q2-earnings-call-highlights",
+              "date": "2026-11-07",
+              "publisher": "MarketBeat"
+            },
+            {
+              "title": "Haemonetics (HAE) Q2 2027 Earnings Call Transcript",
+              "url": "https://www.nasdaq.com/articles/haemonetics-hae-q2-2027-earnings-call-transcript",
+              "date": "2026-11-05",
+              "publisher": "The Motley Fool"
+            },
+            {
+              "title": "Haemonetics Reports Q2 Fiscal 2027 Results; Raises Full-Year Revenue And Organic Growth Outlook",
+              "url": "https://www.nasdaq.com/articles/haemonetics-reports-q2-fiscal-2027-results-raises-full-year-revenue-and-organic-growth",
+              "date": "2026-11-05",
+              "publisher": "RTTNews"
+            },
+            {
+              "title": "Haemonetics Corporation (HAE) Hits Fresh High: Is There Still Room to Run?",
+              "url": "https://www.nasdaq.com/articles/haemonetics-corporation-hae-hits-fresh-high-there-still-room-run",
+              "date": "2026-11-05",
+              "publisher": "Zacks"
+            },
+            {
+              "title": "Haemonetics Q2 27 Earnings Conference Call At 8:00 AM ET",
+              "url": "https://www.nasdaq.com/articles/haemonetics-q2-27-earnings-conference-call-8-00-am-et",
+              "date": "2026-11-05",
+              "publisher": "RTTNews"
+            }
+          ]
+        },
+        "filings": [
+          {
+            "form": "8-K",
+            "filingDate": "2026-11-05",
+            "itemsKo": [
+              "실적 발표",
+              "재무제표·첨부"
+            ],
+            "isEarnings": true,
+            "url": "https://www.sec.gov/Archives/edgar/data/313143/000031314326000150/hae-20261105.htm"
+          },
+          {
+            "form": "8-K",
+            "filingDate": "2026-10-08",
+            "itemsKo": [
+              "Reg FD 공시"
+            ],
+            "isEarnings": false,
+            "url": "https://www.sec.gov/Archives/edgar/data/313143/000031314326000138/hae-20261008.htm"
+          },
+          {
+            "form": "8-K",
+            "filingDate": "2026-08-18",
+            "itemsKo": [
+              "Reg FD 공시"
+            ],
+            "isEarnings": false,
+            "url": "https://www.sec.gov/Archives/edgar/data/313143/000031314326000135/hae-20260818.htm"
+          },
+          {
+            "form": "8-K",
+            "filingDate": "2026-08-06",
+            "itemsKo": [
+              "실적 발표",
+              "재무제표·첨부"
+            ],
+            "isEarnings": true,
+            "url": "https://www.sec.gov/Archives/edgar/data/313143/000031314326000118/hae-20260806.htm"
+          },
+          {
+            "form": "8-K",
+            "filingDate": "2026-07-28",
+            "itemsKo": [
+              "임원 변동",
+              "주주총회 표결",
+              "재무제표·첨부"
+            ],
+            "isEarnings": false,
+            "url": "https://www.sec.gov/Archives/edgar/data/313143/000031314326000095/hae-20260724.htm"
+          },
+          {
+            "form": "8-K",
+            "filingDate": "2026-06-05",
+            "itemsKo": [
+              "Reg FD 공시",
+              "재무제표·첨부"
+            ],
+            "isEarnings": false,
+            "url": "https://www.sec.gov/Archives/edgar/data/313143/000031314326000057/hae-20260605.htm"
+          }
+        ],
+        "krReports": {
+          "total": 0,
+          "reports": []
+        }
+      },
+      "rank": {
+        "m1": 10.5,
+        "m3": 5.73,
+        "m6": 1.85
+      },
+      "yahooNews": [
+        {
+          "title": "Plasmapheresis Market Leadership and Increased R&D Positions Haemonetics (HAE) for Long-Term Growth",
+          "url": "https://finance.yahoo.com/healthcare/articles/plasmapheresis-market-leadership-increased-r-161501766.html",
+          "date": "2026-12-14",
+          "publisher": "Insider Monkey",
+          "via": "Yahoo"
+        },
+        {
+          "title": "Haemonetics (HAE) Stock May Be 17% Undervalued As Cash Flow Holds Up",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/haemonetics-hae-stock-may-17-041129283.html",
+          "date": "2026-12-06",
+          "publisher": "Simply Wall St.",
+          "via": "Yahoo"
+        }
+      ],
+      "teamView": {
+        "seojun": null,
+        "doyun": {
+          "lists": [
+            "RS(6MO)"
+          ],
+          "lead": null,
+          "researchedOn": null
+        },
+        "jaemin": {
+          "category": "암묵적(뉴스 없는 이상거래량)",
+          "why": "뚜렷한 뉴스 없이 거래량만 늘었다.",
+          "researchedOn": "2026-12-17"
+        },
+        "holding": null
+      },
+      "market": {
+        "verdict": "red",
+        "ko": "🔴 10일선이 20일선 아래 1일째(2026-12-15부터) — 새로 사지 않고, 들고 있는 것도 정리 검토",
+        "finra": "normal",
+        "finraKo": "🟢 빚내서 산 주식(마진부채)이 1년 전보다 +12.1% — 정상 범위"
+      },
+      "verified": {
+        "checked": 5,
+        "ok": 23,
+        "unverified": 1,
+        "dead": 0,
+        "stripped": 0
+      },
+      "numberCut": 0,
+      "deep": {
+        "status": "done",
+        "ticker": "HAE",
+        "company": "헤모네틱스는 피를 다루는 의료기기를 만드는 회사다. 혈장을 뽑는 채혈 장비(NexSys PCS)와 거기에 매번 들어가는 소모품을 혈장 채혈 사업자에게 팔고, 병원에는 시술 뒤 혈관 구멍을 막는 봉합 기기(VASCADE)와 수술 중 혈액 관리 장비를 판다. 최근 성장은 혈장 쪽이 끌고 있고, 미국 최대 혈장 사업자 CSL 로의 장비 전환이 가장 큰 축이다.",
+        "lead": "차트는 피벗(넘으면 사는 선) 132 바로 아래 0.7% 지점까지 모여 있지만, 시장 신호등이 빨간불이라 신규 매수가 막힌 구간이다. 가장 강한 근거는 CSL 이 2027년 말까지 미국 전 채혈센터를 헤모네틱스 장비로 바꾸기로 한 것이고, 그 덕에 9월 마감 분기 혈장 매출이 1년 전보다 16.5% 늘었다. 가장 큰 걱정은 그 계약이 비독점이고 최소 구매 물량이 없다는 점, 그리고 조정 영업이익률 개선 폭이 올해 0~50bp 에 그친다는 점이다. 예비 손절 128.47 아래로 종가가 밀리면 이 그림은 깨진다.",
+        "newsNarrative": "최근 흐름의 중심은 CSL 과의 거래 확대다. 8월 18일 공급계약을 맺은 뒤 10월 8일 공시에서 CSL 이 미국 내 현재 모든 혈장 채혈센터를 2027년 말까지 헤모네틱스 장비로 바꾼다고 밝혔다. 11월 5일 실적에서 그 효과가 숫자로 확인되자 회사는 연간 매출 전망을 올렸고, 주가는 52주 고점 133.63달러 근처까지 올라왔다. 11월에는 병원용 혈관 봉합기기 VASCADE MVP XL 이 유럽 인증을 받아 판매 지역이 넓어졌다.",
+        "recentNews": [
+          {
+            "id": "n2",
+            "statement": "같은 분기 혈장 사업 매출이 1년 전보다 16.5% 늘며 성장을 이끌었다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Press Release of Haemonetics Corporation dated November 5, 2026 (EX-99.1, Q2 FY2027 Earnings Release)",
+                "publisher": "SEC EDGAR / Haemonetics",
+                "url": "https://www.sec.gov/Archives/edgar/data/0000313143/000031314326000150/ex991-fy27q2earningsrelease.htm",
+                "date": "2026-11-05",
+                "quote": "Plasma $162,584 [millions] 16.5%",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "n3",
+            "statement": "회사는 실적 발표와 함께 연간 매출·유기적 성장 전망을 올렸다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Haemonetics Reports Q2 Fiscal 2027 Results; Raises Full-Year Revenue And Organic Growth Outlook",
+                "publisher": "RTTNews (Nasdaq)",
+                "url": "https://www.nasdaq.com/articles/haemonetics-reports-q2-fiscal-2027-results-raises-full-year-revenue-and-organic-growth",
+                "date": "2026-11-05",
+                "quote": "Haemonetics Reports Q2 Fiscal 2027 Results; Raises Full-Year Revenue And Organic Growth Outlook",
+                "verified": "unverified",
+                "httpStatus": 403
+              }
+            ]
+          },
+          {
+            "id": "n4",
+            "statement": "CSL 이 미국 내 현재 모든 혈장 채혈센터를 헤모네틱스 장비와 소모품으로 바꾸겠다고 공시됐다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Haemonetics Corporation Form 8-K, Item 7.01 Regulation FD Disclosure",
+                "publisher": "SEC EDGAR",
+                "url": "https://www.sec.gov/Archives/edgar/data/313143/000031314326000138/hae-20261008.htm",
+                "date": "2026-10-08",
+                "quote": "transition to the Company's devices and disposables will occur at all of CSL's current U.S. plasma collection centers",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "n5",
+            "statement": "병원용 정맥 봉합기기 VASCADE MVP XL 이 유럽 의료기기 규정(EU-MDR) 인증을 받아 유럽 판매가 가능해졌다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Haemonetics Vascade MVP XL Venous Vascular Closure System Receives CE Mark",
+                "publisher": "Cardiac Interventions Today",
+                "url": "https://citoday.com/news/haemonetics-vascade-mvp-xl-venous-vascular-closure-system-receives-ce-mark",
+                "date": "2026-11-20",
+                "quote": "CE Mark certification for the Vascade MVP XL venous vascular closure system under the EU-MDR",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "n6",
+            "statement": "경영진은 CSL 관계 확대와 두 사업부의 최근 혁신이 경쟁력을 높였다고 밝혔다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Press Release of Haemonetics Corporation dated November 5, 2026 (EX-99.1, Q2 FY2027 Earnings Release)",
+                "publisher": "SEC EDGAR / Haemonetics",
+                "url": "https://www.sec.gov/Archives/edgar/data/0000313143/000031314326000150/ex991-fy27q2earningsrelease.htm",
+                "date": "2026-11-05",
+                "quote": "Expansion of our CSL relationship and recent innovation milestones in both Apheresis and MedSurg strengthen our competitive position and create powerful new opportunities.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "financialsNarrative": "매출은 잘 늘고 있지만 주당 이익이 그만큼 따라오지 못한다. 9월 마감 분기 매출은 3억 5,780만 달러로 1년 전보다 9.3% 늘었고, 혈장 사업이 16.5% 뛰며 성장을 이끌었다. 같은 분기 조정 주당순이익은 1.35달러로 6.3% 증가에 그쳤다. 매출총이익률은 61.7%로 1년 전 59.5%보다 올랐지만, 회사가 제시한 올해 조정 영업이익률 개선 폭은 0~50bp 에 불과하다.",
+        "financials": {
+          "revenueTrend": [
+            {
+              "id": "f1",
+              "statement": "9월 마감 분기 매출이 1년 전보다 9.3% 늘어난 3억 5,780만 달러를 기록했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "Press Release of Haemonetics Corporation dated November 5, 2026 (EX-99.1, Q2 FY2027 Earnings Release)",
+                  "publisher": "SEC EDGAR / Haemonetics",
+                  "url": "https://www.sec.gov/Archives/edgar/data/0000313143/000031314326000150/ex991-fy27q2earningsrelease.htm",
+                  "date": "2026-11-05",
+                  "quote": "Second quarter fiscal 2027 revenue was $357.8 million, up 9.3%",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "f2",
+              "statement": "채혈 사업부 매출이 12.6% 늘어 성장이 채혈 쪽에 쏠렸다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "Press Release of Haemonetics Corporation dated November 5, 2026 (EX-99.1, Q2 FY2027 Earnings Release)",
+                  "publisher": "SEC EDGAR / Haemonetics",
+                  "url": "https://www.sec.gov/Archives/edgar/data/0000313143/000031314326000150/ex991-fy27q2earningsrelease.htm",
+                  "date": "2026-11-05",
+                  "quote": "Apheresis $204.8 [million] 12.6%",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "profitTrend": [
+            {
+              "id": "f3",
+              "statement": "같은 분기 조정 주당순이익은 1.35달러로 6.3% 느는 데 그쳐 매출 증가율에 못 미쳤다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "Press Release of Haemonetics Corporation dated November 5, 2026 (EX-99.1, Q2 FY2027 Earnings Release)",
+                  "publisher": "SEC EDGAR / Haemonetics",
+                  "url": "https://www.sec.gov/Archives/edgar/data/0000313143/000031314326000150/ex991-fy27q2earningsrelease.htm",
+                  "date": "2026-11-05",
+                  "quote": "Second quarter fiscal 2027 adjusted earnings per diluted share was $1.35, up 6.3%",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "f4",
+              "statement": "관세 환급과 고마진 제품 비중 확대로 매출총이익률이 59.5%에서 61.7%로 올랐다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "Press Release of Haemonetics Corporation dated November 5, 2026 (EX-99.1, Q2 FY2027 Earnings Release)",
+                  "publisher": "SEC EDGAR / Haemonetics",
+                  "url": "https://www.sec.gov/Archives/edgar/data/0000313143/000031314326000150/ex991-fy27q2earningsrelease.htm",
+                  "date": "2026-11-05",
+                  "quote": "Gross margin was 61.7% in the second quarter of fiscal 2027, compared with 59.5% in the second quarter of fiscal 2026. The primary drivers of the increase in the gross margin percentage included tariffs refunded, the continued transformation of the product portfolio to higher-margin offerings.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "guidance": [
+            {
+              "id": "f5",
+              "statement": "회사는 올해 보고 매출 8~11%, 유기적 매출 6~9% 성장을 제시했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "Press Release of Haemonetics Corporation dated November 5, 2026 (EX-99.1, Q2 FY2027 Earnings Release)",
+                  "publisher": "SEC EDGAR / Haemonetics",
+                  "url": "https://www.sec.gov/Archives/edgar/data/0000313143/000031314326000150/ex991-fy27q2earningsrelease.htm",
+                  "date": "2026-11-05",
+                  "quote": "Reported Revenue 8 - 11% ... Organic Revenue 6 - 9%",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "f6",
+              "statement": "다만 같은 전망에서 조정 영업이익률 개선 폭은 0~50bp 로만 제시했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "Press Release of Haemonetics Corporation dated November 5, 2026 (EX-99.1, Q2 FY2027 Earnings Release)",
+                  "publisher": "SEC EDGAR / Haemonetics",
+                  "url": "https://www.sec.gov/Archives/edgar/data/0000313143/000031314326000150/ex991-fy27q2earningsrelease.htm",
+                  "date": "2026-11-05",
+                  "quote": "Adjusted operating margin 0 – 50 bps expansion YoY",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "estimateRevisions": {
+            "direction": "mixed",
+            "claims": []
+          }
+        },
+        "estimatesNarrative": "애널리스트들은 당장 끝나는 12월 결산 분기는 낮추고 그 뒤 기간은 올리고 있다. 12월 분기 주당순이익 추정치는 90일 사이 8.3% 내려가 1.25달러가 됐고, 최근 30일 동안 10명이 낮추고 올린 사람은 없었다. 반대로 2028년 3월 결산 추정치는 90일 새 9.2% 올라 6.27달러가 됐는데, CSL 전환이 2027년 말까지 이어져 기여가 뒤에 몰리는 흐름과 맞다. 최근 4개 분기 실적은 모두 추정치를 1.4~5.9% 웃돌았다.",
+        "newDrivers": [
+          {
+            "what": "CSL 전면 전환 — 미국 최대 혈장 사업자 CSL 이 자사 모든 미국 채혈센터 장비를 헤모네틱스 NexSys PCS(Persona PLUS)로 바꾼다",
+            "kind": "contract",
+            "stage": "매출 발생 중",
+            "since": "2026-08-18",
+            "basis": [
+              {
+                "id": "d1",
+                "statement": "8월 18일 CSL 이 헤모네틱스 장비와 소모품을 쓸 수 있는 공급계약이 공시됐다.",
+                "evidence_level": "sourced",
+                "sources": [
+                  {
+                    "title": "Haemonetics Corporation Form 8-K (CSL Plasma supply agreement)",
+                    "publisher": "SEC EDGAR",
+                    "url": "https://www.sec.gov/Archives/edgar/data/313143/000031314326000135/hae-20260818.htm",
+                    "date": "2026-08-18",
+                    "quote": "CSL may utilize the Company's NexSys PCS® devices with Persona® PLUS technology and purchase related disposables",
+                    "verified": "ok",
+                    "httpStatus": 200
+                  }
+                ]
+              },
+              {
+                "id": "d2",
+                "statement": "10월 8일 공시에서 CSL 이 그 전환을 2027년 말까지 끝낼 계획이라고 밝혔다.",
+                "evidence_level": "sourced",
+                "sources": [
+                  {
+                    "title": "Haemonetics Corporation Form 8-K, Item 7.01 Regulation FD Disclosure",
+                    "publisher": "SEC EDGAR",
+                    "url": "https://www.sec.gov/Archives/edgar/data/313143/000031314326000138/hae-20261008.htm",
+                    "date": "2026-10-08",
+                    "quote": "CSL expects to complete the rollout...by the end of calendar year 2027",
+                    "verified": "ok",
+                    "httpStatus": 200
+                  }
+                ]
+              }
+            ],
+            "revenueImpact": [
+              {
+                "id": "d3",
+                "statement": "9월 마감 분기 혈장 매출이 1년 전보다 16.5% 늘었다.",
+                "evidence_level": "sourced",
+                "sources": [
+                  {
+                    "title": "Press Release of Haemonetics Corporation dated November 5, 2026 (EX-99.1, Q2 FY2027 Earnings Release)",
+                    "publisher": "SEC EDGAR / Haemonetics",
+                    "url": "https://www.sec.gov/Archives/edgar/data/0000313143/000031314326000150/ex991-fy27q2earningsrelease.htm",
+                    "date": "2026-11-05",
+                    "quote": "Plasma $162,584 [millions] 16.5%",
+                    "verified": "ok",
+                    "httpStatus": 200
+                  }
+                ]
+              },
+              {
+                "id": "d4",
+                "statement": "혈장을 포함한 채혈 사업부 전체 매출도 12.6% 늘었다.",
+                "evidence_level": "sourced",
+                "sources": [
+                  {
+                    "title": "Press Release of Haemonetics Corporation dated November 5, 2026 (EX-99.1, Q2 FY2027 Earnings Release)",
+                    "publisher": "SEC EDGAR / Haemonetics",
+                    "url": "https://www.sec.gov/Archives/edgar/data/0000313143/000031314326000150/ex991-fy27q2earningsrelease.htm",
+                    "date": "2026-11-05",
+                    "quote": "Apheresis $204.8 [million] 12.6%",
+                    "verified": "ok",
+                    "httpStatus": 200
+                  }
+                ]
+              }
+            ],
+            "profitImpact": [
+              {
+                "id": "d5",
+                "statement": "고마진 제품 비중이 늘며 매출총이익률이 59.5%에서 61.7%로 올랐다.",
+                "evidence_level": "sourced",
+                "sources": [
+                  {
+                    "title": "Press Release of Haemonetics Corporation dated November 5, 2026 (EX-99.1, Q2 FY2027 Earnings Release)",
+                    "publisher": "SEC EDGAR / Haemonetics",
+                    "url": "https://www.sec.gov/Archives/edgar/data/0000313143/000031314326000150/ex991-fy27q2earningsrelease.htm",
+                    "date": "2026-11-05",
+                    "quote": "Gross margin was 61.7% in the second quarter of fiscal 2027, compared with 59.5% in the second quarter of fiscal 2026. The primary drivers of the increase in the gross margin percentage included tariffs refunded, the continued transformation of the product portfolio to higher-margin offerings.",
+                    "verified": "ok",
+                    "httpStatus": 200
+                  }
+                ]
+              },
+              {
+                "id": "d6",
+                "statement": "다만 회사가 제시한 올해 조정 영업이익률 개선 폭은 0~50bp 에 그친다.",
+                "evidence_level": "sourced",
+                "sources": [
+                  {
+                    "title": "Press Release of Haemonetics Corporation dated November 5, 2026 (EX-99.1, Q2 FY2027 Earnings Release)",
+                    "publisher": "SEC EDGAR / Haemonetics",
+                    "url": "https://www.sec.gov/Archives/edgar/data/0000313143/000031314326000150/ex991-fy27q2earningsrelease.htm",
+                    "date": "2026-11-05",
+                    "quote": "Adjusted operating margin 0 – 50 bps expansion YoY",
+                    "verified": "ok",
+                    "httpStatus": 200
+                  }
+                ]
+              }
+            ],
+            "expectedGrowth": [
+              {
+                "id": "d7",
+                "statement": "회사 가이던스는 2027회계연도 보고 매출 8~11%, 유기적 매출 6~9% 성장이다.",
+                "evidence_level": "sourced",
+                "sources": [
+                  {
+                    "title": "Press Release of Haemonetics Corporation dated November 5, 2026 (EX-99.1, Q2 FY2027 Earnings Release)",
+                    "publisher": "SEC EDGAR / Haemonetics",
+                    "url": "https://www.sec.gov/Archives/edgar/data/0000313143/000031314326000150/ex991-fy27q2earningsrelease.htm",
+                    "date": "2026-11-05",
+                    "quote": "Reported Revenue 8 - 11% ... Organic Revenue 6 - 9%",
+                    "verified": "ok",
+                    "httpStatus": 200
+                  }
+                ]
+              }
+            ],
+            "counter": [
+              {
+                "id": "d8",
+                "statement": "이 공급계약은 비독점이고 최소 구매 물량 약정이 없어 물량이 보장되지 않는다.",
+                "evidence_level": "sourced",
+                "sources": [
+                  {
+                    "title": "Haemonetics Corporation Form 8-K (CSL Plasma supply agreement)",
+                    "publisher": "SEC EDGAR",
+                    "url": "https://www.sec.gov/Archives/edgar/data/313143/000031314326000135/hae-20260818.htm",
+                    "date": "2026-08-18",
+                    "quote": "The supply agreement is non-exclusive ... does not contain minimum purchase commitments",
+                    "verified": "ok",
+                    "httpStatus": 200
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "what": "VASCADE MVP XL — 더 굵은 카테터 시술에 쓰는 정맥 혈관 봉합기기, 유럽 인증 획득",
+            "kind": "product",
+            "stage": "출시",
+            "since": "2026-11",
+            "basis": [
+              {
+                "id": "d10",
+                "statement": "유럽 의료기기 규정 인증을 받아 대퇴정맥 천자 부위를 막는 용도로 유럽 판매가 가능해졌다.",
+                "evidence_level": "sourced",
+                "sources": [
+                  {
+                    "title": "Haemonetics Vascade MVP XL Venous Vascular Closure System Receives CE Mark",
+                    "publisher": "Cardiac Interventions Today",
+                    "url": "https://citoday.com/news/haemonetics-vascade-mvp-xl-venous-vascular-closure-system-receives-ce-mark",
+                    "date": "2026-11-20",
+                    "quote": "CE Mark certification for the Vascade MVP XL venous vascular closure system under the EU-MDR ... percutaneous closure of femoral venous access sites",
+                    "verified": "ok",
+                    "httpStatus": 200
+                  }
+                ]
+              },
+              {
+                "id": "d11",
+                "statement": "기존 제품보다 콜라겐을 58% 더 쓰고 디스크가 9% 커져 더 큰 구멍을 막는다.",
+                "evidence_level": "sourced",
+                "sources": [
+                  {
+                    "title": "Haemonetics Vascade MVP XL Venous Vascular Closure System Receives CE Mark",
+                    "publisher": "Cardiac Interventions Today",
+                    "url": "https://citoday.com/news/haemonetics-vascade-mvp-xl-venous-vascular-closure-system-receives-ce-mark",
+                    "date": "2026-11-20",
+                    "quote": "The Vascade MVP XL uses 58% more collagen and a 9% larger disc than the Vascade MVP system",
+                    "verified": "ok",
+                    "httpStatus": 200
+                  }
+                ]
+              }
+            ],
+            "revenueImpact": [],
+            "profitImpact": [],
+            "expectedGrowth": [],
+            "counter": []
+          }
+        ],
+        "nNarrative": "새로 생긴 것은 두 가지로, 하나는 계약이고 하나는 제품이다. 미국 최대 혈장 사업자 CSL 이 8월에 공급계약을 맺고 10월에 2027년 말까지 미국 전 채혈센터 장비를 바꾸겠다고 밝혔다. 그 효과로 9월 마감 분기 혈장 매출이 16.5%, 채혈 사업부 전체가 12.6% 늘었다. 고마진 제품 비중이 커지며 매출총이익률은 59.5%에서 61.7%로 올랐지만, 회사가 제시한 올해 조정 영업이익률 개선 폭은 0~50bp 뿐이다. 회사 가이던스는 2027회계연도 보고 매출 8~11% 성장이다. 11월에는 정맥 봉합기기 VASCADE MVP XL 이 유럽 인증을 받아 판매 지역이 넓어졌지만 이 제품의 매출 기여 숫자는 아직 공개되지 않았다.",
+        "nVerdict": "충족",
+        "canslim": [
+          {
+            "item": "C 최근 분기 이익",
+            "status": "충족",
+            "evidence": "9월 마감 분기 영업이익 전년비 +28.4% · 매출 +9.3% · 기준 +25% · 같은 분기 순이익은 +19.7% (순이익 기준, 주식 수 변동 미반영)"
+          },
+          {
+            "item": "A 연간 이익 성장",
+            "status": "미충족",
+            "evidence": "최근 4개 분기 영업이익 전년비 +28.4%/+6.7%/-132.3%/+14.2% — 한 분기가 적자라 4분기 연속 성장 아님. 3년 추세·자기자본이익률은 확인 불가 (순이익 기준, 주식 수 변동 미반영)"
+          },
+          {
+            "item": "N 신제품·신서비스",
+            "status": "충족",
+            "evidence": "CSL 전면 전환으로 혈장 매출 +16.5% · 채혈 사업부 +12.6% · VASCADE MVP XL 유럽 인증(2026-11)"
+          },
+          {
+            "item": "S 수급",
+            "status": "미충족",
+            "evidence": "최근 5일 거래량이 20일 평균의 1.03배 · 기준 0.7 이하 · 직전 거래일 거래대금 1.93배(상승일) · 상장주식 4,553만주 · 유통주식은 확인 불가"
+          },
+          {
+            "item": "L 주도주",
+            "status": "충족",
+            "evidence": "상대강도 상위 6개월 1.85% · 3개월 5.73% · 1개월 10.5% · 기준 상위 20%"
+          },
+          {
+            "item": "I 기관 보유",
+            "status": "확인 불가",
+            "evidence": "기관 보유 자료를 받지 않는다"
+          },
+          {
+            "item": "M 시장 방향",
+            "status": "미충족",
+            "evidence": "시장 판정 빨강 — 10일선이 20일선 아래 1일째 · 마진부채는 1년 전보다 +12.1%로 정상 범위"
+          }
+        ],
+        "risks": [
+          {
+            "id": "r1",
+            "statement": "성장을 이끄는 CSL 계약이 비독점이고 최소 구매 물량 약정이 없어 매출이 보장되지 않는다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Haemonetics Corporation Form 8-K (CSL Plasma supply agreement)",
+                "publisher": "SEC EDGAR",
+                "url": "https://www.sec.gov/Archives/edgar/data/313143/000031314326000135/hae-20260818.htm",
+                "date": "2026-08-18",
+                "quote": "The supply agreement is non-exclusive ... does not contain minimum purchase commitments",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "r2",
+            "statement": "회사는 CSL 의 전환 계획 변경이 실제 결과를 바꿀 수 있다고 공시에 적었다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Haemonetics Corporation Form 8-K, Item 7.01 Regulation FD Disclosure",
+                "publisher": "SEC EDGAR",
+                "url": "https://www.sec.gov/Archives/edgar/data/313143/000031314326000138/hae-20261008.htm",
+                "date": "2026-10-08",
+                "quote": "changes to CSL's transition plans to the Company's devices and disposables",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "r3",
+            "statement": "매출은 늘어도 조정 영업이익률 개선 폭이 0~50bp 로만 제시돼 이익 증가가 매출을 못 따라간다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Press Release of Haemonetics Corporation dated November 5, 2026 (EX-99.1, Q2 FY2027 Earnings Release)",
+                "publisher": "SEC EDGAR / Haemonetics",
+                "url": "https://www.sec.gov/Archives/edgar/data/0000313143/000031314326000150/ex991-fy27q2earningsrelease.htm",
+                "date": "2026-11-05",
+                "quote": "Adjusted operating margin 0 – 50 bps expansion YoY",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "structuralRisks": [
+          "혈장 사업 성장이 CSL 한 고객의 장비 교체 일정에 크게 걸려 있다.",
+          "병원용 기기는 유럽 의료기기 규정 같은 인증을 받아야만 그 지역에서 팔 수 있다."
+        ],
+        "chartCheck": [
+          {
+            "item": "선행 상승",
+            "status": "충족",
+            "evidence": "선행 상승 53% · 기준 30%↑"
+          },
+          {
+            "item": "횡보 길이",
+            "status": "충족",
+            "evidence": "베이스 5.8주(29봉) · 기준 2~8주"
+          },
+          {
+            "item": "저점 높아짐",
+            "status": "충족",
+            "evidence": "저점 상승 2회 · 진폭 0.87배(1 미만이면 좁아짐)"
+          },
+          {
+            "item": "깊이",
+            "status": "충족",
+            "evidence": "베이스 깊이 11.6% · 하루 변동폭 2.69%의 4.3배 · 선행 상승 53%의 절반에 못 미침"
+          },
+          {
+            "item": "이평선 위",
+            "status": "충족",
+            "evidence": "종가 131.07 · 20일선 124.03 · 50일선 121.43"
+          },
+          {
+            "item": "거래량 마름",
+            "status": "미충족",
+            "evidence": "최근 5일 거래량이 20일 평균의 1.03배 · 기준 0.7 이하"
+          },
+          {
+            "item": "돌파 거래량",
+            "status": "확인 불가",
+            "evidence": "아직 돌파 전 — 돌파일에 20일 평균 2배가 실리는지 본다"
+          },
+          {
+            "item": "피벗 거리",
+            "status": "충족",
+            "evidence": "피벗 132까지 -0.7%(-0.26 ADR) · 기준 1 ADR 이내"
+          },
+          {
+            "item": "손절 폭",
+            "status": "충족",
+            "evidence": "예비 손절 128.47 · 폭 2.67% · 하루 변동폭 2.69% 이내"
+          },
+          {
+            "item": "10일선 이격",
+            "status": "충족",
+            "evidence": "10일선 위 1.21 ADR · 기준 2 ADR 이하"
+          },
+          {
+            "item": "시장",
+            "status": "미충족",
+            "evidence": "시장 판정 빨강 — 10일선이 20일선 아래 1일째"
+          }
+        ],
+        "chartObservation": {
+          "base": "29봉, 약 5.8주 동안 가격이 좁은 폭에서 움직였다. 그 사이 저점이 두 번 높아졌고 베이스 저점은 116.68, 가장 최근 눌린 저점은 122.37이다. 베이스 고점 대비 깊이는 11.6%로 하루 평균 변동폭 2.69%의 4.3배이며, 직전 상승 53%의 절반에 못 미친다.",
+          "volume": "최근 5일 거래량은 20일 평균의 1.03배로 줄지 않았다. 최근 10봉 거래량은 36만~59만주 사이를 오가다가 마지막 봉인 12월 16일에 894,298주로 뛰었고, 그날 거래량은 20일 평균의 1.83배였다. 횡보 중 거래량이 마르는 모습은 숫자로 확인되지 않는다.",
+          "position": "현재가 131.07은 피벗 132보다 0.7% 아래, 하루 변동폭으로는 0.26배 아래에 있다. 예비 손절 128.47까지는 2.67%로 하루 평균 변동폭 2.69% 안에 들어온다. 10일선 위로는 1.21 변동폭만큼 떠 있어 과열 기준인 2배보다 낮다.",
+          "maStack": "종가 131.07이 20일선 124.03, 50일선 121.43, 150일선 97.87을 모두 위에 두고 있다. 50일선보다 7.94% 위이고 20일선은 +1.13% 기울기로 오르는 중이다.",
+          "note": "그림과 숫자가 일치한다 — 11월 이후 좁은 횡보 구간과 마지막 날 거래량 막대가 크게 솟은 모습이 보인다."
+        },
+        "entryChecklist": [
+          "피벗 132를 거래량 20일 평균 2배 이상으로 종가 돌파하는지",
+          "최근 5일 거래량이 20일 평균의 1.03배에서 0.7배 이하로 줄어드는지",
+          "시장 신호등이 빨강(10일선이 20일선 아래)에서 벗어나는지",
+          "종가가 예비 손절 128.47 위에 남아 있는지",
+          "다음 실적 발표일이 달력에 확정되는지(현재 전망 자료상 2027-02-04 추정)"
+        ],
+        "earningsRisk": "확정된 실적 발표 일정 없음(달력 기준). 전망치 자료는 다음 발표일을 2027-02-04로 추정하고 있어, 돌파가 나오더라도 실적 전까지 한 달 반 남짓 여유가 있는 셈이다.",
+        "confidence": "medium",
+        "factcheck": {
+          "verdict": "partial",
+          "removed": [
+            "n1",
+            "d9"
+          ],
+          "reasons": [
+            "n1: statement의 '희석주당순이익은 1.00달러' 부분이 quote에 없음",
+            "d9: '회사는 위험으로 명시했다'는 주장이 quote에 불충분 — quote는 단순 'changes to CSL's transition plans'만 언급"
+          ]
+        },
+        "consensus": {
+          "saleCy": 8.17,
+          "saleNy": 10.82,
+          "epsCy": 7.75,
+          "epsNy": 17.28,
+          "cyTrend": 0.08,
+          "nyTrend": 1.08
+        },
+        "researchedOn": "2026-12-17",
+        "session": "2026-12-16",
+        "carried": false,
+        "source": "ondemand"
+      }
+    },
+    {
       "ticker": "ORKA",
       "nameKo": "오루카 테라퓨틱스",
       "sector": "Healthcare",
@@ -17450,5 +18752,5 @@ window.ONDEMAND_DATA = {
       }
     }
   ],
-  "updated": "2026-12-16T23:06:40.056Z"
+  "updated": "2026-12-17T07:47:18.526Z"
 };
