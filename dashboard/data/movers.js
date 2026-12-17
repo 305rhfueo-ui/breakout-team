@@ -1,34 +1,16 @@
 window.MOVERS_DATA = {
-  "updated": "2026-12-16T15:33:29.546Z",
-  "basis": "12/16 10:30 ET 기준",
+  "updated": "2026-12-17T15:33:22.125Z",
+  "basis": "12/17 10:30 ET 기준",
   "exact": true,
   "amtMinK": 100000,
   "themes": [
     {
-      "name": "마이크론 실적 앞둔 메모리·저장장치 반등",
-      "why": "마이크론의 12월 17일 실적 발표를 앞두고 메모리·저장장치 주식이 함께 반등했다.",
-      "members": [
-        {
-          "ticker": "STX",
-          "n": 0
-        },
-        {
-          "ticker": "MU",
-          "n": 2
-        },
-        {
-          "ticker": "SKHY",
-          "n": 0
-        }
-      ]
-    },
-    {
-      "name": "미중 칩 수출·협력 기대",
-      "why": "중국 관영 통신이 트럼프가 칩 수출 확대와 협력 의사를 밝혔다고 전해 반도체주에 호재로 작용했다.",
+      "name": "트럼프 대중국 칩 수출 확대 기대",
+      "why": "중국 측이 트럼프가 칩을 더 수출할 의향이 있다고 밝힌 뒤 반도체주가 올랐다.",
       "members": [
         {
           "ticker": "AMD",
-          "n": 0
+          "n": 1
         },
         {
           "ticker": "LRCX",
@@ -37,15 +19,15 @@ window.MOVERS_DATA = {
       ]
     },
     {
-      "name": "오라클 AI 투자 호조",
-      "why": "오라클의 클라우드 성장과 AI 구축 자금 확보 발표가 관련 종목 기대로 이어졌다.",
+      "name": "마이크론 실적 앞둔 메모리·스토리지 반등",
+      "why": "마이크론 실적 발표를 앞두고 메모리·스토리지주가 반등했다.",
       "members": [
         {
-          "ticker": "BE",
-          "n": 5
+          "ticker": "STX",
+          "n": 0
         },
         {
-          "ticker": "ARM",
+          "ticker": "WDC",
           "n": 0
         }
       ]
@@ -56,137 +38,106 @@ window.MOVERS_DATA = {
       "industry": "Semiconductors",
       "ko": "반도체",
       "tickers": [
-        "MU",
+        "NVDA",
         "AMD",
-        "SKHY",
-        "CBRS",
-        "ARM"
+        "AVGO",
+        "MRVL",
+        "INTC",
+        "TSM"
       ]
     },
     {
       "industry": "Computer Hardware",
       "ko": "컴퓨터 하드웨어",
       "tickers": [
-        "SNDK",
         "WDC",
-        "DELL",
         "STX"
+      ]
+    },
+    {
+      "industry": "Semiconductor Equipment & Materials",
+      "ko": "반도체 장비·소재",
+      "tickers": [
+        "LRCX",
+        "ASML"
       ]
     }
   ],
   "items": [
     {
-      "ticker": "MU",
-      "nameKo": "마이크론 테크놀로지",
-      "nameEn": "MICRON TECHNOLOGY INC",
-      "ratePct": 6.23,
-      "price": 789.6021,
-      "amountUsd": 7182227018,
+      "ticker": "NVDA",
+      "nameKo": "엔비디아",
+      "nameEn": "NVIDIA CORP",
+      "ratePct": 7.91,
+      "price": 133.03,
+      "amountUsd": 10916704933,
       "industry": "Semiconductors",
       "industryKo": "반도체",
       "story": {
-        "headline": "애플과 미국산 모뎀용 메모리 공급 계약 발표",
-        "detail": "마이크론이 애플의 휴대전화 모뎀에 들어갈 특수 메모리를 버지니아 공장에서 생산하기로 했다. 제목 기준으로 계약 규모는 약 85억 달러, 버지니아 증설에 10억 달러 넘게 투자하며 양산은 2028년으로 잡혔다. 대형 고객 확보와 목요일(12월 17일) 실적 발표를 앞둔 기대감이 주가를 밀어 올린 것으로 보인다. 다만 생산이 2028년이라 당장 실적 기여는 크지 않을 수 있다.",
-        "quote": "Micron will make specialty memory for Apple's cellular modems in its Virginia facility.",
-        "quoteFrom": 0,
-        "others": [],
+        "headline": "러트닉 청문회 앞두고 반도체 반등, 엔비디아 해명 기대",
+        "detail": "러트닉 상무장관이 엔비디아 첨단 칩의 중국 유입 단속 문제로 상원 청문회에 서는 가운데 반도체주가 반등했다. 상무부가 공개한 일정에 따르면 엔비디아는 상무부 조사관이 판매 기록을 요청한 지 약 한 달 뒤인 2025년 6월 Megaspeed를 내부 '판매 금지' 목록에 올렸다. 댄 아이브스는 이 일정이 맞다면 엔비디아가 BIS(상무부 산업보안국) 요청 후 약 한 달 만에 움직였다는 뜻이어서 이사회와 젠슨 황이 방어할 틀이 된다고 말했다. 다만 황 CEO와 전 Megaspeed 임원 간 관계, 중국 연계 우려 등 논란은 이어지고 있어 변동성에 유의해야 한다. 직접적인 상승 원인을 단정한 기사는 없다.",
+        "quote": "",
+        "quoteFrom": -1,
+        "others": [
+          {
+            "n": 4,
+            "line": "짐 크레이머가 새 CEO 선임 시 주가가 급등할 것이라고 주장"
+          }
+        ],
         "refs": [
-          0,
           1,
-          2,
-          5
+          5,
+          7
         ]
       },
       "news": [
         {
-          "title": "Apple Announced a Memory Deal With Micron. The Chipmaker's Stock is Soaring.",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/apple-announced-memory-deal-micron-151443690.html",
-          "date": "2026-12-16",
-          "publisher": "International Business Times"
+          "title": "Zacks Investment Ideas feature highlights: QQQ, TQQQ and NVDA",
+          "url": "https://www.nasdaq.com/articles/zacks-investment-ideas-feature-highlights-qqq-tqqq-and-nvda",
+          "date": "2026-12-17",
+          "publisher": "Zacks"
         },
         {
-          "title": "Micron to Invest More Than $1 Billion in Virginia Expansion Under Apple Deal",
-          "url": "https://finance.yahoo.com/m/1f69bc7c-009f-3145-ab57-8f4660ea85d9/micron-to-invest-more-than-%241.html",
-          "date": "2026-12-16",
-          "publisher": "The Wall Street Journal"
+          "title": "Lutnick hearing live updates: Commerce Secretary  faces Senate grilling over Nvidia chip scandal",
+          "url": "https://finance.yahoo.com/technology/live/lutnick-hearing-live-updates-commerce-secretary-to-face-senate-grilling-over-nvidia-chip-scandal-140053493.html",
+          "date": "2026-12-17",
+          "publisher": "Yahoo Finance"
         },
         {
-          "title": "Seagate Soars 8% as AI Chip Stocks Rebound Ahead of Micron Earnings",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/seagate-soars-8-ai-chip-145845010.html",
-          "date": "2026-12-16",
+          "title": "Strategist buying Nvidia stock warns of a 5-year bear market",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/strategist-buying-nvidia-stock-warns-151031681.html",
+          "date": "2026-12-17",
+          "publisher": "TheStreet"
+        },
+        {
+          "title": "Nvidia may have another Jensen Huang problem",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-may-another-jensen-huang-150700781.html",
+          "date": "2026-12-17",
+          "publisher": "TheStreet"
+        },
+        {
+          "title": "Jim Cramer: Make Jensen Huang Chief Scientist, Name a New CEO, and Nvidia Stock “Would Soar”",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-jensen-huang-chief-145939719.html",
+          "date": "2026-12-17",
           "publisher": "TIKR"
         },
         {
-          "title": "Micron Lands $8.5 Billion Deal With Apple a Day Before Earnings. Is the Stock a Buy?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/micron-lands-8-5-billion-145704858.html",
-          "date": "2026-12-16",
-          "publisher": "Motley Fool"
+          "title": "Tech firms lift stock markets after AI turbulence",
+          "url": "https://finance.yahoo.com/technology/ai/articles/tech-firms-resume-gains-fresh-024656545.html",
+          "date": "2026-12-17",
+          "publisher": "AFP"
         },
         {
-          "title": "Micron shares climb as Apple signs on for U.S.-made modem memory",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/micron-shares-climb-apple-signs-145631357.html",
-          "date": "2026-12-16",
-          "publisher": "Investing.com"
+          "title": "Jim Cramer's top 10 things to watch in the stock market Thursday",
+          "url": "https://www.cnbc.com/investingclub/2026/12/17/jim-cramers-top-10-things-to-watch-in-the-stock-market-thursday.html",
+          "date": "2026-12-17",
+          "publisher": "CNBC"
         },
         {
-          "title": "Micron, Apple Strike $8.5B US-Made Memory Deal, With Production Set For 2028 — MU Stock Surges",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/micron-apple-strike-8-5b-145544768.html",
-          "date": "2026-12-16",
-          "publisher": "Stocktwits"
-        },
-        {
-          "title": "Micron Earnings: Why Free Cash Flow Matters More Than Sales",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/micron-earnings-why-free-cash-144802778.html",
-          "date": "2026-12-16",
-          "publisher": "Trefis"
-        },
-        {
-          "title": "Micron Could Have Another Growth Catalyst Beyond High-Bandwidth Memory",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/micron-could-another-growth-catalyst-144719580.html",
-          "date": "2026-12-16",
-          "publisher": "24/7 Wall St."
-        }
-      ]
-    },
-    {
-      "ticker": "SNDK",
-      "nameKo": "샌디스크",
-      "nameEn": "SANDISK CORP",
-      "ratePct": 8.97,
-      "price": 89.63,
-      "amountUsd": 2681511441,
-      "industry": "Computer Hardware",
-      "industryKo": "컴퓨터 하드웨어",
-      "story": {
-        "headline": "마이크론 실적 앞두고 메모리·저장장치주 동반 반등",
-        "detail": "샌디스크 상승을 직접 설명한 기사는 없다. 같은 날 메모리·저장장치 종목이 마이크론의 목요일 실적 발표를 앞두고 반등했다는 보도가 있었다. 번스타인은 목표주가를 375달러에서 160달러로 낮췄고, 증권사 평균 목표가는 241.45달러로 소개됐다. 직접 설명한 기사는 없다.",
-        "quote": "",
-        "quoteFrom": -1,
-        "others": [],
-        "refs": [
-          0,
-          1,
-          2
-        ]
-      },
-      "news": [
-        {
-          "title": "Bernstein Adjusts Price Target on Sandisk Corporation to $160 From $375",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/bernstein-adjusts-price-target-sandisk-130416781.html",
-          "date": "2026-12-16",
-          "publisher": "MT Newswires"
-        },
-        {
-          "title": "Micron’s AI Memory Prices Could Double in 2027. Can MU Stock Do the Same?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/micron-ai-memory-prices-could-124341567.html",
-          "date": "2026-12-16",
-          "publisher": "24/7 Wall St."
-        },
-        {
-          "title": "Are You Overpaying For Sandisk Stock Versus Its Rivals?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/overpaying-sandisk-stock-versus-rivals-115326560.html",
-          "date": "2026-12-16",
-          "publisher": "Trefis"
+          "title": "Lutnick says he expects Alice Huang to be indicted ‘very soon’",
+          "url": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-live-updates.html",
+          "date": "2026-12-17",
+          "publisher": "CNBC"
         }
       ]
     },
@@ -194,23 +145,34 @@ window.MOVERS_DATA = {
       "ticker": "AMD",
       "nameKo": "AMD",
       "nameEn": "ADVANCED MICRO DEVICES INC",
-      "ratePct": 6.57,
-      "price": 443.09,
-      "amountUsd": 2655332471,
+      "ratePct": 7.16,
+      "price": 486.9727,
+      "amountUsd": 2861954628,
       "industry": "Semiconductors",
       "industryKo": "반도체",
       "story": {
-        "headline": "트럼프 \"중국에 칩 수출 확대 용의\" 보도에 상승",
-        "detail": "중국 국영 통신이 트럼프 대통령이 시진핑 주석에게 중국에 더 많은 칩을 수출할 용의가 있다고 말했다고 전하자 AMD가 올랐다. 다만 어떤 칩인지, 규제가 바뀌는지는 언급되지 않아 베이징 측 설명에 기댄 상승이다. 같은 날 AI 칩 업체 세레브라스가 증권사 분석 개시로 오른 점도 업황 분위기에 영향을 줬을 수 있다. 정책 내용이 확인되지 않은 만큼 되돌림 위험이 있다.",
-        "quote": "Key TakeawaysAMD shares rose 4% after China's state news agency said President Trump told Xi Jinping the US is willing to export more chips to China.",
+        "headline": "트럼프 대중국 칩 수출 확대 발언과 반도체 랠리",
+        "detail": "중국 측 발표에 따르면 트럼프 대통령이 시진핑 주석에게 중국에 칩을 더 수출할 의향이 있다고 말했고, 이에 AMD가 전날 4% 올랐다. 이날도 마이크론 호재로 반도체주가 전반적으로 강세였고 AMD와 퀄컴은 시간외에서 올랐다. 마이크론은 애플의 85억 달러 계약 발표로 수요일 거의 8% 상승했다. 다만 중국 발표는 구체적 칩이나 규정 변경을 밝히지 않아 베이징 측 설명에만 의존한 상승이다.",
+        "quote": "Micron looks set to continue its gains, with shares up 1.4% in extended trading on Thursday. Advanced Micro Devices and Qualcomm were also higher in extended trading.",
         "quoteFrom": 0,
-        "others": [],
+        "others": [
+          {
+            "n": 2,
+            "line": "Cerebras가 Susquehanna 커버리지 개시로 12% 상승"
+          }
+        ],
         "refs": [
           0,
           1
         ]
       },
       "news": [
+        {
+          "title": "Chip stocks rally ahead of Lutnick's Nvidia grilling",
+          "url": "https://www.cnbc.com/2026/12/17/nvidia-lutnick-testimony-chips-tech-rebound.html",
+          "date": "2026-12-17",
+          "publisher": "CNBC"
+        },
         {
           "title": "AMD Rises 4% as China Says Trump Is “Willing to Export More Chips to China”",
           "url": "https://finance.yahoo.com/markets/stocks/articles/amd-rises-4-china-says-145640618.html",
@@ -232,58 +194,312 @@ window.MOVERS_DATA = {
       ]
     },
     {
-      "ticker": "CRWV",
-      "nameKo": "코어위브",
-      "nameEn": "COREWEAVE INC",
-      "ratePct": 7.58,
-      "price": 44.365,
-      "amountUsd": 685244310,
-      "industry": "Software - Infrastructure",
-      "industryKo": "인프라 소프트웨어",
+      "ticker": "MRNA",
+      "nameKo": "모더나",
+      "nameEn": "MODERNA INC",
+      "ratePct": 23.68,
+      "price": 273.12,
+      "amountUsd": 2706357551,
+      "industry": "Biotechnology",
+      "industryKo": "바이오테크",
+      "story": {
+        "headline": "머크와 방광암 백신 2상 중간 효능 기준 충족",
+        "detail": "모더나와 머크는 개인맞춤 암 백신(intismeran autogene)과 키트루다 병용 2상 시험이 고위험 환자 무질병생존기간(DFS, 재발 없이 생존한 기간) 사전 지정 중간 효능 기준을 충족했다고 밝혔다. 새로운 안전성 신호는 없었고, 흑색종 외 종양에서 처음 나온 무작위 임상 데이터다. 다만 UBS 데스크는 중간 데이터가 불분명해 숏스퀴즈(공매도 청산 매수)가 약해질 수 있다고 봤고, 애널리스트들도 의문을 제기했다.",
+        "quote": "Moderna shares jumped 14% after its personalized cancer vaccine with Merck cleared an interim bar in a Phase 2 bladder cancer trial.",
+        "quoteFrom": 4,
+        "others": [],
+        "refs": [
+          0,
+          1,
+          4,
+          5,
+          6
+        ]
+      },
+      "news": [
+        {
+          "title": "Merck (MRK) And Moderna (MRNA) Report No New Safety Signals In Positive Phase 2 Cancer Trial",
+          "url": "https://www.nasdaq.com/articles/merck-mrk-and-moderna-mrna-report-no-new-safety-signals-positive-phase-2-cancer-trial",
+          "date": "2026-12-17",
+          "publisher": "RTTNews"
+        },
+        {
+          "title": "Moderna stock soars on early bladder cancer shot results",
+          "url": "https://finance.yahoo.com/healthcare/article/moderna-stock-soars-on-early-bladder-cancer-shot-results-131418080.html",
+          "date": "2026-12-17",
+          "publisher": "Yahoo Finance"
+        },
+        {
+          "title": "Moderna, Merck Cancer Vaccine Meets Interim Efficacy Target in Trial",
+          "url": "https://finance.yahoo.com/healthcare/articles/moderna-merck-cancer-vaccine-meets-144436985.html",
+          "date": "2026-12-17",
+          "publisher": "MT Newswires"
+        },
+        {
+          "title": "MSD, Moderna’s cancer vaccine shows multi-indication promise on Phase II UC win",
+          "url": "https://finance.yahoo.com/healthcare/articles/msd-moderna-cancer-vaccine-shows-144258838.html",
+          "date": "2026-12-17",
+          "publisher": "Clinical Trials Arena"
+        },
+        {
+          "title": "Moderna Soars 14% on Vaccine Data: CEO Hails Promise “For the First Time in Another Tumor Type”",
+          "url": "https://finance.yahoo.com/healthcare/articles/moderna-soars-14-vaccine-data-143312726.html",
+          "date": "2026-12-17",
+          "publisher": "TIKR"
+        },
+        {
+          "title": "UBS desk expects Moderna squeeze to fade on unclear interim data",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/ubs-desk-expects-moderna-squeeze-142015549.html",
+          "date": "2026-12-17",
+          "publisher": "Investing.com"
+        },
+        {
+          "title": "Moderna Shoots 20% Higher On Cancer Vaccine Data; But Analysts Have Questions",
+          "url": "https://finance.yahoo.com/m/1be26f13-7249-3b6b-ad8a-9aaa7ca58228/moderna-shoots-20%25-higher-on.html",
+          "date": "2026-12-17",
+          "publisher": "Investor's Business Daily"
+        },
+        {
+          "title": "MRNA Stock Rally On Track To Push Moderna’s Market Cap Above $100B After Merck Expands Bladder Cancer Vaccine Program",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/mrna-stock-rally-track-push-140010811.html",
+          "date": "2026-12-17",
+          "publisher": "Stocktwits"
+        }
+      ]
+    },
+    {
+      "ticker": "AVGO",
+      "nameKo": "브로드컴",
+      "nameEn": "BROADCOM INC",
+      "ratePct": 5.78,
+      "price": 381.525,
+      "amountUsd": 2277003770,
+      "industry": "Semiconductors",
+      "industryKo": "반도체",
+      "story": {
+        "headline": "구글 TPU가 엔비디아보다 가성비 우위라는 분석",
+        "detail": "SemiAnalysis는 구글 TPU7x가 에이전트 추론 벤치마크에서 엔비디아 GB300 NVL72보다 달러당 토큰 처리량이 최대 3.24배라고 밝혔다. 구글 TPU 협력사인 브로드컴에 호재로 해석됐다. 같은 날 반도체 전반 반등도 배경이다. 머스크가 SpaceX-브로드컴 칩 보도를 부인했다는 기사도 있다. 직접적인 상승 원인을 단정한 기사는 없다.",
+        "quote": "SemiAnalysis found that Google's TPU7x delivered up to 3. 24x the tokens per dollar of Nvidia's GB300 NVL72 when both ran at FP8 on its agentic inference benchmark.",
+        "quoteFrom": 1,
+        "others": [],
+        "refs": [
+          1,
+          2
+        ]
+      },
+      "news": [
+        {
+          "title": "Great News for Broadcom Stock Investors",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/great-news-broadcom-stock-investors-151201021.html",
+          "date": "2026-12-17",
+          "publisher": "Motley Fool"
+        },
+        {
+          "title": "Google’s TPU Beats Nvidia’s GB300 by Up to “3.24x the Tokens per Dollar,” per SemiAnalysis. Good News for Alphabet and Broadcom",
+          "url": "https://finance.yahoo.com/technology/ai/articles/google-tpu-beats-nvidia-gb300-144848159.html",
+          "date": "2026-12-17",
+          "publisher": "TIKR"
+        },
+        {
+          "title": "Musk Denies SpaceX, Broadcom Chip Report; Pledges Shares To Trump Accounts",
+          "url": "https://finance.yahoo.com/m/fe3caa56-2189-3020-afb3-5b7e238151b5/musk-denies-spacex%2C-broadcom.html",
+          "date": "2026-12-17",
+          "publisher": "Investor's Business Daily"
+        }
+      ]
+    },
+    {
+      "ticker": "MRVL",
+      "nameKo": "마벨 테크놀로지 그룹",
+      "nameEn": "MARVELL TECHNOLOGY INC",
+      "ratePct": 6.89,
+      "price": 170.115,
+      "amountUsd": 1012592526,
+      "industry": "Semiconductors",
+      "industryKo": "반도체",
+      "story": {
+        "headline": "반도체 전반 랠리에 동반 상승",
+        "detail": "마벨은 수요일 6.7% 올랐고, 같은 날 시가총액 20억 달러 이상 반도체 31개 종목이 모두 올랐다. 실적 발표나 SEC 공시는 없었다. 따라서 개별 호재라기보다 업종 전반의 랠리로 본다. 직접 설명한 기사는 없다.",
+        "quote": "But all 31 other semiconductor companies with a market value of $2 billion or more rose too, so if you own the stock, its gain looks like part of a wider chip rally.",
+        "quoteFrom": 1,
+        "others": [],
+        "refs": [
+          1
+        ]
+      },
+      "news": [
+        {
+          "title": "Can Marvell Stock Jump 50% Again?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/marvell-stock-jump-50-again-135040529.html",
+          "date": "2026-12-17",
+          "publisher": "Trefis"
+        },
+        {
+          "title": "What Just Happened To Marvell Stock?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/just-happened-marvell-stock-131032003.html",
+          "date": "2026-12-17",
+          "publisher": "Trefis"
+        },
+        {
+          "title": "Memory Card Launch Could Change The Case For Penguin Solutions Stock",
+          "url": "https://finance.yahoo.com/technology/ai/articles/memory-card-launch-could-change-232336713.html",
+          "date": "2026-12-16",
+          "publisher": "Simply Wall St."
+        }
+      ]
+    },
+    {
+      "ticker": "INTC",
+      "nameKo": "인텔",
+      "nameEn": "INTEL CORP",
+      "ratePct": 6.63,
+      "price": 57.2082,
+      "amountUsd": 1009731995,
+      "industry": "Semiconductors",
+      "industryKo": "반도체",
       "story": {
         "headline": "",
         "detail": "기사로는 이유를 찾지 못했다",
         "quote": "",
         "quoteFrom": -1,
-        "others": [],
+        "others": [
+          {
+            "n": 2,
+            "line": "웰스파고가 인텔 목표가를 80달러에서 50달러로 조정"
+          }
+        ],
         "refs": []
       },
       "news": [
         {
-          "title": "Nebius Pushed Its $7-9 Billion ARR Target to “Perhaps in February or March,” per Ankur Crawford. Neocloud Delays Keep Spreading",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/nebius-pushed-7-9-billion-143709706.html",
-          "date": "2026-12-16",
+          "title": "USA Rare Earth Stands to Get Over $3.2 Billion in Federal Spending. Lutnick Testifies Today",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/usa-rare-earth-stands-over-144944559.html",
+          "date": "2026-12-17",
           "publisher": "TIKR"
         },
         {
-          "title": "Coreweave Insider Sold Shares Worth $2,741,272, According to a Recent SEC Filing",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/coreweave-insider-sold-shares-worth-090607998.html",
-          "date": "2026-12-16",
+          "title": "Former AMD and Intel Data Center Leader Joins EnCharge AI as Chief Business Officer",
+          "url": "https://finance.yahoo.com/technology/ai/articles/former-amd-intel-data-center-140000903.html",
+          "date": "2026-12-17",
+          "publisher": "Business Wire"
+        },
+        {
+          "title": "Wells Fargo Adjusts Price Target on Intel to $50 From $80",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/wells-fargo-adjusts-price-target-124743714.html",
+          "date": "2026-12-17",
+          "publisher": "MT Newswires"
+        }
+      ]
+    },
+    {
+      "ticker": "TSM",
+      "nameKo": "TSMC(ADR)",
+      "nameEn": "TAIWAN SEMICONDUCTOR MANUFACTURING SPON ADS EACH",
+      "ratePct": 5.39,
+      "price": 351.355,
+      "amountUsd": 892845758,
+      "industry": "Semiconductors",
+      "industryKo": "반도체",
+      "story": {
+        "headline": "반도체 랠리 속 TSMC 226억 달러 텍사스 공장 계획",
+        "detail": "TSMC가 텍사스 브라조스 카운티에 226억 달러를 들여 2나노 공정 반도체 공장을 짓는다고 확인했다. 부지는 3,200에이커 이상이고 1단계에서 2,099개 일자리가 생긴다. 다만 주지사 교체와 인력 부족(2030년까지 최대 15만7천 명) 같은 과제가 있다. 이날 반도체 전반 강세와 함께 움직였으며 직접 설명한 기사는 없다.",
+        "quote": "The site will span more than 3,200 acres and use advanced processes to produce chips for artificial intelligence, high-performance computing and mobile devices.",
+        "quoteFrom": 1,
+        "others": [],
+        "refs": [
+          1,
+          4
+        ]
+      },
+      "news": [
+        {
+          "title": "Jim Cramer: Make Jensen Huang Chief Scientist, Name a New CEO, and Nvidia Stock “Would Soar”",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-jensen-huang-chief-145939719.html",
+          "date": "2026-12-17",
+          "publisher": "TIKR"
+        },
+        {
+          "title": "TSMC selects Texas’ Brazos County for $22.6B advanced wafer facility",
+          "url": "https://finance.yahoo.com/technology/articles/tsmc-proposes-22-6b-advanced-154841772.html",
+          "date": "2026-12-17",
+          "publisher": "Manufacturing Dive"
+        },
+        {
+          "title": "Sector Update: Tech",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/sector-tech-134653098.html",
+          "date": "2026-12-17",
           "publisher": "MT Newswires"
         },
         {
-          "title": "CoreWeave Is About to Be Dropped From the Nasdaq-100. Here's Where I Stand on the Stock.",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/coreweave-dropped-nasdaq-100-heres-035701918.html",
+          "title": "Investors Heavily Search Taiwan Semiconductor Manufacturing Company Ltd. (TSM): Here is What You Need to Know",
+          "url": "https://www.nasdaq.com/articles/investors-heavily-search-taiwan-semiconductor-manufacturing-company-ltd-tsm-here-what-0",
           "date": "2026-12-16",
-          "publisher": "Motley Fool"
+          "publisher": "Zacks"
         },
         {
-          "title": "KeyBanc’s $27 Target Says Applied Digital’s Selloff Went Too Far",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/keybanc-27-target-says-applied-011322406.html",
+          "title": "Gov. Abbott looks to cement his legacy with TSMC’s $22 billion Texas buildout plan",
+          "url": "https://www.cnbc.com/2026/12/16/abbott-cements-legacy-with-tsmcs-22-billion-texas-expansion-plan.html",
           "date": "2026-12-16",
-          "publisher": "TIKR"
+          "publisher": "CNBC"
         },
         {
-          "title": "Dear CoreWeave Stock Fans, Mark Your Calendars for December 21",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/dear-coreweave-stock-fans-mark-210903563.html",
+          "title": "Is It Worth Investing in TSMC (TSM) Based on Wall Street's Bullish Views?",
+          "url": "https://www.nasdaq.com/articles/it-worth-investing-tsmc-tsm-based-wall-streets-bullish-views-0",
           "date": "2026-12-15",
+          "publisher": "Zacks"
+        }
+      ]
+    },
+    {
+      "ticker": "NBIS",
+      "nameKo": "네비우스 그룹",
+      "nameEn": "NEBIUS GROUP N V",
+      "ratePct": 9.74,
+      "price": 102.5,
+      "amountUsd": 775443865,
+      "industry": "Internet Content & Information",
+      "industryKo": "인터넷 콘텐츠",
+      "story": {
+        "headline": "",
+        "detail": "기사로는 이유를 찾지 못했다",
+        "quote": "",
+        "quoteFrom": -1,
+        "others": [
+          {
+            "n": 0,
+            "line": "클라우드플레어와 제휴했지만 데이터센터 지연·자금 조달 우려"
+          },
+          {
+            "n": 2,
+            "line": "베어드가 목표가를 낮추며 하향"
+          }
+        ],
+        "refs": []
+      },
+      "news": [
+        {
+          "title": "Nebius Stock Faces Analyst Downgrade As Data Center Delays Raise Funding Risk",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/nebius-stock-faces-analyst-downgrade-151330095.html",
+          "date": "2026-12-17",
+          "publisher": "Simply Wall St."
+        },
+        {
+          "title": "GridCARE Hires Former Nebius and AIB Executive Eyal Rozen as Head of Sales to Scale Power Acceleration",
+          "url": "https://finance.yahoo.com/technology/ai/articles/gridcare-hires-former-nebius-aib-110000047.html",
+          "date": "2026-12-17",
+          "publisher": "Business Wire"
+        },
+        {
+          "title": "Why Baird Just Hit Nebius Stock with a New Downgrade",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/why-baird-just-hit-nebius-215621982.html",
+          "date": "2026-12-16",
           "publisher": "Barchart"
         },
         {
-          "title": "Nebius Lost 60% in Three Months. Its $45 Billion 2027 Plan Has to Get Funded First",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/nebius-lost-60-three-months-204046140.html",
-          "date": "2026-12-15",
-          "publisher": "TIKR"
+          "title": "Nebius Plans a Massive AI Buildout—Here’s the 2027 Breakeven Clue",
+          "url": "https://finance.yahoo.com/technology/ai/articles/nebius-plans-massive-ai-buildout-200101840.html",
+          "date": "2026-12-16",
+          "publisher": "24/7 Wall St."
         },
         {
           "title": "Tuesday's top analyst calls: Nvidia, CoreWeave, Microsoft, Oracle, Broadcom",
@@ -294,43 +510,61 @@ window.MOVERS_DATA = {
       ]
     },
     {
-      "ticker": "SKHY",
-      "nameKo": "SK하이닉스(ADR)",
-      "nameEn": "SK HYNIX INC SPON ADS EACH REP 0.1 SHS",
-      "ratePct": 7.14,
-      "price": 125.8453,
-      "amountUsd": 491025205,
-      "industry": "Semiconductors",
-      "industryKo": "반도체",
+      "ticker": "CRWV",
+      "nameKo": "코어위브",
+      "nameEn": "COREWEAVE INC",
+      "ratePct": 9.67,
+      "price": 51.72,
+      "amountUsd": 685507638,
+      "industry": "Software - Infrastructure",
+      "industryKo": "인프라 소프트웨어",
       "story": {
-        "headline": "마이크론 실적 앞두고 메모리 기대감 확산",
-        "detail": "SK하이닉스 ADR 상승을 직접 설명한 기사는 없다. 마이크론이 목요일 실적을 발표하는데, 12월 9일 칩스법(반도체 지원법)에 따른 2년간 자사주 매입 제한이 끝난 뒤 첫 발표라 매입 확대 기대가 언급됐다. 마이크론은 내년 이익의 4.2배 수준에서 거래돼 평균(3년 14배)보다 낮다는 점도 거론됐다. 직접 설명한 기사는 없다.",
-        "quote": "Key TakeawaysMicron reports Thursday, its first report since its two-year CHIPS Act buyback cap ran out on Dec. 9.",
-        "quoteFrom": 0,
-        "others": [],
-        "refs": [
-          0,
-          1
-        ]
+        "headline": "",
+        "detail": "기사로는 이유를 찾지 못했다",
+        "quote": "",
+        "quoteFrom": -1,
+        "others": [
+          {
+            "n": 0,
+            "line": "수요일 14.4% 급등했으나 이자 부담 우려"
+          },
+          {
+            "n": 3,
+            "line": "AI 데이터센터 부채 비용 상승, 대출 조건 강화"
+          }
+        ],
+        "refs": []
       },
       "news": [
         {
-          "title": "$100 Billion for Buybacks Would Be “a Big Deal,” per Jim Lebenthal. At 4x Earnings, Micron’s Share Count Could Melt",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/100-billion-buybacks-big-deal-113619431.html",
-          "date": "2026-12-16",
-          "publisher": "TIKR"
+          "title": "What Matters Now For CoreWeave Stock After The Jump?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/matters-now-coreweave-stock-jump-134500843.html",
+          "date": "2026-12-17",
+          "publisher": "Trefis"
         },
         {
-          "title": "Jim Cramer Calls Micron at 4.2x Next Year’s Earnings “Ridiculous.” Thursday’s Report Has to Answer",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-calls-micron-4-223932198.html",
-          "date": "2026-12-15",
-          "publisher": "TIKR"
+          "title": "Hold CoreWeave Near $47: Why Monday’s 9.6M-Share Index Dump Matters Less Than Its $709M Loss",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/hold-coreweave-near-47-why-131707978.html",
+          "date": "2026-12-17",
+          "publisher": "24/7 Wall St."
         },
         {
-          "title": "SK hynix Stocks Fall 3.02% as Japan Packaging Plant Report Meets Seoul Chip Selloff",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/sk-hynix-stocks-fall-3-174746916.html",
+          "title": "CoreWeave (CRWV) Stock Gets Fair Value Trim As Analysts Weigh Funding And Margins",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/coreweave-crwv-stock-gets-fair-100943017.html",
+          "date": "2026-12-17",
+          "publisher": "Simply Wall St."
+        },
+        {
+          "title": "AI data center debt is getting pricier, and lenders are tightening the terms",
+          "url": "https://www.cnbc.com/2026/12/17/ai-data-center-debt-financing-banks.html",
+          "date": "2026-12-17",
+          "publisher": "CNBC"
+        },
+        {
+          "title": "Tuesday's top analyst calls: Nvidia, CoreWeave, Microsoft, Oracle, Broadcom",
+          "url": "https://www.cnbc.com/2026/12/15/big-tuesday-wall-street-calls-like-nvidia.html",
           "date": "2026-12-15",
-          "publisher": "GuruFocus.com"
+          "publisher": "CNBC"
         }
       ]
     },
@@ -338,196 +572,38 @@ window.MOVERS_DATA = {
       "ticker": "BE",
       "nameKo": "블룸 에너지",
       "nameEn": "BLOOM ENERGY CORPORATION",
-      "ratePct": 5.36,
-      "price": 187.715,
-      "amountUsd": 425419255,
+      "ratePct": 11.26,
+      "price": 213.645,
+      "amountUsd": 625069081,
       "industry": "Electrical Equipment & Parts",
       "industryKo": "전기장비·부품",
       "story": {
-        "headline": "오라클 \"AI 투자 자금 확보\" 발언 수혜 기대",
-        "detail": "오라클이 회계 2분기 클라우드 매출이 80% 늘고 AI 구축이 2030 회계연도까지 자금이 확보됐다고 밝혀 주가가 9% 올랐다. 블룸 에너지는 오라클 AI 확장에 1.2GW가 걸려 있다는 기사가 나왔다. 오라클 투자 지속 기대가 연료전지 수요 전망을 받친 것으로 보인다. 오라클 의존도가 높다는 점은 부담이다.",
-        "quote": "Key TakeawaysOracle stock rose 9% after fiscal second-quarter cloud revenue grew 80%.",
-        "quoteFrom": 5,
-        "others": [],
+        "headline": "AI·데이터센터주 매수세 복귀로 동반 강세",
+        "detail": "블룸 에너지는 수요일 7.8% 올랐고 투자자들이 AI와 데이터센터주를 다시 사들인 영향으로 해석됐다. 실적이나 공시는 없었다. 직접 설명한 기사는 없다.",
+        "quote": "Bloom Energy stock rose 7.8% on Wednesday, December 16, as investors bought back into AI and data center stocks.",
+        "quoteFrom": 0,
+        "others": [
+          {
+            "n": 1,
+            "line": "Zacks 랭크 2등급(매수)으로 상향"
+          }
+        ],
         "refs": [
-          0,
-          5
+          0
         ]
       },
       "news": [
         {
-          "title": "Bloom Energy Has 1.2 GW Riding on Oracle’s “Fully Funded” AI Build-Out",
-          "url": "https://finance.yahoo.com/technology/ai/articles/bloom-energy-1-2-gw-134224283.html",
-          "date": "2026-12-16",
-          "publisher": "TIKR"
-        },
-        {
-          "title": "Are Bloom Energy Stock's Early Signs Still There?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/bloom-energy-stocks-early-signs-121408456.html",
-          "date": "2026-12-16",
+          "title": "What Moved Bloom Energy Stock On Wednesday?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/moved-bloom-energy-stock-wednesday-130826428.html",
+          "date": "2026-12-17",
           "publisher": "Trefis"
         },
         {
-          "title": "GE Vernova Is 41% Below Its July High. Its Chairman Just Bought $1 Million of Stock",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/ge-vernova-41-below-july-114250615.html",
-          "date": "2026-12-16",
-          "publisher": "TIKR"
-        },
-        {
-          "title": "Should You Invest in FCEL Stock Before Q4 Earnings Release?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/invest-fcel-stock-q4-earnings-155800417.html",
-          "date": "2026-12-15",
-          "publisher": "Zacks"
-        },
-        {
-          "title": "Oracle's data center secret: 70% of new AI capacity came from outside its biggest sites",
-          "url": "https://finance.yahoo.com/technology/article/oracles-data-center-secret-70-of-new-ai-capacity-came-from-outside-its-biggest-sites-152815773.html",
-          "date": "2026-12-15",
-          "publisher": "Yahoo Finance"
-        },
-        {
-          "title": "Oracle Soars 9% on 80% Cloud Growth, Says AI Build-Out Is “Fully Funded”",
-          "url": "https://finance.yahoo.com/technology/ai/articles/oracle-soars-9-80-cloud-150149311.html",
-          "date": "2026-12-15",
-          "publisher": "TIKR"
-        },
-        {
-          "title": "SpaceX's 4.3-Gigawatt Bloom Energy Plan Could Be Worth $14 Billion -- More Than 3 Times Bloom's 2026 Revenue. Here's Why I'm Still Not Chasing the Stock.",
-          "url": "https://www.nasdaq.com/articles/spacexs-43-gigawatt-bloom-energy-plan-could-be-worth-14-billion-more-3-times-blooms-2026",
-          "date": "2026-12-13",
-          "publisher": "The Motley Fool"
-        }
-      ]
-    },
-    {
-      "ticker": "GEV",
-      "nameKo": "GE 버노바",
-      "nameEn": "GE VERNOVA INC",
-      "ratePct": 7.06,
-      "price": 756,
-      "amountUsd": 394912476,
-      "industry": "Specialty Industrial Machinery",
-      "industryKo": "산업기계",
-      "story": {
-        "headline": "",
-        "detail": "보도에 따라 상승률은 2.5~5%로 달랐다. 배당 인상이 AI 전력 수요에 대한 자신감으로 해석됐다.",
-        "quote": "Key TakeawaysGE Vernova shares rose 5% after it doubled its quarterly dividend to $1. 00 a share and named CEO Scott Strazik board chair starting Jan.",
-        "quoteFrom": 1,
-        "others": [],
-        "refs": [
-          1,
-          2,
-          5
-        ]
-      },
-      "news": [
-        {
-          "title": "GE Vernova Inc. (GEV) Is a Trending Stock: Facts to Know Before Betting on It",
-          "url": "https://www.nasdaq.com/articles/ge-vernova-inc-gev-trending-stock-facts-know-betting-it-0",
+          "title": "All You Need to Know About Bloom Energy (BE) Rating Upgrade to Buy",
+          "url": "https://www.nasdaq.com/articles/all-you-need-know-about-bloom-energy-be-rating-upgrade-buy",
           "date": "2026-12-16",
           "publisher": "Zacks"
-        },
-        {
-          "title": "GE Vernova Soars 5% as It Doubles Dividend and Names CEO Strazik Chair",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/ge-vernova-soars-5-doubles-145601302.html",
-          "date": "2026-12-16",
-          "publisher": "TIKR"
-        },
-        {
-          "title": "No AI Slowdown Here: GE Vernova Just Doubled Its Dividend",
-          "url": "https://finance.yahoo.com/m/530e52ae-3f9d-3d17-9beb-aacd5ee27d3f/no-ai-slowdown-here%3A-ge.html",
-          "date": "2026-12-16",
-          "publisher": "Barrons.com"
-        },
-        {
-          "title": "HVDC Converter Station Market Forecast to Grow from $44.65 Billion (2026) to $74.31 Billion by 2032, Profiling Hitachi, Siemens Energy, GE Vernova & 28 Other Key Players",
-          "url": "https://finance.yahoo.com/energy/articles/hvdc-converter-station-market-forecast-142500473.html",
-          "date": "2026-12-16",
-          "publisher": "GlobeNewswire"
-        },
-        {
-          "title": "GE Vernova (GEV) Doubled Its Quarterly Dividend",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/ge-vernova-gev-doubled-quarterly-141031370.html",
-          "date": "2026-12-16",
-          "publisher": "Simply Wall St."
-        },
-        {
-          "title": "GE Vernova Shares Rise 2.5% as Quarterly Dividend Doubles and CEO Scott Strazik Is Named Board Chair",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/ge-vernova-shares-rise-2-135538896.html",
-          "date": "2026-12-16",
-          "publisher": "InvestorsHub"
-        },
-        {
-          "title": "Can NuScale's E2 Centers Strengthen Nuclear Workforce Readiness?",
-          "url": "https://finance.yahoo.com/energy/articles/nuscales-e2-centers-strengthen-nuclear-130600526.html",
-          "date": "2026-12-16",
-          "publisher": "Zacks"
-        },
-        {
-          "title": "GE Vernova's Story Changed. Should Shareholders Worry?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/ge-vernovas-story-changed-shareholders-122437266.html",
-          "date": "2026-12-16",
-          "publisher": "Trefis"
-        }
-      ]
-    },
-    {
-      "ticker": "CBRS",
-      "nameKo": "세레브라스 시스템스",
-      "nameEn": "CEREBRAS SYSTEMS INC",
-      "ratePct": 11.98,
-      "price": 122.03,
-      "amountUsd": 374044159,
-      "industry": "Semiconductors",
-      "industryKo": "반도체",
-      "story": {
-        "headline": "서스퀘하나 \"긍정\" 분석 개시, 목표가 150달러",
-        "detail": "서스퀘하나가 세레브라스를 긍정 등급, 목표주가 150달러로 분석을 시작하자 주가가 12% 뛰었다. 브라질 스칼라 데이터센터와의 계약도 거론됐다. 다만 90일 -42.8%, 올해 -65%로 낙폭이 커 변동성이 크다.",
-        "quote": "Key TakeawaysCerebras shares jumped 12% after Susquehanna initiated coverage with a Positive rating and a $150 price target.",
-        "quoteFrom": 1,
-        "others": [],
-        "refs": [
-          1,
-          2,
-          4
-        ]
-      },
-      "news": [
-        {
-          "title": "Cerebras Systems (CBRS) Stock Looks Above Fair Value On Current Sales",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/cerebras-systems-cbrs-stock-looks-151103159.html",
-          "date": "2026-12-16",
-          "publisher": "Simply Wall St."
-        },
-        {
-          "title": "Cerebras Soars 12% as Susquehanna Starts Coverage With $150 Target on Low-Latency Demand",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/cerebras-soars-12-susquehanna-starts-143705075.html",
-          "date": "2026-12-16",
-          "publisher": "TIKR"
-        },
-        {
-          "title": "Cerebras Systems (CBRS) Stock Jumped, What Is Behind The Latest Attention?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/cerebras-systems-cbrs-stock-jumped-141006330.html",
-          "date": "2026-12-16",
-          "publisher": "Simply Wall St."
-        },
-        {
-          "title": "What Would More Data Center Delays Cost Cerebras Stock?",
-          "url": "https://finance.yahoo.com/technology/ai/articles/more-data-center-delays-cost-132157034.html",
-          "date": "2026-12-16",
-          "publisher": "Trefis"
-        },
-        {
-          "title": "Susquehanna Initiates Cerebras Systems at Positive With $150 Price Target",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/susquehanna-initiates-cerebras-systems-positive-113004997.html",
-          "date": "2026-12-16",
-          "publisher": "MT Newswires"
-        },
-        {
-          "title": "Cerebras Systems (CBRS) Soars 7%. This Tech Giant May Hold The Reason",
-          "url": "https://finance.yahoo.com/technology/ai/articles/cerebras-systems-cbrs-soars-7-052419903.html",
-          "date": "2026-12-16",
-          "publisher": "Insider Monkey"
         }
       ]
     },
@@ -535,46 +611,56 @@ window.MOVERS_DATA = {
       "ticker": "WDC",
       "nameKo": "웨스턴 디지털",
       "nameEn": "WESTERN DIGITAL CORP",
-      "ratePct": 7.26,
-      "price": 335.88,
-      "amountUsd": 360200735,
+      "ratePct": 7.66,
+      "price": 374.45,
+      "amountUsd": 571093541,
       "industry": "Computer Hardware",
       "industryKo": "컴퓨터 하드웨어",
       "story": {
-        "headline": "저장장치주 반등과 UltraSMR 전망",
-        "detail": "웨스턴디지털 CEO는 2027 회계연도 말까지 니어라인 비트의 60%가 UltraSMR로 출하되며 드라이브당 용량이 20% 늘어난다고 밝혔다. 수요가 강해 드라이브 수를 늘리지 않고도 출하량을 늘릴 수 있다. 마이크론 실적을 앞둔 메모리·저장장치주 반등도 배경으로 보인다. 직접 상승을 설명한 기사는 아니다.",
-        "quote": "Key TakeawaysWestern Digital CEO Irving Tan said 60% of its nearline bits will ship on UltraSMR by the end of fiscal 2027, a format with 20% more capacity per drive.",
-        "quoteFrom": 1,
-        "others": [],
+        "headline": "스토리지주 동반 급등, 마이크론 실적 앞둔 반등",
+        "detail": "웨스턴디지털은 수요일 11.1% 올랐고 다른 스토리지주도 비슷하게 올랐다. 실적이나 공시는 없었다. 시게이트 기사에 따르면 마이크론 실적 발표를 앞두고 메모리·스토리지주가 반등했다. 직접 설명한 기사는 없다.",
+        "quote": "Several other storage stocks jumped just as much, so what matters more for your money is whether Western Digital can keep charging more for its drives.",
+        "quoteFrom": 0,
+        "others": [
+          {
+            "n": 3,
+            "line": "시게이트 CFO, 매 분기 가격 인상이 매출에 기여"
+          }
+        ],
         "refs": [
-          1,
-          3
+          0
         ]
       },
       "news": [
+        {
+          "title": "Why Did Western Digital Stock Jump?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/why-did-western-digital-stock-135040675.html",
+          "date": "2026-12-17",
+          "publisher": "Trefis"
+        },
+        {
+          "title": "Western Digital Stock Is Still Up About 80% in 2026 After a Steep Second-Half Slide. Here's What I Think of It Now.",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/western-digital-stock-still-80-122802597.html",
+          "date": "2026-12-17",
+          "publisher": "Motley Fool"
+        },
+        {
+          "title": "Should You Wait To Buy Western Digital Stock?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/wait-buy-western-digital-stock-120034021.html",
+          "date": "2026-12-17",
+          "publisher": "Trefis"
+        },
+        {
+          "title": "“Every Quarter Pricing Will Contribute” to Revenue and Profit, Says Seagate’s CFO. Slower Hikes Still Add Up",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/every-quarter-pricing-contribute-revenue-023032590.html",
+          "date": "2026-12-17",
+          "publisher": "TIKR"
+        },
         {
           "title": "Western Digital Corporation (WDC) Is a Trending Stock: Facts to Know Before Betting on It",
           "url": "https://www.nasdaq.com/articles/western-digital-corporation-wdc-trending-stock-facts-know-betting-it-2",
           "date": "2026-12-16",
           "publisher": "Zacks"
-        },
-        {
-          "title": "“60% of All the Nearline” Bits Will Ship on UltraSMR, Says Western Digital’s CEO. Where Does That Leave Seagate?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/60-nearline-bits-ship-ultrasmr-130626476.html",
-          "date": "2026-12-16",
-          "publisher": "TIKR"
-        },
-        {
-          "title": "Are You Overpaying For Sandisk Stock Versus Its Rivals?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/overpaying-sandisk-stock-versus-rivals-115326560.html",
-          "date": "2026-12-16",
-          "publisher": "Trefis"
-        },
-        {
-          "title": "Seagate Is Buying Back to “Take Benefit of the Reduction in Share Price,” Says Its CFO. Management Thinks It’s Cheap",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/seagate-buying-back-benefit-reduction-053134777.html",
-          "date": "2026-12-16",
-          "publisher": "TIKR"
         },
         {
           "title": "WDC Unveils TrackFlex: Can It Fuel UltraSMR Adoption & Storage Business?",
@@ -585,70 +671,18 @@ window.MOVERS_DATA = {
       ]
     },
     {
-      "ticker": "DELL",
-      "nameKo": "델 테크놀로지스",
-      "nameEn": "DELL TECHNOLOGIES INC",
-      "ratePct": 5.26,
-      "price": 314,
-      "amountUsd": 354493440,
-      "industry": "Computer Hardware",
-      "industryKo": "컴퓨터 하드웨어",
-      "story": {
-        "headline": "폭스콘 계열에 AI 컴퓨팅 클러스터 약 8.26억 달러 판매",
-        "detail": "델이 AI 컴퓨팅 클러스터와 주변 장비를 폭스콘 계열사에 약 8억 2,640만 달러에 판매한다는 소식이 나왔다. 이 거래가 주가 상승의 배경일 수 있으나 본문 설명이 없어 확실하지 않다. 직접 설명한 기사는 없다.",
-        "quote": "",
-        "quoteFrom": -1,
-        "others": [],
-        "refs": [
-          1
-        ]
-      },
-      "news": [
-        {
-          "title": "AI-Enhanced High-Performance Computing (HPC) Market Forecast to Grow from $7.86 Billion (2026) to $12.95 Billion by 2030, Profiling NVIDIA, HPE, Dell & 18 Other Key Players",
-          "url": "https://finance.yahoo.com/technology/ai/articles/ai-enhanced-high-performance-computing-142900856.html",
-          "date": "2026-12-16",
-          "publisher": "GlobeNewswire"
-        },
-        {
-          "title": "Dell Technologies to Sell AI Computing Cluster, Peripheral Equipment to Foxconn's Unit for About $826.4 Million",
-          "url": "https://finance.yahoo.com/technology/ai/articles/dell-technologies-sell-ai-computing-132138662.html",
-          "date": "2026-12-16",
-          "publisher": "MT Newswires"
-        },
-        {
-          "title": "Could You Have Seen Dell Stock's Run Coming?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/could-seen-dell-stocks-run-114656698.html",
-          "date": "2026-12-16",
-          "publisher": "Trefis"
-        },
-        {
-          "title": "Billionaire wealth hit a record $19.7 trillion this year. Elon Musk, Jeff Bezos, and Michael Dell gained the most",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/billionaire-wealth-hit-record-19-085300542.html",
-          "date": "2026-12-16",
-          "publisher": "Fortune"
-        },
-        {
-          "title": "2 Monster AI Stocks Down Nearly 40% to Buy in the Market Sell-Off Before 2027",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/2-monster-ai-stocks-down-055901095.html",
-          "date": "2026-12-16",
-          "publisher": "Motley Fool"
-        }
-      ]
-    },
-    {
       "ticker": "STX",
       "nameKo": "시게이트 테크놀로지 홀딩스",
       "nameEn": "SEAGATE TECHNOLOGY HOLDINGS PLC",
-      "ratePct": 7.48,
-      "price": 548.89,
-      "amountUsd": 316446063,
+      "ratePct": 8.41,
+      "price": 615.28,
+      "amountUsd": 507863187,
       "industry": "Computer Hardware",
       "industryKo": "컴퓨터 하드웨어",
       "story": {
-        "headline": "실적 앞둔 메모리·저장장치주 반등",
-        "detail": "시게이트가 오전에 8% 올랐고, AI 칩과 메모리·저장장치 주식이 마이크론의 12월 17일 실적 발표를 앞두고 반등한 영향이라는 설명이다. 시게이트 CFO는 주가 하락을 활용해 자사주를 사들이고 있다고 밝혔다. 경쟁사 웨스턴디지털은 UltraSMR로 용량을 늘리고 있다. 실적 결과에 따라 변동성이 클 수 있다.",
-        "quote": "Key TakeawaysSeagate shares rose 8% this morning as memory and storage stocks rebounded ahead of Micron's earnings on Thursday, Dec. 17.",
+        "headline": "마이크론 실적 앞두고 메모리·스토리지주 반등",
+        "detail": "시게이트는 목요일 마이크론 실적 발표를 앞두고 AI 칩과 메모리·스토리지주가 반등하면서 오전 8% 올랐다. 별도로 CFO는 주가 하락을 활용해 자사주 매입을 한다고 밝혔다. 직접 설명한 기사는 업종 반등 외에는 없다.",
+        "quote": "Seagate shares rose 8% this morning as memory and storage stocks rebounded ahead of Micron's earnings on Thursday, Dec. 17.",
         "quoteFrom": 0,
         "others": [],
         "refs": [
@@ -678,187 +712,62 @@ window.MOVERS_DATA = {
       ]
     },
     {
-      "ticker": "LRCX",
-      "nameKo": "램 리서치",
-      "nameEn": "LAM RESEARCH CORP",
-      "ratePct": 7.53,
-      "price": 184.17,
-      "amountUsd": 296017178,
-      "industry": "Semiconductor Equipment & Materials",
-      "industryKo": "반도체 장비·소재",
+      "ticker": "MSTR",
+      "nameKo": "스트래티지",
+      "nameEn": "STRATEGY INC",
+      "ratePct": 6.6,
+      "price": 57.17,
+      "amountUsd": 469674818,
+      "industry": "Software - Application",
+      "industryKo": "응용 소프트웨어",
       "story": {
-        "headline": "미중 칩 협력 보도와 마이크론 실적 기대",
-        "detail": "중국 관영 통신이 트럼프와 시진핑이 칩 분야 협력에 합의했다고 보도해 인텔이 5% 올랐고, 반도체 업종 전반 분위기에 도움이 됐을 수 있다. 마이크론 실적 발표를 앞둔 기대도 있었다. 램리서치 자체 호재를 담은 기사는 없다. 직접 설명한 기사는 없다.",
-        "quote": "Key TakeawaysIntel shares rose 5% after China's official news agency said President Trump and Xi Jinping agreed to cooperate in the chip sector.",
-        "quoteFrom": 1,
-        "others": [
-          {
-            "n": 3,
-            "line": "테퍼가 램리서치를 매수하고 드러켄밀러는 매도."
-          }
-        ],
+        "headline": "",
+        "detail": "CEO는 양자컴퓨팅이 비트코인을 위협한다는 증거는 없다고 했다. 다만 피터 시프는 비트코인 붕괴 시 스트래티지가 타격을 받을 수 있다고 경고한다.",
+        "quote": "Strategy stock jumped 9% this morning as Bitcoin climbed back toward $45,000 overnight.",
+        "quoteFrom": 0,
+        "others": [],
         "refs": [
-          1,
-          2
+          0,
+          1
         ]
       },
       "news": [
         {
-          "title": "Lam Research Corporation (LRCX) Lagged in Q3 as Investors Question Pace of AI CapEx Returns",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/lam-research-corporation-lrcx-lagged-145212189.html",
-          "date": "2026-12-16",
-          "publisher": "Insider Monkey"
-        },
-        {
-          "title": "Intel Soars 5% as China Says Trump Agreed to “Cooperate in the Chip Sector”",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/intel-soars-5-china-says-143337799.html",
-          "date": "2026-12-16",
+          "title": "Strategy Soars 9% as Bitcoin Rebounds: CEO Says Quantum Threat Fears Have “No Proof”",
+          "url": "https://finance.yahoo.com/markets/crypto/articles/strategy-soars-9-bitcoin-rebounds-150216373.html",
+          "date": "2026-12-17",
           "publisher": "TIKR"
         },
         {
-          "title": "Jim Cramer Calls Micron at 4.2x Next Year’s Earnings “Ridiculous.” Thursday’s Report Has to Answer",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-calls-micron-4-223932198.html",
-          "date": "2026-12-15",
-          "publisher": "TIKR"
-        },
-        {
-          "title": "David Tepper Buys Lam Research as Druckenmiller Exits—One Billionaire Sees a Chip Trap",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/david-tepper-buys-lam-research-154504519.html",
-          "date": "2026-12-15",
+          "title": "Could Bitcoin Fall Below $10,000 in 2027? ChatGPT Responds to Peter Schiff’s Argument",
+          "url": "https://finance.yahoo.com/markets/crypto/articles/could-bitcoin-fall-below-10-144212544.html",
+          "date": "2026-12-17",
           "publisher": "24/7 Wall St."
         },
         {
-          "title": "Lam Research, Arizona State University Collaborate on New Course",
-          "url": "https://finance.yahoo.com/technology/articles/lam-research-arizona-state-university-151144033.html",
-          "date": "2026-12-15",
-          "publisher": "MT Newswires"
-        },
-        {
-          "title": "Lam Research Teams Up with Arizona State University to Prepare Future Semiconductor Engineers for the AI Era",
-          "url": "https://finance.yahoo.com/technology/articles/lam-research-teams-arizona-state-140000229.html",
-          "date": "2026-12-15",
-          "publisher": "PR Newswire"
+          "title": "BTC Rebounds Towards $45K: Strategy CEO Says ‘No Proof’ Quantum Computing Threatens Bitcoin – ‘Buy What Fear Has Put on Sale’",
+          "url": "https://finance.yahoo.com/markets/crypto/articles/btc-rebounds-towards-45k-strategy-054337123.html",
+          "date": "2026-12-17",
+          "publisher": "Stocktwits"
         }
       ]
     },
     {
-      "ticker": "JBL",
-      "nameKo": "자빌",
-      "nameEn": "JABIL INC",
-      "ratePct": 15.17,
-      "price": 273.595,
-      "amountUsd": 274538082,
-      "industry": "Electronic Components",
-      "industryKo": "전자부품",
+      "ticker": "LRCX",
+      "nameKo": "램 리서치",
+      "nameEn": "LAM RESEARCH CORP",
+      "ratePct": 6.98,
+      "price": 197.77,
+      "amountUsd": 452944918,
+      "industry": "Semiconductor Equipment & Materials",
+      "industryKo": "반도체 장비·소재",
       "story": {
-        "headline": "1분기 실적 호조와 올해 전망 상향",
-        "detail": "자빌의 11월 분기 이익과 매출이 예상을 각각 23.08%, 13.79% 웃돌았고 2027 회계연도 전망을 올렸다. 장중 한때 22% 급등했다. 이미 크게 올라 추격 시 변동성에 주의가 필요하다.",
-        "quote": "Key TakeawaysJabil shares jumped 22% after first-quarter core EPS of $4. 96 beat the $4.",
-        "quoteFrom": 4,
+        "headline": "중국 칩 수출 기대에 장비주 동반 상승",
+        "detail": "램리서치는 수요일 7.9% 올랐다. 베이징이 트럼프의 중국 칩 수출 확대 의향을 시사하자 반도체가 오른 날로, 다른 장비·소재 16개 종목이 모두 올랐다. 업종 전체의 움직임이라 램 개별 호재는 아니라고 설명한다. 한편 웰스파고는 목표가를 355달러에서 215달러로, 서스케하나는 475달러에서 435달러로 낮췄다.",
+        "quote": "Chip stocks rose that day after Beijing signaled that President Trump was open to more chip exports to China.",
+        "quoteFrom": 1,
         "others": [],
         "refs": [
-          0,
-          4,
-          6,
-          7
-        ]
-      },
-      "news": [
-        {
-          "title": "Jabil (JBL) Q1 Earnings and Revenues Beat Estimates",
-          "url": "https://www.nasdaq.com/articles/jabil-jbl-q1-earnings-and-revenues-beat-estimates",
-          "date": "2026-12-16",
-          "publisher": "Zacks"
-        },
-        {
-          "title": "Should Jabil (JBL) Investors Back Easier Special Shareholder Meeting Rules?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/jabil-jbl-investors-back-easier-151446913.html",
-          "date": "2026-12-16",
-          "publisher": "Simply Wall St."
-        },
-        {
-          "title": "Seagate Soars 8% as AI Chip Stocks Rebound Ahead of Micron Earnings",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/seagate-soars-8-ai-chip-145845010.html",
-          "date": "2026-12-16",
-          "publisher": "TIKR"
-        },
-        {
-          "title": "Why This Quiet AI Manufacturing Stock Is the Best in the S&P 500 Today",
-          "url": "https://finance.yahoo.com/m/107afb0b-42b2-300c-9588-d58bbcc12583/why-this-quiet-ai.html",
-          "date": "2026-12-16",
-          "publisher": "Barrons.com"
-        },
-        {
-          "title": "Jabil Soars 22% on Blowout Guidance Raise as CEO Sees AI Revenue “Up an Impressive 92%”",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/jabil-soars-22-blowout-guidance-143256478.html",
-          "date": "2026-12-16",
-          "publisher": "TIKR"
-        },
-        {
-          "title": "Why Is Jabil Stock Surging Today?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/why-jabil-stock-surging-today-133522644.html",
-          "date": "2026-12-16",
-          "publisher": "InvestorsHub"
-        },
-        {
-          "title": "Jabil raises 2027 outlook after revenue climbs on accelerating demand",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/jabil-raises-2027-outlook-revenue-133400692.html",
-          "date": "2026-12-16",
-          "publisher": "Proactive"
-        },
-        {
-          "title": "Jabil stock surges on strong Q1 beat, raised outlook",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/jabil-stock-surges-strong-q1-130856239.html",
-          "date": "2026-12-16",
-          "publisher": "Investing.com"
-        }
-      ]
-    },
-    {
-      "ticker": "ARM",
-      "nameKo": "에이알엠 홀딩스(ADR)",
-      "nameEn": "ARM HOLDINGS PLC SPON ADS EACH REP 1 ORD SHS",
-      "ratePct": 7.25,
-      "price": 167.7861,
-      "amountUsd": 232289117,
-      "industry": "Semiconductors",
-      "industryKo": "반도체",
-      "story": {
-        "headline": "오라클 클라우드 성장 호재에 연동",
-        "detail": "오라클이 클라우드 인프라 146% 성장을 발표한 것이 ARM에 긍정적이라는 기사가 있었다. 다만 기사는 전날 것이고 본문이 없어 자세한 근거는 확인되지 않는다.",
-        "quote": "",
-        "quoteFrom": -1,
-        "others": [],
-        "refs": [
-          0
-        ]
-      },
-      "news": [
-        {
-          "title": "Why Arm Holdings Stock Was Moving Higher Today",
-          "url": "https://www.nasdaq.com/articles/why-arm-holdings-stock-was-moving-higher-today",
-          "date": "2026-12-15",
-          "publisher": "The Motley Fool"
-        }
-      ]
-    },
-    {
-      "ticker": "CRTO",
-      "nameKo": "크리테오",
-      "nameEn": "CRITEO S.A",
-      "ratePct": 5.49,
-      "price": 26.415,
-      "amountUsd": 169006578,
-      "industry": null,
-      "industryKo": null,
-      "story": {
-        "headline": "앱러빈, 주당 27.50달러 현금 인수 제안",
-        "detail": "앱러빈이 크리테오를 주당 27.50달러, 약 15억 달러 전액 현금으로 인수하겠다는 구속력 있는 제안을 냈다. 프리마켓에서 5.4% 올랐고 16개월 만의 고점을 기록했다. 인수 제안가가 상승을 이끈 것으로 보인다. 아직 제안 단계라 성사 여부는 불확실하다.",
-        "quote": "AppLovin (APP) said Wednesday it submitted a binding offer to acquire Criteo (CRTO) for $27.50 per s",
-        "quoteFrom": 2,
-        "others": [],
-        "refs": [
-          0,
           1,
           2,
           3
@@ -866,28 +775,69 @@ window.MOVERS_DATA = {
       },
       "news": [
         {
-          "title": "CRTO Stock Hits Over 16-Month High After AppLovin Makes $1.5B Takeover Offer",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/crto-stock-hits-over-16-151014829.html",
-          "date": "2026-12-16",
-          "publisher": "Stocktwits"
+          "title": "Memory Drives Chip-Equipment Growth but Is “Still Not Hitting the Historical High,” per SemiAnalysis. Micron’s Supply Isn’t Runaway Yet",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/memory-drives-chip-equipment-growth-133653123.html",
+          "date": "2026-12-17",
+          "publisher": "TIKR"
         },
         {
-          "title": "AppLovin to acquire Criteo for $1.5 billion, shares rally",
-          "url": "https://finance.yahoo.com/media-advertising/articles/applovin-acquire-criteo-1-5-134705292.html",
-          "date": "2026-12-16",
-          "publisher": "Investing.com"
+          "title": "Why Did Lam Research Stock Move On Wednesday?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/why-did-lam-research-stock-131900844.html",
+          "date": "2026-12-17",
+          "publisher": "Trefis"
         },
         {
-          "title": "AppLovin Submits Bid to Acquire Criteo for $27.50 Per Share",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/applovin-submits-bid-acquire-criteo-133512510.html",
-          "date": "2026-12-16",
+          "title": "Wells Fargo Adjusts Price Target on Lam Research to $215 From $355",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/wells-fargo-adjusts-price-target-124813404.html",
+          "date": "2026-12-17",
           "publisher": "MT Newswires"
         },
         {
-          "title": "AppLovin Submits Binding Offer to Acquire Criteo for $27.50 Per Share in Cash to Accelerate Growth of Consumer Advertising Business",
-          "url": "https://finance.yahoo.com/media-advertising/articles/applovin-submits-binding-offer-acquire-130500242.html",
+          "title": "Susquehanna Adjusts Lam Research Price Target to $435 From $475",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/susquehanna-adjusts-lam-research-price-123619505.html",
+          "date": "2026-12-17",
+          "publisher": "MT Newswires"
+        }
+      ]
+    },
+    {
+      "ticker": "ASML",
+      "nameKo": "ASML 홀딩(ADR)",
+      "nameEn": "ASML HOLDING NV EUR0.09 NY REGISTRY SHS 2012",
+      "ratePct": 5.12,
+      "price": 1397.59,
+      "amountUsd": 433196996,
+      "industry": "Semiconductor Equipment & Materials",
+      "industryKo": "반도체 장비·소재",
+      "story": {
+        "headline": "",
+        "detail": "기사로는 이유를 찾지 못했다",
+        "quote": "",
+        "quoteFrom": -1,
+        "others": [
+          {
+            "n": 0,
+            "line": "BofA가 목표가를 낮췄지만 매수 의견 유지"
+          },
+          {
+            "n": 1,
+            "line": "MATCH Act 수출 규제 논란에 ASML 연루"
+          }
+        ],
+        "refs": []
+      },
+      "news": [
+        {
+          "title": "Why ASML Holding Stock Popped Today",
+          "url": "https://www.nasdaq.com/articles/why-asml-holding-stock-popped-today",
           "date": "2026-12-16",
-          "publisher": "Business Wire"
+          "publisher": "The Motley Fool"
+        },
+        {
+          "title": "A company crucial to Nvidia's AI chips is caught in an export controls dispute",
+          "url": "https://www.cnbc.com/2026/12/14/asml-match-act-g20-nvidia.html",
+          "date": "2026-12-14",
+          "publisher": "CNBC"
         }
       ]
     }
