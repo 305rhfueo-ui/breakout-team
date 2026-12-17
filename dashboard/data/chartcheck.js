@@ -1,64 +1,26 @@
 window.CHARTCHECK_DATA = {
-  "generated": "2026-12-17",
+  "generated": "2026-12-18",
   "items": [
     {
       "ticker": "INSM",
-      "score": 7,
+      "score": 8,
       "source": "T3",
       "reasons": [
         "최근 2주 가격 흔들림이 그 전 2주의 0.09배로 줄었다",
-        "최근 1주 거래량이 한 달 평균의 0.45배로 줄었다(팔 사람이 줄어듦)",
-        "넘어야 할 선 $171.31 바로 아래(-0.82%)",
-        "최근 2주 종가가 0.15% 안에서만 움직였다"
+        "최근 1주 거래량이 한 달 평균의 0.43배로 줄었다(팔 사람이 줄어듦)",
+        "넘어야 할 선 $171.31 바로 아래(-0.59%)",
+        "최근 2주 종가가 0.14% 안에서만 움직였다",
+        "1년 최고가의 91.47% 자리"
       ],
       "flags": [
         "contract10",
         "volDry",
         "nearResist",
-        "tightCloses"
+        "tightCloses",
+        "high52"
       ],
       "resistance": 171.31,
-      "price": 169.9,
-      "barGap": false
-    },
-    {
-      "ticker": "SYRE",
-      "score": 6,
-      "source": "T3",
-      "reasons": [
-        "최근 2주 가격 흔들림이 그 전 2주의 0.73배로 줄었다",
-        "넘어야 할 선 $108.14 바로 아래(-2.03%)",
-        "최근 2주 종가가 2.13% 안에서만 움직였다",
-        "1년 최고가의 95.75% 자리"
-      ],
-      "flags": [
-        "contract10",
-        "nearResist",
-        "tightCloses",
-        "high52"
-      ],
-      "resistance": 108.14,
-      "price": 105.94,
-      "barGap": false
-    },
-    {
-      "ticker": "HNGE",
-      "score": 6,
-      "source": "T3",
-      "reasons": [
-        "최근 2주 가격 흔들림이 그 전 2주의 0.72배로 줄었다",
-        "넘어야 할 선 $126.4 바로 아래(-3.69%)",
-        "최근 2주 종가가 1.87% 안에서만 움직였다",
-        "1년 최고가의 96.31% 자리"
-      ],
-      "flags": [
-        "contract10",
-        "nearResist",
-        "tightCloses",
-        "high52"
-      ],
-      "resistance": 126.4,
-      "price": 121.73,
+      "price": 170.3,
       "barGap": false
     },
     {
@@ -66,10 +28,10 @@ window.CHARTCHECK_DATA = {
       "score": 6,
       "source": "T3",
       "reasons": [
-        "최근 2주 가격 흔들림이 그 전 2주의 0.77배로 줄었다",
-        "최근 1주 거래량이 한 달 평균의 0.65배로 줄었다(팔 사람이 줄어듦)",
-        "최근 2주 종가가 1.74% 안에서만 움직였다",
-        "1년 최고가의 93.95% 자리"
+        "최근 2주 가격 흔들림이 그 전 2주의 0.73배로 줄었다",
+        "최근 1주 거래량이 한 달 평균의 0.63배로 줄었다(팔 사람이 줄어듦)",
+        "최근 2주 종가가 1.8% 안에서만 움직였다",
+        "1년 최고가의 94.22% 자리"
       ],
       "flags": [
         "contract10",
@@ -78,25 +40,45 @@ window.CHARTCHECK_DATA = {
         "high52"
       ],
       "resistance": 193.48,
-      "price": 181.77,
+      "price": 182.29,
       "barGap": false
     },
     {
-      "ticker": "SN",
-      "score": 5,
+      "ticker": "TRNS",
+      "score": 6,
       "source": "T3",
       "reasons": [
-        "최근 2주 가격 흔들림이 그 전 2주의 0.8배로 줄었다",
-        "최근 1주 거래량이 한 달 평균의 0.67배로 줄었다(팔 사람이 줄어듦)",
-        "1년 최고가의 90.09% 자리"
+        "최근 2주 가격 흔들림이 그 전 2주의 0.79배로 줄었다",
+        "넘어야 할 선 $107.02 바로 아래(-1.1%)",
+        "최근 2주 종가가 2.57% 안에서만 움직였다",
+        "1년 최고가의 93.47% 자리"
       ],
       "flags": [
         "contract10",
-        "volDry",
+        "nearResist",
+        "tightCloses",
         "high52"
       ],
-      "resistance": 269.33,
-      "price": 242.65,
+      "resistance": 107.02,
+      "price": 105.84,
+      "barGap": false
+    },
+    {
+      "ticker": "OKTA",
+      "score": 5,
+      "source": "T3",
+      "reasons": [
+        "최근 1주는 더 조용하다(그 전 1주의 0.58배)",
+        "가격 변동폭이 최근 석 달 중 가장 좁은 수준(0.21, 최저 0.21)",
+        "넘어야 할 선 $214.89 바로 아래(-0.99%)"
+      ],
+      "flags": [
+        "contract5",
+        "bbSqueeze",
+        "nearResist"
+      ],
+      "resistance": 214.89,
+      "price": 212.77,
       "barGap": false
     },
     {
@@ -104,17 +86,17 @@ window.CHARTCHECK_DATA = {
       "score": 5,
       "source": "T3",
       "reasons": [
-        "최근 2주 가격 흔들림이 그 전 2주의 0.77배로 줄었다",
-        "넘어야 할 선 $211 바로 아래(-0.58%)",
-        "1년 최고가의 95.77% 자리"
+        "최근 2주 가격 흔들림이 그 전 2주의 0.71배로 줄었다",
+        "넘어야 할 선 $218 바로 아래(-3.32%)",
+        "1년 최고가의 96.22% 자리"
       ],
       "flags": [
         "contract10",
         "nearResist",
         "high52"
       ],
-      "resistance": 211,
-      "price": 209.78,
+      "resistance": 218,
+      "price": 210.76,
       "barGap": false
     },
     {
@@ -122,10 +104,10 @@ window.CHARTCHECK_DATA = {
       "score": 5,
       "source": "T3",
       "reasons": [
-        "최근 2주 가격 흔들림이 그 전 2주의 0.6배로 줄었다",
-        "최근 1주는 더 조용하다(그 전 1주의 0.55배)",
-        "최근 2주 종가가 2.66% 안에서만 움직였다",
-        "1년 최고가의 99.23% 자리"
+        "최근 2주 가격 흔들림이 그 전 2주의 0.61배로 줄었다",
+        "최근 1주는 더 조용하다(그 전 1주의 0.39배)",
+        "최근 2주 종가가 2.64% 안에서만 움직였다",
+        "1년 최고가의 99.09% 자리"
       ],
       "flags": [
         "contract10",
@@ -134,7 +116,7 @@ window.CHARTCHECK_DATA = {
         "high52"
       ],
       "resistance": null,
-      "price": 128.01,
+      "price": 127.82,
       "barGap": false
     },
     {
@@ -142,35 +124,35 @@ window.CHARTCHECK_DATA = {
       "score": 5,
       "source": "T3",
       "reasons": [
-        "가격 변동폭이 최근 석 달 중 가장 좁은 수준(0.11, 최저 0.09)",
-        "넘어야 할 선 $95.77 바로 아래(-1.97%)",
-        "최근 2주 종가가 2.32% 안에서만 움직였다"
+        "가격 변동폭이 최근 석 달 중 가장 좁은 수준(0.1, 최저 0.09)",
+        "넘어야 할 선 $97.31 바로 아래(-1.71%)",
+        "최근 2주 종가가 2.22% 안에서만 움직였다"
       ],
       "flags": [
         "bbSqueeze",
         "nearResist",
         "tightCloses"
       ],
-      "resistance": 95.77,
-      "price": 93.88,
+      "resistance": 97.31,
+      "price": 95.65,
       "barGap": false
     },
     {
-      "ticker": "MIRM",
+      "ticker": "UI",
       "score": 5,
       "source": "T3",
       "reasons": [
-        "최근 2주 가격 흔들림이 그 전 2주의 0.79배로 줄었다",
-        "넘어야 할 선 $114.99 바로 아래(-2.38%)",
-        "최근 2주 종가가 1.84% 안에서만 움직였다"
+        "최근 2주 가격 흔들림이 그 전 2주의 0.8배로 줄었다",
+        "넘어야 할 선 $803.47 바로 아래(-2.16%)",
+        "최근 2주 종가가 2.69% 안에서만 움직였다"
       ],
       "flags": [
         "contract10",
         "nearResist",
         "tightCloses"
       ],
-      "resistance": 114.99,
-      "price": 112.25,
+      "resistance": 803.47,
+      "price": 786.14,
       "barGap": false
     },
     {
@@ -178,17 +160,35 @@ window.CHARTCHECK_DATA = {
       "score": 5,
       "source": "T3",
       "reasons": [
-        "최근 1주 거래량이 한 달 평균의 0.66배로 줄었다(팔 사람이 줄어듦)",
-        "넘어야 할 선 $404.45 바로 아래(-2.33%)",
-        "최근 2주 종가가 2.27% 안에서만 움직였다"
+        "최근 1주 거래량이 한 달 평균의 0.59배로 줄었다(팔 사람이 줄어듦)",
+        "넘어야 할 선 $419.54 바로 아래(-0.98%)",
+        "최근 2주 종가가 2.03% 안에서만 움직였다"
       ],
       "flags": [
         "volDry",
         "nearResist",
         "tightCloses"
       ],
-      "resistance": 404.45,
-      "price": 395.02,
+      "resistance": 419.54,
+      "price": 415.44,
+      "barGap": false
+    },
+    {
+      "ticker": "MOD",
+      "score": 5,
+      "source": "T3",
+      "reasons": [
+        "최근 2주 가격 흔들림이 그 전 2주의 0.76배로 줄었다",
+        "최근 1주는 더 조용하다(그 전 1주의 0.09배)",
+        "넘어야 할 선 $255.8 바로 아래(-1.01%)"
+      ],
+      "flags": [
+        "contract10",
+        "contract5",
+        "nearResist"
+      ],
+      "resistance": 255.8,
+      "price": 253.21,
       "barGap": false
     }
   ],
@@ -196,6 +196,6 @@ window.CHARTCHECK_DATA = {
   "shown": 10,
   "cap": 10,
   "beyondCap": [
-    "MOD(5)"
+    "PI(5)"
   ]
 };
