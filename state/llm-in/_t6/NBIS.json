@@ -1,0 +1,717 @@
+{
+ "ticker": "NBIS",
+ "date": "2026-12-18",
+ "session": "2026-12-17",
+ "source": "list",
+ "plan": {
+  "ticker": "NBIS",
+  "name": "네비우스 그룹",
+  "sector": "Communication Services",
+  "industry": "Internet Content & Information",
+  "price": 102.33999633789062,
+  "grade": "C",
+  "state": "pre",
+  "pivot": 182.74,
+  "stop": 171.79,
+  "distToPivotPct": -44,
+  "distToPivotAdr": -4.11,
+  "riskPerSharePct": 5.99,
+  "adrPct": 10.7,
+  "extensionAdr": 0.87,
+  "breakDate": null,
+  "metrics": {
+   "baseBars": 36,
+   "baseWeeks": 7.2,
+   "depthPct": 58.6,
+   "priorMovePct": 22.3,
+   "higherLows": 1,
+   "contraction": 0.65,
+   "closeRange10Adr": 1.6,
+   "surf10": 0.87,
+   "surf20": 0.75,
+   "slope20": -5.74,
+   "baseLow": 75.6,
+   "lastSwingLow": 82.78
+  },
+  "reasons": [
+   "✗ 선행 상승 +22%",
+   "베이스 7.2주",
+   "✗ 깊이 58.6%",
+   "저점 상승 1회",
+   "진폭 0.65배 · 10일 종가폭 1.6 ADR",
+   "10일선 +0.9 ADR · 20일선 +0.8 ADR",
+   "✗ 20일선 기울기 -5.74%"
+  ],
+  "earnings": null
+ },
+ "site": {
+  "rs": {
+   "m1": {
+    "v": -0.05514201517327339,
+    "pct": 36.92515779981966
+   },
+   "m3": {
+    "v": -0.4487931999621792,
+    "pct": 0.49594229035166815
+   },
+   "m6": {
+    "v": -0.530785930459283,
+    "pct": 0.9467989179440938
+   }
+  },
+  "ret1m": -4.32,
+  "ret3m": -54.84,
+  "ret6m": -60.81,
+  "marketCap": "27.36B",
+  "volx": 1.02,
+  "volSurgeWk": 1.18,
+  "high52": 34.13,
+  "newHigh52": false,
+  "adr": 10.7,
+  "div50": -22.73,
+  "div200": -43.02,
+  "targetStatus": false,
+  "saleCy": 503.99,
+  "saleNy": 286.01,
+  "epsCy": null,
+  "epsNy": 3930.77,
+  "cyTrend": -93.79,
+  "nyTrend": -14.08,
+  "est": {
+   "cyCur": -0.13125,
+   "cy30": -2.11316,
+   "nyCur": -5.29038,
+   "ny30": -6.15734
+  },
+  "fs": {
+   "sale": [
+    454.04,
+    683.89,
+    579.7
+   ],
+   "ni": [
+    -132.58,
+    "흑자전환",
+    "적자확대"
+   ],
+   "opm": [
+    -30.21,
+    -32.08,
+    -109.79
+   ],
+   "updated": "2026-09-08 05:58:37"
+  },
+  "qualifiedBy": [],
+  "top2Since": {
+   "m1": null,
+   "m3": null,
+   "m6": null
+  },
+  "top2Streak": {
+   "m1": 0,
+   "m3": 0,
+   "m6": 0
+  }
+ },
+ "eye": null,
+ "detail": {
+  "fetchedAt": "2026-12-18",
+  "nameKo": "네비우스 그룹",
+  "nameEn": "NEBIUS GROUP N V",
+  "financialsError": "매출 태그 없음",
+  "news": {
+   "items": [
+    {
+     "title": "The AI Trade Has a Delivery Problem—Cloudflare and Nebius Have a Plan",
+     "url": "https://www.nasdaq.com/articles/ai-trade-has-delivery-problem-cloudflare-and-nebius-have-plan",
+     "date": "2026-12-14",
+     "publisher": "MarketBeat"
+    }
+   ]
+  },
+  "filings": [],
+  "krReports": {
+   "total": 9,
+   "reports": [
+    {
+     "date": "2026-11-16",
+     "broker": "키움증권",
+     "analyst": "박기현",
+     "title": "[네비우스 그룹 (NAS:NBIS)] 일회성 착시와 현금흐름 적자, 시험대에 오른 실행력",
+     "summary": "- 일회성 수익 제외 3Q 실질 실적은 부진, 납기 지연 여파로 연간 가이던스 하향- 선수금 확대에도 매출채권 급증으로 영업현금흐름 적자 전환, 외부 조달 부담 가중- FY27 고성장 가이던스도 회계적 착시 존재, 현금 회수와 납기 정상화 입증이 관건",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmklxlillezmixgcgxegel.pdf",
+     "pages": "6"
+    },
+    {
+     "date": "2026-11-16",
+     "broker": "유진투자증권",
+     "analyst": "박재환",
+     "title": "[네비우스 그룹 (NAS:NBIS)] 문제는 수요가 아닌 실행력",
+     "summary": "- 네비우스의 3분기 매출은 9.81억달러(+571%yoy), 9월 말 기준 ARR은 64억달러(+1,062%yoy)를 기록. 다만 Asset Light 모델향 일회성 매출 3.3억달러가 포함된 만큼 ARR이 과대 계상되었을 가능성 존재. EBITDA는 4.66억달러, EBITDA 마진은 47%로 전분기 대비 약 7%p 개선.- 마이크로소프트향 Vineland 사이트 지연으로 2026년 매출 가이던스는 31 억달러(+485%yoy)로 하향 조정되었으며, ARR 70억달러 목표 시점도 2026년 말에서 2027년 2월로 변경. Vineland는 지역사회 반대로 블룸에 너지 연료전지를 발주했으나, 연료전지 배치 이전에 임시 발전이 조기 종료 되며 공백 기간이 발생한 것으로 파악. 특히 네비우스의 신규 사이트들과 달 리 코로케이션 업체에 의존하는 구조인 만큼 불확실성에 노출.- 중단기 계약과 Token Factory 등 고마진 사업 믹스와 Asset Light 모델이 시사하는 플랫폼 가치를 감안하면 네비우스는 여전히 네오클라우드 업종 내 가장 유리한 사업자이며, 투자포인트 훼손은 제한적으로 판단.",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmkqlzecigimmkgcgxegel.pdf",
+     "pages": "5"
+    },
+    {
+     "date": "2026-10-28",
+     "broker": "키움증권",
+     "analyst": "박기현",
+     "title": "[네비우스 그룹 (NAS:NBIS)] 단가는 올랐다, 남은 것은 켜는 속도",
+     "summary": "- GPU 클라우드와 추론 플랫폼을 파는 독립 AI클라우드, 매출의 약 98%가 AI 클라우드- 신규 계약 단가는 상승 중, 선수금이 설비투자의 50~60%를 먼저 채움- 계약 잔고·선수금은 상대 우위. 센티 회복 시 남겨둔 2027년 용량 부각",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmielgcilkiegmgcgxegel.pdf",
+     "pages": "6"
+    },
+    {
+     "date": "2026-10-26",
+     "broker": "유진투자증권",
+     "analyst": "박재환",
+     "title": "[네비우스 그룹 (NAS:NBIS)] 다 같은 네오클라우드가 아니다",
+     "summary": "- Yandex에서 분사해 암스테르담에 본사를 둔 엔비디아 GPU 기반 네오클라우드 기업. 2Q26 매출 5.82억달러(+454% yoy), ARR 30억달러, RPO 400억달러, EBITDA 마진 41%를 기록했으며, 계 약용량 가이던스는 4GW에서 5GW로 상향- 선수금 기반의 건강한 B/S: 2Q 체결 계약의 약 70%에 선수금 조건 이 포함되며, 2026년 선수금은 90억달러(캐팩스 가이던스 225억 달러의 약 40%)로 예상. 잔여분은 대부분 전환사채·외부 투자·영업 현금흐름으로 충당해, 담보대출 중심인 경쟁사 대비 금리 민감도가 낮은 재무 구조를 확보- 계약 믹스 전환의 레버리지: 중단기 계약 도입으로 MW당 ACV(연 간 계약 가치)는 5년 계약 1,200만달러 대비 중기(1~3년) 최대 2,500만달러, 단기(~6개월) 최대 4,500만달러로 상승. 조달 부담 이 낮아 공격적인 믹스 전환이 가능하며, 증분 캐파 비중이 높아 2027년부터 실적 레버리지가 본격화될 전망",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmgmqeekcqxeligcgxegel.pdf",
+     "pages": "2"
+    },
+    {
+     "date": "2026-09-07",
+     "broker": "유진투자증권",
+     "analyst": "박재환",
+     "title": "[네비우스 그룹 (NAS:NBIS)] 성장과 안정성을 모두 잡다",
+     "summary": "- 고객 선수금 비중도 사상 최고치를 기록. 2분기 체결 계약의 약 70%에 선 수금 조건이 포함되었으며, 2026년 전체 선수금은 90억달러(연간 캐팩스 가이던스의 40% 수준)로 예상. 비중 높은 선수금 기반의 캐팩스 투자로 상 대적으로 안정적인 재무상태를 유지한다는 점이 네비우스가 받는 밸류에이 션 프리미엄의 핵심 근거- 2분기에는 10억달러 이상 규모 계약을 네 건 체결. 1~3년 단위 중기계약 ACV는 MW 당 2,000~2,500만달러 수준으로 장기계약 단가(1,200만달 러)   대비   70%   가까이   상승.  6개월   이내   단기   계약   ACV는   최대 4,000~5,000만달러까지 상승했으며 해당 단가로 첫 계약을 체결. 상당수 계약이 연말 가동 예정 용량에 배정되어 2027년부터 본격적인 실적 모멘텀 으로 이어질 전망- 급증하는 AI 컴퓨팅 수요로 GPU 렌탈가 상승세가 지속되고 있으나, 기존 5 년 단위 장기계약 구조에서는 가격 상승분 반영에 구조적 한계가 존재. 다만 최근 네오클라우드 업체들이 계약 형태를 다양화하며 MW 당 ACV 산정 기 준 자체가 구조적으로 재편되는 국면. ① 엄격한 선수금 전략으로 재무 건전 성을 확보하고 있고, ② 기존 캐파 대비 증분 캐파 비중이 높아 계약 믹스 전환의 레버리지 강도가 크며, ③ 모델 중립성과 Token Factory를 통해 오 픈웨이트 확산 수혜를 직접 수취할 수 있는 네비우스를 네오클라우드 업종 내 최선호주로 제시",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqllqiqlqgzelkzgcgxegel.pdf",
+     "pages": "6"
+    },
+    {
+     "date": "2026-08-18",
+     "broker": "키움증권",
+     "analyst": "박기현",
+     "title": "[네비우스 그룹 (NAS:NBIS)] 단가 2배·전력 5GW·선수금 $9B, 2027년 실적 도약의 가시성 확보",
+     "summary": "- 단가 2배 급등 및 EBITDA 컨센서스 +35% 상회로 증명된 공급자 우위- 분기 OCF +$2.2B와 연 $9B+ 선수금 유입, 차입 피어 대비 압도적 건전성- 5GW 전력망과 $40B+ 백로그 확보, 고성장에 따른 가파른 멀티플 정상화",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlqcegqcmezgxegcgxegel.pdf",
+     "pages": "10"
+    },
+    {
+     "date": "2026-08-13",
+     "broker": "한화증권",
+     "analyst": "박제인",
+     "title": "[네비우스 그룹 (NAS:NBIS)] Earnings Flash",
+     "summary": "- 매출액 5.8억 달러(YoY +454%), 영업이익 -1.8억 달러(YoY -58.2%), 조정 EPS -0.12 달러(YoY +69.1%)로 각각 예상치 4.5%, 8.1%, 82.8% 상회- 컴퓨팅 용량 확보 경쟁 심화로, 선수금 지급이 표준적인 계약조건으로 자리 잡아 체결 계약의 약 70%에 선수금이 포함- 용량 경매를 통해 확인된 컴퓨팅 수요, 유상증자가 아닌 선수금을 통한 CAPEX 자금 총당 계획이 맞물려 34.1% 상승",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlxxcikklglkgqgcgxegel.pdf",
+     "pages": "1"
+    },
+    {
+     "date": "2026-08-13",
+     "broker": "유진투자증권",
+     "analyst": "박재환",
+     "title": "[네비우스 그룹 (NAS:NBIS)] 네오클라우드 붐은 온다",
+     "summary": "- 네비우스의 2분기 그룹 매출은 5.82억달러(+454%yoy), AI Cloud 매출은 5.75억달러(+514%yoy)를 기록하며 컨센을 상회. AI 클라우드 수요 강세에 힘입어 ARR은 6월 말 기준 30억달러(+598%yoy)를 달성했으며, RPO는 400억달러를 기록.- 연간 가이던스는 그룹 매출 32억달러(+504%yoy), ARR 80억달러, EBITDA 마진 40%로 유지. 최근 바인랜드(Vineland) 데이터센터 지연 관 련 우려에도 가이던스 달성 의지를 재확인 점이 긍정적. 연간 계약용량 가이 던스는 전분기 실적발표 기준 4GW에서 5GW로 상향조정했으며, 연간 활 성용량 가이던스는 0.8~1GW 범위를 재확인. 연간 캐팩스 가이던스도 225 억달러로 유지- 고객 선수금 비중도 사상 최고치를 기록. 2분기 체결된 계약의 약 70%가 선수금 조건이 포함되었으며, 2026년 전체 선수금은 90억달러(연간 캐팩스 가이던스의 40% 수준)으로 예상. 선수금과 영업활동 현금흐름 기반의 캐팩 스 투자로, 상대적으로 안정적인 재무상태를 유지한다는 점이 네비우스가 받는 밸류에이션 프리미엄의 핵심 근거 중 하나로 판단",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlxzlzeeccixmxgcgxegel.pdf",
+     "pages": "4"
+    }
+   ]
+  }
+ },
+ "detailNote": null,
+ "reportPdfs": [
+  {
+   "file": "NBIS-report1.pdf",
+   "broker": "키움증권",
+   "analyst": "박기현",
+   "date": "2026-11-16",
+   "title": "[네비우스 그룹 (NAS:NBIS)] 일회성 착시와 현금흐름 적자, 시험대에 오른 실행력",
+   "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmklxlillezmixgcgxegel.pdf",
+   "pages": "6"
+  },
+  {
+   "file": "NBIS-report2.pdf",
+   "broker": "유진투자증권",
+   "analyst": "박재환",
+   "date": "2026-11-16",
+   "title": "[네비우스 그룹 (NAS:NBIS)] 문제는 수요가 아닌 실행력",
+   "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmkqlzecigimmkgcgxegel.pdf",
+   "pages": "5"
+  }
+ ],
+ "cnbc": [
+  {
+   "title": "Tuesday's top analyst calls: Nvidia, CoreWeave, Microsoft, Oracle, Broadcom",
+   "url": "https://www.cnbc.com/2026/12/15/big-tuesday-wall-street-calls-like-nvidia.html",
+   "date": "2026-12-15",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Nscale signed $100 billion in AI deals. Now it’s scrambling for financing",
+   "url": "https://www.cnbc.com/2026/12/11/the-tech-download-nscale-financing.html",
+   "date": "2026-12-11",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "The stock at the center of the AI collapse is cracking. Options traders are pouncing",
+   "url": "https://www.cnbc.com/2026/12/10/the-stock-at-the-center-of-the-ai-collapse-is-cracking-options-traders-are-pouncing.html",
+   "date": "2026-12-10",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness",
+   "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
+   "date": "2026-12-04",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Tech stocks see monster rally after Jensen Huang returns as Nvidia CEO",
+   "url": "https://www.cnbc.com/2026/11/23/anthropic-nvidia-shares.html",
+   "date": "2026-11-23",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Options Action: Neocloud options volumes spike",
+   "url": "https://www.cnbc.com/video/2026/12/16/options-action-neocloud-options-volumes-spike.html",
+   "date": "2026-12-16",
+   "publisher": "CNBC",
+   "kind": "video"
+  },
+  {
+   "title": "At the end of the day Nebius will survive but it will be choppy, says Alger's Ankur Crawford",
+   "url": "https://www.cnbc.com/video/2026/12/14/at-the-end-of-the-day-nebius-will-survive-but-it-will-be-choppy-says-algers-ankur-crawford.html",
+   "date": "2026-12-14",
+   "publisher": "CNBC",
+   "kind": "video"
+  },
+  {
+   "title": "Monday, November 30, 2026: Cramer sees Nvidia climbing despite Jensen Huang's upcoming Congressional hearings",
+   "url": "https://www.cnbc.com/investingclub/video/2026/11/30/monday-november-30-2026-cramer-sees-nvidia-climbing-despite-jensen-huangs-upcoming-congressional-hearings.html",
+   "date": "2026-11-30",
+   "publisher": "CNBC",
+   "kind": "video"
+  }
+ ],
+ "kis": {
+  "ticker": "NBIS",
+  "fetchedAt": "2026-12-17",
+  "source": "한국투자증권 Open API",
+  "per": 153.06,
+  "pbr": 2.24,
+  "eps": 0.61,
+  "bps": 41.99,
+  "shares": 259597000,
+  "marketCapM": 24381,
+  "high52": 299.86,
+  "high52Date": "2026-06-22",
+  "low52": 73.52,
+  "low52Date": "2026-02-05",
+  "last": 93.92,
+  "prevClose": 85.57,
+  "nameKo": "네비우스 그룹",
+  "nameEn": "NEBIUS GROUP N V",
+  "listedOn": "2024-08-21",
+  "exchange": "나스닥",
+  "listedShares": 259597000
+ },
+ "estimates": {
+  "ticker": "NBIS",
+  "url": "https://finance.yahoo.com/quote/NBIS/analysis/",
+  "fetchedAt": "2026-12-17",
+  "source": "Yahoo Finance",
+  "periods": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "eps": -1.36,
+    "epsLow": -2.91,
+    "epsHigh": -0.73,
+    "epsYearAgo": -0.99,
+    "epsAnalysts": 6,
+    "epsGrowth": -38.4,
+    "epsCur": "USD",
+    "rev": 1220176060,
+    "revAnalysts": 17,
+    "revYearAgo": 227700000,
+    "revGrowth": 435.9,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "eps": -1.56,
+    "epsLow": -3.58,
+    "epsHigh": -0.47,
+    "epsYearAgo": 2.11,
+    "epsAnalysts": 6,
+    "epsGrowth": -174.1,
+    "epsCur": "USD",
+    "rev": 1776836390,
+    "revAnalysts": 16,
+    "revYearAgo": 399000000,
+    "revGrowth": 345.3,
+    "revCur": "USD"
+   },
+   {
+    "period": "0y",
+    "endDate": "2026-12-31",
+    "eps": -0.13,
+    "epsLow": -1.61,
+    "epsHigh": 0.59,
+    "epsYearAgo": null,
+    "epsAnalysts": 8,
+    "epsGrowth": null,
+    "epsCur": "USD",
+    "rev": 3199941450,
+    "revAnalysts": 24,
+    "revYearAgo": 529800000,
+    "revGrowth": "n/m",
+    "revCur": "USD"
+   },
+   {
+    "period": "+1y",
+    "endDate": "2027-12-31",
+    "eps": -5.29,
+    "epsLow": -10.29,
+    "epsHigh": -1.89,
+    "epsYearAgo": -0.13,
+    "epsAnalysts": 9,
+    "epsGrowth": "n/m",
+    "epsCur": "USD",
+    "rev": 12352211980,
+    "revAnalysts": 21,
+    "revYearAgo": 3199941450,
+    "revGrowth": 286,
+    "revCur": "USD"
+   }
+  ],
+  "changes": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "cur": "USD",
+    "now": -1.36,
+    "d7": 4.8,
+    "d30": 23.2,
+    "d90": 32.8,
+    "ago90": -2.03,
+    "up7": 1,
+    "up30": 1,
+    "down7": 2,
+    "down30": 2
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "cur": "USD",
+    "now": -1.56,
+    "d7": 0,
+    "d30": 13,
+    "d90": 23.2,
+    "ago90": -2.04,
+    "up7": 1,
+    "up30": 1,
+    "down7": 1,
+    "down30": 1
+   },
+   {
+    "period": "0y",
+    "endDate": "2026-12-31",
+    "cur": "USD",
+    "now": -0.13,
+    "d7": 55.3,
+    "d30": 93.8,
+    "d90": 94.8,
+    "ago90": -2.52,
+    "up7": 1,
+    "up30": 5,
+    "down7": 0,
+    "down30": 1
+   },
+   {
+    "period": "+1y",
+    "endDate": "2027-12-31",
+    "cur": "USD",
+    "now": -5.29,
+    "d7": 0.3,
+    "d30": 14.1,
+    "d90": 6.3,
+    "ago90": -5.65,
+    "up7": 1,
+    "up30": 4,
+    "down7": 0,
+    "down30": 1
+   }
+  ],
+  "surprises": [
+   {
+    "quarter": "2026-09-30",
+    "actual": -0.13,
+    "estimate": -1.24,
+    "surprisePct": 89.5,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-06-30",
+    "actual": -0.68,
+    "estimate": -0.86,
+    "surprisePct": 21.2,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-03-31",
+    "actual": 2.11,
+    "estimate": -0.71,
+    "surprisePct": 396.1,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2025-12-31",
+    "actual": -0.99,
+    "estimate": -0.6,
+    "surprisePct": -63.1,
+    "cur": "USD"
+   }
+  ],
+  "beats": 3,
+  "ratings": {
+   "upgrades": 1,
+   "downgrades": 1,
+   "initiations": 4,
+   "ptRaised": 1,
+   "ptLowered": 7,
+   "total": 15,
+   "recent": [
+    {
+     "date": "2026-12-16",
+     "firm": "Baird",
+     "action": "down",
+     "from": "Outperform",
+     "to": "Neutral",
+     "ptAction": "Lowers",
+     "pt": 110,
+     "ptPrior": 200
+    },
+    {
+     "date": "2026-12-09",
+     "firm": "Canaccord Genuity",
+     "action": "init",
+     "from": null,
+     "to": "Buy",
+     "ptAction": "Announces",
+     "pt": 190,
+     "ptPrior": null
+    },
+    {
+     "date": "2026-12-03",
+     "firm": "Rosenblatt",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Maintains",
+     "pt": 304,
+     "ptPrior": 304
+    },
+    {
+     "date": "2026-11-23",
+     "firm": "Freedom Capital Markets",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Maintains",
+     "pt": 314,
+     "ptPrior": 314
+    },
+    {
+     "date": "2026-11-16",
+     "firm": "Citigroup",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Lowers",
+     "pt": 215,
+     "ptPrior": 265
+    },
+    {
+     "date": "2026-11-13",
+     "firm": "DA Davidson",
+     "action": "main",
+     "from": "Neutral",
+     "to": "Neutral",
+     "ptAction": "Lowers",
+     "pt": 125,
+     "ptPrior": 250
+    },
+    {
+     "date": "2026-11-13",
+     "firm": "Baird",
+     "action": "main",
+     "from": "Outperform",
+     "to": "Outperform",
+     "ptAction": "Lowers",
+     "pt": 200,
+     "ptPrior": 340
+    },
+    {
+     "date": "2026-11-13",
+     "firm": "Truist Securities",
+     "action": "reit",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Lowers",
+     "pt": 245,
+     "ptPrior": 355
+    },
+    {
+     "date": "2026-11-13",
+     "firm": "Rosenblatt",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Maintains",
+     "pt": 304,
+     "ptPrior": 304
+    },
+    {
+     "date": "2026-11-04",
+     "firm": "Citigroup",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Lowers",
+     "pt": 265,
+     "ptPrior": 324
+    }
+   ]
+  },
+  "nextEarnings": {
+   "date": "2027-02-11",
+   "upcoming": true,
+   "estimated": true
+  }
+ },
+ "chart": {
+  "lastBar": "2026-12-17",
+  "numbers": {
+   "price": 102.34,
+   "ma20": 94.11,
+   "ma50": 132.45,
+   "ma150": 193.43,
+   "distMA50": -22.73,
+   "periodHigh": 299.86,
+   "pullbackFromHigh": -65.87,
+   "volRatio20": 0.94,
+   "dryUpRatio": 0.81
+  },
+  "last10": [
+   {
+    "d": "2026-12-04",
+    "o": 106.63,
+    "h": 107.3,
+    "l": 99.5,
+    "c": 101.65,
+    "v": 28458000,
+    "clsPos": 28,
+    "gapPct": -7.16
+   },
+   {
+    "d": "2026-12-07",
+    "o": 96.3,
+    "h": 98.98,
+    "l": 92.79,
+    "c": 93.71,
+    "v": 20918300,
+    "clsPos": 15,
+    "gapPct": -5.26
+   },
+   {
+    "d": "2026-12-08",
+    "o": 94.03,
+    "h": 94.05,
+    "l": 89.42,
+    "c": 92.54,
+    "v": 16922100,
+    "clsPos": 67,
+    "gapPct": 0.34
+   },
+   {
+    "d": "2026-12-09",
+    "o": 91.94,
+    "h": 100.17,
+    "l": 91.89,
+    "c": 100.11,
+    "v": 21806400,
+    "clsPos": 99,
+    "gapPct": -0.64
+   },
+   {
+    "d": "2026-12-10",
+    "o": 96.45,
+    "h": 100.21,
+    "l": 89.39,
+    "c": 90.23,
+    "v": 24277600,
+    "clsPos": 8,
+    "gapPct": -3.66
+   },
+   {
+    "d": "2026-12-11",
+    "o": 91.01,
+    "h": 91.5,
+    "l": 82.78,
+    "c": 84.29,
+    "v": 25186100,
+    "clsPos": 17,
+    "gapPct": 0.86
+   },
+   {
+    "d": "2026-12-14",
+    "o": 83.68,
+    "h": 89.92,
+    "l": 83.4,
+    "c": 84.4,
+    "v": 21004500,
+    "clsPos": 15,
+    "gapPct": -0.72
+   },
+   {
+    "d": "2026-12-15",
+    "o": 86.9,
+    "h": 91.29,
+    "l": 84.1,
+    "c": 85.57,
+    "v": 16490900,
+    "clsPos": 20,
+    "gapPct": 2.96
+   },
+   {
+    "d": "2026-12-16",
+    "o": 89.52,
+    "h": 94.24,
+    "l": 84.87,
+    "c": 93.4,
+    "v": 26120300,
+    "clsPos": 91,
+    "gapPct": 4.62
+   },
+   {
+    "d": "2026-12-17",
+    "o": 99.46,
+    "h": 105.28,
+    "l": 99.46,
+    "c": 102.34,
+    "v": 26651104,
+    "clsPos": 49,
+    "gapPct": 6.49
+   }
+  ],
+  "png3m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/NBIS-3m.png",
+  "png6m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/NBIS-6m.png"
+ },
+ "market": {
+  "verdict": "red",
+  "ko": "🔴 10일선이 20일선 아래 2일째(2026-12-15부터) — 새로 사지 않고, 들고 있는 것도 정리 검토",
+  "finraKo": "🟢 빚내서 산 주식(마진부채)이 1년 전보다 +12.1% — 정상 범위",
+  "finraLevel": "normal"
+ },
+ "nDeep": {
+  "nVerdict": "충족",
+  "headline": "AI 클라우드 대형 계약 단가가 뛰며 흑자 EBITDA로 전환, 매출 반영은 주로 2027년",
+  "researchedOn": "2026-11-07"
+ }
+}

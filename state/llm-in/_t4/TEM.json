@@ -1,0 +1,215 @@
+{
+ "ticker": "TEM",
+ "news": [
+  {
+   "title": "Why Is Tempus (TEM) Down 20.5% Since Last Earnings Report?",
+   "url": "https://www.nasdaq.com/articles/why-tempus-tem-down-205-last-earnings-report",
+   "date": "2026-12-02",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "TEM Q3 Earnings Call Highlights Growth and 2027 Pricing Upside",
+   "url": "https://www.nasdaq.com/articles/tem-q3-earnings-call-highlights-growth-and-2027-pricing-upside",
+   "date": "2026-11-03",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "S2N Health Announces New Leadership for Next Phase of Growth",
+   "url": "https://finance.yahoo.com/healthcare/articles/s2n-health-announces-leadership-next-174500643.html",
+   "date": "2026-12-16",
+   "publisher": "Business Wire",
+   "via": "Yahoo"
+  },
+  {
+   "title": "BofA Securities Adjusts Price Target on Tempus AI to $63 From $90, Maintains Neutral Rating",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/bofa-securities-adjusts-price-target-132137484.html",
+   "date": "2026-12-15",
+   "publisher": "MT Newswires",
+   "via": "Yahoo"
+  },
+  {
+   "title": "AI in Clinical Trials Market Forecast to Grow from $2.56 Billion (2026) to $16.39 Billion by 2036, Profiling IQVIA, Medidata, Tempus AI & 14 Other Key Players",
+   "url": "https://finance.yahoo.com/healthcare/articles/ai-clinical-trials-market-forecast-185400292.html",
+   "date": "2026-12-14",
+   "publisher": "GlobeNewswire",
+   "via": "Yahoo"
+  },
+  {
+   "title": "AI-Based Patient Recruitment and Retention Market Forecast to Grow from $1.07 Billion (2026) to $3.36 Billion by 2031, Profiling IQVIA, Medidata, Tempus AI & 19 Other Key Players",
+   "url": "https://finance.yahoo.com/healthcare/articles/ai-based-patient-recruitment-retention-155000927.html",
+   "date": "2026-12-14",
+   "publisher": "GlobeNewswire",
+   "via": "Yahoo"
+  },
+  {
+   "title": "What Moved Tempus AI Stock On Thursday?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/moved-tempus-ai-stock-thursday-130224984.html",
+   "date": "2026-12-11",
+   "publisher": "Trefis",
+   "via": "Yahoo"
+  },
+  {
+   "title": "What Are Tempus AI Stock Bulls Missing?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/tempus-ai-stock-bulls-missing-111723094.html",
+   "date": "2026-12-11",
+   "publisher": "Trefis",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Tempus AI (TEM) Investors Shrug Off New Launch. Here’s What Happened",
+   "url": "https://finance.yahoo.com/technology/ai/articles/tempus-ai-tem-investors-shrug-025843225.html",
+   "date": "2026-12-11",
+   "publisher": "Insider Monkey",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Is Tempus AI (TEM) A Bargain On Its Arc Launch And Breast Cancer Research?",
+   "url": "https://finance.yahoo.com/healthcare/articles/tempus-ai-tem-bargain-arc-001943087.html",
+   "date": "2026-12-11",
+   "publisher": "Simply Wall St.",
+   "via": "Yahoo"
+  },
+  {
+   "title": "What Could Send Tempus AI Stock Higher From Here?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/could-send-tempus-ai-stock-153101677.html",
+   "date": "2026-12-10",
+   "publisher": "Trefis",
+   "via": "Yahoo"
+  }
+ ],
+ "filings": [
+  {
+   "form": "8-K",
+   "filingDate": "2026-12-01",
+   "reportDate": "2026-11-30",
+   "items": [
+    "2.01",
+    "2.03",
+    "3.03",
+    "7.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "2.01",
+    "2.03",
+    "3.03",
+    "Reg FD 공시",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1717115/000119312526483808/d165481d8k.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-11-25",
+   "reportDate": "2026-11-24",
+   "items": [
+    "1.01",
+    "2.03",
+    "8.01"
+   ],
+   "itemsKo": [
+    "중요 계약 체결",
+    "2.03",
+    "기타 중요사건"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1717115/000119312526478564/d51820d8k.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-11-18",
+   "reportDate": "2026-11-16",
+   "items": [
+    "1.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "중요 계약 체결",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1717115/000119312526466240/d138111d8k.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-11-02",
+   "reportDate": "2026-11-02",
+   "items": [
+    "2.02",
+    "7.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "Reg FD 공시",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1717115/000119312526442619/tem-20261102.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-10-23",
+   "reportDate": "2026-10-23",
+   "items": [
+    "8.01"
+   ],
+   "itemsKo": [
+    "기타 중요사건"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1717115/000119312526429533/d135568d8k.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-07-30",
+   "reportDate": "2026-07-30",
+   "items": [
+    "2.02",
+    "7.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "Reg FD 공시",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1717115/000119312526326083/tem-20260730.htm",
+   "description": "8-K"
+  }
+ ],
+ "financials": null,
+ "krReports": null,
+ "site": {
+  "targetStatus": false,
+  "saleCy": 25.92,
+  "saleNy": 24.37,
+  "epsCy": -84.77,
+  "epsNy": -94.17,
+  "cyTrend": -9.59,
+  "nyTrend": -86.3,
+  "newHigh52": false,
+  "bbCenterBrk5d": true,
+  "fs": {
+   "sale": [
+    36.12,
+    82.98,
+    84.72
+   ],
+   "ni": [
+    "적자확대",
+    "적자확대",
+    "적자확대"
+   ],
+   "opm": null,
+   "updated": "2026-06-12 07:39:19"
+  }
+ }
+}

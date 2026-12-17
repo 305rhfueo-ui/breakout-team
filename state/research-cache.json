@@ -504,8 +504,8 @@
       "count": 19
     },
     "PANW": {
-      "last": "2026-12-11",
-      "count": 20
+      "last": "2026-12-18",
+      "count": 21
     },
     "TWLO": {
       "last": "2026-10-21",
@@ -544,8 +544,8 @@
       "count": 10
     },
     "ATEX": {
-      "last": "2026-12-11",
-      "count": 16
+      "last": "2026-12-18",
+      "count": 17
     },
     "NTRA": {
       "last": "2026-10-21",
@@ -596,8 +596,8 @@
       "count": 7
     },
     "FEIM": {
-      "last": "2026-12-11",
-      "count": 5
+      "last": "2026-12-18",
+      "count": 6
     },
     "AGL": {
       "last": "2026-12-05",
@@ -632,8 +632,8 @@
       "count": 15
     },
     "NBIS": {
-      "last": "2026-12-10",
-      "count": 16
+      "last": "2026-12-18",
+      "count": 17
     },
     "MRVL": {
       "last": "2026-12-17",
@@ -668,8 +668,8 @@
       "count": 15
     },
     "INTC": {
-      "last": "2026-12-02",
-      "count": 12
+      "last": "2026-12-18",
+      "count": 13
     },
     "HNGE": {
       "last": "2026-12-03",
@@ -684,8 +684,8 @@
       "count": 8
     },
     "PLTR": {
-      "last": "2026-12-02",
-      "count": 16
+      "last": "2026-12-18",
+      "count": 17
     },
     "MRNA": {
       "last": "2026-12-16",
@@ -824,8 +824,8 @@
       "count": 4
     },
     "ZS": {
-      "last": "2026-12-11",
-      "count": 8
+      "last": "2026-12-18",
+      "count": 9
     },
     "DUOL": {
       "last": "2026-12-12",
@@ -1148,8 +1148,8 @@
       "count": 1
     },
     "NFEGP": {
-      "last": "2026-12-11",
-      "count": 6
+      "last": "2026-12-18",
+      "count": 7
     },
     "KOD": {
       "last": "2026-12-15",
@@ -1604,8 +1604,8 @@
       "count": 2
     },
     "INSM": {
-      "last": "2026-12-11",
-      "count": 5
+      "last": "2026-12-18",
+      "count": 6
     },
     "DVA": {
       "last": "2026-10-30",
@@ -1780,8 +1780,8 @@
       "count": 1
     },
     "LSCC": {
-      "last": "2026-12-12",
-      "count": 3
+      "last": "2026-12-18",
+      "count": 4
     },
     "ECPG": {
       "last": "2026-11-06",
@@ -1872,8 +1872,8 @@
       "count": 3
     },
     "AVGO": {
-      "last": "2026-12-12",
-      "count": 3
+      "last": "2026-12-18",
+      "count": 4
     },
     "ESAB": {
       "last": "2026-11-17",
@@ -1976,8 +1976,8 @@
       "count": 1
     },
     "MOD": {
-      "last": "2026-12-11",
-      "count": 3
+      "last": "2026-12-18",
+      "count": 4
     },
     "JBSS": {
       "last": "2026-11-14",
@@ -2060,16 +2060,16 @@
       "count": 1
     },
     "GOOGL": {
-      "last": "2026-11-25",
-      "count": 1
+      "last": "2026-12-18",
+      "count": 2
     },
     "GOOG": {
-      "last": "2026-11-25",
-      "count": 1
+      "last": "2026-12-18",
+      "count": 2
     },
     "NVDA": {
-      "last": "2026-11-25",
-      "count": 1
+      "last": "2026-12-18",
+      "count": 2
     },
     "DLTR": {
       "last": "2026-11-26",
@@ -2120,8 +2120,8 @@
       "count": 1
     },
     "AXON": {
-      "last": "2026-12-11",
-      "count": 2
+      "last": "2026-12-18",
+      "count": 3
     },
     "NOVT": {
       "last": "2026-11-27",
@@ -2152,8 +2152,8 @@
       "count": 1
     },
     "PI": {
-      "last": "2026-12-03",
-      "count": 1
+      "last": "2026-12-18",
+      "count": 2
     },
     "WEX": {
       "last": "2026-12-03",
@@ -2188,8 +2188,8 @@
       "count": 1
     },
     "FFIV": {
-      "last": "2026-12-11",
-      "count": 2
+      "last": "2026-12-18",
+      "count": 3
     },
     "IBM": {
       "last": "2026-12-04",
@@ -2232,8 +2232,8 @@
       "count": 1
     },
     "AVAV": {
-      "last": "2026-12-10",
-      "count": 1
+      "last": "2026-12-18",
+      "count": 2
     },
     "UAL": {
       "last": "2026-12-10",
@@ -2286,6 +2286,10 @@
     "TXN": {
       "last": "2026-12-17",
       "count": 1
+    },
+    "ENLT": {
+      "last": "2026-12-18",
+      "count": 1
     }
   },
   "team4": {
@@ -2314,8 +2318,8 @@
       "evid": "659f4239b74d4479"
     },
     "SENEB": {
-      "last": "2026-11-25",
-      "count": 14,
+      "last": "2026-12-18",
+      "count": 15,
       "cat": 6,
       "evid": "05f456d9caa2c265"
     },
@@ -2374,8 +2378,8 @@
       "evid": "77ab2e9b5b461af2"
     },
     "MGRT": {
-      "last": "2026-12-12",
-      "count": 8,
+      "last": "2026-12-18",
+      "count": 9,
       "cat": 6,
       "evid": "b498125263055108"
     },
@@ -2416,10 +2420,10 @@
       "evid": "421ca16f7ddc7b49"
     },
     "MRNA": {
-      "last": "2026-10-23",
-      "count": 4,
-      "cat": 6,
-      "evid": "33252deb32cba367"
+      "last": "2026-12-18",
+      "count": 5,
+      "cat": 2,
+      "evid": "941d83e451ca4a07"
     },
     "EL": {
       "last": "2026-11-20",
@@ -2956,10 +2960,10 @@
       "evid": "f1f47fe7866ad854"
     },
     "FDS": {
-      "last": "2026-12-17",
-      "count": 3,
-      "cat": 6,
-      "evid": "06d54103afb48edf"
+      "last": "2026-12-18",
+      "count": 4,
+      "cat": 1,
+      "evid": "b8240bcfa0ad7fe9"
     },
     "MCK": {
       "last": "2026-10-02",
@@ -3882,10 +3886,10 @@
       "evid": "1328d741aa7bee32"
     },
     "SSNC": {
-      "last": "2026-12-04",
-      "count": 3,
+      "last": "2026-12-18",
+      "count": 4,
       "cat": 6,
-      "evid": "180ccaafef4560e0"
+      "evid": "a06ec54df0a28dc4"
     },
     "BPOP": {
       "last": "2026-10-23",
@@ -4020,10 +4024,10 @@
       "evid": "804a5cfa81805015"
     },
     "KNSL": {
-      "last": "2026-10-24",
-      "count": 1,
-      "cat": 1,
-      "evid": "6bb60e792bf9ed2d"
+      "last": "2026-12-18",
+      "count": 2,
+      "cat": 6,
+      "evid": "21a6d6e0438e6e03"
     },
     "OMC": {
       "last": "2026-10-24",
@@ -4488,10 +4492,10 @@
       "evid": "6fb249633face1d1"
     },
     "CPAY": {
-      "last": "2026-11-21",
-      "count": 4,
-      "cat": 3,
-      "evid": "c9d69ecef7f4a050"
+      "last": "2026-12-18",
+      "count": 5,
+      "cat": 6,
+      "evid": "f51283b268a1e6c6"
     },
     "GPN": {
       "last": "2026-11-21",
@@ -4644,10 +4648,10 @@
       "evid": "8865226c6023da16"
     },
     "TEM": {
-      "last": "2026-11-03",
-      "count": 2,
-      "cat": 1,
-      "evid": "e54825abeced0e4b"
+      "last": "2026-12-18",
+      "count": 3,
+      "cat": 6,
+      "evid": "a1cf59b0f5735d88"
     },
     "SLAB": {
       "last": "2026-12-11",
@@ -4662,10 +4666,10 @@
       "evid": "69f5eb3be21681a3"
     },
     "TXG": {
-      "last": "2026-12-10",
-      "count": 2,
+      "last": "2026-12-18",
+      "count": 3,
       "cat": 6,
-      "evid": "fbdba9d2401ca5d4"
+      "evid": "d69a7b9e038378b6"
     },
     "MGRC": {
       "last": "2026-12-12",
@@ -5658,10 +5662,10 @@
       "evid": "1bdd1ff437d5d7b2"
     },
     "KOD": {
-      "last": "2026-12-17",
-      "count": 3,
+      "last": "2026-12-18",
+      "count": 4,
       "cat": 2,
-      "evid": "b975190e7d43f6cf"
+      "evid": "68afe8fb617d38e9"
     },
     "UAL": {
       "last": "2026-12-12",
@@ -5764,16 +5768,16 @@
       "count": 3
     },
     "Technology|Software - Infrastructure": {
-      "last": "2026-12-15",
-      "count": 13
+      "last": "2026-12-18",
+      "count": 14
     },
     "Healthcare|Diagnostics & Research": {
-      "last": "2026-12-15",
-      "count": 15
+      "last": "2026-12-18",
+      "count": 16
     },
     "Technology|Software - Application": {
-      "last": "2026-12-15",
-      "count": 14
+      "last": "2026-12-18",
+      "count": 15
     },
     "Technology|Semiconductors": {
       "last": "2026-10-15",
@@ -5792,8 +5796,8 @@
       "count": 9
     },
     "Healthcare|Biotechnology": {
-      "last": "2026-12-15",
-      "count": 15
+      "last": "2026-12-18",
+      "count": 16
     },
     "Industrials|Marine Shipping": {
       "last": "2026-10-16",
@@ -5804,16 +5808,16 @@
       "count": 5
     },
     "Healthcare|Medical Care Facilities": {
-      "last": "2026-12-15",
-      "count": 11
+      "last": "2026-12-18",
+      "count": 12
     },
     "Healthcare|Drug Manufacturers - General": {
       "last": "2026-12-05",
       "count": 9
     },
     "Healthcare|Medical Devices": {
-      "last": "2026-12-15",
-      "count": 13
+      "last": "2026-12-18",
+      "count": 14
     },
     "Financial Services|Credit Services": {
       "last": "2026-10-20",
@@ -5824,8 +5828,8 @@
       "count": 9
     },
     "Technology|Information Technology Services": {
-      "last": "2026-12-15",
-      "count": 10
+      "last": "2026-12-18",
+      "count": 11
     },
     "Financial Services|Banks - Regional": {
       "last": "2026-11-25",
@@ -5840,12 +5844,12 @@
       "count": 2
     },
     "Financial Services|Financial Data & Stock Exchanges": {
-      "last": "2026-12-15",
-      "count": 3
+      "last": "2026-12-18",
+      "count": 4
     },
     "Industrials|Consulting Services": {
-      "last": "2026-12-15",
-      "count": 2
+      "last": "2026-12-18",
+      "count": 3
     }
   },
   "team6": {
@@ -6012,8 +6016,8 @@
       "count": 4
     },
     "PLTR": {
-      "last": "2026-12-02",
-      "count": 5
+      "last": "2026-12-18",
+      "count": 6
     },
     "PCVX": {
       "last": "2026-10-10",
@@ -6312,8 +6316,8 @@
       "count": 2
     },
     "WDC": {
-      "last": "2026-12-10",
-      "count": 4
+      "last": "2026-12-18",
+      "count": 5
     },
     "PRAX": {
       "last": "2026-12-16",
@@ -6572,8 +6576,8 @@
       "count": 1
     },
     "AMD": {
-      "last": "2026-12-02",
-      "count": 4
+      "last": "2026-12-18",
+      "count": 5
     },
     "ANET": {
       "last": "2026-12-01",
@@ -6596,8 +6600,8 @@
       "count": 1
     },
     "NBIS": {
-      "last": "2026-12-10",
-      "count": 4
+      "last": "2026-12-18",
+      "count": 5
     },
     "CLS": {
       "last": "2026-12-10",
@@ -6648,8 +6652,8 @@
       "count": 1
     },
     "LRCX": {
-      "last": "2026-12-04",
-      "count": 4
+      "last": "2026-12-18",
+      "count": 5
     },
     "GKOS": {
       "last": "2026-10-30",
@@ -6936,16 +6940,16 @@
       "count": 1
     },
     "INTC": {
-      "last": "2026-12-02",
-      "count": 3
+      "last": "2026-12-18",
+      "count": 4
     },
     "META": {
       "last": "2026-12-12",
       "count": 3
     },
     "AVGO": {
-      "last": "2026-12-02",
-      "count": 2
+      "last": "2026-12-18",
+      "count": 3
     },
     "STX": {
       "last": "2026-12-17",
@@ -7208,20 +7212,20 @@
       "count": 1
     },
     "KYMR": {
-      "last": "2026-11-21",
-      "count": 1
+      "last": "2026-12-18",
+      "count": 2
     },
     "GOOGL": {
-      "last": "2026-11-25",
-      "count": 1
+      "last": "2026-12-18",
+      "count": 2
     },
     "GOOG": {
-      "last": "2026-11-25",
-      "count": 1
+      "last": "2026-12-18",
+      "count": 2
     },
     "NVDA": {
-      "last": "2026-11-25",
-      "count": 1
+      "last": "2026-12-18",
+      "count": 2
     },
     "DLTR": {
       "last": "2026-11-26",
@@ -7304,8 +7308,8 @@
       "count": 1
     },
     "PI": {
-      "last": "2026-12-03",
-      "count": 1
+      "last": "2026-12-18",
+      "count": 2
     },
     "WEX": {
       "last": "2026-12-03",
@@ -7396,8 +7400,8 @@
       "count": 1
     },
     "AVAV": {
-      "last": "2026-12-10",
-      "count": 1
+      "last": "2026-12-18",
+      "count": 2
     },
     "HUT": {
       "last": "2026-12-10",
@@ -7461,6 +7465,10 @@
     },
     "TXN": {
       "last": "2026-12-17",
+      "count": 1
+    },
+    "ENLT": {
+      "last": "2026-12-18",
       "count": 1
     }
   }

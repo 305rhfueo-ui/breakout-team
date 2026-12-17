@@ -2,6 +2,12 @@
  "ticker": "KOD",
  "news": [
   {
+   "title": "Kodiak Sciences Prices Upsized Offering Of $438.3 Mln Of Shares",
+   "url": "https://www.nasdaq.com/articles/kodiak-sciences-prices-upsized-offering-4383-mln-shares",
+   "date": "2026-12-17",
+   "publisher": "RTTNews"
+  },
+  {
    "title": "Kodiak's Keyzelody Meets Phase 3 Endpoints In Macular Edema Study; Stock Up",
    "url": "https://www.nasdaq.com/articles/kodiaks-keyzelody-meets-phase-3-endpoints-macular-edema-study-stock",
    "date": "2026-12-15",
@@ -36,12 +42,6 @@
    "url": "https://www.nasdaq.com/articles/kodiak-sciences-two-wet-amd-treatments-match-aflibercept-phase-iii-study",
    "date": "2026-10-02",
    "publisher": "MarketBeat"
-  },
-  {
-   "title": "Show Me The Money: Kodiak Sciences Shares Deliver More Than 500% Return In Just Over A Year",
-   "url": "https://www.nasdaq.com/articles/show-me-money-kodiak-sciences-shares-deliver-more-500-return-just-over-year",
-   "date": "2026-10-02",
-   "publisher": "RTTNews"
   },
   {
    "title": "Kodiak Sciences Stock Gets A Phase 3 Win For Keyzelody",
@@ -170,7 +170,7 @@
     "analyst": "허혜민",
     "title": "[코디악 사이언시스 (NAS:KOD)] 6개월 지속성으로 높아진 안과 치료의 기준",
     "summary": "- Zenkuda가 습성 황반변성 3상에서 환자 54%에 6개월에 1회 투여하며 아일리아 대비 비열등 입증하며 주가 약 170% 상승- wAMD, 당뇨병망막병증(DR), 망막정맥폐쇄(RVO) 3개 적응증 4Q26 신약 신청(BLA)- 다만 2Q26말 현금은 $125.9M으로 상업화 전 증자 가능성 높음",
-    "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmcqgclimxgqmkgcgxegeq.pdf",
+    "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmcqgclimxgqmkgcgxegel.pdf",
     "pages": "5"
    }
   ]
@@ -180,9 +180,9 @@
   "saleCy": 0,
   "saleNy": 0,
   "epsCy": -6.83,
-  "epsNy": -13.02,
-  "cyTrend": 1.11,
-  "nyTrend": 1.9,
+  "epsNy": -13.65,
+  "cyTrend": -0.14,
+  "nyTrend": -2.77,
   "newHigh52": false,
   "bbCenterBrk5d": false,
   "fs": null

@@ -1,0 +1,292 @@
+{
+ "ticker": "GOOG",
+ "sector": "Communication Services",
+ "industry": "Internet Content & Information",
+ "nameKo": "알파벳 C",
+ "site": {
+  "targetStatus": false,
+  "saleCy": 24.02,
+  "saleNy": 27.76,
+  "epsCy": 19.05,
+  "epsNy": 19.73,
+  "est": {
+   "cyCur": 12.86955,
+   "cy30": 12.87455,
+   "nyCur": 15.40919,
+   "ny30": 15.54614
+  },
+  "newHigh52": false,
+  "bbCenterBrk5d": false,
+  "fs": {
+   "sale": [
+    24.23,
+    21.79,
+    17.99
+   ],
+   "ni": [
+    297.6,
+    81.18,
+    29.84
+   ],
+   "opm": [
+    34.03,
+    36.12,
+    31.57
+   ],
+   "updated": "2026-09-08 09:54:59"
+  },
+  "qualifiedBy": [],
+  "top2Since": {
+   "m1": null,
+   "m3": null,
+   "m6": null
+  },
+  "top2Streak": {
+   "m1": 0,
+   "m3": 0,
+   "m6": 0
+  }
+ },
+ "detail": {
+  "fetchedAt": "2026-12-18",
+  "nameKo": "알파벳 C",
+  "nameEn": "ALPHABET INC",
+  "financials": {
+   "profitLabel": "영업이익",
+   "marginLabel": "영업이익률",
+   "unit": "USD",
+   "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001652044&type=10-Q",
+   "quarters": [
+    {
+     "periodEnd": "2026-09-30",
+     "derived": false,
+     "revenue": 127577000000,
+     "profit": 40576000000,
+     "netIncome": 26468000000,
+     "margin": 31.8,
+     "yoy": {
+      "revenue": 24.7,
+      "profit": 29.9,
+      "netIncome": -24.3,
+      "priorEnd": "2025-09-30"
+     }
+    },
+    {
+     "periodEnd": "2026-06-30",
+     "derived": false,
+     "revenue": 119796000000,
+     "profit": 40770000000,
+     "netIncome": 112193000000,
+     "margin": 34,
+     "yoy": {
+      "revenue": 24.2,
+      "profit": 30.4,
+      "netIncome": 297.9,
+      "priorEnd": "2025-06-30"
+     }
+    },
+    {
+     "periodEnd": "2026-03-31",
+     "derived": false,
+     "revenue": 109896000000,
+     "profit": 39696000000,
+     "netIncome": 62578000000,
+     "margin": 36.1,
+     "yoy": {
+      "revenue": 21.8,
+      "profit": 29.7,
+      "netIncome": 81.2,
+      "priorEnd": "2025-03-31"
+     }
+    },
+    {
+     "periodEnd": "2025-12-31",
+     "derived": true,
+     "revenue": 113829000000,
+     "profit": 35934000000,
+     "netIncome": 34455000000,
+     "margin": 31.6,
+     "yoy": {
+      "revenue": 18,
+      "profit": 16,
+      "netIncome": 29.8,
+      "priorEnd": "2024-12-31"
+     }
+    }
+   ]
+  },
+  "news": {
+   "items": [
+    {
+     "title": "Here's Why Alphabet Shares Moved Higher Today",
+     "url": "https://www.nasdaq.com/articles/heres-why-alphabet-shares-moved-higher-today",
+     "date": "2026-12-17",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "Alphabet Just Unleashed New Gemini Minis -- Here's What It Means for Its Enterprise AI Push",
+     "url": "https://www.nasdaq.com/articles/alphabet-just-unleashed-new-gemini-minis-heres-what-it-means-its-enterprise-ai-push",
+     "date": "2026-12-17",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "Alphabet Stock Is Down 30% From Its High. Here's What I'm Doing Before 2027.",
+     "url": "https://www.nasdaq.com/articles/alphabet-stock-down-30-its-high-heres-what-im-doing-2027",
+     "date": "2026-12-17",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "Alphabet Inc. (GOOG) Outperforms Broader Market: What You Need to Know",
+     "url": "https://www.nasdaq.com/articles/alphabet-inc-goog-outperforms-broader-market-what-you-need-know",
+     "date": "2026-12-16",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Alphabet Just Landed Its First On-Site Quantum Computer Customer. Here's Why That Matters for Investors in This Market Sell-Off.",
+     "url": "https://www.nasdaq.com/articles/alphabet-just-landed-its-first-site-quantum-computer-customer-heres-why-matters-investors",
+     "date": "2026-12-16",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "Why Berkshire Hathaway Owns Alphabet, and Whether You Should, Too",
+     "url": "https://www.nasdaq.com/articles/why-berkshire-hathaway-owns-alphabet-and-whether-you-should-too",
+     "date": "2026-12-15",
+     "publisher": "The Motley Fool"
+    }
+   ]
+  },
+  "filings": [
+   {
+    "form": "8-K",
+    "filingDate": "2026-11-24",
+    "itemsKo": [
+     "기타 중요사건",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526475973/d91615d8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-11-05",
+    "itemsKo": [
+     "기타 중요사건",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526449835/d174184d8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-10-28",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/goog-20261028.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-08-10",
+    "itemsKo": [
+     "기타 중요사건",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526342390/d171253d8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-07-22",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000066/goog-20260722.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-06-11",
+    "itemsKo": [
+     "임원 변동",
+     "주주총회 표결",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526267578/d57679d8k.htm"
+   }
+  ],
+  "krReports": {
+   "total": 0,
+   "reports": []
+  }
+ },
+ "cnbc": [
+  {
+   "title": "Google launches its most powerful cyber AI model as hacking risks increase",
+   "url": "https://www.cnbc.com/2026/12/16/google-gemini-titanium-cybersecurity-ai-wiz.html",
+   "date": "2026-12-16",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by states over safety concerns",
+   "url": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html",
+   "date": "2026-12-16",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Thursday, December 17, 2026: Cramer is optimistic this tech stock will rise after a punishing quarter",
+   "url": "https://www.cnbc.com/investingclub/video/2026/12/17/thursday-december-17-2026-cramer-is-optimistic-this-tech-stock-will-rise-after-a-punishing-quarter.html",
+   "date": "2026-12-17",
+   "publisher": "CNBC",
+   "kind": "video"
+  },
+  {
+   "title": "Google to pay $1B to settle FTC claim",
+   "url": "https://www.cnbc.com/video/2026/12/17/google-to-pay-1b-to-settle-ftc-claim.html",
+   "date": "2026-12-17",
+   "publisher": "CNBC",
+   "kind": "video"
+  },
+  {
+   "title": "HundredX CEO Rob Pace talks consumer AI adoption trends",
+   "url": "https://www.cnbc.com/investingclub/video/2026/12/16/hundredx-ceo-rob-pace-talks-consumer-ai-adoption-trends.html",
+   "date": "2026-12-16",
+   "publisher": "CNBC",
+   "kind": "video"
+  },
+  {
+   "title": "Google says its latest cyber model outperforms competition from Anthropic and OpenAI",
+   "url": "https://www.cnbc.com/video/2026/12/16/google-says-its-latest-cyber-model-outperforms-competition-from-anthropic-and-openai.html",
+   "date": "2026-12-16",
+   "publisher": "CNBC",
+   "kind": "video"
+  }
+ ],
+ "kis": {
+  "ticker": "GOOG",
+  "fetchedAt": "2026-12-18",
+  "source": "한국투자증권 Open API",
+  "per": 14.28,
+  "pbr": 5.1,
+  "eps": 19.15,
+  "bps": 53.65,
+  "shares": 5527000000,
+  "marketCapM": 1511835,
+  "high52": 403.6491,
+  "high52Date": "2026-05-18",
+  "low52": 255.8254,
+  "low52Date": "2026-12-16",
+  "last": 273.5363,
+  "prevClose": 261.96,
+  "nameKo": "알파벳 C",
+  "nameEn": "ALPHABET INC",
+  "listedOn": null,
+  "exchange": "나스닥",
+  "listedShares": 5527000000
+ }
+}

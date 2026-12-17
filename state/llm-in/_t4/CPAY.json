@@ -1,0 +1,217 @@
+{
+ "ticker": "CPAY",
+ "news": [
+  {
+   "title": "Corpay (CPAY) Up 3.7% Since Last Earnings Report: Can It Continue?",
+   "url": "https://www.nasdaq.com/articles/corpay-cpay-37-last-earnings-report-can-it-continue",
+   "date": "2026-12-04",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "What Corpay (CPAY) Said on Its Q3 Earnings Call",
+   "url": "https://www.nasdaq.com/articles/what-corpay-cpay-said-its-q3-earnings-call",
+   "date": "2026-11-11",
+   "publisher": "MarketBeat"
+  },
+  {
+   "title": "Corpay (CPAY) Q3 2026 Earnings Call Transcript",
+   "url": "https://www.nasdaq.com/articles/corpay-cpay-q3-2026-earnings-call-transcript",
+   "date": "2026-11-05",
+   "publisher": "The Motley Fool"
+  },
+  {
+   "title": "Fintech Stock Corpay Nears Buy Point As Corporate Payments Drive Growth",
+   "url": "https://finance.yahoo.com/m/f630f036-060c-3993-adec-a7f90b518f69/fintech-stock-corpay-nears.html",
+   "date": "2026-12-17",
+   "publisher": "Investor's Business Daily",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Corpay Extends International Payments Partnership With WTA",
+   "url": "https://finance.yahoo.com/markets/currencies/articles/corpay-extends-international-payments-partnership-214345027.html",
+   "date": "2026-12-16",
+   "publisher": "MT Newswires",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Corpay Cross-Border and WTA Extend Exclusive Partnership",
+   "url": "https://finance.yahoo.com/markets/currencies/articles/corpay-cross-border-wta-extend-210800937.html",
+   "date": "2026-12-16",
+   "publisher": "Business Wire",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Rothschild & Co Redburn Initiates Corpay at Buy With $586 Price Target",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/rothschild-co-redburn-initiates-corpay-103222959.html",
+   "date": "2026-12-16",
+   "publisher": "MT Newswires",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Comdata Launches Fueling Performance™ by Novil to Give Fleets Control Over Fuel Cost Per Mile",
+   "url": "https://finance.yahoo.com/technology/ai/articles/comdata-launches-fueling-performance-novil-154800447.html",
+   "date": "2026-12-15",
+   "publisher": "Business Wire",
+   "via": "Yahoo"
+  },
+  {
+   "title": "BMO Capital Initiates Coverage on Corpay With Outperform Rating, $551 Price Target",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/bmo-capital-initiates-coverage-corpay-122129149.html",
+   "date": "2026-12-11",
+   "publisher": "MT Newswires",
+   "via": "Yahoo"
+  },
+  {
+   "title": "BofA Securities Adjusts Price Target on Corpay to $528 From $462, Maintains Buy Rating",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/bofa-securities-adjusts-price-target-152008000.html",
+   "date": "2026-12-10",
+   "publisher": "MT Newswires",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Verifone and Comdata Extend Strategic Partnership to Expand Integrated Fleet Payments for Commercial Drivers",
+   "url": "https://finance.yahoo.com/small-business/articles/verifone-comdata-extend-strategic-partnership-140200618.html",
+   "date": "2026-12-10",
+   "publisher": "PR Newswire",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Corpay Raised The Bar; Does Its Chart Agree?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/corpay-raised-bar-does-chart-123151694.html",
+   "date": "2026-12-09",
+   "publisher": "Trefis",
+   "via": "Yahoo"
+  }
+ ],
+ "filings": [
+  {
+   "form": "8-K",
+   "filingDate": "2026-11-20",
+   "reportDate": "2026-11-19",
+   "items": [
+    "7.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "Reg FD 공시",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1175454/000117545426000066/flt-20261119.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-11-04",
+   "reportDate": "2026-11-04",
+   "items": [
+    "2.02",
+    "7.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "Reg FD 공시",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1175454/000117545426000054/flt-20261104.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-08-05",
+   "reportDate": "2026-08-05",
+   "items": [
+    "2.02",
+    "7.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "Reg FD 공시",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1175454/000117545426000045/flt-20260805.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-07-24",
+   "reportDate": "2026-07-22",
+   "items": [
+    "5.02"
+   ],
+   "itemsKo": [
+    "임원 변동"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1175454/000117545426000042/flt-20260722.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-05-22",
+   "reportDate": "2026-05-21",
+   "items": [
+    "1.01",
+    "7.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "중요 계약 체결",
+    "Reg FD 공시",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1175454/000117545426000040/flt-20260521.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-05-12",
+   "reportDate": "2026-05-12",
+   "items": [
+    "7.01"
+   ],
+   "itemsKo": [
+    "Reg FD 공시"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1175454/000117545426000036/flt-20260512.htm",
+   "description": "8-K"
+  }
+ ],
+ "financials": null,
+ "krReports": null,
+ "site": {
+  "targetStatus": false,
+  "saleCy": 18.27,
+  "saleNy": 8.09,
+  "epsCy": 30.94,
+  "epsNy": 13.72,
+  "cyTrend": -0.02,
+  "nyTrend": 0.01,
+  "newHigh52": false,
+  "bbCenterBrk5d": true,
+  "fs": {
+   "sale": [
+    21.49,
+    25.39,
+    20.67
+   ],
+   "ni": [
+    -13.62,
+    42.7,
+    6.93
+   ],
+   "opm": [
+    35.28,
+    50.45,
+    45.22
+   ],
+   "updated": "2026-09-07 07:02:36"
+  }
+ }
+}

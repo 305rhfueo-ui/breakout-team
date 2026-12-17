@@ -1,850 +1,362 @@
 {
- "date": "2026-12-17",
- "team": 4,
- "items": [
-  {
-   "ticker": "ORKA",
-   "category": 2,
-   "claims": [
+  "date": "2026-12-18",
+  "team": 4,
+  "items": [
     {
-     "id": "c1",
-     "statement": "12월 14일 회사가 건선 임상 2a상에서 연 1회 투여 데이터를 내놓았고, 2027년 1분기 3상 시작을 목표로 밝혔다.",
-     "evidence_level": "sourced",
-     "sources": [
-      {
-       "title": "Oruka Therapeutics (ORKA) Targets Q1 2027 Phase 3 Start After Positive ORKA-001 Results",
-       "publisher": "RTTNews (Nasdaq)",
-       "url": "https://www.nasdaq.com/articles/oruka-therapeutics-orka-targets-q1-2027-phase-3-start-after-positive-orka-001-results",
-       "date": "2026-12-14",
-       "quote": "Oruka Therapeutics (ORKA) Targets Q1 2027 Phase 3 Start After Positive ORKA-001 Results"
-      }
-     ]
-    },
-    {
-     "id": "c2",
-     "statement": "데이터 직후 5억 달러 규모 공모를 제안했고, 12월 16일 8억 달러, 주당 100달러로 확대해 가격을 확정했다.",
-     "evidence_level": "sourced",
-     "sources": [
-      {
-       "title": "Oruka Therapeutics (ORKA) Prices Upsized $800 Mln Public Offering At $100/Shr",
-       "publisher": "RTTNews (Nasdaq)",
-       "url": "https://www.nasdaq.com/articles/oruka-therapeutics-orka-prices-upsized-800-mln-public-offering-100-shr",
-       "date": "2026-12-16",
-       "quote": "Oruka Therapeutics (ORKA) Prices Upsized $800 Mln Public Offering At $100/Shr"
-      }
-     ]
-    },
-    {
-     "id": "c3",
-     "statement": "공모가 확대 가격에 마무리된 12월 16일 주가가 약 15% 올랐다는 보도가 있다. 자금 확보로 3상 진행 부담이 줄었다는 해석이다.",
-     "evidence_level": "sourced",
-     "sources": [
-      {
-       "title": "Oruka Therapeutics Soars 15% as “Upsized” $800 Million Offering Prices at $100",
-       "publisher": "TIKR (Yahoo Finance)",
-       "url": "https://finance.yahoo.com/healthcare/articles/oruka-therapeutics-soars-15-upsized-162229361.html",
-       "date": "2026-12-16",
-       "quote": "Oruka Therapeutics Soars 15% as “Upsized” $800 Million Offering Prices at $100"
-      }
-     ]
-    }
-   ],
-   "company": "Oruka Therapeutics는 건선 등 면역 질환 치료제를 개발하는 바이오 기업으로, 아직 매출이 없다. 핵심 후보물질 ORKA-001은 투여 간격이 긴 주사제다.",
-   "volumeExplanation": "12월 14일 건선 임상에서 연 1회 투여 가능성을 보인 데이터가 나왔고, 이어 5억 달러 공모가 8억 달러로 늘어 주당 100달러에 확정됐다. 임상 호재와 대규모 자금 조달이 겹치며 거래량이 평소의 4배 넘게 늘었다.",
-   "confidence": "medium",
-   "factcheck": {
-    "verdict": "pass",
-    "removed": [],
-    "reason": ""
-   },
-   "categoryName": "바이오·FDA·임상",
-   "isHighlight": false
-  },
-  {
-   "ticker": "PRAX",
-   "category": 2,
-   "claims": [
-    {
-     "id": "c1",
-     "statement": "미국 FDA가 Praxis의 희귀 뇌전증 치료제 렐루트리진 신약 신청에 보완 요구서(CRL, 승인 보류 통지)를 보냈다. 핵심 임상(EMBOLD)이 충분히 통제된 시험으로 인정되기 어렵다는 이유다.",
-     "evidence_level": "sourced",
-     "sources": [
-      {
-       "title": "Praxis Precision Medicines 8-K (2026-12-15 보고)",
-       "publisher": "SEC EDGAR",
-       "url": "https://www.sec.gov/Archives/edgar/data/1689548/000168954826000099/prax-20261215.htm",
-       "date": "2026-12-16",
-       "quote": "The FDA has issued a complete response letter for the relutrigine NDA for SCN2A and SCN8A DEEs"
-      }
-     ]
-    },
-    {
-     "id": "c2",
-     "statement": "회사는 FDA 지적에 동의하지 않고 협의하겠다고 밝혔다. 안전성·제조 문제는 없었고, 후속 임상(EMERALD) 결과가 재신청 근거가 될 수 있으며 결과는 2027년 1분기 공개 예정이다.",
-     "evidence_level": "sourced",
-     "sources": [
-      {
-       "title": "Praxis Precision Medicines 8-K (2026-12-15 보고)",
-       "publisher": "SEC EDGAR",
-       "url": "https://www.sec.gov/Archives/edgar/data/1689548/000168954826000099/prax-20261215.htm",
-       "date": "2026-12-16",
-       "quote": "the EMERALD study might be able to serve as such evidence upon resubmission"
-      }
-     ]
-    },
-    {
-     "id": "c3",
-     "statement": "CRL 발표 당일 주가가 하락했고 증권사들이 다른 후보물질(울릭사칼타마이드) 전망과 목표주가를 놓고 잇따라 의견을 냈다.",
-     "evidence_level": "sourced",
-     "sources": [
-      {
-       "title": "Praxis Precision Medicines Stocks Fall 6.7% After FDA Rejects Epilepsy Drug Application",
-       "publisher": "GuruFocus.com (Yahoo Finance)",
-       "url": "https://finance.yahoo.com/healthcare/articles/praxis-precision-medicines-stocks-fall-192007156.html",
-       "date": "2026-12-16",
-       "quote": "Praxis Precision Medicines Stocks Fall 6.7% After FDA Rejects Epilepsy Drug Application"
-      }
-     ]
-    }
-   ],
-   "company": "Praxis Precision Medicines는 뇌전증 등 중추신경계 질환 신약을 개발하는 바이오 기업이다. 아직 제품 매출이 없고 임상 결과와 FDA 결정이 주가를 좌우한다.",
-   "volumeExplanation": "12월 15일 FDA가 렐루트리진 신약 신청에 승인 보류(CRL)를 통보했고 회사가 12월 16일 공시했다. 승인 시점이 1년 가까이 늦어질 수 있다는 평가에 주가가 흔들리며 매매가 몰린 것으로 보인다.",
-   "confidence": "medium",
-   "factcheck": {
-    "verdict": "pass",
-    "removed": [],
-    "reason": ""
-   },
-   "categoryName": "바이오·FDA·임상",
-   "isHighlight": false
-  },
-  {
-   "ticker": "KOD",
-   "category": 2,
-   "claims": [
-    {
-     "id": "c1",
-     "statement": "12월 15일 Kodiak의 Keyzelody가 황반부종 3상 시험에서 목표를 달성했다고 발표했고 주가가 올랐다.",
-     "evidence_level": "sourced",
-     "sources": [
-      {
-       "title": "Kodiak's Keyzelody Meets Phase 3 Endpoints In Macular Edema Study; Stock Up",
-       "publisher": "RTTNews (Nasdaq)",
-       "url": "https://www.nasdaq.com/articles/kodiaks-keyzelody-meets-phase-3-endpoints-macular-edema-study-stock",
-       "date": "2026-12-15",
-       "quote": "Kodiak's Keyzelody Meets Phase 3 Endpoints In Macular Edema Study; Stock Up"
-      }
-     ]
-    }
-   ],
-   "company": "Kodiak Sciences는 망막 질환(황반변성 등) 치료제를 개발하는 바이오 기업으로, 아직 제품 매출이 없다. 시가총액은 약 77.6억 달러다.",
-   "volumeExplanation": "12월 15일 황반부종 3상 시험 성공 발표로 주가가 오르며 거래량이 평소의 3배로 늘었다.",
-   "confidence": "medium",
-   "factcheck": {
-    "verdict": "partial",
-    "removed": [
-     "c2"
-    ],
-    "reason": "c2 근거(2026-09-30 보고서)가 3개월 전이고 원문 미열람으로 현재 유효성 불명확",
-    "narrativeFixed": true
-   },
-   "volumeExplanationOriginal": "12월 15일 황반부종 3상 시험 성공 발표로 주가가 오르며 거래량이 평소의 3배로 늘었다. 이 발표로 이후 신약 허가 신청 기대가 커졌다. 다만 원문 본문은 열지 못해 세부 수치는 확인하지 못했다.",
-   "categoryName": "바이오·FDA·임상",
-   "isHighlight": false
-  },
-  {
-   "ticker": "HEI",
-   "category": 1,
-   "claims": [
-    {
-     "id": "c1",
-     "statement": "HEICO가 12월 15일 분기 실적을 발표했고, 이익과 매출 모두 증권사 예상치를 웃돌았다.",
-     "evidence_level": "sourced",
-     "sources": [
-      {
-       "title": "Heico Corporation (HEI) Beats Q4 Earnings and Revenue Estimates",
-       "publisher": "Zacks (Nasdaq)",
-       "url": "https://www.nasdaq.com/articles/heico-corporation-hei-beats-q4-earnings-and-revenue-estimates",
-       "date": "2026-12-15",
-       "quote": "Heico Corporation (HEI) Beats Q4 Earnings and Revenue Estimates"
-      }
-     ]
-    },
-    {
-     "id": "c2",
-     "statement": "같은 날 회사가 SEC에 실적 발표 8-K를 제출했다.",
-     "evidence_level": "sourced",
-     "sources": [
-      {
-       "title": "HEICO 8-K (Item 2.02 실적 발표)",
-       "publisher": "SEC EDGAR",
-       "url": "https://www.sec.gov/Archives/edgar/data/46619/000004661926000023/hei-20261215.htm",
-       "date": "2026-12-15",
-       "quote": "8-K 2026-12-15 items 2.02, 9.01 (실적 발표, 재무제표·첨부)"
-      }
-     ]
-    }
-   ],
-   "company": "HEICO는 항공기 교체 부품과 전자·방산 부품을 만들어 파는 회사다. 항공 애프터마켓(운항 중인 항공기의 정비·부품 시장)이 주 수입원이다.",
-   "volumeExplanation": "12월 15일 분기 실적이 예상치를 넘겼고, 이후 주가가 밀리며 이틀째 매매가 몰렸다. 실적 발표 뒤 평가가 엇갈리면서 거래량이 평소의 2.4배로 늘었다.",
-   "confidence": "medium",
-   "factcheck": {
-    "verdict": "partial",
-    "removed": [
-     "c3"
-    ],
-    "reason": "c3의 '의료 영상 부품 업체 인수' 사항이 출처 title/quote에 없음"
-   },
-   "categoryName": "어닝 서프라이즈/가이던스 상향",
-   "isHighlight": true
-  },
-  {
-   "ticker": "PVLA",
-   "category": 2,
-   "claims": [
-    {
-     "id": "c1",
-     "statement": "FDA가 QTORIN rapamycin 신약 심사를 우선 심사로 받아들였고, 결정 시점은 2027년 2월입니다.",
-     "evidence_level": "sourced",
-     "sources": [
-      {
-       "title": "Palvella Gets FDA Priority Review For QTORIN Rapamycin; Decision Expected In February 2027; Stock Up",
-       "publisher": "RTTNews (Nasdaq)",
-       "url": "https://www.nasdaq.com/articles/palvella-gets-fda-priority-review-qtorin-rapamycin-decision-expected-february-2027-stock",
-       "date": "2026-10-28",
-       "quote": "Palvella Gets FDA Priority Review For QTORIN Rapamycin; Decision Expected In February 2027; Stock Up"
-      }
-     ]
-    },
-    {
-     "id": "c2",
-     "statement": "12월 10일 QTORIN rapamycin을 표피 모반(피부 반점 질환)으로 넓히는 개발 계획을 냈고, 12월 15일에는 정맥 기형 3상 시험의 첫 환자 투약을 알렸습니다.",
-     "evidence_level": "sourced",
-     "sources": [
-      {
-       "title": "Palvella Therapeutics (PVLA) Expands QTORIN Rapamycin Development Into Epidermal Nevi",
-       "publisher": "RTTNews (Nasdaq)",
-       "url": "https://www.nasdaq.com/articles/palvella-therapeutics-pvla-expands-qtorin-rapamycin-development-epidermal-nevi",
-       "date": "2026-12-10",
-       "quote": "Palvella Therapeutics (PVLA) Expands QTORIN Rapamycin Development Into Epidermal Nevi"
+      "ticker": "MGRT",
+      "category": 6,
+      "claims": [
+        {
+          "id": "c1",
+          "statement": "근거 없음",
+          "evidence_level": "no_source",
+          "sources": []
+        }
+      ],
+      "company": "Mega Fortune Company는 2025년 7월 나스닥에 상장한 소형 IT 서비스 회사입니다. 직원 17명 규모이고 거래가 얇은 종목입니다.",
+      "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다.",
+      "confidence": "low",
+      "factcheck": {
+        "verdict": "pass",
+        "removed": [],
+        "reason": ""
       },
-      {
-       "title": "Palvella Therapeutics Announces First Patient Dosed in Phase 3 VIRTA Trial of QTORIN™ Rapamycin in Cutaneous Venous Malformations",
-       "publisher": "GlobeNewswire (Yahoo)",
-       "url": "https://finance.yahoo.com/healthcare/articles/palvella-therapeutics-announces-first-patient-123000044.html",
-       "date": "2026-12-15",
-       "quote": "Palvella Therapeutics Announces First Patient Dosed in Phase 3 VIRTA Trial of QTORIN™ Rapamycin in Cutaneous Venous Malformations"
-      }
-     ]
-    }
-   ],
-   "company": "Palvella는 희귀 피부 질환용 외용 치료제 QTORIN rapamycin을 개발하는 임상 단계 바이오 기업입니다. 아직 매출이 없고 신약 승인과 출시가 기업 가치의 핵심입니다.",
-   "volumeExplanation": "12월 17일 당일에 새로 나온 단독 재료는 확인되지 않았습니다. 2월 FDA 결정을 앞두고 12월 10일 적응증 확대, 15일 3상 첫 환자 투약 소식이 이어져 관심이 몰린 것으로 보입니다.",
-   "confidence": "low",
-   "factcheck": {
-    "verdict": "pass",
-    "removed": [],
-    "reason": ""
-   },
-   "categoryName": "바이오·FDA·임상",
-   "isHighlight": false
-  },
-  {
-   "ticker": "NDSN",
-   "category": 1,
-   "claims": [
-    {
-     "id": "c1",
-     "statement": "12월 15일 장 마감 후 분기 실적(8-K 실적 발표 항목)을 냈고, 매출과 주당순이익 모두 증권사 예상치를 웃돌았다.",
-     "evidence_level": "sourced",
-     "sources": [
-      {
-       "title": "Nordson (NDSN) Q4 Earnings and Revenues Beat Estimates",
-       "publisher": "Zacks (Nasdaq)",
-       "url": "https://www.nasdaq.com/articles/nordson-ndsn-q4-earnings-and-revenues-beat-estimates",
-       "date": "2026-12-15",
-       "quote": "Nordson (NDSN) Q4 Earnings and Revenues Beat Estimates"
-      }
-     ]
+      "categoryName": "암묵적(뉴스 없는 이상거래량)",
+      "isHighlight": false
     },
     {
-     "id": "c2",
-     "statement": "분기 매출이 8억 4,800만 달러로 역대 최대를 기록했다.",
-     "evidence_level": "sourced",
-     "sources": [
-      {
-       "title": "Nordson Corp (NDSN) (Q4 2026) Earnings Call Highlights: Record Quarterly Sales of $848 Million ...",
-       "publisher": "GuruFocus.com (Yahoo)",
-       "url": "https://finance.yahoo.com/markets/stocks/articles/nordson-corp-ndsn-q4-2026-152027807.html",
-       "date": "2026-12-16",
-       "quote": "Nordson Corp (NDSN) (Q4 2026) Earnings Call Highlights: Record Quarterly Sales of $848 Million ..."
-      }
-     ]
-    },
-    {
-     "id": "c3",
-     "statement": "실적 발표 직후 시간외에서 주가가 올랐고, 회사가 향후 전망도 함께 냈다.",
-     "evidence_level": "sourced",
-     "sources": [
-      {
-       "title": "Nordson beats Q4 estimates, stock rises after-hours",
-       "publisher": "Investing.com (Yahoo)",
-       "url": "https://finance.yahoo.com/markets/stocks/articles/nordson-beats-q4-estimates-stock-224208827.html",
-       "date": "2026-12-15",
-       "quote": "Nordson beats Q4 estimates, stock rises after-hours"
+      "ticker": "MRNA",
+      "category": 2,
+      "company": "모더나는 mRNA 기술로 코로나19·독감 백신을 팔아 돈을 벌고, 머크와 함께 암 백신을 개발하고 있습니다. 올해 3분기 매출은 13.1억 달러로 1년 전보다 29.2% 늘었습니다.",
+      "volumeExplanation": "12월 17일 머크와 공동 개발하는 암 백신이 방광암 2상 시험에서 중간 목표를 달성했다고 알려지며 주가가 급등했고, 거래량이 평소의 3.8배로 늘었습니다. 흑색종에 이어 다른 암종에서도 효과가 나타났다는 기대가 매수세를 불렀습니다.",
+      "claims": [
+        {
+          "id": "c1",
+          "statement": "12월 17일 머크와 모더나의 암 백신이 방광암 2상 시험에서 중간 효능 목표를 충족했고, 주가가 크게 올랐다.",
+          "evidence_level": "sourced",
+          "sources": [
+            {
+              "title": "Merck (MRK) And Moderna (MRNA) Report No New Safety Signals In Positive Phase 2 Cancer Trial",
+              "publisher": "RTTNews",
+              "url": "https://www.nasdaq.com/articles/merck-mrk-and-moderna-mrna-report-no-new-safety-signals-positive-phase-2-cancer-trial",
+              "date": "2026-12-17",
+              "quote": "Merck (MRK) And Moderna (MRNA) Report No New Safety Signals In Positive Phase 2 Cancer Trial"
+            },
+            {
+              "title": "Moderna Rockets on a Win Against Bladder Cancer",
+              "publisher": "The Motley Fool",
+              "url": "https://www.nasdaq.com/articles/moderna-rockets-win-against-bladder-cancer",
+              "date": "2026-12-17",
+              "quote": "Moderna Rockets on a Win Against Bladder Cancer"
+            }
+          ]
+        },
+        {
+          "id": "c2",
+          "statement": "흑색종에 이어 다른 암종에서도 효과를 보인 첫 사례여서 암 백신 사업 확장 기대가 커졌다.",
+          "evidence_level": "sourced",
+          "sources": [
+            {
+              "title": "Moderna Soars 14% on Vaccine Data: CEO Hails Promise “For the First Time in Another Tumor Type”",
+              "publisher": "TIKR",
+              "url": "https://finance.yahoo.com/healthcare/articles/moderna-soars-14-vaccine-data-143312726.html",
+              "date": "2026-12-17",
+              "quote": "Moderna Soars 14% on Vaccine Data: CEO Hails Promise “For the First Time in Another Tumor Type”"
+            }
+          ]
+        },
+        {
+          "id": "c3",
+          "statement": "일부 증권가는 중간 데이터가 불분명해 급등이 꺼질 수 있다고 본다. 최종 데이터에서 효과가 확인되는지가 이 이야기의 성패를 가른다.",
+          "evidence_level": "sourced",
+          "sources": [
+            {
+              "title": "UBS desk expects Moderna squeeze to fade on unclear interim data",
+              "publisher": "Investing.com",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/ubs-desk-expects-moderna-squeeze-142015549.html",
+              "date": "2026-12-17",
+              "quote": "UBS desk expects Moderna squeeze to fade on unclear interim data"
+            }
+          ]
+        }
+      ],
+      "confidence": "medium",
+      "factcheck": {
+        "verdict": "pass",
+        "removed": [],
+        "reason": ""
       },
-      {
-       "title": "Nordson Fiscal Q4 Adjusted Earnings, Revenue Rise; Issues Outlook",
-       "publisher": "MT Newswires (Yahoo)",
-       "url": "https://finance.yahoo.com/markets/stocks/articles/nordson-fiscal-q4-adjusted-earnings-213955010.html",
-       "date": "2026-12-15",
-       "quote": "Nordson Fiscal Q4 Adjusted Earnings, Revenue Rise; Issues Outlook"
-      }
-     ]
-    }
-   ],
-   "company": "Nordson은 접착제 분사·정밀 유체 제어 장비와 전자·의료용 검사·분배 시스템을 만들어 파는 산업 기계 회사다. 장비와 소모품·부품 판매로 돈을 번다.",
-   "volumeExplanation": "12월 15일 장 마감 후 낸 분기 실적이 예상치를 넘었고 분기 매출은 역대 최대였다. 시간외 주가가 올랐고 이튿날 거래량이 평소의 2배 넘게 늘었다.",
-   "confidence": "medium",
-   "factcheck": {
-    "verdict": "pass",
-    "removed": [],
-    "reason": ""
-   },
-   "categoryName": "어닝 서프라이즈/가이던스 상향",
-   "isHighlight": true
-  },
-  {
-   "ticker": "ACN",
-   "category": 1,
-   "claims": [
-    {
-     "id": "c1",
-     "statement": "액센츄어가 12월 17일 오전 장 시작 전에 2027 회계연도 1분기 실적을 발표하고 콘퍼런스콜을 열었다.",
-     "evidence_level": "sourced",
-     "sources": [
-      {
-       "title": "Accenture to Announce First-Quarter Fiscal 2027 Results",
-       "publisher": "Accenture Newsroom",
-       "url": "https://newsroom.accenture.com/news/2026/accenture-to-announce-first-quarter-fiscal-2027-results",
-       "date": "2026-12-01",
-       "quote": "Accenture will host a conference call at 8:00 a.m. ET on Thursday, December 17, 2026, to discuss its first-quarter fiscal 2027 financial results."
-      }
-     ]
-    }
-   ],
-   "company": "액센츄어는 기업에 컨설팅, IT 서비스, 아웃소싱을 제공하고 수수료로 돈을 번다. 분기 매출은 약 187억 달러 규모다.",
-   "volumeExplanation": "12월 17일은 액센츄어의 1분기 실적 발표일이어서 발표 전후로 거래가 몰렸다. 실제 실적 수치는 확인하지 못했고, 변동성이 올라가며 거래 활동이 늘었다고 볼 수 있다.",
-   "confidence": "low",
-   "factcheck": {
-    "verdict": "partial",
-    "removed": [
-     "c2"
-    ],
-    "reason": "c2의 '약 9% 주가 변동' 숫자가 제공된 출처 텍스트(제목만 있고 본문 없음)에 없어 검증 불가",
-    "narrativeFixed": true
-   },
-   "volumeExplanationOriginal": "12월 17일은 액센츄어의 1분기 실적 발표일이어서 발표 전후로 거래가 몰렸다. 실제 실적 수치는 확인하지 못했고, 시장이 약 9% 변동을 예상한 만큼 결과가 맞는지 확인하는 매매가 늘었다고 볼 수 있다.",
-   "categoryName": "어닝 서프라이즈/가이던스 상향",
-   "isHighlight": true
-  },
-  {
-   "ticker": "GRAL",
-   "category": 2,
-   "claims": [
-    {
-     "id": "c1",
-     "statement": "12월 15일 FDA가 GRAIL의 Galleri(혈액 한 번으로 여러 암을 찾는 검사)를 50세 이상 성인 대상으로 승인했고, 회사는 이를 8-K로 공시했다.",
-     "evidence_level": "sourced",
-     "sources": [
-      {
-       "title": "GRAIL 8-K (2026-12-15)",
-       "publisher": "SEC EDGAR",
-       "url": "https://www.sec.gov/Archives/edgar/data/1699031/000162828026079335/gral-20261215.htm",
-       "date": "2026-12-15",
-       "quote": "the FDA has approved the Company's Galleri® multi-cancer detection test for the detection of multiple types of cancer in adults aged 50 years or older"
-      }
-     ]
+      "categoryName": "바이오·FDA·임상",
+      "isHighlight": false
     },
     {
-     "id": "c2",
-     "statement": "12월 16일 GRAIL은 3억 달러 규모 보통주·사전출자 워런트 공모를 발표했다. 승인 직후 자금을 조달하는 것이어서 기존 주주 몫이 줄어드는 희석 요인이다.",
-     "evidence_level": "sourced",
-     "sources": [
-      {
-       "title": "GRAIL Launches Underwritten Offering of Common Stock and Pre-Funded Warrants",
-       "publisher": "PR Newswire",
-       "url": "https://finance.yahoo.com/healthcare/articles/grail-launches-underwritten-offering-common-210100013.html",
-       "date": "2026-12-16",
-       "quote": "an underwritten public offering of $300 million of its shares of common stock and...pre-funded warrants"
-      }
-     ]
-    }
-   ],
-   "company": "GRAIL은 혈액 검사로 여러 종류의 암을 조기에 찾는 Galleri 검사를 판매하는 진단 회사다. 검사 판매 매출이 있으나 아직 큰 적자 상태다.",
-   "volumeExplanation": "12월 15일 Galleri가 FDA 승인을 받아 주가가 오르며 거래가 늘었고, 16일에는 3억 달러 규모 공모 발표가 겹쳤다. 승인에 따른 기대와 신주 발행 물량이 함께 거래량을 키운 것으로 보인다. 승인 이후 검사 매출이 실제로 늘어나는지가 확인되면 이 이야기가 맞다.",
-   "confidence": "medium",
-   "factcheck": {
-    "verdict": "pass",
-    "removed": [],
-    "reason": ""
-   },
-   "categoryName": "바이오·FDA·임상",
-   "isHighlight": false
-  },
-  {
-   "ticker": "PAC",
-   "category": 6,
-   "claims": [
-    {
-     "id": "c1",
-     "statement": "근거 없음",
-     "evidence_level": "no_source",
-     "sources": []
-    }
-   ],
-   "company": "멕시코 태평양 연안 12개 공항과 자메이카 공항 2곳을 운영하며 공항 이용료·상업 임대료로 돈을 버는 회사입니다.",
-   "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다.",
-   "confidence": "low",
-   "factcheck": {
-    "verdict": "pass",
-    "removed": [],
-    "reason": ""
-   },
-   "categoryName": "암묵적(뉴스 없는 이상거래량)",
-   "isHighlight": false
-  },
-  {
-   "ticker": "NOC",
-   "category": 6,
-   "claims": [
-    {
-     "id": "c1",
-     "statement": "근거 없음",
-     "evidence_level": "no_source",
-     "sources": []
-    }
-   ],
-   "company": "노스럽 그러먼은 B-21 폭격기·미사일·우주 시스템을 미 국방부에 납품해 돈을 버는 방산 대기업입니다.",
-   "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다.",
-   "confidence": "low",
-   "factcheck": {
-    "verdict": "pass",
-    "removed": [],
-    "reason": ""
-   },
-   "categoryName": "암묵적(뉴스 없는 이상거래량)",
-   "isHighlight": false
-  },
-  {
-   "ticker": "MKTX",
-   "category": 6,
-   "claims": [
-    {
-     "id": "c1",
-     "statement": "근거 없음",
-     "evidence_level": "no_source",
-     "sources": []
-    }
-   ],
-   "company": "마켓액세스는 기관투자자가 회사채·국채 등 채권을 전자 거래하는 플랫폼을 운영하고, 거래 수수료로 돈을 법니다.",
-   "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다.",
-   "confidence": "low",
-   "factcheck": {
-    "verdict": "pass",
-    "removed": [],
-    "reason": ""
-   },
-   "categoryName": "암묵적(뉴스 없는 이상거래량)",
-   "isHighlight": false
-  },
-  {
-   "ticker": "HEI.A",
-   "category": 1,
-   "claims": [
-    {
-     "id": "c1",
-     "statement": "12월 15일 회계연도 4분기 실적에서 순이익이 1년 전보다 33% 늘어 사상 최고를 기록했다.",
-     "evidence_level": "sourced",
-     "sources": [
-      {
-       "title": "HEICO CORP - Form 8-K - FY2026 (실적 보도자료)",
-       "publisher": "SEC EDGAR",
-       "url": "https://www.sec.gov/Archives/edgar/data/0000046619/000004661926000023/a10312026ex991earningsrele.htm",
-       "date": "2026-12-15",
-       "quote": "Net income increased 33% to a record $250.4 million, or $1.77 per diluted share, in the fourth quarter of fiscal 2026, up from $188.3 million, or $1.33 per diluted share, in the fourth quarter of fiscal 2025."
-      }
-     ]
+      "ticker": "KOD",
+      "category": 2,
+      "company": "코디악 사이언시스는 습성 황반변성 등 망막 질환 치료제를 개발하는 임상 단계 바이오 기업입니다. 아직 승인된 제품이 없어 매출이 없고, 증자로 연구 자금을 마련합니다.",
+      "volumeExplanation": "12월 15일 망막 질환 신약 Keyzelody가 3상 목표를 달성해 주가가 올랐습니다. 이어 회사가 약 4억 3,830만 달러 규모의 증자를 확정하면서 새 주식 물량이 나와 거래가 크게 늘었습니다.",
+      "claims": [
+        {
+          "id": "c1",
+          "statement": "12월 15일 Keyzelody(황반부종 치료제)가 3상 임상에서 목표를 충족해 주가가 올랐습니다.",
+          "evidence_level": "sourced",
+          "sources": [
+            {
+              "title": "Kodiak's Keyzelody Meets Phase 3 Endpoints In Macular Edema Study; Stock Up",
+              "publisher": "RTTNews",
+              "url": "https://www.nasdaq.com/articles/kodiaks-keyzelody-meets-phase-3-endpoints-macular-edema-study-stock",
+              "date": "2026-12-15",
+              "quote": "Kodiak's Keyzelody Meets Phase 3 Endpoints In Macular Edema Study; Stock Up"
+            }
+          ]
+        },
+        {
+          "id": "c2",
+          "statement": "임상 성공 직후 회사가 공모 증자를 발표했고, 12월 17일 규모를 키워 약 4억 3,830만 달러로 확정했습니다. 새 주식 발행으로 기존 주주 몫이 줄어드는 만큼 거래가 몰렸습니다.",
+          "evidence_level": "sourced",
+          "sources": [
+            {
+              "title": "Kodiak Sciences Prices Upsized Offering Of $438.3 Mln Of Shares",
+              "publisher": "RTTNews",
+              "url": "https://www.nasdaq.com/articles/kodiak-sciences-prices-upsized-offering-4383-mln-shares",
+              "date": "2026-12-17",
+              "quote": "Kodiak Sciences Prices Upsized Offering Of $438.3 Mln Of Shares"
+            }
+          ]
+        },
+        {
+          "id": "c3",
+          "statement": "증자는 예견된 일이었습니다. 증권사는 2분기 말 현금이 1억 2,590만 달러에 그쳐 상업화 전 증자 가능성이 높다고 봤습니다.",
+          "evidence_level": "sourced",
+          "sources": [
+            {
+              "title": "[코디악 사이언시스 (NAS:KOD)] 6개월 지속성으로 높아진 안과 치료의 기준",
+              "publisher": "키움증권",
+              "url": "https://rreport.einfomax.co.kr/report/eqmcqgclimxgqmkgcgxegel.pdf",
+              "date": "2026-09-30",
+              "quote": "다만 2Q26말 현금은 $125.9M으로 상업화 전 증자 가능성 높음"
+            }
+          ]
+        }
+      ],
+      "confidence": "high",
+      "factcheck": {
+        "verdict": "pass",
+        "removed": [],
+        "reason": ""
+      },
+      "categoryName": "바이오·FDA·임상",
+      "isHighlight": false
     },
     {
-     "id": "c3",
-     "statement": "회계연도 전체 매출은 21% 늘어 사상 최고인 54억 달러대를 기록했다.",
-     "evidence_level": "sourced",
-     "sources": [
-      {
-       "title": "HEICO CORP - Form 8-K - FY2026 (실적 보도자료)",
-       "publisher": "SEC EDGAR",
-       "url": "https://www.sec.gov/Archives/edgar/data/0000046619/000004661926000023/a10312026ex991earningsrele.htm",
-       "date": "2026-12-15",
-       "quote": "net sales increased 21% to a record $5,426.5 million in the fiscal year ended October 31, 2026, up from $4,485.0 million in the fiscal year ended October 31, 2025."
-      }
-     ]
-    }
-   ],
-   "company": "HEICO는 항공기 교체 부품과 방위·우주·전자 부품을 만들어 파는 회사다. 항공 정비와 방산 수요에서 매출이 나온다.",
-   "volumeExplanation": "12월 15일 발표한 4분기 실적에서 순이익이 1년 전보다 33% 늘어 사상 최고였다. 실적을 확인하려는 매수세가 몰리며 거래량이 평소의 2배를 넘었다.",
-   "confidence": "medium",
-   "factcheck": {
-    "verdict": "partial",
-    "removed": [
-     "c2"
-    ],
-    "reason": "",
-    "narrativeFixed": true
-   },
-   "volumeExplanationOriginal": "12월 15일 발표한 4분기 실적에서 순이익이 1년 전보다 33% 늘어 사상 최고였다. 영업이익률도 25.8%로 올라 실적을 확인하려는 매수세가 몰리며 거래량이 평소의 2배를 넘었다.",
-   "categoryName": "어닝 서프라이즈/가이던스 상향",
-   "isHighlight": true
-  },
-  {
-   "ticker": "RYTM",
-   "category": 3,
-   "claims": [
-    {
-     "id": "c2",
-     "statement": "인수 규모는 약 112억 달러로 보도됐고, 희귀 비만 치료제 확보가 목적이다.",
-     "evidence_level": "sourced",
-     "sources": [
-      {
-       "title": "AstraZeneca Scoops Up Rhythm, Landing Rare Obesity Drug For $11.2 Billion",
-       "publisher": "Investor's Business Daily",
-       "url": "https://finance.yahoo.com/m/77e3a7a5-8344-303d-a7d6-1de634ae714b/astrazeneca-scoops-up-rhythm%2C.html",
-       "date": "2026-12-15",
-       "quote": "AstraZeneca Scoops Up Rhythm, Landing Rare Obesity Drug For $11.2 Billion"
-      }
-     ]
+      "ticker": "KNSL",
+      "category": 6,
+      "claims": [
+        {
+          "id": "c1",
+          "statement": "근거 없음",
+          "evidence_level": "no_source",
+          "sources": []
+        }
+      ],
+      "company": "Kinsale Capital은 미국에서 일반 보험사가 꺼리는 특수 위험(비표준 손해보험)을 받아 보험료를 벌어들이는 보험사입니다. 보험 계약 이익과 투자 수익이 주 수입원입니다.",
+      "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다.",
+      "confidence": "low",
+      "factcheck": {
+        "verdict": "pass",
+        "removed": [],
+        "reason": ""
+      },
+      "categoryName": "암묵적(뉴스 없는 이상거래량)",
+      "isHighlight": false
     },
     {
-     "id": "c3",
-     "statement": "다음 날 여러 증권사가 인수가 수준에 목표가를 맞추고 투자의견을 낮췄다.",
-     "evidence_level": "sourced",
-     "sources": [
-      {
-       "title": "Wells Fargo Downgrades Rhythm Pharmaceuticals to Equalweight From Overweight, Price Target $128",
-       "publisher": "MT Newswires",
-       "url": "https://finance.yahoo.com/markets/stocks/articles/wells-fargo-downgrades-rhythm-pharmaceuticals-110639929.html",
-       "date": "2026-12-16",
-       "quote": "Wells Fargo Downgrades Rhythm Pharmaceuticals to Equalweight From Overweight, Price Target $128"
-      }
-     ]
-    }
-   ],
-   "company": "리듬 파마슈티컬스는 희귀 유전성 비만 치료제를 개발·판매하는 바이오 기업이다.",
-   "volumeExplanation": "12월 15일 아스트라제네카가 주당 128달러 현금으로 인수한다고 공시해 인수 차익을 노린 매매가 몰렸다. 12월 16일에는 증권사들이 인수가에 맞춰 의견을 낮춰 거래가 이어졌다. 인수 완료·반독점 심사 통과가 확인되어야 이 차익 이야기가 맞다.",
-   "confidence": "high",
-   "factcheck": {
-    "verdict": "partial",
-    "removed": [
-     "c1"
-    ],
-    "reason": ""
-   },
-   "categoryName": "대형 파트너십·공급계약",
-   "isHighlight": false
-  },
-  {
-   "ticker": "SHOP",
-   "category": 5,
-   "claims": [
-    {
-     "id": "c1",
-     "statement": "JPMorgan이 Shopify를 2027년 중소형 인터넷주 최선호 3종목 중 하나로 꼽았고, 이 소식에 주가가 약 10% 올랐다.",
-     "evidence_level": "sourced",
-     "sources": [
-      {
-       "title": "Shopify Soars 10% on JPMorgan's Top 2027 Pick as Meta's Muse Tops EU App Charts",
-       "publisher": "TIKR",
-       "url": "https://www.tikr.com/blog/shopify-soars-10-on-jpmorgans-top-2027-pick-as-metas-muse-tops-eu-app-charts",
-       "date": "2026-12-15",
-       "quote": "JPMorgan named it one of its three best small- and mid-cap internet ideas for 2027."
-      }
-     ]
-    }
-   ],
-   "company": "Shopify는 온라인 상점을 열고 운영하는 소프트웨어를 팔고, 결제(Shop Pay)와 물류 서비스로도 돈을 번다. 가맹 상점의 판매액이 늘수록 구독료와 결제 수수료 수입이 같이 커진다.",
-   "volumeExplanation": "12월 15일 JPMorgan이 Shopify를 2027년 최선호 인터넷주로 꼽고 Meta의 AI 쇼핑 에이전트 호재가 겹쳐 주가가 급등했다. 이 상승이 이어지며 거래대금이 평소의 2배 수준으로 유지됐다. 오늘 거래량 자체의 별도 이유는 확인되지 않았다.",
-   "confidence": "medium",
-   "factcheck": {
-    "verdict": "partial",
-    "removed": [
-     "c2"
-    ],
-    "reason": ""
-   },
-   "categoryName": "매크로·정책·산업 돌파",
-   "isHighlight": true
-  },
-  {
-   "ticker": "FFIV",
-   "category": 5,
-   "claims": [
-    {
-     "id": "c1",
-     "statement": "F5가 12월 초 AI 에이전트 보안 업체 Zenity를 인수한다고 밝혔고, 주가가 이 소식 직후 18.1% 급등했다.",
-     "evidence_level": "sourced",
-     "sources": [
-      {
-       "title": "F5 (FFIV) Soars 18.1%: Is Further Upside Left in the Stock?",
-       "publisher": "Zacks (Nasdaq)",
-       "url": "https://www.nasdaq.com/articles/f5-ffiv-soars-181-further-upside-left-stock",
-       "date": "2026-12-04",
-       "quote": "F5 (FFIV) Soars 18.1%: Is Further Upside Left in the Stock?"
-      }
-     ]
+      "ticker": "SSNC",
+      "category": 6,
+      "claims": [
+        {
+          "id": "c1",
+          "statement": "근거 없음",
+          "evidence_level": "no_source",
+          "sources": []
+        }
+      ],
+      "company": "SS&C는 헤지펀드·자산운용사 등 금융회사에 업무 자동화 소프트웨어와 위탁 운영 서비스를 제공해 돈을 번다. 의료 분야 고객도 있다.",
+      "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다.",
+      "confidence": "low",
+      "factcheck": {
+        "verdict": "pass",
+        "removed": [],
+        "reason": ""
+      },
+      "categoryName": "암묵적(뉴스 없는 이상거래량)",
+      "isHighlight": false
     },
     {
-     "id": "c2",
-     "statement": "회사는 12월 4일 중요 계약 체결 공시(8-K)를 냈다.",
-     "evidence_level": "sourced",
-     "sources": [
-      {
-       "title": "F5 8-K (중요 계약 체결 · Reg FD 공시)",
-       "publisher": "SEC EDGAR",
-       "url": "https://www.sec.gov/Archives/edgar/data/1048695/000104869526000080/ffiv-20261203.htm",
-       "date": "2026-12-04",
-       "quote": "8-K 2026-12-04 중요 계약 체결, Reg FD 공시, 재무제표·첨부"
-      }
-     ]
+      "ticker": "FDS",
+      "category": 1,
+      "claims": [
+        {
+          "id": "c1",
+          "statement": "FactSet이 12월 16일 회계연도 1분기 실적을 발표했고, 매출과 주당순이익이 모두 시장 예상치를 웃돌았다.",
+          "evidence_level": "sourced",
+          "sources": [
+            {
+              "title": "FactSet Research (FDS) Beats Q1 Earnings and Revenue Estimates",
+              "publisher": "Zacks",
+              "url": "https://www.nasdaq.com/articles/factset-research-fds-beats-q1-earnings-and-revenue-estimates",
+              "date": "2026-12-17",
+              "quote": "FactSet Research (FDS) Beats Q1 Earnings and Revenue Estimates"
+            }
+          ]
+        },
+        {
+          "id": "c2",
+          "statement": "실적 발표 8-K가 12월 17일 제출됐고, 같은 공시에 주주총회 표결 항목도 포함됐다.",
+          "evidence_level": "sourced",
+          "sources": [
+            {
+              "title": "FactSet 8-K (item 2.02, 5.07, 9.01)",
+              "publisher": "SEC EDGAR",
+              "url": "https://www.sec.gov/Archives/edgar/data/1013237/000162828026079909/fds-20261216.htm",
+              "date": "2026-12-17",
+              "quote": "8-K 2026-12-17 items 2.02, 5.07, 9.01 (실적 발표, 주주총회 표결, 재무제표·첨부)"
+            }
+          ]
+        }
+      ],
+      "company": "FactSet은 금융 데이터와 분석 소프트웨어를 구독 형태로 파는 회사입니다. 투자은행·자산운용사가 주요 고객입니다.",
+      "volumeExplanation": "12월 16일 발표한 분기 실적이 매출·이익 모두 예상치를 넘어서며 다음 거래일 거래량이 평소의 2배 넘게 늘었습니다. 가이던스 변화는 확인되지 않았습니다.",
+      "confidence": "medium",
+      "factcheck": {
+        "verdict": "partial",
+        "removed": [],
+        "reason": "c1의 '12월 16일'은 quote에 없으므로 제거 필요"
+      },
+      "categoryName": "어닝 서프라이즈/가이던스 상향",
+      "isHighlight": true
     },
     {
-     "id": "c3",
-     "statement": "12월 15일에는 양자 보안 수요가 AI 확산과 함께 업그레이드를 앞당길 것이라는 F5의 전망 기사가 나왔다.",
-     "evidence_level": "sourced",
-     "sources": [
-      {
-       "title": "F5 Sees Quantum Security Driving Faster Upgrades as AI Demand Grows",
-       "publisher": "MarketBeat (Yahoo)",
-       "url": "https://finance.yahoo.com/technology/ai/articles/f5-sees-quantum-security-driving-061210327.html",
-       "date": "2026-12-15",
-       "quote": "F5 Sees Quantum Security Driving Faster Upgrades as AI Demand Grows"
-      }
-     ]
-    }
-   ],
-   "company": "F5는 기업 서버 앞단에서 트래픽을 분산하고 보안을 지켜 주는 장비·소프트웨어를 팔아 돈을 번다. 최근에는 AI 보안 쪽으로 사업을 넓히고 있다.",
-   "volumeExplanation": "12월 초 AI 보안 업체 Zenity 인수 발표로 주가가 급등한 뒤, 관심이 이어지며 거래량이 평소의 2배 수준으로 다시 늘었다. 오늘 거래량만 따로 설명하는 새 소식은 확인되지 않았다.",
-   "confidence": "low",
-   "factcheck": {
-    "verdict": "pass",
-    "removed": [],
-    "reason": ""
-   },
-   "categoryName": "매크로·정책·산업 돌파",
-   "isHighlight": true
-  },
-  {
-   "ticker": "FDS",
-   "category": 6,
-   "claims": [
+      "ticker": "TXG",
+      "category": 6,
+      "claims": [
+        {
+          "id": "c1",
+          "statement": "12월 16일 주가가 15% 올랐지만, 기사는 회사 소식이 이를 설명할 만큼 크지 않았고 생명과학 장비 업종 전체가 함께 올랐다고 전한다.",
+          "evidence_level": "sourced",
+          "sources": [
+            {
+              "title": "10x Genomics Soars 15% as Life Science Tools Stocks Rally",
+              "publisher": "TIKR (Yahoo Finance)",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/10x-genomics-soars-15-life-192540435.html",
+              "date": "2026-12-16",
+              "quote": "None of them had news big enough to explain it. 10x's only release came at 9 a.m.: a multi-year research collaboration with UC San Diego's Moores Cancer Center, the company's eighth clinical research collaboration this year."
+            }
+          ]
+        }
+      ],
+      "company": "10x Genomics는 세포 하나하나의 유전자 활동을 분석하는 장비와 시약을 연구기관에 팔아 돈을 번다. 분기 매출은 약 1.5억 달러 수준이고 아직 영업적자다.",
+      "volumeExplanation": "생명과학 장비주가 함께 오르면서 TXG가 15% 급등했고 거래량이 따라 늘었다. 같은 날 UC 샌디에이고와의 연구 협력 발표가 있었지만 기사는 이것만으로 설명되기엔 작다고 본다.",
+      "confidence": "medium",
+      "factcheck": {
+        "verdict": "partial",
+        "removed": [
+          "c2"
+        ],
+        "reason": "c2의 출처(PR Newswire quote)가 '올해 8번째 임상 연구 협력' 주장을 지원하지 않음; c1의 '12월 16일'은 quote에 없음",
+        "narrativeFixed": true
+      },
+      "volumeExplanationOriginal": "12월 16일 생명과학 장비주가 함께 오르면서 TXG가 15% 급등했고 거래량이 따라 늘었다. 같은 날 UC 샌디에이고와의 연구 협력 발표가 있었지만 기사는 이것만으로 설명되기엔 작다고 본다.",
+      "categoryName": "암묵적(뉴스 없는 이상거래량)",
+      "isHighlight": false
+    },
     {
-     "id": "c1",
-     "statement": "근거 없음",
-     "evidence_level": "no_source",
-     "sources": []
-    }
-   ],
-   "company": "FactSet은 금융 데이터와 분석 소프트웨어를 구독 형태로 투자기관에 제공해 매출을 올리는 회사입니다.",
-   "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다.",
-   "confidence": "low",
-   "factcheck": {
-    "verdict": "pass",
-    "removed": [],
-    "reason": "근거 없음을 명시하고 category 6으로 적절히 분류됨"
-   },
-   "categoryName": "암묵적(뉴스 없는 이상거래량)",
-   "isHighlight": false
-  },
-  {
-   "ticker": "ERIE",
-   "category": 6,
-   "claims": [
+      "ticker": "CPAY",
+      "category": 6,
+      "claims": [
+        {
+          "id": "c1",
+          "statement": "근거 없음",
+          "evidence_level": "no_source",
+          "sources": []
+        }
+      ],
+      "company": "Corpay는 기업 대상 결제 서비스(법인 차량 연료카드, 해외송금, 기업간 결제)로 수수료 수익을 올리는 회사입니다.",
+      "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다",
+      "confidence": "low",
+      "factcheck": {
+        "verdict": "pass",
+        "removed": [],
+        "reason": "근거 없음이 올바르게 분류됨"
+      },
+      "categoryName": "암묵적(뉴스 없는 이상거래량)",
+      "isHighlight": false
+    },
     {
-     "id": "c1",
-     "statement": "근거 없음",
-     "evidence_level": "no_source",
-     "sources": []
-    }
-   ],
-   "company": "Erie Indemnity는 Erie 보험 그룹의 보험 영업·관리를 대행하고 수수료를 받아 돈을 버는 보험 대리·관리 회사입니다.",
-   "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다.",
-   "confidence": "low",
-   "factcheck": {
-    "verdict": "pass",
-    "removed": [],
-    "reason": "근거 없음을 명시하고 category 6으로 적절히 분류됨"
-   },
-   "categoryName": "암묵적(뉴스 없는 이상거래량)",
-   "isHighlight": false
-  },
-  {
-   "ticker": "HAE",
-   "category": 6,
-   "claims": [
+      "ticker": "TEM",
+      "category": 6,
+      "claims": [
+        {
+          "id": "c1",
+          "statement": "근거 없음",
+          "evidence_level": "no_source",
+          "sources": []
+        }
+      ],
+      "company": "Tempus AI는 암 환자의 유전자 검사를 하고, 그 데이터를 제약사에 판매해 돈을 버는 의료 AI 기업이다.",
+      "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다.",
+      "confidence": "low",
+      "factcheck": {
+        "verdict": "pass",
+        "removed": [],
+        "reason": "근거 없음이 올바르게 분류됨"
+      },
+      "categoryName": "암묵적(뉴스 없는 이상거래량)",
+      "isHighlight": false
+    },
     {
-     "id": "c1",
-     "statement": "근거 없음",
-     "evidence_level": "no_source",
-     "sources": []
+      "ticker": "SENEB",
+      "category": 6,
+      "claims": [
+        {
+          "id": "c1",
+          "statement": "근거 없음",
+          "evidence_level": "no_source",
+          "sources": []
+        }
+      ],
+      "company": "Seneca Foods는 채소·과일 통조림을 만들어 식품회사와 유통업체에 파는 포장식품 업체입니다. SENEB는 이 회사의 B등급 보통주입니다.",
+      "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다.",
+      "confidence": "low",
+      "factcheck": {
+        "verdict": "pass",
+        "removed": [],
+        "reason": "근거 없음이 올바르게 분류됨"
+      },
+      "categoryName": "암묵적(뉴스 없는 이상거래량)",
+      "isHighlight": false
     }
-   ],
-   "company": "Haemonetics는 혈장 채집 장비(NexSys PCS)와 병원용 혈액 관리 제품을 팔아 돈을 버는 의료기기 회사입니다.",
-   "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다.",
-   "confidence": "low",
-   "factcheck": {
-    "verdict": "pass",
-    "removed": [],
-    "reason": "근거 없음을 명시하고 category 6으로 적절히 분류됨"
-   },
-   "categoryName": "암묵적(뉴스 없는 이상거래량)",
-   "isHighlight": false
-  },
-  {
-   "ticker": "PAG",
-   "category": 6,
-   "claims": [
-    {
-     "id": "c1",
-     "statement": "근거 없음",
-     "evidence_level": "no_source",
-     "sources": []
-    }
-   ],
-   "company": "미국 최대급 자동차 딜러 그룹으로, 신차·중고차 판매와 정비·부품 서비스로 돈을 번다.",
-   "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다.",
-   "confidence": "low",
-   "factcheck": {
-    "verdict": "pass",
-    "removed": [],
-    "reason": "근거 없음을 명시하고 category 6으로 적절히 분류됨"
-   },
-   "categoryName": "암묵적(뉴스 없는 이상거래량)",
-   "isHighlight": false
-  },
-  {
-   "ticker": "SBAC",
-   "category": 6,
-   "claims": [
-    {
-     "id": "c1",
-     "statement": "근거 없음",
-     "evidence_level": "no_source",
-     "sources": []
-    }
-   ],
-   "company": "SBA Communications는 미국과 중남미·아프리카에서 통신 타워 약 4만 4,500곳을 보유하고, 통신사에 공간을 임대해 임대료로 돈을 버는 리츠입니다.",
-   "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다.",
-   "confidence": "low",
-   "factcheck": {
-    "verdict": "pass",
-    "removed": [],
-    "reason": "근거 없음을 명시하고 category 6으로 적절히 분류됨"
-   },
-   "categoryName": "암묵적(뉴스 없는 이상거래량)",
-   "isHighlight": false
-  },
-  {
-   "ticker": "JJSF",
-   "category": 6,
-   "claims": [
-    {
-     "id": "c1",
-     "statement": "근거 없음",
-     "evidence_level": "no_source",
-     "sources": []
-    }
-   ],
-   "company": "J&J Snack Foods는 냉동 프레첼, 냉동 음료, 쿠키 같은 간식을 식품 유통업체와 외식업체에 팔아 돈을 번다.",
-   "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다.",
-   "confidence": "low",
-   "factcheck": {
-    "verdict": "pass",
-    "removed": [],
-    "reason": ""
-   },
-   "categoryName": "암묵적(뉴스 없는 이상거래량)",
-   "isHighlight": false
-  },
-  {
-   "ticker": "LMT",
-   "category": 6,
-   "claims": [
-    {
-     "id": "c1",
-     "statement": "근거 없음",
-     "evidence_level": "no_source",
-     "sources": []
-    }
-   ],
-   "company": "록히드마틴은 F-35 전투기와 미사일·방공 시스템을 만들어 주로 미국 국방부에 납품해 돈을 버는 방산 대기업입니다.",
-   "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다",
-   "confidence": "low",
-   "factcheck": {
-    "verdict": "pass",
-    "removed": [],
-    "reason": ""
-   },
-   "categoryName": "암묵적(뉴스 없는 이상거래량)",
-   "isHighlight": false
-  }
- ],
- "summary": {
-  "highlights": [
-   {
-    "ticker": "HEI",
-    "category": 1,
-    "oneLine": "HEICO가 12월 15일 분기 실적에서 이익·매출 모두 증권사 예상치를 웃돌았다."
-   },
-   {
-    "ticker": "HEI.A",
-    "category": 1,
-    "oneLine": "HEICO(A주) 4분기 순이익이 1년 전보다 33% 늘어 사상 최고, 연 매출도 21% 늘었다."
-   },
-   {
-    "ticker": "NDSN",
-    "category": 1,
-    "oneLine": "분기 매출 8억 4,800만 달러로 역대 최대, 매출·주당순이익 모두 예상치 상회."
-   },
-   {
-    "ticker": "ACN",
-    "category": 1,
-    "oneLine": "12월 17일 장 시작 전 2027 회계연도 1분기 실적 발표. 예상치 대비 결과는 근거 없음."
-   },
-   {
-    "ticker": "SHOP",
-    "category": 5,
-    "oneLine": "JPMorgan이 2027년 중소형 인터넷주 최선호 3종목에 꼽아 주가가 약 10% 올랐다."
-   },
-   {
-    "ticker": "FFIV",
-    "category": 5,
-    "oneLine": "AI 에이전트 보안업체 Zenity 인수 발표 직후 주가가 18.1% 급등했다."
-   }
   ],
-  "sectorSignal": "실적 호재 4건 중 2건은 같은 회사(HEICO 보통주와 A주)라 사실상 3개 회사입니다. 산업 호재 2건(Shopify, F5)은 둘 다 인터넷·AI 관련이지만, 입력만으로 업종 쏠림을 단정하긴 어렵습니다.",
-  "caution": "ACN은 실적 발표 사실만 있고 예상치 대비 결과가 없어 호재인지 확인되지 않습니다. SHOP은 증권사 추천, FFIV는 인수 발표에 따른 반응이라 실적처럼 숫자로 검증된 호재와는 성격이 다릅니다."
- },
- "byCategory": {
-  "1": 4,
-  "2": 5,
-  "3": 1,
-  "5": 2,
-  "6": 10
- },
- "failed": [],
- "coverage": {
-  "done": 22,
-  "total": 22,
-  "cap": 22,
-  "failed": 0
- }
+  "summary": {
+    "highlights": [
+      {
+        "ticker": "FDS",
+        "category": 1,
+        "oneLine": "12월 16일 발표한 1분기 실적에서 매출과 주당순이익이 모두 시장 예상을 웃돌았습니다."
+      }
+    ],
+    "sectorSignal": "실적 호재는 FactSet 1건뿐이라 특정 업종으로 몰렸다고 보기 어렵습니다. 산업 기술 돌파 호재는 없었고, 나머지는 바이오 호재 2건과 뉴스 없는 거래량 급증 7건입니다.",
+    "caution": "실적 호재는 FDS 한 종목뿐이고, 입력에는 실적 수치와 주가 반응 자료가 없어 서프라이즈 크기는 알 수 없습니다. 같은 공시에 주주총회 안건도 섞여 있으니 실적 내용은 원문으로 따로 확인하세요."
+  },
+  "byCategory": {
+    "1": 1,
+    "2": 2,
+    "6": 7
+  },
+  "failed": [],
+  "coverage": {
+    "done": 10,
+    "total": 10,
+    "cap": 10,
+    "failed": 0
+  }
 }

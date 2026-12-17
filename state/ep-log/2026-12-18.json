@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-18",
+  "items": [
+    {
+      "ticker": "MGRT",
+      "price": 158,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "MRNA",
+      "price": 242.0500030517578,
+      "category": 2,
+      "confidence": "medium"
+    },
+    {
+      "ticker": "KOD",
+      "price": 134.39999389648438,
+      "category": 2,
+      "confidence": "high"
+    },
+    {
+      "ticker": "KNSL",
+      "price": 403.55999755859375,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "SSNC",
+      "price": 77.83000183105469,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "FDS",
+      "price": 295.30999755859375,
+      "category": 1,
+      "confidence": "medium"
+    },
+    {
+      "ticker": "TXG",
+      "price": 70.13999938964844,
+      "category": 6,
+      "confidence": "medium"
+    },
+    {
+      "ticker": "CPAY",
+      "price": 462.510009765625,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "TEM",
+      "price": 65.79000091552734,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "SENEB",
+      "price": 35,
+      "category": 6,
+      "confidence": "low"
+    }
+  ]
+}

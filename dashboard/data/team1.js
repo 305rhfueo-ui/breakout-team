@@ -512,8 +512,406 @@ window.TEAM1_DATA = {
     "note": ""
   },
   "news": {
-    "llm": false,
-    "digest": [],
-    "note": "LLM 뉴스 리서치 미실행 — start breakout 으로 실행하세요"
+    "llm": true,
+    "date": "2026-12-18",
+    "team": 1,
+    "digest": [
+      {
+        "headline": "마이크론, 실적 잘 내고도 주가는 빠졌다",
+        "easy": "마이크론 분기 매출이 1년 전의 네 배를 넘었고 시장 예상도 웃돌았다. 메모리 반도체 수요가 계속 몰린 덕이다. 그런데 주가는 시간외에서 5% 넘게 내렸는데, 올해 이미 200% 올라 차익 실현이 나온 것으로 보인다. 다음 분기 매출 전망도 이번보다 더 높게 제시했다.",
+        "whyMatters": "메모리 수요가 꺾이지 않았다는 확인이라 반도체·반도체 장비 업종에는 우호적이다. 다만 기대를 넘고도 파는 흐름이라, 올해 많이 오른 반도체주는 재료가 선반영된 구간일 수 있다.",
+        "impact": "down",
+        "sources": [
+          {
+            "title": "Micron beats on earnings as revenue more than quadruples. Stock still drops",
+            "publisher": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
+            "date": "2026-12-17",
+            "quote": "Revenue more than quadrupled in the fiscal first quarter from $13.64 billion a year earlier, according to a statement. The stock, which is up about 200% this year, slid more than 5% in extended trading.",
+            "verified": "ok",
+            "httpStatus": 200
+          }
+        ]
+      },
+      {
+        "headline": "엔비디아 칩 중국 유출로 상무장관이 추궁당했다",
+        "easy": "상무장관 러트닉이 상원 청문회에서 엔비디아 첨단 AI 칩이 중국으로 흘러간 문제를 두고 추궁받았다. 의원들은 왜 관련 업체를 더 일찍 제재 명단에 올리지 않았는지 물었고, 그는 결정 책임을 무역팀에 돌렸다. 같은 날 엔비디아 주가는 젠슨 황의 CEO 복귀일 이후 가장 큰 폭으로 올랐는데, 급등 이유는 기사에 나오지 않았다. 수출 규제가 더 조여질지가 남은 쟁점이다.",
+        "whyMatters": "규제가 강화되면 반도체 업종, 특히 중국 매출 비중이 있는 엔비디아 같은 AI 칩 회사의 매출 전망이 흔들린다. 반대로 정책 불확실성이 걷히면 AI 반도체 전반에 눌려 있던 부담이 풀린다.",
+        "impact": "neutral",
+        "sources": [
+          {
+            "title": "'That's not nice': Six takeaways from Howard Lutnick going on defense before Senate panel",
+            "publisher": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-congress-nvidia.html",
+            "date": "2026-12-17",
+            "quote": "Commerce Secretary Howard Lutnick was by turns combative, defensive and quick to deflect blame as lawmakers pressed him on his relationship with Nvidia CEO Jensen Huang and what he knew about the diversion of advanced artificial intelligence chips to China.",
+            "verified": "ok",
+            "httpStatus": 200
+          },
+          {
+            "title": "Nvidia's stock books its biggest gain since the day of Jensen Huang's return as CEO",
+            "publisher": "MarketWatch",
+            "url": "https://www.marketwatch.com/story/nvidias-stock-is-on-track-for-its-biggest-gain-since-the-day-of-jensen-huangs-return-759828c6?mod=mw_rss_topstories",
+            "date": "2026-12-17",
+            "quote": "Nvidia's stock books its biggest gain since the day of Jensen Huang's return as CEO",
+            "verified": "unverified",
+            "httpStatus": 401
+          }
+        ]
+      },
+      {
+        "headline": "나이키, 주요 시장 매출이 모두 줄었다",
+        "easy": "나이키 분기 매출과 이익이 둘 다 시장 기대를 조금씩 밑돌았다. 북미 매출이 8% 줄고 중국 매출은 29% 급감하는 등 주력 시장이 전부 뒷걸음쳤기 때문이다. 체질 개선에 몇 년째 시간이 걸리면서 주가는 올해 들어 50% 가까이 내려앉았다.",
+        "whyMatters": "나이키뿐 아니라 의류·신발을 파는 경기소비재 업종 전반에 부정적이고, 이 브랜드를 받아 파는 유통업체에도 같은 방향으로 작용한다. 중국 매출 비중이 큰 소비재 회사일수록 타격이 크다.",
+        "impact": "down",
+        "sources": [
+          {
+            "title": "Nike misses earnings and revenue estimates as sales drop in all key markets",
+            "publisher": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/17/nike-nke-q2-2027-earnings.html",
+            "date": "2026-12-17",
+            "quote": "Nike said its revenue in North America fell 8% to $5.21 billion during the period. Meanwhile, revenue for its struggling Greater China segment plunged 29% to $1.01 billion.",
+            "verified": "ok",
+            "httpStatus": 200
+          }
+        ]
+      },
+      {
+        "headline": "모더나 암 백신 결과에 주가가 급등했다",
+        "easy": "모더나가 머크와 함께 개발 중인 암 백신이 방광암에서 '고무적인' 결과를 냈다고 밝혔다. 이 소식에 주가가 크게 올랐다. 암 백신은 성공 확률이 낮은 분야라 중간 결과 하나에도 주가가 크게 움직인다. 구체적인 수치는 기사에 나오지 않았다.",
+        "whyMatters": "모더나와 머크를 비롯한 헬스케어·바이오 업종에 호재이고, 주도주가 기술에 쏠린 장에서 헬스케어 쪽에 자금이 더 붙는 계기가 된다. 다만 임상 중간 결과 하나로 신약 승인이 확정되지는 않는다.",
+        "impact": "up",
+        "sources": [
+          {
+            "title": "Moderna's stock rallies as vaccine developed with Merck shows 'encouraging' results in bladder cancer",
+            "publisher": "MarketWatch",
+            "url": "https://www.marketwatch.com/story/modernas-stock-soars-25-as-cancer-vaccine-developde-with-merck-shows-encouraging-results-in-bladder-cancer-092db6b4?mod=mw_rss_topstories",
+            "date": "2026-12-17",
+            "quote": "Moderna's stock rallies as vaccine developed with Merck shows 'encouraging' results in bladder cancer",
+            "verified": "unverified",
+            "httpStatus": 401
+          }
+        ]
+      },
+      {
+        "headline": "금요일 사상 최대 옵션 만기가 대기 중이다",
+        "easy": "금요일에 주식·지수 옵션과 선물이 한꺼번에 만기를 맞는 '트리플 위칭'이 열린다. 규모는 9조 달러로 사상 최대다. 만기에 묶여 있던 포지션이 정리되고 나면 연말 상승의 길이 열릴 수 있다는 관측이 나온다. 다만 만기 당일에는 거래량과 장중 출렁임이 커지는 게 보통이다.",
+        "whyMatters": "특정 업종이 아니라 지수 전체의 변동성 문제이며, 기술주 비중이 큰 나스닥100이 더 크게 흔들릴 수 있다. 금요일 움직임은 실적이나 업황이 아니라 수급 때문일 수 있다는 점을 염두에 둘 일이다.",
+        "impact": "neutral",
+        "sources": [
+          {
+            "title": "How Friday's record $9 trillion 'triple witching' could clear a path for a monster year-end rally",
+            "publisher": "MarketWatch",
+            "url": "https://www.marketwatch.com/story/how-fridays-record-9-trillion-triple-witching-could-clear-a-path-for-a-monster-year-end-rally-f0c316ae?mod=mw_rss_topstories",
+            "date": "2026-12-17",
+            "quote": "How Friday's record $9 trillion 'triple witching' could clear a path for a monster year-end rally",
+            "verified": "unverified",
+            "httpStatus": 401
+          }
+        ]
+      },
+      {
+        "headline": "넷플릭스가 월드컵 미국 중계를 맡는다",
+        "easy": "FIFA가 2030년과 2034년 남자 월드컵의 미국 중계를 넷플릭스가 한다고 확정했다. 넷플릭스가 스포츠 생중계를 본격적으로 들이는 것이다. 가입자를 붙잡는 힘은 세지지만 중계권료 부담은 커진다. 계약 금액은 기사에 나오지 않았다.",
+        "whyMatters": "넷플릭스가 속한 커뮤니케이션 서비스 업종에는 장기 호재이고, 같은 중계권을 노리던 기존 방송·케이블 회사에는 악재다. 스포츠 중계권 값이 더 오를 거라는 신호이기도 하다.",
+        "impact": "up",
+        "sources": [
+          {
+            "title": "FIFA confirms 2030 and 2034 men's World Cups will air on Netflix in the U.S.",
+            "publisher": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/17/fifa-announces-2030-2034-mens-world-cups-will-air-on-netflix-in-us.html",
+            "date": "2026-12-17",
+            "quote": "FIFA confirms 2030 and 2034 men's World Cups will air on Netflix in the U.S.",
+            "verified": "ok",
+            "httpStatus": 200
+          }
+        ]
+      }
+    ],
+    "marketNarrative": "지금은 새로 사기보다 기다릴 때다. QQQ 종가가 667.39로 50일선 아래에 있고, 10일선이 20일선 아래로 내려간 지 이틀째라 단기 추세가 꺾였기 때문이다. 오늘 뉴스를 보면 마이크론 실적처럼 AI 반도체 수요 자체는 숫자로 확인됐지만 기대를 넘고도 주가가 빠질 만큼 눈높이가 높고, 나이키처럼 소비 쪽은 여전히 약하다. 빚내서 산 주식(마진부채)이 1년 전보다 12.1% 늘어 정상 범위이긴 해도 레버리지가 계속 쌓이는 중이라 하락이 시작되면 속도가 붙는다. 이번 주는 금요일 사상 최대 규모 옵션·선물 만기와, 10일선이 20일선 위로 되돌아오는지를 보면 된다.",
+    "keyRisks": [
+      "신호등 빨간불: 10일선이 20일선 아래로 내려간 지 이틀째다 — 새로 사면 추세가 등을 받쳐주지 않는다",
+      "좋은 실적에도 하락: 마이크론처럼 기대를 뛰어넘고도 주가가 빠지면, 많이 오른 반도체주는 재료가 이미 반영된 구간일 수 있다",
+      "만기일 변동성: 금요일 대규모 옵션·선물 만기에는 업황과 무관하게 장중 출렁임이 커진다",
+      "칩 수출 규제: 중국 유출 문제가 청문회로 번진 만큼 규제가 더 조여지면 AI 칩 매출 전망이 흔들린다"
+    ],
+    "easySummary": [
+      "마이크론은 실적을 뛰어넘고도 주가가 빠졌다 — AI 반도체 수요는 멀쩡하지만 기대가 너무 높다",
+      "나이키는 북미·중국 등 주요 시장 매출이 모두 줄었다 — 소비 쪽은 여전히 약하다",
+      "지수는 단기 추세가 꺾였고 금요일 사상 최대 옵션 만기가 기다린다 — 새로 사기보다 확인할 때다"
+    ],
+    "candidateCount": 22,
+    "verified": {
+      "checked": 197,
+      "ok": 243,
+      "unverified": 100,
+      "dead": 0,
+      "stripped": 18,
+      "removed": [
+        {
+          "reason": "URL 부적격(비http·example·검색결과)",
+          "url": ""
+        },
+        {
+          "reason": "URL 부적격(비http·example·검색결과)",
+          "url": ""
+        },
+        {
+          "reason": "URL 부적격(비http·example·검색결과)",
+          "url": ""
+        },
+        {
+          "reason": "중복",
+          "url": "https://www.cnbc.com/2026/12/14/josh-brown-best-stocks-ice-cme-group.html"
+        },
+        {
+          "reason": "중복",
+          "url": "https://www.cnbc.com/2026/12/10/nasdaq-cboe-tokenized-securities.html"
+        },
+        {
+          "reason": "중복",
+          "url": "https://www.cnbc.com/2026/12/14/josh-brown-best-stocks-ice-cme-group.html"
+        },
+        {
+          "reason": "중복",
+          "url": "https://www.cnbc.com/2026/12/10/nasdaq-cboe-tokenized-securities.html"
+        }
+      ],
+      "numberCut": 36,
+      "numberCuts": [
+        {
+          "sentence": "3분기 설비투자가 514억 달러로 1년 전의 2배 이상이고 잉여현금흐름은 -90.7억 달러였다.",
+          "missing": [
+            "2"
+          ]
+        },
+        {
+          "sentence": "실적 발표 직후 시간 외 주가가 9.8% 하락했다.",
+          "missing": [
+            "9.8"
+          ]
+        },
+        {
+          "sentence": "전날 52주 저점(255.8달러) 뒤 반등으로 보인다.",
+          "missing": [
+            "255.8"
+          ]
+        },
+        {
+          "sentence": "다음 회계연도 매출 성장률 전망이 70%에서 75%로 올랐고, 키움증권은 2027년 전망치를 올렸다.",
+          "missing": [
+            "70",
+            "75"
+          ]
+        },
+        {
+          "sentence": "상업 부문이 113%, 정부 부문이 82% 성장했다.",
+          "missing": [
+            "113",
+            "82"
+          ]
+        },
+        {
+          "sentence": "2027년에도 잉여현금흐름 적자가 예상되고, 150억 달러 규모 신주 발행 계획으로 기존 주주 몫이 줄어들 수 있다.",
+          "missing": [
+            "150억 달러"
+          ]
+        },
+        {
+          "sentence": "영업이익 전 현금 이익(EBITDA) 마진은 47%로 직전 분기보다 약 7%p 올랐다.",
+          "missing": [
+            "47",
+            "7"
+          ]
+        },
+        {
+          "sentence": "올해 매출 전망은 31억 달러로, ARR 70억 달러 목표는 내년 2월로 미뤄졌다.",
+          "missing": [
+            "31억 달러",
+            "70억 달러"
+          ]
+        },
+        {
+          "sentence": "주가는 6월 고점(493달러)보다 아직 20% 이상 낮다.",
+          "missing": [
+            "20"
+          ]
+        },
+        {
+          "sentence": "12월 9일 이후 주가가 인수가 부근으로 올랐고 최근 종가는 252.78달러다.",
+          "missing": [
+            "252.78"
+          ]
+        },
+        {
+          "sentence": "인수 규모는 약 145억 달러다.",
+          "missing": [
+            "145억 달러"
+          ]
+        },
+        {
+          "sentence": "주가(252.78달러)가 인수가(267.35달러)보다 낮아 시장이 완료 지연·무산 위험을 일부 반영한다.",
+          "missing": [
+            "267.35"
+          ]
+        },
+        {
+          "sentence": "12월 17일 하루 8.5% 올랐고 종가는 52주 고점(12월 16일) 근처인 173달러다.",
+          "missing": [
+            "173"
+          ]
+        },
+        {
+          "sentence": "월가 애널리스트들은 목표가 기준으로 55% 가까운 상승 여력을 본다는 기사가 11월 말에 나왔다.",
+          "missing": [
+            "55"
+          ]
+        },
+        {
+          "sentence": "2026-11-23 크라우드스트라이크가 지스케일러를 약 440억 달러에 인수하기로 했다.",
+          "missing": [
+            "11",
+            "23"
+          ]
+        },
+        {
+          "sentence": "기한은 2027-11-23이고 반독점 심사만 남으면 2028-02-23까지 늘어난다.",
+          "missing": [
+            "11",
+            "02"
+          ]
+        },
+        {
+          "sentence": "현재가 170.23달러는 인수가 175달러보다 낮다.",
+          "missing": [
+            "175"
+          ]
+        },
+        {
+          "sentence": "습성 황반변성 3상에서 6개월에 1회 투여로 아일리아 대비 비열등성을 입증했고, 4분기에 신약 신청을 앞두고 있다.",
+          "missing": [
+            "1"
+          ]
+        },
+        {
+          "sentence": "키메라는 17억 5천만 달러, 오루카는 8억 달러 규모로 주식을 발행해 희석 부담이 있다.",
+          "missing": [
+            "17억 5"
+          ]
+        },
+        {
+          "sentence": "10x 지노믹스는 3분기 실적 발표에서 신제품 출시와 상향된 연간 전망을 내놓았다.",
+          "missing": [
+            "10"
+          ]
+        },
+        {
+          "sentence": "스테리스는 21억 달러 규모 인수를 마무리하고 회계연도 전망을 조정했다.",
+          "missing": [
+            "21억 달러"
+          ]
+        },
+        {
+          "sentence": "10x 지노믹스는 3분기 실적 발표에서 아테라(Atera) 출시와 상향된 전망을 내놓았다.",
+          "missing": [
+            "10"
+          ]
+        },
+        {
+          "sentence": "스테리스는 21억 달러 규모 인수를 마치고 회계연도 전망을 조정했다.",
+          "missing": [
+            "21억 달러"
+          ]
+        },
+        {
+          "sentence": "구글이 사이버보안용 AI 모델을 출시했다(2026-12-16).",
+          "missing": [
+            "12",
+            "16"
+          ]
+        },
+        {
+          "sentence": "기업용 AI 강화를 위해 소형 Gemini 모델이 새로 나왔다(2026-12-17).",
+          "missing": [
+            "12",
+            "17"
+          ]
+        },
+        {
+          "sentence": "첫 온사이트 양자컴퓨터 고객을 확보했다(2026-12-16).",
+          "missing": [
+            "12",
+            "16"
+          ]
+        },
+        {
+          "sentence": "FTC 청구를 10억 달러에 합의하는 것으로 보도됐다(2026-12-17).",
+          "missing": [
+            "12",
+            "17"
+          ]
+        },
+        {
+          "sentence": "주가가 고점 대비 30% 하락했다는 기사가 나왔다(2026-12-17).",
+          "missing": [
+            "12",
+            "17"
+          ]
+        },
+        {
+          "sentence": "미국 4개 주가 알파벳을 포함한 AI 기업을 안전 문제로 고소했다.",
+          "missing": [
+            "4"
+          ]
+        },
+        {
+          "sentence": "3분기 매출 23.1억 달러(+95.9%)로 컨센서스를 넘었고 연간 가이던스를 올렸으나, 신규 계약 증가율 둔화로 시간 외 주가는 3% 하락했다.",
+          "missing": [
+            "23.1억 달러",
+            "95.9"
+          ]
+        },
+        {
+          "sentence": "신규 계약 증가율은 48.6%에서 5.7%로 낮아졌고 장기 계약잔고(RPO)는 직전 분기보다 줄었다.",
+          "missing": [
+            "48.6",
+            "5.7"
+          ]
+        },
+        {
+          "sentence": "다음 분기 매출 전망은 387억 달러로 전년 대비 약 2배.",
+          "missing": [
+            "2"
+          ]
+        },
+        {
+          "sentence": "2027 회계연도 AI 매출 전망 1,250억 달러로 상향, 다음 분기 매출총이익률 전망 71%로 추가 하락.",
+          "missing": [
+            "1,250억 달러"
+          ]
+        },
+        {
+          "sentence": "9월 분기 주당순이익 0.24달러로 예상 0.41달러를 40.7% 하회, 직전 3개 분기는 예상 상회.",
+          "missing": [
+            "3"
+          ]
+        },
+        {
+          "sentence": "KT-621 아토피 피부염 2b상 결과 발표, 주가 하루 30% 급등",
+          "missing": [
+            "2b",
+            "621"
+          ]
+        },
+        {
+          "sentence": "2분기는 10.7% 증가.",
+          "missing": [
+            "10.7"
+          ]
+        }
+      ]
+    },
+    "reusedFrom": null,
+    "researchedOn": "2026-12-18"
   }
 };
