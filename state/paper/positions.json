@@ -9,20 +9,20 @@
       "entryDate": "2026-12-14",
       "entryAt": "0940",
       "entry": 156.09,
-      "stop": 149.2,
+      "stop": 156.09,
       "stop0": 149.2,
       "risk": 6.89,
       "riskPerSharePct": 4.41,
       "weightPct": 5.7,
-      "left": 1,
-      "realR": 0,
-      "realPct": 0,
-      "partial": false,
-      "days": 2,
-      "mfe": 2.4593613933236567,
+      "left": 0.6667,
+      "realR": 1.2048761137880994,
+      "realPct": 0.3031526658773786,
+      "partial": true,
+      "days": 3,
+      "mfe": 4.188679245283017,
       "mae": -0.3918432510885356,
-      "last": 170.5,
-      "lastDate": "2026-12-16",
+      "last": 181,
+      "lastDate": "2026-12-17",
       "regime": "yellow",
       "fills": [
         {
@@ -32,6 +32,14 @@
           "frac": 1,
           "px": 156.09,
           "why": "진입"
+        },
+        {
+          "date": "2026-12-17",
+          "at": "close",
+          "side": "sell",
+          "frac": 0.3333,
+          "px": 181,
+          "why": "부분 익절"
         }
       ],
       "ctx": {
@@ -67,8 +75,8 @@
         },
         "score": 45.7
       },
-      "lastBarT": 1797454500000,
-      "_lastCloseDate": "2026-12-16"
+      "lastBarT": 1797540900000,
+      "_lastCloseDate": "2026-12-17"
     },
     {
       "id": "LSCC-2026-12-15-nextOpen",
@@ -88,11 +96,11 @@
       "realR": 0,
       "realPct": 0,
       "partial": false,
-      "days": 1,
-      "mfe": 1.7899565822888492,
+      "days": 2,
+      "mfe": 3.184355580521712,
       "mae": -0.28906131142552854,
-      "last": 170.5,
-      "lastDate": "2026-12-16",
+      "last": 181.36,
+      "lastDate": "2026-12-17",
       "regime": "yellow",
       "fills": [
         {
@@ -137,8 +145,8 @@
         },
         "score": 45.7
       },
-      "lastBarT": 1797454500000,
-      "_lastCloseDate": "2026-12-16"
+      "lastBarT": 1797540900000,
+      "_lastCloseDate": "2026-12-17"
     }
   ]
 }
