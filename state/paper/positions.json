@@ -18,11 +18,11 @@
       "realR": 1.2048761137880994,
       "realPct": 0.3031526658773786,
       "partial": true,
-      "days": 3,
-      "mfe": 4.188679245283017,
+      "days": 4,
+      "mfe": 4.937590711175619,
       "mae": -0.3918432510885356,
-      "last": 181,
-      "lastDate": "2026-12-17",
+      "last": 185.09,
+      "lastDate": "2026-12-18",
       "regime": "yellow",
       "fills": [
         {
@@ -75,8 +75,8 @@
         },
         "score": 45.7
       },
-      "lastBarT": 1797540900000,
-      "_lastCloseDate": "2026-12-17"
+      "lastBarT": 1797627300000,
+      "_lastCloseDate": "2026-12-18"
     },
     {
       "id": "LSCC-2026-12-15-nextOpen",
@@ -87,20 +87,20 @@
       "entryDate": "2026-12-15",
       "entryAt": "0930",
       "entry": 157.74,
-      "stop": 149.2,
+      "stop": 157.74,
       "stop0": 149.2,
       "risk": 8.5449,
       "riskPerSharePct": 5.42,
       "weightPct": 4.6,
-      "left": 1,
-      "realR": 0,
-      "realPct": 0,
-      "partial": false,
-      "days": 2,
-      "mfe": 3.184355580521712,
+      "left": 0.6667,
+      "realR": 1.0523673777340865,
+      "realPct": 0.2622348194979077,
+      "partial": true,
+      "days": 3,
+      "mfe": 3.7882245549977185,
       "mae": -0.28906131142552854,
-      "last": 181.36,
-      "lastDate": "2026-12-17",
+      "last": 184.72,
+      "lastDate": "2026-12-18",
       "regime": "yellow",
       "fills": [
         {
@@ -110,6 +110,14 @@
           "frac": 1,
           "px": 157.74,
           "why": "진입"
+        },
+        {
+          "date": "2026-12-18",
+          "at": "close",
+          "side": "sell",
+          "frac": 0.3333,
+          "px": 184.72,
+          "why": "부분 익절"
         }
       ],
       "ctx": {
@@ -145,8 +153,8 @@
         },
         "score": 45.7
       },
-      "lastBarT": 1797540900000,
-      "_lastCloseDate": "2026-12-17"
+      "lastBarT": 1797627300000,
+      "_lastCloseDate": "2026-12-18"
     }
   ]
 }
