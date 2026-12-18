@@ -5,14 +5,23 @@ window.BLOG_DATA = {
   "t13": {
     "posts": [],
     "lastScan": {
-      "session": "2026-12-17",
+      "session": "2026-12-18",
       "regime": {
         "verdict": "red",
-        "ko": "🔴 10일선이 20일선 아래 2일째(2026-12-15부터) — 새로 사지 않고, 들고 있는 것도 정리 검토"
+        "ko": "🔴 10일선이 20일선 아래 3일째(2026-12-15부터) — 새로 사지 않고, 들고 있는 것도 정리 검토"
       },
-      "snapDate": "2026-12-17",
-      "breakouts": 13,
-      "near": []
+      "snapDate": "2026-12-18",
+      "breakouts": 8,
+      "near": [
+        {
+          "ticker": "FTNT",
+          "miss": [
+            "3-3",
+            "3-4"
+          ],
+          "breakVol": 3.06
+        }
+      ]
     },
     "list": [
       {
@@ -96,5 +105,5 @@ window.BLOG_DATA = {
       }
     ]
   },
-  "updated": "2026-12-17T22:56:31.681Z"
+  "updated": "2026-12-18T23:16:04.969Z"
 };
