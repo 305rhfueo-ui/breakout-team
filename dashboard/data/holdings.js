@@ -1,5 +1,5 @@
 window.HOLDINGS_DATA = {
-  "updated": "2026-12-18T13:00:09.624Z",
+  "updated": "2026-12-18T22:10:07.735Z",
   "source": "trades.json",
   "sourceUrl": "https://305rhfueo-ui.github.io/trading-journal/",
   "holdings": [
@@ -9,13 +9,28 @@ window.HOLDINGS_DATA = {
       "items": [
         {
           "type": "news",
+          "title": "Is Palantir's Slowing Contract Growth a Warning Sign or a Misleading Metric?",
+          "url": "https://www.nasdaq.com/articles/palantirs-slowing-contract-growth-warning-sign-or-misleading-metric",
+          "date": "2026-12-18",
+          "publisher": "MarketBeat",
+          "ko": "팔란티어 6% 상승, 계약 성장 둔화 논란",
+          "tone": "neutral",
+          "isNew": true,
+          "headline": "팔란티어 6% 상승, 계약 성장 둔화 논란",
+          "easy": "기사 요약에 따르면 팔란티어 주가가 12월 17일 6% 넘게 올라 194달러 근처에서 거래됐다. 거래량은 비교적 적었고 시장 전반이 반등한 날이었다. 이 상승으로 올해 수익률은 9%를 넘었다. 제목은 계약 성장 둔화가 경고 신호인지 오해를 부르는 지표인지를 묻지만, 본문이 없어 결론은 기사에 안 나왔다.",
+          "whyMatters": "주가 상승이 이익인 보유자에게 단기 반등은 반가운 소식이다. 다만 계약 성장 둔화 논쟁의 결론은 확인되지 않았고, 거래량이 적은 상승이라는 점도 참고할 만하다.",
+          "quote": null,
+          "read": false
+        },
+        {
+          "type": "news",
           "title": "Should You Sell Palantir Stock After Michael Burry's Latest Bubble Warning?",
           "url": "https://www.nasdaq.com/articles/should-you-sell-palantir-stock-after-michael-burrys-latest-bubble-warning",
           "date": "2026-12-18",
           "publisher": "The Motley Fool",
           "ko": "버리, 팔란티어 공매도 베팅에 새 소식 없다고 밝혀",
           "tone": "neutral",
-          "isNew": true,
+          "isNew": false,
           "headline": "버리, 팔란티어 공매도 베팅에 새 소식 없다고 밝혀",
           "easy": "마이클 버리가 뉴스레터 독자들에게 팔란티어에 건 베팅에 대해 새로 알릴 내용이 없다고 했다는 내용이다. 제목은 버블 경고 뒤 팔란티어를 팔아야 하는지 묻고 있다. 본문은 제공되지 않아 그 이상의 배경과 수치는 기사에 안 나왔다.",
           "whyMatters": "팔란티어를 보유한 입장에서는 새로운 악재가 확인된 것은 아니지만, 유명 투자자의 반대 베팅이 계속된다는 점은 심리적 부담으로 작용할 수 있습니다.",
@@ -94,21 +109,6 @@ window.HOLDINGS_DATA = {
           "headline": "AI 핵심주 조정 속에서도 팔란티어는 상대적으로 강세",
           "easy": "기사 제목과 요약에 따르면 핵심 AI 종목들이 조정을 받는 가운데 팔란티어, 제타 글로벌, 메타 플랫폼 주가는 상대적으로 강한 모습을 보였다. 투자자들이 다음 AI 수혜 종목군으로 자금을 옮기고 있다는 설명이다. 본문은 확인하지 못해 구체적인 수치나 이유는 기사에 안 나왔다.",
           "whyMatters": "팔란티어를 보유한 입장에서는 AI 시장 조정기에도 상대적으로 버틴다는 평가라 우호적이다. 다만 제목·요약만 본 내용이라 근거는 제한적이다.",
-          "quote": null,
-          "read": false
-        },
-        {
-          "type": "news",
-          "title": "Will Palantir Be Paying a Dividend in 5 Years?",
-          "url": "https://www.nasdaq.com/articles/will-palantir-be-paying-dividend-5-years",
-          "date": "2026-12-14",
-          "publisher": "The Motley Fool",
-          "ko": "팔란티어, 5년 뒤 배당을 줄지 따져보는 기사",
-          "tone": "neutral",
-          "isNew": false,
-          "headline": "팔란티어, 5년 뒤 배당을 줄지 따져보는 기사",
-          "easy": "팔란티어의 배당 가능성을 다룬 기사다. 제공된 요약에는 최근 4개 분기 동안 잉여현금흐름이 약 40억 달러였다는 내용만 나왔다. 본문은 없어서 배당 전망의 결론이나 근거는 기사에 안 나왔다.",
-          "whyMatters": "보유 중이라면 현금 창출력이 탄탄하다는 점은 참고할 만하다. 다만 배당 여부는 이 요약만으로는 알 수 없고, 주가 방향과도 직접 관련이 없다.",
           "quote": null,
           "read": false
         },
