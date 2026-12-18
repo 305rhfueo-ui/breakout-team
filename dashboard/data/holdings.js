@@ -1,5 +1,5 @@
 window.HOLDINGS_DATA = {
-  "updated": "2026-12-17T22:10:07.547Z",
+  "updated": "2026-12-18T13:00:09.624Z",
   "source": "trades.json",
   "sourceUrl": "https://305rhfueo-ui.github.io/trading-journal/",
   "holdings": [
@@ -7,6 +7,21 @@ window.HOLDINGS_DATA = {
       "ticker": "PLTR",
       "side": "long",
       "items": [
+        {
+          "type": "news",
+          "title": "Should You Sell Palantir Stock After Michael Burry's Latest Bubble Warning?",
+          "url": "https://www.nasdaq.com/articles/should-you-sell-palantir-stock-after-michael-burrys-latest-bubble-warning",
+          "date": "2026-12-18",
+          "publisher": "The Motley Fool",
+          "ko": "버리, 팔란티어 공매도 베팅에 새 소식 없다고 밝혀",
+          "tone": "neutral",
+          "isNew": true,
+          "headline": "버리, 팔란티어 공매도 베팅에 새 소식 없다고 밝혀",
+          "easy": "마이클 버리가 뉴스레터 독자들에게 팔란티어에 건 베팅에 대해 새로 알릴 내용이 없다고 했다는 내용이다. 제목은 버블 경고 뒤 팔란티어를 팔아야 하는지 묻고 있다. 본문은 제공되지 않아 그 이상의 배경과 수치는 기사에 안 나왔다.",
+          "whyMatters": "팔란티어를 보유한 입장에서는 새로운 악재가 확인된 것은 아니지만, 유명 투자자의 반대 베팅이 계속된다는 점은 심리적 부담으로 작용할 수 있습니다.",
+          "quote": null,
+          "read": false
+        },
         {
           "type": "news",
           "title": "Prediction: Here's What a $5,000 Investment in Palantir Stock Could Be Worth in 2031",
