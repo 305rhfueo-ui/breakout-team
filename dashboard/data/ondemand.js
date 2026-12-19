@@ -1,6 +1,1334 @@
 window.ONDEMAND_DATA = {
   "items": [
     {
+      "ticker": "TLN",
+      "nameKo": "탈런 에너지",
+      "sector": "Utilities",
+      "industry": "Utilities - Independent Power Producers",
+      "industryRank": null,
+      "requestedOn": "2026-12-19",
+      "session": "2026-12-18",
+      "at": "2026-12-19T06:45:06.830Z",
+      "verdict": "조건부",
+      "verdictLine": "시장이 빨간불이고 12월 18일 피벗 400.71 을 이미 넘은 추격 구간이라, 성장 근거는 강해도 지금은 조건부다.",
+      "basis": [
+        {
+          "point": "시장 판정이 빨강이라 새로 사는 구간이 아니다 — 10일선이 20일선 아래 3일째다.",
+          "side": "against",
+          "checkRef": "차트:시장"
+        },
+        {
+          "point": "이미 2026-12-18 피벗 400.71 을 넘어 뒤쫓아 사는 자리다.",
+          "side": "against",
+          "checkRef": "차트:피벗 거리"
+        },
+        {
+          "point": "쉬는 동안 저점 상승 0회에 최근 5일 거래량이 20일 평균의 1.11배로, 거래가 마르지 않았다.",
+          "side": "against",
+          "checkRef": "차트:거래량 마름"
+        },
+        {
+          "point": "선행 상승 43%로 기준 30%를 넘고, 12월 18일 상승봉에 20일 평균의 2.68배 거래량이 실렸다.",
+          "side": "for",
+          "checkRef": "차트:돌파 거래량"
+        },
+        {
+          "point": "상대강도가 3개월 상위 2.3%로 업종 주도주 조건을 넘는다.",
+          "side": "for",
+          "checkRef": "CANSLIM:L"
+        },
+        {
+          "point": "AWS 최대 1,920MW 공급과 가스 발전소 3기 인수로 새로운 성장 동력이 매출·현금흐름 숫자까지 확인된다.",
+          "side": "for",
+          "checkRef": "d1"
+        },
+        {
+          "point": "최근 분기 순이익이 1년 전보다 -227.8%로 이익 기준은 못 넘는다.",
+          "side": "against",
+          "checkRef": "CANSLIM:C"
+        }
+      ],
+      "conditions": [
+        "시장 판정이 빨강에서 초록으로 바뀌어 10일선이 20일선 위로 복귀하는지",
+        "가격이 피벗 400.71 아래 하루 변동폭 4.09% 안으로 되돌아와 새로 쉬는 구간을 만드는지",
+        "그 구간에서 최근 5일 거래량이 20일 평균의 0.7배 이하로 마르고 저점이 높아지는지",
+        "다음 돌파봉에 20일 평균의 2배 이상 거래량이 실리는지"
+      ],
+      "invalidation": "종가가 예비 손절 384.97 아래로 내려가면 이 판단은 틀린 것이다. 20일선 371.06 아래로 마감하면 쉬는 구간 자체가 무너진 것으로 본다.",
+      "dataLimits": "기관 보유 자료 없음 · 국내 증권사 리포트 0건 · 증권사 리포트 원문 PDF 없음 · 확정된 실적 발표일 없이 야후 추정치뿐이다.",
+      "verdictAdjusted": null,
+      "verdictOriginal": null,
+      "gates": {
+        "blocked": true,
+        "reasons": [
+          {
+            "key": "market_red",
+            "ko": "시장 판정이 빨간불이다 (신규 매수 금지 구간)"
+          },
+          {
+            "key": "post_breakout",
+            "ko": "이미 피벗 400.71 을 넘었다(2026-12-18) — 넘은 뒤에 사는 것은 추격이다"
+          }
+        ],
+        "asOf": {
+          "bar": "2026-12-18",
+          "market": "2026-12-18"
+        }
+      },
+      "setup": {
+        "state": "post",
+        "grade": "B",
+        "pivot": 400.71,
+        "stop": 384.97,
+        "distToPivotPct": 2.1,
+        "distToPivotAdr": 0.52,
+        "riskPerSharePct": 3.93,
+        "extensionAdr": 2.07,
+        "adrPct": 4.09,
+        "breakDate": "2026-12-18",
+        "chase": false,
+        "metrics": {
+          "baseBars": 13,
+          "baseWeeks": 2.6,
+          "depthPct": 12,
+          "priorMovePct": 43.2,
+          "higherLows": 0,
+          "contraction": 0.9,
+          "closeRange10Adr": 2,
+          "surf10": 1.13,
+          "surf20": 1.34,
+          "slope20": 0.39,
+          "baseLow": 352.65,
+          "lastSwingLow": 352.65
+        },
+        "reasons": [
+          "선행 상승 +43%",
+          "베이스 2.6주",
+          "깊이 12%",
+          "✗ 저점 상승 0회",
+          "진폭 0.9배 · 10일 종가폭 2 ADR",
+          "10일선 +1.1 ADR · 20일선 +1.3 ADR",
+          "20일선 기울기 +0.39%"
+        ],
+        "earnings": null
+      },
+      "checks": {
+        "qm": [
+          {
+            "item": "선행 상승",
+            "status": "충족",
+            "evidence": "선행 상승 43% · 기준 30%↑"
+          },
+          {
+            "item": "횡보 길이",
+            "status": "충족",
+            "evidence": "베이스 2.6주 · 기준 2~8주"
+          },
+          {
+            "item": "저점 높아짐",
+            "status": "미충족",
+            "evidence": "저점 상승 0회 · 진폭 0.9배(1 미만이면 좁아짐)"
+          },
+          {
+            "item": "깊이",
+            "status": "충족",
+            "evidence": "베이스 깊이 12% · ADR 4.09%의 2.9배 · 선행 상승의 절반 22%"
+          },
+          {
+            "item": "이평선 위",
+            "status": "충족",
+            "evidence": "종가 409.15 · 20일선 371.06 · 50일선 360.79"
+          },
+          {
+            "item": "거래량 마름",
+            "status": "미충족",
+            "evidence": "최근 5일 거래량 = 20일 평균의 1.11배 · 기준 0.7 이하"
+          },
+          {
+            "item": "돌파 거래량",
+            "status": "충족",
+            "evidence": "2026-12-18 돌파봉 거래량 = 20일 평균의 2.68배 · 기준 2배"
+          },
+          {
+            "item": "피벗 거리",
+            "status": "미충족",
+            "evidence": "이미 2026-12-18 피벗 400.71 돌파 — 추격 구간"
+          },
+          {
+            "item": "손절 폭",
+            "status": "충족",
+            "evidence": "예비 손절 폭 3.93% · ADR 4.09%"
+          },
+          {
+            "item": "10일선 이격",
+            "status": "미충족",
+            "evidence": "10일선 위 2.1 ADR · 기준 2 ADR 이하"
+          },
+          {
+            "item": "시장",
+            "status": "미충족",
+            "evidence": "한별 판정 빨강"
+          }
+        ],
+        "canslim": [
+          {
+            "item": "C 최근 분기 이익",
+            "status": "미충족",
+            "evidence": "최근 분기 순이익 전년비 -227.8% · 기준 +25% (순이익 기준, 주식 수 변동 미반영)"
+          },
+          {
+            "item": "A 연간 이익 성장",
+            "status": "미충족",
+            "evidence": "사이트 최근 3분기 순이익 -228%/흑자전환/-543% — 모두 늘었으면 최근 1년 성장(부분 충족). 3년 추세·ROE 는 확인 불가"
+          },
+          {
+            "item": "N 신제품·신서비스",
+            "status": "확인 불가",
+            "evidence": "N 분석 대기 — N 심층분석이 회사 공시 원문(실적 보도자료·10-Q 경영진 설명)으로 신제품·신서비스와 그 매출·이익 영향을 조사한다 · 참고: 52주 고점의 91%"
+          },
+          {
+            "item": "S 수급",
+            "status": "충족",
+            "evidence": "최근 5일 거래량 1.11배(20일 평균 대비) · 오늘 거래대금 2.69배(상승일) · 상장주식 44M주(한국투자증권) · 유통주식은 확인 불가"
+          },
+          {
+            "item": "L 주도주",
+            "status": "충족",
+            "evidence": "상대강도 상위 1M 9.06% · 3M 2.3% · 6M 32.96% · 기준 상위 20%"
+          },
+          {
+            "item": "I 기관 보유",
+            "status": "확인 불가",
+            "evidence": "기관 보유 자료를 받지 않는다"
+          },
+          {
+            "item": "M 시장 방향",
+            "status": "미충족",
+            "evidence": "한별 판정 빨강"
+          }
+        ]
+      },
+      "kis": {
+        "ticker": "TLN",
+        "fetchedAt": "2026-12-19",
+        "source": "한국투자증권 Open API",
+        "per": 70.86,
+        "pbr": 12.19,
+        "eps": 5.74,
+        "bps": 33.39,
+        "shares": 43505314,
+        "marketCapM": 17710,
+        "high52": 449.8409,
+        "high52Date": "2026-06-18",
+        "low52": 279.77,
+        "low52Date": "2026-09-15",
+        "last": 407.08,
+        "prevClose": 389.58,
+        "nameKo": "탈런 에너지",
+        "nameEn": "TALEN ENERGY CORPORATION",
+        "listedOn": "2024-07-10",
+        "exchange": "나스닥",
+        "listedShares": 43505314
+      },
+      "estimates": {
+        "ticker": "TLN",
+        "url": "https://finance.yahoo.com/quote/TLN/analysis/",
+        "fetchedAt": "2026-12-19",
+        "source": "Yahoo Finance",
+        "periods": [
+          {
+            "period": "0q",
+            "endDate": "2026-12-31",
+            "eps": 8.99,
+            "epsLow": 5.51,
+            "epsHigh": 12.48,
+            "epsYearAgo": 4.38,
+            "epsAnalysts": 2,
+            "epsGrowth": 105.1,
+            "epsCur": "USD",
+            "rev": 1224289130,
+            "revAnalysts": 7,
+            "revYearAgo": 749000000,
+            "revGrowth": 63.5,
+            "revCur": "USD"
+          },
+          {
+            "period": "+1q",
+            "endDate": "2027-03-31",
+            "eps": 8.43,
+            "epsLow": 7.63,
+            "epsHigh": 9.22,
+            "epsYearAgo": 4.38,
+            "epsAnalysts": 2,
+            "epsGrowth": 92.4,
+            "epsCur": "USD",
+            "rev": 1385921690,
+            "revAnalysts": 5,
+            "revYearAgo": 1129000000,
+            "revGrowth": 22.8,
+            "revCur": "USD"
+          },
+          {
+            "period": "0y",
+            "endDate": "2026-12-31",
+            "eps": 22.86,
+            "epsLow": 16.76,
+            "epsHigh": 29.15,
+            "epsYearAgo": 9.06,
+            "epsAnalysts": 5,
+            "epsGrowth": 152.3,
+            "epsCur": "USD",
+            "rev": 4426260590,
+            "revAnalysts": 15,
+            "revYearAgo": 2581000000,
+            "revGrowth": 71.5,
+            "revCur": "USD"
+          },
+          {
+            "period": "+1y",
+            "endDate": "2027-12-31",
+            "eps": 32.34,
+            "epsLow": 27.26,
+            "epsHigh": 37.06,
+            "epsYearAgo": 22.86,
+            "epsAnalysts": 5,
+            "epsGrowth": 41.5,
+            "epsCur": "USD",
+            "rev": 5076837320,
+            "revAnalysts": 15,
+            "revYearAgo": 4426260590,
+            "revGrowth": 14.7,
+            "revCur": "USD"
+          }
+        ],
+        "changes": [
+          {
+            "period": "0q",
+            "endDate": "2026-12-31",
+            "cur": "USD",
+            "now": 8.99,
+            "d7": 0,
+            "d30": 55.1,
+            "d90": 53.9,
+            "ago90": 5.84,
+            "up7": 0,
+            "up30": 0,
+            "down7": 0,
+            "down30": 0
+          },
+          {
+            "period": "+1q",
+            "endDate": "2027-03-31",
+            "cur": "USD",
+            "now": 8.43,
+            "d7": 32.7,
+            "d30": 20.2,
+            "d90": 21.2,
+            "ago90": 6.95,
+            "up7": 0,
+            "up30": 0,
+            "down7": 0,
+            "down30": 1
+          },
+          {
+            "period": "0y",
+            "endDate": "2026-12-31",
+            "cur": "USD",
+            "now": 22.86,
+            "d7": 2,
+            "d30": -0.1,
+            "d90": 2.5,
+            "ago90": 22.31,
+            "up7": 0,
+            "up30": 2,
+            "down7": 1,
+            "down30": 2
+          },
+          {
+            "period": "+1y",
+            "endDate": "2027-12-31",
+            "cur": "USD",
+            "now": 32.34,
+            "d7": -0.4,
+            "d30": 0.6,
+            "d90": 5.1,
+            "ago90": 30.77,
+            "up7": 0,
+            "up30": 2,
+            "down7": 1,
+            "down30": 2
+          }
+        ],
+        "surprises": [
+          {
+            "quarter": "2026-09-30",
+            "actual": 5.89,
+            "estimate": 7.46,
+            "surprisePct": -21,
+            "cur": "USD"
+          },
+          {
+            "quarter": "2026-06-30",
+            "actual": 2.37,
+            "estimate": 3.39,
+            "surprisePct": -30,
+            "cur": "USD"
+          },
+          {
+            "quarter": "2026-03-31",
+            "actual": 4.38,
+            "estimate": 4.26,
+            "surprisePct": 2.9,
+            "cur": "USD"
+          },
+          {
+            "quarter": "2025-12-31",
+            "actual": 4.38,
+            "estimate": 4.33,
+            "surprisePct": 1.2,
+            "cur": "USD"
+          }
+        ],
+        "beats": 2,
+        "ratings": {
+          "upgrades": 0,
+          "downgrades": 0,
+          "initiations": 3,
+          "ptRaised": 2,
+          "ptLowered": 4,
+          "total": 9,
+          "recent": [
+            {
+              "date": "2026-11-20",
+              "firm": "Oppenheimer",
+              "action": "main",
+              "from": "Outperform",
+              "to": "Outperform",
+              "ptAction": "Raises",
+              "pt": 450,
+              "ptPrior": 400
+            },
+            {
+              "date": "2026-11-04",
+              "firm": "Evercore ISI Group",
+              "action": "main",
+              "from": "Outperform",
+              "to": "Outperform",
+              "ptAction": "Raises",
+              "pt": 515,
+              "ptPrior": 499
+            },
+            {
+              "date": "2026-10-28",
+              "firm": "CIBC",
+              "action": "main",
+              "from": "Outperformer",
+              "to": "Outperformer",
+              "ptAction": "Lowers",
+              "pt": 493,
+              "ptPrior": 499
+            },
+            {
+              "date": "2026-10-28",
+              "firm": "Wells Fargo",
+              "action": "main",
+              "from": "Overweight",
+              "to": "Overweight",
+              "ptAction": "Lowers",
+              "pt": 479,
+              "ptPrior": 501
+            },
+            {
+              "date": "2026-10-27",
+              "firm": "Barclays",
+              "action": "main",
+              "from": "Overweight",
+              "to": "Overweight",
+              "ptAction": "Lowers",
+              "pt": 387,
+              "ptPrior": 408
+            },
+            {
+              "date": "2026-10-22",
+              "firm": "TD Cowen",
+              "action": "init",
+              "from": null,
+              "to": "Buy",
+              "ptAction": "Announces",
+              "pt": 475,
+              "ptPrior": null
+            },
+            {
+              "date": "2026-10-22",
+              "firm": "HSBC",
+              "action": "init",
+              "from": null,
+              "to": "Buy",
+              "ptAction": "Announces",
+              "pt": 444.3,
+              "ptPrior": null
+            },
+            {
+              "date": "2026-10-21",
+              "firm": "Morgan Stanley",
+              "action": "main",
+              "from": "Overweight",
+              "to": "Overweight",
+              "ptAction": "Lowers",
+              "pt": 504,
+              "ptPrior": 514
+            },
+            {
+              "date": "2026-10-16",
+              "firm": "CIBC",
+              "action": "init",
+              "from": null,
+              "to": "Outperformer",
+              "ptAction": "Announces",
+              "pt": 499,
+              "ptPrior": null
+            }
+          ]
+        },
+        "nextEarnings": {
+          "date": "2027-02-25",
+          "upcoming": true,
+          "estimated": true
+        }
+      },
+      "cnbc": [],
+      "detail": {
+        "fetchedAt": "2026-12-19",
+        "nameKo": "탈런 에너지",
+        "nameEn": "TALEN ENERGY CORPORATION",
+        "financials": {
+          "profitLabel": "영업이익",
+          "marginLabel": "영업이익률",
+          "unit": "USD",
+          "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001622536&type=10-Q",
+          "quarters": [
+            {
+              "periodEnd": "2026-09-30",
+              "derived": false,
+              "revenue": 1663000000,
+              "profit": 255000000,
+              "netIncome": 138000000,
+              "margin": 15.3,
+              "yoy": {
+                "revenue": 138.6,
+                "profit": -3,
+                "netIncome": -33.3,
+                "priorEnd": "2025-09-30"
+              }
+            },
+            {
+              "periodEnd": "2026-06-30",
+              "derived": false,
+              "revenue": 894000000,
+              "profit": -72000000,
+              "netIncome": -92000000,
+              "margin": -8.1,
+              "yoy": {
+                "revenue": 118.6,
+                "profit": -209.1,
+                "netIncome": -227.8,
+                "priorEnd": "2025-06-30"
+              }
+            },
+            {
+              "periodEnd": "2026-03-31",
+              "derived": false,
+              "revenue": 1568000000,
+              "profit": 210000000,
+              "netIncome": null,
+              "margin": 13.4,
+              "yoy": {
+                "revenue": 139.8,
+                "profit": 298.1,
+                "netIncome": null,
+                "priorEnd": "2025-03-31"
+              }
+            },
+            {
+              "periodEnd": "2025-12-31",
+              "derived": true,
+              "revenue": 758000000,
+              "profit": -313000000,
+              "netIncome": -363000000,
+              "margin": -41.3,
+              "yoy": {
+                "revenue": 114.7,
+                "profit": -2056.2,
+                "netIncome": -542.7,
+                "priorEnd": "2024-12-31"
+              }
+            }
+          ]
+        },
+        "news": {
+          "items": [
+            {
+              "title": "Will Faster Nuclear Power Sales to AWS Boost Talen Energy's FCF?",
+              "url": "https://www.nasdaq.com/articles/will-faster-nuclear-power-sales-aws-boost-talen-energys-fcf",
+              "date": "2026-12-18",
+              "publisher": "Zacks"
+            },
+            {
+              "title": "Talen: 3 Key Takeaways for Long-Term Investors",
+              "url": "https://www.nasdaq.com/articles/talen-3-key-takeaways-long-term-investors",
+              "date": "2026-12-17",
+              "publisher": "The Motley Fool"
+            },
+            {
+              "title": "TLN Has 300 MW of Uncontracted Nuclear Power: What's Next?",
+              "url": "https://www.nasdaq.com/articles/tln-has-300-mw-uncontracted-nuclear-power-whats-next",
+              "date": "2026-12-09",
+              "publisher": "Zacks"
+            },
+            {
+              "title": "Talen Energy Corporation (TLN) Up 18.1% Since Last Earnings Report: Can It Continue?",
+              "url": "https://www.nasdaq.com/articles/talen-energy-corporation-tln-181-last-earnings-report-can-it-continue",
+              "date": "2026-12-03",
+              "publisher": "Zacks"
+            }
+          ]
+        },
+        "filings": [
+          {
+            "form": "8-K",
+            "filingDate": "2026-11-12",
+            "itemsKo": [
+              "기타 중요사건"
+            ],
+            "isEarnings": false,
+            "url": "https://www.sec.gov/Archives/edgar/data/1622536/000162253626000088/tln-20261109.htm"
+          },
+          {
+            "form": "8-K",
+            "filingDate": "2026-11-03",
+            "itemsKo": [
+              "실적 발표",
+              "재무제표·첨부"
+            ],
+            "isEarnings": true,
+            "url": "https://www.sec.gov/Archives/edgar/data/1622536/000162253626000084/tln-20261103.htm"
+          },
+          {
+            "form": "8-K",
+            "filingDate": "2026-09-29",
+            "itemsKo": [
+              "임원 변동",
+              "Reg FD 공시",
+              "기타 중요사건",
+              "재무제표·첨부"
+            ],
+            "isEarnings": false,
+            "url": "https://www.sec.gov/Archives/edgar/data/1622536/000162253626000074/tln-20260925.htm"
+          },
+          {
+            "form": "8-K",
+            "filingDate": "2026-08-05",
+            "itemsKo": [
+              "실적 발표",
+              "재무제표·첨부"
+            ],
+            "isEarnings": true,
+            "url": "https://www.sec.gov/Archives/edgar/data/1622536/000162253626000065/tln-20260805.htm"
+          },
+          {
+            "form": "8-K",
+            "filingDate": "2026-07-14",
+            "itemsKo": [
+              "Reg FD 공시",
+              "재무제표·첨부"
+            ],
+            "isEarnings": false,
+            "url": "https://www.sec.gov/Archives/edgar/data/1622536/000162253626000058/tln-20260714.htm"
+          },
+          {
+            "form": "8-K",
+            "filingDate": "2026-06-15",
+            "itemsKo": [
+              "중요 계약 체결",
+              "2.01",
+              "2.03",
+              "3.02",
+              "Reg FD 공시",
+              "재무제표·첨부"
+            ],
+            "isEarnings": false,
+            "url": "https://www.sec.gov/Archives/edgar/data/1622536/000162253626000048/tln-20260615.htm"
+          }
+        ],
+        "krReports": {
+          "total": 0,
+          "reports": []
+        }
+      },
+      "rank": {
+        "m1": 9.06,
+        "m3": 2.3,
+        "m6": 32.96
+      },
+      "yahooNews": [
+        {
+          "title": "Jim Cramer: AWS Alone “Could Be Doing More Than a Trillion Dollars” a Year. Retail Is Becoming Amazon’s Sideshow",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-aws-alone-could-181859558.html",
+          "date": "2026-12-18",
+          "publisher": "TIKR",
+          "via": "Yahoo"
+        },
+        {
+          "title": "Will Faster Nuclear Power Sales to AWS Boost Talen Energy's FCF?",
+          "url": "https://finance.yahoo.com/energy/articles/faster-nuclear-power-sales-aws-123900939.html",
+          "date": "2026-12-18",
+          "publisher": "Zacks",
+          "via": "Yahoo"
+        },
+        {
+          "title": "Talen: 3 Key Takeaways for Long-Term Investors",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/talen-3-key-takeaways-long-034819017.html",
+          "date": "2026-12-17",
+          "publisher": "Motley Fool",
+          "via": "Yahoo"
+        },
+        {
+          "title": "AWS Is “Materially Supply Constrained” Today, Says Its CEO. So Much for an AI Glut",
+          "url": "https://finance.yahoo.com/technology/ai/articles/aws-materially-supply-constrained-today-115046595.html",
+          "date": "2026-12-12",
+          "publisher": "TIKR",
+          "via": "Yahoo"
+        },
+        {
+          "title": "TLN Has 300 MW of Uncontracted Nuclear Power: What's Next?",
+          "url": "https://finance.yahoo.com/news/tln-300-mw-uncontracted-nuclear-121900520.html",
+          "date": "2026-12-09",
+          "publisher": "Zacks",
+          "via": "Yahoo"
+        }
+      ],
+      "teamView": {
+        "seojun": null,
+        "doyun": {
+          "lists": [
+            "거래대금 상위"
+          ],
+          "lead": null,
+          "researchedOn": null
+        },
+        "jaemin": null,
+        "holding": null
+      },
+      "market": {
+        "verdict": "red",
+        "ko": "🔴 10일선이 20일선 아래 3일째(2026-12-15부터) — 새로 사지 않고, 들고 있는 것도 정리 검토",
+        "finra": "normal",
+        "finraKo": "🟢 빚내서 산 주식(마진부채)이 1년 전보다 +12.1% — 정상 범위"
+      },
+      "verified": {
+        "checked": 6,
+        "ok": 22,
+        "unverified": 2,
+        "dead": 0,
+        "stripped": 0
+      },
+      "numberCut": 0,
+      "deep": {
+        "status": "done",
+        "ticker": "TLN",
+        "company": "탈런 에너지는 펜실베이니아 서스쿼해나 원자력발전소를 중심으로 전기를 만들어 파는 미국 독립 발전사업자다. 전력 도매시장에 팔거나 장기 공급계약으로 파는데, 아마존웹서비스(AWS) 데이터센터에 보내는 원자력 전기가 지금의 성장 축이다. 2026년 6월에는 가스 복합화력 발전소 세 곳을 사들여 발전 용량을 크게 늘렸다.",
+        "lead": "AWS에 파는 원자력 전기와 6월에 인수한 가스 발전소가 겹치면서 2026년 3분기 매출이 1년 전보다 138.6% 늘었고, 회사는 2027년 이익 전망을 새로 내놓았다. 가장 강한 근거는 3개월 상대강도가 시장 상위 2.3%라는 점과 12월 18일 상승봉에 20일 평균의 2.68배 거래량이 실린 것이다. 가장 큰 걱정은 시장 신호등이 빨간불인 데다 넘으면 사는 선인 피벗 400.71을 이미 넘어 뒤쫓아 사는 자리가 됐다는 것이다. 종가가 예비 손절 384.97 아래로 내려가면 이 그림은 깨진다.",
+        "newsNarrative": "11월 3일 3분기 실적을 내면서 2027년 조정 EBITDA 가이던스를 2,500~2,850백만 달러로 처음 제시한 것이 최근 흐름의 중심이다. 9월 29일에는 최고경영자 교체와 함께 자사주 매입 계획을 발표해 주주 환원 의지를 보였다. 12월 들어서는 AWS에 보내는 전기 공급을 예정보다 앞당길 수 있다는 분석과 아직 계약이 걸리지 않은 원자력 300MW 이야기가 이어졌다. 이런 기대가 쌓이면서 12월 17~18일 이틀 동안 주가가 올라 12월 18일 409.15로 마감했다.",
+        "recentNews": [
+          {
+            "id": "n1",
+            "statement": "회사는 2027년 조정 EBITDA 가이던스를 2,500~2,850백만 달러로 새로 제시했고, 중간값 기준 약 26% 성장이다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Talen Energy Reports Third Quarter 2026 Results (Exhibit 99.1)",
+                "publisher": "SEC EDGAR · Talen Energy",
+                "url": "https://www.sec.gov/Archives/edgar/data/1622536/000162253626000084/a20261103q32026earningsrel.htm",
+                "date": "2026-11-03",
+                "quote": "Introducing 2027 Adjusted EBITDA and Adjusted Free Cash Flow guidance ranges of $2,500 million - $2,850 million and $1,500 million - $1,750 million, representing approximately 26% and 27% growth at the midpoints compared with 2026 guidance.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "n2",
+            "statement": "자사주 매입을 2027년 1분기까지 끝낼 계획으로 시작하고, 전체 매입 한도 기간을 2028년 12월 31일까지로 늘렸다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Talen Energy Reports Third Quarter 2026 Results (Exhibit 99.1)",
+                "publisher": "SEC EDGAR · Talen Energy",
+                "url": "https://www.sec.gov/Archives/edgar/data/1622536/000162253626000084/a20261103q32026earningsrel.htm",
+                "date": "2026-11-03",
+                "quote": "Announced $1.5 billion accelerated share repurchase program (\"ASR\") expected to be complete by the end of the first quarter 2027. Upsized share repurchase program (\"SRP\") to $3.0 billion through December 31, 2028 (including the ASR).",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "n3",
+            "statement": "2027년 1월 1일자로 테리 너트가 새 최고경영자 겸 사장에 오르고 현 최고경영자는 물러난다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Form 8-K — 임원 변동 · Reg FD 공시",
+                "publisher": "SEC EDGAR",
+                "url": "https://www.sec.gov/Archives/edgar/data/1622536/000162253626000074/tln-20260925.htm",
+                "date": "2026-09-29",
+                "quote": "Terry L. Nutt as the Company's next Chief Executive Officer (\"CEO\") and President, effective January 1, 2027",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "n5",
+            "statement": "AWS에 보내는 전기 공급을 1년 앞당기면 주당 조정 잉여현금흐름이 약 2달러 늘어난다는 분석이 12월 18일 나왔다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Will Faster Nuclear Power Sales to AWS Boost Talen Energy's FCF?",
+                "publisher": "Zacks (Yahoo Finance)",
+                "url": "https://finance.yahoo.com/energy/articles/faster-nuclear-power-sales-aws-123900939.html",
+                "date": "2026-12-18",
+                "quote": "Accelerating the contract's ramp-up by one year would add approximately $2 to its adjusted free cash flow (FCF) per share.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "n6",
+            "statement": "아직 장기 계약이 걸리지 않은 원자력 300MW 가 남아 있다는 점이 12월 초 관심을 끌었다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "TLN Has 300 MW of Uncontracted Nuclear Power: What's Next?",
+                "publisher": "Zacks (Nasdaq)",
+                "url": "https://www.nasdaq.com/articles/tln-300-mw-uncontracted-nuclear-power-whats-next",
+                "date": "2026-12-09",
+                "quote": "TLN Has 300 MW of Uncontracted Nuclear Power: What's Next?",
+                "verified": "unverified",
+                "httpStatus": 0
+              }
+            ]
+          }
+        ],
+        "financialsNarrative": "매출은 발전 자산이 늘면서 크게 뛰었다 — 2026년 3분기 매출이 1년 전보다 138.6% 늘었고 2분기도 118.6% 늘었다. 반면 이익은 분기마다 들쭉날쭉하다. 3분기 순이익은 138백만 달러였지만 2분기에는 순손실을 내 1년 전보다 -227.8%로 뒤집혔다. 회사는 2026년 조정 EBITDA 가이던스를 2,050~2,200백만 달러로 유지하고 2027년은 2,500~2,850백만 달러를 새로 제시해, 이익 규모가 한 단계 커지는 쪽을 보고 있다.",
+        "financials": {
+          "revenueTrend": [
+            {
+              "id": "f1",
+              "statement": "2026년 3분기 매출이 1년 전보다 138.6% 늘었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "SEC 분기 실적 (companyfacts)",
+                  "publisher": "SEC EDGAR",
+                  "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001622536&type=10-Q",
+                  "date": "2026-09-30",
+                  "quote": "\"periodEnd\": \"2026-09-30\", \"revenue\": 1663000000, \"yoy\": { \"revenue\": 138.6 }",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "f2",
+              "statement": "2026년 2분기 매출도 1년 전보다 118.6% 늘어 증가세가 이어졌다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "SEC 분기 실적 (companyfacts)",
+                  "publisher": "SEC EDGAR",
+                  "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001622536&type=10-Q",
+                  "date": "2026-06-30",
+                  "quote": "\"periodEnd\": \"2026-06-30\", \"revenue\": 894000000, \"yoy\": { \"revenue\": 118.6 }",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "profitTrend": [
+            {
+              "id": "f3",
+              "statement": "2026년 3분기 순이익은 138백만 달러였다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "Talen Energy Reports Third Quarter 2026 Results (Exhibit 99.1)",
+                  "publisher": "SEC EDGAR · Talen Energy",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1622536/000162253626000084/a20261103q32026earningsrel.htm",
+                  "date": "2026-11-03",
+                  "quote": "Third quarter GAAP Net Income (Loss) Attributable to Stockholders of $138 million.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "f4",
+              "statement": "직전 2026년 2분기에는 순손실을 내 1년 전보다 -227.8%로 뒤집혔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "SEC 분기 실적 (companyfacts)",
+                  "publisher": "SEC EDGAR",
+                  "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001622536&type=10-Q",
+                  "date": "2026-06-30",
+                  "quote": "\"periodEnd\": \"2026-06-30\", \"netIncome\": -92000000, \"yoy\": { \"netIncome\": -227.8 }",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "guidance": [
+            {
+              "id": "f5",
+              "statement": "회사는 2026년 조정 EBITDA 가이던스(회사가 내놓은 전망)를 2,050~2,200백만 달러로 유지했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "Talen Energy Reports Third Quarter 2026 Results (Exhibit 99.1)",
+                  "publisher": "SEC EDGAR · Talen Energy",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1622536/000162253626000084/a20261103q32026earningsrel.htm",
+                  "date": "2026-11-03",
+                  "quote": "Reaffirming 2026 Adjusted EBITDA and Adjusted Free Cash Flow guidance ranges to $2,050 million - $2,200 million and $1,225 million - $1,325 million, respectively.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "f6",
+              "statement": "2027년 조정 EBITDA 가이던스를 2,500~2,850백만 달러로 새로 제시했고 중간값 기준 약 26% 성장이다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "Talen Energy Reports Third Quarter 2026 Results (Exhibit 99.1)",
+                  "publisher": "SEC EDGAR · Talen Energy",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1622536/000162253626000084/a20261103q32026earningsrel.htm",
+                  "date": "2026-11-03",
+                  "quote": "Introducing 2027 Adjusted EBITDA and Adjusted Free Cash Flow guidance ranges of $2,500 million - $2,850 million and $1,500 million - $1,750 million, representing approximately 26% and 27% growth at the midpoints compared with 2026 guidance.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "estimateRevisions": {
+            "direction": "mixed",
+            "claims": []
+          }
+        },
+        "estimatesNarrative": "애널리스트 전망은 갈려 있다. 2026년 EPS 추정치는 22.86달러, 2027년은 32.34달러로 41.5% 더 늘어난다고 보지만, 최근 30일 동안 2026년 추정치를 올린 애널리스트 2명과 내린 애널리스트 2명이 맞섰고 추정치 자체는 0.1% 낮아졌다. 다만 이번 분기(2026년 12월 결산) EPS 추정치는 8.99달러로 30일 전보다 55.1% 올라, 매출 전망 12.24억 달러(전년비 63.5% 증가)와 함께 단기 기대가 빠르게 높아졌다. 반면 실제 실적은 최근 두 분기 연속 예상을 21%·30% 밑돌아, 기대가 실적으로 확인되지는 않았다.",
+        "newDrivers": [
+          {
+            "what": "AWS 데이터센터向 원자력 전기 공급 — 서스쿼해나 원전에서 최대 1,920MW를 2042년까지 보내는 장기 계약",
+            "kind": "contract",
+            "stage": "매출 발생 중",
+            "since": "",
+            "basis": [
+              {
+                "id": "d1",
+                "statement": "서스쿼해나 원전에서 최대 1,920MW의 무탄소 전기를 2042년까지 AWS에 공급한다.",
+                "evidence_level": "sourced",
+                "sources": [
+                  {
+                    "title": "Will Faster Nuclear Power Sales to AWS Boost Talen Energy's FCF?",
+                    "publisher": "Zacks (Yahoo Finance)",
+                    "url": "https://finance.yahoo.com/energy/articles/faster-nuclear-power-sales-aws-123900939.html",
+                    "date": "2026-12-18",
+                    "quote": "Talen will supply up to 1,920 MW of carbon-free nuclear power through 2042.",
+                    "verified": "ok",
+                    "httpStatus": 200
+                  }
+                ]
+              }
+            ],
+            "revenueImpact": [
+              {
+                "id": "d2",
+                "statement": "최소 계약 일정으로도 2028년에 공급량이 480MW에 이른다.",
+                "evidence_level": "sourced",
+                "sources": [
+                  {
+                    "title": "Will Faster Nuclear Power Sales to AWS Boost Talen Energy's FCF?",
+                    "publisher": "Zacks (Yahoo Finance)",
+                    "url": "https://finance.yahoo.com/energy/articles/faster-nuclear-power-sales-aws-123900939.html",
+                    "date": "2026-12-18",
+                    "quote": "Under the minimum contractual schedule, power deliveries are set to reach 480 MW in 2028.",
+                    "verified": "ok",
+                    "httpStatus": 200
+                  }
+                ]
+              }
+            ],
+            "profitImpact": [
+              {
+                "id": "d3",
+                "statement": "공급 시작을 1년 앞당기면 주당 조정 잉여현금흐름이 약 2달러 늘어난다.",
+                "evidence_level": "sourced",
+                "sources": [
+                  {
+                    "title": "Will Faster Nuclear Power Sales to AWS Boost Talen Energy's FCF?",
+                    "publisher": "Zacks (Yahoo Finance)",
+                    "url": "https://finance.yahoo.com/energy/articles/faster-nuclear-power-sales-aws-123900939.html",
+                    "date": "2026-12-18",
+                    "quote": "Accelerating the contract's ramp-up by one year would add approximately $2 to its adjusted free cash flow (FCF) per share.",
+                    "verified": "ok",
+                    "httpStatus": 200
+                  }
+                ]
+              }
+            ],
+            "expectedGrowth": [
+              {
+                "id": "d4",
+                "statement": "회사 가이던스 기준 2027년 조정 잉여현금흐름은 1,500~1,750백만 달러로 중간값 약 27% 늘어난다.",
+                "evidence_level": "sourced",
+                "sources": [
+                  {
+                    "title": "Talen Energy Reports Third Quarter 2026 Results (Exhibit 99.1)",
+                    "publisher": "SEC EDGAR · Talen Energy",
+                    "url": "https://www.sec.gov/Archives/edgar/data/1622536/000162253626000084/a20261103q32026earningsrel.htm",
+                    "date": "2026-11-03",
+                    "quote": "Introducing 2027 Adjusted EBITDA and Adjusted Free Cash Flow guidance ranges of $2,500 million - $2,850 million and $1,500 million - $1,750 million, representing approximately 26% and 27% growth at the midpoints compared with 2026 guidance.",
+                    "verified": "ok",
+                    "httpStatus": 200
+                  }
+                ]
+              }
+            ],
+            "counter": []
+          },
+          {
+            "what": "가스 복합화력 발전소 3기 인수 — 로런스버그 1,120MW·워터퍼드 875MW·다비 456MW",
+            "kind": "contract",
+            "stage": "이익 기여 중",
+            "since": "2026-06-15",
+            "basis": [
+              {
+                "id": "d5",
+                "statement": "1,120MW·875MW·456MW 짜리 가스 발전소 세 곳을 사모펀드 ECP 계열로부터 인수했다.",
+                "evidence_level": "sourced",
+                "sources": [
+                  {
+                    "title": "Form 8-K — 중요 계약 체결 · 자산 인수",
+                    "publisher": "SEC EDGAR",
+                    "url": "https://www.sec.gov/Archives/edgar/data/1622536/000162253626000048/tln-20260615.htm",
+                    "date": "2026-06-15",
+                    "quote": "the Company agreed to indirectly acquire all of the equity interests of certain affiliates of ECP that indirectly own (i) the Lawrenceburg Power Plant, a 1,120 megawatt (\"MW\") combined cycle gas turbine facility located in Lawrenceburg, Indiana, (ii) the Waterford Energy Center, a 875 MW combined cycle gas turbine facility located in Waterford, Ohio, and (iii) the Darby Generating Station, a 456 MW combustion turbine facility located in Mount Sterling, Ohio",
+                    "verified": "ok",
+                    "httpStatus": 200
+                  }
+                ]
+              }
+            ],
+            "revenueImpact": [
+              {
+                "id": "d6",
+                "statement": "인수 뒤 첫 온전한 분기인 2026년 3분기 매출이 1년 전보다 138.6% 늘었다.",
+                "evidence_level": "sourced",
+                "sources": [
+                  {
+                    "title": "SEC 분기 실적 (companyfacts)",
+                    "publisher": "SEC EDGAR",
+                    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001622536&type=10-Q",
+                    "date": "2026-09-30",
+                    "quote": "\"periodEnd\": \"2026-09-30\", \"revenue\": 1663000000, \"yoy\": { \"revenue\": 138.6 }",
+                    "verified": "ok",
+                    "httpStatus": 200
+                  }
+                ]
+              }
+            ],
+            "profitImpact": [
+              {
+                "id": "d7",
+                "statement": "같은 분기 영업이익률은 15.3%였고 영업이익 자체는 1년 전보다 3% 줄었다.",
+                "evidence_level": "sourced",
+                "sources": [
+                  {
+                    "title": "SEC 분기 실적 (companyfacts)",
+                    "publisher": "SEC EDGAR",
+                    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001622536&type=10-Q",
+                    "date": "2026-09-30",
+                    "quote": "\"periodEnd\": \"2026-09-30\", \"margin\": 15.3, \"yoy\": { \"profit\": -3 }",
+                    "verified": "ok",
+                    "httpStatus": 200
+                  }
+                ]
+              }
+            ],
+            "expectedGrowth": [
+              {
+                "id": "d8",
+                "statement": "회사 가이던스 기준 2027년 조정 EBITDA 는 2,500~2,850백만 달러다.",
+                "evidence_level": "sourced",
+                "sources": [
+                  {
+                    "title": "Talen Energy Reports Third Quarter 2026 Results (Exhibit 99.1)",
+                    "publisher": "SEC EDGAR · Talen Energy",
+                    "url": "https://www.sec.gov/Archives/edgar/data/1622536/000162253626000084/a20261103q32026earningsrel.htm",
+                    "date": "2026-11-03",
+                    "quote": "Introducing 2027 Adjusted EBITDA and Adjusted Free Cash Flow guidance ranges of $2,500 million - $2,850 million and $1,500 million - $1,750 million, representing approximately 26% and 27% growth at the midpoints compared with 2026 guidance.",
+                    "verified": "ok",
+                    "httpStatus": 200
+                  }
+                ]
+              }
+            ],
+            "counter": [
+              {
+                "id": "d9",
+                "statement": "인수 대금의 일부를 2,399,998주의 신주로 지급해 기존 주주 몫이 그만큼 줄었다.",
+                "evidence_level": "sourced",
+                "sources": [
+                  {
+                    "title": "Form 8-K — 중요 계약 체결 · 주식 발행",
+                    "publisher": "SEC EDGAR",
+                    "url": "https://www.sec.gov/Archives/edgar/data/1622536/000162253626000048/tln-20260615.htm",
+                    "date": "2026-06-15",
+                    "quote": "the purchase price was $3.45 billion, comprised of (a) approximately $2.55 billion in cash (the \"Cash Consideration\"), subject to working capital and other customary adjustments, and (b) 2,399,998 shares of common stock",
+                    "verified": "ok",
+                    "httpStatus": 200
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "what": "최고경영자 교체 — 테리 너트 신임 CEO 겸 사장",
+            "kind": "management",
+            "stage": "발표만",
+            "since": "2026-09-29",
+            "basis": [
+              {
+                "id": "d10",
+                "statement": "2027년 1월 1일자로 테리 너트가 최고경영자 겸 사장에 오른다.",
+                "evidence_level": "sourced",
+                "sources": [
+                  {
+                    "title": "Form 8-K — 임원 변동",
+                    "publisher": "SEC EDGAR",
+                    "url": "https://www.sec.gov/Archives/edgar/data/1622536/000162253626000074/tln-20260925.htm",
+                    "date": "2026-09-29",
+                    "quote": "Terry L. Nutt as the Company's next Chief Executive Officer (\"CEO\") and President, effective January 1, 2027",
+                    "verified": "ok",
+                    "httpStatus": 200
+                  }
+                ]
+              }
+            ],
+            "revenueImpact": [],
+            "profitImpact": [],
+            "expectedGrowth": [],
+            "counter": []
+          }
+        ],
+        "nNarrative": "새로운 것은 세 가지다. 첫째, AWS 데이터센터에 서스쿼해나 원전 전기를 최대 1,920MW까지 2042년까지 보내는 장기 계약이 단계적으로 늘고 있다. 둘째, 2026년 6월 15일 가스 복합화력 세 곳(1,120MW·875MW·456MW)을 인수해 발전 자산이 한 번에 커졌다. 셋째, 2027년 1월 1일자로 최고경영자가 바뀐다. 매출로는 인수 뒤 첫 온전한 분기인 3분기 매출이 1년 전보다 138.6% 늘었고, AWS 공급은 최소 일정으로도 2028년 480MW에 이른다. 이익 쪽은 3분기 영업이익률 15.3%로 돌아섰지만 영업이익 자체는 1년 전보다 3% 줄었고, AWS 공급을 1년 앞당기면 주당 조정 잉여현금흐름이 약 2달러 늘어난다. 회사 가이던스로 2027년 조정 EBITDA 2,500~2,850백만 달러(중간값 약 26% 성장)가 확인돼야 이 기대가 숫자로 나타난다.",
+        "nVerdict": "충족",
+        "canslim": [
+          {
+            "item": "C 최근 분기 이익",
+            "status": "미충족",
+            "evidence": "최근 분기 순이익 전년비 -227.8% · 기준 +25% (순이익 기준, 주식 수 변동 미반영)"
+          },
+          {
+            "item": "A 연간 이익 성장",
+            "status": "미충족",
+            "evidence": "최근 3분기 순이익 -228%/흑자전환/-543% — 모두 플러스가 아니어서 부분 충족도 안 된다. 3년 추세·ROE 는 확인 불가 (순이익 기준, 주식 수 변동 미반영)"
+          },
+          {
+            "item": "N 신제품·신서비스",
+            "status": "충족",
+            "evidence": "AWS에 최대 1,920MW 공급(2042년까지) · 2026-06-15 가스 발전소 3기(1,120·875·456MW) 인수 · 2027-01-01 최고경영자 교체. 영향 근거: 3분기 매출 전년비 +138.6%, 공급 1년 가속 시 주당 조정 잉여현금흐름 약 2달러 증가"
+          },
+          {
+            "item": "S 수급",
+            "status": "충족",
+            "evidence": "최근 5일 거래량 1.11배(20일 평균 대비) · 오늘 거래대금 2.69배(상승일) · 상장주식 43,505,314주(한국투자증권) · 유통주식은 확인 불가"
+          },
+          {
+            "item": "L 주도주",
+            "status": "충족",
+            "evidence": "상대강도 상위 1개월 9.06% · 3개월 2.3% · 6개월 32.96% · 기준 상위 20%"
+          },
+          {
+            "item": "I 기관 보유",
+            "status": "확인 불가",
+            "evidence": "기관 보유 자료를 받지 않는다"
+          },
+          {
+            "item": "M 시장 방향",
+            "status": "미충족",
+            "evidence": "한별 판정 빨강 · 마진부채는 1년 전보다 +12.1% 로 정상 범위"
+          }
+        ],
+        "risks": [
+          {
+            "id": "r1",
+            "statement": "가스 발전소 인수 대금 일부를 2,399,998주의 신주로 지급해 기존 주주 몫이 줄었다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Form 8-K — 중요 계약 체결 · 주식 발행",
+                "publisher": "SEC EDGAR",
+                "url": "https://www.sec.gov/Archives/edgar/data/1622536/000162253626000048/tln-20260615.htm",
+                "date": "2026-06-15",
+                "quote": "the purchase price was $3.45 billion, comprised of (a) approximately $2.55 billion in cash (the \"Cash Consideration\"), subject to working capital and other customary adjustments, and (b) 2,399,998 shares of common stock",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "r2",
+            "statement": "분기 실적이 들쭉날쭉하다 — 2026년 2분기에는 순손실을 내 1년 전보다 -227.8%로 뒤집혔다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "SEC 분기 실적 (companyfacts)",
+                "publisher": "SEC EDGAR",
+                "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001622536&type=10-Q",
+                "date": "2026-06-30",
+                "quote": "\"periodEnd\": \"2026-06-30\", \"netIncome\": -92000000, \"yoy\": { \"netIncome\": -227.8 }",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "r3",
+            "statement": "원자력 설비 가운데 아직 장기 계약이 걸리지 않은 300MW 가 남아 있어 그만큼 수익이 확정돼 있지 않다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "TLN Has 300 MW of Uncontracted Nuclear Power: What's Next?",
+                "publisher": "Zacks (Nasdaq)",
+                "url": "https://www.nasdaq.com/articles/tln-300-mw-uncontracted-nuclear-power-whats-next",
+                "date": "2026-12-09",
+                "quote": "TLN Has 300 MW of Uncontracted Nuclear Power: What's Next?",
+                "verified": "unverified",
+                "httpStatus": 0
+              }
+            ]
+          }
+        ],
+        "structuralRisks": [
+          "전력 판매가 AWS 같은 소수의 대형 데이터센터 고객에 크게 기대고 있다.",
+          "발전 자산이 PJM 전력시장 권역에 몰려 있어 그 지역 용량 가격과 규제에 성과가 좌우된다.",
+          "원자로 연료 교체 같은 계획 정비 기간에는 전기를 팔지 못해 분기 실적이 흔들린다."
+        ],
+        "chartCheck": [
+          {
+            "item": "선행 상승",
+            "status": "충족",
+            "evidence": "선행 상승 43% · 기준 30%↑"
+          },
+          {
+            "item": "횡보 길이",
+            "status": "충족",
+            "evidence": "베이스 2.6주 · 기준 2~8주"
+          },
+          {
+            "item": "저점 높아짐",
+            "status": "미충족",
+            "evidence": "저점 상승 0회 · 진폭 0.9배(1 미만이면 좁아짐)"
+          },
+          {
+            "item": "깊이",
+            "status": "충족",
+            "evidence": "베이스 깊이 12% · ADR 4.09%의 2.9배 · 선행 상승의 절반 22%"
+          },
+          {
+            "item": "이평선 위",
+            "status": "충족",
+            "evidence": "종가 409.15 · 20일선 371.06 · 50일선 360.79"
+          },
+          {
+            "item": "거래량 마름",
+            "status": "미충족",
+            "evidence": "최근 5일 거래량 = 20일 평균의 1.11배 · 기준 0.7 이하"
+          },
+          {
+            "item": "돌파 거래량",
+            "status": "충족",
+            "evidence": "2026-12-18 돌파봉 거래량 = 20일 평균의 2.68배 · 기준 2배"
+          },
+          {
+            "item": "피벗 거리",
+            "status": "미충족",
+            "evidence": "이미 2026-12-18 피벗 400.71 돌파 — 추격 구간"
+          },
+          {
+            "item": "손절 폭",
+            "status": "충족",
+            "evidence": "예비 손절 폭 3.93% · ADR 4.09%"
+          },
+          {
+            "item": "10일선 이격",
+            "status": "미충족",
+            "evidence": "10일선 위 2.1 ADR · 기준 2 ADR 이하"
+          },
+          {
+            "item": "시장",
+            "status": "미충족",
+            "evidence": "한별 판정 빨강"
+          }
+        ],
+        "chartObservation": {
+          "base": "쉬는 구간은 13거래일, 2.6주다. 그 안에서 고점 대비 저점 깊이는 12%로 하루 변동폭 4.09%의 2.9배이고, 선행 상승 43%의 절반인 22%보다는 얕다. 다만 저점이 높아진 횟수는 0회이고 진폭은 0.9배로 조금 좁아지는 데 그쳤다.",
+          "volume": "최근 5일 거래량은 20일 평균의 1.11배로, 쉬는 동안 거래가 줄어드는 모습은 아니었다. 최근 10봉 중 12월 15일이 573,000주로 가장 적었고 12월 18일이 2,466,789주로 가장 많았다. 12월 18일 상승봉 거래량은 20일 평균의 2.68배였다.",
+          "position": "12월 18일 종가 409.15 는 넘으면 사는 선인 피벗 400.71 보다 2.1% 위, 하루 변동폭으로는 0.52배 위에 있다. 예비 손절 384.97 까지는 3.93%로 하루 변동폭 4.09% 안쪽이다. 10일선 위로는 2.07배 벌어져 있다.",
+          "maStack": "종가 409.15 가 20일선 371.06, 50일선 360.79, 150일선 352.41 위에 차례로 놓여 있고 50일선 대비로는 13.4% 위다. 20일선 기울기는 +0.39%로 위를 향한다.",
+          "note": "그림과 숫자가 일치한다 — 6개월 그림에서 10월 중순부터 12월 중순까지 가로로 눌린 구간이 보이고, 마지막 봉만 주황 점선 위로 올라가며 거래량 막대도 그날만 유독 길다."
+        },
+        "entryChecklist": [
+          "시장 신호등이 빨강에서 벗어나 10일선이 20일선 위로 다시 올라오는지",
+          "12월 18일 상승봉 저가 389.73 과 예비 손절 384.97 을 종가로 깨지 않고 버티는지",
+          "가격이 피벗 400.71 아래 하루 변동폭 4.09% 안으로 되돌아와 다시 쉬는 구간을 만드는지",
+          "그 구간에서 최근 5일 거래량이 20일 평균의 0.7배 이하로 줄어드는지",
+          "다음 실적 발표일(야후 추정 2027-02-25)이 확정돼 보유하려는 기간과 겹치지 않는지"
+        ],
+        "earningsRisk": "확정된 실적 발표 일정 없음(달력 기준)이고, 야후 파이낸스는 다음 발표를 2027-02-25로 추정만 하고 있다. 날짜가 확정되지 않았다는 것 자체가 보유 기간을 정하기 어렵게 만드는 위험이다.",
+        "confidence": "medium",
+        "factcheck": {
+          "verdict": "partial",
+          "removed": [
+            "n4"
+          ],
+          "reasons": [
+            "n4: statement의 '11월 9일' 계약 체결일이 quote에 없음. 출처 date는 공시일 2026-11-12이며, 계약 체결일을 quote에서 확인 불가"
+          ],
+          "newsNarrativeFixed": true
+        },
+        "newsNarrativeOriginal": "11월 3일 3분기 실적을 내면서 2027년 조정 EBITDA 가이던스를 2,500~2,850백만 달러로 처음 제시한 것이 최근 흐름의 중심이다. 9월 29일에는 최고경영자 교체와 함께 자사주 매입 계획을 발표해 주주 환원 의지를 보였고, 11월 9일에는 2029년 이후 용량을 미리 파는 계약으로 연간 약 100백만 달러 매출을 확정했다. 12월 들어서는 AWS에 보내는 전기 공급을 예정보다 앞당길 수 있다는 분석과 아직 계약이 걸리지 않은 원자력 300MW 이야기가 이어졌다. 이런 기대가 쌓이면서 12월 17~18일 이틀 동안 주가가 올라 12월 18일 409.15로 마감했다.",
+        "consensus": {
+          "saleCy": 71.65,
+          "saleNy": 14.65,
+          "epsCy": 152.3,
+          "epsNy": 41.46,
+          "cyTrend": -0.05,
+          "nyTrend": 0.64
+        },
+        "researchedOn": "2026-12-19",
+        "session": "2026-12-18",
+        "carried": false,
+        "source": "ondemand"
+      }
+    },
+    {
       "ticker": "HAE",
       "nameKo": "헤모네틱스",
       "sector": "Healthcare",
@@ -18752,5 +20080,5 @@ window.ONDEMAND_DATA = {
       }
     }
   ],
-  "updated": "2026-12-17T07:47:18.526Z"
+  "updated": "2026-12-19T06:45:06.839Z"
 };
