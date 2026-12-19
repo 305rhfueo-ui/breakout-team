@@ -1,5 +1,5 @@
 window.HOLDINGS_DATA = {
-  "updated": "2026-12-18T22:10:07.735Z",
+  "updated": "2026-12-19T13:00:05.066Z",
   "source": "trades.json",
   "sourceUrl": "https://305rhfueo-ui.github.io/trading-journal/",
   "holdings": [
@@ -15,7 +15,7 @@ window.HOLDINGS_DATA = {
           "publisher": "MarketBeat",
           "ko": "팔란티어 6% 상승, 계약 성장 둔화 논란",
           "tone": "neutral",
-          "isNew": true,
+          "isNew": false,
           "headline": "팔란티어 6% 상승, 계약 성장 둔화 논란",
           "easy": "기사 요약에 따르면 팔란티어 주가가 12월 17일 6% 넘게 올라 194달러 근처에서 거래됐다. 거래량은 비교적 적었고 시장 전반이 반등한 날이었다. 이 상승으로 올해 수익률은 9%를 넘었다. 제목은 계약 성장 둔화가 경고 신호인지 오해를 부르는 지표인지를 묻지만, 본문이 없어 결론은 기사에 안 나왔다.",
           "whyMatters": "주가 상승이 이익인 보유자에게 단기 반등은 반가운 소식이다. 다만 계약 성장 둔화 논쟁의 결론은 확인되지 않았고, 거래량이 적은 상승이라는 점도 참고할 만하다.",
@@ -94,21 +94,6 @@ window.HOLDINGS_DATA = {
           "headline": "팔란티어의 Rule of 40 점수가 158%까지 올랐다",
           "easy": "팔란티어의 Rule of 40 점수(성장률과 이익률을 합친 지표)가 158%라는 소식이다. 요약에 따르면 AI 수요가 성장을 이끌고 마진도 개선되고 있다. 다만 경쟁 속에서 이 흐름을 이어갈 수 있을지가 쟁점이라고 한다. 본문은 확인하지 못해 세부 내용은 기사에 안 나왔다.",
           "whyMatters": "보유자에게는 성장과 수익성이 함께 좋아지고 있다는 긍정적 신호입니다. 다만 이 수준이 유지될지는 경쟁 상황에 달려 있어 지켜볼 부분입니다.",
-          "quote": null,
-          "read": false
-        },
-        {
-          "type": "news",
-          "title": "3 AI Stocks Leading the Next Phase of the AI Boom (PLTR, ZETA, META)",
-          "url": "https://www.nasdaq.com/articles/3-ai-stocks-leading-next-phase-ai-boom-pltr-zeta-meta",
-          "date": "2026-12-14",
-          "publisher": "Zacks",
-          "ko": "AI 핵심주 조정 속에서도 팔란티어는 상대적으로 강세",
-          "tone": "good",
-          "isNew": false,
-          "headline": "AI 핵심주 조정 속에서도 팔란티어는 상대적으로 강세",
-          "easy": "기사 제목과 요약에 따르면 핵심 AI 종목들이 조정을 받는 가운데 팔란티어, 제타 글로벌, 메타 플랫폼 주가는 상대적으로 강한 모습을 보였다. 투자자들이 다음 AI 수혜 종목군으로 자금을 옮기고 있다는 설명이다. 본문은 확인하지 못해 구체적인 수치나 이유는 기사에 안 나왔다.",
-          "whyMatters": "팔란티어를 보유한 입장에서는 AI 시장 조정기에도 상대적으로 버틴다는 평가라 우호적이다. 다만 제목·요약만 본 내용이라 근거는 제한적이다.",
           "quote": null,
           "read": false
         },
