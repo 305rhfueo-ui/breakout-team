@@ -19,7 +19,7 @@ window.BLOG_DATA = {
             "3-3",
             "3-4"
           ],
-          "breakVol": 3.06
+          "breakVol": 3.07
         }
       ]
     },
@@ -105,5 +105,5 @@ window.BLOG_DATA = {
       }
     ]
   },
-  "updated": "2026-12-18T23:16:04.969Z"
+  "updated": "2026-12-19T22:20:54.196Z"
 };
