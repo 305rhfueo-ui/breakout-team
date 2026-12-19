@@ -1,0 +1,198 @@
+{
+ "ticker": "MSI",
+ "news": [
+  {
+   "title": "Why Is Motorola (MSI) Up 9.4% Since Last Earnings Report?",
+   "url": "https://www.nasdaq.com/articles/why-motorola-msi-94-last-earnings-report",
+   "date": "2026-12-04",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "MSI Rides on Healthy Operating Margin Growth: Will it Sustain?",
+   "url": "https://www.nasdaq.com/articles/msi-rides-healthy-operating-margin-growth-will-it-sustain",
+   "date": "2026-11-23",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "What Motorola Solutions (MSI) Said on Its Q3 Earnings Call",
+   "url": "https://www.nasdaq.com/articles/what-motorola-solutions-msi-said-its-q3-earnings-call",
+   "date": "2026-11-07",
+   "publisher": "MarketBeat"
+  },
+  {
+   "title": "3 Reasons Why Motorola (MSI) Is a Great Growth Stock",
+   "url": "https://www.nasdaq.com/articles/3-reasons-why-motorola-msi-great-growth-stock",
+   "date": "2026-11-06",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Should Motorola Solutions' Recent High Stop You From Buying?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/motorola-solutions-recent-high-stop-122818608.html",
+   "date": "2026-12-17",
+   "publisher": "Trefis",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Motorola's D-Fend Awarded New Counter-Drone Military Contract",
+   "url": "https://finance.yahoo.com/technology/articles/motorola-apos-d-fend-awarded-200617963.html",
+   "date": "2026-12-16",
+   "publisher": "MT Newswires",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Motorola Solutions Strengthens U.S. Military Airspace Defense with up to $200 Million Counter-Drone Award",
+   "url": "https://finance.yahoo.com/technology/articles/motorola-solutions-strengthens-u-military-193100203.html",
+   "date": "2026-12-16",
+   "publisher": "Business Wire",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Wireless Broadband in Public Safety Market Forecast to Grow from $64.4 Billion (2026) to $241.16 Billion by 2032, Profiling Motorola Solutions, Ericsson, Cisco & 22 Other Key Players",
+   "url": "https://finance.yahoo.com/technology/articles/wireless-broadband-public-safety-market-153600309.html",
+   "date": "2026-12-16",
+   "publisher": "GlobeNewswire",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Does Video Security Demand Change The Bull Case For Motorola Solutions Stock (MSI)?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/does-video-security-demand-change-121001412.html",
+   "date": "2026-12-16",
+   "publisher": "Simply Wall St.",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Video Analytics Market Forecast to Grow from $13.45 Billion (2026) to $33.61 Billion by 2031, Profiling Hikvision, Motorola Solutions, Axis Communications & 33 Other Key Players",
+   "url": "https://finance.yahoo.com/technology/ai/articles/video-analytics-market-forecast-grow-172100564.html",
+   "date": "2026-12-15",
+   "publisher": "GlobeNewswire",
+   "via": "Yahoo"
+  }
+ ],
+ "filings": [
+  {
+   "form": "8-K",
+   "filingDate": "2026-11-04",
+   "reportDate": "2026-11-04",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/68505/000006850526000041/msi-20261104.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-09-09",
+   "reportDate": "2026-09-09",
+   "items": [
+    "8.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "기타 중요사건",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/68505/000119312526386490/d492220d8k.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-08-17",
+   "reportDate": "2026-08-17",
+   "items": [
+    "8.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "기타 중요사건",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/68505/000119312526354035/d143399d8k.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-08-05",
+   "reportDate": "2026-08-05",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/68505/000006850526000027/msi-20260805.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-05-20",
+   "reportDate": "2026-05-18",
+   "items": [
+    "5.07"
+   ],
+   "itemsKo": [
+    "주주총회 표결"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/68505/000119312526232694/d107048d8k.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-05-07",
+   "reportDate": "2026-05-07",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/68505/000006850526000018/msi-20260507.htm",
+   "description": "8-K"
+  }
+ ],
+ "financials": null,
+ "krReports": null,
+ "site": {
+  "targetStatus": false,
+  "saleCy": 11.7,
+  "saleNy": 9.21,
+  "epsCy": 16.83,
+  "epsNy": 8.8,
+  "cyTrend": 0,
+  "nyTrend": 0,
+  "newHigh52": false,
+  "bbCenterBrk5d": true,
+  "fs": {
+   "sale": [
+    13.31,
+    7.36,
+    12.29
+   ],
+   "ni": [
+    8.58,
+    -14.88,
+    6.22
+   ],
+   "opm": [
+    25.82,
+    19.34,
+    27.93
+   ],
+   "updated": "2026-09-08 09:08:53"
+  }
+ }
+}

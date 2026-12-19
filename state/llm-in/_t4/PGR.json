@@ -1,0 +1,201 @@
+{
+ "ticker": "PGR",
+ "news": [
+  {
+   "title": "Progressive (PGR) Rises Higher Than Market: Key Facts",
+   "url": "https://www.nasdaq.com/articles/progressive-pgr-rises-higher-market-key-facts",
+   "date": "2026-12-16",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Progressive (PGR) Surpasses Market Returns: Some Facts Worth Knowing",
+   "url": "https://www.nasdaq.com/articles/progressive-pgr-surpasses-market-returns-some-facts-worth-knowing",
+   "date": "2026-12-08",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "The Progressive Corporation (PGR) is Attracting Investor Attention: Here is What You Should Know",
+   "url": "https://www.nasdaq.com/articles/progressive-corporation-pgr-attracting-investor-attention-here-what-you-should-know",
+   "date": "2026-12-02",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Progressive to Acquire Fetch Pet Insurance for $1.2 Billion",
+   "url": "https://finance.yahoo.com/healthcare/articles/progressive-acquire-fetch-pet-insurance-140722688.html",
+   "date": "2026-12-18",
+   "publisher": "MT Newswires",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Progressive Announces Agreement to Acquire Fetch Pet Insurance",
+   "url": "https://finance.yahoo.com/healthcare/articles/progressive-announces-agreement-acquire-fetch-135900920.html",
+   "date": "2026-12-18",
+   "publisher": "GlobeNewswire",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Wells Fargo Adjusts Progressive Price Target to $193 From $194",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/wells-fargo-adjusts-progressive-price-132433006.html",
+   "date": "2026-12-18",
+   "publisher": "MT Newswires",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Progressive (PGR) Raises Regular Quarterly Dividend 150%",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/progressive-pgr-raises-regular-quarterly-101219849.html",
+   "date": "2026-12-18",
+   "publisher": "Simply Wall St.",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Inherit Mom’s House and Leave It Empty While the Estate Settles, and After 60 Days Her Homeowners Policy Can Stop Covering Vandalism. Some Insurers Start the Clock at 30",
+   "url": "https://finance.yahoo.com/real-estate/articles/inherit-mom-house-leave-empty-094317016.html",
+   "date": "2026-12-18",
+   "publisher": "24/7 Wall St.",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Car Insurance Keeps Getting More Expensive. Here’s Where Your Premium Dollars Actually Go",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/car-insurance-keeps-getting-more-170048163.html",
+   "date": "2026-12-17",
+   "publisher": "24/7 Wall St.",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Jefferies Adjusts Price Target on Progressive to $230 From $231",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/jefferies-adjusts-price-target-progressive-131356113.html",
+   "date": "2026-12-17",
+   "publisher": "MT Newswires",
+   "via": "Yahoo"
+  }
+ ],
+ "filings": [
+  {
+   "form": "8-K",
+   "filingDate": "2026-12-18",
+   "reportDate": "2026-12-18",
+   "items": [
+    "7.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "Reg FD 공시",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/80661/000008066126000396/pgr-20261218.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-12-16",
+   "reportDate": "2026-12-16",
+   "items": [
+    "7.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "Reg FD 공시",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/80661/000008066126000393/pgr-20261216.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-11-18",
+   "reportDate": "2026-11-18",
+   "items": [
+    "7.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "Reg FD 공시",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/80661/000008066126000384/pgr-20261118.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-10-14",
+   "reportDate": "2026-10-14",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/80661/000008066126000367/pgr-20261014.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-09-18",
+   "reportDate": "2026-09-18",
+   "items": [
+    "7.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "Reg FD 공시",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/80661/000008066126000322/pgr-20260918.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-08-19",
+   "reportDate": "2026-08-19",
+   "items": [
+    "7.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "Reg FD 공시",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/80661/000008066126000315/pgr-20260819.htm",
+   "description": "8-K"
+  }
+ ],
+ "financials": null,
+ "krReports": null,
+ "site": {
+  "targetStatus": false,
+  "saleCy": 4.56,
+  "saleNy": 4.04,
+  "epsCy": 0.96,
+  "epsNy": -13.5,
+  "cyTrend": -0.09,
+  "nyTrend": -1.66,
+  "newHigh52": false,
+  "bbCenterBrk5d": false,
+  "fs": {
+   "sale": [
+    7.29,
+    8.72,
+    12.18
+   ],
+   "ni": [
+    4.28,
+    9.78,
+    25.25
+   ],
+   "opm": [
+    18.9,
+    17.01,
+    17.09
+   ],
+   "updated": "2026-09-18 06:15:23"
+  }
+ }
+}

@@ -1,0 +1,227 @@
+{
+ "ticker": "LSCC",
+ "news": [
+  {
+   "title": "Lattice (LSCC) Surges 8.5%: Is This an Indication of Further Gains?",
+   "url": "https://www.nasdaq.com/articles/lattice-lscc-surges-85-indication-further-gains",
+   "date": "2026-12-17",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Why Is Lattice (LSCC) Up 15% Since Last Earnings Report?",
+   "url": "https://www.nasdaq.com/articles/why-lattice-lscc-15-last-earnings-report",
+   "date": "2026-12-02",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Lattice Semiconductor (LSCC) Just Overtook the 200-Day Moving Average",
+   "url": "https://www.nasdaq.com/articles/lattice-semiconductor-lscc-just-overtook-200-day-moving-average",
+   "date": "2026-12-02",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Lattice Semiconductor (LSCC) Recently Broke Out Above the 20-Day Moving Average",
+   "url": "https://www.nasdaq.com/articles/lattice-semiconductor-lscc-recently-broke-out-above-20-day-moving-average",
+   "date": "2026-12-01",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Lattice Semiconductor (LSCC) Recently Broke Out Above the 50-Day Moving Average",
+   "url": "https://www.nasdaq.com/articles/lattice-semiconductor-lscc-recently-broke-out-above-50-day-moving-average-0",
+   "date": "2026-12-01",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "How Much Upside is Left in Lattice (LSCC)? Wall Street Analysts Think 55.51%",
+   "url": "https://www.nasdaq.com/articles/how-much-upside-left-lattice-lscc-wall-street-analysts-think-5551",
+   "date": "2026-11-30",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Lattice (LSCC) Surges 8.5%: Is This an Indication of Further Gains?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/lattice-lscc-surges-8-5-134500370.html",
+   "date": "2026-12-17",
+   "publisher": "Zacks",
+   "via": "Yahoo"
+  },
+  {
+   "title": "This Unsung Semiconductor Stock Keeps Rallying Higher While the Market Falls",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/unsung-semiconductor-stock-keeps-rallying-203702548.html",
+   "date": "2026-12-16",
+   "publisher": "Motley Fool",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Is Buying Lattice Stock At Its High A Mistake?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/buying-lattice-stock-high-mistake-124548685.html",
+   "date": "2026-12-16",
+   "publisher": "Trefis",
+   "via": "Yahoo"
+  }
+ ],
+ "filings": [
+  {
+   "form": "8-K",
+   "filingDate": "2026-11-02",
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/855658/000143774926034452/lscc20260903_8k.htm"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-10-22",
+   "itemsKo": [
+    "임원 변동",
+    "Reg FD 공시",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/855658/000143774926033171/lscc20261021_8k.htm"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-08-04",
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/855658/000143774926025650/lscc20260602_8k.htm"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-07-27",
+   "itemsKo": [
+    "2.01",
+    "2.03",
+    "3.02",
+    "임원 변동",
+    "Reg FD 공시",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/855658/000143774926024519/lscc20260723_8k.htm"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-06-30",
+   "itemsKo": [
+    "중요 계약 체결",
+    "2.03",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/855658/000143774926022141/lscc20260629_8k.htm"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-05-05",
+   "itemsKo": [
+    "주주총회 표결",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/855658/000143774926014958/lscc20260504_8k.htm"
+  }
+ ],
+ "financials": {
+  "profitLabel": "영업이익",
+  "marginLabel": "영업이익률",
+  "unit": "USD",
+  "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000855658&type=10-Q",
+  "quarters": [
+   {
+    "periodEnd": "2026-10-03",
+    "derived": false,
+    "revenue": 291035000,
+    "profit": 23968000,
+    "netIncome": 11206000,
+    "margin": 8.2,
+    "yoy": {
+     "revenue": 118.3,
+     "profit": 1662.5,
+     "netIncome": 301.1,
+     "priorEnd": "2025-09-27"
+    }
+   },
+   {
+    "periodEnd": "2026-07-04",
+    "derived": false,
+    "revenue": 201079000,
+    "profit": 22353000,
+    "netIncome": 19359000,
+    "margin": 11.1,
+    "yoy": {
+     "revenue": 62.2,
+     "profit": 375,
+     "netIncome": 564.6,
+     "priorEnd": "2025-06-28"
+    }
+   },
+   {
+    "periodEnd": "2026-04-04",
+    "derived": false,
+    "revenue": 170897000,
+    "profit": 26068000,
+    "netIncome": 21817000,
+    "margin": 15.3,
+    "yoy": {
+     "revenue": 42.2,
+     "profit": 273.8,
+     "netIncome": 334.4,
+     "priorEnd": "2025-03-29"
+    }
+   },
+   {
+    "periodEnd": "2026-01-03",
+    "derived": true,
+    "revenue": 145792000,
+    "profit": 1086000,
+    "netIncome": -7645000,
+    "margin": 0.7,
+    "yoy": {
+     "revenue": 24.2,
+     "profit": 108.9,
+     "netIncome": -146.3,
+     "priorEnd": "2024-12-28"
+    }
+   }
+  ]
+ },
+ "krReports": {
+  "total": 0,
+  "reports": []
+ },
+ "site": {
+  "targetStatus": false,
+  "saleCy": 90.76,
+  "saleNy": 61.62,
+  "epsCy": 139.33,
+  "epsNy": 74.71,
+  "cyTrend": 0,
+  "nyTrend": 0.03,
+  "newHigh52": false,
+  "bbCenterBrk5d": false,
+  "fs": {
+   "sale": [
+    62.2,
+    42.24,
+    24.16
+   ],
+   "ni": [
+    564.57,
+    334.43,
+    -146.29
+   ],
+   "opm": [
+    11.12,
+    15.25,
+    0.74
+   ],
+   "updated": "2026-09-06 06:05:30"
+  }
+ }
+}

@@ -1,0 +1,209 @@
+{
+ "ticker": "GPN",
+ "news": [
+  {
+   "title": "What Global Payments (GPN) Said on Its Q3 Earnings Call",
+   "url": "https://www.nasdaq.com/articles/what-global-payments-gpn-said-its-q3-earnings-call",
+   "date": "2026-11-07",
+   "publisher": "MarketBeat"
+  },
+  {
+   "title": "Global Payments (GPN) Q3 2026 Earnings Call Transcript",
+   "url": "https://www.nasdaq.com/articles/global-payments-gpn-q3-2026-earnings-call-transcript",
+   "date": "2026-11-05",
+   "publisher": "The Motley Fool"
+  },
+  {
+   "title": "Compared to Estimates, Global Payments (GPN) Q3 Earnings: A Look at Key Metrics",
+   "url": "https://www.nasdaq.com/articles/compared-estimates-global-payments-gpn-q3-earnings-look-key-metrics",
+   "date": "2026-11-05",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Global Payments (GPN) Q3 Earnings and Revenues Surpass Estimates",
+   "url": "https://www.nasdaq.com/articles/global-payments-gpn-q3-earnings-and-revenues-surpass-estimates",
+   "date": "2026-11-05",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "GPN's $40B Takeover Buzz: Can Private Equity Revive Its Growth?",
+   "url": "https://www.nasdaq.com/articles/gpns-40b-takeover-buzz-can-private-equity-revive-its-growth",
+   "date": "2026-11-03",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Global Payments Sees Forex Headwind Stronger Than Expected in Q4, Morgan Stanley Says",
+   "url": "https://finance.yahoo.com/markets/currencies/articles/global-payments-sees-forex-headwind-155002668.html",
+   "date": "2026-12-18",
+   "publisher": "MT Newswires",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Morgan Stanley Adjusts Price Target on Global Payments to $109 From $111, Keeps Overweight Rating",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/morgan-stanley-adjusts-price-target-140556395.html",
+   "date": "2026-12-18",
+   "publisher": "MT Newswires",
+   "via": "Yahoo"
+  },
+  {
+   "title": "BMO Capital Adjusts Price Target on Global Payments to $102 From $88",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/bmo-capital-adjusts-price-target-131604079.html",
+   "date": "2026-12-18",
+   "publisher": "MT Newswires",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Global Payments (GPN) Stock May Trade At A Discount To Sales",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/global-payments-gpn-stock-may-091317311.html",
+   "date": "2026-12-18",
+   "publisher": "Simply Wall St.",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Billionaire Larry Robbins’ Glenview Cut Global Payments 20% but It Is Still Its Largest Holding at 9.5%",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/billionaire-larry-robbins-glenview-cut-172106003.html",
+   "date": "2026-12-17",
+   "publisher": "24/7 Wall St.",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Autonomous Research Adjusts Global Payments Price Target to $111 From $112",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/autonomous-research-adjusts-global-payments-130454464.html",
+   "date": "2026-12-17",
+   "publisher": "MT Newswires",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Is Global Payments Stock Outperforming the S&P 500?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/global-payments-stock-outperforming-p-055315659.html",
+   "date": "2026-12-15",
+   "publisher": "Barchart",
+   "via": "Yahoo"
+  }
+ ],
+ "filings": [
+  {
+   "form": "8-K",
+   "filingDate": "2026-11-05",
+   "reportDate": "2026-11-05",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1123360/000112336026000091/gpn-20261105.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-11-03",
+   "reportDate": "2026-10-28",
+   "items": [
+    "5.03",
+    "9.01"
+   ],
+   "itemsKo": [
+    "5.03",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1123360/000110465926121506/tm2628691d1_8k.htm",
+   "description": "FORM 8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-08-05",
+   "reportDate": "2026-08-05",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1123360/000112336026000082/gpn-20260805.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-05-07",
+   "reportDate": "2026-05-06",
+   "items": [
+    "8.01"
+   ],
+   "itemsKo": [
+    "기타 중요사건"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1123360/000110465926056781/tm2613880d1_8k.htm",
+   "description": "FORM 8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-05-06",
+   "reportDate": "2026-05-06",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1123360/000112336026000070/gpn-20260506.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-05-04",
+   "reportDate": "2026-04-30",
+   "items": [
+    "5.07"
+   ],
+   "itemsKo": [
+    "주주총회 표결"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1123360/000110465926054479/tm2613397d1_8k.htm",
+   "description": "FORM 8-K"
+  }
+ ],
+ "financials": null,
+ "krReports": null,
+ "site": {
+  "targetStatus": false,
+  "saleCy": 32.54,
+  "saleNy": 5.13,
+  "epsCy": 11.63,
+  "epsNy": 18.85,
+  "cyTrend": -0.04,
+  "nyTrend": 0.15,
+  "newHigh52": false,
+  "bbCenterBrk5d": false,
+  "fs": {
+   "sale": [
+    68.63,
+    63.14,
+    41.69
+   ],
+   "ni": [
+    -94.63,
+    -688.71,
+    -61.65
+   ],
+   "opm": [
+    10.15,
+    -0.53,
+    11.07
+   ],
+   "updated": "2026-09-08 08:48:14"
+  }
+ }
+}

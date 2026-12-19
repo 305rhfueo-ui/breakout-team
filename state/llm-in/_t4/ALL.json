@@ -1,0 +1,212 @@
+{
+ "ticker": "ALL",
+ "news": [
+  {
+   "title": "Here's Why Allstate (ALL) Gained But Lagged the Market Today",
+   "url": "https://www.nasdaq.com/articles/heres-why-allstate-all-gained-lagged-market-today",
+   "date": "2026-12-17",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Why Allstate (ALL) is a Top Value Stock for the Long-Term",
+   "url": "https://www.nasdaq.com/articles/why-allstate-all-top-value-stock-long-term-0",
+   "date": "2026-12-17",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Allstate (ALL) Stock Falls Amid Market Uptick: What Investors Need to Know",
+   "url": "https://www.nasdaq.com/articles/allstate-all-stock-falls-amid-market-uptick-what-investors-need-know",
+   "date": "2026-12-11",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Allstate (ALL) Stock Moves -1.74%: What You Should Know",
+   "url": "https://www.nasdaq.com/articles/allstate-all-stock-moves-174-what-you-should-know",
+   "date": "2026-12-10",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Allstate (ALL) Hit By AI Driven Cyberattacks That Disrupted Customer Services",
+   "url": "https://finance.yahoo.com/technology/ai/articles/allstate-hit-ai-driven-cyberattacks-211539712.html",
+   "date": "2026-12-18",
+   "publisher": "Simply Wall St.",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Allstate (ALL) Stock Looks Cheap After Its New $5B Buyback",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/allstate-stock-looks-cheap-5b-200600858.html",
+   "date": "2026-12-18",
+   "publisher": "Simply Wall St.",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Allstate (ALL) Shares Moved, What Is Drawing Attention Today?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/allstate-shares-moved-drawing-attention-180823637.html",
+   "date": "2026-12-18",
+   "publisher": "Simply Wall St.",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Allstate Stock Trades at 5.7 Times Earnings and Got a $5 Billion Buyback",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/allstate-stock-trades-5-7-154233787.html",
+   "date": "2026-12-18",
+   "publisher": "24/7 Wall St.",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Lessons from how Allstate communicated its customer service downtime",
+   "url": "https://finance.yahoo.com/technology/ai/articles/lessons-allstate-communicated-customer-downtime-191028141.html",
+   "date": "2026-12-17",
+   "publisher": "CX Dive",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Allstate Board Approves $5 Billion Stock Buyback",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/allstate-board-approves-5-billion-151240970.html",
+   "date": "2026-12-17",
+   "publisher": "MT Newswires",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Allstate Announces $5 Billion Share Repurchase Authorization",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/allstate-announces-5-billion-share-140700144.html",
+   "date": "2026-12-17",
+   "publisher": "PR Newswire",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Allstate Records $123 Million Net Catastrophe Benefit in November",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/allstate-records-123-million-net-132451014.html",
+   "date": "2026-12-17",
+   "publisher": "MT Newswires",
+   "via": "Yahoo"
+  }
+ ],
+ "filings": [
+  {
+   "form": "8-K",
+   "filingDate": "2026-12-17",
+   "reportDate": "2026-12-17",
+   "items": [
+    "7.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "Reg FD 공시",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/899051/000089905126000168/all-20261217.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-12-15",
+   "reportDate": "2026-12-15",
+   "items": [
+    "8.01"
+   ],
+   "itemsKo": [
+    "기타 중요사건"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/899051/000089905126000166/all-20261215.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-11-19",
+   "reportDate": "2026-11-19",
+   "items": [
+    "7.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "Reg FD 공시",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/899051/000089905126000162/all-20261119.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-11-04",
+   "reportDate": "2026-11-04",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/899051/000089905126000156/all-20261104.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-10-15",
+   "reportDate": "2026-10-15",
+   "items": [
+    "7.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "Reg FD 공시",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/899051/000089905126000150/all-20261015.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-09-17",
+   "reportDate": "2026-09-17",
+   "items": [
+    "7.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "Reg FD 공시",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/899051/000089905126000135/all-20260917.htm",
+   "description": "8-K"
+  }
+ ],
+ "financials": null,
+ "krReports": null,
+ "site": {
+  "targetStatus": false,
+  "saleCy": 3.85,
+  "saleNy": 3.46,
+  "epsCy": 12.42,
+  "epsNy": -26.89,
+  "cyTrend": 0.65,
+  "nyTrend": 0.4,
+  "newHigh52": false,
+  "bbCenterBrk5d": false,
+  "fs": {
+   "sale": [
+    11.8,
+    2.97,
+    5.08
+   ],
+   "ni": [
+    55.89,
+    328.98,
+    100.26
+   ],
+   "opm": [
+    22.83,
+    18.95,
+    29.02
+   ],
+   "updated": "2026-09-08 08:21:18"
+  }
+ }
+}

@@ -1,0 +1,214 @@
+{
+ "ticker": "BMI",
+ "news": [
+  {
+   "title": "Badger Meter (BMI) Laps the Stock Market: Here's Why",
+   "url": "https://www.nasdaq.com/articles/badger-meter-bmi-laps-stock-market-heres-why",
+   "date": "2026-12-16",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Badger Meter (BMI) Falls More Steeply Than Broader Market: What Investors Need to Know",
+   "url": "https://www.nasdaq.com/articles/badger-meter-bmi-falls-more-steeply-broader-market-what-investors-need-know",
+   "date": "2026-12-10",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Is It Worth Investing in Badger Meter (BMI) Based on Wall Street's Bullish Views?",
+   "url": "https://www.nasdaq.com/articles/it-worth-investing-badger-meter-bmi-based-wall-streets-bullish-views",
+   "date": "2026-11-12",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Badger Meter, Inc. (BMI) is Attracting Investor Attention: Here is What You Should Know",
+   "url": "https://www.nasdaq.com/articles/badger-meter-inc-bmi-attracting-investor-attention-here-what-you-should-know",
+   "date": "2026-11-05",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Badger Meter (BMI) Upgraded to Buy: Here's Why",
+   "url": "https://www.nasdaq.com/articles/badger-meter-bmi-upgraded-buy-heres-why",
+   "date": "2026-10-26",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Will Earnings Growth Expectations Change Badger Meter Stock Narrative",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/earnings-growth-expectations-change-badger-032218249.html",
+   "date": "2026-12-18",
+   "publisher": "Simply Wall St.",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Badger Meter's 2027 Outlook: Accelerating Sales Growth, Rising Margins, and a 35th Straight Dividend Increase",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/badger-meters-2027-outlook-accelerating-180455588.html",
+   "date": "2026-12-16",
+   "publisher": "Motley Fool",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Badger Meter (BMI) Falls More Steeply Than Broader Market: What Investors Need to Know",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/badger-meter-bmi-falls-more-220002102.html",
+   "date": "2026-12-10",
+   "publisher": "Zacks",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Badger Meter shares slip after Jefferies downgrades stock on valuation",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/badger-meter-shares-slip-jefferies-165153845.html",
+   "date": "2026-12-10",
+   "publisher": "Investing.com",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Jefferies Downgrades Badger Meter to Hold From Buy, Price Target is $175",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/jefferies-downgrades-badger-meter-hold-110114251.html",
+   "date": "2026-12-10",
+   "publisher": "MT Newswires",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Zacks Industry Outlook Highlights Transcat and Badger Meter",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-industry-outlook-highlights-transcat-072400816.html",
+   "date": "2026-12-07",
+   "publisher": "Zacks",
+   "via": "Yahoo"
+  }
+ ],
+ "filings": [
+  {
+   "form": "8-K",
+   "filingDate": "2026-10-22",
+   "reportDate": "2026-10-22",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/9092/000119312526428396/bmi-20261022.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-07-22",
+   "reportDate": "2026-07-22",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/9092/000119312526311374/bmi-20260722.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-06-11",
+   "reportDate": "2026-06-05",
+   "items": [
+    "1.01",
+    "1.02",
+    "2.03",
+    "9.01"
+   ],
+   "itemsKo": [
+    "중요 계약 체결",
+    "1.02",
+    "2.03",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/9092/000119312526267194/bmi-20260605.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-05-21",
+   "reportDate": "2026-05-21",
+   "items": [
+    "7.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "Reg FD 공시",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/9092/000119312526233404/bmi-20260521.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-04-28",
+   "reportDate": "2026-04-24",
+   "items": [
+    "5.03",
+    "5.07",
+    "8.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "5.03",
+    "주주총회 표결",
+    "기타 중요사건",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/9092/000119312526187791/bmi-20260424.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-04-17",
+   "reportDate": "2026-04-17",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/9092/000119312526160389/bmi-20260417.htm",
+   "description": "8-K"
+  }
+ ],
+ "financials": null,
+ "krReports": null,
+ "site": {
+  "targetStatus": false,
+  "saleCy": -1.54,
+  "saleNy": 8.1,
+  "epsCy": -6.67,
+  "epsNy": 11.3,
+  "cyTrend": -0.01,
+  "nyTrend": -0.22,
+  "newHigh52": false,
+  "bbCenterBrk5d": false,
+  "fs": {
+   "sale": [
+    -6.63,
+    -8.97,
+    7.57
+   ],
+   "ni": [
+    -14.06,
+    -28.81,
+    9.3
+   ],
+   "opm": [
+    17.71,
+    17.39,
+    19.51
+   ],
+   "updated": "2026-09-08 08:07:22"
+  }
+ }
+}

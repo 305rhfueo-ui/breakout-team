@@ -1,0 +1,177 @@
+{
+ "ticker": "IDXX",
+ "news": [
+  {
+   "title": "Why Is Idexx (IDXX) Up 5.6% Since Last Earnings Report?",
+   "url": "https://www.nasdaq.com/articles/why-idexx-idxx-56-last-earnings-report",
+   "date": "2026-12-02",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Veterinary Diagnostics Market Forecast to Grow from $13.8 Billion (2026) to $20.4 Billion by 2031, Profiling IDEXX Laboratories, Zoetis, Antech & 26 Other Key Players",
+   "url": "https://finance.yahoo.com/healthcare/articles/veterinary-diagnostics-market-forecast-grow-164300050.html",
+   "date": "2026-12-17",
+   "publisher": "GlobeNewswire",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Bovine Tuberculosis Diagnosis Market Forecast 2026-2035 Featuring Profiles of Thermo Fisher, IDEXX Labs, ID.vet, Enfer Group, Zoetis, Bio-X Diagnostics, BioSellal, Gold Standard Diagnostics, Affigen",
+   "url": "https://finance.yahoo.com/healthcare/articles/bovine-tuberculosis-diagnosis-market-forecast-153000974.html",
+   "date": "2026-12-15",
+   "publisher": "GlobeNewswire",
+   "via": "Yahoo"
+  },
+  {
+   "title": "IDEXX Laboratories Stock: Is IDXX Underperforming the Healthcare Sector?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/idexx-laboratories-stock-idxx-underperforming-142143837.html",
+   "date": "2026-12-09",
+   "publisher": "Barchart",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Is IDEXX Stock Really Expensive?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/idexx-stock-really-expensive-121101931.html",
+   "date": "2026-12-09",
+   "publisher": "Trefis",
+   "via": "Yahoo"
+  },
+  {
+   "title": "AI in Animal Health Market Forecast to Grow from $2.17 Billion (2026) to $4.5 Billion by 2030, Profiling Zoetis, IDEXX Laboratories, Merck Animal Health, Elanco & 16 Other Key Players",
+   "url": "https://finance.yahoo.com/technology/ai/articles/ai-animal-health-market-forecast-142100124.html",
+   "date": "2026-12-08",
+   "publisher": "GlobeNewswire",
+   "via": "Yahoo"
+  }
+ ],
+ "filings": [
+  {
+   "form": "8-K",
+   "filingDate": "2026-12-03",
+   "reportDate": "2026-12-03",
+   "items": [
+    "8.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "기타 중요사건",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/874716/000087471626000154/idxx-20261203.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-11-02",
+   "reportDate": "2026-11-02",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/874716/000110465926120892/tm2628647d1_8k.htm",
+   "description": "FORM 8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-08-04",
+   "reportDate": "2026-08-04",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/874716/000110465926090033/tm2622041d1_8k.htm",
+   "description": "FORM 8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-05-15",
+   "reportDate": "2026-05-12",
+   "items": [
+    "5.03",
+    "5.07",
+    "9.01"
+   ],
+   "itemsKo": [
+    "5.03",
+    "주주총회 표결",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/874716/000087471626000110/idxx-20260512.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-05-05",
+   "reportDate": "2026-05-05",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/874716/000110465926055203/tm2613510d1_8k.htm",
+   "description": "FORM 8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-03-26",
+   "reportDate": "2026-03-24",
+   "items": [
+    "5.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "임원 변동",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/874716/000110465926034906/tm269826d1_8k.htm",
+   "description": "FORM 8-K"
+  }
+ ],
+ "financials": null,
+ "krReports": null,
+ "site": {
+  "targetStatus": false,
+  "saleCy": 10.49,
+  "saleNy": 8.81,
+  "epsCy": 14.92,
+  "epsNy": 12.31,
+  "cyTrend": 0.22,
+  "nyTrend": -0.01,
+  "newHigh52": false,
+  "bbCenterBrk5d": true,
+  "fs": {
+   "sale": [
+    9.66,
+    14.26,
+    14.28
+   ],
+   "ni": [
+    15.11,
+    14.74,
+    14.82
+   ],
+   "opm": [
+    34.98,
+    31.78,
+    28.94
+   ],
+   "updated": "2026-09-20 06:43:27"
+  }
+ }
+}

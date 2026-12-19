@@ -1,0 +1,234 @@
+{
+ "ticker": "JAZZ",
+ "news": [
+  {
+   "title": "Jazz Pharmaceuticals plc Announces Board Leadership Transition",
+   "url": "https://www.nasdaq.com/articles/jazz-pharmaceuticals-plc-announces-board-leadership-transition",
+   "date": "2026-12-18",
+   "publisher": "Fintel"
+  },
+  {
+   "title": "Jazz Pharmaceuticals: 3 Key Takeaways for Long-Term Investors",
+   "url": "https://www.nasdaq.com/articles/jazz-pharmaceuticals-3-key-takeaways-long-term-investors",
+   "date": "2026-12-10",
+   "publisher": "The Motley Fool"
+  },
+  {
+   "title": "Jazz Pharmaceuticals Presents New Clinical Data Across Epilepsy Pipeline At AES 2026; Stock Up",
+   "url": "https://www.nasdaq.com/articles/jazz-pharmaceuticals-presents-new-clinical-data-across-epilepsy-pipeline-aes-2026-stock",
+   "date": "2026-12-04",
+   "publisher": "RTTNews"
+  },
+  {
+   "title": "Jazz Pharmaceuticals (JAZZ) Reports 97% Seizure Reduction With JZP6979 In KCNT1-Related Epilepsy",
+   "url": "https://www.nasdaq.com/articles/jazz-pharmaceuticals-jazz-reports-97-seizure-reduction-jzp6979-kcnt1-related-epilepsy",
+   "date": "2026-12-04",
+   "publisher": "RTTNews"
+  },
+  {
+   "title": "Why Is Jazz (JAZZ) Up 6.4% Since Last Earnings Report?",
+   "url": "https://www.nasdaq.com/articles/why-jazz-jazz-64-last-earnings-report",
+   "date": "2026-12-02",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Do Options Traders Know Something About JAZZ Stock We Don't?",
+   "url": "https://www.nasdaq.com/articles/do-options-traders-know-something-about-jazz-stock-we-dont",
+   "date": "2026-12-01",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Praxis Sinks 11% as FDA Publishes Epilepsy Drug Rejection Letter: Needham Sees “A Buying Opportunity”",
+   "url": "https://finance.yahoo.com/healthcare/articles/praxis-sinks-11-fda-publishes-195655016.html",
+   "date": "2026-12-18",
+   "publisher": "TIKR",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Jazz Pharmaceuticals Names Ted Love Board Chair",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/jazz-pharmaceuticals-names-ted-love-131057929.html",
+   "date": "2026-12-18",
+   "publisher": "MT Newswires",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Jazz Pharmaceuticals Appoints Ted W. Love, M.D., as Chair of Board of Directors",
+   "url": "https://finance.yahoo.com/healthcare/articles/jazz-pharmaceuticals-appoints-ted-w-124500899.html",
+   "date": "2026-12-18",
+   "publisher": "PR Newswire",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Is Epilepsy Trial Data Altering The Investment Case For Jazz Pharmaceuticals (JAZZ)?",
+   "url": "https://finance.yahoo.com/healthcare/articles/epilepsy-trial-data-altering-investment-091651843.html",
+   "date": "2026-12-18",
+   "publisher": "Simply Wall St.",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Jazz Pharmaceuticals (JAZZ) After Epilepsy Data Has Undervaluation Back In Focus",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/jazz-pharmaceuticals-jazz-epilepsy-data-081356448.html",
+   "date": "2026-12-18",
+   "publisher": "Simply Wall St.",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Jazz Pharmaceuticals (JAZZ) Shared New Epilepsy Data With Fresh Epidiolex And JZP6979 Results",
+   "url": "https://finance.yahoo.com/healthcare/articles/jazz-pharmaceuticals-jazz-shared-epilepsy-051553316.html",
+   "date": "2026-12-18",
+   "publisher": "Simply Wall St.",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Jazz Pharmaceuticals (JAZZ) Stock Could Trade Above Fair Value Despite Epilepsy Trial Progress",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/jazz-pharmaceuticals-jazz-stock-could-042338106.html",
+   "date": "2026-12-18",
+   "publisher": "Simply Wall St.",
+   "via": "Yahoo"
+  },
+  {
+   "title": "ALKS' Alixorexton Meets Goal in Idiopathic Hypersomnia Study, Stock Up",
+   "url": "https://finance.yahoo.com/healthcare/articles/alks-alixorexton-meets-goal-idiopathic-145700118.html",
+   "date": "2026-12-17",
+   "publisher": "Zacks",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Axsome Stock Tanks After Chief Commercial Officer Plans Exit",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/axsome-stock-tanks-chief-commercial-145100026.html",
+   "date": "2026-12-17",
+   "publisher": "Zacks",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Alkermes Soars 14% on Positive Sleep Disorder Trial Results: “An Exciting Development”",
+   "url": "https://finance.yahoo.com/healthcare/articles/alkermes-soars-14-positive-sleep-143216301.html",
+   "date": "2026-12-16",
+   "publisher": "TIKR",
+   "via": "Yahoo"
+  }
+ ],
+ "filings": [
+  {
+   "form": "8-K",
+   "filingDate": "2026-12-18",
+   "reportDate": "2026-12-15",
+   "items": [
+    "5.02"
+   ],
+   "itemsKo": [
+    "임원 변동"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1232524/000119312526502156/d143130d8k.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-11-02",
+   "reportDate": "2026-11-02",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1232524/000123252426000056/jazz-20261102.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-10-26",
+   "reportDate": "2026-10-26",
+   "items": [
+    "2.02"
+   ],
+   "itemsKo": [
+    "실적 발표"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1232524/000162828026067275/jazz-20261026.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-10-09",
+   "reportDate": "2026-10-06",
+   "items": [
+    "5.02"
+   ],
+   "itemsKo": [
+    "임원 변동"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1232524/000162828026065497/jazz-20261006.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-09-23",
+   "reportDate": "2026-09-23",
+   "items": [
+    "1.01",
+    "2.03",
+    "9.01"
+   ],
+   "itemsKo": [
+    "중요 계약 체결",
+    "2.03",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1232524/000119312526399425/d163027d8k.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-09-15",
+   "reportDate": "2026-09-15",
+   "items": [
+    "7.01"
+   ],
+   "itemsKo": [
+    "Reg FD 공시"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1232524/000162828026061978/jazz-20260915.htm",
+   "description": "8-K"
+  }
+ ],
+ "financials": null,
+ "krReports": null,
+ "site": {
+  "targetStatus": false,
+  "saleCy": 12.81,
+  "saleNy": 5.26,
+  "epsCy": 77.82,
+  "epsNy": 79.53,
+  "cyTrend": -0.33,
+  "nyTrend": 0.15,
+  "newHigh52": false,
+  "bbCenterBrk5d": false,
+  "fs": {
+   "sale": [
+    15.55,
+    19.06,
+    10.09
+   ],
+   "ni": [
+    "흑자전환",
+    "흑자전환",
+    0.77
+   ],
+   "opm": [
+    20.54,
+    31.49,
+    21.25
+   ],
+   "updated": "2026-09-19 05:43:19"
+  }
+ }
+}

@@ -1,0 +1,184 @@
+{
+ "ticker": "WMT",
+ "news": [
+  {
+   "title": "WMT Stock Up 15.5% in 3 Months: How to Play It Ahead of 2027?",
+   "url": "https://www.nasdaq.com/articles/wmt-stock-155-3-months-how-play-it-ahead-2027",
+   "date": "2026-12-15",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Kroger to hire former Walmart executive as chief merchant officer, WSJ reports",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/kroger-hire-former-walmart-executive-223640886.html",
+   "date": "2026-12-18",
+   "publisher": "Investing.com",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Walmart Insider Sold Shares Worth $1,556,174, According to a Recent SEC Filing",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/walmart-insider-sold-shares-worth-222922460.html",
+   "date": "2026-12-18",
+   "publisher": "MT Newswires",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Walmart Insider Sold Shares Worth $343,854, According to a Recent SEC Filing",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/walmart-insider-sold-shares-worth-222820913.html",
+   "date": "2026-12-18",
+   "publisher": "MT Newswires",
+   "via": "Yahoo"
+  },
+  {
+   "title": "“Block This Merger Now”: Schumer Pushes the FTC on DoorDash’s Instacart Deal. Is DoorDash’s Grocery Push at Risk?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/block-merger-now-schumer-pushes-201010084.html",
+   "date": "2026-12-18",
+   "publisher": "TIKR",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Your Bank Knows What You Bought, Here Come The Ads",
+   "url": "https://finance.yahoo.com/media-advertising/articles/bank-knows-bought-come-ads-182013533.html",
+   "date": "2026-12-18",
+   "publisher": "MediaPost",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Here are the biggest South Florida industrial leases of 2026",
+   "url": "https://finance.yahoo.com/real-estate/articles/biggest-south-florida-industrial-leases-171254019.html",
+   "date": "2026-12-18",
+   "publisher": "The Real Deal",
+   "via": "Yahoo"
+  }
+ ],
+ "filings": [
+  {
+   "form": "8-K",
+   "filingDate": "2026-11-19",
+   "reportDate": "2026-11-19",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000168/wmt-20261119.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-11-16",
+   "reportDate": "2026-11-13",
+   "items": [
+    "5.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "임원 변동",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000165/wmt-20261113.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-10-23",
+   "reportDate": "2026-10-19",
+   "items": [
+    "8.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "기타 중요사건",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/104169/000119312526429539/d184548d8k.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-08-20",
+   "reportDate": "2026-08-20",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000145/wmt-20260820.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-06-05",
+   "reportDate": "2026-06-04",
+   "items": [
+    "5.03",
+    "5.07",
+    "9.01"
+   ],
+   "itemsKo": [
+    "5.03",
+    "주주총회 표결",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000111/wmt-20260604.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-05-21",
+   "reportDate": "2026-05-21",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000095/wmt-20260521.htm",
+   "description": "8-K"
+  }
+ ],
+ "financials": null,
+ "krReports": null,
+ "site": {
+  "targetStatus": false,
+  "saleCy": 6.76,
+  "saleNy": 4.15,
+  "epsCy": 9.46,
+  "epsNy": 11.68,
+  "cyTrend": 0.16,
+  "nyTrend": 0.02,
+  "newHigh52": false,
+  "bbCenterBrk5d": false,
+  "fs": {
+   "sale": [
+    5.94,
+    7.33,
+    5.6
+   ],
+   "ni": [
+    -9.39,
+    18.79,
+    -19.36
+   ],
+   "opm": [
+    4.99,
+    4.22,
+    4.57
+   ],
+   "updated": "2026-09-08 08:05:17"
+  }
+ }
+}

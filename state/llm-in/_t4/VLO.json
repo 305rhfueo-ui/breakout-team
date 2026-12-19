@@ -1,0 +1,187 @@
+{
+ "ticker": "VLO",
+ "news": [
+  {
+   "title": "Valero Energy (VLO) Stock Moves -1.11%: What You Should Know",
+   "url": "https://www.nasdaq.com/articles/valero-energy-vlo-stock-moves-111-what-you-should-know",
+   "date": "2026-12-15",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Why Valero Energy (VLO) is a Top Growth Stock for the Long-Term",
+   "url": "https://www.nasdaq.com/articles/why-valero-energy-vlo-top-growth-stock-long-term-0",
+   "date": "2026-12-11",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Valero Energy Shares Rise After Mizuho Securities Upgrade",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/valero-energy-shares-rise-mizuho-195716097.html",
+   "date": "2026-12-18",
+   "publisher": "MT Newswires",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Can Phillips 66's Diversified Business Ease Refining Pressures?",
+   "url": "https://finance.yahoo.com/energy/articles/phillips-66s-diversified-business-ease-142600072.html",
+   "date": "2026-12-18",
+   "publisher": "Zacks",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Major Oil CEO Issues Stark 2027 Gas Price Warning",
+   "url": "https://finance.yahoo.com/energy/articles/major-oil-ceo-issues-stark-134903465.html",
+   "date": "2026-12-18",
+   "publisher": "GuruFocus.com",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Mizuho Securities Upgrades Valero Energy to Outperform From Neutral, $409 Price Target",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/mizuho-securities-upgrades-valero-energy-134512997.html",
+   "date": "2026-12-18",
+   "publisher": "MT Newswires",
+   "via": "Yahoo"
+  },
+  {
+   "title": "MP Materials Elects Joseph W. Gorder to Board",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/mp-materials-elects-joseph-w-211800456.html",
+   "date": "2026-12-17",
+   "publisher": "Business Wire",
+   "via": "Yahoo"
+  }
+ ],
+ "filings": [
+  {
+   "form": "8-K",
+   "filingDate": "2026-10-30",
+   "reportDate": "2026-10-29",
+   "items": [
+    "7.01",
+    "8.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "Reg FD 공시",
+    "기타 중요사건",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1035002/000162828026068387/vlo-20261029.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-10-22",
+   "reportDate": "2026-10-22",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1035002/000162828026066795/vlo-20261022.htm",
+   "description": "FORM 8-K THIRD QUARTER 2026 EARNINGS RELEASE"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-09-18",
+   "reportDate": "2026-09-17",
+   "items": [
+    "5.02",
+    "7.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "임원 변동",
+    "Reg FD 공시",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1035002/000162828026062625/vlo-20260917.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-07-30",
+   "reportDate": "2026-07-30",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1035002/000162828026050822/vlo-20260730.htm",
+   "description": "FORM 8-K SECOND QUARTER 2026 EARNINGS RELEASE"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-07-16",
+   "reportDate": "2026-07-16",
+   "items": [
+    "7.01"
+   ],
+   "itemsKo": [
+    "Reg FD 공시"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1035002/000162828026048495/vlo-20260716.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-05-08",
+   "reportDate": "2026-05-07",
+   "items": [
+    "5.02",
+    "5.07",
+    "8.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "임원 변동",
+    "주주총회 표결",
+    "기타 중요사건",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1035002/000162828026032765/vlo-20260507.htm",
+   "description": "8-K"
+  }
+ ],
+ "financials": null,
+ "krReports": null,
+ "site": {
+  "targetStatus": false,
+  "saleCy": 33.67,
+  "saleNy": -18.29,
+  "epsCy": 446.77,
+  "epsNy": -22.17,
+  "cyTrend": -3.69,
+  "nyTrend": -11.85,
+  "newHigh52": false,
+  "bbCenterBrk5d": true,
+  "fs": {
+   "sale": [
+    48.8,
+    7.02,
+    -1.25
+   ],
+   "ni": [
+    421.01,
+    "흑자전환",
+    308.33
+   ],
+   "opm": [
+    11.68,
+    5.35,
+    5.19
+   ],
+   "updated": "2026-09-08 10:34:13"
+  }
+ }
+}

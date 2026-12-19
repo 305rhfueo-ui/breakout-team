@@ -1,0 +1,166 @@
+{
+ "ticker": "RGLD",
+ "news": [
+  {
+   "title": "Royal Gold (RGLD) Down 0.8% Since Last Earnings Report: Can It Rebound?",
+   "url": "https://www.nasdaq.com/articles/royal-gold-rgld-down-08-last-earnings-report-can-it-rebound",
+   "date": "2026-12-04",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "What Royal Gold (RGLD) Said on Its Q3 Earnings Call",
+   "url": "https://www.nasdaq.com/articles/what-royal-gold-rgld-said-its-q3-earnings-call",
+   "date": "2026-11-06",
+   "publisher": "MarketBeat"
+  },
+  {
+   "title": "Royal Gold (RGLD) Q3 2026 Earnings Call Transcript",
+   "url": "https://www.nasdaq.com/articles/royal-gold-rgld-q3-2026-earnings-call-transcript",
+   "date": "2026-11-05",
+   "publisher": "The Motley Fool"
+  },
+  {
+   "title": "Royal Gold Sees Growth Ahead, Says Market Is Overlooking Its Cash Flow",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/royal-gold-sees-growth-ahead-211213545.html",
+   "date": "2026-12-16",
+   "publisher": "MarketBeat",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Royal Gold Clears $1.2 Billion Debt, Eyes New Mining Investments",
+   "url": "https://finance.yahoo.com/markets/commodities/articles/royal-gold-clears-1-2-011208275.html",
+   "date": "2026-12-07",
+   "publisher": "MarketBeat",
+   "via": "Yahoo"
+  }
+ ],
+ "filings": [
+  {
+   "form": "8-K",
+   "filingDate": "2026-11-18",
+   "reportDate": "2026-11-17",
+   "items": [
+    "5.02",
+    "7.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "임원 변동",
+    "Reg FD 공시",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/85535/000008553526000055/rgld-20261117.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-11-04",
+   "reportDate": "2026-11-04",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/85535/000008553526000049/rgld-20261104.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-10-20",
+   "reportDate": "2026-10-20",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/85535/000008553526000044/rgld-20261020.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-08-05",
+   "reportDate": "2026-08-05",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/85535/000008553526000038/rgld-20260805.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-07-21",
+   "reportDate": "2026-07-21",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/85535/000008553526000032/rgld-20260721.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-05-26",
+   "reportDate": "2026-05-21",
+   "items": [
+    "5.07"
+   ],
+   "itemsKo": [
+    "주주총회 표결"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/85535/000008553526000030/rgld-20260521.htm",
+   "description": "8-K"
+  }
+ ],
+ "financials": null,
+ "krReports": null,
+ "site": {
+  "targetStatus": false,
+  "saleCy": 79.12,
+  "saleNy": 17.43,
+  "epsCy": 44.51,
+  "epsNy": 15.73,
+  "cyTrend": -0.95,
+  "nyTrend": -3.62,
+  "newHigh52": false,
+  "bbCenterBrk5d": false,
+  "fs": {
+   "sale": [
+    114.91,
+    142.52,
+    85.29
+   ],
+   "ni": [
+    78.61,
+    147.7,
+    -11.92
+   ],
+   "opm": [
+    62.13,
+    63.33,
+    56.18
+   ],
+   "updated": "2026-09-08 07:01:28"
+  }
+ }
+}

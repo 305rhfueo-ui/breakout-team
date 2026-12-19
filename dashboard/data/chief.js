@@ -1,5 +1,5 @@
 window.CHIEF_DATA = {
-  "generated": "2026-12-19",
+  "generated": "2026-12-20",
   "market": {
     "verdict": "red",
     "ko": "🔴 10일선이 20일선 아래 3일째(2026-12-15부터) — 새로 사지 않고, 들고 있는 것도 정리 검토",
@@ -24,15 +24,15 @@ window.CHIEF_DATA = {
     "chartCheck": 14,
     "chartCheckShown": 10,
     "plans": {
-      "evaluated": 63,
+      "evaluated": 61,
       "near": 17,
       "watch": 0,
       "A": 0,
       "B": 0,
       "blocked": 17,
       "post": 12,
-      "far": 14,
-      "noBase": 19,
+      "far": 13,
+      "noBase": 18,
       "noBars": 1
     }
   },
@@ -185,7 +185,7 @@ window.CHIEF_DATA = {
       "score": 6,
       "source": "T3",
       "reasons": [
-        "최근 2주 가격 흔들림이 그 전 2주의 0.77배로 줄었다",
+        "최근 2주 가격 흔들림이 그 전 2주의 0.78배로 줄었다",
         "넘어야 할 선 $111.29 바로 아래(-2.77%)",
         "최근 2주 종가가 2.36% 안에서만 움직였다",
         "1년 최고가의 95.57% 자리"

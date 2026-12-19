@@ -1,0 +1,210 @@
+{
+ "ticker": "ABNB",
+ "news": [
+  {
+   "title": "Wall Street Analysts See Airbnb (ABNB) as a Buy: Should You Invest?",
+   "url": "https://www.nasdaq.com/articles/wall-street-analysts-see-airbnb-abnb-buy-should-you-invest",
+   "date": "2026-12-15",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Here is What to Know Beyond Why Airbnb, Inc. (ABNB) is a Trending Stock",
+   "url": "https://www.nasdaq.com/articles/here-what-know-beyond-why-airbnb-inc-abnb-trending-stock",
+   "date": "2026-12-03",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "EXPE or ABNB: Which Is the Better Value Stock Right Now?",
+   "url": "https://www.nasdaq.com/articles/expe-or-abnb-which-better-value-stock-right-now",
+   "date": "2026-11-30",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "What Could Lift Airbnb Stock?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/could-lift-airbnb-stock-154352797.html",
+   "date": "2026-12-18",
+   "publisher": "Trefis",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Wells Fargo Adjusts Airbnb Price Target to $210 From $215",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/wells-fargo-adjusts-airbnb-price-132436624.html",
+   "date": "2026-12-18",
+   "publisher": "MT Newswires",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Mastercard Is 22% of Akre Capital’s $4.46 Billion ETF After a 12% Trim",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/mastercard-22-bilionaire-chuck-akre-213122046.html",
+   "date": "2026-12-17",
+   "publisher": "24/7 Wall St.",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Will Revenue Growth Change Airbnb's (ABNB) Narrative",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/revenue-growth-change-airbnbs-abnb-100834275.html",
+   "date": "2026-12-17",
+   "publisher": "Simply Wall St.",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Airbnb Insider Sold Shares Worth $45,446,739, According to a Recent SEC Filing",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/airbnb-insider-sold-shares-worth-090308576.html",
+   "date": "2026-12-17",
+   "publisher": "MT Newswires",
+   "via": "Yahoo"
+  },
+  {
+   "title": "CoLab Ranks #69 on Y Combinator’s 2026 Top 100 Companies List",
+   "url": "https://finance.yahoo.com/technology/ai/articles/colab-ranks-69-y-combinator-185600359.html",
+   "date": "2026-12-16",
+   "publisher": "Business Wire",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Cathie Wood Goes Bargain Hunting: 3 Stocks She Just Bought",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-goes-bargain-hunting-164402537.html",
+   "date": "2026-12-16",
+   "publisher": "Motley Fool",
+   "via": "Yahoo"
+  },
+  {
+   "title": "How Far Could Airbnb Stock Swing In A Year?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/far-could-airbnb-stock-swing-114037605.html",
+   "date": "2026-12-16",
+   "publisher": "Trefis",
+   "via": "Yahoo"
+  }
+ ],
+ "filings": [
+  {
+   "form": "8-K",
+   "filingDate": "2026-11-05",
+   "reportDate": "2026-11-05",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1559720/000119312526449727/d437988d8k.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-08-06",
+   "reportDate": "2026-08-06",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1559720/000119312526337928/d70413d8k.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-06-11",
+   "reportDate": "2026-06-05",
+   "items": [
+    "5.07"
+   ],
+   "itemsKo": [
+    "주주총회 표결"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1559720/000155972026000018/abnb-20260605.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-05-07",
+   "reportDate": "2026-05-07",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1559720/000119312526211816/d23351d8k.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-03-16",
+   "reportDate": "2026-03-12",
+   "items": [
+    "1.01",
+    "2.03",
+    "8.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "중요 계약 체결",
+    "2.03",
+    "기타 중요사건",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1559720/000119312526108514/d106317d8k.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-02-12",
+   "reportDate": "2026-02-12",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1559720/000119312526048670/d58192d8k.htm",
+   "description": "8-K"
+  }
+ ],
+ "financials": null,
+ "krReports": null,
+ "site": {
+  "targetStatus": false,
+  "saleCy": 17.78,
+  "saleNy": 12.48,
+  "epsCy": 38.44,
+  "epsNy": 14.49,
+  "cyTrend": 0.25,
+  "nyTrend": 0.28,
+  "newHigh52": false,
+  "bbCenterBrk5d": true,
+  "fs": {
+   "sale": [
+    16.54,
+    17.87,
+    12.02
+   ],
+   "ni": [
+    27.1,
+    3.9,
+    -26.03
+   ],
+   "opm": [
+    21.01,
+    3.21,
+    9.68
+   ],
+   "updated": "2026-09-07 05:58:13"
+  }
+ }
+}

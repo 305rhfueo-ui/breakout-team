@@ -1,0 +1,189 @@
+{
+ "ticker": "FERG",
+ "news": [
+  {
+   "title": "Notable Two Hundred Day Moving Average Cross - FERG",
+   "url": "https://www.nasdaq.com/articles/notable-two-hundred-day-moving-average-cross-ferg",
+   "date": "2026-12-16",
+   "publisher": "BNK Invest"
+  },
+  {
+   "title": "Ferguson (FERG) Q3 2026 Earnings Call Transcript",
+   "url": "https://www.nasdaq.com/articles/ferguson-ferg-q3-2026-earnings-call-transcript",
+   "date": "2026-11-09",
+   "publisher": "The Motley Fool"
+  },
+  {
+   "title": "Ferguson plc (FERG) Upgraded to Buy: Here's Why",
+   "url": "https://www.nasdaq.com/articles/ferguson-plc-ferg-upgraded-buy-heres-why",
+   "date": "2026-09-07",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "How Is Ferguson’s Stock Performance Compared to Other Industrial Stocks",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/ferguson-stock-performance-compared-other-111427776.html",
+   "date": "2026-12-11",
+   "publisher": "Barchart",
+   "via": "Yahoo"
+  },
+  {
+   "title": "QXO Dips 44% in a Year: Should Investors Hold or Fold the Stock Now?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/qxo-dips-44-investors-hold-140700049.html",
+   "date": "2026-12-10",
+   "publisher": "Zacks",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Ferguson Enterprises (FERG) Stock Still Looks Cheap Despite A 73% Run",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/ferguson-enterprises-ferg-stock-still-070928982.html",
+   "date": "2026-12-09",
+   "publisher": "Simply Wall St.",
+   "via": "Yahoo"
+  },
+  {
+   "title": "6 Big Funds Bought Ferguson Enterprises Last Quarter, While 9 Sold. Who’s Right?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/6-big-funds-bought-ferguson-133504376.html",
+   "date": "2026-12-06",
+   "publisher": "TIKR",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Why Amazon fits this portfolio manager's defensive strategy",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/why-amazon-fits-portfolio-managers-012519628.html",
+   "date": "2026-12-05",
+   "publisher": "TheStreet",
+   "via": "Yahoo"
+  }
+ ],
+ "filings": [
+  {
+   "form": "8-K",
+   "filingDate": "2026-11-09",
+   "reportDate": "2026-11-09",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/2011641/000201164126000042/ferg-20261109.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-08-14",
+   "reportDate": "2026-08-11",
+   "items": [
+    "8.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "기타 중요사건",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/2011641/000114036126033163/ef20080115_8k.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-08-11",
+   "reportDate": "2026-08-11",
+   "items": [
+    "1.01",
+    "2.03",
+    "9.01"
+   ],
+   "itemsKo": [
+    "중요 계약 체결",
+    "2.03",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/2011641/000155278126000433/e26338_ferg-8k.htm",
+   "description": null
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-08-10",
+   "reportDate": "2026-08-10",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/2011641/000201164126000038/ferg-20260810.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-07-13",
+   "reportDate": "2026-07-13",
+   "items": [
+    "7.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "Reg FD 공시",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/2011641/000201164126000035/ferg-20260713.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-05-05",
+   "reportDate": "2026-05-05",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/2011641/000201164126000028/ferg-20260505.htm",
+   "description": "8-K"
+  }
+ ],
+ "financials": null,
+ "krReports": null,
+ "site": {
+  "targetStatus": false,
+  "saleCy": 7.03,
+  "saleNy": 7.14,
+  "epsCy": 9.05,
+  "epsNy": 10.04,
+  "cyTrend": -0.05,
+  "nyTrend": -0.21,
+  "newHigh52": false,
+  "bbCenterBrk5d": false,
+  "fs": {
+   "sale": [
+    null,
+    -10.65,
+    null
+   ],
+   "ni": [
+    null,
+    -34.7,
+    null
+   ],
+   "opm": [
+    10.2,
+    8.19,
+    null
+   ],
+   "updated": "2026-09-21 06:34:26"
+  }
+ }
+}

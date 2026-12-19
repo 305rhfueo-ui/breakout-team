@@ -1,0 +1,200 @@
+{
+ "ticker": "DG",
+ "news": [
+  {
+   "title": "Here's Why Dollar General (DG) is a Strong Value Stock",
+   "url": "https://www.nasdaq.com/articles/heres-why-dollar-general-dg-strong-value-stock-0",
+   "date": "2026-12-10",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Why Dollar General (DG) is a Top Momentum Stock for the Long-Term",
+   "url": "https://www.nasdaq.com/articles/why-dollar-general-dg-top-momentum-stock-long-term-0",
+   "date": "2026-12-08",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Citi Bets on Dollar General's Next Growth Chapter",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/citi-bets-dollar-generals-next-144508915.html",
+   "date": "2026-12-18",
+   "publisher": "GuruFocus.com",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Raised Guidance Might Change The Case For Investing In Dollar General (DG)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/raised-guidance-might-change-case-101532733.html",
+   "date": "2026-12-18",
+   "publisher": "Simply Wall St.",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Surprise! Dollar General Is Gaining Higher-Income Customers. But Is the Stock a Buy Before the End of the Year?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/surprise-dollar-general-gaining-higher-090702999.html",
+   "date": "2026-12-18",
+   "publisher": "Motley Fool",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Dollar General Shares Rise After Citigroup Upgrade",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/dollar-general-shares-rise-citigroup-203929794.html",
+   "date": "2026-12-17",
+   "publisher": "MT Newswires",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Dollar General’s Next CEO Gets a Clean Slate. Citi Says Buy.",
+   "url": "https://finance.yahoo.com/m/8c4e5b2d-a270-3d2b-b025-c4e1b8e91f29/dollar-general%E2%80%99s-next-ceo.html",
+   "date": "2026-12-17",
+   "publisher": "Barrons.com",
+   "via": "Yahoo"
+  },
+  {
+   "title": "3 Discount Retail Stocks to Watch in 2027 as Shoppers Seek Value",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/3-discount-retail-stocks-watch-144700215.html",
+   "date": "2026-12-17",
+   "publisher": "Zacks",
+   "via": "Yahoo"
+  }
+ ],
+ "filings": [
+  {
+   "form": "8-K",
+   "filingDate": "2026-12-03",
+   "reportDate": "2026-12-02",
+   "items": [
+    "2.02",
+    "5.02",
+    "7.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "임원 변동",
+    "Reg FD 공시",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/29534/000110465926134075/tm2630604d1_8k.htm",
+   "description": "FORM 8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-11-10",
+   "reportDate": "2026-11-05",
+   "items": [
+    "5.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "임원 변동",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/29534/000110465926125204/tm2629262d1_8k.htm",
+   "description": "FORM 8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-10-26",
+   "reportDate": "2026-10-26",
+   "items": [
+    "8.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "기타 중요사건",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/29534/000110465926118869/tm2628315d1_8k.htm",
+   "description": "FORM 8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-08-28",
+   "reportDate": "2026-08-25",
+   "items": [
+    "5.02",
+    "7.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "임원 변동",
+    "Reg FD 공시",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/29534/000110465926102689/tm2624201d1_8k.htm",
+   "description": "FORM 8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-08-27",
+   "reportDate": "2026-08-27",
+   "items": [
+    "2.02",
+    "7.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "Reg FD 공시",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/29534/000110465926101918/tm2623914d1_8k.htm",
+   "description": "FORM 8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-06-02",
+   "reportDate": "2026-05-28",
+   "items": [
+    "2.02",
+    "5.07",
+    "7.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "주주총회 표결",
+    "Reg FD 공시",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/29534/000110465926069198/tm2616084d1_8k.htm",
+   "description": "FORM 8-K"
+  }
+ ],
+ "financials": null,
+ "krReports": null,
+ "site": {
+  "targetStatus": false,
+  "saleCy": 4.26,
+  "saleNy": 4.11,
+  "epsCy": 16.07,
+  "epsNy": 5.45,
+  "cyTrend": 0.48,
+  "nyTrend": 0.22,
+  "newHigh52": false,
+  "bbCenterBrk5d": false,
+  "fs": {
+   "sale": [
+    5.24,
+    3.36,
+    5.89
+   ],
+   "ni": [
+    33.76,
+    13.32,
+    122.94
+   ],
+   "opm": [
+    6.81,
+    5.92,
+    5.56
+   ],
+   "updated": "2026-09-08 07:17:38"
+  }
+ }
+}

@@ -1,0 +1,195 @@
+{
+ "ticker": "BCO",
+ "news": [
+  {
+   "title": "Brink's (BCO) Reliance on International Sales: What Investors Need to Know",
+   "url": "https://www.nasdaq.com/articles/brinks-bco-reliance-international-sales-what-investors-need-know",
+   "date": "2026-11-09",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "What Brink's (BCO) Said on Its Q3 Earnings Call",
+   "url": "https://www.nasdaq.com/articles/what-brinks-bco-said-its-q3-earnings-call",
+   "date": "2026-11-05",
+   "publisher": "MarketBeat"
+  },
+  {
+   "title": "Brink's (BCO) Q3 2026 Earnings Call Transcript",
+   "url": "https://www.nasdaq.com/articles/brinks-bco-q3-2026-earnings-call-transcript",
+   "date": "2026-11-04",
+   "publisher": "The Motley Fool"
+  },
+  {
+   "title": "Brink's (BCO) Q3 Earnings Surpass Estimates",
+   "url": "https://www.nasdaq.com/articles/brinks-bco-q3-earnings-surpass-estimates",
+   "date": "2026-11-04",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Brink's (BCO) Q2 2026 Earnings Call Transcript",
+   "url": "https://www.nasdaq.com/articles/brinks-bco-q2-2026-earnings-call-transcript",
+   "date": "2026-08-12",
+   "publisher": "The Motley Fool"
+  },
+  {
+   "title": "BCO Crosses Above Key Moving Average Level",
+   "url": "https://www.nasdaq.com/articles/bco-crosses-above-key-moving-average-level",
+   "date": "2026-08-11",
+   "publisher": "BNK Invest"
+  },
+  {
+   "title": "Brink's Signs Deal to Sell NoteMachine/TestLink UK Operations to Hyosung",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/brink-apos-signs-deal-sell-123357274.html",
+   "date": "2026-12-18",
+   "publisher": "MT Newswires",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Brink’s Agrees to Sell NoteMachine/TestLink UK to Hyosung",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/brink-agrees-sell-notemachine-testlink-120000633.html",
+   "date": "2026-12-18",
+   "publisher": "GlobeNewswire",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Boeing shares down as 777X engine seal fix fails testing",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/boeing-shares-down-777x-engine-160000923.html",
+   "date": "2026-12-14",
+   "publisher": "Proactive",
+   "via": "Yahoo"
+  }
+ ],
+ "filings": [
+  {
+   "form": "8-K",
+   "filingDate": "2026-12-16",
+   "reportDate": "2026-12-16",
+   "items": [
+    "1.01",
+    "2.03",
+    "9.01"
+   ],
+   "itemsKo": [
+    "중요 계약 체결",
+    "2.03",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/78890/000114036126048328/ef20087677_8k.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-12-03",
+   "reportDate": "2026-12-02",
+   "items": [
+    "8.01"
+   ],
+   "itemsKo": [
+    "기타 중요사건"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/78890/000114036126046688/ef20086998_8k.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-11-30",
+   "reportDate": "2026-11-30",
+   "items": [
+    "7.01",
+    "8.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "Reg FD 공시",
+    "기타 중요사건",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/78890/000114036126045956/ef20086222_8k.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-11-04",
+   "reportDate": "2026-11-04",
+   "items": [
+    "2.02",
+    "7.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "Reg FD 공시",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/78890/000007889026000068/bco-20261104.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-10-08",
+   "reportDate": "2026-10-08",
+   "items": [
+    "8.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "기타 중요사건",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/78890/000007889026000063/bco-20261008.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-09-30",
+   "reportDate": "2026-09-30",
+   "items": [
+    "8.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "기타 중요사건",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/78890/000007889026000058/bco-20260930.htm",
+   "description": "8-K"
+  }
+ ],
+ "financials": null,
+ "krReports": null,
+ "site": {
+  "targetStatus": false,
+  "saleCy": 5.17,
+  "saleNy": 3.3,
+  "epsCy": 11.58,
+  "epsNy": 8.77,
+  "cyTrend": -2.33,
+  "nyTrend": -5.63,
+  "newHigh52": false,
+  "bbCenterBrk5d": false,
+  "fs": {
+   "sale": [
+    7.06,
+    10.3,
+    9.08
+   ],
+   "ni": [
+    1.6,
+    -37.79,
+    76.88
+   ],
+   "opm": [
+    9.57,
+    8.01,
+    13.06
+   ],
+   "updated": "2026-09-12 06:22:20"
+  }
+ }
+}

@@ -1,0 +1,267 @@
+{
+ "ticker": "CSCO",
+ "news": [
+  {
+   "title": "Strength Seen in Cisco (CSCO): Can Its 4.2% Jump Turn into More Strength?",
+   "url": "https://www.nasdaq.com/articles/strength-seen-cisco-csco-can-its-42-jump-turn-more-strength",
+   "date": "2026-12-18",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Cisco Systems, Inc. Reports Voting Results from Annual Meeting of Stockholders on December 15, 2026",
+   "url": "https://www.nasdaq.com/articles/cisco-systems-inc-reports-voting-results-annual-meeting-stockholders-december-15-2026",
+   "date": "2026-12-18",
+   "publisher": "Fintel"
+  },
+  {
+   "title": "Cisco Systems 2026 Virtual Annual Meeting Of Stockholders At 11:00 AM ET",
+   "url": "https://www.nasdaq.com/articles/cisco-systems-2026-virtual-annual-meeting-stockholders-11-00-am-et",
+   "date": "2026-12-15",
+   "publisher": "RTTNews"
+  },
+  {
+   "title": "Wall Street Bulls Look Optimistic About Cisco (CSCO): Should You Buy?",
+   "url": "https://www.nasdaq.com/articles/wall-street-bulls-look-optimistic-about-cisco-csco-should-you-buy",
+   "date": "2026-12-15",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "What Arista Networks (ANET) Bulls Got Right Before A 76% Jump",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/arista-networks-anet-bulls-got-221120138.html",
+   "date": "2026-12-18",
+   "publisher": "Simply Wall St.",
+   "via": "Yahoo"
+  },
+  {
+   "title": "How Investors Are Reacting To Cisco Stock AI Infrastructure Demand",
+   "url": "https://finance.yahoo.com/technology/ai/articles/investors-reacting-cisco-stock-ai-221001314.html",
+   "date": "2026-12-18",
+   "publisher": "Simply Wall St.",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Is Arista Stock Paying You Enough For The Swings?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/arista-stock-paying-enough-swings-150314302.html",
+   "date": "2026-12-18",
+   "publisher": "Trefis",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Is Cisco Stock A Buy Today At This Price?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/cisco-stock-buy-today-price-150108518.html",
+   "date": "2026-12-18",
+   "publisher": "Trefis",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Global Power Over Ethernet (PoE) Optical Fiber Switch Market Report 2026 | Capture 7.9% CAGR Through 2030 with Cisco, Huawei, Siemens and Zyxel",
+   "url": "https://finance.yahoo.com/technology/articles/global-power-over-ethernet-poe-142000329.html",
+   "date": "2026-12-18",
+   "publisher": "GlobeNewswire",
+   "via": "Yahoo"
+  }
+ ],
+ "filings": [
+  {
+   "form": "8-K",
+   "filingDate": "2026-12-17",
+   "itemsKo": [
+    "주주총회 표결"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/858877/000085887726000212/csco-20261215.htm"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-11-12",
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/858877/000085887726000170/csco-20261112.htm"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-10-09",
+   "itemsKo": [
+    "임원 변동"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/858877/000085887726000156/csco-20261007.htm"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-08-12",
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/858877/000085887726000106/csco-20260812.htm"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-05-13",
+   "itemsKo": [
+    "실적 발표",
+    "2.05",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/858877/000085887726000075/csco-20260513.htm"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-05-01",
+   "itemsKo": [
+    "임원 변동"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/858877/000085887726000057/csco-20260427.htm"
+  }
+ ],
+ "financials": {
+  "profitLabel": "영업이익",
+  "marginLabel": "영업이익률",
+  "unit": "USD",
+  "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000858877&type=10-Q",
+  "quarters": [
+   {
+    "periodEnd": "2026-10-24",
+    "derived": false,
+    "revenue": 18517000000,
+    "profit": 5598000000,
+    "netIncome": 4552000000,
+    "margin": 30.2,
+    "yoy": {
+     "revenue": 24.4,
+     "profit": 66.5,
+     "netIncome": 59.2,
+     "priorEnd": "2025-10-25"
+    }
+   },
+   {
+    "periodEnd": "2026-07-25",
+    "derived": true,
+    "revenue": 17252000000,
+    "profit": 4264000000,
+    "netIncome": 3859000000,
+    "margin": 24.7,
+    "yoy": {
+     "revenue": 17.6,
+     "profit": 38.1,
+     "netIncome": 51.3,
+     "priorEnd": "2025-07-26"
+    }
+   },
+   {
+    "periodEnd": "2026-04-25",
+    "derived": false,
+    "revenue": 15841000000,
+    "profit": 3960000000,
+    "netIncome": 3373000000,
+    "margin": 25,
+    "yoy": {
+     "revenue": 12,
+     "profit": 23.7,
+     "netIncome": 35.4,
+     "priorEnd": "2025-04-26"
+    }
+   },
+   {
+    "periodEnd": "2026-01-24",
+    "derived": false,
+    "revenue": 15349000000,
+    "profit": 3781000000,
+    "netIncome": 3175000000,
+    "margin": 24.6,
+    "yoy": {
+     "revenue": 9.7,
+     "profit": 21.5,
+     "netIncome": 30.8,
+     "priorEnd": "2025-01-25"
+    }
+   }
+  ]
+ },
+ "krReports": {
+  "total": 5,
+  "reports": [
+   {
+    "date": "2026-12-10",
+    "broker": "키움증권",
+    "analyst": "김승혁",
+    "title": "[시스코 시스템즈 (NAS:CSCO)] 안보가 된 네트워크 교체",
+    "summary": "- 시스코는 네트워크 인프라, 보안 솔루션 등을 보유한 글로벌 네트워크 장비 기업- FY1Q27 매출과 EPS는 각각 24%, 40% 증가했으나 하반기 마진 부담은 잔존- 안보발 기업·공공 장비 교체가 판매량과 수익성을 뒷받침하며 긍정적 흐름을 전망",
+    "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmxmkexlezmqxqgcgxegem.pdf",
+    "pages": "6"
+   },
+   {
+    "date": "2026-08-14",
+    "broker": "키움증권",
+    "analyst": "김승혁",
+    "title": "[시스코 시스템즈 (NAS:CSCO)] Scale-Across의 시대가 온다",
+    "summary": "- 시스코는 네트워크 인프라, 보안 솔루션 등을 보유한 글로벌 네트워크 장비 기업- FY4Q26 실적은 가이던스 상단을 상회했고 FY27 AI 매출은 백로그 기반 80% 확보- Scale-Across 광모듈 기회가 마진 우려를 점차 상쇄하며 긍정적 흐름을 전망",
+    "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlxxzmkzleclgegcgxegem.pdf",
+    "pages": "6"
+   },
+   {
+    "date": "2026-08-13",
+    "broker": "한화증권",
+    "analyst": "박제인",
+    "title": "[시스코 시스템즈 (NAS:CSCO)] Earnings Flash",
+    "summary": "- 매출액 173억 달러(YoY +17.6%), EPS 1.22달러(YoY +23.2%)로 각각 예상치 2.4%, 4.3% 상회하며 사상 최고치 기록- 조정 영업이익도 62억 달러(YoY +23.2%)로 사상 최대. 메모리 비용 증가로 GPM은 66.3%(YoY -2.1%p)로 하락- 호실적과 양호한 FY2027 가이던스에도 높아진 시장 기대치와 마진 부담으로 시간 외 4% 하락",
+    "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlxxcxzzqqzzqxgcgxegem.pdf",
+    "pages": "1"
+   },
+   {
+    "date": "2026-08-12",
+    "broker": "대신증권",
+    "analyst": "조재운",
+    "title": "[시스코 시스템즈 (NAS:CSCO)] [26Q4 Review] 슈퍼사이클 선언, 마진이 발목, 투자의견 매수 상향",
+    "summary": "- Q4 매출 172.5억 달러 +18%, 가이던스 상단 초과- FY27 가이던스 컨센 6% 상회, AI 매출 75억 제시- 총이익률 65~66% 추가 하락 예고가 상쇄 요인",
+    "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlxxzxcxlclcxcgcgxegem.pdf",
+    "pages": "7"
+   },
+   {
+    "date": "2026-05-15",
+    "broker": "키움증권",
+    "analyst": "김승혁",
+    "title": "[시스코 시스템즈 (NAS:CSCO)] 퀀텀 점프를 보여준 AI 인프라 수주",
+    "summary": "- 시스코는 네트워크 인프라, 보안 솔루션 등을 보유한 글로벌 네트워크 장비 기업- FY3Q26, AI 인프라 수주 가이던스를 50억→90억 달러로 크게 상향하는 등 고무적- 하이퍼스케일러와 일반 기업들의 수요 견인 속 긍정적 성장 경로 전망",
+    "pdfUrl": "https://rreport.einfomax.co.kr/report/eqqlqxxmcxzlgllgcgxegem.pdf",
+    "pages": "5"
+   }
+  ]
+ },
+ "site": {
+  "targetStatus": false,
+  "saleCy": 18.75,
+  "saleNy": 8.52,
+  "epsCy": 26.46,
+  "epsNy": 10.48,
+  "cyTrend": -0.51,
+  "nyTrend": 0.71,
+  "newHigh52": false,
+  "bbCenterBrk5d": false,
+  "fs": {
+   "sale": [
+    17.58,
+    11.96,
+    9.71
+   ],
+   "ni": [
+    51.33,
+    35.41,
+    30.77
+   ],
+   "opm": [
+    24.72,
+    25,
+    24.63
+   ],
+   "updated": "2026-09-08 06:18:04"
+  }
+ }
+}

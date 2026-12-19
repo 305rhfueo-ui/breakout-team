@@ -1,0 +1,205 @@
+{
+ "ticker": "HWKN",
+ "news": [
+  {
+   "title": "Hawkins (HWKN) Beats Q2 Earnings and Revenue Estimates",
+   "url": "https://www.nasdaq.com/articles/hawkins-hwkn-beats-q2-earnings-and-revenue-estimates",
+   "date": "2026-10-26",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "AXTA vs. HWKN: Which Stock Should Value Investors Buy Now?",
+   "url": "https://www.nasdaq.com/articles/axta-vs-hwkn-which-stock-should-value-investors-buy-now-0",
+   "date": "2026-10-15",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "AXTA or HWKN: Which Is the Better Value Stock Right Now?",
+   "url": "https://www.nasdaq.com/articles/axta-or-hwkn-which-better-value-stock-right-now-0",
+   "date": "2026-09-29",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "AXTA vs. HWKN: Which Stock Is the Better Value Option?",
+   "url": "https://www.nasdaq.com/articles/axta-vs-hwkn-which-stock-better-value-option-0",
+   "date": "2026-09-11",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Oversold Conditions For Hawkins (HWKN)",
+   "url": "https://www.nasdaq.com/articles/oversold-conditions-hawkins-hwkn",
+   "date": "2026-08-27",
+   "publisher": "BNK Invest"
+  },
+  {
+   "title": "AXTA vs. HWKN: Which Stock Should Value Investors Buy Now?",
+   "url": "https://www.nasdaq.com/articles/axta-vs-hwkn-which-stock-should-value-investors-buy-now",
+   "date": "2026-08-26",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "AXTA or HWKN: Which Is the Better Value Stock Right Now?",
+   "url": "https://www.nasdaq.com/articles/axta-or-hwkn-which-better-value-stock-right-now",
+   "date": "2026-08-10",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Hawkins (HWKN) Q1 Earnings Lag Estimates",
+   "url": "https://www.nasdaq.com/articles/hawkins-hwkn-q1-earnings-lag-estimates",
+   "date": "2026-07-29",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Can Shenandoah Telecommunications Company (SHEN) Turn Its Fiber Expansion Into Profits?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/shenandoah-telecommunications-company-shen-turn-003625759.html",
+   "date": "2026-12-09",
+   "publisher": "Insider Monkey",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Could Tencent Music Entertainment Group (TME) Be a Hidden Gem Among Value Stocks?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/could-tencent-music-entertainment-group-003539157.html",
+   "date": "2026-12-09",
+   "publisher": "Insider Monkey",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Is Tripadvisor (TRIP) an Undervalued Stock After the Fork Sale?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/tripadvisor-trip-undervalued-stock-fork-003449897.html",
+   "date": "2026-12-09",
+   "publisher": "Insider Monkey",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Is Empire State Realty Trust, Inc. (ESRT) Worth a Look Below $6?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/empire-state-realty-trust-inc-003342056.html",
+   "date": "2026-12-09",
+   "publisher": "Insider Monkey",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Is Albertsons Companies, Inc. (ACI) a Turnaround Opportunity for Value Investors?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/albertsons-companies-inc-aci-turnaround-003249074.html",
+   "date": "2026-12-09",
+   "publisher": "Insider Monkey",
+   "via": "Yahoo"
+  }
+ ],
+ "filings": [
+  {
+   "form": "8-K",
+   "filingDate": "2026-10-26",
+   "reportDate": "2026-10-26",
+   "items": [
+    "2.02"
+   ],
+   "itemsKo": [
+    "실적 발표"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/46250/000004625026000043/hwkn-20261026.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-08-14",
+   "reportDate": "2026-08-13",
+   "items": [
+    "5.02"
+   ],
+   "itemsKo": [
+    "임원 변동"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/46250/000004625026000039/hwkn-20260813.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-08-03",
+   "reportDate": "2026-07-29",
+   "items": [
+    "5.07"
+   ],
+   "itemsKo": [
+    "주주총회 표결"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/46250/000004625026000037/hwkn-20260729.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-07-29",
+   "reportDate": "2026-07-29",
+   "items": [
+    "2.02"
+   ],
+   "itemsKo": [
+    "실적 발표"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/46250/000004625026000033/hwkn-20260729.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-05-19",
+   "reportDate": "2026-05-13",
+   "items": [
+    "5.02"
+   ],
+   "itemsKo": [
+    "임원 변동"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/46250/000004625026000020/hwkn-20260513.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-05-13",
+   "reportDate": "2026-05-13",
+   "items": [
+    "2.02"
+   ],
+   "itemsKo": [
+    "실적 발표"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/46250/000004625026000017/hwkn-20260513.htm",
+   "description": "8-K"
+  }
+ ],
+ "financials": null,
+ "krReports": null,
+ "site": {
+  "targetStatus": false,
+  "saleCy": 9.59,
+  "saleNy": 6.5,
+  "epsCy": 4.41,
+  "epsNy": 14.23,
+  "cyTrend": -2.03,
+  "nyTrend": -1.72,
+  "newHigh52": false,
+  "bbCenterBrk5d": false,
+  "fs": {
+   "sale": [
+    7.64,
+    8.39,
+    7.9
+   ],
+   "ni": [
+    -3.16,
+    -5.29,
+    -4.72
+   ],
+   "opm": [
+    12.25,
+    8.82,
+    9.24
+   ],
+   "updated": "2026-09-08 08:29:38"
+  }
+ }
+}

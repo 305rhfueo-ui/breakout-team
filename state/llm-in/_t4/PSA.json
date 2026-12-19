@@ -1,0 +1,221 @@
+{
+ "ticker": "PSA",
+ "news": [
+  {
+   "title": "HST or PSA: Which Is the Better Value Stock Right Now?",
+   "url": "https://www.nasdaq.com/articles/hst-or-psa-which-better-value-stock-right-now",
+   "date": "2026-11-27",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Public Storage (PSA) Up 6.2% Since Last Earnings Report: Can It Continue?",
+   "url": "https://www.nasdaq.com/articles/public-storage-psa-62-last-earnings-report-can-it-continue",
+   "date": "2026-11-25",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Public Storage (PSA) Moves to Buy: Rationale Behind the Upgrade",
+   "url": "https://www.nasdaq.com/articles/public-storage-psa-moves-buy-rationale-behind-upgrade",
+   "date": "2026-11-24",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "After Golden Cross, Public Storage (PSA)'s Technical Outlook is Bright",
+   "url": "https://www.nasdaq.com/articles/after-golden-cross-public-storage-psas-technical-outlook-bright",
+   "date": "2026-11-24",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Top Midday Gainers",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/top-midday-gainers-181232716.html",
+   "date": "2026-12-18",
+   "publisher": "MT Newswires",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Fluent Partners with Public Storage to Turn Digital Customer Engagement into a New Revenue Engine",
+   "url": "https://finance.yahoo.com/media-advertising/articles/fluent-partners-public-storage-turn-140000181.html",
+   "date": "2026-12-17",
+   "publisher": "GlobeNewswire",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Public Storage Appoints Karl Sanft as COO",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/public-storage-appoints-karl-sanft-212430961.html",
+   "date": "2026-12-16",
+   "publisher": "MT Newswires",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Public Storage Announces Hiring of Karl Sanft as Chief Operating Officer",
+   "url": "https://finance.yahoo.com/real-estate/articles/public-storage-announces-hiring-karl-210500948.html",
+   "date": "2026-12-16",
+   "publisher": "Business Wire",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Holding These 3 Self-Storage REITs Outside a Roth IRA Could Cost You Nearly $5,000 a Year",
+   "url": "https://finance.yahoo.com/real-estate/articles/holding-3-self-storage-reits-151756530.html",
+   "date": "2026-12-14",
+   "publisher": "24/7 Wall St.",
+   "via": "Yahoo"
+  },
+  {
+   "title": "How Many Shares of Prologis or Public Storage Pay $1,000 a Month in Dividends?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/many-shares-prologis-public-storage-183705125.html",
+   "date": "2026-12-12",
+   "publisher": "TIKR",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Jefferies Adjusts Price Target on Public Storage to $380 From $392",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/jefferies-adjusts-price-target-public-152200959.html",
+   "date": "2026-12-11",
+   "publisher": "MT Newswires",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Your Old Couch and Spare Boxes Pay Rent in These Storage Units: $90,000 Across These 3 Self Storage REITs Pays More Than $3,600 a Year",
+   "url": "https://finance.yahoo.com/real-estate/articles/old-couch-spare-boxes-pay-163347594.html",
+   "date": "2026-12-10",
+   "publisher": "24/7 Wall St.",
+   "via": "Yahoo"
+  },
+  {
+   "title": "RBC Raises Price Target on Public Storage to $354 From $323, Keeps Sector Perform Rating",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/rbc-raises-price-target-public-120312880.html",
+   "date": "2026-12-10",
+   "publisher": "MT Newswires",
+   "via": "Yahoo"
+  }
+ ],
+ "filings": [
+  {
+   "form": "8-K",
+   "filingDate": "2026-12-16",
+   "reportDate": "2026-12-16",
+   "items": [
+    "5.02",
+    "7.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "임원 변동",
+    "Reg FD 공시",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1393311/000119312526499346/d104916d8k.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-11-16",
+   "reportDate": "2026-11-16",
+   "items": [
+    "7.01"
+   ],
+   "itemsKo": [
+    "Reg FD 공시"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1393311/000119312526463447/d192487d8k.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-11-12",
+   "reportDate": "2026-11-11",
+   "items": [
+    "5.02"
+   ],
+   "itemsKo": [
+    "임원 변동"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1393311/000119312526456624/d158518d8k.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-11-09",
+   "reportDate": "2026-11-09",
+   "items": [
+    "8.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "기타 중요사건",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1393311/000119312526453645/d139771d8k.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-11-06",
+   "reportDate": "2026-11-06",
+   "items": [
+    "1.01",
+    "2.03",
+    "9.01"
+   ],
+   "itemsKo": [
+    "중요 계약 체결",
+    "2.03",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1393311/000119312526451826/d191331d8k.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-10-30",
+   "reportDate": "2026-10-29",
+   "items": [
+    "1.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "중요 계약 체결",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1393311/000119312526441763/d90432d8k.htm",
+   "description": "8-K"
+  }
+ ],
+ "financials": null,
+ "krReports": null,
+ "site": {
+  "targetStatus": false,
+  "saleCy": 7.74,
+  "saleNy": 9.53,
+  "epsCy": -17.6,
+  "epsNy": 4.02,
+  "cyTrend": 0.21,
+  "nyTrend": -0.84,
+  "newHigh52": false,
+  "bbCenterBrk5d": false,
+  "fs": {
+   "sale": [
+    2.65,
+    2.92,
+    3.26
+   ],
+   "ni": [
+    45.73,
+    33.1,
+    -19.03
+   ],
+   "opm": [
+    37.85,
+    38.95,
+    57.65
+   ],
+   "updated": "2026-09-08 09:31:20"
+  }
+ }
+}

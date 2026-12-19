@@ -1,0 +1,155 @@
+{
+ "ticker": "MZTI",
+ "news": [
+  {
+   "title": "Altria or Marzetti: The One Dividend Stock I’d Hold for the Next 10 Years",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/altria-marzetti-one-dividend-stock-110713198.html",
+   "date": "2026-12-16",
+   "publisher": "TIKR",
+   "via": "Yahoo"
+  },
+  {
+   "title": "PepsiCo Stock And 2 Consumer Staples Picks For Higher Rates",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/pepsico-stock-2-consumer-staples-211204728.html",
+   "date": "2026-12-09",
+   "publisher": "Simply Wall St.",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Celsius taps former Mondelēz exec to oversee Alani Nu",
+   "url": "https://finance.yahoo.com/energy/articles/celsius-taps-former-mondel-z-170000879.html",
+   "date": "2026-12-08",
+   "publisher": "Food Dive",
+   "via": "Yahoo"
+  }
+ ],
+ "filings": [
+  {
+   "form": "8-K",
+   "filingDate": "2026-12-14",
+   "reportDate": "2026-12-08",
+   "items": [
+    "5.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "임원 변동",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/57515/000005751526000034/mzti-20261208.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-11-12",
+   "reportDate": "2026-11-11",
+   "items": [
+    "5.07",
+    "8.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "주주총회 표결",
+    "기타 중요사건",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/57515/000005751526000032/mzti-20261111.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-11-03",
+   "reportDate": "2026-11-03",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/57515/000005751526000029/mzti-20261103.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-10-09",
+   "reportDate": "2026-10-05",
+   "items": [
+    "5.02"
+   ],
+   "itemsKo": [
+    "임원 변동"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/57515/000005751526000023/mzti-20261005.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-08-25",
+   "reportDate": "2026-08-25",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/57515/000005751526000018/mzti-20260825.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-08-19",
+   "reportDate": "2026-08-19",
+   "items": [
+    "8.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "기타 중요사건",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/57515/000005751526000014/mzti-20260819.htm",
+   "description": "8-K"
+  }
+ ],
+ "financials": null,
+ "krReports": null,
+ "site": {
+  "targetStatus": false,
+  "saleCy": 4.47,
+  "saleNy": 2.88,
+  "epsCy": -7.03,
+  "epsNy": 11.06,
+  "cyTrend": 0,
+  "nyTrend": 0,
+  "newHigh52": false,
+  "bbCenterBrk5d": false,
+  "fs": {
+   "sale": [
+    -2.19,
+    -0.98,
+    1.7
+   ],
+   "ni": [
+    48.6,
+    -9.83,
+    20.67
+   ],
+   "opm": [
+    12.41,
+    10.27,
+    14.52
+   ],
+   "updated": "2026-09-07 06:37:18"
+  }
+ }
+}

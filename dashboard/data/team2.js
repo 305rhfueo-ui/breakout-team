@@ -1,5 +1,5 @@
 window.TEAM2_DATA = {
-  "generated": "2026-12-19",
+  "generated": "2026-12-20",
   "stats": {
     "universe": 1109,
     "byPeriod": {
@@ -1545,7 +1545,7 @@ window.TEAM2_DATA = {
         "price": 253,
         "resistance": 286.55,
         "support": 77.1,
-        "contraction": 0.67,
+        "contraction": 0.68,
         "trend": "up"
       },
       "top2Gaps": {
@@ -1978,7 +1978,7 @@ window.TEAM2_DATA = {
       "nameKo": "솔 젤 테크놀로지스",
       "nameEn": "SOL GEL TECHNOLOGIES LTD",
       "detail": {
-        "fetchedAt": "2026-12-19",
+        "fetchedAt": "2026-12-20",
         "nameKo": "솔 젤 테크놀로지스",
         "nameEn": "SOL GEL TECHNOLOGIES LTD",
         "infomaxCode": "NAS:SLGL",
@@ -2405,12 +2405,12 @@ window.TEAM2_DATA = {
         "grade": "B",
         "asOf": "2026-12-18",
         "pivot": 286.55,
-        "stop": 253.59,
-        "adrPct": 13.03,
+        "stop": 253.37,
+        "adrPct": 13.11,
         "distToPivotPct": -11.71,
-        "distToPivotAdr": -0.9,
-        "riskPerSharePct": 11.5,
-        "extensionAdr": 0.98,
+        "distToPivotAdr": -0.89,
+        "riskPerSharePct": 11.58,
+        "extensionAdr": 0.97,
         "breakDate": null,
         "metrics": {
           "baseBars": 13,
@@ -2418,10 +2418,10 @@ window.TEAM2_DATA = {
           "depthPct": 34,
           "priorMovePct": 466.2,
           "higherLows": 1,
-          "contraction": 0.67,
+          "contraction": 0.68,
           "closeRange10Adr": 1.6,
-          "surf10": 0.98,
-          "surf20": 2.19,
+          "surf10": 0.97,
+          "surf20": 2.18,
           "slope20": 32.94,
           "baseLow": 189,
           "lastSwingLow": 189
@@ -2431,7 +2431,7 @@ window.TEAM2_DATA = {
           "베이스 2.6주",
           "✗ 깊이 34%",
           "저점 상승 1회",
-          "진폭 0.67배 · 10일 종가폭 1.6 ADR",
+          "진폭 0.68배 · 10일 종가폭 1.6 ADR",
           "10일선 +1 ADR · 20일선 +2.2 ADR",
           "20일선 기울기 +32.94%"
         ]
@@ -2451,12 +2451,12 @@ window.TEAM2_DATA = {
           {
             "item": "저점 높아짐",
             "status": "충족",
-            "evidence": "저점 상승 1회 · 진폭 0.67배(1 미만이면 좁아짐)"
+            "evidence": "저점 상승 1회 · 진폭 0.68배(1 미만이면 좁아짐)"
           },
           {
             "item": "깊이",
             "status": "충족",
-            "evidence": "베이스 깊이 34% · ADR 13.03%의 2.6배 · 선행 상승의 절반 233%"
+            "evidence": "베이스 깊이 34% · ADR 13.11%의 2.6배 · 선행 상승의 절반 233%"
           },
           {
             "item": "이평선 위",
@@ -2476,12 +2476,12 @@ window.TEAM2_DATA = {
           {
             "item": "피벗 거리",
             "status": "충족",
-            "evidence": "피벗 286.55까지 -11.71% (-0.9 ADR) · 기준 1 ADR 이내"
+            "evidence": "피벗 286.55까지 -11.71% (-0.89 ADR) · 기준 1 ADR 이내"
           },
           {
             "item": "손절 폭",
             "status": "충족",
-            "evidence": "예비 손절 폭 11.5% · ADR 13.03%"
+            "evidence": "예비 손절 폭 11.58% · ADR 13.11%"
           },
           {
             "item": "10일선 이격",
@@ -3076,7 +3076,7 @@ window.TEAM2_DATA = {
       "nameKo": "모덱서스 솔루션스",
       "nameEn": "MODEXUS SOLUTIONS INC",
       "detail": {
-        "fetchedAt": "2026-12-19",
+        "fetchedAt": "2026-12-20",
         "nameKo": "모덱서스 솔루션스",
         "nameEn": "MODEXUS SOLUTIONS INC",
         "infomaxCode": "NYS:MOD",
@@ -3161,6 +3161,18 @@ window.TEAM2_DATA = {
           "ok": true,
           "ticker": "MOD",
           "items": [
+            {
+              "title": "Modexus Solutions, Inc. Reports Compensation and Award Actions on December 16, 2026",
+              "url": "https://www.nasdaq.com/articles/modexus-solutions-inc-reports-compensation-and-award-actions-december-16-2026",
+              "date": "2026-12-18",
+              "desc": "Modexus Solutions, Inc. disclosed that on December 16, 2026, the Human Capital and Compensation Committee of the Board of Directors ratified or approved certain compensation actions concerning certain employees and named executive officers in connection with transactions contempl",
+              "publisher": "Fintel",
+              "tier1": false,
+              "direct": true,
+              "tickers": [
+                "MOD"
+              ]
+            },
             {
               "title": "MOD vs. TT: Which Stock Offers the Better AI Cooling Opportunity?",
               "url": "https://www.nasdaq.com/articles/mod-vs-tt-which-stock-offers-better-ai-cooling-opportunity",
@@ -3250,26 +3262,29 @@ window.TEAM2_DATA = {
                 "AAON",
                 "CARR"
               ]
-            },
-            {
-              "title": "Why Is Aecom (ACM) Up 0.8% Since Last Earnings Report?",
-              "url": "https://www.nasdaq.com/articles/why-aecom-acm-08-last-earnings-report",
-              "date": "2026-12-16",
-              "desc": "Aecom (ACM) reported earnings 30 days ago. What's next for the stock? We take a look at earnings estimates for some clues.",
-              "publisher": "Zacks",
-              "tier1": false,
-              "direct": false,
-              "tickers": [
-                "ACM",
-                "MOD"
-              ]
             }
           ],
-          "directCount": 7,
-          "total": 8,
+          "directCount": 8,
+          "total": 9,
           "note": "Nasdaq RSS · <nasdaq:tickers> 3개 이하만. 제목에 종목명이 없는 항목은 동종업계 언급일 수 있어 \"관련\"으로 표시합니다. 발행처가 Zacks·Motley Fool 등 애그리게이터일 수 있으니 원문 링크로 확인하세요."
         },
         "filings": [
+          {
+            "form": "8-K",
+            "filingDate": "2026-12-18",
+            "reportDate": "2026-12-16",
+            "items": [
+              "5.02",
+              "9.01"
+            ],
+            "itemsKo": [
+              "임원 변동",
+              "재무제표·첨부"
+            ],
+            "isEarnings": false,
+            "url": "https://www.sec.gov/Archives/edgar/data/67347/000110465926139115/tm2631533d9_8k.htm",
+            "description": "FORM 8-K"
+          },
           {
             "form": "8-K",
             "filingDate": "2026-12-09",
@@ -3359,30 +3374,6 @@ window.TEAM2_DATA = {
             "isEarnings": false,
             "url": "https://www.sec.gov/Archives/edgar/data/67347/000110465926119218/mod-20261021x8k.htm",
             "description": "8-K"
-          },
-          {
-            "form": "8-K",
-            "filingDate": "2026-10-01",
-            "reportDate": "2026-10-01",
-            "items": [
-              "1.01",
-              "2.01",
-              "5.02",
-              "7.01",
-              "8.01",
-              "9.01"
-            ],
-            "itemsKo": [
-              "중요 계약 체결",
-              "2.01",
-              "임원 변동",
-              "Reg FD 공시",
-              "기타 중요사건",
-              "재무제표·첨부"
-            ],
-            "isEarnings": false,
-            "url": "https://www.sec.gov/Archives/edgar/data/67347/000110465926112870/tm2626618d1_8k.htm",
-            "description": "FORM 8-K"
           }
         ],
         "krReports": {
@@ -3395,8 +3386,8 @@ window.TEAM2_DATA = {
               "date": "2026-08-24",
               "summary": "- Modine Manufacturing Company(MOD)는 Hyperscaler 등 데이터센터 운영 업체를 대상 으로 Chiller를 중심, AHU, CDU, 정밀공조 장비 등 데이터센터 열관리(Thermal Managament) 인프라를 설계∙제조하는 열관리 플랫폼 업체. 25년 하반기부터는 AHU, CDU, 열교환기, 인클 로저를 결합한 모듈러 DC 초기 물량을 출하, 3세대 제품을 개발하는 등 데이터센터향 냉각 인프라 업체로서의 포지셔닝 강화 중- 동사는 이미 Chiller 중심 생산 Ramp-Up이 진행 중. 27~29년 예정된 $40억 규모 LTA 소 화를 위한 선제 증설 본격화. 26.1H 기준 Grenada(5개), Dallas(5개), Jefferson(2개)의 12 개 Chiller 생산 라인과 Franklin 복합 생산 라인(Chiller+AHU+CDU 등 포괄)이 가동 중. 27년 상 반기 말까지 총 20개의 Chiller 생산 라인이 Set-Up될 예정. 해당 Capa는 DC 부문 매출 $40억을 커버할 수 있는 용량(cf. TTM DC 매출 $13억)",
               "pages": "5",
-              "secureId": "eqlqziiziqilciigcgxegem",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlqziiziqilciigcgxegem.pdf",
+              "secureId": "eqlqziiziqilciigcgxeggc",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlqziiziqilciigcgxeggc.pdf",
               "opinion": null
             }
           ],
@@ -3846,21 +3837,21 @@ window.TEAM2_DATA = {
     },
     {
       "ticker": "KOD",
-      "price": 121.08000183105469,
+      "price": 121.08,
       "marketCap": "8.68B",
       "sector": "Healthcare",
       "industry": "Biotechnology",
       "rs": {
         "m1": {
-          "v": 0.18582956512160245,
+          "v": 0.1858295464182862,
           "pct": 96.25788999098287
         },
         "m3": {
-          "v": 2.7300707917693035,
+          "v": 2.7300707366502603,
           "pct": 99.86474301172227
         },
         "m6": {
-          "v": 2.186284277554191,
+          "v": 2.186284230555866,
           "pct": 99.77457168620379
         }
       },
@@ -5024,21 +5015,21 @@ window.TEAM2_DATA = {
     },
     {
       "ticker": "GKOS",
-      "price": 267.19000244140625,
+      "price": 267.19,
       "marketCap": "15.85B",
       "sector": "Healthcare",
       "industry": "Medical Devices",
       "rs": {
         "m1": {
-          "v": 0.07123288712368014,
+          "v": 0.0712328768699792,
           "pct": 87.42110009017132
         },
         "m3": {
-          "v": 0.8104205836131863,
+          "v": 0.8104205678499748,
           "pct": 99.77457168620379
         },
         "m6": {
-          "v": 0.9902587079614642,
+          "v": 0.9902586904929013,
           "pct": 99.0532010820559
         }
       },
@@ -6058,7 +6049,7 @@ window.TEAM2_DATA = {
         "grade": "A",
         "asOf": "2026-12-18",
         "pivot": 276.33,
-        "stop": 264.9,
+        "stop": 264.89,
         "adrPct": 4.28,
         "distToPivotPct": -3.31,
         "distToPivotAdr": -0.77,
@@ -6189,21 +6180,21 @@ window.TEAM2_DATA = {
     },
     {
       "ticker": "FEIM",
-      "price": 102.79000091552734,
+      "price": 102.79,
       "marketCap": "1.00B",
       "sector": "Technology",
       "industry": "Communication Equipment",
       "rs": {
         "m1": {
-          "v": 0.6531356222833603,
+          "v": 0.6531356071055198,
           "pct": 99.77457168620379
         },
         "m3": {
-          "v": 0.3011527168629646,
+          "v": 0.301152706033448,
           "pct": 91.29846708746618
         },
         "m6": {
-          "v": 0.6276900737302662,
+          "v": 0.6276900599318131,
           "pct": 96.61857529305681
         }
       },
@@ -6749,7 +6740,7 @@ window.TEAM2_DATA = {
       "nameKo": "프리퀀시 일렉트로닉스",
       "nameEn": "FREQUENCY ELECTRONICS INC",
       "detail": {
-        "fetchedAt": "2026-12-19",
+        "fetchedAt": "2026-12-20",
         "nameKo": "프리퀀시 일렉트로닉스",
         "nameEn": "FREQUENCY ELECTRONICS INC",
         "infomaxCode": "NAS:FEIM",
@@ -7377,21 +7368,21 @@ window.TEAM2_DATA = {
     },
     {
       "ticker": "LSCC",
-      "price": 185.08999633789062,
+      "price": 185.09,
       "marketCap": "24.25B",
       "sector": "Technology",
       "industry": "Semiconductors",
       "rs": {
         "m1": {
-          "v": 0.6177374735011457,
+          "v": 0.6177375065169177,
           "pct": 99.6844003606853
         },
         "m3": {
-          "v": 0.5996787935172164,
+          "v": 0.599678823480474,
           "pct": 99.32371505861136
         },
         "m6": {
-          "v": 0.28853612204526363,
+          "v": 0.2885361459868772,
           "pct": 81.92064923354373
         }
       },
@@ -7927,7 +7918,7 @@ window.TEAM2_DATA = {
       "nameKo": "래티스 세미컨덕터",
       "nameEn": "LATTICE SEMICONDUCTOR",
       "detail": {
-        "fetchedAt": "2026-12-19",
+        "fetchedAt": "2026-12-20",
         "nameKo": "래티스 세미컨덕터",
         "nameEn": "LATTICE SEMICONDUCTOR",
         "infomaxCode": "NAS:LSCC",
@@ -8638,21 +8629,21 @@ window.TEAM2_DATA = {
     },
     {
       "ticker": "WING",
-      "price": 157.3300018310547,
+      "price": 157.33,
       "marketCap": "4.03B",
       "sector": "Consumer Cyclical",
       "industry": "Restaurants",
       "rs": {
         "m1": {
-          "v": -0.011500253940567577,
+          "v": -0.011500266037916068,
           "pct": 64.96844003606853
         },
         "m3": {
-          "v": 0.6966511319618806,
+          "v": 0.696651113208234,
           "pct": 99.6844003606853
         },
         "m6": {
-          "v": -0.009721411335904873,
+          "v": -0.009721421947680761,
           "pct": 36.6546438232642
         }
       },
@@ -9120,7 +9111,7 @@ window.TEAM2_DATA = {
       "nameKo": "윙스톱",
       "nameEn": "WINGSTOP INC",
       "detail": {
-        "fetchedAt": "2026-12-11",
+        "fetchedAt": "2026-12-20",
         "nameKo": "윙스톱",
         "nameEn": "WINGSTOP INC",
         "infomaxCode": "NAS:WING",
@@ -9420,8 +9411,8 @@ window.TEAM2_DATA = {
               "date": "2026-04-30",
               "summary": "- 1Q 소비자 지출 둔화가 지속되며 동일매장매출(SSS) 성장률은 YoY 8.7% 감소, 수요 약화가 뚜렷하게 나타난 구간- 다만, 공격적인 출점이 이를 상쇄하며 외형 성장 유지. 이번 분기 97개 매장이 순증된 가운데, 매출액은 YoY 7.4% 증가한 $1억 8,370만을 기록- 단기적으로 주가의 유의미한 반등보다 박스권 흐름 이어질 가능성 우세. SSSG 회복 여부가 확인되는 시점까지는 관망 전략이 유효하다고 판단",
               "pages": "4",
-              "secureId": "eqqqzcqxmmegzzmgcgxegee",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqqqzcqxmmegzzmgcgxegee.pdf",
+              "secureId": "eqqqzcqxmmegzzmgcgxeggc",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqqqzcqxmmegzzmgcgxeggc.pdf",
               "opinion": null
             },
             {
@@ -9431,8 +9422,8 @@ window.TEAM2_DATA = {
               "date": "2026-02-20",
               "summary": "- 4Q 회계상 매출은 $1.76억으로 컨센서스를 하회했으며, 동일매장매출은 전년 대비 5.8% 감소해 부진함 지속되는 모습- 출점 중심 성장과 디지털 인프라 확대를 통한 실적 개선 가능성을 감안할 때 구조적 성장 스토리는 유효한 상황- 이에 따라 단기 밸류 부담은 상당 부분 완화된 반면, 중장기적 재평가 가능성은 여전히 존재",
               "pages": "4",
-              "secureId": "eqqezkilqmqemgkgcgxegee",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqqezkilqmqemgkgcgxegee.pdf",
+              "secureId": "eqqezkilqmqemgkgcgxeggc",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqqezkilqmqemgkgcgxeggc.pdf",
               "opinion": null
             }
           ],
@@ -9882,21 +9873,21 @@ window.TEAM2_DATA = {
     },
     {
       "ticker": "MGRT",
-      "price": 159.88999938964844,
+      "price": 159.89,
       "marketCap": "2.08B",
       "sector": "Technology",
       "industry": "Information Technology Services",
       "rs": {
         "m1": {
-          "v": 0.133427714996488,
+          "v": 0.1334277195176106,
           "pct": 93.28223624887286
         },
         "m3": {
-          "v": 0.39929894979943353,
+          "v": 0.3992989548154719,
           "pct": 96.34806131650136
         },
         "m6": {
-          "v": 1.2732651227079637,
+          "v": 1.2732651310861594,
           "pct": 99.6844003606853
         }
       },
@@ -11186,7 +11177,7 @@ window.TEAM2_DATA = {
       "nameKo": "지스케일러",
       "nameEn": "ZSCALER INC",
       "detail": {
-        "fetchedAt": "2026-12-19",
+        "fetchedAt": "2026-12-20",
         "nameKo": "지스케일러",
         "nameEn": "ZSCALER INC",
         "infomaxCode": "NAS:ZS",
@@ -11480,15 +11471,15 @@ window.TEAM2_DATA = {
           "kind": "video"
         },
         {
-          "title": "CNBC Markets Now: November 23, 2026",
-          "url": "https://www.cnbc.com/video/2026/11/23/cnbc-markets-now-november-23-2026.html",
+          "title": "News Update – Market Close",
+          "url": "https://www.cnbc.com/video/2026/11/23/post-market-wrap-november-23-2026.html",
           "date": "2026-11-23",
           "publisher": "CNBC",
           "kind": "video"
         },
         {
-          "title": "CNBC TechCheck Evening Edition: November 23, 2026",
-          "url": "https://www.cnbc.com/video/2026/11/23/cnbc-techcheck-evening-edition-november-23-2026.html",
+          "title": "CNBC Markets Now: November 23, 2026",
+          "url": "https://www.cnbc.com/video/2026/11/23/cnbc-markets-now-november-23-2026.html",
           "date": "2026-11-23",
           "publisher": "CNBC",
           "kind": "video"
@@ -12469,7 +12460,7 @@ window.TEAM2_DATA = {
       "nameKo": "앱러빈",
       "nameEn": "APPLOVIN CORP",
       "detail": {
-        "fetchedAt": "2026-12-19",
+        "fetchedAt": "2026-12-20",
         "nameKo": "앱러빈",
         "nameEn": "APPLOVIN CORP",
         "infomaxCode": "NAS:APP",
@@ -12554,6 +12545,18 @@ window.TEAM2_DATA = {
           "ok": true,
           "ticker": "APP",
           "items": [
+            {
+              "title": "AppLovin Corporation Announces Completion of Reincorporation from Delaware to Nevada",
+              "url": "https://www.nasdaq.com/articles/applovin-corporation-announces-completion-reincorporation-delaware-nevada",
+              "date": "2026-12-18",
+              "desc": "On December 17, 2026, AppLovin Corporation filed a certificate of conversion with the Secretary of State of the State of Delaware and articles of conversion with the Secretary of State of the State of Nevada, completing its reincorporation from Delaware to Nevada on December 18,",
+              "publisher": "Fintel",
+              "tier1": false,
+              "direct": true,
+              "tickers": [
+                "APP"
+              ]
+            },
             {
               "title": "3 AI Stocks Leading the Market Rebound (META, APP, ANET)",
               "url": "https://www.nasdaq.com/articles/3-ai-stocks-leading-market-rebound-meta-app-anet",
@@ -12645,22 +12648,10 @@ window.TEAM2_DATA = {
               "tickers": [
                 "APP"
               ]
-            },
-            {
-              "title": "Here's Why AppLovin (APP) is a Strong Growth Stock",
-              "url": "https://www.nasdaq.com/articles/heres-why-applovin-app-strong-growth-stock-0",
-              "date": "2026-12-11",
-              "desc": "Whether you're a value, growth, or momentum investor, finding strong stocks becomes easier with the Zacks Style Scores, a top feature of the Zacks Premium research service.",
-              "publisher": "Zacks",
-              "tier1": false,
-              "direct": true,
-              "tickers": [
-                "APP"
-              ]
             }
           ],
-          "directCount": 8,
-          "total": 11,
+          "directCount": 9,
+          "total": 12,
           "note": "Nasdaq RSS · <nasdaq:tickers> 3개 이하만. 제목에 종목명이 없는 항목은 동종업계 언급일 수 있어 \"관련\"으로 표시합니다. 발행처가 Zacks·Motley Fool 등 애그리게이터일 수 있으니 원문 링크로 확인하세요."
         },
         "filings": [
@@ -12773,8 +12764,8 @@ window.TEAM2_DATA = {
               "date": "2026-12-18",
               "summary": "- AppLovin, Criteo를 주당 27.50달러 총 약 15억 달러 전액 현금 인수 제안, 실질 인수금액 약 12억 달러- 고객 기반·커머스 데이터 확보 목적, 2027년 예상 조정 EBITDA 대비 약 3.7배로 적정 범위, 완료 시점 2027년 중반 예상- 인수 후 수익성 부담은 일시적, 비용 절감으로 조정 EBITDA 마진 84% 수준 회복 전망",
               "pages": "5",
-              "secureId": "eqmqzqclllzqzllgcgxegem",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmqzqclllzqzllgcgxegem.pdf",
+              "secureId": "eqmqzqclllzqzllgcgxeggc",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmqzqclllzqzllgcgxeggc.pdf",
               "opinion": null
             },
             {
@@ -12784,8 +12775,8 @@ window.TEAM2_DATA = {
               "date": "2026-02-12",
               "summary": "- 앱러빈의 FY 4Q25 매출액은 16.6억 달러(YoY +20.8%), EPS는 3.24 달러(YoY +87.3%)를 기록해 컨센서스를 각각 3.2%, 9.8% 상회했다. 매출총이익률은 88.9%(YoY +12.2%p), 영업이익률은 76.9%(YoY +32.6%p)였다.- 앱러빈은 연말 쇼핑 시즌 광고 수요로 인해 1분기가 4분기보다 약세인 계절성이 있으며 1분기 영업일수가 더 적음에도 불구하고, FY 1Q26 매출액 가이던스를 중간값 기준 17.6억 달러(YoY +18.6%, QoQ +6.2%, vs. 컨센서스 17억 달러)로 제시했다.- 조정 EBITDA는 14.8억 달러(YoY +47.3%, vs. 컨센서스 14억 달러), 조정 EBITDA 마진은 최 고치였던 4분기 수준(84%)을 유지할 것으로 예상했다",
               "pages": "5",
-              "secureId": "eqqcllkqleeicqxgcgxegem",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqqcllkqleeicqxgcgxegem.pdf",
+              "secureId": "eqqcllkqleeicqxgcgxeggc",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqqcllkqleeicqxgcgxeggc.pdf",
               "opinion": null
             },
             {
@@ -12795,8 +12786,8 @@ window.TEAM2_DATA = {
               "date": "2026-02-12",
               "summary": "- Signal: 산업 우려, 경쟁 진입 등으로 2026년 주가 급락- Key: Rule of 40상 120점 이상, 여전히 강한 Moat- Step: 그러나 Meta 시장 진입 우려 해소에는 시간 필요",
               "pages": "2",
-              "secureId": "eqqclxmqixzcmxzgcgxegem",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqqclxmqixzcmxzgcgxegem.pdf",
+              "secureId": "eqqclxmqixzcmxzgcgxeggc",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqqclxmqixzcmxzgcgxeggc.pdf",
               "opinion": null
             }
           ],
@@ -13163,7 +13154,7 @@ window.TEAM2_DATA = {
         "state": "none",
         "grade": null,
         "asOf": "2026-12-18",
-        "adrPct": 6.65,
+        "adrPct": 6.66,
         "extensionAdr": 1.58,
         "breakDate": null,
         "metrics": null,
@@ -13271,21 +13262,21 @@ window.TEAM2_DATA = {
     },
     {
       "ticker": "ATEX",
-      "price": 111.66000366210938,
+      "price": 111.66,
       "marketCap": "1.95B",
       "sector": "Communication Services",
       "industry": "Telecom Services",
       "rs": {
         "m1": {
-          "v": 0.413066901745801,
+          "v": 0.41306685373072904,
           "pct": 99.50405770964834
         },
         "m3": {
-          "v": 0.45820371078284383,
+          "v": 0.45820366575506444,
           "pct": 97.79080252479712
         },
         "m6": {
-          "v": 0.16319083216872615,
+          "v": 0.1631907965935436,
           "pct": 70.46889089269612
         }
       },
@@ -13782,7 +13773,7 @@ window.TEAM2_DATA = {
       "nameKo": "안테릭스",
       "nameEn": "ANTERIX INC",
       "detail": {
-        "fetchedAt": "2026-12-19",
+        "fetchedAt": "2026-12-20",
         "nameKo": "안테릭스",
         "nameEn": "ANTERIX INC",
         "infomaxCode": "NAS:ATEX",
@@ -14875,7 +14866,7 @@ window.TEAM2_DATA = {
       "nameKo": "포티넷",
       "nameEn": "FORTINET INC",
       "detail": {
-        "fetchedAt": "2026-12-19",
+        "fetchedAt": "2026-12-20",
         "nameKo": "포티넷",
         "nameEn": "FORTINET INC",
         "infomaxCode": "NAS:FTNT",
@@ -15596,7 +15587,7 @@ window.TEAM2_DATA = {
           {
             "item": "돌파 거래량",
             "status": "충족",
-            "evidence": "2026-12-18 돌파봉 거래량 = 20일 평균의 3.06배 · 기준 2배"
+            "evidence": "2026-12-18 돌파봉 거래량 = 20일 평균의 3.07배 · 기준 2배"
           },
           {
             "item": "피벗 거리",
@@ -15661,21 +15652,21 @@ window.TEAM2_DATA = {
     },
     {
       "ticker": "ANF",
-      "price": 178.99000549316406,
+      "price": 178.99,
       "marketCap": "7.58B",
       "sector": "Consumer Cyclical",
       "industry": "Apparel Retail",
       "rs": {
         "m1": {
-          "v": 0.24947878395455153,
+          "v": 0.2494787440449026,
           "pct": 98.06131650135256
         },
         "m3": {
-          "v": 0.4180410594776684,
+          "v": 0.4180410185754798,
           "pct": 96.97926059513074
         },
         "m6": {
-          "v": 1.0670381236344402,
+          "v": 1.0670380626060665,
           "pct": 99.41388638412985
         }
       },
@@ -16135,7 +16126,7 @@ window.TEAM2_DATA = {
       "nameKo": "애버크롬비 앤드 피치",
       "nameEn": "ABERCROMBIE & FITCH CO",
       "detail": {
-        "fetchedAt": "2026-12-19",
+        "fetchedAt": "2026-12-20",
         "nameKo": "애버크롬비 앤드 피치",
         "nameEn": "ABERCROMBIE & FITCH CO",
         "infomaxCode": "NYS:ANF",
@@ -16850,7 +16841,7 @@ window.TEAM2_DATA = {
           {
             "item": "거래량 마름",
             "status": "미충족",
-            "evidence": "최근 5일 거래량 = 20일 평균의 0.72배 (보통) · 기준 0.7 이하"
+            "evidence": "최근 5일 거래량 = 20일 평균의 0.73배 (보통) · 기준 0.7 이하"
           },
           {
             "item": "돌파 거래량",
@@ -16897,7 +16888,7 @@ window.TEAM2_DATA = {
           {
             "item": "S 수급",
             "status": "미충족",
-            "evidence": "최근 5일 거래량 0.72배(20일 평균 대비) · 오늘 거래대금 1.34배 · 상장주식 42M주(한국투자증권) · 유통주식은 확인 불가"
+            "evidence": "최근 5일 거래량 0.73배(20일 평균 대비) · 오늘 거래대금 1.34배 · 상장주식 42M주(한국투자증권) · 유통주식은 확인 불가"
           },
           {
             "item": "L 주도주",
@@ -16920,21 +16911,21 @@ window.TEAM2_DATA = {
     },
     {
       "ticker": "CHTR",
-      "price": 183.91000366210938,
+      "price": 183.91,
       "marketCap": "19.73B",
       "sector": "Communication Services",
       "industry": "Telecom Services",
       "rs": {
         "m1": {
-          "v": 0.32997050259535105,
+          "v": 0.3299704750979071,
           "pct": 98.87285843101894
         },
         "m3": {
-          "v": 0.649804301049731,
+          "v": 0.6498042698961003,
           "pct": 99.41388638412985
         },
         "m6": {
-          "v": 0.37170957178779757,
+          "v": 0.3717095460363792,
           "pct": 88.59332732191163
         }
       },
@@ -17428,7 +17419,7 @@ window.TEAM2_DATA = {
       "nameKo": "차터 커뮤니케이션스",
       "nameEn": "CHARTER COMMUNICATIONS INC",
       "detail": {
-        "fetchedAt": "2026-12-19",
+        "fetchedAt": "2026-12-20",
         "nameKo": "차터 커뮤니케이션스",
         "nameEn": "CHARTER COMMUNICATIONS INC",
         "infomaxCode": "NAS:CHTR",
@@ -18598,7 +18589,7 @@ window.TEAM2_DATA = {
       "nameKo": "F5",
       "nameEn": "F5 INC",
       "detail": {
-        "fetchedAt": "2026-12-19",
+        "fetchedAt": "2026-12-20",
         "nameKo": "F5",
         "nameEn": "F5 INC",
         "infomaxCode": "NAS:FFIV",
@@ -19314,21 +19305,21 @@ window.TEAM2_DATA = {
     },
     {
       "ticker": "SEZL",
-      "price": 160.4499969482422,
+      "price": 160.45,
       "marketCap": "4.97B",
       "sector": "Financial Services",
       "industry": "Credit Services",
       "rs": {
         "m1": {
-          "v": 0.045551539952279334,
+          "v": 0.04555156080759105,
           "pct": 83.00270513976555
         },
         "m3": {
-          "v": 0.5468380478375723,
+          "v": 0.5468380756364231,
           "pct": 99.14337240757439
         },
         "m6": {
-          "v": 0.01334111138689656,
+          "v": 0.013341129167923849,
           "pct": 43.237150586113614
         }
       },
@@ -19440,6 +19431,313 @@ window.TEAM2_DATA = {
       },
       "nameKo": "세즐",
       "nameEn": "SEZZLE INC",
+      "detail": {
+        "fetchedAt": "2026-12-20",
+        "nameKo": "세즐",
+        "nameEn": "SEZZLE INC",
+        "infomaxCode": "NAS:SEZL",
+        "financials": {
+          "ok": true,
+          "ticker": "SEZL",
+          "cik": "0001662991",
+          "profitLabel": "영업이익",
+          "marginLabel": "영업이익률",
+          "profitIsOperating": true,
+          "tags": {
+            "revenue": "RevenueFromContractWithCustomerExcludingAssessedTax",
+            "profit": "OperatingIncomeLoss",
+            "netIncome": "NetIncomeLoss"
+          },
+          "quarters": [
+            {
+              "periodStart": "2026-07-01",
+              "periodEnd": "2026-09-30",
+              "derived": false,
+              "revenue": 92971000,
+              "profit": 64251000,
+              "netIncome": 47825000,
+              "margin": 69.1,
+              "yoy": {
+                "revenue": 61.7,
+                "profit": 80.7,
+                "netIncome": 79.3,
+                "priorEnd": "2025-09-30"
+              }
+            },
+            {
+              "periodStart": "2026-04-01",
+              "periodEnd": "2026-06-30",
+              "derived": false,
+              "revenue": 84721000,
+              "profit": 54961000,
+              "netIncome": 40765000,
+              "margin": 64.9,
+              "yoy": {
+                "revenue": 62.9,
+                "profit": 52.3,
+                "netIncome": 47.7,
+                "priorEnd": "2025-06-30"
+              }
+            },
+            {
+              "periodStart": "2026-01-01",
+              "periodEnd": "2026-03-31",
+              "derived": false,
+              "revenue": 73285000,
+              "profit": 69036000,
+              "netIncome": 51303000,
+              "margin": 94.2,
+              "yoy": {
+                "revenue": 52.1,
+                "profit": 38.4,
+                "netIncome": 41.9,
+                "priorEnd": "2025-03-31"
+              }
+            },
+            {
+              "periodStart": "2025-09-30",
+              "periodEnd": "2025-12-31",
+              "derived": true,
+              "revenue": 69389000,
+              "profit": 55247000,
+              "netIncome": -90305870,
+              "margin": 79.6,
+              "yoy": {
+                "revenue": 43.3,
+                "profit": 79,
+                "netIncome": -70.1,
+                "priorEnd": "2024-12-31"
+              }
+            }
+          ],
+          "unit": "USD",
+          "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001662991&type=10-Q"
+        },
+        "news": {
+          "ok": true,
+          "ticker": "SEZL",
+          "items": [
+            {
+              "title": "Sezzle vs. Klarna: Which Buy Now, Pay Later Stock Has More Upside?",
+              "url": "https://www.nasdaq.com/articles/sezzle-vs-klarna-which-buy-now-pay-later-stock-has-more-upside",
+              "date": "2026-12-15",
+              "desc": "SEZL's rising engagement and profits contrast with KLAR's scale and losses. See which BNPL stock offers the clearer path to upside.",
+              "publisher": "Zacks",
+              "tier1": false,
+              "direct": true,
+              "tickers": [
+                "SEZL",
+                "KLAR"
+              ]
+            },
+            {
+              "title": "Sezzle's 2027 Outlook: Subscription Model Drives Revenue Growth and Long-Term Profitability",
+              "url": "https://www.nasdaq.com/articles/sezzles-2027-outlook-subscription-model-drives-revenue-growth-and-long-term-profitability",
+              "date": "2026-12-14",
+              "desc": "Key PointsSezzle successfully transitioned to a high-margin, subscription-based digital payments ecosystem.",
+              "publisher": "The Motley Fool",
+              "tier1": false,
+              "direct": true,
+              "tickers": [
+                "SEZL",
+                "SEZL"
+              ]
+            },
+            {
+              "title": "Sezzle Transaction Volume Rises: Can Growth Momentum Continue?",
+              "url": "https://www.nasdaq.com/articles/sezzle-transaction-volume-rises-can-growth-momentum-continue",
+              "date": "2026-12-10",
+              "desc": "SEZL's record transaction volume reflects subscriber growth and rising usage, while new products add to its expanding platform.",
+              "publisher": "Zacks",
+              "tier1": false,
+              "direct": true,
+              "tickers": [
+                "SEZL",
+                "MELI",
+                "PYPL"
+              ]
+            },
+            {
+              "title": "Can Record Holiday BNPL Spending Fuel Sezzle's Q4 Growth?",
+              "url": "https://www.nasdaq.com/articles/can-record-holiday-bnpl-spending-fuel-sezzles-q4-growth",
+              "date": "2026-12-08",
+              "desc": "Holiday BNPL demand, subscriber growth and Sezzle's product expansion are likely to support Q4 transaction volumes, while credit risks remain.",
+              "publisher": "Zacks",
+              "tier1": false,
+              "direct": true,
+              "tickers": [
+                "SEZL",
+                "AFRM",
+                "KLAR"
+              ]
+            },
+            {
+              "title": "Sezzle vs. Toast: Which Stock Is a Better Buy for 2027?",
+              "url": "https://www.nasdaq.com/articles/sezzle-vs-toast-which-stock-better-buy-2027",
+              "date": "2026-12-04",
+              "desc": "Key PointsSezzle provides flexible payment solutions with high adoption among younger consumers through its Buy Now, Pay Later platform.",
+              "publisher": "The Motley Fool",
+              "tier1": false,
+              "direct": true,
+              "tickers": [
+                "SEZL",
+                "SEZL",
+                "TOST"
+              ]
+            },
+            {
+              "title": "Sezzle Inc. (SEZL) Up 1.1% Since Last Earnings Report: Can It Continue?",
+              "url": "https://www.nasdaq.com/articles/sezzle-inc-sezl-11-last-earnings-report-can-it-continue",
+              "date": "2026-12-04",
+              "desc": "Sezzle Inc. (SEZL) reported earnings 30 days ago. What's next for the stock? We take a look at earnings estimates for some clues.",
+              "publisher": "Zacks",
+              "tier1": false,
+              "direct": true,
+              "tickers": [
+                "SEZL",
+                "WEX"
+              ]
+            },
+            {
+              "title": "Jefferies Initiates Coverage of Sezzle with Buy",
+              "url": "https://www.nasdaq.com/articles/jefferies-initiates-coverage-sezzle-buy",
+              "date": "2026-12-04",
+              "desc": "Fintel reports that on December 3, 2026, Jefferies initiated coverage of Sezzle (NASDAQCM:SEZL) (BIT:1SEZL) with a Buy recommendation. Prior to this rating action, the stock closed at $154.96 on December 2, 2026.",
+              "publisher": "Fintel",
+              "tier1": false,
+              "direct": true,
+              "tickers": [
+                "SEZL"
+              ]
+            },
+            {
+              "title": "Is Ralliant Corporation (RAL) Outperforming Other Business Services Stocks This Year?",
+              "url": "https://www.nasdaq.com/articles/ralliant-corporation-ral-outperforming-other-business-services-stocks-year-0",
+              "date": "2026-12-17",
+              "desc": "Here is how Ralliant (RAL) and Sezzle Inc. (SEZL) have performed compared to their sector so far this year.",
+              "publisher": "Zacks",
+              "tier1": false,
+              "direct": false,
+              "tickers": [
+                "RAL",
+                "SEZL"
+              ]
+            }
+          ],
+          "directCount": 7,
+          "total": 11,
+          "note": "Nasdaq RSS · <nasdaq:tickers> 3개 이하만. 제목에 종목명이 없는 항목은 동종업계 언급일 수 있어 \"관련\"으로 표시합니다. 발행처가 Zacks·Motley Fool 등 애그리게이터일 수 있으니 원문 링크로 확인하세요."
+        },
+        "filings": [
+          {
+            "form": "8-K",
+            "filingDate": "2026-11-24",
+            "reportDate": "2026-11-18",
+            "items": [
+              "1.01",
+              "2.03",
+              "5.05",
+              "5.07",
+              "9.01"
+            ],
+            "itemsKo": [
+              "중요 계약 체결",
+              "2.03",
+              "5.05",
+              "주주총회 표결",
+              "재무제표·첨부"
+            ],
+            "isEarnings": false,
+            "url": "https://www.sec.gov/Archives/edgar/data/1662991/000166299126000194/sezl-20261118.htm",
+            "description": "8-K"
+          },
+          {
+            "form": "8-K",
+            "filingDate": "2026-11-10",
+            "reportDate": "2026-11-09",
+            "items": [
+              "7.01",
+              "9.01"
+            ],
+            "itemsKo": [
+              "Reg FD 공시",
+              "재무제표·첨부"
+            ],
+            "isEarnings": false,
+            "url": "https://www.sec.gov/Archives/edgar/data/1662991/000166299126000173/sezl-20261109.htm",
+            "description": "8-K"
+          },
+          {
+            "form": "8-K",
+            "filingDate": "2026-11-04",
+            "reportDate": "2026-11-04",
+            "items": [
+              "2.02",
+              "9.01"
+            ],
+            "itemsKo": [
+              "실적 발표",
+              "재무제표·첨부"
+            ],
+            "isEarnings": true,
+            "url": "https://www.sec.gov/Archives/edgar/data/1662991/000166299126000169/sezl-20261104.htm",
+            "description": "8-K"
+          },
+          {
+            "form": "8-K",
+            "filingDate": "2026-10-08",
+            "reportDate": "2026-10-08",
+            "items": [
+              "2.02",
+              "9.01"
+            ],
+            "itemsKo": [
+              "실적 발표",
+              "재무제표·첨부"
+            ],
+            "isEarnings": true,
+            "url": "https://www.sec.gov/Archives/edgar/data/1662991/000166299126000165/sezl-20261008.htm",
+            "description": "8-K"
+          },
+          {
+            "form": "8-K",
+            "filingDate": "2026-08-28",
+            "reportDate": "2026-08-28",
+            "items": [
+              "8.01"
+            ],
+            "itemsKo": [
+              "기타 중요사건"
+            ],
+            "isEarnings": false,
+            "url": "https://www.sec.gov/Archives/edgar/data/1662991/000166299126000148/sezl-20260828.htm",
+            "description": "8-K"
+          },
+          {
+            "form": "8-K",
+            "filingDate": "2026-08-18",
+            "reportDate": "2026-08-12",
+            "items": [
+              "1.01",
+              "2.03",
+              "9.01"
+            ],
+            "itemsKo": [
+              "중요 계약 체결",
+              "2.03",
+              "재무제표·첨부"
+            ],
+            "isEarnings": false,
+            "url": "https://www.sec.gov/Archives/edgar/data/1662991/000166299126000144/sezl-20260812.htm",
+            "description": "8-K"
+          }
+        ],
+        "krReports": {
+          "total": 0,
+          "reports": [],
+          "note": "연합인포맥스 Global Market Monitor 피드 · 미래에셋·한국투자·삼성·NH 자사 리포트는 미포함"
+        }
+      },
       "cnbc": [
         {
           "title": "Sezzle's skeptics see a subprime lender. The holidays could prove them wrong",
@@ -19726,11 +20024,11 @@ window.TEAM2_DATA = {
         "grade": "C",
         "asOf": "2026-12-18",
         "pivot": 178.55,
-        "stop": 166.39,
-        "adrPct": 7.58,
+        "stop": 166.38,
+        "adrPct": 7.59,
         "distToPivotPct": -10.14,
         "distToPivotAdr": -1.34,
-        "riskPerSharePct": 6.81,
+        "riskPerSharePct": 6.82,
         "extensionAdr": 0.88,
         "breakDate": null,
         "metrics": {
@@ -19742,7 +20040,7 @@ window.TEAM2_DATA = {
           "contraction": 1.12,
           "closeRange10Adr": 1.9,
           "surf10": 0.88,
-          "surf20": 0.95,
+          "surf20": 0.94,
           "slope20": -0.75,
           "baseLow": 132.59,
           "lastSwingLow": 136.55
@@ -19777,7 +20075,7 @@ window.TEAM2_DATA = {
           {
             "item": "깊이",
             "status": "충족",
-            "evidence": "베이스 깊이 25.7% · ADR 7.58%의 3.4배 · 선행 상승의 절반 35%"
+            "evidence": "베이스 깊이 25.7% · ADR 7.59%의 3.4배 · 선행 상승의 절반 35%"
           },
           {
             "item": "이평선 위",
@@ -19802,7 +20100,7 @@ window.TEAM2_DATA = {
           {
             "item": "손절 폭",
             "status": "충족",
-            "evidence": "예비 손절 폭 6.81% · ADR 7.58%"
+            "evidence": "예비 손절 폭 6.82% · ADR 7.59%"
           },
           {
             "item": "10일선 이격",
@@ -19857,21 +20155,21 @@ window.TEAM2_DATA = {
     },
     {
       "ticker": "CSCO",
-      "price": 130.97000122070312,
+      "price": 130.97,
       "marketCap": "473.69B",
       "sector": "Technology",
       "industry": "Communication Equipment",
       "rs": {
         "m1": {
-          "v": 0.33205635063912137,
+          "v": 0.3320563377489084,
           "pct": 99.0532010820559
         },
         "m3": {
-          "v": 0.314386991498407,
+          "v": 0.314386980042528,
           "pct": 93.0117222723174
         },
         "m6": {
-          "v": 0.20200920693230157,
+          "v": 0.20200919646048332,
           "pct": 73.89540126239855
         }
       },
@@ -20396,7 +20694,7 @@ window.TEAM2_DATA = {
       "nameKo": "시스코 시스템즈",
       "nameEn": "CISCO SYSTEMS INC",
       "detail": {
-        "fetchedAt": "2026-12-19",
+        "fetchedAt": "2026-12-20",
         "nameKo": "시스코 시스템즈",
         "nameEn": "CISCO SYSTEMS INC",
         "infomaxCode": "NAS:CSCO",
@@ -20695,8 +20993,8 @@ window.TEAM2_DATA = {
               "date": "2026-12-10",
               "summary": "- 시스코는 네트워크 인프라, 보안 솔루션 등을 보유한 글로벌 네트워크 장비 기업- FY1Q27 매출과 EPS는 각각 24%, 40% 증가했으나 하반기 마진 부담은 잔존- 안보발 기업·공공 장비 교체가 판매량과 수익성을 뒷받침하며 긍정적 흐름을 전망",
               "pages": "6",
-              "secureId": "eqmxmkexlezmqxqgcgxegem",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmxmkexlezmqxqgcgxegem.pdf",
+              "secureId": "eqmxmkexlezmqxqgcgxeggc",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmxmkexlezmqxqgcgxeggc.pdf",
               "opinion": null
             },
             {
@@ -20706,8 +21004,8 @@ window.TEAM2_DATA = {
               "date": "2026-08-14",
               "summary": "- 시스코는 네트워크 인프라, 보안 솔루션 등을 보유한 글로벌 네트워크 장비 기업- FY4Q26 실적은 가이던스 상단을 상회했고 FY27 AI 매출은 백로그 기반 80% 확보- Scale-Across 광모듈 기회가 마진 우려를 점차 상쇄하며 긍정적 흐름을 전망",
               "pages": "6",
-              "secureId": "eqlxxzmkzleclgegcgxegem",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlxxzmkzleclgegcgxegem.pdf",
+              "secureId": "eqlxxzmkzleclgegcgxeggc",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlxxzmkzleclgegcgxeggc.pdf",
               "opinion": null
             },
             {
@@ -20717,8 +21015,8 @@ window.TEAM2_DATA = {
               "date": "2026-08-13",
               "summary": "- 매출액 173억 달러(YoY +17.6%), EPS 1.22달러(YoY +23.2%)로 각각 예상치 2.4%, 4.3% 상회하며 사상 최고치 기록- 조정 영업이익도 62억 달러(YoY +23.2%)로 사상 최대. 메모리 비용 증가로 GPM은 66.3%(YoY -2.1%p)로 하락- 호실적과 양호한 FY2027 가이던스에도 높아진 시장 기대치와 마진 부담으로 시간 외 4% 하락",
               "pages": "1",
-              "secureId": "eqlxxcxzzqqzzqxgcgxegem",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlxxcxzzqqzzqxgcgxegem.pdf",
+              "secureId": "eqlxxcxzzqqzzqxgcgxeggc",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlxxcxzzqqzzqxgcgxeggc.pdf",
               "opinion": null
             },
             {
@@ -20728,8 +21026,8 @@ window.TEAM2_DATA = {
               "date": "2026-08-12",
               "summary": "- Q4 매출 172.5억 달러 +18%, 가이던스 상단 초과- FY27 가이던스 컨센 6% 상회, AI 매출 75억 제시- 총이익률 65~66% 추가 하락 예고가 상쇄 요인",
               "pages": "7",
-              "secureId": "eqlxxzxcxlclcxcgcgxegem",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlxxzxcxlclcxcgcgxegem.pdf",
+              "secureId": "eqlxxzxcxlclcxcgcgxeggc",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlxxzxcxlclcxcgcgxeggc.pdf",
               "opinion": null
             },
             {
@@ -20739,8 +21037,8 @@ window.TEAM2_DATA = {
               "date": "2026-05-15",
               "summary": "- 시스코는 네트워크 인프라, 보안 솔루션 등을 보유한 글로벌 네트워크 장비 기업- FY3Q26, AI 인프라 수주 가이던스를 50억→90억 달러로 크게 상향하는 등 고무적- 하이퍼스케일러와 일반 기업들의 수요 견인 속 긍정적 성장 경로 전망",
               "pages": "5",
-              "secureId": "eqqlqxxmcxzlgllgcgxegem",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqqlqxxmcxzlgllgcgxegem.pdf",
+              "secureId": "eqqlqxxmcxzlgllgcgxeggc",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqqlqxxmcxzlgllgcgxeggc.pdf",
               "opinion": null
             }
           ],
@@ -20754,6 +21052,13 @@ window.TEAM2_DATA = {
           "date": "2026-11-12",
           "publisher": "CNBC",
           "kind": "article"
+        },
+        {
+          "title": "Don't be aggressive in a terrible market, says Jim Cramer",
+          "url": "https://www.cnbc.com/video/2026/12/15/dont-be-aggressive-in-a-terrible-market-says-jim-cramer.html",
+          "date": "2026-12-15",
+          "publisher": "CNBC",
+          "kind": "video"
         },
         {
           "title": "Final Trades: ServiceNow, Cheniere Energy, Cisco and ATI Inc.",
@@ -20793,13 +21098,6 @@ window.TEAM2_DATA = {
         {
           "title": "Watch CNBC's full interview with Cisco CEO Chuck Robbins",
           "url": "https://www.cnbc.com/video/2026/11/13/watch-cnbcs-full-interview-with-cisco-ceo-chuck-robbins.html",
-          "date": "2026-11-13",
-          "publisher": "CNBC",
-          "kind": "video"
-        },
-        {
-          "title": "Cisco CEO Chuck Robbins on Q1 earnings beat",
-          "url": "https://www.cnbc.com/video/2026/11/13/cisco-ceo-chuck-robbins-on-q1-earnings-beat.html",
           "date": "2026-11-13",
           "publisher": "CNBC",
           "kind": "video"
@@ -21145,7 +21443,7 @@ window.TEAM2_DATA = {
           {
             "item": "거래량 마름",
             "status": "미충족",
-            "evidence": "최근 5일 거래량 = 20일 평균의 1.43배 · 기준 0.7 이하"
+            "evidence": "최근 5일 거래량 = 20일 평균의 1.44배 · 기준 0.7 이하"
           },
           {
             "item": "돌파 거래량",
@@ -21192,7 +21490,7 @@ window.TEAM2_DATA = {
           {
             "item": "S 수급",
             "status": "충족",
-            "evidence": "최근 5일 거래량 1.43배(20일 평균 대비) · 오늘 거래대금 3.1배(상승일) · 상장주식 3942M주(한국투자증권) · 유통주식은 확인 불가"
+            "evidence": "최근 5일 거래량 1.44배(20일 평균 대비) · 오늘 거래대금 3.1배(상승일) · 상장주식 3942M주(한국투자증권) · 유통주식은 확인 불가"
           },
           {
             "item": "L 주도주",
@@ -21215,21 +21513,21 @@ window.TEAM2_DATA = {
     },
     {
       "ticker": "TXG",
-      "price": 71.33000183105469,
+      "price": 71.33,
       "marketCap": "9.43B",
       "sector": "Healthcare",
       "industry": "Medical Devices",
       "rs": {
         "m1": {
-          "v": 0.19217342623443914,
+          "v": 0.19217339432341343,
           "pct": 96.52840396753832
         },
         "m3": {
-          "v": -0.06666529061158816,
+          "v": -0.0666653123813501,
           "pct": 20.60414788097385
         },
         "m6": {
-          "v": 0.9389403737356398,
+          "v": 0.9389403259773017,
           "pct": 98.96302975653742
         }
       },
@@ -22603,7 +22901,7 @@ window.TEAM2_DATA = {
         "price": 805.13,
         "resistance": 854,
         "support": 727.19,
-        "contraction": 0.84,
+        "contraction": 0.85,
         "trend": "mixed"
       },
       "top2Gaps": {
@@ -23162,8 +23460,8 @@ window.TEAM2_DATA = {
         "state": "none",
         "grade": null,
         "asOf": "2026-12-18",
-        "adrPct": 4.8,
-        "extensionAdr": 1.49,
+        "adrPct": 4.81,
+        "extensionAdr": 1.48,
         "breakDate": null,
         "metrics": null,
         "reasons": [
@@ -23284,7 +23582,7 @@ window.TEAM2_DATA = {
           "pct": 94.99549143372408
         },
         "m6": {
-          "v": 0.8996377531700146,
+          "v": 0.8996378670738421,
           "pct": 98.87285843101894
         }
       },
@@ -23369,7 +23667,7 @@ window.TEAM2_DATA = {
         "price": 222.15,
         "resistance": 227.63,
         "support": 216.13,
-        "contraction": 1.11,
+        "contraction": 1.12,
         "trend": "mixed"
       },
       "top2Gaps": {
@@ -23740,6 +24038,13 @@ window.TEAM2_DATA = {
           "kind": "video"
         },
         {
+          "title": "News Update – Market Close",
+          "url": "https://www.cnbc.com/video/2026/10/01/post-market-wrap-october-1-2026.html",
+          "date": "2026-10-01",
+          "publisher": "CNBC",
+          "kind": "video"
+        },
+        {
           "title": "CNBC Markets Now: October 1, 2026",
           "url": "https://www.cnbc.com/video/2026/10/01/cnbc-markets-now-october-1-2026.html",
           "date": "2026-10-01",
@@ -23749,13 +24054,6 @@ window.TEAM2_DATA = {
         {
           "title": "Watch CNBC's full interview with Accenture CEO Julie Sweet",
           "url": "https://www.cnbc.com/video/2026/10/01/watch-cnbcs-full-interview-with-accenture-ceo-julie-sweet.html",
-          "date": "2026-10-01",
-          "publisher": "CNBC",
-          "kind": "video"
-        },
-        {
-          "title": "Accenture finishes year with $85 billion of new business, says CEO Julie Sweet",
-          "url": "https://www.cnbc.com/video/2026/10/01/accenture-finishes-year-with-85-billion-of-new-business-says-ceo-julie-sweet.html",
           "date": "2026-10-01",
           "publisher": "CNBC",
           "kind": "video"
@@ -24077,7 +24375,7 @@ window.TEAM2_DATA = {
           "depthPct": 22.5,
           "priorMovePct": 72.3,
           "higherLows": 1,
-          "contraction": 1.11,
+          "contraction": 1.12,
           "closeRange10Adr": 3.7,
           "surf10": -1.18,
           "surf20": -1.3,
@@ -24090,7 +24388,7 @@ window.TEAM2_DATA = {
           "베이스 7주",
           "깊이 22.5%",
           "저점 상승 1회",
-          "✗ 진폭 1.11배 · 10일 종가폭 3.7 ADR",
+          "✗ 진폭 1.12배 · 10일 종가폭 3.7 ADR",
           "✗ 10일선 -1.2 ADR · 20일선 -1.3 ADR",
           "✗ 20일선 기울기 -1.36%"
         ]
@@ -24110,7 +24408,7 @@ window.TEAM2_DATA = {
           {
             "item": "저점 높아짐",
             "status": "미충족",
-            "evidence": "저점 상승 1회 · 진폭 1.11배(1 미만이면 좁아짐)"
+            "evidence": "저점 상승 1회 · 진폭 1.12배(1 미만이면 좁아짐)"
           },
           {
             "item": "깊이",
@@ -24195,21 +24493,21 @@ window.TEAM2_DATA = {
     },
     {
       "ticker": "DOCU",
-      "price": 80.63999938964844,
+      "price": 80.64,
       "marketCap": "14.51B",
       "sector": "Technology",
       "industry": "Software - Application",
       "rs": {
         "m1": {
-          "v": 0.02339790353773035,
+          "v": 0.023397911669246242,
           "pct": 77.23174030658251
         },
         "m3": {
-          "v": 0.2541436570353949,
+          "v": 0.25414366588235215,
           "pct": 86.429215509468
         },
         "m6": {
-          "v": 0.893879813032618,
+          "v": 0.893879826773086,
           "pct": 98.78268710550046
         }
       },
@@ -25345,7 +25643,7 @@ window.TEAM2_DATA = {
         "asOf": "2026-12-18",
         "pivot": 93.34,
         "stop": 89.68,
-        "adrPct": 4.53,
+        "adrPct": 4.54,
         "distToPivotPct": -13.61,
         "distToPivotAdr": -3,
         "riskPerSharePct": 3.92,
@@ -25395,7 +25693,7 @@ window.TEAM2_DATA = {
           {
             "item": "깊이",
             "status": "충족",
-            "evidence": "베이스 깊이 16.7% · ADR 4.53%의 3.7배 · 선행 상승의 절반 23%"
+            "evidence": "베이스 깊이 16.7% · ADR 4.54%의 3.7배 · 선행 상승의 절반 23%"
           },
           {
             "item": "이평선 위",
@@ -25420,7 +25718,7 @@ window.TEAM2_DATA = {
           {
             "item": "손절 폭",
             "status": "충족",
-            "evidence": "예비 손절 폭 3.92% · ADR 4.53%"
+            "evidence": "예비 손절 폭 3.92% · ADR 4.54%"
           },
           {
             "item": "10일선 이격",
@@ -25475,21 +25773,21 @@ window.TEAM2_DATA = {
     },
     {
       "ticker": "HNGE",
-      "price": 131.14999389648438,
+      "price": 131.15,
       "marketCap": "9.89B",
       "sector": "Healthcare",
       "industry": "Health Information Services",
       "rs": {
         "m1": {
-          "v": 0.1622858019476481,
+          "v": 0.1622858584094031,
           "pct": 95.08566275924257
         },
         "m3": {
-          "v": 0.5111319047889602,
+          "v": 0.5111319711459444,
           "pct": 98.69251577998197
         },
         "m6": {
-          "v": 0.6586016911731535,
+          "v": 0.6586017647094864,
           "pct": 96.88908926961226
         }
       },
@@ -26365,21 +26663,21 @@ window.TEAM2_DATA = {
     },
     {
       "ticker": "RNG",
-      "price": 69.7300033569336,
+      "price": 69.73,
       "marketCap": "5.77B",
       "sector": "Technology",
       "industry": "Software - Application",
       "rs": {
         "m1": {
-          "v": -0.014219470028288266,
+          "v": -0.014219519938093249,
           "pct": 62.98467087466185
         },
         "m3": {
-          "v": -0.03965922584427237,
+          "v": -0.03965926797141338,
           "pct": 26.375112714156902
         },
         "m6": {
-          "v": 0.8740114991337474,
+          "v": 0.8740114126935437,
           "pct": 98.69251577998197
         }
       },
@@ -26447,7 +26745,7 @@ window.TEAM2_DATA = {
         "price": 69.73,
         "resistance": 77.36,
         "support": 67.97,
-        "contraction": 1.01,
+        "contraction": 1.02,
         "trend": "mixed"
       },
       "top2Gaps": {
@@ -27477,7 +27775,7 @@ window.TEAM2_DATA = {
           "depthPct": 33.1,
           "priorMovePct": 86.5,
           "higherLows": 1,
-          "contraction": 1.01,
+          "contraction": 1.02,
           "closeRange10Adr": 3.4,
           "surf10": -0.4,
           "surf20": -0.4,
@@ -27490,7 +27788,7 @@ window.TEAM2_DATA = {
           "베이스 7.8주",
           "✗ 깊이 33.1%",
           "저점 상승 1회",
-          "✗ 진폭 1.01배 · 10일 종가폭 3.4 ADR",
+          "✗ 진폭 1.02배 · 10일 종가폭 3.4 ADR",
           "✗ 10일선 -0.4 ADR · 20일선 -0.4 ADR",
           "✗ 20일선 기울기 -1.24%"
         ]
@@ -27510,7 +27808,7 @@ window.TEAM2_DATA = {
           {
             "item": "저점 높아짐",
             "status": "미충족",
-            "evidence": "저점 상승 1회 · 진폭 1.01배(1 미만이면 좁아짐)"
+            "evidence": "저점 상승 1회 · 진폭 1.02배(1 미만이면 좁아짐)"
           },
           {
             "item": "깊이",
@@ -28186,7 +28484,7 @@ window.TEAM2_DATA = {
       "nameKo": "팔란티어 테크",
       "nameEn": "PALANTIR TECH INC",
       "detail": {
-        "fetchedAt": "2026-12-19",
+        "fetchedAt": "2026-12-20",
         "nameKo": "팔란티어 테크",
         "nameEn": "PALANTIR TECH INC",
         "infomaxCode": "NAS:PLTR",
@@ -28376,8 +28674,8 @@ window.TEAM2_DATA = {
               ]
             }
           ],
-          "directCount": 9,
-          "total": 9,
+          "directCount": 8,
+          "total": 8,
           "note": "Nasdaq RSS · <nasdaq:tickers> 3개 이하만. 제목에 종목명이 없는 항목은 동종업계 언급일 수 있어 \"관련\"으로 표시합니다. 발행처가 Zacks·Motley Fool 등 애그리게이터일 수 있으니 원문 링크로 확인하세요."
         },
         "filings": [
@@ -28496,8 +28794,8 @@ window.TEAM2_DATA = {
               "date": "2026-11-23",
               "summary": "- 매출액 23.1억 달러(YoY +95.9%, 컨센서스 21.7억 달러), 조정 EPS 0.44달러(YoY +110%, 컨센서스 0.41달러)- 사업부별 매출액: 상업 부문 11.7억 달러(YoY +113.3%), 정부 부문 11.5억 달러(YoY +81.7%)- 가이던스(중간값 기준): 4Q26 매출 26.5억 달러. 2026년 연간 매출액 85.3억 달러, FCF 49억 달러",
               "pages": "1",
-              "secureId": "eqmzimgzlgkgeglgcgxegem",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmzimgzlgkgeglgcgxegem.pdf",
+              "secureId": "eqmzimgzlgkgeglgcgxeggc",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmzimgzlgkgeglgcgxeggc.pdf",
               "opinion": null
             },
             {
@@ -28507,8 +28805,8 @@ window.TEAM2_DATA = {
               "date": "2026-11-12",
               "summary": "- 27년의 데이터 산업은 AI 또는 AI 에이전트 산업과 얼마나 잘 연계될 수 있는지가 관건. 데이터 산업 관점에서 팔란티어는 의미 및 결정 지점과 관련되며 AI랩 엔터프라이즈 에이전트와 데이터 플랫폼 시멘틱 계층의 상향 침투라는 강점 존재- 특히 소버린 AI에 대해 워크플로우가 기업의 기본 단위이며 AIP는 그 사이를 잇는 레이어고, 폐쇄 모델을 애플리케이선층 없이 쓰는 위험을 교육 중이라고 강조하는 등 오픈웨이트 시대에 맞는 데이터 관리 주권을 강조. 프론티어 모델과도 상호 보완적 관계- 연간 가이던스 상향 근거로 1) 소버린 AI 수요의 US 민간 기여, 2) 파일럿에서 생산 단계로 넘어가는 기간이 짧아지고 계약 확장 속도가 빨라짐, 3) 3Q 실적의 강세를 제시",
               "pages": "1",
-              "secureId": "eqmkkxgxcxicmizgcgxegem",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmkkxgxcxicmizgcgxegem.pdf",
+              "secureId": "eqmkkxgxcxicmizgcgxeggc",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmkkxgxcxicmizgcgxeggc.pdf",
               "opinion": null
             },
             {
@@ -28518,8 +28816,8 @@ window.TEAM2_DATA = {
               "date": "2026-11-03",
               "summary": "- 또 다시 역대 최고 수준 실적을 경신- 3Q26 Review: 향후 계약 기간과 규모 증대 여부가 관건- 파일럿에서 대형 ACV로의 빠른 전환 속도에는 소버린 AI가 주효",
               "pages": "7",
-              "secureId": "eqmixmgmqzieeqzgcgxegem",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmixmgmqzieeqzgcgxegem.pdf",
+              "secureId": "eqmixmgmqzieeqzgcgxeggc",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmixmgmqzieeqzgcgxeggc.pdf",
               "opinion": null
             },
             {
@@ -28529,8 +28827,8 @@ window.TEAM2_DATA = {
               "date": "2026-11-03",
               "summary": "- 매출액 23.1억 달러(YoY +95.9%), 영업이익 14.3억 달러(YoY +137.6%), 조정 EPS 0.44달러(YoY +109.5%)로 각각 예상치 6.6%, 9.7%, 7.1% 상회- 분기 중 29.2억 달러 규모 신규 계약 체결(YoY +5.7%). 3분기 말 기준 RPO 48.8억 달러(YoY +87.7%, QoQ -0.4%). 단기 RPO 21.4억 달러로 전분기 대비 2.4% 증가했지만, 장기 RPO 27.4억 달러로 전분기 대비 2.5% 감소한 영향- 실적 호조와 연간 가이던스 상향에도 신규 계약 성장률 둔화(YoY +48.6% → +5.7%)로 시간 외 -3%",
               "pages": "1",
-              "secureId": "eqmixlqqiielqzigcgxegem",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmixlqqiielqzigcgxegem.pdf",
+              "secureId": "eqmixlqqiielqzigcgxeggc",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmixlqqiielqzigcgxeggc.pdf",
               "opinion": null
             },
             {
@@ -28540,8 +28838,8 @@ window.TEAM2_DATA = {
               "date": "2026-10-26",
               "summary": "- 14분기 연속 가이던스 초과 패턴이 이어지는지가 첫 확인 사항- 미국 상업 부문의 재가속이 성장의 축이고 해외는 정체 구간- 이익 기준 밸류에이션은 이미 압축됐고 이익의 질이 다음 쟁점",
               "pages": "5",
-              "secureId": "eqmicxccmckmmglgcgxegem",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmicxccmckmmglgcgxegem.pdf",
+              "secureId": "eqmicxccmckmmglgcgxeggc",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmicxccmckmmglgcgxeggc.pdf",
               "opinion": null
             },
             {
@@ -28551,8 +28849,8 @@ window.TEAM2_DATA = {
               "date": "2026-09-15",
               "summary": "- 동사는 K-LLM 기반 AIP 확장 및 미국 중심 소버린 전략을 지속 피력 중- 프런티어 업체와 데이터 플랫폼 업체 제휴를 통한 구독경제 확장성이 변수- 동사 내재가치 시뮬레이션 결과치로 4,152억달러 제시, 단기 잠재력은 상존",
               "pages": "5",
-              "secureId": "eqlmkgxmexgzzgzgcgxegem",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlmkgxmexgzzgzgcgxegem.pdf",
+              "secureId": "eqlmkgxmexgzzgzgcgxeggc",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlmkgxmexgzzgzgcgxeggc.pdf",
               "opinion": null
             },
             {
@@ -28562,8 +28860,8 @@ window.TEAM2_DATA = {
               "date": "2026-08-04",
               "summary": "- 팔란티어는 2Q26에도 전 지표에서 기대를 상회하고 다시 한번 연간 가이 던스를 큰 폭으로 상향하며 주가 급등. Rule of 40(매출 성장+영업이익률) 이 155%, 기존 고객 유지율이 157%로 재차 확대- AI랩 대비 팔란티어의 경쟁력에 대해, 1) 토큰 과금 모델은 랩에게는 유효 하나 구매자에게는 그렇지 않다는 구조(AI Slop과 관련), 2) 기업이 프론티 어 모델에 노출하는 것은 원 데이터 및 그보다 가치가 큰 ‘알파’(메타데이 터, 추론 궤적, 사용 패턴 등)인데, 기업에는 이를 통제할 메커니즘이 아직 없다는 설명, 3) 모델 종속 및 단절 리스크(팔란티어는 계약 구조 자체가 모델 교체를 전제로 설계), 4) 벤치마크와 실무의 불일치 등이 폭넓게 제시- 특히 기업들도 소버린(주권) 개념 하에 자사의 데이터, 로직, 액션, 보안에 대한 완전한 소유권을 요구하는 경우가 증가. 따라서 고객 보안 내에서 실 행되고, 학습 재료가 운영 텔레메트리며, 산출물인 가중치의 소유권이 고 객인 경우가 더욱 중요해지기에 AIP와 FDE가 경쟁력을 갖는다는 설명",
               "pages": "7",
-              "secureId": "eqlzlglixmzeiezgcgxegem",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlzlglixmzeiezgcgxegem.pdf",
+              "secureId": "eqlzlglixmzeiezgcgxeggc",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlzlglixmzeiezgcgxeggc.pdf",
               "opinion": null
             },
             {
@@ -28573,8 +28871,8 @@ window.TEAM2_DATA = {
               "date": "2026-08-04",
               "summary": "- 미국 커머셜 149%, 전체 매출 성장 93%로 가속화, Rule of 40 155pt (컨센 138)- 2026년 가이던스 매출 성장 82%, 조정 OPM 60%로 상향조정- 미국 사업 모멘텀 지속 기대하는 이유",
               "pages": "7",
-              "secureId": "eqlzlggzkgcmkzxgcgxegem",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlzlggzkgcmkzxgcgxegem.pdf",
+              "secureId": "eqlzlggzkgcmkzxgcgxeggc",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlzlggzkgcmkzxgcgxeggc.pdf",
               "opinion": null
             },
             {
@@ -28584,8 +28882,8 @@ window.TEAM2_DATA = {
               "date": "2026-08-04",
               "summary": "- 매출액 19.4억 달러(YoY +92.8%), 조정 EPS 0.41달러(YoY +156.3%)로 각각 예상치 7.0%, 18.2% 상회- 1,000만 달러 이상 계약 73건, 500만 달러 이상 계약 98건, 100만 달러 이상 계약 220건 체결- 어닝 서프라이즈와 연간 가이던스 상향으로 시간외 14.9% 상승",
               "pages": "1",
-              "secureId": "eqlzlelqxmzkilmgcgxegem",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlzlelqxmzkilmgcgxegem.pdf",
+              "secureId": "eqlzlelqxmzkilmgcgxeggc",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlzlelqxmzkilmgcgxeggc.pdf",
               "opinion": null
             },
             {
@@ -28595,8 +28893,8 @@ window.TEAM2_DATA = {
               "date": "2026-08-03",
               "summary": "- 매출 $1,935M(+93% YoY), 14분기 연속 가이던스 상회- FY26 가이던스 $8.15B로 $500M 상향, 컨센 5.5% 위- NTM PE 67.5x, 5년 중간값 첫 하회 — bullish/high",
               "pages": "7",
-              "secureId": "eqlzqmmclkkkkizgcgxegem",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlzqmmclkkkkizgcgxegem.pdf",
+              "secureId": "eqlzqmmclkkkkizgcgxeggc",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlzqmmclkkkkizgcgxeggc.pdf",
               "opinion": null
             }
           ],
@@ -29095,21 +29393,21 @@ window.TEAM2_DATA = {
     },
     {
       "ticker": "PI",
-      "price": 214.72999572753906,
+      "price": 214.73,
       "marketCap": "5.99B",
       "sector": "Technology",
       "industry": "Semiconductors",
       "rs": {
         "m1": {
-          "v": 0.30075063192787077,
+          "v": 0.30075065882237484,
           "pct": 98.42200180342651
         },
         "m3": {
-          "v": 0.3013967555246954,
+          "v": 0.3013967797216754,
           "pct": 91.38863841298466
         },
         "m6": {
-          "v": 0.5776783932530466,
+          "v": 0.5776784230824192,
           "pct": 95.62669071235347
         }
       },
@@ -29145,7 +29443,7 @@ window.TEAM2_DATA = {
       "ret5d": 11.91,
       "dollarVolM": 180.1,
       "brk60d": true,
-      "clsPos": 81.07,
+      "clsPos": 81.06,
       "targetStatus": false,
       "est": {
         "cyCur": 2.27967,
@@ -29589,7 +29887,7 @@ window.TEAM2_DATA = {
       "nameKo": "임핀지",
       "nameEn": "IMPINJ INC",
       "detail": {
-        "fetchedAt": "2026-12-19",
+        "fetchedAt": "2026-12-20",
         "nameKo": "임핀지",
         "nameEn": "IMPINJ INC",
         "infomaxCode": "NAS:PI",
@@ -30144,11 +30442,11 @@ window.TEAM2_DATA = {
         "asOf": "2026-12-18",
         "pivot": 202.61,
         "stop": 190.47,
-        "adrPct": 6.24,
+        "adrPct": 6.26,
         "distToPivotPct": 5.98,
         "distToPivotAdr": 0.96,
         "riskPerSharePct": 5.99,
-        "extensionAdr": 1.65,
+        "extensionAdr": 1.64,
         "breakDate": "2026-12-17",
         "metrics": {
           "baseBars": 35,
@@ -30194,7 +30492,7 @@ window.TEAM2_DATA = {
           {
             "item": "깊이",
             "status": "미충족",
-            "evidence": "베이스 깊이 30.6% · ADR 6.24%의 4.9배 · 선행 상승의 절반 18%"
+            "evidence": "베이스 깊이 30.6% · ADR 6.26%의 4.9배 · 선행 상승의 절반 18%"
           },
           {
             "item": "이평선 위",
@@ -30219,12 +30517,12 @@ window.TEAM2_DATA = {
           {
             "item": "손절 폭",
             "status": "충족",
-            "evidence": "예비 손절 폭 5.99% · ADR 6.24%"
+            "evidence": "예비 손절 폭 5.99% · ADR 6.26%"
           },
           {
             "item": "10일선 이격",
             "status": "충족",
-            "evidence": "10일선 위 1.7 ADR · 기준 2 ADR 이하"
+            "evidence": "10일선 위 1.6 ADR · 기준 2 ADR 이하"
           },
           {
             "item": "시장",
@@ -30835,7 +31133,7 @@ window.TEAM2_DATA = {
       "nameKo": "팔로 알토 네트웍스",
       "nameEn": "PALO ALTO NETWORKS INC",
       "detail": {
-        "fetchedAt": "2026-12-19",
+        "fetchedAt": "2026-12-20",
         "nameKo": "팔로 알토 네트웍스",
         "nameEn": "PALO ALTO NETWORKS INC",
         "infomaxCode": "NAS:PANW",
@@ -30921,6 +31219,20 @@ window.TEAM2_DATA = {
           "ticker": "PANW",
           "items": [
             {
+              "title": "Palo Alto Networks vs. Atlassian: Which Stock Is a Better Buy for 2027?",
+              "url": "https://www.nasdaq.com/articles/palo-alto-networks-vs-atlassian-which-stock-better-buy-2027",
+              "date": "2026-12-19",
+              "desc": "Key PointsPalo Alto Networks is driving a platformization strategy to consolidate cybersecurity tools for large enterprise clients.",
+              "publisher": "The Motley Fool",
+              "tier1": false,
+              "direct": true,
+              "tickers": [
+                "PANW",
+                "PANW",
+                "TEAM"
+              ]
+            },
+            {
               "title": "Palo Alto Networks To Acquire Clutch Security For AI Identity Protection",
               "url": "https://www.nasdaq.com/articles/palo-alto-networks-acquire-clutch-security-ai-identity-protection",
               "date": "2026-12-17",
@@ -30959,33 +31271,6 @@ window.TEAM2_DATA = {
               ]
             },
             {
-              "title": "Palo Alto Networks vs. CrowdStrike: Which Cybersecurity Stock Is the Better Buy for 2027?",
-              "url": "https://www.nasdaq.com/articles/palo-alto-networks-vs-crowdstrike-which-cybersecurity-stock-better-buy-2027",
-              "date": "2026-12-14",
-              "desc": "Key PointsEnterprise AI adoption and post-quantum security concerns are driving demand for both Palo Alto Networks and CrowdStrike.",
-              "publisher": "The Motley Fool",
-              "tier1": false,
-              "direct": true,
-              "tickers": [
-                "PANW",
-                "PANW",
-                "CRWD"
-              ]
-            },
-            {
-              "title": "PANW vs. FTNT: Which Cybersecurity Stock Has an Edge Right Now?",
-              "url": "https://www.nasdaq.com/articles/panw-vs-ftnt-which-cybersecurity-stock-has-edge-right-now",
-              "date": "2026-12-14",
-              "desc": "Fortinet's lower valuation and growing AI security demand give it an edge over Palo Alto Networks, which faces near-term gross margin pressure.",
-              "publisher": "Zacks",
-              "tier1": false,
-              "direct": true,
-              "tickers": [
-                "FTNT",
-                "PANW"
-              ]
-            },
-            {
               "title": "Will Fortinet's Data Center Capex Weigh on the Stock Ahead?",
               "url": "https://www.nasdaq.com/articles/will-fortinets-data-center-capex-weigh-stock-ahead",
               "date": "2026-12-17",
@@ -31014,8 +31299,8 @@ window.TEAM2_DATA = {
               ]
             }
           ],
-          "directCount": 5,
-          "total": 7,
+          "directCount": 4,
+          "total": 6,
           "note": "Nasdaq RSS · <nasdaq:tickers> 3개 이하만. 제목에 종목명이 없는 항목은 동종업계 언급일 수 있어 \"관련\"으로 표시합니다. 발행처가 Zacks·Motley Fool 등 애그리게이터일 수 있으니 원문 링크로 확인하세요."
         },
         "filings": [
@@ -31138,8 +31423,8 @@ window.TEAM2_DATA = {
               "date": "2026-11-19",
               "summary": "- 팰로 앨토 네트웍스는 토털 보안 플랫폼을 제공하는 글로벌 사이버 보안 기업- FY1Q27 실적은 AI발 취약점 대응 수요로 본업이 성장하며 가이던스를 상회- 구조적 수요 전환은 긍정적이나 AI 모델 투자에 따른 FCF 부담은 확인 필요",
               "pages": "6",
-              "secureId": "eqmzegxgczgzgxegcgxegem",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmzegxgczgzgxegcgxegem.pdf",
+              "secureId": "eqmzegxgczgzgxegcgxeggc",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmzegxgczgzgxegcgxeggc.pdf",
               "opinion": null
             },
             {
@@ -31149,8 +31434,8 @@ window.TEAM2_DATA = {
               "date": "2026-11-18",
               "summary": "- 실적: 매출 34.5억달러로 컨센서스 4.2% 상회, 성장률 세 분기 연속 상승- 이익 구성: 조정 순이익 33.1% 증가가 주당 12.9%로 축소- 사업과 가이던스: 차세대 보안 ARR 97.3억달러로 66% 증가, FY27 전 항목 상향- 주가와 밸류에이션: 선행 PER 70.5배, 5년 평균 대비 할증폭 71%에서 29%로 축소",
               "pages": "10",
-              "secureId": "eqmzeggikkclklxgcgxegem",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmzeggikkclklxgcgxegem.pdf",
+              "secureId": "eqmzeggikkclklxgcgxeggc",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmzeggikkclklxgcgxeggc.pdf",
               "opinion": null
             },
             {
@@ -31160,8 +31445,8 @@ window.TEAM2_DATA = {
               "date": "2026-11-03",
               "summary": "- 이번 발표에서는 90배 밸류에이션을 정당화할 선행지표가 관건- 선행 PER 91.85배가 성장률 둔화 설정과 맞물려 있음- 구독·지원이 성장을 견인했으나 분리 공시 중단으로 자체 성장은 확인되지 않음",
               "pages": "5",
-              "secureId": "eqmiqimxkmceqzegcgxegem",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmiqimxkmceqzegcgxegem.pdf",
+              "secureId": "eqmiqimxkmceqzegcgxeggc",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmiqimxkmceqzegcgxeggc.pdf",
               "opinion": null
             },
             {
@@ -31171,8 +31456,8 @@ window.TEAM2_DATA = {
               "date": "2026-09-11",
               "summary": "- FY4Q26 실적과 다음 분기, 연간 가이던스는 시장 컨센서스를 상회- 연간 ARR과 RPO 가이던스가 시장 기대치에 다소 미치지 못해 주가 하락- AI Agent 시대에 연간 ARR 성장률이 가속화될 수 있을지 여부에 주목해야",
               "pages": "7",
-              "secureId": "eqlmcleeczzqeqlgcgxegem",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlmcleeczzqeqlgcgxegem.pdf",
+              "secureId": "eqlmcleeczzqeqlgcgxeggc",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlmcleeczzqeqlgcgxeggc.pdf",
               "opinion": null
             },
             {
@@ -31182,8 +31467,8 @@ window.TEAM2_DATA = {
               "date": "2026-09-01",
               "summary": "- Q4 매출 34.1억 달러·EPS 1.02달러로 가이던스 상회- FY27 밴드는 컨센서스 위, NGS ARR은 22~23%로 감속- NTM PER 91.9배, 목표가 평균까지 여유 3%",
               "pages": "7",
-              "secureId": "eqllieeexmexmxcgcgxegem",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqllieeexmexmxcgcgxegem.pdf",
+              "secureId": "eqllieeexmexmxcgcgxeggc",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqllieeexmexmxcgcgxeggc.pdf",
               "opinion": null
             },
             {
@@ -31193,8 +31478,8 @@ window.TEAM2_DATA = {
               "date": "2026-08-24",
               "summary": "- 팔로알토 네트웍스, 3개월 주가 87% 상승해 선행 PER 75배까지 확대, 밸류에이션 부담 상승- 차세대 보안 ARR은 60% 증가했지만 인수 효과 제외 시 28%, 유기적 성장 둔화 여부가 핵심- FY27 가이던스와 마진 회복이 주가 방향 좌우, 투자의견 매수에서 중립으로 하향",
               "pages": "5",
-              "secureId": "eqlqzglqilizkqkgcgxegem",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlqzglqilizkqkgcgxegem.pdf",
+              "secureId": "eqlqzglqilizkqkgcgxeggc",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlqzglqilizkqkgcgxeggc.pdf",
               "opinion": null
             },
             {
@@ -31204,8 +31489,8 @@ window.TEAM2_DATA = {
               "date": "2026-08-06",
               "summary": "- 중국 CAC, 팔로알토 제품 사이버보안 심사 착수- 2023년 마이크론 심사·조달금지 사례와 유사한 절차- 中매출 미공시로 실적 영향 크기 파악 어려움",
               "pages": "5",
-              "secureId": "eqlxczlecmeceelgcgxegem",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlxczlecmeceelgcgxegem.pdf",
+              "secureId": "eqlxczlecmeceelgcgxeggc",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlxczlecmeceelgcgxeggc.pdf",
               "opinion": null
             },
             {
@@ -31215,8 +31500,8 @@ window.TEAM2_DATA = {
               "date": "2026-08-04",
               "summary": "- 보안 프로세스 전체를 아우르는 토탈 보안 솔루션 플랫폼 업체를 목표- 프런티어 업체와 긴밀한 연계 및 상호 교차검증 수요 증가로 성장 기대- 장기적으로 프런티어 업체의 보안 솔루션 내재화 여지는 잠재적 리스크",
               "pages": "8",
-              "secureId": "eqlzqmxgmmkzqzlgcgxegem",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlzqmxgmmkzqzlgcgxegem.pdf",
+              "secureId": "eqlzqmxgmmkzqzlgcgxeggc",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlzqmxgmmkzqzlgcgxeggc.pdf",
               "opinion": null
             }
           ],
@@ -31650,7 +31935,7 @@ window.TEAM2_DATA = {
           {
             "item": "돌파 거래량",
             "status": "미충족",
-            "evidence": "2026-12-18 돌파봉 거래량 = 20일 평균의 1.65배 · 기준 2배"
+            "evidence": "2026-12-18 돌파봉 거래량 = 20일 평균의 1.69배 · 기준 2배"
           },
           {
             "item": "피벗 거리",
@@ -32986,21 +33271,21 @@ window.TEAM2_DATA = {
     },
     {
       "ticker": "KYMR",
-      "price": 159.3000030517578,
+      "price": 159.3,
       "marketCap": "15.33B",
       "sector": "Healthcare",
       "industry": "Biotechnology",
       "rs": {
         "m1": {
-          "v": 0.28333998476278016,
+          "v": 0.2833399592015287,
           "pct": 98.24165915238953
         },
         "m3": {
-          "v": 0.46080751564822087,
+          "v": 0.4608074892968016,
           "pct": 97.8809738503156
         },
         "m6": {
-          "v": 0.46768513379307775,
+          "v": 0.46768510717968415,
           "pct": 93.10189359783588
         }
       },
@@ -33416,7 +33701,7 @@ window.TEAM2_DATA = {
       "nameKo": "키메라 테라퓨틱스",
       "nameEn": "KYMERA THERAPEUTICS INC",
       "detail": {
-        "fetchedAt": "2026-12-19",
+        "fetchedAt": "2026-12-20",
         "nameKo": "키메라 테라퓨틱스",
         "nameEn": "KYMERA THERAPEUTICS INC",
         "infomaxCode": "NAS:KYMR",
@@ -34159,21 +34444,21 @@ window.TEAM2_DATA = {
     },
     {
       "ticker": "ORKA",
-      "price": 119.61000061035156,
+      "price": 119.61,
       "marketCap": "8.43B",
       "sector": "Healthcare",
       "industry": "Biotechnology",
       "rs": {
         "m1": {
-          "v": 0.1749464644948188,
+          "v": 0.1749464582392939,
           "pct": 95.62669071235347
         },
         "m3": {
-          "v": 0.4843896260188648,
+          "v": 0.48438961887941484,
           "pct": 98.24165915238953
         },
         "m6": {
-          "v": 0.33528492796016957,
+          "v": 0.33528492154689254,
           "pct": 85.88818755635708
         }
       },
@@ -34682,21 +34967,21 @@ window.TEAM2_DATA = {
     },
     {
       "ticker": "P",
-      "price": 133.66000366210938,
+      "price": 133.66,
       "marketCap": "40.54B",
       "sector": "Technology",
       "industry": "Computer Hardware",
       "rs": {
         "m1": {
-          "v": 0.2159768151387984,
+          "v": 0.21597678042686114,
           "pct": 97.2497745716862
         },
         "m3": {
-          "v": 0.18193107657093743,
+          "v": 0.18193104652409248,
           "pct": 72.4526600541028
         },
         "m6": {
-          "v": 0.7748894831752426,
+          "v": 0.7748894366958755,
           "pct": 98.06131650135256
         }
       },
@@ -34809,7 +35094,7 @@ window.TEAM2_DATA = {
       "nameKo": "에버퓨어",
       "nameEn": "EVERPURE INC",
       "detail": {
-        "fetchedAt": "2026-12-19",
+        "fetchedAt": "2026-12-20",
         "nameKo": "에버퓨어",
         "nameEn": "EVERPURE INC",
         "infomaxCode": "NYS:P",
@@ -35712,7 +35997,7 @@ window.TEAM2_DATA = {
       "nameKo": "크라우드스트라이크 홀딩스",
       "nameEn": "CROWDSTRIKE HOLDINGS INC",
       "detail": {
-        "fetchedAt": "2026-12-19",
+        "fetchedAt": "2026-12-20",
         "nameKo": "크라우드스트라이크 홀딩스",
         "nameEn": "CROWDSTRIKE HOLDINGS INC",
         "infomaxCode": "NAS:CRWD",
@@ -35729,6 +36014,21 @@ window.TEAM2_DATA = {
             "netIncome": "NetIncomeLoss"
           },
           "quarters": [
+            {
+              "periodStart": "2026-08-01",
+              "periodEnd": "2026-10-31",
+              "derived": false,
+              "revenue": 1583419000,
+              "profit": -756000,
+              "netIncome": 24856000,
+              "margin": 0,
+              "yoy": {
+                "revenue": 28.3,
+                "profit": 98.8,
+                "netIncome": 192.8,
+                "priorEnd": "2025-10-31"
+              }
+            },
             {
               "periodStart": "2026-05-01",
               "periodEnd": "2026-07-31",
@@ -35764,29 +36064,14 @@ window.TEAM2_DATA = {
               "periodEnd": "2026-01-31",
               "derived": true,
               "revenue": 1305375000,
-              "profit": 13786000,
-              "netIncome": 60714000,
-              "margin": 1.1,
+              "profit": -6900000,
+              "netIncome": 40028000,
+              "margin": -0.5,
               "yoy": {
                 "revenue": 23.3,
-                "profit": 117,
-                "netIncome": 170.9,
+                "profit": 91.5,
+                "netIncome": 146.8,
                 "priorEnd": "2025-01-31"
-              }
-            },
-            {
-              "periodStart": "2025-08-01",
-              "periodEnd": "2025-10-31",
-              "derived": false,
-              "revenue": 1234244000,
-              "profit": -69443000,
-              "netIncome": -33997000,
-              "margin": -5.6,
-              "yoy": {
-                "revenue": 22.2,
-                "profit": -24.6,
-                "netIncome": -102.1,
-                "priorEnd": "2024-10-31"
               }
             }
           ],
@@ -35876,24 +36161,10 @@ window.TEAM2_DATA = {
                 "LASR",
                 "CRWD"
               ]
-            },
-            {
-              "title": "Buy 3 Momentum Anomaly Stocks as Inflation, Rate Hike Rattle Markets",
-              "url": "https://www.nasdaq.com/articles/buy-3-momentum-anomaly-stocks-inflation-rate-hike-rattle-markets",
-              "date": "2026-12-14",
-              "desc": "DELL, CRWD and CVE pair strong annual gains with recent pullbacks. See how a momentum screen spots candidates amid inflation and rate jitters.",
-              "publisher": "Zacks",
-              "tier1": false,
-              "direct": false,
-              "tickers": [
-                "DELL",
-                "CVE",
-                "CRWD"
-              ]
             }
           ],
           "directCount": 3,
-          "total": 7,
+          "total": 6,
           "note": "Nasdaq RSS · <nasdaq:tickers> 3개 이하만. 제목에 종목명이 없는 항목은 동종업계 언급일 수 있어 \"관련\"으로 표시합니다. 발행처가 Zacks·Motley Fool 등 애그리게이터일 수 있으니 원문 링크로 확인하세요."
         },
         "filings": [
@@ -36012,8 +36283,8 @@ window.TEAM2_DATA = {
               "date": "2026-11-25",
               "summary": "- 지스케일러와 사이버보안 사상 최대 인수 거래 발표- FY3Q27 Review: Flex 계정 ARR이 전사 ARR 순증보다 큰 상황- 공격자가 노리는 회사간 통합의 틈을 방어하기 위해 인수 선택",
               "pages": "7",
-              "secureId": "eqmzzxckeexeixzgcgxegem",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmzzxckeexeixzgcgxegem.pdf",
+              "secureId": "eqmzzxckeexeixzgcgxeggc",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmzzxckeexeixzgcgxeggc.pdf",
               "opinion": null
             },
             {
@@ -36023,8 +36294,8 @@ window.TEAM2_DATA = {
               "date": "2026-11-12",
               "summary": "- 최근 SW 내에서 고밸류에이션 및 레버리지 높은 종목이 전반적으로 조정되는 구간에서 그동안 가파르게 상승해온 사이버보안 역시 다소 조정.- 연초-4월 중순 사이 AI-SW 대체 논리로 SW 전반이 하락하던 구간에서 사이버보안 업체들은 맨트로픽이 보안 관련 기능을 발표할 때마다 변동성 확대.- CRWD 측 역시 대규모 투자로 AI를 위한 연합체인 'Project QuiltWorks(CRWD 주도, 복수의 프론티어 모델 병렬 활용)' 확장.",
               "pages": "1",
-              "secureId": "eqmkkxgzzimkklxgcgxegem",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmkkxgzzimkklxgcgxegem.pdf",
+              "secureId": "eqmkkxgzzimkklxgcgxeggc",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmkkxgzzimkklxgcgxeggc.pdf",
               "opinion": null
             },
             {
@@ -36034,8 +36305,8 @@ window.TEAM2_DATA = {
               "date": "2026-10-02",
               "summary": "- 통합 플랫폼 내에서 여러 보안 영역으로 확장하는 특징- 에이전트 실행 환경인 엔드포인트 보안의 중요도 부각- 고성능 AI 모델이 침해 속도를 늘려 역으로 보안 수요를 높이는 구조",
               "pages": "1",
-              "secureId": "eqmclmmxiqlqcgegcgxegem",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmclmmxiqlqcgegcgxegem.pdf",
+              "secureId": "eqmclmmxiqlqcgegcgxeggc",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmclmmxiqlqcgegcgxeggc.pdf",
               "opinion": null
             },
             {
@@ -36045,8 +36316,8 @@ window.TEAM2_DATA = {
               "date": "2026-08-28",
               "summary": "- 사이버보안 통합 솔루션 기업- FY 2Q27 Review: 보안 SaaS 성장 재가속 중- 국내 소프트웨어 시사점",
               "pages": "8",
-              "secureId": "eqlqlqiggmcikmegcgxegem",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlqlqiggmcikmegcgxegem.pdf",
+              "secureId": "eqlqlqiggmcikmegcgxeggc",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlqlqiggmcikmegcgxeggc.pdf",
               "opinion": null
             },
             {
@@ -36056,8 +36327,8 @@ window.TEAM2_DATA = {
               "date": "2026-08-27",
               "summary": "- CrowdStrike는 클라우드 네이티브 기반 글로벌 1위 보안 플랫폼 기업- FY27 2Q 신규 ARR 3.33억 달러로 사상 최대, 가이던스 상단을 16% 상회- AI 보안 수요의 확산 속도와 하반기 현금흐름 목표 달성 여부가 중요",
               "pages": "6",
-              "secureId": "eqlqlxqliemlxeqgcgxegem",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlqlxqliemlxeqgcgxegem.pdf",
+              "secureId": "eqlqlxqliemlxeqgcgxeggc",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlqlxqliemlxeqgcgxeggc.pdf",
               "opinion": null
             },
             {
@@ -36067,8 +36338,8 @@ window.TEAM2_DATA = {
               "date": "2026-08-27",
               "summary": "- 엔드포인트, AIDR, SIEM, 아이덴티티 등 부문 전반의 호조- FY2Q27 Review: AI 보안 필요성 가속 및 AI랩 대비 데이터 경쟁 우위- Valuation: AI 보안 수요와 Falcon Flex는 향후 ARR 순증의 핵심 변수",
               "pages": "6",
-              "secureId": "eqlqlxxzikleqzxgcgxegem",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlqlxxzikleqzxgcgxegem.pdf",
+              "secureId": "eqlqlxxzikleqzxgcgxeggc",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlqlxxzikleqzxgcgxeggc.pdf",
               "opinion": null
             },
             {
@@ -36078,8 +36349,8 @@ window.TEAM2_DATA = {
               "date": "2026-08-27",
               "summary": "- 2Q Beat & FY27년 가이던스 큰 폭으로 상향, 향후 추가적인 상향 조정 가능성- AIDR(AI보안) ARR 1분기 대비 3배 증가, Flex 모델 기반 ARR +101%- 소수의 보안 통합 플랫폼 사업자에 대한 투자 심리 더욱 좋아질 것",
               "pages": "8",
-              "secureId": "eqlqlekiglixclzgcgxegem",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlqlekiglixclzgcgxegem.pdf",
+              "secureId": "eqlqlekiglixclzgcgxeggc",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlqlekiglixclzgcgxeggc.pdf",
               "opinion": null
             },
             {
@@ -36089,8 +36360,8 @@ window.TEAM2_DATA = {
               "date": "2026-06-05",
               "summary": "- AI 인프라 레이어로의 재정의와 성장 중심으로의 전환- FY1Q27 Review: 앤트로픽과 오픈AI가 모두 초기 보안 파트너로 선택- Valuation: 단기 부담 있으나 가이던스 상향의 근거가 충분하다고 판단",
               "pages": "6",
-              "secureId": "eqlcxekgkgezzzlgcgxegem",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlcxekgkgezzzlgcgxegem.pdf",
+              "secureId": "eqlcxekgkgezzzlgcgxeggc",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlcxekgkgezzzlgcgxeggc.pdf",
               "opinion": null
             },
             {
@@ -36100,8 +36371,8 @@ window.TEAM2_DATA = {
               "date": "2026-03-05",
               "summary": "- 크라우드 스트라이크의 분기 매출액은 13.1억 달러(YoY +23.2%), EPS 는 1.12 달러(YoY +8.7%)로 각각 컨센서스를 0.5%, 1.8% 상회했다- 모두 가이던스 상단(13억 달러, 1.11 달러)을 초과했고 연환산 반복 매 출(52.5억 달러)은 순수 사이버 보안 기업 중 최초로 50억 달러를 넘 어섰다. 4분기에 순증한 반복 매출(Net New Annual Recurring Revenue)은 3.3억 달러(YoY +47.6%)였다.- FY 1Q27 가이던스를 중간값 기준 매출액 13.6억 달러(YoY +23.5%, vs. 컨센서스 13.6억 달러), 영업이익 3.1억 달러(YoY +53.7%, vs. 컨 센서스 3억 달러), EPS 1.01 달러(YoY +45.9%, vs. 컨센서스 1.05 달 러)로 제시했다",
               "pages": "8",
-              "secureId": "eqqgxxzkmllezqegcgxegem",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqqgxxzkmllezqegcgxegem.pdf",
+              "secureId": "eqqgxxzkmllezqegcgxeggc",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqqgxxzkmllezqegcgxeggc.pdf",
               "opinion": null
             },
             {
@@ -36111,8 +36382,8 @@ window.TEAM2_DATA = {
               "date": "2026-03-05",
               "summary": "- 호실적 및 긍정적 가이던스. 전체 부문의 ARR 고성장- 사이버보안은 침해자-방어자가 모두 AI를 사용하는 대체 힘든 영역- AI의 환각이 허용되지 않는 영역. 고품질 데이터의 가치가 더욱 강조",
               "pages": "6",
-              "secureId": "eqqgxxzczeelcelgcgxegem",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqqgxxzczeelcelgcgxegem.pdf",
+              "secureId": "eqqgxxzczeelcelgcgxeggc",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqqgxxzczeelcelgcgxeggc.pdf",
               "opinion": null
             }
           ],
@@ -36611,21 +36882,21 @@ window.TEAM2_DATA = {
     },
     {
       "ticker": "CRWV",
-      "price": 55.5099983215332,
+      "price": 55.51,
       "marketCap": "26.56B",
       "sector": "Technology",
       "industry": "Software - Infrastructure",
       "rs": {
         "m1": {
-          "v": 0.1850849267499133,
+          "v": 0.18508496412392358,
           "pct": 96.16771866546439
         },
         "m3": {
-          "v": -0.2988332615270037,
+          "v": -0.29883324290427155,
           "pct": 2.479711451758341
         },
         "m6": {
-          "v": -0.36385347901272497,
+          "v": -0.36385346215049086,
           "pct": 4.012623985572588
         }
       },
@@ -37231,7 +37502,7 @@ window.TEAM2_DATA = {
       "nameKo": "코어위브",
       "nameEn": "COREWEAVE INC",
       "detail": {
-        "fetchedAt": "2026-12-19",
+        "fetchedAt": "2026-12-20",
         "nameKo": "코어위브",
         "nameEn": "COREWEAVE INC",
         "infomaxCode": "NAS:CRWV",
@@ -37317,6 +37588,19 @@ window.TEAM2_DATA = {
           "ticker": "CRWV",
           "items": [
             {
+              "title": "Funding Through 2027: CoreWeave’s $3 Billion Deal",
+              "url": "https://www.nasdaq.com/articles/funding-through-2027-coreweaves-3-billion-deal",
+              "date": "2026-12-19",
+              "desc": "In this episode of Motley Fool Hidden Gems Investing, Motley Fool contributors Jon Quast, Lou Whiteman, and Rachel Warren discuss:",
+              "publisher": "The Motley Fool",
+              "tier1": false,
+              "direct": true,
+              "tickers": [
+                "CRWV",
+                "CRWV"
+              ]
+            },
+            {
               "title": "CoreWeave Is Down More Than 70%. Here's the Price Where I'd Be a Buyer in 2027.",
               "url": "https://www.nasdaq.com/articles/coreweave-down-more-70-heres-price-where-id-be-buyer-2027",
               "date": "2026-12-18",
@@ -37343,8 +37627,8 @@ window.TEAM2_DATA = {
               ]
             }
           ],
-          "directCount": 2,
-          "total": 2,
+          "directCount": 3,
+          "total": 3,
           "note": "Nasdaq RSS · <nasdaq:tickers> 3개 이하만. 제목에 종목명이 없는 항목은 동종업계 언급일 수 있어 \"관련\"으로 표시합니다. 발행처가 Zacks·Motley Fool 등 애그리게이터일 수 있으니 원문 링크로 확인하세요."
         },
         "filings": [
@@ -37465,8 +37749,8 @@ window.TEAM2_DATA = {
               "date": "2026-11-13",
               "summary": "- 데이터센터 규제에 따른 액티브 파워 보유 업체의 바게닝 파워 증대- 동사는 선두 네오클라우드 업체로 액티브 파워 기반 가격 협상력 확보- 오픈AI와 사업적 협력을 통한 장기 컨트랙트 중심 완충 작동도 긍정적",
               "pages": "8",
-              "secureId": "eqmkqleizkizlxqgcgxegem",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmkqleizkizlxqgcgxegem.pdf",
+              "secureId": "eqmkqleizkizlxqgcgxeggc",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmkqleizkizlxqgcgxeggc.pdf",
               "opinion": null
             },
             {
@@ -37476,8 +37760,8 @@ window.TEAM2_DATA = {
               "date": "2026-11-11",
               "summary": "- 3분기 매출은 36.6억달러(+168%yoy)로 컨센서스를 상회. EBITDA 마진 62%, OPM 10.4%로 전분기 대비 각각 3%p, 5.4%p 개선되며 외형 성장 에 따른 영업 레버리지가 본격화- 어닝콜 시점 활성용량은 1.7GW, 계약용량은 4.6GW로 확대되었으며, 연말 활성용량 목표 1.85GW는 유지. 최근 민주당이 탈환한 텍사스에서도 확보 용량 대부분의 인허가가 이미 완료된 상태로, 시장의 AI 데이터센터 지연 우 려를 일축- 코어위브 실적은 AI 인프라 수요의 견조함을 재확인하고 데이터센터 지연 우려를 상당 부분 덜어냈다는 점에서 AI 밸류체인 전반에 매우 긍정적. 다만 개별 기업 단에서는 파격적인 성장 지표에도 재무 부담이 여전",
               "pages": "5",
-              "secureId": "eqmkiqikeezmiecgcgxegem",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmkiqikeezmiecgcgxegem.pdf",
+              "secureId": "eqmkiqikeezmiecgcgxeggc",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmkiqikeezmiecgcgxeggc.pdf",
               "opinion": null
             },
             {
@@ -37487,8 +37771,8 @@ window.TEAM2_DATA = {
               "date": "2026-11-11",
               "summary": "- 장기계약 GPU 임대료 W당 $20~25(+10% QoQ 추정), 2028년 용량 판매 보류로 강한 가격 결정력 확인- 이자/EBITDA 비중 46%에서 37%, 조달금리 9%에서 7.9%로 개선, 부족 자금은 $4.5B 수준으로 한정- 활성 전력 QoQ +200MW 가동과 연말 GW 계획 유지, 2027년 납품 중대 리스크 없다고 언급",
               "pages": "3",
-              "secureId": "eqmkixiqgiiekzzgcgxegem",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmkixiqgiiekzzgcgxegem.pdf",
+              "secureId": "eqmkixiqgiiekzzgcgxeggc",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmkixiqgiiekzzgcgxeggc.pdf",
               "opinion": null
             },
             {
@@ -37498,8 +37782,8 @@ window.TEAM2_DATA = {
               "date": "2026-10-26",
               "summary": "- 미국 뉴저지에 본사를 둔 GPU 특화 네오클라우드 기업. 2Q26 매출 25.8억달러(+112% yoy), EBITDA 마진 59%, OPM 5%를 기록 했으며 RPO는  1,042억달러(+246%  yoy)로  확대.  계약용량 4.2GW, 활성용량 1.5GW이며 연말 활성용량 가이던스는 1.7GW 에서 1.85GW로 상향- 대규모 클러스터 보유가 곧 해자: 전력·부지 등 데이터센터 기초 인 프라 병목으로 가동 중인 클러스터 자체가 진입장벽으로 작용. 활성 용량 1.5GW로 네오클라우드 중 최대 규모를 확보해 상대적 가치가 높아지는 구조- GPU 단가 상승: H100·B200 렌탈가는 상승 추세를 유지 중이며 코 어위브의 블랙웰·루빈 가격은 사상 최고치를 경신. 루빈 도입으로 신 규 계약 마진이 5~10%p 개선 중이며, 3Q 매출 가이던스는 35.3억 달러(+158% yoy), 4Q OPM은 10%대 초반까지 확대될 전망",
               "pages": "2",
-              "secureId": "eqmgmqeggeicqxegcgxegem",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmgmqeggeicqxegcgxegem.pdf",
+              "secureId": "eqmgmqeggeicqxegcgxeggc",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmgmqeggeicqxegcgxeggc.pdf",
               "opinion": null
             },
             {
@@ -37509,8 +37793,8 @@ window.TEAM2_DATA = {
               "date": "2026-10-16",
               "summary": "- 동사는 GPU 컴퓨팅 인프라 기반의 AI 특화 네오클라우드 업체- 오픈AI 등 프런티어 업체향 계약 확장이 가시성과 성장성을 동인- 동사 내재가치 시뮬레이션 결과로 571억달러 제시, 업사이드 충분",
               "pages": "8",
-              "secureId": "eqmgeczgkkigcxegcgxegem",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmgeczgkkigcxegcgxegem.pdf",
+              "secureId": "eqmgeczgkkigcxegcgxeggc",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmgeczgkkigcxegcgxeggc.pdf",
               "opinion": null
             },
             {
@@ -37520,8 +37804,8 @@ window.TEAM2_DATA = {
               "date": "2026-09-07",
               "summary": "- 2분기 캐팩스는 94억달러, 계약용량은 4.2GW를 확보. 활성용량은 1.5GW 로 전분기 실적발표 시점 대비 500MW 증가하며 실행력을 재확인,  연말 활성용량 가이던스도 기존 1.7GW에서 1.85GW로 상향 조정. 3분기 가이 던스는 매출 35.3억달러(+158%yoy), OPM 6.5%로 외형성장 가속화와 마 진 개선을 동시에 제시했으며, 4분기에는 OPM이 10%대 초반까지 확대될 것으로 언급- GPU 렌탈가 상승 기조 지속. 블랙웰과 루빈 플랫폼 가격은 사상 최고치를 기록했으며, 레거시 A100까지 전년과 유사한 ASP로 2029년까지 계약이 연장. 루빈 플랫폼 도입으로 신규 계약 마진은 5~10%p 개선되며, 하반기 본격 램프 시 추가 개선을 기대 가능. 레거시 GPU는 감가상각 종료, 선단 GPU는 ASP 상승으로 수익성이 극대화되는 구조- 코어위브는 ① 우호적인 컴퓨팅 수요로 인한 MW 당 ACV 증가와 ② 오픈 웨이트 확산 수혜라는 업종 공통의 포인트를 공유. 다만 이자비용 부담이 경 쟁사 대비 높아 매크로 환경에 민감하며, 대형 고객사 의존도가 높아 하이 퍼스케일러 및 프론티어 모델랩의 컴퓨트 수요 환경 변동에 따른 실적 변동 성이 크다는 개별적 특성은 부담 요인으로 작용. 업종 내에서는 네비우스가 코어위브 대비 매력적이라고 판단",
               "pages": "5",
-              "secureId": "eqllqiqmxczkkxcgcgxegem",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqllqiqmxczkkxcgcgxegem.pdf",
+              "secureId": "eqllqiqmxczkkxcgcgxeggc",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqllqiqmxczkkxcgcgxeggc.pdf",
               "opinion": null
             },
             {
@@ -37531,8 +37815,8 @@ window.TEAM2_DATA = {
               "date": "2026-08-12",
               "summary": "- 코어위브의 2분기 매출은 25.8억달러(+112%yoy)를 기록하며 컨센을 상 회.EBITDA 마진은 59%, OPM은 5%를 기록하며 전분기 대비 뚜렷한 개선 세를 보임. 순손실은 5.67억달러로 전분기 대비 소폭 축소. 급증하는 AI 컴 퓨팅 수요로 인해 RPO는 1,042억달러(+246%yoy)로 증가.- 2분기 캐팩스는 94억달러를 기록. 계약용량은 1분기 실적발표 시점의 3.5GW 대비 700MW 증가한 4.2GW를 확보. 활성용량은 1.5GW를 기록 했는데, 이는 전분기 실적 발표 시점 대비 500MW 증가한 수치로 코어위 브의 실행력을 다시 한번 증명.- GPU 렌탈가 상승 기조 지속. H100과 B200 렌탈가는 저점대비 각각 40%, 27% 상승. 블랙웰과 루빈 플랫폼의 가격은 사상 최고치를 기록했으 며, 레거시 A100 GPU까지 전년과 유사한 수준의 ASP로 2029년까지 계 약이 연장됨",
               "pages": "7",
-              "secureId": "eqlxzeemegcxxeggcgxegem",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlxzeemegcxxeggcgxegem.pdf",
+              "secureId": "eqlxzeemegcxxeggcgxeggc",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlxzeemegcxxeggcgxeggc.pdf",
               "opinion": null
             },
             {
@@ -37542,8 +37826,8 @@ window.TEAM2_DATA = {
               "date": "2026-08-12",
               "summary": "- 매출액 25.8억 달러(YoY +112.3%)로 예상치 0.5% 상회. 조정 EPS는 -1.03달러로 예상치(-1.18달러) 대비 적자폭 축소- 업계 최초로 엔비디아 베라 루빈 NVL72의 초기 구동·검증 완료. GPU 외 스토리지·CPU·네트워크·소프트웨어 연환산 매출- 수주잔고 급증·가이던스 상향으로 시간외 15.7% 상승. 네오클라우드주 동반 상승(네비우스 +7.9%, 아이렌 +4.4%)",
               "pages": "1",
-              "secureId": "eqlxzeeliigxgzqgcgxegem",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlxzeeliigxgzqgcgxegem.pdf",
+              "secureId": "eqlxzeeliigxgzqgcgxeggc",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlxzeeliigxgzqgcgxeggc.pdf",
               "opinion": null
             }
           ],
@@ -37915,7 +38199,7 @@ window.TEAM2_DATA = {
         "adrPct": 9.62,
         "distToPivotPct": -13.79,
         "distToPivotAdr": -1.43,
-        "riskPerSharePct": 8.29,
+        "riskPerSharePct": 8.3,
         "extensionAdr": 1.84,
         "breakDate": null,
         "metrics": {
@@ -37987,7 +38271,7 @@ window.TEAM2_DATA = {
           {
             "item": "손절 폭",
             "status": "충족",
-            "evidence": "예비 손절 폭 8.29% · ADR 9.62%"
+            "evidence": "예비 손절 폭 8.3% · ADR 9.62%"
           },
           {
             "item": "10일선 이격",
@@ -38042,21 +38326,21 @@ window.TEAM2_DATA = {
     },
     {
       "ticker": "TMUS",
-      "price": 164.9600067138672,
+      "price": 164.96,
       "marketCap": "163.20B",
       "sector": "Communication Services",
       "industry": "Telecom Services",
       "rs": {
         "m1": {
-          "v": -0.028843535549143134,
+          "v": -0.028843577148545567,
           "pct": 56.49233543733093
         },
         "m3": {
-          "v": 0.08994597668048315,
+          "v": 0.089945935790551,
           "pct": 53.42651036970244
         },
         "m6": {
-          "v": 0.07460920945757155,
+          "v": 0.07460916891519569,
           "pct": 55.500450856627594
         }
       },
@@ -38167,7 +38451,7 @@ window.TEAM2_DATA = {
       "nameKo": "T 모바일 US",
       "nameEn": "T-MOBILE US INC",
       "detail": {
-        "fetchedAt": "2026-12-19",
+        "fetchedAt": "2026-12-20",
         "nameKo": "T 모바일 US",
         "nameEn": "T-MOBILE US INC",
         "infomaxCode": "NAS:TMUS",
@@ -38467,8 +38751,8 @@ window.TEAM2_DATA = {
               "date": "2026-10-28",
               "summary": "- EPS 3.22달러로 컨센 11.4% 상회, 8분기 최고- ARPA +4%, 순증 274K·해지율 1.09%로 둔화- NTM PER 10.9배인데 주가 연초 이후 -27.7%",
               "pages": "7",
-              "secureId": "eqmiicqkceimxzzgcgxegem",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmiicqkceimxzzgcgxegem.pdf",
+              "secureId": "eqmiicqkceimxzzgcgxeggc",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmiicqkceimxzzgcgxeggc.pdf",
               "opinion": null
             },
             {
@@ -38478,8 +38762,8 @@ window.TEAM2_DATA = {
               "date": "2026-10-20",
               "summary": "- 10월 29일, 시장이 보는 것은 이익이 아니라 가입자- 경영진이 제시한 순증 25만, 이 숫자를 넘는지가 첫 분기점- 마진은 이미 돌아서는 중, 남은 것은 통합 비용의 끝",
               "pages": "5",
-              "secureId": "eqmgkxczclzcqkmgcgxegem",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmgkxczclzcqkmgcgxegem.pdf",
+              "secureId": "eqmgkxczclzcqkmgcgxeggc",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmgkxczclzcqkmgcgxeggc.pdf",
               "opinion": null
             },
             {
@@ -38489,8 +38773,8 @@ window.TEAM2_DATA = {
               "date": "2026-08-03",
               "summary": "- 도이치텔레콤과 합병(비상장화) 논의 교착, 구체 조건 미공개- 직전 분기 EPS·영업이익률은 컨센서스 상회하며 정상화 진행- 가입자 순증 둔화 지속 속 지배구조 불확실성 새로 부각",
               "pages": "5",
-              "secureId": "eqlzqekzexxigkqgcgxegem",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlzqekzexxigkqgcgxegem.pdf",
+              "secureId": "eqlzqekzexxigkqgcgxeggc",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlzqekzexxigkqgcgxeggc.pdf",
               "opinion": null
             },
             {
@@ -38500,8 +38784,8 @@ window.TEAM2_DATA = {
               "date": "2026-07-23",
               "summary": "- EPS $2.99, 컨센 대비 +15% 서프라이즈- 영업이익률 24.1%로 마진 반등 확인- FCF 가이던스 상향, 계정 순증은 둔화",
               "pages": "7",
-              "secureId": "eqlzcxmqicqximegcgxegem",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlzcxmqicqximegcgxegem.pdf",
+              "secureId": "eqlzcxmqicqximegcgxeggc",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlzcxmqicqximegcgxeggc.pdf",
               "opinion": null
             }
           ],
@@ -38930,7 +39214,7 @@ window.TEAM2_DATA = {
           {
             "item": "거래량 마름",
             "status": "미충족",
-            "evidence": "최근 5일 거래량 = 20일 평균의 1.22배 · 기준 0.7 이하"
+            "evidence": "최근 5일 거래량 = 20일 평균의 1.23배 · 기준 0.7 이하"
           },
           {
             "item": "돌파 거래량",
@@ -38977,7 +39261,7 @@ window.TEAM2_DATA = {
           {
             "item": "S 수급",
             "status": "충족",
-            "evidence": "최근 5일 거래량 1.22배(20일 평균 대비) · 오늘 거래대금 2.64배(상승일) · 상장주식 1059M주(한국투자증권) · 유통주식은 확인 불가"
+            "evidence": "최근 5일 거래량 1.23배(20일 평균 대비) · 오늘 거래대금 2.64배(상승일) · 상장주식 1059M주(한국투자증권) · 유통주식은 확인 불가"
           },
           {
             "item": "L 주도주",
@@ -39000,21 +39284,21 @@ window.TEAM2_DATA = {
     },
     {
       "ticker": "RKLB",
-      "price": 59.93000030517578,
+      "price": 59.93,
       "marketCap": "38.19B",
       "sector": "Industrials",
       "industry": "Aerospace & Defense",
       "rs": {
         "m1": {
-          "v": 0.12438581222678496,
+          "v": 0.12438580624177276,
           "pct": 92.56086564472497
         },
         "m3": {
-          "v": -0.1005657404530601,
+          "v": -0.10056574459890685,
           "pct": 15.374211000901713
         },
         "m6": {
-          "v": -0.3319466620725264,
+          "v": -0.3319466650747475,
           "pct": 5.8160504959422905
         }
       },
@@ -39125,7 +39409,7 @@ window.TEAM2_DATA = {
       "nameKo": "로켓 랩",
       "nameEn": "ROCKET LAB CORPORATION",
       "detail": {
-        "fetchedAt": "2026-12-19",
+        "fetchedAt": "2026-12-20",
         "nameKo": "로켓 랩",
         "nameEn": "ROCKET LAB CORPORATION",
         "infomaxCode": "NAS:RKLB",
@@ -39327,7 +39611,7 @@ window.TEAM2_DATA = {
           }
         ],
         "krReports": {
-          "total": 18,
+          "total": 17,
           "reports": [
             {
               "title": "[로켓 랩 (NAS:RKLB)] 이리디움 인수 완료로 서비스 사업 진출",
@@ -39336,8 +39620,8 @@ window.TEAM2_DATA = {
               "date": "2026-12-18",
               "summary": "- 이리디움 인수 완료로 발사·위성 제조에서 서비스까지 수직계열화, 반복 매출 기반 안정적 이익과 현금흐름 확보 기대- 80억달러 규모 인수로 66기 저궤도 위성군, L-밴드 주파수 권리, 가입자 270만명 확보. 신주 약 4,250만주 발행으로 지분 약 6.64% 희석- 비아샛 5.91억달러 위성 버스 수주 등으로 4분기 말 수주잔고 약 40억달러(+117%) 전망. 27년 매출 기준 PSR 17배",
               "pages": "6",
-              "secureId": "eqmqzqczqxmemeigcgxegem",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmqzqczqxmemeigcgxegem.pdf",
+              "secureId": "eqmqzqczqxmemeigcgxeggc",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmqzqczqxmemeigcgxeggc.pdf",
               "opinion": null
             },
             {
@@ -39347,8 +39631,8 @@ window.TEAM2_DATA = {
               "date": "2026-11-10",
               "summary": "- 금리 상승과 뉴트론 첫 발사 연기로 주가가 조정되며 PSR 기준 밸류에이 션 부담은 이전 대비 완화. 반면 제한적 발사 공급을 바탕으로 수요가 증 가하면서 대규모 신규 수주와 ASP 상승 발생- 매출 2.7억달러(+73% YoY, 이하 전년대비)로 역대 최대치. 우주시스템 2.1억달러(+88%), 발사서비스 0.5억달러(+29.8%), GPM 33.6%(-3.4%p), 조정 EBITDA 손실 1,800만달러 기록. 수주잔고 35.7억달러(+226%, +52% QoQ)로 확대됐으며, 발사 117회와 55기 이상의 우주선 개발 생산 물량 확보- 3Q26 정부 상업 고객으로부터 10억달러(54회)의 신규 발사 서비스 계약 확보. 뉴트론은 첫 시험 발사 이전임에도 8회, 5.2억달러 이상의 신규 계약 을 추가 확보하며 총 16회 발사 물량 확보, 다음 계약 가능 슬롯은 30년 대 이후로 넘어간 상황",
               "pages": "9",
-              "secureId": "eqmkgmlczzeklgcgcgxegem",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmkgmlczzeklgcgcgxegem.pdf",
+              "secureId": "eqmkgmlczzeklgcgcgxeggc",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmkgmlczzeklgcgcgxeggc.pdf",
               "opinion": null
             },
             {
@@ -39358,8 +39642,8 @@ window.TEAM2_DATA = {
               "date": "2026-11-02",
               "summary": "- 매출 기록 경신과 마진 저점이 한 분기에 겹칠 가능성- 10월 15일 뉴트론 일정 연기로 관전 포인트가 이미 이동- 컨센서스가 가이던스 중간값에 붙어 매출 서프라이즈 여지는 제한적",
               "pages": "5",
-              "secureId": "eqmixzgmegkmxizgcgxegem",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmixzgmegkmxizgcgxegem.pdf",
+              "secureId": "eqmixzgmegkmxizgcgxeggc",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmixzgmegkmxizgcgxeggc.pdf",
               "opinion": null
             },
             {
@@ -39369,8 +39653,8 @@ window.TEAM2_DATA = {
               "date": "2026-10-15",
               "summary": "- 4번째 공식 발사 연기 발표. 빠른 반복 발사를 위한 신뢰도 확보는 필수적 이나, 연이은 첫 발사 일정 연기와 구체적인 발사 목표 시점의 부재는 투 자심리 회복을 지연시키는 요인. 3분기 실적에서 뉴트론 개발 진척과 상용 화 로드맵을 구체화해 미래 성장에 대한 시장의 신뢰 회복 필요- 연초 뉴트론 1단 추진제 탱크 인증 실패 이후, 빠른 양산을 위해 수동 적 층에서 자동 적층 방식(AFP)으로 제조 공정을 변경하고 설계를 개선해 발 사체의 내구성을 강화. 이후 1단 전방 돔 제조 후 검사 과정에서 설계 변 경 부위의 공극(Void) 발생 확인. 공극은 탱크의 강도와 내구성, 구조적 신 뢰성을 저하시킬 수 있는 결함으로, 회사는 발생 원인 규명 후 제조 공정 을 개선해 고품질의 탄소복합재 후방 돔 제작을 완료. 공정 개선 효과 확 인한 뒤 뉴트론 전방 돔 제조를 재개- 뉴트론 첫 발사까지는 새로운 전방 돔 제작 및 검사, 1단 조립, 수압 극저 온 시험을 통한 기체 검증 등이 필요. 회사는 26년 연말까지 전방 돔 제작 및 검증을 진행하고 27년 1분기 중 1단 조립을 완료한 뒤 검증 테스트를 진행할 계획. 첫 발사는 27년으로 연기됐으며 목표 시점은 추후 공개 예정",
               "pages": "5",
-              "secureId": "eqmgczzeeezelilgcgxegem",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmgczzeeezelilgcgxegem.pdf",
+              "secureId": "eqmgczzeeezelilgcgxeggc",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmgczzeeezelilgcgxeggc.pdf",
               "opinion": null
             },
             {
@@ -39380,8 +39664,8 @@ window.TEAM2_DATA = {
               "date": "2026-09-15",
               "summary": "- 이리듐 인수대금 19.4 억달러 ATM 증자로 전액 조달 완료- 36억달러 브리지론 취소, 부채조달 리스크 사전 차단- 신주 희석 부담은 주가 단기 하방 요인으로 작용 가능",
               "pages": "5",
-              "secureId": "eqlmzeimqmllzeqgcgxegem",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlmzeimqmllzeqgcgxegem.pdf",
+              "secureId": "eqlmzeimqmllzeqgcgxeggc",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlmzeimqmllzeqgcgxeggc.pdf",
               "opinion": null
             },
             {
@@ -39391,8 +39675,8 @@ window.TEAM2_DATA = {
               "date": "2026-08-18",
               "summary": "- 2Q 호실적 및 우주군 대형 수주로 입증된 압도적 외형 성장과 백로그- 이리듐 인수를 통한 '발사·위성·서비스' 수직계열화 및 반복수익 내재화- 뉴트론 일정과 흑자 전환 시간표 확인하며 밸류에이션 정상화 국면 분할 매수",
               "pages": "10",
-              "secureId": "eqlqccllzmlckzzgcgxegem",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlqccllzmlckzzgcgxegem.pdf",
+              "secureId": "eqlqccllzmlckzzgcgxeggc",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlqccllzmlckzzgcgxeggc.pdf",
               "opinion": null
             },
             {
@@ -39402,8 +39686,8 @@ window.TEAM2_DATA = {
               "date": "2026-08-13",
               "summary": "- 신규 수주는 실적 성장, 뉴트론 성공은 밸류에이션 핵심- 2Q26 Review: 우주시스템이 성장 견인, 신규 수주로 성장 가시성 강화- 뉴트론: 첫 비행은 변수, 이후 발사빈도가 핵심",
               "pages": "9",
-              "secureId": "eqlxxcmigkieemxgcgxegem",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlxxcmigkieemxgcgxegem.pdf",
+              "secureId": "eqlxxcmigkieemxgcgxeggc",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlxxcmigkieemxgcgxeggc.pdf",
               "opinion": null
             },
             {
@@ -39413,8 +39697,8 @@ window.TEAM2_DATA = {
               "date": "2026-08-06",
               "summary": "- 로켓랩, 8월 11일 실적에서 Neutron 진척과 발사 일정이 핵심- Electron, 발사 횟수와 건당 단가를 함께 확인해야 수익성 판단 가능- 하반기 발사 계획과 정부·방위 계약 확대 여부가 실적 신뢰도 좌우",
               "pages": "5",
-              "secureId": "eqlzmqgmqlmlmmkgcgxegem",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlzmqgmqlmlmmkgcgxegem.pdf",
+              "secureId": "eqlzmqgmqlmlmmkgcgxeggc",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlzmqgmqlmlmmkgcgxeggc.pdf",
               "opinion": null
             },
             {
@@ -39424,8 +39708,8 @@ window.TEAM2_DATA = {
               "date": "2026-06-30",
               "summary": "- 주가 한 달간 40% 조정. 이리디움 인수를 통해 발사체-위성 제작-위성 통신의 End-to-End 사업 모델 구축 및 안정적 반복 매출과 현금흐름 확 보. 역대 최대 규모 M&A로 인한 레버리지 상승으로 주식 발행 가능성 존재하지만, 우주 사업 내 핵심 역량 강화 긍정적- 저궤도 위성 통신 사업자 이리디움 커뮤니케이션을 주당 54달러(현금 27 달러+주식 27달러, 26일 종가 대비 프리미엄 24%)+순부채 23억달러를 포 함하여 80억달러 인수(EV/매출(25년) 9.2배). 주주 및 규제당국 승인을 거 쳐 27년 중반 인수 완료 목표. 로켓랩은 이리디움 인수로 발사 및 위성 제 조에서 위성 통신 운영으로 확장. 우주 통합 End-to-End 사업 모델 구축- [이리디움] 세계 최초 저궤도 위성 통신 서비스 상용화 기업으로 66개 운 영 위성을 기반으로 글로벌 통신 서비스 제공. IoT, 음성, 브로드밴드, 정 부·국방 통신 등 다양한 서비스 운영. D2D와 PNT 서비스를 성장 동력으 로 강화. 미국 정부가 주요 고객이며 가입자 255만명 보유. 25년 매출 8.71억달러, OEBITDA 마진 57%, FCF 1.7억달러 기록",
               "pages": "8",
-              "secureId": "eqlglcxxeklxqeqgcgxegem",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlglcxxeklxqeqgcgxegem.pdf",
+              "secureId": "eqlglcxxeklxqeqgcgxeggc",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlglcxxeklxqeqgcgxeggc.pdf",
               "opinion": null
             },
             {
@@ -39435,8 +39719,8 @@ window.TEAM2_DATA = {
               "date": "2026-05-13",
               "summary": "- 어닝 서프라이즈 및 사상 최대 수주잔고(22억 달러) 달성으로 입증된 압도적 성장세- 공격적 M&A와 수직계열화를 통한 '종합 우주 인프라 기업'으로의 체질 개선 가속화- SpaceX의 유일한 민간 대항마라는 희소성과 Neutron이 정당화하는 프리미엄",
               "pages": "5",
-              "secureId": "eqqlxgklqzkiimlgcgxegem",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqqlxgklqzkiimlgcgxegem.pdf",
+              "secureId": "eqqlxgklqzkiimlgcgxeggc",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqqlxgklqzkiimlgcgxeggc.pdf",
               "opinion": null
             }
           ],
@@ -39865,7 +40149,7 @@ window.TEAM2_DATA = {
           {
             "item": "거래량 마름",
             "status": "미충족",
-            "evidence": "최근 5일 거래량 = 20일 평균의 1.49배 · 기준 0.7 이하"
+            "evidence": "최근 5일 거래량 = 20일 평균의 1.5배 · 기준 0.7 이하"
           },
           {
             "item": "돌파 거래량",
@@ -39912,7 +40196,7 @@ window.TEAM2_DATA = {
           {
             "item": "S 수급",
             "status": "미충족",
-            "evidence": "최근 5일 거래량 1.49배(20일 평균 대비) · 오늘 거래대금 1.63배(상승일) · 상장주식 632M주(한국투자증권) · 유통주식은 확인 불가"
+            "evidence": "최근 5일 거래량 1.5배(20일 평균 대비) · 오늘 거래대금 1.63배(상승일) · 상장주식 632M주(한국투자증권) · 유통주식은 확인 불가"
           },
           {
             "item": "L 주도주",
@@ -40446,7 +40730,7 @@ window.TEAM2_DATA = {
       "nameKo": "액손 엔터프라이즈",
       "nameEn": "AXON ENTERPRISE INC",
       "detail": {
-        "fetchedAt": "2026-12-19",
+        "fetchedAt": "2026-12-20",
         "nameKo": "액손 엔터프라이즈",
         "nameEn": "AXON ENTERPRISE INC",
         "infomaxCode": "NAS:AXON",
@@ -41131,7 +41415,7 @@ window.TEAM2_DATA = {
           {
             "item": "돌파 거래량",
             "status": "충족",
-            "evidence": "2026-12-18 돌파봉 거래량 = 20일 평균의 2.17배 · 기준 2배"
+            "evidence": "2026-12-18 돌파봉 거래량 = 20일 평균의 2.18배 · 기준 2배"
           },
           {
             "item": "피벗 거리",
@@ -41196,21 +41480,21 @@ window.TEAM2_DATA = {
     },
     {
       "ticker": "RDDT",
-      "price": 107.83999633789062,
+      "price": 107.84,
       "marketCap": "18.89B",
       "sector": "Communication Services",
       "industry": "Internet Content & Information",
       "rs": {
         "m1": {
-          "v": 0.1488793299360712,
+          "v": 0.14887937068050255,
           "pct": 94.27412082957619
         },
         "m3": {
-          "v": -0.20859258956119242,
+          "v": -0.2085925655819536,
           "pct": 6.176735798016231
         },
         "m6": {
-          "v": -0.3002490133334923,
+          "v": -0.30024899223596185,
           "pct": 7.078449053201082
         }
       },
@@ -41321,7 +41605,7 @@ window.TEAM2_DATA = {
       "nameKo": "레딧",
       "nameEn": "REDDIT INC",
       "detail": {
-        "fetchedAt": "2026-12-19",
+        "fetchedAt": "2026-12-20",
         "nameKo": "레딧",
         "nameEn": "REDDIT INC",
         "infomaxCode": "NYS:RDDT",
@@ -41625,8 +41909,8 @@ window.TEAM2_DATA = {
               "date": "2026-10-29",
               "summary": "- 투자의견은 중립을 유지(확신도 중간)- 매출은 8.95억달러로 컨센서스를 2.3% 상회했지만 증가율은 다섯 분기 연속 둔화- 4분기 가이던스는 열두 건의 가이던스 이력에서 처음으로 컨센서스를 밑돌음",
               "pages": "10",
-              "secureId": "eqmizxxmxgqqemzgcgxegem",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmizxxmxgqqemzgcgxegem.pdf",
+              "secureId": "eqmizxxmxgqqemzgcgxeggc",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmizxxmxgqqemzgcgxeggc.pdf",
               "opinion": null
             },
             {
@@ -41636,8 +41920,8 @@ window.TEAM2_DATA = {
               "date": "2026-10-21",
               "summary": "- 10월 30일, 레딧의 성장 레벨이 바뀌는 첫 분기- 성장률은 내려가고 마진은 올라가는 교차 구간- 기대치는 낮아져 있고, 옵션시장은 양방향을 열어뒀다",
               "pages": "5",
-              "secureId": "eqmgzkiegeqllmzgcgxegem",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmgzkiegeqllmzgcgxegem.pdf",
+              "secureId": "eqmgzkiegeqllmzgcgxeggc",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmgzkiegeqllmzgcgxeggc.pdf",
               "opinion": null
             },
             {
@@ -41647,8 +41931,8 @@ window.TEAM2_DATA = {
               "date": "2026-08-14",
               "summary": "- 레딧 S&P500 편입 확정, 주가 급등- 성장률 둔화 지속, 3분기 가이던스는 48%로 낮아져- 자사주 매입 확대로 희석 사실상 중단, 현금여력 견조",
               "pages": "5",
-              "secureId": "eqlqcccliimmgmggcgxegem",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlqcccliimmgmggcgxegem.pdf",
+              "secureId": "eqlqcccliimmgmggcgxeggc",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlqcccliimmgmggcgxeggc.pdf",
               "opinion": null
             },
             {
@@ -41658,8 +41942,8 @@ window.TEAM2_DATA = {
               "date": "2026-05-06",
               "summary": "- 2026년 1분기 실적발표 익일 주가 13% 상승. 7개 분기 연속 매출 60% 이상 성장. 광고단가(P) 고성장했으나 미국 유저 성장이 관건. 연초 Agentic AI 발 업종 조정에 주가는 부진했으나, 미국 유저 성장 회복 및 데이터 라이선싱 사업의 매출확대 확인될 시 주가 반등 지속 가능 전망- 1Q26 매출액 6억 6,300만달러(+69%, 이하 YoY), GAAP EPS 1.01달러 (+74%)로 컨센서스 대비 각각 9%, 80% 상회. 광고 매출 6억 2,500만달 러(+74%). 퍼포먼스 광고 비중 60% 상회, Reddit Max Campaigns(AI 기 반 광고 자동화 플랫폼)를 통해 주요 소셜플랫폼 중 가장 빠른 성장률 기 록- DAU 글로벌 1억 2,680만명(+17%). 미국 5,350만명(+7%), 미국외 7,330 만명(+26%)으로 해외에서 빠른 증가세. 다만 광고수익 핵심 동인인 미국 DAU 전분기대비 1% 증가에 그쳤음. ARPU는 글로벌 5.23$(+44%), 미국 9.8$(+57%), 미국외 1.9$(+39%)로 외형보다 수익성이 빠르게 개선.",
               "pages": "4",
-              "secureId": "eqqlcgeclmikgzkgcgxegem",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqqlcgeclmikgzkgcgxegem.pdf",
+              "secureId": "eqqlcgeclmikgzkgcgxeggc",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqqlcgeclmikgzkgcgxeggc.pdf",
               "opinion": null
             }
           ],
@@ -42283,7 +42567,7 @@ window.TEAM2_DATA = {
       "nameKo": "옥타",
       "nameEn": "OKTA INC",
       "detail": {
-        "fetchedAt": "2026-12-19",
+        "fetchedAt": "2026-12-20",
         "nameKo": "옥타",
         "nameEn": "OKTA INC",
         "infomaxCode": "NAS:OKTA",
@@ -42369,6 +42653,18 @@ window.TEAM2_DATA = {
           "ticker": "OKTA",
           "items": [
             {
+              "title": "Okta, Inc. Appoints Padmanabhan Srinivasan to Board of Directors and Amends Bylaws",
+              "url": "https://www.nasdaq.com/articles/okta-inc-appoints-padmanabhan-srinivasan-board-directors-and-amends-bylaws",
+              "date": "2026-12-18",
+              "desc": "On December 17, 2026, the Board of Directors of Okta, Inc. expanded the size of the Board from seven to eight directors and appointed Padmanabhan Srinivasan as an independent director and Class II director to serve until the Company&rsquo;s 2028 Annual Meeting of Stockholders. Mr",
+              "publisher": "Fintel",
+              "tier1": false,
+              "direct": true,
+              "tickers": [
+                "OKTA"
+              ]
+            },
+            {
               "title": "Okta (OKTA) Just Overtook the 50-Day Moving Average",
               "url": "https://www.nasdaq.com/articles/okta-okta-just-overtook-50-day-moving-average",
               "date": "2026-12-16",
@@ -42419,37 +42715,10 @@ window.TEAM2_DATA = {
               "tickers": [
                 "OKTA"
               ]
-            },
-            {
-              "title": "Why Okta Stock Rallied on Tuesday",
-              "url": "https://www.nasdaq.com/articles/why-okta-stock-rallied-tuesday",
-              "date": "2026-12-08",
-              "desc": "Key PointsCybersecurity stocks continue to rally after last week's urgent warning from the NSA.",
-              "publisher": "The Motley Fool",
-              "tier1": false,
-              "direct": true,
-              "tickers": [
-                "OKTA",
-                "OKTA"
-              ]
-            },
-            {
-              "title": "Datadog vs. Okta: Which Tech Stock Is a Better Buy for 2027?",
-              "url": "https://www.nasdaq.com/articles/datadog-vs-okta-which-tech-stock-better-buy-2027",
-              "date": "2026-12-08",
-              "desc": "Key PointsDatadog provides a comprehensive cloud observability platform and is sustaining high revenue growth and positive GAAP earnings.",
-              "publisher": "The Motley Fool",
-              "tier1": false,
-              "direct": true,
-              "tickers": [
-                "DDOG",
-                "DDOG",
-                "OKTA"
-              ]
             }
           ],
-          "directCount": 6,
-          "total": 6,
+          "directCount": 5,
+          "total": 5,
           "note": "Nasdaq RSS · <nasdaq:tickers> 3개 이하만. 제목에 종목명이 없는 항목은 동종업계 언급일 수 있어 \"관련\"으로 표시합니다. 발행처가 Zacks·Motley Fool 등 애그리게이터일 수 있으니 원문 링크로 확인하세요."
         },
         "filings": [
@@ -42566,8 +42835,8 @@ window.TEAM2_DATA = {
               "date": "2026-09-17",
               "summary": "- Okta는 기업용 Identity 보안 플랫폼, 벤더 중립성과 폭넓은 연동 생태계가 강점- 대형 고객 강세와 OIG 중심 신제품 판매 증가로 Q2 호실적 및 cRPO 성장 재가속- AI 에이전트는 초기 대형 계약과 개방형 표준 선점 진행 중, 중장기 성장 동력 기대",
               "pages": "6",
-              "secureId": "eqlmxlzgkgmikeggcgxegem",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlmxlzgkgmikeggcgxegem.pdf",
+              "secureId": "eqlmxlzgkgmikeggcgxeggc",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlmxlzgkgmikeggcgxeggc.pdf",
               "opinion": null
             }
           ],
@@ -43191,7 +43460,7 @@ window.TEAM2_DATA = {
       "nameKo": "로열 캐리비언 크루즈",
       "nameEn": "ROYAL CARIBBEAN GROUP",
       "detail": {
-        "fetchedAt": "2026-12-19",
+        "fetchedAt": "2026-12-20",
         "nameKo": "로열 캐리비언 크루즈",
         "nameEn": "ROYAL CARIBBEAN GROUP",
         "infomaxCode": "NYS:RCL",
@@ -43380,7 +43649,7 @@ window.TEAM2_DATA = {
             }
           ],
           "directCount": 8,
-          "total": 13,
+          "total": 12,
           "note": "Nasdaq RSS · <nasdaq:tickers> 3개 이하만. 제목에 종목명이 없는 항목은 동종업계 언급일 수 있어 \"관련\"으로 표시합니다. 발행처가 Zacks·Motley Fool 등 애그리게이터일 수 있으니 원문 링크로 확인하세요."
         },
         "filings": [
@@ -43495,8 +43764,8 @@ window.TEAM2_DATA = {
               "date": "2026-11-27",
               "summary": "- 여윳돈 200달러가 생기면 1순위 사용처는 여행(27%)이고, 경험소비 합계(64%)가 상품소비 (31%)의 약두배- 직전 실적 발표 이후 27년 항차 신규 예약은 10%대 후반 증가했고, 26·27년 누적 예약 포지션 모두 전년을 웃돌며 가격은 사상 최고- 27년 예상 연료 소비량의 53%를 톤당 약 405달러에 헤지. 3분기 실제 연료 단가(헤지 반영 후)가 톤당 778달러로 전년(694달러)보다 높아진 상황에서 연료비의 절반 이상을 현재 가격의 절반 수준에 묶어둠",
               "pages": "1",
-              "secureId": "eqmzqimcegezclggcgxegem",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmzqimcegezclggcgxegem.pdf",
+              "secureId": "eqmzqimcegezclggcgxeggc",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmzqimcegezclggcgxeggc.pdf",
               "opinion": null
             },
             {
@@ -43506,8 +43775,8 @@ window.TEAM2_DATA = {
               "date": "2026-11-12",
               "summary": "- 크루즈, 전용 목적지(프라이빗 아일랜드), 육상 휴가를 아우르는 글로벌 휴가 기업- 100% 자회사인 로열캐리비안·셀러브리티·실버시 3개 브랜드와 TUI 크루즈 합작법인 지분 50%를 통해 약 70척의 선박으로 7대륙 1,000여 개 목적지 운항- 대중형(로열캐리비안)·프리미엄(셀러브리티)·럭셔리(실버시)로 가격대별 포트폴리오 구성. 고객의 약 절반이 재방문·40%가 로열티 회원. 브랜드간 등급·포인트 연동해 재구매 유도",
               "pages": "1",
-              "secureId": "eqmkkxizqkxcxiggcgxegem",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmkkxizqkxcxiggcgxegem.pdf",
+              "secureId": "eqmkkxizqkxcxiggcgxeggc",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmkkxizqkxcxiggcgxeggc.pdf",
               "opinion": null
             },
             {
@@ -43517,8 +43786,8 @@ window.TEAM2_DATA = {
               "date": "2026-10-29",
               "summary": "- 카니발(CCL)에 이어 견조한 수요 확인. 다가오는 Wave 시즌(연중 최대 예약 성수기로, 1~3월)을 거치며 주요 역풍은 27년에 걸쳐 완화될 전망- 매출 5,591백만달러(+8.8%YoY, 이하 전년대비), 조정 EPS 6.57달러 (+14.3%)로 각각 컨센서스 대비 -0.3%, +3.3%. Net Yield +0.6%(cc)로 가이던스를 60bp 상회, 유럽·카리브해 출항 임박 수요와 선내 매출 (+13.6%) 호조가 배경.- 카리브해 올인클루시브 리조트 업체 Sandals & Beaches 지분 50%를 약 30억달러에 인수. 고객 연간 휴가 지출 중 접근 비중을 20~25%→50%로 확대 전략(고객의 약 30%가 최근 2년 내 카리브해 올인클루시브 리조트 이용). 27년 초 거래 완료 예정",
               "pages": "4",
-              "secureId": "eqmigglqecmmmkcgcgxegem",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmigglqecmmmkcgcgxegem.pdf",
+              "secureId": "eqmigglqecmmmkcgcgxeggc",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmigglqecmmmkcgcgxeggc.pdf",
               "opinion": null
             },
             {
@@ -43528,8 +43797,8 @@ window.TEAM2_DATA = {
               "date": "2026-02-02",
               "summary": "- 로열 캐리비언 크루즈는 세계 2위의 크루즈 운영사- FY4Q25 실적은 견조한 수요와 비용 효율화가 맞물려 시장 기대치를 상회- 높은 사전 예약률과 공급 및 수익성 동반 상승에 기반한 구조적 이익 성장을 전망",
               "pages": "5",
-              "secureId": "eqxmmmcimeqlkeggcgxegem",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqxmmmcimeqlkeggcgxegem.pdf",
+              "secureId": "eqxmmmcimeqlkeggcgxeggc",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqxmmmcimeqlkeggcgxeggc.pdf",
               "opinion": null
             }
           ],
@@ -44153,7 +44422,7 @@ window.TEAM2_DATA = {
       "nameKo": "탈런 에너지",
       "nameEn": "TALEN ENERGY CORPORATION",
       "detail": {
-        "fetchedAt": "2026-12-19",
+        "fetchedAt": "2026-12-20",
         "nameKo": "탈런 에너지",
         "nameEn": "TALEN ENERGY CORPORATION",
         "infomaxCode": "NAS:TLN",
@@ -44826,7 +45095,7 @@ window.TEAM2_DATA = {
           {
             "item": "돌파 거래량",
             "status": "충족",
-            "evidence": "2026-12-18 돌파봉 거래량 = 20일 평균의 2.68배 · 기준 2배"
+            "evidence": "2026-12-18 돌파봉 거래량 = 20일 평균의 2.69배 · 기준 2배"
           },
           {
             "item": "피벗 거리",
@@ -44891,21 +45160,21 @@ window.TEAM2_DATA = {
     },
     {
       "ticker": "AKAM",
-      "price": 119.16999816894531,
+      "price": 119.17,
       "marketCap": "15.92B",
       "sector": "Technology",
       "industry": "Software - Infrastructure",
       "rs": {
         "m1": {
-          "v": 0.24847943352846114,
+          "v": 0.24847945349416506,
           "pct": 97.97114517583408
         },
         "m3": {
-          "v": 0.16461916383381578,
+          "v": 0.16461918041795334,
           "pct": 69.11632100991885
         },
         "m6": {
-          "v": 0.08660241544320663,
+          "v": 0.08660243093305268,
           "pct": 57.48422001803426
         }
       },
@@ -45016,7 +45285,7 @@ window.TEAM2_DATA = {
       "nameKo": "아카마이 테크놀로지",
       "nameEn": "AKAMAI TECHNOLOGIES",
       "detail": {
-        "fetchedAt": "2026-12-19",
+        "fetchedAt": "2026-12-20",
         "nameKo": "아카마이 테크놀로지",
         "nameEn": "AKAMAI TECHNOLOGIES",
         "infomaxCode": "NAS:AKAM",
@@ -45333,8 +45602,8 @@ window.TEAM2_DATA = {
               "date": "2026-04-07",
               "summary": "- Akamai는 CDN 사업자에서 보안·분산클라우드 사업자로 체질을 바꾸는 구간에 있음- 핵심은 Akamai를 더 이상 성숙한 CDN 사업자로만 볼 수 없다는 점- 당장 이익을 좌우하는 축은 여전히 보안과 클라우드 인프라 서비스이지만, 주가 재평가의 방향은 엣지 네트워크의 AI 컴퓨트화에 있 음",
               "pages": "2",
-              "secureId": "eqqzzemqxqiqgmzgcgxegem",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqqzzemqxqiqgmzgcgxegem.pdf",
+              "secureId": "eqqzzemqxqiqgmzgcgxeggc",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqqzzemqxqiqgmzgcgxeggc.pdf",
               "opinion": null
             }
           ],
@@ -45763,12 +46032,12 @@ window.TEAM2_DATA = {
           {
             "item": "거래량 마름",
             "status": "미충족",
-            "evidence": "최근 5일 거래량 = 20일 평균의 0.99배 (보통) · 기준 0.7 이하"
+            "evidence": "최근 5일 거래량 = 20일 평균의 1배 (보통) · 기준 0.7 이하"
           },
           {
             "item": "돌파 거래량",
             "status": "미충족",
-            "evidence": "2026-12-18 돌파봉 거래량 = 20일 평균의 1.4배 · 기준 2배"
+            "evidence": "2026-12-18 돌파봉 거래량 = 20일 평균의 1.43배 · 기준 2배"
           },
           {
             "item": "피벗 거리",
@@ -45810,7 +46079,7 @@ window.TEAM2_DATA = {
           {
             "item": "S 수급",
             "status": "미충족",
-            "evidence": "최근 5일 거래량 0.99배(20일 평균 대비) · 오늘 거래대금 1.6배(상승일) · 상장주식 144M주(한국투자증권) · 유통주식은 확인 불가"
+            "evidence": "최근 5일 거래량 1배(20일 평균 대비) · 오늘 거래대금 1.6배(상승일) · 상장주식 144M주(한국투자증권) · 유통주식은 확인 불가"
           },
           {
             "item": "L 주도주",
@@ -45958,7 +46227,7 @@ window.TEAM2_DATA = {
       "nameKo": "뉴코",
       "nameEn": "NUCOR CORP",
       "detail": {
-        "fetchedAt": "2026-12-19",
+        "fetchedAt": "2026-12-20",
         "nameKo": "뉴코",
         "nameEn": "NUCOR CORP",
         "infomaxCode": "NYS:NUE",
@@ -46262,8 +46531,8 @@ window.TEAM2_DATA = {
               "date": "2026-08-26",
               "summary": "- 미국 내 타이트한 철강 수급으로 역대 최고 출하 기록- 3Q26에도 ASP 상승과 판매 증가 지속될 것- 수요 회복 국면 속 생산 능력 확보 긍정적",
               "pages": "4",
-              "secureId": "eqlqxmggxlleqmxgcgxegem",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlqxmggxlleqmxgcgxegem.pdf",
+              "secureId": "eqlqxmggxlleqmxgcgxeggc",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlqxmggxlleqmxgcgxeggc.pdf",
               "opinion": null
             },
             {
@@ -46273,8 +46542,8 @@ window.TEAM2_DATA = {
               "date": "2026-07-29",
               "summary": "- 전기로(EAF) 기반 미국 최대 철강 생산업체- 2Q26 철강 밀(Steel Mill) 출하량 710만톤으로 2개 분기 연속 사상 최대- 3분기 증익 가이던스 제시, 26년 출하량 기존 가이던스(+5~10%) 상단 전망",
               "pages": "3",
-              "secureId": "eqlzicgemqllzelgcgxegem",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlzicgemqllzelgcgxegem.pdf",
+              "secureId": "eqlzicgemqllzelgcgxeggc",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlzicgemqllzelgcgxeggc.pdf",
               "opinion": null
             },
             {
@@ -46284,8 +46553,8 @@ window.TEAM2_DATA = {
               "date": "2026-04-30",
               "summary": "- 미국 최대 철강 생산업체, 전기로(EAF) 기반 친환경 공정- 1Q26 철강 밀 출하량 700만톤으로 역대 최고치 달성- 웨스트버지니아 신규 강판 공장 커미셔닝 진행중, 27년 생산 본격화 예정",
               "pages": "4",
-              "secureId": "eqqqlzlzeczkeligcgxegem",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqqqlzlzeczkeligcgxegem.pdf",
+              "secureId": "eqqqlzlzeczkeligcgxeggc",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqqqlzlzeczkeligcgxeggc.pdf",
               "opinion": null
             },
             {
@@ -46295,8 +46564,8 @@ window.TEAM2_DATA = {
               "date": "2026-03-16",
               "summary": "- 4Q25 계절적 비수기와 정기 보수에 따른 판매량 감소- 1Q26 ASP 상승과 판매 확대로 판재 중심의 실적 회복 전망- 올해 판매 5% 증가, 주주환원 규모 확대 가능성 높아",
               "pages": "4",
-              "secureId": "eqqiilzzzeckmeqgcgxegem",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqqiilzzzeckmeqgcgxegem.pdf",
+              "secureId": "eqqiilzzzeckmeqgcgxeggc",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqqiilzzzeckmeqgcgxeggc.pdf",
               "opinion": null
             },
             {
@@ -46306,8 +46575,8 @@ window.TEAM2_DATA = {
               "date": "2025-12-23",
               "summary": "- 철강 수입 감소와 견조한 내수로 안정적인 3Q25 영업실적 달성- 4분기 수요는 견조하겠지만 비수기 영향으로 판매 감소 부정적- 데이터센터향 중장기 수요 호조와 적극적인 주주환원정책 긍정적",
               "pages": "4",
-              "secureId": "eqxxkkeklkiixzqgcgxegem",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqxxkkeklkiixzqgcgxegem.pdf",
+              "secureId": "eqxxkkeklkiixzqgcgxeggc",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqxxkkeklkiixzqgcgxeggc.pdf",
               "opinion": null
             }
           ],
@@ -46896,7 +47165,7 @@ window.TEAM2_DATA = {
       "nameKo": "루브릭",
       "nameEn": "RUBRIK INC",
       "detail": {
-        "fetchedAt": "2026-12-19",
+        "fetchedAt": "2026-12-20",
         "nameKo": "루브릭",
         "nameEn": "RUBRIK INC",
         "infomaxCode": "NYS:RBRK",
@@ -46913,6 +47182,21 @@ window.TEAM2_DATA = {
             "netIncome": "NetIncomeLoss"
           },
           "quarters": [
+            {
+              "periodStart": "2026-08-01",
+              "periodEnd": "2026-10-31",
+              "derived": false,
+              "revenue": 461514000,
+              "profit": -58409000,
+              "netIncome": -48674000,
+              "margin": -12.7,
+              "yoy": {
+                "revenue": 31.8,
+                "profit": 22.6,
+                "netIncome": 23.7,
+                "priorEnd": "2025-10-31"
+              }
+            },
             {
               "periodStart": "2026-05-01",
               "periodEnd": "2026-07-31",
@@ -46956,21 +47240,6 @@ window.TEAM2_DATA = {
                 "profit": 29.1,
                 "netIncome": -74.8,
                 "priorEnd": "2025-01-31"
-              }
-            },
-            {
-              "periodStart": "2025-08-01",
-              "periodEnd": "2025-10-31",
-              "derived": false,
-              "revenue": 350166000,
-              "profit": -75483000,
-              "netIncome": -63829000,
-              "margin": -21.6,
-              "yoy": {
-                "revenue": 48.3,
-                "profit": 39.5,
-                "netIncome": 51.2,
-                "priorEnd": "2024-10-31"
               }
             }
           ],
@@ -47802,7 +48071,7 @@ window.TEAM2_DATA = {
       "nameKo": "다든 레스토랑",
       "nameEn": "DARDEN RESTAURANTS INC",
       "detail": {
-        "fetchedAt": "2026-12-19",
+        "fetchedAt": "2026-12-20",
         "nameKo": "다든 레스토랑",
         "nameEn": "DARDEN RESTAURANTS INC",
         "infomaxCode": "NYS:DRI",
@@ -47887,6 +48156,19 @@ window.TEAM2_DATA = {
           "ok": true,
           "ticker": "DRI",
           "items": [
+            {
+              "title": "Darden's Q2 2027 Earnings Call: What to Know",
+              "url": "https://www.nasdaq.com/articles/dardens-q2-2027-earnings-call-what-know",
+              "date": "2026-12-19",
+              "desc": "Key PointsProduce and distribution disruptions added over $10 million in second-quarter costs.",
+              "publisher": "The Motley Fool",
+              "tier1": false,
+              "direct": true,
+              "tickers": [
+                "DRI",
+                "DRI"
+              ]
+            },
             {
               "title": "Darden (DRI) Q2 2027 Earnings Call Transcript",
               "url": "https://www.nasdaq.com/articles/darden-dri-q2-2027-earnings-call-transcript",
@@ -47973,23 +48255,10 @@ window.TEAM2_DATA = {
               "tickers": [
                 "DRI"
               ]
-            },
-            {
-              "title": "Darden Restaurants (DRI) Misses Q2 Earnings Estimates",
-              "url": "https://www.nasdaq.com/articles/darden-restaurants-dri-misses-q2-earnings-estimates",
-              "date": "2026-12-18",
-              "desc": "Darden Restaurants (DRI) delivered earnings and revenue surprises of -2.21% and +0.37%, respectively, for the quarter ended November 2026. Do the numbers hold clues to what lies ahead for the stock?",
-              "publisher": "Zacks",
-              "tier1": false,
-              "direct": true,
-              "tickers": [
-                "DRI",
-                "KRUS"
-              ]
             }
           ],
           "directCount": 10,
-          "total": 11,
+          "total": 10,
           "note": "Nasdaq RSS · <nasdaq:tickers> 3개 이하만. 제목에 종목명이 없는 항목은 동종업계 언급일 수 있어 \"관련\"으로 표시합니다. 발행처가 Zacks·Motley Fool 등 애그리게이터일 수 있으니 원문 링크로 확인하세요."
         },
         "filings": [
@@ -48102,8 +48371,8 @@ window.TEAM2_DATA = {
               "date": "2026-01-20",
               "summary": "- FY2Q26 다든레스토랑은 매출액 31.02억달러(+7.3% YoY)를 기록, 시장 기대치를 상회하는 탑라인을 달성했다- FY2Q26 견조한 매출액 성장률에도 불구, 역사적으로 높은 소고기 가격이 지속되며 OG를 제외한 전 부문 마진이 둔화되었다- 다든레스토랑의 12M Fwd P/E는 20.2x로, 동종업체평균(28.9x) 대비 낮은 밸류에이션 프리미엄 구간을 형성하고 있다",
               "pages": "7",
-              "secureId": "eqxllxgzlmgqzkggcgxegem",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqxllxgzlmgqzkggcgxegem.pdf",
+              "secureId": "eqxllxgzlmgqzkggcgxeggc",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqxllxgzlmgqzkggcgxeggc.pdf",
               "opinion": null
             }
           ],
@@ -48578,21 +48847,21 @@ window.TEAM2_DATA = {
     },
     {
       "ticker": "SSNC",
-      "price": 82.2699966430664,
+      "price": 82.27,
       "marketCap": "17.55B",
       "sector": "Technology",
       "industry": "Software - Application",
       "rs": {
         "m1": {
-          "v": 0.055499575819417675,
+          "v": 0.055499620966533596,
           "pct": 84.5356176735798
         },
         "m3": {
-          "v": 0.13731485997530282,
+          "v": 0.13731490290244613,
           "pct": 63.52569882777277
         },
         "m6": {
-          "v": 0.4142513423397941,
+          "v": 0.4142513968443713,
           "pct": 91.02795311091073
         }
       },
@@ -48619,14 +48888,14 @@ window.TEAM2_DATA = {
       "ret1m": 10.64,
       "ret3m": 5.2,
       "ret6m": 33.58,
-      "maxRise1m": 13.78,
+      "maxRise1m": 13.79,
       "maxRise3m": 22.51,
       "maxRise6m": 45.59,
       "ret1d": 5.7,
       "ret5d": 8.71,
       "dollarVolM": 764.1,
       "brk60d": false,
-      "clsPos": 81.85,
+      "clsPos": 81.76,
       "targetStatus": false,
       "est": {
         "cyCur": 7.13914,
@@ -48703,7 +48972,7 @@ window.TEAM2_DATA = {
       "nameKo": "SS&C 테크놀로지스 홀딩스",
       "nameEn": "SS&C TECHNOLOGIES HOLDINGS INC",
       "detail": {
-        "fetchedAt": "2026-12-19",
+        "fetchedAt": "2026-12-20",
         "nameKo": "SS&C 테크놀로지스 홀딩스",
         "nameEn": "SS&C TECHNOLOGIES HOLDINGS INC",
         "infomaxCode": "NAS:SSNC",
@@ -49371,21 +49640,21 @@ window.TEAM2_DATA = {
     },
     {
       "ticker": "TWST",
-      "price": 130.3800048828125,
+      "price": 130.38,
       "marketCap": "7.90B",
       "sector": "Healthcare",
       "industry": "Diagnostics & Research",
       "rs": {
         "m1": {
-          "v": 0.11712760245857998,
+          "v": 0.11712755871362043,
           "pct": 92.380522993688
         },
         "m3": {
-          "v": -0.20624994711178124,
+          "v": -0.2062499736444799,
           "pct": 6.357078449053201
         },
         "m6": {
-          "v": 0.34578307480705567,
+          "v": 0.3457830273458131,
           "pct": 87.15058611361587
         }
       },
@@ -49496,7 +49765,7 @@ window.TEAM2_DATA = {
       "nameKo": "트위스트 바이오사이언스",
       "nameEn": "TWIST BIOSCIENCE CORPORATION",
       "detail": {
-        "fetchedAt": "2026-12-19",
+        "fetchedAt": "2026-12-20",
         "nameKo": "트위스트 바이오사이언스",
         "nameEn": "TWIST BIOSCIENCE CORPORATION",
         "infomaxCode": "NAS:TWST",
@@ -50103,11 +50372,11 @@ window.TEAM2_DATA = {
         "grade": "C",
         "asOf": "2026-12-18",
         "pivot": 178.53,
-        "stop": 168.29,
-        "adrPct": 7.86,
+        "stop": 168.26,
+        "adrPct": 7.88,
         "distToPivotPct": -26.97,
-        "distToPivotAdr": -3.43,
-        "riskPerSharePct": 5.74,
+        "distToPivotAdr": -3.42,
+        "riskPerSharePct": 5.75,
         "extensionAdr": 1.98,
         "breakDate": null,
         "metrics": {
@@ -50154,7 +50423,7 @@ window.TEAM2_DATA = {
           {
             "item": "깊이",
             "status": "충족",
-            "evidence": "베이스 깊이 47.5% · ADR 7.86%의 6배 · 선행 상승의 절반 61%"
+            "evidence": "베이스 깊이 47.5% · ADR 7.88%의 6배 · 선행 상승의 절반 61%"
           },
           {
             "item": "이평선 위",
@@ -50174,12 +50443,12 @@ window.TEAM2_DATA = {
           {
             "item": "피벗 거리",
             "status": "미충족",
-            "evidence": "피벗 178.53까지 -26.97% (-3.43 ADR) · 기준 1 ADR 이내"
+            "evidence": "피벗 178.53까지 -26.97% (-3.42 ADR) · 기준 1 ADR 이내"
           },
           {
             "item": "손절 폭",
             "status": "충족",
-            "evidence": "예비 손절 폭 5.74% · ADR 7.86%"
+            "evidence": "예비 손절 폭 5.75% · ADR 7.88%"
           },
           {
             "item": "10일선 이격",
@@ -50234,21 +50503,21 @@ window.TEAM2_DATA = {
     },
     {
       "ticker": "CBRS",
-      "price": 142.52000427246094,
+      "price": 142.52,
       "marketCap": "31.01B",
       "sector": "Technology",
       "industry": "Semiconductors",
       "rs": {
         "m1": {
-          "v": 0.5879718589555658,
+          "v": 0.5879718098242298,
           "pct": 99.59422903516682
         },
         "m3": {
-          "v": -0.2242509918237537,
+          "v": -0.22425101252265806,
           "pct": 5.365193868349865
         },
         "m6": {
-          "v": -0.2766318200577678,
+          "v": -0.27663183939017016,
           "pct": 8.250676284941388
         }
       },
@@ -50275,7 +50544,7 @@ window.TEAM2_DATA = {
       "ret1m": 63.89,
       "ret3m": -30.95,
       "ret6m": -35.51,
-      "maxRise1m": 79.22,
+      "maxRise1m": 79.21,
       "maxRise3m": 174.92,
       "maxRise6m": 241.25,
       "ret1d": 0.72,
@@ -50766,7 +51035,7 @@ window.TEAM2_DATA = {
       "nameKo": "세레브라스 시스템스",
       "nameEn": "CEREBRAS SYSTEMS INC",
       "detail": {
-        "fetchedAt": "2026-12-19",
+        "fetchedAt": "2026-12-20",
         "nameKo": "세레브라스 시스템스",
         "nameEn": "CEREBRAS SYSTEMS INC",
         "infomaxCode": "NAS:CBRS",
@@ -50892,20 +51161,6 @@ window.TEAM2_DATA = {
               ]
             },
             {
-              "title": "Cerebras Stock Surges on Nvidia Deal. Is It Too Late to Buy the Stock?",
-              "url": "https://www.nasdaq.com/articles/cerebras-stock-surges-nvidia-deal-it-too-late-buy-stock",
-              "date": "2026-12-01",
-              "desc": "Key PointsCerebras' partnership with Nvidia should be a nice growth driver for the stock.",
-              "publisher": "The Motley Fool",
-              "tier1": false,
-              "direct": true,
-              "tickers": [
-                "CBRS",
-                "CBRS",
-                "NVDA"
-              ]
-            },
-            {
               "title": "2 AI Infrastructure Stocks That Could Help Make You a Fortune",
               "url": "https://www.nasdaq.com/articles/2-ai-infrastructure-stocks-could-help-make-you-fortune",
               "date": "2026-12-04",
@@ -50920,8 +51175,8 @@ window.TEAM2_DATA = {
               ]
             }
           ],
-          "directCount": 4,
-          "total": 5,
+          "directCount": 3,
+          "total": 4,
           "note": "Nasdaq RSS · <nasdaq:tickers> 3개 이하만. 제목에 종목명이 없는 항목은 동종업계 언급일 수 있어 \"관련\"으로 표시합니다. 발행처가 Zacks·Motley Fool 등 애그리게이터일 수 있으니 원문 링크로 확인하세요."
         },
         "filings": [
@@ -51002,8 +51257,8 @@ window.TEAM2_DATA = {
               "date": "2026-06-24",
               "summary": "- 세레브라스는 WSE(Wafer Scale Engine)을 설계하는 팹리스 업체. 일반적 인 반도체 칩이 300mm 웨이퍼 위에 다수의 다이(Die)를 형성한 후 이를 잘라내어 개별적으로 패키징 하는 것과 다르게, WSE는 웨이퍼 전체를 하나 의 거대한 컴퓨팅 패브릭으로 활용. 수율 문제는 양품 코어만 활성화하고 결 함 코어를 우회하는 라우팅 방식으로 극복. TSMC의 N5 공정으로 제조되며, HBM을 사용하는 대신 칩 면적의 50% 수준을 SRAM으로 배정해 칩 당 44GB의 SRAM 용량과 21PB/s의 대역폭을 제공. 또한 WSE-3을 전력, 냉 각 장비와 결합한 CS-3 랙시스템의 형태로 판매.- 코어 기준 1분기 매출 1.91억달러(+92% yoy), GPM 46.5%, OPM -2%를 기록하며 컨센을 상회. 하드웨어 매출은 1.12억달러(+60% yoy), 클라우드/ 서비스 매출은 7,980만달러(+167% yoy)를 기록. 가이던스는 2분기 코어 매출액 1.94억달러(+88% yoy), 연간 코어 매출액 8.6억달러를 제시- 세레브라스는 일반적인 AI 가속기와 달리 SRAM 용량 한계로 인해 모델 파 라미터를 MemoryX라는 외부 메모리 계층에 저장하는 방식을 채택. 사측 은 WSE/CS-3을 학습과 추론이 모두 가능한 웨이퍼 스케일 시스템으로 포 지셔닝 중이나, 외부 메모리 계층에 의존하는 데에 반해 칩 외부 시스템 I/O 대역폭은 CS-3 1대 기준 150GB/s 수준으로 아직까지 대형 모델이나 대규 모 컨텍스트 향으로 사용되기에는 시스템적 한계가 존재. AI Agent 확산으 로 일부 에이전트 루프에서 반복적인 Decode 호출과 메모리 접근 지연시 간의 중요성이 커질수록 WSE의 활용처는 확대될 수 있음. 다만 WSE가 AI 인프라 시장 전반으로 유의미하게 확산되기 위해서는 외부 메모리·시스템 I/O 병목 완화와 소프트웨어 생태계 확장이 필요하다고 판단.",
               "pages": "9",
-              "secureId": "eqlgglgxikmlckmgcgxegem",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlgglgxikmlckmgcgxegem.pdf",
+              "secureId": "eqlgglgxikmlckmgcgxeggc",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlgglgxikmlckmgcgxeggc.pdf",
               "opinion": null
             }
           ],
@@ -51495,21 +51750,21 @@ window.TEAM2_DATA = {
     },
     {
       "ticker": "AVAV",
-      "price": 137.3300018310547,
+      "price": 137.33,
       "marketCap": "6.27B",
       "sector": "Industrials",
       "industry": "Aerospace & Defense",
       "rs": {
         "m1": {
-          "v": 0.3809205186542276,
+          "v": 0.38092049956284396,
           "pct": 99.23354373309287
         },
         "m3": {
-          "v": -0.04855933436341647,
+          "v": -0.04855934591216851,
           "pct": 24.030658250676286
         },
         "m6": {
-          "v": -0.0895686612560843,
+          "v": -0.0895686723486789,
           "pct": 24.932371505861138
         }
       },
@@ -52034,7 +52289,7 @@ window.TEAM2_DATA = {
       "nameKo": "에어로바이런먼트",
       "nameEn": "AEROVIRONMENT INC",
       "detail": {
-        "fetchedAt": "2026-12-19",
+        "fetchedAt": "2026-12-20",
         "nameKo": "에어로바이런먼트",
         "nameEn": "AEROVIRONMENT INC",
         "infomaxCode": "NAS:AVAV",
@@ -52341,8 +52596,8 @@ window.TEAM2_DATA = {
               "date": "2026-07-01",
               "summary": "- 에어로바이런먼트는 무인기, 자폭 드론, 안티드론 솔루션 등을 개발하는 방산 기업- FY4Q26 실적은 매출 YoY 133% 증가와 마진 22% 회복으로 시장 기대치를 상회- 전분기 이후 부진한 흐름은 회복 가능하나, 추세적 상승은 대형 수주 소식이 필요",
               "pages": "10",
-              "secureId": "eqlglzlckckglgigcgxegem",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlglzlckckglgigcgxegem.pdf",
+              "secureId": "eqlglzlckckglgigcgxeggc",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlglzlckckglgigcgxeggc.pdf",
               "opinion": null
             },
             {
@@ -52352,8 +52607,8 @@ window.TEAM2_DATA = {
               "date": "2026-03-13",
               "summary": "- 에어로바이런먼트는 무인기, 자폭 드론, 안티드론 솔루션 등을 개발하는 방산 기업- FY3Q26 실적은 정부 셧다운과 일회성 프로그램 중단 등으로 시장 기대치를 하회- 탄탄한 수주 잔고, 대규모 국방 계약, 생산 능력 확장 기반 중장기적 실적 회복 전망",
               "pages": "11",
-              "secureId": "eqqiixikklcgkekgcgxegem",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqqiixikklcgkekgcgxegem.pdf",
+              "secureId": "eqqiixikklcgkekgcgxeggc",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqqiixikklcgkekgcgxeggc.pdf",
               "opinion": null
             }
           ],
@@ -52845,21 +53100,21 @@ window.TEAM2_DATA = {
     },
     {
       "ticker": "CECO",
-      "price": 69.54000091552734,
+      "price": 69.54,
       "marketCap": "3.74B",
       "sector": "Industrials",
       "industry": "Pollution & Treatment Controls",
       "rs": {
         "m1": {
-          "v": 0.32526955170955735,
+          "v": 0.3252695335910662,
           "pct": 98.78268710550046
         },
         "m3": {
-          "v": 0.039711740837167,
+          "v": 0.03971172827159838,
           "pct": 42.876465284039675
         },
         "m6": {
-          "v": -0.15515324936875785,
+          "v": -0.15515325945832537,
           "pct": 15.464382326420198
         }
       },
@@ -52942,7 +53197,7 @@ window.TEAM2_DATA = {
         "price": 69.54,
         "resistance": 71.69,
         "support": 68.84,
-        "contraction": 0.97,
+        "contraction": 0.99,
         "trend": "mixed"
       },
       "top2Gaps": {
@@ -52970,7 +53225,7 @@ window.TEAM2_DATA = {
       "nameKo": "CECO ENVIRONMENTAL CORP",
       "nameEn": "CECO ENVIRONMENTAL CORP",
       "detail": {
-        "fetchedAt": "2026-12-19",
+        "fetchedAt": "2026-12-20",
         "nameKo": "CECO ENVIRONMENTAL CORP",
         "nameEn": "CECO ENVIRONMENTAL CORP",
         "infomaxCode": "AMS:CECO",
@@ -53056,88 +53311,28 @@ window.TEAM2_DATA = {
           "ticker": "CECO",
           "items": [
             {
-              "title": "Crude Prices Slip as Middle East Oil Flows Remain Resilient",
-              "url": "https://www.nasdaq.com/articles/crude-prices-slip-middle-east-oil-flows-remain-resilient",
-              "date": "2026-12-18",
-              "desc": "January WTI crude oil (CLF27 ) closed down -0.26 (-0.32%) on Friday, and January RBOB gasoline (RBF27 ) closed down -0.0095 (-0.39%). Crude oil and gasoline prices fell from 1-week highs on Friday and settled lower. Dollar strength on Friday weighed on energy prices along with signs that crude supplies...",
+              "title": "Wheat Turning Higher on Friday’s Midday",
+              "url": "https://www.nasdaq.com/articles/wheat-turning-higher-fridays-midday",
+              "date": "2026-12-19",
+              "desc": "The wheat complex is pushing higher across the three exchanges on Friday. Chicago SRW futures are 1 to 3 cents in the green at midday. KC wheat futures are 5 to 6 cents higher on the session. MPLS Spring wheat futures are up 2 to 4 cents in the nearbys...",
               "publisher": "Barchart",
               "tier1": false,
               "direct": false,
               "tickers": null
             },
             {
-              "title": "Nat-Gas Prices Fall on Warm US Temps and Ample Storage Levels",
-              "url": "https://www.nasdaq.com/articles/nat-gas-prices-fall-warm-us-temps-and-ample-storage-levels",
-              "date": "2026-12-18",
-              "desc": "January Nymex natural gas (NGF27 ) closed down -0.036 (-1.00%) on Friday. Nat-gas prices added to Thursday’s sharp losses on Friday, falling to a 1.5-week low and settling lower. The outlook for above-normal US temperatures into next month, which could curb heating demand for nat-gas, is weighing on prices. The...",
-              "publisher": "Barchart",
-              "tier1": false,
-              "direct": false,
-              "tickers": null
-            },
-            {
-              "title": "Dollar Strength Weighs on Sugar Prices",
-              "url": "https://www.nasdaq.com/articles/dollar-strength-weighs-sugar-prices-0",
-              "date": "2026-12-18",
-              "desc": "March NY world sugar #11 (SBH27 ) closed down -0.01 (-0.06%) on Friday, and March London ICE white sugar #5 (SWH27 ) closed down -4.40 (-0.86%). Sugar prices gave up an early advance on Friday and settled lower as a stronger dollar ($DXY ) spurred long liquidation in sugar futures....",
-              "publisher": "Barchart",
-              "tier1": false,
-              "direct": false,
-              "tickers": null
-            },
-            {
-              "title": "Cocoa Prices Rally on West African Weather Concerns",
-              "url": "https://www.nasdaq.com/articles/cocoa-prices-rally-west-african-weather-concerns-0",
-              "date": "2026-12-18",
-              "desc": "March ICE NY cocoa (CCH27 ) closed up +177 (+3.28%) on Friday, and March ICE London cocoa #7 (CAH27 ) closed up +122 (+2.68%). Cocoa prices settled sharply higher for a second session on Friday, with NY cocoa posting a 2-month high and London cocoa posting a 3.5-month high. Since...",
-              "publisher": "Barchart",
-              "tier1": false,
-              "direct": false,
-              "tickers": null
-            },
-            {
-              "title": "Cocoa Prices Soar on Dry Conditions in West Africa",
-              "url": "https://www.nasdaq.com/articles/cocoa-prices-soar-dry-conditions-west-africa",
-              "date": "2026-12-18",
-              "desc": "March ICE NY cocoa (CCH27 ) is up +170 (+3.15%) today, and March ICE London cocoa #7 (CAH27 ) is up +118 (+2.60%). Cocoa prices are sharply higher for a second session today, with NY cocoa posting a 2-month high and London cocoa posting a 3.5-month high. Since posting a...",
-              "publisher": "Barchart",
-              "tier1": false,
-              "direct": false,
-              "tickers": null
-            },
-            {
-              "title": "Cotton Showing Early Friday Gain",
-              "url": "https://www.nasdaq.com/articles/cotton-showing-early-friday-gain",
-              "date": "2026-12-18",
-              "desc": "Cotton prices are up 80 to 85 points on Friday morning. Futures shrugged off early weakness, with front months up 13 to 27 points and deferreds down 29 to 86 points. Crude oil was up $2.83 per barrel on the session to $81.17, with the US dollar index $0.563 lower...",
-              "publisher": "Barchart",
-              "tier1": false,
-              "direct": false,
-              "tickers": null
-            },
-            {
-              "title": "Dollar Finishes Higher and Gold Slides on Hawkish Fed Comments",
-              "url": "https://www.nasdaq.com/articles/dollar-finishes-higher-and-gold-slides-hawkish-fed-comments",
-              "date": "2026-12-18",
-              "desc": "The dollar index (DXY00 ) rose by +0.24% on Friday. The dollar moved higher Friday on hawkish comments from New York Fed President John Williams, who said interest rates will likely need to rise to keep the US economy in balance. The dollar added to its gains Friday after the...",
-              "publisher": "Barchart",
-              "tier1": false,
-              "direct": false,
-              "tickers": null
-            },
-            {
-              "title": "Brazilian Real Strength Pushes Coffee Prices Higher",
-              "url": "https://www.nasdaq.com/articles/brazilian-real-strength-pushes-coffee-prices-higher",
-              "date": "2026-12-18",
-              "desc": "March arabica coffee (KCH26 ) closed up +7.20 (+2.58%) on Friday, and January ICE robusta coffee (RMF27 ) closed up +43 (+1.59%). Coffee prices settled sharply higher on Friday, with arabica climbing to a 6-week high and robusta posting a 1-week high. Expectations that a stronger Brazilian real (^USDBRL )...",
-              "publisher": "Barchart",
+              "title": "Ivanhoe Electric Makes Arizona Copper Discovery Its 2027 Exploration Focus",
+              "url": "https://www.nasdaq.com/articles/ivanhoe-electric-makes-arizona-copper-discovery-its-2027-exploration-focus",
+              "date": "2026-12-19",
+              "desc": "The Copper Barbell: How to Profit From the Shortage&mdash;and Avoid the Dilution TrapIvanhoe Electric (NYSEAMERICAN:IE) plans to make its Gleeson copper-gold-silver project in southern Arizona the focus of its U.S. exploration activity for much of 2027, executives said during an invest",
+              "publisher": "MarketBeat",
               "tier1": false,
               "direct": false,
               "tickers": null
             }
           ],
           "directCount": 0,
-          "total": 11,
+          "total": 2,
           "note": "Nasdaq RSS · <nasdaq:tickers> 3개 이하만. 제목에 종목명이 없는 항목은 동종업계 언급일 수 있어 \"관련\"으로 표시합니다. 발행처가 Zacks·Motley Fool 등 애그리게이터일 수 있으니 원문 링크로 확인하세요."
         },
         "filings": [
@@ -53473,11 +53668,11 @@ window.TEAM2_DATA = {
         "asOf": "2026-12-18",
         "pivot": 61.1,
         "stop": 56.89,
-        "adrPct": 7.49,
+        "adrPct": 7.55,
         "distToPivotPct": 13.81,
-        "distToPivotAdr": 1.84,
+        "distToPivotAdr": 1.83,
         "riskPerSharePct": 6.89,
-        "extensionAdr": 2.39,
+        "extensionAdr": 2.37,
         "breakDate": "2026-12-17",
         "metrics": {
           "baseBars": 40,
@@ -53523,7 +53718,7 @@ window.TEAM2_DATA = {
           {
             "item": "깊이",
             "status": "미충족",
-            "evidence": "베이스 깊이 39.2% · ADR 7.49%의 5.2배 · 선행 상승의 절반 5%"
+            "evidence": "베이스 깊이 39.2% · ADR 7.55%의 5.2배 · 선행 상승의 절반 5%"
           },
           {
             "item": "이평선 위",
@@ -53548,7 +53743,7 @@ window.TEAM2_DATA = {
           {
             "item": "손절 폭",
             "status": "충족",
-            "evidence": "예비 손절 폭 6.89% · ADR 7.49%"
+            "evidence": "예비 손절 폭 6.89% · ADR 7.55%"
           },
           {
             "item": "10일선 이격",
@@ -53728,7 +53923,7 @@ window.TEAM2_DATA = {
       "nameKo": "코히어런트",
       "nameEn": "COHERENT CORP",
       "detail": {
-        "fetchedAt": "2026-12-19",
+        "fetchedAt": "2026-12-20",
         "nameKo": "코히어런트",
         "nameEn": "COHERENT CORP",
         "infomaxCode": "NYS:COHR",
@@ -54025,8 +54220,8 @@ window.TEAM2_DATA = {
               "date": "2026-11-30",
               "summary": "- 매출 +50%, EPS $2.09로 컨센 4% 상회. 대형 AI 고객사와 ~$20B/5년 LITA 체결- FCF −$868M, 순차입금 $2.25B로 확대. 고금리 국면의 현금 유출은 할인 요인- GPM 개선은 판가 효과에 기인. 리레이팅은 금리 고점·설비투자 정점 확인 이후",
               "pages": "7",
-              "secureId": "eqmxcqqzmcgexgggcgxegem",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmxcqqzmcgexgggcgxegem.pdf",
+              "secureId": "eqmxcqqzmcgexgggcgxeggc",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmxcqqzmcgexgggcgxeggc.pdf",
               "opinion": null
             },
             {
@@ -54036,8 +54231,8 @@ window.TEAM2_DATA = {
               "date": "2026-08-19",
               "summary": "- 사상 최대 실적 달성, InP 증설과 함께 분기 매출 $3.0B 목표 가시화- NVIDIA 3중 동맹 구축 및 광 밸류체인 전 계층 커버리지로 구조적 수혜- 피어 대비 15.5% 저평가, 체질 개선 및 디레버리징 기반 리레이팅 전망",
               "pages": "5",
-              "secureId": "eqlqezeqxcmzxizgcgxegem",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlqezeqxcmzxizgcgxegem.pdf",
+              "secureId": "eqlqezeqxcmzxizgcgxeggc",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlqezeqxcmzxizgcgxeggc.pdf",
               "opinion": null
             },
             {
@@ -54047,8 +54242,8 @@ window.TEAM2_DATA = {
               "date": "2026-05-14",
               "summary": "- AI 인프라 수요가 견인한 '어닝 서프라이즈'와 시장 예상을 뛰어넘는 1.6T 보급 속도- 6인치 InP 공정 전환 및 부품 내재화를 통한 원가 절감과 수익성 개선 레버리지- 엔비디아 파트너십 기반의 CPO 시장 선점과 LTA를 통한 중장기 실적 가시성 확보",
               "pages": "4",
-              "secureId": "eqqlqkeiezxeigggcgxegem",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqqlqkeiezxeigggcgxegem.pdf",
+              "secureId": "eqqlqkeiezxeigggcgxeggc",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqqlqkeiezxeigggcgxeggc.pdf",
               "opinion": null
             },
             {
@@ -54058,8 +54253,8 @@ window.TEAM2_DATA = {
               "date": "2026-03-23",
               "summary": "- 데이터센터 전력 소비 증가와 구리 인터커넥트의 구조적 한계로 인해 Scale-Out 연결부터 연산은 전자가 전송은 빛이 담당하는 광학 인터커넥트 방식 확대 시작 + 동시에 데이터센터 내 효율성 극대화를 위해 Scale-Out용 광트랜시버는 400G -> 800G -> 1.6T 등 고사양 광학 제품으로의 업그레이드 사이클에 진입- 2027년 출시되는 Vera Rubin Ultra 아키텍처부터 Kyber 랙을 통해 Scale-up에서도구리와 Optics를 동시에 지원하는 하이브리드 구조 도입이 예상되며, 2028년 이후 서버랙 내부 인터커넥트가 Lane당 400G를 상회할 경우 구리 케이블은 물리적 한계에 직면하기 때문에 랙 내부로의 CPO 적용 확대가 본격화될 전망",
               "pages": "3",
-              "secureId": "eqqkggzkikxmemigcgxegem",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqqkggzkikxmemigcgxegem.pdf",
+              "secureId": "eqqkggzkikxmemigcgxeggc",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqqkggzkikxmemigcgxeggc.pdf",
               "opinion": null
             },
             {
@@ -54069,8 +54264,8 @@ window.TEAM2_DATA = {
               "date": "2026-03-05",
               "summary": "- 1.6T 시장 선점 및 CPO/열관리 솔루션 기반의 차세대 AI 인프라 기술 리더십 확보- 압도적 수주 가시성을 바탕으로 한 가파른 EPS 성장 및 밸류에이션 정당화- 비핵심 자산 매각 및 수직 계열화 강화를 통한 운영 효율화와 중장기 마진 개선",
               "pages": "4",
-              "secureId": "eqqgxxzegxggklmgcgxegem",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqqgxxzegxggklmgcgxegem.pdf",
+              "secureId": "eqqgxxzegxggklmgcgxeggc",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqqgxxzegxggklmgcgxeggc.pdf",
               "opinion": null
             }
           ],
@@ -54987,7 +55182,7 @@ window.TEAM2_DATA = {
       },
       "nameEn": "New Fortress Energy Inc.",
       "detail": {
-        "fetchedAt": "2026-12-19",
+        "fetchedAt": "2026-12-20",
         "nameKo": null,
         "nameEn": null,
         "infomaxCode": null,
@@ -55497,21 +55692,21 @@ window.TEAM2_DATA = {
     },
     {
       "ticker": "ENLT",
-      "price": 84.26000213623047,
+      "price": 84.26,
       "marketCap": "10.74B",
       "sector": "Utilities",
       "industry": "Utilities - Renewable",
       "rs": {
         "m1": {
-          "v": 0.3078705150390844,
+          "v": 0.3078704805893098,
           "pct": 98.512173128945
         },
         "m3": {
-          "v": 0.3087430573388879,
+          "v": 0.30874302632058703,
           "pct": 92.29035166816952
         },
         "m6": {
-          "v": 0.025010212389338163,
+          "v": 0.025010188392140406,
           "pct": 45.49143372407574
         }
       },
@@ -55594,7 +55789,7 @@ window.TEAM2_DATA = {
         "price": 84.26,
         "resistance": 87.11,
         "support": 83.53,
-        "contraction": 1.02,
+        "contraction": 1.04,
         "trend": "mixed"
       },
       "top2Gaps": {
@@ -56037,7 +56232,7 @@ window.TEAM2_DATA = {
       "nameKo": "인라이트 리뉴어블 에너지",
       "nameEn": "ENLIGHT RENEWABLE ENERGY LTD",
       "detail": {
-        "fetchedAt": "2026-12-19",
+        "fetchedAt": "2026-12-20",
         "nameKo": "인라이트 리뉴어블 에너지",
         "nameEn": "ENLIGHT RENEWABLE ENERGY LTD",
         "infomaxCode": "NAS:ENLT",
@@ -56166,8 +56361,8 @@ window.TEAM2_DATA = {
               "date": "2026-04-09",
               "summary": "- 미국 시장에 상장된 순수 재생에너지 IPP- 3년마다 사업 규모를 3배씩 확장하겠다는 목표 제시- 운영 발전 자산 누적됨에 따라, 반복 매출액 규모 급증 전망",
               "pages": "3",
-              "secureId": "eqqzxmkkkkgzkeggcgxegem",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqqzxmkkkkgzkeggcgxegem.pdf",
+              "secureId": "eqqzxmkkkkgzkeggcgxeggc",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqqzxmkkkkgzkeggcgxeggc.pdf",
               "opinion": null
             }
           ],
@@ -56439,11 +56634,11 @@ window.TEAM2_DATA = {
         "asOf": "2026-12-18",
         "pivot": 78.7,
         "stop": 76.39,
-        "adrPct": 2.87,
+        "adrPct": 2.89,
         "distToPivotPct": 7.06,
-        "distToPivotAdr": 2.46,
+        "distToPivotAdr": 2.44,
         "riskPerSharePct": 2.93,
-        "extensionAdr": 2.97,
+        "extensionAdr": 2.95,
         "breakDate": "2026-12-17",
         "metrics": {
           "baseBars": 10,
@@ -56489,7 +56684,7 @@ window.TEAM2_DATA = {
           {
             "item": "깊이",
             "status": "충족",
-            "evidence": "베이스 깊이 7.4% · ADR 2.87%의 2.6배 · 선행 상승의 절반 17%"
+            "evidence": "베이스 깊이 7.4% · ADR 2.89%의 2.6배 · 선행 상승의 절반 17%"
           },
           {
             "item": "이평선 위",
@@ -56514,7 +56709,7 @@ window.TEAM2_DATA = {
           {
             "item": "손절 폭",
             "status": "미충족",
-            "evidence": "예비 손절 폭 2.93% · ADR 2.87%"
+            "evidence": "예비 손절 폭 2.93% · ADR 2.89%"
           },
           {
             "item": "10일선 이격",
@@ -56569,21 +56764,21 @@ window.TEAM2_DATA = {
     },
     {
       "ticker": "FCN",
-      "price": 206.57000732421875,
+      "price": 206.57,
       "marketCap": "5.63B",
       "sector": "Industrials",
       "industry": "Consulting Services",
       "rs": {
         "m1": {
-          "v": -0.03595639403411967,
+          "v": -0.035956430021828995,
           "pct": 53.24616771866546
         },
         "m3": {
-          "v": 0.6687972594716358,
+          "v": 0.668797203325841,
           "pct": 99.59422903516682
         },
         "m6": {
-          "v": 0.464764182850886,
+          "v": 0.4647641336983524,
           "pct": 92.83137962128043
         }
       },
@@ -57703,21 +57898,21 @@ window.TEAM2_DATA = {
     },
     {
       "ticker": "EXPO",
-      "price": 94.04000091552734,
+      "price": 94.04,
       "marketCap": "4.42B",
       "sector": "Industrials",
       "industry": "Engineering & Construction",
       "rs": {
         "m1": {
-          "v": 0.009234611728297447,
+          "v": 0.009234601406931463,
           "pct": 73.53471596032462
         },
         "m3": {
-          "v": 0.5490665421907843,
+          "v": 0.5490665279400624,
           "pct": 99.23354373309287
         },
         "m6": {
-          "v": 0.6914015661718519,
+          "v": 0.6914015504692509,
           "pct": 97.2497745716862
         }
       },
@@ -58574,21 +58769,21 @@ window.TEAM2_DATA = {
     },
     {
       "ticker": "BAH",
-      "price": 107.0999984741211,
+      "price": 107.1,
       "marketCap": "12.11B",
       "sector": "Industrials",
       "industry": "Consulting Services",
       "rs": {
         "m1": {
-          "v": 0.24488307808671944,
+          "v": 0.24488309654865376,
           "pct": 97.70063119927863
         },
         "m3": {
-          "v": 0.5460236208957294,
+          "v": 0.546023641707308,
           "pct": 99.0532010820559
         },
         "m6": {
-          "v": 0.8693145500433832,
+          "v": 0.8693145755578066,
           "pct": 98.60234445446348
         }
       },
@@ -59843,21 +60038,21 @@ window.TEAM2_DATA = {
     },
     {
       "ticker": "EPAM",
-      "price": 153.6199951171875,
+      "price": 153.62,
       "marketCap": "7.46B",
       "sector": "Technology",
       "industry": "Information Technology Services",
       "rs": {
         "m1": {
-          "v": -0.02980470466707146,
+          "v": -0.02980467221019546,
           "pct": 56.13165013525698
         },
         "m3": {
-          "v": 0.5211136845917745,
+          "v": 0.5211137302298025,
           "pct": 98.96302975653742
         },
         "m6": {
-          "v": 1.0144610946438835,
+          "v": 1.0144611561790138,
           "pct": 99.14337240757439
         }
       },
@@ -59940,7 +60135,7 @@ window.TEAM2_DATA = {
         "price": 153.62,
         "resistance": 158.95,
         "support": 150.87,
-        "contraction": 0.79,
+        "contraction": 0.8,
         "trend": "up"
       },
       "top2Gaps": {
@@ -61013,11 +61208,11 @@ window.TEAM2_DATA = {
         "grade": "C",
         "asOf": "2026-12-18",
         "pivot": 172.66,
-        "stop": 167.52,
-        "adrPct": 3.35,
+        "stop": 167.5,
+        "adrPct": 3.36,
         "distToPivotPct": -11.03,
         "distToPivotAdr": -3.29,
-        "riskPerSharePct": 2.98,
+        "riskPerSharePct": 2.99,
         "extensionAdr": -0.27,
         "breakDate": null,
         "metrics": {
@@ -61026,10 +61221,10 @@ window.TEAM2_DATA = {
           "depthPct": 16.9,
           "priorMovePct": 65.5,
           "higherLows": 0,
-          "contraction": 0.79,
-          "closeRange10Adr": 3.7,
+          "contraction": 0.8,
+          "closeRange10Adr": 3.6,
           "surf10": -0.27,
-          "surf20": -1.01,
+          "surf20": -1,
           "slope20": -1.07,
           "baseLow": 143.47,
           "lastSwingLow": 159.71
@@ -61039,7 +61234,7 @@ window.TEAM2_DATA = {
           "베이스 3.4주",
           "깊이 16.9%",
           "✗ 저점 상승 0회",
-          "진폭 0.79배 · 10일 종가폭 3.7 ADR",
+          "진폭 0.8배 · 10일 종가폭 3.6 ADR",
           "✗ 10일선 -0.3 ADR · 20일선 -1 ADR",
           "✗ 20일선 기울기 -1.07%"
         ]
@@ -61059,12 +61254,12 @@ window.TEAM2_DATA = {
           {
             "item": "저점 높아짐",
             "status": "미충족",
-            "evidence": "저점 상승 0회 · 진폭 0.79배(1 미만이면 좁아짐)"
+            "evidence": "저점 상승 0회 · 진폭 0.8배(1 미만이면 좁아짐)"
           },
           {
             "item": "깊이",
             "status": "충족",
-            "evidence": "베이스 깊이 16.9% · ADR 3.35%의 5배 · 선행 상승의 절반 33%"
+            "evidence": "베이스 깊이 16.9% · ADR 3.36%의 5배 · 선행 상승의 절반 33%"
           },
           {
             "item": "이평선 위",
@@ -61089,7 +61284,7 @@ window.TEAM2_DATA = {
           {
             "item": "손절 폭",
             "status": "충족",
-            "evidence": "예비 손절 폭 2.98% · ADR 3.35%"
+            "evidence": "예비 손절 폭 2.99% · ADR 3.36%"
           },
           {
             "item": "10일선 이격",
@@ -61144,21 +61339,21 @@ window.TEAM2_DATA = {
     },
     {
       "ticker": "SN",
-      "price": 253.02000427246094,
+      "price": 253.02,
       "marketCap": "34.19B",
       "sector": "Consumer Cyclical",
       "industry": "Furnishings, Fixtures & Appliances",
       "rs": {
         "m1": {
-          "v": 0.11612377309030703,
+          "v": 0.11612375338338421,
           "pct": 92.11000901713255
         },
         "m3": {
-          "v": 0.5152548443387002,
+          "v": 0.515254820192318,
           "pct": 98.78268710550046
         },
         "m6": {
-          "v": 0.7401349057745563,
+          "v": 0.7401348777161022,
           "pct": 97.8809738503156
         }
       },
@@ -63473,21 +63668,21 @@ window.TEAM2_DATA = {
     },
     {
       "ticker": "CRAI",
-      "price": 229.74000549316406,
+      "price": 229.74,
       "marketCap": "1.41B",
       "sector": "Industrials",
       "industry": "Consulting Services",
       "rs": {
         "m1": {
-          "v": 0.010049466600908455,
+          "v": 0.010049441232215052,
           "pct": 73.98557258791705
         },
         "m3": {
-          "v": 0.502741047014492,
+          "v": 0.5027410131224674,
           "pct": 98.512173128945
         },
         "m6": {
-          "v": 0.7031292013374589,
+          "v": 0.7031291624915578,
           "pct": 97.3399458972047
         }
       },
@@ -64603,21 +64798,21 @@ window.TEAM2_DATA = {
     },
     {
       "ticker": "INSM",
-      "price": 170.39999389648438,
+      "price": 170.4,
       "marketCap": "37.34B",
       "sector": "Healthcare",
       "industry": "Biotechnology",
       "rs": {
         "m1": {
-          "v": 0.1286225296611571,
+          "v": 0.12862257191171328,
           "pct": 92.92155094679892
         },
         "m3": {
-          "v": 0.48717071679326307,
+          "v": 0.48717076700729417,
           "pct": 98.42200180342651
         },
         "m6": {
-          "v": 0.6766803965212184,
+          "v": 0.6766804537667209,
           "pct": 97.15960324616772
         }
       },
@@ -65459,6 +65654,13 @@ window.TEAM2_DATA = {
           "kind": "video"
         },
         {
+          "title": "News Update – Late Morning",
+          "url": "https://www.cnbc.com/video/2026/11/24/the-late-morning-rundown-november-24-2026.html",
+          "date": "2026-11-24",
+          "publisher": "CNBC",
+          "kind": "video"
+        },
+        {
           "title": "News Update – Market Open",
           "url": "https://www.cnbc.com/video/2026/11/24/market-open-november-24-2026.html",
           "date": "2026-11-24",
@@ -65907,21 +66109,21 @@ window.TEAM2_DATA = {
     },
     {
       "ticker": "KNSA",
-      "price": 105.44999694824219,
+      "price": 105.45,
       "marketCap": "8.18B",
       "sector": "Healthcare",
       "industry": "Drug Manufacturers - Specialty & Generic",
       "rs": {
         "m1": {
-          "v": 0.0764427430600384,
+          "v": 0.07644277568694485,
           "pct": 88.14247069431921
         },
         "m3": {
-          "v": 0.4849335021072715,
+          "v": 0.4849335426137483,
           "pct": 98.33183047790803
         },
         "m6": {
-          "v": 0.7274257032696165,
+          "v": 0.7274257509906138,
           "pct": 97.70063119927863
         }
       },
@@ -66967,9 +67169,9 @@ window.TEAM2_DATA = {
         "asOf": "2026-12-18",
         "pivot": 111.38,
         "stop": 107.17,
-        "adrPct": 3.98,
+        "adrPct": 3.99,
         "distToPivotPct": -5.32,
-        "distToPivotAdr": -1.34,
+        "distToPivotAdr": -1.33,
         "riskPerSharePct": 3.77,
         "extensionAdr": -0.01,
         "breakDate": null,
@@ -67017,7 +67219,7 @@ window.TEAM2_DATA = {
           {
             "item": "깊이",
             "status": "충족",
-            "evidence": "베이스 깊이 12% · ADR 3.98%의 3배 · 선행 상승의 절반 29%"
+            "evidence": "베이스 깊이 12% · ADR 3.99%의 3배 · 선행 상승의 절반 29%"
           },
           {
             "item": "이평선 위",
@@ -67037,12 +67239,12 @@ window.TEAM2_DATA = {
           {
             "item": "피벗 거리",
             "status": "미충족",
-            "evidence": "피벗 111.38까지 -5.32% (-1.34 ADR) · 기준 1 ADR 이내"
+            "evidence": "피벗 111.38까지 -5.32% (-1.33 ADR) · 기준 1 ADR 이내"
           },
           {
             "item": "손절 폭",
             "status": "충족",
-            "evidence": "예비 손절 폭 3.77% · ADR 3.98%"
+            "evidence": "예비 손절 폭 3.77% · ADR 3.99%"
           },
           {
             "item": "10일선 이격",
@@ -67582,7 +67784,7 @@ window.TEAM2_DATA = {
         "grade": "B",
         "asOf": "2026-12-18",
         "pivot": 391.37,
-        "stop": 380.18,
+        "stop": 380.17,
         "adrPct": 3.02,
         "distToPivotPct": -5.28,
         "distToPivotAdr": -1.75,
@@ -67596,7 +67798,7 @@ window.TEAM2_DATA = {
           "priorMovePct": 54.8,
           "higherLows": 1,
           "contraction": 0.89,
-          "closeRange10Adr": 2.3,
+          "closeRange10Adr": 2.2,
           "surf10": -0.33,
           "surf20": 0.27,
           "slope20": -0.01,
@@ -67608,7 +67810,7 @@ window.TEAM2_DATA = {
           "베이스 2.6주",
           "깊이 8.8%",
           "저점 상승 1회",
-          "진폭 0.89배 · 10일 종가폭 2.3 ADR",
+          "진폭 0.89배 · 10일 종가폭 2.2 ADR",
           "10일선 -0.3 ADR · 20일선 +0.3 ADR",
           "✗ 20일선 기울기 -0.01%"
         ]
@@ -67810,7 +68012,7 @@ window.TEAM2_DATA = {
         "price": 710.73,
         "resistance": 726.41,
         "support": 672.72,
-        "contraction": 0.84,
+        "contraction": 0.85,
         "trend": "up"
       },
       "top2Gaps": {
@@ -68101,12 +68303,12 @@ window.TEAM2_DATA = {
         "grade": "A",
         "asOf": "2026-12-18",
         "pivot": 734.13,
-        "stop": 717.48,
-        "adrPct": 2.34,
+        "stop": 717.38,
+        "adrPct": 2.36,
         "distToPivotPct": -3.19,
-        "distToPivotAdr": -1.36,
-        "riskPerSharePct": 2.27,
-        "extensionAdr": 0.18,
+        "distToPivotAdr": -1.35,
+        "riskPerSharePct": 2.28,
+        "extensionAdr": 0.17,
         "breakDate": null,
         "metrics": {
           "baseBars": 17,
@@ -68114,9 +68316,9 @@ window.TEAM2_DATA = {
           "depthPct": 7.3,
           "priorMovePct": 46.6,
           "higherLows": 1,
-          "contraction": 0.84,
+          "contraction": 0.85,
           "closeRange10Adr": 1.9,
-          "surf10": 0.18,
+          "surf10": 0.17,
           "surf20": 0.18,
           "slope20": 0.12,
           "baseLow": 680.56,
@@ -68127,7 +68329,7 @@ window.TEAM2_DATA = {
           "베이스 3.4주",
           "깊이 7.3%",
           "저점 상승 1회",
-          "진폭 0.84배 · 10일 종가폭 1.9 ADR",
+          "진폭 0.85배 · 10일 종가폭 1.9 ADR",
           "10일선 +0.2 ADR · 20일선 +0.2 ADR",
           "20일선 기울기 +0.12%"
         ]
@@ -68147,12 +68349,12 @@ window.TEAM2_DATA = {
           {
             "item": "저점 높아짐",
             "status": "충족",
-            "evidence": "저점 상승 1회 · 진폭 0.84배(1 미만이면 좁아짐)"
+            "evidence": "저점 상승 1회 · 진폭 0.85배(1 미만이면 좁아짐)"
           },
           {
             "item": "깊이",
             "status": "충족",
-            "evidence": "베이스 깊이 7.3% · ADR 2.34%의 3.1배 · 선행 상승의 절반 23%"
+            "evidence": "베이스 깊이 7.3% · ADR 2.36%의 3.1배 · 선행 상승의 절반 23%"
           },
           {
             "item": "이평선 위",
@@ -68172,12 +68374,12 @@ window.TEAM2_DATA = {
           {
             "item": "피벗 거리",
             "status": "미충족",
-            "evidence": "피벗 734.13까지 -3.19% (-1.36 ADR) · 기준 1 ADR 이내"
+            "evidence": "피벗 734.13까지 -3.19% (-1.35 ADR) · 기준 1 ADR 이내"
           },
           {
             "item": "손절 폭",
             "status": "충족",
-            "evidence": "예비 손절 폭 2.27% · ADR 2.34%"
+            "evidence": "예비 손절 폭 2.28% · ADR 2.36%"
           },
           {
             "item": "10일선 이격",
@@ -68232,21 +68434,21 @@ window.TEAM2_DATA = {
     },
     {
       "ticker": "HURN",
-      "price": 181.22999572753906,
+      "price": 181.23,
       "marketCap": "2.76B",
       "sector": "Industrials",
       "industry": "Consulting Services",
       "rs": {
         "m1": {
-          "v": 0.03746045830774664,
+          "v": 0.037460483966632395,
           "pct": 81.28944995491435
         },
         "m3": {
-          "v": 0.23477744471365075,
+          "v": 0.23477747181285682,
           "pct": 83.09287646528404
         },
         "m6": {
-          "v": 1.088574321450348,
+          "v": 1.0885743688378897,
           "pct": 99.50405770964834
         }
       },
@@ -68974,7 +69176,7 @@ window.TEAM2_DATA = {
         "asOf": "2026-12-18",
         "pivot": 203.37,
         "stop": 197.8,
-        "adrPct": 3.07,
+        "adrPct": 3.08,
         "distToPivotPct": -10.89,
         "distToPivotAdr": -3.54,
         "riskPerSharePct": 2.74,
@@ -69024,7 +69226,7 @@ window.TEAM2_DATA = {
           {
             "item": "깊이",
             "status": "충족",
-            "evidence": "베이스 깊이 22.2% · ADR 3.07%의 7.2배 · 선행 상승의 절반 28%"
+            "evidence": "베이스 깊이 22.2% · ADR 3.08%의 7.2배 · 선행 상승의 절반 28%"
           },
           {
             "item": "이평선 위",
@@ -69049,7 +69251,7 @@ window.TEAM2_DATA = {
           {
             "item": "손절 폭",
             "status": "충족",
-            "evidence": "예비 손절 폭 2.74% · ADR 3.07%"
+            "evidence": "예비 손절 폭 2.74% · ADR 3.08%"
           },
           {
             "item": "10일선 이격",
@@ -69104,21 +69306,21 @@ window.TEAM2_DATA = {
     },
     {
       "ticker": "ECO",
-      "price": 82.58999633789062,
+      "price": 82.59,
       "marketCap": "2.98B",
       "sector": "Industrials",
       "industry": "Marine Shipping",
       "rs": {
         "m1": {
-          "v": 0.03548197404787102,
+          "v": 0.03548202222084575,
           "pct": 80.83859332732192
         },
         "m3": {
-          "v": 0.23837195262166416,
+          "v": 0.238372003750787,
           "pct": 83.45356176735798
         },
         "m6": {
-          "v": 1.0420007035153631,
+          "v": 1.0420007905794533,
           "pct": 99.32371505861136
         }
       },
@@ -69585,11 +69787,11 @@ window.TEAM2_DATA = {
         "grade": "C",
         "asOf": "2026-12-18",
         "pivot": 102.56,
-        "stop": 99.32,
+        "stop": 99.31,
         "adrPct": 3.93,
         "distToPivotPct": -19.47,
-        "distToPivotAdr": -4.96,
-        "riskPerSharePct": 3.16,
+        "distToPivotAdr": -4.95,
+        "riskPerSharePct": 3.17,
         "extensionAdr": 0.62,
         "breakDate": null,
         "metrics": {
@@ -69656,12 +69858,12 @@ window.TEAM2_DATA = {
           {
             "item": "피벗 거리",
             "status": "미충족",
-            "evidence": "피벗 102.56까지 -19.47% (-4.96 ADR) · 기준 1 ADR 이내"
+            "evidence": "피벗 102.56까지 -19.47% (-4.95 ADR) · 기준 1 ADR 이내"
           },
           {
             "item": "손절 폭",
             "status": "충족",
-            "evidence": "예비 손절 폭 3.16% · ADR 3.93%"
+            "evidence": "예비 손절 폭 3.17% · ADR 3.93%"
           },
           {
             "item": "10일선 이격",
@@ -69813,7 +70015,7 @@ window.TEAM2_DATA = {
         "price": 243,
         "resistance": 244.98,
         "support": 238.07,
-        "contraction": 0.92,
+        "contraction": 0.94,
         "trend": "mixed"
       },
       "top2Gaps": {
@@ -70535,11 +70737,11 @@ window.TEAM2_DATA = {
         "grade": "C",
         "asOf": "2026-12-18",
         "pivot": 275.22,
-        "stop": 266.78,
-        "adrPct": 3.47,
+        "stop": 266.67,
+        "adrPct": 3.52,
         "distToPivotPct": -11.71,
-        "distToPivotAdr": -3.37,
-        "riskPerSharePct": 3.07,
+        "distToPivotAdr": -3.33,
+        "riskPerSharePct": 3.11,
         "extensionAdr": -0.57,
         "breakDate": null,
         "metrics": {
@@ -70548,10 +70750,10 @@ window.TEAM2_DATA = {
           "depthPct": 16.1,
           "priorMovePct": 76,
           "higherLows": 0,
-          "contraction": 0.92,
+          "contraction": 0.94,
           "closeRange10Adr": 2.8,
           "surf10": -0.57,
-          "surf20": -0.41,
+          "surf20": -0.4,
           "slope20": -0.71,
           "baseLow": 230.92,
           "lastSwingLow": 234.24
@@ -70561,7 +70763,7 @@ window.TEAM2_DATA = {
           "베이스 8주",
           "깊이 16.1%",
           "✗ 저점 상승 0회",
-          "✗ 진폭 0.92배 · 10일 종가폭 2.8 ADR",
+          "✗ 진폭 0.94배 · 10일 종가폭 2.8 ADR",
           "✗ 10일선 -0.6 ADR · 20일선 -0.4 ADR",
           "✗ 20일선 기울기 -0.71%"
         ]
@@ -70581,12 +70783,12 @@ window.TEAM2_DATA = {
           {
             "item": "저점 높아짐",
             "status": "미충족",
-            "evidence": "저점 상승 0회 · 진폭 0.92배(1 미만이면 좁아짐)"
+            "evidence": "저점 상승 0회 · 진폭 0.94배(1 미만이면 좁아짐)"
           },
           {
             "item": "깊이",
             "status": "충족",
-            "evidence": "베이스 깊이 16.1% · ADR 3.47%의 4.6배 · 선행 상승의 절반 38%"
+            "evidence": "베이스 깊이 16.1% · ADR 3.52%의 4.6배 · 선행 상승의 절반 38%"
           },
           {
             "item": "이평선 위",
@@ -70606,12 +70808,12 @@ window.TEAM2_DATA = {
           {
             "item": "피벗 거리",
             "status": "미충족",
-            "evidence": "피벗 275.22까지 -11.71% (-3.37 ADR) · 기준 1 ADR 이내"
+            "evidence": "피벗 275.22까지 -11.71% (-3.33 ADR) · 기준 1 ADR 이내"
           },
           {
             "item": "손절 폭",
             "status": "충족",
-            "evidence": "예비 손절 폭 3.07% · ADR 3.47%"
+            "evidence": "예비 손절 폭 3.11% · ADR 3.52%"
           },
           {
             "item": "10일선 이격",
@@ -70666,21 +70868,21 @@ window.TEAM2_DATA = {
     },
     {
       "ticker": "HAE",
-      "price": 133.0399932861328,
+      "price": 133.04,
       "marketCap": "5.97B",
       "sector": "Healthcare",
       "industry": "Medical Devices",
       "rs": {
         "m1": {
-          "v": 0.05431605356236963,
+          "v": 0.054316109339282694,
           "pct": 84.35527502254283
         },
         "m3": {
-          "v": 0.3403728530672586,
+          "v": 0.3403729164056282,
           "pct": 94.8151487826871
         },
         "m6": {
-          "v": 0.852347859930213,
+          "v": 0.852347949448442,
           "pct": 98.512173128945
         }
       },
@@ -72560,11 +72762,11 @@ window.TEAM2_DATA = {
           "ret1d": 7.56,
           "ret5d": 36.22,
           "dollarVolM": 5263.3,
-          "rs1": 0.1850849267499133,
+          "rs1": 0.18508496412392358,
           "rnk1": 3.83,
-          "rs3": -0.2988332615270037,
+          "rs3": -0.29883324290427155,
           "rnk3": 97.52,
-          "rs6": -0.36385347901272497,
+          "rs6": -0.36385346215049086,
           "rnk6": 95.99,
           "adr": 9.62,
           "high52": 40.15,
@@ -72642,11 +72844,11 @@ window.TEAM2_DATA = {
           "ret1d": 5.42,
           "ret5d": 4.23,
           "dollarVolM": 2407.8,
-          "rs1": -0.028843535549143134,
+          "rs1": -0.028843577148545567,
           "rnk1": 43.51,
-          "rs3": 0.08994597668048315,
+          "rs3": 0.089945935790551,
           "rnk3": 46.57,
-          "rs6": 0.07460920945757155,
+          "rs6": 0.07460916891519569,
           "rnk6": 44.5,
           "adr": 2.71,
           "high52": 75.1,
@@ -72683,11 +72885,11 @@ window.TEAM2_DATA = {
           "ret1d": 5.6,
           "ret5d": 7.32,
           "dollarVolM": 1496.4,
-          "rs1": 0.12438581222678496,
+          "rs1": 0.12438580624177276,
           "rnk1": 7.44,
-          "rs3": -0.1005657404530601,
+          "rs3": -0.10056574459890685,
           "rnk3": 84.63,
-          "rs6": -0.3319466620725264,
+          "rs6": -0.3319466650747475,
           "rnk6": 94.18,
           "adr": 7.8,
           "high52": 39.69,
@@ -72765,11 +72967,11 @@ window.TEAM2_DATA = {
           "ret1d": 7.27,
           "ret5d": 13.78,
           "dollarVolM": 1362.1,
-          "rs1": 0.1488793299360712,
+          "rs1": 0.14887937068050255,
           "rnk1": 5.73,
-          "rs3": -0.20859258956119242,
+          "rs3": -0.2085925655819536,
           "rnk3": 93.82,
-          "rs6": -0.3002490133334923,
+          "rs6": -0.30024899223596185,
           "rnk6": 92.92,
           "adr": 5.27,
           "high52": 40.93,
@@ -72970,11 +73172,11 @@ window.TEAM2_DATA = {
           "ret1d": 6,
           "ret5d": 9,
           "dollarVolM": 1004.5,
-          "rs1": 0.24847943352846114,
+          "rs1": 0.24847945349416506,
           "rnk1": 2.03,
-          "rs3": 0.16461916383381578,
+          "rs3": 0.16461918041795334,
           "rnk3": 30.88,
-          "rs6": 0.08660241544320663,
+          "rs6": 0.08660243093305268,
           "rnk6": 42.52,
           "adr": 4.94,
           "high52": 72.03,
@@ -73093,11 +73295,11 @@ window.TEAM2_DATA = {
           "ret1d": 6.22,
           "ret5d": 4.64,
           "dollarVolM": 929.4,
-          "rs1": 0.32997050259535105,
+          "rs1": 0.3299704750979071,
           "rnk1": 1.13,
-          "rs3": 0.649804301049731,
+          "rs3": 0.6498042698961003,
           "rnk3": 0.59,
-          "rs6": 0.37170957178779757,
+          "rs6": 0.3717095460363792,
           "rnk6": 11.41,
           "adr": 5.57,
           "high52": 72.37,
@@ -73175,11 +73377,11 @@ window.TEAM2_DATA = {
           "ret1d": 5.7,
           "ret5d": 8.71,
           "dollarVolM": 764.1,
-          "rs1": 0.055499575819417675,
+          "rs1": 0.055499620966533596,
           "rnk1": 15.46,
-          "rs3": 0.13731485997530282,
+          "rs3": 0.13731490290244613,
           "rnk3": 36.47,
-          "rs6": 0.4142513423397941,
+          "rs6": 0.4142513968443713,
           "rnk6": 8.97,
           "adr": 2.59,
           "high52": 91.96,
@@ -73216,11 +73418,11 @@ window.TEAM2_DATA = {
           "ret1d": 5.23,
           "ret5d": 27.02,
           "dollarVolM": 747.3,
-          "rs1": 0.2159768151387984,
+          "rs1": 0.21597678042686114,
           "rnk1": 2.75,
-          "rs3": 0.18193107657093743,
+          "rs3": 0.18193104652409248,
           "rnk3": 27.55,
-          "rs6": 0.7748894831752426,
+          "rs6": 0.7748894366958755,
           "rnk6": 1.94,
           "adr": 6.4,
           "high52": 84.83,
@@ -73257,11 +73459,11 @@ window.TEAM2_DATA = {
           "ret1d": 6.61,
           "ret5d": 32.45,
           "dollarVolM": 554.4,
-          "rs1": 0.11712760245857998,
+          "rs1": 0.11712755871362043,
           "rnk1": 7.62,
-          "rs3": -0.20624994711178124,
+          "rs3": -0.2062499736444799,
           "rnk3": 93.64,
-          "rs6": 0.34578307480705567,
+          "rs6": 0.3457830273458131,
           "rnk6": 12.85,
           "adr": 7.86,
           "high52": 59.34,
@@ -73446,11 +73648,11 @@ window.TEAM2_DATA = {
           "ret1d": 7.44,
           "ret5d": 27.98,
           "dollarVolM": 37.9,
-          "rs1": 0.6531356222833603,
+          "rs1": 0.6531356071055198,
           "rnk1": 0.23,
-          "rs3": 0.3011527168629646,
+          "rs3": 0.301152706033448,
           "rnk3": 8.7,
-          "rs6": 0.6276900737302662,
+          "rs6": 0.6276900599318131,
           "rnk6": 3.38,
           "adr": 6.99,
           "high52": 99.24,
@@ -73487,11 +73689,11 @@ window.TEAM2_DATA = {
           "ret1d": 2.06,
           "ret5d": 24.2,
           "dollarVolM": 1452.3,
-          "rs1": 0.6177374735011457,
+          "rs1": 0.6177375065169177,
           "rnk1": 0.32,
-          "rs3": 0.5996787935172164,
+          "rs3": 0.599678823480474,
           "rnk3": 0.68,
-          "rs6": 0.28853612204526363,
+          "rs6": 0.2885361459868772,
           "rnk6": 18.08,
           "adr": 7.99,
           "high52": 97.36,
@@ -73528,11 +73730,11 @@ window.TEAM2_DATA = {
           "ret1d": 0.72,
           "ret5d": 35.33,
           "dollarVolM": 1841.7,
-          "rs1": 0.5879718589555658,
+          "rs1": 0.5879718098242298,
           "rnk1": 0.41,
-          "rs3": -0.2242509918237537,
+          "rs3": -0.22425101252265806,
           "rnk3": 94.63,
-          "rs6": -0.2766318200577678,
+          "rs6": -0.27663183939017016,
           "rnk6": 91.75,
           "adr": 9.5,
           "high52": 36.89,
@@ -73565,11 +73767,11 @@ window.TEAM2_DATA = {
           "ret1d": 2.23,
           "ret5d": 8.22,
           "dollarVolM": 48.2,
-          "rs1": 0.413066901745801,
+          "rs1": 0.41306685373072904,
           "rnk1": 0.5,
-          "rs3": 0.45820371078284383,
+          "rs3": 0.45820366575506444,
           "rnk3": 2.21,
-          "rs6": 0.16319083216872615,
+          "rs6": 0.1631907965935436,
           "rnk6": 29.53,
           "adr": 9.53,
           "high52": 96.27,
@@ -73688,11 +73890,11 @@ window.TEAM2_DATA = {
           "ret1d": 2.55,
           "ret5d": 1.11,
           "dollarVolM": 341.8,
-          "rs1": 0.3809205186542276,
+          "rs1": 0.38092049956284396,
           "rnk1": 0.77,
-          "rs3": -0.04855933436341647,
+          "rs3": -0.04855934591216851,
           "rnk3": 75.97,
-          "rs6": -0.0895686612560843,
+          "rs6": -0.0895686723486789,
           "rnk6": 75.07,
           "adr": 7.21,
           "high52": 33.64,
@@ -73770,11 +73972,11 @@ window.TEAM2_DATA = {
           "ret1d": 4.59,
           "ret5d": 11.39,
           "dollarVolM": 10582.8,
-          "rs1": 0.33205635063912137,
+          "rs1": 0.3320563377489084,
           "rnk1": 0.95,
-          "rs3": 0.314386991498407,
+          "rs3": 0.314386980042528,
           "rnk3": 6.99,
-          "rs6": 0.20200920693230157,
+          "rs6": 0.20200919646048332,
           "rnk6": 26.1,
           "adr": 4.12,
           "high52": 98.98,
@@ -73852,11 +74054,11 @@ window.TEAM2_DATA = {
           "ret1d": 6.22,
           "ret5d": 4.64,
           "dollarVolM": 929.4,
-          "rs1": 0.32997050259535105,
+          "rs1": 0.3299704750979071,
           "rnk1": 1.13,
-          "rs3": 0.649804301049731,
+          "rs3": 0.6498042698961003,
           "rnk3": 0.59,
-          "rs6": 0.37170957178779757,
+          "rs6": 0.3717095460363792,
           "rnk6": 11.41,
           "adr": 5.57,
           "high52": 72.37,
@@ -73893,11 +74095,11 @@ window.TEAM2_DATA = {
           "ret1d": 8.93,
           "ret5d": 29.81,
           "dollarVolM": 145.6,
-          "rs1": 0.32526955170955735,
+          "rs1": 0.3252695335910662,
           "rnk1": 1.22,
-          "rs3": 0.039711740837167,
+          "rs3": 0.03971172827159838,
           "rnk3": 57.12,
-          "rs6": -0.15515324936875785,
+          "rs6": -0.15515325945832537,
           "rnk6": 84.54,
           "adr": 7.49,
           "high52": 68.69,
@@ -73999,11 +74201,11 @@ window.TEAM2_DATA = {
           "ret1d": -0.27,
           "ret5d": 13.25,
           "dollarVolM": 21.9,
-          "rs1": 0.3078705150390844,
+          "rs1": 0.3078704805893098,
           "rnk1": 1.49,
-          "rs3": 0.3087430573388879,
+          "rs3": 0.30874302632058703,
           "rnk3": 7.71,
-          "rs6": 0.025010212389338163,
+          "rs6": 0.025010188392140406,
           "rnk6": 54.51,
           "adr": 2.87,
           "high52": 77.55,
@@ -74040,11 +74242,11 @@ window.TEAM2_DATA = {
           "ret1d": 3.28,
           "ret5d": 11.91,
           "dollarVolM": 180.1,
-          "rs1": 0.30075063192787077,
+          "rs1": 0.30075065882237484,
           "rnk1": 1.58,
-          "rs3": 0.3013967555246954,
+          "rs3": 0.3013967797216754,
           "rnk3": 8.61,
-          "rs6": 0.5776783932530466,
+          "rs6": 0.5776784230824192,
           "rnk6": 4.37,
           "adr": 6.24,
           "high52": 99.15,
@@ -74122,11 +74324,11 @@ window.TEAM2_DATA = {
           "ret1d": 0.19,
           "ret5d": 4.08,
           "dollarVolM": 330.4,
-          "rs1": 0.28333998476278016,
+          "rs1": 0.2833399592015287,
           "rnk1": 1.76,
-          "rs3": 0.46080751564822087,
+          "rs3": 0.4608074892968016,
           "rnk3": 2.12,
-          "rs6": 0.46768513379307775,
+          "rs6": 0.46768510717968415,
           "rnk6": 6.9,
           "adr": 6.08,
           "high52": 87.4,
@@ -74204,11 +74406,11 @@ window.TEAM2_DATA = {
           "ret1d": -1.81,
           "ret5d": 0.18,
           "dollarVolM": 355.3,
-          "rs1": 0.24947878395455153,
+          "rs1": 0.2494787440449026,
           "rnk1": 1.94,
-          "rs3": 0.4180410594776684,
+          "rs3": 0.4180410185754798,
           "rnk3": 3.02,
-          "rs6": 1.0670381236344402,
+          "rs6": 1.0670380626060665,
           "rnk6": 0.59,
           "adr": 5.16,
           "high52": 92.51,
@@ -74384,11 +74586,11 @@ window.TEAM2_DATA = {
           "ret1d": -9.91,
           "ret5d": 2.05,
           "dollarVolM": 254.3,
-          "rs1": 0.18582956512160245,
+          "rs1": 0.1858295464182862,
           "rnk1": 3.74,
-          "rs3": 2.7300707917693035,
+          "rs3": 2.7300707366502603,
           "rnk3": 0.14,
-          "rs6": 2.186284277554191,
+          "rs6": 2.186284230555866,
           "rnk6": 0.23,
           "adr": 6.91,
           "high52": 82.72,
@@ -74408,11 +74610,11 @@ window.TEAM2_DATA = {
           "ret1d": 1.9,
           "ret5d": 4.43,
           "dollarVolM": 299.6,
-          "rs1": 0.07123288712368014,
+          "rs1": 0.0712328768699792,
           "rnk1": 12.58,
-          "rs3": 0.8104205836131863,
+          "rs3": 0.8104205678499748,
           "rnk3": 0.23,
-          "rs6": 0.9902587079614642,
+          "rs6": 0.9902586904929013,
           "rnk6": 0.95,
           "adr": 4.28,
           "high52": 96.69,
@@ -74449,11 +74651,11 @@ window.TEAM2_DATA = {
           "ret1d": 4.26,
           "ret5d": -0.96,
           "dollarVolM": 208.4,
-          "rs1": -0.011500253940567577,
+          "rs1": -0.011500266037916068,
           "rnk1": 35.03,
-          "rs3": 0.6966511319618806,
+          "rs3": 0.696651113208234,
           "rnk3": 0.32,
-          "rs6": -0.009721411335904873,
+          "rs6": -0.009721421947680761,
           "rnk6": 63.35,
           "adr": 6.11,
           "high52": 52.42,
@@ -74490,11 +74692,11 @@ window.TEAM2_DATA = {
           "ret1d": 0.18,
           "ret5d": -2.59,
           "dollarVolM": 101.7,
-          "rs1": -0.03595639403411967,
+          "rs1": -0.035956430021828995,
           "rnk1": 46.75,
-          "rs3": 0.6687972594716358,
+          "rs3": 0.668797203325841,
           "rnk3": 0.41,
-          "rs6": 0.464764182850886,
+          "rs6": 0.4647641336983524,
           "rnk6": 7.17,
           "adr": 2.39,
           "high52": 94.88,
@@ -74572,11 +74774,11 @@ window.TEAM2_DATA = {
           "ret1d": 6.22,
           "ret5d": 4.64,
           "dollarVolM": 929.4,
-          "rs1": 0.32997050259535105,
+          "rs1": 0.3299704750979071,
           "rnk1": 1.13,
-          "rs3": 0.649804301049731,
+          "rs3": 0.6498042698961003,
           "rnk3": 0.59,
-          "rs6": 0.37170957178779757,
+          "rs6": 0.3717095460363792,
           "rnk6": 11.41,
           "adr": 5.57,
           "high52": 72.37,
@@ -74613,11 +74815,11 @@ window.TEAM2_DATA = {
           "ret1d": 2.06,
           "ret5d": 24.2,
           "dollarVolM": 1452.3,
-          "rs1": 0.6177374735011457,
+          "rs1": 0.6177375065169177,
           "rnk1": 0.32,
-          "rs3": 0.5996787935172164,
+          "rs3": 0.599678823480474,
           "rnk3": 0.68,
-          "rs6": 0.28853612204526363,
+          "rs6": 0.2885361459868772,
           "rnk6": 18.08,
           "adr": 7.99,
           "high52": 97.36,
@@ -74654,11 +74856,11 @@ window.TEAM2_DATA = {
           "ret1d": 1.12,
           "ret5d": 0.81,
           "dollarVolM": 99.8,
-          "rs1": 0.009234611728297447,
+          "rs1": 0.009234601406931463,
           "rnk1": 26.47,
-          "rs3": 0.5490665421907843,
+          "rs3": 0.5490665279400624,
           "rnk3": 0.77,
-          "rs6": 0.6914015661718519,
+          "rs6": 0.6914015504692509,
           "rnk6": 2.75,
           "adr": 2.21,
           "high52": 98.73,
@@ -74695,11 +74897,11 @@ window.TEAM2_DATA = {
           "ret1d": 4.57,
           "ret5d": 5.91,
           "dollarVolM": 103.9,
-          "rs1": 0.045551539952279334,
+          "rs1": 0.04555156080759105,
           "rnk1": 17,
-          "rs3": 0.5468380478375723,
+          "rs3": 0.5468380756364231,
           "rnk3": 0.86,
-          "rs6": 0.01334111138689656,
+          "rs6": 0.013341129167923849,
           "rnk6": 56.76,
           "adr": 7.58,
           "high52": 81.98,
@@ -74736,11 +74938,11 @@ window.TEAM2_DATA = {
           "ret1d": 4.92,
           "ret5d": -0.35,
           "dollarVolM": 625.3,
-          "rs1": 0.24488307808671944,
+          "rs1": 0.24488309654865376,
           "rnk1": 2.3,
-          "rs3": 0.5460236208957294,
+          "rs3": 0.546023641707308,
           "rnk3": 0.95,
-          "rs6": 0.8693145500433832,
+          "rs6": 0.8693145755578066,
           "rnk6": 1.4,
           "adr": 3.9,
           "high52": 95.12,
@@ -74777,11 +74979,11 @@ window.TEAM2_DATA = {
           "ret1d": 2.94,
           "ret5d": -0.94,
           "dollarVolM": 278.8,
-          "rs1": -0.02980470466707146,
+          "rs1": -0.02980467221019546,
           "rnk1": 43.87,
-          "rs3": 0.5211136845917745,
+          "rs3": 0.5211137302298025,
           "rnk3": 1.04,
-          "rs6": 1.0144610946438835,
+          "rs6": 1.0144611561790138,
           "rnk6": 0.86,
           "adr": 3.35,
           "high52": 69.03,
@@ -74859,11 +75061,11 @@ window.TEAM2_DATA = {
           "ret1d": 1.84,
           "ret5d": 4.89,
           "dollarVolM": 665.2,
-          "rs1": 0.11612377309030703,
+          "rs1": 0.11612375338338421,
           "rnk1": 7.89,
-          "rs3": 0.5152548443387002,
+          "rs3": 0.515254820192318,
           "rnk3": 1.22,
-          "rs6": 0.7401349057745563,
+          "rs6": 0.7401348777161022,
           "rnk6": 2.12,
           "adr": 3.91,
           "high52": 93.94,
@@ -74900,11 +75102,11 @@ window.TEAM2_DATA = {
           "ret1d": 2.54,
           "ret5d": 13.98,
           "dollarVolM": 418.6,
-          "rs1": 0.1622858019476481,
+          "rs1": 0.1622858584094031,
           "rnk1": 4.91,
-          "rs3": 0.5111319047889602,
+          "rs3": 0.5111319711459444,
           "rnk3": 1.31,
-          "rs6": 0.6586016911731535,
+          "rs6": 0.6586017647094864,
           "rnk6": 3.11,
           "adr": 4.38,
           "high52": 99.32,
@@ -74982,11 +75184,11 @@ window.TEAM2_DATA = {
           "ret1d": -0.3,
           "ret5d": -1.39,
           "dollarVolM": 33.5,
-          "rs1": 0.010049466600908455,
+          "rs1": 0.010049441232215052,
           "rnk1": 26.01,
-          "rs3": 0.502741047014492,
+          "rs3": 0.5027410131224674,
           "rnk3": 1.49,
-          "rs6": 0.7031292013374589,
+          "rs6": 0.7031291624915578,
           "rnk6": 2.66,
           "adr": 2.93,
           "high52": 95.23,
@@ -75023,11 +75225,11 @@ window.TEAM2_DATA = {
           "ret1d": 0.06,
           "ret5d": 0.18,
           "dollarVolM": 769,
-          "rs1": 0.1286225296611571,
+          "rs1": 0.12862257191171328,
           "rnk1": 7.08,
-          "rs3": 0.48717071679326307,
+          "rs3": 0.48717076700729417,
           "rnk3": 1.58,
-          "rs6": 0.6766803965212184,
+          "rs6": 0.6766804537667209,
           "rnk6": 2.84,
           "adr": 0.81,
           "high52": 91.52,
@@ -75064,11 +75266,11 @@ window.TEAM2_DATA = {
           "ret1d": 1.1,
           "ret5d": 2.33,
           "dollarVolM": 53.7,
-          "rs1": 0.0764427430600384,
+          "rs1": 0.07644277568694485,
           "rnk1": 11.86,
-          "rs3": 0.4849335021072715,
+          "rs3": 0.4849335426137483,
           "rnk3": 1.67,
-          "rs6": 0.7274257032696165,
+          "rs6": 0.7274257509906138,
           "rnk6": 2.3,
           "adr": 3.98,
           "high52": 94.68,
@@ -75105,11 +75307,11 @@ window.TEAM2_DATA = {
           "ret1d": 2.66,
           "ret5d": 27.15,
           "dollarVolM": 346.9,
-          "rs1": 0.1749464644948188,
+          "rs1": 0.1749464582392939,
           "rnk1": 4.37,
-          "rs3": 0.4843896260188648,
+          "rs3": 0.48438961887941484,
           "rnk3": 1.76,
-          "rs6": 0.33528492796016957,
+          "rs6": 0.33528492154689254,
           "rnk6": 14.11,
           "adr": 6.48,
           "high52": 96.12,
@@ -75364,11 +75566,11 @@ window.TEAM2_DATA = {
           "ret1d": -9.91,
           "ret5d": 2.05,
           "dollarVolM": 254.3,
-          "rs1": 0.18582956512160245,
+          "rs1": 0.1858295464182862,
           "rnk1": 3.74,
-          "rs3": 2.7300707917693035,
+          "rs3": 2.7300707366502603,
           "rnk3": 0.14,
-          "rs6": 2.186284277554191,
+          "rs6": 2.186284230555866,
           "rnk6": 0.23,
           "adr": 6.91,
           "high52": 82.72,
@@ -75388,11 +75590,11 @@ window.TEAM2_DATA = {
           "ret1d": 1.2,
           "ret5d": -6.28,
           "dollarVolM": 9.5,
-          "rs1": 0.133427714996488,
+          "rs1": 0.1334277195176106,
           "rnk1": 6.72,
-          "rs3": 0.39929894979943353,
+          "rs3": 0.3992989548154719,
           "rnk3": 3.65,
-          "rs6": 1.2732651227079637,
+          "rs6": 1.2732651310861594,
           "rnk6": 0.32,
           "adr": 7.34,
           "high52": 90.49,
@@ -75466,11 +75668,11 @@ window.TEAM2_DATA = {
           "ret1d": 2.63,
           "ret5d": -0.28,
           "dollarVolM": 67.2,
-          "rs1": 0.03746045830774664,
+          "rs1": 0.037460483966632395,
           "rnk1": 18.71,
-          "rs3": 0.23477744471365075,
+          "rs3": 0.23477747181285682,
           "rnk3": 16.91,
-          "rs6": 1.088574321450348,
+          "rs6": 1.0885743688378897,
           "rnk6": 0.5,
           "adr": 3.07,
           "high52": 89.11,
@@ -75507,11 +75709,11 @@ window.TEAM2_DATA = {
           "ret1d": -1.81,
           "ret5d": 0.18,
           "dollarVolM": 355.3,
-          "rs1": 0.24947878395455153,
+          "rs1": 0.2494787440449026,
           "rnk1": 1.94,
-          "rs3": 0.4180410594776684,
+          "rs3": 0.4180410185754798,
           "rnk3": 3.02,
-          "rs6": 1.0670381236344402,
+          "rs6": 1.0670380626060665,
           "rnk6": 0.59,
           "adr": 5.16,
           "high52": 92.51,
@@ -75548,11 +75750,11 @@ window.TEAM2_DATA = {
           "ret1d": 5.91,
           "ret5d": 3.95,
           "dollarVolM": 69.1,
-          "rs1": 0.03548197404787102,
+          "rs1": 0.03548202222084575,
           "rnk1": 19.16,
-          "rs3": 0.23837195262166416,
+          "rs3": 0.238372003750787,
           "rnk3": 16.55,
-          "rs6": 1.0420007035153631,
+          "rs6": 1.0420007905794533,
           "rnk6": 0.68,
           "adr": 3.93,
           "high52": 87.94,
@@ -75630,11 +75832,11 @@ window.TEAM2_DATA = {
           "ret1d": 2.94,
           "ret5d": -0.94,
           "dollarVolM": 278.8,
-          "rs1": -0.02980470466707146,
+          "rs1": -0.02980467221019546,
           "rnk1": 43.87,
-          "rs3": 0.5211136845917745,
+          "rs3": 0.5211137302298025,
           "rnk3": 1.04,
-          "rs6": 1.0144610946438835,
+          "rs6": 1.0144611561790138,
           "rnk6": 0.86,
           "adr": 3.35,
           "high52": 69.03,
@@ -75671,11 +75873,11 @@ window.TEAM2_DATA = {
           "ret1d": 1.9,
           "ret5d": 4.43,
           "dollarVolM": 299.6,
-          "rs1": 0.07123288712368014,
+          "rs1": 0.0712328768699792,
           "rnk1": 12.58,
-          "rs3": 0.8104205836131863,
+          "rs3": 0.8104205678499748,
           "rnk3": 0.23,
-          "rs6": 0.9902587079614642,
+          "rs6": 0.9902586904929013,
           "rnk6": 0.95,
           "adr": 4.28,
           "high52": 96.69,
@@ -75712,11 +75914,11 @@ window.TEAM2_DATA = {
           "ret1d": 1.7,
           "ret5d": 18.96,
           "dollarVolM": 210.7,
-          "rs1": 0.19217342623443914,
+          "rs1": 0.19217339432341343,
           "rnk1": 3.47,
-          "rs3": -0.06666529061158816,
+          "rs3": -0.0666653123813501,
           "rnk3": 79.4,
-          "rs6": 0.9389403737356398,
+          "rs6": 0.9389403259773017,
           "rnk6": 1.04,
           "adr": 8.27,
           "high52": 69.38,
@@ -75740,7 +75942,7 @@ window.TEAM2_DATA = {
           "rnk1": 46.39,
           "rs3": 0.34750791137217807,
           "rnk3": 5,
-          "rs6": 0.8996377531700146,
+          "rs6": 0.8996378670738421,
           "rnk6": 1.13,
           "adr": 4.57,
           "high52": 78.51,
@@ -75777,11 +75979,11 @@ window.TEAM2_DATA = {
           "ret1d": 2.96,
           "ret5d": -1.59,
           "dollarVolM": 539.8,
-          "rs1": 0.02339790353773035,
+          "rs1": 0.023397911669246242,
           "rnk1": 22.77,
-          "rs3": 0.2541436570353949,
+          "rs3": 0.25414366588235215,
           "rnk3": 13.57,
-          "rs6": 0.893879813032618,
+          "rs6": 0.893879826773086,
           "rnk6": 1.22,
           "adr": 4.53,
           "high52": 86.39,
@@ -75814,11 +76016,11 @@ window.TEAM2_DATA = {
           "ret1d": 1.23,
           "ret5d": 2.76,
           "dollarVolM": 125.4,
-          "rs1": -0.014219470028288266,
+          "rs1": -0.014219519938093249,
           "rnk1": 37.02,
-          "rs3": -0.03965922584427237,
+          "rs3": -0.03965926797141338,
           "rnk3": 73.62,
-          "rs6": 0.8740114991337474,
+          "rs6": 0.8740114126935437,
           "rnk6": 1.31,
           "adr": 4.42,
           "high52": 71.17,
@@ -75838,11 +76040,11 @@ window.TEAM2_DATA = {
           "ret1d": 4.92,
           "ret5d": -0.35,
           "dollarVolM": 625.3,
-          "rs1": 0.24488307808671944,
+          "rs1": 0.24488309654865376,
           "rnk1": 2.3,
-          "rs3": 0.5460236208957294,
+          "rs3": 0.546023641707308,
           "rnk3": 0.95,
-          "rs6": 0.8693145500433832,
+          "rs6": 0.8693145755578066,
           "rnk6": 1.4,
           "adr": 3.9,
           "high52": 95.12,
@@ -75879,11 +76081,11 @@ window.TEAM2_DATA = {
           "ret1d": -0.47,
           "ret5d": 6.02,
           "dollarVolM": 147.1,
-          "rs1": 0.05431605356236963,
+          "rs1": 0.054316109339282694,
           "rnk1": 15.64,
-          "rs3": 0.3403728530672586,
+          "rs3": 0.3403729164056282,
           "rnk3": 5.18,
-          "rs6": 0.852347859930213,
+          "rs6": 0.852347949448442,
           "rnk6": 1.49,
           "adr": 2.6,
           "high52": 98.59,
@@ -76084,11 +76286,11 @@ window.TEAM2_DATA = {
           "ret1d": 5.23,
           "ret5d": 27.02,
           "dollarVolM": 747.3,
-          "rs1": 0.2159768151387984,
+          "rs1": 0.21597678042686114,
           "rnk1": 2.75,
-          "rs3": 0.18193107657093743,
+          "rs3": 0.18193104652409248,
           "rnk3": 27.55,
-          "rs6": 0.7748894831752426,
+          "rs6": 0.7748894366958755,
           "rnk6": 1.94,
           "adr": 6.4,
           "high52": 84.83,
@@ -77290,585 +77492,6 @@ window.TEAM2_DATA = {
         }
       ],
       "asOf": "2026-12-18"
-    },
-    "llmCarried": {
-      "lists": [
-        {
-          "key": "dollar",
-          "commonIndustries": [
-            {
-              "industry": "Semiconductors",
-              "tickers": [
-                "NVDA",
-                "MU",
-                "AVGO",
-                "AMD",
-                "INTC",
-                "MRVL",
-                "TSM"
-              ],
-              "why": "AI 칩 수요가 이어진다는 확인과 낙폭 반등이 겹쳤다. 마이크론 실적 발표, 대만 TSMC 11월 매출, 루트닉 청문회를 앞둔 칩주 랠리가 한꺼번에 나왔다."
-            },
-            {
-              "industry": "Internet Content & Information",
-              "tickers": [
-                "GOOGL",
-                "GOOG",
-                "NBIS"
-              ],
-              "why": "이유 확인 안 됨. 알파벳은 기업용 AI 모델 출시 기사가 있었고, 네비우스는 AI 인프라 반등 흐름에 가까우나 같은 업종으로 묶을 직접 근거는 없다."
-            },
-            {
-              "industry": "Software - Infrastructure",
-              "tickers": [
-                "ORCL",
-                "PLTR",
-                "CRWV"
-              ],
-              "why": "오라클과 코어위브는 AI 데이터센터 투자 불안이 누그러지며 반등했다. 팔란티어는 이유 확인 안 됨."
-            },
-            {
-              "industry": "Computer Hardware",
-              "tickers": [
-                "WDC",
-                "STX"
-              ],
-              "why": "AI 데이터센터에 들어가는 대용량 하드디스크 수요가 강하고 공급이 빡빡해 가격과 마진이 좋아지는 구조다. 메모리 부족 흐름의 수혜로 함께 올랐다."
-            },
-            {
-              "industry": "Semiconductor Equipment & Materials",
-              "tickers": [
-                "LRCX",
-                "AMAT"
-              ],
-              "why": "메모리 업체의 설비투자 확대 기대가 장비주로 이어졌다. 마이크론 실적과 AI 수요 속에서 두 회사 모두 최근 실적과 전망이 좋았다."
-            }
-          ],
-          "themes": [
-            {
-              "name": "AI 칩 반등과 마이크론 실적",
-              "plainKo": "마이크론 실적과 TSMC 매출로 AI 칩 수요가 확인됐다. 루트닉 청문회를 앞둔 칩주 반등이 겹쳐 반도체가 함께 올랐다.",
-              "why": "엔비디아·AMD는 청문회를 앞둔 칩주 랠리 기사에 함께 나왔다. 마이크론은 분기 매출이 크게 늘었고, TSMC는 11월 매출이 AI 수요로 강했다.",
-              "tickers": [
-                "NVDA",
-                "AMD",
-                "AVGO",
-                "INTC",
-                "MRVL",
-                "TSM",
-                "MU"
-              ],
-              "sources": [
-                {
-                  "title": "Chip stocks rally ahead of Lutnick's Nvidia grilling",
-                  "publisher": "CNBC",
-                  "url": "https://www.cnbc.com/2026/12/17/nvidia-lutnick-testimony-chips-tech-rebound.html",
-                  "date": "2026-12-17",
-                  "quote": "Chip stocks rally ahead of Lutnick's Nvidia grilling",
-                  "verified": "ok",
-                  "httpStatus": 200
-                },
-                {
-                  "title": "TSMC's November sales jump as AI chip demand stays strong",
-                  "publisher": "CNBC",
-                  "url": "https://www.cnbc.com/2026/12/10/tsmcs-trade-surge-november.html",
-                  "date": "2026-12-10",
-                  "quote": "TSMC’s November sales jump as AI chip demand stays strong",
-                  "verified": "ok",
-                  "httpStatus": 200
-                }
-              ]
-            },
-            {
-              "name": "AI 메모리·저장장치 공급 부족",
-              "plainKo": "마이크론이 메모리 부족이 더 심해진다고 밝혔다. 같은 병목의 수혜로 저장장치와 장비 업체가 함께 올랐다.",
-              "why": "마이크론은 실적 발표에서 메모리 부족 심화를 말했다. 웨스턴디지털·시게이트는 데이터센터용 디스크 수요가 강하다. 램리서치·AMAT는 메모리 투자 확대의 장비 수혜주다.",
-              "tickers": [
-                "MU",
-                "WDC",
-                "STX",
-                "LRCX",
-                "AMAT"
-              ],
-              "sources": [
-                {
-                  "title": "Micron sees memory shortages intensifying despite AI financing concerns",
-                  "publisher": "CNBC",
-                  "url": "https://www.cnbc.com/video/2026/12/17/micron-sees-memory-shortages-intensifying-despite-ai-financing-concerns.html",
-                  "date": "2026-12-17",
-                  "quote": "Micron sees memory shortages intensifying despite AI financing concerns",
-                  "verified": "ok",
-                  "httpStatus": 200
-                },
-                {
-                  "title": "Data storage demand is strong. That should boost this stock, Morgan Stanley says",
-                  "publisher": "CNBC",
-                  "url": "https://www.cnbc.com/2026/10/20/this-data-storage-stock-should-get-a-big-boost-morgan-stanley-says.html",
-                  "date": "2026-10-20",
-                  "quote": "Data storage demand is strong. That should boost this stock, Morgan Stanley says",
-                  "verified": "ok",
-                  "httpStatus": 200
-                }
-              ]
-            },
-            {
-              "name": "AI 인프라 자금 불안 완화 뒤 저가 매수",
-              "plainKo": "AI 데이터센터 투자 불안으로 크게 빠졌던 종목에 저가 매수가 들어왔다. 코어위브는 자금 조달 소식도 있었다.",
-              "why": "코어위브는 투자등급 자금 조달을 마쳤고 공포가 과했다는 평가가 나왔다. 오라클은 AI 부채 우려 속에서도 반등했고, 네비우스도 AI 인프라 반등 흐름에 있다.",
-              "tickers": [
-                "CRWV",
-                "ORCL",
-                "NBIS"
-              ],
-              "sources": [
-                {
-                  "title": "The CoreWeave panic is overdone. Here's why",
-                  "publisher": "CNBC",
-                  "url": "https://www.cnbc.com/2026/12/11/the-coreweave-panic-is-overdone-heres-why.html",
-                  "date": "2026-12-11",
-                  "quote": "The CoreWeave panic is overdone. Here's why",
-                  "verified": "ok",
-                  "httpStatus": 200
-                },
-                {
-                  "title": "Doubts around Oracle reflect uncertainty across the entire AI trade",
-                  "publisher": "CNBC",
-                  "url": "https://www.cnbc.com/2026/12/15/doubts-around-oracle-reflect-uncertainty-across-the-entire-ai-trade.html",
-                  "date": "2026-12-15",
-                  "quote": "Doubts around Oracle reflect uncertainty across the entire AI trade",
-                  "verified": "ok",
-                  "httpStatus": 200
-                }
-              ]
-            }
-          ],
-          "unexplained": [
-            "PLTR",
-            "GOOGL",
-            "GOOG",
-            "MRNA",
-            "BE",
-            "LITE"
-          ],
-          "narrative": "거래대금 상위 20종목 중 대부분이 AI 반도체와 데이터센터 인프라에 몰렸다. 마이크론 실적에서 메모리 부족이 이어진다고 확인되자 메모리·저장장치·장비주가 함께 올랐다. 낙폭이 컸던 AI 인프라주에는 저가 매수도 붙었다. 모더나와 블룸에너지는 각자 재료(암 백신 임상, 데이터센터 전력)로 올라 AI 흐름과는 별개다. 이 흐름은 AI 데이터센터 자금 조달 불안이 다시 커지지 않는지가 관건이다.",
-          "label": "거래대금 상위",
-          "factcheck": {
-            "verdict": "pass",
-            "removed": 0
-          }
-        },
-        {
-          "key": "m1",
-          "commonIndustries": [
-            {
-              "industry": "Biotechnology",
-              "tickers": [
-                "SLGL",
-                "INSM",
-                "KOD",
-                "KYMR"
-              ],
-              "why": "SLGL·KOD·KYMR는 임상 시험에서 목표를 달성했다는 발표가 주가를 끌어올렸다. INSM은 사노피 인수 합의가 원인이다."
-            },
-            {
-              "industry": "Software - Infrastructure",
-              "tickers": [
-                "FFIV",
-                "PANW",
-                "FTNT",
-                "ZS"
-              ],
-              "why": "사이버 보안 종목들이 AI발 공격과 양자 컴퓨터 이후의 암호 취약성 우려 속에 함께 올랐다. ZS는 CrowdStrike 인수 발표, FFIV는 보안 기업 인수 발표도 겹쳤다."
-            },
-            {
-              "industry": "Semiconductors",
-              "tickers": [
-                "LSCC",
-                "CBRS",
-                "PI"
-              ],
-              "why": "LSCC와 CBRS는 AI·데이터센터 수요에 따른 매출 성장이 배경이다. PI는 업종 공통 이유 확인 안 됨."
-            },
-            {
-              "industry": "Communication Equipment",
-              "tickers": [
-                "FEIM",
-                "CSCO"
-              ],
-              "why": "이유 확인 안 됨. FEIM은 실적 발표 급등, CSCO는 AI 네트워크 장비 주문 때문으로 서로 다른 이유다."
-            },
-            {
-              "industry": "Aerospace & Defense",
-              "tickers": [
-                "AXON",
-                "AVAV"
-              ],
-              "why": "AVAV는 사상 최대 수주잔고와 늘어나는 국방 지출이 거론됐다. AXON의 상승 이유는 확인 안 됨."
-            }
-          ],
-          "themes": [
-            {
-              "name": "사이버 보안 수요 확대와 인수 소식",
-              "plainKo": "AI 공격과 암호 해독 위험이 커지며 보안 업체에 관심이 몰렸다. 인수 발표까지 겹친 종목이 있다.",
-              "why": "PANW·FTNT·ZS는 보안 업종 강세 기사에 함께 언급됐다. ZS는 CrowdStrike 인수 합의, FFIV는 12월 초 보안 기업 Zenity 인수 발표가 있었다.",
-              "tickers": [
-                "PANW",
-                "FTNT",
-                "ZS",
-                "FFIV"
-              ],
-              "sources": [
-                {
-                  "title": "Cybersecurity stocks have been on a roll. But investors are cautious about valuations",
-                  "publisher": "CNBC",
-                  "url": "https://www.cnbc.com/2026/12/11/cybersecurity-stocks-post-quantum-valuation-risk.html",
-                  "date": "2026-12-11",
-                  "quote": "Cybersecurity stocks have been on a roll. But investors are cautious about valuations",
-                  "verified": "ok",
-                  "httpStatus": 200
-                },
-                {
-                  "title": "CrowdStrike CEO defends Zscaler acquisition, calls it a 'winning combination'",
-                  "publisher": "CNBC",
-                  "url": "https://www.cnbc.com/2026/11/23/crowdstrike-zscaler-deal-ceo-george-kurtz.html",
-                  "date": "2026-11-23",
-                  "quote": "CrowdStrike CEO defends Zscaler acquisition, calls it a 'winning combination'",
-                  "verified": "ok",
-                  "httpStatus": 200
-                }
-              ]
-            },
-            {
-              "name": "AI 데이터센터 인프라 투자",
-              "plainKo": "AI 투자가 이어지며 칩·네트워크·저장장치·냉각 장비 업체 매출이 늘고 있다.",
-              "why": "CBRS는 엔비디아와 AI 추론 협력을 발표했다. CSCO는 AI 인프라 매출이 두 배로 늘 것이라 밝혔고, WDC는 데이터센터용 대용량 디스크 수요가, MOD는 데이터센터 냉각 사업이 배경이다.",
-              "tickers": [
-                "CBRS",
-                "CSCO",
-                "WDC",
-                "MOD"
-              ],
-              "sources": [
-                {
-                  "title": "Cerebras stock soars 17% on Nvidia AI inference partnership",
-                  "publisher": "CNBC",
-                  "url": "https://www.cnbc.com/2026/12/01/cerebras-stock-nvidia-partnership.html",
-                  "date": "2026-12-01",
-                  "quote": "Cerebras stock soars 17% on Nvidia AI inference partnership",
-                  "verified": "ok",
-                  "httpStatus": 200
-                },
-                {
-                  "title": "Cisco beats on earnings, says AI infrastructure revenue will double this fiscal year",
-                  "publisher": "CNBC",
-                  "url": "https://www.cnbc.com/2026/11/12/cisco-csco-q1-2027-earnings.html",
-                  "date": "2026-11-12",
-                  "quote": "Cisco beats on earnings, says AI infrastructure revenue will double this fiscal year",
-                  "verified": "ok",
-                  "httpStatus": 200
-                }
-              ]
-            },
-            {
-              "name": "신약 임상 성공 발표",
-              "plainKo": "임상 시험이 목표를 달성했다는 발표로 소형 바이오주가 급등했다.",
-              "why": "SLGL은 3상에서 1차 목표를 달성했다. KOD는 3상 결과가 나왔고, KYMR은 경구 습진 치료제 2b상이 목표를 충족했다.",
-              "tickers": [
-                "SLGL",
-                "KOD",
-                "KYMR"
-              ],
-              "sources": [
-                {
-                  "title": "Sol-Gel (SLGL) Surges 217% In Premarket As Phase 3 Gorlin Trial Meets Primary Endpoint",
-                  "publisher": "RTTNews",
-                  "url": "https://www.nasdaq.com/articles/sol-gel-slgl-surges-217-premarket-phase-3-gorlin-trial-meets-primary-endpoint",
-                  "date": "2026-11-30",
-                  "quote": "Sol-Gel (SLGL) Surges 217% In Premarket As Phase 3 Gorlin Trial Meets Primary Endpoint",
-                  "verified": "unverified",
-                  "httpStatus": 0
-                },
-                {
-                  "title": "Kodiak's Keyzelody Meets Phase 3 Endpoints In Macular Edema Study; Stock Up",
-                  "publisher": "RTTNews",
-                  "url": "https://www.nasdaq.com/articles/kodiaks-keyzelody-meets-phase-3-endpoints-macular-edema-study-stock",
-                  "date": "2026-12-15",
-                  "quote": "Kodiak's Keyzelody Meets Phase 3 Endpoints In Macular Edema Study; Stock Up",
-                  "verified": "unverified",
-                  "httpStatus": 0
-                },
-                {
-                  "title": "Kymera Therapeutics' Oral Eczema Drug Meets Phase 2b Goal, Setting Up Phase 3 Push",
-                  "publisher": "MarketBeat",
-                  "url": "https://www.nasdaq.com/articles/kymera-therapeutics-oral-eczema-drug-meets-phase-2b-goal-setting-phase-3-push",
-                  "date": "2026-11-27",
-                  "quote": "Kymera Therapeutics' Oral Eczema Drug Meets Phase 2b Goal, Setting Up Phase 3 Push",
-                  "verified": "unverified",
-                  "httpStatus": 0
-                }
-              ]
-            }
-          ],
-          "unexplained": [
-            "NFEGP",
-            "COHR",
-            "FRHC",
-            "AXON"
-          ],
-          "narrative": "이번 달 강한 22종목은 보안 소프트웨어, AI 데이터센터 장비, 바이오 임상·인수 소식 세 갈래로 모였다. 보안은 AI 공격과 암호 취약성 우려에 인수 발표가 겹쳤다. AI 인프라는 칩·네트워크·저장장치·냉각 업체의 매출 성장이 받쳤다. 바이오는 임상 성공과 사노피의 INSM 인수가 주가를 올렸다. 보안 업종의 밸류에이션 부담과 AI 투자 지속 여부가 이 흐름이 이어질지 가를 확인 지점이다.",
-          "label": "RS(1MO)",
-          "factcheck": {
-            "verdict": "pass",
-            "removed": 0
-          }
-        },
-        {
-          "key": "m3",
-          "commonIndustries": [
-            {
-              "industry": "Biotechnology",
-              "tickers": [
-                "KOD",
-                "SLGL",
-                "INSM",
-                "KYMR"
-              ],
-              "why": "KOD와 SLGL은 3상 임상 성공 발표가 주가를 끌어올렸고, INSM은 사노피 인수 합의가 직접 원인입니다. KYMR은 이유 확인 안 됨."
-            },
-            {
-              "industry": "Consulting Services",
-              "tickers": [
-                "FCN",
-                "CRAI",
-                "BAH"
-              ],
-              "why": "CRAI는 분기 매출과 영업이익이 함께 늘었고, FCN은 상승 추세와 업종 내 상대 강세가 기사로 나왔습니다. BAH는 상승 이유가 명시되지 않았습니다."
-            }
-          ],
-          "themes": [
-            {
-              "name": "바이오 3상 임상 성공 발표",
-              "plainKo": "KOD와 SLGL은 3상 임상이 목표를 달성했다는 발표 뒤 크게 올랐습니다. 신약 승인 기대가 주가를 받치고 있습니다.",
-              "why": "코디악은 황반부종 3상에서 평가 지표를 충족했다고 보도됐고, 솔 젤은 피부암 젤 3상이 1차 목표를 달성했습니다. 솔 젤은 FDA 신청 계획까지 나왔습니다.",
-              "tickers": [
-                "KOD",
-                "SLGL"
-              ],
-              "sources": [
-                {
-                  "title": "Kodiak's Keyzelody Meets Phase 3 Endpoints In Macular Edema Study; Stock Up",
-                  "publisher": "RTTNews",
-                  "url": "https://www.nasdaq.com/articles/kodiaks-keyzelody-meets-phase-3-endpoints-macular-edema-study-stock",
-                  "date": "2026-12-15",
-                  "quote": "Kodiak's Keyzelody Meets Phase 3 Endpoints In Macular Edema Study; Stock Up",
-                  "verified": "unverified",
-                  "httpStatus": 0
-                },
-                {
-                  "title": "Sol-Gel Technologies' Skin Cancer Gel Meets Phase 3 Goal, With FDA Filing Planned in 2027",
-                  "publisher": "MarketBeat",
-                  "url": "https://www.nasdaq.com/articles/sol-gel-technologies-skin-cancer-gel-meets-phase-3-goal-fda-filing-planned-2027",
-                  "date": "2026-11-30",
-                  "quote": "Sol-Gel Technologies' Skin Cancer Gel Meets Phase 3 Goal, With FDA Filing Planned in 2027",
-                  "verified": "unverified",
-                  "httpStatus": 0
-                }
-              ]
-            },
-            {
-              "name": "대형 인수합병 가격이 주가 기준",
-              "plainKo": "INSM과 PTC는 인수 계약이 발표돼 주가가 인수가 근처로 움직입니다. 실적보다 거래 성사 여부가 주가를 좌우합니다.",
-              "why": "인스메드는 사노피가 인수하기로 합의했고, PTC는 슈나이더 일렉트릭이 현금 인수하는 계약을 공시했습니다. 두 종목 모두 인수가가 주가의 상단 기준이 됩니다.",
-              "tickers": [
-                "INSM",
-                "PTC"
-              ],
-              "sources": [
-                {
-                  "title": "Insmed Incorporated Enters Merger Agreement to Be Acquired by Sanofi for $175.00 Per Share",
-                  "publisher": "Fintel",
-                  "url": "https://www.nasdaq.com/articles/insmed-incorporated-enters-merger-agreement-be-acquired-sanofi-17500-share",
-                  "date": "2026-11-24",
-                  "quote": "Insmed Incorporated Enters Merger Agreement to Be Acquired by Sanofi for $175.00 Per Share",
-                  "verified": "unverified",
-                  "httpStatus": 0
-                }
-              ]
-            }
-          ],
-          "unexplained": [
-            "KYMR",
-            "UI",
-            "HNGE",
-            "RHLD",
-            "BAH"
-          ],
-          "narrative": "3개월 상대강도 상위 22종목은 바이오 4종목과 컨설팅 3종목이 업종 단위로 모였고 나머지는 흩어져 있습니다. 바이오에서는 3상 임상 성공(KOD, SLGL)과 인수합병(INSM)이 뚜렷한 상승 이유이고, PTC도 인수 계약으로 묶입니다. 컨설팅 업종은 실적 개선과 추세 기사는 있으나 공통 원인은 확인되지 않았습니다. 이 흐름은 임상 후속 일정과 인수 승인 절차가 예정대로 진행되는지로 확인할 수 있습니다.",
-          "label": "RS(3MO)",
-          "factcheck": {
-            "verdict": "pass",
-            "removed": 0
-          }
-        },
-        {
-          "key": "m6",
-          "commonIndustries": [
-            {
-              "industry": "Software - Application",
-              "tickers": [
-                "PAYC",
-                "RNG",
-                "DOCU",
-                "PTC",
-                "MANH"
-              ],
-              "why": "PAYC·RNG·DOCU는 실적에서 이익이 늘거나 연간 전망을 올린 점이 공통입니다. PTC는 인수 절차, MANH는 증권사 투자의견 개시가 따로 작용했습니다."
-            },
-            {
-              "industry": "Biotechnology",
-              "tickers": [
-                "KOD",
-                "MRNA",
-                "SLGL"
-              ],
-              "why": "세 종목 모두 임상 3상 등 핵심 시험에서 좋은 결과가 나온 것이 직접 계기입니다."
-            },
-            {
-              "industry": "Information Technology Services",
-              "tickers": [
-                "MGRT",
-                "EPAM",
-                "ACN"
-              ],
-              "why": "EPAM은 이익률 개선과 목표주가 상향이 확인됩니다. MGRT·ACN은 같이 오른 이유가 확인되지 않았습니다."
-            },
-            {
-              "industry": "Software - Infrastructure",
-              "tickers": [
-                "ZS",
-                "QLYS",
-                "PLTR"
-              ],
-              "why": "ZS는 인수 소식, QLYS는 실적과 보안주로의 자금 이동이 배경입니다. PLTR은 소프트웨어 안에서 AI 수혜주로 꼽힙니다."
-            },
-            {
-              "industry": "Medical Devices",
-              "tickers": [
-                "TXG",
-                "GKOS",
-                "HAE"
-              ],
-              "why": "TXG는 실적 호조와 전망 상향, GKOS는 매출 급증과 보험 적용 확대가 이유입니다. HAE는 이유 확인 안 됨."
-            }
-          ],
-          "themes": [
-            {
-              "name": "임상 3상 성공 발표",
-              "plainKo": "KOD·MRNA·SLGL은 대규모 임상시험이 목표를 달성했다는 발표가 나와 같이 올랐습니다. 신약 승인 기대가 한꺼번에 붙었습니다.",
-              "why": "KOD는 황반부종 3상 목표를 달성했고, MRNA는 머크와 함께한 암 임상에서 긍정 결과를 냈습니다. SLGL은 희귀 피부암 젤의 3상 성공으로 FDA 신청 계획이 잡혔습니다.",
-              "tickers": [
-                "KOD",
-                "MRNA",
-                "SLGL"
-              ],
-              "sources": [
-                {
-                  "title": "Kodiak's Keyzelody Meets Phase 3 Endpoints In Macular Edema Study; Stock Up",
-                  "publisher": "RTTNews",
-                  "url": "https://www.nasdaq.com/articles/kodiaks-keyzelody-meets-phase-3-endpoints-macular-edema-study-stock",
-                  "date": "2026-12-15",
-                  "quote": "Kodiak's Keyzelody Meets Phase 3 Endpoints In Macular Edema Study; Stock Up",
-                  "verified": "unverified",
-                  "httpStatus": 0
-                },
-                {
-                  "title": "Merck (MRK) And Moderna (MRNA) Report No New Safety Signals In Positive Phase 2 Cancer Trial",
-                  "publisher": "RTTNews",
-                  "url": "https://www.nasdaq.com/articles/merck-mrk-and-moderna-mrna-report-no-new-safety-signals-positive-phase-2-cancer-trial",
-                  "date": "2026-12-17",
-                  "quote": "Merck (MRK) And Moderna (MRNA) Report No New Safety Signals In Positive Phase 2 Cancer Trial",
-                  "verified": "unverified",
-                  "httpStatus": 0
-                }
-              ]
-            },
-            {
-              "name": "인수합병으로 주가가 인수가에 수렴",
-              "plainKo": "ZS와 PTC는 다른 회사에 인수되는 거래가 진행 중입니다. 실적보다 인수 조건이 주가를 좌우합니다.",
-              "why": "ZS는 CrowdStrike가 사기로 한 거래가 알려졌고, PTC는 슈나이더 일렉트릭과의 합병 절차 중이라 향후 전망 제시도 멈췄습니다.",
-              "tickers": [
-                "ZS",
-                "PTC"
-              ],
-              "sources": []
-            }
-          ],
-          "unexplained": [
-            "MGRT",
-            "HAE",
-            "ACN"
-          ],
-          "narrative": "6개월 강세 22종목 가운데 소프트웨어가 8종목으로 가장 많이 몰렸고, 바이오·의료기기·IT서비스가 각각 3종목입니다. 바이오 3종목은 임상 성공이라는 같은 이유로 올랐고, ZS와 PTC는 인수 거래가 주가를 받치고 있습니다. 소프트웨어는 이익 개선과 AI 수익화 기대가 배경이지만 종목별 사정이 달라 하나의 흐름으로 묶기는 어렵습니다. 임상 후속 일정과 인수 거래의 마무리 여부, 소프트웨어 기업의 다음 분기 이익이 이 흐름을 확인할 지표입니다.",
-          "label": "RS(6MO)",
-          "factcheck": {
-            "verdict": "pass",
-            "removed": 0
-          }
-        },
-        {
-          "key": "all",
-          "commonIndustries": [
-            {
-              "industry": "Biotechnology",
-              "tickers": [
-                "KOD",
-                "SLGL"
-              ],
-              "why": "두 종목 모두 3상 임상에서 목표를 달성한 소식이 주가를 끌어올렸다. 코디악은 황반부종, 솔 젤은 고를린 증후군 피부암 치료제 결과다."
-            }
-          ],
-          "themes": [
-            {
-              "name": "3상 임상 성공 뒤 승인 기대",
-              "plainKo": "KOD와 SLGL은 3상 임상 성공 발표 뒤 승인 기대로 올랐다. 두 곳 모두 성공 직후 자금 조달도 이어졌다.",
-              "why": "코디악은 황반부종 3상이 1차 목표를 충족해 주가가 올랐고, 이후 증자를 발표했다. 솔 젤은 고를린 증후군 3상 성공으로 FDA 신청 계획을 밝혔고, 워런트 행사로 자금이 들어왔다.",
-              "tickers": [
-                "KOD",
-                "SLGL"
-              ],
-              "sources": [
-                {
-                  "title": "Kodiak's Keyzelody Meets Phase 3 Endpoints In Macular Edema Study; Stock Up",
-                  "publisher": "RTTNews",
-                  "url": "https://www.nasdaq.com/articles/kodiaks-keyzelody-meets-phase-3-endpoints-macular-edema-study-stock",
-                  "date": "2026-12-15",
-                  "quote": "Kodiak's Keyzelody Meets Phase 3 Endpoints In Macular Edema Study; Stock Up",
-                  "verified": "unverified",
-                  "httpStatus": 0
-                },
-                {
-                  "title": "Sol-Gel Technologies' Skin Cancer Gel Meets Phase 3 Goal, With FDA Filing Planned in 2027",
-                  "publisher": "MarketBeat",
-                  "url": "https://www.nasdaq.com/articles/sol-gel-technologies-skin-cancer-gel-meets-phase-3-goal-fda-filing-planned-2027",
-                  "date": "2026-11-30",
-                  "quote": "Sol-Gel Technologies' Skin Cancer Gel Meets Phase 3 Goal, With FDA Filing Planned in 2027",
-                  "verified": "unverified",
-                  "httpStatus": 0
-                }
-              ]
-            }
-          ],
-          "unexplained": [],
-          "narrative": "이번 목록은 2종목뿐이고 모두 바이오테크입니다. 둘 다 3상 임상 성공 소식이 상승의 출발점이었습니다. 코디악은 증자, 솔 젤은 워런트 행사로 자금을 확보해 희석 부담도 함께 나왔습니다. 앞으로 FDA 신청 일정이 예정대로 진행되는지가 이 흐름이 이어질지 가르는 확인 지점입니다.",
-          "label": "RS(1~6MO)",
-          "factcheck": {
-            "verdict": "pass",
-            "removed": 0
-          }
-        }
-      ],
-      "researchedOn": "2026-12-18",
-      "sanitized": null
     }
   },
   "fs_coverage": {
@@ -77886,9 +77509,9 @@ window.TEAM2_DATA = {
     "note": "68종목 중 42종목을 조사했습니다. 그중 42종목은 최근 조사분을 이월했습니다(조사일 표기). 나머지 26종목은 상한(20) 밖이라 아직 조사하지 않았습니다. 다음 실행부터 순환 조사되어 며칠에 걸쳐 전량 채워집니다. 2팀 선정 종목과 5개 목록 종목을 함께 순환 조사합니다(거래대금 상위·세 기간 공통 먼저)."
   },
   "detail_coverage": {
-    "done": 63,
+    "done": 64,
     "freshToday": 40,
-    "carried": 23,
+    "carried": 24,
     "total": 68,
     "cap": 40
   }

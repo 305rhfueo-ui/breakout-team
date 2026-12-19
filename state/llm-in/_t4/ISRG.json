@@ -1,0 +1,178 @@
+{
+ "ticker": "ISRG",
+ "news": [
+  {
+   "title": "Is It Worth Investing in Intuitive Surgical (ISRG) Based on Wall Street's Bullish Views?",
+   "url": "https://www.nasdaq.com/articles/it-worth-investing-intuitive-surgical-isrg-based-wall-streets-bullish-views-0",
+   "date": "2026-12-17",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Intuitive Surgical, Inc. (ISRG) Declines More Than Market: Some Information for Investors",
+   "url": "https://www.nasdaq.com/articles/intuitive-surgical-inc-isrg-declines-more-market-some-information-investors",
+   "date": "2026-12-15",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "AI in Robot-Assisted Surgeries - Global Strategic Business Report 2026: Capitalize on 44.6% CAGR and $94.2B Revenue Opportunity by 2032 | Intuitive Surgical, Medtronic, CMR Surgical and Stryker Battle for Share",
+   "url": "https://finance.yahoo.com/healthcare/articles/ai-robot-assisted-surgeries-global-145200806.html",
+   "date": "2026-12-18",
+   "publisher": "GlobeNewswire",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Baird Adjusts Intuitive Surgical Price Target to $530 From $550",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/baird-adjusts-intuitive-surgical-price-134331640.html",
+   "date": "2026-12-17",
+   "publisher": "MT Newswires",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Is It Worth Investing in Intuitive Surgical (ISRG) Based on Wall Street's Bullish Views?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/worth-investing-intuitive-surgical-isrg-133003716.html",
+   "date": "2026-12-17",
+   "publisher": "Zacks",
+   "via": "Yahoo"
+  },
+  {
+   "title": "3 Medical Device Stocks for 2027 as AI Moves Into More Clinical Uses",
+   "url": "https://finance.yahoo.com/healthcare/articles/3-medical-device-stocks-2027-131000497.html",
+   "date": "2026-12-17",
+   "publisher": "Zacks",
+   "via": "Yahoo"
+  }
+ ],
+ "filings": [
+  {
+   "form": "8-K",
+   "filingDate": "2026-11-02",
+   "reportDate": "2026-10-29",
+   "items": [
+    "5.02",
+    "7.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "임원 변동",
+    "Reg FD 공시",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1035267/000103526726000074/isrg-20261029.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-10-20",
+   "reportDate": "2026-10-20",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1035267/000103526726000067/isrg-20261020.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-07-27",
+   "reportDate": "2026-07-23",
+   "items": [
+    "5.03",
+    "9.01"
+   ],
+   "itemsKo": [
+    "5.03",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1035267/000103526726000063/isrg-20260723.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-07-16",
+   "reportDate": "2026-07-16",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1035267/000103526726000047/isrg-20260716.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-05-28",
+   "reportDate": "2026-05-28",
+   "items": [
+    "5.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "임원 변동",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1035267/000103526726000042/isrg-20260528.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-05-04",
+   "reportDate": "2026-04-30",
+   "items": [
+    "5.02",
+    "5.07",
+    "7.01"
+   ],
+   "itemsKo": [
+    "임원 변동",
+    "주주총회 표결",
+    "Reg FD 공시"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1035267/000103526726000035/isrg-20260430.htm",
+   "description": "8-K"
+  }
+ ],
+ "financials": null,
+ "krReports": null,
+ "site": {
+  "targetStatus": false,
+  "saleCy": 18.53,
+  "saleNy": 11.98,
+  "epsCy": 26.06,
+  "epsNy": 10.76,
+  "cyTrend": 0.04,
+  "nyTrend": -0.01,
+  "newHigh52": false,
+  "bbCenterBrk5d": true,
+  "fs": {
+   "sale": [
+    18.54,
+    22.96,
+    18.76
+   ],
+   "ni": [
+    24.26,
+    17.63,
+    15.91
+   ],
+   "opm": [
+    33.6,
+    30.87,
+    30.15
+   ],
+   "updated": "2026-09-08 08:06:20"
+  }
+ }
+}

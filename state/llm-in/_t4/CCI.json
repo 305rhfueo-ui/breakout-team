@@ -1,0 +1,179 @@
+{
+ "ticker": "CCI",
+ "news": [
+  {
+   "title": "Crown Castle (CCI) Up 3.9% Since Last Earnings Report: Can It Continue?",
+   "url": "https://www.nasdaq.com/articles/crown-castle-cci-39-last-earnings-report-can-it-continue",
+   "date": "2026-11-20",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Jefferies Adjusts Crown Castle Price Target to $86 From $83",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/jefferies-adjusts-crown-castle-price-172123788.html",
+   "date": "2026-12-11",
+   "publisher": "MT Newswires",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Morgan Stanley Adjusts Price Target on Crown Castle to $95 From $85",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/morgan-stanley-adjusts-price-target-153336826.html",
+   "date": "2026-12-11",
+   "publisher": "MT Newswires",
+   "via": "Yahoo"
+  },
+  {
+   "title": "How Is Crown Castle’s Stock Performance Compared to Other Data & Infrastructure Real Estate Stocks?",
+   "url": "https://finance.yahoo.com/real-estate/articles/crown-castle-stock-performance-compared-133738050.html",
+   "date": "2026-12-09",
+   "publisher": "Barchart",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Crown Castle Sees Tower Growth Catalysts in Spectrum and Edge Computing Trials",
+   "url": "https://finance.yahoo.com/real-estate/articles/crown-castle-sees-tower-growth-081216345.html",
+   "date": "2026-12-08",
+   "publisher": "MarketBeat",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Crown Castle Paid Down $7.2 Billion in Debt. These 3 Dividend Stocks Are Cleaning Up Their Finances",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/crown-castle-paid-down-7-191704890.html",
+   "date": "2026-12-06",
+   "publisher": "24/7 Wall St.",
+   "via": "Yahoo"
+  }
+ ],
+ "filings": [
+  {
+   "form": "8-K",
+   "filingDate": "2026-11-05",
+   "reportDate": "2026-11-05",
+   "items": [
+    "7.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "Reg FD 공시",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1051470/000105147026000094/cci-20261105.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-10-21",
+   "reportDate": "2026-10-21",
+   "items": [
+    "2.02",
+    "7.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "Reg FD 공시",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1051470/000105147026000085/cci-20261021.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-09-14",
+   "reportDate": "2026-09-14",
+   "items": [
+    "5.02",
+    "7.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "임원 변동",
+    "Reg FD 공시",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1051470/000105147026000081/cci-20260914.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-08-05",
+   "reportDate": "2026-08-05",
+   "items": [
+    "7.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "Reg FD 공시",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1051470/000105147026000076/cci-20260805.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-07-22",
+   "reportDate": "2026-07-22",
+   "items": [
+    "2.02",
+    "7.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "Reg FD 공시",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1051470/000105147026000069/cci-20260722.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-05-20",
+   "reportDate": "2026-05-20",
+   "items": [
+    "5.07"
+   ],
+   "itemsKo": [
+    "주주총회 표결"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1051470/000105147026000065/cci-20260520.htm",
+   "description": "8-K"
+  }
+ ],
+ "financials": null,
+ "krReports": null,
+ "site": {
+  "targetStatus": false,
+  "saleCy": -5.44,
+  "saleNy": 1.67,
+  "epsCy": 0.01,
+  "epsNy": 16.9,
+  "cyTrend": 0.91,
+  "nyTrend": 0.59,
+  "newHigh52": false,
+  "bbCenterBrk5d": false,
+  "fs": {
+   "sale": [
+    -4.91,
+    -4.81,
+    -4.29
+   ],
+   "ni": [
+    -67.7,
+    "흑자전환",
+    "흑자전환"
+   ],
+   "opm": [
+    46.63,
+    46.04,
+    48.83
+   ],
+   "updated": "2026-09-08 10:12:52"
+  }
+ }
+}

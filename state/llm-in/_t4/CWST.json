@@ -1,0 +1,150 @@
+{
+ "ticker": "CWST",
+ "news": [
+  {
+   "title": "Casella (CWST) Q3 2026 Earnings Call Transcript",
+   "url": "https://www.nasdaq.com/articles/casella-cwst-q3-2026-earnings-call-transcript",
+   "date": "2026-11-10",
+   "publisher": "The Motley Fool"
+  },
+  {
+   "title": "What Casella Waste Systems (CWST) Said on Its Q3 Earnings Call",
+   "url": "https://www.nasdaq.com/articles/what-casella-waste-systems-cwst-said-its-q3-earnings-call",
+   "date": "2026-11-10",
+   "publisher": "MarketBeat"
+  },
+  {
+   "title": "Casella (CWST) Misses Q3 Earnings and Revenue Estimates",
+   "url": "https://www.nasdaq.com/articles/casella-cwst-misses-q3-earnings-and-revenue-estimates",
+   "date": "2026-11-09",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Casella (CWST) Expected to Beat Earnings Estimates: What to Know Ahead of Q3 Release",
+   "url": "https://www.nasdaq.com/articles/casella-cwst-expected-beat-earnings-estimates-what-know-ahead-q3-release",
+   "date": "2026-11-02",
+   "publisher": "Zacks"
+  }
+ ],
+ "filings": [
+  {
+   "form": "8-K",
+   "filingDate": "2026-12-04",
+   "reportDate": "2026-11-30",
+   "items": [
+    "5.02"
+   ],
+   "itemsKo": [
+    "임원 변동"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/911177/000091117726000063/cwst-20261130.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-11-09",
+   "reportDate": "2026-11-09",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/911177/000091117726000057/cwst-20261109.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-10-01",
+   "reportDate": "2026-10-01",
+   "items": [
+    "7.01"
+   ],
+   "itemsKo": [
+    "Reg FD 공시"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/911177/000091117726000052/cwst-20261001.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-08-06",
+   "reportDate": "2026-08-06",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/911177/000091117726000041/cwst-20260806.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-07-01",
+   "reportDate": "2026-06-26",
+   "items": [
+    "5.02"
+   ],
+   "itemsKo": [
+    "임원 변동"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/911177/000091117726000035/cwst-20260626.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-06-08",
+   "reportDate": "2026-06-04",
+   "items": [
+    "5.07"
+   ],
+   "itemsKo": [
+    "주주총회 표결"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/911177/000091117726000033/cwst-20260604.htm",
+   "description": "8-K"
+  }
+ ],
+ "financials": null,
+ "krReports": null,
+ "site": {
+  "targetStatus": false,
+  "saleCy": 14.56,
+  "saleNy": 7.14,
+  "epsCy": 0.66,
+  "epsNy": 17.69,
+  "cyTrend": 0.15,
+  "nyTrend": -0.19,
+  "newHigh52": false,
+  "bbCenterBrk5d": false,
+  "fs": {
+   "sale": [
+    16.85,
+    9.64,
+    9.72
+   ],
+   "ni": [
+    -27.61,
+    "적자확대",
+    -151.5
+   ],
+   "opm": [
+    3.67,
+    1.06,
+    2.53
+   ],
+   "updated": "2026-09-08 08:16:43"
+  }
+ }
+}

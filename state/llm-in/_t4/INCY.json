@@ -1,0 +1,204 @@
+{
+ "ticker": "INCY",
+ "news": [
+  {
+   "title": "INCY Wins European Commission Nod For Skin Disease Drug",
+   "url": "https://www.nasdaq.com/articles/incy-wins-european-commission-nod-skin-disease-drug",
+   "date": "2026-11-17",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Airfield, backed by J&J, starts up with $285M and a lung drug from China",
+   "url": "https://finance.yahoo.com/healthcare/articles/airfield-backed-j-j-starts-160400824.html",
+   "date": "2026-12-17",
+   "publisher": "BioPharma Dive",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Incyte's Latarcibart Shows Sustained Bleeding Reduction in VWD, BofA Says",
+   "url": "https://finance.yahoo.com/healthcare/articles/incyte-apos-latarcibart-shows-sustained-161125607.html",
+   "date": "2026-12-16",
+   "publisher": "MT Newswires",
+   "via": "Yahoo"
+  },
+  {
+   "title": "BofA Securities Adjusts Price Target on Incyte to $169 From $168, Maintains Buy Rating",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/bofa-securities-adjusts-price-target-140035803.html",
+   "date": "2026-12-16",
+   "publisher": "MT Newswires",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Did Phase 1 Blood Cancer Data Just Shift Incyte (INCY) Investment Narrative?",
+   "url": "https://finance.yahoo.com/healthcare/articles/did-phase-1-blood-cancer-031305514.html",
+   "date": "2026-12-16",
+   "publisher": "Simply Wall St.",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Incyte (INCY) Stock Gets Fair Value Bump After Pipeline Progress And Analyst Target Changes",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/incyte-incy-stock-gets-fair-020657603.html",
+   "date": "2026-12-16",
+   "publisher": "Simply Wall St.",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Incyte (INCY) Could Be 13% Undervalued As INCA033989 Data Lifts Pipeline Hopes",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/incyte-incy-could-13-undervalued-011115658.html",
+   "date": "2026-12-16",
+   "publisher": "Simply Wall St.",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Incyte (INCY) Stock Could Be Overvalued After Fresh Trial Wins",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/incyte-incy-stock-could-overvalued-231507363.html",
+   "date": "2026-12-15",
+   "publisher": "Simply Wall St.",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Why Is Incyte Stock Going Up?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/why-incyte-stock-going-113706513.html",
+   "date": "2026-12-15",
+   "publisher": "Trefis",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Incyte Presents Compelling New INCA033989 Data Demonstrating Deep and Durable Responses in ET and MF; and Latarcibart Data Showing Durable Bleed Reduction at ASH 2026",
+   "url": "https://finance.yahoo.com/healthcare/articles/incyte-presents-compelling-inca033989-data-224500969.html",
+   "date": "2026-12-14",
+   "publisher": "Business Wire",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Incyte Hops On The Bull, Dragging A Key Rival On The Ride",
+   "url": "https://finance.yahoo.com/m/6de6da96-7b5c-3309-955f-becb20cc8743/incyte-hops-on-the-bull%2C.html",
+   "date": "2026-12-14",
+   "publisher": "Investor's Business Daily",
+   "via": "Yahoo"
+  }
+ ],
+ "filings": [
+  {
+   "form": "8-K",
+   "filingDate": "2026-11-13",
+   "reportDate": "2026-11-13",
+   "items": [
+    "8.01"
+   ],
+   "itemsKo": [
+    "기타 중요사건"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/879169/000087916926000068/incy-20261113.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-10-29",
+   "reportDate": "2026-10-29",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/879169/000087916926000063/incy-20261029.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-08-31",
+   "reportDate": "2026-08-31",
+   "items": [
+    "8.01"
+   ],
+   "itemsKo": [
+    "기타 중요사건"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/879169/000087916926000058/incy-20260831.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-07-28",
+   "reportDate": "2026-07-28",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/879169/000087916926000053/incy-20260728.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-07-06",
+   "reportDate": "2026-07-06",
+   "items": [
+    "8.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "기타 중요사건",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/879169/000087916926000048/incy-20260706.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-06-22",
+   "reportDate": "2026-06-22",
+   "items": [
+    "8.01"
+   ],
+   "itemsKo": [
+    "기타 중요사건"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/879169/000087916926000046/incy-20260622.htm",
+   "description": "8-K"
+  }
+ ],
+ "financials": null,
+ "krReports": null,
+ "site": {
+  "targetStatus": false,
+  "saleCy": 17.81,
+  "saleNy": 4.21,
+  "epsCy": -50.7,
+  "epsNy": 157.78,
+  "cyTrend": -2.93,
+  "nyTrend": 0.24,
+  "newHigh52": false,
+  "bbCenterBrk5d": true,
+  "fs": {
+   "sale": [
+    37.72,
+    20.87,
+    27.84
+   ],
+   "ni": [
+    44.59,
+    91.73,
+    48.74
+   ],
+   "opm": [
+    41.69,
+    23.66,
+    22.29
+   ],
+   "updated": "2026-09-07 07:10:23"
+  }
+ }
+}

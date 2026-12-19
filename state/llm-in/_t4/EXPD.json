@@ -1,0 +1,183 @@
+{
+ "ticker": "EXPD",
+ "news": [
+  {
+   "title": "UPS Boosts Global Reach With 20 Additional Boeing 777 Aircraft",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/ups-boosts-global-reach-20-170000038.html",
+   "date": "2026-12-18",
+   "publisher": "Zacks",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Schneider Unit MLS Boosts CNG Fleet to Almost 100 Trucks",
+   "url": "https://finance.yahoo.com/energy/articles/schneider-unit-mls-boosts-cng-165800890.html",
+   "date": "2026-12-18",
+   "publisher": "Zacks",
+   "via": "Yahoo"
+  },
+  {
+   "title": "UAL Introduces Premium CRJ450 to Elevate Regional Travel Experience",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/ual-introduces-premium-crj450-elevate-140300246.html",
+   "date": "2026-12-18",
+   "publisher": "Zacks",
+   "via": "Yahoo"
+  },
+  {
+   "title": "JetBlue Expands LaGuardia Flights, Bolsters East Coast Network",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/jetblue-expands-laguardia-flights-bolsters-164100997.html",
+   "date": "2026-12-17",
+   "publisher": "Zacks",
+   "via": "Yahoo"
+  },
+  {
+   "title": "RYAAY Expands Self-Service Kiosks to Six More Airports Before Christmas",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/ryaay-expands-self-kiosks-six-155200587.html",
+   "date": "2026-12-15",
+   "publisher": "Zacks",
+   "via": "Yahoo"
+  },
+  {
+   "title": "UAL Offers Exclusive Sapporo Trip With Phil Rosenthal Experience",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/ual-offers-exclusive-sapporo-trip-163000611.html",
+   "date": "2026-12-14",
+   "publisher": "Zacks",
+   "via": "Yahoo"
+  },
+  {
+   "title": "LUV Plans Largest Airline Lounge in the Americas at Denver Airport",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/luv-plans-largest-airline-lounge-162500709.html",
+   "date": "2026-12-14",
+   "publisher": "Zacks",
+   "via": "Yahoo"
+  }
+ ],
+ "filings": [
+  {
+   "form": "8-K",
+   "filingDate": "2026-11-18",
+   "reportDate": "2026-11-18",
+   "items": [
+    "2.02",
+    "7.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "Reg FD 공시",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/746515/000119312526466274/expd-20261118.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-11-12",
+   "reportDate": "2026-11-11",
+   "items": [
+    "2.02",
+    "7.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "Reg FD 공시",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/746515/000119312526457594/expd-20261111.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-11-03",
+   "reportDate": "2026-11-02",
+   "items": [
+    "8.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "기타 중요사건",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/746515/000119312526445448/expd-20261102.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-11-03",
+   "reportDate": "2026-11-03",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/746515/000119312526444872/expd-20261103.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-09-16",
+   "reportDate": "2025-09-16",
+   "items": [
+    "5.02"
+   ],
+   "itemsKo": [
+    "임원 변동"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/746515/000119312526392952/expd-20250916.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-08-11",
+   "reportDate": "2026-08-11",
+   "items": [
+    "7.01"
+   ],
+   "itemsKo": [
+    "Reg FD 공시"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/746515/000119312526344693/expd-20260811.htm",
+   "description": "8-K"
+  }
+ ],
+ "financials": null,
+ "krReports": null,
+ "site": {
+  "targetStatus": true,
+  "saleCy": 30.18,
+  "saleNy": 3.73,
+  "epsCy": 54.09,
+  "epsNy": 5.62,
+  "cyTrend": 5.93,
+  "nyTrend": 9.02,
+  "newHigh52": false,
+  "bbCenterBrk5d": false,
+  "fs": {
+   "sale": [
+    32.07,
+    4.37,
+    -3.34
+   ],
+   "ni": [
+    45.02,
+    12.67,
+    -14.91
+   ],
+   "opm": [
+    9.98,
+    10.59,
+    8.79
+   ],
+   "updated": "2026-09-07 07:50:19"
+  }
+ }
+}

@@ -1,0 +1,207 @@
+{
+ "ticker": "IDT",
+ "news": [
+  {
+   "title": "IDT Corporation Reports Voting Results from its 2026 Annual Meeting of Stockholders",
+   "url": "https://www.nasdaq.com/articles/idt-corporation-reports-voting-results-its-2026-annual-meeting-stockholders",
+   "date": "2026-12-16",
+   "publisher": "Fintel"
+  },
+  {
+   "title": "IDT: 3 Key Takeaways for Long-Term Investors",
+   "url": "https://www.nasdaq.com/articles/idt-3-key-takeaways-long-term-investors",
+   "date": "2026-12-06",
+   "publisher": "The Motley Fool"
+  },
+  {
+   "title": "IDT (IDT) Q1 2027 Earnings Call Transcript",
+   "url": "https://www.nasdaq.com/articles/idt-idt-q1-2027-earnings-call-transcript",
+   "date": "2026-12-04",
+   "publisher": "The Motley Fool"
+  },
+  {
+   "title": "IDT Corporation Reports First Quarter Fiscal Year 2027 Results",
+   "url": "https://www.nasdaq.com/articles/idt-corporation-reports-first-quarter-fiscal-year-2027-results",
+   "date": "2026-12-04",
+   "publisher": "Fintel"
+  },
+  {
+   "title": "What IDT (IDT) Said on Its Q1 Earnings Call",
+   "url": "https://www.nasdaq.com/articles/what-idt-idt-said-its-q1-earnings-call",
+   "date": "2026-12-04",
+   "publisher": "MarketBeat"
+  },
+  {
+   "title": "Why IDT Stock Was a Massive Winner This Week",
+   "url": "https://www.nasdaq.com/articles/why-idt-stock-was-massive-winner-week",
+   "date": "2026-10-02",
+   "publisher": "The Motley Fool"
+  },
+  {
+   "title": "IDT Consensus Price Target Increased by 13.33% to $86.70",
+   "url": "https://www.nasdaq.com/articles/idt-consensus-price-target-increased-1333-8670",
+   "date": "2026-10-02",
+   "publisher": "Fintel"
+  },
+  {
+   "title": "IDT Q4 Earnings and Revenues Rise as Margins Expand on Strong Growth",
+   "url": "https://www.nasdaq.com/articles/idt-q4-earnings-and-revenues-rise-margins-expand-strong-growth",
+   "date": "2026-10-02",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "NRSInsights’ November 2026 Retail Same-Store Sales Report",
+   "url": "https://finance.yahoo.com/economy/articles/nrsinsights-november-2026-retail-same-141800416.html",
+   "date": "2026-12-09",
+   "publisher": "GlobeNewswire",
+   "via": "Yahoo"
+  },
+  {
+   "title": "IDT: 3 Key Takeaways for Long-Term Investors",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/idt-3-key-takeaways-long-223601447.html",
+   "date": "2026-12-06",
+   "publisher": "Motley Fool",
+   "via": "Yahoo"
+  },
+  {
+   "title": "IDT (IDT) Earnings And Dividend Put Valuation Back In Focus",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/idt-idt-earnings-dividend-put-131149529.html",
+   "date": "2026-12-05",
+   "publisher": "Simply Wall St.",
+   "via": "Yahoo"
+  }
+ ],
+ "filings": [
+  {
+   "form": "8-K",
+   "filingDate": "2026-12-15",
+   "reportDate": "2026-12-10",
+   "items": [
+    "5.07",
+    "9.01"
+   ],
+   "itemsKo": [
+    "주주총회 표결",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1005731/000143774926039886/idt20261209_8k.htm",
+   "description": "FORM 8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-12-03",
+   "reportDate": "2026-12-03",
+   "items": [
+    "2.02",
+    "7.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "Reg FD 공시",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1005731/000143774926038838/idt20260804_8k.htm",
+   "description": "FORM 8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-09-28",
+   "reportDate": "2026-09-28",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1005731/000143774926031364/idt20260424_8k.htm",
+   "description": "FORM 8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-09-24",
+   "reportDate": "2026-09-22",
+   "items": [
+    "7.01",
+    "8.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "Reg FD 공시",
+    "기타 중요사건",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1005731/000143774926031079/idt20260923_8k.htm",
+   "description": "FORM 8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-08-18",
+   "reportDate": "2026-08-13",
+   "items": [
+    "1.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "중요 계약 체결",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1005731/000143774926028388/idt20260814_8k.htm",
+   "description": "FORM 8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-06-11",
+   "reportDate": "2026-06-09",
+   "items": [
+    "5.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "임원 변동",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1005731/000143774926020335/idt20260611_8k.htm",
+   "description": "FORM 8-K"
+  }
+ ],
+ "financials": null,
+ "krReports": null,
+ "site": {
+  "targetStatus": true,
+  "saleCy": 5.32,
+  "saleNy": 2.12,
+  "epsCy": 20.68,
+  "epsNy": 3.47,
+  "cyTrend": 9.24,
+  "nyTrend": 6.95,
+  "newHigh52": false,
+  "bbCenterBrk5d": false,
+  "fs": {
+   "sale": [
+    4.55,
+    5.66,
+    4.26
+   ],
+   "ni": [
+    -0.36,
+    3.35,
+    29.64
+   ],
+   "opm": [
+    9.44,
+    8.5,
+    9.58
+   ],
+   "updated": "2026-09-08 09:48:59"
+  }
+ }
+}

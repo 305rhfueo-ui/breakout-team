@@ -1,0 +1,330 @@
+{
+ "ticker": "NUE",
+ "sector": "Basic Materials",
+ "industry": "Steel",
+ "nameKo": "뉴코",
+ "site": {
+  "targetStatus": false,
+  "saleCy": 28.59,
+  "saleNy": 8.4,
+  "epsCy": 160.17,
+  "epsNy": 24.97,
+  "est": {
+   "cyCur": 20.05883,
+   "cy30": 19.82931,
+   "nyCur": 25.06721,
+   "ny30": 22.03016
+  },
+  "newHigh52": false,
+  "bbCenterBrk5d": true,
+  "fs": {
+   "sale": [
+    22.95,
+    21.28,
+    8.63
+   ],
+   "ni": [
+    92,
+    374.36,
+    31.93
+   ],
+   "opm": [
+    15.67,
+    11.83,
+    6.87
+   ],
+   "updated": "2026-09-07 07:56:24"
+  },
+  "qualifiedBy": [],
+  "top2Since": {
+   "m1": null,
+   "m3": null,
+   "m6": null
+  },
+  "top2Streak": {
+   "m1": 0,
+   "m3": 0,
+   "m6": 0
+  }
+ },
+ "detail": {
+  "fetchedAt": "2026-12-19",
+  "nameKo": "뉴코",
+  "nameEn": "NUCOR CORP",
+  "financials": {
+   "profitLabel": "세전이익",
+   "marginLabel": "세전이익률",
+   "unit": "USD",
+   "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000073309&type=10-Q",
+   "quarters": [
+    {
+     "periodEnd": "2026-10-03",
+     "derived": false,
+     "revenue": 11249000000,
+     "profit": 1867000000,
+     "netIncome": 1319000000,
+     "margin": 16.6,
+     "yoy": {
+      "revenue": 32,
+      "profit": 111.4,
+      "netIncome": 117.3,
+      "priorEnd": "2025-10-04"
+     }
+    },
+    {
+     "periodEnd": "2026-07-04",
+     "derived": false,
+     "revenue": 10397000000,
+     "profit": 1625000000,
+     "netIncome": 1156000000,
+     "margin": 15.6,
+     "yoy": {
+      "revenue": 23,
+      "profit": 80.8,
+      "netIncome": 91.7,
+      "priorEnd": "2025-07-05"
+     }
+    },
+    {
+     "periodEnd": "2026-04-04",
+     "derived": false,
+     "revenue": 9496000000,
+     "profit": 1096000000,
+     "netIncome": 743000000,
+     "margin": 11.5,
+     "yoy": {
+      "revenue": 21.3,
+      "profit": 284.6,
+      "netIncome": 376.3,
+      "priorEnd": "2025-04-05"
+     }
+    },
+    {
+     "periodEnd": "2025-12-31",
+     "derived": true,
+     "revenue": 7687000000,
+     "profit": 501000000,
+     "netIncome": 378000000,
+     "margin": 6.5,
+     "yoy": {
+      "revenue": 8.6,
+      "profit": 28.5,
+      "netIncome": 31.7,
+      "priorEnd": "2024-12-31"
+     }
+    }
+   ]
+  },
+  "news": {
+   "items": [
+    {
+     "title": "Nucor (NUE) Falls More Steeply Than Broader Market: What Investors Need to Know",
+     "url": "https://www.nasdaq.com/articles/nucor-nue-falls-more-steeply-broader-market-what-investors-need-know",
+     "date": "2026-12-15",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Nucor Corporation Announces President and Chief Operating Officer Steve Laxton to Succeed Leon Topalian as Chief Executive Officer",
+     "url": "https://www.nasdaq.com/articles/nucor-corporation-announces-president-and-chief-operating-officer-steve-laxton-succeed",
+     "date": "2026-12-15",
+     "publisher": "Fintel"
+    },
+    {
+     "title": "Nucor Appoints Steve Laxton As CEO To Succeed Leon Topalian",
+     "url": "https://www.nasdaq.com/articles/nucor-appoints-steve-laxton-ceo-succeed-leon-topalian",
+     "date": "2026-12-15",
+     "publisher": "RTTNews"
+    },
+    {
+     "title": "Why Nucor (NUE) is a Top Momentum Stock for the Long-Term",
+     "url": "https://www.nasdaq.com/articles/why-nucor-nue-top-momentum-stock-long-term-0",
+     "date": "2026-12-10",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Are Basic Materials Stocks Lagging  Nucor (NUE) This Year?",
+     "url": "https://www.nasdaq.com/articles/are-basic-materials-stocks-lagging-nucor-nue-year",
+     "date": "2026-12-10",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Is NUE Stock a Screaming Buy After the 63% YTD Price Rally?",
+     "url": "https://www.nasdaq.com/articles/nue-stock-screaming-buy-after-63-ytd-price-rally",
+     "date": "2026-12-10",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Zacks Investment Ideas feature highlights: Unity, Cheniere and Nucor",
+     "url": "https://www.nasdaq.com/articles/zacks-investment-ideas-feature-highlights-unity-cheniere-and-nucor",
+     "date": "2026-12-10",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "3 Top Ranked Stocks Making New Highs (U, LNG, NUE)",
+     "url": "https://www.nasdaq.com/articles/3-top-ranked-stocks-making-new-highs-u-lng-nue",
+     "date": "2026-12-09",
+     "publisher": "Zacks"
+    }
+   ]
+  },
+  "filings": [
+   {
+    "form": "8-K",
+    "filingDate": "2026-12-15",
+    "itemsKo": [
+     "임원 변동",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/73309/000119312526496745/d155636d8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-10-26",
+    "itemsKo": [
+     "실적 발표",
+     "Reg FD 공시",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/73309/000119312526432117/d129328d8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-07-27",
+    "itemsKo": [
+     "실적 발표",
+     "Reg FD 공시",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/73309/000119312526318190/d468854d8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-05-19",
+    "itemsKo": [
+     "주주총회 표결"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/73309/000119312526230790/d45402d8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-04-27",
+    "itemsKo": [
+     "실적 발표",
+     "Reg FD 공시",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/73309/000119312526182332/d150975d8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-03-03",
+    "itemsKo": [
+     "임원 변동",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/73309/000119312526086912/d94870d8k.htm"
+   }
+  ],
+  "krReports": {
+   "total": 5,
+   "reports": [
+    {
+     "date": "2026-08-26",
+     "broker": "하나증권",
+     "analyst": "박성봉",
+     "title": "[뉴코 (NYS:NUE)] 견조한 내수 기반 실적 개선 확인",
+     "summary": "- 미국 내 타이트한 철강 수급으로 역대 최고 출하 기록- 3Q26에도 ASP 상승과 판매 증가 지속될 것- 수요 회복 국면 속 생산 능력 확보 긍정적",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlqxmggxlleqmxgcgxegem.pdf",
+     "pages": "4"
+    },
+    {
+     "date": "2026-07-29",
+     "broker": "키움증권",
+     "analyst": "이종형",
+     "title": "[뉴코 (NYS:NUE)] 2분기 연속 역대 최대 출하량과 호(好)실적",
+     "summary": "- 전기로(EAF) 기반 미국 최대 철강 생산업체- 2Q26 철강 밀(Steel Mill) 출하량 710만톤으로 2개 분기 연속 사상 최대- 3분기 증익 가이던스 제시, 26년 출하량 기존 가이던스(+5~10%) 상단 전망",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlzicgemqllzelgcgxegem.pdf",
+     "pages": "3"
+    },
+    {
+     "date": "2026-04-30",
+     "broker": "키움증권",
+     "analyst": "이종형",
+     "title": "[뉴코 (NYS:NUE)] 수입 철강 관세와 철강 수요 증가로 역대 최대 출하량 달성",
+     "summary": "- 미국 최대 철강 생산업체, 전기로(EAF) 기반 친환경 공정- 1Q26 철강 밀 출하량 700만톤으로 역대 최고치 달성- 웨스트버지니아 신규 강판 공장 커미셔닝 진행중, 27년 생산 본격화 예정",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqqqlzlzeczkeligcgxegem.pdf",
+     "pages": "4"
+    },
+    {
+     "date": "2026-03-16",
+     "broker": "하나증권",
+     "analyst": "박성봉",
+     "title": "[뉴코 (NYS:NUE)] 견조한 내수와 더불어 수입 감소로 수주잔고 급증",
+     "summary": "- 4Q25 계절적 비수기와 정기 보수에 따른 판매량 감소- 1Q26 ASP 상승과 판매 확대로 판재 중심의 실적 회복 전망- 올해 판매 5% 증가, 주주환원 규모 확대 가능성 높아",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqqiilzzzeckmeqgcgxegem.pdf",
+     "pages": "4"
+    },
+    {
+     "date": "2025-12-23",
+     "broker": "하나증권",
+     "analyst": "박성봉",
+     "title": "[뉴코 (NYS:NUE)] 수입규제와 데이터센터를 비롯한 내수 호조 긍정적",
+     "summary": "- 철강 수입 감소와 견조한 내수로 안정적인 3Q25 영업실적 달성- 4분기 수요는 견조하겠지만 비수기 영향으로 판매 감소 부정적- 데이터센터향 중장기 수요 호조와 적극적인 주주환원정책 긍정적",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqxxkkeklkiixzqgcgxegem.pdf",
+     "pages": "4"
+    }
+   ]
+  }
+ },
+ "cnbc": [
+  {
+   "title": "Stocks making the biggest moves premarket: Alibaba, Marvell, Sandisk and more",
+   "url": "https://www.cnbc.com/2026/08/24/stocks-making-the-biggest-moves-premarket-baba-mrvl-sndk-and-more.html",
+   "date": "2026-08-24",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Tuesday, November 17, 2026: Cramer discusses what to listen for in Nvidia's earnings call",
+   "url": "https://www.cnbc.com/investingclub/video/2026/11/17/tuesday-november-17-2026-cramer-discusses-what-to-look-for-with-nvidia-ahead-of-earnings-call.html",
+   "date": "2026-11-17",
+   "publisher": "CNBC",
+   "kind": "video"
+  },
+  {
+   "title": "Nucor CEO Leon Topalian: Demand drivers in the steel-centric side of economy are booming",
+   "url": "https://www.cnbc.com/video/2026/10/27/nucor-ceo-leon-topalian-demand-drivers-in-the-steel-centric-side-of-economy-are-booming.html",
+   "date": "2026-10-27",
+   "publisher": "CNBC",
+   "kind": "video"
+  }
+ ],
+ "kis": {
+  "ticker": "NUE",
+  "fetchedAt": "2026-12-19",
+  "source": "한국투자증권 Open API",
+  "per": 16.93,
+  "pbr": 2.62,
+  "eps": 15.71,
+  "bps": 101.34,
+  "shares": 224944000,
+  "marketCapM": 59815,
+  "high52": 287.7,
+  "high52Date": "2026-11-02",
+  "low52": 153.2071,
+  "low52Date": "2025-12-19",
+  "last": 265.91,
+  "prevClose": 253.73,
+  "nameKo": "뉴코",
+  "nameEn": "NUCOR CORP",
+  "listedOn": null,
+  "exchange": "뉴욕거래소",
+  "listedShares": 224944000
+ }
+}

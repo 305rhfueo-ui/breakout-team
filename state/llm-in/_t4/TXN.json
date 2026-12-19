@@ -1,0 +1,179 @@
+{
+ "ticker": "TXN",
+ "news": [
+  {
+   "title": "Can TXN's Robotics & Energy Exposure Fuel Industrial Revenue Growth?",
+   "url": "https://www.nasdaq.com/articles/can-txns-robotics-energy-exposure-fuel-industrial-revenue-growth",
+   "date": "2026-12-17",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Texas Instruments (TXN) Stock Moves -1.12%: What You Should Know",
+   "url": "https://www.nasdaq.com/articles/texas-instruments-txn-stock-moves-112-what-you-should-know",
+   "date": "2026-12-15",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "SEALSQ Targets $50 Million in 2027 Revenue as Texas Instruments Deal Takes Shape",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/sealsq-targets-50-million-2027-211218286.html",
+   "date": "2026-12-18",
+   "publisher": "MarketBeat",
+   "via": "Yahoo"
+  },
+  {
+   "title": "What Changed For Monolithic Power Stock, And What Didn't?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/changed-monolithic-power-stock-didnt-204453030.html",
+   "date": "2026-12-18",
+   "publisher": "Trefis",
+   "via": "Yahoo"
+  },
+  {
+   "title": "What Just Happened To Applied Materials Stock?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/just-happened-applied-materials-stock-163101340.html",
+   "date": "2026-12-18",
+   "publisher": "Trefis",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Why Texas Instruments Stock Is Up 5.4% And What's Next",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/why-texas-instruments-stock-5-180812150.html",
+   "date": "2026-12-17",
+   "publisher": "Simply Wall St.",
+   "via": "Yahoo"
+  },
+  {
+   "title": "One Analog Recovery Clue Points to $385 for Texas Instruments in 2027",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/one-analog-recovery-clue-points-174730641.html",
+   "date": "2026-12-17",
+   "publisher": "24/7 Wall St.",
+   "via": "Yahoo"
+  }
+ ],
+ "filings": [
+  {
+   "form": "8-K",
+   "filingDate": "2026-11-09",
+   "reportDate": "2026-11-09",
+   "items": [
+    "8.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "기타 중요사건",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/97476/000119312526453606/d180182d8k.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-10-21",
+   "reportDate": "2026-10-21",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/97476/000009747626000165/txn-20261021.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-09-17",
+   "reportDate": "2026-09-17",
+   "items": [
+    "7.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "Reg FD 공시",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/97476/000095010326014118/dp253473_8k.htm",
+   "description": "FORM 8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-07-22",
+   "reportDate": "2026-07-22",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/97476/000009747626000148/txn-20260722.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-06-02",
+   "reportDate": "2026-05-27",
+   "items": [
+    "5.02"
+   ],
+   "itemsKo": [
+    "임원 변동"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/97476/000095010326008325/dp247795_8k.htm",
+   "description": "FORM 8K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-04-22",
+   "reportDate": "2026-04-22",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/97476/000009747626000097/txn-20260422.htm",
+   "description": "8-K"
+  }
+ ],
+ "financials": null,
+ "krReports": null,
+ "site": {
+  "targetStatus": false,
+  "saleCy": 26.78,
+  "saleNy": 17.69,
+  "epsCy": 66.18,
+  "epsNy": 28.04,
+  "cyTrend": 0.01,
+  "nyTrend": 0.15,
+  "newHigh52": false,
+  "bbCenterBrk5d": true,
+  "fs": {
+   "sale": [
+    22.82,
+    18.58,
+    10.38
+   ],
+   "ni": [
+    52.9,
+    31.04,
+    -4.67
+   ],
+   "opm": [
+    42.28,
+    37.47,
+    33.3
+   ],
+   "updated": "2026-09-07 07:04:52"
+  }
+ }
+}

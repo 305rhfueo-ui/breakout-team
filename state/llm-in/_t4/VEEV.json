@@ -1,0 +1,227 @@
+{
+ "ticker": "VEEV",
+ "news": [
+  {
+   "title": "Here is What to Know Beyond Why Veeva Systems Inc. (VEEV) is a Trending Stock",
+   "url": "https://www.nasdaq.com/articles/here-what-know-beyond-why-veeva-systems-inc-veev-trending-stock",
+   "date": "2026-12-10",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Veeva (VEEV) Upgraded to Buy: Here's What You Should Know",
+   "url": "https://www.nasdaq.com/articles/veeva-veev-upgraded-buy-heres-what-you-should-know",
+   "date": "2026-12-07",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Veeva (VEEV) Q3 2027 Earnings Call Transcript",
+   "url": "https://www.nasdaq.com/articles/veeva-veev-q3-2027-earnings-call-transcript",
+   "date": "2026-12-04",
+   "publisher": "The Motley Fool"
+  },
+  {
+   "title": "Wall Street Analysts Think Veeva (VEEV) Is a Good Investment: Is It?",
+   "url": "https://www.nasdaq.com/articles/wall-street-analysts-think-veeva-veev-good-investment-it",
+   "date": "2026-12-04",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Veeva (VEEV) Q3 Earnings: Taking a Look at Key Metrics Versus Estimates",
+   "url": "https://www.nasdaq.com/articles/veeva-veev-q3-earnings-taking-look-key-metrics-versus-estimates",
+   "date": "2026-12-03",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Veeva Systems Facing Several Emerging Growth Drivers, Oppenheimer Says",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/veeva-systems-facing-several-emerging-170543942.html",
+   "date": "2026-12-16",
+   "publisher": "MT Newswires",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Clinical Trial Management Systems Market Forecast to Grow from $2.65 Billion (2026) to $5.02 Billion by 2031, Profiling Oracle, Veeva Systems, IQVIA & 17 Other Key Players",
+   "url": "https://finance.yahoo.com/healthcare/articles/clinical-trial-management-systems-market-151400030.html",
+   "date": "2026-12-15",
+   "publisher": "GlobeNewswire",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Veeva Systems Gained Ground After Jim Cramer Flagged a Rival",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/veeva-systems-gained-ground-jim-172143105.html",
+   "date": "2026-12-13",
+   "publisher": "Insider Monkey",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Veeva (VEEV) Stock Could Be A Bargain On Cash Flow",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/veeva-veev-stock-could-bargain-111152368.html",
+   "date": "2026-12-12",
+   "publisher": "Simply Wall St.",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Your Veeva Stock Thesis Has One Loose End",
+   "url": "https://finance.yahoo.com/healthcare/articles/veeva-stock-thesis-one-loose-163729278.html",
+   "date": "2026-12-11",
+   "publisher": "Trefis",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Veeva Systems Sees $30 Billion Market as AI Push Grows and CRM Migration Reaches Halfway Point",
+   "url": "https://finance.yahoo.com/technology/ai/articles/veeva-systems-sees-30-billion-141206715.html",
+   "date": "2026-12-11",
+   "publisher": "MarketBeat",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Morgan Stanley Adjusts Price Target on Veeva Systems to $304 From $275",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/morgan-stanley-adjusts-price-target-133431832.html",
+   "date": "2026-12-11",
+   "publisher": "MT Newswires",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Is Veeva Systems Stock Overvalued?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/veeva-systems-stock-overvalued-113613016.html",
+   "date": "2026-12-11",
+   "publisher": "Trefis",
+   "via": "Yahoo"
+  },
+  {
+   "title": "CRScube named a Leader and Star Performer in Everest Group's Life Sciences EDC Products PEAK Matrix® Assessment 2026",
+   "url": "https://finance.yahoo.com/healthcare/articles/crscube-named-leader-star-performer-142500898.html",
+   "date": "2026-12-10",
+   "publisher": "PR Newswire",
+   "via": "Yahoo"
+  }
+ ],
+ "filings": [
+  {
+   "form": "8-K",
+   "filingDate": "2026-12-03",
+   "reportDate": "2026-12-03",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1393052/000139305226000046/veev-20261203.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-11-06",
+   "reportDate": "2026-11-05",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1393052/000139305226000039/veev-20261105.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-08-26",
+   "reportDate": "2026-08-26",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1393052/000139305226000032/veev-20260826.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-08-20",
+   "reportDate": "2026-08-18",
+   "items": [
+    "5.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "임원 변동",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1393052/000121390026092096/ea0302765-8k_veeva.htm",
+   "description": "CURRENT REPORT"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-06-18",
+   "reportDate": "2026-06-17",
+   "items": [
+    "5.07",
+    "9.01"
+   ],
+   "itemsKo": [
+    "주주총회 표결",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1393052/000139305226000029/veev-20260617.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-06-03",
+   "reportDate": "2026-06-03",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1393052/000139305226000022/veev-20260603.htm",
+   "description": "8-K"
+  }
+ ],
+ "financials": null,
+ "krReports": null,
+ "site": {
+  "targetStatus": false,
+  "saleCy": 16.33,
+  "saleNy": 12.32,
+  "epsCy": 14.66,
+  "epsNy": 10.62,
+  "cyTrend": 0.56,
+  "nyTrend": 0.12,
+  "newHigh52": false,
+  "bbCenterBrk5d": true,
+  "fs": {
+   "sale": [
+    17.6,
+    16.32,
+    15.96
+   ],
+   "ni": [
+    36.5,
+    14.35,
+    24.83
+   ],
+   "opm": [
+    29.64,
+    30.93,
+    29.41
+   ],
+   "updated": "2026-09-08 09:08:19"
+  }
+ }
+}

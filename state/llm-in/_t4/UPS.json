@@ -1,0 +1,228 @@
+{
+ "ticker": "UPS",
+ "news": [
+  {
+   "title": "UPS Boosts Global Reach With 20 Additional Boeing 777 Aircraft",
+   "url": "https://www.nasdaq.com/articles/ups-boosts-global-reach-20-additional-boeing-777-aircraft",
+   "date": "2026-12-18",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Here's Where I Think UPS Stock Finishes 2027",
+   "url": "https://www.nasdaq.com/articles/heres-where-i-think-ups-stock-finishes-2027",
+   "date": "2026-12-18",
+   "publisher": "The Motley Fool"
+  },
+  {
+   "title": "Is UPS Stock a Buy as It Heads for Its First Winning Year Since 2021?",
+   "url": "https://www.nasdaq.com/articles/ups-stock-buy-it-heads-its-first-winning-year-2021",
+   "date": "2026-12-16",
+   "publisher": "The Motley Fool"
+  },
+  {
+   "title": "United Parcel Service (UPS) Stock Moves -1.31%: What You Should Know",
+   "url": "https://www.nasdaq.com/articles/united-parcel-service-ups-stock-moves-131-what-you-should-know",
+   "date": "2026-12-15",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "United Parcel Service (UPS) Stock Drops Despite Market Gains: Important Facts to Note",
+   "url": "https://www.nasdaq.com/articles/united-parcel-service-ups-stock-drops-despite-market-gains-important-facts-note",
+   "date": "2026-12-08",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Nike at $35 or UPS at $119: Which Beaten-Down Dividend Stock Could Make You Richer by 2031?",
+   "url": "https://www.nasdaq.com/articles/nike-35-or-ups-119-which-beaten-down-dividend-stock-could-make-you-richer-2031",
+   "date": "2026-12-08",
+   "publisher": "The Motley Fool"
+  },
+  {
+   "title": "UPS Crosses Above Average Analyst Target",
+   "url": "https://www.nasdaq.com/articles/ups-crosses-above-average-analyst-target",
+   "date": "2026-12-04",
+   "publisher": "BNK Invest"
+  },
+  {
+   "title": "Here is What to Know Beyond Why United Parcel Service, Inc. (UPS) is a Trending Stock",
+   "url": "https://www.nasdaq.com/articles/here-what-know-beyond-why-united-parcel-service-inc-ups-trending-stock",
+   "date": "2026-12-03",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "UPS Boosts Global Reach With 20 Additional Boeing 777 Aircraft",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/ups-boosts-global-reach-20-170000038.html",
+   "date": "2026-12-18",
+   "publisher": "Zacks",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Amazon Threatens to Serve New York City “From Surrounding Areas Instead.” UPS Could Be the Real Winner",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/amazon-threatens-serve-york-city-154130726.html",
+   "date": "2026-12-18",
+   "publisher": "TIKR",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Here's Where I Think UPS Stock Finishes 2027",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/heres-where-think-ups-stock-090702819.html",
+   "date": "2026-12-18",
+   "publisher": "Motley Fool",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Boeing Lands UPS Freighter Order, Boosting 777-8F Firm Orders Past 100",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/boeing-lands-ups-freighter-order-170140904.html",
+   "date": "2026-12-17",
+   "publisher": "Stocktwits",
+   "via": "Yahoo"
+  },
+  {
+   "title": "UPS orders Boeing 777 freighter aircraft for first time",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/ups-orders-boeing-777-freighter-154946428.html",
+   "date": "2026-12-17",
+   "publisher": "FreightWaves",
+   "via": "Yahoo"
+  },
+  {
+   "title": "UPS to Expand Global Air Fleet With At Least 20 Boeing 777 Aircraft",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/ups-expand-global-air-fleet-145830881.html",
+   "date": "2026-12-17",
+   "publisher": "MT Newswires",
+   "via": "Yahoo"
+  }
+ ],
+ "filings": [
+  {
+   "form": "8-K",
+   "filingDate": "2026-11-05",
+   "reportDate": "2026-11-04",
+   "items": [
+    "5.02",
+    "7.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "임원 변동",
+    "Reg FD 공시",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1090727/000162828026070386/ups-20261104.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-10-27",
+   "reportDate": "2026-10-27",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1090727/000162828026067381/ups-20261027.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-08-31",
+   "reportDate": "2026-08-31",
+   "items": [
+    "5.02",
+    "7.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "임원 변동",
+    "Reg FD 공시",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1090727/000162828026059609/ups-20260831.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-08-18",
+   "reportDate": "2026-08-14",
+   "items": [
+    "8.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "기타 중요사건",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1090727/000110465926098351/tm2622353d8_8k.htm",
+   "description": "FORM 8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-08-12",
+   "reportDate": "2026-08-10",
+   "items": [
+    "8.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "기타 중요사건",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1090727/000110465926094502/tm2622353d5_8k.htm",
+   "description": "FORM 8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-07-28",
+   "reportDate": "2026-07-28",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1090727/000162828026049912/ups-20260728.htm",
+   "description": "8-K"
+  }
+ ],
+ "financials": null,
+ "krReports": null,
+ "site": {
+  "targetStatus": false,
+  "saleCy": 4.46,
+  "saleNy": 3.5,
+  "epsCy": 1.76,
+  "epsNy": 10.9,
+  "cyTrend": 0.06,
+  "nyTrend": -0.19,
+  "newHigh52": false,
+  "bbCenterBrk5d": false,
+  "fs": {
+   "sale": [
+    7.6,
+    -1.6,
+    -3.25
+   ],
+   "ni": [
+    -52.92,
+    -27.21,
+    4.07
+   ],
+   "opm": [
+    4.07,
+    5.98,
+    10.52
+   ],
+   "updated": "2026-09-08 10:31:17"
+  }
+ }
+}

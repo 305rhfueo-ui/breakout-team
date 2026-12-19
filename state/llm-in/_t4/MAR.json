@@ -1,0 +1,227 @@
+{
+ "ticker": "MAR",
+ "news": [
+  {
+   "title": "3 Reasons Why Growth Investors Shouldn't Overlook Marriott (MAR)",
+   "url": "https://www.nasdaq.com/articles/3-reasons-why-growth-investors-shouldnt-overlook-marriott-mar",
+   "date": "2026-12-17",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Marriott (MAR) Up 2.7% Since Last Earnings Report: Can It Continue?",
+   "url": "https://www.nasdaq.com/articles/marriott-mar-27-last-earnings-report-can-it-continue",
+   "date": "2026-12-02",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Why Marriott International (MAR) is a Top Growth Stock for the Long-Term",
+   "url": "https://www.nasdaq.com/articles/why-marriott-international-mar-top-growth-stock-long-term",
+   "date": "2026-11-26",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Why Marriott International (MAR) is a Top Momentum Stock for the Long-Term",
+   "url": "https://www.nasdaq.com/articles/why-marriott-international-mar-top-momentum-stock-long-term",
+   "date": "2026-11-23",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Cash Dividend On The Way From Marriott International (MAR)",
+   "url": "https://www.nasdaq.com/articles/cash-dividend-way-marriott-international-mar",
+   "date": "2026-11-17",
+   "publisher": "BNK Invest"
+  },
+  {
+   "title": "Gencom Acquires Sheraton Grand Chicago Riverwalk",
+   "url": "https://finance.yahoo.com/real-estate/articles/gencom-acquires-sheraton-grand-chicago-222500959.html",
+   "date": "2026-12-18",
+   "publisher": "Business Wire",
+   "via": "Yahoo"
+  },
+  {
+   "title": "M&T Development Announces Marriott-Branded Resort and Marina on Kentucky Lake",
+   "url": "https://finance.yahoo.com/real-estate/articles/m-t-development-announces-marriott-214500326.html",
+   "date": "2026-12-18",
+   "publisher": "ACCESS Newswire",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Marriott sells Sheraton Grand it was forced to buy for $500M",
+   "url": "https://finance.yahoo.com/real-estate/articles/marriott-sells-sheraton-grand-forced-162744111.html",
+   "date": "2026-12-18",
+   "publisher": "The Real Deal",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Marriott International Signs Deal to Rebrand 338-Room Hotel in Cartagena, Colombia",
+   "url": "https://finance.yahoo.com/real-estate/articles/marriott-international-signs-deal-rebrand-162332584.html",
+   "date": "2026-12-18",
+   "publisher": "MT Newswires",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Hoteles Estelar and Marriott International Announce Landmark Agreement to Debut Marriott Hotels in Cartagena, Colombia",
+   "url": "https://finance.yahoo.com/real-estate/articles/hoteles-estelar-marriott-international-announce-150000112.html",
+   "date": "2026-12-18",
+   "publisher": "PR Newswire",
+   "via": "Yahoo"
+  },
+  {
+   "title": "3 Hotel Stocks to Watch as Business and Leisure Demand Shift in 2027",
+   "url": "https://finance.yahoo.com/real-estate/articles/3-hotel-stocks-watch-business-133500041.html",
+   "date": "2026-12-18",
+   "publisher": "Zacks",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Wells Fargo Adjusts Price Target on Marriott International to $469 From $463",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/wells-fargo-adjusts-price-target-131543020.html",
+   "date": "2026-12-18",
+   "publisher": "MT Newswires",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Lodging Lowdown: Aimbridge promotes Mike Miller to CFO, Driftwood Hospitality Management adds 4 hotels",
+   "url": "https://finance.yahoo.com/real-estate/articles/lodging-lowdown-aimbridge-promotes-mike-051412162.html",
+   "date": "2026-12-18",
+   "publisher": "Hotel Dive",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Did Leadership Reshuffle Just Shift Marriott's (MAR) Investment Narrative?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/did-leadership-reshuffle-just-shift-231914011.html",
+   "date": "2026-12-17",
+   "publisher": "Simply Wall St.",
+   "via": "Yahoo"
+  }
+ ],
+ "filings": [
+  {
+   "form": "8-K",
+   "filingDate": "2026-11-02",
+   "reportDate": "2026-11-02",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1048286/000104828626000040/mar-20261102.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-09-24",
+   "reportDate": "2026-09-23",
+   "items": [
+    "1.01",
+    "2.03",
+    "9.01"
+   ],
+   "itemsKo": [
+    "중요 계약 체결",
+    "2.03",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1048286/000119312526401051/d145370d8k.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-08-13",
+   "reportDate": "2026-08-11",
+   "items": [
+    "8.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "기타 중요사건",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1048286/000119312526349395/d162127d8k.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-08-03",
+   "reportDate": "2026-08-03",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1048286/000104828626000033/mar-20260803.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-05-13",
+   "reportDate": "2026-05-08",
+   "items": [
+    "5.07"
+   ],
+   "itemsKo": [
+    "주주총회 표결"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1048286/000119312526220804/d152439d8k.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-05-06",
+   "reportDate": "2026-05-06",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1048286/000104828626000012/mar-20260506.htm",
+   "description": "8-K"
+  }
+ ],
+ "financials": null,
+ "krReports": null,
+ "site": {
+  "targetStatus": false,
+  "saleCy": 6.93,
+  "saleNy": 6.1,
+  "epsCy": 20.8,
+  "epsNy": 11.87,
+  "cyTrend": 0.25,
+  "nyTrend": 0.69,
+  "newHigh52": false,
+  "bbCenterBrk5d": false,
+  "fs": {
+   "sale": [
+    4.85,
+    6.24,
+    4.06
+   ],
+   "ni": [
+    0.39,
+    -2.56,
+    -2.2
+   ],
+   "opm": [
+    17.38,
+    15.99,
+    11.61
+   ],
+   "updated": "2026-09-07 06:24:02"
+  }
+ }
+}

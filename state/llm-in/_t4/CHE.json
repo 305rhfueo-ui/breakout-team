@@ -1,0 +1,159 @@
+{
+ "ticker": "CHE",
+ "news": [
+  {
+   "title": "Why Is Chemed (CHE) Up 5.6% Since Last Earnings Report?",
+   "url": "https://www.nasdaq.com/articles/why-chemed-che-56-last-earnings-report",
+   "date": "2026-11-26",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Here's Why Chemed (CHE) is a Strong Value Stock",
+   "url": "https://www.nasdaq.com/articles/heres-why-chemed-che-strong-value-stock",
+   "date": "2026-11-25",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "AVAH vs. CHE: Which Stock Is the Better Value Option?",
+   "url": "https://www.nasdaq.com/articles/avah-vs-che-which-stock-better-value-option",
+   "date": "2026-11-23",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Is BioRad Laboratories (BIO) Stock Outpacing Its Medical Peers This Year?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/biorad-laboratories-bio-stock-outpacing-134002696.html",
+   "date": "2026-12-10",
+   "publisher": "Zacks",
+   "via": "Yahoo"
+  }
+ ],
+ "filings": [
+  {
+   "form": "8-K",
+   "filingDate": "2026-10-27",
+   "reportDate": "2026-10-27",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/19584/000001958426000022/che-20261027x8k.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-07-28",
+   "reportDate": "2026-07-28",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/19584/000001958426000018/che-20260728x8k.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-05-19",
+   "reportDate": "2026-05-18",
+   "items": [
+    "5.07"
+   ],
+   "itemsKo": [
+    "주주총회 표결"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/19584/000001958426000014/che-20260518x8k.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-04-23",
+   "reportDate": "2026-04-23",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/19584/000001958426000010/che-20260423x8k.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-04-13",
+   "reportDate": "2026-04-10",
+   "items": [
+    "1.01",
+    "2.03",
+    "9.01"
+   ],
+   "itemsKo": [
+    "중요 계약 체결",
+    "2.03",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/19584/000001958426000008/che-20260410x8k.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-02-25",
+   "reportDate": "2026-02-25",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/19584/000001958426000002/che-20260225x8k.htm",
+   "description": "8-K"
+  }
+ ],
+ "financials": null,
+ "krReports": null,
+ "site": {
+  "targetStatus": false,
+  "saleCy": 8.01,
+  "saleNy": 6.58,
+  "epsCy": 19.59,
+  "epsNy": 7.97,
+  "cyTrend": -0.02,
+  "nyTrend": -0.09,
+  "newHigh52": false,
+  "bbCenterBrk5d": false,
+  "fs": {
+   "sale": [
+    8.8,
+    1.63,
+    -0.1
+   ],
+   "ni": [
+    28.98,
+    -7.6,
+    -15.02
+   ],
+   "opm": [
+    13.25,
+    12.86,
+    15.74
+   ],
+   "updated": "2026-09-21 06:59:15"
+  }
+ }
+}

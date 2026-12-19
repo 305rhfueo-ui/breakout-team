@@ -1,0 +1,209 @@
+{
+ "ticker": "VTR",
+ "news": [
+  {
+   "title": "Ventas Breaks Above 200-Day Moving Average - Bullish for VTR",
+   "url": "https://www.nasdaq.com/articles/ventas-breaks-above-200-day-moving-average-bullish-vtr",
+   "date": "2026-12-02",
+   "publisher": "BNK Invest"
+  },
+  {
+   "title": "Why Is Ventas (VTR) Up 7.8% Since Last Earnings Report?",
+   "url": "https://www.nasdaq.com/articles/why-ventas-vtr-78-last-earnings-report",
+   "date": "2026-11-26",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "What Ventas (VTR) Said on Its Q3 Earnings Call",
+   "url": "https://www.nasdaq.com/articles/what-ventas-vtr-said-its-q3-earnings-call",
+   "date": "2026-10-29",
+   "publisher": "MarketBeat"
+  },
+  {
+   "title": "Ventas (VTR) Q3 2026 Earnings Call Transcript",
+   "url": "https://www.nasdaq.com/articles/ventas-vtr-q3-2026-earnings-call-transcript",
+   "date": "2026-10-28",
+   "publisher": "The Motley Fool"
+  },
+  {
+   "title": "Ventas (VTR) Reports Q3 Earnings: What Key Metrics Have to Say",
+   "url": "https://www.nasdaq.com/articles/ventas-vtr-reports-q3-earnings-what-key-metrics-have-say",
+   "date": "2026-10-27",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Ventas (VTR) Q3 FFO and Revenues Top Estimates",
+   "url": "https://www.nasdaq.com/articles/ventas-vtr-q3-ffo-and-revenues-top-estimates",
+   "date": "2026-10-27",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Ventas Breaks Below 200-Day Moving Average - Notable for VTR",
+   "url": "https://www.nasdaq.com/articles/ventas-breaks-below-200-day-moving-average-notable-vtr-0",
+   "date": "2026-10-27",
+   "publisher": "BNK Invest"
+  },
+  {
+   "title": "How Is Ventas' Stock Performance Compared to Other Real Estate Stocks?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/ventas-stock-performance-compared-other-021053854.html",
+   "date": "2026-12-18",
+   "publisher": "Barchart",
+   "via": "Yahoo"
+  },
+  {
+   "title": "How a Roth IRA Could Protect Over $1,700 a Year in Dividends From These 2 Healthcare REITs",
+   "url": "https://finance.yahoo.com/real-estate/articles/roth-ira-could-protect-over-174319824.html",
+   "date": "2026-12-16",
+   "publisher": "24/7 Wall St.",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Ventas Declares Quarterly Dividend of $0.52 Per Common Share",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/ventas-declares-quarterly-dividend-0-213000682.html",
+   "date": "2026-12-15",
+   "publisher": "Business Wire",
+   "via": "Yahoo"
+  },
+  {
+   "title": "KeyBanc Downgrades Ventas to Sector Weight From Overweight",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/keybanc-downgrades-ventas-sector-weight-113826926.html",
+   "date": "2026-12-15",
+   "publisher": "MT Newswires",
+   "via": "Yahoo"
+  },
+  {
+   "title": "3 Healthcare REITs That Could Save Roth IRA Investors $5,715 a Year in Taxes",
+   "url": "https://finance.yahoo.com/real-estate/articles/3-healthcare-reits-could-save-131757978.html",
+   "date": "2026-12-06",
+   "publisher": "24/7 Wall St.",
+   "via": "Yahoo"
+  }
+ ],
+ "filings": [
+  {
+   "form": "8-K",
+   "filingDate": "2026-12-02",
+   "reportDate": "2026-12-02",
+   "items": [
+    "8.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "기타 중요사건",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/740260/000110465926133884/tm2631117d1_8k.htm",
+   "description": "FORM 8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-11-10",
+   "reportDate": "2026-11-05",
+   "items": [
+    "8.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "기타 중요사건",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/740260/000110465926125187/tm2629457d1_8k.htm",
+   "description": "FORM 8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-10-27",
+   "reportDate": "2026-10-27",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/740260/000074026026000026/vtr-20261027.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-09-15",
+   "reportDate": "2026-09-10",
+   "items": [
+    "5.02"
+   ],
+   "itemsKo": [
+    "임원 변동"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/740260/000110465926107921/tm2625430d1_8k.htm",
+   "description": "FORM 8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-07-29",
+   "reportDate": "2026-07-29",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/740260/000074026026000022/vtr-20260729.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-06-15",
+   "reportDate": "2026-06-15",
+   "items": [
+    "5.02",
+    "8.01"
+   ],
+   "itemsKo": [
+    "임원 변동",
+    "기타 중요사건"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/740260/000110465926074016/tm2617921d1_8k.htm",
+   "description": "FORM 8-K"
+  }
+ ],
+ "financials": null,
+ "krReports": null,
+ "site": {
+  "targetStatus": false,
+  "saleCy": 21.62,
+  "saleNy": 13.63,
+  "epsCy": -0.27,
+  "epsNy": 40,
+  "cyTrend": 2.27,
+  "nyTrend": -20.25,
+  "newHigh52": false,
+  "bbCenterBrk5d": true,
+  "fs": {
+   "sale": [
+    21.73,
+    22.01,
+    21.67
+   ],
+   "ni": [
+    3.38,
+    19.3,
+    23.52
+   ],
+   "opm": [
+    13.43,
+    12.58,
+    15
+   ],
+   "updated": "2026-09-08 07:18:36"
+  }
+ }
+}

@@ -1,0 +1,195 @@
+{
+ "ticker": "AGL",
+ "news": [
+  {
+   "title": "3 Medical Services Stocks to Buy Amid Market Volatility: AGL, BTSG, PGNY",
+   "url": "https://www.nasdaq.com/articles/3-medical-services-stocks-buy-amid-market-volatility-agl-btsg-pgny",
+   "date": "2026-12-16",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Here's How AGL's Tech and Clinical Initiatives Aid Medical Economics",
+   "url": "https://www.nasdaq.com/articles/heres-how-agls-tech-and-clinical-initiatives-aid-medical-economics",
+   "date": "2026-12-14",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Should You Buy, Hold or Sell AGL Stock Amid ACO Boom?",
+   "url": "https://www.nasdaq.com/articles/should-you-buy-hold-or-sell-agl-stock-amid-aco-boom",
+   "date": "2026-12-08",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Here's How AGL's Stronger Cash Position Faces Medical Cost Headwinds",
+   "url": "https://www.nasdaq.com/articles/heres-how-agls-stronger-cash-position-faces-medical-cost-headwinds",
+   "date": "2026-12-07",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Agilon (AGL) Upgraded to Strong Buy: What Does It Mean for the Stock?",
+   "url": "https://www.nasdaq.com/articles/agilon-agl-upgraded-strong-buy-what-does-it-mean-stock",
+   "date": "2026-11-26",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Wall Street Analysts Predict a 36.39% Upside in Agilon (AGL): Here's  What You Should Know",
+   "url": "https://www.nasdaq.com/articles/wall-street-analysts-predict-3639-upside-agilon-agl-heres-what-you-should-know",
+   "date": "2026-11-23",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Agilon Health (AGL) Is Up 2.00% in One Week: What You Should Know",
+   "url": "https://www.nasdaq.com/articles/agilon-health-agl-200-one-week-what-you-should-know",
+   "date": "2026-11-16",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "3 Medical Services Stocks to Buy Amid Market Volatility: AGL, BTSG, PGNY",
+   "url": "https://finance.yahoo.com/healthcare/articles/3-medical-services-stocks-buy-223200398.html",
+   "date": "2026-12-16",
+   "publisher": "Zacks",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Here's How AGL's Tech and Clinical Initiatives Aid Medical Economics",
+   "url": "https://finance.yahoo.com/healthcare/articles/heres-agls-tech-clinical-initiatives-145100388.html",
+   "date": "2026-12-14",
+   "publisher": "Zacks",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Here's How AGL's Stronger Cash Position Faces Medical Cost Headwinds",
+   "url": "https://finance.yahoo.com/healthcare/articles/heres-agls-stronger-cash-position-125000257.html",
+   "date": "2026-12-07",
+   "publisher": "Zacks",
+   "via": "Yahoo"
+  }
+ ],
+ "filings": [
+  {
+   "form": "8-K",
+   "filingDate": "2026-11-16",
+   "reportDate": "2026-11-16",
+   "items": [
+    "7.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "Reg FD 공시",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1831097/000162828026074187/agl-20261116.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-11-04",
+   "reportDate": "2026-11-04",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1831097/000162828026070132/agl-20261104.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-08-05",
+   "reportDate": "2026-08-05",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1831097/000162828026053328/agl-20260805.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-07-22",
+   "reportDate": "2026-07-17",
+   "items": [
+    "5.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "임원 변동",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1831097/000162828026049080/agl-20260717.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-06-03",
+   "reportDate": "2026-06-02",
+   "items": [
+    "5.07"
+   ],
+   "itemsKo": [
+    "주주총회 표결"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1831097/000162828026040370/agl-20260602.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-05-06",
+   "reportDate": "2026-05-06",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1831097/000162828026031254/agl-20260506.htm",
+   "description": "8-K"
+  }
+ ],
+ "financials": null,
+ "krReports": null,
+ "site": {
+  "targetStatus": false,
+  "saleCy": -0.9,
+  "saleNy": 7.77,
+  "epsCy": -105.86,
+  "epsNy": 266.11,
+  "cyTrend": -32.48,
+  "nyTrend": -2.8,
+  "newHigh52": false,
+  "bbCenterBrk5d": false,
+  "fs": {
+   "sale": [
+    7.15,
+    -7.33,
+    3.09
+   ],
+   "ni": [
+    "흑자전환",
+    303.86,
+    "적자확대"
+   ],
+   "opm": [
+    0.79,
+    0.28,
+    -12.35
+   ],
+   "updated": "2026-09-15 06:29:02"
+  }
+ }
+}

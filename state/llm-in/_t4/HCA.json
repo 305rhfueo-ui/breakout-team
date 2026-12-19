@@ -1,0 +1,219 @@
+{
+ "ticker": "HCA",
+ "news": [
+  {
+   "title": "Why HCA Healthcare (HCA) is a Top Stock for the Long-Term",
+   "url": "https://www.nasdaq.com/articles/why-hca-healthcare-hca-top-stock-long-term-1",
+   "date": "2026-12-15",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Why HCA Healthcare (HCA) is a Top Growth Stock for the Long-Term",
+   "url": "https://www.nasdaq.com/articles/why-hca-healthcare-hca-top-growth-stock-long-term-0",
+   "date": "2026-12-09",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Here's Why HCA Healthcare (HCA) is a Strong Value Stock",
+   "url": "https://www.nasdaq.com/articles/heres-why-hca-healthcare-hca-strong-value-stock-1",
+   "date": "2026-12-07",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Earnings Growth & Price Strength Make HCA Healthcare (HCA) a Stock to Watch",
+   "url": "https://www.nasdaq.com/articles/earnings-growth-price-strength-make-hca-healthcare-hca-stock-watch-1",
+   "date": "2026-11-30",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Why Is HCA (HCA) Up 6% Since Last Earnings Report?",
+   "url": "https://www.nasdaq.com/articles/why-hca-hca-6-last-earnings-report",
+   "date": "2026-11-26",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "If You Invested $1000 in HCA Healthcare 10 Years Ago, This Is How Much You'd Have Now",
+   "url": "https://www.nasdaq.com/articles/if-you-invested-1000-hca-healthcare-10-years-ago-how-much-youd-have-now",
+   "date": "2026-11-25",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Hospital Emergency Department - Secure Share of a $167.9 Billion Market by 2032 as Epic Systems, HCA Healthcare, Oracle Health and Mayo Clinic Accelerate AI-Led Care",
+   "url": "https://finance.yahoo.com/healthcare/articles/hospital-emergency-department-secure-share-144400482.html",
+   "date": "2026-12-18",
+   "publisher": "GlobeNewswire",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Outpatient Clinics Market Forecast to Grow from $41.2 Billion (2025) to $50.9 Billion by 2032, Profiling HCA Healthcare, Kaiser Permanente, DaVita & 16 Other Key Players",
+   "url": "https://finance.yahoo.com/healthcare/articles/outpatient-clinics-market-forecast-grow-202700907.html",
+   "date": "2026-12-15",
+   "publisher": "GlobeNewswire",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Morgan Stanley Adjusts Price Target on HCA Healthcare to $416 From $380",
+   "url": "https://finance.yahoo.com/healthcare/articles/morgan-stanley-adjusts-price-target-133101955.html",
+   "date": "2026-12-11",
+   "publisher": "MT Newswires",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Is HCA Healthcare Stock Increasing Your Market Risk?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/hca-healthcare-stock-increasing-market-112746247.html",
+   "date": "2026-12-11",
+   "publisher": "Trefis",
+   "via": "Yahoo"
+  },
+  {
+   "title": "BMO Capital Adjusts HCA Healthcare Price Target to $535 From $495",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/bmo-capital-adjusts-hca-healthcare-161254327.html",
+   "date": "2026-12-07",
+   "publisher": "MT Newswires",
+   "via": "Yahoo"
+  }
+ ],
+ "filings": [
+  {
+   "form": "8-K",
+   "filingDate": "2026-11-05",
+   "reportDate": "2026-11-02",
+   "items": [
+    "1.01",
+    "2.03",
+    "8.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "중요 계약 체결",
+    "2.03",
+    "기타 중요사건",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/860730/000119312526449922/hca-20261102.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-11-02",
+   "reportDate": "2026-11-02",
+   "items": [
+    "8.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "기타 중요사건",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/860730/000119312526443864/hca-20261102.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-10-27",
+   "reportDate": "2026-10-27",
+   "items": [
+    "2.02",
+    "7.01",
+    "8.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "Reg FD 공시",
+    "기타 중요사건",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/860730/000119312526432665/hca-20261027.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-07-29",
+   "reportDate": "2026-07-29",
+   "items": [
+    "2.03",
+    "8.01"
+   ],
+   "itemsKo": [
+    "2.03",
+    "기타 중요사건"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/860730/000119312526323731/d315311d8k.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-07-24",
+   "reportDate": "2026-07-24",
+   "items": [
+    "2.02",
+    "7.01",
+    "8.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "Reg FD 공시",
+    "기타 중요사건",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/860730/000119312526315151/hca-20260724.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-07-14",
+   "reportDate": "2026-07-14",
+   "items": [
+    "2.02",
+    "7.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "Reg FD 공시",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/860730/000119312526302539/hca-20260714.htm",
+   "description": "8-K"
+  }
+ ],
+ "financials": null,
+ "krReports": null,
+ "site": {
+  "targetStatus": false,
+  "saleCy": 4.74,
+  "saleNy": 3.13,
+  "epsCy": 6.62,
+  "epsNy": 3.89,
+  "cyTrend": 0.1,
+  "nyTrend": -0.18,
+  "newHigh52": false,
+  "bbCenterBrk5d": true,
+  "fs": {
+   "sale": [
+    8.73,
+    4.3,
+    6.72
+   ],
+   "ni": [
+    2.78,
+    0.62,
+    30.6
+   ],
+   "opm": [
+    15.24,
+    15.03,
+    16.41
+   ],
+   "updated": "2026-09-07 07:40:26"
+  }
+ }
+}

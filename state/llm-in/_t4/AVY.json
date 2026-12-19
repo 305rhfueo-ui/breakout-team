@@ -1,0 +1,166 @@
+{
+ "ticker": "AVY",
+ "news": [
+  {
+   "title": "Here's Why Avery Dennison (AVY) is a Strong Growth Stock",
+   "url": "https://www.nasdaq.com/articles/heres-why-avery-dennison-avy-strong-growth-stock",
+   "date": "2026-11-25",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Why Avery Dennison (AVY) is a Top Growth Stock for the Long-Term",
+   "url": "https://www.nasdaq.com/articles/why-avery-dennison-avy-top-growth-stock-long-term",
+   "date": "2026-11-09",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Why Avery Dennison (AVY) is a Top Momentum Stock for the Long-Term",
+   "url": "https://www.nasdaq.com/articles/why-avery-dennison-avy-top-momentum-stock-long-term",
+   "date": "2026-11-03",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "What Avery Dennison (AVY) Said on Its Q3 Earnings Call",
+   "url": "https://www.nasdaq.com/articles/what-avery-dennison-avy-said-its-q3-earnings-call",
+   "date": "2026-10-30",
+   "publisher": "MarketBeat"
+  },
+  {
+   "title": "Avery Dennison (AVY) Q3 2026 Earnings Call Transcript",
+   "url": "https://www.nasdaq.com/articles/avery-dennison-avy-q3-2026-earnings-call-transcript",
+   "date": "2026-10-29",
+   "publisher": "The Motley Fool"
+  },
+  {
+   "title": "Avery Dennison (AVY) Reports Q3 Earnings: What Key Metrics Have to Say",
+   "url": "https://www.nasdaq.com/articles/avery-dennison-avy-reports-q3-earnings-what-key-metrics-have-say",
+   "date": "2026-10-29",
+   "publisher": "Zacks"
+  }
+ ],
+ "filings": [
+  {
+   "form": "8-K",
+   "filingDate": "2026-10-29",
+   "reportDate": "2026-10-29",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/8818/000000881826000162/avy-20261029.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-10-13",
+   "reportDate": "2026-10-09",
+   "items": [
+    "5.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "임원 변동",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/8818/000000881826000157/avy-20261009.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-10-05",
+   "reportDate": "2026-09-30",
+   "items": [
+    "5.02"
+   ],
+   "itemsKo": [
+    "임원 변동"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/8818/000000881826000154/avy-20260930.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-08-19",
+   "reportDate": "2026-08-18",
+   "items": [
+    "8.01"
+   ],
+   "itemsKo": [
+    "기타 중요사건"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/8818/000000881826000141/avy-20260818.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-07-30",
+   "reportDate": "2026-07-30",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/8818/000000881826000127/avy-20260730.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-06-04",
+   "reportDate": "2026-05-29",
+   "items": [
+    "5.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "임원 변동",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/8818/000000881826000116/avy-20260529.htm",
+   "description": "8-K"
+  }
+ ],
+ "financials": null,
+ "krReports": null,
+ "site": {
+  "targetStatus": false,
+  "saleCy": 5.97,
+  "saleNy": 2.61,
+  "epsCy": 6.89,
+  "epsNy": 8.41,
+  "cyTrend": -0.04,
+  "nyTrend": -0.32,
+  "newHigh52": false,
+  "bbCenterBrk5d": false,
+  "fs": {
+   "sale": [
+    10.92,
+    6.99,
+    3.91
+   ],
+   "ni": [
+    7.99,
+    1.08,
+    -4.37
+   ],
+   "opm": [
+    12.73,
+    11.83,
+    10.62
+   ],
+   "updated": "2026-09-21 06:17:08"
+  }
+ }
+}

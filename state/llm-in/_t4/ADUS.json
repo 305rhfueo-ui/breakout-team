@@ -1,0 +1,206 @@
+{
+ "ticker": "ADUS",
+ "news": [
+  {
+   "title": "Is Addus HomeCare (ADUS) Outperforming Other Medical Stocks This Year?",
+   "url": "https://www.nasdaq.com/articles/addus-homecare-adus-outperforming-other-medical-stocks-year",
+   "date": "2026-12-11",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "ADUS vs. USPH: Which Stock Should Value Investors Buy Now?",
+   "url": "https://www.nasdaq.com/articles/adus-vs-usph-which-stock-should-value-investors-buy-now",
+   "date": "2026-12-07",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Addus HomeCare (ADUS) Upgraded to Strong Buy: Here's Why",
+   "url": "https://www.nasdaq.com/articles/addus-homecare-adus-upgraded-strong-buy-heres-why",
+   "date": "2026-12-04",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Has Addus HomeCare (ADUS) Outpaced Other Medical Stocks This Year?",
+   "url": "https://www.nasdaq.com/articles/has-addus-homecare-adus-outpaced-other-medical-stocks-year",
+   "date": "2026-11-25",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Is Addus HomeCare (ADUS) Stock Undervalued Right Now?",
+   "url": "https://www.nasdaq.com/articles/addus-homecare-adus-stock-undervalued-right-now",
+   "date": "2026-11-24",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "ADUS or ELAN: Which Is the Better Value Stock Right Now?",
+   "url": "https://www.nasdaq.com/articles/adus-or-elan-which-better-value-stock-right-now",
+   "date": "2026-11-20",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "What Makes Addus HomeCare (ADUS) a Strong Momentum Stock: Buy Now?",
+   "url": "https://www.nasdaq.com/articles/what-makes-addus-homecare-adus-strong-momentum-stock-buy-now",
+   "date": "2026-11-06",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Should Value Investors Buy Addus HomeCare (ADUS) Stock?",
+   "url": "https://www.nasdaq.com/articles/should-value-investors-buy-addus-homecare-adus-stock",
+   "date": "2026-11-06",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Implied Volatility Surging for Addus HomeCare Stock Options",
+   "url": "https://finance.yahoo.com/markets/options/articles/implied-volatility-surging-addus-homecare-144200510.html",
+   "date": "2026-12-15",
+   "publisher": "Zacks",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Is Addus HomeCare (ADUS) Outperforming Other Medical Stocks This Year?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/addus-homecare-adus-outperforming-other-134003771.html",
+   "date": "2026-12-11",
+   "publisher": "Zacks",
+   "via": "Yahoo"
+  }
+ ],
+ "filings": [
+  {
+   "form": "8-K",
+   "filingDate": "2026-12-01",
+   "reportDate": "2026-11-24",
+   "items": [
+    "1.01",
+    "2.03",
+    "7.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "중요 계약 체결",
+    "2.03",
+    "Reg FD 공시",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1468328/000143774926038499/adus20261130_8k.htm",
+   "description": "FORM 8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-11-03",
+   "reportDate": "2026-11-03",
+   "items": [
+    "2.02",
+    "7.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "Reg FD 공시",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1468328/000143774926034669/adus20261103_8k.htm",
+   "description": "FORM 8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-09-14",
+   "reportDate": "2026-09-12",
+   "items": [
+    "1.01",
+    "7.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "중요 계약 체결",
+    "Reg FD 공시",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1468328/000143774926030348/adus20260914_8k.htm",
+   "description": "FORM 8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-08-13",
+   "reportDate": "2026-08-07",
+   "items": [
+    "5.02",
+    "7.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "임원 변동",
+    "Reg FD 공시",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1468328/000143774926027682/adus20260813_8k.htm",
+   "description": "FORM 8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-08-03",
+   "reportDate": "2026-08-03",
+   "items": [
+    "2.02",
+    "7.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "Reg FD 공시",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1468328/000143774926025448/adus20260803_8k.htm",
+   "description": "FORM 8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-06-10",
+   "reportDate": "2026-06-10",
+   "items": [
+    "5.07"
+   ],
+   "itemsKo": [
+    "주주총회 표결"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1468328/000143774926020152/adus20260610_8k.htm",
+   "description": "FORM 8-K"
+  }
+ ],
+ "financials": null,
+ "krReports": null,
+ "site": {
+  "targetStatus": false,
+  "saleCy": 7.09,
+  "saleNy": 5,
+  "epsCy": 13.59,
+  "epsNy": 7.36,
+  "cyTrend": -0.06,
+  "nyTrend": -0.06,
+  "newHigh52": false,
+  "bbCenterBrk5d": false,
+  "fs": {
+   "sale": [
+    8.01,
+    7.67,
+    25.55
+   ],
+   "ni": [
+    25.19,
+    18.09,
+    52.52
+   ],
+   "opm": [
+    10.32,
+    9.37,
+    11.33
+   ],
+   "updated": "2026-09-09 06:15:10"
+  }
+ }
+}

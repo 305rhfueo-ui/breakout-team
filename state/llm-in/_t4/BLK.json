@@ -1,0 +1,204 @@
+{
+ "ticker": "BLK",
+ "news": [
+  {
+   "title": "BlackRock (BLK) Outpaces Stock Market Gains: What You Should Know",
+   "url": "https://www.nasdaq.com/articles/blackrock-blk-outpaces-stock-market-gains-what-you-should-know-0",
+   "date": "2026-12-16",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "BlackRock (BLK) Dips More Than Broader Market: What You Should Know",
+   "url": "https://www.nasdaq.com/articles/blackrock-blk-dips-more-broader-market-what-you-should-know-0",
+   "date": "2026-12-10",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Here's Why BlackRock (BLK) Is a Great 'Buy the Bottom' Stock Now",
+   "url": "https://www.nasdaq.com/articles/heres-why-blackrock-blk-great-buy-bottom-stock-now",
+   "date": "2026-12-09",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Is BlackRock (BLK) Stock Outpacing Its Finance Peers This Year?",
+   "url": "https://www.nasdaq.com/articles/blackrock-blk-stock-outpacing-its-finance-peers-year",
+   "date": "2026-12-08",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Cash Dividend On The Way From Blackrock (BLK)",
+   "url": "https://www.nasdaq.com/articles/cash-dividend-way-blackrock-blk",
+   "date": "2026-12-07",
+   "publisher": "BNK Invest"
+  },
+  {
+   "title": "BlackRock (BLK) Stock Moves -1.18%: What You Should Know",
+   "url": "https://www.nasdaq.com/articles/blackrock-blk-stock-moves-118-what-you-should-know",
+   "date": "2026-12-04",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "RY Acquires Yarra: Will It Fuel Long-Term Fee Income Growth?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/ry-acquires-yarra-fuel-long-150400361.html",
+   "date": "2026-12-18",
+   "publisher": "Zacks",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Making the invisible visible: why accountants are central to climate and nature decision‑making",
+   "url": "https://finance.yahoo.com/news/making-invisible-visible-why-accountants-090000937.html",
+   "date": "2026-12-18",
+   "publisher": "International Accounting Bulletin",
+   "via": "Yahoo"
+  },
+  {
+   "title": "How Tokenized ETF Launches At BlackRock (BLK) Have Changed Its Investment Story",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/tokenized-etf-launches-blackrock-blk-012352480.html",
+   "date": "2026-12-18",
+   "publisher": "Simply Wall St.",
+   "via": "Yahoo"
+  },
+  {
+   "title": "BlackRock's $1B Asia Private Credit Fund Goes Nearly a Year Without Closing a Deal",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/blackrocks-1b-asia-private-credit-215154636.html",
+   "date": "2026-12-17",
+   "publisher": "Benzinga Private Markets",
+   "via": "Yahoo"
+  }
+ ],
+ "filings": [
+  {
+   "form": "8-K",
+   "filingDate": "2026-10-14",
+   "reportDate": "2026-10-14",
+   "items": [
+    "2.02",
+    "7.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "Reg FD 공시",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/2012383/000119312526420979/blk-20261014.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-07-15",
+   "reportDate": "2026-07-15",
+   "items": [
+    "2.02",
+    "7.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "Reg FD 공시",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/2012383/000119312526304013/blk-20260715.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-06-30",
+   "reportDate": "2026-06-30",
+   "items": [
+    "8.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "기타 중요사건",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/2012383/000119312526290830/d108689d8k.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-05-22",
+   "reportDate": "2026-05-20",
+   "items": [
+    "5.07"
+   ],
+   "itemsKo": [
+    "주주총회 표결"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/2012383/000119312526237027/d30456d8k.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-04-14",
+   "reportDate": "2026-04-14",
+   "items": [
+    "2.02",
+    "7.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "Reg FD 공시",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/2012383/000119312526153768/blk-20260414.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-04-03",
+   "reportDate": "2026-03-31",
+   "items": [
+    "1.01",
+    "2.03",
+    "9.01"
+   ],
+   "itemsKo": [
+    "중요 계약 체결",
+    "2.03",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/2012383/000119312526142112/d101747d8k.htm",
+   "description": "8-K"
+  }
+ ],
+ "financials": null,
+ "krReports": null,
+ "site": {
+  "targetStatus": false,
+  "saleCy": 21.5,
+  "saleNy": 11.55,
+  "epsCy": 19.83,
+  "epsNy": 12.16,
+  "cyTrend": -0.38,
+  "nyTrend": -0.29,
+  "newHigh52": false,
+  "bbCenterBrk5d": false,
+  "fs": {
+   "sale": [
+    30.63,
+    26.95,
+    23.45
+   ],
+   "ni": [
+    20.15,
+    46.49,
+    -32.51
+   ],
+   "opm": [
+    34.74,
+    42.01,
+    23.7
+   ],
+   "updated": "2026-09-09 06:20:57"
+  }
+ }
+}

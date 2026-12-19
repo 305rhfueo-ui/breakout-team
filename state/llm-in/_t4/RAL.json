@@ -1,0 +1,175 @@
+{
+ "ticker": "RAL",
+ "news": [
+  {
+   "title": "Is Ralliant Corporation (RAL) Outperforming Other Business Services Stocks This Year?",
+   "url": "https://www.nasdaq.com/articles/ralliant-corporation-ral-outperforming-other-business-services-stocks-year-0",
+   "date": "2026-12-17",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Earnings Estimates Rising for Ralliant (RAL): Will It Gain?",
+   "url": "https://www.nasdaq.com/articles/earnings-estimates-rising-ralliant-ral-will-it-gain",
+   "date": "2026-12-04",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Are Business Services Stocks Lagging  Ralliant Corporation (RAL) This Year?",
+   "url": "https://www.nasdaq.com/articles/are-business-services-stocks-lagging-ralliant-corporation-ral-year-0",
+   "date": "2026-12-01",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Is Ralliant Corporation (RAL) Stock Outpacing Its Business Services Peers This Year?",
+   "url": "https://www.nasdaq.com/articles/ralliant-corporation-ral-stock-outpacing-its-business-services-peers-year-0",
+   "date": "2026-11-12",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Is Ralliant Corporation (RAL) Outperforming Other Business Services Stocks This Year?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/ralliant-corporation-ral-outperforming-other-134004379.html",
+   "date": "2026-12-17",
+   "publisher": "Zacks",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Ralliant Insider Sold Shares Worth $922,854, According to a Recent SEC Filing",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/ralliant-insider-sold-shares-worth-215157396.html",
+   "date": "2026-12-16",
+   "publisher": "MT Newswires",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Oppenheimer Adjusts Price Target on Ralliant to $90 From $80, Maintains Outperform Rating",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/oppenheimer-adjusts-price-target-ralliant-133341487.html",
+   "date": "2026-12-10",
+   "publisher": "MT Newswires",
+   "via": "Yahoo"
+  }
+ ],
+ "filings": [
+  {
+   "form": "8-K",
+   "filingDate": "2026-11-04",
+   "reportDate": "2026-11-04",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/2041385/000204138526000070/ral-20261104.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-07-30",
+   "reportDate": "2026-07-30",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/2041385/000204138526000062/ral-20260730.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-06-10",
+   "reportDate": "2026-06-05",
+   "items": [
+    "5.07"
+   ],
+   "itemsKo": [
+    "주주총회 표결"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/2041385/000204138526000055/ral-20260605.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-05-13",
+   "reportDate": "2026-05-12",
+   "items": [
+    "8.01"
+   ],
+   "itemsKo": [
+    "기타 중요사건"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/2041385/000204138526000050/ral-20260512.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-05-12",
+   "reportDate": "2026-05-12",
+   "items": [
+    "2.02"
+   ],
+   "itemsKo": [
+    "실적 발표"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/2041385/000204138526000043/ral-20260512.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-03-31",
+   "reportDate": "2026-03-30",
+   "items": [
+    "1.01",
+    "2.03",
+    "9.01"
+   ],
+   "itemsKo": [
+    "중요 계약 체결",
+    "2.03",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/2041385/000118518526001195/ralliant8k033026.htm",
+   "description": "FORM 8-K"
+  }
+ ],
+ "financials": null,
+ "krReports": null,
+ "site": {
+  "targetStatus": false,
+  "saleCy": 13.86,
+  "saleNy": 8.38,
+  "epsCy": 16.93,
+  "epsNy": 16.64,
+  "cyTrend": 0,
+  "nyTrend": 1.15,
+  "newHigh52": false,
+  "bbCenterBrk5d": false,
+  "fs": {
+   "sale": [
+    12.82,
+    10.96,
+    null
+   ],
+   "ni": [
+    20.17,
+    -30.83,
+    null
+   ],
+   "opm": [
+    14.48,
+    12.74,
+    -246.61
+   ],
+   "updated": "2026-09-08 07:28:00"
+  }
+ }
+}

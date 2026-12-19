@@ -1,0 +1,179 @@
+{
+ "ticker": "TGT",
+ "news": [
+  {
+   "title": "Investors Heavily Search Target Corporation (TGT): Here is What You Need to Know",
+   "url": "https://www.nasdaq.com/articles/investors-heavily-search-target-corporation-tgt-here-what-you-need-know-0",
+   "date": "2026-12-16",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Can Holiday Strategies Drive Sales Growth for TGT, BBY and FIVE?",
+   "url": "https://www.nasdaq.com/articles/can-holiday-strategies-drive-sales-growth-tgt-bby-and-five",
+   "date": "2026-12-15",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Earnings Growth & Price Strength Make Target (TGT) a Stock to Watch",
+   "url": "https://www.nasdaq.com/articles/earnings-growth-price-strength-make-target-tgt-stock-watch",
+   "date": "2026-12-15",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Target (TGT) Extends Same Day Delivery Through Christmas Eve With Shipt",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/target-tgt-extends-same-day-151124301.html",
+   "date": "2026-12-18",
+   "publisher": "Simply Wall St.",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Walmart, Target and Costco Bet on AI to Drive Retail Growth in 2027",
+   "url": "https://finance.yahoo.com/technology/ai/articles/walmart-target-costco-bet-ai-130400471.html",
+   "date": "2026-12-18",
+   "publisher": "Zacks",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Target Hospitality Announces Appointment of Chief Accounting Officer",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/target-hospitality-announces-appointment-chief-114500563.html",
+   "date": "2026-12-18",
+   "publisher": "PR Newswire",
+   "via": "Yahoo"
+  }
+ ],
+ "filings": [
+  {
+   "form": "8-K",
+   "filingDate": "2026-11-18",
+   "reportDate": "2026-11-18",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/27419/000002741926000051/tgt-20261118.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-11-12",
+   "reportDate": "2026-11-11",
+   "items": [
+    "5.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "임원 변동",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/27419/000002741926000049/tgt-20261111.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-08-19",
+   "reportDate": "2026-08-19",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/27419/000002741926000034/tgt-20260819.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-08-14",
+   "reportDate": "2026-08-14",
+   "items": [
+    "1.01",
+    "1.02",
+    "2.03",
+    "9.01"
+   ],
+   "itemsKo": [
+    "중요 계약 체결",
+    "1.02",
+    "2.03",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/27419/000002741926000032/tgt-20260814.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-07-22",
+   "reportDate": "2026-07-18",
+   "items": [
+    "5.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "임원 변동",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/27419/000002741926000028/tgt-20260718.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-06-12",
+   "reportDate": "2026-06-10",
+   "items": [
+    "5.02",
+    "5.07",
+    "9.01"
+   ],
+   "itemsKo": [
+    "임원 변동",
+    "주주총회 표결",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/27419/000002741926000026/tgt-20260610.htm",
+   "description": "8-K"
+  }
+ ],
+ "financials": null,
+ "krReports": null,
+ "site": {
+  "targetStatus": false,
+  "saleCy": 6.03,
+  "saleNy": 3.52,
+  "epsCy": 46.32,
+  "epsNy": -11.82,
+  "cyTrend": 5.2,
+  "nyTrend": 2.07,
+  "newHigh52": false,
+  "bbCenterBrk5d": false,
+  "fs": {
+   "sale": [
+    5.27,
+    6.7,
+    -1.49
+   ],
+   "ni": [
+    100.75,
+    -24.61,
+    -5.26
+   ],
+   "opm": [
+    9.65,
+    4.46,
+    4.53
+   ],
+   "updated": "2026-09-08 10:24:06"
+  }
+ }
+}

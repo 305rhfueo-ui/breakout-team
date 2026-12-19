@@ -1,0 +1,232 @@
+{
+ "ticker": "BR",
+ "news": [
+  {
+   "title": "Broadridge Financial Solutions (BR) is a Top-Ranked Momentum Stock: Should You Buy?",
+   "url": "https://www.nasdaq.com/articles/broadridge-financial-solutions-br-top-ranked-momentum-stock-should-you-buy",
+   "date": "2026-12-16",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Why Broadridge Financial Solutions (BR) is a Top Stock for the Long-Term",
+   "url": "https://www.nasdaq.com/articles/why-broadridge-financial-solutions-br-top-stock-long-term-0",
+   "date": "2026-12-10",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Broadridge Financial Solutions (BR) is a Top-Ranked Value Stock: Should You Buy?",
+   "url": "https://www.nasdaq.com/articles/broadridge-financial-solutions-br-top-ranked-value-stock-should-you-buy",
+   "date": "2026-12-09",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Ex-Div Reminder for Broadridge Financial Solutions (BR)",
+   "url": "https://www.nasdaq.com/articles/ex-div-reminder-broadridge-financial-solutions-br",
+   "date": "2026-12-08",
+   "publisher": "BNK Invest"
+  },
+  {
+   "title": "Why Is Broadridge Financial (BR) Down 3.8% Since Last Earnings Report?",
+   "url": "https://www.nasdaq.com/articles/why-broadridge-financial-br-down-38-last-earnings-report",
+   "date": "2026-12-03",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Why Broadridge Financial Solutions (BR) is a Top Growth Stock for the Long-Term",
+   "url": "https://www.nasdaq.com/articles/why-broadridge-financial-solutions-br-top-growth-stock-long-term",
+   "date": "2026-11-26",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "BR Stock Rises 27.3% in Six Months: Here's What You Should Know",
+   "url": "https://www.nasdaq.com/articles/br-stock-rises-273-six-months-heres-what-you-should-know",
+   "date": "2026-11-26",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Broadridge and Superstate partner on tokenised share proxy voting",
+   "url": "https://finance.yahoo.com/markets/crypto/articles/broadridge-superstate-partner-tokenised-share-121124455.html",
+   "date": "2026-12-18",
+   "publisher": "The Paypers",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Vail Resorts Board of Directors Issues Update on its 2026 Annual Shareholder Meeting Vote",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/vail-resorts-board-directors-issues-193000484.html",
+   "date": "2026-12-17",
+   "publisher": "PR Newswire",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Vail Resorts Board of Directors Issues Update on its 2026 Annual Shareholder Meeting Vote",
+   "url": "https://finance.yahoo.com/news/vail-resorts-board-directors-issues-193000485.html",
+   "date": "2026-12-17",
+   "publisher": "CNW Group",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Is Broadridge Financial Stock Underperforming the Nasdaq?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/broadridge-financial-stock-underperforming-nasdaq-115216802.html",
+   "date": "2026-12-16",
+   "publisher": "Barchart",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Vail Resorts Board of Directors Issues Update on Annual Shareholder Meeting",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/vail-resorts-board-directors-issues-222000144.html",
+   "date": "2026-12-15",
+   "publisher": "PR Newswire",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Vail Resorts Board of Directors Issues Update on Annual Shareholder Meeting",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/vail-resorts-board-directors-issues-222000381.html",
+   "date": "2026-12-15",
+   "publisher": "CNW Group",
+   "via": "Yahoo"
+  },
+  {
+   "title": "How Many Shares of Broadridge Financial Solutions or IBM Pay $1,000 a Month in Dividends?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/many-shares-broadridge-financial-solutions-002059084.html",
+   "date": "2026-12-12",
+   "publisher": "TIKR",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Broadridge Just Became the First S&P 500 Company to Tokenize Its Shares. What That Actually Means for BR Stock.",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/broadridge-just-became-first-p-170341728.html",
+   "date": "2026-12-11",
+   "publisher": "Barchart",
+   "via": "Yahoo"
+  }
+ ],
+ "filings": [
+  {
+   "form": "8-K",
+   "filingDate": "2026-12-08",
+   "reportDate": "2026-12-08",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1383312/000114036126047409/ef20087354_8k.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-11-10",
+   "reportDate": "2026-11-10",
+   "items": [
+    "5.07",
+    "9.01"
+   ],
+   "itemsKo": [
+    "주주총회 표결",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1383312/000138331226000039/br-20261110.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-11-10",
+   "reportDate": "2026-11-10",
+   "items": [
+    "5.03",
+    "8.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "5.03",
+    "기타 중요사건",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1383312/000138331226000035/br-20261110.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-11-03",
+   "reportDate": "2026-11-03",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1383312/000138331226000030/br-20261103.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-10-23",
+   "reportDate": "2026-09-29",
+   "items": [
+    "8.01"
+   ],
+   "itemsKo": [
+    "기타 중요사건"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1383312/000138331226000026/br-20260929.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-08-04",
+   "reportDate": "2026-08-03",
+   "items": [
+    "2.02",
+    "8.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "기타 중요사건"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1383312/000138331226000022/br-20260803.htm",
+   "description": "8-K"
+  }
+ ],
+ "financials": null,
+ "krReports": null,
+ "site": {
+  "targetStatus": false,
+  "saleCy": 5.34,
+  "saleNy": 5.08,
+  "epsCy": 10.79,
+  "epsNy": 10.17,
+  "cyTrend": 0.36,
+  "nyTrend": 1.28,
+  "newHigh52": false,
+  "bbCenterBrk5d": false,
+  "fs": {
+   "sale": [
+    7.49,
+    7.83,
+    7.85
+   ],
+   "ni": [
+    6.36,
+    13.66,
+    99.86
+   ],
+   "opm": [
+    24.61,
+    18.4,
+    12.03
+   ],
+   "updated": "2026-09-08 07:56:14"
+  }
+ }
+}

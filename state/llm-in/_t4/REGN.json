@@ -1,0 +1,200 @@
+{
+ "ticker": "REGN",
+ "news": [
+  {
+   "title": "REGN's Pasatru Secures Positive CHMP Opinion for Rare Bone Disorder",
+   "url": "https://www.nasdaq.com/articles/regns-pasatru-secures-positive-chmp-opinion-rare-bone-disorder",
+   "date": "2026-12-14",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "EU Committee Recommends Approval Of Regeneron's (REGN) Pasatru For Rare Bone-Forming Disease",
+   "url": "https://www.nasdaq.com/articles/eu-committee-recommends-approval-regenerons-regn-pasatru-rare-bone-forming-disease",
+   "date": "2026-12-11",
+   "publisher": "RTTNews"
+  },
+  {
+   "title": "Eisai opts for father-son succession route in new CEO appointment",
+   "url": "https://finance.yahoo.com/healthcare/articles/eisai-opts-father-son-succession-163303045.html",
+   "date": "2026-12-18",
+   "publisher": "Pharmaceutical Technology",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Sanofi, Regeneron's Dupixent Approved in Japan for Hives in Young Children",
+   "url": "https://finance.yahoo.com/healthcare/articles/sanofi-regeneron-apos-dupixent-approved-083701939.html",
+   "date": "2026-12-18",
+   "publisher": "MT Newswires",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Dupixent® (dupilumab) Approved as the First Biologic Medicine in Japan to Treat Young Children with Chronic Spontaneous Urticaria (CSU)",
+   "url": "https://finance.yahoo.com/healthcare/articles/dupixent-dupilumab-approved-first-biologic-060000713.html",
+   "date": "2026-12-18",
+   "publisher": "GlobeNewswire",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Press Release: Sanofi and Regeneron’s Dupixent approved as the first biologic medicine in Japan to treat young children with chronic spontaneous urticaria",
+   "url": "https://finance.yahoo.com/healthcare/articles/press-release-sanofi-regeneron-dupixent-060000640.html",
+   "date": "2026-12-18",
+   "publisher": "GlobeNewswire",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Regeneron to Report Fourth Quarter and Full Year 2026 Financial and Operating Results and Host Conference Call and Webcast on January 29, 2027",
+   "url": "https://finance.yahoo.com/healthcare/articles/regeneron-report-fourth-quarter-full-211000334.html",
+   "date": "2026-12-17",
+   "publisher": "GlobeNewswire",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Regeneron Announces Presentation at the 45th Annual J.P. Morgan Healthcare Conference",
+   "url": "https://finance.yahoo.com/healthcare/articles/regeneron-announces-presentation-45th-annual-210500254.html",
+   "date": "2026-12-17",
+   "publisher": "GlobeNewswire",
+   "via": "Yahoo"
+  },
+  {
+   "title": "BofA Adjusts Price Target on Regeneron Pharmaceuticals to $1,242 From $1,104",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/bofa-adjusts-price-target-regeneron-151341528.html",
+   "date": "2026-12-17",
+   "publisher": "MT Newswires",
+   "via": "Yahoo"
+  },
+  {
+   "title": "BMO Capital Adjusts Regeneron Pharmaceuticals Price Target to $1,200 From $1,050",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/bmo-capital-adjusts-regeneron-pharmaceuticals-134650789.html",
+   "date": "2026-12-17",
+   "publisher": "MT Newswires",
+   "via": "Yahoo"
+  }
+ ],
+ "filings": [
+  {
+   "form": "8-K",
+   "filingDate": "2026-10-30",
+   "reportDate": "2026-10-30",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/872589/000087258926000032/regn-20261030.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-10-06",
+   "reportDate": "2026-10-01",
+   "items": [
+    "1.01",
+    "2.02",
+    "8.01"
+   ],
+   "itemsKo": [
+    "중요 계약 체결",
+    "실적 발표",
+    "기타 중요사건"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/872589/000110465926113895/tm2627077d1_8k.htm",
+   "description": "FORM 8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-09-30",
+   "reportDate": "2026-09-24",
+   "items": [
+    "5.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "임원 변동",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/872589/000110465926112340/tm2626090d1_8k.htm",
+   "description": "FORM 8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-07-30",
+   "reportDate": "2026-07-30",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/872589/000087258926000023/regn-20260730.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-07-06",
+   "reportDate": "2026-07-06",
+   "items": [
+    "2.02"
+   ],
+   "itemsKo": [
+    "실적 발표"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/872589/000110465926080562/tm2619682d1_8k.htm",
+   "description": "FORM 8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-06-17",
+   "reportDate": "2026-06-12",
+   "items": [
+    "5.07"
+   ],
+   "itemsKo": [
+    "주주총회 표결"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/872589/000110465926075127/tm2618117d1_8k.htm",
+   "description": "FORM 8-K"
+  }
+ ],
+ "financials": null,
+ "krReports": null,
+ "site": {
+  "targetStatus": false,
+  "saleCy": 31.03,
+  "saleNy": 8.29,
+  "epsCy": 55.44,
+  "epsNy": -9.17,
+  "cyTrend": -0.2,
+  "nyTrend": 0.7,
+  "newHigh52": false,
+  "bbCenterBrk5d": false,
+  "fs": {
+   "sale": [
+    16.73,
+    19.04,
+    2.51
+   ],
+   "ni": [
+    -6.81,
+    -10.08,
+    -7.97
+   ],
+   "opm": [
+    30.15,
+    17.83,
+    22.65
+   ],
+   "updated": "2026-09-07 06:15:19"
+  }
+ }
+}

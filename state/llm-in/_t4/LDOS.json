@@ -1,0 +1,180 @@
+{
+ "ticker": "LDOS",
+ "news": [
+  {
+   "title": "Here's Why Leidos (LDOS) is a Strong Growth Stock",
+   "url": "https://www.nasdaq.com/articles/heres-why-leidos-ldos-strong-growth-stock-1",
+   "date": "2026-12-17",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Here's Why Leidos (LDOS) is a Strong Value Stock",
+   "url": "https://www.nasdaq.com/articles/heres-why-leidos-ldos-strong-value-stock",
+   "date": "2026-12-16",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Reminder - Leidos Holdings (LDOS) Goes Ex-Dividend Soon",
+   "url": "https://www.nasdaq.com/articles/reminder-leidos-holdings-ldos-goes-ex-dividend-soon",
+   "date": "2026-12-11",
+   "publisher": "BNK Invest"
+  },
+  {
+   "title": "Here's Why Leidos (LDOS) is a Strong Momentum Stock",
+   "url": "https://www.nasdaq.com/articles/heres-why-leidos-ldos-strong-momentum-stock",
+   "date": "2026-12-11",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Leidos Holdings, Inc. (LDOS) is Attracting Investor Attention: Here is What You Should Know",
+   "url": "https://www.nasdaq.com/articles/leidos-holdings-inc-ldos-attracting-investor-attention-here-what-you-should-know",
+   "date": "2026-12-11",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Leidos Holdings Breaks Above 200-Day Moving Average - Bullish for LDOS",
+   "url": "https://www.nasdaq.com/articles/leidos-holdings-breaks-above-200-day-moving-average-bullish-ldos",
+   "date": "2026-12-03",
+   "publisher": "BNK Invest"
+  },
+  {
+   "title": "Why Is Leidos (LDOS) Down 2.7% Since Last Earnings Report?",
+   "url": "https://www.nasdaq.com/articles/why-leidos-ldos-down-27-last-earnings-report",
+   "date": "2026-12-03",
+   "publisher": "Zacks"
+  }
+ ],
+ "filings": [
+  {
+   "form": "8-K",
+   "filingDate": "2026-12-11",
+   "reportDate": "2026-12-08",
+   "items": [
+    "8.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "기타 중요사건",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1336920/000119312526494497/d27097d8k.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-11-03",
+   "reportDate": "2026-11-03",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1336920/000133692026000290/ldos-20261103.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-10-05",
+   "reportDate": "2026-10-05",
+   "items": [
+    "1.01",
+    "7.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "중요 계약 체결",
+    "Reg FD 공시",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1336920/000119312526413208/d157380d8k.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-10-01",
+   "reportDate": "2026-10-01",
+   "items": [
+    "5.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "임원 변동",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1336920/000133692026000265/ldos-20261001.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-08-04",
+   "reportDate": "2026-08-04",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1336920/000133692026000243/ldos-20260804.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-05-06",
+   "reportDate": "2026-05-01",
+   "items": [
+    "5.02",
+    "5.07",
+    "9.01"
+   ],
+   "itemsKo": [
+    "임원 변동",
+    "주주총회 표결",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1336920/000133692026000177/ldos-20260501.htm",
+   "description": "8-K"
+  }
+ ],
+ "financials": null,
+ "krReports": null,
+ "site": {
+  "targetStatus": false,
+  "saleCy": 5.24,
+  "saleNy": 2.39,
+  "epsCy": 5.82,
+  "epsNy": -7.13,
+  "cyTrend": 0.42,
+  "nyTrend": -0.34,
+  "newHigh52": false,
+  "bbCenterBrk5d": true,
+  "fs": {
+   "sale": [
+    7.17,
+    3.65,
+    -3.62
+   ],
+   "ni": [
+    -9.46,
+    -9.64,
+    15.14
+   ],
+   "opm": [
+    11.28,
+    11.55,
+    11.24
+   ],
+   "updated": "2026-09-07 06:13:47"
+  }
+ }
+}

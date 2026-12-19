@@ -1,0 +1,212 @@
+{
+ "ticker": "PAYX",
+ "news": [
+  {
+   "title": "PAYX Gears Up to Report Q2 Earnings: Here's What Investors Should Know",
+   "url": "https://www.nasdaq.com/articles/payx-gears-report-q2-earnings-heres-what-investors-should-know",
+   "date": "2026-12-18",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Paychex (PAYX) Q2 Earnings Preview: What You Should Know Beyond the Headline Estimates",
+   "url": "https://www.nasdaq.com/articles/paychex-payx-q2-earnings-preview-what-you-should-know-beyond-headline-estimates",
+   "date": "2026-12-17",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Paychex (PAYX) Reports Next Week: Wall Street Expects Earnings Growth",
+   "url": "https://www.nasdaq.com/articles/paychex-payx-reports-next-week-wall-street-expects-earnings-growth",
+   "date": "2026-12-15",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "PAYX Stock Rises 20.2% in Six Months: Here's What You Should Know",
+   "url": "https://www.nasdaq.com/articles/payx-stock-rises-202-six-months-heres-what-you-should-know",
+   "date": "2026-11-19",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "PAYX Gears Up to Report Q2 Earnings: Here's What Investors Should Know",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/payx-gears-report-q2-earnings-162600601.html",
+   "date": "2026-12-18",
+   "publisher": "Zacks",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Has Buying ADP Stock At A High Paid Off?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/buying-adp-stock-high-paid-154558717.html",
+   "date": "2026-12-18",
+   "publisher": "Trefis",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Paychex (PAYX) Stock Could Be 44% Undervalued Following WISE AI News",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/paychex-payx-stock-could-44-110933398.html",
+   "date": "2026-12-18",
+   "publisher": "Simply Wall St.",
+   "via": "Yahoo"
+  },
+  {
+   "title": "What Is Drawing Fresh Attention To Paychex (PAYX)?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/drawing-fresh-attention-paychex-payx-061649574.html",
+   "date": "2026-12-18",
+   "publisher": "Simply Wall St.",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Claude HR AI Link Could Be A Game Changer For Paychex (PAYX)",
+   "url": "https://finance.yahoo.com/technology/ai/articles/claude-hr-ai-could-game-051413865.html",
+   "date": "2026-12-18",
+   "publisher": "Simply Wall St.",
+   "via": "Yahoo"
+  },
+  {
+   "title": "What Is Paychex (PAYX) Really Gaining From Its New AI Workforce Integration?",
+   "url": "https://finance.yahoo.com/technology/ai/articles/paychex-payx-really-gaining-ai-200916766.html",
+   "date": "2026-12-17",
+   "publisher": "Simply Wall St.",
+   "via": "Yahoo"
+  },
+  {
+   "title": "A $300,000 Portfolio in Paychex, Franklin Templeton and Camden Property Trust Pays $13,116 a Year in Dividends. Here’s What Happens if One Cuts",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/300-000-portfolio-paychex-franklin-130658243.html",
+   "date": "2026-12-17",
+   "publisher": "TIKR",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Paychex Workforce Intelligence Product Available in Claude",
+   "url": "https://finance.yahoo.com/technology/ai/articles/paychex-workforce-intelligence-product-available-144042693.html",
+   "date": "2026-12-16",
+   "publisher": "MT Newswires",
+   "via": "Yahoo"
+  }
+ ],
+ "filings": [
+  {
+   "form": "8-K",
+   "filingDate": "2026-10-16",
+   "reportDate": "2026-10-15",
+   "items": [
+    "5.07"
+   ],
+   "itemsKo": [
+    "주주총회 표결"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/723531/000072353126000008/payx-20261015.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-09-23",
+   "reportDate": "2026-09-23",
+   "items": [
+    "2.02"
+   ],
+   "itemsKo": [
+    "실적 발표"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/723531/000072353126000004/payx-20260923.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-07-21",
+   "reportDate": "2026-07-16",
+   "items": [
+    "5.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "임원 변동",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/723531/000119312526310277/payx-20260716.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-06-24",
+   "reportDate": "2026-06-24",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/723531/000119312526280314/payx-20260624.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-03-25",
+   "reportDate": "2026-03-25",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/723531/000119312526122887/payx-20260325.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-01-26",
+   "reportDate": "2026-01-23",
+   "items": [
+    "1.01",
+    "1.02",
+    "2.03"
+   ],
+   "itemsKo": [
+    "중요 계약 체결",
+    "1.02",
+    "2.03"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/723531/000119312526021794/payx-20260123.htm",
+   "description": "8-K"
+  }
+ ],
+ "financials": null,
+ "krReports": null,
+ "site": {
+  "targetStatus": false,
+  "saleCy": 5.38,
+  "saleNy": 5.44,
+  "epsCy": 8.09,
+  "epsNy": 7.16,
+  "cyTrend": -0.11,
+  "nyTrend": -0.16,
+  "newHigh52": false,
+  "bbCenterBrk5d": false,
+  "fs": {
+   "sale": [
+    12.49,
+    19.87,
+    18.28
+   ],
+   "ni": [
+    41.52,
+    7.9,
+    -4.35
+   ],
+   "opm": [
+    37.66,
+    43.78,
+    36.72
+   ],
+   "updated": "2026-09-07 07:11:01"
+  }
+ }
+}

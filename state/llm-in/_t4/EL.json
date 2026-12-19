@@ -1,0 +1,194 @@
+{
+ "ticker": "EL",
+ "news": [
+  {
+   "title": "Estee Lauder (EL) May Find a Bottom Soon, Here's Why You Should Buy the Stock Now",
+   "url": "https://www.nasdaq.com/articles/estee-lauder-el-may-find-bottom-soon-heres-why-you-should-buy-stock-now",
+   "date": "2026-12-17",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Why Estee Lauder (EL) is a Top Momentum Stock for the Long-Term",
+   "url": "https://www.nasdaq.com/articles/why-estee-lauder-el-top-momentum-stock-long-term-1",
+   "date": "2026-12-09",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Estee Lauder (EL) Upgraded to Buy: Here's What You Should Know",
+   "url": "https://www.nasdaq.com/articles/estee-lauder-el-upgraded-buy-heres-what-you-should-know",
+   "date": "2026-12-08",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "BNP Paribas Initiates Coverage on Estee Lauder With Outperform Rating, $145 Price Target",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/bnp-paribas-initiates-coverage-estee-165202288.html",
+   "date": "2026-12-16",
+   "publisher": "MT Newswires",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Should You Pick P&G Stock Over Its Rivals?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/pick-p-g-stock-over-114903972.html",
+   "date": "2026-12-16",
+   "publisher": "Trefis",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Estée Lauder Partners With Stanford Medicine to Advance Skin Longevity Science",
+   "url": "https://finance.yahoo.com/healthcare/articles/est-e-lauder-partners-stanford-170100688.html",
+   "date": "2026-12-15",
+   "publisher": "WWD",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Berenberg Adjusts Price Target on Estee Lauder to $94.70 From $92",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/berenberg-adjusts-price-target-estee-144515792.html",
+   "date": "2026-12-15",
+   "publisher": "MT Newswires",
+   "via": "Yahoo"
+  },
+  {
+   "title": "The Estée Lauder Companies’ Nadine Graf Elected Vice-President of Cosmetics Europe",
+   "url": "https://finance.yahoo.com/small-business/articles/est-e-lauder-companies-nadine-070000278.html",
+   "date": "2026-12-15",
+   "publisher": "Business Wire",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Why Estée Lauder is building a unified data hub",
+   "url": "https://finance.yahoo.com/technology/ai/articles/why-est-e-lauder-building-202029041.html",
+   "date": "2026-12-11",
+   "publisher": "CIO Dive",
+   "via": "Yahoo"
+  }
+ ],
+ "filings": [
+  {
+   "form": "8-K",
+   "filingDate": "2026-12-07",
+   "reportDate": "2026-11-16",
+   "items": [
+    "1.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "중요 계약 체결",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1001250/000100125026000073/el-20261116.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-11-20",
+   "reportDate": "2026-11-17",
+   "items": [
+    "5.07",
+    "9.01"
+   ],
+   "itemsKo": [
+    "주주총회 표결",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1001250/000100125026000069/el-20261117.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-11-04",
+   "reportDate": "2026-11-04",
+   "items": [
+    "7.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "Reg FD 공시",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1001250/000100125026000066/el-20261104.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-11-02",
+   "reportDate": "2026-11-02",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1001250/000100125026000057/el-20261102.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-09-08",
+   "reportDate": "2026-09-08",
+   "items": [
+    "7.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "Reg FD 공시",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1001250/000100125026000045/el-20260908.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-08-19",
+   "reportDate": "2026-08-19",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1001250/000100125026000038/el-20260819.htm",
+   "description": "8-K"
+  }
+ ],
+ "financials": null,
+ "krReports": null,
+ "site": {
+  "targetStatus": false,
+  "saleCy": 5.45,
+  "saleNy": 4.37,
+  "epsCy": 36.73,
+  "epsNy": 18.91,
+  "cyTrend": 0.07,
+  "nyTrend": 0.49,
+  "newHigh52": false,
+  "bbCenterBrk5d": false,
+  "fs": {
+   "sale": [
+    6.33,
+    4.56,
+    5.62
+   ],
+   "ni": [
+    "적자축소",
+    -44.03,
+    "흑자전환"
+   ],
+   "opm": [
+    -1.08,
+    6.71,
+    9.48
+   ],
+   "updated": "2026-09-08 07:40:37"
+  }
+ }
+}

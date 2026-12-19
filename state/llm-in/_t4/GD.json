@@ -1,0 +1,165 @@
+{
+ "ticker": "GD",
+ "news": [
+  {
+   "title": "General Dynamics (GD) Falls More Steeply Than Broader Market: What Investors Need to Know",
+   "url": "https://www.nasdaq.com/articles/general-dynamics-gd-falls-more-steeply-broader-market-what-investors-need-know",
+   "date": "2026-12-15",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Why General Dynamics (GD) is a Top Momentum Stock for the Long-Term",
+   "url": "https://www.nasdaq.com/articles/why-general-dynamics-gd-top-momentum-stock-long-term",
+   "date": "2026-12-15",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "General Dynamics Just Suffered a Double Downgrade While Lockheed Martin Extends Its 24-Year Dividend Growth Streak",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/general-dynamics-just-suffered-double-181758032.html",
+   "date": "2026-12-18",
+   "publisher": "24/7 Wall St.",
+   "via": "Yahoo"
+  },
+  {
+   "title": "General Dynamics (GD) Could Be 3% Undervalued On Backlog Strength And Margin Questions",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/general-dynamics-gd-could-3-131024418.html",
+   "date": "2026-12-17",
+   "publisher": "Simply Wall St.",
+   "via": "Yahoo"
+  },
+  {
+   "title": "General Dynamics (GD) Stock Looks Cheap Despite Its 95% Five Year Run",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/general-dynamics-gd-stock-looks-120928564.html",
+   "date": "2026-12-17",
+   "publisher": "Simply Wall St.",
+   "via": "Yahoo"
+  }
+ ],
+ "filings": [
+  {
+   "form": "8-K",
+   "filingDate": "2026-10-30",
+   "reportDate": "2026-10-30",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/40533/000004053326000036/gd-20261030.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-10-08",
+   "reportDate": "2026-10-07",
+   "items": [
+    "5.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "임원 변동",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/40533/000119312526417188/d122892d8k.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-08-07",
+   "reportDate": "2026-08-05",
+   "items": [
+    "5.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "임원 변동",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/40533/000119312526340490/d129075d8k.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-08-04",
+   "reportDate": "2026-07-30",
+   "items": [
+    "8.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "기타 중요사건",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/40533/000119312526332899/d122083d8k.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-07-29",
+   "reportDate": "2026-07-29",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/40533/000004053326000029/gd-20260729.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-05-11",
+   "reportDate": "2026-05-11",
+   "items": [
+    "5.07"
+   ],
+   "itemsKo": [
+    "주주총회 표결"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/40533/000004053326000014/gd-20260511.htm",
+   "description": "8-K"
+  }
+ ],
+ "financials": null,
+ "krReports": null,
+ "site": {
+  "targetStatus": false,
+  "saleCy": 8.12,
+  "saleNy": 5.34,
+  "epsCy": 12.38,
+  "epsNy": 9.37,
+  "cyTrend": -0.04,
+  "nyTrend": 0.09,
+  "newHigh52": false,
+  "bbCenterBrk5d": true,
+  "fs": {
+   "sale": [
+    8.07,
+    10.29,
+    7.8
+   ],
+   "ni": [
+    14.4,
+    13.18,
+    -0.44
+   ],
+   "opm": [
+    10.36,
+    10.53,
+    10.1
+   ],
+   "updated": "2026-09-07 06:20:17"
+  }
+ }
+}

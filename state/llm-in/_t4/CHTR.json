@@ -1,0 +1,212 @@
+{
+ "ticker": "CHTR",
+ "news": [
+  {
+   "title": "Charter Communications Targets $2 Billion in Cuts to Revive Internet Growth",
+   "url": "https://www.nasdaq.com/articles/charter-communications-targets-2-billion-cuts-revive-internet-growth",
+   "date": "2026-12-08",
+   "publisher": "MarketBeat"
+  },
+  {
+   "title": "Charter Communications: 3 Key Takeaways for Long-Term Investors",
+   "url": "https://www.nasdaq.com/articles/charter-communications-3-key-takeaways-long-term-investors",
+   "date": "2026-11-12",
+   "publisher": "The Motley Fool"
+  },
+  {
+   "title": "Charter (CHTR) Q3 2026 Earnings Call Transcript",
+   "url": "https://www.nasdaq.com/articles/charter-chtr-q3-2026-earnings-call-transcript",
+   "date": "2026-11-06",
+   "publisher": "The Motley Fool"
+  },
+  {
+   "title": "Goldman Sachs Adjusts Price Target on Charter Communications to $120 From $110",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/goldman-sachs-adjusts-price-target-130023662.html",
+   "date": "2026-12-18",
+   "publisher": "MT Newswires",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Charter Communications (CHTR) Stock Gets Fair Value Bump As Analysts Weigh Cost Cuts And Competition",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/charter-communications-chtr-stock-gets-011500940.html",
+   "date": "2026-12-18",
+   "publisher": "Simply Wall St.",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Charter Communications (CHTR) Stock Still Looks Undervalued After A 73% Fall",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/charter-communications-chtr-stock-still-211050986.html",
+   "date": "2026-12-17",
+   "publisher": "Simply Wall St.",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Morgan Stanley Adjusts Charter Communications Price Target to $180 From $135",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/morgan-stanley-adjusts-charter-communications-164259315.html",
+   "date": "2026-12-17",
+   "publisher": "MT Newswires",
+   "via": "Yahoo"
+  }
+ ],
+ "filings": [
+  {
+   "form": "8-K",
+   "filingDate": "2026-11-06",
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1091667/000109166726000072/chtr-20261106.htm"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-10-27",
+   "itemsKo": [
+    "임원 변동",
+    "Reg FD 공시",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1091667/000109166726000064/chtr-20261026.htm"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-10-19",
+   "itemsKo": [
+    "Reg FD 공시",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1091667/000109166726000060/chtr-20261019.htm"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-10-13",
+   "itemsKo": [
+    "임원 변동",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1091667/000114036126039336/ef20083641_8k.htm"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-09-15",
+   "itemsKo": [
+    "Reg FD 공시",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1091667/000109166726000055/chtr-20260915.htm"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-08-31",
+   "itemsKo": [
+    "임원 변동",
+    "Reg FD 공시",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1091667/000114036126035084/ef20081340_8k.htm"
+  }
+ ],
+ "financials": {
+  "profitLabel": "영업이익",
+  "marginLabel": "영업이익률",
+  "unit": "USD",
+  "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001091667&type=10-Q",
+  "quarters": [
+   {
+    "periodEnd": "2026-09-30",
+    "derived": false,
+    "revenue": 14922000000,
+    "profit": -3526000000,
+    "netIncome": -2397000000,
+    "margin": -23.6,
+    "yoy": {
+     "revenue": 9.1,
+     "profit": -212.6,
+     "netIncome": -310.8,
+     "priorEnd": "2025-09-30"
+    }
+   },
+   {
+    "periodEnd": "2026-06-30",
+    "derived": false,
+    "revenue": 13526000000,
+    "profit": 3063000000,
+    "netIncome": 1292000000,
+    "margin": 22.6,
+    "yoy": {
+     "revenue": -1.7,
+     "profit": -6.6,
+     "netIncome": -0.7,
+     "priorEnd": "2025-06-30"
+    }
+   },
+   {
+    "periodEnd": "2026-03-31",
+    "derived": false,
+    "revenue": 13597000000,
+    "profit": 3208000000,
+    "netIncome": 1163000000,
+    "margin": 23.6,
+    "yoy": {
+     "revenue": -1,
+     "profit": -0.9,
+     "netIncome": -4.4,
+     "priorEnd": "2025-03-31"
+    }
+   },
+   {
+    "periodEnd": "2025-12-31",
+    "derived": true,
+    "revenue": 13601000000,
+    "profit": 3261000000,
+    "netIncome": 1332000000,
+    "margin": 24,
+    "yoy": {
+     "revenue": -2.3,
+     "profit": -3.8,
+     "netIncome": -9.1,
+     "priorEnd": "2024-12-31"
+    }
+   }
+  ]
+ },
+ "krReports": {
+  "total": 0,
+  "reports": []
+ },
+ "site": {
+  "targetStatus": false,
+  "saleCy": 6.79,
+  "saleNy": 10.39,
+  "epsCy": -50.39,
+  "epsNy": 162.83,
+  "cyTrend": -24.57,
+  "nyTrend": 1.09,
+  "newHigh52": false,
+  "bbCenterBrk5d": false,
+  "fs": {
+   "sale": [
+    -1.74,
+    -1,
+    -2.33
+   ],
+   "ni": [
+    -0.69,
+    -4.44,
+    -9.14
+   ],
+   "opm": [
+    22.65,
+    23.59,
+    23.98
+   ],
+   "updated": "2026-09-09 07:17:00"
+  }
+ }
+}

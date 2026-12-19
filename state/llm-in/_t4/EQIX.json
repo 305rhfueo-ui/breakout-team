@@ -1,0 +1,212 @@
+{
+ "ticker": "EQIX",
+ "news": [
+  {
+   "title": "Equinix (EQIX) Gains But Lags Market: What You Should Know",
+   "url": "https://www.nasdaq.com/articles/equinix-eqix-gains-lags-market-what-you-should-know",
+   "date": "2026-12-17",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Why Is Equinix (EQIX) Down 5.6% Since Last Earnings Report?",
+   "url": "https://www.nasdaq.com/articles/why-equinix-eqix-down-56-last-earnings-report",
+   "date": "2026-11-27",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Wall Street Analysts Look Bullish on Equinix (EQIX): Should You Buy?",
+   "url": "https://www.nasdaq.com/articles/wall-street-analysts-look-bullish-equinix-eqix-should-you-buy",
+   "date": "2026-11-24",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "3 Data Center REITs to Watch for AI Demand and Funding Risks in 2027",
+   "url": "https://finance.yahoo.com/real-estate/articles/3-data-center-reits-watch-171200511.html",
+   "date": "2026-12-18",
+   "publisher": "Zacks",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Equinix Rise After Barclays Upgrade",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/equinix-rise-barclays-upgrade-203548586.html",
+   "date": "2026-12-15",
+   "publisher": "MT Newswires",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Equinix Stocks Rise 3.48% After Barclays Upgrades Data Center Landlord to Overweight",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/equinix-stocks-rise-3-48-184005341.html",
+   "date": "2026-12-15",
+   "publisher": "GuruFocus.com",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Amogy to Pilot Ammonia-to-Power Solution in Singapore, Supported by Equinix Funding",
+   "url": "https://finance.yahoo.com/energy/articles/amogy-pilot-ammonia-power-solution-130000947.html",
+   "date": "2026-12-15",
+   "publisher": "GlobeNewswire",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Barclays Upgrades Equinix to Overweight From Equalweight, Price Target is $1,164",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/barclays-upgrades-equinix-overweight-equalweight-103145356.html",
+   "date": "2026-12-15",
+   "publisher": "MT Newswires",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Digital Realty Trust Sees Double-Digit FFO Growth Beyond 2027 as Data Center Demand Surges",
+   "url": "https://finance.yahoo.com/real-estate/articles/digital-realty-trust-sees-double-131211644.html",
+   "date": "2026-12-13",
+   "publisher": "MarketBeat",
+   "via": "Yahoo"
+  },
+  {
+   "title": "OpenAI partner aims to buck data centre slump with first UK site",
+   "url": "https://finance.yahoo.com/technology/articles/openai-partner-aims-buck-data-063000754.html",
+   "date": "2026-12-13",
+   "publisher": "The Telegraph",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Equinix Targets AI Networking Growth With Fabric One Launch",
+   "url": "https://finance.yahoo.com/technology/ai/articles/equinix-targets-ai-networking-growth-021209039.html",
+   "date": "2026-12-13",
+   "publisher": "MarketBeat",
+   "via": "Yahoo"
+  }
+ ],
+ "filings": [
+  {
+   "form": "8-K",
+   "filingDate": "2026-12-14",
+   "reportDate": "2026-12-14",
+   "items": [
+    "8.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "기타 중요사건",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1101239/000110465926136948/tm2631772d1_8k.htm",
+   "description": "FORM 8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-11-09",
+   "reportDate": "2026-11-09",
+   "items": [
+    "8.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "기타 중요사건",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1101239/000110465926124509/tm2628000d9_8k.htm",
+   "description": "FORM 8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-10-28",
+   "reportDate": "2026-10-28",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1101239/000110123926000178/eqix-20261028.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-08-06",
+   "reportDate": "2026-08-06",
+   "items": [
+    "8.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "기타 중요사건",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1101239/000110465926092009/tm2622384d1_8k.htm",
+   "description": "FORM 8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-07-29",
+   "reportDate": "2026-07-27",
+   "items": [
+    "1.01",
+    "1.02",
+    "2.03",
+    "9.01"
+   ],
+   "itemsKo": [
+    "중요 계약 체결",
+    "1.02",
+    "2.03",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1101239/000110123926000148/eqix-20260727.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-07-29",
+   "reportDate": "2026-07-29",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1101239/000110123926000145/eqix-20260729.htm",
+   "description": "8-K"
+  }
+ ],
+ "financials": null,
+ "krReports": null,
+ "site": {
+  "targetStatus": false,
+  "saleCy": 12.27,
+  "saleNy": 11.38,
+  "epsCy": 27.81,
+  "epsNy": 9.13,
+  "cyTrend": 0,
+  "nyTrend": -1.2,
+  "newHigh52": false,
+  "bbCenterBrk5d": true,
+  "fs": {
+   "sale": [
+    16.36,
+    9.84,
+    7.03
+   ],
+   "ni": [
+    30.16,
+    20.99,
+    "흑자전환"
+   ],
+   "opm": [
+    25.33,
+    23.61,
+    17.44
+   ],
+   "updated": "2026-09-08 07:26:16"
+  }
+ }
+}

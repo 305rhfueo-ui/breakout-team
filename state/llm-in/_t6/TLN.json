@@ -1,0 +1,701 @@
+{
+ "ticker": "TLN",
+ "date": "2026-12-19",
+ "session": "2026-12-18",
+ "source": "list",
+ "plan": {
+  "ticker": "TLN",
+  "name": "탈런 에너지",
+  "sector": "Utilities",
+  "industry": "Utilities - Independent Power Producers",
+  "price": 409.1499938964844,
+  "grade": "B",
+  "state": "post",
+  "pivot": 400.71,
+  "stop": 384.97,
+  "distToPivotPct": 2.1,
+  "distToPivotAdr": 0.52,
+  "riskPerSharePct": 3.93,
+  "adrPct": 4.09,
+  "extensionAdr": 2.07,
+  "breakDate": "2026-12-18",
+  "metrics": {
+   "baseBars": 13,
+   "baseWeeks": 2.6,
+   "depthPct": 12,
+   "priorMovePct": 43.2,
+   "higherLows": 0,
+   "contraction": 0.9,
+   "closeRange10Adr": 2,
+   "surf10": 1.13,
+   "surf20": 1.34,
+   "slope20": 0.39,
+   "baseLow": 352.65,
+   "lastSwingLow": 352.65
+  },
+  "reasons": [
+   "선행 상승 +43%",
+   "베이스 2.6주",
+   "깊이 12%",
+   "✗ 저점 상승 0회",
+   "진폭 0.9배 · 10일 종가폭 2 ADR",
+   "10일선 +1.1 ADR · 20일선 +1.3 ADR",
+   "20일선 기울기 +0.39%"
+  ],
+  "earnings": null
+ },
+ "site": {
+  "rs": {
+   "m1": {
+    "v": 0.09864569925419461,
+    "pct": 90.93778178539225
+   },
+   "m3": {
+    "v": 0.4490663857835003,
+    "pct": 97.70063119927863
+   },
+   "m6": {
+    "v": 0.1432550908760415,
+    "pct": 67.04238052299368
+   }
+  },
+  "ret1m": 14.96,
+  "ret3m": 36.38,
+  "ret6m": 6.48,
+  "marketCap": "16.33B",
+  "volx": 2.69,
+  "volSurgeWk": 3,
+  "high52": 90.95,
+  "newHigh52": false,
+  "adr": 4.09,
+  "div50": 13.4,
+  "div200": 16.93,
+  "targetStatus": false,
+  "saleCy": 71.65,
+  "saleNy": 14.65,
+  "epsCy": 152.3,
+  "epsNy": 41.46,
+  "cyTrend": -0.05,
+  "nyTrend": 0.64,
+  "est": {
+   "cyCur": 22.86,
+   "cy30": 22.872,
+   "nyCur": 32.338,
+   "ny30": 32.132
+  },
+  "fs": {
+   "sale": [
+    18.57,
+    189.49,
+    60.39
+   ],
+   "ni": [
+    -227.78,
+    "흑자전환",
+    -542.68
+   ],
+   "opm": [
+    -9.64,
+    18.6,
+    -41.79
+   ],
+   "updated": "2026-09-08 05:59:54"
+  },
+  "qualifiedBy": [],
+  "top2Since": {
+   "m1": null,
+   "m3": null,
+   "m6": null
+  },
+  "top2Streak": {
+   "m1": 0,
+   "m3": 0,
+   "m6": 0
+  }
+ },
+ "eye": null,
+ "detail": {
+  "fetchedAt": "2026-12-19",
+  "nameKo": "탈런 에너지",
+  "nameEn": "TALEN ENERGY CORPORATION",
+  "financials": {
+   "profitLabel": "영업이익",
+   "marginLabel": "영업이익률",
+   "unit": "USD",
+   "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001622536&type=10-Q",
+   "quarters": [
+    {
+     "periodEnd": "2026-09-30",
+     "derived": false,
+     "revenue": 1663000000,
+     "profit": 255000000,
+     "netIncome": 138000000,
+     "margin": 15.3,
+     "yoy": {
+      "revenue": 138.6,
+      "profit": -3,
+      "netIncome": -33.3,
+      "priorEnd": "2025-09-30"
+     }
+    },
+    {
+     "periodEnd": "2026-06-30",
+     "derived": false,
+     "revenue": 894000000,
+     "profit": -72000000,
+     "netIncome": -92000000,
+     "margin": -8.1,
+     "yoy": {
+      "revenue": 118.6,
+      "profit": -209.1,
+      "netIncome": -227.8,
+      "priorEnd": "2025-06-30"
+     }
+    },
+    {
+     "periodEnd": "2026-03-31",
+     "derived": false,
+     "revenue": 1568000000,
+     "profit": 210000000,
+     "netIncome": null,
+     "margin": 13.4,
+     "yoy": {
+      "revenue": 139.8,
+      "profit": 298.1,
+      "netIncome": null,
+      "priorEnd": "2025-03-31"
+     }
+    },
+    {
+     "periodEnd": "2025-12-31",
+     "derived": true,
+     "revenue": 758000000,
+     "profit": -313000000,
+     "netIncome": -363000000,
+     "margin": -41.3,
+     "yoy": {
+      "revenue": 114.7,
+      "profit": -2056.2,
+      "netIncome": -542.7,
+      "priorEnd": "2024-12-31"
+     }
+    }
+   ]
+  },
+  "news": {
+   "items": [
+    {
+     "title": "Will Faster Nuclear Power Sales to AWS Boost Talen Energy's FCF?",
+     "url": "https://www.nasdaq.com/articles/will-faster-nuclear-power-sales-aws-boost-talen-energys-fcf",
+     "date": "2026-12-18",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Talen: 3 Key Takeaways for Long-Term Investors",
+     "url": "https://www.nasdaq.com/articles/talen-3-key-takeaways-long-term-investors",
+     "date": "2026-12-17",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "TLN Has 300 MW of Uncontracted Nuclear Power: What's Next?",
+     "url": "https://www.nasdaq.com/articles/tln-has-300-mw-uncontracted-nuclear-power-whats-next",
+     "date": "2026-12-09",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Talen Energy Corporation (TLN) Up 18.1% Since Last Earnings Report: Can It Continue?",
+     "url": "https://www.nasdaq.com/articles/talen-energy-corporation-tln-181-last-earnings-report-can-it-continue",
+     "date": "2026-12-03",
+     "publisher": "Zacks"
+    }
+   ]
+  },
+  "filings": [
+   {
+    "form": "8-K",
+    "filingDate": "2026-11-12",
+    "itemsKo": [
+     "기타 중요사건"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1622536/000162253626000088/tln-20261109.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-11-03",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1622536/000162253626000084/tln-20261103.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-09-29",
+    "itemsKo": [
+     "임원 변동",
+     "Reg FD 공시",
+     "기타 중요사건",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1622536/000162253626000074/tln-20260925.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-08-05",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1622536/000162253626000065/tln-20260805.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-07-14",
+    "itemsKo": [
+     "Reg FD 공시",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1622536/000162253626000058/tln-20260714.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-06-15",
+    "itemsKo": [
+     "중요 계약 체결",
+     "2.01",
+     "2.03",
+     "3.02",
+     "Reg FD 공시",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1622536/000162253626000048/tln-20260615.htm"
+   }
+  ],
+  "krReports": {
+   "total": 0,
+   "reports": []
+  }
+ },
+ "detailNote": null,
+ "reportPdfs": [],
+ "cnbc": [],
+ "kis": {
+  "ticker": "TLN",
+  "fetchedAt": "2026-12-19",
+  "source": "한국투자증권 Open API",
+  "per": 70.86,
+  "pbr": 12.19,
+  "eps": 5.74,
+  "bps": 33.39,
+  "shares": 43505314,
+  "marketCapM": 17710,
+  "high52": 449.8409,
+  "high52Date": "2026-06-18",
+  "low52": 279.77,
+  "low52Date": "2026-09-15",
+  "last": 407.08,
+  "prevClose": 389.58,
+  "nameKo": "탈런 에너지",
+  "nameEn": "TALEN ENERGY CORPORATION",
+  "listedOn": "2024-07-10",
+  "exchange": "나스닥",
+  "listedShares": 43505314
+ },
+ "estimates": {
+  "ticker": "TLN",
+  "url": "https://finance.yahoo.com/quote/TLN/analysis/",
+  "fetchedAt": "2026-12-19",
+  "source": "Yahoo Finance",
+  "periods": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "eps": 8.99,
+    "epsLow": 5.51,
+    "epsHigh": 12.48,
+    "epsYearAgo": 4.38,
+    "epsAnalysts": 2,
+    "epsGrowth": 105.1,
+    "epsCur": "USD",
+    "rev": 1224289130,
+    "revAnalysts": 7,
+    "revYearAgo": 749000000,
+    "revGrowth": 63.5,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "eps": 8.43,
+    "epsLow": 7.63,
+    "epsHigh": 9.22,
+    "epsYearAgo": 4.38,
+    "epsAnalysts": 2,
+    "epsGrowth": 92.4,
+    "epsCur": "USD",
+    "rev": 1385921690,
+    "revAnalysts": 5,
+    "revYearAgo": 1129000000,
+    "revGrowth": 22.8,
+    "revCur": "USD"
+   },
+   {
+    "period": "0y",
+    "endDate": "2026-12-31",
+    "eps": 22.86,
+    "epsLow": 16.76,
+    "epsHigh": 29.15,
+    "epsYearAgo": 9.06,
+    "epsAnalysts": 5,
+    "epsGrowth": 152.3,
+    "epsCur": "USD",
+    "rev": 4426260590,
+    "revAnalysts": 15,
+    "revYearAgo": 2581000000,
+    "revGrowth": 71.5,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1y",
+    "endDate": "2027-12-31",
+    "eps": 32.34,
+    "epsLow": 27.26,
+    "epsHigh": 37.06,
+    "epsYearAgo": 22.86,
+    "epsAnalysts": 5,
+    "epsGrowth": 41.5,
+    "epsCur": "USD",
+    "rev": 5076837320,
+    "revAnalysts": 15,
+    "revYearAgo": 4426260590,
+    "revGrowth": 14.7,
+    "revCur": "USD"
+   }
+  ],
+  "changes": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "cur": "USD",
+    "now": 8.99,
+    "d7": 0,
+    "d30": 55.1,
+    "d90": 53.9,
+    "ago90": 5.84,
+    "up7": 0,
+    "up30": 0,
+    "down7": 0,
+    "down30": 0
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "cur": "USD",
+    "now": 8.43,
+    "d7": 32.7,
+    "d30": 20.2,
+    "d90": 21.2,
+    "ago90": 6.95,
+    "up7": 0,
+    "up30": 0,
+    "down7": 0,
+    "down30": 1
+   },
+   {
+    "period": "0y",
+    "endDate": "2026-12-31",
+    "cur": "USD",
+    "now": 22.86,
+    "d7": 2,
+    "d30": -0.1,
+    "d90": 2.5,
+    "ago90": 22.31,
+    "up7": 0,
+    "up30": 2,
+    "down7": 1,
+    "down30": 2
+   },
+   {
+    "period": "+1y",
+    "endDate": "2027-12-31",
+    "cur": "USD",
+    "now": 32.34,
+    "d7": -0.4,
+    "d30": 0.6,
+    "d90": 5.1,
+    "ago90": 30.77,
+    "up7": 0,
+    "up30": 2,
+    "down7": 1,
+    "down30": 2
+   }
+  ],
+  "surprises": [
+   {
+    "quarter": "2026-09-30",
+    "actual": 5.89,
+    "estimate": 7.46,
+    "surprisePct": -21,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-06-30",
+    "actual": 2.37,
+    "estimate": 3.39,
+    "surprisePct": -30,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-03-31",
+    "actual": 4.38,
+    "estimate": 4.26,
+    "surprisePct": 2.9,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2025-12-31",
+    "actual": 4.38,
+    "estimate": 4.33,
+    "surprisePct": 1.2,
+    "cur": "USD"
+   }
+  ],
+  "beats": 2,
+  "ratings": {
+   "upgrades": 0,
+   "downgrades": 0,
+   "initiations": 3,
+   "ptRaised": 2,
+   "ptLowered": 4,
+   "total": 9,
+   "recent": [
+    {
+     "date": "2026-11-20",
+     "firm": "Oppenheimer",
+     "action": "main",
+     "from": "Outperform",
+     "to": "Outperform",
+     "ptAction": "Raises",
+     "pt": 450,
+     "ptPrior": 400
+    },
+    {
+     "date": "2026-11-04",
+     "firm": "Evercore ISI Group",
+     "action": "main",
+     "from": "Outperform",
+     "to": "Outperform",
+     "ptAction": "Raises",
+     "pt": 515,
+     "ptPrior": 499
+    },
+    {
+     "date": "2026-10-28",
+     "firm": "CIBC",
+     "action": "main",
+     "from": "Outperformer",
+     "to": "Outperformer",
+     "ptAction": "Lowers",
+     "pt": 493,
+     "ptPrior": 499
+    },
+    {
+     "date": "2026-10-28",
+     "firm": "Wells Fargo",
+     "action": "main",
+     "from": "Overweight",
+     "to": "Overweight",
+     "ptAction": "Lowers",
+     "pt": 479,
+     "ptPrior": 501
+    },
+    {
+     "date": "2026-10-27",
+     "firm": "Barclays",
+     "action": "main",
+     "from": "Overweight",
+     "to": "Overweight",
+     "ptAction": "Lowers",
+     "pt": 387,
+     "ptPrior": 408
+    },
+    {
+     "date": "2026-10-22",
+     "firm": "TD Cowen",
+     "action": "init",
+     "from": null,
+     "to": "Buy",
+     "ptAction": "Announces",
+     "pt": 475,
+     "ptPrior": null
+    },
+    {
+     "date": "2026-10-22",
+     "firm": "HSBC",
+     "action": "init",
+     "from": null,
+     "to": "Buy",
+     "ptAction": "Announces",
+     "pt": 444.3,
+     "ptPrior": null
+    },
+    {
+     "date": "2026-10-21",
+     "firm": "Morgan Stanley",
+     "action": "main",
+     "from": "Overweight",
+     "to": "Overweight",
+     "ptAction": "Lowers",
+     "pt": 504,
+     "ptPrior": 514
+    },
+    {
+     "date": "2026-10-16",
+     "firm": "CIBC",
+     "action": "init",
+     "from": null,
+     "to": "Outperformer",
+     "ptAction": "Announces",
+     "pt": 499,
+     "ptPrior": null
+    }
+   ]
+  },
+  "nextEarnings": {
+   "date": "2027-02-25",
+   "upcoming": true,
+   "estimated": true
+  }
+ },
+ "chart": {
+  "lastBar": "2026-12-18",
+  "numbers": {
+   "price": 409.15,
+   "ma20": 371.06,
+   "ma50": 360.79,
+   "ma150": 352.41,
+   "distMA50": 13.4,
+   "periodHigh": 451.28,
+   "pullbackFromHigh": -9.34,
+   "volRatio20": 2.45,
+   "dryUpRatio": 1.11
+  },
+  "last10": [
+   {
+    "d": "2026-12-07",
+    "o": 372.5,
+    "h": 375,
+    "l": 362.94,
+    "c": 368.77,
+    "v": 1261400,
+    "clsPos": 48,
+    "gapPct": -2.17
+   },
+   {
+    "d": "2026-12-08",
+    "o": 371.23,
+    "h": 372.5,
+    "l": 361.88,
+    "c": 365.52,
+    "v": 632400,
+    "clsPos": 34,
+    "gapPct": 0.67
+   },
+   {
+    "d": "2026-12-09",
+    "o": 363.89,
+    "h": 378.79,
+    "l": 363.89,
+    "c": 378.56,
+    "v": 738200,
+    "clsPos": 98,
+    "gapPct": -0.45
+   },
+   {
+    "d": "2026-12-10",
+    "o": 371.22,
+    "h": 375.46,
+    "l": 357.59,
+    "c": 357.98,
+    "v": 893500,
+    "clsPos": 2,
+    "gapPct": -1.94
+   },
+   {
+    "d": "2026-12-11",
+    "o": 366.51,
+    "h": 368.24,
+    "l": 352.65,
+    "c": 360.81,
+    "v": 997400,
+    "clsPos": 52,
+    "gapPct": 2.38
+   },
+   {
+    "d": "2026-12-14",
+    "o": 364.25,
+    "h": 377.21,
+    "l": 360.67,
+    "c": 367.98,
+    "v": 947600,
+    "clsPos": 44,
+    "gapPct": 0.95
+   },
+   {
+    "d": "2026-12-15",
+    "o": 370.94,
+    "h": 380.45,
+    "l": 370.55,
+    "c": 372.35,
+    "v": 573000,
+    "clsPos": 18,
+    "gapPct": 0.8
+   },
+   {
+    "d": "2026-12-16",
+    "o": 377.61,
+    "h": 380.35,
+    "l": 364.37,
+    "c": 375.3,
+    "v": 651600,
+    "clsPos": 68,
+    "gapPct": 1.41
+   },
+   {
+    "d": "2026-12-17",
+    "o": 385,
+    "h": 394.96,
+    "l": 383.5,
+    "c": 389.58,
+    "v": 942800,
+    "clsPos": 53,
+    "gapPct": 2.58
+   },
+   {
+    "d": "2026-12-18",
+    "o": 389.73,
+    "h": 411.05,
+    "l": 389.73,
+    "c": 409.15,
+    "v": 2466789,
+    "clsPos": 91,
+    "gapPct": 0.04
+   }
+  ],
+  "png3m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/TLN-3m.png",
+  "png6m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/TLN-6m.png"
+ },
+ "market": {
+  "verdict": "red",
+  "ko": "🔴 10일선이 20일선 아래 3일째(2026-12-15부터) — 새로 사지 않고, 들고 있는 것도 정리 검토",
+  "finraKo": "🟢 빚내서 산 주식(마진부채)이 1년 전보다 +12.1% — 정상 범위",
+  "finraLevel": "normal"
+ },
+ "nDeep": null
+}

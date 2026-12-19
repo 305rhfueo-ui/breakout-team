@@ -1,0 +1,190 @@
+{
+ "ticker": "CVX",
+ "news": [
+  {
+   "title": "Chevron (CVX) Shares Cross Above 200 DMA",
+   "url": "https://www.nasdaq.com/articles/chevron-cvx-shares-cross-above-200-dma",
+   "date": "2026-12-18",
+   "publisher": "BNK Invest"
+  },
+  {
+   "title": "Here's Why Chevron (CVX) Gained But Lagged the Market Today",
+   "url": "https://www.nasdaq.com/articles/heres-why-chevron-cvx-gained-lagged-market-today",
+   "date": "2026-12-17",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "CVX vs. SU: Which 2027 Plan Offers Better Upside for Investors?",
+   "url": "https://www.nasdaq.com/articles/cvx-vs-su-which-2027-plan-offers-better-upside-investors",
+   "date": "2026-12-16",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Hess Midstream Secures $1.5 Billion Revolving Credit Facility",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/hess-midstream-secures-1-5-212921638.html",
+   "date": "2026-12-18",
+   "publisher": "MT Newswires",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Middle East and Africa Robotics Lubricants Market Forecast to Grow from $368.0 Million (2024) to $673.6 Million by 2031, Profiling TotalEnergies, Shell, Chevron & 9 Other Key Players",
+   "url": "https://finance.yahoo.com/energy/articles/middle-east-africa-robotics-lubricants-210900898.html",
+   "date": "2026-12-18",
+   "publisher": "GlobeNewswire",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Hess Midstream LP Enters Into New Revolving Credit Facility",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/hess-midstream-lp-enters-revolving-210500676.html",
+   "date": "2026-12-18",
+   "publisher": "Business Wire",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Hess Midstream to Change Name to Rockcrest Infrastructure When Chevron Deal Closes",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/hess-midstream-change-name-rockcrest-195116536.html",
+   "date": "2026-12-18",
+   "publisher": "MT Newswires",
+   "via": "Yahoo"
+  },
+  {
+   "title": "OPEC Sees “Absolutely Not” Any Sign of a 2027 Oil Glut. Exxon Holders Should Hope It’s Right",
+   "url": "https://finance.yahoo.com/energy/articles/opec-sees-absolutely-not-sign-140625333.html",
+   "date": "2026-12-18",
+   "publisher": "TIKR",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Rising Crude Oil Prices and Geopolitical Uncertainty Fuel Rally in Chevron Corp. (CVX)",
+   "url": "https://finance.yahoo.com/energy/articles/rising-crude-oil-prices-geopolitical-140602778.html",
+   "date": "2026-12-18",
+   "publisher": "Insider Monkey",
+   "via": "Yahoo"
+  }
+ ],
+ "filings": [
+  {
+   "form": "8-K",
+   "filingDate": "2026-10-30",
+   "reportDate": "2026-10-30",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/93410/000009341026000196/cvx-20261030.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-10-06",
+   "reportDate": "2026-10-06",
+   "items": [
+    "7.01",
+    "8.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "Reg FD 공시",
+    "기타 중요사건",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/93410/000009341026000192/cvx-20261006.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-10-05",
+   "reportDate": "2026-09-30",
+   "items": [
+    "5.02"
+   ],
+   "itemsKo": [
+    "임원 변동"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/93410/000009341026000188/cvx-20260930.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-07-31",
+   "reportDate": "2026-07-31",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/93410/000009341026000162/cvx-20260731.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-05-29",
+   "reportDate": "2026-05-27",
+   "items": [
+    "5.07"
+   ],
+   "itemsKo": [
+    "주주총회 표결"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/93410/000009341026000125/cvx-20260527.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-05-29",
+   "reportDate": "2026-05-27",
+   "items": [
+    "5.02"
+   ],
+   "itemsKo": [
+    "임원 변동"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/93410/000009341026000123/cvx-20260527.htm",
+   "description": "8-K"
+  }
+ ],
+ "financials": null,
+ "krReports": null,
+ "site": {
+  "targetStatus": false,
+  "saleCy": 31.95,
+  "saleNy": -5.23,
+  "epsCy": 150.59,
+  "epsNy": -11.03,
+  "cyTrend": -0.07,
+  "nyTrend": -1.69,
+  "newHigh52": false,
+  "bbCenterBrk5d": false,
+  "fs": {
+   "sale": [
+    56.3,
+    2.09,
+    -10.25
+   ],
+   "ni": [
+    384.82,
+    -36.86,
+    -14.48
+   ],
+   "opm": [
+    23.82,
+    8.12,
+    9.81
+   ],
+   "updated": "2026-09-20 06:02:25"
+  }
+ }
+}
