@@ -1,5 +1,5 @@
 window.HOLDINGS_DATA = {
-  "updated": "2026-12-19T13:00:05.066Z",
+  "updated": "2026-12-20T13:00:12.952Z",
   "source": "trades.json",
   "sourceUrl": "https://305rhfueo-ui.github.io/trading-journal/",
   "holdings": [
@@ -7,6 +7,36 @@ window.HOLDINGS_DATA = {
       "ticker": "PLTR",
       "side": "long",
       "items": [
+        {
+          "type": "news",
+          "title": "Prediction: Palantir Stock Will Be Worth This Much by Year-End 2027",
+          "url": "https://www.nasdaq.com/articles/prediction-palantir-stock-will-be-worth-much-year-end-2027",
+          "date": "2026-12-20",
+          "publisher": "The Motley Fool",
+          "ko": "팔란티어 3분기 매출 96% 급증, 미국 민간이 정부 추월",
+          "tone": "good",
+          "isNew": true,
+          "headline": "팔란티어 3분기 매출 96% 급증, 미국 민간이 정부 추월",
+          "easy": "기사 요약에 따르면 팔란티어의 3분기 매출이 전년 동기보다 96% 늘었습니다. 미국 민간(상업) 매출이 회사 역사상 처음으로 미국 정부 매출을 넘어섰다고 합니다. 2027년 말 주가 전망은 제목에 나오지만, 본문을 읽지 못해 구체적인 근거와 수치는 기사에 안 나왔습니다.",
+          "whyMatters": "가격이 올라야 이익인 보유자에게는 성장세와 정부 의존도 완화를 보여주는 소식입니다. 다만 주가 전망은 필자의 예측이라 확정된 것은 아닙니다.",
+          "quote": null,
+          "read": false
+        },
+        {
+          "type": "news",
+          "title": "Palantir's Stock Is Back Where It Started 2026. Its Business Isn't.",
+          "url": "https://www.nasdaq.com/articles/palantirs-stock-back-where-it-started-2026-its-business-isnt",
+          "date": "2026-12-19",
+          "publisher": "The Motley Fool",
+          "ko": "팔란티어 주가가 연초 수준으로 돌아왔다",
+          "tone": "neutral",
+          "isNew": true,
+          "headline": "팔란티어 주가가 연초 수준으로 돌아왔다",
+          "easy": "기사 요약에 따르면 팔란티어 주가는 2026년을 시작했을 때와 비슷한 수준입니다. 제목은 주가와 달리 사업은 그때와 같지 않다고 말합니다. 본문을 읽지 못해 사업이 어떻게 달라졌는지, 주가가 왜 제자리인지는 기사에 안 나왔습니다.",
+          "whyMatters": "올해 보유 수익이 거의 없었을 수 있다는 뜻입니다. 사업 개선이 주가에 반영될지는 이 기사만으로 알 수 없습니다.",
+          "quote": null,
+          "read": false
+        },
         {
           "type": "news",
           "title": "Is Palantir's Slowing Contract Growth a Warning Sign or a Misleading Metric?",
@@ -79,21 +109,6 @@ window.HOLDINGS_DATA = {
           "headline": "팔란티어 등 AI 수혜주가 다음 국면을 이끌 수 있다는 소개",
           "easy": "Zacks가 팔란티어, 제타 글로벌, 메타를 AI 붐의 다음 단계를 이끌 후보로 묶어 소개했다. 기사 요약에는 AI 도입, 수익화, 수익성이 핵심이 된다는 내용만 나왔다. 본문은 확인하지 못해 구체적인 근거나 수치는 기사에 안 나왔다.",
           "whyMatters": "팔란티어를 보유한 입장에서는 AI 관련 기대가 이어진다는 긍정적 시각이지만, 구체적 근거가 없는 요약 수준의 소개라 판단에 참고만 할 내용입니다.",
-          "quote": null,
-          "read": false
-        },
-        {
-          "type": "news",
-          "title": "Can Palantir Sustain Its Remarkable Rule of 40 Score of 158%?",
-          "url": "https://www.nasdaq.com/articles/can-palantir-sustain-its-remarkable-rule-40-score-158",
-          "date": "2026-12-15",
-          "publisher": "Zacks",
-          "ko": "팔란티어의 Rule of 40 점수가 158%까지 올랐다",
-          "tone": "good",
-          "isNew": false,
-          "headline": "팔란티어의 Rule of 40 점수가 158%까지 올랐다",
-          "easy": "팔란티어의 Rule of 40 점수(성장률과 이익률을 합친 지표)가 158%라는 소식이다. 요약에 따르면 AI 수요가 성장을 이끌고 마진도 개선되고 있다. 다만 경쟁 속에서 이 흐름을 이어갈 수 있을지가 쟁점이라고 한다. 본문은 확인하지 못해 세부 내용은 기사에 안 나왔다.",
-          "whyMatters": "보유자에게는 성장과 수익성이 함께 좋아지고 있다는 긍정적 신호입니다. 다만 이 수준이 유지될지는 경쟁 상황에 달려 있어 지켜볼 부분입니다.",
           "quote": null,
           "read": false
         },
