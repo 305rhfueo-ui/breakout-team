@@ -2505,11 +2505,19 @@
         "broke": true,
         "r": -1,
         "qqqPct": -7.3
+      },
+      "21": {
+        "retPct": -8.4,
+        "maxUpPct": 12.9,
+        "maxDownPct": -14.3,
+        "broke": true,
+        "r": -1,
+        "qqqPct": -1
       }
     },
     "up1w": false,
     "up2w": false,
-    "up1m": null
+    "up1m": false
   },
   "KNSA|98.48": {
     "ticker": "KNSA",
@@ -2557,11 +2565,19 @@
         "broke": true,
         "r": -1,
         "qqqPct": -7.3
+      },
+      "21": {
+        "retPct": 14.9,
+        "maxUpPct": 18.7,
+        "maxDownPct": -1.3,
+        "broke": true,
+        "r": -1,
+        "qqqPct": -1
       }
     },
     "up1w": false,
     "up2w": true,
-    "up1m": null
+    "up1m": true
   },
   "ICLR|219.04": {
     "ticker": "ICLR",
@@ -2609,11 +2625,19 @@
         "broke": false,
         "r": null,
         "qqqPct": -7.3
+      },
+      "21": {
+        "retPct": 1.6,
+        "maxUpPct": 6.5,
+        "maxDownPct": -10.2,
+        "broke": false,
+        "r": null,
+        "qqqPct": -1
       }
     },
     "up1w": false,
     "up2w": false,
-    "up1m": null
+    "up1m": true
   },
   "RHLD|134.57": {
     "ticker": "RHLD",
@@ -2661,11 +2685,19 @@
         "broke": true,
         "r": null,
         "qqqPct": -7.3
+      },
+      "21": {
+        "retPct": 6.4,
+        "maxUpPct": 10.8,
+        "maxDownPct": -15.3,
+        "broke": true,
+        "r": null,
+        "qqqPct": -1
       }
     },
     "up1w": false,
     "up2w": false,
-    "up1m": null
+    "up1m": true
   },
   "PVLA|160.84": {
     "ticker": "PVLA",
@@ -2713,11 +2745,19 @@
         "broke": true,
         "r": null,
         "qqqPct": -7.3
+      },
+      "21": {
+        "retPct": -10.4,
+        "maxUpPct": 2.3,
+        "maxDownPct": -20.1,
+        "broke": true,
+        "r": null,
+        "qqqPct": -1
       }
     },
     "up1w": false,
     "up2w": false,
-    "up1m": null
+    "up1m": false
   },
   "CPAY|416.3": {
     "ticker": "CPAY",
@@ -2765,11 +2805,19 @@
         "broke": true,
         "r": null,
         "qqqPct": -7.3
+      },
+      "21": {
+        "retPct": 1.6,
+        "maxUpPct": 4,
+        "maxDownPct": -5.8,
+        "broke": true,
+        "r": null,
+        "qqqPct": -1
       }
     },
     "up1w": false,
     "up2w": true,
-    "up1m": null
+    "up1m": true
   },
   "FWONA|89.38": {
     "ticker": "FWONA",
@@ -2817,11 +2865,19 @@
         "broke": true,
         "r": null,
         "qqqPct": -7.3
+      },
+      "21": {
+        "retPct": 7.2,
+        "maxUpPct": 7.6,
+        "maxDownPct": -1.8,
+        "broke": true,
+        "r": null,
+        "qqqPct": -1
       }
     },
     "up1w": false,
     "up2w": true,
-    "up1m": null
+    "up1m": true
   },
   "HUM|456.5": {
     "ticker": "HUM",
@@ -2869,11 +2925,19 @@
         "broke": true,
         "r": -1,
         "qqqPct": -7.3
+      },
+      "21": {
+        "retPct": -2.9,
+        "maxUpPct": 6.7,
+        "maxDownPct": -14,
+        "broke": true,
+        "r": -1,
+        "qqqPct": -1
       }
     },
     "up1w": true,
     "up2w": false,
-    "up1m": null
+    "up1m": false
   },
   "FROG|103.4": {
     "ticker": "FROG",
@@ -2921,11 +2985,19 @@
         "broke": true,
         "r": -0.56,
         "qqqPct": -7.3
+      },
+      "21": {
+        "retPct": 18.6,
+        "maxUpPct": 21.5,
+        "maxDownPct": -5.3,
+        "broke": true,
+        "r": 0.9,
+        "qqqPct": -1
       }
     },
     "up1w": true,
     "up2w": true,
-    "up1m": null
+    "up1m": true
   },
   "TMDX|90.67": {
     "ticker": "TMDX",
@@ -2973,11 +3045,19 @@
         "broke": true,
         "r": -1,
         "qqqPct": -7.3
+      },
+      "21": {
+        "retPct": 6.3,
+        "maxUpPct": 12.2,
+        "maxDownPct": -4.9,
+        "broke": true,
+        "r": -1,
+        "qqqPct": -1
       }
     },
     "up1w": false,
     "up2w": true,
-    "up1m": null
+    "up1m": true
   },
   "TPC|89.62": {
     "ticker": "TPC",
@@ -3025,11 +3105,19 @@
         "broke": true,
         "r": null,
         "qqqPct": -7.3
+      },
+      "21": {
+        "retPct": 9.7,
+        "maxUpPct": 13.5,
+        "maxDownPct": -4.6,
+        "broke": true,
+        "r": null,
+        "qqqPct": -1
       }
     },
     "up1w": true,
     "up2w": true,
-    "up1m": null
+    "up1m": true
   },
   "ATLC|97.87": {
     "ticker": "ATLC",
@@ -3077,11 +3165,19 @@
         "broke": false,
         "r": null,
         "qqqPct": -7.3
+      },
+      "21": {
+        "retPct": -16.6,
+        "maxUpPct": 5.7,
+        "maxDownPct": -21.1,
+        "broke": false,
+        "r": null,
+        "qqqPct": -1
       }
     },
     "up1w": false,
     "up2w": false,
-    "up1m": null
+    "up1m": false
   },
   "HRI|174.42": {
     "ticker": "HRI",
@@ -3129,11 +3225,19 @@
         "broke": false,
         "r": null,
         "qqqPct": -4.2
+      },
+      "21": {
+        "retPct": -8.7,
+        "maxUpPct": 5,
+        "maxDownPct": -25.6,
+        "broke": false,
+        "r": null,
+        "qqqPct": -3.8
       }
     },
     "up1w": false,
     "up2w": false,
-    "up1m": null
+    "up1m": false
   },
   "CRL|379.63": {
     "ticker": "CRL",
@@ -3181,11 +3285,19 @@
         "broke": false,
         "r": null,
         "qqqPct": -4.2
+      },
+      "21": {
+        "retPct": -3.4,
+        "maxUpPct": 4.4,
+        "maxDownPct": -12.1,
+        "broke": false,
+        "r": null,
+        "qqqPct": -3.8
       }
     },
     "up1w": false,
     "up2w": false,
-    "up1m": null
+    "up1m": true
   },
   "ALGT|85": {
     "ticker": "ALGT",
@@ -3233,11 +3345,19 @@
         "broke": true,
         "r": null,
         "qqqPct": -4.2
+      },
+      "21": {
+        "retPct": -8.1,
+        "maxUpPct": 1.3,
+        "maxDownPct": -15,
+        "broke": true,
+        "r": null,
+        "qqqPct": -3.8
       }
     },
     "up1w": false,
     "up2w": true,
-    "up1m": null
+    "up1m": false
   },
   "APP|338.34": {
     "ticker": "APP",
@@ -3285,11 +3405,19 @@
         "broke": true,
         "r": null,
         "qqqPct": -4.2
+      },
+      "21": {
+        "retPct": 6.6,
+        "maxUpPct": 8.4,
+        "maxDownPct": -15.6,
+        "broke": true,
+        "r": null,
+        "qqqPct": -3.8
       }
     },
     "up1w": true,
     "up2w": false,
-    "up1m": null
+    "up1m": true
   },
   "ESAB|76.06": {
     "ticker": "ESAB",
@@ -3337,11 +3465,19 @@
         "broke": true,
         "r": null,
         "qqqPct": -4.2
+      },
+      "21": {
+        "retPct": -11.5,
+        "maxUpPct": 0.1,
+        "maxDownPct": -17.8,
+        "broke": true,
+        "r": null,
+        "qqqPct": -3.8
       }
     },
     "up1w": false,
     "up2w": false,
-    "up1m": null
+    "up1m": false
   },
   "SYRE|100.42": {
     "ticker": "SYRE",
@@ -3389,11 +3525,19 @@
         "broke": true,
         "r": null,
         "qqqPct": -5.4
+      },
+      "21": {
+        "retPct": -5.4,
+        "maxUpPct": 4.3,
+        "maxDownPct": -11.1,
+        "broke": true,
+        "r": null,
+        "qqqPct": -6.2
       }
     },
     "up1w": false,
     "up2w": true,
-    "up1m": null
+    "up1m": true
   },
   "RYTM|106.57": {
     "ticker": "RYTM",
@@ -3441,11 +3585,19 @@
         "broke": true,
         "r": null,
         "qqqPct": -5.4
+      },
+      "21": {
+        "retPct": 8.2,
+        "maxUpPct": 8.6,
+        "maxDownPct": -8.6,
+        "broke": true,
+        "r": null,
+        "qqqPct": -6.2
       }
     },
     "up1w": true,
     "up2w": true,
-    "up1m": null
+    "up1m": true
   },
   "MANH|263.47": {
     "ticker": "MANH",
@@ -3493,11 +3645,19 @@
         "broke": false,
         "r": null,
         "qqqPct": -8.2
+      },
+      "21": {
+        "retPct": -5.7,
+        "maxUpPct": 2,
+        "maxDownPct": -7.1,
+        "broke": false,
+        "r": null,
+        "qqqPct": -7.2
       }
     },
     "up1w": true,
     "up2w": true,
-    "up1m": null
+    "up1m": true
   },
   "UTHR|614.23": {
     "ticker": "UTHR",
@@ -3545,11 +3705,19 @@
         "broke": false,
         "r": null,
         "qqqPct": -8.2
+      },
+      "21": {
+        "retPct": -9.3,
+        "maxUpPct": 1,
+        "maxDownPct": -11.9,
+        "broke": false,
+        "r": null,
+        "qqqPct": -7.2
       }
     },
     "up1w": true,
     "up2w": true,
-    "up1m": null
+    "up1m": false
   },
   "GKOS|255.18": {
     "ticker": "GKOS",
@@ -3597,11 +3765,19 @@
         "broke": true,
         "r": 0.19,
         "qqqPct": -8.2
+      },
+      "21": {
+        "retPct": 3.5,
+        "maxUpPct": 11.8,
+        "maxDownPct": -6.3,
+        "broke": true,
+        "r": -0.07,
+        "qqqPct": -7.2
       }
     },
     "up1w": false,
     "up2w": true,
-    "up1m": null
+    "up1m": true
   },
   "BMI|166.86": {
     "ticker": "BMI",
@@ -3649,11 +3825,19 @@
         "broke": true,
         "r": 0.1,
         "qqqPct": -5.4
+      },
+      "21": {
+        "retPct": 2.9,
+        "maxUpPct": 11.5,
+        "maxDownPct": -1.6,
+        "broke": true,
+        "r": -1,
+        "qqqPct": -8.2
       }
     },
     "up1w": true,
     "up2w": true,
-    "up1m": null
+    "up1m": true
   },
   "EPAM|168.56": {
     "ticker": "EPAM",
@@ -3701,11 +3885,19 @@
         "broke": false,
         "r": null,
         "qqqPct": -5.4
+      },
+      "21": {
+        "retPct": -7,
+        "maxUpPct": 5.4,
+        "maxDownPct": -8.5,
+        "broke": false,
+        "r": null,
+        "qqqPct": -8.2
       }
     },
     "up1w": false,
     "up2w": true,
-    "up1m": null
+    "up1m": true
   },
   "ELF|123.13": {
     "ticker": "ELF",
@@ -3753,11 +3945,19 @@
         "broke": false,
         "r": null,
         "qqqPct": -3.2
+      },
+      "21": {
+        "retPct": -7.8,
+        "maxUpPct": 8.8,
+        "maxDownPct": -15.1,
+        "broke": true,
+        "r": -1,
+        "qqqPct": -7.8
       }
     },
     "up1w": false,
     "up2w": true,
-    "up1m": null
+    "up1m": false
   },
   "TTAN|88.87": {
     "ticker": "TTAN",
@@ -3805,11 +4005,19 @@
         "broke": false,
         "r": null,
         "qqqPct": -3.2
+      },
+      "21": {
+        "retPct": -13.7,
+        "maxUpPct": 4.9,
+        "maxDownPct": -16.8,
+        "broke": false,
+        "r": null,
+        "qqqPct": -7.8
       }
     },
     "up1w": true,
     "up2w": false,
-    "up1m": null
+    "up1m": false
   },
   "AGL|127": {
     "ticker": "AGL",
@@ -3857,11 +4065,19 @@
         "broke": false,
         "r": null,
         "qqqPct": -3.2
+      },
+      "21": {
+        "retPct": -16,
+        "maxUpPct": 3.5,
+        "maxDownPct": -31.9,
+        "broke": false,
+        "r": null,
+        "qqqPct": -7.8
       }
     },
     "up1w": false,
     "up2w": false,
-    "up1m": null
+    "up1m": false
   },
   "SO|95.72": {
     "ticker": "SO",
@@ -3909,11 +4125,19 @@
         "broke": false,
         "r": null,
         "qqqPct": -3.2
+      },
+      "21": {
+        "retPct": -2.2,
+        "maxUpPct": 3.7,
+        "maxDownPct": -2.3,
+        "broke": true,
+        "r": -1,
+        "qqqPct": -7.8
       }
     },
     "up1w": true,
     "up2w": true,
-    "up1m": null
+    "up1m": true
   },
   "STN|79.63": {
     "ticker": "STN",
@@ -3961,11 +4185,19 @@
         "broke": true,
         "r": null,
         "qqqPct": -3.2
+      },
+      "21": {
+        "retPct": 3.6,
+        "maxUpPct": 8.8,
+        "maxDownPct": -4,
+        "broke": true,
+        "r": null,
+        "qqqPct": -7.8
       }
     },
     "up1w": true,
     "up2w": true,
-    "up1m": null
+    "up1m": true
   },
   "KNSA|99.31": {
     "ticker": "KNSA",
@@ -4013,11 +4245,19 @@
         "broke": true,
         "r": -0.06,
         "qqqPct": -3.2
+      },
+      "21": {
+        "retPct": 10.4,
+        "maxUpPct": 18.2,
+        "maxDownPct": -1.6,
+        "broke": true,
+        "r": 0.15,
+        "qqqPct": -7.8
       }
     },
     "up1w": true,
     "up2w": true,
-    "up1m": null
+    "up1m": true
   },
   "EL|115.29": {
     "ticker": "EL",
@@ -4065,11 +4305,19 @@
         "broke": false,
         "r": null,
         "qqqPct": -3.2
+      },
+      "21": {
+        "retPct": -2.6,
+        "maxUpPct": 9.2,
+        "maxDownPct": -8.6,
+        "broke": true,
+        "r": -1,
+        "qqqPct": -7.8
       }
     },
     "up1w": true,
     "up2w": true,
-    "up1m": null
+    "up1m": true
   },
   "ALGT|98.7": {
     "ticker": "ALGT",
@@ -4117,11 +4365,19 @@
         "broke": false,
         "r": null,
         "qqqPct": -3.2
+      },
+      "21": {
+        "retPct": -5.3,
+        "maxUpPct": 4.3,
+        "maxDownPct": -12.5,
+        "broke": false,
+        "r": null,
+        "qqqPct": -7.8
       }
     },
     "up1w": true,
     "up2w": true,
-    "up1m": null
+    "up1m": true
   },
   "SEZL|178.55": {
     "ticker": "SEZL",
@@ -4169,11 +4425,19 @@
         "broke": false,
         "r": null,
         "qqqPct": -3.2
+      },
+      "21": {
+        "retPct": -12.4,
+        "maxUpPct": 3.7,
+        "maxDownPct": -18.1,
+        "broke": false,
+        "r": null,
+        "qqqPct": -7.8
       }
     },
     "up1w": false,
     "up2w": false,
-    "up1m": null
+    "up1m": false
   },
   "TMDX|97.56": {
     "ticker": "TMDX",
@@ -4221,11 +4485,19 @@
         "broke": false,
         "r": null,
         "qqqPct": 1.4
+      },
+      "21": {
+        "retPct": -2,
+        "maxUpPct": 5.4,
+        "maxDownPct": -10.7,
+        "broke": true,
+        "r": -1,
+        "qqqPct": 1.6
       }
     },
     "up1w": true,
     "up2w": true,
-    "up1m": null
+    "up1m": false
   },
   "MGRT|129.75": {
     "ticker": "MGRT",
@@ -4273,11 +4545,19 @@
         "broke": true,
         "r": 2.19,
         "qqqPct": 1.4
+      },
+      "21": {
+        "retPct": 24.2,
+        "maxUpPct": 34.8,
+        "maxDownPct": -0.9,
+        "broke": true,
+        "r": 3.08,
+        "qqqPct": 1.6
       }
     },
     "up1w": true,
     "up2w": true,
-    "up1m": null
+    "up1m": true
   },
   "GFF|109": {
     "ticker": "GFF",
@@ -4325,11 +4605,19 @@
         "broke": false,
         "r": null,
         "qqqPct": 1.9
+      },
+      "21": {
+        "retPct": -12,
+        "maxUpPct": 1.9,
+        "maxDownPct": -13,
+        "broke": false,
+        "r": null,
+        "qqqPct": 2.8
       }
     },
     "up1w": true,
     "up2w": false,
-    "up1m": null
+    "up1m": false
   },
   "XMTR|127.49": {
     "ticker": "XMTR",
@@ -4377,11 +4665,19 @@
         "broke": false,
         "r": null,
         "qqqPct": 1.9
+      },
+      "21": {
+        "retPct": -0.5,
+        "maxUpPct": 4,
+        "maxDownPct": -20.1,
+        "broke": false,
+        "r": null,
+        "qqqPct": 2.8
       }
     },
     "up1w": false,
     "up2w": false,
-    "up1m": null
+    "up1m": false
   },
   "JJSF|92.75": {
     "ticker": "JJSF",
@@ -4429,11 +4725,19 @@
         "broke": true,
         "r": null,
         "qqqPct": 1.9
+      },
+      "21": {
+        "retPct": -8.4,
+        "maxUpPct": 0,
+        "maxDownPct": -10,
+        "broke": true,
+        "r": null,
+        "qqqPct": 2.8
       }
     },
     "up1w": false,
     "up2w": false,
-    "up1m": null
+    "up1m": false
   },
   "SN|232.76": {
     "ticker": "SN",
@@ -4473,10 +4777,18 @@
         "broke": true,
         "r": -0.1,
         "qqqPct": 8.2
+      },
+      "10": {
+        "retPct": 17.2,
+        "maxUpPct": 19.5,
+        "maxDownPct": -3.3,
+        "broke": true,
+        "r": 2.05,
+        "qqqPct": 5.9
       }
     },
     "up1w": false,
-    "up2w": null,
+    "up2w": true,
     "up1m": null
   },
   "KOD|112.79": {
@@ -4517,10 +4829,18 @@
         "broke": true,
         "r": 0.4,
         "qqqPct": 8.2
+      },
+      "10": {
+        "retPct": 10.3,
+        "maxUpPct": 16.6,
+        "maxDownPct": -5.2,
+        "broke": true,
+        "r": 0.19,
+        "qqqPct": 5.9
       }
     },
     "up1w": true,
-    "up2w": null,
+    "up2w": true,
     "up1m": null
   },
   "KYMR|142.92": {
@@ -4561,10 +4881,18 @@
         "broke": true,
         "r": null,
         "qqqPct": 8.2
+      },
+      "10": {
+        "retPct": 9.8,
+        "maxUpPct": 21.2,
+        "maxDownPct": -9.6,
+        "broke": true,
+        "r": null,
+        "qqqPct": 5.9
       }
     },
     "up1w": true,
-    "up2w": null,
+    "up2w": true,
     "up1m": null
   },
   "CBOE|379.76": {
@@ -4605,10 +4933,18 @@
         "broke": false,
         "r": null,
         "qqqPct": 2.9
+      },
+      "10": {
+        "retPct": 7.2,
+        "maxUpPct": 7.4,
+        "maxDownPct": -4.4,
+        "broke": true,
+        "r": 0.32,
+        "qqqPct": -0.2
       }
     },
     "up1w": false,
-    "up2w": null,
+    "up2w": true,
     "up1m": null
   },
   "SYRE|110.64": {
@@ -4649,10 +4985,18 @@
         "broke": false,
         "r": null,
         "qqqPct": 2.9
+      },
+      "10": {
+        "retPct": -2.9,
+        "maxUpPct": 5.7,
+        "maxDownPct": -8.7,
+        "broke": false,
+        "r": null,
+        "qqqPct": -0.2
       }
     },
     "up1w": false,
-    "up2w": null,
+    "up2w": false,
     "up1m": null
   },
   "ORKA|113.24": {
@@ -4693,10 +5037,18 @@
         "broke": false,
         "r": null,
         "qqqPct": 2.9
+      },
+      "10": {
+        "retPct": -8.6,
+        "maxUpPct": 6.9,
+        "maxDownPct": -10.4,
+        "broke": false,
+        "r": null,
+        "qqqPct": -0.2
       }
     },
     "up1w": false,
-    "up2w": null,
+    "up2w": false,
     "up1m": null
   },
   "BBY|106.83": {
@@ -4737,10 +5089,18 @@
         "broke": false,
         "r": null,
         "qqqPct": 4.4
+      },
+      "10": {
+        "retPct": -1.6,
+        "maxUpPct": 4.8,
+        "maxDownPct": -3.9,
+        "broke": false,
+        "r": null,
+        "qqqPct": 2.4
       }
     },
     "up1w": false,
-    "up2w": null,
+    "up2w": false,
     "up1m": null
   },
   "PRAX|351.64": {
@@ -4781,10 +5141,18 @@
         "broke": true,
         "r": 1.34,
         "qqqPct": 4.4
+      },
+      "10": {
+        "retPct": 7.6,
+        "maxUpPct": 17.8,
+        "maxDownPct": -6.3,
+        "broke": true,
+        "r": 0.44,
+        "qqqPct": 2.4
       }
     },
     "up1w": true,
-    "up2w": null,
+    "up2w": true,
     "up1m": null
   },
   "OLLI|99.66": {
@@ -4825,10 +5193,18 @@
         "broke": false,
         "r": null,
         "qqqPct": 4.4
+      },
+      "10": {
+        "retPct": 3.3,
+        "maxUpPct": 4.1,
+        "maxDownPct": -7.8,
+        "broke": false,
+        "r": null,
+        "qqqPct": 2.4
       }
     },
     "up1w": false,
-    "up2w": null,
+    "up2w": true,
     "up1m": null
   },
   "MHK|158.81": {
@@ -4869,10 +5245,18 @@
         "broke": false,
         "r": null,
         "qqqPct": 4.4
+      },
+      "10": {
+        "retPct": -3.6,
+        "maxUpPct": 1.9,
+        "maxDownPct": -6.7,
+        "broke": false,
+        "r": null,
+        "qqqPct": 2.4
       }
     },
     "up1w": false,
-    "up2w": null,
+    "up2w": false,
     "up1m": null
   },
   "TMDX|98.78": {
@@ -4913,10 +5297,18 @@
         "broke": false,
         "r": null,
         "qqqPct": 4.4
+      },
+      "10": {
+        "retPct": -2.5,
+        "maxUpPct": 4.9,
+        "maxDownPct": -5.1,
+        "broke": false,
+        "r": null,
+        "qqqPct": 2.4
       }
     },
     "up1w": false,
-    "up2w": null,
+    "up2w": false,
     "up1m": null
   },
   "DNTH|93.81": {
@@ -4957,10 +5349,18 @@
         "broke": true,
         "r": null,
         "qqqPct": 4.4
+      },
+      "10": {
+        "retPct": -0.9,
+        "maxUpPct": 6,
+        "maxDownPct": -19.1,
+        "broke": true,
+        "r": null,
+        "qqqPct": 2.4
       }
     },
     "up1w": false,
-    "up2w": null,
+    "up2w": false,
     "up1m": null
   },
   "DLTR|148.54": {
@@ -5001,10 +5401,18 @@
         "broke": true,
         "r": null,
         "qqqPct": 4.4
+      },
+      "10": {
+        "retPct": -4.2,
+        "maxUpPct": 2.5,
+        "maxDownPct": -7,
+        "broke": true,
+        "r": null,
+        "qqqPct": 2.4
       }
     },
     "up1w": false,
-    "up2w": null,
+    "up2w": false,
     "up1m": null
   },
   "SKY|97.56": {
@@ -5045,10 +5453,18 @@
         "broke": true,
         "r": null,
         "qqqPct": 6
+      },
+      "10": {
+        "retPct": -1.3,
+        "maxUpPct": 2.3,
+        "maxDownPct": -5.2,
+        "broke": true,
+        "r": null,
+        "qqqPct": -0.2
       }
     },
     "up1w": false,
-    "up2w": null,
+    "up2w": false,
     "up1m": null
   },
   "CHTR|142.6": {
@@ -5089,10 +5505,18 @@
         "broke": true,
         "r": null,
         "qqqPct": 6
+      },
+      "10": {
+        "retPct": 18.5,
+        "maxUpPct": 25.2,
+        "maxDownPct": -0.6,
+        "broke": true,
+        "r": null,
+        "qqqPct": -0.2
       }
     },
     "up1w": false,
-    "up2w": null,
+    "up2w": true,
     "up1m": null
   },
   "APP|418.77": {
@@ -5133,10 +5557,18 @@
         "broke": true,
         "r": -1,
         "qqqPct": 0.5
+      },
+      "10": {
+        "retPct": 12.4,
+        "maxUpPct": 14.2,
+        "maxDownPct": -5.3,
+        "broke": true,
+        "r": -1,
+        "qqqPct": -1.6
       }
     },
     "up1w": false,
-    "up2w": null,
+    "up2w": true,
     "up1m": null
   },
   "FROG|121.85": {
@@ -5177,10 +5609,18 @@
         "broke": false,
         "r": null,
         "qqqPct": 0.5
+      },
+      "10": {
+        "retPct": -7,
+        "maxUpPct": 10,
+        "maxDownPct": -9.1,
+        "broke": false,
+        "r": null,
+        "qqqPct": -1.6
       }
     },
     "up1w": true,
-    "up2w": null,
+    "up2w": false,
     "up1m": null
   },
   "PVLA|179.95": {
@@ -5221,10 +5661,18 @@
         "broke": false,
         "r": null,
         "qqqPct": 0.5
+      },
+      "10": {
+        "retPct": 0.2,
+        "maxUpPct": 5.2,
+        "maxDownPct": -6.9,
+        "broke": false,
+        "r": null,
+        "qqqPct": -1.6
       }
     },
     "up1w": true,
-    "up2w": null,
+    "up2w": true,
     "up1m": null
   },
   "RHLD|165.16": {
@@ -5265,10 +5713,18 @@
         "broke": true,
         "r": 0,
         "qqqPct": 0.5
+      },
+      "10": {
+        "retPct": 14.2,
+        "maxUpPct": 16.5,
+        "maxDownPct": 0.2,
+        "broke": true,
+        "r": 0.02,
+        "qqqPct": -1.6
       }
     },
     "up1w": true,
-    "up2w": null,
+    "up2w": true,
     "up1m": null
   },
   "THC|301.44": {
@@ -5309,10 +5765,18 @@
         "broke": false,
         "r": null,
         "qqqPct": 0.5
+      },
+      "10": {
+        "retPct": -1,
+        "maxUpPct": 0.9,
+        "maxDownPct": -7.3,
+        "broke": false,
+        "r": null,
+        "qqqPct": -1.6
       }
     },
     "up1w": false,
-    "up2w": null,
+    "up2w": true,
     "up1m": null
   },
   "VEON|89": {
@@ -5353,10 +5817,18 @@
         "broke": false,
         "r": null,
         "qqqPct": 0.5
+      },
+      "10": {
+        "retPct": -8.1,
+        "maxUpPct": 1,
+        "maxDownPct": -10.6,
+        "broke": false,
+        "r": null,
+        "qqqPct": -1.6
       }
     },
     "up1w": false,
-    "up2w": null,
+    "up2w": false,
     "up1m": null
   },
   "MGRT|155.86": {
@@ -5397,10 +5869,18 @@
         "broke": true,
         "r": -1,
         "qqqPct": 0.5
+      },
+      "10": {
+        "retPct": 10.2,
+        "maxUpPct": 10.2,
+        "maxDownPct": -18.2,
+        "broke": true,
+        "r": -1,
+        "qqqPct": -1.6
       }
     },
     "up1w": false,
-    "up2w": null,
+    "up2w": true,
     "up1m": null
   },
   "TPC|101.99": {
@@ -5433,9 +5913,26 @@
         "regime": "red"
       }
     },
-    "out": {},
-    "up1w": null,
-    "up2w": null,
+    "out": {
+      "5": {
+        "retPct": 4.6,
+        "maxUpPct": 5.6,
+        "maxDownPct": 0.2,
+        "broke": false,
+        "r": null,
+        "qqqPct": -2.1
+      },
+      "10": {
+        "retPct": 2.1,
+        "maxUpPct": 6.8,
+        "maxDownPct": 0.2,
+        "broke": false,
+        "r": null,
+        "qqqPct": -4
+      }
+    },
+    "up1w": true,
+    "up2w": true,
     "up1m": null
   },
   "WING|179.09": {
@@ -5468,9 +5965,26 @@
         "regime": "red"
       }
     },
-    "out": {},
-    "up1w": null,
-    "up2w": null,
+    "out": {
+      "5": {
+        "retPct": -4.4,
+        "maxUpPct": 4.7,
+        "maxDownPct": -5,
+        "broke": false,
+        "r": null,
+        "qqqPct": -2.1
+      },
+      "10": {
+        "retPct": -5.2,
+        "maxUpPct": 4.7,
+        "maxDownPct": -8.6,
+        "broke": false,
+        "r": null,
+        "qqqPct": -4
+      }
+    },
+    "up1w": false,
+    "up2w": false,
     "up1m": null
   },
   "QLYS|235.55": {
@@ -5503,9 +6017,26 @@
         "regime": "red"
       }
     },
-    "out": {},
-    "up1w": null,
-    "up2w": null,
+    "out": {
+      "5": {
+        "retPct": 10.3,
+        "maxUpPct": 18.4,
+        "maxDownPct": -4,
+        "broke": true,
+        "r": -0.48,
+        "qqqPct": -2.1
+      },
+      "10": {
+        "retPct": 10.4,
+        "maxUpPct": 21.6,
+        "maxDownPct": -4,
+        "broke": true,
+        "r": -0.47,
+        "qqqPct": -4
+      }
+    },
+    "up1w": true,
+    "up2w": true,
     "up1m": null
   },
   "ZS|267.87": {
@@ -5538,9 +6069,26 @@
         "regime": "red"
       }
     },
-    "out": {},
-    "up1w": null,
-    "up2w": null,
+    "out": {
+      "5": {
+        "retPct": 5.1,
+        "maxUpPct": 18.9,
+        "maxDownPct": -5.5,
+        "broke": true,
+        "r": -0.56,
+        "qqqPct": -2.1
+      },
+      "10": {
+        "retPct": -2.6,
+        "maxUpPct": 18.9,
+        "maxDownPct": -5.5,
+        "broke": true,
+        "r": -0.95,
+        "qqqPct": -4
+      }
+    },
+    "up1w": true,
+    "up2w": true,
     "up1m": null
   },
   "TTWO|237.41": {
@@ -5573,9 +6121,26 @@
         "regime": "red"
       }
     },
-    "out": {},
-    "up1w": null,
-    "up2w": null,
+    "out": {
+      "5": {
+        "retPct": -2.3,
+        "maxUpPct": 2.9,
+        "maxDownPct": -4.8,
+        "broke": true,
+        "r": null,
+        "qqqPct": -2.1
+      },
+      "10": {
+        "retPct": -11.6,
+        "maxUpPct": 3,
+        "maxDownPct": -11.7,
+        "broke": true,
+        "r": null,
+        "qqqPct": -4
+      }
+    },
+    "up1w": false,
+    "up2w": false,
     "up1m": null
   },
   "MNPR|85.49": {
@@ -5608,9 +6173,26 @@
         "regime": "red"
       }
     },
-    "out": {},
-    "up1w": null,
-    "up2w": null,
+    "out": {
+      "5": {
+        "retPct": -2,
+        "maxUpPct": 2.3,
+        "maxDownPct": -6.2,
+        "broke": true,
+        "r": null,
+        "qqqPct": -2.1
+      },
+      "10": {
+        "retPct": -7.7,
+        "maxUpPct": 2.3,
+        "maxDownPct": -9.9,
+        "broke": true,
+        "r": null,
+        "qqqPct": -4
+      }
+    },
+    "up1w": true,
+    "up2w": false,
     "up1m": null
   },
   "SLGL|79.5": {
@@ -5643,9 +6225,26 @@
         "regime": "red"
       }
     },
-    "out": {},
-    "up1w": null,
-    "up2w": null,
+    "out": {
+      "5": {
+        "retPct": 10.2,
+        "maxUpPct": 47.8,
+        "maxDownPct": -2.5,
+        "broke": true,
+        "r": null,
+        "qqqPct": -2.1
+      },
+      "10": {
+        "retPct": 9.5,
+        "maxUpPct": 47.8,
+        "maxDownPct": -2.5,
+        "broke": true,
+        "r": null,
+        "qqqPct": -4
+      }
+    },
+    "up1w": true,
+    "up2w": true,
     "up1m": null
   },
   "UI|699.5": {
@@ -5678,9 +6277,26 @@
         "regime": "red"
       }
     },
-    "out": {},
-    "up1w": null,
-    "up2w": null,
+    "out": {
+      "5": {
+        "retPct": 2.4,
+        "maxUpPct": 5.7,
+        "maxDownPct": -1.9,
+        "broke": true,
+        "r": null,
+        "qqqPct": -3
+      },
+      "10": {
+        "retPct": -0.1,
+        "maxUpPct": 5.7,
+        "maxDownPct": -1.9,
+        "broke": true,
+        "r": null,
+        "qqqPct": -6.5
+      }
+    },
+    "up1w": true,
+    "up2w": true,
     "up1m": null
   },
   "ATEX|91.98": {
@@ -5713,9 +6329,26 @@
         "regime": "red"
       }
     },
-    "out": {},
-    "up1w": null,
-    "up2w": null,
+    "out": {
+      "5": {
+        "retPct": 5.5,
+        "maxUpPct": 10.4,
+        "maxDownPct": -1,
+        "broke": true,
+        "r": null,
+        "qqqPct": -3
+      },
+      "10": {
+        "retPct": -1.6,
+        "maxUpPct": 10.4,
+        "maxDownPct": -23.1,
+        "broke": true,
+        "r": null,
+        "qqqPct": -6.5
+      }
+    },
+    "up1w": true,
+    "up2w": true,
     "up1m": null
   },
   "HNGE|126.4": {
@@ -5748,9 +6381,26 @@
         "regime": "red"
       }
     },
-    "out": {},
-    "up1w": null,
-    "up2w": null,
+    "out": {
+      "5": {
+        "retPct": 1.7,
+        "maxUpPct": 4.7,
+        "maxDownPct": -3.3,
+        "broke": false,
+        "r": null,
+        "qqqPct": -1.9
+      },
+      "10": {
+        "retPct": 2.8,
+        "maxUpPct": 5.9,
+        "maxDownPct": -3.7,
+        "broke": false,
+        "r": null,
+        "qqqPct": -4.1
+      }
+    },
+    "up1w": true,
+    "up2w": true,
     "up1m": null
   },
   "NET|363.21": {
@@ -5783,9 +6433,26 @@
         "regime": "red"
       }
     },
-    "out": {},
-    "up1w": null,
-    "up2w": null,
+    "out": {
+      "5": {
+        "retPct": 5.9,
+        "maxUpPct": 17.9,
+        "maxDownPct": 5.2,
+        "broke": true,
+        "r": -0.74,
+        "qqqPct": -1.9
+      },
+      "10": {
+        "retPct": 5.6,
+        "maxUpPct": 17.9,
+        "maxDownPct": -8,
+        "broke": true,
+        "r": -1,
+        "qqqPct": -4.1
+      }
+    },
+    "up1w": true,
+    "up2w": true,
     "up1m": null
   },
   "MRNA|280.8": {
@@ -5818,9 +6485,26 @@
         "regime": "red"
       }
     },
-    "out": {},
-    "up1w": null,
-    "up2w": null,
+    "out": {
+      "5": {
+        "retPct": -0.9,
+        "maxUpPct": 7.4,
+        "maxDownPct": -7.1,
+        "broke": false,
+        "r": null,
+        "qqqPct": -1.9
+      },
+      "10": {
+        "retPct": -12.6,
+        "maxUpPct": 7.4,
+        "maxDownPct": -17.5,
+        "broke": false,
+        "r": null,
+        "qqqPct": -4.1
+      }
+    },
+    "up1w": true,
+    "up2w": false,
     "up1m": null
   },
   "KYMR|180": {
@@ -5853,9 +6537,26 @@
         "regime": "red"
       }
     },
-    "out": {},
-    "up1w": null,
-    "up2w": null,
+    "out": {
+      "5": {
+        "retPct": -7.7,
+        "maxUpPct": 2.3,
+        "maxDownPct": -8.7,
+        "broke": false,
+        "r": null,
+        "qqqPct": -1.9
+      },
+      "10": {
+        "retPct": -12.9,
+        "maxUpPct": 2.3,
+        "maxDownPct": -15.2,
+        "broke": false,
+        "r": null,
+        "qqqPct": -4.1
+      }
+    },
+    "up1w": false,
+    "up2w": false,
     "up1m": null
   },
   "DLTR|156.99": {
@@ -5888,9 +6589,26 @@
         "regime": "red"
       }
     },
-    "out": {},
-    "up1w": null,
-    "up2w": null,
+    "out": {
+      "5": {
+        "retPct": -1.3,
+        "maxUpPct": 5.5,
+        "maxDownPct": -3,
+        "broke": false,
+        "r": null,
+        "qqqPct": -1.9
+      },
+      "10": {
+        "retPct": -0.7,
+        "maxUpPct": 5.5,
+        "maxDownPct": -4.8,
+        "broke": false,
+        "r": null,
+        "qqqPct": -4.1
+      }
+    },
+    "up1w": true,
+    "up2w": true,
     "up1m": null
   },
   "SEI|79.31": {
@@ -5923,9 +6641,26 @@
         "regime": "red"
       }
     },
-    "out": {},
-    "up1w": null,
-    "up2w": null,
+    "out": {
+      "5": {
+        "retPct": -14.3,
+        "maxUpPct": -1.6,
+        "maxDownPct": -15.4,
+        "broke": false,
+        "r": null,
+        "qqqPct": -5.9
+      },
+      "10": {
+        "retPct": -8.1,
+        "maxUpPct": -1.6,
+        "maxDownPct": -20.9,
+        "broke": false,
+        "r": null,
+        "qqqPct": -0.7
+      }
+    },
+    "up1w": false,
+    "up2w": false,
     "up1m": null
   },
   "LSCC|133.39": {
@@ -5958,9 +6693,26 @@
         "regime": "red"
       }
     },
-    "out": {},
-    "up1w": null,
-    "up2w": null,
+    "out": {
+      "5": {
+        "retPct": -5,
+        "maxUpPct": 3.2,
+        "maxDownPct": -6.2,
+        "broke": true,
+        "r": null,
+        "qqqPct": -5.9
+      },
+      "10": {
+        "retPct": 26,
+        "maxUpPct": 28.5,
+        "maxDownPct": -6.2,
+        "broke": true,
+        "r": null,
+        "qqqPct": -0.7
+      }
+    },
+    "up1w": true,
+    "up2w": true,
     "up1m": null
   },
   "PANW|421.48": {
@@ -5993,9 +6745,26 @@
         "regime": "red"
       }
     },
-    "out": {},
-    "up1w": null,
-    "up2w": null,
+    "out": {
+      "5": {
+        "retPct": -4.9,
+        "maxUpPct": 4.2,
+        "maxDownPct": -5.3,
+        "broke": true,
+        "r": null,
+        "qqqPct": -5.9
+      },
+      "10": {
+        "retPct": 0.9,
+        "maxUpPct": 4.2,
+        "maxDownPct": -9,
+        "broke": true,
+        "r": null,
+        "qqqPct": -0.7
+      }
+    },
+    "up1w": true,
+    "up2w": true,
     "up1m": null
   },
   "PVH|98.16": {
@@ -6028,9 +6797,26 @@
         "regime": "red"
       }
     },
-    "out": {},
-    "up1w": null,
-    "up2w": null,
+    "out": {
+      "5": {
+        "retPct": -6.3,
+        "maxUpPct": 0.5,
+        "maxDownPct": -7.8,
+        "broke": false,
+        "r": null,
+        "qqqPct": -5.9
+      },
+      "10": {
+        "retPct": -10.6,
+        "maxUpPct": 0.5,
+        "maxDownPct": -12.7,
+        "broke": false,
+        "r": null,
+        "qqqPct": -0.7
+      }
+    },
+    "up1w": false,
+    "up2w": false,
     "up1m": null
   },
   "BMI|171.29": {
@@ -6063,9 +6849,26 @@
         "regime": "red"
       }
     },
-    "out": {},
-    "up1w": null,
-    "up2w": null,
+    "out": {
+      "5": {
+        "retPct": -4,
+        "maxUpPct": 0.5,
+        "maxDownPct": -6.3,
+        "broke": false,
+        "r": null,
+        "qqqPct": -2.1
+      },
+      "10": {
+        "retPct": -4.2,
+        "maxUpPct": 0.5,
+        "maxDownPct": -9.2,
+        "broke": false,
+        "r": null,
+        "qqqPct": 3.6
+      }
+    },
+    "up1w": false,
+    "up2w": false,
     "up1m": null
   },
   "CHTR|156.56": {
@@ -6098,9 +6901,26 @@
         "regime": "red"
       }
     },
-    "out": {},
-    "up1w": null,
-    "up2w": null,
+    "out": {
+      "5": {
+        "retPct": 16.9,
+        "maxUpPct": 22.7,
+        "maxDownPct": -2.2,
+        "broke": true,
+        "r": 1.28,
+        "qqqPct": -2.1
+      },
+      "10": {
+        "retPct": 22.4,
+        "maxUpPct": 24.2,
+        "maxDownPct": -2.2,
+        "broke": true,
+        "r": 1.94,
+        "qqqPct": 3.6
+      }
+    },
+    "up1w": true,
+    "up2w": true,
     "up1m": null
   },
   "ACN|271.76": {
@@ -6133,9 +6953,26 @@
         "regime": "red"
       }
     },
-    "out": {},
-    "up1w": null,
-    "up2w": null,
+    "out": {
+      "5": {
+        "retPct": -6.9,
+        "maxUpPct": 2.8,
+        "maxDownPct": -9.2,
+        "broke": false,
+        "r": null,
+        "qqqPct": -2.1
+      },
+      "10": {
+        "retPct": -13.4,
+        "maxUpPct": 2.8,
+        "maxDownPct": -17.9,
+        "broke": false,
+        "r": null,
+        "qqqPct": 3.6
+      }
+    },
+    "up1w": false,
+    "up2w": false,
     "up1m": null
   },
   "LB|89.7": {
@@ -6168,9 +7005,26 @@
         "regime": "red"
       }
     },
-    "out": {},
-    "up1w": null,
-    "up2w": null,
+    "out": {
+      "5": {
+        "retPct": -13.7,
+        "maxUpPct": 4.1,
+        "maxDownPct": -14.5,
+        "broke": false,
+        "r": null,
+        "qqqPct": -2.1
+      },
+      "10": {
+        "retPct": -9.2,
+        "maxUpPct": 4.1,
+        "maxDownPct": -18.3,
+        "broke": false,
+        "r": null,
+        "qqqPct": 3.6
+      }
+    },
+    "up1w": false,
+    "up2w": false,
     "up1m": null
   },
   "DOCU|85.9": {
@@ -6203,9 +7057,26 @@
         "regime": "red"
       }
     },
-    "out": {},
-    "up1w": null,
-    "up2w": null,
+    "out": {
+      "5": {
+        "retPct": -7.2,
+        "maxUpPct": 5.6,
+        "maxDownPct": -7.4,
+        "broke": true,
+        "r": null,
+        "qqqPct": -2.1
+      },
+      "10": {
+        "retPct": -8.7,
+        "maxUpPct": 5.6,
+        "maxDownPct": -11.9,
+        "broke": true,
+        "r": null,
+        "qqqPct": 3.6
+      }
+    },
+    "up1w": false,
+    "up2w": false,
     "up1m": null
   },
   "SAIC|155.11": {
@@ -6238,9 +7109,26 @@
         "regime": "red"
       }
     },
-    "out": {},
-    "up1w": null,
-    "up2w": null,
+    "out": {
+      "5": {
+        "retPct": -5.7,
+        "maxUpPct": 3.1,
+        "maxDownPct": -6,
+        "broke": true,
+        "r": null,
+        "qqqPct": -2.1
+      },
+      "10": {
+        "retPct": -10.2,
+        "maxUpPct": 3.1,
+        "maxDownPct": -15.6,
+        "broke": true,
+        "r": null,
+        "qqqPct": 3.6
+      }
+    },
+    "up1w": false,
+    "up2w": false,
     "up1m": null
   },
   "BAH|91.34": {
@@ -6269,6 +7157,1436 @@
         "extensionAdr": 3.7,
         "adrPct": 3.6,
         "dollarVol20M": 171.1,
+        "earningsSoon": false,
+        "regime": "red"
+      }
+    },
+    "out": {
+      "5": {
+        "retPct": 4.9,
+        "maxUpPct": 9.9,
+        "maxDownPct": 1.1,
+        "broke": true,
+        "r": null,
+        "qqqPct": -2.1
+      },
+      "10": {
+        "retPct": 4.5,
+        "maxUpPct": 9.9,
+        "maxDownPct": -2.6,
+        "broke": true,
+        "r": null,
+        "qqqPct": 3.6
+      }
+    },
+    "up1w": true,
+    "up2w": true,
+    "up1m": null
+  },
+  "MIRM|111.82": {
+    "ticker": "MIRM",
+    "pivot": 111.82,
+    "sessionDate": "2026-12-07",
+    "setup": "pre",
+    "kind": "막힘: 시장 빨간불 — 신규 매수 중단",
+    "grade": "C",
+    "regime": "red",
+    "fit": {
+      "v": 1,
+      "at": "2026-12-08",
+      "in": {
+        "state": "pre",
+        "priorMovePct": 43.8,
+        "baseWeeks": 1.6,
+        "depthPct": 11.2,
+        "higherLows": 1,
+        "contraction": 1.3,
+        "closeRange10Adr": 2.6,
+        "surf10Adr": 0.3,
+        "surf20Adr": 1.9,
+        "slope20Pct": 4.3,
+        "distToPivotAdr": -0.7,
+        "extensionAdr": 0.3,
+        "adrPct": 3.9,
+        "dollarVol20M": 66,
+        "earningsSoon": false,
+        "regime": "red"
+      }
+    },
+    "out": {
+      "5": {
+        "retPct": -1.1,
+        "maxUpPct": 2.4,
+        "maxDownPct": -2.2,
+        "broke": false,
+        "r": null,
+        "qqqPct": -1.9
+      }
+    },
+    "up1w": true,
+    "up2w": null,
+    "up1m": null
+  },
+  "TMDX|99": {
+    "ticker": "TMDX",
+    "pivot": 99,
+    "sessionDate": "2026-12-08",
+    "setup": "pre",
+    "kind": "막힘: 시장 빨간불 — 신규 매수 중단",
+    "grade": "B",
+    "regime": "red",
+    "fit": {
+      "v": 1,
+      "at": "2026-12-09",
+      "in": {
+        "state": "pre",
+        "priorMovePct": 53.2,
+        "baseWeeks": 2,
+        "depthPct": 11.2,
+        "higherLows": 1,
+        "contraction": 0.8,
+        "closeRange10Adr": 1.1,
+        "surf10Adr": -0.4,
+        "surf20Adr": 0,
+        "slope20Pct": 4.9,
+        "distToPivotAdr": -1.1,
+        "extensionAdr": -0.4,
+        "adrPct": 4.9,
+        "dollarVol20M": 79.5,
+        "earningsSoon": false,
+        "regime": "red"
+      }
+    },
+    "out": {
+      "5": {
+        "retPct": 0.1,
+        "maxUpPct": 2.8,
+        "maxDownPct": -9.4,
+        "broke": false,
+        "r": null,
+        "qqqPct": -3.6
+      }
+    },
+    "up1w": true,
+    "up2w": null,
+    "up1m": null
+  },
+  "ANF|193.48": {
+    "ticker": "ANF",
+    "pivot": 193.48,
+    "sessionDate": "2026-12-08",
+    "setup": "pre",
+    "kind": "막힘: 시장 빨간불 — 신규 매수 중단",
+    "grade": "B",
+    "regime": "red",
+    "fit": {
+      "v": 1,
+      "at": "2026-12-09",
+      "in": {
+        "state": "pre",
+        "priorMovePct": 47.9,
+        "baseWeeks": 1.6,
+        "depthPct": 15,
+        "higherLows": 1,
+        "contraction": 1.4,
+        "closeRange10Adr": 2.3,
+        "surf10Adr": -0.2,
+        "surf20Adr": 1.6,
+        "slope20Pct": 3.8,
+        "distToPivotAdr": -1.3,
+        "extensionAdr": -0.2,
+        "adrPct": 5.6,
+        "dollarVol20M": 243.9,
+        "earningsSoon": false,
+        "regime": "red"
+      }
+    },
+    "out": {
+      "5": {
+        "retPct": -2.7,
+        "maxUpPct": 3.2,
+        "maxDownPct": -5,
+        "broke": false,
+        "r": null,
+        "qqqPct": -3.6
+      }
+    },
+    "up1w": true,
+    "up2w": null,
+    "up1m": null
+  },
+  "FTNT|197.13": {
+    "ticker": "FTNT",
+    "pivot": 197.13,
+    "sessionDate": "2026-12-08",
+    "setup": "pre",
+    "kind": "막힘: 시장 빨간불 — 신규 매수 중단",
+    "grade": "C",
+    "regime": "red",
+    "fit": {
+      "v": 1,
+      "at": "2026-12-09",
+      "in": {
+        "state": "pre",
+        "priorMovePct": 37.1,
+        "baseWeeks": 8,
+        "depthPct": 39.8,
+        "higherLows": 1,
+        "contraction": 1.5,
+        "closeRange10Adr": 5.2,
+        "surf10Adr": 3.1,
+        "surf20Adr": 4.4,
+        "slope20Pct": 8.6,
+        "distToPivotAdr": -1.2,
+        "extensionAdr": 3.1,
+        "adrPct": 5.4,
+        "dollarVol20M": 843.6,
+        "earningsSoon": false,
+        "regime": "red"
+      }
+    },
+    "out": {
+      "5": {
+        "retPct": -7,
+        "maxUpPct": -1.4,
+        "maxDownPct": -10.3,
+        "broke": false,
+        "r": null,
+        "qqqPct": -3.6
+      }
+    },
+    "up1w": false,
+    "up2w": null,
+    "up1m": null
+  },
+  "MOD|185.5": {
+    "ticker": "MOD",
+    "pivot": 185.5,
+    "sessionDate": "2026-12-08",
+    "setup": "post",
+    "kind": "이미 돌파",
+    "grade": "C",
+    "regime": "red",
+    "fit": {
+      "v": 1,
+      "at": "2026-12-09",
+      "in": {
+        "state": "post",
+        "priorMovePct": 9,
+        "baseWeeks": 7.8,
+        "depthPct": 52.6,
+        "higherLows": 1,
+        "contraction": 0.9,
+        "closeRange10Adr": 2.4,
+        "surf10Adr": 0.3,
+        "surf20Adr": 1.4,
+        "slope20Pct": 6.3,
+        "distToPivotAdr": 1.4,
+        "extensionAdr": 3.5,
+        "adrPct": 7.3,
+        "dollarVol20M": 432.5,
+        "earningsSoon": false,
+        "regime": "red"
+      }
+    },
+    "out": {
+      "5": {
+        "retPct": 23.8,
+        "maxUpPct": 24.3,
+        "maxDownPct": 22.7,
+        "broke": true,
+        "r": null,
+        "qqqPct": -3.6
+      }
+    },
+    "up1w": true,
+    "up2w": null,
+    "up1m": null
+  },
+  "INSM|171.31": {
+    "ticker": "INSM",
+    "pivot": 171.31,
+    "sessionDate": "2026-12-09",
+    "setup": "pre",
+    "kind": "막힘: 시장 빨간불 — 신규 매수 중단",
+    "grade": "A",
+    "regime": "red",
+    "fit": {
+      "v": 1,
+      "at": "2026-12-10",
+      "in": {
+        "state": "pre",
+        "priorMovePct": 84.9,
+        "baseWeeks": 2,
+        "depthPct": 0.7,
+        "higherLows": 1,
+        "contraction": 0.1,
+        "closeRange10Adr": 0.1,
+        "surf10Adr": 0,
+        "surf20Adr": 3.6,
+        "slope20Pct": 10.3,
+        "distToPivotAdr": -0.2,
+        "extensionAdr": 0,
+        "adrPct": 3,
+        "dollarVol20M": 1767.6,
+        "earningsSoon": false,
+        "regime": "red"
+      }
+    },
+    "out": {
+      "5": {
+        "retPct": -0.2,
+        "maxUpPct": 0.3,
+        "maxDownPct": -0.2,
+        "broke": false,
+        "r": null,
+        "qqqPct": -2.3
+      }
+    },
+    "up1w": true,
+    "up2w": null,
+    "up1m": null
+  },
+  "PNRG|257.13": {
+    "ticker": "PNRG",
+    "pivot": 257.13,
+    "sessionDate": "2026-12-09",
+    "setup": "pre",
+    "kind": "막힘: 시장 빨간불 — 신규 매수 중단",
+    "grade": "B",
+    "regime": "red",
+    "fit": {
+      "v": 1,
+      "at": "2026-12-10",
+      "in": {
+        "state": "pre",
+        "priorMovePct": 42.6,
+        "baseWeeks": 1.6,
+        "depthPct": 10.4,
+        "higherLows": 1,
+        "contraction": 0.9,
+        "closeRange10Adr": 2.1,
+        "surf10Adr": 0.7,
+        "surf20Adr": 2.2,
+        "slope20Pct": 6.9,
+        "distToPivotAdr": -0.8,
+        "extensionAdr": 0.7,
+        "adrPct": 4.4,
+        "dollarVol20M": 16.9,
+        "earningsSoon": false,
+        "regime": "red"
+      }
+    },
+    "out": {
+      "5": {
+        "retPct": -10.1,
+        "maxUpPct": 1.1,
+        "maxDownPct": -10.1,
+        "broke": false,
+        "r": null,
+        "qqqPct": -2.3
+      }
+    },
+    "up1w": false,
+    "up2w": null,
+    "up1m": null
+  },
+  "PRAX|408.74": {
+    "ticker": "PRAX",
+    "pivot": 408.74,
+    "sessionDate": "2026-12-09",
+    "setup": "pre",
+    "kind": "막힘: 시장 빨간불 — 신규 매수 중단",
+    "grade": "B",
+    "regime": "red",
+    "fit": {
+      "v": 1,
+      "at": "2026-12-10",
+      "in": {
+        "state": "pre",
+        "priorMovePct": 72.6,
+        "baseWeeks": 1.6,
+        "depthPct": 15,
+        "higherLows": 1,
+        "contraction": 1.1,
+        "closeRange10Adr": 2.4,
+        "surf10Adr": -0.2,
+        "surf20Adr": 1.1,
+        "slope20Pct": 6.4,
+        "distToPivotAdr": -1.4,
+        "extensionAdr": -0.2,
+        "adrPct": 6.1,
+        "dollarVol20M": 221.6,
+        "earningsSoon": false,
+        "regime": "red"
+      }
+    },
+    "out": {
+      "5": {
+        "retPct": -4.9,
+        "maxUpPct": 5.6,
+        "maxDownPct": -13.8,
+        "broke": false,
+        "r": null,
+        "qqqPct": -2.3
+      }
+    },
+    "up1w": false,
+    "up2w": null,
+    "up1m": null
+  },
+  "LB|87.85": {
+    "ticker": "LB",
+    "pivot": 87.85,
+    "sessionDate": "2026-12-09",
+    "setup": "pre",
+    "kind": "막힘: 시장 빨간불 — 신규 매수 중단",
+    "grade": "C",
+    "regime": "red",
+    "fit": {
+      "v": 1,
+      "at": "2026-12-10",
+      "in": {
+        "state": "pre",
+        "priorMovePct": 20.9,
+        "baseWeeks": 7.8,
+        "depthPct": 30.3,
+        "higherLows": 1,
+        "contraction": 1.1,
+        "closeRange10Adr": 2.2,
+        "surf10Adr": 0.4,
+        "surf20Adr": 1.4,
+        "slope20Pct": 5.6,
+        "distToPivotAdr": -1.4,
+        "extensionAdr": 0.4,
+        "adrPct": 5.2,
+        "dollarVol20M": 44,
+        "earningsSoon": false,
+        "regime": "red"
+      }
+    },
+    "out": {
+      "5": {
+        "retPct": -11.4,
+        "maxUpPct": -0.3,
+        "maxDownPct": -15.8,
+        "broke": false,
+        "r": null,
+        "qqqPct": -2.3
+      }
+    },
+    "up1w": false,
+    "up2w": null,
+    "up1m": null
+  },
+  "FTNT|189.39": {
+    "ticker": "FTNT",
+    "pivot": 189.39,
+    "sessionDate": "2026-12-09",
+    "setup": "pre",
+    "kind": "막힘: 시장 빨간불 — 신규 매수 중단",
+    "grade": "C",
+    "regime": "red",
+    "fit": {
+      "v": 1,
+      "at": "2026-12-10",
+      "in": {
+        "state": "pre",
+        "priorMovePct": 31.7,
+        "baseWeeks": 7.8,
+        "depthPct": 37.4,
+        "higherLows": 1,
+        "contraction": 1.6,
+        "closeRange10Adr": 5.3,
+        "surf10Adr": 1.9,
+        "surf20Adr": 3.4,
+        "slope20Pct": 9.8,
+        "distToPivotAdr": -1.3,
+        "extensionAdr": 1.9,
+        "adrPct": 5.4,
+        "dollarVol20M": 868,
+        "earningsSoon": false,
+        "regime": "red"
+      }
+    },
+    "out": {
+      "5": {
+        "retPct": -1,
+        "maxUpPct": 3.5,
+        "maxDownPct": -5.9,
+        "broke": false,
+        "r": null,
+        "qqqPct": -2.3
+      }
+    },
+    "up1w": true,
+    "up2w": null,
+    "up1m": null
+  },
+  "KOD|123": {
+    "ticker": "KOD",
+    "pivot": 123,
+    "sessionDate": "2026-12-11",
+    "setup": "pre",
+    "kind": "관심(매수 대상)",
+    "grade": "A",
+    "regime": "yellow",
+    "fit": {
+      "v": 1,
+      "at": "2026-12-12",
+      "in": {
+        "state": "pre",
+        "priorMovePct": 312.6,
+        "baseWeeks": 2.6,
+        "depthPct": 18.7,
+        "higherLows": 1,
+        "contraction": 0.8,
+        "closeRange10Adr": 1,
+        "surf10Adr": 0.1,
+        "surf20Adr": 1.1,
+        "slope20Pct": 2.2,
+        "distToPivotAdr": -0.6,
+        "extensionAdr": 0.1,
+        "adrPct": 6,
+        "dollarVol20M": 86.4,
+        "earningsSoon": false,
+        "regime": "yellow"
+      }
+    },
+    "out": {
+      "5": {
+        "retPct": 2,
+        "maxUpPct": 23.4,
+        "maxDownPct": -1.7,
+        "broke": true,
+        "r": -0.28,
+        "qqqPct": 5.8
+      }
+    },
+    "up1w": false,
+    "up2w": null,
+    "up1m": null
+  },
+  "UI|762.12": {
+    "ticker": "UI",
+    "pivot": 762.12,
+    "sessionDate": "2026-12-11",
+    "setup": "pre",
+    "kind": "관심(매수 대상)",
+    "grade": "B",
+    "regime": "yellow",
+    "fit": {
+      "v": 1,
+      "at": "2026-12-12",
+      "in": {
+        "state": "pre",
+        "priorMovePct": 52.4,
+        "baseWeeks": 1.6,
+        "depthPct": 11.4,
+        "higherLows": 1,
+        "contraction": 0.8,
+        "closeRange10Adr": 2.5,
+        "surf10Adr": 0,
+        "surf20Adr": 1.1,
+        "slope20Pct": 2.6,
+        "distToPivotAdr": -0.9,
+        "extensionAdr": 0,
+        "adrPct": 4.8,
+        "dollarVol20M": 57.4,
+        "earningsSoon": false,
+        "regime": "yellow"
+      }
+    },
+    "out": {
+      "5": {
+        "retPct": 10.4,
+        "maxUpPct": 11.7,
+        "maxDownPct": -2,
+        "broke": true,
+        "r": 0.32,
+        "qqqPct": 5.8
+      }
+    },
+    "up1w": true,
+    "up2w": null,
+    "up1m": null
+  },
+  "LSCC|155.74": {
+    "ticker": "LSCC",
+    "pivot": 155.74,
+    "sessionDate": "2026-12-11",
+    "setup": "pre",
+    "kind": "그림자(등급 C)",
+    "grade": "C",
+    "regime": "yellow",
+    "fit": {
+      "v": 1,
+      "at": "2026-12-12",
+      "in": {
+        "state": "pre",
+        "priorMovePct": 73.1,
+        "baseWeeks": 1.2,
+        "depthPct": 13.3,
+        "higherLows": 1,
+        "contraction": 1.4,
+        "closeRange10Adr": 2.9,
+        "surf10Adr": 1.2,
+        "surf20Adr": 2.4,
+        "slope20Pct": 5.8,
+        "distToPivotAdr": -0.5,
+        "extensionAdr": 1.2,
+        "adrPct": 7.9,
+        "dollarVol20M": 483.9,
+        "earningsSoon": false,
+        "regime": "yellow"
+      }
+    },
+    "out": {
+      "5": {
+        "retPct": 24.2,
+        "maxUpPct": 27.6,
+        "maxDownPct": 0.1,
+        "broke": true,
+        "r": 2.1,
+        "qqqPct": 5.8
+      }
+    },
+    "up1w": true,
+    "up2w": null,
+    "up1m": null
+  },
+  "PVH|100.6": {
+    "ticker": "PVH",
+    "pivot": 100.6,
+    "sessionDate": "2026-12-11",
+    "setup": "pre",
+    "kind": "그림자(등급 C)",
+    "grade": "C",
+    "regime": "yellow",
+    "fit": {
+      "v": 1,
+      "at": "2026-12-12",
+      "in": {
+        "state": "pre",
+        "priorMovePct": 48.8,
+        "baseWeeks": 4.6,
+        "depthPct": 11.1,
+        "higherLows": 0,
+        "contraction": 1.2,
+        "closeRange10Adr": 1.5,
+        "surf10Adr": -0.4,
+        "surf20Adr": -0.3,
+        "slope20Pct": 0.7,
+        "distToPivotAdr": -1.4,
+        "extensionAdr": -0.4,
+        "adrPct": 4.5,
+        "dollarVol20M": 83.2,
+        "earningsSoon": false,
+        "regime": "yellow"
+      }
+    },
+    "out": {
+      "5": {
+        "retPct": -0.9,
+        "maxUpPct": 2.5,
+        "maxDownPct": -7.3,
+        "broke": false,
+        "r": null,
+        "qqqPct": 5.8
+      }
+    },
+    "up1w": false,
+    "up2w": null,
+    "up1m": null
+  },
+  "TRNS|113.23": {
+    "ticker": "TRNS",
+    "pivot": 113.23,
+    "sessionDate": "2026-12-11",
+    "setup": "pre",
+    "kind": "막힘: 거래대금 12.5M — 기준 미달",
+    "grade": "B",
+    "regime": "yellow",
+    "fit": {
+      "v": 1,
+      "at": "2026-12-12",
+      "in": {
+        "state": "pre",
+        "priorMovePct": 42.8,
+        "baseWeeks": 1.8,
+        "depthPct": 9.9,
+        "higherLows": 1,
+        "contraction": 1,
+        "closeRange10Adr": 1.7,
+        "surf10Adr": -0.3,
+        "surf20Adr": 0.7,
+        "slope20Pct": 0.2,
+        "distToPivotAdr": -1.5,
+        "extensionAdr": -0.3,
+        "adrPct": 4.1,
+        "dollarVol20M": 12.5,
+        "earningsSoon": false,
+        "regime": "yellow"
+      }
+    },
+    "out": {
+      "5": {
+        "retPct": 1.7,
+        "maxUpPct": 2.1,
+        "maxDownPct": -6.6,
+        "broke": false,
+        "r": null,
+        "qqqPct": 5.8
+      }
+    },
+    "up1w": false,
+    "up2w": null,
+    "up1m": null
+  },
+  "MGRT|160": {
+    "ticker": "MGRT",
+    "pivot": 160,
+    "sessionDate": "2026-12-11",
+    "setup": "post",
+    "kind": "이미 돌파",
+    "grade": "C",
+    "regime": "yellow",
+    "fit": {
+      "v": 1,
+      "at": "2026-12-12",
+      "in": {
+        "state": "post",
+        "priorMovePct": 60,
+        "baseWeeks": 1.8,
+        "depthPct": 20.8,
+        "higherLows": 1,
+        "contraction": 1.1,
+        "closeRange10Adr": 2.8,
+        "surf10Adr": -0.5,
+        "surf20Adr": 0.3,
+        "slope20Pct": 3.7,
+        "distToPivotAdr": 0.9,
+        "extensionAdr": 2,
+        "adrPct": 7.1,
+        "dollarVol20M": 0.6,
+        "earningsSoon": false,
+        "regime": "yellow"
+      }
+    },
+    "out": {
+      "5": {
+        "retPct": -6.3,
+        "maxUpPct": 3.6,
+        "maxDownPct": -16.4,
+        "broke": false,
+        "r": null,
+        "qqqPct": 5.8
+      }
+    },
+    "up1w": false,
+    "up2w": null,
+    "up1m": null
+  },
+  "FEIM|74.31": {
+    "ticker": "FEIM",
+    "pivot": 74.31,
+    "sessionDate": "2026-12-11",
+    "setup": "post",
+    "kind": "이미 돌파",
+    "grade": "C",
+    "regime": "yellow",
+    "fit": {
+      "v": 1,
+      "at": "2026-12-12",
+      "in": {
+        "state": "post",
+        "priorMovePct": 33,
+        "baseWeeks": 6.2,
+        "depthPct": 33.3,
+        "higherLows": 0,
+        "contraction": 1,
+        "closeRange10Adr": 2.3,
+        "surf10Adr": 0.3,
+        "surf20Adr": 0.1,
+        "slope20Pct": -0.4,
+        "distToPivotAdr": 1.2,
+        "extensionAdr": 2.9,
+        "adrPct": 6.8,
+        "dollarVol20M": 17.6,
+        "earningsSoon": false,
+        "regime": "yellow"
+      }
+    },
+    "out": {
+      "5": {
+        "retPct": 28,
+        "maxUpPct": 29,
+        "maxDownPct": 0,
+        "broke": true,
+        "r": null,
+        "qqqPct": 5.8
+      }
+    },
+    "up1w": true,
+    "up2w": null,
+    "up1m": null
+  },
+  "GKOS|276.33": {
+    "ticker": "GKOS",
+    "pivot": 276.33,
+    "sessionDate": "2026-12-14",
+    "setup": "pre",
+    "kind": "그림자(피벗에서 1~1.5 ADR)",
+    "grade": "A",
+    "regime": "yellow",
+    "fit": {
+      "v": 1,
+      "at": "2026-12-15",
+      "in": {
+        "state": "pre",
+        "priorMovePct": 88.8,
+        "baseWeeks": 2.8,
+        "depthPct": 11.9,
+        "higherLows": 1,
+        "contraction": 1.1,
+        "closeRange10Adr": 1.7,
+        "surf10Adr": 0,
+        "surf20Adr": 0.5,
+        "slope20Pct": 1.5,
+        "distToPivotAdr": -1.3,
+        "extensionAdr": 0,
+        "adrPct": 4.3,
+        "dollarVol20M": 340.8,
+        "earningsSoon": false,
+        "regime": "yellow"
+      }
+    },
+    "out": {},
+    "up1w": null,
+    "up2w": null,
+    "up1m": null
+  },
+  "BH.A|2228.47": {
+    "ticker": "BH.A",
+    "pivot": 2228.47,
+    "sessionDate": "2026-12-14",
+    "setup": "pre",
+    "kind": "그림자(피벗에서 1~1.5 ADR)",
+    "grade": "B",
+    "regime": "yellow",
+    "fit": {
+      "v": 1,
+      "at": "2026-12-15",
+      "in": {
+        "state": "pre",
+        "priorMovePct": 33.1,
+        "baseWeeks": 8,
+        "depthPct": 29.6,
+        "higherLows": 1,
+        "contraction": 1.3,
+        "closeRange10Adr": 2.2,
+        "surf10Adr": 1.1,
+        "surf20Adr": 1.8,
+        "slope20Pct": 3.1,
+        "distToPivotAdr": -1.4,
+        "extensionAdr": 1.1,
+        "adrPct": 4.8,
+        "dollarVol20M": 39.3,
+        "earningsSoon": false,
+        "regime": "yellow"
+      }
+    },
+    "out": {},
+    "up1w": null,
+    "up2w": null,
+    "up1m": null
+  },
+  "BCO|129.54": {
+    "ticker": "BCO",
+    "pivot": 129.54,
+    "sessionDate": "2026-12-14",
+    "setup": "pre",
+    "kind": "막힘: ADR 2.91% — 기준(4%) 미달",
+    "grade": "A",
+    "regime": "yellow",
+    "fit": {
+      "v": 1,
+      "at": "2026-12-15",
+      "in": {
+        "state": "pre",
+        "priorMovePct": 32.5,
+        "baseWeeks": 2.4,
+        "depthPct": 8.8,
+        "higherLows": 1,
+        "contraction": 0.9,
+        "closeRange10Adr": 1.4,
+        "surf10Adr": 0.1,
+        "surf20Adr": 1,
+        "slope20Pct": 1.9,
+        "distToPivotAdr": -1,
+        "extensionAdr": 0.1,
+        "adrPct": 2.9,
+        "dollarVol20M": 52.4,
+        "earningsSoon": false,
+        "regime": "yellow"
+      }
+    },
+    "out": {},
+    "up1w": null,
+    "up2w": null,
+    "up1m": null
+  },
+  "QLYS|255.98": {
+    "ticker": "QLYS",
+    "pivot": 255.98,
+    "sessionDate": "2026-12-15",
+    "setup": "pre",
+    "kind": "막힘: 시장 빨간불 — 신규 매수 중단",
+    "grade": "B",
+    "regime": "red",
+    "fit": {
+      "v": 1,
+      "at": "2026-12-16",
+      "in": {
+        "state": "pre",
+        "priorMovePct": 71.6,
+        "baseWeeks": 1.6,
+        "depthPct": 13.1,
+        "higherLows": 1,
+        "contraction": 1.2,
+        "closeRange10Adr": 2.5,
+        "surf10Adr": -0.2,
+        "surf20Adr": 1,
+        "slope20Pct": 7,
+        "distToPivotAdr": -1.3,
+        "extensionAdr": -0.2,
+        "adrPct": 7,
+        "dollarVol20M": 169.2,
+        "earningsSoon": false,
+        "regime": "red"
+      }
+    },
+    "out": {},
+    "up1w": null,
+    "up2w": null,
+    "up1m": null
+  },
+  "FTNT|186.37": {
+    "ticker": "FTNT",
+    "pivot": 186.37,
+    "sessionDate": "2026-12-15",
+    "setup": "pre",
+    "kind": "막힘: 시장 빨간불 — 신규 매수 중단",
+    "grade": "C",
+    "regime": "red",
+    "fit": {
+      "v": 1,
+      "at": "2026-12-16",
+      "in": {
+        "state": "pre",
+        "priorMovePct": 57.1,
+        "baseWeeks": 1.6,
+        "depthPct": 15.4,
+        "higherLows": 1,
+        "contraction": 1.7,
+        "closeRange10Adr": 3.7,
+        "surf10Adr": 0.1,
+        "surf20Adr": 2,
+        "slope20Pct": 8.1,
+        "distToPivotAdr": -1.4,
+        "extensionAdr": 0.1,
+        "adrPct": 5.8,
+        "dollarVol20M": 957.4,
+        "earningsSoon": false,
+        "regime": "red"
+      }
+    },
+    "out": {},
+    "up1w": null,
+    "up2w": null,
+    "up1m": null
+  },
+  "ATEX|115.99": {
+    "ticker": "ATEX",
+    "pivot": 115.99,
+    "sessionDate": "2026-12-15",
+    "setup": "pre",
+    "kind": "막힘: 시장 빨간불 — 신규 매수 중단",
+    "grade": "C",
+    "regime": "red",
+    "fit": {
+      "v": 1,
+      "at": "2026-12-16",
+      "in": {
+        "state": "pre",
+        "priorMovePct": 75.6,
+        "baseWeeks": 2.2,
+        "depthPct": 30.4,
+        "higherLows": 0,
+        "contraction": 1.2,
+        "closeRange10Adr": 1.8,
+        "surf10Adr": -0.5,
+        "surf20Adr": 0.9,
+        "slope20Pct": 7.6,
+        "distToPivotAdr": -1.2,
+        "extensionAdr": -0.5,
+        "adrPct": 9.1,
+        "dollarVol20M": 34.4,
+        "earningsSoon": false,
+        "regime": "red"
+      }
+    },
+    "out": {},
+    "up1w": null,
+    "up2w": null,
+    "up1m": null
+  },
+  "PANW|481.24": {
+    "ticker": "PANW",
+    "pivot": 481.24,
+    "sessionDate": "2026-12-15",
+    "setup": "pre",
+    "kind": "막힘: 시장 빨간불 — 신규 매수 중단",
+    "grade": "C",
+    "regime": "red",
+    "fit": {
+      "v": 1,
+      "at": "2026-12-16",
+      "in": {
+        "state": "pre",
+        "priorMovePct": 59.7,
+        "baseWeeks": 1.6,
+        "depthPct": 12.6,
+        "higherLows": 0,
+        "contraction": 1.1,
+        "closeRange10Adr": 2.5,
+        "surf10Adr": -0.3,
+        "surf20Adr": 1.4,
+        "slope20Pct": 7.8,
+        "distToPivotAdr": -1.4,
+        "extensionAdr": -0.3,
+        "adrPct": 6,
+        "dollarVol20M": 3897.1,
+        "earningsSoon": false,
+        "regime": "red"
+      }
+    },
+    "out": {},
+    "up1w": null,
+    "up2w": null,
+    "up1m": null
+  },
+  "FROG|122.67": {
+    "ticker": "FROG",
+    "pivot": 122.67,
+    "sessionDate": "2026-12-16",
+    "setup": "pre",
+    "kind": "막힘: 시장 빨간불 — 신규 매수 중단",
+    "grade": "B",
+    "regime": "red",
+    "fit": {
+      "v": 1,
+      "at": "2026-12-17",
+      "in": {
+        "state": "pre",
+        "priorMovePct": 65.8,
+        "baseWeeks": 3.2,
+        "depthPct": 22,
+        "higherLows": 1,
+        "contraction": 0.9,
+        "closeRange10Adr": 2,
+        "surf10Adr": 0,
+        "surf20Adr": 0.1,
+        "slope20Pct": -0.7,
+        "distToPivotAdr": -1.2,
+        "extensionAdr": 0,
+        "adrPct": 7.3,
+        "dollarVol20M": 328.7,
+        "earningsSoon": false,
+        "regime": "red"
+      }
+    },
+    "out": {},
+    "up1w": null,
+    "up2w": null,
+    "up1m": null
+  },
+  "BH.A|2151.85": {
+    "ticker": "BH.A",
+    "pivot": 2151.85,
+    "sessionDate": "2026-12-16",
+    "setup": "pre",
+    "kind": "막힘: 시장 빨간불 — 신규 매수 중단",
+    "grade": "C",
+    "regime": "red",
+    "fit": {
+      "v": 1,
+      "at": "2026-12-17",
+      "in": {
+        "state": "pre",
+        "priorMovePct": 28.5,
+        "baseWeeks": 7.8,
+        "depthPct": 27.1,
+        "higherLows": 2,
+        "contraction": 1.2,
+        "closeRange10Adr": 2,
+        "surf10Adr": 0.4,
+        "surf20Adr": 1.2,
+        "slope20Pct": 2.8,
+        "distToPivotAdr": -1.1,
+        "extensionAdr": 0.4,
+        "adrPct": 4.7,
+        "dollarVol20M": 42.5,
+        "earningsSoon": false,
+        "regime": "red"
+      }
+    },
+    "out": {},
+    "up1w": null,
+    "up2w": null,
+    "up1m": null
+  },
+  "CHTR|184.39": {
+    "ticker": "CHTR",
+    "pivot": 184.39,
+    "sessionDate": "2026-12-16",
+    "setup": "pre",
+    "kind": "막힘: 시장 빨간불 — 신규 매수 중단",
+    "grade": "C",
+    "regime": "red",
+    "fit": {
+      "v": 1,
+      "at": "2026-12-17",
+      "in": {
+        "state": "pre",
+        "priorMovePct": 82.4,
+        "baseWeeks": 1.2,
+        "depthPct": 9.6,
+        "higherLows": 1,
+        "contraction": 1.2,
+        "closeRange10Adr": 3.4,
+        "surf10Adr": 0.3,
+        "surf20Adr": 1.8,
+        "slope20Pct": 6.4,
+        "distToPivotAdr": -1.2,
+        "extensionAdr": 0.3,
+        "adrPct": 5.4,
+        "dollarVol20M": 522.2,
+        "earningsSoon": false,
+        "regime": "red"
+      }
+    },
+    "out": {},
+    "up1w": null,
+    "up2w": null,
+    "up1m": null
+  },
+  "FFIV|472.03": {
+    "ticker": "FFIV",
+    "pivot": 472.03,
+    "sessionDate": "2026-12-16",
+    "setup": "pre",
+    "kind": "막힘: 시장 빨간불 — 신규 매수 중단",
+    "grade": "C",
+    "regime": "red",
+    "fit": {
+      "v": 1,
+      "at": "2026-12-17",
+      "in": {
+        "state": "pre",
+        "priorMovePct": 28.6,
+        "baseWeeks": 8,
+        "depthPct": 36.6,
+        "higherLows": 1,
+        "contraction": 2.4,
+        "closeRange10Adr": 2,
+        "surf10Adr": 1.4,
+        "surf20Adr": 3.1,
+        "slope20Pct": 7,
+        "distToPivotAdr": -1.3,
+        "extensionAdr": 1.4,
+        "adrPct": 5.6,
+        "dollarVol20M": 482.5,
+        "earningsSoon": false,
+        "regime": "red"
+      }
+    },
+    "out": {},
+    "up1w": null,
+    "up2w": null,
+    "up1m": null
+  },
+  "NET|389": {
+    "ticker": "NET",
+    "pivot": 389,
+    "sessionDate": "2026-12-16",
+    "setup": "pre",
+    "kind": "막힘: 시장 빨간불 — 신규 매수 중단",
+    "grade": "C",
+    "regime": "red",
+    "fit": {
+      "v": 1,
+      "at": "2026-12-17",
+      "in": {
+        "state": "pre",
+        "priorMovePct": 66.5,
+        "baseWeeks": 2.4,
+        "depthPct": 21.9,
+        "higherLows": 0,
+        "contraction": 1.4,
+        "closeRange10Adr": 2.9,
+        "surf10Adr": 0,
+        "surf20Adr": 0.9,
+        "slope20Pct": 2,
+        "distToPivotAdr": -1.4,
+        "extensionAdr": 0,
+        "adrPct": 7.3,
+        "dollarVol20M": 1993.6,
+        "earningsSoon": false,
+        "regime": "red"
+      }
+    },
+    "out": {},
+    "up1w": null,
+    "up2w": null,
+    "up1m": null
+  },
+  "PLTR|202.63": {
+    "ticker": "PLTR",
+    "pivot": 202.63,
+    "sessionDate": "2026-12-17",
+    "setup": "pre",
+    "kind": "막힘: 시장 빨간불 — 신규 매수 중단",
+    "grade": "C",
+    "regime": "red",
+    "fit": {
+      "v": 1,
+      "at": "2026-12-18",
+      "in": {
+        "state": "pre",
+        "priorMovePct": 71.9,
+        "baseWeeks": 8,
+        "depthPct": 29.8,
+        "higherLows": 0,
+        "contraction": 1,
+        "closeRange10Adr": 2,
+        "surf10Adr": 1.3,
+        "surf20Adr": 2.1,
+        "slope20Pct": 2.9,
+        "distToPivotAdr": -0.8,
+        "extensionAdr": 1.3,
+        "adrPct": 4.9,
+        "dollarVol20M": 3482.1,
+        "earningsSoon": false,
+        "regime": "red"
+      }
+    },
+    "out": {},
+    "up1w": null,
+    "up2w": null,
+    "up1m": null
+  },
+  "SLGL|286.55": {
+    "ticker": "SLGL",
+    "pivot": 286.55,
+    "sessionDate": "2026-12-17",
+    "setup": "pre",
+    "kind": "막힘: 시장 빨간불 — 신규 매수 중단",
+    "grade": "B",
+    "regime": "red",
+    "fit": {
+      "v": 1,
+      "at": "2026-12-18",
+      "in": {
+        "state": "pre",
+        "priorMovePct": 466.2,
+        "baseWeeks": 2.4,
+        "depthPct": 34,
+        "higherLows": 1,
+        "contraction": 0.8,
+        "closeRange10Adr": 1.4,
+        "surf10Adr": 0.8,
+        "surf20Adr": 2.3,
+        "slope20Pct": 32.9,
+        "distToPivotAdr": -1.2,
+        "extensionAdr": 0.8,
+        "adrPct": 12.9,
+        "dollarVol20M": 48.5,
+        "earningsSoon": false,
+        "regime": "red"
+      }
+    },
+    "out": {},
+    "up1w": null,
+    "up2w": null,
+    "up1m": null
+  },
+  "PI|202.61": {
+    "ticker": "PI",
+    "pivot": 202.61,
+    "sessionDate": "2026-12-17",
+    "setup": "post",
+    "kind": "이미 돌파",
+    "grade": "C",
+    "regime": "red",
+    "fit": {
+      "v": 1,
+      "at": "2026-12-18",
+      "in": {
+        "state": "post",
+        "priorMovePct": 35.8,
+        "baseWeeks": 7,
+        "depthPct": 30.6,
+        "higherLows": 0,
+        "contraction": 0.7,
+        "closeRange10Adr": 1.5,
+        "surf10Adr": 0.5,
+        "surf20Adr": 1.5,
+        "slope20Pct": 3.3,
+        "distToPivotAdr": 0.4,
+        "extensionAdr": 1.4,
+        "adrPct": 6.4,
+        "dollarVol20M": 78.2,
+        "earningsSoon": false,
+        "regime": "red"
+      }
+    },
+    "out": {},
+    "up1w": null,
+    "up2w": null,
+    "up1m": null
+  },
+  "ZS|309.58": {
+    "ticker": "ZS",
+    "pivot": 309.58,
+    "sessionDate": "2026-12-18",
+    "setup": "pre",
+    "kind": "막힘: 시장 빨간불 — 신규 매수 중단",
+    "grade": "A",
+    "regime": "red",
+    "fit": {
+      "v": 1,
+      "at": "2026-12-19",
+      "in": {
+        "state": "pre",
+        "priorMovePct": 94.5,
+        "baseWeeks": 2.4,
+        "depthPct": 20.5,
+        "higherLows": 1,
+        "contraction": 1,
+        "closeRange10Adr": 1.8,
+        "surf10Adr": 0.9,
+        "surf20Adr": 1.4,
+        "slope20Pct": 7.4,
+        "distToPivotAdr": -1.3,
+        "extensionAdr": 0.9,
+        "adrPct": 6.4,
+        "dollarVol20M": 1009.4,
+        "earningsSoon": false,
+        "regime": "red"
+      }
+    },
+    "out": {},
+    "up1w": null,
+    "up2w": null,
+    "up1m": null
+  },
+  "OKTA|244.99": {
+    "ticker": "OKTA",
+    "pivot": 244.99,
+    "sessionDate": "2026-12-18",
+    "setup": "pre",
+    "kind": "막힘: 시장 빨간불 — 신규 매수 중단",
+    "grade": "A",
+    "regime": "red",
+    "fit": {
+      "v": 1,
+      "at": "2026-12-19",
+      "in": {
+        "state": "pre",
+        "priorMovePct": 55.3,
+        "baseWeeks": 3,
+        "depthPct": 22.4,
+        "higherLows": 1,
+        "contraction": 1,
+        "closeRange10Adr": 1.7,
+        "surf10Adr": 1,
+        "surf20Adr": 0.9,
+        "slope20Pct": 2.7,
+        "distToPivotAdr": -1.2,
+        "extensionAdr": 1,
+        "adrPct": 7.4,
+        "dollarVol20M": 853.4,
+        "earningsSoon": false,
+        "regime": "red"
+      }
+    },
+    "out": {},
+    "up1w": null,
+    "up2w": null,
+    "up1m": null
+  },
+  "KNSA|111.38": {
+    "ticker": "KNSA",
+    "pivot": 111.38,
+    "sessionDate": "2026-12-18",
+    "setup": "pre",
+    "kind": "막힘: 시장 빨간불 — 신규 매수 중단",
+    "grade": "B",
+    "regime": "red",
+    "fit": {
+      "v": 1,
+      "at": "2026-12-19",
+      "in": {
+        "state": "pre",
+        "priorMovePct": 57.6,
+        "baseWeeks": 3.4,
+        "depthPct": 12,
+        "higherLows": 0,
+        "contraction": 1.1,
+        "closeRange10Adr": 2.3,
+        "surf10Adr": 0,
+        "surf20Adr": 0.4,
+        "slope20Pct": 2.4,
+        "distToPivotAdr": -1.3,
+        "extensionAdr": 0,
+        "adrPct": 4,
+        "dollarVol20M": 70.6,
+        "earningsSoon": false,
+        "regime": "red"
+      }
+    },
+    "out": {},
+    "up1w": null,
+    "up2w": null,
+    "up1m": null
+  },
+  "P|143.97": {
+    "ticker": "P",
+    "pivot": 143.97,
+    "sessionDate": "2026-12-18",
+    "setup": "pre",
+    "kind": "막힘: 시장 빨간불 — 신규 매수 중단",
+    "grade": "C",
+    "regime": "red",
+    "fit": {
+      "v": 1,
+      "at": "2026-12-19",
+      "in": {
+        "state": "pre",
+        "priorMovePct": 101.9,
+        "baseWeeks": 7.8,
+        "depthPct": 41,
+        "higherLows": 0,
+        "contraction": 0.8,
+        "closeRange10Adr": 3.3,
+        "surf10Adr": 2.2,
+        "surf20Adr": 2.8,
+        "slope20Pct": 3.7,
+        "distToPivotAdr": -1.1,
+        "extensionAdr": 2.2,
+        "adrPct": 6.4,
+        "dollarVol20M": 343.6,
         "earningsSoon": false,
         "regime": "red"
       }
