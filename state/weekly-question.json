@@ -1,7 +1,7 @@
 {
   "current": {
-    "week": "2026-W51",
-    "opened_on": "2026-12-14",
+    "week": "2026-W52",
+    "opened_on": "2026-12-21",
     "answered": false,
     "answered_on": null,
     "question": "이번 주 주도주가 뭐라고 생각하세요?",
@@ -9,6 +9,15 @@
     "note": ""
   },
   "history": [
+    {
+      "week": "2026-W51",
+      "opened_on": "2026-12-14",
+      "answered": false,
+      "answered_on": null,
+      "question": "이번 주 주도주가 뭐라고 생각하세요?",
+      "tickers": [],
+      "note": ""
+    },
     {
       "week": "2026-W50",
       "opened_on": "2026-12-07",

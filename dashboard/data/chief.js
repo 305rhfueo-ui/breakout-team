@@ -1,5 +1,5 @@
 window.CHIEF_DATA = {
-  "generated": "2026-12-20",
+  "generated": "2026-12-21",
   "market": {
     "verdict": "red",
     "ko": "🔴 10일선이 20일선 아래 3일째(2026-12-15부터) — 새로 사지 않고, 들고 있는 것도 정리 검토",
@@ -20,7 +20,7 @@ window.CHIEF_DATA = {
       "reentryBlocked": 2
     },
     "breakouts": 16,
-    "epCandidates": 211,
+    "epCandidates": 215,
     "chartCheck": 14,
     "chartCheckShown": 10,
     "plans": {
