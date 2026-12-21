@@ -1,5 +1,5 @@
 window.NDEEP_DATA = {
-  "generated": "2026-12-18",
+  "generated": "2026-12-22",
   "v": 2,
   "items": {
     "MRNA": {
@@ -173680,6 +173680,5117 @@ window.NDEEP_DATA = {
         "saleNy": 36.6,
         "epsCy": 134.54,
         "epsNy": 30.05
+      }
+    },
+    "FET": {
+      "ticker": "FET",
+      "headline": "해저 장비 수요 회복과 Premiere Torque Rings 인수가 이익 가속을 이끌고 있다",
+      "nVerdict": "충족",
+      "drivers": [
+        {
+          "what": "해저(Subsea) 제품군 — 국제·해상 시추 활동이 살아나며 프로젝트 매출과 부품(애프터마켓) 판매가 늘었다",
+          "kind": "industry",
+          "stage": "이익 기여 중",
+          "since": "2026",
+          "basis": [
+            {
+              "id": "b1-1",
+              "statement": "회사는 3분기 시추·완결(Drilling and Completions) 부문 매출 증가가 주로 해저 제품군의 프로젝트 매출과 부품 판매, 그리고 국제·해상 시추 활동 개선 덕분이라고 설명했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "10-Q 경영진 설명 (2026-10-30)",
+                  "publisher": "포럼 에너지 테크놀로지스 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1401257/000140125726000072/fet-20260930.htm",
+                  "date": "2026-10-30",
+                  "quote": "Drilling and Completions segment — Revenue was $147.2 million for the three months ended September 30, 2026, an increase of $29.7 million, or 25.3%, compared to the three months ended September 30, 2025. The increase was primarily attributable to higher project revenue and parts sales in the Subsea product line, as well as increased demand for coiled tubing, wireline cable, radiators, and drilling-related capital products due to improved international and offshore drilling and completions activity.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "b1-2",
+              "statement": "직전 분기에도 회사는 해저 제품군에서 무인잠수정(ROV) 애프터마켓 업그레이드 수주가 강했다고 밝혔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "2분기 실적 보도자료 (2026-07-30)",
+                  "publisher": "포럼 에너지 테크놀로지스 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1401257/000140125726000049/exhibit991-fetearningsrele.htm",
+                  "date": "2026-07-30",
+                  "quote": "Book-to-bill was 104% with strong Subsea product line orders for aftermarket upgrades to ROVs.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "revenueImpact": [
+            {
+              "id": "r1-1",
+              "statement": "시추·완결 부문 3분기 매출은 1억 4,720만 달러로 1년 전보다 2,970만 달러, 25.3% 늘었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "10-Q 경영진 설명 (2026-10-30)",
+                  "publisher": "포럼 에너지 테크놀로지스 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1401257/000140125726000072/fet-20260930.htm",
+                  "date": "2026-10-30",
+                  "quote": "Drilling and Completions segment — Revenue was $147.2 million for the three months ended September 30, 2026, an increase of $29.7 million, or 25.3%, compared to the three months ended September 30, 2025.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "r1-2",
+              "statement": "해저 제품군만 떼어 보면 3분기 매출이 3,470만 달러로 1년 전 2,360만 달러에서 늘었고, 전체 매출에서 차지하는 비중도 12.0%에서 14.7%로 올라갔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "3분기 실적 보도자료 — 제품군별 매출표 (2026-10-29)",
+                  "publisher": "포럼 에너지 테크놀로지스 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1401257/000140125726000069/exhibit991-fetearningsrele.htm",
+                  "date": "2026-10-29",
+                  "quote": "Supplemental schedule - Product line revenue (in thousands of dollars) | September 30, 2026 | September 30, 2025 | June 30, 2026 | Subsea | 34,696 | 14.7 % | 23,582 | 12.0 % | 33,516 | 14.8 % |",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "profitImpact": [
+            {
+              "id": "p1-1",
+              "statement": "시추·완결 부문 영업이익은 3분기 1,430만 달러(영업이익률 9.7%)로, 1년 전 1,360만 달러 영업손실(-11.5%)에서 흑자로 돌아섰다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "10-Q 경영진 설명 (2026-10-30)",
+                  "publisher": "포럼 에너지 테크놀로지스 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1401257/000140125726000072/fet-20260930.htm",
+                  "date": "2026-10-30",
+                  "quote": "Drilling and Completions segment — Segment operating income was $14.3 million, or 9.7%, for the three months ended September 30, 2026 compared to loss of $13.6 million, or (11.5)%, for the three months ended September 30, 2025.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "p1-2",
+              "statement": "회사는 이 2,780만 달러의 이익 개선이 모든 제품군의 매출 성장과 영업 레버리지, 원가 절감 효과에서 나왔고, 1년 전 재고 평가손·자산 손상 같은 비용이 컸던 점도 작용했다고 썼다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "10-Q 경영진 설명 (2026-10-30)",
+                  "publisher": "포럼 에너지 테크놀로지스 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1401257/000140125726000072/fet-20260930.htm",
+                  "date": "2026-10-30",
+                  "quote": "The $27.8 million increase in segment operating results was driven by revenue growth across all product lines, operating leverage, and benefits from cost savings initiatives. The increase was also driven by higher prior-year costs, such as inventory write-downs, asset impairments, and related charges arising from the Company's strategic decision to consolidate facilities and discontinue certain products.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "expectedGrowth": [
+            {
+              "id": "e1-1",
+              "statement": "근거 없음(출처에 없는 숫자라 제거됨)",
+              "evidence_level": "no_source",
+              "sources": [
+                {
+                  "title": "3분기 실적 보도자료 — 가이던스표 (2026-10-29)",
+                  "publisher": "포럼 에너지 테크놀로지스 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1401257/000140125726000069/exhibit991-fetearningsrele.htm",
+                  "date": "2026-10-29",
+                  "quote": "| Fourth Quarter 2026 Guidance | Full Year 2026 Guidance | | Range ($ millions) | YoY Change % | Range ($ millions) | YoY Change % | Revenue | $230 to $250 | 19% | $900 to $920 | 15% | Adjusted EBITDA | $33 to $39 | 59% | $123 to $129 | 46% | Adjusted Net Income | $15 to $21 | 263% | $52 to $58 | 639% | Free Cash Flow 2 | $25 to $30 | 27% | $66 to $71 | 5% |",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ],
+              "statementOriginal": "회사 가이던스(회사가 내놓은 전망)는 2026년 연간 매출 9억~9억 2,000만 달러로 1년 전보다 15% 증가, 조정 EBITDA 1억 2,300만~1억 2,900만 달러로 46% 증가다.",
+              "stripped": true
+            }
+          ],
+          "counter": [
+            {
+              "id": "c1-1",
+              "statement": "3분기 시추·완결 부문 수주는 매출의 97%에 그쳐, 이 부문 매출이 쌓아 둔 수주를 소화하며 나온 것임을 보여 준다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "3분기 실적 보도자료 (2026-10-29)",
+                  "publisher": "포럼 에너지 테크놀로지스 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1401257/000140125726000069/exhibit991-fetearningsrele.htm",
+                  "date": "2026-10-29",
+                  "quote": "Book-to-bill was 97% as we delivered on projects for Drilling and Subsea.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "c1-2",
+              "statement": "시추·완결 부문의 9개월 누적 수주는 4억 2,200만 달러로 1년 전 4억 6,140만 달러보다 줄었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "10-Q 경영진 설명 — 수주표 (2026-10-30)",
+                  "publisher": "포럼 에너지 테크놀로지스 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1401257/000140125726000072/fet-20260930.htm",
+                  "date": "2026-10-30",
+                  "quote": "(in thousands of dollars) | 2026 | 2026 | 2025 | 2026 | 2025 | Drilling and Completions | $ | 142,238 | $ | 144,308 | $ | 151,473 | $ | 422,004 | $ | 461,398 |",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "c1-3",
+              "statement": "회사는 유가가 올랐던 기간에도 고객들의 자본 지출 절제와 지정학 불확실성이 업계 활동 수준을 눌렀다고 적었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "10-Q 경영진 설명 (2026-10-30)",
+                  "publisher": "포럼 에너지 테크놀로지스 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1401257/000140125726000072/fet-20260930.htm",
+                  "date": "2026-10-30",
+                  "quote": "Despite elevated energy prices during portions of the quarter, industry activity levels remained broadly influenced by customers' capital discipline, geopolitical uncertainty and broader macroeconomic conditions.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "what": "Premiere Torque Rings(PTR) 인수 — 케이싱 토크 링 기술과 브랜드를 더해 공략 시장을 넓힌 2026년 8월 인수",
+          "kind": "product",
+          "stage": "이익 기여 중",
+          "since": "2026-08",
+          "basis": [
+            {
+              "id": "b2-1",
+              "statement": "회사는 3분기에 Premiere Torque Rings 를 인수해 차별화된 기술과 신뢰받는 브랜드를 더했고 공략 가능한 시장이 넓어졌다고 밝혔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "3분기 실적 보도자료 (2026-10-29)",
+                  "publisher": "포럼 에너지 테크놀로지스 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1401257/000140125726000069/exhibit991-fetearningsrele.htm",
+                  "date": "2026-10-29",
+                  "quote": "Also in the third quarter, we acquired Premiere Torque Rings, adding differentiated technology and a trusted brand that expands FET's addressable market and global growth opportunities.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "b2-2",
+              "statement": "인수는 2026년 8월에 마무리됐고 대가는 현금 1,180만 달러에, 조건부 추가 지급이 최대 1,000만 달러 더 있다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "10-Q 경영진 설명 (2026-10-30)",
+                  "publisher": "포럼 에너지 테크놀로지스 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1401257/000140125726000072/fet-20260930.htm",
+                  "date": "2026-10-30",
+                  "quote": "In August 2026, we completed the PTR acquisition for consideration of $11.8 million of cash, subject to customary purchase price adjustments, and excluding contingent earn-out payments of up to $10.0 million.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "revenueImpact": [
+            {
+              "id": "r2-1",
+              "statement": "인공 리프트·다운홀(Artificial Lift and Downhole) 부문 3분기 매출 9,000만 달러는 직전 분기보다 3% 늘었는데, 회사는 Premiere Torque Rings 편입과 모래·유량 제어 제품, 밸브 수요 증가를 이유로 들었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "3분기 실적 보도자료 (2026-10-29)",
+                  "publisher": "포럼 에너지 테크놀로지스 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1401257/000140125726000069/exhibit991-fetearningsrele.htm",
+                  "date": "2026-10-29",
+                  "quote": "Artificial Lift and Downhole segment revenue was $90 million, a 3% increase, due to the addition of Premiere Torque Rings and higher demand for sand and flow control solutions and valve products .",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "profitImpact": [
+            {
+              "id": "p2-1",
+              "statement": "인공 리프트·다운홀 부문 영업이익은 3분기 1,610만 달러(영업이익률 17.9%)로 1년 전보다 430만 달러 늘었고, 회사는 그 증가가 주로 PTR 인수가 기여한 이익과 모래·유량 제어 제품 판매량 증가 때문이라고 썼다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "10-Q 경영진 설명 (2026-10-30)",
+                  "publisher": "포럼 에너지 테크놀로지스 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1401257/000140125726000072/fet-20260930.htm",
+                  "date": "2026-10-30",
+                  "quote": "Artificial Lift and Downhole segment — Segment operating income was $16.1 million, or 17.9%, for the three months ended September 30, 2026 compared to $11.8 million, or 14.9%, for the three months ended September 30, 2025. The $4.3 million increase was primarily driven by the income contributed from Premiere Torque Rings (\"PTR\") acquisition and increased sales volume for sand and flow control products.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "expectedGrowth": [],
+          "counter": [
+            {
+              "id": "c2-1",
+              "statement": "같은 부문의 3분기 조정 EBITDA 2,100만 달러는 직전 분기와 비슷했는데, 매출 증가분이 운임·관세 비용 상승에 상쇄됐기 때문이다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "3분기 실적 보도자료 (2026-10-29)",
+                  "publisher": "포럼 에너지 테크놀로지스 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1401257/000140125726000069/exhibit991-fetearningsrele.htm",
+                  "date": "2026-10-29",
+                  "quote": "Adjusted EBITDA of $21 million was comparable with the prior quarter, with contributions from revenue growth offset by higher freight and tariff costs.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "c2-2",
+              "statement": "본사 판매·관리비(SG&A)는 3분기 920만 달러로 1년 전 840만 달러에서 늘었고, 주된 이유는 인수 관련 거래 비용이었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "10-Q 경영진 설명 (2026-10-30)",
+                  "publisher": "포럼 에너지 테크놀로지스 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1401257/000140125726000072/fet-20260930.htm",
+                  "date": "2026-10-30",
+                  "quote": "Corporate — Selling, general and administrative expenses for Corporate were $9.2 million for the three months ended September 30, 2026 compared to $8.4 million for the three months ended September 30, 2025. This increase was primarily due to acquisition-related transaction costs.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "what": "'Beat the Market' 전략 — 공장 통합과 차별화 제품군 집중으로 점유율을 늘리겠다는 현 경영진의 실행 틀",
+          "kind": "management",
+          "stage": "매출 발생 중",
+          "since": "2026",
+          "basis": [
+            {
+              "id": "b3-1",
+              "statement": "회사는 2분기에 이 전략으로 직전 분기 대비 시장점유율이 13% 늘었고 매출은 8% 증가, 조정 순이익은 148% 늘었다고 밝혔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "2분기 실적 보도자료 (2026-07-30)",
+                  "publisher": "포럼 에너지 테크놀로지스 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1401257/000140125726000049/exhibit991-fetearningsrele.htm",
+                  "date": "2026-07-30",
+                  "quote": "Sequentially, we grew market share 13%, increased revenue 8%, expanded gross and adjusted EBITDA margins 230 and 300 basis points, and improved adjusted net income 148%.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "b3-2",
+              "statement": "3분기에도 회사는 폭넓은 성장과 점유율 확대가 이어졌다고 설명했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "3분기 실적 보도자료 (2026-10-29)",
+                  "publisher": "포럼 에너지 테크놀로지스 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1401257/000140125726000069/exhibit991-fetearningsrele.htm",
+                  "date": "2026-10-29",
+                  "quote": "These results reflect broad-based growth, continued market share gains, and disciplined execution.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "revenueImpact": [
+            {
+              "id": "r3-1",
+              "statement": "전 세계 가동 시추기가 1년 전 1,797기에서 1,901기로 늘어나는 동안 매출은 1억 9,620만 달러에서 2억 3,680만 달러로 더 크게 늘었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "3분기 실적 보도자료 — 시추기 1기당 매출표 (2026-10-29)",
+                  "publisher": "포럼 에너지 테크놀로지스 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1401257/000140125726000069/exhibit991-fetearningsrele.htm",
+                  "date": "2026-10-29",
+                  "quote": "Table 9 - Revenue Per Rig (in thousands of dollars) | September 30, 2026 | September 30, 2025 | June 30, 2026 | Revenue | $ | 236,813 | $ | 196,231 | $ | 226,217 | Average global rig count | 1,901 | 1,797 | 1,759 |",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "profitImpact": [
+            {
+              "id": "p3-1",
+              "statement": "3분기 조정 EBITDA(일회성을 뺀 회사 기준 이익 지표)는 3,600만 달러로 직전 분기보다 14% 늘었고, 조정 EBITDA 마진은 15%까지 올라갔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "3분기 실적 보도자료 (2026-10-29)",
+                  "publisher": "포럼 에너지 테크놀로지스 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1401257/000140125726000069/exhibit991-fetearningsrele.htm",
+                  "date": "2026-10-29",
+                  "quote": "• Adjusted EBITDA: $36 million, up 14% ... Revenue increased 5% sequentially, adjusted EBITDA increased 14%, and adjusted EBITDA margin expanded to 15%.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "expectedGrowth": [
+            {
+              "id": "e3-1",
+              "statement": "근거 없음(출처에 없는 숫자라 제거됨)",
+              "evidence_level": "no_source",
+              "sources": [
+                {
+                  "title": "3분기 실적 보도자료 — 가이던스표 (2026-10-29)",
+                  "publisher": "포럼 에너지 테크놀로지스 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1401257/000140125726000069/exhibit991-fetearningsrele.htm",
+                  "date": "2026-10-29",
+                  "quote": "| Fourth Quarter 2026 Guidance | Full Year 2026 Guidance | | Range ($ millions) | YoY Change % | Range ($ millions) | YoY Change % | Revenue | $230 to $250 | 19% | $900 to $920 | 15% | Adjusted Net Income | $15 to $21 | 263% | $52 to $58 | 639% |",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ],
+              "statementOriginal": "회사 가이던스는 2026년 연간 조정 순이익 5,200만~5,800만 달러(1년 전보다 639% 증가), 4분기 매출 2억 3,000만~2억 5,000만 달러(19% 증가)다.",
+              "stripped": true
+            }
+          ],
+          "counter": [
+            {
+              "id": "c3-1",
+              "statement": "회사는 자사 제품 수요가 전 세계 시추기 가동 대수와 매우 밀접하게 움직인다고 밝혔다 — 점유율을 늘려도 업황이 꺾이면 매출은 같이 꺾인다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "10-Q 경영진 설명 (2026-10-30)",
+                  "publisher": "포럼 에너지 테크놀로지스 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1401257/000140125726000072/fet-20260930.htm",
+                  "date": "2026-10-30",
+                  "quote": "Generally, demand for our products and services is highly correlated with the global drilling rig count.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "c3-2",
+              "statement": "3분기 평균 WTI 유가는 배럴당 87.12달러로 직전 분기 95.65달러보다 떨어졌다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "10-Q 경영진 설명 — 유가표 (2026-10-30)",
+                  "publisher": "포럼 에너지 테크놀로지스 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1401257/000140125726000072/fet-20260930.htm",
+                  "date": "2026-10-30",
+                  "quote": "Average global oil, $/bbl | WTI | $ | 87.12 | $ | 95.65 | $ | 65.78 |",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "growthLink": "코드 33으로 본 최근 3분기 매출 증가율은 1년 전 대비 8.0% → 13.2% → 20.7%로 계속 빨라졌다. 회사는 그 가속의 첫째 이유로 해저 제품군의 프로젝트·부품 매출과 국제·해상 시추 활동 개선을 들었고, 인공 리프트·다운홀 부문 이익 증가는 주로 PTR 인수 기여와 모래·유량 제어 제품 판매 때문이라고 적었다. 다만 순이익률은 2.2% → 5.5% → 4.7%로 3분기에 오히려 낮아졌는데, 같은 분기에 구조조정 비용과 인수 거래 비용이 들어왔기 때문이다.",
+      "quality": {
+        "newProduct": [
+          {
+            "id": "q1-1",
+            "statement": "회사는 3분기에 Premiere Torque Rings 를 인수해 차별화된 기술과 브랜드를 더했고, 그만큼 공략 가능한 시장과 해외 성장 기회가 넓어졌다고 밝혔다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "3분기 실적 보도자료 (2026-10-29)",
+                "publisher": "포럼 에너지 테크놀로지스 (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1401257/000140125726000069/exhibit991-fetearningsrele.htm",
+                "date": "2026-10-29",
+                "quote": "Also in the third quarter, we acquired Premiere Torque Rings, adding differentiated technology and a trusted brand that expands FET's addressable market and global growth opportunities.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "marketShare": [
+          {
+            "id": "q2-1",
+            "statement": "회사는 2분기에 직전 분기 대비 시장점유율이 13% 늘었다고 밝혔다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "2분기 실적 보도자료 (2026-07-30)",
+                "publisher": "포럼 에너지 테크놀로지스 (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1401257/000140125726000049/exhibit991-fetearningsrele.htm",
+                "date": "2026-07-30",
+                "quote": "Sequentially, we grew market share 13%, increased revenue 8%, expanded gross and adjusted EBITDA margins 230 and 300 basis points, and improved adjusted net income 148%.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "q2-2",
+            "statement": "전 세계 가동 시추기가 1,797기에서 1,901기로 느는 사이 매출은 1억 9,620만 달러에서 2억 3,680만 달러로 더 빠르게 늘었다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "3분기 실적 보도자료 — 시추기 1기당 매출표 (2026-10-29)",
+                "publisher": "포럼 에너지 테크놀로지스 (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1401257/000140125726000069/exhibit991-fetearningsrele.htm",
+                "date": "2026-10-29",
+                "quote": "Table 9 - Revenue Per Rig (in thousands of dollars) | September 30, 2026 | September 30, 2025 | June 30, 2026 | Revenue | $ | 236,813 | $ | 196,231 | $ | 226,217 | Average global rig count | 1,901 | 1,797 | 1,759 |",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "marketStructure": [],
+        "salesMargin": [
+          {
+            "id": "q4-1",
+            "statement": "인공 리프트·다운홀 부문은 3분기 수주가 매출의 113%로, 처리 설비와 기술 제품 수주가 강했다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "3분기 실적 보도자료 (2026-10-29)",
+                "publisher": "포럼 에너지 테크놀로지스 (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1401257/000140125726000069/exhibit991-fetearningsrele.htm",
+                "date": "2026-10-29",
+                "quote": "Book-to-bill was 113% with strong processing equipment and technology orders.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "q4-2",
+            "statement": "회사 전체 매출의 약 75%는 소모품과 활동량에 연동되는 장비에서 나온다 — 한 번 팔고 끝나는 설비보다 반복 수요가 크다는 뜻이다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "10-Q 경영진 설명 (2026-10-30)",
+                "publisher": "포럼 에너지 테크놀로지스 (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1401257/000140125726000072/fet-20260930.htm",
+                "date": "2026-10-30",
+                "quote": "For the nine months ended September 30, 2026, approximately 75% of our revenue was derived from consumable products and activity-based equipment, while the balance was primarily derived from capital products with a small amount from rental and other services.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "costProductivity": [
+          {
+            "id": "q5-1",
+            "statement": "회사는 공장 통합으로 가동률이 좋아졌고 비용 관리가 더해져 시추·완결 부문 조정 EBITDA 가 2분기에 직전 분기보다 29% 늘었다고 밝혔다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "2분기 실적 보도자료 (2026-07-30)",
+                "publisher": "포럼 에너지 테크놀로지스 (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1401257/000140125726000049/exhibit991-fetearningsrele.htm",
+                "date": "2026-07-30",
+                "quote": "Adjusted EBITDA of $16 million increase d 29%, benefiting from cost management and improved plant utilization related to facility consolidation.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "q5-2",
+            "statement": "9개월 누적으로도 시추·완결 부문 영업이익 3,380만 달러 증가분은 매출 성장에 따른 영업 레버리지와 원가 절감 효과에서 나왔다고 회사는 설명했다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "10-Q 경영진 설명 (2026-10-30)",
+                "publisher": "포럼 에너지 테크놀로지스 (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1401257/000140125726000072/fet-20260930.htm",
+                "date": "2026-10-30",
+                "quote": "The $33.8 million increase in segment operating results was driven by operating leverage from revenue growth across all product lines, as well as benefits from cost savings initiatives.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ]
+      },
+      "narrative": "FET 에서 새로운 것은 두 가지다. 하나는 해저(Subsea) 제품군으로, 회사는 3분기 시추·완결 부문 매출 증가가 주로 이 제품군의 프로젝트 매출과 부품 판매, 그리고 국제·해상 시추 활동 개선 덕분이라고 직접 밝혔다. 해저 제품군 매출은 3분기 3,470만 달러로 1년 전 2,360만 달러에서 늘었고, 전체 매출 비중도 12.0%에서 14.7%로 올라갔다. 둘째는 2026년 8월 현금 1,180만 달러에 마무리한 Premiere Torque Rings 인수로, 회사는 인공 리프트·다운홀 부문 영업이익이 1년 전보다 430만 달러 늘어난 주된 이유로 이 인수가 기여한 이익과 모래·유량 제어 제품 판매량 증가를 꼽았다. 이익 쪽에서는 시추·완결 부문이 1년 전 1,360만 달러 영업손실에서 3분기 1,430만 달러 영업이익으로 돌아섰고, 조정 EBITDA 는 3,600만 달러로 직전 분기보다 14% 늘며 마진이 15%까지 올라갔다. 기대 성장률은 회사 가이던스뿐이다 — 2026년 연간 매출 9억~9억 2,000만 달러(1년 전보다 15% 증가), 조정 EBITDA 1억 2,300만~1억 2,900만 달러(46% 증가), 조정 순이익 5,200만~5,800만 달러다. 꺾일 수 있는 지점도 분명하다. 시추·완결 부문은 3분기 수주가 매출의 97%에 그쳤고 9개월 누적 수주도 4억 2,200만 달러로 1년 전 4억 6,140만 달러보다 줄었다. 인공 리프트·다운홀 부문은 매출이 늘었는데도 조정 EBITDA 2,100만 달러가 직전 분기와 비슷했는데, 운임·관세 비용이 증가분을 먹었기 때문이다. 회사 스스로 수요가 전 세계 시추기 가동 대수와 매우 밀접하다고 적었고, 3분기 평균 WTI 유가는 배럴당 87.12달러로 직전 분기 95.65달러보다 떨어졌다. PTR 이 따로 얼마를 벌어 주는지는 공개되지 않아, 지금은 부문 전체 숫자로만 확인된다.",
+      "watch": [
+        "해저(Subsea) 제품군 매출이 3분기 3,470만 달러 수준을 지키거나 더 늘어나는지 — 이 제품군이 꺾이면 시추·완결 부문 성장 이야기가 무너진다",
+        "시추·완결 부문 수주가 매출을 다시 넘어서는지 (3분기 book-to-bill 97%, 9개월 누적 수주는 1년 전보다 감소)",
+        "Premiere Torque Rings 의 매출·이익 기여가 따로 공개되는지, 운임·관세 비용에 다시 상쇄되는지",
+        "연간 매출 9억~9억 2,000만 달러·조정 EBITDA 1억 2,300만~1억 2,900만 달러 가이던스를 채우는지, 순이익률이 3분기 4.7%에서 되올라오는지"
+      ],
+      "sourceGap": "실적 발표 콜 원고와 2030년 목표를 담은 투자자의 날 자료 원문을 열지 못해 2030년 매출 목표 수치는 근거로 쓰지 않았다. 국내 증권사 리포트는 이 종목에 없다.",
+      "factcheck": {
+        "verdict": "pass",
+        "removed": [],
+        "reasons": []
+      },
+      "status": "done",
+      "v": 2,
+      "researchedOn": "2026-12-22",
+      "asOf": "2026-10-30",
+      "why": "신규",
+      "docs": [
+        {
+          "label": "실적 보도자료 (2026-10-29)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1401257/000140125726000069/exhibit991-fetearningsrele.htm",
+          "filingDate": "2026-10-29"
+        },
+        {
+          "label": "실적 보도자료 (2026-07-30)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1401257/000140125726000049/exhibit991-fetearningsrele.htm",
+          "filingDate": "2026-07-30"
+        },
+        {
+          "label": "10-Q 경영진 설명 (2026-10-30)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1401257/000140125726000072/fet-20260930.htm",
+          "filingDate": "2026-10-30"
+        }
+      ],
+      "code33": {
+        "rows": [
+          {
+            "periodEnd": "2026-09-30",
+            "revenueYoy": 20.7,
+            "netIncomeYoy": 154.6,
+            "netMargin": 4.7
+          },
+          {
+            "periodEnd": "2026-06-30",
+            "revenueYoy": 13.2,
+            "netIncomeYoy": 61.1,
+            "netMargin": 5.5
+          },
+          {
+            "periodEnd": "2026-03-31",
+            "revenueYoy": 8,
+            "netIncomeYoy": 300.4,
+            "netMargin": 2.2
+          }
+        ],
+        "rising": {
+          "revenue": true,
+          "netIncome": false,
+          "netMargin": false
+        },
+        "all": false
+      },
+      "quarters": [
+        {
+          "periodEnd": "2026-09-30",
+          "revenue": 236813000,
+          "netIncome": 11230000,
+          "yoy": {
+            "revenue": 20.7,
+            "profit": 426.9,
+            "netIncome": 154.6,
+            "priorEnd": "2025-09-30"
+          }
+        },
+        {
+          "periodEnd": "2026-06-30",
+          "revenue": 226217000,
+          "netIncome": 12407000,
+          "yoy": {
+            "revenue": 13.2,
+            "profit": 39.7,
+            "netIncome": 61.1,
+            "priorEnd": "2025-06-30"
+          }
+        },
+        {
+          "periodEnd": "2026-03-31",
+          "revenue": 208700000,
+          "netIncome": 4492000,
+          "yoy": {
+            "revenue": 8,
+            "profit": 25,
+            "netIncome": 300.4,
+            "priorEnd": "2025-03-31"
+          }
+        },
+        {
+          "periodEnd": "2025-12-31",
+          "revenue": 202200000,
+          "netIncome": 2072000,
+          "yoy": {
+            "revenue": 0.6,
+            "profit": 111.9,
+            "netIncome": 102,
+            "priorEnd": "2024-12-31"
+          }
+        }
+      ],
+      "consensus": {
+        "saleCy": 15.22,
+        "saleNy": 7.38,
+        "epsCy": 631.75,
+        "epsNy": 26.61
+      }
+    },
+    "GM": {
+      "ticker": "GM",
+      "headline": "OnStar·Super Cruise 구독 매출과 차세대 픽업 출시가 지금의 이익 회복을 끌고 있다",
+      "nVerdict": "충족",
+      "drivers": [
+        {
+          "what": "OnStar Digital·Super Cruise — 차량에 얹어 파는 소프트웨어·주행보조 구독 서비스",
+          "kind": "service",
+          "stage": "매출 발생 중",
+          "since": "",
+          "basis": [
+            {
+              "id": "gm-n1-b1",
+              "statement": "회사는 10-Q 경영진 설명에서 올해 9개월 누계 북미 매출이 늘어난 이유 가운데 하나로 소프트웨어 기반 서비스·구독 매출 증가를 직접 꼽았다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "제너럴 모터스 10-Q 경영진 설명 (2026-10-20)",
+                  "publisher": "제너럴 모터스 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785826000059/gm-20260930.htm",
+                  "date": "2026-10-20",
+                  "quote": "In the nine months ended September 30, 2026, Total net sales and revenue increased primarily due to: (1) favorable Other due to net foreign currency changes and increased revenue of software-enabled services and subscriptions; and (2) favorable Price as a result of lean dealer inventory levels due to strong demand for our products;",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "gm-n1-b2",
+              "statement": "3분기 실적 발표 콜에서 회사는 소프트웨어·서비스 이연 매출이 1년 전보다 40% 늘었고, 신규 OnStar 구독 100만 건과 Super Cruise 탑재 차량 100만 대가 그 배경이라고 설명했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "제너럴 모터스 2026년 3분기 실적 발표 콜 원고 (2026-10-20)",
+                  "publisher": "TradingKey (실적 발표 콜 원고 게재)",
+                  "url": "https://www.tradingkey.com/news/transcripts/262226615-tradingkey",
+                  "date": "2026-10-20",
+                  "quote": "Year-over-year, deferred revenue from software and services is up 40%. For the full year, we're on pace to approach $7.5 billion in deferred revenue, driven by 1 million new OnStar subscriptions and a 1 million strong Super Cruise equipped car parts.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "revenueImpact": [
+            {
+              "id": "gm-n1-r1",
+              "statement": "최고재무책임자는 3분기 OnStar Digital·Super Cruise 인식 매출이 8억 달러를 넘어 1년 전보다 15% 늘었다고 밝혔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "제너럴 모터스 2026년 3분기 실적 발표 콜 원고 (2026-10-20)",
+                  "publisher": "TradingKey (실적 발표 콜 원고 게재)",
+                  "url": "https://www.tradingkey.com/news/transcripts/262226615-tradingkey",
+                  "date": "2026-10-20",
+                  "quote": "OnStar Digital and Super Cruise delivered recognized revenue of over $800 million in the third quarter, up 15% year-over-year. We are on track for more than $3 billion in realized revenue for calendar year 2026 and expect to approach $7.5 billion in deferred revenue by year-end.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "gm-n1-r2",
+              "statement": "같은 발언에서 회사는 2026년 연간 인식 매출 30억 달러 이상, 연말 이연 매출(이미 받았지만 아직 매출로 잡지 않은 금액) 75억 달러 근접을 제시했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "제너럴 모터스 2026년 3분기 실적 발표 콜 원고 (2026-10-20)",
+                  "publisher": "TradingKey (실적 발표 콜 원고 게재)",
+                  "url": "https://www.tradingkey.com/news/transcripts/262226615-tradingkey",
+                  "date": "2026-10-20",
+                  "quote": "OnStar Digital and Super Cruise delivered recognized revenue of over $800 million in the third quarter, up 15% year-over-year. We are on track for more than $3 billion in realized revenue for calendar year 2026 and expect to approach $7.5 billion in deferred revenue by year-end.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "profitImpact": [
+            {
+              "id": "gm-n1-p1",
+              "statement": "최고경영자는 내년 이익을 끌어올릴 요인으로 보증비 개선·전기차 손실 축소와 함께 소프트웨어·서비스 매출 성장을 들었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "제너럴 모터스 2026년 3분기 실적 발표 콜 보도 (2026-10-20)",
+                  "publisher": "StockStory",
+                  "url": "https://stockstory.org/us/stocks/nyse/gm/news/earnings-call/gm-q3-deep-dive-new-truck-launches-cost-pressures-and-digital-revenue-strategy",
+                  "date": "2026-10-20",
+                  "quote": "We expect incremental benefits from warranty expense improvements, lower EV losses, growth in software and services revenue, and the launches of our next-generation Chevrolet Silverado and GMC Sierra light-duty pickups.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "expectedGrowth": [
+            {
+              "id": "gm-n1-g1",
+              "statement": "회사 전망으로, 2027년에도 소프트웨어·서비스 인식 매출이 두 자릿수 성장을 이어갈 것으로 봤다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "제너럴 모터스 2026년 3분기 실적 발표 콜 원고 (2026-10-20)",
+                  "publisher": "TradingKey (실적 발표 콜 원고 게재)",
+                  "url": "https://www.tradingkey.com/news/transcripts/262226615-tradingkey",
+                  "date": "2026-10-20",
+                  "quote": "We are on track for more than $3 billion in realized revenue for calendar year 2026 and expect to approach $7.5 billion in deferred revenue by year-end. Looking forward to 2027, we anticipate another year of double-digit growth in realized revenue.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "counter": [
+            {
+              "id": "gm-n1-c1",
+              "statement": "구독의 모수가 되는 차량 판매 자체가 줄고 있다 — 9개월 누계 미국 시장점유율은 16.4%로 1년 전보다 0.7%p 낮아졌다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "제너럴 모터스 10-Q 경영진 설명 (2026-10-20)",
+                  "publisher": "제너럴 모터스 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785826000059/gm-20260930.htm",
+                  "date": "2026-10-20",
+                  "quote": "Our total vehicle sales in the U.S., our largest market in North America, were 2.0 million units for a market share of 16.4% in the nine months ended September 30, 2026, representing a decrease of 0.7 percentage points compared to the corresponding period in 2025.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "what": "차세대 Chevrolet Silverado·GMC Sierra 경트럭 — 풀사이즈 픽업 신형 출시",
+          "kind": "product",
+          "stage": "출시",
+          "since": "2026",
+          "basis": [
+            {
+              "id": "gm-n2-b1",
+              "statement": "최고재무책임자는 신형 경트럭 인도가 4분기 후반에 시작될 것이라고 밝혔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "제너럴 모터스 2026년 3분기 실적 발표 콜 원고 (2026-10-20)",
+                  "publisher": "TradingKey (실적 발표 콜 원고 게재)",
+                  "url": "https://www.tradingkey.com/news/transcripts/262226615-tradingkey",
+                  "date": "2026-10-20",
+                  "quote": "With deliveries of our all-new light-duty trucks expected to begin in the late fourth quarter, we plan to carry this momentum into 2027.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "revenueImpact": [
+            {
+              "id": "gm-n2-r1",
+              "statement": "회사는 3분기 매출이 늘어난 첫째 이유로 풀사이즈 픽업과 크로스오버의 도매 판매 증가를 들었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "제너럴 모터스 10-Q 경영진 설명 (2026-10-20)",
+                  "publisher": "제너럴 모터스 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785826000059/gm-20260930.htm",
+                  "date": "2026-10-20",
+                  "quote": "GMNA Total Net Sales and Revenue In the three months ended September 30, 2026, Total net sales and revenue increased primarily due to: (1) increased net wholesale volumes due to increased sales of full-size pickup trucks and crossover vehicles, partially offset by decreased sales of mid-size pickup trucks and vans;",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "profitImpact": [
+            {
+              "id": "gm-n2-p1",
+              "statement": "회사는 풀사이즈 픽업과 SUV를 마진이 높은 제품으로 규정하고, 실적이 이 제품군의 힘으로 움직인다고 적었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "제너럴 모터스 10-Q 경영진 설명 (2026-10-20)",
+                  "publisher": "제너럴 모터스 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785826000059/gm-20260930.htm",
+                  "date": "2026-10-20",
+                  "quote": "Our financial performance continues to be driven by the strength of our vehicle portfolio, including high margin full-size pickup trucks and SUVs, strong consumer demand for our products, and the execution of our core business strategy.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "expectedGrowth": [
+            {
+              "id": "gm-n2-g1",
+              "statement": "회사 전망으로, 내년 풀사이즈 트럭의 Super Cruise 탑재 비율이 4~5배로 늘 것으로 봤다 — 신형 트럭 상위 트림에 기본 탑재하기 때문이다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "제너럴 모터스 2026년 3분기 실적 발표 콜 원고 (2026-10-20)",
+                  "publisher": "TradingKey (실적 발표 콜 원고 게재)",
+                  "url": "https://www.tradingkey.com/news/transcripts/262226615-tradingkey",
+                  "date": "2026-10-20",
+                  "quote": "Trucks will also be a big driver of incremental Super Cruise adoption and digital revenue as we make the technology standard on high-end Silverado and Sierra LD trims and offer on most others. We expect full-size truck Super Cruise penetration to grow 4 to 5x next year, reflecting strong customer demand and our ability to scale the technology across critical customer segments.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "gm-n2-g2",
+              "statement": "최고경영자는 수요가 유지되고 원자재·물류 비용 압박이 누그러진다는 전제에서 2027년이 2026년보다 나을 것이라고 말했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "제너럴 모터스 2026년 3분기 실적 발표 콜 원고 (2026-10-20)",
+                  "publisher": "TradingKey (실적 발표 콜 원고 게재)",
+                  "url": "https://www.tradingkey.com/news/transcripts/262226615-tradingkey",
+                  "date": "2026-10-20",
+                  "quote": "We continue to believe that 2027 will be another strong year and better than 2026, assuming customer demand remains strong, and commodity, logistics and other recent cost pressures moderate.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "counter": [
+            {
+              "id": "gm-n2-c1",
+              "statement": "최고재무책임자는 7월 이후의 원자재 물가 상승을 연간으로 환산하면 2027년 조정 영업이익에 10억~15억 달러가 추가로 깎이고, 합쳐서 약 20억 달러 부담이 된다고 밝혔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "제너럴 모터스 2026년 3분기 실적 발표 콜 원고 (2026-10-20)",
+                  "publisher": "TradingKey (실적 발표 콜 원고 게재)",
+                  "url": "https://www.tradingkey.com/news/transcripts/262226615-tradingkey",
+                  "date": "2026-10-20",
+                  "quote": "If we were to simply annualize the recent incremental commodity inflation since July, it would translate into an additional $1 billion to $1.5 billion of EBIT-adjusted headwind for 2027, which would result in a total headwind for 2027 of roughly $2 billion.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "gm-n2-c2",
+              "statement": "회사는 관세 환경을 근거로 올해 조정 영업이익에 25억~35억 달러 영향이 있을 수 있다고 적었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "제너럴 모터스 10-Q 경영진 설명 (2026-10-20)",
+                  "publisher": "제너럴 모터스 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785826000059/gm-20260930.htm",
+                  "date": "2026-10-20",
+                  "quote": "Based on the current tariff environment, we estimate that impacts to EBIT-adjusted could range from $2.5 billion to $3.5 billion for the year ending December 31, 2026 and may be subject to change if new tariffs or changes to existing tariffs arise.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "what": "경영진 교체 — Sterling Anderson 사장 선임, Mark Reuss 부회장 이동 (2027년 1월 11일 발효)",
+          "kind": "management",
+          "stage": "발표만",
+          "since": "2026-12",
+          "basis": [
+            {
+              "id": "gm-n3-b1",
+              "statement": "테슬라 오토파일럿과 자율주행 기업 Aurora를 거친 Sterling Anderson이 사장으로 선임돼 소프트웨어와 차량 개발을 함께 맡고, 발령은 1월 11일 발효된다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "GM promotes Anderson, Reuss amid Barra succession speculation",
+                  "publisher": "CNBC",
+                  "url": "https://www.cnbc.com/2026/12/15/gm-sterling-anderson-president-mark-reuss-vice-chair.html",
+                  "date": "2026-12-15",
+                  "quote": "General Motors on Tuesday named Sterling Anderson as its next president, giving one of the company's potential CEO candidates additional oversight of its software and vehicle development. Anderson will succeed GM President Mark Reuss, a veteran of the automaker, who will become vice chair of the company. A spokeswoman for the automaker said the promotions will take effect Jan. 11.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "gm-n3-b2",
+              "statement": "최고경영자는 선임 이유로 자동차 소프트웨어·자율주행·로보틱스를 아우르는 보기 드문 경력을 들었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "GM promotes Anderson, Reuss amid Barra succession speculation",
+                  "publisher": "CNBC",
+                  "url": "https://www.cnbc.com/2026/12/15/gm-sterling-anderson-president-mark-reuss-vice-chair.html",
+                  "date": "2026-12-15",
+                  "quote": "Sterling brings a rare combination of experience in automotive software, autonomy, and robotics — fields where hardware and software must work seamlessly together.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "revenueImpact": [],
+          "profitImpact": [],
+          "expectedGrowth": [],
+          "counter": []
+        }
+      ],
+      "growthLink": "코드 33으로 본 최근 3분기 매출 증가율은 -1.3% → 2.1% → 3.3%로 올라섰고, 3분기 순이익은 1년 전보다 151.3% 늘었다. 회사는 3분기 매출 증가의 주된 이유로 풀사이즈 픽업과 크로스오버의 도매 판매 증가를 들었고, 9개월 누계 북미 매출 증가 요인에는 소프트웨어 기반 서비스·구독 매출 증가를 함께 적었다. 다만 3분기 이익 급증의 큰 몫은 보증 관련 비용 9억 달러 감소와 전기차 관련 재고평가 조정 4억 달러 감소 같은 비용 쪽이어서, 이익 증가가 새 동력만으로 설명되지는 않는다.",
+      "quality": {
+        "newProduct": [
+          {
+            "id": "gm-q-np1",
+            "statement": "새로운 것은 차량에 얹어 파는 구독 서비스다 — 3분기 OnStar Digital·Super Cruise 인식 매출이 8억 달러를 넘어 1년 전보다 15% 늘었다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "제너럴 모터스 2026년 3분기 실적 발표 콜 원고 (2026-10-20)",
+                "publisher": "TradingKey (실적 발표 콜 원고 게재)",
+                "url": "https://www.tradingkey.com/news/transcripts/262226615-tradingkey",
+                "date": "2026-10-20",
+                "quote": "OnStar Digital and Super Cruise delivered recognized revenue of over $800 million in the third quarter, up 15% year-over-year. We are on track for more than $3 billion in realized revenue for calendar year 2026 and expect to approach $7.5 billion in deferred revenue by year-end.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "marketShare": [
+          {
+            "id": "gm-q-ms1",
+            "statement": "점유율은 늘지 않고 줄었다 — 9개월 누계 미국 시장점유율 16.4%로 1년 전보다 0.7%p 하락했다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "제너럴 모터스 10-Q 경영진 설명 (2026-10-20)",
+                "publisher": "제너럴 모터스 (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785826000059/gm-20260930.htm",
+                "date": "2026-10-20",
+                "quote": "Our total vehicle sales in the U.S., our largest market in North America, were 2.0 million units for a market share of 16.4% in the nine months ended September 30, 2026, representing a decrease of 0.7 percentage points compared to the corresponding period in 2025.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "gm-q-ms2",
+            "statement": "중국에서도 9개월 누계 점유율이 6.7%로 1년 전보다 0.3%p 낮아졌다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "제너럴 모터스 10-Q 경영진 설명 (2026-10-20)",
+                "publisher": "제너럴 모터스 (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785826000059/gm-20260930.htm",
+                "date": "2026-10-20",
+                "quote": "Our total vehicle sales in China were 1.1 million units for a market share of 6.7% in the nine months ended September 30, 2026, representing a decrease of 0.3 percentage points compared to the corresponding period in 2025.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "marketStructure": [],
+        "salesMargin": [
+          {
+            "id": "gm-q-sm1",
+            "statement": "회사는 수익성 높은 내연기관 트럭·SUV를 우선하고 가격 규율을 지키는 것을 매출·마진 전략으로 적었다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "제너럴 모터스 10-Q 경영진 설명 (2026-10-20)",
+                "publisher": "제너럴 모터스 (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785826000059/gm-20260930.htm",
+                "date": "2026-10-20",
+                "quote": "To support strong margins and cash flow, we continue to prioritize profitable ICE vehicles, such as trucks and SUVs. We remain focused on maintaining an efficient cost structure and pricing discipline.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "gm-q-sm2",
+            "statement": "회사가 밝힌 최우선 목표는 북미 부문에서 연 8.0~10.0%의 조정 영업이익률을 지속적으로 내는 것이다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "제너럴 모터스 10-Q 경영진 설명 (2026-10-20)",
+                "publisher": "제너럴 모터스 (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785826000059/gm-20260930.htm",
+                "date": "2026-10-20",
+                "quote": "Looking ahead, our top priority is earning 8.0-10.0% annualized EBIT-adjusted margins in GMNA on a sustained basis.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "costProductivity": [
+          {
+            "id": "gm-q-cp1",
+            "statement": "3분기 북미 조정 영업이익 개선은 보증 관련 비용 9억 달러 감소와 전기차 관련 재고평가 조정 4억 달러 감소 등 비용 쪽이 주된 이유였다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "제너럴 모터스 10-Q 경영진 설명 (2026-10-20)",
+                "publisher": "제너럴 모터스 (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785826000059/gm-20260930.htm",
+                "date": "2026-10-20",
+                "quote": "GMNA EBIT-Adjusted In the three months ended September 30, 2026, EBIT-adjusted increased primarily due to: (1) favorable Cost primarily due to decreased warranty-related costs of $0.9 billion and decreased net realizable value inventory adjustments, primarily EV-related, of $0.4 billion, partially offset by decreased Ultium Cells Holdings LLC equity earnings of $0.2 billion, increased engineering costs of $0.2 billion",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "gm-q-cp2",
+            "statement": "회사는 전기차 생산능력과 공장 배치를 조정하면서 비용을 낮추는 일을 계속 우선하고 있다고 적었다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "제너럴 모터스 10-Q 경영진 설명 (2026-10-20)",
+                "publisher": "제너럴 모터스 (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785826000059/gm-20260930.htm",
+                "date": "2026-10-20",
+                "quote": "We continue to prioritize driving down costs to improve profitability and are aligning our EV capacity and manufacturing footprint.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ]
+      },
+      "narrative": "새로운 것은 자동차가 아니라 자동차에 얹어 파는 구독이다. 회사는 10-Q 경영진 설명에서 9개월 누계 북미 매출이 늘어난 이유 가운데 하나로 소프트웨어 기반 서비스·구독 매출 증가를 직접 적었다. 규모는 실적 발표 콜에서 숫자로 나왔다 — 3분기 OnStar Digital·Super Cruise 인식 매출이 8억 달러를 넘어 1년 전보다 15% 늘었고, 2026년 연간으로는 30억 달러를 넘을 것으로 봤다. 아직 매출로 잡지 않은 이연 매출은 1년 전보다 40% 늘어 연말 75억 달러에 다가가고, 신규 OnStar 구독 100만 건과 Super Cruise 탑재 차량 100만 대가 그 바탕이다. 두 번째 동력은 4분기 후반 인도가 시작되는 차세대 Chevrolet Silverado·GMC Sierra 경트럭이고, 회사는 상위 트림에 Super Cruise를 기본 탑재해 내년 풀사이즈 트럭 탑재 비율이 4~5배로 늘 것으로 본다. 이익 쪽은 구독 자체의 마진을 회사가 아직 숫자로 밝히지 않았고, 3분기 북미 이익 개선의 주된 이유는 보증 관련 비용 9억 달러 감소와 전기차 관련 재고평가 조정 4억 달러 감소 같은 비용 항목이었다. 기대 성장률은 회사 전망이다 — 2027년에도 인식 매출이 두 자릿수로 늘고, 수요가 버티고 비용 압박이 누그러지면 2027년이 2026년보다 낫다는 것이다. 꺾을 수 있는 것은 비용과 점유율이다. 최고재무책임자는 7월 이후 원자재 물가 상승을 연간으로 환산하면 2027년 조정 영업이익에 10억~15억 달러가 더 깎여 합계 약 20억 달러 부담이 된다고 했고, 회사는 관세 영향도 올해 25억~35억 달러로 적었다. 구독의 모수인 차량 판매는 줄고 있어 9개월 누계 미국 점유율은 16.4%로 0.7%p, 중국은 6.7%로 0.3%p 낮아졌다. 12월 15일 발표된 사장 교체는 소프트웨어·자율주행 쪽에 무게를 싣는 인사지만 아직 발표 단계다.",
+      "watch": [
+        "4분기 실적에서 OnStar Digital·Super Cruise 인식 매출이 연간 30억 달러를 넘었는지, 이연 매출이 75억 달러에 닿았는지",
+        "차세대 Silverado·Sierra 인도가 4분기 후반에 실제로 시작돼 북미 도매 물량과 믹스에 잡혔는지",
+        "2027년 가이던스(회사가 내놓는 전망)에서 원자재·관세 부담을 소프트웨어·트럭 성장이 상쇄한다고 제시하는지",
+        "미국 점유율 16.4%의 하락이 멈췄는지 — 구독 모수인 판매대수가 더 줄면 구독 성장도 느려진다",
+        "소프트웨어·서비스의 마진 또는 이익 기여를 회사가 처음으로 숫자로 밝히는지"
+      ],
+      "sourceGap": "국내 증권사 리포트·원문 PDF가 없었고, 회사 IR 페이지와 주주서한 원문은 403으로 열리지 않아 실적 발표 콜은 제3자가 게재한 원고로 읽었다.",
+      "factcheck": {
+        "verdict": "pass",
+        "removed": [],
+        "reasons": []
+      },
+      "status": "done",
+      "v": 2,
+      "researchedOn": "2026-12-22",
+      "asOf": "2026-10-20",
+      "why": "신규",
+      "docs": [
+        {
+          "label": "실적 보도자료 (2026-10-20)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785826000056/gmq32026pressreleaseandfin.htm",
+          "filingDate": "2026-10-20"
+        },
+        {
+          "label": "실적 보도자료 (2026-07-21)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785826000049/gmq22026pressreleaseandfin.htm",
+          "filingDate": "2026-07-21"
+        },
+        {
+          "label": "10-Q 경영진 설명 (2026-10-20)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785826000059/gm-20260930.htm",
+          "filingDate": "2026-10-20"
+        }
+      ],
+      "code33": {
+        "rows": [
+          {
+            "periodEnd": "2026-09-30",
+            "revenueYoy": 3.3,
+            "netIncomeYoy": 151.3,
+            "netMargin": 7.3
+          },
+          {
+            "periodEnd": "2026-06-30",
+            "revenueYoy": 2.1,
+            "netIncomeYoy": -31.1,
+            "netMargin": 3
+          },
+          {
+            "periodEnd": "2026-03-31",
+            "revenueYoy": -1.3,
+            "netIncomeYoy": -5.6,
+            "netMargin": 6.7
+          }
+        ],
+        "rising": {
+          "revenue": true,
+          "netIncome": false,
+          "netMargin": false
+        },
+        "all": false
+      },
+      "quarters": [
+        {
+          "periodEnd": "2026-09-30",
+          "revenue": 45706000000,
+          "netIncome": 3335000000,
+          "yoy": {
+            "revenue": 3.3,
+            "profit": 234.4,
+            "netIncome": 151.3,
+            "priorEnd": "2025-09-30"
+          }
+        },
+        {
+          "periodEnd": "2026-06-30",
+          "revenue": 43762000000,
+          "netIncome": 1305000000,
+          "yoy": {
+            "revenue": 2.1,
+            "profit": -31.4,
+            "netIncome": -31.1,
+            "priorEnd": "2025-06-30"
+          }
+        },
+        {
+          "periodEnd": "2026-03-31",
+          "revenue": 39349000000,
+          "netIncome": 2627000000,
+          "yoy": {
+            "revenue": -1.3,
+            "profit": -12.7,
+            "netIncome": -5.6,
+            "priorEnd": "2025-03-31"
+          }
+        },
+        {
+          "periodEnd": "2025-12-31",
+          "revenue": 40985000000,
+          "netIncome": -3227000000,
+          "yoy": {
+            "revenue": -6,
+            "profit": -339.6,
+            "netIncome": -7.4,
+            "priorEnd": "2024-12-31"
+          }
+        }
+      ],
+      "consensus": {
+        "saleCy": 0.81,
+        "saleNy": 1.58,
+        "epsCy": 26.69,
+        "epsNy": 10.86
+      }
+    },
+    "TWLO": {
+      "ticker": "TWLO",
+      "headline": "AI 에이전트용 대화 인프라로 플랫폼을 갈아끼웠지만, 그 제품 매출은 아직 공개 전",
+      "nVerdict": "부분 충족",
+      "drivers": [
+        {
+          "what": "Twilio 차세대 플랫폼 — Conversation Memory·Conversation Orchestrator·Conversation Intelligence·Agent Connect. 사람과 AI 에이전트가 섞인 대화를 끊기지 않게 잇는 인프라 묶음",
+          "kind": "product",
+          "stage": "출시",
+          "since": "2026-05",
+          "basis": [
+            {
+              "id": "d1b1",
+              "statement": "연례 개발자 행사 SIGNAL 에서 네 가지 플랫폼 기능을 정식 출시(GA)하며 회사를 'AI 시대 고객 참여 인프라'로 다시 규정했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "Twilio’s Next Generation Platform: An Infrastructure Layer for Every Conversation in the Agentic Era 보도자료",
+                  "publisher": "트윌리오 (회사 보도자료)",
+                  "url": "https://www.twilio.com/en-us/press/releases/twilio-s-next-generation-platform--an-infrastructure-layer-for-e",
+                  "date": "2026-05-06",
+                  "quote": "Generally available today, Conversation Memory, Conversation Orchestrator, Conversation Intelligence, and Agent Connect combine to turn disparate interactions into continuous, intelligent, and personal conversations across humans, agents, and systems. … SAN FRANCISCO, May 6, 2026 — Twilio (NYSE: TWLO), the infrastructure for customer engagement in the AI era, kicked off its user conference, SIGNAL, by unveiling its next generation platform capabilities for the agentic era.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1b2",
+              "statement": "경영진은 2분기 실적 보도자료에서 SIGNAL 의 플랫폼 개편을 '새로운 장'이라고 직접 설명했고, 그 뒤에도 음성 AI 기능을 추가로 내놓았다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "2분기 실적 보도자료 (2026-08-06)",
+                  "publisher": "트윌리오 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1447669/000144766926000088/twloq226ex991.htm",
+                  "date": "2026-08-06",
+                  "quote": "“We are in a powerful new chapter at Twilio, marked by another quarter of organic growth acceleration as well as record profitability and free cash flow,” said Khozema Shipchandler, CEO of Twilio. “At SIGNAL, we unveiled a revamped Twilio platform giving customers the building blocks they need to power rich, lifelong conversations. In a world where humans and AI agents increasingly work side by side, Twilio is providing the infrastructure to power them both.”",
+                  "verified": "ok",
+                  "httpStatus": 200
+                },
+                {
+                  "title": "Twilio Unveils Voice AI Capabilities 보도자료",
+                  "publisher": "트윌리오 (회사 보도자료)",
+                  "url": "https://www.twilio.com/en-us/press/releases/twilio-unveils-voice-ai-capabilities-for-businesses-to-deploy-na",
+                  "date": "2026-11-17",
+                  "quote": "Twilio Unveils Voice AI Capabilities for Businesses to Deploy Natural-Sounding AI Voice Agents at Scale",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "revenueImpact": [
+            {
+              "id": "d1r1",
+              "statement": "회사는 3분기 매출이 2.591억 달러(20%) 늘어난 원인을 '기존 고객의 제품 사용량 증가'(기존 고객 매출 확장률 114%)와 신규 계정 8,100만 달러로 설명했고, 신제품별 매출은 따로 공개하지 않았다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "10-Q 경영진 설명 (2026-10-30)",
+                  "publisher": "트윌리오 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1447669/000144766926000110/twlo-20260930.htm",
+                  "date": "2026-10-30",
+                  "quote": "In the three months ended September 30, 2026, revenue increased by $259.1 million, or 20%, compared to the same period last year. This increase was primarily attributable to the increased usage of our products by our existing customers, as reflected in our DBNE of 114%, as well as an increase of $81.0 million in revenue derived from customer accounts not captured in our DBNE calculation, which are primarily new customer accounts. The increase includes $53.1 million in revenue related to the incremental A2P fees introduced by major U.S. carriers since the third quarter of 2025.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1r2",
+              "statement": "3분기 매출은 15.6억 달러로 1년 전보다 20% 늘었고, 인수·수수료 효과를 뺀 유기 성장은 16% 였다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "3분기 실적 보도자료 (2026-10-29)",
+                  "publisher": "트윌리오 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1447669/000144766926000106/twloq326ex991.htm",
+                  "date": "2026-10-29",
+                  "quote": "• Revenue of $1.56 billion, up 20% year-over-year. Organic revenue growth was 16% year-over-year.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "profitImpact": [
+            {
+              "id": "d1p1",
+              "statement": "제품별 이익은 공개되지 않았고, 전사 기준으로 3분기 영업이익이 1.486억 달러로 1년 전보다 263% 늘었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "3분기 실적 보도자료 (2026-10-29)",
+                  "publisher": "트윌리오 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1447669/000144766926000106/twloq326ex991.htm",
+                  "date": "2026-10-29",
+                  "quote": "• GAAP income from operations of $148.6 million, up 263% year-over-year.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1p2",
+              "statement": "회사는 연구개발비를 통신·기억·AI 오케스트레이션을 묶는 쪽에 집중 투입하고 있다고 밝혔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "10-Q 경영진 설명 (2026-10-30)",
+                  "publisher": "트윌리오 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1447669/000144766926000110/twlo-20260930.htm",
+                  "date": "2026-10-30",
+                  "quote": "We are investing strategically in alignment with our focus on combining communications, memory, and AI orchestration with identity, governance and observability to enable businesses to deliver continuous, personal and secure conversations.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "expectedGrowth": [
+            {
+              "id": "d1e1",
+              "statement": "회사 가이던스(회사가 내놓은 전망) 기준 2026년 연간 매출 성장률은 20%, 유기 성장률은 15% 로, 직전 전망인 18~18.5%·13~13.5% 에서 올렸다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "3분기 실적 보도자료 (2026-10-29)",
+                  "publisher": "트윌리오 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1447669/000144766926000106/twloq326ex991.htm",
+                  "date": "2026-10-29",
+                  "quote": "For fiscal year 2026, Twilio is raising its reported revenue growth outlook to 20% compared with 18% to 18.5% previously, and its organic revenue growth range outlook to 15% year-over-year compared with 13% to 13.5% previously. In addition, Twilio expects full-year non-GAAP gross profit growth to be similar to its organic revenue growth range. Lastly, Twilio is raising its 2026 non-GAAP income from operations range to $1.19 billion to $1.20 billion compared to $1.135 billion to $1.155 billion previously, and raising its 2026 free cash flow range to $1.19 billion to $1.20 billion compared to $1.135 billion to $1.155 billion previously.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "counter": [
+            {
+              "id": "d1c1",
+              "statement": "회사 스스로 4분기 유기 성장률을 11~12% 로 제시해, 3분기 16% 에서 둔화를 예고했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "3분기 실적 보도자료 (2026-10-29)",
+                  "publisher": "트윌리오 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1447669/000144766926000106/twloq326ex991.htm",
+                  "date": "2026-10-29",
+                  "quote": "For the fourth quarter ending December 31, 2026, Twilio is initiating a revenue range of $1.595 to $1.605 billion, which implies a reported revenue growth range of 17% to 17.5% and an organic revenue growth range of 11% to 12% year-over-year.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "what": "미국 주요 이동통신사의 A2P(기업→개인 문자) 수수료 인상 — 업계 조건 변화. 회사는 원가 그대로 고객에게 넘기며 매출·원가를 같이 인식한다",
+          "kind": "industry",
+          "stage": "매출 발생 중",
+          "since": "2025",
+          "basis": [
+            {
+              "id": "d2b1",
+              "statement": "최근 몇 분기 동안 미국 주요 이동통신사가 기업 발신 문자에 붙는 망 이용료를 올렸고, 회사는 이를 원가대로 고객에게 전가하고 있다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "10-Q 경영진 설명 (2026-10-30)",
+                  "publisher": "트윌리오 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1447669/000144766926000110/twlo-20260930.htm",
+                  "date": "2026-10-30",
+                  "quote": "In recent quarters, major U.S. mobile carriers have increased network service provider fees for A2P messages delivered to their subscribers, and such fees may increase further over time. We pass these fees through to our customers at cost. As a result, we recognize an equal amount of revenue and cost of revenue related to these fees. The increased fees do not impact our gross profit, but they create a headwind to our gross margins.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "revenueImpact": [
+            {
+              "id": "d2r1",
+              "statement": "3분기 매출 증가분에는 이 수수료에서 온 5,310만 달러가 들어 있고, 9개월 누적으로는 1.678억 달러다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "10-Q 경영진 설명 (2026-10-30)",
+                  "publisher": "트윌리오 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1447669/000144766926000110/twlo-20260930.htm",
+                  "date": "2026-10-30",
+                  "quote": "The increase includes $53.1 million in revenue related to the incremental A2P fees introduced by major U.S. carriers since the third quarter of 2025. … This includes an increase of $167.8 million in revenue related to the incremental A2P fees introduced by major U.S. carriers since the beginning of 2025.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "profitImpact": [
+            {
+              "id": "d2p1",
+              "statement": "회사는 이 수수료가 매출총이익은 늘리지 않고 매출총이익률에는 역풍이 된다고 명시했다 — 즉 이익에 기여하지 않는 매출이다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "10-Q 경영진 설명 (2026-10-30)",
+                  "publisher": "트윌리오 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1447669/000144766926000110/twlo-20260930.htm",
+                  "date": "2026-10-30",
+                  "quote": "The increased fees do not impact our gross profit, but they create a headwind to our gross margins.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "expectedGrowth": [],
+          "counter": [
+            {
+              "id": "d2c1",
+              "statement": "회사는 이 수수료가 앞으로 더 오를 수 있다고 적었다 — 겉보기 매출 성장률과 실제 유기 성장률의 간격이 더 벌어질 수 있다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "10-Q 경영진 설명 (2026-10-30)",
+                  "publisher": "트윌리오 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1447669/000144766926000110/twlo-20260930.htm",
+                  "date": "2026-10-30",
+                  "quote": "In recent quarters, major U.S. mobile carriers have increased network service provider fees for A2P messages delivered to their subscribers, and such fees may increase further over time.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "growthLink": "코드 33 은 세 줄 모두 '오르는 중'이 아니다 — 매출 증가율은 1분기 20.0%, 2분기 22.0%, 3분기 19.9% 로 가운데가 가장 높고, 순이익률도 6.4%·71.2%·10.3% 로 2분기만 튄다. 2분기 순이익률이 71.2% 까지 간 것은 영업이 좋아져서가 아니라 미국 이연법인세 평가충당금을 푼 9.371억 달러의 세금 이익 때문이라고 회사가 직접 설명했다. 영업 단에서는 3분기 매출이 20% 느는 동안 영업비용이 4% 늘어 영업이익률이 3%에서 10%로 올라갔지만, 회사는 그 매출 증가를 '기존 고객의 사용량 증가'로 설명했을 뿐 새 플랫폼 제품에 귀속시키지 않았다.",
+      "quality": {
+        "newProduct": [
+          {
+            "id": "q1",
+            "statement": "사람과 AI 에이전트가 섞인 대화를 잇는 네 가지 플랫폼 기능이 정식 출시되어 팔리고 있다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Twilio 차세대 플랫폼 보도자료 (2026-05-06)",
+                "publisher": "트윌리오 (회사 보도자료)",
+                "url": "https://www.twilio.com/en-us/press/releases/twilio-s-next-generation-platform--an-infrastructure-layer-for-e",
+                "date": "2026-05-06",
+                "quote": "Generally available today, Conversation Memory, Conversation Orchestrator, Conversation Intelligence, and Agent Connect combine to turn disparate interactions into continuous, intelligent, and personal conversations across humans, agents, and systems.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "marketShare": [
+          {
+            "id": "q2",
+            "statement": "기존 고객이 1년 전보다 얼마나 더 쓰는지를 보여 주는 매출 확장률이 3분기 114% 로, 1년 전 109% 보다 올랐다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "3분기 실적 보도자료 (2026-10-29)",
+                "publisher": "트윌리오 (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1447669/000144766926000106/twloq326ex991.htm",
+                "date": "2026-10-29",
+                "quote": "• Dollar-Based Net Expansion Rate of 114% for the third quarter of 2026 compared to Dollar-Based Net Expansion Rate of 109% for the third quarter of 2025.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "q3",
+            "statement": "점유율 확대 방법으로는 제품 혁신, 예측·생성형 AI 활용, 파트너사 확대, 교차 판매, 해외 확장을 들었다 — 점유율 수치 자체는 공시에 없다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "10-Q 경영진 설명 (2026-10-30)",
+                "publisher": "트윌리오 (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1447669/000144766926000110/twlo-20260930.htm",
+                "date": "2026-10-30",
+                "quote": "To increase revenue and grow market share, we intend to drive product innovation, leverage predictive and generative AI, further enhance our independent software vendor (“ISV”), reseller and other partner relationships, improve our self-service capabilities, cross-sell our products, and expand internationally.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "marketStructure": [
+          {
+            "id": "q4",
+            "statement": "회사는 자기 시장을 '치열한 경쟁 시장'이라고 적었다 — 소수 기업이 지배하는 구조라는 근거는 공시에 없다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "3분기 실적 보도자료 (2026-10-29)",
+                "publisher": "트윌리오 (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1447669/000144766926000106/twloq326ex991.htm",
+                "date": "2026-10-29",
+                "quote": "our ability to compete effectively in intensely competitive markets",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "salesMargin": [
+          {
+            "id": "q5",
+            "statement": "회사는 비용 절감과 효율화로 레버리지를 내는 동시에 마진이 더 높은 제품의 성장에 힘을 싣고 있다고 밝혔다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "10-Q 경영진 설명 (2026-10-30)",
+                "publisher": "트윌리오 (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1447669/000144766926000110/twlo-20260930.htm",
+                "date": "2026-10-30",
+                "quote": "We are focused on driving leverage through these cost savings and efficiency initiatives, as well as efforts to drive growth in higher margin products.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "q6",
+            "statement": "일회성을 뺀 회사 기준(비GAAP) 영업이익률은 3분기 21% 로 1년 전 18% 보다 올랐다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "3분기 실적 보도자료 (2026-10-29)",
+                "publisher": "트윌리오 (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1447669/000144766926000106/twloq326ex991.htm",
+                "date": "2026-10-29",
+                "quote": "Non-GAAP operating margin | 21 | % | 18 | % |",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "costProductivity": [
+          {
+            "id": "q7",
+            "statement": "업무 자동화, 인프라 현대화, AI 활용, 인력 계획 조정으로 비용을 줄이겠다고 경영진이 적었다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "10-Q 경영진 설명 (2026-10-30)",
+                "publisher": "트윌리오 (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1447669/000144766926000110/twlo-20260930.htm",
+                "date": "2026-10-30",
+                "quote": "We also intend to optimize our business and take measures to reduce costs, including simplifying and further automating our business processes, modernizing our infrastructure, leveraging AI, enacting certain workforce planning initiatives, optimizing utilization of our distributed workforce and implementing other initiatives targeted at improving efficiencies in our business.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "q8",
+            "statement": "3분기 판매·마케팅비는 1년 전보다 2% 줄었고, 전체 영업비용 증가율은 4% 에 그쳤다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "10-Q 경영진 설명 (2026-10-30) · 영업비용 표",
+                "publisher": "트윌리오 (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1447669/000144766926000110/twlo-20260930.htm",
+                "date": "2026-10-30",
+                "quote": "Sales and marketing | 216,646 | 220,627 | (3,981) | (2) | % | \nGeneral and administrative | 114,887 | 108,191 | 6,696 | 6 | % | \nTotal operating expenses | $ | 611,900 | $ | 591,129 | $ | 20,771 | 4 | % |",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ]
+      },
+      "narrative": "새로운 것은 분명히 있다. 회사는 연례 개발자 행사 SIGNAL 에서 Conversation Memory·Conversation Orchestrator·Conversation Intelligence·Agent Connect 네 가지를 정식 출시하고, 스스로를 'AI 시대 고객 참여 인프라'로 다시 규정했다. 문제는 매출 연결이다 — 회사는 3분기 매출이 2.591억 달러(20%) 늘어난 원인을 '기존 고객의 제품 사용량 증가'(기존 고객 매출 확장률 114%)와 신규 계정 8,100만 달러로만 설명했고, 새 플랫폼 제품의 매출은 따로 밝히지 않았다. 간접 신호는 나쁘지 않다. 기존 고객 매출 확장률이 1년 전 109%에서 114%로 올랐고, 일회성을 뺀 회사 기준(비GAAP) 영업이익률도 18%에서 21%로 올라갔다. 다만 겉보기 매출 성장률 20%와 유기 성장률(인수·수수료 효과를 뺀 성장) 16%의 차이 상당 부분은 미국 통신사 문자 수수료 전가에서 나오는데, 회사는 이 수수료가 매출총이익은 늘리지 않고 마진에는 역풍이라고 못 박았다. 기대 성장률은 회사 가이던스(회사가 내놓은 전망) 기준으로 2026년 매출 20%·유기 15% 이고, 직전 전망 18~18.5%·13~13.5% 에서 올렸다. 그런데 같은 보도자료에서 4분기 유기 성장률을 11~12% 로 제시해, 3분기 16% 대비 둔화를 회사 스스로 예고했다. 이 그림을 꺾을 수 있는 것은 그 둔화가 실제로 굳어지는 경우와, 회사가 위험 요인으로 적은 치열한 경쟁이다.",
+      "watch": [
+        "4분기 유기 성장률이 회사가 제시한 11~12% 범위를 넘는지 — 넘으면 새 플랫폼의 기여를 믿을 근거가 생긴다",
+        "회사가 Conversation·Agent Connect 계열 제품의 매출이나 채택 고객 수를 처음으로 숫자로 공개하는지",
+        "문자 수수료 전가가 커지는 와중에도 비GAAP 영업이익률이 21% 위로 더 오르는지"
+      ],
+      "sourceGap": "실적 발표 콜 원고와 국내 증권사 리포트(원문 PDF 포함)를 받지 못해, 새 플랫폼 제품별 매출·채택 수치는 확인하지 못했다.",
+      "factcheck": {
+        "verdict": "partial",
+        "removed": [
+          "d1c2"
+        ],
+        "reasons": [
+          "d1c2 makes a compound claim about both competitive risk and rapidly changing AI environment. The quote only supports the competitive risk attribution. No evidence provided that the company cited AI environment changes as a risk factor."
+        ],
+        "narrativeFixed": true
+      },
+      "narrativeOriginal": "새로운 것은 분명히 있다. 회사는 연례 개발자 행사 SIGNAL 에서 Conversation Memory·Conversation Orchestrator·Conversation Intelligence·Agent Connect 네 가지를 정식 출시하고, 스스로를 'AI 시대 고객 참여 인프라'로 다시 규정했다. 그 뒤에도 자연스러운 음성 AI 상담원을 만들 수 있는 기능을 추가로 내놓으며 같은 방향으로 계속 제품을 밀고 있다. 문제는 매출 연결이다 — 회사는 3분기 매출이 2.591억 달러(20%) 늘어난 원인을 '기존 고객의 제품 사용량 증가'(기존 고객 매출 확장률 114%)와 신규 계정 8,100만 달러로만 설명했고, 새 플랫폼 제품의 매출은 따로 밝히지 않았다. 간접 신호는 나쁘지 않다. 기존 고객 매출 확장률이 1년 전 109%에서 114%로 올랐고, 일회성을 뺀 회사 기준(비GAAP) 영업이익률도 18%에서 21%로 올라갔다. 다만 겉보기 매출 성장률 20%와 유기 성장률(인수·수수료 효과를 뺀 성장) 16%의 차이 상당 부분은 미국 통신사 문자 수수료 전가에서 나오는데, 회사는 이 수수료가 매출총이익은 늘리지 않고 마진에는 역풍이라고 못 박았다. 기대 성장률은 회사 가이던스(회사가 내놓은 전망) 기준으로 2026년 매출 20%·유기 15% 이고, 직전 전망 18~18.5%·13~13.5% 에서 올렸다. 그런데 같은 보도자료에서 4분기 유기 성장률을 11~12% 로 제시해, 3분기 16% 대비 둔화를 회사 스스로 예고했다. 이 그림을 꺾을 수 있는 것은 그 둔화가 실제로 굳어지는 경우와, 회사가 위험 요인으로 적은 치열한 경쟁·빠르게 바뀌는 AI 환경이다.",
+      "status": "done",
+      "v": 2,
+      "researchedOn": "2026-12-22",
+      "asOf": "2026-10-30",
+      "why": "신규",
+      "docs": [
+        {
+          "label": "실적 보도자료 (2026-10-29)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1447669/000144766926000106/twloq326ex991.htm",
+          "filingDate": "2026-10-29"
+        },
+        {
+          "label": "실적 보도자료 (2026-08-06)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1447669/000144766926000088/twloq226ex991.htm",
+          "filingDate": "2026-08-06"
+        },
+        {
+          "label": "10-Q 경영진 설명 (2026-10-30)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1447669/000144766926000110/twlo-20260930.htm",
+          "filingDate": "2026-10-30"
+        }
+      ],
+      "code33": {
+        "rows": [
+          {
+            "periodEnd": "2026-09-30",
+            "revenueYoy": 19.9,
+            "netIncomeYoy": 332.7,
+            "netMargin": 10.3
+          },
+          {
+            "periodEnd": "2026-06-30",
+            "revenueYoy": 22,
+            "netIncomeYoy": 4659.4,
+            "netMargin": 71.2
+          },
+          {
+            "periodEnd": "2026-03-31",
+            "revenueYoy": 20,
+            "netIncomeYoy": 350.3,
+            "netMargin": 6.4
+          }
+        ],
+        "rising": {
+          "revenue": false,
+          "netIncome": false,
+          "netMargin": false
+        },
+        "all": false
+      },
+      "quarters": [
+        {
+          "periodEnd": "2026-09-30",
+          "revenue": 1559536000,
+          "netIncome": 161157000,
+          "yoy": {
+            "revenue": 19.9,
+            "profit": 263,
+            "netIncome": 332.7,
+            "priorEnd": "2025-09-30"
+          }
+        },
+        {
+          "periodEnd": "2026-06-30",
+          "revenue": 1499089000,
+          "netIncome": 1067209000,
+          "yoy": {
+            "revenue": 22,
+            "profit": 128.6,
+            "netIncome": 4659.4,
+            "priorEnd": "2025-06-30"
+          }
+        },
+        {
+          "periodEnd": "2026-03-31",
+          "revenue": 1406907000,
+          "netIncome": 90139000,
+          "yoy": {
+            "revenue": 20,
+            "profit": 366.5,
+            "netIncome": 350.3,
+            "priorEnd": "2025-03-31"
+          }
+        },
+        {
+          "periodEnd": "2025-12-31",
+          "revenue": 1365930000,
+          "netIncome": -45688000,
+          "yoy": {
+            "revenue": 14.3,
+            "profit": 313.7,
+            "netIncome": -278.6,
+            "priorEnd": "2024-12-31"
+          }
+        }
+      ],
+      "consensus": {
+        "saleCy": 19.79,
+        "saleNy": 11.63,
+        "epsCy": 26.22,
+        "epsNy": 11.26
+      }
+    },
+    "RDDT": {
+      "ticker": "RDDT",
+      "headline": "AI 광고 자동화와 동영상 광고가 광고 단가 34% 상승을 이끄는 중, 검색 유입은 꺾였다",
+      "nVerdict": "충족",
+      "drivers": [
+        {
+          "what": "Reddit Max 캠페인 — 광고 제작·입찰·집행을 자동화하는 AI 광고 도구. 2026년 전면 공개 후 광고 API 연결과 외부 도구(Smartly) 연동까지 확대",
+          "kind": "product",
+          "stage": "이익 기여 중",
+          "since": "2026",
+          "basis": [
+            {
+              "id": "d1b1",
+              "statement": "레딧은 AI 광고 자동화 도구인 Reddit Max 캠페인을 전면 공개로 확대하고 광고 API 접근과 Smartly 연동을 더했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "레딧 3분기 실적 보도자료 (2026-10-29)",
+                  "publisher": "Reddit, Inc. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1713445/000171344526000114/exhibit992q326.htm",
+                  "date": "2026-10-29",
+                  "quote": "Expanded Reddit Max campaigns to general availability, adding Advertising API access, Smartly integration, and streamlining campaign management",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1b2",
+              "statement": "앱 설치 성과를 자동 최적화하는 기능에서 광고주 수가 직전 분기 대비 60% 이상, 매출이 150% 이상 늘었다고 회사가 적었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "레딧 2분기 실적 보도자료 (2026-07-30)",
+                  "publisher": "Reddit, Inc. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1713445/000171344526000098/exhibit992q226.htm",
+                  "date": "2026-07-30",
+                  "quote": "Reddit Max campaigns Made generally available Growing adoption, driving revenue App Event Optimization 60%+ advertiser growth vs. Q1 150%+ revenue growth vs. Q1",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "revenueImpact": [
+            {
+              "id": "d1r1",
+              "statement": "회사는 매출 증가가 주로 광고 매출 2.977억 달러 증가(54%) 때문이고, 그 원인은 광고 단가 상승이라고 설명했다 — 3분기 광고 단가는 1년 전보다 약 34% 올랐다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "레딧 10-Q 경영진 설명 (2026-10-30)",
+                  "publisher": "Reddit, Inc. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1713445/000171344526000116/rddt-20260930.htm",
+                  "date": "2026-10-30",
+                  "quote": "The growth in revenue during the three and nine month periods was due primarily to an increase in advertising revenue of $297.7 million and $860.5 million, or 54% and 63%, respectively, as compared to the prior year periods driven by an increase in pricing and, to a lesser extent, an increase in impressions delivered. During the three and nine months ended September 30, 2026, the price of ads increased by approximately 34% and 35%, respectively, compared to the prior year periods driven by improved performance across the full funnel of ad objectives and higher advertiser demand.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1r2",
+              "statement": "3분기 광고 매출은 8.47억 달러로 1년 전보다 54% 늘었고, 이 광고 매출이 전사 매출의 94.6%를 차지했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "레딧 26Q3 Review — 매출 컨센서스 2.3% 상회, 4분기 가이던스는 열두 건 만에 첫 하회",
+                  "publisher": "대신증권",
+                  "url": "https://rreport.einfomax.co.kr/report/eqmizxxmxgqqemzgcgxeggg.pdf",
+                  "date": "2026-10-29",
+                  "quote": "3분기 매출은 8.95억달러로 컨센서스(8.75억달러)를 2.3% 상회했지만, 전년 대비 증가율은 53%로 5개 분기 연속 낮아졌다. 광고 매출 8.47억달러(+54%)가 전사 매출의 94.6%를 차지했다.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "profitImpact": [
+            {
+              "id": "d1p1",
+              "statement": "광고 단가로 번 매출이 거의 그대로 이익으로 남아, 3분기 매출총이익률은 91.5%, 순이익은 2.83억 달러(순이익률 32%), 조정 EBITDA(이자·세금·감가상각·주식보상 전 영업이익)는 4.02억 달러(마진 45%)였다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "레딧 3분기 실적 보도자료 (2026-10-29)",
+                  "publisher": "Reddit, Inc. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1713445/000171344526000114/exhibit992q326.htm",
+                  "date": "2026-10-29",
+                  "quote": "Revenue was $895 million, an increase of 53% year-over-year Gross margin was 91.5%, up 50 bps year-over-year Net income was $283 million and net margin was 32%, an improvement of $121 million from the prior year Adjusted EBITDA&sup1; was $402 million and Adjusted EBITDA margin was 45%, an improvement of $166 million from the prior year",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1p2",
+              "statement": "매출이 조정 비용보다 1.3배 빠르게 늘어 비용 구조가 고정비형임을 보여 줬다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "레딧 3분기 실적 보도자료 (2026-10-29)",
+                  "publisher": "Reddit, Inc. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1713445/000171344526000114/exhibit992q326.htm",
+                  "date": "2026-10-29",
+                  "quote": "Total revenue grew 1.3x times as fast as total adjusted costs and expenses&sup3; year-over-year",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "expectedGrowth": [
+            {
+              "id": "d1e1",
+              "statement": "회사가 내놓은 4분기 전망(가이던스)은 매출 10.0억~10.3억 달러, 조정 EBITDA 4.80억~5.10억 달러다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "레딧 26Q3 Review — 매출 컨센서스 2.3% 상회, 4분기 가이던스는 열두 건 만에 첫 하회",
+                  "publisher": "대신증권",
+                  "url": "https://rreport.einfomax.co.kr/report/eqmizxxmxgqqemzgcgxeggg.pdf",
+                  "date": "2026-10-29",
+                  "quote": "4분기 매출 가이던스 10.0억~10.3억달러(+38~42%)는 컨센서스 10.5억달러를 약 3% 밑돌아 열두 건의 가이던스 이력에서 컨센서스를 하회한 첫 사례가 됐다. 수익성 가이던스는 반대 방향을 가리킨다. 4분기 조정 상각전영업이익 가이던스 4.80억~5.10억달러는 마진 48.0~49.5%를 시사한다.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1e2",
+              "statement": "대신증권이 정리한 시장 컨센서스는 2027년 매출 44.94억 달러(32.5% 증가)와 주당순이익 7.14달러이며, 이 추정이 유지되는지가 관건이라고 적었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "레딧 26Q3 Review — 매출 컨센서스 2.3% 상회, 4분기 가이던스는 열두 건 만에 첫 하회",
+                  "publisher": "대신증권",
+                  "url": "https://rreport.einfomax.co.kr/report/eqmizxxmxgqqemzgcgxeggg.pdf",
+                  "date": "2026-10-29",
+                  "quote": "단기 주가 경로는 추정치 리비전 속도가 좌우할 가능성이 높다. FY26 주당순이익 5.40달러, FY27 매출 44.94억달러(+32.5%)·주당순이익 7.14달러 추정치가 유지되는지가 밸류에이션 평가의 핵심 변수다.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "counter": [
+            {
+              "id": "d1c1",
+              "statement": "광고 매출 증가율은 84%에서 54%까지 분기마다 낮아졌다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "레딧 26Q3 Review — 매출 컨센서스 2.3% 상회, 4분기 가이던스는 열두 건 만에 첫 하회",
+                  "publisher": "대신증권",
+                  "url": "https://rreport.einfomax.co.kr/report/eqmizxxmxgqqemzgcgxeggg.pdf",
+                  "date": "2026-10-29",
+                  "quote": "광고 매출 증가율은 84%에서 54%까지 매 분기 낮아졌다. 다만 대형 광고주 매출이 전년 대비 80% 넘게 늘고 중견 광고주 수는 50% 이상, 해외 광고 매출은 68% 증가해 광고 수요 자체는 견조했다.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1c2",
+              "statement": "4분기 매출 전망은 열두 번의 전망 가운데 처음으로 시장 기대치를 밑돌았다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "레딧 26Q3 Review — 매출 컨센서스 2.3% 상회, 4분기 가이던스는 열두 건 만에 첫 하회",
+                  "publisher": "대신증권",
+                  "url": "https://rreport.einfomax.co.kr/report/eqmizxxmxgqqemzgcgxeggg.pdf",
+                  "date": "2026-10-29",
+                  "quote": "4분기 매출 가이던스 10.0억~10.3억달러(+38~42%)는 컨센서스 10.5억달러를 약 3% 밑돌아 열두 건의 가이던스 이력에서 컨센서스를 하회한 첫 사례가 됐다.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "what": "동영상 광고와 리드 생성 광고 — 15초 동영상 시청 목표를 공개 베타로 내놓고, 문의 고객을 모아 주는 리드 생성 기능을 확장",
+          "kind": "product",
+          "stage": "매출 발생 중",
+          "since": "2026",
+          "basis": [
+            {
+              "id": "d2b1",
+              "statement": "근거 없음(출처에 없는 숫자라 제거됨)",
+              "evidence_level": "no_source",
+              "sources": [
+                {
+                  "title": "레딧 3분기 실적 보도자료 (2026-10-29)",
+                  "publisher": "Reddit, Inc. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1713445/000171344526000114/exhibit992q326.htm",
+                  "date": "2026-10-29",
+                  "quote": "Building on the momentum of our six-second engaged video views goal, we launched 15-second engaged video views to public beta. Early testers saw: 71% increase in video completion rate for 15-second engaged video views 51% increase in 15-second view-through rate",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ],
+              "statementOriginal": "회사는 6초 시청 목표에 이어 15초 동영상 시청 목표를 공개 베타로 내놓았고, 초기 테스트에서 영상 완주율이 71%, 시청 전환율이 51% 높아졌다고 적었다.",
+              "stripped": true
+            },
+            {
+              "id": "d2b2",
+              "statement": "기업 구매 결정권자가 모이는 점을 내세워, 높은 관심을 실제 문의로 바꾸는 리드 생성 기능을 보강했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "레딧 3분기 실적 보도자료 (2026-10-29)",
+                  "publisher": "Reddit, Inc. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1713445/000171344526000114/exhibit992q326.htm",
+                  "date": "2026-10-29",
+                  "quote": "We enhanced our Lead Generation capabilities to help businesses and advertisers turn high-intent engagement into measurable leads and demand",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "revenueImpact": [
+            {
+              "id": "d2r1",
+              "statement": "3분기 동영상 광고 매출이 1년 전의 2배 이상으로 늘었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "레딧 3분기 실적 보도자료 (2026-10-29)",
+                  "publisher": "Reddit, Inc. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1713445/000171344526000114/exhibit992q326.htm",
+                  "date": "2026-10-29",
+                  "quote": "2x+ y/y video ad revenue growth in Q3",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d2r2",
+              "statement": "새 광고 지면을 포함한 지면 최적화로 광고 노출량이 1년 전보다 약 15% 늘었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "레딧 10-Q 경영진 설명 (2026-10-30)",
+                  "publisher": "Reddit, Inc. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1713445/000171344526000116/rddt-20260930.htm",
+                  "date": "2026-10-30",
+                  "quote": "During the three and nine months ended September 30, 2026, ad impressions delivered increased by approximately 15% and 21%, respectively, compared to the prior year periods driven in part by ad load optimization and improvements, including new ad placements.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "profitImpact": [],
+          "expectedGrowth": [],
+          "counter": [
+            {
+              "id": "d2c1",
+              "statement": "회사는 9월에 수요가 몰리면서 예약된 광고 물량 일부가 집행되지 않았다고 답했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "레딧 26Q3 Review — 매출 컨센서스 2.3% 상회, 4분기 가이던스는 열두 건 만에 첫 하회",
+                  "publisher": "대신증권",
+                  "url": "https://rreport.einfomax.co.kr/report/eqmizxxmxgqqemzgcgxeggg.pdf",
+                  "date": "2026-10-29",
+                  "quote": "JP모건이 상회폭 둔화 원인을 묻자 회사는 9월 수요 집중이 심해져 일부 예약 물량이 집행되지 않았다며 전반 수요는 견조하다고 답했다.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "what": "로그인 전용 레딧으로의 전환 — 로그인한 이용자만 쓰는 구조로 바꾸는 결정, 4분기 미국 밖 일부 시장에서 전면 테스트",
+          "kind": "management",
+          "stage": "발표만",
+          "since": "2026-10",
+          "basis": [
+            {
+              "id": "d3b1",
+              "statement": "회사는 로그인 전용으로 바꾸면 광고 타기팅에 쓸 신호가 많아지고 참여도가 높아진다며, 4분기에 미국 밖 일부 시장에서 전면 테스트를 시작한다고 밝혔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "레딧 3분기 실적 보도자료 (2026-10-29)",
+                  "publisher": "Reddit, Inc. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1713445/000171344526000114/exhibit992q326.htm",
+                  "date": "2026-10-29",
+                  "quote": "It is better for our business because we will have more signals for ads targeting, and being logged-in leads to higher engagement generally. It also allows us to protect access to Reddit’s extremely valuable corpus of data, and helps us better adapt to emerging regulations around the world. In Q4 we’ll begin fully testing this in select markets outside the U.S.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "revenueImpact": [
+            {
+              "id": "d3r1",
+              "statement": "회사는 로그인·앱 이용자가 참여의 대부분이자 레딧 수익화의 80% 이상을 차지한다고 밝혔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "레딧 3분기 실적 보도자료 (2026-10-29)",
+                  "publisher": "Reddit, Inc. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1713445/000171344526000114/exhibit992q326.htm",
+                  "date": "2026-10-29",
+                  "quote": "Logged-in and app DAUq are our most valuable users, and they are our primary focus. We grew app and logged-in DAUq sequentially. Together, these make up the vast majority of engagement, and over 80% of the monetization on Reddit.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "profitImpact": [],
+          "expectedGrowth": [],
+          "counter": [
+            {
+              "id": "d3c1",
+              "statement": "대신증권은 이 전환이 도달 범위를 스스로 줄이는 결정이며, 회사가 로그인 장벽이 재방문율과 광고 지면에 미치는 2차 효과를 숫자로 내놓지 않았다고 지적했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "레딧 26Q3 Review — 매출 컨센서스 2.3% 상회, 4분기 가이던스는 열두 건 만에 첫 하회",
+                  "publisher": "대신증권",
+                  "url": "https://rreport.einfomax.co.kr/report/eqmizxxmxgqqemzgcgxeggg.pdf",
+                  "date": "2026-10-29",
+                  "quote": "회사는 로그인 이용자 중심으로 전환하는 대응을 택했고, 이는 도달 범위를 스스로 줄이는 결정이다. 다만 회사는 로그인 장벽이 리텐션과 광고 인벤토리에 미치는 2차 효과는 숫자로 제시하지 않았다.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d3c2",
+              "statement": "근거 없음(출처에 없는 숫자라 제거됨)",
+              "evidence_level": "no_source",
+              "sources": [
+                {
+                  "title": "레딧 3분기 실적 보도자료 (2026-10-29)",
+                  "publisher": "Reddit, Inc. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1713445/000171344526000114/exhibit992q326.htm",
+                  "date": "2026-10-29",
+                  "quote": "During October, we have seen that search traffic has dropped by more than 1 million referrals on average per week. If this rate of decline continues, current trends would suggest that total DAUqs could fall in Q4, by a low-double-digit percentage from our current base of 130 million DAUqs.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ],
+              "statementOriginal": "검색을 타고 들어오던 방문이 10월에 주당 평균 100만 건 넘게 줄었고, 이 추세가 이어지면 4분기 하루 이용자 수가 1억 3,000만 명 기준으로 두 자릿수 초반 비율만큼 줄 수 있다고 회사가 밝혔다.",
+              "stripped": true
+            }
+          ]
+        }
+      ],
+      "growthLink": "코드 33이 센 최근 3분기에서 매출 증가율은 69.1%→61.1%→53%로, 순이익 증가율도 함께 내려왔고 순이익률만 30.7%→31.4%→31.7%로 올랐다. 둔화를 만든 것은 높은 기저와 검색 유입 감소이며, 그 와중에도 매출을 끌어올린 것은 회사가 직접 밝힌 광고 단가 상승(3분기 약 34%)과 지면 최적화에 따른 노출 증가(약 15%)다. 이익률이 계속 오른 것은 매출이 조정 비용보다 1.3배 빠르게 늘어난 고정비 구조 때문으로, 비용 절감이 아니라 단가가 만든 마진이다.",
+      "quality": {
+        "newProduct": [
+          {
+            "id": "q1",
+            "statement": "AI 광고 자동화 도구 Reddit Max 캠페인을 전면 공개로 확대하고 광고 API 접근과 Smartly 연동을 더했다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "레딧 3분기 실적 보도자료 (2026-10-29)",
+                "publisher": "Reddit, Inc. (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1713445/000171344526000114/exhibit992q326.htm",
+                "date": "2026-10-29",
+                "quote": "Expanded Reddit Max campaigns to general availability, adding Advertising API access, Smartly integration, and streamlining campaign management",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "marketShare": [
+          {
+            "id": "q2",
+            "statement": "대형 광고주 매출이 1년 전보다 80% 넘게 늘고 중견 광고주 수는 50% 이상, 해외 광고 매출은 68% 늘어 광고주 기반이 넓어졌다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "레딧 26Q3 Review — 매출 컨센서스 2.3% 상회, 4분기 가이던스는 열두 건 만에 첫 하회",
+                "publisher": "대신증권",
+                "url": "https://rreport.einfomax.co.kr/report/eqmizxxmxgqqemzgcgxeggg.pdf",
+                "date": "2026-10-29",
+                "quote": "다만 대형 광고주 매출이 전년 대비 80% 넘게 늘고 중견 광고주 수는 50% 이상, 해외 광고 매출은 68% 증가해 광고 수요 자체는 견조했다.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "q3",
+            "statement": "근거 없음(출처에 없는 숫자라 제거됨)",
+            "evidence_level": "no_source",
+            "sources": [
+              {
+                "title": "레딧 10-Q 경영진 설명 (2026-10-30)",
+                "publisher": "Reddit, Inc. (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1713445/000171344526000116/rddt-20260930.htm",
+                "date": "2026-10-30",
+                "quote": "During the three months ended September 30, 2026, ARPU was $6.87, an increase of 36% compared to $5.04 for the prior year period, United States ARPU was $13.82, compared to $9.04 for the prior year period, and rest of world ARPU was $2.43, compared to $1.84 for the prior year period.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ],
+            "statementOriginal": "미국 이용자 1인당 분기 매출은 13.82달러로 1년 전 9.04달러보다 올랐다.",
+            "stripped": true
+          }
+        ],
+        "marketStructure": [
+          {
+            "id": "q4",
+            "statement": "근거 없음(출처에 없는 숫자라 제거됨)",
+            "evidence_level": "no_source",
+            "sources": [
+              {
+                "title": "레딧 3분기 실적 보도자료 (2026-10-29)",
+                "publisher": "Reddit, Inc. (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1713445/000171344526000114/exhibit992q326.htm",
+                "date": "2026-10-29",
+                "quote": "With 27+ billion posts and comments and more than 130 million daily active uniques, Reddit is one of the internet’s largest sources of information.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ],
+            "statementOriginal": "회사는 게시물·댓글 270억 건이 넘는 자사 데이터 더미를 인터넷에서 손꼽히는 정보원이라고 밝혔고, 로그인 전용 전환의 근거 중 하나로 그 데이터 접근을 지키는 것을 들었다.",
+            "stripped": true
+          }
+        ],
+        "salesMargin": [
+          {
+            "id": "q5",
+            "statement": "새 광고 지면을 포함한 지면 최적화로 노출을 약 15% 늘리면서, 전 퍼널 성과 개선과 광고 수요 증가로 단가를 약 34% 올렸다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "레딧 10-Q 경영진 설명 (2026-10-30)",
+                "publisher": "Reddit, Inc. (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1713445/000171344526000116/rddt-20260930.htm",
+                "date": "2026-10-30",
+                "quote": "During the three and nine months ended September 30, 2026, the price of ads increased by approximately 34% and 35%, respectively, compared to the prior year periods driven by improved performance across the full funnel of ad objectives and higher advertiser demand. During the three and nine months ended September 30, 2026, ad impressions delivered increased by approximately 15% and 21%, respectively, compared to the prior year periods driven in part by ad load optimization and improvements, including new ad placements.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "q6",
+            "statement": "이용자를 앱으로 끌어오려고 마케팅을 늘렸고, 그 결과 판매·마케팅비가 1년 전보다 63% 증가했다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "레딧 10-Q 경영진 설명 (2026-10-30)",
+                "publisher": "Reddit, Inc. (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1713445/000171344526000116/rddt-20260930.htm",
+                "date": "2026-10-30",
+                "quote": "Sales and marketing expenses for the three and nine months ended September 30, 2026 increased by $80.7 million and $216.7 million, or 63% and 64%, respectively, compared to the prior year periods. The increase in sales and marketing expenses was driven primarily by an increase in user and brand marketing expenses",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "costProductivity": [
+          {
+            "id": "q7",
+            "statement": "서버 사용량은 늘었지만 호스팅 단가 하락과 비용 효율이 그 증가분을 일부 상쇄했다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "레딧 10-Q 경영진 설명 (2026-10-30)",
+                "publisher": "Reddit, Inc. (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1713445/000171344526000116/rddt-20260930.htm",
+                "date": "2026-10-30",
+                "quote": "The increase in cost of revenue was primarily attributable to increased hosting usage to support product enhancements and, to a lesser extent, user growth and activity on our platform, partially offset by lower hosting prices and hosting cost efficiencies.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "q8",
+            "statement": "직원 1인당 매출 100만 달러를 넘어섰고, 설비 투자는 매출의 0.1%인 100만 달러에 그쳤다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "레딧 2분기 실적 보도자료 (2026-07-30)",
+                "publisher": "Reddit, Inc. (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1713445/000171344526000098/exhibit992q226.htm",
+                "date": "2026-07-30",
+                "quote": "We delivered our eighth consecutive quarter of over 60% revenue growth, hit an adjusted EBITDA margin of 43%, and crossed a major milestone we’ve been chasing: $1 million in revenue per employee.",
+                "verified": "ok",
+                "httpStatus": 200
+              },
+              {
+                "title": "레딧 3분기 실적 보도자료 (2026-10-29)",
+                "publisher": "Reddit, Inc. (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1713445/000171344526000114/exhibit992q326.htm",
+                "date": "2026-10-29",
+                "quote": "Capital expenditures were $1 million, 0.1% of revenue",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ]
+      },
+      "narrative": "레딧에서 지금 이익을 끌고 있는 새로운 것은 AI 광고 자동화 도구 Reddit Max 캠페인과, 동영상·리드 생성 같은 새 광고 목표다. 회사는 3분기 매출 증가가 주로 광고 매출 증가(8.47억 달러, 54%) 때문이고 그 원인은 광고 단가 상승이라고 공시에 직접 썼다. 단가는 1년 전보다 약 34% 올랐고, 새 광고 지면을 포함한 지면 최적화로 노출량도 약 15% 늘었다. 동영상 쪽은 3분기 동영상 광고 매출이 1년 전의 2배를 넘었고, 15초 시청 목표가 공개 베타로 나오면서 완주율이 71% 높아졌다는 초기 결과를 내놓았다. 이익에서는 매출총이익률 91.5%, 조정 EBITDA 마진 45%로, 매출이 조정 비용보다 1.3배 빠르게 늘어 단가 상승분이 거의 그대로 남았다. 기대치로는 회사가 4분기 매출 10.0억~10.3억 달러, 조정 EBITDA 4.80억~5.10억 달러를 제시했고, 대신증권이 정리한 시장 컨센서스는 2027년 매출 44.94억 달러다. 꺾을 수 있는 것은 이용자 쪽이다 — 10월 들어 검색을 타고 들어오는 방문이 주당 평균 100만 건 넘게 줄었고, 회사는 4분기 하루 이용자 수가 두 자릿수 초반 비율로 줄 수 있다고 직접 예고했다. 광고 매출 증가율도 84%에서 54%까지 분기마다 낮아졌고, 4분기 전망은 열두 번 만에 처음으로 시장 기대치를 밑돌았다. 회사가 택한 대응인 로그인 전용 전환은 광고 타기팅 신호를 늘린다는 명분이 있지만 아직 테스트 단계이고, 재방문율과 광고 지면에 미치는 효과는 숫자로 나오지 않았다.",
+      "watch": [
+        "4분기 매출이 회사 전망 10.0억~10.3억 달러 안에 들어오는지, 조정 EBITDA 4.80억~5.10억 달러를 지키는지",
+        "광고 단가 상승률이 3분기의 약 34% 수준을 유지하는지 — 단가가 꺾이면 이용자 감소를 상쇄할 수단이 사라진다",
+        "하루 이용자 수 감소폭이 회사가 말한 두 자릿수 초반에서 멈추는지, 로그인·앱 이용자는 계속 늘어나는지",
+        "미국 밖 로그인 전용 테스트 결과 — 광고 지면(노출량)과 재방문율이 유지되는지",
+        "동영상 광고 매출의 2배 성장과 리드 생성 광고 확산이 4분기에도 이어지는지"
+      ],
+      "sourceGap": "실적 발표 콜 원문 녹취는 받지 못해 증권사 리포트가 정리한 콜 요약으로 대신했다.",
+      "factcheck": {
+        "verdict": "pass",
+        "removed": [],
+        "reasons": []
+      },
+      "status": "done",
+      "v": 2,
+      "researchedOn": "2026-12-22",
+      "asOf": "2026-10-30",
+      "why": "신규",
+      "docs": [
+        {
+          "label": "실적 보도자료 (2026-10-29)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1713445/000171344526000114/exhibit992q326.htm",
+          "filingDate": "2026-10-29"
+        },
+        {
+          "label": "실적 보도자료 (2026-07-30)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1713445/000171344526000098/exhibit992q226.htm",
+          "filingDate": "2026-07-30"
+        },
+        {
+          "label": "10-Q 경영진 설명 (2026-10-30)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1713445/000171344526000116/rddt-20260930.htm",
+          "filingDate": "2026-10-30"
+        }
+      ],
+      "code33": {
+        "rows": [
+          {
+            "periodEnd": "2026-09-30",
+            "revenueYoy": 53,
+            "netIncomeYoy": 74.1,
+            "netMargin": 31.7
+          },
+          {
+            "periodEnd": "2026-06-30",
+            "revenueYoy": 61.1,
+            "netIncomeYoy": 183.2,
+            "netMargin": 31.4
+          },
+          {
+            "periodEnd": "2026-03-31",
+            "revenueYoy": 69.1,
+            "netIncomeYoy": 679.8,
+            "netMargin": 30.7
+          }
+        ],
+        "rising": {
+          "revenue": false,
+          "netIncome": false,
+          "netMargin": true
+        },
+        "all": false
+      },
+      "quarters": [
+        {
+          "periodEnd": "2026-09-30",
+          "revenue": 894957000,
+          "netIncome": 283264000,
+          "yoy": {
+            "revenue": 53,
+            "profit": 88.8,
+            "netIncome": 74.1,
+            "priorEnd": "2025-09-30"
+          }
+        },
+        {
+          "periodEnd": "2026-06-30",
+          "revenue": 804905000,
+          "netIncome": 252848000,
+          "yoy": {
+            "revenue": 61.1,
+            "profit": 242.2,
+            "netIncome": 183.2,
+            "priorEnd": "2025-06-30"
+          }
+        },
+        {
+          "periodEnd": "2026-03-31",
+          "revenue": 663411000,
+          "netIncome": 203981000,
+          "yoy": {
+            "revenue": 69.1,
+            "profit": 4586.4,
+            "netIncome": 679.8,
+            "priorEnd": "2025-03-31"
+          }
+        },
+        {
+          "periodEnd": "2025-12-31",
+          "revenue": 725607000,
+          "netIncome": 251882000,
+          "yoy": {
+            "revenue": 69.7,
+            "profit": 338.5,
+            "netIncome": 253.2,
+            "priorEnd": "2024-12-31"
+          }
+        }
+      ],
+      "consensus": {
+        "saleCy": 53.8,
+        "saleNy": 27.33,
+        "epsCy": 109.51,
+        "epsNy": 22.42
+      }
+    },
+    "SPXC": {
+      "ticker": "SPXC",
+      "headline": "데이터센터 냉각 증설과 연속 인수가 HVAC 매출을 끌지만, 마진은 아직 내려가는 중",
+      "nVerdict": "충족",
+      "drivers": [
+        {
+          "id": "d1",
+          "what": "데이터센터용 냉각 장비 증설과 신형 냉각 제품 Olympus Max — 완전 가동 시 데이터센터 관련 연 매출 능력 약 11억 달러를 목표로 한 HVAC 생산능력 확장",
+          "kind": "product",
+          "stage": "매출 발생 중",
+          "since": "2026-07",
+          "basis": [
+            {
+              "id": "d1-b1",
+              "statement": "회사는 완전 가동 시 데이터센터 관련 연 매출 능력을 약 11억 달러로 올려 잡았고, 앨라배마 매디슨 공장에서 Olympus Max 초기 조립을 시작했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "SPX 2026년 2분기 실적 보도자료 (2026-07-30)",
+                  "publisher": "SPX Technologies (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/88205/000008820526000052/q22026pressrelease.htm",
+                  "date": "2026-07-30",
+                  "quote": "At the same time, we’re increasing manufacturing capacity to support growing demand, with initial assembly of Olympus Max now underway at our Madison, Alabama facility. Given our progress to date and improved visibility, we have increased our estimated annual data center revenue capacity to approximately $1.1 billion once at full production.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1-b2",
+              "statement": "3분기에도 회사는 HVAC 생산능력 확장 계획이 예정대로라고 밝혔고, FIS Water 인수로 냉각 사업 범위를 넓혔다고 했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "SPX 2026년 3분기 실적 보도자료 (2026-10-29)",
+                  "publisher": "SPX Technologies (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/88205/000008820526000060/q32026pressrelease.htm",
+                  "date": "2026-10-29",
+                  "quote": "Our HVAC capacity expansion projects remain on track to support approximately $1.1 billion of annual data center revenue capacity at full production, and we recently expanded our cooling platform through the acquisition of FIS Water, further strengthening our position in attractive adjacent markets.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "revenueImpact": [
+            {
+              "id": "d1-r1",
+              "statement": "HVAC 부문 3분기 매출은 5.25억 달러로 1년 전 3.874억 달러에서 35.5% 늘었고, 이 가운데 유기 성장(인수 효과를 뺀 성장)이 22.3%p다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "SPX 10-Q 경영진 설명 (2026-10-30)",
+                  "publisher": "SPX Technologies (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/88205/000008820526000061/spxc-20260926.htm",
+                  "date": "2026-10-30",
+                  "quote": "Revenues | $ | 525.0 | $ | 387.4 | 35.5 | $ | 1,399.6 | $ | 1,087.1 | 28.7 | \nSegment Income | 120.8 | 94.4 | 28.0 | 319.2 | 264.1 | 20.9 | \n% of revenues | 23.0 | % | 24.4 | % | 22.8 | % | 24.3 | % | \nComponents of revenue increase: | \nOrganic | 22.3 | 17.3 | \nForeign currency | 0.2 | 0.4 | \nAcquisitions | 13.0 | 11.0 | \nNet revenue increase | 35.5 | 28.7 |",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1-r2",
+              "statement": "회사는 HVAC 유기 매출 증가의 주된 이유로 데이터센터 수요 증가에 따른 냉각 장비 물량 확대와 난방 제품 물량 증가를 들었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "SPX 10-Q 경영진 설명 (2026-10-30)",
+                  "publisher": "SPX Technologies (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/88205/000008820526000061/spxc-20260926.htm",
+                  "date": "2026-10-30",
+                  "quote": "The organic revenue growth was due primarily to (i) higher volumes of cooling equipment, mainly associated with increased data center demand, resulting from increased capacity, and (ii) higher volumes of our heating products.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1-r3",
+              "statement": "HVAC 수주잔고(이미 받아 둔 주문)는 11.025억 달러로 1년 전 5.785억 달러의 두 배 가까이 늘었고, 이 가운데 1.252억 달러가 인수로 들어온 몫이다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "SPX 10-Q 경영진 설명 (2026-10-30)",
+                  "publisher": "SPX Technologies (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/88205/000008820526000061/spxc-20260926.htm",
+                  "date": "2026-10-30",
+                  "quote": "Backlog — The segment had backlog of $1,102.5 and $578.5 as of September 26, 2026 and September 27, 2025, respectively. Backlog associated with the Crawford, Thermolec, Neptronic, and FIS Water acquisitions totaled $125.2, as of September 26, 2026.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "profitImpact": [
+            {
+              "id": "d1-p1",
+              "statement": "3분기 HVAC 부문 이익은 1.208억 달러로 28.0% 늘었지만, 매출 대비 이익률은 23.0%로 1년 전 24.4%보다 낮아졌다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "SPX 10-Q 경영진 설명 (2026-10-30)",
+                  "publisher": "SPX Technologies (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/88205/000008820526000061/spxc-20260926.htm",
+                  "date": "2026-10-30",
+                  "quote": "Revenues | $ | 525.0 | $ | 387.4 | 35.5 | $ | 1,399.6 | $ | 1,087.1 | 28.7 | \nSegment Income | 120.8 | 94.4 | 28.0 | 319.2 | 264.1 | 20.9 | \n% of revenues | 23.0 | % | 24.4 | % | 22.8 | % | 24.3 | % |",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1-p2",
+              "statement": "회사는 이익 증가는 매출 성장 때문이고 이익률 하락은 물량 확대·증설에 따른 인력과 공급망 비효율, 투입 원가 상승 때문이라고 설명했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "SPX 10-Q 경영진 설명 (2026-10-30)",
+                  "publisher": "SPX Technologies (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/88205/000008820526000061/spxc-20260926.htm",
+                  "date": "2026-10-30",
+                  "quote": "Income — For the three and nine months ended September 26, 2026, the increase in income, compared to the respective periods in 2025, was due primarily to the revenue growth mentioned above. The decrease in margin for the three and nine months ended September 26, 2026, compared to the respective periods in 2025, was primarily due to (i) higher growth-related costs, largely labor and supply chain inefficiencies, associated with our volume increases and capacity expansion initiatives, and (ii) elevated input costs.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "expectedGrowth": [
+            {
+              "id": "d1-e1",
+              "statement": "회사 가이던스(회사가 내놓은 전망)는 2026년 매출 27.45억~28.05억 달러로 중간값 기준 약 23% 증가, 조정 EBITDA(일회성을 뺀 회사 기준 영업현금이익) 6.25억~6.45억 달러로 약 25% 증가다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "SPX 2026년 3분기 실적 보도자료 (2026-10-29)",
+                  "publisher": "SPX Technologies (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/88205/000008820526000060/q32026pressrelease.htm",
+                  "date": "2026-10-29",
+                  "quote": "• Revenue range of $2.745 to $2.805 billion, up ~23% year-on-year at the midpoint (prior range: $2.705 to $2.765 billion). \n• Adjusted EBITDA* range of $625 to $645 million, up ~25% year-on-year at the midpoint (prior range: $630 to $660 million). \n• Adjusted EPS* range of $8.20 to $8.50, up ~24% year-on-year at the midpoint (prior range: $8.20 to $8.60).",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1-e2",
+              "statement": "같은 회사 가이던스에서 HVAC 부문 매출 전망은 19.95억~20.35억 달러로 올렸지만, 부문 이익률 전망은 23.10%~23.50%로 직전 24.50%~25.00%보다 내렸다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "SPX 2026년 3분기 실적 보도자료 (2026-10-29)",
+                  "publisher": "SPX Technologies (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/88205/000008820526000060/q32026pressrelease.htm",
+                  "date": "2026-10-29",
+                  "quote": "HVAC | $1,995-$2,035 million \n($1,955-$1,995 million prior) \n| 23.10%-23.50% \n(24.50%-25.00% prior)",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "counter": [
+            {
+              "id": "d1-c1",
+              "statement": "증설이 이어지는 동안 인력·공급망 비효율과 투입 원가 상승이 계속되면 매출이 늘어도 부문 이익률은 더 깎일 수 있다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "SPX 2026년 3분기 실적 보도자료 (2026-10-29)",
+                  "publisher": "SPX Technologies (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/88205/000008820526000060/q32026pressrelease.htm",
+                  "date": "2026-10-29",
+                  "quote": "The segment income increase was due primarily to the revenue growth mentioned above. The decrease in segment margin was primarily due to (i) higher growth-related costs, largely labor and supply chain inefficiencies, associated with our volume increases and capacity expansion initiatives, and (ii) the impact of elevated input costs.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1-c2",
+              "statement": "회사는 공장 확장을 예상한 기간과 비용 안에 끝내지 못하거나 기대한 효익을 얻지 못할 위험을 공시에 적었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "SPX 2026년 3분기 실적 보도자료 (2026-10-29)",
+                  "publisher": "SPX Technologies (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/88205/000008820526000060/q32026pressrelease.htm",
+                  "date": "2026-10-29",
+                  "quote": "uncertainties with respect to our ability to complete expansions to or the reconfiguration of our manufacturing footprint within the time periods and at costs we anticipate and whether we will realize the anticipated benefits of these activities",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "d2",
+          "what": "1년 사이 이어진 HVAC 제품군 인수 — Thermolec·Crawford United·Neptronic·FIS Water 를 사들여 난방·공조·수처리 제품 라인을 붙였다",
+          "kind": "contract",
+          "stage": "매출 발생 중",
+          "since": "2026-01",
+          "basis": [
+            {
+              "id": "d2-b1",
+              "statement": "회사는 2026년 7월 22일 Neptronic 을 현금 4.284억 달러에, 9월 15일 FIS Water 를 현금 4.05억 달러에 인수해 둘 다 HVAC 부문에 넣었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "SPX 10-Q 경영진 설명 (2026-10-30)",
+                  "publisher": "SPX Technologies (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/88205/000008820526000061/spxc-20260926.htm",
+                  "date": "2026-10-30",
+                  "quote": "◦ Neptronic Inc. (“Neptronic”) \n▪ Acquired on July 22, 2026 for cash consideration of $428.4, net of cash acquired of $6.1. \n▪ Post-acquisition operating results of Neptronic are included within our HVAC reportable segment. … ◦ FIS Water, LLC (“FIS Water”) \n▪ Acquired on September 15, 2026 for cash consideration of $405.0, net of cash acquired of $6.7. \n▪ Post-acquisition operating results of FIS Water are included within our HVAC reportable segment.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d2-b2",
+              "statement": "앞서 2026년 1월에는 Thermolec 을 1.405억 달러에, 2월에는 Crawford United 를 2.994억 달러에 사들였다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "SPX 10-Q 경영진 설명 (2026-10-30)",
+                  "publisher": "SPX Technologies (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/88205/000008820526000061/spxc-20260926.htm",
+                  "date": "2026-10-30",
+                  "quote": "◦ Thermolec Ltd. (“Thermolec”) \n▪ Acquired on January 20, 2026 for cash consideration of $140.5, inclusive of an adjustment to the purchase price of $0.3 recorded in the third quarter of 2026 related to acquired working capital and net of cash acquired of $1.3. … ◦ Crawford United Corporation (“Crawford United”) \n▪ Acquired on February 6, 2026 for cash consideration of $299.4, net of cash acquired of $0.6.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "revenueImpact": [
+            {
+              "id": "d2-r1",
+              "statement": "3분기 전사 매출 증가율 20.5% 가운데 인수가 8.5%p, 유기 성장이 11.8%p 였다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "SPX 10-Q 경영진 설명 (2026-10-30)",
+                  "publisher": "SPX Technologies (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/88205/000008820526000061/spxc-20260926.htm",
+                  "date": "2026-10-30",
+                  "quote": "Components of revenue increase: | \nOrganic | 11.8 | 12.3 | \nForeign currency | 0.2 | 0.4 | \nAcquisitions | 8.5 | 7.7 | \nNet revenue increase | 20.5 | 20.4 |",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d2-r2",
+              "statement": "HVAC 부문만 보면 3분기 매출 증가율 35.5% 중 인수 기여가 13.0%p 였다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "SPX 10-Q 경영진 설명 (2026-10-30)",
+                  "publisher": "SPX Technologies (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/88205/000008820526000061/spxc-20260926.htm",
+                  "date": "2026-10-30",
+                  "quote": "Components of revenue increase: | \nOrganic | 22.3 | 17.3 | \nForeign currency | 0.2 | 0.4 | \nAcquisitions | 13.0 | 11.0 | \nNet revenue increase | 35.5 | 28.7 |",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "profitImpact": [
+            {
+              "id": "d2-p1",
+              "statement": "인수로 3분기 판매·관리비(SG&A)가 380만 달러 더 들었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "SPX 10-Q 경영진 설명 (2026-10-30)",
+                  "publisher": "SPX Technologies (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/88205/000008820526000061/spxc-20260926.htm",
+                  "date": "2026-10-30",
+                  "quote": "For the three months ended September 26, 2026, the increase in SG&A expense, compared to the respective period in 2025, was due primarily to (i) incremental SG&A resulting from the acquisitions of Thermolec, Crawford, Neptronic, and FIS Wat er of $3.8,",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d2-p2",
+              "statement": "인수로 생긴 무형자산 상각비가 늘어 GAAP(회계 기준) 이익을 눌렀다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "SPX 10-Q 경영진 설명 (2026-10-30)",
+                  "publisher": "SPX Technologies (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/88205/000008820526000061/spxc-20260926.htm",
+                  "date": "2026-10-30",
+                  "quote": "Selling, General and Administrative — Intangible Amortiz ation — For the three an d nine months ended September 26, 2026, the increase in intangible asset amortization, compared to the respective periods in 2025, was p rimarily related to incremental amortization associated with (i) backlog from the Crawford, Neptronic, and FIS Water acquisitions and (ii) other intangible assets associated with the acquisitions of Thermolec, Crawford, Neptronic, and FIS Water.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "expectedGrowth": [
+            {
+              "id": "d2-e1",
+              "statement": "회사는 상향한 2026년 전망에 데이터센터 수요 강세와 함께 Neptronic 인수 효과가 들어 있다고 밝혔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "SPX 2026년 2분기 실적 보도자료 (2026-07-30)",
+                  "publisher": "SPX Technologies (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/88205/000008820526000052/q22026pressrelease.htm",
+                  "date": "2026-07-30",
+                  "quote": "Our updated outlook reflects continued strength in data center demand, the impact of the Neptronic acquisition and stronger performance from our Detection and Measurement segment, positioning us well for the balance of the year.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "counter": [
+            {
+              "id": "d2-c1",
+              "statement": "인수 자금을 빌리면서 총차입금이 13.347억 달러로 지난해 말 5.016억 달러에서 크게 늘었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "SPX 2026년 3분기 실적 보도자료 (2026-10-29)",
+                  "publisher": "SPX Technologies (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/88205/000008820526000060/q32026pressrelease.htm",
+                  "date": "2026-10-29",
+                  "quote": "Total debt \n| $ | 1,334.7 | $ | 501.6 | \nTotal cash \n| 120.8 | 366.0 |",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d2-c2",
+              "statement": "회사는 인수 통합과 비용 절감·시너지 매출 실현이 뜻대로 되지 않을 위험을 공시에 적었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "SPX 2026년 3분기 실적 보도자료 (2026-10-29)",
+                  "publisher": "SPX Technologies (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/88205/000008820526000060/q32026pressrelease.htm",
+                  "date": "2026-10-29",
+                  "quote": "uncertainties surrounding timing and successful completion of acquisition transactions, including with respect to integrating acquisitions and achieving cost savings, synergistic sales or other benefits from acquisitions",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "d3",
+          "what": "탐지·계측 부문의 고마진 전환 — 교통시스템 사업의 소프트웨어 구독(SaaS) 매출 증가와 부문 시너지 작업",
+          "kind": "service",
+          "stage": "이익 기여 중",
+          "since": "2026",
+          "basis": [
+            {
+              "id": "d3-b1",
+              "statement": "회사는 탐지·계측 부문 9개월 이익과 이익률이 오른 이유로 유리한 제품 구성, 부문 시너지 작업, 그리고 교통시스템 사업의 고마진 소프트웨어 구독(SaaS) 매출 증가를 들었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "SPX 10-Q 경영진 설명 (2026-10-30)",
+                  "publisher": "SPX Technologies (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/88205/000008820526000061/spxc-20260926.htm",
+                  "date": "2026-10-30",
+                  "quote": "For the nine months ended September 26, 2026, the increase in income and margin, compared to the respective period in 2025, was primarily due to (i) a more favorable product mix within our communication technologies and transportation businesses, (ii) the revenue growth mentioned above and the related operating leverage, including on SG&A costs, (iii) benefits related to our segment synergy initiatives, primarily within our location and inspection and rehabilitation businesses, (iv) resolution of a commercial matter, and (v) increased high margin software-as-a-service revenue within our transportation systems business.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "revenueImpact": [
+            {
+              "id": "d3-r1",
+              "statement": "탐지·계측 부문 9개월 매출은 5.607억 달러로 1년 전 5.407억 달러보다 3.7% 늘었지만, 3분기만 보면 1.895억 달러로 7.7% 줄었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "SPX 10-Q 경영진 설명 (2026-10-30)",
+                  "publisher": "SPX Technologies (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/88205/000008820526000061/spxc-20260926.htm",
+                  "date": "2026-10-30",
+                  "quote": "Revenues | $ | 189.5 | $ | 205.4 | (7.7) | $ | 560.7 | $ | 540.7 | 3.7 | \nSegment Income | 52.6 | 51.7 | 1.7 | 156.6 | 128.3 | 22.1 | \n% of revenues | 27.8 | % | 25.2 | % | 27.9 | % | 23.7 | % |",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "profitImpact": [
+            {
+              "id": "d3-p1",
+              "statement": "근거 없음(출처에 없는 숫자라 제거됨)",
+              "evidence_level": "no_source",
+              "sources": [
+                {
+                  "title": "SPX 2026년 3분기 실적 보도자료 (2026-10-29)",
+                  "publisher": "SPX Technologies (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/88205/000008820526000060/q32026pressrelease.htm",
+                  "date": "2026-10-29",
+                  "quote": "Segment income \n| $ | 52.6 | $ | 51.7 | \nas a percent of revenues | 27.8 | % | 25.2 | % | \nChange in bps | 260bps",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ],
+              "statementOriginal": "탐지·계측 부문 3분기 이익은 5,260만 달러, 이익률은 27.8%로 1년 전 25.2%보다 260bp(bp=0.01%p) 높아졌다.",
+              "stripped": true
+            },
+            {
+              "id": "d3-p2",
+              "statement": "회사는 이 이익률 상승의 이유로 운송·통신기술 사업의 유리한 제품 구성과 위치·검사/보수 사업의 부문 시너지 효과를 들었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "SPX 2026년 3분기 실적 보도자료 (2026-10-29)",
+                  "publisher": "SPX Technologies (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/88205/000008820526000060/q32026pressrelease.htm",
+                  "date": "2026-10-29",
+                  "quote": "The segment income and segment margin increases were due primarily to (i) a more favorable product mix within our transportation and communication technologies businesses, and (ii) benefits related to our segment synergy initiatives, primarily within our location and inspection and rehabilitation businesses, partially offset by lower income resulting from the organic revenue decline noted above.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "expectedGrowth": [
+            {
+              "id": "d3-e1",
+              "statement": "회사 가이던스에서 탐지·계측 부문 이익률 전망은 27.00%~27.50%로 직전 26.25%~26.75%보다 올라갔고, 매출 전망은 7.5억~7.7억 달러로 그대로다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "SPX 2026년 3분기 실적 보도자료 (2026-10-29)",
+                  "publisher": "SPX Technologies (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/88205/000008820526000060/q32026pressrelease.htm",
+                  "date": "2026-10-29",
+                  "quote": "Detection and Measurement | $750-$770 million \n($750-$770 million prior) \n| 27.00%-27.50% \n(26.25%-26.75% prior)",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "counter": [
+            {
+              "id": "d3-c1",
+              "statement": "3분기 부문 매출이 줄어든 것은 통신기술 사업의 프로젝트 물량 감소 때문이어서, 물량이 돌아오지 않으면 이익률만으로는 버티기 어렵다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "SPX 10-Q 경영진 설명 (2026-10-30)",
+                  "publisher": "SPX Technologies (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/88205/000008820526000061/spxc-20260926.htm",
+                  "date": "2026-10-30",
+                  "quote": "Revenues — For the three months ended September 26, 2026, the decrease in revenues, compared to the respective period in 2025, was due predominantly to an organic revenue decline. The organic revenue decline was primarily driven by lower project volumes within our communication technologies business.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d3-c2",
+              "statement": "이 부문 수주잔고는 3.217억 달러로 1년 전 3.661억 달러보다 줄었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "SPX 10-Q 경영진 설명 (2026-10-30)",
+                  "publisher": "SPX Technologies (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/88205/000008820526000061/spxc-20260926.htm",
+                  "date": "2026-10-30",
+                  "quote": "Backlog — The segment had bac klog of $321.7 and $366.1 as of September 26, 2026 and September 27, 2025, respectively.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "growthLink": "3분기 매출 증가율 20.5% 가운데 유기 성장이 11.8%p, 인수가 8.5%p 였고, 회사는 유기 증가의 주된 이유로 데이터센터 수요에 따른 냉각 장비 물량 확대를 들었다. 같은 분기 HVAC 부문 이익률은 23.0%로 1년 전 24.4%보다 낮아져, 매출 가속이 이익률 가속으로는 이어지지 않았다. 코드 33이 요구하는 매출 증가율·이익 증가율·순이익률의 3분기 연속 상승은 확인되지 않으며, 회사 설명으로 보면 증설에 따른 인력·공급망 비효율과 투입 원가가 이익률을 붙잡고 있다.",
+      "quality": {
+        "newProduct": [
+          {
+            "id": "q-np1",
+            "statement": "회사는 완전 가동 시 데이터센터 관련 연 매출 능력을 약 11억 달러로 보고 있으며, 신형 냉각 제품 Olympus Max 의 초기 조립을 앨라배마 매디슨 공장에서 시작했다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "SPX 2026년 2분기 실적 보도자료 (2026-07-30)",
+                "publisher": "SPX Technologies (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/88205/000008820526000052/q22026pressrelease.htm",
+                "date": "2026-07-30",
+                "quote": "At the same time, we’re increasing manufacturing capacity to support growing demand, with initial assembly of Olympus Max now underway at our Madison, Alabama facility. Given our progress to date and improved visibility, we have increased our estimated annual data center revenue capacity to approximately $1.1 billion once at full production.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "marketShare": [
+          {
+            "id": "q-ms1",
+            "statement": "회사는 경쟁 위치를 전사나 부문 단위로 정확히 측정할 수 없다고 밝혀, 점유율이 늘고 있는지를 숫자로 확인할 근거는 공시에 없다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "SPX 10-Q 경영진 설명 (2026-10-30)",
+                "publisher": "SPX Technologies (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/88205/000008820526000061/spxc-20260926.htm",
+                "date": "2026-10-30",
+                "quote": "Although our businesses operate in highly competitive markets, our competitive position cannot be determined accurately in the aggregate or by segment since none of our competitors offer all the same product lines or serve all the same markets as we do.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "marketStructure": [
+          {
+            "id": "q-mst1",
+            "statement": "대부분의 제품군에서 크고 작은 여러 업체와 경쟁하며 서비스·성능·기술 혁신·가격으로 겨룬다고 밝혀, 소수 기업이 지배하는 구조로 보기는 어렵다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "SPX 10-Q 경영진 설명 (2026-10-30)",
+                "publisher": "SPX Technologies (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/88205/000008820526000061/spxc-20260926.htm",
+                "date": "2026-10-30",
+                "quote": "In most product groups, competition comes from numerous concerns, both large and small. The principal methods of competition are service, product performance, technical innovation and price.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "salesMargin": [
+          {
+            "id": "q-sm1",
+            "statement": "9개월 설비투자 7,960만 달러 가운데 5,380만 달러를 HVAC 부문의 공기 이송·냉각 장비 생산능력 확장에 썼다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "SPX 10-Q 경영진 설명 (2026-10-30)",
+                "publisher": "SPX Technologies (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/88205/000008820526000061/spxc-20260926.htm",
+                "date": "2026-10-30",
+                "quote": "capital expenditures of $79.6 (inclusive of $53.8 related to capacity expansions for our engineered air movement and handling and cooling equipment businesses within the HVAC reportable segment)",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "q-sm2",
+            "statement": "회사는 Neptronic 인수가 기존 판매 채널을 그대로 쓸 수 있는 보완 제품군을 더해 준다고 설명했다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "SPX 2026년 2분기 실적 보도자료 (2026-07-30)",
+                "publisher": "SPX Technologies (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/88205/000008820526000052/q22026pressrelease.htm",
+                "date": "2026-07-30",
+                "quote": "The acquisition of Neptronic expands our HVAC portfolio with highly complementary product categories that leverage our established sales channels.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "costProductivity": [
+          {
+            "id": "q-cp1",
+            "statement": "탐지·계측 부문은 비용 최적화 작업의 효과와 매출 증가에 따른 판매·관리비(SG&A)의 영업 레버리지를 이익률 상승 이유로 들었다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "SPX 2026년 2분기 실적 보도자료 (2026-07-30)",
+                "publisher": "SPX Technologies (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/88205/000008820526000052/q22026pressrelease.htm",
+                "date": "2026-07-30",
+                "quote": "The segment margin increase was primarily due to (i) a more favorable product mix within our communication technologies and aids to navigation businesses, (ii) operating leverage, including on SG&A costs, of the higher revenue mentioned above, and (iii) benefits realized related to our cost optimization initiatives.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "q-cp2",
+            "statement": "3분기 판매·관리비(SG&A)는 매출의 18.6%로 1년 전 19.9%보다 낮아졌다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "SPX 10-Q 경영진 설명 (2026-10-30)",
+                "publisher": "SPX Technologies (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/88205/000008820526000061/spxc-20260926.htm",
+                "date": "2026-10-30",
+                "quote": "Selling, general and administrative expense | 132.7 | 117.7 | 12.7 | 382.0 | 344.4 | 10.9 | \n% of revenues | 18.6 | % | 19.9 | % | 19.5 | % | 21.2 | % |",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ]
+      },
+      "narrative": "새로운 것은 두 가지다. 하나는 데이터센터에 들어가는 냉각 장비를 더 많이 만들기 위한 생산능력 확장으로, 회사는 완전 가동 시 데이터센터 관련 연 매출 능력을 약 11억 달러로 보고 있고 신형 제품 Olympus Max 의 초기 조립을 앨라배마 매디슨 공장에서 시작했다. 다른 하나는 1년 사이 이어진 HVAC 제품군 인수로, Thermolec 1.405억 달러, Crawford United 2.994억 달러, Neptronic 4.284억 달러, FIS Water 4.05억 달러를 차례로 사들였다. 매출에서는 이미 확인된다 — HVAC 부문 3분기 매출은 5.25억 달러로 1년 전 3.874억 달러에서 35.5% 늘었고, 수주잔고는 11.025억 달러로 1년 전 5.785억 달러의 두 배 가까이 됐다. 다만 3분기 전사 매출 증가율 20.5% 가운데 인수가 8.5%p 였으니, 절반 가까이는 사 온 매출이다. 이익 쪽은 아직 엇갈린다. HVAC 부문 이익은 1.208억 달러로 28.0% 늘었지만 이익률은 23.0%로 1년 전 24.4%보다 낮아졌고, 회사는 그 이유를 증설에 따른 인력·공급망 비효율과 투입 원가 상승이라고 설명했다. 반대로 탐지·계측 부문은 교통시스템 사업의 고마진 소프트웨어 구독 매출과 부문 시너지 덕에 3분기 이익률이 27.8%로 1년 전 25.2%보다 260bp 올랐지만, 매출은 통신기술 프로젝트 물량 감소로 1.895억 달러, 7.7% 줄었다. 회사 가이던스는 2026년 매출 27.45억~28.05억 달러(중간값 기준 약 23% 증가)와 조정 EBITDA 6.25억~6.45억 달러(약 25% 증가)지만, HVAC 부문 이익률 전망은 23.10%~23.50%로 직전 24.50%~25.00%에서 내려갔다. 꺾을 수 있는 것은 증설 비용과 원가가 더 오래 가는 경우, 그리고 인수 자금 차입으로 총차입금이 13.347억 달러까지 늘어난 점이다.",
+      "watch": [
+        "HVAC 부문 이익률이 가이던스 23.10%~23.50% 안으로 들어오는지 — 증설 비용이 일시적이었는지가 여기서 갈린다",
+        "HVAC 수주잔고 11.025억 달러가 더 늘어나는지, 그리고 인수분 1.252억 달러를 뺀 몫이 커지는지",
+        "전사 매출 증가에서 유기 성장 11.8%p 가 유지되는지 — 인수 효과 8.5%p 가 빠지면 성장 속도가 그대로 드러난다",
+        "탐지·계측 부문의 통신기술 프로젝트 물량과 3.217억 달러로 줄어든 수주잔고가 회복되는지"
+      ],
+      "sourceGap": "3분기 실적 발표 콜 원고와 국내 증권사 리포트를 받지 못했고, 2026년 12월 17일 발표된 Aries Industries 인수(6,100만 달러)는 기사 제목만 있어 공시 원문을 확인하지 못했다.",
+      "factcheck": {
+        "verdict": "pass",
+        "removed": [],
+        "reasons": []
+      },
+      "status": "done",
+      "v": 2,
+      "researchedOn": "2026-12-22",
+      "asOf": "2026-10-30",
+      "why": "신규",
+      "docs": [
+        {
+          "label": "실적 보도자료 (2026-10-29)",
+          "url": "https://www.sec.gov/Archives/edgar/data/88205/000008820526000060/q32026pressrelease.htm",
+          "filingDate": "2026-10-29"
+        },
+        {
+          "label": "실적 보도자료 (2026-07-30)",
+          "url": "https://www.sec.gov/Archives/edgar/data/88205/000008820526000052/q22026pressrelease.htm",
+          "filingDate": "2026-07-30"
+        },
+        {
+          "label": "10-Q 경영진 설명 (2026-10-30)",
+          "url": "https://www.sec.gov/Archives/edgar/data/88205/000008820526000061/spxc-20260926.htm",
+          "filingDate": "2026-10-30"
+        }
+      ],
+      "code33": {
+        "rows": [
+          {
+            "periodEnd": "2026-09-26",
+            "revenueYoy": 20.5,
+            "netIncomeYoy": 30.6,
+            "netMargin": 11.5
+          },
+          {
+            "periodEnd": "2026-06-27",
+            "revenueYoy": 22.9,
+            "netIncomeYoy": 50.2,
+            "netMargin": 11.5
+          },
+          {
+            "periodEnd": "2026-03-28",
+            "revenueYoy": 17.4,
+            "netIncomeYoy": 17,
+            "netMargin": 10.6
+          }
+        ],
+        "rising": {
+          "revenue": false,
+          "netIncome": false,
+          "netMargin": false
+        },
+        "all": false
+      },
+      "quarters": [
+        {
+          "periodEnd": "2026-09-26",
+          "revenue": 714500000,
+          "netIncome": 81900000,
+          "yoy": {
+            "revenue": 20.5,
+            "profit": 18.7,
+            "netIncome": 30.6,
+            "priorEnd": "2025-09-27"
+          }
+        },
+        {
+          "periodEnd": "2026-06-27",
+          "revenue": 679000000,
+          "netIncome": 78400000,
+          "yoy": {
+            "revenue": 22.9,
+            "profit": 32.8,
+            "netIncome": 50.2,
+            "priorEnd": "2025-06-28"
+          }
+        },
+        {
+          "periodEnd": "2026-03-28",
+          "revenue": 566800000,
+          "netIncome": 59900000,
+          "yoy": {
+            "revenue": 17.4,
+            "profit": 31.7,
+            "netIncome": 17,
+            "priorEnd": "2025-03-29"
+          }
+        },
+        {
+          "periodEnd": "2025-12-31",
+          "revenue": 637300000,
+          "netIncome": 77900000,
+          "yoy": {
+            "revenue": 19.4,
+            "profit": 11,
+            "netIncome": 36.4,
+            "priorEnd": "2024-12-31"
+          }
+        }
+      ],
+      "consensus": {
+        "saleCy": 22.81,
+        "saleNy": 16.35,
+        "epsCy": 24.36,
+        "epsNy": 16.89
+      }
+    },
+    "AGX": {
+      "drivers": [
+        {
+          "what": "텍사스·아일랜드의 대형 가스화력 발전소 EPC(설계·조달·시공) 계약 네 건 — 착공 통지를 받고 지금 공사 물량이 본격화하는 중",
+          "kind": "contract",
+          "stage": "이익 기여 중",
+          "since": "2024-12",
+          "basis": [
+            {
+              "id": "d1b1",
+              "statement": "텍사스의 1.4GW 복합화력, 860MW 가스화력, 미국 내 700MW 복합화력 등 대형 발전소 EPC 계약이 착공 통지를 받고 순차적으로 공사에 들어갔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "아간 10-Q 경영진 설명",
+                  "publisher": "Argan, Inc. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/100591/000110465926134334/agx-20261031x10q.htm",
+                  "date": "2026-12-03",
+                  "quote": "In October 2025, we received FNTP on an EPC services contract for a 1.4 GW combined-cycle natural gas-fired power plant in Ward County, Texas. Construction began during the fourth quarter of Fiscal 2026, and the project has an expected completion date in calendar year 2029. … In October 2025, we entered into an EPC services contract and received the corresponding full notice to proceed (“FNTP”) for the construction of an approximately 860 MW natural gas-fired power plant located in the Electric Reliability Council of Texas market. Construction began during the fourth quarter of Fiscal 2026, and the project has an expected completion date in calendar year 2028. … In December 2024, we entered into an EPC services contract and received the corresponding FNTP to build an approximately 700 MW combined-cycle natural gas-fired power plant located in the U.S. Project activity commenced in the fourth quarter of Fiscal 2025. Project completion is scheduled for calendar year 2028.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "revenueImpact": [
+            {
+              "id": "d1r1",
+              "statement": "전력 부문 분기 매출은 3억1,990만 달러로 1년 전보다 63.6% 늘었고, 회사는 그 이유를 네 개 가스화력 프로젝트의 공사 물량 증가라고 적었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "아간 10-Q 경영진 설명",
+                  "publisher": "Argan, Inc. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/100591/000110465926134334/agx-20261031x10q.htm",
+                  "date": "2026-12-03",
+                  "quote": "The revenues of the Power segment increased by 63.6%, or $124.4 million, to $319.9 million for the three months ended October 31, 2026 compared with revenues of $195.5 million for the three months ended October 31, 2025 as the quarterly construction activities increased for four thermal projects.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1r2",
+              "statement": "전력 부문은 분기 전체 매출의 77.5%를 차지한다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "아간 10-Q 경영진 설명",
+                  "publisher": "Argan, Inc. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/100591/000110465926134334/agx-20261031x10q.htm",
+                  "date": "2026-12-03",
+                  "quote": "represented approximately 77.5% of consolidated revenues for the quarter ended October 31, 2026 and 77.8% of consolidated revenues for the corresponding prior year quarter.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1r3",
+              "statement": "분기 말 수주잔고는 22억 달러이고, 이 중 분기에 새로 더해진 물량은 1.18억 달러다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "아간 실적 보도자료 (2026-12-03)",
+                  "publisher": "Argan, Inc. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/100591/000110465926134320/agx-ex99d1.htm",
+                  "date": "2026-12-03",
+                  "quote": "Argan ended the quarter with $2.2 billion in backlog, including $118 million of additions.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "profitImpact": [
+            {
+              "id": "d1p1",
+              "statement": "전력 부문 매출총이익률은 분기 22.5%로 1년 전 19.8%보다 올랐다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "아간 10-Q 경영진 설명",
+                  "publisher": "Argan, Inc. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/100591/000110465926134334/agx-20261031x10q.htm",
+                  "date": "2026-12-03",
+                  "quote": "The gross profit percentages of corresponding revenues for the Power, Industrial, and the Teledata segments were 22.5%, 8.7% and 13.3%, respectively, for the quarter ended October 31, 2026. The gross profit percentages of corresponding revenues for the Power, Industrial, and the Teledata segments were 19.8%, 13.9% and 21.2% , respectively, for the quarter ended October 31, 2025.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1p2",
+              "statement": "전사 매출총이익률은 19.5%로 1년 전 18.7%보다 높아졌고, 회사는 프로젝트·계약 유형 구성의 변화와 전력 부문의 양호한 실행을 이유로 들었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "아간 실적 보도자료 (2026-12-03)",
+                  "publisher": "Argan, Inc. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/100591/000110465926134320/agx-ex99d1.htm",
+                  "date": "2026-12-03",
+                  "quote": "For the quarter ended October 31, 2026, Argan’s consolidated gross profit was $80.3 million, or 19.5% of c onsolidated revenues, compared to $46.9 million, or 18.7% of consolidated revenues, for the quarter ended October 31, 2025. The gross profit percentage increased between periods primarily due to the changing mix of projects and contract types and strong execution in our Power segment.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "expectedGrowth": [
+            {
+              "id": "d1e1",
+              "statement": "회사는 수요 파이프라인이 탄탄하다며 앞으로 네 달에서 열두 달 사이에 신규 프로젝트 여러 건을 추가할 것으로 예상한다고 밝혔다(회사 설명).",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "아간 실적 보도자료 (2026-12-03)",
+                  "publisher": "Argan, Inc. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/100591/000110465926134320/agx-ex99d1.htm",
+                  "date": "2026-12-03",
+                  "quote": "Our demand pipeline is robust, and we expect to add several new projects over the next four to twelve months.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "counter": [
+            {
+              "id": "d1c1",
+              "statement": "수주잔고는 10월 말 22억 달러로 회계연도 초 29억 달러보다 줄어, 신규 수주가 공사 소진 속도를 따라가지 못하고 있다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "아간 실적 보도자료 (2026-12-03)",
+                  "publisher": "Argan, Inc. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/100591/000110465926134320/agx-ex99d1.htm",
+                  "date": "2026-12-03",
+                  "quote": "As of October 31, 2026, consolidated project backlog was approximately $2.2 billion, as compared to approximately $2.9 billion at January 31, 2026.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1c2",
+              "statement": "회사는 가스터빈 등 장기 발주 장비의 납기 지연, 인허가·계통연계 지연, 프로젝트 취소·연기를 위험으로 적었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "아간 실적 보도자료 (2026-12-03)",
+                  "publisher": "Argan, Inc. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/100591/000110465926134320/agx-ex99d1.htm",
+                  "date": "2026-12-03",
+                  "quote": "unexpected adjustments, delays, suspensions or cancellations that reduce project backlog or the rate at which backlog is converted into revenues; ... delays or failures of projects in obtaining required regulatory approvals, including permits, interconnection agreements and natural gas pipeline approvals; inflation and increases in the cost, or reductions in the availability, of labor, materials, components and equipment, including extended lead times for gas turbines and other long-lead equipment",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "what": "데이터센터용 수평형 압력용기 제작 계약과 이를 위해 지은 노스캐롤라이나 Farmville 제조공장 — 공장은 가동에 들어갔다",
+          "kind": "contract",
+          "stage": "매출 발생 중",
+          "since": "2025-11",
+          "basis": [
+            {
+              "id": "d2b1",
+              "statement": "회사는 데이터센터 설비에 쓰이는 수평형 압력용기 제작 계약을 따냈고, 이 계약과 추가 수주를 소화하려고 Farmville에 땅을 사 지은 제조공장을 분기 중 가동에 넣었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "아간 10-Q 경영진 설명",
+                  "publisher": "Argan, Inc. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/100591/000110465926134334/agx-20261031x10q.htm",
+                  "date": "2026-12-03",
+                  "quote": "In November 2025, we were awarded a contract for the fabrication of horizontal pressure vessels intended for use in thermal energy storage and chilled water buffer cooling systems at the customer's data center facilities. To support execution of this contract and future orders, we purchased land in Farmville, North Carolina for construction of an additional fabrication facility, which was completed and placed in service during the fiscal quarter ended October 31, 2026.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                },
+                {
+                  "title": "아간 실적 보도자료 (2026-12-03)",
+                  "publisher": "Argan, Inc. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/100591/000110465926134320/agx-ex99d1.htm",
+                  "date": "2026-12-03",
+                  "quote": "In October, we completed construction of our new fabrication facility in Farmville, North Carolina, and thermal vessels are already rolling off the production line.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "revenueImpact": [
+            {
+              "id": "d2r1",
+              "statement": "산업 부문 분기 매출은 8,550만 달러로 1년 전보다 73.2% 늘어 전체 매출의 20.7%를 차지했고, 회사는 현장 서비스 공사와 용기 제작 물량이 늘었기 때문이라고 적었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "아간 10-Q 경영진 설명",
+                  "publisher": "Argan, Inc. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/100591/000110465926134334/agx-20261031x10q.htm",
+                  "date": "2026-12-03",
+                  "quote": "The revenues of the Industrial segment increased by $36.1 million, or 73.2%, to $85.5 million for the three months ended October 31, 2026 compared to revenues of $49.4 million for the three months ended October 31, 2025, as the amounts of field services construction activities and vessel fabrication work increased between periods. For the three months ended October 31, 2026 and 2025, the revenues of this segment represented 20.7% and 19.7%, respectively, of consolidated revenues.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d2r2",
+              "statement": "이 데이터센터 계약의 규모는 1.25억 달러라고 회사가 밝혔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "아간 실적 보도자료 (2026-12-03)",
+                  "publisher": "Argan, Inc. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/100591/000110465926134320/agx-ex99d1.htm",
+                  "date": "2026-12-03",
+                  "quote": "The facility supports the $125 million data center contract our Industrial segment was awarded in November 2025 and positions us to meet growing demand for our fabrication services.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "profitImpact": [
+            {
+              "id": "d2p1",
+              "statement": "산업 부문 매출총이익률은 8.7%로 1년 전 13.9%보다 떨어져, 매출 증가가 아직 이익률로는 넘어오지 않았다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "아간 10-Q 경영진 설명",
+                  "publisher": "Argan, Inc. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/100591/000110465926134334/agx-20261031x10q.htm",
+                  "date": "2026-12-03",
+                  "quote": "The gross profit percentages of corresponding revenues for the Power, Industrial, and the Teledata segments were 22.5%, 8.7% and 13.3%, respectively, for the quarter ended October 31, 2026. The gross profit percentages of corresponding revenues for the Power, Industrial, and the Teledata segments were 19.8%, 13.9% and 21.2% , respectively, for the quarter ended October 31, 2025.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "expectedGrowth": [
+            {
+              "id": "d2e1",
+              "statement": "회사는 이 공장이 제작 서비스 수요 증가에 대응할 수 있게 해 준다고만 밝혔고, 기간별 전망치는 내놓지 않았다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "아간 실적 보도자료 (2026-12-03)",
+                  "publisher": "Argan, Inc. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/100591/000110465926134320/agx-ex99d1.htm",
+                  "date": "2026-12-03",
+                  "quote": "The facility supports the $125 million data center contract our Industrial segment was awarded in November 2025 and positions us to meet growing demand for our fabrication services.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "counter": [
+            {
+              "id": "d2c1",
+              "statement": "산업 부문 수주잔고는 10월 말 1.581억 달러로 회계연도 초 2.53억 달러보다 줄었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "아간 10-Q 경영진 설명",
+                  "publisher": "Argan, Inc. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/100591/000110465926134334/agx-20261031x10q.htm",
+                  "date": "2026-12-03",
+                  "quote": "As of October 31, 2026, the Industrial segment’s project backlog was approximately $158.1 million as compared to $253.0 million on January 31, 2026.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "what": "미국 전력 수요 급증과 급전 가능한 가스화력 신설 수요 — 경험 있는 EPC 시공사가 적은 공급 제약 환경",
+          "kind": "industry",
+          "stage": "매출 발생 중",
+          "since": "",
+          "basis": [
+            {
+              "id": "d3b1",
+              "statement": "회사는 AI 데이터센터 건설, 전기차 보급, 제조업 국내 회귀로 미국 전력 수요가 최고 수준에 이르렀고 노후 발전소 퇴역이 대체 건설보다 빨라 전력 부족 위험이 커지고 있다고 설명한다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "아간 10-Q 경영진 설명",
+                  "publisher": "Argan, Inc. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/100591/000110465926134334/agx-20261031x10q.htm",
+                  "date": "2026-12-03",
+                  "quote": "In the U.S., electricity demand has reached its highest level in two decades, driven by the build-out of data centers supporting artificial intelligence technologies, the adoption of electric vehicles, and the reshoring of manufacturing activities. Keeping up with growing energy demand is further challenged by the aging fleet of traditional power facilities that are at or nearing the end of their operational lives.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                },
+                {
+                  "title": "아간 실적 보도자료 (2026-12-03)",
+                  "publisher": "Argan, Inc. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/100591/000110465926134320/agx-ex99d1.htm",
+                  "date": "2026-12-03",
+                  "quote": "Our industry continues to experience strong demand for new dispatchable power generation to meet unprecedented grid load levels driven by the electrification of everything.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "revenueImpact": [
+            {
+              "id": "d3r1",
+              "statement": "전사 분기 매출은 4억1,290만 달러로 1년 전보다 64.4% 늘었고, 세 사업 부문 모두에서 매출이 증가했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "아간 실적 보도자료 (2026-12-03)",
+                  "publisher": "Argan, Inc. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/100591/000110465926134320/agx-ex99d1.htm",
+                  "date": "2026-12-03",
+                  "quote": "Consolidated revenues for the quarter ended October 31, 2026, were $412.9 million, an increase of $161.7 milli on, or 64.4%, from consolidated revenues of $251.2 million reported for the comparable prior-year quarter. The year-over-year increase reflects higher revenues across all of the Company’s business segments.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "profitImpact": [],
+          "expectedGrowth": [
+            {
+              "id": "d3e1",
+              "statement": "회사는 경험 있는 EPC 시공사와 장비·숙련 인력이 부족한 환경이 실행 이력을 갖춘 시공사에게 탄탄한 프로젝트 기회를 만들어 준다고 본다(회사 설명).",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "아간 10-Q 경영진 설명",
+                  "publisher": "Argan, Inc. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/100591/000110465926134334/agx-20261031x10q.htm",
+                  "date": "2026-12-03",
+                  "quote": "These dynamics have contributed to a supply-constrained environment for large-scale power generation construction, which we believe supports a strong pipeline of project opportunities for contractors with demonstrated execution experience.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "counter": [
+            {
+              "id": "d3c1",
+              "statement": "회사는 철강·알루미늄 등 수입 자재에 붙는 관세가 발전소 건설 비용과 자재 도착 시점에 영향을 줄 수 있다고 적었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "아간 10-Q 경영진 설명",
+                  "publisher": "Argan, Inc. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/100591/000110465926134334/agx-20261031x10q.htm",
+                  "date": "2026-12-03",
+                  "quote": "Tariffs on imported materials, including steel and aluminum, could significantly impact the cost of building power plants and may cause import delays, increasing lead times necessary for materials to arrive at our construction sites.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d3c2",
+              "statement": "대형 데이터센터 건설에 반대하는 지역 여론으로 여러 주·지자체가 건설 중단이나 제한 조치를 도입·검토하고 있어 전력 수요 증가 속도가 느려질 수 있다고 회사는 적었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "아간 10-Q 경영진 설명",
+                  "publisher": "Argan, Inc. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/100591/000110465926134334/agx-20261031x10q.htm",
+                  "date": "2026-12-03",
+                  "quote": "For example, community opposition to new large-scale data center development has contributed to moratoria and other restrictions recently adopted or proposed in several states and localities, which could moderate the pace of load growth in affected markets, although these measures are directed at data center development rather than power generation.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "counter": "[]",
+      "expectedGrowth": "[]",
+      "profitImpact": "[]",
+      "revenueImpact": "[]",
+      "kind": "contract",
+      "since": "",
+      "stage": "이익 기여 중",
+      "what": "가스화력 EPC 네 건 + 데이터센터용 용기 제작 공장",
+      "growthLink": "코드 33에서는 매출 증가율만 세 분기 연속 올라갔다 — 50.2%, 61.5%, 64.4%다. 회사는 이 가속을 네 개 가스화력 프로젝트의 공사 물량이 분기마다 늘었기 때문이라고 적었고, 아직 공사 정점에 이르지 않은 계약이 여럿 남아 있다고 덧붙였다. 반면 순이익률은 15.8%, 13.9%, 14.9%로 오르내려 세 조건을 모두 채우지는 못했다.",
+      "headline": "가스화력 EPC 네 건이 매출 64% 증가를 끌고, 데이터센터용 용기 공장이 새로 붙었다",
+      "nVerdict": "충족",
+      "narrative": "새로운 것은 2024년 말부터 2025년 사이에 착공 통지를 받은 대형 가스화력 발전소 EPC(설계·조달·시공) 계약 네 건이다. 이 계약들이 분기마다 공사 물량을 키우면서 전력 부문 매출은 3억1,990만 달러로 1년 전보다 63.6% 늘었고, 이 부문 하나가 전체 매출의 77.5%를 차지한다. 두 번째는 데이터센터용 수평형 압력용기 제작 계약과 이를 소화하려고 지은 노스캐롤라이나 Farmville 공장으로, 계약 규모는 1.25억 달러이고 공장은 분기 중 가동에 들어갔다. 산업 부문 매출은 8,550만 달러로 73.2% 늘었지만 이 부문 매출총이익률은 8.7%로 1년 전 13.9%보다 떨어져, 아직 이익에는 보탬이 되지 않았다. 이익을 끌어올린 쪽은 전력 부문이다 — 이 부문 매출총이익률이 22.5%로 1년 전 19.8%에서 올랐고, 전사 매출총이익률도 19.5%로 높아졌다. 회사는 그 원인을 프로젝트·계약 유형 구성의 변화와 전력 부문의 양호한 실행이라고 설명했다. 기대치로는 회사가 앞으로 네 달에서 열두 달 사이에 신규 프로젝트 여러 건을 추가할 것으로 본다고 밝혔을 뿐, 숫자로 된 가이던스(회사가 내놓은 전망)는 없다. 꺾을 수 있는 것은 수주잔고다 — 10월 말 22억 달러로 회계연도 초 29억 달러보다 줄었고, 분기 중 새로 더해진 물량은 1.18억 달러에 그쳤다. 여기에 관세로 인한 자재비·납기 변동, 가스터빈 같은 장기 발주 장비의 납기 지연, 일부 지역의 데이터센터 건설 제한도 회사가 직접 위험으로 적어 두었다.",
+      "quality": {
+        "newProduct": [
+          {
+            "id": "q1",
+            "statement": "Farmville 제조공장이 완공돼 열에너지 저장용 용기가 생산 라인에서 나오기 시작했다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "아간 실적 보도자료 (2026-12-03)",
+                "publisher": "Argan, Inc. (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/100591/000110465926134320/agx-ex99d1.htm",
+                "date": "2026-12-03",
+                "quote": "In October, we completed construction of our new fabrication facility in Farmville, North Carolina, and thermal vessels are already rolling off the production line.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "marketShare": [],
+        "marketStructure": [
+          {
+            "id": "q2",
+            "statement": "회사는 새 발전설비 개발 속도가 경험 있는 EPC 시공사 수가 제한적이라는 점과 장비 공급·계통연계 지연, 숙련 인력 부족 때문에 제약받는다고 설명한다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "아간 10-Q 경영진 설명",
+                "publisher": "Argan, Inc. (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/100591/000110465926134334/agx-20261031x10q.htm",
+                "date": "2026-12-03",
+                "quote": "The pace of new power generation development continues to be constrained by a limited number of experienced EPC contractors, equipment supply limitations, interconnection delays, and specialized labor availability.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "q3",
+            "statement": "대형 가스터빈·변압기 납기가 크게 길어졌고 주요 터빈 제조사의 신규 주문 인도 일정이 몇 년 뒤까지 밀려 있어, 공사를 맡을 수 있는 업체가 제한된다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "아간 10-Q 경영진 설명",
+                "publisher": "Argan, Inc. (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/100591/000110465926134334/agx-20261031x10q.htm",
+                "date": "2026-12-03",
+                "quote": "Lead times for large gas turbines, transformers, and other grid equipment have extended meaningfully, with major gas turbine manufacturers reporting record backlogs, delivery slots for new orders extending several years into the future, and corresponding increases in equipment costs.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "salesMargin": [
+          {
+            "id": "q4",
+            "statement": "회사는 맞는 지역에서 맞는 파트너와 맞는 프로젝트를 고르는 선별 수주를 유지한다고 밝혔다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "아간 실적 보도자료 (2026-09-02)",
+                "publisher": "Argan, Inc. (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/100591/000110465926104735/agx-20260902xex99d1.htm",
+                "date": "2026-09-02",
+                "quote": "This is an exciting time for Argan and we remain focused on capturing the right projects with the right partners in the right geographies.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "q5",
+            "statement": "직전 분기에도 전력 부문은 매출이 1년 전보다 53% 늘어난 3.01억 달러, 매출총이익률 22%를 기록했다고 회사가 밝혔다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "아간 실적 보도자료 (2026-09-02)",
+                "publisher": "Argan, Inc. (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/100591/000110465926104735/agx-20260902xex99d1.htm",
+                "date": "2026-09-02",
+                "quote": "Our Power segment continued to execute extremely well during the second quarter, growing revenue 53% year over year to $301 million at a gross margin of 22%.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "costProductivity": [
+          {
+            "id": "q6",
+            "statement": "회사는 비용 구조를 관리해 판매·관리비(SG&A)가 매출의 3.8%까지 내려왔다고 밝혔다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "아간 실적 보도자료 (2026-12-03)",
+                "publisher": "Argan, Inc. (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/100591/000110465926134320/agx-ex99d1.htm",
+                "date": "2026-12-03",
+                "quote": "We achieved gross margin of 19.5% and remained disciplined in our cost structure with SG&A declining to 3.8% of revenue.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "q7",
+            "statement": "판매·관리비 자체는 1,580만 달러로 1년 전 1,430만 달러보다 늘었지만, 매출 대비 비중은 5.7%에서 3.8%로 낮아졌다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "아간 10-Q 경영진 설명",
+                "publisher": "Argan, Inc. (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/100591/000110465926134334/agx-20261031x10q.htm",
+                "date": "2026-12-03",
+                "quote": "For the three months ended October 31, 2026 and 2025, selling, general and administrative expenses were $15.8 million and $14.3 million, respectively, and represented 3.8% and 5.7%, respectively, of corresponding consolidated revenues. The increase of $1.5 million was primarily attributable to higher incentive compensation, salaries, and benefits, reflecting improved financial results.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ]
+      },
+      "sourceGap": "3분기 실적 발표 콜 원고와 국내 증권사 리포트는 확인하지 못했다.",
+      "ticker": "AGX",
+      "watch": [
+        "수주잔고가 다시 늘어나는지 — 회사가 예고한 신규 프로젝트가 실제로 잔고에 들어오는지",
+        "전력 부문 매출총이익률이 22%대를 지키는지 — 프로젝트 구성이 바뀌면 내려갈 수 있다",
+        "산업 부문 매출총이익률이 8.7%에서 회복되는지 — Farmville 공장 가동 효과가 이익으로 넘어오는지",
+        "관세와 데이터센터 건설 제한이 신규 수주 시점에 영향을 주는지"
+      ],
+      "factcheck": {
+        "verdict": "pass",
+        "removed": [],
+        "reasons": []
+      },
+      "status": "done",
+      "v": 2,
+      "researchedOn": "2026-12-22",
+      "asOf": "2026-12-03",
+      "why": "신규",
+      "docs": [
+        {
+          "label": "실적 보도자료 (2026-12-03)",
+          "url": "https://www.sec.gov/Archives/edgar/data/100591/000110465926134320/agx-ex99d1.htm",
+          "filingDate": "2026-12-03"
+        },
+        {
+          "label": "실적 보도자료 (2026-09-02)",
+          "url": "https://www.sec.gov/Archives/edgar/data/100591/000110465926104735/agx-20260902xex99d1.htm",
+          "filingDate": "2026-09-02"
+        },
+        {
+          "label": "10-Q 경영진 설명 (2026-12-03)",
+          "url": "https://www.sec.gov/Archives/edgar/data/100591/000110465926134334/agx-20261031x10q.htm",
+          "filingDate": "2026-12-03"
+        }
+      ],
+      "code33": {
+        "rows": [
+          {
+            "periodEnd": "2026-10-31",
+            "revenueYoy": 64.4,
+            "netIncomeYoy": 99.8,
+            "netMargin": 14.9
+          },
+          {
+            "periodEnd": "2026-07-31",
+            "revenueYoy": 61.5,
+            "netIncomeYoy": 51.1,
+            "netMargin": 13.9
+          },
+          {
+            "periodEnd": "2026-04-30",
+            "revenueYoy": 50.2,
+            "netIncomeYoy": 104.3,
+            "netMargin": 15.8
+          }
+        ],
+        "rising": {
+          "revenue": true,
+          "netIncome": false,
+          "netMargin": false
+        },
+        "all": false
+      },
+      "quarters": [
+        {
+          "periodEnd": "2026-10-31",
+          "revenue": 412880000,
+          "netIncome": 61421000,
+          "yoy": {
+            "revenue": 64.4,
+            "profit": 97.7,
+            "netIncome": 99.8,
+            "priorEnd": "2025-10-31"
+          }
+        },
+        {
+          "periodEnd": "2026-07-31",
+          "revenue": 383976000,
+          "netIncome": 53302000,
+          "yoy": {
+            "revenue": 61.5,
+            "profit": 89,
+            "netIncome": 51.1,
+            "priorEnd": "2025-07-31"
+          }
+        },
+        {
+          "periodEnd": "2026-04-30",
+          "revenue": 290954000,
+          "netIncome": 46063000,
+          "yoy": {
+            "revenue": 50.2,
+            "profit": 86.5,
+            "netIncome": 104.3,
+            "priorEnd": "2025-04-30"
+          }
+        },
+        {
+          "periodEnd": "2026-01-31",
+          "revenue": 262050000,
+          "netIncome": 49212000,
+          "yoy": {
+            "revenue": 12.7,
+            "profit": 45.9,
+            "netIncome": 56.9,
+            "priorEnd": "2025-01-31"
+          }
+        }
+      ],
+      "consensus": {
+        "saleCy": 55.01,
+        "saleNy": 10.74,
+        "epsCy": 51.18,
+        "epsNy": 6.09
+      }
+    },
+    "CORT": {
+      "drivers": [
+        {
+          "what": "Lifyorli(relacorilant) — 백금 저항성 난소암 치료제. 2026년 3월 FDA 승인, 4월 1일 미국 출시한 회사의 두 번째 상업 제품",
+          "kind": "product",
+          "stage": "이익 기여 중",
+          "since": "2026-03",
+          "basis": [
+            {
+              "id": "n1-b1",
+              "statement": "2026년 3월 FDA 가 Lifyorli(relacorilant)를 항암제 nab-paclitaxel 과 함께 쓰도록 백금 저항성 난소암에 승인했고, 회사는 2026년 4월부터 미국에서 팔고 있다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "코셉트 테라퓨틱스 10-Q 경영진 설명 (2026-11-03)",
+                  "publisher": "코셉트 테라퓨틱스(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1088856/000162828026069501/cort-20260930.htm",
+                  "date": "2026-11-03",
+                  "quote": "In March 2026, the United States Food and Drug Administration (“FDA”) approved Lifyorli ® (relacorilant) in combination with the chemotherapy medication nab-paclitaxel as a treatment for patients with platinum-resistant epithelial ovarian, fallopian tube, or primary peritoneal cancer who have received one to three prior systemic treatment regimens, at least one of which included bevacizumab. Since April 2026, we have been selling Lifyorli in the United States.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "n1-b2",
+              "statement": "4월 1일 출시 뒤 2,300명이 넘는 환자가 이 약을 받았고 1,700명이 넘는 의사가 처방했다고 CEO 가 밝혔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "코셉트 테라퓨틱스 3분기 실적 보도자료 (2026-11-03)",
+                  "publisher": "코셉트 테라퓨틱스(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1088856/000162828026069494/cort110326ex991pressrelease.htm",
+                  "date": "2026-11-03",
+                  "quote": "Lifyorli’s uptake in ovarian cancer has been both very rapid and broad. Since its April 1st launch, more than 2,300 patients have received the medication. More than 1,700 physicians have prescribed it.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "n1-b3",
+              "statement": "Lifyorli 는 미국에서 처음 승인된 선택적 글루코코르티코이드 수용체 길항제이며, 회사는 2012년 Korlym 이후 처음으로 새 상업 제품을 갖게 됐다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "코셉트 테라퓨틱스 3분기 실적 보도자료 (2026-11-03)",
+                  "publisher": "코셉트 테라퓨틱스(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1088856/000162828026069494/cort110326ex991pressrelease.htm",
+                  "date": "2026-11-03",
+                  "quote": "In 2012, we introduced Korlym, the first medication approved by the U.S. Food and Drug Administration for the treatment of patients with endogenous Cushing’s syndrome. In March 2026, we introduced Lifyorli ® as a treatment for patients with platinum-resistant ovarian cancer. Lifyorli is the first FDA-approved selective glucocorticoid receptor antagonist.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "revenueImpact": [
+            {
+              "id": "n1-r1",
+              "statement": "Lifyorli 매출은 3분기에 9,140만 달러로, 바로 앞 분기보다 92% 늘었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "코셉트 테라퓨틱스 3분기 실적 보도자료 (2026-11-03)",
+                  "publisher": "코셉트 테라퓨틱스(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1088856/000162828026069494/cort110326ex991pressrelease.htm",
+                  "date": "2026-11-03",
+                  "quote": "Corcept’s third quarter 2026 revenue was $340.5 million, compared to $256.1 million in the second quarter of 2026. Korlym and authorized generic revenue increased 19 percent , to $249.1 million. Lifyorli revenue grew 92 percent , to $91.4 million.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "n1-r2",
+              "statement": "회사는 3분기 제품 순매출이 3.405억 달러로 1년 전 2.076억 달러에서 늘어난 것이 쿠싱증후군 제품 매출 증가와 Lifyorli 매출 때문이라고 직접 설명했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "코셉트 테라퓨틱스 10-Q 경영진 설명 (2026-11-03)",
+                  "publisher": "코셉트 테라퓨틱스(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1088856/000162828026069501/cort-20260930.htm",
+                  "date": "2026-11-03",
+                  "quote": "Net product revenue was $340.5 million and $761.5 million for the three and nine months ended September 30, 2026, respectively, compared to $207.6 million and $559.3 million for the comparable periods in 2025. The increases were driven by higher net product revenue from our Hypercortisolism Products and net product revenue from Lifyorli. Lifyorli’s commercial launch was on April 1, 2026.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "n1-r3",
+              "statement": "출시 첫 분기인 2분기 Lifyorli 매출은 4,760만 달러였고, 회사는 의사들이 효능·안전성과 먹는 약이라는 점, 바이오마커 검사가 필요 없다는 점에 호응하면서 수요가 매달 가팔라졌다고 밝혔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "코셉트 테라퓨틱스 2분기 실적 보도자료 (2026-07-29)",
+                  "publisher": "코셉트 테라퓨틱스(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1088856/000162828026050607/cort072926ex991pressrelease.htm",
+                  "date": "2026-07-29",
+                  "quote": "Lifyorli product revenue was $47.6 million in its first quarter of availability. … Demand for Lifyorli has accelerated each month with physicians responding favorably to Lifyorli’s efficacy and safety profile, oral administration and lack of biomarker requirement.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "profitImpact": [
+            {
+              "id": "n1-p1",
+              "statement": "3분기 순이익은 1억 2,680만 달러로 1년 전 같은 분기 1,970만 달러에서 늘었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "코셉트 테라퓨틱스 3분기 실적 보도자료 (2026-11-03)",
+                  "publisher": "코셉트 테라퓨틱스(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1088856/000162828026069494/cort110326ex991pressrelease.htm",
+                  "date": "2026-11-03",
+                  "quote": "Net income of $126.8 million, compared to $19.7 million in third quarter 2025",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "n1-p2",
+              "statement": "매출 대비 매출원가 비율은 3분기 1.4% 로 1년 전 2.2% 에서 낮아졌다 — 약값에서 원가가 차지하는 몫이 매우 작다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "코셉트 테라퓨틱스 10-Q 경영진 설명 (2026-11-03)",
+                  "publisher": "코셉트 테라퓨틱스(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1088856/000162828026069501/cort-20260930.htm",
+                  "date": "2026-11-03",
+                  "quote": "Cost of sales was $4.6 million and $11.6 million for the three and nine months ended September 30, 2026, respectively, compared to $4.6 million and $10.4 million for the comparable periods in 2025. Cost of sales as a percentage of revenue was 1.4 percent and 1.5 percent for the three and nine months ended September 30, 2026, respectively, compared to 2.2 percent and 1.9 percent for the comparable periods in 2025, respectively.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "n1-p3",
+              "statement": "승인 전까지 연구개발비로 처리하던 Lifyorli 제조비가 승인 뒤 빠지면서 3분기 연구개발비는 5,670만 달러로 1년 전 6,880만 달러에서 줄었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "코셉트 테라퓨틱스 10-Q 경영진 설명 (2026-11-03)",
+                  "publisher": "코셉트 테라퓨틱스(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1088856/000162828026069501/cort-20260930.htm",
+                  "date": "2026-11-03",
+                  "quote": "Research and development expense was $56.7 million and $176.9 million for the three and nine months ended September 30, 2026, respectively, compared to $68.8 million and $190.1 million for the comparable periods in 2025. The decreases were primarily due to decreased expenses related to the development programs that are nearing completion and the decrease in the cost of manufacturing Lifyorli that was recorded as research and development expenses prior to receiving regulatory approval, partially offset by increased expenses related to the advancement of our development programs and employee compensation expenses.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "expectedGrowth": [
+            {
+              "id": "n1-e1",
+              "statement": "근거 없음(출처에 없는 숫자라 제거됨)",
+              "evidence_level": "no_source",
+              "sources": [
+                {
+                  "title": "코셉트 테라퓨틱스 3분기 실적 보도자료 (2026-11-03)",
+                  "publisher": "코셉트 테라퓨틱스(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1088856/000162828026069494/cort110326ex991pressrelease.htm",
+                  "date": "2026-11-03",
+                  "quote": "We expect continued growth in both businesses and have reiterated our 2026 revenue guidance of $1.1 – $1.2 billion.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ],
+              "statementOriginal": "회사 가이던스(회사가 내놓은 전망)는 2026년 연간 매출 11억~12억 달러이며, 3분기 발표에서 그대로 유지됐다.",
+              "stripped": true
+            },
+            {
+              "id": "n1-e2",
+              "statement": "유럽 쪽 매출이 더해질 길도 열려 있다 — 회사는 유럽의약품청 전문위원회가 2026년 9월 승인을 권고했고 연내 유럽 집행위원회 승인을 기대한다고 밝혔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "코셉트 테라퓨틱스 3분기 실적 보도자료 (2026-11-03)",
+                  "publisher": "코셉트 테라퓨틱스(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1088856/000162828026069494/cort110326ex991pressrelease.htm",
+                  "date": "2026-11-03",
+                  "quote": "Marketing Authorization Application (MAA) – European Medicines Agency’s Committee for Medicinal Products for Human Use (CHMP) recommended in September 2026 that the European Commission should approve our MAA for relacorilant plus nab-paclitaxel to treat patients with platinum-resistant ovarian cancer – Approval expected by the end of this year",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "counter": [
+            {
+              "id": "n1-c1",
+              "statement": "판매·관리비(SG&A)가 3분기 1억 6,440만 달러로 1년 전 1억 2,400만 달러에서 늘었고, 회사는 출시 마케팅 때문에 2026년 판매·관리비가 2025년보다 더 많을 것이라고 밝혔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "코셉트 테라퓨틱스 10-Q 경영진 설명 (2026-11-03)",
+                  "publisher": "코셉트 테라퓨틱스(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1088856/000162828026069501/cort-20260930.htm",
+                  "date": "2026-11-03",
+                  "quote": "Selling, general and administrative expense was $164.4 million and $466.7 million for the three and nine months ended September 30, 2026, respectively, compared to $124.0 million and $318.5 million for the comparable periods in 2025. The increases were primarily due to increased employee compensation expenses and sales and marketing activities to support commercialization of our Hypercortisolism Products and Lifyorli and increased legal expenses. … We expect our selling, general and administrative expense to be higher in 2026 than in 2025 due to increased commercial and administrative activities to support our increased sales and marketing efforts.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "n1-c2",
+              "statement": "회사는 인플레이션 감축법의 약값 규정이 메디케어 환자에게서 받는 매출을 제한해 2026년 이후 이익을 크게 줄일 수 있다고 공시에 적었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "코셉트 테라퓨틱스 10-Q 경영진 설명 (2026-11-03)",
+                  "publisher": "코셉트 테라퓨틱스(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1088856/000162828026069501/cort-20260930.htm",
+                  "date": "2026-11-03",
+                  "quote": "We anticipate this provision will limit the revenue we receive from Medicare patients and may materially reduce our profits in 2026 and beyond.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "n1-c3",
+              "statement": "난소암 적응증을 넓히려는 추가 임상(BELLA B·C, TRIDENT, SYNERGY)의 결과는 내년에야 나오므로, 그때까지 매출은 지금의 한 가지 적응증에 묶여 있다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "코셉트 테라퓨틱스 3분기 실적 보도자료 (2026-11-03)",
+                  "publisher": "코셉트 테라퓨틱스(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1088856/000162828026069494/cort110326ex991pressrelease.htm",
+                  "date": "2026-11-03",
+                  "quote": "Our current trials – BELLA (Parts B and C), TRIDENT and SYNERGY – will generate important data in 2027.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "what": "고코르티솔증(쿠싱증후군) 선별검사 확대 — CATALYST·MOMENTUM 연구 결과가 당뇨 진료지침에 반영되면서 Korlym 처방 모수가 커졌다",
+          "kind": "industry",
+          "stage": "이익 기여 중",
+          "since": "2026-03",
+          "basis": [
+            {
+              "id": "n2-b1",
+              "statement": "2026년 10월 나온 미국당뇨병학회·유럽당뇨병학회 공동 제2형 당뇨 진료 합의문이, 약을 써도 혈당 조절이 안 되는 당뇨 환자에게 고코르티솔증 선별검사를 권고하고 회사 약의 성분(mifepristone)을 치료 선택지로 언급했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "코셉트 테라퓨틱스 3분기 실적 보도자료 (2026-11-03)",
+                  "publisher": "코셉트 테라퓨틱스(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1088856/000162828026069494/cort110326ex991pressrelease.htm",
+                  "date": "2026-11-03",
+                  "quote": "American Diabetes Association (ADA) and European Association for the Study of Diabetes (EASD)’s Consensus Report on the Management of Type 2 Diabetes, published in October 2026, recommends screening for hypercortisolism in diabetic patients with poor glucose control despite ongoing medications; cites mifepristone as a potentially beneficial treatment",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "n2-b2",
+              "statement": "근거 없음(출처에 없는 숫자라 제거됨)",
+              "evidence_level": "no_source",
+              "sources": [
+                {
+                  "title": "코셉트 테라퓨틱스 10-Q 경영진 설명 (2026-11-03)",
+                  "publisher": "코셉트 테라퓨틱스(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1088856/000162828026069501/cort-20260930.htm",
+                  "date": "2026-11-03",
+                  "quote": "Of the 1,057 patients enrolled in the first phase of CATALYST, 23.8 percent were found to have hypercortisolism. … Of the 1,086 patients enrolled in MOMENTUM, 27.3 percent were found to have hypercortisolism.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ],
+              "statementOriginal": "근거가 된 자체 연구에서 조절이 어려운 제2형 당뇨 환자 1,057명 중 23.8%, 저항성 고혈압 환자 1,086명 중 27.3% 가 고코르티솔증으로 확인됐다.",
+              "stripped": true
+            },
+            {
+              "id": "n2-b3",
+              "statement": "CEO 는 쿠싱증후군을 진단·치료해야 한다는 인식이 꾸준히 높아지는 것이 내분비 사업 성장을 끌고 있다고 말했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "코셉트 테라퓨틱스 3분기 실적 보도자료 (2026-11-03)",
+                  "publisher": "코셉트 테라퓨틱스(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1088856/000162828026069494/cort110326ex991pressrelease.htm",
+                  "date": "2026-11-03",
+                  "quote": "“Awareness of the importance of diagnosing and treating patients with Cushing’s syndrome is steadily increasing and is driving the growth of our endocrinology business,” said Joseph K. Belanoff, MD, Corcept’s Chief Executive Officer.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "revenueImpact": [
+            {
+              "id": "n2-r1",
+              "statement": "쿠싱증후군 제품 매출은 3분기 2.491억 달러로 1년 전 2.076억 달러에서 늘었고, 회사는 그 증가분의 75.2% 가 판매량 증가에서 나왔다고 밝혔다 — 가격이 아니라 환자 수가 늘었다는 뜻이다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "코셉트 테라퓨틱스 10-Q 경영진 설명 (2026-11-03)",
+                  "publisher": "코셉트 테라퓨틱스(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1088856/000162828026069501/cort-20260930.htm",
+                  "date": "2026-11-03",
+                  "quote": "Net product revenue from our Hypercortisolism Products was $249.1 million and $622.6 million for the three and nine months ended September 30, 2026, respectively, compared to $207.6 million and $559.3 million for the comparable periods in 2025. Higher sales volume accounted for 75.2 percent and 97.2 percent of the increases for the three and nine months ended September 30, 2026, respectively, with the remaining growth due to a price increase for our Hypercortisolism Products taken in August 2025 and improved payor reimbursement rates for our Hypercortisolism Products at our current specialty pharmacy, partially offset by higher sales volume of our authorized generic version of Korlym, which has a lower price.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "n2-r2",
+              "statement": "2분기에도 쿠싱증후군 사업은 신규 처방 건수가 또 한 번 최고치를 기록했다고 회사는 밝혔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "코셉트 테라퓨틱스 2분기 실적 보도자료 (2026-07-29)",
+                  "publisher": "코셉트 테라퓨틱스(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1088856/000162828026050607/cort072926ex991pressrelease.htm",
+                  "date": "2026-07-29",
+                  "quote": "Our Cushing’s syndrome business, once again, had a record number of new prescriptions written for our medications as physicians increasingly recognize hypercortisolism’s true prevalence and the necessity of appropriate treatment.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "profitImpact": [
+            {
+              "id": "n2-p1",
+              "statement": "회사는 매출 대비 매출원가 비율이 낮아진 주된 이유로 쿠싱증후군 제품의 제조원가 하락을 꼽았다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "코셉트 테라퓨틱스 10-Q 경영진 설명 (2026-11-03)",
+                  "publisher": "코셉트 테라퓨틱스(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1088856/000162828026069501/cort-20260930.htm",
+                  "date": "2026-11-03",
+                  "quote": "The decreases in cost of sales as a percentage of revenue were primarily due to lower manufacturing costs for our Hypercortisolism Products and a $0.7 million reduction of scrapped inventory.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "expectedGrowth": [
+            {
+              "id": "n2-e1",
+              "statement": "회사는 CATALYST·MOMENTUM 연구 결과가 진료 현장에 완전히 자리 잡으면서 이 추세가 이어질 것으로 본다고 밝혔다(회사 전망, 기간은 제시하지 않음).",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "코셉트 테라퓨틱스 2분기 실적 보도자료 (2026-07-29)",
+                  "publisher": "코셉트 테라퓨틱스(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1088856/000162828026050607/cort072926ex991pressrelease.htm",
+                  "date": "2026-07-29",
+                  "quote": "We expect this trend to continue as the findings from our CATALYST and MOMENTUM studies are fully incorporated into clinical practice.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "counter": [
+            {
+              "id": "n2-c1",
+              "statement": "가격이 더 싼 자체 승인 제네릭(회사가 직접 파는 복제약)의 판매가 늘어 가격 효과를 일부 깎아먹는다고 회사는 적었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "코셉트 테라퓨틱스 10-Q 경영진 설명 (2026-11-03)",
+                  "publisher": "코셉트 테라퓨틱스(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1088856/000162828026069501/cort-20260930.htm",
+                  "date": "2026-11-03",
+                  "quote": "with the remaining growth due to a price increase for our Hypercortisolism Products taken in August 2025 and improved payor reimbursement rates for our Hypercortisolism Products at our current specialty pharmacy, partially offset by higher sales volume of our authorized generic version of Korlym, which has a lower price.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "what": "relacorilant 의 쿠싱증후군 적응증 — Korlym 을 대체할 차세대 약으로 미국 허가 심사 중(아직 매출 없음)",
+          "kind": "product",
+          "stage": "발표만",
+          "since": "2026-06",
+          "basis": [
+            {
+              "id": "n3-b1",
+              "statement": "회사는 FDA 가 요청한 추가 통계분석 결과가 긍정적이어서 2026년 6월 17일 쿠싱증후군용 relacorilant 의 신약허가신청을 다시 냈다고 밝혔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "코셉트 테라퓨틱스 10-Q 경영진 설명 (2026-11-03)",
+                  "publisher": "코셉트 테라퓨틱스(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1088856/000162828026069501/cort-20260930.htm",
+                  "date": "2026-11-03",
+                  "quote": "Based on the positive outcome of the requested analyses, we resubmitted our NDA to the FDA on June 17, 2026. The Prescription Drug User Fee Act target date for the FDA to complete its review is December 17, 2026.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "n3-b2",
+              "statement": "개발 책임자는 relacorilant 가 기존 치료제의 심각한 부작용 없이 증상을 개선해 새로운 표준 치료가 될 잠재력이 있다고 말했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "코셉트 테라퓨틱스 2분기 실적 보도자료 (2026-07-29)",
+                  "publisher": "코셉트 테라퓨틱스(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1088856/000162828026050607/cort072926ex991pressrelease.htm",
+                  "date": "2026-07-29",
+                  "quote": "“Our studies have shown that patients with hypercortisolism who receive relacorilant experience clinically and statistically significant improvements in the multiple signs and symptoms of the disease. Importantly, relacorilant delivers these improvements without the off-target effects and serious adverse events associated with currently available treatments,” said Bill Guyer, PharmD, Corcept’s Chief Development Officer. “Relacorilant has the potential to become the new standard of care.”",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "revenueImpact": [],
+          "profitImpact": [],
+          "expectedGrowth": [],
+          "counter": [
+            {
+              "id": "n3-c1",
+              "statement": "FDA 는 2025년 12월 30일 relacorilant 승인을 거절하는 보완요구서한을 한 차례 보낸 적이 있다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "코셉트 테라퓨틱스 10-Q 경영진 설명 (2026-11-03)",
+                  "publisher": "코셉트 테라퓨틱스(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1088856/000162828026069501/cort-20260930.htm",
+                  "date": "2026-11-03",
+                  "quote": "On December 30, 2025, the FDA issued a Complete Response Letter (“CRL”) declining to approve relacorilant. While the letter acknowledged that the pivotal GRACE trial met its primary endpoint and that the GRADIENT trial had provided confirmatory evidence, the FDA stated that additional evidence of efficacy would be required for approval.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "n3-c2",
+              "statement": "2026년 12월 11일 회사는 FDA 심사 기한이 연장됐다고 알렸고, 최근 몇 주 동안 제품 라벨(처방 정보)을 놓고 FDA 와 상세히 협의해 왔다고 밝혔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "Corcept Receives Extension of FDA Review Period for its New Drug Application for Relacorilant to Treat Patients with Hypercortisolism (2026-12-11)",
+                  "publisher": "코셉트 테라퓨틱스(회사 보도자료)",
+                  "url": "https://finviz.com/news/432705/corcept-receives-extension-of-fda-review-period-for-its-new-drug-application-for-relacorilant-to-treat-patients-with-hypercortisolism",
+                  "date": "2026-12-11",
+                  "quote": "For the past several weeks, Corcept and the FDA have been engaged in detailed negotiations regarding relacorilant's product label.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "counter": "[]",
+      "expectedGrowth": "[]",
+      "growthLink": "코드 33 은 최근 3분기 동안 매출 증가율(4.9% → 31.7% → 64%), 순이익 증가율, 순이익률(-19.3% → 16.8% → 37.2%)이 모두 오름세임을 보여 준다. 회사는 3분기 매출 증가가 \"쿠싱증후군 제품 매출 증가와 Lifyorli 매출\" 때문이라고 직접 적었고, Lifyorli 의 상업 출시일이 2026년 4월 1일이라 1분기에는 매출 없이 출시 비용만 나가 적자였다는 점이 이 가속의 모양을 그대로 설명한다. 즉 가속의 분기점은 신제품 출시 시점과 일치하며, 비용 절감이 아니라 새 제품 매출이 이익률을 끌어올린 쪽이다.",
+      "headline": "난소암 신약 Lifyorli 출시가 매출 64% 증가와 이익률 급등을 끌고 있다",
+      "nVerdict": "충족",
+      "narrative": "새로운 것은 Lifyorli(relacorilant)다. 2026년 3월 FDA 가 백금 저항성 난소암 치료제로 승인했고 4월 1일 미국 출시해, 2012년 Korlym 이후 처음 생긴 두 번째 상업 제품이다. 매출 기여는 이미 숫자로 확인된다 — 출시 첫 분기 4,760만 달러에서 3분기 9,140만 달러로 한 분기 만에 92% 늘었고, 회사는 3분기 제품 순매출 3.405억 달러(1년 전 2.076억 달러)의 증가가 쿠싱증후군 제품과 Lifyorli 때문이라고 직접 적었다. 이익에서도 매출 대비 매출원가 비율이 1.4%(1년 전 2.2%)까지 낮아졌고, 승인 전 연구개발비로 처리하던 제조비가 빠지면서 3분기 연구개발비는 5,670만 달러로 1년 전 6,880만 달러에서 줄어 순이익이 1억 2,680만 달러(1년 전 1,970만 달러)로 뛰었다. 두 번째 동력은 제품이 아니라 업계 조건의 변화다 — 2026년 10월 미국·유럽 당뇨학회 공동 합의문이 혈당 조절이 안 되는 당뇨 환자에게 고코르티솔증 선별검사를 권고하면서 기존 Korlym 의 처방 모수가 커졌고, 회사는 쿠싱증후군 제품 매출 증가분의 75.2% 가 가격이 아닌 판매량에서 나왔다고 밝혔다. 기대 성장률은 회사 가이던스 기준 2026년 매출 11억~12억 달러이며 3분기에도 그대로 유지됐다. 세 번째 축인 쿠싱증후군용 relacorilant 는 아직 매출이 없다 — 2026년 6월 신약허가신청을 다시 냈지만 그 전 2025년 12월 30일 한 차례 거절당했고, 12월 11일에는 라벨 협의를 이유로 FDA 심사 기한이 연장됐다. 꺾을 수 있는 것은 비용과 규제다 — 판매·관리비가 3분기 1억 6,440만 달러로 1년 전 1억 2,400만 달러에서 늘었고 회사는 2026년 내내 더 높을 것이라고 밝혔으며, 인플레이션 감축법 약값 규정이 메디케어 매출을 제한해 2026년 이후 이익을 크게 줄일 수 있다고 공시에 적었다. 적응증을 넓힐 추가 임상 결과는 2027년에야 나오므로, 당분간 Lifyorli 매출은 난소암 한 가지에 묶여 있다.",
+      "quality": {
+        "newProduct": [
+          {
+            "id": "q1-1",
+            "statement": "Lifyorli 는 미국에서 처음 승인된 선택적 글루코코르티코이드 수용체 길항제이며, 2026년 3월 승인 뒤 4월부터 팔리고 있다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "코셉트 테라퓨틱스 10-Q 경영진 설명 (2026-11-03)",
+                "publisher": "코셉트 테라퓨틱스(SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1088856/000162828026069501/cort-20260930.htm",
+                "date": "2026-11-03",
+                "quote": "In March 2026, the United States Food and Drug Administration (“FDA”) approved Lifyorli ® (relacorilant) in combination with the chemotherapy medication nab-paclitaxel as a treatment for patients with platinum-resistant epithelial ovarian, fallopian tube, or primary peritoneal cancer who have received one to three prior systemic treatment regimens, at least one of which included bevacizumab. Since April 2026, we have been selling Lifyorli in the United States.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "marketShare": [
+          {
+            "id": "q2-1",
+            "statement": "Lifyorli 는 2026년 4월 미국 종합암네트워크(NCCN) 진료지침에 우선 권장 요법으로 올랐다 — 종양내과 처방 기준에 들어갔다는 뜻이다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "코셉트 테라퓨틱스 10-Q 경영진 설명 (2026-11-03)",
+                "publisher": "코셉트 테라퓨틱스(SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1088856/000162828026069501/cort-20260930.htm",
+                "date": "2026-11-03",
+                "quote": "Lifyorli was added to National Comprehensive Cancer Network ® Clinical Practice Guidelines in Oncology (NCCN Guidelines ® ) as a preferred regimen in April 2026.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "q2-2",
+            "statement": "출시 7개월 만에 2,300명이 넘는 환자와 1,700명이 넘는 처방 의사를 확보했다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "코셉트 테라퓨틱스 3분기 실적 보도자료 (2026-11-03)",
+                "publisher": "코셉트 테라퓨틱스(SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1088856/000162828026069494/cort110326ex991pressrelease.htm",
+                "date": "2026-11-03",
+                "quote": "Since its April 1st launch, more than 2,300 patients have received the medication. More than 1,700 physicians have prescribed it.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "marketStructure": [
+          {
+            "id": "q3-1",
+            "statement": "relacorilant 은 미국·유럽에서 고코르티솔증 희귀의약품으로 지정돼, 승인되면 미국 7년·유럽연합 10년의 독점 판매권이 붙는다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "코셉트 테라퓨틱스 10-Q 경영진 설명 (2026-11-03)",
+                "publisher": "코셉트 테라퓨틱스(SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1088856/000162828026069501/cort-20260930.htm",
+                "date": "2026-11-03",
+                "quote": "In the United States, relacorilant’s orphan designation confers tax credits, reduced regulatory fees and, provided we obtain approval for the treatment of patients with hypercortisolism, seven years of exclusive marketing rights. Benefits of orphan drug designation by the EC are similar but include protocol assistance from the European Medicines Agency (“EMA”), access to the centralized marketing authorization procedure in the European Union (“EU”) and, if we obtain approval, ten years of exclusive marketing rights in the EU for the treatment of patients with hypercortisolism.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "q3-2",
+            "statement": "회사는 25년 넘게 코르티솔 조절에만 집중해 1,000개가 넘는 자체 특허 화합물을 확보했다고 밝혔다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "코셉트 테라퓨틱스 3분기 실적 보도자료 (2026-11-03)",
+                "publisher": "코셉트 테라퓨틱스(SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1088856/000162828026069494/cort110326ex991pressrelease.htm",
+                "date": "2026-11-03",
+                "quote": "For over 25 years, Corcept has focused on cortisol modulation and its potential to treat patients with a wide variety of serious disorders. We have discovered more than 1,000 proprietary selective glucocorticoid receptor antagonists.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "salesMargin": [
+          {
+            "id": "q4-1",
+            "statement": "회사는 두 제품 모두 영업사원과 의학 담당 인력을 직접 두고 전문약국·전문유통사를 통해 환자와 병원에 공급한다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "코셉트 테라퓨틱스 10-Q 경영진 설명 (2026-11-03)",
+                "publisher": "코셉트 테라퓨틱스(SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1088856/000162828026069501/cort-20260930.htm",
+                "date": "2026-11-03",
+                "quote": "We sell Lifyorli using sales representatives to call on physicians caring for patients with platinum-resistant ovarian cancer. We also have a field-based force of medical science liaisons. We use specialty pharmacies to dispense Lifyorli directly to patients and provide logistical support to physicians and patients. We also sell Lifyorli to specialty distributors who, in turn, sell Lifyorli to community oncology practices, group purchasing organizations and hospitals.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "q4-2",
+            "statement": "쿠싱증후군 제품은 2025년 8월 가격 인상과 전문약국 교체에 따른 보험 수가 개선이 매출 증가에 더해졌다고 회사는 밝혔다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "코셉트 테라퓨틱스 10-Q 경영진 설명 (2026-11-03)",
+                "publisher": "코셉트 테라퓨틱스(SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1088856/000162828026069501/cort-20260930.htm",
+                "date": "2026-11-03",
+                "quote": "with the remaining growth due to a price increase for our Hypercortisolism Products taken in August 2025 and improved payor reimbursement rates for our Hypercortisolism Products at our current specialty pharmacy",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "costProductivity": [
+          {
+            "id": "q5-1",
+            "statement": "매출 대비 매출원가 비율이 3분기 1.4% 로 1년 전 2.2% 에서 낮아졌고, 회사는 제조원가 하락과 폐기 재고 감소를 이유로 들었다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "코셉트 테라퓨틱스 10-Q 경영진 설명 (2026-11-03)",
+                "publisher": "코셉트 테라퓨틱스(SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1088856/000162828026069501/cort-20260930.htm",
+                "date": "2026-11-03",
+                "quote": "Cost of sales as a percentage of revenue was 1.4 percent and 1.5 percent for the three and nine months ended September 30, 2026, respectively, compared to 2.2 percent and 1.9 percent for the comparable periods in 2025, respectively. The decreases in cost of sales as a percentage of revenue were primarily due to lower manufacturing costs for our Hypercortisolism Products and a $0.7 million reduction of scrapped inventory.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "q5-2",
+            "statement": "회사는 2026년 연구개발비가 2025년과 비슷한 수준일 것으로 본다 — 신규 임상을 늘리는 대신 끝나가는 과제와 승인 뒤 빠진 Lifyorli 제조비로 상쇄된다는 설명이다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "코셉트 테라퓨틱스 10-Q 경영진 설명 (2026-11-03)",
+                "publisher": "코셉트 테라퓨틱스(SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1088856/000162828026069501/cort-20260930.htm",
+                "date": "2026-11-03",
+                "quote": "We expect our research and development expense in 2026 to be approximately the same as in 2025 , as we advance our clinical programs and initiate new clinical trials, offset by decreased expenses due to clinical programs that are nearing completion and as the cost of manufacturing Lifyorli after regulatory approval is no longer recorded as research and development expenses.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ]
+      },
+      "revenueImpact": "[]",
+      "profitImpact": "[]",
+      "sourceGap": "실적 발표 콜 원고와 국내 증권사 리포트는 없었고, 12월의 유럽 승인·FDA 심사 연장 보도자료는 SEC 에 공시되지 않아 회사 원문 그대로는 확인하지 못했다.",
+      "ticker": "CORT",
+      "watch": [
+        "Lifyorli 분기 매출이 3분기 9,140만 달러보다 더 늘어나는지 — 출시 초기의 가파른 증가가 이어지는지 가른다",
+        "2026년 연간 매출이 회사 가이던스 11억~12억 달러 범위 안에 들어오는지",
+        "판매·관리비(1년 전 1억 2,400만 달러 → 3분기 1억 6,440만 달러) 증가 속도가 매출 증가보다 느려지면서 순이익률이 더 오르는지",
+        "연장된 FDA 심사에서 쿠싱증후군용 relacorilant 가 승인되는지 — 승인되면 Korlym 을 대체할 새 매출 축이 생긴다"
+      ],
+      "factcheck": {
+        "verdict": "pass",
+        "removed": [],
+        "reasons": []
+      },
+      "status": "done",
+      "v": 2,
+      "researchedOn": "2026-12-22",
+      "asOf": "2026-11-03",
+      "why": "신규",
+      "docs": [
+        {
+          "label": "실적 보도자료 (2026-11-03)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1088856/000162828026069494/cort110326ex991pressrelease.htm",
+          "filingDate": "2026-11-03"
+        },
+        {
+          "label": "실적 보도자료 (2026-07-29)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1088856/000162828026050607/cort072926ex991pressrelease.htm",
+          "filingDate": "2026-07-29"
+        },
+        {
+          "label": "10-Q 경영진 설명 (2026-11-03)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1088856/000162828026069501/cort-20260930.htm",
+          "filingDate": "2026-11-03"
+        }
+      ],
+      "code33": {
+        "rows": [
+          {
+            "periodEnd": "2026-09-30",
+            "revenueYoy": 64,
+            "netIncomeYoy": 544.6,
+            "netMargin": 37.2
+          },
+          {
+            "periodEnd": "2026-06-30",
+            "revenueYoy": 31.7,
+            "netIncomeYoy": 22.3,
+            "netMargin": 16.8
+          },
+          {
+            "periodEnd": "2026-03-31",
+            "revenueYoy": 4.9,
+            "netIncomeYoy": -254.6,
+            "netMargin": -19.3
+          }
+        ],
+        "rising": {
+          "revenue": true,
+          "netIncome": true,
+          "netMargin": true
+        },
+        "all": true
+      },
+      "quarters": [
+        {
+          "periodEnd": "2026-09-30",
+          "revenue": 340472000,
+          "netIncome": 126778000,
+          "yoy": {
+            "revenue": 64,
+            "profit": 1022.7,
+            "netIncome": 544.6,
+            "priorEnd": "2025-09-30"
+          }
+        },
+        {
+          "periodEnd": "2026-06-30",
+          "revenue": 256147000,
+          "netIncome": 42987000,
+          "yoy": {
+            "revenue": 31.7,
+            "profit": 54.8,
+            "netIncome": 22.3,
+            "priorEnd": "2025-06-30"
+          }
+        },
+        {
+          "periodEnd": "2026-03-31",
+          "revenue": 164903000,
+          "netIncome": -31761000,
+          "yoy": {
+            "revenue": 4.9,
+            "profit": -1552,
+            "netIncome": -254.6,
+            "priorEnd": "2025-03-31"
+          }
+        },
+        {
+          "periodEnd": "2025-12-31",
+          "revenue": 202125000,
+          "netIncome": 24288000,
+          "yoy": {
+            "revenue": 11.1,
+            "profit": -82.2,
+            "netIncome": -21,
+            "priorEnd": "2024-12-31"
+          }
+        }
+      ],
+      "consensus": {
+        "saleCy": 52.09,
+        "saleNy": 47.03,
+        "epsCy": 180.08,
+        "epsNy": 116.98
+      }
+    },
+    "NOVT": {
+      "ticker": "NOVT",
+      "headline": "창사 최대 인수 Riverpoint + 신제품이 매출을 23% 끌어올렸지만, 이익은 인수 비용에 눌려 있다",
+      "nVerdict": "충족",
+      "drivers": [
+        {
+          "id": "d1",
+          "what": "Riverpoint Medical 인수 — 회사 역사상 가장 큰 인수로, 최소침습 수술용 의료 소모품(반복 매출)을 사업에 더했다",
+          "kind": "product",
+          "stage": "매출 발생 중",
+          "since": "2026",
+          "basis": [
+            {
+              "id": "d1b1",
+              "statement": "노반타는 지난 분기에 회사 역사상 가장 큰 인수인 Riverpoint Medical 을 마무리했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "노반타 3분기 실적 보도자료 (2026-11-09)",
+                  "publisher": "노반타(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1076930/000119312526453760/novt-ex99_1.htm",
+                  "date": "2026-11-09",
+                  "quote": "“The third quarter marked a significant milestone for Novanta as we closed the largest acquisition in our history and delivered strong financial results that exceeded our expectations,” said Matthijs Glastra, Chair and Chief Executive Officer.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1b2",
+              "statement": "회사는 이 인수가 최소침습 수술 시장으로의 확장을 앞당기고 또 하나의 성장·수익 엔진을 더한다고 밝혔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "노반타 2분기 실적 보도자료 (2026-08-05)",
+                  "publisher": "노반타(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1076930/000119312526335356/novt-ex99_1.htm",
+                  "date": "2026-08-05",
+                  "quote": "“In addition, we recently closed the acquisition of Riverpoint Medical, accelerating our expansion into minimally invasive surgery markets and adding another engine for growth and profitability,” continued Mr. Glastra.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "revenueImpact": [
+            {
+              "id": "d1r1",
+              "statement": "3분기 매출은 1년 전보다 23.1% 늘어 3.05억 달러였고, 이 가운데 13.3%p 가 인수 효과, 환율 영향을 뺀 유기 성장(인수 효과를 뺀 성장)은 9.9% 였다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "노반타 3분기 실적 보도자료 (2026-11-09)",
+                  "publisher": "노반타(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1076930/000119312526453760/novt-ex99_1.htm",
+                  "date": "2026-11-09",
+                  "quote": "For the third quarter of 2026, Novanta generated GAAP revenue of $305 million, an increase of $57.2 million or 23.1%, compared to prior year. The Company’s acquisition activities resulted in a net increase in revenue of $32.9 million or 13.3%. Year-over-year changes in foreign currency exchange rates unfavorably impacted revenue by $0.3 million or -0.1%. Organic Revenue Growth, which excludes the net impact of changes in foreign currency exchange rates, was an increase of 9.9% (see “Organic Revenue Growth” in the non-GAAP reconciliations below).",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1r2",
+              "statement": "이 인수로 반복 매출인 의료 소모품 사업이 거의 두 배가 되어 연환산 매출의 약 25% 를 차지하게 됐고, 의료 전방시장 비중은 약 60% 로 올라갔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "노반타 2분기 실적 보도자료 (2026-08-05)",
+                  "publisher": "노반타(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1076930/000119312526335356/novt-ex99_1.htm",
+                  "date": "2026-08-05",
+                  "quote": "The acquisition roughly doubles our recurring medical consumables business, to approximately 25% of sales on an annualized basis, and increases our medical end-market exposure to approximately 60% of revenue. It also strengthens our regional manufacturing strategy for FDA-registered products. We expect Riverpoint to be immediately accretive to revenue growth, gross margins, EBITDA margins, and earnings per share.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1r3",
+              "statement": "의료 솔루션 부문 매출은 1.60억 달러로 1년 전 1.23억 달러에서 늘었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "노반타 3분기 실적 보도자료 (2026-11-09)",
+                  "publisher": "노반타(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1076930/000119312526453760/novt-ex99_1.htm",
+                  "date": "2026-11-09",
+                  "quote": "Medical Solutions \n• Third quarter 2026 GAAP revenue was $160 million, as compared to $123 million in the same period a year ago.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "profitImpact": [
+            {
+              "id": "d1p1",
+              "statement": "근거 없음(출처에 없는 숫자라 제거됨)",
+              "evidence_level": "no_source",
+              "sources": [
+                {
+                  "title": "노반타 3분기 실적 보도자료 (2026-11-09)",
+                  "publisher": "노반타(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1076930/000119312526453760/novt-ex99_1.htm",
+                  "date": "2026-11-09",
+                  "quote": "Momentum continued in the third quarter as revenue advanced 23% and we achieved an Adjusted EBITDA margin of 26%, which improved 290 basis points year-over-year. … Adjusted Diluted EPS increased 20.7% to $1.05, compared to $0.87 in the prior year. Adjusted EBITDA increased 38.3% to $80.3 million, compared to $58.1 million in the prior year.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ],
+              "statementOriginal": "조정 EBITDA(회사 기준 이익에서 일회성과 감가상각을 뺀 수치)는 38.3% 늘었고 그 마진은 26% 로 1년 전보다 290bp(0.01%p 단위) 개선됐다.",
+              "stripped": true
+            },
+            {
+              "id": "d1p2",
+              "statement": "반면 회계 기준(GAAP) 영업이익과 순이익은 1년 전보다 오히려 줄어, 회사 기준 이익과 방향이 반대였다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "노반타 3분기 실적 보도자료 (2026-11-09)",
+                  "publisher": "노반타(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1076930/000119312526453760/novt-ex99_1.htm",
+                  "date": "2026-11-09",
+                  "quote": "For the third quarter of 2026, GAAP operating income was $13.9 million, compared to $21.8 million in the prior year. GAAP net income was $2.0 million, compared to $10.7 million in the prior year. GAAP diluted earnings per share (“EPS”) was $0.05, compared to $0.30 in the prior year.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1p3",
+              "statement": "Riverpoint 가 들어온 의료 솔루션 부문의 회계 기준 매출총이익률은 43.0% 에서 39.9% 로 내려갔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "노반타 3분기 실적 보도자료 (2026-11-09)",
+                  "publisher": "노반타(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1076930/000119312526453760/novt-ex99_1.htm",
+                  "date": "2026-11-09",
+                  "quote": "• Third quarter 2026 GAAP gross profit was $64 million, as compared to $53 million in the same period a year ago. GAAP Gross profit margins was 39.9% as a percentage of revenue, as compared to 43.0% in the same period a year ago.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "expectedGrowth": [
+            {
+              "id": "d1e1",
+              "statement": "회사 가이던스(회사가 내놓은 전망)로 2026년 연간 매출은 11.35억~11.40억 달러, 보고 기준 약 16% 성장이고 조정 주당순이익은 11~13% 늘어난다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "노반타 3분기 실적 보도자료 (2026-11-09)",
+                  "publisher": "노반타(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1076930/000119312526453760/novt-ex99_1.htm",
+                  "date": "2026-11-09",
+                  "quote": "For the full year 2026, the Company now expects GAAP revenue to be in the range of $1,135 million to $1,140 million, reflecting reported growth of approximately 16%. The company expects Adjusted EBITDA to be in the range of $274 million to $277 million, and Adjusted Diluted EPS to be in the range of $3.66 to $3.71 per diluted share, or 11% to 13% growth.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1e2",
+              "statement": "회사는 올해 유기 성장률 약 7%(보고 기준 16%)와 조정 EBITDA 24% 이상 성장을 지키고, 2027년에는 보고 기준 매출이 15% 넘게 늘 것으로 본다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "노반타 3분기 실적 보도자료 (2026-11-09)",
+                  "publisher": "노반타(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1076930/000119312526453760/novt-ex99_1.htm",
+                  "date": "2026-11-09",
+                  "quote": "“With strong year-to-date performance and continued momentum in customer bookings, we remain on track to deliver on our full year outlook of approximately 7% Organic Revenue Growth, (or 16% on a reported basis), more than 24% growth in Adjusted EBITDA, and approximately $200 million in operating cash flow,” said Matthijs Glastra, Chair and Chief Executive Officer. “Our strong backlog, new product contributions and leading positions in markets benefiting from favorable long-term secular trends provide a solid foundation for future growth and value creation. Looking ahead to 2027, we expect reported revenue growth of more than 15%.”",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "counter": [
+            {
+              "id": "d1c1",
+              "statement": "회사 스스로 위험으로 적은 것은 인수 통합 실패와, 인수 전 실사 자료가 자사 회계 통제를 거치지 않았다는 점, 그리고 차입 약정의 레버리지 요건 준수다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "노반타 3분기 실적 보도자료 (2026-11-09)",
+                  "publisher": "노반타(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1076930/000119312526453760/novt-ex99_1.htm",
+                  "date": "2026-11-09",
+                  "quote": "our failure to successfully integrate recent and future acquisitions into our business or to realize the anticipated benefits or synergies from those acquisitions; the accuracy of financial and other information regarding Riverpoint Medical on which we relied in connection with the acquisition and our related financial projections, which was not subject to the same accounting oversight and controls as our own historical financial information; our ability to accurately forecast Riverpoint Medical's future financial performance and our ability to maintain compliance with financial covenants under our credit facility, including our leverage ratio, which depends in part on the future financial performance of the combined company",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1c2",
+              "statement": "회사는 Riverpoint 가 매출총이익률에 즉시 기여할 것이라고 했지만, 실제 의료 솔루션 부문 회계 기준 매출총이익률은 43.0% 에서 39.9% 로 내렸다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "노반타 3분기 실적 보도자료 (2026-11-09)",
+                  "publisher": "노반타(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1076930/000119312526453760/novt-ex99_1.htm",
+                  "date": "2026-11-09",
+                  "quote": "• Third quarter 2026 GAAP gross profit was $64 million, as compared to $53 million in the same period a year ago. GAAP Gross profit margins was 39.9% as a percentage of revenue, as compared to 43.0% in the same period a year ago.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "d2",
+          "what": "신제품 공세 — 레이저 적층제조용 Lightning III 플랫폼, 새 서보 드라이브 제품군과 통합 모듈 Volcano",
+          "kind": "product",
+          "stage": "매출 발생 중",
+          "since": "2026",
+          "basis": [
+            {
+              "id": "d2b1",
+              "statement": "회사는 지난 분기에 새 서보 드라이브 제품군을 출시했고, 드라이브와 위치 측정 기술을 한 모듈로 합친 Volcano 를 수술 로봇·휴머노이드·물류 자동화 고객을 겨냥해 내놓고 있다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "노반타 2026년 3분기 실적 발표 콜 원고",
+                  "publisher": "The Motley Fool",
+                  "url": "https://www.fool.com/earnings/call-transcripts/2026/11/10/novanta-novt-q3-2026-earnings-call-transcript/",
+                  "date": "2026-11-10",
+                  "quote": "On the precision motion side, we launched a new family of servo drives in the quarter, and we are introducing Volcano, our new integrated servo drive and encoder module, which combines our drive and position-sensing technology in one compact unit and simplifies integration for customers in surgical robotics, humanoids, and warehouse automation.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d2b2",
+              "statement": "레이저 적층제조용 Lightning III 플랫폼은 선도 장비업체의 차세대 플랫폼에서 상당한 물량을 따냈다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "노반타 2026년 3분기 실적 발표 콜 원고",
+                  "publisher": "The Motley Fool",
+                  "url": "https://www.fool.com/earnings/call-transcripts/2026/11/10/novanta-novt-q3-2026-earnings-call-transcript/",
+                  "date": "2026-11-10",
+                  "quote": "Lightning III platform for laser additive manufacturing earned a significant share of a leading manufacturer's next-generation platform",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "revenueImpact": [
+            {
+              "id": "d2r1",
+              "statement": "신제품 매출은 분기에 23% 늘고 연초 이후로는 47% 늘어, 전체 매출에서 신제품이 차지하는 비중이 연초 이후 약 27% 까지 올라왔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "노반타 2026년 3분기 실적 발표 콜 원고",
+                  "publisher": "The Motley Fool",
+                  "url": "https://www.fool.com/earnings/call-transcripts/2026/11/10/novanta-novt-q3-2026-earnings-call-transcript/",
+                  "date": "2026-11-10",
+                  "quote": "New product revenue grew 23% in the quarter and is up 47% year to date, lifting our vitality index to approximately 27% of sales year to date.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d2r2",
+              "statement": "고객 수주는 29% 늘었고 수주잔고는 5.43억 달러로 불어났다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "노반타 3분기 실적 보도자료 (2026-11-09)",
+                  "publisher": "노반타(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1076930/000119312526453760/novt-ex99_1.htm",
+                  "date": "2026-11-09",
+                  "quote": "Customer bookings increased 29%, reflecting strong commercial momentum and providing a solid foundation for future growth, expanding our backlog to $543 million.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "profitImpact": [
+            {
+              "id": "d2p1",
+              "statement": "자동화 부문의 회계 기준 매출총이익률은 47.3% 에서 50.2% 로 올랐다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "노반타 3분기 실적 보도자료 (2026-11-09)",
+                  "publisher": "노반타(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1076930/000119312526453760/novt-ex99_1.htm",
+                  "date": "2026-11-09",
+                  "quote": "Automation Enabling Technologies \n• Third quarter 2026 GAAP revenue was $145 million, as compared to $125 million in the same period a year ago. \n• Third quarter 2026 GAAP gross profit was $73 million, as compared to $59 million in the same period a year ago. GAAP Gross profit margins was 50.2% as a percentage of revenue, as compared to 47.3% in the same period a year ago.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d2p2",
+              "statement": "회사는 Riverpoint 의 연간 full 기여와 Stockport 사업장 정리 종료, 신제품 모멘텀이 매출총이익률을 넓힐 것으로 본다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "노반타 2026년 3분기 실적 발표 콜 원고",
+                  "publisher": "The Motley Fool",
+                  "url": "https://www.fool.com/earnings/call-transcripts/2026/11/10/novanta-novt-q3-2026-earnings-call-transcript/",
+                  "date": "2026-11-10",
+                  "quote": "expect a full year of Riverpoint, Stockport behind us, and our new product momentum to drive gross margin expansion",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "expectedGrowth": [
+            {
+              "id": "d2e1",
+              "statement": "회사는 탄탄한 수주잔고와 신제품 기여를 근거로 2027년 보고 기준 매출이 15% 넘게 늘 것으로 전망한다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "노반타 3분기 실적 보도자료 (2026-11-09)",
+                  "publisher": "노반타(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1076930/000119312526453760/novt-ex99_1.htm",
+                  "date": "2026-11-09",
+                  "quote": "“Our strong backlog, new product contributions and leading positions in markets benefiting from favorable long-term secular trends provide a solid foundation for future growth and value creation. Looking ahead to 2027, we expect reported revenue growth of more than 15%.”",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d2e2",
+              "statement": "실적 발표 콜에서 회사는 2027년에 보고 기준 매출 15% 이상, 조정 EBITDA 20% 이상 성장을 예상한다고 밝혔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "노반타 2026년 3분기 실적 발표 콜 원고",
+                  "publisher": "The Motley Fool",
+                  "url": "https://www.fool.com/earnings/call-transcripts/2026/11/10/novanta-novt-q3-2026-earnings-call-transcript/",
+                  "date": "2026-11-10",
+                  "quote": "we currently expect to see a 2027 outlook of more than 15% reported growth and more than 20% adjusted EBITDA growth",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "counter": [
+            {
+              "id": "d2c1",
+              "statement": "회사가 적은 위험은 신제품을 제때 내놓고 기존 제품에서 갈아타는 과정을 관리하는 능력, 주문 지연·취소, 그리고 수주잔고를 실제 매출로 바꾸는 능력이다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "노반타 3분기 실적 보도자료 (2026-11-09)",
+                  "publisher": "노반타(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1076930/000119312526453760/novt-ex99_1.htm",
+                  "date": "2026-11-09",
+                  "quote": "our ability to continuously innovate, to introduce new products in a timely manner, and to manage transitions to new product innovations effectively; customer order timing and the effect of order delays, cancellations or changes in customer demand and other similar factors; our ability to convert backlog into revenue",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "growthLink": "코드 33 을 보면 매출 증가율이 앞 두 분기 10% 안팎에서 3분기에 23.1% 로 뛰었는데, 회사 설명으로는 그중 13.3%p 가 Riverpoint 인수 효과이고 나머지 9.9% 가 유기 성장이다. 유기 성장 쪽은 신제품 매출이 분기 23% 늘고 수주가 29% 늘어난 것이 떠받쳤다. 반대로 순이익률은 세 분기 연속 내려 0.7% 까지 떨어졌는데, 같은 분기에 회계 기준 영업이익·순이익이 1년 전보다 줄었다는 회사 수치와 방향이 맞고 조정 EBITDA 는 38.3% 늘었다 — 즉 지금 이익의 하락은 인수에 따른 회계·일회성 비용 쪽이다.",
+      "quality": {
+        "newProduct": [
+          {
+            "id": "q1a",
+            "statement": "신제품 매출이 분기에 23%, 연초 이후 47% 늘어 전체 매출의 약 27% 를 신제품이 차지한다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "노반타 2026년 3분기 실적 발표 콜 원고",
+                "publisher": "The Motley Fool",
+                "url": "https://www.fool.com/earnings/call-transcripts/2026/11/10/novanta-novt-q3-2026-earnings-call-transcript/",
+                "date": "2026-11-10",
+                "quote": "New product revenue grew 23% in the quarter and is up 47% year to date, lifting our vitality index to approximately 27% of sales year to date.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "marketShare": [
+          {
+            "id": "q2a",
+            "statement": "Lightning III 플랫폼이 선도 장비업체의 차세대 플랫폼에서 상당한 물량을 확보했다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "노반타 2026년 3분기 실적 발표 콜 원고",
+                "publisher": "The Motley Fool",
+                "url": "https://www.fool.com/earnings/call-transcripts/2026/11/10/novanta-novt-q3-2026-earnings-call-transcript/",
+                "date": "2026-11-10",
+                "quote": "Lightning III platform for laser additive manufacturing earned a significant share of a leading manufacturer's next-generation platform",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "q2b",
+            "statement": "의료 소모품 쪽에서는 인수로 반복 매출 비중이 연환산 매출의 약 25% 로, 의료 전방시장 비중은 약 60% 로 커졌다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "노반타 2분기 실적 보도자료 (2026-08-05)",
+                "publisher": "노반타(SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1076930/000119312526335356/novt-ex99_1.htm",
+                "date": "2026-08-05",
+                "quote": "The acquisition roughly doubles our recurring medical consumables business, to approximately 25% of sales on an annualized basis, and increases our medical end-market exposure to approximately 60% of revenue.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "marketStructure": [
+          {
+            "id": "q3a",
+            "statement": "회사는 장기 구조적 성장 흐름의 수혜를 받는 시장에서 선도적 지위를 갖고 있다고 스스로 밝힌다 — 객관적 점유율 수치는 공시에 없다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "노반타 3분기 실적 보도자료 (2026-11-09)",
+                "publisher": "노반타(SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1076930/000119312526453760/novt-ex99_1.htm",
+                "date": "2026-11-09",
+                "quote": "“Our strong backlog, new product contributions and leading positions in markets benefiting from favorable long-term secular trends provide a solid foundation for future growth and value creation.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "q3b",
+            "statement": "회사는 자사를 의료·생명과학·첨단산업 장비업체에 핵심 기술을 공급하는 선도 공급사로 규정하고, 독자 기술로 까다로운 정밀 요구를 푼다고 설명한다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "노반타 3분기 실적 보도자료 (2026-11-09)",
+                "publisher": "노반타(SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1076930/000119312526453760/novt-ex99_1.htm",
+                "date": "2026-11-09",
+                "quote": "Novanta is a leading global supplier of core technology solutions that give medical, life science, and advanced industrial original equipment manufacturers a competitive advantage. We combine deep proprietary expertise and competencies in precision medicine, precision manufacturing, robotics and automation, and advanced surgical technologies with a proven ability to solve complex technical challenges.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "salesMargin": [
+          {
+            "id": "q4a",
+            "statement": "조정 EBITDA 마진이 26% 로 1년 전보다 290bp 개선됐고, 매출은 23% 늘었다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "노반타 3분기 실적 보도자료 (2026-11-09)",
+                "publisher": "노반타(SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1076930/000119312526453760/novt-ex99_1.htm",
+                "date": "2026-11-09",
+                "quote": "Momentum continued in the third quarter as revenue advanced 23% and we achieved an Adjusted EBITDA margin of 26%, which improved 290 basis points year-over-year.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "q4b",
+            "statement": "회사는 Riverpoint 의 연간 기여와 Stockport 정리 완료, 신제품 모멘텀으로 매출총이익률을 넓힐 계획이다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "노반타 2026년 3분기 실적 발표 콜 원고",
+                "publisher": "The Motley Fool",
+                "url": "https://www.fool.com/earnings/call-transcripts/2026/11/10/novanta-novt-q3-2026-earnings-call-transcript/",
+                "date": "2026-11-10",
+                "quote": "expect a full year of Riverpoint, Stockport behind us, and our new product momentum to drive gross margin expansion",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "costProductivity": [
+          {
+            "id": "q5a",
+            "statement": "회사는 Riverpoint 통합에서 운영 시너지에 의미 있는 진전을 내고 있다고 밝혔다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "노반타 3분기 실적 보도자료 (2026-11-09)",
+                "publisher": "노반타(SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1076930/000119312526453760/novt-ex99_1.htm",
+                "date": "2026-11-09",
+                "quote": "Equally important, Riverpoint Medical is performing in line with expectations as we continue to make meaningful progress on our operational synergies, while driving an exciting new product pipeline.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "q5b",
+            "statement": "회사는 사업장·기능 통합과 제품라인 정리로 기존 사업을 가볍게 하는 전략을 쓰고 있으며, FDA 등록 제품의 지역 생산 체계도 강화했다고 설명한다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "노반타 2분기 실적 보도자료 (2026-08-05)",
+                "publisher": "노반타(SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1076930/000119312526335356/novt-ex99_1.htm",
+                "date": "2026-08-05",
+                "quote": "This strategy includes streamlining the Company’s existing operations through site and functional consolidations, strategic divestitures and product line closures, expanding the Company’s business through significant internal investments, and broadening the Company’s product and service offerings through acquisitions of innovative and complementary technologies and solutions.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ]
+      },
+      "narrative": "노밴타의 N 은 두 가지다. 첫째는 회사 역사상 가장 큰 인수인 Riverpoint Medical 로, 최소침습 수술용 의료 소모품을 들여와 반복 매출 비중을 연환산 매출의 약 25% 로 두 배 가까이 키웠고 의료 전방시장 비중을 약 60% 로 올렸다. 둘째는 신제품으로, 레이저 적층제조용 Lightning III 와 새 서보 드라이브 제품군·통합 모듈 Volcano 가 나왔고 신제품 매출은 분기에 23%, 연초 이후 47% 늘어 전체 매출의 약 27% 를 차지한다. 두 동력이 합쳐져 3분기 매출은 23.1% 늘어 3.05억 달러가 됐는데, 이 중 13.3%p 가 인수 효과이고 나머지 9.9% 가 유기 성장이다. 수주는 29% 늘어 수주잔고가 5.43억 달러까지 불었으니 다음 분기 매출의 재료는 이미 쌓여 있다. 이익 쪽은 갈린다 — 조정 EBITDA 는 38.3% 늘고 마진은 26% 로 290bp 좋아졌지만, 회계 기준 영업이익과 순이익은 1년 전보다 오히려 줄었다. 인수 회계와 일회성 비용이 한꺼번에 반영된 탓이고, Riverpoint 가 들어간 의료 솔루션 부문의 회계 기준 매출총이익률은 43.0% 에서 39.9% 로 내려 \"즉시 마진에 기여한다\"던 회사 설명과는 아직 방향이 다르다. 회사 가이던스는 올해 매출 11.35억~11.40억 달러(보고 기준 약 16% 성장)와 조정 EBITDA 24% 이상 성장이고, 2027년에는 보고 기준 매출 15% 이상·조정 EBITDA 20% 이상 성장을 제시했다. 이 그림을 꺾을 수 있는 것은 회사가 직접 적은 위험들이다 — 인수 통합 실패, Riverpoint 실사 자료가 자사 회계 통제를 거치지 않았다는 점, 차입 약정의 레버리지 요건, 그리고 수주잔고를 실제 매출로 바꾸지 못할 가능성이다.",
+      "watch": [
+        "4분기 매출이 회사가 제시한 3.06억~3.12억 달러 범위 안에 들어오는지, 유기 성장률이 연간 약 7% 수준을 지키는지",
+        "신제품 매출 증가율(분기 23%)과 신제품 비중(약 27%)이 유지되거나 더 올라가는지 — 떨어지면 유기 성장 쪽 동력이 꺾인 것",
+        "의료 솔루션 부문 매출총이익률이 39.9% 에서 회복되는지 — Riverpoint 가 마진에 기여한다는 회사 설명의 진위가 여기서 갈린다",
+        "회계 기준 순이익이 인수·구조조정 비용 소멸과 함께 돌아오는지, 수주잔고 5.43억 달러와 수주 증가세가 유지되는지"
+      ],
+      "sourceGap": "10-Q 경영진 설명(MD&A) 원문이 제목 줄만 받아져 \"매출 증가는 주로 ○○ 때문\"이라는 회사의 원인 설명을 10-Q 에서 직접 확인하지 못했고, 국내 증권사 리포트는 없었다 — 신제품·2027년 전망 수치는 외부 매체가 옮긴 실적 발표 콜 원고에서 인용했다.",
+      "factcheck": {
+        "verdict": "pass",
+        "removed": [],
+        "reasons": []
+      },
+      "status": "done",
+      "v": 2,
+      "researchedOn": "2026-12-22",
+      "asOf": "2026-11-09",
+      "why": "신규",
+      "docs": [
+        {
+          "label": "실적 보도자료 (2026-11-09)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1076930/000119312526453760/novt-ex99_1.htm",
+          "filingDate": "2026-11-09"
+        },
+        {
+          "label": "실적 보도자료 (2026-08-05)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1076930/000119312526335356/novt-ex99_1.htm",
+          "filingDate": "2026-08-05"
+        },
+        {
+          "label": "10-Q 경영진 설명 (2026-11-09)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1076930/000119312526453802/novt-20261002.htm",
+          "filingDate": "2026-11-09"
+        }
+      ],
+      "code33": {
+        "rows": [
+          {
+            "periodEnd": "2026-10-02",
+            "revenueYoy": 23.1,
+            "netIncomeYoy": -81.1,
+            "netMargin": 0.7
+          },
+          {
+            "periodEnd": "2026-07-03",
+            "revenueYoy": 10.3,
+            "netIncomeYoy": 178.9,
+            "netMargin": 4.7
+          },
+          {
+            "periodEnd": "2026-04-03",
+            "revenueYoy": 10.4,
+            "netIncomeYoy": -0.5,
+            "netMargin": 8.2
+          }
+        ],
+        "rising": {
+          "revenue": false,
+          "netIncome": false,
+          "netMargin": false
+        },
+        "all": false
+      },
+      "quarters": [
+        {
+          "periodEnd": "2026-10-02",
+          "revenue": 305008000,
+          "netIncome": 2017000,
+          "yoy": {
+            "revenue": 23.1,
+            "profit": -36.3,
+            "netIncome": -81.1,
+            "priorEnd": "2025-09-26"
+          }
+        },
+        {
+          "periodEnd": "2026-07-03",
+          "revenue": 265807000,
+          "netIncome": 12541000,
+          "yoy": {
+            "revenue": 10.3,
+            "profit": 21.1,
+            "netIncome": 178.9,
+            "priorEnd": "2025-06-27"
+          }
+        },
+        {
+          "periodEnd": "2026-04-03",
+          "revenue": 257707000,
+          "netIncome": 21099000,
+          "yoy": {
+            "revenue": 10.4,
+            "profit": -15.1,
+            "netIncome": -0.5,
+            "priorEnd": "2025-03-28"
+          }
+        },
+        {
+          "periodEnd": "2025-12-31",
+          "revenue": 258349000,
+          "netIncome": 17471000,
+          "yoy": {
+            "revenue": 8.5,
+            "profit": -7,
+            "netIncome": 6.1,
+            "priorEnd": "2024-12-31"
+          }
+        }
+      ],
+      "consensus": {
+        "saleCy": 16,
+        "saleNy": 15.11,
+        "epsCy": 11.96,
+        "epsNy": 15.93
       }
     }
   }

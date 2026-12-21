@@ -1,0 +1,782 @@
+{
+ "ticker": "TWLO",
+ "date": "2026-12-22",
+ "session": "2026-12-21",
+ "source": "list",
+ "plan": {
+  "ticker": "TWLO",
+  "name": "트윌리오",
+  "sector": "Technology",
+  "industry": "Software - Infrastructure",
+  "price": 178.3300018310547,
+  "grade": "C",
+  "state": "pre",
+  "pivot": 264.62,
+  "stop": 256.18,
+  "distToPivotPct": -32.61,
+  "distToPivotAdr": -6.89,
+  "riskPerSharePct": 3.19,
+  "adrPct": 4.73,
+  "extensionAdr": 0.4,
+  "breakDate": null,
+  "metrics": {
+   "baseBars": 40,
+   "baseWeeks": 8,
+   "depthPct": 37.8,
+   "priorMovePct": 43.8,
+   "higherLows": 0,
+   "contraction": 1.3,
+   "closeRange10Adr": 2.2,
+   "surf10": 0.4,
+   "surf20": -0.3,
+   "slope20": -1.64,
+   "baseLow": 164.47,
+   "lastSwingLow": 164.47
+  },
+  "reasons": [
+   "선행 상승 +44%",
+   "베이스 8주",
+   "✗ 깊이 37.8%",
+   "✗ 저점 상승 0회",
+   "진폭 1.3배 · 10일 종가폭 2.2 ADR",
+   "✗ 10일선 +0.4 ADR · 20일선 -0.3 ADR",
+   "✗ 20일선 기울기 -1.64%"
+  ],
+  "earnings": null
+ },
+ "site": {
+  "rs": {
+   "m1": {
+    "v": -0.07809051397367094,
+    "pct": 50.90171325518485
+   },
+   "m3": {
+    "v": -0.26407309424105163,
+    "pct": 3.9224526600541028
+   },
+   "m6": {
+    "v": -0.08380164673235095,
+    "pct": 27.186654643823267
+   }
+  },
+  "ret1m": 3.62,
+  "ret3m": -35.34,
+  "ret6m": -14.79,
+  "marketCap": "26.14B",
+  "volx": 1.63,
+  "volSurgeWk": 1.22,
+  "high52": 57.82,
+  "newHigh52": false,
+  "adr": 4.73,
+  "div50": -15.32,
+  "div200": -11.38,
+  "targetStatus": false,
+  "saleCy": 19.79,
+  "saleNy": 11.63,
+  "epsCy": 26.22,
+  "epsNy": 11.26,
+  "cyTrend": 0.09,
+  "nyTrend": 0.22,
+  "est": {
+   "cyCur": 6.17233,
+   "cy30": 6.16678,
+   "nyCur": 6.86703,
+   "ny30": 6.85219
+  },
+  "fs": {
+   "sale": [
+    22.03,
+    20,
+    14.32
+   ],
+   "ni": [
+    4659.44,
+    350.31,
+    "적자확대"
+   ],
+   "opm": [
+    5.64,
+    7.65,
+    4.16
+   ],
+   "updated": "2026-09-08 08:38:14"
+  },
+  "qualifiedBy": [],
+  "top2Since": {
+   "m1": null,
+   "m3": null,
+   "m6": null
+  },
+  "top2Streak": {
+   "m1": 0,
+   "m3": 0,
+   "m6": 0
+  }
+ },
+ "eye": null,
+ "detail": {
+  "fetchedAt": "2026-12-22",
+  "nameKo": "트윌리오",
+  "nameEn": "TWILIO INC",
+  "financials": {
+   "profitLabel": "영업이익",
+   "marginLabel": "영업이익률",
+   "unit": "USD",
+   "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001447669&type=10-Q",
+   "quarters": [
+    {
+     "periodEnd": "2026-09-30",
+     "derived": false,
+     "revenue": 1559536000,
+     "profit": 148630000,
+     "netIncome": 161157000,
+     "margin": 9.5,
+     "yoy": {
+      "revenue": 19.9,
+      "profit": 263,
+      "netIncome": 332.7,
+      "priorEnd": "2025-09-30"
+     }
+    },
+    {
+     "periodEnd": "2026-06-30",
+     "derived": false,
+     "revenue": 1499089000,
+     "profit": 84546000,
+     "netIncome": 1067209000,
+     "margin": 5.6,
+     "yoy": {
+      "revenue": 22,
+      "profit": 128.6,
+      "netIncome": 4659.4,
+      "priorEnd": "2025-06-30"
+     }
+    },
+    {
+     "periodEnd": "2026-03-31",
+     "derived": false,
+     "revenue": 1406907000,
+     "profit": 107666000,
+     "netIncome": 90139000,
+     "margin": 7.7,
+     "yoy": {
+      "revenue": 20,
+      "profit": 366.5,
+      "netIncome": 350.3,
+      "priorEnd": "2025-03-31"
+     }
+    },
+    {
+     "periodEnd": "2025-12-31",
+     "derived": true,
+     "revenue": 1365930000,
+     "profit": 56783000,
+     "netIncome": -45688000,
+     "margin": 4.2,
+     "yoy": {
+      "revenue": 14.3,
+      "profit": 313.7,
+      "netIncome": -278.6,
+      "priorEnd": "2024-12-31"
+     }
+    }
+   ]
+  },
+  "news": {
+   "items": [
+    {
+     "title": "Twilio Inc. (TWLO) Is a Trending Stock: Facts to Know Before Betting on It",
+     "url": "https://www.nasdaq.com/articles/twilio-inc-twlo-trending-stock-facts-know-betting-it-0",
+     "date": "2026-12-03",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Is Twilio (TWLO) a Buy as Wall Street Analysts Look Optimistic?",
+     "url": "https://www.nasdaq.com/articles/twilio-twlo-buy-wall-street-analysts-look-optimistic",
+     "date": "2026-12-02",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Can Rising Adoption of AI Agents Boost Twilio's Messaging Business?",
+     "url": "https://www.nasdaq.com/articles/can-rising-adoption-ai-agents-boost-twilios-messaging-business",
+     "date": "2026-11-27",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Here's Why Twilio (TWLO) is a Strong Growth Stock",
+     "url": "https://www.nasdaq.com/articles/heres-why-twilio-twlo-strong-growth-stock-0",
+     "date": "2026-11-26",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Investors Heavily Search Twilio Inc. (TWLO): Here is What You Need to Know",
+     "url": "https://www.nasdaq.com/articles/investors-heavily-search-twilio-inc-twlo-here-what-you-need-know-0",
+     "date": "2026-11-19",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Twilio vs. ServiceNow: Which AI Software Stock Has the Edge?",
+     "url": "https://www.nasdaq.com/articles/twilio-vs-servicenow-which-ai-software-stock-has-edge",
+     "date": "2026-11-19",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Can Twilio Convert Rising AI Demand Into Lasting Revenue Growth?",
+     "url": "https://www.nasdaq.com/articles/can-twilio-convert-rising-ai-demand-lasting-revenue-growth",
+     "date": "2026-11-13",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Here's Why Twilio (TWLO) is a Strong Growth Stock",
+     "url": "https://www.nasdaq.com/articles/heres-why-twilio-twlo-strong-growth-stock",
+     "date": "2026-11-10",
+     "publisher": "Zacks"
+    }
+   ]
+  },
+  "filings": [
+   {
+    "form": "8-K",
+    "filingDate": "2026-10-29",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1447669/000144766926000106/twlo-20261029.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-08-06",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1447669/000144766926000088/twlo-20260806.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-06-17",
+    "itemsKo": [
+     "임원 변동",
+     "주주총회 표결",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1447669/000144766926000055/twlo-20260616.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-04-30",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1447669/000144766926000046/twlo-20260430.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-03-24",
+    "itemsKo": [
+     "임원 변동",
+     "Reg FD 공시",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1447669/000144766926000027/twlo-20260324.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-02-12",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1447669/000144766926000010/twlo-20260212.htm"
+   }
+  ],
+  "krReports": {
+   "total": 0,
+   "reports": []
+  }
+ },
+ "detailNote": null,
+ "reportPdfs": [],
+ "cnbc": [
+  {
+   "title": "Stocks making big moves midday: Akamai Technologies, Genius Sports, People Inc",
+   "url": "https://www.cnbc.com/2026/09/25/stocks-making-the-biggest-moves-midday-akam-geni-ppli.html",
+   "date": "2026-09-25",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Trade Tracker: Joe Terranova stopped out of his Twilio position",
+   "url": "https://www.cnbc.com/video/2026/10/30/trade-tracker-joe-terranova-stopped-out-of-his-twilio-position.html",
+   "date": "2026-10-30",
+   "publisher": "CNBC",
+   "kind": "video"
+  },
+  {
+   "title": "Twilio CEO Khozema Shipchandler: The need for AI agent infrastructure will provide tailwinds for us",
+   "url": "https://www.cnbc.com/video/2026/10/30/twilio-ceo-khozema-shipchandler-the-need-for-ai-agent-infrastructure-will-provide-tailwinds-for-us.html",
+   "date": "2026-10-30",
+   "publisher": "CNBC",
+   "kind": "video"
+  },
+  {
+   "title": "Final Trades: Amazon, UnitedHealth, eBay and Twilio",
+   "url": "https://www.cnbc.com/video/2026/10/20/final-trades-amazon-unitedhealth-ebay-and-twilio.html",
+   "date": "2026-10-20",
+   "publisher": "CNBC",
+   "kind": "video"
+  },
+  {
+   "title": "Lightning Round: Twilio is valued correctly, says Jim Cramer",
+   "url": "https://www.cnbc.com/video/2026/10/19/lightning-round-twilio-is-valued-correctly-says-jim-cramer.html",
+   "date": "2026-10-19",
+   "publisher": "CNBC",
+   "kind": "video"
+  },
+  {
+   "title": "Final Trades: Twilio, Transocean and UnitedHealth",
+   "url": "https://www.cnbc.com/video/2026/10/19/final-trades-twilio-transocean-unitedhealth.html",
+   "date": "2026-10-19",
+   "publisher": "CNBC",
+   "kind": "video"
+  },
+  {
+   "title": "Twilio CEO: Voice AI penetration rate is extraordinarily low",
+   "url": "https://www.cnbc.com/video/2026/10/13/twilio-ceo-voice-ai-penetration-rate-is-extraordinarily-low.html",
+   "date": "2026-10-13",
+   "publisher": "CNBC",
+   "kind": "video"
+  }
+ ],
+ "kis": {
+  "ticker": "TWLO",
+  "fetchedAt": "2026-12-22",
+  "source": "한국투자증권 Open API",
+  "per": 22.44,
+  "pbr": 3.01,
+  "eps": 7.95,
+  "bps": 59.26,
+  "shares": 154734000,
+  "marketCapM": 27605,
+  "high52": 308.4,
+  "high52Date": "2026-10-06",
+  "low52": 105,
+  "low52Date": "2026-02-04",
+  "last": 178.4,
+  "prevClose": 168.91,
+  "nameKo": "트윌리오",
+  "nameEn": "TWILIO INC",
+  "listedOn": "2016-06-23",
+  "exchange": "뉴욕거래소",
+  "listedShares": 154734000
+ },
+ "estimates": {
+  "ticker": "TWLO",
+  "url": "https://finance.yahoo.com/quote/TWLO/analysis/",
+  "fetchedAt": "2026-12-22",
+  "source": "Yahoo Finance",
+  "periods": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "eps": 1.56,
+    "epsLow": 1.5,
+    "epsHigh": 2,
+    "epsYearAgo": 1.33,
+    "epsAnalysts": 27,
+    "epsGrowth": 17.1,
+    "epsCur": "USD",
+    "rev": 1604299790,
+    "revAnalysts": 25,
+    "revYearAgo": 1365930000,
+    "revGrowth": 17.5,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "eps": 1.59,
+    "epsLow": 1.44,
+    "epsHigh": 1.71,
+    "epsYearAgo": 1.5,
+    "epsAnalysts": 24,
+    "epsGrowth": 5.8,
+    "epsCur": "USD",
+    "rev": 1595874760,
+    "revAnalysts": 22,
+    "revYearAgo": 1406907000,
+    "revGrowth": 13.4,
+    "revCur": "USD"
+   },
+   {
+    "period": "0y",
+    "endDate": "2026-12-31",
+    "eps": 6.17,
+    "epsLow": 6.1,
+    "epsHigh": 6.61,
+    "epsYearAgo": 4.89,
+    "epsAnalysts": 30,
+    "epsGrowth": 26.2,
+    "epsCur": "USD",
+    "rev": 6070078940,
+    "revAnalysts": 28,
+    "revYearAgo": 5067220000,
+    "revGrowth": 19.8,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1y",
+    "endDate": "2027-12-31",
+    "eps": 6.87,
+    "epsLow": 6.21,
+    "epsHigh": 7.81,
+    "epsYearAgo": 6.17,
+    "epsAnalysts": 31,
+    "epsGrowth": 11.3,
+    "epsCur": "USD",
+    "rev": 6775816260,
+    "revAnalysts": 29,
+    "revYearAgo": 6070078940,
+    "revGrowth": 11.6,
+    "revCur": "USD"
+   }
+  ],
+  "changes": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "cur": "USD",
+    "now": 1.56,
+    "d7": 0,
+    "d30": 0.4,
+    "d90": 5,
+    "ago90": 1.48,
+    "up7": 15,
+    "up30": 16,
+    "down7": 1,
+    "down30": 0
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "cur": "USD",
+    "now": 1.59,
+    "d7": -0.1,
+    "d30": -0.1,
+    "d90": 0.7,
+    "ago90": 1.58,
+    "up7": 7,
+    "up30": 7,
+    "down7": 5,
+    "down30": 5
+   },
+   {
+    "period": "0y",
+    "endDate": "2026-12-31",
+    "cur": "USD",
+    "now": 6.17,
+    "d7": 0,
+    "d30": 0.1,
+    "d90": 4,
+    "ago90": 5.93,
+    "up7": 26,
+    "up30": 26,
+    "down7": 0,
+    "down30": 0
+   },
+   {
+    "period": "+1y",
+    "endDate": "2027-12-31",
+    "cur": "USD",
+    "now": 6.87,
+    "d7": 0,
+    "d30": 0.2,
+    "d90": 1.2,
+    "ago90": 6.79,
+    "up7": 17,
+    "up30": 17,
+    "down7": 9,
+    "down30": 9
+   }
+  ],
+  "surprises": [
+   {
+    "quarter": "2026-09-30",
+    "actual": 1.65,
+    "estimate": 1.47,
+    "surprisePct": 12.4,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-06-30",
+    "actual": 1.47,
+    "estimate": 1.32,
+    "surprisePct": 11.1,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-03-31",
+    "actual": 1.5,
+    "estimate": 1.27,
+    "surprisePct": 18,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2025-12-31",
+    "actual": 1.33,
+    "estimate": 1.23,
+    "surprisePct": 8.1,
+    "cur": "USD"
+   }
+  ],
+  "beats": 4,
+  "ratings": {
+   "upgrades": 1,
+   "downgrades": 1,
+   "initiations": 0,
+   "ptRaised": 7,
+   "ptLowered": 4,
+   "total": 13,
+   "recent": [
+    {
+     "date": "2026-12-17",
+     "firm": "Keybanc",
+     "action": "reit",
+     "from": "Overweight",
+     "to": "Overweight",
+     "ptAction": "Maintains",
+     "pt": 250,
+     "ptPrior": 250
+    },
+    {
+     "date": "2026-11-05",
+     "firm": "Tigress Financial",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Raises",
+     "pt": 320,
+     "ptPrior": 255
+    },
+    {
+     "date": "2026-11-03",
+     "firm": "HSBC",
+     "action": "up",
+     "from": "Reduce",
+     "to": "Hold",
+     "ptAction": "Raises",
+     "pt": 215,
+     "ptPrior": 211
+    },
+    {
+     "date": "2026-10-31",
+     "firm": "UBS",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Lowers",
+     "pt": 255,
+     "ptPrior": 285
+    },
+    {
+     "date": "2026-10-31",
+     "firm": "JP Morgan",
+     "action": "main",
+     "from": "Overweight",
+     "to": "Overweight",
+     "ptAction": "Lowers",
+     "pt": 300,
+     "ptPrior": 335
+    },
+    {
+     "date": "2026-10-30",
+     "firm": "Wells Fargo",
+     "action": "main",
+     "from": "Overweight",
+     "to": "Overweight",
+     "ptAction": "Lowers",
+     "pt": 275,
+     "ptPrior": 300
+    },
+    {
+     "date": "2026-10-30",
+     "firm": "Needham",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Lowers",
+     "pt": 240,
+     "ptPrior": 280
+    },
+    {
+     "date": "2026-10-28",
+     "firm": "Wells Fargo",
+     "action": "main",
+     "from": "Overweight",
+     "to": "Overweight",
+     "ptAction": "Raises",
+     "pt": 300,
+     "ptPrior": 275
+    },
+    {
+     "date": "2026-10-21",
+     "firm": "Oppenheimer",
+     "action": "main",
+     "from": "Outperform",
+     "to": "Outperform",
+     "ptAction": "Raises",
+     "pt": 325,
+     "ptPrior": 275
+    },
+    {
+     "date": "2026-10-16",
+     "firm": "BTIG",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Raises",
+     "pt": 315,
+     "ptPrior": 285
+    }
+   ]
+  },
+  "nextEarnings": {
+   "date": "2027-02-11",
+   "upcoming": true,
+   "estimated": true
+  }
+ },
+ "chart": {
+  "lastBar": "2026-12-21",
+  "numbers": {
+   "price": 178.33,
+   "ma20": 180.87,
+   "ma50": 210.59,
+   "ma150": 219.5,
+   "distMA50": -15.32,
+   "periodHigh": 308.4,
+   "pullbackFromHigh": -42.18,
+   "volRatio20": 1.63,
+   "dryUpRatio": 1.4
+  },
+  "last10": [
+   {
+    "d": "2026-12-08",
+    "o": 182.97,
+    "h": 190.37,
+    "l": 182.97,
+    "c": 184.47,
+    "v": 1392400,
+    "clsPos": 20,
+    "gapPct": 0.49
+   },
+   {
+    "d": "2026-12-09",
+    "o": 183.81,
+    "h": 189,
+    "l": 178.59,
+    "c": 180.92,
+    "v": 1924800,
+    "clsPos": 22,
+    "gapPct": -0.36
+   },
+   {
+    "d": "2026-12-10",
+    "o": 180.18,
+    "h": 185.33,
+    "l": 168.76,
+    "c": 169.13,
+    "v": 2389700,
+    "clsPos": 2,
+    "gapPct": -0.41
+   },
+   {
+    "d": "2026-12-11",
+    "o": 167.36,
+    "h": 169.48,
+    "l": 164.47,
+    "c": 165.49,
+    "v": 3188400,
+    "clsPos": 20,
+    "gapPct": -1.05
+   },
+   {
+    "d": "2026-12-14",
+    "o": 165.65,
+    "h": 176.47,
+    "l": 165.42,
+    "c": 169.37,
+    "v": 2857900,
+    "clsPos": 36,
+    "gapPct": 0.1
+   },
+   {
+    "d": "2026-12-15",
+    "o": 172.25,
+    "h": 177.43,
+    "l": 169.68,
+    "c": 176.66,
+    "v": 2033800,
+    "clsPos": 90,
+    "gapPct": 1.7
+   },
+   {
+    "d": "2026-12-16",
+    "o": 179.11,
+    "h": 182.63,
+    "l": 177.74,
+    "c": 179.11,
+    "v": 2001000,
+    "clsPos": 28,
+    "gapPct": 1.39
+   },
+   {
+    "d": "2026-12-17",
+    "o": 183.76,
+    "h": 184.38,
+    "l": 176.09,
+    "c": 177.18,
+    "v": 2171800,
+    "clsPos": 13,
+    "gapPct": 2.6
+   },
+   {
+    "d": "2026-12-18",
+    "o": 176.67,
+    "h": 181.24,
+    "l": 168,
+    "c": 168.91,
+    "v": 5546500,
+    "clsPos": 7,
+    "gapPct": -0.29
+   },
+   {
+    "d": "2026-12-21",
+    "o": 171.16,
+    "h": 178.56,
+    "l": 169.22,
+    "c": 178.33,
+    "v": 3574212,
+    "clsPos": 98,
+    "gapPct": 1.33
+   }
+  ],
+  "png3m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/TWLO-3m.png",
+  "png6m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/TWLO-6m.png"
+ },
+ "market": {
+  "verdict": "red",
+  "ko": "🔴 10일선이 20일선 아래 4일째(2026-12-15부터) — 새로 사지 않고, 들고 있는 것도 정리 검토",
+  "finraKo": "🟢 빚내서 산 주식(마진부채)이 1년 전보다 +12.1% — 정상 범위",
+  "finraLevel": "normal"
+ },
+ "nDeep": null
+}

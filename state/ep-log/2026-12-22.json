@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-22",
+  "items": [
+    {
+      "ticker": "BIO.B",
+      "price": 361.5299987792969,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "SSNC",
+      "price": 81.27999877929688,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "QSR",
+      "price": 78.5,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "RAL",
+      "price": 79.7699966430664,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "JOYY",
+      "price": 86.31999969482422,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "TWST",
+      "price": 139.02999877929688,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "VST",
+      "price": 148.89999389648438,
+      "category": 3,
+      "confidence": "medium"
+    },
+    {
+      "ticker": "FORTY",
+      "price": 129,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "TFX",
+      "price": 162.7100067138672,
+      "category": 6,
+      "confidence": "low"
+    }
+  ]
+}

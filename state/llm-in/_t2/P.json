@@ -5,8 +5,8 @@
  "nameKo": "에버퓨어",
  "site": {
   "targetStatus": false,
-  "saleCy": 42.28,
-  "saleNy": 37.68,
+  "saleCy": 41.83,
+  "saleNy": 39.87,
   "epsCy": 48.85,
   "epsNy": 45.14,
   "est": {
@@ -16,7 +16,7 @@
    "ny30": 4.16505
   },
   "newHigh52": false,
-  "bbCenterBrk5d": true,
+  "bbCenterBrk5d": false,
   "fs": {
    "sale": [
     37.73,
@@ -36,21 +36,22 @@
    "updated": "2026-09-19 05:48:14"
   },
   "qualifiedBy": [
+   "1mo",
    "6mo"
   ],
   "top2Since": {
-   "m1": null,
+   "m1": "2026-12-21",
    "m3": null,
    "m6": "2026-12-16"
   },
   "top2Streak": {
-   "m1": 0,
+   "m1": 1,
    "m3": 0,
-   "m6": 3
+   "m6": 4
   }
  },
  "detail": {
-  "fetchedAt": "2026-12-19",
+  "fetchedAt": "2026-12-22",
   "nameKo": "에버퓨어",
   "nameEn": "EVERPURE INC",
   "financials": {
@@ -280,20 +281,20 @@
  ],
  "kis": {
   "ticker": "P",
-  "fetchedAt": "2026-12-19",
+  "fetchedAt": "2026-12-22",
   "source": "한국투자증권 Open API",
-  "per": 156.87,
-  "pbr": 26.68,
+  "per": 159.18,
+  "pbr": 27.07,
   "eps": 0.86,
   "bps": 5.06,
   "shares": 334615000,
-  "marketCapM": 45170,
+  "marketCapM": 45835,
   "high52": 157.57,
   "high52Date": "2026-10-13",
   "low52": 64.8,
   "low52Date": "2026-06-11",
-  "last": 134.99,
-  "prevClose": 127.02,
+  "last": 136.977,
+  "prevClose": 133.66,
   "nameKo": "에버퓨어",
   "nameEn": "EVERPURE INC",
   "listedOn": null,

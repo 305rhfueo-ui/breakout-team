@@ -1,0 +1,692 @@
+{
+ "ticker": "VSEC",
+ "date": "2026-12-22",
+ "session": "2026-12-21",
+ "source": "list",
+ "plan": {
+  "ticker": "VSEC",
+  "name": "VSE",
+  "sector": "Industrials",
+  "industry": "Aerospace & Defense",
+  "price": 206.5399932861328,
+  "grade": "B",
+  "state": "post",
+  "pivot": 198.03,
+  "stop": 188.18,
+  "distToPivotPct": 4.3,
+  "distToPivotAdr": 0.87,
+  "riskPerSharePct": 4.97,
+  "adrPct": 4.94,
+  "extensionAdr": 1.84,
+  "breakDate": "2026-12-21",
+  "metrics": {
+   "baseBars": 18,
+   "baseWeeks": 3.6,
+   "depthPct": 16.2,
+   "priorMovePct": 42.6,
+   "higherLows": 1,
+   "contraction": 1.12,
+   "closeRange10Adr": 2.8,
+   "surf10": 0.97,
+   "surf20": 1.08,
+   "slope20": 0.92,
+   "baseLow": 165.86,
+   "lastSwingLow": 167.18
+  },
+  "reasons": [
+   "선행 상승 +43%",
+   "베이스 3.6주",
+   "깊이 16.2%",
+   "저점 상승 1회",
+   "✗ 진폭 1.12배 · 10일 종가폭 2.8 ADR",
+   "10일선 +1 ADR · 20일선 +1.1 ADR",
+   "20일선 기울기 +0.92%"
+  ],
+  "earnings": null
+ },
+ "site": {
+  "rs": {
+   "m1": {
+    "v": 0.09843933445303228,
+    "pct": 89.22452660054103
+   },
+   "m3": {
+    "v": 0.2326125087586643,
+    "pct": 82.55184851217314
+   },
+   "m6": {
+    "v": -0.03200375609801183,
+    "pct": 35.121731289449954
+   }
+  },
+  "ret1m": 21.27,
+  "ret3m": 14.33,
+  "ret6m": -9.61,
+  "marketCap": "5.49B",
+  "volx": 1.7,
+  "volSurgeWk": 1.18,
+  "high52": 83.39,
+  "newHigh52": false,
+  "adr": 4.94,
+  "div50": 18.56,
+  "div200": 8.4,
+  "targetStatus": false,
+  "saleCy": 66.02,
+  "saleNy": 21.43,
+  "epsCy": 78.18,
+  "epsNy": 20.65,
+  "cyTrend": 0,
+  "nyTrend": 1.32,
+  "est": {
+   "cyCur": 6.98446,
+   "cy30": 6.98446,
+   "nyCur": 8.42656,
+   "ny30": 8.31637
+  },
+  "fs": {
+   "sale": [
+    65.04,
+    26.77,
+    32.44
+   ],
+   "ni": [
+    792.18,
+    "흑자전환",
+    3.87
+   ],
+   "opm": [
+    10.9,
+    10.09,
+    10.79
+   ],
+   "updated": "2026-09-09 06:50:22"
+  },
+  "qualifiedBy": [],
+  "top2Since": {
+   "m1": null,
+   "m3": null,
+   "m6": null
+  },
+  "top2Streak": {
+   "m1": 0,
+   "m3": 0,
+   "m6": 0
+  }
+ },
+ "eye": null,
+ "detail": {
+  "fetchedAt": "2026-12-22",
+  "nameKo": "VSE",
+  "nameEn": "VSE CORP",
+  "financials": {
+   "profitLabel": "영업이익",
+   "marginLabel": "영업이익률",
+   "unit": "USD",
+   "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000102752&type=10-Q",
+   "quarters": [
+    {
+     "periodEnd": "2026-09-30",
+     "derived": false,
+     "revenue": 541006000,
+     "profit": 77451000,
+     "netIncome": 47264000,
+     "margin": 14.3,
+     "yoy": {
+      "revenue": 91.2,
+      "profit": 667.8,
+      "netIncome": 1108.2,
+      "priorEnd": "2025-09-30"
+     }
+    },
+    {
+     "periodEnd": "2026-06-30",
+     "derived": false,
+     "revenue": 449137000,
+     "profit": 48958000,
+     "netIncome": 28523000,
+     "margin": 10.9,
+     "yoy": {
+      "revenue": 65,
+      "profit": 117.5,
+      "netIncome": 792.2,
+      "priorEnd": "2025-06-30"
+     }
+    },
+    {
+     "periodEnd": "2026-03-31",
+     "derived": false,
+     "revenue": 324580000,
+     "profit": 32748000,
+     "netIncome": 29055000,
+     "margin": 10.1,
+     "yoy": {
+      "revenue": 26.8,
+      "profit": 33.6,
+      "netIncome": 423.8,
+      "priorEnd": "2025-03-31"
+     }
+    },
+    {
+     "periodEnd": "2025-12-31",
+     "derived": true,
+     "revenue": 301182000,
+     "profit": 32491000,
+     "netIncome": 13567000,
+     "margin": 10.8,
+     "yoy": {
+      "revenue": 32.4,
+      "profit": 59,
+      "netIncome": 3.9,
+      "priorEnd": "2024-12-31"
+     }
+    }
+   ]
+  },
+  "news": {
+   "items": [
+    {
+     "title": "VSE: 3 Key Takeaways for Long-Term Investors",
+     "url": "https://www.nasdaq.com/articles/vse-3-key-takeaways-long-term-investors",
+     "date": "2026-11-27",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "VSE (VSEC) Q3 2026 Earnings Call Transcript",
+     "url": "https://www.nasdaq.com/articles/vse-vsec-q3-2026-earnings-call-transcript",
+     "date": "2026-11-09",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "VSE Q3 Earnings Call Highlights",
+     "url": "https://www.nasdaq.com/articles/vse-q3-earnings-call-highlights",
+     "date": "2026-11-07",
+     "publisher": "MarketBeat"
+    },
+    {
+     "title": "Keybanc Initiates Coverage of VSE with Sector Weight",
+     "url": "https://www.nasdaq.com/articles/keybanc-initiates-coverage-vse-sector-weight",
+     "date": "2026-10-23",
+     "publisher": "Fintel"
+    },
+    {
+     "title": "Cash Dividend On The Way From VSEC",
+     "url": "https://www.nasdaq.com/articles/cash-dividend-way-vsec",
+     "date": "2026-10-13",
+     "publisher": "BNK Invest"
+    },
+    {
+     "title": "VSE (VSEC) Q2 2026 Earnings Call Transcript",
+     "url": "https://www.nasdaq.com/articles/vse-vsec-q2-2026-earnings-call-transcript",
+     "date": "2026-08-12",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "VSE Q2 Earnings Call Highlights",
+     "url": "https://www.nasdaq.com/articles/vse-q2-earnings-call-highlights",
+     "date": "2026-08-07",
+     "publisher": "MarketBeat"
+    }
+   ]
+  },
+  "filings": [
+   {
+    "form": "8-K",
+    "filingDate": "2026-11-04",
+    "itemsKo": [
+     "기타 중요사건",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/102752/000010275226000071/vsec-20261103.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-11-04",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/102752/000010275226000070/vsec-20261104.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-08-06",
+    "itemsKo": [
+     "기타 중요사건",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/102752/000010275226000065/vsec-20260804.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-08-05",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/102752/000010275226000055/vsec-20260805.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-05-08",
+    "itemsKo": [
+     "주주총회 표결",
+     "기타 중요사건",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/102752/000010275226000051/vsec-20260507.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-05-07",
+    "itemsKo": [
+     "중요 계약 체결",
+     "2.01",
+     "2.03",
+     "Reg FD 공시",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/102752/000119312526210245/d115996d8k.htm"
+   }
+  ],
+  "krReports": {
+   "total": 0,
+   "reports": []
+  }
+ },
+ "detailNote": null,
+ "reportPdfs": [],
+ "cnbc": [],
+ "kis": {
+  "ticker": "VSEC",
+  "fetchedAt": "2026-12-22",
+  "source": "한국투자증권 Open API",
+  "per": 51.43,
+  "pbr": 1.95,
+  "eps": 4.02,
+  "bps": 106.25,
+  "shares": 28071400,
+  "marketCapM": 5802,
+  "high52": 247.6939,
+  "high52Date": "2026-08-12",
+  "low52": 138.85,
+  "low52Date": "2026-10-23",
+  "last": 206.7,
+  "prevClose": 195.62,
+  "nameKo": "VSE",
+  "nameEn": "VSE CORP",
+  "listedOn": null,
+  "exchange": "나스닥",
+  "listedShares": 28071400
+ },
+ "estimates": {
+  "ticker": "VSEC",
+  "url": "https://finance.yahoo.com/quote/VSEC/analysis/",
+  "fetchedAt": "2026-12-22",
+  "source": "Yahoo Finance",
+  "periods": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "eps": 1.77,
+    "epsLow": 1.6,
+    "epsHigh": 1.91,
+    "epsYearAgo": 1.16,
+    "epsAnalysts": 10,
+    "epsGrowth": 52.7,
+    "epsCur": "USD",
+    "rev": 531949220,
+    "revAnalysts": 10,
+    "revYearAgo": 301182000,
+    "revGrowth": 76.6,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "eps": 1.84,
+    "epsLow": 1.8,
+    "epsHigh": 1.94,
+    "epsYearAgo": 1.17,
+    "epsAnalysts": 5,
+    "epsGrowth": 57.5,
+    "epsCur": "USD",
+    "rev": 518272630,
+    "revAnalysts": 5,
+    "revYearAgo": 324580000,
+    "revGrowth": 59.7,
+    "revCur": "USD"
+   },
+   {
+    "period": "0y",
+    "endDate": "2026-12-31",
+    "eps": 6.98,
+    "epsLow": 6.71,
+    "epsHigh": 7.24,
+    "epsYearAgo": 3.92,
+    "epsAnalysts": 10,
+    "epsGrowth": 78.2,
+    "epsCur": "USD",
+    "rev": 1846559250,
+    "revAnalysts": 11,
+    "revYearAgo": 1112275000,
+    "revGrowth": 66,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1y",
+    "endDate": "2027-12-31",
+    "eps": 8.43,
+    "epsLow": 8.06,
+    "epsHigh": 8.82,
+    "epsYearAgo": 6.98,
+    "epsAnalysts": 10,
+    "epsGrowth": 20.7,
+    "epsCur": "USD",
+    "rev": 2242232280,
+    "revAnalysts": 11,
+    "revYearAgo": 1846559250,
+    "revGrowth": 21.4,
+    "revCur": "USD"
+   }
+  ],
+  "changes": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "cur": "USD",
+    "now": 1.77,
+    "d7": -0.3,
+    "d30": -0.3,
+    "d90": -2.8,
+    "ago90": 1.82,
+    "up7": 2,
+    "up30": 4,
+    "down7": 7,
+    "down30": 4
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "cur": "USD",
+    "now": 1.84,
+    "d7": 0,
+    "d30": -0.1,
+    "d90": 2.2,
+    "ago90": 1.8,
+    "up7": 0,
+    "up30": 3,
+    "down7": 1,
+    "down30": 1
+   },
+   {
+    "period": "0y",
+    "endDate": "2026-12-31",
+    "cur": "USD",
+    "now": 6.98,
+    "d7": 0,
+    "d30": 0,
+    "d90": 2.6,
+    "ago90": 6.81,
+    "up7": 9,
+    "up30": 8,
+    "down7": 1,
+    "down30": 1
+   },
+   {
+    "period": "+1y",
+    "endDate": "2027-12-31",
+    "cur": "USD",
+    "now": 8.43,
+    "d7": 1.2,
+    "d30": 1.3,
+    "d90": 5.2,
+    "ago90": 8.01,
+    "up7": 1,
+    "up30": 8,
+    "down7": 0,
+    "down30": 2
+   }
+  ],
+  "surprises": [
+   {
+    "quarter": "2026-09-30",
+    "actual": 2.01,
+    "estimate": 1.74,
+    "surprisePct": 15.3,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-06-30",
+    "actual": 1.75,
+    "estimate": 0.93,
+    "surprisePct": 87.5,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-03-31",
+    "actual": 1.17,
+    "estimate": 0.89,
+    "surprisePct": 31.4,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2025-12-31",
+    "actual": 1.16,
+    "estimate": 0.89,
+    "surprisePct": 29.9,
+    "cur": "USD"
+   }
+  ],
+  "beats": 4,
+  "ratings": {
+   "upgrades": 0,
+   "downgrades": 0,
+   "initiations": 1,
+   "ptRaised": 1,
+   "ptLowered": 4,
+   "total": 6,
+   "recent": [
+    {
+     "date": "2026-12-10",
+     "firm": "Morgan Stanley",
+     "action": "main",
+     "from": "Equal-Weight",
+     "to": "Equal-Weight",
+     "ptAction": "Lowers",
+     "pt": 210,
+     "ptPrior": 215
+    },
+    {
+     "date": "2026-11-06",
+     "firm": "RBC Capital",
+     "action": "main",
+     "from": "Outperform",
+     "to": "Outperform",
+     "ptAction": "Raises",
+     "pt": 225,
+     "ptPrior": 220
+    },
+    {
+     "date": "2026-10-28",
+     "firm": "RBC Capital",
+     "action": "main",
+     "from": "Outperform",
+     "to": "Outperform",
+     "ptAction": "Lowers",
+     "pt": 220,
+     "ptPrior": 265
+    },
+    {
+     "date": "2026-10-28",
+     "firm": "B. Riley Securities",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Lowers",
+     "pt": 265,
+     "ptPrior": 280
+    },
+    {
+     "date": "2026-10-23",
+     "firm": "Keybanc",
+     "action": "init",
+     "from": null,
+     "to": "Sector Weight",
+     "ptAction": null,
+     "pt": null,
+     "ptPrior": null
+    },
+    {
+     "date": "2026-10-19",
+     "firm": "Morgan Stanley",
+     "action": "main",
+     "from": "Equal-Weight",
+     "to": "Equal-Weight",
+     "ptAction": "Lowers",
+     "pt": 215,
+     "ptPrior": 245
+    }
+   ]
+  },
+  "nextEarnings": {
+   "date": "2027-03-01",
+   "upcoming": true,
+   "estimated": true
+  }
+ },
+ "chart": {
+  "lastBar": "2026-12-21",
+  "numbers": {
+   "price": 206.54,
+   "ma20": 186.84,
+   "ma50": 174.22,
+   "ma150": 190.62,
+   "distMA50": 18.55,
+   "periodHigh": 247.85,
+   "pullbackFromHigh": -16.67,
+   "volRatio20": 1.54,
+   "dryUpRatio": 1.32
+  },
+  "last10": [
+   {
+    "d": "2026-12-08",
+    "o": 191.53,
+    "h": 193.68,
+    "l": 184.56,
+    "c": 192.14,
+    "v": 314900,
+    "clsPos": 83,
+    "gapPct": 0.95
+   },
+   {
+    "d": "2026-12-09",
+    "o": 186.16,
+    "h": 188.36,
+    "l": 181.68,
+    "c": 186.63,
+    "v": 423900,
+    "clsPos": 74,
+    "gapPct": -3.11
+   },
+   {
+    "d": "2026-12-10",
+    "o": 181.53,
+    "h": 183.84,
+    "l": 167.18,
+    "c": 167.8,
+    "v": 659800,
+    "clsPos": 4,
+    "gapPct": -2.73
+   },
+   {
+    "d": "2026-12-11",
+    "o": 170.71,
+    "h": 189.02,
+    "l": 170.25,
+    "c": 182.5,
+    "v": 739600,
+    "clsPos": 65,
+    "gapPct": 1.73
+   },
+   {
+    "d": "2026-12-14",
+    "o": 185.14,
+    "h": 190.11,
+    "l": 183.75,
+    "c": 186.03,
+    "v": 632100,
+    "clsPos": 36,
+    "gapPct": 1.45
+   },
+   {
+    "d": "2026-12-15",
+    "o": 187.06,
+    "h": 189.48,
+    "l": 183.38,
+    "c": 183.47,
+    "v": 527400,
+    "clsPos": 1,
+    "gapPct": 0.55
+   },
+   {
+    "d": "2026-12-16",
+    "o": 182.25,
+    "h": 187.35,
+    "l": 179.62,
+    "c": 186.6,
+    "v": 493900,
+    "clsPos": 90,
+    "gapPct": -0.66
+   },
+   {
+    "d": "2026-12-17",
+    "o": 186.88,
+    "h": 193.99,
+    "l": 185.39,
+    "c": 190.56,
+    "v": 399400,
+    "clsPos": 60,
+    "gapPct": 0.15
+   },
+   {
+    "d": "2026-12-18",
+    "o": 188.6,
+    "h": 197.42,
+    "l": 188.6,
+    "c": 195.62,
+    "v": 820200,
+    "clsPos": 80,
+    "gapPct": -1.03
+   },
+   {
+    "d": "2026-12-21",
+    "o": 197.99,
+    "h": 207.69,
+    "l": 196.5,
+    "c": 206.54,
+    "v": 679009,
+    "clsPos": 90,
+    "gapPct": 1.21
+   }
+  ],
+  "png3m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/VSEC-3m.png",
+  "png6m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/VSEC-6m.png"
+ },
+ "market": {
+  "verdict": "red",
+  "ko": "🔴 10일선이 20일선 아래 4일째(2026-12-15부터) — 새로 사지 않고, 들고 있는 것도 정리 검토",
+  "finraKo": "🟢 빚내서 산 주식(마진부채)이 1년 전보다 +12.1% — 정상 범위",
+  "finraLevel": "normal"
+ },
+ "nDeep": {
+  "nVerdict": "충족",
+  "headline": "PAG·Atech 인수와 새 OEM 유통 계약이 분기 매출 91% 증가를 끌고 있다",
+  "researchedOn": "2026-11-21"
+ }
+}

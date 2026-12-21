@@ -1,0 +1,305 @@
+{
+ "ticker": "TWLO",
+ "sector": "Technology",
+ "industry": "Software - Infrastructure",
+ "nameKo": "트윌리오",
+ "site": {
+  "targetStatus": false,
+  "saleCy": 19.79,
+  "saleNy": 11.63,
+  "epsCy": 26.22,
+  "epsNy": 11.26,
+  "est": {
+   "cyCur": 6.17233,
+   "cy30": 6.16678,
+   "nyCur": 6.86703,
+   "ny30": 6.85219
+  },
+  "newHigh52": false,
+  "bbCenterBrk5d": false,
+  "fs": {
+   "sale": [
+    22.03,
+    20,
+    14.32
+   ],
+   "ni": [
+    4659.44,
+    350.31,
+    "적자확대"
+   ],
+   "opm": [
+    5.64,
+    7.65,
+    4.16
+   ],
+   "updated": "2026-09-08 08:38:14"
+  },
+  "qualifiedBy": [],
+  "top2Since": {
+   "m1": null,
+   "m3": null,
+   "m6": null
+  },
+  "top2Streak": {
+   "m1": 0,
+   "m3": 0,
+   "m6": 0
+  }
+ },
+ "detail": {
+  "fetchedAt": "2026-12-22",
+  "nameKo": "트윌리오",
+  "nameEn": "TWILIO INC",
+  "financials": {
+   "profitLabel": "영업이익",
+   "marginLabel": "영업이익률",
+   "unit": "USD",
+   "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001447669&type=10-Q",
+   "quarters": [
+    {
+     "periodEnd": "2026-09-30",
+     "derived": false,
+     "revenue": 1559536000,
+     "profit": 148630000,
+     "netIncome": 161157000,
+     "margin": 9.5,
+     "yoy": {
+      "revenue": 19.9,
+      "profit": 263,
+      "netIncome": 332.7,
+      "priorEnd": "2025-09-30"
+     }
+    },
+    {
+     "periodEnd": "2026-06-30",
+     "derived": false,
+     "revenue": 1499089000,
+     "profit": 84546000,
+     "netIncome": 1067209000,
+     "margin": 5.6,
+     "yoy": {
+      "revenue": 22,
+      "profit": 128.6,
+      "netIncome": 4659.4,
+      "priorEnd": "2025-06-30"
+     }
+    },
+    {
+     "periodEnd": "2026-03-31",
+     "derived": false,
+     "revenue": 1406907000,
+     "profit": 107666000,
+     "netIncome": 90139000,
+     "margin": 7.7,
+     "yoy": {
+      "revenue": 20,
+      "profit": 366.5,
+      "netIncome": 350.3,
+      "priorEnd": "2025-03-31"
+     }
+    },
+    {
+     "periodEnd": "2025-12-31",
+     "derived": true,
+     "revenue": 1365930000,
+     "profit": 56783000,
+     "netIncome": -45688000,
+     "margin": 4.2,
+     "yoy": {
+      "revenue": 14.3,
+      "profit": 313.7,
+      "netIncome": -278.6,
+      "priorEnd": "2024-12-31"
+     }
+    }
+   ]
+  },
+  "news": {
+   "items": [
+    {
+     "title": "Twilio Inc. (TWLO) Is a Trending Stock: Facts to Know Before Betting on It",
+     "url": "https://www.nasdaq.com/articles/twilio-inc-twlo-trending-stock-facts-know-betting-it-0",
+     "date": "2026-12-03",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Is Twilio (TWLO) a Buy as Wall Street Analysts Look Optimistic?",
+     "url": "https://www.nasdaq.com/articles/twilio-twlo-buy-wall-street-analysts-look-optimistic",
+     "date": "2026-12-02",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Can Rising Adoption of AI Agents Boost Twilio's Messaging Business?",
+     "url": "https://www.nasdaq.com/articles/can-rising-adoption-ai-agents-boost-twilios-messaging-business",
+     "date": "2026-11-27",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Here's Why Twilio (TWLO) is a Strong Growth Stock",
+     "url": "https://www.nasdaq.com/articles/heres-why-twilio-twlo-strong-growth-stock-0",
+     "date": "2026-11-26",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Investors Heavily Search Twilio Inc. (TWLO): Here is What You Need to Know",
+     "url": "https://www.nasdaq.com/articles/investors-heavily-search-twilio-inc-twlo-here-what-you-need-know-0",
+     "date": "2026-11-19",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Twilio vs. ServiceNow: Which AI Software Stock Has the Edge?",
+     "url": "https://www.nasdaq.com/articles/twilio-vs-servicenow-which-ai-software-stock-has-edge",
+     "date": "2026-11-19",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Can Twilio Convert Rising AI Demand Into Lasting Revenue Growth?",
+     "url": "https://www.nasdaq.com/articles/can-twilio-convert-rising-ai-demand-lasting-revenue-growth",
+     "date": "2026-11-13",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Here's Why Twilio (TWLO) is a Strong Growth Stock",
+     "url": "https://www.nasdaq.com/articles/heres-why-twilio-twlo-strong-growth-stock",
+     "date": "2026-11-10",
+     "publisher": "Zacks"
+    }
+   ]
+  },
+  "filings": [
+   {
+    "form": "8-K",
+    "filingDate": "2026-10-29",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1447669/000144766926000106/twlo-20261029.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-08-06",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1447669/000144766926000088/twlo-20260806.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-06-17",
+    "itemsKo": [
+     "임원 변동",
+     "주주총회 표결",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1447669/000144766926000055/twlo-20260616.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-04-30",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1447669/000144766926000046/twlo-20260430.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-03-24",
+    "itemsKo": [
+     "임원 변동",
+     "Reg FD 공시",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1447669/000144766926000027/twlo-20260324.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-02-12",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1447669/000144766926000010/twlo-20260212.htm"
+   }
+  ],
+  "krReports": {
+   "total": 0,
+   "reports": []
+  }
+ },
+ "cnbc": [
+  {
+   "title": "Stocks making big moves midday: Akamai Technologies, Genius Sports, People Inc",
+   "url": "https://www.cnbc.com/2026/09/25/stocks-making-the-biggest-moves-midday-akam-geni-ppli.html",
+   "date": "2026-09-25",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Trade Tracker: Joe Terranova stopped out of his Twilio position",
+   "url": "https://www.cnbc.com/video/2026/10/30/trade-tracker-joe-terranova-stopped-out-of-his-twilio-position.html",
+   "date": "2026-10-30",
+   "publisher": "CNBC",
+   "kind": "video"
+  },
+  {
+   "title": "Twilio CEO Khozema Shipchandler: The need for AI agent infrastructure will provide tailwinds for us",
+   "url": "https://www.cnbc.com/video/2026/10/30/twilio-ceo-khozema-shipchandler-the-need-for-ai-agent-infrastructure-will-provide-tailwinds-for-us.html",
+   "date": "2026-10-30",
+   "publisher": "CNBC",
+   "kind": "video"
+  },
+  {
+   "title": "Final Trades: Amazon, UnitedHealth, eBay and Twilio",
+   "url": "https://www.cnbc.com/video/2026/10/20/final-trades-amazon-unitedhealth-ebay-and-twilio.html",
+   "date": "2026-10-20",
+   "publisher": "CNBC",
+   "kind": "video"
+  },
+  {
+   "title": "Lightning Round: Twilio is valued correctly, says Jim Cramer",
+   "url": "https://www.cnbc.com/video/2026/10/19/lightning-round-twilio-is-valued-correctly-says-jim-cramer.html",
+   "date": "2026-10-19",
+   "publisher": "CNBC",
+   "kind": "video"
+  },
+  {
+   "title": "Final Trades: Twilio, Transocean and UnitedHealth",
+   "url": "https://www.cnbc.com/video/2026/10/19/final-trades-twilio-transocean-unitedhealth.html",
+   "date": "2026-10-19",
+   "publisher": "CNBC",
+   "kind": "video"
+  }
+ ],
+ "kis": {
+  "ticker": "TWLO",
+  "fetchedAt": "2026-12-22",
+  "source": "한국투자증권 Open API",
+  "per": 22.44,
+  "pbr": 3.01,
+  "eps": 7.95,
+  "bps": 59.26,
+  "shares": 154734000,
+  "marketCapM": 27605,
+  "high52": 308.4,
+  "high52Date": "2026-10-06",
+  "low52": 105,
+  "low52Date": "2026-02-04",
+  "last": 178.4,
+  "prevClose": 168.91,
+  "nameKo": "트윌리오",
+  "nameEn": "TWILIO INC",
+  "listedOn": "2016-06-23",
+  "exchange": "뉴욕거래소",
+  "listedShares": 154734000
+ }
+}

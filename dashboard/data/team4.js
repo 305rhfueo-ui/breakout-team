@@ -49,9 +49,29 @@ window.TEAM4_DATA = {
         "updated": "2026-09-08 07:29:54"
       },
       "catalyst": {
-        "status": "pending",
-        "category": null,
-        "note": "LLM 촉매 분류 대기"
+        "status": "done",
+        "ticker": "BIO.B",
+        "category": 6,
+        "claims": [
+          {
+            "id": "c1",
+            "statement": "근거 없음",
+            "evidence_level": "no_source",
+            "sources": []
+          }
+        ],
+        "company": "Bio-Rad는 생명과학 연구용 장비·시약과 병원 검사용 진단 제품을 팔아 돈을 버는 회사입니다. BIO.B는 이 회사의 B 클래스 주식입니다.",
+        "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다.",
+        "confidence": "low",
+        "factcheck": {
+          "verdict": "pass",
+          "removed": [],
+          "reason": ""
+        },
+        "categoryName": "암묵적(뉴스 없는 이상거래량)",
+        "isHighlight": false,
+        "researchedOn": "2026-12-22",
+        "carried": false
       },
       "yahooNews": [],
       "nameKo": "바이오 래드 래브러토리스 B",
@@ -597,7 +617,7 @@ window.TEAM4_DATA = {
             "sources": []
           }
         ],
-        "company": "SS&C는 헤지펀드·자산운용사 등 금융회사에 업무 자동화 소프트웨어와 위탁 운영 서비스를 제공해 돈을 번다. 의료 분야 고객도 있다.",
+        "company": "SS&C는 헤지펀드·자산운용사·은행에 투자 관리와 회계 소프트웨어, 업무 대행 서비스를 제공하고 구독·수수료로 돈을 번다.",
         "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다.",
         "confidence": "low",
         "factcheck": {
@@ -607,8 +627,8 @@ window.TEAM4_DATA = {
         },
         "categoryName": "암묵적(뉴스 없는 이상거래량)",
         "isHighlight": false,
-        "researchedOn": "2026-12-18",
-        "carried": true
+        "researchedOn": "2026-12-22",
+        "carried": false
       },
       "yahooNews": [
         {
@@ -1254,9 +1274,29 @@ window.TEAM4_DATA = {
         "updated": "2026-09-08 07:42:16"
       },
       "catalyst": {
-        "status": "pending",
-        "category": null,
-        "note": "LLM 촉매 분류 대기"
+        "status": "done",
+        "ticker": "QSR",
+        "category": 6,
+        "claims": [
+          {
+            "id": "c1",
+            "statement": "근거 없음",
+            "evidence_level": "no_source",
+            "sources": []
+          }
+        ],
+        "company": "QSR(레스토랑 브랜즈 인터내셔널)는 버거킹·팀 홀튼·파이어하우스 서브·파파이스 같은 외식 브랜드를 직접 운영하지 않고 가맹점에 브랜드를 빌려주고 로열티와 가맹 수수료를 받아 돈을 법니다.",
+        "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다.",
+        "confidence": "low",
+        "factcheck": {
+          "verdict": "pass",
+          "removed": [],
+          "reason": ""
+        },
+        "categoryName": "암묵적(뉴스 없는 이상거래량)",
+        "isHighlight": false,
+        "researchedOn": "2026-12-22",
+        "carried": false
       },
       "yahooNews": [
         {
@@ -2045,9 +2085,29 @@ window.TEAM4_DATA = {
         "updated": "2026-09-08 07:28:00"
       },
       "catalyst": {
-        "status": "pending",
-        "category": null,
-        "note": "LLM 촉매 분류 대기"
+        "status": "done",
+        "ticker": "RAL",
+        "category": 6,
+        "claims": [
+          {
+            "id": "c1",
+            "statement": "근거 없음",
+            "evidence_level": "no_source",
+            "sources": []
+          }
+        ],
+        "company": "Ralliant는 정밀 계측기와 엔지니어링 부품을 설계·제조·정비해 돈을 버는 기술 기업이다. 뉴욕증권거래소에 상장돼 있다.",
+        "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다.",
+        "confidence": "low",
+        "factcheck": {
+          "verdict": "pass",
+          "removed": [],
+          "reason": ""
+        },
+        "categoryName": "암묵적(뉴스 없는 이상거래량)",
+        "isHighlight": false,
+        "researchedOn": "2026-12-22",
+        "carried": false
       },
       "yahooNews": [
         {
@@ -2688,9 +2748,29 @@ window.TEAM4_DATA = {
         "updated": "2026-09-08 09:31:40"
       },
       "catalyst": {
-        "status": "pending",
-        "category": null,
-        "note": "LLM 촉매 분류 대기"
+        "status": "done",
+        "ticker": "JOYY",
+        "category": 6,
+        "claims": [
+          {
+            "id": "c1",
+            "statement": "근거 없음",
+            "evidence_level": "no_source",
+            "sources": []
+          }
+        ],
+        "company": "JOYY는 라이브 스트리밍과 광고 사업을 하는 중국계 인터넷 기업입니다. 방송 후원과 광고로 매출을 올립니다.",
+        "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다.",
+        "confidence": "low",
+        "factcheck": {
+          "verdict": "pass",
+          "removed": [],
+          "reason": ""
+        },
+        "categoryName": "암묵적(뉴스 없는 이상거래량)",
+        "isHighlight": false,
+        "researchedOn": "2026-12-22",
+        "carried": false
       },
       "yahooNews": [
         {
@@ -3097,9 +3177,29 @@ window.TEAM4_DATA = {
         "updated": "2026-09-15 06:20:45"
       },
       "catalyst": {
-        "status": "pending",
-        "category": null,
-        "note": "LLM 촉매 분류 대기"
+        "status": "done",
+        "ticker": "TWST",
+        "category": 6,
+        "claims": [
+          {
+            "id": "c1",
+            "statement": "근거 없음",
+            "evidence_level": "no_source",
+            "sources": []
+          }
+        ],
+        "company": "Twist Bioscience는 합성 DNA를 만들어 파는 회사입니다. 연구소와 제약사에 유전자 조각과 시료 제작용 제품을 공급해 매출을 올립니다.",
+        "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다.",
+        "confidence": "low",
+        "factcheck": {
+          "verdict": "pass",
+          "removed": [],
+          "reason": ""
+        },
+        "categoryName": "암묵적(뉴스 없는 이상거래량)",
+        "isHighlight": false,
+        "researchedOn": "2026-12-22",
+        "carried": false
       },
       "yahooNews": [
         {
@@ -3180,9 +3280,55 @@ window.TEAM4_DATA = {
         "updated": "2026-09-15 06:59:19"
       },
       "catalyst": {
-        "status": "pending",
-        "category": null,
-        "note": "LLM 촉매 분류 대기"
+        "status": "done",
+        "ticker": "VST",
+        "category": 3,
+        "claims": [
+          {
+            "id": "c1",
+            "statement": "12월 21일 Vistra·X-Energy·아마존이 펜실베이니아 Beaver Valley 원전에 960MW를 추가하는 사업의 타당성 조사에 합의했고, 당일 Vistra 주가가 5.6% 올랐다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Vistra and X-Energy Shares Rise Following Amazon Agreement to Explore 960 MW Nuclear Power Development at Beaver Valley",
+                "publisher": "InvestorsHub (Yahoo Finance)",
+                "url": "https://finance.yahoo.com/energy/articles/vistra-x-energy-shares-rise-113822497.html",
+                "date": "2026-12-21",
+                "quote": "Shares of Vistra (NYSE:VST) rose 5.6%, while X-Energy (NASDAQ:XE) gained 10.8% after the companies announced an agreement with Amazon (NASDAQ:AMZN) to assess the feasibility of developing additional nuclear power generation capacity at Vistra's Beaver Valley Nuclear Power Plant in Shippingport, Pennsylvania.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "c2",
+            "statement": "아마존이 자금을 지원하고, 새 원전이 가동되면 장기 전력구매계약을 맺는 구조다. 아직 타당성 조사 단계다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Vistra and X-Energy Shares Rise Following Amazon Agreement to Explore 960 MW Nuclear Power Development at Beaver Valley",
+                "publisher": "InvestorsHub (Yahoo Finance)",
+                "url": "https://finance.yahoo.com/energy/articles/vistra-x-energy-shares-rise-113822497.html",
+                "date": "2026-12-21",
+                "quote": "Amazon will support the proposed development through a funding agreement with Vistra. Under the proposed arrangement, Amazon would subsequently enter into a long-term power purchase agreement for electricity generated by the new nuclear facility once it becomes operational.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "company": "Vistra는 미국 텍사스와 동부 지역에서 가스·석탄·원전 발전소를 운영하며 전기를 팔아 돈을 버는 독립 발전사업자입니다. 데이터센터 기업과 맺는 장기 전력 공급계약이 성장 축입니다.",
+        "volumeExplanation": "12월 21일 아마존·X-Energy와 Beaver Valley 원전에 960MW를 추가하는 사업의 타당성 조사에 합의했다고 발표했습니다. 데이터센터용 전력 수요 기대가 다시 부각되며 주가가 5.6% 오르고 거래량이 늘었습니다.",
+        "confidence": "medium",
+        "factcheck": {
+          "verdict": "pass",
+          "removed": [],
+          "reason": ""
+        },
+        "categoryName": "대형 파트너십·공급계약",
+        "isHighlight": false,
+        "researchedOn": "2026-12-22",
+        "carried": false
       },
       "yahooNews": [
         {
@@ -3277,9 +3423,29 @@ window.TEAM4_DATA = {
         "updated": "2026-09-08 10:48:59"
       },
       "catalyst": {
-        "status": "pending",
-        "category": null,
-        "note": "LLM 촉매 분류 대기"
+        "status": "done",
+        "ticker": "FORTY",
+        "category": 6,
+        "claims": [
+          {
+            "id": "c1",
+            "statement": "근거 없음",
+            "evidence_level": "no_source",
+            "sources": []
+          }
+        ],
+        "company": "Formula Systems는 이스라엘 소프트웨어·IT 서비스 지주회사로, 자회사들이 기업용 소프트웨어 개발과 IT 컨설팅으로 매출을 올립니다.",
+        "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다",
+        "confidence": "low",
+        "factcheck": {
+          "verdict": "pass",
+          "removed": [],
+          "reason": ""
+        },
+        "categoryName": "암묵적(뉴스 없는 이상거래량)",
+        "isHighlight": false,
+        "researchedOn": "2026-12-22",
+        "carried": false
       },
       "yahooNews": [],
       "nameKo": "포뮬러 시스템스 1985(ADR)",
@@ -3691,9 +3857,29 @@ window.TEAM4_DATA = {
         "updated": "2026-09-08 09:23:32"
       },
       "catalyst": {
-        "status": "pending",
-        "category": null,
-        "note": "LLM 촉매 분류 대기"
+        "status": "done",
+        "ticker": "TFX",
+        "category": 6,
+        "claims": [
+          {
+            "id": "c1",
+            "statement": "근거 없음",
+            "evidence_level": "no_source",
+            "sources": []
+          }
+        ],
+        "company": "Teleflex는 심혈관·중환자·수술용 의료기기(카테터, 스텐트 등)를 병원에 팔아 돈을 버는 회사입니다.",
+        "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다.",
+        "confidence": "low",
+        "factcheck": {
+          "verdict": "pass",
+          "removed": [],
+          "reason": ""
+        },
+        "categoryName": "암묵적(뉴스 없는 이상거래량)",
+        "isHighlight": false,
+        "researchedOn": "2026-12-22",
+        "carried": false
       },
       "yahooNews": [
         {
@@ -4329,13 +4515,24 @@ window.TEAM4_DATA = {
   ],
   "excludedMa150Unknown": [],
   "research_coverage": {
-    "done": 2,
+    "done": 10,
     "total": 10,
-    "cap": null,
-    "pending": 8,
+    "cap": 9,
+    "pending": 0,
     "failed": 0,
-    "carried": 2,
+    "carried": 1,
     "ineligible": 0,
-    "note": "10종목 중 2종목을 조사했습니다. 그중 2종목은 최근 조사분을 이월했습니다(조사일 표기). 나머지 8종목은 이번 실행의 LLM 단계에서 조사합니다. 150일선 위 거래량 급증 종목 전원이 대상입니다. 뉴스·8-K 자료가 그대로면 지난 결과를 이월합니다."
+    "note": "그중 1종목은 최근 조사분을 이월했습니다(조사일 표기). 150일선 위 거래량 급증 종목 전원을 조사합니다. 뉴스·8-K 자료가 그대로면 지난 결과를 이월합니다."
+  },
+  "llm": {
+    "highlights": [],
+    "sectorSignal": "오늘 후보에는 실적 호재나 기술 돌파 호재가 한 건도 없습니다. 파트너십 호재 1건(전력·원전)이 있고, 나머지는 뉴스 없이 거래량만 늘어난 종목입니다.",
+    "caution": "오늘 후보 9개 중 8개는 뚜렷한 호재 근거가 없고, 근거가 있는 1개(VST)도 아직 타당성 조사 단계입니다. 강조할 호재가 없다는 점 자체가 결과이니 억지로 의미를 두지 마세요.",
+    "researchedOn": "2026-12-22"
+  },
+  "reusedFrom": null,
+  "byCategory": {
+    "3": 1,
+    "6": 9
   }
 };

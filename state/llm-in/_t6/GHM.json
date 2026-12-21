@@ -1,0 +1,681 @@
+{
+ "ticker": "GHM",
+ "date": "2026-12-22",
+ "session": "2026-12-21",
+ "source": "list",
+ "plan": {
+  "ticker": "GHM",
+  "name": "그레이엄",
+  "sector": "Industrials",
+  "industry": "Specialty Industrial Machinery",
+  "price": 82.61000061035156,
+  "grade": "A",
+  "state": "pre",
+  "pivot": 91.03,
+  "stop": 87.54,
+  "distToPivotPct": -9.25,
+  "distToPivotAdr": -2.19,
+  "riskPerSharePct": 3.83,
+  "adrPct": 4.22,
+  "extensionAdr": 1.31,
+  "breakDate": null,
+  "metrics": {
+   "baseBars": 29,
+   "baseWeeks": 5.8,
+   "depthPct": 24.1,
+   "priorMovePct": 45.3,
+   "higherLows": 1,
+   "contraction": 0.95,
+   "closeRange10Adr": 2.1,
+   "surf10": 1.31,
+   "surf20": 1.23,
+   "slope20": 0.46,
+   "baseLow": 69.09,
+   "lastSwingLow": 74.31
+  },
+  "reasons": [
+   "선행 상승 +45%",
+   "베이스 5.8주",
+   "깊이 24.1%",
+   "저점 상승 1회",
+   "진폭 0.95배 · 10일 종가폭 2.1 ADR",
+   "10일선 +1.3 ADR · 20일선 +1.2 ADR",
+   "20일선 기울기 +0.46%"
+  ],
+  "earnings": null
+ },
+ "site": {
+  "rs": {
+   "m1": {
+    "v": 0.06686487179395227,
+    "pct": 85.7078449053201
+   },
+   "m3": {
+    "v": 0.036588909607651994,
+    "pct": 42.155094679891796
+   },
+   "m6": {
+    "v": -0.24426933228290332,
+    "pct": 9.87376014427412
+   }
+  },
+  "ret1m": 18.12,
+  "ret3m": -5.27,
+  "ret6m": -30.84,
+  "marketCap": "0.92B",
+  "volx": 1.73,
+  "volSurgeWk": 1.69,
+  "high52": 65.66,
+  "newHigh52": false,
+  "adr": 4.22,
+  "div50": 8.48,
+  "div200": -9.46,
+  "targetStatus": true,
+  "saleCy": 19.86,
+  "saleNy": 13.88,
+  "epsCy": 42.95,
+  "epsNy": 19.48,
+  "cyTrend": 10.81,
+  "nyTrend": 5.05,
+  "est": {
+   "cyCur": 2.00125,
+   "cy30": 1.80607,
+   "nyCur": 2.39102,
+   "ny30": 2.27602
+  },
+  "fs": {
+   "sale": [
+    28.57,
+    13.03,
+    20.55
+   ],
+   "ni": [
+    -14.86,
+    -55.18,
+    79.16
+   ],
+   "opm": [
+    5.82,
+    3.96,
+    5.51
+   ],
+   "updated": "2026-09-08 08:12:43"
+  },
+  "qualifiedBy": [],
+  "top2Since": {
+   "m1": null,
+   "m3": null,
+   "m6": null
+  },
+  "top2Streak": {
+   "m1": 0,
+   "m3": 0,
+   "m6": 0
+  }
+ },
+ "eye": null,
+ "detail": {
+  "fetchedAt": "2026-12-22",
+  "nameKo": "그레이엄",
+  "nameEn": "GRAHAM CORP",
+  "financials": {
+   "profitLabel": "영업이익",
+   "marginLabel": "영업이익률",
+   "unit": "USD",
+   "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000716314&type=10-Q",
+   "quarters": [
+    {
+     "periodEnd": "2026-09-30",
+     "derived": false,
+     "revenue": 69760000,
+     "profit": 5832000,
+     "netIncome": 4637000,
+     "margin": 8.4,
+     "yoy": {
+      "revenue": 5.7,
+      "profit": 36.5,
+      "netIncome": 50.1,
+      "priorEnd": "2025-09-30"
+     }
+    },
+    {
+     "periodEnd": "2026-06-30",
+     "derived": false,
+     "revenue": 71342000,
+     "profit": 4152000,
+     "netIncome": 3912000,
+     "margin": 5.8,
+     "yoy": {
+      "revenue": 28.6,
+      "profit": -16.4,
+      "netIncome": -14.9,
+      "priorEnd": "2025-06-30"
+     }
+    },
+    {
+     "periodEnd": "2026-03-31",
+     "derived": true,
+     "revenue": 67078000,
+     "profit": 2658000,
+     "netIncome": 1970000,
+     "margin": 4,
+     "yoy": {
+      "revenue": 13,
+      "profit": -51.8,
+      "netIncome": -55.2,
+      "priorEnd": "2025-03-31"
+     }
+    },
+    {
+     "periodEnd": "2025-12-31",
+     "derived": false,
+     "revenue": 56701000,
+     "profit": 3124000,
+     "netIncome": 2845000,
+     "margin": 5.5,
+     "yoy": {
+      "revenue": 20.5,
+      "profit": 41.4,
+      "netIncome": 79.2,
+      "priorEnd": "2024-12-31"
+     }
+    }
+   ]
+  },
+  "news": {
+   "items": [
+    {
+     "title": "Graham: 3 Key Takeaways for Long-Term Investors",
+     "url": "https://www.nasdaq.com/articles/graham-3-key-takeaways-long-term-investors",
+     "date": "2026-12-08",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "Graham Corporation Acquires Hauschild Group and Updates Fiscal 2027 Outlook",
+     "url": "https://www.nasdaq.com/articles/graham-corporation-acquires-hauschild-group-and-updates-fiscal-2027-outlook",
+     "date": "2026-12-08",
+     "publisher": "Fintel"
+    },
+    {
+     "title": "Graham Corporation Acquires Hauschild Group, Expanding Its Global Materials Processing Platform",
+     "url": "https://www.nasdaq.com/articles/graham-corporation-acquires-hauschild-group-expanding-its-global-materials-processing",
+     "date": "2026-11-24",
+     "publisher": "Fintel"
+    },
+    {
+     "title": "3 Reasons Growth Investors Will Love Graham (GHM)",
+     "url": "https://www.nasdaq.com/articles/3-reasons-growth-investors-will-love-graham-ghm",
+     "date": "2026-11-10",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Wall Street Analysts Predict a 38.09% Upside in Graham (GHM): Here's  What You Should Know",
+     "url": "https://www.nasdaq.com/articles/wall-street-analysts-predict-3809-upside-graham-ghm-heres-what-you-should-know",
+     "date": "2026-11-10",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "William Blair Initiates Coverage of Graham at Outperform",
+     "url": "https://www.nasdaq.com/articles/william-blair-initiates-coverage-graham-outperform",
+     "date": "2026-11-09",
+     "publisher": "Fintel"
+    },
+    {
+     "title": "What Graham (GHM) Said on Its Q2 Earnings Call",
+     "url": "https://www.nasdaq.com/articles/what-graham-ghm-said-its-q2-earnings-call",
+     "date": "2026-11-07",
+     "publisher": "MarketBeat"
+    },
+    {
+     "title": "Graham Corp (GHM) Q2 2027 Earnings Call Transcript",
+     "url": "https://www.nasdaq.com/articles/graham-corp-ghm-q2-2027-earnings-call-transcript",
+     "date": "2026-11-05",
+     "publisher": "The Motley Fool"
+    }
+   ]
+  },
+  "filings": [
+   {
+    "form": "8-K",
+    "filingDate": "2026-12-08",
+    "itemsKo": [
+     "Reg FD 공시",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/716314/000119312526490245/d166725d8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-11-23",
+    "itemsKo": [
+     "Reg FD 공시",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/716314/000119312526471087/d105877d8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-11-05",
+    "itemsKo": [
+     "실적 발표",
+     "Reg FD 공시",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/716314/000119312526448436/d893234d8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-08-27",
+    "itemsKo": [
+     "주주총회 표결"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/716314/000119312526369611/d131891d8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-08-06",
+    "itemsKo": [
+     "실적 발표",
+     "Reg FD 공시",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/716314/000119312526336614/d28324d8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-06-18",
+    "itemsKo": [
+     "Reg FD 공시",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/716314/000119312526274996/d154066d8k.htm"
+   }
+  ],
+  "krReports": {
+   "total": 0,
+   "reports": []
+  }
+ },
+ "detailNote": null,
+ "reportPdfs": [],
+ "cnbc": null,
+ "kis": {
+  "ticker": "GHM",
+  "fetchedAt": "2026-12-22",
+  "source": "한국투자증권 Open API",
+  "per": 72.9,
+  "pbr": 4.99,
+  "eps": 1.16,
+  "bps": 16.89,
+  "shares": 11738000,
+  "marketCapM": 989,
+  "high52": 125.82,
+  "high52Date": "2026-06-30",
+  "low52": 60.36,
+  "low52Date": "2025-12-19",
+  "last": 84.24,
+  "prevClose": 78.21,
+  "nameKo": "그레이엄",
+  "nameEn": "GRAHAM CORP",
+  "listedOn": null,
+  "exchange": "뉴욕거래소",
+  "listedShares": 11738000
+ },
+ "estimates": {
+  "ticker": "GHM",
+  "url": "https://finance.yahoo.com/quote/GHM/analysis/",
+  "fetchedAt": "2026-12-22",
+  "source": "Yahoo Finance",
+  "periods": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "eps": 0.43,
+    "epsLow": 0.41,
+    "epsHigh": 0.44,
+    "epsYearAgo": 0.31,
+    "epsAnalysts": 3,
+    "epsGrowth": 38,
+    "epsCur": "USD",
+    "rev": 68150000,
+    "revAnalysts": 4,
+    "revYearAgo": 56701000,
+    "revGrowth": 20.2,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "eps": 0.56,
+    "epsLow": 0.45,
+    "epsHigh": 0.65,
+    "epsYearAgo": 0.33,
+    "epsAnalysts": 3,
+    "epsGrowth": 68.7,
+    "epsCur": "USD",
+    "rev": 84550000,
+    "revAnalysts": 4,
+    "revYearAgo": 67078000,
+    "revGrowth": 26,
+    "revCur": "USD"
+   },
+   {
+    "period": "0y",
+    "endDate": "2027-03-31",
+    "eps": 2,
+    "epsLow": 1.89,
+    "epsHigh": 2.1,
+    "epsYearAgo": 1.4,
+    "epsAnalysts": 3,
+    "epsGrowth": 43,
+    "epsCur": "USD",
+    "rev": 294007800,
+    "revAnalysts": 4,
+    "revYearAgo": 245293000,
+    "revGrowth": 19.9,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1y",
+    "endDate": "2028-03-31",
+    "eps": 2.39,
+    "epsLow": 2.32,
+    "epsHigh": 2.46,
+    "epsYearAgo": 2,
+    "epsAnalysts": 2,
+    "epsGrowth": 19.5,
+    "epsCur": "USD",
+    "rev": 334826700,
+    "revAnalysts": 4,
+    "revYearAgo": 294007800,
+    "revGrowth": 13.9,
+    "revCur": "USD"
+   }
+  ],
+  "changes": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "cur": "USD",
+    "now": 0.43,
+    "d7": 0,
+    "d30": 15.1,
+    "d90": 18,
+    "ago90": 0.36,
+    "up7": 2,
+    "up30": 2,
+    "down7": 0,
+    "down30": 1
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "cur": "USD",
+    "now": 0.56,
+    "d7": 0,
+    "d30": 2.8,
+    "d90": 3.6,
+    "ago90": 0.54,
+    "up7": 2,
+    "up30": 0,
+    "down7": 0,
+    "down30": 3
+   },
+   {
+    "period": "0y",
+    "endDate": "2027-03-31",
+    "cur": "USD",
+    "now": 2,
+    "d7": -2.6,
+    "d30": 10.8,
+    "d90": 11.5,
+    "ago90": 1.8,
+    "up7": 0,
+    "up30": 2,
+    "down7": 1,
+    "down30": 0
+   },
+   {
+    "period": "+1y",
+    "endDate": "2028-03-31",
+    "cur": "USD",
+    "now": 2.39,
+    "d7": 0,
+    "d30": 5.1,
+    "d90": 5.6,
+    "ago90": 2.27,
+    "up7": 2,
+    "up30": 3,
+    "down7": 0,
+    "down30": 1
+   }
+  ],
+  "surprises": [
+   {
+    "quarter": "2026-09-30",
+    "actual": 0.52,
+    "estimate": 0.43,
+    "surprisePct": 21.3,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-06-30",
+    "actual": 0.49,
+    "estimate": 0.37,
+    "surprisePct": 32.4,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-03-31",
+    "actual": 0.33,
+    "estimate": 0.3,
+    "surprisePct": 10.9,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2025-12-31",
+    "actual": 0.31,
+    "estimate": 0.18,
+    "surprisePct": 69.1,
+    "cur": "USD"
+   }
+  ],
+  "beats": 4,
+  "ratings": {
+   "upgrades": 0,
+   "downgrades": 1,
+   "initiations": 2,
+   "ptRaised": 0,
+   "ptLowered": 3,
+   "total": 5,
+   "recent": [
+    {
+     "date": "2026-12-02",
+     "firm": "JP Morgan",
+     "action": "down",
+     "from": "Overweight",
+     "to": "Neutral",
+     "ptAction": "Lowers",
+     "pt": 90,
+     "ptPrior": 100
+    },
+    {
+     "date": "2026-11-09",
+     "firm": "William Blair",
+     "action": "init",
+     "from": null,
+     "to": "Outperform",
+     "ptAction": null,
+     "pt": null,
+     "ptPrior": null
+    },
+    {
+     "date": "2026-11-07",
+     "firm": "JP Morgan",
+     "action": "main",
+     "from": "Overweight",
+     "to": "Overweight",
+     "ptAction": "Lowers",
+     "pt": 100,
+     "ptPrior": 120
+    },
+    {
+     "date": "2026-10-08",
+     "firm": "Oppenheimer",
+     "action": "main",
+     "from": "Outperform",
+     "to": "Outperform",
+     "ptAction": "Lowers",
+     "pt": 115,
+     "ptPrior": 130
+    },
+    {
+     "date": "2026-10-02",
+     "firm": "JP Morgan",
+     "action": "init",
+     "from": null,
+     "to": "Overweight",
+     "ptAction": "Announces",
+     "pt": 120,
+     "ptPrior": null
+    }
+   ]
+  },
+  "nextEarnings": {
+   "date": "2027-02-05",
+   "upcoming": true,
+   "estimated": true
+  }
+ },
+ "chart": {
+  "lastBar": "2026-12-21",
+  "numbers": {
+   "price": 82.61,
+   "ma20": 78.31,
+   "ma50": 76.15,
+   "ma150": 91.84,
+   "distMA50": 8.48,
+   "periodHigh": 125.82,
+   "pullbackFromHigh": -34.34,
+   "volRatio20": 1.64,
+   "dryUpRatio": 1.13
+  },
+  "last10": [
+   {
+    "d": "2026-12-08",
+    "o": 79.54,
+    "h": 79.54,
+    "l": 76.6,
+    "c": 79.45,
+    "v": 89900,
+    "clsPos": 97,
+    "gapPct": 2.07
+   },
+   {
+    "d": "2026-12-09",
+    "o": 80,
+    "h": 81.49,
+    "l": 79.06,
+    "c": 81.31,
+    "v": 74000,
+    "clsPos": 93,
+    "gapPct": 0.69
+   },
+   {
+    "d": "2026-12-10",
+    "o": 79.89,
+    "h": 79.99,
+    "l": 75.76,
+    "c": 76.1,
+    "v": 114200,
+    "clsPos": 8,
+    "gapPct": -1.75
+   },
+   {
+    "d": "2026-12-11",
+    "o": 76.44,
+    "h": 77.59,
+    "l": 75.52,
+    "c": 76.72,
+    "v": 113300,
+    "clsPos": 58,
+    "gapPct": 0.45
+   },
+   {
+    "d": "2026-12-14",
+    "o": 76.69,
+    "h": 79,
+    "l": 76.01,
+    "c": 76.13,
+    "v": 86900,
+    "clsPos": 4,
+    "gapPct": -0.04
+   },
+   {
+    "d": "2026-12-15",
+    "o": 76.79,
+    "h": 77.77,
+    "l": 75.01,
+    "c": 75.2,
+    "v": 49700,
+    "clsPos": 7,
+    "gapPct": 0.87
+   },
+   {
+    "d": "2026-12-16",
+    "o": 77.42,
+    "h": 77.46,
+    "l": 74.31,
+    "c": 76.27,
+    "v": 79400,
+    "clsPos": 62,
+    "gapPct": 2.95
+   },
+   {
+    "d": "2026-12-17",
+    "o": 77.94,
+    "h": 78.8,
+    "l": 76.53,
+    "c": 78.46,
+    "v": 83200,
+    "clsPos": 85,
+    "gapPct": 2.19
+   },
+   {
+    "d": "2026-12-18",
+    "o": 77.44,
+    "h": 79.77,
+    "l": 76.61,
+    "c": 78.21,
+    "v": 217300,
+    "clsPos": 51,
+    "gapPct": -1.3
+   },
+   {
+    "d": "2026-12-21",
+    "o": 79.2,
+    "h": 82.7,
+    "l": 77.45,
+    "c": 82.61,
+    "v": 174734,
+    "clsPos": 98,
+    "gapPct": 1.27
+   }
+  ],
+  "png3m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/GHM-3m.png",
+  "png6m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/GHM-6m.png"
+ },
+ "market": {
+  "verdict": "red",
+  "ko": "🔴 10일선이 20일선 아래 4일째(2026-12-15부터) — 새로 사지 않고, 들고 있는 것도 정리 검토",
+  "finraKo": "🟢 빚내서 산 주식(마진부채)이 1년 전보다 +12.1% — 정상 범위",
+  "finraLevel": "normal"
+ },
+ "nDeep": null
+}

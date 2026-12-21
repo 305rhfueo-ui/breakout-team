@@ -1,75 +1,75 @@
 {
  "ticker": "TWST",
- "date": "2026-12-19",
- "session": "2026-12-18",
+ "date": "2026-12-22",
+ "session": "2026-12-21",
  "source": "list",
  "plan": {
   "ticker": "TWST",
   "name": "트위스트 바이오사이언스",
   "sector": "Healthcare",
   "industry": "Diagnostics & Research",
-  "price": 130.3800048828125,
+  "price": 139.02999877929688,
   "grade": "C",
   "state": "pre",
   "pivot": 178.53,
-  "stop": 168.29,
-  "distToPivotPct": -26.97,
-  "distToPivotAdr": -3.43,
-  "riskPerSharePct": 5.74,
-  "adrPct": 7.86,
-  "extensionAdr": 1.98,
+  "stop": 167.44,
+  "distToPivotPct": -22.13,
+  "distToPivotAdr": -2.77,
+  "riskPerSharePct": 6.21,
+  "adrPct": 7.98,
+  "extensionAdr": 2.34,
   "breakDate": null,
   "metrics": {
-   "baseBars": 37,
-   "baseWeeks": 7.4,
+   "baseBars": 38,
+   "baseWeeks": 7.6,
    "depthPct": 47.5,
    "priorMovePct": 121.5,
    "higherLows": 0,
-   "contraction": 1.05,
-   "closeRange10Adr": 3.1,
-   "surf10": 1.98,
-   "surf20": 1.89,
-   "slope20": 0.53,
+   "contraction": 1.18,
+   "closeRange10Adr": 3.7,
+   "surf10": 2.34,
+   "surf20": 2.36,
+   "slope20": 2.76,
    "baseLow": 93.68,
    "lastSwingLow": 94.78
   },
   "reasons": [
    "선행 상승 +122%",
-   "베이스 7.4주",
+   "베이스 7.6주",
    "✗ 깊이 47.5%",
    "✗ 저점 상승 0회",
-   "✗ 진폭 1.05배 · 10일 종가폭 3.1 ADR",
-   "✗ 10일선 +2 ADR · 20일선 +1.9 ADR",
-   "20일선 기울기 +0.53%"
+   "✗ 진폭 1.18배 · 10일 종가폭 3.7 ADR",
+   "✗ 10일선 +2.3 ADR · 20일선 +2.4 ADR",
+   "20일선 기울기 +2.76%"
   ],
   "earnings": null
  },
  "site": {
   "rs": {
    "m1": {
-    "v": 0.11712760245857998,
-    "pct": 92.380522993688
+    "v": 0.23133486247360696,
+    "pct": 95.98737601442741
    },
    "m3": {
-    "v": -0.20624994711178124,
-    "pct": 6.357078449053201
+    "v": -0.15023168762947928,
+    "pct": 9.422903516681695
    },
    "m6": {
-    "v": 0.34578307480705567,
-    "pct": 87.15058611361587
+    "v": 0.4237929260185562,
+    "pct": 93.0117222723174
    }
   },
-  "ret1m": 16.81,
-  "ret3m": -29.15,
-  "ret6m": 26.73,
-  "marketCap": "7.90B",
-  "volx": 2.18,
-  "volSurgeWk": 0.99,
-  "high52": 59.34,
+  "ret1m": 34.56,
+  "ret3m": -23.96,
+  "ret6m": 35.97,
+  "marketCap": "8.89B",
+  "volx": 2.08,
+  "volSurgeWk": 1.51,
+  "high52": 63.28,
   "newHigh52": false,
-  "adr": 7.86,
-  "div50": 2.91,
-  "div200": 29.4,
+  "adr": 7.98,
+  "div50": 10.1,
+  "div200": 37.36,
   "targetStatus": false,
   "saleCy": 21.07,
   "saleNy": 18.3,
@@ -115,7 +115,7 @@
  },
  "eye": null,
  "detail": {
-  "fetchedAt": "2026-12-19",
+  "fetchedAt": "2026-12-22",
   "nameKo": "트위스트 바이오사이언스",
   "nameEn": "TWIST BIOSCIENCE CORPORATION",
   "financials": {
@@ -302,20 +302,20 @@
  ],
  "kis": {
   "ticker": "TWST",
-  "fetchedAt": "2026-12-19",
+  "fetchedAt": "2026-12-22",
   "source": "한국투자증권 Open API",
-  "per": 62.87,
-  "pbr": 10.04,
+  "per": 66.06,
+  "pbr": 10.55,
   "eps": 2.09,
   "bps": 13.1,
   "shares": 68178700,
-  "marketCapM": 8961,
+  "marketCapM": 9416,
   "high52": 219.7126,
   "high52Date": "2026-10-06",
-  "low52": 30.61,
-  "low52Date": "2025-12-17",
-  "last": 131.43,
-  "prevClose": 122.3,
+  "low52": 31,
+  "low52Date": "2025-12-31",
+  "last": 138.1119,
+  "prevClose": 130.38,
   "nameKo": "트위스트 바이오사이언스",
   "nameEn": "TWIST BIOSCIENCE CORPORATION",
   "listedOn": "2018-10-30",
@@ -325,7 +325,7 @@
  "estimates": {
   "ticker": "TWST",
   "url": "https://finance.yahoo.com/quote/TWST/analysis/",
-  "fetchedAt": "2026-12-19",
+  "fetchedAt": "2026-12-22",
   "source": "Yahoo Finance",
   "periods": [
    {
@@ -599,29 +599,19 @@
   }
  },
  "chart": {
-  "lastBar": "2026-12-18",
+  "lastBar": "2026-12-21",
   "numbers": {
-   "price": 130.38,
-   "ma20": 111.02,
-   "ma50": 126.69,
-   "ma150": 116.94,
-   "distMA50": 2.91,
+   "price": 139.03,
+   "ma20": 112.8,
+   "ma50": 126.28,
+   "ma150": 117.54,
+   "distMA50": 10.1,
    "periodHigh": 219.71,
-   "pullbackFromHigh": -40.66,
-   "volRatio20": 1.82,
-   "dryUpRatio": 1.12
+   "pullbackFromHigh": -36.72,
+   "volRatio20": 1.67,
+   "dryUpRatio": 1.23
   },
   "last10": [
-   {
-    "d": "2026-12-07",
-    "o": 105.37,
-    "h": 108.94,
-    "l": 104,
-    "c": 108.77,
-    "v": 1279100,
-    "clsPos": 97,
-    "gapPct": -4.28
-   },
    {
     "d": "2026-12-08",
     "o": 109.98,
@@ -706,11 +696,21 @@
     "d": "2026-12-18",
     "o": 122.81,
     "h": 131.5,
-    "l": 122.81,
+    "l": 122.38,
     "c": 130.38,
-    "v": 4252246,
-    "clsPos": 87,
+    "v": 4253000,
+    "clsPos": 88,
     "gapPct": 0.42
+   },
+   {
+    "d": "2026-12-21",
+    "o": 139.05,
+    "h": 144.89,
+    "l": 132.39,
+    "c": 139.03,
+    "v": 3955723,
+    "clsPos": 53,
+    "gapPct": 6.65
    }
   ],
   "png3m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/TWST-3m.png",
@@ -718,7 +718,7 @@
  },
  "market": {
   "verdict": "red",
-  "ko": "🔴 10일선이 20일선 아래 3일째(2026-12-15부터) — 새로 사지 않고, 들고 있는 것도 정리 검토",
+  "ko": "🔴 10일선이 20일선 아래 4일째(2026-12-15부터) — 새로 사지 않고, 들고 있는 것도 정리 검토",
   "finraKo": "🟢 빚내서 산 주식(마진부채)이 1년 전보다 +12.1% — 정상 범위",
   "finraLevel": "normal"
  },

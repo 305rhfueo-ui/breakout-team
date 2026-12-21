@@ -511,8 +511,317 @@ window.TEAM1_DATA = {
     "note": ""
   },
   "news": {
-    "llm": false,
-    "digest": [],
-    "note": "LLM 뉴스 리서치 미실행 — start breakout 으로 실행하세요"
+    "llm": true,
+    "date": "2026-12-22",
+    "team": 1,
+    "digest": [
+      {
+        "headline": "미 하원, AI 칩 수출규제 법안 통과",
+        "easy": "미 하원이 최고 성능 AI 칩의 적성국 수출을 금지하는 법안을 통과시켜 트럼프 대통령 서명만 남았다. 10월 말 Nvidia CEO와 중국 스파이 의혹 인물의 관계가 드러난 사건이 입법에 불을 붙였다. 지금까지 행정명령이던 금지 조치가 법으로 굳어지면 정권이 바뀌어도 쉽게 풀리지 않는다. 중국·이란·쿠바·북한이 대상이다.",
+        "whyMatters": "반도체 업종, 특히 Nvidia처럼 해외 매출 비중이 큰 AI 칩 회사에는 판매처가 줄어드는 악재다. 미중 무역 휴전에 금이 갈 수 있어 중국 매출이 큰 반도체 장비 업종도 함께 흔들릴 수 있다.",
+        "impact": "down",
+        "sources": [
+          {
+            "title": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
+            "publisher": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
+            "date": "2026-12-21",
+            "quote": "The AI Overwatch Act would codify Trump's bans on exporting the most powerful AI chips to U.S. adversaries, including China, Iran, Cuba and North Korea. … It was revealed in late October that the Nvidia CEO had an affair with Alice Huang, a suspected Chinese spy and former executive at Megaspeed, a Singapore-based company under investigation for diverting chips to China.",
+            "verified": "ok",
+            "httpStatus": 200
+          },
+          {
+            "title": "Washington moves to curb foreign access to AI chips. What it means for Nvidia and the U.S.-China trade truce.",
+            "publisher": "MarketWatch",
+            "url": "https://www.marketwatch.com/story/washingtons-on-track-to-curb-foreign-access-to-ai-chips-what-it-means-for-nvidia-and-the-u-s-china-trade-truce-a449ba26?mod=mw_rss_topstories",
+            "date": "2026-12-21",
+            "quote": "Washington moves to curb foreign access to AI chips. What it means for Nvidia and the U.S.-China trade truce.",
+            "verified": "unverified",
+            "httpStatus": 401
+          },
+          {
+            "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+            "publisher": "BBC Business",
+            "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+            "date": "2026-12-21",
+            "quote": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+            "verified": "ok",
+            "httpStatus": 200
+          }
+        ]
+      },
+      {
+        "headline": "10년 만기 국채금리가 다시 5%를 넘었다",
+        "easy": "미국 10년 만기 국채금리가 연 5% 위로 올라섰다. 주식시장이 11월과 12월 초 급락에서 반등하자 투자자들이 채권을 팔고 주식으로 옮겨 간 탓이다. 뉴욕 연은 윌리엄스 총재는 AI 설비투자가 앞으로 몇 년간 물가 압력을 키워 금리를 더 높일 수 있다고 말했다. 금리가 오르면 먼 미래 이익을 당겨 평가받던 성장주의 현재 가치가 깎인다.",
+        "whyMatters": "이익이 아직 적고 기대만 큰 기술·소프트웨어 업종과 배당을 보고 사는 유틸리티·부동산 업종에 특히 불리하다. 반대로 은행 등 금융 업종은 예대마진 측면에서 덜 불리하다.",
+        "impact": "down",
+        "sources": [
+          {
+            "title": "10-year Treasury yield retakes 5%. Here's why it's rising before the holidays",
+            "publisher": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html",
+            "date": "2026-12-21",
+            "quote": "Investors have recently been moving out of bonds as the stock market has staged a comeback from steep losses in November and early December. … New York Federal Reserve President John Williams told CNBC on Friday that he believes that capital spending tied to artificial intelligence could 'lead to more inflationary pressures over the next couple of years' and likely spell higher interest rates.",
+            "verified": "ok",
+            "httpStatus": 200
+          }
+        ]
+      },
+      {
+        "headline": "Anthropic 시총, 하루 만에 2조 달러 아래로",
+        "easy": "Anthropic 주가가 상장 이후 가장 큰 폭으로 떨어져 시가총액 2조 달러 선이 무너졌다. 바로 전 거래일에 2조 달러를 처음 넘었고 나스닥100 지수 편입까지 확정됐지만 주가를 떠받치지 못했다. 보통 지수 편입은 지수를 따라 사는 자금이 들어와 호재로 보는데 이번엔 통하지 않았다. 하락의 구체적 이유는 기사에 나오지 않았다.",
+        "whyMatters": "AI 대장주 한 종목의 급락은 소프트웨어·인터넷 업종 전반의 투자심리에 부담이다. 호재에도 주가가 못 오르면 그 업종의 기대가 이미 가격에 다 들어갔다는 신호로 읽힌다.",
+        "impact": "down",
+        "sources": [
+          {
+            "title": "Anthropic falls below the $2 trillion market-cap mark just one session after hitting the milestone",
+            "publisher": "MarketWatch",
+            "url": "https://www.marketwatch.com/story/anthropics-stock-heads-for-worst-day-since-ipo-as-nasdaq-100-inclusion-fails-to-provide-a-lift-3a2d2f85?mod=mw_rss_topstories",
+            "date": "2026-12-21",
+            "quote": "Anthropic falls below the $2 trillion market-cap mark just one session after hitting the milestone",
+            "verified": "unverified",
+            "httpStatus": 401
+          }
+        ]
+      },
+      {
+        "headline": "알파벳, 잇단 AI 출시로 주가에 힘",
+        "easy": "Alphabet 주가가 연이은 AI 서비스 출시 덕에 오랜만에 올랐다. 그동안 AI 경쟁에서 밀린다는 평가로 눌려 있었는데, 신제품을 빠르게 내놓으며 그 걱정이 일부 걷혔다. 어떤 서비스를 얼마나 내놨는지 구체적인 내용은 기사 제목 외에 확인되지 않았다.",
+        "whyMatters": "인터넷 플랫폼·광고 업종에는 긍정적이고, 같은 AI 검색·비서 시장을 두고 겨루는 소프트웨어 업종에는 경쟁 압력이다. 클라우드 수요가 늘면 데이터센터 관련 산업재 업종에도 온기가 간다.",
+        "impact": "up",
+        "sources": [
+          {
+            "title": "Alphabet's stock gets a much-needed jolt from rapid-fire AI launches",
+            "publisher": "MarketWatch",
+            "url": "https://www.marketwatch.com/story/alphabets-stock-gets-a-much-needed-jolt-from-rapid-fire-ai-launches-e8eedc5c?mod=mw_rss_topstories",
+            "date": "2026-12-21",
+            "quote": "Alphabet's stock gets a much-needed jolt from rapid-fire AI launches",
+            "verified": "unverified",
+            "httpStatus": 401
+          }
+        ]
+      },
+      {
+        "headline": "OpenAI, 기업 전용 프로그램 'Voyager' 공개",
+        "easy": "OpenAI가 일부 기업과 연구자에게만 일반에 공개되지 않은 고급 AI 기능을 쓰게 해 주는 Voyager 프로그램을 시작했다. 기업 고객을 먼저 묶어 두려는 움직임으로 보인다. 선별된 곳만 쓸 수 있어 당장 매출보다는 기업용 AI 경쟁 구도에 영향을 준다.",
+        "whyMatters": "고급 AI를 먼저 받는 쪽에 유리해 소프트웨어·기업용 IT 서비스 업종 안에서 격차가 벌어진다. 연산 수요가 늘면 데이터센터·전력 설비 쪽 산업재 업종에도 수혜가 이어진다.",
+        "impact": "up",
+        "sources": [
+          {
+            "title": "OpenAI launches Voyager, bringing advanced models and capabilities to select companies",
+            "publisher": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/21/openai-launches-voyager-program-select-companies-researchers.html",
+            "date": "2026-12-21",
+            "quote": "a program that will give select companies and researchers access to advanced AI capabilities that are not broadly available",
+            "verified": "ok",
+            "httpStatus": 200
+          }
+        ]
+      },
+      {
+        "headline": "AST SpaceMobile, 대형 통신사 호재로 급등",
+        "easy": "AST SpaceMobile 주가가 미국 최대 통신사들로부터 큰 호재를 받았다. 위성으로 일반 휴대폰에 직접 신호를 보내는 사업이라 통신사와의 제휴가 매출로 바로 이어지는 구조다. 계약의 금액과 조건은 기사 제목 외에 확인되지 않았다.",
+        "whyMatters": "위성통신·우주 관련 통신서비스 업종에 좋은 소식이고, 같은 시장을 노리는 경쟁 위성업체에는 불리하다. 다만 아직 이익이 적은 종목이라 금리가 오르면 변동성이 크다.",
+        "impact": "up",
+        "sources": [
+          {
+            "title": "AST SpaceMobile's stock just got a huge boost from America's biggest wireless carriers",
+            "publisher": "MarketWatch",
+            "url": "https://www.marketwatch.com/story/ast-spacemobiles-stock-just-got-a-huge-boost-from-americas-biggest-wireless-carriers-84d64701?mod=mw_rss_topstories",
+            "date": "2026-12-21",
+            "quote": "AST SpaceMobile's stock just got a huge boost from America's biggest wireless carriers",
+            "verified": "unverified",
+            "httpStatus": 401
+          }
+        ]
+      }
+    ],
+    "marketNarrative": "지금은 새로 사기 좋은 때가 아니라 기다릴 때다. QQQ는 677.99로 마감해 가격 자체는 올라왔지만, 단기 흐름을 보는 10일선이 중기선인 20일선 아래로 내려간 지 나흘째라 반등의 힘이 아직 확인되지 않았다. 오늘 소식은 방향이 엇갈린다 — Alphabet·OpenAI·AST SpaceMobile처럼 AI와 통신 쪽 개별 호재가 나왔지만, AI 칩 수출규제 입법과 10년 만기 국채금리 5% 재돌파는 시장 전체를 누르는 쪽이다. 빚내서 산 주식(마진부채)은 1년 전보다 12.1% 늘어 아직 과열 구간은 아니지만, 금리가 더 오르면 빚을 쓴 자금부터 빠져나간다. 이번 주는 거래가 한산한 연말이라 움직임이 과장되기 쉬우니, 단기선이 다시 중기선 위로 올라서는지와 국채금리가 5% 위에 머무는지를 먼저 확인하면 된다.",
+    "keyRisks": [
+      "금리 상승: 10년 만기 국채금리가 5% 위에 머물면 이익보다 기대가 큰 기술주의 현재 가치가 계속 깎인다.",
+      "AI발 물가 압력: 연준 인사가 AI 설비투자가 물가를 자극할 수 있다고 공개 언급해 금리 인하 기대가 뒤로 밀릴 수 있다.",
+      "미중 마찰: AI 칩 수출규제가 법으로 굳어지면 중국의 맞대응이 나올 수 있고, 반도체·반도체 장비 업종이 먼저 맞는다.",
+      "기술주 쏠림: 주도 종목의 46%가 기술 업종이라 AI 관련 악재 하나에 포트폴리오 전체가 같이 흔들린다."
+    ],
+    "easySummary": [
+      "QQQ는 반등했지만 단기선이 중기선 아래에 머물러, 새로 사기보다 확인이 필요한 구간이다.",
+      "미 하원이 AI 칩 수출규제 법안을 통과시켜 반도체 업종에는 판매처가 줄어드는 악재가 생겼다.",
+      "10년 만기 국채금리가 다시 5%를 넘어 기대만 큰 성장주에 부담이 커졌다."
+    ],
+    "candidateCount": 22,
+    "verified": {
+      "checked": 122,
+      "ok": 138,
+      "unverified": 85,
+      "dead": 0,
+      "stripped": 7,
+      "removed": [
+        {
+          "reason": "중복",
+          "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html"
+        },
+        {
+          "reason": "중복",
+          "url": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html"
+        }
+      ],
+      "numberCut": 24,
+      "numberCuts": [
+        {
+          "sentence": "2026년 10월 마감 분기 매출이 4.13억 달러로 1년 전보다 64% 늘어 사상 최대였다.",
+          "missing": [
+            "64"
+          ]
+        },
+        {
+          "sentence": "1개월 반등이 크지만 6개월 기준으로는 50% 하락 상태다.",
+          "missing": [
+            "50"
+          ]
+        },
+        {
+          "sentence": "주가는 6월 25일 고점 251달러에서 약 36% 낮다.",
+          "missing": [
+            "36"
+          ]
+        },
+        {
+          "sentence": "주가는 3개월 전보다 35% 낮고 52주 고점 대비 크게 내려와 있어, 최근 반등은 낙폭의 일부를 되돌린 수준이다.",
+          "missing": [
+            "35"
+          ]
+        },
+        {
+          "sentence": "HSBC가 12월 16일 GM을 매수로 올리고 목표주가를 $75에서 $105로 높였다.",
+          "missing": [
+            "75",
+            "105"
+          ]
+        },
+        {
+          "sentence": "올해 데이터 수주는 5억 5천만 달러를 넘었다.",
+          "missing": [
+            "5억 5"
+          ]
+        },
+        {
+          "sentence": "이후 저점 대비 약 34% 올랐다.",
+          "missing": [
+            "34"
+          ]
+        },
+        {
+          "sentence": "주가는 올해 1월 고점(181.76달러)보다 아직 낮다.",
+          "missing": [
+            "181.76"
+          ]
+        },
+        {
+          "sentence": "분기 영업적자가 2,441만 달러로 아직 흑자가 아니다.",
+          "missing": [
+            "2,441만 달러"
+          ]
+        },
+        {
+          "sentence": "주가가 이미 올라 시가총액이 약 94억 달러인 만큼 적자 축소가 멈추면 부담이 된다.",
+          "missing": [
+            "94억 달러"
+          ]
+        },
+        {
+          "sentence": "영업이익은 7,745만 달러로 1년 전의 약 7.7배다.",
+          "missing": [
+            "7.7"
+          ]
+        },
+        {
+          "sentence": "현재가 206.7달러는 8월 12일 고점 247.7달러보다 낮고, 6개월 수익률은 -9.6%다.",
+          "missing": [
+            "9.6"
+          ]
+        },
+        {
+          "sentence": "1~3월 적자(세전 -3.4억 달러)에서 벗어난 흐름이다.",
+          "missing": [
+            "3.4억 달러"
+          ]
+        },
+        {
+          "sentence": "주가수익비율이 약 111배로 높고, 52주 고점(176달러) 대비로는 아직 17% 아래다.",
+          "missing": [
+            "17"
+          ]
+        },
+        {
+          "sentence": "2026년 3분기 매출이 3.4억 달러로 1년 전보다 64% 늘었고, 영업이익은 1.1억 달러 흑자(영업이익률 33.7%)로 올라섰다.",
+          "missing": [
+            "1.1억 달러"
+          ]
+        },
+        {
+          "sentence": "주당순이익이 0.02달러인데 주가수익비율(PER)이 7,000배를 넘는다.",
+          "missing": [
+            "7,000"
+          ]
+        },
+        {
+          "sentence": "12월 7일 Susquehanna가 투자의견을 중립에서 긍정으로 올리고 목표가를 103달러에서 135달러로 높였다.",
+          "missing": [
+            "103",
+            "135"
+          ]
+        },
+        {
+          "sentence": "1분기 EBITDA 적자와 일시 비용으로 수익성이 나빴다가 3분기에 영업이익률 -13.8%까지 개선됐다.",
+          "missing": [
+            "13.8"
+          ]
+        },
+        {
+          "sentence": "그레이엄이 Hauschild Group 인수와 2027 회계연도 전망 수정을 2026-12-08에 발표했다.",
+          "missing": [
+            "12",
+            "08"
+          ]
+        },
+        {
+          "sentence": "Hauschild 인수가 2026-11-24 처음 알려졌다.",
+          "missing": [
+            "11",
+            "24"
+          ]
+        },
+        {
+          "sentence": "William Blair가 2026-11-09 Outperform으로 분석을 시작했다.",
+          "missing": [
+            "11",
+            "09"
+          ]
+        },
+        {
+          "sentence": "JP Morgan이 2026-12-02 의견을 Overweight에서 Neutral로 낮췄다.",
+          "missing": [
+            "12",
+            "02"
+          ]
+        },
+        {
+          "sentence": "회사가 2026-12-08 인수와 함께 2027 회계연도 전망을 수정했다.",
+          "missing": [
+            "12",
+            "08"
+          ]
+        },
+        {
+          "sentence": "JP Morgan이 2026-12-02 의견을 중립으로 낮추고 목표가를 100달러에서 90달러로 내렸다.",
+          "missing": [
+            "12",
+            "02"
+          ]
+        }
+      ]
+    },
+    "reusedFrom": null,
+    "researchedOn": "2026-12-22"
   }
 };

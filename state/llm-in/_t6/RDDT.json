@@ -1,87 +1,87 @@
 {
  "ticker": "RDDT",
- "date": "2026-12-19",
- "session": "2026-12-18",
+ "date": "2026-12-22",
+ "session": "2026-12-21",
  "source": "list",
  "plan": {
   "ticker": "RDDT",
   "name": "레딧",
   "sector": "Communication Services",
   "industry": "Internet Content & Information",
-  "price": 107.83999633789062,
+  "price": 113.44000244140625,
   "grade": "C",
   "state": "pre",
-  "pivot": 149.5,
-  "stop": 143.82,
-  "distToPivotPct": -27.87,
-  "distToPivotAdr": -5.29,
-  "riskPerSharePct": 3.8,
-  "adrPct": 5.27,
-  "extensionAdr": 1.83,
+  "pivot": 144.55,
+  "stop": 138.83,
+  "distToPivotPct": -21.52,
+  "distToPivotAdr": -4.27,
+  "riskPerSharePct": 3.96,
+  "adrPct": 5.04,
+  "extensionAdr": 2.5,
   "breakDate": null,
   "metrics": {
    "baseBars": 39,
    "baseWeeks": 7.8,
-   "depthPct": 43.4,
-   "priorMovePct": 10.6,
+   "depthPct": 41.5,
+   "priorMovePct": 8.4,
    "higherLows": 0,
    "contraction": 1.08,
-   "closeRange10Adr": 2.5,
-   "surf10": 1.83,
-   "surf20": 2.17,
-   "slope20": 1.41,
+   "closeRange10Adr": 3.5,
+   "surf10": 2.5,
+   "surf20": 2.89,
+   "slope20": 3.14,
    "baseLow": 84.6,
    "lastSwingLow": 88.45
   },
   "reasons": [
-   "✗ 선행 상승 +11%",
+   "✗ 선행 상승 +8%",
    "베이스 7.8주",
-   "✗ 깊이 43.4%",
+   "✗ 깊이 41.5%",
    "✗ 저점 상승 0회",
-   "✗ 진폭 1.08배 · 10일 종가폭 2.5 ADR",
-   "✗ 10일선 +1.8 ADR · 20일선 +2.2 ADR",
-   "20일선 기울기 +1.41%"
+   "✗ 진폭 1.08배 · 10일 종가폭 3.5 ADR",
+   "✗ 10일선 +2.5 ADR · 20일선 +2.9 ADR",
+   "20일선 기울기 +3.14%"
   ],
   "earnings": null
  },
  "site": {
   "rs": {
    "m1": {
-    "v": 0.1488793299360712,
-    "pct": 94.27412082957619
+    "v": 0.21513655917042301,
+    "pct": 95.26600541027953
    },
    "m3": {
-    "v": -0.20859258956119242,
-    "pct": 6.176735798016231
+    "v": -0.15359061534877375,
+    "pct": 9.062218214607755
    },
    "m6": {
-    "v": -0.3002490133334923,
-    "pct": 7.078449053201082
+    "v": -0.362289039761939,
+    "pct": 3.651938683498648
    }
   },
-  "ret1m": 19.98,
-  "ret3m": -29.39,
-  "ret6m": -37.87,
-  "marketCap": "18.89B",
-  "volx": 3.22,
-  "volSurgeWk": 3.15,
-  "high52": 40.93,
+  "ret1m": 32.94,
+  "ret3m": -24.29,
+  "ret6m": -42.64,
+  "marketCap": "20.82B",
+  "volx": 1.48,
+  "volSurgeWk": 0.95,
+  "high52": 43.05,
   "newHigh52": false,
-  "adr": 5.27,
-  "div50": -3.57,
-  "div200": -26.76,
+  "adr": 5.04,
+  "div50": 2.29,
+  "div200": -22.89,
   "targetStatus": false,
-  "saleCy": 53.64,
-  "saleNy": 27.47,
-  "epsCy": 109.91,
-  "epsNy": 22.19,
-  "cyTrend": 0.06,
-  "nyTrend": -1.53,
+  "saleCy": 53.8,
+  "saleNy": 27.33,
+  "epsCy": 109.51,
+  "epsNy": 22.42,
+  "cyTrend": -0.12,
+  "nyTrend": -1.4,
   "est": {
-   "cyCur": 5.49959,
+   "cyCur": 5.48924,
    "cy30": 5.49602,
    "nyCur": 6.72015,
-   "ny30": 6.82439
+   "ny30": 6.8155
   },
   "fs": {
    "sale": [
@@ -115,7 +115,7 @@
  },
  "eye": null,
  "detail": {
-  "fetchedAt": "2026-12-19",
+  "fetchedAt": "2026-12-22",
   "nameKo": "레딧",
   "nameEn": "REDDIT INC",
   "financials": {
@@ -219,12 +219,6 @@
      "url": "https://www.nasdaq.com/articles/heres-why-reddit-inc-rddt-strong-value-stock",
      "date": "2026-12-08",
      "publisher": "Zacks"
-    },
-    {
-     "title": "Pinterest vs. Reddit: Which Social Media Stock Is a Better Buy for 2027?",
-     "url": "https://www.nasdaq.com/articles/pinterest-vs-reddit-which-social-media-stock-better-buy-2027",
-     "date": "2026-12-03",
-     "publisher": "The Motley Fool"
     }
    ]
   },
@@ -300,7 +294,7 @@
      "analyst": "조재운",
      "title": "[레딧 (NYS:RDDT)] [26Q3 Review]  매출 컨센서스 2.3% 상회, 4분기 가이던스는 열두 건 만에 첫 하회, 투자의견 중립 유지",
      "summary": "- 투자의견은 중립을 유지(확신도 중간)- 매출은 8.95억달러로 컨센서스를 2.3% 상회했지만 증가율은 다섯 분기 연속 둔화- 4분기 가이던스는 열두 건의 가이던스 이력에서 처음으로 컨센서스를 밑돌음",
-     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmizxxmxgqqemzgcgxegem.pdf",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmizxxmxgqqemzgcgxeggg.pdf",
      "pages": "10"
     },
     {
@@ -309,7 +303,7 @@
      "analyst": "조재운",
      "title": "[레딧 (NYS:RDDT)] [26Q3 Preview] 광고 성장률 50% 유지 여부가 밸류에이션 변수, 투자의견 중립 신규",
      "summary": "- 10월 30일, 레딧의 성장 레벨이 바뀌는 첫 분기- 성장률은 내려가고 마진은 올라가는 교차 구간- 기대치는 낮아져 있고, 옵션시장은 양방향을 열어뒀다",
-     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmgzkiegeqllmzgcgxegem.pdf",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmgzkiegeqllmzgcgxeggg.pdf",
      "pages": "5"
     },
     {
@@ -318,7 +312,7 @@
      "analyst": "조재운",
      "title": "[레딧 (NYS:RDDT)] [Issue & News] S&P500 지수 편입 확정, 주가 급등 - 성장 둔화 논쟁 속 패시브 수급 이벤트",
      "summary": "- 레딧 S&P500 편입 확정, 주가 급등- 성장률 둔화 지속, 3분기 가이던스는 48%로 낮아져- 자사주 매입 확대로 희석 사실상 중단, 현금여력 견조",
-     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlqcccliimmgmggcgxegem.pdf",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlqcccliimmgmggcgxeggg.pdf",
      "pages": "5"
     },
     {
@@ -327,7 +321,7 @@
      "analyst": "최승환",
      "title": "[레딧 (NYS:RDDT)] 대중화를 넘어 상업화의 길로",
      "summary": "- 2026년 1분기 실적발표 익일 주가 13% 상승. 7개 분기 연속 매출 60% 이상 성장. 광고단가(P) 고성장했으나 미국 유저 성장이 관건. 연초 Agentic AI 발 업종 조정에 주가는 부진했으나, 미국 유저 성장 회복 및 데이터 라이선싱 사업의 매출확대 확인될 시 주가 반등 지속 가능 전망- 1Q26 매출액 6억 6,300만달러(+69%, 이하 YoY), GAAP EPS 1.01달러 (+74%)로 컨센서스 대비 각각 9%, 80% 상회. 광고 매출 6억 2,500만달 러(+74%). 퍼포먼스 광고 비중 60% 상회, Reddit Max Campaigns(AI 기 반 광고 자동화 플랫폼)를 통해 주요 소셜플랫폼 중 가장 빠른 성장률 기 록- DAU 글로벌 1억 2,680만명(+17%). 미국 5,350만명(+7%), 미국외 7,330 만명(+26%)으로 해외에서 빠른 증가세. 다만 광고수익 핵심 동인인 미국 DAU 전분기대비 1% 증가에 그쳤음. ARPU는 글로벌 5.23$(+44%), 미국 9.8$(+57%), 미국외 1.9$(+39%)로 외형보다 수익성이 빠르게 개선.",
-     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqqlcgeclmikgzkgcgxegem.pdf",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqqlcgeclmikgzkgcgxeggg.pdf",
      "pages": "4"
     }
    ]
@@ -341,7 +335,7 @@
    "analyst": "조재운",
    "date": "2026-10-29",
    "title": "[레딧 (NYS:RDDT)] [26Q3 Review]  매출 컨센서스 2.3% 상회, 4분기 가이던스는 열두 건 만에 첫 하회, 투자의견 중립 유지",
-   "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmizxxmxgqqemzgcgxegem.pdf",
+   "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmizxxmxgqqemzgcgxeggg.pdf",
    "pages": "10"
   },
   {
@@ -350,7 +344,7 @@
    "analyst": "조재운",
    "date": "2026-10-21",
    "title": "[레딧 (NYS:RDDT)] [26Q3 Preview] 광고 성장률 50% 유지 여부가 밸류에이션 변수, 투자의견 중립 신규",
-   "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmgzkiegeqllmzgcgxegem.pdf",
+   "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmgzkiegeqllmzgcgxeggg.pdf",
    "pages": "5"
   }
  ],
@@ -414,20 +408,20 @@
  ],
  "kis": {
   "ticker": "RDDT",
-  "fetchedAt": "2026-12-19",
+  "fetchedAt": "2026-12-22",
   "source": "한국투자증권 Open API",
-  "per": 22.1,
-  "pbr": 5.84,
+  "per": 23.12,
+  "pbr": 6.11,
   "eps": 4.9,
   "bps": 18.55,
   "shares": 146942120,
-  "marketCapM": 15921,
+  "marketCapM": 16656,
   "high52": 263.4999,
   "high52Date": "2026-01-09",
   "low52": 84.595,
   "low52Date": "2026-11-20",
-  "last": 108.35,
-  "prevClose": 100.53,
+  "last": 113.35,
+  "prevClose": 107.84,
   "nameKo": "레딧",
   "nameEn": "REDDIT INC",
   "listedOn": "2024-03-21",
@@ -437,7 +431,7 @@
  "estimates": {
   "ticker": "RDDT",
   "url": "https://finance.yahoo.com/quote/RDDT/analysis/",
-  "fetchedAt": "2026-12-19",
+  "fetchedAt": "2026-12-22",
   "source": "Yahoo Finance",
   "periods": [
    {
@@ -475,17 +469,17 @@
    {
     "period": "0y",
     "endDate": "2026-12-31",
-    "eps": 5.5,
-    "epsLow": 5.24,
+    "eps": 5.49,
+    "epsLow": 5.21,
     "epsHigh": 5.66,
     "epsYearAgo": 2.62,
-    "epsAnalysts": 27,
-    "epsGrowth": 109.9,
+    "epsAnalysts": 28,
+    "epsGrowth": 109.5,
     "epsCur": "USD",
-    "rev": 3383774690,
-    "revAnalysts": 31,
+    "rev": 3387372860,
+    "revAnalysts": 32,
     "revYearAgo": 2202506000,
-    "revGrowth": 53.6,
+    "revGrowth": 53.8,
     "revCur": "USD"
    },
    {
@@ -494,14 +488,14 @@
     "eps": 6.72,
     "epsLow": 3.31,
     "epsHigh": 8.29,
-    "epsYearAgo": 5.5,
+    "epsYearAgo": 5.49,
     "epsAnalysts": 28,
-    "epsGrowth": 22.2,
+    "epsGrowth": 22.4,
     "epsCur": "USD",
     "rev": 4313209470,
     "revAnalysts": 32,
-    "revYearAgo": 3383774690,
-    "revGrowth": 27.5,
+    "revYearAgo": 3387372860,
+    "revGrowth": 27.3,
     "revCur": "USD"
    }
   ],
@@ -511,9 +505,9 @@
     "endDate": "2026-12-31",
     "cur": "USD",
     "now": 1.83,
-    "d7": 0,
+    "d7": -0.2,
     "d30": 0,
-    "d90": 0.8,
+    "d90": 0.5,
     "ago90": 1.82,
     "up7": 2,
     "up30": 8,
@@ -525,10 +519,10 @@
     "endDate": "2027-03-31",
     "cur": "USD",
     "now": 1.23,
-    "d7": -0.3,
-    "d30": -0.4,
-    "d90": -6.9,
-    "ago90": 1.32,
+    "d7": -0.1,
+    "d30": -0.1,
+    "d90": -5.9,
+    "ago90": 1.3,
     "up7": 1,
     "up30": 1,
     "down7": 0,
@@ -538,10 +532,10 @@
     "period": "0y",
     "endDate": "2026-12-31",
     "cur": "USD",
-    "now": 5.5,
-    "d7": 0,
-    "d30": 0.1,
-    "d90": 2.2,
+    "now": 5.49,
+    "d7": -0.2,
+    "d30": -0.1,
+    "d90": 2.1,
     "ago90": 5.38,
     "up7": 2,
     "up30": 17,
@@ -553,10 +547,10 @@
     "endDate": "2027-12-31",
     "cur": "USD",
     "now": 6.72,
-    "d7": -1.1,
-    "d30": -1.5,
-    "d90": -4.5,
-    "ago90": 7.04,
+    "d7": -0.1,
+    "d30": -1.4,
+    "d90": -4.9,
+    "ago90": 7.07,
     "up7": 1,
     "up30": 2,
     "down7": 1,
@@ -599,9 +593,19 @@
    "downgrades": 4,
    "initiations": 1,
    "ptRaised": 0,
-   "ptLowered": 17,
-   "total": 23,
+   "ptLowered": 18,
+   "total": 24,
    "recent": [
+    {
+     "date": "2026-12-21",
+     "firm": "Truist Securities",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Lowers",
+     "pt": 174,
+     "ptPrior": 210
+    },
     {
      "date": "2026-12-14",
      "firm": "Jefferies",
@@ -691,16 +695,6 @@
      "ptAction": "Lowers",
      "pt": 125,
      "ptPrior": 185
-    },
-    {
-     "date": "2026-11-02",
-     "firm": "Evercore ISI Group",
-     "action": "down",
-     "from": "Outperform",
-     "to": "In-Line",
-     "ptAction": "Lowers",
-     "pt": 120,
-     "ptPrior": 265
     }
    ]
   },
@@ -711,29 +705,19 @@
   }
  },
  "chart": {
-  "lastBar": "2026-12-18",
+  "lastBar": "2026-12-21",
   "numbers": {
-   "price": 107.84,
-   "ma20": 95.53,
-   "ma50": 111.83,
-   "ma150": 147.13,
-   "distMA50": -3.57,
+   "price": 113.44,
+   "ma20": 96.93,
+   "ma50": 110.9,
+   "ma150": 146.82,
+   "distMA50": 2.29,
    "periodHigh": 282.95,
-   "pullbackFromHigh": -61.89,
-   "volRatio20": 2.88,
-   "dryUpRatio": 1.34
+   "pullbackFromHigh": -59.91,
+   "volRatio20": 1.29,
+   "dryUpRatio": 1.44
   },
   "last10": [
-   {
-    "d": "2026-12-07",
-    "o": 97.9,
-    "h": 101.73,
-    "l": 96.4,
-    "c": 96.57,
-    "v": 4856900,
-    "clsPos": 3,
-    "gapPct": 0.52
-   },
    {
     "d": "2026-12-08",
     "o": 97.59,
@@ -818,11 +802,21 @@
     "d": "2026-12-18",
     "o": 102.11,
     "h": 109.1,
-    "l": 100.98,
+    "l": 100.95,
     "c": 107.84,
-    "v": 12630486,
-    "clsPos": 84,
+    "v": 12635400,
+    "clsPos": 85,
     "gapPct": 1.57
+   },
+   {
+    "d": "2026-12-21",
+    "o": 110.16,
+    "h": 114.02,
+    "l": 110.19,
+    "c": 113.44,
+    "v": 5585321,
+    "clsPos": 85,
+    "gapPct": 2.15
    }
   ],
   "png3m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/RDDT-3m.png",
@@ -830,7 +824,7 @@
  },
  "market": {
   "verdict": "red",
-  "ko": "🔴 10일선이 20일선 아래 3일째(2026-12-15부터) — 새로 사지 않고, 들고 있는 것도 정리 검토",
+  "ko": "🔴 10일선이 20일선 아래 4일째(2026-12-15부터) — 새로 사지 않고, 들고 있는 것도 정리 검토",
   "finraKo": "🟢 빚내서 산 주식(마진부채)이 1년 전보다 +12.1% — 정상 범위",
   "finraLevel": "normal"
  },

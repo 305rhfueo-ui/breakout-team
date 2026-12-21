@@ -1,0 +1,285 @@
+{
+ "ticker": "RMBS",
+ "sector": "Technology",
+ "industry": "Semiconductors",
+ "nameKo": "램버스",
+ "site": {
+  "targetStatus": false,
+  "saleCy": 18.81,
+  "saleNy": 20.81,
+  "epsCy": 26.53,
+  "epsNy": 25.42,
+  "est": {
+   "cyCur": 3.1075,
+   "cy30": 3.10875,
+   "nyCur": 3.8975,
+   "ny30": 3.885
+  },
+  "newHigh52": false,
+  "bbCenterBrk5d": false,
+  "fs": {
+   "sale": [
+    20.43,
+    8.12,
+    18.09
+   ],
+   "ni": [
+    16.69,
+    -0.74,
+    2.63
+   ],
+   "opm": [
+    35.07,
+    34.27,
+    37.23
+   ],
+   "updated": "2026-09-08 08:39:35"
+  },
+  "qualifiedBy": [],
+  "top2Since": {
+   "m1": "2026-12-21",
+   "m3": null,
+   "m6": null
+  },
+  "top2Streak": {
+   "m1": 1,
+   "m3": 0,
+   "m6": 0
+  }
+ },
+ "detail": {
+  "fetchedAt": "2026-12-22",
+  "nameKo": "램버스",
+  "nameEn": "RAMBUS INC",
+  "financials": {
+   "profitLabel": "영업이익",
+   "marginLabel": "영업이익률",
+   "unit": "USD",
+   "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000917273&type=10-Q",
+   "quarters": [
+    {
+     "periodEnd": "2026-09-30",
+     "derived": false,
+     "revenue": 218289000,
+     "profit": 83652000,
+     "netIncome": 74565000,
+     "margin": 38.3,
+     "yoy": {
+      "revenue": 22.3,
+      "profit": 32.2,
+      "netIncome": 54.1,
+      "priorEnd": "2025-09-30"
+     }
+    },
+    {
+     "periodEnd": "2026-06-30",
+     "derived": false,
+     "revenue": 207385000,
+     "profit": 72731000,
+     "netIncome": 67605000,
+     "margin": 35.1,
+     "yoy": {
+      "revenue": 20.4,
+      "profit": 15.5,
+      "netIncome": 16.7,
+      "priorEnd": "2025-06-30"
+     }
+    },
+    {
+     "periodEnd": "2026-03-31",
+     "derived": false,
+     "revenue": 180189000,
+     "profit": 61758000,
+     "netIncome": 59858000,
+     "margin": 34.3,
+     "yoy": {
+      "revenue": 8.1,
+      "profit": -2.2,
+      "netIncome": -0.7,
+      "priorEnd": "2025-03-31"
+     }
+    },
+    {
+     "periodEnd": "2025-12-31",
+     "derived": true,
+     "revenue": 190244000,
+     "profit": 70826000,
+     "netIncome": 63840000,
+     "margin": 37.2,
+     "yoy": {
+      "revenue": 18.1,
+      "profit": 22.4,
+      "netIncome": 2.6,
+      "priorEnd": "2024-12-31"
+     }
+    }
+   ]
+  },
+  "news": {
+   "items": [
+    {
+     "title": "Should You Add RMBS to Your Portfolio After a 27.6% Decline in a Year?",
+     "url": "https://www.nasdaq.com/articles/should-you-add-rmbs-your-portfolio-after-276-decline-year",
+     "date": "2026-11-25",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Rambus (RMBS) Upgraded to Strong Buy: What Does It Mean for the Stock?",
+     "url": "https://www.nasdaq.com/articles/rambus-rmbs-upgraded-strong-buy-what-does-it-mean-stock",
+     "date": "2026-11-10",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Rambus (RMBS) Forms 'Hammer Chart Pattern': Time for Bottom Fishing?",
+     "url": "https://www.nasdaq.com/articles/rambus-rmbs-forms-hammer-chart-pattern-time-bottom-fishing",
+     "date": "2026-11-09",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Rambus: 3 Key Takeaways for Long-Term Investors",
+     "url": "https://www.nasdaq.com/articles/rambus-3-key-takeaways-long-term-investors",
+     "date": "2026-10-27",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "Rambus Q3 Earnings Call Highlights AI Demand and Supply Pressures",
+     "url": "https://www.nasdaq.com/articles/rambus-q3-earnings-call-highlights-ai-demand-and-supply-pressures",
+     "date": "2026-10-27",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Rambus (RMBS) Q3 2026 Earnings Call Transcript",
+     "url": "https://www.nasdaq.com/articles/rambus-rmbs-q3-2026-earnings-call-transcript",
+     "date": "2026-10-27",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "Rambus Q3 Earnings Call Highlights",
+     "url": "https://www.nasdaq.com/articles/rambus-q3-earnings-call-highlights",
+     "date": "2026-10-27",
+     "publisher": "MarketBeat"
+    },
+    {
+     "title": "Rambus (RMBS) Beats Q3 Earnings and Revenue Estimates",
+     "url": "https://www.nasdaq.com/articles/rambus-rmbs-beats-q3-earnings-and-revenue-estimates",
+     "date": "2026-10-26",
+     "publisher": "Zacks"
+    }
+   ]
+  },
+  "filings": [
+   {
+    "form": "8-K",
+    "filingDate": "2026-10-26",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/917273/000119312526431918/rmbs-20261026.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-09-04",
+    "itemsKo": [
+     "임원 변동"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/917273/000119312526383630/d80115d8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-08-05",
+    "itemsKo": [
+     "중요 계약 체결",
+     "2.03",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/917273/000119312526333887/d122300d8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-07-27",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/917273/000119312526318063/rmbs-20260727.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-04-29",
+    "itemsKo": [
+     "임원 변동",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/917273/000119312526192210/d20390d8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-04-27",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/917273/000119312526182076/rmbs-20260427.htm"
+   }
+  ],
+  "krReports": {
+   "total": 1,
+   "reports": [
+    {
+     "date": "2026-02-04",
+     "broker": "키움증권",
+     "analyst": "박기현",
+     "title": "[램버스 (NAS:RMBS)] AI 메모리 병목을 해결하는 인터페이스 강자",
+     "summary": "- AI 매출 비중 75% 상회, 메모리 병목 해소 기반 독보적 IP 경쟁력- 단기 공급망 노이즈에 따른 주가 급락에 따른 밸류에이션 부담 해소- DDR5 사이클 가속화 및 컨센서스 기반 연 20% EPS 성장 가시성 확보",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqqcezlmqqlzkmmgcgxeggg.pdf",
+     "pages": "4"
+    }
+   ]
+  }
+ },
+ "cnbc": [
+  {
+   "title": "Rambus to benefit as crypto industry races to update encryption, per Susquehanna",
+   "url": "https://www.cnbc.com/2026/12/07/rambus-to-gain-as-crypto-industry-sweats-encryption-says-susquehanna.html",
+   "date": "2026-12-07",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Lightning Round: L3Harris should not be going down, says Jim Cramer",
+   "url": "https://www.cnbc.com/video/2026/10/07/lightning-round-l3harris-should-not-be-going-down-says-jim-cramer.html",
+   "date": "2026-10-07",
+   "publisher": "CNBC",
+   "kind": "video"
+  }
+ ],
+ "kis": {
+  "ticker": "RMBS",
+  "fetchedAt": "2026-12-22",
+  "source": "한국투자증권 Open API",
+  "per": 39.83,
+  "pbr": 7.3,
+  "eps": 2.43,
+  "bps": 13.24,
+  "shares": 107096000,
+  "marketCapM": 10355,
+  "high52": 174.1,
+  "high52Date": "2026-06-03",
+  "low52": 62.26,
+  "low52Date": "2026-11-25",
+  "last": 96.69,
+  "prevClose": 97.47,
+  "nameKo": "램버스",
+  "nameEn": "RAMBUS INC",
+  "listedOn": null,
+  "exchange": "나스닥",
+  "listedShares": 107096000
+ }
+}

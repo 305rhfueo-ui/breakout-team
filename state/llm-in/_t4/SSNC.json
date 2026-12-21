@@ -2,40 +2,10 @@
  "ticker": "SSNC",
  "news": [
   {
-   "title": "SS&C Technologies Holdings, Inc. Completes $1,200,000,000 Convertible Senior Notes Offering",
-   "url": "https://www.nasdaq.com/articles/ssc-technologies-holdings-inc-completes-1200000000-convertible-senior-notes-offering",
-   "date": "2026-11-09",
-   "publisher": "Fintel"
-  },
-  {
-   "title": "SS&C Tech: 3 Key Takeaways for Long-Term Investors",
-   "url": "https://www.nasdaq.com/articles/ssc-tech-3-key-takeaways-long-term-investors",
-   "date": "2026-10-25",
-   "publisher": "The Motley Fool"
-  },
-  {
-   "title": "SS&C Technologies Holdings, Inc. Reports Q3 2026 Financial Results",
-   "url": "https://www.nasdaq.com/articles/ssc-technologies-holdings-inc-reports-q3-2026-financial-results",
-   "date": "2026-10-23",
-   "publisher": "Fintel"
-  },
-  {
-   "title": "SS&C Technologies Q3 Earnings Call Highlights",
-   "url": "https://www.nasdaq.com/articles/ssc-technologies-q3-earnings-call-highlights",
-   "date": "2026-10-23",
-   "publisher": "MarketBeat"
-  },
-  {
    "title": "SS&C Technologies (SSNC) Q3 2026 Earnings Call Transcript",
    "url": "https://www.nasdaq.com/articles/ssc-technologies-ssnc-q3-2026-earnings-call-transcript",
    "date": "2026-10-22",
    "publisher": "The Motley Fool"
-  },
-  {
-   "title": "SS&C Technologies Q3 Net Income Declines, Revenue Rises",
-   "url": "https://www.nasdaq.com/articles/ssc-technologies-q3-net-income-declines-revenue-rises",
-   "date": "2026-10-22",
-   "publisher": "RTTNews"
   },
   {
    "title": "SS&C Technologies (SSNC) Q3 Earnings Top Estimates",
@@ -48,6 +18,19 @@
    "url": "https://www.nasdaq.com/articles/ssc-technologies-ssnc-q3-earnings-how-key-metrics-compare-wall-street-estimates",
    "date": "2026-10-22",
    "publisher": "Zacks"
+  },
+  {
+   "title": "Unlocking Q3 Potential of SS&C Technologies (SSNC): Exploring Wall Street Estimates for Key Metrics",
+   "url": "https://www.nasdaq.com/articles/unlocking-q3-potential-ssc-technologies-ssnc-exploring-wall-street-estimates-key-metrics",
+   "date": "2026-10-20",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "SS&C GlobeOp Forward Redemption Indicator",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/ss-c-globeop-forward-redemption-120000230.html",
+   "date": "2026-12-21",
+   "publisher": "Business Wire",
+   "via": "Yahoo"
   },
   {
    "title": "SS&C Technologies Holdings Insider Sold Shares Worth $783,686, According to a Recent SEC Filing",
@@ -88,7 +71,35 @@
  "filings": [
   {
    "form": "8-K",
+   "filingDate": "2026-12-21",
+   "reportDate": "2026-12-18",
+   "items": [
+    "1.01",
+    "2.03",
+    "8.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "중요 계약 체결",
+    "2.03",
+    "기타 중요사건",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1402436/000119312526505253/ssnc-20261218.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
    "filingDate": "2026-11-09",
+   "reportDate": "2026-11-04",
+   "items": [
+    "1.01",
+    "2.03",
+    "3.02",
+    "8.01",
+    "9.01"
+   ],
    "itemsKo": [
     "중요 계약 체결",
     "2.03",
@@ -97,31 +108,51 @@
     "재무제표·첨부"
    ],
    "isEarnings": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/1402436/000119312526452749/ssnc-20261104.htm"
+   "url": "https://www.sec.gov/Archives/edgar/data/1402436/000119312526452749/ssnc-20261104.htm",
+   "description": "8-K"
   },
   {
    "form": "8-K",
    "filingDate": "2026-10-22",
+   "reportDate": "2026-10-22",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
    "itemsKo": [
     "실적 발표",
     "재무제표·첨부"
    ],
    "isEarnings": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/1402436/000119312526428977/ssnc-20261022.htm"
+   "url": "https://www.sec.gov/Archives/edgar/data/1402436/000119312526428977/ssnc-20261022.htm",
+   "description": "8-K"
   },
   {
    "form": "8-K",
    "filingDate": "2026-07-23",
+   "reportDate": "2026-07-23",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
    "itemsKo": [
     "실적 발표",
     "재무제표·첨부"
    ],
    "isEarnings": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/1402436/000119312526314097/ssnc-20260723.htm"
+   "url": "https://www.sec.gov/Archives/edgar/data/1402436/000119312526314097/ssnc-20260723.htm",
+   "description": "8-K"
   },
   {
    "form": "8-K",
    "filingDate": "2026-05-22",
+   "reportDate": "2026-05-20",
+   "items": [
+    "5.02",
+    "5.07",
+    "8.01",
+    "9.01"
+   ],
    "itemsKo": [
     "임원 변동",
     "주주총회 표결",
@@ -129,105 +160,36 @@
     "재무제표·첨부"
    ],
    "isEarnings": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/1402436/000119312526236866/ssnc-20260520.htm"
+   "url": "https://www.sec.gov/Archives/edgar/data/1402436/000119312526236866/ssnc-20260520.htm",
+   "description": "8-K"
   },
   {
    "form": "8-K",
    "filingDate": "2026-04-23",
+   "reportDate": "2026-04-23",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
    "itemsKo": [
     "실적 발표",
     "재무제표·첨부"
    ],
    "isEarnings": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/1402436/000119312526173733/ssnc-20260423.htm"
-  },
-  {
-   "form": "8-K",
-   "filingDate": "2026-02-05",
-   "itemsKo": [
-    "실적 발표",
-    "재무제표·첨부"
-   ],
-   "isEarnings": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/1402436/000119312526039384/ssnc-20260205.htm"
+   "url": "https://www.sec.gov/Archives/edgar/data/1402436/000119312526173733/ssnc-20260423.htm",
+   "description": "8-K"
   }
  ],
- "financials": {
-  "profitLabel": "영업이익",
-  "marginLabel": "영업이익률",
-  "unit": "USD",
-  "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001402436&type=10-Q",
-  "quarters": [
-   {
-    "periodEnd": "2026-09-30",
-    "derived": false,
-    "revenue": 1690000000,
-    "profit": 409300000,
-    "netIncome": 198900000,
-    "margin": 24.2,
-    "yoy": {
-     "revenue": 7.8,
-     "profit": 11.9,
-     "netIncome": -5.3,
-     "priorEnd": "2025-09-30"
-    }
-   },
-   {
-    "periodEnd": "2026-06-30",
-    "derived": false,
-    "revenue": 1695700000,
-    "profit": 417100000,
-    "netIncome": 234800000,
-    "margin": 24.6,
-    "yoy": {
-     "revenue": 10.3,
-     "profit": 21.1,
-     "netIncome": 29.9,
-     "priorEnd": "2025-06-30"
-    }
-   },
-   {
-    "periodEnd": "2026-03-31",
-    "derived": false,
-    "revenue": 1647100000,
-    "profit": 398200000,
-    "netIncome": 226100000,
-    "margin": 24.2,
-    "yoy": {
-     "revenue": 8.8,
-     "profit": 11.3,
-     "netIncome": 6.2,
-     "priorEnd": "2025-03-31"
-    }
-   },
-   {
-    "periodEnd": "2025-12-31",
-    "derived": true,
-    "revenue": 1653500000,
-    "profit": 368600000,
-    "netIncome": 194900000,
-    "margin": 22.3,
-    "yoy": {
-     "revenue": 8.1,
-     "profit": 3,
-     "netIncome": -21.9,
-     "priorEnd": "2024-12-31"
-    }
-   }
-  ]
- },
- "krReports": {
-  "total": 0,
-  "reports": []
- },
+ "financials": null,
+ "krReports": null,
  "site": {
   "targetStatus": false,
-  "saleCy": 7.85,
-  "saleNy": 4.94,
-  "epsCy": 16.27,
-  "epsNy": 8.46,
-  "cyTrend": 0.61,
-  "nyTrend": 0.49,
+  "saleCy": 7.84,
+  "saleNy": 5.06,
+  "epsCy": 16.26,
+  "epsNy": 9.13,
+  "cyTrend": 0,
+  "nyTrend": 0.74,
   "newHigh52": false,
   "bbCenterBrk5d": true,
   "fs": {

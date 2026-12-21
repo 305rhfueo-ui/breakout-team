@@ -1,0 +1,283 @@
+{
+ "ticker": "AGX",
+ "sector": "Industrials",
+ "industry": "Engineering & Construction",
+ "nameKo": "아간",
+ "site": {
+  "targetStatus": false,
+  "saleCy": 55.01,
+  "saleNy": 10.74,
+  "epsCy": 51.18,
+  "epsNy": 6.09,
+  "est": {
+   "cyCur": 14.725,
+   "cy30": 13.26951,
+   "nyCur": 15.622,
+   "ny30": 16.10729
+  },
+  "newHigh52": false,
+  "bbCenterBrk5d": false,
+  "fs": {
+   "sale": [
+    61.51,
+    50.24,
+    12.72
+   ],
+   "ni": [
+    51.1,
+    104.27,
+    56.88
+   ],
+   "opm": [
+    14.79,
+    15.6,
+    18.19
+   ],
+   "updated": "2026-09-09 05:59:34"
+  },
+  "qualifiedBy": [],
+  "top2Since": {
+   "m1": null,
+   "m3": null,
+   "m6": null
+  },
+  "top2Streak": {
+   "m1": 0,
+   "m3": 0,
+   "m6": 0
+  }
+ },
+ "detail": {
+  "fetchedAt": "2026-12-22",
+  "nameKo": "아간",
+  "nameEn": "ARGAN INC",
+  "financials": {
+   "profitLabel": "영업이익",
+   "marginLabel": "영업이익률",
+   "unit": "USD",
+   "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000100591&type=10-Q",
+   "quarters": [
+    {
+     "periodEnd": "2026-10-31",
+     "derived": false,
+     "revenue": 412880000,
+     "profit": 64509000,
+     "netIncome": 61421000,
+     "margin": 15.6,
+     "yoy": {
+      "revenue": 64.4,
+      "profit": 97.7,
+      "netIncome": 99.8,
+      "priorEnd": "2025-10-31"
+     }
+    },
+    {
+     "periodEnd": "2026-07-31",
+     "derived": false,
+     "revenue": 383976000,
+     "profit": 56805000,
+     "netIncome": 53302000,
+     "margin": 14.8,
+     "yoy": {
+      "revenue": 61.5,
+      "profit": 89,
+      "netIncome": 51.1,
+      "priorEnd": "2025-07-31"
+     }
+    },
+    {
+     "periodEnd": "2026-04-30",
+     "derived": false,
+     "revenue": 290954000,
+     "profit": 45395000,
+     "netIncome": 46063000,
+     "margin": 15.6,
+     "yoy": {
+      "revenue": 50.2,
+      "profit": 86.5,
+      "netIncome": 104.3,
+      "priorEnd": "2025-04-30"
+     }
+    },
+    {
+     "periodEnd": "2026-01-31",
+     "derived": true,
+     "revenue": 262050000,
+     "profit": 47671000,
+     "netIncome": 49212000,
+     "margin": 18.2,
+     "yoy": {
+      "revenue": 12.7,
+      "profit": 45.9,
+      "netIncome": 56.9,
+      "priorEnd": "2025-01-31"
+     }
+    }
+   ]
+  },
+  "news": {
+   "items": [
+    {
+     "title": "Here's Why Argan (AGX) is a Strong Momentum Stock",
+     "url": "https://www.nasdaq.com/articles/heres-why-argan-agx-strong-momentum-stock-0",
+     "date": "2026-12-17",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Why Argan (AGX) is a Top Growth Stock for the Long-Term",
+     "url": "https://www.nasdaq.com/articles/why-argan-agx-top-growth-stock-long-term",
+     "date": "2026-12-15",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Argan, Inc. Announces $100 Million Increase to Share Repurchase Program, Declares Regular Quarterly Cash Dividend of $0.70 Per Common Share",
+     "url": "https://www.nasdaq.com/articles/argan-inc-announces-100-million-increase-share-repurchase-program-declares-regular",
+     "date": "2026-12-10",
+     "publisher": "Fintel"
+    },
+    {
+     "title": "Argan: 3 Key Takeaways for Long-Term Investors",
+     "url": "https://www.nasdaq.com/articles/argan-3-key-takeaways-long-term-investors",
+     "date": "2026-12-06",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "Argan (AGX) Q3 2027 Earnings Call Transcript",
+     "url": "https://www.nasdaq.com/articles/argan-agx-q3-2027-earnings-call-transcript",
+     "date": "2026-12-04",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "Argan Q3 Earnings Call Details the Timing of New Power Projects",
+     "url": "https://www.nasdaq.com/articles/argan-q3-earnings-call-details-timing-new-power-projects",
+     "date": "2026-12-04",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Argan, Inc. Reports Third Quarter Fiscal 2027 Results Record Revenue of $412.9 Million; Record Net Income of $61.4 Million",
+     "url": "https://www.nasdaq.com/articles/argan-inc-reports-third-quarter-fiscal-2027-results-record-revenue-4129-million-record-net",
+     "date": "2026-12-04",
+     "publisher": "Fintel"
+    },
+    {
+     "title": "Argan Q3 Earnings Call Highlights",
+     "url": "https://www.nasdaq.com/articles/argan-q3-earnings-call-highlights",
+     "date": "2026-12-04",
+     "publisher": "MarketBeat"
+    }
+   ]
+  },
+  "filings": [
+   {
+    "form": "8-K",
+    "filingDate": "2026-12-10",
+    "itemsKo": [
+     "기타 중요사건",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/100591/000110465926136248/agx-20261210x8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-12-03",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/100591/000110465926134320/agx-20261203x8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-09-09",
+    "itemsKo": [
+     "기타 중요사건",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/100591/000110465926106321/agx-20260909x8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-09-02",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/100591/000110465926104735/agx-20260902x8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-08-04",
+    "itemsKo": [
+     "기타 중요사건",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/100591/000110465926090398/agx-20260804x8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-06-10",
+    "itemsKo": [
+     "주주총회 표결",
+     "기타 중요사건",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/100591/000110465926072358/agx-20260610x8k.htm"
+   }
+  ],
+  "krReports": {
+   "total": 0,
+   "reports": []
+  }
+ },
+ "cnbc": [
+  {
+   "title": "Stocks making the biggest moves after hours: Snowflake, Broadcom & more",
+   "url": "https://www.cnbc.com/2026/09/02/stocks-making-the-biggest-moves-after-hours-snow-avgo-ntsk-five.html",
+   "date": "2026-09-02",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Argan's small enough that a few major contracts could move the needle, says Jim Cramer",
+   "url": "https://www.cnbc.com/investingclub/video/2026/10/12/argans-small-enough-that-a-few-major-contracts-could-move-the-needle-says-jim-cramer.html",
+   "date": "2026-10-12",
+   "publisher": "CNBC",
+   "kind": "video"
+  },
+  {
+   "title": "Lightning Round: Cerebras is a good company, but stock is too expensive, says Jim Cramer",
+   "url": "https://www.cnbc.com/video/2026/10/06/lightning-round-cerebras-is-a-good-company-but-stock-is-too-expensive-says-jim-cramer.html",
+   "date": "2026-10-06",
+   "publisher": "CNBC",
+   "kind": "video"
+  }
+ ],
+ "kis": {
+  "ticker": "AGX",
+  "fetchedAt": "2026-12-22",
+  "source": "한국투자증권 Open API",
+  "per": 25.3,
+  "pbr": 9.96,
+  "eps": 14.82,
+  "bps": 37.65,
+  "shares": 13830700,
+  "marketCapM": 5187,
+  "high52": 803.4606,
+  "high52Date": "2026-06-30",
+  "low52": 252.875,
+  "low52Date": "2026-11-05",
+  "last": 375,
+  "prevClose": 357.69,
+  "nameKo": "아간",
+  "nameEn": "ARGAN INC",
+  "listedOn": null,
+  "exchange": "뉴욕거래소",
+  "listedShares": 13830700
+ }
+}

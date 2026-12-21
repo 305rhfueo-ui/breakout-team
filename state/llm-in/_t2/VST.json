@@ -1,0 +1,296 @@
+{
+ "ticker": "VST",
+ "sector": "Utilities",
+ "industry": "Utilities - Independent Power Producers",
+ "nameKo": "비스트라 에너지",
+ "site": {
+  "targetStatus": false,
+  "saleCy": 24.71,
+  "saleNy": 7.03,
+  "epsCy": 321.09,
+  "epsNy": 12.66,
+  "est": {
+   "cyCur": 9.17973,
+   "cy30": 9.14676,
+   "nyCur": 10.34199,
+   "ny30": 10.18691
+  },
+  "newHigh52": false,
+  "bbCenterBrk5d": false,
+  "fs": {
+   "sale": [
+    -5.48,
+    43.4,
+    13.55
+   ],
+   "ni": [
+    -7.86,
+    "흑자전환",
+    -52.93
+   ],
+   "opm": [
+    13.77,
+    26.58,
+    10.34
+   ],
+   "updated": "2026-09-15 06:59:19"
+  },
+  "qualifiedBy": [],
+  "top2Since": {
+   "m1": null,
+   "m3": null,
+   "m6": null
+  },
+  "top2Streak": {
+   "m1": 0,
+   "m3": 0,
+   "m6": 0
+  }
+ },
+ "detail": {
+  "fetchedAt": "2026-12-22",
+  "nameKo": "비스트라 에너지",
+  "nameEn": "VISTRA CORP",
+  "financials": {
+   "profitLabel": "영업이익",
+   "marginLabel": "영업이익률",
+   "unit": "USD",
+   "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001692819&type=10-Q",
+   "quarters": [
+    {
+     "periodEnd": "2026-09-30",
+     "derived": false,
+     "revenue": 5992000000,
+     "profit": 1706000000,
+     "netIncome": 1140000000,
+     "margin": 28.5,
+     "yoy": {
+      "revenue": 25.4,
+      "profit": 64.5,
+      "netIncome": 74.8,
+      "priorEnd": "2025-09-30"
+     }
+    },
+    {
+     "periodEnd": "2026-06-30",
+     "derived": false,
+     "revenue": 4401000000,
+     "profit": 553000000,
+     "netIncome": 305000000,
+     "margin": 12.6,
+     "yoy": {
+      "revenue": 17.3,
+      "profit": 7.4,
+      "netIncome": -6.7,
+      "priorEnd": "2025-06-30"
+     }
+    },
+    {
+     "periodEnd": "2026-03-31",
+     "derived": false,
+     "revenue": 5001000000,
+     "profit": 1499000000,
+     "netIncome": 1029000000,
+     "margin": 30,
+     "yoy": {
+      "revenue": 17.7,
+      "profit": 1349.2,
+      "netIncome": 484,
+      "priorEnd": "2025-03-31"
+     }
+    },
+    {
+     "periodEnd": "2025-12-31",
+     "derived": true,
+     "revenue": 4805000000,
+     "profit": 474000000,
+     "netIncome": 233000000,
+     "margin": 9.9,
+     "yoy": {
+      "revenue": 31.2,
+      "profit": -20.9,
+      "netIncome": -47.2,
+      "priorEnd": "2024-12-31"
+     }
+    }
+   ]
+  },
+  "news": {
+   "items": [
+    {
+     "title": "Vistra (VST) Shares Cross Above 200 DMA",
+     "url": "https://www.nasdaq.com/articles/vistra-vst-shares-cross-above-200-dma",
+     "date": "2026-12-21",
+     "publisher": "BNK Invest"
+    },
+    {
+     "title": "Vistra Just Teamed Up With Amazon and X-Energy on a Nuclear Project. Is VST Stock a Buy for 2027?",
+     "url": "https://www.nasdaq.com/articles/vistra-just-teamed-amazon-and-x-energy-nuclear-project-vst-stock-buy-2027",
+     "date": "2026-12-21",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "Vistra About To Put More Money In Your Pocket (VST)",
+     "url": "https://www.nasdaq.com/articles/vistra-about-put-more-money-your-pocket-vst",
+     "date": "2026-12-21",
+     "publisher": "BNK Invest"
+    },
+    {
+     "title": "Constellation at $242 or Vistra at $129: Which Power Stock Could Turn $1,000 Into More Money by 2036?",
+     "url": "https://www.nasdaq.com/articles/constellation-242-or-vistra-129-which-power-stock-could-turn-1000-more-money-2036",
+     "date": "2026-12-20",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "New Texas Data Center Rules Put Vistra’s Growth Story to the Test",
+     "url": "https://www.nasdaq.com/articles/new-texas-data-center-rules-put-vistras-growth-story-test",
+     "date": "2026-12-20",
+     "publisher": "MarketBeat"
+    },
+    {
+     "title": "Why Vistra Corp. (VST) is a Top Momentum Stock for the Long-Term",
+     "url": "https://www.nasdaq.com/articles/why-vistra-corp-vst-top-momentum-stock-long-term",
+     "date": "2026-12-17",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Vistra Stock Lags Its Industry Over the Past Month: Buy Now or Wait?",
+     "url": "https://www.nasdaq.com/articles/vistra-stock-lags-its-industry-over-past-month-buy-now-or-wait",
+     "date": "2026-12-11",
+     "publisher": "Zacks"
+    }
+   ]
+  },
+  "filings": [
+   {
+    "form": "8-K",
+    "filingDate": "2026-12-21",
+    "itemsKo": [
+     "Reg FD 공시",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1692819/000114036126048913/ef20088225_8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-11-16",
+    "itemsKo": [
+     "Reg FD 공시"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1692819/000114036126044139/ef20085745_8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-11-09",
+    "itemsKo": [
+     "기타 중요사건",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1692819/000114036126042795/ef20085053_8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-11-06",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1692819/000169281926000023/vistra-20261106.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-11-05",
+    "itemsKo": [
+     "2.01",
+     "2.03",
+     "3.02",
+     "Reg FD 공시",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1692819/000114036126042013/ef20084950_8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-10-05",
+    "itemsKo": [
+     "중요 계약 체결",
+     "2.03",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1692819/000114036126038468/ef20083016_8k.htm"
+   }
+  ],
+  "krReports": {
+   "total": 1,
+   "reports": [
+    {
+     "date": "2026-12-08",
+     "broker": "유진투자증권",
+     "analyst": "한병화",
+     "title": "[비스트라 에너지 (NYS:VST)] 인수로 키우고 원전으로 잠근다",
+     "summary": "- 2025년 말 설비 43.6GW로 TOP10 4위권인 IPP. 설비는 가스 62%·석탄 20%·원전 15%·태양광·ESS 3%이고 권역별로는 텍사스(ERCOT) 46%· 동부(PJM·ISO-NE·MISO·NYISO) 51%·서부(CAISO) 3%이며 발전량은 약 208TWh.- 인수로 설비를 빠르게 확대. 2024년 Energy Harbor 인수로 PJM 원전 4.0GW를 확보했고  2025년  가스   2.6GW(Lotus   포함)를  추가했으며,   2026년  10월 Cogentrix 인수(가스 10개 발전소 약 5.5GW, PJM·ISO-NE·ERCOT)를 마쳐 총 설 비가 약 50GW로 확대- 원전 PPA 2건으로 장기 이익 기반 확보. 2025년 9월 AWS와 Comanche Peak 1.2GW 20년 PPA(연장 옵션 최대 20년)를 체결해 2027년 4분기 공급을 시작하고 2032년  전량으로  확대,  2026년  1월  Meta와  PJM  원전  3곳(Perry·Davis- Besse·Beaver Valley) 2.6GW 20년 PPA를 체결(기존 2.2GW+증출력 433MW, 2027년 말 전량 공급 목표).",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmxxmqxmcxzkmmgcgxeggg.pdf",
+     "pages": "2"
+    }
+   ]
+  }
+ },
+ "cnbc": [
+  {
+   "title": "Stocks making the biggest moves midday: Marvell, Moderna, Lamb Weston & more",
+   "url": "https://www.cnbc.com/2026/10/06/stocks-making-the-biggest-moves-midday-mrvl-mrna-lw-ceg.html",
+   "date": "2026-10-06",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Options Action: Energy goes nuclear",
+   "url": "https://www.cnbc.com/video/2026/12/21/options-action-energy-goes-nuclear.html",
+   "date": "2026-12-21",
+   "publisher": "CNBC",
+   "kind": "video"
+  },
+  {
+   "title": "Trade Tracker: Rob Sechan Biys More Monolithic Power and Vistra",
+   "url": "https://www.cnbc.com/video/2026/12/11/trade-tracker-rob-sechan-biys-more-monolithic-power-and-vistra.html",
+   "date": "2026-12-11",
+   "publisher": "CNBC",
+   "kind": "video"
+  },
+  {
+   "title": "Jim Cramer goes off the charts with AI power plays",
+   "url": "https://www.cnbc.com/investingclub/video/2026/10/13/jim-cramer-goes-off-the-charts-with-ai-power-plays.html",
+   "date": "2026-10-13",
+   "publisher": "CNBC",
+   "kind": "video"
+  }
+ ],
+ "kis": {
+  "ticker": "VST",
+  "fetchedAt": "2026-12-22",
+  "source": "한국투자증권 Open API",
+  "per": 20.05,
+  "pbr": 12.98,
+  "eps": 7.41,
+  "bps": 11.44,
+  "shares": 339395000,
+  "marketCapM": 50400,
+  "high52": 181.7588,
+  "high52Date": "2026-01-15",
+  "low52": 110.89,
+  "low52Date": "2026-11-05",
+  "last": 148.5,
+  "prevClose": 139.86,
+  "nameKo": "비스트라 에너지",
+  "nameEn": "VISTRA CORP",
+  "listedOn": "2017-05-10",
+  "exchange": "뉴욕거래소",
+  "listedShares": 339395000
+ }
+}
