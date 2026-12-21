@@ -1,504 +1,259 @@
 window.MOVERS_DATA = {
-  "updated": "2026-12-18T15:33:58.400Z",
-  "basis": "12/18 10:30 ET 기준",
+  "updated": "2026-12-21T15:33:52.536Z",
+  "basis": "12/21 10:30 ET 기준",
   "exact": true,
-  "amtMinK": 30000,
+  "amtMinK": 10000,
   "themes": [
     {
-      "name": "AI 에이전트 보안 제품·인수",
-      "why": "팔로 알토는 AI 에이전트 신원 보안 기업 Clutch 인수를, 포티넷은 FortiAgent AI 업무공간을, 지스케일러는 AI 에이전트용 보안 도구를 내놓았다.",
+      "name": "아마존 960MW 원전 프로젝트",
+      "why": "",
       "members": [
         {
-          "ticker": "PANW",
-          "n": 4
-        },
-        {
-          "ticker": "FTNT",
+          "ticker": "VST",
           "n": 5
         },
         {
-          "ticker": "ZS",
-          "n": 0
-        }
-      ]
-    },
-    {
-      "name": "증권사 목표주가 상향",
-      "why": "같은 날 여러 증권사가 목표주가를 올렸다. 팔로 알토(Capital One), 크라우드스트라이크(웰스파고), 포티넷(Stephens), 앱러빈(Macquarie·Evercore ISI)이다.",
-      "members": [
-        {
-          "ticker": "PANW",
-          "n": 6
-        },
-        {
-          "ticker": "CRWD",
-          "n": 0
-        },
-        {
-          "ticker": "FTNT",
-          "n": 0
-        },
-        {
-          "ticker": "APP",
-          "n": 0
+          "ticker": "XE",
+          "n": 2
         }
       ]
     }
   ],
-  "groups": [
-    {
-      "industry": "Software - Infrastructure",
-      "ko": "인프라 소프트웨어",
-      "tickers": [
-        "PLTR",
-        "PANW",
-        "CRWD",
-        "FTNT",
-        "NET",
-        "FFIV",
-        "OKTA",
-        "ZS"
-      ]
-    }
-  ],
+  "groups": [],
   "items": [
     {
-      "ticker": "PLTR",
-      "nameKo": "팔란티어 테크",
-      "nameEn": "PALANTIR TECH INC",
-      "ratePct": 5.5,
-      "price": 205.52,
-      "amountUsd": 1490564834,
-      "industry": "Software - Infrastructure",
-      "industryKo": "인프라 소프트웨어",
+      "ticker": "ASTS",
+      "nameKo": "AST 스페이스모바일",
+      "nameEn": "AST SPACEMOBILE INC",
+      "ratePct": 22.65,
+      "price": 34.4881,
+      "amountUsd": 594459136,
+      "industry": null,
+      "industryKo": null,
       "story": {
         "headline": "",
         "detail": "기사로는 이유를 찾지 못했다",
         "quote": "",
         "quoteFrom": -1,
-        "others": [],
+        "others": [
+          {
+            "n": 1,
+            "line": "우주 관련주가 5월 고점 이후 급락했고 Planet Labs는 74% 하락, Rocket Lab·AST SpaceMobile도 타격을 받았다는 내용"
+          },
+          {
+            "n": 0,
+            "line": "스페이스X가 스타십 16차 비행을 연기하고 12월 21일(월) 부스터와 상단 동시 회수를 시도할 계획"
+          }
+        ],
         "refs": []
       },
       "news": [
         {
-          "title": "This Is the AI Stock Billionaire Money Managers Want to Own in 2027 (and It's Not Nvidia or Palantir)",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/ai-stock-billionaire-money-managers-122402115.html",
-          "date": "2026-12-18",
-          "publisher": "Motley Fool"
-        },
-        {
-          "title": "Is Fastly (FSLY) Priced For Too Much Future Cash Flow?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/fastly-fsly-priced-too-much-110843792.html",
-          "date": "2026-12-18",
-          "publisher": "Simply Wall St."
-        },
-        {
-          "title": "Should You Sell Palantir Stock After Michael Burry's Latest Bubble Warning?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/sell-palantir-stock-michael-burrys-071201646.html",
-          "date": "2026-12-18",
-          "publisher": "Motley Fool"
-        },
-        {
-          "title": "63-Year-Olds Who Want to Retire Soon Have to Solve Their 2,600% Palantir Problem First",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/63-olds-want-retire-soon-223601462.html",
-          "date": "2026-12-17",
-          "publisher": "24/7 Wall St."
-        },
-        {
-          "title": "Palantir Technologies Inc. (PLTR) Increases Despite Market Slip: Here's What You Need to Know",
-          "url": "https://www.nasdaq.com/articles/palantir-technologies-inc-pltr-increases-despite-market-slip-heres-what-you-need-know-0",
-          "date": "2026-12-15",
-          "publisher": "Zacks"
-        }
-      ]
-    },
-    {
-      "ticker": "PANW",
-      "nameKo": "팔로 알토 네트웍스",
-      "nameEn": "PALO ALTO NETWORKS INC",
-      "ratePct": 7.24,
-      "price": 499.715,
-      "amountUsd": 1171457888,
-      "industry": "Software - Infrastructure",
-      "industryKo": "인프라 소프트웨어",
-      "story": {
-        "headline": "AI 에이전트 보안 기업 Clutch 인수 발표, 목표주가도 상향",
-        "detail": "팔로 알토 네트웍스가 AI 에이전트 등 비인간 계정(Non-Human Identity)을 찾아내고 보호하는 Clutch Security를 인수하겠다고 발표했다. 인수가 끝나면 Clutch는 자사 Prism 플랫폼에 통합될 예정이다. 같은 날 Capital One Securities는 목표주가를 430달러에서 514달러로 올렸다. AI 에이전트 보안이라는 새 성장 분야를 넓힌다는 기대와 증권사 눈높이 상향이 주가에 반영된 것으로 보인다. 다만 인수 금액 등 세부 조건은 확인되지 않는다.",
-        "quote": "Palo Alto Networks® (NASDAQ: PANW), the global AI cybersecurity leader, announced today its intent to acquire Clutch Security, a pioneer in Non-Human Identity (NHI) Security.",
-        "quoteFrom": 4,
-        "others": [
-          {
-            "n": 3,
-            "line": "포티넷의 데이터센터 투자 부담이 주가에 영향을 줄지 짚은 분석 기사."
-          }
-        ],
-        "refs": [
-          4,
-          6
-        ]
-      },
-      "news": [
-        {
-          "title": "Citi Raises Its Cloudflare Target to $450. Is It Still Too Low?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/citi-raises-cloudflare-target-450-150651598.html",
-          "date": "2026-12-17",
+          "title": "Musk Calls Starship’s Launch Push “Prudent” and Eyes Monday for the First Double Catch. SpaceX’s Reuse Math Rides on It",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/musk-calls-starship-launch-push-140539848.html",
+          "date": "2026-12-21",
           "publisher": "TIKR"
         },
         {
-          "title": "Enterprise Data Loss Prevention Software Market Report 2026-2030 | Capitalize on 11.8% CAGR with Microsoft, Palo Alto Networks and CrowdStrike",
-          "url": "https://finance.yahoo.com/technology/articles/enterprise-data-loss-prevention-software-150000523.html",
-          "date": "2026-12-17",
-          "publisher": "GlobeNewswire"
-        },
-        {
-          "title": "Palo Alto Networks to Buy Clutch Security for AI Agent Identity Protection",
-          "url": "https://finance.yahoo.com/technology/ai/articles/palo-alto-networks-buy-clutch-145715690.html",
-          "date": "2026-12-17",
-          "publisher": "MT Newswires"
-        },
-        {
-          "title": "Will Fortinet's Data Center Capex Weigh on the Stock Ahead?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/fortinets-data-center-capex-weigh-141700670.html",
-          "date": "2026-12-17",
-          "publisher": "Zacks"
-        },
-        {
-          "title": "Palo Alto Networks to Acquire Clutch Security to Discover and Secure All AI Agent Identities Across the Enterprise",
-          "url": "https://finance.yahoo.com/technology/ai/articles/palo-alto-networks-acquire-clutch-140000129.html",
-          "date": "2026-12-17",
-          "publisher": "PR Newswire"
-        },
-        {
-          "title": "Former Fortune 100 CISO Tony Spinelli Joins Jazz Strategic Advisory Board As The Company Grows Revenue 10x YoY",
-          "url": "https://finance.yahoo.com/technology/ai/articles/former-fortune-100-ciso-tony-140000377.html",
-          "date": "2026-12-17",
-          "publisher": "PR Newswire"
-        },
-        {
-          "title": "Capital One Securities Adjusts Palo Alto Networks Price Target to $514 From $430",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/capital-one-securities-adjusts-palo-134236313.html",
-          "date": "2026-12-17",
-          "publisher": "MT Newswires"
-        },
-        {
-          "title": "Is Trending Stock Palo Alto Networks, Inc. (PANW) a Buy Now?",
-          "url": "https://www.nasdaq.com/articles/trending-stock-palo-alto-networks-inc-panw-buy-now-0",
-          "date": "2026-12-15",
-          "publisher": "Zacks"
-        }
-      ]
-    },
-    {
-      "ticker": "CRWD",
-      "nameKo": "크라우드스트라이크 홀딩스",
-      "nameEn": "CROWDSTRIKE HOLDINGS INC",
-      "ratePct": 8.56,
-      "price": 261.74,
-      "amountUsd": 868836246,
-      "industry": "Software - Infrastructure",
-      "industryKo": "인프라 소프트웨어",
-      "story": {
-        "headline": "웰스파고 목표가 상향에 암호화폐 해킹 이슈로 보안주 관심",
-        "detail": "웰스파고가 크라우드스트라이크의 목표주가를 265달러에서 280달러로 올렸다. 같은 날 한 기사는 2026년 암호화폐 도난액이 90억 달러를 넘고 바이낸스 해킹 피해가 63억 달러에 이르면서 사이버보안이 전면에 부각됐다고 짚었다. 이런 환경에서 보안 기업으로 자금이 몰릴 수 있다는 기대가 주가에 반영된 것으로 보인다.",
-        "quote": "Record crypto thefts of more than US$9b in 2026 and a US$6.3b Binance hack have turned cybersecurity from a back-office expense into front-page risk.",
-        "quoteFrom": 1,
-        "others": [
-          {
-            "n": 2,
-            "line": "내부자가 4,661,870달러 상당 주식을 매도했다는 SEC 공시."
-          }
-        ],
-        "refs": [
-          0,
-          1
-        ]
-      },
-      "news": [
-        {
-          "title": "Wells Fargo Adjusts Price Target on CrowdStrike Holdings to $280 From $265",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/wells-fargo-adjusts-price-target-131432858.html",
-          "date": "2026-12-18",
-          "publisher": "MT Newswires"
-        },
-        {
-          "title": "3 Cybersecurity Stocks Investors May Be Searching After The Binance Hack",
-          "url": "https://finance.yahoo.com/technology/ai/articles/3-cybersecurity-stocks-investors-may-091450274.html",
-          "date": "2026-12-18",
-          "publisher": "Simply Wall St."
-        },
-        {
-          "title": "CrowdStrike Holdings Insider Sold Shares Worth $4,661,870, According to a Recent SEC Filing",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/crowdstrike-holdings-insider-sold-shares-090224961.html",
-          "date": "2026-12-18",
-          "publisher": "MT Newswires"
-        }
-      ]
-    },
-    {
-      "ticker": "APP",
-      "nameKo": "앱러빈",
-      "nameEn": "APPLOVIN CORP",
-      "ratePct": 7.03,
-      "price": 481.725,
-      "amountUsd": 711499154,
-      "industry": "Advertising Agencies",
-      "industryKo": "광고",
-      "story": {
-        "headline": "Criteo 인수 기대에 증권사 목표주가 줄상향",
-        "detail": "앱러빈이 Criteo를 15억 달러에 인수하기로 한 건에 대해 증권사 분석이 이어졌다. Jefferies는 이 인수로 대형 소비재 브랜드 고객을 자체 확보하는 것보다 몇 년 앞서 얻을 수 있다고 봤고, Criteo는 1만 7천 곳 넘는 이커머스 고객을 보유하고 있다. UBS와 Oppenheimer도 소비자 광고 확장이 빨라질 수 있다고 평가했다. Macquarie는 목표주가를 470달러에서 530달러로, Evercore ISI는 540달러에서 600달러로 올렸다. 다만 최근 1년간 주가가 36% 하락했고 AI 실행 위험과 경쟁, 비싼 밸류에이션(기업가치 대비 주가 수준)이 부담이라는 지적도 있다.",
-        "quote": "AppLovin Corp (NASDAQ:APP)'s proposed $1.5 billion purchase of Criteo S.A. (NASDAQ:CRTO) would bring large consumer brands to its advertising business years sooner than AppLovin would reach them on its own, according to Jefferies.",
-        "quoteFrom": 5,
-        "others": [],
-        "refs": [
-          0,
-          1,
-          4,
-          5,
-          6,
-          7
-        ]
-      },
-      "news": [
-        {
-          "title": "Macquarie Adjusts Price Target on AppLovin to $530 From $470",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/macquarie-adjusts-price-target-applovin-132847336.html",
-          "date": "2026-12-18",
-          "publisher": "MT Newswires"
-        },
-        {
-          "title": "Evercore ISI Adjusts Price Target on AppLovin to $600 From $540",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/evercore-isi-adjusts-price-target-131940052.html",
-          "date": "2026-12-18",
-          "publisher": "MT Newswires"
-        },
-        {
-          "title": "A $2 Billion Fund Bought These 3 Stocks Last Quarter",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/2-billion-fund-bought-3-122154584.html",
-          "date": "2026-12-18",
+          "title": "Jim Cramer Saw “a Speculative Bubble” in Planet Labs. It’s Down 74% From Its May High. Time to Buy?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-saw-speculative-bubble-110745645.html",
+          "date": "2026-12-21",
           "publisher": "TIKR"
         },
         {
-          "title": "What Has The Market Missed In AppLovin Stock's Drop?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/market-missed-applovin-stocks-drop-113649091.html",
-          "date": "2026-12-18",
-          "publisher": "Trefis"
-        },
-        {
-          "title": "APP Stock Sinks 36% in a Year: Buy, Hold or Sell the Stock?",
-          "url": "https://www.nasdaq.com/articles/app-stock-sinks-36-year-buy-hold-or-sell-stock",
-          "date": "2026-12-17",
-          "publisher": "Zacks"
-        },
-        {
-          "title": "AppLovin could accelerate access to big brands with $1.5 billion Criteo deal",
-          "url": "https://finance.yahoo.com/media-advertising/articles/applovin-could-accelerate-access-big-200000136.html",
-          "date": "2026-12-17",
-          "publisher": "Proactive"
-        },
-        {
-          "title": "AppLovin's Criteo Deal Could Accelerate Consumer Advertising Opportunity, UBS Says",
-          "url": "https://finance.yahoo.com/media-advertising/articles/applovin-apos-criteo-deal-could-195326518.html",
-          "date": "2026-12-17",
-          "publisher": "MT Newswires"
-        },
-        {
-          "title": "AppLovin's Criteo Deal Could Accelerate Consumer Ads Expansion, Oppenheimer Says",
-          "url": "https://finance.yahoo.com/media-advertising/articles/applovin-apos-criteo-deal-could-171953359.html",
-          "date": "2026-12-17",
-          "publisher": "MT Newswires"
+          "title": "2 Space Stocks That Have Lost More Than Half Their Value Since May. I Think Both Are Worth Owning Through 2030.",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/2-space-stocks-lost-more-194301298.html",
+          "date": "2026-12-20",
+          "publisher": "Motley Fool"
         }
       ]
     },
     {
-      "ticker": "FTNT",
-      "nameKo": "포티넷",
-      "nameEn": "FORTINET INC",
-      "ratePct": 8.52,
-      "price": 194.78,
-      "amountUsd": 464979011,
-      "industry": "Software - Infrastructure",
-      "industryKo": "인프라 소프트웨어",
+      "ticker": "VST",
+      "nameKo": "비스트라 에너지",
+      "nameEn": "VISTRA CORP",
+      "ratePct": 6.06,
+      "price": 148.33,
+      "amountUsd": 197560727,
+      "industry": "Utilities - Independent Power Producers",
+      "industryKo": "민자 발전",
       "story": {
-        "headline": "AI 업무공간 FortiAgent 출시, Stephens 목표가 대폭 상향",
-        "detail": "포티넷이 네트워크와 보안 운영을 통합하는 AI 업무공간 FortiAgent를 내놓았다. Stephens는 목표주가를 136달러에서 185달러로 크게 올렸다. 신제품과 증권사 상향이 겹치며 주가가 올랐다. 다만 애널리스트 평균 의견은 중립(hold)이고 평균 목표주가는 152.27달러로, 이미 이를 웃도는 주가에서 부담이 있을 수 있다. 데이터센터 투자 부담을 다룬 분석도 나왔다.",
-        "quote": "Fortinet (FTNT) has an average rating of hold and mean price target of $152.27, according to analyst",
-        "quoteFrom": 0,
+        "headline": "아마존·X-에너지와 960MW 원전 프로젝트 추진 발표",
+        "detail": "아마존이 개발 가능성을 함께 탐색하는 합의를 했다는 소식에 비스트라와 X-에너지 주가가 함께 올랐다. 별도로 BofA는 목표주가를 201달러에서 206달러로 올리고 매수 의견을 유지했다. 다만 기사 제목상 '개발 탐색·추진' 단계여서 실제 건설과 가동까지는 시간이 걸릴 수 있다.",
+        "quote": "",
+        "quoteFrom": -1,
         "others": [
           {
             "n": 4,
-            "line": "포티넷의 데이터센터 투자가 주가에 부담이 될지 짚은 분석."
+            "line": "아마존이 펜실베이니아 960MW 원전 확장을 지원"
           }
         ],
         "refs": [
           0,
           2,
+          5,
+          6
+        ]
+      },
+      "news": [
+        {
+          "title": "Amazon Eyes 960 MW Nuclear Power Project With Vistra",
+          "url": "https://finance.yahoo.com/energy/articles/amazon-eyes-960-mw-nuclear-143200545.html",
+          "date": "2026-12-21",
+          "publisher": "GuruFocus.com"
+        },
+        {
+          "title": "Amazon Stock Climbs on Major Nuclear Energy Deal",
+          "url": "https://finance.yahoo.com/energy/articles/amazon-stock-climbs-major-nuclear-140430170.html",
+          "date": "2026-12-21",
+          "publisher": "GuruFocus.com"
+        },
+        {
+          "title": "BofA Adjusts Price Target on Vistra to $206 From $201, Keeps Buy Rating",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/bofa-adjusts-price-target-vistra-133521897.html",
+          "date": "2026-12-21",
+          "publisher": "MT Newswires"
+        },
+        {
+          "title": "XE Stock Rockets As X-Energy Partners With Vistra, Amazon On 960MW Nuclear Project",
+          "url": "https://finance.yahoo.com/energy/articles/xe-stock-rockets-x-energy-120648072.html",
+          "date": "2026-12-21",
+          "publisher": "Stocktwits"
+        },
+        {
+          "title": "Amazon Backs 960 MW Nuclear Expansion in Pennsylvania",
+          "url": "https://finance.yahoo.com/energy/articles/amazon-backs-960-mw-nuclear-114000618.html",
+          "date": "2026-12-21",
+          "publisher": "Oilprice.com"
+        },
+        {
+          "title": "Vistra and X-Energy Shares Rise Following Amazon Agreement to Explore 960 MW Nuclear Power Development at Beaver Valley",
+          "url": "https://finance.yahoo.com/energy/articles/vistra-x-energy-shares-rise-113822497.html",
+          "date": "2026-12-21",
+          "publisher": "InvestorsHub"
+        },
+        {
+          "title": "Vistra, Amazon, X-Energy Advance 960-MW Nuclear Project in Pennsylvania",
+          "url": "https://finance.yahoo.com/energy/articles/vistra-amazon-x-energy-advance-105458059.html",
+          "date": "2026-12-21",
+          "publisher": "MT Newswires"
+        }
+      ]
+    },
+    {
+      "ticker": "CSBR",
+      "nameKo": "챔피언스 온콜로지",
+      "nameEn": "CHAMPIONS ONCOLOGY INC",
+      "ratePct": 138.64,
+      "price": 16.1084,
+      "amountUsd": 178049157,
+      "industry": null,
+      "industryKo": null,
+      "story": {
+        "headline": "자회사 Corellia AI, 입센과 최대 8.8억달러 라이선스 계약",
+        "detail": "회사는 이번 계약이 자사의 다중오믹스(유전체 등 여러 생체 데이터를 합친) 종양 데이터의 가치를 입증한다고 밝혔다. 최대 금액은 개발·판매 성과에 따라 나눠 받는 구조가 일반적이어서 실제 수령액은 달라질 수 있다.",
+        "quote": "Transaction validates the power of Champions' deep multiomic oncology data to uncover novel tumor vulnerabilities and enable the development of differentiated therapeutics.",
+        "quoteFrom": 2,
+        "others": [],
+        "refs": [
+          0,
+          1,
+          2
+        ]
+      },
+      "news": [
+        {
+          "title": "Champions (CSBR) Surges Over 75% In Pre-Market On $880 Mln Ipsen Deal Via Subsidiary Corellia AI",
+          "url": "https://www.nasdaq.com/articles/champions-csbr-surges-over-75-pre-market-880-mln-ipsen-deal-subsidiary-corellia-ai",
+          "date": "2026-12-21",
+          "publisher": "RTTNews"
+        },
+        {
+          "title": "Top Premarket Gainers",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/top-premarket-gainers-115956046.html",
+          "date": "2026-12-21",
+          "publisher": "MT Newswires"
+        },
+        {
+          "title": "Champions Oncology Announces Corellia AI's Exclusive Licensing Agreement with Ipsen in a Deal Worth up to $880 Million",
+          "url": "https://finance.yahoo.com/technology/ai/articles/champions-oncology-announces-corellia-ais-070000877.html",
+          "date": "2026-12-21",
+          "publisher": "ACCESS Newswire"
+        }
+      ]
+    },
+    {
+      "ticker": "RBLX",
+      "nameKo": "로블록스",
+      "nameEn": "ROBLOX CORPORATION",
+      "ratePct": 7.66,
+      "price": 77.355,
+      "amountUsd": 156930398,
+      "industry": null,
+      "industryKo": null,
+      "story": {
+        "headline": "오펜하이머가 목표주가를 55달러에서 84달러로 대폭 상향",
+        "detail": "오펜하이머가 로블록스 목표주가를 55달러에서 84달러로 올리고 아웃퍼폼(시장 평균 이상 수익 예상) 의견을 유지했다. 투자의견 상향 소식이 이날 주가 상승의 직접 재료로 보인다. 다만 같은 기간 기사 중에는 로블록스가 월간 급등 뒤 매번 다시 떨어졌다는 분석도 있어 단기 변동성에 주의해야 한다.",
+        "quote": "",
+        "quoteFrom": -1,
+        "others": [],
+        "refs": [
+          0,
           5
         ]
       },
       "news": [
         {
-          "title": "Stephens Adjusts Fortinet Price Target to $185 From $136",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/stephens-adjusts-fortinet-price-target-131934227.html",
-          "date": "2026-12-18",
+          "title": "Oppenheimer Adjusts Roblox Price Target to $84 From $55, Maintains Outperform Rating",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/oppenheimer-adjusts-roblox-price-target-132516068.html",
+          "date": "2026-12-21",
           "publisher": "MT Newswires"
         },
         {
-          "title": "Market Cap Expansion Prompts Position Reduction in Fortinet (FTNT)",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/market-cap-expansion-prompts-position-154235399.html",
-          "date": "2026-12-17",
-          "publisher": "Insider Monkey"
+          "title": "Take-Two Is Down 19% From Its July High Despite GTA VI’s Record Launch. Will $200 Hold?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/two-down-19-july-high-101329046.html",
+          "date": "2026-12-21",
+          "publisher": "TIKR"
         },
         {
-          "title": "Fortinet Launches FortiAgent AI Workspace for Network, Security Operations",
-          "url": "https://finance.yahoo.com/technology/ai/articles/fortinet-launches-fortiagent-ai-workspace-150316504.html",
-          "date": "2026-12-17",
-          "publisher": "MT Newswires"
+          "title": "“Nobody’s Gonna Need a Game Engine Anymore,” per Emad Mostaque. So Where Does That Leave Roblox?",
+          "url": "https://finance.yahoo.com/technology/ai/articles/nobody-gonna-game-engine-anymore-110340509.html",
+          "date": "2026-12-19",
+          "publisher": "TIKR"
         },
         {
-          "title": "Open Systems Advances Autonomous SASE and Strengthens Its Advisory Board",
-          "url": "https://finance.yahoo.com/technology/ai/articles/open-systems-advances-autonomous-sase-150000408.html",
-          "date": "2026-12-17",
-          "publisher": "PR Newswire"
+          "title": "Bank of America says buy these stocks for 2027 and beyond",
+          "url": "https://www.cnbc.com/2026/12/19/stocks-to-buy-in-2027-according-to-bank-of-americas-recommendations.html",
+          "date": "2026-12-19",
+          "publisher": "CNBC"
         },
         {
-          "title": "Will Fortinet's Data Center Capex Weigh on the Stock Ahead?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/fortinets-data-center-capex-weigh-141700670.html",
-          "date": "2026-12-17",
-          "publisher": "Zacks"
-        },
-        {
-          "title": "Fortinet Introduces FortiAgent to Unify Network and Security Operations Across the Security Fabric",
-          "url": "https://finance.yahoo.com/technology/ai/articles/fortinet-introduces-fortiagent-unify-network-140000411.html",
-          "date": "2026-12-17",
-          "publisher": "GlobeNewswire"
-        },
-        {
-          "title": "Fortinet (FTNT) Outperforms Broader Market: What You Need to Know",
-          "url": "https://www.nasdaq.com/articles/fortinet-ftnt-outperforms-broader-market-what-you-need-know-0",
-          "date": "2026-12-16",
-          "publisher": "Zacks"
-        },
-        {
-          "title": "Fortinet (FTNT) Advances While Market Declines: Some Information for Investors",
-          "url": "https://www.nasdaq.com/articles/fortinet-ftnt-advances-while-market-declines-some-information-investors",
-          "date": "2026-12-15",
-          "publisher": "Zacks"
-        }
-      ]
-    },
-    {
-      "ticker": "NET",
-      "nameKo": "클라우드플레어",
-      "nameEn": "CLOUDFLARE INC",
-      "ratePct": 5.21,
-      "price": 385.1105,
-      "amountUsd": 278812300,
-      "industry": "Software - Infrastructure",
-      "industryKo": "인프라 소프트웨어",
-      "story": {
-        "headline": "Nebius와 제휴 소식 속 AI 계약 기대 이어져",
-        "detail": "클라우드플레어가 Nebius의 AI 클라우드 플랫폼에 보안·트래픽 관리 기능을 넣는 제휴를 맺었다는 소식이 나왔다. Nebius 주가는 하루 9.57% 올랐다고 전해졌다. 클라우드플레어 CEO 발언이 인텔·AMD·Arm에 호재라는 기사도 있었다. 다만 클라우드플레어 자체의 오늘 상승을 직접 설명한 기사는 없다. 내부자가 453만 달러 상당 주식을 매도했다는 공시도 있었다.",
-        "quote": "Nebius Group (NasdaqGS:NBIS) is back in focus after a sector wide shift in financing costs and a new partnership with Cloudflare that plugs advanced security and traffic management directly into its AI cloud platform.",
-        "quoteFrom": 0,
-        "others": [],
-        "refs": [
-          0,
-          5,
-          6
-        ]
-      },
-      "news": [
-        {
-          "title": "Nebius Group (NBIS) Jumped, But What Is Drawing Fresh Attention?",
-          "url": "https://finance.yahoo.com/technology/ai/articles/nebius-group-nbis-jumped-drawing-140707856.html",
+          "title": "Take-Two’s Forecast Implies “Something Like 34 Million Copies” of GTA 6, Nicole Lapin Says. Is the Guide Too Conservative?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/two-forecast-implies-something-34-190845033.html",
           "date": "2026-12-18",
-          "publisher": "Simply Wall St."
+          "publisher": "TIKR"
         },
         {
-          "title": "Jamie Dimon Sets Urgent July 2027 Quantum Target",
-          "url": "https://finance.yahoo.com/technology/ai/articles/jamie-dimon-sets-urgent-july-133103508.html",
-          "date": "2026-12-18",
-          "publisher": "GuruFocus.com"
-        },
-        {
-          "title": "Where Did FFIV Stock's Gains Really Come From?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/where-did-ffiv-stocks-gains-132336143.html",
+          "title": "Roblox Stock Fell Back After Every Past Monthly Surge",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/roblox-stock-fell-back-every-123017117.html",
           "date": "2026-12-18",
           "publisher": "Trefis"
         },
         {
-          "title": "What Did Cloudflare Tell You Before Its Stock Ran?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/did-cloudflare-tell-stock-ran-122340948.html",
+          "title": "Paysafe Envision Formula E Team Launches ‘Build & Race Tycoon’ on Roblox",
+          "url": "https://finance.yahoo.com/media-advertising/articles/paysafe-envision-formula-e-team-090100311.html",
           "date": "2026-12-18",
-          "publisher": "Trefis"
-        },
-        {
-          "title": "IBM, Cloudflare want new digital locks. XDC is testing 5 designs",
-          "url": "https://finance.yahoo.com/technology/ai/articles/ibm-cloudflare-want-digital-locks-231700135.html",
-          "date": "2026-12-17",
-          "publisher": "TheStreet"
-        },
-        {
-          "title": "Cloudflare Insider Sold Shares Worth $4,534,174, According to a Recent SEC Filing",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/cloudflare-insider-sold-shares-worth-224445878.html",
-          "date": "2026-12-17",
-          "publisher": "MT Newswires"
-        },
-        {
-          "title": "Cloudflare CEO Thomas Seifert Just Delivered Great News for Intel, AMD, and Arm",
-          "url": "https://finance.yahoo.com/technology/ai/articles/cloudflare-ceo-thomas-seifert-just-224401370.html",
-          "date": "2026-12-17",
-          "publisher": "Motley Fool"
-        },
-        {
-          "title": "DDoS Protection and Mitigation Market Forecast to Grow from $6.90 Billion (2026) to $13.01 Billion by 2031, Profiling Akamai, Cloudflare, NETSCOUT & 30 Other Key Players",
-          "url": "https://finance.yahoo.com/technology/articles/ddos-protection-mitigation-market-forecast-164500035.html",
-          "date": "2026-12-17",
-          "publisher": "GlobeNewswire"
+          "publisher": "Business Wire"
         }
       ]
     },
     {
-      "ticker": "FFIV",
-      "nameKo": "F5",
-      "nameEn": "F5 INC",
-      "ratePct": 6.6,
-      "price": 471.01,
-      "amountUsd": 247747963,
-      "industry": "Software - Infrastructure",
-      "industryKo": "인프라 소프트웨어",
-      "story": {
-        "headline": "양자 암호 전환·AI 수요로 장비 교체 기대",
-        "detail": "F5 경영진은 Barclays 애널리스트와의 대담에서 양자 내성 암호(양자컴퓨터 공격에 견디는 암호)로의 전환이 고객의 장비 업그레이드와 용량 구매를 앞당기고, AI가 애플리케이션 전달·보안 제품 수요를 키운다고 밝혔다. 이런 성장 기대가 주가에 영향을 줬을 수 있다. 다만 오늘 상승을 직접 설명한 기사는 없다.",
-        "quote": "F5 (NASDAQ:FFIV) expects the shift to post-quantum cryptography to accelerate customer upgrades and capacity purchases, while artificial intelligence is driving demand for application delivery and security products, executives said during a discussion with Barclays analyst Tim Long.",
-        "quoteFrom": 1,
-        "others": [],
-        "refs": [
-          1
-        ]
-      },
-      "news": [
-        {
-          "title": "Where Did FFIV Stock's Gains Really Come From?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/where-did-ffiv-stocks-gains-132336143.html",
-          "date": "2026-12-18",
-          "publisher": "Trefis"
-        },
-        {
-          "title": "F5 Sees Quantum Security Driving Faster Upgrades as AI Demand Grows",
-          "url": "https://finance.yahoo.com/technology/ai/articles/f5-sees-quantum-security-driving-061210327.html",
-          "date": "2026-12-15",
-          "publisher": "MarketBeat"
-        }
-      ]
-    },
-    {
-      "ticker": "IONQ",
-      "nameKo": "아이온큐",
-      "nameEn": "IONQ INC",
-      "ratePct": 7.89,
-      "price": 35.656,
-      "amountUsd": 242511253,
+      "ticker": "RIVN",
+      "nameKo": "리비안 오토모티브",
+      "nameEn": "RIVIAN AUTOMOTIVE INC",
+      "ratePct": 6.13,
+      "price": 13.34,
+      "amountUsd": 114907078,
       "industry": null,
       "industryKo": null,
       "story": {
@@ -506,256 +261,414 @@ window.MOVERS_DATA = {
         "detail": "기사로는 이유를 찾지 못했다",
         "quote": "",
         "quoteFrom": -1,
-        "others": [],
+        "others": [
+          {
+            "n": 0,
+            "line": "R2 원가 절감 효과가 부품값 상승을 앞설 수 있을지가 관건이라는 분석"
+          },
+          {
+            "n": 1,
+            "line": "자율주행 경쟁에서 리비안의 강점이 더 가치가 커졌다는 기사"
+          }
+        ],
         "refs": []
       },
       "news": [
         {
-          "title": "IonQ Stock Faces Major Growth Test Heading Into 2027",
-          "url": "https://finance.yahoo.com/technology/ai/articles/ionq-stock-faces-major-growth-134520732.html",
-          "date": "2026-12-18",
-          "publisher": "GuruFocus.com"
-        },
-        {
-          "title": "Should I Buy IonQ Stock Now?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/buy-ionq-stock-now-110919807.html",
-          "date": "2026-12-18",
+          "title": "Can Rivian's R2 Savings Outrun Rising Part Costs?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/rivians-r2-savings-outrun-rising-145348398.html",
+          "date": "2026-12-21",
           "publisher": "Trefis"
         },
         {
-          "title": "IonQ Stock Outlook: Should You Consider Buying Ahead of 2027?",
-          "url": "https://www.nasdaq.com/articles/ionq-stock-outlook-should-you-consider-buying-ahead-2027",
-          "date": "2026-12-17",
-          "publisher": "Zacks"
+          "title": "Rivian's Secret Weapon in the Self-Driving Race Just Got More Valuable",
+          "url": "https://finance.yahoo.com/technology/ai/articles/rivians-secret-weapon-self-driving-102602227.html",
+          "date": "2026-12-21",
+          "publisher": "Motley Fool"
         },
         {
-          "title": "IonQ (IONQ) Expands Into India With A Quantum Computing Centre",
-          "url": "https://finance.yahoo.com/technology/ai/articles/ionq-ionq-expands-india-quantum-200942640.html",
-          "date": "2026-12-17",
-          "publisher": "Simply Wall St."
+          "title": "Forget Robotaxis: Rivian's AI Ambitions Are Much Bigger Than You Think",
+          "url": "https://finance.yahoo.com/technology/ai/articles/forget-robotaxis-rivians-ai-ambitions-164301667.html",
+          "date": "2026-12-20",
+          "publisher": "Motley Fool"
         },
         {
-          "title": "IonQ Is Down 35% in a Year. “Q-Day Is Coming Much Faster Than Predicted,” Says Its CEO. Time to Buy?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/ionq-down-35-q-day-112704297.html",
-          "date": "2026-12-17",
-          "publisher": "TIKR"
+          "title": "Rivian's New Robotaxi Has 2 Advantages Investors Shouldn't Overlook",
+          "url": "https://finance.yahoo.com/technology/articles/rivians-robotaxi-2-advantages-investors-160301727.html",
+          "date": "2026-12-20",
+          "publisher": "Motley Fool"
         },
         {
-          "title": "Prediction: A $1,000 Investment in IonQ Will Be Worth This Much by the End of 2027",
-          "url": "https://www.nasdaq.com/articles/prediction-1000-investment-ionq-will-be-worth-much-end-2027",
-          "date": "2026-12-16",
-          "publisher": "The Motley Fool"
-        },
-        {
-          "title": "1 Reason IonQ Could Be the Best Quantum Computing Stock to Buy Before 2027",
-          "url": "https://www.nasdaq.com/articles/1-reason-ionq-could-be-best-quantum-computing-stock-buy-2027-0",
-          "date": "2026-12-16",
-          "publisher": "The Motley Fool"
-        },
-        {
-          "title": "Trump Plans Export Curbs on Quantum Tech. IonQ’s CEO Already Calls Its R&D “a National Asset”",
-          "url": "https://finance.yahoo.com/technology/ai/articles/trump-plans-export-curbs-quantum-220513780.html",
-          "date": "2026-12-16",
+          "title": "Musk: Used Model S or X With AI4 Will “Ultimately Exceed Their Original Price.” Tesla’s Falling Deliveries Need That",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/musk-used-model-x-ai4-192115335.html",
+          "date": "2026-12-19",
           "publisher": "TIKR"
         }
       ]
     },
     {
-      "ticker": "CCL",
-      "nameKo": "카니발",
-      "nameEn": "CARNIVAL CORP LTD",
-      "ratePct": 6.42,
-      "price": 31.225,
-      "amountUsd": 238452117,
+      "ticker": "ONDS",
+      "nameKo": "온다스",
+      "nameEn": "ONDAS INC",
+      "ratePct": 9.94,
+      "price": 5.145,
+      "amountUsd": 99315098,
       "industry": null,
       "industryKo": null,
       "story": {
-        "headline": "역대 최고 연간 매출·수익률로 가이던스 상회",
-        "detail": "카니발이 회계연도 4분기 실적을 내놓았다. 조정 주당순이익(EPS)은 0.24달러로 시장 예상 0.25달러에 약간 못 미쳤지만, 매출은 늘었고 회사는 연간 매출·순수익률(net yield)·조정 순이익이 모두 사상 최고이며 가이던스(회사 전망)를 웃돌았다고 밝혔다. 장 초반 주가는 4.7% 올랐다. 다만 분기 EPS가 예상에 미달한 점과 임원 교체 발표가 같이 나온 점은 유의해야 한다.",
-        "quote": "Investing.com -- Carnival Corporation (NYSE: CCL) reported fourth-quarter adjusted earnings per share of $0.24, falling $0.01 short of the analyst consensus of $0.25.",
+        "headline": "자회사 DZYNE, 최대 5억달러 미 육군 드론 방어 계약",
+        "detail": "온다스 자회사 DZYNE이 미 육군으로부터 최대 5억달러 규모 대드론(적 드론 방어) 계약을 받았고, 헤그세스 장관이 드론 구매가 몇 주 안에 이뤄진다고 말한 점이 분위기를 끌어올렸다. 이 영향으로 주가는 일주일간 17% 올랐다. 다만 5억달러는 상한선이고 첫 주문은 100만달러 미만이며, 애널리스트의 2027년 매출 추정치는 이미 회사 목표와 비슷하다. 오늘 상승을 직접 설명한 기사는 없다.",
+        "quote": "The contract is a ceiling with a first order under $1 million, and analysts' 2027 revenue estimates already match Ondas's own target.",
         "quoteFrom": 1,
+        "others": [],
+        "refs": [
+          1,
+          2
+        ]
+      },
+      "news": [
+        {
+          "title": "Kratos Is Down 75% From Its January High. Is It Time to Sell, or Load Up?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/kratos-down-75-january-high-143943495.html",
+          "date": "2026-12-20",
+          "publisher": "TIKR"
+        },
+        {
+          "title": "Ondas Soars 17% in a Week on an Army Counter-Drone Contract as Hegseth Says Drone Buying Is “Moving in Weeks”",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/ondas-soars-17-week-army-103446054.html",
+          "date": "2026-12-19",
+          "publisher": "TIKR"
+        },
+        {
+          "title": "ONDS Stock Looks To Snap 3 Month Losing Streak – Ondas’ DZYNE Wins $500M Pentagon Counter-Drone Contract",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/onds-stock-looks-snap-3-065939819.html",
+          "date": "2026-12-18",
+          "publisher": "Stocktwits"
+        }
+      ]
+    },
+    {
+      "ticker": "TEM",
+      "nameKo": "템퍼스 AI",
+      "nameEn": "TEMPUS AI INC",
+      "ratePct": 7.02,
+      "price": 72.46,
+      "amountUsd": 86037048,
+      "industry": "Health Information Services",
+      "industryKo": "헬스케어 정보서비스",
+      "story": {
+        "headline": "",
+        "detail": "기사로는 이유를 찾지 못했다",
+        "quote": "",
+        "quoteFrom": -1,
         "others": [
           {
-            "n": 5,
-            "line": "카니발이 경영진 인사 변경을 발표."
+            "n": 1,
+            "line": "최근 일주일 20.6% 상승, 신규 암 데이터 제품 출시로 밸류에이션 논의"
+          },
+          {
+            "n": 0,
+            "line": "CEO 렙코프스키가 12월 17일 약 1,293만달러어치 주식 매도"
+          }
+        ],
+        "refs": []
+      },
+      "news": [
+        {
+          "title": "Tempus AI Insider Sold Shares Worth $12,932,131, According to a Recent SEC Filing",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/tempus-ai-insider-sold-shares-091222940.html",
+          "date": "2026-12-21",
+          "publisher": "MT Newswires"
+        },
+        {
+          "title": "Tempus AI (TEM) Stock Could Be Undervalued On Its 21% Jump",
+          "url": "https://finance.yahoo.com/healthcare/articles/tempus-ai-tem-stock-could-032049800.html",
+          "date": "2026-12-18",
+          "publisher": "Simply Wall St."
+        }
+      ]
+    },
+    {
+      "ticker": "XE",
+      "nameKo": "X-에너지",
+      "nameEn": "X-ENERGY INC",
+      "ratePct": 6.62,
+      "price": 10.14,
+      "amountUsd": 79105466,
+      "industry": null,
+      "industryKo": null,
+      "story": {
+        "headline": "아마존·비스트라와 960MW 원전 프로젝트 협력",
+        "detail": "X-에너지가 아마존, 비스트라와 펜실베이니아에서 1GW급 첨단 소형모듈원전(SMR) 프로젝트 개발을 추진한다고 발표했고 주가가 올랐다. 보도에 따르면 아마존이 비버밸리 부지의 960MW 원전 개발 가능성을 탐색하기로 했다. 다만 탐색·개발 추진 단계라 사업 확정과는 거리가 있다.",
+        "quote": "",
+        "quoteFrom": -1,
+        "others": [
+          {
+            "n": 6,
+            "line": "X-에너지 내부자가 약 294만달러어치 주식 매도"
           }
         ],
         "refs": [
           1,
           2,
-          6
+          3,
+          4
         ]
       },
       "news": [
         {
-          "title": "Carnival Sales Rise on Cruise Demand",
-          "url": "https://finance.yahoo.com/m/5094d5f6-5d6c-3203-bd57-98a43caa2747/carnival-sales-rise-on-cruise.html",
-          "date": "2026-12-18",
-          "publisher": "The Wall Street Journal"
+          "title": "Amazon Stock Climbs on Major Nuclear Energy Deal",
+          "url": "https://finance.yahoo.com/energy/articles/amazon-stock-climbs-major-nuclear-140430170.html",
+          "date": "2026-12-21",
+          "publisher": "GuruFocus.com"
         },
         {
-          "title": "Carnival Corp. fourth-quarter earnings miss estimates, but stock rises premarket",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/carnival-corp-fourth-quarter-earnings-145135859.html",
-          "date": "2026-12-18",
-          "publisher": "Investing.com"
+          "title": "XE Stock Rockets As X-Energy Partners With Vistra, Amazon On 960MW Nuclear Project",
+          "url": "https://finance.yahoo.com/energy/articles/xe-stock-rockets-x-energy-120648072.html",
+          "date": "2026-12-21",
+          "publisher": "Stocktwits"
         },
         {
-          "title": "Carnival's Fiscal Q4 Adjusted Earnings Fall, Revenue Rises; Shares Rise",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/carnival-apos-fiscal-q4-adjusted-143655593.html",
-          "date": "2026-12-18",
+          "title": "Vistra and X-Energy Shares Rise Following Amazon Agreement to Explore 960 MW Nuclear Power Development at Beaver Valley",
+          "url": "https://finance.yahoo.com/energy/articles/vistra-x-energy-shares-rise-113822497.html",
+          "date": "2026-12-21",
+          "publisher": "InvestorsHub"
+        },
+        {
+          "title": "Vistra, Amazon, X-Energy Advance 960-MW Nuclear Project in Pennsylvania",
+          "url": "https://finance.yahoo.com/energy/articles/vistra-amazon-x-energy-advance-105458059.html",
+          "date": "2026-12-21",
           "publisher": "MT Newswires"
         },
         {
-          "title": "Carnival (CCL) Tops Q4 Earnings and Revenue Estimates",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/carnival-ccl-tops-q4-earnings-142501332.html",
-          "date": "2026-12-18",
-          "publisher": "Zacks"
+          "title": "X-energy, Amazon, Vistra Announce 1 GW Advanced SMR Project in Pennsylvania",
+          "url": "https://finance.yahoo.com/energy/articles/x-energy-amazon-vistra-announce-100000362.html",
+          "date": "2026-12-21",
+          "publisher": "GlobeNewswire"
         },
         {
-          "title": "Carnival: Fiscal Q4 Earnings Snapshot",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/carnival-fiscal-q4-earnings-snapshot-142129454.html",
-          "date": "2026-12-18",
-          "publisher": "Associated Press"
-        },
-        {
-          "title": "Carnival Corporation Announces Executive Leadership Changes",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/carnival-corporation-announces-executive-leadership-142000941.html",
-          "date": "2026-12-18",
+          "title": "Vistra, Amazon, and X-energy Partner to Advance Development of 1-Gigawatt Advanced Nuclear Project in PJM",
+          "url": "https://finance.yahoo.com/energy/articles/vistra-amazon-x-energy-partner-100000909.html",
+          "date": "2026-12-21",
           "publisher": "PR Newswire"
         },
         {
-          "title": "CARNIVAL CORPORATION OUTPERFORMS GUIDANCE, DELIVERING BEST EVER FULL YEAR REVENUES, NET YIELDS AND ADJUSTED NET INCOME",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/carnival-corporation-outperforms-guidance-delivering-141500482.html",
-          "date": "2026-12-18",
-          "publisher": "PR Newswire"
-        },
-        {
-          "title": "Is It Worth Investing in Carnival (CCL) Based on Wall Street's Bullish Views?",
-          "url": "https://www.nasdaq.com/articles/it-worth-investing-carnival-ccl-based-wall-streets-bullish-views",
-          "date": "2026-12-15",
-          "publisher": "Zacks"
+          "title": "X-Energy Insider Sold Shares Worth $2,943,500, According to a Recent SEC Filing",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/x-energy-insider-sold-shares-083540743.html",
+          "date": "2026-12-21",
+          "publisher": "MT Newswires"
         }
       ]
     },
     {
-      "ticker": "BB",
-      "nameKo": "블랙베리",
-      "nameEn": "BLACKBERRY LTD",
-      "ratePct": 12.81,
-      "price": 13.21,
-      "amountUsd": 192174813,
+      "ticker": "MYND",
+      "nameKo": "마인드 AI(ADS)",
+      "nameEn": "MYND AI INC SPON ADS EACH REPR 75 ORD SHS (R/S)",
+      "ratePct": 63.62,
+      "price": 1.26,
+      "amountUsd": 63708410,
       "industry": null,
       "industryKo": null,
       "story": {
-        "headline": "QNX 사상 최대 매출에 연간 전망 상향",
-        "detail": "블랙베리의 회계 3분기 매출은 전년보다 15% 늘어난 1억 6,370만 달러로 예상을 웃돌았다. 차량용 소프트웨어 QNX 매출이 사상 최고였고 연간 전망도 올렸다. RBC는 목표주가를 11달러로 올렸고, CEO는 엔비디아·퀄컴 관련 새 기회를 시사했다. 다만 4분기 매출 가이던스가 예상에 못 미쳐 한때 3.5% 하락했다는 보도도 있어 변동성이 크다.",
-        "quote": "Blackberry (TSX:BB) beat fiscal third-quarter expectations and raised its full-year forecasts following record revenue from its QNX automotive software business.",
+        "headline": "대주주 NetDragon과 1,250만달러 지분 정산 합의",
+        "detail": "마인드 AI가 대주주 NetDragon과 재고관리·컨설팅 계약을 수정하며 1,250만달러를 지분으로 정산하는 방안에 합의했다고 밝혔다. 회사는 이를 대주주의 지속적인 지원 의지를 보여주는 것이라고 설명했다. 이 소식이 주가 급등의 재료로 보인다. 다만 지분 정산은 주식 수 증가(희석) 가능성이 있어 주의가 필요하다.",
+        "quote": "",
+        "quoteFrom": -1,
+        "others": [],
+        "refs": [
+          0
+        ]
+      },
+      "news": [
+        {
+          "title": "Mynd.ai Announces Agreement with Majority Shareholder NetDragon on Proposed $12.5 Million Equity Settlement, Demonstrates Continued Support and Commitment to the Company",
+          "url": "https://finance.yahoo.com/technology/ai/articles/mynd-ai-announces-agreement-majority-114500943.html",
+          "date": "2026-12-21",
+          "publisher": "PR Newswire"
+        }
+      ]
+    },
+    {
+      "ticker": "PRAX",
+      "nameKo": "프락시스 프리시전 메디신",
+      "nameEn": "PRAXIS PRECISION MEDICINES INC",
+      "ratePct": 8.18,
+      "price": 339.9021,
+      "amountUsd": 51215429,
+      "industry": "Biotechnology",
+      "industryKo": "바이오테크",
+      "story": {
+        "headline": "",
+        "detail": "기사로는 이유를 찾지 못했다",
+        "quote": "",
+        "quoteFrom": -1,
+        "others": [
+          {
+            "n": 2,
+            "line": "FDA가 간질약 거절 서한을 공개하며 12월 18일 11% 하락, 니덤은 매수 기회로 평가"
+          },
+          {
+            "n": 1,
+            "line": "웨드부시는 렐루트리진 승인 관련 문제가 이전 우려와 비슷하다고 평가"
+          }
+        ],
+        "refs": []
+      },
+      "news": [
+        {
+          "title": "3 Trending Stocks Analysts Are Watching Today, December 18",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/3-trending-stocks-analysts-watching-222115264.html",
+          "date": "2026-12-18",
+          "publisher": "TipRanks"
+        },
+        {
+          "title": "Praxis Precision's Recent Issues With Relutrigine Approval Mirror Previous Concerns, Wedbush Says",
+          "url": "https://finance.yahoo.com/healthcare/articles/praxis-precision-apos-recent-issues-201756357.html",
+          "date": "2026-12-18",
+          "publisher": "MT Newswires"
+        },
+        {
+          "title": "Praxis Sinks 11% as FDA Publishes Epilepsy Drug Rejection Letter: Needham Sees “A Buying Opportunity”",
+          "url": "https://finance.yahoo.com/healthcare/articles/praxis-sinks-11-fda-publishes-195655016.html",
+          "date": "2026-12-18",
+          "publisher": "TIKR"
+        },
+        {
+          "title": "PRAX Stock Set For Worst Day In Six Months As FDA Details Epilepsy Drug Rejection; Analyst Says EMERALD ‘Was Always The Bigger Prize’",
+          "url": "https://finance.yahoo.com/healthcare/articles/prax-stock-set-worst-day-194716129.html",
+          "date": "2026-12-18",
+          "publisher": "Stocktwits"
+        },
+        {
+          "title": "Praxis Precision Shares Fall After Recent FDA Setback",
+          "url": "https://finance.yahoo.com/healthcare/articles/praxis-precision-shares-fall-recent-182458083.html",
+          "date": "2026-12-18",
+          "publisher": "MT Newswires"
+        }
+      ]
+    },
+    {
+      "ticker": "AGLT",
+      "nameKo": "어질리티 로보틱스",
+      "nameEn": "AGILITY ROBOTICS INC",
+      "ratePct": 9.64,
+      "price": 14.7901,
+      "amountUsd": 40029258,
+      "industry": null,
+      "industryKo": null,
+      "story": {
+        "headline": "2027년 Digit 5 납품 계획, 3억달러 확정 주문",
+        "detail": "어질리티 로보틱스는 상장 직후 사업 설명회에서 차세대 휴머노이드 로봇 Digit 5를 2027년 상반기부터 초기 납품한다고 밝혔다. 기사에 따르면 확정 주문은 3억달러 규모다. 휴머노이드 상용화 보고서에서도 물류·자동차 제조가 유료 도입을 이끈다며 어질리티를 주요 기업으로 소개했다. 다만 오늘 상승을 직접 설명한 기사는 없다.",
+        "quote": "Agility Robotics (NASDAQ:AGLT) said it plans to begin early deliveries of its next-generation Digit 5 humanoid robot in the first half of 2027, as the newly public company works to convert customer interest into deployments and revenue.",
         "quoteFrom": 1,
+        "others": [],
+        "refs": [
+          1,
+          0
+        ]
+      },
+      "news": [
+        {
+          "title": "Humanoid Robot Commercialization Report 2026: Logistics and Automotive Manufacturing Lead Paid Deployments as Investment Surges, Profiling Agility Robotics, Figure AI, UBTECH & Other Key Players",
+          "url": "https://finance.yahoo.com/technology/ai/articles/humanoid-robot-commercialization-report-2026-142000184.html",
+          "date": "2026-12-21",
+          "publisher": "GlobeNewswire"
+        },
+        {
+          "title": "Agility Robotics Targets 2027 Digit 5 Deliveries With $300 Million in Committed Orders",
+          "url": "https://finance.yahoo.com/technology/ai/articles/agility-robotics-targets-2027-digit-221203852.html",
+          "date": "2026-12-20",
+          "publisher": "MarketBeat"
+        },
+        {
+          "title": "Agility Robotics (AGLT) Explodes as Investors Eye This Multi-Billion-Dollar Opportunity",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/agility-robotics-aglt-explodes-investors-001232093.html",
+          "date": "2026-12-20",
+          "publisher": "Insider Monkey"
+        },
+        {
+          "title": "Robotics component stocks and the 2027 production ramp",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/robotics-component-stocks-2027-production-201437262.html",
+          "date": "2026-12-18",
+          "publisher": "Investing.com"
+        },
+        {
+          "title": "Agility Robotics (AGLT) Shares On Fire After $9B Market Opportunity",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/agility-robotics-aglt-shares-fire-023750175.html",
+          "date": "2026-12-18",
+          "publisher": "Insider Monkey"
+        }
+      ]
+    },
+    {
+      "ticker": "MLYS",
+      "nameKo": "미네랄리스 테라퓨틱스",
+      "nameEn": "MINERALYS THERAPEUTICS INC",
+      "ratePct": 5.06,
+      "price": 13.28,
+      "amountUsd": 39152760,
+      "industry": null,
+      "industryKo": null,
+      "story": {
+        "headline": "FDA, 고혈압 신약 로힙토 승인",
+        "detail": "미국 FDA가 미네랄리스의 로힙토(lorundrostat)를 다른 약으로 혈압이 충분히 조절되지 않는 성인 고혈압 치료제로 승인했다. 다른 혈압약과 함께 쓰는 병용 요법이다. 승인 직전에는 경쟁사 아스트라제네카 약의 부진한 출시 영향으로 52주 신저가를 기록한 상태였다.",
+        "quote": "",
+        "quoteFrom": -1,
         "others": [],
         "refs": [
           0,
           1,
           3,
           4,
-          6
+          5
         ]
       },
       "news": [
         {
-          "title": "What BlackBerry (BB) Said on Its Q3 Earnings Call",
-          "url": "https://www.nasdaq.com/articles/what-blackberry-bb-said-its-q3-earnings-call",
-          "date": "2026-12-18",
-          "publisher": "MarketBeat"
+          "title": "Mineralys (MLYS) Wins FDA Approval For Lohypto To Treat Uncontrolled Hypertension; Stock Up",
+          "url": "https://www.nasdaq.com/articles/mineralys-mlys-wins-fda-approval-lohypto-treat-uncontrolled-hypertension-stock",
+          "date": "2026-12-21",
+          "publisher": "RTTNews"
         },
         {
-          "title": "BlackBerry Q3 revenue climbs 15% on record QNX sales",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/blackberry-q3-revenue-climbs-15-140600583.html",
-          "date": "2026-12-18",
-          "publisher": "Proactive"
+          "title": "Mineralys Therapeutics stock jumps 12% on FDA approval of blood pressure drug",
+          "url": "https://finance.yahoo.com/healthcare/articles/mineralys-therapeutics-stock-jumps-12-143605222.html",
+          "date": "2026-12-21",
+          "publisher": "Investing.com"
         },
         {
-          "title": "BB Q3 Earnings Call Takeaways Highlight QNX Growth and Raised Outlook",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/bb-q3-earnings-call-takeaways-140000930.html",
-          "date": "2026-12-18",
-          "publisher": "Zacks"
-        },
-        {
-          "title": "BlackBerry Price Target Raised to $11 at RBC",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/blackberry-price-target-raised-11-124124223.html",
-          "date": "2026-12-18",
+          "title": "Sector Update: Healthcare",
+          "url": "https://finance.yahoo.com/healthcare/articles/sector-healthcare-135516021.html",
+          "date": "2026-12-21",
           "publisher": "MT Newswires"
         },
         {
-          "title": "BlackBerry Shares Fall 3.5% as Fourth-Quarter Revenue Guidance Misses Estimates Despite Q3 Earnings Beat",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/blackberry-shares-fall-3-5-111231869.html",
-          "date": "2026-12-18",
-          "publisher": "InvestorsHub"
+          "title": "Mineralys Therapeutics Wins US FDA Approval for Hypertension Treatment",
+          "url": "https://finance.yahoo.com/healthcare/articles/mineralys-therapeutics-wins-us-fda-125050404.html",
+          "date": "2026-12-21",
+          "publisher": "MT Newswires"
         },
         {
-          "title": "Cars Are Like Phones, Which Is Bringing BlackBerry Back",
-          "url": "https://finance.yahoo.com/m/36a0e4f5-0005-3ff9-88ed-2faa4b207b79/cars-are-like-phones%2C-which.html",
-          "date": "2026-12-18",
-          "publisher": "Barrons.com"
-        },
-        {
-          "title": "BlackBerry Sees New Growth Beyond Cars – CEO Says ‘Stay Tuned’ On Nvidia, Qualcomm-Led Opportunities",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/blackberry-sees-growth-beyond-cars-031140447.html",
-          "date": "2026-12-18",
-          "publisher": "Stocktwits"
-        },
-        {
-          "title": "BlackBerry (BB) Q3 Earnings and Revenues Surpass Estimates",
-          "url": "https://www.nasdaq.com/articles/blackberry-bb-q3-earnings-and-revenues-surpass-estimates",
-          "date": "2026-12-17",
-          "publisher": "Zacks"
-        }
-      ]
-    },
-    {
-      "ticker": "OKTA",
-      "nameKo": "옥타",
-      "nameEn": "OKTA INC",
-      "ratePct": 5.72,
-      "price": 224.95,
-      "amountUsd": 147618939,
-      "industry": "Software - Infrastructure",
-      "industryKo": "인프라 소프트웨어",
-      "story": {
-        "headline": "",
-        "detail": "기사로는 이유를 찾지 못했다",
-        "quote": "",
-        "quoteFrom": -1,
-        "others": [],
-        "refs": []
-      },
-      "news": [
-        {
-          "title": "Okta (OKTA) Just Overtook the 50-Day Moving Average",
-          "url": "https://www.nasdaq.com/articles/okta-okta-just-overtook-50-day-moving-average",
-          "date": "2026-12-16",
-          "publisher": "Zacks"
-        },
-        {
-          "title": "Okta Names Carahsoft 2026 AMER Public Sector Partner of the Year",
-          "url": "https://finance.yahoo.com/technology/articles/okta-names-carahsoft-2026-amer-170000764.html",
-          "date": "2026-12-16",
+          "title": "FDA Approves Mineralys Therapeutics' Lohypto™ (lorundrostat) for Adults with Hypertension Not Adequately Controlled on Other Antihypertensive Medications",
+          "url": "https://finance.yahoo.com/news/fda-approves-mineralys-therapeutics-lohypto-120000948.html",
+          "date": "2026-12-21",
           "publisher": "GlobeNewswire"
         },
         {
-          "title": "Can Identity Governance Become a Bigger Growth Engine for Okta?",
-          "url": "https://www.nasdaq.com/articles/can-identity-governance-become-bigger-growth-engine-okta",
-          "date": "2026-12-15",
-          "publisher": "Zacks"
+          "title": "MLYS Stock Hits Fresh 52-Week Lows Ahead Of FDA Decision On Hypertension Drug: Retail Pins Selloff To Rival AstraZeneca Drug’s Soft Launch",
+          "url": "https://finance.yahoo.com/healthcare/articles/mlys-stock-hits-fresh-52-224858979.html",
+          "date": "2026-12-18",
+          "publisher": "Stocktwits"
         }
       ]
     },
     {
-      "ticker": "NTSK",
-      "nameKo": "넷스코프",
-      "nameEn": "NETSKOPE INC",
-      "ratePct": 8.91,
-      "price": 39.25,
-      "amountUsd": 138254985,
+      "ticker": "AMOD",
+      "nameKo": "알파 모더스",
+      "nameEn": "ALPHA MODUS HOLDINGS INC",
+      "ratePct": 59.27,
+      "price": 0.0919,
+      "amountUsd": 36689321,
       "industry": null,
       "industryKo": null,
       "story": {
@@ -769,129 +682,98 @@ window.MOVERS_DATA = {
       "news": []
     },
     {
-      "ticker": "DRI",
-      "nameKo": "다든 레스토랑",
-      "nameEn": "DARDEN RESTAURANTS INC",
-      "ratePct": 5.11,
-      "price": 243.35,
-      "amountUsd": 126426895,
-      "industry": "Restaurants",
-      "industryKo": "외식",
+      "ticker": "XPEV",
+      "nameKo": "샤오펑(ADR)",
+      "nameEn": "XPENG INC SPON ADS EACH REP 2 CL A ORD SHS",
+      "ratePct": 8.13,
+      "price": 10.11,
+      "amountUsd": 31423427,
+      "industry": null,
+      "industryKo": null,
       "story": {
-        "headline": "올리브가든 호조와 우버이츠 독점 제휴",
-        "detail": "다든이 올리브가든을 2027년 초부터 우버이츠에 독점 입점시키는 제휴를 발표했다. 2분기 매출은 6% 늘어 32.9억 달러였고, 올리브가든 동일 매장 매출은 3.7% 늘어 예상 2.7%를 웃돌았다. 회사는 2027 회계연도 주당순이익 전망을 11.20~11.35달러로 좁혀 하단을 올렸고 매출 전망은 약 137.5억 달러로 제시했다. 다만 분기 EPS는 예상에 2.21% 못 미쳤고 롱혼 스테이크하우스 동일 매장 매출은 1.9%로 예상 4.1%를 밑돌았다.",
-        "quote": "Darden Restaurants on Friday announced an exclusive partnership with Uber and reported better-than-expected quarterly same-store sales growth for Olive Garden, its largest restaurant chain.",
-        "quoteFrom": 7,
-        "others": [],
-        "refs": [
-          0,
-          1,
-          5,
-          7
-        ]
+        "headline": "",
+        "detail": "기사로는 이유를 찾지 못했다",
+        "quote": "",
+        "quoteFrom": -1,
+        "others": [
+          {
+            "n": 1,
+            "line": "샤오펑은 1월 고점 대비 59% 하락했지만 10월 5만237대, 11월 6만41대로 인도량은 기록"
+          }
+        ],
+        "refs": []
       },
       "news": [
         {
-          "title": "Darden Restaurants (DRI) Misses Q2 Earnings Estimates",
-          "url": "https://www.nasdaq.com/articles/darden-restaurants-dri-misses-q2-earnings-estimates",
+          "title": "Li Auto Is Down 43% From Its May High. Will $10 Hold?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/li-auto-down-43-may-151215938.html",
           "date": "2026-12-18",
-          "publisher": "Zacks"
+          "publisher": "TIKR"
         },
         {
-          "title": "Darden Lifts Lower End of Earnings Outlook as Olive Garden Sales Growth Accelerates",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/darden-lifts-lower-end-earnings-144327979.html",
+          "title": "XPeng Is Down 59% From Its January High Despite Record Deliveries. Time to Buy?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/xpeng-down-59-january-high-150017743.html",
           "date": "2026-12-18",
+          "publisher": "TIKR"
+        }
+      ]
+    },
+    {
+      "ticker": "STLA",
+      "nameKo": "스텔란티스",
+      "nameEn": "STELLANTIS N.V",
+      "ratePct": 5.05,
+      "price": 3.015,
+      "amountUsd": 30100358,
+      "industry": null,
+      "industryKo": null,
+      "story": {
+        "headline": "",
+        "detail": "기사로는 이유를 찾지 못했다",
+        "quote": "",
+        "quoteFrom": -1,
+        "others": [
+          {
+            "n": 2,
+            "line": "메모리 반도체 비용 부담으로 내년 1월 미국 가격 인상 계획"
+          },
+          {
+            "n": 0,
+            "line": "비용 절감을 위해 CES 2027 불참 결정"
+          }
+        ],
+        "refs": []
+      },
+      "news": [
+        {
+          "title": "Market Chatter: Stellantis Pulls Out of CES 2027 Amid CEO Efforts to Cut Costs",
+          "url": "https://finance.yahoo.com/technology/articles/market-chatter-stellantis-pulls-ces-151812974.html",
+          "date": "2026-12-21",
           "publisher": "MT Newswires"
         },
         {
-          "title": "Darden Set To Extend Breakout On Q2 Results, Outlook, Uber Partnership",
-          "url": "https://finance.yahoo.com/m/b7bbb007-c41c-3c20-a9fd-de343d99e97b/darden-set-to-extend-breakout.html",
-          "date": "2026-12-18",
-          "publisher": "Investor's Business Daily"
+          "title": "McEwen Copper: Rio Tinto Increases Interest to 35.4%",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/mcewen-copper-rio-tinto-increases-141200028.html",
+          "date": "2026-12-21",
+          "publisher": "GlobeNewswire"
         },
         {
-          "title": "Darden revenue tops $3.2B as restaurant sales continue to grow",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/darden-revenue-tops-3-2b-141900899.html",
-          "date": "2026-12-18",
-          "publisher": "Proactive"
+          "title": "Market Chatter: Stellantis Plans to Lift US Prices Next Year as Memory Chips Weigh on Costs",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/market-chatter-stellantis-plans-lift-093235125.html",
+          "date": "2026-12-21",
+          "publisher": "MT Newswires"
         },
         {
-          "title": "Compared to Estimates, Darden Restaurants (DRI) Q2 Earnings: A Look at Key Metrics",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/compared-estimates-darden-restaurants-dri-133002995.html",
-          "date": "2026-12-18",
-          "publisher": "Zacks"
+          "title": "AI Is Now Raising Car Prices: Stellantis Plans U.S. Hikes in January",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/ai-now-raising-car-prices-130307418.html",
+          "date": "2026-12-20",
+          "publisher": "24/7 Wall St."
         },
         {
-          "title": "Darden Restaurants Shares Rise More Than 2% as FY2027 Sales Forecast Exceeds Wall Street Estimates",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/darden-restaurants-shares-rise-more-125657030.html",
+          "title": "Stellantis plans U.S. price hikes in January amid rising chip costs - Bloomberg",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/stellantis-plans-u-price-hikes-224840601.html",
           "date": "2026-12-18",
-          "publisher": "InvestorsHub"
-        },
-        {
-          "title": "Darden Restaurants Sales Gain on Olive Garden Strength",
-          "url": "https://finance.yahoo.com/m/d088862d-6d7f-3bde-b0b6-e68855410f64/darden-restaurants-sales-gain.html",
-          "date": "2026-12-18",
-          "publisher": "The Wall Street Journal"
-        },
-        {
-          "title": "Darden Restaurants stock rises on Uber Eats partnership, Olive Garden rebound",
-          "url": "https://www.cnbc.com/2026/12/18/darden-restaurants-dri-q2-2027-earnings.html",
-          "date": "2026-12-18",
-          "publisher": "CNBC"
-        }
-      ]
-    },
-    {
-      "ticker": "OMSW",
-      "nameKo": "오마이스위프트",
-      "nameEn": "OHMYSWIFT LTD",
-      "ratePct": 86.57,
-      "price": 0.9765,
-      "amountUsd": 126367352,
-      "industry": null,
-      "industryKo": null,
-      "story": {
-        "headline": "",
-        "detail": "기사로는 이유를 찾지 못했다",
-        "quote": "",
-        "quoteFrom": -1,
-        "others": [],
-        "refs": []
-      },
-      "news": []
-    },
-    {
-      "ticker": "ZS",
-      "nameKo": "지스케일러",
-      "nameEn": "ZSCALER INC",
-      "ratePct": 8.62,
-      "price": 292.09,
-      "amountUsd": 116766190,
-      "industry": "Software - Infrastructure",
-      "industryKo": "인프라 소프트웨어",
-      "story": {
-        "headline": "AI 에이전트용 보안 도구 출시, 한 달 37% 급등 흐름",
-        "detail": "지스케일러가 기업이 AI 에이전트를 대규모로 돌리면서도 데이터·신원·핵심 시스템을 지키도록 돕는 AI 보안 도구 묶음을 내놓았다. 최근 30일 주가는 37.37%, 90일은 32.75% 올랐다. AI 보안 수요 기대가 이어진 것으로 보인다. 다만 7일 수익률은 -4.70%로 단기 변동이 컸고, 이미 많이 올라 가격이 적정한지 따지는 기사도 나왔다. 오늘 상승을 직접 설명한 기사는 없다.",
-        "quote": "Zscaler (ZS) just rolled out a broad set of AI security tools that target one specific problem for enterprises today: how to let AI agents run at scale while still keeping data, identities, and critical systems locked down.",
-        "quoteFrom": 0,
-        "others": [],
-        "refs": [
-          0,
-          1
-        ]
-      },
-      "news": [
-        {
-          "title": "Is Zscaler (ZS) Fairly Valued As Its New AI Security Push Scales?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/zscaler-zs-fairly-valued-ai-101035890.html",
-          "date": "2026-12-17",
-          "publisher": "Simply Wall St."
-        },
-        {
-          "title": "Is Zscaler (ZS) Fully Priced After Its 37% Run Up?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/zscaler-zs-fully-priced-37-090752994.html",
-          "date": "2026-12-17",
-          "publisher": "Simply Wall St."
+          "publisher": "Investing.com"
         }
       ]
     }
