@@ -1,5 +1,5 @@
 window.HOLDINGS_DATA = {
-  "updated": "2026-12-21T13:00:06.747Z",
+  "updated": "2026-12-21T22:10:02.873Z",
   "source": "trades.json",
   "sourceUrl": "https://305rhfueo-ui.github.io/trading-journal/",
   "holdings": [
@@ -15,7 +15,7 @@ window.HOLDINGS_DATA = {
           "publisher": "The Motley Fool",
           "ko": "팔란티어가 2027년 반등주가 될지 묻는 기사",
           "tone": "neutral",
-          "isNew": true,
+          "isNew": false,
           "headline": "팔란티어가 2027년 반등주가 될지 묻는 기사",
           "easy": "기사 본문은 확인하지 못했고 제목과 요약만 있다. 요약에는 팔란티어의 사업이 빠른 속도로 계속 성장하고 있다고 나온다. 2027년에 반등할지에 대한 근거나 구체적 숫자는 기사에 안 나왔다.",
           "whyMatters": "보유 중이라면 사업 성장 흐름은 긍정적인 신호다. 다만 요약만으로는 주가 전망의 근거를 알 수 없다.",
