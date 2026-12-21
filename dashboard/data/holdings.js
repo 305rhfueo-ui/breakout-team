@@ -1,5 +1,5 @@
 window.HOLDINGS_DATA = {
-  "updated": "2026-12-20T22:10:05.340Z",
+  "updated": "2026-12-21T13:00:06.747Z",
   "source": "trades.json",
   "sourceUrl": "https://305rhfueo-ui.github.io/trading-journal/",
   "holdings": [
@@ -7,6 +7,21 @@ window.HOLDINGS_DATA = {
       "ticker": "PLTR",
       "side": "long",
       "items": [
+        {
+          "type": "news",
+          "title": "Will Palantir Be the Comeback Stock of the Year in 2027?",
+          "url": "https://www.nasdaq.com/articles/will-palantir-be-comeback-stock-year-2027",
+          "date": "2026-12-21",
+          "publisher": "The Motley Fool",
+          "ko": "팔란티어가 2027년 반등주가 될지 묻는 기사",
+          "tone": "neutral",
+          "isNew": true,
+          "headline": "팔란티어가 2027년 반등주가 될지 묻는 기사",
+          "easy": "기사 본문은 확인하지 못했고 제목과 요약만 있다. 요약에는 팔란티어의 사업이 빠른 속도로 계속 성장하고 있다고 나온다. 2027년에 반등할지에 대한 근거나 구체적 숫자는 기사에 안 나왔다.",
+          "whyMatters": "보유 중이라면 사업 성장 흐름은 긍정적인 신호다. 다만 요약만으로는 주가 전망의 근거를 알 수 없다.",
+          "quote": null,
+          "read": false
+        },
         {
           "type": "news",
           "title": "Prediction: Palantir Stock Will Be Worth This Much by Year-End 2027",
@@ -64,36 +79,6 @@ window.HOLDINGS_DATA = {
           "headline": "버리, 팔란티어 공매도 베팅에 새 소식 없다고 밝혀",
           "easy": "마이클 버리가 뉴스레터 독자들에게 팔란티어에 건 베팅에 대해 새로 알릴 내용이 없다고 했다는 내용이다. 제목은 버블 경고 뒤 팔란티어를 팔아야 하는지 묻고 있다. 본문은 제공되지 않아 그 이상의 배경과 수치는 기사에 안 나왔다.",
           "whyMatters": "팔란티어를 보유한 입장에서는 새로운 악재가 확인된 것은 아니지만, 유명 투자자의 반대 베팅이 계속된다는 점은 심리적 부담으로 작용할 수 있습니다.",
-          "quote": null,
-          "read": false
-        },
-        {
-          "type": "news",
-          "title": "Prediction: Here's What a $5,000 Investment in Palantir Stock Could Be Worth in 2031",
-          "url": "https://www.nasdaq.com/articles/prediction-heres-what-5000-investment-palantir-stock-could-be-worth-2031",
-          "date": "2026-12-16",
-          "publisher": "The Motley Fool",
-          "ko": null,
-          "tone": null,
-          "isNew": false,
-          "headline": null,
-          "easy": null,
-          "whyMatters": null,
-          "quote": null,
-          "read": false
-        },
-        {
-          "type": "news",
-          "title": "Palantir Technologies Inc. (PLTR) Increases Despite Market Slip: Here's What You Need to Know",
-          "url": "https://www.nasdaq.com/articles/palantir-technologies-inc-pltr-increases-despite-market-slip-heres-what-you-need-know-0",
-          "date": "2026-12-15",
-          "publisher": "Zacks",
-          "ko": "팔란티어 주가, 시장 약세 속에서도 1.18% 상승 마감",
-          "tone": "good",
-          "isNew": false,
-          "headline": "팔란티어 주가, 시장 약세 속에서도 1.18% 상승 마감",
-          "easy": "직전 거래 세션에서 팔란티어(PLTR)가 177.96달러로 마감해 전일보다 1.18% 올랐다. 시장 전반이 밀리는 가운데서도 오른 것이다. 기사 요약만 확인됐고, 상승 이유는 나오지 않았다.",
-          "whyMatters": "보유 중이라면 하루 단위로는 평가액이 소폭 늘어난 소식이다. 다만 상승 원인은 기사에 안 나와 있어 이것만으로 흐름을 판단하기는 어렵다.",
           "quote": null,
           "read": false
         },
