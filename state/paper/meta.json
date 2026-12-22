@@ -1,5 +1,5 @@
 {
-  "lastEod": "2026-12-21",
+  "lastEod": "2026-12-22",
   "days": {
     "2026-09-29": {
       "fired": [],
@@ -299,6 +299,11 @@
       "nextDone": true
     },
     "2026-12-21": {
+      "fired": [],
+      "newMain": 0,
+      "nextDone": true
+    },
+    "2026-12-22": {
       "fired": [],
       "newMain": 0,
       "nextDone": true
