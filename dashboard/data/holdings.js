@@ -1,5 +1,5 @@
 window.HOLDINGS_DATA = {
-  "updated": "2026-12-22T13:00:12.698Z",
+  "updated": "2026-12-22T22:10:08.085Z",
   "source": "trades.json",
   "sourceUrl": "https://305rhfueo-ui.github.io/trading-journal/",
   "holdings": [
@@ -9,13 +9,28 @@ window.HOLDINGS_DATA = {
       "items": [
         {
           "type": "news",
+          "title": "Here's the One Thing Stopping Me From Investing in Palantir for 2027",
+          "url": "https://www.nasdaq.com/articles/heres-one-thing-stopping-me-investing-palantir-2027",
+          "date": "2026-12-22",
+          "publisher": "The Motley Fool",
+          "ko": "팔란티어, 성장은 빠르나 주가가 너무 비싸다는 의견",
+          "tone": "bad",
+          "isNew": true,
+          "headline": "팔란티어, 성장은 빠르나 주가가 너무 비싸다는 의견",
+          "easy": "한 기고자가 2027년을 앞두고 팔란티어에 투자하지 않는 이유를 밝혔다. 기사 요약에 따르면 매출 성장은 빠르지만 현재 주가 수준을 정당화하지는 못한다는 것이다. 본문은 확인되지 않아 구체적인 수치나 근거는 기사에 안 나왔다.",
+          "whyMatters": "주가가 올라야 이익인 보유자에게는 높은 밸류에이션 부담을 지적한 의견이라 다소 불리한 소식이다. 다만 개인 의견 성격의 글이다.",
+          "quote": null,
+          "read": false
+        },
+        {
+          "type": "news",
           "title": "Cathie Wood Is Selling Palantir. Is the AI Stock Still a Buy for 2027?",
           "url": "https://www.nasdaq.com/articles/cathie-wood-selling-palantir-ai-stock-still-buy-2027",
           "date": "2026-12-21",
           "publisher": "The Motley Fool",
           "ko": "캐시 우드의 아크가 팔란티어를 일부 매도했다",
           "tone": "neutral",
-          "isNew": true,
+          "isNew": false,
           "headline": "캐시 우드의 아크가 팔란티어를 일부 매도했다",
           "easy": "제목과 요약에 따르면 캐시 우드가 이끄는 아크 인베스트가 팔란티어 주식을 팔고 있다. 다만 요약에는 아크가 여전히 상당한 규모의 지분을 갖고 있다고 나와 있다. 매도 이유와 규모, 2027년 전망은 기사 본문이 없어 알 수 없다.",
           "whyMatters": "유명 펀드의 매도 소식은 심리에 영향을 줄 수 있다. 하지만 아크가 아직 큰 지분을 갖고 있다는 점에서 완전히 이탈한 것은 아니다. 가격이 올라야 이익인 보유자는 매도 배경이 확인되기 전까지 단정하기 어렵다.",
@@ -64,36 +79,6 @@ window.HOLDINGS_DATA = {
           "headline": "팔란티어 주가가 연초 수준으로 돌아왔다",
           "easy": "기사 요약에 따르면 팔란티어 주가는 2026년을 시작했을 때와 비슷한 수준입니다. 제목은 주가와 달리 사업은 그때와 같지 않다고 말합니다. 본문을 읽지 못해 사업이 어떻게 달라졌는지, 주가가 왜 제자리인지는 기사에 안 나왔습니다.",
           "whyMatters": "올해 보유 수익이 거의 없었을 수 있다는 뜻입니다. 사업 개선이 주가에 반영될지는 이 기사만으로 알 수 없습니다.",
-          "quote": null,
-          "read": false
-        },
-        {
-          "type": "news",
-          "title": "Is Palantir's Slowing Contract Growth a Warning Sign or a Misleading Metric?",
-          "url": "https://www.nasdaq.com/articles/palantirs-slowing-contract-growth-warning-sign-or-misleading-metric",
-          "date": "2026-12-18",
-          "publisher": "MarketBeat",
-          "ko": "팔란티어 6% 상승, 계약 성장 둔화 논란",
-          "tone": "neutral",
-          "isNew": false,
-          "headline": "팔란티어 6% 상승, 계약 성장 둔화 논란",
-          "easy": "기사 요약에 따르면 팔란티어 주가가 12월 17일 6% 넘게 올라 194달러 근처에서 거래됐다. 거래량은 비교적 적었고 시장 전반이 반등한 날이었다. 이 상승으로 올해 수익률은 9%를 넘었다. 제목은 계약 성장 둔화가 경고 신호인지 오해를 부르는 지표인지를 묻지만, 본문이 없어 결론은 기사에 안 나왔다.",
-          "whyMatters": "주가 상승이 이익인 보유자에게 단기 반등은 반가운 소식이다. 다만 계약 성장 둔화 논쟁의 결론은 확인되지 않았고, 거래량이 적은 상승이라는 점도 참고할 만하다.",
-          "quote": null,
-          "read": false
-        },
-        {
-          "type": "news",
-          "title": "Should You Sell Palantir Stock After Michael Burry's Latest Bubble Warning?",
-          "url": "https://www.nasdaq.com/articles/should-you-sell-palantir-stock-after-michael-burrys-latest-bubble-warning",
-          "date": "2026-12-18",
-          "publisher": "The Motley Fool",
-          "ko": "버리, 팔란티어 공매도 베팅에 새 소식 없다고 밝혀",
-          "tone": "neutral",
-          "isNew": false,
-          "headline": "버리, 팔란티어 공매도 베팅에 새 소식 없다고 밝혀",
-          "easy": "마이클 버리가 뉴스레터 독자들에게 팔란티어에 건 베팅에 대해 새로 알릴 내용이 없다고 했다는 내용이다. 제목은 버블 경고 뒤 팔란티어를 팔아야 하는지 묻고 있다. 본문은 제공되지 않아 그 이상의 배경과 수치는 기사에 안 나왔다.",
-          "whyMatters": "팔란티어를 보유한 입장에서는 새로운 악재가 확인된 것은 아니지만, 유명 투자자의 반대 베팅이 계속된다는 점은 심리적 부담으로 작용할 수 있습니다.",
           "quote": null,
           "read": false
         },
