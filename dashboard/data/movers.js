@@ -1,20 +1,20 @@
 window.MOVERS_DATA = {
-  "updated": "2026-12-21T15:33:52.536Z",
-  "basis": "12/21 10:30 ET 기준",
+  "updated": "2026-12-22T15:33:32.840Z",
+  "basis": "12/22 10:30 ET 기준",
   "exact": true,
   "amtMinK": 10000,
   "themes": [
     {
-      "name": "아마존 960MW 원전 프로젝트",
-      "why": "",
+      "name": "희토류 공급망·자석 금지",
+      "why": "펜타곤의 중국산 희토류 자석 금지와 희토류 원료·자석 공급망 확대 소식이 두 종목에 겹쳤다.",
       "members": [
         {
-          "ticker": "VST",
-          "n": 5
+          "ticker": "USAR",
+          "n": 1
         },
         {
-          "ticker": "XE",
-          "n": 2
+          "ticker": "UUUU",
+          "n": 3
         }
       ]
     }
@@ -22,653 +22,12 @@ window.MOVERS_DATA = {
   "groups": [],
   "items": [
     {
-      "ticker": "ASTS",
-      "nameKo": "AST 스페이스모바일",
-      "nameEn": "AST SPACEMOBILE INC",
-      "ratePct": 22.65,
-      "price": 34.4881,
-      "amountUsd": 594459136,
-      "industry": null,
-      "industryKo": null,
-      "story": {
-        "headline": "",
-        "detail": "기사로는 이유를 찾지 못했다",
-        "quote": "",
-        "quoteFrom": -1,
-        "others": [
-          {
-            "n": 1,
-            "line": "우주 관련주가 5월 고점 이후 급락했고 Planet Labs는 74% 하락, Rocket Lab·AST SpaceMobile도 타격을 받았다는 내용"
-          },
-          {
-            "n": 0,
-            "line": "스페이스X가 스타십 16차 비행을 연기하고 12월 21일(월) 부스터와 상단 동시 회수를 시도할 계획"
-          }
-        ],
-        "refs": []
-      },
-      "news": [
-        {
-          "title": "Musk Calls Starship’s Launch Push “Prudent” and Eyes Monday for the First Double Catch. SpaceX’s Reuse Math Rides on It",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/musk-calls-starship-launch-push-140539848.html",
-          "date": "2026-12-21",
-          "publisher": "TIKR"
-        },
-        {
-          "title": "Jim Cramer Saw “a Speculative Bubble” in Planet Labs. It’s Down 74% From Its May High. Time to Buy?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-saw-speculative-bubble-110745645.html",
-          "date": "2026-12-21",
-          "publisher": "TIKR"
-        },
-        {
-          "title": "2 Space Stocks That Have Lost More Than Half Their Value Since May. I Think Both Are Worth Owning Through 2030.",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/2-space-stocks-lost-more-194301298.html",
-          "date": "2026-12-20",
-          "publisher": "Motley Fool"
-        }
-      ]
-    },
-    {
-      "ticker": "VST",
-      "nameKo": "비스트라 에너지",
-      "nameEn": "VISTRA CORP",
-      "ratePct": 6.06,
-      "price": 148.33,
-      "amountUsd": 197560727,
-      "industry": "Utilities - Independent Power Producers",
-      "industryKo": "민자 발전",
-      "story": {
-        "headline": "아마존·X-에너지와 960MW 원전 프로젝트 추진 발표",
-        "detail": "아마존이 개발 가능성을 함께 탐색하는 합의를 했다는 소식에 비스트라와 X-에너지 주가가 함께 올랐다. 별도로 BofA는 목표주가를 201달러에서 206달러로 올리고 매수 의견을 유지했다. 다만 기사 제목상 '개발 탐색·추진' 단계여서 실제 건설과 가동까지는 시간이 걸릴 수 있다.",
-        "quote": "",
-        "quoteFrom": -1,
-        "others": [
-          {
-            "n": 4,
-            "line": "아마존이 펜실베이니아 960MW 원전 확장을 지원"
-          }
-        ],
-        "refs": [
-          0,
-          2,
-          5,
-          6
-        ]
-      },
-      "news": [
-        {
-          "title": "Amazon Eyes 960 MW Nuclear Power Project With Vistra",
-          "url": "https://finance.yahoo.com/energy/articles/amazon-eyes-960-mw-nuclear-143200545.html",
-          "date": "2026-12-21",
-          "publisher": "GuruFocus.com"
-        },
-        {
-          "title": "Amazon Stock Climbs on Major Nuclear Energy Deal",
-          "url": "https://finance.yahoo.com/energy/articles/amazon-stock-climbs-major-nuclear-140430170.html",
-          "date": "2026-12-21",
-          "publisher": "GuruFocus.com"
-        },
-        {
-          "title": "BofA Adjusts Price Target on Vistra to $206 From $201, Keeps Buy Rating",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/bofa-adjusts-price-target-vistra-133521897.html",
-          "date": "2026-12-21",
-          "publisher": "MT Newswires"
-        },
-        {
-          "title": "XE Stock Rockets As X-Energy Partners With Vistra, Amazon On 960MW Nuclear Project",
-          "url": "https://finance.yahoo.com/energy/articles/xe-stock-rockets-x-energy-120648072.html",
-          "date": "2026-12-21",
-          "publisher": "Stocktwits"
-        },
-        {
-          "title": "Amazon Backs 960 MW Nuclear Expansion in Pennsylvania",
-          "url": "https://finance.yahoo.com/energy/articles/amazon-backs-960-mw-nuclear-114000618.html",
-          "date": "2026-12-21",
-          "publisher": "Oilprice.com"
-        },
-        {
-          "title": "Vistra and X-Energy Shares Rise Following Amazon Agreement to Explore 960 MW Nuclear Power Development at Beaver Valley",
-          "url": "https://finance.yahoo.com/energy/articles/vistra-x-energy-shares-rise-113822497.html",
-          "date": "2026-12-21",
-          "publisher": "InvestorsHub"
-        },
-        {
-          "title": "Vistra, Amazon, X-Energy Advance 960-MW Nuclear Project in Pennsylvania",
-          "url": "https://finance.yahoo.com/energy/articles/vistra-amazon-x-energy-advance-105458059.html",
-          "date": "2026-12-21",
-          "publisher": "MT Newswires"
-        }
-      ]
-    },
-    {
-      "ticker": "CSBR",
-      "nameKo": "챔피언스 온콜로지",
-      "nameEn": "CHAMPIONS ONCOLOGY INC",
-      "ratePct": 138.64,
-      "price": 16.1084,
-      "amountUsd": 178049157,
-      "industry": null,
-      "industryKo": null,
-      "story": {
-        "headline": "자회사 Corellia AI, 입센과 최대 8.8억달러 라이선스 계약",
-        "detail": "회사는 이번 계약이 자사의 다중오믹스(유전체 등 여러 생체 데이터를 합친) 종양 데이터의 가치를 입증한다고 밝혔다. 최대 금액은 개발·판매 성과에 따라 나눠 받는 구조가 일반적이어서 실제 수령액은 달라질 수 있다.",
-        "quote": "Transaction validates the power of Champions' deep multiomic oncology data to uncover novel tumor vulnerabilities and enable the development of differentiated therapeutics.",
-        "quoteFrom": 2,
-        "others": [],
-        "refs": [
-          0,
-          1,
-          2
-        ]
-      },
-      "news": [
-        {
-          "title": "Champions (CSBR) Surges Over 75% In Pre-Market On $880 Mln Ipsen Deal Via Subsidiary Corellia AI",
-          "url": "https://www.nasdaq.com/articles/champions-csbr-surges-over-75-pre-market-880-mln-ipsen-deal-subsidiary-corellia-ai",
-          "date": "2026-12-21",
-          "publisher": "RTTNews"
-        },
-        {
-          "title": "Top Premarket Gainers",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/top-premarket-gainers-115956046.html",
-          "date": "2026-12-21",
-          "publisher": "MT Newswires"
-        },
-        {
-          "title": "Champions Oncology Announces Corellia AI's Exclusive Licensing Agreement with Ipsen in a Deal Worth up to $880 Million",
-          "url": "https://finance.yahoo.com/technology/ai/articles/champions-oncology-announces-corellia-ais-070000877.html",
-          "date": "2026-12-21",
-          "publisher": "ACCESS Newswire"
-        }
-      ]
-    },
-    {
-      "ticker": "RBLX",
-      "nameKo": "로블록스",
-      "nameEn": "ROBLOX CORPORATION",
-      "ratePct": 7.66,
-      "price": 77.355,
-      "amountUsd": 156930398,
-      "industry": null,
-      "industryKo": null,
-      "story": {
-        "headline": "오펜하이머가 목표주가를 55달러에서 84달러로 대폭 상향",
-        "detail": "오펜하이머가 로블록스 목표주가를 55달러에서 84달러로 올리고 아웃퍼폼(시장 평균 이상 수익 예상) 의견을 유지했다. 투자의견 상향 소식이 이날 주가 상승의 직접 재료로 보인다. 다만 같은 기간 기사 중에는 로블록스가 월간 급등 뒤 매번 다시 떨어졌다는 분석도 있어 단기 변동성에 주의해야 한다.",
-        "quote": "",
-        "quoteFrom": -1,
-        "others": [],
-        "refs": [
-          0,
-          5
-        ]
-      },
-      "news": [
-        {
-          "title": "Oppenheimer Adjusts Roblox Price Target to $84 From $55, Maintains Outperform Rating",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/oppenheimer-adjusts-roblox-price-target-132516068.html",
-          "date": "2026-12-21",
-          "publisher": "MT Newswires"
-        },
-        {
-          "title": "Take-Two Is Down 19% From Its July High Despite GTA VI’s Record Launch. Will $200 Hold?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/two-down-19-july-high-101329046.html",
-          "date": "2026-12-21",
-          "publisher": "TIKR"
-        },
-        {
-          "title": "“Nobody’s Gonna Need a Game Engine Anymore,” per Emad Mostaque. So Where Does That Leave Roblox?",
-          "url": "https://finance.yahoo.com/technology/ai/articles/nobody-gonna-game-engine-anymore-110340509.html",
-          "date": "2026-12-19",
-          "publisher": "TIKR"
-        },
-        {
-          "title": "Bank of America says buy these stocks for 2027 and beyond",
-          "url": "https://www.cnbc.com/2026/12/19/stocks-to-buy-in-2027-according-to-bank-of-americas-recommendations.html",
-          "date": "2026-12-19",
-          "publisher": "CNBC"
-        },
-        {
-          "title": "Take-Two’s Forecast Implies “Something Like 34 Million Copies” of GTA 6, Nicole Lapin Says. Is the Guide Too Conservative?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/two-forecast-implies-something-34-190845033.html",
-          "date": "2026-12-18",
-          "publisher": "TIKR"
-        },
-        {
-          "title": "Roblox Stock Fell Back After Every Past Monthly Surge",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/roblox-stock-fell-back-every-123017117.html",
-          "date": "2026-12-18",
-          "publisher": "Trefis"
-        },
-        {
-          "title": "Paysafe Envision Formula E Team Launches ‘Build & Race Tycoon’ on Roblox",
-          "url": "https://finance.yahoo.com/media-advertising/articles/paysafe-envision-formula-e-team-090100311.html",
-          "date": "2026-12-18",
-          "publisher": "Business Wire"
-        }
-      ]
-    },
-    {
-      "ticker": "RIVN",
-      "nameKo": "리비안 오토모티브",
-      "nameEn": "RIVIAN AUTOMOTIVE INC",
-      "ratePct": 6.13,
-      "price": 13.34,
-      "amountUsd": 114907078,
-      "industry": null,
-      "industryKo": null,
-      "story": {
-        "headline": "",
-        "detail": "기사로는 이유를 찾지 못했다",
-        "quote": "",
-        "quoteFrom": -1,
-        "others": [
-          {
-            "n": 0,
-            "line": "R2 원가 절감 효과가 부품값 상승을 앞설 수 있을지가 관건이라는 분석"
-          },
-          {
-            "n": 1,
-            "line": "자율주행 경쟁에서 리비안의 강점이 더 가치가 커졌다는 기사"
-          }
-        ],
-        "refs": []
-      },
-      "news": [
-        {
-          "title": "Can Rivian's R2 Savings Outrun Rising Part Costs?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/rivians-r2-savings-outrun-rising-145348398.html",
-          "date": "2026-12-21",
-          "publisher": "Trefis"
-        },
-        {
-          "title": "Rivian's Secret Weapon in the Self-Driving Race Just Got More Valuable",
-          "url": "https://finance.yahoo.com/technology/ai/articles/rivians-secret-weapon-self-driving-102602227.html",
-          "date": "2026-12-21",
-          "publisher": "Motley Fool"
-        },
-        {
-          "title": "Forget Robotaxis: Rivian's AI Ambitions Are Much Bigger Than You Think",
-          "url": "https://finance.yahoo.com/technology/ai/articles/forget-robotaxis-rivians-ai-ambitions-164301667.html",
-          "date": "2026-12-20",
-          "publisher": "Motley Fool"
-        },
-        {
-          "title": "Rivian's New Robotaxi Has 2 Advantages Investors Shouldn't Overlook",
-          "url": "https://finance.yahoo.com/technology/articles/rivians-robotaxi-2-advantages-investors-160301727.html",
-          "date": "2026-12-20",
-          "publisher": "Motley Fool"
-        },
-        {
-          "title": "Musk: Used Model S or X With AI4 Will “Ultimately Exceed Their Original Price.” Tesla’s Falling Deliveries Need That",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/musk-used-model-x-ai4-192115335.html",
-          "date": "2026-12-19",
-          "publisher": "TIKR"
-        }
-      ]
-    },
-    {
-      "ticker": "ONDS",
-      "nameKo": "온다스",
-      "nameEn": "ONDAS INC",
-      "ratePct": 9.94,
-      "price": 5.145,
-      "amountUsd": 99315098,
-      "industry": null,
-      "industryKo": null,
-      "story": {
-        "headline": "자회사 DZYNE, 최대 5억달러 미 육군 드론 방어 계약",
-        "detail": "온다스 자회사 DZYNE이 미 육군으로부터 최대 5억달러 규모 대드론(적 드론 방어) 계약을 받았고, 헤그세스 장관이 드론 구매가 몇 주 안에 이뤄진다고 말한 점이 분위기를 끌어올렸다. 이 영향으로 주가는 일주일간 17% 올랐다. 다만 5억달러는 상한선이고 첫 주문은 100만달러 미만이며, 애널리스트의 2027년 매출 추정치는 이미 회사 목표와 비슷하다. 오늘 상승을 직접 설명한 기사는 없다.",
-        "quote": "The contract is a ceiling with a first order under $1 million, and analysts' 2027 revenue estimates already match Ondas's own target.",
-        "quoteFrom": 1,
-        "others": [],
-        "refs": [
-          1,
-          2
-        ]
-      },
-      "news": [
-        {
-          "title": "Kratos Is Down 75% From Its January High. Is It Time to Sell, or Load Up?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/kratos-down-75-january-high-143943495.html",
-          "date": "2026-12-20",
-          "publisher": "TIKR"
-        },
-        {
-          "title": "Ondas Soars 17% in a Week on an Army Counter-Drone Contract as Hegseth Says Drone Buying Is “Moving in Weeks”",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/ondas-soars-17-week-army-103446054.html",
-          "date": "2026-12-19",
-          "publisher": "TIKR"
-        },
-        {
-          "title": "ONDS Stock Looks To Snap 3 Month Losing Streak – Ondas’ DZYNE Wins $500M Pentagon Counter-Drone Contract",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/onds-stock-looks-snap-3-065939819.html",
-          "date": "2026-12-18",
-          "publisher": "Stocktwits"
-        }
-      ]
-    },
-    {
-      "ticker": "TEM",
-      "nameKo": "템퍼스 AI",
-      "nameEn": "TEMPUS AI INC",
-      "ratePct": 7.02,
-      "price": 72.46,
-      "amountUsd": 86037048,
-      "industry": "Health Information Services",
-      "industryKo": "헬스케어 정보서비스",
-      "story": {
-        "headline": "",
-        "detail": "기사로는 이유를 찾지 못했다",
-        "quote": "",
-        "quoteFrom": -1,
-        "others": [
-          {
-            "n": 1,
-            "line": "최근 일주일 20.6% 상승, 신규 암 데이터 제품 출시로 밸류에이션 논의"
-          },
-          {
-            "n": 0,
-            "line": "CEO 렙코프스키가 12월 17일 약 1,293만달러어치 주식 매도"
-          }
-        ],
-        "refs": []
-      },
-      "news": [
-        {
-          "title": "Tempus AI Insider Sold Shares Worth $12,932,131, According to a Recent SEC Filing",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/tempus-ai-insider-sold-shares-091222940.html",
-          "date": "2026-12-21",
-          "publisher": "MT Newswires"
-        },
-        {
-          "title": "Tempus AI (TEM) Stock Could Be Undervalued On Its 21% Jump",
-          "url": "https://finance.yahoo.com/healthcare/articles/tempus-ai-tem-stock-could-032049800.html",
-          "date": "2026-12-18",
-          "publisher": "Simply Wall St."
-        }
-      ]
-    },
-    {
-      "ticker": "XE",
-      "nameKo": "X-에너지",
-      "nameEn": "X-ENERGY INC",
-      "ratePct": 6.62,
-      "price": 10.14,
-      "amountUsd": 79105466,
-      "industry": null,
-      "industryKo": null,
-      "story": {
-        "headline": "아마존·비스트라와 960MW 원전 프로젝트 협력",
-        "detail": "X-에너지가 아마존, 비스트라와 펜실베이니아에서 1GW급 첨단 소형모듈원전(SMR) 프로젝트 개발을 추진한다고 발표했고 주가가 올랐다. 보도에 따르면 아마존이 비버밸리 부지의 960MW 원전 개발 가능성을 탐색하기로 했다. 다만 탐색·개발 추진 단계라 사업 확정과는 거리가 있다.",
-        "quote": "",
-        "quoteFrom": -1,
-        "others": [
-          {
-            "n": 6,
-            "line": "X-에너지 내부자가 약 294만달러어치 주식 매도"
-          }
-        ],
-        "refs": [
-          1,
-          2,
-          3,
-          4
-        ]
-      },
-      "news": [
-        {
-          "title": "Amazon Stock Climbs on Major Nuclear Energy Deal",
-          "url": "https://finance.yahoo.com/energy/articles/amazon-stock-climbs-major-nuclear-140430170.html",
-          "date": "2026-12-21",
-          "publisher": "GuruFocus.com"
-        },
-        {
-          "title": "XE Stock Rockets As X-Energy Partners With Vistra, Amazon On 960MW Nuclear Project",
-          "url": "https://finance.yahoo.com/energy/articles/xe-stock-rockets-x-energy-120648072.html",
-          "date": "2026-12-21",
-          "publisher": "Stocktwits"
-        },
-        {
-          "title": "Vistra and X-Energy Shares Rise Following Amazon Agreement to Explore 960 MW Nuclear Power Development at Beaver Valley",
-          "url": "https://finance.yahoo.com/energy/articles/vistra-x-energy-shares-rise-113822497.html",
-          "date": "2026-12-21",
-          "publisher": "InvestorsHub"
-        },
-        {
-          "title": "Vistra, Amazon, X-Energy Advance 960-MW Nuclear Project in Pennsylvania",
-          "url": "https://finance.yahoo.com/energy/articles/vistra-amazon-x-energy-advance-105458059.html",
-          "date": "2026-12-21",
-          "publisher": "MT Newswires"
-        },
-        {
-          "title": "X-energy, Amazon, Vistra Announce 1 GW Advanced SMR Project in Pennsylvania",
-          "url": "https://finance.yahoo.com/energy/articles/x-energy-amazon-vistra-announce-100000362.html",
-          "date": "2026-12-21",
-          "publisher": "GlobeNewswire"
-        },
-        {
-          "title": "Vistra, Amazon, and X-energy Partner to Advance Development of 1-Gigawatt Advanced Nuclear Project in PJM",
-          "url": "https://finance.yahoo.com/energy/articles/vistra-amazon-x-energy-partner-100000909.html",
-          "date": "2026-12-21",
-          "publisher": "PR Newswire"
-        },
-        {
-          "title": "X-Energy Insider Sold Shares Worth $2,943,500, According to a Recent SEC Filing",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/x-energy-insider-sold-shares-083540743.html",
-          "date": "2026-12-21",
-          "publisher": "MT Newswires"
-        }
-      ]
-    },
-    {
-      "ticker": "MYND",
-      "nameKo": "마인드 AI(ADS)",
-      "nameEn": "MYND AI INC SPON ADS EACH REPR 75 ORD SHS (R/S)",
-      "ratePct": 63.62,
-      "price": 1.26,
-      "amountUsd": 63708410,
-      "industry": null,
-      "industryKo": null,
-      "story": {
-        "headline": "대주주 NetDragon과 1,250만달러 지분 정산 합의",
-        "detail": "마인드 AI가 대주주 NetDragon과 재고관리·컨설팅 계약을 수정하며 1,250만달러를 지분으로 정산하는 방안에 합의했다고 밝혔다. 회사는 이를 대주주의 지속적인 지원 의지를 보여주는 것이라고 설명했다. 이 소식이 주가 급등의 재료로 보인다. 다만 지분 정산은 주식 수 증가(희석) 가능성이 있어 주의가 필요하다.",
-        "quote": "",
-        "quoteFrom": -1,
-        "others": [],
-        "refs": [
-          0
-        ]
-      },
-      "news": [
-        {
-          "title": "Mynd.ai Announces Agreement with Majority Shareholder NetDragon on Proposed $12.5 Million Equity Settlement, Demonstrates Continued Support and Commitment to the Company",
-          "url": "https://finance.yahoo.com/technology/ai/articles/mynd-ai-announces-agreement-majority-114500943.html",
-          "date": "2026-12-21",
-          "publisher": "PR Newswire"
-        }
-      ]
-    },
-    {
-      "ticker": "PRAX",
-      "nameKo": "프락시스 프리시전 메디신",
-      "nameEn": "PRAXIS PRECISION MEDICINES INC",
-      "ratePct": 8.18,
-      "price": 339.9021,
-      "amountUsd": 51215429,
-      "industry": "Biotechnology",
-      "industryKo": "바이오테크",
-      "story": {
-        "headline": "",
-        "detail": "기사로는 이유를 찾지 못했다",
-        "quote": "",
-        "quoteFrom": -1,
-        "others": [
-          {
-            "n": 2,
-            "line": "FDA가 간질약 거절 서한을 공개하며 12월 18일 11% 하락, 니덤은 매수 기회로 평가"
-          },
-          {
-            "n": 1,
-            "line": "웨드부시는 렐루트리진 승인 관련 문제가 이전 우려와 비슷하다고 평가"
-          }
-        ],
-        "refs": []
-      },
-      "news": [
-        {
-          "title": "3 Trending Stocks Analysts Are Watching Today, December 18",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/3-trending-stocks-analysts-watching-222115264.html",
-          "date": "2026-12-18",
-          "publisher": "TipRanks"
-        },
-        {
-          "title": "Praxis Precision's Recent Issues With Relutrigine Approval Mirror Previous Concerns, Wedbush Says",
-          "url": "https://finance.yahoo.com/healthcare/articles/praxis-precision-apos-recent-issues-201756357.html",
-          "date": "2026-12-18",
-          "publisher": "MT Newswires"
-        },
-        {
-          "title": "Praxis Sinks 11% as FDA Publishes Epilepsy Drug Rejection Letter: Needham Sees “A Buying Opportunity”",
-          "url": "https://finance.yahoo.com/healthcare/articles/praxis-sinks-11-fda-publishes-195655016.html",
-          "date": "2026-12-18",
-          "publisher": "TIKR"
-        },
-        {
-          "title": "PRAX Stock Set For Worst Day In Six Months As FDA Details Epilepsy Drug Rejection; Analyst Says EMERALD ‘Was Always The Bigger Prize’",
-          "url": "https://finance.yahoo.com/healthcare/articles/prax-stock-set-worst-day-194716129.html",
-          "date": "2026-12-18",
-          "publisher": "Stocktwits"
-        },
-        {
-          "title": "Praxis Precision Shares Fall After Recent FDA Setback",
-          "url": "https://finance.yahoo.com/healthcare/articles/praxis-precision-shares-fall-recent-182458083.html",
-          "date": "2026-12-18",
-          "publisher": "MT Newswires"
-        }
-      ]
-    },
-    {
-      "ticker": "AGLT",
-      "nameKo": "어질리티 로보틱스",
-      "nameEn": "AGILITY ROBOTICS INC",
-      "ratePct": 9.64,
-      "price": 14.7901,
-      "amountUsd": 40029258,
-      "industry": null,
-      "industryKo": null,
-      "story": {
-        "headline": "2027년 Digit 5 납품 계획, 3억달러 확정 주문",
-        "detail": "어질리티 로보틱스는 상장 직후 사업 설명회에서 차세대 휴머노이드 로봇 Digit 5를 2027년 상반기부터 초기 납품한다고 밝혔다. 기사에 따르면 확정 주문은 3억달러 규모다. 휴머노이드 상용화 보고서에서도 물류·자동차 제조가 유료 도입을 이끈다며 어질리티를 주요 기업으로 소개했다. 다만 오늘 상승을 직접 설명한 기사는 없다.",
-        "quote": "Agility Robotics (NASDAQ:AGLT) said it plans to begin early deliveries of its next-generation Digit 5 humanoid robot in the first half of 2027, as the newly public company works to convert customer interest into deployments and revenue.",
-        "quoteFrom": 1,
-        "others": [],
-        "refs": [
-          1,
-          0
-        ]
-      },
-      "news": [
-        {
-          "title": "Humanoid Robot Commercialization Report 2026: Logistics and Automotive Manufacturing Lead Paid Deployments as Investment Surges, Profiling Agility Robotics, Figure AI, UBTECH & Other Key Players",
-          "url": "https://finance.yahoo.com/technology/ai/articles/humanoid-robot-commercialization-report-2026-142000184.html",
-          "date": "2026-12-21",
-          "publisher": "GlobeNewswire"
-        },
-        {
-          "title": "Agility Robotics Targets 2027 Digit 5 Deliveries With $300 Million in Committed Orders",
-          "url": "https://finance.yahoo.com/technology/ai/articles/agility-robotics-targets-2027-digit-221203852.html",
-          "date": "2026-12-20",
-          "publisher": "MarketBeat"
-        },
-        {
-          "title": "Agility Robotics (AGLT) Explodes as Investors Eye This Multi-Billion-Dollar Opportunity",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/agility-robotics-aglt-explodes-investors-001232093.html",
-          "date": "2026-12-20",
-          "publisher": "Insider Monkey"
-        },
-        {
-          "title": "Robotics component stocks and the 2027 production ramp",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/robotics-component-stocks-2027-production-201437262.html",
-          "date": "2026-12-18",
-          "publisher": "Investing.com"
-        },
-        {
-          "title": "Agility Robotics (AGLT) Shares On Fire After $9B Market Opportunity",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/agility-robotics-aglt-shares-fire-023750175.html",
-          "date": "2026-12-18",
-          "publisher": "Insider Monkey"
-        }
-      ]
-    },
-    {
-      "ticker": "MLYS",
-      "nameKo": "미네랄리스 테라퓨틱스",
-      "nameEn": "MINERALYS THERAPEUTICS INC",
-      "ratePct": 5.06,
-      "price": 13.28,
-      "amountUsd": 39152760,
-      "industry": null,
-      "industryKo": null,
-      "story": {
-        "headline": "FDA, 고혈압 신약 로힙토 승인",
-        "detail": "미국 FDA가 미네랄리스의 로힙토(lorundrostat)를 다른 약으로 혈압이 충분히 조절되지 않는 성인 고혈압 치료제로 승인했다. 다른 혈압약과 함께 쓰는 병용 요법이다. 승인 직전에는 경쟁사 아스트라제네카 약의 부진한 출시 영향으로 52주 신저가를 기록한 상태였다.",
-        "quote": "",
-        "quoteFrom": -1,
-        "others": [],
-        "refs": [
-          0,
-          1,
-          3,
-          4,
-          5
-        ]
-      },
-      "news": [
-        {
-          "title": "Mineralys (MLYS) Wins FDA Approval For Lohypto To Treat Uncontrolled Hypertension; Stock Up",
-          "url": "https://www.nasdaq.com/articles/mineralys-mlys-wins-fda-approval-lohypto-treat-uncontrolled-hypertension-stock",
-          "date": "2026-12-21",
-          "publisher": "RTTNews"
-        },
-        {
-          "title": "Mineralys Therapeutics stock jumps 12% on FDA approval of blood pressure drug",
-          "url": "https://finance.yahoo.com/healthcare/articles/mineralys-therapeutics-stock-jumps-12-143605222.html",
-          "date": "2026-12-21",
-          "publisher": "Investing.com"
-        },
-        {
-          "title": "Sector Update: Healthcare",
-          "url": "https://finance.yahoo.com/healthcare/articles/sector-healthcare-135516021.html",
-          "date": "2026-12-21",
-          "publisher": "MT Newswires"
-        },
-        {
-          "title": "Mineralys Therapeutics Wins US FDA Approval for Hypertension Treatment",
-          "url": "https://finance.yahoo.com/healthcare/articles/mineralys-therapeutics-wins-us-fda-125050404.html",
-          "date": "2026-12-21",
-          "publisher": "MT Newswires"
-        },
-        {
-          "title": "FDA Approves Mineralys Therapeutics' Lohypto™ (lorundrostat) for Adults with Hypertension Not Adequately Controlled on Other Antihypertensive Medications",
-          "url": "https://finance.yahoo.com/news/fda-approves-mineralys-therapeutics-lohypto-120000948.html",
-          "date": "2026-12-21",
-          "publisher": "GlobeNewswire"
-        },
-        {
-          "title": "MLYS Stock Hits Fresh 52-Week Lows Ahead Of FDA Decision On Hypertension Drug: Retail Pins Selloff To Rival AstraZeneca Drug’s Soft Launch",
-          "url": "https://finance.yahoo.com/healthcare/articles/mlys-stock-hits-fresh-52-224858979.html",
-          "date": "2026-12-18",
-          "publisher": "Stocktwits"
-        }
-      ]
-    },
-    {
-      "ticker": "AMOD",
-      "nameKo": "알파 모더스",
-      "nameEn": "ALPHA MODUS HOLDINGS INC",
-      "ratePct": 59.27,
-      "price": 0.0919,
-      "amountUsd": 36689321,
+      "ticker": "MP",
+      "nameKo": "MP 머티리얼스",
+      "nameEn": "MP MATERIALS CORP",
+      "ratePct": 14.26,
+      "price": 40.9395,
+      "amountUsd": 270530263,
       "industry": null,
       "industryKo": null,
       "story": {
@@ -682,49 +41,81 @@ window.MOVERS_DATA = {
       "news": []
     },
     {
-      "ticker": "XPEV",
-      "nameKo": "샤오펑(ADR)",
-      "nameEn": "XPENG INC SPON ADS EACH REP 2 CL A ORD SHS",
-      "ratePct": 8.13,
-      "price": 10.11,
-      "amountUsd": 31423427,
+      "ticker": "USAR",
+      "nameKo": "USA 레어 어스",
+      "nameEn": "USA RARE EARTH INC",
+      "ratePct": 12.31,
+      "price": 5.84,
+      "amountUsd": 100271854,
       "industry": null,
       "industryKo": null,
       "story": {
-        "headline": "",
-        "detail": "기사로는 이유를 찾지 못했다",
-        "quote": "",
-        "quoteFrom": -1,
-        "others": [
-          {
-            "n": 1,
-            "line": "샤오펑은 1월 고점 대비 59% 하락했지만 10월 5만237대, 11월 6만41대로 인도량은 기록"
-          }
-        ],
-        "refs": []
+        "headline": "펜타곤 중국산 희토류 자석 금지 앞두고 관심, 다만 디폴트 경고도",
+        "detail": "펜타곤이 1월 1일부터 중국산 희토류 자석 사용을 금지할 예정이어서, 미국 희토류 업체인 USA 레어 어스가 수혜를 입을 수 있다는 기사가 나왔다. 반면 회사는 수정된 투자 전략이 16억 달러 규모 정부 금융 계약에서 디폴트(채무 불이행) 사유가 될 수 있다고 경고했다. 주가는 최근 약 80% 하락한 상태로 소개됐다. 상승을 직접 설명한 기사는 없다.",
+        "quote": "USA Rare Earth (USAR:NASDAQ), the American critical minerals producer, has warned that its revised investment strategy could trigger a default under its $1.6 billion government financing agreement.",
+        "quoteFrom": 0,
+        "others": [],
+        "refs": [
+          0,
+          1
+        ]
       },
       "news": [
         {
-          "title": "Li Auto Is Down 43% From Its May High. Will $10 Hold?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/li-auto-down-43-may-151215938.html",
-          "date": "2026-12-18",
-          "publisher": "TIKR"
+          "title": "USA Rare Earth warns of default risk on $1.6 billion government financing deal",
+          "url": "https://finance.yahoo.com/economy/policy/articles/usa-rare-earth-warns-default-144900644.html",
+          "date": "2026-12-22",
+          "publisher": "Proactive"
         },
         {
-          "title": "XPeng Is Down 59% From Its January High Despite Record Deliveries. Time to Buy?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/xpeng-down-59-january-high-150017743.html",
-          "date": "2026-12-18",
-          "publisher": "TIKR"
+          "title": "The Pentagon's Ban on Chinese Rare-Earth Magnets Starts Jan. 1. Here's the Stock With the Most to Gain -- and It's Down About 80%.",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/pentagons-ban-chinese-rare-earth-225002407.html",
+          "date": "2026-12-21",
+          "publisher": "Motley Fool"
+        },
+        {
+          "title": "Is USA Rare Earth the Next Millionaire-Maker Stock? Here's What Has to Go Right.",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/usa-rare-earth-next-millionaire-113502311.html",
+          "date": "2026-12-21",
+          "publisher": "Motley Fool"
         }
       ]
     },
     {
-      "ticker": "STLA",
-      "nameKo": "스텔란티스",
-      "nameEn": "STELLANTIS N.V",
-      "ratePct": 5.05,
-      "price": 3.015,
-      "amountUsd": 30100358,
+      "ticker": "PMAX",
+      "nameKo": "파월 맥스",
+      "nameEn": "POWELL MAX LIMITED",
+      "ratePct": 83.61,
+      "price": 2.0197,
+      "amountUsd": 87178288,
+      "industry": null,
+      "industryKo": null,
+      "story": {
+        "headline": "레밍턴 총기 모회사 지분 100% 인수 확정 계약 체결",
+        "detail": "파월 맥스가 210년 역사의 총기 브랜드 레밍턴의 모회사 Class B 지분 100%를 인수하는 확정 계약을 체결했다고 발표했다. 조지아주 라그랑주에 새 생산시설도 계획돼 있다. 소형주라 변동성이 매우 크고, 기사에는 인수 금액 등 세부 조건이 나와 있지 않다.",
+        "quote": "Powell Max Signs Definitive Agreement for 100% of the Class B Units of Remington Firearms' Parent Company, Marking a New Chapter for the 210-Year-Old American Brand",
+        "quoteFrom": 0,
+        "others": [],
+        "refs": [
+          0
+        ]
+      },
+      "news": [
+        {
+          "title": "Remington: From an American Icon to an American Opportunity",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/remington-american-icon-american-opportunity-133000581.html",
+          "date": "2026-12-22",
+          "publisher": "GlobeNewswire"
+        }
+      ]
+    },
+    {
+      "ticker": "JUNS",
+      "nameKo": "주피터 뉴로사이언시스",
+      "nameEn": "JUPITER NEUROSCIENCES INC",
+      "ratePct": 48.37,
+      "price": 3.19,
+      "amountUsd": 64612729,
       "industry": null,
       "industryKo": null,
       "story": {
@@ -732,48 +123,431 @@ window.MOVERS_DATA = {
         "detail": "기사로는 이유를 찾지 못했다",
         "quote": "",
         "quoteFrom": -1,
-        "others": [
-          {
-            "n": 2,
-            "line": "메모리 반도체 비용 부담으로 내년 1월 미국 가격 인상 계획"
-          },
-          {
-            "n": 0,
-            "line": "비용 절감을 위해 CES 2027 불참 결정"
-          }
-        ],
+        "others": [],
         "refs": []
       },
       "news": [
         {
-          "title": "Market Chatter: Stellantis Pulls Out of CES 2027 Amid CEO Efforts to Cut Costs",
-          "url": "https://finance.yahoo.com/technology/articles/market-chatter-stellantis-pulls-ces-151812974.html",
+          "title": "PharmAla Biotech (CSE: MDMA) Achieves First Profitable Year, Expands Global Rights to ALA-002, and Secures Japanese Patent",
+          "url": "https://finance.yahoo.com/healthcare/articles/pharmala-biotech-cse-mdma-achieves-130012726.html",
+          "date": "2026-12-21",
+          "publisher": "CanadianMarkets.news"
+        }
+      ]
+    },
+    {
+      "ticker": "VBIO",
+      "nameKo": "발리온 바이오",
+      "nameEn": "VALION BIO INC",
+      "ratePct": 42.41,
+      "price": 2.065,
+      "amountUsd": 41868709,
+      "industry": null,
+      "industryKo": null,
+      "story": {
+        "headline": "",
+        "detail": "기사로는 이유를 찾지 못했다",
+        "quote": "",
+        "quoteFrom": -1,
+        "others": [],
+        "refs": []
+      },
+      "news": []
+    },
+    {
+      "ticker": "WYY",
+      "nameKo": "와이드포인트",
+      "nameEn": "WIDEPOINT CORP",
+      "ratePct": 21.6,
+      "price": 10.6399,
+      "amountUsd": 37459098,
+      "industry": null,
+      "industryKo": null,
+      "story": {
+        "headline": "31억 달러 DHS 무선 서비스 계약 수주",
+        "detail": "와이드포인트가 미 국토안보부(DHS)의 셀룰러 무선 관리 서비스(CWMS 3.0) 계약 수주 대상으로 선정됐다. 계약 규모는 31억 달러다. 정부의 재평가(시정 조치) 결과를 거쳐 선정됐고, 이 소식에 주가가 급등했다. 한 기사는 장중 32% 급등이라고 전했다. 정부 계약은 재평가 과정이 있었던 만큼 이후 절차를 지켜볼 필요가 있다.",
+        "quote": "Investing.com -- Widepoint C (NYSE:WYY) stock surged 32% on Tuesday after the company announced it had been selected for award of the Department of Homeland Security's (DHS) Cellular Wireless Managed Services (CWMS) 3.0 contract.",
+        "quoteFrom": 1,
+        "others": [],
+        "refs": [
+          0,
+          1,
+          2
+        ]
+      },
+      "news": [
+        {
+          "title": "WidePoint Selected for DHS Wireless Services Contract After Government Re-Evaluation; Shares Jump",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/widepoint-selected-dhs-wireless-services-150848114.html",
+          "date": "2026-12-22",
+          "publisher": "MT Newswires"
+        },
+        {
+          "title": "WidePoint stock surges on $3.1B DHS contract award",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/widepoint-stock-surges-3-1b-150531093.html",
+          "date": "2026-12-22",
+          "publisher": "Investing.com"
+        },
+        {
+          "title": "WidePoint Selected for Award of the $3.1 Billion DHS CWMS 3.0 Contract After Corrective Action Result and Decision",
+          "url": "https://finance.yahoo.com/technology/articles/widepoint-selected-award-3-1-120000141.html",
+          "date": "2026-12-22",
+          "publisher": "GlobeNewswire"
+        }
+      ]
+    },
+    {
+      "ticker": "SRFM",
+      "nameKo": "서프 에어 모빌리티",
+      "nameEn": "SURF AIR MOBILITY INC",
+      "ratePct": 35.69,
+      "price": 0.603,
+      "amountUsd": 35930252,
+      "industry": null,
+      "industryKo": null,
+      "story": {
+        "headline": "플렉스젯과 최대 5,100만 달러 SurfOS 계약",
+        "detail": "서프 에어 모빌리티가 플렉스젯 모회사와 AI 기반 소프트웨어 SurfOS를 계열사 전반에 적용하는 기업 계약을 발표했다. 계약 규모는 최대 5,100만 달러다. '최대'라는 표현이라 실제 금액은 달라질 수 있다.",
+        "quote": "Surf Air Mobility Inc. (NYSE: SRFM) (\"Surf Air Mobility\"), today announced a SurfOS enterprise agreement with the parent company of Flexjet for the application of Surf Air Mobility's AI-enabled SurfOS software across a portfolio of companies.",
+        "quoteFrom": 0,
+        "others": [],
+        "refs": [
+          0
+        ]
+      },
+      "news": [
+        {
+          "title": "Surf Air Mobility Announces SurfOS Enterprise Agreement with Flexjet and its Portfolio of Companies Worth Up To $51 Million",
+          "url": "https://finance.yahoo.com/technology/articles/surf-air-mobility-announces-surfos-113000727.html",
+          "date": "2026-12-22",
+          "publisher": "Business Wire"
+        }
+      ]
+    },
+    {
+      "ticker": "UUUU",
+      "nameKo": "에너지 퓨얼스",
+      "nameEn": "ENERGY FUELS INC",
+      "ratePct": 10.48,
+      "price": 6.4299,
+      "amountUsd": 24506149,
+      "industry": null,
+      "industryKo": null,
+      "story": {
+        "headline": "호주산 모나자이트 1,048톤 공급 계약",
+        "detail": "에너지 퓨얼스가 호주산 모나자이트(희토류 함유 광물) 1,048톤을 사들이는 계약을 발표했다. CEO는 이 계약이 미국·한국·독일에서 계획 중인 희토류 가공, 금속·합금, 영구자석 생산을 위한 원료 공급을 늘린다고 밝혔다. 원료 확보가 희토류 공급망 확대에 도움이 된다는 기대가 주가에 반영됐다. 한 기사는 주가가 올랐다가 밀렸다고 전해 변동성이 크다.",
+        "quote": "CEO Ross Bhappu said the agreement expands Energy Fuels' monazite feedstock supply to support its planned rare earth processing, metal and alloy production, and permanent magnet manufacturing operations across the U.S., South Korea and Germany.",
+        "quoteFrom": 3,
+        "others": [],
+        "refs": [
+          3,
+          2,
+          1
+        ]
+      },
+      "news": [
+        {
+          "title": "Energy Fuels agrees Australian monazite purchase for White Mesa",
+          "url": "https://finance.yahoo.com/news/energy-fuels-agrees-australian-monazite-094230410.html",
+          "date": "2026-12-22",
+          "publisher": "Mining Technology"
+        },
+        {
+          "title": "UUUU Secures Monazite Supply: Can It Strengthen Its Rare Earth Business?",
+          "url": "https://www.nasdaq.com/articles/uuuu-secures-monazite-supply-can-it-strengthen-its-rare-earth-business",
+          "date": "2026-12-21",
+          "publisher": "Zacks"
+        },
+        {
+          "title": "Why Energy Fuels Stock Popped Then Dropped Today",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/why-energy-fuels-stock-popped-161648793.html",
+          "date": "2026-12-21",
+          "publisher": "Motley Fool"
+        },
+        {
+          "title": "UUUU Stock Gains After Energy Fuels Lands Australian Supply Deal For 1,048 Tonnes Of Rare Earth Feedstock",
+          "url": "https://finance.yahoo.com/energy/articles/uuuu-stock-gains-energy-fuels-132928030.html",
+          "date": "2026-12-21",
+          "publisher": "Stocktwits"
+        },
+        {
+          "title": "Energy Fuels Buys Australian Monazite to Boost Rare Earth Magnet Supply Chain",
+          "url": "https://finance.yahoo.com/energy/articles/energy-fuels-buys-australian-monazite-120911876.html",
           "date": "2026-12-21",
           "publisher": "MT Newswires"
         },
         {
-          "title": "McEwen Copper: Rio Tinto Increases Interest to 35.4%",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/mcewen-copper-rio-tinto-increases-141200028.html",
+          "title": "Energy Fuels Secures 1,048 Tonnes of Australian Monazite for Rare Earth Supply Chain",
+          "url": "https://finance.yahoo.com/energy/articles/energy-fuels-secures-1-048-115507860.html",
+          "date": "2026-12-21",
+          "publisher": "MT Newswires"
+        },
+        {
+          "title": "Energy Fuels Inc. (NYSE American: UUUU) Expands Rare Earth Feedstock Supply with Additional Australian Monazite Purchase",
+          "url": "https://finance.yahoo.com/energy/articles/energy-fuels-inc-nyse-american-111505426.html",
+          "date": "2026-12-21",
+          "publisher": "CanadianMarkets.news"
+        },
+        {
+          "title": "Energy Fuels Announces Australian Monazite Purchase Agreement to Support Rare Earth Magnet Supply Chain",
+          "url": "https://finance.yahoo.com/energy/articles/energy-fuels-announces-australian-monazite-111500597.html",
+          "date": "2026-12-21",
+          "publisher": "PR Newswire"
+        }
+      ]
+    },
+    {
+      "ticker": "XRX",
+      "nameKo": "제록스",
+      "nameEn": "XEROX HOLDINGS CORPORATION",
+      "ratePct": 13.84,
+      "price": 1.2181,
+      "amountUsd": 24476612,
+      "industry": null,
+      "industryKo": null,
+      "story": {
+        "headline": "AI 사이버공격 우려로 종이 백업 수요 부각",
+        "detail": "제록스 주가가 AI 사이버공격 우려로 종이 백업이 되살아난다는 인식 속에 42% 급등했다고 보도됐다. 다만 같은 기사는 회사의 펀더멘털(기초 체력)이 약해 전망이 불투명하다고 지적했다. 테마성 급등이라 지속성은 불확실하다.",
+        "quote": "Xerox stock surged 42% as AI cyberattack fears revived paper backups, while weak fundamentals cloud its outlook.",
+        "quoteFrom": 0,
+        "others": [],
+        "refs": [
+          0
+        ]
+      },
+      "news": [
+        {
+          "title": "Xerox Stock Jumps 42% as AI Cyberattacks Spark an Unexpected Paper Boom",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/xerox-stock-jumps-42-ai-103047040.html",
+          "date": "2026-12-22",
+          "publisher": "BeInCrypto"
+        }
+      ]
+    },
+    {
+      "ticker": "NAMI",
+      "nameKo": "진신 테크놀로지 홀딩(ADR)",
+      "nameEn": "JINXIN TECHNOLOGY HOLDING COMPANY SPONSORED ADS",
+      "ratePct": 21.41,
+      "price": 0.91,
+      "amountUsd": 20926354,
+      "industry": null,
+      "industryKo": null,
+      "story": {
+        "headline": "",
+        "detail": "기사로는 이유를 찾지 못했다",
+        "quote": "",
+        "quoteFrom": -1,
+        "others": [],
+        "refs": []
+      },
+      "news": []
+    },
+    {
+      "ticker": "CRML",
+      "nameKo": "크리티컬 메탈스",
+      "nameEn": "CRITICAL METALS CORPORATION",
+      "ratePct": 18.43,
+      "price": 2.795,
+      "amountUsd": 20263834,
+      "industry": null,
+      "industryKo": null,
+      "story": {
+        "headline": "우크라이나 티타늄 업체 벨타 인수 발표",
+        "detail": "크리티컬 메탈스가 우크라이나 티타늄 생산업체 벨타를 주식으로 100% 인수하기로 했고, 이후 3,150만 달러 규모 매각 계획도 밝혔다. 이 발표가 주가에 영향을 줬을 수 있다. 다만 한 기사는 월요일 주가가 하락했다고 전해, 상승 이유를 직접 설명한 기사는 없다.",
+        "quote": "Critical Metals (CRML) agreed to acquire 100% of Ukraine-based titanium producer Velta for 7.785 mil",
+        "quoteFrom": 1,
+        "others": [
+          {
+            "n": 0,
+            "line": "월요일 크리티컬 메탈스 주가가 하락한 이유를 다룬 기사."
+          }
+        ],
+        "refs": [
+          1,
+          2
+        ]
+      },
+      "news": [
+        {
+          "title": "Why Critical Metals Stock Slumped on Monday",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/why-critical-metals-stock-slumped-005133726.html",
+          "date": "2026-12-22",
+          "publisher": "Motley Fool"
+        },
+        {
+          "title": "Critical Metals to Acquire Velta for Shares, Plans $31.5 Million Divestment",
+          "url": "https://finance.yahoo.com/markets/commodities/articles/critical-metals-acquire-velta-shares-145951072.html",
+          "date": "2026-12-21",
+          "publisher": "MT Newswires"
+        },
+        {
+          "title": "Critical Metals Corp. Announces Velta (Titanium) Acquisition and Subsequently Executes a Letter of Intent for Its Proposed Divestment Involving US$31.5 Million Cash and Purchaser Equity",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/critical-metals-corp-announces-velta-133000624.html",
           "date": "2026-12-21",
           "publisher": "GlobeNewswire"
+        }
+      ]
+    },
+    {
+      "ticker": "FLO",
+      "nameKo": "플라워스 푸즈",
+      "nameEn": "FLOWERS FOODS INC",
+      "ratePct": 14.36,
+      "price": 5.215,
+      "amountUsd": 17851414,
+      "industry": null,
+      "industryKo": null,
+      "story": {
+        "headline": "행동주의 투자자 헤스티아가 이사회·전략 변화 요구",
+        "detail": "행동주의 투자자 헤스티아 캐피털이 플라워스 푸즈 주주들에게 공개서한을 보내 이사회와 전략 변화를 요구했고, 주가가 장 초반 올랐다. 회사는 장기 가치 창출에 전념한다는 입장으로 대응했다. 전날에는 신용 계약 수정을 발표했다. 행동주의 요구가 실제 변화로 이어질지는 불확실하다.",
+        "quote": "Flowers Foods (FLO) shares rose in early trading on Tuesday after activist investor Hestia Capital M",
+        "quoteFrom": 1,
+        "others": [
+          {
+            "n": 5,
+            "line": "추가 재무 유연성을 위해 신용 계약 수정."
+          }
+        ],
+        "refs": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "news": [
+        {
+          "title": "Update: Flowers Foods Shareholder Calls for Board, Strategic Changes; Shares Rise",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/flowers-foods-shareholder-calls-board-150314493.html",
+          "date": "2026-12-22",
+          "publisher": "MT Newswires"
         },
         {
-          "title": "Market Chatter: Stellantis Plans to Lift US Prices Next Year as Memory Chips Weigh on Costs",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/market-chatter-stellantis-plans-lift-093235125.html",
+          "title": "Flowers Foods Shareholder Calls for Board, Stragegic Changes; Shares Rise",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/flowers-foods-shareholder-calls-board-144900567.html",
+          "date": "2026-12-22",
+          "publisher": "MT Newswires"
+        },
+        {
+          "title": "Flowers Foods shares climb after activist Hestia Capital calls for changes",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/flowers-foods-shares-climb-activist-142852929.html",
+          "date": "2026-12-22",
+          "publisher": "Investing.com"
+        },
+        {
+          "title": "FLOWERS FOODS HIGHLIGHTS COMMITMENT TO LONG-TERM VALUE CREATION",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/flowers-foods-highlights-commitment-long-141900742.html",
+          "date": "2026-12-22",
+          "publisher": "PR Newswire"
+        },
+        {
+          "title": "Hestia Issues Open Letter to Shareholders of Flowers Foods Regarding the Opportunity for Sizable Value Creation",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/hestia-issues-open-letter-shareholders-131500203.html",
+          "date": "2026-12-22",
+          "publisher": "Business Wire"
+        },
+        {
+          "title": "Flowers Foods Amends Credit Facilities for Additional Financial Flexibility",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/flowers-foods-amends-credit-facilities-143727553.html",
           "date": "2026-12-21",
           "publisher": "MT Newswires"
         },
         {
-          "title": "AI Is Now Raising Car Prices: Stellantis Plans U.S. Hikes in January",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/ai-now-raising-car-prices-130307418.html",
-          "date": "2026-12-20",
-          "publisher": "24/7 Wall St."
+          "title": "FLOWERS FOODS ANNOUNCES AMENDMENTS TO CREDIT AGREEMENTS",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/flowers-foods-announces-amendments-credit-140000973.html",
+          "date": "2026-12-21",
+          "publisher": "PR Newswire"
+        }
+      ]
+    },
+    {
+      "ticker": "ALM",
+      "nameKo": "알먼티 인더스트리스",
+      "nameEn": "ALMONTY INDUSTRIES INC",
+      "ratePct": 5.48,
+      "price": 8.755,
+      "amountUsd": 15726072,
+      "industry": null,
+      "industryKo": null,
+      "story": {
+        "headline": "러셀 2000 편입과 상동 텅스텐 플랜트 정상 가동",
+        "detail": "알먼티가 러셀 2000 지수에 편입됐고, 한국 상동 텅스텐 광산의 가공 플랜트가 24시간 연속 가동으로 안정 상태에 도달해 시운전을 마쳤다. 이런 소식이 주가에 긍정적이었던 것으로 보이지만 상승을 직접 설명한 기사는 없다.",
+        "quote": "Almonty Industries' (ALM) Sangdong tungsten plant in South Korea has reached steady-state operations",
+        "quoteFrom": 1,
+        "others": [],
+        "refs": [
+          0,
+          1,
+          2
+        ]
+      },
+      "news": [
+        {
+          "title": "Almonty Stock Joins Russell 2000 As Sangdong Expansion Begins",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/almonty-stock-joins-russell-2000-232258329.html",
+          "date": "2026-12-21",
+          "publisher": "Simply Wall St."
         },
         {
-          "title": "Stellantis plans U.S. price hikes in January amid rising chip costs - Bloomberg",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/stellantis-plans-u-price-hikes-224840601.html",
-          "date": "2026-12-18",
-          "publisher": "Investing.com"
+          "title": "Almonty Industries Completes Commissioning at Sangdong Plant",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/almonty-industries-completes-commissioning-sangdong-120855276.html",
+          "date": "2026-12-21",
+          "publisher": "MT Newswires"
+        },
+        {
+          "title": "Almonty’s Sangdong Processing Plant Achieves Continuous 24/7 Operation, Reaching Steady State as Commissioning Concludes",
+          "url": "https://finance.yahoo.com/markets/commodities/articles/almonty-sangdong-processing-plant-achieves-113000141.html",
+          "date": "2026-12-21",
+          "publisher": "Business Wire"
+        }
+      ]
+    },
+    {
+      "ticker": "CPHI",
+      "nameKo": "차이나 파머 홀딩스",
+      "nameEn": "CHINA PHARMA HLGS INC",
+      "ratePct": 22.2,
+      "price": 0.5477,
+      "amountUsd": 13660559,
+      "industry": null,
+      "industryKo": null,
+      "story": {
+        "headline": "",
+        "detail": "기사로는 이유를 찾지 못했다",
+        "quote": "",
+        "quoteFrom": -1,
+        "others": [],
+        "refs": []
+      },
+      "news": []
+    },
+    {
+      "ticker": "SOC",
+      "nameKo": "세이블 오프쇼어",
+      "nameEn": "SABLE OFFSHORE CORP",
+      "ratePct": 29.26,
+      "price": 0.5971,
+      "amountUsd": 13593229,
+      "industry": null,
+      "industryKo": null,
+      "story": {
+        "headline": "약 1억 200만 달러 사모 조달과 부채 부담 완화",
+        "detail": "세이블 오프쇼어가 약 1억 200만 달러 사모 발행(특정 투자자 대상 지분 조달)과 9,100만 달러 규모 단기 부채 완화 패키지를 발표했다. 자금난 우려가 줄었다는 판단이 주가에 반영된 것으로 보인다. 다만 신주 발행에 따른 기존 주주 지분 희석 가능성은 유의해야 한다.",
+        "quote": "Sable Offshore Corp. Announces Approximately $102 Million Private Placement, $91 Million Near-Term Debt Relief Package and Corporate Update",
+        "quoteFrom": 0,
+        "others": [],
+        "refs": [
+          0
+        ]
+      },
+      "news": [
+        {
+          "title": "Sable Offshore Corp. Announces Approximately $102 Million Private Placement, $91 Million Near-Term Debt Relief Package and Corporate Update",
+          "url": "https://finance.yahoo.com/energy/articles/sable-offshore-corp-announces-approximately-134600527.html",
+          "date": "2026-12-22",
+          "publisher": "Business Wire"
         }
       ]
     }
