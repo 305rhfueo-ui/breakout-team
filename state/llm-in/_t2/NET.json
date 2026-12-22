@@ -1,0 +1,297 @@
+{
+ "ticker": "NET",
+ "sector": "Technology",
+ "industry": "Software - Infrastructure",
+ "nameKo": "클라우드플레어",
+ "site": {
+  "targetStatus": false,
+  "saleCy": 37.88,
+  "saleNy": 40.31,
+  "epsCy": 51.28,
+  "epsNy": 37.98,
+  "est": {
+   "cyCur": 1.40688,
+   "cy30": 1.3523,
+   "nyCur": 1.9412,
+   "ny30": 1.8633
+  },
+  "newHigh52": false,
+  "bbCenterBrk5d": false,
+  "fs": {
+   "sale": [
+    35.87,
+    33.54,
+    33.6
+   ],
+   "ni": [
+    "적자확대",
+    "적자축소",
+    "적자축소"
+   ],
+   "opm": [
+    -29.55,
+    -9.69,
+    -8.01
+   ],
+   "updated": "2026-09-08 09:03:02"
+  },
+  "qualifiedBy": [
+   "1mo",
+   "6mo"
+  ],
+  "top2Since": {
+   "m1": "2026-12-21",
+   "m3": null,
+   "m6": "2026-12-22"
+  },
+  "top2Streak": {
+   "m1": 2,
+   "m3": 0,
+   "m6": 1
+  }
+ },
+ "detail": {
+  "fetchedAt": "2026-12-23",
+  "nameKo": "클라우드플레어",
+  "nameEn": "CLOUDFLARE INC",
+  "financials": {
+   "profitLabel": "영업이익",
+   "marginLabel": "영업이익률",
+   "unit": "USD",
+   "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001477333&type=10-Q",
+   "quarters": [
+    {
+     "periodEnd": "2026-09-30",
+     "derived": false,
+     "revenue": 782513000,
+     "profit": -67926000,
+     "netIncome": -34065000,
+     "margin": -8.7,
+     "yoy": {
+      "revenue": 39.2,
+      "profit": -81.3,
+      "netIncome": -2540.7,
+      "priorEnd": "2025-09-30"
+     }
+    },
+    {
+     "periodEnd": "2026-06-30",
+     "derived": false,
+     "revenue": 696061000,
+     "profit": -205696000,
+     "netIncome": -169981000,
+     "margin": -29.6,
+     "yoy": {
+      "revenue": 35.9,
+      "profit": -205.8,
+      "netIncome": -237,
+      "priorEnd": "2025-06-30"
+     }
+    },
+    {
+     "periodEnd": "2026-03-31",
+     "derived": false,
+     "revenue": 639755000,
+     "profit": -61994000,
+     "netIncome": -22927000,
+     "margin": -9.7,
+     "yoy": {
+      "revenue": 33.5,
+      "profit": -16.4,
+      "netIncome": 40.4,
+      "priorEnd": "2025-03-31"
+     }
+    },
+    {
+     "periodEnd": "2025-12-31",
+     "derived": true,
+     "revenue": 614507000,
+     "profit": -49234000,
+     "netIncome": -12077000,
+     "margin": -8,
+     "yoy": {
+      "revenue": 33.6,
+      "profit": -41.8,
+      "netIncome": 6,
+      "priorEnd": "2024-12-31"
+     }
+    }
+   ]
+  },
+  "news": {
+   "items": [
+    {
+     "title": "Cloudflare Surged by More Than 70% This Year. Is It Still a Buy in 2027?",
+     "url": "https://www.nasdaq.com/articles/cloudflare-surged-more-70-year-it-still-buy-2027",
+     "date": "2026-12-22",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "Is Cloudflare Stock a Buy After Its Blockbuster $8.6 Billion AI Agreement?",
+     "url": "https://www.nasdaq.com/articles/cloudflare-stock-buy-after-its-blockbuster-86-billion-ai-agreement",
+     "date": "2026-12-20",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "Cloudflare (NET) Outperforms Broader Market: What You Need to Know",
+     "url": "https://www.nasdaq.com/articles/cloudflare-net-outperforms-broader-market-what-you-need-know",
+     "date": "2026-12-16",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Cloudflare, Inc. (NET) Is a Trending Stock: Facts to Know Before Betting on It",
+     "url": "https://www.nasdaq.com/articles/cloudflare-inc-net-trending-stock-facts-know-betting-it-0",
+     "date": "2026-12-16",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Why Cloudflare Stock Zoomed More Than 10% Higher Today",
+     "url": "https://www.nasdaq.com/articles/why-cloudflare-stock-zoomed-more-10-higher-today",
+     "date": "2026-12-16",
+     "publisher": "The Motley Fool"
+    }
+   ]
+  },
+  "filings": [
+   {
+    "form": "8-K",
+    "filingDate": "2026-12-14",
+    "itemsKo": [
+     "중요 계약 체결",
+     "Reg FD 공시",
+     "기타 중요사건",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1477333/000147733326000063/cloud-20261210.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-11-05",
+    "itemsKo": [
+     "실적 발표",
+     "Reg FD 공시",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1477333/000147733326000060/cloud-20261105.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-08-13",
+    "itemsKo": [
+     "중요 계약 체결",
+     "2.03",
+     "3.02",
+     "기타 중요사건",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1477333/000095010326012340/dp251721_8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-08-06",
+    "itemsKo": [
+     "실적 발표",
+     "Reg FD 공시",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1477333/000147733326000053/cloud-20260806.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-06-30",
+    "itemsKo": [
+     "임원 변동",
+     "주주총회 표결",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1477333/000147733326000042/cloud-20260630.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-05-07",
+    "itemsKo": [
+     "실적 발표",
+     "Reg FD 공시",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1477333/000147733326000033/cloud-20260507.htm"
+   }
+  ],
+  "krReports": {
+   "total": 0,
+   "reports": []
+  }
+ },
+ "cnbc": [
+  {
+   "title": "Jim Cramer's top 10 things to watch in the stock market Tuesday",
+   "url": "https://www.cnbc.com/investingclub/2026/12/15/jim-cramers-top-10-things-to-watch-in-the-stock-market-tuesday.html",
+   "date": "2026-12-15",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Cloudflare CEO: AI will make the internet safer, but expect some disruption first",
+   "url": "https://www.cnbc.com/2026/12/14/cloudflare-ceo-ai-will-make-the-internet-safer-but-expect-some-disruption-first.html",
+   "date": "2026-12-14",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Hackers are getting bolder. I'm buying more of this cybersecurity stock",
+   "url": "https://www.cnbc.com/2026/12/10/hackers-are-getting-bolder-im-buying-more-of-this-cybersecurity-stock.html",
+   "date": "2026-12-10",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Watch CNBC’s full discussion with the ‘Squawk on the Street’ crew before the hearing of Secretary Lutnick",
+   "url": "https://www.cnbc.com/video/2026/12/17/watch-cnbcas-full-discussion-with-the-asquawk-on-the-streeta-crew-on-the-hearing-of-secretary-lutnick.html",
+   "date": "2026-12-17",
+   "publisher": "CNBC",
+   "kind": "video"
+  },
+  {
+   "title": "AI might be saving companies time, but few can show they are making money using it, says Jim Cramer",
+   "url": "https://www.cnbc.com/investingclub/video/2026/12/16/ai-might-be-saving-companies-time-but-few-can-show-they-are-making-money-using-it-says-jim-cramer.html",
+   "date": "2026-12-16",
+   "publisher": "CNBC",
+   "kind": "video"
+  },
+  {
+   "title": "Owning broad mix of cybersecurity stocks key to capturing opportunities in 2027",
+   "url": "https://www.cnbc.com/video/2026/12/16/owning-broad-cybersecurity-stocks-key-capturing-opportunities-in-2027.html",
+   "date": "2026-12-16",
+   "publisher": "CNBC",
+   "kind": "video"
+  }
+ ],
+ "kis": {
+  "ticker": "NET",
+  "fetchedAt": "2026-12-22",
+  "source": "한국투자증권 Open API",
+  "per": 587.69,
+  "pbr": 96.95,
+  "eps": 0.67,
+  "bps": 4.09,
+  "shares": 322619000,
+  "marketCapM": 127886,
+  "high52": 398,
+  "high52Date": "2026-12-21",
+  "low52": 158.83,
+  "low52Date": "2026-02-23",
+  "last": 396.4,
+  "prevClose": 374.83,
+  "nameKo": "클라우드플레어",
+  "nameEn": "CLOUDFLARE INC",
+  "listedOn": "2019-09-12",
+  "exchange": "뉴욕거래소",
+  "listedShares": 322619000
+ }
+}

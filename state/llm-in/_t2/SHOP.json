@@ -1,0 +1,316 @@
+{
+ "ticker": "SHOP",
+ "sector": "Technology",
+ "industry": "Software - Application",
+ "nameKo": "쇼피파이",
+ "site": {
+  "targetStatus": false,
+  "saleCy": 32.5,
+  "saleNy": 26.61,
+  "epsCy": 33.13,
+  "epsNy": 29.53,
+  "est": {
+   "cyCur": 1.90377,
+   "cy30": 1.90567,
+   "nyCur": 2.46587,
+   "ny30": 2.45993
+  },
+  "newHigh52": false,
+  "bbCenterBrk5d": false,
+  "fs": {
+   "sale": [
+    33.69,
+    34.32,
+    30.58
+   ],
+   "ni": [
+    65.78,
+    "적자축소",
+    -42.54
+   ],
+   "opm": [
+    13.62,
+    12.05,
+    17.18
+   ],
+   "updated": "2026-09-07 07:57:23"
+  },
+  "qualifiedBy": [
+   "1mo"
+  ],
+  "top2Since": {
+   "m1": "2026-12-22",
+   "m3": null,
+   "m6": null
+  },
+  "top2Streak": {
+   "m1": 1,
+   "m3": 0,
+   "m6": 0
+  }
+ },
+ "detail": {
+  "fetchedAt": "2026-12-23",
+  "nameKo": "쇼피파이",
+  "nameEn": "SHOPIFY INC",
+  "financials": {
+   "profitLabel": "영업이익",
+   "marginLabel": "영업이익률",
+   "unit": "USD",
+   "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001594805&type=10-Q",
+   "quarters": [
+    {
+     "periodEnd": "2026-09-30",
+     "derived": false,
+     "revenue": 3742000000,
+     "profit": 568000000,
+     "netIncome": 462000000,
+     "margin": 15.2,
+     "yoy": {
+      "revenue": 31.6,
+      "profit": 65.6,
+      "netIncome": 75,
+      "priorEnd": "2025-09-30"
+     }
+    },
+    {
+     "periodEnd": "2026-06-30",
+     "derived": false,
+     "revenue": 3583000000,
+     "profit": 488000000,
+     "netIncome": 1502000000,
+     "margin": 13.6,
+     "yoy": {
+      "revenue": 33.7,
+      "profit": 67.7,
+      "netIncome": 65.8,
+      "priorEnd": "2025-06-30"
+     }
+    },
+    {
+     "periodEnd": "2026-03-31",
+     "derived": false,
+     "revenue": 3170000000,
+     "profit": 382000000,
+     "netIncome": -581000000,
+     "margin": 12.1,
+     "yoy": {
+      "revenue": 34.3,
+      "profit": 88.2,
+      "netIncome": 14.8,
+      "priorEnd": "2025-03-31"
+     }
+    },
+    {
+     "periodEnd": "2025-12-31",
+     "derived": true,
+     "revenue": 3672000000,
+     "profit": 631000000,
+     "netIncome": 743000000,
+     "margin": 17.2,
+     "yoy": {
+      "revenue": 30.6,
+      "profit": 35.7,
+      "netIncome": -42.5,
+      "priorEnd": "2024-12-31"
+     }
+    }
+   ]
+  },
+  "news": {
+   "items": [
+    {
+     "title": "Shopify Stock Is Back Near Its Record High. Here's What I Think of It Now.",
+     "url": "https://www.nasdaq.com/articles/shopify-stock-back-near-its-record-high-heres-what-i-think-it-now",
+     "date": "2026-12-22",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "Strength Seen in Shopify (SHOP): Can Its 4.8% Jump Turn into More Strength?",
+     "url": "https://www.nasdaq.com/articles/strength-seen-shopify-shop-can-its-48-jump-turn-more-strength",
+     "date": "2026-12-22",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Shopify (SHOP) Stock Sinks As Market Gains: What You Should Know",
+     "url": "https://www.nasdaq.com/articles/shopify-shop-stock-sinks-market-gains-what-you-should-know",
+     "date": "2026-12-17",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Shopify's Shop Pay Gains Momentum: Can It Drive Revenue Growth?",
+     "url": "https://www.nasdaq.com/articles/shopifys-shop-pay-gains-momentum-can-it-drive-revenue-growth",
+     "date": "2026-12-16",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "GameStop vs. Shopify: Which Retail Stock Is a Better Buy for 2027?",
+     "url": "https://www.nasdaq.com/articles/gamestop-vs-shopify-which-retail-stock-better-buy-2027",
+     "date": "2026-12-15",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "Why Shopify Stock Popped on Tuesday",
+     "url": "https://www.nasdaq.com/articles/why-shopify-stock-popped-tuesday",
+     "date": "2026-12-15",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "Why Shopify (SHOP) is a Top Stock for the Long-Term",
+     "url": "https://www.nasdaq.com/articles/why-shopify-shop-top-stock-long-term-1",
+     "date": "2026-12-15",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Investors Heavily Search Shopify Inc. (SHOP): Here is What You Need to Know",
+     "url": "https://www.nasdaq.com/articles/investors-heavily-search-shopify-inc-shop-here-what-you-need-know-0",
+     "date": "2026-12-15",
+     "publisher": "Zacks"
+    }
+   ]
+  },
+  "filings": [
+   {
+    "form": "8-K",
+    "filingDate": "2026-12-01",
+    "itemsKo": [
+     "Reg FD 공시",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1594805/000159480526000075/shop-20261201.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-11-03",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1594805/000159480526000067/shop-20261103.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-08-05",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1594805/000159480526000046/shop-20260805.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-07-02",
+    "itemsKo": [
+     "임원 변동",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1594805/000159480526000035/shop-20260702.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-06-16",
+    "itemsKo": [
+     "주주총회 표결",
+     "기타 중요사건",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1594805/000159480526000030/shop-20260616.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-06-02",
+    "itemsKo": [
+     "Reg FD 공시",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1594805/000159480526000028/shop-20260602.htm"
+   }
+  ],
+  "krReports": {
+   "total": 1,
+   "reports": [
+    {
+     "date": "2026-11-12",
+     "broker": "신한투자증권",
+     "analyst": "전규은",
+     "title": "[쇼피파이 (NAS:SHOP)] 고성장 본업에 더해진 AI",
+     "summary": "- 온라인 스토어, 통합 판매 채널, POS(Point-of-Sale) 시스템 등을 통해 다양한 규모의 비즈니스를 창업·운영할 수 있도록 지원하는 커머스 인프라 플랫폼- 개인 셀러부터 대기업까지 고객층이 폭넓게 분산. 최근에는 엔터프라이즈·해외·오프라인·B2B 등 상위시장 진출을 통해 성장축을 다변화하는 중. FY3Q26 GMV 1,190억 달러(+29.5% YOY, 환율 제외 +30%). 6개 분기 연속 환율 제외 30% 수준의 성장 유지- 실적 좋은 판매자를 플랫폼에 유치해 함께 성장하는 구조. 쇼피파이에서 시작하면 규모와 무관하게 전 세계 소비자를 대상으로 하는 리테일러가 될 수 있다는 것이 핵심 가치 제안",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmkkxizielgexigcgxeggi.pdf",
+     "pages": "1"
+    }
+   ]
+  }
+ },
+ "cnbc": [
+  {
+   "title": "This e-commerce software stock is emerging as an unlikely AI winner",
+   "url": "https://www.cnbc.com/2026/12/21/this-e-commerce-software-stock-is-emerging-as-an-unlikely-ai-winner.html",
+   "date": "2026-12-21",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Shopify's stock is setting up for a big move higher. Here's what the charts say",
+   "url": "https://www.cnbc.com/2026/12/15/shopifys-stock-is-setting-up-for-a-big-move-higher-heres-what-the-charts-say.html",
+   "date": "2026-12-15",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "'Granny core' is the hobby economy's hottest new trend as 'funflation' bites",
+   "url": "https://www.cnbc.com/2026/12/05/funflation-hobby-granny-core-gen-z.html",
+   "date": "2026-12-05",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Shopify falls over 8% after Q3 revenue and merchandise volume miss estimates",
+   "url": "https://www.cnbc.com/2026/11/03/shopify-q3-2026-earnings-gmv.html",
+   "date": "2026-11-03",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Here are stocks reporting next week that usually beats and see big share gains",
+   "url": "https://www.cnbc.com/2026/10/30/here-are-stocks-reporting-next-week-that-usually-beats-and-see-big-share-gains.html",
+   "date": "2026-10-30",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "As AI reshapes the software industry, Todd Gordon sees a potential winner",
+   "url": "https://www.cnbc.com/video/2026/12/21/as-ai-reshapes-the-software-industry-todd-gordon-sees-a-potential-winner.html",
+   "date": "2026-12-21",
+   "publisher": "CNBC",
+   "kind": "video"
+  }
+ ],
+ "kis": {
+  "ticker": "SHOP",
+  "fetchedAt": "2026-12-23",
+  "source": "한국투자증권 Open API",
+  "per": 107.35,
+  "pbr": 17.75,
+  "eps": 1.64,
+  "bps": 9.91,
+  "shares": 1208888400,
+  "marketCapM": 212716,
+  "high52": 180.88,
+  "high52Date": "2026-10-12",
+  "low52": 94,
+  "low52Date": "2026-05-14",
+  "last": 175.96,
+  "prevClose": 173.65,
+  "nameKo": "쇼피파이",
+  "nameEn": "SHOPIFY INC",
+  "listedOn": "2025-03-31",
+  "exchange": "나스닥",
+  "listedShares": 1208888400
+ }
+}

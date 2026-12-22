@@ -1,0 +1,578 @@
+{
+ "ticker": "STRD",
+ "date": "2026-12-23",
+ "session": "2026-12-22",
+ "source": "list",
+ "plan": {
+  "ticker": "STRD",
+  "name": "Strategy Inc",
+  "sector": "Technology",
+  "industry": "Software - Application",
+  "price": 62.529998779296875,
+  "grade": "C",
+  "state": "pre",
+  "pivot": 71.8,
+  "stop": 68.54,
+  "distToPivotPct": -12.91,
+  "distToPivotAdr": -2.47,
+  "riskPerSharePct": 4.55,
+  "adrPct": 5.22,
+  "extensionAdr": 1.54,
+  "breakDate": null,
+  "metrics": {
+   "baseBars": 40,
+   "baseWeeks": 8,
+   "depthPct": 30.4,
+   "priorMovePct": 24.9,
+   "higherLows": 0,
+   "contraction": 1.12,
+   "closeRange10Adr": 3.4,
+   "surf10": 1.54,
+   "surf20": 1,
+   "slope20": -2.38,
+   "baseLow": 49.98,
+   "lastSwingLow": 49.98
+  },
+  "reasons": [
+   "✗ 선행 상승 +25%",
+   "베이스 8주",
+   "✗ 깊이 30.4%",
+   "✗ 저점 상승 0회",
+   "✗ 진폭 1.12배 · 10일 종가폭 3.4 ADR",
+   "10일선 +1.5 ADR · 20일선 +1 ADR",
+   "✗ 20일선 기울기 -2.38%"
+  ],
+  "earnings": null
+ },
+ "site": {
+  "rs": {
+   "m1": {
+    "v": 0.011866211257781058,
+    "pct": 68.7556357078449
+   },
+   "m3": {
+    "v": -0.010084604629615926,
+    "pct": 29.801623083859337
+   },
+   "m6": {
+    "v": 0.16626228708538676,
+    "pct": 73.6248872858431
+   }
+  },
+  "ret1m": 4.16,
+  "ret3m": -9.99,
+  "ret6m": 10.8,
+  "marketCap": "N/A",
+  "volx": 1.27,
+  "volSurgeWk": 0.98,
+  "high52": 87.13,
+  "newHigh52": false,
+  "adr": 5.22,
+  "div50": 0.19,
+  "div200": -2.1,
+  "targetStatus": false,
+  "saleCy": 4.81,
+  "saleNy": 3.06,
+  "epsCy": null,
+  "epsNy": null,
+  "cyTrend": null,
+  "nyTrend": null,
+  "est": {
+   "cyCur": null,
+   "cy30": null,
+   "nyCur": null,
+   "ny30": null
+  },
+  "fs": null,
+  "qualifiedBy": [],
+  "top2Since": {
+   "m1": null,
+   "m3": null,
+   "m6": null
+  },
+  "top2Streak": {
+   "m1": 0,
+   "m3": 0,
+   "m6": 0
+  }
+ },
+ "eye": null,
+ "detail": {
+  "fetchedAt": "2026-12-23",
+  "nameKo": null,
+  "nameEn": null,
+  "financials": {
+   "profitLabel": "영업이익",
+   "marginLabel": "영업이익률",
+   "unit": "USD",
+   "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001050446&type=10-Q",
+   "quarters": [
+    {
+     "periodEnd": "2026-09-30",
+     "derived": false,
+     "revenue": 125427000,
+     "profit": 20909792000,
+     "netIncome": 19532972000,
+     "margin": 16670.9,
+     "yoy": {
+      "revenue": -2.5,
+      "profit": 437.4,
+      "netIncome": 601.4,
+      "priorEnd": "2025-09-30"
+     }
+    },
+    {
+     "periodEnd": "2026-06-30",
+     "derived": false,
+     "revenue": 122368000,
+     "profit": -8330950000,
+     "netIncome": -8219628000,
+     "margin": -6808.1,
+     "yoy": {
+      "revenue": 6.9,
+      "profit": -159.4,
+      "netIncome": -182,
+      "priorEnd": "2025-06-30"
+     }
+    },
+    {
+     "periodEnd": "2026-03-31",
+     "derived": false,
+     "revenue": 124300000,
+     "profit": -14470419000,
+     "netIncome": -12542670000,
+     "margin": -11641.5,
+     "yoy": {
+      "revenue": 11.9,
+      "profit": -144.4,
+      "netIncome": -197.4,
+      "priorEnd": "2025-03-31"
+     }
+    },
+    {
+     "periodEnd": "2025-12-31",
+     "derived": true,
+     "revenue": 122988000,
+     "profit": -17445805000,
+     "netIncome": -12436653000,
+     "margin": -14185,
+     "yoy": {
+      "revenue": 1.9,
+      "profit": -1616.4,
+      "netIncome": -1754,
+      "priorEnd": "2024-12-31"
+     }
+    }
+   ]
+  },
+  "news": {
+   "items": [
+    {
+     "title": "Alliance Global Partners Initiates Coverage of Strategy Inc - Preferred Stock (STRD) with Buy Recommendation",
+     "url": "https://www.nasdaq.com/articles/alliance-global-partners-initiates-coverage-strategy-inc-preferred-stock-strd-buy",
+     "date": "2026-09-02",
+     "publisher": "Fintel"
+    },
+    {
+     "title": "B. Riley Securities Initiates Coverage of Strategy Inc - Preferred Stock (STRD) with Buy Recommendation",
+     "url": "https://www.nasdaq.com/articles/b-riley-securities-initiates-coverage-strategy-inc-preferred-stock-strd-buy-recommendation",
+     "date": "2026-03-11",
+     "publisher": "Fintel"
+    },
+    {
+     "title": "Citigroup Maintains Strategy Inc - Preferred Stock (STRD) Buy Recommendation",
+     "url": "https://www.nasdaq.com/articles/citigroup-maintains-strategy-inc-preferred-stock-strd-buy-recommendation",
+     "date": "2025-12-23",
+     "publisher": "Fintel"
+    },
+    {
+     "title": "Bernstein Maintains Strategy Inc - Preferred Stock (STRD) Outperform Recommendation",
+     "url": "https://www.nasdaq.com/articles/bernstein-maintains-strategy-inc-preferred-stock-strd-outperform-recommendation",
+     "date": "2025-12-08",
+     "publisher": "Fintel"
+    },
+    {
+     "title": "Strategy Inc - Preferred Stock (STRD) Price Target Increased by 20.87% to 231.50",
+     "url": "https://www.nasdaq.com/articles/strategy-inc-preferred-stock-strd-price-target-increased-2087-23150",
+     "date": "2025-12-06",
+     "publisher": "Fintel"
+    },
+    {
+     "title": "Strategy Inc - Preferred Stock (STRD) Price Target Increased by 11.12% to 191.53",
+     "url": "https://www.nasdaq.com/articles/strategy-inc-preferred-stock-strd-price-target-increased-1112-19153",
+     "date": "2025-11-17",
+     "publisher": "Fintel"
+    },
+    {
+     "title": "Monness, Crespi, Hardt Upgrades Strategy Inc - Preferred Stock (STRD)",
+     "url": "https://www.nasdaq.com/articles/monness-crespi-hardt-upgrades-strategy-inc-preferred-stock-strd",
+     "date": "2025-11-10",
+     "publisher": "Fintel"
+    },
+    {
+     "title": "Strategy Inc - Preferred Stock (STRD) Price Target Increased by 13.46% to 172.36",
+     "url": "https://www.nasdaq.com/articles/strategy-inc-preferred-stock-strd-price-target-increased-1346-17236",
+     "date": "2025-11-09",
+     "publisher": "Fintel"
+    }
+   ]
+  },
+  "filings": [
+   {
+    "form": "8-K",
+    "filingDate": "2026-12-21",
+    "itemsKo": [
+     "Reg FD 공시",
+     "기타 중요사건"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526504333/mstr-20261221.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-12-16",
+    "itemsKo": [
+     "기타 중요사건"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526498519/mstr-20261215.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-12-14",
+    "itemsKo": [
+     "Reg FD 공시",
+     "기타 중요사건"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526495265/mstr-20261214.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-12-07",
+    "itemsKo": [
+     "Reg FD 공시",
+     "기타 중요사건"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526488929/mstr-20261207.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-11-30",
+    "itemsKo": [
+     "Reg FD 공시",
+     "기타 중요사건"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526480940/mstr-20261130.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-11-23",
+    "itemsKo": [
+     "Reg FD 공시",
+     "기타 중요사건"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526470961/mstr-20261123.htm"
+   }
+  ],
+  "krReports": {
+   "total": 0,
+   "reports": []
+  }
+ },
+ "detailNote": null,
+ "reportPdfs": [],
+ "cnbc": null,
+ "kis": {
+  "ticker": "STRD",
+  "fetchedAt": "2026-12-23",
+  "source": "한국투자증권 Open API",
+  "per": 0,
+  "pbr": 0,
+  "eps": 0,
+  "bps": 0,
+  "shares": 11764700,
+  "marketCapM": 749,
+  "high52": 71.7704,
+  "high52Date": "2026-09-21",
+  "low52": 45.3644,
+  "low52Date": "2026-06-26",
+  "last": 63.7,
+  "prevClose": 57.8,
+  "nameKo": "스트래티지 스트라이드 우선주(10.000%)",
+  "nameEn": "STRATEGY INC 10% NON CUM PREF SER A PERP STRIDE WI",
+  "listedOn": "2025-06-11",
+  "exchange": "나스닥",
+  "listedShares": 11764700
+ },
+ "estimates": {
+  "ticker": "STRD",
+  "url": "https://finance.yahoo.com/quote/STRD/analysis/",
+  "fetchedAt": "2026-12-23",
+  "source": "Yahoo Finance",
+  "periods": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "eps": null,
+    "epsLow": null,
+    "epsHigh": null,
+    "epsYearAgo": null,
+    "epsAnalysts": null,
+    "epsGrowth": null,
+    "epsCur": null,
+    "rev": 128283610,
+    "revAnalysts": 10,
+    "revYearAgo": 122989000,
+    "revGrowth": 4.3,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "eps": null,
+    "epsLow": null,
+    "epsHigh": null,
+    "epsYearAgo": null,
+    "epsAnalysts": null,
+    "epsGrowth": null,
+    "epsCur": null,
+    "rev": 130031070,
+    "revAnalysts": 9,
+    "revYearAgo": 124300000,
+    "revGrowth": 4.6,
+    "revCur": "USD"
+   },
+   {
+    "period": "0y",
+    "endDate": "2026-12-31",
+    "eps": null,
+    "epsLow": null,
+    "epsHigh": null,
+    "epsYearAgo": null,
+    "epsAnalysts": null,
+    "epsGrowth": null,
+    "epsCur": null,
+    "rev": 500167340,
+    "revAnalysts": 9,
+    "revYearAgo": 477233000,
+    "revGrowth": 4.8,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1y",
+    "endDate": "2027-12-31",
+    "eps": null,
+    "epsLow": null,
+    "epsHigh": null,
+    "epsYearAgo": null,
+    "epsAnalysts": null,
+    "epsGrowth": null,
+    "epsCur": null,
+    "rev": 515478500,
+    "revAnalysts": 11,
+    "revYearAgo": 500167340,
+    "revGrowth": 3.1,
+    "revCur": "USD"
+   }
+  ],
+  "changes": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "cur": null,
+    "now": null,
+    "d7": null,
+    "d30": null,
+    "d90": null,
+    "ago90": null,
+    "up7": null,
+    "up30": null,
+    "down7": null,
+    "down30": null
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "cur": null,
+    "now": null,
+    "d7": null,
+    "d30": null,
+    "d90": null,
+    "ago90": null,
+    "up7": null,
+    "up30": null,
+    "down7": null,
+    "down30": null
+   },
+   {
+    "period": "0y",
+    "endDate": "2026-12-31",
+    "cur": null,
+    "now": null,
+    "d7": null,
+    "d30": null,
+    "d90": null,
+    "ago90": null,
+    "up7": null,
+    "up30": null,
+    "down7": null,
+    "down30": null
+   },
+   {
+    "period": "+1y",
+    "endDate": "2027-12-31",
+    "cur": null,
+    "now": null,
+    "d7": null,
+    "d30": null,
+    "d90": null,
+    "ago90": null,
+    "up7": null,
+    "up30": null,
+    "down7": null,
+    "down30": null
+   }
+  ],
+  "surprises": [],
+  "beats": 0,
+  "ratings": {
+   "upgrades": 0,
+   "downgrades": 0,
+   "initiations": 0,
+   "ptRaised": 0,
+   "ptLowered": 0,
+   "total": 0,
+   "recent": []
+  },
+  "nextEarnings": null
+ },
+ "chart": {
+  "lastBar": "2026-12-22",
+  "numbers": {
+   "price": 62.53,
+   "ma20": 59.25,
+   "ma50": 64.88,
+   "ma150": 66.75,
+   "distMA50": -3.62,
+   "periodHigh": 96.81,
+   "pullbackFromHigh": -35.41,
+   "volRatio20": 1.14,
+   "dryUpRatio": 1.26
+  },
+  "last10": [
+   {
+    "d": "2026-12-09",
+    "o": 58.06,
+    "h": 60.79,
+    "l": 58.06,
+    "c": 60.43,
+    "v": 179900,
+    "clsPos": 87,
+    "gapPct": 1.5
+   },
+   {
+    "d": "2026-12-10",
+    "o": 59.4,
+    "h": 60.35,
+    "l": 57.83,
+    "c": 58.65,
+    "v": 95000,
+    "clsPos": 33,
+    "gapPct": -1.7
+   },
+   {
+    "d": "2026-12-11",
+    "o": 58.89,
+    "h": 59.5,
+    "l": 57.54,
+    "c": 58.27,
+    "v": 81900,
+    "clsPos": 37,
+    "gapPct": 0.41
+   },
+   {
+    "d": "2026-12-14",
+    "o": 58.31,
+    "h": 60.08,
+    "l": 58.27,
+    "c": 58.93,
+    "v": 231100,
+    "clsPos": 36,
+    "gapPct": 0.07
+   },
+   {
+    "d": "2026-12-15",
+    "o": 56.45,
+    "h": 57.96,
+    "l": 54.75,
+    "c": 55.71,
+    "v": 132700,
+    "clsPos": 30,
+    "gapPct": -4.21
+   },
+   {
+    "d": "2026-12-16",
+    "o": 54.71,
+    "h": 55.25,
+    "l": 49.98,
+    "c": 51.31,
+    "v": 521100,
+    "clsPos": 25,
+    "gapPct": -1.8
+   },
+   {
+    "d": "2026-12-17",
+    "o": 52.88,
+    "h": 56.22,
+    "l": 52.49,
+    "c": 55.85,
+    "v": 268200,
+    "clsPos": 90,
+    "gapPct": 3.06
+   },
+   {
+    "d": "2026-12-18",
+    "o": 54.5,
+    "h": 56.9,
+    "l": 54.19,
+    "c": 55.52,
+    "v": 94100,
+    "clsPos": 49,
+    "gapPct": -2.42
+   },
+   {
+    "d": "2026-12-21",
+    "o": 55.59,
+    "h": 58.01,
+    "l": 55.59,
+    "c": 57.8,
+    "v": 111600,
+    "clsPos": 91,
+    "gapPct": 0.13
+   },
+   {
+    "d": "2026-12-22",
+    "o": 58.3,
+    "h": 63.2,
+    "l": 58.28,
+    "c": 62.53,
+    "v": 220112,
+    "clsPos": 86,
+    "gapPct": 0.87
+   }
+  ],
+  "png3m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/STRD-3m.png",
+  "png6m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/STRD-6m.png"
+ },
+ "market": {
+  "verdict": "red",
+  "ko": "🔴 10일선이 20일선 아래 5일째(2026-12-15부터) — 새로 사지 않고, 들고 있는 것도 정리 검토",
+  "finraKo": "🟢 빚내서 산 주식(마진부채)이 1년 전보다 +12.1% — 정상 범위",
+  "finraLevel": "normal"
+ },
+ "nDeep": null
+}

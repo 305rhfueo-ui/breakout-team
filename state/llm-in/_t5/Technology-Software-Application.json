@@ -1,0 +1,1277 @@
+{
+ "key": "Technology|Software - Application",
+ "sector": "Technology",
+ "industry": "Software - Application",
+ "industryKo": "응용 소프트웨어",
+ "frank": 8,
+ "frank25dChg": 17,
+ "finalWrs": 0.2655,
+ "count": 46,
+ "winRatePct": 69.6,
+ "members": [
+  {
+   "ticker": "RNG",
+   "rs1": 0.0027233793429266746,
+   "rs3": 0.03284500236049444,
+   "rs6": 0.8562738853843117,
+   "rnk1": 34.49,
+   "rnk3": 60.1,
+   "rnk6": 0.95,
+   "ret1d": 2.49,
+   "high52": 73.15,
+   "dollarVolM": 68.9,
+   "marketCap": "5.88B",
+   "name": "링센트럴"
+  },
+  {
+   "ticker": "PAYC",
+   "rs1": -0.01073009700935489,
+   "rs3": 0.21490035353915388,
+   "rs6": 0.8438889091677988,
+   "rnk1": 42.25,
+   "rnk3": 22.41,
+   "rnk6": 1.13,
+   "ret1d": 2.51,
+   "high52": 90.17,
+   "dollarVolM": 203.7,
+   "marketCap": "10.94B",
+   "name": "페이컴 소프트웨어"
+  },
+  {
+   "ticker": "DOCU",
+   "rs1": 0.017689974377512265,
+   "rs3": 0.29453107684095864,
+   "rs6": 0.8212437999079932,
+   "rnk1": 28.9,
+   "rnk3": 10.05,
+   "rnk6": 1.49,
+   "ret1d": 1.37,
+   "high52": 86.45,
+   "dollarVolM": 177.5,
+   "marketCap": "14.94B",
+   "name": "도큐사인"
+  },
+  {
+   "ticker": "PTC",
+   "rs1": -0.028361527741977526,
+   "rs3": 0.4948112140789232,
+   "rs6": 0.6340512306551225,
+   "rnk1": 51.62,
+   "rnk3": 1.94,
+   "rnk6": 2.48,
+   "ret1d": -0.16,
+   "high52": 99.55,
+   "dollarVolM": 157.4,
+   "marketCap": "21.36B",
+   "name": "PTC"
+  },
+  {
+   "ticker": "PCTY",
+   "rs1": -0.012069623876117631,
+   "rs3": 0.3322759103292003,
+   "rs6": 0.5988721020927342,
+   "rnk1": 42.7,
+   "rnk3": 6.45,
+   "rnk6": 3.02,
+   "ret1d": 1.95,
+   "high52": 92.41,
+   "dollarVolM": 57.6,
+   "marketCap": "9.10B",
+   "name": "페일로시티 홀딩"
+  },
+  {
+   "ticker": "MANH",
+   "rs1": -0.08046355049688027,
+   "rs3": 0.24181456245426708,
+   "rs6": 0.5980232321630022,
+   "rnk1": 77.86,
+   "rnk3": 17.18,
+   "rnk6": 3.11,
+   "ret1d": 0.54,
+   "high52": 88.09,
+   "dollarVolM": 177.8,
+   "marketCap": "14.04B",
+   "name": "맨해튼 어소시에이츠"
+  },
+  {
+   "ticker": "TEAM",
+   "rs1": -0.11673489496816271,
+   "rs3": -0.1964232201235796,
+   "rs6": 0.5782175667730226,
+   "rnk1": 87.96,
+   "rnk3": 92.83,
+   "rnk6": 3.29,
+   "ret1d": -1.64,
+   "high52": 55.41,
+   "dollarVolM": 201.4,
+   "marketCap": "32.16B",
+   "name": "아틀라시언"
+  },
+  {
+   "ticker": "SHOP",
+   "rs1": 0.28088524225055905,
+   "rs3": 0.31204993388207064,
+   "rs6": 0.5316787798714002,
+   "rnk1": 1.58,
+   "rnk3": 8.07,
+   "rnk6": 3.83,
+   "ret1d": 1.36,
+   "high52": 97.31,
+   "dollarVolM": 4223,
+   "marketCap": "213.19B",
+   "name": "쇼피파이"
+  },
+  {
+   "ticker": "DUOL",
+   "rs1": 0.14407129324827034,
+   "rs3": 0.3754723206495115,
+   "rs6": 0.4312311793865808,
+   "rnk1": 5.91,
+   "rnk3": 4.1,
+   "rnk6": 6,
+   "ret1d": -2.68,
+   "high52": 89.5,
+   "dollarVolM": 72.6,
+   "marketCap": "8.34B",
+   "name": "듀오링고"
+  },
+  {
+   "ticker": "ESTC",
+   "rs1": -0.061977746128468916,
+   "rs3": -0.0138639671465534,
+   "rs6": 0.41632752248872257,
+   "rnk1": 69.21,
+   "rnk3": 71.01,
+   "rnk6": 6.45,
+   "ret1d": -2.33,
+   "high52": 72.98,
+   "dollarVolM": 147.4,
+   "marketCap": "8.40B",
+   "name": "엘라스틱"
+  },
+  {
+   "ticker": "ADP",
+   "rs1": 0.010486707929065395,
+   "rs3": 0.29017609446131815,
+   "rs6": 0.3636946526123904,
+   "rnk1": 31.88,
+   "rnk3": 10.5,
+   "rnk6": 8.52,
+   "ret1d": 1.49,
+   "high52": 96.04,
+   "dollarVolM": 658.9,
+   "marketCap": "122.78B",
+   "name": "오토매틱 데이터 프로세싱"
+  },
+  {
+   "ticker": "SPSC",
+   "rs1": -0.07062001946569306,
+   "rs3": 0.029850534751840345,
+   "rs6": 0.347447104024914,
+   "rnk1": 73.62,
+   "rnk3": 60.82,
+   "rnk6": 9.33,
+   "ret1d": 0.61,
+   "high52": 78.88,
+   "dollarVolM": 22.4,
+   "marketCap": "2.72B",
+   "name": "SPS 커머스"
+  },
+  {
+   "ticker": "TYL",
+   "rs1": -0.025508117754424117,
+   "rs3": 0.3502900742450137,
+   "rs6": 0.3422030230596278,
+   "rnk1": 49.37,
+   "rnk3": 5.09,
+   "rnk6": 9.51,
+   "ret1d": 1.02,
+   "high52": 87.64,
+   "dollarVolM": 249.1,
+   "marketCap": "16.21B",
+   "name": null
+  },
+  {
+   "ticker": "PLUS",
+   "rs1": 0.03449586497585298,
+   "rs3": 0.2372240259798848,
+   "rs6": 0.33161524638778167,
+   "rnk1": 22.59,
+   "rnk3": 18.08,
+   "rnk6": 9.87,
+   "ret1d": -0.4,
+   "high52": 96.2,
+   "dollarVolM": 15.3,
+   "marketCap": "2.69B",
+   "name": null
+  },
+  {
+   "ticker": "ROP",
+   "rs1": -0.04127862143083517,
+   "rs3": 0.3722140415672154,
+   "rs6": 0.30788066582740936,
+   "rnk1": 57.94,
+   "rnk3": 4.19,
+   "rnk6": 12.04,
+   "ret1d": 0.47,
+   "high52": 89.27,
+   "dollarVolM": 225.8,
+   "marketCap": "45.10B",
+   "name": null
+  },
+  {
+   "ticker": "SSNC",
+   "rs1": 0.02526943542639468,
+   "rs3": 0.1307345197574963,
+   "rs6": 0.3019517055482969,
+   "rnk1": 26.65,
+   "rnk3": 39.81,
+   "rnk6": 12.58,
+   "ret1d": -0.49,
+   "high52": 90.4,
+   "dollarVolM": 240.4,
+   "marketCap": "19.32B",
+   "name": null
+  },
+  {
+   "ticker": "SAP",
+   "rs1": -0.039717496145711025,
+   "rs3": 0.05186120768597318,
+   "rs6": 0.29675118461920785,
+   "rnk1": 57.21,
+   "rnk3": 56.04,
+   "rnk6": 13.12,
+   "ret1d": 0.1,
+   "high52": 80.05,
+   "dollarVolM": 264,
+   "marketCap": "230.63B",
+   "name": null
+  },
+  {
+   "ticker": "FROG",
+   "rs1": 0.05581726504112687,
+   "rs3": 0.3935251740952703,
+   "rs6": 0.27947782269062005,
+   "rnk1": 16.91,
+   "rnk3": 3.56,
+   "rnk6": 14.47,
+   "ret1d": -4.16,
+   "high52": 93.28,
+   "dollarVolM": 192.5,
+   "marketCap": "15.02B",
+   "name": null
+  },
+  {
+   "ticker": "WDAY",
+   "rs1": -0.09091019449868244,
+   "rs3": -0.03369876556472404,
+   "rs6": 0.2791258599141703,
+   "rnk1": 81.56,
+   "rnk3": 74.08,
+   "rnk6": 14.56,
+   "ret1d": -0.08,
+   "high52": 72.66,
+   "dollarVolM": 278,
+   "marketCap": "39.03B",
+   "name": null
+  },
+  {
+   "ticker": "DSGX",
+   "rs1": -0.048081422705818375,
+   "rs3": 0.2133687911832455,
+   "rs6": 0.27519410669355737,
+   "rnk1": 61.63,
+   "rnk3": 22.68,
+   "rnk6": 15.28,
+   "ret1d": -0.05,
+   "high52": 91.57,
+   "dollarVolM": 20.8,
+   "marketCap": "7.60B",
+   "name": null
+  },
+  {
+   "ticker": "APPF",
+   "rs1": -0.02366515192799944,
+   "rs3": 0.13637939455496645,
+   "rs6": 0.27023542347471347,
+   "rnk1": 48.29,
+   "rnk3": 38.64,
+   "rnk6": 15.73,
+   "ret1d": 0.92,
+   "high52": 85.77,
+   "dollarVolM": 59.2,
+   "marketCap": "7.53B",
+   "name": null
+  },
+  {
+   "ticker": "CVLT",
+   "rs1": 0.15686439960667095,
+   "rs3": 0.3054022763926421,
+   "rs6": 0.2584586591385917,
+   "rnk1": 5.28,
+   "rnk3": 8.61,
+   "rnk6": 16.82,
+   "ret1d": -0.51,
+   "high52": 97.83,
+   "dollarVolM": 81.2,
+   "marketCap": "7.34B",
+   "name": null
+  },
+  {
+   "ticker": "WK",
+   "rs1": -0.10066830722519687,
+   "rs3": 0.0015603353120287183,
+   "rs6": 0.2554870843298109,
+   "rnk1": 83.81,
+   "rnk3": 66.5,
+   "rnk6": 17.18,
+   "ret1d": 0.94,
+   "high52": 67.44,
+   "dollarVolM": 50.6,
+   "marketCap": "3.36B",
+   "name": null
+  },
+  {
+   "ticker": "SNOW",
+   "rs1": 0.056278011876090994,
+   "rs3": -0.012345087409853253,
+   "rs6": 0.19068377851048057,
+   "rnk1": 16.55,
+   "rnk3": 70.83,
+   "rnk6": 23.4,
+   "ret1d": -0.78,
+   "high52": 76.6,
+   "dollarVolM": 934.9,
+   "marketCap": "105.04B",
+   "name": null
+  },
+  {
+   "ticker": "RDVT",
+   "rs1": 0.019636103408365673,
+   "rs3": 0.01809654540740016,
+   "rs6": 0.1720044180113435,
+   "rnk1": 28.36,
+   "rnk3": 62.89,
+   "rnk6": 25.83,
+   "ret1d": 0.48,
+   "high52": 87.76,
+   "dollarVolM": 12.7,
+   "marketCap": "1.18B",
+   "name": null
+  },
+  {
+   "ticker": "ADSK",
+   "rs1": -0.1675880282183101,
+   "rs3": 0.15224958492502919,
+   "rs6": 0.11922013653212277,
+   "rnk1": 96.17,
+   "rnk3": 34.67,
+   "rnk6": 31.79,
+   "ret1d": 1.92,
+   "high52": 72.62,
+   "dollarVolM": 491.8,
+   "marketCap": "46.33B",
+   "name": null
+  },
+  {
+   "ticker": "PAYX",
+   "rs1": -0.05670065597916845,
+   "rs3": 0.20379221788596782,
+   "rs6": 0.10923315027328295,
+   "rnk1": 66.68,
+   "rnk3": 24.66,
+   "rnk6": 33.41,
+   "ret1d": 1.9,
+   "high52": 86.43,
+   "dollarVolM": 642.5,
+   "marketCap": "39.09B",
+   "name": null
+  },
+  {
+   "ticker": "INTU",
+   "rs1": -0.02039449356026355,
+   "rs3": 0.12665382362239558,
+   "rs6": 0.07719847490564956,
+   "rnk1": 46.84,
+   "rnk3": 40.98,
+   "rnk6": 38.1,
+   "ret1d": 0.56,
+   "high52": 41.55,
+   "dollarVolM": 1124.6,
+   "marketCap": "73.18B",
+   "name": null
+  },
+  {
+   "ticker": "ZM",
+   "rs1": -0.005918129181857645,
+   "rs3": 0.09871966362199561,
+   "rs6": 0.06896968448315746,
+   "rnk1": 39.81,
+   "rnk3": 46.75,
+   "rnk6": 40.08,
+   "ret1d": 0.09,
+   "high52": 76.76,
+   "dollarVolM": 169,
+   "marketCap": "25.48B",
+   "name": null
+  },
+  {
+   "ticker": "GWRE",
+   "rs1": -0.10767318216599762,
+   "rs3": -0.008655202435780093,
+   "rs6": 0.03160122646405074,
+   "rnk1": 85.53,
+   "rnk3": 70.11,
+   "rnk6": 47.29,
+   "ret1d": -1.69,
+   "high52": 62.59,
+   "dollarVolM": 144.9,
+   "marketCap": "11.01B",
+   "name": null
+  },
+  {
+   "ticker": "AGYS",
+   "rs1": -0.07648563182011561,
+   "rs3": 0.1995238931527804,
+   "rs6": 0.03068378883143438,
+   "rnk1": 76.33,
+   "rnk3": 25.11,
+   "rnk6": 47.48,
+   "ret1d": 1.29,
+   "high52": 85.52,
+   "dollarVolM": 31.6,
+   "marketCap": "3.03B",
+   "name": null
+  },
+  {
+   "ticker": "IDCC",
+   "rs1": -0.010792161630200858,
+   "rs3": -0.08580768652108177,
+   "rs6": 0.019077881198938718,
+   "rnk1": 42.34,
+   "rnk3": 82.55,
+   "rnk6": 49.73,
+   "ret1d": -1.8,
+   "high52": 69.81,
+   "dollarVolM": 42.2,
+   "marketCap": "6.91B",
+   "name": null
+  },
+  {
+   "ticker": "ADBE",
+   "rs1": -0.11045415535225564,
+   "rs3": -0.018896728628242404,
+   "rs6": -0.00464515095684033,
+   "rnk1": 86.25,
+   "rnk3": 72.27,
+   "rnk6": 56.58,
+   "ret1d": 1.62,
+   "high52": 57.24,
+   "dollarVolM": 770.2,
+   "marketCap": "79.82B",
+   "name": null
+  },
+  {
+   "ticker": "CRM",
+   "rs1": -0.1932522439039945,
+   "rs3": -0.22759700609061478,
+   "rs6": -0.006186953896030467,
+   "rnk1": 97.7,
+   "rnk3": 94.54,
+   "rnk6": 56.85,
+   "ret1d": -0.42,
+   "high52": 57.93,
+   "dollarVolM": 1316.2,
+   "marketCap": "125.50B",
+   "name": null
+  },
+  {
+   "ticker": "NICE",
+   "rs1": -0.019880762200709647,
+   "rs3": -0.08899997846449294,
+   "rs6": -0.01571417487329642,
+   "rnk1": 46.48,
+   "rnk3": 83.18,
+   "rnk6": 58.93,
+   "ret1d": 0.04,
+   "high52": 66.09,
+   "dollarVolM": 23.6,
+   "marketCap": "5.18B",
+   "name": null
+  },
+  {
+   "ticker": "TTAN",
+   "rs1": -0.15140487374298947,
+   "rs3": 0.23386858725733134,
+   "rs6": -0.06633419949091493,
+   "rnk1": 94.18,
+   "rnk3": 18.8,
+   "rnk6": 68.94,
+   "ret1d": -2.63,
+   "high52": 61.56,
+   "dollarVolM": 132.4,
+   "marketCap": "6.77B",
+   "name": null
+  },
+  {
+   "ticker": "MNDY",
+   "rs1": -0.10834730675521077,
+   "rs3": -0.04779133084628774,
+   "rs6": -0.0871194603487817,
+   "rnk1": 85.89,
+   "rnk3": 77.14,
+   "rnk6": 71.91,
+   "ret1d": 3.07,
+   "high52": 45.15,
+   "dollarVolM": 28.4,
+   "marketCap": "2.75B",
+   "name": null
+  },
+  {
+   "ticker": "HUBS",
+   "rs1": -0.22718956184045394,
+   "rs3": -0.12791469938385674,
+   "rs6": -0.11581131621976777,
+   "rnk1": 99.05,
+   "rnk3": 86.61,
+   "rnk6": 77.14,
+   "ret1d": -1.41,
+   "high52": 38.99,
+   "dollarVolM": 165.3,
+   "marketCap": "7.84B",
+   "name": null
+  },
+  {
+   "ticker": "UBER",
+   "rs1": -0.0788530301855757,
+   "rs3": -0.01637759795106304,
+   "rs6": -0.12321425519113595,
+   "rnk1": 77.23,
+   "rnk3": 71.64,
+   "rnk6": 77.86,
+   "ret1d": 0.83,
+   "high52": 69.04,
+   "dollarVolM": 1043.7,
+   "marketCap": "122.17B",
+   "name": null
+  },
+  {
+   "ticker": "DJCO",
+   "rs1": -0.2034725122283274,
+   "rs3": -0.21917854471499543,
+   "rs6": -0.1629964900817144,
+   "rnk1": 98.06,
+   "rnk3": 94.09,
+   "rnk6": 83.99,
+   "ret1d": -4.21,
+   "high52": 65.76,
+   "dollarVolM": 20.3,
+   "marketCap": "0.66B",
+   "name": null
+  },
+  {
+   "ticker": "DDOG",
+   "rs1": 0.13260040880601567,
+   "rs3": -0.17904414519521644,
+   "rs6": -0.18716917945229927,
+   "rnk1": 6.36,
+   "rnk3": 92.11,
+   "rnk6": 86.25,
+   "ret1d": -3.77,
+   "high52": 65.34,
+   "dollarVolM": 696.5,
+   "marketCap": "73.33B",
+   "name": null
+  },
+  {
+   "ticker": "CDNS",
+   "rs1": -0.11655881914700054,
+   "rs3": -0.06011101002355736,
+   "rs6": -0.19744996112628121,
+   "rnk1": 87.78,
+   "rnk3": 79.13,
+   "rnk6": 86.88,
+   "ret1d": -13.86,
+   "high52": 66.65,
+   "dollarVolM": 1084.7,
+   "marketCap": "88.99B",
+   "name": null
+  },
+  {
+   "ticker": "NOW",
+   "rs1": -0.16946124799253517,
+   "rs3": -0.309928616586706,
+   "rs6": -0.19960205710545031,
+   "rnk1": 96.44,
+   "rnk3": 96.8,
+   "rnk6": 87.24,
+   "ret1d": 0.39,
+   "high52": 49.47,
+   "dollarVolM": 1250.2,
+   "marketCap": "82.50B",
+   "name": null
+  },
+  {
+   "ticker": "MSTR",
+   "rs1": -0.3008965941965277,
+   "rs3": -0.5187224852337028,
+   "rs6": -0.3313014720973647,
+   "rnk1": 99.68,
+   "rnk3": 99.77,
+   "rnk6": 94.91,
+   "ret1d": 6.09,
+   "high52": 31.22,
+   "dollarVolM": 2291,
+   "marketCap": "25.77B",
+   "name": null
+  },
+  {
+   "ticker": "DAVE",
+   "rs1": -0.06711738855670321,
+   "rs3": -0.19325635156726573,
+   "rs6": -0.34817079860550215,
+   "rnk1": 72.36,
+   "rnk3": 92.56,
+   "rnk6": 95.54,
+   "ret1d": -1.71,
+   "high52": 50.17,
+   "dollarVolM": 56.7,
+   "marketCap": "3.08B",
+   "name": null
+  },
+  {
+   "ticker": "FICO",
+   "rs1": -0.1631780432090907,
+   "rs3": -0.16476809067140352,
+   "rs6": -0.448488299668697,
+   "rnk1": 95.36,
+   "rnk3": 90.94,
+   "rnk6": 98.24,
+   "ret1d": 2.08,
+   "high52": 35.23,
+   "dollarVolM": 239.9,
+   "marketCap": "13.54B",
+   "name": null
+  }
+ ],
+ "evidence": {
+  "RNG": {
+   "cnbc": [
+    {
+     "title": "Stocks making the biggest moves after hours: Western Digital, Bloom Energy",
+     "url": "https://www.cnbc.com/2026/10/22/stocks-making-the-biggest-moves-in-after-hours-wdc-be-deck.html",
+     "date": "2026-10-22",
+     "publisher": "CNBC",
+     "kind": "article"
+    },
+    {
+     "title": "These stocks reporting next week have a history of earnings beats",
+     "url": "https://www.cnbc.com/2026/10/15/stocks-reporting-next-week-with-history-of-earnings-beats.html",
+     "date": "2026-10-15",
+     "publisher": "CNBC",
+     "kind": "article"
+    }
+   ],
+   "reports": [],
+   "news": []
+  },
+  "PAYC": {
+   "cnbc": [],
+   "reports": [],
+   "news": [
+    {
+     "title": "Bull of the Day: Paycom Software (PAYC)",
+     "url": "https://www.nasdaq.com/articles/bull-day-paycom-software-payc",
+     "date": "2026-12-08",
+     "publisher": "Zacks"
+    }
+   ]
+  },
+  "DOCU": {
+   "cnbc": [
+    {
+     "title": "Stocks making the biggest moves premarket: AMC, Lululemon, Adobe",
+     "url": "https://www.cnbc.com/2026/09/04/stocks-making-the-biggest-moves-premarket-.html",
+     "date": "2026-09-04",
+     "publisher": "CNBC",
+     "kind": "article"
+    },
+    {
+     "title": "Stocks making the biggest moves after hours: Lululemon, Zscaler & more",
+     "url": "https://www.cnbc.com/2026/09/03/stocks-making-the-biggest-moves-after-hours-lulu-zs-gwre.html",
+     "date": "2026-09-03",
+     "publisher": "CNBC",
+     "kind": "article"
+    },
+    {
+     "title": "Allan Thygesen, Docusign CEO: Fortt Knox Earnings",
+     "url": "https://www.cnbc.com/video/2026/12/04/allan-thygesen-docusign-ceo-fortt-knox-earnings.html",
+     "date": "2026-12-04",
+     "publisher": "CNBC",
+     "kind": "video"
+    },
+    {
+     "title": "Final Trades: Netflix, AbbVie and Docusign",
+     "url": "https://www.cnbc.com/video/2026/10/12/final-trades-netflix-abbvie-and-docusign.html",
+     "date": "2026-10-12",
+     "publisher": "CNBC",
+     "kind": "video"
+    },
+    {
+     "title": "Allan Thygesen, DocuSign CEO: Fortt Knox Earnings",
+     "url": "https://www.cnbc.com/video/2026/09/10/allan-thygesen-docusign-ceo-fortt-knox-earnings.html",
+     "date": "2026-09-10",
+     "publisher": "CNBC",
+     "kind": "video"
+    }
+   ],
+   "reports": [],
+   "news": [
+    {
+     "title": "Investors Heavily Search Docusign Inc. (DOCU): Here is What You Need to Know",
+     "url": "https://www.nasdaq.com/articles/investors-heavily-search-docusign-inc-docu-here-what-you-need-know",
+     "date": "2026-12-10",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "All You Need to Know About DocuSign (DOCU) Rating Upgrade to Buy",
+     "url": "https://www.nasdaq.com/articles/all-you-need-know-about-docusign-docu-rating-upgrade-buy",
+     "date": "2026-12-09",
+     "publisher": "Zacks"
+    }
+   ]
+  },
+  "PTC": {
+   "cnbc": [
+    {
+     "title": "Stocks were up this week. Here are the names that are now overbought",
+     "url": "https://www.cnbc.com/2026/10/10/stocks-were-up-this-week-here-are-the-names-that-are-now-overbought.html",
+     "date": "2026-10-10",
+     "publisher": "CNBC",
+     "kind": "article"
+    },
+    {
+     "title": "Stocks making the biggest moves midday: Microsoft, SpaceX, DraftKings & more",
+     "url": "https://www.cnbc.com/2026/10/05/stocks-making-the-biggest-moves-midday-msft-spcx-pcvx-bbd-dkng.html",
+     "date": "2026-10-05",
+     "publisher": "CNBC",
+     "kind": "article"
+    },
+    {
+     "title": "Cramer is closely watching Nvidia's massive buyback. Here's what he wants to see",
+     "url": "https://www.cnbc.com/investingclub/2026/10/05/cramer-is-closely-watching-nvidias-buyback-heres-what-he-wants-to-see.html",
+     "date": "2026-10-05",
+     "publisher": "CNBC",
+     "kind": "article"
+    },
+    {
+     "title": "Jim Cramer's top 10 things to watch in the stock market Monday",
+     "url": "https://www.cnbc.com/investingclub/2026/10/05/jim-cramers-top-10-things-to-watch-in-the-stock-market-monday.html",
+     "date": "2026-10-05",
+     "publisher": "CNBC",
+     "kind": "article"
+    },
+    {
+     "title": "AI infrastructure demand to stay strong until at least 2028: Schneider Electric",
+     "url": "https://www.cnbc.com/video/2026/11/02/expect-strong-ai-infrastructure-demand-until-2028-schneider-electric.html",
+     "date": "2026-11-02",
+     "publisher": "CNBC",
+     "kind": "video"
+    },
+    {
+     "title": "News Update – Late Morning",
+     "url": "https://www.cnbc.com/video/2026/10/05/the-late-morning-rundown-october-5-2026.html",
+     "date": "2026-10-05",
+     "publisher": "CNBC",
+     "kind": "video"
+    }
+   ],
+   "reports": [],
+   "news": [
+    {
+     "title": "PTC Inc. Reports Results of Special Meeting of Shareholders",
+     "url": "https://www.nasdaq.com/articles/ptc-inc-reports-results-special-meeting-shareholders",
+     "date": "2026-12-18",
+     "publisher": "Fintel"
+    },
+    {
+     "title": "PTC Inc. Files Form 8-K Supplementing Proxy Statement Regarding Pending Merger with Schneider Electric",
+     "url": "https://www.nasdaq.com/articles/ptc-inc-files-form-8-k-supplementing-proxy-statement-regarding-pending-merger-schneider",
+     "date": "2026-12-10",
+     "publisher": "Fintel"
+    },
+    {
+     "title": "PTC Inc. (PTC) Q4 Earnings: Taking a Look at Key Metrics Versus Estimates",
+     "url": "https://www.nasdaq.com/articles/ptc-inc-ptc-q4-earnings-taking-look-key-metrics-versus-estimates",
+     "date": "2026-11-05",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "PTC Inc. Reports Fourth Quarter 2026 Results and Suspends Guidance Due to Pending Acquisition",
+     "url": "https://www.nasdaq.com/articles/ptc-inc-reports-fourth-quarter-2026-results-and-suspends-guidance-due-pending-acquisition",
+     "date": "2026-11-05",
+     "publisher": "Fintel"
+    }
+   ]
+  },
+  "PCTY": {
+   "cnbc": [],
+   "reports": [],
+   "news": [
+    {
+     "title": "Paylocity (PCTY) Q1 2027 Earnings Call Transcript",
+     "url": "https://www.nasdaq.com/articles/paylocity-pcty-q1-2027-earnings-call-transcript",
+     "date": "2026-11-07",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "What Paylocity (PCTY) Said on Its Q1 Earnings Call",
+     "url": "https://www.nasdaq.com/articles/what-paylocity-pcty-said-its-q1-earnings-call",
+     "date": "2026-11-06",
+     "publisher": "MarketBeat"
+    },
+    {
+     "title": "Paylocity (PCTY) Tops Q1 Earnings and Revenue Estimates",
+     "url": "https://www.nasdaq.com/articles/paylocity-pcty-tops-q1-earnings-and-revenue-estimates",
+     "date": "2026-11-06",
+     "publisher": "Zacks"
+    }
+   ]
+  },
+  "MANH": {
+   "cnbc": [
+    {
+     "title": "This software stock promises plenty more growth ahead. Buy it now, JPMorgan says",
+     "url": "https://www.cnbc.com/2026/11/18/this-stock-is-playing-catch-up-to-peers-buy-it-now-jpmorgan-says.html",
+     "date": "2026-11-18",
+     "publisher": "CNBC",
+     "kind": "article"
+    }
+   ],
+   "reports": [],
+   "news": [
+    {
+     "title": "Manhattan Associates (MANH) Q3 2026 Earnings Call Transcript",
+     "url": "https://www.nasdaq.com/articles/manhattan-associates-manh-q3-2026-earnings-call-transcript",
+     "date": "2026-10-27",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "Manhattan Associates (MANH) Reports Q3 Earnings: What Key Metrics Have to Say",
+     "url": "https://www.nasdaq.com/articles/manhattan-associates-manh-reports-q3-earnings-what-key-metrics-have-say",
+     "date": "2026-10-27",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Manhattan Associates (MANH) Surpasses Q3 Earnings and Revenue Estimates",
+     "url": "https://www.nasdaq.com/articles/manhattan-associates-manh-surpasses-q3-earnings-and-revenue-estimates",
+     "date": "2026-10-27",
+     "publisher": "Zacks"
+    }
+   ]
+  },
+  "TEAM": {
+   "cnbc": [
+    {
+     "title": "Jim Cramer's top 10 things to watch in the stock market Tuesday",
+     "url": "https://www.cnbc.com/investingclub/2026/09/01/jim-cramers-top-10-things-to-watch-in-the-stock-market-tuesday.html",
+     "date": "2026-09-01",
+     "publisher": "CNBC",
+     "kind": "article"
+    },
+    {
+     "title": "Software names like IBM, Atlassian buck the tech selloff",
+     "url": "https://www.cnbc.com/video/2026/11/20/software-names-like-ibm-atlassian-buck-the-tech-selloff.html",
+     "date": "2026-11-20",
+     "publisher": "CNBC",
+     "kind": "video"
+    }
+   ],
+   "reports": [],
+   "news": [
+    {
+     "title": "Monday 12/14 Insider Buying Report: AVTR, TEAM",
+     "url": "https://www.nasdaq.com/articles/monday-12-14-insider-buying-report-avtr-team",
+     "date": "2026-12-14",
+     "publisher": "BNK Invest"
+    }
+   ]
+  },
+  "SHOP": {
+   "cnbc": [
+    {
+     "title": "This e-commerce software stock is emerging as an unlikely AI winner",
+     "url": "https://www.cnbc.com/2026/12/21/this-e-commerce-software-stock-is-emerging-as-an-unlikely-ai-winner.html",
+     "date": "2026-12-21",
+     "publisher": "CNBC",
+     "kind": "article"
+    },
+    {
+     "title": "Shopify's stock is setting up for a big move higher. Here's what the charts say",
+     "url": "https://www.cnbc.com/2026/12/15/shopifys-stock-is-setting-up-for-a-big-move-higher-heres-what-the-charts-say.html",
+     "date": "2026-12-15",
+     "publisher": "CNBC",
+     "kind": "article"
+    },
+    {
+     "title": "'Granny core' is the hobby economy's hottest new trend as 'funflation' bites",
+     "url": "https://www.cnbc.com/2026/12/05/funflation-hobby-granny-core-gen-z.html",
+     "date": "2026-12-05",
+     "publisher": "CNBC",
+     "kind": "article"
+    },
+    {
+     "title": "Shopify falls over 8% after Q3 revenue and merchandise volume miss estimates",
+     "url": "https://www.cnbc.com/2026/11/03/shopify-q3-2026-earnings-gmv.html",
+     "date": "2026-11-03",
+     "publisher": "CNBC",
+     "kind": "article"
+    },
+    {
+     "title": "Here are stocks reporting next week that usually beats and see big share gains",
+     "url": "https://www.cnbc.com/2026/10/30/here-are-stocks-reporting-next-week-that-usually-beats-and-see-big-share-gains.html",
+     "date": "2026-10-30",
+     "publisher": "CNBC",
+     "kind": "article"
+    },
+    {
+     "title": "As AI reshapes the software industry, Todd Gordon sees a potential winner",
+     "url": "https://www.cnbc.com/video/2026/12/21/as-ai-reshapes-the-software-industry-todd-gordon-sees-a-potential-winner.html",
+     "date": "2026-12-21",
+     "publisher": "CNBC",
+     "kind": "video"
+    }
+   ],
+   "reports": [
+    {
+     "title": "[쇼피파이 (NAS:SHOP)] 고성장 본업에 더해진 AI",
+     "broker": "신한투자증권",
+     "analyst": "전규은",
+     "date": "2026-11-12",
+     "summary": "- 온라인 스토어, 통합 판매 채널, POS(Point-of-Sale) 시스템 등을 통해 다양한 규모의 비즈니스를 창업·운영할 수 있도록 지원하는 커머스 인프라 플랫폼- 개인 셀러부터 대기업까지 고객층이 폭넓게 분산. 최근에는 엔터프라이즈·해외·오프라인·B2B 등 상위시장 진출을 통해 성장축을 다변화하는 중. FY3Q26 GMV 1,190억 달러(+29.5% YOY, 환율 제외 +30%). 6개 분기 연속 환율 제외 30% 수준의 성장 유지- 실적 좋은 판매자를 플랫폼에 유치해 함께 성장하는 구조. 쇼피파이에서 시작하면 규모와 무관하게 전 세계 소비자를 대상으로 하는 리테일러가 될 수 있다는 것이 핵심 가치 제안",
+     "url": "https://rreport.einfomax.co.kr/report/eqmkkxizielgexigcgxeggi.pdf",
+     "via": "연합인포맥스"
+    }
+   ],
+   "news": [
+    {
+     "title": "Strength Seen in Shopify (SHOP): Can Its 4.8% Jump Turn into More Strength?",
+     "url": "https://www.nasdaq.com/articles/strength-seen-shopify-shop-can-its-48-jump-turn-more-strength",
+     "date": "2026-12-22",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Shopify's Shop Pay Gains Momentum: Can It Drive Revenue Growth?",
+     "url": "https://www.nasdaq.com/articles/shopifys-shop-pay-gains-momentum-can-it-drive-revenue-growth",
+     "date": "2026-12-16",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Why Shopify (SHOP) is a Top Stock for the Long-Term",
+     "url": "https://www.nasdaq.com/articles/why-shopify-shop-top-stock-long-term-1",
+     "date": "2026-12-15",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Investors Heavily Search Shopify Inc. (SHOP): Here is What You Need to Know",
+     "url": "https://www.nasdaq.com/articles/investors-heavily-search-shopify-inc-shop-here-what-you-need-know-0",
+     "date": "2026-12-15",
+     "publisher": "Zacks"
+    }
+   ]
+  },
+  "DUOL": {
+   "cnbc": [
+    {
+     "title": "Top tech analyst Mahaney gives his favorite picks for 2027",
+     "url": "https://www.cnbc.com/2026/12/14/mark-mahaney-2027-internet-stock-picks.html",
+     "date": "2026-12-14",
+     "publisher": "CNBC",
+     "kind": "article"
+    },
+    {
+     "title": "Stocks making the biggest moves after hours: Arista Networks, AMD, Super Micro",
+     "url": "https://www.cnbc.com/2026/11/03/stocks-making-the-biggest-moves-after-hours-anet-amd-smci-swks.html",
+     "date": "2026-11-03",
+     "publisher": "CNBC",
+     "kind": "article"
+    },
+    {
+     "title": "Inside the strategy wars to capture Gen Z's spending power",
+     "url": "https://www.cnbc.com/make-it/2026/10/13/gen-z-spending-power-brands.html",
+     "date": "2026-10-13",
+     "publisher": "CNBC",
+     "kind": "article"
+    },
+    {
+     "title": "New data shows this language learning stock can bounce back, Evercore ISI says",
+     "url": "https://www.cnbc.com/2026/09/01/this-language-learning-stock-can-bounce-back-evercore-isi-data-shows.html",
+     "date": "2026-09-01",
+     "publisher": "CNBC",
+     "kind": "article"
+    },
+    {
+     "title": "Why brands are getting so weird online",
+     "url": "https://www.cnbc.com/make-it/video/2026/10/13/how-companies-like-duolingo-are-targeting-gen-z-audiences.html",
+     "date": "2026-10-13",
+     "publisher": "CNBC",
+     "kind": "video"
+    }
+   ],
+   "reports": [],
+   "news": [
+    {
+     "title": "Is Trending Stock Duolingo, Inc. (DUOL) a Buy Now?",
+     "url": "https://www.nasdaq.com/articles/trending-stock-duolingo-inc-duol-buy-now",
+     "date": "2026-12-16",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Duolingo, Inc. (DUOL) Is a Trending Stock: Facts to Know Before Betting on It",
+     "url": "https://www.nasdaq.com/articles/duolingo-inc-duol-trending-stock-facts-know-betting-it-0",
+     "date": "2026-11-20",
+     "publisher": "Zacks"
+    }
+   ]
+  },
+  "ESTC": {
+   "cnbc": [
+    {
+     "title": "Stocks making the biggest moves midday: Amazon, Marvell, PayPal & more",
+     "url": "https://www.cnbc.com/2026/08/28/stocks-making-the-biggest-moves-midday-amzn-mrvl-pypl-crm.html",
+     "date": "2026-08-28",
+     "publisher": "CNBC",
+     "kind": "article"
+    },
+    {
+     "title": "Stocks making the biggest moves premarket: PayPal, Affirm Holdings, Gap, Marvell",
+     "url": "https://www.cnbc.com/2026/08/28/stocks-making-the-biggest-moves-premarket-pypl-afrm-gap-mrvl.html",
+     "date": "2026-08-28",
+     "publisher": "CNBC",
+     "kind": "article"
+    },
+    {
+     "title": "Stocks making the biggest moves after hours: Gap, Workday, Autodesk and more",
+     "url": "https://www.cnbc.com/2026/08/27/stocks-making-the-biggest-moves-after-hours-gap-wday-adsk-and-more.html",
+     "date": "2026-08-27",
+     "publisher": "CNBC",
+     "kind": "article"
+    },
+    {
+     "title": "Ash Kulkarni, Elastic CEO: Fortt Knox Earnings",
+     "url": "https://www.cnbc.com/video/2026/11/19/ash-kulkarni-elastic-ceo-fortt-knox-earnings.html",
+     "date": "2026-11-19",
+     "publisher": "CNBC",
+     "kind": "video"
+    }
+   ],
+   "reports": [],
+   "news": [
+    {
+     "title": "All You Need to Know About Elastic (ESTC) Rating Upgrade to Buy",
+     "url": "https://www.nasdaq.com/articles/all-you-need-know-about-elastic-estc-rating-upgrade-buy",
+     "date": "2026-11-23",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Elastic (ESTC) Q2 2027 Earnings Call Transcript",
+     "url": "https://www.nasdaq.com/articles/elastic-estc-q2-2027-earnings-call-transcript",
+     "date": "2026-11-20",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "What Elastic (ESTC) Said on Its Q2 Earnings Call",
+     "url": "https://www.nasdaq.com/articles/what-elastic-estc-said-its-q2-earnings-call",
+     "date": "2026-11-20",
+     "publisher": "MarketBeat"
+    },
+    {
+     "title": "Elastic (ESTC) Q2 Earnings: How Key Metrics Compare to Wall Street Estimates",
+     "url": "https://www.nasdaq.com/articles/elastic-estc-q2-earnings-how-key-metrics-compare-wall-street-estimates",
+     "date": "2026-11-19",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Elastic (ESTC) Q2 Earnings and Revenues Beat Estimates",
+     "url": "https://www.nasdaq.com/articles/elastic-estc-q2-earnings-and-revenues-beat-estimates",
+     "date": "2026-11-19",
+     "publisher": "Zacks"
+    }
+   ]
+  },
+  "ADP": {
+   "cnbc": [
+    {
+     "title": "10-year Treasury yield holds above 5% as traders look ahead to jobs data",
+     "url": "https://www.cnbc.com/2026/12/02/treasury-yields-bonds-fed.html",
+     "date": "2026-12-02",
+     "publisher": "CNBC",
+     "kind": "article"
+    },
+    {
+     "title": "On-demand pay is giving workers earlier access to earned wages as living costs rise",
+     "url": "https://www.cnbc.com/2026/11/10/on-demand-pay-earned-wages.html",
+     "date": "2026-11-10",
+     "publisher": "CNBC",
+     "kind": "article"
+    },
+    {
+     "title": "Private companies added 86,000 jobs in October, higher than expected, ADP says",
+     "url": "https://www.cnbc.com/2026/11/04/private-companies-added-86000-jobs-in-october-slightly-higher-than-expected-adp-says.html",
+     "date": "2026-11-04",
+     "publisher": "CNBC",
+     "kind": "article"
+    },
+    {
+     "title": "Private companies added 76,000 jobs in November, close to expectations",
+     "url": "https://www.cnbc.com/video/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html",
+     "date": "2026-12-02",
+     "publisher": "CNBC",
+     "kind": "video"
+    },
+    {
+     "title": "Final Trade: DEO, ADP, AAPL, INSM",
+     "url": "https://www.cnbc.com/video/2026/11/19/final-trade-deo-adp-aapl-insm.html",
+     "date": "2026-11-19",
+     "publisher": "CNBC",
+     "kind": "video"
+    },
+    {
+     "title": "Private sector jobs rose by 90,000 in September, better than expected, ADP reports",
+     "url": "https://www.cnbc.com/video/2026/09/30/private-sector-jobs-rose-by-90000-in-september-adp-reports.html",
+     "date": "2026-09-30",
+     "publisher": "CNBC",
+     "kind": "video"
+    }
+   ],
+   "reports": [],
+   "news": [
+    {
+     "title": "ADP Gains 45% in 6 Months: Should Investors Chase the Rally?",
+     "url": "https://www.nasdaq.com/articles/adp-gains-45-6-months-should-investors-chase-rally",
+     "date": "2026-12-22",
+     "publisher": "Zacks"
+    }
+   ]
+  },
+  "SPSC": {
+   "cnbc": [],
+   "reports": [],
+   "news": [
+    {
+     "title": "See Which Recent 13F Filers Hold SPSC",
+     "url": "https://www.nasdaq.com/articles/see-which-recent-13f-filers-hold-spsc",
+     "date": "2026-11-10",
+     "publisher": "BNK Invest"
+    },
+    {
+     "title": "SPS Commerce (SPSC) is an Incredible Growth Stock: 3 Reasons Why",
+     "url": "https://www.nasdaq.com/articles/sps-commerce-spsc-incredible-growth-stock-3-reasons-why",
+     "date": "2026-11-02",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "SPS Commerce (SPSC) Q3 2026 Earnings Call Transcript",
+     "url": "https://www.nasdaq.com/articles/sps-commerce-spsc-q3-2026-earnings-call-transcript",
+     "date": "2026-10-30",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "What SPS Commerce (SPSC) Said on Its Q3 Earnings Call",
+     "url": "https://www.nasdaq.com/articles/what-sps-commerce-spsc-said-its-q3-earnings-call",
+     "date": "2026-10-30",
+     "publisher": "MarketBeat"
+    },
+    {
+     "title": "SPS Commerce (SPSC) Q3 Earnings and Revenues Beat Estimates",
+     "url": "https://www.nasdaq.com/articles/sps-commerce-spsc-q3-earnings-and-revenues-beat-estimates",
+     "date": "2026-10-29",
+     "publisher": "Zacks"
+    }
+   ]
+  }
+ },
+ "industryReports": [
+  {
+   "title": "[스노우플레이크 (NYS:SNOW)] AI 에이전트가 이끈 성장 가속",
+   "broker": "키움증권",
+   "analyst": "김승혁",
+   "date": "2026-12-03",
+   "summary": "- 스노우플레이크는 사용량 기반으로 과금하는 글로벌 클라우드 데이터 플랫폼 기업- FY3Q27은 AI발 데이터 사용량 증가에 힘입어 네분기 연속 제품 매출 성장률 상승- 사용량 증가에 따른 계약 확대를 기대하나, AI 매출 비중에 따른 마진 하락은 경계",
+   "url": "https://rreport.einfomax.co.kr/report/eqmxiixkgeicleqgcgxeggi.pdf",
+   "via": "연합인포맥스",
+   "keyword": "AI 에이전트"
+  },
+  {
+   "title": "[AI 전망] 레오폴드 아셴브레너 투자자 서한: AI 자기개선의 시작과 산업 질서의 재편",
+   "broker": "대신증권",
+   "analyst": "김회재",
+   "date": "2026-12-01",
+   "summary": "- 2024년 6월 주요 전망 11개 중 과반 적중, 재귀적 자기개선(RSI)으로 AI 기술 발전 가속 전망- 2027년 AI 에이전트 조직화와 노동시장 확대, 프런티어 모델 기업으로 부가가치 집중 전망- 산업 방향성은 동의, 2027년 말 앤트로픽·OpenAI 매출 1조 달러와 컴퓨팅 가격 상승은 공격적 판단",
+   "url": "https://rreport.einfomax.co.kr/report/eqmxcqqczxleegcgcgxeggi.pdf",
+   "via": "연합인포맥스",
+   "keyword": "AI 에이전트"
+  },
+  {
+   "title": "[알리바바 그룹 홀딩(ADR) (NYS:BABA)] 중국 AI 1위의 존재감, 실적으로 증명",
+   "broker": "신한투자증권",
+   "analyst": "최원석",
+   "date": "2026-11-27",
+   "summary": "- 중국 기업들의 AI 에이전트 도입과 추론 수요 확대로 알리클라우드 성장 가속, 26년 9월 분기 클라우드 매출 YoY +53%, 외부 고객 매출 +64% 기록.- 미국의 첨단 연산력 접근 규제 강화로 자체 AI 칩과 클라우드 인프라를 통합한 수직계열화 경쟁력 부각. 핑터우거의 차세대 학습추론용 AI 칩 Zhenwu V900은 27년 1분기 상용화 예정이며, J900은 28년 양산 추진.- AI 에이전트와 커머스 생태계 간 결합 가속. 10월 출시한 개인형 에이전트 Qwen Go!는 쇼핑·여행 등 플랫폼 간 복합 업무 수행하며, QwenWork 커머스 버전은 판매자의 매장 운영·광고·고객관리 자동화 지원.",
+   "url": "https://rreport.einfomax.co.kr/report/eqmzqimeqkigzkcgcgxeggi.pdf",
+   "via": "연합인포맥스",
+   "keyword": "AI 에이전트"
+  },
+  {
+   "title": "[월마트 (NAS:WMT)] AI 에이전트에 가장 잘 대응 중인 리테일러",
+   "broker": "신한투자증권",
+   "analyst": "전규은",
+   "date": "2026-11-27",
+   "summary": "- 관세 환급금을 가격에 재투자. 롤백(일시 가격 인하) 품목은 3분기 말에도 약 7,700개로 평상시보다 40% 가까이 많은 수준 유지. 그 결과 식품 점유율 상승폭이 3년 만에 최대- 에이전트 프로필, 에이전트 게이트웨이, AI 에이전트 이용 약관을 도입. 고객은 사용하는 에이전트마다 권한과 지출 한도 설정. 에이전트 구매 내역 따로 확인. 언제든 접근을 끌 수 있음- 고마진 사업이 이익 구조를 바꾸는 중. FY3Q27 성장률은 미국 광고 +37%, 마켓플레이스 +49%, 글로벌 멤버십 약 +17%. 광고 영업이익률은 70% 이상으로 소매 본업(약 5%)과 큰 차이",
+   "url": "https://rreport.einfomax.co.kr/report/eqmzqilmzxilimigcgxeggi.pdf",
+   "via": "연합인포맥스",
+   "keyword": "AI 에이전트"
+  },
+  {
+   "title": "[알리바바 그룹 홀딩(ADR) (NYS:BABA)] 다가올 AI 에이전트 시대 최종 승자",
+   "broker": "신한투자증권",
+   "analyst": "최원석",
+   "date": "2026-11-12",
+   "summary": "- 중국 최대 전자상거래 및 AI 클라우드 플랫폼 기업. 2026년 6월 기존 사업부를 1전자상거래 2AI 클라우드·컴퓨팅 3AI 모델·애플리케이션 4기타로 재편하며 AI 중심 사업구조 전환 본격화.- 26년 6월 분기 매출액 2,690억위안(+9%), 조정 EBITA 273억위안(-30%). Al 클라우드·컴퓨팅 매출 484억위안(+45%)으로 22개 분기 최고 성장률 기록.- 향후 3년간 AI 인프라에 3,800억위안 투자 계획, 26년 6월 말 기준 약 절반 집행. 경영진은 26년 말 AI 모델·애플리케이선 서비스 ARR 300억위안 돌파와 AI 투자 회수기간 3년 이내를 목표로 제시.",
+   "url": "https://rreport.einfomax.co.kr/report/eqmkkxilxlkkcqkgcgxeggi.pdf",
+   "via": "연합인포맥스",
+   "keyword": "AI 에이전트"
+  },
+  {
+   "title": "[월마트 (NAS:WMT)] AI 에이전트에 가장 잘 대응 중인 리테일러",
+   "broker": "신한투자증권",
+   "analyst": "전규은",
+   "date": "2026-11-12",
+   "summary": "- 세계 최대 오프라인 유통망을 기반으로 한 기술 기반 옴니채널 소매업체. 'Everyday Low Price' 전략으로 가격 경쟁력 유지- Al 쇼핑 에이전트 스파키(Sparky)가 추천·장보기·결제·고객 상담까지 처리. 이용 고객의 주문금액은 비이용 고객보다 40% 높고, 주간 활성 이용은 전년 대비 2배 증가- 미국 이커머스는 6개 분기 연속 흑자이며, 2분기는 사상 최대 이익 분기. 광고를 빼고도 흑자. 이커머스 증분마진은 두 자릿수 초반",
+   "url": "https://rreport.einfomax.co.kr/report/eqmkkxixezxcziggcgxeggi.pdf",
+   "via": "연합인포맥스",
+   "keyword": "AI 에이전트"
+  },
+  {
+   "title": "[팔란티어 테크 (NAS:PLTR)] AI 에이전트 및 타 데이터 업체와 경쟁 관계가 아니라 보완 관계",
+   "broker": "신한투자증권",
+   "analyst": "심지현",
+   "date": "2026-11-12",
+   "summary": "- 27년의 데이터 산업은 AI 또는 AI 에이전트 산업과 얼마나 잘 연계될 수 있는지가 관건. 데이터 산업 관점에서 팔란티어는 의미 및 결정 지점과 관련되며 AI랩 엔터프라이즈 에이전트와 데이터 플랫폼 시멘틱 계층의 상향 침투라는 강점 존재- 특히 소버린 AI에 대해 워크플로우가 기업의 기본 단위이며 AIP는 그 사이를 잇는 레이어고, 폐쇄 모델을 애플리케이선층 없이 쓰는 위험을 교육 중이라고 강조하는 등 오픈웨이트 시대에 맞는 데이터 관리 주권을 강조. 프론티어 모델과도 상호 보완적 관계- 연간 가이던스 상향 근거로 1) 소버린 AI 수요의 US 민간 기여, 2) 파일럿에서 생산 단계로 넘어가는 기간이 짧아지고 계약 확장 속도가 빨라짐, 3) 3Q 실적의 강세를 제시",
+   "url": "https://rreport.einfomax.co.kr/report/eqmkkxgxcxicmizgcgxeggi.pdf",
+   "via": "연합인포맥스",
+   "keyword": "AI 에이전트"
+  },
+  {
+   "title": "[마이크로소프트 (NAS:MSFT)] Azure 성장 재가속, AI 투자 효율 개선 본격화",
+   "broker": "대신증권",
+   "analyst": "김회재",
+   "date": "2026-10-29",
+   "summary": "- Azure 매출 48% 성장, AI 컴퓨팅 수요와 효율 개선 확인- Copilot 사용 확대, 기업용 AI 에이전트 상용화 가속- Azure 성장 추가 가속 전망, CapEx와 수익성이 관건",
+   "url": "https://rreport.einfomax.co.kr/report/eqmiiekglkmgmqggcgxeggi.pdf",
+   "via": "연합인포맥스",
+   "keyword": "AI 에이전트"
+  }
+ ],
+ "note": "members 는 이 업종 전 종목(6개월 RS 상위 순, rnk = 전체 종목 중 상위 몇 %). evidence 는 그중 상위 12종목의 기사·리포트. 리포트 url 은 연합인포맥스 PDF."
+}

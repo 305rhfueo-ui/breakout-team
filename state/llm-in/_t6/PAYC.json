@@ -1,0 +1,716 @@
+{
+ "ticker": "PAYC",
+ "date": "2026-12-23",
+ "session": "2026-12-22",
+ "source": "list",
+ "plan": {
+  "ticker": "PAYC",
+  "name": "페이컴 소프트웨어",
+  "sector": "Technology",
+  "industry": "Software - Application",
+  "price": 247.77999877929688,
+  "grade": "C",
+  "state": "pre",
+  "pivot": 273.07,
+  "stop": 264.33,
+  "distToPivotPct": -9.26,
+  "distToPivotAdr": -2.62,
+  "riskPerSharePct": 3.2,
+  "adrPct": 3.53,
+  "extensionAdr": 0.35,
+  "breakDate": null,
+  "metrics": {
+   "baseBars": 39,
+   "baseWeeks": 7.8,
+   "depthPct": 15.4,
+   "priorMovePct": 65.5,
+   "higherLows": 0,
+   "contraction": 0.91,
+   "closeRange10Adr": 2.6,
+   "surf10": 0.35,
+   "surf20": 0.13,
+   "slope20": -0.09,
+   "baseLow": 230.92,
+   "lastSwingLow": 233.91
+  },
+  "reasons": [
+   "선행 상승 +65%",
+   "베이스 7.8주",
+   "깊이 15.4%",
+   "✗ 저점 상승 0회",
+   "✗ 진폭 0.91배 · 10일 종가폭 2.6 ADR",
+   "10일선 +0.3 ADR · 20일선 +0.1 ADR",
+   "✗ 20일선 기울기 -0.09%"
+  ],
+  "earnings": null
+ },
+ "site": {
+  "rs": {
+   "m1": {
+    "v": -0.01073009700935489,
+    "pct": 57.75473399458973
+   },
+   "m3": {
+    "v": 0.21490035353915388,
+    "pct": 77.59242560865644
+   },
+   "m6": {
+    "v": 0.8438889091677988,
+    "pct": 98.87285843101894
+   }
+  },
+  "ret1m": 1.9,
+  "ret3m": 12.51,
+  "ret6m": 78.56,
+  "marketCap": "10.94B",
+  "volx": 0.75,
+  "volSurgeWk": 0.92,
+  "high52": 90.17,
+  "newHigh52": false,
+  "adr": 3.53,
+  "div50": -1,
+  "div200": 34.62,
+  "targetStatus": false,
+  "saleCy": 8.02,
+  "saleNy": 7.64,
+  "epsCy": 41.48,
+  "epsNy": 15.73,
+  "cyTrend": 0,
+  "nyTrend": 0.01,
+  "est": {
+   "cyCur": 13.07275,
+   "cy30": 13.07275,
+   "nyCur": 15.12861,
+   "ny30": 15.12766
+  },
+  "fs": {
+   "sale": [
+    9.84,
+    7.8,
+    10.2
+   ],
+   "ni": [
+    20,
+    11.69,
+    0.26
+   ],
+   "opm": [
+    31.72,
+    36.75,
+    28.88
+   ],
+   "updated": "2026-09-08 10:13:31"
+  },
+  "qualifiedBy": [],
+  "top2Since": {
+   "m1": null,
+   "m3": null,
+   "m6": "2026-12-02"
+  },
+  "top2Streak": {
+   "m1": 0,
+   "m3": 0,
+   "m6": 15
+  }
+ },
+ "eye": null,
+ "detail": {
+  "fetchedAt": "2026-12-23",
+  "nameKo": "페이컴 소프트웨어",
+  "nameEn": "PAYCOM SOFTWARE INC",
+  "financials": {
+   "profitLabel": "영업이익",
+   "marginLabel": "영업이익률",
+   "unit": "USD",
+   "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001590955&type=10-Q",
+   "quarters": [
+    {
+     "periodEnd": "2026-09-30",
+     "derived": false,
+     "revenue": 543800000,
+     "profit": 195800000,
+     "netIncome": 133200000,
+     "margin": 36,
+     "yoy": {
+      "revenue": 10.2,
+      "profit": 73.9,
+      "netIncome": 20.3,
+      "priorEnd": "2025-09-30"
+     }
+    },
+    {
+     "periodEnd": "2026-06-30",
+     "derived": false,
+     "revenue": 531200000,
+     "profit": 168500000,
+     "netIncome": 107400000,
+     "margin": 31.7,
+     "yoy": {
+      "revenue": 9.8,
+      "profit": 50,
+      "netIncome": 20,
+      "priorEnd": "2025-06-30"
+     }
+    },
+    {
+     "periodEnd": "2026-03-31",
+     "derived": false,
+     "revenue": 571900000,
+     "profit": 210200000,
+     "netIncome": 155700000,
+     "margin": 36.8,
+     "yoy": {
+      "revenue": 7.8,
+      "profit": 13.6,
+      "netIncome": 11.7,
+      "priorEnd": "2025-03-31"
+     }
+    },
+    {
+     "periodEnd": "2025-12-31",
+     "derived": true,
+     "revenue": 544300000,
+     "profit": 157100000,
+     "netIncome": 113800000,
+     "margin": 28.9,
+     "yoy": {
+      "revenue": 10.2,
+      "profit": 5.8,
+      "netIncome": 0.2,
+      "priorEnd": "2024-12-31"
+     }
+    }
+   ]
+  },
+  "news": {
+   "items": [
+    {
+     "title": "Paycom Software Bets on Payroll Automation, Not AI for AI’s Sake",
+     "url": "https://www.nasdaq.com/articles/paycom-software-bets-payroll-automation-not-ai-ais-sake",
+     "date": "2026-12-11",
+     "publisher": "MarketBeat"
+    },
+    {
+     "title": "Bull of the Day: Paycom Software (PAYC)",
+     "url": "https://www.nasdaq.com/articles/bull-day-paycom-software-payc",
+     "date": "2026-12-08",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Here's How Much You'd Have If You Invested $1000 in Paycom Software a Decade Ago",
+     "url": "https://www.nasdaq.com/articles/heres-how-much-youd-have-if-you-invested-1000-paycom-software-decade-ago",
+     "date": "2026-12-07",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Why Is Paycom (PAYC) Down 0.4% Since Last Earnings Report?",
+     "url": "https://www.nasdaq.com/articles/why-paycom-payc-down-04-last-earnings-report",
+     "date": "2026-12-04",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Here's Why Paycom Software (PAYC) is a Strong Momentum Stock",
+     "url": "https://www.nasdaq.com/articles/heres-why-paycom-software-payc-strong-momentum-stock",
+     "date": "2026-11-17",
+     "publisher": "Zacks"
+    }
+   ]
+  },
+  "filings": [
+   {
+    "form": "8-K",
+    "filingDate": "2026-11-04",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1590955/000119312526447248/payc-20261104.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-11-02",
+    "itemsKo": [
+     "기타 중요사건",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1590955/000119312526443880/payc-20261102.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-08-05",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1590955/000119312526335105/payc-20260805.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-08-03",
+    "itemsKo": [
+     "기타 중요사건",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1590955/000119312526330818/payc-20260803.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-07-09",
+    "itemsKo": [
+     "임원 변동",
+     "Reg FD 공시",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1590955/000119312526299695/payc-20260708.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-05-07",
+    "itemsKo": [
+     "주주총회 표결"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1590955/000119312526211919/payc-20260504.htm"
+   }
+  ],
+  "krReports": {
+   "total": 0,
+   "reports": []
+  }
+ },
+ "detailNote": null,
+ "reportPdfs": [],
+ "cnbc": [],
+ "kis": {
+  "ticker": "PAYC",
+  "fetchedAt": "2026-12-23",
+  "source": "한국투자증권 Open API",
+  "per": 23.83,
+  "pbr": 15.58,
+  "eps": 10.44,
+  "bps": 15.97,
+  "shares": 45034800,
+  "marketCapM": 11202,
+  "high52": 274.7929,
+  "high52Date": "2026-10-23",
+  "low52": 103.9979,
+  "low52Date": "2026-02-12",
+  "last": 248.74,
+  "prevClose": 241.71,
+  "nameKo": "페이컴 소프트웨어",
+  "nameEn": "PAYCOM SOFTWARE INC",
+  "listedOn": null,
+  "exchange": "뉴욕거래소",
+  "listedShares": 45034800
+ },
+ "estimates": {
+  "ticker": "PAYC",
+  "url": "https://finance.yahoo.com/quote/PAYC/analysis/",
+  "fetchedAt": "2026-12-23",
+  "source": "Yahoo Finance",
+  "periods": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "eps": 3.77,
+    "epsLow": 3.15,
+    "epsHigh": 4.23,
+    "epsYearAgo": 2.45,
+    "epsAnalysts": 19,
+    "epsGrowth": 53.7,
+    "epsCur": "USD",
+    "rev": 570206730,
+    "revAnalysts": 19,
+    "revYearAgo": 544300000,
+    "revGrowth": 4.8,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "eps": 4.1,
+    "epsLow": 3.44,
+    "epsHigh": 4.62,
+    "epsYearAgo": 3.15,
+    "epsAnalysts": 17,
+    "epsGrowth": 30.1,
+    "epsCur": "USD",
+    "rev": 621490230,
+    "revAnalysts": 17,
+    "revYearAgo": 571900000,
+    "revGrowth": 8.7,
+    "revCur": "USD"
+   },
+   {
+    "period": "0y",
+    "endDate": "2026-12-31",
+    "eps": 13.07,
+    "epsLow": 12.45,
+    "epsHigh": 13.54,
+    "epsYearAgo": 9.24,
+    "epsAnalysts": 21,
+    "epsGrowth": 41.5,
+    "epsCur": "USD",
+    "rev": 2216253730,
+    "revAnalysts": 20,
+    "revYearAgo": 2051700000,
+    "revGrowth": 8,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1y",
+    "endDate": "2027-12-31",
+    "eps": 15.13,
+    "epsLow": 13.31,
+    "epsHigh": 16.44,
+    "epsYearAgo": 13.07,
+    "epsAnalysts": 21,
+    "epsGrowth": 15.7,
+    "epsCur": "USD",
+    "rev": 2385476460,
+    "revAnalysts": 20,
+    "revYearAgo": 2216253730,
+    "revGrowth": 7.6,
+    "revCur": "USD"
+   }
+  ],
+  "changes": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "cur": "USD",
+    "now": 3.77,
+    "d7": 0,
+    "d30": 0,
+    "d90": 13.3,
+    "ago90": 3.32,
+    "up7": 18,
+    "up30": 18,
+    "down7": 0,
+    "down30": 0
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "cur": "USD",
+    "now": 4.1,
+    "d7": 0,
+    "d30": 0,
+    "d90": 7,
+    "ago90": 3.83,
+    "up7": 13,
+    "up30": 13,
+    "down7": 3,
+    "down30": 3
+   },
+   {
+    "period": "0y",
+    "endDate": "2026-12-31",
+    "cur": "USD",
+    "now": 13.07,
+    "d7": 0,
+    "d30": 0,
+    "d90": 8.1,
+    "ago90": 12.09,
+    "up7": 20,
+    "up30": 20,
+    "down7": 0,
+    "down30": 0
+   },
+   {
+    "period": "+1y",
+    "endDate": "2027-12-31",
+    "cur": "USD",
+    "now": 15.13,
+    "d7": 0,
+    "d30": 0,
+    "d90": 8.4,
+    "ago90": 13.95,
+    "up7": 18,
+    "up30": 18,
+    "down7": 1,
+    "down30": 1
+   }
+  ],
+  "surprises": [
+   {
+    "quarter": "2026-09-30",
+    "actual": 3.37,
+    "estimate": 2.8,
+    "surprisePct": 20.4,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-06-30",
+    "actual": 2.78,
+    "estimate": 2.38,
+    "surprisePct": 16.8,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-03-31",
+    "actual": 3.15,
+    "estimate": 2.99,
+    "surprisePct": 5.4,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2025-12-31",
+    "actual": 2.45,
+    "estimate": 2.45,
+    "surprisePct": 0.1,
+    "cur": "USD"
+   }
+  ],
+  "beats": 4,
+  "ratings": {
+   "upgrades": 0,
+   "downgrades": 1,
+   "initiations": 0,
+   "ptRaised": 10,
+   "ptLowered": 1,
+   "total": 12,
+   "recent": [
+    {
+     "date": "2026-11-06",
+     "firm": "Citigroup",
+     "action": "main",
+     "from": "Neutral",
+     "to": "Neutral",
+     "ptAction": "Lowers",
+     "pt": 264,
+     "ptPrior": 279
+    },
+    {
+     "date": "2026-11-05",
+     "firm": "JP Morgan",
+     "action": "main",
+     "from": "Neutral",
+     "to": "Neutral",
+     "ptAction": "Raises",
+     "pt": 265,
+     "ptPrior": 264
+    },
+    {
+     "date": "2026-11-05",
+     "firm": "Keybanc",
+     "action": "main",
+     "from": "Overweight",
+     "to": "Overweight",
+     "ptAction": "Raises",
+     "pt": 297,
+     "ptPrior": 295
+    },
+    {
+     "date": "2026-11-05",
+     "firm": "BTIG",
+     "action": "down",
+     "from": "Buy",
+     "to": "Neutral",
+     "ptAction": null,
+     "pt": null,
+     "ptPrior": null
+    },
+    {
+     "date": "2026-10-30",
+     "firm": "Cantor Fitzgerald",
+     "action": "main",
+     "from": "Neutral",
+     "to": "Neutral",
+     "ptAction": "Raises",
+     "pt": 285,
+     "ptPrior": 195
+    },
+    {
+     "date": "2026-10-28",
+     "firm": "Keybanc",
+     "action": "main",
+     "from": "Overweight",
+     "to": "Overweight",
+     "ptAction": "Raises",
+     "pt": 295,
+     "ptPrior": 280
+    },
+    {
+     "date": "2026-10-27",
+     "firm": "Citigroup",
+     "action": "main",
+     "from": "Neutral",
+     "to": "Neutral",
+     "ptAction": "Raises",
+     "pt": 279,
+     "ptPrior": 194
+    },
+    {
+     "date": "2026-10-27",
+     "firm": "Jefferies",
+     "action": "main",
+     "from": "Hold",
+     "to": "Hold",
+     "ptAction": "Raises",
+     "pt": 300,
+     "ptPrior": 160
+    },
+    {
+     "date": "2026-10-26",
+     "firm": "BTIG",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Raises",
+     "pt": 305,
+     "ptPrior": 230
+    },
+    {
+     "date": "2026-10-23",
+     "firm": "Guggenheim",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Raises",
+     "pt": 300,
+     "ptPrior": 225
+    }
+   ]
+  },
+  "nextEarnings": {
+   "date": "2027-02-10",
+   "upcoming": true,
+   "estimated": true
+  }
+ },
+ "chart": {
+  "lastBar": "2026-12-22",
+  "numbers": {
+   "price": 247.78,
+   "ma20": 246.67,
+   "ma50": 250.5,
+   "ma150": 203.74,
+   "distMA50": -1.09,
+   "periodHigh": 275.22,
+   "pullbackFromHigh": -9.97,
+   "volRatio20": 0.74,
+   "dryUpRatio": 0.84
+  },
+  "last10": [
+   {
+    "d": "2026-12-09",
+    "o": 260.87,
+    "h": 265.46,
+    "l": 257.24,
+    "c": 261.33,
+    "v": 846700,
+    "clsPos": 50,
+    "gapPct": -0.42
+   },
+   {
+    "d": "2026-12-10",
+    "o": 259.6,
+    "h": 262.08,
+    "l": 249.87,
+    "c": 252.79,
+    "v": 985100,
+    "clsPos": 24,
+    "gapPct": -0.66
+   },
+   {
+    "d": "2026-12-11",
+    "o": 251.65,
+    "h": 256.11,
+    "l": 242.43,
+    "c": 244.16,
+    "v": 865400,
+    "clsPos": 13,
+    "gapPct": -0.45
+   },
+   {
+    "d": "2026-12-14",
+    "o": 246.6,
+    "h": 247.5,
+    "l": 237.94,
+    "c": 239,
+    "v": 674600,
+    "clsPos": 11,
+    "gapPct": 1
+   },
+   {
+    "d": "2026-12-15",
+    "o": 239.05,
+    "h": 242.13,
+    "l": 236.49,
+    "c": 238.41,
+    "v": 628600,
+    "clsPos": 34,
+    "gapPct": 0.02
+   },
+   {
+    "d": "2026-12-16",
+    "o": 236.49,
+    "h": 241.91,
+    "l": 233.91,
+    "c": 240.26,
+    "v": 835200,
+    "clsPos": 79,
+    "gapPct": -0.81
+   },
+   {
+    "d": "2026-12-17",
+    "o": 238.82,
+    "h": 242.65,
+    "l": 237.71,
+    "c": 238.79,
+    "v": 917100,
+    "clsPos": 22,
+    "gapPct": -0.6
+   },
+   {
+    "d": "2026-12-18",
+    "o": 240.03,
+    "h": 246.55,
+    "l": 238.34,
+    "c": 243,
+    "v": 1497000,
+    "clsPos": 57,
+    "gapPct": 0.52
+   },
+   {
+    "d": "2026-12-21",
+    "o": 243.74,
+    "h": 243.74,
+    "l": 238.62,
+    "c": 241.71,
+    "v": 589700,
+    "clsPos": 60,
+    "gapPct": 0.3
+   },
+   {
+    "d": "2026-12-22",
+    "o": 244.39,
+    "h": 248.83,
+    "l": 242.78,
+    "c": 247.78,
+    "v": 821998,
+    "clsPos": 83,
+    "gapPct": 1.11
+   }
+  ],
+  "png3m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/PAYC-3m.png",
+  "png6m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/PAYC-6m.png"
+ },
+ "market": {
+  "verdict": "red",
+  "ko": "🔴 10일선이 20일선 아래 5일째(2026-12-15부터) — 새로 사지 않고, 들고 있는 것도 정리 검토",
+  "finraKo": "🟢 빚내서 산 주식(마진부채)이 1년 전보다 +12.1% — 정상 범위",
+  "finraLevel": "normal"
+ },
+ "nDeep": {
+  "nVerdict": "부분 충족",
+  "headline": "업계 최초 AI 엔진 IWant 와 자동 의사결정이 성장을 끌지만, 이익 개선은 비용 감소 쪽이 더 크다",
+  "researchedOn": "2026-11-12"
+ }
+}

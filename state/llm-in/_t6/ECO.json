@@ -1,0 +1,538 @@
+{
+ "ticker": "ECO",
+ "date": "2026-12-23",
+ "session": "2026-12-22",
+ "source": "list",
+ "plan": {
+  "ticker": "ECO",
+  "name": "오케아니스 에코 탱커스",
+  "sector": "Industrials",
+  "industry": "Marine Shipping",
+  "price": 87.61000061035156,
+  "grade": "C",
+  "state": "pre",
+  "pivot": 102.56,
+  "stop": 99.19,
+  "distToPivotPct": -14.58,
+  "distToPivotAdr": -3.78,
+  "riskPerSharePct": 3.29,
+  "adrPct": 3.85,
+  "extensionAdr": 2.08,
+  "breakDate": null,
+  "metrics": {
+   "baseBars": 38,
+   "baseWeeks": 7.6,
+   "depthPct": 29.4,
+   "priorMovePct": 73.2,
+   "higherLows": 0,
+   "contraction": 1.16,
+   "closeRange10Adr": 4.4,
+   "surf10": 2.08,
+   "surf20": 1.77,
+   "slope20": -0.34,
+   "baseLow": 72.4,
+   "lastSwingLow": 72.4
+  },
+  "reasons": [
+   "선행 상승 +73%",
+   "베이스 7.6주",
+   "✗ 깊이 29.4%",
+   "✗ 저점 상승 0회",
+   "✗ 진폭 1.16배 · 10일 종가폭 4.4 ADR",
+   "✗ 10일선 +2.1 ADR · 20일선 +1.8 ADR",
+   "✗ 20일선 기울기 -0.34%"
+  ],
+  "earnings": null
+ },
+ "site": {
+  "rs": {
+   "m1": {
+    "v": 0.08366815079039684,
+    "pct": 88.14247069431921
+   },
+   "m3": {
+    "v": 0.2983465937404602,
+    "pct": 90.57709648331831
+   },
+   "m6": {
+    "v": 1.0239031456264314,
+    "pct": 99.59422903516682
+   }
+  },
+  "ret1m": 11.34,
+  "ret3m": 20.85,
+  "ret6m": 96.56,
+  "marketCap": "3.22B",
+  "volx": 0.77,
+  "volSurgeWk": 0.74,
+  "high52": 93.29,
+  "newHigh52": false,
+  "adr": 3.85,
+  "div50": 6.88,
+  "div200": 49.5,
+  "targetStatus": true,
+  "saleCy": 368.28,
+  "saleNy": -44.44,
+  "epsCy": 647.21,
+  "epsNy": -55.48,
+  "cyTrend": 83.76,
+  "nyTrend": 111.47,
+  "est": {
+   "cyCur": 28.17,
+   "cy30": 15.33,
+   "nyCur": 12.54,
+   "ny30": 5.93
+  },
+  "fs": {
+   "sale": [
+    239.4,
+    112.31,
+    48.91
+   ],
+   "ni": [
+    756.59,
+    603.4,
+    350.62
+   ],
+   "opm": [
+    74.97,
+    57.62,
+    54.07
+   ],
+   "updated": "2026-09-15 06:32:53"
+  },
+  "qualifiedBy": [],
+  "top2Since": {
+   "m1": null,
+   "m3": null,
+   "m6": "2026-12-16"
+  },
+  "top2Streak": {
+   "m1": 0,
+   "m3": 0,
+   "m6": 5
+  }
+ },
+ "eye": null,
+ "detail": {
+  "fetchedAt": "2026-12-19",
+  "nameKo": "오케아니스 에코 탱커스",
+  "nameEn": "OKEANIS ECO TANKERS CORP",
+  "financialsError": "매출 태그 없음",
+  "news": {
+   "items": [
+    {
+     "title": "Buy the Dip in These Shipping Stocks Following Their Massive Dividends: ECO, INSW",
+     "url": "https://www.nasdaq.com/articles/buy-dip-these-shipping-stocks-following-their-massive-dividends-eco-insw",
+     "date": "2026-12-14",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Why Is Okeanis Eco Tankers Corp. (ECO) Down 2.4% Since Last Earnings Report?",
+     "url": "https://www.nasdaq.com/articles/why-okeanis-eco-tankers-corp-eco-down-24-last-earnings-report",
+     "date": "2026-12-11",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Earnings Estimates Rising for Okeanis Eco Tankers Corp. (ECO): Will It Gain?",
+     "url": "https://www.nasdaq.com/articles/earnings-estimates-rising-okeanis-eco-tankers-corp-eco-will-it-gain",
+     "date": "2026-12-09",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Okeanis Eco Tankers Gains 141% in a Year:Time to Buy the Stock Now?",
+     "url": "https://www.nasdaq.com/articles/okeanis-eco-tankers-gains-141-year-time-buy-stock-now",
+     "date": "2026-12-09",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "3 Reasons Why Growth Investors Shouldn't Overlook Okeanis Eco Tankers Corp. (ECO)",
+     "url": "https://www.nasdaq.com/articles/3-reasons-why-growth-investors-shouldnt-overlook-okeanis-eco-tankers-corp-eco",
+     "date": "2026-12-02",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "INSW or ECO: Which Shipping Stock Is the Smarter Investment Option?",
+     "url": "https://www.nasdaq.com/articles/insw-or-eco-which-shipping-stock-smarter-investment-option",
+     "date": "2026-12-01",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Is ECO a Buy Now as Soaring Earnings Offset Debt and Dilution Risks?",
+     "url": "https://www.nasdaq.com/articles/eco-buy-now-soaring-earnings-offset-debt-and-dilution-risks",
+     "date": "2026-11-19",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Is Okeanis Eco Tankers Corp. (ECO) a Solid Growth Stock? 3 Reasons to Think &quot;Yes&quot;",
+     "url": "https://www.nasdaq.com/articles/okeanis-eco-tankers-corp-eco-solid-growth-stock-3-reasons-think-yes",
+     "date": "2026-11-16",
+     "publisher": "Zacks"
+    }
+   ]
+  },
+  "filings": [],
+  "krReports": {
+   "total": 0,
+   "reports": []
+  }
+ },
+ "detailNote": null,
+ "reportPdfs": [],
+ "cnbc": [
+  {
+   "title": "The hottest trade of the year so far isn't AI. It's tanker stocks",
+   "url": "https://www.cnbc.com/2026/09/30/the-hottest-trade-of-the-year-so-far-isnt-ai-its-tanker-stocks.html",
+   "date": "2026-09-30",
+   "publisher": "CNBC",
+   "kind": "article"
+  }
+ ],
+ "kis": {
+  "ticker": "ECO",
+  "fetchedAt": "2026-12-23",
+  "source": "한국투자증권 Open API",
+  "per": 4.96,
+  "pbr": 3.52,
+  "eps": 17.65,
+  "bps": 24.9,
+  "shares": 39044655,
+  "marketCapM": 3418,
+  "high52": 94.097,
+  "high52Date": "2026-10-29",
+  "low52": 24.9664,
+  "low52Date": "2026-01-02",
+  "last": 87.5527,
+  "prevClose": 84.08,
+  "nameKo": "오케아니스 에코 탱커스",
+  "nameEn": "OKEANIS ECO TANKERS CORP",
+  "listedOn": "2023-12-11",
+  "exchange": "뉴욕거래소",
+  "listedShares": 39044655
+ },
+ "estimates": {
+  "ticker": "ECO",
+  "url": "https://finance.yahoo.com/quote/ECO/analysis/",
+  "fetchedAt": "2026-12-23",
+  "source": "Yahoo Finance",
+  "periods": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "eps": 12.26,
+    "epsLow": 12.26,
+    "epsHigh": 12.26,
+    "epsYearAgo": 1.78,
+    "epsAnalysts": 1,
+    "epsGrowth": "n/m",
+    "epsCur": "USD",
+    "rev": 561361400,
+    "revAnalysts": 4,
+    "revYearAgo": 92899920,
+    "revGrowth": "n/m",
+    "revCur": "USD"
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "eps": null,
+    "epsLow": null,
+    "epsHigh": null,
+    "epsYearAgo": null,
+    "epsAnalysts": null,
+    "epsGrowth": null,
+    "epsCur": null,
+    "rev": 283933330,
+    "revAnalysts": 3,
+    "revYearAgo": 132220470,
+    "revGrowth": 114.7,
+    "revCur": "USD"
+   },
+   {
+    "period": "0y",
+    "endDate": "2026-12-31",
+    "eps": 28.17,
+    "epsLow": 28.17,
+    "epsHigh": 28.17,
+    "epsYearAgo": 3.77,
+    "epsAnalysts": 1,
+    "epsGrowth": "n/m",
+    "epsCur": "USD",
+    "rev": 1242894800,
+    "revAnalysts": 5,
+    "revYearAgo": 265415590,
+    "revGrowth": 368.3,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1y",
+    "endDate": "2027-12-31",
+    "eps": 12.54,
+    "epsLow": 12.54,
+    "epsHigh": 12.54,
+    "epsYearAgo": 28.17,
+    "epsAnalysts": 1,
+    "epsGrowth": -55.5,
+    "epsCur": "USD",
+    "rev": 690522750,
+    "revAnalysts": 4,
+    "revYearAgo": 1242894800,
+    "revGrowth": -44.4,
+    "revCur": "USD"
+   }
+  ],
+  "changes": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "cur": "USD",
+    "now": 12.26,
+    "d7": 260.6,
+    "d30": 260.6,
+    "d90": 260.6,
+    "ago90": 3.4,
+    "up7": 1,
+    "up30": 1,
+    "down7": 0,
+    "down30": 0
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "cur": null,
+    "now": null,
+    "d7": null,
+    "d30": null,
+    "d90": null,
+    "ago90": null,
+    "up7": null,
+    "up30": null,
+    "down7": null,
+    "down30": null
+   },
+   {
+    "period": "0y",
+    "endDate": "2026-12-31",
+    "cur": "USD",
+    "now": 28.17,
+    "d7": 83.8,
+    "d30": 83.8,
+    "d90": 83.8,
+    "ago90": 15.33,
+    "up7": 1,
+    "up30": 1,
+    "down7": 0,
+    "down30": 0
+   },
+   {
+    "period": "+1y",
+    "endDate": "2027-12-31",
+    "cur": "USD",
+    "now": 12.54,
+    "d7": 111.5,
+    "d30": 111.5,
+    "d90": 111.5,
+    "ago90": 5.93,
+    "up7": 1,
+    "up30": 1,
+    "down7": 0,
+    "down30": 0
+   }
+  ],
+  "surprises": [
+   {
+    "quarter": "2026-09-30",
+    "actual": 7.67,
+    "estimate": 3.69,
+    "surprisePct": 107.9,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-06-30",
+    "actual": 5.91,
+    "estimate": 4.41,
+    "surprisePct": 34,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-03-31",
+    "actual": 2.33,
+    "estimate": 1.74,
+    "surprisePct": 33.9,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2025-12-31",
+    "actual": 1.78,
+    "estimate": 1.3,
+    "surprisePct": 36.9,
+    "cur": "USD"
+   }
+  ],
+  "beats": 4,
+  "ratings": {
+   "upgrades": 0,
+   "downgrades": 0,
+   "initiations": 0,
+   "ptRaised": 2,
+   "ptLowered": 0,
+   "total": 2,
+   "recent": [
+    {
+     "date": "2026-11-13",
+     "firm": "B. Riley Securities",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Raises",
+     "pt": 120,
+     "ptPrior": 100
+    },
+    {
+     "date": "2026-10-05",
+     "firm": "B. Riley Securities",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Raises",
+     "pt": 100,
+     "ptPrior": 75
+    }
+   ]
+  },
+  "nextEarnings": {
+   "date": "2027-02-17",
+   "upcoming": true,
+   "estimated": true
+  }
+ },
+ "chart": {
+  "lastBar": "2026-12-22",
+  "numbers": {
+   "price": 87.61,
+   "ma20": 81.63,
+   "ma50": 86.21,
+   "ma150": 70.93,
+   "distMA50": 1.63,
+   "periodHigh": 102.56,
+   "pullbackFromHigh": -14.58,
+   "volRatio20": 0.71,
+   "dryUpRatio": 0.94
+  },
+  "last10": [
+   {
+    "d": "2026-12-09",
+    "o": 87.01,
+    "h": 88.33,
+    "l": 84.78,
+    "c": 86.13,
+    "v": 424800,
+    "clsPos": 38,
+    "gapPct": 0.01
+   },
+   {
+    "d": "2026-12-10",
+    "o": 86.62,
+    "h": 86.78,
+    "l": 84.51,
+    "c": 85.57,
+    "v": 362700,
+    "clsPos": 47,
+    "gapPct": 0.57
+   },
+   {
+    "d": "2026-12-11",
+    "o": 81.25,
+    "h": 82.07,
+    "l": 79.22,
+    "c": 79.45,
+    "v": 1314000,
+    "clsPos": 8,
+    "gapPct": -5.05
+   },
+   {
+    "d": "2026-12-14",
+    "o": 78.22,
+    "h": 78.59,
+    "l": 73.18,
+    "c": 73.43,
+    "v": 1354100,
+    "clsPos": 5,
+    "gapPct": -1.55
+   },
+   {
+    "d": "2026-12-15",
+    "o": 73.78,
+    "h": 75.22,
+    "l": 72.4,
+    "c": 72.87,
+    "v": 516300,
+    "clsPos": 17,
+    "gapPct": 0.48
+   },
+   {
+    "d": "2026-12-16",
+    "o": 75.15,
+    "h": 76.86,
+    "l": 74,
+    "c": 76.36,
+    "v": 652200,
+    "clsPos": 83,
+    "gapPct": 3.13
+   },
+   {
+    "d": "2026-12-17",
+    "o": 78.96,
+    "h": 79.7,
+    "l": 77.33,
+    "c": 77.98,
+    "v": 515400,
+    "clsPos": 27,
+    "gapPct": 3.4
+   },
+   {
+    "d": "2026-12-18",
+    "o": 78.78,
+    "h": 82.81,
+    "l": 77.74,
+    "c": 82.59,
+    "v": 858900,
+    "clsPos": 96,
+    "gapPct": 1.03
+   },
+   {
+    "d": "2026-12-21",
+    "o": 82.8,
+    "h": 85.18,
+    "l": 82.8,
+    "c": 84.08,
+    "v": 490000,
+    "clsPos": 54,
+    "gapPct": 0.25
+   },
+   {
+    "d": "2026-12-22",
+    "o": 84.39,
+    "h": 87.87,
+    "l": 84.55,
+    "c": 87.61,
+    "v": 447319,
+    "clsPos": 92,
+    "gapPct": 0.37
+   }
+  ],
+  "png3m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/ECO-3m.png",
+  "png6m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/ECO-6m.png"
+ },
+ "market": {
+  "verdict": "red",
+  "ko": "🔴 10일선이 20일선 아래 5일째(2026-12-15부터) — 새로 사지 않고, 들고 있는 것도 정리 검토",
+  "finraKo": "🟢 빚내서 산 주식(마진부채)이 1년 전보다 +12.1% — 정상 범위",
+  "finraLevel": "normal"
+ },
+ "nDeep": {
+  "nVerdict": "충족",
+  "headline": "호르무즈 봉쇄로 길어진 항로가 유조선 운임을 끌어올려 이익이 기록적으로 늘고 있다",
+  "researchedOn": "2026-11-07"
+ }
+}

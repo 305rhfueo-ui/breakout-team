@@ -510,8 +510,393 @@ window.TEAM1_DATA = {
     "note": ""
   },
   "news": {
-    "llm": false,
-    "digest": [],
-    "note": "LLM 뉴스 리서치 미실행 — start breakout 으로 실행하세요"
+    "llm": true,
+    "date": "2026-12-23",
+    "team": 1,
+    "digest": [
+      {
+        "headline": "AI 칩 수출 규제 법안, 트럼프 서명 미정",
+        "easy": "의회가 중국으로 가는 첨단 AI 칩 수출을 묶는 법안을 통과시켰다. 미국산 AI 칩이 중국으로 새어 나간 정황을 두고 몇 주째 이어진 초당적 추궁이 배경이다. 트럼프 대통령은 서명할지 밝히지 않았다. 서명되면 행정부가 수출 허가를 임의로 내주기 어려워지고 의회가 그 결정을 들여다보게 된다.",
+        "whyMatters": "중국 매출 비중이 큰 반도체와 반도체 장비 업종(NVDA·AMD)에 불확실성이 커진다. 중국과 EU가 이미 반발하고 있어 맞대응이 나오면 기술 업종 전반이 한 번 더 흔들린다.",
+        "impact": "down",
+        "sources": [
+          {
+            "title": "Trump leaves open whether he'll sign AI chip export control bill",
+            "publisher": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html",
+            "date": "2026-12-22",
+            "quote": "The bill would restrict the Trump administration's ability to authorize exports of advanced AI chips to China, strengthen safeguards against semiconductor smuggling and give Congress greater oversight of export licensing decisions.",
+            "verified": "ok",
+            "httpStatus": 200
+          },
+          {
+            "title": "China and EU criticise US move to restrict AI chip exports",
+            "publisher": "BBC Business",
+            "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+            "date": "2026-12-22",
+            "quote": "China and EU criticise US move to restrict AI chip exports",
+            "verified": "ok",
+            "httpStatus": 200
+          }
+        ]
+      },
+      {
+        "headline": "엔비디아, 4분기에만 40% 급락",
+        "easy": "엔비디아 주가가 4분기에 40% 빠졌다. 젠슨 황 CEO를 둘러싼 추문과 수출 규제 위반 조사, 경영진 감독 부실을 이유로 한 신용등급 강등이 겹쳤다. 그 사이 주가 하락에 2배로 베팅하는 역방향 ETF(NVD)가 4분기에 40% 넘게 올랐다. 다만 이런 상품은 매일 기준이 초기화돼 오래 들고 있으면 계산대로 나오지 않는다.",
+        "whyMatters": "지수에서 비중이 가장 큰 종목이 빠지면 반도체와 기술 업종, 지수 전체가 같이 눌린다. AI 설비와 전력·데이터센터 관련 업종도 같은 방향으로 식을 수 있다.",
+        "impact": "down",
+        "sources": [
+          {
+            "title": "This Nvidia ETF is up about 40% in the quarter. Think twice before you hop in",
+            "publisher": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/22/nvidia-inverse-etf-performance-and-risks.html",
+            "date": "2026-12-22",
+            "quote": "Shares of Nvidia have cratered 40% in the fourth quarter as the company contends with scandals swirling around CEO Jensen Huang, ranging from an extramarital affair with an alleged Chinese spy to scrutiny over export controls.",
+            "verified": "ok",
+            "httpStatus": 200
+          }
+        ]
+      },
+      {
+        "headline": "올해 S&P500 1위는 AI가 아닌 Moderna",
+        "easy": "올해 S&P500 상승률 1위 종목은 AI 관련주가 아니라 Moderna다. 730% 넘게 올랐고, 하루에 10% 이상 뛴 날이 13번 있었다. 1위가 기술 업종 밖에서 나왔다는 뜻이다. 다음 관심은 이 회사의 개인 맞춤형 암 백신이 어디까지 가느냐다.",
+        "whyMatters": "제약·바이오를 포함한 헬스케어 업종으로 자금이 돌아오고 있다는 신호다. 실제로 오늘 주도 섹터에서도 헬스케어가 기술 다음 두 번째다.",
+        "impact": "up",
+        "sources": [
+          {
+            "title": "The S&P 500's biggest winner this year isn't an AI name. How to trade it from here",
+            "publisher": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/22/the-sp-500s-biggest-winner-this-year-isnt-an-ai-name-how-to-trade-it-from-here.html",
+            "date": "2026-12-22",
+            "quote": "Moderna is up more than 730% this year, posting 13 daily gains of more than 10% along the way.",
+            "verified": "ok",
+            "httpStatus": 200
+          },
+          {
+            "title": "Moderna is leading the S&P 500 this year. Here's what next for its personalized cancer vaccine.",
+            "publisher": "MarketWatch",
+            "url": "https://www.marketwatch.com/story/moderna-is-this-years-top-stock-heres-what-next-for-its-personalized-cancer-vaccine-08fabd3c?mod=mw_rss_topstories",
+            "date": "2026-12-22",
+            "quote": "Moderna is leading the S&P 500 this year. Here's what next for its personalized cancer vaccine.",
+            "verified": "unverified",
+            "httpStatus": 401
+          }
+        ]
+      },
+      {
+        "headline": "엔비디아, CEO 승계 구도 일부 공개",
+        "easy": "엔비디아가 젠슨 황 CEO에게 갑자기 무슨 일이 생겼을 때를 대비한 승계 구상을 내놨다. CEO를 둘러싼 추문이 이어지는 시점에 나온 설명이다. 다만 공개된 것은 전부가 아니라 일부다. 투자자 입장에서는 회사가 한 사람에게 달려 있다는 부담이 조금 줄어든 셈이다.",
+        "whyMatters": "반도체 업종의 대장주 리스크가 조금 덜어지는 쪽이지만, 추문과 규제 조사라는 본래 악재가 사라진 것은 아니다. 승계 윤곽이 더 구체화되는지가 반도체 업종 심리의 변수다.",
+        "impact": "neutral",
+        "sources": [
+          {
+            "title": "What happens if Jensen Huang gets 'hit by a bus'? Nvidia now has a partial answer on succession.",
+            "publisher": "MarketWatch",
+            "url": "https://www.marketwatch.com/story/what-happens-if-jensen-huang-gets-hit-by-a-bus-nvidia-now-has-a-partial-answer-on-succession-0938d70b?mod=mw_rss_topstories",
+            "date": "2026-12-22",
+            "quote": "What happens if Jensen Huang gets 'hit by a bus'? Nvidia now has a partial answer on succession.",
+            "verified": "unverified",
+            "httpStatus": 401
+          }
+        ]
+      },
+      {
+        "headline": "SpaceX, 스타십 상·하단 동시 회수 첫 성공",
+        "easy": "SpaceX가 스타십의 상단과 부스터를 같은 시험 비행에서 처음으로 모두 회수했다. 궤도 발사체가 발사대로 통째로 돌아온 것은 이번이 처음이다. 로켓을 통째로 재사용하면 발사 단가가 내려간다. SpaceX는 비상장이라 이 회사 주식을 직접 살 수는 없다.",
+        "whyMatters": "발사 비용이 내려가면 위성·우주 부품과 방산을 포함한 산업재 업종에 수요가 늘고, 기존 발사 사업자에는 경쟁 압박이 된다. 오늘 주도 섹터에서 산업재가 3위인 흐름과 같은 방향이다.",
+        "impact": "up",
+        "sources": [
+          {
+            "title": "SpaceX recovers Starship's booster and spacecraft for the first time in test flight",
+            "publisher": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/22/spacex-wraps-starship-test-flight-with-recovery-of-booster-and-rocket.html",
+            "date": "2026-12-22",
+            "quote": "SpaceX caught the upper stage of its Starship rocket on Tuesday, marking the first time Elon Musk's company has successfully recovered the ship and booster of the spacecraft in the same test flight.",
+            "verified": "ok",
+            "httpStatus": 200
+          },
+          {
+            "title": "SpaceX achieves its 'holy grail' — and Wall Street should pay attention",
+            "publisher": "MarketWatch",
+            "url": "https://www.marketwatch.com/story/spacex-achieves-its-holy-grail-and-wall-street-should-pay-attention-cdfa384f?mod=mw_rss_topstories",
+            "date": "2026-12-22",
+            "quote": "SpaceX achieves its 'holy grail' — and Wall Street should pay attention",
+            "verified": "unverified",
+            "httpStatus": 401
+          }
+        ]
+      },
+      {
+        "headline": "Roblox, 아동 안전 '빈 약속' 이유로 피소",
+        "easy": "Roblox가 아동 안전 대책을 지키지 않았다는 이유로 소송을 당했다. 회사가 내걸었던 보호 장치가 실제로는 작동하지 않았다는 주장이다. 소송이 길어지면 비용과 서비스 제약이 따라온다. 미성년 이용자가 많은 플랫폼일수록 부담이 크다.",
+        "whyMatters": "게임·소셜 플랫폼 업종(RBLX)에 규제·소송 비용 부담이 커지는 소식이다. 비슷한 소송이 번지면 커뮤니케이션 서비스 업종 전반의 비용 전망이 나빠진다.",
+        "impact": "down",
+        "sources": [
+          {
+            "title": "Roblox sued for 'empty promises' over child safety",
+            "publisher": "BBC Business",
+            "url": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
+            "date": "2026-12-22",
+            "quote": "Roblox sued for 'empty promises' over child safety",
+            "verified": "ok",
+            "httpStatus": 200
+          }
+        ]
+      }
+    ],
+    "marketNarrative": "지금은 새로 사기보다 기다릴 때다. QQQ는 669.19로 마감했지만 단기선이 중기선 아래로 내려간 지 5거래일째라, 올라도 되돌림이 잦은 구간이다. 오늘 소식의 중심은 엔비디아다 — 4분기에만 40% 빠지면서 AI 주도주 자리가 흔들렸고, 올해 1위 자리는 Moderna 같은 헬스케어로 넘어갔다. 다만 빚내서 산 주식(마진부채)은 1년 전보다 12.1% 늘어난 정도라 아직 과열로 볼 수준은 아니다. 이번 주는 AI 칩 수출 법안에 대통령이 서명하는지, 그리고 단기선이 중기선 위로 되돌아서는지 두 가지만 보면 된다.",
+    "keyRisks": [
+      "주도주 붕괴: 엔비디아가 4분기에 40% 빠졌다. 지수 비중이 가장 큰 종목이라 이 종목이 돌아서지 않으면 기술 업종 전체가 무겁다.",
+      "수출 규제의 보복: 중국과 EU가 미국의 AI 칩 수출 제한을 공개 비판했다. 맞대응이 나오면 중국 매출 비중이 큰 반도체·장비 기업이 먼저 맞는다.",
+      "경영진 리스크: 엔비디아는 CEO 추문과 신용등급 강등을 함께 겪고 있다. 승계 공개는 안심 재료지만 조사 자체가 끝난 것은 아니다.",
+      "급등주 되돌림: 올해 1위 Moderna는 하루 10% 넘게 움직인 날이 13번이었다. 많이 오른 만큼 되돌림 폭도 커서 지금 따라 사면 손실이 빠르게 벌어진다."
+    ],
+    "easySummary": [
+      "시장 신호등은 빨간불 — 새로 사기보다 기다릴 때다.",
+      "엔비디아가 4분기에만 40% 급락, AI 주도주 자리가 흔들린다.",
+      "올해 S&P500 1위는 Moderna — 돈이 헬스케어로 옮겨 갔다."
+    ],
+    "candidateCount": 22,
+    "verified": {
+      "checked": 171,
+      "ok": 169,
+      "unverified": 113,
+      "dead": 0,
+      "stripped": 22,
+      "removed": [
+        {
+          "reason": "인용문 없음",
+          "url": "https://www.sec.gov/Archives/edgar/data/1477333/000147733326000063/cloud-20261210.htm"
+        }
+      ],
+      "numberCut": 35,
+      "numberCuts": [
+        {
+          "sentence": "이 준비금으로 우선주 배당금 1,430만 달러를 지급했다.",
+          "missing": [
+            "1,430만 달러"
+          ]
+        },
+        {
+          "sentence": "이후 주가가 바닥(12월 11일 127달러대)에서 반등해 150달러 안팎까지 올라왔다.",
+          "missing": [
+            "127",
+            "150"
+          ]
+        },
+        {
+          "sentence": "양자컴퓨터 보안 우려로 비트코인이 12% 급락해 평균 매입가 대비 31% 아래로 내려갔고, 주식·우선주로 조달한 자금 부담이 커진다.",
+          "missing": [
+            "31"
+          ]
+        },
+        {
+          "sentence": "예상 이익 대비 주가(PER)는 한국투자증권 기준 약 16배다.",
+          "missing": [
+            "16"
+          ]
+        },
+        {
+          "sentence": "최근 분기 AI 경유 주문은 3배 넘게 늘었습니다.",
+          "missing": [
+            "3"
+          ]
+        },
+        {
+          "sentence": "Criteo 인수는 현금 15억 달러를 쓰고 완료도 2027년 중반으로 예상돼, 그전까지는 이익률 부담과 인수 위험이 남는다.",
+          "missing": [
+            "15억 달러"
+          ]
+        },
+        {
+          "sentence": "9월 분기 영업손실도 6,793만 달러다.",
+          "missing": [
+            "6,793만 달러"
+          ]
+        },
+        {
+          "sentence": "1년 평균보다 42% 위에 있어 계약 이행이 기대에 못 미치면 되돌림 폭이 클 수 있다.",
+          "missing": [
+            "42"
+          ]
+        },
+        {
+          "sentence": "최근 주가는 52주 고점(191.35달러)에 가깝다.",
+          "missing": [
+            "191.35"
+          ]
+        },
+        {
+          "sentence": "주가도 이미 3개월 41% 올라 52주 고점 근처라 기대가 많이 반영돼 있다.",
+          "missing": [
+            "41"
+          ]
+        },
+        {
+          "sentence": "최근 4개 분기 매출이 1억 5천만 달러 안팎에서 제자리이고, 6월 분기는 1년 전보다 12.6% 감소했다.",
+          "missing": [
+            "1억 5",
+            "4"
+          ]
+        },
+        {
+          "sentence": "2분기(4.7억 달러)와 1분기(4.1억 달러)에 이어 매출 규모가 분기마다 커지고 있다.",
+          "missing": [
+            "4.7억 달러",
+            "4.1억 달러"
+          ]
+        },
+        {
+          "sentence": "한화증권에 따르면 팔란티어의 분기 매출은 전년 대비 95.9% 늘었고 상업 부문은 113.3% 증가했다.",
+          "missing": [
+            "95.9"
+          ]
+        },
+        {
+          "sentence": "모더나는 3분기 매출 13.1억달러로 컨센서스를 웃돌았고, 항암 백신은 흑색종 승인이 가시화됐다는 평가를 받았다.",
+          "missing": [
+            "13.1억달러"
+          ]
+        },
+        {
+          "sentence": "JP모건은 맨해튼 어소시에이츠의 매출 성장이 한 자릿수 후반에서 10%대 초반으로 빨라질 것으로 봤다.",
+          "missing": [
+            "10"
+          ]
+        },
+        {
+          "sentence": "10x 지노믹스는 신제품 아테라를 출시하고 실적 전망을 높여 업종 안에서 6개월 강세를 이끌었다.",
+          "missing": [
+            "10"
+          ]
+        },
+        {
+          "sentence": "10x 지노믹스는 3분기 실적 발표에서 신제품 아테라 출시와 상향된 전망을 내놨다.",
+          "missing": [
+            "10"
+          ]
+        },
+        {
+          "sentence": "스테리스는 21억 달러 규모 엑소더스 메디컬 인수를 완료하고 2027 회계연도 전망을 조정했다.",
+          "missing": [
+            "21억 달러"
+          ]
+        },
+        {
+          "sentence": "Alliance Global Partners 가 STRD 에 대해 매수 의견으로 커버리지를 시작했다(2026-09-02).",
+          "missing": [
+            "09",
+            "02"
+          ]
+        },
+        {
+          "sentence": "12월 5일 비트코인이 AI 암호 해독 우려로 4.1만 달러 아래로 내려갔다.",
+          "missing": [
+            "4.1만 달러"
+          ]
+        },
+        {
+          "sentence": "기초 자산인 비트코인이 4.1만 달러 아래로 내려가 회사 매입 단가보다 크게 낮다.",
+          "missing": [
+            "4.1만 달러"
+          ]
+        },
+        {
+          "sentence": "3분기 매출 5억 6,058만 달러, 1년 전보다 6.7% 증가.",
+          "missing": [
+            "5억 6,058만 달러",
+            "6.7"
+          ]
+        },
+        {
+          "sentence": "12월 16일 주가가 신저점을 기록했고 11억 8천만 달러 비트코인 이동이 의문을 낳았다.",
+          "missing": [
+            "11억 8"
+          ]
+        },
+        {
+          "sentence": "2026년 9월 분기 순이익 195억 달러로 직전 분기 순손실 82억 달러에서 흑자 전환했고, 한화증권은 2025년 4분기 대규모 손실이 비트코인 평가손실 때문이라고 설명했다.",
+          "missing": [
+            "195억 달러",
+            "82억 달러"
+          ]
+        },
+        {
+          "sentence": "CFO가 하이퍼스케일러 2곳 계약이 2028 회계연도 전망의 바탕이라고 밝혔다.",
+          "missing": [
+            "2"
+          ]
+        },
+        {
+          "sentence": "직전 세 분기 증가율은 37.7%·35.2%·20.4%로 가속 중이다.",
+          "missing": [
+            "37.7",
+            "35.2",
+            "20.4"
+          ]
+        },
+        {
+          "sentence": "영업이익률은 2월 분기 8.2%에서 10.3%로 올랐다.",
+          "missing": [
+            "8.2"
+          ]
+        },
+        {
+          "sentence": "회사는 하이퍼스케일러 2곳 계약이 2028 회계연도 전망의 바탕이라고 밝혔다.",
+          "missing": [
+            "2"
+          ]
+        },
+        {
+          "sentence": "22억 달러 전환사채 발행으로 향후 주식 희석과 이자 부담 가능성.",
+          "missing": [
+            "22억 달러"
+          ]
+        },
+        {
+          "sentence": "회사는 4분기 매출 성장률을 전년비 30%대 초반으로 전망.",
+          "missing": [
+            "30"
+          ]
+        },
+        {
+          "sentence": "3분기 매출·GMV가 예상 하회, 직전 실적일 주가 -8.74%.",
+          "missing": [
+            "8.74"
+          ]
+        },
+        {
+          "sentence": "회사가 2030년 매출 16억 달러에 이를 경로를 제시했다는 보도(2026-11-25).",
+          "missing": [
+            "11",
+            "25"
+          ]
+        },
+        {
+          "sentence": "Zacks가 FET를 Strong Buy로 상향했다(2026-11-23).",
+          "missing": [
+            "11",
+            "23"
+          ]
+        },
+        {
+          "sentence": "FET가 올해 에너지 업종 동료보다 주가가 앞선다는 기사(2026-12-08).",
+          "missing": [
+            "12",
+            "08"
+          ]
+        },
+        {
+          "sentence": "2026-11-05 2분기 실적 발표와 함께 연간 매출·자체 성장률 전망을 상향했다.",
+          "missing": [
+            "11",
+            "05"
+          ]
+        }
+      ],
+      "noQuote": 1
+    },
+    "reusedFrom": null,
+    "researchedOn": "2026-12-23"
   }
 };

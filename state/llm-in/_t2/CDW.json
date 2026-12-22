@@ -1,0 +1,273 @@
+{
+ "ticker": "CDW",
+ "sector": "Technology",
+ "industry": "Information Technology Services",
+ "nameKo": "CDW",
+ "site": {
+  "targetStatus": false,
+  "saleCy": 12.74,
+  "saleNy": 5.63,
+  "epsCy": 12.78,
+  "epsNy": 10.13,
+  "est": {
+   "cyCur": 11.30049,
+   "cy30": 11.28719,
+   "nyCur": 12.44546,
+   "ny30": 12.47716
+  },
+  "newHigh52": false,
+  "bbCenterBrk5d": true,
+  "fs": {
+   "sale": [
+    9.97,
+    9.25,
+    6.27
+   ],
+   "ni": [
+    1.18,
+    4.67,
+    5.79
+   ],
+   "opm": [
+    6.52,
+    6.62,
+    7.82
+   ],
+   "updated": "2026-09-08 10:05:34"
+  },
+  "qualifiedBy": [
+   "3mo"
+  ],
+  "top2Since": {
+   "m1": null,
+   "m3": "2026-12-22",
+   "m6": null
+  },
+  "top2Streak": {
+   "m1": 0,
+   "m3": 1,
+   "m6": 0
+  }
+ },
+ "detail": {
+  "fetchedAt": "2026-12-23",
+  "nameKo": "CDW",
+  "nameEn": "CDW CORP",
+  "financials": {
+   "profitLabel": "영업이익",
+   "marginLabel": "영업이익률",
+   "unit": "USD",
+   "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001402057&type=10-Q",
+   "quarters": [
+    {
+     "periodEnd": "2026-09-30",
+     "derived": false,
+     "revenue": 6754500000,
+     "profit": 489500000,
+     "netIncome": 309800000,
+     "margin": 7.2,
+     "yoy": {
+      "revenue": 17.7,
+      "profit": 10.4,
+      "netIncome": 6.5,
+      "priorEnd": "2025-09-30"
+     }
+    },
+    {
+     "periodEnd": "2026-06-30",
+     "derived": false,
+     "revenue": 6572200000,
+     "profit": 428600000,
+     "netIncome": 274400000,
+     "margin": 6.5,
+     "yoy": {
+      "revenue": 10,
+      "profit": 2,
+      "netIncome": 1.2,
+      "priorEnd": "2025-06-30"
+     }
+    },
+    {
+     "periodEnd": "2026-03-31",
+     "derived": false,
+     "revenue": 5679800000,
+     "profit": 376000000,
+     "netIncome": 235400000,
+     "margin": 6.6,
+     "yoy": {
+      "revenue": 9.2,
+      "profit": 4,
+      "netIncome": 4.7,
+      "priorEnd": "2025-03-31"
+     }
+    },
+    {
+     "periodEnd": "2025-12-31",
+     "derived": true,
+     "revenue": 5511000000,
+     "profit": 430700000,
+     "netIncome": 279500000,
+     "margin": 7.8,
+     "yoy": {
+      "revenue": 6.3,
+      "profit": 5.4,
+      "netIncome": 5.8,
+      "priorEnd": "2024-12-31"
+     }
+    }
+   ]
+  },
+  "news": {
+   "items": [
+    {
+     "title": "CDW Crosses Above Average Analyst Target",
+     "url": "https://www.nasdaq.com/articles/cdw-crosses-above-average-analyst-target",
+     "date": "2026-12-21",
+     "publisher": "BNK Invest"
+    },
+    {
+     "title": "CDW Corporation Announces Departure of Executive Vice President Mukesh Kumar",
+     "url": "https://www.nasdaq.com/articles/cdw-corporation-announces-departure-executive-vice-president-mukesh-kumar",
+     "date": "2026-12-11",
+     "publisher": "Fintel"
+    },
+    {
+     "title": "CDW Takes Over #365 Spot From T. Rowe Price Group",
+     "url": "https://www.nasdaq.com/articles/cdw-takes-over-365-spot-t-rowe-price-group",
+     "date": "2026-12-09",
+     "publisher": "BNK Invest"
+    },
+    {
+     "title": "Here's Why CDW (CDW) is a Strong Momentum Stock",
+     "url": "https://www.nasdaq.com/articles/heres-why-cdw-cdw-strong-momentum-stock",
+     "date": "2026-12-09",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Why Is CDW (CDW) Up 14.4% Since Last Earnings Report?",
+     "url": "https://www.nasdaq.com/articles/why-cdw-cdw-144-last-earnings-report",
+     "date": "2026-12-04",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Here's Why CDW (CDW) is a Strong Value Stock",
+     "url": "https://www.nasdaq.com/articles/heres-why-cdw-cdw-strong-value-stock",
+     "date": "2026-12-03",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "CDW Ex-Dividend Reminder - 11/25/26",
+     "url": "https://www.nasdaq.com/articles/cdw-ex-dividend-reminder-11-25-26",
+     "date": "2026-11-24",
+     "publisher": "BNK Invest"
+    },
+    {
+     "title": "CDW Launches Advanced AI Tools to Boost Enterprise Adoption",
+     "url": "https://www.nasdaq.com/articles/cdw-launches-advanced-ai-tools-boost-enterprise-adoption",
+     "date": "2026-11-24",
+     "publisher": "Zacks"
+    }
+   ]
+  },
+  "filings": [
+   {
+    "form": "8-K",
+    "filingDate": "2026-12-11",
+    "itemsKo": [
+     "임원 변동"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1402057/000140205726000116/cdw-20261208.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-11-04",
+    "itemsKo": [
+     "실적 발표",
+     "기타 중요사건",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1402057/000140205726000113/cdw-20261104.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-10-19",
+    "itemsKo": [
+     "임원 변동",
+     "Reg FD 공시",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1402057/000140205726000106/cdw-20261015.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-09-21",
+    "itemsKo": [
+     "중요 계약 체결",
+     "2.03",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1402057/000119312526396653/d240122d8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-09-15",
+    "itemsKo": [
+     "중요 계약 체결",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1402057/000119312526392039/d180681d8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-08-05",
+    "itemsKo": [
+     "임원 변동",
+     "Reg FD 공시",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1402057/000140205726000064/cdw-20260803.htm"
+   }
+  ],
+  "krReports": {
+   "total": 0,
+   "reports": []
+  }
+ },
+ "cnbc": [
+  {
+   "title": "Final Trade: BCS, SBUX, GOOGL, CDW",
+   "url": "https://www.cnbc.com/video/2026/11/10/final-trade-bcs-sbux-googl-cdw.html",
+   "date": "2026-11-10",
+   "publisher": "CNBC",
+   "kind": "video"
+  }
+ ],
+ "kis": {
+  "ticker": "CDW",
+  "fetchedAt": "2026-12-23",
+  "source": "한국투자증권 Open API",
+  "per": 21.24,
+  "pbr": 8.64,
+  "eps": 8.58,
+  "bps": 21.09,
+  "shares": 124809000,
+  "marketCapM": 22731,
+  "high52": 191.35,
+  "high52Date": "2026-12-18",
+  "low52": 95.6906,
+  "low52Date": "2026-05-12",
+  "last": 182.13,
+  "prevClose": 183.93,
+  "nameKo": "CDW",
+  "nameEn": "CDW CORP",
+  "listedOn": null,
+  "exchange": "나스닥",
+  "listedShares": 124809000
+ }
+}

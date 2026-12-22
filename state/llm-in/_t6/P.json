@@ -1,0 +1,785 @@
+{
+ "ticker": "P",
+ "date": "2026-12-23",
+ "session": "2026-12-22",
+ "source": "list",
+ "plan": {
+  "ticker": "P",
+  "name": "에버퓨어",
+  "sector": "Technology",
+  "industry": "Computer Hardware",
+  "price": 136.57000732421875,
+  "grade": "C",
+  "state": "pre",
+  "pivot": 143.97,
+  "stop": 136.33,
+  "distToPivotPct": -5.14,
+  "distToPivotAdr": -0.92,
+  "riskPerSharePct": 5.3,
+  "adrPct": 5.59,
+  "extensionAdr": 2.19,
+  "breakDate": null,
+  "metrics": {
+   "baseBars": 40,
+   "baseWeeks": 8,
+   "depthPct": 41,
+   "priorMovePct": 91.4,
+   "higherLows": 0,
+   "contraction": 0.97,
+   "closeRange10Adr": 4.2,
+   "surf10": 2.19,
+   "surf20": 3.03,
+   "slope20": 7.31,
+   "baseLow": 84.96,
+   "lastSwingLow": 103.15
+  },
+  "reasons": [
+   "선행 상승 +91%",
+   "베이스 8주",
+   "✗ 깊이 41%",
+   "✗ 저점 상승 0회",
+   "✗ 진폭 0.97배 · 10일 종가폭 4.2 ADR",
+   "✗ 10일선 +2.2 ADR · 20일선 +3 ADR",
+   "20일선 기울기 +7.31%"
+  ],
+  "earnings": null
+ },
+ "site": {
+  "rs": {
+   "m1": {
+    "v": 0.32235636563232994,
+    "pct": 98.96302975653742
+   },
+   "m3": {
+    "v": 0.14525282328317535,
+    "pct": 63.70604147880974
+   },
+   "m6": {
+    "v": 0.9365823203491175,
+    "pct": 99.32371505861136
+   }
+  },
+  "ret1m": 35.2,
+  "ret3m": 5.54,
+  "ret6m": 87.83,
+  "marketCap": "44.72B",
+  "volx": 0.96,
+  "volSurgeWk": 0.69,
+  "high52": 86.67,
+  "newHigh52": false,
+  "adr": 5.59,
+  "div50": 17.85,
+  "div200": 47.33,
+  "targetStatus": false,
+  "saleCy": 41.83,
+  "saleNy": 39.87,
+  "epsCy": 48.85,
+  "epsNy": 45.14,
+  "cyTrend": 6.3,
+  "nyTrend": 3.01,
+  "est": {
+   "cyCur": 2.95593,
+   "cy30": 2.78086,
+   "nyCur": 4.29029,
+   "ny30": 4.16505
+  },
+  "fs": {
+   "sale": [
+    37.73,
+    35.25,
+    20.35
+   ],
+   "ni": [
+    57.37,
+    "흑자전환",
+    136.25
+   ],
+   "opm": [
+    5.33,
+    1.89,
+    8.23
+   ],
+   "updated": "2026-09-19 05:48:14"
+  },
+  "qualifiedBy": [
+   "1mo",
+   "6mo"
+  ],
+  "top2Since": {
+   "m1": "2026-12-21",
+   "m3": null,
+   "m6": "2026-12-16"
+  },
+  "top2Streak": {
+   "m1": 2,
+   "m3": 0,
+   "m6": 5
+  }
+ },
+ "eye": null,
+ "detail": {
+  "fetchedAt": "2026-12-23",
+  "nameKo": "에버퓨어",
+  "nameEn": "EVERPURE INC",
+  "financials": {
+   "profitLabel": "영업이익",
+   "marginLabel": "영업이익률",
+   "unit": "USD",
+   "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001474432&type=10-Q",
+   "quarters": [
+    {
+     "periodEnd": "2026-11-01",
+     "derived": false,
+     "revenue": 1459791000,
+     "profit": 150057000,
+     "netIncome": 100395000,
+     "margin": 10.3,
+     "yoy": {
+      "revenue": 51.4,
+      "profit": 178.3,
+      "netIncome": 83.2,
+      "priorEnd": "2025-11-02"
+     }
+    },
+    {
+     "periodEnd": "2026-08-02",
+     "derived": false,
+     "revenue": 1185898000,
+     "profit": 63155000,
+     "netIncome": 74149000,
+     "margin": 5.3,
+     "yoy": {
+      "revenue": 37.7,
+      "profit": 1196.6,
+      "netIncome": 57.4,
+      "priorEnd": "2025-08-03"
+     }
+    },
+    {
+     "periodEnd": "2026-05-03",
+     "derived": false,
+     "revenue": 1052896000,
+     "profit": 19939000,
+     "netIncome": 24078000,
+     "margin": 1.9,
+     "yoy": {
+      "revenue": 35.2,
+      "profit": 164,
+      "netIncome": 272,
+      "priorEnd": "2025-05-04"
+     }
+    },
+    {
+     "periodEnd": "2026-02-01",
+     "derived": true,
+     "revenue": 1058903000,
+     "profit": 87198000,
+     "netIncome": 100252000,
+     "margin": 8.2,
+     "yoy": {
+      "revenue": 20.4,
+      "profit": 105.3,
+      "netIncome": 136.2,
+      "priorEnd": "2025-02-02"
+     }
+    }
+   ]
+  },
+  "news": {
+   "items": [
+    {
+     "title": "Why Everpure (P) is a Top Growth Stock for the Long-Term",
+     "url": "https://www.nasdaq.com/articles/why-everpure-p-top-growth-stock-long-term",
+     "date": "2026-12-16",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Everpure Surges 57% YTD: Buy Now or Wait for a Better Entry?",
+     "url": "https://www.nasdaq.com/articles/everpure-surges-57-ytd-buy-now-or-wait-better-entry",
+     "date": "2026-12-14",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Everpure CFO Says Two Hyperscale Deals Underpin Fiscal 2028 Outlook, With More Wins a Bonus",
+     "url": "https://www.nasdaq.com/articles/everpure-cfo-says-two-hyperscale-deals-underpin-fiscal-2028-outlook-more-wins-bonus",
+     "date": "2026-12-11",
+     "publisher": "MarketBeat"
+    },
+    {
+     "title": "Everpure Sees Higher Margins Ahead as Hyperscale and Software Sales Grow",
+     "url": "https://www.nasdaq.com/articles/everpure-sees-higher-margins-ahead-hyperscale-and-software-sales-grow",
+     "date": "2026-12-11",
+     "publisher": "MarketBeat"
+    },
+    {
+     "title": "TTEC vs. P: Which Stock Is the Better Value Option?",
+     "url": "https://www.nasdaq.com/articles/ttec-vs-p-which-stock-better-value-option",
+     "date": "2026-12-07",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Everpure Sees Hyperscaler Revenue Grow as Enterprise Storage Demand Holds Strong",
+     "url": "https://www.nasdaq.com/articles/everpure-sees-hyperscaler-revenue-grow-enterprise-storage-demand-holds-strong",
+     "date": "2026-12-05",
+     "publisher": "MarketBeat"
+    },
+    {
+     "title": "Here's Why Everpure (P) is a Strong Momentum Stock",
+     "url": "https://www.nasdaq.com/articles/heres-why-everpure-p-strong-momentum-stock",
+     "date": "2026-12-04",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Everpure Gains From Enterprise Modernization: More Upside Ahead?",
+     "url": "https://www.nasdaq.com/articles/everpure-gains-enterprise-modernization-more-upside-ahead",
+     "date": "2026-11-30",
+     "publisher": "Zacks"
+    }
+   ]
+  },
+  "filings": [
+   {
+    "form": "8-K",
+    "filingDate": "2026-11-18",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1474432/000147443226000110/pstg-20261118.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-08-26",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1474432/000147443226000084/pstg-20260826.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-06-12",
+    "itemsKo": [
+     "주주총회 표결"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1474432/000147443226000066/pstg-20260610.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-05-27",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1474432/000147443226000046/pstg-20260527.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-02-25",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1474432/000147443226000015/pstg-20260225.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-02-23",
+    "itemsKo": [
+     "5.03"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1474432/000147443226000011/pstg-20260223.htm"
+   }
+  ],
+  "krReports": {
+   "total": 0,
+   "reports": []
+  }
+ },
+ "detailNote": null,
+ "reportPdfs": [],
+ "cnbc": [
+  {
+   "title": "Stocks making the biggest moves midday: Nvidia, Hormel, HP, Best Buy & more",
+   "url": "https://www.cnbc.com/2026/08/27/stocks-making-the-biggest-moves-midday-nvda-okta-hrl-veev.html",
+   "date": "2026-08-27",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Thursday's biggest analyst calls: Nvidia, SpaceX, Tesla, Salesforce, CrowdStrike",
+   "url": "https://www.cnbc.com/2026/08/27/thursday-analyst-calls-from-stocks-like-nvidia.html",
+   "date": "2026-08-27",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Stocks making the biggest moves after hours: Nvidia, Salesforce, CrowdStrike, Urban Outfitters and more",
+   "url": "https://www.cnbc.com/2026/08/26/stocks-making-the-biggest-moves-after-hours-nvda-crm-crwd-urbn-and-more.html",
+   "date": "2026-08-26",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Our hyperscaler sales a growing very strongly, says Everpure CEO Charles Giancarlo",
+   "url": "https://www.cnbc.com/investingclub/video/2026/11/23/our-hyperscaler-sales-a-growing-very-strongly-says-everpure-ceo-charles-giancarlo.html",
+   "date": "2026-11-23",
+   "publisher": "CNBC",
+   "kind": "video"
+  },
+  {
+   "title": "Charlie Giancarlo, Everpure CEO: Fortt Knox Earnings",
+   "url": "https://www.cnbc.com/video/2026/11/18/charlie-giancarlo-everpure-ceo-fortt-knox-earnings.html",
+   "date": "2026-11-18",
+   "publisher": "CNBC",
+   "kind": "video"
+  },
+  {
+   "title": "We've been picking up market share in the enterprise for 14 years now, says Everpure CEO",
+   "url": "https://www.cnbc.com/investingclub/video/2026/10/09/weve-been-picking-up-market-share-in-the-enterprise-for-14-years-now-says-everpure-ceo.html",
+   "date": "2026-10-09",
+   "publisher": "CNBC",
+   "kind": "video"
+  },
+  {
+   "title": "Cramer’s Stop Trading: Costco and Everpure",
+   "url": "https://www.cnbc.com/video/2026/10/08/crameras-stop-trading-costco-and-everpure.html",
+   "date": "2026-10-08",
+   "publisher": "CNBC",
+   "kind": "video"
+  }
+ ],
+ "kis": {
+  "ticker": "P",
+  "fetchedAt": "2026-12-22",
+  "source": "한국투자증권 Open API",
+  "per": 159.18,
+  "pbr": 27.07,
+  "eps": 0.86,
+  "bps": 5.06,
+  "shares": 334615000,
+  "marketCapM": 45835,
+  "high52": 157.57,
+  "high52Date": "2026-10-13",
+  "low52": 64.8,
+  "low52Date": "2026-06-11",
+  "last": 136.977,
+  "prevClose": 133.66,
+  "nameKo": "에버퓨어",
+  "nameEn": "EVERPURE INC",
+  "listedOn": null,
+  "exchange": "뉴욕거래소",
+  "listedShares": 334615000
+ },
+ "estimates": {
+  "ticker": "P",
+  "url": "https://finance.yahoo.com/quote/P/analysis/",
+  "fetchedAt": "2026-12-22",
+  "source": "Yahoo Finance",
+  "periods": [
+   {
+    "period": "0q",
+    "endDate": "2027-01-31",
+    "eps": 0.92,
+    "epsLow": 0.83,
+    "epsHigh": 1.07,
+    "epsYearAgo": 0.69,
+    "epsAnalysts": 19,
+    "epsGrowth": 34,
+    "epsCur": "USD",
+    "rev": 1512556220,
+    "revAnalysts": 16,
+    "revYearAgo": 1058903000,
+    "revGrowth": 42.8,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-04-30",
+    "eps": 0.73,
+    "epsLow": 0.59,
+    "epsHigh": 0.92,
+    "epsYearAgo": 0.47,
+    "epsAnalysts": 18,
+    "epsGrowth": 56,
+    "epsCur": "USD",
+    "rev": 1477089230,
+    "revAnalysts": 14,
+    "revYearAgo": 1052896000,
+    "revGrowth": 40.3,
+    "revCur": "USD"
+   },
+   {
+    "period": "0y",
+    "endDate": "2027-01-31",
+    "eps": 2.96,
+    "epsLow": 2.88,
+    "epsHigh": 3.1,
+    "epsYearAgo": 1.99,
+    "epsAnalysts": 19,
+    "epsGrowth": 48.9,
+    "epsCur": "USD",
+    "rev": 5194882630,
+    "revAnalysts": 18,
+    "revYearAgo": 3662843000,
+    "revGrowth": 41.8,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1y",
+    "endDate": "2028-01-31",
+    "eps": 4.29,
+    "epsLow": 3.96,
+    "epsHigh": 4.64,
+    "epsYearAgo": 2.96,
+    "epsAnalysts": 19,
+    "epsGrowth": 45.1,
+    "epsCur": "USD",
+    "rev": 7266186520,
+    "revAnalysts": 18,
+    "revYearAgo": 5194882630,
+    "revGrowth": 39.9,
+    "revCur": "USD"
+   }
+  ],
+  "changes": [
+   {
+    "period": "0q",
+    "endDate": "2027-01-31",
+    "cur": "USD",
+    "now": 0.92,
+    "d7": 8.7,
+    "d30": 9.8,
+    "d90": 24.1,
+    "ago90": 0.75,
+    "up7": 16,
+    "up30": 17,
+    "down7": 1,
+    "down30": 1
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-04-30",
+    "cur": "USD",
+    "now": 0.73,
+    "d7": 5.1,
+    "d30": 6.4,
+    "d90": 24.1,
+    "ago90": 0.59,
+    "up7": 8,
+    "up30": 8,
+    "down7": 6,
+    "down30": 7
+   },
+   {
+    "period": "0y",
+    "endDate": "2027-01-31",
+    "cur": "USD",
+    "now": 2.96,
+    "d7": 5.8,
+    "d30": 6.3,
+    "d90": 20.6,
+    "ago90": 2.45,
+    "up7": 17,
+    "up30": 18,
+    "down7": 0,
+    "down30": 0
+   },
+   {
+    "period": "+1y",
+    "endDate": "2028-01-31",
+    "cur": "USD",
+    "now": 4.29,
+    "d7": 1.8,
+    "d30": 3,
+    "d90": 38.4,
+    "ago90": 3.1,
+    "up7": 11,
+    "up30": 11,
+    "down7": 6,
+    "down30": 7
+   }
+  ],
+  "surprises": [
+   {
+    "quarter": "2026-10-31",
+    "actual": 0.86,
+    "estimate": 0.78,
+    "surprisePct": 10.9,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-07-31",
+    "actual": 0.7,
+    "estimate": 0.58,
+    "surprisePct": 21,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-04-30",
+    "actual": 0.47,
+    "estimate": 0.4,
+    "surprisePct": 18.9,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-01-31",
+    "actual": 0.69,
+    "estimate": 0.64,
+    "surprisePct": 7,
+    "cur": "USD"
+   }
+  ],
+  "beats": 4,
+  "ratings": {
+   "upgrades": 0,
+   "downgrades": 0,
+   "initiations": 0,
+   "ptRaised": 15,
+   "ptLowered": 3,
+   "total": 24,
+   "recent": [
+    {
+     "date": "2026-12-21",
+     "firm": "Lake Street",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Raises",
+     "pt": 153,
+     "ptPrior": 130
+    },
+    {
+     "date": "2026-11-24",
+     "firm": "Evercore ISI Group",
+     "action": "main",
+     "from": "Outperform",
+     "to": "Outperform",
+     "ptAction": "Lowers",
+     "pt": 130,
+     "ptPrior": 155
+    },
+    {
+     "date": "2026-11-19",
+     "firm": "UBS",
+     "action": "main",
+     "from": "Sell",
+     "to": "Sell",
+     "ptAction": "Raises",
+     "pt": 89,
+     "ptPrior": 88
+    },
+    {
+     "date": "2026-11-19",
+     "firm": "TD Cowen",
+     "action": "reit",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Maintains",
+     "pt": 170,
+     "ptPrior": 170
+    },
+    {
+     "date": "2026-11-19",
+     "firm": "Piper Sandler",
+     "action": "reit",
+     "from": "Overweight",
+     "to": "Overweight",
+     "ptAction": "Raises",
+     "pt": 166,
+     "ptPrior": 162
+    },
+    {
+     "date": "2026-11-19",
+     "firm": "Barclays",
+     "action": "main",
+     "from": "Equal-Weight",
+     "to": "Equal-Weight",
+     "ptAction": "Lowers",
+     "pt": 115,
+     "ptPrior": 132
+    },
+    {
+     "date": "2026-11-19",
+     "firm": "Guggenheim",
+     "action": "reit",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Maintains",
+     "pt": 215,
+     "ptPrior": 215
+    },
+    {
+     "date": "2026-11-19",
+     "firm": "Needham",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Lowers",
+     "pt": 150,
+     "ptPrior": 185
+    },
+    {
+     "date": "2026-11-17",
+     "firm": "Wedbush",
+     "action": "reit",
+     "from": "Outperform",
+     "to": "Outperform",
+     "ptAction": "Maintains",
+     "pt": 130,
+     "ptPrior": 130
+    },
+    {
+     "date": "2026-11-16",
+     "firm": "Morgan Stanley",
+     "action": "main",
+     "from": "Overweight",
+     "to": "Overweight",
+     "ptAction": "Raises",
+     "pt": 142,
+     "ptPrior": 137
+    }
+   ]
+  },
+  "nextEarnings": {
+   "date": "2027-02-24",
+   "upcoming": true,
+   "estimated": true
+  }
+ },
+ "chart": {
+  "lastBar": "2026-12-22",
+  "numbers": {
+   "price": 136.57,
+   "ma20": 113.43,
+   "ma50": 115.88,
+   "ma150": 100.87,
+   "distMA50": 17.85,
+   "periodHigh": 157.57,
+   "pullbackFromHigh": -13.33,
+   "volRatio20": 0.8,
+   "dryUpRatio": 1.15
+  },
+  "last10": [
+   {
+    "d": "2026-12-09",
+    "o": 110.93,
+    "h": 116.21,
+    "l": 110.72,
+    "c": 113.28,
+    "v": 2301600,
+    "clsPos": 47,
+    "gapPct": -1.33
+   },
+   {
+    "d": "2026-12-10",
+    "o": 112.14,
+    "h": 114.68,
+    "l": 108.41,
+    "c": 109.08,
+    "v": 2536900,
+    "clsPos": 11,
+    "gapPct": -1.01
+   },
+   {
+    "d": "2026-12-11",
+    "o": 107.9,
+    "h": 108.32,
+    "l": 103.15,
+    "c": 105.23,
+    "v": 3404200,
+    "clsPos": 40,
+    "gapPct": -1.08
+   },
+   {
+    "d": "2026-12-14",
+    "o": 104.93,
+    "h": 109.95,
+    "l": 104.93,
+    "c": 107.22,
+    "v": 2411600,
+    "clsPos": 46,
+    "gapPct": -0.29
+   },
+   {
+    "d": "2026-12-15",
+    "o": 109,
+    "h": 111.29,
+    "l": 106.13,
+    "c": 108.29,
+    "v": 2497100,
+    "clsPos": 42,
+    "gapPct": 1.66
+   },
+   {
+    "d": "2026-12-16",
+    "o": 113.86,
+    "h": 122.17,
+    "l": 113.33,
+    "c": 121.16,
+    "v": 3116100,
+    "clsPos": 89,
+    "gapPct": 5.14
+   },
+   {
+    "d": "2026-12-17",
+    "o": 127.87,
+    "h": 129,
+    "l": 125.18,
+    "c": 127.02,
+    "v": 3241900,
+    "clsPos": 48,
+    "gapPct": 5.54
+   },
+   {
+    "d": "2026-12-18",
+    "o": 126.65,
+    "h": 134.33,
+    "l": 126.65,
+    "c": 133.66,
+    "v": 5599500,
+    "clsPos": 91,
+    "gapPct": -0.29
+   },
+   {
+    "d": "2026-12-21",
+    "o": 135.44,
+    "h": 137.97,
+    "l": 132.77,
+    "c": 137.17,
+    "v": 2619600,
+    "clsPos": 85,
+    "gapPct": 1.33
+   },
+   {
+    "d": "2026-12-22",
+    "o": 132.89,
+    "h": 136.79,
+    "l": 130.5,
+    "c": 136.57,
+    "v": 2364888,
+    "clsPos": 97,
+    "gapPct": -3.12
+   }
+  ],
+  "png3m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/P-3m.png",
+  "png6m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/P-6m.png"
+ },
+ "market": {
+  "verdict": "red",
+  "ko": "🔴 10일선이 20일선 아래 5일째(2026-12-15부터) — 새로 사지 않고, 들고 있는 것도 정리 검토",
+  "finraKo": "🟢 빚내서 산 주식(마진부채)이 1년 전보다 +12.1% — 정상 범위",
+  "finraLevel": "normal"
+ },
+ "nDeep": {
+  "nVerdict": "부분 충족",
+  "headline": "하이퍼스케일러 2곳 설계 수주와 데이터 인텔리전스가 새 축, 다만 매출 급증의 주역은 아직 기존 제품",
+  "researchedOn": "2026-12-17"
+ }
+}

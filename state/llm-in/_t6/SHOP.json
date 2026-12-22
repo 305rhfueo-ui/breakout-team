@@ -1,0 +1,795 @@
+{
+ "ticker": "SHOP",
+ "date": "2026-12-23",
+ "session": "2026-12-22",
+ "source": "list",
+ "plan": {
+  "ticker": "SHOP",
+  "name": "쇼피파이",
+  "sector": "Technology",
+  "industry": "Software - Application",
+  "price": 176.00999450683594,
+  "grade": "—",
+  "state": "none",
+  "pivot": null,
+  "stop": null,
+  "distToPivotPct": null,
+  "distToPivotAdr": null,
+  "riskPerSharePct": null,
+  "adrPct": 5.36,
+  "extensionAdr": 1.22,
+  "breakDate": null,
+  "metrics": null,
+  "reasons": [
+   "쉬는 구간 없음"
+  ],
+  "earnings": null
+ },
+ "site": {
+  "rs": {
+   "m1": {
+    "v": 0.28088524225055905,
+    "pct": 98.42200180342651
+   },
+   "m3": {
+    "v": 0.31204993388207064,
+    "pct": 91.92966636609559
+   },
+   "m6": {
+    "v": 0.5316787798714002,
+    "pct": 96.16771866546439
+   }
+  },
+  "ret1m": 31.06,
+  "ret3m": 22.22,
+  "ret6m": 47.34,
+  "marketCap": "213.19B",
+  "volx": 1.52,
+  "volSurgeWk": 0.99,
+  "high52": 97.31,
+  "newHigh52": false,
+  "adr": 5.36,
+  "div50": 13.73,
+  "div200": 31.63,
+  "targetStatus": false,
+  "saleCy": 32.5,
+  "saleNy": 26.61,
+  "epsCy": 33.13,
+  "epsNy": 29.53,
+  "cyTrend": -0.1,
+  "nyTrend": 0.24,
+  "est": {
+   "cyCur": 1.90377,
+   "cy30": 1.90567,
+   "nyCur": 2.46587,
+   "ny30": 2.45993
+  },
+  "fs": {
+   "sale": [
+    33.69,
+    34.32,
+    30.58
+   ],
+   "ni": [
+    65.78,
+    "적자축소",
+    -42.54
+   ],
+   "opm": [
+    13.62,
+    12.05,
+    17.18
+   ],
+   "updated": "2026-09-07 07:57:23"
+  },
+  "qualifiedBy": [
+   "1mo"
+  ],
+  "top2Since": {
+   "m1": "2026-12-22",
+   "m3": null,
+   "m6": null
+  },
+  "top2Streak": {
+   "m1": 1,
+   "m3": 0,
+   "m6": 0
+  }
+ },
+ "eye": null,
+ "detail": {
+  "fetchedAt": "2026-12-23",
+  "nameKo": "쇼피파이",
+  "nameEn": "SHOPIFY INC",
+  "financials": {
+   "profitLabel": "영업이익",
+   "marginLabel": "영업이익률",
+   "unit": "USD",
+   "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001594805&type=10-Q",
+   "quarters": [
+    {
+     "periodEnd": "2026-09-30",
+     "derived": false,
+     "revenue": 3742000000,
+     "profit": 568000000,
+     "netIncome": 462000000,
+     "margin": 15.2,
+     "yoy": {
+      "revenue": 31.6,
+      "profit": 65.6,
+      "netIncome": 75,
+      "priorEnd": "2025-09-30"
+     }
+    },
+    {
+     "periodEnd": "2026-06-30",
+     "derived": false,
+     "revenue": 3583000000,
+     "profit": 488000000,
+     "netIncome": 1502000000,
+     "margin": 13.6,
+     "yoy": {
+      "revenue": 33.7,
+      "profit": 67.7,
+      "netIncome": 65.8,
+      "priorEnd": "2025-06-30"
+     }
+    },
+    {
+     "periodEnd": "2026-03-31",
+     "derived": false,
+     "revenue": 3170000000,
+     "profit": 382000000,
+     "netIncome": -581000000,
+     "margin": 12.1,
+     "yoy": {
+      "revenue": 34.3,
+      "profit": 88.2,
+      "netIncome": 14.8,
+      "priorEnd": "2025-03-31"
+     }
+    },
+    {
+     "periodEnd": "2025-12-31",
+     "derived": true,
+     "revenue": 3672000000,
+     "profit": 631000000,
+     "netIncome": 743000000,
+     "margin": 17.2,
+     "yoy": {
+      "revenue": 30.6,
+      "profit": 35.7,
+      "netIncome": -42.5,
+      "priorEnd": "2024-12-31"
+     }
+    }
+   ]
+  },
+  "news": {
+   "items": [
+    {
+     "title": "Shopify Stock Is Back Near Its Record High. Here's What I Think of It Now.",
+     "url": "https://www.nasdaq.com/articles/shopify-stock-back-near-its-record-high-heres-what-i-think-it-now",
+     "date": "2026-12-22",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "Strength Seen in Shopify (SHOP): Can Its 4.8% Jump Turn into More Strength?",
+     "url": "https://www.nasdaq.com/articles/strength-seen-shopify-shop-can-its-48-jump-turn-more-strength",
+     "date": "2026-12-22",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Shopify (SHOP) Stock Sinks As Market Gains: What You Should Know",
+     "url": "https://www.nasdaq.com/articles/shopify-shop-stock-sinks-market-gains-what-you-should-know",
+     "date": "2026-12-17",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Shopify's Shop Pay Gains Momentum: Can It Drive Revenue Growth?",
+     "url": "https://www.nasdaq.com/articles/shopifys-shop-pay-gains-momentum-can-it-drive-revenue-growth",
+     "date": "2026-12-16",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "GameStop vs. Shopify: Which Retail Stock Is a Better Buy for 2027?",
+     "url": "https://www.nasdaq.com/articles/gamestop-vs-shopify-which-retail-stock-better-buy-2027",
+     "date": "2026-12-15",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "Why Shopify Stock Popped on Tuesday",
+     "url": "https://www.nasdaq.com/articles/why-shopify-stock-popped-tuesday",
+     "date": "2026-12-15",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "Why Shopify (SHOP) is a Top Stock for the Long-Term",
+     "url": "https://www.nasdaq.com/articles/why-shopify-shop-top-stock-long-term-1",
+     "date": "2026-12-15",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Investors Heavily Search Shopify Inc. (SHOP): Here is What You Need to Know",
+     "url": "https://www.nasdaq.com/articles/investors-heavily-search-shopify-inc-shop-here-what-you-need-know-0",
+     "date": "2026-12-15",
+     "publisher": "Zacks"
+    }
+   ]
+  },
+  "filings": [
+   {
+    "form": "8-K",
+    "filingDate": "2026-12-01",
+    "itemsKo": [
+     "Reg FD 공시",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1594805/000159480526000075/shop-20261201.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-11-03",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1594805/000159480526000067/shop-20261103.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-08-05",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1594805/000159480526000046/shop-20260805.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-07-02",
+    "itemsKo": [
+     "임원 변동",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1594805/000159480526000035/shop-20260702.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-06-16",
+    "itemsKo": [
+     "주주총회 표결",
+     "기타 중요사건",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1594805/000159480526000030/shop-20260616.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-06-02",
+    "itemsKo": [
+     "Reg FD 공시",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1594805/000159480526000028/shop-20260602.htm"
+   }
+  ],
+  "krReports": {
+   "total": 1,
+   "reports": [
+    {
+     "date": "2026-11-12",
+     "broker": "신한투자증권",
+     "analyst": "전규은",
+     "title": "[쇼피파이 (NAS:SHOP)] 고성장 본업에 더해진 AI",
+     "summary": "- 온라인 스토어, 통합 판매 채널, POS(Point-of-Sale) 시스템 등을 통해 다양한 규모의 비즈니스를 창업·운영할 수 있도록 지원하는 커머스 인프라 플랫폼- 개인 셀러부터 대기업까지 고객층이 폭넓게 분산. 최근에는 엔터프라이즈·해외·오프라인·B2B 등 상위시장 진출을 통해 성장축을 다변화하는 중. FY3Q26 GMV 1,190억 달러(+29.5% YOY, 환율 제외 +30%). 6개 분기 연속 환율 제외 30% 수준의 성장 유지- 실적 좋은 판매자를 플랫폼에 유치해 함께 성장하는 구조. 쇼피파이에서 시작하면 규모와 무관하게 전 세계 소비자를 대상으로 하는 리테일러가 될 수 있다는 것이 핵심 가치 제안",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmkkxizielgexigcgxeggi.pdf",
+     "pages": "1"
+    }
+   ]
+  }
+ },
+ "detailNote": null,
+ "reportPdfs": [
+  {
+   "file": "SHOP-report1.pdf",
+   "broker": "신한투자증권",
+   "analyst": "전규은",
+   "date": "2026-11-12",
+   "title": "[쇼피파이 (NAS:SHOP)] 고성장 본업에 더해진 AI",
+   "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmkkxizielgexigcgxeggi.pdf",
+   "pages": "1"
+  }
+ ],
+ "cnbc": [
+  {
+   "title": "This e-commerce software stock is emerging as an unlikely AI winner",
+   "url": "https://www.cnbc.com/2026/12/21/this-e-commerce-software-stock-is-emerging-as-an-unlikely-ai-winner.html",
+   "date": "2026-12-21",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Shopify's stock is setting up for a big move higher. Here's what the charts say",
+   "url": "https://www.cnbc.com/2026/12/15/shopifys-stock-is-setting-up-for-a-big-move-higher-heres-what-the-charts-say.html",
+   "date": "2026-12-15",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "'Granny core' is the hobby economy's hottest new trend as 'funflation' bites",
+   "url": "https://www.cnbc.com/2026/12/05/funflation-hobby-granny-core-gen-z.html",
+   "date": "2026-12-05",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Shopify falls over 8% after Q3 revenue and merchandise volume miss estimates",
+   "url": "https://www.cnbc.com/2026/11/03/shopify-q3-2026-earnings-gmv.html",
+   "date": "2026-11-03",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Here are stocks reporting next week that usually beats and see big share gains",
+   "url": "https://www.cnbc.com/2026/10/30/here-are-stocks-reporting-next-week-that-usually-beats-and-see-big-share-gains.html",
+   "date": "2026-10-30",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "As AI reshapes the software industry, Todd Gordon sees a potential winner",
+   "url": "https://www.cnbc.com/video/2026/12/21/as-ai-reshapes-the-software-industry-todd-gordon-sees-a-potential-winner.html",
+   "date": "2026-12-21",
+   "publisher": "CNBC",
+   "kind": "video"
+  },
+  {
+   "title": "Katie Stockton sees potential upside for this e-commerce brand",
+   "url": "https://www.cnbc.com/video/2026/12/15/katie-stockton-sees-potential-upside-for-this-e-commerce-brand.html",
+   "date": "2026-12-15",
+   "publisher": "CNBC",
+   "kind": "video"
+  },
+  {
+   "title": "Shopify president Harley Finkelstein on Black Friday shopping trends",
+   "url": "https://www.cnbc.com/video/2026/11/27/shopify-president-harley-finkelstein-on-black-friday-shopping-trends.html",
+   "date": "2026-11-27",
+   "publisher": "CNBC",
+   "kind": "video"
+  }
+ ],
+ "kis": {
+  "ticker": "SHOP",
+  "fetchedAt": "2026-12-23",
+  "source": "한국투자증권 Open API",
+  "per": 107.35,
+  "pbr": 17.75,
+  "eps": 1.64,
+  "bps": 9.91,
+  "shares": 1208888400,
+  "marketCapM": 212716,
+  "high52": 180.88,
+  "high52Date": "2026-10-12",
+  "low52": 94,
+  "low52Date": "2026-05-14",
+  "last": 175.96,
+  "prevClose": 173.65,
+  "nameKo": "쇼피파이",
+  "nameEn": "SHOPIFY INC",
+  "listedOn": "2025-03-31",
+  "exchange": "나스닥",
+  "listedShares": 1208888400
+ },
+ "estimates": {
+  "ticker": "SHOP",
+  "url": "https://finance.yahoo.com/quote/SHOP/analysis/",
+  "fetchedAt": "2026-12-23",
+  "source": "Yahoo Finance",
+  "periods": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "eps": 0.62,
+    "epsLow": 0.49,
+    "epsHigh": 0.78,
+    "epsYearAgo": 0.48,
+    "epsAnalysts": 33,
+    "epsGrowth": 28.7,
+    "epsCur": "USD",
+    "rev": 4818869810,
+    "revAnalysts": 44,
+    "revYearAgo": 3672000000,
+    "revGrowth": 31.2,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "eps": 0.46,
+    "epsLow": 0.34,
+    "epsHigh": 0.55,
+    "epsYearAgo": 0.36,
+    "epsAnalysts": 28,
+    "epsGrowth": 26.5,
+    "epsCur": "USD",
+    "rev": 4032943410,
+    "revAnalysts": 33,
+    "revYearAgo": 3170000000,
+    "revGrowth": 27.2,
+    "revCur": "USD"
+   },
+   {
+    "period": "0y",
+    "endDate": "2026-12-31",
+    "eps": 1.9,
+    "epsLow": 1.76,
+    "epsHigh": 2.06,
+    "epsYearAgo": 1.43,
+    "epsAnalysts": 41,
+    "epsGrowth": 33.1,
+    "epsCur": "USD",
+    "rev": 15311614870,
+    "revAnalysts": 51,
+    "revYearAgo": 11556000000,
+    "revGrowth": 32.5,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1y",
+    "endDate": "2027-12-31",
+    "eps": 2.47,
+    "epsLow": 1.95,
+    "epsHigh": 2.9,
+    "epsYearAgo": 1.9,
+    "epsAnalysts": 41,
+    "epsGrowth": 29.5,
+    "epsCur": "USD",
+    "rev": 19385411630,
+    "revAnalysts": 53,
+    "revYearAgo": 15311614870,
+    "revGrowth": 26.6,
+    "revCur": "USD"
+   }
+  ],
+  "changes": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "cur": "USD",
+    "now": 0.62,
+    "d7": 0,
+    "d30": -0.2,
+    "d90": -4.3,
+    "ago90": 0.65,
+    "up7": 0,
+    "up30": 3,
+    "down7": 1,
+    "down30": 10
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "cur": "USD",
+    "now": 0.46,
+    "d7": 0,
+    "d30": 0,
+    "d90": 1.6,
+    "ago90": 0.45,
+    "up7": 7,
+    "up30": 7,
+    "down7": 7,
+    "down30": 5
+   },
+   {
+    "period": "0y",
+    "endDate": "2026-12-31",
+    "cur": "USD",
+    "now": 1.9,
+    "d7": 0,
+    "d30": -0.1,
+    "d90": -0.4,
+    "ago90": 1.91,
+    "up7": 1,
+    "up30": 3,
+    "down7": 2,
+    "down30": 5
+   },
+   {
+    "period": "+1y",
+    "endDate": "2027-12-31",
+    "cur": "USD",
+    "now": 2.47,
+    "d7": 0,
+    "d30": 0.2,
+    "d90": 0.6,
+    "ago90": 2.45,
+    "up7": 3,
+    "up30": 7,
+    "down7": 0,
+    "down30": 2
+   }
+  ],
+  "surprises": [
+   {
+    "quarter": "2026-09-30",
+    "actual": 0.49,
+    "estimate": 0.46,
+    "surprisePct": 6.6,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-06-30",
+    "actual": 0.42,
+    "estimate": 0.4,
+    "surprisePct": 5.1,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-03-31",
+    "actual": 0.36,
+    "estimate": 0.33,
+    "surprisePct": 8.6,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2025-12-31",
+    "actual": 0.48,
+    "estimate": 0.51,
+    "surprisePct": -5.7,
+    "cur": "USD"
+   }
+  ],
+  "beats": 3,
+  "ratings": {
+   "upgrades": 0,
+   "downgrades": 0,
+   "initiations": 1,
+   "ptRaised": 11,
+   "ptLowered": 4,
+   "total": 19,
+   "recent": [
+    {
+     "date": "2026-12-17",
+     "firm": "Piper Sandler",
+     "action": "main",
+     "from": "Overweight",
+     "to": "Overweight",
+     "ptAction": "Raises",
+     "pt": 190,
+     "ptPrior": 172
+    },
+    {
+     "date": "2026-12-16",
+     "firm": "Mizuho",
+     "action": "main",
+     "from": "Outperform",
+     "to": "Outperform",
+     "ptAction": "Raises",
+     "pt": 200,
+     "ptPrior": 180
+    },
+    {
+     "date": "2026-12-01",
+     "firm": "Guggenheim",
+     "action": "init",
+     "from": null,
+     "to": "Neutral",
+     "ptAction": null,
+     "pt": null,
+     "ptPrior": null
+    },
+    {
+     "date": "2026-11-05",
+     "firm": "Argus Research",
+     "action": "reit",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Maintains",
+     "pt": 180,
+     "ptPrior": 180
+    },
+    {
+     "date": "2026-11-04",
+     "firm": "UBS",
+     "action": "main",
+     "from": "Neutral",
+     "to": "Neutral",
+     "ptAction": "Raises",
+     "pt": 160,
+     "ptPrior": 145
+    },
+    {
+     "date": "2026-11-04",
+     "firm": "RBC Capital",
+     "action": "reit",
+     "from": "Outperform",
+     "to": "Outperform",
+     "ptAction": "Maintains",
+     "pt": 200,
+     "ptPrior": 200
+    },
+    {
+     "date": "2026-11-04",
+     "firm": "Wells Fargo",
+     "action": "main",
+     "from": "Overweight",
+     "to": "Overweight",
+     "ptAction": "Lowers",
+     "pt": 205,
+     "ptPrior": 208
+    },
+    {
+     "date": "2026-11-04",
+     "firm": "Wedbush",
+     "action": "reit",
+     "from": "Outperform",
+     "to": "Outperform",
+     "ptAction": "Maintains",
+     "pt": 176,
+     "ptPrior": 176
+    },
+    {
+     "date": "2026-11-04",
+     "firm": "DA Davidson",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Lowers",
+     "pt": 180,
+     "ptPrior": 200
+    },
+    {
+     "date": "2026-11-04",
+     "firm": "Rosenblatt",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Lowers",
+     "pt": 180,
+     "ptPrior": 186
+    }
+   ]
+  },
+  "nextEarnings": {
+   "date": "2027-02-10",
+   "upcoming": true,
+   "estimated": true
+  }
+ },
+ "chart": {
+  "lastBar": "2026-12-22",
+  "numbers": {
+   "price": 176.01,
+   "ma20": 152.64,
+   "ma50": 154.76,
+   "ma150": 138.96,
+   "distMA50": 13.73,
+   "periodHigh": 182.19,
+   "pullbackFromHigh": -3.39,
+   "volRatio20": 1.38,
+   "dryUpRatio": 1.48
+  },
+  "last10": [
+   {
+    "d": "2026-12-09",
+    "o": 150.71,
+    "h": 157.27,
+    "l": 150.2,
+    "c": 154.08,
+    "v": 8956400,
+    "clsPos": 55,
+    "gapPct": -0.09
+   },
+   {
+    "d": "2026-12-10",
+    "o": 150.78,
+    "h": 155.41,
+    "l": 144.97,
+    "c": 146.2,
+    "v": 9631000,
+    "clsPos": 12,
+    "gapPct": -2.14
+   },
+   {
+    "d": "2026-12-11",
+    "o": 146.74,
+    "h": 163,
+    "l": 146.55,
+    "c": 161.28,
+    "v": 87869800,
+    "clsPos": 90,
+    "gapPct": 0.37
+   },
+   {
+    "d": "2026-12-14",
+    "o": 161.25,
+    "h": 167.85,
+    "l": 160.19,
+    "c": 164.23,
+    "v": 17608700,
+    "clsPos": 53,
+    "gapPct": -0.02
+   },
+   {
+    "d": "2026-12-15",
+    "o": 166.16,
+    "h": 172.05,
+    "l": 165.76,
+    "c": 168.52,
+    "v": 15421200,
+    "clsPos": 44,
+    "gapPct": 1.18
+   },
+   {
+    "d": "2026-12-16",
+    "o": 168,
+    "h": 169.63,
+    "l": 164.06,
+    "c": 168.26,
+    "v": 26815600,
+    "clsPos": 75,
+    "gapPct": -0.31
+   },
+   {
+    "d": "2026-12-17",
+    "o": 163.9,
+    "h": 167.51,
+    "l": 155.88,
+    "c": 166.63,
+    "v": 27639400,
+    "clsPos": 92,
+    "gapPct": -2.59
+   },
+   {
+    "d": "2026-12-18",
+    "o": 163.24,
+    "h": 171.3,
+    "l": 161,
+    "c": 165.71,
+    "v": 28601600,
+    "clsPos": 46,
+    "gapPct": -2.03
+   },
+   {
+    "d": "2026-12-21",
+    "o": 166.9,
+    "h": 174.32,
+    "l": 164.28,
+    "c": 173.65,
+    "v": 22318600,
+    "clsPos": 93,
+    "gapPct": 0.72
+   },
+   {
+    "d": "2026-12-22",
+    "o": 172.76,
+    "h": 177.37,
+    "l": 171.03,
+    "c": 176.01,
+    "v": 23992828,
+    "clsPos": 79,
+    "gapPct": -0.51
+   }
+  ],
+  "png3m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/SHOP-3m.png",
+  "png6m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/SHOP-6m.png"
+ },
+ "market": {
+  "verdict": "red",
+  "ko": "🔴 10일선이 20일선 아래 5일째(2026-12-15부터) — 새로 사지 않고, 들고 있는 것도 정리 검토",
+  "finraKo": "🟢 빚내서 산 주식(마진부채)이 1년 전보다 +12.1% — 정상 범위",
+  "finraLevel": "normal"
+ },
+ "nDeep": {
+  "nVerdict": "충족",
+  "headline": "자사 결제 침투율 68%와 대형 브랜드 상위시장이 성장을 끌고, AI 는 아직 비용 쪽",
+  "researchedOn": "2026-12-01"
+ }
+}

@@ -112,9 +112,29 @@ window.TEAM4_DATA = {
         "updated": "2026-09-07 06:53:32"
       },
       "catalyst": {
-        "status": "pending",
-        "category": null,
-        "note": "LLM 촉매 분류 대기"
+        "status": "done",
+        "ticker": "ELF",
+        "category": 6,
+        "claims": [
+          {
+            "id": "c1",
+            "statement": "근거 없음",
+            "evidence_level": "no_source",
+            "sources": []
+          }
+        ],
+        "company": "e.l.f. Beauty는 엘프·웰라·롬 등 저가 화장품과 스킨케어 브랜드를 만들어 소매점과 온라인으로 팔아 돈을 법니다.",
+        "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다.",
+        "confidence": "medium",
+        "factcheck": {
+          "verdict": "pass",
+          "removed": [],
+          "reason": ""
+        },
+        "categoryName": "암묵적(뉴스 없는 이상거래량)",
+        "isHighlight": false,
+        "researchedOn": "2026-12-23",
+        "carried": false
       },
       "yahooNews": [
         {
@@ -837,19 +857,29 @@ window.TEAM4_DATA = {
   ],
   "excludedMa150Unknown": [],
   "research_coverage": {
-    "done": 1,
+    "done": 2,
     "total": 2,
-    "cap": null,
-    "pending": 1,
+    "cap": 1,
+    "pending": 0,
     "failed": 0,
     "carried": 1,
     "ineligible": 0,
-    "note": "2종목 중 1종목을 조사했습니다. 그중 1종목은 최근 조사분을 이월했습니다(조사일 표기). 나머지 1종목은 이번 실행의 LLM 단계에서 조사합니다. 150일선 위 거래량 급증 종목 전원이 대상입니다. 뉴스·8-K 자료가 그대로면 지난 결과를 이월합니다."
+    "note": "그중 1종목은 최근 조사분을 이월했습니다(조사일 표기). 150일선 위 거래량 급증 종목 전원을 조사합니다. 뉴스·8-K 자료가 그대로면 지난 결과를 이월합니다."
   },
   "llmCarried": {
     "highlights": [],
     "sectorSignal": "오늘 후보에는 실적 호재나 기술 돌파 호재가 한 건도 없습니다. 파트너십 호재 1건(전력·원전)이 있고, 나머지는 뉴스 없이 거래량만 늘어난 종목입니다.",
     "caution": "오늘 후보 9개 중 8개는 뚜렷한 호재 근거가 없고, 근거가 있는 1개(VST)도 아직 타당성 조사 단계입니다. 강조할 호재가 없다는 점 자체가 결과이니 억지로 의미를 두지 마세요.",
     "researchedOn": "2026-12-22"
+  },
+  "llm": {
+    "highlights": [],
+    "sectorSignal": "오늘은 실적 호재나 산업 기술 돌파로 분류된 종목이 없어 업종 쏠림을 말할 수 없습니다.",
+    "caution": "오늘 후보 ELF는 뉴스 없이 거래량만 튄 종목(암묵적 분류)이고 근거 자료도 \"근거 없음\"이라, 호재로 믿을 수 없습니다. 이유를 확인하기 전에는 호재로 보지 마세요.",
+    "researchedOn": "2026-12-23"
+  },
+  "reusedFrom": null,
+  "byCategory": {
+    "6": 2
   }
 };

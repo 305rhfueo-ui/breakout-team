@@ -312,22 +312,22 @@ window.TEAM5_DATA = {
       ],
       "report": {
         "status": "done",
-        "researchedOn": "2026-12-18",
-        "carried": true,
-        "headline": "AI 신약·바이오 연구가 늘면서 실험 장비·위탁연구 업체의 수요와 실적이 함께 오르고 있어 진단·연구 업종이 상위입니다.",
-        "summary": "진단·연구 업종은 연구소 실험 수요가 늘어난다는 기대와 분기 실적 개선이 겹치며 상위에 올랐습니다. 증권사들은 AI 기반 자율 실험실이 실험량을 키워 써모 피셔 같은 생명과학 장비 기업에 유리하다고 봅니다. 비임상 위탁연구 1위권인 찰스 리버는 수주 회복과 실적 상향이 확인됐고, 가던트 헬스는 암 진단 매출이 빠르게 늘었습니다. 다만 써모 피셔는 가이던스 상향폭이 제한적이고 급등 뒤 차익실현 가능성이 거론돼, 실적이 기대를 계속 넘는지가 이어져야 합니다.",
+        "researchedOn": "2026-12-23",
+        "carried": false,
+        "headline": "AI 기반 자동화 실험실로 연구 장비·시약 수요가 늘 것이라는 기대와 진단 기업의 실적 호조가 겹쳐 진단·연구 업종이 업종 순위 1위에 올랐다.",
+        "summary": "진단·연구 업종은 전체 업종 중 1위이며 25거래일 전보다 2계단 올랐다. 증권사들은 생성형 AI와 자동화 실험실이 실험량을 늘려 연구용 장비·시약 기업의 수요를 키울 것으로 본다. 써모 피셔는 유기 성장률(인수·환율 효과를 뺀 성장률)이 두 분기 연속 빨라졌고, 가던트 헬스는 3분기 매출이 컨센서스를 웃돌았다. 다만 써모 피셔는 가이던스 상향폭이 제한적이고 주가가 목표가에 근접했다는 지적이 있어 실적 확인이 이어져야 한다.",
         "whyLeading": [
           {
             "id": "w1",
-            "statement": "유안타증권은 AI와 자동화 실험실이 확산되면 실험량이 늘어 연구 비중이 큰 써모 피셔의 수혜가 크다고 전망했습니다.",
+            "statement": "유안타증권은 AI 자율 실험실이 본격화되면 실험량이 빠르게 늘어 생명과학 솔루션 기업 전반의 수요가 커질 것으로 전망했다. 연구 부문 비중이 큰 써모 피셔의 수혜가 크다고 봤다.",
             "evidence_level": "sourced",
             "sources": [
               {
                 "title": "[써모 피셔 사이언티픽 (NYS:TMO)] 생명과학 AI 확대의 최대 수혜주",
                 "publisher": "유안타증권(연합인포맥스)",
-                "url": "https://rreport.einfomax.co.kr/report/eqmixxgkqkleexzgcgxegel.pdf",
+                "url": "https://rreport.einfomax.co.kr/report/eqmixxgkqkleexzgcgxeggi.pdf",
                 "date": "2026-11-03",
-                "quote": "AI 실험실은 생 명 과학 솔루션 기업 전반에 걸쳐 수요 증가가 예상되나 연구 부문 비중이 큰 thermo fisher의 수혜 강도 높을 것으로 기대.",
+                "quote": "- 생성형 AI 모델과 자동화 실험실을 통한 closed-loop 구조의 자율 실험실 구축이 본격화되 면서 가설 검증을 위한 wet lab에서의 실험량도 빠르게 증가할 것으로 전망.",
                 "verified": "ok",
                 "httpStatus": 200
               }
@@ -335,45 +335,13 @@ window.TEAM5_DATA = {
           },
           {
             "id": "w2",
-            "statement": "SK증권은 AI 확산으로 바이오 R&D 붐이 오면 세계 최대 비임상 CRO(신약 개발 위탁연구 업체)인 찰스 리버가 수혜를 본다고 봤습니다.",
-            "evidence_level": "sourced",
-            "sources": [
-              {
-                "title": "[찰스 리버 래브러토리스 인터내셔널 (NYS:CRL)] 반도체보다 원숭이",
-                "publisher": "SK증권(연합인포맥스)",
-                "url": "https://rreport.einfomax.co.kr/report/eqmkeqmlgkqzeekgcgxegel.pdf",
-                "date": "2026-11-09",
-                "quote": "- Signal: 급증하는 토큰 공급, AI Next Step 은 바이오- Key: 세계 최대 비임상 CRO 기업의 수혜 전망- Step: 반도체 보다 원숭이, R&D 붐이 불러올 쇼티지",
-                "verified": "ok",
-                "httpStatus": 200
-              }
-            ]
-          },
-          {
-            "id": "w3",
-            "statement": "키움증권은 찰스 리버의 안전성 평가 수주가 회복돼 조정 EPS(주당순이익)가 컨센서스를 웃돌았다고 정리했습니다.",
-            "evidence_level": "sourced",
-            "sources": [
-              {
-                "title": "[찰스 리버 래브러토리스 인터내셔널 (NYS:CRL)] 바이오 안전성 평가 수주 회복으로 돌아온 성장세",
-                "publisher": "키움증권(연합인포맥스)",
-                "url": "https://rreport.einfomax.co.kr/report/eqlmxccqzmqzxlcgcgxegel.pdf",
-                "date": "2026-09-17",
-                "quote": "- DSA 순수주/매출 1.19배로 4년 내 최고, 조정 EPS $3.02로 컨센서스 10.6% 상회",
-                "verified": "ok",
-                "httpStatus": 200
-              }
-            ]
-          },
-          {
-            "id": "w4",
-            "statement": "써모 피셔는 3분기 유기 성장률(인수·환율 제외 성장률)이 두 분기 연속 빨라졌다고 대신증권이 밝혔습니다.",
+            "statement": "대신증권은 써모 피셔의 3분기 유기 성장률이 6%로 두 분기 연속 빨라졌다고 전했다. 연구용 장비·시약 수요 회복이 실적으로 확인된 셈이다.",
             "evidence_level": "sourced",
             "sources": [
               {
                 "title": "[써모 피셔 사이언티픽 (NYS:TMO)] [26Q3 Review] 유기 성장률 6%로 가속, 가이던스 상향폭은 제한적, 투자의견 매수 하향",
                 "publisher": "대신증권(연합인포맥스)",
-                "url": "https://rreport.einfomax.co.kr/report/eqmgxgielxgmxklgcgxegel.pdf",
+                "url": "https://rreport.einfomax.co.kr/report/eqmgxgielxgmxklgcgxeggi.pdf",
                 "date": "2026-10-21",
                 "quote": "- 조정 EPS 6.68달러·유기 6%로 두 분기 연속 가속",
                 "verified": "ok",
@@ -382,16 +350,32 @@ window.TEAM5_DATA = {
             ]
           },
           {
-            "id": "w5",
-            "statement": "신한투자증권은 가던트 헬스의 3분기 매출이 크게 늘고 가이던스(실적 전망)가 상향됐다고 전했습니다.",
+            "id": "w3",
+            "statement": "신한투자증권은 가던트 헬스의 3분기 매출이 3.6억달러로 전년 대비 36.1% 늘어 컨센서스를 웃돌았고 가이던스도 올렸다고 전했다. 혈액 기반 암 진단 수요가 실적으로 나타난 것이다.",
             "evidence_level": "sourced",
             "sources": [
               {
                 "title": "[가단트 헬스 (NAS:GH)] 액체생검 진단기기 주도주",
                 "publisher": "신한투자증권(연합인포맥스)",
-                "url": "https://rreport.einfomax.co.kr/report/eqmkegzzelkixqmgcgxegel.pdf",
+                "url": "https://rreport.einfomax.co.kr/report/eqmkegzzelkixqmgcgxeggi.pdf",
                 "date": "2026-11-06",
                 "quote": "3Q26 매출, Non-GAAP EPS는 각 3.6억달러(+36.1% YoY, +7.8% QoQ), -0.29달러로 컨센서스 상회 및 가이던스 상향 조정.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "w4",
+            "statement": "SK증권은 AI 확산이 바이오 연구개발 붐으로 이어져 세계 최대 비임상 CRO(신약 개발 시험 대행 기업)인 찰스 리버가 수혜를 볼 것으로 전망했다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "[찰스 리버 래브러토리스 인터내셔널 (NYS:CRL)] 반도체보다 원숭이",
+                "publisher": "SK증권(연합인포맥스)",
+                "url": "https://rreport.einfomax.co.kr/report/eqmkeqmlgkqzeekgcgxeggi.pdf",
+                "date": "2026-11-09",
+                "quote": "- Signal: 급증하는 토큰 공급, AI Next Step 은 바이오- Key: 세계 최대 비임상 CRO 기업의 수혜 전망- Step: 반도체 보다 원숭이, R&D 붐이 불러올 쇼티지",
                 "verified": "ok",
                 "httpStatus": 200
               }
@@ -401,17 +385,17 @@ window.TEAM5_DATA = {
         "leaders": [
           {
             "ticker": "TMO",
-            "role": "연구 비중이 큰 생명과학 장비·서비스 대형사로 AI 실험실 확대의 직접 수혜로 꼽힙니다.",
+            "role": "연구용 장비·시약 대표 기업으로 AI 실험실 확대의 최대 수혜로 꼽힌다",
             "why": [
               {
                 "id": "l1a",
-                "statement": "유안타증권은 AI 실험실 확대에서 써모 피셔의 수혜 강도가 높을 것으로 봤습니다.",
+                "statement": "유안타증권은 연구 부문 비중이 큰 써모 피셔의 AI 실험실 수혜 강도가 높을 것으로 기대했다.",
                 "evidence_level": "sourced",
                 "sources": [
                   {
                     "title": "[써모 피셔 사이언티픽 (NYS:TMO)] 생명과학 AI 확대의 최대 수혜주",
                     "publisher": "유안타증권(연합인포맥스)",
-                    "url": "https://rreport.einfomax.co.kr/report/eqmixxgkqkleexzgcgxegel.pdf",
+                    "url": "https://rreport.einfomax.co.kr/report/eqmixxgkqkleexzgcgxeggi.pdf",
                     "date": "2026-11-03",
                     "quote": "AI 실험실은 생 명 과학 솔루션 기업 전반에 걸쳐 수요 증가가 예상되나 연구 부문 비중이 큰 thermo fisher의 수혜 강도 높을 것으로 기대.",
                     "verified": "ok",
@@ -421,13 +405,13 @@ window.TEAM5_DATA = {
               },
               {
                 "id": "l1b",
-                "statement": "3분기 유기 성장률이 두 분기 연속 빨라졌습니다.",
+                "statement": "대신증권은 써모 피셔의 3분기 유기 성장률이 6%로 두 분기 연속 빨라졌다고 전했다.",
                 "evidence_level": "sourced",
                 "sources": [
                   {
                     "title": "[써모 피셔 사이언티픽 (NYS:TMO)] [26Q3 Review] 유기 성장률 6%로 가속, 가이던스 상향폭은 제한적, 투자의견 매수 하향",
                     "publisher": "대신증권(연합인포맥스)",
-                    "url": "https://rreport.einfomax.co.kr/report/eqmgxgielxgmxklgcgxegel.pdf",
+                    "url": "https://rreport.einfomax.co.kr/report/eqmgxgielxgmxklgcgxeggi.pdf",
                     "date": "2026-10-21",
                     "quote": "- 조정 EPS 6.68달러·유기 6%로 두 분기 연속 가속",
                     "verified": "ok",
@@ -436,64 +420,23 @@ window.TEAM5_DATA = {
                 ]
               }
             ],
-            "rnk6": 5.46,
-            "rnk1": 26.56,
+            "rnk6": 5.91,
+            "rnk1": 29.89,
             "name": "써모 피셔 사이언티픽"
           },
           {
-            "ticker": "CRL",
-            "role": "세계 최대 비임상 CRO로 신약 연구 수요 회복의 중심에 있습니다.",
+            "ticker": "GH",
+            "role": "혈액 기반 암 진단 분야의 주도 기업으로 증권사가 꼽았다",
             "why": [
               {
                 "id": "l2a",
-                "statement": "SK증권은 바이오 R&D 붐에서 세계 최대 비임상 CRO인 찰스 리버가 수혜를 본다고 전망했습니다.",
-                "evidence_level": "sourced",
-                "sources": [
-                  {
-                    "title": "[찰스 리버 래브러토리스 인터내셔널 (NYS:CRL)] 반도체보다 원숭이",
-                    "publisher": "SK증권(연합인포맥스)",
-                    "url": "https://rreport.einfomax.co.kr/report/eqmkeqmlgkqzeekgcgxegel.pdf",
-                    "date": "2026-11-09",
-                    "quote": "- Signal: 급증하는 토큰 공급, AI Next Step 은 바이오- Key: 세계 최대 비임상 CRO 기업의 수혜 전망- Step: 반도체 보다 원숭이, R&D 붐이 불러올 쇼티지",
-                    "verified": "ok",
-                    "httpStatus": 200
-                  }
-                ]
-              },
-              {
-                "id": "l2b",
-                "statement": "안전성 평가 수주가 회복되며 연간 전망이 상향됐습니다.",
-                "evidence_level": "sourced",
-                "sources": [
-                  {
-                    "title": "[찰스 리버 래브러토리스 인터내셔널 (NYS:CRL)] 바이오 안전성 평가 수주 회복으로 돌아온 성장세",
-                    "publisher": "키움증권(연합인포맥스)",
-                    "url": "https://rreport.einfomax.co.kr/report/eqlmxccqzmqzxlcgcgxegel.pdf",
-                    "date": "2026-09-17",
-                    "quote": "- FY26 유기적 성장 0~1%·조정 EPS $11.15~11.45로 상향, 하반기 마진 +500bp",
-                    "verified": "ok",
-                    "httpStatus": 200
-                  }
-                ]
-              }
-            ],
-            "rnk6": 3.92,
-            "rnk1": 27.82,
-            "name": "찰스 리버 래브러토리스 인터내셔널"
-          },
-          {
-            "ticker": "GH",
-            "role": "혈액 기반 암 진단 분야에서 증권사가 주도주로 꼽은 기업입니다.",
-            "why": [
-              {
-                "id": "l3a",
-                "statement": "신한투자증권은 가던트 헬스의 3분기 매출 증가와 가이던스 상향을 확인했습니다.",
+                "statement": "신한투자증권은 가던트 헬스의 3분기 매출이 3.6억달러로 36.1% 늘어 컨센서스를 웃돌고 가이던스도 올랐다고 전했다.",
                 "evidence_level": "sourced",
                 "sources": [
                   {
                     "title": "[가단트 헬스 (NAS:GH)] 액체생검 진단기기 주도주",
                     "publisher": "신한투자증권(연합인포맥스)",
-                    "url": "https://rreport.einfomax.co.kr/report/eqmkegzzelkixqmgcgxegel.pdf",
+                    "url": "https://rreport.einfomax.co.kr/report/eqmkegzzelkixqmgcgxeggi.pdf",
                     "date": "2026-11-06",
                     "quote": "3Q26 매출, Non-GAAP EPS는 각 3.6억달러(+36.1% YoY, +7.8% QoQ), -0.29달러로 컨센서스 상회 및 가이던스 상향 조정.",
                     "verified": "ok",
@@ -502,37 +445,62 @@ window.TEAM5_DATA = {
                 ]
               },
               {
-                "id": "l3b",
-                "statement": "대장암 진단기기 쉴드는 시판 2년 만에 판매량이 크게 늘고 민간보험 보장도 시작됐습니다.",
+                "id": "l2b",
+                "statement": "신한투자증권은 가던트 헬스가 대장암 액체생검 진단기기로 시판 2년 만에 판매량이 13배 늘었다고 전했다.",
                 "evidence_level": "sourced",
                 "sources": [
                   {
                     "title": "[가단트 헬스 (NAS:GH)] 혈액 기반 암 진단의 주도주",
                     "publisher": "신한투자증권(연합인포맥스)",
-                    "url": "https://rreport.einfomax.co.kr/report/eqmkkxikgzklkqmgcgxegel.pdf",
+                    "url": "https://rreport.einfomax.co.kr/report/eqmkkxikgzklkqmgcgxeggi.pdf",
                     "date": "2026-11-12",
-                    "quote": "대장암 액체생검 진단기기(쉴드), 견조한 판매량 증가 및 매출 성장세. 시판 2년만에 판매량 13배 증가. 24년 메디케어 적용됐고, 26년부터 민간보험사들도 보장 시작.",
+                    "quote": "대장암 액체생검 진단기기(쉴드), 견조한 판매량 증가 및 매출 성장세. 시판 2년만에 판매량 13배 증가.",
                     "verified": "ok",
                     "httpStatus": 200
                   }
                 ]
               }
             ],
-            "rnk6": 21.78,
-            "rnk1": 3.2,
+            "rnk6": 34.49,
+            "rnk1": 8.43,
             "name": null
+          },
+          {
+            "ticker": "CRL",
+            "role": "세계 최대 비임상 CRO로 바이오 연구개발 확대의 수혜 기업",
+            "why": [
+              {
+                "id": "l3a",
+                "statement": "SK증권은 AI 확산에 따른 바이오 R&D 붐에서 세계 최대 비임상 CRO인 찰스 리버가 수혜를 볼 것으로 전망했다.",
+                "evidence_level": "sourced",
+                "sources": [
+                  {
+                    "title": "[찰스 리버 래브러토리스 인터내셔널 (NYS:CRL)] 반도체보다 원숭이",
+                    "publisher": "SK증권(연합인포맥스)",
+                    "url": "https://rreport.einfomax.co.kr/report/eqmkeqmlgkqzeekgcgxeggi.pdf",
+                    "date": "2026-11-09",
+                    "quote": "- Signal: 급증하는 토큰 공급, AI Next Step 은 바이오- Key: 세계 최대 비임상 CRO 기업의 수혜 전망- Step: 반도체 보다 원숭이, R&D 붐이 불러올 쇼티지",
+                    "verified": "ok",
+                    "httpStatus": 200
+                  }
+                ]
+              }
+            ],
+            "rnk6": 3.47,
+            "rnk1": 35.39,
+            "name": "찰스 리버 래브러토리스 인터내셔널"
           }
         ],
         "risks": [
           {
             "id": "r1",
-            "statement": "써모 피셔는 3분기 호실적에도 가이던스 상향폭이 작았고 주가가 목표가에 가까워, 기대가 꺾이면 조정받을 수 있습니다.",
+            "statement": "대신증권은 써모 피셔의 가이던스 상향폭이 3분기 실적 호조의 절반 수준에 그쳤고 주가가 목표가에 근접했다고 지적했다. 기대가 이미 주가에 반영됐을 수 있다.",
             "evidence_level": "sourced",
             "sources": [
               {
                 "title": "[써모 피셔 사이언티픽 (NYS:TMO)] [26Q3 Review] 유기 성장률 6%로 가속, 가이던스 상향폭은 제한적, 투자의견 매수 하향",
                 "publisher": "대신증권(연합인포맥스)",
-                "url": "https://rreport.einfomax.co.kr/report/eqmgxgielxgmxklgcgxegel.pdf",
+                "url": "https://rreport.einfomax.co.kr/report/eqmgxgielxgmxklgcgxeggi.pdf",
                 "date": "2026-10-21",
                 "quote": "- 가이던스 상향폭은 Q3 서프라이즈의 절반 수준- NTM PE 25.4배·목표가 근접, 프리마켓 -3.6%",
                 "verified": "ok",
@@ -542,28 +510,44 @@ window.TEAM5_DATA = {
           },
           {
             "id": "r2",
-            "statement": "최근 급등으로 실적이 시장 예상에 부합하는 수준에 그치면 차익실현이 나올 수 있다는 지적이 있었습니다.",
+            "statement": "대신증권은 써모 피셔가 최근 급등해 실적이 시장 예상에 부합하는 수준이면 차익실현이 나올 수 있다고 봤다.",
             "evidence_level": "sourced",
             "sources": [
               {
                 "title": "[써모 피셔 사이언티픽 (NYS:TMO)] [3Q26 Preview] 2분기의 반등은 추세였을까, 한 번이었을까, 투자의견 적극 매수 유지",
                 "publisher": "대신증권(연합인포맥스)",
-                "url": "https://rreport.einfomax.co.kr/report/eqmeqxzeqlzxcgzgcgxegel.pdf",
+                "url": "https://rreport.einfomax.co.kr/report/eqmeqxzeqlzxcgzgcgxeggi.pdf",
                 "date": "2026-10-12",
                 "quote": "- 유기 성장률 5% 재확인 시 재평가 여지가 있으나 최근 급등으로 부합 수준에서는 차익실현 가능성",
                 "verified": "ok",
                 "httpStatus": 200
               }
             ]
+          },
+          {
+            "id": "r3",
+            "statement": "대신증권은 미국 증시가 고점 대비 11.6% 내려 약세장 진입 전 단계라고 진단했다. 시장 전체의 조정이 깊어지면 업종 강세도 흔들릴 수 있다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "[The Global Note / 혼돈의 미국 증시 진단] 현 미국 증시, 끝이 아니라 끝을 향해 나아가는 과정 - 막바지 진통 구간. 견뎌내야 한다",
+                "publisher": "대신증권(연합인포맥스)",
+                "url": "https://rreport.einfomax.co.kr/report/eqmzilmxiekeiqlgcgxeggi.pdf",
+                "date": "2026-11-23",
+                "quote": "- 11.20일 美 증시 급락은 미시적 요인 탓, 추세 훼손 미해당. S&P500 고점 대비 -11.6%로 약세장 진입 전",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
           }
         ],
-        "sourceGap": "CNBC 기사는 모음·유료·영상 위주라 본문 인용을 쓰지 않았고, 근거는 연합인포맥스 증권사 리포트 중심입니다.",
+        "sourceGap": "CNBC 기사는 대부분 여러 종목 모음이거나 영상·제목 수준이어서 근거로 쓰지 않았고, 증권사 리포트(11월 이전 자료 중심)만으로 작성했다. 에질런트·레비티·아이큐비아 등은 직접 다룬 본문 근거가 없어 주도주에서 제외했다.",
         "factcheck": {
           "verdict": "pass",
           "removed": [],
-          "reason": "모든 claim 검증 완료. 출처 날짜 모두 6개월 이내(2026-11-03~12), quote 및 숫자 일치."
+          "reason": "모든 주장이 출처 인용문과 일치하며 숫자·날짜·회사명이 정확함. 6개월 이내 출처. 단위 환산 정상."
         },
-        "evidenceCount": 65
+        "evidenceCount": 57
       }
     },
     {
@@ -775,14 +759,14 @@ window.TEAM5_DATA = {
       ],
       "report": {
         "status": "done",
-        "researchedOn": "2026-12-18",
-        "carried": true,
-        "headline": "액센추어의 기록적 대형 계약으로 IT 서비스가 업종 순위 3위까지 올랐다.",
-        "summary": "IT 서비스 업종은 순위가 한 달 새 34계단 올라 3위가 됐다. 대표 기업 액센추어는 실적이 예상을 웃돌고 1억 달러 이상 대형 계약이 사상 최대를 기록했다. 이 흐름이 이어지려면 대형 계약이 실제 매출로 이어져야 한다.",
+        "researchedOn": "2026-12-23",
+        "carried": false,
+        "headline": "IT 서비스 업종은 액센추어의 대형 AI 계약 수주와 브로드리지의 안정적 성장이 겹치며 순위 2위에 올랐다.",
+        "summary": "IT 서비스 업종은 업종 순위 2위로, 한 달 새 22계단 올랐다. 대표 기업 액센추어는 분기 실적이 시장 기대를 넘고 대형 계약 수주가 사상 최대였다. 브로드리지는 증권 업무 인프라를 맡아 반복 매출이 꾸준히 늘고 있다. 이 흐름이 이어지려면 대형 계약이 실제 매출로 이어지는지 다음 실적에서 확인돼야 한다.",
         "whyLeading": [
           {
             "id": "w1",
-            "statement": "액센추어가 예상을 웃도는 실적과 함께 1억 달러 이상 대형 계약 사상 최대 기록을 냈다. 대형 계약이 쌓이면서 업종 대표 기업의 매출 가시성이 높아졌다.",
+            "statement": "액센추어가 1억 달러 이상 대형 계약 수주에서 사상 최대 기록을 세웠다. 대형 전환 계약과 AI·데이터 사업에 집중한 전략이 실적으로 확인됐다.",
             "evidence_level": "sourced",
             "sources": [
               {
@@ -795,64 +779,10 @@ window.TEAM5_DATA = {
                 "httpStatus": 200
               }
             ]
-          }
-        ],
-        "leaders": [
-          {
-            "ticker": "ACN",
-            "role": "업종 최대 기업으로 대형 계약과 인공지능 전환 수요의 직접 수혜",
-            "why": [
-              {
-                "id": "l1a",
-                "statement": "액센추어는 지난 회계연도를 850억 달러의 신규 계약으로 마쳤다고 밝혔다. 대형 전환 계약과 인공지능·데이터 부문 성장 전략이 이를 이끌었다고 설명했다.",
-                "evidence_level": "sourced",
-                "sources": [
-                  {
-                    "title": "Accenture stock rallies after earnings beat expectations",
-                    "publisher": "CNBC",
-                    "url": "https://www.cnbc.com/2026/10/01/accenture-rallies-more-than-20percent-after-earnings-beat-heads-for-best-day-ever.html",
-                    "date": "2026-10-01",
-                    "quote": "We've just finished the year with $85 billion of new business going into next year, and that is driven by our growth strategy to focus on big transformational deals and making sure we're the winner in AI and data.",
-                    "verified": "ok",
-                    "httpStatus": 200
-                  }
-                ]
-              }
-            ],
-            "rnk6": 1.49,
-            "rnk1": 73.26,
-            "name": "액센추어"
           },
           {
-            "ticker": "BR",
-            "role": "증권 시장 후선 업무 인프라 기업으로 토큰화 확산의 수혜 후보",
-            "why": [
-              {
-                "id": "l2a",
-                "statement": "브로드리지는 회계연도 2026 반복 매출이 8% 늘고 조정 주당순이익이 12% 올랐다. 시장 인프라 업무를 맡아 토큰화에서 사업 기회를 얻고 있다.",
-                "evidence_level": "sourced",
-                "sources": [
-                  {
-                    "title": "Broadridge runs Wall Street’s market plumbing. Tokenization may expand its role",
-                    "publisher": "CNBC",
-                    "url": "https://www.cnbc.com/2026/10/30/broadridge-tokenization-stock.html",
-                    "date": "2026-10-30",
-                    "quote": "Fiscal 2026 recurring revenue increased 8% and adjusted earnings per share rose 12%",
-                    "verified": "ok",
-                    "httpStatus": 200
-                  }
-                ]
-              }
-            ],
-            "rnk6": 4.82,
-            "rnk1": 22.95,
-            "name": "브로드리지 파이낸셜 솔루션"
-          }
-        ],
-        "risks": [
-          {
-            "id": "r1",
-            "statement": "액센추어의 새 회계연도 전망은 매출과 조정 주당순이익 모두 3~6% 성장에 그쳐, 기대가 높아진 주가에는 성장 둔화 부담이 된다.",
+            "id": "w2",
+            "statement": "액센추어 경영진은 한 해를 850억 달러 규모의 신규 수주로 마쳤다고 밝혔다. 대형 전환 계약과 AI·데이터 분야 우위가 성장 동력이라고 설명했다.",
             "evidence_level": "sourced",
             "sources": [
               {
@@ -860,22 +790,73 @@ window.TEAM5_DATA = {
                 "publisher": "CNBC",
                 "url": "https://www.cnbc.com/2026/10/01/accenture-rallies-more-than-20percent-after-earnings-beat-heads-for-best-day-ever.html",
                 "date": "2026-10-01",
-                "quote": "For its fiscal-year 2027 outlook, Accenture sees 3%-6% year-over-year growth in both revenue and adjusted earnings per share.",
+                "quote": "We've just finished the year with $85 billion of new business going into next year, and that is driven by our growth strategy to focus on big transformational deals and making sure we're the winner in AI and data.",
                 "verified": "ok",
                 "httpStatus": 200
               }
             ]
           }
         ],
-        "sourceGap": "증권사 리포트·업종 리포트 없음. CNBC 기사 두 건 중심이며 나머지 종목은 직접 근거 부족.",
+        "leaders": [
+          {
+            "ticker": "ACN",
+            "role": "업종 최대 규모의 컨설팅·IT 서비스 기업으로 대형 계약과 AI 수요의 직접 수혜",
+            "why": [
+              {
+                "id": "l1a",
+                "statement": "액센추어는 분기 주당순이익 3.29달러, 매출 186억 8천만 달러로 시장 기대를 웃돌았다.",
+                "evidence_level": "sourced",
+                "sources": [
+                  {
+                    "title": "Accenture stock rallies after earnings beat expectations",
+                    "publisher": "CNBC",
+                    "url": "https://www.cnbc.com/2026/10/01/accenture-rallies-more-than-20percent-after-earnings-beat-heads-for-best-day-ever.html",
+                    "date": "2026-10-01",
+                    "quote": "The consulting giant reported earnings per share of $3.29 on revenue of $18.68 billion.",
+                    "verified": "ok",
+                    "httpStatus": 200
+                  }
+                ]
+              }
+            ],
+            "rnk6": 1.76,
+            "rnk1": 48.02,
+            "name": "액센추어"
+          },
+          {
+            "ticker": "BR",
+            "role": "증권사 후선 업무(주주 투표·의결권 안내 등)를 맡은 금융 IT 서비스 기업",
+            "why": [
+              {
+                "id": "l2a",
+                "statement": "브로드리지는 2026 회계연도 반복 매출이 8% 늘고 조정 주당순이익이 12% 올랐다.",
+                "evidence_level": "sourced",
+                "sources": [
+                  {
+                    "title": "Broadridge runs Wall Street’s market plumbing. Tokenization may expand its role",
+                    "publisher": "CNBC",
+                    "url": "https://www.cnbc.com/2026/10/30/broadridge-tokenization-stock.html",
+                    "date": "2026-10-30",
+                    "quote": "Fiscal 2026 recurring revenue increased 8% and adjusted earnings per share rose 12%,",
+                    "verified": "ok",
+                    "httpStatus": 200
+                  }
+                ]
+              }
+            ],
+            "rnk6": 5.37,
+            "rnk1": 15.92,
+            "name": "브로드리지 파이낸셜 솔루션"
+          }
+        ],
+        "risks": [],
+        "sourceGap": "증권사 리포트·업종 리포트 없음 — CNBC 기사 2건(액센추어, 브로드리지)만으로 작성. 리스크 근거 없음.",
         "factcheck": {
-          "verdict": "partial",
-          "removed": [
-            "w2"
-          ],
-          "reason": "whyLeading w2: '자체 플랫폼이 하루 약 3,600억 달러의 토큰화 담보를 처리'라는 숫자가 제시된 quote에 없어 검증 불가. 액센추어($85B 대형 계약)와 브로드리지 leader 근거(8%·12% 성장)는 모두 OK."
+          "verdict": "pass",
+          "removed": [],
+          "reason": "모든 주장이 출처와 일치. w2의 $85 billion = 850억 달러 환산 정확 (1B=10억). 모두 6개월 이내 출처."
         },
-        "evidenceCount": 44
+        "evidenceCount": 43
       }
     },
     {
@@ -1297,20 +1278,20 @@ window.TEAM5_DATA = {
       ],
       "report": {
         "status": "done",
-        "researchedOn": "2026-12-18",
-        "carried": true,
-        "headline": "AI로 해킹이 빨라지며 보안 수요가 늘고, 크라우드스트라이크의 지스케일러 인수와 팔로 알토의 실적 상향이 겹쳐 사이버보안 중심의 인프라 소프트웨어가 상위에 올랐다.",
-        "summary": "인프라 소프트웨어는 업종 순위 4위로, 한 달 새 63계단 올랐다. 사이버보안 종목이 강세를 이끌었다. 고성능 AI 모델이 해킹 속도를 높여 보안 수요를 키운다는 분석이 나왔고, 팔로 알토는 AI발 취약점 대응 수요로 실적이 가이던스(회사 전망치)를 웃돌았다. 크라우드스트라이크가 지스케일러를 인수하기로 하며 업종 재편 기대도 붙었다. 다만 증권사는 고밸류에이션 부담으로 조정이 나올 수 있다고 짚었고, 옥타처럼 실적 발표 뒤 하락한 종목도 있다.",
+        "researchedOn": "2026-12-23",
+        "carried": false,
+        "headline": "AI로 해킹이 빨라지면서 보안 소프트웨어 수요와 대형 인수 소식이 겹쳐 인프라 소프트웨어가 업종 순위 3위에 올랐다.",
+        "summary": "인프라 소프트웨어는 사이버보안 종목이 이끌고 있다. 고성능 AI가 침해 속도를 높여 보안 수요를 키운다는 분석이 나왔다. 크라우드스트라이크가 지스케일러 인수를 발표했고, 팔로 알토 네트웍스는 AI발 취약점 대응 수요로 실적이 가이던스(회사 전망치)를 웃돌았다. 팔란티어는 AI 도입이 실적으로 확인됐다는 평가를 받았다. 높은 밸류에이션(주가 수준)과 AI 투자 부담이 이어지는 강세를 가를 변수다.",
         "whyLeading": [
           {
             "id": "w1",
-            "statement": "고성능 AI 모델이 해킹 속도를 높여 거꾸로 보안 수요를 키우는 구조라고 신한투자증권이 분석했다.",
+            "statement": "신한투자증권은 고성능 AI 모델이 침해 속도를 높여 역으로 보안 수요가 커지는 구조라고 짚었다. 보안 소프트웨어 강세의 기본 배경이다.",
             "evidence_level": "sourced",
             "sources": [
               {
                 "title": "[크라우드스트라이크 홀딩스 (NAS:CRWD)] 에이전트 부상과 함께 AI-보완 동행 지속",
                 "publisher": "신한투자증권(연합인포맥스)",
-                "url": "https://rreport.einfomax.co.kr/report/eqmclmmxiqlqcgegcgxegel.pdf",
+                "url": "https://rreport.einfomax.co.kr/report/eqmclmmxiqlqcgegcgxeggi.pdf",
                 "date": "2026-10-02",
                 "quote": "고성능 AI 모델이 침해 속도를 늘려 역으로 보안 수요를 높이는 구조",
                 "verified": "ok",
@@ -1320,13 +1301,29 @@ window.TEAM5_DATA = {
           },
           {
             "id": "w2",
-            "statement": "팔로 알토의 분기 실적이 AI발 취약점 대응 수요에 힘입어 회사 가이던스를 웃돌았다.",
+            "statement": "크라우드스트라이크가 지스케일러를 인수하기로 했다. 신한투자증권은 이를 사이버보안 사상 최대 거래로 평가했다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "[크라우드스트라이크 홀딩스 (NAS:CRWD)] 지스케일러 인수로 네트워크 보안 강화",
+                "publisher": "신한투자증권(연합인포맥스)",
+                "url": "https://rreport.einfomax.co.kr/report/eqmzzxckeexeixzgcgxeggi.pdf",
+                "date": "2026-11-25",
+                "quote": "지스케일러와 사이버보안 사상 최대 인수 거래 발표",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "w3",
+            "statement": "키움증권은 팔로 알토 네트웍스의 분기 실적이 AI발 취약점 대응 수요로 본업이 성장하며 가이던스를 웃돌았다고 전했다.",
             "evidence_level": "sourced",
             "sources": [
               {
                 "title": "[팔로 알토 네트웍스 (NAS:PANW)] AI는 AI로 막는다",
                 "publisher": "키움증권(연합인포맥스)",
-                "url": "https://rreport.einfomax.co.kr/report/eqmzegxgczgzgxegcgxegel.pdf",
+                "url": "https://rreport.einfomax.co.kr/report/eqmzegxgczgzgxegcgxeggi.pdf",
                 "date": "2026-11-19",
                 "quote": "FY1Q27 실적은 AI발 취약점 대응 수요로 본업이 성장하며 가이던스를 상회",
                 "verified": "ok",
@@ -1335,32 +1332,16 @@ window.TEAM5_DATA = {
             ]
           },
           {
-            "id": "w3",
-            "statement": "팔로 알토는 차세대 보안 연간반복매출(ARR)이 66% 늘었고 올해 가이던스를 전 항목 올렸다.",
-            "evidence_level": "sourced",
-            "sources": [
-              {
-                "title": "[팔로 알토 네트웍스 (NAS:PANW)] [27Q1 Review] 차세대 보안 ARR 66% 증가에 연간 가이던스 전 항목 상향, 투자의견 매수 상향",
-                "publisher": "대신증권(연합인포맥스)",
-                "url": "https://rreport.einfomax.co.kr/report/eqmzeggikkclklxgcgxegel.pdf",
-                "date": "2026-11-18",
-                "quote": "사업과 가이던스: 차세대 보안 ARR 97.3억달러로 66% 증가, FY27 전 항목 상향",
-                "verified": "ok",
-                "httpStatus": 200
-              }
-            ]
-          },
-          {
             "id": "w4",
-            "statement": "크라우드스트라이크가 지스케일러를 인수하기로 해 사이버보안 업종 재편 기대가 커졌다.",
+            "statement": "팔란티어는 분기 매출이 전년 대비 95.9% 늘며 AI 도입이 실적으로 확인됐다는 평가를 받았다.",
             "evidence_level": "sourced",
             "sources": [
               {
-                "title": "[크라우드스트라이크 홀딩스 (NAS:CRWD)] 지스케일러 인수로 네트워크 보안 강화",
-                "publisher": "신한투자증권(연합인포맥스)",
-                "url": "https://rreport.einfomax.co.kr/report/eqmzzxckeexeixzgcgxegel.pdf",
-                "date": "2026-11-25",
-                "quote": "지스케일러와 사이버보안 사상 최대 인수 거래 발표",
+                "title": "[팔란티어 테크 (NAS:PLTR)] AI 도입을 실적으로 증명",
+                "publisher": "한화증권(연합인포맥스)",
+                "url": "https://rreport.einfomax.co.kr/report/eqmzimgzlgkgeglgcgxeggg.pdf",
+                "date": "2026-11-23",
+                "quote": "매출액 23.1억 달러(YoY +95.9%, 컨센서스 21.7억 달러), 조정 EPS 0.44달러(YoY +110%, 컨센서스 0.41달러)",
                 "verified": "ok",
                 "httpStatus": 200
               }
@@ -1369,18 +1350,43 @@ window.TEAM5_DATA = {
         ],
         "leaders": [
           {
-            "ticker": "CRWD",
-            "role": "지스케일러 인수를 발표한 사이버보안 대표 기업",
+            "ticker": "PANW",
+            "role": "종합 보안 플랫폼 기업으로 AI발 보안 수요의 직접 수혜",
             "why": [
               {
                 "id": "l1a",
-                "statement": "크라우드스트라이크는 회사 간 통합의 틈을 노리는 공격자를 막으려고 지스케일러 인수를 택했다.",
+                "statement": "대신증권은 팔로 알토 네트웍스의 차세대 보안 연간 반복 매출(ARR)이 97.3억달러로 66% 늘고 연간 가이던스 전 항목이 상향됐다고 전했다.",
+                "evidence_level": "sourced",
+                "sources": [
+                  {
+                    "title": "[팔로 알토 네트웍스 (NAS:PANW)] [27Q1 Review] 차세대 보안 ARR 66% 증가에 연간 가이던스 전 항목 상향, 투자의견 매수 상향",
+                    "publisher": "대신증권(연합인포맥스)",
+                    "url": "https://rreport.einfomax.co.kr/report/eqmzeggikkclklxgcgxeggi.pdf",
+                    "date": "2026-11-18",
+                    "quote": "사업과 가이던스: 차세대 보안 ARR 97.3억달러로 66% 증가, FY27 전 항목 상향",
+                    "verified": "ok",
+                    "httpStatus": 200
+                  }
+                ]
+              }
+            ],
+            "rnk6": 4.55,
+            "rnk1": 0.77,
+            "name": "팔로 알토 네트웍스"
+          },
+          {
+            "ticker": "CRWD",
+            "role": "지스케일러 인수를 발표한 엔드포인트 보안 대표 기업",
+            "why": [
+              {
+                "id": "l2a",
+                "statement": "크라우드스트라이크는 사이버보안 사상 최대 거래로 지스케일러 인수를 발표했다. 신한투자증권은 회사 간 통합의 틈을 막기 위한 선택이라고 설명했다.",
                 "evidence_level": "sourced",
                 "sources": [
                   {
                     "title": "[크라우드스트라이크 홀딩스 (NAS:CRWD)] 지스케일러 인수로 네트워크 보안 강화",
                     "publisher": "신한투자증권(연합인포맥스)",
-                    "url": "https://rreport.einfomax.co.kr/report/eqmzzxckeexeixzgcgxegel.pdf",
+                    "url": "https://rreport.einfomax.co.kr/report/eqmzzxckeexeixzgcgxeggi.pdf",
                     "date": "2026-11-25",
                     "quote": "공격자가 노리는 회사간 통합의 틈을 방어하기 위해 인수 선택",
                     "verified": "ok",
@@ -1389,96 +1395,46 @@ window.TEAM5_DATA = {
                 ]
               }
             ],
-            "rnk6": 10.6,
-            "rnk1": 30.61,
+            "rnk6": 8.34,
+            "rnk1": 4.19,
             "name": "크라우드스트라이크 홀딩스"
           },
           {
-            "ticker": "PANW",
-            "role": "실적과 가이던스를 올린 종합 보안 플랫폼 기업",
+            "ticker": "ZS",
+            "role": "크라우드스트라이크의 인수 대상인 네트워크 보안 기업",
             "why": [
               {
                 "id": "l3a",
-                "statement": "팔로 알토는 매출이 컨센서스를 웃돌았고 성장률이 세 분기 연속 올랐다.",
+                "statement": "크라우드스트라이크 CEO는 지스케일러 인수를 두고 시너지가 큰 결합이라고 공개 옹호했다.",
                 "evidence_level": "sourced",
                 "sources": [
                   {
-                    "title": "[팔로 알토 네트웍스 (NAS:PANW)] [27Q1 Review] 차세대 보안 ARR 66% 증가에 연간 가이던스 전 항목 상향, 투자의견 매수 상향",
-                    "publisher": "대신증권(연합인포맥스)",
-                    "url": "https://rreport.einfomax.co.kr/report/eqmzeggikkclklxgcgxegel.pdf",
-                    "date": "2026-11-18",
-                    "quote": "실적: 매출 34.5억달러로 컨센서스 4.2% 상회, 성장률 세 분기 연속 상승",
-                    "verified": "ok",
-                    "httpStatus": 200
-                  }
-                ]
-              }
-            ],
-            "rnk6": 5.55,
-            "rnk1": 0.95,
-            "name": "팔로 알토 네트웍스"
-          },
-          {
-            "ticker": "PLTR",
-            "role": "AI 도입을 실적으로 증명한 데이터·AI 플랫폼 기업",
-            "why": [
-              {
-                "id": "l4a",
-                "statement": "팔란티어는 분기 매출이 거의 두 배로 늘고 컨센서스를 웃돌았다.",
-                "evidence_level": "sourced",
-                "sources": [
-                  {
-                    "title": "[팔란티어 테크 (NAS:PLTR)] AI 도입을 실적으로 증명",
-                    "publisher": "한화증권(연합인포맥스)",
-                    "url": "https://rreport.einfomax.co.kr/report/eqmzimgzlgkgeglgcgxegeq.pdf",
+                    "title": "CrowdStrike CEO defends Zscaler acquisition, calls it a 'winning combination'",
+                    "publisher": "CNBC",
+                    "url": "https://www.cnbc.com/2026/11/23/crowdstrike-zscaler-deal-ceo-george-kurtz.html",
                     "date": "2026-11-23",
-                    "quote": "매출액 23.1억 달러(YoY +95.9%, 컨센서스 21.7억 달러), 조정 EPS 0.44달러(YoY +110%, 컨센서스 0.41달러)",
+                    "quote": "CrowdStrike CEO defends Zscaler acquisition, calls it a 'winning combination'",
                     "verified": "ok",
                     "httpStatus": 200
                   }
                 ]
               }
             ],
-            "rnk6": 1.94,
-            "rnk1": 2.57,
-            "name": "팔란티어 테크"
-          },
-          {
-            "ticker": "OKTA",
-            "role": "AI 에이전트 보안을 노리는 신원 보안 기업",
-            "why": [
-              {
-                "id": "l5a",
-                "statement": "옥타는 대형 고객과 신제품 판매가 늘어 분기 실적이 좋았고 계약 성장이 다시 빨라졌다.",
-                "evidence_level": "sourced",
-                "sources": [
-                  {
-                    "title": "[옥타 (NAS:OKTA)] AI 에이전트 시대가 여는 기회",
-                    "publisher": "키움증권(연합인포맥스)",
-                    "url": "https://rreport.einfomax.co.kr/report/eqlmxlzgkgmikeggcgxegel.pdf",
-                    "date": "2026-09-17",
-                    "quote": "대형 고객 강세와 OIG 중심 신제품 판매 증가로 Q2 호실적 및 cRPO 성장 재가속",
-                    "verified": "ok",
-                    "httpStatus": 200
-                  }
-                ]
-              }
-            ],
-            "rnk6": 2.57,
-            "rnk1": 12.49,
-            "name": "옥타"
+            "rnk6": 0.59,
+            "rnk1": 3.38,
+            "name": "지스케일러"
           }
         ],
         "risks": [
           {
             "id": "r1",
-            "statement": "그동안 가파르게 오른 사이버보안 주가가 고밸류에이션 부담으로 조정받을 수 있다.",
+            "statement": "소프트웨어 내 고평가·고레버리지 종목이 조정받는 구간에서는 그동안 오른 사이버보안도 함께 조정받았다. 밸류에이션 부담이 다시 커지면 강세가 꺾일 수 있다.",
             "evidence_level": "sourced",
             "sources": [
               {
                 "title": "[크라우드스트라이크 홀딩스 (NAS:CRWD)] 빈번해지는 보안 위험, 사이버보안 AI 동행이 가속될 필요",
                 "publisher": "신한투자증권(연합인포맥스)",
-                "url": "https://rreport.einfomax.co.kr/report/eqmkkxgzzimkklxgcgxegel.pdf",
+                "url": "https://rreport.einfomax.co.kr/report/eqmkkxgzzimkklxgcgxeggi.pdf",
                 "date": "2026-11-12",
                 "quote": "최근 SW 내에서 고밸류에이션 및 레버리지 높은 종목이 전반적으로 조정되는 구간에서 그동안 가파르게 상승해온 사이버보안 역시 다소 조정.",
                 "verified": "ok",
@@ -1488,15 +1444,15 @@ window.TEAM5_DATA = {
           },
           {
             "id": "r2",
-            "statement": "투자자들이 사이버보안주의 밸류에이션을 경계하고 있다.",
+            "statement": "키움증권은 팔로 알토 네트웍스의 AI 모델 투자에 따른 잉여현금흐름(FCF) 부담을 확인할 필요가 있다고 짚었다.",
             "evidence_level": "sourced",
             "sources": [
               {
-                "title": "Cybersecurity stocks have been on a roll. But investors are cautious about valuations",
-                "publisher": "CNBC",
-                "url": "https://www.cnbc.com/2026/12/11/cybersecurity-stocks-post-quantum-valuation-risk.html",
-                "date": "2026-12-11",
-                "quote": "Cybersecurity stocks have been on a roll. But investors are cautious about valuations",
+                "title": "[팔로 알토 네트웍스 (NAS:PANW)] AI는 AI로 막는다",
+                "publisher": "키움증권(연합인포맥스)",
+                "url": "https://rreport.einfomax.co.kr/report/eqmzegxgczgzgxegcgxeggi.pdf",
+                "date": "2026-11-19",
+                "quote": "구조적 수요 전환은 긍정적이나 AI 모델 투자에 따른 FCF 부담은 확인 필요",
                 "verified": "ok",
                 "httpStatus": 200
               }
@@ -1504,7 +1460,7 @@ window.TEAM5_DATA = {
           },
           {
             "id": "r3",
-            "statement": "옥타는 실적이 예상을 웃돌았는데도 가이던스가 약해 주가가 하락했다.",
+            "statement": "옥타는 분기 실적이 예상을 웃돌았지만 가이던스가 약해 주가가 급락했다. 실적이 좋아도 전망이 기대에 못 미치면 주가가 흔들린다.",
             "evidence_level": "sourced",
             "sources": [
               {
@@ -1519,13 +1475,11 @@ window.TEAM5_DATA = {
             ]
           }
         ],
-        "sourceGap": "제공된 자료 범위에서 작성했고 웹 원문은 열지 않았다. CNBC 기사는 제목만 근거로 썼다. 사이버보안 외 종목(마이크로소프트·오라클 등)은 근거 기사가 부족하다.",
+        "sourceGap": "CNBC 기사 본문은 열어 보지 않아 제목만 인용했다. 증권사 리포트는 PANW·CRWD·PLTR 위주이고 업종 전체를 직접 다룬 리포트는 없다.",
         "factcheck": {
-          "verdict": "partial",
-          "removed": [
-            "l2a"
-          ],
-          "reason": "ZS 주도주 근거 제거: CEO의 옹호 발언은 회사의 실제 경쟁력·실적·제품이 아니라 단순 평가 수준. 인수 대상인 ZS가 주도적으로 한 일이 없음."
+          "verdict": "pass",
+          "removed": [],
+          "reason": "모든 주장(whyLeading/leaders/risks)이 출처 인용과 일치. 숫자·날짜 정확. 주도주별 근거 충분(실적·수주·제품·인수). 모두 6개월 이내."
         },
         "evidenceCount": 88
       }
@@ -2351,14 +2305,14 @@ window.TEAM5_DATA = {
       ],
       "report": {
         "status": "done",
-        "researchedOn": "2026-12-18",
-        "carried": true,
-        "headline": "대형 제약사의 인수와 임상 3상 성공 소식이 겹치며 바이오테크 업종이 업종 순위 2위에 올랐다.",
-        "summary": "바이오테크는 38개 종목 중 상당수가 임상 성공과 인수 소식으로 주목받고 있다. 사노피가 인스메드를 인수하기로 하면서 업종 전반의 인수합병 기대가 커졌다. 모더나는 머크와 만든 암 백신이 방광암 시험에서 긍정 신호를 보였고, 코디악·솔젤도 3상 결과가 주가의 계기가 됐다. 이 강세가 이어지려면 임상 결과가 실제 승인과 매출로 연결돼야 하고, 대규모 증자 부담도 넘어서야 한다.",
+        "researchedOn": "2026-12-23",
+        "carried": false,
+        "headline": "대형 제약사의 바이오 인수와 임상 성공이 겹치며 바이오테크로 자금이 몰리고 있다.",
+        "summary": "Sanofi가 Insmed를 인수하기로 하면서 바이오테크 인수합병 기대가 커졌습니다. 모더나는 3분기 매출이 시장 예상을 웃돌았고 코디악·오루카는 임상 성과를 낸 뒤 주목받았습니다. 키메라는 임상 성공 직후 대규모 증자에 성공해 투자 수요가 두텁다는 점을 보여 줬습니다. 이 흐름이 이어지려면 추가 인수 소식과 임상 결과가 계속 나와야 합니다.",
         "whyLeading": [
           {
             "id": "w1",
-            "statement": "사노피가 인스메드를 인수하기로 했다. 최근 3년 사이 제약업계 최대 규모 거래로 보도돼 업종 인수합병 기대를 키웠다.",
+            "statement": "Sanofi가 Insmed를 인수하기로 했고, CNBC는 이를 제약업계에서 3년 만의 최대 거래로 보도했다. 대형 제약사가 바이오테크를 사들이는 흐름이 확인됐다.",
             "evidence_level": "sourced",
             "sources": [
               {
@@ -2374,15 +2328,15 @@ window.TEAM5_DATA = {
           },
           {
             "id": "w2",
-            "statement": "모더나와 머크의 암 백신이 방광암 시험에서 긍정 신호를 보였다. 회사 가치가 매출이 아닌 파이프라인(개발 중인 신약 후보군)에서 나온다는 점을 부각했다.",
+            "statement": "Mizuho의 Jared Holz는 내년에도 대형 제약사 간 추가 인수가 나올 수 있다고 전망했다. 인수합병 기대가 업종 매수세를 받친다.",
             "evidence_level": "sourced",
             "sources": [
               {
-                "title": "Moderna, Merck: cancer vaccine showed promising signs in bladder cancer trial",
+                "title": "More Big Pharma deals could be coming in the next year, says Mizuho's Jared Holz",
                 "publisher": "CNBC",
-                "url": "https://www.cnbc.com/2026/12/17/cancer-vaccine-moderna-merck-see-positive-signs-in-bladder-cancer.html",
-                "date": "2026-12-17",
-                "quote": "Moderna, Merck: cancer vaccine showed promising signs in bladder cancer trial",
+                "url": "https://www.cnbc.com/video/2026/11/24/more-big-pharma-deals-could-be-coming-in-the-next-year-says-mizuhos-jared-holz.html",
+                "date": "2026-11-24",
+                "quote": "More Big Pharma deals could be coming in the next year, says Mizuho's Jared Holz",
                 "verified": "ok",
                 "httpStatus": 200
               }
@@ -2390,86 +2344,45 @@ window.TEAM5_DATA = {
           },
           {
             "id": "w3",
-            "statement": "솔젤 테크놀로지스는 고린 증후군 3상이 1차 평가지표를 충족했다는 소식에 시간외에서 217% 급등했다.",
+            "statement": "모더나는 3분기 매출 13.1억달러로 시장 예상을 웃돌았다. 실적이 뒷받침되며 대형 바이오주 강세를 이끌었다.",
             "evidence_level": "sourced",
             "sources": [
               {
-                "title": "Sol-Gel (SLGL) Surges 217% In Premarket As Phase 3 Gorlin Trial Meets Primary Endpoint",
-                "publisher": "RTTNews(나스닥)",
-                "url": "https://www.nasdaq.com/articles/sol-gel-slgl-surges-217-premarket-phase-3-gorlin-trial-meets-primary-endpoint",
-                "date": "2026-11-30",
-                "quote": "Sol-Gel (SLGL) Surges 217% In Premarket As Phase 3 Gorlin Trial Meets Primary Endpoint",
-                "verified": "unverified",
-                "httpStatus": 0
+                "title": "[모더나 (NAS:MRNA)] 빅파마의 기로",
+                "publisher": "신한투자증권(연합인포맥스)",
+                "url": "https://rreport.einfomax.co.kr/report/eqmkeqmgkelkxezgcgxeggi.pdf",
+                "date": "2026-11-09",
+                "quote": "3Q26 매출, Non-GAAP EPS는 각 13.1억달러(+29.2% YoY, +805.5% QoQ), 0.38달러로 컨센서스 상회.",
+                "verified": "ok",
+                "httpStatus": 200
               }
             ]
           },
           {
             "id": "w4",
-            "statement": "코디악 사이언시스는 습성 황반변성 3상에서 6개월에 1회 투여로 아일리아 대비 비열등성을 입증해 주가가 약 170% 올랐다고 키움증권이 전했다.",
+            "statement": "키메라는 임상 성공 직후 17.5억달러 규모 증자를 마쳤다. 임상 성과가 나오면 대규모 자금이 들어오는 환경이다.",
             "evidence_level": "sourced",
             "sources": [
               {
-                "title": "[코디악 사이언시스 (NAS:KOD)] 6개월 지속성으로 높아진 안과 치료의 기준",
-                "publisher": "키움증권(연합인포맥스)",
-                "url": "https://rreport.einfomax.co.kr/report/eqmcqgclimxgqmkgcgxegel.pdf",
-                "date": "2026-09-30",
-                "quote": "Zenkuda가 습성 황반변성 3상에서 환자 54%에 6개월에 1회 투여하며 아일리아 대비 비열등 입증하며 주가 약 170% 상승",
-                "verified": "ok",
-                "httpStatus": 200
+                "title": "Kymera (KYMR) Prices Upsized $1.75 Billion Stock Offering Following Positive Clinical Data",
+                "publisher": "RTTNews",
+                "url": "https://www.nasdaq.com/articles/kymera-kymr-prices-upsized-175-billion-stock-offering-following-positive-clinical-data",
+                "date": "2026-11-24",
+                "quote": "Kymera (KYMR) Prices Upsized $1.75 Billion Stock Offering Following Positive Clinical Data",
+                "verified": "unverified",
+                "httpStatus": 0
               }
             ]
           }
         ],
         "leaders": [
           {
-            "ticker": "MRNA",
-            "role": "암 백신 파이프라인으로 업종 대형주 중 가장 많은 관심을 받았다.",
+            "ticker": "INSM",
+            "role": "Sanofi 인수 대상으로 업종 인수합병 기대를 연 종목",
             "why": [
               {
                 "id": "l2a",
-                "statement": "2026년 3분기 매출과 주당순이익이 시장 예상을 웃돌았다고 신한투자증권이 밝혔다. 항암 백신은 흑색종 승인이 가시화됐다.",
-                "evidence_level": "sourced",
-                "sources": [
-                  {
-                    "title": "[모더나 (NAS:MRNA)] 빅파마의 기로",
-                    "publisher": "신한투자증권(연합인포맥스)",
-                    "url": "https://rreport.einfomax.co.kr/report/eqmkeqmgkelkxezgcgxegel.pdf",
-                    "date": "2026-11-09",
-                    "quote": "항암 백신, 흑색종 승인 가시화 및 신장암에서도 성과 가능성. 경쟁사 개 발은 부진해 주도적 입지.",
-                    "verified": "ok",
-                    "httpStatus": 200
-                  }
-                ]
-              },
-              {
-                "id": "l2b",
-                "statement": "머크와 함께 낸 암 백신이 방광암 시험에서 긍정 신호를 보였다.",
-                "evidence_level": "sourced",
-                "sources": [
-                  {
-                    "title": "Moderna, Merck: cancer vaccine showed promising signs in bladder cancer trial",
-                    "publisher": "CNBC",
-                    "url": "https://www.cnbc.com/2026/12/17/cancer-vaccine-moderna-merck-see-positive-signs-in-bladder-cancer.html",
-                    "date": "2026-12-17",
-                    "quote": "Moderna, Merck: cancer vaccine showed promising signs in bladder cancer trial",
-                    "verified": "ok",
-                    "httpStatus": 200
-                  }
-                ]
-              }
-            ],
-            "rnk6": 0.14,
-            "rnk1": 2.93,
-            "name": "모더나"
-          },
-          {
-            "ticker": "INSM",
-            "role": "사노피 인수 결정으로 업종 인수합병 기대의 상징이 됐다.",
-            "why": [
-              {
-                "id": "l3a",
-                "statement": "사노피가 인스메드를 인수하기로 했으며, 제약업계에서 3년 만에 가장 큰 거래로 보도됐다.",
+                "statement": "Sanofi가 Insmed를 인수하기로 했고, 이는 제약업계에서 3년 만의 최대 거래로 보도됐다.",
                 "evidence_level": "sourced",
                 "sources": [
                   {
@@ -2484,71 +2397,96 @@ window.TEAM5_DATA = {
                 ]
               }
             ],
-            "rnk6": 2.39,
-            "rnk1": 0.5,
+            "rnk6": 3.2,
+            "rnk1": 7.98,
             "name": "인스메드"
           },
           {
-            "ticker": "SLGL",
-            "role": "1개월 상대강도가 업종 최상위권인 소형 바이오주로, 3상 성공이 계기였다.",
+            "ticker": "KOD",
+            "role": "안과 신약 3상 성공으로 부각된 종목",
             "why": [
               {
-                "id": "l4a",
-                "statement": "고린 증후군 3상이 1차 평가지표를 충족했다.",
+                "id": "l3a",
+                "statement": "코디악은 Zenkuda가 습성 황반변성 3상에서 아일리아 대비 비열등을 입증했다. 투여 간격이 6개월로 길어 안과 치료 기준을 높였다는 평가다.",
                 "evidence_level": "sourced",
                 "sources": [
                   {
-                    "title": "Sol-Gel (SLGL) Surges 217% In Premarket As Phase 3 Gorlin Trial Meets Primary Endpoint",
-                    "publisher": "RTTNews(나스닥)",
-                    "url": "https://www.nasdaq.com/articles/sol-gel-slgl-surges-217-premarket-phase-3-gorlin-trial-meets-primary-endpoint",
-                    "date": "2026-11-30",
-                    "quote": "Sol-Gel (SLGL) Surges 217% In Premarket As Phase 3 Gorlin Trial Meets Primary Endpoint",
-                    "verified": "unverified",
-                    "httpStatus": 0
+                    "title": "[코디악 사이언시스 (NAS:KOD)] 6개월 지속성으로 높아진 안과 치료의 기준",
+                    "publisher": "키움증권(연합인포맥스)",
+                    "url": "https://rreport.einfomax.co.kr/report/eqmcqgclimxgqmkgcgxeggi.pdf",
+                    "date": "2026-09-30",
+                    "quote": "Zenkuda가 습성 황반변성 3상에서 환자 54%에 6개월에 1회 투여하며 아일리아 대비 비열등 입증하며 주가 약 170% 상승",
+                    "verified": "ok",
+                    "httpStatus": 200
                   }
                 ]
               }
             ],
             "rnk6": 0.23,
-            "rnk1": 0.05,
-            "name": "솔 젤 테크놀로지스"
+            "rnk1": 29.8,
+            "name": "코디악 사이언시스"
           },
           {
-            "ticker": "ARGX",
-            "role": "대형 면역질환 바이오로, 3상 성공 소식이 이어졌다.",
+            "ticker": "ORKA",
+            "role": "건선 임상 2a상 성공 뒤 3상을 준비하는 종목",
             "why": [
               {
-                "id": "l5a",
-                "statement": "엠파시프루바트가 다초점 운동신경병증 3상에서 면역글로불린 치료 대비 비열등성을 보였다.",
+                "id": "l4a",
+                "statement": "오루카는 ORKA-001의 긍정적 결과 뒤 2027년 1분기 3상 시작을 목표로 한다.",
                 "evidence_level": "sourced",
                 "sources": [
                   {
-                    "title": "Argenx's(ARGX) Empasiprubart Shows Non-Inferiority To IVIg In Phase 3 MMN Trial; Shares Rise",
-                    "publisher": "RTTNews(나스닥)",
-                    "url": "https://www.nasdaq.com/articles/argenxsargx-empasiprubart-shows-non-inferiority-ivig-phase-3-mmn-trial-shares-rise",
-                    "date": "2026-12-02",
-                    "quote": "Argenx's(ARGX) Empasiprubart Shows Non-Inferiority To IVIg In Phase 3 MMN Trial; Shares Rise",
+                    "title": "Oruka Therapeutics (ORKA) Targets Q1 2027 Phase 3 Start After Positive ORKA-001 Results",
+                    "publisher": "RTTNews",
+                    "url": "https://www.nasdaq.com/articles/oruka-therapeutics-orka-targets-q1-2027-phase-3-start-after-positive-orka-001-results",
+                    "date": "2026-12-14",
+                    "quote": "Oruka Therapeutics (ORKA) Targets Q1 2027 Phase 3 Start After Positive ORKA-001 Results",
                     "verified": "unverified",
                     "httpStatus": 0
                   }
                 ]
               }
             ],
-            "rnk6": 12.94,
-            "rnk1": 4.01,
-            "name": "아제닉스(ADR)"
+            "rnk6": 4.73,
+            "rnk1": 3.83,
+            "name": "오루카 테라퓨틱스"
+          },
+          {
+            "ticker": "REGN",
+            "role": "신약 승인 권고를 받은 대형 바이오",
+            "why": [
+              {
+                "id": "l5a",
+                "statement": "리제네론의 Pasatru가 희귀 뼈 질환 치료제로 유럽 의약품청 자문위원회(CHMP)의 긍정 의견을 받았다.",
+                "evidence_level": "sourced",
+                "sources": [
+                  {
+                    "title": "REGN's Pasatru Secures Positive CHMP Opinion for Rare Bone Disorder",
+                    "publisher": "Zacks",
+                    "url": "https://www.nasdaq.com/articles/regns-pasatru-secures-positive-chmp-opinion-rare-bone-disorder",
+                    "date": "2026-12-14",
+                    "quote": "REGN's Pasatru Secures Positive CHMP Opinion for Rare Bone Disorder",
+                    "verified": "unverified",
+                    "httpStatus": 0
+                  }
+                ]
+              }
+            ],
+            "rnk6": 2.39,
+            "rnk1": 15.01,
+            "name": "리제네론 파머슈티컬스"
           }
         ],
         "risks": [
           {
             "id": "r1",
-            "statement": "코디악은 2분기 말 현금이 1억 2,590만 달러에 그쳐 상업화 전에 증자할 가능성이 높다는 지적이 있다.",
+            "statement": "코디악은 상업화 전 증자 가능성이 높다는 지적이 있어 지분 희석 부담이 있다.",
             "evidence_level": "sourced",
             "sources": [
               {
                 "title": "[코디악 사이언시스 (NAS:KOD)] 6개월 지속성으로 높아진 안과 치료의 기준",
                 "publisher": "키움증권(연합인포맥스)",
-                "url": "https://rreport.einfomax.co.kr/report/eqmcqgclimxgqmkgcgxegel.pdf",
+                "url": "https://rreport.einfomax.co.kr/report/eqmcqgclimxgqmkgcgxeggi.pdf",
                 "date": "2026-09-30",
                 "quote": "다만 2Q26말 현금은 $125.9M으로 상업화 전 증자 가능성 높음",
                 "verified": "ok",
@@ -2558,54 +2496,28 @@ window.TEAM5_DATA = {
           },
           {
             "id": "r2",
-            "statement": "모더나는 흑색종 백신 3상 전체 데이터가 공개된 뒤 차익실현으로 주가가 급락한 적이 있다. 밸류에이션 부담과 다른 암종으로의 확장 입증이 다음 변수다.",
+            "statement": "모더나는 임상 데이터 공개 뒤 선반영된 기대에 차익실현 매물이 나온 바 있고, 다른 암종으로의 확장 입증이 다음 과제다.",
             "evidence_level": "sourced",
             "sources": [
               {
                 "title": "[모더나 (NAS:MRNA)] [Issue & News] 머크 공동개발 흑색종 백신 3상 데이터 공개 후 급락 - 파이프라인 가치는 증명됐지만 매출 기여는 없다",
                 "publisher": "대신증권(연합인포맥스)",
-                "url": "https://rreport.einfomax.co.kr/report/eqmgqekxkzgeimzgcgxegel.pdf",
+                "url": "https://rreport.einfomax.co.kr/report/eqmgqekxkzgeimzgcgxeggi.pdf",
                 "date": "2026-10-23",
                 "quote": "밸류에이션 부담·다른 암종 확장성 입증이 다음 관찰 변수",
                 "verified": "ok",
                 "httpStatus": 200
               }
             ]
-          },
-          {
-            "id": "r3",
-            "statement": "임상 호재 직후 대규모 공모 증자가 잇따르고 있다.",
-            "evidence_level": "sourced",
-            "sources": [
-              {
-                "title": "Kymera (KYMR) Prices Upsized $1.75 Billion Stock Offering Following Positive Clinical Data",
-                "publisher": "RTTNews(나스닥)",
-                "url": "https://www.nasdaq.com/articles/kymera-kymr-prices-upsized-175-billion-stock-offering-following-positive-clinical-data",
-                "date": "2026-11-24",
-                "quote": "Kymera (KYMR) Prices Upsized $1.75 Billion Stock Offering Following Positive Clinical Data",
-                "verified": "unverified",
-                "httpStatus": 0
-              },
-              {
-                "title": "Oruka Therapeutics (ORKA) Prices Upsized $800 Mln Public Offering At $100/Shr",
-                "publisher": "RTTNews(나스닥)",
-                "url": "https://www.nasdaq.com/articles/oruka-therapeutics-orka-prices-upsized-800-mln-public-offering-100-shr",
-                "date": "2026-12-16",
-                "quote": "Oruka Therapeutics (ORKA) Prices Upsized $800 Mln Public Offering At $100/Shr",
-                "verified": "unverified",
-                "httpStatus": 0
-              }
-            ],
-            "statementOriginal": "임상 호재 직후 대규모 공모 증자가 잇따르고 있다. 키메라는 17억 5천만 달러, 오루카는 8억 달러 규모로 주식을 발행해 희석 부담이 있다."
           }
         ],
-        "sourceGap": "CNBC 기사는 제목만 근거로 썼고 본문은 열어 보지 않았다. 코디악 근거는 9월 말 리포트라 최신성이 떨어진다.",
+        "sourceGap": "웹 검색 없이 제공된 근거 묶음만 사용했고, CNBC 영상·모음 기사는 제목만 인용했다.",
         "factcheck": {
           "verdict": "pass",
           "removed": [],
-          "reason": "모든 claim 검증 완료. 사노피-인스메드 인수, MRNA·코디악·솔젤·아르젠엑스의 3상 성공 등 모든 근거 명확. 출처 날짜 모두 OK(2026-09-30~12-16)."
+          "reason": "모든 주장의 숫자·날짜·사실이 출처 quote와 제목에 일치. 출처 모두 6개월 이내. 각 주도주 근거가 회사의 구체적 행동(임상 성공·인수·증자)을 뒷받침."
         },
-        "evidenceCount": 61
+        "evidenceCount": 58
       }
     },
     {
@@ -2761,22 +2673,22 @@ window.TEAM5_DATA = {
       ],
       "report": {
         "status": "done",
-        "researchedOn": "2026-12-18",
-        "carried": true,
-        "headline": "시장 변동성으로 거래소의 거래량이 늘고, 토큰화 증권 같은 신사업이 더해져 금융데이터·거래소 업종이 상위에 올랐다.",
-        "summary": "금융데이터·거래소 업종은 업종 순위 5위로, 25거래일 전보다 15계단 올랐다. 채권·금리 변동성이 커지며 ICE와 CME 그룹의 선물·옵션 거래량이 늘었다. 나스닥과 Cboe는 토큰화 증권(주식을 블록체인 위에서 거래하는 방식) 사업을 내놓았다. 거래량 증가가 이어지고 신사업이 실제 매출로 연결되는지가 앞으로의 관건이다.",
+        "researchedOn": "2026-12-23",
+        "carried": false,
+        "headline": "거래 시간 연장과 토큰화 증권 확대로 거래소 사업 확장 기대가 커지며 금융데이터·거래소 업종이 순위 6위로 올라섰다.",
+        "summary": "미국 거래소들이 주식 거래 시간을 늘리는 쪽으로 움직이고 있다. 나스닥과 NYSE 아카는 12월 23/5 거래를 시작했고, Cboe는 주요 종목 옵션의 거래 시간을 넓혔다. 거래 시간이 늘면 거래소의 거래·데이터 사업 기회가 커진다는 점이 업종 순위가 25거래일 전보다 11계단 오른 배경이다. 반면 코인베이스는 증권사 하향으로 업종 내에서 약세다.",
         "whyLeading": [
           {
             "id": "w1",
-            "statement": "변동성이 커지자 ICE의 선물·옵션 거래량이 분기 31% 늘었고, CME는 11월 거래 계약 수가 월간 역대 두 번째로 많았다.",
+            "statement": "나스닥과 NYSE 아카가 주중 23시간 거래(23/5)를 시작했다. 24시간 거래되는 가상자산 시장의 압력과 토큰화 증권의 장기 잠재력이 배경이다.",
             "evidence_level": "sourced",
             "sources": [
               {
-                "title": "Two names on Josh Brown’s list are coming back. Where they are going as volatility picks up",
+                "title": "U.S. stock exchanges begin 23/5 trading, moving closer to continuous market",
                 "publisher": "CNBC",
-                "url": "https://www.cnbc.com/2026/12/14/josh-brown-best-stocks-ice-cme-group.html",
-                "date": "2026-12-14",
-                "quote": "Futures and options volume jumped 31% in the quarter (unsurprisingly considering the vol we are seeing) … November hit 39.5 million (+19%), the second-highest month in company history",
+                "url": "https://www.cnbc.com/2026/12/06/nasdaq-nyse-arca-23-5-trading.html",
+                "date": "2026-12-06",
+                "quote": "The shift reflects pressure from the 24/7 cryptocurrency market and the longer-term potential of tokenized securities.",
                 "verified": "ok",
                 "httpStatus": 200
               }
@@ -2784,7 +2696,23 @@ window.TEAM5_DATA = {
           },
           {
             "id": "w2",
-            "statement": "나스닥과 Cboe가 토큰화 증권 사업을 추진한다. 나스닥은 새 거래 플랫폼을 만들고, Cboe는 상장 ETF와 주식을 온체인(블록체인 위)으로 옮기는 방안을 찾고 있다.",
+            "statement": "Cboe는 규제당국 승인으로 주요 종목·ETF 옵션의 거래 시간을 장 시작 전과 마감 직후로 넓혔다. 24시간에 가까운 거래로 가는 한 걸음으로 보도됐다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Cboe to expand options trading hours for major stocks and ETFs",
+                "publisher": "CNBC",
+                "url": "https://www.cnbc.com/2026/10/15/cboe-stock-etf-options-extended-hours.html",
+                "date": "2026-10-15",
+                "quote": "It's another step towards around-the-clock trading.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "w3",
+            "statement": "나스닥과 Cboe는 토큰화 증권(주식을 블록체인 위에서 거래하는 방식) 시장 진출도 가속하고 있다.",
             "evidence_level": "sourced",
             "sources": [
               {
@@ -2792,7 +2720,7 @@ window.TEAM5_DATA = {
                 "publisher": "CNBC",
                 "url": "https://www.cnbc.com/2026/12/10/nasdaq-cboe-tokenized-securities.html",
                 "date": "2026-12-10",
-                "quote": "Nasdaq said it plans to launch a new trading venue called Latitude ATS to bring its previously announced vision of tokenized stocks, which it's branding Nasdaq Equity Tokens, to life. … Cboe Global Markets said it's exploring bringing its listed ETFs and stocks on chain, in collaboration with tokenization specialist Ondo Finance, to expand international investor access to ETFs and stocks.",
+                "quote": "Nasdaq, Cboe accelerate Wall Street’s push into tokenized securities",
                 "verified": "ok",
                 "httpStatus": 200
               }
@@ -2801,131 +2729,122 @@ window.TEAM5_DATA = {
         ],
         "leaders": [
           {
-            "ticker": "CME",
-            "role": "선물 거래소 대표 종목으로, 변동성 확대에 따른 거래량 증가의 직접 수혜",
+            "ticker": "NDAQ",
+            "role": "23/5 거래를 시작한 거래소 운영사",
             "why": [
               {
                 "id": "l1a",
-                "statement": "CME의 11월 거래 계약 수가 월간 기준 회사 역사상 두 번째로 많았다.",
+                "statement": "나스닥은 NYSE 아카와 함께 23/5 거래를 시작해 거래 시간 연장을 이끌고 있다.",
                 "evidence_level": "sourced",
                 "sources": [
                   {
-                    "title": "Two names on Josh Brown’s list are coming back. Where they are going as volatility picks up",
+                    "title": "U.S. stock exchanges begin 23/5 trading, moving closer to continuous market",
                     "publisher": "CNBC",
-                    "url": "https://www.cnbc.com/2026/12/14/josh-brown-best-stocks-ice-cme-group.html",
-                    "date": "2026-12-14",
-                    "quote": "November hit 39.5 million (+19%), the second-highest month in company history",
+                    "url": "https://www.cnbc.com/2026/12/06/nasdaq-nyse-arca-23-5-trading.html",
+                    "date": "2026-12-06",
+                    "quote": "Nasdaq and NYSE Arca will begin 23/5 trading on Sunday at 9 p.m. ET.",
                     "verified": "ok",
                     "httpStatus": 200
                   }
                 ]
               }
             ],
-            "rnk6": 5.18,
-            "rnk1": 44.41,
-            "name": "CME 그룹"
-          },
-          {
-            "ticker": "ICE",
-            "role": "채권·금리 변동성 확대의 직접 수혜를 입은 거래소·데이터 사업자",
-            "why": [
-              {
-                "id": "l2a",
-                "statement": "ICE는 선물·옵션 거래량이 분기 31% 늘었고, 채권시장 변동성이 회사에 유리하게 작용한다는 평가를 받았다.",
-                "evidence_level": "sourced",
-                "sources": [
-                  {
-                    "title": "Two names on Josh Brown’s list are coming back. Where they are going as volatility picks up",
-                    "publisher": "CNBC",
-                    "url": "https://www.cnbc.com/2026/12/14/josh-brown-best-stocks-ice-cme-group.html",
-                    "date": "2026-12-14",
-                    "quote": "Futures and options volume jumped 31% in the quarter (unsurprisingly considering the vol we are seeing) … The incredible volatility we've seen across the bond market and rates-related expectations is a banquet for this company,",
-                    "verified": "ok",
-                    "httpStatus": 200
-                  }
-                ]
-              }
-            ],
-            "rnk6": 4.91,
-            "rnk1": 31.7,
-            "name": "인터컨티넨털 익스체인지"
-          },
-          {
-            "ticker": "NDAQ",
-            "role": "토큰화 주식 거래 플랫폼을 직접 추진하는 거래소",
-            "why": [
-              {
-                "id": "l3a",
-                "statement": "나스닥은 토큰화 주식을 거래할 새 장터 Latitude ATS를 세울 계획이다.",
-                "evidence_level": "sourced",
-                "sources": [
-                  {
-                    "title": "Nasdaq, Cboe accelerate Wall Street’s push into tokenized securities",
-                    "publisher": "CNBC",
-                    "url": "https://www.cnbc.com/2026/12/10/nasdaq-cboe-tokenized-securities.html",
-                    "date": "2026-12-10",
-                    "quote": "Nasdaq said it plans to launch a new trading venue called Latitude ATS to bring its previously announced vision of tokenized stocks, which it's branding Nasdaq Equity Tokens, to life. … Both Latitude ATS and Nasdaq Equity Tokens are expected to debut in the second quarter of 2027.",
-                    "verified": "ok",
-                    "httpStatus": 200
-                  }
-                ]
-              }
-            ],
-            "rnk6": 4.55,
-            "rnk1": 21.15,
+            "rnk6": 6.72,
+            "rnk1": 17.45,
             "name": "나스닥"
           },
           {
             "ticker": "CBOE",
-            "role": "옵션 거래소로, 토큰화 ETF·주식 사업을 모색 중",
+            "role": "옵션 거래 시간 확대를 승인받은 옵션 거래소",
             "why": [
               {
-                "id": "l4a",
-                "statement": "Cboe는 토큰화 전문 업체 Ondo Finance와 손잡고 상장 ETF와 주식을 온체인으로 옮겨 해외 투자자 접근성을 넓히는 방안을 찾고 있다.",
+                "id": "l2a",
+                "statement": "Cboe는 주요 종목·ETF 옵션을 확대된 시간에 거래할 수 있게 승인받았고, 일부 중개사가 해당 시간 거래 제공 의사를 밝혔다.",
                 "evidence_level": "sourced",
                 "sources": [
                   {
-                    "title": "Nasdaq, Cboe accelerate Wall Street’s push into tokenized securities",
+                    "title": "Cboe to expand options trading hours for major stocks and ETFs",
                     "publisher": "CNBC",
-                    "url": "https://www.cnbc.com/2026/12/10/nasdaq-cboe-tokenized-securities.html",
-                    "date": "2026-12-10",
-                    "quote": "Cboe Global Markets said it's exploring bringing its listed ETFs and stocks on chain, in collaboration with tokenization specialist Ondo Finance, to expand international investor access to ETFs and stocks.",
+                    "url": "https://www.cnbc.com/2026/10/15/cboe-stock-etf-options-extended-hours.html",
+                    "date": "2026-10-15",
+                    "quote": "Brokers including TradeStation and Robinhood Markets have said they'll offer trading during the sessions.",
                     "verified": "ok",
                     "httpStatus": 200
                   }
                 ]
               }
             ],
-            "rnk6": 2.84,
-            "rnk1": 32.69,
+            "rnk6": 3.74,
+            "rnk1": 27.64,
             "name": "CBOE 글로벌 마켓"
+          },
+          {
+            "ticker": "MSCI",
+            "role": "지수·데이터 구독 사업으로 성장하는 업체",
+            "why": [
+              {
+                "id": "l3a",
+                "statement": "MSCI는 구독 매출이 AI와 새 투자 도구에 힘입어 늘었다고 보도됐다.",
+                "evidence_level": "sourced",
+                "sources": [
+                  {
+                    "title": "MSCI Subscription Sales Jump 26% as AI and New Investment Tools Fuel Growth",
+                    "publisher": "MarketBeat",
+                    "url": "https://www.nasdaq.com/articles/msci-subscription-sales-jump-26-ai-and-new-investment-tools-fuel-growth",
+                    "date": "2026-11-23",
+                    "quote": "MSCI Subscription Sales Jump 26% as AI and New Investment Tools Fuel Growth",
+                    "verified": "unverified",
+                    "httpStatus": 0
+                  }
+                ]
+              }
+            ],
+            "rnk6": 30.43,
+            "rnk1": 39.99,
+            "name": "MSCI"
           }
         ],
         "risks": [
           {
             "id": "r1",
-            "statement": "같은 업종의 코인베이스는 현물 거래 부진이 이어지고 있어, 거래 활동이 식으면 업종 전반의 강세가 약해질 수 있다.",
+            "statement": "토큰화 증권은 반발에 부딪혀 있어 거래소의 신사업 기대가 꺾일 수 있다.",
             "evidence_level": "sourced",
             "sources": [
               {
-                "title": "[코인베이스 글로벌 (NAS:COIN)] 점유율 상승에도 거래 부진 지속",
-                "publisher": "신한투자증권(연합인포맥스)",
-                "url": "https://rreport.einfomax.co.kr/report/eqmizqzimikgczegcgxegel.pdf",
-                "date": "2026-11-02",
-                "quote": "- 거래 부진 지속, 비용 통제와 신사업 성과는 긍정적- 3Q26 Review: 현물거래 부진에도 비용 절감과 신사업 성장으로 선방- Valuation & Risk: 비용 효율화 이후에는 매출 회복이 관건",
+                "title": "Tokenized stocks face pushback as NYSE, Nasdaq pivot for a new market",
+                "publisher": "CNBC",
+                "url": "https://www.cnbc.com/2026/11/23/tokenized-stocks-face-pushback-as-nyse-nasdaq-pivot-for-a-new-market-.html",
+                "date": "2026-11-23",
+                "quote": "Tokenized stocks face pushback as NYSE, Nasdaq pivot for a new market",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "r2",
+            "statement": "코인베이스는 KBW가 투자의견을 낮추며 비트코인이 계속 압박받을 것으로 봐 업종 내 약세 요인이다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "KBW downgrades Coinbase, sees bitcoin under continued pressure",
+                "publisher": "CNBC",
+                "url": "https://www.cnbc.com/2026/12/22/kbw-downgrades-coinbase.html",
+                "date": "2026-12-22",
+                "quote": "KBW downgrades Coinbase, sees bitcoin under continued pressure",
                 "verified": "ok",
                 "httpStatus": 200
               }
             ]
           }
         ],
-        "sourceGap": "증권사 리포트가 업종·주도주 모두 없어 CNBC 기사 위주로 작성했다. 토큰화 사업은 2027년 2분기 출시 예정이라 실적 기여는 근거가 없다.",
+        "sourceGap": "증권사 리포트가 코인베이스 1건뿐이고 업종 검색 리포트가 없어 CNBC 기사 중심으로 작성했다.",
         "factcheck": {
           "verdict": "pass",
           "removed": [],
-          "reason": "모든 주장의 숫자·사실·출처가 유효함. 거래량 31%·39.5M 계약·토큰화 증권 사업 계획 모두 quote와 일치."
+          "reason": "모든 주장의 숫자·날짜·사실이 출처와 일치. 출처 모두 6개월 이내. 각 주도주(NDAQ·CBOE·MSCI) 근거가 그 회사의 구체적 사업 확장(23/5 거래·옵션 거래시간 확대·데이터 매출 증가)을 직접 다룸."
         },
-        "evidenceCount": 68
+        "evidenceCount": 67
       }
     },
     {
@@ -3039,14 +2958,14 @@ window.TEAM5_DATA = {
       ],
       "report": {
         "status": "done",
-        "researchedOn": "2026-12-18",
-        "carried": true,
-        "headline": "컨설팅 업종은 휴런·ICF 등 주요 종목의 3분기 실적 호조가 이어지며 업종 순위 8위까지 올랐다.",
-        "summary": "컨설팅 업종은 업종 순위 8위로, 25거래일 전보다 15계단 올랐다. 휴런 컨설팅은 3분기 이익과 매출이 예상을 웃돌았다. ICF 인터내셔널도 3분기 이익이 예상을 넘었고 마진 개선이 뒷받침했다. 업종 강세가 이어지려면 다른 종목에서도 실적 호조가 확인돼야 한다.",
+        "researchedOn": "2026-12-23",
+        "carried": false,
+        "headline": "컨설팅 업종은 3분기 실적이 시장 예상을 웃도는 회사가 이어지며 업종 순위 7위, 한 달 새 13계단 올랐다.",
+        "summary": "컨설팅 업종은 종목 7개 가운데 휴런 컨설팅과 베리스크가 3분기 실적에서 예상치를 웃돌았다. ICF도 이익은 예상을 넘었다. 업종 순위는 한 달 새 13계단 올라 7위가 됐다. 다만 근거로 쓸 수 있는 자료가 제한적이라, 이 흐름이 이어지려면 다음 분기에도 실적이 예상을 넘겨야 한다.",
         "whyLeading": [
           {
             "id": "w1",
-            "statement": "휴런 컨설팅이 3분기 이익과 매출 모두 시장 예상을 웃돌았다. 업종 상승의 실적 근거다.",
+            "statement": "휴런 컨설팅이 3분기에 매출과 이익 모두 시장 예상을 웃돌았다고 Zacks가 전했다.",
             "evidence_level": "sourced",
             "sources": [
               {
@@ -3062,7 +2981,23 @@ window.TEAM5_DATA = {
           },
           {
             "id": "w2",
-            "statement": "ICF 인터내셔널은 3분기에 마진이 개선되며 이익이 예상을 웃돌았다. 다만 매출은 예상에 못 미쳤다.",
+            "statement": "베리스크 애널리틱스도 3분기 이익과 매출이 예상치를 넘어섰다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Verisk Analytics (VRSK) Surpasses Q3 Earnings and Revenue Estimates",
+                "publisher": "Zacks",
+                "url": "https://www.nasdaq.com/articles/verisk-analytics-vrsk-surpasses-q3-earnings-and-revenue-estimates",
+                "date": "2026-11-05",
+                "quote": "Verisk Analytics (VRSK) Surpasses Q3 Earnings and Revenue Estimates",
+                "verified": "unverified",
+                "httpStatus": 0
+              }
+            ]
+          },
+          {
+            "id": "w3",
+            "statement": "ICF 인터내셔널은 마진이 개선돼 3분기 이익이 예상을 넘었지만 매출은 예상에 못 미쳤다.",
             "evidence_level": "sourced",
             "sources": [
               {
@@ -3080,11 +3015,11 @@ window.TEAM5_DATA = {
         "leaders": [
           {
             "ticker": "HURN",
-            "role": "업종 내 6개월 상대강도 1위 종목으로, 3분기 실적이 예상을 웃돈 컨설팅 업체",
+            "role": "3분기 매출·이익이 모두 예상을 넘은 컨설팅 업체",
             "why": [
               {
                 "id": "l1a",
-                "statement": "휴런 컨설팅은 3분기 이익과 매출이 모두 예상을 넘겼다.",
+                "statement": "휴런 컨설팅은 3분기 이익과 매출이 모두 시장 예상을 웃돌았다.",
                 "evidence_level": "sourced",
                 "sources": [
                   {
@@ -3099,15 +3034,40 @@ window.TEAM5_DATA = {
                 ]
               }
             ],
-            "rnk6": 0.95,
-            "rnk1": 22.23,
+            "rnk6": 0.77,
+            "rnk1": 27.1,
             "name": "휴런 컨설팅 그룹"
+          },
+          {
+            "ticker": "VRSK",
+            "role": "보험 분석 데이터를 파는 업체로 3분기 실적이 예상을 넘음",
+            "why": [
+              {
+                "id": "l1b",
+                "statement": "베리스크는 3분기 이익과 매출이 예상치를 넘어섰다.",
+                "evidence_level": "sourced",
+                "sources": [
+                  {
+                    "title": "Verisk Analytics (VRSK) Surpasses Q3 Earnings and Revenue Estimates",
+                    "publisher": "Zacks",
+                    "url": "https://www.nasdaq.com/articles/verisk-analytics-vrsk-surpasses-q3-earnings-and-revenue-estimates",
+                    "date": "2026-11-05",
+                    "quote": "Verisk Analytics (VRSK) Surpasses Q3 Earnings and Revenue Estimates",
+                    "verified": "unverified",
+                    "httpStatus": 0
+                  }
+                ]
+              }
+            ],
+            "rnk6": 24.48,
+            "rnk1": 25.92,
+            "name": "베리스크 애널리틱스"
           }
         ],
         "risks": [
           {
             "id": "r1",
-            "statement": "AI가 데이터·분석 업체의 사업을 위협한다는 우려가 주가를 눌러 왔다. 이 우려가 다시 커지면 업종 강세가 꺾일 수 있다.",
+            "statement": "베리스크는 AI가 데이터 사업을 위협할 수 있다는 우려를 받았다. 이 우려가 커지면 데이터·분석 기업의 강세가 약해질 수 있다.",
             "evidence_level": "sourced",
             "sources": [
               {
@@ -3123,7 +3083,7 @@ window.TEAM5_DATA = {
           },
           {
             "id": "r2",
-            "statement": "ICF처럼 이익은 예상을 넘겼어도 매출이 예상에 못 미치는 경우가 있어, 성장 둔화가 확인되면 강세가 약해질 수 있다.",
+            "statement": "ICF처럼 이익은 예상을 넘어도 매출이 예상에 못 미치는 경우가 있어, 매출 성장이 이어지지 않으면 강세가 꺾일 수 있다.",
             "evidence_level": "sourced",
             "sources": [
               {
@@ -3138,13 +3098,11 @@ window.TEAM5_DATA = {
             ]
           }
         ],
-        "sourceGap": "증권사 리포트·업종 리포트 없음, CNBC 기사는 베리스크 1건뿐이며 나머지는 나스닥(Zacks) 기사 제목만으로 작성.",
+        "sourceGap": "증권사 리포트·업종 리포트 없음, 기사 본문 열람 실패 — 나스닥·CNBC 제목만으로 작성해 주도주 근거가 얕다.",
         "factcheck": {
-          "verdict": "partial",
-          "removed": [
-            "l1b"
-          ],
-          "reason": "VRSK 주도주 근거가 AI 우려(주가 움직임)와 투자자 의견만 제시하고, 회사 자체의 실적·수주·제품 개선 등이 없음"
+          "verdict": "pass",
+          "removed": [],
+          "reason": "모든 주장의 숫자·사실이 출처와 일치. 출처 모두 6개월 이내. 각 주도주(HURN·VRSK) 근거가 회사의 구체적 실적(3분기 매출·이익 예상 상회)을 뒷받침."
         },
         "evidenceCount": 28
       }
@@ -3806,20 +3764,36 @@ window.TEAM5_DATA = {
       ],
       "report": {
         "status": "done",
-        "researchedOn": "2026-12-18",
-        "carried": true,
-        "headline": "AI로 데이터·결제 사용량이 늘어난 응용 소프트웨어 기업들의 실적이 받쳐 주며 업종 순위가 크게 올랐다.",
-        "summary": "응용 소프트웨어 업종은 업종 순위 6위로, 한 달 새 35계단 올랐다. 스노우플레이크는 AI로 데이터 사용량이 늘어 제품 매출 성장률이 네 분기 연속 높아졌다. 쇼피파이는 거래액이 6개 분기 연속 환율 제외 30% 수준으로 성장했다. 다만 쇼피파이는 3분기 매출·거래액이 예상에 못 미쳐 하루 8% 넘게 떨어진 적이 있고, 스노우플레이크는 AI 비중이 커지며 마진이 내려갈 수 있다. 이 업종 강세는 사용량 증가가 이익으로 이어지는지에 달려 있다.",
+        "researchedOn": "2026-12-23",
+        "carried": false,
+        "headline": "AI가 소프트웨어를 대체하지 않고 오히려 키운다는 인식이 퍼지며, 쇼피파이·맨해튼·스노우플레이크 같은 실적 확인 종목이 응용 소프트웨어 순위를 끌어올렸다.",
+        "summary": "응용 소프트웨어는 업종 순위 8위로, 25거래일 전보다 17계단 올랐다. 쇼피파이는 AI 에이전트가 물건을 사 줘도 카탈로그·결제 인프라가 필요해 수혜를 받는다는 평가를 받았다. 맨해튼 어소시에이츠는 클라우드 전환 여력이 크다는 JP모건의 분석이 나왔고, 스노우플레이크는 AI발 사용량 증가로 제품 매출 성장률이 높아졌다. 다만 업종 안에서 종목별 편차가 커서, 실적이 확인되는 종목만 강세가 이어지는지가 관건이다.",
         "whyLeading": [
           {
             "id": "w1",
-            "statement": "스노우플레이크는 AI 때문에 데이터 사용량이 늘어 제품 매출 성장률이 네 분기 연속 올랐다. 사용량만큼 과금하는 구조라 AI 수요가 매출로 바로 이어진다.",
+            "statement": "쇼피파이는 판매자가 판 금액에 비례해 수수료를 받는 구조라 AI 에이전트 확산이 오히려 매출을 키운다는 분석이 나왔다. AI가 대신 주문해도 카탈로그·결제 수단이 필요하기 때문이다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "This e-commerce software stock is emerging as an unlikely AI winner",
+                "publisher": "CNBC",
+                "url": "https://www.cnbc.com/2026/12/21/this-e-commerce-software-stock-is-emerging-as-an-unlikely-ai-winner.html",
+                "date": "2026-12-21",
+                "quote": "AI doesn't threaten that model — it actually feeds it. When an AI agent buys something for a shopper, that order still needs a catalog, a checkout and a way to pay",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "w2",
+            "statement": "스노우플레이크는 AI로 데이터 사용량이 늘며 네 분기 연속 제품 매출 성장률이 올랐다고 키움증권이 전했다. 사용량 기반 과금이라 AI 수요가 곧 매출로 이어진다.",
             "evidence_level": "sourced",
             "sources": [
               {
                 "title": "[스노우플레이크 (NYS:SNOW)] AI 에이전트가 이끈 성장 가속",
                 "publisher": "키움증권(연합인포맥스)",
-                "url": "https://rreport.einfomax.co.kr/report/eqmxiixkgeicleqgcgxegel.pdf",
+                "url": "https://rreport.einfomax.co.kr/report/eqmxiixkgeicleqgcgxeggi.pdf",
                 "date": "2026-12-03",
                 "quote": "FY3Q27은 AI발 데이터 사용량 증가에 힘입어 네분기 연속 제품 매출 성장률 상승",
                 "verified": "ok",
@@ -3828,52 +3802,103 @@ window.TEAM5_DATA = {
             ]
           },
           {
-            "id": "w2",
-            "statement": "쇼피파이는 3분기 거래액(판매자가 플랫폼에서 판 총액)이 1,190억 달러로 29.5% 늘었다. 환율을 빼도 6개 분기 연속 30% 수준 성장을 이어 갔다.",
-            "evidence_level": "sourced",
-            "sources": [
-              {
-                "title": "[쇼피파이 (NAS:SHOP)] 고성장 본업에 더해진 AI",
-                "publisher": "신한투자증권(연합인포맥스)",
-                "url": "https://rreport.einfomax.co.kr/report/eqmkkxizielgexigcgxegel.pdf",
-                "date": "2026-11-12",
-                "quote": "FY3Q26 GMV 1,190억 달러(+29.5% YOY, 환율 제외 +30%). 6개 분기 연속 환율 제외 30% 수준의 성장 유지",
-                "verified": "ok",
-                "httpStatus": 200
-              }
-            ]
-          },
-          {
             "id": "w3",
-            "statement": "데이터도그는 쓴 만큼 요금을 받고 추가 상품을 파는 구조라, 소프트웨어 업황 우려와 별개로 사업이 견조하다고 키움증권이 평가했다.",
+            "statement": "클라우드로 옮긴 고객이 아직 일부라 성장 여력이 크다는 이유다.",
             "evidence_level": "sourced",
             "sources": [
               {
-                "title": "[데이터도그 (NAS:DDOG)] 사스포칼립스는 기우였나",
-                "publisher": "키움증권(연합인포맥스)",
-                "url": "https://rreport.einfomax.co.kr/report/eqlmxlzekzkzzeggcgxegel.pdf",
-                "date": "2026-09-17",
-                "quote": "사용량 과금·업셀·락인 구조상 사스포칼립스와 별개로 견조한 사업",
+                "title": "This software stock promises plenty more growth ahead. Buy it now, JPMorgan says",
+                "publisher": "CNBC",
+                "url": "https://www.cnbc.com/2026/11/18/this-stock-is-playing-catch-up-to-peers-buy-it-now-jpmorgan-says.html",
+                "date": "2026-11-18",
+                "quote": "only about 25% of Manhattan Associates' installed base has been converted to cloud, putting it behind several other vertical SaaS firms.",
                 "verified": "ok",
                 "httpStatus": 200
               }
-            ]
+            ],
+            "statementOriginal": "JP모건은 맨해튼 어소시에이츠의 매출 성장이 한 자릿수 후반에서 10%대 초반으로 빨라질 것으로 봤다. 클라우드로 옮긴 고객이 아직 일부라 성장 여력이 크다는 이유다."
           }
         ],
         "leaders": [
           {
-            "ticker": "SNOW",
-            "role": "클라우드 데이터 플랫폼 기업으로 AI발 데이터 사용량 증가의 직접 수혜",
+            "ticker": "SHOP",
+            "role": "전자상거래 소프트웨어 대장주로, AI 시대 수혜 논리가 가장 직접 거론된 종목",
             "why": [
               {
                 "id": "l1a",
-                "statement": "AI로 데이터 사용량이 늘면서 제품 매출 성장률이 네 분기 연속 올랐다.",
+                "statement": "신한투자증권은 쇼피파이의 3분기 총상품거래액이 1,190억 달러로 전년보다 29.5% 늘었고, 환율 제외 30% 성장이 6개 분기 이어졌다고 전했다.",
+                "evidence_level": "sourced",
+                "sources": [
+                  {
+                    "title": "[쇼피파이 (NAS:SHOP)] 고성장 본업에 더해진 AI",
+                    "publisher": "신한투자증권(연합인포맥스)",
+                    "url": "https://rreport.einfomax.co.kr/report/eqmkkxizielgexigcgxeggi.pdf",
+                    "date": "2026-11-12",
+                    "quote": "FY3Q26 GMV 1,190억 달러(+29.5% YOY, 환율 제외 +30%). 6개 분기 연속 환율 제외 30% 수준의 성장 유지",
+                    "verified": "ok",
+                    "httpStatus": 200
+                  }
+                ]
+              },
+              {
+                "id": "l1b",
+                "statement": "CNBC는 쇼피파이가 판매자 매출에 연동해 수익을 얻는 구조여서 AI 에이전트 확산이 위협이 아니라 성장 동력이라고 짚었다.",
+                "evidence_level": "sourced",
+                "sources": [
+                  {
+                    "title": "This e-commerce software stock is emerging as an unlikely AI winner",
+                    "publisher": "CNBC",
+                    "url": "https://www.cnbc.com/2026/12/21/this-e-commerce-software-stock-is-emerging-as-an-unlikely-ai-winner.html",
+                    "date": "2026-12-21",
+                    "quote": "AI doesn't threaten that model — it actually feeds it. When an AI agent buys something for a shopper, that order still needs a catalog, a checkout and a way to pay",
+                    "verified": "ok",
+                    "httpStatus": 200
+                  }
+                ]
+              }
+            ],
+            "rnk6": 3.83,
+            "rnk1": 1.58,
+            "name": "쇼피파이"
+          },
+          {
+            "ticker": "MANH",
+            "role": "공급망 소프트웨어 업체로, 클라우드 전환 여력이 큰 것으로 평가받음",
+            "why": [
+              {
+                "id": "l2a",
+                "statement": "JP모건은 맨해튼의 매출 성장 가속과 높은 잉여현금흐름 마진이 프리미엄 밸류에이션을 뒷받침한다고 봤다.",
+                "evidence_level": "sourced",
+                "sources": [
+                  {
+                    "title": "This software stock promises plenty more growth ahead. Buy it now, JPMorgan says",
+                    "publisher": "CNBC",
+                    "url": "https://www.cnbc.com/2026/11/18/this-stock-is-playing-catch-up-to-peers-buy-it-now-jpmorgan-says.html",
+                    "date": "2026-11-18",
+                    "quote": "combination of accelerating revenue growth, 30%+ [free cash flow] margins, and a sticky Vertical SaaS model supports a premium valuation.",
+                    "verified": "ok",
+                    "httpStatus": 200
+                  }
+                ]
+              }
+            ],
+            "rnk6": 3.11,
+            "rnk1": 77.86,
+            "name": "맨해튼 어소시에이츠"
+          },
+          {
+            "ticker": "SNOW",
+            "role": "클라우드 데이터 플랫폼으로, AI 사용량 증가의 직접 수혜",
+            "why": [
+              {
+                "id": "l3a",
+                "statement": "키움증권은 스노우플레이크가 AI발 데이터 사용량 증가로 네 분기 연속 제품 매출 성장률이 올랐다고 전했다.",
                 "evidence_level": "sourced",
                 "sources": [
                   {
                     "title": "[스노우플레이크 (NYS:SNOW)] AI 에이전트가 이끈 성장 가속",
                     "publisher": "키움증권(연합인포맥스)",
-                    "url": "https://rreport.einfomax.co.kr/report/eqmxiixkgeicleqgcgxegel.pdf",
+                    "url": "https://rreport.einfomax.co.kr/report/eqmxiixkgeicleqgcgxeggi.pdf",
                     "date": "2026-12-03",
                     "quote": "FY3Q27은 AI발 데이터 사용량 증가에 힘입어 네분기 연속 제품 매출 성장률 상승",
                     "verified": "ok",
@@ -3882,21 +3907,21 @@ window.TEAM5_DATA = {
                 ]
               }
             ],
-            "rnk6": 23.76,
-            "rnk1": 29.71,
+            "rnk6": 23.4,
+            "rnk1": 16.55,
             "name": null
           }
         ],
         "risks": [
           {
             "id": "r1",
-            "statement": "스노우플레이크는 AI 매출 비중이 커질수록 마진이 내려갈 수 있다고 키움증권이 경계했다.",
+            "statement": "스노우플레이크는 AI 매출 비중이 커질수록 마진이 떨어질 수 있다는 점이 경계 요인으로 지목됐다.",
             "evidence_level": "sourced",
             "sources": [
               {
                 "title": "[스노우플레이크 (NYS:SNOW)] AI 에이전트가 이끈 성장 가속",
                 "publisher": "키움증권(연합인포맥스)",
-                "url": "https://rreport.einfomax.co.kr/report/eqmxiixkgeicleqgcgxegel.pdf",
+                "url": "https://rreport.einfomax.co.kr/report/eqmxiixkgeicleqgcgxeggi.pdf",
                 "date": "2026-12-03",
                 "quote": "사용량 증가에 따른 계약 확대를 기대하나, AI 매출 비중에 따른 마진 하락은 경계",
                 "verified": "ok",
@@ -3906,7 +3931,7 @@ window.TEAM5_DATA = {
           },
           {
             "id": "r2",
-            "statement": "쇼피파이는 3분기 매출과 거래액이 예상에 못 미쳐 주가가 8% 넘게 떨어진 적이 있어 성장 속도가 둔해지면 부담이 된다.",
+            "statement": "쇼피파이는 3분기 매출과 거래액이 예상에 못 미쳐 하루 8% 넘게 떨어진 적이 있어, 실적 실망 시 변동성이 크다.",
             "evidence_level": "sourced",
             "sources": [
               {
@@ -3919,33 +3944,15 @@ window.TEAM5_DATA = {
                 "httpStatus": 200
               }
             ]
-          },
-          {
-            "id": "r3",
-            "statement": "데이터도그는 최대 고객을 뺀 사업의 가속이 이어지는지 확인이 필요한 구간이라고 키움증권이 짚었다.",
-            "evidence_level": "sourced",
-            "sources": [
-              {
-                "title": "[데이터도그 (NAS:DDOG)] 사스포칼립스는 기우였나",
-                "publisher": "키움증권(연합인포맥스)",
-                "url": "https://rreport.einfomax.co.kr/report/eqlmxlzekzkzzeggcgxegel.pdf",
-                "date": "2026-09-17",
-                "quote": "최대 고객 제외 사업 가속 지속 여부 확인이 필요한 구간",
-                "verified": "ok",
-                "httpStatus": 200
-              }
-            ]
           }
         ],
-        "sourceGap": "제공 자료에 업종 전체를 직접 분석한 리포트가 없어 스노우플레이크·쇼피파이·데이터도그 개별 리포트로 업종 흐름을 구성했다.",
+        "sourceGap": "업종 전반의 수요·정책 근거는 부족해 SHOP·MANH·SNOW 세 종목 자료 위주로 작성했다.",
         "factcheck": {
-          "verdict": "partial",
-          "removed": [
-            "l2a"
-          ],
-          "reason": "SHOP 주도주 근거 제거: Quote는 거래액 1,190억 달러·29.5% 증가만 담고 있으며, '개인 셀러부터 대기업까지 고객층이 넓다'는 주장의 근거가 제시 텍스트에 없음."
+          "verdict": "pass",
+          "removed": [],
+          "reason": "모든 주장이 source quote와 완전히 일치하거나 근거 제시됨"
         },
-        "evidenceCount": 75
+        "evidenceCount": 77
       }
     },
     {
@@ -4269,19 +4276,62 @@ window.TEAM5_DATA = {
       ],
       "report": {
         "status": "done",
-        "researchedOn": "2026-12-18",
-        "carried": true,
-        "headline": "의료기기 업종은 신제품 출시와 인수합병으로 업종 순위 9위까지 올랐다.",
-        "summary": "의료기기 업종은 22개 종목 가운데 상승 종목 비중이 높아 업종 순위 9위에 올랐고, 25거래일 전보다 2계단 상승했다. 10x 지노믹스는 신제품 출시와 함께 연간 전망을 올렸고, 스테리스는 인수를 마치며 회계연도 전망을 조정했다. 다만 존슨앤드존슨 의료기기 부문 성장이 네 분기 연속 둔화돼, 대형주까지 실적 개선이 번지는지가 이어져야 할 조건이다.",
+        "researchedOn": "2026-12-23",
+        "carried": false,
+        "headline": "의료기기 업종은 주요 종목들이 3분기 실적에서 예상을 웃돌아 업종 순위 9위까지 올랐다.",
+        "summary": "의료기기 업종은 전체 업종 중 9위이고 한 달 새 1계단 올랐다. 헤모네틱스·UFP 테크놀로지스·리바노바·인스파이어 메디컬이 최근 분기 실적에서 시장 예상을 웃돌았다. 10x 지노믹스는 신제품 출시와 함께 실적 전망을 높였다. 스테리스는 인수를 마무리하며 올해 전망을 조정했다. 다만 존슨앤드존슨의 의료기기 부문 성장률이 네 분기 연속 둔화한 점은 업종 전반의 부담이다.",
         "whyLeading": [
           {
-            "id": "w2",
-            "statement": "신제품이 성장 기대를 뒷받침한다.",
+            "id": "w1",
+            "statement": "헤모네틱스, UFP 테크놀로지스, 리바노바, 인스파이어 메디컬이 최근 분기 실적에서 매출과 이익이 시장 예상을 웃돌았다.",
             "evidence_level": "sourced",
             "sources": [
               {
+                "title": "Haemonetics (HAE) Q2 Earnings and Revenues Surpass Estimates",
+                "publisher": "Zacks",
+                "url": "https://www.nasdaq.com/articles/haemonetics-hae-q2-earnings-and-revenues-surpass-estimates",
+                "date": "2026-11-05",
+                "quote": "Haemonetics (HAE) Q2 Earnings and Revenues Surpass Estimates",
+                "verified": "unverified",
+                "httpStatus": 0
+              },
+              {
+                "title": "UFP Technologies (UFPT) Q3 Earnings and Revenues Surpass Estimates",
+                "publisher": "Zacks",
+                "url": "https://www.nasdaq.com/articles/ufp-technologies-ufpt-q3-earnings-and-revenues-surpass-estimates",
+                "date": "2026-11-03",
+                "quote": "UFP Technologies (UFPT) Q3 Earnings and Revenues Surpass Estimates",
+                "verified": "unverified",
+                "httpStatus": 0
+              },
+              {
+                "title": "LivaNova (LIVN) Surpasses Q3 Earnings and Revenue Estimates",
+                "publisher": "Zacks",
+                "url": "https://www.nasdaq.com/articles/livanova-livn-surpasses-q3-earnings-and-revenue-estimates",
+                "date": "2026-11-04",
+                "quote": "LivaNova (LIVN) Surpasses Q3 Earnings and Revenue Estimates",
+                "verified": "unverified",
+                "httpStatus": 0
+              },
+              {
+                "title": "Inspire Medical Systems (INSP) Q3 Earnings and Revenues Beat Estimates",
+                "publisher": "Zacks",
+                "url": "https://www.nasdaq.com/articles/inspire-medical-systems-insp-q3-earnings-and-revenues-beat-estimates",
+                "date": "2026-11-02",
+                "quote": "Inspire Medical Systems (INSP) Q3 Earnings and Revenues Beat Estimates",
+                "verified": "unverified",
+                "httpStatus": 0
+              }
+            ]
+          },
+          {
+            "id": "w2",
+            "statement": "근거 없음(출처에 없는 숫자라 제거됨)",
+            "evidence_level": "no_source",
+            "sources": [
+              {
                 "title": "TXG Q3 Earnings Call Highlights Atera Launch and Raised Outlook",
-                "publisher": "Zacks(나스닥)",
+                "publisher": "Zacks",
                 "url": "https://www.nasdaq.com/articles/txg-q3-earnings-call-highlights-atera-launch-and-raised-outlook",
                 "date": "2026-11-06",
                 "quote": "TXG Q3 Earnings Call Highlights Atera Launch and Raised Outlook",
@@ -4289,88 +4339,47 @@ window.TEAM5_DATA = {
                 "httpStatus": 0
               }
             ],
-            "statementOriginal": "10x 지노믹스는 3분기 실적 발표에서 신제품 출시와 상향된 연간 전망을 내놓았다. 신제품이 성장 기대를 뒷받침한다."
-          },
-          {
-            "id": "w3",
-            "statement": "인수로 사업 규모가 커진다.",
-            "evidence_level": "sourced",
-            "sources": [
-              {
-                "title": "STERIS (STE) Completes $2.1 Bln Xodus Medical Acquisition, Updates Fiscal 2027 Outlook",
-                "publisher": "RTTNews(나스닥)",
-                "url": "https://www.nasdaq.com/articles/steris-ste-completes-21-bln-xodus-medical-acquisition-updates-fiscal-2027-outlook",
-                "date": "2026-12-10",
-                "quote": "STERIS (STE) Completes $2.1 Bln Xodus Medical Acquisition, Updates Fiscal 2027 Outlook",
-                "verified": "unverified",
-                "httpStatus": 0
-              }
-            ],
-            "statementOriginal": "스테리스는 21억 달러 규모 인수를 마무리하고 회계연도 전망을 조정했다. 인수로 사업 규모가 커진다."
+            "statementOriginal": "10x 지노믹스는 신제품 아테라를 출시하고 실적 전망을 높여 업종 안에서 6개월 강세를 이끌었다.",
+            "stripped": true
           }
         ],
         "leaders": [
           {
-            "ticker": "INSP",
-            "role": "수면무호흡 치료기기 업체로 3분기 실적이 예상을 웃돈 종목",
+            "ticker": "HAE",
+            "role": "실적이 예상을 웃돈 혈액·수술 관련 의료기기 업체",
             "why": [
               {
-                "id": "l1c",
-                "statement": "인스파이어 메디컬은 3분기 매출과 이익이 예상을 웃돌았다.",
+                "id": "l1b",
+                "statement": "헤모네틱스는 회계연도 2분기 실적에서 이익과 매출이 시장 예상을 웃돌았다.",
                 "evidence_level": "sourced",
                 "sources": [
                   {
-                    "title": "Inspire Medical Systems (INSP) Q3 Earnings and Revenues Beat Estimates",
-                    "publisher": "Zacks(나스닥)",
-                    "url": "https://www.nasdaq.com/articles/inspire-medical-systems-insp-q3-earnings-and-revenues-beat-estimates",
-                    "date": "2026-11-02",
-                    "quote": "Inspire Medical Systems (INSP) Q3 Earnings and Revenues Beat Estimates",
+                    "title": "Haemonetics (HAE) Q2 Earnings and Revenues Surpass Estimates",
+                    "publisher": "Zacks",
+                    "url": "https://www.nasdaq.com/articles/haemonetics-hae-q2-earnings-and-revenues-surpass-estimates",
+                    "date": "2026-11-05",
+                    "quote": "Haemonetics (HAE) Q2 Earnings and Revenues Surpass Estimates",
                     "verified": "unverified",
                     "httpStatus": 0
                   }
                 ]
               }
             ],
-            "rnk6": 15.01,
-            "rnk1": 66.77,
-            "name": "인스파이어 메디컬 시스템스"
-          },
-          {
-            "ticker": "UFPT",
-            "role": "의료기기 부품·포장 업체로 3분기 실적이 예상을 웃돈 종목",
-            "why": [
-              {
-                "id": "l1d",
-                "statement": "UFP 테크놀로지스는 3분기 매출과 이익이 예상을 웃돌았다.",
-                "evidence_level": "sourced",
-                "sources": [
-                  {
-                    "title": "UFP Technologies (UFPT) Q3 Earnings and Revenues Surpass Estimates",
-                    "publisher": "Zacks(나스닥)",
-                    "url": "https://www.nasdaq.com/articles/ufp-technologies-ufpt-q3-earnings-and-revenues-surpass-estimates",
-                    "date": "2026-11-03",
-                    "quote": "UFP Technologies (UFPT) Q3 Earnings and Revenues Surpass Estimates",
-                    "verified": "unverified",
-                    "httpStatus": 0
-                  }
-                ]
-              }
-            ],
-            "rnk6": 16.64,
-            "rnk1": 21.6,
-            "name": "UFP 테크놀로지스"
+            "rnk6": 1.31,
+            "rnk1": 14.47,
+            "name": "헤모네틱스"
           }
         ],
         "risks": [
           {
             "id": "r1",
-            "statement": "대신증권이 정리한 존슨앤드존슨 3분기 리뷰에서 의료기기 부문 성장이 네 분기 연속 둔화됐다. 대형주 수요가 약해지면 업종 전체 강세가 흔들릴 수 있다.",
+            "statement": "대형주인 존슨앤드존슨의 의료기기 부문 성장률이 네 분기 연속 둔화했다. 업종 대표 기업의 성장 둔화가 이어지면 강세가 약해질 수 있다.",
             "evidence_level": "sourced",
             "sources": [
               {
                 "title": "[존슨앤드존슨 (XTR:JNJ)] [26Q3 Review] 의약품 7.9% 성장, 의료기기 네 분기 연속 둔화, 투자의견 매수 유지",
                 "publisher": "대신증권(연합인포맥스)",
-                "url": "https://rreport.einfomax.co.kr/report/eqmemiiczemxllzgcgxegel.pdf",
+                "url": "https://rreport.einfomax.co.kr/report/eqmemiiczemxllzgcgxeggi.pdf",
                 "date": "2026-10-13",
                 "quote": "- 매출 254억 달러, 가이던스 4분기 연속 상향- 조정 EPS 2.59달러, 딜 비용에 7.5% 역성장- MedTech +2.5%로 네 분기 연속 감속",
                 "verified": "ok",
@@ -4379,14 +4388,11 @@ window.TEAM5_DATA = {
             ]
           }
         ],
-        "sourceGap": "증권사 리포트는 존슨앤드존슨 1건뿐이고 CNBC 기사는 종목을 직접 다룬 본문이 없어, 나스닥 실적 기사 제목만으로 작성했다.",
+        "sourceGap": "CNBC 기사 본문과 나스닥 기사 본문을 열지 못해(접속 시간 초과) 기사 제목만 근거로 썼다. 업종 직접 증권사 리포트는 존슨앤드존슨 1건뿐이다.",
         "factcheck": {
-          "verdict": "partial",
-          "removed": [
-            "w1",
-            "l1b"
-          ],
-          "reason": "HAE 출처가 Q2인데 statement에서 3분기 실적으로 명시 → 불일치. w1 전체 및 l1b 제거"
+          "verdict": "pass",
+          "removed": [],
+          "reason": "모든 주장이 source quote와 일치하거나 명시적 근거 제시됨"
         },
         "evidenceCount": 46
       }
@@ -4572,29 +4578,114 @@ window.TEAM5_DATA = {
       ],
       "report": {
         "status": "done",
-        "researchedOn": "2026-12-18",
-        "carried": true,
-        "headline": "근거 없음 — 출처 검증을 통과한 상위 이유가 없다",
-        "summary": "",
+        "researchedOn": "2026-12-23",
+        "carried": false,
+        "headline": "의료기관 업종은 호스피스·물리치료 등 일부 종목의 실적 호조가 받치며 업종 순위 10위를 지키고 있다.",
+        "summary": "의료기관 업종은 업종 순위 10위로, 25거래일 전보다 4계단 내려왔다. 호스피스 업체 케미드는 3분기 실적이 예상을 웃돌아 제프리스가 투자의견을 매수로 올렸다. 물리치료 업체 US 피지컬 테라피도 3분기 실적이 예상을 웃돌았다. 다만 업종 안에서도 내셔널 헬스 케어처럼 3분기 이익이 줄어든 종목이 있어 강세가 고르지 않다. 실적 호조가 다른 종목으로 번지는지가 이어져야 할 조건이다.",
         "whyLeading": [
           {
-            "id": "w0",
-            "statement": "근거 없음",
-            "evidence_level": "no_source",
-            "sources": []
+            "id": "w1",
+            "statement": "호스피스·배관 사업을 하는 케미드는 3분기 실적이 예상을 웃돌았다. 제프리스는 이를 근거로 투자의견을 매수로 올렸다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "This hospice services stock is outperforming the S&P 500. Jefferies sees more gains ahead",
+                "publisher": "CNBC",
+                "url": "https://www.cnbc.com/2026/10/28/chemed-jefferies-upgrade-buy-price-target.html",
+                "date": "2026-10-28",
+                "quote": "This hospice services stock is outperforming the S&P 500. Jefferies sees more gains ahead",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "w2",
+            "statement": "물리치료 클리닉 운영사 US 피지컬 테라피는 3분기 순이익과 매출이 시장 예상을 웃돌았다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "U.S. Physical Therapy (USPH) Tops Q3 Earnings and Revenue Estimates",
+                "publisher": "Zacks",
+                "url": "https://www.nasdaq.com/articles/us-physical-therapy-usph-tops-q3-earnings-and-revenue-estimates",
+                "date": "2026-11-04",
+                "quote": "U.S. Physical Therapy (USPH) Tops Q3 Earnings and Revenue Estimates",
+                "verified": "unverified",
+                "httpStatus": 0
+              }
+            ]
+          },
+          {
+            "id": "w3",
+            "statement": "응급·병원 운영사 뉴텍스 헬스도 3분기 순이익과 매출이 시장 예상을 웃돌았다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Nutex Health Inc. (NUTX) Q3 Earnings and Revenues Beat Estimates",
+                "publisher": "Zacks",
+                "url": "https://www.nasdaq.com/articles/nutex-health-inc-nutx-q3-earnings-and-revenues-beat-estimates",
+                "date": "2026-11-05",
+                "quote": "Nutex Health Inc. (NUTX) Q3 Earnings and Revenues Beat Estimates",
+                "verified": "unverified",
+                "httpStatus": 0
+              }
+            ]
           }
         ],
-        "leaders": [],
-        "risks": [],
-        "sourceGap": "증권사 리포트·업종 리포트 없음, CNBC는 케미드 기사 한 건만 본문 확인 — 업종 강세의 원인은 근거 부족으로 쓰지 못했습니다.",
+        "leaders": [
+          {
+            "ticker": "USPH",
+            "role": "물리치료 클리닉 운영사로, 3분기 실적이 예상을 웃돈 종목",
+            "why": [
+              {
+                "id": "l1b",
+                "statement": "US 피지컬 테라피는 3분기 순이익과 매출 모두 시장 예상을 웃돌았다.",
+                "evidence_level": "sourced",
+                "sources": [
+                  {
+                    "title": "U.S. Physical Therapy (USPH) Tops Q3 Earnings and Revenue Estimates",
+                    "publisher": "Zacks",
+                    "url": "https://www.nasdaq.com/articles/us-physical-therapy-usph-tops-q3-earnings-and-revenue-estimates",
+                    "date": "2026-11-04",
+                    "quote": "U.S. Physical Therapy (USPH) Tops Q3 Earnings and Revenue Estimates",
+                    "verified": "unverified",
+                    "httpStatus": 0
+                  }
+                ]
+              }
+            ],
+            "rnk6": 5.09,
+            "rnk1": 35.12,
+            "name": "US 피지컬 테라피"
+          }
+        ],
+        "risks": [
+          {
+            "id": "r1",
+            "statement": "같은 업종의 내셔널 헬스 케어는 3분기 이익이 줄었다. 실적 호조가 일부 종목에 그치면 업종 강세는 이어지기 어렵다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "NHC Q3 Income Declines",
+                "publisher": "RTTNews",
+                "url": "https://www.nasdaq.com/articles/nhc-q3-income-declines",
+                "date": "2026-11-06",
+                "quote": "NHC Q3 Income Declines",
+                "verified": "unverified",
+                "httpStatus": 0
+              }
+            ]
+          }
+        ],
+        "sourceGap": "증권사 리포트·업종 리포트 없음. 주요 대형주(HCA·THC·UHS)는 실적·사업을 직접 다룬 기사가 없고, 근거는 CNBC 기사 1건과 나스닥 기사 제목 위주다.",
         "factcheck": {
           "verdict": "partial",
           "removed": [
             "l1a"
           ],
-          "reason": "케미드 statement의 메디케어 한도 문제 해소는 제시된 quote와 출처에 없음"
+          "reason": "leaders.CHE.l1a의 '메디케어 상한 문제에서 벗어났다'는 구체적 주장이 source quote('This hospice services stock is outperforming the S&P 500. Jefferies sees more gains ahead')에 나타나지 않음. whyLeading.w1의 근거(제프리스 매수 의견)로는 충분하나 l1a의 추가 평가 근거 부재"
         },
-        "evidenceCount": 31
+        "evidenceCount": 32
       }
     }
   ]

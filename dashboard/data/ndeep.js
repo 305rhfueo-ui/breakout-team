@@ -1,5 +1,5 @@
 window.NDEEP_DATA = {
-  "generated": "2026-12-22",
+  "generated": "2026-12-23",
   "v": 2,
   "items": {
     "MRNA": {
@@ -4335,26 +4335,26 @@ window.NDEEP_DATA = {
     },
     "ACN": {
       "ticker": "ACN",
-      "headline": "대규모 AI 전환 수요와 OT 보안 인수가 새롭지만, 회사는 이익 개선을 인건비 감소로 설명한다",
+      "headline": "AI 전환 수요와 OT 보안 소프트웨어 인수가 새롭지만, 매출 성장은 아직 한 자릿수 초반",
       "nVerdict": "부분 충족",
       "drivers": [
         {
-          "what": "대규모 AI 전환 프로그램 수요 — 고객 운영을 기술·AI·데이터로 바꾸는 장기 계약이 매니지드 서비스(운영 대행) 매출을 끌고 있다",
-          "kind": "service",
+          "what": "AI를 전제로 한 대규모 사업 재편(리인벤션) 수요 — 고객이 'AI 준비'를 목표로 대형 전환 프로젝트를 발주하는 흐름",
+          "kind": "industry",
           "stage": "매출 발생 중",
-          "since": "2026",
+          "since": "",
           "basis": [
             {
               "id": "d1-b1",
-              "statement": "최고경영자는 대규모 전환 수요가 여전히 강하고 대규모 AI 전환 프로그램이 더 많이 보인다고 밝혔으며, 1억 달러 이상 고객 수주는 연초 누적 104건으로 13% 늘었다고 했다.",
+              "statement": "회사는 1분기 수주 215억 달러와 1억 달러 이상 고객 수주 32건을 들며 AI가 만든 새 기회를 잡고 있다고 밝혔다.",
               "evidence_level": "sourced",
               "sources": [
                 {
-                  "title": "액센추어 실적 보도자료 (2026-06-18)",
-                  "publisher": "액센추어(SEC 공시)",
-                  "url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000031/q3fy26earnings8-kexhibit.htm",
-                  "date": "2026-06-18",
-                  "quote": "Demand for large-scale reinvention remains strong — 104 quarterly client bookings of $100 million or more year-to-date, up 13% — and we are seeing more large-scale AI transformation programs, while executing our strategy to capture new areas of growth.",
+                  "title": "액센추어 실적 보도자료 (2026-12-17)",
+                  "publisher": "액센추어 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000056/q1fy27earnings8-kexhibit.htm",
+                  "date": "2026-12-17",
+                  "quote": "“We continue to see strong demand for reinvention, with $21.5 billion in bookings and 32 quarterly client bookings of $100 million or more. We are delivering significant value for our clients and capturing new opportunities created by AI.",
                   "verified": "ok",
                   "httpStatus": 200
                 }
@@ -4362,14 +4362,14 @@ window.NDEEP_DATA = {
             },
             {
               "id": "d1-b2",
-              "statement": "회사는 재량적 지출 환경은 달라지지 않았지만 고객이 AI 준비를 포함한 대규모 전환을 계속 우선순위에 두고 있다고 경영진 설명에 적었다.",
+              "statement": "경영진 설명은 재량적 지출 환경이 그대로인 가운데 고객이 'AI 준비'를 포함한 대규모 전환 과제를 계속 우선순위에 둔다고 적었다.",
               "evidence_level": "sourced",
               "sources": [
                 {
-                  "title": "액센추어 10-K 경영진 설명",
-                  "publisher": "액센추어(SEC 공시)",
-                  "url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000049/acn-20260831.htm",
-                  "date": "2026-10-16",
+                  "title": "액센추어 10-Q 경영진 설명",
+                  "publisher": "액센추어 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000057/acn-20261130.htm",
+                  "date": "2026-12-17",
                   "quote": "While the discretionary environment is unchanged, clients continue to prioritize large-scale transformations, which include becoming AI-ready.",
                   "verified": "ok",
                   "httpStatus": 200
@@ -4380,15 +4380,15 @@ window.NDEEP_DATA = {
           "revenueImpact": [
             {
               "id": "d1-r1",
-              "statement": "FY26 매니지드 서비스 매출은 달러 기준 8%·현지통화 기준 6% 늘어, 컨설팅(달러 5%·현지통화 3%)보다 빠르게 증가했다.",
+              "statement": "1분기 매출은 194.4억 달러로 1년 전보다 달러 기준 4%, 현지통화 기준 5% 늘었다.",
               "evidence_level": "sourced",
               "sources": [
                 {
-                  "title": "액센추어 10-K 경영진 설명",
-                  "publisher": "액센추어(SEC 공시)",
-                  "url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000049/acn-20260831.htm",
-                  "date": "2026-10-16",
-                  "quote": "In our managed services business, revenues for fiscal 2026 increased 8% in U.S. dollars and 6% in local currency compared to fiscal 2025. … In our consulting business, revenues for fiscal 2026 increased 5% in U.S. dollars and 3% in local currency compared to fiscal 2025.",
+                  "title": "액센추어 실적 보도자료 (2026-12-17)",
+                  "publisher": "액센추어 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000056/q1fy27earnings8-kexhibit.htm",
+                  "date": "2026-12-17",
+                  "quote": "Revenues for the first quarter of fiscal 2027 were $19.44 billion, an increase of 4% in U.S. dollars and 5% in local currency.",
                   "verified": "ok",
                   "httpStatus": 200
                 }
@@ -4396,31 +4396,33 @@ window.NDEEP_DATA = {
             },
             {
               "id": "d1-r2",
-              "statement": "회사는 매니지드 서비스 성장의 배경으로 고객이 기술·AI·데이터로 운영을 바꾸면서 회사의 자체 자산·플랫폼과 인력을 쓰는 흐름을 들었다.",
-              "evidence_level": "sourced",
+              "statement": "근거 없음(출처에 없는 숫자라 제거됨)",
+              "evidence_level": "no_source",
               "sources": [
                 {
-                  "title": "액센추어 10-K 경영진 설명",
-                  "publisher": "액센추어(SEC 공시)",
-                  "url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000049/acn-20260831.htm",
-                  "date": "2026-10-16",
-                  "quote": "Clients continue to be focused on transforming their operations through technology, AI and data, and leveraging our proprietary assets and platforms and talent to drive productivity and cost savings.",
+                  "title": "액센추어 10-Q 경영진 설명",
+                  "publisher": "액센추어 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000057/acn-20261130.htm",
+                  "date": "2026-12-17",
+                  "quote": "Consulting | $ | 10.8 | $ | 9.9 | 9 | % | 10 | % |",
                   "verified": "ok",
                   "httpStatus": 200
                 }
-              ]
+              ],
+              "statementOriginal": "컨설팅 신규 수주는 108억 달러로 1년 전 99억 달러에서 현지통화 기준 10% 늘어, 전환 프로젝트 수요가 수주 쪽에 먼저 찍혔다.",
+              "stripped": true
             },
             {
               "id": "d1-r3",
-              "statement": "회사는 FY26 에 1억 달러 이상 분기 고객 수주가 141건으로 사상 최고에 이르렀다고 밝혔다.",
+              "statement": "다만 성장의 강도는 업종별로 갈려, 헬스·공공과 통신·미디어·테크는 매우 강했지만 소비재(Products)는 미미했다.",
               "evidence_level": "sourced",
               "sources": [
                 {
-                  "title": "액센추어 실적 보도자료 (2026-10-01)",
-                  "publisher": "액센추어(SEC 공시)",
-                  "url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000037/q4fy26earnings8-kexhibit.htm",
-                  "date": "2026-10-01",
-                  "quote": "We exceeded our fourth-quarter revenue guidance range and capped off another year of broad-based growth across our business, grew adjusted EPS 8%, returned a record $11.5 billion to shareholders and reached a new high of 141 quarterly client bookings of $100 million or more.",
+                  "title": "액센추어 10-Q 경영진 설명",
+                  "publisher": "액센추어 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000057/acn-20261130.htm",
+                  "date": "2026-12-17",
+                  "quote": "We experienced local currency revenue growth that was very strong in Health & Public Service and Communications, Media & Technology, solid in Resources, modest in Financial Services and slight in Products.",
                   "verified": "ok",
                   "httpStatus": 200
                 }
@@ -4430,15 +4432,15 @@ window.NDEEP_DATA = {
           "profitImpact": [
             {
               "id": "d1-p1",
-              "statement": "FY26 매출총이익률은 31.9%에서 32.0%로 올랐는데, 회사는 그 개선의 주된 이유를 인건비 감소로 설명했고 AI 전환 수요가 마진을 올렸다는 설명은 넣지 않았다.",
+              "statement": "1분기 영업이익률은 17.2%로 1년 전 GAAP 기준 15.3%보다 올랐지만, 일회성을 뺀 회사 기준(비GAAP) 17.0%와 견주면 거의 제자리다.",
               "evidence_level": "sourced",
               "sources": [
                 {
-                  "title": "액센추어 10-K 경영진 설명",
-                  "publisher": "액센추어(SEC 공시)",
-                  "url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000049/acn-20260831.htm",
-                  "date": "2026-10-16",
-                  "quote": "Gross margin for fiscal 2026 increased as a percentage of revenues to 32.0% from 31.9% during fiscal 2025. The increase in gross margin was primarily due to lower payroll costs, partially offset by an increase in non-payroll costs.",
+                  "title": "액센추어 실적 보도자료 (2026-12-17)",
+                  "publisher": "액센추어 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000056/q1fy27earnings8-kexhibit.htm",
+                  "date": "2026-12-17",
+                  "quote": "GAAP operating margin (operating income as a percentage of revenues) for the quarter was 17.2%, compared to GAAP operating margin of 15.3%, and adjusted operating margin of 17.0% for the first quarter of fiscal 2026.",
                   "verified": "ok",
                   "httpStatus": 200
                 }
@@ -4446,15 +4448,15 @@ window.NDEEP_DATA = {
             },
             {
               "id": "d1-p2",
-              "statement": "일회성 비용을 뺀 회사 기준(비GAAP) 영업이익률은 FY26 15.8%로 FY25 15.6%에서 소폭 올랐다.",
+              "statement": "매출총이익률은 33.1%로 1년 전과 같아, 이익률 개선이 원가 단에서 나온 것은 아니다.",
               "evidence_level": "sourced",
               "sources": [
                 {
-                  "title": "액센추어 10-K 경영진 설명",
-                  "publisher": "액센추어(SEC 공시)",
-                  "url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000049/acn-20260831.htm",
-                  "date": "2026-10-16",
-                  "quote": "Adjusted operating margin for fiscal 2026 was 15.8% compared to adjusted operating margin for fiscal 2025 of 15.6%.",
+                  "title": "액센추어 실적 보도자료 (2026-12-17)",
+                  "publisher": "액센추어 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000056/q1fy27earnings8-kexhibit.htm",
+                  "date": "2026-12-17",
+                  "quote": "Gross margin (gross profit as a percentage of revenues) for the quarter was 33.1%, flat compared to 33.1% in the first quarter of fiscal 2026.",
                   "verified": "ok",
                   "httpStatus": 200
                 }
@@ -4462,35 +4464,33 @@ window.NDEEP_DATA = {
             },
             {
               "id": "d1-p3",
-              "statement": "근거 없음(출처에 없는 숫자라 제거됨)",
-              "evidence_level": "no_source",
+              "statement": "직전 4분기 이익 급증도 일회성을 뺀 기준으로는 9% 증가였고, 1년 전 수치에는 구조조정 비용 주당 0.78달러가 들어 있었다.",
+              "evidence_level": "sourced",
               "sources": [
                 {
-                  "title": "액센추어 10-K 경영진 설명",
-                  "publisher": "액센추어(SEC 공시)",
-                  "url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000049/acn-20260831.htm",
-                  "date": "2026-10-16",
-                  "quote": "The business optimization costs reduced operating margin for fiscal 2026 and fiscal 2025 by 40 and 90 basis points, respectively.",
+                  "title": "액센추어 실적 보도자료 (2026-10-01)",
+                  "publisher": "액센추어 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000037/q4fy26earnings8-kexhibit.htm",
+                  "date": "2026-10-01",
+                  "quote": "GAAP diluted EPS increased 9% over adjusted EPS of $3.03 for the fourth quarter of fiscal 2025, which excludes a $0.78 decrease for business optimization costs.",
                   "verified": "ok",
                   "httpStatus": 200
                 }
-              ],
-              "statementOriginal": "회사는 일회성 구조조정 비용이 FY26 영업이익률을 40bp(0.01%p 단위), FY25 영업이익률을 90bp 낮췄다고 밝혔다 — 회계 기준(GAAP) 이익률 개선에는 이 비용이 줄어든 효과가 섞여 있다.",
-              "stripped": true
+              ]
             }
           ],
           "expectedGrowth": [
             {
               "id": "d1-e1",
-              "statement": "회사 가이던스(회사가 내놓은 전망)는 FY27 매출이 현지통화 기준 3~6% 늘고, 회계 기준 희석 주당순이익이 14.39~14.81달러로 6~9% 증가한다는 것이다.",
+              "statement": "회사 가이던스(전망)는 2027 회계연도 연간 매출이 현지통화 기준 3~6% 늘어난다는 것으로, 1분기 뒤에도 그대로다.",
               "evidence_level": "sourced",
               "sources": [
                 {
-                  "title": "액센추어 실적 보도자료 (2026-10-01)",
-                  "publisher": "액센추어(SEC 공시)",
-                  "url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000037/q4fy26earnings8-kexhibit.htm",
-                  "date": "2026-10-01",
-                  "quote": "Company expects full-year revenue growth of 3% to 6% in local currency … Expects full-year GAAP diluted EPS of $14.39 to $14.81, a 6% to 9% increase, and a 3% to 6% increase over adjusted EPS",
+                  "title": "액센추어 실적 보도자료 (2026-12-17)",
+                  "publisher": "액센추어 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000056/q1fy27earnings8-kexhibit.htm",
+                  "date": "2026-12-17",
+                  "quote": "Accenture delivers strong start to fiscal 2027 with broad-based growth and continued margin expansion; Company continues to expect full-year fiscal 2027 revenue growth to be 3% to 6% in local currency",
                   "verified": "ok",
                   "httpStatus": 200
                 }
@@ -4498,48 +4498,30 @@ window.NDEEP_DATA = {
             },
             {
               "id": "d1-e2",
-              "statement": "근거 없음(출처에 없는 숫자라 제거됨)",
-              "evidence_level": "no_source",
+              "statement": "회사의 연간 주당순이익 전망은 14.11~14.53달러로 낮아졌는데, 환율 영향 약 2%를 빼면 기존 14.39~14.81달러와 같다고 설명한다.",
+              "evidence_level": "sourced",
               "sources": [
                 {
-                  "title": "액센추어 실적 보도자료 (2026-10-01)",
-                  "publisher": "액센추어(SEC 공시)",
-                  "url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000037/q4fy26earnings8-kexhibit.htm",
-                  "date": "2026-10-01",
-                  "quote": "Operating Margin \n| 15.9% – 16.1% \n50 bps – 70 bps expansion over FY26 GAAP operating margin 10 bps – 30 bps expansion over FY26 adjusted operating margin",
+                  "title": "액센추어 실적 보도자료 (2026-12-17)",
+                  "publisher": "액센추어 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000056/q1fy27earnings8-kexhibit.htm",
+                  "date": "2026-12-17",
+                  "quote": "Diluted EPS guidance is now $14.11 to $14.53. Excluding the approximately negative 2% foreign exchange impact, EPS outlook is unchanged at $14.39 to $14.81",
                   "verified": "ok",
                   "httpStatus": 200
                 }
-              ],
-              "statementOriginal": "회사는 FY27 영업이익률 전망을 15.9~16.1%로 제시했는데, FY26 회계 기준 영업이익률보다 50~70bp(0.01%p 단위) 높은 수준이다.",
-              "stripped": true
+              ]
             }
           ],
           "counter": [
             {
               "id": "d1-c1",
-              "statement": "회사는 사업 환경이 경쟁적이었고 FY26 4분기에 여러 사업 영역에서 가격이 낮아졌다고 적었다.",
-              "evidence_level": "sourced",
-              "sources": [
-                {
-                  "title": "액센추어 10-K 경영진 설명",
-                  "publisher": "액센추어(SEC 공시)",
-                  "url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000049/acn-20260831.htm",
-                  "date": "2026-10-16",
-                  "quote": "The business environment remained competitive, and we experienced lower pricing in many areas of the business during the fourth quarter of fiscal 2026. For the full fiscal year 2026, pricing was relatively stable compared to fiscal 2025.",
-                  "verified": "ok",
-                  "httpStatus": 200
-                }
-              ]
-            },
-            {
-              "id": "d1-c2",
-              "statement": "회사는 AI 개발·사용과 관련한 위험이 자사 서비스 수요를 줄일 수 있고 AI 투자가 기대한 성과를 내지 못할 수도 있다고 공시에 적었다.",
+              "statement": "회사 스스로 AI의 발전과 활용이 자사 서비스 수요를 줄일 수 있다고 위험 요인에 적어 두었다.",
               "evidence_level": "sourced",
               "sources": [
                 {
                   "title": "액센추어 실적 보도자료 (2026-10-01)",
-                  "publisher": "액센추어(SEC 공시)",
+                  "publisher": "액센추어 (SEC 공시)",
                   "url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000037/q4fy26earnings8-kexhibit.htm",
                   "date": "2026-10-01",
                   "quote": "risks and uncertainties related to the development and use of AI, including advanced AI, could harm the company’s business, including by reducing demand for our services or if AI investments fail to achieve anticipated benefits, damage our reputation or give rise to legal or regulatory action",
@@ -4549,32 +4531,32 @@ window.NDEEP_DATA = {
               ]
             },
             {
-              "id": "d1-c3",
-              "statement": "재량적 지출 환경이 기간 짧은 소규모 계약을 계속 누르고 있고, FY26 미주 매출은 현지통화 기준 4% 늘었지만 미 연방 사업을 포함한 공공 부문은 줄었다.",
+              "id": "d1-c2",
+              "statement": "대형 전환 프로젝트 수요는 이어지지만, 재량적 지출 위축이 기간 짧은 소규모 계약을 계속 누르고 있다.",
               "evidence_level": "sourced",
               "sources": [
                 {
-                  "title": "액센추어 10-K 경영진 설명",
-                  "publisher": "액센추어(SEC 공시)",
-                  "url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000049/acn-20260831.htm",
-                  "date": "2026-10-16",
-                  "quote": "While we continue to experience demand for these services, particularly large transformation programs, the discretionary spending environment continues to impact smaller contracts with a shorter duration. … Americas revenues increased 4% in local currency, led by growth in Banking & Capital Markets, Software & Platforms, High Tech and Industrials, partially offset by a decline in Public Service, including our U.S. federal business.",
+                  "title": "액센추어 10-Q 경영진 설명",
+                  "publisher": "액센추어 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000057/acn-20261130.htm",
+                  "date": "2026-12-17",
+                  "quote": "While we continue to experience demand for these services, particularly large transformation programs, the discretionary spending environment continues to impact smaller contracts with a shorter duration.",
                   "verified": "ok",
                   "httpStatus": 200
                 }
               ]
             },
             {
-              "id": "d1-c4",
-              "statement": "국내 증권사 리포트는 FY26 3분기 시점에 수요 둔화 우려가 부각됐다고 짚었다.",
+              "id": "d1-c3",
+              "statement": "달러 강세 탓에 달러 기준 매출 증가율이 현지통화 기준보다 약 1.0%p 낮게 찍혔다.",
               "evidence_level": "sourced",
               "sources": [
                 {
-                  "title": "[액센추어 (NYS:ACN)] 중동 리스크에 수요 둔화 우려 부각",
-                  "publisher": "LS증권",
-                  "url": "https://rreport.einfomax.co.kr/report/eqlgexmeiilgmlxgcgxeecq.pdf",
-                  "date": "2026-06-23",
-                  "quote": "- FY 3Q26: 수요 둔화 우려 부각",
+                  "title": "액센추어 10-Q 경영진 설명",
+                  "publisher": "액센추어 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000057/acn-20261130.htm",
+                  "date": "2026-12-17",
+                  "quote": "The U.S. dollar strengthened against various currencies during the first quarter of fiscal 2027 compared to the first quarter of fiscal 2026, resulting in unfavorable currency translation and U.S. dollar revenue growth that was approximately 1.0% lower than our revenue growth in local currency.",
                   "verified": "ok",
                   "httpStatus": 200
                 }
@@ -4583,22 +4565,22 @@ window.NDEEP_DATA = {
           ]
         },
         {
-          "what": "OT 보안(공장·발전소 같은 산업 설비 보안) 사업 인수 — Dragos 과반 지분과 runZero·NetRise 전부",
+          "what": "운영기술(OT·공장·전력망 같은 설비를 돌리는 기술) 보안 소프트웨어 인수 — Dragos 과반 지분과 runZero·NetRise 전부를 사들여 구독형 보안 사업을 얹었다",
           "kind": "service",
-          "stage": "발표만",
+          "stage": "매출 발생 중",
           "since": "2026-06",
           "basis": [
             {
               "id": "d2-b1",
-              "statement": "회사는 OT 보안 선두 업체인 Dragos 의 과반 지분과 runZero·NetRise 전부를 인수하는 계약을 맺었고, 최고경영자는 이것이 진출 가능 시장을 넓히고 플랫폼 중심의 새 성장 기회를 만든다고 설명했다.",
+              "statement": "회사는 Dragos 과반 지분과 runZero·NetRise 지분 100%를 합쳐 기업가치 약 41.75억 달러에 인수하기로 계약했다고 발표했다.",
               "evidence_level": "sourced",
               "sources": [
                 {
-                  "title": "액센추어 실적 보도자료 (2026-06-18)",
-                  "publisher": "액센추어(SEC 공시)",
-                  "url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000031/q3fy26earnings8-kexhibit.htm",
+                  "title": "액센추어 보도자료 — 중요 인프라 방어 강화",
+                  "publisher": "액센추어 (보도자료)",
+                  "url": "https://newsroom.accenture.com/news/2026/accenture-to-strengthen-critical-infrastructure-defense-with-end-to-end-cybersecurity-platform-in-age-of-ai-driven-cyber-threats-and-geopolitical-risk",
                   "date": "2026-06-18",
-                  "quote": "Our agreement to acquire a majority stake in Dragos and all of runZero and NetRise, leaders in OT Security, is the type of move that defines our strategy: it is expanding our addressable market, creating a new platform-led growth opportunity, and is positioning Accenture at the center of one of the most critical cybersecurity challenges our clients face.",
+                  "quote": "Accenture has entered into agreements to acquire a majority stake in Dragos and 100% of runZero and NetRise at a combined enterprise value of approximately $4.175 billion, subject to customary purchase price adjustments.",
                   "verified": "ok",
                   "httpStatus": 200
                 }
@@ -4606,36 +4588,120 @@ window.NDEEP_DATA = {
             },
             {
               "id": "d2-b2",
-              "statement": "FY26 투자활동 현금 유출은 36.17억 달러(3,617백만 달러) 늘었고, 회사는 주된 이유를 기업 인수 지출 증가로 들었다.",
+              "statement": "거래는 2026년 8~9월에 끝낼 것으로 예정돼 있었고, 실제로 이번 분기 투자 현금 유출이 43.19억 달러 늘어난 주된 이유가 기업 인수 지출이라고 경영진이 적었다.",
               "evidence_level": "sourced",
               "sources": [
                 {
-                  "title": "액센추어 10-K 경영진 설명",
-                  "publisher": "액센추어(SEC 공시)",
-                  "url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000049/acn-20260831.htm",
-                  "date": "2026-10-16",
-                  "quote": "Investing activities: The $3,617 million increase in cash used was primarily due to higher spending on business acquisitions.",
+                  "title": "액센추어 보도자료 — 중요 인프라 방어 강화",
+                  "publisher": "액센추어 (보도자료)",
+                  "url": "https://newsroom.accenture.com/news/2026/accenture-to-strengthen-critical-infrastructure-defense-with-end-to-end-cybersecurity-platform-in-age-of-ai-driven-cyber-threats-and-geopolitical-risk",
+                  "date": "2026-06-18",
+                  "quote": "The transactions are expected to close in August or September 2026, subject to customary closing conditions, including receipt of required regulatory approvals.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                },
+                {
+                  "title": "액센추어 10-Q 경영진 설명",
+                  "publisher": "액센추어 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000057/acn-20261130.htm",
+                  "date": "2026-12-17",
+                  "quote": "Investing activities: The $4,319 million increase in cash used was primarily due to higher spending on business acquisitions.",
                   "verified": "ok",
                   "httpStatus": 200
                 }
               ]
             }
           ],
-          "revenueImpact": [],
-          "profitImpact": [],
+          "revenueImpact": [
+            {
+              "id": "d2-r1",
+              "statement": "세 회사를 합친 연간 반복 매출(ARR, 구독처럼 해마다 되풀이되는 매출)은 2026년 6월 기준 약 2.08억 달러로 1년 전보다 53% 늘어난 규모였지만, 회사 전체 FY26 매출 약 740억 달러에 견주면 작다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "액센추어 보도자료 — 중요 인프라 방어 강화",
+                  "publisher": "액센추어 (보도자료)",
+                  "url": "https://newsroom.accenture.com/news/2026/accenture-to-strengthen-critical-infrastructure-defense-with-end-to-end-cybersecurity-platform-in-age-of-ai-driven-cyber-threats-and-geopolitical-risk",
+                  "date": "2026-06-18",
+                  "quote": "Together, Dragos, runZero and NetRise are estimated to generate approximately $208 million in annual recurring revenue as of June 2026, representing 53% year-over-year growth.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                },
+                {
+                  "title": "액센추어 실적 보도자료 (2026-12-17)",
+                  "publisher": "액센추어 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000056/q1fy27earnings8-kexhibit.htm",
+                  "date": "2026-12-17",
+                  "quote": "We serve more than 9,000 clients and generated revenues of approximately $74 billion in fiscal year 2026.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d2-r2",
+              "statement": "모회사가 되는 사이버보안 서비스 사업은 FY26에 약 120억 달러를 벌었고 이번 분기에도 두 자릿수 성장을 이어 갔다고 최고경영자가 실적 발표 콜에서 말했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "Accenture beats Q1 forecasts as consulting bookings grow 9%",
+                  "publisher": "Stock Analysis",
+                  "url": "https://stockanalysis.com/news/acn-q1-fy2027-earnings-beat/",
+                  "date": "2026-12-17",
+                  "quote": "said on the call that the cybersecurity business, which brought in about $12B in fiscal 2026, again grew 'very strong double digits' in the quarter.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "profitImpact": [
+            {
+              "id": "d2-p1",
+              "statement": "인수 관련 비용이 들어가는 일반관리비는 1.30억 달러, 11% 늘어 매출 대비 6.1%에서 6.5%로 올라갔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "액센추어 10-Q 경영진 설명",
+                  "publisher": "액센추어 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000057/acn-20261130.htm",
+                  "date": "2026-12-17",
+                  "quote": "General and administrative costs for the first quarter of fiscal 2027 increased $130 million, or 11%, over the first quarter of fiscal 2026, and increased as a percentage of revenues to 6.5% from 6.1% during this period primarily due to higher non-payroll costs.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
           "expectedGrowth": [],
           "counter": [
             {
               "id": "d2-c1",
-              "statement": "회사는 인수·투자나 사업 통합이 성공하지 못할 수 있다는 위험을 공시에 적었다.",
+              "statement": "회사는 기업을 사들이거나 합치는 일에 성공하지 못할 수 있다고 위험 요인에 적어 두었다.",
               "evidence_level": "sourced",
               "sources": [
                 {
-                  "title": "액센추어 실적 보도자료 (2026-10-01)",
-                  "publisher": "액센추어(SEC 공시)",
-                  "url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000037/q4fy26earnings8-kexhibit.htm",
-                  "date": "2026-10-01",
-                  "quote": "Accenture might not be successful at acquiring, investing in or integrating businesses, entering into joint ventures or divesting businesses",
+                  "title": "액센추어 10-Q 경영진 설명",
+                  "publisher": "액센추어 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000057/acn-20261130.htm",
+                  "date": "2026-12-17",
+                  "quote": "• We might not be successful at acquiring, investing in or integrating businesses, entering into joint ventures or divesting businesses.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d2-c2",
+              "statement": "인수 대금을 치르면서 현금은 8월 말 128억 달러에서 11월 말 74억 달러로 줄었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "액센추어 실적 보도자료 (2026-12-17)",
+                  "publisher": "액센추어 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000056/q1fy27earnings8-kexhibit.htm",
+                  "date": "2026-12-17",
+                  "quote": "Accenture’s total cash balance at November 30, 2026 was $7.4 billion, compared with $12.8 billion at August 31, 2026.",
                   "verified": "ok",
                   "httpStatus": 200
                 }
@@ -4644,54 +4710,40 @@ window.NDEEP_DATA = {
           ]
         }
       ],
-      "growthLink": "코드 33 은 최근 3분기(2025년 11월~2026년 5월 마감 분기)에서 순이익 증가율만 -3%→2.1%→6.4%로 올랐고, 매출 증가율(6%→8.3%→5.6%)과 순이익률(11.8%→10.1%→12.5%)은 꾸준히 오르지 않았다고 계산한다. 이 이익 개선을 회사가 설명한 원인은 새 제품이 아니라 인건비 감소와 일회성 구조조정 비용의 소멸이다 — AI 전환 수요나 OT 보안 인수가 이익을 끌어올렸다는 회사 문장은 없다. 매출 쪽에서만 연결이 있는데, 회사는 매니지드 서비스 성장(FY26 달러 기준 8%)의 배경으로 고객이 기술·AI·데이터로 운영을 바꾸는 흐름을 들었다.",
+      "growthLink": "코드 33을 보면 매출 증가율은 8.3%→5.6%→6.2%로 둔화됐고, 순이익 증가율만 2.1%→6.4%→40.8%로 가팔라졌으며 순이익률은 10.1%→12.5%→10.7%로 들쑥날쑥하다. 이 이익 급증은 새 제품이 아니라 1년 전 같은 분기에 있던 구조조정 비용이 빠진 기저효과가 크다 — 회사도 직전 4분기 주당순이익이 일회성을 뺀 기준으로는 9% 증가였다고 적었다. AI 전환 수요와 OT 보안 인수가 매출 쪽을 받치고 있지만, 회사가 두 가지의 매출 기여를 따로 공시하지 않아 이익 가속과 직접 잇는 근거는 없다.",
       "quality": {
         "newProduct": [
           {
-            "id": "q1-1",
-            "statement": "OT 보안 업체 세 곳 인수가 가장 분명한 신규 사업이고, 회사는 이를 진출 가능 시장을 넓히는 플랫폼 중심의 새 성장 기회라고 설명했다.",
-            "evidence_level": "sourced",
+            "id": "q-np1",
+            "statement": "근거 없음(출처에 없는 숫자라 제거됨)",
+            "evidence_level": "no_source",
             "sources": [
               {
-                "title": "액센추어 실적 보도자료 (2026-06-18)",
-                "publisher": "액센추어(SEC 공시)",
-                "url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000031/q3fy26earnings8-kexhibit.htm",
+                "title": "액센추어 보도자료 — 중요 인프라 방어 강화",
+                "publisher": "액센추어 (보도자료)",
+                "url": "https://newsroom.accenture.com/news/2026/accenture-to-strengthen-critical-infrastructure-defense-with-end-to-end-cybersecurity-platform-in-age-of-ai-driven-cyber-threats-and-geopolitical-risk",
                 "date": "2026-06-18",
-                "quote": "Our agreement to acquire a majority stake in Dragos and all of runZero and NetRise, leaders in OT Security, is the type of move that defines our strategy: it is expanding our addressable market, creating a new platform-led growth opportunity, and is positioning Accenture at the center of one of the most critical cybersecurity challenges our clients face.",
+                "quote": "Together, Dragos, runZero and NetRise are estimated to generate approximately $208 million in annual recurring revenue as of June 2026, representing 53% year-over-year growth.",
                 "verified": "ok",
                 "httpStatus": 200
               }
-            ]
-          },
-          {
-            "id": "q1-2",
-            "statement": "회사는 자신의 전문성을 컨설팅·매니지드 서비스와 자체 자산·플랫폼, 그리고 점점 더 소프트웨어로 전달한다고 적어, 서비스 밖 소프트웨어 비중이 커지는 방향을 밝혔다.",
-            "evidence_level": "sourced",
-            "sources": [
-              {
-                "title": "액센추어 10-K 경영진 설명",
-                "publisher": "액센추어(SEC 공시)",
-                "url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000049/acn-20260831.htm",
-                "date": "2026-10-16",
-                "quote": "We deliver this expertise through consulting, managed services, proprietary assets and platforms, and increasingly, software .",
-                "verified": "ok",
-                "httpStatus": 200
-              }
-            ]
+            ],
+            "statementOriginal": "OT 보안 3사를 묶어 연간 반복 매출 약 2.08억 달러, 1년 전보다 53% 성장하던 구독형 소프트웨어 사업을 새로 얹었다.",
+            "stripped": true
           }
         ],
         "marketShare": [],
         "marketStructure": [
           {
-            "id": "q3-1",
-            "statement": "회사는 자신이 영업하는 시장이 경쟁이 치열하고 효과적으로 경쟁하지 못할 수 있다고 적었다 — 소수 기업이 지배하는 구조라는 근거는 공시에 없다.",
+            "id": "q-ms1",
+            "statement": "회사는 자사가 속한 시장이 경쟁이 치열해 효과적으로 경쟁하지 못할 수도 있다고 위험 요인에 적었다 — 소수가 지배하는 구조라는 근거는 공시에 없다.",
             "evidence_level": "sourced",
             "sources": [
               {
-                "title": "액센추어 실적 보도자료 (2026-10-01)",
-                "publisher": "액센추어(SEC 공시)",
-                "url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000037/q4fy26earnings8-kexhibit.htm",
-                "date": "2026-10-01",
+                "title": "액센추어 실적 보도자료 (2026-12-17)",
+                "publisher": "액센추어 (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000056/q1fy27earnings8-kexhibit.htm",
+                "date": "2026-12-17",
                 "quote": "the markets in which Accenture operates are highly competitive, and Accenture might not be able to compete effectively",
                 "verified": "ok",
                 "httpStatus": 200
@@ -4701,15 +4753,33 @@ window.NDEEP_DATA = {
         ],
         "salesMargin": [
           {
-            "id": "q4-1",
-            "statement": "회사는 가격을 조정하는 동시에 인력 구성 변경과 기술 활용으로 원가·수행 효율을 높여 임금 인상이 마진과 계약 수익성에 주는 영향을 줄이려 한다고 밝혔다.",
+            "id": "q-sm1",
+            "statement": "회사는 경쟁 환경 속에서도 가격, 곧 수주한 일의 계약 수익성이 비교적 안정적이었다고 설명한다.",
             "evidence_level": "sourced",
             "sources": [
               {
-                "title": "액센추어 10-K 경영진 설명",
-                "publisher": "액센추어(SEC 공시)",
-                "url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000049/acn-20260831.htm",
-                "date": "2026-10-16",
+                "title": "액센추어 10-Q 경영진 설명",
+                "publisher": "액센추어 (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000057/acn-20261130.htm",
+                "date": "2026-12-17",
+                "quote": "While the business environment remained competitive, pricing was relatively stable. We define pricing as the contract profitability or margin on the work that we sell.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "costProductivity": [
+          {
+            "id": "q-cp1",
+            "statement": "보상 인상 부담을 이익률에서 덜어 내려고 인력 구성을 바꾸고 기술을 써서 원가와 납기 효율을 높인다고 밝혔다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "액센추어 10-Q 경영진 설명",
+                "publisher": "액센추어 (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000057/acn-20261130.htm",
+                "date": "2026-12-17",
                 "quote": "We strive to adjust pricing as well as drive cost and delivery efficiencies, such as changing the mix of people and utilizing technology, to reduce the impact of compensation increases on our margin and contract profitability.",
                 "verified": "ok",
                 "httpStatus": 200
@@ -4717,52 +4787,16 @@ window.NDEEP_DATA = {
             ]
           },
           {
-            "id": "q4-2",
-            "statement": "근거 없음(출처에 없는 숫자라 제거됨)",
-            "evidence_level": "no_source",
-            "sources": [
-              {
-                "title": "액센추어 실적 보도자료 (2026-10-01)",
-                "publisher": "액센추어(SEC 공시)",
-                "url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000037/q4fy26earnings8-kexhibit.htm",
-                "date": "2026-10-01",
-                "quote": "Operating Margin \n| 15.9% – 16.1% \n50 bps – 70 bps expansion over FY26 GAAP operating margin 10 bps – 30 bps expansion over FY26 adjusted operating margin",
-                "verified": "ok",
-                "httpStatus": 200
-              }
-            ],
-            "statementOriginal": "회사는 FY27 영업이익률 목표를 15.9~16.1%로 두고 FY26 회계 기준보다 50~70bp(0.01%p 단위) 올리겠다고 제시했다.",
-            "stripped": true
-          }
-        ],
-        "costProductivity": [
-          {
-            "id": "q5-1",
-            "statement": "회사는 FY26 1분기에 6개월 비용 최적화 프로그램을 끝냈고 FY26 에 3.08억 달러, FY25 에 6.15억 달러를 주로 퇴직 위로금으로 썼다.",
+            "id": "q-cp2",
+            "statement": "판매·관리비(SG&A)는 매출의 16.0%로 1년 전 16.1%에서 소폭 낮아졌다.",
             "evidence_level": "sourced",
             "sources": [
               {
-                "title": "액센추어 10-K 경영진 설명",
-                "publisher": "액센추어(SEC 공시)",
-                "url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000049/acn-20260831.htm",
-                "date": "2026-10-16",
-                "quote": "During the first quarter of fiscal 2026, we completed our six-month business optimization program and recorded $308 million and $615 million during fiscal 2026 and 2025, respectively, primarily for employee severance.",
-                "verified": "ok",
-                "httpStatus": 200
-              }
-            ]
-          },
-          {
-            "id": "q5-2",
-            "statement": "인력 가동률은 FY26 93%로 FY25 92%에서 올랐고, 자발적 퇴사율은 14%에서 13%로 내려갔다.",
-            "evidence_level": "sourced",
-            "sources": [
-              {
-                "title": "액센추어 10-K 경영진 설명",
-                "publisher": "액센추어(SEC 공시)",
-                "url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000049/acn-20260831.htm",
-                "date": "2026-10-16",
-                "quote": "Utilization for fiscal 2026 was 93%, up from 92% in fiscal 2025. … For fiscal 2026, attrition, excluding involuntary terminations, was 13%, down from 14% in fiscal 2025.",
+                "title": "액센추어 실적 보도자료 (2026-12-17)",
+                "publisher": "액센추어 (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000056/q1fy27earnings8-kexhibit.htm",
+                "date": "2026-12-17",
+                "quote": "Selling, general and administrative (SG&A) expenses for the quarter were $3.10 billion, or 16.0% of revenues, compared with $3.02 billion, or 16.1% of revenues, for the first quarter of fiscal 2026.",
                 "verified": "ok",
                 "httpStatus": 200
               }
@@ -4770,15 +4804,14 @@ window.NDEEP_DATA = {
           }
         ]
       },
-      "narrative": "액센추어에서 새로운 것은 두 가지다. 하나는 고객의 대규모 AI 전환 프로그램을 받아 장기 운영 계약으로 바꾸는 흐름이고, 다른 하나는 2026년 6월에 발표한 OT 보안(산업 설비 보안) 업체 세 곳 인수다. 매출 쪽에는 숫자가 있다 — FY26 매니지드 서비스(운영 대행) 매출이 달러 기준 8% 늘어 컨설팅(5%)보다 빨랐고, 회사는 그 성장의 배경으로 고객이 기술·AI·데이터로 운영을 바꾸는 흐름을 들었다. 1억 달러 이상 분기 고객 수주도 FY26 에 141건으로 사상 최고였다. 반면 이익 쪽 연결은 약하다 — 매출총이익률은 31.9%에서 32.0%로 올랐지만 회사가 밝힌 주된 이유는 인건비 감소이고, 일회성 비용을 뺀 회사 기준 영업이익률도 15.6%에서 15.8%로 올랐을 뿐이다. 회계 기준 이익률 개선에는 FY25 영업이익률을 90bp(0.01%p 단위) 깎았던 구조조정 비용이 사라진 효과가 섞여 있다. OT 보안 인수는 매출·이익 기여를 숫자로 밝힌 자료가 아직 없어 발표 단계에 머문다. 기대 성장률은 회사 가이던스(회사가 내놓은 전망)뿐으로, FY27 매출은 현지통화 기준 3~6% 증가, 희석 주당순이익은 14.39~14.81달러(6~9% 증가), 영업이익률은 15.9~16.1%다. 이 그림을 꺾을 수 있는 것은 회사가 직접 적은 FY26 4분기의 가격 하락, 짧은 계약을 누르는 재량적 지출 환경과 미 연방 사업 감소, 그리고 AI 가 오히려 자사 서비스 수요를 줄일 수 있다는 회사 자신의 위험 문장이다.",
+      "narrative": "새로운 것 두 가지가 확인된다. 하나는 고객이 'AI 준비'를 목표로 발주하는 대규모 사업 재편 수요로, 회사는 1분기 수주 215억 달러와 1억 달러 이상 대형 수주 32건을 들며 AI가 만든 새 기회를 잡고 있다고 했다. 다른 하나는 Dragos 과반 지분과 runZero·NetRise를 기업가치 약 41.75억 달러에 사들여 얹은 OT 보안 소프트웨어 사업이다. 매출로는 1분기 194.4억 달러, 달러 기준 4%·현지통화 기준 5% 증가에 그쳤고, 컨설팅 신규 수주만 현지통화 기준 10% 늘어 수요가 수주 쪽에 먼저 찍혔다. 인수한 세 회사의 연간 반복 매출은 약 2.08억 달러(1년 전보다 53% 증가)로, 회사 전체 FY26 매출 약 740억 달러에 비하면 아직 작다. 이익 쪽은 영업이익률 17.2%가 1년 전 GAAP 15.3%보다 높아 보이지만 일회성을 뺀 17.0%와는 거의 같고, 매출총이익률은 33.1%로 제자리이며, 인수 비용이 섞인 일반관리비는 11% 늘었다. 기대 성장률은 회사 전망 기준 2027 회계연도 매출 현지통화 3~6% 증가, 주당순이익 14.11~14.53달러로, 한 자릿수 초중반을 벗어나지 않는다. 꺾을 수 있는 것은 회사가 직접 적은 위험들이다 — AI 발전이 오히려 서비스 수요를 줄일 수 있고, 재량적 지출 위축이 기간 짧은 소규모 계약을 계속 누르며, 달러 강세가 달러 기준 성장률을 약 1.0%p 깎았다. 정리하면 새로운 것은 있으나 그것이 지금의 이익 증가를 만들었다고 숫자로 보여 주는 근거는 아직 없다.",
       "watch": [
-        "FY27 1분기에 매니지드 서비스 매출 증가율이 컨설팅을 계속 앞서는지 — 현지통화 기준 6%대가 유지되면 AI 기반 운영 전환 수요가 이어진다는 뜻이다",
-        "1억 달러 이상 대형 고객 수주 건수가 FY26 의 141건 흐름을 넘는지, 아니면 줄어드는지",
-        "FY26 4분기에 나타난 가격 하락이 이어져 FY27 영업이익률 가이던스 15.9~16.1% 달성을 막는지",
-        "Dragos·runZero·NetRise 등 OT 보안 사업의 매출이나 수주 기여가 처음으로 숫자로 공시되는지",
-        "미 연방 사업을 포함한 공공 부문 감소가 FY27 에도 매출 증가율을 깎는지"
+        "다음 분기에 사이버보안 사업이 다시 두 자릿수 성장을 이어 간다고 회사가 밝히는지 — OT 보안 인수가 매출로 붙고 있다는 첫 확인",
+        "Dragos·runZero·NetRise의 연간 반복 매출이 인수 시점 약 2.08억 달러보다 늘었다고 공시·콜에서 숫자로 나오는지",
+        "영업이익률이 인수·연구개발 비용에도 회사 전망 범위 안에 남는지, 특히 일반관리비 비중이 6.5%에서 더 오르지 않는지",
+        "컨설팅 신규 수주의 현지통화 10% 증가가 실제 컨설팅 매출 증가율(현재 5%)로 넘어오는지"
       ],
-      "sourceGap": "국내 증권사 리포트 원문 PDF(LS증권 2026-06-23)는 이 환경에 PDF 텍스트 추출 도구가 없어 열지 못하고 제공된 요약만 보았고, FY26 4분기 실적 발표 콜 원고는 자료에 없어 회사가 AI 관련 수주·매출 규모를 숫자로 말한 부분을 확인하지 못했다.",
+      "sourceGap": "실적 발표 콜 원고 원문 PDF와 LS증권 리포트 PDF를 이 환경에서 텍스트로 열지 못해, 콜 발언은 2차 보도 인용으로 대신했다.",
       "factcheck": {
         "verdict": "pass",
         "removed": [],
@@ -4786,28 +4819,34 @@ window.NDEEP_DATA = {
       },
       "status": "done",
       "v": 2,
-      "researchedOn": "2026-11-07",
-      "asOf": "2026-10-16",
-      "why": "지정",
+      "researchedOn": "2026-12-23",
+      "asOf": "2026-12-17",
+      "why": "새 공시",
       "docs": [
+        {
+          "label": "실적 보도자료 (2026-12-17)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000056/q1fy27earnings8-kexhibit.htm",
+          "filingDate": "2026-12-17"
+        },
         {
           "label": "실적 보도자료 (2026-10-01)",
           "url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000037/q4fy26earnings8-kexhibit.htm",
           "filingDate": "2026-10-01"
         },
         {
-          "label": "실적 보도자료 (2026-06-18)",
-          "url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000031/q3fy26earnings8-kexhibit.htm",
-          "filingDate": "2026-06-18"
-        },
-        {
-          "label": "10-K 경영진 설명 (2026-10-16)",
-          "url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000049/acn-20260831.htm",
-          "filingDate": "2026-10-16"
+          "label": "10-Q 경영진 설명 (2026-12-17)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000057/acn-20261130.htm",
+          "filingDate": "2026-12-17"
         }
       ],
       "code33": {
         "rows": [
+          {
+            "periodEnd": "2026-08-31",
+            "revenueYoy": 6.2,
+            "netIncomeYoy": 40.8,
+            "netMargin": 10.7
+          },
           {
             "periodEnd": "2026-05-31",
             "revenueYoy": 5.6,
@@ -4819,12 +4858,6 @@ window.NDEEP_DATA = {
             "revenueYoy": 8.3,
             "netIncomeYoy": 2.1,
             "netMargin": 10.1
-          },
-          {
-            "periodEnd": "2025-11-30",
-            "revenueYoy": 6,
-            "netIncomeYoy": -3,
-            "netMargin": 11.8
           }
         ],
         "rising": {
@@ -4835,6 +4868,17 @@ window.NDEEP_DATA = {
         "all": false
       },
       "quarters": [
+        {
+          "periodEnd": "2026-08-31",
+          "revenue": 18679110000,
+          "netIncome": 1991267000,
+          "yoy": {
+            "revenue": 6.2,
+            "profit": 39.7,
+            "netIncome": 40.8,
+            "priorEnd": "2025-08-31"
+          }
+        },
         {
           "periodEnd": "2026-05-31",
           "revenue": 18718144000,
@@ -4867,24 +4911,13 @@ window.NDEEP_DATA = {
             "netIncome": -3,
             "priorEnd": "2024-11-30"
           }
-        },
-        {
-          "periodEnd": "2025-08-31",
-          "revenue": 17596260000,
-          "netIncome": 1413963000,
-          "yoy": {
-            "revenue": 7.3,
-            "profit": -12.9,
-            "netIncome": -16.1,
-            "priorEnd": "2024-08-31"
-          }
         }
       ],
       "consensus": {
-        "saleCy": 4.38,
-        "saleNy": 5.08,
-        "epsCy": 4.96,
-        "epsNy": 8.36
+        "saleCy": 2.57,
+        "saleNy": 5.15,
+        "epsCy": 3.1,
+        "epsNy": 8.75
       }
     },
     "GKOS": {
@@ -178791,6 +178824,2454 @@ window.NDEEP_DATA = {
         "saleNy": 15.11,
         "epsCy": 11.96,
         "epsNy": 15.93
+      }
+    },
+    "AMR": {
+      "ticker": "AMR",
+      "headline": "새로 생긴 건 야금탄 세액공제와 신규 저휘발분 광산뿐, 손실은 아직 커지는 중",
+      "nVerdict": "부분 충족",
+      "drivers": [
+        {
+          "what": "IRC 섹션 45X 세액공제 — 야금탄이 미국 '핵심 광물' 목록에 들어가면서 생산원가의 일정 비율을 현금으로 돌려받는 새 제도",
+          "kind": "industry",
+          "stage": "이익 기여 중",
+          "since": "2025-07",
+          "basis": [
+            {
+              "id": "d1b1",
+              "statement": "2025년 7월 4일 시행된 'One Big Beautiful Bill Act'로 야금탄이 핵심 광물 목록에 추가되면서 회사가 IRC 섹션 45X 세액공제 대상이 됐다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "알파 메탈러지컬 리소시스 10-Q 경영진 설명 (2026-11-06)",
+                  "publisher": "알파 메탈러지컬 리소시스 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1704715/000170471526000042/amr-20260930.htm",
+                  "date": "2026-11-06",
+                  "quote": "On July 4, 2025, legislation commonly referred to as the “One Big Beautiful Bill Act” (“OBBBA”) was signed into law. As part of the OBBBA, metallurgical coal was added to the list of “applicable critical minerals” making us eligible for the IRC Section 45X tax credit (also known as the advanced manufacturing production credit).",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1b2",
+              "statement": "회사는 2026년 1분기부터 이 공제 대상이 됐다고 밝혔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "알파 메탈러지컬 리소시스 10-Q 경영진 설명 (2026-11-06)",
+                  "publisher": "알파 메탈러지컬 리소시스 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1704715/000170471526000042/amr-20260930.htm",
+                  "date": "2026-11-06",
+                  "quote": "During the first quarter of 2026, we became eligible for the IRC Section 45X tax credit (refer to Note 1 to the Condensed Consolidated Financial Statements) which generally provides for a refundable tax credit equal to 2.5% of production costs for metallurgical coal produced and sold during the period.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "revenueImpact": [],
+          "profitImpact": [
+            {
+              "id": "d1p1",
+              "statement": "환급형 세액공제는 야금탄 생산원가의 2.5%이고, 3분기 940만 달러·9개월 누적 2,370만 달러를 석탄 판매원가에서 깎는 방식으로 반영했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "알파 메탈러지컬 리소시스 10-Q 경영진 설명 (2026-11-06)",
+                  "publisher": "알파 메탈러지컬 리소시스 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1704715/000170471526000042/amr-20260930.htm",
+                  "date": "2026-11-06",
+                  "quote": "The IRC Section 45X tax credit will generally provide us with a refundable tax credit equal to 2.5% of production costs for metallurgical coal produced and sold in tax years 2026 through 2029. As the IRC Section 45X tax credit is refundable, we account for the tax credit as a government grant. We are currently analyzing the financial impact of the IRC Section 45X credit and expect that it will serve as a source of additional liquidity in future years. For the three and nine months ended September 30, 2026, we recorded $9.4 million and $23.7 million, respectively, of estimated grant income as a reduction in cost of coal sales.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1p2",
+              "statement": "그럼에도 3분기 톤당 비GAAP(일회성을 뺀 회사 기준) 판매원가는 9.9% 올라, 공제는 인건비·자재비 상승을 일부 상쇄하는 데 그쳤다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "알파 메탈러지컬 리소시스 10-Q 경영진 설명 (2026-11-06)",
+                  "publisher": "알파 메탈러지컬 리소시스 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1704715/000170471526000042/amr-20260930.htm",
+                  "date": "2026-11-06",
+                  "quote": "The increase was attributable to a 1.6% increase in coal sales volumes combined with a 9.9% increase in our average non-GAAP cost of coal sales per ton. Compared with the prior year period, increases in labor and benefits costs, as well as inflationary impacts on supply costs, including increases in certain supply costs due to changing trade policies and ongoing conflicts in Europe and the Middle East, and increases in royalties and taxes due to higher sales realizations, were partially offset by the benefit of the IRC Section 45X tax credit.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "expectedGrowth": [
+            {
+              "id": "d1e1",
+              "statement": "회사 자체 예비 분석으로는 이 공제의 연간 현금 효과가 2,000만~4,000만 달러 범위일 수 있다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "알파 메탈러지컬 리소시스 10-Q 경영진 설명 (2026-11-06)",
+                  "publisher": "알파 메탈러지컬 리소시스 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1704715/000170471526000042/amr-20260930.htm",
+                  "date": "2026-11-06",
+                  "quote": "Based on preliminary analysis, we currently believe the annual cash benefit of the tax credit may be in the range of $20 million to $40 million, dependent upon the amount of qualifying production costs incurred in a given year.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "counter": [
+            {
+              "id": "d1c1",
+              "statement": "이 공제는 2026~2029 과세연도에만 적용되고 금액도 그해 적격 생산원가에 달려 있어, 영구적인 이익 기반이 아니다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "알파 메탈러지컬 리소시스 10-Q 경영진 설명 (2026-11-06)",
+                  "publisher": "알파 메탈러지컬 리소시스 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1704715/000170471526000042/amr-20260930.htm",
+                  "date": "2026-11-06",
+                  "quote": "The IRC Section 45X tax credit will generally provide us with a refundable tax credit equal to 2.5% of production costs for metallurgical coal produced and sold in tax years 2026 through 2029. … Based on preliminary analysis, we currently believe the annual cash benefit of the tax credit may be in the range of $20 million to $40 million, dependent upon the amount of qualifying production costs incurred in a given year.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "what": "킹스턴 와일드캣(Kingston Wildcat) — 웨스트버지니아 페이엣 카운티에 새로 연 저휘발분(low-vol) 지하 광산",
+          "kind": "product",
+          "stage": "매출 발생 중",
+          "since": "2026-06",
+          "basis": [
+            {
+              "id": "d2b1",
+              "statement": "신규 지하 광산 킹스턴 와일드캣이 2026년 2분기에 생산을 시작했고, 개발비 때문에 설비 투자가 통상 유지보수 수준을 넘었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "알파 메탈러지컬 리소시스 10-Q 경영진 설명 (2026-11-06)",
+                  "publisher": "알파 메탈러지컬 리소시스 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1704715/000170471526000042/amr-20260930.htm",
+                  "date": "2026-11-06",
+                  "quote": "Our capital expenditure levels were elevated above normal maintenance levels due to development efforts related to our new Kingston Wildcat underground mine which began production during the second quarter of 2026.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d2b2",
+              "statement": "회사는 2026년 상반기에 이 저휘발분 광산의 개발 작업을 마쳤다고 밝혔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "알파 메탈러지컬 리소시스 투자자 설명자료 (2026-11-06)",
+                  "publisher": "알파 메탈러지컬 리소시스 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1704715/000170471526000041/amrinvestorpresentation1.htm",
+                  "date": "2026-11-06",
+                  "quote": "Completed development work in the first half of 2026 to bring Kingston Wildcat online — The new low-vol mine is located in Fayette County, West Virginia — Full run-rate production expected to be ~900k tons",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "revenueImpact": [
+            {
+              "id": "d2r1",
+              "statement": "회사는 이 광산의 매출을 따로 공개하지 않았고, 3분기 석탄 매출이 3,540만 달러(6.7%) 늘어난 주된 이유로는 고품질 석탄으로의 판매 구성 이동에 따른 평균 실현단가 5.0% 상승을 들었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "알파 메탈러지컬 리소시스 10-Q 경영진 설명 (2026-11-06)",
+                  "publisher": "알파 메탈러지컬 리소시스 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1704715/000170471526000042/amr-20260930.htm",
+                  "date": "2026-11-06",
+                  "quote": "Coal revenues. Coal revenues increased $35.4 million, or 6.7%, for the three months ended September 30, 2026 compared to the prior year period. The increase was primarily attributable to a 5.0% increase in our average coal sales realization as sales shifted toward relatively higher quality coal with stronger pricing in the current year period. In addition, coal sales volumes increased 1.6% compared to the prior year period driven largely by changes in the timing of shipments as DTA’s planned equipment outage in June delayed certain shipments into the current quarter.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "profitImpact": [],
+          "expectedGrowth": [
+            {
+              "id": "d2e1",
+              "statement": "회사는 이 광산의 완전 가동 기준 생산량을 약 90만 톤으로 본다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "알파 메탈러지컬 리소시스 투자자 설명자료 (2026-11-06)",
+                  "publisher": "알파 메탈러지컬 리소시스 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1704715/000170471526000041/amrinvestorpresentation1.htm",
+                  "date": "2026-11-06",
+                  "quote": "Completed development work in the first half of 2026 to bring Kingston Wildcat online — The new low-vol mine is located in Fayette County, West Virginia — Full run-rate production expected to be ~900k tons",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d2e2",
+              "statement": "회사 가이던스(회사가 내놓은 전망)의 2027년 야금탄 출하량은 1,310만~1,410만 톤으로, 2026년 1,320만~1,400만 톤과 사실상 같은 수준이다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "알파 메탈러지컬 리소시스 3분기 실적 보도자료 (2026-11-06)",
+                  "publisher": "알파 메탈러지컬 리소시스 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1704715/000170471526000041/pressrelease9302026.htm",
+                  "date": "2026-11-06",
+                  "quote": "For sales volumes, Alpha expects to ship between 13.1 million and 14.1 million metallurgical tons, as well as another 1.2 million to 1.6 million tons of incidental thermal coal, bringing total 2027 shipment expectations to a range of 14.3 million to 15.7 million tons for the year. … Metallurgical | 13.2 | 14.0 | 13.1 | 14.1 |",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "counter": [
+            {
+              "id": "d2c1",
+              "statement": "수출 터미널 DTA의 스태커 리클레이머 교체에 약 2년이 걸릴 전망이고, 그동안 처리량이 느려져 더 비싼 대체 터미널을 써야 해 운임·하역비가 늘 수 있다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "알파 메탈러지컬 리소시스 10-Q 경영진 설명 (2026-11-06)",
+                  "publisher": "알파 메탈러지컬 리소시스 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1704715/000170471526000042/amr-20260930.htm",
+                  "date": "2026-11-06",
+                  "quote": "Given the custom nature of the SR1, a full replacement, which would include design, engineering, construction and installation, is likely to take approximately two years. During this period, throughput at the DTA facility may be slowed, requiring us to utilize other, more costly alternative terminals to load customer vessels, which may increase freight and handling costs.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d2c2",
+              "statement": "회사는 세계 철강 수요 약세가 야금탄 가격을 계속 누르고 있다고 적었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "알파 메탈러지컬 리소시스 10-Q 경영진 설명 (2026-11-06)",
+                  "publisher": "알파 메탈러지컬 리소시스 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1704715/000170471526000042/amr-20260930.htm",
+                  "date": "2026-11-06",
+                  "quote": "As discussed in the “Market Overview” presented above, global economic conditions and uncertainty driven by geopolitical unrest are influencing factors in the metallurgical coal markets. Met coal prices continue to be restrained by weak global steel demand.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "growthLink": "코드 33은 세 줄이 모두 꺾여 있다. 매출 증가율은 -1.2% → -10.4% → +6.7%로 마지막 분기에만 올라왔고, 순이익률은 세 분기 내내 마이너스(-2.1% · -2.5% · -1.7%)다. 3분기 매출 반등을 회사는 새 제품이 아니라 고품질 석탄으로의 판매 구성 이동(평균 실현단가 5.0% 상승)과 6월 DTA 설비 정지로 밀린 선적이 3분기로 넘어온 일정 효과로 설명한다. 45X 세액공제가 분기 940만 달러만큼 원가를 깎았지만 톤당 원가가 9.9% 올라 적자를 메우지 못했다.",
+      "quality": {
+        "newProduct": [
+          {
+            "id": "q1a",
+            "statement": "새로 생긴 생산 자산은 2026년 2분기에 생산을 시작한 저휘발분 광산 킹스턴 와일드캣이다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "알파 메탈러지컬 리소시스 10-Q 경영진 설명 (2026-11-06)",
+                "publisher": "알파 메탈러지컬 리소시스 (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1704715/000170471526000042/amr-20260930.htm",
+                "date": "2026-11-06",
+                "quote": "Our capital expenditure levels were elevated above normal maintenance levels due to development efforts related to our new Kingston Wildcat underground mine which began production during the second quarter of 2026.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "marketShare": [
+          {
+            "id": "q2a",
+            "statement": "근거 없음(출처에 없는 숫자라 제거됨)",
+            "evidence_level": "no_source",
+            "sources": [
+              {
+                "title": "알파 메탈러지컬 리소시스 투자자 설명자료 (2026-11-06)",
+                "publisher": "알파 메탈러지컬 리소시스 (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1704715/000170471526000041/amrinvestorpresentation1.htm",
+                "date": "2026-11-06",
+                "quote": "Accounts for 1/5 of total U.S. met coal production, essential to the steelmaking process that enables global infrastructure growth.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ],
+            "statementOriginal": "회사는 자신이 미국 야금탄 생산의 5분의 1을 담당하는 1위 생산자라고 밝혔다.",
+            "stripped": true
+          },
+          {
+            "id": "q2b",
+            "statement": "다만 9개월 석탄 판매량은 1년 전보다 3.8% 줄어, 물량 기준으로 점유율이 늘고 있다는 근거는 없다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "알파 메탈러지컬 리소시스 10-Q 경영진 설명 (2026-11-06)",
+                "publisher": "알파 메탈러지컬 리소시스 (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1704715/000170471526000042/amr-20260930.htm",
+                "date": "2026-11-06",
+                "quote": "Non-GAAP Coal revenues. Non-GAAP coal revenues decreased $9.9 million, or 0.7%, for the nine months ended September 30, 2026 compared to the prior year period. The decrease was due to a 3.8% decline in coal sales volumes, largely driven by lower levels of purchased coal, partially offset by a $3.74, or 3.2%, increase in our non-GAAP coal sales realization resulting from a shift in sales mix toward relatively higher quality coal with stronger pricing levels in the current period.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "marketStructure": [
+          {
+            "id": "q3a",
+            "statement": "근거 없음(출처에 없는 숫자라 제거됨)",
+            "evidence_level": "no_source",
+            "sources": [
+              {
+                "title": "알파 메탈러지컬 리소시스 투자자 설명자료 (2026-11-06)",
+                "publisher": "알파 메탈러지컬 리소시스 (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1704715/000170471526000041/amrinvestorpresentation1.htm",
+                "date": "2026-11-06",
+                "quote": "14.1 13.0 9.3 9.0 8.6 Source: Peer 2025 10-K reports LARGEST AND MOST DIVERSE U.S. METALLURGICAL COAL PRODUCER",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ],
+            "statementOriginal": "2025년 야금탄 판매량 기준 미국 주요 생산자는 1,410만·1,300만·930만·900만·860만 톤으로, 소수 업체가 나눠 갖는 구조다.",
+            "stripped": true
+          },
+          {
+            "id": "q3b",
+            "statement": "회사는 우드맥킨지 자료를 들어 2031년 이후 세계 야금탄 공급이 줄고 신규 공급이 제한적이라고 본다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "알파 메탈러지컬 리소시스 투자자 설명자료 (2026-11-06)",
+                "publisher": "알파 메탈러지컬 리소시스 (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1704715/000170471526000041/amrinvestorpresentation1.htm",
+                "date": "2026-11-06",
+                "quote": "Source: 1 Wood Mackenzie, 2024 data. 2 Wood Mackenzie, 2026 data. Robust Growth in Steel Demand Global Finished Steel Demand (Metric Tonnes)1 Met Coal Supply Expected to Decline After 2031 Global Met Coal Production (Metric Tonnes)2 OUTLOOK FOR METALLURGICAL COAL REMAINS ROBUST WITH STRONG LONG-TERM DEMAND AND LIMITED NEW SUPPLY",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "salesMargin": [
+          {
+            "id": "q4a",
+            "statement": "2027년 국내 고객에게 야금탄 약 350만 톤을 톤당 평균 135.48달러에 공급하기로 약정했다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "알파 메탈러지컬 리소시스 3분기 실적 보도자료 (2026-11-06)",
+                "publisher": "알파 메탈러지컬 리소시스 (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1704715/000170471526000041/pressrelease9302026.htm",
+                "date": "2026-11-06",
+                "quote": "Alpha has committed approximately 3.5 million tons of metallurgical coal to domestic customers for shipment in the 2027 calendar year at an average price of $135.48 per ton.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "q4b",
+            "statement": "판매 구성을 고품질 석탄 쪽으로 옮겨 3분기 톤당 평균 실현단가를 6.15달러(5.4%) 끌어올렸다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "알파 메탈러지컬 리소시스 10-Q 경영진 설명 (2026-11-06)",
+                "publisher": "알파 메탈러지컬 리소시스 (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1704715/000170471526000042/amr-20260930.htm",
+                "date": "2026-11-06",
+                "quote": "The increase was primarily attributable to a $6.15, or 5.4%, increase in our average non-GAAP coal sales realization as sales shifted toward relatively higher quality coal with stronger pricing in the current year period.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "costProductivity": [
+          {
+            "id": "q5a",
+            "statement": "2026년 4월 갱도 지보재를 만드는 신설 법인 Centauri Ground Support LLC 지분 49%에 최대 940만 달러를 투자하기로 해, 광산 자재를 자체 조달하려 하고 있다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "알파 메탈러지컬 리소시스 10-Q 경영진 설명 (2026-11-06)",
+                "publisher": "알파 메탈러지컬 리소시스 (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1704715/000170471526000042/amr-20260930.htm",
+                "date": "2026-11-06",
+                "quote": "In April 2026, we committed to invest up to $9.4 million for a 49% partnership interest in Centauri Ground Support LLC. As of September 30, 2026, $4.9 million of the commitment has been funded. The newly formed entity plans to develop a manufacturing facility in Putnam County, West Virginia, to produce ground support products primarily to be sold to us for use in our mining operations.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "q5b",
+            "statement": "근거 없음(출처에 없는 숫자라 제거됨)",
+            "evidence_level": "no_source",
+            "sources": [
+              {
+                "title": "알파 메탈러지컬 리소시스 투자자 설명자료 (2026-11-06)",
+                "publisher": "알파 메탈러지컬 리소시스 (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1704715/000170471526000041/amrinvestorpresentation1.htm",
+                "date": "2026-11-06",
+                "quote": "Ongoing investments are in process at DTA for infrastructure and equipment upgrades to improve the efficiency of the facility and drive a small incremental expansion in volume capacity",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ],
+            "statementOriginal": "지분 65%를 가진 수출 터미널 DTA에는 설비 효율을 높이고 처리 물량을 소폭 늘리기 위한 투자가 진행 중이다.",
+            "stripped": true
+          }
+        ]
+      },
+      "narrative": "알파 메탈러지컬 리소시스에서 새로 생긴 것은 두 가지다. 첫째는 2025년 7월 시행된 'One Big Beautiful Bill Act'로 야금탄이 핵심 광물에 들어가면서 받게 된 IRC 섹션 45X 세액공제고, 둘째는 2026년 2분기에 생산을 시작한 저휘발분 광산 킹스턴 와일드캣이다. 세액공제는 생산원가의 2.5%를 현금으로 돌려주는 제도로, 3분기 940만 달러·9개월 누적 2,370만 달러를 석탄 판매원가에서 깎는 방식으로 이미 숫자에 들어와 있다. 반면 신규 광산은 회사가 개별 매출을 공개하지 않았고, 3분기 석탄 매출이 3,540만 달러(6.7%) 늘어난 이유로 회사가 든 것은 고품질 석탄으로의 판매 구성 이동에 따른 평균 실현단가 5.0% 상승과 6월 터미널 설비 정지로 밀린 선적이 3분기로 넘어온 일정 효과였다. 즉 새 제품이 매출을 끌어올린 그림이 아니다. 이익 쪽은 세액공제에도 불구하고 3분기 톤당 비GAAP 판매원가가 9.9% 올라, 순손실이 1년 전보다 커졌다. 기대 성장률은 회사 가이던스뿐인데, 2027년 야금탄 출하량 1,310만~1,410만 톤은 2026년 1,320만~1,400만 톤과 사실상 같고 국내 약정 단가도 톤당 135.48달러로 올해와 비슷하다. 회사가 직접 밝힌 수치 중 가장 확실한 증분은 45X 세액공제의 연간 2,000만~4,000만 달러 현금 효과인데, 이는 2026~2029 과세연도에 한정되고 금액도 그해 적격 생산원가에 달려 있다. 꺾을 수 있는 것은 분명하다 — 수출 터미널 DTA의 스태커 리클레이머 교체에 약 2년이 걸리는 동안 더 비싼 대체 터미널을 써야 하고, 회사 스스로 세계 철강 수요 약세가 야금탄 가격을 계속 누르고 있다고 적었다. 결론적으로 새로운 것은 있으나 그것이 만들어 낸 이익 성장은 아직 없다.",
+      "watch": [
+        "45X 세액공제가 다음 분기에도 비슷한 규모로 원가를 낮추는지, 연간 효과가 회사가 말한 범위 안에 들어오는지",
+        "2027년 수출 물량의 가격이 어느 수준에서 확정되는지 — 지금은 국내 물량만 약정돼 있다",
+        "킹스턴 와일드캣이 완전 가동에 도달해 전체 판매량과 저휘발분 비중을 실제로 늘리는지",
+        "터미널 설비 교체 기간에 대체 터미널 사용으로 운임·하역비가 얼마나 늘고, 보험금이 실제로 들어오는지"
+      ],
+      "sourceGap": "3분기 실적 발표 콜 원고 원문과 국내 증권사 리포트를 구하지 못해, 회사 가이던스 밖의 2027년 매출·이익 추정은 확인하지 못했다.",
+      "factcheck": {
+        "verdict": "pass",
+        "removed": [],
+        "reasons": []
+      },
+      "status": "done",
+      "v": 2,
+      "researchedOn": "2026-12-23",
+      "asOf": "2026-11-06",
+      "why": "신규",
+      "docs": [
+        {
+          "label": "실적 보도자료 (2026-11-06)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1704715/000170471526000041/amrinvestorpresentation1.htm",
+          "filingDate": "2026-11-06"
+        },
+        {
+          "label": "실적 보도자료 (2026-11-06)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1704715/000170471526000041/pressrelease9302026.htm",
+          "filingDate": "2026-11-06"
+        },
+        {
+          "label": "실적 보도자료 (2026-10-23)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1704715/000170471526000038/a102326preliminarypressrel.htm",
+          "filingDate": "2026-10-23"
+        },
+        {
+          "label": "10-Q 경영진 설명 (2026-11-06)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1704715/000170471526000042/amr-20260930.htm",
+          "filingDate": "2026-11-06"
+        }
+      ],
+      "code33": {
+        "rows": [
+          {
+            "periodEnd": "2026-09-30",
+            "revenueYoy": 6.7,
+            "netIncomeYoy": -68.5,
+            "netMargin": -1.7
+          },
+          {
+            "periodEnd": "2026-06-30",
+            "revenueYoy": -10.4,
+            "netIncomeYoy": -147.3,
+            "netMargin": -2.5
+          },
+          {
+            "periodEnd": "2026-03-31",
+            "revenueYoy": -1.2,
+            "netIncomeYoy": 67.5,
+            "netMargin": -2.1
+          }
+        ],
+        "rising": {
+          "revenue": false,
+          "netIncome": false,
+          "netMargin": false
+        },
+        "all": false
+      },
+      "quarters": [
+        {
+          "periodEnd": "2026-09-30",
+          "revenue": 560579000,
+          "netIncome": -9293000,
+          "yoy": {
+            "revenue": 6.7,
+            "profit": -218.4,
+            "netIncome": -68.5,
+            "priorEnd": "2025-09-30"
+          }
+        },
+        {
+          "periodEnd": "2026-06-30",
+          "revenue": 491505000,
+          "netIncome": -12252000,
+          "yoy": {
+            "revenue": -10.4,
+            "profit": -495.5,
+            "netIncome": -147.3,
+            "priorEnd": "2025-06-30"
+          }
+        },
+        {
+          "periodEnd": "2026-03-31",
+          "revenue": 523533000,
+          "netIncome": -11032000,
+          "yoy": {
+            "revenue": -1.2,
+            "profit": 74,
+            "netIncome": 67.5,
+            "priorEnd": "2025-03-31"
+          }
+        },
+        {
+          "periodEnd": "2025-12-31",
+          "revenue": 519060000,
+          "netIncome": -17271000,
+          "yoy": {
+            "revenue": -15.7,
+            "profit": -313.4,
+            "netIncome": -711.2,
+            "priorEnd": "2024-12-31"
+          }
+        }
+      ],
+      "consensus": {
+        "saleCy": 0.64,
+        "saleNy": 10.16,
+        "epsCy": -38.34,
+        "epsNy": -392.04
+      }
+    },
+    "STRD": {
+      "ticker": "STRD",
+      "headline": "Digital Credit 확장과 클라우드 구독 전환이 새 축, 소프트웨어 매출은 아직 제자리",
+      "nVerdict": "충족",
+      "drivers": [
+        {
+          "id": "d1",
+          "what": "Digital Credit — 비트코인을 담보로 삼은 우선주 묶음(STRD 포함)을 새 자산군으로 키우는 사업과, 그 배당을 받치려고 만든 USD Reserve·USD Cash 중심의 자본관리 체계",
+          "kind": "service",
+          "stage": "이익 기여 중",
+          "since": "2026-06",
+          "basis": [
+            {
+              "id": "d1b1",
+              "statement": "이사회는 우선주를 강화하고 유동성을 높이려고 Digital Credit 자본관리 체계를 채택했고, 뒤이어 USD Cash 를 여섯 번째 구성요소로 더했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "Strategy 10-Q 경영진 설명 (2026-11-02)",
+                  "publisher": "Strategy Inc (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1050446/000105044626000060/mstr-20260930.htm",
+                  "date": "2026-11-02",
+                  "quote": "In June 2026, our board of directors adopted a capital management framework, which we refer to as our “Digital Credit Capital Framework,” designed to strengthen our Preferred Stock, enhance liquidity, preserve long-term bitcoin exposure, and support long-term value creation for our stockholders. In August 2026, we added USD Cash as a sixth component of the framework.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1b2",
+              "statement": "회사는 STRC 를 2026년 11월 1일부터, STRF·STRK·STRD 를 2027년 1월 1일부터 일일 배당으로 바꿨다고 밝혔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "Strategy 3분기 실적 보도자료 (2026-10-29)",
+                  "publisher": "Strategy Inc (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1050446/000105044626000047/mstr-20261029x8kxex9912.htm",
+                  "date": "2026-10-29",
+                  "quote": "Upgraded STRC to daily dividends starting November 1, 2026 and STRF, STRK, and STRD to daily dividends starting January 1, 2027",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "revenueImpact": [
+            {
+              "id": "d1r1",
+              "statement": "창업자 마이클 세일러는 Digital Credit 이 상장 증권 열 종목에 명목가치 160억 달러로 커졌고 회사가 이 업계를 84% 점유율로 이끌고 있다고 밝혔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "Strategy 3분기 실적 보도자료 (2026-10-29)",
+                  "publisher": "Strategy Inc (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1050446/000105044626000047/mstr-20261029x8kxex9912.htm",
+                  "date": "2026-10-29",
+                  "quote": "Digital Credit continues to grow, with $16 billion in notional value across ten publicly listed securities. Strategy continues to lead this industry with 84% market share and STRC returning to strength,” said Michael Saylor, Founder and Executive Chairman.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1r2",
+              "statement": "회사는 7월 실적 발표에서 STRC 발행으로 올해 들어 75.3억 달러를 모아 254% 성장했다고 밝혔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "Strategy 2분기 실적 보도자료 (2026-07-30)",
+                  "publisher": "Strategy Inc (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1050446/000162828026051027/mstr-20260730x8kxex991.htm",
+                  "date": "2026-07-30",
+                  "quote": "STRC issuances raised $7.53 billion year to date 2026, representing a 254% growth",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "profitImpact": [
+            {
+              "id": "d1p1",
+              "statement": "3분기 이자수익 4,710만 달러는 USD Reserve 를 만든 뒤 쌓아 온 USD 자산에서 나왔고, 그 잔액은 9월 말 58.0억 달러다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "Strategy 10-Q 경영진 설명 (2026-11-02)",
+                  "publisher": "Strategy Inc (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1050446/000105044626000060/mstr-20260930.htm",
+                  "date": "2026-11-02",
+                  "quote": "For the three and nine months ended September 30, 2026, interest income of $47.1 million and $79.5 million was primarily due to interest earned on the cash and cash equivalents and short-term investments held in our USD Assets, which we began building following the establishment of the USD Reserve in December 2025 and which totaled $5.80 billion as of September 30, 2026.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1p2",
+              "statement": "3분기 우선주 배당금은 4.196억 달러로 1년 전 1.399억 달러에서 늘어, Digital Credit 확대는 고정 지급 부담으로도 돌아온다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "Strategy 3분기 실적 보도자료 (2026-10-29)",
+                  "publisher": "Strategy Inc (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1050446/000105044626000047/mstr-20261029x8kxex9912.htm",
+                  "date": "2026-10-29",
+                  "quote": "Net income attributable to common stockholders for the third quarter of 2026 was $19.12 billion, reflecting $419.6 million of dividends on preferred stock, compared to net income attributable to common stockholders of $2.65 billion, reflecting $139.9 million of dividends on preferred stock, for the third quarter of 2025.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "expectedGrowth": [
+            {
+              "id": "d1e1",
+              "statement": "회사 스스로의 전망으로, USD 자산은 연간 우선주 배당금과 전환사채 이자 지급 예상액의 약 43개월·40개월치에 해당한다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "Strategy 10-Q 경영진 설명 (2026-11-02)",
+                  "publisher": "Strategy Inc (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1050446/000105044626000060/mstr-20260930.htm",
+                  "date": "2026-11-02",
+                  "quote": "As of September 30, 2026 and October 25, 2026, our current expected annual Preferred Stock dividend payments and Convertible Note interest expense were approximately $1.59 billion and $1.51 billion, respectively, and our USD Assets represented approximately 43 months and 40 months, respectively, of such expected payments.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "counter": [
+            {
+              "id": "d1c1",
+              "statement": "회사는 USD Reserve 를 지금 수준으로 유지할 수 있을지가 통제 밖 시장 여건에 달려 있고, 주식 발행이 제때 유리한 조건으로 되지 않을 수도 있다고 적었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "Strategy 10-Q 경영진 설명 (2026-11-02)",
+                  "publisher": "Strategy Inc (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1050446/000105044626000060/mstr-20260930.htm",
+                  "date": "2026-11-02",
+                  "quote": "Our ability to maintain the USD Reserve at current levels and fund USD Cash is subject to market conditions and other factors outside of our control, including our ability to obtain equity financing in a timely manner, on favorable terms, or at all, and the availability of our bitcoin as a source of liquidity.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1c2",
+              "statement": "회사는 STRC 배당과 배당률 변경이 이사회 선언에 달려 있고 보장되지 않는다고 적었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "Strategy 10-Q 경영진 설명 (2026-11-02)",
+                  "publisher": "Strategy Inc (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1050446/000105044626000060/mstr-20260930.htm",
+                  "date": "2026-11-02",
+                  "quote": "STRC Stock may trade, including significantly, outside of its targeted range, and STRC Stock dividends and any dividend rate changes remain subject to declaration by our board of directors or an authorized committee thereof and are not guaranteed.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "d2",
+          "what": "Cloud 구독 서비스로의 전환 — 설치형(온프레미스) 고객을 클라우드 구독으로 옮기는 소프트웨어 사업의 모델 교체",
+          "kind": "product",
+          "stage": "매출 발생 중",
+          "since": "",
+          "basis": [
+            {
+              "id": "d2b1",
+              "statement": "회사는 소프트웨어 부문 매출 변화가 구독 서비스 증가와 제품 지원·라이선스 감소를 함께 반영하며, 이는 설치형 고객의 클라우드 구독 전환이 이어진 결과라고 설명했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "Strategy 10-Q 경영진 설명 (2026-11-02)",
+                  "publisher": "Strategy Inc (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1050446/000105044626000060/mstr-20260930.htm",
+                  "date": "2026-11-02",
+                  "quote": "The changes in both periods reflected growth in subscription services revenues and declines in product support and product licenses revenues. The growth in subscription services revenues and decline in product support revenues reflect the continued migration of our on-premises customers to our Cloud subscription services offerings.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "revenueImpact": [
+            {
+              "id": "d2r1",
+              "statement": "구독 서비스 매출은 3분기에 2,260만 달러 늘었고, 회사는 설치형 고객의 클라우드 전환·기존 고객의 사용 증가·신규 고객 계약을 주된 이유로 들었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "Strategy 10-Q 경영진 설명 (2026-11-02)",
+                  "publisher": "Strategy Inc (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1050446/000105044626000060/mstr-20260930.htm",
+                  "date": "2026-11-02",
+                  "quote": "Subscription services revenues increased by $22.6 million and $66.4 million for the three and nine months ended September 30, 2026, respectively, as compared to the same periods in the prior year, primarily due to conversions to cloud-based subscriptions from existing on-premises customers, a net increase in the use of subscription services by existing customers, and sales contracts with new customers.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d2r2",
+              "statement": "올해 9개월 누적 소프트웨어 매출은 3.721억 달러로 1,790만 달러 늘었지만, 3분기만 보면 330만 달러 줄었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "Strategy 10-Q 경영진 설명 (2026-11-02)",
+                  "publisher": "Strategy Inc (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1050446/000105044626000060/mstr-20260930.htm",
+                  "date": "2026-11-02",
+                  "quote": "Total Software segment revenues were $125.4 million and $372.1 million for the three and nine months ended September 30, 2026, respectively, a decrease of $3.3 million and an increase of $17.9 million as compared to the same periods in the prior year.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "profitImpact": [
+            {
+              "id": "d2p1",
+              "statement": "3분기 매출총이익은 8,960만 달러, 매출총이익률은 71% 로 1년 전 9,070만 달러·70% 보다 이익률이 올랐다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "Strategy 3분기 실적 보도자료 (2026-10-29)",
+                  "publisher": "Strategy Inc (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1050446/000105044626000047/mstr-20261029x8kxex9912.htm",
+                  "date": "2026-10-29",
+                  "quote": "Gross Profit: Gross profit for the third quarter of 2026 was $89.6 million, representing a 71% gross margin, compared to $90.7 million, representing a gross margin of 70%, for the third quarter of 2025.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d2p2",
+              "statement": "클라우드 비용은 3분기에 30만 달러, 9개월 누적 1,530만 달러 늘었고 회사는 클라우드 인프라 비용 증가를 주된 이유로 들었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "Strategy 10-Q 경영진 설명 (2026-11-02)",
+                  "publisher": "Strategy Inc (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1050446/000105044626000060/mstr-20260930.htm",
+                  "date": "2026-11-02",
+                  "quote": "Cloud expenses increased by $0.3 million and $15.3 million for the three and nine months ended September 30, 2026, respectively, as compared to the same periods in the prior year. The increase for the three and nine-month periods was primarily driven by higher cloud infrastructure costs, partially offset by lower personnel expenses.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "expectedGrowth": [
+            {
+              "id": "d2e1",
+              "statement": "회사는 9월 말 기준 RPO(이미 계약했지만 아직 매출로 잡지 않은 금액)가 5.766억 달러이고 그중 약 3.342억 달러를 앞으로 12개월 안에 매출로 잡을 것으로 본다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "Strategy 10-Q 경영진 설명 (2026-11-02)",
+                  "publisher": "Strategy Inc (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1050446/000105044626000060/mstr-20260930.htm",
+                  "date": "2026-11-02",
+                  "quote": "As of September 30, 2026, our remaining performance obligation was $576.6 million of which approximately $334.2 million is expected to be recognized as revenue over the next 12 months.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "counter": [
+            {
+              "id": "d2c1",
+              "statement": "3분기 전체 매출은 1.254억 달러로 1년 전 1.287억 달러보다 3% 줄어, 구독 증가가 아직 지원·라이선스 감소를 다 메우지 못했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "Strategy 3분기 실적 보도자료 (2026-10-29)",
+                  "publisher": "Strategy Inc (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1050446/000105044626000047/mstr-20261029x8kxex9912.htm",
+                  "date": "2026-10-29",
+                  "quote": "Revenues: Total revenues for the third quarter of 2026 were $125.4 million, compared to total revenues of $128.7 million for the third quarter of 2025, a 3% decrease year-over-year.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d2c2",
+              "statement": "회사는 고객이 라이선스 모델에서 클라우드 구독으로 계속 옮겨 가면 매출 인식이 늦어질 수 있다는 점을 위험 요인으로 적었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "Strategy 3분기 실적 보도자료 (2026-10-29)",
+                  "publisher": "Strategy Inc (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1050446/000105044626000047/mstr-20261029x8kxex9912.htm",
+                  "date": "2026-10-29",
+                  "quote": "customers continuing to shift from a product license model to a cloud subscription model, which may delay the Company’s ability to recognize revenue",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "d3",
+          "what": "최고재무책임자 교체 — 앤드루 캉이 물러나고 운영 담당 부사장이던 레자 비라스테가 CFO 를 맡는다",
+          "kind": "management",
+          "stage": "발표만",
+          "since": "2026-10",
+          "basis": [
+            {
+              "id": "d3b1",
+              "statement": "앤드루 캉은 2026년 11월 5일자로 CFO 에서 물러나고, 2027년 1월 1일부터 레자 비라스테가 CFO 가 되며 퐁 레 CEO 가 비트코인 전략의 재무 관리를 계속 맡는다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "Strategy 3분기 실적 보도자료 (2026-10-29)",
+                  "publisher": "Strategy Inc (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1050446/000105044626000047/mstr-20261029x8kxex9912.htm",
+                  "date": "2026-10-29",
+                  "quote": "Andrew Kang will step down as Executive Vice President and Chief Financial Officer effective November 5, 2026, and will remain with the Company in an advisory capacity through December 31, 2026. Phong Le, President and Chief Executive Officer, will serve as the Company's principal financial officer and assume responsibility for the finance organization during the transition, and effective January 1, 2027, Reza Virasteh, Strategy's current Executive Vice President of Operations, will become Executive Vice President and Chief Financial Officer, serving as co-principal financial officer alongside Mr. Le, who will retain responsibility for the financial management of the Company's bitcoin strategy.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "revenueImpact": [],
+          "profitImpact": [],
+          "expectedGrowth": [],
+          "counter": []
+        }
+      ],
+      "growthLink": "코드 33 은 매출 증가율이 11.9% → 6.9% → -2.5% 로 내려오는 동안 순이익 증가율과 순이익률만 올라간 모습을 보여 준다. 회사는 이 순손익의 급변이 주로 비트코인 평가손익 때문이라고 직접 썼으므로, 숫자의 가속은 새 제품이 만든 것이 아니다. 매출 둔화 쪽은 회사 설명대로 지난해 고객 합의금이 빠진 라이선스 매출과 지원 계약 비갱신 탓이고, 클라우드 구독 증가가 아직 그 자리를 다 메우지 못했다.",
+      "quality": {
+        "newProduct": [
+          {
+            "id": "q1a",
+            "statement": "창업자는 회사가 사업 모델을 계속 바꾸며 Digital Credit 을 새로운 자산군으로 세우고 있다고 밝혔다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Strategy 2분기 실적 보도자료 (2026-07-30)",
+                "publisher": "Strategy Inc (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1050446/000162828026051027/mstr-20260730x8kxex991.htm",
+                "date": "2026-07-30",
+                "quote": "In the midst of this phase of muted bitcoin sentiment and market skepticism, we continue to evolve our business model and establish Digital Credit as a new asset class.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "marketShare": [
+          {
+            "id": "q2a",
+            "statement": "창업자는 회사가 Digital Credit 업계를 84% 점유율로 이끌고 있다고 밝혔다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Strategy 3분기 실적 보도자료 (2026-10-29)",
+                "publisher": "Strategy Inc (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1050446/000105044626000047/mstr-20261029x8kxex9912.htm",
+                "date": "2026-10-29",
+                "quote": "Strategy continues to lead this industry with 84% market share and STRC returning to strength,” said Michael Saylor, Founder and Executive Chairman.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "marketStructure": [
+          {
+            "id": "q3a",
+            "statement": "회사는 스스로를 세계 최초이자 최대의 비트코인 트레저리 기업이라고 밝히며, 비트코인 노출 정도가 다른 새로운 채권형 상품을 직접 개발·발행한다고 설명한다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Strategy 3분기 실적 보도자료 (2026-10-29)",
+                "publisher": "Strategy Inc (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1050446/000105044626000047/mstr-20261029x8kxex9912.htm",
+                "date": "2026-10-29",
+                "quote": "Strategy Inc (Nasdaq: STRF/STRC/STRK/STRD/MSTR; LuxSE: STRE) is the world's first and largest Bitcoin Treasury Company. We pursue financial innovation strategies designed to generate value from our bitcoin holdings, including developing and issuing novel fixed-income instruments that provide investors varying degrees of economic exposure to bitcoin.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "salesMargin": [
+          {
+            "id": "q4a",
+            "statement": "회사는 STRC 가 액면가 100달러 아래에서 거래되는 동안 꾸준히 되사는 것이 앞으로 낼 우선주 배당 부담을 할인된 값에 줄이는 매력적인 자본 사용이라고 밝혔다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Strategy 2분기 실적 보도자료 (2026-07-30)",
+                "publisher": "Strategy Inc (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1050446/000162828026051027/mstr-20260730x8kxex991.htm",
+                "date": "2026-07-30",
+                "quote": "If STRC trades below $100, we intend to repurchase STRC shares in a regular and disciplined manner, scaling our repurchases according to market price and liquidity. These repurchases are an attractive use of capital that reduces our future preferred dividend requirements at a discount while allowing independent market demand to establish a healthy and sustainable market",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "costProductivity": [
+          {
+            "id": "q5a",
+            "statement": "회사는 2029년 만기 전환사채 15.0억 달러어치를 액면가보다 약 8% 싸게 되사 전환사채 잔액을 82.1억 달러에서 67.1억 달러로 줄였다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Strategy 2분기 실적 보도자료 (2026-07-30)",
+                "publisher": "Strategy Inc (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1050446/000162828026051027/mstr-20260730x8kxex991.htm",
+                "date": "2026-07-30",
+                "quote": "In May 2026, the Company repurchased $1.50 billion aggregate principal amount of its 0% Convertible Senior Notes due 2029 in negotiated transactions for approximately $1.38 billion in cash, an approximate 8% discount to par. As a result, the Company reduced its aggregate principal amount of convertible notes outstanding from $8.21 billion to $6.71 billion.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "q5b",
+            "statement": "회사는 올해 들어 STRC 를 주당 평균 97.39달러, 액면가 대비 약 2.6% 할인된 값에 약 20.4억 달러어치 되샀다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Strategy 3분기 실적 보도자료 (2026-10-29)",
+                "publisher": "Strategy Inc (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1050446/000105044626000047/mstr-20261029x8kxex9912.htm",
+                "date": "2026-10-29",
+                "quote": "Year to date, the Company repurchased 20,980,508 shares of STRC ($2.10 billion aggregate notional) for approximately $2.04 billion at an average price of $97.39 per share, an approximate 2.6% discount to the $100 per share stated amount.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ]
+      },
+      "narrative": "STRD 는 Strategy Inc 가 발행한 영구 우선주이고, 이 회사에서 새로운 것은 소프트웨어보다 자본 구조 쪽에서 먼저 나왔다. 이사회는 우선주를 강화하려고 Digital Credit 자본관리 체계를 만들고 USD Reserve 에 이어 USD Cash 를 더했다. 창업자는 Digital Credit 이 상장 증권 열 종목에 명목가치 160억 달러로 커졌고 업계 점유율이 84% 라고 밝혔다. 이익에 닿은 흔적은 이자수익으로 나타난다 — 3분기 이자수익 4,710만 달러는 USD 자산에서 나왔고 그 잔액은 9월 말 58.0억 달러다. 반대편에는 비용이 있어, 3분기 우선주 배당금이 4.196억 달러로 1년 전 1.399억 달러에서 늘었다. 소프트웨어에서는 클라우드 구독이 새 축이지만, 3분기 구독 매출이 2,260만 달러 늘어도 지원·라이선스 감소 탓에 전체 매출은 1.254억 달러로 3% 줄었다. 회사는 9월 말 RPO 5.766억 달러 가운데 약 3.342억 달러를 앞으로 12개월 안에 매출로 잡을 것으로 본다. 증권사의 기대 성장률은 원문으로 확인하지 못했다. 꺾을 수 있는 것은 회사가 직접 적어 두었다 — USD Reserve 유지가 통제 밖 시장 여건에 달려 있고, STRC 배당과 배당률 변경은 보장되지 않는다. 여기에 CFO 가 바뀌는 중이라는 점이 더해져, 배당 정책의 연속성은 새 체제에서 확인할 몫으로 남는다.",
+      "watch": [
+        "다음 분기 구독 서비스 매출 증가분이 제품 지원·라이선스 감소분을 넘어 소프트웨어 전체 매출이 다시 증가로 돌아서는지",
+        "RPO 가 5.766억 달러에서 더 늘어나는지, 12개월 안 인식 예정액이 줄지 않는지",
+        "USD 자산 잔액과 배당·이자 대비 커버 개월 수가 유지되는지, 아니면 비트코인을 더 팔아 메우는지",
+        "2027년 1월 1일부터 STRD 일일 배당이 실제로 지급되는지, 새 CFO 체제에서 배당 정책이 그대로 이어지는지"
+      ],
+      "sourceGap": "실적 발표 비디오 웨비나 원고와 국내 증권사 리포트를 구하지 못해, 기대 성장률은 회사 공시 문장으로만 썼다.",
+      "factcheck": {
+        "verdict": "pass",
+        "removed": [],
+        "reasons": []
+      },
+      "status": "done",
+      "v": 2,
+      "researchedOn": "2026-12-23",
+      "asOf": "2026-11-02",
+      "why": "신규",
+      "docs": [
+        {
+          "label": "실적 보도자료 (2026-10-29)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1050446/000105044626000047/mstr-20261029x8kxex9912.htm",
+          "filingDate": "2026-10-29"
+        },
+        {
+          "label": "실적 보도자료 (2026-07-30)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1050446/000162828026051027/mstr-20260730x8kxex991.htm",
+          "filingDate": "2026-07-30"
+        },
+        {
+          "label": "10-Q 경영진 설명 (2026-11-02)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1050446/000105044626000060/mstr-20260930.htm",
+          "filingDate": "2026-11-02"
+        }
+      ],
+      "code33": {
+        "rows": [
+          {
+            "periodEnd": "2026-09-30",
+            "revenueYoy": -2.5,
+            "netIncomeYoy": 601.4,
+            "netMargin": 15573.2
+          },
+          {
+            "periodEnd": "2026-06-30",
+            "revenueYoy": 6.9,
+            "netIncomeYoy": -182,
+            "netMargin": -6717.1
+          },
+          {
+            "periodEnd": "2026-03-31",
+            "revenueYoy": 11.9,
+            "netIncomeYoy": -197.4,
+            "netMargin": -10090.6
+          }
+        ],
+        "rising": {
+          "revenue": false,
+          "netIncome": true,
+          "netMargin": true
+        },
+        "all": false
+      },
+      "quarters": [
+        {
+          "periodEnd": "2026-09-30",
+          "revenue": 125427000,
+          "netIncome": 19532972000,
+          "yoy": {
+            "revenue": -2.5,
+            "profit": 437.4,
+            "netIncome": 601.4,
+            "priorEnd": "2025-09-30"
+          }
+        },
+        {
+          "periodEnd": "2026-06-30",
+          "revenue": 122368000,
+          "netIncome": -8219628000,
+          "yoy": {
+            "revenue": 6.9,
+            "profit": -159.4,
+            "netIncome": -182,
+            "priorEnd": "2025-06-30"
+          }
+        },
+        {
+          "periodEnd": "2026-03-31",
+          "revenue": 124300000,
+          "netIncome": -12542670000,
+          "yoy": {
+            "revenue": 11.9,
+            "profit": -144.4,
+            "netIncome": -197.4,
+            "priorEnd": "2025-03-31"
+          }
+        },
+        {
+          "periodEnd": "2025-12-31",
+          "revenue": 122988000,
+          "netIncome": -12436653000,
+          "yoy": {
+            "revenue": 1.9,
+            "profit": -1616.4,
+            "netIncome": -1754,
+            "priorEnd": "2024-12-31"
+          }
+        }
+      ],
+      "consensus": {
+        "saleCy": 4.81,
+        "saleNy": 3.06,
+        "epsCy": null,
+        "epsNy": null
+      }
+    },
+    "STRK": {
+      "ticker": "STRK",
+      "headline": "비트코인 담보 우선주 '디지털 크레딧'과 클라우드 구독 전환이 새 동력, 이익 급증은 비트코인 평가익",
+      "nVerdict": "충족",
+      "growthLink": "코드 33은 최근 3분기 매출 증가율이 11.9% → 6.9% → -2.5% 로 꺾이는 동안 순이익과 순이익률만 올랐다고 보여 준다. 회사는 그 순이익 변동이 주로 디지털 자산(비트코인) 평가손익 때문이라고 10-Q 경영진 설명에 적었다 — 이익의 가속을 만든 것은 새 제품이 아니라 비트코인 가격이다. 매출 쪽에서 가속을 만든 것은 클라우드 구독 하나뿐이고, 그마저 영구 라이선스·지원 매출 감소에 가려 전체 매출은 오히려 줄었다.",
+      "narrative": "새로운 것은 두 가지다. 하나는 비트코인을 담보로 삼아 영구 우선주를 찍어 파는 '디지털 크레딧' 사업이고, STRK 자체가 그 상품 가운데 하나다. 회사는 2026년 6월 이 사업을 떠받치는 자본관리 체계를 이사회에서 채택했고, 8월에 여섯 번째 구성요소를 더했으며, STRK 배당을 2027년 1월 1일부터 매일 쌓이는 방식으로 바꿨다. 창업자는 이 사업이 명목가치 160억 달러 규모로 커졌고 점유율 84% 를 지키고 있다고 밝혔다. 이익에 직접 닿은 흔적은 이자수익이다 — 우선주 배당과 이자를 덮으려고 쌓은 달러 자산에서 3분기에만 4,710만 달러의 이자수익이 나왔고, 이 항목은 1년 전에는 사실상 없었다. 다른 하나는 기존 온프레미스 고객을 클라우드 구독으로 옮기는 전환이며, 구독 매출이 3분기에 1년 전보다 2,260만 달러 늘고 매출총이익률도 71% 로 올라갔다. 다만 영구 라이선스와 지원 매출이 더 크게 빠지면서 3분기 전체 매출은 1년 전보다 3% 줄었고, 회사는 그 두 항목이 앞으로도 계속 줄 것이라고 적었다. 기대 성장률은 회사 가이던스도 증권사 추정도 공시 자료에서 찾지 못했다. 꺾을 수 있는 것은 분명하다 — 우선주 배당은 반복되는 현금 의무인데 회사 스스로 소프트웨어 영업 현금으로는 유동성 수요를 못 채운다고 적었고, 자금은 결국 주식·채권 시장과 비트코인 매각에 기댄다. 즉 STRK 에게 새로운 것은 '사업 모델'이지 '영업이익'이 아니며, 이익의 질은 비트코인 가격에 달려 있다.",
+      "drivers": [
+        {
+          "what": "디지털 크레딧 — 비트코인을 담보로 영구 우선주(STRK·STRC·STRF·STRD)를 찍어 파는 사업과 이를 떠받치는 Digital Credit Capital Framework",
+          "kind": "product",
+          "stage": "이익 기여 중",
+          "since": "2026-06",
+          "basis": [
+            {
+              "id": "d1b1",
+              "statement": "회사 이사회는 2026년 6월 우선주를 강화하고 유동성을 높이기 위한 자본관리 체계 'Digital Credit Capital Framework' 를 채택했고, 2026년 8월 여섯 번째 구성요소로 USD Cash 를 더했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "Strategy Inc 10-Q 경영진 설명 (2026-11-02)",
+                  "publisher": "Strategy Inc (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1050446/000105044626000060/mstr-20260930.htm",
+                  "date": "2026-11-02",
+                  "quote": "In June 2026, our board of directors adopted a capital management framework, which we refer to as our “Digital Credit Capital Framework,” designed to strengthen our Preferred Stock, enhance liquidity, preserve long-term bitcoin exposure, and support long-term value creation for our stockholders. In August 2026, we added USD Cash as a sixth component of the framework.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1b2",
+              "statement": "STRK 을 포함한 우선주는 2027년 1월 1일부터, STRC 는 2026년 11월 1일부터 배당이 매일 쌓이는 방식으로 바뀌었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "Strategy Inc 3분기 실적 보도자료 (2026-10-29)",
+                  "publisher": "Strategy Inc (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1050446/000105044626000047/mstr-20261029x8kxex9912.htm",
+                  "date": "2026-10-29",
+                  "quote": "Upgraded STRC to daily dividends starting November 1, 2026 and STRF, STRK, and STRD to daily dividends starting January 1, 2027",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "revenueImpact": [
+            {
+              "id": "d1r1",
+              "statement": "창업자는 디지털 크레딧이 상장 증권 여러 종류에 걸쳐 명목가치 160억 달러 규모로 커졌고 이 시장에서 점유율 84% 를 지키고 있다고 밝혔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "Strategy Inc 3분기 실적 보도자료 (2026-10-29)",
+                  "publisher": "Strategy Inc (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1050446/000105044626000047/mstr-20261029x8kxex9912.htm",
+                  "date": "2026-10-29",
+                  "quote": "Digital Credit continues to grow, with $16 billion in notional value across ten publicly listed securities. Strategy continues to lead this industry with 84% market share and STRC returning to strength,” said Michael Saylor, Founder and Executive Chairman.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1r2",
+              "statement": "우선주 가운데 STRC 발행만으로 2026년 들어 75.3억 달러를 조달했고 회사는 이를 254% 증가라고 밝혔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "Strategy Inc 2분기 실적 보도자료 (2026-07-30)",
+                  "publisher": "Strategy Inc (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1050446/000162828026051027/mstr-20260730x8kxex991.htm",
+                  "date": "2026-07-30",
+                  "quote": "STRC issuances raised $7.53 billion year to date 2026, representing a 254% growth",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1r3",
+              "statement": "회사는 2026년 들어 212.3억 달러의 자본을 조달해 미국에서 네 번째로 큰 주식 발행자였다고 밝혔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "Strategy Inc 3분기 실적 보도자료 (2026-10-29)",
+                  "publisher": "Strategy Inc (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1050446/000105044626000047/mstr-20261029x8kxex9912.htm",
+                  "date": "2026-10-29",
+                  "quote": "$21.23 billion of capital raised year to date, 4 th largest equity issuer in the U.S.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "profitImpact": [
+            {
+              "id": "d1p1",
+              "statement": "3분기 이자수익 4,710만 달러는 대부분 달러 자산에 담긴 현금·단기투자에서 나왔고, 이 자금은 2025년 12월 USD Reserve 를 만든 뒤 쌓기 시작해 9월 말 58.0억 달러가 됐다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "Strategy Inc 10-Q 경영진 설명 (2026-11-02)",
+                  "publisher": "Strategy Inc (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1050446/000105044626000060/mstr-20260930.htm",
+                  "date": "2026-11-02",
+                  "quote": "For the three and nine months ended September 30, 2026, interest income of $47.1 million and $79.5 million was primarily due to interest earned on the cash and cash equivalents and short-term investments held in our USD Assets, which we began building following the establishment of the USD Reserve in December 2025 and which totaled $5.80 billion as of September 30, 2026.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1p2",
+              "statement": "회사는 STRC 20.4억 달러어치를 되사고 달러 자산을 50.7억 달러로 늘려 배당·이자 의무를 3.4년치 덮을 수 있게 했다고 밝혔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "Strategy Inc 3분기 실적 보도자료 (2026-10-29)",
+                  "publisher": "Strategy Inc (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1050446/000105044626000047/mstr-20261029x8kxex9912.htm",
+                  "date": "2026-10-29",
+                  "quote": "Returned STRC to health by executing $2.04 billion (1) of repurchases and growing USD Assets to $5.07 billion, providing 3.4 years of coverage on dividend and interest obligations",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "expectedGrowth": [],
+          "counter": [
+            {
+              "id": "d1c1",
+              "statement": "회사는 우선주 배당이 반복되고 변동하는 현금 의무여서 영업·제품 투자·채무 상환에 쓸 자금을 줄일 수 있다고 적었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "Strategy Inc 10-Q 경영진 설명 (2026-11-02)",
+                  "publisher": "Strategy Inc (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1050446/000105044626000060/mstr-20260930.htm",
+                  "date": "2026-11-02",
+                  "quote": "Preferred stock dividend payments . Our outstanding Preferred Stock creates recurring and potentially variable cash obligations that can reduce funds available for operations, product investment, and debt service.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1c2",
+              "statement": "회사는 소프트웨어 영업에서 나오는 현금으로는 단기·장기 유동성 수요를 채우기 어렵다고 적었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "Strategy Inc 10-Q 경영진 설명 (2026-11-02)",
+                  "publisher": "Strategy Inc (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1050446/000105044626000060/mstr-20260930.htm",
+                  "date": "2026-11-02",
+                  "quote": "We do not expect cash and cash equivalents generated by our software operations to be sufficient to satisfy our short-term or long-term liquidity needs.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1c3",
+              "statement": "회사는 우선주 배당·이자·달러 자산 유지를 위해 주식·채권 시장에 크게 기대고 있으며 비트코인을 좋은 값에 팔 수 있느냐에도 영향을 받는다고 적었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "Strategy Inc 10-Q 경영진 설명 (2026-11-02)",
+                  "publisher": "Strategy Inc (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1050446/000105044626000060/mstr-20260930.htm",
+                  "date": "2026-11-02",
+                  "quote": "We rely substantially on the availability of equity and debt capital markets to fund our Preferred Stock dividends, interest expense, and other financial obligations, and to maintain our USD Assets. We may also sell bitcoin pursuant to our BTC Monetization Program (as defined below) to satisfy these obligations.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "what": "클라우드 구독 전환 — 기존 온프레미스 고객을 클라우드 구독으로 옮기는 작업과 Strategy Mosaic 데이터 계층·생성형 AI 기능",
+          "kind": "product",
+          "stage": "매출 발생 중",
+          "since": "",
+          "basis": [
+            {
+              "id": "d2b1",
+              "statement": "회사는 2026년 3분기와 누적 9개월 동안 기존 고객을 온프레미스 영구 라이선스에서 클라우드 구독으로 계속 옮겼다고 밝혔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "Strategy Inc 10-Q 경영진 설명 (2026-11-02)",
+                  "publisher": "Strategy Inc (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1050446/000105044626000060/mstr-20260930.htm",
+                  "date": "2026-11-02",
+                  "quote": "On-premise to cloud subscription. During the three and nine months ended September 30, 2026, we continued to migrate existing customers from on-premise perpetual licenses to cloud-based subscription offerings.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d2b2",
+              "statement": "Strategy Mosaic 은 데이터가 어디에 있든 하나의 기준으로 묶어 주는 범용 데이터 계층이라고 회사는 설명한다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "Strategy Inc 10-Q 경영진 설명 (2026-11-02)",
+                  "publisher": "Strategy Inc (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1050446/000105044626000060/mstr-20260930.htm",
+                  "date": "2026-11-02",
+                  "quote": "Complementing this, Strategy Mosaic™ is a universal data layer that enables organizations to achieve a single source of truth across their data. It provides enterprises with consistent definitions and governance across data sources, regardless of where that data resides or which tools access it.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "revenueImpact": [
+            {
+              "id": "d2r1",
+              "statement": "구독 서비스 매출은 3분기에 1년 전보다 2,260만 달러, 누적 9개월로는 6,640만 달러 늘었고 회사는 기존 온프레미스 고객의 클라우드 전환·기존 고객의 사용 확대·신규 고객 계약을 이유로 들었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "Strategy Inc 10-Q 경영진 설명 (2026-11-02)",
+                  "publisher": "Strategy Inc (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1050446/000105044626000060/mstr-20260930.htm",
+                  "date": "2026-11-02",
+                  "quote": "Subscription services revenues increased by $22.6 million and $66.4 million for the three and nine months ended September 30, 2026, respectively, as compared to the same periods in the prior year, primarily due to conversions to cloud-based subscriptions from existing on-premises customers, a net increase in the use of subscription services by existing customers, and sales contracts with new customers.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d2r2",
+              "statement": "9월 말 남은 계약 잔액(RPO·이미 계약했지만 아직 매출로 잡지 않은 금액)은 5.766억 달러이고 이 가운데 3.342억 달러가 앞으로 12개월 안에 매출로 잡힐 예정이다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "Strategy Inc 10-Q 경영진 설명 (2026-11-02)",
+                  "publisher": "Strategy Inc (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1050446/000105044626000060/mstr-20260930.htm",
+                  "date": "2026-11-02",
+                  "quote": "As of September 30, 2026, our remaining performance obligation was $576.6 million of which approximately $334.2 million is expected to be recognized as revenue over the next 12 months.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "profitImpact": [
+            {
+              "id": "d2p1",
+              "statement": "3분기 매출총이익률은 71% 로 1년 전 70% 보다 높아졌다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "Strategy Inc 3분기 실적 보도자료 (2026-10-29)",
+                  "publisher": "Strategy Inc (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1050446/000105044626000047/mstr-20261029x8kxex9912.htm",
+                  "date": "2026-10-29",
+                  "quote": "Gross Profit: Gross profit for the third quarter of 2026 was $89.6 million, representing a 71% gross margin, compared to $90.7 million, representing a gross margin of 70%, for the third quarter of 2025.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d2p2",
+              "statement": "전환에 드는 클라우드 비용은 3분기 30만 달러, 누적 9개월 1,530만 달러 늘었고 주로 클라우드 인프라 비용 증가 때문이다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "Strategy Inc 10-Q 경영진 설명 (2026-11-02)",
+                  "publisher": "Strategy Inc (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1050446/000105044626000060/mstr-20260930.htm",
+                  "date": "2026-11-02",
+                  "quote": "Cloud expenses increased by $0.3 million and $15.3 million for the three and nine months ended September 30, 2026, respectively, as compared to the same periods in the prior year. The increase for the three and nine-month periods was primarily driven by higher cloud infrastructure costs, partially offset by lower personnel expenses.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "expectedGrowth": [],
+          "counter": [
+            {
+              "id": "d2c1",
+              "statement": "회사는 영구 라이선스를 더 이상 적극적으로 팔지 않기 때문에 라이선스 매출과 그에 딸린 지원 매출이 앞으로도 계속 줄 것으로 본다고 적었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "Strategy Inc 10-Q 경영진 설명 (2026-11-02)",
+                  "publisher": "Strategy Inc (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1050446/000105044626000060/mstr-20260930.htm",
+                  "date": "2026-11-02",
+                  "quote": "We expect product license revenue and related product support revenue to continue to decline in future periods, as we no longer actively market new perpetual licenses or associated product support offerings.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d2c2",
+              "statement": "3분기 전체 매출은 1.254억 달러로 1년 전 1.287억 달러보다 3% 줄었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "Strategy Inc 3분기 실적 보도자료 (2026-10-29)",
+                  "publisher": "Strategy Inc (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1050446/000105044626000047/mstr-20261029x8kxex9912.htm",
+                  "date": "2026-10-29",
+                  "quote": "Revenues: Total revenues for the third quarter of 2026 were $125.4 million, compared to total revenues of $128.7 million for the third quarter of 2025, a 3% decrease year-over-year.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "what": "최고재무책임자 교체 — 앤드루 강이 물러나고 레자 비라스테가 신임 CFO 로 선임",
+          "kind": "management",
+          "stage": "발표만",
+          "since": "2026-10",
+          "basis": [
+            {
+              "id": "d3b1",
+              "statement": "앤드루 강 최고재무책임자가 2026년 11월 5일 물러나고 2027년 1월 1일부터 레자 비라스테 운영담당 부사장이 최고재무책임자가 되며, 비트코인 전략의 재무 관리는 퐁 레 최고경영자가 계속 맡는다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "Strategy Inc 3분기 실적 보도자료 (2026-10-29)",
+                  "publisher": "Strategy Inc (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1050446/000105044626000047/mstr-20261029x8kxex9912.htm",
+                  "date": "2026-10-29",
+                  "quote": "Andrew Kang will step down as Executive Vice President and Chief Financial Officer effective November 5, 2026, and will remain with the Company in an advisory capacity through December 31, 2026. Phong Le, President and Chief Executive Officer, will serve as the Company's principal financial officer and assume responsibility for the finance organization during the transition, and effective January 1, 2027, Reza Virasteh, Strategy's current Executive Vice President of Operations, will become Executive Vice President and Chief Financial Officer, serving as co-principal financial officer alongside Mr. Le, who will retain responsibility for the financial management of the Company's bitcoin strategy.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "revenueImpact": [],
+          "profitImpact": [],
+          "expectedGrowth": [],
+          "counter": []
+        }
+      ],
+      "quality": {
+        "newProduct": [
+          {
+            "id": "q1a",
+            "statement": "구독 서비스 매출이 3분기에 1년 전보다 2,260만 달러 늘었고, 회사는 기존 온프레미스 고객의 클라우드 전환과 신규 고객 계약을 이유로 들었다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Strategy Inc 10-Q 경영진 설명 (2026-11-02)",
+                "publisher": "Strategy Inc (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1050446/000105044626000060/mstr-20260930.htm",
+                "date": "2026-11-02",
+                "quote": "Subscription services revenues increased by $22.6 million and $66.4 million for the three and nine months ended September 30, 2026, respectively, as compared to the same periods in the prior year, primarily due to conversions to cloud-based subscriptions from existing on-premises customers, a net increase in the use of subscription services by existing customers, and sales contracts with new customers.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "marketShare": [
+          {
+            "id": "q2a",
+            "statement": "창업자는 디지털 크레딧 시장에서 회사가 점유율 84% 로 업계를 이끌고 있다고 밝혔다 — 회사 자체 주장이다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Strategy Inc 3분기 실적 보도자료 (2026-10-29)",
+                "publisher": "Strategy Inc (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1050446/000105044626000047/mstr-20261029x8kxex9912.htm",
+                "date": "2026-10-29",
+                "quote": "Digital Credit continues to grow, with $16 billion in notional value across ten publicly listed securities. Strategy continues to lead this industry with 84% market share and STRC returning to strength,” said Michael Saylor, Founder and Executive Chairman.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "marketStructure": [],
+        "salesMargin": [
+          {
+            "id": "q4a",
+            "statement": "회사는 STRC 가 100달러 아래에서 거래되면 되사겠다고 했고, 이런 매입이 앞으로 낼 우선주 배당 부담을 할인된 값에 줄여 주는 자본 활용이라고 설명했다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Strategy Inc 2분기 실적 보도자료 (2026-07-30)",
+                "publisher": "Strategy Inc (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1050446/000162828026051027/mstr-20260730x8kxex991.htm",
+                "date": "2026-07-30",
+                "quote": "If STRC trades below $100, we intend to repurchase STRC shares in a regular and disciplined manner, scaling our repurchases according to market price and liquidity. These repurchases are an attractive use of capital that reduces our future preferred dividend requirements at a discount while allowing independent market demand to establish a healthy and sustainable market,” said Phong Le, President and Chief Executive Officer.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "costProductivity": [
+          {
+            "id": "q5a",
+            "statement": "회사는 2026년 5월 전환사채 원금 15.0억 달러어치를 13.8억 달러 현금으로 되사 액면 대비 8% 싸게 처리했고, 전환사채 잔액은 82.1억 달러에서 67.1억 달러로 줄었다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Strategy Inc 2분기 실적 보도자료 (2026-07-30)",
+                "publisher": "Strategy Inc (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1050446/000162828026051027/mstr-20260730x8kxex991.htm",
+                "date": "2026-07-30",
+                "quote": "Convertible Note Repurchase: In May 2026, the Company repurchased $1.50 billion aggregate principal amount of its 0% Convertible Senior Notes due 2029 in negotiated transactions for approximately $1.38 billion in cash, an approximate 8% discount to par. As a result, the Company reduced its aggregate principal amount of convertible notes outstanding from $8.21 billion to $6.71 billion.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "q5b",
+            "statement": "소프트웨어 부문에서 회사가 직접 통제하는 비용은 3분기에 1년 전보다 줄었고, 일반관리비 감소가 영업·마케팅비 증가를 상쇄했다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Strategy Inc 10-Q 경영진 설명 (2026-11-02)",
+                "publisher": "Strategy Inc (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1050446/000105044626000060/mstr-20260930.htm",
+                "date": "2026-11-02",
+                "quote": "Total significant expenses were $109.5 million and $345.2 million for the three and nine months ended September 30, 2026, respectively, a decrease of $3.1 million and an increase of $7.4 million as compared to the same periods in the prior year. These changes were primarily driven by higher sales and marketing expenses in the three and nine month periods ended September 30, 2026 and cloud expenses in the nine month period ended September 30, 2026, partially offset by change in general and administrative expenses in the three and nine month periods ended September 30, 2026 due to changes in segment cost allocations.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ]
+      },
+      "watch": [
+        "4분기 구독 서비스 매출이 1년 전보다 얼마나 늘어 라이선스·지원 매출 감소를 덮는지 — 전체 매출이 증가로 돌아서면 전환이 통한 것이다",
+        "2027년 1월부터 STRK 일일 배당이 실제로 지급되는지, 그리고 우선주 배당·이자 대비 달러 자산 커버 기간이 3.4년에서 늘었는지 줄었는지",
+        "비트코인 평가손익을 뺀 소프트웨어 부문 자체 이익 — 3분기 법인세 환입 효과가 사라진 뒤에도 흑자인지",
+        "남은 계약 잔액(RPO)과 앞으로 12개월 안에 매출로 잡힐 금액이 늘어나는지",
+        "우선주를 되사는 돈을 주식 발행으로 대는지 비트코인 매각으로 대는지 — 비트코인을 팔기 시작하면 담보가 줄어든다"
+      ],
+      "sourceGap": "실적 발표 웨비나 원고와 국내 증권사 리포트가 자료에 없어 읽지 못했다 — 기대 성장률(회사 가이던스·증권사 추정)의 원문 근거를 찾지 못한 이유다.",
+      "factcheck": {
+        "verdict": "pass",
+        "removed": [],
+        "reasons": []
+      },
+      "status": "done",
+      "v": 2,
+      "researchedOn": "2026-12-23",
+      "asOf": "2026-11-02",
+      "why": "신규",
+      "docs": [
+        {
+          "label": "실적 보도자료 (2026-10-29)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1050446/000105044626000047/mstr-20261029x8kxex9912.htm",
+          "filingDate": "2026-10-29"
+        },
+        {
+          "label": "실적 보도자료 (2026-07-30)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1050446/000162828026051027/mstr-20260730x8kxex991.htm",
+          "filingDate": "2026-07-30"
+        },
+        {
+          "label": "10-Q 경영진 설명 (2026-11-02)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1050446/000105044626000060/mstr-20260930.htm",
+          "filingDate": "2026-11-02"
+        }
+      ],
+      "code33": {
+        "rows": [
+          {
+            "periodEnd": "2026-09-30",
+            "revenueYoy": -2.5,
+            "netIncomeYoy": 601.4,
+            "netMargin": 15573.2
+          },
+          {
+            "periodEnd": "2026-06-30",
+            "revenueYoy": 6.9,
+            "netIncomeYoy": -182,
+            "netMargin": -6717.1
+          },
+          {
+            "periodEnd": "2026-03-31",
+            "revenueYoy": 11.9,
+            "netIncomeYoy": -197.4,
+            "netMargin": -10090.6
+          }
+        ],
+        "rising": {
+          "revenue": false,
+          "netIncome": true,
+          "netMargin": true
+        },
+        "all": false
+      },
+      "quarters": [
+        {
+          "periodEnd": "2026-09-30",
+          "revenue": 125427000,
+          "netIncome": 19532972000,
+          "yoy": {
+            "revenue": -2.5,
+            "profit": 437.4,
+            "netIncome": 601.4,
+            "priorEnd": "2025-09-30"
+          }
+        },
+        {
+          "periodEnd": "2026-06-30",
+          "revenue": 122368000,
+          "netIncome": -8219628000,
+          "yoy": {
+            "revenue": 6.9,
+            "profit": -159.4,
+            "netIncome": -182,
+            "priorEnd": "2025-06-30"
+          }
+        },
+        {
+          "periodEnd": "2026-03-31",
+          "revenue": 124300000,
+          "netIncome": -12542670000,
+          "yoy": {
+            "revenue": 11.9,
+            "profit": -144.4,
+            "netIncome": -197.4,
+            "priorEnd": "2025-03-31"
+          }
+        },
+        {
+          "periodEnd": "2025-12-31",
+          "revenue": 122988000,
+          "netIncome": -12436653000,
+          "yoy": {
+            "revenue": 1.9,
+            "profit": -1616.4,
+            "netIncome": -1754,
+            "priorEnd": "2024-12-31"
+          }
+        }
+      ],
+      "consensus": {
+        "saleCy": 4.81,
+        "saleNy": 3.06,
+        "epsCy": null,
+        "epsNy": null
+      }
+    },
+    "TLN": {
+      "ticker": "TLN",
+      "headline": "인수 발전소와 PJM 용량 가격 급등이 매출을 끌고, AWS 원자력 계약은 2032년까지 서서히 늘어난다",
+      "nVerdict": "충족",
+      "drivers": [
+        {
+          "what": "Freedom·Guernsey(2025년 11월)와 Cornerstone(2026년 6월) 발전소 인수 — 기저·첨두 발전 설비를 사들여 발전량 자체를 키웠다",
+          "kind": "contract",
+          "stage": "매출 발생 중",
+          "since": "2025-11",
+          "basis": [
+            {
+              "id": "d1b1",
+              "statement": "2026년 6월 15일 Cornerstone 인수를 마치면서 발전 용량이 약 2.6GW 늘었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "탈런 에너지 2분기 실적 보도자료 (2026-08-05)",
+                  "publisher": "Talen Energy Corporation (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1622536/000162253626000065/a20260805q22026earningsrel.htm",
+                  "date": "2026-08-05",
+                  "quote": "On June 15, 2026, the Company completed the Cornerstone Acquisition, which increases Talen’s generation by approximately 2.6 GW and provides efficient baseload and peaker generation and cash flow diversification.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1b2",
+              "statement": "인수한 발전소는 Waterford Energy Center·Darby Generating Station·Lawrenceburg Power Plant 세 곳이며, 그에 앞서 Freedom·Guernsey 발전소는 2025년 11월에 인수를 끝냈다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "탈런 에너지 2분기 실적 보도자료 (2026-08-05)",
+                  "publisher": "Talen Energy Corporation (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1622536/000162253626000065/a20260805q22026earningsrel.htm",
+                  "date": "2026-08-05",
+                  "quote": "▪ Completed the acquisition of the Waterford Energy Center, Darby Generating Station, and the Lawrenceburg Power Plant (collectively, the “Cornerstone Acquisition”) in June 2026.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                },
+                {
+                  "title": "탈런 에너지 10-Q 경영진 설명 (2026-11-03)",
+                  "publisher": "Talen Energy Corporation (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1622536/000162253626000086/tln-20260930.htm",
+                  "date": "2026-11-03",
+                  "quote": "an increase in generation volumes as a result of the Freedom and Guernsey acquisitions that were completed in November 2025 and the Cornerstone Acquisition that was completed in June 2026",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "revenueImpact": [
+            {
+              "id": "d1r1",
+              "statement": "3분기 전력·기타 매출에서 연료·전력 구입비를 뺀 금액이 1년 전보다 2.16억 달러 늘었고, 회사는 첫 번째 이유로 인수한 발전소의 발전량 증가를 적었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "탈런 에너지 10-Q 경영진 설명 (2026-11-03)",
+                  "publisher": "Talen Energy Corporation (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1622536/000162253626000086/tln-20260930.htm",
+                  "date": "2026-11-03",
+                  "quote": "◦ Energy and other revenues, net of Fuel and energy purchases. $216 million favorable increase. This is primarily related to: (i) an increase in generation volumes as a result of the Freedom and Guernsey acquisitions that were completed in November 2025 and the Cornerstone Acquisition that was completed in June 2026; and (ii) an increase in realized prices and generation volumes at Susquehanna and our other dispatchable fossil generation facilities. Such amounts were offset by a decrease in realized hedge results.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1r2",
+              "statement": "3분기 총발전량은 23.9TWh 로 1년 전 11.1TWh 의 두 배를 넘었고, 1~9월로는 53.5TWh 대 28.1TWh 다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "탈런 에너지 3분기 실적 보도자료 (2026-11-03)",
+                  "publisher": "Talen Energy Corporation (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1622536/000162253626000084/a20261103q32026earningsrel.htm",
+                  "date": "2026-11-03",
+                  "quote": "Total Generation (TWh) (a) \n| 23.9 | 11.1 | 53.5 | 28.1 | ",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "profitImpact": [
+            {
+              "id": "d1p1",
+              "statement": "3분기 조정 EBITDA(이자·세금·감가상각 전 이익에서 일회성을 뺀 회사 기준 이익)가 1년 전보다 3.06억 달러 늘었고, 회사가 맨 앞에 적은 이유가 인수한 발전소의 기여다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "탈런 에너지 3분기 실적 보도자료 (2026-11-03)",
+                  "publisher": "Talen Energy Corporation (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1622536/000162253626000084/a20261103q32026earningsrel.htm",
+                  "date": "2026-11-03",
+                  "quote": "▪ Adjusted EBITDA increased by $306 million primarily due to the contribution of acquired generation facilities, higher settled power prices and generation volumes (net of realized hedges), and higher capacity revenues.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1p2",
+              "statement": "근거 없음(출처에 없는 숫자라 제거됨)",
+              "evidence_level": "no_source",
+              "sources": [
+                {
+                  "title": "탈런 에너지 3분기 실적 보도자료 (2026-11-03)",
+                  "publisher": "Talen Energy Corporation (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1622536/000162253626000084/a20261103q32026earningsrel.htm",
+                  "date": "2026-11-03",
+                  "quote": "▪ Adjusted Free Cash Flow increased by $210 million primarily due to the contribution of acquired generation facilities, higher settled power prices and generation volumes (net of realized hedges), and higher capacity revenues, which were partially offset by higher cash interest payments associated with acquisition financings.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ],
+              "statementOriginal": "3분기 조정 잉여현금흐름도 1년 전보다 2.10억 달러 늘어 4.33억 달러였고, 회사는 같은 이유에 인수 금융에 따른 이자 지급 증가가 일부 상쇄했다고 적었다.",
+              "stripped": true
+            }
+          ],
+          "expectedGrowth": [
+            {
+              "id": "d1e1",
+              "statement": "회사 가이던스(회사가 내놓은 전망) 기준 2027년 조정 EBITDA 는 25억~28.5억 달러, 조정 잉여현금흐름은 15억~17.5억 달러로 2026년 전망 중간값 대비 각각 약 26%·27% 늘어난다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "탈런 에너지 3분기 실적 보도자료 (2026-11-03)",
+                  "publisher": "Talen Energy Corporation (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1622536/000162253626000084/a20261103q32026earningsrel.htm",
+                  "date": "2026-11-03",
+                  "quote": "▪ Introducing 2027 Adjusted EBITDA and Adjusted Free Cash Flow guidance ranges of $2,500 million - $2,850 million and $1,500 million - $1,750 million, representing approximately 26% and 27% growth at the midpoints compared with 2026 guidance.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1e2",
+              "statement": "CEO 는 2027년 전망의 근거로 PJM 의 탄탄한 수급과 최근 인수한 자산이 1년 내내 기여하는 효과를 들었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "탈런 에너지 3분기 실적 보도자료 (2026-11-03)",
+                  "publisher": "Talen Energy Corporation (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1622536/000162253626000084/a20261103q32026earningsrel.htm",
+                  "date": "2026-11-03",
+                  "quote": "We are also introducing our 2027 guidance that reflects strong PJM fundamentals and a full year of contributions from our recently acquired assets,” said Talen Chief Executive Officer Mac McFarland.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "counter": [
+            {
+              "id": "d1c1",
+              "statement": "인수 자금을 빌린 탓에 3분기 이자비용이 1년 전보다 8,100만 달러 늘었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "탈런 에너지 10-Q 경영진 설명 (2026-11-03)",
+                  "publisher": "Talen Energy Corporation (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1622536/000162253626000086/tln-20260930.htm",
+                  "date": "2026-11-03",
+                  "quote": "• Interest expense and other finance charges. $(81) million unfavorable increase. This is primarily related to the: (i) TLB-3 and the Unsecured Notes due 2034 and 2036, each issued in the fourth quarter 2025 in connection with the Freedom and Guernsey acquisitions that were completed in November 2025; and (ii) combined effect of financing transactions in April 2026 that included the issuances of the Unsecured Notes due 2031 and 2033 and redemption of the Secured Notes.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1c2",
+              "statement": "인수한 설비의 감가상각비가 늘어 3분기 감가상각·상각·증가액이 1년 전보다 9,600만 달러 불어났고, 운전·유지·개발비도 3,600만 달러 늘었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "탈런 에너지 10-Q 경영진 설명 (2026-11-03)",
+                  "publisher": "Talen Energy Corporation (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1622536/000162253626000086/tln-20260930.htm",
+                  "date": "2026-11-03",
+                  "quote": "• Depreciation, amortization and accretion. $(96) million unfavorable increase. This is primarily due to an increase in depreciation associated with the Freedom and Guernsey acquisitions that were completed in November 2025 and the Cornerstone Acquisition completed in June 2026. … • Operation, maintenance and development. $(36) million unfavorable increase. This is primarily related to higher generation facility operating costs due to: (i) an increase associated with the Freedom and Guernsey acquisitions and the Cornerstone Acquisition, which were completed in November 2025 and June 2026, respectively; and (ii) operations and routine maintenance projects at our dispatchable fossil generation facilities.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "what": "PJM 용량 경매 낙찰가 급등 — 전력 수요가 늘면서 발전 설비를 미리 확보해 두는 대가(용량 요금)가 몇 배로 뛰었다",
+          "kind": "industry",
+          "stage": "매출 발생 중",
+          "since": "2025",
+          "basis": [
+            {
+              "id": "d2b1",
+              "statement": "회사가 주로 쓰는 MAAC·PPL 구역의 PJM 용량 낙찰가는 49.49달러/MW일에서 269.92달러, 329.17달러, 333.44달러, 325.00달러로 올라왔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "탈런 에너지 10-Q 경영진 설명 (2026-11-03)",
+                  "publisher": "Talen Energy Corporation (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1622536/000162253626000086/tln-20260930.htm",
+                  "date": "2026-11-03",
+                  "quote": "2028/2029 | 2027/2028 | 2026/2027 | 2025/2026 | 2024/2025 | \nPJM Capacity Performance ($/MWd) (a) \n| \nMAAC and PPL | $ | 325.00 | $ | 333.44 | $ | 329.17 | $ | 269.92 | $ | 49.49 | ",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d2b2",
+              "statement": "2026년 7월 경매에서 2028/2029 용량 연도분 10,180MW 를 325.00달러/MW일에 낙찰받았다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "탈런 에너지 10-Q 경영진 설명 (2026-11-03)",
+                  "publisher": "Talen Energy Corporation (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1622536/000162253626000086/tln-20260930.htm",
+                  "date": "2026-11-03",
+                  "quote": "In July 2026, the Company cleared 10,180 MW in the PJM BRA for the 2028/2029 PJM Capacity Year at a price of $325.00/MWd.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d2b3",
+              "statement": "3분기 PJM West Hub 전일 첨두 전력 가격은 100.51달러/MWh 로 1년 전 61.89달러보다 올랐다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "탈런 에너지 10-Q 경영진 설명 (2026-11-03)",
+                  "publisher": "Talen Energy Corporation (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1622536/000162253626000086/tln-20260930.htm",
+                  "date": "2026-11-03",
+                  "quote": "PJM West Hub Day Ahead Peak - $/MWh | $ | 100.51 | $ | 61.89 | ",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "revenueImpact": [
+            {
+              "id": "d2r1",
+              "statement": "3분기 용량 매출이 1년 전보다 1.57억 달러 늘었고, 회사는 낙찰가 상승을 첫 번째 이유로 적었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "탈런 에너지 10-Q 경영진 설명 (2026-11-03)",
+                  "publisher": "Talen Energy Corporation (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1622536/000162253626000086/tln-20260930.htm",
+                  "date": "2026-11-03",
+                  "quote": "◦ Capacity revenues. $157 million favorable increase. This is primarily related to: (i) higher cleared capacity prices, partially offset by lower volumes cleared through the 2026/2027 PJM BRA compared to the 2025/2026 PJM BRA; and (ii) higher capacity revenue due to the Freedom and Guernsey acquisitions that were completed in November 2025 and the Cornerstone Acquisition that was completed in June 2026.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d2r2",
+              "statement": "1~9월 용량 매출은 767백만 달러로 1년 전 303백만 달러보다 464백만 달러 늘었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "탈런 에너지 10-Q 경영진 설명 (2026-11-03)",
+                  "publisher": "Talen Energy Corporation (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1622536/000162253626000086/tln-20260930.htm",
+                  "date": "2026-11-03",
+                  "quote": "Capacity revenues | 767 | 303 | 464 | ",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "profitImpact": [
+            {
+              "id": "d2p1",
+              "statement": "회사는 3분기 조정 EBITDA 3.06억 달러 증가의 이유 가운데 하나로 용량 매출 증가를 들었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "탈런 에너지 3분기 실적 보도자료 (2026-11-03)",
+                  "publisher": "Talen Energy Corporation (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1622536/000162253626000084/a20261103q32026earningsrel.htm",
+                  "date": "2026-11-03",
+                  "quote": "▪ Adjusted EBITDA increased by $306 million primarily due to the contribution of acquired generation facilities, higher settled power prices and generation volumes (net of realized hedges), and higher capacity revenues.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "expectedGrowth": [
+            {
+              "id": "d2e1",
+              "statement": "사장은 PJM 지역의 수요 증가가 보유 발전 설비의 전망을 강화한다고 말했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "탈런 에너지 3분기 실적 보도자료 (2026-11-03)",
+                  "publisher": "Talen Energy Corporation (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1622536/000162253626000084/a20261103q32026earningsrel.htm",
+                  "date": "2026-11-03",
+                  "quote": "He continued, “Growing demand across PJM strengthens the outlook for our fleet and supports our focus on increasing Adjusted Free Cash Flow per share over the coming years.”",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "counter": [
+            {
+              "id": "d2c1",
+              "statement": "회사는 용량 가격이 규제 절차나 정부 이해관계자의 개입으로 달라질 수 있다고 공시에 적었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "탈런 에너지 10-Q 경영진 설명 (2026-11-03)",
+                  "publisher": "Talen Energy Corporation (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1622536/000162253626000086/tln-20260930.htm",
+                  "date": "2026-11-03",
+                  "quote": "Additionally, capacity prices may be affected by regulatory proceedings and (or) interventions by government stakeholders.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d2c2",
+              "statement": "2027/2028·2028/2029 용량 연도의 미래 현금흐름 약 15억 달러어치를 받을 권리를 이미 팔아 그 대금 13억 달러를 자사주 매입에 썼기 때문에, 그 기간 용량 수입은 앞당겨 쓴 상태다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "탈런 에너지 3분기 실적 보도자료 (2026-11-03)",
+                  "publisher": "Talen Energy Corporation (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1622536/000162253626000084/a20261103q32026earningsrel.htm",
+                  "date": "2026-11-03",
+                  "quote": "On October 1, 2026, Talen closed on a capacity monetization agreement to sell rights to approximately $1.5 billion in future PJM capacity cash flows for the 2027/2028 and 2028/2029 PJM capacity years and used the net proceeds of $1.3 billion to fund the ASR.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d2c3",
+              "statement": "2028년 발전량은 약 35%만 가격을 미리 고정해 둬서, 전력 가격이 꺾이면 그만큼 노출된다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "탈런 에너지 3분기 실적 보도자료 (2026-11-03)",
+                  "publisher": "Talen Energy Corporation (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1622536/000162253626000084/a20261103q32026earningsrel.htm",
+                  "date": "2026-11-03",
+                  "quote": "As of September 30, 2026, including the impact of the Nuclear Production Tax Credit, we had hedged approximately 80% of our expected generation volumes for October - December 2026, approximately 70% for 2027 and approximately 35% for 2028.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "what": "Amazon Web Services 와 맺은 Susquehanna 원자력 장기 전력공급계약 — AI·클라우드 데이터센터에 쓸 전력을 2042년까지 공급한다",
+          "kind": "contract",
+          "stage": "출시",
+          "since": "2025-06",
+          "basis": [
+            {
+              "id": "d3b1",
+              "statement": "2025년 6월 Susquehanna 원전에서 Amazon Web Services 데이터센터로 1,920MW 전력을 장기 공급하는 새 계약을 맺었고, 소형모듈원자로 건설과 설비 출력 증강도 함께 검토하기로 했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "New supply agreement expands Talen-Amazon partnership",
+                  "publisher": "World Nuclear News",
+                  "url": "https://world-nuclear-news.org/articles/new-supply-agreement-expands-talen-amazon-partnership",
+                  "date": "2025-06-12",
+                  "quote": "Talen Energy Corporation has entered into a new agreement for the long-term supply of 1,920 MWe of electricity from its Susquehanna nuclear power plant to support Amazon Web Services' data centres, as well as looking into building SMRs and capacity uprates.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d3b2",
+              "statement": "회사는 스스로를 디지털 인프라 전환에 전력을 대는 사업자로 규정하며, 인공지능 데이터센터가 점점 더 안정적인 전력을 요구하고 있다고 적었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "탈런 에너지 3분기 실적 보도자료 (2026-11-03)",
+                  "publisher": "Talen Energy Corporation (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1622536/000162253626000084/a20261103q32026earningsrel.htm",
+                  "date": "2026-11-03",
+                  "quote": "Talen is also powering the digital infrastructure revolution. We are well-positioned to serve this growing industry, as artificial intelligence data centers increasingly demand more reliable power.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "revenueImpact": [
+            {
+              "id": "d3r1",
+              "statement": "CEO 는 이 계약이 계약으로 묶인 매출을 통해 장기·안정적 수입원과 재무 여력을 주도록 설계됐다고 말했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "New supply agreement expands Talen-Amazon partnership",
+                  "publisher": "World Nuclear News",
+                  "url": "https://world-nuclear-news.org/articles/new-supply-agreement-expands-talen-amazon-partnership",
+                  "date": "2025-06-12",
+                  "quote": "\"Our agreement with Amazon is designed to provide us with a long-term, steady source of revenue and greater balance sheet flexibility through contracted revenues,\" Talen President and CEO Mac McFarland said.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d3r2",
+              "statement": "회사는 3분기 매출 가운데 이 계약에서 나온 금액을 따로 공시하지 않았다.",
+              "evidence_level": "no_source",
+              "sources": []
+            }
+          ],
+          "profitImpact": [
+            {
+              "id": "d3p1",
+              "statement": "회사 설명에 따르면 이 거래는 시장 가격 변동 위험을 크게 줄이고 연방 원자력 생산세액공제에 대한 의존도를 낮춘다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "New supply agreement expands Talen-Amazon partnership",
+                  "publisher": "World Nuclear News",
+                  "url": "https://world-nuclear-news.org/articles/new-supply-agreement-expands-talen-amazon-partnership",
+                  "date": "2025-06-12",
+                  "quote": "According to the company, the transaction will significantly decrease Talen's market risk and minimise its reliance on federal nuclear production tax credits.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "expectedGrowth": [
+            {
+              "id": "d3e1",
+              "statement": "회사는 공급량이 단계적으로 늘어 늦어도 2032년에 전량에 이르고 계약은 2042년까지 이어진다고 밝혔으며, 더 빨라질 가능성도 있다고 했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "New supply agreement expands Talen-Amazon partnership",
+                  "publisher": "World Nuclear News",
+                  "url": "https://world-nuclear-news.org/articles/new-supply-agreement-expands-talen-amazon-partnership",
+                  "date": "2025-06-12",
+                  "quote": "\"The power delivery schedule will ramp over time, expected to achieve the full volume no later than 2032, with the potential to meaningfully accelerate,\" Talen said: it will run until 2042, with options to further extend its duration.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d3e2",
+              "statement": "회사는 부지 개발과 데이터센터 계약 후보를 약 4GW 규모로 진행 중이라고 2분기에 밝혔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "탈런 에너지 2분기 실적 보도자료 (2026-08-05)",
+                  "publisher": "Talen Energy Corporation (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1622536/000162253626000065/a20260805q22026earningsrel.htm",
+                  "date": "2026-08-05",
+                  "quote": "▪ Progressing pipeline of approximately 4 GW of land development and data center contracting options.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "counter": [
+            {
+              "id": "d3c1",
+              "statement": "전량 공급 시점이 늦어도 2032년이라 지금 분기 매출에 들어오는 몫은 제한적이다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "New supply agreement expands Talen-Amazon partnership",
+                  "publisher": "World Nuclear News",
+                  "url": "https://world-nuclear-news.org/articles/new-supply-agreement-expands-talen-amazon-partnership",
+                  "date": "2025-06-12",
+                  "quote": "\"The power delivery schedule will ramp over time, expected to achieve the full volume no later than 2032, with the potential to meaningfully accelerate,\" Talen said: it will run until 2042, with options to further extend its duration.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d3c2",
+              "statement": "소형모듈원자로 건설과 출력 증강은 아직 '검토하기로 한' 단계여서 확정된 투자가 아니다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "New supply agreement expands Talen-Amazon partnership",
+                  "publisher": "World Nuclear News",
+                  "url": "https://world-nuclear-news.org/articles/new-supply-agreement-expands-talen-amazon-partnership",
+                  "date": "2025-06-12",
+                  "quote": "Talen and Amazon will also explore building new small modular reactors (SMRs) \"within Talen's Pennsylvania footprint\" and \"pursue expanding the nuclear plant's energy output through uprates, with the intent to add net-new energy to the PJM grid,\" Talen said.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "growthLink": "코드 33 으로 보면 매출은 3개 분기 내리 1년 전보다 100% 넘게 늘었지만(2026년 3월 139.8%, 6월 118.6%, 9월 138.6%) 증가율 자체는 가속하지 않았고 순이익은 오히려 줄어, 미너비니가 말한 세 줄 동반 상승 조건은 채우지 못한다. 매출 급증의 원인은 회사가 직접 적었다 — 인수한 발전소의 발전량 증가, Susquehanna 와 가스 발전소의 실현 가격·발전량 상승, 그리고 용량 매출 증가다. 반대로 순이익이 꺾인 것은 선물·옵션 평가손실과 인수 자금 차입에 따른 이자비용 때문이라고 공시에 적혀 있어, 현금 기준 지표(조정 EBITDA·조정 잉여현금흐름)와 회계상 순이익이 갈라져 있다.",
+      "quality": {
+        "newProduct": [
+          {
+            "id": "q1a",
+            "statement": "2025년 6월 Amazon Web Services 와 Susquehanna 원전 전력 1,920MW 를 장기 공급하는 계약을 새로 맺어, 전력 도매시장 판매 외에 데이터센터 직접 공급이라는 새 수입 구조를 만들었다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "New supply agreement expands Talen-Amazon partnership",
+                "publisher": "World Nuclear News",
+                "url": "https://world-nuclear-news.org/articles/new-supply-agreement-expands-talen-amazon-partnership",
+                "date": "2025-06-12",
+                "quote": "Talen Energy Corporation has entered into a new agreement for the long-term supply of 1,920 MWe of electricity from its Susquehanna nuclear power plant to support Amazon Web Services' data centres, as well as looking into building SMRs and capacity uprates.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "q1b",
+            "statement": "업계 쪽 변화로는 PJM 용량 낙찰가가 49.49달러/MW일에서 325.00달러/MW일 수준까지 오른 점이 있다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "탈런 에너지 10-Q 경영진 설명 (2026-11-03)",
+                "publisher": "Talen Energy Corporation (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1622536/000162253626000086/tln-20260930.htm",
+                "date": "2026-11-03",
+                "quote": "2028/2029 | 2027/2028 | 2026/2027 | 2025/2026 | 2024/2025 | \nPJM Capacity Performance ($/MWd) (a) \n| \nMAAC and PPL | $ | 325.00 | $ | 333.44 | $ | 329.17 | $ | 269.92 | $ | 49.49 | ",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "marketShare": [
+          {
+            "id": "q2a",
+            "statement": "인수로 보유 설비가 늘어 현재 미국에서 약 15.5GW 의 발전 설비를 운영하며, 그 가운데 2.2GW 가 원자력이다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "탈런 에너지 3분기 실적 보도자료 (2026-11-03)",
+                "publisher": "Talen Energy Corporation (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1622536/000162253626000084/a20261103q32026earningsrel.htm",
+                "date": "2026-11-03",
+                "quote": "We own and operate approximately 15.5 GW of power infrastructure in the United States, including 2.2 GW of nuclear power and a significant dispatchable fossil fleet.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "q2b",
+            "statement": "2026년 7월 PJM 경매에서 2028/2029 용량 연도분 10,180MW 를 확보했다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "탈런 에너지 10-Q 경영진 설명 (2026-11-03)",
+                "publisher": "Talen Energy Corporation (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1622536/000162253626000086/tln-20260930.htm",
+                "date": "2026-11-03",
+                "quote": "In July 2026, the Company cleared 10,180 MW in the PJM BRA for the 2028/2029 PJM Capacity Year at a price of $325.00/MWd.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "marketStructure": [
+          {
+            "id": "q3a",
+            "statement": "PJM 은 경매 일정을 미뤄 와 경매와 해당 용량 연도 사이가 3년이 채 안 되게 좁혀졌고, 그만큼 새 발전소가 들어오기 전에 기존 설비가 높은 가격을 받는 기간이 생긴다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "탈런 에너지 10-Q 경영진 설명 (2026-11-03)",
+                "publisher": "Talen Energy Corporation (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1622536/000162253626000086/tln-20260930.htm",
+                "date": "2026-11-03",
+                "quote": "Recently, PJM has delayed its auctions, which has resulted in less than 3 years between each auction and the start of the relevant PJM Capacity Year.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "salesMargin": [
+          {
+            "id": "q4a",
+            "statement": "CEO 는 유리한 자산과 전력 공급이 가능한 부지·신규 용량을 쌓아 대형 수요처와 장기 계약을 맺는 전략을 쓰고 있다고 밝혔다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "탈런 에너지 2분기 실적 보도자료 (2026-08-05)",
+                "publisher": "Talen Energy Corporation (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1622536/000162253626000065/a20260805q22026earningsrel.htm",
+                "date": "2026-08-05",
+                "quote": "He continued, “We remain committed to our flywheel strategy, leveraging our advantaged portfolio of assets, building our development pipeline of powered land and new capacity all of which allows us to enter into long-term contracts with large loads with a variety of structures.”",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "q4b",
+            "statement": "현금흐름을 안정시키려고 2026년 10~12월 발전량의 약 80%, 2027년 약 70%, 2028년 약 35% 를 미리 가격 고정해 두었다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "탈런 에너지 3분기 실적 보도자료 (2026-11-03)",
+                "publisher": "Talen Energy Corporation (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1622536/000162253626000084/a20261103q32026earningsrel.htm",
+                "date": "2026-11-03",
+                "quote": "As of September 30, 2026, including the impact of the Nuclear Production Tax Credit, we had hedged approximately 80% of our expected generation volumes for October - December 2026, approximately 70% for 2027 and approximately 35% for 2028. Talen’s hedging program is a key component of our comprehensive risk policy and supports the objective of increasing cash flow stability while maintaining upside optionality.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "costProductivity": [
+          {
+            "id": "q5a",
+            "statement": "3분기 설비 가동률이 75.4% 로 1년 전 56.6% 보다 높아져 같은 설비에서 전기를 더 많이 뽑아냈다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "탈런 에너지 3분기 실적 보도자료 (2026-11-03)",
+                "publisher": "Talen Energy Corporation (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1622536/000162253626000084/a20261103q32026earningsrel.htm",
+                "date": "2026-11-03",
+                "quote": "Capacity Factor | 75.4% | 56.6% | 64.3% | 47.2% | ",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "q5b",
+            "statement": "담보(선순위 담보권) 기반 헤지를 우선 쓰고 거래소 헤지를 줄여 증거금 부담을 최소화하는 방식으로 운전자금 소요를 낮추고 있다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "탈런 에너지 10-Q 경영진 설명 (2026-11-03)",
+                "publisher": "Talen Energy Corporation (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1622536/000162253626000086/tln-20260930.htm",
+                "date": "2026-11-03",
+                "quote": "Specifically, our hedging strategy prioritizes a first lien-based hedging program, in which hedging counterparties are granted a lien in the same collateral securing our first-lien debt obligations, while minimizing exchange-based hedging and the associated margin requirements.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ]
+      },
+      "narrative": "새로운 것은 세 가지이고, 지금 숫자를 움직이는 것은 그중 둘이다. 첫째는 발전소 인수로, 2025년 11월 Freedom·Guernsey 에 이어 2026년 6월 Cornerstone 인수를 끝내 발전 용량이 약 2.6GW 늘었고 3분기 총발전량은 23.9TWh 로 1년 전 11.1TWh 의 두 배를 넘었다. 둘째는 PJM 용량 경매 가격으로, MAAC·PPL 구역 낙찰가가 49.49달러/MW일에서 325.00달러/MW일 수준까지 올라 3분기 용량 매출이 1년 전보다 1.57억 달러 늘었다. 이 둘이 합쳐져 전력·기타 매출에서 연료비를 뺀 금액이 2.16억 달러 늘었고, 조정 EBITDA 는 3.06억 달러, 조정 잉여현금흐름은 2.10억 달러 증가해 4.33억 달러가 됐다. 다만 회계상 순이익은 파생상품 평가손실과 인수 차입 이자(3분기 8,100만 달러 증가)에 눌려 오히려 줄었고, 감가상각비도 9,600만 달러 늘어 코드 33 의 세 줄 동반 상승 조건은 채우지 못한다. 셋째는 2025년 6월 Amazon Web Services 와 맺은 Susquehanna 원전 1,920MW 장기 공급계약인데, 전량 공급 시점이 늦어도 2032년이고 계약은 2042년까지라 지금 분기 매출보다는 앞으로의 그림에 가깝다. 기대 성장률은 회사 가이던스가 유일한 숫자 근거로, 2027년 조정 EBITDA 25억~28.5억 달러·조정 잉여현금흐름 15억~17.5억 달러로 2026년 중간값 대비 약 26%·27% 증가이며 회사는 그 근거로 PJM 수급과 인수 자산의 연간 전체 기여를 들었다. 꺾을 수 있는 것은 규제다 — 회사 스스로 용량 가격이 규제 절차나 정부 개입으로 달라질 수 있다고 적었다. 여기에 2027/2028·2028/2029 용량 현금흐름 약 15억 달러어치를 받을 권리를 이미 팔아 13억 달러를 자사주 매입에 썼기 때문에 그 기간 용량 수입은 앞당겨 쓴 상태이고, 2028년 발전량은 약 35%만 가격이 고정돼 있어 전력 가격이 꺾이면 그대로 노출된다.",
+      "watch": [
+        "4분기·2026년 실적에서 조정 EBITDA 가 2026년 가이던스 20.5억~22억 달러 안에 들어오는지, 그리고 2027년 25억~28.5억 달러 전망이 유지되는지",
+        "용량 매출이 2026/2027 용량 연도 가격 329.17달러/MW일 기준으로 계속 늘어나는지, 반대로 용량 현금흐름을 판 2027/2028분부터 매출 인식이 빠지는지",
+        "Amazon Web Services 공급량이 실제로 늘기 시작했는지 — 회사가 데이터센터 계약 매출을 따로 공시하거나 램프 일정을 앞당긴다고 밝히는지",
+        "약 4GW 규모라고 한 부지 개발·데이터센터 계약 후보 가운데 실제 계약으로 전환된 건이 나오는지",
+        "파생상품 평가손실이 줄면서 회계상 순이익이 조정 EBITDA 흐름을 따라 돌아서는지, 이자비용 증가가 어디서 멈추는지"
+      ],
+      "sourceGap": "실적 발표 콜 원고와 국내 증권사 리포트를 받지 못해 AWS 계약의 계약 금액·연도별 매출 기여 추정치는 회사 공시 원문으로 확인하지 못했다.",
+      "factcheck": {
+        "verdict": "pass",
+        "removed": [],
+        "reasons": []
+      },
+      "status": "done",
+      "v": 2,
+      "researchedOn": "2026-12-23",
+      "asOf": "2026-11-03",
+      "why": "신규",
+      "docs": [
+        {
+          "label": "실적 보도자료 (2026-11-03)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1622536/000162253626000084/a20261103q32026earningsrel.htm",
+          "filingDate": "2026-11-03"
+        },
+        {
+          "label": "실적 보도자료 (2026-08-05)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1622536/000162253626000065/a20260805q22026earningsrel.htm",
+          "filingDate": "2026-08-05"
+        },
+        {
+          "label": "10-Q 경영진 설명 (2026-11-03)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1622536/000162253626000086/tln-20260930.htm",
+          "filingDate": "2026-11-03"
+        }
+      ],
+      "code33": {
+        "rows": [
+          {
+            "periodEnd": "2026-09-30",
+            "revenueYoy": 138.6,
+            "netIncomeYoy": -33.3,
+            "netMargin": 8.3
+          },
+          {
+            "periodEnd": "2026-06-30",
+            "revenueYoy": 118.6,
+            "netIncomeYoy": -227.8,
+            "netMargin": -10.3
+          },
+          {
+            "periodEnd": "2026-03-31",
+            "revenueYoy": 139.8,
+            "netIncomeYoy": null,
+            "netMargin": null
+          }
+        ],
+        "rising": {
+          "revenue": false,
+          "netIncome": null,
+          "netMargin": null
+        },
+        "all": false
+      },
+      "quarters": [
+        {
+          "periodEnd": "2026-09-30",
+          "revenue": 1663000000,
+          "netIncome": 138000000,
+          "yoy": {
+            "revenue": 138.6,
+            "profit": -3,
+            "netIncome": -33.3,
+            "priorEnd": "2025-09-30"
+          }
+        },
+        {
+          "periodEnd": "2026-06-30",
+          "revenue": 894000000,
+          "netIncome": -92000000,
+          "yoy": {
+            "revenue": 118.6,
+            "profit": -209.1,
+            "netIncome": -227.8,
+            "priorEnd": "2025-06-30"
+          }
+        },
+        {
+          "periodEnd": "2026-03-31",
+          "revenue": 1568000000,
+          "netIncome": null,
+          "yoy": {
+            "revenue": 139.8,
+            "profit": 298.1,
+            "netIncome": null,
+            "priorEnd": "2025-03-31"
+          }
+        },
+        {
+          "periodEnd": "2025-12-31",
+          "revenue": 758000000,
+          "netIncome": -363000000,
+          "yoy": {
+            "revenue": 114.7,
+            "profit": -2056.2,
+            "netIncome": -542.7,
+            "priorEnd": "2024-12-31"
+          }
+        }
+      ],
+      "consensus": {
+        "saleCy": null,
+        "saleNy": null,
+        "epsCy": null,
+        "epsNy": null
       }
     }
   }
