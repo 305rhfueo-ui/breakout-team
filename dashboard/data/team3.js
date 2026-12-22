@@ -1,10 +1,10 @@
 window.TEAM3_DATA = {
-  "generated": "2026-12-22",
+  "generated": "2026-12-23",
   "summary": {
-    "active": 60,
+    "active": 63,
     "dormant": 0,
-    "excluded": 160,
-    "total": 220,
+    "excluded": 159,
+    "total": 222,
     "unevaluated": [
       "HPE-C"
     ],
@@ -101,11 +101,11 @@ window.TEAM3_DATA = {
       "sector": "Technology",
       "industry": "Information Technology Services",
       "added": "2026-08-05",
-      "lastPicked": "2026-12-22",
-      "pickCount": 92,
+      "lastPicked": "2026-12-23",
+      "pickCount": 93,
       "status": "active",
-      "peak": 170.61,
-      "peakDate": "2026-12-11",
+      "peak": 173.1,
+      "peakDate": "2026-12-22",
       "addedReason": "RS 상위 0.04% · ADR 8.22% · 150일선 위",
       "manualHold": false,
       "history": [
@@ -135,17 +135,17 @@ window.TEAM3_DATA = {
           "note": "재편입 (2팀 기준 재충족, peak 리셋)"
         }
       ],
-      "drawdownPct": -0.99,
+      "drawdownPct": 0,
       "excludedAt": null,
       "excludedReason": null,
       "excludedAsOf": null,
       "firstExcludedAt": "2026-10-10",
       "live": {
-        "price": 168.92,
-        "lastBarDate": "2026-12-21",
+        "price": 173.1,
+        "lastBarDate": "2026-12-22",
         "barGap": false,
         "belowMa50Days": 0,
-        "eyeScore": 3,
+        "eyeScore": 1,
         "congestion": "none"
       }
     },
@@ -154,11 +154,11 @@ window.TEAM3_DATA = {
       "sector": "Energy",
       "industry": "Oil & Gas Equipment & Services",
       "added": "2026-08-05",
-      "lastPicked": "2026-12-22",
-      "pickCount": 56,
+      "lastPicked": "2026-12-23",
+      "pickCount": 57,
       "status": "active",
-      "peak": 83.03,
-      "peakDate": "2026-12-21",
+      "peak": 84.16,
+      "peakDate": "2026-12-22",
       "addedReason": "RS 상위 0.11% · ADR 5.72% · 150일선 위",
       "manualHold": false,
       "history": [
@@ -194,8 +194,8 @@ window.TEAM3_DATA = {
       "excludedAsOf": null,
       "firstExcludedAt": "2026-11-05",
       "live": {
-        "price": 83.03,
-        "lastBarDate": "2026-12-21",
+        "price": 84.16,
+        "lastBarDate": "2026-12-22",
         "barGap": false,
         "belowMa50Days": 0,
         "eyeScore": 3,
@@ -1041,8 +1041,8 @@ window.TEAM3_DATA = {
       "sector": "Communication Services",
       "industry": "Telecom Services",
       "added": "2026-08-05",
-      "lastPicked": "2026-12-22",
-      "pickCount": 53,
+      "lastPicked": "2026-12-23",
+      "pickCount": 54,
       "status": "active",
       "peak": 115.06,
       "peakDate": "2026-12-04",
@@ -1155,7 +1155,7 @@ window.TEAM3_DATA = {
           "note": "재편입 (2팀 기준 재충족, peak 리셋)"
         }
       ],
-      "drawdownPct": -3,
+      "drawdownPct": -6.99,
       "excludedAt": null,
       "excludedReason": null,
       "excludedAsOf": null,
@@ -1166,8 +1166,8 @@ window.TEAM3_DATA = {
         "count": 9
       },
       "live": {
-        "price": 111.61,
-        "lastBarDate": "2026-12-21",
+        "price": 107.02,
+        "lastBarDate": "2026-12-22",
         "barGap": false,
         "belowMa50Days": 0,
         "eyeScore": 3,
@@ -1646,7 +1646,7 @@ window.TEAM3_DATA = {
           "note": "재편입 (2팀 기준 재충족, peak 리셋)"
         }
       ],
-      "drawdownPct": -4.27,
+      "drawdownPct": -6.13,
       "excludedAt": null,
       "excludedReason": null,
       "excludedAsOf": null,
@@ -1657,8 +1657,8 @@ window.TEAM3_DATA = {
         "count": 1
       },
       "live": {
-        "price": 105.8,
-        "lastBarDate": "2026-12-21",
+        "price": 103.74,
+        "lastBarDate": "2026-12-22",
         "barGap": false,
         "belowMa50Days": 0,
         "eyeScore": 5,
@@ -1711,8 +1711,8 @@ window.TEAM3_DATA = {
       "sector": "Technology",
       "industry": "Software - Infrastructure",
       "added": "2026-08-05",
-      "lastPicked": "2026-12-22",
-      "pickCount": 86,
+      "lastPicked": "2026-12-23",
+      "pickCount": 87,
       "status": "active",
       "peak": 493.26,
       "peakDate": "2026-12-21",
@@ -1755,14 +1755,14 @@ window.TEAM3_DATA = {
           "note": "재편입 (2팀 기준 재충족, peak 리셋)"
         }
       ],
-      "drawdownPct": 0,
+      "drawdownPct": -0.08,
       "excludedAt": null,
       "excludedAsOf": null,
       "firstExcludedAt": "2026-09-07",
       "excludedReason": null,
       "live": {
-        "price": 493.26,
-        "lastBarDate": "2026-12-21",
+        "price": 492.88,
+        "lastBarDate": "2026-12-22",
         "barGap": false,
         "belowMa50Days": 0,
         "eyeScore": 1,
@@ -2396,8 +2396,8 @@ window.TEAM3_DATA = {
       "sector": "Healthcare",
       "industry": "Biotechnology",
       "added": "2026-08-05",
-      "lastPicked": "2026-12-22",
-      "pickCount": 63,
+      "lastPicked": "2026-12-23",
+      "pickCount": 64,
       "status": "active",
       "peak": 121.75,
       "peakDate": "2026-12-16",
@@ -2440,7 +2440,7 @@ window.TEAM3_DATA = {
           "note": "재편입 (2팀 기준 재충족, peak 리셋)"
         }
       ],
-      "drawdownPct": -3.01,
+      "drawdownPct": -1.11,
       "excludedAt": null,
       "excludedReason": null,
       "excludedAsOf": null,
@@ -2451,8 +2451,8 @@ window.TEAM3_DATA = {
         "count": 7
       },
       "live": {
-        "price": 118.08,
-        "lastBarDate": "2026-12-21",
+        "price": 120.4,
+        "lastBarDate": "2026-12-22",
         "barGap": false,
         "belowMa50Days": 0,
         "eyeScore": 1,
@@ -2498,8 +2498,8 @@ window.TEAM3_DATA = {
       "lastPicked": "2026-12-17",
       "pickCount": 101,
       "status": "active",
-      "peak": 224.23,
-      "peakDate": "2026-12-21",
+      "peak": 225.95,
+      "peakDate": "2026-12-22",
       "addedReason": "RS 상위 0.76% · ADR 5.49% · 150일선 위",
       "manualHold": false,
       "history": [
@@ -2550,11 +2550,11 @@ window.TEAM3_DATA = {
         "count": 14
       },
       "live": {
-        "price": 224.23,
-        "lastBarDate": "2026-12-21",
+        "price": 225.95,
+        "lastBarDate": "2026-12-22",
         "barGap": false,
         "belowMa50Days": 0,
-        "eyeScore": 5,
+        "eyeScore": 8,
         "congestion": "none"
       }
     },
@@ -3143,14 +3143,14 @@ window.TEAM3_DATA = {
           "note": "재편입 (2팀 기준 재충족, peak 리셋)"
         }
       ],
-      "drawdownPct": -7.27,
+      "drawdownPct": -8.08,
       "excludedAt": null,
       "excludedReason": null,
       "excludedAsOf": null,
       "firstExcludedAt": "2026-11-04",
       "live": {
-        "price": 150.15,
-        "lastBarDate": "2026-12-21",
+        "price": 148.84,
+        "lastBarDate": "2026-12-22",
         "barGap": false,
         "belowMa50Days": 0,
         "eyeScore": 2,
@@ -4606,7 +4606,7 @@ window.TEAM3_DATA = {
           "note": "재편입 (2팀 기준 재충족, peak 리셋)"
         }
       ],
-      "drawdownPct": -6.92,
+      "drawdownPct": -7.61,
       "excludedAt": null,
       "excludedReason": null,
       "excludedAsOf": null,
@@ -4617,11 +4617,11 @@ window.TEAM3_DATA = {
         "count": 1
       },
       "live": {
-        "price": 233.96,
-        "lastBarDate": "2026-12-21",
+        "price": 232.23,
+        "lastBarDate": "2026-12-22",
         "barGap": false,
         "belowMa50Days": 0,
-        "eyeScore": 3,
+        "eyeScore": 4,
         "congestion": "none"
       }
     },
@@ -4630,8 +4630,8 @@ window.TEAM3_DATA = {
       "sector": "Healthcare",
       "industry": "Health Information Services",
       "added": "2026-08-05",
-      "lastPicked": "2026-12-22",
-      "pickCount": 104,
+      "lastPicked": "2026-12-23",
+      "pickCount": 105,
       "status": "active",
       "peak": 133.05,
       "peakDate": "2026-12-21",
@@ -4644,10 +4644,10 @@ window.TEAM3_DATA = {
           "note": "신규 편입 (2팀 선정)"
         }
       ],
-      "drawdownPct": 0,
+      "drawdownPct": -1.16,
       "live": {
-        "price": 133.05,
-        "lastBarDate": "2026-12-21",
+        "price": 131.51,
+        "lastBarDate": "2026-12-22",
         "barGap": false,
         "belowMa50Days": 0,
         "eyeScore": 1,
@@ -5513,14 +5513,14 @@ window.TEAM3_DATA = {
           "note": "재편입 (2팀 기준 재충족, peak 리셋)"
         }
       ],
-      "drawdownPct": 0,
+      "drawdownPct": -0.62,
       "excludedAt": null,
       "excludedAsOf": null,
       "firstExcludedAt": "2026-11-04",
       "excludedReason": null,
       "live": {
-        "price": 207.04,
-        "lastBarDate": "2026-12-21",
+        "price": 205.75,
+        "lastBarDate": "2026-12-22",
         "barGap": false,
         "belowMa50Days": 0,
         "eyeScore": 3,
@@ -5701,17 +5701,17 @@ window.TEAM3_DATA = {
           "note": "재편입 (2팀 기준 재충족, peak 리셋)"
         }
       ],
-      "drawdownPct": 0,
+      "drawdownPct": -1.14,
       "excludedAt": null,
       "excludedAsOf": null,
       "firstExcludedAt": "2026-09-17",
       "excludedReason": null,
       "live": {
-        "price": 102,
-        "lastBarDate": "2026-12-21",
+        "price": 100.84,
+        "lastBarDate": "2026-12-22",
         "barGap": false,
         "belowMa50Days": 0,
-        "eyeScore": 2,
+        "eyeScore": 4,
         "congestion": "none"
       }
     },
@@ -5761,8 +5761,8 @@ window.TEAM3_DATA = {
       "sector": "Technology",
       "industry": "Communication Equipment",
       "added": "2026-08-08",
-      "lastPicked": "2026-12-22",
-      "pickCount": 43,
+      "lastPicked": "2026-12-23",
+      "pickCount": 44,
       "status": "active",
       "peak": 104.42,
       "peakDate": "2026-12-21",
@@ -5795,14 +5795,14 @@ window.TEAM3_DATA = {
           "note": "재편입 (2팀 기준 재충족, peak 리셋)"
         }
       ],
-      "drawdownPct": 0,
+      "drawdownPct": -4.35,
       "excludedAt": null,
       "excludedReason": null,
       "excludedAsOf": null,
       "firstExcludedAt": "2026-10-15",
       "live": {
-        "price": 104.42,
-        "lastBarDate": "2026-12-21",
+        "price": 99.88,
+        "lastBarDate": "2026-12-22",
         "barGap": false,
         "belowMa50Days": 0,
         "eyeScore": 1,
@@ -5940,8 +5940,8 @@ window.TEAM3_DATA = {
       "lastPicked": "2026-11-26",
       "pickCount": 10,
       "status": "active",
-      "peak": 304.07,
-      "peakDate": "2026-12-21",
+      "peak": 309.05,
+      "peakDate": "2026-12-22",
       "addedReason": "RS 상위 1.69% · ADR 4.21% · 150일선 위",
       "manualHold": false,
       "history": [
@@ -5967,8 +5967,8 @@ window.TEAM3_DATA = {
       "firstExcludedAt": "2026-10-02",
       "excludedReason": null,
       "live": {
-        "price": 304.07,
-        "lastBarDate": "2026-12-21",
+        "price": 309.05,
+        "lastBarDate": "2026-12-22",
         "barGap": false,
         "belowMa50Days": 0,
         "eyeScore": 1,
@@ -6021,8 +6021,8 @@ window.TEAM3_DATA = {
       "sector": "Technology",
       "industry": "Computer Hardware",
       "added": "2026-08-12",
-      "lastPicked": "2026-12-22",
-      "pickCount": 58,
+      "lastPicked": "2026-12-23",
+      "pickCount": 59,
       "status": "active",
       "peak": 137.17,
       "peakDate": "2026-12-21",
@@ -6045,17 +6045,17 @@ window.TEAM3_DATA = {
           "note": "재편입 (2팀 기준 재충족, peak 리셋)"
         }
       ],
-      "drawdownPct": 0,
+      "drawdownPct": -0.44,
       "excludedAt": null,
       "excludedAsOf": null,
       "firstExcludedAt": "2026-11-05",
       "excludedReason": null,
       "live": {
-        "price": 137.17,
-        "lastBarDate": "2026-12-21",
+        "price": 136.57,
+        "lastBarDate": "2026-12-22",
         "barGap": false,
         "belowMa50Days": 0,
-        "eyeScore": 2,
+        "eyeScore": 0,
         "congestion": "none"
       }
     },
@@ -6156,8 +6156,8 @@ window.TEAM3_DATA = {
       "sector": "Consumer Cyclical",
       "industry": "Apparel Retail",
       "added": "2026-08-12",
-      "lastPicked": "2026-12-22",
-      "pickCount": 72,
+      "lastPicked": "2026-12-23",
+      "pickCount": 73,
       "status": "active",
       "peak": 191.37,
       "peakDate": "2026-12-01",
@@ -6190,7 +6190,7 @@ window.TEAM3_DATA = {
           "note": "재편입 (2팀 기준 재충족, peak 리셋)"
         }
       ],
-      "drawdownPct": -6.19,
+      "drawdownPct": -5.23,
       "excludedAt": null,
       "excludedReason": null,
       "excludedAsOf": null,
@@ -6201,11 +6201,11 @@ window.TEAM3_DATA = {
         "count": 5
       },
       "live": {
-        "price": 179.52,
-        "lastBarDate": "2026-12-21",
+        "price": 181.37,
+        "lastBarDate": "2026-12-22",
         "barGap": false,
         "belowMa50Days": 0,
-        "eyeScore": 4,
+        "eyeScore": 6,
         "congestion": "none"
       }
     },
@@ -6379,14 +6379,14 @@ window.TEAM3_DATA = {
           "note": "재편입 (2팀 기준 재충족, peak 리셋)"
         }
       ],
-      "drawdownPct": 0,
+      "drawdownPct": -4.16,
       "excludedAt": null,
       "excludedReason": null,
       "excludedAsOf": null,
       "firstExcludedAt": "2026-09-10",
       "live": {
-        "price": 120.8,
-        "lastBarDate": "2026-12-21",
+        "price": 115.78,
+        "lastBarDate": "2026-12-22",
         "barGap": false,
         "belowMa50Days": 0,
         "eyeScore": 4,
@@ -6422,16 +6422,16 @@ window.TEAM3_DATA = {
           "note": "재편입 (2팀 기준 재충족, peak 리셋)"
         }
       ],
-      "drawdownPct": -4.11,
+      "drawdownPct": -10.77,
       "excludedAt": null,
       "excludedReason": null,
       "excludedAsOf": null,
       "live": {
-        "price": 253.36,
-        "lastBarDate": "2026-12-21",
+        "price": 235.76,
+        "lastBarDate": "2026-12-22",
         "barGap": false,
         "belowMa50Days": 0,
-        "eyeScore": 5,
+        "eyeScore": 3,
         "congestion": "none"
       }
     },
@@ -6706,8 +6706,8 @@ window.TEAM3_DATA = {
       "sector": "Healthcare",
       "industry": "Biotechnology",
       "added": "2026-08-21",
-      "lastPicked": "2026-12-22",
-      "pickCount": 116,
+      "lastPicked": "2026-12-23",
+      "pickCount": 117,
       "status": "active",
       "peak": 258.39,
       "peakDate": "2026-12-07",
@@ -6730,7 +6730,7 @@ window.TEAM3_DATA = {
           "note": "재편입 (2팀 기준 재충족, peak 리셋)"
         }
       ],
-      "drawdownPct": -4.93,
+      "drawdownPct": -3.51,
       "excludedAt": null,
       "excludedAsOf": null,
       "firstExcludedAt": "2026-11-21",
@@ -6741,8 +6741,8 @@ window.TEAM3_DATA = {
         "count": 2
       },
       "live": {
-        "price": 245.66,
-        "lastBarDate": "2026-12-21",
+        "price": 249.31,
+        "lastBarDate": "2026-12-22",
         "barGap": false,
         "belowMa50Days": 0,
         "eyeScore": 4,
@@ -6984,14 +6984,14 @@ window.TEAM3_DATA = {
           "note": "재편입 (2팀 기준 재충족, peak 리셋)"
         }
       ],
-      "drawdownPct": -6.5,
+      "drawdownPct": -5.92,
       "excludedAt": null,
       "excludedAsOf": null,
       "firstExcludedAt": "2026-10-02",
       "excludedReason": null,
       "live": {
-        "price": 103.68,
-        "lastBarDate": "2026-12-21",
+        "price": 104.32,
+        "lastBarDate": "2026-12-22",
         "barGap": false,
         "belowMa50Days": 0,
         "eyeScore": 5,
@@ -7034,8 +7034,8 @@ window.TEAM3_DATA = {
       "sector": "Healthcare",
       "industry": "Medical Devices",
       "added": "2026-08-26",
-      "lastPicked": "2026-12-22",
-      "pickCount": 48,
+      "lastPicked": "2026-12-23",
+      "pickCount": 49,
       "status": "active",
       "peak": 275,
       "peakDate": "2026-12-21",
@@ -7058,14 +7058,14 @@ window.TEAM3_DATA = {
           "note": "재편입 (2팀 기준 재충족, peak 리셋)"
         }
       ],
-      "drawdownPct": 0,
+      "drawdownPct": -0.01,
       "excludedAt": null,
       "excludedAsOf": null,
       "firstExcludedAt": "2026-09-21",
       "excludedReason": null,
       "live": {
-        "price": 275,
-        "lastBarDate": "2026-12-21",
+        "price": 274.96,
+        "lastBarDate": "2026-12-22",
         "barGap": false,
         "belowMa50Days": 0,
         "eyeScore": 4,
@@ -7161,14 +7161,14 @@ window.TEAM3_DATA = {
           "note": "재편입 (2팀 기준 재충족, peak 리셋)"
         }
       ],
-      "drawdownPct": -13.33,
+      "drawdownPct": -14.77,
       "excludedAt": null,
       "excludedAsOf": null,
       "firstExcludedAt": "2026-09-30",
       "excludedReason": null,
       "live": {
-        "price": 154.89,
-        "lastBarDate": "2026-12-21",
+        "price": 152.32,
+        "lastBarDate": "2026-12-22",
         "barGap": false,
         "belowMa50Days": 0,
         "eyeScore": 5,
@@ -7722,17 +7722,17 @@ window.TEAM3_DATA = {
           "note": "재편입 (2팀 기준 재충족, peak 리셋)"
         }
       ],
-      "drawdownPct": -5.78,
+      "drawdownPct": -8.41,
       "excludedAt": null,
       "excludedAsOf": null,
       "firstExcludedAt": "2026-09-28",
       "excludedReason": null,
       "live": {
-        "price": 171.95,
-        "lastBarDate": "2026-12-21",
+        "price": 167.14,
+        "lastBarDate": "2026-12-22",
         "barGap": false,
         "belowMa50Days": 0,
-        "eyeScore": 3,
+        "eyeScore": 2,
         "congestion": "none"
       }
     },
@@ -8040,8 +8040,8 @@ window.TEAM3_DATA = {
       "sector": "Technology",
       "industry": "Software - Infrastructure",
       "added": "2026-09-15",
-      "lastPicked": "2026-12-22",
-      "pickCount": 58,
+      "lastPicked": "2026-12-23",
+      "pickCount": 59,
       "status": "active",
       "peak": 302.75,
       "peakDate": "2026-12-03",
@@ -8064,14 +8064,14 @@ window.TEAM3_DATA = {
           "note": "재편입 (2팀 기준 재충족, peak 리셋)"
         }
       ],
-      "drawdownPct": -5.47,
+      "drawdownPct": -6.61,
       "excludedAt": null,
       "excludedAsOf": null,
       "firstExcludedAt": "2026-11-10",
       "excludedReason": null,
       "live": {
-        "price": 286.19,
-        "lastBarDate": "2026-12-21",
+        "price": 282.74,
+        "lastBarDate": "2026-12-22",
         "barGap": false,
         "belowMa50Days": 0,
         "eyeScore": 7,
@@ -8107,17 +8107,17 @@ window.TEAM3_DATA = {
           "note": "재편입 (2팀 기준 재충족, peak 리셋)"
         }
       ],
-      "drawdownPct": -6.3,
+      "drawdownPct": -5.62,
       "excludedAt": null,
       "excludedAsOf": null,
       "firstExcludedAt": "2026-09-28",
       "excludedReason": null,
       "live": {
-        "price": 156.07,
-        "lastBarDate": "2026-12-21",
+        "price": 157.21,
+        "lastBarDate": "2026-12-22",
         "barGap": false,
         "belowMa50Days": 0,
-        "eyeScore": 4,
+        "eyeScore": 5,
         "congestion": "none"
       }
     },
@@ -8234,11 +8234,11 @@ window.TEAM3_DATA = {
       "sector": "Technology",
       "industry": "Software - Infrastructure",
       "added": "2026-09-16",
-      "lastPicked": "2026-12-22",
-      "pickCount": 24,
+      "lastPicked": "2026-12-23",
+      "pickCount": 25,
       "status": "active",
-      "peak": 195.13,
-      "peakDate": "2026-12-21",
+      "peak": 196.73,
+      "peakDate": "2026-12-22",
       "addedReason": "RS 상위 1.93% · ADR 4.29% · 150일선 위",
       "manualHold": false,
       "history": [
@@ -8264,11 +8264,11 @@ window.TEAM3_DATA = {
       "firstExcludedAt": "2026-10-30",
       "excludedReason": null,
       "live": {
-        "price": 195.13,
-        "lastBarDate": "2026-12-21",
+        "price": 196.73,
+        "lastBarDate": "2026-12-22",
         "barGap": false,
         "belowMa50Days": 0,
-        "eyeScore": 3,
+        "eyeScore": 1,
         "congestion": "none"
       }
     },
@@ -8401,11 +8401,11 @@ window.TEAM3_DATA = {
       "sector": "Technology",
       "industry": "Software - Infrastructure",
       "added": "2026-09-17",
-      "lastPicked": "2026-12-22",
-      "pickCount": 33,
+      "lastPicked": "2026-12-23",
+      "pickCount": 34,
       "status": "active",
-      "peak": 139.4,
-      "peakDate": "2026-12-21",
+      "peak": 140.37,
+      "peakDate": "2026-12-22",
       "addedReason": "RS 상위 1.52% · ADR 6.28% · 150일선 위",
       "manualHold": false,
       "history": [
@@ -8431,8 +8431,8 @@ window.TEAM3_DATA = {
       "firstExcludedAt": "2026-11-10",
       "excludedReason": null,
       "live": {
-        "price": 139.4,
-        "lastBarDate": "2026-12-21",
+        "price": 140.37,
+        "lastBarDate": "2026-12-22",
         "barGap": false,
         "belowMa50Days": 0,
         "eyeScore": 1,
@@ -8722,8 +8722,8 @@ window.TEAM3_DATA = {
       "sector": "Technology",
       "industry": "Software - Infrastructure",
       "added": "2026-09-29",
-      "lastPicked": "2026-12-22",
-      "pickCount": 14,
+      "lastPicked": "2026-12-23",
+      "pickCount": 15,
       "status": "active",
       "peak": 398,
       "peakDate": "2026-12-21",
@@ -8746,17 +8746,17 @@ window.TEAM3_DATA = {
           "note": "재편입 (2팀 기준 재충족, peak 리셋)"
         }
       ],
-      "drawdownPct": 0,
+      "drawdownPct": -2.36,
       "excludedAt": null,
       "excludedAsOf": null,
       "firstExcludedAt": "2026-10-20",
       "excludedReason": null,
       "live": {
-        "price": 398,
-        "lastBarDate": "2026-12-21",
+        "price": 388.59,
+        "lastBarDate": "2026-12-22",
         "barGap": false,
         "belowMa50Days": 0,
-        "eyeScore": 1,
+        "eyeScore": 2,
         "congestion": "none"
       }
     },
@@ -9367,7 +9367,7 @@ window.TEAM3_DATA = {
       "sector": "Technology",
       "industry": "Information Technology Services",
       "added": "2026-10-09",
-      "lastPicked": "2026-12-22",
+      "lastPicked": "2026-12-23",
       "pickCount": 35,
       "status": "excluded",
       "peak": null,
@@ -9392,15 +9392,15 @@ window.TEAM3_DATA = {
       "firstExcludedAt": "2026-12-17",
       "excludedReason": "50일선 아래 3일 연속(2026-12-14 ~ 2026-12-16)",
       "reentryBlocked": {
-        "date": "2026-12-22",
-        "reason": "50일선 아래 6일 연속(2026-12-14 ~ 2026-12-21)",
-        "count": 5
+        "date": "2026-12-23",
+        "reason": "50일선 아래 7일 연속(2026-12-14 ~ 2026-12-22)",
+        "count": 6
       },
       "live": {
-        "price": 218.71,
-        "lastBarDate": "2026-12-21",
+        "price": 223.75,
+        "lastBarDate": "2026-12-22",
         "barGap": false,
-        "belowMa50Days": 6,
+        "belowMa50Days": 7,
         "eyeScore": 2,
         "congestion": "none"
       }
@@ -9410,11 +9410,11 @@ window.TEAM3_DATA = {
       "sector": "Technology",
       "industry": "Software - Application",
       "added": "2026-10-09",
-      "lastPicked": "2026-10-22",
-      "pickCount": 14,
-      "status": "excluded",
-      "peak": 179.22,
-      "peakDate": "2026-10-12",
+      "lastPicked": "2026-12-23",
+      "pickCount": 15,
+      "status": "active",
+      "peak": 176.01,
+      "peakDate": "2026-12-22",
       "addedReason": "RS 상위 1.1% · ADR 4.2% · 150일선 위",
       "manualHold": false,
       "history": [
@@ -9427,14 +9427,26 @@ window.TEAM3_DATA = {
           "date": "2026-11-10",
           "status": "excluded",
           "note": "50일선 아래 3일 연속(2026-11-05 ~ 2026-11-09)"
+        },
+        {
+          "date": "2026-12-23",
+          "status": "active",
+          "note": "재편입 (2팀 기준 재충족, peak 리셋)"
         }
       ],
-      "drawdownPct": -15.15,
-      "excludedAt": "2026-11-10",
-      "excludedAsOf": "2026-11-09",
+      "drawdownPct": 0,
+      "excludedAt": null,
+      "excludedAsOf": null,
       "firstExcludedAt": "2026-11-10",
-      "excludedReason": "50일선 아래 3일 연속(2026-11-05 ~ 2026-11-09)",
-      "live": null
+      "excludedReason": null,
+      "live": {
+        "price": 176.01,
+        "lastBarDate": "2026-12-22",
+        "barGap": false,
+        "belowMa50Days": 0,
+        "eyeScore": 3,
+        "congestion": "none"
+      }
     },
     {
       "ticker": "MANE",
@@ -9534,8 +9546,8 @@ window.TEAM3_DATA = {
       "sector": "Healthcare",
       "industry": "Biotechnology",
       "added": "2026-10-13",
-      "lastPicked": "2026-12-22",
-      "pickCount": 72,
+      "lastPicked": "2026-12-23",
+      "pickCount": 73,
       "status": "active",
       "peak": 134.4,
       "peakDate": "2026-12-17",
@@ -9548,10 +9560,10 @@ window.TEAM3_DATA = {
           "note": "신규 편입 (2팀 선정)"
         }
       ],
-      "drawdownPct": -12.72,
+      "drawdownPct": -18,
       "live": {
-        "price": 117.3,
-        "lastBarDate": "2026-12-21",
+        "price": 110.21,
+        "lastBarDate": "2026-12-22",
         "barGap": false,
         "belowMa50Days": 0,
         "eyeScore": 4,
@@ -9563,8 +9575,8 @@ window.TEAM3_DATA = {
       "sector": "Healthcare",
       "industry": "Medical Devices",
       "added": "2026-10-13",
-      "lastPicked": "2026-12-22",
-      "pickCount": 29,
+      "lastPicked": "2026-12-23",
+      "pickCount": 30,
       "status": "active",
       "peak": 73.09,
       "peakDate": "2026-12-21",
@@ -9607,7 +9619,7 @@ window.TEAM3_DATA = {
           "note": "재편입 (2팀 기준 재충족, peak 리셋)"
         }
       ],
-      "drawdownPct": 0,
+      "drawdownPct": -5.5,
       "excludedAt": null,
       "excludedAsOf": null,
       "firstExcludedAt": "2026-10-21",
@@ -9618,8 +9630,8 @@ window.TEAM3_DATA = {
         "count": 43
       },
       "live": {
-        "price": 73.09,
-        "lastBarDate": "2026-12-21",
+        "price": 69.07,
+        "lastBarDate": "2026-12-22",
         "barGap": false,
         "belowMa50Days": 0,
         "eyeScore": 0,
@@ -9631,7 +9643,7 @@ window.TEAM3_DATA = {
       "sector": "Technology",
       "industry": "Software - Application",
       "added": "2026-10-13",
-      "lastPicked": "2026-12-22",
+      "lastPicked": "2026-12-23",
       "pickCount": 24,
       "status": "excluded",
       "peak": null,
@@ -9666,15 +9678,15 @@ window.TEAM3_DATA = {
       "firstExcludedAt": "2026-11-10",
       "excludedReason": "50일선 아래 3일 연속(2026-12-09 ~ 2026-12-11)",
       "reentryBlocked": {
-        "date": "2026-12-22",
-        "reason": "50일선 아래 9일 연속(2026-12-09 ~ 2026-12-21)",
-        "count": 28
+        "date": "2026-12-23",
+        "reason": "50일선 아래 10일 연속(2026-12-09 ~ 2026-12-22)",
+        "count": 29
       },
       "live": {
-        "price": 69.93,
-        "lastBarDate": "2026-12-21",
+        "price": 71.67,
+        "lastBarDate": "2026-12-22",
         "barGap": false,
-        "belowMa50Days": 9,
+        "belowMa50Days": 10,
         "eyeScore": 1,
         "congestion": "none"
       }
@@ -10074,10 +10086,10 @@ window.TEAM3_DATA = {
           "note": "신규 편입 (2팀 선정)"
         }
       ],
-      "drawdownPct": -5.3,
+      "drawdownPct": -4.31,
       "live": {
-        "price": 368.13,
-        "lastBarDate": "2026-12-21",
+        "price": 371.98,
+        "lastBarDate": "2026-12-22",
         "barGap": false,
         "belowMa50Days": 0,
         "eyeScore": 6,
@@ -10120,8 +10132,8 @@ window.TEAM3_DATA = {
       "sector": "Consumer Cyclical",
       "industry": "Restaurants",
       "added": "2026-10-29",
-      "lastPicked": "2026-12-22",
-      "pickCount": 54,
+      "lastPicked": "2026-12-23",
+      "pickCount": 55,
       "status": "active",
       "peak": 176.98,
       "peakDate": "2026-11-09",
@@ -10134,13 +10146,13 @@ window.TEAM3_DATA = {
           "note": "신규 편입 (2팀 선정)"
         }
       ],
-      "drawdownPct": -12.52,
+      "drawdownPct": -14.86,
       "live": {
-        "price": 154.83,
-        "lastBarDate": "2026-12-21",
+        "price": 150.68,
+        "lastBarDate": "2026-12-22",
         "barGap": false,
         "belowMa50Days": 0,
-        "eyeScore": 7,
+        "eyeScore": 5,
         "congestion": "none"
       }
     },
@@ -10194,13 +10206,13 @@ window.TEAM3_DATA = {
           "note": "신규 편입 (2팀 선정)"
         }
       ],
-      "drawdownPct": -0.29,
+      "drawdownPct": -0.14,
       "live": {
-        "price": 214.85,
-        "lastBarDate": "2026-12-21",
+        "price": 215.18,
+        "lastBarDate": "2026-12-22",
         "barGap": false,
         "belowMa50Days": 0,
-        "eyeScore": 7,
+        "eyeScore": 5,
         "congestion": "none"
       }
     },
@@ -10254,13 +10266,13 @@ window.TEAM3_DATA = {
           "note": "신규 편입 (2팀 선정)"
         }
       ],
-      "drawdownPct": -6.4,
+      "drawdownPct": -7.57,
       "live": {
-        "price": 159.22,
-        "lastBarDate": "2026-12-21",
+        "price": 157.23,
+        "lastBarDate": "2026-12-22",
         "barGap": false,
         "belowMa50Days": 0,
-        "eyeScore": 3,
+        "eyeScore": 4,
         "congestion": "none"
       }
     },
@@ -10269,8 +10281,8 @@ window.TEAM3_DATA = {
       "sector": "Industrials",
       "industry": "Specialty Business Services",
       "added": "2026-11-07",
-      "lastPicked": "2026-12-22",
-      "pickCount": 26,
+      "lastPicked": "2026-12-23",
+      "pickCount": 27,
       "status": "active",
       "peak": 178.98,
       "peakDate": "2026-12-21",
@@ -10283,10 +10295,10 @@ window.TEAM3_DATA = {
           "note": "신규 편입 (2팀 선정)"
         }
       ],
-      "drawdownPct": 0,
+      "drawdownPct": -0.15,
       "live": {
-        "price": 178.98,
-        "lastBarDate": "2026-12-21",
+        "price": 178.72,
+        "lastBarDate": "2026-12-22",
         "barGap": false,
         "belowMa50Days": 0,
         "eyeScore": 2,
@@ -10360,11 +10372,11 @@ window.TEAM3_DATA = {
       "sector": "Communication Services",
       "industry": "Advertising Agencies",
       "added": "2026-11-10",
-      "lastPicked": "2026-12-22",
-      "pickCount": 26,
+      "lastPicked": "2026-12-23",
+      "pickCount": 27,
       "status": "active",
-      "peak": 496.16,
-      "peakDate": "2026-12-21",
+      "peak": 497.6,
+      "peakDate": "2026-12-22",
       "addedReason": "RS 상위 0.05% · ADR 5.46% · 150일선 위",
       "manualHold": false,
       "history": [
@@ -10420,8 +10432,8 @@ window.TEAM3_DATA = {
       "firstExcludedAt": "2026-11-11",
       "excludedReason": null,
       "live": {
-        "price": 496.16,
-        "lastBarDate": "2026-12-21",
+        "price": 497.6,
+        "lastBarDate": "2026-12-22",
         "barGap": false,
         "belowMa50Days": 0,
         "eyeScore": 2,
@@ -10550,10 +10562,10 @@ window.TEAM3_DATA = {
           "note": "신규 편입 (2팀 선정)"
         }
       ],
-      "drawdownPct": -0.06,
+      "drawdownPct": -0.1,
       "live": {
-        "price": 127.93,
-        "lastBarDate": "2026-12-21",
+        "price": 127.88,
+        "lastBarDate": "2026-12-22",
         "barGap": false,
         "belowMa50Days": 0,
         "eyeScore": 7,
@@ -10579,13 +10591,13 @@ window.TEAM3_DATA = {
           "note": "신규 편입 (2팀 선정)"
         }
       ],
-      "drawdownPct": -4.12,
+      "drawdownPct": -4.53,
       "live": {
-        "price": 106.98,
-        "lastBarDate": "2026-12-21",
+        "price": 106.53,
+        "lastBarDate": "2026-12-22",
         "barGap": false,
         "belowMa50Days": 0,
-        "eyeScore": 6,
+        "eyeScore": 4,
         "congestion": "none"
       }
     },
@@ -10608,10 +10620,10 @@ window.TEAM3_DATA = {
           "note": "신규 편입 (2팀 선정)"
         }
       ],
-      "drawdownPct": -2.88,
+      "drawdownPct": -1.98,
       "live": {
-        "price": 95.54,
-        "lastBarDate": "2026-12-21",
+        "price": 96.42,
+        "lastBarDate": "2026-12-22",
         "barGap": false,
         "belowMa50Days": 0,
         "eyeScore": 4,
@@ -10637,13 +10649,13 @@ window.TEAM3_DATA = {
           "note": "신규 편입 (2팀 선정)"
         }
       ],
-      "drawdownPct": -0.45,
+      "drawdownPct": -0.48,
       "live": {
-        "price": 170.12,
-        "lastBarDate": "2026-12-21",
+        "price": 170.07,
+        "lastBarDate": "2026-12-22",
         "barGap": false,
         "belowMa50Days": 0,
-        "eyeScore": 10,
+        "eyeScore": 8,
         "congestion": "none"
       }
     },
@@ -10652,8 +10664,8 @@ window.TEAM3_DATA = {
       "sector": "Communication Services",
       "industry": "Telecom Services",
       "added": "2026-11-19",
-      "lastPicked": "2026-12-22",
-      "pickCount": 24,
+      "lastPicked": "2026-12-23",
+      "pickCount": 25,
       "status": "active",
       "peak": 183.91,
       "peakDate": "2026-12-18",
@@ -10676,17 +10688,17 @@ window.TEAM3_DATA = {
           "note": "재편입 (2팀 기준 재충족, peak 리셋)"
         }
       ],
-      "drawdownPct": -4.89,
+      "drawdownPct": -4.47,
       "excludedAt": null,
       "excludedAsOf": null,
       "firstExcludedAt": "2026-11-20",
       "excludedReason": null,
       "live": {
-        "price": 174.92,
-        "lastBarDate": "2026-12-21",
+        "price": 175.69,
+        "lastBarDate": "2026-12-22",
         "barGap": false,
         "belowMa50Days": 0,
-        "eyeScore": 1,
+        "eyeScore": 3,
         "congestion": "none"
       }
     },
@@ -10709,10 +10721,10 @@ window.TEAM3_DATA = {
           "note": "신규 편입 (2팀 선정)"
         }
       ],
-      "drawdownPct": -0.41,
+      "drawdownPct": -2.63,
       "live": {
-        "price": 98.18,
-        "lastBarDate": "2026-12-21",
+        "price": 95.99,
+        "lastBarDate": "2026-12-22",
         "barGap": false,
         "belowMa50Days": 0,
         "eyeScore": 5,
@@ -10769,13 +10781,13 @@ window.TEAM3_DATA = {
           "note": "신규 편입 (2팀 선정)"
         }
       ],
-      "drawdownPct": -3.5,
+      "drawdownPct": -3.37,
       "live": {
-        "price": 108.32,
-        "lastBarDate": "2026-12-21",
+        "price": 108.47,
+        "lastBarDate": "2026-12-22",
         "barGap": false,
         "belowMa50Days": 0,
-        "eyeScore": 5,
+        "eyeScore": 7,
         "congestion": "none"
       }
     },
@@ -10798,13 +10810,13 @@ window.TEAM3_DATA = {
           "note": "신규 편입 (2팀 선정)"
         }
       ],
-      "drawdownPct": -4.79,
+      "drawdownPct": -3.8,
       "live": {
-        "price": 145.5,
-        "lastBarDate": "2026-12-21",
+        "price": 147.02,
+        "lastBarDate": "2026-12-22",
         "barGap": false,
         "belowMa50Days": 0,
-        "eyeScore": 4,
+        "eyeScore": 6,
         "congestion": "none"
       }
     },
@@ -10827,13 +10839,13 @@ window.TEAM3_DATA = {
           "note": "신규 편입 (2팀 선정)"
         }
       ],
-      "drawdownPct": -7.25,
+      "drawdownPct": -6.91,
       "live": {
-        "price": 92.28,
-        "lastBarDate": "2026-12-21",
+        "price": 92.62,
+        "lastBarDate": "2026-12-22",
         "barGap": false,
         "belowMa50Days": 0,
-        "eyeScore": 6,
+        "eyeScore": 7,
         "congestion": "none"
       }
     },
@@ -10856,10 +10868,10 @@ window.TEAM3_DATA = {
           "note": "신규 편입 (2팀 선정)"
         }
       ],
-      "drawdownPct": -2.72,
+      "drawdownPct": -2.09,
       "live": {
-        "price": 125.16,
-        "lastBarDate": "2026-12-21",
+        "price": 125.97,
+        "lastBarDate": "2026-12-22",
         "barGap": false,
         "belowMa50Days": 0,
         "eyeScore": 6,
@@ -10912,8 +10924,8 @@ window.TEAM3_DATA = {
       "sector": "Healthcare",
       "industry": "Biotechnology",
       "added": "2026-12-01",
-      "lastPicked": "2026-12-22",
-      "pickCount": 22,
+      "lastPicked": "2026-12-23",
+      "pickCount": 23,
       "status": "active",
       "peak": 265,
       "peakDate": "2026-12-01",
@@ -10926,10 +10938,10 @@ window.TEAM3_DATA = {
           "note": "신규 편입 (2팀 선정)"
         }
       ],
-      "drawdownPct": -8.52,
+      "drawdownPct": -5.48,
       "live": {
-        "price": 242.42,
-        "lastBarDate": "2026-12-21",
+        "price": 250.49,
+        "lastBarDate": "2026-12-22",
         "barGap": false,
         "belowMa50Days": 0,
         "eyeScore": 4,
@@ -11013,11 +11025,11 @@ window.TEAM3_DATA = {
       "sector": "Technology",
       "industry": "Communication Equipment",
       "added": "2026-12-02",
-      "lastPicked": "2026-12-22",
-      "pickCount": 11,
+      "lastPicked": "2026-12-23",
+      "pickCount": 12,
       "status": "active",
-      "peak": 808.79,
-      "peakDate": "2026-12-21",
+      "peak": 835.42,
+      "peakDate": "2026-12-22",
       "addedReason": "RS 상위 0.68% · ADR 5.64% · 150일선 위",
       "manualHold": false,
       "history": [
@@ -11029,11 +11041,11 @@ window.TEAM3_DATA = {
       ],
       "drawdownPct": 0,
       "live": {
-        "price": 808.79,
-        "lastBarDate": "2026-12-21",
+        "price": 835.42,
+        "lastBarDate": "2026-12-22",
         "barGap": false,
         "belowMa50Days": 0,
-        "eyeScore": 0,
+        "eyeScore": 2,
         "congestion": "none"
       }
     },
@@ -11056,10 +11068,10 @@ window.TEAM3_DATA = {
           "note": "신규 편입 (2팀 선정)"
         }
       ],
-      "drawdownPct": -2.56,
+      "drawdownPct": -3.69,
       "live": {
-        "price": 242.37,
-        "lastBarDate": "2026-12-21",
+        "price": 239.56,
+        "lastBarDate": "2026-12-22",
         "barGap": false,
         "belowMa50Days": 0,
         "eyeScore": 2,
@@ -11102,8 +11114,8 @@ window.TEAM3_DATA = {
       "sector": "Technology",
       "industry": "Semiconductors",
       "added": "2026-12-04",
-      "lastPicked": "2026-12-22",
-      "pickCount": 18,
+      "lastPicked": "2026-12-23",
+      "pickCount": 19,
       "status": "active",
       "peak": 190.08,
       "peakDate": "2026-12-21",
@@ -11116,10 +11128,10 @@ window.TEAM3_DATA = {
           "note": "신규 편입 (2팀 선정)"
         }
       ],
-      "drawdownPct": 0,
+      "drawdownPct": -1.42,
       "live": {
-        "price": 190.08,
-        "lastBarDate": "2026-12-21",
+        "price": 187.38,
+        "lastBarDate": "2026-12-22",
         "barGap": false,
         "belowMa50Days": 0,
         "eyeScore": 1,
@@ -11131,8 +11143,8 @@ window.TEAM3_DATA = {
       "sector": "Technology",
       "industry": "Software - Application",
       "added": "2026-12-05",
-      "lastPicked": "2026-12-22",
-      "pickCount": 18,
+      "lastPicked": "2026-12-23",
+      "pickCount": 19,
       "status": "active",
       "peak": 88.76,
       "peakDate": "2026-12-08",
@@ -11145,13 +11157,13 @@ window.TEAM3_DATA = {
           "note": "신규 편입 (2팀 선정)"
         }
       ],
-      "drawdownPct": -10.32,
+      "drawdownPct": -9.09,
       "live": {
-        "price": 79.6,
-        "lastBarDate": "2026-12-21",
+        "price": 80.69,
+        "lastBarDate": "2026-12-22",
         "barGap": false,
-        "belowMa50Days": 1,
-        "eyeScore": 2,
+        "belowMa50Days": 0,
+        "eyeScore": 5,
         "congestion": "none"
       }
     },
@@ -11205,13 +11217,13 @@ window.TEAM3_DATA = {
           "note": "신규 편입 (2팀 선정)"
         }
       ],
-      "drawdownPct": 0,
+      "drawdownPct": -4.75,
       "live": {
-        "price": 2232.99,
-        "lastBarDate": "2026-12-21",
+        "price": 2126.91,
+        "lastBarDate": "2026-12-22",
         "barGap": false,
         "belowMa50Days": 0,
-        "eyeScore": 0,
+        "eyeScore": 4,
         "congestion": "none"
       }
     },
@@ -11220,8 +11232,8 @@ window.TEAM3_DATA = {
       "sector": "Technology",
       "industry": "Software - Infrastructure",
       "added": "2026-12-08",
-      "lastPicked": "2026-12-22",
-      "pickCount": 13,
+      "lastPicked": "2026-12-23",
+      "pickCount": 14,
       "status": "active",
       "peak": 453.9,
       "peakDate": "2026-12-18",
@@ -11254,14 +11266,14 @@ window.TEAM3_DATA = {
           "note": "재편입 (2팀 기준 재충족, peak 리셋)"
         }
       ],
-      "drawdownPct": -0.08,
+      "drawdownPct": -1.99,
       "excludedAt": null,
       "excludedAsOf": null,
       "firstExcludedAt": "2026-12-11",
       "excludedReason": null,
       "live": {
-        "price": 453.54,
-        "lastBarDate": "2026-12-21",
+        "price": 444.89,
+        "lastBarDate": "2026-12-22",
         "barGap": false,
         "belowMa50Days": 0,
         "eyeScore": 3,
@@ -11287,10 +11299,10 @@ window.TEAM3_DATA = {
           "note": "신규 편입 (2팀 선정)"
         }
       ],
-      "drawdownPct": 0,
+      "drawdownPct": -3.77,
       "live": {
-        "price": 428.65,
-        "lastBarDate": "2026-12-21",
+        "price": 412.51,
+        "lastBarDate": "2026-12-22",
         "barGap": false,
         "belowMa50Days": 0,
         "eyeScore": 4,
@@ -11305,8 +11317,8 @@ window.TEAM3_DATA = {
       "lastPicked": "2026-12-21",
       "pickCount": 13,
       "status": "active",
-      "peak": 253.21,
-      "peakDate": "2026-12-17",
+      "peak": 253.34,
+      "peakDate": "2026-12-22",
       "addedReason": "RS 상위 0.14% · ADR 7.32% · 150일선 위",
       "manualHold": false,
       "history": [
@@ -11316,10 +11328,10 @@ window.TEAM3_DATA = {
           "note": "신규 편입 (2팀 선정)"
         }
       ],
-      "drawdownPct": -0.32,
+      "drawdownPct": 0,
       "live": {
-        "price": 252.4,
-        "lastBarDate": "2026-12-21",
+        "price": 253.34,
+        "lastBarDate": "2026-12-22",
         "barGap": false,
         "belowMa50Days": 0,
         "eyeScore": 7,
@@ -11334,8 +11346,8 @@ window.TEAM3_DATA = {
       "lastPicked": "2026-12-17",
       "pickCount": 5,
       "status": "active",
-      "peak": 118.8,
-      "peakDate": "2026-12-21",
+      "peak": 120.68,
+      "peakDate": "2026-12-22",
       "addedReason": "RS 상위 1.67% · ADR 4.21% · 150일선 위",
       "manualHold": false,
       "history": [
@@ -11361,8 +11373,8 @@ window.TEAM3_DATA = {
       "firstExcludedAt": "2026-12-15",
       "excludedReason": null,
       "live": {
-        "price": 118.8,
-        "lastBarDate": "2026-12-21",
+        "price": 120.68,
+        "lastBarDate": "2026-12-22",
         "barGap": false,
         "belowMa50Days": 0,
         "eyeScore": 2,
@@ -11388,10 +11400,10 @@ window.TEAM3_DATA = {
           "note": "신규 편입 (2팀 선정)"
         }
       ],
-      "drawdownPct": -1.71,
+      "drawdownPct": -0.03,
       "live": {
-        "price": 193.3,
-        "lastBarDate": "2026-12-21",
+        "price": 196.61,
+        "lastBarDate": "2026-12-22",
         "barGap": false,
         "belowMa50Days": 0,
         "eyeScore": 2,
@@ -11417,10 +11429,10 @@ window.TEAM3_DATA = {
           "note": "신규 편입 (2팀 선정)"
         }
       ],
-      "drawdownPct": 0,
+      "drawdownPct": -0.67,
       "live": {
-        "price": 131.5,
-        "lastBarDate": "2026-12-21",
+        "price": 130.62,
+        "lastBarDate": "2026-12-22",
         "barGap": false,
         "belowMa50Days": 0,
         "eyeScore": 1,
@@ -11432,8 +11444,8 @@ window.TEAM3_DATA = {
       "sector": "Technology",
       "industry": "Semiconductors",
       "added": "2026-12-18",
-      "lastPicked": "2026-12-22",
-      "pickCount": 5,
+      "lastPicked": "2026-12-23",
+      "pickCount": 6,
       "status": "active",
       "peak": 214.73,
       "peakDate": "2026-12-18",
@@ -11446,13 +11458,71 @@ window.TEAM3_DATA = {
           "note": "신규 편입 (2팀 선정)"
         }
       ],
-      "drawdownPct": -1.32,
+      "drawdownPct": -3.65,
       "live": {
-        "price": 211.89,
-        "lastBarDate": "2026-12-21",
+        "price": 206.89,
+        "lastBarDate": "2026-12-22",
         "barGap": false,
         "belowMa50Days": 0,
         "eyeScore": 3,
+        "congestion": "none"
+      }
+    },
+    {
+      "ticker": "AKAM",
+      "sector": "Technology",
+      "industry": "Software - Infrastructure",
+      "added": "2026-12-23",
+      "lastPicked": "2026-12-23",
+      "pickCount": 1,
+      "status": "active",
+      "peak": 118.58,
+      "peakDate": "2026-12-22",
+      "addedReason": "RS 상위 1.4% · ADR 4.74% · 150일선 위",
+      "manualHold": false,
+      "history": [
+        {
+          "date": "2026-12-23",
+          "status": "active",
+          "note": "신규 편입 (2팀 선정)"
+        }
+      ],
+      "drawdownPct": 0,
+      "live": {
+        "price": 118.58,
+        "lastBarDate": "2026-12-22",
+        "barGap": false,
+        "belowMa50Days": 0,
+        "eyeScore": 2,
+        "congestion": "none"
+      }
+    },
+    {
+      "ticker": "CDW",
+      "sector": "Technology",
+      "industry": "Information Technology Services",
+      "added": "2026-12-23",
+      "lastPicked": "2026-12-23",
+      "pickCount": 1,
+      "status": "active",
+      "peak": 183.18,
+      "peakDate": "2026-12-22",
+      "addedReason": "RS 상위 1.76% · ADR 4.47% · 150일선 위",
+      "manualHold": false,
+      "history": [
+        {
+          "date": "2026-12-23",
+          "status": "active",
+          "note": "신규 편입 (2팀 선정)"
+        }
+      ],
+      "drawdownPct": 0,
+      "live": {
+        "price": 183.18,
+        "lastBarDate": "2026-12-22",
+        "barGap": false,
+        "belowMa50Days": 0,
+        "eyeScore": 5,
         "congestion": "none"
       }
     }
@@ -11461,25 +11531,61 @@ window.TEAM3_DATA = {
   "reentryBlocked": [
     {
       "ticker": "RNG",
-      "reason": "50일선 아래 9일 연속(2026-12-09 ~ 2026-12-21)"
+      "reason": "50일선 아래 10일 연속(2026-12-09 ~ 2026-12-22)"
     },
     {
       "ticker": "ACN",
-      "reason": "50일선 아래 6일 연속(2026-12-14 ~ 2026-12-21)"
+      "reason": "50일선 아래 7일 연속(2026-12-14 ~ 2026-12-22)"
     }
   ],
   "breakouts": [
     {
+      "ticker": "MGRT",
+      "priorHigh": 170.61,
+      "priorHighDate": "2026-12-11",
+      "closeAbovePct": 1.46,
+      "breakDate": "2026-12-22",
+      "breakVolRatio": 5,
+      "breakVol": 59272,
+      "volx": 4.37,
+      "volSurgeWk": 1.57,
+      "volRatio5": 1.57,
+      "volumeConfirmed": true,
+      "volumeBasis": "돌파봉/20일평균",
+      "congestion": "none",
+      "congestionKo": "해당 패턴 없음",
+      "baseMonths": null,
+      "barGap": false
+    },
+    {
+      "ticker": "ORKA",
+      "priorHigh": 118.72,
+      "priorHighDate": "2026-12-14",
+      "closeAbovePct": 1.42,
+      "breakDate": "2026-12-16",
+      "breakVolRatio": 4.29,
+      "breakVol": 6214900,
+      "volx": 0.97,
+      "volSurgeWk": 0.6,
+      "volRatio5": 0.6,
+      "volumeConfirmed": true,
+      "volumeBasis": "돌파봉/20일평균",
+      "congestion": "none",
+      "congestionKo": "해당 패턴 없음",
+      "baseMonths": null,
+      "barGap": false
+    },
+    {
       "ticker": "FTNT",
       "priorHigh": 186.37,
       "priorHighDate": "2026-12-08",
-      "closeAbovePct": 4.7,
+      "closeAbovePct": 5.56,
       "breakDate": "2026-12-18",
       "breakVolRatio": 3.07,
-      "breakVol": 19067500,
-      "volx": 0.9,
-      "volSurgeWk": 0.66,
-      "volRatio5": 0.66,
+      "breakVol": 19083300,
+      "volx": 0.76,
+      "volSurgeWk": 0.56,
+      "volRatio5": 0.56,
       "volumeConfirmed": true,
       "volumeBasis": "돌파봉/20일평균",
       "congestion": "none",
@@ -11491,13 +11597,13 @@ window.TEAM3_DATA = {
       "ticker": "APP",
       "priorHigh": 459.13,
       "priorHighDate": "2026-12-14",
-      "closeAbovePct": 8.07,
+      "closeAbovePct": 8.38,
       "breakDate": "2026-12-18",
       "breakVolRatio": 2.57,
       "breakVol": 13330100,
-      "volx": 0.97,
-      "volSurgeWk": 0.68,
-      "volRatio5": 0.68,
+      "volx": 0.94,
+      "volSurgeWk": 0.69,
+      "volRatio5": 0.69,
       "volumeConfirmed": true,
       "volumeBasis": "돌파봉/20일평균",
       "congestion": "none",
@@ -11509,13 +11615,13 @@ window.TEAM3_DATA = {
       "ticker": "PLTR",
       "priorHigh": 201.83,
       "priorHighDate": "2026-10-27",
-      "closeAbovePct": 2.58,
+      "closeAbovePct": 1.94,
       "breakDate": "2026-12-18",
       "breakVolRatio": 2.08,
-      "breakVol": 42158600,
-      "volx": 1.18,
-      "volSurgeWk": 0.96,
-      "volRatio5": 0.96,
+      "breakVol": 42226300,
+      "volx": 1.02,
+      "volSurgeWk": 0.79,
+      "volRatio5": 0.79,
       "volumeConfirmed": true,
       "volumeBasis": "돌파봉/20일평균",
       "congestion": "none",
@@ -11527,13 +11633,13 @@ window.TEAM3_DATA = {
       "ticker": "CSCO",
       "priorHigh": 124.49,
       "priorHighDate": "2026-12-14",
-      "closeAbovePct": 5.63,
+      "closeAbovePct": 4.92,
       "breakDate": "2026-12-17",
       "breakVolRatio": 1.73,
       "breakVol": 45222500,
-      "volx": 1.22,
-      "volSurgeWk": 0.74,
-      "volRatio5": 0.74,
+      "volx": 1.01,
+      "volSurgeWk": 0.62,
+      "volRatio5": 0.62,
       "volumeConfirmed": false,
       "volumeBasis": "돌파봉/20일평균",
       "congestion": "none",
@@ -11545,13 +11651,13 @@ window.TEAM3_DATA = {
       "ticker": "PANW",
       "priorHigh": 481.24,
       "priorHighDate": "2026-12-08",
-      "closeAbovePct": 2.5,
+      "closeAbovePct": 2.42,
       "breakDate": "2026-12-18",
       "breakVolRatio": 1.69,
-      "breakVol": 15429400,
-      "volx": 0.96,
-      "volSurgeWk": 0.9,
-      "volRatio5": 0.9,
+      "breakVol": 15452900,
+      "volx": 0.76,
+      "volSurgeWk": 0.69,
+      "volRatio5": 0.69,
       "volumeConfirmed": false,
       "volumeBasis": "돌파봉/20일평균",
       "congestion": "none",
@@ -11563,13 +11669,13 @@ window.TEAM3_DATA = {
       "ticker": "LSCC",
       "priorHigh": 163.19,
       "priorHighDate": "2026-12-14",
-      "closeAbovePct": 16.48,
+      "closeAbovePct": 14.82,
       "breakDate": "2026-12-16",
       "breakVolRatio": 1.6,
       "breakVol": 6828600,
-      "volx": 0.98,
-      "volSurgeWk": 0.55,
-      "volRatio5": 0.55,
+      "volx": 0.94,
+      "volSurgeWk": 0.66,
+      "volRatio5": 0.66,
       "volumeConfirmed": false,
       "volumeBasis": "돌파봉/20일평균",
       "congestion": "none",
@@ -11581,13 +11687,13 @@ window.TEAM3_DATA = {
       "ticker": "PI",
       "priorHigh": 202.61,
       "priorHighDate": "2026-10-29",
-      "closeAbovePct": 4.58,
+      "closeAbovePct": 2.11,
       "breakDate": "2026-12-17",
       "breakVolRatio": 1.46,
       "breakVol": 612900,
-      "volx": 1.07,
-      "volSurgeWk": 0.87,
-      "volRatio5": 0.87,
+      "volx": 0.64,
+      "volSurgeWk": 0.52,
+      "volRatio5": 0.52,
       "volumeConfirmed": false,
       "volumeBasis": "돌파봉/20일평균",
       "congestion": "none",
@@ -11596,14 +11702,32 @@ window.TEAM3_DATA = {
       "barGap": false
     },
     {
-      "ticker": "TPC",
-      "priorHigh": 101.99,
-      "priorHighDate": "2026-11-13",
-      "closeAbovePct": 0.01,
+      "ticker": "AKAM",
+      "priorHigh": 114.84,
+      "priorHighDate": "2026-12-09",
+      "closeAbovePct": 3.26,
+      "breakDate": "2026-12-18",
+      "breakVolRatio": 1.43,
+      "breakVol": 8607400,
+      "volx": 0.92,
+      "volSurgeWk": 0.83,
+      "volRatio5": 0.83,
+      "volumeConfirmed": false,
+      "volumeBasis": "돌파봉/20일평균",
+      "congestion": "none",
+      "congestionKo": "해당 패턴 없음",
+      "baseMonths": null,
+      "barGap": false
+    },
+    {
+      "ticker": "SHOP",
+      "priorHigh": 172.05,
+      "priorHighDate": "2026-12-15",
+      "closeAbovePct": 2.3,
       "breakDate": "2026-12-21",
-      "breakVolRatio": 1.32,
-      "breakVol": 749603,
-      "volx": 1.35,
+      "breakVolRatio": 1.37,
+      "breakVol": 22318600,
+      "volx": 1.52,
       "volSurgeWk": 0.99,
       "volRatio5": 0.99,
       "volumeConfirmed": false,
@@ -11617,13 +11741,13 @@ window.TEAM3_DATA = {
       "ticker": "UI",
       "priorHigh": 762.12,
       "priorHighDate": "2026-12-04",
-      "closeAbovePct": 6.12,
+      "closeAbovePct": 9.62,
       "breakDate": "2026-12-17",
       "breakVolRatio": 1.02,
       "breakVol": 81400,
-      "volx": 0.72,
-      "volSurgeWk": 0.61,
-      "volRatio5": 0.61,
+      "volx": 1.48,
+      "volSurgeWk": 1.24,
+      "volRatio5": 1.24,
       "volumeConfirmed": false,
       "volumeBasis": "돌파봉/20일평균",
       "congestion": "none",
@@ -11635,13 +11759,13 @@ window.TEAM3_DATA = {
       "ticker": "THC",
       "priorHigh": 301.44,
       "priorHighDate": "2026-11-05",
-      "closeAbovePct": 0.87,
+      "closeAbovePct": 2.52,
       "breakDate": "2026-12-21",
       "breakVolRatio": 0.98,
-      "breakVol": 700193,
-      "volx": 1.05,
-      "volSurgeWk": 0.73,
-      "volRatio5": 0.73,
+      "breakVol": 700200,
+      "volx": 1.31,
+      "volSurgeWk": 0.9,
+      "volRatio5": 0.9,
       "volumeConfirmed": false,
       "volumeBasis": "돌파봉/20일평균",
       "congestion": "none",
@@ -11653,13 +11777,13 @@ window.TEAM3_DATA = {
       "ticker": "HNGE",
       "priorHigh": 126.4,
       "priorHighDate": "2026-11-11",
-      "closeAbovePct": 5.26,
+      "closeAbovePct": 4.04,
       "breakDate": "2026-12-17",
       "breakVolRatio": 0.93,
       "breakVol": 1298600,
-      "volx": 0.86,
-      "volSurgeWk": 0.59,
-      "volRatio5": 0.59,
+      "volx": 0.55,
+      "volSurgeWk": 0.4,
+      "volRatio5": 0.4,
       "volumeConfirmed": false,
       "volumeBasis": "돌파봉/20일평균",
       "congestion": "none",
@@ -11668,16 +11792,16 @@ window.TEAM3_DATA = {
       "barGap": false
     },
     {
-      "ticker": "NET",
-      "priorHigh": 389,
-      "priorHighDate": "2026-12-03",
-      "closeAbovePct": 2.31,
-      "breakDate": "2026-12-21",
-      "breakVolRatio": 0.72,
-      "breakVol": 4446810,
-      "volx": 0.84,
-      "volSurgeWk": 0.6,
-      "volRatio5": 0.6,
+      "ticker": "RBRK",
+      "priorHigh": 139.92,
+      "priorHighDate": "2026-10-28",
+      "closeAbovePct": 0.32,
+      "breakDate": "2026-12-22",
+      "breakVolRatio": 0.83,
+      "breakVol": 4087196,
+      "volx": 1,
+      "volSurgeWk": 0.88,
+      "volRatio5": 0.88,
       "volumeConfirmed": false,
       "volumeBasis": "돌파봉/20일평균",
       "congestion": "none",
@@ -11687,15 +11811,15 @@ window.TEAM3_DATA = {
     },
     {
       "ticker": "FEIM",
-      "priorHigh": 85.46,
-      "priorHighDate": "2026-12-14",
-      "closeAbovePct": 22.19,
-      "breakDate": "2026-12-15",
-      "breakVolRatio": 0.71,
-      "breakVol": 198400,
-      "volx": 1.95,
-      "volSurgeWk": 1.61,
-      "volRatio5": 1.61,
+      "priorHigh": 87.82,
+      "priorHighDate": "2026-12-15",
+      "closeAbovePct": 13.73,
+      "breakDate": "2026-12-16",
+      "breakVolRatio": 0.74,
+      "breakVol": 208600,
+      "volx": 1.44,
+      "volSurgeWk": 1.15,
+      "volRatio5": 1.15,
       "volumeConfirmed": false,
       "volumeBasis": "돌파봉/20일평균",
       "congestion": "none",
@@ -11707,13 +11831,13 @@ window.TEAM3_DATA = {
       "ticker": "RHLD",
       "priorHigh": 173,
       "priorHighDate": "2026-12-11",
-      "closeAbovePct": 3.46,
+      "closeAbovePct": 3.31,
       "breakDate": "2026-12-17",
       "breakVolRatio": 0.66,
       "breakVol": 102800,
-      "volx": 1.24,
-      "volSurgeWk": 1.11,
-      "volRatio5": 1.11,
+      "volx": 1.17,
+      "volSurgeWk": 1.21,
+      "volRatio5": 1.21,
       "volumeConfirmed": false,
       "volumeBasis": "돌파봉/20일평균",
       "congestion": "none",
@@ -11725,31 +11849,13 @@ window.TEAM3_DATA = {
       "ticker": "BH.A",
       "priorHigh": 2087.69,
       "priorHighDate": "2026-12-14",
-      "closeAbovePct": 6.96,
+      "closeAbovePct": 1.88,
       "breakDate": "2026-12-17",
       "breakVolRatio": 0.65,
       "breakVol": 14300,
       "volx": 0.27,
-      "volSurgeWk": 0.21,
-      "volRatio5": 0.21,
-      "volumeConfirmed": false,
-      "volumeBasis": "돌파봉/20일평균",
-      "congestion": "none",
-      "congestionKo": "해당 패턴 없음",
-      "baseMonths": null,
-      "barGap": false
-    },
-    {
-      "ticker": "BH",
-      "priorHigh": 415.95,
-      "priorHighDate": "2026-12-14",
-      "closeAbovePct": 3.05,
-      "breakDate": "2026-12-18",
-      "breakVolRatio": 0.57,
-      "breakVol": 34300,
-      "volx": 0.62,
-      "volSurgeWk": 1,
-      "volRatio5": 1,
+      "volSurgeWk": 0.26,
+      "volRatio5": 0.26,
       "volumeConfirmed": false,
       "volumeBasis": "돌파봉/20일평균",
       "congestion": "none",
@@ -11759,14 +11865,13 @@ window.TEAM3_DATA = {
     }
   ],
   "ingest": {
-    "added": 0,
-    "restored": 4,
+    "added": 2,
+    "restored": 3,
     "refreshed": 0,
     "restoredTickers": [
       "RNG",
-      "ACN",
-      "RBRK",
-      "FET"
+      "SHOP",
+      "ACN"
     ],
     "blocked": 2
   },
