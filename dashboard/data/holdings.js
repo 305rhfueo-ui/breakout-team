@@ -1,5 +1,5 @@
 window.HOLDINGS_DATA = {
-  "updated": "2026-12-21T22:10:02.873Z",
+  "updated": "2026-12-22T13:00:12.698Z",
   "source": "trades.json",
   "sourceUrl": "https://305rhfueo-ui.github.io/trading-journal/",
   "holdings": [
@@ -7,6 +7,21 @@ window.HOLDINGS_DATA = {
       "ticker": "PLTR",
       "side": "long",
       "items": [
+        {
+          "type": "news",
+          "title": "Cathie Wood Is Selling Palantir. Is the AI Stock Still a Buy for 2027?",
+          "url": "https://www.nasdaq.com/articles/cathie-wood-selling-palantir-ai-stock-still-buy-2027",
+          "date": "2026-12-21",
+          "publisher": "The Motley Fool",
+          "ko": "캐시 우드의 아크가 팔란티어를 일부 매도했다",
+          "tone": "neutral",
+          "isNew": true,
+          "headline": "캐시 우드의 아크가 팔란티어를 일부 매도했다",
+          "easy": "제목과 요약에 따르면 캐시 우드가 이끄는 아크 인베스트가 팔란티어 주식을 팔고 있다. 다만 요약에는 아크가 여전히 상당한 규모의 지분을 갖고 있다고 나와 있다. 매도 이유와 규모, 2027년 전망은 기사 본문이 없어 알 수 없다.",
+          "whyMatters": "유명 펀드의 매도 소식은 심리에 영향을 줄 수 있다. 하지만 아크가 아직 큰 지분을 갖고 있다는 점에서 완전히 이탈한 것은 아니다. 가격이 올라야 이익인 보유자는 매도 배경이 확인되기 전까지 단정하기 어렵다.",
+          "quote": null,
+          "read": false
+        },
         {
           "type": "news",
           "title": "Will Palantir Be the Comeback Stock of the Year in 2027?",
