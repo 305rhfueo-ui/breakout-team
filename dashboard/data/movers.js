@@ -1,20 +1,24 @@
 window.MOVERS_DATA = {
-  "updated": "2026-12-22T15:33:32.840Z",
-  "basis": "12/22 10:30 ET 기준",
+  "updated": "2026-12-23T15:33:13.241Z",
+  "basis": "12/23 10:30 ET 기준",
   "exact": true,
-  "amtMinK": 10000,
+  "amtMinK": 3000,
   "themes": [
     {
-      "name": "희토류 공급망·자석 금지",
-      "why": "펜타곤의 중국산 희토류 자석 금지와 희토류 원료·자석 공급망 확대 소식이 두 종목에 겹쳤다.",
+      "name": "중국 희토류 수출 금지 검토",
+      "why": "로이터가 중국이 미국의 AI 칩 수출통제 법안에 맞서 희토류 수출 제한 강화와 전면 금지를 검토한다고 보도하면서 미국 희토류 종목이 함께 올랐다.",
       "members": [
+        {
+          "ticker": "MP",
+          "n": 0
+        },
         {
           "ticker": "USAR",
           "n": 1
         },
         {
-          "ticker": "UUUU",
-          "n": 3
+          "ticker": "CRML",
+          "n": 0
         }
       ]
     }
@@ -22,37 +26,332 @@ window.MOVERS_DATA = {
   "groups": [],
   "items": [
     {
-      "ticker": "MP",
-      "nameKo": "MP 머티리얼스",
-      "nameEn": "MP MATERIALS CORP",
-      "ratePct": 14.26,
-      "price": 40.9395,
-      "amountUsd": 270530263,
+      "ticker": "ANT",
+      "nameKo": "앤트로픽",
+      "nameEn": "ANTHROPIC PBC",
+      "ratePct": 9.59,
+      "price": 151.0662,
+      "amountUsd": 6344416482,
       "industry": null,
       "industryKo": null,
       "story": {
-        "headline": "",
-        "detail": "기사로는 이유를 찾지 못했다",
+        "headline": "Claude 신모델 공개 속 AI 자동화 소식, 직접 원인은 불명확",
+        "detail": "월요일 Opus 5.6과 Sonnet 5.6 두 신규 모델을 공개했고, 지난달 기록적 기업공개(IPO) 이후 시가총액 2조 달러에 올랐다는 보도가 있다. 또 앤트로픽이 내부 연구개발의 51%를 AI가 주도한다고 밝혔다는 내용도 나왔다. 다만 오늘 급등을 직접 설명하는 기사는 없고, 마이클 버리가 공매도(하락에 거는 베팅)가 가까워졌다고 말했다는 제목도 있어 낙폭 후 반등일 가능성이 있다. 직접 설명한 기사는 없다.",
+        "quote": "On Monday, Anthropic unveiled two new Claude models — Opus 5.6 and Sonnet 5.6 — offering improvements in some of its flagship products.",
+        "quoteFrom": 4,
+        "others": [
+          {
+            "n": 2,
+            "line": "앤트로픽 주가가 이틀간 11% 하락했고 마이클 버리가 공매도가 가까워졌다고 말했다."
+          },
+          {
+            "n": 3,
+            "line": "아마존은 앤트로픽에 1,000억 달러 넘게 걸려 있어 AWS 부담이 크다는 분석."
+          }
+        ],
+        "refs": [
+          4,
+          0
+        ]
+      },
+      "news": [
+        {
+          "title": "Frontier-Lab Autonomy, Fintech Unit Economics: CloudWalk Reports 85× Engineering Leap at $2B Revenue Run-Rate",
+          "url": "https://finance.yahoo.com/technology/ai/articles/frontier-lab-autonomy-fintech-unit-150000737.html",
+          "date": "2026-12-23",
+          "publisher": "Business Wire"
+        },
+        {
+          "title": "Anthropic's Free AI Tool Reveals a Bigger Ambition",
+          "url": "https://finance.yahoo.com/technology/ai/articles/anthropics-free-ai-tool-reveals-143551790.html",
+          "date": "2026-12-23",
+          "publisher": "GuruFocus.com"
+        },
+        {
+          "title": "Anthropic Stock Is Down 11% in 2 Days, and Michael Burry Says a Short “Is Getting Close”",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-stock-down-11-2-142246017.html",
+          "date": "2026-12-23",
+          "publisher": "24/7 Wall St."
+        },
+        {
+          "title": "Amazon Is the Quiet Loser in Anthropic’s AI Audit: More Than $100 Billion Rides on AWS",
+          "url": "https://finance.yahoo.com/technology/ai/articles/amazon-quiet-loser-anthropic-ai-142053408.html",
+          "date": "2026-12-23",
+          "publisher": "TIKR"
+        },
+        {
+          "title": "OpenAI and Anthropic end year with dizzying number of model rollouts",
+          "url": "https://www.cnbc.com/2026/12/22/openai-anthropic-prep-for-chaotic-2027-with-numerous-model-rollouts.html",
+          "date": "2026-12-22",
+          "publisher": "CNBC"
+        },
+        {
+          "title": "CCTV Script 21/12/26",
+          "url": "https://www.cnbc.com/2026/12/22/cctv-script-211226.html",
+          "date": "2026-12-22",
+          "publisher": "CNBC"
+        }
+      ]
+    },
+    {
+      "ticker": "SPCX",
+      "nameKo": "스페이스X",
+      "nameEn": "SPACE EXPLORATION TECHNOLOGIES CORP",
+      "ratePct": 5.03,
+      "price": 157.9056,
+      "amountUsd": 4431796887,
+      "industry": "Aerospace & Defense",
+      "industryKo": "항공우주·방산",
+      "story": {
+        "headline": "스타십·부스터 동시 회수 성공, 목표가 250달러로 상향",
+        "detail": "스페이스X는 스타십 시험비행에서 스타십과 슈퍼헤비 부스터를 모두 회수하는 '더블 캐치'를 완수했다. 스타십은 화요일 오후 2시 45분(미 동부) 무렵 스타베이스 발사대에 착륙했다. 이에 댄 아이브스가 목표주가를 225달러에서 250달러로 올렸고, 재사용 로켓과 AI 인프라 진전을 이유로 들었다. 수요일 프리마켓에서 주가는 2% 오른 152.70달러였다.",
+        "quote": "SpaceX completed the second leg of its \"double catch\" of both Starship and Super Heavy booster in its latest launch, with Starship landing at Starbase's Mechazilla platform around 2:45 p.m. ET on Tuesday.",
+        "quoteFrom": 0,
+        "others": [
+          {
+            "n": 2,
+            "line": "스페이스X가 2027년 엔비디아 칩에 2,500억 달러를 쓸 계획이라는 보도."
+          }
+        ],
+        "refs": [
+          0,
+          3
+        ]
+      },
+      "news": [
+        {
+          "title": "SpaceX catches both Starship and Super Heavy booster in major milestone for space industry",
+          "url": "https://finance.yahoo.com/markets/stocks/article/spacex-catches-both-starship-and-super-heavy-booster-in-major-milestone-for-space-industry-200041514.html",
+          "date": "2026-12-23",
+          "publisher": "Yahoo Finance"
+        },
+        {
+          "title": "Musk Says SpaceX Launches About 90% of “Total Earth Payload to Orbit.” Rocket Lab Is Fighting for the Rest",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/musk-says-spacex-launches-90-142118720.html",
+          "date": "2026-12-23",
+          "publisher": "TIKR"
+        },
+        {
+          "title": "SpaceX reportedly plans $250 billion Nvidia chip purchase in 2027",
+          "url": "https://finance.yahoo.com/technology/ai/articles/spacex-reportedly-plans-250-billion-142000120.html",
+          "date": "2026-12-23",
+          "publisher": "Proactive"
+        },
+        {
+          "title": "Dan Ives raises SpaceX price target to $250 after Starship breakthrough",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/dan-ives-raises-spacex-price-135800755.html",
+          "date": "2026-12-23",
+          "publisher": "Proactive"
+        },
+        {
+          "title": "Jim Cramer: these five stocks could be the best Christmas gifts for your kids",
+          "url": "https://www.cnbc.com/2026/12/22/jim-cramer-these-5-stocks-could-be-the-best-christmas-gifts-for-kids.html",
+          "date": "2026-12-22",
+          "publisher": "CNBC"
+        },
+        {
+          "title": "SpaceX recovers Starship’s booster and spacecraft for the first time in test flight",
+          "url": "https://www.cnbc.com/2026/12/22/spacex-wraps-starship-test-flight-with-recovery-of-booster-and-rocket.html",
+          "date": "2026-12-22",
+          "publisher": "CNBC"
+        },
+        {
+          "title": "Why Jim Cramer is warming up to the idea of owning Elon Musk’s SpaceX",
+          "url": "https://www.cnbc.com/investingclub/2026/12/22/why-jim-cramer-is-warming-up-to-the-idea-of-owning-elon-musks-spacex-.html",
+          "date": "2026-12-22",
+          "publisher": "CNBC"
+        }
+      ]
+    },
+    {
+      "ticker": "MP",
+      "nameKo": "MP 머티리얼스",
+      "nameEn": "MP MATERIALS CORP",
+      "ratePct": 5.07,
+      "price": 42.9,
+      "amountUsd": 418101641,
+      "industry": null,
+      "industryKo": null,
+      "story": {
+        "headline": "중국의 희토류 수출 전면 금지 검토 보도에 급등",
+        "detail": "로이터가 중국이 미국의 AI 칩 수출통제 법안에 맞서 희토류 수출 제한을 강화하고 전면 금지까지 검토한다고 보도했다. 관계자 2명을 인용한 내용이다. 중국산 공급이 막히면 미국 내 생산 업체의 가치가 높아진다는 기대가 깔려 있다. 다만 트럼프 대통령이 법안 서명 여부를 \"두고 보자\"고 했을 뿐 확정된 것은 없고, 중국 외교부도 입장을 내지 않았다.",
         "quote": "",
         "quoteFrom": -1,
         "others": [],
-        "refs": []
+        "refs": [
+          0,
+          6,
+          5
+        ]
       },
-      "news": []
+      "news": [
+        {
+          "title": "Rare earth stocks jump on prospects of US-China trade tension flare-up",
+          "url": "https://finance.yahoo.com/markets/article/rare-earth-stocks-jump-on-prospects-of-us-china-trade-tension-flare-up-143202666.html",
+          "date": "2026-12-23",
+          "publisher": "Yahoo Finance"
+        },
+        {
+          "title": "A 65-Year-Old Who Bought 1,000 MP Materials Shares at $20 Just Watched a Possible Chinese Rare-Earth Ban Send It Up 6%. Here’s How Much His Gain Has Grown",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/65-old-bought-1-000-140617858.html",
+          "date": "2026-12-23",
+          "publisher": "24/7 Wall St."
+        },
+        {
+          "title": "Rare earth stocks rally on China curb fears. Which setups stand out?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/rare-earth-stocks-rally-china-135710253.html",
+          "date": "2026-12-23",
+          "publisher": "Investing.com"
+        },
+        {
+          "title": "MP Materials Stock Soars as China Rare Earth Risk Returns",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/mp-materials-stock-soars-china-122844530.html",
+          "date": "2026-12-23",
+          "publisher": "GuruFocus.com"
+        },
+        {
+          "title": "Why Is MP Materials Stock Trading Higher on Wednesday?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/why-mp-materials-stock-trading-121453671.html",
+          "date": "2026-12-23",
+          "publisher": "Benzinga"
+        },
+        {
+          "title": "MP, USAR, CRML  Rise As China Reportedly Weighs Broader Rare-Earth Curbs Over US Chip Bill, Including Possible Outright Ban",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/mp-usar-crml-rise-china-112816405.html",
+          "date": "2026-12-23",
+          "publisher": "Stocktwits"
+        },
+        {
+          "title": "China weighs rare earth export ban in retaliation for U.S. chip bill - report",
+          "url": "https://finance.yahoo.com/economy/policy/articles/china-weighs-rare-earth-export-092512309.html",
+          "date": "2026-12-23",
+          "publisher": "Investing.com"
+        },
+        {
+          "title": "MP Materials Stock And Other Rare Earth Shares In Focus As China Supply Risks Return",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/mp-materials-stock-other-rare-080805745.html",
+          "date": "2026-12-23",
+          "publisher": "Simply Wall St."
+        }
+      ]
     },
     {
       "ticker": "USAR",
       "nameKo": "USA 레어 어스",
       "nameEn": "USA RARE EARTH INC",
-      "ratePct": 12.31,
-      "price": 5.84,
-      "amountUsd": 100271854,
+      "ratePct": 12.93,
+      "price": 6.3015,
+      "amountUsd": 225846245,
       "industry": null,
       "industryKo": null,
       "story": {
-        "headline": "펜타곤 중국산 희토류 자석 금지 앞두고 관심, 다만 디폴트 경고도",
-        "detail": "펜타곤이 1월 1일부터 중국산 희토류 자석 사용을 금지할 예정이어서, 미국 희토류 업체인 USA 레어 어스가 수혜를 입을 수 있다는 기사가 나왔다. 반면 회사는 수정된 투자 전략이 16억 달러 규모 정부 금융 계약에서 디폴트(채무 불이행) 사유가 될 수 있다고 경고했다. 주가는 최근 약 80% 하락한 상태로 소개됐다. 상승을 직접 설명한 기사는 없다.",
-        "quote": "USA Rare Earth (USAR:NASDAQ), the American critical minerals producer, has warned that its revised investment strategy could trigger a default under its $1.6 billion government financing agreement.",
+        "headline": "중국 희토류 수출 금지 검토 소식에 급등",
+        "detail": "로이터가 중국이 미국의 칩 수출통제 법안이 법이 되면 희토류 제한을 강화하고 전면 수출 금지까지 검토한다고 보도했다. 금지가 현실화하면 미국산 자석의 가치가 높아질 수 있다. 하지만 이 회사의 자석 판매는 이제 막 시작했고 애널리스트들은 의미 있는 매출을 2027년 이후로 본다. 트럼프가 법안 서명 여부를 밝히지 않은 점도 변수다.",
+        "quote": "A ban would make US-made magnets more valuable, but USA Rare Earth's magnet sales have only just started, and analysts don't expect meaningful revenue until 2027.",
+        "quoteFrom": 1,
+        "others": [
+          {
+            "n": 5,
+            "line": "MP, USAR, CRML 동반 상승."
+          }
+        ],
+        "refs": [
+          1,
+          7
+        ]
+      },
+      "news": [
+        {
+          "title": "Rare earth stocks jump on prospects of US-China trade tension flare-up",
+          "url": "https://finance.yahoo.com/markets/article/rare-earth-stocks-jump-on-prospects-of-us-china-trade-tension-flare-up-143202666.html",
+          "date": "2026-12-23",
+          "publisher": "Yahoo Finance"
+        },
+        {
+          "title": "USA Rare Earth Soars 19% as China Weighs Rare Earth Export Ban Over U.S. Chip Bill",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/usa-rare-earth-soars-19-145343648.html",
+          "date": "2026-12-23",
+          "publisher": "TIKR"
+        },
+        {
+          "title": "A 65-Year-Old Who Bought 1,000 MP Materials Shares at $20 Just Watched a Possible Chinese Rare-Earth Ban Send It Up 6%. Here’s How Much His Gain Has Grown",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/65-old-bought-1-000-140617858.html",
+          "date": "2026-12-23",
+          "publisher": "24/7 Wall St."
+        },
+        {
+          "title": "Rare earth stocks rally on China curb fears. Which setups stand out?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/rare-earth-stocks-rally-china-135710253.html",
+          "date": "2026-12-23",
+          "publisher": "Investing.com"
+        },
+        {
+          "title": "Is USA Rare Earth at $5.50 a Bargain or a Trap?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/usa-rare-earth-5-50-130201618.html",
+          "date": "2026-12-23",
+          "publisher": "Motley Fool"
+        },
+        {
+          "title": "MP, USAR, CRML  Rise As China Reportedly Weighs Broader Rare-Earth Curbs Over US Chip Bill, Including Possible Outright Ban",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/mp-usar-crml-rise-china-112816405.html",
+          "date": "2026-12-23",
+          "publisher": "Stocktwits"
+        },
+        {
+          "title": "Rare Earth Stocks to Watch If China Tightens Supply Again",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/rare-earth-stocks-watch-china-100709534.html",
+          "date": "2026-12-23",
+          "publisher": "Simply Wall St."
+        },
+        {
+          "title": "AI chip curbs await Trump’s call as China reportedly weighs retaliation",
+          "url": "https://www.cnbc.com/2026/12/23/briefing-room-nvidia-credit-trump-chip-bill.html",
+          "date": "2026-12-23",
+          "publisher": "CNBC"
+        }
+      ]
+    },
+    {
+      "ticker": "HIHO",
+      "nameKo": "하이웨이 홀딩스",
+      "nameEn": "HIGHWAY HLDGS",
+      "ratePct": 64.27,
+      "price": 1.0239,
+      "amountUsd": 81064839,
+      "industry": null,
+      "industryKo": null,
+      "story": {
+        "headline": "독일 업체 자산 인수로 연 850만 달러 매출 추가 전망",
+        "detail": "하이웨이 홀딩스의 지분 51% 자회사 레겐트-파인바우가 독일 정밀 금속부품 제조사 두 곳의 영업자산을 파산관재인과 합의해 인수하기로 했다. 종료(클로징)는 2027년 1월 1일 예정이며, 회사는 연 850만 달러 매출 증가를 전망한다. 매출 확대 기대가 주가를 끌어올린 것으로 보인다. 다만 각 파산관재인이 계약을 철회할 수 있다는 조항이 있어 마무리가 확정된 것은 아니다.",
+        "quote": "",
+        "quoteFrom": -1,
+        "others": [],
+        "refs": [
+          0
+        ]
+      },
+      "news": [
+        {
+          "title": "Highway Holdings Projects Adding US$8.5 Million in Annual Revenue from German Acquisition",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/highway-holdings-projects-adding-us-120000168.html",
+          "date": "2026-12-23",
+          "publisher": "PR Newswire"
+        }
+      ]
+    },
+    {
+      "ticker": "NUAI",
+      "nameKo": "뉴 에라 에너지 앤드 디지털",
+      "nameEn": "NEW ERA ENERGY & DIGITAL INC.",
+      "ratePct": 12.13,
+      "price": 5.7297,
+      "amountUsd": 81025470,
+      "industry": null,
+      "industryKo": null,
+      "story": {
+        "headline": "AI 기업과 52억 달러 규모 15년 데이터센터 부지 임대",
+        "detail": "뉴 에라 에너지 앤드 디지털이 텍사스 엑터 카운티 데이터센터 단지 1단계에 대해 선도 AI 기업과 15년 전력 포함 부지 임대 계약을 맺었다. 계약 매출은 약 52억 달러다. 장기 확정 매출이 생긴 점이 주가를 움직인 것으로 보인다. 임차 기업 이름은 밝혀지지 않았다.",
+        "quote": "Shares of New Era Energy & Digital rose more than 11% in pre-market trading Wednesday after the company announced a 15-year powered land lease for Phase 1 of its Texas Critical Data Centers campus in Ector County, Texas.",
         "quoteFrom": 0,
         "others": [],
         "refs": [
@@ -62,165 +361,28 @@ window.MOVERS_DATA = {
       },
       "news": [
         {
-          "title": "USA Rare Earth warns of default risk on $1.6 billion government financing deal",
-          "url": "https://finance.yahoo.com/economy/policy/articles/usa-rare-earth-warns-default-144900644.html",
-          "date": "2026-12-22",
-          "publisher": "Proactive"
-        },
-        {
-          "title": "The Pentagon's Ban on Chinese Rare-Earth Magnets Starts Jan. 1. Here's the Stock With the Most to Gain -- and It's Down About 80%.",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/pentagons-ban-chinese-rare-earth-225002407.html",
-          "date": "2026-12-21",
-          "publisher": "Motley Fool"
-        },
-        {
-          "title": "Is USA Rare Earth the Next Millionaire-Maker Stock? Here's What Has to Go Right.",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/usa-rare-earth-next-millionaire-113502311.html",
-          "date": "2026-12-21",
-          "publisher": "Motley Fool"
-        }
-      ]
-    },
-    {
-      "ticker": "PMAX",
-      "nameKo": "파월 맥스",
-      "nameEn": "POWELL MAX LIMITED",
-      "ratePct": 83.61,
-      "price": 2.0197,
-      "amountUsd": 87178288,
-      "industry": null,
-      "industryKo": null,
-      "story": {
-        "headline": "레밍턴 총기 모회사 지분 100% 인수 확정 계약 체결",
-        "detail": "파월 맥스가 210년 역사의 총기 브랜드 레밍턴의 모회사 Class B 지분 100%를 인수하는 확정 계약을 체결했다고 발표했다. 조지아주 라그랑주에 새 생산시설도 계획돼 있다. 소형주라 변동성이 매우 크고, 기사에는 인수 금액 등 세부 조건이 나와 있지 않다.",
-        "quote": "Powell Max Signs Definitive Agreement for 100% of the Class B Units of Remington Firearms' Parent Company, Marking a New Chapter for the 210-Year-Old American Brand",
-        "quoteFrom": 0,
-        "others": [],
-        "refs": [
-          0
-        ]
-      },
-      "news": [
-        {
-          "title": "Remington: From an American Icon to an American Opportunity",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/remington-american-icon-american-opportunity-133000581.html",
-          "date": "2026-12-22",
-          "publisher": "GlobeNewswire"
-        }
-      ]
-    },
-    {
-      "ticker": "JUNS",
-      "nameKo": "주피터 뉴로사이언시스",
-      "nameEn": "JUPITER NEUROSCIENCES INC",
-      "ratePct": 48.37,
-      "price": 3.19,
-      "amountUsd": 64612729,
-      "industry": null,
-      "industryKo": null,
-      "story": {
-        "headline": "",
-        "detail": "기사로는 이유를 찾지 못했다",
-        "quote": "",
-        "quoteFrom": -1,
-        "others": [],
-        "refs": []
-      },
-      "news": [
-        {
-          "title": "PharmAla Biotech (CSE: MDMA) Achieves First Profitable Year, Expands Global Rights to ALA-002, and Secures Japanese Patent",
-          "url": "https://finance.yahoo.com/healthcare/articles/pharmala-biotech-cse-mdma-achieves-130012726.html",
-          "date": "2026-12-21",
-          "publisher": "CanadianMarkets.news"
-        }
-      ]
-    },
-    {
-      "ticker": "VBIO",
-      "nameKo": "발리온 바이오",
-      "nameEn": "VALION BIO INC",
-      "ratePct": 42.41,
-      "price": 2.065,
-      "amountUsd": 41868709,
-      "industry": null,
-      "industryKo": null,
-      "story": {
-        "headline": "",
-        "detail": "기사로는 이유를 찾지 못했다",
-        "quote": "",
-        "quoteFrom": -1,
-        "others": [],
-        "refs": []
-      },
-      "news": []
-    },
-    {
-      "ticker": "WYY",
-      "nameKo": "와이드포인트",
-      "nameEn": "WIDEPOINT CORP",
-      "ratePct": 21.6,
-      "price": 10.6399,
-      "amountUsd": 37459098,
-      "industry": null,
-      "industryKo": null,
-      "story": {
-        "headline": "31억 달러 DHS 무선 서비스 계약 수주",
-        "detail": "와이드포인트가 미 국토안보부(DHS)의 셀룰러 무선 관리 서비스(CWMS 3.0) 계약 수주 대상으로 선정됐다. 계약 규모는 31억 달러다. 정부의 재평가(시정 조치) 결과를 거쳐 선정됐고, 이 소식에 주가가 급등했다. 한 기사는 장중 32% 급등이라고 전했다. 정부 계약은 재평가 과정이 있었던 만큼 이후 절차를 지켜볼 필요가 있다.",
-        "quote": "Investing.com -- Widepoint C (NYSE:WYY) stock surged 32% on Tuesday after the company announced it had been selected for award of the Department of Homeland Security's (DHS) Cellular Wireless Managed Services (CWMS) 3.0 contract.",
-        "quoteFrom": 1,
-        "others": [],
-        "refs": [
-          0,
-          1,
-          2
-        ]
-      },
-      "news": [
-        {
-          "title": "WidePoint Selected for DHS Wireless Services Contract After Government Re-Evaluation; Shares Jump",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/widepoint-selected-dhs-wireless-services-150848114.html",
-          "date": "2026-12-22",
-          "publisher": "MT Newswires"
-        },
-        {
-          "title": "WidePoint stock surges on $3.1B DHS contract award",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/widepoint-stock-surges-3-1b-150531093.html",
-          "date": "2026-12-22",
+          "title": "New Era Energy shares jump on $5.2B Texas data center deal",
+          "url": "https://finance.yahoo.com/energy/articles/era-energy-shares-jump-5-135249652.html",
+          "date": "2026-12-23",
           "publisher": "Investing.com"
         },
         {
-          "title": "WidePoint Selected for Award of the $3.1 Billion DHS CWMS 3.0 Contract After Corrective Action Result and Decision",
-          "url": "https://finance.yahoo.com/technology/articles/widepoint-selected-award-3-1-120000141.html",
-          "date": "2026-12-22",
-          "publisher": "GlobeNewswire"
-        }
-      ]
-    },
-    {
-      "ticker": "SRFM",
-      "nameKo": "서프 에어 모빌리티",
-      "nameEn": "SURF AIR MOBILITY INC",
-      "ratePct": 35.69,
-      "price": 0.603,
-      "amountUsd": 35930252,
-      "industry": null,
-      "industryKo": null,
-      "story": {
-        "headline": "플렉스젯과 최대 5,100만 달러 SurfOS 계약",
-        "detail": "서프 에어 모빌리티가 플렉스젯 모회사와 AI 기반 소프트웨어 SurfOS를 계열사 전반에 적용하는 기업 계약을 발표했다. 계약 규모는 최대 5,100만 달러다. '최대'라는 표현이라 실제 금액은 달라질 수 있다.",
-        "quote": "Surf Air Mobility Inc. (NYSE: SRFM) (\"Surf Air Mobility\"), today announced a SurfOS enterprise agreement with the parent company of Flexjet for the application of Surf Air Mobility's AI-enabled SurfOS software across a portfolio of companies.",
-        "quoteFrom": 0,
-        "others": [],
-        "refs": [
-          0
-        ]
-      },
-      "news": [
+          "title": "New Era Energy & Digital signs $5.2B AI data center lease in Texas",
+          "url": "https://finance.yahoo.com/technology/ai/articles/era-energy-digital-signs-5-135100579.html",
+          "date": "2026-12-23",
+          "publisher": "Proactive"
+        },
         {
-          "title": "Surf Air Mobility Announces SurfOS Enterprise Agreement with Flexjet and its Portfolio of Companies Worth Up To $51 Million",
-          "url": "https://finance.yahoo.com/technology/articles/surf-air-mobility-announces-surfos-113000727.html",
-          "date": "2026-12-22",
-          "publisher": "Business Wire"
+          "title": "New Era Energy & Digital Signs $5.2 Billion Powered Land Lease for Texas Data Center Campus",
+          "url": "https://finance.yahoo.com/energy/articles/era-energy-digital-signs-5-133356523.html",
+          "date": "2026-12-23",
+          "publisher": "MT Newswires"
+        },
+        {
+          "title": "New Era Energy & Digital Signs 15-Year Triple-Net Powered Land Lease with a Leading AI Company",
+          "url": "https://finance.yahoo.com/technology/ai/articles/era-energy-digital-signs-15-130000676.html",
+          "date": "2026-12-23",
+          "publisher": "GlobeNewswire"
         }
       ]
     },
@@ -228,21 +390,24 @@ window.MOVERS_DATA = {
       "ticker": "UUUU",
       "nameKo": "에너지 퓨얼스",
       "nameEn": "ENERGY FUELS INC",
-      "ratePct": 10.48,
-      "price": 6.4299,
-      "amountUsd": 24506149,
+      "ratePct": 6.73,
+      "price": 6.5,
+      "amountUsd": 59746187,
       "industry": null,
       "industryKo": null,
       "story": {
-        "headline": "호주산 모나자이트 1,048톤 공급 계약",
-        "detail": "에너지 퓨얼스가 호주산 모나자이트(희토류 함유 광물) 1,048톤을 사들이는 계약을 발표했다. CEO는 이 계약이 미국·한국·독일에서 계획 중인 희토류 가공, 금속·합금, 영구자석 생산을 위한 원료 공급을 늘린다고 밝혔다. 원료 확보가 희토류 공급망 확대에 도움이 된다는 기대가 주가에 반영됐다. 한 기사는 주가가 올랐다가 밀렸다고 전해 변동성이 크다.",
+        "headline": "호주 모나자이트 확보에 중국 희토류 규제 기대까지 겹쳐",
+        "detail": "에너지 퓨얼스는 호주산 모나자이트(희토류 원료 광물) 1,048톤을 사들이는 계약을 월요일 발표했다. 미국·한국·독일에 걸친 희토류 가공과 영구자석 생산 계획에 쓸 원료다. 다만 오늘 상승을 직접 설명하는 기사는 없다. 오늘 희토류주 급등 흐름과 같은 날이지만 이 종목을 언급한 기사는 확인되지 않는다. 직접 설명한 기사는 없다.",
         "quote": "CEO Ross Bhappu said the agreement expands Energy Fuels' monazite feedstock supply to support its planned rare earth processing, metal and alloy production, and permanent magnet manufacturing operations across the U.S., South Korea and Germany.",
         "quoteFrom": 3,
-        "others": [],
+        "others": [
+          {
+            "n": 2,
+            "line": "월요일 주가가 올랐다가 반락했다는 기사."
+          }
+        ],
         "refs": [
-          3,
-          2,
-          1
+          3
         ]
       },
       "news": [
@@ -297,78 +462,36 @@ window.MOVERS_DATA = {
       ]
     },
     {
-      "ticker": "XRX",
-      "nameKo": "제록스",
-      "nameEn": "XEROX HOLDINGS CORPORATION",
-      "ratePct": 13.84,
-      "price": 1.2181,
-      "amountUsd": 24476612,
+      "ticker": "CRML",
+      "nameKo": "크리티컬 메탈스",
+      "nameEn": "CRITICAL METALS CORPORATION",
+      "ratePct": 22.82,
+      "price": 3.095,
+      "amountUsd": 54765941,
       "industry": null,
       "industryKo": null,
       "story": {
-        "headline": "AI 사이버공격 우려로 종이 백업 수요 부각",
-        "detail": "제록스 주가가 AI 사이버공격 우려로 종이 백업이 되살아난다는 인식 속에 42% 급등했다고 보도됐다. 다만 같은 기사는 회사의 펀더멘털(기초 체력)이 약해 전망이 불투명하다고 지적했다. 테마성 급등이라 지속성은 불확실하다.",
-        "quote": "Xerox stock surged 42% as AI cyberattack fears revived paper backups, while weak fundamentals cloud its outlook.",
+        "headline": "중국 희토류 수출 금지 검토 보도에 희토류주와 동반 급등",
+        "detail": "로이터는 중국이 미국 칩 수출 법안에 대한 보복으로 희토류 수출 제한을 강화하고 전면 금지까지 검토한다고 보도했다. 다른 희토류 종목은 2~6% 상승에 그쳐 상승폭이 더 컸다. 법안 서명 여부가 불확실하고 중국 정부가 입장을 내지 않은 점은 주의할 부분이다.",
+        "quote": "MP Materials , USA Rare Earth , U.S.-listed shares of Trilogy Metals , and NioCorp were all up between 2% and 6% in extended trading on Wednesday. Shares of Critical Metals jumped nearly 10%.",
         "quoteFrom": 0,
-        "others": [],
+        "others": [
+          {
+            "n": 2,
+            "line": "월요일 티타늄 업체 벨타 인수 발표."
+          }
+        ],
         "refs": [
           0
         ]
       },
       "news": [
         {
-          "title": "Xerox Stock Jumps 42% as AI Cyberattacks Spark an Unexpected Paper Boom",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/xerox-stock-jumps-42-ai-103047040.html",
-          "date": "2026-12-22",
-          "publisher": "BeInCrypto"
-        }
-      ]
-    },
-    {
-      "ticker": "NAMI",
-      "nameKo": "진신 테크놀로지 홀딩(ADR)",
-      "nameEn": "JINXIN TECHNOLOGY HOLDING COMPANY SPONSORED ADS",
-      "ratePct": 21.41,
-      "price": 0.91,
-      "amountUsd": 20926354,
-      "industry": null,
-      "industryKo": null,
-      "story": {
-        "headline": "",
-        "detail": "기사로는 이유를 찾지 못했다",
-        "quote": "",
-        "quoteFrom": -1,
-        "others": [],
-        "refs": []
-      },
-      "news": []
-    },
-    {
-      "ticker": "CRML",
-      "nameKo": "크리티컬 메탈스",
-      "nameEn": "CRITICAL METALS CORPORATION",
-      "ratePct": 18.43,
-      "price": 2.795,
-      "amountUsd": 20263834,
-      "industry": null,
-      "industryKo": null,
-      "story": {
-        "headline": "우크라이나 티타늄 업체 벨타 인수 발표",
-        "detail": "크리티컬 메탈스가 우크라이나 티타늄 생산업체 벨타를 주식으로 100% 인수하기로 했고, 이후 3,150만 달러 규모 매각 계획도 밝혔다. 이 발표가 주가에 영향을 줬을 수 있다. 다만 한 기사는 월요일 주가가 하락했다고 전해, 상승 이유를 직접 설명한 기사는 없다.",
-        "quote": "Critical Metals (CRML) agreed to acquire 100% of Ukraine-based titanium producer Velta for 7.785 mil",
-        "quoteFrom": 1,
-        "others": [
-          {
-            "n": 0,
-            "line": "월요일 크리티컬 메탈스 주가가 하락한 이유를 다룬 기사."
-          }
-        ],
-        "refs": [
-          1,
-          2
-        ]
-      },
-      "news": [
+          "title": "AI chip curbs await Trump’s call as China reportedly weighs retaliation",
+          "url": "https://www.cnbc.com/2026/12/23/briefing-room-nvidia-credit-trump-chip-bill.html",
+          "date": "2026-12-23",
+          "publisher": "CNBC"
+        },
         {
           "title": "Why Critical Metals Stock Slumped on Monday",
           "url": "https://finance.yahoo.com/markets/stocks/articles/why-critical-metals-stock-slumped-005133726.html",
@@ -390,97 +513,77 @@ window.MOVERS_DATA = {
       ]
     },
     {
-      "ticker": "FLO",
-      "nameKo": "플라워스 푸즈",
-      "nameEn": "FLOWERS FOODS INC",
-      "ratePct": 14.36,
-      "price": 5.215,
-      "amountUsd": 17851414,
+      "ticker": "HTCR",
+      "nameKo": "허트코어 엔터프라이지스",
+      "nameEn": "HEARTCORE ENTERPRISES INC",
+      "ratePct": 102.4,
+      "price": 2.23,
+      "amountUsd": 50926037,
       "industry": null,
       "industryKo": null,
       "story": {
-        "headline": "행동주의 투자자 헤스티아가 이사회·전략 변화 요구",
-        "detail": "행동주의 투자자 헤스티아 캐피털이 플라워스 푸즈 주주들에게 공개서한을 보내 이사회와 전략 변화를 요구했고, 주가가 장 초반 올랐다. 회사는 장기 가치 창출에 전념한다는 입장으로 대응했다. 전날에는 신용 계약 수정을 발표했다. 행동주의 요구가 실제 변화로 이어질지는 불확실하다.",
-        "quote": "Flowers Foods (FLO) shares rose in early trading on Tuesday after activist investor Hestia Capital M",
-        "quoteFrom": 1,
-        "others": [
-          {
-            "n": 5,
-            "line": "추가 재무 유연성을 위해 신용 계약 수정."
-          }
-        ],
+        "headline": "일본 암호기술 '컴플리트 사이퍼' 미국 유통 계약",
+        "detail": "허트코어는 일본 사이퍼 코어와 '컴플리트 사이퍼' 암호 기술을 미국 시장에 공급하는 유통 계약을 체결했다. 이 기술은 클로드 섀넌의 1949년 깨지지 않는 암호 증명에 기반했다고 소개됐다. 계약 규모나 매출 기여는 확인되지 않아 신중해야 한다.",
+        "quote": "",
+        "quoteFrom": -1,
+        "others": [],
         "refs": [
-          0,
           1,
-          2,
-          3,
-          4
+          0
         ]
       },
       "news": [
         {
-          "title": "Update: Flowers Foods Shareholder Calls for Board, Strategic Changes; Shares Rise",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/flowers-foods-shareholder-calls-board-150314493.html",
+          "title": "HeartCore Enterprises Signs US Distribution Deal With Japan's Cipher Core",
+          "url": "https://finance.yahoo.com/technology/articles/heartcore-enterprises-signs-us-distribution-214314714.html",
           "date": "2026-12-22",
           "publisher": "MT Newswires"
         },
         {
-          "title": "Flowers Foods Shareholder Calls for Board, Stragegic Changes; Shares Rise",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/flowers-foods-shareholder-calls-board-144900567.html",
+          "title": "HeartCore Enters into a Distribution Agreement with Cipher Core to Bring “Complete Cipher” Encryption Technology to the U.S. Market",
+          "url": "https://finance.yahoo.com/technology/ai/articles/heartcore-enters-distribution-agreement-cipher-210500638.html",
           "date": "2026-12-22",
-          "publisher": "MT Newswires"
-        },
-        {
-          "title": "Flowers Foods shares climb after activist Hestia Capital calls for changes",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/flowers-foods-shares-climb-activist-142852929.html",
-          "date": "2026-12-22",
-          "publisher": "Investing.com"
-        },
-        {
-          "title": "FLOWERS FOODS HIGHLIGHTS COMMITMENT TO LONG-TERM VALUE CREATION",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/flowers-foods-highlights-commitment-long-141900742.html",
-          "date": "2026-12-22",
-          "publisher": "PR Newswire"
-        },
-        {
-          "title": "Hestia Issues Open Letter to Shareholders of Flowers Foods Regarding the Opportunity for Sizable Value Creation",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/hestia-issues-open-letter-shareholders-131500203.html",
-          "date": "2026-12-22",
-          "publisher": "Business Wire"
-        },
-        {
-          "title": "Flowers Foods Amends Credit Facilities for Additional Financial Flexibility",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/flowers-foods-amends-credit-facilities-143727553.html",
-          "date": "2026-12-21",
-          "publisher": "MT Newswires"
-        },
-        {
-          "title": "FLOWERS FOODS ANNOUNCES AMENDMENTS TO CREDIT AGREEMENTS",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/flowers-foods-announces-amendments-credit-140000973.html",
-          "date": "2026-12-21",
-          "publisher": "PR Newswire"
+          "publisher": "GlobeNewswire"
         }
       ]
+    },
+    {
+      "ticker": "RETO",
+      "nameKo": "리토 에코 솔루션스",
+      "nameEn": "RETO ECO SOLUTIONS INC",
+      "ratePct": 67.09,
+      "price": 7.92,
+      "amountUsd": 42862494,
+      "industry": null,
+      "industryKo": null,
+      "story": {
+        "headline": "",
+        "detail": "기사로는 이유를 찾지 못했다",
+        "quote": "",
+        "quoteFrom": -1,
+        "others": [],
+        "refs": []
+      },
+      "news": []
     },
     {
       "ticker": "ALM",
       "nameKo": "알먼티 인더스트리스",
       "nameEn": "ALMONTY INDUSTRIES INC",
-      "ratePct": 5.48,
-      "price": 8.755,
-      "amountUsd": 15726072,
+      "ratePct": 11.14,
+      "price": 9.28,
+      "amountUsd": 37739022,
       "industry": null,
       "industryKo": null,
       "story": {
-        "headline": "러셀 2000 편입과 상동 텅스텐 플랜트 정상 가동",
-        "detail": "알먼티가 러셀 2000 지수에 편입됐고, 한국 상동 텅스텐 광산의 가공 플랜트가 24시간 연속 가동으로 안정 상태에 도달해 시운전을 마쳤다. 이런 소식이 주가에 긍정적이었던 것으로 보이지만 상승을 직접 설명한 기사는 없다.",
-        "quote": "Almonty Industries' (ALM) Sangdong tungsten plant in South Korea has reached steady-state operations",
-        "quoteFrom": 1,
+        "headline": "상동 텅스텐 공장 정상 가동, 러셀2000 편입",
+        "detail": "알먼티 인더스트리스는 한국 상동 텅스텐 가공공장이 24시간 연속 가동으로 안정 상태에 도달하며 시운전을 마쳤다. 생산 본격화와 지수 편입이 호재로 거론된다. 다만 기사는 월요일 것이라 오늘 상승의 직접 원인인지는 확실하지 않다. 직접 설명한 기사는 없다.",
+        "quote": "",
+        "quoteFrom": -1,
         "others": [],
         "refs": [
           0,
-          1,
-          2
+          1
         ]
       },
       "news": [
@@ -505,12 +608,40 @@ window.MOVERS_DATA = {
       ]
     },
     {
-      "ticker": "CPHI",
-      "nameKo": "차이나 파머 홀딩스",
-      "nameEn": "CHINA PHARMA HLGS INC",
-      "ratePct": 22.2,
-      "price": 0.5477,
-      "amountUsd": 13660559,
+      "ticker": "CLRO",
+      "nameKo": "클리어원",
+      "nameEn": "CLEARONE INC",
+      "ratePct": 35.52,
+      "price": 5.3801,
+      "amountUsd": 37627849,
+      "industry": null,
+      "industryKo": null,
+      "story": {
+        "headline": "합병 상대 코티젠트가 신규 특허 취득",
+        "detail": "클리어원과 비바니 메디컬은 미국 특허청이 비바니 자회사 코티젠트에 새 대뇌피질 자극기 특허를 부여했다고 발표했다. 클리어원은 7월 1일 코티젠트와 합병 계약을 맺었고, 합병이 끝나면 사명을 코티젠트 뉴로테크로 바꿀 예정이다. 합병 대상의 기술 가치가 입증됐다는 기대가 주가를 움직였을 수 있다. 합병이 완료되기 전이라는 점은 유의해야 한다.",
+        "quote": "ClearOne signed an agreement and plan of merger with Cortigent on July 1, 2026 (the \"Merger Agreement\").",
+        "quoteFrom": 0,
+        "others": [],
+        "refs": [
+          0
+        ]
+      },
+      "news": [
+        {
+          "title": "ClearOne and Vivani Medical Announce Issuance of Cortical Stimulator Patent to Vivani Subsidiary Cortigent",
+          "url": "https://finance.yahoo.com/healthcare/articles/clearone-vivani-medical-announce-issuance-140000175.html",
+          "date": "2026-12-23",
+          "publisher": "Business Wire"
+        }
+      ]
+    },
+    {
+      "ticker": "DDC",
+      "nameKo": "DDC 엔터프라이즈",
+      "nameEn": "DDC ENTERPRISE LIMITED",
+      "ratePct": 28.37,
+      "price": 0.8382,
+      "amountUsd": 28851718,
       "industry": null,
       "industryKo": null,
       "story": {
@@ -524,18 +655,18 @@ window.MOVERS_DATA = {
       "news": []
     },
     {
-      "ticker": "SOC",
-      "nameKo": "세이블 오프쇼어",
-      "nameEn": "SABLE OFFSHORE CORP",
-      "ratePct": 29.26,
-      "price": 0.5971,
-      "amountUsd": 13593229,
+      "ticker": "CJMB",
+      "nameKo": "캘런 JMB",
+      "nameEn": "CALLAN JMB INC",
+      "ratePct": 32.36,
+      "price": 0.3088,
+      "amountUsd": 19065786,
       "industry": null,
       "industryKo": null,
       "story": {
-        "headline": "약 1억 200만 달러 사모 조달과 부채 부담 완화",
-        "detail": "세이블 오프쇼어가 약 1억 200만 달러 사모 발행(특정 투자자 대상 지분 조달)과 9,100만 달러 규모 단기 부채 완화 패키지를 발표했다. 자금난 우려가 줄었다는 판단이 주가에 반영된 것으로 보인다. 다만 신주 발행에 따른 기존 주주 지분 희석 가능성은 유의해야 한다.",
-        "quote": "Sable Offshore Corp. Announces Approximately $102 Million Private Placement, $91 Million Near-Term Debt Relief Package and Corporate Update",
+        "headline": "나스닥 상장 유지 항소 받아들여져",
+        "detail": "나스닥 청문위원회가 캘런 JMB의 상장 유지 항소를 받아들였다. 이에 따라 회사는 나스닥 상장을 유지하며 성장 계획을 이어갈 수 있다. 다만 유지 조건 등 세부 내용은 확인되지 않아 향후 요건 충족이 과제다.",
+        "quote": "Nasdaq Hearings Panel decision allows Callan JMB to maintain its Nasdaq listing as the Company advances its strategic growth initiatives and financial objectives",
         "quoteFrom": 0,
         "others": [],
         "refs": [
@@ -544,10 +675,49 @@ window.MOVERS_DATA = {
       },
       "news": [
         {
-          "title": "Sable Offshore Corp. Announces Approximately $102 Million Private Placement, $91 Million Near-Term Debt Relief Package and Corporate Update",
-          "url": "https://finance.yahoo.com/energy/articles/sable-offshore-corp-announces-approximately-134600527.html",
+          "title": "Nasdaq Grants Callan JMB’s Appeal for Continued Listing on The Nasdaq Stock Market",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/nasdaq-grants-callan-jmb-appeal-133000908.html",
+          "date": "2026-12-23",
+          "publisher": "GlobeNewswire"
+        }
+      ]
+    },
+    {
+      "ticker": "XRX",
+      "nameKo": "제록스",
+      "nameEn": "XEROX HOLDINGS CORPORATION",
+      "ratePct": 7.26,
+      "price": 1.3407,
+      "amountUsd": 16228617,
+      "industry": null,
+      "industryKo": null,
+      "story": {
+        "headline": "AI 사이버공격 우려에 종이 백업 수요 부각",
+        "detail": "제록스 주가가 AI 사이버공격 공포로 종이 백업이 되살아난다는 기대에 42% 급등했다는 보도가 나왔다. 다만 같은 기사는 취약한 기초 체력이 전망을 흐린다고 지적했다. 상승이 실적 개선보다 테마성 기대에 가깝다는 뜻이어서 주의가 필요하다.",
+        "quote": "Xerox stock surged 42% as AI cyberattack fears revived paper backups, while weak fundamentals cloud its outlook.",
+        "quoteFrom": 1,
+        "others": [
+          {
+            "n": 0,
+            "line": "제록스 주가가 예상 밖 이유로 급등했다는 기사."
+          }
+        ],
+        "refs": [
+          1
+        ]
+      },
+      "news": [
+        {
+          "title": "Xerox Stock Surges On Unexpected Twist",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/xerox-stock-surges-unexpected-twist-180143300.html",
           "date": "2026-12-22",
-          "publisher": "Business Wire"
+          "publisher": "GuruFocus.com"
+        },
+        {
+          "title": "Xerox Stock Jumps 42% as AI Cyberattacks Spark an Unexpected Paper Boom",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/xerox-stock-jumps-42-ai-103047040.html",
+          "date": "2026-12-22",
+          "publisher": "BeInCrypto"
         }
       ]
     }
