@@ -5,13 +5,13 @@ window.BLOG_DATA = {
   "t13": {
     "posts": [],
     "lastScan": {
-      "session": "2026-12-22",
+      "session": "2026-12-24",
       "regime": {
-        "verdict": "red",
-        "ko": "🔴 10일선이 20일선 아래 5일째(2026-12-15부터) — 새로 사지 않고, 들고 있는 것도 정리 검토"
+        "verdict": "green",
+        "ko": "🟢 10일선이 20일선 위, 둘 다 오르는 중 (넘은 지 0일째) — 사도 되지만 골라서"
       },
-      "snapDate": "2026-12-22",
-      "breakouts": 1,
+      "snapDate": "2026-12-25",
+      "breakouts": 3,
       "near": []
     },
     "list": [
@@ -96,5 +96,5 @@ window.BLOG_DATA = {
       }
     ]
   },
-  "updated": "2026-12-22T23:12:34.999Z"
+  "updated": "2026-12-25T23:22:31.171Z"
 };
