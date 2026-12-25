@@ -1,0 +1,622 @@
+{
+ "ticker": "SLGL",
+ "date": "2026-12-26",
+ "session": "2026-12-24",
+ "source": "watch",
+ "plan": {
+  "ticker": "SLGL",
+  "name": "솔 젤 테크놀로지스",
+  "sector": "Healthcare",
+  "industry": "Biotechnology",
+  "grade": "B",
+  "state": "pre",
+  "asOf": "2026-12-24",
+  "price": 254.98,
+  "pivot": 286.55,
+  "pivotDate": "2026-12-01",
+  "stop": 255.47,
+  "riskPerSharePct": 10.84,
+  "weightPct": 4.6,
+  "weightCapped": false,
+  "distToPivotPct": -11.02,
+  "distToPivotAdr": -0.9,
+  "extensionAdr": 0.55,
+  "chase": false,
+  "adrPct": 12.19,
+  "ma10": 237.78,
+  "dollarVol20M": 52.8,
+  "liquid": true,
+  "reasons": [
+   "선행 상승 +466%",
+   "베이스 3.4주",
+   "✗ 깊이 34%",
+   "저점 상승 1회",
+   "진폭 0.54배 · 10일 종가폭 1.7 ADR",
+   "10일선 +0.6 ADR · 20일선 +1.1 ADR",
+   "20일선 기울기 +28.77%"
+  ],
+  "fails": [
+   "depth"
+  ],
+  "metrics": {
+   "baseBars": 17,
+   "baseWeeks": 3.4,
+   "depthPct": 34,
+   "priorMovePct": 466.2,
+   "higherLows": 1,
+   "contraction": 0.54,
+   "closeRange10Adr": 1.7,
+   "surf10": 0.55,
+   "surf20": 1.13,
+   "slope20": 28.77,
+   "baseLow": 189,
+   "lastSwingLow": 189
+  },
+  "catalyst": null,
+  "earnings": null,
+  "blocked": null,
+  "shadowBook": null,
+  "watch": true,
+  "score": 49
+ },
+ "site": {
+  "rs": {
+   "m1": {
+    "v": 3.374039800825114,
+    "pct": 99.95491433724075
+   },
+   "m3": {
+    "v": 2.510740977339346,
+    "pct": 99.95491433724075
+   },
+   "m6": {
+    "v": 2.288260693233077,
+    "pct": 99.95491433724075
+   }
+  },
+  "ret1m": 344.99,
+  "ret3m": 243.27,
+  "ret6m": 225.06,
+  "marketCap": "0.91B",
+  "volx": 0.13,
+  "volSurgeWk": 0.33,
+  "high52": 88.98,
+  "newHigh52": false,
+  "adr": 12.19,
+  "div50": 103.58,
+  "div200": 192.52,
+  "targetStatus": false,
+  "saleCy": -94.25,
+  "saleNy": -10.27,
+  "epsCy": 259.21,
+  "epsNy": 16.48,
+  "cyTrend": -33.33,
+  "nyTrend": 13.97,
+  "est": {
+   "cyCur": -7.86667,
+   "cy30": -11.8,
+   "nyCur": -9.16333,
+   "ny30": -8.04
+  },
+  "fs": {
+   "sale": [
+    -96.58,
+    -89.52,
+    150.36
+   ],
+   "ni": [
+    -131.71,
+    "적자축소",
+    "적자축소"
+   ],
+   "opm": [
+    -704.23,
+    -3569.44,
+    -490.09
+   ],
+   "updated": "2026-09-07 06:25:41"
+  },
+  "qualifiedBy": [
+   "1mo",
+   "3mo",
+   "6mo"
+  ],
+  "top2Since": {
+   "m1": "2026-11-30",
+   "m3": "2026-11-30",
+   "m6": "2026-11-30"
+  },
+  "top2Streak": {
+   "m1": 19,
+   "m3": 19,
+   "m6": 19
+  }
+ },
+ "eye": null,
+ "detail": {
+  "fetchedAt": "2026-12-26",
+  "nameKo": "솔 젤 테크놀로지스",
+  "nameEn": "SOL GEL TECHNOLOGIES LTD",
+  "financials": {
+   "profitLabel": "영업이익",
+   "marginLabel": "영업이익률",
+   "unit": "USD",
+   "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001684693&type=10-Q",
+   "quarters": [
+    {
+     "periodEnd": "2025-06-30",
+     "derived": false,
+     "revenue": 17261000,
+     "profit": 11230000,
+     "netIncome": 11610000,
+     "margin": 65.1,
+     "yoy": {
+      "revenue": 217.7,
+      "profit": 591.5,
+      "netIncome": 487.6,
+      "priorEnd": "2024-06-30"
+     }
+    },
+    {
+     "periodEnd": "2024-06-30",
+     "derived": false,
+     "revenue": 5433000,
+     "profit": 1624000,
+     "netIncome": 1976000,
+     "margin": 29.9,
+     "yoy": {
+      "revenue": 814.6,
+      "profit": 124.9,
+      "netIncome": 133.1,
+      "priorEnd": "2023-06-30"
+     }
+    },
+    {
+     "periodEnd": "2023-06-30",
+     "derived": false,
+     "revenue": 594000,
+     "profit": -6527000,
+     "netIncome": -5970000,
+     "margin": -1098.8,
+     "yoy": {
+      "revenue": -83.1,
+      "profit": -1309.7,
+      "netIncome": -4355.2,
+      "priorEnd": "2022-06-30"
+     }
+    },
+    {
+     "periodEnd": "2022-06-30",
+     "derived": false,
+     "revenue": 3518000,
+     "profit": -463000,
+     "netIncome": -134000,
+     "margin": -13.2,
+     "yoy": {
+      "revenue": 279.1,
+      "profit": 94.2,
+      "netIncome": 98.3,
+      "priorEnd": "2021-06-30"
+     }
+    }
+   ]
+  },
+  "news": {
+   "items": [
+    {
+     "title": "Sol-Gel Technologies Announces $15 Million in Proceeds from Warrant Exercise on Original Terms",
+     "url": "https://www.nasdaq.com/articles/sol-gel-technologies-announces-15-million-proceeds-warrant-exercise-original-terms",
+     "date": "2026-12-01",
+     "publisher": "Fintel"
+    },
+    {
+     "title": "Recent Price Trend in SolGel Technologies (SLGL) is Your Friend, Here's Why",
+     "url": "https://www.nasdaq.com/articles/recent-price-trend-solgel-technologies-slgl-your-friend-heres-why",
+     "date": "2026-12-01",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Sol-Gel Technologies' Skin Cancer Gel Meets Phase 3 Goal, With FDA Filing Planned in 2027",
+     "url": "https://www.nasdaq.com/articles/sol-gel-technologies-skin-cancer-gel-meets-phase-3-goal-fda-filing-planned-2027",
+     "date": "2026-11-30",
+     "publisher": "MarketBeat"
+    },
+    {
+     "title": "Sol-Gel (SLGL) Surges 217% In Premarket As Phase 3 Gorlin Trial Meets Primary Endpoint",
+     "url": "https://www.nasdaq.com/articles/sol-gel-slgl-surges-217-premarket-phase-3-gorlin-trial-meets-primary-endpoint",
+     "date": "2026-11-30",
+     "publisher": "RTTNews"
+    },
+    {
+     "title": "Sol-Gel Technologies Announces Positive Top-Line Results from Pivotal Phase 3 Clinical Trial of SGT- 610 (Patidegib Gel, 2%) in Gorlin Syndrome",
+     "url": "https://www.nasdaq.com/articles/sol-gel-technologies-announces-positive-top-line-results-pivotal-phase-3-clinical-trial",
+     "date": "2026-11-30",
+     "publisher": "Fintel"
+    },
+    {
+     "title": "Sol-Gel's SGT-610 Cuts New Facial Skin Cancers By 53% In Phase 3 Gorlin Syndrome Trial",
+     "url": "https://www.nasdaq.com/articles/sol-gels-sgt-610-cuts-new-facial-skin-cancers-53-phase-3-gorlin-syndrome-trial",
+     "date": "2026-11-30",
+     "publisher": "RTTNews"
+    },
+    {
+     "title": "Sol-Gel (SLGL) Surges 53% Overnight Ahead Of Phase 3 Gorlin Syndrome Results",
+     "url": "https://www.nasdaq.com/articles/sol-gel-slgl-surges-53-overnight-ahead-phase-3-gorlin-syndrome-results",
+     "date": "2026-11-30",
+     "publisher": "RTTNews"
+    },
+    {
+     "title": "Sol-Gel Technologies to Host Conference Call to Discuss Top-Line Results from Pivotal Phase 3 Clinical Trial of SGT-610 in Gorlin Syndrome",
+     "url": "https://www.nasdaq.com/articles/sol-gel-technologies-host-conference-call-discuss-top-line-results-pivotal-phase-3",
+     "date": "2026-11-27",
+     "publisher": "Fintel"
+    }
+   ]
+  },
+  "filings": [],
+  "krReports": {
+   "total": 0,
+   "reports": []
+  }
+ },
+ "detailNote": null,
+ "reportPdfs": [],
+ "cnbc": [],
+ "kis": {
+  "ticker": "SLGL",
+  "fetchedAt": "2026-12-26",
+  "source": "한국투자증권 Open API",
+  "per": 48.77,
+  "pbr": 19.51,
+  "eps": 5.23,
+  "bps": 13.07,
+  "shares": 3274000,
+  "marketCapM": 835,
+  "high52": 286.5499,
+  "high52Date": "2026-12-01",
+  "low52": 40.1,
+  "low52Date": "2025-12-29",
+  "last": 254.98,
+  "prevClose": 258.01,
+  "nameKo": "솔 젤 테크놀로지스",
+  "nameEn": "SOL GEL TECHNOLOGIES LTD",
+  "listedOn": "2018-01-31",
+  "exchange": "나스닥",
+  "listedShares": 3274000
+ },
+ "estimates": {
+  "ticker": "SLGL",
+  "url": "https://finance.yahoo.com/quote/SLGL/analysis/",
+  "fetchedAt": "2026-12-26",
+  "source": "Yahoo Finance",
+  "periods": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "eps": -1.99,
+    "epsLow": -2.68,
+    "epsHigh": -1.6,
+    "epsYearAgo": -1.06,
+    "epsAnalysts": 3,
+    "epsGrowth": -87.4,
+    "epsCur": "USD",
+    "rev": 215000,
+    "revAnalysts": 2,
+    "revYearAgo": 696000,
+    "revGrowth": -69.1,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "eps": -2.45,
+    "epsLow": -3.84,
+    "epsHigh": -1.07,
+    "epsYearAgo": -1.31,
+    "epsAnalysts": 2,
+    "epsGrowth": -87.4,
+    "epsCur": "USD",
+    "rev": 250000,
+    "revAnalysts": 2,
+    "revYearAgo": 108000,
+    "revGrowth": 131.5,
+    "revCur": "USD"
+   },
+   {
+    "period": "0y",
+    "endDate": "2026-12-31",
+    "eps": -7.87,
+    "epsLow": -11.8,
+    "epsHigh": -5.79,
+    "epsYearAgo": -2.19,
+    "epsAnalysts": 3,
+    "epsGrowth": -259.2,
+    "epsCur": "USD",
+    "rev": 1114500,
+    "revAnalysts": 2,
+    "revYearAgo": 19388000,
+    "revGrowth": -94.2,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1y",
+    "endDate": "2027-12-31",
+    "eps": -9.16,
+    "epsLow": -15.23,
+    "epsHigh": -4.63,
+    "epsYearAgo": -7.87,
+    "epsAnalysts": 3,
+    "epsGrowth": -16.5,
+    "epsCur": "USD",
+    "rev": 1000000,
+    "revAnalysts": 2,
+    "revYearAgo": 1114500,
+    "revGrowth": -10.3,
+    "revCur": "USD"
+   }
+  ],
+  "changes": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "cur": "USD",
+    "now": -1.99,
+    "d7": 0,
+    "d30": 25.9,
+    "d90": 25.6,
+    "ago90": -2.67,
+    "up7": 0,
+    "up30": 0,
+    "down7": 0,
+    "down30": 0
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "cur": "USD",
+    "now": -2.45,
+    "d7": 0,
+    "d30": 1.4,
+    "d90": 1.8,
+    "ago90": -2.5,
+    "up7": 0,
+    "up30": 0,
+    "down7": 1,
+    "down30": 1
+   },
+   {
+    "period": "0y",
+    "endDate": "2026-12-31",
+    "cur": "USD",
+    "now": -7.87,
+    "d7": 0,
+    "d30": 33.3,
+    "d90": 17,
+    "ago90": -9.47,
+    "up7": 0,
+    "up30": 0,
+    "down7": 0,
+    "down30": 0
+   },
+   {
+    "period": "+1y",
+    "endDate": "2027-12-31",
+    "cur": "USD",
+    "now": -9.16,
+    "d7": 0,
+    "d30": -14,
+    "d90": -19,
+    "ago90": -7.7,
+    "up7": 0,
+    "up30": 0,
+    "down7": 1,
+    "down30": 2
+   }
+  ],
+  "surprises": [
+   {
+    "quarter": "2026-09-30",
+    "actual": -1.72,
+    "estimate": -2.07,
+    "surprisePct": 17,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-06-30",
+    "actual": -1.13,
+    "estimate": -2.31,
+    "surprisePct": 51.1,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-03-31",
+    "actual": -1.31,
+    "estimate": -2.86,
+    "surprisePct": 54.2,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2025-12-31",
+    "actual": -1.06,
+    "estimate": 0.39,
+    "surprisePct": -371.8,
+    "cur": "USD"
+   }
+  ],
+  "beats": 3,
+  "ratings": {
+   "upgrades": 0,
+   "downgrades": 0,
+   "initiations": 1,
+   "ptRaised": 1,
+   "ptLowered": 0,
+   "total": 3,
+   "recent": [
+    {
+     "date": "2026-12-07",
+     "firm": "HC Wainwright & Co.",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Raises",
+     "pt": 270,
+     "ptPrior": 110
+    },
+    {
+     "date": "2026-10-19",
+     "firm": "HC Wainwright & Co.",
+     "action": "reit",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Maintains",
+     "pt": 110,
+     "ptPrior": 110
+    },
+    {
+     "date": "2026-10-14",
+     "firm": "Cantor Fitzgerald",
+     "action": "init",
+     "from": null,
+     "to": "Overweight",
+     "ptAction": null,
+     "pt": null,
+     "ptPrior": null
+    }
+   ]
+  },
+  "nextEarnings": {
+   "date": "2027-03-18",
+   "upcoming": true,
+   "estimated": true
+  }
+ },
+ "chart": {
+  "lastBar": "2026-12-24",
+  "numbers": {
+   "price": 254.98,
+   "ma20": 219.92,
+   "ma50": 125.25,
+   "ma150": 91.49,
+   "distMA50": 103.58,
+   "periodHigh": 286.55,
+   "pullbackFromHigh": -11.02,
+   "volRatio20": 0.11,
+   "dryUpRatio": 0.31
+  },
+  "last10": [
+   {
+    "d": "2026-12-11",
+    "o": 202.54,
+    "h": 206.8,
+    "l": 198.81,
+    "c": 206,
+    "v": 38200,
+    "clsPos": 90,
+    "gapPct": 1.22
+   },
+   {
+    "d": "2026-12-14",
+    "o": 205.5,
+    "h": 216.79,
+    "l": 200.1,
+    "c": 212.33,
+    "v": 139500,
+    "clsPos": 73,
+    "gapPct": -0.24
+   },
+   {
+    "d": "2026-12-15",
+    "o": 208.33,
+    "h": 236,
+    "l": 208.16,
+    "c": 226.57,
+    "v": 82200,
+    "clsPos": 66,
+    "gapPct": -1.88
+   },
+   {
+    "d": "2026-12-16",
+    "o": 226.98,
+    "h": 237.99,
+    "l": 221.39,
+    "c": 231.25,
+    "v": 51600,
+    "clsPos": 59,
+    "gapPct": 0.18
+   },
+   {
+    "d": "2026-12-17",
+    "o": 232,
+    "h": 250,
+    "l": 230.38,
+    "c": 242.72,
+    "v": 51600,
+    "clsPos": 63,
+    "gapPct": 0.32
+   },
+   {
+    "d": "2026-12-18",
+    "o": 237.61,
+    "h": 254.18,
+    "l": 237.61,
+    "c": 253,
+    "v": 179100,
+    "clsPos": 93,
+    "gapPct": -2.11
+   },
+   {
+    "d": "2026-12-21",
+    "o": 251.89,
+    "h": 261.23,
+    "l": 238.05,
+    "c": 242.42,
+    "v": 66100,
+    "clsPos": 19,
+    "gapPct": -0.44
+   },
+   {
+    "d": "2026-12-22",
+    "o": 243.31,
+    "h": 253.49,
+    "l": 233.39,
+    "c": 250.49,
+    "v": 49500,
+    "clsPos": 85,
+    "gapPct": 0.37
+   },
+   {
+    "d": "2026-12-23",
+    "o": 251.32,
+    "h": 263.3,
+    "l": 251.27,
+    "c": 258.01,
+    "v": 69200,
+    "clsPos": 56,
+    "gapPct": 0.33
+   },
+   {
+    "d": "2026-12-24",
+    "o": 256.89,
+    "h": 258.01,
+    "l": 252.99,
+    "c": 254.98,
+    "v": 27600,
+    "clsPos": 40,
+    "gapPct": -0.43
+   }
+  ],
+  "png3m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/SLGL-3m.png",
+  "png6m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/SLGL-6m.png"
+ },
+ "market": {
+  "verdict": "green",
+  "ko": "🟢 10일선이 20일선 위, 둘 다 오르는 중 (넘은 지 0일째) — 사도 되지만 골라서",
+  "finraKo": "🟢 빚내서 산 주식(마진부채)이 1년 전보다 +12.1% — 정상 범위",
+  "finraLevel": "normal"
+ },
+ "nDeep": {
+  "nVerdict": "부분 충족",
+  "headline": "희귀 피부암 예방 신약 임상 3상 성공 — 매출 기여는 아직 0, 승인 대기 단계",
+  "researchedOn": "2026-12-02"
+ }
+}

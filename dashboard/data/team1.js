@@ -511,8 +511,355 @@ window.TEAM1_DATA = {
     "note": ""
   },
   "news": {
-    "llm": false,
-    "digest": [],
-    "note": "LLM 뉴스 리서치 미실행 — start breakout 으로 실행하세요"
+    "llm": true,
+    "date": "2026-12-26",
+    "team": 1,
+    "digest": [
+      {
+        "headline": "미국과 중국, 관세 휴전 6개월 연장",
+        "easy": "미국과 중국이 서로 관세를 더 올리지 않기로 한 휴전을 6개월 더 늘리기로 합의했다. 기한이 다가오자 양국이 연장에 합의한 것으로, 연장을 결정한 구체적 이유는 기사에 안 나왔다. 당장 관세가 더 오를 걱정이 6개월 뒤로 미뤄졌다는 뜻이다. 중국에서 물건을 만들거나 파는 기업의 비용 불확실성이 줄어든다.",
+        "whyMatters": "중국 생산·판매 비중이 큰 기술 하드웨어, 반도체, 소비재 유통 업종에 유리하다. 다만 6개월짜리 시한부 합의라 기한이 다가오면 같은 불확실성이 다시 돌아온다.",
+        "impact": "up",
+        "sources": [
+          {
+            "title": "US and China agree to extend trade truce by six months",
+            "publisher": "BBC Business",
+            "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+            "date": "2026-12-24",
+            "quote": "US and China agree to extend trade truce by six months",
+            "verified": "ok",
+            "httpStatus": 200
+          }
+        ]
+      },
+      {
+        "headline": "중국, 미국 반도체법에 세계 경제 혼란 경고",
+        "easy": "중국 정부가 미국의 새 반도체 관련 법을 두고 세계 경제에 혼란이 올 수 있다고 경고했다. 법의 어떤 조항이 문제인지, 중국이 어떤 조치를 검토하는지는 기사에 안 나왔다. 무역 휴전을 연장한 직후에 나온 경고라서, 반도체만은 따로 갈등이 이어진다는 신호로 읽힌다. 규제 대상이 넓어지면 중국 매출 비중이 큰 기업이 먼저 흔들린다.",
+        "whyMatters": "반도체와 반도체 장비 업종에는 부담이고, 특히 중국 매출 비중이 높은 기업일수록 불리하다. 반대로 미국 안에서 생산 설비를 늘리는 쪽에는 정책 자금이 몰릴 수 있다.",
+        "impact": "down",
+        "sources": [
+          {
+            "title": "China warns of global economic chaos over US chip law",
+            "publisher": "BBC Business",
+            "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+            "date": "2026-12-25",
+            "quote": "China warns of global economic chaos over US chip law",
+            "verified": "ok",
+            "httpStatus": 200
+          }
+        ]
+      },
+      {
+        "headline": "AI 해킹 급증에 보안주가 내년 최우선 투자처로 꼽혔다",
+        "easy": "AI 를 쓴 해킹이 늘면서 11월 기업당 주간 공격이 평균 2,332건으로 1년 전보다 16% 늘었다. 몸값을 요구하는 랜섬웨어 공격은 1,123건으로 역대 최다, 1년 전보다 54% 많았다. 공격 도구가 자동화돼 적은 인력으로도 많은 표적을 노릴 수 있게 된 것이 배경이다. 에어비앤비 초기 투자자 릭 하이츠먼은 이 때문에 사이버보안을 2027년 최우선 투자처로 꼽았다.",
+        "whyMatters": "보안 소프트웨어 업종에는 수요가 늘어나는 호재이고, 기사에서 인수 대상으로 거론된 Okta 같은 신원인증 업체가 그 안에 있다. 반대로 공격을 당하는 쪽인 유통·제조 업종에는 비용과 영업 중단 위험이 늘어난다.",
+        "impact": "up",
+        "sources": [
+          {
+            "title": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
+            "publisher": "CNBC Top News",
+            "url": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
+            "date": "2026-12-24",
+            "quote": "AI is not only going to empower people, but it's going to empower the bad guys also.",
+            "verified": "ok",
+            "httpStatus": 200
+          },
+          {
+            "title": "AI is accelerating cyberattacks. The playbook looks familiar",
+            "publisher": "CNBC Top News",
+            "url": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
+            "date": "2026-12-25",
+            "quote": "Check Point Software reported in its latest Cyber Threat Landscape update that organizations were hit by 2,332 weekly cyberattacks on average in November, up 16% from a year earlier.",
+            "verified": "ok",
+            "httpStatus": 200
+          }
+        ]
+      },
+      {
+        "headline": "구리값은 내리는데 광산 투자 부족은 커졌다",
+        "easy": "런던금속거래소 3개월물 구리가 12월 15일 톤당 약 11,500달러로, 9월 10일 장중 최고가보다 23% 낮아졌다. 그런데 공급 부족은 2028년부터 나타날 것으로 전망되고, 2050년까지 부족분을 메우려면 새 광산에 3,320억 달러 투자가 필요하다는 추정이 나왔다. 값이 떨어지면 광산 회사가 투자를 미루기 때문에 부족이 더 심해지는 구조다. 광산 회사들은 가격 하락에도 신규 프로젝트를 계속 밀고 나가고 있다.",
+        "whyMatters": "구리 가격이 내리는 동안은 광산·소재 업종의 이익에 불리하지만, 공급 부족 전망은 몇 년 뒤를 보는 자금에는 근거가 된다. 구리를 많이 쓰는 전력설비·전선·데이터센터 건설 업종에는 지금의 낮은 가격이 비용 측면에서 유리하다.",
+        "impact": "neutral",
+        "sources": [
+          {
+            "title": "Copper faces a $332 billion mining investment gap even as prices slide",
+            "publisher": "CNBC Top News",
+            "url": "https://www.cnbc.com/2026/12/25/copper-prices-supply-mining.html",
+            "date": "2026-12-25",
+            "quote": "BloombergNEF expects a supply deficit to emerge in 2028, estimating that $332 billion of investment in new mines would be needed to close the projected gap by 2050.",
+            "verified": "ok",
+            "httpStatus": 200
+          }
+        ]
+      },
+      {
+        "headline": "이더 48% 하락, 비트마인 보상 논란이 커졌다",
+        "easy": "올해 이더 가격이 48% 떨어지고 비트마인 주가도 약 51% 내렸다. 회사가 들고 있는 이더에는 평가손실이 약 110억 달러 쌓인 것으로 추정된다. 그런데도 톰 리가 1억 8,800만 달러 보상 패키지를 옹호하면서 논란이 됐다. 코인을 사 모아 주가를 떠받치는 회사 모델이 코인값이 내릴 때 얼마나 약한지 드러난 사례다.",
+        "whyMatters": "암호화폐 거래소·채굴주와 코인을 재무제표에 쌓아둔 회사들에 부담이고, 비트마인이 그 대표 사례다. 코인 관련주는 지금 시장 전체의 방향과 따로 움직이므로 주도 업종으로 보기 어렵다.",
+        "impact": "down",
+        "sources": [
+          {
+            "title": "Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses",
+            "publisher": "CNBC Top News",
+            "url": "https://www.cnbc.com/2026/12/23/tom-lee-bitmine-pay-package.html",
+            "date": "2026-12-24",
+            "quote": "Bitmine is down about 51% this year, while ether has fallen 48%.",
+            "verified": "ok",
+            "httpStatus": 200
+          }
+        ]
+      },
+      {
+        "headline": "네덜란드가 메타 스마트안경 판매를 금지했다",
+        "easy": "네덜란드에서 Meta 의 스마트안경 판매가 금지됐다. 금지 사유와 적용 범위는 기사에 안 나왔다. 카메라가 달린 안경이 개인정보 보호 규제에 걸리는 흐름으로 보이며, 유럽의 다른 나라로 번지는지가 관건이다. 신제품으로 매출을 늘리려던 계획에는 걸림돌이다.",
+        "whyMatters": "Meta 와 스마트안경 부품을 대는 기술 하드웨어 업종에 불리하다. 규제가 유럽 전체로 넓어지면 웨어러블 기기를 밀고 있는 기업 전반의 판매 계획이 늦춰진다.",
+        "impact": "down",
+        "sources": [
+          {
+            "title": "Sale of Meta smart glasses banned in Netherlands",
+            "publisher": "BBC Business",
+            "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+            "date": "2026-12-24",
+            "quote": "Sale of Meta smart glasses banned in Netherlands",
+            "verified": "ok",
+            "httpStatus": 200
+          }
+        ]
+      }
+    ],
+    "marketNarrative": "지금은 사도 되지만 종목을 골라서 사야 하는 자리다. 나스닥100 지수를 따라가는 QQQ 가 680.84 에 마감하며 10일선이 20일선 위로 올라섰고 두 선 모두 오르는 중인데, 올라선 지 하루도 안 된 갓 켜진 신호다. 오늘 뉴스는 방향이 엇갈린다 — 미중 관세 휴전 연장은 위험을 줄였지만 중국의 반도체법 경고는 시장을 끌고 가는 반도체 쪽에 그대로 남아 있다. 빚을 내서 주식을 산 금액이 1년 전보다 12.1% 늘어난 것은 아직 정상 범위지만, 신호가 막 켜진 구간에서는 되돌림이 자주 나오니 한 번에 다 사지 않는 편이 낫다. 이번 주에는 10일선이 20일선 위를 유지하는지, 그리고 기술·산업재에 몰린 주도 종목들이 거래량을 동반해 신고가를 내는지를 보면 된다.",
+    "keyRisks": [
+      "휴전은 6개월짜리다: 미중 관세 합의가 기한부라서, 기한이 다가오면 지금 사라진 불확실성이 그대로 돌아온다.",
+      "반도체 갈등은 안 끝났다: 중국이 미국 반도체법을 두고 경고한 만큼, 맞대응이 나오면 지수를 끌고 가는 반도체 업종이 먼저 흔들린다.",
+      "신호가 막 켜졌다: 10일선이 20일선을 넘은 지 얼마 안 된 구간은 다시 아래로 뒤집히는 일이 잦아, 한 번에 많이 사면 바로 손실 구간에 들어간다.",
+      "연말 거래가 얇다: 참여자가 적어 작은 주문에도 가격이 크게 움직이고, 돌파가 진짜인지 가짜인지 구분하기 어렵다."
+    ],
+    "easySummary": [
+      "미국과 중국이 관세 휴전을 6개월 연장했지만, 중국은 미국 반도체법에 세계 경제 혼란을 경고했다.",
+      "AI 해킹이 늘며 11월 기업당 주간 공격이 2,332건으로 1년 전보다 16% 증가해, 보안 업종이 내년 최우선 투자처로 거론됐다.",
+      "QQQ 는 10일선이 20일선 위로 올라선 초입이라 사도 되지만, 종목을 골라 나눠 사는 구간이다."
+    ],
+    "candidateCount": 22,
+    "verified": {
+      "checked": 163,
+      "ok": 187,
+      "unverified": 94,
+      "dead": 0,
+      "stripped": 16,
+      "removed": [],
+      "numberCut": 32,
+      "numberCuts": [
+        {
+          "sentence": "주가수익비율(PER)이 47배로 높고 현재가는 52주 고점(296달러)보다 약 19% 낮다.",
+          "missing": [
+            "19"
+          ]
+        },
+        {
+          "sentence": "3분기 매출(-10.4%)과 영업이익(-30.7%)이 1년 전보다 줄었고, 증권사 목표주가 평균도 11월 초 11.65% 낮아져 103.49달러가 됐다.",
+          "missing": [
+            "10.4",
+            "30.7"
+          ]
+        },
+        {
+          "sentence": "분기 매출은 2.1억 달러로 1년 전보다 55% 늘었다.",
+          "missing": [
+            "2.1억 달러",
+            "55"
+          ]
+        },
+        {
+          "sentence": "영업이익률은 -106%이고, 직전 분기(6월)는 영업손실이 4.77억 달러였다.",
+          "missing": [
+            "4.77억 달러"
+          ]
+        },
+        {
+          "sentence": "신한투자증권은 2027년 매출 예상(2GW 판매 가정)이 보수적이라며 시장 예상치가 계속 오를 것으로 본다.",
+          "missing": [
+            "2"
+          ]
+        },
+        {
+          "sentence": "매출은 36.6억 달러로 1년 전보다 168% 늘었고 영업이익도 2.07억 달러 흑자로 돌아섰다.",
+          "missing": [
+            "2.07억 달러"
+          ]
+        },
+        {
+          "sentence": "앞선 두 분기도 각각 62%, 42% 증가해 성장 속도가 빨라지고 있다.",
+          "missing": [
+            "62",
+            "42"
+          ]
+        },
+        {
+          "sentence": "같은 날 8-K에 중요 계약 체결이 공시됐다.",
+          "missing": [
+            "8"
+          ]
+        },
+        {
+          "sentence": "주가(252.48달러)가 인수가 267.35달러보다 낮다.",
+          "missing": [
+            "252.48"
+          ]
+        },
+        {
+          "sentence": "10월 분기 영업이익률은 1.3%에 그쳐 수익성 회복이 아직 초기 단계다.",
+          "missing": [
+            "1.3"
+          ]
+        },
+        {
+          "sentence": "매출 증가세가 이전 분기(약 11%)보다 빨라졌다.",
+          "missing": [
+            "11"
+          ]
+        },
+        {
+          "sentence": "올해 조정 순이익 전망을 2억8천만~2억8천5백만 달러로 올렸다.",
+          "missing": [
+            "2억8",
+            "2억8",
+            "5"
+          ]
+        },
+        {
+          "sentence": "회사가 올해 조정 순이익 전망을 2억8천만~2억8천5백만 달러로 올렸다.",
+          "missing": [
+            "2억8",
+            "2억8",
+            "5"
+          ]
+        },
+        {
+          "sentence": "12월 10일 AC Immune의 NLRP3 억제제를 최대 8.18억 달러 규모로 들여오는 계약이 알려지며 주가가 올랐다고 보도됐다.",
+          "missing": [
+            "3 억"
+          ]
+        },
+        {
+          "sentence": "직전 분기 순이익 증가율 39.4%에서 크게 꺾였다.",
+          "missing": [
+            "39.4"
+          ]
+        },
+        {
+          "sentence": "매출총이익률이 40.9%로 1년 전보다 0.4%포인트 낮아졌다.",
+          "missing": [
+            "0.4"
+          ]
+        },
+        {
+          "sentence": "회사는 2027년 1월 끝나는 올해 매출 전망을 29억 4,200만~29억 4,900만 달러로, 조정 주당순이익을 4.63~4.67달러로 올렸다.",
+          "missing": [
+            "4,200만"
+          ]
+        },
+        {
+          "sentence": "내년에 이 효과가 사라지면 주당순이익이 0.15~0.16달러 줄어든다.",
+          "missing": [
+            "0.15",
+            "0.16"
+          ]
+        },
+        {
+          "sentence": "상장주식이 327만 주뿐이라 비중이 작지 않다.",
+          "missing": [
+            "327만"
+          ]
+        },
+        {
+          "sentence": "아마존이 제네락에 투자할 권리를 얻었고 주가가 40% 넘게 올랐다(2026-09-16).",
+          "missing": [
+            "09",
+            "16"
+          ]
+        },
+        {
+          "sentence": "CEO가 데이터센터 전력 공급과 시장 규모를 CNBC에서 설명했다(2026-10-09).",
+          "missing": [
+            "10",
+            "09"
+          ]
+        },
+        {
+          "sentence": "데이터센터 투자가 다년간 성장 국면을 열 수 있는지를 다룬 분석 기사가 나왔다(2026-11-27).",
+          "missing": [
+            "11",
+            "27"
+          ]
+        },
+        {
+          "sentence": "주가가 200일 평균선 위로 올라섰다(2026-11-30).",
+          "missing": [
+            "11",
+            "30"
+          ]
+        },
+        {
+          "sentence": "장기 모멘텀 상위 종목으로 소개됐다(2026-12-11).",
+          "missing": [
+            "12",
+            "11"
+          ]
+        },
+        {
+          "sentence": "6월 분기 10.6%, 3월 분기 12.4% 증가.",
+          "missing": [
+            "10.6",
+            "12.4"
+          ]
+        },
+        {
+          "sentence": "주가가 6월 25일 고점 296.44달러보다 19.19% 낮아 윗물량 부담이 남아 있다.",
+          "missing": [
+            "19.19"
+          ]
+        },
+        {
+          "sentence": "1년 기준 주가가 27.6% 내려 있고 6월 고점 대비 -45.8%라 위쪽 매물 부담이 크다.",
+          "missing": [
+            "45.8"
+          ]
+        },
+        {
+          "sentence": "3분기 매출 36.6억 달러로 예상치를 9.7% 상회했고 2027년 매출 가이던스도 시장 예상치를 웃돌아 시간 외 주가가 9.5% 올랐다.",
+          "missing": [
+            "9.5"
+          ]
+        },
+        {
+          "sentence": "매출·이익이 3개 분기 연속 전년보다 감소했다.",
+          "missing": [
+            "3"
+          ]
+        },
+        {
+          "sentence": "12월 10일 AC Immune의 NLRP3 억제제 라이선스 계약(최대 8.18억 달러)을 맺고 주가가 올랐다.",
+          "missing": [
+            "3 억"
+          ]
+        },
+        {
+          "sentence": "회사가 2026년 3분기 재무 실적을 발표했다(8-K).",
+          "missing": [
+            "8"
+          ]
+        },
+        {
+          "sentence": "영업이익은 3분기 5,883만 달러로 17.7% 늘었으나 순이익은 6.6% 감소했다.",
+          "missing": [
+            "5,883만 달러",
+            "17.7",
+            "6.6"
+          ]
+        }
+      ]
+    },
+    "reusedFrom": null,
+    "researchedOn": "2026-12-26"
   }
 };

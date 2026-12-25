@@ -1,1 +1,13 @@
-{"date":"2026-12-23","team":4,"items":[{"ticker":"ELF","category":6,"claims":[{"id":"c1","statement":"근거 없음","evidence_level":"no_source","sources":[]}],"company":"e.l.f. Beauty는 엘프·웰라·롬 등 저가 화장품과 스킨케어 브랜드를 만들어 소매점과 온라인으로 팔아 돈을 법니다.","volumeExplanation":"뚜렷한 뉴스 없이 거래량만 늘었다.","confidence":"medium","factcheck":{"verdict":"pass","removed":[],"reason":""},"categoryName":"암묵적(뉴스 없는 이상거래량)","isHighlight":false}],"summary":{"highlights":[],"sectorSignal":"오늘은 실적 호재나 산업 기술 돌파로 분류된 종목이 없어 업종 쏠림을 말할 수 없습니다.","caution":"오늘 후보 ELF는 뉴스 없이 거래량만 튄 종목(암묵적 분류)이고 근거 자료도 \"근거 없음\"이라, 호재로 믿을 수 없습니다. 이유를 확인하기 전에는 호재로 보지 마세요."},"byCategory":{"6":1},"failed":[],"coverage":{"done":1,"total":1,"cap":1,"failed":0}}
+{
+ "date": "2026-12-26",
+ "team": 4,
+ "items": [],
+ "failed": [],
+ "coverage": {
+  "done": 0,
+  "total": 0,
+  "failed": 0,
+  "pending": 0
+ },
+ "note": "거래량 급증 후보 0종목"
+}

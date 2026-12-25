@@ -1,0 +1,402 @@
+{
+ "key": "Energy|Oil & Gas Refining & Marketing",
+ "sector": "Energy",
+ "industry": "Oil & Gas Refining & Marketing",
+ "industryKo": "정유·석유제품 판매",
+ "frank": 5,
+ "frank25dChg": 3,
+ "finalWrs": 0.2747,
+ "count": 8,
+ "winRatePct": 100,
+ "members": [
+  {
+   "ticker": "PSX",
+   "rs1": -0.005007198494898155,
+   "rs3": 0.07334094903104241,
+   "rs6": 0.46602560632275253,
+   "rnk1": 26.19,
+   "rnk3": 53.79,
+   "rnk6": 4.46,
+   "ret1d": 0.42,
+   "high52": 84.87,
+   "dollarVolM": 208.9,
+   "marketCap": "98.03B",
+   "name": "필립스 66"
+  },
+  {
+   "ticker": "VLO",
+   "rs1": 0.05576786848327456,
+   "rs3": 0.024511462124411888,
+   "rs6": 0.4209686914191608,
+   "rnk1": 12.04,
+   "rnk3": 62.44,
+   "rnk6": 5.64,
+   "ret1d": -0.48,
+   "high52": 79.49,
+   "dollarVolM": 549.4,
+   "marketCap": "101.99B",
+   "name": "발레로 에너지"
+  },
+  {
+   "ticker": "MPC",
+   "rs1": -0.018489997792693953,
+   "rs3": 0.006587680223680004,
+   "rs6": 0.4199921574945985,
+   "rnk1": 29.8,
+   "rnk3": 67.58,
+   "rnk6": 5.73,
+   "ret1d": 0.39,
+   "high52": 74.33,
+   "dollarVolM": 211.2,
+   "marketCap": "99.99B",
+   "name": "매러선 페트롤리엄"
+  },
+  {
+   "ticker": "PBF",
+   "rs1": 0.005611077941534204,
+   "rs3": -0.12665947698000296,
+   "rs6": 0.3053175089633411,
+   "rnk1": 21.51,
+   "rnk3": 86.52,
+   "rnk6": 10.96,
+   "ret1d": -1.47,
+   "high52": 66.2,
+   "dollarVolM": 52.3,
+   "marketCap": "7.54B",
+   "name": "PBF 에너지"
+  },
+  {
+   "ticker": "DINO",
+   "rs1": -0.046721904622345406,
+   "rs3": -0.09527971559231095,
+   "rs6": 0.24492358713893403,
+   "rnk1": 40.08,
+   "rnk3": 83.9,
+   "rnk6": 16.73,
+   "ret1d": 0.1,
+   "high52": 68.58,
+   "dollarVolM": 39.5,
+   "marketCap": "14.97B",
+   "name": "HF 싱클레어"
+  },
+  {
+   "ticker": "DK",
+   "rs1": -0.005322570103971913,
+   "rs3": -0.1252187445323094,
+   "rs6": 0.1285424441658655,
+   "rnk1": 26.28,
+   "rnk3": 86.43,
+   "rnk6": 29.8,
+   "ret1d": -0.95,
+   "high52": 69.12,
+   "dollarVolM": 27.8,
+   "marketCap": "3.46B",
+   "name": "델렉 유에스 홀딩스"
+  },
+  {
+   "ticker": "PARR",
+   "rs1": 0.00899786975457574,
+   "rs3": -0.12949340533001125,
+   "rs6": 0.0900151797460211,
+   "rnk1": 20.69,
+   "rnk3": 87.06,
+   "rnk6": 35.12,
+   "ret1d": 0.56,
+   "high52": 71.28,
+   "dollarVolM": 18.8,
+   "marketCap": "3.25B",
+   "name": "파 퍼시픽 홀딩스"
+  },
+  {
+   "ticker": "SUN",
+   "rs1": -0.004832998389790427,
+   "rs3": 0.01203550848365477,
+   "rs6": 0.040222395630811286,
+   "rnk1": 26.1,
+   "rnk3": 65.96,
+   "rnk6": 43.96,
+   "ret1d": 0.89,
+   "high52": 84.84,
+   "dollarVolM": 6.6,
+   "marketCap": "12.62B",
+   "name": "수노코"
+  }
+ ],
+ "evidence": {
+  "PSX": {
+   "cnbc": [
+    {
+     "title": "The biggest money-making energy trade looks over. What to buy instead",
+     "url": "https://www.cnbc.com/2026/11/23/refinery-stocks-crack-spreads.html",
+     "date": "2026-11-23",
+     "publisher": "CNBC",
+     "kind": "article"
+    },
+    {
+     "title": "Stocks were up this week. Here are the names that are now overbought",
+     "url": "https://www.cnbc.com/2026/10/10/stocks-were-up-this-week-here-are-the-names-that-are-now-overbought.html",
+     "date": "2026-10-10",
+     "publisher": "CNBC",
+     "kind": "article"
+    },
+    {
+     "title": "What's next for oil refiners after an unprecedented run to all-time highs",
+     "url": "https://www.cnbc.com/2026/09/14/whats-next-for-oil-refiners-after-an-unprecedented-run-to-all-time-highs.html",
+     "date": "2026-09-14",
+     "publisher": "CNBC",
+     "kind": "article"
+    },
+    {
+     "title": "Trump’s energy holdings have surged as the Iran war moved oil markets",
+     "url": "https://www.cnbc.com/2026/09/09/trump-oil-gas-holdings-iran-war.html",
+     "date": "2026-09-09",
+     "publisher": "CNBC",
+     "kind": "article"
+    },
+    {
+     "title": "Final Trade: TTMI, ANT, COF, PSX",
+     "url": "https://www.cnbc.com/video/2026/12/16/final-trade-ttmi-ant-cof-psx.html",
+     "date": "2026-12-16",
+     "publisher": "CNBC",
+     "kind": "video"
+    },
+    {
+     "title": "Calls of the day: Amgen, United Rentals and Phillips 66",
+     "url": "https://www.cnbc.com/video/2026/12/02/calls-of-the-day-amgen-united-rentals-and-phillips-66.html",
+     "date": "2026-12-02",
+     "publisher": "CNBC",
+     "kind": "video"
+    }
+   ],
+   "reports": [],
+   "news": [
+    {
+     "title": "Phillips 66 (PSX) Outperforms Broader Market: What You Need to Know",
+     "url": "https://www.nasdaq.com/articles/phillips-66-psx-outperforms-broader-market-what-you-need-know",
+     "date": "2026-12-16",
+     "publisher": "Zacks"
+    }
+   ]
+  },
+  "VLO": {
+   "cnbc": [
+    {
+     "title": "Stocks were up this week. Here are the names that are now overbought",
+     "url": "https://www.cnbc.com/2026/10/10/stocks-were-up-this-week-here-are-the-names-that-are-now-overbought.html",
+     "date": "2026-10-10",
+     "publisher": "CNBC",
+     "kind": "article"
+    },
+    {
+     "title": "Josh Brown takes a look at winners and losers on his Best Stocks list as Q4 begins",
+     "url": "https://www.cnbc.com/2026/10/05/josh-brown-takes-a-look-at-winners-and-losers-on-his-best-stocks-list-as-q4-begins.html",
+     "date": "2026-10-05",
+     "publisher": "CNBC",
+     "kind": "article"
+    },
+    {
+     "title": "What's next for oil refiners after an unprecedented run to all-time highs",
+     "url": "https://www.cnbc.com/2026/09/14/whats-next-for-oil-refiners-after-an-unprecedented-run-to-all-time-highs.html",
+     "date": "2026-09-14",
+     "publisher": "CNBC",
+     "kind": "article"
+    },
+    {
+     "title": "Final Trades: Amazon, Meta, Valero Energy and Roundhill Memory ETF",
+     "url": "https://www.cnbc.com/video/2026/11/30/final-trades-amazon-meta-valero-energy-roundhill-memory-etf.html",
+     "date": "2026-11-30",
+     "publisher": "CNBC",
+     "kind": "video"
+    },
+    {
+     "title": "Tuesday, November 10, 2026: Cramer explains the real reason why this tech stock is in free fall",
+     "url": "https://www.cnbc.com/investingclub/video/2026/11/10/tuesday-november-10-2026-cramer-explains-the-real-reason-why-this-tech-stock-is-in-free-fall.html",
+     "date": "2026-11-10",
+     "publisher": "CNBC",
+     "kind": "video"
+    },
+    {
+     "title": "Lightning Round: I like Cloudflare more than Akamai, says Jim Cramer",
+     "url": "https://www.cnbc.com/video/2026/11/09/lightning-round-i-like-cloudflare-more-than-akamai-says-jim-cramer.html",
+     "date": "2026-11-09",
+     "publisher": "CNBC",
+     "kind": "video"
+    }
+   ],
+   "reports": [
+    {
+     "title": "[발레로 에너지 (NYS:VLO)] 한 단계 높아진 정제마진",
+     "broker": "신한투자증권",
+     "analyst": "이진명, 김명주",
+     "date": "2026-10-26",
+     "summary": "- 중동·러시아의 제품 공급 정상화 지연과 낮은 제품 재고로 글로벌 정유 산 업의 타이트한 수급은 3분기에도 재확인. 수요 둔화 우려에도 제한적인 신 규 증설과 재고 재축적 수요가 정제마진 하단을 지지할 전망- 3분기 매출액은 461억달러(+4%, 이하 QoQ), 영업이익은 91억달러 (+75%) 기록. 조정 EPS(주당순이익)는 23.96달러(+91%)로 2분기 연속 사상 최대를 경신하며 시장 기대치 상회. 사업부별 영업이익은 정유 88억 달러(+96%), 재생 디젤 3.5억달러(-51%), 에탄올 2.7억달러(-14%) 시현- 중동·러시아 공급 차질로 걸프만 디젤 마진 상승(+66%)과 중질유 할인폭 이 확대되며 실적 급증. 정유 사업 정제마진은 39.2달러/배럴(+66%)로 상 승. 4분기에도 높은 가동 수준과 베네수엘라산 처리 사상 최대 등 중질유 경쟁력과 St. Charles FCC 효과로 높은 수익성 지속될 것으로 판단",
+     "url": "https://rreport.einfomax.co.kr/report/eqmgmxlmmzkzimigcgxeggx.pdf",
+     "via": "연합인포맥스"
+    }
+   ],
+   "news": [
+    {
+     "title": "Interesting VLO Put And Call Options For February 2027",
+     "url": "https://www.nasdaq.com/articles/interesting-vlo-put-and-call-options-february-2027",
+     "date": "2026-12-24",
+     "publisher": "BNK Invest"
+    },
+    {
+     "title": "Why the Market Dipped But Valero Energy (VLO) Gained Today",
+     "url": "https://www.nasdaq.com/articles/why-market-dipped-valero-energy-vlo-gained-today",
+     "date": "2026-12-22",
+     "publisher": "Zacks"
+    }
+   ]
+  },
+  "MPC": {
+   "cnbc": [
+    {
+     "title": "Sullivan: What the 2026 midterms could mean for energy investors",
+     "url": "https://www.cnbc.com/2026/11/03/2026-midterms-energy-investors.html",
+     "date": "2026-11-03",
+     "publisher": "CNBC",
+     "kind": "article"
+    },
+    {
+     "title": "Big Oil earnings are set to surge. Why investors may want to be cautious",
+     "url": "https://www.cnbc.com/2026/10/29/big-oil-earnings-are-set-to-surge-why-investors-may-want-to-be-cautious.html",
+     "date": "2026-10-29",
+     "publisher": "CNBC",
+     "kind": "article"
+    },
+    {
+     "title": "The energy sector is taking the bull market lead from tech",
+     "url": "https://www.cnbc.com/2026/10/14/todd-gordon-marathon-petroleum.html",
+     "date": "2026-10-14",
+     "publisher": "CNBC",
+     "kind": "article"
+    },
+    {
+     "title": "Stocks were up this week. Here are the names that are now overbought",
+     "url": "https://www.cnbc.com/2026/10/10/stocks-were-up-this-week-here-are-the-names-that-are-now-overbought.html",
+     "date": "2026-10-10",
+     "publisher": "CNBC",
+     "kind": "article"
+    },
+    {
+     "title": "The S&P 500 just logged a losing week. These stocks could be due for a bounce",
+     "url": "https://www.cnbc.com/2026/09/19/the-sp-500-just-logged-another-losing-week-these-stocks-could-be-due-for-a-bounce.html",
+     "date": "2026-09-19",
+     "publisher": "CNBC",
+     "kind": "article"
+    },
+    {
+     "title": "What's next for oil refiners after an unprecedented run to all-time highs",
+     "url": "https://www.cnbc.com/2026/09/14/whats-next-for-oil-refiners-after-an-unprecedented-run-to-all-time-highs.html",
+     "date": "2026-09-14",
+     "publisher": "CNBC",
+     "kind": "article"
+    }
+   ],
+   "reports": [],
+   "news": [
+    {
+     "title": "Marathon Petroleum (MPC) Advances While Market Declines: Some Information for Investors",
+     "url": "https://www.nasdaq.com/articles/marathon-petroleum-mpc-advances-while-market-declines-some-information-investors",
+     "date": "2026-12-22",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Marathon Petroleum (MPC) Declines More Than Market: Some Information for Investors",
+     "url": "https://www.nasdaq.com/articles/marathon-petroleum-mpc-declines-more-market-some-information-investors",
+     "date": "2026-12-15",
+     "publisher": "Zacks"
+    }
+   ]
+  },
+  "PBF": {
+   "cnbc": [],
+   "reports": [],
+   "news": [
+    {
+     "title": "PBF Energy (PBF) Loses 25.4% in 4 Weeks, Here's Why a Trend Reversal May be Around the Corner",
+     "url": "https://www.nasdaq.com/articles/pbf-energy-pbf-loses-254-4-weeks-heres-why-trend-reversal-may-be-around-corner",
+     "date": "2026-11-27",
+     "publisher": "Zacks"
+    }
+   ]
+  },
+  "DINO": {
+   "cnbc": [
+    {
+     "title": "Buy these cheap dividend-paying energy stocks, Goldman Sachs says",
+     "url": "https://www.cnbc.com/2026/09/03/buy-these-cheap-dividend-paying-energy-stocks-goldman-sachs-says.html",
+     "date": "2026-09-03",
+     "publisher": "CNBC",
+     "kind": "article"
+    }
+   ],
+   "reports": [],
+   "news": [
+    {
+     "title": "Tight Product Markets & Crude Discounts Support DINO's Prospects",
+     "url": "https://www.nasdaq.com/articles/tight-product-markets-crude-discounts-support-dinos-prospects",
+     "date": "2026-12-22",
+     "publisher": "Zacks"
+    }
+   ]
+  },
+  "DK": {
+   "cnbc": [],
+   "reports": [],
+   "news": [
+    {
+     "title": "Delek US Holdings (DK) Shares Cross Below 200 DMA",
+     "url": "https://www.nasdaq.com/articles/delek-us-holdings-dk-shares-cross-below-200-dma",
+     "date": "2026-11-24",
+     "publisher": "BNK Invest"
+    }
+   ]
+  },
+  "PARR": {
+   "cnbc": [],
+   "reports": [],
+   "news": [
+    {
+     "title": "Are Investors Undervaluing Par Pacific (PARR) Right Now?",
+     "url": "https://www.nasdaq.com/articles/are-investors-undervaluing-par-pacific-parr-right-now",
+     "date": "2026-11-26",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Par Petroleum (PARR) Loses 19.2% in 4 Weeks, Here's Why a Trend Reversal May be Around the Corner",
+     "url": "https://www.nasdaq.com/articles/par-petroleum-parr-loses-192-4-weeks-heres-why-trend-reversal-may-be-around-corner",
+     "date": "2026-11-26",
+     "publisher": "Zacks"
+    }
+   ]
+  },
+  "SUN": {
+   "cnbc": [
+    {
+     "title": "Sunoco chairman Ray Washburne: Pretty optimistic about where the economy is and where it's going",
+     "url": "https://www.cnbc.com/video/2026/11/25/sunoco-chairman-ray-washburne-pretty-optimistic-about-where-the-economy-is-and-where-its-going.html",
+     "date": "2026-11-25",
+     "publisher": "CNBC",
+     "kind": "video"
+    }
+   ],
+   "reports": [],
+   "news": []
+  }
+ },
+ "industryReports": [
+  {
+   "title": "[발레로 에너지 (NYS:VLO)] 한 단계 높아진 정제마진",
+   "broker": "신한투자증권",
+   "analyst": "이진명, 김명주",
+   "date": "2026-10-26",
+   "summary": "- 중동·러시아의 제품 공급 정상화 지연과 낮은 제품 재고로 글로벌 정유 산 업의 타이트한 수급은 3분기에도 재확인. 수요 둔화 우려에도 제한적인 신 규 증설과 재고 재축적 수요가 정제마진 하단을 지지할 전망- 3분기 매출액은 461억달러(+4%, 이하 QoQ), 영업이익은 91억달러 (+75%) 기록. 조정 EPS(주당순이익)는 23.96달러(+91%)로 2분기 연속 사상 최대를 경신하며 시장 기대치 상회. 사업부별 영업이익은 정유 88억 달러(+96%), 재생 디젤 3.5억달러(-51%), 에탄올 2.7억달러(-14%) 시현- 중동·러시아 공급 차질로 걸프만 디젤 마진 상승(+66%)과 중질유 할인폭 이 확대되며 실적 급증. 정유 사업 정제마진은 39.2달러/배럴(+66%)로 상 승. 4분기에도 높은 가동 수준과 베네수엘라산 처리 사상 최대 등 중질유 경쟁력과 St. Charles FCC 효과로 높은 수익성 지속될 것으로 판단",
+   "url": "https://rreport.einfomax.co.kr/report/eqmgmxlmmzkzimigcgxeggx.pdf",
+   "via": "연합인포맥스",
+   "keyword": "정제마진"
+  }
+ ],
+ "note": "members 는 이 업종 전 종목(6개월 RS 상위 순, rnk = 전체 종목 중 상위 몇 %). evidence 는 그중 상위 12종목의 기사·리포트. 리포트 url 은 연합인포맥스 PDF."
+}

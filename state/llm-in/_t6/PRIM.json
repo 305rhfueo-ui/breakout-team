@@ -1,0 +1,720 @@
+{
+ "ticker": "PRIM",
+ "date": "2026-12-26",
+ "session": "2026-12-24",
+ "source": "list",
+ "plan": {
+  "ticker": "PRIM",
+  "name": "프리모리스 서비시스",
+  "sector": "Industrials",
+  "industry": "Engineering & Construction",
+  "price": 75.56,
+  "grade": "B",
+  "state": "pre",
+  "pivot": 84.45,
+  "stop": 80.42,
+  "distToPivotPct": -10.53,
+  "distToPivotAdr": -1.98,
+  "riskPerSharePct": 4.77,
+  "adrPct": 5.33,
+  "extensionAdr": 1.38,
+  "breakDate": null,
+  "metrics": {
+   "baseBars": 36,
+   "baseWeeks": 7.2,
+   "depthPct": 38.8,
+   "priorMovePct": 35.3,
+   "higherLows": 1,
+   "contraction": 0.74,
+   "closeRange10Adr": 3,
+   "surf10": 1.38,
+   "surf20": 1.96,
+   "slope20": 6.77,
+   "baseLow": 51.7,
+   "lastSwingLow": 61.77
+  },
+  "reasons": [
+   "선행 상승 +35%",
+   "베이스 7.2주",
+   "✗ 깊이 38.8%",
+   "저점 상승 1회",
+   "진폭 0.74배 · 10일 종가폭 3 ADR",
+   "10일선 +1.4 ADR · 20일선 +2 ADR",
+   "20일선 기울기 +6.77%"
+  ],
+  "earnings": null
+ },
+ "site": {
+  "rs": {
+   "m1": {
+    "v": 0.27849156085097343,
+    "pct": 98.42200180342651
+   },
+   "m3": {
+    "v": 0.09200982179459545,
+    "pct": 50.270513976555456
+   },
+   "m6": {
+    "v": -0.09263460647819319,
+    "pct": 27.27682596934175
+   }
+  },
+  "ret1m": 35.44,
+  "ret3m": 1.4,
+  "ret6m": -13.03,
+  "marketCap": "3.83B",
+  "volx": 0.37,
+  "volSurgeWk": 0.28,
+  "high52": 36.84,
+  "newHigh52": false,
+  "adr": 5.33,
+  "div50": 11.32,
+  "div200": -22.35,
+  "targetStatus": false,
+  "saleCy": -7.34,
+  "saleNy": 13.8,
+  "epsCy": -60.36,
+  "epsNy": 139.62,
+  "cyTrend": -0.03,
+  "nyTrend": 0.41,
+  "est": {
+   "cyCur": 2.2279,
+   "cy30": 2.22857,
+   "nyCur": 5.33849,
+   "ny30": 5.31656
+  },
+  "fs": {
+   "sale": [
+    -10.71,
+    -5.35,
+    6.68
+   ],
+   "ni": [
+    -128.71,
+    -60.63,
+    -4.07
+   ],
+   "opm": [
+    -1.59,
+    1.56,
+    4.17
+   ],
+   "updated": "2026-09-07 06:05:35"
+  },
+  "qualifiedBy": [],
+  "top2Since": {
+   "m1": "2026-12-24",
+   "m3": null,
+   "m6": null
+  },
+  "top2Streak": {
+   "m1": 1,
+   "m3": 0,
+   "m6": 0
+  }
+ },
+ "eye": null,
+ "detail": {
+  "fetchedAt": "2026-12-26",
+  "nameKo": "프리모리스 서비시스",
+  "nameEn": "PRIMORIS SERVICES CORPORATION",
+  "financials": {
+   "profitLabel": "영업이익",
+   "marginLabel": "영업이익률",
+   "unit": "USD",
+   "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001361538&type=10-Q",
+   "quarters": [
+    {
+     "periodEnd": "2026-09-30",
+     "derived": false,
+     "revenue": 1952400000,
+     "profit": 94900000,
+     "netIncome": 51300000,
+     "margin": 4.9,
+     "yoy": {
+      "revenue": -10.4,
+      "profit": -30.7,
+      "netIncome": -45.8,
+      "priorEnd": "2025-09-30"
+     }
+    },
+    {
+     "periodEnd": "2026-06-30",
+     "derived": false,
+     "revenue": 1688200000,
+     "profit": -26800000,
+     "netIncome": -24200000,
+     "margin": -1.6,
+     "yoy": {
+      "revenue": -10.7,
+      "profit": -121.2,
+      "netIncome": -128.7,
+      "priorEnd": "2025-06-30"
+     }
+    },
+    {
+     "periodEnd": "2026-03-31",
+     "derived": false,
+     "revenue": 1559900000,
+     "profit": 24400000,
+     "netIncome": 17400000,
+     "margin": 1.6,
+     "yoy": {
+      "revenue": -5.4,
+      "profit": -65.3,
+      "netIncome": -60.6,
+      "priorEnd": "2025-03-31"
+     }
+    },
+    {
+     "periodEnd": "2025-12-31",
+     "derived": false,
+     "revenue": 1857700000,
+     "profit": 77500000,
+     "netIncome": 51800000,
+     "margin": 4.2,
+     "yoy": {
+      "revenue": 6.7,
+      "profit": -11.5,
+      "netIncome": -4.1,
+      "priorEnd": "2024-12-31"
+     }
+    }
+   ]
+  },
+  "news": {
+   "items": [
+    {
+     "title": "MasTec vs. Primoris: Which Infrastructure Stock Has the Edge in 2027?",
+     "url": "https://www.nasdaq.com/articles/mastec-vs-primoris-which-infrastructure-stock-has-edge-2027",
+     "date": "2026-12-24",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Quanta vs. Primoris: Which Infrastructure Stock Is the Better Buy?",
+     "url": "https://www.nasdaq.com/articles/quanta-vs-primoris-which-infrastructure-stock-better-buy",
+     "date": "2026-11-19",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Primoris Services Consensus Price Target Decreased by 11.65% to $103.49",
+     "url": "https://www.nasdaq.com/articles/primoris-services-consensus-price-target-decreased-1165-10349",
+     "date": "2026-11-10",
+     "publisher": "Fintel"
+    },
+    {
+     "title": "Primoris Services Q3 Earnings Call Highlights",
+     "url": "https://www.nasdaq.com/articles/primoris-services-q3-earnings-call-highlights",
+     "date": "2026-11-08",
+     "publisher": "MarketBeat"
+    },
+    {
+     "title": "Primoris Services (PRIM) Q3 2026 Earnings Call Transcript",
+     "url": "https://www.nasdaq.com/articles/primoris-services-prim-q3-2026-earnings-call-transcript",
+     "date": "2026-11-04",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "Primoris Services Corporation Q3 Profit Drops",
+     "url": "https://www.nasdaq.com/articles/primoris-services-corporation-q3-profit-drops",
+     "date": "2026-11-04",
+     "publisher": "RTTNews"
+    },
+    {
+     "title": "Primoris Services (PRIM) Q3 Earnings Surpass Estimates",
+     "url": "https://www.nasdaq.com/articles/primoris-services-prim-q3-earnings-surpass-estimates",
+     "date": "2026-11-03",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Primoris Services (PRIM) Reports Q3 Earnings: What Key Metrics Have to Say",
+     "url": "https://www.nasdaq.com/articles/primoris-services-prim-reports-q3-earnings-what-key-metrics-have-say",
+     "date": "2026-11-03",
+     "publisher": "Zacks"
+    }
+   ]
+  },
+  "filings": [
+   {
+    "form": "8-K",
+    "filingDate": "2026-11-03",
+    "itemsKo": [
+     "실적 발표",
+     "기타 중요사건",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1361538/000136153826000035/prim-20261030x8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-08-31",
+    "itemsKo": [
+     "임원 변동",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1361538/000136153826000030/prim-20260825x8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-08-04",
+    "itemsKo": [
+     "실적 발표",
+     "기타 중요사건",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1361538/000136153826000021/prim-20260731x8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-06-22",
+    "itemsKo": [
+     "실적 발표",
+     "임원 변동",
+     "Reg FD 공시",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1361538/000136153826000017/prim-20260622x8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-05-05",
+    "itemsKo": [
+     "실적 발표",
+     "임원 변동",
+     "주주총회 표결",
+     "기타 중요사건",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1361538/000136153826000014/prim-20260430x8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-03-17",
+    "itemsKo": [
+     "임원 변동"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1361538/000136153826000011/prim-20260312x8k.htm"
+   }
+  ],
+  "krReports": {
+   "total": 0,
+   "reports": []
+  }
+ },
+ "detailNote": null,
+ "reportPdfs": [],
+ "cnbc": [],
+ "kis": {
+  "ticker": "PRIM",
+  "fetchedAt": "2026-12-26",
+  "source": "한국투자증권 Open API",
+  "per": 42.86,
+  "pbr": 2.55,
+  "eps": 1.76,
+  "bps": 29.62,
+  "shares": 52528700,
+  "marketCapM": 3969,
+  "high52": 205.1097,
+  "high52Date": "2026-05-05",
+  "low52": 51.7,
+  "low52Date": "2026-11-25",
+  "last": 75.56,
+  "prevClose": 75.11,
+  "nameKo": "프리모리스 서비시스",
+  "nameEn": "PRIMORIS SERVICES CORPORATION",
+  "listedOn": "2023-04-04",
+  "exchange": "뉴욕거래소",
+  "listedShares": 52528700
+ },
+ "estimates": {
+  "ticker": "PRIM",
+  "url": "https://finance.yahoo.com/quote/PRIM/analysis/",
+  "fetchedAt": "2026-12-26",
+  "source": "Yahoo Finance",
+  "periods": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "eps": 0.71,
+    "epsLow": 0.59,
+    "epsHigh": 0.88,
+    "epsYearAgo": 1.08,
+    "epsAnalysts": 14,
+    "epsGrowth": -34.2,
+    "epsCur": "USD",
+    "rev": 1814634210,
+    "revAnalysts": 15,
+    "revYearAgo": 1857700000,
+    "revGrowth": -2.3,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "eps": 0.78,
+    "epsLow": 0.44,
+    "epsHigh": 1.04,
+    "epsYearAgo": 0.59,
+    "epsAnalysts": 9,
+    "epsGrowth": 32,
+    "epsCur": "USD",
+    "rev": 1726549500,
+    "revAnalysts": 10,
+    "revYearAgo": 1559900000,
+    "revGrowth": 10.7,
+    "revCur": "USD"
+   },
+   {
+    "period": "0y",
+    "endDate": "2026-12-31",
+    "eps": 2.23,
+    "epsLow": 2.11,
+    "epsHigh": 2.4,
+    "epsYearAgo": 5.62,
+    "epsAnalysts": 15,
+    "epsGrowth": -60.4,
+    "epsCur": "USD",
+    "rev": 7018874330,
+    "revAnalysts": 16,
+    "revYearAgo": 7574900000,
+    "revGrowth": -7.3,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1y",
+    "endDate": "2027-12-31",
+    "eps": 5.34,
+    "epsLow": 5,
+    "epsHigh": 5.87,
+    "epsYearAgo": 2.23,
+    "epsAnalysts": 14,
+    "epsGrowth": 139.6,
+    "epsCur": "USD",
+    "rev": 7987768960,
+    "revAnalysts": 16,
+    "revYearAgo": 7018874330,
+    "revGrowth": 13.8,
+    "revCur": "USD"
+   }
+  ],
+  "changes": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "cur": "USD",
+    "now": 0.71,
+    "d7": 0,
+    "d30": -3.6,
+    "d90": -31.2,
+    "ago90": 1.03,
+    "up7": 0,
+    "up30": 0,
+    "down7": 1,
+    "down30": 11
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "cur": "USD",
+    "now": 0.78,
+    "d7": 0,
+    "d30": 0,
+    "d90": -9.4,
+    "ago90": 0.86,
+    "up7": 3,
+    "up30": 3,
+    "down7": 2,
+    "down30": 3
+   },
+   {
+    "period": "0y",
+    "endDate": "2026-12-31",
+    "cur": "USD",
+    "now": 2.23,
+    "d7": 0,
+    "d30": 0,
+    "d90": 3.2,
+    "ago90": 2.16,
+    "up7": 0,
+    "up30": 10,
+    "down7": 1,
+    "down30": 2
+   },
+   {
+    "period": "+1y",
+    "endDate": "2027-12-31",
+    "cur": "USD",
+    "now": 5.34,
+    "d7": 0,
+    "d30": 0.4,
+    "d90": 2.2,
+    "ago90": 5.22,
+    "up7": 0,
+    "up30": 7,
+    "down7": 1,
+    "down30": 7
+   }
+  ],
+  "surprises": [
+   {
+    "quarter": "2026-09-30",
+    "actual": 1.2,
+    "estimate": 0.78,
+    "surprisePct": 53.4,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-06-30",
+    "actual": -0.27,
+    "estimate": -0.36,
+    "surprisePct": 24,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-03-31",
+    "actual": 0.59,
+    "estimate": 0.84,
+    "surprisePct": -30.1,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2025-12-31",
+    "actual": 1.08,
+    "estimate": 0.99,
+    "surprisePct": 8.9,
+    "cur": "USD"
+   }
+  ],
+  "beats": 3,
+  "ratings": {
+   "upgrades": 0,
+   "downgrades": 2,
+   "initiations": 0,
+   "ptRaised": 0,
+   "ptLowered": 7,
+   "total": 8,
+   "recent": [
+    {
+     "date": "2026-12-10",
+     "firm": "JP Morgan",
+     "action": "down",
+     "from": "Overweight",
+     "to": "Neutral",
+     "ptAction": "Lowers",
+     "pt": 84,
+     "ptPrior": 105
+    },
+    {
+     "date": "2026-12-04",
+     "firm": "Guggenheim",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Lowers",
+     "pt": 125,
+     "ptPrior": 127
+    },
+    {
+     "date": "2026-11-19",
+     "firm": "Jefferies",
+     "action": "down",
+     "from": "Buy",
+     "to": "Hold",
+     "ptAction": "Lowers",
+     "pt": 67,
+     "ptPrior": 99
+    },
+    {
+     "date": "2026-11-09",
+     "firm": "Piper Sandler",
+     "action": "main",
+     "from": "Neutral",
+     "to": "Neutral",
+     "ptAction": "Lowers",
+     "pt": 80,
+     "ptPrior": 90
+    },
+    {
+     "date": "2026-11-06",
+     "firm": "Wells Fargo",
+     "action": "main",
+     "from": "Equal-Weight",
+     "to": "Equal-Weight",
+     "ptAction": "Lowers",
+     "pt": 64,
+     "ptPrior": 85
+    },
+    {
+     "date": "2026-11-05",
+     "firm": "Oppenheimer",
+     "action": "main",
+     "from": "Outperform",
+     "to": "Outperform",
+     "ptAction": "Lowers",
+     "pt": 115,
+     "ptPrior": 135
+    },
+    {
+     "date": "2026-11-05",
+     "firm": "Needham",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Lowers",
+     "pt": 110,
+     "ptPrior": 172
+    },
+    {
+     "date": "2026-09-29",
+     "firm": "Cantor Fitzgerald",
+     "action": "reit",
+     "from": "Neutral",
+     "to": "Neutral",
+     "ptAction": "Maintains",
+     "pt": 105,
+     "ptPrior": 105
+    }
+   ]
+  },
+  "nextEarnings": {
+   "date": "2027-02-22",
+   "upcoming": true,
+   "estimated": true
+  }
+ },
+ "chart": {
+  "lastBar": "2026-12-24",
+  "numbers": {
+   "price": 75.56,
+   "ma20": 67.68,
+   "ma50": 67.88,
+   "ma150": 81.41,
+   "distMA50": 11.32,
+   "periodHigh": 205.5,
+   "pullbackFromHigh": -63.23,
+   "volRatio20": 0.33,
+   "dryUpRatio": 1.07
+  },
+  "last10": [
+   {
+    "d": "2026-12-11",
+    "o": 63.88,
+    "h": 64.41,
+    "l": 62.42,
+    "c": 64.25,
+    "v": 751600,
+    "clsPos": 92,
+    "gapPct": 1.03
+   },
+   {
+    "d": "2026-12-14",
+    "o": 64.14,
+    "h": 65.59,
+    "l": 62.46,
+    "c": 63.42,
+    "v": 547400,
+    "clsPos": 31,
+    "gapPct": -0.17
+   },
+   {
+    "d": "2026-12-15",
+    "o": 64.62,
+    "h": 67.18,
+    "l": 64.53,
+    "c": 64.8,
+    "v": 1050800,
+    "clsPos": 10,
+    "gapPct": 1.89
+   },
+   {
+    "d": "2026-12-16",
+    "o": 65.9,
+    "h": 67.51,
+    "l": 63.3,
+    "c": 67.12,
+    "v": 901300,
+    "clsPos": 91,
+    "gapPct": 1.7
+   },
+   {
+    "d": "2026-12-17",
+    "o": 69.18,
+    "h": 71.06,
+    "l": 68.91,
+    "c": 69.65,
+    "v": 965900,
+    "clsPos": 34,
+    "gapPct": 3.07
+   },
+   {
+    "d": "2026-12-18",
+    "o": 68.54,
+    "h": 72.99,
+    "l": 67.94,
+    "c": 72.57,
+    "v": 2883700,
+    "clsPos": 92,
+    "gapPct": -1.59
+   },
+   {
+    "d": "2026-12-21",
+    "o": 73.37,
+    "h": 75.13,
+    "l": 73.16,
+    "c": 74.47,
+    "v": 864900,
+    "clsPos": 66,
+    "gapPct": 1.1
+   },
+   {
+    "d": "2026-12-22",
+    "o": 73,
+    "h": 74.29,
+    "l": 70.51,
+    "c": 73,
+    "v": 524700,
+    "clsPos": 66,
+    "gapPct": -1.97
+   },
+   {
+    "d": "2026-12-23",
+    "o": 73.65,
+    "h": 75.36,
+    "l": 72.74,
+    "c": 75.11,
+    "v": 542300,
+    "clsPos": 90,
+    "gapPct": 0.89
+   },
+   {
+    "d": "2026-12-24",
+    "o": 75.23,
+    "h": 76.62,
+    "l": 75,
+    "c": 75.56,
+    "v": 321600,
+    "clsPos": 35,
+    "gapPct": 0.16
+   }
+  ],
+  "png3m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/PRIM-3m.png",
+  "png6m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/PRIM-6m.png"
+ },
+ "market": {
+  "verdict": "green",
+  "ko": "🟢 10일선이 20일선 위, 둘 다 오르는 중 (넘은 지 0일째) — 사도 되지만 골라서",
+  "finraKo": "🟢 빚내서 산 주식(마진부채)이 1년 전보다 +12.1% — 정상 범위",
+  "finraLevel": "normal"
+ },
+ "nDeep": {
+  "nVerdict": "부분 충족",
+  "headline": "PayneCrest 인수와 가스발전 수주로 기록 잔고 141억 달러, 매출·이익은 아직 감소",
+  "researchedOn": "2026-12-03"
+ }
+}

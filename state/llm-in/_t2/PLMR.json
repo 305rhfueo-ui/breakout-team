@@ -1,0 +1,261 @@
+{
+ "ticker": "PLMR",
+ "sector": "Financial Services",
+ "industry": "Insurance - Property & Casualty",
+ "nameKo": "팔로마 홀딩스",
+ "site": {
+  "targetStatus": false,
+  "saleCy": 53.46,
+  "saleNy": 22.62,
+  "epsCy": 32.44,
+  "epsNy": 12.23,
+  "est": {
+   "cyCur": 10.40958,
+   "cy30": 10.38626,
+   "nyCur": 11.68258,
+   "ny30": 11.66214
+  },
+  "newHigh52": false,
+  "bbCenterBrk5d": false,
+  "fs": {
+   "sale": [
+    54.65,
+    59.73,
+    62.67
+   ],
+   "ni": [
+    13.03,
+    0.06,
+    60.63
+   ],
+   "opm": [
+    22.2,
+    19.17,
+    28.68
+   ],
+   "updated": "2026-09-09 07:33:10"
+  },
+  "qualifiedBy": [],
+  "top2Since": {
+   "m1": null,
+   "m3": "2026-12-24",
+   "m6": null
+  },
+  "top2Streak": {
+   "m1": 0,
+   "m3": 1,
+   "m6": 0
+  }
+ },
+ "detail": {
+  "fetchedAt": "2026-12-26",
+  "nameKo": "팔로마 홀딩스",
+  "nameEn": "PALOMAR HOLDINGS INC",
+  "financials": {
+   "profitLabel": "세전이익",
+   "marginLabel": "세전이익률",
+   "unit": "USD",
+   "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001761312&type=10-Q",
+   "quarters": [
+    {
+     "periodEnd": "2026-09-30",
+     "derived": false,
+     "revenue": 386590000,
+     "profit": 84732000,
+     "netIncome": 65335000,
+     "margin": 21.9,
+     "yoy": {
+      "revenue": 58,
+      "profit": 26.2,
+      "netIncome": 27,
+      "priorEnd": "2025-09-30"
+     }
+    },
+    {
+     "periodEnd": "2026-06-30",
+     "derived": false,
+     "revenue": 314423000,
+     "profit": 69803000,
+     "netIncome": 52592000,
+     "margin": 22.2,
+     "yoy": {
+      "revenue": 54.7,
+      "profit": 16.6,
+      "netIncome": 13,
+      "priorEnd": "2025-06-30"
+     }
+    },
+    {
+     "periodEnd": "2026-03-31",
+     "derived": false,
+     "revenue": 278938000,
+     "profit": 53461000,
+     "netIncome": 42947000,
+     "margin": 19.2,
+     "yoy": {
+      "revenue": 59.7,
+      "profit": -0.5,
+      "netIncome": 0.1,
+      "priorEnd": "2025-03-31"
+     }
+    },
+    {
+     "periodEnd": "2025-12-31",
+     "derived": true,
+     "revenue": 253363000,
+     "profit": 72658000,
+     "netIncome": 56165000,
+     "margin": 28.7,
+     "yoy": {
+      "revenue": 62.7,
+      "profit": 61.6,
+      "netIncome": 60.6,
+      "priorEnd": "2024-12-31"
+     }
+    }
+   ]
+  },
+  "news": {
+   "items": [
+    {
+     "title": "PLMR Crosses Above Average Analyst Target",
+     "url": "https://www.nasdaq.com/articles/plmr-crosses-above-average-analyst-target",
+     "date": "2026-12-25",
+     "publisher": "BNK Invest"
+    },
+    {
+     "title": "Here's Why Palomar (PLMR) is a Strong Momentum Stock",
+     "url": "https://www.nasdaq.com/articles/heres-why-palomar-plmr-strong-momentum-stock-0",
+     "date": "2026-12-16",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Can PLMR Sustain Underwriting Profitability Amid Rapid Business Expansion?",
+     "url": "https://www.nasdaq.com/articles/can-plmr-sustain-underwriting-profitability-amid-rapid-business-expansion",
+     "date": "2026-12-10",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Why Is Palomar (PLMR) Up 7.9% Since Last Earnings Report?",
+     "url": "https://www.nasdaq.com/articles/why-palomar-plmr-79-last-earnings-report",
+     "date": "2026-12-04",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Here's Why Palomar (PLMR) is a Strong Growth Stock",
+     "url": "https://www.nasdaq.com/articles/heres-why-palomar-plmr-strong-growth-stock",
+     "date": "2026-12-04",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Why Palomar (PLMR) is a Top Momentum Stock for the Long-Term",
+     "url": "https://www.nasdaq.com/articles/why-palomar-plmr-top-momentum-stock-long-term",
+     "date": "2026-11-30",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Palomar Holdings, Inc. Raises Full-Year 2026 Adjusted Net Income Guidance to $280M - $285M",
+     "url": "https://www.nasdaq.com/articles/palomar-holdings-inc-raises-full-year-2026-adjusted-net-income-guidance-280m-285m",
+     "date": "2026-11-13",
+     "publisher": "Fintel"
+    },
+    {
+     "title": "Why Palomar (PLMR) is a Top Growth Stock for the Long-Term",
+     "url": "https://www.nasdaq.com/articles/why-palomar-plmr-top-growth-stock-long-term-0",
+     "date": "2026-11-12",
+     "publisher": "Zacks"
+    }
+   ]
+  },
+  "filings": [
+   {
+    "form": "8-K",
+    "filingDate": "2026-11-12",
+    "itemsKo": [
+     "Reg FD 공시"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1761312/000119312526457164/plmr-20261112.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-11-04",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1761312/000119312526447298/plmr-20261104.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-08-11",
+    "itemsKo": [
+     "Reg FD 공시",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1761312/000119312526343050/plmr-20260810.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-08-04",
+    "itemsKo": [
+     "실적 발표",
+     "기타 중요사건"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1761312/000119312526332846/plmr-20260804.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-05-29",
+    "itemsKo": [
+     "Reg FD 공시",
+     "기타 중요사건",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1761312/000119312526246399/plmr-20260529.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-05-26",
+    "itemsKo": [
+     "임원 변동",
+     "주주총회 표결",
+     "Reg FD 공시"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1761312/000119312526239334/plmr-20260521.htm"
+   }
+  ],
+  "krReports": {
+   "total": 0,
+   "reports": []
+  }
+ },
+ "cnbc": [],
+ "kis": {
+  "ticker": "PLMR",
+  "fetchedAt": "2026-12-26",
+  "source": "한국투자증권 Open API",
+  "per": 21.93,
+  "pbr": 4.68,
+  "eps": 7.99,
+  "bps": 37.47,
+  "shares": 26294900,
+  "marketCapM": 4608,
+  "high52": 175.51,
+  "high52Date": "2026-12-24",
+  "low52": 100.1799,
+  "low52Date": "2026-06-03",
+  "last": 175.26,
+  "prevClose": 173.29,
+  "nameKo": "팔로마 홀딩스",
+  "nameEn": "PALOMAR HOLDINGS INC",
+  "listedOn": "2019-04-16",
+  "exchange": "나스닥",
+  "listedShares": 26294900
+ }
+}

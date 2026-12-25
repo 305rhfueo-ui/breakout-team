@@ -1,0 +1,661 @@
+{
+ "ticker": "HURN",
+ "date": "2026-12-26",
+ "session": "2026-12-24",
+ "source": "list",
+ "plan": {
+  "ticker": "HURN",
+  "name": "휴런 컨설팅 그룹",
+  "sector": "Industrials",
+  "industry": "Consulting Services",
+  "price": 180.03,
+  "grade": "B",
+  "state": "pre",
+  "pivot": 199.73,
+  "stop": 194.58,
+  "distToPivotPct": -9.86,
+  "distToPivotAdr": -3.45,
+  "riskPerSharePct": 2.58,
+  "adrPct": 2.86,
+  "extensionAdr": 0.15,
+  "breakDate": null,
+  "metrics": {
+   "baseBars": 40,
+   "baseWeeks": 8,
+   "depthPct": 20.7,
+   "priorMovePct": 39.5,
+   "higherLows": 2,
+   "contraction": 0.99,
+   "closeRange10Adr": 1.4,
+   "surf10": 0.15,
+   "surf20": -0.02,
+   "slope20": 1.1,
+   "baseLow": 158.29,
+   "lastSwingLow": 170.86
+  },
+  "reasons": [
+   "선행 상승 +39%",
+   "베이스 8주",
+   "깊이 20.7%",
+   "저점 상승 2회",
+   "진폭 0.99배 · 10일 종가폭 1.4 ADR",
+   "✗ 10일선 +0.2 ADR · 20일선 0 ADR",
+   "20일선 기울기 +1.1%"
+  ],
+  "earnings": null
+ },
+ "site": {
+  "rs": {
+   "m1": {
+    "v": -0.05817935106639255,
+    "pct": 55.32010820559062
+   },
+   "m3": {
+    "v": 0.22598465831677123,
+    "pct": 77.14156898106403
+   },
+   "m6": {
+    "v": 0.7371419096145089,
+    "pct": 98.42200180342651
+   }
+  },
+  "ret1m": 1.77,
+  "ret3m": 14.79,
+  "ret6m": 69.95,
+  "marketCap": "2.86B",
+  "volx": 0.34,
+  "volSurgeWk": 0.3,
+  "high52": 88.52,
+  "newHigh52": false,
+  "adr": 2.85,
+  "div50": 0.33,
+  "div200": 25.96,
+  "targetStatus": false,
+  "saleCy": 12.72,
+  "saleNy": 8.54,
+  "epsCy": 18.33,
+  "epsNy": 14.11,
+  "cyTrend": -0.14,
+  "nyTrend": -0.18,
+  "est": {
+   "cyCur": 9.265,
+   "cy30": 9.278,
+   "nyCur": 10.5725,
+   "ny30": 10.592
+  },
+  "fs": {
+   "sale": [
+    15.37,
+    11.78,
+    10.68
+   ],
+   "ni": [
+    60.75,
+    -5.25,
+    -9.81
+   ],
+   "opm": [
+    10.58,
+    8.1,
+    11.35
+   ],
+   "updated": "2026-09-09 07:13:06"
+  },
+  "qualifiedBy": [],
+  "top2Since": {
+   "m1": null,
+   "m3": null,
+   "m6": "2026-12-09"
+  },
+  "top2Streak": {
+   "m1": 0,
+   "m3": 0,
+   "m6": 12
+  }
+ },
+ "eye": null,
+ "detail": {
+  "fetchedAt": "2026-12-23",
+  "nameKo": "휴런 컨설팅 그룹",
+  "nameEn": "HURON CONSULTING GROUP INC",
+  "financials": {
+   "profitLabel": "영업이익",
+   "marginLabel": "영업이익률",
+   "unit": "USD",
+   "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001289848&type=10-Q",
+   "quarters": [
+    {
+     "periodEnd": "2026-09-30",
+     "derived": false,
+     "revenue": 491451000,
+     "profit": 58830000,
+     "netIncome": 28403000,
+     "margin": 12,
+     "yoy": {
+      "revenue": 11.4,
+      "profit": 17.7,
+      "netIncome": -6.6,
+      "priorEnd": "2025-09-30"
+     }
+    },
+    {
+     "periodEnd": "2026-06-30",
+     "derived": false,
+     "revenue": 475042000,
+     "profit": 50248000,
+     "netIncome": 31234000,
+     "margin": 10.6,
+     "yoy": {
+      "revenue": 15.4,
+      "profit": 10.1,
+      "netIncome": 60.8,
+      "priorEnd": "2025-06-30"
+     }
+    },
+    {
+     "periodEnd": "2026-03-31",
+     "derived": false,
+     "revenue": 451767000,
+     "profit": 36583000,
+     "netIncome": 23247000,
+     "margin": 8.1,
+     "yoy": {
+      "revenue": 11.8,
+      "profit": 11.8,
+      "netIncome": -5.3,
+      "priorEnd": "2025-03-31"
+     }
+    },
+    {
+     "periodEnd": "2025-12-31",
+     "derived": true,
+     "revenue": 441963000,
+     "profit": 50184000,
+     "netIncome": 30654000,
+     "margin": 11.4,
+     "yoy": {
+      "revenue": 10.7,
+      "profit": 6.7,
+      "netIncome": -9.8,
+      "priorEnd": "2024-12-31"
+     }
+    }
+   ]
+  },
+  "news": {
+   "items": [
+    {
+     "title": "Huron: 3 Key Takeaways for Long-Term Investors",
+     "url": "https://www.nasdaq.com/articles/huron-3-key-takeaways-long-term-investors",
+     "date": "2026-11-16",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "3 Reasons Why Growth Investors Shouldn't Overlook Huron Consulting (HURN)",
+     "url": "https://www.nasdaq.com/articles/3-reasons-why-growth-investors-shouldnt-overlook-huron-consulting-hurn",
+     "date": "2026-11-05",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Wall Street Analysts See a 25.42% Upside in Huron Consulting (HURN): Can the Stock Really Move This High?",
+     "url": "https://www.nasdaq.com/articles/wall-street-analysts-see-2542-upside-huron-consulting-hurn-can-stock-really-move-high",
+     "date": "2026-11-05",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Are Business Services Stocks Lagging  Huron Consulting Group (HURN) This Year?",
+     "url": "https://www.nasdaq.com/articles/are-business-services-stocks-lagging-huron-consulting-group-hurn-year",
+     "date": "2026-11-05",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Huron (HURN) Q3 2026 Earnings Call Transcript",
+     "url": "https://www.nasdaq.com/articles/huron-hurn-q3-2026-earnings-call-transcript",
+     "date": "2026-11-04",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "Huron Consulting Group Inc. Reports Third Quarter 2026 Financial Results",
+     "url": "https://www.nasdaq.com/articles/huron-consulting-group-inc-reports-third-quarter-2026-financial-results",
+     "date": "2026-11-04",
+     "publisher": "Fintel"
+    },
+    {
+     "title": "Huron Consulting Group Q3 Earnings Call Highlights",
+     "url": "https://www.nasdaq.com/articles/huron-consulting-group-q3-earnings-call-highlights",
+     "date": "2026-11-04",
+     "publisher": "MarketBeat"
+    },
+    {
+     "title": "Huron Consulting (HURN) Q3 Earnings and Revenues Beat Estimates",
+     "url": "https://www.nasdaq.com/articles/huron-consulting-hurn-q3-earnings-and-revenues-beat-estimates",
+     "date": "2026-11-03",
+     "publisher": "Zacks"
+    }
+   ]
+  },
+  "filings": [
+   {
+    "form": "8-K",
+    "filingDate": "2026-11-03",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1289848/000162828026069509/hurn-20261103.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-07-28",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1289848/000162828026050168/hurn-20260728.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-07-27",
+    "itemsKo": [
+     "임원 변동"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1289848/000162828026049857/hurn-20260723.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-06-22",
+    "itemsKo": [
+     "임원 변동"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1289848/000162828026044612/hurn-20260619.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-05-12",
+    "itemsKo": [
+     "주주총회 표결"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1289848/000128984826000098/hurn-20260508.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-05-05",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1289848/000128984826000080/hurn-20260505.htm"
+   }
+  ],
+  "krReports": {
+   "total": 0,
+   "reports": []
+  }
+ },
+ "detailNote": null,
+ "reportPdfs": [],
+ "cnbc": [],
+ "kis": {
+  "ticker": "HURN",
+  "fetchedAt": "2026-12-26",
+  "source": "한국투자증권 Open API",
+  "per": 26.85,
+  "pbr": 7.24,
+  "eps": 6.7,
+  "bps": 24.87,
+  "shares": 15780700,
+  "marketCapM": 2841,
+  "high52": 203.37,
+  "high52Date": "2026-10-23",
+  "low52": 84.875,
+  "low52Date": "2026-06-22",
+  "last": 180.03,
+  "prevClose": 178.24,
+  "nameKo": "휴런 컨설팅 그룹",
+  "nameEn": "HURON CONSULTING GROUP INC",
+  "listedOn": null,
+  "exchange": "나스닥",
+  "listedShares": 15780700
+ },
+ "estimates": {
+  "ticker": "HURN",
+  "url": "https://finance.yahoo.com/quote/HURN/analysis/",
+  "fetchedAt": "2026-12-26",
+  "source": "Yahoo Finance",
+  "periods": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "eps": 2.51,
+    "epsLow": 2.49,
+    "epsHigh": 2.55,
+    "epsYearAgo": 2.17,
+    "epsAnalysts": 4,
+    "epsGrowth": 15.7,
+    "epsCur": "USD",
+    "rev": 481121750,
+    "revAnalysts": 4,
+    "revYearAgo": 432280000,
+    "revGrowth": 11.3,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "eps": 1.96,
+    "epsLow": 1.88,
+    "epsHigh": 2.03,
+    "epsYearAgo": 1.73,
+    "epsAnalysts": 2,
+    "epsGrowth": 13,
+    "epsCur": "USD",
+    "rev": 491387000,
+    "revAnalysts": 1,
+    "revYearAgo": 443712000,
+    "revGrowth": 10.7,
+    "revCur": "USD"
+   },
+   {
+    "period": "0y",
+    "endDate": "2026-12-31",
+    "eps": 9.27,
+    "epsLow": 9.2,
+    "epsHigh": 9.31,
+    "epsYearAgo": 7.83,
+    "epsAnalysts": 4,
+    "epsGrowth": 18.3,
+    "epsCur": "USD",
+    "rev": 1874383800,
+    "revAnalysts": 5,
+    "revYearAgo": 1662836000,
+    "revGrowth": 12.7,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1y",
+    "endDate": "2027-12-31",
+    "eps": 10.57,
+    "epsLow": 10.4,
+    "epsHigh": 10.69,
+    "epsYearAgo": 9.27,
+    "epsAnalysts": 4,
+    "epsGrowth": 14.1,
+    "epsCur": "USD",
+    "rev": 2034503600,
+    "revAnalysts": 5,
+    "revYearAgo": 1874383800,
+    "revGrowth": 8.5,
+    "revCur": "USD"
+   }
+  ],
+  "changes": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "cur": "USD",
+    "now": 2.51,
+    "d7": 0,
+    "d30": -0.1,
+    "d90": -2.3,
+    "ago90": 2.57,
+    "up7": 0,
+    "up30": 0,
+    "down7": 5,
+    "down30": 5
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "cur": "USD",
+    "now": 1.96,
+    "d7": -1.3,
+    "d30": 2.9,
+    "d90": 2.9,
+    "ago90": 1.9,
+    "up7": 1,
+    "up30": 1,
+    "down7": 1,
+    "down30": 1
+   },
+   {
+    "period": "0y",
+    "endDate": "2026-12-31",
+    "cur": "USD",
+    "now": 9.27,
+    "d7": 0,
+    "d30": -0.1,
+    "d90": 0.7,
+    "ago90": 9.2,
+    "up7": 5,
+    "up30": 5,
+    "down7": 0,
+    "down30": 0
+   },
+   {
+    "period": "+1y",
+    "endDate": "2027-12-31",
+    "cur": "USD",
+    "now": 10.57,
+    "d7": 0,
+    "d30": -0.2,
+    "d90": -0.2,
+    "ago90": 10.59,
+    "up7": 3,
+    "up30": 3,
+    "down7": 1,
+    "down30": 1
+   }
+  ],
+  "surprises": [
+   {
+    "quarter": "2026-09-30",
+    "actual": 2.62,
+    "estimate": 2.47,
+    "surprisePct": 5.9,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-06-30",
+    "actual": 2.46,
+    "estimate": 2.17,
+    "surprisePct": 13.2,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-03-31",
+    "actual": 1.73,
+    "estimate": 1.6,
+    "surprisePct": 8,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2025-12-31",
+    "actual": 2.17,
+    "estimate": 1.95,
+    "surprisePct": 11.3,
+    "cur": "USD"
+   }
+  ],
+  "beats": 4,
+  "ratings": {
+   "upgrades": 0,
+   "downgrades": 0,
+   "initiations": 1,
+   "ptRaised": 2,
+   "ptLowered": 0,
+   "total": 3,
+   "recent": [
+    {
+     "date": "2026-11-25",
+     "firm": "Wedbush",
+     "action": "init",
+     "from": null,
+     "to": "Outperform",
+     "ptAction": "Announces",
+     "pt": 208,
+     "ptPrior": null
+    },
+    {
+     "date": "2026-11-04",
+     "firm": "Wedbush",
+     "action": "main",
+     "from": "Outperform",
+     "to": "Outperform",
+     "ptAction": "Raises",
+     "pt": 220,
+     "ptPrior": 160
+    },
+    {
+     "date": "2026-10-23",
+     "firm": "Truist Securities",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Raises",
+     "pt": 220,
+     "ptPrior": 175
+    }
+   ]
+  },
+  "nextEarnings": {
+   "date": "2027-03-01",
+   "upcoming": true,
+   "estimated": true
+  }
+ },
+ "chart": {
+  "lastBar": "2026-12-24",
+  "numbers": {
+   "price": 180.03,
+   "ma20": 180.13,
+   "ma50": 179.43,
+   "ma150": 149.35,
+   "distMA50": 0.33,
+   "periodHigh": 203.37,
+   "pullbackFromHigh": -11.48,
+   "volRatio20": 0.34,
+   "dryUpRatio": 0.95
+  },
+  "last10": [
+   {
+    "d": "2026-12-11",
+    "o": 182.86,
+    "h": 185.81,
+    "l": 181.1,
+    "c": 181.74,
+    "v": 204700,
+    "clsPos": 14,
+    "gapPct": -0.43
+   },
+   {
+    "d": "2026-12-14",
+    "o": 182.72,
+    "h": 184.33,
+    "l": 179.41,
+    "c": 182.02,
+    "v": 122600,
+    "clsPos": 53,
+    "gapPct": 0.54
+   },
+   {
+    "d": "2026-12-15",
+    "o": 180.8,
+    "h": 181.68,
+    "l": 173.94,
+    "c": 177.31,
+    "v": 140700,
+    "clsPos": 44,
+    "gapPct": -0.67
+   },
+   {
+    "d": "2026-12-16",
+    "o": 175.05,
+    "h": 178.06,
+    "l": 174.28,
+    "c": 174.8,
+    "v": 166100,
+    "clsPos": 14,
+    "gapPct": -1.27
+   },
+   {
+    "d": "2026-12-17",
+    "o": 173.33,
+    "h": 177.58,
+    "l": 170.86,
+    "c": 176.59,
+    "v": 233100,
+    "clsPos": 85,
+    "gapPct": -0.84
+   },
+   {
+    "d": "2026-12-18",
+    "o": 177.19,
+    "h": 184.15,
+    "l": 177.05,
+    "c": 181.23,
+    "v": 370800,
+    "clsPos": 59,
+    "gapPct": 0.34
+   },
+   {
+    "d": "2026-12-21",
+    "o": 182.03,
+    "h": 182.87,
+    "l": 179.22,
+    "c": 179.22,
+    "v": 216300,
+    "clsPos": 0,
+    "gapPct": 0.44
+   },
+   {
+    "d": "2026-12-22",
+    "o": 182.46,
+    "h": 182.5,
+    "l": 179.94,
+    "c": 181.25,
+    "v": 129600,
+    "clsPos": 51,
+    "gapPct": 1.81
+   },
+   {
+    "d": "2026-12-23",
+    "o": 181.25,
+    "h": 185.12,
+    "l": 178.22,
+    "c": 178.24,
+    "v": 139100,
+    "clsPos": 0,
+    "gapPct": 0
+   },
+   {
+    "d": "2026-12-24",
+    "o": 179.65,
+    "h": 181.43,
+    "l": 179.1,
+    "c": 180.03,
+    "v": 65800,
+    "clsPos": 40,
+    "gapPct": 0.79
+   }
+  ],
+  "png3m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/HURN-3m.png",
+  "png6m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/HURN-6m.png"
+ },
+ "market": {
+  "verdict": "green",
+  "ko": "🟢 10일선이 20일선 위, 둘 다 오르는 중 (넘은 지 0일째) — 사도 되지만 골라서",
+  "finraKo": "🟢 빚내서 산 주식(마진부채)이 1년 전보다 +12.1% — 정상 범위",
+  "finraLevel": "normal"
+ },
+ "nDeep": {
+  "nVerdict": "충족",
+  "headline": "AI 기반 환자 접점 외주로 키운 헬스케어 매니지드 서비스가 매출을 끌고 있다",
+  "researchedOn": "2026-11-21"
+ }
+}

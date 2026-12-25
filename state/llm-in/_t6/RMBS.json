@@ -1,0 +1,695 @@
+{
+ "ticker": "RMBS",
+ "date": "2026-12-26",
+ "session": "2026-12-24",
+ "source": "list",
+ "plan": {
+  "ticker": "RMBS",
+  "name": "램버스",
+  "sector": "Technology",
+  "industry": "Semiconductors",
+  "price": 94.35,
+  "grade": "C",
+  "state": "post",
+  "pivot": 95,
+  "stop": 89.29,
+  "distToPivotPct": -0.68,
+  "distToPivotAdr": -0.13,
+  "riskPerSharePct": 6.01,
+  "adrPct": 5.08,
+  "extensionAdr": 0.73,
+  "breakDate": "2026-12-17",
+  "metrics": {
+   "baseBars": 40,
+   "baseWeeks": 8,
+   "depthPct": 34.5,
+   "priorMovePct": 18.8,
+   "higherLows": 1,
+   "contraction": 0.99,
+   "closeRange10Adr": 1.8,
+   "surf10": 1.19,
+   "surf20": 1.8,
+   "slope20": 0.08,
+   "baseLow": 62.26,
+   "lastSwingLow": 75.01
+  },
+  "reasons": [
+   "✗ 선행 상승 +19%",
+   "베이스 8주",
+   "✗ 깊이 34.5%",
+   "저점 상승 1회",
+   "진폭 0.99배 · 10일 종가폭 1.8 ADR",
+   "10일선 +1.2 ADR · 20일선 +1.8 ADR",
+   "20일선 기울기 +0.08%"
+  ],
+  "earnings": null
+ },
+ "site": {
+  "rs": {
+   "m1": {
+    "v": 0.2942983516496196,
+    "pct": 98.512173128945
+   },
+   "m3": {
+    "v": -0.038188264752233164,
+    "pct": 23.21911632100992
+   },
+   "m6": {
+    "v": -0.07169411184459476,
+    "pct": 31.154192966636607
+   }
+  },
+  "ret1m": 37.02,
+  "ret3m": -11.62,
+  "ret6m": -10.93,
+  "marketCap": "10.18B",
+  "volx": 0.29,
+  "volSurgeWk": 0.22,
+  "high52": 54.19,
+  "newHigh52": false,
+  "adr": 5.08,
+  "div50": 13.02,
+  "div200": -9.08,
+  "targetStatus": false,
+  "saleCy": 18.81,
+  "saleNy": 20.81,
+  "epsCy": 26.53,
+  "epsNy": 25.42,
+  "cyTrend": -0.04,
+  "nyTrend": 0.32,
+  "est": {
+   "cyCur": 3.1075,
+   "cy30": 3.10875,
+   "nyCur": 3.8975,
+   "ny30": 3.885
+  },
+  "fs": {
+   "sale": [
+    20.43,
+    8.12,
+    18.09
+   ],
+   "ni": [
+    16.69,
+    -0.74,
+    2.63
+   ],
+   "opm": [
+    35.07,
+    34.27,
+    37.23
+   ],
+   "updated": "2026-09-08 08:39:35"
+  },
+  "qualifiedBy": [],
+  "top2Since": {
+   "m1": "2026-12-24",
+   "m3": null,
+   "m6": null
+  },
+  "top2Streak": {
+   "m1": 1,
+   "m3": 0,
+   "m6": 0
+  }
+ },
+ "eye": null,
+ "detail": {
+  "fetchedAt": "2026-12-26",
+  "nameKo": "램버스",
+  "nameEn": "RAMBUS INC",
+  "financials": {
+   "profitLabel": "영업이익",
+   "marginLabel": "영업이익률",
+   "unit": "USD",
+   "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000917273&type=10-Q",
+   "quarters": [
+    {
+     "periodEnd": "2026-09-30",
+     "derived": false,
+     "revenue": 218289000,
+     "profit": 83652000,
+     "netIncome": 74565000,
+     "margin": 38.3,
+     "yoy": {
+      "revenue": 22.3,
+      "profit": 32.2,
+      "netIncome": 54.1,
+      "priorEnd": "2025-09-30"
+     }
+    },
+    {
+     "periodEnd": "2026-06-30",
+     "derived": false,
+     "revenue": 207385000,
+     "profit": 72731000,
+     "netIncome": 67605000,
+     "margin": 35.1,
+     "yoy": {
+      "revenue": 20.4,
+      "profit": 15.5,
+      "netIncome": 16.7,
+      "priorEnd": "2025-06-30"
+     }
+    },
+    {
+     "periodEnd": "2026-03-31",
+     "derived": false,
+     "revenue": 180189000,
+     "profit": 61758000,
+     "netIncome": 59858000,
+     "margin": 34.3,
+     "yoy": {
+      "revenue": 8.1,
+      "profit": -2.2,
+      "netIncome": -0.7,
+      "priorEnd": "2025-03-31"
+     }
+    },
+    {
+     "periodEnd": "2025-12-31",
+     "derived": true,
+     "revenue": 190244000,
+     "profit": 70826000,
+     "netIncome": 63840000,
+     "margin": 37.2,
+     "yoy": {
+      "revenue": 18.1,
+      "profit": 22.4,
+      "netIncome": 2.6,
+      "priorEnd": "2024-12-31"
+     }
+    }
+   ]
+  },
+  "news": {
+   "items": [
+    {
+     "title": "Should You Add RMBS to Your Portfolio After a 27.6% Decline in a Year?",
+     "url": "https://www.nasdaq.com/articles/should-you-add-rmbs-your-portfolio-after-276-decline-year",
+     "date": "2026-11-25",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Rambus (RMBS) Upgraded to Strong Buy: What Does It Mean for the Stock?",
+     "url": "https://www.nasdaq.com/articles/rambus-rmbs-upgraded-strong-buy-what-does-it-mean-stock",
+     "date": "2026-11-10",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Rambus (RMBS) Forms 'Hammer Chart Pattern': Time for Bottom Fishing?",
+     "url": "https://www.nasdaq.com/articles/rambus-rmbs-forms-hammer-chart-pattern-time-bottom-fishing",
+     "date": "2026-11-09",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Rambus: 3 Key Takeaways for Long-Term Investors",
+     "url": "https://www.nasdaq.com/articles/rambus-3-key-takeaways-long-term-investors",
+     "date": "2026-10-27",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "Rambus Q3 Earnings Call Highlights AI Demand and Supply Pressures",
+     "url": "https://www.nasdaq.com/articles/rambus-q3-earnings-call-highlights-ai-demand-and-supply-pressures",
+     "date": "2026-10-27",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Rambus (RMBS) Q3 2026 Earnings Call Transcript",
+     "url": "https://www.nasdaq.com/articles/rambus-rmbs-q3-2026-earnings-call-transcript",
+     "date": "2026-10-27",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "Rambus Q3 Earnings Call Highlights",
+     "url": "https://www.nasdaq.com/articles/rambus-q3-earnings-call-highlights",
+     "date": "2026-10-27",
+     "publisher": "MarketBeat"
+    },
+    {
+     "title": "Rambus (RMBS) Beats Q3 Earnings and Revenue Estimates",
+     "url": "https://www.nasdaq.com/articles/rambus-rmbs-beats-q3-earnings-and-revenue-estimates",
+     "date": "2026-10-26",
+     "publisher": "Zacks"
+    }
+   ]
+  },
+  "filings": [
+   {
+    "form": "8-K",
+    "filingDate": "2026-10-26",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/917273/000119312526431918/rmbs-20261026.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-09-04",
+    "itemsKo": [
+     "임원 변동"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/917273/000119312526383630/d80115d8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-08-05",
+    "itemsKo": [
+     "중요 계약 체결",
+     "2.03",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/917273/000119312526333887/d122300d8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-07-27",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/917273/000119312526318063/rmbs-20260727.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-04-29",
+    "itemsKo": [
+     "임원 변동",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/917273/000119312526192210/d20390d8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-04-27",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/917273/000119312526182076/rmbs-20260427.htm"
+   }
+  ],
+  "krReports": {
+   "total": 1,
+   "reports": [
+    {
+     "date": "2026-02-04",
+     "broker": "키움증권",
+     "analyst": "박기현",
+     "title": "[램버스 (NAS:RMBS)] AI 메모리 병목을 해결하는 인터페이스 강자",
+     "summary": "- AI 매출 비중 75% 상회, 메모리 병목 해소 기반 독보적 IP 경쟁력- 단기 공급망 노이즈에 따른 주가 급락에 따른 밸류에이션 부담 해소- DDR5 사이클 가속화 및 컨센서스 기반 연 20% EPS 성장 가시성 확보",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqqcezlmqqlzkmmgcgxeggx.pdf",
+     "pages": "4"
+    }
+   ]
+  }
+ },
+ "detailNote": null,
+ "reportPdfs": [
+  {
+   "file": "RMBS-report1.pdf",
+   "broker": "키움증권",
+   "analyst": "박기현",
+   "date": "2026-02-04",
+   "title": "[램버스 (NAS:RMBS)] AI 메모리 병목을 해결하는 인터페이스 강자",
+   "pdfUrl": "https://rreport.einfomax.co.kr/report/eqqcezlmqqlzkmmgcgxeggx.pdf",
+   "pages": "4"
+  }
+ ],
+ "cnbc": [
+  {
+   "title": "Rambus to benefit as crypto industry races to update encryption, per Susquehanna",
+   "url": "https://www.cnbc.com/2026/12/07/rambus-to-gain-as-crypto-industry-sweats-encryption-says-susquehanna.html",
+   "date": "2026-12-07",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Lightning Round: L3Harris should not be going down, says Jim Cramer",
+   "url": "https://www.cnbc.com/video/2026/10/07/lightning-round-l3harris-should-not-be-going-down-says-jim-cramer.html",
+   "date": "2026-10-07",
+   "publisher": "CNBC",
+   "kind": "video"
+  }
+ ],
+ "kis": {
+  "ticker": "RMBS",
+  "fetchedAt": "2026-12-26",
+  "source": "한국투자증권 Open API",
+  "per": 38.87,
+  "pbr": 7.13,
+  "eps": 2.43,
+  "bps": 13.24,
+  "shares": 107096000,
+  "marketCapM": 10105,
+  "high52": 174.1,
+  "high52Date": "2026-06-03",
+  "low52": 62.26,
+  "low52Date": "2026-11-25",
+  "last": 94.35,
+  "prevClose": 96.78,
+  "nameKo": "램버스",
+  "nameEn": "RAMBUS INC",
+  "listedOn": null,
+  "exchange": "나스닥",
+  "listedShares": 107096000
+ },
+ "estimates": {
+  "ticker": "RMBS",
+  "url": "https://finance.yahoo.com/quote/RMBS/analysis/",
+  "fetchedAt": "2026-12-26",
+  "source": "Yahoo Finance",
+  "periods": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "eps": 0.87,
+    "epsLow": 0.82,
+    "epsHigh": 0.89,
+    "epsYearAgo": 0.68,
+    "epsAnalysts": 7,
+    "epsGrowth": 28.6,
+    "epsCur": "USD",
+    "rev": 231600000,
+    "revAnalysts": 7,
+    "revYearAgo": 190068000,
+    "revGrowth": 21.9,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "eps": 0.88,
+    "epsLow": 0.8,
+    "epsHigh": 0.93,
+    "epsYearAgo": 0.63,
+    "epsAnalysts": 6,
+    "epsGrowth": 40,
+    "epsCur": "USD",
+    "rev": 232776670,
+    "revAnalysts": 6,
+    "revYearAgo": 180189000,
+    "revGrowth": 29.2,
+    "revCur": "USD"
+   },
+   {
+    "period": "0y",
+    "endDate": "2026-12-31",
+    "eps": 3.11,
+    "epsLow": 3.05,
+    "epsHigh": 3.14,
+    "epsYearAgo": 2.46,
+    "epsAnalysts": 8,
+    "epsGrowth": 26.5,
+    "epsCur": "USD",
+    "rev": 838260000,
+    "revAnalysts": 7,
+    "revYearAgo": 705552000,
+    "revGrowth": 18.8,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1y",
+    "endDate": "2027-12-31",
+    "eps": 3.9,
+    "epsLow": 3.61,
+    "epsHigh": 4.04,
+    "epsYearAgo": 3.11,
+    "epsAnalysts": 8,
+    "epsGrowth": 25.4,
+    "epsCur": "USD",
+    "rev": 1012681000,
+    "revAnalysts": 8,
+    "revYearAgo": 838260000,
+    "revGrowth": 20.8,
+    "revCur": "USD"
+   }
+  ],
+  "changes": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "cur": "USD",
+    "now": 0.87,
+    "d7": 0,
+    "d30": 0,
+    "d90": 3.3,
+    "ago90": 0.85,
+    "up7": 5,
+    "up30": 5,
+    "down7": 0,
+    "down30": 0
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "cur": "USD",
+    "now": 0.88,
+    "d7": 0.4,
+    "d30": 0.4,
+    "d90": 4.1,
+    "ago90": 0.85,
+    "up7": 5,
+    "up30": 5,
+    "down7": 1,
+    "down30": 1
+   },
+   {
+    "period": "0y",
+    "endDate": "2026-12-31",
+    "cur": "USD",
+    "now": 3.11,
+    "d7": 0,
+    "d30": 0,
+    "d90": 2.4,
+    "ago90": 3.03,
+    "up7": 6,
+    "up30": 6,
+    "down7": 1,
+    "down30": 1
+   },
+   {
+    "period": "+1y",
+    "endDate": "2027-12-31",
+    "cur": "USD",
+    "now": 3.9,
+    "d7": 0.3,
+    "d30": 0.3,
+    "d90": 4.7,
+    "ago90": 3.72,
+    "up7": 5,
+    "up30": 6,
+    "down7": 1,
+    "down30": 1
+   }
+  ],
+  "surprises": [
+   {
+    "quarter": "2026-09-30",
+    "actual": 0.84,
+    "estimate": 0.79,
+    "surprisePct": 6.6,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-06-30",
+    "actual": 0.77,
+    "estimate": 0.72,
+    "surprisePct": 7.7,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-03-31",
+    "actual": 0.63,
+    "estimate": 0.64,
+    "surprisePct": -1,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2025-12-31",
+    "actual": 0.68,
+    "estimate": 0.68,
+    "surprisePct": 0.4,
+    "cur": "USD"
+   }
+  ],
+  "beats": 3,
+  "ratings": {
+   "upgrades": 1,
+   "downgrades": 0,
+   "initiations": 0,
+   "ptRaised": 2,
+   "ptLowered": 0,
+   "total": 3,
+   "recent": [
+    {
+     "date": "2026-12-07",
+     "firm": "Susquehanna",
+     "action": "up",
+     "from": "Neutral",
+     "to": "Positive",
+     "ptAction": "Raises",
+     "pt": 135,
+     "ptPrior": 103
+    },
+    {
+     "date": "2026-10-27",
+     "firm": "Rosenblatt",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Maintains",
+     "pt": 165,
+     "ptPrior": 165
+    },
+    {
+     "date": "2026-10-27",
+     "firm": "Susquehanna",
+     "action": "main",
+     "from": "Neutral",
+     "to": "Neutral",
+     "ptAction": "Raises",
+     "pt": 103,
+     "ptPrior": 100
+    }
+   ]
+  },
+  "nextEarnings": {
+   "date": "2027-02-01",
+   "upcoming": true,
+   "estimated": true
+  }
+ },
+ "chart": {
+  "lastBar": "2026-12-24",
+  "numbers": {
+   "price": 94.35,
+   "ma20": 84.71,
+   "ma50": 83.48,
+   "ma150": 100.79,
+   "distMA50": 13.02,
+   "periodHigh": 174.1,
+   "pullbackFromHigh": -45.81,
+   "volRatio20": 0.26,
+   "dryUpRatio": 0.99
+  },
+  "last10": [
+   {
+    "d": "2026-12-11",
+    "o": 77.93,
+    "h": 83.46,
+    "l": 77.93,
+    "c": 82.71,
+    "v": 1507200,
+    "clsPos": 86,
+    "gapPct": 0.06
+   },
+   {
+    "d": "2026-12-14",
+    "o": 82.16,
+    "h": 85.96,
+    "l": 79.9,
+    "c": 80.15,
+    "v": 1203900,
+    "clsPos": 4,
+    "gapPct": -0.66
+   },
+   {
+    "d": "2026-12-15",
+    "o": 81.26,
+    "h": 84.71,
+    "l": 80.49,
+    "c": 81.81,
+    "v": 1216900,
+    "clsPos": 31,
+    "gapPct": 1.38
+   },
+   {
+    "d": "2026-12-16",
+    "o": 86.93,
+    "h": 88.62,
+    "l": 83.78,
+    "c": 87.92,
+    "v": 1197900,
+    "clsPos": 86,
+    "gapPct": 6.26
+   },
+   {
+    "d": "2026-12-17",
+    "o": 92.42,
+    "h": 95.85,
+    "l": 92.11,
+    "c": 95.55,
+    "v": 2033900,
+    "clsPos": 92,
+    "gapPct": 5.12
+   },
+   {
+    "d": "2026-12-18",
+    "o": 95.07,
+    "h": 98.91,
+    "l": 94.01,
+    "c": 97.47,
+    "v": 2497700,
+    "clsPos": 71,
+    "gapPct": -0.5
+   },
+   {
+    "d": "2026-12-21",
+    "o": 98.13,
+    "h": 98.13,
+    "l": 94.41,
+    "c": 96.78,
+    "v": 1515400,
+    "clsPos": 64,
+    "gapPct": 0.68
+   },
+   {
+    "d": "2026-12-22",
+    "o": 92,
+    "h": 95.33,
+    "l": 91.01,
+    "c": 95.07,
+    "v": 1751500,
+    "clsPos": 94,
+    "gapPct": -4.94
+   },
+   {
+    "d": "2026-12-23",
+    "o": 93.47,
+    "h": 96.97,
+    "l": 93.47,
+    "c": 96.78,
+    "v": 1241100,
+    "clsPos": 95,
+    "gapPct": -1.68
+   },
+   {
+    "d": "2026-12-24",
+    "o": 95.86,
+    "h": 96.33,
+    "l": 93.48,
+    "c": 94.35,
+    "v": 395100,
+    "clsPos": 31,
+    "gapPct": -0.95
+   }
+  ],
+  "png3m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/RMBS-3m.png",
+  "png6m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/RMBS-6m.png"
+ },
+ "market": {
+  "verdict": "green",
+  "ko": "🟢 10일선이 20일선 위, 둘 다 오르는 중 (넘은 지 0일째) — 사도 되지만 골라서",
+  "finraKo": "🟢 빚내서 산 주식(마진부채)이 1년 전보다 +12.1% — 정상 범위",
+  "finraLevel": "normal"
+ },
+ "nDeep": null
+}

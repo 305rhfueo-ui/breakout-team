@@ -1,0 +1,666 @@
+{
+ "ticker": "PLMR",
+ "date": "2026-12-26",
+ "session": "2026-12-24",
+ "source": "list",
+ "plan": {
+  "ticker": "PLMR",
+  "name": "팔로마 홀딩스",
+  "sector": "Financial Services",
+  "industry": "Insurance - Property & Casualty",
+  "price": 175.26,
+  "grade": "—",
+  "state": "none",
+  "pivot": null,
+  "stop": null,
+  "distToPivotPct": null,
+  "distToPivotAdr": null,
+  "riskPerSharePct": null,
+  "adrPct": 2.3,
+  "extensionAdr": 1.66,
+  "breakDate": null,
+  "metrics": null,
+  "reasons": [
+   "쉬는 구간 없음"
+  ],
+  "earnings": null
+ },
+ "site": {
+  "rs": {
+   "m1": {
+    "v": -0.031041746091170476,
+    "pct": 65.68981064021641
+   },
+   "m3": {
+    "v": 0.5035594499981214,
+    "pct": 98.33183047790803
+   },
+   "m6": {
+    "v": 0.25148912236823834,
+    "pct": 84.08476104598738
+   }
+  },
+  "ret1m": 4.48,
+  "ret3m": 42.55,
+  "ret6m": 21.39,
+  "marketCap": "4.51B",
+  "volx": 0.49,
+  "volSurgeWk": 0.46,
+  "high52": 99.87,
+  "newHigh52": false,
+  "adr": 2.3,
+  "div50": 11.46,
+  "div200": 31.85,
+  "targetStatus": false,
+  "saleCy": 53.46,
+  "saleNy": 22.62,
+  "epsCy": 32.44,
+  "epsNy": 12.23,
+  "cyTrend": 0.22,
+  "nyTrend": 0.18,
+  "est": {
+   "cyCur": 10.40958,
+   "cy30": 10.38626,
+   "nyCur": 11.68258,
+   "ny30": 11.66214
+  },
+  "fs": {
+   "sale": [
+    54.65,
+    59.73,
+    62.67
+   ],
+   "ni": [
+    13.03,
+    0.06,
+    60.63
+   ],
+   "opm": [
+    22.2,
+    19.17,
+    28.68
+   ],
+   "updated": "2026-09-09 07:33:10"
+  },
+  "qualifiedBy": [],
+  "top2Since": {
+   "m1": null,
+   "m3": "2026-12-24",
+   "m6": null
+  },
+  "top2Streak": {
+   "m1": 0,
+   "m3": 1,
+   "m6": 0
+  }
+ },
+ "eye": null,
+ "detail": {
+  "fetchedAt": "2026-12-26",
+  "nameKo": "팔로마 홀딩스",
+  "nameEn": "PALOMAR HOLDINGS INC",
+  "financials": {
+   "profitLabel": "세전이익",
+   "marginLabel": "세전이익률",
+   "unit": "USD",
+   "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001761312&type=10-Q",
+   "quarters": [
+    {
+     "periodEnd": "2026-09-30",
+     "derived": false,
+     "revenue": 386590000,
+     "profit": 84732000,
+     "netIncome": 65335000,
+     "margin": 21.9,
+     "yoy": {
+      "revenue": 58,
+      "profit": 26.2,
+      "netIncome": 27,
+      "priorEnd": "2025-09-30"
+     }
+    },
+    {
+     "periodEnd": "2026-06-30",
+     "derived": false,
+     "revenue": 314423000,
+     "profit": 69803000,
+     "netIncome": 52592000,
+     "margin": 22.2,
+     "yoy": {
+      "revenue": 54.7,
+      "profit": 16.6,
+      "netIncome": 13,
+      "priorEnd": "2025-06-30"
+     }
+    },
+    {
+     "periodEnd": "2026-03-31",
+     "derived": false,
+     "revenue": 278938000,
+     "profit": 53461000,
+     "netIncome": 42947000,
+     "margin": 19.2,
+     "yoy": {
+      "revenue": 59.7,
+      "profit": -0.5,
+      "netIncome": 0.1,
+      "priorEnd": "2025-03-31"
+     }
+    },
+    {
+     "periodEnd": "2025-12-31",
+     "derived": true,
+     "revenue": 253363000,
+     "profit": 72658000,
+     "netIncome": 56165000,
+     "margin": 28.7,
+     "yoy": {
+      "revenue": 62.7,
+      "profit": 61.6,
+      "netIncome": 60.6,
+      "priorEnd": "2024-12-31"
+     }
+    }
+   ]
+  },
+  "news": {
+   "items": [
+    {
+     "title": "PLMR Crosses Above Average Analyst Target",
+     "url": "https://www.nasdaq.com/articles/plmr-crosses-above-average-analyst-target",
+     "date": "2026-12-25",
+     "publisher": "BNK Invest"
+    },
+    {
+     "title": "Here's Why Palomar (PLMR) is a Strong Momentum Stock",
+     "url": "https://www.nasdaq.com/articles/heres-why-palomar-plmr-strong-momentum-stock-0",
+     "date": "2026-12-16",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Can PLMR Sustain Underwriting Profitability Amid Rapid Business Expansion?",
+     "url": "https://www.nasdaq.com/articles/can-plmr-sustain-underwriting-profitability-amid-rapid-business-expansion",
+     "date": "2026-12-10",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Why Is Palomar (PLMR) Up 7.9% Since Last Earnings Report?",
+     "url": "https://www.nasdaq.com/articles/why-palomar-plmr-79-last-earnings-report",
+     "date": "2026-12-04",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Here's Why Palomar (PLMR) is a Strong Growth Stock",
+     "url": "https://www.nasdaq.com/articles/heres-why-palomar-plmr-strong-growth-stock",
+     "date": "2026-12-04",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Why Palomar (PLMR) is a Top Momentum Stock for the Long-Term",
+     "url": "https://www.nasdaq.com/articles/why-palomar-plmr-top-momentum-stock-long-term",
+     "date": "2026-11-30",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Palomar Holdings, Inc. Raises Full-Year 2026 Adjusted Net Income Guidance to $280M - $285M",
+     "url": "https://www.nasdaq.com/articles/palomar-holdings-inc-raises-full-year-2026-adjusted-net-income-guidance-280m-285m",
+     "date": "2026-11-13",
+     "publisher": "Fintel"
+    },
+    {
+     "title": "Why Palomar (PLMR) is a Top Growth Stock for the Long-Term",
+     "url": "https://www.nasdaq.com/articles/why-palomar-plmr-top-growth-stock-long-term-0",
+     "date": "2026-11-12",
+     "publisher": "Zacks"
+    }
+   ]
+  },
+  "filings": [
+   {
+    "form": "8-K",
+    "filingDate": "2026-11-12",
+    "itemsKo": [
+     "Reg FD 공시"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1761312/000119312526457164/plmr-20261112.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-11-04",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1761312/000119312526447298/plmr-20261104.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-08-11",
+    "itemsKo": [
+     "Reg FD 공시",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1761312/000119312526343050/plmr-20260810.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-08-04",
+    "itemsKo": [
+     "실적 발표",
+     "기타 중요사건"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1761312/000119312526332846/plmr-20260804.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-05-29",
+    "itemsKo": [
+     "Reg FD 공시",
+     "기타 중요사건",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1761312/000119312526246399/plmr-20260529.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-05-26",
+    "itemsKo": [
+     "임원 변동",
+     "주주총회 표결",
+     "Reg FD 공시"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1761312/000119312526239334/plmr-20260521.htm"
+   }
+  ],
+  "krReports": {
+   "total": 0,
+   "reports": []
+  }
+ },
+ "detailNote": null,
+ "reportPdfs": [],
+ "cnbc": [],
+ "kis": {
+  "ticker": "PLMR",
+  "fetchedAt": "2026-12-26",
+  "source": "한국투자증권 Open API",
+  "per": 21.93,
+  "pbr": 4.68,
+  "eps": 7.99,
+  "bps": 37.47,
+  "shares": 26294900,
+  "marketCapM": 4608,
+  "high52": 175.51,
+  "high52Date": "2026-12-24",
+  "low52": 100.1799,
+  "low52Date": "2026-06-03",
+  "last": 175.26,
+  "prevClose": 173.29,
+  "nameKo": "팔로마 홀딩스",
+  "nameEn": "PALOMAR HOLDINGS INC",
+  "listedOn": "2019-04-16",
+  "exchange": "나스닥",
+  "listedShares": 26294900
+ },
+ "estimates": {
+  "ticker": "PLMR",
+  "url": "https://finance.yahoo.com/quote/PLMR/analysis/",
+  "fetchedAt": "2026-12-26",
+  "source": "Yahoo Finance",
+  "periods": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "eps": 2.73,
+    "epsLow": 2.66,
+    "epsHigh": 2.82,
+    "epsYearAgo": 2.24,
+    "epsAnalysts": 7,
+    "epsGrowth": 22,
+    "epsCur": "USD",
+    "rev": 322648000,
+    "revAnalysts": 5,
+    "revYearAgo": 235001000,
+    "revGrowth": 37.3,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "eps": 2.64,
+    "epsLow": 2.29,
+    "epsHigh": 3.23,
+    "epsYearAgo": 2.31,
+    "epsAnalysts": 7,
+    "epsGrowth": 14.2,
+    "epsCur": "USD",
+    "rev": 342808500,
+    "revAnalysts": 4,
+    "revYearAgo": 262848000,
+    "revGrowth": 30.4,
+    "revCur": "USD"
+   },
+   {
+    "period": "0y",
+    "endDate": "2026-12-31",
+    "eps": 10.41,
+    "epsLow": 10.34,
+    "epsHigh": 10.5,
+    "epsYearAgo": 7.86,
+    "epsAnalysts": 7,
+    "epsGrowth": 32.4,
+    "epsCur": "USD",
+    "rev": 1240194400,
+    "revAnalysts": 5,
+    "revYearAgo": 808131000,
+    "revGrowth": 53.5,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1y",
+    "endDate": "2027-12-31",
+    "eps": 11.68,
+    "epsLow": 10.91,
+    "epsHigh": 13.08,
+    "epsYearAgo": 10.41,
+    "epsAnalysts": 7,
+    "epsGrowth": 12.2,
+    "epsCur": "USD",
+    "rev": 1520758200,
+    "revAnalysts": 5,
+    "revYearAgo": 1240194400,
+    "revGrowth": 22.6,
+    "revCur": "USD"
+   }
+  ],
+  "changes": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "cur": "USD",
+    "now": 2.73,
+    "d7": 0,
+    "d30": -0.8,
+    "d90": -3.8,
+    "ago90": 2.84,
+    "up7": 0,
+    "up30": 1,
+    "down7": 1,
+    "down30": 5
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "cur": "USD",
+    "now": 2.64,
+    "d7": 0,
+    "d30": -1.5,
+    "d90": -2.1,
+    "ago90": 2.69,
+    "up7": 1,
+    "up30": 2,
+    "down7": 1,
+    "down30": 2
+   },
+   {
+    "period": "0y",
+    "endDate": "2026-12-31",
+    "cur": "USD",
+    "now": 10.41,
+    "d7": 0,
+    "d30": 0.2,
+    "d90": 3,
+    "ago90": 10.1,
+    "up7": 1,
+    "up30": 7,
+    "down7": 0,
+    "down30": 0
+   },
+   {
+    "period": "+1y",
+    "endDate": "2027-12-31",
+    "cur": "USD",
+    "now": 11.68,
+    "d7": 0,
+    "d30": 0.2,
+    "d90": 2.8,
+    "ago90": 11.37,
+    "up7": 1,
+    "up30": 5,
+    "down7": 0,
+    "down30": 1
+   }
+  ],
+  "surprises": [
+   {
+    "quarter": "2026-09-30",
+    "actual": 3.01,
+    "estimate": 2.59,
+    "surprisePct": 16.3,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-06-30",
+    "actual": 2.36,
+    "estimate": 2.21,
+    "surprisePct": 6.6,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-03-31",
+    "actual": 2.31,
+    "estimate": 2.2,
+    "surprisePct": 5.1,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2025-12-31",
+    "actual": 2.24,
+    "estimate": 2.09,
+    "surprisePct": 7.1,
+    "cur": "USD"
+   }
+  ],
+  "beats": 4,
+  "ratings": {
+   "upgrades": 0,
+   "downgrades": 0,
+   "initiations": 0,
+   "ptRaised": 4,
+   "ptLowered": 1,
+   "total": 5,
+   "recent": [
+    {
+     "date": "2026-11-10",
+     "firm": "Keefe, Bruyette & Woods",
+     "action": "main",
+     "from": "Outperform",
+     "to": "Outperform",
+     "ptAction": "Raises",
+     "pt": 172,
+     "ptPrior": 161
+    },
+    {
+     "date": "2026-11-06",
+     "firm": "Truist Securities",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Raises",
+     "pt": 175,
+     "ptPrior": 168
+    },
+    {
+     "date": "2026-11-06",
+     "firm": "Piper Sandler",
+     "action": "main",
+     "from": "Overweight",
+     "to": "Overweight",
+     "ptAction": "Raises",
+     "pt": 174,
+     "ptPrior": 165
+    },
+    {
+     "date": "2026-11-05",
+     "firm": "Evercore ISI Group",
+     "action": "main",
+     "from": "Outperform",
+     "to": "Outperform",
+     "ptAction": "Raises",
+     "pt": 155,
+     "ptPrior": 152
+    },
+    {
+     "date": "2026-10-09",
+     "firm": "JP Morgan",
+     "action": "main",
+     "from": "Overweight",
+     "to": "Overweight",
+     "ptAction": "Lowers",
+     "pt": 156,
+     "ptPrior": 167
+    }
+   ]
+  },
+  "nextEarnings": {
+   "date": "2027-02-11",
+   "upcoming": true,
+   "estimated": true
+  }
+ },
+ "chart": {
+  "lastBar": "2026-12-24",
+  "numbers": {
+   "price": 175.26,
+   "ma20": 168.34,
+   "ma50": 157.42,
+   "ma150": 137.72,
+   "distMA50": 11.33,
+   "periodHigh": 175.85,
+   "pullbackFromHigh": -0.34,
+   "volRatio20": 0.47,
+   "dryUpRatio": 0.9
+  },
+  "last10": [
+   {
+    "d": "2026-12-11",
+    "o": 167.46,
+    "h": 167.55,
+    "l": 163.09,
+    "c": 163.18,
+    "v": 376800,
+    "clsPos": 2,
+    "gapPct": -0.09
+   },
+   {
+    "d": "2026-12-14",
+    "o": 160.9,
+    "h": 167.41,
+    "l": 160.01,
+    "c": 166.91,
+    "v": 309800,
+    "clsPos": 93,
+    "gapPct": -1.4
+   },
+   {
+    "d": "2026-12-15",
+    "o": 166.9,
+    "h": 167.08,
+    "l": 164.96,
+    "c": 165.37,
+    "v": 283400,
+    "clsPos": 20,
+    "gapPct": -0.01
+   },
+   {
+    "d": "2026-12-16",
+    "o": 162.16,
+    "h": 164.41,
+    "l": 159.86,
+    "c": 162.92,
+    "v": 278400,
+    "clsPos": 67,
+    "gapPct": -1.94
+   },
+   {
+    "d": "2026-12-17",
+    "o": 164.75,
+    "h": 167.53,
+    "l": 161.82,
+    "c": 167.52,
+    "v": 276300,
+    "clsPos": 100,
+    "gapPct": 1.12
+   },
+   {
+    "d": "2026-12-18",
+    "o": 168.37,
+    "h": 170.24,
+    "l": 166.8,
+    "c": 168.84,
+    "v": 437700,
+    "clsPos": 59,
+    "gapPct": 0.51
+   },
+   {
+    "d": "2026-12-21",
+    "o": 170.1,
+    "h": 172.1,
+    "l": 168.67,
+    "c": 170.91,
+    "v": 233000,
+    "clsPos": 65,
+    "gapPct": 0.75
+   },
+   {
+    "d": "2026-12-22",
+    "o": 174.22,
+    "h": 174.72,
+    "l": 170.5,
+    "c": 171.55,
+    "v": 191700,
+    "clsPos": 25,
+    "gapPct": 1.94
+   },
+   {
+    "d": "2026-12-23",
+    "o": 174.54,
+    "h": 174.54,
+    "l": 172.5,
+    "c": 173.29,
+    "v": 141600,
+    "clsPos": 39,
+    "gapPct": 1.74
+   },
+   {
+    "d": "2026-12-24",
+    "o": 174.55,
+    "h": 175.51,
+    "l": 173.11,
+    "c": 175.26,
+    "v": 117200,
+    "clsPos": 90,
+    "gapPct": 0.73
+   }
+  ],
+  "png3m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/PLMR-3m.png",
+  "png6m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/PLMR-6m.png"
+ },
+ "market": {
+  "verdict": "green",
+  "ko": "🟢 10일선이 20일선 위, 둘 다 오르는 중 (넘은 지 0일째) — 사도 되지만 골라서",
+  "finraKo": "🟢 빚내서 산 주식(마진부채)이 1년 전보다 +12.1% — 정상 범위",
+  "finraLevel": "normal"
+ },
+ "nDeep": {
+  "nVerdict": "충족",
+  "headline": "작물보험 확대와 보증 사업 인수가 보험료를 끌어올리는 중 — 손해율도 함께 올랐다",
+  "researchedOn": "2026-11-24"
+ }
+}

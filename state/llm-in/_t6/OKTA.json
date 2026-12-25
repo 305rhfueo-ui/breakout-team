@@ -1,0 +1,392 @@
+{
+ "ticker": "OKTA",
+ "date": "2026-12-26",
+ "session": "2026-12-24",
+ "source": "watch",
+ "plan": {
+  "ticker": "OKTA",
+  "name": null,
+  "sector": "Technology",
+  "industry": "Software - Infrastructure",
+  "grade": "A",
+  "state": "pre",
+  "asOf": "2026-12-24",
+  "price": 230.47,
+  "pivot": 244.99,
+  "pivotDate": "2026-12-03",
+  "stop": 229.92,
+  "riskPerSharePct": 6.15,
+  "weightPct": 8.1,
+  "weightCapped": false,
+  "distToPivotPct": -5.93,
+  "distToPivotAdr": -0.91,
+  "extensionAdr": 0.99,
+  "chase": false,
+  "adrPct": 6.54,
+  "ma10": 215.63,
+  "dollarVol20M": 816.4,
+  "liquid": true,
+  "reasons": [
+   "선행 상승 +49%",
+   "베이스 3.2주",
+   "깊이 22.4%",
+   "저점 상승 1회",
+   "진폭 0.56배 · 10일 종가폭 2.4 ADR",
+   "10일선 +1 ADR · 20일선 +1 ADR",
+   "20일선 기울기 +3.15%"
+  ],
+  "fails": [],
+  "metrics": {
+   "baseBars": 16,
+   "baseWeeks": 3.2,
+   "depthPct": 22.4,
+   "priorMovePct": 49.2,
+   "higherLows": 1,
+   "contraction": 0.56,
+   "closeRange10Adr": 2.4,
+   "surf10": 0.99,
+   "surf20": 1.05,
+   "slope20": 3.15,
+   "baseLow": 190,
+   "lastSwingLow": 191.36
+  },
+  "catalyst": null,
+  "earnings": null,
+  "blocked": null,
+  "shadowBook": null,
+  "watch": true,
+  "score": 64.1
+ },
+ "site": null,
+ "eye": {
+  "score": 9,
+  "reasons": [
+   "최근 2주 가격 흔들림이 그 전 2주의 0.56배로 줄었다",
+   "최근 1주 거래량이 한 달 평균의 0.7배로 줄었다(팔 사람이 줄어듦)",
+   "가격 변동폭이 최근 석 달 중 가장 좁은 수준(0.22, 최저 0.21)",
+   "넘어야 할 선 $235 바로 아래(-1.93%)",
+   "1년 최고가의 94.07% 자리"
+  ],
+  "resistance": 235
+ },
+ "detail": {
+  "fetchedAt": "2026-12-26",
+  "nameKo": "옥타",
+  "nameEn": "OKTA INC",
+  "financials": {
+   "profitLabel": "영업이익",
+   "marginLabel": "영업이익률",
+   "unit": "USD",
+   "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001660134&type=10-Q",
+   "quarters": [
+    {
+     "periodEnd": "2026-10-31",
+     "derived": false,
+     "revenue": 834000000,
+     "profit": 103000000,
+     "netIncome": 121000000,
+     "margin": 12.4,
+     "yoy": {
+      "revenue": 12.4,
+      "profit": 347.8,
+      "netIncome": 181.4,
+      "priorEnd": "2025-10-31"
+     }
+    },
+    {
+     "periodEnd": "2026-07-31",
+     "derived": false,
+     "revenue": 805000000,
+     "profit": 107000000,
+     "netIncome": 116000000,
+     "margin": 13.3,
+     "yoy": {
+      "revenue": 10.6,
+      "profit": 161,
+      "netIncome": 73.1,
+      "priorEnd": "2025-07-31"
+     }
+    },
+    {
+     "periodEnd": "2026-04-30",
+     "derived": false,
+     "revenue": 765000000,
+     "profit": 56000000,
+     "netIncome": 74000000,
+     "margin": 7.3,
+     "yoy": {
+      "revenue": 11.2,
+      "profit": 43.6,
+      "netIncome": 19.4,
+      "priorEnd": "2025-04-30"
+     }
+    },
+    {
+     "periodEnd": "2026-01-31",
+     "derived": true,
+     "revenue": 761000000,
+     "profit": 46000000,
+     "netIncome": 63000000,
+     "margin": 6,
+     "yoy": {
+      "revenue": 11.6,
+      "profit": 475,
+      "netIncome": 173.9,
+      "priorEnd": "2025-01-31"
+     }
+    }
+   ]
+  },
+  "news": {
+   "items": [
+    {
+     "title": "Investors Heavily Search Okta, Inc. (OKTA): Here is What You Need to Know",
+     "url": "https://www.nasdaq.com/articles/investors-heavily-search-okta-inc-okta-here-what-you-need-know-0",
+     "date": "2026-12-24",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Adobe vs. Okta: Which Stock Is a Better Buy for 2027?",
+     "url": "https://www.nasdaq.com/articles/adobe-vs-okta-which-stock-better-buy-2027",
+     "date": "2026-12-23",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "Will Okta's AI Agent Strategy Unlock a New Growth Opportunity?",
+     "url": "https://www.nasdaq.com/articles/will-oktas-ai-agent-strategy-unlock-new-growth-opportunity",
+     "date": "2026-12-21",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Okta, Inc. Appoints Padmanabhan Srinivasan to Board of Directors and Amends Bylaws",
+     "url": "https://www.nasdaq.com/articles/okta-inc-appoints-padmanabhan-srinivasan-board-directors-and-amends-bylaws",
+     "date": "2026-12-18",
+     "publisher": "Fintel"
+    }
+   ]
+  },
+  "filings": [
+   {
+    "form": "8-K",
+    "filingDate": "2026-12-18",
+    "itemsKo": [
+     "임원 변동",
+     "5.03",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1660134/000166013426000089/okta-20261217.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-12-01",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1660134/000166013426000086/okta-20261201.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-09-18",
+    "itemsKo": [
+     "임원 변동",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1660134/000166013426000072/okta-20260914.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-08-26",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1660134/000166013426000068/okta-20260826.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-06-23",
+    "itemsKo": [
+     "임원 변동",
+     "주주총회 표결",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1660134/000166013426000054/okta-20260618.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-05-28",
+    "itemsKo": [
+     "실적 발표",
+     "Reg FD 공시",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1660134/000166013426000050/okta-20260528.htm"
+   }
+  ],
+  "krReports": {
+   "total": 1,
+   "reports": [
+    {
+     "date": "2026-09-17",
+     "broker": "키움증권",
+     "analyst": "김승혁",
+     "title": "[옥타 (NAS:OKTA)] AI 에이전트 시대가 여는 기회",
+     "summary": "- Okta는 기업용 Identity 보안 플랫폼, 벤더 중립성과 폭넓은 연동 생태계가 강점- 대형 고객 강세와 OIG 중심 신제품 판매 증가로 Q2 호실적 및 cRPO 성장 재가속- AI 에이전트는 초기 대형 계약과 개방형 표준 선점 진행 중, 중장기 성장 동력 기대",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlmxlzgkgmikeggcgxeggx.pdf",
+     "pages": "6"
+    }
+   ]
+  }
+ },
+ "detailNote": null,
+ "reportPdfs": [
+  {
+   "file": "OKTA-report1.pdf",
+   "broker": "키움증권",
+   "analyst": "김승혁",
+   "date": "2026-09-17",
+   "title": "[옥타 (NAS:OKTA)] AI 에이전트 시대가 여는 기회",
+   "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlmxlzgkgmikeggcgxeggx.pdf",
+   "pages": "6"
+  }
+ ],
+ "cnbc": null,
+ "kis": null,
+ "estimates": null,
+ "chart": {
+  "lastBar": "2026-12-24",
+  "numbers": {
+   "price": 230.47,
+   "ma20": 214.71,
+   "ma50": 203.15,
+   "ma150": 170.24,
+   "distMA50": 13.45,
+   "periodHigh": 244.99,
+   "pullbackFromHigh": -5.93,
+   "volRatio20": 0.26,
+   "dryUpRatio": 0.7
+  },
+  "last10": [
+   {
+    "d": "2026-12-11",
+    "o": 193.93,
+    "h": 199.98,
+    "l": 191.36,
+    "c": 195.5,
+    "v": 4154600,
+    "clsPos": 48,
+    "gapPct": -1.2
+   },
+   {
+    "d": "2026-12-14",
+    "o": 194,
+    "h": 205.8,
+    "l": 192.35,
+    "c": 196.33,
+    "v": 2309600,
+    "clsPos": 30,
+    "gapPct": -0.77
+   },
+   {
+    "d": "2026-12-15",
+    "o": 201.39,
+    "h": 209.77,
+    "l": 194.02,
+    "c": 206.54,
+    "v": 2297200,
+    "clsPos": 79,
+    "gapPct": 2.58
+   },
+   {
+    "d": "2026-12-16",
+    "o": 209.25,
+    "h": 211.96,
+    "l": 201.69,
+    "c": 209.54,
+    "v": 2629200,
+    "clsPos": 76,
+    "gapPct": 1.31
+   },
+   {
+    "d": "2026-12-17",
+    "o": 215.86,
+    "h": 216.31,
+    "l": 209.55,
+    "c": 212.77,
+    "v": 2923100,
+    "clsPos": 48,
+    "gapPct": 3.02
+   },
+   {
+    "d": "2026-12-18",
+    "o": 217.87,
+    "h": 229,
+    "l": 216.91,
+    "c": 223.88,
+    "v": 5631700,
+    "clsPos": 58,
+    "gapPct": 2.4
+   },
+   {
+    "d": "2026-12-21",
+    "o": 227.63,
+    "h": 230.37,
+    "l": 219.97,
+    "c": 224.23,
+    "v": 2349200,
+    "clsPos": 41,
+    "gapPct": 1.68
+   },
+   {
+    "d": "2026-12-22",
+    "o": 222.32,
+    "h": 226.5,
+    "l": 218.34,
+    "c": 225.95,
+    "v": 2345400,
+    "clsPos": 93,
+    "gapPct": -0.85
+   },
+   {
+    "d": "2026-12-23",
+    "o": 226.27,
+    "h": 232,
+    "l": 225.46,
+    "c": 231.07,
+    "v": 1943300,
+    "clsPos": 86,
+    "gapPct": 0.14
+   },
+   {
+    "d": "2026-12-24",
+    "o": 231.55,
+    "h": 233.83,
+    "l": 229.43,
+    "c": 230.47,
+    "v": 978800,
+    "clsPos": 24,
+    "gapPct": 0.21
+   }
+  ],
+  "png3m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/OKTA-3m.png",
+  "png6m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/OKTA-6m.png"
+ },
+ "market": {
+  "verdict": "green",
+  "ko": "🟢 10일선이 20일선 위, 둘 다 오르는 중 (넘은 지 0일째) — 사도 되지만 골라서",
+  "finraKo": "🟢 빚내서 산 주식(마진부채)이 1년 전보다 +12.1% — 정상 범위",
+  "finraLevel": "normal"
+ },
+ "nDeep": {
+  "nVerdict": "충족",
+  "headline": "Okta Identity Governance 등 신제품이 계약액의 약 30%를 차지하며 성장 재가속을 이끈다",
+  "researchedOn": "2026-12-16"
+ }
+}

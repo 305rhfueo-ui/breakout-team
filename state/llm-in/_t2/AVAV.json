@@ -1,0 +1,325 @@
+{
+ "ticker": "AVAV",
+ "sector": "Industrials",
+ "industry": "Aerospace & Defense",
+ "nameKo": "에어로바이런먼트",
+ "site": {
+  "targetStatus": false,
+  "saleCy": 13.99,
+  "saleNy": 15.34,
+  "epsCy": 12.73,
+  "epsNy": 24.04,
+  "est": {
+   "cyCur": 3.73126,
+   "cy30": 3.2638,
+   "nyCur": 4.62832,
+   "ny30": 4.40823
+  },
+  "newHigh52": false,
+  "bbCenterBrk5d": false,
+  "fs": {
+   "sale": [
+    5.68,
+    133.27,
+    143.41
+   ],
+   "ni": [
+    "적자축소",
+    279.1,
+    "적자확대"
+   ],
+   "opm": [
+    -2.26,
+    8.87,
+    -65.79
+   ],
+   "updated": "2026-09-21 06:45:19"
+  },
+  "qualifiedBy": [],
+  "top2Since": {
+   "m1": "2026-12-17",
+   "m3": null,
+   "m6": null
+  },
+  "top2Streak": {
+   "m1": 6,
+   "m3": 0,
+   "m6": 0
+  }
+ },
+ "detail": {
+  "fetchedAt": "2026-12-26",
+  "nameKo": "에어로바이런먼트",
+  "nameEn": "AEROVIRONMENT INC",
+  "financials": {
+   "profitLabel": "영업이익",
+   "marginLabel": "영업이익률",
+   "unit": "USD",
+   "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001368622&type=10-Q",
+   "quarters": [
+    {
+     "periodEnd": "2026-10-31",
+     "derived": false,
+     "revenue": 549470000,
+     "profit": 7145000,
+     "netIncome": 12827000,
+     "margin": 1.3,
+     "yoy": {
+      "revenue": 16.3,
+      "profit": 123.6,
+      "netIncome": 175,
+      "priorEnd": "2025-11-01"
+     }
+    },
+    {
+     "periodEnd": "2026-08-01",
+     "derived": false,
+     "revenue": 480490000,
+     "profit": -10871000,
+     "netIncome": -5066000,
+     "margin": -2.3,
+     "yoy": {
+      "revenue": 5.7,
+      "profit": 84.3,
+      "netIncome": 92.5,
+      "priorEnd": "2025-08-02"
+     }
+    },
+    {
+     "periodEnd": "2026-04-30",
+     "derived": true,
+     "revenue": 641616000,
+     "profit": 56941000,
+     "netIncome": 63174000,
+     "margin": 8.9,
+     "yoy": {
+      "revenue": 133.3,
+      "profit": 312.1,
+      "netIncome": 279.1,
+      "priorEnd": "2025-04-30"
+     }
+    },
+    {
+     "periodEnd": "2026-01-31",
+     "derived": false,
+     "revenue": 408045000,
+     "profit": -268440000,
+     "netIncome": -243823000,
+     "margin": -65.8,
+     "yoy": {
+      "revenue": 143.4,
+      "profit": -8595.8,
+      "netIncome": -13801,
+      "priorEnd": "2025-01-25"
+     }
+    }
+   ]
+  },
+  "news": {
+   "items": [
+    {
+     "title": "Can AVAV's Directed Energy Business Become a Key Growth Driver?",
+     "url": "https://www.nasdaq.com/articles/can-avavs-directed-energy-business-become-key-growth-driver",
+     "date": "2026-12-21",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Can AVAV's P550 Drone Create New Opportunities in the Defense Market?",
+     "url": "https://www.nasdaq.com/articles/can-avavs-p550-drone-create-new-opportunities-defense-market",
+     "date": "2026-12-18",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "How Is AVAV Advancing Its Role in Orbital Battlespace Optimization?",
+     "url": "https://www.nasdaq.com/articles/how-avav-advancing-its-role-orbital-battlespace-optimization",
+     "date": "2026-12-16",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Can AVAV's Record Backlog Drive Growth Amid Rising Defense Spending?",
+     "url": "https://www.nasdaq.com/articles/can-avavs-record-backlog-drive-growth-amid-rising-defense-spending",
+     "date": "2026-12-15",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Here's How Much You'd Have If You Invested $1000 in AeroVironment a Decade Ago",
+     "url": "https://www.nasdaq.com/articles/heres-how-much-youd-have-if-you-invested-1000-aerovironment-decade-ago",
+     "date": "2026-12-15",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Why AeroVironment Stock Surged This Week",
+     "url": "https://www.nasdaq.com/articles/why-aerovironment-stock-surged-week",
+     "date": "2026-12-11",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "AeroVironment (AVAV) Upgraded to Strong Buy: Here's What You Should Know",
+     "url": "https://www.nasdaq.com/articles/aerovironment-avav-upgraded-strong-buy-heres-what-you-should-know",
+     "date": "2026-12-11",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Wall Street Analysts See a 49.13% Upside in AeroVironment (AVAV): Can the Stock Really Move This High?",
+     "url": "https://www.nasdaq.com/articles/wall-street-analysts-see-4913-upside-aerovironment-avav-can-stock-really-move-high",
+     "date": "2026-12-11",
+     "publisher": "Zacks"
+    }
+   ]
+  },
+  "filings": [
+   {
+    "form": "8-K",
+    "filingDate": "2026-12-08",
+    "itemsKo": [
+     "실적 발표",
+     "Reg FD 공시",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1368622/000110465926135575/avav-20261208x8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-11-04",
+    "itemsKo": [
+     "중요 계약 체결",
+     "2.03"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1368622/000110465926122416/tm2628954d1_8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-09-30",
+    "itemsKo": [
+     "주주총회 표결"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1368622/000110465926112083/tm2626631d1_8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-09-09",
+    "itemsKo": [
+     "실적 발표",
+     "Reg FD 공시",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1368622/000110465926106304/avav-20260909x8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-08-07",
+    "itemsKo": [
+     "임원 변동",
+     "Reg FD 공시",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1368622/000110465926092413/tm2622497d1_8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-07-29",
+    "itemsKo": [
+     "임원 변동",
+     "Reg FD 공시",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1368622/000110465926087871/tm2621437d1_8k.htm"
+   }
+  ],
+  "krReports": {
+   "total": 2,
+   "reports": [
+    {
+     "date": "2026-07-01",
+     "broker": "키움증권",
+     "analyst": "김승혁",
+     "title": "[에어로바이런먼트 (NAS:AVAV)] 의심을 안심으로",
+     "summary": "- 에어로바이런먼트는 무인기, 자폭 드론, 안티드론 솔루션 등을 개발하는 방산 기업- FY4Q26 실적은 매출 YoY 133% 증가와 마진 22% 회복으로 시장 기대치를 상회- 전분기 이후 부진한 흐름은 회복 가능하나, 추세적 상승은 대형 수주 소식이 필요",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlglzlckckglgigcgxeggx.pdf",
+     "pages": "10"
+    },
+    {
+     "date": "2026-03-13",
+     "broker": "키움증권",
+     "analyst": "김승혁",
+     "title": "[에어로바이런먼트 (NAS:AVAV)] 힘들 때 웃는 자가 일류다",
+     "summary": "- 에어로바이런먼트는 무인기, 자폭 드론, 안티드론 솔루션 등을 개발하는 방산 기업- FY3Q26 실적은 정부 셧다운과 일회성 프로그램 중단 등으로 시장 기대치를 하회- 탄탄한 수주 잔고, 대규모 국방 계약, 생산 능력 확장 기반 중장기적 실적 회복 전망",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqqiixikklcgkekgcgxeggx.pdf",
+     "pages": "11"
+    }
+   ]
+  }
+ },
+ "cnbc": [
+  {
+   "title": "Stocks making the biggest moves after hours: AeroVironment, Lululemon, Synopsys & more",
+   "url": "https://www.cnbc.com/2026/12/08/stocks-moving-the-most-today-live-updates.html",
+   "date": "2026-12-08",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Stocks making the biggest moves midday: Oracle, AeroVironment, Micron & more",
+   "url": "https://www.cnbc.com/2026/09/10/stocks-making-the-biggest-moves-midday-orcl-avav-aeo-mu-m.html",
+   "date": "2026-09-10",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Stocks making the biggest moves premarket: Macy's, Meta, Apple, Novartis, more",
+   "url": "https://www.cnbc.com/2026/09/10/stocks-making-the-biggest-moves-premarket-.html",
+   "date": "2026-09-10",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Stocks making the biggest moves after hours: AeroVironment, American Eagle",
+   "url": "https://www.cnbc.com/2026/09/09/stocks-making-the-biggest-moves-after-hours-avav-aeo-coo.html",
+   "date": "2026-09-09",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Cramer's lightning round: Buy Howmet Aerospace",
+   "url": "https://www.cnbc.com/2026/09/02/cramers-lightning-round-buy-howmet-aerospace.html",
+   "date": "2026-09-02",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "AeroVironment CEO: Defense demand is positioned to remain strong for years",
+   "url": "https://www.cnbc.com/video/2026/09/10/aerovironment-ceo-defense-demand-is-positioned-to-remain-strong-for-years.html",
+   "date": "2026-09-10",
+   "publisher": "CNBC",
+   "kind": "video"
+  }
+ ],
+ "kis": {
+  "ticker": "AVAV",
+  "fetchedAt": "2026-12-26",
+  "source": "한국투자증권 Open API",
+  "per": 38.68,
+  "pbr": 1.56,
+  "eps": 3.5,
+  "bps": 86.96,
+  "shares": 50817700,
+  "marketCapM": 6880,
+  "high52": 408.25,
+  "high52Date": "2026-01-16",
+  "low52": 84.265,
+  "low52Date": "2026-11-25",
+  "last": 135.39,
+  "prevClose": 137.47,
+  "nameKo": "에어로바이런먼트",
+  "nameEn": "AEROVIRONMENT INC",
+  "listedOn": null,
+  "exchange": "나스닥",
+  "listedShares": 50817700
+ }
+}

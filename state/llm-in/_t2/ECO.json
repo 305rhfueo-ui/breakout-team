@@ -1,0 +1,144 @@
+{
+ "ticker": "ECO",
+ "sector": "Industrials",
+ "industry": "Marine Shipping",
+ "nameKo": "오케아니스 에코 탱커스",
+ "site": {
+  "targetStatus": true,
+  "saleCy": 368.28,
+  "saleNy": -44.44,
+  "epsCy": 647.21,
+  "epsNy": -55.48,
+  "est": {
+   "cyCur": 28.17,
+   "cy30": 15.33,
+   "nyCur": 12.54,
+   "ny30": 5.93
+  },
+  "newHigh52": false,
+  "bbCenterBrk5d": true,
+  "fs": {
+   "sale": [
+    239.4,
+    112.31,
+    48.91
+   ],
+   "ni": [
+    756.59,
+    603.4,
+    350.62
+   ],
+   "opm": [
+    74.97,
+    57.62,
+    54.07
+   ],
+   "updated": "2026-09-15 06:32:53"
+  },
+  "qualifiedBy": [],
+  "top2Since": {
+   "m1": null,
+   "m3": null,
+   "m6": "2026-12-16"
+  },
+  "top2Streak": {
+   "m1": 0,
+   "m3": 0,
+   "m6": 7
+  }
+ },
+ "detail": {
+  "fetchedAt": "2026-12-26",
+  "nameKo": "오케아니스 에코 탱커스",
+  "nameEn": "OKEANIS ECO TANKERS CORP",
+  "financialsError": "매출 태그 없음",
+  "news": {
+   "items": [
+    {
+     "title": "Do Okeanis Eco Tankers' Fleet Upgrade Efforts Signal More Upside?",
+     "url": "https://www.nasdaq.com/articles/do-okeanis-eco-tankers-fleet-upgrade-efforts-signal-more-upside",
+     "date": "2026-12-23",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Buy the Dip in These Shipping Stocks Following Their Massive Dividends: ECO, INSW",
+     "url": "https://www.nasdaq.com/articles/buy-dip-these-shipping-stocks-following-their-massive-dividends-eco-insw",
+     "date": "2026-12-14",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Why Is Okeanis Eco Tankers Corp. (ECO) Down 2.4% Since Last Earnings Report?",
+     "url": "https://www.nasdaq.com/articles/why-okeanis-eco-tankers-corp-eco-down-24-last-earnings-report",
+     "date": "2026-12-11",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Earnings Estimates Rising for Okeanis Eco Tankers Corp. (ECO): Will It Gain?",
+     "url": "https://www.nasdaq.com/articles/earnings-estimates-rising-okeanis-eco-tankers-corp-eco-will-it-gain",
+     "date": "2026-12-09",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Okeanis Eco Tankers Gains 141% in a Year:Time to Buy the Stock Now?",
+     "url": "https://www.nasdaq.com/articles/okeanis-eco-tankers-gains-141-year-time-buy-stock-now",
+     "date": "2026-12-09",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "3 Reasons Why Growth Investors Shouldn't Overlook Okeanis Eco Tankers Corp. (ECO)",
+     "url": "https://www.nasdaq.com/articles/3-reasons-why-growth-investors-shouldnt-overlook-okeanis-eco-tankers-corp-eco",
+     "date": "2026-12-02",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "INSW or ECO: Which Shipping Stock Is the Smarter Investment Option?",
+     "url": "https://www.nasdaq.com/articles/insw-or-eco-which-shipping-stock-smarter-investment-option",
+     "date": "2026-12-01",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Is ECO a Buy Now as Soaring Earnings Offset Debt and Dilution Risks?",
+     "url": "https://www.nasdaq.com/articles/eco-buy-now-soaring-earnings-offset-debt-and-dilution-risks",
+     "date": "2026-11-19",
+     "publisher": "Zacks"
+    }
+   ]
+  },
+  "filings": [],
+  "krReports": {
+   "total": 0,
+   "reports": []
+  }
+ },
+ "cnbc": [
+  {
+   "title": "The hottest trade of the year so far isn't AI. It's tanker stocks",
+   "url": "https://www.cnbc.com/2026/09/30/the-hottest-trade-of-the-year-so-far-isnt-ai-its-tanker-stocks.html",
+   "date": "2026-09-30",
+   "publisher": "CNBC",
+   "kind": "article"
+  }
+ ],
+ "kis": {
+  "ticker": "ECO",
+  "fetchedAt": "2026-12-26",
+  "source": "한국투자증권 Open API",
+  "per": 5.1,
+  "pbr": 3.61,
+  "eps": 17.65,
+  "bps": 24.9,
+  "shares": 39044655,
+  "marketCapM": 3511,
+  "high52": 94.097,
+  "high52Date": "2026-10-29",
+  "low52": 24.9664,
+  "low52Date": "2026-01-02",
+  "last": 89.93,
+  "prevClose": 88.9,
+  "nameKo": "오케아니스 에코 탱커스",
+  "nameEn": "OKEANIS ECO TANKERS CORP",
+  "listedOn": "2023-12-11",
+  "exchange": "뉴욕거래소",
+  "listedShares": 39044655
+ }
+}

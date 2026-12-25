@@ -1,0 +1,612 @@
+{
+ "ticker": "CHKP",
+ "date": "2026-12-26",
+ "session": "2026-12-24",
+ "source": "list",
+ "plan": {
+  "ticker": "CHKP",
+  "name": "체크 포인트 소프트웨어 테크놀로지스",
+  "sector": "Technology",
+  "industry": "Software - Infrastructure",
+  "price": 185.56,
+  "grade": "—",
+  "state": "none",
+  "pivot": null,
+  "stop": null,
+  "distToPivotPct": null,
+  "distToPivotAdr": null,
+  "riskPerSharePct": null,
+  "adrPct": 3.58,
+  "extensionAdr": 1.68,
+  "breakDate": null,
+  "metrics": null,
+  "reasons": [
+   "쉬는 구간 없음"
+  ],
+  "earnings": null
+ },
+ "site": {
+  "rs": {
+   "m1": {
+    "v": 0.05717942365989995,
+    "pct": 88.05229936880072
+   },
+   "m3": {
+    "v": 0.5237880426161771,
+    "pct": 98.60234445446348
+   },
+   "m6": {
+    "v": 0.3749927338942143,
+    "pct": 92.74120829576195
+   }
+  },
+  "ret1m": 13.31,
+  "ret3m": 44.57,
+  "ret6m": 33.74,
+  "marketCap": "18.26B",
+  "volx": 0.31,
+  "volSurgeWk": 0.29,
+  "high52": 94.96,
+  "newHigh52": false,
+  "adr": 3.58,
+  "div50": 16.56,
+  "div200": 32.86,
+  "targetStatus": false,
+  "saleCy": 1.36,
+  "saleNy": 5.27,
+  "epsCy": -13.35,
+  "epsNy": 7.07,
+  "cyTrend": 0.01,
+  "nyTrend": -0.09,
+  "est": {
+   "cyCur": 10.30245,
+   "cy30": 10.30113,
+   "nyCur": 11.03122,
+   "ny30": 11.04066
+  },
+  "fs": {
+   "sale": [
+    1.26,
+    4.8,
+    5.85
+   ],
+   "ni": [
+    -4.44,
+    0.37,
+    18.25
+   ],
+   "opm": [
+    27.48,
+    27.69,
+    31.27
+   ],
+   "updated": "2026-09-08 07:13:06"
+  },
+  "qualifiedBy": [],
+  "top2Since": {
+   "m1": null,
+   "m3": "2026-12-24",
+   "m6": null
+  },
+  "top2Streak": {
+   "m1": 0,
+   "m3": 1,
+   "m6": 0
+  }
+ },
+ "eye": null,
+ "detail": {
+  "fetchedAt": "2026-12-26",
+  "nameKo": "체크 포인트 소프트웨어 테크놀로지스",
+  "nameEn": "CHECK POINT SOFTWARE TECHNOLOGIES",
+  "financials": {
+   "profitLabel": "영업이익",
+   "marginLabel": "영업이익률",
+   "unit": "USD",
+   "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001015922&type=10-Q",
+   "quarters": [
+    {
+     "periodEnd": "2025-12-31",
+     "derived": true,
+     "revenue": 744900000,
+     "profit": 232900000,
+     "netIncome": 304500000,
+     "margin": 31.3,
+     "yoy": {
+      "revenue": 5.9,
+      "profit": -8.4,
+      "netIncome": 18.3,
+      "priorEnd": "2024-12-31"
+     }
+    },
+    {
+     "periodEnd": "2024-12-31",
+     "derived": true,
+     "revenue": 703700000,
+     "profit": 254300000,
+     "netIncome": 257500000,
+     "margin": 36.1,
+     "yoy": {
+      "revenue": null,
+      "profit": null,
+      "netIncome": null,
+      "priorEnd": null
+     }
+    }
+   ]
+  },
+  "news": {
+   "items": [
+    {
+     "title": "Check Point Software Technologies Sees Firewall Growth Returning in Q2 2027",
+     "url": "https://www.nasdaq.com/articles/check-point-software-technologies-sees-firewall-growth-returning-q2-2027",
+     "date": "2026-12-16",
+     "publisher": "MarketBeat"
+    },
+    {
+     "title": "Check Point: 3 Key Takeaways for Long-Term Investors",
+     "url": "https://www.nasdaq.com/articles/check-point-3-key-takeaways-long-term-investors",
+     "date": "2026-12-09",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "Check Point Software Announces the Appointment of Guy Rosen to its Board of Directors",
+     "url": "https://www.nasdaq.com/articles/check-point-software-announces-appointment-guy-rosen-its-board-directors",
+     "date": "2026-12-09",
+     "publisher": "Fintel"
+    },
+    {
+     "title": "Why Is Check Point (CHKP) Up 16.1% Since Last Earnings Report?",
+     "url": "https://www.nasdaq.com/articles/why-check-point-chkp-161-last-earnings-report",
+     "date": "2026-12-02",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Check Point Software Technologies Sees Product Revenue Returning to Growth in Q2 2027",
+     "url": "https://www.nasdaq.com/articles/check-point-software-technologies-sees-product-revenue-returning-growth-q2-2027",
+     "date": "2026-11-23",
+     "publisher": "MarketBeat"
+    }
+   ]
+  },
+  "filings": [],
+  "krReports": {
+   "total": 0,
+   "reports": []
+  }
+ },
+ "detailNote": null,
+ "reportPdfs": [],
+ "cnbc": [
+  {
+   "title": "UK says Russia ‘almost certainly’ behind energy cyberattack",
+   "url": "https://www.cnbc.com/2026/12/14/uk-cyberattack-russia-energy.html",
+   "date": "2026-12-14",
+   "publisher": "CNBC",
+   "kind": "article"
+  }
+ ],
+ "kis": {
+  "ticker": "CHKP",
+  "fetchedAt": "2026-12-26",
+  "source": "한국투자증권 Open API",
+  "per": 22.34,
+  "pbr": 7.18,
+  "eps": 8.3,
+  "bps": 25.84,
+  "shares": 102101000,
+  "marketCapM": 18946,
+  "high52": 195.41,
+  "high52Date": "2026-01-12",
+  "low52": 112.23,
+  "low52Date": "2026-04-30",
+  "last": 185.56,
+  "prevClose": 185.06,
+  "nameKo": "체크 포인트 소프트웨어 테크놀로지스",
+  "nameEn": "CHECK POINT SOFTWARE TECHNOLOGIES",
+  "listedOn": null,
+  "exchange": "나스닥",
+  "listedShares": 102101000
+ },
+ "estimates": {
+  "ticker": "CHKP",
+  "url": "https://finance.yahoo.com/quote/CHKP/analysis/",
+  "fetchedAt": "2026-12-26",
+  "source": "Yahoo Finance",
+  "periods": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "eps": 2.77,
+    "epsLow": 2.71,
+    "epsHigh": 2.83,
+    "epsYearAgo": 3.4,
+    "epsAnalysts": 34,
+    "epsGrowth": -18.6,
+    "epsCur": "USD",
+    "rev": 745143910,
+    "revAnalysts": 32,
+    "revYearAgo": 744900000,
+    "revGrowth": 0,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "eps": 2.58,
+    "epsLow": 2.35,
+    "epsHigh": 2.69,
+    "epsYearAgo": 2.5,
+    "epsAnalysts": 29,
+    "epsGrowth": 3.4,
+    "epsCur": "USD",
+    "rev": 691556860,
+    "revAnalysts": 27,
+    "revYearAgo": 668400000,
+    "revGrowth": 3.5,
+    "revCur": "USD"
+   },
+   {
+    "period": "0y",
+    "endDate": "2026-12-31",
+    "eps": 10.3,
+    "epsLow": 10.25,
+    "epsHigh": 10.37,
+    "epsYearAgo": 11.89,
+    "epsAnalysts": 37,
+    "epsGrowth": -13.4,
+    "epsCur": "USD",
+    "rev": 2762478920,
+    "revAnalysts": 35,
+    "revYearAgo": 2725400000,
+    "revGrowth": 1.4,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1y",
+    "endDate": "2027-12-31",
+    "eps": 11.03,
+    "epsLow": 10.4,
+    "epsHigh": 11.81,
+    "epsYearAgo": 10.3,
+    "epsAnalysts": 37,
+    "epsGrowth": 7.1,
+    "epsCur": "USD",
+    "rev": 2908191140,
+    "revAnalysts": 35,
+    "revYearAgo": 2762478920,
+    "revGrowth": 5.3,
+    "revCur": "USD"
+   }
+  ],
+  "changes": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "cur": "USD",
+    "now": 2.77,
+    "d7": 0,
+    "d30": 0,
+    "d90": -5,
+    "ago90": 2.91,
+    "up7": 3,
+    "up30": 3,
+    "down7": 29,
+    "down30": 28
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "cur": "USD",
+    "now": 2.58,
+    "d7": 0,
+    "d30": 0,
+    "d90": -2.7,
+    "ago90": 2.65,
+    "up7": 3,
+    "up30": 3,
+    "down7": 22,
+    "down30": 22
+   },
+   {
+    "period": "0y",
+    "endDate": "2026-12-31",
+    "cur": "USD",
+    "now": 10.3,
+    "d7": 0,
+    "d30": 0,
+    "d90": -1.3,
+    "ago90": 10.44,
+    "up7": 0,
+    "up30": 4,
+    "down7": 0,
+    "down30": 32
+   },
+   {
+    "period": "+1y",
+    "endDate": "2027-12-31",
+    "cur": "USD",
+    "now": 11.03,
+    "d7": 0,
+    "d30": -0.1,
+    "d90": -2.3,
+    "ago90": 11.29,
+    "up7": 0,
+    "up30": 5,
+    "down7": 1,
+    "down30": 31
+   }
+  ],
+  "surprises": [
+   {
+    "quarter": "2026-09-30",
+    "actual": 2.49,
+    "estimate": 2.49,
+    "surprisePct": 0.2,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-06-30",
+    "actual": 2.55,
+    "estimate": 2.45,
+    "surprisePct": 4.2,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-03-31",
+    "actual": 2.5,
+    "estimate": 2.4,
+    "surprisePct": 4,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2025-12-31",
+    "actual": 3.4,
+    "estimate": 2.77,
+    "surprisePct": 22.9,
+    "cur": "USD"
+   }
+  ],
+  "beats": 4,
+  "ratings": {
+   "upgrades": 0,
+   "downgrades": 0,
+   "initiations": 0,
+   "ptRaised": 16,
+   "ptLowered": 5,
+   "total": 23,
+   "recent": [
+    {
+     "date": "2026-12-18",
+     "firm": "Wells Fargo",
+     "action": "main",
+     "from": "Equal-Weight",
+     "to": "Equal-Weight",
+     "ptAction": "Raises",
+     "pt": 165,
+     "ptPrior": 135
+    },
+    {
+     "date": "2026-12-16",
+     "firm": "JP Morgan",
+     "action": "main",
+     "from": "Neutral",
+     "to": "Neutral",
+     "ptAction": "Raises",
+     "pt": 183,
+     "ptPrior": 155
+    },
+    {
+     "date": "2026-12-11",
+     "firm": "Jefferies",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Raises",
+     "pt": 215,
+     "ptPrior": 175
+    },
+    {
+     "date": "2026-12-10",
+     "firm": "Truist Securities",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Raises",
+     "pt": 200,
+     "ptPrior": 150
+    },
+    {
+     "date": "2026-12-08",
+     "firm": "Wedbush",
+     "action": "main",
+     "from": "Neutral",
+     "to": "Neutral",
+     "ptAction": "Raises",
+     "pt": 185,
+     "ptPrior": 144
+    },
+    {
+     "date": "2026-12-07",
+     "firm": "Mizuho",
+     "action": "main",
+     "from": "Neutral",
+     "to": "Neutral",
+     "ptAction": "Raises",
+     "pt": 170,
+     "ptPrior": 145
+    },
+    {
+     "date": "2026-11-03",
+     "firm": "Jefferies",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Lowers",
+     "pt": 175,
+     "ptPrior": 185
+    },
+    {
+     "date": "2026-11-03",
+     "firm": "Citigroup",
+     "action": "main",
+     "from": "Neutral",
+     "to": "Neutral",
+     "ptAction": "Raises",
+     "pt": 145,
+     "ptPrior": 130
+    },
+    {
+     "date": "2026-11-03",
+     "firm": "JP Morgan",
+     "action": "main",
+     "from": "Neutral",
+     "to": "Neutral",
+     "ptAction": "Lowers",
+     "pt": 155,
+     "ptPrior": 167
+    },
+    {
+     "date": "2026-11-03",
+     "firm": "Scotiabank",
+     "action": "main",
+     "from": "Sector Outperform",
+     "to": "Sector Outperform",
+     "ptAction": "Lowers",
+     "pt": 175,
+     "ptPrior": 185
+    }
+   ]
+  },
+  "nextEarnings": {
+   "date": "2027-02-18",
+   "upcoming": true,
+   "estimated": true
+  }
+ },
+ "chart": {
+  "lastBar": "2026-12-24",
+  "numbers": {
+   "price": 185.56,
+   "ma20": 173.66,
+   "ma50": 159.2,
+   "ma150": 140.91,
+   "distMA50": 16.56,
+   "periodHigh": 234.36,
+   "pullbackFromHigh": -20.82,
+   "volRatio20": 0.29,
+   "dryUpRatio": 0.87
+  },
+  "last10": [
+   {
+    "d": "2026-12-11",
+    "o": 171.15,
+    "h": 176.59,
+    "l": 169.02,
+    "c": 170.31,
+    "v": 1346100,
+    "clsPos": 17,
+    "gapPct": 0
+   },
+   {
+    "d": "2026-12-14",
+    "o": 170.17,
+    "h": 173.34,
+    "l": 168.65,
+    "c": 169.08,
+    "v": 780700,
+    "clsPos": 9,
+    "gapPct": -0.08
+   },
+   {
+    "d": "2026-12-15",
+    "o": 169.93,
+    "h": 171.62,
+    "l": 165.44,
+    "c": 168.75,
+    "v": 789400,
+    "clsPos": 54,
+    "gapPct": 0.5
+   },
+   {
+    "d": "2026-12-16",
+    "o": 168.75,
+    "h": 168.81,
+    "l": 164.01,
+    "c": 165.2,
+    "v": 1347400,
+    "clsPos": 25,
+    "gapPct": 0
+   },
+   {
+    "d": "2026-12-17",
+    "o": 165.24,
+    "h": 168.44,
+    "l": 163.12,
+    "c": 166.93,
+    "v": 1499400,
+    "clsPos": 72,
+    "gapPct": 0.02
+   },
+   {
+    "d": "2026-12-18",
+    "o": 169.83,
+    "h": 177.1,
+    "l": 169.83,
+    "c": 176.25,
+    "v": 2446400,
+    "clsPos": 88,
+    "gapPct": 1.74
+   },
+   {
+    "d": "2026-12-21",
+    "o": 177.5,
+    "h": 179.4,
+    "l": 175.4,
+    "c": 177.69,
+    "v": 1193500,
+    "clsPos": 57,
+    "gapPct": 0.71
+   },
+   {
+    "d": "2026-12-22",
+    "o": 178.24,
+    "h": 179.1,
+    "l": 176.9,
+    "c": 178.88,
+    "v": 842900,
+    "clsPos": 90,
+    "gapPct": 0.31
+   },
+   {
+    "d": "2026-12-23",
+    "o": 180,
+    "h": 185.4,
+    "l": 177.85,
+    "c": 185.06,
+    "v": 1289800,
+    "clsPos": 95,
+    "gapPct": 0.63
+   },
+   {
+    "d": "2026-12-24",
+    "o": 185.93,
+    "h": 187.66,
+    "l": 185.31,
+    "c": 185.56,
+    "v": 414900,
+    "clsPos": 11,
+    "gapPct": 0.47
+   }
+  ],
+  "png3m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/CHKP-3m.png",
+  "png6m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/CHKP-6m.png"
+ },
+ "market": {
+  "verdict": "green",
+  "ko": "🟢 10일선이 20일선 위, 둘 다 오르는 중 (넘은 지 0일째) — 사도 되지만 골라서",
+  "finraKo": "🟢 빚내서 산 주식(마진부채)이 1년 전보다 +12.1% — 정상 범위",
+  "finraLevel": "normal"
+ },
+ "nDeep": null
+}

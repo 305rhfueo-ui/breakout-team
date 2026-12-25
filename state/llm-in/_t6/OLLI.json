@@ -1,0 +1,356 @@
+{
+ "ticker": "OLLI",
+ "date": "2026-12-26",
+ "session": "2026-12-24",
+ "source": "watch",
+ "plan": {
+  "ticker": "OLLI",
+  "name": null,
+  "sector": "Consumer Defensive",
+  "industry": "Discount Stores",
+  "grade": "A",
+  "state": "pre",
+  "asOf": "2026-12-24",
+  "price": 98.74,
+  "pivot": 101.1,
+  "pivotDate": "2026-12-14",
+  "stop": 96.94,
+  "riskPerSharePct": 4.11,
+  "weightPct": 12.2,
+  "weightCapped": false,
+  "distToPivotPct": -2.34,
+  "distToPivotAdr": -0.56,
+  "extensionAdr": 0.32,
+  "chase": false,
+  "adrPct": 4.21,
+  "ma10": 97.42,
+  "dollarVol20M": 162.9,
+  "liquid": true,
+  "reasons": [
+   "선행 상승 +44%",
+   "베이스 4.2주",
+   "깊이 14.9%",
+   "저점 상승 1회",
+   "진폭 0.86배 · 10일 종가폭 1.4 ADR",
+   "10일선 +0.3 ADR · 20일선 +0.7 ADR",
+   "20일선 기울기 +1.61%"
+  ],
+  "fails": [],
+  "metrics": {
+   "baseBars": 21,
+   "baseWeeks": 4.2,
+   "depthPct": 14.9,
+   "priorMovePct": 44.4,
+   "higherLows": 1,
+   "contraction": 0.86,
+   "closeRange10Adr": 1.4,
+   "surf10": 0.32,
+   "surf20": 0.71,
+   "slope20": 1.61,
+   "baseLow": 86,
+   "lastSwingLow": 93.2
+  },
+  "catalyst": null,
+  "earnings": null,
+  "blocked": null,
+  "shadowBook": null,
+  "watch": true,
+  "score": 67.7
+ },
+ "site": null,
+ "eye": {
+  "score": 7,
+  "reasons": [
+   "최근 1주 거래량이 한 달 평균의 0.7배로 줄었다(팔 사람이 줄어듦)",
+   "가격 변동폭이 최근 석 달 중 가장 좁은 수준(0.1, 최저 0.09)",
+   "넘어야 할 선 $99.66 바로 아래(-0.93%)",
+   "최근 2주 종가가 1.86% 안에서만 움직였다"
+  ],
+  "resistance": 99.66
+ },
+ "detail": {
+  "fetchedAt": "2026-12-26",
+  "nameKo": "올리스 바겐 아웃렛 홀딩스",
+  "nameEn": "OLLIES BARGAIN OUTLET HLDGS INC",
+  "financials": {
+   "profitLabel": "영업이익",
+   "marginLabel": "영업이익률",
+   "unit": "USD",
+   "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001639300&type=10-Q",
+   "quarters": [
+    {
+     "periodEnd": "2026-10-31",
+     "derived": false,
+     "revenue": 680158000,
+     "profit": 58503000,
+     "netIncome": 47668000,
+     "margin": 8.6,
+     "yoy": {
+      "revenue": 10.8,
+      "profit": 5.6,
+      "netIncome": 3.2,
+      "priorEnd": "2025-11-01"
+     }
+    },
+    {
+     "periodEnd": "2026-08-01",
+     "derived": false,
+     "revenue": 741305000,
+     "profit": 108475000,
+     "netIncome": 85454000,
+     "margin": 14.6,
+     "yoy": {
+      "revenue": 9.1,
+      "profit": 40.9,
+      "netIncome": 39.4,
+      "priorEnd": "2025-08-02"
+     }
+    },
+    {
+     "periodEnd": "2026-05-02",
+     "derived": false,
+     "revenue": 658928000,
+     "profit": 69557000,
+     "netIncome": 56400000,
+     "margin": 10.6,
+     "yoy": {
+      "revenue": 14.2,
+      "profit": 23.8,
+      "netIncome": 18.6,
+      "priorEnd": "2025-05-03"
+     }
+    },
+    {
+     "periodEnd": "2026-01-31",
+     "derived": true,
+     "revenue": 779256000,
+     "profit": 109091000,
+     "netIncome": 85554000,
+     "margin": 14,
+     "yoy": {
+      "revenue": 16.8,
+      "profit": 24.4,
+      "netIncome": 24.8,
+      "priorEnd": "2025-02-01"
+     }
+    }
+   ]
+  },
+  "news": {
+   "items": [
+    {
+     "title": "Here's Why Ollie's Bargain Outlet (OLLI) is a Strong Momentum Stock",
+     "url": "https://www.nasdaq.com/articles/heres-why-ollies-bargain-outlet-olli-strong-momentum-stock-1",
+     "date": "2026-12-11",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "OLLI Q3 Earnings Beat on Stronger Comps, Fiscal 2026 View Raised",
+     "url": "https://www.nasdaq.com/articles/olli-q3-earnings-beat-stronger-comps-fiscal-2026-view-raised",
+     "date": "2026-12-09",
+     "publisher": "Zacks"
+    }
+   ]
+  },
+  "filings": [
+   {
+    "form": "8-K",
+    "filingDate": "2026-12-08",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1639300/000114036126047283/ef20087253_8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-10-13",
+    "itemsKo": [
+     "기타 중요사건",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1639300/000114036126039374/ef20083658_8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-09-02",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1639300/000114036126035406/ef20081496_8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-06-15",
+    "itemsKo": [
+     "주주총회 표결"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1639300/000114036126025209/ef20076224_8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-06-03",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1639300/000114036126023811/ef20075441_8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-03-16",
+    "itemsKo": [
+     "임원 변동",
+     "기타 중요사건",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1639300/000114036126009646/ef20068058_8k.htm"
+   }
+  ],
+  "krReports": {
+   "total": 0,
+   "reports": []
+  }
+ },
+ "detailNote": null,
+ "reportPdfs": [],
+ "cnbc": null,
+ "kis": null,
+ "estimates": null,
+ "chart": {
+  "lastBar": "2026-12-24",
+  "numbers": {
+   "price": 98.74,
+   "ma20": 95.77,
+   "ma50": 93.62,
+   "ma150": 82.18,
+   "distMA50": 5.46,
+   "periodHigh": 141.74,
+   "pullbackFromHigh": -30.34,
+   "volRatio20": 0.26,
+   "dryUpRatio": 0.7
+  },
+  "last10": [
+   {
+    "d": "2026-12-11",
+    "o": 95.17,
+    "h": 100.83,
+    "l": 95.17,
+    "c": 98.26,
+    "v": 2007100,
+    "clsPos": 55,
+    "gapPct": -0.03
+   },
+   {
+    "d": "2026-12-14",
+    "o": 101.02,
+    "h": 101.1,
+    "l": 97.96,
+    "c": 98.58,
+    "v": 1663600,
+    "clsPos": 20,
+    "gapPct": 2.81
+   },
+   {
+    "d": "2026-12-15",
+    "o": 100.4,
+    "h": 101,
+    "l": 96.23,
+    "c": 96.6,
+    "v": 1602800,
+    "clsPos": 8,
+    "gapPct": 1.85
+   },
+   {
+    "d": "2026-12-16",
+    "o": 96.2,
+    "h": 96.53,
+    "l": 93.2,
+    "c": 93.88,
+    "v": 1670100,
+    "clsPos": 20,
+    "gapPct": -0.41
+   },
+   {
+    "d": "2026-12-17",
+    "o": 94.61,
+    "h": 96.83,
+    "l": 93.29,
+    "c": 95.65,
+    "v": 1386300,
+    "clsPos": 67,
+    "gapPct": 0.78
+   },
+   {
+    "d": "2026-12-18",
+    "o": 95.32,
+    "h": 99.11,
+    "l": 94.52,
+    "c": 98.55,
+    "v": 1765900,
+    "clsPos": 88,
+    "gapPct": -0.35
+   },
+   {
+    "d": "2026-12-21",
+    "o": 98.02,
+    "h": 99.92,
+    "l": 97.38,
+    "c": 98.18,
+    "v": 1179600,
+    "clsPos": 31,
+    "gapPct": -0.54
+   },
+   {
+    "d": "2026-12-22",
+    "o": 98.32,
+    "h": 98.35,
+    "l": 95.33,
+    "c": 95.99,
+    "v": 1507900,
+    "clsPos": 22,
+    "gapPct": 0.14
+   },
+   {
+    "d": "2026-12-23",
+    "o": 97.98,
+    "h": 99.87,
+    "l": 97.13,
+    "c": 99.76,
+    "v": 1047500,
+    "clsPos": 96,
+    "gapPct": 2.07
+   },
+   {
+    "d": "2026-12-24",
+    "o": 100.49,
+    "h": 100.92,
+    "l": 98.14,
+    "c": 98.74,
+    "v": 452500,
+    "clsPos": 21,
+    "gapPct": 0.73
+   }
+  ],
+  "png3m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/OLLI-3m.png",
+  "png6m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/OLLI-6m.png"
+ },
+ "market": {
+  "verdict": "green",
+  "ko": "🟢 10일선이 20일선 위, 둘 다 오르는 중 (넘은 지 0일째) — 사도 되지만 골라서",
+  "finraKo": "🟢 빚내서 산 주식(마진부채)이 1년 전보다 +12.1% — 정상 범위",
+  "finraLevel": "normal"
+ },
+ "nDeep": {
+  "nVerdict": "부분 충족",
+  "headline": "새로운 것은 관세 환급과 점포 확대뿐 — 신제품 동력은 공시에 없다",
+  "researchedOn": "2026-12-11"
+ }
+}

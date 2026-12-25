@@ -1,0 +1,648 @@
+{
+ "ticker": "EXPO",
+ "date": "2026-12-26",
+ "session": "2026-12-24",
+ "source": "list",
+ "plan": {
+  "ticker": "EXPO",
+  "name": "익스포넌트",
+  "sector": "Industrials",
+  "industry": "Engineering & Construction",
+  "price": 94.36,
+  "grade": "—",
+  "state": "none",
+  "pivot": null,
+  "stop": null,
+  "distToPivotPct": null,
+  "distToPivotAdr": null,
+  "riskPerSharePct": null,
+  "adrPct": 2.2,
+  "extensionAdr": 0.47,
+  "breakDate": null,
+  "metrics": null,
+  "reasons": [
+   "쉬는 구간 없음"
+  ],
+  "earnings": null
+ },
+ "site": {
+  "rs": {
+   "m1": {
+    "v": -0.04408526514695573,
+    "pct": 60.55004508566276
+   },
+   "m3": {
+    "v": 0.525269414207789,
+    "pct": 98.69251577998197
+   },
+   "m6": {
+    "v": 0.5697273582051402,
+    "pct": 97.15960324616772
+   }
+  },
+  "ret1m": 3.18,
+  "ret3m": 44.72,
+  "ret6m": 53.21,
+  "marketCap": "4.42B",
+  "volx": 0.51,
+  "volSurgeWk": 0.48,
+  "high52": 99.07,
+  "newHigh52": false,
+  "adr": 2.19,
+  "div50": 8.9,
+  "div200": 35.77,
+  "targetStatus": false,
+  "saleCy": 14.34,
+  "saleNy": 9.08,
+  "epsCy": 18.9,
+  "epsNy": 13.63,
+  "cyTrend": -4.09,
+  "nyTrend": -4.2,
+  "est": {
+   "cyCur": 2.46115,
+   "cy30": 2.56615,
+   "nyCur": 2.7966,
+   "ny30": 2.9191
+  },
+  "fs": {
+   "sale": [
+    20.89,
+    14.29,
+    7.79
+   ],
+   "ni": [
+    10.7,
+    10.95,
+    4.97
+   ],
+   "opm": [
+    16.33,
+    24.88,
+    19.77
+   ],
+   "updated": "2026-09-08 06:21:30"
+  },
+  "qualifiedBy": [],
+  "top2Since": {
+   "m1": null,
+   "m3": "2026-12-09",
+   "m6": null
+  },
+  "top2Streak": {
+   "m1": 0,
+   "m3": 12,
+   "m6": 0
+  }
+ },
+ "eye": null,
+ "detail": {
+  "fetchedAt": "2026-12-26",
+  "nameKo": "익스포넌트",
+  "nameEn": "EXPONENT INC",
+  "financials": {
+   "profitLabel": "영업이익",
+   "marginLabel": "영업이익률",
+   "unit": "USD",
+   "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000851520&type=10-Q",
+   "quarters": [
+    {
+     "periodEnd": "2026-10-02",
+     "derived": false,
+     "revenue": 173733000,
+     "profit": 41877000,
+     "netIncome": 30943000,
+     "margin": 24.1,
+     "yoy": {
+      "revenue": 18.1,
+      "profit": 44.2,
+      "netIncome": 10.3,
+      "priorEnd": "2025-10-03"
+     }
+    },
+    {
+     "periodEnd": "2026-07-03",
+     "derived": false,
+     "revenue": 171612000,
+     "profit": 28022000,
+     "netIncome": 29395000,
+     "margin": 16.3,
+     "yoy": {
+      "revenue": 20.9,
+      "profit": 63.1,
+      "netIncome": 10.7,
+      "priorEnd": "2025-07-04"
+     }
+    },
+    {
+     "periodEnd": "2026-04-03",
+     "derived": false,
+     "revenue": 166303000,
+     "profit": 41379000,
+     "netIncome": 29569000,
+     "margin": 24.9,
+     "yoy": {
+      "revenue": 14.3,
+      "profit": -6.9,
+      "netIncome": 11,
+      "priorEnd": "2025-04-04"
+     }
+    },
+    {
+     "periodEnd": "2026-01-02",
+     "derived": true,
+     "revenue": 147425000,
+     "profit": 29140000,
+     "netIncome": 24762000,
+     "margin": 19.8,
+     "yoy": {
+      "revenue": 7.8,
+      "profit": 6.9,
+      "netIncome": 5,
+      "priorEnd": "2025-01-03"
+     }
+    }
+   ]
+  },
+  "news": {
+   "items": [
+    {
+     "title": "Exponent: 3 Key Takeaways for Long-Term Investors",
+     "url": "https://www.nasdaq.com/articles/exponent-3-key-takeaways-long-term-investors",
+     "date": "2026-12-09",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "Are Business Services Stocks Lagging  Exponent (EXPO) This Year?",
+     "url": "https://www.nasdaq.com/articles/are-business-services-stocks-lagging-exponent-expo-year",
+     "date": "2026-12-08",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Ex-Div Reminder for Exponent (EXPO)",
+     "url": "https://www.nasdaq.com/articles/ex-div-reminder-exponent-expo",
+     "date": "2026-12-03",
+     "publisher": "BNK Invest"
+    },
+    {
+     "title": "Exponent Consensus Price Target Raised 11.42% to $85.82",
+     "url": "https://www.nasdaq.com/articles/exponent-consensus-price-target-raised-1142-8582",
+     "date": "2026-11-02",
+     "publisher": "Fintel"
+    },
+    {
+     "title": "Exponent (EXPO) Q3 2026 Earnings Call Transcript",
+     "url": "https://www.nasdaq.com/articles/exponent-expo-q3-2026-earnings-call-transcript",
+     "date": "2026-10-30",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "Exponent, Inc. Reports Third Quarter 2026 Financial Results and Declares $0.31 Quarterly Dividend",
+     "url": "https://www.nasdaq.com/articles/exponent-inc-reports-third-quarter-2026-financial-results-and-declares-031-quarterly",
+     "date": "2026-10-30",
+     "publisher": "Fintel"
+    },
+    {
+     "title": "What Exponent (EXPO) Said on Its Q3 Earnings Call",
+     "url": "https://www.nasdaq.com/articles/what-exponent-expo-said-its-q3-earnings-call",
+     "date": "2026-10-30",
+     "publisher": "MarketBeat"
+    },
+    {
+     "title": "Exponent (EXPO) Tops Q3 Earnings and Revenue Estimates",
+     "url": "https://www.nasdaq.com/articles/exponent-expo-tops-q3-earnings-and-revenue-estimates",
+     "date": "2026-10-29",
+     "publisher": "Zacks"
+    }
+   ]
+  },
+  "filings": [
+   {
+    "form": "8-K",
+    "filingDate": "2026-10-29",
+    "itemsKo": [
+     "실적 발표",
+     "Reg FD 공시",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/851520/000117184326006972/f8k_102926.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-07-30",
+    "itemsKo": [
+     "실적 발표",
+     "Reg FD 공시",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/851520/000117184326005081/f8k_073026.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-06-10",
+    "itemsKo": [
+     "주주총회 표결"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/851520/000117184326004036/f8k_061026.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-04-30",
+    "itemsKo": [
+     "실적 발표",
+     "Reg FD 공시",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/851520/000117184326002896/f8k_043026.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-04-06",
+    "itemsKo": [
+     "임원 변동",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/851520/000117184326002263/f8k_040626.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-02-05",
+    "itemsKo": [
+     "실적 발표",
+     "Reg FD 공시",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/851520/000117184326000654/f8k_020526.htm"
+   }
+  ],
+  "krReports": {
+   "total": 0,
+   "reports": []
+  }
+ },
+ "detailNote": null,
+ "reportPdfs": [],
+ "cnbc": [],
+ "kis": {
+  "ticker": "EXPO",
+  "fetchedAt": "2026-12-26",
+  "source": "한국투자증권 Open API",
+  "per": 40.7,
+  "pbr": 14.57,
+  "eps": 2.32,
+  "bps": 6.47,
+  "shares": 47552500,
+  "marketCapM": 4487,
+  "high52": 95.27,
+  "high52Date": "2026-12-24",
+  "low52": 51.2389,
+  "low52Date": "2026-05-13",
+  "last": 94.36,
+  "prevClose": 93.04,
+  "nameKo": "익스포넌트",
+  "nameEn": "EXPONENT INC",
+  "listedOn": null,
+  "exchange": "나스닥",
+  "listedShares": 47552500
+ },
+ "estimates": {
+  "ticker": "EXPO",
+  "url": "https://finance.yahoo.com/quote/EXPO/analysis/",
+  "fetchedAt": "2026-12-26",
+  "source": "Yahoo Finance",
+  "periods": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "eps": 0.55,
+    "epsLow": 0.52,
+    "epsHigh": 0.61,
+    "epsYearAgo": 0.49,
+    "epsAnalysts": 4,
+    "epsGrowth": 12,
+    "epsCur": "USD",
+    "rev": 145580040,
+    "revAnalysts": 4,
+    "revYearAgo": 129382000,
+    "revGrowth": 12.5,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "eps": 0.68,
+    "epsLow": 0.68,
+    "epsHigh": 0.68,
+    "epsYearAgo": 0.59,
+    "epsAnalysts": 1,
+    "epsGrowth": 15.3,
+    "epsCur": "USD",
+    "rev": 0,
+    "revAnalysts": 0,
+    "revYearAgo": null,
+    "revGrowth": null,
+    "revCur": null
+   },
+   {
+    "period": "0y",
+    "endDate": "2026-12-31",
+    "eps": 2.46,
+    "epsLow": 2.35,
+    "epsHigh": 2.77,
+    "epsYearAgo": 2.07,
+    "epsAnalysts": 4,
+    "epsGrowth": 18.9,
+    "epsCur": "USD",
+    "rev": 613752890,
+    "revAnalysts": 4,
+    "revYearAgo": 536760000,
+    "revGrowth": 14.3,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1y",
+    "endDate": "2027-12-31",
+    "eps": 2.8,
+    "epsLow": 2.62,
+    "epsHigh": 3.1,
+    "epsYearAgo": 2.46,
+    "epsAnalysts": 4,
+    "epsGrowth": 13.6,
+    "epsCur": "USD",
+    "rev": 669471760,
+    "revAnalysts": 4,
+    "revYearAgo": 613752890,
+    "revGrowth": 9.1,
+    "revCur": "USD"
+   }
+  ],
+  "changes": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "cur": "USD",
+    "now": 0.55,
+    "d7": -3.9,
+    "d30": -3.9,
+    "d90": -1.8,
+    "ago90": 0.56,
+    "up7": 3,
+    "up30": 3,
+    "down7": 0,
+    "down30": 0
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "cur": "USD",
+    "now": 0.68,
+    "d7": 0,
+    "d30": 3.8,
+    "d90": 3.8,
+    "ago90": 0.66,
+    "up7": 2,
+    "up30": 2,
+    "down7": 0,
+    "down30": 0
+   },
+   {
+    "period": "0y",
+    "endDate": "2026-12-31",
+    "cur": "USD",
+    "now": 2.46,
+    "d7": -4.1,
+    "d30": -4.1,
+    "d90": -2,
+    "ago90": 2.51,
+    "up7": 3,
+    "up30": 3,
+    "down7": 0,
+    "down30": 0
+   },
+   {
+    "period": "+1y",
+    "endDate": "2027-12-31",
+    "cur": "USD",
+    "now": 2.8,
+    "d7": -4.2,
+    "d30": -4.2,
+    "d90": -1.5,
+    "ago90": 2.84,
+    "up7": 3,
+    "up30": 3,
+    "down7": 0,
+    "down30": 0
+   }
+  ],
+  "surprises": [
+   {
+    "quarter": "2026-09-30",
+    "actual": 0.64,
+    "estimate": 0.62,
+    "surprisePct": 3.1,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-06-30",
+    "actual": 0.6,
+    "estimate": 0.6,
+    "surprisePct": 0.4,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-03-31",
+    "actual": 0.59,
+    "estimate": 0.61,
+    "surprisePct": -3.2,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2025-12-31",
+    "actual": 0.49,
+    "estimate": 0.47,
+    "surprisePct": 3.6,
+    "cur": "USD"
+   }
+  ],
+  "beats": 3,
+  "ratings": {
+   "upgrades": 0,
+   "downgrades": 0,
+   "initiations": 0,
+   "ptRaised": 3,
+   "ptLowered": 0,
+   "total": 3,
+   "recent": [
+    {
+     "date": "2026-12-02",
+     "firm": "JP Morgan",
+     "action": "main",
+     "from": "Overweight",
+     "to": "Overweight",
+     "ptAction": "Raises",
+     "pt": 120,
+     "ptPrior": 100
+    },
+    {
+     "date": "2026-10-31",
+     "firm": "UBS",
+     "action": "main",
+     "from": "Neutral",
+     "to": "Neutral",
+     "ptAction": "Raises",
+     "pt": 82,
+     "ptPrior": 72
+    },
+    {
+     "date": "2026-10-30",
+     "firm": "JP Morgan",
+     "action": "main",
+     "from": "Overweight",
+     "to": "Overweight",
+     "ptAction": "Raises",
+     "pt": 100,
+     "ptPrior": 90
+    }
+   ]
+  },
+  "nextEarnings": {
+   "date": "2027-02-04",
+   "upcoming": true,
+   "estimated": true
+  }
+ },
+ "chart": {
+  "lastBar": "2026-12-24",
+  "numbers": {
+   "price": 94.36,
+   "ma20": 92.95,
+   "ma50": 86.84,
+   "ma150": 71.84,
+   "distMA50": 8.66,
+   "periodHigh": 97.57,
+   "pullbackFromHigh": -3.29,
+   "volRatio20": 0.5,
+   "dryUpRatio": 0.99
+  },
+  "last10": [
+   {
+    "d": "2026-12-11",
+    "o": 91.49,
+    "h": 93.9,
+    "l": 90.54,
+    "c": 93.28,
+    "v": 522500,
+    "clsPos": 82,
+    "gapPct": -0.45
+   },
+   {
+    "d": "2026-12-14",
+    "o": 93.64,
+    "h": 94.22,
+    "l": 92.67,
+    "c": 93.55,
+    "v": 542200,
+    "clsPos": 57,
+    "gapPct": 0.39
+   },
+   {
+    "d": "2026-12-15",
+    "o": 93.73,
+    "h": 93.94,
+    "l": 92.23,
+    "c": 92.23,
+    "v": 405900,
+    "clsPos": 0,
+    "gapPct": 0.19
+   },
+   {
+    "d": "2026-12-16",
+    "o": 92.02,
+    "h": 93.95,
+    "l": 91.01,
+    "c": 92.3,
+    "v": 403600,
+    "clsPos": 44,
+    "gapPct": -0.23
+   },
+   {
+    "d": "2026-12-17",
+    "o": 91.84,
+    "h": 93.28,
+    "l": 91.16,
+    "c": 93,
+    "v": 352600,
+    "clsPos": 87,
+    "gapPct": -0.5
+   },
+   {
+    "d": "2026-12-18",
+    "o": 93.88,
+    "h": 95.25,
+    "l": 93.26,
+    "c": 94.04,
+    "v": 1061600,
+    "clsPos": 39,
+    "gapPct": 0.95
+   },
+   {
+    "d": "2026-12-21",
+    "o": 94.21,
+    "h": 94.65,
+    "l": 92.72,
+    "c": 93.25,
+    "v": 360100,
+    "clsPos": 27,
+    "gapPct": 0.18
+   },
+   {
+    "d": "2026-12-22",
+    "o": 94.16,
+    "h": 95.13,
+    "l": 93.51,
+    "c": 94.78,
+    "v": 305500,
+    "clsPos": 78,
+    "gapPct": 0.98
+   },
+   {
+    "d": "2026-12-23",
+    "o": 94.92,
+    "h": 95.25,
+    "l": 92.72,
+    "c": 93.04,
+    "v": 256800,
+    "clsPos": 13,
+    "gapPct": 0.15
+   },
+   {
+    "d": "2026-12-24",
+    "o": 92.78,
+    "h": 95.27,
+    "l": 92.78,
+    "c": 94.36,
+    "v": 224100,
+    "clsPos": 63,
+    "gapPct": -0.28
+   }
+  ],
+  "png3m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/EXPO-3m.png",
+  "png6m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/EXPO-6m.png"
+ },
+ "market": {
+  "verdict": "green",
+  "ko": "🟢 10일선이 20일선 위, 둘 다 오르는 중 (넘은 지 0일째) — 사도 되지만 골라서",
+  "finraKo": "🟢 빚내서 산 주식(마진부채)이 1년 전보다 +12.1% — 정상 범위",
+  "finraLevel": "normal"
+ },
+ "nDeep": {
+  "nVerdict": "충족",
+  "headline": "AI 제품 '사용자 조사' 수요가 주력 부문 매출과 가동률을 함께 끌어올리는 중",
+  "researchedOn": "2026-11-24"
+ }
+}

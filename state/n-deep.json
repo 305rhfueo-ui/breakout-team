@@ -181272,7 +181272,2388 @@
         "epsCy": null,
         "epsNy": null
       }
+    },
+    "TPR": {
+      "ticker": "TPR",
+      "headline": "코치 재점화 — Z세대 신규 고객과 핸드백 단가 상승이 매출·마진을 함께 끌어올린다",
+      "nVerdict": "충족",
+      "drivers": [
+        {
+          "what": "Amplify 2028 성장 전략 — 코치 브랜드를 핸드백·가죽제품 중심으로 다시 세우고 Z세대 신규 고객을 끌어들이는 네 기둥 전략",
+          "kind": "product",
+          "stage": "이익 기여 중",
+          "since": "2025-09",
+          "basis": [
+            {
+              "id": "d1-b1",
+              "statement": "회사는 2026 회계연도 1분기에 2028년을 겨냥한 새 성장 전략 'Amplify'를 내놓았고, 네 개 기둥으로 짜여 있다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "태피스트리 10-Q 경영진 설명",
+                  "publisher": "Tapestry, Inc. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1116132/000111613226000031/tpr-20260926.htm",
+                  "date": "2026-11-05",
+                  "quote": "In the first quarter of fiscal 2026, the Company introduced its 2028 growth strategy (\"Amplify\"), which focuses on four key pillars:",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1-b2",
+              "statement": "직전 분기에 신규 고객 260만 명을 새로 들였고 그중 약 35%가 Z세대였다고 회사가 밝혔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "태피스트리 실적 보도자료 (2026-11-05)",
+                  "publisher": "Tapestry, Inc. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1116132/000114036126042034/ef20084882_ex99-1.htm",
+                  "date": "2026-11-05",
+                  "quote": "Drove strong new customer acquisition globally , welcoming 2.6 million new consumers in the quarter, of which approximately 35% were Gen Z; at the same time, demand from existing customers increased, demonstrating the Company's ability to create lasting consumer relationships;",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "revenueImpact": [
+            {
+              "id": "d1-r1",
+              "statement": "2027 회계연도 1분기 코치 매출은 16.1% 늘어난 16.6억 달러였고, 회사는 늘어난 이유로 소비자 직접 판매(DTC) 1.44억 달러 증가와 도매 8,400만 달러 증가를 들었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "태피스트리 10-Q 경영진 설명",
+                  "publisher": "Tapestry, Inc. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1116132/000111613226000031/tpr-20260926.htm",
+                  "date": "2026-11-05",
+                  "quote": "Coach Net sales increased 16.1% or $231 million to $1.66 billion in the first quarter of fiscal 2027. Excluding the impact of foreign currency, Net sales increased 16.0% or $229 million. This increase in Net sales was primarily due to an increase of $144 million in DTC sales, mainly driven by North America, Greater China and Europe. The increase in net sales was also attributed to an $84 million increase in wholesale sales, mainly driven by international wholesale sales.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1-r2",
+              "statement": "코치 핸드백의 평균 판매단가(AUR, 한 개당 평균 판매가격)가 두 자릿수 초반으로 오르고 판매 수량도 한 자릿수 초반 늘었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "태피스트리 실적 보도자료 (2026-11-05)",
+                  "publisher": "Tapestry, Inc. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1116132/000114036126042034/ef20084882_ex99-1.htm",
+                  "date": "2026-11-05",
+                  "quote": "Achieved strong growth in the core leathergoods offering , led by handbag revenue gains at Coach, where handbag AUR increased at a low-double-digit percentage rate and units rose low-single digits, underscoring the brand's desirability, innovation, and value proposition;",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "profitImpact": [
+            {
+              "id": "d1-p1",
+              "statement": "코치 부문 영업이익은 1.03억 달러 늘어 5.90억 달러가 됐고 영업이익률은 34.1%에서 35.5%로 올랐다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "태피스트리 10-Q 경영진 설명",
+                  "publisher": "Tapestry, Inc. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1116132/000111613226000031/tpr-20260926.htm",
+                  "date": "2026-11-05",
+                  "quote": "Coach Operating Income increased $103 million to $590 million in the first quarter of fiscal 2027. Operating margin increased to 35.5% in the first quarter of fiscal 2027 as compared to 34.1% in the first quarter of fiscal 2026.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1-p2",
+              "statement": "근거 없음(출처에 없는 숫자라 제거됨)",
+              "evidence_level": "no_source",
+              "sources": [
+                {
+                  "title": "태피스트리 10-Q 경영진 설명",
+                  "publisher": "Tapestry, Inc. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1116132/000111613226000031/tpr-20260926.htm",
+                  "date": "2026-11-05",
+                  "quote": "Gross margin, increased 170 basis points mainly due to net pricing improvements and favorable net tariff impacts;",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ],
+              "statementOriginal": "코치의 매출총이익률이 170bp(0.01%p 단위) 오른 이유를 회사는 순가격 개선과 관세 영향 완화라고 적었다.",
+              "stripped": true
+            }
+          ],
+          "expectedGrowth": [
+            {
+              "id": "d1-e1",
+              "statement": "회사 가이던스(회사가 내놓은 전망)는 2027 회계연도 매출을 85억~86억 달러, 환율 영향을 뺀 기준 6~7% 성장으로 올려 잡았다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "태피스트리 실적 보도자료 (2026-11-05)",
+                  "publisher": "Tapestry, Inc. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1116132/000114036126042034/ef20084882_ex99-1.htm",
+                  "date": "2026-11-05",
+                  "quote": "Revenue of approximately $8.5 billion to $8.6 billion, representing approximately 6% to 7% growth on a constant currency basis versus prior year. Foreign currency is expected to be a 30 basis point benefit to revenue growth in the fiscal year. This is above prior guidance of $8.4 billion to $8.5 billion;",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1-e2",
+              "statement": "같은 회사 가이던스에서 2027 회계연도 희석주당순이익(EPS)은 8.25~8.35달러, 전년 대비 17~18% 성장으로 직전 전망 7.80~7.90달러보다 높아졌다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "태피스트리 실적 보도자료 (2026-11-05)",
+                  "publisher": "Tapestry, Inc. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1116132/000114036126042034/ef20084882_ex99-1.htm",
+                  "date": "2026-11-05",
+                  "quote": "Earnings per diluted share of $8.25 to $8.35, representing 17% to 18% growth versus prior year. This is above prior guidance of $7.80 to $7.90 ;",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "counter": [
+            {
+              "id": "d1-c1",
+              "statement": "또 하나의 브랜드인 케이트 스페이드는 매출이 10.4% 줄어든 2.33억 달러였고, 그중 소비자 직접 판매에서만 1,700만 달러가 빠졌다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "태피스트리 10-Q 경영진 설명",
+                  "publisher": "Tapestry, Inc. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1116132/000111613226000031/tpr-20260926.htm",
+                  "date": "2026-11-05",
+                  "quote": "Kate Spade Net sales decreased 10.4% or $27 million to $233 million in the first quarter of fiscal 2027. Excluding the impact of foreign currency, Net sales decreased 9.9% or $26 million. This decrease in Net sales was primarily due to a decrease of $17 million in DTC sales.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1-c2",
+              "statement": "한화투자증권은 2026년 8월 2027 회계연도 가이던스 발표 당시 코치 성장 둔화와 케이트 스페이드 역성장 지속 우려가 불거졌다고 적었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "[태피스트리 (NYS:TPR)] Earnings Flash",
+                  "publisher": "한화투자증권",
+                  "url": "https://rreport.einfomax.co.kr/report/eqlxxlmklmeqlglgcgxeggx.pdf",
+                  "date": "2026-08-14",
+                  "quote": "- FY2027 가이던스가 시장 기대를 소폭 하회한 가운데 Coach 성장 둔화와 Kate Spade 역성장 지속 우려로 16.5% 하락",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1-c3",
+              "statement": "회사는 소비 환경이 여전히 어렵고 변동이 크며 무역 갈등·고금리·물가 압력이 소비 지출 위험이라고 공시에 적었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "태피스트리 10-Q 경영진 설명",
+                  "publisher": "Tapestry, Inc. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1116132/000111613226000031/tpr-20260926.htm",
+                  "date": "2026-11-05",
+                  "quote": "During the first quarter of fiscal 2027, the macroeconomic environment remained challenging and volatile. While certain organizations that monitor the global economy continue to forecast growth, these projections remain subject to uncertainty. Continued trade tensions, financial market volatility, elevated interest rates, inflationary pressure and ongoing geopolitical instability continue to pose risks to economic growth and consumer spending.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "what": "해외 시장·도매 채널 확대 — 중화권·유럽을 앞세운 국제 매출 가속과 국제 도매 거래 확대",
+          "kind": "service",
+          "stage": "매출 발생 중",
+          "since": "2025-09",
+          "basis": [
+            {
+              "id": "d2-b1",
+              "statement": "회사는 Amplify 전략의 한 기둥으로 북미 성장을 지키면서 중화권과 유럽을 우선순위로 해외 성장에 속도를 내겠다고 밝혔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "태피스트리 10-Q 경영진 설명",
+                  "publisher": "Tapestry, Inc. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1116132/000111613226000031/tpr-20260926.htm",
+                  "date": "2026-11-05",
+                  "quote": "Deliver Compelling Experiences to Drive Global Growth: The Company aims to sustain growth in North America and accelerate momentum in international markets, prioritizing Greater China and Europe.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "revenueImpact": [
+            {
+              "id": "d2-r2",
+              "statement": "소비자 직접 판매(DTC)가 9% 늘어난 가운데 도매는 약 30% 늘었고, 회사는 그 증가를 해외 시장이 이끌었다고 적었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "태피스트리 실적 보도자료 (2026-11-05)",
+                  "publisher": "Tapestry, Inc. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1116132/000114036126042034/ef20084882_ex99-1.htm",
+                  "date": "2026-11-05",
+                  "quote": "Drove 9% Direct-to-Consumer revenue growth on a pro forma basis, exceeding expectations , with store revenue growing low-double-digits and digital increasing mid-single-digits. In addition, wholesale growth of approximately 30% was driven by international markets; strong profitability in each channel allows the Company to meet consumers where they are, delivering brand-accretive experiences while generating compelling returns.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "profitImpact": [
+            {
+              "id": "d2-p1",
+              "statement": "회사는 채널마다 수익성이 견조해 어느 경로로 팔아도 브랜드 가치를 더하면서 수익을 낸다고 적었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "태피스트리 실적 보도자료 (2026-11-05)",
+                  "publisher": "Tapestry, Inc. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1116132/000114036126042034/ef20084882_ex99-1.htm",
+                  "date": "2026-11-05",
+                  "quote": "strong profitability in each channel allows the Company to meet consumers where they are, delivering brand-accretive experiences while generating compelling returns.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "expectedGrowth": [
+            {
+              "id": "d2-e1",
+              "statement": "한화투자증권은 2027 회계연도 설비투자·클라우드 비용 약 3억 달러 가운데 약 70%가 코치 신규 매장과 리노베이션 등 매장 확대·개선에 투입될 것이라고 전했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "[태피스트리 (NYS:TPR)] Earnings Flash",
+                  "publisher": "한화투자증권",
+                  "url": "https://rreport.einfomax.co.kr/report/eqlxxlmklmeqlglgcgxeggx.pdf",
+                  "date": "2026-08-14",
+                  "quote": "- FY2027 CAPEX·클라우드 컴퓨팅 비용 약 3억 달러 제시. 약 70%를 Coach 신규 매장 및 리노베이션 등 매장 확대·개선에 투입할 계획. 연간 배당금은 주당 1.6달러→ 1.85달러로 인상",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "counter": [
+            {
+              "id": "d2-c1",
+              "statement": "코치 도매가 늘면서 매출채권이 1.06억 달러의 현금 유출 요인이 됐다 — 1년 전 같은 분기의 0.46억 달러보다 커졌다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "태피스트리 10-Q 경영진 설명",
+                  "publisher": "Tapestry, Inc. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1116132/000111613226000031/tpr-20260926.htm",
+                  "date": "2026-11-05",
+                  "quote": "Accounts receivable were a use of cash of $106 million in the first quarter of fiscal 2027 compared to a use of cash of $46 million in the first quarter of fiscal 2026, primarily driven by an increase in wholesale sales at Coach.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d2-c2",
+              "statement": "한화투자증권은 일본 매출이 의도적인 프로모션 축소로 전년 대비 4% 줄었다고 전해, 해외가 모두 같은 방향은 아님을 보여 준다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "[태피스트리 (NYS:TPR)] Earnings Flash",
+                  "publisher": "한화투자증권",
+                  "url": "https://rreport.einfomax.co.kr/report/eqlxxlmklmeqlglgcgxeggx.pdf",
+                  "date": "2026-08-14",
+                  "quote": "- 지역별 Pro Forma·환율 제외 매출 성장률은 북미 YoY +7%, 유럽 +19%, APAC +19% 기록. Grater China는 Gen Z 신규 고객 확보로 YoY 28% 성장. 일본은 의도적인 프로모션 축소 영향으로 YoY -4%",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "growthLink": "코드 33에서 순이익률만 17.9% → 18.5% → 19.0% 로 세 분기 연속 올랐고 매출·이익 증가율은 들쭉날쭉하다. 마진이 계단식으로 오른 이유를 회사는 순가격 개선과 관세 영향 완화, 브랜드 구성 개선으로 적었는데, 그 브랜드 구성 개선이 곧 영업이익률 35.5%인 코치의 비중 확대다. 반대로 매출 증가율이 2026년 3월 분기 21.2%에서 내려온 데는 스튜어트 와이츠먼 매각으로 비교 기준이 달라진 영향이 섞여 있다.",
+      "quality": {
+        "newProduct": [
+          {
+            "id": "q1-1",
+            "statement": "회사가 내세운 새 전략의 제품 축은 핸드백과 가죽제품을 앞세우고 신발로 생활용품 범위를 넓히는 것이다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "태피스트리 10-Q 경영진 설명",
+                "publisher": "Tapestry, Inc. (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1116132/000111613226000031/tpr-20260926.htm",
+                "date": "2026-11-05",
+                "quote": "Fuel Fashion Innovation & Product Excellence: The Company aims to lead with handbags and leathergoods with targeted lifestyle expansion in footwear.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "marketShare": [
+          {
+            "id": "q2-1",
+            "statement": "회사는 지역 전반에서 고르게 성장하며 점유율을 가져오고 카테고리 자체를 키우고 있다고 적었다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "태피스트리 실적 보도자료 (2026-11-05)",
+                "publisher": "Tapestry, Inc. (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1116132/000114036126042034/ef20084882_ex99-1.htm",
+                "date": "2026-11-05",
+                "quote": "Delivered broad-based growth across regions, gaining market share, and expanding the overall category .",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "q2-2",
+            "statement": "신한투자증권은 브랜드 순위 상위권 유지와 10대 선호도 가속 같은 소비자 데이터를 근거로 코치가 성장을 이어갈 가능성이 높다고 봤다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "[태피스트리 (NYS:TPR)] 근거 있는 자신감",
+                "publisher": "신한투자증권",
+                "url": "https://rreport.einfomax.co.kr/report/eqqczmcxxmmgkxcgcgxeggx.pdf",
+                "date": "2026-02-09",
+                "quote": "Lyst Index 브랜드 순위 상위권 유지, 우상향하는 구글 트랜드, 10대 선호도 가속화 등 긍정적인 소비자 데이터를 감안할 때 코치는 지속적인 성장을 이어갈 가능성이 높다는 판단.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "marketStructure": [
+          {
+            "id": "q3-1",
+            "statement": "비교 대상이 되는 글로벌 럭셔리 업체가 랄프로렌·버버리·프라다·LVMH·케링 같은 소수의 대형 하우스로 좁혀져 있다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "[태피스트리 (NYS:TPR)] 근거 있는 자신감",
+                "publisher": "신한투자증권",
+                "url": "https://rreport.einfomax.co.kr/report/eqqczmcxxmmgkxcgcgxeggx.pdf",
+                "date": "2026-02-09",
+                "quote": "글로벌 주요 럭셔리 PEER Valuation 회사명 태피스트리 랄프로랜 버버리 프라다 LVMH 커링",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "salesMargin": [
+          {
+            "id": "q4-1",
+            "statement": "전체 매출총이익률이 오른 이유로 회사는 순가격 개선, 관세 영향 완화, 브랜드 구성 개선 세 가지를 들었다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "태피스트리 10-Q 경영진 설명",
+                "publisher": "Tapestry, Inc. (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1116132/000111613226000031/tpr-20260926.htm",
+                "date": "2026-11-05",
+                "quote": "The increase in Gross margin was primarily attributed to net pricing improvements, favorable net tariff impacts and favorable brand mix.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "q4-2",
+            "statement": "판매·관리비(SG&A)를 매출 대비 10bp 낮추면서도 마케팅 투자는 140bp 늘렸다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "태피스트리 실적 보도자료 (2026-11-05)",
+                "publisher": "Tapestry, Inc. (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1116132/000114036126042034/ef20084882_ex99-1.htm",
+                "date": "2026-11-05",
+                "quote": "SG&A expenses totaled $1.06 billion on a GAAP basis compared to $973 million in the prior year. On a non-GAAP basis, SG&A expenses totaled $1.05 billion, representing 55.5% of sales, 10 basis points below prior year, including a 140-basis point increase in marketing investment.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "costProductivity": [
+          {
+            "id": "q5-1",
+            "statement": "오하이오 물류센터를 펜실베이니아의 외부 위탁 시설로 옮기며 1,500만 달러의 세전 비용을 반영했다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "태피스트리 10-Q 경영진 설명",
+                "publisher": "Tapestry, Inc. (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1116132/000111613226000031/tpr-20260926.htm",
+                "date": "2026-11-05",
+                "quote": "Distribution Network Optimization Costs - Total pre-tax charges of $15 million primarily related to costs to transition from our Ohio fulfillment center to a third-party facility in Pennsylvania.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "q5-2",
+            "statement": "판매·관리비 비율이 낮아진 이유를 회사는 매출이 늘면서 생긴 고정비 분산과 자문 수수료 감소로 설명했다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "태피스트리 10-Q 경영진 설명",
+                "publisher": "Tapestry, Inc. (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1116132/000111613226000031/tpr-20260926.htm",
+                "date": "2026-11-05",
+                "quote": "The decrease in SG&A as a percentage of net sales was primarily due to leverage of fixed costs on higher net sales and lower professional fees, partially offset by higher marketing spend and higher occupancy costs.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ]
+      },
+      "narrative": "새로운 것은 2025년 가을에 회사가 내놓은 2028년 목표 성장 전략 'Amplify'다. 네 기둥 중 실제로 숫자를 만든 것은 핸드백·가죽제품 중심의 제품 축과 해외 확장 축이다. 매출에서는 직전 분기 코치 매출이 16.1% 늘어난 16.6억 달러였고, 회사는 그 증가를 소비자 직접 판매(DTC) 1.44억 달러와 도매 8,400만 달러 증가로 설명했다. 신규 고객 260만 명 중 약 35%가 Z세대였고, 핸드백은 평균 판매단가가 두 자릿수 초반 오르는 동시에 수량도 늘어 가격만으로 버틴 성장은 아니다. 이익에서는 코치 영업이익이 5.90억 달러, 영업이익률이 34.1%에서 35.5%로 올랐고 회사는 매출총이익률 상승을 순가격 개선과 관세 영향 완화로 적었다. 지역으로는 환율 영향을 뺀 기준에서 유럽이 22% 늘며 아시아태평양이 28% 성장했고, 중화권이 39% 늘며 가속을 이끌었다. 회사 가이던스는 2027 회계연도 매출 85억~86억 달러(6~7% 성장)와 희석주당순이익 8.25~8.35달러(17~18% 성장)로 상향됐다. 꺾을 수 있는 것은 세 가지다. 케이트 스페이드가 매출 10.4% 감소로 여전히 발목을 잡고 있고, 도매 확대로 매출채권 부담이 1.06억 달러까지 커졌다. 회사 스스로도 무역 갈등·고금리·물가 압력이 소비 지출 위험이라고 공시에 적었다.",
+      "watch": [
+        "다음 분기(2027년 2월 4일 발표 예정)에 코치 매출 증가율이 두 자릿수를 지키는지 — 회사 분기 가이던스는 환율 영향을 뺀 기준 5~6% 성장이다",
+        "케이트 스페이드의 매출 감소 폭이 줄고 영업적자가 축소되는지 — 직전 분기는 매출 10.4% 감소였다",
+        "중화권 성장률이 직전 분기 39%(환율 영향 제외)에서 얼마나 내려오는지",
+        "매출총이익률 상승이 순가격 개선과 관세 효과 없이도 이어지는지 — 가격에 기댄 마진인지 가르는 지점이다"
+      ],
+      "sourceGap": "실적 발표 콜 원고를 읽지 못해 회사가 콜에서 덧붙인 설명은 반영하지 못했다",
+      "factcheck": {
+        "verdict": "partial",
+        "removed": [
+          "d2-r1"
+        ],
+        "reasons": [
+          "d2-r1: 'Pro forma constant currency basis'에서 북미 성장률이 4%인데, statement는 GAAP 기준 7%를 혼동하여 제시함. Quote의 'On a pro forma constant currency basis in the first quarter, North America revenue grew 4%'와 불일치."
+        ],
+        "narrativeFixed": true
+      },
+      "narrativeOriginal": "새로운 것은 2025년 가을에 회사가 내놓은 2028년 목표 성장 전략 'Amplify'다. 네 기둥 중 실제로 숫자를 만든 것은 핸드백·가죽제품 중심의 제품 축과 해외 확장 축이다. 매출에서는 직전 분기 코치 매출이 16.1% 늘어난 16.6억 달러였고, 회사는 그 증가를 소비자 직접 판매(DTC) 1.44억 달러와 도매 8,400만 달러 증가로 설명했다. 신규 고객 260만 명 중 약 35%가 Z세대였고, 핸드백은 평균 판매단가가 두 자릿수 초반 오르는 동시에 수량도 늘어 가격만으로 버틴 성장은 아니다. 이익에서는 코치 영업이익이 5.90억 달러, 영업이익률이 34.1%에서 35.5%로 올랐고 회사는 매출총이익률 상승을 순가격 개선과 관세 영향 완화로 적었다. 지역으로는 북미가 7% 성장에 그친 반면 해외는 30% 성장했고, 환율 영향을 뺀 기준 중화권이 39% 늘며 가속을 이끌었다. 회사 가이던스는 2027 회계연도 매출 85억~86억 달러(6~7% 성장)와 희석주당순이익 8.25~8.35달러(17~18% 성장)로 상향됐다. 꺾을 수 있는 것은 세 가지다. 케이트 스페이드가 매출 10.4% 감소로 여전히 발목을 잡고 있고, 도매 확대로 매출채권 부담이 1.06억 달러까지 커졌다. 회사 스스로도 무역 갈등·고금리·물가 압력이 소비 지출 위험이라고 공시에 적었다.",
+      "status": "done",
+      "v": 2,
+      "researchedOn": "2026-12-26",
+      "asOf": "2026-11-05",
+      "why": "신규",
+      "docs": [
+        {
+          "label": "실적 보도자료 (2026-11-05)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1116132/000114036126042034/ef20084882_ex99-1.htm",
+          "filingDate": "2026-11-05"
+        },
+        {
+          "label": "실적 보도자료 (2026-08-13)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1116132/000114036126032624/ef20079840_ex99-1.htm",
+          "filingDate": "2026-08-13"
+        },
+        {
+          "label": "10-Q 경영진 설명 (2026-11-05)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1116132/000111613226000031/tpr-20260926.htm",
+          "filingDate": "2026-11-05"
+        }
+      ],
+      "code33": {
+        "rows": [
+          {
+            "periodEnd": "2026-09-26",
+            "revenueYoy": 11.1,
+            "netIncomeYoy": 30.9,
+            "netMargin": 19
+          },
+          {
+            "periodEnd": "2026-06-27",
+            "revenueYoy": 8.9,
+            "netIncomeYoy": 167.3,
+            "netMargin": 18.5
+          },
+          {
+            "periodEnd": "2026-03-28",
+            "revenueYoy": 21.2,
+            "netIncomeYoy": 69.1,
+            "netMargin": 17.9
+          }
+        ],
+        "rising": {
+          "revenue": false,
+          "netIncome": false,
+          "netMargin": true
+        },
+        "all": false
+      },
+      "quarters": [
+        {
+          "periodEnd": "2026-09-26",
+          "revenue": 1894000000,
+          "netIncome": 360000000,
+          "yoy": {
+            "revenue": 11.1,
+            "profit": 29.3,
+            "netIncome": 30.9,
+            "priorEnd": "2025-09-27"
+          }
+        },
+        {
+          "periodEnd": "2026-06-27",
+          "revenue": 1876600000,
+          "netIncome": 348100000,
+          "yoy": {
+            "revenue": 8.9,
+            "profit": 175.8,
+            "netIncome": 167.3,
+            "priorEnd": "2025-06-28"
+          }
+        },
+        {
+          "periodEnd": "2026-03-28",
+          "revenue": 1920600000,
+          "netIncome": 343800000,
+          "yoy": {
+            "revenue": 21.2,
+            "profit": 68.5,
+            "netIncome": 69.1,
+            "priorEnd": "2025-03-29"
+          }
+        },
+        {
+          "periodEnd": "2025-12-27",
+          "revenue": 2502400000,
+          "netIncome": 561300000,
+          "yoy": {
+            "revenue": 14,
+            "profit": 45.4,
+            "netIncome": 80.8,
+            "priorEnd": "2024-12-28"
+          }
+        }
+      ],
+      "consensus": {
+        "saleCy": 7.79,
+        "saleNy": 5.15,
+        "epsCy": 18.74,
+        "epsNy": 10.56
+      }
+    },
+    "GNRC": {
+      "ticker": "GNRC",
+      "headline": "데이터센터용 대형 발전기가 C&I 매출 28% 증가를 끌고, 아마존 계약으로 45억 달러 수주잔고를 쌓았다",
+      "nVerdict": "충족",
+      "drivers": [
+        {
+          "what": "대형 메가와트 디젤 발전기 — 데이터센터 백업 전원용으로 새로 내놓은 제품군",
+          "kind": "product",
+          "stage": "이익 기여 중",
+          "since": "",
+          "basis": [
+            {
+              "id": "d1-b1",
+              "statement": "회사는 대형 메가와트 디젤 발전기를 최근 새로 내놓으면서 공급이 달리는 데이터센터 시장에 들어갔다고 밝혔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "제네락 10-Q 경영진 설명",
+                  "publisher": "제네락 홀딩스 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1474735/000143774926034665/gnrc20260930_10q.htm",
+                  "date": "2026-11-03",
+                  "quote": "The recent introduction of our large-megawatt diesel generator line-up has substantially increased our served addressable market, allowing us to participate in the supply-constrained data center market which is expected to grow significantly over the coming years due to the mass adoption of artificial intelligence.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1-b2",
+              "statement": "회사는 하이퍼스케일·에지 데이터센터에 몰린 투자가 공급이 달리는 백업 전원 시장을 만들었고, 이것이 새로 내놓은 대형 메가와트 제품의 기회라고 적었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "제네락 10-Q 경영진 설명",
+                  "publisher": "제네락 홀딩스 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1474735/000143774926034665/gnrc20260930_10q.htm",
+                  "date": "2026-11-03",
+                  "quote": "Massive capital investment into hyperscale and edge data centers has created a very large market for back-up power that is supply-constrained, providing a significant growth opportunity for our newly introduced large-megawatt C&I products.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "revenueImpact": [
+            {
+              "id": "d1-r1",
+              "statement": "3분기 C&I(상업·산업) 부문 매출은 5.53억 달러로 1년 전 4.324억 달러보다 약 28% 늘었고, 회사는 그 증가가 주로 글로벌 데이터센터 시장에 판 제품의 매출 확대 때문이라고 밝혔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "제네락 3분기 실적 보도자료 (2026-10-28)",
+                  "publisher": "제네락 홀딩스 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1474735/000143774926033685/ex_1032565.htm",
+                  "date": "2026-10-28",
+                  "quote": "Commercial & Industrial segment total sales increased approximately 28% to $553.0 million from $432.4 million in the prior year quarter, including an approximate 4% net favorable impact to sales growth from the combination of acquisitions, divestitures, and foreign currency. The core total sales growth for the segment was primarily driven by ramping revenue from products sold into the global data center market.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1-r2",
+              "statement": "그 결과 3분기 전체 매출은 12.9억 달러로 1년 전 11.1억 달러보다 16% 늘어 사상 최대였다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "제네락 3분기 실적 보도자료 (2026-10-28)",
+                  "publisher": "제네락 홀딩스 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1474735/000143774926033685/ex_1032565.htm",
+                  "date": "2026-10-28",
+                  "quote": "Net sales increased 16% to a record $1.29 billion during the third quarter of 2026 as compared to $1.11 billion in the prior year third quarter. Acquisitions, divestitures and foreign currency had a net favorable impact of 1% to sales growth during the quarter.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "profitImpact": [
+            {
+              "id": "d1-p1",
+              "statement": "3분기 C&I 부문 조정 EBITDA(이자·세금·감가상각 전 이익에서 일회성을 뺀 회사 기준 이익)는 6930만 달러, 부문 매출의 12.5%로 1년 전 10.1%보다 올랐고, 회사는 출하 증가에 따른 고정비 분산 효과를 주된 이유로 들었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "제네락 3분기 실적 보도자료 (2026-10-28)",
+                  "publisher": "제네락 홀딩스 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1474735/000143774926033685/ex_1032565.htm",
+                  "date": "2026-10-28",
+                  "quote": "Adjusted EBITDA for the segment, before deducting for noncontrolling interests, was $69.3 million, or 12.5% of C&I total sales, as compared to $43.8 million, or 10.1% of total sales, in the prior year. This margin increase was primarily driven by operating leverage on higher shipments and the net favorable impact of acquisitions/divestitures.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "expectedGrowth": [
+            {
+              "id": "d1-g1",
+              "statement": "회사 가이던스(회사가 내놓은 전망)로는 2026년 C&I 부문 매출이 데이터센터 시장의 힘으로 30% 초반대 성장하고, 주택용 부문은 한 자릿수 후반대 성장이 예상된다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "제네락 2분기 실적 보도자료 (2026-07-29)",
+                  "publisher": "제네락 홀딩스 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1474735/000143774926024731/ex_994826.htm",
+                  "date": "2026-07-29",
+                  "quote": "C&I segment sales are now expected to grow in the low 30% range during the year as a result of continued significant momentum in the data center market, and Residential segment sales are now projected to increase in the high-single digit range from the prior year.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1-g2",
+              "statement": "회사는 2026년 연간 조정 EBITDA 마진 전망을 종전 20.0~21.0%에서 20.5~21.0%로 올렸다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "제네락 3분기 실적 보도자료 (2026-10-28)",
+                  "publisher": "제네락 홀딩스 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1474735/000143774926033685/ex_1032565.htm",
+                  "date": "2026-10-28",
+                  "quote": "Full-year 2026 adjusted EBITDA margin, before deducting for non-controlling interests, is now expected to be approximately 20.5 to 21.0% as compared to the previous guidance range of 20.0 to 21.0%.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "counter": [
+            {
+              "id": "d1-c1",
+              "statement": "회사 스스로 데이터센터 시장의 성장 자체가 불확실하다는 점을 위험 요인으로 적었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "제네락 10-Q 경영진 설명",
+                  "publisher": "제네락 홀딩스 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1474735/000143774926034665/gnrc20260930_10q.htm",
+                  "date": "2026-11-03",
+                  "quote": "uncertainty regarding the growth of the data center market;",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1-c2",
+              "statement": "데이터센터 제품은 마진이 낮아 제품 구성이 불리해졌고, 3분기 매출총이익률 39.9%(1년 전 38.3%) 개선분을 일부 깎아먹었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "제네락 3분기 실적 보도자료 (2026-10-28)",
+                  "publisher": "제네락 홀딩스 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1474735/000143774926033685/ex_1032565.htm",
+                  "date": "2026-10-28",
+                  "quote": "Gross profit margin was 39.9% as compared to 38.3% in the prior year third quarter. The increase was primarily driven by favorable price/cost impacts in the current year quarter, including lower tariff costs, partially offset by unfavorable sales mix.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "what": "하이퍼스케일(초대형 데이터센터 운영) 고객과의 장기 공급 계약 — 아마존 포함",
+          "kind": "contract",
+          "stage": "발표만",
+          "since": "2026-06",
+          "basis": [
+            {
+              "id": "d2-b1",
+              "statement": "회사는 아마존과 데이터센터용 백업 발전기 장기 공급 계약을 맺었고, 초기 납품 규모는 2027~2028년 합쳐 24억 달러로 예상된다고 밝혔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "제네락 3분기 실적 보도자료 (2026-10-28)",
+                  "publisher": "제네락 홀딩스 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1474735/000143774926033685/ex_1032565.htm",
+                  "date": "2026-10-28",
+                  "quote": "As previously disclosed during the quarter, the Company entered into an agreement with Amazon.com, Inc. that included the execution of a long-term supply agreement for backup power generators for Amazon data centers. Initial deliveries are expected to total a combined $2.4 billion in 2027 and 2028.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d2-b2",
+              "statement": "앞서 6월에는 두 번째 하이퍼스케일 고객과도 글로벌 공급 계약을 맺고 2027~2028년 물량 조건을 협의 중이라고 밝혔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "제네락 2분기 실적 보도자료 (2026-07-29)",
+                  "publisher": "제네락 홀딩스 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1474735/000143774926024731/ex_994826.htm",
+                  "date": "2026-07-29",
+                  "quote": "On June 24 th , the Company secured a global supply agreement with a second hyperscale customer and is currently negotiating final product specific terms for 2027 and 2028 volumes.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "revenueImpact": [
+            {
+              "id": "d2-r1",
+              "statement": "데이터센터용 제품 수주잔고(계약했지만 아직 매출로 잡지 않은 물량)는 아마존 계약과 신규·기존 고객 수주가 더해지며 약 45억 달러로 늘었다고 CEO 가 밝혔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "제네락 3분기 실적 보도자료 (2026-10-28)",
+                  "publisher": "제네락 홀딩스 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1474735/000143774926033685/ex_1032565.htm",
+                  "date": "2026-10-28",
+                  "quote": "Following the recently announced agreement with Amazon, along with other wins from both new and existing customers, our backlog for products to be sold to the data center market has now grown to approximately $4.5 billion, and we continue to execute on our previously announced capacity expansion plans that will allow us to capture this generational growth opportunity.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d2-r2",
+              "statement": "석 달 앞선 7월 보도자료에서 같은 수주잔고는 약 16억 달러였다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "제네락 2분기 실적 보도자료 (2026-07-29)",
+                  "publisher": "제네락 홀딩스 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1474735/000143774926024731/ex_994826.htm",
+                  "date": "2026-07-29",
+                  "quote": "In total, our backlog for products serving the data center market has now increased to approximately $1.6 billion as of today, which does not include any committed volumes from the second hyperscale customer.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "profitImpact": [],
+          "expectedGrowth": [
+            {
+              "id": "d2-g1",
+              "statement": "첫 하이퍼스케일 고객과는 제품별 조건이 확정되면서 2027년 물량 약 7억 달러가 약정됐다고 회사가 7월에 밝혔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "제네락 2분기 실적 보도자료 (2026-07-29)",
+                  "publisher": "제네락 홀딩스 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1474735/000143774926024731/ex_994826.htm",
+                  "date": "2026-07-29",
+                  "quote": "As previously disclosed during the quarter, the Company signed a global supply agreement with a leading hyperscale data center operator to supply backup power generators for the company's data center infrastructure. In addition, product specific terms related to this agreement were recently finalized, which committed nearly $700 million of volume for 2027.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "counter": [
+            {
+              "id": "d2-c1",
+              "statement": "회사는 일부 데이터센터 고객과의 계약에 취소권·납기 의무·손해배상 노출 같은 조건 위험이 커졌다고 적었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "제네락 10-Q 경영진 설명",
+                  "publisher": "제네락 홀딩스 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1474735/000143774926034665/gnrc20260930_10q.htm",
+                  "date": "2026-11-03",
+                  "quote": "increase in contract risk related to terms with certain data center customers, including cancellation rights, delivery requirements, and potential liability exposure tied to our performance obligations or other claimed damages; |",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d2-c2",
+              "statement": "수요 예측이 빗나가 재고 수준을 잘못 관리할 위험도 회사가 직접 꼽았다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "제네락 10-Q 경영진 설명",
+                  "publisher": "제네락 홀딩스 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1474735/000143774926034665/gnrc20260930_10q.htm",
+                  "date": "2026-11-03",
+                  "quote": "our ability to accurately forecast demand for our products and effectively manage inventory levels relative to such forecast; |",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "what": "Enercon 인수와 일리노이 벨비디어 공장 확보 — 대형 메가와트 발전기 패키징 생산능력 확대",
+          "kind": "contract",
+          "stage": "매출 발생 중",
+          "since": "2026",
+          "basis": [
+            {
+              "id": "d3-b1",
+              "statement": "회사는 2분기에 일리노이주 이스트피오리아의 Enercon 인수를 마무리하고 벨비디어 공장을 추가로 확보해 대형 메가와트 발전기 패키징 능력을 크게 늘렸다고 밝혔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "제네락 2분기 실적 보도자료 (2026-07-29)",
+                  "publisher": "제네락 홀딩스 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1474735/000143774926024731/ex_994826.htm",
+                  "date": "2026-07-29",
+                  "quote": "During the quarter, the Company completed the previously disclosed acquisition of Enercon, headquartered in East Peoria, Illinois, and acquired an additional facility in Belvidere, Illinois, significantly expanding capacity for large megawatt generator packaging.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "revenueImpact": [
+            {
+              "id": "d3-r1",
+              "statement": "3분기 인수·매각이 더한 순매출 기여는 1280만 달러였고 대부분 C&I 부문에서 나왔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "제네락 10-Q 경영진 설명",
+                  "publisher": "제네락 홀딩스 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1474735/000143774926034665/gnrc20260930_10q.htm",
+                  "date": "2026-11-03",
+                  "quote": "Overall, net contribution from non-annualized acquisitions & divestitures for the third quarter of 2026 was $12.8 million, primarily in the Commercial & Industrial segment.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d3-r2",
+              "statement": "인수·매각·환율을 합친 효과는 3분기 C&I 부문 매출 성장률에 약 4%p 보탰다 — 나머지는 자체 성장이다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "제네락 3분기 실적 보도자료 (2026-10-28)",
+                  "publisher": "제네락 홀딩스 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1474735/000143774926033685/ex_1032565.htm",
+                  "date": "2026-10-28",
+                  "quote": "Commercial & Industrial segment total sales increased approximately 28% to $553.0 million from $432.4 million in the prior year quarter, including an approximate 4% net favorable impact to sales growth from the combination of acquisitions, divestitures, and foreign currency.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "profitImpact": [
+            {
+              "id": "d3-p1",
+              "statement": "C&I 부문 조정 EBITDA 마진이 12.5%로 1년 전 10.1%보다 오른 데에는 인수·매각의 순효과도 함께 작용했다고 회사가 밝혔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "제네락 3분기 실적 보도자료 (2026-10-28)",
+                  "publisher": "제네락 홀딩스 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1474735/000143774926033685/ex_1032565.htm",
+                  "date": "2026-10-28",
+                  "quote": "Adjusted EBITDA for the segment, before deducting for noncontrolling interests, was $69.3 million, or 12.5% of C&I total sales, as compared to $43.8 million, or 10.1% of total sales, in the prior year. This margin increase was primarily driven by operating leverage on higher shipments and the net favorable impact of acquisitions/divestitures.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "expectedGrowth": [],
+          "counter": [
+            {
+              "id": "d3-c1",
+              "statement": "인수로 기대한 시너지·비용 절감이 예정한 기간 안에 나오지 않을 수 있다는 점을 회사가 위험으로 적었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "제네락 10-Q 경영진 설명",
+                  "publisher": "제네락 홀딩스 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1474735/000143774926034665/gnrc20260930_10q.htm",
+                  "date": "2026-11-03",
+                  "quote": "the possibility that the expected synergies, efficiencies and cost savings of our acquisitions, divestitures, restructurings, or realignments will not be realized, or will not be realized within the expected time period; |",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "growthLink": "코드 33으로 본 흐름은 매끄럽지 않다 — 매출 증가율은 12.4%(1분기)에서 10.6%(2분기)로 낮아졌다가 16.2%(3분기)로 뛰었고, 순이익률은 6.9% → 12.2% → 8.4% 로 2분기에 솟았다가 되돌아왔다. 2분기 이익률 급등은 장사 때문이 아니라 관세 환급 약 7100만 달러가 한 번에 들어온 덕이었다고 회사가 보도자료에 적었다. 반대로 3분기 매출 가속은 회사 설명대로 데이터센터용 제품 매출의 본격 반영(C&I 약 28% 증가)과 주택용 발전기 출하 회복(약 9% 증가)에서 나왔고, 이쪽이 이어지는 성장 동력이다.",
+      "quality": {
+        "newProduct": [
+          {
+            "id": "q1-1",
+            "statement": "새로 내놓은 대형 메가와트 디젤 발전기 제품군이 회사가 다루는 시장 자체를 넓혔고, 공급이 달리는 데이터센터 시장에 참여할 길을 열었다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "제네락 10-Q 경영진 설명",
+                "publisher": "제네락 홀딩스 (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1474735/000143774926034665/gnrc20260930_10q.htm",
+                "date": "2026-11-03",
+                "quote": "The recent introduction of our large-megawatt diesel generator line-up has substantially increased our served addressable market, allowing us to participate in the supply-constrained data center market which is expected to grow significantly over the coming years due to the mass adoption of artificial intelligence.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "marketShare": [
+          {
+            "id": "q2-1",
+            "statement": "회사는 생산능력을 키우면서 대형 메가와트 발전기 시장에서 점유율을 가져갈 수 있다고 보지만, 실제 점유율 수치는 공시에 없다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "제네락 10-Q 경영진 설명",
+                "publisher": "제네락 홀딩스 (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1474735/000143774926034665/gnrc20260930_10q.htm",
+                "date": "2026-11-03",
+                "quote": "As we continue to ramp our capacity and capabilities for large megawatt generators, we believe that we are well positioned to take share in this market over time given (i) our long-standing historical focus on backup power generation, (ii) our global presence in markets around the world, (iii) our ability to provide customized product solutions via our extensive sales, engineering, and project management resources, and (iv) our aftermarket support through a combination of direct service teams and our global service network provided by our industrial distributor partners.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "q2-2",
+            "statement": "주택용 쪽은 미국 대상 가구의 약 6.75%만 대기 발전기를 쓰고 있어 아직 보급 여지가 크다고 회사가 밝혔다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "제네락 10-Q 경영진 설명",
+                "publisher": "제네락 홀딩스 (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1474735/000143774926034665/gnrc20260930_10q.htm",
+                "date": "2026-11-03",
+                "quote": "With only approximately 6.75% penetration of the addressable market of homes in the United States (which we define as single-family detached, owner-occupied households with a home value of over $175,000, as defined by the U.S. Census Bureau's 2023 American Housing Survey for the United States), we believe there are significant opportunities to further penetrate the residential standby generator market both domestically and internationally.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "marketStructure": [
+          {
+            "id": "q3-1",
+            "statement": "대형 메가와트 백업 발전기 시장은 공급이 크게 달리는 상태라고 회사가 설명한다 — 만들 수 있는 곳이 한정돼 있다는 뜻이다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "제네락 10-Q 경영진 설명",
+                "publisher": "제네락 홀딩스 (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1474735/000143774926034665/gnrc20260930_10q.htm",
+                "date": "2026-11-03",
+                "quote": "Due to all of these factors, the market for large-megawatt backup generators has become significantly supply-constrained.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "q3-2",
+            "statement": "회사는 미국 통신 시장 백업 전원 공급에서 선두라고 밝힌다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "제네락 10-Q 경영진 설명",
+                "publisher": "제네락 홀딩스 (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1474735/000143774926034665/gnrc20260930_10q.htm",
+                "date": "2026-11-03",
+                "quote": "Generac is the leading supplier of backup power to the telecommunications market in the United States.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "salesMargin": [
+          {
+            "id": "q4-1",
+            "statement": "회사는 늘어나는 수요에 맞춰 대형 메가와트 발전기의 생산·패키징 설비에 공격적으로 투자하고 있으며, 수주 파이프라인이 현실화되면 설비를 더 늘릴 계획이라고 밝혔다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "제네락 2분기 실적 보도자료 (2026-07-29)",
+                "publisher": "제네락 홀딩스 (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1474735/000143774926024731/ex_994826.htm",
+                "date": "2026-07-29",
+                "quote": "To address this accelerating demand, we are investing aggressively in incremental production and packaging capacity for large megawatt generators and are planning to add further capacity as our pipeline of opportunities materializes.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "q4-2",
+            "statement": "관세 부담을 마진에서 덜어내려고 여러 제품의 가격을 올리고 공급망 대책을 실행하고 있다고 회사가 적었다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "제네락 10-Q 경영진 설명",
+                "publisher": "제네락 홀딩스 (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1474735/000143774926034665/gnrc20260930_10q.htm",
+                "date": "2026-11-03",
+                "quote": "We have implemented price increases across many of our product offerings and are executing a number of supply chain initiatives to attempt to mitigate the impact of these tariffs on our profitability.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "costProductivity": [
+          {
+            "id": "q5-1",
+            "statement": "주택용 부문은 운영 효율화로 영업비용이 줄면서 9개월 누계 조정 EBITDA 마진이 28.9%로 1년 전 22.4%보다 올랐다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "제네락 10-Q 경영진 설명",
+                "publisher": "제네락 홀딩스 (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1474735/000143774926034665/gnrc20260930_10q.htm",
+                "date": "2026-11-03",
+                "quote": "Adjusted EBITDA for the Residential segment was $554.8 million, or 28.9% of Residential segment total sales, as compared to $418.2 million, or 22.4% of Residential sales, in the prior year. This increase was primarily driven by tariff refunds as well as favorable price/cost impacts, favorable sales mix, and operational efficiencies resulting in lower operating expenses.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "q5-2",
+            "statement": "다만 9개월 동안 받은 관세 환급 약 9110만 달러(3분기 2970만 달러)는 한 번 들어오고 끝나는 돈으로, 회사는 1단계 환급을 모두 받았다고 적었다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "제네락 10-Q 경영진 설명",
+                "publisher": "제네락 홀딩스 (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1474735/000143774926034665/gnrc20260930_10q.htm",
+                "date": "2026-11-03",
+                "quote": "During the three and nine months ended September 30, 2026, the Company received Phase I IEEPA tariff refunds totaling approximately $29.7 million and $91.1 million, respectively. Approximately $9.5 million and $80.6 million of the tariff recovery was recorded as a reduction of cost of goods sold in the condensed consolidated statements of comprehensive income for the three and nine months ended September 30, 2026, respectively. As of September 30, 2026, all expected Phase I IEEPA tariff refunds have been received, and a pproximately $10.5 million of the tariff recovery remains in inventory.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ]
+      },
+      "narrative": "새로운 것은 데이터센터에 넣는 대형 메가와트 디젤 발전기다 — 회사는 이 제품군을 최근 내놓으면서 공급이 달리는 데이터센터 백업 전원 시장에 처음 들어갔다고 10-Q 경영진 설명에 적었다. 매출로는 이미 확인된다. 3분기 C&I(상업·산업) 부문 매출이 5.53억 달러로 1년 전 4.324억 달러보다 약 28% 늘었고, 회사는 그 증가가 주로 글로벌 데이터센터 시장 제품 매출 때문이라고 못 박았다. 이익에서도 효과가 보인다. 같은 분기 C&I 부문 조정 EBITDA(이자·세금·감가상각 전 이익에서 일회성을 뺀 회사 기준 이익) 마진이 12.5%로 1년 전 10.1%에서 올랐고, 이유는 출하 증가에 따른 고정비 분산과 인수 효과였다. 두 번째 동력은 계약이다 — 아마존과 맺은 장기 공급 계약의 초기 납품이 2027~2028년 합쳐 24억 달러로 예상되고, 데이터센터용 수주잔고(계약했지만 아직 매출로 잡지 않은 물량)는 7월 약 16억 달러에서 10월 약 45억 달러로 불었다. 세 번째는 Enercon 인수와 벨비디어 공장으로, 3분기 인수·매각의 순매출 기여 1280만 달러와 C&I 성장률 약 4%p 를 보탰다. 기대 성장률은 회사 가이던스(회사가 내놓은 전망) 기준으로 2026년 C&I 부문 30% 초반대 성장, 연간 조정 EBITDA 마진 20.5~21.0%다. 꺾을 수 있는 것은 세 가지로, 회사가 직접 적은 데이터센터 시장 성장의 불확실성, 일부 데이터센터 고객 계약의 취소권·납기 의무·손해배상 노출, 그리고 마진이 낮은 데이터센터 물량이 늘수록 나빠지는 제품 구성이다.",
+      "watch": [
+        "다음 분기 C&I 부문 매출이 데이터센터 물량 반영으로 두 자릿수 성장을 이어 가는지, 아니면 국내 산업 유통·통신 채널 감소에 눌리는지",
+        "데이터센터 수주잔고가 약 45억 달러에서 더 늘어나는지, 반대로 취소·납기 변경으로 줄어드는지",
+        "C&I 부문 조정 EBITDA 마진이 12.5%에서 더 오르며 제품 구성 악화를 이겨내는지",
+        "관세 환급이 없는 분기에도 회사가 제시한 연간 순이익 마진 9.0~10.0%가 지켜지는지"
+      ],
+      "sourceGap": "실적 발표 콜 원고와 국내 증권사 리포트를 받지 못해, 2027년 이후 매출·이익 전망은 회사 공시에 적힌 숫자로만 확인했다.",
+      "factcheck": {
+        "verdict": "pass",
+        "removed": [],
+        "reasons": []
+      },
+      "status": "done",
+      "v": 2,
+      "researchedOn": "2026-12-26",
+      "asOf": "2026-11-03",
+      "why": "신규",
+      "docs": [
+        {
+          "label": "실적 보도자료 (2026-10-28)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1474735/000143774926033685/ex_1032565.htm",
+          "filingDate": "2026-10-28"
+        },
+        {
+          "label": "실적 보도자료 (2026-07-29)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1474735/000143774926024731/ex_994826.htm",
+          "filingDate": "2026-07-29"
+        },
+        {
+          "label": "10-Q 경영진 설명 (2026-11-03)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1474735/000143774926034665/gnrc20260930_10q.htm",
+          "filingDate": "2026-11-03"
+        }
+      ],
+      "code33": {
+        "rows": [
+          {
+            "periodEnd": "2026-09-30",
+            "revenueYoy": 16.2,
+            "netIncomeYoy": 65.1,
+            "netMargin": 8.4
+          },
+          {
+            "periodEnd": "2026-06-30",
+            "revenueYoy": 10.6,
+            "netIncomeYoy": 93.5,
+            "netMargin": 12.2
+          },
+          {
+            "periodEnd": "2026-03-31",
+            "revenueYoy": 12.4,
+            "netIncomeYoy": 67.1,
+            "netMargin": 6.9
+          }
+        ],
+        "rising": {
+          "revenue": false,
+          "netIncome": false,
+          "netMargin": false
+        },
+        "all": false
+      },
+      "quarters": [
+        {
+          "periodEnd": "2026-09-30",
+          "revenue": 1294779000,
+          "netIncome": 109224000,
+          "yoy": {
+            "revenue": 16.2,
+            "profit": 55.8,
+            "netIncome": 65.1,
+            "priorEnd": "2025-09-30"
+          }
+        },
+        {
+          "periodEnd": "2026-06-30",
+          "revenue": 1173510000,
+          "netIncome": 143244000,
+          "yoy": {
+            "revenue": 10.6,
+            "profit": 88.2,
+            "netIncome": 93.5,
+            "priorEnd": "2025-06-30"
+          }
+        },
+        {
+          "periodEnd": "2026-03-31",
+          "revenue": 1059365000,
+          "netIncome": 73253000,
+          "yoy": {
+            "revenue": 12.4,
+            "profit": 40.2,
+            "netIncome": 67.1,
+            "priorEnd": "2025-03-31"
+          }
+        },
+        {
+          "periodEnd": "2025-12-31",
+          "revenue": 1091504000,
+          "netIncome": -22617000,
+          "yoy": {
+            "revenue": -11.6,
+            "profit": -104.7,
+            "netIncome": -119.2,
+            "priorEnd": "2024-12-31"
+          }
+        }
+      ],
+      "consensus": {
+        "saleCy": 17.28,
+        "saleNy": 40.43,
+        "epsCy": 56.14,
+        "epsNy": 42.58
+      }
+    },
+    "RMBS": {
+      "ticker": "RMBS",
+      "headline": "DDR5 서버 칩셋 풀세트와 AI용 신제품이 분기 최대 제품 매출을 끌고 있다",
+      "nVerdict": "충족",
+      "drivers": [
+        {
+          "what": "DDR5 서버 메모리 모듈용 풀 칩셋 — RCD(레지스터 클록 드라이버) 하나가 아니라 PMIC(전력관리반도체)·SPD Hub·온도 센서를 묶어 서버 한 대당 매출을 키우는 제품 묶음",
+          "kind": "product",
+          "stage": "이익 기여 중",
+          "since": "2025",
+          "basis": [
+            {
+              "id": "d1b1",
+              "statement": "회사는 2분기에 DDR5 9600 서버·클라이언트 메모리 모듈용 완성 칩셋을 차세대 AI 시스템용으로 추가했다고 밝혔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "램버스 실적 보도자료 (2026-07-27)",
+                  "publisher": "Rambus Inc. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/917273/000119312526318063/rmbs-ex99_1.htm",
+                  "date": "2026-07-27",
+                  "quote": "Expanded product and IP offerings for next-generation AI systems, including complete chipsets for DDR5 9600 server and client memory modules, and PCIe 7 Switch IP",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1b2",
+              "statement": "키움증권은 램버스가 단순 RCD 공급을 넘어 PMIC·SPD Hub·온도 센서를 포함한 풀 칩셋으로 서버당 매출 기여도를 키우고 있다고 봤다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "[램버스 (NAS:RMBS)] AI 메모리 병목을 해결하는 인터페이스 강자",
+                  "publisher": "키움증권",
+                  "url": "https://rreport.einfomax.co.kr/report/eqqcezlmqqlzkmmgcgxeggx.pdf",
+                  "date": "2026-02-04",
+                  "quote": "특히 단순 RCD 공급을 넘어 PMIC(전력관리반도체), SPD Hub, 온도 센서를 포함한 풀 칩셋(Full Chipset) 솔루션을 통해 서버당 매출 기여도(Content per box)를 극대화하고 있다.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "revenueImpact": [
+            {
+              "id": "d1r1",
+              "statement": "3분기 제품 매출은 1.143억 달러로 1년 전보다 22% 늘어 분기 최대를 기록했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "램버스 실적 보도자료 (2026-10-26)",
+                  "publisher": "Rambus Inc. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/917273/000119312526431918/rmbs-ex99_1.htm",
+                  "date": "2026-10-26",
+                  "quote": "Record product revenue of $114.3 million, up 15% quarter over quarter and 22% year over year",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1r2",
+              "statement": "회사는 3분기 제품 매출이 1년 전보다 2,100만 달러 늘었고 그 이유가 메모리 인터페이스 칩 판매 증가와 신제품 기여라고 직접 적었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "램버스 10-Q 경영진 설명 (2026-10-26)",
+                  "publisher": "Rambus Inc. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/917273/000119312526431941/rmbs-20260930.htm",
+                  "date": "2026-10-26",
+                  "quote": "Product revenue increased approximately $21.0 million and $50.5 million for the three and nine months ended September 30, 2026, respectively, as compared to the same periods in 2025. The increases were due to higher sales of memory interface chips, as well as contributions from new products.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1r3",
+              "statement": "제품 매출은 3분기 전체 매출의 52%를 차지해 회사의 가장 큰 매출원이다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "램버스 10-Q 경영진 설명 (2026-10-26)",
+                  "publisher": "Rambus Inc. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/917273/000119312526431941/rmbs-20260930.htm",
+                  "date": "2026-10-26",
+                  "quote": "Product revenue accounted for 52% and 50% of our consolidated revenue for the three and nine months ended September 30, 2026, respectively, as compared to 52% and 49% for the three and nine months ended September 30, 2025, respectively.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1r4",
+              "statement": "키움증권은 2025년 제품 매출이 DDR5 RCD 시장 지배력 확대로 전년 대비 41% 늘었다고 집계했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "[램버스 (NAS:RMBS)] AI 메모리 병목을 해결하는 인터페이스 강자",
+                  "publisher": "키움증권",
+                  "url": "https://rreport.einfomax.co.kr/report/eqqcezlmqqlzkmmgcgxeggx.pdf",
+                  "date": "2026-02-04",
+                  "quote": "RMBS 의 2025 년 제품 매출은 DDR5 RCD 시장 지배력 확대에 힘입어 전년 대비 41% 증가한 3.48 억만 달러의 기록적인 성과를 거두었다.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "profitImpact": [
+            {
+              "id": "d1p1",
+              "statement": "키움증권은 DDR4보다 비싼 DDR5 칩셋 채택 비중 상승과 PMIC 등 신제품 매출 비중의 두 자릿수 진입을 매출 성장률을 웃도는 이익 성장의 동력으로 봤다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "[램버스 (NAS:RMBS)] AI 메모리 병목을 해결하는 인터페이스 강자",
+                  "publisher": "키움증권",
+                  "url": "https://rreport.einfomax.co.kr/report/eqqcezlmqqlzkmmgcgxeggx.pdf",
+                  "date": "2026-02-04",
+                  "quote": "DDR4 대비 높은 단가의 DDR5 칩셋 채택 비중 상승과 PMIC 등 신제품 매출 비중의 두 자릿수 진입은 매출액 성장률을 상회하는 이익 성장의 동력이다.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1p2",
+              "statement": "다만 칩 판매가 늘면서 제품 원가도 3분기에 1,120만 달러 늘었다고 회사는 적었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "램버스 10-Q 경영진 설명 (2026-10-26)",
+                  "publisher": "Rambus Inc. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/917273/000119312526431941/rmbs-20260930.htm",
+                  "date": "2026-10-26",
+                  "quote": "Cost of product revenue increased approximately $11.2 million and $21.5 million for the three and nine months ended September 30, 2026, respectively, as compared to the same periods in 2025. The increases were primarily due to additional inventory and production costs to support higher sales volumes of our memory interface chips.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "expectedGrowth": [
+            {
+              "id": "d1e1",
+              "statement": "회사 가이던스(전망)로 4분기 제품 매출은 1.27억~1.33억 달러, 전체 매출은 2.27억~2.33억 달러다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "램버스 실적 보도자료 (2026-10-26)",
+                  "publisher": "Rambus Inc. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/917273/000119312526431918/rmbs-ex99_1.htm",
+                  "date": "2026-10-26",
+                  "quote": "For the fourth quarter of 2026, the Company expects revenue to be between $227 million and $233 million. The Company also expects product revenue to be between $127 million and $133 million, royalties revenue to be between $68 million and $74 million, and contract and other revenue to be between $26 million and $32 million.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "counter": [
+            {
+              "id": "d1c1",
+              "statement": "회사는 제품 매출 성장이 고객 주문을 계속 받고 수요에 맞는 공급을 유지하는 데 달려 있다고 적었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "램버스 10-Q 경영진 설명 (2026-10-26)",
+                  "publisher": "Rambus Inc. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/917273/000119312526431941/rmbs-20260930.htm",
+                  "date": "2026-10-26",
+                  "quote": "Growth in our product revenue is dependent on, among other things, our ability to continue to obtain orders from customers, develop and sell new products, maintain adequate supply in order to meet our customers’ demand and mitigate any supply chain and economic disruption.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1c2",
+              "statement": "실제로 올해 1분기에는 후공정 협력사 공정 결함으로 제품 격리·재검수가 생겨 회사가 1,000만 달러 초반의 실적 차질을 예고한 적이 있다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "[램버스 (NAS:RMBS)] AI 메모리 병목을 해결하는 인터페이스 강자",
+                  "publisher": "키움증권",
+                  "url": "https://rreport.einfomax.co.kr/report/eqqcezlmqqlzkmmgcgxeggx.pdf",
+                  "date": "2026-02-04",
+                  "quote": "이는 4 분기 중 발견된 OSAT 파트너사 공정 결함에 따른 제품 격리 및 재검수 영향에 기인하며, 사측은 이에 따른 1 분기 실적 차질 규모를 1,000 만 달러 초반 수준으로 예고했다.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1c3",
+              "statement": "근거 없음(출처에 없는 숫자라 제거됨)",
+              "evidence_level": "no_source",
+              "sources": [
+                {
+                  "title": "램버스 10-Q 경영진 설명 (2026-10-26)",
+                  "publisher": "Rambus Inc. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/917273/000119312526431941/rmbs-20260930.htm",
+                  "date": "2026-10-26",
+                  "quote": "We have a high degree of revenue concentration. Our top five customers represented approximately 64% and 63% of our consolidated revenue for the three and nine months ended September 30, 2026, respectively, as compared to 67% for both the three and nine months ended September 30, 2025.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ],
+              "statementOriginal": "상위 5개 고객이 3분기 매출의 64%를 차지해 고객 한 곳의 주문 변화가 바로 실적에 들어온다.",
+              "stripped": true
+            }
+          ]
+        },
+        {
+          "what": "차세대 AI 시스템용 신제품·신규 IP — LPDDR6 SOCAMM2용 PMIC, 데이터센터급 Root of Trust 보안 IP, PCIe 7 스위치 IP",
+          "kind": "product",
+          "stage": "매출 발생 중",
+          "since": "2026-07",
+          "basis": [
+            {
+              "id": "d2b1",
+              "statement": "회사는 3분기에 LPDDR6 SOCAMM2용 PMIC와 데이터센터급 Root of Trust 보안 IP를 차세대 AI 시스템용으로 새로 추가했다고 밝혔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "램버스 실적 보도자료 (2026-10-26)",
+                  "publisher": "Rambus Inc. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/917273/000119312526431918/rmbs-ex99_1.htm",
+                  "date": "2026-10-26",
+                  "quote": "Expanded product and IP offerings for next-generation AI systems, including industry-leading PMIC for LPDDR6 SOCAMM2 and data center-class Root of Trust security IP",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d2b2",
+              "statement": "경영진은 3분기 실적이 메모리 인터페이스 칩 수요 증가와 실리콘 IP 매출 성장, 로열티 증가를 반영했다고 설명했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "램버스 10-Q 경영진 설명 (2026-10-26)",
+                  "publisher": "Rambus Inc. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/917273/000119312526431941/rmbs-20260930.htm",
+                  "date": "2026-10-26",
+                  "quote": "Our third quarter 2026 results reflected increased demand for our memory interface chips, growth in Silicon IP revenue and higher royalties revenue compared with the prior-year period.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "revenueImpact": [
+            {
+              "id": "d2r1",
+              "statement": "실리콘 IP 매출이 늘면서 계약·기타 매출이 3분기에 1년 전보다 690만 달러 증가했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "램버스 10-Q 경영진 설명 (2026-10-26)",
+                  "publisher": "Rambus Inc. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/917273/000119312526431941/rmbs-20260930.htm",
+                  "date": "2026-10-26",
+                  "quote": "Contract and other revenue increased approximately $6.9 million and $14.8 million for the three and nine months ended September 30, 2026, respectively, as compared to the same periods in 2025. The increases were due to higher revenue associated with our Silicon IP offerings.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d2r2",
+              "statement": "다만 신제품 각각이 얼마를 벌었는지는 밝히지 않았고, 회사는 제품 매출 증가에 신제품 기여가 있었다고만 적었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "램버스 10-Q 경영진 설명 (2026-10-26)",
+                  "publisher": "Rambus Inc. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/917273/000119312526431941/rmbs-20260930.htm",
+                  "date": "2026-10-26",
+                  "quote": "The increases were due to higher sales of memory interface chips, as well as contributions from new products.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "profitImpact": [
+            {
+              "id": "d2p1",
+              "statement": "키움증권은 램버스의 라이선싱 사업이 고마진 구조라 하드웨어 제조사보다 이익 변동성이 낮다고 평가했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "[램버스 (NAS:RMBS)] AI 메모리 병목을 해결하는 인터페이스 강자",
+                  "publisher": "키움증권",
+                  "url": "https://rreport.einfomax.co.kr/report/eqqcezlmqqlzkmmgcgxeggx.pdf",
+                  "date": "2026-02-04",
+                  "quote": "동사가 영위하고 있는 고마진 구조의 라이선싱 비즈니스는 하드웨어 제조사 대비 낮은 이익 변동성을 제공하며, AI 인프라 확산기에 따른 멀티플 리레이팅의 핵심 근거로 작용한다.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "expectedGrowth": [
+            {
+              "id": "d2e1",
+              "statement": "근거 없음(출처에 없는 숫자라 제거됨)",
+              "evidence_level": "no_source",
+              "sources": [
+                {
+                  "title": "램버스 실적 보도자료 (2026-10-26)",
+                  "publisher": "Rambus Inc. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/917273/000119312526431918/rmbs-ex99_1.htm",
+                  "date": "2026-10-26",
+                  "quote": "Additionally, the Company expects GAAP diluted earnings per share to be between $0.68 and $0.76 and non-GAAP diluted earnings per share to be between $0.84 and $0.92.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ],
+              "statementOriginal": "회사 가이던스로 4분기 계약·기타 매출은 2,600만~3,200만 달러, 비GAAP(일회성을 뺀 회사 기준) 주당순이익은 0.84~0.92달러다.",
+              "stripped": true
+            }
+          ],
+          "counter": [
+            {
+              "id": "d2c1",
+              "statement": "회사는 계약·기타 매출이 개발 계약 진행과 납품 시점에 따라 분기마다 출렁인다고 미리 밝혔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "램버스 10-Q 경영진 설명 (2026-10-26)",
+                  "publisher": "Rambus Inc. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/917273/000119312526431941/rmbs-20260930.htm",
+                  "date": "2026-10-26",
+                  "quote": "We believe that contract and other revenue will fluctuate over time based on our ongoing technology development contractual requirements, the amount of work performed, the timing of completing engineering deliverables and the changes to work required, as well as new technology development contracts booked in the future.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "what": "AI 확산이라는 업계 조건 변화 — 메모리 대역폭이 시스템 성능을 가르는 병목이 되면서 인터페이스 기술 수요가 구조적으로 늘었다",
+          "kind": "industry",
+          "stage": "매출 발생 중",
+          "since": "",
+          "basis": [
+            {
+              "id": "d3b1",
+              "statement": "회사는 AI 확산으로 작업이 커지면서 시스템 성능이 메모리에 묶이고, 메모리 인터페이스 기술이 전체 처리량을 가르는 핵심 요소가 됐다고 설명했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "램버스 10-Q 경영진 설명 (2026-10-26)",
+                  "publisher": "Rambus Inc. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/917273/000119312526431941/rmbs-20260930.htm",
+                  "date": "2026-10-26",
+                  "quote": "As workloads grow in size and diversity, system performance becomes memory bound, making the memory interface technology a critical determinant of overall throughput.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d3b2",
+              "statement": "CEO는 AI 추론과 에이전트 작업이 빠르게 늘어나는 구조적 흐름에 올라타 있다고 말했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "램버스 실적 보도자료 (2026-07-27)",
+                  "publisher": "Rambus Inc. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/917273/000119312526318063/rmbs-ex99_1.htm",
+                  "date": "2026-07-27",
+                  "quote": "We are well positioned to capitalize on the strong secular trends driven by the rapid expansion of AI inference and agentic workloads, supporting our continued product momentum and long-term profitable growth.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "revenueImpact": [
+            {
+              "id": "d3r1",
+              "statement": "키움증권은 2025년 기준 전체 매출의 75% 이상이 데이터센터와 AI 시장에서 나온다고 집계했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "[램버스 (NAS:RMBS)] AI 메모리 병목을 해결하는 인터페이스 강자",
+                  "publisher": "키움증권",
+                  "url": "https://rreport.einfomax.co.kr/report/eqqcezlmqqlzkmmgcgxeggx.pdf",
+                  "date": "2026-02-04",
+                  "quote": "2025 년 기준 전체 매출의 75% 이상이 데이터센터 및 AI 시장에서 발생하고 있으며, 주요 제품 라인업은 DDR5 서버용 RCD, PMIC 등 핵심 칩셋과 HBM, PCIe 7.0, CXL 을 아우르는 차세대 인터페이스 IP 로 구성되어 AI 산업 성장의 수혜를 누리고 있다.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "profitImpact": [],
+          "expectedGrowth": [
+            {
+              "id": "d3e1",
+              "statement": "키움증권은 DDR5 사이클 가속과 시장 컨센서스를 근거로 연 20% 주당순이익 성장의 가시성을 확보했다고 봤다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "[램버스 (NAS:RMBS)] AI 메모리 병목을 해결하는 인터페이스 강자",
+                  "publisher": "키움증권",
+                  "url": "https://rreport.einfomax.co.kr/report/eqqcezlmqqlzkmmgcgxeggx.pdf",
+                  "date": "2026-02-04",
+                  "quote": "DDR5 사이클 가속화 및 컨센서스 기반 연 20% EPS 성장 가시성 확보",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "counter": [
+            {
+              "id": "d3c1",
+              "statement": "키움증권은 AI 투자 사이클이 예상보다 빨리 둔화되거나 메모리 업황 회복이 늦어지면 실적 전망이 내려갈 수 있다고 적었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "[램버스 (NAS:RMBS)] AI 메모리 병목을 해결하는 인터페이스 강자",
+                  "publisher": "키움증권",
+                  "url": "https://rreport.einfomax.co.kr/report/eqqcezlmqqlzkmmgcgxeggx.pdf",
+                  "date": "2026-02-04",
+                  "quote": "마지막으로 AI 투자 사이클이 예상보다 빠르게 둔화되거나 메모리 업황 회복이 지연될 경우 실적 가이던스 하향이 발생할 수 있다.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d3c2",
+              "statement": "회사는 관세와 전 세계 물가 같은 거시 변수로 앞으로의 매출과 비용이 불확실하고 변동이 크다고 밝혔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "램버스 10-Q 경영진 설명 (2026-10-26)",
+                  "publisher": "Rambus Inc. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/917273/000119312526431941/rmbs-20260930.htm",
+                  "date": "2026-10-26",
+                  "quote": "Additionally, there is ongoing uncertainty and volatility in future revenue and costs due to various macroeconomic events, such as tariffs and global inflation, which could have a significant impact on our business and operating results.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "growthLink": "코드 33을 보면 매출 증가율이 8.1% → 20.4% → 22.3%로, 순이익 증가율이 -0.7% → 16.7% → 54.1%로 3분기 연속 빨라졌고 순이익률만 33.2% → 32.6% → 34.2%로 들쭉날쭉하다. 회사는 이 가속의 원인을 제품 쪽에 두고 \"메모리 인터페이스 칩 판매 증가와 신제품 기여\"라고 직접 적었고, 3분기 제품 매출은 1.143억 달러로 1년 전보다 22% 늘었다. 올해 1분기가 유독 눌렸던 것은 키움증권이 짚은 후공정 협력사 공정 결함에 따른 제품 격리·재검수 때문으로, 회사는 1,000만 달러 초반의 차질을 예고했었다 — 그 일회성이 지나간 뒤 2·3분기 숫자가 다시 올라온 모양새다.",
+      "quality": {
+        "newProduct": [
+          {
+            "id": "q1a",
+            "statement": "회사는 3분기에 LPDDR6 SOCAMM2용 PMIC와 데이터센터급 Root of Trust 보안 IP를 차세대 AI 시스템용으로 새로 내놨다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "램버스 실적 보도자료 (2026-10-26)",
+                "publisher": "Rambus Inc. (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/917273/000119312526431918/rmbs-ex99_1.htm",
+                "date": "2026-10-26",
+                "quote": "Expanded product and IP offerings for next-generation AI systems, including industry-leading PMIC for LPDDR6 SOCAMM2 and data center-class Root of Trust security IP",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "marketShare": [
+          {
+            "id": "q2a",
+            "statement": "키움증권은 램버스가 2025년 말 기준 DDR5 RCD 시장 점유율 40% 중반을 달성했다고 집계했다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "[램버스 (NAS:RMBS)] AI 메모리 병목을 해결하는 인터페이스 강자",
+                "publisher": "키움증권",
+                "url": "https://rreport.einfomax.co.kr/report/eqqcezlmqqlzkmmgcgxeggx.pdf",
+                "date": "2026-02-04",
+                "quote": "RMBS 는 2025 년 말 기준 DDR5 RCD 시장 점유율 40% 중반을 달성하며 업계 리더십을 공고히 했다.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "marketStructure": [
+          {
+            "id": "q3a",
+            "statement": "회사 기술은 9월 말 기준 미국·해외 특허 2,007건으로 보호돼 있고 출원 중인 것이 478건 더 있다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "램버스 10-Q 경영진 설명 (2026-10-26)",
+                "publisher": "Rambus Inc. (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/917273/000119312526431941/rmbs-20260930.htm",
+                "date": "2026-10-26",
+                "quote": "As of September 30, 2026, our semiconductor, security and other technologies are covered by 2,007 U.S. and foreign patents. Additionally, we have 478 patent applications pending in various countries.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "q3b",
+            "statement": "키움증권은 램버스가 HBM4·GDDR7·PCIe 7.0 같은 차세대 인터페이스 IP를 선점하며 시장 지배력을 키우고 있다고 봤다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "[램버스 (NAS:RMBS)] AI 메모리 병목을 해결하는 인터페이스 강자",
+                "publisher": "키움증권",
+                "url": "https://rreport.einfomax.co.kr/report/eqqcezlmqqlzkmmgcgxeggx.pdf",
+                "date": "2026-02-04",
+                "quote": "또한 AI 워크로드의 핵심 병목인 메모리 벽(Memory Wall) 해소를 위해 HBM4, GDDR7, PCIe 7.0 등 차세대 인터페이스 IP 솔루션을 선점하며 시장 지배력을 강화하고 있다.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "salesMargin": [
+          {
+            "id": "q4a",
+            "statement": "키움증권은 램버스가 풀 칩셋 판매로 서버 한 대당 매출 기여도를 끌어올리고 있다고 설명했다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "[램버스 (NAS:RMBS)] AI 메모리 병목을 해결하는 인터페이스 강자",
+                "publisher": "키움증권",
+                "url": "https://rreport.einfomax.co.kr/report/eqqcezlmqqlzkmmgcgxeggx.pdf",
+                "date": "2026-02-04",
+                "quote": "특히 단순 RCD 공급을 넘어 PMIC(전력관리반도체), SPD Hub, 온도 센서를 포함한 풀 칩셋(Full Chipset) 솔루션을 통해 서버당 매출 기여도(Content per box)를 극대화하고 있다.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "q4b",
+            "statement": "회사는 메모리 인터페이스 칩을 마이크론·삼성·SK하이닉스 같은 대형 D램 업체뿐 아니라 시스템 제조사와 클라우드 사업자에게 직접 팔고 있다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "램버스 10-Q 경영진 설명 (2026-10-26)",
+                "publisher": "Rambus Inc. (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/917273/000119312526431941/rmbs-20260930.htm",
+                "date": "2026-10-26",
+                "quote": "Product revenue consists primarily of revenue from the sale of memory interface chips sold to major DRAM manufacturers, including Micron, Samsung and SK hynix, and directly to system manufacturers and cloud providers, for integration into server and client memory modules.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "costProductivity": [
+          {
+            "id": "q5a",
+            "statement": "회사는 핵심 반도체 기술에 제품과 연구개발을 모으고 운영 효율을 높이며 벌어들인 현금을 성장에 다시 쓰는 것을 전략 목표로 내걸었다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "램버스 10-Q 경영진 설명 (2026-10-26)",
+                "publisher": "Rambus Inc. (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/917273/000119312526431941/rmbs-20260930.htm",
+                "date": "2026-10-26",
+                "quote": "Our strategic objectives include focusing our product portfolio and research investments on our core strength in semiconductor technologies, improving operational efficiency and reinvesting cash generation to support growth.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "q5b",
+            "statement": "3분기 연구개발비는 1년 전과 거의 같은 수준으로, 시제품 제작비가 190만 달러 줄어든 것이 인건비·주식보상 증가를 상쇄했다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "램버스 10-Q 경영진 설명 (2026-10-26)",
+                "publisher": "Rambus Inc. (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/917273/000119312526431941/rmbs-20260930.htm",
+                "date": "2026-10-26",
+                "quote": "Total research and development expenses for the three months ended September 30, 2026 are consistent with amounts from the same period in 2025, decreasing by approximately $0.1 million. The slight decrease was primarily due to a $1.9 million reduction in prototyping costs, partially offset by increases of $1.2 million in stock-based compensation expenses and $1.0 million in payroll-related expenses.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ]
+      },
+      "narrative": "램버스는 서버 메모리의 속도 병목을 푸는 인터페이스 칩과 설계 자산(IP)을 파는 회사다. 지금 성장을 끌고 있는 첫 번째는 DDR5 서버 메모리 모듈용 풀 칩셋으로, RCD 한 칩이 아니라 PMIC(전력관리반도체)·SPD Hub·온도 센서까지 묶어 서버 한 대에 들어가는 금액을 키우는 방식이다. 3분기 제품 매출은 1.143억 달러로 1년 전보다 22% 늘어 분기 최대였고 전체 매출의 52%를 차지했다. 회사는 제품 매출이 2,100만 달러 늘어난 이유를 \"메모리 인터페이스 칩 판매 증가와 신제품 기여\"라고 직접 적었다. 두 번째는 최근 두 분기에 더한 신제품들로, LPDDR6 SOCAMM2용 PMIC와 데이터센터급 Root of Trust 보안 IP, PCIe 7 스위치 IP가 여기에 들어가며 실리콘 IP 매출이 늘어 계약·기타 매출이 3분기에 690만 달러 증가했다. 이익 쪽은 키움증권이 DDR4보다 비싼 DDR5 칩셋 비중 상승과 PMIC 등 신제품 매출 비중의 두 자릿수 진입을 매출 성장률을 웃도는 이익 성장의 동력으로 봤지만, 칩 판매가 늘며 제품 원가도 3분기에 1,120만 달러 늘었다. 회사 가이던스(전망)는 4분기 매출 2.27억~2.33억 달러, 제품 매출 1.27억~1.33억 달러, 비GAAP(일회성을 뺀 회사 기준) 주당순이익 0.84~0.92달러다. 키움증권은 DDR5 사이클 가속과 시장 컨센서스를 근거로 연 20% 주당순이익 성장의 가시성을 확보했다고 봤다. 꺾을 수 있는 것은 고객 쏠림과 공급이다 — 상위 5개 고객이 3분기 매출의 64%이고, 회사 스스로 제품 매출 성장이 주문 확보와 충분한 공급 유지에 달렸다고 적었으며 올해 1분기에는 후공정 협력사 공정 결함으로 1,000만 달러 초반의 차질이 있었다. 키움증권은 AI 투자 사이클이 예상보다 빨리 둔화되면 실적 전망이 내려갈 수 있다고도 적었다.",
+      "watch": [
+        "4분기 제품 매출이 회사 가이던스 1.27억~1.33억 달러 안에 들어오는지 — 아래로 벗어나면 DDR5 칩셋 확산이 꺾였다는 신호다",
+        "회사가 신제품(LPDDR6 SOCAMM2용 PMIC·Root of Trust 보안 IP)의 매출 기여를 구체적인 금액이나 고객 수로 처음 밝히는지 — 지금은 '신제품 기여'라는 말만 있다",
+        "제품 원가 증가가 이어져 매출총이익률이 더 내려가는지 — 매출은 늘어도 마진이 깎이면 이익 가속이 멈춘다",
+        "상위 5개 고객 비중 64%가 더 올라가는지, 계약·기타 매출이 분기 변동에 그치지 않고 계속 늘어나는지"
+      ],
+      "sourceGap": "3분기 실적 발표 콜 원고를 직접 읽지 못해 신제품별 매출 기여 금액과 고객 수는 확인하지 못했고, 국내 증권사 리포트는 2026년 2월 자료 한 건뿐이라 최근 두 분기 실적을 반영한 추정치는 없다.",
+      "factcheck": {
+        "verdict": "pass",
+        "removed": [],
+        "reasons": []
+      },
+      "status": "done",
+      "v": 2,
+      "researchedOn": "2026-12-26",
+      "asOf": "2026-10-26",
+      "why": "신규",
+      "docs": [
+        {
+          "label": "실적 보도자료 (2026-10-26)",
+          "url": "https://www.sec.gov/Archives/edgar/data/917273/000119312526431918/rmbs-ex99_1.htm",
+          "filingDate": "2026-10-26"
+        },
+        {
+          "label": "실적 보도자료 (2026-07-27)",
+          "url": "https://www.sec.gov/Archives/edgar/data/917273/000119312526318063/rmbs-ex99_1.htm",
+          "filingDate": "2026-07-27"
+        },
+        {
+          "label": "10-Q 경영진 설명 (2026-10-26)",
+          "url": "https://www.sec.gov/Archives/edgar/data/917273/000119312526431941/rmbs-20260930.htm",
+          "filingDate": "2026-10-26"
+        }
+      ],
+      "code33": {
+        "rows": [
+          {
+            "periodEnd": "2026-09-30",
+            "revenueYoy": 22.3,
+            "netIncomeYoy": 54.1,
+            "netMargin": 34.2
+          },
+          {
+            "periodEnd": "2026-06-30",
+            "revenueYoy": 20.4,
+            "netIncomeYoy": 16.7,
+            "netMargin": 32.6
+          },
+          {
+            "periodEnd": "2026-03-31",
+            "revenueYoy": 8.1,
+            "netIncomeYoy": -0.7,
+            "netMargin": 33.2
+          }
+        ],
+        "rising": {
+          "revenue": true,
+          "netIncome": true,
+          "netMargin": false
+        },
+        "all": false
+      },
+      "quarters": [
+        {
+          "periodEnd": "2026-09-30",
+          "revenue": 218289000,
+          "netIncome": 74565000,
+          "yoy": {
+            "revenue": 22.3,
+            "profit": 32.2,
+            "netIncome": 54.1,
+            "priorEnd": "2025-09-30"
+          }
+        },
+        {
+          "periodEnd": "2026-06-30",
+          "revenue": 207385000,
+          "netIncome": 67605000,
+          "yoy": {
+            "revenue": 20.4,
+            "profit": 15.5,
+            "netIncome": 16.7,
+            "priorEnd": "2025-06-30"
+          }
+        },
+        {
+          "periodEnd": "2026-03-31",
+          "revenue": 180189000,
+          "netIncome": 59858000,
+          "yoy": {
+            "revenue": 8.1,
+            "profit": -2.2,
+            "netIncome": -0.7,
+            "priorEnd": "2025-03-31"
+          }
+        },
+        {
+          "periodEnd": "2025-12-31",
+          "revenue": 190244000,
+          "netIncome": 63840000,
+          "yoy": {
+            "revenue": 18.1,
+            "profit": 22.4,
+            "netIncome": 2.6,
+            "priorEnd": "2024-12-31"
+          }
+        }
+      ],
+      "consensus": {
+        "saleCy": 18.81,
+        "saleNy": 20.81,
+        "epsCy": 26.53,
+        "epsNy": 25.42
+      }
+    },
+    "CHKP": {
+      "ticker": "CHKP",
+      "headline": "방화벽 교체 수요가 바닥인 사이, 이메일·CTEM·AI 보안 구독이 성장을 떠받친다",
+      "nVerdict": "충족",
+      "drivers": [
+        {
+          "what": "이메일 보안·CTEM(지속적 위협 노출 관리)·AI 보안 — 방화벽 장비 대신 구독 매출을 끌고 있는 신제품군",
+          "kind": "product",
+          "stage": "매출 발생 중",
+          "since": "2025",
+          "basis": [
+            {
+              "id": "d1b1",
+              "statement": "회사는 3분기 보안 구독 매출이 1년 전보다 11% 늘었고 그 배경이 이메일·CTEM·AI 보안 수요라고 직접 밝혔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "체크 포인트 2026년 3분기 실적 보도자료 (2026-11-02)",
+                  "publisher": "체크 포인트 소프트웨어 테크놀로지스",
+                  "url": "https://www.checkpoint.com/press-releases/check-point-software-reports-2026-third-quarter-financial-results/",
+                  "date": "2026-11-02",
+                  "quote": "Third-quarter results were in line with our expectations. Security subscriptions revenue grew 11 percent year over year, supported by strong demand for Email, CTEM, and AI Security.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "revenueImpact": [
+            {
+              "id": "d1r1",
+              "statement": "3분기 보안 구독 매출은 3.39억 달러로 1년 전보다 11% 늘었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "체크 포인트 2026년 3분기 실적 보도자료 (2026-11-02)",
+                  "publisher": "체크 포인트 소프트웨어 테크놀로지스",
+                  "url": "https://www.checkpoint.com/press-releases/check-point-software-reports-2026-third-quarter-financial-results/",
+                  "date": "2026-11-02",
+                  "quote": "Security Subscriptions Revenues: $339 million, an 11 percent increase year over year",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1r2",
+              "statement": "이 세 제품군의 ARR(연간 반복 매출)은 1년 전보다 38% 넘게, 청구액은 47% 넘게 늘었고 이메일 보안 ARR 하나만으로 2억 달러를 넘었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "체크 포인트 2026년 3분기 실적 발표 콜 원고 (2026-11-02)",
+                  "publisher": "The Motley Fool (실적 발표 콜 원고)",
+                  "url": "https://www.fool.com/earnings/call-transcripts/2026/11/02/check-point-chkp-q3-2026-earnings-call-transcript/",
+                  "date": "2026-11-02",
+                  "quote": "Email security, AI security, and CTEM continue to demonstrate strong momentum, with ARR growing by more than 38% year-over-year, and calculated billing growing by more than 47%. … It is important to note that our email security ARR passed $200 million this quarter.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1r3",
+              "statement": "이미 계약했지만 아직 매출로 잡지 않은 금액(RPO)은 25억 달러로 1년 전보다 5% 늘었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "체크 포인트 2026년 3분기 실적 보도자료 (2026-11-02)",
+                  "publisher": "체크 포인트 소프트웨어 테크놀로지스",
+                  "url": "https://www.checkpoint.com/press-releases/check-point-software-reports-2026-third-quarter-financial-results/",
+                  "date": "2026-11-02",
+                  "quote": "Remaining Performance Obligation (RPO)*: $2.5 billion, a 5 percent increase year over year.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "profitImpact": [
+            {
+              "id": "d1p1",
+              "statement": "총매출이 1% 줄어든 분기에도 비GAAP(일회성을 뺀 회사 기준) 영업이익은 2.51억 달러로 매출의 37% 를 지켰다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "체크 포인트 2026년 3분기 실적 보도자료 (2026-11-02)",
+                  "publisher": "체크 포인트 소프트웨어 테크놀로지스",
+                  "url": "https://www.checkpoint.com/press-releases/check-point-software-reports-2026-third-quarter-financial-results/",
+                  "date": "2026-11-02",
+                  "quote": "Non-GAAP Operating Income: $251 million, representing 37 percent of total revenues … Total Revenues: $670 million, a 1 percent decrease year over year",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "expectedGrowth": [
+            {
+              "id": "d1e1",
+              "statement": "회사 최고재무책임자는 2027년 연간 구독 매출이 15억 달러를 넘을 것으로 본다고 밝혔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "체크 포인트 2026년 3분기 실적 발표 콜 원고 (2026-11-02)",
+                  "publisher": "The Motley Fool (실적 발표 콜 원고)",
+                  "url": "https://www.fool.com/earnings/call-transcripts/2026/11/02/check-point-chkp-q3-2026-earnings-call-transcript/",
+                  "date": "2026-11-02",
+                  "quote": "We expect our annual subscription next year in 2027 to cross the $1.5 billion.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "counter": [
+            {
+              "id": "d1c1",
+              "statement": "회사 스스로 회복 속도가 당초 예상보다 더디다고 못박았다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "체크 포인트 2026년 3분기 실적 발표 콜 원고 (2026-11-02)",
+                  "publisher": "The Motley Fool (실적 발표 콜 원고)",
+                  "url": "https://www.fool.com/earnings/call-transcripts/2026/11/02/check-point-chkp-q3-2026-earnings-call-transcript/",
+                  "date": "2026-11-02",
+                  "quote": "I want to be clear that the pace of recovery is more gradual than we previously anticipated.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1c2",
+              "statement": "환율 영향으로 2027년 영업비용이 최대 5,000만 달러 더 늘 수 있다고 회사가 밝혔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "체크 포인트 2026년 3분기 실적 발표 콜 원고 (2026-11-02)",
+                  "publisher": "The Motley Fool (실적 발표 콜 원고)",
+                  "url": "https://www.fool.com/earnings/call-transcripts/2026/11/02/check-point-chkp-q3-2026-earnings-call-transcript/",
+                  "date": "2026-11-02",
+                  "quote": "estimated that the incremental impact in our operating expense in 2027 could reach up to $50 million incremental in 2027.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "what": "AI Network Firewall — 이미 쓰고 있는 방화벽에서 AI 프롬프트와 AI 에이전트의 동작까지 보고 막는 신기능 (소프트웨어 R82.20)",
+          "kind": "product",
+          "stage": "출시",
+          "since": "2026-07",
+          "basis": [
+            {
+              "id": "d2b1",
+              "statement": "회사는 2026년 7월 30일 기존 방화벽 소프트웨어 R82.20 의 일부로 AI Network Firewall 을 내놓았고 이미 판매 중이라고 밝혔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "AI Network Firewall 출시 보도자료 (2026-07-30)",
+                  "publisher": "체크 포인트 소프트웨어 테크놀로지스",
+                  "url": "https://www.checkpoint.com/press-releases/check-point-revolutionizes-the-firewall-market-new-ai-network-firewall-closes-the-networks-ai-blind-spot-everywhere/",
+                  "date": "2026-07-30",
+                  "quote": "Check Point® Software Technologies Ltd. (NASDAQ: CHKP), a pioneer and global leader of cyber security solutions, today announced the Check Point AI Network Firewall, delivered as part of Check Point firewall software release R82.20. … Check Point AI Network Firewall is available now.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d2b2",
+              "statement": "새 장비를 깔지 않고 쓰던 방화벽에서 바로 AI 트래픽을 통제하는 것이 이 제품의 핵심이라고 회사는 설명한다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "AI Network Firewall 출시 보도자료 (2026-07-30)",
+                  "publisher": "체크 포인트 소프트웨어 테크놀로지스",
+                  "url": "https://www.checkpoint.com/press-releases/check-point-revolutionizes-the-firewall-market-new-ai-network-firewall-closes-the-networks-ai-blind-spot-everywhere/",
+                  "date": "2026-07-30",
+                  "quote": "The AI Network Firewall closes that gap from the Check Point firewall organizations already run, delivered through Check Point's AI Defense Plane with no new infrastructure and no rearchitecting.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "revenueImpact": [],
+          "profitImpact": [],
+          "expectedGrowth": [
+            {
+              "id": "d2e1",
+              "statement": "회사는 제품·라이선스 매출이 4분기부터 개선되기 시작할 것으로 본다고 밝혔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "체크 포인트 2026년 3분기 실적 발표 콜 원고 (2026-11-02)",
+                  "publisher": "The Motley Fool (실적 발표 콜 원고)",
+                  "url": "https://www.fool.com/earnings/call-transcripts/2026/11/02/check-point-chkp-q3-2026-earnings-call-transcript/",
+                  "date": "2026-11-02",
+                  "quote": "While the recovery is taking a little bit longer than we initially expected, we believe we have turned the corner, and we expect product revenue to begin improving in the fourth quarter and beyond.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "counter": [
+            {
+              "id": "d2c1",
+              "statement": "제품 매출이 바닥을 찍었다는 판단은 아직 회사의 예상일 뿐이라고 밝혔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "체크 포인트 2026년 3분기 실적 발표 콜 원고 (2026-11-02)",
+                  "publisher": "The Motley Fool (실적 발표 콜 원고)",
+                  "url": "https://www.fool.com/earnings/call-transcripts/2026/11/02/check-point-chkp-q3-2026-earnings-call-transcript/",
+                  "date": "2026-11-02",
+                  "quote": "We believe that Q3 revenues represent the trough, and we expect to see the beginning of the improvement starting in Q4.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "what": "메타의 초대 최고정보보안책임자였던 가이 로젠의 이사회 합류 — AI 보안 쪽으로 이사회 구성을 보강",
+          "kind": "management",
+          "stage": "발표만",
+          "since": "2026-12",
+          "basis": [
+            {
+              "id": "d3b1",
+              "statement": "회사는 2026년 12월 9일 가이 로젠을 이사회에 선임했다고 공시했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "가이 로젠 이사 선임 공시 (2026-12-09)",
+                  "publisher": "체크 포인트 소프트웨어 테크놀로지스 (SEC 6-K 첨부 99.1)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/0001015922/000117891326005619/exhibit_99-1.htm",
+                  "date": "2026-12-09",
+                  "quote": "REDWOOD CITY, CA – December 9, 2026 – Check Point® Software Technologies Ltd. announced the appointment of Guy Rosen to its Board of Directors. … I'm honored to join one of the industry's greatest companies, and its board of directors, at a moment when AI is rewriting the rules of security.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "revenueImpact": [],
+          "profitImpact": [],
+          "expectedGrowth": [],
+          "counter": []
+        }
+      ],
+      "growthLink": "코드 33(최근 3분기 매출·이익 증가율·순이익률 흐름)은 분기 자료가 두 개뿐이라 계산되지 않아 가속·둔화를 숫자로 확인할 수 없다. 대신 회사 숫자를 보면 흐름은 둘로 갈린다 — 총매출은 3분기에 6.70억 달러로 1년 전보다 1% 줄었지만, 보안 구독은 3.39억 달러로 11% 늘었다. 회사는 그 구독 증가의 원인을 이메일·CTEM·AI 보안 수요라고 직접 적었으므로, 지금 성장을 만들고 있는 것은 방화벽 장비가 아니라 이 세 신제품군이다.",
+      "quality": {
+        "newProduct": [
+          {
+            "id": "q1a",
+            "statement": "회사는 쓰던 방화벽에서 AI 프롬프트와 에이전트 동작까지 통제하는 AI Network Firewall 을 2026년 7월에 내놓고 바로 판매에 들어갔다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "AI Network Firewall 출시 보도자료 (2026-07-30)",
+                "publisher": "체크 포인트 소프트웨어 테크놀로지스",
+                "url": "https://www.checkpoint.com/press-releases/check-point-revolutionizes-the-firewall-market-new-ai-network-firewall-closes-the-networks-ai-blind-spot-everywhere/",
+                "date": "2026-07-30",
+                "quote": "AI has introduced a new class of network traffic — prompts, autonomous agent actions, and sensitive business context — that traditional firewalls were never designed to see or secure. … Check Point AI Network Firewall is available now.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "marketShare": [],
+        "marketStructure": [
+          {
+            "id": "q3a",
+            "statement": "회사는 2026년 가트너 하이브리드 메시 방화벽 매직 쿼드런트에서 리더로 선정됐다고 밝혔다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "가트너 하이브리드 메시 방화벽 리더 선정 보도자료 (2026-09-10)",
+                "publisher": "체크 포인트 소프트웨어 테크놀로지스",
+                "url": "https://www.checkpoint.com/press-releases/check-point-named-a-leader-in-the-2026-gartner-magic-quadrant-for-hybrid-mesh-firewall/",
+                "date": "2026-09-10",
+                "quote": "Check Point® Software Technologies Ltd. (NASDAQ: CHKP), a pioneer and global leader of cyber security solutions, today announced it has been named a Leader in the 2026 Gartner® Magic Quadrant™ for Hybrid Mesh Firewall.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "q3b",
+            "statement": "회사는 전 세계 10만 개가 넘는 조직을 보호하고 있다고 밝혔다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "가이 로젠 이사 선임 공시 (2026-12-09)",
+                "publisher": "체크 포인트 소프트웨어 테크놀로지스 (SEC 6-K 첨부 99.1)",
+                "url": "https://www.sec.gov/Archives/edgar/data/0001015922/000117891326005619/exhibit_99-1.htm",
+                "date": "2026-12-09",
+                "quote": "Check Point Software Technologies protects over 100,000 organizations globally",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "salesMargin": [
+          {
+            "id": "q4a",
+            "statement": "회사는 시장 기회를 잡기 위해 영업 인력을 대폭 늘리고 있다고 밝혔다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "체크 포인트 2026년 2분기 실적 보도자료 (2026-07-30)",
+                "publisher": "체크 포인트 소프트웨어 테크놀로지스",
+                "url": "https://www.checkpoint.com/press-releases/check-point-software-reports-2026-second-quarter-financial-results/",
+                "date": "2026-07-30",
+                "quote": "Our go-to-market execution is improving, and we are significantly expanding sales capacity to capture a growing market opportunity.",
+                "verified": "ok",
+                "httpStatus": 206
+              }
+            ]
+          },
+          {
+            "id": "q4b",
+            "statement": "최근 3개월 동안 영업 인력 수십 명을 새로 뽑았고 2027년 1분기까지 더 채용하겠다고 밝혔다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "체크 포인트 2026년 3분기 실적 발표 콜 원고 (2026-11-02)",
+                "publisher": "The Motley Fool (실적 발표 콜 원고)",
+                "url": "https://www.fool.com/earnings/call-transcripts/2026/11/02/check-point-chkp-q3-2026-earnings-call-transcript/",
+                "date": "2026-11-02",
+                "quote": "We expanded by dozens of new sellers in the last three months and plans further hiring through the first quarter of 2027.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "costProductivity": [
+          {
+            "id": "q5a",
+            "statement": "3분기에 이스라엘의 새 연구개발 세제 지원 제도로 연구개발비를 2,500만 달러 줄여 잡았다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "체크 포인트 2026년 3분기 실적 보도자료 (2026-11-02)",
+                "publisher": "체크 포인트 소프트웨어 테크놀로지스",
+                "url": "https://www.checkpoint.com/press-releases/check-point-software-reports-2026-third-quarter-financial-results/",
+                "date": "2026-11-02",
+                "quote": "During the third quarter of 2026, the company recognized a $25 million reduction in research and development expenses under Israel's new research & development tax incentive program.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "q5b",
+            "statement": "스위스 취리히에서 인수한 라케라를 바탕으로 자체 소형 언어 기반 모델을 직접 학습시키고 있다고 밝혔다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "체크 포인트 2026년 3분기 실적 발표 콜 원고 (2026-11-02)",
+                "publisher": "The Motley Fool (실적 발표 콜 원고)",
+                "url": "https://www.fool.com/earnings/call-transcripts/2026/11/02/check-point-chkp-q3-2026-earnings-call-transcript/",
+                "date": "2026-11-02",
+                "quote": "We are training our own small language foundational model based on the acquisition that we did in Zurich, Lakera.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ]
+      },
+      "narrative": "새로운 것은 방화벽 장비가 아니라 그 위에 올린 세 가지 보안 구독이다 — 이메일 보안, CTEM(지속적 위협 노출 관리), 그리고 AI 보안. 회사는 3분기 보안 구독 매출이 3.39억 달러로 1년 전보다 11% 늘었다고 밝히면서 그 원인을 이 세 제품 수요라고 직접 적었고, 세 제품군의 ARR(연간 반복 매출)은 38% 넘게, 청구액은 47% 넘게 늘었다. 이메일 보안 하나만으로 ARR 2억 달러를 넘었다. 같은 분기 총매출은 6.70억 달러로 1% 줄었으니, 구독이 장비 매출 감소를 메우고 있는 구도다. 이익 쪽에서는 비GAAP(일회성을 뺀 회사 기준) 영업이익이 2.51억 달러, 매출의 37% 로 유지됐고, 이스라엘의 새 연구개발 세제 지원으로 연구개발비를 2,500만 달러 줄여 잡은 것도 도움이 됐다. 코드 33은 분기 자료가 모자라 계산되지 않아, 이 가속을 숫자 흐름으로 교차 확인하지는 못했다. 기대치는 회사 최고재무책임자가 내놓은 것으로 2027년 연간 구독 매출 15억 달러 돌파이며, 제품·라이선스 매출은 4분기부터 개선되기 시작할 것으로 본다. 두 번째 동력인 AI Network Firewall 은 2026년 7월 출시돼 판매 중이지만, 아직 매출·이익 기여를 보여 주는 숫자가 공개되지 않았다. 12월에는 메타의 초대 최고정보보안책임자였던 가이 로젠이 이사회에 합류했는데, 이쪽은 아직 발표 단계다. 꺾을 수 있는 것은 회사가 스스로 말한 더딘 회복 속도와, 환율 때문에 2027년 영업비용이 최대 5,000만 달러 더 늘 수 있다는 점이다.",
+      "watch": [
+        "4분기 제품·라이선스 매출이 실제로 전분기보다 늘었는지 — 바닥을 찍었다는 회사 설명이 맞는지 가리는 첫 숫자다",
+        "이메일·CTEM·AI 보안 ARR 증가율이 38% 선을 지키는지, 이메일 보안 ARR이 2억 달러 위에서 더 커지는지",
+        "2027년 구독 매출 15억 달러 전망을 회사가 1월 실적 발표에서 그대로 유지하는지",
+        "영업 인력 확충과 환율 부담이 동시에 들어오는 2027년에도 비GAAP 영업이익률 37% 수준이 버티는지"
+      ],
+      "sourceGap": "공시 원문 파일 본문이 비어 있어 10-Q 경영진 설명과 부문별 매출표를 직접 읽지 못했고, 국내 증권사 리포트도 없었다 — 제품별 매출은 회사 보도자료·실적 발표 콜 원고로만 확인했다.",
+      "factcheck": {
+        "verdict": "pass",
+        "removed": [],
+        "reasons": []
+      },
+      "status": "done",
+      "v": 2,
+      "researchedOn": "2026-12-26",
+      "asOf": null,
+      "why": "신규",
+      "docs": [],
+      "code33": null,
+      "quarters": [
+        {
+          "periodEnd": "2025-12-31",
+          "revenue": 744900000,
+          "netIncome": 304500000,
+          "yoy": {
+            "revenue": 5.9,
+            "profit": -8.4,
+            "netIncome": 18.3,
+            "priorEnd": "2024-12-31"
+          }
+        },
+        {
+          "periodEnd": "2024-12-31",
+          "revenue": 703700000,
+          "netIncome": 257500000,
+          "yoy": {
+            "revenue": null,
+            "profit": null,
+            "netIncome": null,
+            "priorEnd": null
+          }
+        }
+      ],
+      "consensus": {
+        "saleCy": 1.36,
+        "saleNy": 5.27,
+        "epsCy": -13.35,
+        "epsNy": 7.07
+      }
     }
   },
-  "updated": "2026-12-23"
+  "updated": "2026-12-26"
 }

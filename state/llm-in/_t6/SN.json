@@ -1,0 +1,774 @@
+{
+ "ticker": "SN",
+ "date": "2026-12-26",
+ "session": "2026-12-24",
+ "source": "list",
+ "plan": {
+  "ticker": "SN",
+  "name": "샤크닌자",
+  "sector": "Consumer Cyclical",
+  "industry": "Furnishings, Fixtures & Appliances",
+  "price": 245.93,
+  "grade": "C",
+  "state": "pre",
+  "pivot": 269.33,
+  "stop": 259.93,
+  "distToPivotPct": -8.69,
+  "distToPivotAdr": -2.27,
+  "riskPerSharePct": 3.49,
+  "adrPct": 3.82,
+  "extensionAdr": 0.12,
+  "breakDate": null,
+  "metrics": {
+   "baseBars": 16,
+   "baseWeeks": 3.2,
+   "depthPct": 14.8,
+   "priorMovePct": 71.5,
+   "higherLows": 0,
+   "contraction": 1.09,
+   "closeRange10Adr": 1.9,
+   "surf10": 0.12,
+   "surf20": -0.18,
+   "slope20": 2.41,
+   "baseLow": 229.4,
+   "lastSwingLow": 236.79
+  },
+  "reasons": [
+   "선행 상승 +72%",
+   "베이스 3.2주",
+   "깊이 14.8%",
+   "✗ 저점 상승 0회",
+   "진폭 1.09배 · 10일 종가폭 1.9 ADR",
+   "✗ 10일선 +0.1 ADR · 20일선 -0.2 ADR",
+   "20일선 기울기 +2.41%"
+  ],
+  "earnings": null
+ },
+ "site": {
+  "rs": {
+   "m1": {
+    "v": -0.018109557529575306,
+    "pct": 70.46889089269612
+   },
+   "m3": {
+    "v": 0.4434213609172472,
+    "pct": 97.43011722272318
+   },
+   "m6": {
+    "v": 0.6669462479365379,
+    "pct": 98.24165915238953
+   }
+  },
+  "ret1m": 5.78,
+  "ret3m": 36.54,
+  "ret6m": 62.93,
+  "marketCap": "33.22B",
+  "volx": 0.27,
+  "volSurgeWk": 0.35,
+  "high52": 91.31,
+  "newHigh52": false,
+  "adr": 3.82,
+  "div50": 8.56,
+  "div200": 49.7,
+  "targetStatus": false,
+  "saleCy": 19.46,
+  "saleNy": 14.46,
+  "epsCy": 28.41,
+  "epsNy": 16.61,
+  "cyTrend": 0.18,
+  "nyTrend": 0.09,
+  "est": {
+   "cyCur": 6.78,
+   "cy30": 6.76769,
+   "nyCur": 7.90643,
+   "ny30": 7.89929
+  },
+  "fs": {
+   "sale": [
+    22.19,
+    15.55,
+    17.58
+   ],
+   "ni": [
+    -7.01,
+    3.08,
+    98.28
+   ],
+   "opm": [
+    10.16,
+    11.65,
+    16.36
+   ],
+   "updated": "2026-09-08 06:22:32"
+  },
+  "qualifiedBy": [],
+  "top2Since": {
+   "m1": null,
+   "m3": null,
+   "m6": "2026-12-24"
+  },
+  "top2Streak": {
+   "m1": 0,
+   "m3": 0,
+   "m6": 1
+  }
+ },
+ "eye": null,
+ "detail": {
+  "fetchedAt": "2026-12-26",
+  "nameKo": "샤크닌자",
+  "nameEn": "SHARKNINJA INC",
+  "financials": {
+   "profitLabel": "영업이익",
+   "marginLabel": "영업이익률",
+   "unit": "USD",
+   "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001957132&type=10-Q",
+   "quarters": [
+    {
+     "periodEnd": "2026-09-30",
+     "derived": false,
+     "revenue": 1976427000,
+     "profit": 442859000,
+     "netIncome": 338361000,
+     "margin": 22.4,
+     "yoy": {
+      "revenue": 21.2,
+      "profit": 68.5,
+      "netIncome": 79.3,
+      "priorEnd": "2025-09-30"
+     }
+    },
+    {
+     "periodEnd": "2026-06-30",
+     "derived": false,
+     "revenue": 1765476000,
+     "profit": 179380000,
+     "netIncome": 129816000,
+     "margin": 10.2,
+     "yoy": {
+      "revenue": 22.2,
+      "profit": 6.4,
+      "netIncome": -7,
+      "priorEnd": "2025-06-30"
+     }
+    },
+    {
+     "periodEnd": "2026-03-31",
+     "derived": false,
+     "revenue": 1412806000,
+     "profit": 164525000,
+     "netIncome": 121462000,
+     "margin": 11.6,
+     "yoy": {
+      "revenue": 15.6,
+      "profit": 13.5,
+      "netIncome": 3.1,
+      "priorEnd": "2025-03-31"
+     }
+    },
+    {
+     "periodEnd": "2025-12-31",
+     "derived": true,
+     "revenue": 2101434000,
+     "profit": 343797000,
+     "netIncome": 255238000,
+     "margin": 16.4,
+     "yoy": {
+      "revenue": null,
+      "profit": null,
+      "netIncome": null,
+      "priorEnd": null
+     }
+    }
+   ]
+  },
+  "news": {
+   "items": [
+    {
+     "title": "BMRRY or SN: Which Is the Better Value Stock Right Now?",
+     "url": "https://www.nasdaq.com/articles/bmrry-or-sn-which-better-value-stock-right-now",
+     "date": "2026-12-25",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "SharkNinja, Inc. (SN) Gains But Lags Market: What You Should Know",
+     "url": "https://www.nasdaq.com/articles/sharkninja-inc-sn-gains-lags-market-what-you-should-know",
+     "date": "2026-12-17",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "ASAIY or SN: Which Is the Better Value Stock Right Now?",
+     "url": "https://www.nasdaq.com/articles/asaiy-or-sn-which-better-value-stock-right-now-0",
+     "date": "2026-12-08",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Why Is SharkNinja, Inc. (SN) Up 18.8% Since Last Earnings Report?",
+     "url": "https://www.nasdaq.com/articles/why-sharkninja-inc-sn-188-last-earnings-report",
+     "date": "2026-12-04",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "SharkNinja To Join S&P 500 Index",
+     "url": "https://www.nasdaq.com/articles/sharkninja-join-sp-500-index",
+     "date": "2026-11-24",
+     "publisher": "RTTNews"
+    },
+    {
+     "title": "ACCO vs. SN: Which Stock Is the Better Value Option?",
+     "url": "https://www.nasdaq.com/articles/acco-vs-sn-which-stock-better-value-option",
+     "date": "2026-11-19",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Brokers Suggest Investing in SharkNinja, Inc. (SN): Read This Before Placing a Bet",
+     "url": "https://www.nasdaq.com/articles/brokers-suggest-investing-sharkninja-inc-sn-read-placing-bet",
+     "date": "2026-11-11",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "SharkNinja Consensus Price Target Increased 13.17% to $247.39",
+     "url": "https://www.nasdaq.com/articles/sharkninja-consensus-price-target-increased-1317-24739",
+     "date": "2026-11-09",
+     "publisher": "Fintel"
+    }
+   ]
+  },
+  "filings": [
+   {
+    "form": "8-K",
+    "filingDate": "2026-11-04",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1957132/000195713226000055/sharkninja-20261104.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-08-05",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1957132/000195713226000047/sharkninja-20260805.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-07-13",
+    "itemsKo": [
+     "기타 중요사건"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1957132/000110465926082783/tm2620293d1_8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-06-18",
+    "itemsKo": [
+     "5.03",
+     "주주총회 표결",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1957132/000195713226000040/sharkninja-20260618.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-05-06",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1957132/000195713226000033/sharkninja-20260506.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-02-11",
+    "itemsKo": [
+     "실적 발표",
+     "기타 중요사건"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1957132/000195713226000009/sharkninja-20260211.htm"
+   }
+  ],
+  "krReports": {
+   "total": 0,
+   "reports": []
+  }
+ },
+ "detailNote": null,
+ "reportPdfs": [],
+ "cnbc": [
+  {
+   "title": "These three retail stocks on Josh Brown’s list are bucking the market volatility",
+   "url": "https://www.cnbc.com/2026/11/23/sharkninja-target-ebay-retail-stocks.html",
+   "date": "2026-11-23",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Three consumer stocks to buy after the midterm elections",
+   "url": "https://www.cnbc.com/2026/11/05/three-consumer-stocks-to-buy-after-the-midterm-elections.html",
+   "date": "2026-11-05",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Earnings season is heating up. UBS thinks these stocks could beat expectations",
+   "url": "https://www.cnbc.com/2026/10/14/ubs-thinks-these-stocks-could-beat-expectations-this-earnings-season.html",
+   "date": "2026-10-14",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "SharkNinja stays a buy despite FDA probe, says Stifel's Michael Montani",
+   "url": "https://www.cnbc.com/video/2026/12/23/sharkninja-stays-a-buy-despite-fda-probe-says-stifels-michael-montani.html",
+   "date": "2026-12-23",
+   "publisher": "CNBC",
+   "kind": "video"
+  },
+  {
+   "title": "Josh Brown's best stocks in the market: SharkNinja, Target and eBay",
+   "url": "https://www.cnbc.com/video/2026/11/24/josh-browns-best-stocks-in-the-market-sharkninja-target-and-ebay.html",
+   "date": "2026-11-24",
+   "publisher": "CNBC",
+   "kind": "video"
+  },
+  {
+   "title": "Lightning Round: Buy some SharkNinja here, says Jim Cramer",
+   "url": "https://www.cnbc.com/video/2026/11/10/lightning-round-buy-some-sharkninja-here-says-jim-cramer.html",
+   "date": "2026-11-10",
+   "publisher": "CNBC",
+   "kind": "video"
+  },
+  {
+   "title": "Todd Gordon names 3 stocks that could get a boost as oil prices come down",
+   "url": "https://www.cnbc.com/video/2026/11/05/todd-gordon-names-3-stocks-that-could-get-a-boost-as-oil-prices-come-down.html",
+   "date": "2026-11-05",
+   "publisher": "CNBC",
+   "kind": "video"
+  }
+ ],
+ "kis": {
+  "ticker": "SN",
+  "fetchedAt": "2026-12-26",
+  "source": "한국투자증권 Open API",
+  "per": 41.28,
+  "pbr": 10.96,
+  "eps": 5.96,
+  "bps": 22.44,
+  "shares": 140911500,
+  "marketCapM": 34654,
+  "high52": 269.33,
+  "high52Date": "2026-12-07",
+  "low52": 96.86,
+  "low52Date": "2026-03-20",
+  "last": 245.93,
+  "prevClose": 244.66,
+  "nameKo": "샤크닌자",
+  "nameEn": "SHARKNINJA INC",
+  "listedOn": null,
+  "exchange": "뉴욕거래소",
+  "listedShares": 140911500
+ },
+ "estimates": {
+  "ticker": "SN",
+  "url": "https://finance.yahoo.com/quote/SN/analysis/",
+  "fetchedAt": "2026-12-26",
+  "source": "Yahoo Finance",
+  "periods": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "eps": 2.09,
+    "epsLow": 2.01,
+    "epsHigh": 2.22,
+    "epsYearAgo": 1.93,
+    "epsAnalysts": 12,
+    "epsGrowth": 8.4,
+    "epsCur": "USD",
+    "rev": 2490599600,
+    "revAnalysts": 13,
+    "revYearAgo": 2101434000,
+    "revGrowth": 18.5,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "eps": 1.33,
+    "epsLow": 1.23,
+    "epsHigh": 1.51,
+    "epsYearAgo": 1.09,
+    "epsAnalysts": 10,
+    "epsGrowth": 21.7,
+    "epsCur": "USD",
+    "rev": 1620054610,
+    "revAnalysts": 9,
+    "revYearAgo": 1412806000,
+    "revGrowth": 14.7,
+    "revCur": "USD"
+   },
+   {
+    "period": "0y",
+    "endDate": "2026-12-31",
+    "eps": 6.78,
+    "epsLow": 6.7,
+    "epsHigh": 6.91,
+    "epsYearAgo": 5.28,
+    "epsAnalysts": 14,
+    "epsGrowth": 28.4,
+    "epsCur": "USD",
+    "rev": 7644588720,
+    "revAnalysts": 15,
+    "revYearAgo": 6399188000,
+    "revGrowth": 19.5,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1y",
+    "endDate": "2027-12-31",
+    "eps": 7.9,
+    "epsLow": 7.5,
+    "epsHigh": 8.5,
+    "epsYearAgo": 6.78,
+    "epsAnalysts": 14,
+    "epsGrowth": 16.5,
+    "epsCur": "USD",
+    "rev": 8747487160,
+    "revAnalysts": 15,
+    "revYearAgo": 7644588720,
+    "revGrowth": 14.4,
+    "revCur": "USD"
+   }
+  ],
+  "changes": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "cur": "USD",
+    "now": 2.09,
+    "d7": 0,
+    "d30": 0.4,
+    "d90": -13.1,
+    "ago90": 2.41,
+    "up7": 0,
+    "up30": 0,
+    "down7": 1,
+    "down30": 9
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "cur": "USD",
+    "now": 1.33,
+    "d7": -0.2,
+    "d30": 0.2,
+    "d90": 0.4,
+    "ago90": 1.32,
+    "up7": 5,
+    "up30": 5,
+    "down7": 1,
+    "down30": 1
+   },
+   {
+    "period": "0y",
+    "endDate": "2026-12-31",
+    "cur": "USD",
+    "now": 6.78,
+    "d7": 0.1,
+    "d30": 0.2,
+    "d90": 2.8,
+    "ago90": 6.6,
+    "up7": 1,
+    "up30": 10,
+    "down7": 0,
+    "down30": 0
+   },
+   {
+    "period": "+1y",
+    "endDate": "2027-12-31",
+    "cur": "USD",
+    "now": 7.9,
+    "d7": -0.2,
+    "d30": 0,
+    "d90": 3.1,
+    "ago90": 7.66,
+    "up7": 0,
+    "up30": 11,
+    "down7": 1,
+    "down30": 0
+   }
+  ],
+  "surprises": [
+   {
+    "quarter": "2026-09-30",
+    "actual": 2.34,
+    "estimate": 1.9,
+    "surprisePct": 23.3,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-06-30",
+    "actual": 1.26,
+    "estimate": 1.13,
+    "surprisePct": 11.7,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-03-31",
+    "actual": 1.09,
+    "estimate": 1.02,
+    "surprisePct": 6.9,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2025-12-31",
+    "actual": 1.93,
+    "estimate": 1.81,
+    "surprisePct": 6.9,
+    "cur": "USD"
+   }
+  ],
+  "beats": 4,
+  "ratings": {
+   "upgrades": 0,
+   "downgrades": 0,
+   "initiations": 1,
+   "ptRaised": 7,
+   "ptLowered": 1,
+   "total": 9,
+   "recent": [
+    {
+     "date": "2026-12-23",
+     "firm": "Stifel",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Lowers",
+     "pt": 265,
+     "ptPrior": 290
+    },
+    {
+     "date": "2026-12-14",
+     "firm": "BTIG",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Raises",
+     "pt": 300,
+     "ptPrior": 250
+    },
+    {
+     "date": "2026-11-09",
+     "firm": "Guggenheim",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Raises",
+     "pt": 250,
+     "ptPrior": 210
+    },
+    {
+     "date": "2026-11-05",
+     "firm": "JP Morgan",
+     "action": "main",
+     "from": "Overweight",
+     "to": "Overweight",
+     "ptAction": "Raises",
+     "pt": 243,
+     "ptPrior": 223
+    },
+    {
+     "date": "2026-11-05",
+     "firm": "BTIG",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Raises",
+     "pt": 250,
+     "ptPrior": 245
+    },
+    {
+     "date": "2026-11-02",
+     "firm": "BTIG",
+     "action": "init",
+     "from": null,
+     "to": "Buy",
+     "ptAction": "Announces",
+     "pt": 245,
+     "ptPrior": null
+    },
+    {
+     "date": "2026-10-28",
+     "firm": "Piper Sandler",
+     "action": "main",
+     "from": "Overweight",
+     "to": "Overweight",
+     "ptAction": "Raises",
+     "pt": 234,
+     "ptPrior": 200
+    },
+    {
+     "date": "2026-10-27",
+     "firm": "TD Cowen",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Raises",
+     "pt": 230,
+     "ptPrior": 205
+    },
+    {
+     "date": "2026-10-19",
+     "firm": "JP Morgan",
+     "action": "main",
+     "from": "Overweight",
+     "to": "Overweight",
+     "ptAction": "Raises",
+     "pt": 223,
+     "ptPrior": 207
+    }
+   ]
+  },
+  "nextEarnings": {
+   "date": "2027-02-10",
+   "upcoming": true,
+   "estimated": true
+  }
+ },
+ "chart": {
+  "lastBar": "2026-12-24",
+  "numbers": {
+   "price": 245.93,
+   "ma20": 247.62,
+   "ma50": 226.54,
+   "ma150": 182.47,
+   "distMA50": 8.56,
+   "periodHigh": 269.33,
+   "pullbackFromHigh": -8.69,
+   "volRatio20": 0.27,
+   "dryUpRatio": 0.71
+  },
+  "last10": [
+   {
+    "d": "2026-12-11",
+    "o": 246.2,
+    "h": 247.87,
+    "l": 236.79,
+    "c": 241.23,
+    "v": 2705200,
+    "clsPos": 40,
+    "gapPct": -0.26
+   },
+   {
+    "d": "2026-12-14",
+    "o": 245,
+    "h": 248.55,
+    "l": 238.72,
+    "c": 239.26,
+    "v": 1783800,
+    "clsPos": 5,
+    "gapPct": 1.56
+   },
+   {
+    "d": "2026-12-15",
+    "o": 241.23,
+    "h": 248.27,
+    "l": 241.23,
+    "c": 243.33,
+    "v": 1356600,
+    "clsPos": 30,
+    "gapPct": 0.82
+   },
+   {
+    "d": "2026-12-16",
+    "o": 243.09,
+    "h": 244.56,
+    "l": 237.27,
+    "c": 242.65,
+    "v": 1413300,
+    "clsPos": 74,
+    "gapPct": -0.1
+   },
+   {
+    "d": "2026-12-17",
+    "o": 244.5,
+    "h": 249.49,
+    "l": 241.97,
+    "c": 248.44,
+    "v": 1404000,
+    "clsPos": 86,
+    "gapPct": 0.76
+   },
+   {
+    "d": "2026-12-18",
+    "o": 250.1,
+    "h": 254.57,
+    "l": 248.83,
+    "c": 253.02,
+    "v": 2629200,
+    "clsPos": 73,
+    "gapPct": 0.67
+   },
+   {
+    "d": "2026-12-21",
+    "o": 253.46,
+    "h": 256.17,
+    "l": 252.61,
+    "c": 253.36,
+    "v": 1358500,
+    "clsPos": 21,
+    "gapPct": 0.17
+   },
+   {
+    "d": "2026-12-22",
+    "o": 251.19,
+    "h": 254.67,
+    "l": 229.4,
+    "c": 235.76,
+    "v": 3038800,
+    "clsPos": 25,
+    "gapPct": -0.86
+   },
+   {
+    "d": "2026-12-23",
+    "o": 233.01,
+    "h": 244.89,
+    "l": 231.68,
+    "c": 244.66,
+    "v": 1883400,
+    "clsPos": 98,
+    "gapPct": -1.17
+   },
+   {
+    "d": "2026-12-24",
+    "o": 245.78,
+    "h": 250.23,
+    "l": 244.68,
+    "c": 245.93,
+    "v": 721800,
+    "clsPos": 23,
+    "gapPct": 0.46
+   }
+  ],
+  "png3m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/SN-3m.png",
+  "png6m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/SN-6m.png"
+ },
+ "market": {
+  "verdict": "green",
+  "ko": "🟢 10일선이 20일선 위, 둘 다 오르는 중 (넘은 지 0일째) — 사도 되지만 골라서",
+  "finraKo": "🟢 빚내서 산 주식(마진부채)이 1년 전보다 +12.1% — 정상 범위",
+  "finraLevel": "normal"
+ },
+ "nDeep": {
+  "nVerdict": "충족",
+  "headline": "새 에스프레소 머신·뷰티 가전이 매출 21% 성장을 끌고, 이익은 관세 환급이 좌우",
+  "researchedOn": "2026-11-07"
+ }
+}
