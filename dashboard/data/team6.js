@@ -1,5 +1,5 @@
 window.TEAM6_DATA = {
-  "generated": "2026-12-26",
+  "generated": "2026-12-27",
   "sessionDate": "2026-12-24",
   "rulesVersion": "0.3",
   "regime": "green",
@@ -448,7 +448,7 @@ window.TEAM6_DATA = {
         "consensus": null,
         "researchedOn": "2026-12-26",
         "session": "2026-12-24",
-        "carried": false
+        "carried": true
       }
     },
     {
@@ -924,7 +924,7 @@ window.TEAM6_DATA = {
         "consensus": null,
         "researchedOn": "2026-12-26",
         "session": "2026-12-24",
-        "carried": false
+        "carried": true
       }
     },
     {
@@ -1335,7 +1335,7 @@ window.TEAM6_DATA = {
         },
         "researchedOn": "2026-12-26",
         "session": "2026-12-24",
-        "carried": false
+        "carried": true
       }
     },
     {
@@ -2626,15 +2626,5 @@ window.TEAM6_DATA = {
     "watch": 0,
     "checked": 0,
     "errors": []
-  },
-  "deep_coverage": {
-    "done": 3,
-    "total": 3,
-    "cap": 17,
-    "pending": 0,
-    "failed": 0,
-    "carried": 0,
-    "ineligible": 0,
-    "note": "전 종목(3) 조사 완료"
   }
 };
