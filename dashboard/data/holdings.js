@@ -1,5 +1,5 @@
 window.HOLDINGS_DATA = {
-  "updated": "2026-12-25T22:55:20.394Z",
+  "updated": "2026-12-26T13:00:08.892Z",
   "source": "trades.json",
   "sourceUrl": "https://305rhfueo-ui.github.io/trading-journal/",
   "holdings": [
@@ -15,7 +15,7 @@ window.HOLDINGS_DATA = {
           "publisher": "Zacks",
           "ko": "PD와 PLTR의 가치주 비교 기사가 나왔다",
           "tone": "neutral",
-          "isNew": true,
+          "isNew": false,
           "headline": "PD와 PLTR의 가치주 비교 기사가 나왔다",
           "easy": "PD와 PLTR 중 어느 쪽이 더 나은 가치주인지 비교하는 기사다. 본문을 읽지 못해 제목·요약만 확인했다. 어떤 근거로 비교했는지, 결론이 무엇인지는 기사에 안 나왔다.",
           "whyMatters": "PLTR을 보유한 입장에서 밸류에이션 비교 관점의 글이 나왔다는 정도만 확인된다. 결론은 알 수 없다.",
@@ -30,7 +30,7 @@ window.HOLDINGS_DATA = {
           "publisher": "The Motley Fool",
           "ko": "드러켄밀러가 팔란티어를 다시 매수했다는 기사",
           "tone": "neutral",
-          "isNew": true,
+          "isNew": false,
           "headline": "드러켄밀러가 팔란티어를 다시 매수했다는 기사",
           "easy": "스탠리 드러켄밀러가 2025년 초 팔란티어 주식을 정리했다가 이번에 다시 샀다는 내용이다. 요약에는 주가가 크게 오르고 밸류에이션이 확대된 뒤 정리했다고 나온다. 재매수 이유는 본문을 읽지 못해 기사에 안 나왔다.",
           "whyMatters": "유명 투자자의 재매수는 참고할 만한 소식이다. 다만 한 투자자의 매매일 뿐이고, 주가 방향을 보장하지는 않는다.",
