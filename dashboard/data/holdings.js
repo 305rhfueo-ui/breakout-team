@@ -1,5 +1,5 @@
 window.HOLDINGS_DATA = {
-  "updated": "2026-12-26T13:00:08.892Z",
+  "updated": "2026-12-27T13:00:12.518Z",
   "source": "trades.json",
   "sourceUrl": "https://305rhfueo-ui.github.io/trading-journal/",
   "holdings": [
@@ -7,6 +7,21 @@ window.HOLDINGS_DATA = {
       "ticker": "PLTR",
       "side": "long",
       "items": [
+        {
+          "type": "news",
+          "title": "A 3% Position in Palantir Stock 4 Years Ago Could Be a Third of a Portfolio Today. Here's How Much I'd Keep.",
+          "url": "https://www.nasdaq.com/articles/3-position-palantir-stock-4-years-ago-could-be-third-portfolio-today-heres-how-much-id",
+          "date": "2026-12-26",
+          "publisher": "The Motley Fool",
+          "ko": null,
+          "tone": null,
+          "isNew": true,
+          "headline": null,
+          "easy": null,
+          "whyMatters": null,
+          "quote": null,
+          "read": false
+        },
         {
           "type": "news",
           "title": "PD or PLTR: Which Is the Better Value Stock Right Now?",
