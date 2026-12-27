@@ -1,5 +1,5 @@
 window.HOLDINGS_DATA = {
-  "updated": "2026-12-27T13:00:12.518Z",
+  "updated": "2026-12-27T22:10:14.683Z",
   "source": "trades.json",
   "sourceUrl": "https://305rhfueo-ui.github.io/trading-journal/",
   "holdings": [
@@ -9,13 +9,43 @@ window.HOLDINGS_DATA = {
       "items": [
         {
           "type": "news",
+          "title": "Prediction: Palo Alto Networks Will Be Worth More Than Palantir by the End of 2027",
+          "url": "https://www.nasdaq.com/articles/prediction-palo-alto-networks-will-be-worth-more-palantir-end-2027",
+          "date": "2026-12-27",
+          "publisher": "The Motley Fool",
+          "ko": "팔로알토가 올해 급등해 팔란티어와 시총 격차를 좁혔다",
+          "tone": "neutral",
+          "isNew": true,
+          "headline": "팔로알토가 올해 급등해 팔란티어와 시총 격차를 좁혔다",
+          "easy": "제목과 요약만 확인했다. 팔로알토 네트웍스가 2026년에 173% 올라 팔란티어와의 시가총액 격차가 약 890억 달러로 줄었다고 한다. 제목은 2027년 말이면 팔로알토가 팔란티어보다 커질 것이라는 예측이다. 근거와 전제는 기사에 안 나왔다.",
+          "whyMatters": "팔란티어 보유자에게는 직접적인 실적 소식이 아니라 경쟁 기업과의 시총 비교 전망이다. 이 예측이 팔란티어 주가에 어떤 영향을 줄지는 기사에 안 나왔다.",
+          "quote": null,
+          "read": false
+        },
+        {
+          "type": "news",
+          "title": "Palantir Just Set an All-Time High. Is It a Buy for 2027?",
+          "url": "https://www.nasdaq.com/articles/palantir-just-set-all-time-high-it-buy-2027",
+          "date": "2026-12-27",
+          "publisher": "The Motley Fool",
+          "ko": "팔란티어가 사상 최고가를 찍었지만 2027년 전망은 엇갈린다",
+          "tone": "neutral",
+          "isNew": true,
+          "headline": "팔란티어가 사상 최고가를 찍었지만 2027년 전망은 엇갈린다",
+          "easy": "제목과 요약만 확인했다. 팔란티어가 사상 최고가를 기록했다는 내용이다. 요약은 사업은 탄탄하지만 AI 기업 중 가장 인상적이지는 않다고 평가한다. 2027년 매수 여부에 대한 결론과 구체적인 근거는 기사에 안 나왔다.",
+          "whyMatters": "보유 중인 종목이 사상 최고가 부근이라는 점은 유리하다. 다만 기사는 AI 기업 중 최고는 아니라는 신중한 시각도 함께 전한다.",
+          "quote": null,
+          "read": false
+        },
+        {
+          "type": "news",
           "title": "A 3% Position in Palantir Stock 4 Years Ago Could Be a Third of a Portfolio Today. Here's How Much I'd Keep.",
           "url": "https://www.nasdaq.com/articles/3-position-palantir-stock-4-years-ago-could-be-third-portfolio-today-heres-how-much-id",
           "date": "2026-12-26",
           "publisher": "The Motley Fool",
           "ko": null,
           "tone": null,
-          "isNew": true,
+          "isNew": false,
           "headline": null,
           "easy": null,
           "whyMatters": null,
@@ -49,21 +79,6 @@ window.HOLDINGS_DATA = {
           "headline": "드러켄밀러가 팔란티어를 다시 매수했다는 기사",
           "easy": "스탠리 드러켄밀러가 2025년 초 팔란티어 주식을 정리했다가 이번에 다시 샀다는 내용이다. 요약에는 주가가 크게 오르고 밸류에이션이 확대된 뒤 정리했다고 나온다. 재매수 이유는 본문을 읽지 못해 기사에 안 나왔다.",
           "whyMatters": "유명 투자자의 재매수는 참고할 만한 소식이다. 다만 한 투자자의 매매일 뿐이고, 주가 방향을 보장하지는 않는다.",
-          "quote": null,
-          "read": false
-        },
-        {
-          "type": "news",
-          "title": "Is Palantir Stock a Buy as It Nears a Record High?",
-          "url": "https://www.nasdaq.com/articles/palantir-stock-buy-it-nears-record-high",
-          "date": "2026-12-23",
-          "publisher": "The Motley Fool",
-          "ko": "팔란티어 주가가 12월 15일 이후 나흘간 약 16% 올랐다",
-          "tone": "good",
-          "isNew": false,
-          "headline": "팔란티어 주가가 12월 15일 이후 나흘간 약 16% 올랐다",
-          "easy": "기사 제목과 요약 기준으로, 팔란티어 주가가 12월 15일 이후 거래일 4일 동안 약 16% 올랐고 사상 최고가에 가까워졌다. 본문은 확인하지 못해 상승 이유와 구체적인 전망은 기사에 안 나왔다.",
-          "whyMatters": "가격이 올라야 이익인 보유자에게는 단기 상승이 유리하다. 다만 짧은 기간에 많이 오른 만큼 변동성도 함께 커질 수 있다.",
           "quote": null,
           "read": false
         }
