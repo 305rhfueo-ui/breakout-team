@@ -1,5 +1,5 @@
 window.TEAM6_DATA = {
-  "generated": "2026-12-27",
+  "generated": "2026-12-28",
   "sessionDate": "2026-12-24",
   "rulesVersion": "0.3",
   "regime": "green",

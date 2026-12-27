@@ -1,5 +1,5 @@
 window.CHIEF_DATA = {
-  "generated": "2026-12-27",
+  "generated": "2026-12-28",
   "market": {
     "verdict": "green",
     "ko": "🟢 10일선이 20일선 위, 둘 다 오르는 중 (넘은 지 0일째) — 사도 되지만 골라서",
