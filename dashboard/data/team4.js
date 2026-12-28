@@ -1,16 +1,26 @@
 window.TEAM4_DATA = {
-  "generated": "2026-12-28",
+  "generated": "2026-12-29",
   "filter": {
     "volXMin": 2,
     "volSurgeWkMin": 2,
     "aboveMa150": true
   },
-  "universeHits": 0,
+  "universeHits": 8,
   "analyzed": 0,
   "items": [],
   "excludedEtf": [],
-  "excludedNoMarketCap": [],
-  "excludedBelowMa150": [],
+  "excludedNoMarketCap": [
+    "BAC-L",
+    "NFEGP"
+  ],
+  "excludedBelowMa150": [
+    "WSO.B",
+    "ALGN",
+    "NICE",
+    "CM",
+    "GEF.B",
+    "ORA"
+  ],
   "excludedMa150Unknown": [],
   "research_coverage": {
     "done": 0,
