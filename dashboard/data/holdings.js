@@ -1,5 +1,5 @@
 window.HOLDINGS_DATA = {
-  "updated": "2026-12-27T22:10:14.683Z",
+  "updated": "2026-12-28T13:00:07.508Z",
   "source": "trades.json",
   "sourceUrl": "https://305rhfueo-ui.github.io/trading-journal/",
   "holdings": [
@@ -15,7 +15,7 @@ window.HOLDINGS_DATA = {
           "publisher": "The Motley Fool",
           "ko": "팔로알토가 올해 급등해 팔란티어와 시총 격차를 좁혔다",
           "tone": "neutral",
-          "isNew": true,
+          "isNew": false,
           "headline": "팔로알토가 올해 급등해 팔란티어와 시총 격차를 좁혔다",
           "easy": "제목과 요약만 확인했다. 팔로알토 네트웍스가 2026년에 173% 올라 팔란티어와의 시가총액 격차가 약 890억 달러로 줄었다고 한다. 제목은 2027년 말이면 팔로알토가 팔란티어보다 커질 것이라는 예측이다. 근거와 전제는 기사에 안 나왔다.",
           "whyMatters": "팔란티어 보유자에게는 직접적인 실적 소식이 아니라 경쟁 기업과의 시총 비교 전망이다. 이 예측이 팔란티어 주가에 어떤 영향을 줄지는 기사에 안 나왔다.",
@@ -30,7 +30,7 @@ window.HOLDINGS_DATA = {
           "publisher": "The Motley Fool",
           "ko": "팔란티어가 사상 최고가를 찍었지만 2027년 전망은 엇갈린다",
           "tone": "neutral",
-          "isNew": true,
+          "isNew": false,
           "headline": "팔란티어가 사상 최고가를 찍었지만 2027년 전망은 엇갈린다",
           "easy": "제목과 요약만 확인했다. 팔란티어가 사상 최고가를 기록했다는 내용이다. 요약은 사업은 탄탄하지만 AI 기업 중 가장 인상적이지는 않다고 평가한다. 2027년 매수 여부에 대한 결론과 구체적인 근거는 기사에 안 나왔다.",
           "whyMatters": "보유 중인 종목이 사상 최고가 부근이라는 점은 유리하다. 다만 기사는 AI 기업 중 최고는 아니라는 신중한 시각도 함께 전한다.",
