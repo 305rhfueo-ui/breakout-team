@@ -1,0 +1,283 @@
+{
+ "ticker": "REGN",
+ "sector": "Healthcare",
+ "industry": "Biotechnology",
+ "nameKo": "리제네론 파머슈티컬스",
+ "site": {
+  "targetStatus": false,
+  "saleCy": 31.15,
+  "saleNy": 8.36,
+  "epsCy": 55.48,
+  "epsNy": -8.24,
+  "est": {
+   "cyCur": 68.89236,
+   "cy30": 69.01126,
+   "nyCur": 63.21444,
+   "ny30": 62.12389
+  },
+  "newHigh52": false,
+  "bbCenterBrk5d": false,
+  "fs": {
+   "sale": [
+    16.73,
+    19.04,
+    2.51
+   ],
+   "ni": [
+    -6.81,
+    -10.08,
+    -7.97
+   ],
+   "opm": [
+    30.15,
+    17.83,
+    22.65
+   ],
+   "updated": "2026-09-07 06:15:19"
+  },
+  "qualifiedBy": [],
+  "top2Since": {
+   "m1": null,
+   "m3": "2026-12-28",
+   "m6": null
+  },
+  "top2Streak": {
+   "m1": 0,
+   "m3": 1,
+   "m6": 0
+  }
+ },
+ "detail": {
+  "fetchedAt": "2026-12-29",
+  "nameKo": "리제네론 파머슈티컬스",
+  "nameEn": "REGENERON PHARMACEUTICALS INC",
+  "financials": {
+   "profitLabel": "영업이익",
+   "marginLabel": "영업이익률",
+   "unit": "USD",
+   "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000872589&type=10-Q",
+   "quarters": [
+    {
+     "periodEnd": "2026-09-30",
+     "derived": false,
+     "revenue": 5115800000,
+     "profit": 2048200000,
+     "netIncome": 1948700000,
+     "margin": 40,
+     "yoy": {
+      "revenue": 36.3,
+      "profit": 99.5,
+      "netIncome": 33.5,
+      "priorEnd": "2025-09-30"
+     }
+    },
+    {
+     "periodEnd": "2026-06-30",
+     "derived": false,
+     "revenue": 4290700000,
+     "profit": 1293500000,
+     "netIncome": 1296900000,
+     "margin": 30.1,
+     "yoy": {
+      "revenue": 16.7,
+      "profit": 19.8,
+      "netIncome": -6.8,
+      "priorEnd": "2025-06-30"
+     }
+    },
+    {
+     "periodEnd": "2026-03-31",
+     "derived": false,
+     "revenue": 3605400000,
+     "profit": 642900000,
+     "netIncome": 727200000,
+     "margin": 17.8,
+     "yoy": {
+      "revenue": 19,
+      "profit": 8.7,
+      "netIncome": -10.1,
+      "priorEnd": "2025-03-31"
+     }
+    },
+    {
+     "periodEnd": "2025-12-31",
+     "derived": true,
+     "revenue": 3884300000,
+     "profit": 879900000,
+     "netIncome": 844600000,
+     "margin": 22.7,
+     "yoy": {
+      "revenue": 2.5,
+      "profit": -11.1,
+      "netIncome": -8,
+      "priorEnd": "2024-12-31"
+     }
+    }
+   ]
+  },
+  "news": {
+   "items": [
+    {
+     "title": "REGN or CSLLY: Which Is the Better Value Stock Right Now?",
+     "url": "https://www.nasdaq.com/articles/regn-or-cslly-which-better-value-stock-right-now-0",
+     "date": "2026-12-22",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Regeneron's Cemdi-Poze Pivotal Trial Meets Co-Primary Endpoints Of Non-Inferiority In PNH",
+     "url": "https://www.nasdaq.com/articles/regenerons-cemdi-poze-pivotal-trial-meets-co-primary-endpoints-non-inferiority-pnh",
+     "date": "2026-12-22",
+     "publisher": "RTTNews"
+    },
+    {
+     "title": "Regeneron's Monthly Cemdi-Poze Combo Matches Standard PNH Treatment In Phase 3 Trial",
+     "url": "https://www.nasdaq.com/articles/regenerons-monthly-cemdi-poze-combo-matches-standard-pnh-treatment-phase-3-trial",
+     "date": "2026-12-22",
+     "publisher": "RTTNews"
+    },
+    {
+     "title": "Regeneron Reports Positive Phase 2 Results For Ordspono In Marginal Zone Lymphoma",
+     "url": "https://www.nasdaq.com/articles/regeneron-reports-positive-phase-2-results-ordspono-marginal-zone-lymphoma",
+     "date": "2026-12-14",
+     "publisher": "RTTNews"
+    },
+    {
+     "title": "REGN's Pasatru Secures Positive CHMP Opinion for Rare Bone Disorder",
+     "url": "https://www.nasdaq.com/articles/regns-pasatru-secures-positive-chmp-opinion-rare-bone-disorder",
+     "date": "2026-12-14",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "EU Committee Recommends Approval Of Regeneron's (REGN) Pasatru For Rare Bone-Forming Disease",
+     "url": "https://www.nasdaq.com/articles/eu-committee-recommends-approval-regenerons-regn-pasatru-rare-bone-forming-disease",
+     "date": "2026-12-11",
+     "publisher": "RTTNews"
+    }
+   ]
+  },
+  "filings": [
+   {
+    "form": "8-K",
+    "filingDate": "2026-10-30",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/872589/000087258926000032/regn-20261030.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-10-06",
+    "itemsKo": [
+     "중요 계약 체결",
+     "실적 발표",
+     "기타 중요사건"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/872589/000110465926113895/tm2627077d1_8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-09-30",
+    "itemsKo": [
+     "임원 변동",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/872589/000110465926112340/tm2626090d1_8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-07-30",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/872589/000087258926000023/regn-20260730.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-07-06",
+    "itemsKo": [
+     "실적 발표"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/872589/000110465926080562/tm2619682d1_8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-06-17",
+    "itemsKo": [
+     "주주총회 표결"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/872589/000110465926075127/tm2618117d1_8k.htm"
+   }
+  ],
+  "krReports": {
+   "total": 0,
+   "reports": []
+  }
+ },
+ "cnbc": [
+  {
+   "title": "Regeneron's growth engines and pipeline promise",
+   "url": "https://www.cnbc.com/2026/12/01/regeneron-stock-outlook.html",
+   "date": "2026-12-01",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Thursday's biggest analyst calls: Nvidia, CoreWeave, Walmart, Crocs, CarMax",
+   "url": "https://www.cnbc.com/2026/10/15/thursday-big-wall-street-analyst-calls-like-coreweave.html",
+   "date": "2026-10-15",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Staff Picks: This pharmaceutical play has plenty of cash and a promising development pipeline",
+   "url": "https://www.cnbc.com/video/2026/12/01/staff-picks-this-pharmaceutical-play-has-plenty-of-cash-and-a-promising-development-pipeline.html",
+   "date": "2026-12-01",
+   "publisher": "CNBC",
+   "kind": "video"
+  },
+  {
+   "title": "Final Trades: Invesco S&P 500 Equal Weight, Cleveland-Cliffs, UnitedHealth and Regeneron",
+   "url": "https://www.cnbc.com/video/2026/11/02/final-trades-invesco-sp-500-equal-weight-cleveland-cliffs-unitedhealth-and-regeneron.html",
+   "date": "2026-11-02",
+   "publisher": "CNBC",
+   "kind": "video"
+  },
+  {
+   "title": "Calls of the Day: Adobe, eBay and Regeneron",
+   "url": "https://www.cnbc.com/video/2026/10/12/calls-of-the-day-adobe-ebay-and-regeneron.html",
+   "date": "2026-10-12",
+   "publisher": "CNBC",
+   "kind": "video"
+  }
+ ],
+ "kis": {
+  "ticker": "REGN",
+  "fetchedAt": "2026-12-29",
+  "source": "한국투자증권 Open API",
+  "per": 22.95,
+  "pbr": 3.21,
+  "eps": 45.3,
+  "bps": 323.97,
+  "shares": 101631000,
+  "marketCapM": 105662,
+  "high52": 1068,
+  "high52Date": "2026-12-09",
+  "low52": 590.2288,
+  "low52Date": "2026-06-02",
+  "last": 1039.66,
+  "prevClose": 1049.51,
+  "nameKo": "리제네론 파머슈티컬스",
+  "nameEn": "REGENERON PHARMACEUTICALS INC",
+  "listedOn": null,
+  "exchange": "나스닥",
+  "listedShares": 101631000
+ }
+}

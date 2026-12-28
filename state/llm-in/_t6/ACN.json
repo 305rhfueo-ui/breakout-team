@@ -1,0 +1,813 @@
+{
+ "ticker": "ACN",
+ "date": "2026-12-29",
+ "session": "2026-12-28",
+ "source": "list",
+ "plan": {
+  "ticker": "ACN",
+  "name": "액센추어",
+  "sector": "Technology",
+  "industry": "Information Technology Services",
+  "price": 227.4199981689453,
+  "grade": "C",
+  "state": "pre",
+  "pivot": 271.76,
+  "stop": 261.97,
+  "distToPivotPct": -16.32,
+  "distToPivotAdr": -3.79,
+  "riskPerSharePct": 3.6,
+  "adrPct": 4.3,
+  "extensionAdr": 0.37,
+  "breakDate": null,
+  "metrics": {
+   "baseBars": 39,
+   "baseWeeks": 7.8,
+   "depthPct": 22.5,
+   "priorMovePct": 72.3,
+   "higherLows": 0,
+   "contraction": 0.73,
+   "closeRange10Adr": 2,
+   "surf10": 0.37,
+   "surf20": -0.61,
+   "slope20": -0.82,
+   "baseLow": 210.63,
+   "lastSwingLow": 210.63
+  },
+  "reasons": [
+   "선행 상승 +72%",
+   "베이스 7.8주",
+   "깊이 22.5%",
+   "✗ 저점 상승 0회",
+   "진폭 0.73배 · 10일 종가폭 2 ADR",
+   "✗ 10일선 +0.4 ADR · 20일선 -0.6 ADR",
+   "✗ 20일선 기울기 -0.82%"
+  ],
+  "earnings": null
+ },
+ "site": {
+  "rs": {
+   "m1": {
+    "v": -0.10396538688610805,
+    "pct": 23.850315599639316
+   },
+   "m3": {
+    "v": 0.16360468749740323,
+    "pct": 63.886384129846704
+   },
+   "m6": {
+    "v": 0.7344928188622131,
+    "pct": 98.15148782687105
+   }
+  },
+  "ret1m": -5.96,
+  "ret3m": 7.98,
+  "ret6m": 69.11,
+  "marketCap": "133.15B",
+  "volx": 0.35,
+  "volSurgeWk": 0.3,
+  "high52": 80.38,
+  "newHigh52": false,
+  "adr": 4.3,
+  "div50": -5.38,
+  "div200": 19.56,
+  "targetStatus": false,
+  "saleCy": 2.53,
+  "saleNy": 5.15,
+  "epsCy": 3.1,
+  "epsNy": 8.7,
+  "cyTrend": -1.8,
+  "nyTrend": -1.6,
+  "est": {
+   "cyCur": 14.40326,
+   "cy30": 14.66697,
+   "nyCur": 15.65693,
+   "ny30": 15.91158
+  },
+  "fs": {
+   "sale": [
+    5.59,
+    8.31,
+    5.95
+   ],
+   "ni": [
+    6.44,
+    2.08,
+    -2.95
+   ],
+   "opm": [
+    16.96,
+    13.82,
+    15.33
+   ],
+   "updated": "2026-09-08 07:11:42"
+  },
+  "qualifiedBy": [
+   "6mo"
+  ],
+  "top2Since": {
+   "m1": null,
+   "m3": null,
+   "m6": "2026-12-09"
+  },
+  "top2Streak": {
+   "m1": 0,
+   "m3": 0,
+   "m6": 14
+  }
+ },
+ "eye": null,
+ "detail": {
+  "fetchedAt": "2026-12-28",
+  "nameKo": "액센추어",
+  "nameEn": "ACCENTURE PLC",
+  "financials": {
+   "profitLabel": "영업이익",
+   "marginLabel": "영업이익률",
+   "unit": "USD",
+   "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001467373&type=10-Q",
+   "quarters": [
+    {
+     "periodEnd": "2026-08-31",
+     "derived": false,
+     "revenue": 18679110000,
+     "profit": 2863417000,
+     "netIncome": 1991267000,
+     "margin": 15.3,
+     "yoy": {
+      "revenue": 6.2,
+      "profit": 39.7,
+      "netIncome": 40.8,
+      "priorEnd": "2025-08-31"
+     }
+    },
+    {
+     "periodEnd": "2026-05-31",
+     "derived": false,
+     "revenue": 18718144000,
+     "profit": 3175298000,
+     "netIncome": 2338989000,
+     "margin": 17,
+     "yoy": {
+      "revenue": 5.6,
+      "profit": 6.5,
+      "netIncome": 6.4,
+      "priorEnd": "2025-05-31"
+     }
+    },
+    {
+     "periodEnd": "2026-02-28",
+     "derived": false,
+     "revenue": 18044066000,
+     "profit": 2493547000,
+     "netIncome": 1825239000,
+     "margin": 13.8,
+     "yoy": {
+      "revenue": 8.3,
+      "profit": 11.1,
+      "netIncome": 2.1,
+      "priorEnd": "2025-02-28"
+     }
+    },
+    {
+     "periodEnd": "2025-11-30",
+     "derived": false,
+     "revenue": 18742125000,
+     "profit": 2873698000,
+     "netIncome": 2211561000,
+     "margin": 15.3,
+     "yoy": {
+      "revenue": 6,
+      "profit": -2.5,
+      "netIncome": -3,
+      "priorEnd": "2024-11-30"
+     }
+    }
+   ]
+  },
+  "news": {
+   "items": [
+    {
+     "title": "Accenture Is Getting Paid to Make AI Actually Work",
+     "url": "https://www.nasdaq.com/articles/accenture-getting-paid-make-ai-actually-work",
+     "date": "2026-12-21",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "Accenture (ACN) Reliance on International Sales: What Investors Need to Know",
+     "url": "https://www.nasdaq.com/articles/accenture-acn-reliance-international-sales-what-investors-need-know",
+     "date": "2026-12-21",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Accenture Stock Slides After Earnings, But Cash Flow Remains a Bright Spot",
+     "url": "https://www.nasdaq.com/articles/accenture-stock-slides-after-earnings-cash-flow-remains-bright-spot",
+     "date": "2026-12-19",
+     "publisher": "MarketBeat"
+    },
+    {
+     "title": "3 Things Long-Term Investors Should Know About Accenture Earnings",
+     "url": "https://www.nasdaq.com/articles/3-things-long-term-investors-should-know-about-accenture-earnings",
+     "date": "2026-12-17",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "Accenture (ACN) Q1 2027 Earnings Call Transcript",
+     "url": "https://www.nasdaq.com/articles/accenture-acn-q1-2027-earnings-call-transcript",
+     "date": "2026-12-17",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "Accenture's Q1 Earnings Beat Estimates, Revenues Increase 3.7% Y/Y",
+     "url": "https://www.nasdaq.com/articles/accentures-q1-earnings-beat-estimates-revenues-increase-37-y-y",
+     "date": "2026-12-17",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "What Accenture (ACN) Said on Its Q1 Earnings Call",
+     "url": "https://www.nasdaq.com/articles/what-accenture-acn-said-its-q1-earnings-call",
+     "date": "2026-12-17",
+     "publisher": "MarketBeat"
+    },
+    {
+     "title": "Accenture Stays in the Penalty Box. Here's Why.",
+     "url": "https://www.nasdaq.com/articles/accenture-stays-penalty-box-heres-why",
+     "date": "2026-12-17",
+     "publisher": "The Motley Fool"
+    }
+   ]
+  },
+  "filings": [
+   {
+    "form": "8-K",
+    "filingDate": "2026-12-17",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000056/acn-20261217.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-12-07",
+    "itemsKo": [
+     "임원 변동",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000051/acn-20261206.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-10-14",
+    "itemsKo": [
+     "Reg FD 공시",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000042/acn-20261014.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-10-01",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000037/acn-20261001.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-07-10",
+    "itemsKo": [
+     "기타 중요사건",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1467373/000119312526300813/d181172d8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-06-23",
+    "itemsKo": [
+     "Reg FD 공시",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000035/acn-20260623.htm"
+   }
+  ],
+  "krReports": {
+   "total": 1,
+   "reports": [
+    {
+     "date": "2026-06-23",
+     "broker": "LS증권",
+     "analyst": "선유진",
+     "title": "[액센추어 (NYS:ACN)] 중동 리스크에 수요 둔화 우려 부각",
+     "summary": "- 글로벌 최대 컨설팅 및 IT서비스 기업- FY 3Q26: 수요 둔화 우려 부각- 국내 IT서비스 기업에 대한 시사점",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlgexmeiilgmlxgcgxeggl.pdf",
+     "pages": "7"
+    }
+   ]
+  }
+ },
+ "detailNote": null,
+ "reportPdfs": [
+  {
+   "file": "ACN-report1.pdf",
+   "broker": "LS증권",
+   "analyst": "선유진",
+   "date": "2026-06-23",
+   "title": "[액센추어 (NYS:ACN)] 중동 리스크에 수요 둔화 우려 부각",
+   "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlgexmeiilgmlxgcgxeggl.pdf",
+   "pages": "7"
+  }
+ ],
+ "cnbc": [
+  {
+   "title": "Kathryn Minshew: Jensen Huang isn’t the problem with corporate America, he’s a symptom",
+   "url": "https://www.cnbc.com/make-it/2026/12/16/jensen-huang-ceo-accountability.html",
+   "date": "2026-12-16",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Stocks making big moves midday: Accenture, Synopsys, United Therapeutics, Vicor and more",
+   "url": "https://www.cnbc.com/2026/10/01/stocks-making-the-biggest-moves-midday-acn-snps-uthr-vicr-.html",
+   "date": "2026-10-01",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Accenture stock rallies after earnings beat expectations",
+   "url": "https://www.cnbc.com/2026/10/01/accenture-rallies-more-than-20percent-after-earnings-beat-heads-for-best-day-ever.html",
+   "date": "2026-10-01",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Stocks making the biggest moves premarket: Alphabet, Accenture, Rocket Lab, more",
+   "url": "https://www.cnbc.com/2026/10/01/stocks-making-the-biggest-moves-premarket-googl-acn-rklb-mu.html",
+   "date": "2026-10-01",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Cramer's Stop Trading: Accenture",
+   "url": "https://www.cnbc.com/video/2026/10/28/cramers-stop-trading-accenture.html",
+   "date": "2026-10-28",
+   "publisher": "CNBC",
+   "kind": "video"
+  },
+  {
+   "title": "News Update – Market Close",
+   "url": "https://www.cnbc.com/video/2026/10/01/post-market-wrap-october-1-2026.html",
+   "date": "2026-10-01",
+   "publisher": "CNBC",
+   "kind": "video"
+  },
+  {
+   "title": "CNBC Markets Now: October 1, 2026",
+   "url": "https://www.cnbc.com/video/2026/10/01/cnbc-markets-now-october-1-2026.html",
+   "date": "2026-10-01",
+   "publisher": "CNBC",
+   "kind": "video"
+  },
+  {
+   "title": "Watch CNBC's full interview with Accenture CEO Julie Sweet",
+   "url": "https://www.cnbc.com/video/2026/10/01/watch-cnbcs-full-interview-with-accenture-ceo-julie-sweet.html",
+   "date": "2026-10-01",
+   "publisher": "CNBC",
+   "kind": "video"
+  }
+ ],
+ "kis": {
+  "ticker": "ACN",
+  "fetchedAt": "2026-12-29",
+  "source": "한국투자증권 Open API",
+  "per": 16.12,
+  "pbr": 4.21,
+  "eps": 14.09,
+  "bps": 53.96,
+  "shares": 589789000,
+  "marketCapM": 133934,
+  "high52": 282.9431,
+  "high52Date": "2026-01-14",
+  "low52": 115.8172,
+  "low52Date": "2026-06-22",
+  "last": 227.0874,
+  "prevClose": 225.76,
+  "nameKo": "액센추어",
+  "nameEn": "ACCENTURE PLC",
+  "listedOn": null,
+  "exchange": "뉴욕거래소",
+  "listedShares": 589789000
+ },
+ "estimates": {
+  "ticker": "ACN",
+  "url": "https://finance.yahoo.com/quote/ACN/analysis/",
+  "fetchedAt": "2026-12-29",
+  "source": "Yahoo Finance",
+  "periods": [
+   {
+    "period": "0q",
+    "endDate": "2027-02-28",
+    "eps": 2.93,
+    "epsLow": 2.73,
+    "epsHigh": 3.15,
+    "epsYearAgo": 2.93,
+    "epsAnalysts": 20,
+    "epsGrowth": -0.1,
+    "epsCur": "USD",
+    "rev": 18275400010,
+    "revAnalysts": 19,
+    "revYearAgo": 18044066000,
+    "revGrowth": 1.3,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-05-31",
+    "eps": 3.9,
+    "epsLow": 3.8,
+    "epsHigh": 3.98,
+    "epsYearAgo": 3.8,
+    "epsAnalysts": 20,
+    "epsGrowth": 2.6,
+    "epsCur": "USD",
+    "rev": 19186716320,
+    "revAnalysts": 18,
+    "revYearAgo": 18718144000,
+    "revGrowth": 2.5,
+    "revCur": "USD"
+   },
+   {
+    "period": "0y",
+    "endDate": "2027-08-31",
+    "eps": 14.4,
+    "epsLow": 14.2,
+    "epsHigh": 14.69,
+    "epsYearAgo": 13.97,
+    "epsAnalysts": 26,
+    "epsGrowth": 3.1,
+    "epsCur": "USD",
+    "rev": 76062709000,
+    "revAnalysts": 25,
+    "revYearAgo": 74183445000,
+    "revGrowth": 2.5,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1y",
+    "endDate": "2028-08-31",
+    "eps": 15.66,
+    "epsLow": 15.16,
+    "epsHigh": 16.61,
+    "epsYearAgo": 14.4,
+    "epsAnalysts": 28,
+    "epsGrowth": 8.7,
+    "epsCur": "USD",
+    "rev": 79977342250,
+    "revAnalysts": 27,
+    "revYearAgo": 76062709000,
+    "revGrowth": 5.1,
+    "revCur": "USD"
+   }
+  ],
+  "changes": [
+   {
+    "period": "0q",
+    "endDate": "2027-02-28",
+    "cur": "USD",
+    "now": 2.93,
+    "d7": -7,
+    "d30": -7.2,
+    "d90": -7.1,
+    "ago90": 3.15,
+    "up7": 1,
+    "up30": 1,
+    "down7": 4,
+    "down30": 4
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-05-31",
+    "cur": "USD",
+    "now": 3.9,
+    "d7": -2,
+    "d30": -2.2,
+    "d90": -3,
+    "ago90": 4.02,
+    "up7": 0,
+    "up30": 0,
+    "down7": 5,
+    "down30": 5
+   },
+   {
+    "period": "0y",
+    "endDate": "2027-08-31",
+    "cur": "USD",
+    "now": 14.4,
+    "d7": -1.7,
+    "d30": -1.8,
+    "d90": -1.7,
+    "ago90": 14.66,
+    "up7": 1,
+    "up30": 2,
+    "down7": 6,
+    "down30": 6
+   },
+   {
+    "period": "+1y",
+    "endDate": "2028-08-31",
+    "cur": "USD",
+    "now": 15.66,
+    "d7": -1.3,
+    "d30": -1.6,
+    "d90": -0.7,
+    "ago90": 15.77,
+    "up7": 1,
+    "up30": 3,
+    "down7": 6,
+    "down30": 6
+   }
+  ],
+  "surprises": [
+   {
+    "quarter": "2026-11-30",
+    "actual": 4.06,
+    "estimate": 3.93,
+    "surprisePct": 3.2,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-08-31",
+    "actual": 3.29,
+    "estimate": 3.18,
+    "surprisePct": 3.4,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-05-31",
+    "actual": 3.8,
+    "estimate": 3.71,
+    "surprisePct": 2.5,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-02-28",
+    "actual": 2.93,
+    "estimate": 2.84,
+    "surprisePct": 3.3,
+    "cur": "USD"
+   }
+  ],
+  "beats": 4,
+  "ratings": {
+   "upgrades": 2,
+   "downgrades": 1,
+   "initiations": 1,
+   "ptRaised": 24,
+   "ptLowered": 3,
+   "total": 30,
+   "recent": [
+    {
+     "date": "2026-12-18",
+     "firm": "BMO Capital",
+     "action": "main",
+     "from": "Market Perform",
+     "to": "Market Perform",
+     "ptAction": "Raises",
+     "pt": 240,
+     "ptPrior": 235
+    },
+    {
+     "date": "2026-12-18",
+     "firm": "Wells Fargo",
+     "action": "main",
+     "from": "Equal-Weight",
+     "to": "Equal-Weight",
+     "ptAction": "Lowers",
+     "pt": 243,
+     "ptPrior": 252
+    },
+    {
+     "date": "2026-12-18",
+     "firm": "TD Cowen",
+     "action": "main",
+     "from": "Hold",
+     "to": "Hold",
+     "ptAction": "Lowers",
+     "pt": 227,
+     "ptPrior": 230
+    },
+    {
+     "date": "2026-12-18",
+     "firm": "Morgan Stanley",
+     "action": "main",
+     "from": "Equal-Weight",
+     "to": "Equal-Weight",
+     "ptAction": "Lowers",
+     "pt": 233,
+     "ptPrior": 236
+    },
+    {
+     "date": "2026-12-18",
+     "firm": "William Blair",
+     "action": "up",
+     "from": "Market Perform",
+     "to": "Outperform",
+     "ptAction": null,
+     "pt": null,
+     "ptPrior": null
+    },
+    {
+     "date": "2026-12-18",
+     "firm": "Jefferies",
+     "action": "up",
+     "from": "Hold",
+     "to": "Buy",
+     "ptAction": "Raises",
+     "pt": 260,
+     "ptPrior": 240
+    },
+    {
+     "date": "2026-12-16",
+     "firm": "Mizuho",
+     "action": "main",
+     "from": "Outperform",
+     "to": "Outperform",
+     "ptAction": "Raises",
+     "pt": 257,
+     "ptPrior": 241
+    },
+    {
+     "date": "2026-12-16",
+     "firm": "RBC Capital",
+     "action": "main",
+     "from": "Outperform",
+     "to": "Outperform",
+     "ptAction": "Raises",
+     "pt": 245,
+     "ptPrior": 240
+    },
+    {
+     "date": "2026-12-11",
+     "firm": "Morgan Stanley",
+     "action": "main",
+     "from": "Equal-Weight",
+     "to": "Equal-Weight",
+     "ptAction": "Raises",
+     "pt": 236,
+     "ptPrior": 195
+    },
+    {
+     "date": "2026-12-09",
+     "firm": "TD Cowen",
+     "action": "main",
+     "from": "Hold",
+     "to": "Hold",
+     "ptAction": "Raises",
+     "pt": 230,
+     "ptPrior": 201
+    }
+   ]
+  },
+  "nextEarnings": {
+   "date": "2027-03-18",
+   "upcoming": true,
+   "estimated": false
+  }
+ },
+ "chart": {
+  "lastBar": "2026-12-28",
+  "numbers": {
+   "price": 227.42,
+   "ma20": 233.43,
+   "ma50": 240.35,
+   "ma150": 194.05,
+   "distMA50": -5.38,
+   "periodHigh": 398.35,
+   "pullbackFromHigh": -42.91,
+   "volRatio20": 0.36,
+   "dryUpRatio": 0.51
+  },
+  "last10": [
+   {
+    "d": "2026-12-14",
+    "o": 238.4,
+    "h": 239.08,
+    "l": 231.2,
+    "c": 233.94,
+    "v": 4823400,
+    "clsPos": 35,
+    "gapPct": -0.22
+   },
+   {
+    "d": "2026-12-15",
+    "o": 234.46,
+    "h": 234.46,
+    "l": 225.35,
+    "c": 227.78,
+    "v": 5210800,
+    "clsPos": 27,
+    "gapPct": 0.22
+   },
+   {
+    "d": "2026-12-16",
+    "o": 224.07,
+    "h": 224.07,
+    "l": 213.08,
+    "c": 220.9,
+    "v": 12552700,
+    "clsPos": 71,
+    "gapPct": -1.63
+   },
+   {
+    "d": "2026-12-17",
+    "o": 227.11,
+    "h": 227.11,
+    "l": 210.63,
+    "c": 213.98,
+    "v": 11688300,
+    "clsPos": 20,
+    "gapPct": 2.81
+   },
+   {
+    "d": "2026-12-18",
+    "o": 219,
+    "h": 227.9,
+    "l": 216.27,
+    "c": 222.15,
+    "v": 23013100,
+    "clsPos": 51,
+    "gapPct": 2.35
+   },
+   {
+    "d": "2026-12-21",
+    "o": 224.4,
+    "h": 226.23,
+    "l": 218.54,
+    "c": 218.71,
+    "v": 4561600,
+    "clsPos": 2,
+    "gapPct": 1.01
+   },
+   {
+    "d": "2026-12-22",
+    "o": 220.74,
+    "h": 225.65,
+    "l": 219.77,
+    "c": 223.75,
+    "v": 4382300,
+    "clsPos": 68,
+    "gapPct": 0.93
+   },
+   {
+    "d": "2026-12-23",
+    "o": 224.19,
+    "h": 227.21,
+    "l": 222.03,
+    "c": 223.89,
+    "v": 3293400,
+    "clsPos": 36,
+    "gapPct": 0.2
+   },
+   {
+    "d": "2026-12-24",
+    "o": 225.74,
+    "h": 227.09,
+    "l": 223.02,
+    "c": 225.76,
+    "v": 1235200,
+    "clsPos": 67,
+    "gapPct": 0.83
+   },
+   {
+    "d": "2026-12-28",
+    "o": 226.58,
+    "h": 230.52,
+    "l": 225.86,
+    "c": 227.42,
+    "v": 2195469,
+    "clsPos": 33,
+    "gapPct": 0.36
+   }
+  ],
+  "png3m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/ACN-3m.png",
+  "png6m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/ACN-6m.png"
+ },
+ "market": {
+  "verdict": "green",
+  "ko": "🟢 10일선이 20일선 위, 둘 다 오르는 중 (넘은 지 1일째) — 사도 되지만 골라서",
+  "finraKo": "🟢 빚내서 산 주식(마진부채)이 1년 전보다 +12.1% — 정상 범위",
+  "finraLevel": "normal"
+ },
+ "nDeep": {
+  "nVerdict": "부분 충족",
+  "headline": "AI 전환 수요와 OT 보안 소프트웨어 인수가 새롭지만, 매출 성장은 아직 한 자릿수 초반",
+  "researchedOn": "2026-12-23"
+ }
+}

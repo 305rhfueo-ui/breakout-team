@@ -1,7 +1,7 @@
 {
  "ticker": "SLGL",
- "date": "2026-12-26",
- "session": "2026-12-24",
+ "date": "2026-12-29",
+ "session": "2026-12-28",
  "source": "watch",
  "plan": {
   "ticker": "SLGL",
@@ -10,45 +10,45 @@
   "industry": "Biotechnology",
   "grade": "B",
   "state": "pre",
-  "asOf": "2026-12-24",
-  "price": 254.98,
+  "asOf": "2026-12-28",
+  "price": 255.32,
   "pivot": 286.55,
   "pivotDate": "2026-12-01",
-  "stop": 255.47,
-  "riskPerSharePct": 10.84,
-  "weightPct": 4.6,
+  "stop": 256.64,
+  "riskPerSharePct": 10.44,
+  "weightPct": 4.8,
   "weightCapped": false,
-  "distToPivotPct": -11.02,
-  "distToPivotAdr": -0.9,
-  "extensionAdr": 0.55,
+  "distToPivotPct": -10.9,
+  "distToPivotAdr": -0.93,
+  "extensionAdr": 0.42,
   "chase": false,
-  "adrPct": 12.19,
-  "ma10": 237.78,
-  "dollarVol20M": 52.8,
+  "adrPct": 11.71,
+  "ma10": 242.71,
+  "dollarVol20M": 53,
   "liquid": true,
   "reasons": [
    "선행 상승 +466%",
-   "베이스 3.4주",
+   "베이스 3.6주",
    "✗ 깊이 34%",
    "저점 상승 1회",
-   "진폭 0.54배 · 10일 종가폭 1.7 ADR",
-   "10일선 +0.6 ADR · 20일선 +1.1 ADR",
-   "20일선 기울기 +28.77%"
+   "진폭 0.55배 · 10일 종가폭 1.5 ADR",
+   "10일선 +0.4 ADR · 20일선 +0.8 ADR",
+   "20일선 기울기 +27.23%"
   ],
   "fails": [
    "depth"
   ],
   "metrics": {
-   "baseBars": 17,
-   "baseWeeks": 3.4,
+   "baseBars": 18,
+   "baseWeeks": 3.6,
    "depthPct": 34,
    "priorMovePct": 466.2,
    "higherLows": 1,
-   "contraction": 0.54,
-   "closeRange10Adr": 1.7,
-   "surf10": 0.55,
-   "surf20": 1.13,
-   "slope20": 28.77,
+   "contraction": 0.55,
+   "closeRange10Adr": 1.5,
+   "surf10": 0.42,
+   "surf20": 0.85,
+   "slope20": 27.23,
    "baseLow": 189,
    "lastSwingLow": 189
   },
@@ -57,34 +57,34 @@
   "blocked": null,
   "shadowBook": null,
   "watch": true,
-  "score": 49
+  "score": 49.1
  },
  "site": {
   "rs": {
    "m1": {
-    "v": 3.374039800825114,
+    "v": 3.616486161804848,
     "pct": 99.95491433724075
    },
    "m3": {
-    "v": 2.510740977339346,
+    "v": 2.581325619986742,
     "pct": 99.95491433724075
    },
    "m6": {
-    "v": 2.288260693233077,
+    "v": 2.4585963612522894,
     "pct": 99.95491433724075
    }
   },
-  "ret1m": 344.99,
-  "ret3m": 243.27,
-  "ret6m": 225.06,
-  "marketCap": "0.91B",
+  "ret1m": 366.08,
+  "ret3m": 249.75,
+  "ret6m": 241.52,
+  "marketCap": "0.90B",
   "volx": 0.13,
-  "volSurgeWk": 0.33,
-  "high52": 88.98,
+  "volSurgeWk": 0.34,
+  "high52": 89.1,
   "newHigh52": false,
-  "adr": 12.19,
-  "div50": 103.58,
-  "div200": 192.52,
+  "adr": 11.71,
+  "div50": 97.95,
+  "div200": 190.08,
   "targetStatus": false,
   "saleCy": -94.25,
   "saleNy": -10.27,
@@ -127,14 +127,14 @@
    "m6": "2026-11-30"
   },
   "top2Streak": {
-   "m1": 19,
-   "m3": 19,
-   "m6": 19
+   "m1": 21,
+   "m3": 21,
+   "m6": 21
   }
  },
  "eye": null,
  "detail": {
-  "fetchedAt": "2026-12-26",
+  "fetchedAt": "2026-12-29",
   "nameKo": "솔 젤 테크놀로지스",
   "nameEn": "SOL GEL TECHNOLOGIES LTD",
   "financials": {
@@ -264,20 +264,20 @@
  "cnbc": [],
  "kis": {
   "ticker": "SLGL",
-  "fetchedAt": "2026-12-26",
+  "fetchedAt": "2026-12-29",
   "source": "한국투자증권 Open API",
-  "per": 48.77,
-  "pbr": 19.51,
+  "per": 48.87,
+  "pbr": 19.55,
   "eps": 5.23,
   "bps": 13.07,
   "shares": 3274000,
-  "marketCapM": 835,
+  "marketCapM": 837,
   "high52": 286.5499,
   "high52Date": "2026-12-01",
   "low52": 40.1,
   "low52Date": "2025-12-29",
-  "last": 254.98,
-  "prevClose": 258.01,
+  "last": 255.5,
+  "prevClose": 254.98,
   "nameKo": "솔 젤 테크놀로지스",
   "nameEn": "SOL GEL TECHNOLOGIES LTD",
   "listedOn": "2018-01-31",
@@ -287,7 +287,7 @@
  "estimates": {
   "ticker": "SLGL",
   "url": "https://finance.yahoo.com/quote/SLGL/analysis/",
-  "fetchedAt": "2026-12-26",
+  "fetchedAt": "2026-12-29",
   "source": "Yahoo Finance",
   "periods": [
    {
@@ -491,29 +491,19 @@
   }
  },
  "chart": {
-  "lastBar": "2026-12-24",
+  "lastBar": "2026-12-28",
   "numbers": {
-   "price": 254.98,
-   "ma20": 219.92,
-   "ma50": 125.25,
-   "ma150": 91.49,
-   "distMA50": 103.58,
+   "price": 255.32,
+   "ma20": 229.95,
+   "ma50": 128.98,
+   "ma150": 92.68,
+   "distMA50": 97.95,
    "periodHigh": 286.55,
-   "pullbackFromHigh": -11.02,
+   "pullbackFromHigh": -10.9,
    "volRatio20": 0.11,
-   "dryUpRatio": 0.31
+   "dryUpRatio": 0.19
   },
   "last10": [
-   {
-    "d": "2026-12-11",
-    "o": 202.54,
-    "h": 206.8,
-    "l": 198.81,
-    "c": 206,
-    "v": 38200,
-    "clsPos": 90,
-    "gapPct": 1.22
-   },
    {
     "d": "2026-12-14",
     "o": 205.5,
@@ -603,6 +593,16 @@
     "v": 27600,
     "clsPos": 40,
     "gapPct": -0.43
+   },
+   {
+    "d": "2026-12-28",
+    "o": 249.97,
+    "h": 260.8,
+    "l": 249.97,
+    "c": 255.32,
+    "v": 27003,
+    "clsPos": 49,
+    "gapPct": -1.96
    }
   ],
   "png3m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/SLGL-3m.png",
@@ -610,7 +610,7 @@
  },
  "market": {
   "verdict": "green",
-  "ko": "🟢 10일선이 20일선 위, 둘 다 오르는 중 (넘은 지 0일째) — 사도 되지만 골라서",
+  "ko": "🟢 10일선이 20일선 위, 둘 다 오르는 중 (넘은 지 1일째) — 사도 되지만 골라서",
   "finraKo": "🟢 빚내서 산 주식(마진부채)이 1년 전보다 +12.1% — 정상 범위",
   "finraLevel": "normal"
  },

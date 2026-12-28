@@ -1,0 +1,727 @@
+{
+ "ticker": "CHTR",
+ "date": "2026-12-29",
+ "session": "2026-12-28",
+ "source": "watch",
+ "plan": {
+  "ticker": "CHTR",
+  "name": "차터 커뮤니케이션스",
+  "sector": "Communication Services",
+  "industry": "Telecom Services",
+  "grade": "A",
+  "state": "pre",
+  "asOf": "2026-12-28",
+  "price": 185.51,
+  "pivot": 186.62,
+  "pivotDate": "2026-12-18",
+  "stop": 177.62,
+  "riskPerSharePct": 4.82,
+  "weightPct": 10.4,
+  "weightCapped": false,
+  "distToPivotPct": -0.59,
+  "distToPivotAdr": -0.12,
+  "extensionAdr": 0.87,
+  "chase": false,
+  "adrPct": 4.85,
+  "ma10": 177.72,
+  "dollarVol20M": 534.4,
+  "liquid": true,
+  "reasons": [
+   "선행 상승 +85%",
+   "베이스 2.6주",
+   "깊이 10.7%",
+   "저점 상승 1회",
+   "진폭 0.77배 · 10일 종가폭 1.5 ADR",
+   "10일선 +0.9 ADR · 20일선 +1.7 ADR",
+   "20일선 기울기 +6.46%"
+  ],
+  "fails": [],
+  "metrics": {
+   "baseBars": 13,
+   "baseWeeks": 2.6,
+   "depthPct": 10.7,
+   "priorMovePct": 84.6,
+   "higherLows": 1,
+   "contraction": 0.77,
+   "closeRange10Adr": 1.5,
+   "surf10": 0.87,
+   "surf20": 1.73,
+   "slope20": 6.46,
+   "baseLow": 166.67,
+   "lastSwingLow": 167.57
+  },
+  "catalyst": null,
+  "earnings": null,
+  "blocked": null,
+  "shadowBook": null,
+  "watch": true,
+  "score": 69.4
+ },
+ "site": {
+  "rs": {
+   "m1": {
+    "v": 0.16128893578419035,
+    "pct": 95.71686203787195
+   },
+   "m3": {
+    "v": 0.749500080943783,
+    "pct": 99.6844003606853
+   },
+   "m6": {
+    "v": 0.4325728817126337,
+    "pct": 94.54463480613165
+   }
+  },
+  "ret1m": 20.56,
+  "ret3m": 66.57,
+  "ret6m": 38.92,
+  "marketCap": "21.11B",
+  "volx": 0.54,
+  "volSurgeWk": 0.64,
+  "high52": 73,
+  "newHigh52": false,
+  "adr": 4.85,
+  "div50": 30.87,
+  "div200": 22.27,
+  "targetStatus": false,
+  "saleCy": 6.78,
+  "saleNy": 10.39,
+  "epsCy": -67.19,
+  "epsNy": 285.61,
+  "cyTrend": -40.99,
+  "nyTrend": -7.48,
+  "est": {
+   "cyCur": 11.88174,
+   "cy30": 20.13614,
+   "nyCur": 45.81694,
+   "ny30": 49.52287
+  },
+  "fs": {
+   "sale": [
+    -1.74,
+    -1,
+    -2.33
+   ],
+   "ni": [
+    -0.69,
+    -4.44,
+    -9.14
+   ],
+   "opm": [
+    22.65,
+    23.59,
+    23.98
+   ],
+   "updated": "2026-09-09 07:17:00"
+  },
+  "qualifiedBy": [
+   "3mo"
+  ],
+  "top2Since": {
+   "m1": null,
+   "m3": "2026-12-14",
+   "m6": null
+  },
+  "top2Streak": {
+   "m1": 0,
+   "m3": 11,
+   "m6": 0
+  }
+ },
+ "eye": null,
+ "detail": {
+  "fetchedAt": "2026-12-28",
+  "nameKo": "차터 커뮤니케이션스",
+  "nameEn": "CHARTER COMMUNICATIONS INC",
+  "financials": {
+   "profitLabel": "영업이익",
+   "marginLabel": "영업이익률",
+   "unit": "USD",
+   "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001091667&type=10-Q",
+   "quarters": [
+    {
+     "periodEnd": "2026-09-30",
+     "derived": false,
+     "revenue": 14922000000,
+     "profit": -3526000000,
+     "netIncome": -2397000000,
+     "margin": -23.6,
+     "yoy": {
+      "revenue": 9.1,
+      "profit": -212.6,
+      "netIncome": -310.8,
+      "priorEnd": "2025-09-30"
+     }
+    },
+    {
+     "periodEnd": "2026-06-30",
+     "derived": false,
+     "revenue": 13526000000,
+     "profit": 3063000000,
+     "netIncome": 1292000000,
+     "margin": 22.6,
+     "yoy": {
+      "revenue": -1.7,
+      "profit": -6.6,
+      "netIncome": -0.7,
+      "priorEnd": "2025-06-30"
+     }
+    },
+    {
+     "periodEnd": "2026-03-31",
+     "derived": false,
+     "revenue": 13597000000,
+     "profit": 3208000000,
+     "netIncome": 1163000000,
+     "margin": 23.6,
+     "yoy": {
+      "revenue": -1,
+      "profit": -0.9,
+      "netIncome": -4.4,
+      "priorEnd": "2025-03-31"
+     }
+    },
+    {
+     "periodEnd": "2025-12-31",
+     "derived": true,
+     "revenue": 13601000000,
+     "profit": 3261000000,
+     "netIncome": 1332000000,
+     "margin": 24,
+     "yoy": {
+      "revenue": -2.3,
+      "profit": -3.8,
+      "netIncome": -9.1,
+      "priorEnd": "2024-12-31"
+     }
+    }
+   ]
+  },
+  "news": {
+   "items": [
+    {
+     "title": "Charter Communications Targets $2 Billion in Cuts to Revive Internet Growth",
+     "url": "https://www.nasdaq.com/articles/charter-communications-targets-2-billion-cuts-revive-internet-growth",
+     "date": "2026-12-08",
+     "publisher": "MarketBeat"
+    },
+    {
+     "title": "Charter Communications: 3 Key Takeaways for Long-Term Investors",
+     "url": "https://www.nasdaq.com/articles/charter-communications-3-key-takeaways-long-term-investors",
+     "date": "2026-11-12",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "Charter (CHTR) Q3 2026 Earnings Call Transcript",
+     "url": "https://www.nasdaq.com/articles/charter-chtr-q3-2026-earnings-call-transcript",
+     "date": "2026-11-06",
+     "publisher": "The Motley Fool"
+    }
+   ]
+  },
+  "filings": [
+   {
+    "form": "8-K",
+    "filingDate": "2026-11-06",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1091667/000109166726000072/chtr-20261106.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-10-27",
+    "itemsKo": [
+     "임원 변동",
+     "Reg FD 공시",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1091667/000109166726000064/chtr-20261026.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-10-19",
+    "itemsKo": [
+     "Reg FD 공시",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1091667/000109166726000060/chtr-20261019.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-10-13",
+    "itemsKo": [
+     "임원 변동",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1091667/000114036126039336/ef20083641_8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-09-15",
+    "itemsKo": [
+     "Reg FD 공시",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1091667/000109166726000055/chtr-20260915.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-08-31",
+    "itemsKo": [
+     "임원 변동",
+     "Reg FD 공시",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1091667/000114036126035084/ef20081340_8k.htm"
+   }
+  ],
+  "krReports": {
+   "total": 0,
+   "reports": []
+  }
+ },
+ "detailNote": null,
+ "reportPdfs": [],
+ "cnbc": [
+  {
+   "title": "Lakers accuse Charter of possible ‘theft’ in TV deal spat: Read letter",
+   "url": "https://www.cnbc.com/2026/12/15/read-the-lakers-response-to-the-threat-to-cancel-their-tv-contract.html",
+   "date": "2026-12-15",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Read the email threatening to end the Lakers' TV deal",
+   "url": "https://www.cnbc.com/2026/12/14/read-the-email-threatening-to-end-the-lakers-tv-deal.html",
+   "date": "2026-12-14",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Goldman Sachs' Communacopia: AI blowback, broadband and Disney's free tier",
+   "url": "https://www.cnbc.com/2026/09/09/goldman-sachs-communcacopia-technology-conference-ai.html",
+   "date": "2026-09-09",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Watch CNBC's full interview with Charter CEO Chris Winfrey",
+   "url": "https://www.cnbc.com/video/2026/09/09/watch-cnbcs-full-interview-with-charter-ceo-chris-winfrey.html",
+   "date": "2026-09-09",
+   "publisher": "CNBC",
+   "kind": "video"
+  },
+  {
+   "title": "Charter CEO: We're now the leading internet and video provider in the country",
+   "url": "https://www.cnbc.com/video/2026/09/09/charter-ceo-were-now-the-leading-internet-and-video-provider-in-the-country.html",
+   "date": "2026-09-09",
+   "publisher": "CNBC",
+   "kind": "video"
+  }
+ ],
+ "kis": {
+  "ticker": "CHTR",
+  "fetchedAt": "2026-12-29",
+  "source": "한국투자증권 Open API",
+  "per": 19.16,
+  "pbr": 2.17,
+  "eps": 9.66,
+  "bps": 85.17,
+  "shares": 114454000,
+  "marketCapM": 21174,
+  "high52": 254.11,
+  "high52Date": "2026-04-23",
+  "low52": 101.11,
+  "low52Date": "2026-10-26",
+  "last": 185,
+  "prevClose": 184.47,
+  "nameKo": "차터 커뮤니케이션스",
+  "nameEn": "CHARTER COMMUNICATIONS INC",
+  "listedOn": null,
+  "exchange": "나스닥",
+  "listedShares": 114454000
+ },
+ "estimates": {
+  "ticker": "CHTR",
+  "url": "https://finance.yahoo.com/quote/CHTR/analysis/",
+  "fetchedAt": "2026-12-29",
+  "source": "Yahoo Finance",
+  "periods": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "eps": 11.33,
+    "epsLow": 7.09,
+    "epsHigh": 15.25,
+    "epsYearAgo": 10.34,
+    "epsAnalysts": 9,
+    "epsGrowth": 9.6,
+    "epsCur": "USD",
+    "rev": 16444588880,
+    "revAnalysts": 10,
+    "revYearAgo": 13601000000,
+    "revGrowth": 20.9,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "eps": 12.67,
+    "epsLow": 9.97,
+    "epsHigh": 16.75,
+    "epsYearAgo": 9.17,
+    "epsAnalysts": 4,
+    "epsGrowth": 38.1,
+    "epsCur": "USD",
+    "rev": 16266134000,
+    "revAnalysts": 5,
+    "revYearAgo": 13597000000,
+    "revGrowth": 19.6,
+    "revCur": "USD"
+   },
+   {
+    "period": "0y",
+    "endDate": "2026-12-31",
+    "eps": 11.88,
+    "epsLow": 7.06,
+    "epsHigh": 15.04,
+    "epsYearAgo": 36.21,
+    "epsAnalysts": 10,
+    "epsGrowth": -67.2,
+    "epsCur": "USD",
+    "rev": 58485097350,
+    "revAnalysts": 11,
+    "revYearAgo": 54774000000,
+    "revGrowth": 6.8,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1y",
+    "endDate": "2027-12-31",
+    "eps": 45.82,
+    "epsLow": 27.78,
+    "epsHigh": 71.47,
+    "epsYearAgo": 11.88,
+    "epsAnalysts": 11,
+    "epsGrowth": 285.6,
+    "epsCur": "USD",
+    "rev": 64563075750,
+    "revAnalysts": 18,
+    "revYearAgo": 58485097350,
+    "revGrowth": 10.4,
+    "revCur": "USD"
+   }
+  ],
+  "changes": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "cur": "USD",
+    "now": 11.33,
+    "d7": 8.1,
+    "d30": 4.8,
+    "d90": -3.3,
+    "ago90": 11.72,
+    "up7": 0,
+    "up30": 0,
+    "down7": 0,
+    "down30": 0
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "cur": "USD",
+    "now": 12.67,
+    "d7": 10.2,
+    "d30": 10.2,
+    "d90": 17.6,
+    "ago90": 10.77,
+    "up7": 0,
+    "up30": 0,
+    "down7": 0,
+    "down30": 0
+   },
+   {
+    "period": "0y",
+    "endDate": "2026-12-31",
+    "cur": "USD",
+    "now": 11.88,
+    "d7": -33.9,
+    "d30": -41,
+    "d90": -71.5,
+    "ago90": 41.67,
+    "up7": 0,
+    "up30": 1,
+    "down7": 0,
+    "down30": 2
+   },
+   {
+    "period": "+1y",
+    "endDate": "2027-12-31",
+    "cur": "USD",
+    "now": 45.82,
+    "d7": -3,
+    "d30": -7.5,
+    "d90": 9.1,
+    "ago90": 42.01,
+    "up7": 0,
+    "up30": 1,
+    "down7": 0,
+    "down30": 1
+   }
+  ],
+  "surprises": [
+   {
+    "quarter": "2026-09-30",
+    "actual": -20.5,
+    "estimate": 8.5,
+    "surprisePct": -341.2,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-06-30",
+    "actual": 10.66,
+    "estimate": 10.06,
+    "surprisePct": 5.9,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-03-31",
+    "actual": 9.17,
+    "estimate": 10.08,
+    "surprisePct": -9.1,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2025-12-31",
+    "actual": 10.34,
+    "estimate": 9.93,
+    "surprisePct": 4.1,
+    "cur": "USD"
+   }
+  ],
+  "beats": 2,
+  "ratings": {
+   "upgrades": 0,
+   "downgrades": 0,
+   "initiations": 0,
+   "ptRaised": 4,
+   "ptLowered": 3,
+   "total": 7,
+   "recent": [
+    {
+     "date": "2026-12-21",
+     "firm": "Citigroup",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Raises",
+     "pt": 212,
+     "ptPrior": 150
+    },
+    {
+     "date": "2026-12-03",
+     "firm": "Wells Fargo",
+     "action": "main",
+     "from": "Underweight",
+     "to": "Underweight",
+     "ptAction": "Raises",
+     "pt": 107,
+     "ptPrior": 103
+    },
+    {
+     "date": "2026-11-10",
+     "firm": "Citigroup",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Raises",
+     "pt": 150,
+     "ptPrior": 140
+    },
+    {
+     "date": "2026-11-09",
+     "firm": "TD Cowen",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Lowers",
+     "pt": 345,
+     "ptPrior": 372
+    },
+    {
+     "date": "2026-11-09",
+     "firm": "Wells Fargo",
+     "action": "main",
+     "from": "Underweight",
+     "to": "Underweight",
+     "ptAction": "Raises",
+     "pt": 103,
+     "ptPrior": 101
+    },
+    {
+     "date": "2026-11-09",
+     "firm": "StoneX",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Lowers",
+     "pt": 200,
+     "ptPrior": 380
+    },
+    {
+     "date": "2026-11-03",
+     "firm": "Citigroup",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Lowers",
+     "pt": 140,
+     "ptPrior": 180
+    }
+   ]
+  },
+  "nextEarnings": {
+   "date": "2027-01-29",
+   "upcoming": true,
+   "estimated": false
+  }
+ },
+ "chart": {
+  "lastBar": "2026-12-28",
+  "numbers": {
+   "price": 185.51,
+   "ma20": 169.93,
+   "ma50": 141.75,
+   "ma150": 137.39,
+   "distMA50": 30.87,
+   "periodHigh": 437.06,
+   "pullbackFromHigh": -57.56,
+   "volRatio20": 0.49,
+   "dryUpRatio": 0.55
+  },
+  "last10": [
+   {
+    "d": "2026-12-14",
+    "o": 178.03,
+    "h": 179,
+    "l": 174.11,
+    "c": 174.55,
+    "v": 1842300,
+    "clsPos": 9,
+    "gapPct": 1.29
+   },
+   {
+    "d": "2026-12-15",
+    "o": 175.57,
+    "h": 177.74,
+    "l": 172,
+    "c": 173.47,
+    "v": 1739300,
+    "clsPos": 26,
+    "gapPct": 0.58
+   },
+   {
+    "d": "2026-12-16",
+    "o": 171.04,
+    "h": 174.4,
+    "l": 169.97,
+    "c": 172.35,
+    "v": 2854600,
+    "clsPos": 54,
+    "gapPct": -1.4
+   },
+   {
+    "d": "2026-12-17",
+    "o": 171.76,
+    "h": 175.9,
+    "l": 167.57,
+    "c": 173.14,
+    "v": 2564300,
+    "clsPos": 67,
+    "gapPct": -0.34
+   },
+   {
+    "d": "2026-12-18",
+    "o": 174.86,
+    "h": 186.62,
+    "l": 173.39,
+    "c": 183.91,
+    "v": 5053900,
+    "clsPos": 80,
+    "gapPct": 0.99
+   },
+   {
+    "d": "2026-12-21",
+    "o": 185.52,
+    "h": 186.2,
+    "l": 174.86,
+    "c": 174.92,
+    "v": 3219300,
+    "clsPos": 1,
+    "gapPct": 0.88
+   },
+   {
+    "d": "2026-12-22",
+    "o": 175.38,
+    "h": 178.45,
+    "l": 171.46,
+    "c": 175.69,
+    "v": 1537500,
+    "clsPos": 61,
+    "gapPct": 0.26
+   },
+   {
+    "d": "2026-12-23",
+    "o": 176.63,
+    "h": 179.29,
+    "l": 174.22,
+    "c": 179.18,
+    "v": 1487800,
+    "clsPos": 98,
+    "gapPct": 0.54
+   },
+   {
+    "d": "2026-12-24",
+    "o": 179.66,
+    "h": 185.66,
+    "l": 179.64,
+    "c": 184.47,
+    "v": 965600,
+    "clsPos": 80,
+    "gapPct": 0.27
+   },
+   {
+    "d": "2026-12-28",
+    "o": 185.38,
+    "h": 186.59,
+    "l": 183.06,
+    "c": 185.51,
+    "v": 1557626,
+    "clsPos": 69,
+    "gapPct": 0.49
+   }
+  ],
+  "png3m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/CHTR-3m.png",
+  "png6m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/CHTR-6m.png"
+ },
+ "market": {
+  "verdict": "green",
+  "ko": "🟢 10일선이 20일선 위, 둘 다 오르는 중 (넘은 지 1일째) — 사도 되지만 골라서",
+  "finraKo": "🟢 빚내서 산 주식(마진부채)이 1년 전보다 +12.1% — 정상 범위",
+  "finraLevel": "normal"
+ },
+ "nDeep": {
+  "nVerdict": "부분 충족",
+  "headline": "Cox 인수가 매출 9.1% 증가를 만들었지만, 같은 범위로 보면 매출·이익 모두 줄었다",
+  "researchedOn": "2026-11-11"
+ }
+}

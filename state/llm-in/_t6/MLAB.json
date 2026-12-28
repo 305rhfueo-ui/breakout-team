@@ -1,0 +1,621 @@
+{
+ "ticker": "MLAB",
+ "date": "2026-12-29",
+ "session": "2026-12-28",
+ "source": "list",
+ "plan": {
+  "ticker": "MLAB",
+  "name": "메사 래브러토리스",
+  "sector": "Technology",
+  "industry": "Scientific & Technical Instruments",
+  "price": 151.3699951171875,
+  "grade": "—",
+  "state": "none",
+  "pivot": null,
+  "stop": null,
+  "distToPivotPct": null,
+  "distToPivotAdr": null,
+  "riskPerSharePct": null,
+  "adrPct": 3.64,
+  "extensionAdr": 0.01,
+  "breakDate": null,
+  "metrics": null,
+  "reasons": [
+   "쉬는 구간 없음"
+  ],
+  "earnings": null
+ },
+ "site": {
+  "rs": {
+   "m1": {
+    "v": 0.06257119035456848,
+    "pct": 88.32281334535618
+   },
+   "m3": {
+    "v": 0.25584926713486006,
+    "pct": 82.46167718665464
+   },
+   "m6": {
+    "v": 0.7042499616117724,
+    "pct": 98.06131650135256
+   }
+  },
+  "ret1m": 10.69,
+  "ret3m": 17.21,
+  "ret6m": 66.08,
+  "marketCap": "0.85B",
+  "volx": 0.59,
+  "volSurgeWk": 0.7,
+  "high52": 96.49,
+  "newHigh52": false,
+  "adr": 3.64,
+  "div50": 10.43,
+  "div200": 32.71,
+  "targetStatus": false,
+  "saleCy": 1.35,
+  "saleNy": 4.24,
+  "epsCy": 38.06,
+  "epsNy": 5.64,
+  "cyTrend": 0,
+  "nyTrend": 0,
+  "est": {
+   "cyCur": 11.52,
+   "cy30": 11.52,
+   "nyCur": 12.17,
+   "ny30": 12.17
+  },
+  "fs": {
+   "sale": [
+    1,
+    2.56,
+    3.64
+   ],
+   "ni": [
+    -40.32,
+    "적자축소",
+    "흑자전환"
+   ],
+   "opm": [
+    11.69,
+    4.31,
+    12.25
+   ],
+   "updated": "2026-09-09 06:51:23"
+  },
+  "qualifiedBy": [],
+  "top2Since": {
+   "m1": null,
+   "m3": null,
+   "m6": "2026-12-28"
+  },
+  "top2Streak": {
+   "m1": 0,
+   "m3": 0,
+   "m6": 1
+  }
+ },
+ "eye": null,
+ "detail": {
+  "fetchedAt": "2026-12-29",
+  "nameKo": "메사 래브러토리스",
+  "nameEn": "MESA LABORATORIES INC",
+  "financials": {
+   "profitLabel": "영업이익",
+   "marginLabel": "영업이익률",
+   "unit": "USD",
+   "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000724004&type=10-Q",
+   "quarters": [
+    {
+     "periodEnd": "2026-09-30",
+     "derived": false,
+     "revenue": 62336000,
+     "profit": 8388000,
+     "netIncome": 4341000,
+     "margin": 13.5,
+     "yoy": {
+      "revenue": 2.6,
+      "profit": 77.6,
+      "netIncome": 75.3,
+      "priorEnd": "2025-09-30"
+     }
+    },
+    {
+     "periodEnd": "2026-06-30",
+     "derived": false,
+     "revenue": 60138000,
+     "profit": 7031000,
+     "netIncome": 2830000,
+     "margin": 11.7,
+     "yoy": {
+      "revenue": 1,
+      "profit": 129.5,
+      "netIncome": -40.3,
+      "priorEnd": "2025-06-30"
+     }
+    },
+    {
+     "periodEnd": "2026-03-31",
+     "derived": true,
+     "revenue": 63724000,
+     "profit": 2748000,
+     "netIncome": -4136000,
+     "margin": 4.3,
+     "yoy": {
+      "revenue": 2.6,
+      "profit": 87.1,
+      "netIncome": 41.9,
+      "priorEnd": "2025-03-31"
+     }
+    },
+    {
+     "periodEnd": "2025-12-31",
+     "derived": false,
+     "revenue": 65126000,
+     "profit": 7975000,
+     "netIncome": 3630000,
+     "margin": 12.2,
+     "yoy": {
+      "revenue": 3.6,
+      "profit": 38,
+      "netIncome": 316.6,
+      "priorEnd": "2024-12-31"
+     }
+    }
+   ]
+  },
+  "news": {
+   "items": [
+    {
+     "title": "Ex-Div Reminder for Mesa Laboratories (MLAB)",
+     "url": "https://www.nasdaq.com/articles/ex-div-reminder-mesa-laboratories-mlab",
+     "date": "2026-11-27",
+     "publisher": "BNK Invest"
+    },
+    {
+     "title": "Mesa Laboratories Consensus Price Target Increased by 20% to $153.00",
+     "url": "https://www.nasdaq.com/articles/mesa-laboratories-consensus-price-target-increased-20-15300",
+     "date": "2026-11-24",
+     "publisher": "Fintel"
+    },
+    {
+     "title": "Mesa Laboratories, Inc. Reports Second Quarter Fiscal Year 2027 Results and Issues Full-Year Guidance",
+     "url": "https://www.nasdaq.com/articles/mesa-laboratories-inc-reports-second-quarter-fiscal-year-2027-results-and-issues-full-year",
+     "date": "2026-11-10",
+     "publisher": "Fintel"
+    },
+    {
+     "title": "Mesa Labs (MLAB) Q2 2027 Earnings Call Transcript",
+     "url": "https://www.nasdaq.com/articles/mesa-labs-mlab-q2-2027-earnings-call-transcript",
+     "date": "2026-11-10",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "What Mesa Laboratories (MLAB) Said on Its Q2 Earnings Call",
+     "url": "https://www.nasdaq.com/articles/what-mesa-laboratories-mlab-said-its-q2-earnings-call",
+     "date": "2026-11-10",
+     "publisher": "MarketBeat"
+    },
+    {
+     "title": "Mesa Laboratories To Cut 40 Jobs, Plan $9.3 Mln Cost Savings",
+     "url": "https://www.nasdaq.com/articles/mesa-laboratories-cut-40-jobs-plan-93-mln-cost-savings",
+     "date": "2026-10-13",
+     "publisher": "RTTNews"
+    },
+    {
+     "title": "MLAB Ex-Dividend Reminder - 8/31/26",
+     "url": "https://www.nasdaq.com/articles/mlab-ex-dividend-reminder-8-31-26",
+     "date": "2026-08-27",
+     "publisher": "BNK Invest"
+    },
+    {
+     "title": "Mesa Laboratories (MLAB) Q1 2027 Earnings Call Transcript",
+     "url": "https://www.nasdaq.com/articles/mesa-laboratories-mlab-q1-2027-earnings-call-transcript",
+     "date": "2026-08-17",
+     "publisher": "The Motley Fool"
+    }
+   ]
+  },
+  "filings": [
+   {
+    "form": "8-K",
+    "filingDate": "2026-11-09",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/724004/000143774926035915/mlab20261106_8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-10-13",
+    "itemsKo": [
+     "2.05",
+     "Reg FD 공시",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/724004/000143774926032499/mlab20261013_8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-09-08",
+    "itemsKo": [
+     "주주총회 표결"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/724004/000143774926029813/mlab20260901_8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-08-10",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/724004/000143774926026769/mlab20260807_8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-07-30",
+    "itemsKo": [
+     "5.05",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/724004/000072400426000082/mlab20260729_8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-06-15",
+    "itemsKo": [
+     "임원 변동",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/724004/000072400426000056/mlab20260615_8k.htm"
+   }
+  ],
+  "krReports": {
+   "total": 0,
+   "reports": []
+  }
+ },
+ "detailNote": null,
+ "reportPdfs": [],
+ "cnbc": [],
+ "kis": {
+  "ticker": "MLAB",
+  "fetchedAt": "2026-12-29",
+  "source": "한국투자증권 Open API",
+  "per": 132.49,
+  "pbr": 4.4,
+  "eps": 1.15,
+  "bps": 34.66,
+  "shares": 5620520,
+  "marketCapM": 857,
+  "high52": 156.87,
+  "high52Date": "2026-12-21",
+  "low52": 70.784,
+  "low52Date": "2026-03-10",
+  "last": 152.56,
+  "prevClose": 150.69,
+  "nameKo": "메사 래브러토리스",
+  "nameEn": "MESA LABORATORIES INC",
+  "listedOn": null,
+  "exchange": "나스닥",
+  "listedShares": 5620520
+ },
+ "estimates": {
+  "ticker": "MLAB",
+  "url": "https://finance.yahoo.com/quote/MLAB/analysis/",
+  "fetchedAt": "2026-12-29",
+  "source": "Yahoo Finance",
+  "periods": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "eps": 3.01,
+    "epsLow": 3.01,
+    "epsHigh": 3.01,
+    "epsYearAgo": 1.76,
+    "epsAnalysts": 1,
+    "epsGrowth": 70.7,
+    "epsCur": "USD",
+    "rev": 65166670,
+    "revAnalysts": 3,
+    "revYearAgo": 65126000,
+    "revGrowth": 0.1,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "eps": 2.82,
+    "epsLow": 2.82,
+    "epsHigh": 2.82,
+    "epsYearAgo": 1.83,
+    "epsAnalysts": 1,
+    "epsGrowth": 54.3,
+    "epsCur": "USD",
+    "rev": 64866670,
+    "revAnalysts": 3,
+    "revYearAgo": 63724000,
+    "revGrowth": 1.8,
+    "revCur": "USD"
+   },
+   {
+    "period": "0y",
+    "endDate": "2027-03-31",
+    "eps": 11.52,
+    "epsLow": 11.52,
+    "epsHigh": 11.52,
+    "epsYearAgo": 8.34,
+    "epsAnalysts": 1,
+    "epsGrowth": 38.1,
+    "epsCur": "USD",
+    "rev": 252500000,
+    "revAnalysts": 3,
+    "revYearAgo": 249130000,
+    "revGrowth": 1.4,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1y",
+    "endDate": "2028-03-31",
+    "eps": 12.17,
+    "epsLow": 12.17,
+    "epsHigh": 12.17,
+    "epsYearAgo": 11.52,
+    "epsAnalysts": 1,
+    "epsGrowth": 5.6,
+    "epsCur": "USD",
+    "rev": 263200000,
+    "revAnalysts": 3,
+    "revYearAgo": 252500000,
+    "revGrowth": 4.2,
+    "revCur": "USD"
+   }
+  ],
+  "changes": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "cur": "USD",
+    "now": 3.01,
+    "d7": 0,
+    "d30": 0,
+    "d90": 11.1,
+    "ago90": 2.71,
+    "up7": 0,
+    "up30": 0,
+    "down7": 1,
+    "down30": 1
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "cur": "USD",
+    "now": 2.82,
+    "d7": 0,
+    "d30": 0,
+    "d90": 20.5,
+    "ago90": 2.34,
+    "up7": 0,
+    "up30": 0,
+    "down7": 1,
+    "down30": 1
+   },
+   {
+    "period": "0y",
+    "endDate": "2027-03-31",
+    "cur": "USD",
+    "now": 11.52,
+    "d7": 0,
+    "d30": 0,
+    "d90": 15.8,
+    "ago90": 9.95,
+    "up7": 0,
+    "up30": 0,
+    "down7": 1,
+    "down30": 1
+   },
+   {
+    "period": "+1y",
+    "endDate": "2028-03-31",
+    "cur": "USD",
+    "now": 12.17,
+    "d7": 0,
+    "d30": 0,
+    "d90": 18.5,
+    "ago90": 10.27,
+    "up7": 0,
+    "up30": 0,
+    "down7": 1,
+    "down30": 1
+   }
+  ],
+  "surprises": [
+   {
+    "quarter": "2026-09-30",
+    "actual": 1.71,
+    "estimate": 2.24,
+    "surprisePct": -23.5,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-06-30",
+    "actual": 1.3,
+    "estimate": 2.55,
+    "surprisePct": -49.1,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-03-31",
+    "actual": 1.83,
+    "estimate": 1.39,
+    "surprisePct": 31.5,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2025-12-31",
+    "actual": 1.76,
+    "estimate": 1.47,
+    "surprisePct": 19.9,
+    "cur": "USD"
+   }
+  ],
+  "beats": 2,
+  "ratings": {
+   "upgrades": 0,
+   "downgrades": 0,
+   "initiations": 0,
+   "ptRaised": 1,
+   "ptLowered": 0,
+   "total": 1,
+   "recent": [
+    {
+     "date": "2026-11-10",
+     "firm": "Jefferies",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Raises",
+     "pt": 150,
+     "ptPrior": 125
+    }
+   ]
+  },
+  "nextEarnings": {
+   "date": "2027-02-03",
+   "upcoming": true,
+   "estimated": true
+  }
+ },
+ "chart": {
+  "lastBar": "2026-12-28",
+  "numbers": {
+   "price": 151.37,
+   "ma20": 147.13,
+   "ma50": 137.17,
+   "ma150": 120.62,
+   "distMA50": 10.35,
+   "periodHigh": 156.87,
+   "pullbackFromHigh": -3.51,
+   "volRatio20": 0.58,
+   "dryUpRatio": 0.69
+  },
+  "last10": [
+   {
+    "d": "2026-12-14",
+    "o": 151.11,
+    "h": 155.11,
+    "l": 147.84,
+    "c": 150.52,
+    "v": 213300,
+    "clsPos": 37,
+    "gapPct": 0.19
+   },
+   {
+    "d": "2026-12-15",
+    "o": 151.83,
+    "h": 152.85,
+    "l": 145.09,
+    "c": 145.95,
+    "v": 134100,
+    "clsPos": 11,
+    "gapPct": 0.87
+   },
+   {
+    "d": "2026-12-16",
+    "o": 147.78,
+    "h": 152.77,
+    "l": 146.6,
+    "c": 151.52,
+    "v": 96700,
+    "clsPos": 80,
+    "gapPct": 1.25
+   },
+   {
+    "d": "2026-12-17",
+    "o": 153.6,
+    "h": 155.7,
+    "l": 151.08,
+    "c": 154,
+    "v": 100500,
+    "clsPos": 63,
+    "gapPct": 1.37
+   },
+   {
+    "d": "2026-12-18",
+    "o": 153.61,
+    "h": 155.47,
+    "l": 151.8,
+    "c": 152.31,
+    "v": 130500,
+    "clsPos": 14,
+    "gapPct": -0.25
+   },
+   {
+    "d": "2026-12-21",
+    "o": 153.36,
+    "h": 156.87,
+    "l": 151.91,
+    "c": 154.45,
+    "v": 88000,
+    "clsPos": 51,
+    "gapPct": 0.69
+   },
+   {
+    "d": "2026-12-22",
+    "o": 153.02,
+    "h": 154.6,
+    "l": 152.11,
+    "c": 152.94,
+    "v": 60100,
+    "clsPos": 33,
+    "gapPct": -0.93
+   },
+   {
+    "d": "2026-12-23",
+    "o": 153.39,
+    "h": 154.8,
+    "l": 149.05,
+    "c": 149.55,
+    "v": 107600,
+    "clsPos": 9,
+    "gapPct": 0.29
+   },
+   {
+    "d": "2026-12-24",
+    "o": 151.26,
+    "h": 151.26,
+    "l": 149.76,
+    "c": 150.69,
+    "v": 44300,
+    "clsPos": 62,
+    "gapPct": 1.14
+   },
+   {
+    "d": "2026-12-28",
+    "o": 150.96,
+    "h": 151.7,
+    "l": 148.8,
+    "c": 151.37,
+    "v": 60240,
+    "clsPos": 89,
+    "gapPct": 0.18
+   }
+  ],
+  "png3m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/MLAB-3m.png",
+  "png6m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/MLAB-6m.png"
+ },
+ "market": {
+  "verdict": "green",
+  "ko": "🟢 10일선이 20일선 위, 둘 다 오르는 중 (넘은 지 1일째) — 사도 되지만 골라서",
+  "finraKo": "🟢 빚내서 산 주식(마진부채)이 1년 전보다 +12.1% — 정상 범위",
+  "finraLevel": "normal"
+ },
+ "nDeep": null
+}

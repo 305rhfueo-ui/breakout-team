@@ -1,7 +1,7 @@
 {
  "ticker": "OKTA",
- "date": "2026-12-26",
- "session": "2026-12-24",
+ "date": "2026-12-29",
+ "session": "2026-12-28",
  "source": "watch",
  "plan": {
   "ticker": "OKTA",
@@ -10,43 +10,43 @@
   "industry": "Software - Infrastructure",
   "grade": "A",
   "state": "pre",
-  "asOf": "2026-12-24",
-  "price": 230.47,
+  "asOf": "2026-12-28",
+  "price": 230.97,
   "pivot": 244.99,
   "pivotDate": "2026-12-03",
-  "stop": 229.92,
-  "riskPerSharePct": 6.15,
-  "weightPct": 8.1,
+  "stop": 230.14,
+  "riskPerSharePct": 6.06,
+  "weightPct": 8.2,
   "weightCapped": false,
-  "distToPivotPct": -5.93,
-  "distToPivotAdr": -0.91,
-  "extensionAdr": 0.99,
+  "distToPivotPct": -5.72,
+  "distToPivotAdr": -0.89,
+  "extensionAdr": 0.79,
   "chase": false,
-  "adrPct": 6.54,
-  "ma10": 215.63,
-  "dollarVol20M": 816.4,
+  "adrPct": 6.43,
+  "ma10": 219.18,
+  "dollarVol20M": 815.8,
   "liquid": true,
   "reasons": [
    "선행 상승 +49%",
-   "베이스 3.2주",
+   "베이스 3.4주",
    "깊이 22.4%",
    "저점 상승 1회",
-   "진폭 0.56배 · 10일 종가폭 2.4 ADR",
-   "10일선 +1 ADR · 20일선 +1 ADR",
-   "20일선 기울기 +3.15%"
+   "진폭 0.55배 · 10일 종가폭 2.3 ADR",
+   "10일선 +0.8 ADR · 20일선 +1 ADR",
+   "20일선 기울기 +3.29%"
   ],
   "fails": [],
   "metrics": {
-   "baseBars": 16,
-   "baseWeeks": 3.2,
+   "baseBars": 17,
+   "baseWeeks": 3.4,
    "depthPct": 22.4,
    "priorMovePct": 49.2,
    "higherLows": 1,
-   "contraction": 0.56,
-   "closeRange10Adr": 2.4,
-   "surf10": 0.99,
-   "surf20": 1.05,
-   "slope20": 3.15,
+   "contraction": 0.55,
+   "closeRange10Adr": 2.3,
+   "surf10": 0.79,
+   "surf20": 1.02,
+   "slope20": 3.29,
    "baseLow": 190,
    "lastSwingLow": 191.36
   },
@@ -55,22 +55,23 @@
   "blocked": null,
   "shadowBook": null,
   "watch": true,
-  "score": 64.1
+  "score": 64.3
  },
  "site": null,
  "eye": {
-  "score": 9,
+  "score": 10,
   "reasons": [
-   "최근 2주 가격 흔들림이 그 전 2주의 0.56배로 줄었다",
-   "최근 1주 거래량이 한 달 평균의 0.7배로 줄었다(팔 사람이 줄어듦)",
-   "가격 변동폭이 최근 석 달 중 가장 좁은 수준(0.22, 최저 0.21)",
-   "넘어야 할 선 $235 바로 아래(-1.93%)",
-   "1년 최고가의 94.07% 자리"
+   "최근 2주 가격 흔들림이 그 전 2주의 0.55배로 줄었다",
+   "최근 1주는 더 조용하다(그 전 1주의 0.62배)",
+   "최근 1주 거래량이 한 달 평균의 0.47배로 줄었다(팔 사람이 줄어듦)",
+   "가격 변동폭이 최근 석 달 중 가장 좁은 수준(0.23, 최저 0.21)",
+   "넘어야 할 선 $235 바로 아래(-1.71%)",
+   "1년 최고가의 94.28% 자리"
   ],
   "resistance": 235
  },
  "detail": {
-  "fetchedAt": "2026-12-26",
+  "fetchedAt": "2026-12-29",
   "nameKo": "옥타",
   "nameEn": "OKTA INC",
   "financials": {
@@ -140,6 +141,18 @@
   "news": {
    "items": [
     {
+     "title": "Monday.com vs. Okta: Which Tech Platform Is Seeing the Better Revenue Trend?",
+     "url": "https://www.nasdaq.com/articles/mondaycom-vs-okta-which-tech-platform-seeing-better-revenue-trend",
+     "date": "2026-12-26",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "Okta vs. Palantir Technologies: Which Infrastructure Software Stock Is a Better Buy for 2027?",
+     "url": "https://www.nasdaq.com/articles/okta-vs-palantir-technologies-which-infrastructure-software-stock-better-buy-2027",
+     "date": "2026-12-26",
+     "publisher": "The Motley Fool"
+    },
+    {
      "title": "Investors Heavily Search Okta, Inc. (OKTA): Here is What You Need to Know",
      "url": "https://www.nasdaq.com/articles/investors-heavily-search-okta-inc-okta-here-what-you-need-know-0",
      "date": "2026-12-24",
@@ -156,12 +169,6 @@
      "url": "https://www.nasdaq.com/articles/will-oktas-ai-agent-strategy-unlock-new-growth-opportunity",
      "date": "2026-12-21",
      "publisher": "Zacks"
-    },
-    {
-     "title": "Okta, Inc. Appoints Padmanabhan Srinivasan to Board of Directors and Amends Bylaws",
-     "url": "https://www.nasdaq.com/articles/okta-inc-appoints-padmanabhan-srinivasan-board-directors-and-amends-bylaws",
-     "date": "2026-12-18",
-     "publisher": "Fintel"
     }
    ]
   },
@@ -239,7 +246,7 @@
      "analyst": "김승혁",
      "title": "[옥타 (NAS:OKTA)] AI 에이전트 시대가 여는 기회",
      "summary": "- Okta는 기업용 Identity 보안 플랫폼, 벤더 중립성과 폭넓은 연동 생태계가 강점- 대형 고객 강세와 OIG 중심 신제품 판매 증가로 Q2 호실적 및 cRPO 성장 재가속- AI 에이전트는 초기 대형 계약과 개방형 표준 선점 진행 중, 중장기 성장 동력 기대",
-     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlmxlzgkgmikeggcgxeggx.pdf",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlmxlzgkgmikeggcgxeggm.pdf",
      "pages": "6"
     }
    ]
@@ -253,7 +260,7 @@
    "analyst": "김승혁",
    "date": "2026-09-17",
    "title": "[옥타 (NAS:OKTA)] AI 에이전트 시대가 여는 기회",
-   "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlmxlzgkgmikeggcgxeggx.pdf",
+   "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlmxlzgkgmikeggcgxeggm.pdf",
    "pages": "6"
   }
  ],
@@ -261,29 +268,19 @@
  "kis": null,
  "estimates": null,
  "chart": {
-  "lastBar": "2026-12-24",
+  "lastBar": "2026-12-28",
   "numbers": {
-   "price": 230.47,
-   "ma20": 214.71,
-   "ma50": 203.15,
-   "ma150": 170.24,
-   "distMA50": 13.45,
+   "price": 230.97,
+   "ma20": 215.88,
+   "ma50": 203.6,
+   "ma150": 171.17,
+   "distMA50": 13.44,
    "periodHigh": 244.99,
-   "pullbackFromHigh": -5.93,
-   "volRatio20": 0.26,
-   "dryUpRatio": 0.7
+   "pullbackFromHigh": -5.72,
+   "volRatio20": 0.33,
+   "dryUpRatio": 0.47
   },
   "last10": [
-   {
-    "d": "2026-12-11",
-    "o": 193.93,
-    "h": 199.98,
-    "l": 191.36,
-    "c": 195.5,
-    "v": 4154600,
-    "clsPos": 48,
-    "gapPct": -1.2
-   },
    {
     "d": "2026-12-14",
     "o": 194,
@@ -373,6 +370,16 @@
     "v": 978800,
     "clsPos": 24,
     "gapPct": 0.21
+   },
+   {
+    "d": "2026-12-28",
+    "o": 230.14,
+    "h": 231.84,
+    "l": 225.45,
+    "c": 230.97,
+    "v": 1244112,
+    "clsPos": 86,
+    "gapPct": -0.14
    }
   ],
   "png3m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/OKTA-3m.png",
@@ -380,7 +387,7 @@
  },
  "market": {
   "verdict": "green",
-  "ko": "🟢 10일선이 20일선 위, 둘 다 오르는 중 (넘은 지 0일째) — 사도 되지만 골라서",
+  "ko": "🟢 10일선이 20일선 위, 둘 다 오르는 중 (넘은 지 1일째) — 사도 되지만 골라서",
   "finraKo": "🟢 빚내서 산 주식(마진부채)이 1년 전보다 +12.1% — 정상 범위",
   "finraLevel": "normal"
  },

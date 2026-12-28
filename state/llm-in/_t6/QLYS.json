@@ -1,0 +1,378 @@
+{
+ "ticker": "QLYS",
+ "date": "2026-12-29",
+ "session": "2026-12-28",
+ "source": "watch",
+ "plan": {
+  "ticker": "QLYS",
+  "name": null,
+  "sector": "Technology",
+  "industry": "Software - Infrastructure",
+  "grade": "B",
+  "state": "pre",
+  "asOf": "2026-12-28",
+  "price": 242.76,
+  "pivot": 255.98,
+  "pivotDate": "2026-12-08",
+  "stop": 241.39,
+  "riskPerSharePct": 5.7,
+  "weightPct": 8.8,
+  "weightCapped": false,
+  "distToPivotPct": -5.16,
+  "distToPivotAdr": -0.86,
+  "extensionAdr": 0.62,
+  "chase": false,
+  "adrPct": 6.01,
+  "ma10": 233.75,
+  "dollarVol20M": 183.2,
+  "liquid": true,
+  "reasons": [
+   "선행 상승 +72%",
+   "베이스 3.2주",
+   "깊이 15.6%",
+   "✗ 저점 상승 0회",
+   "진폭 0.71배 · 10일 종가폭 1.3 ADR",
+   "10일선 +0.6 ADR · 20일선 +0.7 ADR",
+   "20일선 기울기 +4.6%"
+  ],
+  "fails": [
+   "higherLows"
+  ],
+  "metrics": {
+   "baseBars": 16,
+   "baseWeeks": 3.2,
+   "depthPct": 15.6,
+   "priorMovePct": 71.6,
+   "higherLows": 0,
+   "contraction": 0.71,
+   "closeRange10Adr": 1.3,
+   "surf10": 0.62,
+   "surf20": 0.74,
+   "slope20": 4.6,
+   "baseLow": 216.01,
+   "lastSwingLow": 216.01
+  },
+  "catalyst": null,
+  "earnings": null,
+  "blocked": null,
+  "shadowBook": null,
+  "watch": true,
+  "score": 54.8
+ },
+ "site": null,
+ "eye": {
+  "score": 8,
+  "reasons": [
+   "최근 2주 가격 흔들림이 그 전 2주의 0.71배로 줄었다",
+   "최근 1주 거래량이 한 달 평균의 0.64배로 줄었다(팔 사람이 줄어듦)",
+   "가격 변동폭이 최근 석 달 중 가장 좁은 수준(0.2, 최저 0.18)",
+   "최근 2주 종가가 2.5% 안에서만 움직였다",
+   "1년 최고가의 94.84% 자리"
+  ],
+  "resistance": 255.98
+ },
+ "detail": {
+  "fetchedAt": "2026-12-29",
+  "nameKo": "퀄리스",
+  "nameEn": "QUALYS INC",
+  "financials": {
+   "profitLabel": "영업이익",
+   "marginLabel": "영업이익률",
+   "unit": "USD",
+   "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001107843&type=10-Q",
+   "quarters": [
+    {
+     "periodEnd": "2026-09-30",
+     "derived": false,
+     "revenue": 188049000,
+     "profit": 66290000,
+     "netIncome": 57174000,
+     "margin": 35.3,
+     "yoy": {
+      "revenue": 10.7,
+      "profit": 10.6,
+      "netIncome": 13.6,
+      "priorEnd": "2025-09-30"
+     }
+    },
+    {
+     "periodEnd": "2026-06-30",
+     "derived": false,
+     "revenue": 182175000,
+     "profit": 61902000,
+     "netIncome": 52405000,
+     "margin": 34,
+     "yoy": {
+      "revenue": 11,
+      "profit": 20.4,
+      "netIncome": 10.8,
+      "priorEnd": "2025-06-30"
+     }
+    },
+    {
+     "periodEnd": "2026-03-31",
+     "derived": false,
+     "revenue": 175638000,
+     "profit": 60885000,
+     "netIncome": 50643000,
+     "margin": 34.7,
+     "yoy": {
+      "revenue": 9.8,
+      "profit": 17.6,
+      "netIncome": 6.5,
+      "priorEnd": "2025-03-31"
+     }
+    },
+    {
+     "periodEnd": "2025-12-31",
+     "derived": true,
+     "revenue": 175282000,
+     "profit": 58835000,
+     "netIncome": 53130000,
+     "margin": 33.6,
+     "yoy": {
+      "revenue": 10.1,
+      "profit": 19.1,
+      "netIncome": 20.8,
+      "priorEnd": "2024-12-31"
+     }
+    }
+   ]
+  },
+  "news": {
+   "items": [
+    {
+     "title": "Why Is Qualys (QLYS) Up 43.5% Since Last Earnings Report?",
+     "url": "https://www.nasdaq.com/articles/why-qualys-qlys-435-last-earnings-report",
+     "date": "2026-12-09",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Qualys (QLYS) Is Up 10.98% in One Week: What You Should Know",
+     "url": "https://www.nasdaq.com/articles/qualys-qlys-1098-one-week-what-you-should-know",
+     "date": "2026-12-01",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Qualys's 2027 Outlook: Achieving Federal Authorization Solidifies Public Sector Moat",
+     "url": "https://www.nasdaq.com/articles/qualyss-2027-outlook-achieving-federal-authorization-solidifies-public-sector-moat",
+     "date": "2026-11-25",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "Qualys: 3 Key Takeaways for Long-Term Investors",
+     "url": "https://www.nasdaq.com/articles/qualys-3-key-takeaways-long-term-investors",
+     "date": "2026-11-25",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "QLYS Crosses Above Average Analyst Target",
+     "url": "https://www.nasdaq.com/articles/qlys-crosses-above-average-analyst-target-0",
+     "date": "2026-11-19",
+     "publisher": "BNK Invest"
+    }
+   ]
+  },
+  "filings": [
+   {
+    "form": "8-K",
+    "filingDate": "2026-11-09",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1107843/000110784326000043/qlys-20261109.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-08-04",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1107843/000110784326000034/qlys-20260804.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-06-11",
+    "itemsKo": [
+     "임원 변동",
+     "주주총회 표결",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1107843/000110784326000024/qlys-20260610.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-05-05",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1107843/000110784326000013/qlys-20260505.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-02-05",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1107843/000110784326000004/qlys-20260205.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2025-11-04",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1107843/000110784325000037/qlys-20251104.htm"
+   }
+  ],
+  "krReports": {
+   "total": 0,
+   "reports": []
+  }
+ },
+ "detailNote": null,
+ "reportPdfs": [],
+ "cnbc": null,
+ "kis": null,
+ "estimates": null,
+ "chart": {
+  "lastBar": "2026-12-28",
+  "numbers": {
+   "price": 242.76,
+   "ma20": 232.03,
+   "ma50": 212.1,
+   "ma150": 175.63,
+   "distMA50": 14.45,
+   "periodHigh": 255.98,
+   "pullbackFromHigh": -5.16,
+   "volRatio20": 0.45,
+   "dryUpRatio": 0.64
+  },
+  "last10": [
+   {
+    "d": "2026-12-14",
+    "o": 231.08,
+    "h": 241.07,
+    "l": 230.88,
+    "c": 232.44,
+    "v": 644700,
+    "clsPos": 15,
+    "gapPct": -0.59
+   },
+   {
+    "d": "2026-12-15",
+    "o": 238.43,
+    "h": 239.99,
+    "l": 229.56,
+    "c": 231.86,
+    "v": 694200,
+    "clsPos": 22,
+    "gapPct": 2.58
+   },
+   {
+    "d": "2026-12-16",
+    "o": 234,
+    "h": 234,
+    "l": 216.01,
+    "c": 224.29,
+    "v": 919900,
+    "clsPos": 46,
+    "gapPct": 0.92
+   },
+   {
+    "d": "2026-12-17",
+    "o": 226.44,
+    "h": 230.06,
+    "l": 221.89,
+    "c": 225.8,
+    "v": 1003300,
+    "clsPos": 48,
+    "gapPct": 0.96
+   },
+   {
+    "d": "2026-12-18",
+    "o": 230.3,
+    "h": 245.85,
+    "l": 230.3,
+    "c": 240.47,
+    "v": 1762700,
+    "clsPos": 65,
+    "gapPct": 1.99
+   },
+   {
+    "d": "2026-12-21",
+    "o": 245.2,
+    "h": 247.76,
+    "l": 228.98,
+    "c": 233.96,
+    "v": 697500,
+    "clsPos": 27,
+    "gapPct": 1.97
+   },
+   {
+    "d": "2026-12-22",
+    "o": 231.65,
+    "h": 233.64,
+    "l": 226.98,
+    "c": 232.23,
+    "v": 694100,
+    "clsPos": 79,
+    "gapPct": -0.99
+   },
+   {
+    "d": "2026-12-23",
+    "o": 234.8,
+    "h": 236.74,
+    "l": 229.53,
+    "c": 235.85,
+    "v": 564000,
+    "clsPos": 88,
+    "gapPct": 1.11
+   },
+   {
+    "d": "2026-12-24",
+    "o": 239.75,
+    "h": 242.5,
+    "l": 234.5,
+    "c": 237.87,
+    "v": 214400,
+    "clsPos": 42,
+    "gapPct": 1.65
+   },
+   {
+    "d": "2026-12-28",
+    "o": 237.51,
+    "h": 243.4,
+    "l": 234.06,
+    "c": 242.76,
+    "v": 357048,
+    "clsPos": 93,
+    "gapPct": -0.15
+   }
+  ],
+  "png3m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/QLYS-3m.png",
+  "png6m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/QLYS-6m.png"
+ },
+ "market": {
+  "verdict": "green",
+  "ko": "🟢 10일선이 20일선 위, 둘 다 오르는 중 (넘은 지 1일째) — 사도 되지만 골라서",
+  "finraKo": "🟢 빚내서 산 주식(마진부채)이 1년 전보다 +12.1% — 정상 범위",
+  "finraLevel": "normal"
+ },
+ "nDeep": {
+  "nVerdict": "충족",
+  "headline": "파트너 중심 영업 전환과 AI 위험 운영 센터 신기능이 매출 11% 성장을 지탱 — 가속은 아직 없다",
+  "researchedOn": "2026-11-25"
+ }
+}

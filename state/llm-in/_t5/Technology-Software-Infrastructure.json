@@ -1,0 +1,1164 @@
+{
+ "key": "Technology|Software - Infrastructure",
+ "sector": "Technology",
+ "industry": "Software - Infrastructure",
+ "industryKo": "인프라 소프트웨어",
+ "frank": 2,
+ "frank25dChg": 10,
+ "finalWrs": 0.309,
+ "count": 29,
+ "winRatePct": 72.4,
+ "members": [
+  {
+   "ticker": "ZS",
+   "rs1": 0.1659409820238382,
+   "rs3": 0.5419359953025831,
+   "rs6": 1.062558156985628,
+   "rnk1": 4.01,
+   "rnk3": 0.95,
+   "rnk6": 0.5,
+   "ret1d": 0.15,
+   "high52": 93.63,
+   "dollarVolM": 185.6,
+   "marketCap": "47.50B",
+   "name": "지스케일러"
+  },
+  {
+   "ticker": "RBRK",
+   "rs1": 0.22884706215929693,
+   "rs3": 0.32928515373012307,
+   "rs6": 0.7463630731686904,
+   "rnk1": 1.94,
+   "rnk3": 7.53,
+   "rnk6": 1.58,
+   "ret1d": 0.64,
+   "high52": 99.71,
+   "dollarVolM": 335.5,
+   "marketCap": "29.87B",
+   "name": "루브릭"
+  },
+  {
+   "ticker": "QLYS",
+   "rs1": 0.13222258696707684,
+   "rs3": 0.3789948370405288,
+   "rs6": 0.6244874644900342,
+   "rnk1": 5.46,
+   "rnk3": 4.01,
+   "rnk6": 2.57,
+   "ret1d": 2.06,
+   "high52": 94.84,
+   "dollarVolM": 86.7,
+   "marketCap": "8.30B",
+   "name": "퀄리스"
+  },
+  {
+   "ticker": "OKTA",
+   "rs1": 0.06898382566635347,
+   "rs3": 0.17004436961696798,
+   "rs6": 0.6170877524970242,
+   "rnk1": 10.69,
+   "rnk3": 34.22,
+   "rnk6": 2.66,
+   "ret1d": 0.22,
+   "high52": 94.28,
+   "dollarVolM": 287.4,
+   "marketCap": "40.32B",
+   "name": "옥타"
+  },
+  {
+   "ticker": "PLTR",
+   "rs1": 0.15691543486911377,
+   "rs3": 0.17208855065752543,
+   "rs6": 0.6076122734359293,
+   "rnk1": 4.46,
+   "rnk3": 33.5,
+   "rnk6": 2.93,
+   "ret1d": -0.64,
+   "high52": 97.13,
+   "dollarVolM": 2432.9,
+   "marketCap": "501.56B",
+   "name": "팔란티어 테크"
+  },
+  {
+   "ticker": "PANW",
+   "rs1": 0.3192499975235935,
+   "rs3": 0.345898491632475,
+   "rs6": 0.6033686012093187,
+   "rnk1": 0.77,
+   "rnk3": 5.46,
+   "rnk6": 3.11,
+   "ret1d": -0.17,
+   "high52": 98.66,
+   "dollarVolM": 1634.8,
+   "marketCap": "411.28B",
+   "name": "팔로 알토 네트웍스"
+  },
+  {
+   "ticker": "NET",
+   "rs1": 0.28259229244710293,
+   "rs3": 0.20578559594065793,
+   "rs6": 0.4838546761322103,
+   "rnk1": 1.13,
+   "rnk3": 27.19,
+   "rnk6": 4.37,
+   "ret1d": -0.78,
+   "high52": 98.38,
+   "dollarVolM": 669.3,
+   "marketCap": "142.25B",
+   "name": "클라우드플레어"
+  },
+  {
+   "ticker": "CHKP",
+   "rs1": 0.06089892306528038,
+   "rs3": 0.5089423757148088,
+   "rs6": 0.40481860123346247,
+   "rnk1": 11.95,
+   "rnk3": 1.13,
+   "rnk6": 6.36,
+   "ret1d": 0.4,
+   "high52": 95.34,
+   "dollarVolM": 119.4,
+   "marketCap": "18.95B",
+   "name": "체크 포인트 소프트웨어 테크놀로지스"
+  },
+  {
+   "ticker": "CPAY",
+   "rs1": -0.01850452897532247,
+   "rs3": 0.2901136023726966,
+   "rs6": 0.4027765394205488,
+   "rnk1": 34.76,
+   "rnk3": 12.4,
+   "rnk6": 6.54,
+   "ret1d": -0.15,
+   "high52": 98.04,
+   "dollarVolM": 193.2,
+   "marketCap": "30.12B",
+   "name": "코페이"
+  },
+  {
+   "ticker": "CRWD",
+   "rs1": 0.14939930660884285,
+   "rs3": 0.05819843737623659,
+   "rs6": 0.40003567267908385,
+   "rnk1": 5,
+   "rnk3": 55.86,
+   "rnk6": 6.9,
+   "ret1d": -0.14,
+   "high52": 90.34,
+   "dollarVolM": 1255.7,
+   "marketCap": "267.58B",
+   "name": "크라우드스트라이크 홀딩스"
+  },
+  {
+   "ticker": "FTNT",
+   "rs1": 0.40956100273094653,
+   "rs3": 0.21847117404777322,
+   "rs6": 0.3374472985988447,
+   "rnk1": 0.41,
+   "rnk3": 24.03,
+   "rnk6": 10.5,
+   "ret1d": 0.32,
+   "high52": 99.16,
+   "dollarVolM": 555.2,
+   "marketCap": "148.51B",
+   "name": "포티넷"
+  },
+  {
+   "ticker": "VRSN",
+   "rs1": 0.028021773814116323,
+   "rs3": 0.28377079624671936,
+   "rs6": 0.3337993724636808,
+   "rnk1": 17.63,
+   "rnk3": 13.48,
+   "rnk6": 10.69,
+   "ret1d": 0.29,
+   "high52": 99.85,
+   "dollarVolM": 126.8,
+   "marketCap": "30.71B",
+   "name": "베리사인"
+  },
+  {
+   "ticker": "WIX",
+   "rs1": -0.1503928061992296,
+   "rs3": -0.12098032822265552,
+   "rs6": 0.2647160584032715,
+   "rnk1": 89.59,
+   "rnk3": 85.53,
+   "rnk6": 16.55,
+   "ret1d": -1.42,
+   "high52": 54.81,
+   "dollarVolM": 35.3,
+   "marketCap": "2.54B",
+   "name": null
+  },
+  {
+   "ticker": "NTAP",
+   "rs1": 0.11816730848774182,
+   "rs3": 0.019307556274715185,
+   "rs6": 0.26343631338647544,
+   "rnk1": 6.27,
+   "rnk3": 64.43,
+   "rnk6": 16.64,
+   "ret1d": -2.64,
+   "high52": 83.34,
+   "dollarVolM": 191.6,
+   "marketCap": "40.30B",
+   "name": null
+  },
+  {
+   "ticker": "MSFT",
+   "rs1": -0.10342409804973286,
+   "rs3": -0.010152081151636252,
+   "rs6": 0.2577290236172287,
+   "rnk1": 75.88,
+   "rnk3": 70.29,
+   "rnk6": 17.18,
+   "ret1d": -0.62,
+   "high52": 83.1,
+   "dollarVolM": 5102.5,
+   "marketCap": "3465.29B",
+   "name": null
+  },
+  {
+   "ticker": "WEX",
+   "rs1": -0.07115912472697652,
+   "rs3": 0.15304297723102883,
+   "rs6": 0.25617847370198527,
+   "rnk1": 61.63,
+   "rnk3": 38.37,
+   "rnk6": 17.45,
+   "ret1d": 0.01,
+   "high52": 88.41,
+   "dollarVolM": 33.7,
+   "marketCap": "5.93B",
+   "name": null
+  },
+  {
+   "ticker": "GDDY",
+   "rs1": -0.03172637734266691,
+   "rs3": 0.15999254276251723,
+   "rs6": 0.2445750073497025,
+   "rnk1": 40.26,
+   "rnk3": 36.93,
+   "rnk6": 18.62,
+   "ret1d": -0.75,
+   "high52": 81.79,
+   "dollarVolM": 133.5,
+   "marketCap": "11.97B",
+   "name": null
+  },
+  {
+   "ticker": "FFIV",
+   "rs1": 0.34555119335126977,
+   "rs3": 0.0951958837046891,
+   "rs6": 0.11402180351529832,
+   "rnk1": 0.5,
+   "rnk3": 49.55,
+   "rnk6": 34.13,
+   "ret1d": -0.3,
+   "high52": 92.85,
+   "dollarVolM": 197.2,
+   "marketCap": "25.57B",
+   "name": null
+  },
+  {
+   "ticker": "KSPI",
+   "rs1": -0.03366208109583722,
+   "rs3": 0.0781033891712846,
+   "rs6": 0.1122858441179531,
+   "rnk1": 41.52,
+   "rnk3": 53.07,
+   "rnk6": 34.4,
+   "ret1d": -0.61,
+   "high52": 85.05,
+   "dollarVolM": 15.8,
+   "marketCap": "17.05B",
+   "name": null
+  },
+  {
+   "ticker": "XYZ",
+   "rs1": -0.08154309990245805,
+   "rs3": 0.09392093259781549,
+   "rs6": 0.020409533462764112,
+   "rnk1": 67.04,
+   "rnk3": 49.64,
+   "rnk6": 51.44,
+   "ret1d": 0.59,
+   "high52": 83.66,
+   "dollarVolM": 222.9,
+   "marketCap": "44.95B",
+   "name": null
+  },
+  {
+   "ticker": "SNPS",
+   "rs1": -0.04348222927718359,
+   "rs3": -0.059132881215355135,
+   "rs6": 0.011019004082211528,
+   "rnk1": 46.93,
+   "rnk3": 79.4,
+   "rnk6": 53.79,
+   "ret1d": -1.24,
+   "high52": 77.93,
+   "dollarVolM": 562,
+   "marketCap": "81.01B",
+   "name": null
+  },
+  {
+   "ticker": "NTNX",
+   "rs1": 0.03501561476191018,
+   "rs3": -0.21444696821683218,
+   "rs6": -0.02594811777408737,
+   "rnk1": 16.37,
+   "rnk3": 93.55,
+   "rnk6": 63.71,
+   "ret1d": -0.18,
+   "high52": 66.06,
+   "dollarVolM": 60,
+   "marketCap": "13.71B",
+   "name": null
+  },
+  {
+   "ticker": "AKAM",
+   "rs1": 0.2499666691983735,
+   "rs3": 0.18067709165986928,
+   "rs6": -0.029918033215863754,
+   "rnk1": 1.67,
+   "rnk3": 31.33,
+   "rnk6": 64.61,
+   "ret1d": -1.1,
+   "high52": 70.89,
+   "dollarVolM": 269.4,
+   "marketCap": "17.10B",
+   "name": null
+  },
+  {
+   "ticker": "ORCL",
+   "rs1": 0.05441934289801278,
+   "rs3": -0.06051707548628264,
+   "rs6": -0.11272128717246822,
+   "rnk1": 13.21,
+   "rnk3": 79.58,
+   "rnk6": 77.32,
+   "ret1d": -1.94,
+   "high52": 47.38,
+   "dollarVolM": 1820,
+   "marketCap": "376.86B",
+   "name": null
+  },
+  {
+   "ticker": "AFRM",
+   "rs1": 0.06046889625772137,
+   "rs3": 0.054400392973788445,
+   "rs6": -0.11555560350264886,
+   "rnk1": 12.31,
+   "rnk3": 56.76,
+   "rnk6": 77.95,
+   "ret1d": -0.67,
+   "high52": 75.59,
+   "dollarVolM": 123.7,
+   "marketCap": "23.33B",
+   "name": null
+  },
+  {
+   "ticker": "TWLO",
+   "rs1": -0.10565057227891786,
+   "rs3": -0.3378902681254778,
+   "rs6": -0.14810707120516986,
+   "rnk1": 77.05,
+   "rnk3": 96.89,
+   "rnk6": 82.28,
+   "ret1d": -1.13,
+   "high52": 56.49,
+   "dollarVolM": 221.8,
+   "marketCap": "27.27B",
+   "name": null
+  },
+  {
+   "ticker": "MDB",
+   "rs1": -0.16298214408369271,
+   "rs3": -0.11405933438699743,
+   "rs6": -0.17156827007338477,
+   "rnk1": 92.02,
+   "rnk3": 85.08,
+   "rnk6": 85.26,
+   "ret1d": 0.01,
+   "high52": 59.64,
+   "dollarVolM": 217.8,
+   "marketCap": "22.71B",
+   "name": null
+  },
+  {
+   "ticker": "CRWV",
+   "rs1": 0.2646075534502225,
+   "rs3": -0.2637304485569464,
+   "rs6": -0.3144878094460759,
+   "rnk1": 1.4,
+   "rnk3": 95.54,
+   "rnk6": 94.45,
+   "ret1d": 1.3,
+   "high52": 41.8,
+   "dollarVolM": 1931,
+   "marketCap": "32.13B",
+   "name": null
+  },
+  {
+   "ticker": "DOCN",
+   "rs1": 0.06684749306086263,
+   "rs3": -0.3321600878395064,
+   "rs6": -0.37533602180731357,
+   "rnk1": 11.14,
+   "rnk3": 96.8,
+   "rnk6": 96.35,
+   "ret1d": -1.41,
+   "high52": 43.55,
+   "dollarVolM": 110.1,
+   "marketCap": "9.77B",
+   "name": null
+  }
+ ],
+ "evidence": {
+  "ZS": {
+   "cnbc": [
+    {
+     "title": "AI trade in focus as Senate passes bill to tighten chip export controls",
+     "url": "https://www.cnbc.com/2026/12/21/briefing-room-chip-exports-nvidia.html",
+     "date": "2026-12-21",
+     "publisher": "CNBC",
+     "kind": "article"
+    },
+    {
+     "title": "AI cyberattacks are overwhelming the firms meant to stop them",
+     "url": "https://www.cnbc.com/2026/12/03/ai-cybersecurity-post-quantum-encryption.html",
+     "date": "2026-12-03",
+     "publisher": "CNBC",
+     "kind": "article"
+    },
+    {
+     "title": "CrowdStrike CEO defends Zscaler acquisition, calls it a 'winning combination'",
+     "url": "https://www.cnbc.com/2026/11/23/crowdstrike-zscaler-deal-ceo-george-kurtz.html",
+     "date": "2026-11-23",
+     "publisher": "CNBC",
+     "kind": "article"
+    },
+    {
+     "title": "Investors are missing the bigger picture in CrowdStrike's deal to buy Zscaler",
+     "url": "https://www.cnbc.com/investingclub/2026/11/23/crowdstrikes-zscaler-deal-investors-are-missing-the-bigger-picture.html",
+     "date": "2026-11-23",
+     "publisher": "CNBC",
+     "kind": "article"
+    },
+    {
+     "title": "CEOs of CrowdStrike and Zscaler talk blockbuster deal with Jim Cramer",
+     "url": "https://www.cnbc.com/investingclub/video/2026/11/23/ceos-of-crowdstrike-and-zscaler-talk-blockbuster-deal-with-jim-cramer.html",
+     "date": "2026-11-23",
+     "publisher": "CNBC",
+     "kind": "video"
+    },
+    {
+     "title": "CrowdStrike CEO on deal to buy Zscaler",
+     "url": "https://www.cnbc.com/video/2026/11/23/crowdstrike-ceo-on-deal-to-buy-zscaler.html",
+     "date": "2026-11-23",
+     "publisher": "CNBC",
+     "kind": "video"
+    }
+   ],
+   "reports": [],
+   "news": []
+  },
+  "RBRK": {
+   "cnbc": [
+    {
+     "title": "Tuesday, December 1, 2026: Cramer says own this pharmaceutical stock if you don’t already",
+     "url": "https://www.cnbc.com/investingclub/video/2026/12/01/tuesday-december-1-2026-cramer-says-that-this-consumer-stock-is-the-best.html",
+     "date": "2026-12-01",
+     "publisher": "CNBC",
+     "kind": "video"
+    },
+    {
+     "title": "Cramer’s Stop Trading: Rubrik, Inc.",
+     "url": "https://www.cnbc.com/video/2026/12/01/crameras-stop-trading-rubrik-inc.html",
+     "date": "2026-12-01",
+     "publisher": "CNBC",
+     "kind": "video"
+    },
+    {
+     "title": "Rubrik CEO Bipul Sinha goes one-on-one with Jim Cramer",
+     "url": "https://www.cnbc.com/investingclub/video/2026/11/30/rubrik-ceo-bipul-sinha-goes-one-on-one-with-jim-cramer.html",
+     "date": "2026-11-30",
+     "publisher": "CNBC",
+     "kind": "video"
+    },
+    {
+     "title": "Rubrik CEO: UK ahead of the curve on cybersecurity",
+     "url": "https://www.cnbc.com/video/2026/09/08/rubrik-ceo-u-k-ahead-of-the-curve-on-cybersecurity.html",
+     "date": "2026-09-08",
+     "publisher": "CNBC",
+     "kind": "video"
+    }
+   ],
+   "reports": [],
+   "news": [
+    {
+     "title": "RBRK Crosses Above Average Analyst Target",
+     "url": "https://www.nasdaq.com/articles/rbrk-crosses-above-average-analyst-target",
+     "date": "2026-12-21",
+     "publisher": "BNK Invest"
+    },
+    {
+     "title": "Rubrik (RBRK) Q3 2027 Earnings Call Transcript",
+     "url": "https://www.nasdaq.com/articles/rubrik-rbrk-q3-2027-earnings-call-transcript",
+     "date": "2026-12-01",
+     "publisher": "The Motley Fool"
+    }
+   ]
+  },
+  "QLYS": {
+   "cnbc": [
+    {
+     "title": "AI stocks sink while cybersecurity shares rally on slowdown fears",
+     "url": "https://www.cnbc.com/2026/09/14/ai-stocks-slowdown-amodei-altman.html",
+     "date": "2026-09-14",
+     "publisher": "CNBC",
+     "kind": "article"
+    }
+   ],
+   "reports": [],
+   "news": [
+    {
+     "title": "QLYS Crosses Above Average Analyst Target",
+     "url": "https://www.nasdaq.com/articles/qlys-crosses-above-average-analyst-target-0",
+     "date": "2026-11-19",
+     "publisher": "BNK Invest"
+    }
+   ]
+  },
+  "OKTA": {
+   "cnbc": [
+    {
+     "title": "AI cyberattacks are overwhelming the firms meant to stop them",
+     "url": "https://www.cnbc.com/2026/12/03/ai-cybersecurity-post-quantum-encryption.html",
+     "date": "2026-12-03",
+     "publisher": "CNBC",
+     "kind": "article"
+    },
+    {
+     "title": "Okta sinks 8% as Q3 earnings beat but guidance comes in light",
+     "url": "https://www.cnbc.com/2026/12/01/okta-okta-earnings-q3-2027-.html",
+     "date": "2026-12-01",
+     "publisher": "CNBC",
+     "kind": "article"
+    },
+    {
+     "title": "Firstmark's Rick Heitzmann talks urgent need for beefed up cybersecurity",
+     "url": "https://www.cnbc.com/video/2026/12/22/firstmarks-rick-heitzmann-talks-urgent-need-for-beefed-up-cybersecurity.html",
+     "date": "2026-12-22",
+     "publisher": "CNBC",
+     "kind": "video"
+    },
+    {
+     "title": "Watch CNBC's full interview with Okta CEO Todd McKinnon",
+     "url": "https://www.cnbc.com/video/2026/12/04/watch-cnbcs-full-interview-with-okta-ceo-todd-mckinnon.html",
+     "date": "2026-12-04",
+     "publisher": "CNBC",
+     "kind": "video"
+    },
+    {
+     "title": "Okta CEO Todd McKinnon: The entire industry has to upgrade and Okta is no exception",
+     "url": "https://www.cnbc.com/video/2026/12/04/okta-ceo-todd-mckinnon-the-entire-industry-has-to-upgrade-and-okta-is-no-exception.html",
+     "date": "2026-12-04",
+     "publisher": "CNBC",
+     "kind": "video"
+    },
+    {
+     "title": "Cramer's Mad Dash: Okta, Inc.",
+     "url": "https://www.cnbc.com/video/2026/12/02/cramers-mad-dash-okta-inc.html",
+     "date": "2026-12-02",
+     "publisher": "CNBC",
+     "kind": "video"
+    }
+   ],
+   "reports": [],
+   "news": [
+    {
+     "title": "Investors Heavily Search Okta, Inc. (OKTA): Here is What You Need to Know",
+     "url": "https://www.nasdaq.com/articles/investors-heavily-search-okta-inc-okta-here-what-you-need-know-0",
+     "date": "2026-12-24",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Will Okta's AI Agent Strategy Unlock a New Growth Opportunity?",
+     "url": "https://www.nasdaq.com/articles/will-oktas-ai-agent-strategy-unlock-new-growth-opportunity",
+     "date": "2026-12-21",
+     "publisher": "Zacks"
+    }
+   ]
+  },
+  "PLTR": {
+   "cnbc": [
+    {
+     "title": "Software stocks are breaking from the pack. This AI winner could lead the way",
+     "url": "https://www.cnbc.com/2026/12/11/software-stocks-are-breaking-from-the-pack-this-ai-winner-could-lead-the-way.html",
+     "date": "2026-12-11",
+     "publisher": "CNBC",
+     "kind": "article"
+    },
+    {
+     "title": "Trade Tracker: Josh Brown buys IBM and Palantir",
+     "url": "https://www.cnbc.com/video/2026/12/22/trade-tracker-josh-brown-buys-ibm-and-palantir.html",
+     "date": "2026-12-22",
+     "publisher": "CNBC",
+     "kind": "video"
+    },
+    {
+     "title": "Owning broad mix of cybersecurity stocks key to capturing opportunities in 2027",
+     "url": "https://www.cnbc.com/video/2026/12/16/owning-broad-cybersecurity-stocks-key-capturing-opportunities-in-2027.html",
+     "date": "2026-12-16",
+     "publisher": "CNBC",
+     "kind": "video"
+    },
+    {
+     "title": "Inside Palantir’s sovereign AI ‘revolution’",
+     "url": "https://www.cnbc.com/video/2026/12/14/palantir-ceo-alex-karp-on-the-sovereign-ai-revolution-and-enterprise-adoption.html",
+     "date": "2026-12-14",
+     "publisher": "CNBC",
+     "kind": "video"
+    },
+    {
+     "title": "Dan Ives on Palantir's AI leadership and growing enterprise demand",
+     "url": "https://www.cnbc.com/video/2026/12/14/dan-ives-on-palantirs-ai-leadership-and-growing-enterprise-demand.html",
+     "date": "2026-12-14",
+     "publisher": "CNBC",
+     "kind": "video"
+    },
+    {
+     "title": "As some investors flee the tech trade, Todd Gordon sees potential for this AI software stock",
+     "url": "https://www.cnbc.com/video/2026/12/11/as-some-investors-flee-the-tech-trade-todd-gordon-sees-potential-for-this-ai-software-stock.html",
+     "date": "2026-12-11",
+     "publisher": "CNBC",
+     "kind": "video"
+    }
+   ],
+   "reports": [
+    {
+     "title": "[팔란티어 테크 (NAS:PLTR)] AI 도입을 실적으로 증명",
+     "broker": "한화증권",
+     "analyst": "신승윤",
+     "date": "2026-11-23",
+     "summary": "- 매출액 23.1억 달러(YoY +95.9%, 컨센서스 21.7억 달러), 조정 EPS 0.44달러(YoY +110%, 컨센서스 0.41달러)- 사업부별 매출액: 상업 부문 11.7억 달러(YoY +113.3%), 정부 부문 11.5억 달러(YoY +81.7%)- 가이던스(중간값 기준): 4Q26 매출 26.5억 달러. 2026년 연간 매출액 85.3억 달러, FCF 49억 달러",
+     "url": "https://rreport.einfomax.co.kr/report/eqmzimgzlgkgeglgcgxeggl.pdf",
+     "via": "연합인포맥스"
+    },
+    {
+     "title": "[팔란티어 테크 (NAS:PLTR)] AI 에이전트 및 타 데이터 업체와 경쟁 관계가 아니라 보완 관계",
+     "broker": "신한투자증권",
+     "analyst": "심지현",
+     "date": "2026-11-12",
+     "summary": "- 27년의 데이터 산업은 AI 또는 AI 에이전트 산업과 얼마나 잘 연계될 수 있는지가 관건. 데이터 산업 관점에서 팔란티어는 의미 및 결정 지점과 관련되며 AI랩 엔터프라이즈 에이전트와 데이터 플랫폼 시멘틱 계층의 상향 침투라는 강점 존재- 특히 소버린 AI에 대해 워크플로우가 기업의 기본 단위이며 AIP는 그 사이를 잇는 레이어고, 폐쇄 모델을 애플리케이선층 없이 쓰는 위험을 교육 중이라고 강조하는 등 오픈웨이트 시대에 맞는 데이터 관리 주권을 강조. 프론티어 모델과도 상호 보완적 관계- 연간 가이던스 상향 근거로 1) 소버린 AI 수요의 US 민간 기여, 2) 파일럿에서 생산 단계로 넘어가는 기간이 짧아지고 계약 확장 속도가 빨라짐, 3) 3Q 실적의 강세를 제시",
+     "url": "https://rreport.einfomax.co.kr/report/eqmkkxgxcxicmizgcgxeggl.pdf",
+     "via": "연합인포맥스"
+    },
+    {
+     "title": "[팔란티어 테크 (NAS:PLTR)] 실적은 견조, 선행지표 후속 점검 필요",
+     "broker": "신한투자증권",
+     "analyst": "심지현",
+     "date": "2026-11-03",
+     "summary": "- 또 다시 역대 최고 수준 실적을 경신- 3Q26 Review: 향후 계약 기간과 규모 증대 여부가 관건- 파일럿에서 대형 ACV로의 빠른 전환 속도에는 소버린 AI가 주효",
+     "url": "https://rreport.einfomax.co.kr/report/eqmixmgmqzieeqzgcgxeggl.pdf",
+     "via": "연합인포맥스"
+    },
+    {
+     "title": "[팔란티어 테크 (NAS:PLTR)] Earnings Flash",
+     "broker": "한화증권",
+     "analyst": "신승윤",
+     "date": "2026-11-03",
+     "summary": "- 매출액 23.1억 달러(YoY +95.9%), 영업이익 14.3억 달러(YoY +137.6%), 조정 EPS 0.44달러(YoY +109.5%)로 각각 예상치 6.6%, 9.7%, 7.1% 상회- 분기 중 29.2억 달러 규모 신규 계약 체결(YoY +5.7%). 3분기 말 기준 RPO 48.8억 달러(YoY +87.7%, QoQ -0.4%). 단기 RPO 21.4억 달러로 전분기 대비 2.4% 증가했지만, 장기 RPO 27.4억 달러로 전분기 대비 2.5% 감소한 영향- 실적 호조와 연간 가이던스 상향에도 신규 계약 성장률 둔화(YoY +48.6% → +5.7%)로 시간 외 -3%",
+     "url": "https://rreport.einfomax.co.kr/report/eqmixlqqiielqzigcgxeggl.pdf",
+     "via": "연합인포맥스"
+    },
+    {
+     "title": "[팔란티어 테크 (NAS:PLTR)] [26Q3 Preview] 매출 가이던스 초과 폭과 FY26 추가 상향이 관건, 투자의견 적극 매수 유지",
+     "broker": "대신증권",
+     "analyst": "조재운",
+     "date": "2026-10-26",
+     "summary": "- 14분기 연속 가이던스 초과 패턴이 이어지는지가 첫 확인 사항- 미국 상업 부문의 재가속이 성장의 축이고 해외는 정체 구간- 이익 기준 밸류에이션은 이미 압축됐고 이익의 질이 다음 쟁점",
+     "url": "https://rreport.einfomax.co.kr/report/eqmicxccmckmmglgcgxeggl.pdf",
+     "via": "연합인포맥스"
+    }
+   ],
+   "news": [
+    {
+     "title": "Is Trending Stock Palantir Technologies Inc. (PLTR) a Buy Now?",
+     "url": "https://www.nasdaq.com/articles/trending-stock-palantir-technologies-inc-pltr-buy-now",
+     "date": "2026-12-28",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "PD or PLTR: Which Is the Better Value Stock Right Now?",
+     "url": "https://www.nasdaq.com/articles/pd-or-pltr-which-better-value-stock-right-now",
+     "date": "2026-12-25",
+     "publisher": "Zacks"
+    }
+   ]
+  },
+  "PANW": {
+   "cnbc": [
+    {
+     "title": "Palo Alto makes another acquisition to bolster its AI-era security toolkit",
+     "url": "https://www.cnbc.com/investingclub/2026/12/23/palo-alto-makes-another-buy-to-bolster-its-ai-era-security-toolkit-.html",
+     "date": "2026-12-23",
+     "publisher": "CNBC",
+     "kind": "article"
+    },
+    {
+     "title": "Jim Cramer's top 10 things to watch in the stock market Monday",
+     "url": "https://www.cnbc.com/investingclub/2026/12/21/jim-cramers-top-10-things-to-watch-in-the-stock-market-monday.html",
+     "date": "2026-12-21",
+     "publisher": "CNBC",
+     "kind": "article"
+    },
+    {
+     "title": "AI trade in focus as Senate passes bill to tighten chip export controls",
+     "url": "https://www.cnbc.com/2026/12/21/briefing-room-chip-exports-nvidia.html",
+     "date": "2026-12-21",
+     "publisher": "CNBC",
+     "kind": "article"
+    },
+    {
+     "title": "What is P-256 — and why are banks, governments and Big Tech on high alert",
+     "url": "https://www.cnbc.com/investingclub/2026/12/14/what-is-p-256-and-why-are-banks-governments-and-big-tech-on-high-alert.html",
+     "date": "2026-12-14",
+     "publisher": "CNBC",
+     "kind": "article"
+    },
+    {
+     "title": "Cybersecurity stocks have been on a roll. But investors are cautious about valuations",
+     "url": "https://www.cnbc.com/2026/12/11/cybersecurity-stocks-post-quantum-valuation-risk.html",
+     "date": "2026-12-11",
+     "publisher": "CNBC",
+     "kind": "article"
+    },
+    {
+     "title": "Firstmark's Rick Heitzmann talks urgent need for beefed up cybersecurity",
+     "url": "https://www.cnbc.com/video/2026/12/22/firstmarks-rick-heitzmann-talks-urgent-need-for-beefed-up-cybersecurity.html",
+     "date": "2026-12-22",
+     "publisher": "CNBC",
+     "kind": "video"
+    }
+   ],
+   "reports": [
+    {
+     "title": "[팔로 알토 네트웍스 (NAS:PANW)] AI는 AI로 막는다",
+     "broker": "키움증권",
+     "analyst": "김승혁",
+     "date": "2026-11-19",
+     "summary": "- 팰로 앨토 네트웍스는 토털 보안 플랫폼을 제공하는 글로벌 사이버 보안 기업- FY1Q27 실적은 AI발 취약점 대응 수요로 본업이 성장하며 가이던스를 상회- 구조적 수요 전환은 긍정적이나 AI 모델 투자에 따른 FCF 부담은 확인 필요",
+     "url": "https://rreport.einfomax.co.kr/report/eqmzegxgczgzgxegcgxeggm.pdf",
+     "via": "연합인포맥스"
+    },
+    {
+     "title": "[팔로 알토 네트웍스 (NAS:PANW)] [27Q1 Review] 차세대 보안 ARR 66% 증가에 연간 가이던스 전 항목 상향, 투자의견 매수 상향",
+     "broker": "대신증권",
+     "analyst": "조재운",
+     "date": "2026-11-18",
+     "summary": "- 실적: 매출 34.5억달러로 컨센서스 4.2% 상회, 성장률 세 분기 연속 상승- 이익 구성: 조정 순이익 33.1% 증가가 주당 12.9%로 축소- 사업과 가이던스: 차세대 보안 ARR 97.3억달러로 66% 증가, FY27 전 항목 상향- 주가와 밸류에이션: 선행 PER 70.5배, 5년 평균 대비 할증폭 71%에서 29%로 축소",
+     "url": "https://rreport.einfomax.co.kr/report/eqmzeggikkclklxgcgxeggm.pdf",
+     "via": "연합인포맥스"
+    },
+    {
+     "title": "[팰로 앨토 네트웍스 (NAS:PANW)] [27Q1 Preview] 컨센서스 상회보다 FY27 가이던스 상향 여부에 주목, 투자의견 중립 유지",
+     "broker": "대신증권",
+     "analyst": "조재운",
+     "date": "2026-11-03",
+     "summary": "- 이번 발표에서는 90배 밸류에이션을 정당화할 선행지표가 관건- 선행 PER 91.85배가 성장률 둔화 설정과 맞물려 있음- 구독·지원이 성장을 견인했으나 분리 공시 중단으로 자체 성장은 확인되지 않음",
+     "url": "https://rreport.einfomax.co.kr/report/eqmiqimxkmceqzegcgxeggm.pdf",
+     "via": "연합인포맥스"
+    }
+   ],
+   "news": [
+    {
+     "title": "Here is What to Know Beyond Why Palo Alto Networks, Inc. (PANW) is a Trending Stock",
+     "url": "https://www.nasdaq.com/articles/here-what-know-beyond-why-palo-alto-networks-inc-panw-trending-stock-0",
+     "date": "2026-12-28",
+     "publisher": "Zacks"
+    }
+   ]
+  },
+  "NET": {
+   "cnbc": [
+    {
+     "title": "Jim Cramer's top 10 things to watch in the stock market Tuesday",
+     "url": "https://www.cnbc.com/investingclub/2026/12/15/jim-cramers-top-10-things-to-watch-in-the-stock-market-tuesday.html",
+     "date": "2026-12-15",
+     "publisher": "CNBC",
+     "kind": "article"
+    },
+    {
+     "title": "Cloudflare CEO: AI will make the internet safer, but expect some disruption first",
+     "url": "https://www.cnbc.com/2026/12/14/cloudflare-ceo-ai-will-make-the-internet-safer-but-expect-some-disruption-first.html",
+     "date": "2026-12-14",
+     "publisher": "CNBC",
+     "kind": "article"
+    },
+    {
+     "title": "Hackers are getting bolder. I'm buying more of this cybersecurity stock",
+     "url": "https://www.cnbc.com/2026/12/10/hackers-are-getting-bolder-im-buying-more-of-this-cybersecurity-stock.html",
+     "date": "2026-12-10",
+     "publisher": "CNBC",
+     "kind": "article"
+    },
+    {
+     "title": "Watch CNBC’s full discussion with the ‘Squawk on the Street’ crew before the hearing of Secretary Lutnick",
+     "url": "https://www.cnbc.com/video/2026/12/17/watch-cnbcas-full-discussion-with-the-asquawk-on-the-streeta-crew-on-the-hearing-of-secretary-lutnick.html",
+     "date": "2026-12-17",
+     "publisher": "CNBC",
+     "kind": "video"
+    },
+    {
+     "title": "AI might be saving companies time, but few can show they are making money using it, says Jim Cramer",
+     "url": "https://www.cnbc.com/investingclub/video/2026/12/16/ai-might-be-saving-companies-time-but-few-can-show-they-are-making-money-using-it-says-jim-cramer.html",
+     "date": "2026-12-16",
+     "publisher": "CNBC",
+     "kind": "video"
+    },
+    {
+     "title": "Owning broad mix of cybersecurity stocks key to capturing opportunities in 2027",
+     "url": "https://www.cnbc.com/video/2026/12/16/owning-broad-cybersecurity-stocks-key-capturing-opportunities-in-2027.html",
+     "date": "2026-12-16",
+     "publisher": "CNBC",
+     "kind": "video"
+    }
+   ],
+   "reports": [],
+   "news": [
+    {
+     "title": "Cloudflare (NET) Falls More Steeply Than Broader Market: What Investors Need to Know",
+     "url": "https://www.nasdaq.com/articles/cloudflare-net-falls-more-steeply-broader-market-what-investors-need-know-0",
+     "date": "2026-12-22",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Cloudflare (NET) Outperforms Broader Market: What You Need to Know",
+     "url": "https://www.nasdaq.com/articles/cloudflare-net-outperforms-broader-market-what-you-need-know",
+     "date": "2026-12-16",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Cloudflare, Inc. (NET) Is a Trending Stock: Facts to Know Before Betting on It",
+     "url": "https://www.nasdaq.com/articles/cloudflare-inc-net-trending-stock-facts-know-betting-it-0",
+     "date": "2026-12-16",
+     "publisher": "Zacks"
+    }
+   ]
+  },
+  "CHKP": {
+   "cnbc": [
+    {
+     "title": "UK says Russia ‘almost certainly’ behind energy cyberattack",
+     "url": "https://www.cnbc.com/2026/12/14/uk-cyberattack-russia-energy.html",
+     "date": "2026-12-14",
+     "publisher": "CNBC",
+     "kind": "article"
+    }
+   ],
+   "reports": [],
+   "news": []
+  },
+  "CPAY": {
+   "cnbc": [
+    {
+     "title": "Lightning Round: CoreWeave could bounce back to $60, says Jim Cramer",
+     "url": "https://www.cnbc.com/video/2026/12/09/lightning-round-coreweave-could-bounce-back-to-60-says-jim-cramer.html",
+     "date": "2026-12-09",
+     "publisher": "CNBC",
+     "kind": "video"
+    }
+   ],
+   "reports": [],
+   "news": [
+    {
+     "title": "What Corpay (CPAY) Said on Its Q3 Earnings Call",
+     "url": "https://www.nasdaq.com/articles/what-corpay-cpay-said-its-q3-earnings-call",
+     "date": "2026-11-11",
+     "publisher": "MarketBeat"
+    }
+   ]
+  },
+  "CRWD": {
+   "cnbc": [
+    {
+     "title": "AI trade in focus as Senate passes bill to tighten chip export controls",
+     "url": "https://www.cnbc.com/2026/12/21/briefing-room-chip-exports-nvidia.html",
+     "date": "2026-12-21",
+     "publisher": "CNBC",
+     "kind": "article"
+    },
+    {
+     "title": "What is P-256 — and why are banks, governments and Big Tech on high alert",
+     "url": "https://www.cnbc.com/investingclub/2026/12/14/what-is-p-256-and-why-are-banks-governments-and-big-tech-on-high-alert.html",
+     "date": "2026-12-14",
+     "publisher": "CNBC",
+     "kind": "article"
+    },
+    {
+     "title": "We're selling more shares of a big 2026 winner to protect profits",
+     "url": "https://www.cnbc.com/investingclub/2026/12/14/were-selling-more-shares-of-a-big-2026-winner-to-protect-profits-.html",
+     "date": "2026-12-14",
+     "publisher": "CNBC",
+     "kind": "article"
+    },
+    {
+     "title": "Firstmark's Rick Heitzmann talks urgent need for beefed up cybersecurity",
+     "url": "https://www.cnbc.com/video/2026/12/22/firstmarks-rick-heitzmann-talks-urgent-need-for-beefed-up-cybersecurity.html",
+     "date": "2026-12-22",
+     "publisher": "CNBC",
+     "kind": "video"
+    },
+    {
+     "title": "Cramer's Mad Dash: CrowdStrike",
+     "url": "https://www.cnbc.com/video/2026/12/21/cramers-mad-dash-crowdstrike.html",
+     "date": "2026-12-21",
+     "publisher": "CNBC",
+     "kind": "video"
+    },
+    {
+     "title": "Options Action: Cybersecurity surges",
+     "url": "https://www.cnbc.com/video/2026/12/18/options-action-cybersecurity-surges.html",
+     "date": "2026-12-18",
+     "publisher": "CNBC",
+     "kind": "video"
+    }
+   ],
+   "reports": [
+    {
+     "title": "[크라우드스트라이크 홀딩스 (NAS:CRWD)] 지스케일러 인수로 네트워크 보안 강화",
+     "broker": "신한투자증권",
+     "analyst": "심지현",
+     "date": "2026-11-25",
+     "summary": "- 지스케일러와 사이버보안 사상 최대 인수 거래 발표- FY3Q27 Review: Flex 계정 ARR이 전사 ARR 순증보다 큰 상황- 공격자가 노리는 회사간 통합의 틈을 방어하기 위해 인수 선택",
+     "url": "https://rreport.einfomax.co.kr/report/eqmzzxckeexeixzgcgxeggm.pdf",
+     "via": "연합인포맥스"
+    },
+    {
+     "title": "[크라우드스트라이크 홀딩스 (NAS:CRWD)] 빈번해지는 보안 위험, 사이버보안 AI 동행이 가속될 필요",
+     "broker": "신한투자증권",
+     "analyst": "심지현",
+     "date": "2026-11-12",
+     "summary": "- 최근 SW 내에서 고밸류에이션 및 레버리지 높은 종목이 전반적으로 조정되는 구간에서 그동안 가파르게 상승해온 사이버보안 역시 다소 조정.- 연초-4월 중순 사이 AI-SW 대체 논리로 SW 전반이 하락하던 구간에서 사이버보안 업체들은 맨트로픽이 보안 관련 기능을 발표할 때마다 변동성 확대.- CRWD 측 역시 대규모 투자로 AI를 위한 연합체인 'Project QuiltWorks(CRWD 주도, 복수의 프론티어 모델 병렬 활용)' 확장.",
+     "url": "https://rreport.einfomax.co.kr/report/eqmkkxgzzimkklxgcgxeggm.pdf",
+     "via": "연합인포맥스"
+    },
+    {
+     "title": "[크라우드스트라이크 홀딩스 (NAS:CRWD)] 에이전트 부상과 함께 AI-보완 동행 지속",
+     "broker": "신한투자증권",
+     "analyst": "심지현",
+     "date": "2026-10-02",
+     "summary": "- 통합 플랫폼 내에서 여러 보안 영역으로 확장하는 특징- 에이전트 실행 환경인 엔드포인트 보안의 중요도 부각- 고성능 AI 모델이 침해 속도를 늘려 역으로 보안 수요를 높이는 구조",
+     "url": "https://rreport.einfomax.co.kr/report/eqmclmmxiqlqcgegcgxeggm.pdf",
+     "via": "연합인포맥스"
+    }
+   ],
+   "news": [
+    {
+     "title": "Is Most-Watched Stock CrowdStrike (CRWD) Worth Betting on Now?",
+     "url": "https://www.nasdaq.com/articles/most-watched-stock-crowdstrike-crwd-worth-betting-now",
+     "date": "2026-12-22",
+     "publisher": "Zacks"
+    }
+   ]
+  },
+  "FTNT": {
+   "cnbc": [
+    {
+     "title": "This cybersecurity stock just had a huge pullback. How to buy the dip like a pro",
+     "url": "https://www.cnbc.com/2026/11/02/this-cybersecurity-stock-just-had-a-huge-pullback-how-to-buy-the-dip-like-a-pro.html",
+     "date": "2026-11-02",
+     "publisher": "CNBC",
+     "kind": "article"
+    },
+    {
+     "title": "Jim Cramer says Wall Street is punishing the wrong tech stocks",
+     "url": "https://www.cnbc.com/2026/10/29/jim-cramer-earnings-guilt-by-association.html",
+     "date": "2026-10-29",
+     "publisher": "CNBC",
+     "kind": "article"
+    },
+    {
+     "title": "Jim Cramer's top 10 things to watch in the stock market Thursday",
+     "url": "https://www.cnbc.com/investingclub/2026/10/29/jim-cramers-top-10-things-to-watch-in-the-stock-market-thursday.html",
+     "date": "2026-10-29",
+     "publisher": "CNBC",
+     "kind": "article"
+    },
+    {
+     "title": "Stocks making the biggest moves after hours: Alphabet, Microsoft, Fortinet",
+     "url": "https://www.cnbc.com/2026/10/28/stocks-making-the-biggest-moves-after-hours-googl-msft-cmg-now.html",
+     "date": "2026-10-28",
+     "publisher": "CNBC",
+     "kind": "article"
+    },
+    {
+     "title": "Final Trades: Fortinet, UnitedHealth, Disney and CrowdStrike",
+     "url": "https://www.cnbc.com/video/2026/11/18/final-trades-fortinet-unitedhealth-disney-and-crowdstrike.html",
+     "date": "2026-11-18",
+     "publisher": "CNBC",
+     "kind": "video"
+    },
+    {
+     "title": "Jay Woods says he's looking to buy this cybersecurity stock on a pullback",
+     "url": "https://www.cnbc.com/video/2026/11/02/jay-woods-says-hes-looking-to-buy-this-cybersecurity-stock-on-a-pullback.html",
+     "date": "2026-11-02",
+     "publisher": "CNBC",
+     "kind": "video"
+    }
+   ],
+   "reports": [],
+   "news": [
+    {
+     "title": "Fortinet (FTNT) Outperforms Broader Market: What You Need to Know",
+     "url": "https://www.nasdaq.com/articles/fortinet-ftnt-outperforms-broader-market-what-you-need-know-0",
+     "date": "2026-12-16",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Fortinet (FTNT) Advances While Market Declines: Some Information for Investors",
+     "url": "https://www.nasdaq.com/articles/fortinet-ftnt-advances-while-market-declines-some-information-investors",
+     "date": "2026-12-15",
+     "publisher": "Zacks"
+    }
+   ]
+  },
+  "VRSN": {
+   "cnbc": [],
+   "reports": [],
+   "news": [
+    {
+     "title": "Reminder - Verisign (VRSN) Goes Ex-Dividend Soon",
+     "url": "https://www.nasdaq.com/articles/reminder-verisign-vrsn-goes-ex-dividend-soon",
+     "date": "2026-11-16",
+     "publisher": "BNK Invest"
+    },
+    {
+     "title": "What VeriSign (VRSN) Said on Its Q3 Earnings Call",
+     "url": "https://www.nasdaq.com/articles/what-verisign-vrsn-said-its-q3-earnings-call",
+     "date": "2026-10-22",
+     "publisher": "MarketBeat"
+    },
+    {
+     "title": "VeriSign (VRSN) Q3 2026 Earnings Call Transcript",
+     "url": "https://www.nasdaq.com/articles/verisign-vrsn-q3-2026-earnings-call-transcript",
+     "date": "2026-10-22",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "VeriSign (VRSN) Lags Q3 Earnings Estimates",
+     "url": "https://www.nasdaq.com/articles/verisign-vrsn-lags-q3-earnings-estimates",
+     "date": "2026-10-22",
+     "publisher": "Zacks"
+    }
+   ]
+  }
+ },
+ "industryReports": [
+  {
+   "title": "[크라우드스트라이크 홀딩스 (NAS:CRWD)] 빈번해지는 보안 위험, 사이버보안 AI 동행이 가속될 필요",
+   "broker": "신한투자증권",
+   "analyst": "심지현",
+   "date": "2026-11-12",
+   "summary": "- 최근 SW 내에서 고밸류에이션 및 레버리지 높은 종목이 전반적으로 조정되는 구간에서 그동안 가파르게 상승해온 사이버보안 역시 다소 조정.- 연초-4월 중순 사이 AI-SW 대체 논리로 SW 전반이 하락하던 구간에서 사이버보안 업체들은 맨트로픽이 보안 관련 기능을 발표할 때마다 변동성 확대.- CRWD 측 역시 대규모 투자로 AI를 위한 연합체인 'Project QuiltWorks(CRWD 주도, 복수의 프론티어 모델 병렬 활용)' 확장.",
+   "url": "https://rreport.einfomax.co.kr/report/eqmkkxgzzimkklxgcgxeggm.pdf",
+   "via": "연합인포맥스",
+   "keyword": "사이버보안"
+  },
+  {
+   "title": "[아이온큐 (NYS:IONQ)] [Issue & News] 사이버보안 업체 엘리시티 최대 13억 달러에 인수 - 본업과 거리가 있어 단기 주가 하방 압력 우려",
+   "broker": "대신증권",
+   "analyst": "조재운",
+   "date": "2026-10-12",
+   "summary": "- 아이온큐, 사이버보안 업체 엘리시티 최대 13 억달러 인수 추진- SkyWater·Nexus 이어 M&A 확장, 코어 사업과는 다른 영역- 영업권 비중 44%·주식수 46%↑, 추가 인수시 희석·손상 부담",
+   "url": "https://rreport.einfomax.co.kr/report/eqmelklkixxqiixgcgxeggm.pdf",
+   "via": "연합인포맥스",
+   "keyword": "사이버보안"
+  },
+  {
+   "title": "[글로벌 이슈] Muse 이후의 AI 에이전트와 사이버보안",
+   "broker": "신한투자증권",
+   "analyst": "심지현",
+   "date": "2026-10-02",
+   "summary": "- 메타의 Muse 출시와 사이버보안 및 에이전트 테마의 상승- 메타에게는 수익 다각화의 수단, 에이전트 테마에게는 산업 재편의 기회- 사이버보안, 반복되는 보안 사고로 빠르게 도입해야 하는 필요성 증대",
+   "url": "https://rreport.einfomax.co.kr/report/eqmclmxeqllmlzkgcgxeggm.pdf",
+   "via": "연합인포맥스",
+   "keyword": "사이버보안"
+  },
+  {
+   "title": "[아마존닷컴 (NAS:AMZN)] [이벤트 코멘트] AWS, EU 디지털시장법 '게이트키퍼' 지정 임박 - 유럽 클라우드 사업에 규제 의무 추가",
+   "broker": "대신증권",
+   "analyst": "조재운",
+   "date": "2026-12-01",
+   "summary": "- EU, AWS·애저를 디지털시장법 게이트키퍼로 지정 예정, 이달 중 최종 결정 전망- 자사우선·상호운용성 외 신규 의무 추가, 세부 내용 미공개로 손익 영향 가늠 어려움- FY26 3Q AWS 매출 460억 달러, 전사 영업이익의 63%, 규제 리스크 목록 추가 수준",
+   "url": "https://rreport.einfomax.co.kr/report/eqmxeekzegzzmizgcgxeggm.pdf",
+   "via": "연합인포맥스",
+   "keyword": "클라우드"
+  },
+  {
+   "title": "[미국은 지금] 3Q 네오클라우드 실적 Review: 젠슨 황 효과의 이면",
+   "broker": "키움증권",
+   "analyst": "박기현",
+   "date": "2026-11-26",
+   "summary": "- 젠슨 황은 복귀, 신용 위험은 상존- 조달 부담은 완화, AI 수요 둔화 우려- 확인 지점: 4Q26 수주와 12 월 텍사스",
+   "url": "https://rreport.einfomax.co.kr/report/eqmzqiemzzeczzggcgxeggm.pdf",
+   "via": "연합인포맥스",
+   "keyword": "클라우드"
+  },
+  {
+   "title": "[알파벳 A (NAS:GOOGL)] 클라우드 성장과 TPU 외부 판매",
+   "broker": "한화증권",
+   "analyst": "신승윤",
+   "date": "2026-11-23",
+   "summary": "- TPU 외부 데이터센터 판매로 확장. Anthropic·Apple 등 고객 수요을 바탕으로 수익성 개선 기대- 3분기 말 수주잔고(5,610억 달러, TPU 포함) 55% 이상을 향후 24개월 내 매출로 인식할 전망- Gemini 4 AI 에이전트 기능을 연내 소비자 서비스로 확대하고, 이후 검색 등으로 적용 범위 확장 계획",
+   "url": "https://rreport.einfomax.co.kr/report/eqmzimgxlccgkkigcgxeggm.pdf",
+   "via": "연합인포맥스",
+   "keyword": "클라우드"
+  },
+  {
+   "title": "Neo and Beyond: 네오클라우드와 파워드셸",
+   "broker": "키움증권",
+   "analyst": "박기현",
+   "date": "2026-10-28",
+   "summary": "- AI 인프라 병목은 연산(Compute)과 전력(Power)의 두 축에서 심화되고 있다. 이에 따른 수익화 모델 역시 수개월~6년 확약형(take-or-pay) 계약 중심 네오클라우드와 10~20년 장기 NNN 리스 기반의 파워드셸 임대인으로 양분된다. 당사는 두 모델의 수익 구조를 '전력망 연계 시점(Time to Power)'과 '거래상대방 신용(Counterparty Credit)'이라는 변수로 비교 분석한다.- 두 변수에 주목하는 이유는 양대 모델 모두 대규모 자본을 선투입한 뒤 매출이 후행하는 구조이기 때문이다. GPU 서버와 데이터센터 건물은 계약 시점에 부채로 매입되나, 실제 매출과 임대료는 전력 인입 후 상업 가동(COD) 이후에야 발생한다.- 실제로 투자등급(IG) 고객 계약을 담보로 한 GPU 파이낸싱 금리는 6.0% 수준인 반면, 비IG 고객 담보 금리는 9.0%에 달한다. 양대 산업의 기업가치가 시장금리보다 '상업 가동의 조기 달성 여부(시간)'와 '거래상대방의 디폴트 리스크(신용)'에 민감한 이유다",
+   "url": "https://rreport.einfomax.co.kr/report/eqmielemexqzleegcgxeggm.pdf",
+   "via": "연합인포맥스",
+   "keyword": "클라우드"
+  },
+  {
+   "title": "[네비우스 그룹 (NAS:NBIS)] 다 같은 네오클라우드가 아니다",
+   "broker": "유진투자증권",
+   "analyst": "박재환",
+   "date": "2026-10-26",
+   "summary": "- Yandex에서 분사해 암스테르담에 본사를 둔 엔비디아 GPU 기반 네오클라우드 기업. 2Q26 매출 5.82억달러(+454% yoy), ARR 30억달러, RPO 400억달러, EBITDA 마진 41%를 기록했으며, 계 약용량 가이던스는 4GW에서 5GW로 상향- 선수금 기반의 건강한 B/S: 2Q 체결 계약의 약 70%에 선수금 조건 이 포함되며, 2026년 선수금은 90억달러(캐팩스 가이던스 225억 달러의 약 40%)로 예상. 잔여분은 대부분 전환사채·외부 투자·영업 현금흐름으로 충당해, 담보대출 중심인 경쟁사 대비 금리 민감도가 낮은 재무 구조를 확보- 계약 믹스 전환의 레버리지: 중단기 계약 도입으로 MW당 ACV(연 간 계약 가치)는 5년 계약 1,200만달러 대비 중기(1~3년) 최대 2,500만달러, 단기(~6개월) 최대 4,500만달러로 상승. 조달 부담 이 낮아 공격적인 믹스 전환이 가능하며, 증분 캐파 비중이 높아 2027년부터 실적 레버리지가 본격화될 전망",
+   "url": "https://rreport.einfomax.co.kr/report/eqmgmqeekcqxeligcgxeggm.pdf",
+   "via": "연합인포맥스",
+   "keyword": "클라우드"
+  },
+  {
+   "title": "[알파벳 A (NAS:GOOGL)] [26Q3 Preview] 클라우드 매출성장 가속 지속과 설비투자 상향 변수, 투자의견 매수 유지",
+   "broker": "대신증권",
+   "analyst": "조재운",
+   "date": "2026-10-20",
+   "summary": "- Google Cloud 성장 가속 지속 여부와 대규모 설비투자 확대가 이번 실적의 핵심- 검색 광고 기저 부담과 클라우드 마진 압박 속에서도 수주잔고가 매출 하방을 지지- 매출 호조에도 설비투자 부담이 커질 수 있어 현금흐름과 조달 방식 확인이 중요",
+   "url": "https://rreport.einfomax.co.kr/report/eqmgkxcxckizlqzgcgxeggm.pdf",
+   "via": "연합인포맥스",
+   "keyword": "클라우드"
+  },
+  {
+   "title": "[알파벳 A (NAS:GOOGL)] [26Q3 Preview] 클라우드 성장 지속 여부와 설비투자 부담이 관건, 투자의견 매수 유지",
+   "broker": "대신증권",
+   "analyst": "조재운",
+   "date": "2026-10-19",
+   "summary": "- 10월 27일 발표, 시장이 보는 것은 하나로 모인다- 클라우드 성장률과 수주잔고 전환 속도가 첫 번째 관문- 설비투자와 주당순이익의 질을 함께 봐야 하는 분기",
+   "url": "https://rreport.einfomax.co.kr/report/eqmgilkgmmexkgggcgxeggm.pdf",
+   "via": "연합인포맥스",
+   "keyword": "클라우드"
+  }
+ ],
+ "note": "members 는 이 업종 전 종목(6개월 RS 상위 순, rnk = 전체 종목 중 상위 몇 %). evidence 는 그중 상위 12종목의 기사·리포트. 리포트 url 은 연합인포맥스 PDF."
+}

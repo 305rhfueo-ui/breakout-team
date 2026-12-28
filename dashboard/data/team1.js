@@ -510,8 +510,398 @@ window.TEAM1_DATA = {
     "note": ""
   },
   "news": {
-    "llm": false,
-    "digest": [],
-    "note": "LLM 뉴스 리서치 미실행 — start breakout 으로 실행하세요"
+    "llm": true,
+    "date": "2026-12-29",
+    "team": 1,
+    "digest": [
+      {
+        "headline": "트럼프, 연준을 '최대의 적'이라며 금리 인하 압박",
+        "easy": "트럼프 대통령이 일요일 밤 트루스소셜에 연준이 중국·러시아보다 위험한 미국 최대의 적이라고 썼다. 금리를 내리지 않아 미국인의 재산을 망가뜨리고 있다는 주장이다. 케빈 워시 연준 의장은 물가가 아직 너무 높다며 인하를 거부해 왔다. 대통령이 압박해도 금리 결정 권한은 연준에 있어 당장 인하로 이어지지는 않는다.",
+        "whyMatters": "금리 인하 기대가 커지면 빚이 많은 주택건설·부동산과 중소형 성장주에 유리하고, 연준이 버티면 그 기대가 되돌려진다. 방향이 정해지지 않아 금리에 민감한 업종의 출렁임이 당분간 커진다.",
+        "impact": "neutral",
+        "sources": [
+          {
+            "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
+            "publisher": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
+            "date": "2026-12-28",
+            "quote": "On Sunday night stateside, Trump said on Truth Social that 'The Federal Reserve, not China, Russia, or anyone else, is our Country's biggest and most dangerous enemy.'",
+            "verified": "ok",
+            "httpStatus": 200
+          },
+          {
+            "title": "Trump calls the Fed America's biggest enemy. Here's why — and why he can't stop rate hikes.",
+            "publisher": "MarketWatch",
+            "url": "https://www.marketwatch.com/story/trump-calls-the-fed-americas-biggest-enemy-heres-why-and-why-he-cant-stop-rate-hikes-4ae8f598?mod=mw_rss_topstories",
+            "date": "2026-12-28",
+            "quote": "Trump calls the Fed America's biggest enemy. Here's why — and why he can't stop rate hikes.",
+            "verified": "unverified",
+            "httpStatus": 401
+          }
+        ]
+      },
+      {
+        "headline": "트럼프, AI 칩 수출 제한 법안에 서명 안 한다",
+        "easy": "트럼프 대통령이 AI 반도체의 해외 수출을 강하게 제한하는 법안에는 서명하지 않겠다고 밝혔다. 서명을 거부하는 이유는 기사에 안 나왔다. 같은 날 중국으로의 수출 규제가 반도체를 넘어 AI 산업 전반을 때릴 수 있다는 분석도 나왔다. 법으로 묶이지 않더라도 행정부가 정할 규제 범위는 여전히 정해지지 않았다.",
+        "whyMatters": "수출 제한이 법으로 굳어지지 않는 쪽은 반도체와 AI 서버·장비 업종에 유리하다. 반대로 행정부가 규제를 넓히면 기술 업종 전반의 중국 매출 전망이 깎인다.",
+        "impact": "neutral",
+        "sources": [
+          {
+            "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+            "publisher": "BBC Business",
+            "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+            "date": "2026-12-28",
+            "quote": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+            "verified": "ok",
+            "httpStatus": 200
+          },
+          {
+            "title": "It's not just chips — how new controls on exports to China could hit the broader AI trade",
+            "publisher": "MarketWatch",
+            "url": "https://www.marketwatch.com/story/its-not-just-chips-how-new-controls-on-exports-to-china-could-hit-the-broader-ai-trade-7a982943?mod=mw_rss_topstories",
+            "date": "2026-12-28",
+            "quote": "It's not just chips — how new controls on exports to China could hit the broader AI trade",
+            "verified": "unverified",
+            "httpStatus": 401
+          }
+        ]
+      },
+      {
+        "headline": "1월 1일 캐나다 자동차 관세 50%로 두 배 될 수도",
+        "easy": "캐나다에서 들어오는 완성차와 부품 관세가 1월 1일부터 50%로 두 배가 될 수 있다. 무역 협상에 진전이 없자 트럼프 대통령이 지난 8월 이 날짜를 예고했기 때문이다. 지금은 2025년부터 적용된 완성차 25%·부품 25%가 매겨지고 있다. 실제 시행 여부는 아직 정해지지 않았다.",
+        "whyMatters": "캐나다에 공장을 둔 자동차·자동차부품 업종은 원가가 올라 불리하다. 미국 안에서만 만드는 업체는 상대적으로 덜 다친다.",
+        "impact": "down",
+        "sources": [
+          {
+            "title": "Trump could hike tariffs on Canadian vehicles and auto parts to 50% on Jan. 1",
+            "publisher": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/28/trump-canada-auto-tariffs-jan-1.html",
+            "date": "2026-12-28",
+            "quote": "Tariffs on automotive parts and vehicles imported from Canada to the U.S. could double to 50% on Friday, though their implementation remains up in the air.",
+            "verified": "ok",
+            "httpStatus": 200
+          }
+        ]
+      },
+      {
+        "headline": "미국, 쿠바 타격… 쿠바 영공 민항기 운항 금지",
+        "easy": "미국이 쿠바의 무인 무기 프로그램과 관련된 표적을 정밀 타격했다고 발표했다. 트럼프 대통령은 쿠바가 미 본토에 대한 직접적 위협이었다고 이유를 밝혔다. 공격 뒤 FAA(미 연방항공청)가 미국 민항기의 쿠바 영공 통과를 금지해 항공편이 우회하고 있다. 중남미 노선의 비행 시간과 연료비가 늘어난다.",
+        "whyMatters": "항공 업종은 우회 비행으로 비용이 늘어 불리하고, 방위산업은 긴장이 길어질수록 유리하다. 중남미 여행 수요가 줄면 여행·호텔 업종에도 부담이다.",
+        "impact": "down",
+        "sources": [
+          {
+            "title": "Trump says Cuba posed 'direct threat to our homeland' after U.S. attacks island",
+            "publisher": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
+            "date": "2026-12-28",
+            "quote": "The strike took place at 1:57 a.m. ET \"against targets associated with Cuba's unmanned weapons program,\" according to military leadership present at the news conference.",
+            "verified": "ok",
+            "httpStatus": 200
+          },
+          {
+            "title": "FAA bars U.S. commercial flights from Cuban airspace after attack, flights rerouted",
+            "publisher": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html",
+            "date": "2026-12-28",
+            "quote": "FAA bars U.S. commercial flights from Cuban airspace after attack, flights rerouted",
+            "verified": "ok",
+            "httpStatus": 200
+          }
+        ]
+      },
+      {
+        "headline": "집은 안 팔리는데 집값은 계속 오른다",
+        "easy": "11월 신규 주택 판매가 1년 전보다 약 26% 줄었다. 기존 주택 판매도 2010년 7월 이후 가장 느린 속도로 떨어졌다. 30년 고정 주택담보대출 금리가 9월 초부터 7%를 넘어 있어 사려는 사람이 줄었기 때문이다. 그런데도 내놓는 매물 자체가 적어 집값은 계속 오르고 있다.",
+        "whyMatters": "거래가 멈춰 있어 주택건설과 가구·건자재 유통 업종에 불리하다. 금리가 내려가야 풀리는 구조라 연준 소식과 묶어서 봐야 한다.",
+        "impact": "down",
+        "sources": [
+          {
+            "title": "The housing market is still struggling, but prices keep rising. Here's why",
+            "publisher": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/28/the-housing-market-is-still-struggling-but-prices-keep-rising-heres-why.html",
+            "date": "2026-12-28",
+            "quote": "Sales of newly built homes in November were nearly 26% lower than the previous November, according to the U.S. Census.",
+            "verified": "ok",
+            "httpStatus": 200
+          }
+        ]
+      },
+      {
+        "headline": "천연가스 값 급락… 포근한 날씨에 공급 과잉 우려",
+        "easy": "천연가스 가격이 날씨가 포근할 것이라는 전망에 크게 떨어졌다. 난방 수요가 줄어 재고가 남는다는 계산이다. 여기에 쿠바 인근 해상 운송 위험으로 수출길이 막히면 미국 안에 가스가 더 쌓인다는 우려가 겹쳤다. 가격이 낮아지면 캐는 쪽은 돈을 덜 벌고 쓰는 쪽은 비용이 준다.",
+        "whyMatters": "천연가스 생산·시추 업종에는 불리하고, 가스를 연료로 쓰는 전력·화학 업종에는 유리하다. 겨울 날씨 전망이 바뀌면 방향도 같이 뒤집힌다.",
+        "impact": "down",
+        "sources": [
+          {
+            "title": "Natural-gas prices tumble on mild weather outlook, as Cuba shipping risks raise supply-glut fears",
+            "publisher": "MarketWatch",
+            "url": "https://www.marketwatch.com/story/this-map-shows-why-the-strike-on-cuba-is-rattling-the-natural-gas-market-700f55bd?mod=mw_rss_topstories",
+            "date": "2026-12-28",
+            "quote": "Natural-gas prices tumble on mild weather outlook, as Cuba shipping risks raise supply-glut fears",
+            "verified": "unverified",
+            "httpStatus": 401
+          }
+        ]
+      }
+    ],
+    "marketNarrative": "지금은 사도 되지만 종목을 골라야 하는 자리다. QQQ 종가 678.67 로 10일선이 20일선 위로 올라섰고 둘 다 오르는 중이며, 빚내서 산 주식(마진부채)도 1년 전보다 +12.1% 로 과열 구간은 아니다. 다만 오늘 소식은 지수 전체보다 업종을 가르는 쪽이다 — 연준 압박은 금리에 민감한 업종을, 반도체 수출 규제는 기술주를, 캐나다 관세는 자동차를 따로 흔든다. 조심할 점은 초록불이 켜진 지 하루밖에 안 됐다는 것으로, 되돌아가면 바로 꺼진다. 이번 주는 1월 1일 캐나다 자동차 관세의 실제 시행 여부를 지켜보면 된다.",
+    "keyRisks": [
+      "신호등 1일째: 10일선이 20일선을 넘은 지 하루라 며칠 밀리면 바로 꺼진다. 한 번에 다 사지 않는 편이 안전하다.",
+      "연준과 백악관의 충돌: 대통령은 금리를 내리라 하고 연준 의장은 물가가 높다며 버티고 있다. 금리 방향이 정해지지 않으면 성장주 변동이 커진다.",
+      "1월 1일 관세: 캐나다 자동차·부품 관세가 50%로 오르면 자동차 업종 원가가 뛴다. 시행될지 아직 정해지지 않아 결과를 미리 반영하기 어렵다.",
+      "수출 규제 범위: 법안은 서명을 안 한다지만 행정부 규제 범위는 미정이다. 중국 매출 비중이 큰 반도체·AI 기업의 전망이 흔들린다."
+    ],
+    "easySummary": [
+      "QQQ 신호등이 막 초록불로 바뀌었다 — 사도 되지만 종목을 골라야 한다.",
+      "연준 금리 압박, 반도체 수출 규제, 1월 1일 캐나다 자동차 관세가 한꺼번에 걸려 있다.",
+      "집은 안 팔리고 천연가스는 급락 — 지수보다 업종별로 방향이 갈리는 날이다."
+    ],
+    "candidateCount": 22,
+    "verified": {
+      "checked": 202,
+      "ok": 262,
+      "unverified": 104,
+      "dead": 0,
+      "stripped": 13,
+      "removed": [
+        {
+          "reason": "중복",
+          "url": "https://www.cnbc.com/2026/10/01/accenture-rallies-more-than-20percent-after-earnings-beat-heads-for-best-day-ever.html"
+        },
+        {
+          "reason": "중복",
+          "url": "https://stockanalysis.com/news/okta-q3-fy2027-earnings-guidance"
+        }
+      ],
+      "numberCut": 35,
+      "numberCuts": [
+        {
+          "sentence": "9월 30일 분기 영업손실이 4억 9,239만 달러로 매출의 약 1.9배 적자다.",
+          "missing": [
+            "1.9"
+          ]
+        },
+        {
+          "sentence": "아직 영업적자(분기 5,841만 달러)이고, 주가수익비율이 약 122배로 높아 성장이 꺾이면 부담이 크다.",
+          "missing": [
+            "5,841만 달러",
+            "122"
+          ]
+        },
+        {
+          "sentence": "회사는 내년(2027 회계연도) AI 매출 전망을 1,150억 달러에서 1,250억 달러로 올렸다.",
+          "missing": [
+            "1,150억 달러"
+          ]
+        },
+        {
+          "sentence": "칩 구성이 맞춤형 칩 중심으로 바뀌면서 매출총이익률(매출에서 원가를 뺀 비율)이 72.6%로 예상보다 낮았다.",
+          "missing": [
+            "72.6"
+          ]
+        },
+        {
+          "sentence": "기존 아일리아는 매출이 41% 줄고 있고, 특허·복제약 압박과 안과 경쟁이 부담이다.",
+          "missing": [
+            "41"
+          ]
+        },
+        {
+          "sentence": "이익은 빠르게 늘지만 매출 증가율은 2026년 들어 7.8~10.2% 수준에 머물러 있다.",
+          "missing": [
+            "10.2"
+          ]
+        },
+        {
+          "sentence": "앞선 두 분기 증가율(41%, 49.5%)보다 더 빨라졌다.",
+          "missing": [
+            "41",
+            "49.5"
+          ]
+        },
+        {
+          "sentence": "직전 분기 영업손실 1,727만 달러에서 적자를 벗어났다.",
+          "missing": [
+            "1,727만 달러"
+          ]
+        },
+        {
+          "sentence": "12월 24일 시장에서는 이 종목의 강한 주가 흐름과 2027년 10억 달러 매출 목표가 주목받았다.",
+          "missing": [
+            "10억 달러"
+          ]
+        },
+        {
+          "sentence": "액센추어는 한 해를 850억 달러의 신규 계약으로 마쳤고 1억 달러 이상 대형 계약도 사상 최고를 기록했다.",
+          "missing": [
+            "850억 달러"
+          ]
+        },
+        {
+          "sentence": "10x 지노믹스는 3분기 실적 발표에서 Atera 출시와 상향된 전망을 내놓았다.",
+          "missing": [
+            "10"
+          ]
+        },
+        {
+          "sentence": "매출은 네 분기 연속 10~12%대로 늘고 있다 — 최근 분기 8.34억 달러로 전년 대비 12.4% 증가했고 그 앞 세 분기는 10.6%·11.2%·11.6%였다.",
+          "missing": [
+            "8.34억 달러",
+            "10",
+            "12.4",
+            "10.6",
+            "11.2",
+            "11.6"
+          ]
+        },
+        {
+          "sentence": "회사는 4분기 매출을 8.37억~8.41억 달러, 성장률 10~11%로 제시했다 — 3분기 12%보다 느려지는 전망이다.",
+          "missing": [
+            "12"
+          ]
+        },
+        {
+          "sentence": "4분기 매출 성장 전망이 10~11%로 3분기 12%보다 느려졌고 전망 하단이 시장 기대치에 못 미쳤다 — 발표 직후 시간외에서 주가가 8.5% 내렸다.",
+          "missing": [
+            "10",
+            "11"
+          ]
+        },
+        {
+          "sentence": "주당 공모가는 100달러이고 인수단이 추가 배정분 120만 주를 전부 행사했다.",
+          "missing": [
+            "120만",
+            "100"
+          ]
+        },
+        {
+          "sentence": "10월 2b상 16주 결과에서 600mg 고용량군의 61%가 PASI 100 에 도달했고 위약군은 0%였다.",
+          "missing": [
+            "2b",
+            "100"
+          ]
+        },
+        {
+          "sentence": "3분기 순손실이 5,000만 달러로 1년 전 3,030만 달러보다 커졌다.",
+          "missing": [
+            "3,030만 달러"
+          ]
+        },
+        {
+          "sentence": "12월 임상 데이터 뒤 증권사 3곳이 목표주가를 올렸다.",
+          "missing": [
+            "3"
+          ]
+        },
+        {
+          "sentence": "적자 폭이 1년 만에 3,030만 달러에서 5,000만 달러로 커졌다.",
+          "missing": [
+            "3,030만 달러"
+          ]
+        },
+        {
+          "sentence": "매출 증가율은 1년 전 대비 11%였다.",
+          "missing": [
+            "11"
+          ]
+        },
+        {
+          "sentence": "9월 분기 매출은 1.88억 달러로 1년 전보다 11% 늘었다.",
+          "missing": [
+            "11"
+          ]
+        },
+        {
+          "sentence": "최근 4개 분기 매출 증가율은 9.8%~11%로 좁은 범위에 머물렀다.",
+          "missing": [
+            "4"
+          ]
+        },
+        {
+          "sentence": "이익률이 네 분기 연속 33~35%대를 지켰다.",
+          "missing": [
+            "33"
+          ]
+        },
+        {
+          "sentence": "회계기준 주당순이익 전망은 6.08~6.15달러다.",
+          "missing": [
+            "6.08",
+            "6.15"
+          ]
+        },
+        {
+          "sentence": "직전 분기 11%보다 낮아 가속이 아니라 소폭 둔화를 예고한 셈이다.",
+          "missing": [
+            "11"
+          ]
+        },
+        {
+          "sentence": "4분기 매출 전망이 9~10%로 직전 분기 11%보다 낮다.",
+          "missing": [
+            "11"
+          ]
+        },
+        {
+          "sentence": "2026년 3분기 순손실은 560만 달러(주당 1.7달러)로, 1년 전 590만 달러(주당 2.1달러)보다 소폭 줄었다.",
+          "missing": [
+            "590만 달러",
+            "2.1"
+          ]
+        },
+        {
+          "sentence": "상장가의 약 4배까지 올랐다는 기사가 나왔다.",
+          "missing": [
+            "4"
+          ]
+        },
+        {
+          "sentence": "분기 매출 296억 달러, 1년 전보다 85.5% 증가했고 앞선 분기(47.9%)보다 증가율이 높아졌다.",
+          "missing": [
+            "47.9"
+          ]
+        },
+        {
+          "sentence": "2분기는 +16.7%, 1분기는 +19%였다.",
+          "missing": [
+            "16.7",
+            "19"
+          ]
+        },
+        {
+          "sentence": "3월 분기 14.3%에서 둔화.",
+          "missing": [
+            "14.3"
+          ]
+        },
+        {
+          "sentence": "2026-05 실적 발표 뒤 주가가 18% 하락했다는 보도.",
+          "missing": [
+            "05"
+          ]
+        },
+        {
+          "sentence": "9월 분기 전년비 321% 증가.",
+          "missing": [
+            "321"
+          ]
+        },
+        {
+          "sentence": "다음 실적(2027-03-11 예상) 때 되풀이될 수 있다.",
+          "missing": [
+            "11"
+          ]
+        },
+        {
+          "sentence": "삼성이 모덱서스를 주당 267.35달러 현금으로 인수하기로 합의했다(2026-12-09).",
+          "missing": [
+            "12",
+            "09"
+          ]
+        }
+      ]
+    },
+    "reusedFrom": null,
+    "researchedOn": "2026-12-29"
   }
 };

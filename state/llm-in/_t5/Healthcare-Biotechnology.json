@@ -1,0 +1,1077 @@
+{
+ "key": "Healthcare|Biotechnology",
+ "sector": "Healthcare",
+ "industry": "Biotechnology",
+ "industryKo": "바이오테크",
+ "frank": 4,
+ "frank25dChg": -2,
+ "finalWrs": 0.2681,
+ "count": 38,
+ "winRatePct": 55.3,
+ "members": [
+  {
+   "ticker": "SLGL",
+   "rs1": 3.616486161804848,
+   "rs3": 2.581325619986742,
+   "rs6": 2.4585963612522894,
+   "rnk1": 0.05,
+   "rnk3": 0.05,
+   "rnk6": 0.05,
+   "ret1d": 0.13,
+   "high52": 89.1,
+   "dollarVolM": 6.9,
+   "marketCap": "0.90B",
+   "name": "솔 젤 테크놀로지스"
+  },
+  {
+   "ticker": "MRNA",
+   "rs1": -0.017309768456493086,
+   "rs3": 0.32661970692090636,
+   "rs6": 2.225243855367918,
+   "rnk1": 34.4,
+   "rnk3": 8.16,
+   "rnk6": 0.14,
+   "ret1d": -6.39,
+   "high52": 83.12,
+   "dollarVolM": 2054.8,
+   "marketCap": "101.50B",
+   "name": "모더나"
+  },
+  {
+   "ticker": "KOD",
+   "rs1": -0.03384687850994316,
+   "rs3": 0.22821541844757592,
+   "rs6": 1.8167212106178203,
+   "rnk1": 41.61,
+   "rnk3": 21.96,
+   "rnk6": 0.23,
+   "ret1d": -1.24,
+   "high52": 76.98,
+   "dollarVolM": 118.5,
+   "marketCap": "7.92B",
+   "name": "코디악 사이언시스"
+  },
+  {
+   "ticker": "REGN",
+   "rs1": 0.003899949904656863,
+   "rs3": 0.5005654282194059,
+   "rs6": 0.6157452281014671,
+   "rnk1": 24.66,
+   "rnk3": 1.22,
+   "rnk6": 2.75,
+   "ret1d": -0.91,
+   "high52": 97.38,
+   "dollarVolM": 686.1,
+   "marketCap": "108.57B",
+   "name": "리제네론 파머슈티컬스"
+  },
+  {
+   "ticker": "ONC",
+   "rs1": 0.021319414706146546,
+   "rs3": 0.3292131896468867,
+   "rs6": 0.523525622394204,
+   "rnk1": 19.43,
+   "rnk3": 7.62,
+   "rnk6": 3.74,
+   "ret1d": -1.26,
+   "high52": 97.6,
+   "dollarVolM": 54.8,
+   "marketCap": "51.69B",
+   "name": "비원 메디신(ADR)"
+  },
+  {
+   "ticker": "INSM",
+   "rs1": -0.04480857853753682,
+   "rs3": 0.6526282410840942,
+   "rs6": 0.5053422208617028,
+   "rnk1": 47.84,
+   "rnk3": 0.41,
+   "rnk6": 4.1,
+   "ret1d": 0.3,
+   "high52": 91.5,
+   "dollarVolM": 443.1,
+   "marketCap": "37.32B",
+   "name": "인스메드"
+  },
+  {
+   "ticker": "ORKA",
+   "rs1": 0.047125856830806216,
+   "rs3": 0.5171406175937243,
+   "rs6": 0.46010720117908094,
+   "rnk1": 13.93,
+   "rnk3": 1.04,
+   "rnk6": 5,
+   "ret1d": -0.52,
+   "high52": 96.09,
+   "dollarVolM": 127,
+   "marketCap": "9.43B",
+   "name": "오루카 테라퓨틱스"
+  },
+  {
+   "ticker": "KYMR",
+   "rs1": -0.1779345747560074,
+   "rs3": 0.46483012195284873,
+   "rs6": 0.3755664244955799,
+   "rnk1": 94.91,
+   "rnk3": 2.12,
+   "rnk6": 8.16,
+   "ret1d": -0.75,
+   "high52": 83.44,
+   "dollarVolM": 111.1,
+   "marketCap": "15.13B",
+   "name": "키메라 테라퓨틱스"
+  },
+  {
+   "ticker": "HALO",
+   "rs1": 0.035407612708008,
+   "rs3": 0.040963503054437606,
+   "rs6": 0.31701058914435115,
+   "rnk1": 16.28,
+   "rnk3": 59.47,
+   "rnk6": 11.5,
+   "ret1d": -0.89,
+   "high52": 76.39,
+   "dollarVolM": 71.7,
+   "marketCap": "11.77B",
+   "name": "할로자임 테라퓨틱스"
+  },
+  {
+   "ticker": "MANE",
+   "rs1": 0.09908768277447888,
+   "rs3": 0.35558789719300027,
+   "rs6": 0.3041199008225464,
+   "rnk1": 7.89,
+   "rnk3": 5.09,
+   "rnk6": 12.49,
+   "ret1d": -1.49,
+   "high52": 95.18,
+   "dollarVolM": 42.6,
+   "marketCap": "6.39B",
+   "name": "VERADERMICS INC"
+  },
+  {
+   "ticker": "ARGX",
+   "rs1": 0.11456842269375084,
+   "rs3": 0.31518011501840454,
+   "rs6": 0.302638446552312,
+   "rnk1": 6.54,
+   "rnk3": 9.06,
+   "rnk6": 12.67,
+   "ret1d": -0.41,
+   "high52": 94.84,
+   "dollarVolM": 166.2,
+   "marketCap": "72.78B",
+   "name": "아제닉스(ADR)"
+  },
+  {
+   "ticker": "TARS",
+   "rs1": -0.08540932955226141,
+   "rs3": 0.09558559325517868,
+   "rs6": 0.17067103368709896,
+   "rnk1": 69.39,
+   "rnk3": 49.37,
+   "rnk6": 25.65,
+   "ret1d": -2.5,
+   "high52": 83.42,
+   "dollarVolM": 39.1,
+   "marketCap": "3.86B",
+   "name": "타서스 파머슈티컬스"
+  },
+  {
+   "ticker": "PVLA",
+   "rs1": -0.043971088662300685,
+   "rs3": 0.31222499793605807,
+   "rs6": 0.16641229807413827,
+   "rnk1": 47.11,
+   "rnk3": 9.51,
+   "rnk6": 26.65,
+   "ret1d": -2.68,
+   "high52": 85.82,
+   "dollarVolM": 38.7,
+   "marketCap": "2.45B",
+   "name": null
+  },
+  {
+   "ticker": "RYTM",
+   "rs1": 0.018623456200550302,
+   "rs3": 0.4519531191496443,
+   "rs6": 0.16024108247421323,
+   "rnk1": 20.24,
+   "rnk3": 2.57,
+   "rnk6": 27.28,
+   "ret1d": 0.2,
+   "high52": 99.07,
+   "dollarVolM": 129.4,
+   "marketCap": "8.86B",
+   "name": null
+  },
+  {
+   "ticker": "SYRE",
+   "rs1": -0.0639339468323218,
+   "rs3": 0.2243450298544033,
+   "rs6": 0.11855828157913918,
+   "rnk1": 58.39,
+   "rnk3": 22.68,
+   "rnk6": 33.05,
+   "ret1d": -2.98,
+   "high52": 92.3,
+   "dollarVolM": 88.7,
+   "marketCap": "10.04B",
+   "name": null
+  },
+  {
+   "ticker": "PTGX",
+   "rs1": 0.06569050013979927,
+   "rs3": 0.15721609556288396,
+   "rs6": 0.11008198488037481,
+   "rnk1": 11.32,
+   "rnk3": 37.47,
+   "rnk6": 34.67,
+   "ret1d": -1.99,
+   "high52": 92.91,
+   "dollarVolM": 69.8,
+   "marketCap": "9.95B",
+   "name": null
+  },
+  {
+   "ticker": "VRTX",
+   "rs1": -0.06689937810125006,
+   "rs3": 0.11491180794004055,
+   "rs6": 0.09171280300158208,
+   "rnk1": 60.01,
+   "rnk3": 45.67,
+   "rnk6": 37.92,
+   "ret1d": -0.55,
+   "high52": 91.39,
+   "dollarVolM": 342.4,
+   "marketCap": "133.21B",
+   "name": null
+  },
+  {
+   "ticker": "DNTH",
+   "rs1": -0.06340092582377063,
+   "rs3": 0.20833837495926402,
+   "rs6": 0.056147067066654496,
+   "rnk1": 57.94,
+   "rnk3": 26.65,
+   "rnk6": 43.78,
+   "ret1d": -1.59,
+   "high52": 84.26,
+   "dollarVolM": 70,
+   "marketCap": "6.13B",
+   "name": null
+  },
+  {
+   "ticker": "PRAX",
+   "rs1": -0.1257817685218327,
+   "rs3": 0.23519764402153248,
+   "rs6": 0.035472950683295076,
+   "rnk1": 83.54,
+   "rnk3": 20.78,
+   "rnk6": 48.74,
+   "ret1d": -1.68,
+   "high52": 80.82,
+   "dollarVolM": 101.4,
+   "marketCap": "9.39B",
+   "name": null
+  },
+  {
+   "ticker": "INCY",
+   "rs1": -0.11422421347007158,
+   "rs3": 0.05749793308387978,
+   "rs6": 0.0161112473417574,
+   "rnk1": 79.4,
+   "rnk3": 56.13,
+   "rnk6": 52.52,
+   "ret1d": -0.77,
+   "high52": 86.02,
+   "dollarVolM": 84.7,
+   "marketCap": "23.43B",
+   "name": null
+  },
+  {
+   "ticker": "JAZZ",
+   "rs1": -0.0759736849166893,
+   "rs3": 0.10718088011587551,
+   "rs6": 0.003965043948503166,
+   "rnk1": 63.71,
+   "rnk3": 47.11,
+   "rnk6": 54.78,
+   "ret1d": -0.74,
+   "high52": 89.52,
+   "dollarVolM": 63.6,
+   "marketCap": "15.42B",
+   "name": null
+  },
+  {
+   "ticker": "TECH",
+   "rs1": 0,
+   "rs3": 0,
+   "rs6": 0,
+   "rnk1": 27.1,
+   "rnk3": 68.3,
+   "rnk6": 56.54,
+   "ret1d": null,
+   "high52": 99.99,
+   "dollarVolM": 482.5,
+   "marketCap": "11.47B",
+   "name": null
+  },
+  {
+   "ticker": "RVMD",
+   "rs1": -0.004047149709654203,
+   "rs3": -0.037147062780771525,
+   "rs6": -0.002865456427267772,
+   "rnk1": 29.35,
+   "rnk3": 76.33,
+   "rnk6": 58.39,
+   "ret1d": -2.02,
+   "high52": 80.69,
+   "dollarVolM": 175.5,
+   "marketCap": "39.95B",
+   "name": null
+  },
+  {
+   "ticker": "ASND",
+   "rs1": -0.10996104791737296,
+   "rs3": 0.23261894213595785,
+   "rs6": -0.014467386069871024,
+   "rnk1": 78.31,
+   "rnk3": 21.24,
+   "rnk6": 61,
+   "ret1d": -1.4,
+   "high52": 91.26,
+   "dollarVolM": 102.5,
+   "marketCap": "17.42B",
+   "name": null
+  },
+  {
+   "ticker": "KRYS",
+   "rs1": -0.040781116267209615,
+   "rs3": 0.1588888503417088,
+   "rs6": -0.024952697589882666,
+   "rnk1": 45.67,
+   "rnk3": 37.02,
+   "rnk6": 63.44,
+   "ret1d": -0.92,
+   "high52": 91.43,
+   "dollarVolM": 29,
+   "marketCap": "10.46B",
+   "name": null
+  },
+  {
+   "ticker": "LGND",
+   "rs1": -0.12822199700873732,
+   "rs3": 0.038339797582810406,
+   "rs6": -0.03885246698116057,
+   "rnk1": 84.45,
+   "rnk3": 60.01,
+   "rnk6": 66.5,
+   "ret1d": 0.44,
+   "high52": 88.47,
+   "dollarVolM": 19.2,
+   "marketCap": "5.76B",
+   "name": null
+  },
+  {
+   "ticker": "BNTX",
+   "rs1": -0.12228621689823296,
+   "rs3": -0.0722231910237275,
+   "rs6": -0.0826547531332636,
+   "rnk1": 82.19,
+   "rnk3": 81.47,
+   "rnk6": 73.99,
+   "ret1d": -1.9,
+   "high52": 65.92,
+   "dollarVolM": 63.2,
+   "marketCap": "20.66B",
+   "name": null
+  },
+  {
+   "ticker": "CORT",
+   "rs1": 0.1516536147830348,
+   "rs3": -0.21998843191442952,
+   "rs6": -0.10239194445704082,
+   "rnk1": 4.82,
+   "rnk3": 93.73,
+   "rnk6": 75.79,
+   "ret1d": -1.61,
+   "high52": 62.82,
+   "dollarVolM": 63.1,
+   "marketCap": "8.83B",
+   "name": null
+  },
+  {
+   "ticker": "MIRM",
+   "rs1": -0.06278833755535256,
+   "rs3": 0.3644157197621492,
+   "rs6": -0.12071190344120343,
+   "rnk1": 57.21,
+   "rnk3": 4.64,
+   "rnk6": 78.94,
+   "ret1d": -1.39,
+   "high52": 82.67,
+   "dollarVolM": 33,
+   "marketCap": "7.12B",
+   "name": null
+  },
+  {
+   "ticker": "BLTE",
+   "rs1": -0.14419594106168326,
+   "rs3": -0.14519383579114348,
+   "rs6": -0.13151684836491545,
+   "rnk1": 88.41,
+   "rnk3": 88.14,
+   "rnk6": 80.75,
+   "ret1d": -0.18,
+   "high52": 62.83,
+   "dollarVolM": 9.8,
+   "marketCap": "5.11B",
+   "name": null
+  },
+  {
+   "ticker": "MDGL",
+   "rs1": 0.005375445768073396,
+   "rs3": -0.010703537967079027,
+   "rs6": -0.15629831046833065,
+   "rnk1": 23.67,
+   "rnk3": 70.47,
+   "rnk6": 83.09,
+   "ret1d": -0.79,
+   "high52": 75.42,
+   "dollarVolM": 78,
+   "marketCap": "10.59B",
+   "name": null
+  },
+  {
+   "ticker": "PCVX",
+   "rs1": -0.3464520988705931,
+   "rs3": -0.12655664977513797,
+   "rs6": -0.202723968853945,
+   "rnk1": 99.77,
+   "rnk3": 86.34,
+   "rnk6": 87.96,
+   "ret1d": -2.55,
+   "high52": 48.77,
+   "dollarVolM": 32.3,
+   "marketCap": "7.19B",
+   "name": null
+  },
+  {
+   "ticker": "INBX",
+   "rs1": -0.13562297339617918,
+   "rs3": -0.17312697039737984,
+   "rs6": -0.20716537988922645,
+   "rnk1": 86.61,
+   "rnk3": 90.76,
+   "rnk6": 88.32,
+   "ret1d": -2.92,
+   "high52": 46.86,
+   "dollarVolM": 5.6,
+   "marketCap": "1.11B",
+   "name": null
+  },
+  {
+   "ticker": "MNPR",
+   "rs1": -0.1658624212633938,
+   "rs3": 0.0276157592379163,
+   "rs6": -0.21528736805796622,
+   "rnk1": 92.56,
+   "rnk3": 62.53,
+   "rnk6": 88.95,
+   "ret1d": -3.25,
+   "high52": 58.96,
+   "dollarVolM": 6.5,
+   "marketCap": "0.52B",
+   "name": null
+  },
+  {
+   "ticker": "ABVX",
+   "rs1": -0.07220450851986525,
+   "rs3": -0.0724653078749402,
+   "rs6": -0.3774160106176391,
+   "rnk1": 61.81,
+   "rnk3": 81.56,
+   "rnk6": 96.44,
+   "ret1d": 1.05,
+   "high52": 54.22,
+   "dollarVolM": 56.5,
+   "marketCap": "6.95B",
+   "name": null
+  },
+  {
+   "ticker": "AXSM",
+   "rs1": -0.09342316159652247,
+   "rs3": -0.14370371105564916,
+   "rs6": -0.38384985836116287,
+   "rnk1": 72.18,
+   "rnk3": 87.87,
+   "rnk6": 96.62,
+   "ret1d": -1.87,
+   "high52": 54.06,
+   "dollarVolM": 71.2,
+   "marketCap": "7.54B",
+   "name": null
+  },
+  {
+   "ticker": "CELC",
+   "rs1": -0.20224136154773772,
+   "rs3": -0.12118674201647185,
+   "rs6": -0.4081140941336168,
+   "rnk1": 97.34,
+   "rnk3": 85.62,
+   "rnk6": 97.16,
+   "ret1d": -1.91,
+   "high52": 39.55,
+   "dollarVolM": 30.2,
+   "marketCap": "2.99B",
+   "name": null
+  },
+  {
+   "ticker": "ALNY",
+   "rs1": 0.02511380659159016,
+   "rs3": -0.16354843834588279,
+   "rs6": -0.41873185190436535,
+   "rnk1": 18.26,
+   "rnk3": 89.95,
+   "rnk6": 97.61,
+   "ret1d": 1.16,
+   "high52": 40.74,
+   "dollarVolM": 228.9,
+   "marketCap": "23.04B",
+   "name": null
+  }
+ ],
+ "evidence": {
+  "SLGL": {
+   "cnbc": [],
+   "reports": [],
+   "news": [
+    {
+     "title": "Recent Price Trend in SolGel Technologies (SLGL) is Your Friend, Here's Why",
+     "url": "https://www.nasdaq.com/articles/recent-price-trend-solgel-technologies-slgl-your-friend-heres-why",
+     "date": "2026-12-01",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Sol-Gel (SLGL) Surges 217% In Premarket As Phase 3 Gorlin Trial Meets Primary Endpoint",
+     "url": "https://www.nasdaq.com/articles/sol-gel-slgl-surges-217-premarket-phase-3-gorlin-trial-meets-primary-endpoint",
+     "date": "2026-11-30",
+     "publisher": "RTTNews"
+    },
+    {
+     "title": "Sol-Gel (SLGL) Surges 53% Overnight Ahead Of Phase 3 Gorlin Syndrome Results",
+     "url": "https://www.nasdaq.com/articles/sol-gel-slgl-surges-53-overnight-ahead-phase-3-gorlin-syndrome-results",
+     "date": "2026-11-30",
+     "publisher": "RTTNews"
+    },
+    {
+     "title": "Sol-Gel Technologies Ltd. (SLGL) Reports Q3 Loss, Misses Revenue Estimates",
+     "url": "https://www.nasdaq.com/articles/sol-gel-technologies-ltd-slgl-reports-q3-loss-misses-revenue-estimates",
+     "date": "2026-11-12",
+     "publisher": "Zacks"
+    }
+   ]
+  },
+  "MRNA": {
+   "cnbc": [
+    {
+     "title": "The S&P 500's biggest winner this year isn't an AI name",
+     "url": "https://www.cnbc.com/2026/12/22/the-sp-500s-biggest-winner-this-year-isnt-an-ai-name-how-to-trade-it-from-here.html",
+     "date": "2026-12-22",
+     "publisher": "CNBC",
+     "kind": "article"
+    },
+    {
+     "title": "Josh Brown says this stock is the perfect combination of growth and defensiveness",
+     "url": "https://www.cnbc.com/2026/12/17/josh-brown-says-this-best-stock-is-the-perfect-combination-of-secular-growth-and-defensiveness.html",
+     "date": "2026-12-17",
+     "publisher": "CNBC",
+     "kind": "article"
+    },
+    {
+     "title": "Jim Cramer breaks down the best and worst stocks of 2026",
+     "url": "https://www.cnbc.com/investingclub/video/2026/12/22/jim-cramer-breaks-down-the-best-and-worst-stocks-of-2026.html",
+     "date": "2026-12-22",
+     "publisher": "CNBC",
+     "kind": "video"
+    },
+    {
+     "title": "How Julia Spina is playing Moderna after its 700% surge",
+     "url": "https://www.cnbc.com/video/2026/12/22/how-julia-spina-is-playing-moderna-after-its-700percent-surge.html",
+     "date": "2026-12-22",
+     "publisher": "CNBC",
+     "kind": "video"
+    },
+    {
+     "title": "News Update – Market Close",
+     "url": "https://www.cnbc.com/video/2026/12/17/post-market-wrap-december-17-2026.html",
+     "date": "2026-12-17",
+     "publisher": "CNBC",
+     "kind": "video"
+    },
+    {
+     "title": "CNBC Markets Now: December 17, 2026",
+     "url": "https://www.cnbc.com/video/2026/12/17/cnbc-markets-now-december-17-2026.html",
+     "date": "2026-12-17",
+     "publisher": "CNBC",
+     "kind": "video"
+    }
+   ],
+   "reports": [
+    {
+     "title": "[모더나 (NAS:MRNA)] 빅파마의 기로",
+     "broker": "신한투자증권",
+     "analyst": "하헌호",
+     "date": "2026-11-09",
+     "summary": "- 항암 백신, 흑색종으로 내년 승인 예상, 신장암 임상 2상 결과 발표 예정. 항암제(mRNA-2808) ASH에서 데이터 공개로 종양 부문 경쟁력 입증- 3Q26 매출, Non-GAAP EPS는 각 13.1억달러(+29.2% YoY, +805.5% QoQ), 0.38달러로 컨센서스 상회.- 항암 백신, 흑색종 승인 가시화 및 신장암에서도 성과 가능성. 경쟁사 개 발은 부진해 주도적 입지. 단기 밸류 부담으로 중장기 성장 모멘텀에 집중",
+     "url": "https://rreport.einfomax.co.kr/report/eqmkeqmgkelkxezgcgxeggm.pdf",
+     "via": "연합인포맥스"
+    },
+    {
+     "title": "[모더나 (NAS:MRNA)] [3Q26 Preview] 분기 실적보다 파이프라인 일정 확인이 먼저, 투자의견 중립 유지",
+     "broker": "대신증권",
+     "analyst": "조재운",
+     "date": "2026-10-28",
+     "summary": "- 11월 6일 발표에서는 분기 손익보다 임상 결과의 검증이 더 중요- 머크와 공동 개발한 흑색종 백신 3상 결과로 밸류에이션 기준이 달라졌음- 3분기 매출 컨센서스가 회사 가이던스 산술 범위 상단을 넘어서 있음",
+     "url": "https://rreport.einfomax.co.kr/report/eqmieklkkcxggkigcgxeggm.pdf",
+     "via": "연합인포맥스"
+    },
+    {
+     "title": "[모더나 (NAS:MRNA)] [Issue & News] 머크 공동개발 흑색종 백신 3상 데이터 공개 후 급락 - 파이프라인 가치는 증명됐지만 매출 기여는 없다",
+     "broker": "대신증권",
+     "analyst": "조재운",
+     "date": "2026-10-23",
+     "summary": "- 흑색종 백신 3상 전체 데이터 공개, 재발·사망 위험 42% 감소- 모더나 주가 급락, 선반영된 기대에 대한 차익실현 성격- 밸류에이션 부담·다른 암종 확장성 입증이 다음 관찰 변수",
+     "url": "https://rreport.einfomax.co.kr/report/eqmgqekxkzgeimzgcgxeggm.pdf",
+     "via": "연합인포맥스"
+    }
+   ],
+   "news": [
+    {
+     "title": "Moderna (MRNA), Recordati (RICFY) Report Positive Pivotal Data For Propionic Acidemia Therapy",
+     "url": "https://www.nasdaq.com/articles/moderna-mrna-recordati-ricfy-report-positive-pivotal-data-propionic-acidemia-therapy",
+     "date": "2026-12-28",
+     "publisher": "RTTNews"
+    }
+   ]
+  },
+  "KOD": {
+   "cnbc": [
+    {
+     "title": "Lightning Round: I like Monster over Celsius, says Jim Cramer",
+     "url": "https://www.cnbc.com/video/2026/12/17/lightning-round-i-like-monster-over-celsius-says-jim-cramer.html",
+     "date": "2026-12-17",
+     "publisher": "CNBC",
+     "kind": "video"
+    }
+   ],
+   "reports": [
+    {
+     "title": "[코디악 사이언시스 (NAS:KOD)] 6개월 지속성으로 높아진 안과 치료의 기준",
+     "broker": "키움증권",
+     "analyst": "허혜민",
+     "date": "2026-09-30",
+     "summary": "- Zenkuda가 습성 황반변성 3상에서 환자 54%에 6개월에 1회 투여하며 아일리아 대비 비열등 입증하며 주가 약 170% 상승- wAMD, 당뇨병망막병증(DR), 망막정맥폐쇄(RVO) 3개 적응증 4Q26 신약 신청(BLA)- 다만 2Q26말 현금은 $125.9M으로 상업화 전 증자 가능성 높음",
+     "url": "https://rreport.einfomax.co.kr/report/eqmcqgclimxgqmkgcgxeggm.pdf",
+     "via": "연합인포맥스"
+    }
+   ],
+   "news": []
+  },
+  "REGN": {
+   "cnbc": [
+    {
+     "title": "Regeneron's growth engines and pipeline promise",
+     "url": "https://www.cnbc.com/2026/12/01/regeneron-stock-outlook.html",
+     "date": "2026-12-01",
+     "publisher": "CNBC",
+     "kind": "article"
+    },
+    {
+     "title": "Thursday's biggest analyst calls: Nvidia, CoreWeave, Walmart, Crocs, CarMax",
+     "url": "https://www.cnbc.com/2026/10/15/thursday-big-wall-street-analyst-calls-like-coreweave.html",
+     "date": "2026-10-15",
+     "publisher": "CNBC",
+     "kind": "article"
+    },
+    {
+     "title": "Staff Picks: This pharmaceutical play has plenty of cash and a promising development pipeline",
+     "url": "https://www.cnbc.com/video/2026/12/01/staff-picks-this-pharmaceutical-play-has-plenty-of-cash-and-a-promising-development-pipeline.html",
+     "date": "2026-12-01",
+     "publisher": "CNBC",
+     "kind": "video"
+    },
+    {
+     "title": "Final Trades: Invesco S&P 500 Equal Weight, Cleveland-Cliffs, UnitedHealth and Regeneron",
+     "url": "https://www.cnbc.com/video/2026/11/02/final-trades-invesco-sp-500-equal-weight-cleveland-cliffs-unitedhealth-and-regeneron.html",
+     "date": "2026-11-02",
+     "publisher": "CNBC",
+     "kind": "video"
+    },
+    {
+     "title": "Calls of the Day: Adobe, eBay and Regeneron",
+     "url": "https://www.cnbc.com/video/2026/10/12/calls-of-the-day-adobe-ebay-and-regeneron.html",
+     "date": "2026-10-12",
+     "publisher": "CNBC",
+     "kind": "video"
+    }
+   ],
+   "reports": [],
+   "news": [
+    {
+     "title": "REGN or CSLLY: Which Is the Better Value Stock Right Now?",
+     "url": "https://www.nasdaq.com/articles/regn-or-cslly-which-better-value-stock-right-now-0",
+     "date": "2026-12-22",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "REGN's Pasatru Secures Positive CHMP Opinion for Rare Bone Disorder",
+     "url": "https://www.nasdaq.com/articles/regns-pasatru-secures-positive-chmp-opinion-rare-bone-disorder",
+     "date": "2026-12-14",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "EU Committee Recommends Approval Of Regeneron's (REGN) Pasatru For Rare Bone-Forming Disease",
+     "url": "https://www.nasdaq.com/articles/eu-committee-recommends-approval-regenerons-regn-pasatru-rare-bone-forming-disease",
+     "date": "2026-12-11",
+     "publisher": "RTTNews"
+    }
+   ]
+  },
+  "ONC": {
+   "cnbc": [
+    {
+     "title": "Goldman picks China healthcare stocks for a post-AI trade",
+     "url": "https://www.cnbc.com/2026/09/13/goldman-picks-china-healthcare-stocks-for-a-post-ai-trade.html",
+     "date": "2026-09-13",
+     "publisher": "CNBC",
+     "kind": "article"
+    }
+   ],
+   "reports": [],
+   "news": [
+    {
+     "title": "Compared to Estimates, BeOne Medicines Ltd. - Sponsored ADR  (ONC) Q3 Earnings: A Look at Key Metrics",
+     "url": "https://www.nasdaq.com/articles/compared-estimates-beone-medicines-ltd-sponsored-adr-onc-q3-earnings-look-key-metrics",
+     "date": "2026-11-05",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "BeOne Medicines (ONC) Q3 2026 Earnings Call Transcript",
+     "url": "https://www.nasdaq.com/articles/beone-medicines-onc-q3-2026-earnings-call-transcript",
+     "date": "2026-11-05",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "Gear Up for BeOne Medicines Ltd. - Sponsored ADR  (ONC) Q3 Earnings: Wall Street Estimates for Key Metrics",
+     "url": "https://www.nasdaq.com/articles/gear-beone-medicines-ltd-sponsored-adr-onc-q3-earnings-wall-street-estimates-key-metrics",
+     "date": "2026-11-03",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "All You Need to Know About BeOne Medicines Ltd. - Sponsored ADR  (ONC) Rating Upgrade to Strong Buy",
+     "url": "https://www.nasdaq.com/articles/all-you-need-know-about-beone-medicines-ltd-sponsored-adr-onc-rating-upgrade-strong-buy",
+     "date": "2026-10-15",
+     "publisher": "Zacks"
+    }
+   ]
+  },
+  "INSM": {
+   "cnbc": [
+    {
+     "title": "CCTV Weekly Script 27/11/26",
+     "url": "https://www.cnbc.com/2026/11/27/cctv-weekly-script-271126.html",
+     "date": "2026-11-27",
+     "publisher": "CNBC",
+     "kind": "article"
+    },
+    {
+     "title": "Sanofi to buy Insmed in pharma’s biggest deal in three years",
+     "url": "https://www.cnbc.com/2026/11/24/insmed-sanofi-deal-stock-pharma.html",
+     "date": "2026-11-24",
+     "publisher": "CNBC",
+     "kind": "article"
+    },
+    {
+     "title": "CNBC Markets Now: November 24, 2026",
+     "url": "https://www.cnbc.com/video/2026/11/24/cnbc-markets-now-november-24-2026.html",
+     "date": "2026-11-24",
+     "publisher": "CNBC",
+     "kind": "video"
+    },
+    {
+     "title": "More Big Pharma deals could be coming in the next year, says Mizuho's Jared Holz",
+     "url": "https://www.cnbc.com/video/2026/11/24/more-big-pharma-deals-could-be-coming-in-the-next-year-says-mizuhos-jared-holz.html",
+     "date": "2026-11-24",
+     "publisher": "CNBC",
+     "kind": "video"
+    },
+    {
+     "title": "News Update – Late Morning",
+     "url": "https://www.cnbc.com/video/2026/11/24/the-late-morning-rundown-november-24-2026.html",
+     "date": "2026-11-24",
+     "publisher": "CNBC",
+     "kind": "video"
+    },
+    {
+     "title": "News Update – Market Open",
+     "url": "https://www.cnbc.com/video/2026/11/24/market-open-november-24-2026.html",
+     "date": "2026-11-24",
+     "publisher": "CNBC",
+     "kind": "video"
+    }
+   ],
+   "reports": [],
+   "news": [
+    {
+     "title": "AGIO Stock Rises 8.4%: Is a Buyout on the Cards Post SNY/INSM Deal?",
+     "url": "https://www.nasdaq.com/articles/agio-stock-rises-84-buyout-cards-post-sny-insm-deal",
+     "date": "2026-11-25",
+     "publisher": "Zacks"
+    }
+   ]
+  },
+  "ORKA": {
+   "cnbc": [],
+   "reports": [],
+   "news": [
+    {
+     "title": "Oruka Therapeutics (ORKA) Prices Upsized $800 Mln Public Offering At $100/Shr",
+     "url": "https://www.nasdaq.com/articles/oruka-therapeutics-orka-prices-upsized-800-mln-public-offering-100-shr",
+     "date": "2026-12-16",
+     "publisher": "RTTNews"
+    },
+    {
+     "title": "Oruka (ORKA) Unveils $500 Mln Offering After Positive Phase 2a Psoriasis Results",
+     "url": "https://www.nasdaq.com/articles/oruka-orka-unveils-500-mln-offering-after-positive-phase-2a-psoriasis-results",
+     "date": "2026-12-15",
+     "publisher": "RTTNews"
+    },
+    {
+     "title": "Oruka Therapeutics (ORKA) Targets Q1 2027 Phase 3 Start After Positive ORKA-001 Results",
+     "url": "https://www.nasdaq.com/articles/oruka-therapeutics-orka-targets-q1-2027-phase-3-start-after-positive-orka-001-results",
+     "date": "2026-12-14",
+     "publisher": "RTTNews"
+    },
+    {
+     "title": "Oruka Expects ORKA-001 52-Week Data In December; Phase 3 Start Planned For 2027",
+     "url": "https://www.nasdaq.com/articles/oruka-expects-orka-001-52-week-data-december-phase-3-start-planned-2027",
+     "date": "2026-11-10",
+     "publisher": "RTTNews"
+    }
+   ]
+  },
+  "KYMR": {
+   "cnbc": [
+    {
+     "title": "Eczema pill could rival Dupixent, says Kymera Therapeutics CEO Nello Mainolfi",
+     "url": "https://www.cnbc.com/video/2026/11/30/eczema-pill-could-rival-dupixent-says-kymera-therapeutics-ceo-nello-mainolfi.html",
+     "date": "2026-11-30",
+     "publisher": "CNBC",
+     "kind": "video"
+    }
+   ],
+   "reports": [],
+   "news": [
+    {
+     "title": "KYMR Crosses Above Average Analyst Target",
+     "url": "https://www.nasdaq.com/articles/kymr-crosses-above-average-analyst-target",
+     "date": "2026-11-24",
+     "publisher": "BNK Invest"
+    },
+    {
+     "title": "Kymera (KYMR) Prices Upsized $1.75 Billion Stock Offering Following Positive Clinical Data",
+     "url": "https://www.nasdaq.com/articles/kymera-kymr-prices-upsized-175-billion-stock-offering-following-positive-clinical-data",
+     "date": "2026-11-24",
+     "publisher": "RTTNews"
+    }
+   ]
+  },
+  "HALO": {
+   "cnbc": [
+    {
+     "title": "Inside Edge’s Todd Gordon: Halozyme Therapeutics are beating estimates; raised full-year guidance",
+     "url": "https://www.cnbc.com/video/2026/10/15/inside-edgeas-todd-gordon-halozyme-therapeutics-are-beating-estimates-raised-full-year-guidance.html",
+     "date": "2026-10-15",
+     "publisher": "CNBC",
+     "kind": "video"
+    }
+   ],
+   "reports": [],
+   "news": [
+    {
+     "title": "HALO Rallies More Than 40% in 6 Months: How Should You Play the Stock?",
+     "url": "https://www.nasdaq.com/articles/halo-rallies-more-40-6-months-how-should-you-play-stock",
+     "date": "2026-11-17",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Will HALO's Partner Royalties Drive Growth for the Rest of 2026?",
+     "url": "https://www.nasdaq.com/articles/will-halos-partner-royalties-drive-growth-rest-2026",
+     "date": "2026-11-11",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Halozyme Therapeutics (HALO) is an Incredible Growth Stock: 3 Reasons Why",
+     "url": "https://www.nasdaq.com/articles/halozyme-therapeutics-halo-incredible-growth-stock-3-reasons-why-0",
+     "date": "2026-11-10",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Are Medical Stocks Lagging  Halozyme Therapeutics (HALO) This Year?",
+     "url": "https://www.nasdaq.com/articles/are-medical-stocks-lagging-halozyme-therapeutics-halo-year",
+     "date": "2026-11-10",
+     "publisher": "Zacks"
+    }
+   ]
+  },
+  "MANE": {
+   "cnbc": [
+    {
+     "title": "This hair loss stock is up 600% since its IPO. Why Cramer sees more upside",
+     "url": "https://www.cnbc.com/2026/12/09/this-stock-is-up-600percent-since-its-ipo-why-cramer-sees-more-upside.html",
+     "date": "2026-12-09",
+     "publisher": "CNBC",
+     "kind": "article"
+    },
+    {
+     "title": "Jim Cramer on Veradermics: I wish I had found my way to this story earlier",
+     "url": "https://www.cnbc.com/video/2026/12/09/jim-cramer-on-veradermics-i-wish-i-had-found-my-way-to-this-story-earlier.html",
+     "date": "2026-12-09",
+     "publisher": "CNBC",
+     "kind": "video"
+    },
+    {
+     "title": "I'm willing to bless Veradermics as a spec position here, says Jim Cramer",
+     "url": "https://www.cnbc.com/video/2026/12/09/im-willing-to-bless-veradermics-as-a-spec-position-here-says-jim-cramer.html",
+     "date": "2026-12-09",
+     "publisher": "CNBC",
+     "kind": "video"
+    }
+   ],
+   "reports": [
+    {
+     "title": "[VERADERMICS INC (NYS:MANE)] 확실한 효과, 관건은 약가",
+     "broker": "대신증권",
+     "analyst": "이희영",
+     "date": "2026-11-04",
+     "summary": "- 남성 탈모 임상 2건 연속 성공, 위약 대비 모발 수 +22.0~29.9개/cm²- 2H26 12개월 장기 데이터, 1H27 여성 탈모 2/3상 결과 발표- 출시 후 관건은 약가와 처방 추이",
+     "url": "https://rreport.einfomax.co.kr/report/eqmixlmkiizgemegcgxeggm.pdf",
+     "via": "연합인포맥스"
+    }
+   ],
+   "news": [
+    {
+     "title": "Can Veradermics (MANE) Climb 27.65% to Reach the Level Wall Street Analysts Expect?",
+     "url": "https://www.nasdaq.com/articles/can-veradermics-mane-climb-2765-reach-level-wall-street-analysts-expect",
+     "date": "2026-06-24",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Veradermics (MANE) Price Target Increased by 39.48% to 128.52",
+     "url": "https://www.nasdaq.com/articles/veradermics-mane-price-target-increased-3948-12852",
+     "date": "2026-05-14",
+     "publisher": "Fintel"
+    },
+    {
+     "title": "Veradermics (MANE) Price Target Increased by 15.32% to 92.14",
+     "url": "https://www.nasdaq.com/articles/veradermics-mane-price-target-increased-1532-9214",
+     "date": "2026-04-29",
+     "publisher": "Fintel"
+    }
+   ]
+  },
+  "ARGX": {
+   "cnbc": [],
+   "reports": [],
+   "news": [
+    {
+     "title": "KMDA or ARGX: Which Is the Better Value Stock Right Now?",
+     "url": "https://www.nasdaq.com/articles/kmda-or-argx-which-better-value-stock-right-now-0",
+     "date": "2026-12-28",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Argenx's(ARGX) Empasiprubart Shows Non-Inferiority To IVIg In Phase 3 MMN Trial; Shares Rise",
+     "url": "https://www.nasdaq.com/articles/argenxsargx-empasiprubart-shows-non-inferiority-ivig-phase-3-mmn-trial-shares-rise",
+     "date": "2026-12-02",
+     "publisher": "RTTNews"
+    },
+    {
+     "title": "KMDA or ARGX: Which Is the Better Value Stock Right Now?",
+     "url": "https://www.nasdaq.com/articles/kmda-or-argx-which-better-value-stock-right-now",
+     "date": "2026-11-25",
+     "publisher": "Zacks"
+    }
+   ]
+  },
+  "TARS": {
+   "cnbc": [],
+   "reports": [],
+   "news": [
+    {
+     "title": "Tarsus (TARS) Q3 2026 Earnings Call Transcript",
+     "url": "https://www.nasdaq.com/articles/tarsus-tars-q3-2026-earnings-call-transcript",
+     "date": "2026-11-04",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "Tarsus Pharmaceuticals, Inc. (TARS) Reports Q3 Loss, Tops Revenue Estimates",
+     "url": "https://www.nasdaq.com/articles/tarsus-pharmaceuticals-inc-tars-reports-q3-loss-tops-revenue-estimates",
+     "date": "2026-11-03",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Earnings Preview: Tarsus Pharmaceuticals, Inc. (TARS) Q3 Earnings Expected to Decline",
+     "url": "https://www.nasdaq.com/articles/earnings-preview-tarsus-pharmaceuticals-inc-tars-q3-earnings-expected-decline",
+     "date": "2026-10-27",
+     "publisher": "Zacks"
+    }
+   ]
+  }
+ },
+ "industryReports": [
+  {
+   "title": "[앤트로픽 (NAS:ANT)] AI로 리만 가설 증명, 바이오·로보틱스로 확장되는 기대감",
+   "broker": "대신증권",
+   "analyst": "김회재",
+   "date": "2026-11-23",
+   "summary": "- Claude로 167년 미해결 난제 리만 가설 증명 발표, 외부 전문가 검증 진행 중- AI가 가설 생성과 검증까지 수행, 과학 연구 자동화 가속 전망- 병목이 지식에서 물리적 실험으로 이동, 바이오·로보틱스 중요성 확대",
+   "url": "https://rreport.einfomax.co.kr/report/eqmzimlglgkmgxzgcgxeggm.pdf",
+   "via": "연합인포맥스",
+   "keyword": "바이오"
+  },
+  {
+   "title": "[이뮤노반트 (NAS:IMVT)] Deeper is better를 증명한 임상",
+   "broker": "키움증권",
+   "analyst": "허혜민",
+   "date": "2026-11-11",
+   "summary": "- 11/9일 D2T RA Period 2에서 IMVT-1402 600mg 1차 평가지표 충족. 300mg은 위약과 결과 동일. IgG 감소 깊이가 효능을 좌우한다는 가설 증명- D2T RA 2차 지표 미달과 CLE·쇼그렌 개발 중단으로 적응증 4개로 압축은 아쉬움- 주가는 발표 당일 약 15% 상승. 2027년 GD·MG 탑라인 기대",
+   "url": "https://rreport.einfomax.co.kr/report/eqmkizemceilxxkgcgxeggm.pdf",
+   "via": "연합인포맥스",
+   "keyword": "임상"
+  },
+  {
+   "title": "[존슨 앤드 존슨 (NYS:JNJ)] [Issue & News] JNJ-6143 임상 1상 PSA 반응률 77% - 전립선암 포트폴리오에 새 작용기전 약물 추가",
+   "broker": "대신증권",
+   "analyst": "조재운",
+   "date": "2026-10-26",
+   "summary": "- JNJ-6143 1상서 PSA 반응률 77%, 영상반응률 75% 확인- 할다 테라퓨틱스(30.5억 달러 인수) 통해 확보한 신약 자산- 혁신의약품 파이프라인 가시성 흐름에 새 데이터 포인트 추가",
+   "url": "https://rreport.einfomax.co.kr/report/eqmiczmqiqcmmzcgcgxeggm.pdf",
+   "via": "연합인포맥스",
+   "keyword": "임상"
+  },
+  {
+   "title": "[암젠 (NAS:AMGN)] [Issue & News] 테즈스파이어, 호산구성 식도염 임상서 52주 조직학적 관해 입증 - 천식 적응증을 넘어 신규 성장동력 가능성",
+   "broker": "대신증권",
+   "analyst": "조재운",
+   "date": "2026-10-20",
+   "summary": "- 테즈스파이어, 호산구성 식도염 임상서 위약 대비 관해율 압도- 52주까지 효과 유지, 삼킴곤란 증상도 개선- 승인 적응증 확대 시 신규 성장동력, 시점은 미확정",
+   "url": "https://rreport.einfomax.co.kr/report/eqmgzileqlgkkxzgcgxeggm.pdf",
+   "via": "연합인포맥스",
+   "keyword": "임상"
+  }
+ ],
+ "note": "members 는 이 업종 전 종목(6개월 RS 상위 순, rnk = 전체 종목 중 상위 몇 %). evidence 는 그중 상위 12종목의 기사·리포트. 리포트 url 은 연합인포맥스 PDF."
+}
