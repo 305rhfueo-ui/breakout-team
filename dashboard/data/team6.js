@@ -2508,7 +2508,80 @@ window.TEAM6_DATA = {
   "noBars": [
     "HPE-C"
   ],
-  "triggers": [],
+  "triggers": [
+    {
+      "ticker": "ATEX",
+      "at": "1125",
+      "fired": false,
+      "grade": "C",
+      "ko": "대기 — 진입 창(120분) 종료 — 기준선 115.99 미돌파 (종가 102.87) (1125 ET 기준)",
+      "pace": 0.47,
+      "level": 115.99
+    },
+    {
+      "ticker": "OKTA",
+      "at": "1125",
+      "fired": false,
+      "grade": "A",
+      "ko": "대기 — 진입 창(120분) 종료 — 기준선 244.99 미돌파 (종가 228.42) (1125 ET 기준)",
+      "pace": 0.29,
+      "level": 244.99
+    },
+    {
+      "ticker": "OLLI",
+      "at": "1125",
+      "fired": false,
+      "grade": "A",
+      "ko": "대기 — 진입 창(120분) 종료 — 1030 에 기준선 103.25 을 넘었지만 거래량 페이스 0.94× < 1.5× (1125 ET 기준)",
+      "pace": 0.96,
+      "level": 103.55
+    },
+    {
+      "ticker": "ORKA",
+      "at": "1125",
+      "fired": false,
+      "grade": "C",
+      "ko": "대기 — 진입 창(120분) 종료 — 기준선 124.44 미돌파 (종가 120.06) (1125 ET 기준)",
+      "pace": 0.24,
+      "level": 124.44
+    },
+    {
+      "ticker": "QLYS",
+      "at": "1125",
+      "fired": false,
+      "grade": "B",
+      "ko": "대기 — 진입 창(120분) 종료 — 기준선 255.98 미돌파 (종가 238.95) (1125 ET 기준)",
+      "pace": 0.33,
+      "level": 255.98
+    },
+    {
+      "ticker": "SLGL",
+      "at": "1120",
+      "fired": false,
+      "grade": "B",
+      "ko": "대기 — 진입 창(120분) 종료 — 기준선 286.55 미돌파 (종가 256.3) (1120 ET 기준)",
+      "pace": 0.16,
+      "level": 286.55
+    },
+    {
+      "ticker": "SYRE",
+      "at": "1125",
+      "fired": false,
+      "grade": "B",
+      "ko": "대기 — 진입 창(120분) 종료 — 기준선 111.13 미돌파 (종가 104.51) (1125 ET 기준)",
+      "pace": 0.77,
+      "level": 111.13
+    },
+    {
+      "ticker": "ZS",
+      "at": "1125",
+      "fired": false,
+      "grade": "B",
+      "ko": "대기 — 진입 창(120분) 종료 — 기준선 309.58 미돌파 (종가 286.5) (1125 ET 기준)",
+      "pace": 0.24,
+      "level": 309.58
+    }
+  ],
   "positions": [],
   "trades": [
     {
@@ -2611,19 +2684,16 @@ window.TEAM6_DATA = {
     },
     "slipPct": 0.2,
     "open": 0,
-    "totalPct": -1.04,
-    "openPct": 0,
-    "observing": true,
-    "minSample": 30
+    "totalPct": -1.04
   },
   "health": {
-    "at": "2026-12-23T18:45:38.243Z",
-    "atKst": "2026-12-24 03:45 KST",
-    "atEt": "2026-12-23 1345",
-    "phase": "open",
+    "at": "2026-12-28T21:00:18.130Z",
+    "atKst": "2026-12-29 06:00 KST",
+    "atEt": "2026-12-28 1600",
+    "phase": "post",
     "source": "kis",
     "status": "정상",
-    "watch": 0,
+    "watch": 8,
     "checked": 0,
     "errors": []
   }

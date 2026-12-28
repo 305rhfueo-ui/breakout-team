@@ -18,11 +18,11 @@
       "realR": 1.2048761137880994,
       "realPct": 0.3031526658773786,
       "partial": true,
-      "days": 6,
+      "days": 7,
       "mfe": 5.036284470246733,
       "mae": -0.3918432510885356,
-      "last": 181.61,
-      "lastDate": "2026-12-23",
+      "last": 180.11,
+      "lastDate": "2026-12-28",
       "regime": "yellow",
       "fills": [
         {
@@ -75,8 +75,8 @@
         },
         "score": 45.7
       },
-      "lastBarT": 1798051200000,
-      "_lastCloseDate": "2026-12-22"
+      "lastBarT": 1798491300000,
+      "_lastCloseDate": "2026-12-28"
     },
     {
       "id": "LSCC-2026-12-15-nextOpen",
@@ -96,11 +96,11 @@
       "realR": 1.0523673777340865,
       "realPct": 0.2622348194979077,
       "partial": true,
-      "days": 5,
+      "days": 6,
       "mfe": 3.867804187293003,
       "mae": -0.28906131142552854,
-      "last": 181.61,
-      "lastDate": "2026-12-23",
+      "last": 180.11,
+      "lastDate": "2026-12-28",
       "regime": "yellow",
       "fills": [
         {
@@ -153,8 +153,8 @@
         },
         "score": 45.7
       },
-      "lastBarT": 1798051200000,
-      "_lastCloseDate": "2026-12-22"
+      "lastBarT": 1798491300000,
+      "_lastCloseDate": "2026-12-28"
     }
   ]
 }
