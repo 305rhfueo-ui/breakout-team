@@ -5,14 +5,22 @@ window.BLOG_DATA = {
   "t13": {
     "posts": [],
     "lastScan": {
-      "session": "2026-12-24",
+      "session": "2026-12-28",
       "regime": {
         "verdict": "green",
-        "ko": "🟢 10일선이 20일선 위, 둘 다 오르는 중 (넘은 지 0일째) — 사도 되지만 골라서"
+        "ko": "🟢 10일선이 20일선 위, 둘 다 오르는 중 (넘은 지 1일째) — 사도 되지만 골라서"
       },
-      "snapDate": "2026-12-25",
-      "breakouts": 3,
-      "near": []
+      "snapDate": "2026-12-28",
+      "breakouts": 2,
+      "near": [
+        {
+          "ticker": "OLLI",
+          "miss": [
+            "4-2"
+          ],
+          "breakVol": 0.87
+        }
+      ]
     },
     "list": [
       {
@@ -96,5 +104,5 @@ window.BLOG_DATA = {
       }
     ]
   },
-  "updated": "2026-12-27T22:15:50.265Z"
+  "updated": "2026-12-28T22:59:14.418Z"
 };
