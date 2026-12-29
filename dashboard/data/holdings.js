@@ -1,5 +1,5 @@
 window.HOLDINGS_DATA = {
-  "updated": "2026-12-29T13:00:12.992Z",
+  "updated": "2026-12-29T22:10:10.862Z",
   "source": "trades.json",
   "sourceUrl": "https://305rhfueo-ui.github.io/trading-journal/",
   "holdings": [
@@ -9,13 +9,28 @@ window.HOLDINGS_DATA = {
       "items": [
         {
           "type": "news",
+          "title": "Palantir's Market Cap Has Reached $500 Billion. Could It Hit $1 Trillion in 2027?",
+          "url": "https://www.nasdaq.com/articles/palantirs-market-cap-has-reached-500-billion-could-it-hit-1-trillion-2027",
+          "date": "2026-12-29",
+          "publisher": "The Motley Fool",
+          "ko": "팔란티어 시총 5000억 달러, 2027년 1조 달러 가능할까",
+          "tone": "neutral",
+          "isNew": true,
+          "headline": "팔란티어 시총 5000억 달러, 2027년 1조 달러 가능할까",
+          "easy": "제목과 요약만 확인된 기사로, 팔란티어 시가총액이 5000억 달러에 이르렀고 2027년에 1조 달러까지 갈 수 있을지를 따져 보는 내용으로 보입니다. 요약에는 주가가 매출 대비 약 73배(주가매출비율)로 매우 높은 수준이라는 점이 핵심으로 나옵니다. 구체적인 근거나 결론은 기사에 안 나왔습니다.",
+          "whyMatters": "주가가 올라야 이익인 보유자에게 시총 급등은 반가운 일입니다. 다만 매출 대비 평가가 매우 높다는 점은 기대가 이미 크게 반영돼 있다는 뜻일 수 있습니다.",
+          "quote": null,
+          "read": false
+        },
+        {
+          "type": "news",
           "title": "Palantir Stock Is Up About Twelvefold in 3 Years. Here's What I Think It Will Be Worth in 3 More.",
           "url": "https://www.nasdaq.com/articles/palantir-stock-about-twelvefold-3-years-heres-what-i-think-it-will-be-worth-3-more",
           "date": "2026-12-29",
           "publisher": "The Motley Fool",
           "ko": null,
           "tone": null,
-          "isNew": true,
+          "isNew": false,
           "headline": null,
           "easy": null,
           "whyMatters": null,
@@ -79,36 +94,6 @@ window.HOLDINGS_DATA = {
           "headline": null,
           "easy": null,
           "whyMatters": null,
-          "quote": null,
-          "read": false
-        },
-        {
-          "type": "news",
-          "title": "PD or PLTR: Which Is the Better Value Stock Right Now?",
-          "url": "https://www.nasdaq.com/articles/pd-or-pltr-which-better-value-stock-right-now",
-          "date": "2026-12-25",
-          "publisher": "Zacks",
-          "ko": "PD와 PLTR의 가치주 비교 기사가 나왔다",
-          "tone": "neutral",
-          "isNew": false,
-          "headline": "PD와 PLTR의 가치주 비교 기사가 나왔다",
-          "easy": "PD와 PLTR 중 어느 쪽이 더 나은 가치주인지 비교하는 기사다. 본문을 읽지 못해 제목·요약만 확인했다. 어떤 근거로 비교했는지, 결론이 무엇인지는 기사에 안 나왔다.",
-          "whyMatters": "PLTR을 보유한 입장에서 밸류에이션 비교 관점의 글이 나왔다는 정도만 확인된다. 결론은 알 수 없다.",
-          "quote": null,
-          "read": false
-        },
-        {
-          "type": "news",
-          "title": "Stanley Druckenmiller Dumped Palantir Stock Earlier in the Artificial Intelligence (AI) Revolution. Here's Why He Just Bought It Back.",
-          "url": "https://www.nasdaq.com/articles/stanley-druckenmiller-dumped-palantir-stock-earlier-artificial-intelligence-ai-revolution",
-          "date": "2026-12-24",
-          "publisher": "The Motley Fool",
-          "ko": "드러켄밀러가 팔란티어를 다시 매수했다는 기사",
-          "tone": "neutral",
-          "isNew": false,
-          "headline": "드러켄밀러가 팔란티어를 다시 매수했다는 기사",
-          "easy": "스탠리 드러켄밀러가 2025년 초 팔란티어 주식을 정리했다가 이번에 다시 샀다는 내용이다. 요약에는 주가가 크게 오르고 밸류에이션이 확대된 뒤 정리했다고 나온다. 재매수 이유는 본문을 읽지 못해 기사에 안 나왔다.",
-          "whyMatters": "유명 투자자의 재매수는 참고할 만한 소식이다. 다만 한 투자자의 매매일 뿐이고, 주가 방향을 보장하지는 않는다.",
           "quote": null,
           "read": false
         }
