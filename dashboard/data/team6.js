@@ -1,6 +1,6 @@
 window.TEAM6_DATA = {
-  "generated": "2026-12-29",
-  "sessionDate": "2026-12-28",
+  "generated": "2026-12-30",
+  "sessionDate": "2026-12-29",
   "rulesVersion": "0.3",
   "regime": "green",
   "riskPct": 0.5,
@@ -11,511 +11,49 @@ window.TEAM6_DATA = {
   "earningsOk": true,
   "plans": [
     {
-      "ticker": "CHTR",
-      "name": "차터 커뮤니케이션스",
-      "sector": "Communication Services",
-      "industry": "Telecom Services",
-      "grade": "A",
-      "state": "pre",
-      "asOf": "2026-12-28",
-      "price": 185.51,
-      "pivot": 186.62,
-      "pivotDate": "2026-12-18",
-      "stop": 177.62,
-      "riskPerSharePct": 4.82,
-      "weightPct": 10.4,
-      "weightCapped": false,
-      "distToPivotPct": -0.59,
-      "distToPivotAdr": -0.12,
-      "extensionAdr": 0.87,
-      "chase": false,
-      "adrPct": 4.85,
-      "ma10": 177.72,
-      "dollarVol20M": 534.4,
-      "liquid": true,
-      "reasons": [
-        "선행 상승 +85%",
-        "베이스 2.6주",
-        "깊이 10.7%",
-        "저점 상승 1회",
-        "진폭 0.77배 · 10일 종가폭 1.5 ADR",
-        "10일선 +0.9 ADR · 20일선 +1.7 ADR",
-        "20일선 기울기 +6.46%"
-      ],
-      "fails": [],
-      "metrics": {
-        "baseBars": 13,
-        "baseWeeks": 2.6,
-        "depthPct": 10.7,
-        "priorMovePct": 84.6,
-        "higherLows": 1,
-        "contraction": 0.77,
-        "closeRange10Adr": 1.5,
-        "surf10": 0.87,
-        "surf20": 1.73,
-        "slope20": 6.46,
-        "baseLow": 166.67,
-        "lastSwingLow": 167.57
-      },
-      "catalyst": null,
-      "earnings": null,
-      "blocked": null,
-      "shadowBook": null,
-      "watch": true,
-      "score": 69.4,
-      "deep": {
-        "status": "done",
-        "ticker": "CHTR",
-        "company": "차터 커뮤니케이션스는 '스펙트럼' 브랜드로 미국 가정에 초고속 인터넷·유료방송·휴대폰 서비스를 파는 대형 케이블 회사다. 매출의 중심은 가정용 인터넷 구독료이고, 여기에 모바일 재판매와 광고가 붙는다. 2026년 콕스 커뮤니케이션스를 합치면서 가입자 기반과 네트워크 규모를 한 번에 키웠다.",
-        "lead": "10월 말 바닥에서 85% 오른 뒤 2.6주째 좁게 횡보하며 피벗(넘으면 사는 선)에서 0.6% 아래에 있어 관심 종목에 올랐다. 12월 초 CEO가 콕스 합병에 더해 20억 달러 비용 절감과 내년 설비투자 축소를 제시했다. 걱정은 본업이다 — 3분기에 인터넷 가입자 23만 3천 명을 잃었고 63억 달러 손상차손으로 영업적자를 냈다. 다음 실적에서 가입자 감소 폭이 더 커지면 비용 절감 이야기만으로 버티는 지금 그림은 깨진다.",
-        "newsNarrative": "주가를 올린 것은 실적이 아니라 비용 절감 계획이다. 11월 6일 3분기 실적에서 차터는 인터넷 가입자 23만 3천 명 감소를 알리면서 동시에 18개월 안에 연간 20억 달러 비용을 줄이겠다는 새 운영 모델을 내놨다. 12월 7~8일 투자 콘퍼런스에서 CEO가 스타링크의 영향이 아직 크지 않다는 발언과 내년 설비투자 감소를 언급했다. 반대편에는 12월 중순 터진 LA 레이커스 중계권 분쟁이 있다 — 연 2억 달러 중계권료 지급 중단을 통보하자 구단이 '절도'라며 법적 대응을 예고했다.",
-        "recentNews": [
-          {
-            "id": "n1",
-            "statement": "3분기 실적과 함께 새 운영 모델을 내놨다. 콕스와 합친 규모를 전면에 세웠다.",
-            "evidence_level": "sourced",
-            "sources": [
-              {
-                "title": "Charter Announces Third Quarter 2026 Results and Launches New Operating Model",
-                "publisher": "SEC EDGAR (Charter Communications 8-K 첨부 보도자료)",
-                "url": "https://www.sec.gov/Archives/edgar/data/1091667/000109166726000072/chtrex991earningsrelease93.htm",
-                "date": "2026-11-06",
-                "quote": "\"With the combination of Charter and Cox, we have the scale and network capabilities to connect more Americans than ever before,\" said Chris Winfrey, President and CEO of Charter.",
-                "verified": "ok",
-                "httpStatus": 200
-              }
-            ]
-          },
-          {
-            "id": "n2",
-            "statement": "3분기 인터넷 가입자가 23만 3천 명 줄어 1년 전 17만 1천 명 감소보다 유출이 커졌다. 본업이 아직 돌아서지 않았다는 뜻이다.",
-            "evidence_level": "sourced",
-            "sources": [
-              {
-                "title": "Charter Announces Third Quarter 2026 Results and Launches New Operating Model",
-                "publisher": "SEC EDGAR (Charter Communications 8-K 첨부 보도자료)",
-                "url": "https://www.sec.gov/Archives/edgar/data/1091667/000109166726000072/chtrex991earningsrelease93.htm",
-                "date": "2026-11-06",
-                "quote": "On a pro forma basis, Spectrum Internet customers declined by 233,000 during Q3 2026, compared to a 171,000 decrease in the prior-year period.",
-                "verified": "ok",
-                "httpStatus": 200
-              }
-            ]
-          },
-          {
-            "id": "n3",
-            "statement": "18개월 안에 연간 20억 달러 비용을 줄이고, 콕스 합병 시너지 10억 달러를 따로 더 얹겠다고 했다. 가입자가 줄어도 이익을 지키겠다는 계획이다.",
-            "evidence_level": "sourced",
-            "sources": [
-              {
-                "title": "Charter Announces Third Quarter 2026 Results and Launches New Operating Model",
-                "publisher": "SEC EDGAR (Charter Communications 8-K 첨부 보도자료)",
-                "url": "https://www.sec.gov/Archives/edgar/data/1091667/000109166726000072/chtrex991earningsrelease93.htm",
-                "date": "2026-11-06",
-                "quote": "The Company is targeting $2 billion in annualized run-rate operating expense savings over the next 18 months, in addition to more than $1 billion in anticipated Cox Transactions synergies.",
-                "verified": "ok",
-                "httpStatus": 200
-              }
-            ]
-          },
-          {
-            "id": "n5",
-            "statement": "차터가 연 2억 달러 레이커스 중계권료를 12월 31일자로 끊겠다고 통보했고, 구단은 계속 중계하면 '절도'라며 법적 조치를 예고했다. 지역 스포츠 채널 손실을 털려다 소송 위험을 떠안은 셈이다.",
-            "evidence_level": "sourced",
-            "sources": [
-              {
-                "title": "Lakers accuse Charter of possible 'theft' in TV deal spat: Read letter",
-                "publisher": "CNBC",
-                "url": "https://www.cnbc.com/2026/12/15/read-the-lakers-response-to-the-threat-to-cancel-their-tv-contract.html",
-                "date": "2026-12-15",
-                "quote": "Charter's Spectrum SportsNet has paid the Lakers about $200 million in rights fees every year since 2011.",
-                "verified": "ok",
-                "httpStatus": 200
-              }
-            ]
-          }
-        ],
-        "financialsNarrative": "매출은 콕스 인수 덕에 늘었지만 자체 성장은 아직 마이너스다. 3분기 매출은 149.2억 달러로 1년 전보다 9.1% 늘었는데, 그 직전 세 분기는 모두 전년비 -1~-2%였다. 이익은 3분기에 63억 달러 프랜차이즈 손상차손이 들어가면서 영업손실 35.3억 달러로 뒤집혔다. 손상차손 이전 세 분기 영업이익률이 22~24%대였던 점을 보면, 현금 창출력이 무너졌다기보다 가입자 가치 하락을 회계가 인정한 사건에 가깝다.",
-        "financials": {
-          "revenueTrend": [
-            {
-              "id": "f1",
-              "statement": "3분기 매출 149.2억 달러로 전년 동기 대비 9.1% 증가했다. 콕스를 합친 효과다.",
-              "evidence_level": "sourced",
-              "sources": [
-                {
-                  "title": "Charter Communications 분기 실적 (SEC EDGAR)",
-                  "publisher": "SEC EDGAR",
-                  "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001091667&type=10-Q",
-                  "date": "2026-09-30",
-                  "quote": "periodEnd 2026-09-30 · revenue 14922000000 · yoy.revenue 9.1",
-                  "verified": "ok",
-                  "httpStatus": 200
-                }
-              ]
-            },
-            {
-              "id": "f2",
-              "statement": "그 직전 세 분기 매출은 전년비 -1.7%, -1.0%, -2.3%로 모두 줄었다. 인수 효과를 빼면 본업 매출은 역성장 중이었다.",
-              "evidence_level": "sourced",
-              "sources": [
-                {
-                  "title": "Charter Communications 분기 실적 (SEC EDGAR)",
-                  "publisher": "SEC EDGAR",
-                  "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001091667&type=10-Q",
-                  "date": "2026-06-30",
-                  "quote": "2026-06-30 yoy.revenue -1.7 · 2026-03-31 yoy.revenue -1 · 2025-12-31 yoy.revenue -2.33",
-                  "verified": "ok",
-                  "httpStatus": 200
-                }
-              ]
-            }
-          ],
-          "profitTrend": [
-            {
-              "id": "f3",
-              "statement": "3분기 영업손실 35.3억 달러, 순손실 24.0억 달러로 적자 전환했다. 1년 전보다 영업이익이 212.6% 악화된 수치다.",
-              "evidence_level": "sourced",
-              "sources": [
-                {
-                  "title": "Charter Communications 분기 실적 (SEC EDGAR)",
-                  "publisher": "SEC EDGAR",
-                  "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001091667&type=10-Q",
-                  "date": "2026-09-30",
-                  "quote": "periodEnd 2026-09-30 · profit -3526000000 · netIncome -2397000000 · margin -23.6 · yoy.profit -212.6",
-                  "verified": "ok",
-                  "httpStatus": 200
-                }
-              ]
-            },
-            {
-              "id": "f4",
-              "statement": "적자의 원인은 63억 달러 프랜차이즈 손상차손이다. 현금이 나간 비용은 아니지만, 가입자 가치가 떨어졌다는 회사 스스로의 인정이다.",
-              "evidence_level": "sourced",
-              "sources": [
-                {
-                  "title": "Charter Announces Third Quarter 2026 Results and Launches New Operating Model",
-                  "publisher": "SEC EDGAR (Charter Communications 8-K 첨부 보도자료)",
-                  "url": "https://www.sec.gov/Archives/edgar/data/1091667/000109166726000072/chtrex991earningsrelease93.htm",
-                  "date": "2026-11-06",
-                  "quote": "Charter recorded a $6.3 billion franchise impairment charge during the third quarter of 2026.",
-                  "verified": "ok",
-                  "httpStatus": 200
-                }
-              ]
-            }
-          ],
-          "guidance": [
-            {
-              "id": "g1",
-              "statement": "회사는 18개월 안에 연간 20억 달러 비용 절감, 콕스 시너지 10억 달러 이상을 목표로 제시했다.",
-              "evidence_level": "sourced",
-              "sources": [
-                {
-                  "title": "Charter Announces Third Quarter 2026 Results and Launches New Operating Model",
-                  "publisher": "SEC EDGAR (Charter Communications 8-K 첨부 보도자료)",
-                  "url": "https://www.sec.gov/Archives/edgar/data/1091667/000109166726000072/chtrex991earningsrelease93.htm",
-                  "date": "2026-11-06",
-                  "quote": "The Company is targeting $2 billion in annualized run-rate operating expense savings over the next 18 months, in addition to more than $1 billion in anticipated Cox Transactions synergies.",
-                  "verified": "ok",
-                  "httpStatus": 200
-                }
-              ]
-            },
-            {
-              "id": "g2",
-              "statement": "CEO는 12월 콘퍼런스에서 내년부터 설비투자가 줄어든다고 밝혔다. 잉여현금 개선의 두 번째 축이다.",
-              "evidence_level": "sourced",
-              "sources": [
-                {
-                  "title": "Charter Communications stock jumps after CEO Cox, Starlink comments",
-                  "publisher": "Unusual Whales",
-                  "url": "https://unusualwhales.com/news/charter-communications-stock-jumps-after-ceo-cox-starlink-comments-2026-12-08",
-                  "date": "2026-12-08",
-                  "quote": "lower capital spending starting next year",
-                  "verified": "ok",
-                  "httpStatus": 200
-                }
-              ]
-            }
-          ],
-          "estimateRevisions": {
-            "direction": "mixed",
-            "claims": [
-              {
-                "id": "e1",
-                "statement": "올해 주당순이익 전망은 30일 만에 41%, 90일 동안 71.5% 내려갔다. 3분기 손상차손이 그대로 반영된 결과다.",
-                "evidence_level": "sourced",
-                "sources": [
-                  {
-                    "title": "Charter Communications (CHTR) Analysis — 전망치 변화",
-                    "publisher": "Yahoo Finance",
-                    "url": "https://finance.yahoo.com/quote/CHTR/analysis/",
-                    "date": "2026-12-29",
-                    "quote": "period 0y · endDate 2026-12-31 · now 11.88 USD · d30 -41 · d90 -71.5 · ago90 41.67",
-                    "verified": "ok",
-                    "httpStatus": 200
-                  }
-                ]
-              },
-              {
-                "id": "e2",
-                "statement": "반면 다음 분기 전망은 30일간 10.2% 올랐고, 목표주가는 상향 4건·하향 3건으로 갈렸다. 씨티그룹은 12월 21일 150달러에서 212달러로 올렸다.",
-                "evidence_level": "sourced",
-                "sources": [
-                  {
-                    "title": "Charter Communications (CHTR) Analysis — 전망치·투자의견 변경",
-                    "publisher": "Yahoo Finance",
-                    "url": "https://finance.yahoo.com/quote/CHTR/analysis/",
-                    "date": "2026-12-29",
-                    "quote": "period +1q · endDate 2027-03-31 · now 12.67 USD · d30 10.2 · ptRaised 4 · ptLowered 3 · 2026-12-21 Citigroup Raises pt 212 ptPrior 150",
-                    "verified": "ok",
-                    "httpStatus": 200
-                  }
-                ]
-              }
-            ]
-          }
-        },
-        "estimatesNarrative": "애널리스트들의 시선은 올해와 내년이 정반대다. 올해 주당순이익 전망은 90일 동안 41.67달러에서 11.88달러로 71.5% 깎였는데, 3분기에 실제 주당 -20.5달러가 나와 예상치 8.5달러를 341% 밑돈 일이 그대로 반영된 결과다. 내년(2027년) 전망은 45.82달러로 285.6% 증가가 깔려 있지만 최근 30일 사이 7.5% 깎였고, 추정 폭이 27.78~71.47달러로 크게 벌어져 비용 절감이 얼마나 먹히느냐에 달려 있다.",
-        "canslim": [
-          {
-            "item": "C 최근 분기 이익",
-            "status": "미충족",
-            "evidence": "3분기 영업이익 전년비 -212.6%, 순이익 -310.8%로 적자 전환 (매출은 +9.1%) (순이익 기준, 주식 수 변동 미반영)"
-          },
-          {
-            "item": "A 연간 이익 성장",
-            "status": "미충족",
-            "evidence": "최근 4개 분기 이익이 전년비 -212.6%·-6.6%·-0.9%·-3.8%로 모두 마이너스, 3년 추세·자기자본이익률은 확인 불가 (순이익 기준, 주식 수 변동 미반영)"
-          },
-          {
-            "item": "N 새로운 것",
-            "status": "미충족",
-            "evidence": "N 심층분석: 부분 충족 · Cox 인수가 매출 9.1% 증가를 만들었지만, 같은 범위로 보면 매출·이익 모두 줄었다"
-          },
-          {
-            "item": "S 수급",
-            "status": "충족",
-            "evidence": "횡보 중 최근 5일 거래량이 20일 평균의 0.55배로 말랐고, 거래대금도 20일 평균의 0.54배 (유통주식 수는 확인 불가)"
-          },
-          {
-            "item": "L 주도주 여부",
-            "status": "충족",
-            "evidence": "상대강도 상위 백분위 3개월 99.7 · 1개월 95.7 · 6개월 94.5 로 모두 80 이상"
-          },
-          {
-            "item": "I 기관 보유",
-            "status": "확인 불가",
-            "evidence": "기관 보유 자료를 받지 않는다"
-          },
-          {
-            "item": "M 시장 방향",
-            "status": "충족",
-            "evidence": "시장 신호등 초록불 (10일선이 20일선 위, 둘 다 상승) · 마진부채 전년비 +12.1% 정상 범위"
-          }
-        ],
-        "risks": [
-          {
-            "id": "r1",
-            "statement": "인터넷 가입자 유출이 1년 전보다 커졌다. 비용을 줄여도 매출 기반이 깎이면 효과가 상쇄된다.",
-            "evidence_level": "sourced",
-            "sources": [
-              {
-                "title": "Charter Announces Third Quarter 2026 Results and Launches New Operating Model",
-                "publisher": "SEC EDGAR (Charter Communications 8-K 첨부 보도자료)",
-                "url": "https://www.sec.gov/Archives/edgar/data/1091667/000109166726000072/chtrex991earningsrelease93.htm",
-                "date": "2026-11-06",
-                "quote": "On a pro forma basis, Spectrum Internet customers declined by 233,000 during Q3 2026, compared to a 171,000 decrease in the prior-year period.",
-                "verified": "ok",
-                "httpStatus": 200
-              }
-            ]
-          },
-          {
-            "id": "r2",
-            "statement": "63억 달러 손상차손으로 분기 적자를 냈다. 추가 손상 여부는 가입자 추이에 달려 있다.",
-            "evidence_level": "sourced",
-            "sources": [
-              {
-                "title": "Charter Announces Third Quarter 2026 Results and Launches New Operating Model",
-                "publisher": "SEC EDGAR (Charter Communications 8-K 첨부 보도자료)",
-                "url": "https://www.sec.gov/Archives/edgar/data/1091667/000109166726000072/chtrex991earningsrelease93.htm",
-                "date": "2026-11-06",
-                "quote": "Charter recorded a $6.3 billion franchise impairment charge during the third quarter of 2026.",
-                "verified": "ok",
-                "httpStatus": 200
-              }
-            ]
-          },
-          {
-            "id": "r3",
-            "statement": "레이커스 중계권 계약을 놓고 소송 위험이 생겼다. 지급 의무가 그대로 인정되면 비용 절감 계획에 구멍이 난다.",
-            "evidence_level": "sourced",
-            "sources": [
-              {
-                "title": "Lakers accuse Charter of possible 'theft' in TV deal spat: Read letter",
-                "publisher": "CNBC",
-                "url": "https://www.cnbc.com/2026/12/15/read-the-lakers-response-to-the-threat-to-cancel-their-tv-contract.html",
-                "date": "2026-12-15",
-                "quote": "Your failure to find a buyer does not absolve you of your contractual obligation to make payments under the Rights Agreement.",
-                "verified": "ok",
-                "httpStatus": 200
-              }
-            ]
-          }
-        ],
-        "structuralRisks": [
-          "버라이즌·T모바일의 값싼 고정형 무선 인터넷과 직접 경쟁한다.",
-          "지역 스포츠 채널 가입자가 장기간 줄어 중계권 비용을 회수하기 어렵다.",
-          "케이블 사업 특성상 부채 부담이 크고 설비투자가 꾸준히 필요하다."
-        ],
-        "chartCheck": [
-          {
-            "item": "선행 상승",
-            "status": "충족",
-            "evidence": "선행 상승 84.6%, 3개월 수익률 66.6% (기준 30% 이상)"
-          },
-          {
-            "item": "횡보 길이",
-            "status": "충족",
-            "evidence": "베이스 13봉 = 2.6주 (기준 2~8주)"
-          },
-          {
-            "item": "저점 높아짐",
-            "status": "충족",
-            "evidence": "저점 상승 1회, 진폭 0.77배로 폭이 좁아지는 중"
-          },
-          {
-            "item": "깊이",
-            "status": "충족",
-            "evidence": "깊이 10.7% = 하루 평균 변동폭 4.85%의 2.2배, 선행 상승 84.6%의 절반에 크게 못 미침"
-          },
-          {
-            "item": "이평선 위",
-            "status": "충족",
-            "evidence": "현재가 185.51 > 20일선 169.93 > 50일선 141.75"
-          },
-          {
-            "item": "거래량 마름",
-            "status": "충족",
-            "evidence": "최근 5일 거래량이 20일 평균의 0.55배 (기준 0.7 이하)"
-          },
-          {
-            "item": "돌파 거래량",
-            "status": "확인 불가",
-            "evidence": "아직 피벗 아래라 돌파봉이 없다 (최근 봉 거래량은 20일 평균의 0.49배) — 밤에 2배가 실리는지 본다"
-          },
-          {
-            "item": "피벗 거리",
-            "status": "충족",
-            "evidence": "피벗 186.62 까지 -0.59%, 하루 평균 변동폭의 0.12배 아래"
-          },
-          {
-            "item": "손절 폭",
-            "status": "충족",
-            "evidence": "예비 손절 폭 4.82% ≤ 하루 평균 변동폭 4.85%"
-          },
-          {
-            "item": "10일선 이격",
-            "status": "충족",
-            "evidence": "10일선 177.72 위로 하루 변동폭의 0.87배 (기준 2배 이하)"
-          },
-          {
-            "item": "시장",
-            "status": "충족",
-            "evidence": "시장 신호등 초록불 — 10일선이 20일선 위, 둘 다 상승 (넘은 지 1일째)"
-          }
-        ],
-        "chartObservation": {
-          "base": "12월 중순부터 13봉, 2.6주째 좁은 범위에서 움직이고 있다. 베이스 저점은 166.67이고 그 안에서 저점이 한 번 높아졌으며, 가격 진폭은 이전의 0.77배로 줄었다. 베이스 고점 대비 깊이는 10.7%로 하루 평균 변동폭 4.85%의 약 2.2배다.",
-          "volume": "최근 5일 거래량이 20일 평균의 0.55배로 줄었고, 마지막 봉 거래량도 평균의 0.49배다. 최근 10봉에서 가장 큰 거래량은 12월 18일 505만 주로, 이날 고가 186.62가 피벗이 됐다. 그 뒤 12월 24일 96.6만 주까지 줄었다가 12월 28일 155.8만 주로 다시 조금 늘었다.",
-          "position": "현재가 185.51은 피벗 186.62 보다 0.59% 아래, 하루 평균 변동폭으로는 0.12배 아래다. 예비 손절 177.62 까지는 4.82%이고, 이는 10일선 177.72와 거의 같은 자리다. 10일선 위로는 하루 변동폭의 0.87배 떠 있다.",
-          "maStack": "현재가가 20일선 169.93, 50일선 141.75, 150일선 137.39를 모두 위에 두고 있다. 20일선 기울기는 +6.46%로 오르는 중이고, 50일선과의 거리는 +30.87%다.",
-          "note": "그림과 숫자가 일치한다. 다만 6개월 그림에서는 7~10월의 큰 하락이 먼저 보이고 이번 상승은 그 낙폭을 되돌리는 구간에 있다 — 기간 내 고점 437.06 대비로는 여전히 57.6% 아래다."
-        },
-        "entryChecklist": [
-          "피벗 186.62 를 거래량 20일 평균 2배 이상으로 종가 돌파하는지",
-          "횡보 저점 166.67 과 예비 손절 177.62 가 지켜지고 10일선 177.72 를 종가로 깨지 않는지",
-          "2027년 1월 29일 예정 실적에서 인터넷 가입자 감소 폭이 3분기 23만 3천 명보다 줄어드는지",
-          "20억 달러 비용 절감 진행 상황과 내년 설비투자 감소가 실적 발표에서 숫자로 확인되는지",
-          "레이커스 중계권 분쟁이 소송·합의 중 어느 쪽으로 가는지, 연 2억 달러 비용이 계속 남는지"
-        ],
-        "earningsRisk": "달력 기준으로는 확정된 실적 발표 일정 없음이지만, 야후 파이낸스 전망치에는 2027년 1월 29일이 다음 발표일로 올라 있다. 직전 분기에 실제 주당순이익이 예상치를 341% 밑돌았던 만큼 발표 전후 변동 폭이 클 수 있다.",
-        "confidence": "medium",
-        "factcheck": {
-          "verdict": "partial",
-          "removed": [
-            "n4",
-            "r4"
-          ],
-          "reasons": [
-            "n4: 주가 상승률 9.4%, 6% 등의 구체적 수치가 quote에 명시되지 않음. 비공식 사이트(unusualwhales.com)의 제목만 제공",
-            "r4: Yahoo Finance 분석 페이지의 quote가 JSON 형식의 추상 데이터로 실제 웹페이지 본문 내용 여부 불명확"
-          ],
-          "leadFixed": true,
-          "newsNarrativeFixed": true
-        },
-        "newDrivers": [],
-        "leadOriginal": "10월 말 바닥에서 85% 오른 뒤 2.6주째 좁게 횡보하며 피벗(넘으면 사는 선)에서 0.6% 아래에 있어 관심 종목에 올랐다. 12월 초 CEO가 콕스 합병에 더해 20억 달러 비용 절감과 내년 설비투자 축소를 제시하자 이틀 만에 주가가 15% 넘게 뛰었다. 걱정은 본업이다 — 3분기에 인터넷 가입자 23만 3천 명을 잃었고 63억 달러 손상차손으로 영업적자를 냈다. 다음 실적에서 가입자 감소 폭이 더 커지면 비용 절감 이야기만으로 버티는 지금 그림은 깨진다.",
-        "newsNarrativeOriginal": "주가를 올린 것은 실적이 아니라 비용 절감 계획이다. 11월 6일 3분기 실적에서 차터는 인터넷 가입자 23만 3천 명 감소를 알리면서 동시에 18개월 안에 연간 20억 달러 비용을 줄이겠다는 새 운영 모델을 내놨다. 12월 7~8일 투자 콘퍼런스에서 CEO가 스타링크의 영향이 아직 크지 않다는 발언과 내년 설비투자 감소를 언급하자 주가가 이틀 연속 급등했다. 반대편에는 12월 중순 터진 LA 레이커스 중계권 분쟁이 있다 — 연 2억 달러 중계권료 지급 중단을 통보하자 구단이 '절도'라며 법적 대응을 예고했다.",
-        "consensus": {
-          "saleCy": 6.78,
-          "saleNy": 10.39,
-          "epsCy": -67.19,
-          "epsNy": 285.61,
-          "cyTrend": -40.99,
-          "nyTrend": -7.48
-        },
-        "researchedOn": "2026-12-29",
-        "session": "2026-12-28",
-        "carried": false
-      }
-    },
-    {
       "ticker": "OKTA",
-      "name": null,
+      "name": "옥타",
       "sector": "Technology",
       "industry": "Software - Infrastructure",
       "grade": "A",
       "state": "pre",
-      "asOf": "2026-12-28",
-      "price": 230.97,
+      "asOf": "2026-12-29",
+      "price": 242.5,
       "pivot": 244.99,
       "pivotDate": "2026-12-03",
-      "stop": 230.14,
-      "riskPerSharePct": 6.06,
-      "weightPct": 8.2,
+      "stop": 229.62,
+      "riskPerSharePct": 6.28,
+      "weightPct": 8,
       "weightCapped": false,
-      "distToPivotPct": -5.72,
-      "distToPivotAdr": -0.89,
-      "extensionAdr": 0.79,
+      "distToPivotPct": -1.02,
+      "distToPivotAdr": -0.16,
+      "extensionAdr": 1.22,
       "chase": false,
-      "adrPct": 6.43,
-      "ma10": 219.18,
-      "dollarVol20M": 815.8,
+      "adrPct": 6.34,
+      "ma10": 223.79,
+      "dollarVol20M": 783.8,
       "liquid": true,
       "reasons": [
         "선행 상승 +49%",
-        "베이스 3.4주",
+        "베이스 3.6주",
         "깊이 22.4%",
         "저점 상승 1회",
-        "진폭 0.55배 · 10일 종가폭 2.3 ADR",
-        "10일선 +0.8 ADR · 20일선 +1 ADR",
-        "20일선 기울기 +3.29%"
+        "진폭 0.53배 · 10일 종가폭 2.3 ADR",
+        "10일선 +1.2 ADR · 20일선 +1.6 ADR",
+        "20일선 기울기 +3.11%"
       ],
       "fails": [],
       "metrics": {
-        "baseBars": 17,
-        "baseWeeks": 3.4,
+        "baseBars": 18,
+        "baseWeeks": 3.6,
         "depthPct": 22.4,
         "priorMovePct": 49.2,
         "higherLows": 1,
-        "contraction": 0.55,
+        "contraction": 0.53,
         "closeRange10Adr": 2.3,
-        "surf10": 0.79,
-        "surf20": 1.02,
-        "slope20": 3.29,
+        "surf10": 1.22,
+        "surf20": 1.65,
+        "slope20": 3.11,
         "baseLow": 190,
         "lastSwingLow": 191.36
       },
@@ -524,7 +62,7 @@ window.TEAM6_DATA = {
       "blocked": null,
       "shadowBook": null,
       "watch": true,
-      "score": 64.3,
+      "score": 69,
       "deep": {
         "status": "done",
         "ticker": "OKTA",
@@ -868,458 +406,64 @@ window.TEAM6_DATA = {
         "consensus": null,
         "researchedOn": "2026-12-29",
         "session": "2026-12-28",
-        "carried": false
+        "carried": true
       }
     },
     {
-      "ticker": "ORKA",
-      "name": "오루카 테라퓨틱스",
-      "sector": "Healthcare",
-      "industry": "Biotechnology",
+      "ticker": "FROG",
+      "name": null,
+      "sector": "Technology",
+      "industry": "Software - Application",
       "grade": "B",
       "state": "pre",
-      "asOf": "2026-12-28",
-      "price": 119.57,
-      "pivot": 124.44,
-      "pivotDate": "2026-12-17",
-      "stop": 117.2,
-      "riskPerSharePct": 5.82,
-      "weightPct": 8.6,
+      "asOf": "2026-12-29",
+      "price": 120.58,
+      "pivot": 124.12,
+      "pivotDate": "2026-12-18",
+      "stop": 117.44,
+      "riskPerSharePct": 5.38,
+      "weightPct": 9.3,
       "weightCapped": false,
-      "distToPivotPct": -3.91,
-      "distToPivotAdr": -0.65,
-      "extensionAdr": 0.32,
+      "distToPivotPct": -2.85,
+      "distToPivotAdr": -0.51,
+      "extensionAdr": 0.6,
       "chase": false,
-      "adrPct": 6.06,
-      "ma10": 117.24,
-      "dollarVol20M": 205.3,
+      "adrPct": 5.54,
+      "ma10": 116.55,
+      "dollarVol20M": 315.3,
       "liquid": true,
       "reasons": [
-        "선행 상승 +77%",
-        "✗ 베이스 1.4주",
-        "깊이 15.6%",
+        "선행 상승 +68%",
+        "✗ 베이스 1.6주",
+        "깊이 13.9%",
         "저점 상승 1회",
-        "진폭 1.49배 · 10일 종가폭 2.3 ADR",
-        "10일선 +0.3 ADR · 20일선 +1.5 ADR",
-        "20일선 기울기 +4.07%"
+        "진폭 0.6배 · 10일 종가폭 2.1 ADR",
+        "10일선 +0.6 ADR · 20일선 +0.9 ADR",
+        "20일선 기울기 +1.92%"
       ],
       "fails": [
         "baseLen"
       ],
       "metrics": {
-        "baseBars": 7,
-        "baseWeeks": 1.4,
-        "depthPct": 15.6,
-        "priorMovePct": 76.5,
+        "baseBars": 8,
+        "baseWeeks": 1.6,
+        "depthPct": 13.9,
+        "priorMovePct": 67.8,
         "higherLows": 1,
-        "contraction": 1.49,
-        "closeRange10Adr": 2.3,
-        "surf10": 0.32,
-        "surf20": 1.46,
-        "slope20": 4.07,
-        "baseLow": 105,
-        "lastSwingLow": 105
+        "contraction": 0.6,
+        "closeRange10Adr": 2.1,
+        "surf10": 0.6,
+        "surf20": 0.92,
+        "slope20": 1.92,
+        "baseLow": 106.91,
+        "lastSwingLow": 114.59
       },
       "catalyst": null,
       "earnings": null,
       "blocked": null,
       "shadowBook": null,
       "watch": true,
-      "score": 56.1,
-      "deep": {
-        "status": "done",
-        "ticker": "ORKA",
-        "company": "오루카 테라퓨틱스는 건선 같은 피부 면역질환을 겨냥한 항체 신약을 개발하는 임상 단계 회사다. 아직 판매하는 약이 없어 제품 매출은 0이고, 주력 후보물질은 중등도·중증 건선 치료제 ORKA-001 이다. 투약 횟수를 1년 1~2회로 줄이는 지속성이 내세우는 차별점이다.",
-        "lead": "임상 데이터 호재와 대규모 증자가 2주 사이에 겹친 뒤 피벗 바로 아래에서 쉬고 있는 종목이다. 가장 강한 근거는 ORKA-001 의 52주 데이터로, 피부가 완전히 깨끗해진 상태를 1년간 유지한 환자가 89%였고 회사는 2027년 1분기 3상 착수를 예고했다. 가장 큰 걱정은 매출이 0인 채 분기 순손실이 5,000만 달러로 커졌고 12월에 920만 주를 새로 발행했다는 점이다. 횡보 구간이 1.4주로 기준인 2주에 못 미쳐, 베이스가 더 길어지는지와 피벗 돌파에 거래량이 실리는지가 이 그림의 갈림길이다.",
-        "newsNarrative": "10월 말 ORKA-001 2b상 16주 결과에서 고용량군 61%가 피부 병변이 완전히 사라져(PASI 100) 위약군 0%와 갈렸다. 12월 14일에는 52주 장기 데이터로 효과가 1년간 유지된다는 결과를 내고 2027년 1분기 3상 시작 계획을 밝혔다. 회사는 바로 다음 날 공모 증자를 발표했고 12월 17일 920만 주를 주당 100달러에 발행해 3상 자금을 미리 채웠다. 데이터 발표 직후 증권사 3곳이 목표주가를 올렸다.",
-        "recentNews": [
-          {
-            "id": "n1",
-            "statement": "ORKA-001 의 52주 데이터에서 피부가 완전히 깨끗해진 상태(PASI 100)를 유지한 환자가 무투약군 89%, 6개월 1회 투약군 79%였다. 회사는 1년 1회 투약 가능성을 뒷받침하는 결과라고 밝혔다.",
-            "evidence_level": "sourced",
-            "sources": [
-              {
-                "title": "Oruka Therapeutics Form 8-K (ORKA-001 52주 결과)",
-                "publisher": "SEC EDGAR",
-                "url": "https://www.sec.gov/Archives/edgar/data/907654/000121390026129117/ea0315351-8k_oruka.htm",
-                "date": "2026-12-14",
-                "quote": "89% in the no-dose arm and 79% in the Q6M arm maintained PASI 100 at Week 52.",
-                "verified": "ok",
-                "httpStatus": 200
-              }
-            ]
-          },
-          {
-            "id": "n2",
-            "statement": "회사는 2027년 1분기에 ORKA-001 의 3상 프로그램을 시작하겠다고 밝혔다. 3상은 임상 비용이 가장 크게 늘어나는 단계다.",
-            "evidence_level": "sourced",
-            "sources": [
-              {
-                "title": "Oruka Therapeutics Form 8-K (ORKA-001 52주 결과)",
-                "publisher": "SEC EDGAR",
-                "url": "https://www.sec.gov/Archives/edgar/data/907654/000121390026129117/ea0315351-8k_oruka.htm",
-                "date": "2026-12-14",
-                "quote": "Oruka plans to initiate its Phase 3 program for ORKA-001 in the first quarter of 2027.",
-                "verified": "ok",
-                "httpStatus": 200
-              }
-            ]
-          },
-          {
-            "id": "n3",
-            "statement": "12월 17일 공모 증자가 마감돼 보통주 920만 주가 새로 발행됐다.",
-            "evidence_level": "sourced",
-            "sources": [
-              {
-                "title": "Oruka Therapeutics Form 8-K (공모 증자 마감)",
-                "publisher": "SEC EDGAR",
-                "url": "https://www.sec.gov/Archives/edgar/data/907654/000121390026130514/ea0315846-8k_oruka.htm",
-                "date": "2026-12-17",
-                "quote": "the Company completed the sale and issuance of an aggregate of 9,200,000 shares of Common Stock",
-                "verified": "ok",
-                "httpStatus": 200
-              }
-            ],
-            "statementOriginal": "12월 17일 공모 증자가 마감돼 보통주 920만 주가 새로 발행됐다. 주당 공모가는 100달러이고 인수단이 추가 배정분 120만 주를 전부 행사했다."
-          },
-          {
-            "id": "n5",
-            "statement": "회사는 기존 표준 치료제와의 간접 비교에서도 우위라고 설명했다.",
-            "evidence_level": "sourced",
-            "sources": [
-              {
-                "title": "Oruka Therapeutics Form 8-K (EVERLAST-B 16주 결과)",
-                "publisher": "SEC EDGAR",
-                "url": "https://www.sec.gov/Archives/edgar/data/907654/000121390026112281/ea0309594-8k_oruka.htm",
-                "date": "2026-10-26",
-                "quote": "The primary endpoint was achieved by 61% of patients in the 600 mg group, compared with 0% of patients receiving placebo (p<0.0001).",
-                "verified": "ok",
-                "httpStatus": 200
-              }
-            ],
-            "statementOriginal": "10월 2b상 16주 결과에서 600mg 고용량군의 61%가 PASI 100 에 도달했고 위약군은 0%였다. 회사는 기존 표준 치료제와의 간접 비교에서도 우위라고 설명했다."
-          }
-        ],
-        "financialsNarrative": "매출이 없고 적자가 커지는 전형적인 임상 단계 재무다. 3분기 순손실은 5,000만 달러로 1년 전 3,030만 달러에서 늘었고, 연구개발비가 5,370만 달러로 증가한 것이 주된 이유다. 9월 말 현금·현금성자산·유가증권은 12억 달러이고, 12월에 920만 주를 주당 100달러에 더 발행했다. 돈이 떨어져서가 아니라 2027년 3상 비용을 미리 채우는 쪽의 증자다.",
-        "financials": {
-          "revenueTrend": [],
-          "profitTrend": [
-            {
-              "id": "pro1",
-              "statement": "임상이 3상에 가까워질수록 손실 폭은 더 벌어질 가능성이 높다.",
-              "evidence_level": "sourced",
-              "sources": [
-                {
-                  "title": "Oruka Therapeutics Reports Third Quarter 2026 Financial Results and Provides Corporate Update",
-                  "publisher": "BioSpace",
-                  "url": "https://biospace.com/press-releases/oruka-therapeutics-reports-third-quarter-2026-financial-results-and-provides-corporate-update",
-                  "date": "2026-11-09",
-                  "quote": "Net loss was $50.0 million",
-                  "verified": "ok",
-                  "httpStatus": 200
-                }
-              ],
-              "statementOriginal": "3분기 순손실이 5,000만 달러로 1년 전 3,030만 달러보다 커졌다. 임상이 3상에 가까워질수록 손실 폭은 더 벌어질 가능성이 높다."
-            },
-            {
-              "id": "pro2",
-              "statement": "손실이 커진 이유는 연구개발비 증가다. 3분기 연구개발비가 5,370만 달러로 늘었다.",
-              "evidence_level": "sourced",
-              "sources": [
-                {
-                  "title": "Oruka Therapeutics Reports Third Quarter 2026 Financial Results and Provides Corporate Update",
-                  "publisher": "BioSpace",
-                  "url": "https://biospace.com/press-releases/oruka-therapeutics-reports-third-quarter-2026-financial-results-and-provides-corporate-update",
-                  "date": "2026-11-09",
-                  "quote": "R&D expenses were $53.7 million for the third quarter of 2026",
-                  "verified": "ok",
-                  "httpStatus": 200
-                }
-              ]
-            }
-          ],
-          "guidance": [
-            {
-              "id": "gui1",
-              "statement": "회사가 제시한 일정은 2027년 1분기 ORKA-001 3상 착수다. 매출·이익 가이던스(회사가 내놓은 다음 기간 전망)는 매출이 없어 제시하지 않는다.",
-              "evidence_level": "sourced",
-              "sources": [
-                {
-                  "title": "Oruka Therapeutics Form 8-K (ORKA-001 52주 결과)",
-                  "publisher": "SEC EDGAR",
-                  "url": "https://www.sec.gov/Archives/edgar/data/907654/000121390026129117/ea0315351-8k_oruka.htm",
-                  "date": "2026-12-14",
-                  "quote": "Oruka plans to initiate its Phase 3 program for ORKA-001 in the first quarter of 2027.",
-                  "verified": "ok",
-                  "httpStatus": 200
-                }
-              ]
-            },
-            {
-              "id": "gui2",
-              "statement": "9월 말 기준 현금·현금성자산·유가증권은 12억 달러다. 3상 비용을 감당할 체력이 있다는 뜻이다.",
-              "evidence_level": "sourced",
-              "sources": [
-                {
-                  "title": "Oruka Therapeutics Reports Third Quarter 2026 Financial Results and Provides Corporate Update",
-                  "publisher": "BioSpace",
-                  "url": "https://biospace.com/press-releases/oruka-therapeutics-reports-third-quarter-2026-financial-results-and-provides-corporate-update",
-                  "date": "2026-11-09",
-                  "quote": "Cash, cash equivalents, and marketable securities of $1.2 billion",
-                  "verified": "ok",
-                  "httpStatus": 200
-                }
-              ]
-            }
-          ],
-          "estimateRevisions": {
-            "direction": "mixed",
-            "claims": [
-              {
-                "id": "est1",
-                "statement": "UBS 130→160달러, Stifel 150→180달러, BTIG 151→179달러이고 투자의견 변경은 없었다.",
-                "evidence_level": "sourced",
-                "sources": [
-                  {
-                    "title": "ORKA Analysis — Upgrades & Downgrades",
-                    "publisher": "Yahoo Finance",
-                    "url": "https://finance.yahoo.com/quote/ORKA/analysis/",
-                    "date": "2026-12-29",
-                    "quote": "2026-12-18 UBS Buy→Buy Raises pt 160 (prior 130) · 2026-12-15 Stifel Buy→Buy Raises pt 180 (prior 150) · 2026-12-14 BTIG Buy→Buy Raises pt 179 (prior 151)",
-                    "verified": "ok",
-                    "httpStatus": 200
-                  }
-                ],
-                "statementOriginal": "12월 임상 데이터 뒤 증권사 3곳이 목표주가를 올렸다. UBS 130→160달러, Stifel 150→180달러, BTIG 151→179달러이고 투자의견 변경은 없었다."
-              },
-              {
-                "id": "est2",
-                "statement": "반대로 올해 주당순손실 추정치는 3개월 전 2.37달러에서 2.60달러로 나빠졌다. 최근 30일 하향 3건, 상향 0건이다.",
-                "evidence_level": "sourced",
-                "sources": [
-                  {
-                    "title": "ORKA Analysis — EPS Revisions",
-                    "publisher": "Yahoo Finance",
-                    "url": "https://finance.yahoo.com/quote/ORKA/analysis/",
-                    "date": "2026-12-29",
-                    "quote": "period 0y · endDate 2026-12-31 · now -2.60 · ago90 -2.37 · d90 -9.7% · up30 0 · down30 3 (USD)",
-                    "verified": "ok",
-                    "httpStatus": 200
-                  }
-                ]
-              }
-            ]
-          }
-        },
-        "estimatesNarrative": "목표주가는 올라가는데 손실 추정치는 나빠지는, 방향이 갈린 상태다. 올해 주당순손실 추정치는 3개월 전 2.37달러에서 2.60달러로 내려갔고 최근 30일 하향이 3건, 상향이 0건이다. 반면 12월 임상 데이터 뒤 UBS·Stifel·BTIG 가 목표주가를 각각 160·180·179달러로 올렸다. 매출 추정치가 2027년까지 0이라 애널리스트들이 움직이는 근거는 실적이 아니라 임상 결과와 비용 전망이다.",
-        "canslim": [
-          {
-            "item": "C 최근 분기 이익",
-            "status": "미충족",
-            "evidence": "매출 0, 분기 영업적자 248만 달러로 전년 동기보다 적자 38.2% 확대 (순이익 기준, 주식 수 변동 미반영)"
-          },
-          {
-            "item": "A 연간 이익 성장",
-            "status": "미충족",
-            "evidence": "최근 4개 분기 모두 매출 0·적자, 3년 추세와 자기자본이익률 자료 없음 (순이익 기준, 주식 수 변동 미반영)"
-          },
-          {
-            "item": "N 새로운 것",
-            "status": "미충족",
-            "evidence": "N 심층분석: 부분 충족 · 매출 0인 임상 단계 — 건선 신약 ORKA-001 의 완전 제거 61%가 유일한 새 동력"
-          },
-          {
-            "item": "S 수급",
-            "status": "충족",
-            "evidence": "최근 5일 거래량이 20일 평균의 0.6배, 거래대금은 20일 평균의 0.62배 · 유통주식 자료 없음"
-          },
-          {
-            "item": "L 주도주 여부",
-            "status": "충족",
-            "evidence": "3개월 상대강도 상위 98.96%, 6개월 95.00%, 1개월 86.07%"
-          },
-          {
-            "item": "I 기관 보유",
-            "status": "확인 불가",
-            "evidence": "기관 보유 자료를 받지 않는다"
-          },
-          {
-            "item": "M 시장 방향",
-            "status": "충족",
-            "evidence": "시장 판정 초록불(10일선이 20일선 위, 둘 다 상승) · 마진부채 전년비 +12.1% 정상 범위"
-          }
-        ],
-        "risks": [
-          {
-            "id": "k1",
-            "statement": "12월 17일 920만 주를 새로 발행했다. 기존 주주 몫이 줄어드는 희석이고, 3상 자금 소요가 이어지면 추가 발행 가능성도 남는다.",
-            "evidence_level": "sourced",
-            "sources": [
-              {
-                "title": "Oruka Therapeutics Form 8-K (공모 증자 마감)",
-                "publisher": "SEC EDGAR",
-                "url": "https://www.sec.gov/Archives/edgar/data/907654/000121390026130514/ea0315846-8k_oruka.htm",
-                "date": "2026-12-17",
-                "quote": "the Company completed the sale and issuance of an aggregate of 9,200,000 shares of Common Stock",
-                "verified": "ok",
-                "httpStatus": 200
-              }
-            ]
-          },
-          {
-            "id": "k2",
-            "statement": "3상에 들어가면 비용은 더 늘어난다.",
-            "evidence_level": "sourced",
-            "sources": [
-              {
-                "title": "Oruka Therapeutics Reports Third Quarter 2026 Financial Results and Provides Corporate Update",
-                "publisher": "BioSpace",
-                "url": "https://biospace.com/press-releases/oruka-therapeutics-reports-third-quarter-2026-financial-results-and-provides-corporate-update",
-                "date": "2026-11-09",
-                "quote": "Net loss was $50.0 million",
-                "verified": "ok",
-                "httpStatus": 200
-              }
-            ],
-            "statementOriginal": "적자 폭이 1년 만에 3,030만 달러에서 5,000만 달러로 커졌다. 3상에 들어가면 비용은 더 늘어난다."
-          },
-          {
-            "id": "k3",
-            "statement": "11월 실적 발표 뒤 주가가 한때 12.7% 떨어졌다. 호재 사이사이 변동성이 크다는 뜻이다.",
-            "evidence_level": "sourced",
-            "sources": [
-              {
-                "title": "Oruka Therapeutics, Inc. (ORKA) Down 12.7% Since Last Earnings Report: Can It Rebound?",
-                "publisher": "Zacks (Nasdaq)",
-                "url": "https://www.nasdaq.com/articles/oruka-therapeutics-inc-orka-down-127-last-earnings-report-can-it-rebound",
-                "date": "2026-12-09",
-                "quote": "Oruka Therapeutics, Inc. (ORKA) Down 12.7% Since Last Earnings Report: Can It Rebound?",
-                "verified": "unverified",
-                "httpStatus": 0
-              }
-            ]
-          },
-          {
-            "id": "k4",
-            "statement": "기존 표준 치료제보다 낫다는 평가는 다른 임상과의 간접 비교에 기대고 있다. 같은 조건에서 맞붙은 결과가 아니라는 점은 회사 공시에도 적혀 있다.",
-            "evidence_level": "sourced",
-            "sources": [
-              {
-                "title": "Oruka Therapeutics Form 8-K (EVERLAST-B 16주 결과)",
-                "publisher": "SEC EDGAR",
-                "url": "https://www.sec.gov/Archives/edgar/data/907654/000121390026112281/ea0309594-8k_oruka.htm",
-                "date": "2026-10-26",
-                "quote": "Initial 16-week findings from EVERLAST-B include efficacy results, which compare favorably versus standard of care across endpoints based on cross-trial comparisons",
-                "verified": "ok",
-                "httpStatus": 200
-              }
-            ]
-          }
-        ],
-        "structuralRisks": [
-          "파는 약이 없어 회사 가치가 ORKA-001 임상 하나의 성패에 크게 묶여 있다.",
-          "연구개발비를 주식 발행으로 충당하는 구조라 자금 조달이 반복될 수 있다.",
-          "건선 치료제는 이미 쓰이는 약이 많아 3상에서 기존 약 대비 우위를 직접 입증해야 한다."
-        ],
-        "chartCheck": [
-          {
-            "item": "선행 상승",
-            "status": "충족",
-            "evidence": "선행 상승 76.5%, 3개월 등락률 +43.33%"
-          },
-          {
-            "item": "횡보 길이",
-            "status": "미충족",
-            "evidence": "베이스 7거래일 = 1.4주로 기준 2주 미만 (너무 짧음)"
-          },
-          {
-            "item": "저점 높아짐",
-            "status": "미충족",
-            "evidence": "저점 상승 1회는 성립하나 진폭이 1.49배로 좁아지지 않음"
-          },
-          {
-            "item": "깊이",
-            "status": "충족",
-            "evidence": "깊이 15.6% = 하루 변동폭 6.06%의 2.6배, 선행 상승 76.5%의 절반 미만"
-          },
-          {
-            "item": "이평선 위",
-            "status": "충족",
-            "evidence": "현재가 119.57 > 20일선 109.03 > 50일선 101.07, 50일선 대비 +18.31%"
-          },
-          {
-            "item": "거래량 마름",
-            "status": "충족",
-            "evidence": "최근 5일 거래량이 20일 평균의 0.6배 (기준 0.7 이하)"
-          },
-          {
-            "item": "돌파 거래량",
-            "status": "확인 불가",
-            "evidence": "아직 피벗 124.44 아래 — 밤에 20일 평균 2배가 실리는지 본다 (마지막 봉 0.57배)"
-          },
-          {
-            "item": "피벗 거리",
-            "status": "충족",
-            "evidence": "피벗 124.44 대비 -3.91%, 하루 변동폭으로 0.65배 아래"
-          },
-          {
-            "item": "손절 폭",
-            "status": "충족",
-            "evidence": "예비 손절 117.2 까지 5.82% ≤ 하루 변동폭 6.06%"
-          },
-          {
-            "item": "10일선 이격",
-            "status": "충족",
-            "evidence": "10일선 117.24 위 0.32 하루치 (기준 2 이하)"
-          },
-          {
-            "item": "시장",
-            "status": "충족",
-            "evidence": "시장 판정 초록불 — 10일선이 20일선 위, 둘 다 상승 중"
-          }
-        ],
-        "chartObservation": {
-          "base": "횡보 구간이 7거래일, 1.4주로 기준인 2주에 못 미친다. 베이스 저점은 105달러이고 고점 대비 깊이는 15.6%로 하루 변동폭의 2.6배다. 저점은 한 번 높아졌지만 진폭은 1.49배로 오히려 넓어졌다.",
-          "volume": "최근 5일 거래량이 20일 평균의 0.6배까지 줄었다. 12월 16일 621만 주, 12월 14일 596만 주가 실린 뒤 12월 24일 43만 주로 말랐다. 마지막 봉은 106만 주로 20일 평균의 0.57배다.",
-          "position": "현재가 119.57달러는 피벗 124.44달러보다 3.91% 아래, 하루 변동폭으로는 0.65배 아래에 있다. 예비 손절 117.20달러까지의 폭은 5.82%로 하루 변동폭 6.06%보다 좁다. 10일선 117.24달러 위로 0.32 하루치 떨어져 있다.",
-          "maStack": "가격이 20일선 109.03·50일선 101.07·150일선 91.44달러 위에 있고 세 선의 순서도 위에서부터 정렬돼 있다. 20일선 기울기는 +4.07%다.",
-          "note": "그림에서도 12월 중순 긴 거래량 막대 두 개 뒤로 막대가 짧아지는 모습이 숫자와 맞는다. 다만 횡보로 보이는 구간 자체가 2주가 채 안 된다."
-        },
-        "entryChecklist": [
-          "피벗 124.44달러를 거래량 20일 평균 2배 이상으로 종가 돌파하는지",
-          "돌파한 날 당일 저가를 다시 깨지 않는지",
-          "횡보가 2주를 넘겨 베이스 길이 조건을 채우는지, 그동안 저점이 105달러 위에서 높아지는지",
-          "10일선 117.24달러와 예비 손절 117.20달러 위에서 종가가 버티는지",
-          "추가 주식 발행이나 전환사채 공시가 더 나오지 않는지"
-        ],
-        "earningsRisk": "확정된 실적 발표 일정 없음(달력 기준). 야후 기준 다음 실적일은 2027년 3월 11일 추정이고, 매출이 없는 회사라 실적 숫자보다 2027년 1분기 3상 착수 발표가 더 큰 변수다.",
-        "confidence": "medium",
-        "factcheck": {
-          "verdict": "partial",
-          "removed": [
-            "n4",
-            "rev1",
-            "rev2"
-          ],
-          "reasons": [
-            "n4: '당초 5억 달러' 정보가 source quote에 없음. RTTNews URL 제목에만 '$800Mln' 명시",
-            "rev1: '네 분기 모두 매출이 0'이라는 주장은 2024-03-31 한 분기 데이터만으로 확인 불가",
-            "rev2: 2026년 애널리스트 매출 추정치 정보 없음. quote에 2027년만 나옴"
-          ]
-        },
-        "newDrivers": [],
-        "consensus": {
-          "saleCy": 0,
-          "saleNy": 0,
-          "epsCy": 40.33,
-          "epsNy": 9.65,
-          "cyTrend": -0.27,
-          "nyTrend": -2.73
-        },
-        "researchedOn": "2026-12-29",
-        "session": "2026-12-28",
-        "carried": false
-      }
+      "score": 57.2
     },
     {
       "ticker": "QLYS",
@@ -1328,45 +472,45 @@ window.TEAM6_DATA = {
       "industry": "Software - Infrastructure",
       "grade": "B",
       "state": "pre",
-      "asOf": "2026-12-28",
-      "price": 242.76,
+      "asOf": "2026-12-29",
+      "price": 247.11,
       "pivot": 255.98,
       "pivotDate": "2026-12-08",
-      "stop": 241.39,
-      "riskPerSharePct": 5.7,
+      "stop": 241.52,
+      "riskPerSharePct": 5.65,
       "weightPct": 8.8,
       "weightCapped": false,
-      "distToPivotPct": -5.16,
-      "distToPivotAdr": -0.86,
-      "extensionAdr": 0.62,
+      "distToPivotPct": -3.47,
+      "distToPivotAdr": -0.59,
+      "extensionAdr": 0.82,
       "chase": false,
-      "adrPct": 6.01,
-      "ma10": 233.75,
-      "dollarVol20M": 183.2,
+      "adrPct": 5.85,
+      "ma10": 235.22,
+      "dollarVol20M": 181.3,
       "liquid": true,
       "reasons": [
         "선행 상승 +72%",
-        "베이스 3.2주",
+        "베이스 3.4주",
         "깊이 15.6%",
         "✗ 저점 상승 0회",
-        "진폭 0.71배 · 10일 종가폭 1.3 ADR",
-        "10일선 +0.6 ADR · 20일선 +0.7 ADR",
-        "20일선 기울기 +4.6%"
+        "진폭 0.71배 · 10일 종가폭 1.6 ADR",
+        "10일선 +0.8 ADR · 20일선 +0.9 ADR",
+        "20일선 기울기 +4.3%"
       ],
       "fails": [
         "higherLows"
       ],
       "metrics": {
-        "baseBars": 16,
-        "baseWeeks": 3.2,
+        "baseBars": 17,
+        "baseWeeks": 3.4,
         "depthPct": 15.6,
         "priorMovePct": 71.6,
         "higherLows": 0,
         "contraction": 0.71,
-        "closeRange10Adr": 1.3,
-        "surf10": 0.62,
-        "surf20": 0.74,
-        "slope20": 4.6,
+        "closeRange10Adr": 1.6,
+        "surf10": 0.82,
+        "surf20": 0.92,
+        "slope20": 4.3,
         "baseLow": 216.01,
         "lastSwingLow": 216.01
       },
@@ -1375,7 +519,7 @@ window.TEAM6_DATA = {
       "blocked": null,
       "shadowBook": null,
       "watch": true,
-      "score": 54.8,
+      "score": 56.5,
       "deep": {
         "status": "done",
         "ticker": "QLYS",
@@ -1751,8 +895,176 @@ window.TEAM6_DATA = {
         "consensus": null,
         "researchedOn": "2026-12-29",
         "session": "2026-12-28",
-        "carried": false
+        "carried": true
       }
+    },
+    {
+      "ticker": "FFIV",
+      "name": "F5",
+      "sector": "Technology",
+      "industry": "Software - Infrastructure",
+      "grade": "B",
+      "state": "pre",
+      "asOf": "2026-12-29",
+      "price": 456.97,
+      "pivot": 478.25,
+      "pivotDate": "2026-12-18",
+      "stop": 454.4,
+      "riskPerSharePct": 4.99,
+      "weightPct": 10,
+      "weightCapped": false,
+      "distToPivotPct": -4.45,
+      "distToPivotAdr": -0.85,
+      "extensionAdr": 0.52,
+      "chase": false,
+      "adrPct": 5.22,
+      "ma10": 444.57,
+      "dollarVol20M": 567,
+      "liquid": true,
+      "reasons": [
+        "선행 상승 +60%",
+        "✗ 베이스 1.6주",
+        "깊이 12.8%",
+        "저점 상승 1회",
+        "진폭 0.7배 · 10일 종가폭 1.9 ADR",
+        "10일선 +0.5 ADR · 20일선 +1.8 ADR",
+        "20일선 기울기 +8.4%"
+      ],
+      "fails": [
+        "baseLen"
+      ],
+      "metrics": {
+        "baseBars": 8,
+        "baseWeeks": 1.6,
+        "depthPct": 12.8,
+        "priorMovePct": 59.8,
+        "higherLows": 1,
+        "contraction": 0.7,
+        "closeRange10Adr": 1.9,
+        "surf10": 0.52,
+        "surf20": 1.78,
+        "slope20": 8.4,
+        "baseLow": 417.01,
+        "lastSwingLow": 417.01
+      },
+      "catalyst": null,
+      "earnings": null,
+      "blocked": null,
+      "shadowBook": null,
+      "watch": true,
+      "score": 55.6
+    },
+    {
+      "ticker": "LSCC",
+      "name": "래티스 세미컨덕터",
+      "sector": "Technology",
+      "industry": "Semiconductors",
+      "grade": "B",
+      "state": "pre",
+      "asOf": "2026-12-29",
+      "price": 180.67,
+      "pivot": 190.79,
+      "pivotDate": "2026-12-21",
+      "stop": 178.65,
+      "riskPerSharePct": 6.36,
+      "weightPct": 7.9,
+      "weightCapped": false,
+      "distToPivotPct": -5.3,
+      "distToPivotAdr": -0.79,
+      "extensionAdr": 0.04,
+      "chase": false,
+      "adrPct": 6.72,
+      "ma10": 180.17,
+      "dollarVol20M": 855.4,
+      "liquid": true,
+      "reasons": [
+        "선행 상승 +112%",
+        "✗ 베이스 1.6주",
+        "깊이 14.4%",
+        "저점 상승 1회",
+        "진폭 0.83배 · 10일 종가폭 2.7 ADR",
+        "10일선 +0 ADR · 20일선 +1.7 ADR",
+        "20일선 기울기 +13.84%"
+      ],
+      "fails": [
+        "baseLen"
+      ],
+      "metrics": {
+        "baseBars": 8,
+        "baseWeeks": 1.6,
+        "depthPct": 14.4,
+        "priorMovePct": 112,
+        "higherLows": 1,
+        "contraction": 0.83,
+        "closeRange10Adr": 2.7,
+        "surf10": 0.04,
+        "surf20": 1.74,
+        "slope20": 13.84,
+        "baseLow": 163.3,
+        "lastSwingLow": 163.3
+      },
+      "catalyst": null,
+      "earnings": null,
+      "blocked": null,
+      "shadowBook": null,
+      "watch": true,
+      "score": 54.7
+    },
+    {
+      "ticker": "TXG",
+      "name": "10X 지노믹스",
+      "sector": "Healthcare",
+      "industry": "Medical Devices",
+      "grade": "B",
+      "state": "pre",
+      "asOf": "2026-12-29",
+      "price": 72.69,
+      "pivot": 77.66,
+      "pivotDate": "2026-12-17",
+      "stop": 72.16,
+      "riskPerSharePct": 7.09,
+      "weightPct": 7.1,
+      "weightCapped": false,
+      "distToPivotPct": -6.4,
+      "distToPivotAdr": -0.85,
+      "extensionAdr": 0.47,
+      "chase": false,
+      "adrPct": 7.57,
+      "ma10": 70.1,
+      "dollarVol20M": 145.1,
+      "liquid": true,
+      "reasons": [
+        "선행 상승 +51%",
+        "✗ 베이스 1.6주",
+        "깊이 20.8%",
+        "저점 상승 1회",
+        "진폭 1.11배 · 10일 종가폭 2.2 ADR",
+        "10일선 +0.5 ADR · 20일선 +1.4 ADR",
+        "20일선 기울기 +5.53%"
+      ],
+      "fails": [
+        "baseLen"
+      ],
+      "metrics": {
+        "baseBars": 8,
+        "baseWeeks": 1.6,
+        "depthPct": 20.8,
+        "priorMovePct": 51.4,
+        "higherLows": 1,
+        "contraction": 1.11,
+        "closeRange10Adr": 2.2,
+        "surf10": 0.47,
+        "surf20": 1.35,
+        "slope20": 5.53,
+        "baseLow": 61.5,
+        "lastSwingLow": 67.24
+      },
+      "catalyst": null,
+      "earnings": null,
+      "blocked": null,
+      "shadowBook": null,
+      "watch": true,
+      "score": 53.6
     },
     {
       "ticker": "SLGL",
@@ -1761,45 +1073,45 @@ window.TEAM6_DATA = {
       "industry": "Biotechnology",
       "grade": "B",
       "state": "pre",
-      "asOf": "2026-12-28",
-      "price": 255.32,
+      "asOf": "2026-12-29",
+      "price": 258.46,
       "pivot": 286.55,
       "pivotDate": "2026-12-01",
-      "stop": 256.64,
-      "riskPerSharePct": 10.44,
-      "weightPct": 4.8,
+      "stop": 259.82,
+      "riskPerSharePct": 9.33,
+      "weightPct": 5.4,
       "weightCapped": false,
-      "distToPivotPct": -10.9,
-      "distToPivotAdr": -0.93,
+      "distToPivotPct": -9.8,
+      "distToPivotAdr": -0.95,
       "extensionAdr": 0.42,
       "chase": false,
-      "adrPct": 11.71,
-      "ma10": 242.71,
-      "dollarVol20M": 53,
+      "adrPct": 10.34,
+      "ma10": 247.32,
+      "dollarVol20M": 28,
       "liquid": true,
       "reasons": [
         "선행 상승 +466%",
-        "베이스 3.6주",
+        "베이스 3.8주",
         "✗ 깊이 34%",
         "저점 상승 1회",
-        "진폭 0.55배 · 10일 종가폭 1.5 ADR",
-        "10일선 +0.4 ADR · 20일선 +0.8 ADR",
-        "20일선 기울기 +27.23%"
+        "진폭 0.57배 · 10일 종가폭 1.2 ADR",
+        "10일선 +0.4 ADR · 20일선 +0.9 ADR",
+        "20일선 기울기 +22.67%"
       ],
       "fails": [
         "depth"
       ],
       "metrics": {
-        "baseBars": 18,
-        "baseWeeks": 3.6,
+        "baseBars": 19,
+        "baseWeeks": 3.8,
         "depthPct": 34,
         "priorMovePct": 466.2,
         "higherLows": 1,
-        "contraction": 0.55,
-        "closeRange10Adr": 1.5,
+        "contraction": 0.57,
+        "closeRange10Adr": 1.2,
         "surf10": 0.42,
-        "surf20": 0.85,
-        "slope20": 27.23,
+        "surf20": 0.95,
+        "slope20": 22.67,
         "baseLow": 189,
         "lastSwingLow": 189
       },
@@ -1808,7 +1120,7 @@ window.TEAM6_DATA = {
       "blocked": null,
       "shadowBook": null,
       "watch": true,
-      "score": 49.1,
+      "score": 50.2,
       "deep": {
         "status": "done",
         "ticker": "SLGL",
@@ -2206,7 +1518,7 @@ window.TEAM6_DATA = {
         },
         "researchedOn": "2026-12-29",
         "session": "2026-12-28",
-        "carried": false
+        "carried": true
       }
     },
     {
@@ -2216,49 +1528,49 @@ window.TEAM6_DATA = {
       "industry": "Auto Parts",
       "grade": "A",
       "state": "pre",
-      "asOf": "2026-12-28",
-      "price": 253.75,
+      "asOf": "2026-12-29",
+      "price": 253.77,
       "pivot": 254.36,
       "pivotDate": "2026-12-14",
-      "stop": 247.73,
-      "riskPerSharePct": 2.61,
-      "weightPct": 19.2,
-      "weightCapped": false,
-      "distToPivotPct": -0.24,
-      "distToPivotAdr": -0.09,
+      "stop": 248.2,
+      "riskPerSharePct": 2.42,
+      "weightPct": 20,
+      "weightCapped": true,
+      "distToPivotPct": -0.23,
+      "distToPivotAdr": -0.1,
       "extensionAdr": 0.11,
       "chase": false,
-      "adrPct": 2.61,
-      "ma10": 253.01,
-      "dollarVol20M": 1085.9,
+      "adrPct": 2.43,
+      "ma10": 253.09,
+      "dollarVol20M": 1087.5,
       "liquid": true,
       "reasons": [
         "선행 상승 +190%",
-        "베이스 2.4주",
+        "베이스 2.6주",
         "깊이 1.3%",
         "저점 상승 1회",
         "진폭 0.13배 · 10일 종가폭 0.3 ADR",
-        "10일선 +0.1 ADR · 20일선 +5.1 ADR",
-        "20일선 기울기 +15.63%"
+        "10일선 +0.1 ADR · 20일선 +4.6 ADR",
+        "20일선 기울기 +14.69%"
       ],
       "fails": [],
       "metrics": {
-        "baseBars": 12,
-        "baseWeeks": 2.4,
+        "baseBars": 13,
+        "baseWeeks": 2.6,
         "depthPct": 1.3,
         "priorMovePct": 189.6,
         "higherLows": 1,
         "contraction": 0.13,
         "closeRange10Adr": 0.3,
         "surf10": 0.11,
-        "surf20": 5.07,
-        "slope20": 15.63,
+        "surf20": 4.56,
+        "slope20": 14.69,
         "baseLow": 251,
         "lastSwingLow": 251.82
       },
       "catalyst": null,
       "earnings": null,
-      "blocked": "ADR 2.61% — 기준(4%) 미달",
+      "blocked": "ADR 2.43% — 기준(4%) 미달",
       "shadowBook": null,
       "watch": false,
       "score": 69.8
@@ -2270,49 +1582,49 @@ window.TEAM6_DATA = {
       "industry": "Biotechnology",
       "grade": "A",
       "state": "pre",
-      "asOf": "2026-12-28",
-      "price": 127.8,
+      "asOf": "2026-12-29",
+      "price": 127.88,
       "pivot": 129,
       "pivotDate": "2026-12-14",
-      "stop": 126.51,
-      "riskPerSharePct": 1.93,
+      "stop": 126.83,
+      "riskPerSharePct": 1.68,
       "weightPct": 20,
       "weightCapped": true,
-      "distToPivotPct": -0.93,
-      "distToPivotAdr": -0.48,
-      "extensionAdr": 0.01,
+      "distToPivotPct": -0.87,
+      "distToPivotAdr": -0.51,
+      "extensionAdr": 0.04,
       "chase": false,
-      "adrPct": 1.95,
-      "ma10": 127.78,
-      "dollarVol20M": 310.6,
+      "adrPct": 1.69,
+      "ma10": 127.79,
+      "dollarVol20M": 313.7,
       "liquid": true,
       "reasons": [
         "선행 상승 +58%",
         "베이스 2.2주",
-        "깊이 6.6%",
+        "깊이 5%",
         "저점 상승 1회",
-        "진폭 0.19배 · 10일 종가폭 0.2 ADR",
+        "진폭 0.15배 · 10일 종가폭 0.2 ADR",
         "10일선 +0 ADR · 20일선 +1.4 ADR",
-        "20일선 기울기 +2.3%"
+        "20일선 기울기 +2.06%"
       ],
       "fails": [],
       "metrics": {
         "baseBars": 11,
         "baseWeeks": 2.2,
-        "depthPct": 6.6,
+        "depthPct": 5,
         "priorMovePct": 58.1,
         "higherLows": 1,
-        "contraction": 0.19,
+        "contraction": 0.15,
         "closeRange10Adr": 0.2,
-        "surf10": 0.01,
-        "surf20": 1.35,
-        "slope20": 2.3,
-        "baseLow": 120.48,
-        "lastSwingLow": 120.48
+        "surf10": 0.04,
+        "surf20": 1.36,
+        "slope20": 2.06,
+        "baseLow": 122.51,
+        "lastSwingLow": 122.51
       },
       "catalyst": null,
       "earnings": null,
-      "blocked": "ADR 1.95% — 기준(4%) 미달",
+      "blocked": "ADR 1.69% — 기준(4%) 미달",
       "shadowBook": null,
       "watch": false,
       "score": 69.1
@@ -2324,52 +1636,216 @@ window.TEAM6_DATA = {
       "industry": "Diagnostics & Research",
       "grade": "A",
       "state": "pre",
-      "asOf": "2026-12-28",
-      "price": 215.68,
+      "asOf": "2026-12-29",
+      "price": 214.79,
       "pivot": 218,
       "pivotDate": "2026-12-03",
-      "stop": 210.6,
-      "riskPerSharePct": 3.4,
-      "weightPct": 14.7,
+      "stop": 210.98,
+      "riskPerSharePct": 3.22,
+      "weightPct": 15.5,
       "weightCapped": false,
-      "distToPivotPct": -1.06,
-      "distToPivotAdr": -0.31,
-      "extensionAdr": 0.71,
+      "distToPivotPct": -1.47,
+      "distToPivotAdr": -0.45,
+      "extensionAdr": 0.4,
       "chase": false,
-      "adrPct": 3.43,
-      "ma10": 210.42,
-      "dollarVol20M": 154.1,
+      "adrPct": 3.27,
+      "ma10": 212,
+      "dollarVol20M": 150.9,
       "liquid": true,
       "reasons": [
         "선행 상승 +39%",
-        "베이스 4주",
+        "베이스 4.2주",
         "깊이 10.5%",
         "저점 상승 1회",
-        "진폭 0.82배 · 10일 종가폭 2.5 ADR",
-        "10일선 +0.7 ADR · 20일선 +1 ADR",
-        "20일선 기울기 +2.32%"
+        "진폭 0.85배 · 10일 종가폭 2.6 ADR",
+        "10일선 +0.4 ADR · 20일선 +0.8 ADR",
+        "20일선 기울기 +1.93%"
       ],
       "fails": [],
       "metrics": {
-        "baseBars": 20,
-        "baseWeeks": 4,
+        "baseBars": 21,
+        "baseWeeks": 4.2,
         "depthPct": 10.5,
         "priorMovePct": 39.1,
         "higherLows": 1,
-        "contraction": 0.82,
-        "closeRange10Adr": 2.5,
-        "surf10": 0.71,
-        "surf20": 0.95,
-        "slope20": 2.32,
+        "contraction": 0.85,
+        "closeRange10Adr": 2.6,
+        "surf10": 0.4,
+        "surf20": 0.79,
+        "slope20": 1.93,
         "baseLow": 195.15,
         "lastSwingLow": 206.12
       },
       "catalyst": null,
       "earnings": null,
-      "blocked": "ADR 3.43% — 기준(4%) 미달",
+      "blocked": "ADR 3.27% — 기준(4%) 미달",
       "shadowBook": null,
       "watch": false,
-      "score": 68.9
+      "score": 68.5
+    },
+    {
+      "ticker": "ZS",
+      "name": "지스케일러",
+      "sector": "Technology",
+      "industry": "Software - Infrastructure",
+      "grade": "A",
+      "state": "pre",
+      "asOf": "2026-12-29",
+      "price": 293.71,
+      "pivot": 309.58,
+      "pivotDate": "2026-12-03",
+      "stop": 294.89,
+      "riskPerSharePct": 4.75,
+      "weightPct": 10.5,
+      "weightCapped": false,
+      "distToPivotPct": -5.13,
+      "distToPivotAdr": -1.02,
+      "extensionAdr": 0.91,
+      "chase": false,
+      "adrPct": 5,
+      "ma10": 280.31,
+      "dollarVol20M": 606.1,
+      "liquid": true,
+      "reasons": [
+        "선행 상승 +93%",
+        "베이스 3.4주",
+        "깊이 20%",
+        "저점 상승 1회",
+        "진폭 0.6배 · 10일 종가폭 2.4 ADR",
+        "10일선 +0.9 ADR · 20일선 +1.2 ADR",
+        "20일선 기울기 +4.76%"
+      ],
+      "fails": [],
+      "metrics": {
+        "baseBars": 17,
+        "baseWeeks": 3.4,
+        "depthPct": 20,
+        "priorMovePct": 92.6,
+        "higherLows": 1,
+        "contraction": 0.6,
+        "closeRange10Adr": 2.4,
+        "surf10": 0.91,
+        "surf20": 1.15,
+        "slope20": 4.76,
+        "baseLow": 247.71,
+        "lastSwingLow": 247.71
+      },
+      "catalyst": null,
+      "earnings": null,
+      "blocked": "피벗까지 1.02 ADR — 1 ADR 넘게 떨어져 있음",
+      "shadowBook": "far",
+      "watch": false,
+      "score": 64.9
+    },
+    {
+      "ticker": "KNSA",
+      "name": null,
+      "sector": "Healthcare",
+      "industry": "Drug Manufacturers - Specialty & Generic",
+      "grade": "A",
+      "state": "pre",
+      "asOf": "2026-12-29",
+      "price": 105.5,
+      "pivot": 111.38,
+      "pivotDate": "2026-12-04",
+      "stop": 107.65,
+      "riskPerSharePct": 3.35,
+      "weightPct": 14.9,
+      "weightCapped": false,
+      "distToPivotPct": -5.28,
+      "distToPivotAdr": -1.49,
+      "extensionAdr": 0.25,
+      "chase": false,
+      "adrPct": 3.53,
+      "ma10": 104.57,
+      "dollarVol20M": 62,
+      "liquid": true,
+      "reasons": [
+        "선행 상승 +58%",
+        "베이스 3.6주",
+        "깊이 12%",
+        "저점 상승 1회",
+        "진폭 0.59배 · 10일 종가폭 0.5 ADR",
+        "10일선 +0.3 ADR · 20일선 +0.1 ADR",
+        "20일선 기울기 +0.78%"
+      ],
+      "fails": [],
+      "metrics": {
+        "baseBars": 18,
+        "baseWeeks": 3.6,
+        "depthPct": 12,
+        "priorMovePct": 57.6,
+        "higherLows": 1,
+        "contraction": 0.59,
+        "closeRange10Adr": 0.5,
+        "surf10": 0.25,
+        "surf20": 0.11,
+        "slope20": 0.78,
+        "baseLow": 98.06,
+        "lastSwingLow": 98.06
+      },
+      "catalyst": null,
+      "earnings": null,
+      "blocked": "ADR 3.53% — 기준(4%) 미달",
+      "shadowBook": null,
+      "watch": false,
+      "score": 64.7
+    },
+    {
+      "ticker": "PLTR",
+      "name": "팔란티어 테크",
+      "sector": "Technology",
+      "industry": "Software - Infrastructure",
+      "grade": "B",
+      "state": "pre",
+      "asOf": "2026-12-29",
+      "price": 208.53,
+      "pivot": 210.97,
+      "pivotDate": "2026-12-21",
+      "stop": 203.12,
+      "riskPerSharePct": 3.72,
+      "weightPct": 13.4,
+      "weightCapped": false,
+      "distToPivotPct": -1.16,
+      "distToPivotAdr": -0.31,
+      "extensionAdr": 1.03,
+      "chase": false,
+      "adrPct": 3.77,
+      "ma10": 200.41,
+      "dollarVol20M": 3448.8,
+      "liquid": true,
+      "reasons": [
+        "선행 상승 +48%",
+        "✗ 베이스 1.4주",
+        "깊이 11.5%",
+        "저점 상승 1회",
+        "진폭 0.79배 · 10일 종가폭 3.9 ADR",
+        "10일선 +1 ADR · 20일선 +2.3 ADR",
+        "20일선 기울기 +5.9%"
+      ],
+      "fails": [
+        "baseLen"
+      ],
+      "metrics": {
+        "baseBars": 7,
+        "baseWeeks": 1.4,
+        "depthPct": 11.5,
+        "priorMovePct": 48.3,
+        "higherLows": 1,
+        "contraction": 0.79,
+        "closeRange10Adr": 3.9,
+        "surf10": 1.03,
+        "surf20": 2.26,
+        "slope20": 5.9,
+        "baseLow": 186.74,
+        "lastSwingLow": 186.74
+      },
+      "catalyst": null,
+      "earnings": null,
+      "blocked": "ADR 3.77% — 기준(4%) 미달",
+      "shadowBook": null,
+      "watch": false,
+      "score": 58.8
     },
     {
       "ticker": "CDW",
@@ -2378,30 +1854,30 @@ window.TEAM6_DATA = {
       "industry": "Information Technology Services",
       "grade": "B",
       "state": "pre",
-      "asOf": "2026-12-28",
-      "price": 188.68,
+      "asOf": "2026-12-29",
+      "price": 188.5,
       "pivot": 191.35,
       "pivotDate": "2026-12-18",
-      "stop": 184.26,
-      "riskPerSharePct": 3.71,
-      "weightPct": 13.5,
+      "stop": 184.71,
+      "riskPerSharePct": 3.47,
+      "weightPct": 14.4,
       "weightCapped": false,
-      "distToPivotPct": -1.4,
-      "distToPivotAdr": -0.37,
-      "extensionAdr": 1.14,
+      "distToPivotPct": -1.49,
+      "distToPivotAdr": -0.42,
+      "extensionAdr": 0.86,
       "chase": false,
-      "adrPct": 3.76,
-      "ma10": 180.59,
-      "dollarVol20M": 230.2,
+      "adrPct": 3.52,
+      "ma10": 182.78,
+      "dollarVol20M": 221.9,
       "liquid": true,
       "reasons": [
         "선행 상승 +50%",
         "✗ 베이스 1.4주",
-        "깊이 12%",
+        "깊이 8.5%",
         "저점 상승 1회",
-        "진폭 0.8배 · 10일 종가폭 3.1 ADR",
-        "10일선 +1.1 ADR · 20일선 +1.4 ADR",
-        "20일선 기울기 +2.25%"
+        "진폭 0.87배 · 10일 종가폭 2.8 ADR",
+        "10일선 +0.9 ADR · 20일선 +1.3 ADR",
+        "20일선 기울기 +2.13%"
       ],
       "fails": [
         "baseLen"
@@ -2409,23 +1885,79 @@ window.TEAM6_DATA = {
       "metrics": {
         "baseBars": 7,
         "baseWeeks": 1.4,
-        "depthPct": 12,
+        "depthPct": 8.5,
         "priorMovePct": 49.8,
         "higherLows": 1,
-        "contraction": 0.8,
-        "closeRange10Adr": 3.1,
-        "surf10": 1.14,
-        "surf20": 1.37,
-        "slope20": 2.25,
-        "baseLow": 168.34,
-        "lastSwingLow": 168.34
+        "contraction": 0.87,
+        "closeRange10Adr": 2.8,
+        "surf10": 0.86,
+        "surf20": 1.3,
+        "slope20": 2.13,
+        "baseLow": 175.14,
+        "lastSwingLow": 175.14
       },
       "catalyst": null,
       "earnings": null,
-      "blocked": "ADR 3.76% — 기준(4%) 미달",
+      "blocked": "ADR 3.52% — 기준(4%) 미달",
       "shadowBook": null,
       "watch": false,
-      "score": 58.6
+      "score": 58.5
+    },
+    {
+      "ticker": "CBOE",
+      "name": "CBOE 글로벌 마켓",
+      "sector": "Financial Services",
+      "industry": "Financial Data & Stock Exchanges",
+      "grade": "B",
+      "state": "pre",
+      "asOf": "2026-12-29",
+      "price": 379.87,
+      "pivot": 391.37,
+      "pivotDate": "2026-12-09",
+      "stop": 382.07,
+      "riskPerSharePct": 2.38,
+      "weightPct": 20,
+      "weightCapped": true,
+      "distToPivotPct": -2.94,
+      "distToPivotAdr": -1.2,
+      "extensionAdr": 0.91,
+      "chase": false,
+      "adrPct": 2.45,
+      "ma10": 371.41,
+      "dollarVol20M": 306.5,
+      "liquid": true,
+      "reasons": [
+        "선행 상승 +55%",
+        "베이스 3.6주",
+        "깊이 8%",
+        "✗ 저점 상승 0회",
+        "진폭 0.85배 · 10일 종가폭 1.8 ADR",
+        "10일선 +0.9 ADR · 20일선 +0.7 ADR",
+        "20일선 기울기 +1.29%"
+      ],
+      "fails": [
+        "higherLows"
+      ],
+      "metrics": {
+        "baseBars": 18,
+        "baseWeeks": 3.6,
+        "depthPct": 8,
+        "priorMovePct": 54.8,
+        "higherLows": 0,
+        "contraction": 0.85,
+        "closeRange10Adr": 1.8,
+        "surf10": 0.91,
+        "surf20": 0.74,
+        "slope20": 1.29,
+        "baseLow": 360.11,
+        "lastSwingLow": 360.11
+      },
+      "catalyst": null,
+      "earnings": null,
+      "blocked": "ADR 2.45% — 기준(4%) 미달",
+      "shadowBook": null,
+      "watch": false,
+      "score": 57.1
     },
     {
       "ticker": "DLTR",
@@ -2434,278 +1966,224 @@ window.TEAM6_DATA = {
       "industry": "Discount Stores",
       "grade": "B",
       "state": "pre",
-      "asOf": "2026-12-28",
-      "price": 153.58,
+      "asOf": "2026-12-29",
+      "price": 151.14,
       "pivot": 156.99,
       "pivotDate": "2026-11-24",
-      "stop": 151.79,
-      "riskPerSharePct": 3.32,
-      "weightPct": 15.1,
+      "stop": 151.93,
+      "riskPerSharePct": 3.22,
+      "weightPct": 15.5,
       "weightCapped": false,
-      "distToPivotPct": -2.17,
-      "distToPivotAdr": -0.64,
-      "extensionAdr": 1.17,
+      "distToPivotPct": -3.73,
+      "distToPivotAdr": -1.11,
+      "extensionAdr": 0.61,
       "chase": false,
-      "adrPct": 3.39,
-      "ma10": 147.51,
-      "dollarVol20M": 326.1,
+      "adrPct": 3.35,
+      "ma10": 148.03,
+      "dollarVol20M": 309.5,
       "liquid": true,
       "reasons": [
         "선행 상승 +41%",
-        "베이스 4.4주",
+        "베이스 4.6주",
         "깊이 10.5%",
         "✗ 저점 상승 0회",
-        "진폭 0.99배 · 10일 종가폭 2.2 ADR",
-        "10일선 +1.2 ADR · 20일선 +1.1 ADR",
-        "20일선 기울기 +0.31%"
+        "진폭 0.97배 · 10일 종가폭 2.2 ADR",
+        "10일선 +0.6 ADR · 20일선 +0.7 ADR",
+        "20일선 기울기 +0.18%"
       ],
       "fails": [
         "higherLows"
       ],
       "metrics": {
-        "baseBars": 22,
-        "baseWeeks": 4.4,
+        "baseBars": 23,
+        "baseWeeks": 4.6,
         "depthPct": 10.5,
         "priorMovePct": 41.3,
         "higherLows": 0,
-        "contraction": 0.99,
+        "contraction": 0.97,
         "closeRange10Adr": 2.2,
-        "surf10": 1.17,
-        "surf20": 1.15,
-        "slope20": 0.31,
+        "surf10": 0.61,
+        "surf20": 0.66,
+        "slope20": 0.18,
         "baseLow": 140.53,
         "lastSwingLow": 140.53
       },
       "catalyst": null,
       "earnings": null,
-      "blocked": "ADR 3.39% — 기준(4%) 미달",
+      "blocked": "ADR 3.35% — 기준(4%) 미달",
       "shadowBook": null,
       "watch": false,
-      "score": 57.8
+      "score": 56.3
     },
     {
-      "ticker": "FFIV",
-      "name": "F5",
-      "sector": "Technology",
-      "industry": "Software - Infrastructure",
-      "grade": "B",
-      "state": "pre",
-      "asOf": "2026-12-28",
-      "price": 448.74,
-      "pivot": 478.25,
-      "pivotDate": "2026-12-18",
-      "stop": 454.61,
-      "riskPerSharePct": 4.94,
-      "weightPct": 10.1,
-      "weightCapped": false,
-      "distToPivotPct": -6.17,
-      "distToPivotAdr": -1.17,
-      "extensionAdr": 0.44,
-      "chase": false,
-      "adrPct": 5.27,
-      "ma10": 438.29,
-      "dollarVol20M": 589.1,
-      "liquid": true,
-      "reasons": [
-        "선행 상승 +60%",
-        "✗ 베이스 1.4주",
-        "깊이 12.8%",
-        "저점 상승 1회",
-        "진폭 0.75배 · 10일 종가폭 2.5 ADR",
-        "10일선 +0.4 ADR · 20일선 +1.7 ADR",
-        "20일선 기울기 +8.85%"
-      ],
-      "fails": [
-        "baseLen"
-      ],
-      "metrics": {
-        "baseBars": 7,
-        "baseWeeks": 1.4,
-        "depthPct": 12.8,
-        "priorMovePct": 59.8,
-        "higherLows": 1,
-        "contraction": 0.75,
-        "closeRange10Adr": 2.5,
-        "surf10": 0.44,
-        "surf20": 1.72,
-        "slope20": 8.85,
-        "baseLow": 417.01,
-        "lastSwingLow": 417.01
-      },
-      "catalyst": null,
-      "earnings": null,
-      "blocked": "피벗까지 1.17 ADR — 1 ADR 넘게 떨어져 있음",
-      "shadowBook": "far",
-      "watch": false,
-      "score": 53.8
-    },
-    {
-      "ticker": "FROG",
+      "ticker": "ORKA",
       "name": null,
-      "sector": "Technology",
-      "industry": "Software - Application",
-      "grade": "B",
-      "state": "pre",
-      "asOf": "2026-12-28",
-      "price": 116.29,
-      "pivot": 124.12,
-      "pivotDate": "2026-12-18",
-      "stop": 117.51,
-      "riskPerSharePct": 5.32,
-      "weightPct": 9.4,
-      "weightCapped": false,
-      "distToPivotPct": -6.31,
-      "distToPivotAdr": -1.11,
-      "extensionAdr": 0.21,
-      "chase": false,
-      "adrPct": 5.68,
-      "ma10": 114.92,
-      "dollarVol20M": 324.1,
-      "liquid": true,
-      "reasons": [
-        "선행 상승 +68%",
-        "✗ 베이스 1.4주",
-        "깊이 13.9%",
-        "저점 상승 1회",
-        "진폭 0.65배 · 10일 종가폭 2.5 ADR",
-        "10일선 +0.2 ADR · 20일선 +0.3 ADR",
-        "20일선 기울기 +2.66%"
-      ],
-      "fails": [
-        "baseLen"
-      ],
-      "metrics": {
-        "baseBars": 7,
-        "baseWeeks": 1.4,
-        "depthPct": 13.9,
-        "priorMovePct": 67.8,
-        "higherLows": 1,
-        "contraction": 0.65,
-        "closeRange10Adr": 2.5,
-        "surf10": 0.21,
-        "surf20": 0.31,
-        "slope20": 2.66,
-        "baseLow": 106.91,
-        "lastSwingLow": 106.91
-      },
-      "catalyst": null,
-      "earnings": null,
-      "blocked": "피벗까지 1.11 ADR — 1 ADR 넘게 떨어져 있음",
-      "shadowBook": "far",
-      "watch": false,
-      "score": 53.7
-    },
-    {
-      "ticker": "ZS",
-      "name": "지스케일러",
-      "sector": "Technology",
-      "industry": "Software - Infrastructure",
-      "grade": "B",
-      "state": "pre",
-      "asOf": "2026-12-28",
-      "price": 289.85,
-      "pivot": 309.58,
-      "pivotDate": "2026-12-03",
-      "stop": 294.44,
-      "riskPerSharePct": 4.89,
-      "weightPct": 10.2,
-      "weightCapped": false,
-      "distToPivotPct": -6.37,
-      "distToPivotAdr": -1.22,
-      "extensionAdr": 0.89,
-      "chase": false,
-      "adrPct": 5.22,
-      "ma10": 276.31,
-      "dollarVol20M": 659.9,
-      "liquid": true,
-      "reasons": [
-        "선행 상승 +93%",
-        "베이스 3.2주",
-        "깊이 20%",
-        "✗ 저점 상승 0회",
-        "진폭 0.66배 · 10일 종가폭 2.4 ADR",
-        "10일선 +0.9 ADR · 20일선 +1 ADR",
-        "20일선 기울기 +5.96%"
-      ],
-      "fails": [
-        "higherLows"
-      ],
-      "metrics": {
-        "baseBars": 16,
-        "baseWeeks": 3.2,
-        "depthPct": 20,
-        "priorMovePct": 92.6,
-        "higherLows": 0,
-        "contraction": 0.66,
-        "closeRange10Adr": 2.4,
-        "surf10": 0.89,
-        "surf20": 0.97,
-        "slope20": 5.96,
-        "baseLow": 247.71,
-        "lastSwingLow": 247.71
-      },
-      "catalyst": null,
-      "earnings": null,
-      "blocked": "피벗까지 1.22 ADR — 1 ADR 넘게 떨어져 있음",
-      "shadowBook": "far",
-      "watch": false,
-      "score": 53.6
-    },
-    {
-      "ticker": "TXG",
-      "name": "10X 지노믹스",
       "sector": "Healthcare",
-      "industry": "Medical Devices",
+      "industry": "Biotechnology",
       "grade": "B",
       "state": "pre",
-      "asOf": "2026-12-28",
-      "price": 70.79,
-      "pivot": 77.66,
+      "asOf": "2026-12-29",
+      "price": 116.9,
+      "pivot": 124.44,
       "pivotDate": "2026-12-17",
-      "stop": 72.38,
-      "riskPerSharePct": 6.81,
-      "weightPct": 7.3,
+      "stop": 117.5,
+      "riskPerSharePct": 5.58,
+      "weightPct": 9,
       "weightCapped": false,
-      "distToPivotPct": -8.85,
-      "distToPivotAdr": -1.18,
-      "extensionAdr": 0.36,
+      "distToPivotPct": -6.06,
+      "distToPivotAdr": -1.02,
+      "extensionAdr": -0.16,
       "chase": false,
-      "adrPct": 7.47,
-      "ma10": 68.86,
-      "dollarVol20M": 142.2,
+      "adrPct": 5.94,
+      "ma10": 118,
+      "dollarVol20M": 202.7,
       "liquid": true,
       "reasons": [
-        "선행 상승 +51%",
-        "✗ 베이스 1.4주",
-        "깊이 20.8%",
+        "선행 상승 +77%",
+        "✗ 베이스 1.6주",
+        "깊이 15.6%",
         "저점 상승 1회",
-        "진폭 1.02배 · 10일 종가폭 2.4 ADR",
-        "10일선 +0.4 ADR · 20일선 +1.2 ADR",
-        "20일선 기울기 +6.19%"
+        "진폭 1.07배 · 10일 종가폭 2.4 ADR",
+        "10일선 -0.2 ADR · 20일선 +1.1 ADR",
+        "20일선 기울기 +3.44%"
       ],
       "fails": [
         "baseLen"
       ],
       "metrics": {
-        "baseBars": 7,
-        "baseWeeks": 1.4,
-        "depthPct": 20.8,
-        "priorMovePct": 51.4,
+        "baseBars": 8,
+        "baseWeeks": 1.6,
+        "depthPct": 15.6,
+        "priorMovePct": 76.5,
         "higherLows": 1,
-        "contraction": 1.02,
+        "contraction": 1.07,
         "closeRange10Adr": 2.4,
-        "surf10": 0.36,
-        "surf20": 1.19,
-        "slope20": 6.19,
-        "baseLow": 61.5,
-        "lastSwingLow": 61.5
+        "surf10": -0.16,
+        "surf20": 1.06,
+        "slope20": 3.44,
+        "baseLow": 105,
+        "lastSwingLow": 105
       },
       "catalyst": null,
       "earnings": null,
-      "blocked": "피벗까지 1.18 ADR — 1 ADR 넘게 떨어져 있음",
+      "blocked": "피벗까지 1.02 ADR — 1 ADR 넘게 떨어져 있음",
       "shadowBook": "far",
       "watch": false,
-      "score": 51.2
+      "score": 53.9
+    },
+    {
+      "ticker": "PNRG",
+      "name": null,
+      "sector": "Energy",
+      "industry": "Oil & Gas E&P",
+      "grade": "C",
+      "state": "pre",
+      "asOf": "2026-12-29",
+      "price": 247.94,
+      "pivot": 257.13,
+      "pivotDate": "2026-12-02",
+      "stop": 248.64,
+      "riskPerSharePct": 3.3,
+      "weightPct": 15.1,
+      "weightCapped": false,
+      "distToPivotPct": -3.57,
+      "distToPivotAdr": -1.04,
+      "extensionAdr": 1.27,
+      "chase": false,
+      "adrPct": 3.42,
+      "ma10": 237.18,
+      "dollarVol20M": 19.4,
+      "liquid": false,
+      "reasons": [
+        "선행 상승 +43%",
+        "베이스 3.8주",
+        "깊이 13.6%",
+        "✗ 저점 상승 0회",
+        "✗ 진폭 1배 · 10일 종가폭 2.9 ADR",
+        "10일선 +1.3 ADR · 20일선 +1 ADR",
+        "20일선 기울기 +1.8%"
+      ],
+      "fails": [
+        "higherLows",
+        "tight"
+      ],
+      "metrics": {
+        "baseBars": 19,
+        "baseWeeks": 3.8,
+        "depthPct": 13.6,
+        "priorMovePct": 42.6,
+        "higherLows": 0,
+        "contraction": 1,
+        "closeRange10Adr": 2.9,
+        "surf10": 1.27,
+        "surf20": 0.97,
+        "slope20": 1.8,
+        "baseLow": 222.18,
+        "lastSwingLow": 222.18
+      },
+      "catalyst": null,
+      "earnings": null,
+      "blocked": "ADR 3.42% — 기준(4%) 미달",
+      "shadowBook": null,
+      "watch": false,
+      "score": 46.4
+    },
+    {
+      "ticker": "FEIM",
+      "name": "프리퀀시 일렉트로닉스",
+      "sector": "Technology",
+      "industry": "Communication Equipment",
+      "grade": "C",
+      "state": "pre",
+      "asOf": "2026-12-29",
+      "price": 98.49,
+      "pivot": 107.5,
+      "pivotDate": "2026-12-21",
+      "stop": 101.39,
+      "riskPerSharePct": 5.68,
+      "weightPct": 8.8,
+      "weightCapped": false,
+      "distToPivotPct": -8.38,
+      "distToPivotAdr": -1.35,
+      "extensionAdr": 0.32,
+      "chase": false,
+      "adrPct": 6.2,
+      "ma10": 96.55,
+      "dollarVol20M": 24.2,
+      "liquid": true,
+      "reasons": [
+        "선행 상승 +117%",
+        "✗ 베이스 1.4주",
+        "깊이 16.7%",
+        "저점 상승 1회",
+        "✗ 진폭 1.33배 · 10일 종가폭 3.1 ADR",
+        "10일선 +0.3 ADR · 20일선 +2.7 ADR",
+        "20일선 기울기 +14.32%"
+      ],
+      "fails": [
+        "baseLen",
+        "tight"
+      ],
+      "metrics": {
+        "baseBars": 7,
+        "baseWeeks": 1.4,
+        "depthPct": 16.7,
+        "priorMovePct": 117,
+        "higherLows": 1,
+        "contraction": 1.33,
+        "closeRange10Adr": 3.1,
+        "surf10": 0.32,
+        "surf20": 2.75,
+        "slope20": 14.32,
+        "baseLow": 89.53,
+        "lastSwingLow": 89.53
+      },
+      "catalyst": null,
+      "earnings": null,
+      "blocked": "등급 C",
+      "shadowBook": "gradeC",
+      "watch": false,
+      "score": 41.6
     },
     {
       "ticker": "ATEX",
@@ -2714,46 +2192,46 @@ window.TEAM6_DATA = {
       "industry": "Telecom Services",
       "grade": "C",
       "state": "pre",
-      "asOf": "2026-12-28",
-      "price": 102.9,
+      "asOf": "2026-12-29",
+      "price": 105.98,
       "pivot": 115.99,
       "pivotDate": "2026-12-07",
-      "stop": 107.23,
-      "riskPerSharePct": 7.55,
-      "weightPct": 6.6,
+      "stop": 107.49,
+      "riskPerSharePct": 7.33,
+      "weightPct": 6.8,
       "weightCapped": false,
-      "distToPivotPct": -11.29,
-      "distToPivotAdr": -1.33,
-      "extensionAdr": -0.36,
+      "distToPivotPct": -8.63,
+      "distToPivotAdr": -1.08,
+      "extensionAdr": -0.1,
       "chase": false,
-      "adrPct": 8.51,
-      "ma10": 106.09,
-      "dollarVol20M": 36,
+      "adrPct": 8.02,
+      "ma10": 106.83,
+      "dollarVol20M": 34.2,
       "liquid": true,
       "reasons": [
         "선행 상승 +76%",
-        "베이스 3.8주",
+        "베이스 4주",
         "✗ 깊이 30.4%",
         "저점 상승 1회",
-        "진폭 0.82배 · 10일 종가폭 1.5 ADR",
-        "✗ 10일선 -0.4 ADR · 20일선 -0.5 ADR",
-        "20일선 기울기 +8.27%"
+        "진폭 0.8배 · 10일 종가폭 1.5 ADR",
+        "✗ 10일선 -0.1 ADR · 20일선 -0.2 ADR",
+        "20일선 기울기 +6.4%"
       ],
       "fails": [
         "depth",
         "surf"
       ],
       "metrics": {
-        "baseBars": 19,
-        "baseWeeks": 3.8,
+        "baseBars": 20,
+        "baseWeeks": 4,
         "depthPct": 30.4,
         "priorMovePct": 75.6,
         "higherLows": 1,
-        "contraction": 0.82,
+        "contraction": 0.8,
         "closeRange10Adr": 1.5,
-        "surf10": -0.36,
-        "surf20": -0.49,
-        "slope20": 8.27,
+        "surf10": -0.1,
+        "surf20": -0.2,
+        "slope20": 6.4,
         "baseLow": 80.77,
         "lastSwingLow": 80.77
       },
@@ -2762,69 +2240,10 @@ window.TEAM6_DATA = {
       "blocked": "등급 C",
       "shadowBook": "gradeC",
       "watch": false,
-      "score": 38.7
-    },
-    {
-      "ticker": "FET",
-      "name": "포럼 에너지 테크놀로지스",
-      "sector": "Energy",
-      "industry": "Oil & Gas Equipment & Services",
-      "grade": "C",
-      "state": "pre",
-      "asOf": "2026-12-28",
-      "price": 84.61,
-      "pivot": 88.23,
-      "pivotDate": "2026-10-30",
-      "stop": 84.65,
-      "riskPerSharePct": 4.06,
-      "weightPct": 12.3,
-      "weightCapped": false,
-      "distToPivotPct": -4.1,
-      "distToPivotAdr": -0.97,
-      "extensionAdr": 1.59,
-      "chase": false,
-      "adrPct": 4.23,
-      "ma10": 78.93,
-      "dollarVol20M": 13.5,
-      "liquid": false,
-      "reasons": [
-        "✗ 선행 상승 +20%",
-        "베이스 7.8주",
-        "깊이 23.5%",
-        "✗ 저점 상승 0회",
-        "✗ 진폭 1.14배 · 10일 종가폭 4 ADR",
-        "✗ 10일선 +1.6 ADR · 20일선 +2 ADR",
-        "20일선 기울기 +3.49%"
-      ],
-      "fails": [
-        "priorMove",
-        "higherLows",
-        "tight",
-        "surf"
-      ],
-      "metrics": {
-        "baseBars": 39,
-        "baseWeeks": 7.8,
-        "depthPct": 23.5,
-        "priorMovePct": 19.6,
-        "higherLows": 0,
-        "contraction": 1.14,
-        "closeRange10Adr": 4,
-        "surf10": 1.59,
-        "surf20": 2,
-        "slope20": 3.49,
-        "baseLow": 67.5,
-        "lastSwingLow": 68.94
-      },
-      "catalyst": null,
-      "earnings": null,
-      "blocked": "거래대금 13.5M — 기준 미달",
-      "shadowBook": null,
-      "watch": false,
-      "score": 25.9
+      "score": 41.4
     }
   ],
-  "plansTotal": 16,
+  "plansTotal": 20,
   "post": [
     {
       "ticker": "OLLI",
@@ -2833,21 +2252,21 @@ window.TEAM6_DATA = {
       "industry": "Discount Stores",
       "grade": "A",
       "state": "post",
-      "asOf": "2026-12-28",
-      "price": 101.8,
+      "asOf": "2026-12-29",
+      "price": 101.77,
       "pivot": 101.1,
       "pivotDate": "2026-12-14",
       "stop": 96.94,
       "riskPerSharePct": 4.11,
       "weightPct": 12.2,
       "weightCapped": false,
-      "distToPivotPct": 0.69,
+      "distToPivotPct": 0.66,
       "distToPivotAdr": 0.16,
-      "extensionAdr": 0.93,
+      "extensionAdr": 0.88,
       "chase": false,
-      "adrPct": 4.27,
-      "ma10": 97.77,
-      "dollarVol20M": 168.2,
+      "adrPct": 4.1,
+      "ma10": 98.09,
+      "dollarVol20M": 163.7,
       "liquid": true,
       "reasons": [
         "선행 상승 +44%",
@@ -2876,7 +2295,7 @@ window.TEAM6_DATA = {
       "catalyst": null,
       "earnings": null,
       "breakDate": "2026-12-28",
-      "barsSinceBreak": 0
+      "barsSinceBreak": 1
     },
     {
       "ticker": "RBRK",
@@ -2885,21 +2304,21 @@ window.TEAM6_DATA = {
       "industry": "Software - Infrastructure",
       "grade": "C",
       "state": "post",
-      "asOf": "2026-12-28",
-      "price": 143.73,
+      "asOf": "2026-12-29",
+      "price": 149.42,
       "pivot": 139.92,
       "pivotDate": "2026-10-28",
       "stop": 129.56,
       "riskPerSharePct": 7.4,
       "weightPct": 6.8,
       "weightCapped": false,
-      "distToPivotPct": 2.72,
-      "distToPivotAdr": 0.4,
-      "extensionAdr": 1.61,
+      "distToPivotPct": 6.79,
+      "distToPivotAdr": 0.99,
+      "extensionAdr": 1.62,
       "chase": false,
-      "adrPct": 6.89,
-      "ma10": 127.83,
-      "dollarVol20M": 576,
+      "adrPct": 6.87,
+      "ma10": 132.82,
+      "dollarVol20M": 552.7,
       "liquid": true,
       "reasons": [
         "선행 상승 +100%",
@@ -2932,30 +2351,30 @@ window.TEAM6_DATA = {
       "catalyst": null,
       "earnings": null,
       "breakDate": "2026-12-22",
-      "barsSinceBreak": 3
+      "barsSinceBreak": 4
     },
     {
       "ticker": "NET",
-      "name": "클라우드플레어",
+      "name": null,
       "sector": "Technology",
       "industry": "Software - Infrastructure",
       "grade": "C",
       "state": "post",
-      "asOf": "2026-12-28",
-      "price": 393.82,
+      "asOf": "2026-12-29",
+      "price": 397.54,
       "pivot": 389,
       "pivotDate": "2026-12-03",
       "stop": 363.12,
       "riskPerSharePct": 6.65,
       "weightPct": 7.5,
       "weightCapped": false,
-      "distToPivotPct": 1.24,
-      "distToPivotAdr": 0.2,
-      "extensionAdr": 0.92,
+      "distToPivotPct": 2.2,
+      "distToPivotAdr": 0.38,
+      "extensionAdr": 0.75,
       "chase": false,
-      "adrPct": 6.1,
-      "ma10": 371.72,
-      "dollarVol20M": 2121.6,
+      "adrPct": 5.74,
+      "ma10": 380.32,
+      "dollarVol20M": 2051.8,
       "liquid": true,
       "reasons": [
         "선행 상승 +67%",
@@ -2987,7 +2406,7 @@ window.TEAM6_DATA = {
       "catalyst": null,
       "earnings": null,
       "breakDate": "2026-12-21",
-      "barsSinceBreak": 4
+      "barsSinceBreak": 5
     },
     {
       "ticker": "TPC",
@@ -2996,21 +2415,21 @@ window.TEAM6_DATA = {
       "industry": "Engineering & Construction",
       "grade": "A",
       "state": "post",
-      "asOf": "2026-12-28",
-      "price": 103.71,
+      "asOf": "2026-12-29",
+      "price": 104.04,
       "pivot": 101.99,
       "pivotDate": "2026-11-13",
       "stop": 97.8,
       "riskPerSharePct": 4.11,
       "weightPct": 12.2,
       "weightCapped": false,
-      "distToPivotPct": 1.69,
-      "distToPivotAdr": 0.46,
-      "extensionAdr": 1.22,
+      "distToPivotPct": 2.01,
+      "distToPivotAdr": 0.55,
+      "extensionAdr": 1.11,
       "chase": false,
       "adrPct": 3.65,
-      "ma10": 99.09,
-      "dollarVol20M": 57.3,
+      "ma10": 99.83,
+      "dollarVol20M": 56.1,
       "liquid": true,
       "reasons": [
         "선행 상승 +36%",
@@ -3039,58 +2458,6 @@ window.TEAM6_DATA = {
       "catalyst": null,
       "earnings": null,
       "breakDate": "2026-12-21",
-      "barsSinceBreak": 4
-    },
-    {
-      "ticker": "AKAM",
-      "name": "아카마이 테크놀로지",
-      "sector": "Technology",
-      "industry": "Software - Infrastructure",
-      "grade": "A",
-      "state": "post",
-      "asOf": "2026-12-28",
-      "price": 117.29,
-      "pivot": 114.84,
-      "pivotDate": "2026-12-09",
-      "stop": 109.31,
-      "riskPerSharePct": 4.82,
-      "weightPct": 10.4,
-      "weightCapped": false,
-      "distToPivotPct": 2.13,
-      "distToPivotAdr": 0.47,
-      "extensionAdr": 0.42,
-      "chase": false,
-      "adrPct": 4.5,
-      "ma10": 115.09,
-      "dollarVol20M": 627.8,
-      "liquid": true,
-      "reasons": [
-        "선행 상승 +48%",
-        "베이스 2주",
-        "깊이 15.5%",
-        "저점 상승 1회",
-        "진폭 1.05배 · 10일 종가폭 1.2 ADR",
-        "10일선 +0.4 ADR · 20일선 +2 ADR",
-        "20일선 기울기 +6.16%"
-      ],
-      "fails": [],
-      "metrics": {
-        "baseBars": 10,
-        "baseWeeks": 2,
-        "depthPct": 15.5,
-        "priorMovePct": 48.4,
-        "higherLows": 1,
-        "contraction": 1.05,
-        "closeRange10Adr": 1.2,
-        "surf10": 0.42,
-        "surf20": 2.04,
-        "slope20": 6.16,
-        "baseLow": 97.01,
-        "lastSwingLow": 97.01
-      },
-      "catalyst": null,
-      "earnings": null,
-      "breakDate": "2026-12-18",
       "barsSinceBreak": 5
     },
     {
@@ -3100,21 +2467,21 @@ window.TEAM6_DATA = {
       "industry": "Software - Infrastructure",
       "grade": "B",
       "state": "post",
-      "asOf": "2026-12-28",
-      "price": 500.11,
+      "asOf": "2026-12-29",
+      "price": 507.71,
       "pivot": 481.24,
       "pivotDate": "2026-12-08",
       "stop": 454.82,
       "riskPerSharePct": 5.49,
       "weightPct": 9.1,
       "weightCapped": false,
-      "distToPivotPct": 3.92,
-      "distToPivotAdr": 0.81,
-      "extensionAdr": 0.99,
+      "distToPivotPct": 5.5,
+      "distToPivotAdr": 1.22,
+      "extensionAdr": 1.04,
       "chase": false,
-      "adrPct": 4.81,
-      "ma10": 476.23,
-      "dollarVol20M": 3703.1,
+      "adrPct": 4.51,
+      "ma10": 483.99,
+      "dollarVol20M": 3594.6,
       "liquid": true,
       "reasons": [
         "선행 상승 +60%",
@@ -3145,62 +2512,59 @@ window.TEAM6_DATA = {
       "catalyst": null,
       "earnings": null,
       "breakDate": "2026-12-18",
-      "barsSinceBreak": 5
+      "barsSinceBreak": 6
     },
     {
-      "ticker": "PLTR",
-      "name": null,
+      "ticker": "AKAM",
+      "name": "아카마이 테크놀로지",
       "sector": "Technology",
       "industry": "Software - Infrastructure",
-      "grade": "C",
+      "grade": "A",
       "state": "post",
-      "asOf": "2026-12-28",
-      "price": 206.82,
-      "pivot": 202.63,
-      "pivotDate": "2026-10-22",
-      "stop": 193.12,
-      "riskPerSharePct": 4.69,
-      "weightPct": 10.7,
+      "asOf": "2026-12-29",
+      "price": 122,
+      "pivot": 114.84,
+      "pivotDate": "2026-12-09",
+      "stop": 109.31,
+      "riskPerSharePct": 4.82,
+      "weightPct": 10.4,
       "weightCapped": false,
-      "distToPivotPct": 2.07,
-      "distToPivotAdr": 0.53,
-      "extensionAdr": 1.21,
+      "distToPivotPct": 6.23,
+      "distToPivotAdr": 1.43,
+      "extensionAdr": 1.05,
       "chase": false,
-      "adrPct": 3.87,
-      "ma10": 197.15,
-      "dollarVol20M": 3570.3,
+      "adrPct": 4.37,
+      "ma10": 116.41,
+      "dollarVol20M": 619,
       "liquid": true,
       "reasons": [
-        "선행 상승 +72%",
-        "베이스 8주",
-        "✗ 깊이 29.8%",
-        "✗ 저점 상승 0회",
-        "진폭 0.95배 · 10일 종가폭 2 ADR",
-        "10일선 +1.3 ADR · 20일선 +2.1 ADR",
-        "20일선 기울기 +2.9%"
+        "선행 상승 +48%",
+        "베이스 2주",
+        "깊이 15.5%",
+        "저점 상승 1회",
+        "진폭 1.05배 · 10일 종가폭 1.2 ADR",
+        "10일선 +0.4 ADR · 20일선 +2 ADR",
+        "20일선 기울기 +6.16%"
       ],
-      "fails": [
-        "depth",
-        "higherLows"
-      ],
+      "fails": [],
       "metrics": {
-        "baseBars": 40,
-        "baseWeeks": 8,
-        "depthPct": 29.8,
-        "priorMovePct": 71.9,
-        "higherLows": 0,
-        "contraction": 0.95,
-        "closeRange10Adr": 2,
-        "surf10": 1.34,
-        "surf20": 2.14,
-        "slope20": 2.9,
-        "baseLow": 142.28,
-        "lastSwingLow": 173.11
+        "baseBars": 10,
+        "baseWeeks": 2,
+        "depthPct": 15.5,
+        "priorMovePct": 48.4,
+        "higherLows": 1,
+        "contraction": 1.05,
+        "closeRange10Adr": 1.2,
+        "surf10": 0.42,
+        "surf20": 2.04,
+        "slope20": 6.16,
+        "baseLow": 97.01,
+        "lastSwingLow": 97.01
       },
       "catalyst": null,
       "earnings": null,
       "breakDate": "2026-12-18",
-      "barsSinceBreak": 5
+      "barsSinceBreak": 6
     },
     {
       "ticker": "FTNT",
@@ -3209,21 +2573,21 @@ window.TEAM6_DATA = {
       "industry": "Software - Infrastructure",
       "grade": "A",
       "state": "post",
-      "asOf": "2026-12-28",
-      "price": 202.79,
+      "asOf": "2026-12-29",
+      "price": 208.01,
       "pivot": 186.37,
       "pivotDate": "2026-12-08",
       "stop": 176.19,
       "riskPerSharePct": 5.46,
       "weightPct": 9.2,
       "weightCapped": false,
-      "distToPivotPct": 8.81,
-      "distToPivotAdr": 1.73,
-      "extensionAdr": 1.44,
+      "distToPivotPct": 11.61,
+      "distToPivotAdr": 2.31,
+      "extensionAdr": 1.54,
       "chase": false,
-      "adrPct": 5.08,
-      "ma10": 187.96,
-      "dollarVol20M": 1152.9,
+      "adrPct": 5.03,
+      "ma10": 191.92,
+      "dollarVol20M": 1150.6,
       "liquid": true,
       "reasons": [
         "선행 상승 +57%",
@@ -3252,62 +2616,61 @@ window.TEAM6_DATA = {
       "catalyst": null,
       "earnings": null,
       "breakDate": "2026-12-18",
-      "barsSinceBreak": 5
+      "barsSinceBreak": 6
     },
     {
-      "ticker": "PI",
-      "name": null,
+      "ticker": "AVGO",
+      "name": "브로드컴",
       "sector": "Technology",
       "industry": "Semiconductors",
-      "grade": "C",
+      "grade": "B",
       "state": "post",
-      "asOf": "2026-12-28",
-      "price": 201.83,
-      "pivot": 202.61,
-      "pivotDate": "2026-10-29",
-      "stop": 190.47,
-      "riskPerSharePct": 5.99,
-      "weightPct": 8.3,
+      "asOf": "2026-12-29",
+      "price": 397.98,
+      "pivot": 369.82,
+      "pivotDate": "2026-11-12",
+      "stop": 351.18,
+      "riskPerSharePct": 5.04,
+      "weightPct": 9.9,
       "weightCapped": false,
-      "distToPivotPct": -0.38,
-      "distToPivotAdr": -0.08,
-      "extensionAdr": -0.08,
+      "distToPivotPct": 7.61,
+      "distToPivotAdr": 1.94,
+      "extensionAdr": 0.64,
       "chase": false,
-      "adrPct": 5.07,
-      "ma10": 202.63,
-      "dollarVol20M": 82,
+      "adrPct": 3.93,
+      "ma10": 387.96,
+      "dollarVol20M": 11682.1,
       "liquid": true,
       "reasons": [
-        "선행 상승 +36%",
-        "베이스 7주",
-        "✗ 깊이 30.6%",
-        "✗ 저점 상승 0회",
-        "진폭 0.73배 · 10일 종가폭 1.5 ADR",
-        "10일선 +0.5 ADR · 20일선 +1.5 ADR",
-        "20일선 기울기 +3.29%"
+        "✗ 선행 상승 +28%",
+        "베이스 5주",
+        "깊이 24.8%",
+        "저점 상승 1회",
+        "진폭 0.81배 · 10일 종가폭 2.7 ADR",
+        "10일선 +1.5 ADR · 20일선 +1.7 ADR",
+        "20일선 기울기 +0.01%"
       ],
       "fails": [
-        "depth",
-        "higherLows"
+        "priorMove"
       ],
       "metrics": {
-        "baseBars": 35,
-        "baseWeeks": 7,
-        "depthPct": 30.6,
-        "priorMovePct": 35.8,
-        "higherLows": 0,
-        "contraction": 0.73,
-        "closeRange10Adr": 1.5,
-        "surf10": 0.47,
-        "surf20": 1.52,
-        "slope20": 3.29,
-        "baseLow": 140.68,
-        "lastSwingLow": 140.68
+        "baseBars": 25,
+        "baseWeeks": 5,
+        "depthPct": 24.8,
+        "priorMovePct": 27.6,
+        "higherLows": 1,
+        "contraction": 0.81,
+        "closeRange10Adr": 2.7,
+        "surf10": 1.47,
+        "surf20": 1.72,
+        "slope20": 0.01,
+        "baseLow": 278,
+        "lastSwingLow": 300.75
       },
       "catalyst": null,
       "earnings": null,
       "breakDate": "2026-12-17",
-      "barsSinceBreak": 6
+      "barsSinceBreak": 7
     },
     {
       "ticker": "HNGE",
@@ -3316,21 +2679,21 @@ window.TEAM6_DATA = {
       "industry": "Health Information Services",
       "grade": "C",
       "state": "post",
-      "asOf": "2026-12-28",
-      "price": 130.76,
+      "asOf": "2026-12-29",
+      "price": 132.27,
       "pivot": 126.4,
       "pivotDate": "2026-11-11",
       "stop": 120.75,
       "riskPerSharePct": 4.47,
       "weightPct": 11.2,
       "weightCapped": false,
-      "distToPivotPct": 3.45,
-      "distToPivotAdr": 0.88,
-      "extensionAdr": 0.62,
+      "distToPivotPct": 4.64,
+      "distToPivotAdr": 1.26,
+      "extensionAdr": 0.66,
       "chase": false,
-      "adrPct": 3.91,
-      "ma10": 127.57,
-      "dollarVol20M": 171.2,
+      "adrPct": 3.68,
+      "ma10": 129.05,
+      "dollarVol20M": 175,
       "liquid": true,
       "reasons": [
         "선행 상승 +68%",
@@ -3362,61 +2725,7 @@ window.TEAM6_DATA = {
       "catalyst": null,
       "earnings": null,
       "breakDate": "2026-12-17",
-      "barsSinceBreak": 6
-    },
-    {
-      "ticker": "AVGO",
-      "name": "브로드컴",
-      "sector": "Technology",
-      "industry": "Semiconductors",
-      "grade": "B",
-      "state": "post",
-      "asOf": "2026-12-28",
-      "price": 404.12,
-      "pivot": 369.82,
-      "pivotDate": "2026-11-12",
-      "stop": 351.18,
-      "riskPerSharePct": 5.04,
-      "weightPct": 9.9,
-      "weightCapped": false,
-      "distToPivotPct": 9.27,
-      "distToPivotAdr": 2.32,
-      "extensionAdr": 1.31,
-      "chase": false,
-      "adrPct": 4,
-      "ma10": 382.97,
-      "dollarVol20M": 11984.6,
-      "liquid": true,
-      "reasons": [
-        "✗ 선행 상승 +28%",
-        "베이스 5주",
-        "깊이 24.8%",
-        "저점 상승 1회",
-        "진폭 0.81배 · 10일 종가폭 2.7 ADR",
-        "10일선 +1.5 ADR · 20일선 +1.7 ADR",
-        "20일선 기울기 +0.01%"
-      ],
-      "fails": [
-        "priorMove"
-      ],
-      "metrics": {
-        "baseBars": 25,
-        "baseWeeks": 5,
-        "depthPct": 24.8,
-        "priorMovePct": 27.6,
-        "higherLows": 1,
-        "contraction": 0.81,
-        "closeRange10Adr": 2.7,
-        "surf10": 1.47,
-        "surf20": 1.72,
-        "slope20": 0.01,
-        "baseLow": 278,
-        "lastSwingLow": 300.75
-      },
-      "catalyst": null,
-      "earnings": null,
-      "breakDate": "2026-12-17",
-      "barsSinceBreak": 6
+      "barsSinceBreak": 7
     },
     {
       "ticker": "ANET",
@@ -3425,21 +2734,21 @@ window.TEAM6_DATA = {
       "industry": "Computer Hardware",
       "grade": "C",
       "state": "post",
-      "asOf": "2026-12-28",
-      "price": 234.69,
+      "asOf": "2026-12-29",
+      "price": 232.72,
       "pivot": 212.15,
       "pivotDate": "2026-11-13",
       "stop": 200.46,
       "riskPerSharePct": 5.51,
       "weightPct": 9.1,
       "weightCapped": false,
-      "distToPivotPct": 10.62,
-      "distToPivotAdr": 2.4,
-      "extensionAdr": 1.53,
+      "distToPivotPct": 9.69,
+      "distToPivotAdr": 2.22,
+      "extensionAdr": 0.95,
       "chase": false,
-      "adrPct": 4.42,
-      "ma10": 218.77,
-      "dollarVol20M": 1555,
+      "adrPct": 4.36,
+      "ma10": 223.12,
+      "dollarVol20M": 1520.5,
       "liquid": true,
       "reasons": [
         "선행 상승 +34%",
@@ -3472,19 +2781,19 @@ window.TEAM6_DATA = {
       "catalyst": null,
       "earnings": null,
       "breakDate": "2026-12-17",
-      "barsSinceBreak": 6
+      "barsSinceBreak": 7
     }
   ],
-  "postTotal": 12,
+  "postTotal": 10,
   "counts": {
     "evaluated": 67,
-    "near": 16,
-    "watch": 5,
-    "A": 2,
-    "B": 3,
-    "blocked": 11,
-    "post": 12,
-    "far": 21,
+    "near": 20,
+    "watch": 7,
+    "A": 1,
+    "B": 6,
+    "blocked": 13,
+    "post": 10,
+    "far": 19,
     "noBase": 17,
     "noBars": 1
   },
@@ -3685,7 +2994,10 @@ window.TEAM6_DATA = {
     },
     "slipPct": 0.2,
     "open": 0,
-    "totalPct": -1.04
+    "totalPct": -1.04,
+    "openPct": 0,
+    "observing": true,
+    "minSample": 30
   },
   "health": {
     "at": "2026-12-29T21:00:20.053Z",
@@ -3697,15 +3009,5 @@ window.TEAM6_DATA = {
     "watch": 10,
     "checked": 0,
     "errors": []
-  },
-  "deep_coverage": {
-    "done": 5,
-    "total": 5,
-    "cap": 19,
-    "pending": 0,
-    "failed": 0,
-    "carried": 0,
-    "ineligible": 0,
-    "note": "전 종목(5) 조사 완료"
   }
 };

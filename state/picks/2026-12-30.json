@@ -1,0 +1,292 @@
+{
+  "date": "2026-12-30",
+  "count": 26,
+  "tickers": [
+    "SLGL",
+    "APP",
+    "MRNA",
+    "FEIM",
+    "LSCC",
+    "KOD",
+    "CHTR",
+    "FTNT",
+    "MGRT",
+    "FFIV",
+    "ANF",
+    "ZS",
+    "WING",
+    "RHLD",
+    "AKAM",
+    "SHOP",
+    "RBRK",
+    "RNG",
+    "P",
+    "ANET",
+    "FET",
+    "TXG",
+    "PANW",
+    "ACN",
+    "KYMR",
+    "OKTA"
+  ],
+  "criteria": {
+    "topPct": 2,
+    "adrMin": 4,
+    "requireMa150": true
+  },
+  "themes": [
+    {
+      "key": "Industry:Software - Infrastructure",
+      "level": "Industry",
+      "name": "Software - Infrastructure",
+      "count": 7,
+      "sharePct": 26.9,
+      "tickers": [
+        "FTNT",
+        "FFIV",
+        "ZS",
+        "AKAM",
+        "RBRK",
+        "PANW",
+        "OKTA"
+      ],
+      "concentration": "high",
+      "periods": {
+        "m1": 5,
+        "m3": 1,
+        "m6": 3
+      }
+    },
+    {
+      "key": "Industry:Biotechnology",
+      "level": "Industry",
+      "name": "Biotechnology",
+      "count": 4,
+      "sharePct": 15.4,
+      "tickers": [
+        "SLGL",
+        "MRNA",
+        "KOD",
+        "KYMR"
+      ],
+      "concentration": "mid",
+      "periods": {
+        "m1": 1,
+        "m3": 2,
+        "m6": 3
+      }
+    },
+    {
+      "key": "Industry:Information Technology Services",
+      "level": "Industry",
+      "name": "Information Technology Services",
+      "count": 2,
+      "sharePct": 7.7,
+      "tickers": [
+        "MGRT",
+        "ACN"
+      ],
+      "concentration": "low",
+      "periods": {
+        "m1": 0,
+        "m3": 1,
+        "m6": 2
+      }
+    },
+    {
+      "key": "Industry:Software - Application",
+      "level": "Industry",
+      "name": "Software - Application",
+      "count": 2,
+      "sharePct": 7.7,
+      "tickers": [
+        "SHOP",
+        "RNG"
+      ],
+      "concentration": "low",
+      "periods": {
+        "m1": 1,
+        "m3": 0,
+        "m6": 1
+      }
+    },
+    {
+      "key": "Industry:Computer Hardware",
+      "level": "Industry",
+      "name": "Computer Hardware",
+      "count": 2,
+      "sharePct": 7.7,
+      "tickers": [
+        "P",
+        "ANET"
+      ],
+      "concentration": "low",
+      "periods": {
+        "m1": 2,
+        "m3": 0,
+        "m6": 1
+      }
+    }
+  ],
+  "byPeriod": {
+    "m1": [
+      "SLGL",
+      "FEIM",
+      "LSCC",
+      "FTNT",
+      "FFIV",
+      "AKAM",
+      "SHOP",
+      "RBRK",
+      "P",
+      "ANET",
+      "TXG",
+      "PANW"
+    ],
+    "m3": [
+      "SLGL",
+      "APP",
+      "CHTR",
+      "MGRT",
+      "ZS",
+      "WING",
+      "RHLD",
+      "KYMR"
+    ],
+    "m6": [
+      "SLGL",
+      "MRNA",
+      "KOD",
+      "MGRT",
+      "ANF",
+      "ZS",
+      "RBRK",
+      "RNG",
+      "P",
+      "FET",
+      "TXG",
+      "ACN",
+      "OKTA"
+    ]
+  },
+  "cross": {
+    "persistent": [
+      "SLGL"
+    ],
+    "newEntrants": [
+      "FEIM",
+      "LSCC",
+      "FTNT",
+      "FFIV",
+      "AKAM",
+      "SHOP",
+      "ANET",
+      "PANW"
+    ],
+    "midTerm": [
+      "APP",
+      "CHTR",
+      "MGRT",
+      "ZS",
+      "WING",
+      "RHLD",
+      "KYMR"
+    ],
+    "fading": [
+      "MRNA",
+      "KOD",
+      "ANF",
+      "RNG",
+      "FET",
+      "ACN",
+      "OKTA"
+    ]
+  },
+  "lists": {
+    "dollar": [
+      "MRNA",
+      "PBF",
+      "INSW",
+      "BCO",
+      "NMM",
+      "FEIM",
+      "SENEB"
+    ],
+    "m1": [
+      "MOD",
+      "FEIM",
+      "LSCC",
+      "WHLRL",
+      "FTNT",
+      "FFIV",
+      "CSCO",
+      "SLGL",
+      "AKAM",
+      "SHOP",
+      "RBRK",
+      "AVAV",
+      "P",
+      "ANET",
+      "PRIM",
+      "UI",
+      "PANW",
+      "CECO",
+      "TXG",
+      "BAH",
+      "PLTR",
+      "AVGO"
+    ],
+    "m3": [
+      "SLGL",
+      "APP",
+      "GKOS",
+      "CHTR",
+      "MGRT",
+      "BAH",
+      "INSM",
+      "WING",
+      "RHLD",
+      "FCN",
+      "ZS",
+      "EPAM",
+      "CHKP",
+      "REGN",
+      "MOD",
+      "CDW",
+      "PLMR",
+      "IDXX",
+      "CBOE",
+      "KYMR",
+      "NXST",
+      "EXPO"
+    ],
+    "m6": [
+      "SLGL",
+      "MRNA",
+      "KOD",
+      "ECO",
+      "MGRT",
+      "ANF",
+      "ZS",
+      "HAE",
+      "EPAM",
+      "PAYC",
+      "GKOS",
+      "RNG",
+      "HURN",
+      "FET",
+      "BAH",
+      "TXG",
+      "RBRK",
+      "P",
+      "ACN",
+      "SN",
+      "DOCU",
+      "OKTA"
+    ],
+    "all": [
+      "SLGL",
+      "BAH"
+    ]
+  }
+}
