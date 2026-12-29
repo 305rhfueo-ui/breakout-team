@@ -1,5 +1,5 @@
 window.HOLDINGS_DATA = {
-  "updated": "2026-12-28T22:10:11.404Z",
+  "updated": "2026-12-29T13:00:12.992Z",
   "source": "trades.json",
   "sourceUrl": "https://305rhfueo-ui.github.io/trading-journal/",
   "holdings": [
@@ -9,13 +9,28 @@ window.HOLDINGS_DATA = {
       "items": [
         {
           "type": "news",
+          "title": "Palantir Stock Is Up About Twelvefold in 3 Years. Here's What I Think It Will Be Worth in 3 More.",
+          "url": "https://www.nasdaq.com/articles/palantir-stock-about-twelvefold-3-years-heres-what-i-think-it-will-be-worth-3-more",
+          "date": "2026-12-29",
+          "publisher": "The Motley Fool",
+          "ko": null,
+          "tone": null,
+          "isNew": true,
+          "headline": null,
+          "easy": null,
+          "whyMatters": null,
+          "quote": null,
+          "read": false
+        },
+        {
+          "type": "news",
           "title": "Is Trending Stock Palantir Technologies Inc. (PLTR) a Buy Now?",
           "url": "https://www.nasdaq.com/articles/trending-stock-palantir-technologies-inc-pltr-buy-now",
           "date": "2026-12-28",
           "publisher": "Zacks",
           "ko": "팔란티어가 Zacks 이용자들이 많이 본 종목에 올랐다",
           "tone": "neutral",
-          "isNew": true,
+          "isNew": false,
           "headline": "팔란티어가 Zacks 이용자들이 많이 본 종목에 올랐다",
           "easy": "Zacks.com 이용자들이 최근 가장 많이 본 종목 중 하나로 팔란티어(PLTR)가 꼽혔다. 제공된 내용은 제목과 요약뿐이라 매수 의견의 근거나 전망 내용은 기사에 안 나왔다.",
           "whyMatters": "관심이 높다는 사실만 확인될 뿐, 주가 방향에 대한 구체적 근거는 확인되지 않아 보유 포지션에 미치는 영향은 중립적이다.",
