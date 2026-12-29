@@ -521,8 +521,348 @@ window.TEAM1_DATA = {
     "note": ""
   },
   "news": {
-    "llm": false,
-    "digest": [],
-    "note": "LLM 뉴스 리서치 미실행 — start breakout 으로 실행하세요"
+    "llm": true,
+    "date": "2026-12-30",
+    "team": 1,
+    "digest": [
+      {
+        "headline": "다우·S&P500에 2025년 4월 이후 첫 데드크로스",
+        "easy": "다우와 S&P500에서 데드크로스(50일 평균선이 200일 평균선을 아래로 뚫는 것)가 나왔다. 2025년 4월 이후 처음이다. 최근 몇 달 주가가 그 전보다 낮게 머물렀다는 뜻이다. 대형 전통주 쪽이 기술주보다 먼저 식고 있다는 신호로 읽힌다.",
+        "whyMatters": "다우 비중이 큰 산업재·금융 같은 전통 업종이 먼저 흔들릴 수 있다. 기술주 지수에는 아직 같은 신호가 없어 업종 간 온도차를 확인해야 한다.",
+        "impact": "down",
+        "sources": [
+          {
+            "title": "Dow and S&P 500 see their first 'death crosses' since April 2025",
+            "publisher": "MarketWatch",
+            "url": "https://www.marketwatch.com/story/dow-and-s-p-500-are-on-track-for-their-first-death-crosses-since-april-2025-6021fc3f?mod=mw_rss_topstories",
+            "date": "2026-12-29",
+            "quote": "Dow and S&P 500 see their first 'death crosses' since April 2025",
+            "verified": "unverified",
+            "httpStatus": 401
+          }
+        ]
+      },
+      {
+        "headline": "트럼프, AI 칩 수출 제한 법안에 서명 거부",
+        "easy": "트럼프 대통령이 AI 칩 수출을 강하게 제한하는 법안에는 서명하지 않겠다고 했다. 법안이 의회를 통과해도 대통령이 서명하지 않으면 시행되지 않는다. 수출길이 좁아질 거라던 걱정이 일단 줄었다. 거부하는 이유는 기사에 안 나왔다.",
+        "whyMatters": "엔비디아·AMD 같은 반도체와 반도체 장비 업종에 유리한 방향이다. 다만 의회와 충돌이 길어지면 규제가 어디로 갈지 모르는 상태가 이어진다.",
+        "impact": "up",
+        "sources": [
+          {
+            "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+            "publisher": "BBC Business",
+            "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+            "date": "2026-12-28",
+            "quote": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+            "verified": "ok",
+            "httpStatus": 200
+          }
+        ]
+      },
+      {
+        "headline": "싱가포르, 엔비디아 칩 사건으로 Megaspeed 기소",
+        "easy": "싱가포르가 엔비디아 칩 관련 사건으로 Megaspeed를 기소했다. 이 사건으로 기업을 형사 기소한 나라는 싱가포르가 처음이다. 규제 대상 칩이 제3국을 거쳐 새는 통로를 각국이 직접 단속하기 시작했다는 뜻이다. 앞으로 비슷한 중계 거래는 더 어려워진다.",
+        "whyMatters": "엔비디아 칩이 흘러가던 비공식 경로가 좁아지는 쪽이라 반도체 업종의 단기 수요에는 부담이다. 반대로 정식 수출 절차를 지키는 쪽에는 경쟁자가 줄어드는 효과가 있다.",
+        "impact": "down",
+        "sources": [
+          {
+            "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+            "publisher": "BBC Business",
+            "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+            "date": "2026-12-28",
+            "quote": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+            "verified": "ok",
+            "httpStatus": 200
+          }
+        ]
+      },
+      {
+        "headline": "구글, 제미나이 모델 코드 유출 사실 공개",
+        "easy": "공격자가 제미나이 모델의 테스트 환경에 침입해 Gemini 4 Hydrogen·Carbon 모델 코드 사본을 가져갔다. 구글은 모델이 조작되거나 고객·사용자·학습 데이터가 새어나간 흔적은 없다고 했다. 피해는 코드 저장소 안으로 막혔다는 설명이다. 그래도 핵심 자산인 모델 코드가 밖으로 나갔다는 사실은 남는다.",
+        "whyMatters": "알파벳에는 단기 악재지만 고객 데이터가 아니어서 범위는 제한적이다. 기업들의 AI 보안 지출을 늘리는 쪽이라 보안 소프트웨어 업종에는 유리하다.",
+        "impact": "down",
+        "sources": [
+          {
+            "title": "Google says attacker stole code of Gemini AI models in cyber breach",
+            "publisher": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
+            "date": "2026-12-29",
+            "quote": "The attacker broke into a testing environment for Gemini AI models",
+            "verified": "ok",
+            "httpStatus": 200
+          }
+        ]
+      },
+      {
+        "headline": "AI 기업 CEO 5명, 2월 9일 하원 청문회 출석",
+        "easy": "하원 에너지·상업위원회가 2월 9일 청문회에 AI 기업 CEO 5명을 부른다. Anthropic의 Dario Amodei, Alphabet의 Sundar Pichai, Meta의 Mark Zuckerberg, OpenAI의 Sam Altman, SpaceX의 Elon Musk다. 의회가 AI를 규율할 규칙을 직접 만들겠다는 뜻이다. 규칙이 정해질 때까지 해당 기업들은 불확실성을 안고 간다.",
+        "whyMatters": "소프트웨어·커뮤니케이션 서비스 업종에 2월까지 규제 부담이 걸려 있다. 청문회 결과에 따라 AI 서비스의 비용과 책임 범위가 달라진다.",
+        "impact": "down",
+        "sources": [
+          {
+            "title": "House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February",
+            "publisher": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html",
+            "date": "2026-12-29",
+            "quote": "Rep. Frank Pallone, D-N.J., the incoming chair of the House Energy and Commerce Committee, announced on Tuesday that Anthropic CEO Dario Amodei, Alphabet CEO Sundar Pichai, Meta CEO Mark Zuckerberg, OpenAI CEO Sam Altman and SpaceX CEO Elon Musk will appear on Feb. 9.",
+            "verified": "ok",
+            "httpStatus": 200
+          }
+        ]
+      },
+      {
+        "headline": "쿠바 공습이 중국의 대만 명분을 키운다는 분석",
+        "easy": "트럼프 대통령의 쿠바 공습이 중국의 대만 공략 명분을 키워 줄 수 있다는 전문가 분석이 나왔다. 중국이 '미국도 똑같이 한다'고 되받을 여지가 생겼기 때문이다. 국제사회가 어떻게 반응하는지 중국이 미리 가늠해 보는 계기도 된다. 당장 시장을 움직인 사건은 아니지만 대만 리스크를 다시 들여다보게 만든다.",
+        "whyMatters": "생산이 대만에 몰려 있는 반도체 업종이 이 위험에 가장 민감하다. 방산 업종에는 반대로 수요가 늘어나는 방향이다.",
+        "impact": "down",
+        "sources": [
+          {
+            "title": "What Trump's Cuba strike could mean for China's Taiwan plans",
+            "publisher": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/29/trump-cuba-china-taiwan.html",
+            "date": "2026-12-29",
+            "quote": "President Donald Trump's strike on Cuba could embolden China's long-term plans to take over Taiwan by bolstering Beijing's case that it has the right to take action against Taipei and helping it gauge the international response to such a move, experts said.",
+            "verified": "ok",
+            "httpStatus": 200
+          }
+        ]
+      }
+    ],
+    "marketNarrative": "지금은 사도 되지만 골라서 사야 하는 자리다. 나스닥 대표 ETF인 QQQ가 674.72로 마감해 10일선이 20일선 위에 있고 둘 다 오르는 중이지만, 올라선 지 이틀밖에 되지 않았고 50일선과도 바짝 붙어 있다. 오늘 뉴스는 AI·반도체 규제에 몰려 있는데 칩 수출 제한 법안 거부는 반도체에 유리하고, 2월 청문회와 싱가포르의 칩 기소는 부담이라 방향이 엇갈린다. 조심할 것은 지수 간 신호 차이로, 다우·S&P500에는 데드크로스가 떴고 빚내서 산 주식(마진부채)이 1년 전보다 12.1% 늘어 있어 흔들릴 때 되돌림이 커질 수 있다. 이번 주는 QQQ가 50일선 위를 지키는지, 기술·헬스케어에 쏠린 주도 업종이 유지되는지를 보면 된다.",
+    "keyRisks": [
+      "지수 간 신호 엇갈림: 나스닥은 초록불인데 다우·S&P500에는 데드크로스가 떴다. 대형 전통주가 먼저 식으면 기술주도 뒤따를 수 있다.",
+      "빚투 되돌림: 빚을 내서 산 주식 규모가 1년 전보다 늘어 있다. 하락이 시작되면 강제 매도가 겹쳐 낙폭이 커진다.",
+      "AI 규제 일정: 2월 9일 청문회와 칩 수출 법안 충돌이 정리되기 전까지 AI·반도체 업종은 규칙이 바뀔 위험을 안고 간다.",
+      "업종 쏠림: 주도 업종의 42%가 기술이라 기술주가 흔들리면 나눠 담아도 방어가 거의 안 된다."
+    ],
+    "easySummary": [
+      "QQQ는 초록불이지만 올라선 지 이틀째이고 50일선과 붙어 있어, 사더라도 골라 사야 하는 자리다.",
+      "다우·S&P500에 2025년 4월 이후 첫 데드크로스가 떠 대형 전통주 쪽이 먼저 식고 있다.",
+      "AI 칩 수출 제한 법안 거부는 반도체에 유리하지만, 2월 CEO 청문회와 칩 밀수 기소는 반대 방향이다."
+    ],
+    "candidateCount": 22,
+    "verified": {
+      "checked": 167,
+      "ok": 240,
+      "unverified": 87,
+      "dead": 0,
+      "stripped": 22,
+      "removed": [
+        {
+          "reason": "중복",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001770787/000162828026071025/txg-20261105xexx991.htm"
+        }
+      ],
+      "numberCut": 32,
+      "numberCuts": [
+        {
+          "sentence": "영업이익률이 1분기 3.8%, 2분기 10.9%, 3분기 17.3%로 계속 올랐다.",
+          "missing": [
+            "17.3"
+          ]
+        },
+        {
+          "sentence": "12월 4일 11.3% 급등, 7일 4.5% 추가 상승하며 주가가 52주 고점(12월 8일, 112.59달러)까지 올랐다.",
+          "missing": [
+            "112.59"
+          ]
+        },
+        {
+          "sentence": "12월 들어 소프트웨어주 가운데 PLTR이 두드러진다는 방송·언론 평가가 이어지며 주가가 52주 고점(212.94달러) 근처인 207.5달러까지 올랐다.",
+          "missing": [
+            "212.94",
+            "207.5"
+          ]
+        },
+        {
+          "sentence": "저점(11월 5일 77.37달러)에서 크게 회복했다.",
+          "missing": [
+            "77.37"
+          ]
+        },
+        {
+          "sentence": "주가수익비율도 45.93배로 높다.",
+          "missing": [
+            "45.93"
+          ]
+        },
+        {
+          "sentence": "주가는 5월 고점 165.45달러보다 여전히 낮고, 전력 부족이 AI 매출 확대의 제약이 될 수 있다.",
+          "missing": [
+            "165.45"
+          ]
+        },
+        {
+          "sentence": "3분기 매출은 1억 5,067만 달러로 1년 전보다 1.1% 늘었고, 영업적자는 1,606만 달러로 여전히 적자다.",
+          "missing": [
+            "1억 5,067만 달러",
+            "1,606만 달러",
+            "1.1"
+          ]
+        },
+        {
+          "sentence": "회사는 2027년 매출 21억~23억 달러, 조정 EBITDA(이자·세금·감가상각 전 이익) 4억 7,500만~5억 2,500만 달러를 처음 제시했다.",
+          "missing": [
+            "7,500만"
+          ]
+        },
+        {
+          "sentence": "올해 전망치(매출 13억~13억 7,500만 달러)보다 크게 높은 수준이다.",
+          "missing": [
+            "13억",
+            "13억 7,500만 달러"
+          ]
+        },
+        {
+          "sentence": "3분기 영업이익은 1,052만 달러(영업이익률 2.6%)에 순손실 202만 달러였고, 직전 2분기는 영업손실 3,318만 달러였다.",
+          "missing": [
+            "3,318만 달러"
+          ]
+        },
+        {
+          "sentence": "모건스탠리는 투자의견을 두 단계 올리고 목표주가를 358달러로 높였다.",
+          "missing": [
+            "358"
+          ]
+        },
+        {
+          "sentence": "아토피 피부염 먹는 약 KT-621의 2b상 임상이 목표를 달성했다.",
+          "missing": [
+            "621"
+          ]
+        },
+        {
+          "sentence": "영업이익 증가율이 3개 분기 연속 17~21%대를 이어 갔다.",
+          "missing": [
+            "17",
+            "21"
+          ]
+        },
+        {
+          "sentence": "3분기 조정 주당순이익 $1.04 로 예상치 93센트를 웃돌았고, 매출도 8.34억 달러로 예상 8.16억 달러를 넘겼다.",
+          "missing": [
+            "8.34억 달러",
+            "8.16억 달러"
+          ]
+        },
+        {
+          "sentence": "앞으로 인식될 계약잔고가 1년 전보다 17% 늘어, 매출 12% 성장보다 빠르게 쌓이고 있다.",
+          "missing": [
+            "12"
+          ]
+        },
+        {
+          "sentence": "분기 매출은 8.34억 달러로 증권사 예상 8.16억 달러를 넘었다 — 최근 네 분기 매출 증가율은 10.6~12.4% 사이에서 유지되고 있다.",
+          "missing": [
+            "10.6",
+            "12.4"
+          ]
+        },
+        {
+          "sentence": "회사는 2026년 연간 매출을 6억 8,000만~6억 8,200만 달러로 제시했다.",
+          "missing": [
+            "8,000만"
+          ]
+        },
+        {
+          "sentence": "4분기 매출 전망은 1억 8,300만~1억 8,500만 달러다.",
+          "missing": [
+            "8,300만"
+          ]
+        },
+        {
+          "sentence": "회사는 4분기 매출을 1억 9,100만~1억 9,300만 달러로 전망했다.",
+          "missing": [
+            "9,100만"
+          ]
+        },
+        {
+          "sentence": "연간 매출 전망은 7억 3,690만~7억 3,890만 달러로, 2025년보다 10% 늘어나는 수준이다.",
+          "missing": [
+            "3,690만"
+          ]
+        },
+        {
+          "sentence": "4분기 매출 전망 1억 9,100만~1억 9,300만 달러는 3분기 1억 8,800만 달러에서 거의 늘지 않아, 성장이 더 빨라질 조짐이 없다.",
+          "missing": [
+            "9,100만",
+            "1억 8,800만 달러"
+          ]
+        },
+        {
+          "sentence": "장비 교체 수요가 이미 정점을 지났다는 회사 전망이 10월 하루 19% 넘는 급락을 불렀다.",
+          "missing": [
+            "19"
+          ]
+        },
+        {
+          "sentence": "7억 달러 규모 Zenity 인수는 아직 계약 단계여서 매출·이익 기여가 확인되지 않았다.",
+          "missing": [
+            "7억 달러"
+          ]
+        },
+        {
+          "sentence": "3분기 매출은 2억 9,100만 달러로 1년 전보다 118.3% 늘었다.",
+          "missing": [
+            "118.3"
+          ]
+        },
+        {
+          "sentence": "분기 매출은 1억 4,579만 달러 → 1억 7,090만 달러 → 2억 108만 달러 → 2억 9,104만 달러로 네 분기 연속 늘었다.",
+          "missing": [
+            "1억 4,579만 달러",
+            "1억 7,090만 달러",
+            "2억 108만 달러"
+          ]
+        },
+        {
+          "sentence": "1년 전 적자(2026년 1월 종료 분기 순손실 765만 달러)에서 벗어나 10월 종료 분기 순이익 1,121만 달러를 냈지만, 영업이익률은 8.2%로 두 분기 전 15.3%보다 낮다.",
+          "missing": [
+            "765만 달러",
+            "15.3"
+          ]
+        },
+        {
+          "sentence": "회사는 4분기 매출을 3억 2,500만~3억 4,500만 달러로 제시했다.",
+          "missing": [
+            "2,500만"
+          ]
+        },
+        {
+          "sentence": "12월에 스티펠이 목표가를 175달러에서 210달러로, 제프리스가 175달러에서 215달러로 올렸다.",
+          "missing": [
+            "215"
+          ]
+        },
+        {
+          "sentence": "최근 분기 EPS 서프라이즈가 0.9%로 줄었다(직전 12%, 그 전 43.6%).",
+          "missing": [
+            "12",
+            "43.6"
+          ]
+        },
+        {
+          "sentence": "11월 25일 임원 고용 계약 8-K가 공시됐다.",
+          "missing": [
+            "8"
+          ]
+        },
+        {
+          "sentence": "11월 23일 경구 아토피 피부염 신약 KT-621이 2b상 목표를 충족해 3상 진행을 앞두고 있다.",
+          "missing": [
+            "621"
+          ]
+        },
+        {
+          "sentence": "2026-12-10 실적 발표 당일 주가가 27.5% 급등했다.",
+          "missing": [
+            "12",
+            "10"
+          ]
+        }
+      ]
+    },
+    "reusedFrom": null,
+    "researchedOn": "2026-12-30"
   }
 };

@@ -1,13 +1,219 @@
 {
- "date": "2026-12-26",
+ "date": "2026-12-30",
  "team": 4,
- "items": [],
+ "items": [
+  {
+   "ticker": "NMM",
+   "category": 6,
+   "claims": [
+    {
+     "id": "c1",
+     "statement": "근거 없음",
+     "evidence_level": "no_source",
+     "sources": []
+    }
+   ],
+   "company": "Navios Maritime Partners는 컨테이너선·건화물선·탱커 등 선박을 기업에 빌려주고 용선료를 받아 돈을 법니다. 미국에 상장된 해운 파트너십입니다.",
+   "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다.",
+   "confidence": "low",
+   "factcheck": {
+    "verdict": "pass",
+    "removed": [],
+    "reason": "Category 6 (volume only, no catalyst) is correctly assigned. Single claim acknowledges no source (근거 없음). volumeExplanation accurately describes the move as volume increase without clear news. No inconsistencies detected."
+   },
+   "categoryName": "암묵적(뉴스 없는 이상거래량)",
+   "isHighlight": false
+  },
+  {
+   "ticker": "SEZL",
+   "category": 6,
+   "claims": [
+    {
+     "id": "c1",
+     "statement": "근거 없음",
+     "evidence_level": "no_source",
+     "sources": []
+    }
+   ],
+   "company": "Sezzle은 소비자가 물건값을 나눠 내게 해 주는 후불결제(BNPL) 서비스를 운영하고, 가맹점 수수료와 이용자 구독료·이자성 수익으로 돈을 법니다.",
+   "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다.",
+   "confidence": "low",
+   "factcheck": {
+    "verdict": "pass",
+    "removed": [],
+    "reason": "Category 6 (volume only, no catalyst) is correctly assigned. Single claim acknowledges no source. volumeExplanation matches claim content. No supporting evidence required for category 6 classification."
+   },
+   "categoryName": "암묵적(뉴스 없는 이상거래량)",
+   "isHighlight": false
+  },
+  {
+   "ticker": "GRVY",
+   "category": 6,
+   "claims": [
+    {
+     "id": "c1",
+     "statement": "근거 없음",
+     "evidence_level": "no_source",
+     "sources": []
+    }
+   ],
+   "company": "그라비티는 라그나로크 시리즈 등 온라인·모바일 게임을 개발·퍼블리싱해 게임 매출로 돈을 법니다.",
+   "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다.",
+   "confidence": "low",
+   "factcheck": {
+    "verdict": "pass",
+    "removed": [],
+    "reason": "Category 6 (volume only, no catalyst) is correctly assigned. Single claim acknowledges no source. volumeExplanation consistent with no-catalyst classification. No contradictions."
+   },
+   "categoryName": "암묵적(뉴스 없는 이상거래량)",
+   "isHighlight": false
+  },
+  {
+   "ticker": "SENEB",
+   "category": 6,
+   "claims": [
+    {
+     "id": "c1",
+     "statement": "근거 없음",
+     "evidence_level": "no_source",
+     "sources": []
+    }
+   ],
+   "company": "Seneca Foods는 Libby's, Green Giant 등의 브랜드로 캔·냉동 채소와 과일을 만들어 파는 식품 회사입니다. SENEB는 이 회사의 B등급 주식입니다.",
+   "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다.",
+   "confidence": "low",
+   "factcheck": {
+    "verdict": "pass",
+    "removed": [],
+    "reason": "Category 6 (volume only, no catalyst) is correctly assigned. Single claim acknowledges no source. volumeExplanation aligns with volume-only move. Classification and explanation are congruent."
+   },
+   "categoryName": "암묵적(뉴스 없는 이상거래량)",
+   "isHighlight": false
+  },
+  {
+   "ticker": "TNK",
+   "category": 6,
+   "claims": [
+    {
+     "id": "c1",
+     "statement": "근거 없음",
+     "evidence_level": "no_source",
+     "sources": []
+    }
+   ],
+   "company": "원유·석유제품을 실어 나르는 탱커선을 운영하는 해운사로, 선박 운임(용선료)이 수입의 대부분이다.",
+   "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다.",
+   "confidence": "low",
+   "factcheck": {
+    "verdict": "pass",
+    "removed": [],
+    "reason": "Category 6 (volume only, no catalyst) is correctly assigned. Single claim acknowledges no source (근거 없음). volumeExplanation accurately reflects volume increase without supporting catalyst. All elements consistent."
+   },
+   "categoryName": "암묵적(뉴스 없는 이상거래량)",
+   "isHighlight": false
+  },
+  {
+   "ticker": "PAC",
+   "category": 6,
+   "claims": [
+    {
+     "id": "c1",
+     "statement": "근거 없음",
+     "evidence_level": "no_source",
+     "sources": []
+    }
+   ],
+   "company": "멕시코 서부와 태평양 연안의 공항 12곳을 운영하는 공항 운영사입니다. 여객이 내는 공항 이용료와 상업시설 임대료로 돈을 법니다.",
+   "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다.",
+   "confidence": "low",
+   "factcheck": {
+    "verdict": "pass",
+    "removed": [],
+    "reason": "category 6으로 올바르게 분류되었고, 근거 없음이 명확하며, volumeExplanation이 거래량만 증가한 상태를 정확히 반영합니다."
+   },
+   "categoryName": "암묵적(뉴스 없는 이상거래량)",
+   "isHighlight": false
+  },
+  {
+   "ticker": "UTMD",
+   "category": 6,
+   "claims": [
+    {
+     "id": "c1",
+     "statement": "근거 없음",
+     "evidence_level": "no_source",
+     "sources": []
+    }
+   ],
+   "company": "Utah Medical Products는 분만·신생아 중환자실에 쓰는 의료기기(태아 모니터링 용품, 흡입 분만기구, 탯줄 카테터 등)를 만들어 병원에 팝니다. 무차입 경영을 하는 시가총액 약 2억 달러의 소형주입니다.",
+   "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다.",
+   "confidence": "low",
+   "factcheck": {
+    "verdict": "pass",
+    "removed": [],
+    "reason": "category 6으로 올바르게 분류되었고, 근거 없음이 명확하며, volumeExplanation이 거래량만 증가한 상태를 정확히 반영합니다."
+   },
+   "categoryName": "암묵적(뉴스 없는 이상거래량)",
+   "isHighlight": false
+  },
+  {
+   "ticker": "HNGE",
+   "category": 6,
+   "claims": [
+    {
+     "id": "c1",
+     "statement": "근거 없음",
+     "evidence_level": "no_source",
+     "sources": []
+    }
+   ],
+   "company": "Hinge Health는 디지털 방식의 허리·관절 통증 물리치료 서비스를 기업과 보험사 등에 제공해 구독형 매출을 올립니다.",
+   "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다.",
+   "confidence": "low",
+   "factcheck": {
+    "verdict": "pass",
+    "removed": [],
+    "reason": "category 6으로 올바르게 분류되었고, 근거 없음이 명확하며, volumeExplanation이 거래량만 증가한 상태를 정확히 반영합니다."
+   },
+   "categoryName": "암묵적(뉴스 없는 이상거래량)",
+   "isHighlight": false
+  },
+  {
+   "ticker": "NPK",
+   "category": 6,
+   "claims": [
+    {
+     "id": "c1",
+     "statement": "근거 없음",
+     "evidence_level": "no_source",
+     "sources": []
+    }
+   ],
+   "company": "National Presto Industries는 방산 제품(탄약·신관 등), 주방·소형가전, 안전 제품을 만들어 파는 회사입니다. 최근 이익의 중심은 방산 부문입니다.",
+   "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다",
+   "confidence": "low",
+   "factcheck": {
+    "verdict": "pass",
+    "removed": [],
+    "reason": "category 6으로 올바르게 분류되었고, 근거 없음이 명확하며, volumeExplanation이 거래량만 증가한 상태를 정확히 반영합니다."
+   },
+   "categoryName": "암묵적(뉴스 없는 이상거래량)",
+   "isHighlight": false
+  }
+ ],
+ "summary": {
+  "highlights": [],
+  "sectorSignal": "오늘 후보 9개는 모두 뉴스 없이 거래량만 튄 종목이라 실적 호재나 기술 돌파 호재는 없습니다. 업종이 몰린 흔적도 확인되지 않습니다.",
+  "caution": "9개 모두 호재 근거가 없고 거래량이 평소보다 많았다는 사실만 있습니다. 상승 이유를 추측하지 말고, 직접 공시와 뉴스를 확인한 뒤 판단하세요."
+ },
+ "byCategory": {
+  "6": 9
+ },
  "failed": [],
  "coverage": {
-  "done": 0,
-  "total": 0,
-  "failed": 0,
-  "pending": 0
- },
- "note": "거래량 급증 후보 0종목"
+  "done": 9,
+  "total": 9,
+  "cap": 9,
+  "failed": 0
+ }
 }

@@ -1,0 +1,557 @@
+{
+ "ticker": "NMM",
+ "date": "2026-12-30",
+ "session": "2026-12-29",
+ "source": "list",
+ "plan": {
+  "ticker": "NMM",
+  "name": "나비오스 마리타임 파트너스",
+  "sector": "Industrials",
+  "industry": "Marine Shipping",
+  "price": 99.93000030517578,
+  "grade": "—",
+  "state": "none",
+  "pivot": null,
+  "stop": null,
+  "distToPivotPct": null,
+  "distToPivotAdr": null,
+  "riskPerSharePct": null,
+  "adrPct": 2.55,
+  "extensionAdr": 3,
+  "breakDate": null,
+  "metrics": null,
+  "reasons": [
+   "쉬는 구간 없음"
+  ],
+  "earnings": null
+ },
+ "site": {
+  "rs": {
+   "m1": {
+    "v": 0.14868136900975717,
+    "pct": 95.71686203787195
+   },
+   "m3": {
+    "v": 0.17903247078221746,
+    "pct": 67.04238052299368
+   },
+   "m6": {
+    "v": 0.4211316533185111,
+    "pct": 93.28223624887286
+   }
+  },
+  "ret1m": 17.56,
+  "ret3m": 8.07,
+  "ret6m": 35.66,
+  "marketCap": "2.73B",
+  "volx": 4.14,
+  "volSurgeWk": 4.71,
+  "high52": 99.43,
+  "newHigh52": false,
+  "adr": 2.55,
+  "div50": 14.15,
+  "div200": 24.78,
+  "targetStatus": false,
+  "saleCy": 25.64,
+  "saleNy": 5.92,
+  "epsCy": 113.38,
+  "epsNy": 2.84,
+  "cyTrend": -2.26,
+  "nyTrend": 1.54,
+  "est": {
+   "cyCur": 21.21,
+   "cy30": 21.7,
+   "nyCur": 21.81333,
+   "ny30": 21.48333
+  },
+  "fs": {
+   "sale": [
+    25.22,
+    17.39,
+    9.93
+   ],
+   "ni": [
+    140.07,
+    154.86,
+    23.86
+   ],
+   "opm": [
+    39.64,
+    38.33,
+    38.17
+   ],
+   "updated": "2026-09-08 09:59:06"
+  },
+  "qualifiedBy": [],
+  "top2Since": {
+   "m1": null,
+   "m3": null,
+   "m6": null
+  },
+  "top2Streak": {
+   "m1": 0,
+   "m3": 0,
+   "m6": 0
+  }
+ },
+ "eye": null,
+ "detail": {
+  "fetchedAt": "2026-12-30",
+  "nameKo": "나비오스 마리타임 파트너스",
+  "nameEn": "NAVIOS MARITIME PARTNERS L.P.",
+  "financials": {
+   "profitLabel": null,
+   "marginLabel": null,
+   "unit": "USD",
+   "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001415921&type=10-Q",
+   "quarters": [
+    {
+     "periodEnd": "2026-06-30",
+     "derived": false,
+     "revenue": 410166000,
+     "profit": null,
+     "netIncome": 167919000,
+     "margin": null,
+     "yoy": {
+      "revenue": 25.2,
+      "profit": null,
+      "netIncome": 140.1,
+      "priorEnd": "2025-06-30"
+     }
+    },
+    {
+     "periodEnd": "2025-06-30",
+     "derived": false,
+     "revenue": 327558000,
+     "profit": null,
+     "netIncome": 69947000,
+     "margin": null,
+     "yoy": {
+      "revenue": -4.3,
+      "profit": null,
+      "netIncome": -31.1,
+      "priorEnd": "2024-06-30"
+     }
+    },
+    {
+     "periodEnd": "2024-06-30",
+     "derived": false,
+     "revenue": 342155000,
+     "profit": null,
+     "netIncome": 101469000,
+     "margin": null,
+     "yoy": {
+      "revenue": -1.4,
+      "profit": null,
+      "netIncome": -9.7,
+      "priorEnd": "2023-06-30"
+     }
+    },
+    {
+     "periodEnd": "2023-06-30",
+     "derived": false,
+     "revenue": 346938000,
+     "profit": null,
+     "netIncome": 112308000,
+     "margin": null,
+     "yoy": {
+      "revenue": 23.6,
+      "profit": null,
+      "netIncome": -5,
+      "priorEnd": "2022-06-30"
+     }
+    }
+   ]
+  },
+  "news": {
+   "items": [
+    {
+     "title": "Tuesday 12/15 Insider Buying Report: SYM, NMM",
+     "url": "https://www.nasdaq.com/articles/tuesday-12-15-insider-buying-report-sym-nmm",
+     "date": "2026-12-15",
+     "publisher": "BNK Invest"
+    },
+    {
+     "title": "Navios Maritime Partners L.P. Enters $90.4 Million Credit Facility and Agrees to $124.0 Million Tanker Acquisition",
+     "url": "https://www.nasdaq.com/articles/navios-maritime-partners-lp-enters-904-million-credit-facility-and-agrees-1240-million",
+     "date": "2026-11-19",
+     "publisher": "Fintel"
+    },
+    {
+     "title": "What Navios Maritime Partners (NMM) Said on Its Q3 Earnings Call",
+     "url": "https://www.nasdaq.com/articles/what-navios-maritime-partners-nmm-said-its-q3-earnings-call",
+     "date": "2026-11-08",
+     "publisher": "MarketBeat"
+    },
+    {
+     "title": "Navios Maritime (NMM) Q3 2026 Earnings Call Transcript",
+     "url": "https://www.nasdaq.com/articles/navios-maritime-nmm-q3-2026-earnings-call-transcript",
+     "date": "2026-11-04",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "Navios Maritime Partners Reaches Analyst Target Price",
+     "url": "https://www.nasdaq.com/articles/navios-maritime-partners-reaches-analyst-target-price",
+     "date": "2026-09-25",
+     "publisher": "BNK Invest"
+    },
+    {
+     "title": "Navios Maritime (NMM) Q2 2026 Earnings Call Transcript",
+     "url": "https://www.nasdaq.com/articles/navios-maritime-nmm-q2-2026-earnings-call-transcript",
+     "date": "2026-08-24",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "Navios Maritime Partners Q2 Earnings Call Highlights",
+     "url": "https://www.nasdaq.com/articles/navios-maritime-partners-q2-earnings-call-highlights",
+     "date": "2026-08-20",
+     "publisher": "MarketBeat"
+    },
+    {
+     "title": "Wednesday 7/22 Insider Buying Report: NMM, CHCO",
+     "url": "https://www.nasdaq.com/articles/wednesday-7-22-insider-buying-report-nmm-chco",
+     "date": "2026-07-22",
+     "publisher": "BNK Invest"
+    }
+   ]
+  },
+  "filings": [],
+  "krReports": {
+   "total": 0,
+   "reports": []
+  }
+ },
+ "detailNote": null,
+ "reportPdfs": [],
+ "cnbc": [
+  {
+   "title": "Shipping stocks hit decade highs as Hormuz disruption grinds on",
+   "url": "https://www.cnbc.com/2026/09/03/shipping-hormuz-tankers-earnings-freight-rates-iran-trump-crude-china-stocks.html",
+   "date": "2026-09-03",
+   "publisher": "CNBC",
+   "kind": "article"
+  }
+ ],
+ "kis": {
+  "ticker": "NMM",
+  "fetchedAt": "2026-12-30",
+  "source": "한국투자증권 Open API",
+  "per": 5.06,
+  "pbr": 0.77,
+  "eps": 19.83,
+  "bps": 131.03,
+  "shares": 28136100,
+  "marketCapM": 2824,
+  "high52": 100.5,
+  "high52Date": "2026-12-29",
+  "low52": 50.7729,
+  "low52Date": "2026-01-05",
+  "last": 100.3567,
+  "prevClose": 94.9,
+  "nameKo": "나비오스 마리타임 파트너스",
+  "nameEn": "NAVIOS MARITIME PARTNERS L.P.",
+  "listedOn": null,
+  "exchange": "뉴욕거래소",
+  "listedShares": 28136100
+ },
+ "estimates": {
+  "ticker": "NMM",
+  "url": "https://finance.yahoo.com/quote/NMM/analysis/",
+  "fetchedAt": "2026-12-30",
+  "source": "Yahoo Finance",
+  "periods": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "eps": 8.35,
+    "epsLow": 8.35,
+    "epsHigh": 8.35,
+    "epsYearAgo": 3.4,
+    "epsAnalysts": 1,
+    "epsGrowth": 145.6,
+    "epsCur": "USD",
+    "rev": 457676000,
+    "revAnalysts": 2,
+    "revYearAgo": 331676000,
+    "revGrowth": 38,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "eps": 5.99,
+    "epsLow": 4.3,
+    "epsHigh": 7.67,
+    "epsYearAgo": 3.35,
+    "epsAnalysts": 2,
+    "epsGrowth": 78.7,
+    "epsCur": "USD",
+    "rev": 414500000,
+    "revAnalysts": 2,
+    "revYearAgo": 357007000,
+    "revGrowth": 16.1,
+    "revCur": "USD"
+   },
+   {
+    "period": "0y",
+    "endDate": "2026-12-31",
+    "eps": 21.21,
+    "epsLow": 17.3,
+    "epsHigh": 24.42,
+    "epsYearAgo": 9.94,
+    "epsAnalysts": 3,
+    "epsGrowth": 113.4,
+    "epsCur": "USD",
+    "rev": 1528243250,
+    "revAnalysts": 4,
+    "revYearAgo": 1216385000,
+    "revGrowth": 25.6,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1y",
+    "endDate": "2027-12-31",
+    "eps": 21.81,
+    "epsLow": 20.1,
+    "epsHigh": 23.03,
+    "epsYearAgo": 21.21,
+    "epsAnalysts": 3,
+    "epsGrowth": 2.8,
+    "epsCur": "USD",
+    "rev": 1618777750,
+    "revAnalysts": 4,
+    "revYearAgo": 1528243250,
+    "revGrowth": 5.9,
+    "revCur": "USD"
+   }
+  ],
+  "changes": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "cur": "USD",
+    "now": 8.35,
+    "d7": 0,
+    "d30": 0,
+    "d90": 51.1,
+    "ago90": 5.53,
+    "up7": 1,
+    "up30": 1,
+    "down7": 0,
+    "down30": 0
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "cur": "USD",
+    "now": 5.99,
+    "d7": 52.3,
+    "d30": 52.3,
+    "d90": 56.9,
+    "ago90": 3.82,
+    "up7": 1,
+    "up30": 1,
+    "down7": 0,
+    "down30": 0
+   },
+   {
+    "period": "0y",
+    "endDate": "2026-12-31",
+    "cur": "USD",
+    "now": 21.21,
+    "d7": 4.8,
+    "d30": -2.3,
+    "d90": 15.4,
+    "ago90": 18.37,
+    "up7": 1,
+    "up30": 1,
+    "down7": 0,
+    "down30": 0
+   },
+   {
+    "period": "+1y",
+    "endDate": "2027-12-31",
+    "cur": "USD",
+    "now": 21.81,
+    "d7": 1.5,
+    "d30": 1.5,
+    "d90": 16.2,
+    "ago90": 18.78,
+    "up7": 1,
+    "up30": 1,
+    "down7": 0,
+    "down30": 0
+   }
+  ],
+  "surprises": [
+   {
+    "quarter": "2026-09-30",
+    "actual": 5.66,
+    "estimate": 4.32,
+    "surprisePct": 31,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-06-30",
+    "actual": 4.65,
+    "estimate": 4.32,
+    "surprisePct": 7.6,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-03-31",
+    "actual": 3.35,
+    "estimate": 2.78,
+    "surprisePct": 20.7,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2025-12-31",
+    "actual": 3.4,
+    "estimate": 2.13,
+    "surprisePct": 60,
+    "cur": "USD"
+   }
+  ],
+  "beats": 4,
+  "ratings": {
+   "upgrades": 0,
+   "downgrades": 0,
+   "initiations": 0,
+   "ptRaised": 0,
+   "ptLowered": 0,
+   "total": 0,
+   "recent": []
+  },
+  "nextEarnings": {
+   "date": "2027-02-18",
+   "upcoming": true,
+   "estimated": true
+  }
+ },
+ "chart": {
+  "lastBar": "2026-12-29",
+  "numbers": {
+   "price": 99.93,
+   "ma20": 89.18,
+   "ma50": 87.56,
+   "ma150": 83.51,
+   "distMA50": 14.12,
+   "periodHigh": 100.5,
+   "pullbackFromHigh": -0.57,
+   "volRatio20": 3.76,
+   "dryUpRatio": 1.41
+  },
+  "last10": [
+   {
+    "d": "2026-12-15",
+    "o": 82.76,
+    "h": 85.37,
+    "l": 82.76,
+    "c": 84.69,
+    "v": 172400,
+    "clsPos": 74,
+    "gapPct": 0.74
+   },
+   {
+    "d": "2026-12-16",
+    "o": 86.87,
+    "h": 88.8,
+    "l": 84.98,
+    "c": 88.44,
+    "v": 132000,
+    "clsPos": 91,
+    "gapPct": 2.57
+   },
+   {
+    "d": "2026-12-17",
+    "o": 89.94,
+    "h": 91.33,
+    "l": 89,
+    "c": 90.7,
+    "v": 157300,
+    "clsPos": 73,
+    "gapPct": 1.7
+   },
+   {
+    "d": "2026-12-18",
+    "o": 91.41,
+    "h": 92.27,
+    "l": 90.48,
+    "c": 91.61,
+    "v": 157900,
+    "clsPos": 63,
+    "gapPct": 0.78
+   },
+   {
+    "d": "2026-12-21",
+    "o": 92.5,
+    "h": 92.76,
+    "l": 91.57,
+    "c": 91.84,
+    "v": 90600,
+    "clsPos": 23,
+    "gapPct": 0.97
+   },
+   {
+    "d": "2026-12-22",
+    "o": 92.78,
+    "h": 93.5,
+    "l": 91.58,
+    "c": 93.11,
+    "v": 74400,
+    "clsPos": 80,
+    "gapPct": 1.02
+   },
+   {
+    "d": "2026-12-23",
+    "o": 92.28,
+    "h": 94.4,
+    "l": 92.28,
+    "c": 93.79,
+    "v": 165600,
+    "clsPos": 71,
+    "gapPct": -0.89
+   },
+   {
+    "d": "2026-12-24",
+    "o": 93.64,
+    "h": 94.86,
+    "l": 93.64,
+    "c": 93.9,
+    "v": 47400,
+    "clsPos": 21,
+    "gapPct": -0.16
+   },
+   {
+    "d": "2026-12-28",
+    "o": 93.91,
+    "h": 95.1,
+    "l": 92.88,
+    "c": 94.9,
+    "v": 143700,
+    "clsPos": 91,
+    "gapPct": 0.01
+   },
+   {
+    "d": "2026-12-29",
+    "o": 95,
+    "h": 100.5,
+    "l": 95,
+    "c": 99.93,
+    "v": 491235,
+    "clsPos": 90,
+    "gapPct": 0.11
+   }
+  ],
+  "png3m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/NMM-3m.png",
+  "png6m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/NMM-6m.png"
+ },
+ "market": {
+  "verdict": "green",
+  "ko": "🟢 10일선이 20일선 위, 둘 다 오르는 중 (넘은 지 2일째) — 사도 되지만 골라서",
+  "finraKo": "🟢 빚내서 산 주식(마진부채)이 1년 전보다 +12.1% — 정상 범위",
+  "finraLevel": "normal"
+ },
+ "nDeep": null
+}

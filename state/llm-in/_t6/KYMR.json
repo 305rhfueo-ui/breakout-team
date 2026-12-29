@@ -1,0 +1,741 @@
+{
+ "ticker": "KYMR",
+ "date": "2026-12-30",
+ "session": "2026-12-29",
+ "source": "list",
+ "plan": {
+  "ticker": "KYMR",
+  "name": "키메라 테라퓨틱스",
+  "sector": "Healthcare",
+  "industry": "Biotechnology",
+  "price": 150.55499267578125,
+  "grade": "C",
+  "state": "pre",
+  "pivot": 182.26,
+  "stop": 176.09,
+  "distToPivotPct": -17.4,
+  "distToPivotAdr": -4.24,
+  "riskPerSharePct": 3.39,
+  "adrPct": 4.1,
+  "extensionAdr": -0.6,
+  "breakDate": null,
+  "metrics": {
+   "baseBars": 23,
+   "baseWeeks": 4.6,
+   "depthPct": 18.4,
+   "priorMovePct": 79.1,
+   "higherLows": 0,
+   "contraction": 0.62,
+   "closeRange10Adr": 1.4,
+   "surf10": -0.6,
+   "surf20": -1.57,
+   "slope20": -2.58,
+   "baseLow": 148.71,
+   "lastSwingLow": 148.71
+  },
+  "reasons": [
+   "선행 상승 +79%",
+   "베이스 4.6주",
+   "깊이 18.4%",
+   "✗ 저점 상승 0회",
+   "진폭 0.62배 · 10일 종가폭 1.4 ADR",
+   "✗ 10일선 -0.6 ADR · 20일선 -1.6 ADR",
+   "✗ 20일선 기울기 -2.58%"
+  ],
+  "earnings": null
+ },
+ "site": {
+  "rs": {
+   "m1": {
+    "v": -0.15670562013366368,
+    "pct": 5.545536519386835
+   },
+   "m3": {
+    "v": 0.5002445781287396,
+    "pct": 98.24165915238953
+   },
+   "m6": {
+    "v": 0.32970495171591097,
+    "pct": 88.05229936880072
+   }
+  },
+  "ret1m": -12.97,
+  "ret3m": 40.19,
+  "ret6m": 26.52,
+  "marketCap": "15.02B",
+  "volx": 0.38,
+  "volSurgeWk": 0.92,
+  "high52": 82.6,
+  "newHigh52": false,
+  "adr": 4.1,
+  "div50": 5.57,
+  "div200": 36.62,
+  "targetStatus": false,
+  "saleCy": 154.7,
+  "saleNy": -61.22,
+  "epsCy": 6.12,
+  "epsNy": 28.14,
+  "cyTrend": -0.27,
+  "nyTrend": -1.96,
+  "est": {
+   "cyCur": -3.9159,
+   "cy30": -3.92663,
+   "nyCur": -5.01779,
+   "ny30": -5.11812
+  },
+  "fs": {
+   "sale": [
+    466.4,
+    55.5,
+    -61.17
+   ],
+   "ni": [
+    "적자축소",
+    "적자확대",
+    "적자확대"
+   ],
+   "opm": [
+    -116.32,
+    -244.88,
+    -3409.79
+   ],
+   "updated": "2026-09-08 06:16:21"
+  },
+  "qualifiedBy": [
+   "3mo"
+  ],
+  "top2Since": {
+   "m1": null,
+   "m3": "2026-12-29",
+   "m6": null
+  },
+  "top2Streak": {
+   "m1": 0,
+   "m3": 1,
+   "m6": 0
+  }
+ },
+ "eye": null,
+ "detail": {
+  "fetchedAt": "2026-12-30",
+  "nameKo": "키메라 테라퓨틱스",
+  "nameEn": "KYMERA THERAPEUTICS INC",
+  "financials": {
+   "profitLabel": "영업이익",
+   "marginLabel": "영업이익률",
+   "unit": "USD",
+   "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001815442&type=10-Q",
+   "quarters": [
+    {
+     "periodEnd": "2026-09-30",
+     "derived": false,
+     "revenue": 0,
+     "profit": -147232000,
+     "netIncome": -131999000,
+     "margin": null,
+     "yoy": {
+      "revenue": -100,
+      "profit": -59.1,
+      "netIncome": -60.6,
+      "priorEnd": "2025-09-30"
+     }
+    },
+    {
+     "periodEnd": "2026-06-30",
+     "derived": false,
+     "revenue": 65000000,
+     "profit": -75607000,
+     "netIncome": -61211000,
+     "margin": -116.3,
+     "yoy": {
+      "revenue": 466.4,
+      "profit": 10.6,
+      "netIncome": 20.1,
+      "priorEnd": "2025-06-30"
+     }
+    },
+    {
+     "periodEnd": "2026-03-31",
+     "derived": false,
+     "revenue": 34365000,
+     "profit": -84154000,
+     "netIncome": -69234000,
+     "margin": -244.9,
+     "yoy": {
+      "revenue": 55.5,
+      "profit": -13.1,
+      "netIncome": -5.6,
+      "priorEnd": "2025-03-31"
+     }
+    },
+    {
+     "periodEnd": "2025-12-31",
+     "derived": true,
+     "revenue": 2870000,
+     "profit": -97896000,
+     "netIncome": 535721000,
+     "margin": -3411,
+     "yoy": {
+      "revenue": -61.2,
+      "profit": -21.2,
+      "netIncome": 42.1,
+      "priorEnd": "2024-12-31"
+     }
+    }
+   ]
+  },
+  "news": {
+   "items": [
+    {
+     "title": "Kymera: 3 Key Takeaways for Long-Term Investors",
+     "url": "https://www.nasdaq.com/articles/kymera-3-key-takeaways-long-term-investors",
+     "date": "2026-12-03",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "Kymera Therapeutics’ Oral Eczema Drug Meets Phase 2b Goal, Setting Up Phase 3 Push",
+     "url": "https://www.nasdaq.com/articles/kymera-therapeutics-oral-eczema-drug-meets-phase-2b-goal-setting-phase-3-push",
+     "date": "2026-11-27",
+     "publisher": "MarketBeat"
+    },
+    {
+     "title": "Kymera Therapeutics, Inc. Enters into Underwriting Agreement for Common Stock Offering",
+     "url": "https://www.nasdaq.com/articles/kymera-therapeutics-inc-enters-underwriting-agreement-common-stock-offering",
+     "date": "2026-11-25",
+     "publisher": "Fintel"
+    },
+    {
+     "title": "Kymera Shares Soar 30% After Positive Atopic Dermatitis Drug Data",
+     "url": "https://www.nasdaq.com/articles/kymera-shares-soar-30-after-positive-atopic-dermatitis-drug-data",
+     "date": "2026-11-24",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "KYMR Crosses Above Average Analyst Target",
+     "url": "https://www.nasdaq.com/articles/kymr-crosses-above-average-analyst-target",
+     "date": "2026-11-24",
+     "publisher": "BNK Invest"
+    },
+    {
+     "title": "Kymera (KYMR) Prices Upsized $1.75 Billion Stock Offering Following Positive Clinical Data",
+     "url": "https://www.nasdaq.com/articles/kymera-kymr-prices-upsized-175-billion-stock-offering-following-positive-clinical-data",
+     "date": "2026-11-24",
+     "publisher": "RTTNews"
+    },
+    {
+     "title": "Kymera Therapeutics, Inc. Announces Results from the BROADEN2 Phase 2b Atopic Dermatitis Trial of KT-621",
+     "url": "https://www.nasdaq.com/articles/kymera-therapeutics-inc-announces-results-broaden2-phase-2b-atopic-dermatitis-trial-kt-621",
+     "date": "2026-11-23",
+     "publisher": "Fintel"
+    }
+   ]
+  },
+  "filings": [
+   {
+    "form": "8-K",
+    "filingDate": "2026-11-24",
+    "itemsKo": [
+     "중요 계약 체결",
+     "기타 중요사건",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1815442/000119312526476205/d94169d8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-11-23",
+    "itemsKo": [
+     "Reg FD 공시",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1815442/000119312526470995/d159818d8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-11-23",
+    "itemsKo": [
+     "Reg FD 공시",
+     "기타 중요사건",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1815442/000119312526470926/d188151d8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-10-29",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1815442/000119312526436965/kymr-20261029.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-08-05",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1815442/000119312526333834/kymr-20260805.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-07-27",
+    "itemsKo": [
+     "임원 변동",
+     "Reg FD 공시",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1815442/000119312526318078/d167778d8k.htm"
+   }
+  ],
+  "krReports": {
+   "total": 0,
+   "reports": []
+  }
+ },
+ "detailNote": null,
+ "reportPdfs": [],
+ "cnbc": [
+  {
+   "title": "Eczema pill could rival Dupixent, says Kymera Therapeutics CEO Nello Mainolfi",
+   "url": "https://www.cnbc.com/video/2026/11/30/eczema-pill-could-rival-dupixent-says-kymera-therapeutics-ceo-nello-mainolfi.html",
+   "date": "2026-11-30",
+   "publisher": "CNBC",
+   "kind": "video"
+  }
+ ],
+ "kis": {
+  "ticker": "KYMR",
+  "fetchedAt": "2026-12-30",
+  "source": "한국투자증권 Open API",
+  "per": 41.6,
+  "pbr": 7.96,
+  "eps": 3.62,
+  "bps": 18.92,
+  "shares": 97009400,
+  "marketCapM": 14605,
+  "high52": 182.26,
+  "high52Date": "2026-12-03",
+  "low52": 66.205,
+  "low52Date": "2026-01-20",
+  "last": 150.555,
+  "prevClose": 152.08,
+  "nameKo": "키메라 테라퓨틱스",
+  "nameEn": "KYMERA THERAPEUTICS INC",
+  "listedOn": "2020-08-19",
+  "exchange": "나스닥",
+  "listedShares": 97009400
+ },
+ "estimates": {
+  "ticker": "KYMR",
+  "url": "https://finance.yahoo.com/quote/KYMR/analysis/",
+  "fetchedAt": "2026-12-30",
+  "source": "Yahoo Finance",
+  "periods": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "eps": -1.27,
+    "epsLow": -1.54,
+    "epsHigh": -0.78,
+    "epsYearAgo": -0.98,
+    "epsAnalysts": 22,
+    "epsGrowth": -29.4,
+    "epsCur": "USD",
+    "rev": 1265880,
+    "revAnalysts": 17,
+    "revYearAgo": 2870000,
+    "revGrowth": -55.9,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "eps": -1.31,
+    "epsLow": -1.52,
+    "epsHigh": -1.08,
+    "epsYearAgo": -0.71,
+    "epsAnalysts": 9,
+    "epsGrowth": -84.5,
+    "epsCur": "USD",
+    "rev": 5714290,
+    "revAnalysts": 7,
+    "revYearAgo": 34365000,
+    "revGrowth": -83.4,
+    "revCur": "USD"
+   },
+   {
+    "period": "0y",
+    "endDate": "2026-12-31",
+    "eps": -3.92,
+    "epsLow": -4.21,
+    "epsHigh": -3.13,
+    "epsYearAgo": -3.69,
+    "epsAnalysts": 22,
+    "epsGrowth": -6.1,
+    "epsCur": "USD",
+    "rev": 99870000,
+    "revAnalysts": 22,
+    "revYearAgo": 39211000,
+    "revGrowth": 154.7,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1y",
+    "endDate": "2027-12-31",
+    "eps": -5.02,
+    "epsLow": -7.08,
+    "epsHigh": -3.55,
+    "epsYearAgo": -3.92,
+    "epsAnalysts": 22,
+    "epsGrowth": -28.1,
+    "epsCur": "USD",
+    "rev": 38726980,
+    "revAnalysts": 22,
+    "revYearAgo": 99870000,
+    "revGrowth": -61.2,
+    "revCur": "USD"
+   }
+  ],
+  "changes": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "cur": "USD",
+    "now": -1.27,
+    "d7": 0,
+    "d30": 1.4,
+    "d90": -0.6,
+    "ago90": -1.26,
+    "up7": 1,
+    "up30": 5,
+    "down7": 1,
+    "down30": 2
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "cur": "USD",
+    "now": -1.31,
+    "d7": -0.6,
+    "d30": 2.9,
+    "d90": -0.9,
+    "ago90": -1.3,
+    "up7": 1,
+    "up30": 4,
+    "down7": 0,
+    "down30": 2
+   },
+   {
+    "period": "0y",
+    "endDate": "2026-12-31",
+    "cur": "USD",
+    "now": -3.92,
+    "d7": 0,
+    "d30": 0.3,
+    "d90": -2.6,
+    "ago90": -3.81,
+    "up7": 1,
+    "up30": 5,
+    "down7": 1,
+    "down30": 3
+   },
+   {
+    "period": "+1y",
+    "endDate": "2027-12-31",
+    "cur": "USD",
+    "now": -5.02,
+    "d7": -0.1,
+    "d30": 2,
+    "d90": -1,
+    "ago90": -4.97,
+    "up7": 2,
+    "up30": 7,
+    "down7": 0,
+    "down30": 5
+   }
+  ],
+  "surprises": [
+   {
+    "quarter": "2026-09-30",
+    "actual": -1.32,
+    "estimate": -1.27,
+    "surprisePct": -4.3,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-06-30",
+    "actual": -0.62,
+    "estimate": -0.74,
+    "surprisePct": 16,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-03-31",
+    "actual": -0.71,
+    "estimate": -0.86,
+    "surprisePct": 17.1,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2025-12-31",
+    "actual": -0.98,
+    "estimate": -0.77,
+    "surprisePct": -27.1,
+    "cur": "USD"
+   }
+  ],
+  "beats": 2,
+  "ratings": {
+   "upgrades": 0,
+   "downgrades": 0,
+   "initiations": 2,
+   "ptRaised": 17,
+   "ptLowered": 0,
+   "total": 19,
+   "recent": [
+    {
+     "date": "2026-12-22",
+     "firm": "Truist Securities",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Raises",
+     "pt": 188,
+     "ptPrior": 165
+    },
+    {
+     "date": "2026-12-14",
+     "firm": "William Blair",
+     "action": "init",
+     "from": null,
+     "to": "Market Perform",
+     "ptAction": null,
+     "pt": null,
+     "ptPrior": null
+    },
+    {
+     "date": "2026-12-02",
+     "firm": "B of A Securities",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Raises",
+     "pt": 197,
+     "ptPrior": 172
+    },
+    {
+     "date": "2026-11-24",
+     "firm": "Canaccord Genuity",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Raises",
+     "pt": 175,
+     "ptPrior": 129
+    },
+    {
+     "date": "2026-11-24",
+     "firm": "UBS",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Raises",
+     "pt": 205,
+     "ptPrior": 128
+    },
+    {
+     "date": "2026-11-24",
+     "firm": "Wells Fargo",
+     "action": "main",
+     "from": "Overweight",
+     "to": "Overweight",
+     "ptAction": "Raises",
+     "pt": 191,
+     "ptPrior": 151
+    },
+    {
+     "date": "2026-11-24",
+     "firm": "Oppenheimer",
+     "action": "reit",
+     "from": "Outperform",
+     "to": "Outperform",
+     "ptAction": "Raises",
+     "pt": 200,
+     "ptPrior": 140
+    },
+    {
+     "date": "2026-11-24",
+     "firm": "RBC Capital",
+     "action": "main",
+     "from": "Sector Perform",
+     "to": "Sector Perform",
+     "ptAction": "Raises",
+     "pt": 145,
+     "ptPrior": 116
+    },
+    {
+     "date": "2026-11-24",
+     "firm": "Guggenheim",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Raises",
+     "pt": 235,
+     "ptPrior": 170
+    },
+    {
+     "date": "2026-11-24",
+     "firm": "Morgan Stanley",
+     "action": "main",
+     "from": "Overweight",
+     "to": "Overweight",
+     "ptAction": "Raises",
+     "pt": 198,
+     "ptPrior": 150
+    }
+   ]
+  },
+  "nextEarnings": {
+   "date": "2027-02-25",
+   "upcoming": true,
+   "estimated": true
+  }
+ },
+ "chart": {
+  "lastBar": "2026-12-29",
+  "numbers": {
+   "price": 150.55,
+   "ma20": 160.25,
+   "ma50": 142.61,
+   "ma150": 119.19,
+   "distMA50": 5.57,
+   "periodHigh": 182.26,
+   "pullbackFromHigh": -17.4,
+   "volRatio20": 0.4,
+   "dryUpRatio": 0.41
+  },
+  "last10": [
+   {
+    "d": "2026-12-15",
+    "o": 155.83,
+    "h": 156.81,
+    "l": 151.26,
+    "c": 152.56,
+    "v": 1545100,
+    "clsPos": 23,
+    "gapPct": 1.79
+   },
+   {
+    "d": "2026-12-16",
+    "o": 152.74,
+    "h": 157.2,
+    "l": 151.11,
+    "c": 155.21,
+    "v": 1370100,
+    "clsPos": 67,
+    "gapPct": 0.12
+   },
+   {
+    "d": "2026-12-17",
+    "o": 156.67,
+    "h": 159.81,
+    "l": 152.94,
+    "c": 159,
+    "v": 1756800,
+    "clsPos": 88,
+    "gapPct": 0.94
+   },
+   {
+    "d": "2026-12-18",
+    "o": 158.6,
+    "h": 159.76,
+    "l": 154.26,
+    "c": 159.3,
+    "v": 2074100,
+    "clsPos": 92,
+    "gapPct": -0.25
+   },
+   {
+    "d": "2026-12-21",
+    "o": 160,
+    "h": 160.34,
+    "l": 153.68,
+    "c": 154.89,
+    "v": 1022600,
+    "clsPos": 18,
+    "gapPct": 0.44
+   },
+   {
+    "d": "2026-12-22",
+    "o": 153.56,
+    "h": 155.79,
+    "l": 151.38,
+    "c": 152.32,
+    "v": 1001000,
+    "clsPos": 21,
+    "gapPct": -0.86
+   },
+   {
+    "d": "2026-12-23",
+    "o": 152.32,
+    "h": 154.3,
+    "l": 148.71,
+    "c": 153.55,
+    "v": 893000,
+    "clsPos": 87,
+    "gapPct": 0
+   },
+   {
+    "d": "2026-12-24",
+    "o": 155.46,
+    "h": 155.46,
+    "l": 152.52,
+    "c": 153.23,
+    "v": 355300,
+    "clsPos": 24,
+    "gapPct": 1.24
+   },
+   {
+    "d": "2026-12-28",
+    "o": 152.16,
+    "h": 153.67,
+    "l": 151.44,
+    "c": 152.08,
+    "v": 730500,
+    "clsPos": 29,
+    "gapPct": -0.7
+   },
+   {
+    "d": "2026-12-29",
+    "o": 152.08,
+    "h": 153.85,
+    "l": 150.06,
+    "c": 150.55,
+    "v": 738353,
+    "clsPos": 13,
+    "gapPct": 0
+   }
+  ],
+  "png3m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/KYMR-3m.png",
+  "png6m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/KYMR-6m.png"
+ },
+ "market": {
+  "verdict": "green",
+  "ko": "🟢 10일선이 20일선 위, 둘 다 오르는 중 (넘은 지 2일째) — 사도 되지만 골라서",
+  "finraKo": "🟢 빚내서 산 주식(마진부채)이 1년 전보다 +12.1% — 정상 범위",
+  "finraLevel": "normal"
+ },
+ "nDeep": {
+  "nVerdict": "부분 충족",
+  "headline": "신약 후보는 전진, 매출은 파트너 일회성 대금뿐 — 제품 매출은 아직 없다",
+  "researchedOn": "2026-11-21"
+ }
+}

@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-30",
+  "items": [
+    {
+      "ticker": "NMM",
+      "price": 99.93000030517578,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "SEZL",
+      "price": 140.27000427246094,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "GRVY",
+      "price": 77.12000274658203,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "SENEB",
+      "price": 37.77000045776367,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "TNK",
+      "price": 99.56999969482422,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "PAC",
+      "price": 222.27000427246094,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "UTMD",
+      "price": 71.4000015258789,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "HNGE",
+      "price": 132.27000427246094,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "NPK",
+      "price": 156.25999450683594,
+      "category": 6,
+      "confidence": "low"
+    }
+  ]
+}

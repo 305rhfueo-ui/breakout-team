@@ -1,0 +1,662 @@
+{
+ "ticker": "NXST",
+ "date": "2026-12-30",
+ "session": "2026-12-29",
+ "source": "list",
+ "plan": {
+  "ticker": "NXST",
+  "name": "넥스타 미디어 그룹",
+  "sector": "Communication Services",
+  "industry": "Broadcasting",
+  "price": 215.60000610351562,
+  "grade": "A",
+  "state": "pre",
+  "pivot": 230.87,
+  "stop": 222.63,
+  "distToPivotPct": -6.61,
+  "distToPivotAdr": -1.73,
+  "riskPerSharePct": 3.57,
+  "adrPct": 3.82,
+  "extensionAdr": 1.04,
+  "breakDate": null,
+  "metrics": {
+   "baseBars": 15,
+   "baseWeeks": 3,
+   "depthPct": 16.1,
+   "priorMovePct": 50.7,
+   "higherLows": 1,
+   "contraction": 0.51,
+   "closeRange10Adr": 2.3,
+   "surf10": 1.04,
+   "surf20": 0.74,
+   "slope20": 0.58,
+   "baseLow": 193.77,
+   "lastSwingLow": 193.77
+  },
+  "reasons": [
+   "선행 상승 +51%",
+   "베이스 3주",
+   "깊이 16.1%",
+   "저점 상승 1회",
+   "진폭 0.51배 · 10일 종가폭 2.3 ADR",
+   "10일선 +1 ADR · 20일선 +0.7 ADR",
+   "20일선 기울기 +0.58%"
+  ],
+  "earnings": null
+ },
+ "site": {
+  "rs": {
+   "m1": {
+    "v": -0.01779135002518224,
+    "pct": 59.46798917944094
+   },
+   "m3": {
+    "v": 0.4981487029723154,
+    "pct": 98.15148782687105
+   },
+   "m6": {
+    "v": 0.3084859983615026,
+    "pct": 86.78990081154193
+   }
+  },
+  "ret1m": 0.92,
+  "ret3m": 39.99,
+  "ret6m": 24.39,
+  "marketCap": "6.64B",
+  "volx": 0.61,
+  "volSurgeWk": 0.81,
+  "high52": 87.35,
+  "newHigh52": false,
+  "adr": 3.82,
+  "div50": 9.57,
+  "div200": 16.73,
+  "targetStatus": false,
+  "saleCy": 60.87,
+  "saleNy": -5.13,
+  "epsCy": 191.43,
+  "epsNy": -45.29,
+  "cyTrend": 1.09,
+  "nyTrend": -14,
+  "est": {
+   "cyCur": 35.70936,
+   "cy30": 35.32291,
+   "nyCur": 19.53768,
+   "ny30": 22.71845
+  },
+  "fs": {
+   "sale": [
+    62.16,
+    13.13,
+    -13.44
+   ],
+   "ni": [
+    21.51,
+    51.92,
+    -171.85
+   ],
+   "opm": [
+    18.16,
+    18.98,
+    18.71
+   ],
+   "updated": "2026-09-08 09:16:02"
+  },
+  "qualifiedBy": [],
+  "top2Since": {
+   "m1": null,
+   "m3": "2026-12-29",
+   "m6": null
+  },
+  "top2Streak": {
+   "m1": 0,
+   "m3": 1,
+   "m6": 0
+  }
+ },
+ "eye": null,
+ "detail": {
+  "fetchedAt": "2026-12-30",
+  "nameKo": "넥스타 미디어 그룹",
+  "nameEn": "NEXSTAR MEDIA GROUP INC",
+  "financials": {
+   "profitLabel": "영업이익",
+   "marginLabel": "영업이익률",
+   "unit": "USD",
+   "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001142417&type=10-Q",
+   "quarters": [
+    {
+     "periodEnd": "2026-09-30",
+     "derived": false,
+     "revenue": 2133000000,
+     "profit": 532000000,
+     "netIncome": 255000000,
+     "margin": 24.9,
+     "yoy": {
+      "revenue": 78,
+      "profit": 204,
+      "netIncome": 264.3,
+      "priorEnd": "2025-09-30"
+     }
+    },
+    {
+     "periodEnd": "2026-06-30",
+     "derived": false,
+     "revenue": 1993000000,
+     "profit": 362000000,
+     "netIncome": 120000000,
+     "margin": 18.2,
+     "yoy": {
+      "revenue": 62.2,
+      "profit": 70,
+      "netIncome": 23.7,
+      "priorEnd": "2025-06-30"
+     }
+    },
+    {
+     "periodEnd": "2026-03-31",
+     "derived": false,
+     "revenue": 1396000000,
+     "profit": 265000000,
+     "netIncome": 164000000,
+     "margin": 19,
+     "yoy": {
+      "revenue": 13.1,
+      "profit": 20.5,
+      "netIncome": 51.9,
+      "priorEnd": "2025-03-31"
+     }
+    },
+    {
+     "periodEnd": "2025-12-31",
+     "derived": true,
+     "revenue": 1289000000,
+     "profit": 242000000,
+     "netIncome": -192000000,
+     "margin": 18.8,
+     "yoy": {
+      "revenue": -13.3,
+      "profit": -42,
+      "netIncome": -194.6,
+      "priorEnd": "2024-12-31"
+     }
+    }
+   ]
+  },
+  "news": {
+   "items": [
+    {
+     "title": "Nexstar Media Group, Inc. Enters Into Executive Employment Agreement With Dana Zimmer",
+     "url": "https://www.nasdaq.com/articles/nexstar-media-group-inc-enters-executive-employment-agreement-dana-zimmer",
+     "date": "2026-11-25",
+     "publisher": "Fintel"
+    },
+    {
+     "title": "Nexstar Media Group (NXST) Passes Through 4% Yield Mark",
+     "url": "https://www.nasdaq.com/articles/nexstar-media-group-nxst-passes-through-4-yield-mark",
+     "date": "2026-11-06",
+     "publisher": "BNK Invest"
+    },
+    {
+     "title": "What Nexstar Media Group (NXST) Said on Its Q3 Earnings Call",
+     "url": "https://www.nasdaq.com/articles/what-nexstar-media-group-nxst-said-its-q3-earnings-call",
+     "date": "2026-11-06",
+     "publisher": "MarketBeat"
+    },
+    {
+     "title": "Nexstar (NXST) Q3 2026 Earnings Call Transcript",
+     "url": "https://www.nasdaq.com/articles/nexstar-nxst-q3-2026-earnings-call-transcript",
+     "date": "2026-11-05",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "Nexstar Media Group Reports Record Quarterly Net Revenue of $2.1 Billion",
+     "url": "https://www.nasdaq.com/articles/nexstar-media-group-reports-record-quarterly-net-revenue-21-billion",
+     "date": "2026-11-05",
+     "publisher": "Fintel"
+    },
+    {
+     "title": "Nexstar Media Group's TEGNA Renews ABC Affiliation Deal With Disney In 13 Markets",
+     "url": "https://www.nasdaq.com/articles/nexstar-media-groups-tegna-renews-abc-affiliation-deal-disney-13-markets",
+     "date": "2026-10-13",
+     "publisher": "RTTNews"
+    },
+    {
+     "title": "Nexstar (NXST) Q2 2026 Earnings Call Transcript",
+     "url": "https://www.nasdaq.com/articles/nexstar-nxst-q2-2026-earnings-call-transcript",
+     "date": "2026-08-13",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "Nexstar Media Group Q2 Earnings Call Highlights",
+     "url": "https://www.nasdaq.com/articles/nexstar-media-group-q2-earnings-call-highlights",
+     "date": "2026-08-07",
+     "publisher": "MarketBeat"
+    }
+   ]
+  },
+  "filings": [
+   {
+    "form": "8-K",
+    "filingDate": "2026-11-25",
+    "itemsKo": [
+     "임원 변동",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1142417/000119312526477077/nxst-20261124.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-11-05",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1142417/000119312526448528/nxst-20261105.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-10-30",
+    "itemsKo": [
+     "기타 중요사건",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1142417/000119312526440976/nxst-20261029.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-08-06",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1142417/000119312526336678/nxst-20260806.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-08-03",
+    "itemsKo": [
+     "기타 중요사건",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1142417/000119312526330355/nxst-20260730.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-06-16",
+    "itemsKo": [
+     "주주총회 표결",
+     "Reg FD 공시"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1142417/000119312526272491/nxst-20260616.htm"
+   }
+  ],
+  "krReports": {
+   "total": 0,
+   "reports": []
+  }
+ },
+ "detailNote": null,
+ "reportPdfs": [],
+ "cnbc": [
+  {
+   "title": "The political ad wars are still being fought over the airwaves",
+   "url": "https://www.cnbc.com/2026/10/21/why-broadcast-tv-still-dominates-political-ad-spending.html",
+   "date": "2026-10-21",
+   "publisher": "CNBC",
+   "kind": "article"
+  }
+ ],
+ "kis": {
+  "ticker": "NXST",
+  "fetchedAt": "2026-12-30",
+  "source": "한국투자증권 Open API",
+  "per": 19.62,
+  "pbr": 2.69,
+  "eps": 10.99,
+  "bps": 80.21,
+  "shares": 30821000,
+  "marketCapM": 6645,
+  "high52": 246.8314,
+  "high52Date": "2026-03-05",
+  "low52": 151.5658,
+  "low52Date": "2026-06-25",
+  "last": 215.6,
+  "prevClose": 215.3,
+  "nameKo": "넥스타 미디어 그룹",
+  "nameEn": "NEXSTAR MEDIA GROUP INC",
+  "listedOn": null,
+  "exchange": "나스닥",
+  "listedShares": 30821000
+ },
+ "estimates": {
+  "ticker": "NXST",
+  "url": "https://finance.yahoo.com/quote/NXST/analysis/",
+  "fetchedAt": "2026-12-30",
+  "source": "Yahoo Finance",
+  "periods": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "eps": 15.46,
+    "epsLow": 14.89,
+    "epsHigh": 16.83,
+    "epsYearAgo": -5.63,
+    "epsAnalysts": 5,
+    "epsGrowth": 374.6,
+    "epsCur": "USD",
+    "rev": 2434655000,
+    "revAnalysts": 5,
+    "revYearAgo": 1289000000,
+    "revGrowth": 88.9,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "eps": 3.71,
+    "epsLow": 2.22,
+    "epsHigh": 5.95,
+    "epsYearAgo": 5.09,
+    "epsAnalysts": 5,
+    "epsGrowth": -27,
+    "epsCur": "USD",
+    "rev": 1883792000,
+    "revAnalysts": 5,
+    "revYearAgo": 1396000000,
+    "revGrowth": 34.9,
+    "revCur": "USD"
+   },
+   {
+    "period": "0y",
+    "endDate": "2026-12-31",
+    "eps": 35.71,
+    "epsLow": 33.26,
+    "epsHigh": 38.16,
+    "epsYearAgo": 12.25,
+    "epsAnalysts": 2,
+    "epsGrowth": 191.4,
+    "epsCur": "USD",
+    "rev": 7961639290,
+    "revAnalysts": 7,
+    "revYearAgo": 4949000000,
+    "revGrowth": 60.9,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1y",
+    "endDate": "2027-12-31",
+    "eps": 19.54,
+    "epsLow": 17.35,
+    "epsHigh": 21.73,
+    "epsYearAgo": 35.71,
+    "epsAnalysts": 2,
+    "epsGrowth": -45.3,
+    "epsCur": "USD",
+    "rev": 7552966010,
+    "revAnalysts": 7,
+    "revYearAgo": 7961639290,
+    "revGrowth": -5.1,
+    "revCur": "USD"
+   }
+  ],
+  "changes": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "cur": "USD",
+    "now": 15.46,
+    "d7": 11,
+    "d30": 11.3,
+    "d90": 9.6,
+    "ago90": 14.11,
+    "up7": 3,
+    "up30": 3,
+    "down7": 0,
+    "down30": 0
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "cur": "USD",
+    "now": 3.71,
+    "d7": -28.1,
+    "d30": -28.1,
+    "d90": -29.6,
+    "ago90": 5.28,
+    "up7": 0,
+    "up30": 0,
+    "down7": 1,
+    "down30": 1
+   },
+   {
+    "period": "0y",
+    "endDate": "2026-12-31",
+    "cur": "USD",
+    "now": 35.71,
+    "d7": 1.1,
+    "d30": 1.1,
+    "d90": 6.6,
+    "ago90": 33.5,
+    "up7": 2,
+    "up30": 3,
+    "down7": 1,
+    "down30": 0
+   },
+   {
+    "period": "+1y",
+    "endDate": "2027-12-31",
+    "cur": "USD",
+    "now": 19.54,
+    "d7": -14,
+    "d30": -14,
+    "d90": -16.2,
+    "ago90": 23.3,
+    "up7": 0,
+    "up30": 0,
+    "down7": 3,
+    "down30": 3
+   }
+  ],
+  "surprises": [
+   {
+    "quarter": "2026-09-30",
+    "actual": 9.91,
+    "estimate": 11.87,
+    "surprisePct": -16.5,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-06-30",
+    "actual": 4.98,
+    "estimate": 7.47,
+    "surprisePct": -33.4,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-03-31",
+    "actual": 6.61,
+    "estimate": 4.39,
+    "surprisePct": 50.6,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2025-12-31",
+    "actual": 5.48,
+    "estimate": 3.55,
+    "surprisePct": 54.3,
+    "cur": "USD"
+   }
+  ],
+  "beats": 2,
+  "ratings": {
+   "upgrades": 0,
+   "downgrades": 0,
+   "initiations": 0,
+   "ptRaised": 2,
+   "ptLowered": 0,
+   "total": 2,
+   "recent": [
+    {
+     "date": "2026-11-09",
+     "firm": "Citigroup",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Raises",
+     "pt": 225,
+     "ptPrior": 215
+    },
+    {
+     "date": "2026-11-06",
+     "firm": "Wells Fargo",
+     "action": "main",
+     "from": "Overweight",
+     "to": "Overweight",
+     "ptAction": "Raises",
+     "pt": 250,
+     "ptPrior": 249
+    }
+   ]
+  },
+  "nextEarnings": {
+   "date": "2027-02-25",
+   "upcoming": true,
+   "estimated": false
+  }
+ },
+ "chart": {
+  "lastBar": "2026-12-29",
+  "numbers": {
+   "price": 215.6,
+   "ma20": 209.5,
+   "ma50": 197.39,
+   "ma150": 182.97,
+   "distMA50": 9.22,
+   "periodHigh": 254.3,
+   "pullbackFromHigh": -15.22,
+   "volRatio20": 0.59,
+   "dryUpRatio": 0.66
+  },
+  "last10": [
+   {
+    "d": "2026-12-15",
+    "o": 203.17,
+    "h": 206.07,
+    "l": 196.44,
+    "c": 197.67,
+    "v": 409400,
+    "clsPos": 13,
+    "gapPct": 0.11
+   },
+   {
+    "d": "2026-12-16",
+    "o": 196.04,
+    "h": 198.5,
+    "l": 193.77,
+    "c": 196.73,
+    "v": 486900,
+    "clsPos": 63,
+    "gapPct": -0.82
+   },
+   {
+    "d": "2026-12-17",
+    "o": 195.89,
+    "h": 202,
+    "l": 195.46,
+    "c": 199.9,
+    "v": 245700,
+    "clsPos": 68,
+    "gapPct": -0.43
+   },
+   {
+    "d": "2026-12-18",
+    "o": 200.07,
+    "h": 205.13,
+    "l": 200.07,
+    "c": 204.68,
+    "v": 577600,
+    "clsPos": 91,
+    "gapPct": 0.09
+   },
+   {
+    "d": "2026-12-21",
+    "o": 206.14,
+    "h": 208.05,
+    "l": 203.56,
+    "c": 207.01,
+    "v": 387600,
+    "clsPos": 77,
+    "gapPct": 0.71
+   },
+   {
+    "d": "2026-12-22",
+    "o": 207,
+    "h": 209.9,
+    "l": 203.23,
+    "c": 207.99,
+    "v": 344500,
+    "clsPos": 71,
+    "gapPct": 0
+   },
+   {
+    "d": "2026-12-23",
+    "o": 209.74,
+    "h": 212.5,
+    "l": 209.3,
+    "c": 210.93,
+    "v": 243700,
+    "clsPos": 51,
+    "gapPct": 0.84
+   },
+   {
+    "d": "2026-12-24",
+    "o": 212.12,
+    "h": 215.97,
+    "l": 212.12,
+    "c": 214.86,
+    "v": 225400,
+    "clsPos": 71,
+    "gapPct": 0.56
+   },
+   {
+    "d": "2026-12-28",
+    "o": 214.86,
+    "h": 218.89,
+    "l": 213.44,
+    "c": 215.3,
+    "v": 360500,
+    "clsPos": 34,
+    "gapPct": 0
+   },
+   {
+    "d": "2026-12-29",
+    "o": 214.61,
+    "h": 216.17,
+    "l": 212.9,
+    "c": 215.6,
+    "v": 253950,
+    "clsPos": 83,
+    "gapPct": -0.32
+   }
+  ],
+  "png3m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/NXST-3m.png",
+  "png6m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/NXST-6m.png"
+ },
+ "market": {
+  "verdict": "green",
+  "ko": "🟢 10일선이 20일선 위, 둘 다 오르는 중 (넘은 지 2일째) — 사도 되지만 골라서",
+  "finraKo": "🟢 빚내서 산 주식(마진부채)이 1년 전보다 +12.1% — 정상 범위",
+  "finraLevel": "normal"
+ },
+ "nDeep": {
+  "nVerdict": "충족",
+  "headline": "TEGNA 인수와 선거 정치광고가 사상 최대 분기 매출을 만들었고, 비용 시너지는 법원 가처분에 막혀 있다",
+  "researchedOn": "2026-11-17"
+ }
+}

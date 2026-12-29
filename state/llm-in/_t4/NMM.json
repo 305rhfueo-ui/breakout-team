@@ -1,0 +1,165 @@
+{
+ "ticker": "NMM",
+ "news": [
+  {
+   "title": "Tuesday 12/15 Insider Buying Report: SYM, NMM",
+   "url": "https://www.nasdaq.com/articles/tuesday-12-15-insider-buying-report-sym-nmm",
+   "date": "2026-12-15",
+   "publisher": "BNK Invest"
+  },
+  {
+   "title": "Navios Maritime Partners L.P. Enters $90.4 Million Credit Facility and Agrees to $124.0 Million Tanker Acquisition",
+   "url": "https://www.nasdaq.com/articles/navios-maritime-partners-lp-enters-904-million-credit-facility-and-agrees-1240-million",
+   "date": "2026-11-19",
+   "publisher": "Fintel"
+  },
+  {
+   "title": "What Navios Maritime Partners (NMM) Said on Its Q3 Earnings Call",
+   "url": "https://www.nasdaq.com/articles/what-navios-maritime-partners-nmm-said-its-q3-earnings-call",
+   "date": "2026-11-08",
+   "publisher": "MarketBeat"
+  },
+  {
+   "title": "Navios Maritime (NMM) Q3 2026 Earnings Call Transcript",
+   "url": "https://www.nasdaq.com/articles/navios-maritime-nmm-q3-2026-earnings-call-transcript",
+   "date": "2026-11-04",
+   "publisher": "The Motley Fool"
+  },
+  {
+   "title": "Navios Maritime Partners Reaches Analyst Target Price",
+   "url": "https://www.nasdaq.com/articles/navios-maritime-partners-reaches-analyst-target-price",
+   "date": "2026-09-25",
+   "publisher": "BNK Invest"
+  },
+  {
+   "title": "Navios Maritime (NMM) Q2 2026 Earnings Call Transcript",
+   "url": "https://www.nasdaq.com/articles/navios-maritime-nmm-q2-2026-earnings-call-transcript",
+   "date": "2026-08-24",
+   "publisher": "The Motley Fool"
+  },
+  {
+   "title": "Navios Maritime Partners Q2 Earnings Call Highlights",
+   "url": "https://www.nasdaq.com/articles/navios-maritime-partners-q2-earnings-call-highlights",
+   "date": "2026-08-20",
+   "publisher": "MarketBeat"
+  },
+  {
+   "title": "Wednesday 7/22 Insider Buying Report: NMM, CHCO",
+   "url": "https://www.nasdaq.com/articles/wednesday-7-22-insider-buying-report-nmm-chco",
+   "date": "2026-07-22",
+   "publisher": "BNK Invest"
+  },
+  {
+   "title": "Navios Maritime Partners (NMM) Stock Could Be 47% Undervalued Following Record Backlog News",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/navios-maritime-partners-nmm-stock-001224165.html",
+   "date": "2026-12-23",
+   "publisher": "Simply Wall St.",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Navios Maritime Partners Insider Bought Shares Worth $1,454,069, According to a Recent SEC Filing",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/navios-maritime-partners-insider-bought-092106401.html",
+   "date": "2026-12-16",
+   "publisher": "MT Newswires",
+   "via": "Yahoo"
+  }
+ ],
+ "filings": [],
+ "financials": {
+  "profitLabel": null,
+  "marginLabel": null,
+  "unit": "USD",
+  "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001415921&type=10-Q",
+  "quarters": [
+   {
+    "periodEnd": "2026-06-30",
+    "derived": false,
+    "revenue": 410166000,
+    "profit": null,
+    "netIncome": 167919000,
+    "margin": null,
+    "yoy": {
+     "revenue": 25.2,
+     "profit": null,
+     "netIncome": 140.1,
+     "priorEnd": "2025-06-30"
+    }
+   },
+   {
+    "periodEnd": "2025-06-30",
+    "derived": false,
+    "revenue": 327558000,
+    "profit": null,
+    "netIncome": 69947000,
+    "margin": null,
+    "yoy": {
+     "revenue": -4.3,
+     "profit": null,
+     "netIncome": -31.1,
+     "priorEnd": "2024-06-30"
+    }
+   },
+   {
+    "periodEnd": "2024-06-30",
+    "derived": false,
+    "revenue": 342155000,
+    "profit": null,
+    "netIncome": 101469000,
+    "margin": null,
+    "yoy": {
+     "revenue": -1.4,
+     "profit": null,
+     "netIncome": -9.7,
+     "priorEnd": "2023-06-30"
+    }
+   },
+   {
+    "periodEnd": "2023-06-30",
+    "derived": false,
+    "revenue": 346938000,
+    "profit": null,
+    "netIncome": 112308000,
+    "margin": null,
+    "yoy": {
+     "revenue": 23.6,
+     "profit": null,
+     "netIncome": -5,
+     "priorEnd": "2022-06-30"
+    }
+   }
+  ]
+ },
+ "krReports": {
+  "total": 0,
+  "reports": []
+ },
+ "site": {
+  "targetStatus": false,
+  "saleCy": 25.64,
+  "saleNy": 5.92,
+  "epsCy": 113.38,
+  "epsNy": 2.84,
+  "cyTrend": -2.26,
+  "nyTrend": 1.54,
+  "newHigh52": false,
+  "bbCenterBrk5d": false,
+  "fs": {
+   "sale": [
+    25.22,
+    17.39,
+    9.93
+   ],
+   "ni": [
+    140.07,
+    154.86,
+    23.86
+   ],
+   "opm": [
+    39.64,
+    38.33,
+    38.17
+   ],
+   "updated": "2026-09-08 09:59:06"
+  }
+ }
+}

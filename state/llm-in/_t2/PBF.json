@@ -1,0 +1,234 @@
+{
+ "ticker": "PBF",
+ "sector": "Energy",
+ "industry": "Oil & Gas Refining & Marketing",
+ "nameKo": "PBF 에너지",
+ "site": {
+  "targetStatus": false,
+  "saleCy": 44.54,
+  "saleNy": -16.18,
+  "epsCy": -712.24,
+  "epsNy": -41.56,
+  "est": {
+   "cyCur": 25.28545,
+   "cy30": 27.06469,
+   "nyCur": 14.776,
+   "ny30": 17.3975
+  },
+  "newHigh52": false,
+  "bbCenterBrk5d": false,
+  "fs": null,
+  "qualifiedBy": [],
+  "top2Since": {
+   "m1": null,
+   "m3": null,
+   "m6": null
+  },
+  "top2Streak": {
+   "m1": 0,
+   "m3": 0,
+   "m6": 0
+  }
+ },
+ "detail": {
+  "fetchedAt": "2026-12-30",
+  "nameKo": "PBF 에너지",
+  "nameEn": "PBF ENERGY INC",
+  "financials": {
+   "profitLabel": "영업이익",
+   "marginLabel": "영업이익률",
+   "unit": "USD",
+   "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001534504&type=10-Q",
+   "quarters": [
+    {
+     "periodEnd": "2026-09-30",
+     "derived": false,
+     "revenue": 12132800000,
+     "profit": 2100900000,
+     "netIncome": 1529300000,
+     "margin": 17.3,
+     "yoy": {
+      "revenue": 58.6,
+      "profit": 634.8,
+      "netIncome": 799.1,
+      "priorEnd": "2025-09-30"
+     }
+    },
+    {
+     "periodEnd": "2026-06-30",
+     "derived": false,
+     "revenue": 11678300000,
+     "profit": 1272100000,
+     "netIncome": 906400000,
+     "margin": 10.9,
+     "yoy": {
+      "revenue": 56.2,
+      "profit": 2858.4,
+      "netIncome": 17530.8,
+      "priorEnd": "2025-06-30"
+     }
+    },
+    {
+     "periodEnd": "2026-03-31",
+     "derived": false,
+     "revenue": 7904300000,
+     "profit": 299600000,
+     "netIncome": 198300000,
+     "margin": 3.8,
+     "yoy": {
+      "revenue": 11.9,
+      "profit": 158.6,
+      "netIncome": 149.4,
+      "priorEnd": "2025-03-31"
+     }
+    },
+    {
+     "periodEnd": "2025-12-31",
+     "derived": true,
+     "revenue": 7139500000,
+     "profit": 128000000,
+     "netIncome": 78400000,
+     "margin": 1.8,
+     "yoy": {
+      "revenue": -2.9,
+      "profit": 133.4,
+      "netIncome": 127.1,
+      "priorEnd": "2024-12-31"
+     }
+    }
+   ]
+  },
+  "news": {
+   "items": [
+    {
+     "title": "Here's Why PBF Energy (PBF) is a Strong Value Stock",
+     "url": "https://www.nasdaq.com/articles/heres-why-pbf-energy-pbf-strong-value-stock",
+     "date": "2026-12-29",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Why PBF Energy (PBF) is a Top Growth Stock for the Long-Term",
+     "url": "https://www.nasdaq.com/articles/why-pbf-energy-pbf-top-growth-stock-long-term-0",
+     "date": "2026-12-17",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Delek vs. PBF Energy: Which Refining Stock Is a More Compelling Buy?",
+     "url": "https://www.nasdaq.com/articles/delek-vs-pbf-energy-which-refining-stock-more-compelling-buy",
+     "date": "2026-12-14",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Why PBF Energy (PBF) is a Top Value Stock for the Long-Term",
+     "url": "https://www.nasdaq.com/articles/why-pbf-energy-pbf-top-value-stock-long-term",
+     "date": "2026-12-08",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "PBF Energy (PBF) Loses 25.4% in 4 Weeks, Here's Why a Trend Reversal May be Around the Corner",
+     "url": "https://www.nasdaq.com/articles/pbf-energy-pbf-loses-254-4-weeks-heres-why-trend-reversal-may-be-around-corner",
+     "date": "2026-11-27",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "PBF Energy vs. Phillips 66: Which Refining Stock Holds the Edge?",
+     "url": "https://www.nasdaq.com/articles/pbf-energy-vs-phillips-66-which-refining-stock-holds-edge",
+     "date": "2026-11-27",
+     "publisher": "Zacks"
+    }
+   ]
+  },
+  "filings": [
+   {
+    "form": "8-K",
+    "filingDate": "2026-10-30",
+    "itemsKo": [
+     "임원 변동",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1534504/000153450426000043/pbf-20261027.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-10-29",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1534504/000153450426000039/pbf-20261029.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-10-14",
+    "itemsKo": [
+     "기타 중요사건",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1534504/000153450426000035/pbf-20261014.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-10-01",
+    "itemsKo": [
+     "중요 계약 체결",
+     "2.03",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1534504/000153450426000033/pbf-20260930.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-09-17",
+    "itemsKo": [
+     "중요 계약 체결",
+     "2.03",
+     "3.02",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1534504/000119312526394108/d175053d8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-09-15",
+    "itemsKo": [
+     "기타 중요사건",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1534504/000119312526391405/d175358d8k.htm"
+   }
+  ],
+  "krReports": {
+   "total": 0,
+   "reports": []
+  }
+ },
+ "cnbc": [],
+ "kis": {
+  "ticker": "PBF",
+  "fetchedAt": "2026-12-30",
+  "source": "한국투자증권 Open API",
+  "per": 2.84,
+  "pbr": 0.97,
+  "eps": 22.4,
+  "bps": 65.58,
+  "shares": 121325000,
+  "marketCapM": 7716,
+  "high52": 92.029,
+  "high52Date": "2026-10-14",
+  "low52": 25.0622,
+  "low52Date": "2025-12-31",
+  "last": 63.6,
+  "prevClose": 61.25,
+  "nameKo": "PBF 에너지",
+  "nameEn": "PBF ENERGY INC",
+  "listedOn": null,
+  "exchange": "뉴욕거래소",
+  "listedShares": 121325000
+ }
+}

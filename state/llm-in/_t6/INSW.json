@@ -1,0 +1,659 @@
+{
+ "ticker": "INSW",
+ "date": "2026-12-30",
+ "session": "2026-12-29",
+ "source": "list",
+ "plan": {
+  "ticker": "INSW",
+  "name": "인터내셔널 시웨이스",
+  "sector": "Energy",
+  "industry": "Oil & Gas Midstream",
+  "price": 118.13999938964844,
+  "grade": "C",
+  "state": "post",
+  "pivot": 114.42,
+  "stop": 110.48,
+  "distToPivotPct": 3.25,
+  "distToPivotAdr": 0.89,
+  "riskPerSharePct": 3.44,
+  "adrPct": 3.66,
+  "extensionAdr": 3.18,
+  "breakDate": "2026-12-29",
+  "metrics": {
+   "baseBars": 40,
+   "baseWeeks": 8,
+   "depthPct": 21.7,
+   "priorMovePct": 32.8,
+   "higherLows": 0,
+   "contraction": 0.99,
+   "closeRange10Adr": 5.4,
+   "surf10": 2.43,
+   "surf20": 2.01,
+   "slope20": 1.83,
+   "baseLow": 89.57,
+   "lastSwingLow": 89.57
+  },
+  "reasons": [
+   "선행 상승 +33%",
+   "베이스 8주",
+   "깊이 21.7%",
+   "✗ 저점 상승 0회",
+   "✗ 진폭 0.99배 · 10일 종가폭 5.4 ADR",
+   "✗ 10일선 +2.4 ADR · 20일선 +2 ADR",
+   "20일선 기울기 +1.83%"
+  ],
+  "earnings": null
+ },
+ "site": {
+  "rs": {
+   "m1": {
+    "v": 0.15923405098399865,
+    "pct": 96.61857529305681
+   },
+   "m3": {
+    "v": 0.16752731583077135,
+    "pct": 63.70604147880974
+   },
+   "m6": {
+    "v": 0.6324770168173397,
+    "pct": 97.3399458972047
+   }
+  },
+  "ret1m": 18.62,
+  "ret3m": 6.92,
+  "ret6m": 56.79,
+  "marketCap": "5.70B",
+  "volx": 1.3,
+  "volSurgeWk": 1.79,
+  "high52": 98.06,
+  "newHigh52": false,
+  "adr": 3.66,
+  "div50": 17.54,
+  "div200": 37.85,
+  "targetStatus": false,
+  "saleCy": 151.29,
+  "saleNy": -27.8,
+  "epsCy": 409.24,
+  "epsNy": -58.48,
+  "cyTrend": 3.51,
+  "nyTrend": 16.84,
+  "est": {
+   "cyCur": 27.60088,
+   "cy30": 26.665,
+   "nyCur": 11.45962,
+   "ny30": 9.80778
+  },
+  "fs": {
+   "sale": [
+    138.85,
+    77.47,
+    37.65
+   ],
+   "ni": [
+    378.42,
+    477.31,
+    255.66
+   ],
+   "opm": [
+    64.49,
+    89.86,
+    51.58
+   ],
+   "updated": "2026-09-08 09:40:15"
+  },
+  "qualifiedBy": [],
+  "top2Since": {
+   "m1": null,
+   "m3": null,
+   "m6": null
+  },
+  "top2Streak": {
+   "m1": 0,
+   "m3": 0,
+   "m6": 0
+  }
+ },
+ "eye": null,
+ "detail": {
+  "fetchedAt": "2026-12-30",
+  "nameKo": "인터내셔널 시웨이스",
+  "nameEn": "INTERNATIONAL SEAWAYS INC",
+  "financials": {
+   "profitLabel": "영업이익",
+   "marginLabel": "영업이익률",
+   "unit": "USD",
+   "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001679049&type=10-Q",
+   "quarters": [
+    {
+     "periodEnd": "2026-09-30",
+     "derived": false,
+     "revenue": 483202000,
+     "profit": 351328000,
+     "netIncome": 344238000,
+     "margin": 72.7,
+     "yoy": {
+      "revenue": 146,
+      "profit": 346.5,
+      "netIncome": 388,
+      "priorEnd": "2025-09-30"
+     }
+    },
+    {
+     "periodEnd": "2026-06-30",
+     "derived": false,
+     "revenue": 467287000,
+     "profit": 301348000,
+     "netIncome": 294925000,
+     "margin": 64.5,
+     "yoy": {
+      "revenue": 138.8,
+      "profit": 334.4,
+      "netIncome": 378.4,
+      "priorEnd": "2025-06-30"
+     }
+    },
+    {
+     "periodEnd": "2026-03-31",
+     "derived": false,
+     "revenue": 325476000,
+     "profit": 288565000,
+     "netIncome": 286143000,
+     "margin": 88.7,
+     "yoy": {
+      "revenue": 77.5,
+      "profit": 387.7,
+      "netIncome": 477.3,
+      "priorEnd": "2025-03-31"
+     }
+    },
+    {
+     "periodEnd": "2025-12-31",
+     "derived": true,
+     "revenue": 267879000,
+     "profit": 138162000,
+     "netIncome": 127503000,
+     "margin": 51.6,
+     "yoy": {
+      "revenue": 37.6,
+      "profit": 206.7,
+      "netIncome": 256,
+      "priorEnd": "2024-12-31"
+     }
+    }
+   ]
+  },
+  "news": {
+   "items": [
+    {
+     "title": "Is International Seaways (INSW) Outperforming Other Transportation Stocks This Year?",
+     "url": "https://www.nasdaq.com/articles/international-seaways-insw-outperforming-other-transportation-stocks-year",
+     "date": "2026-12-22",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "INSW Rides on Fleet-Expansion Efforts: Time to Buy the Stock?",
+     "url": "https://www.nasdaq.com/articles/insw-rides-fleet-expansion-efforts-time-buy-stock",
+     "date": "2026-12-16",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "International Seaways, Inc. Approves Dividend Equivalent Rights on December 10, 2026",
+     "url": "https://www.nasdaq.com/articles/international-seaways-inc-approves-dividend-equivalent-rights-december-10-2026",
+     "date": "2026-12-16",
+     "publisher": "Fintel"
+    },
+    {
+     "title": "Buy the Dip in These Shipping Stocks Following Their Massive Dividends: ECO, INSW",
+     "url": "https://www.nasdaq.com/articles/buy-dip-these-shipping-stocks-following-their-massive-dividends-eco-insw",
+     "date": "2026-12-14",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Here's How Much a $1000 Investment in International Seaways Made 10 Years Ago Would Be Worth Today",
+     "url": "https://www.nasdaq.com/articles/heres-how-much-1000-investment-international-seaways-made-10-years-ago-would-be-worth",
+     "date": "2026-12-08",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Cash Dividend On The Way From International Seaways (INSW)",
+     "url": "https://www.nasdaq.com/articles/cash-dividend-way-international-seaways-insw",
+     "date": "2026-12-07",
+     "publisher": "BNK Invest"
+    },
+    {
+     "title": "Earnings Estimates Rising for International Seaways (INSW): Will It Gain?",
+     "url": "https://www.nasdaq.com/articles/earnings-estimates-rising-international-seaways-insw-will-it-gain",
+     "date": "2026-12-03",
+     "publisher": "Zacks"
+    }
+   ]
+  },
+  "filings": [
+   {
+    "form": "8-K",
+    "filingDate": "2026-12-15",
+    "itemsKo": [
+     "임원 변동",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1679049/000110465926137418/tm2631962d1_8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-11-05",
+    "itemsKo": [
+     "실적 발표",
+     "Reg FD 공시",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1679049/000110465926123058/tm2629068d1_8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-11-03",
+    "itemsKo": [
+     "3.02",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1679049/000110465926121663/tm2628788d1_8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-10-23",
+    "itemsKo": [
+     "중요 계약 체결",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1679049/000110465926118505/tm2628139d1_8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-10-21",
+    "itemsKo": [
+     "3.02",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1679049/000110465926117865/tm2628048d1_8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-10-16",
+    "itemsKo": [
+     "중요 계약 체결",
+     "3.02",
+     "Reg FD 공시",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1679049/000110465926116371/tm2627713d1_8k.htm"
+   }
+  ],
+  "krReports": {
+   "total": 0,
+   "reports": []
+  }
+ },
+ "detailNote": null,
+ "reportPdfs": [],
+ "cnbc": [
+  {
+   "title": "Shipping stocks hit decade highs as Hormuz disruption grinds on",
+   "url": "https://www.cnbc.com/2026/09/03/shipping-hormuz-tankers-earnings-freight-rates-iran-trump-crude-china-stocks.html",
+   "date": "2026-09-03",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Watch CNBC's full interview with International Seaways CEO Lois Zabrocky",
+   "url": "https://www.cnbc.com/video/2026/11/11/watch-cnbcs-full-interview-with-international-seaways-ceo-lois-zabrocky.html",
+   "date": "2026-11-11",
+   "publisher": "CNBC",
+   "kind": "video"
+  },
+  {
+   "title": "International Seaways CEO on geopolitical risks, avoiding Hormuz Strait",
+   "url": "https://www.cnbc.com/video/2026/11/11/international-seaways-ceo-on-geopolitical-risks-avoiding-hormuz-strait.html",
+   "date": "2026-11-11",
+   "publisher": "CNBC",
+   "kind": "video"
+  }
+ ],
+ "kis": {
+  "ticker": "INSW",
+  "fetchedAt": "2026-12-30",
+  "source": "한국투자증권 Open API",
+  "per": 5.67,
+  "pbr": 2.51,
+  "eps": 21.14,
+  "bps": 47.76,
+  "shares": 51155300,
+  "marketCapM": 6132,
+  "high52": 120.4742,
+  "high52Date": "2026-10-14",
+  "low52": 38.3557,
+  "low52Date": "2026-01-02",
+  "last": 119.88,
+  "prevClose": 111.36,
+  "nameKo": "인터내셔널 시웨이스",
+  "nameEn": "INTERNATIONAL SEAWAYS INC",
+  "listedOn": "2016-12-01",
+  "exchange": "뉴욕거래소",
+  "listedShares": 51155300
+ },
+ "estimates": {
+  "ticker": "INSW",
+  "url": "https://finance.yahoo.com/quote/INSW/analysis/",
+  "fetchedAt": "2026-12-30",
+  "source": "Yahoo Finance",
+  "periods": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "eps": 12.6,
+    "epsLow": 9.44,
+    "epsHigh": 14.98,
+    "epsYearAgo": 2.45,
+    "epsAnalysts": 5,
+    "epsGrowth": 414.1,
+    "epsCur": "USD",
+    "rev": 823893440,
+    "revAnalysts": 6,
+    "revYearAgo": 259982000,
+    "revGrowth": 216.9,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "eps": 6.11,
+    "epsLow": 5.45,
+    "epsHigh": 7.33,
+    "epsYearAgo": 3.9,
+    "epsAnalysts": 3,
+    "epsGrowth": 56.6,
+    "epsCur": "USD",
+    "rev": 538572190,
+    "revAnalysts": 5,
+    "revYearAgo": 325476000,
+    "revGrowth": 65.5,
+    "revCur": "USD"
+   },
+   {
+    "period": "0y",
+    "endDate": "2026-12-31",
+    "eps": 27.6,
+    "epsLow": 23.9,
+    "epsHigh": 30.84,
+    "epsYearAgo": 5.42,
+    "epsAnalysts": 6,
+    "epsGrowth": 409.2,
+    "epsCur": "USD",
+    "rev": 2059643100,
+    "revAnalysts": 6,
+    "revYearAgo": 819614000,
+    "revGrowth": 151.3,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1y",
+    "endDate": "2027-12-31",
+    "eps": 11.46,
+    "epsLow": 6.95,
+    "epsHigh": 13.77,
+    "epsYearAgo": 27.6,
+    "epsAnalysts": 5,
+    "epsGrowth": -58.5,
+    "epsCur": "USD",
+    "rev": 1486964890,
+    "revAnalysts": 7,
+    "revYearAgo": 2059643100,
+    "revGrowth": -27.8,
+    "revCur": "USD"
+   }
+  ],
+  "changes": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "cur": "USD",
+    "now": 12.6,
+    "d7": 2.1,
+    "d30": 14.3,
+    "d90": 438.7,
+    "ago90": 2.34,
+    "up7": 0,
+    "up30": 2,
+    "down7": 0,
+    "down30": 0
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "cur": "USD",
+    "now": 6.11,
+    "d7": 49.3,
+    "d30": 131.3,
+    "d90": 131.3,
+    "ago90": 2.64,
+    "up7": 1,
+    "up30": 1,
+    "down7": 0,
+    "down30": 0
+   },
+   {
+    "period": "0y",
+    "endDate": "2026-12-31",
+    "cur": "USD",
+    "now": 27.6,
+    "d7": 2.2,
+    "d30": 3.5,
+    "d90": 84.1,
+    "ago90": 14.99,
+    "up7": 0,
+    "up30": 2,
+    "down7": 0,
+    "down30": 0
+   },
+   {
+    "period": "+1y",
+    "endDate": "2027-12-31",
+    "cur": "USD",
+    "now": 11.46,
+    "d7": 18.6,
+    "d30": 16.8,
+    "d90": 78.5,
+    "ago90": 6.42,
+    "up7": 2,
+    "up30": 2,
+    "down7": 1,
+    "down30": 1
+   }
+  ],
+  "surprises": [
+   {
+    "quarter": "2026-09-30",
+    "actual": 5.84,
+    "estimate": 5.79,
+    "surprisePct": 0.9,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-06-30",
+    "actual": 5.91,
+    "estimate": 5.27,
+    "surprisePct": 12,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-03-31",
+    "actual": 3.9,
+    "estimate": 2.72,
+    "surprisePct": 43.6,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2025-12-31",
+    "actual": 2.45,
+    "estimate": 1.97,
+    "surprisePct": 24.3,
+    "cur": "USD"
+   }
+  ],
+  "beats": 4,
+  "ratings": {
+   "upgrades": 0,
+   "downgrades": 0,
+   "initiations": 0,
+   "ptRaised": 1,
+   "ptLowered": 0,
+   "total": 1,
+   "recent": [
+    {
+     "date": "2026-10-05",
+     "firm": "B. Riley Securities",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Raises",
+     "pt": 140,
+     "ptPrior": 120
+    }
+   ]
+  },
+  "nextEarnings": {
+   "date": "2027-02-25",
+   "upcoming": true,
+   "estimated": true
+  }
+ },
+ "chart": {
+  "lastBar": "2026-12-29",
+  "numbers": {
+   "price": 118.14,
+   "ma20": 104.14,
+   "ma50": 103.96,
+   "ma150": 98.3,
+   "distMA50": 13.64,
+   "periodHigh": 126.27,
+   "pullbackFromHigh": -6.44,
+   "volRatio20": 1.12,
+   "dryUpRatio": 0.68
+  },
+  "last10": [
+   {
+    "d": "2026-12-15",
+    "o": 91.94,
+    "h": 93.82,
+    "l": 89.57,
+    "c": 90.07,
+    "v": 841700,
+    "clsPos": 12,
+    "gapPct": -0.43
+   },
+   {
+    "d": "2026-12-16",
+    "o": 91.53,
+    "h": 94.33,
+    "l": 90.44,
+    "c": 93.89,
+    "v": 728500,
+    "clsPos": 89,
+    "gapPct": 1.62
+   },
+   {
+    "d": "2026-12-17",
+    "o": 96.39,
+    "h": 99.23,
+    "l": 95,
+    "c": 98.03,
+    "v": 720400,
+    "clsPos": 72,
+    "gapPct": 2.66
+   },
+   {
+    "d": "2026-12-18",
+    "o": 98.45,
+    "h": 103.56,
+    "l": 98.45,
+    "c": 103.05,
+    "v": 2360100,
+    "clsPos": 90,
+    "gapPct": 0.43
+   },
+   {
+    "d": "2026-12-21",
+    "o": 103.45,
+    "h": 105.83,
+    "l": 103.11,
+    "c": 103.97,
+    "v": 651300,
+    "clsPos": 32,
+    "gapPct": 0.39
+   },
+   {
+    "d": "2026-12-22",
+    "o": 104.72,
+    "h": 107.61,
+    "l": 104.5,
+    "c": 107.22,
+    "v": 730200,
+    "clsPos": 87,
+    "gapPct": 0.72
+   },
+   {
+    "d": "2026-12-23",
+    "o": 105.54,
+    "h": 108.9,
+    "l": 105.44,
+    "c": 108.83,
+    "v": 428900,
+    "clsPos": 98,
+    "gapPct": -1.57
+   },
+   {
+    "d": "2026-12-24",
+    "o": 109.25,
+    "h": 110.96,
+    "l": 109.23,
+    "c": 109.31,
+    "v": 217900,
+    "clsPos": 5,
+    "gapPct": 0.39
+   },
+   {
+    "d": "2026-12-28",
+    "o": 109.53,
+    "h": 111.44,
+    "l": 109.16,
+    "c": 111.36,
+    "v": 322700,
+    "clsPos": 96,
+    "gapPct": 0.2
+   },
+   {
+    "d": "2026-12-29",
+    "o": 112,
+    "h": 118.66,
+    "l": 111.8,
+    "c": 118.14,
+    "v": 841205,
+    "clsPos": 92,
+    "gapPct": 0.57
+   }
+  ],
+  "png3m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/INSW-3m.png",
+  "png6m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/INSW-6m.png"
+ },
+ "market": {
+  "verdict": "green",
+  "ko": "🟢 10일선이 20일선 위, 둘 다 오르는 중 (넘은 지 2일째) — 사도 되지만 골라서",
+  "finraKo": "🟢 빚내서 산 주식(마진부채)이 1년 전보다 +12.1% — 정상 범위",
+  "finraLevel": "normal"
+ },
+ "nDeep": null
+}

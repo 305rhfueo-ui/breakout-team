@@ -3747,14 +3747,14 @@ window.TEAM5_DATA = {
       ],
       "report": {
         "status": "done",
-        "researchedOn": "2026-12-26",
-        "carried": true,
-        "headline": "정제마진이 크게 오르며 정유사의 높은 수익성이 이어지고 있다.",
-        "summary": "러시아 정제설비 타격과 중동 해상 물류 차질로 연료 공급이 빠듯해졌고, 정제마진이 급등했습니다. 증권사는 베네수엘라산 원유 처리 경쟁력과 설비 효과로 발레로 에너지 등이 4분기에도 높은 수익성을 유지할 것으로 판단했습니다. 다만 11월 말부터 일부 마진이 좁아지기 시작해, 마진 유지 여부가 강세의 관건입니다.",
+        "researchedOn": "2026-12-30",
+        "carried": false,
+        "headline": "정제마진(원유를 연료로 바꿔 남기는 이익)이 크게 벌어져 정유사 이익이 급증했고, 최근 마진이 줄기 시작했지만 업종은 여전히 상위권이다.",
+        "summary": "정유 업종은 제품 수요에 비해 정제 능력이 부족해 정제마진이 크게 벌어지며 강세를 보였다. 발레로는 3분기 정유 부문 마진이 배럴당 39.2달러로 올라 조정 주당순이익이 2분기 연속 사상 최대였다. 다만 11월 하순부터 마진 축소로 정유주가 조정받았고 업종 순위도 25거래일 전보다 4계단 내렸다. 마진이 다시 벌어지는지, 고유가로 디젤·항공유 수요가 식는지가 강세 지속의 관건이다.",
         "whyLeading": [
           {
             "id": "w1",
-            "statement": "우크라이나 드론 공격으로 러시아 특수 정제설비가 멈추고, 중동 해상 길목 때문에 원유 공급이 묶였습니다. 이것이 정제마진 급등의 배경입니다.",
+            "statement": "정유사는 원유 가격이 아니라 원유를 연료로 바꿔 남기는 마진(정제마진)으로 돈을 벌며, 정제 능력과 제품 수요의 불균형이 큰 이익 기회가 됐다.",
             "evidence_level": "sourced",
             "sources": [
               {
@@ -3762,7 +3762,7 @@ window.TEAM5_DATA = {
                 "publisher": "CNBC",
                 "url": "https://www.cnbc.com/2026/09/14/whats-next-for-oil-refiners-after-an-unprecedented-run-to-all-time-highs.html",
                 "date": "2026-09-14",
-                "quote": "Ukrainian drone strikes have disabled specialized Russian processing units, while maritime chokepoints in the Middle East have left crucial crude supplies stranded.",
+                "quote": "The disconnect between refining capacity and product fuel demand has handed refiners an extraordinarily lucrative opportunity.",
                 "verified": "ok",
                 "httpStatus": 200
               }
@@ -3770,15 +3770,31 @@ window.TEAM5_DATA = {
           },
           {
             "id": "w2",
-            "statement": "신한투자증권은 제품 재고가 낮고 공급 정상화가 늦어 정유 수급이 3분기에도 빠듯했다고 봤습니다. 신규 증설이 제한적이라 마진 하단이 지지될 것으로 전망했습니다.",
+            "statement": "신한투자증권은 중동·러시아 제품 공급 정상화 지연과 낮은 재고로 정유 수급이 빠듯하고, 제한적인 신규 증설과 재고 재축적 수요가 정제마진 하단을 받칠 것으로 봤다.",
             "evidence_level": "sourced",
             "sources": [
               {
                 "title": "[발레로 에너지 (NYS:VLO)] 한 단계 높아진 정제마진",
                 "publisher": "신한투자증권(연합인포맥스)",
-                "url": "https://rreport.einfomax.co.kr/report/eqmgmxlmmzkzimigcgxeggx.pdf",
+                "url": "https://rreport.einfomax.co.kr/report/eqmgmxlmmzkzimigcgxegic.pdf",
                 "date": "2026-10-26",
                 "quote": "중동·러시아의 제품 공급 정상화 지연과 낮은 제품 재고로 글로벌 정유 산 업의 타이트한 수급은 3분기에도 재확인. 수요 둔화 우려에도 제한적인 신 규 증설과 재고 재축적 수요가 정제마진 하단을 지지할 전망",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "w3",
+            "statement": "3분기 발레로의 정유 부문 영업이익이 크게 늘고 정제마진이 배럴당 39.2달러로 올라 실적이 급증했다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "[발레로 에너지 (NYS:VLO)] 한 단계 높아진 정제마진",
+                "publisher": "신한투자증권(연합인포맥스)",
+                "url": "https://rreport.einfomax.co.kr/report/eqmgmxlmmzkzimigcgxegic.pdf",
+                "date": "2026-10-26",
+                "quote": "정유 사업 정제마진은 39.2달러/배럴(+66%)로 상 승.",
                 "verified": "ok",
                 "httpStatus": 200
               }
@@ -3788,34 +3804,100 @@ window.TEAM5_DATA = {
         "leaders": [
           {
             "ticker": "VLO",
-            "role": "정제마진 급등의 직접 수혜를 실적으로 보여 준 미국 대형 독립 정유사",
+            "role": "복잡한 정제설비로 디젤 수율을 조절하는 업종 대표 정유사",
             "why": [
               {
-                "id": "l1b",
-                "statement": "증권사는 베네수엘라산 처리 사상 최대 등 중질유 경쟁력과 설비 효과로 4분기에도 높은 수익성이 이어질 것으로 판단했습니다.",
+                "id": "l1a",
+                "statement": "발레로는 3분기 조정 주당순이익 23.96달러로 2분기 연속 사상 최대를 냈고 시장 기대치를 웃돌았다.",
                 "evidence_level": "sourced",
                 "sources": [
                   {
                     "title": "[발레로 에너지 (NYS:VLO)] 한 단계 높아진 정제마진",
                     "publisher": "신한투자증권(연합인포맥스)",
-                    "url": "https://rreport.einfomax.co.kr/report/eqmgmxlmmzkzimigcgxeggx.pdf",
+                    "url": "https://rreport.einfomax.co.kr/report/eqmgmxlmmzkzimigcgxegic.pdf",
                     "date": "2026-10-26",
-                    "quote": "4분기에도 높은 가동 수준과 베네수엘라산 처리 사상 최대 등 중질유 경쟁력과 St. Charles FCC 효과로 높은 수익성 지속될 것으로 판단",
+                    "quote": "조정 EPS(주당순이익)는 23.96달러(+91%)로 2분기 연속 사상 최대를 경신하며 시장 기대치 상회.",
+                    "verified": "ok",
+                    "httpStatus": 200
+                  }
+                ]
+              },
+              {
+                "id": "l1b",
+                "statement": "CNBC는 발레로가 필요할 때 디젤 생산을 극대화하도록 조정할 수 있는 복잡한 정유설비를 갖췄다고 평가했다.",
+                "evidence_level": "sourced",
+                "sources": [
+                  {
+                    "title": "What's next for oil refiners after an unprecedented run to all-time highs",
+                    "publisher": "CNBC",
+                    "url": "https://www.cnbc.com/2026/09/14/whats-next-for-oil-refiners-after-an-unprecedented-run-to-all-time-highs.html",
+                    "date": "2026-09-14",
+                    "quote": "Valero Energy possesses advanced, complex refineries capable of dynamically adjusting output to maximize diesel when desired.",
                     "verified": "ok",
                     "httpStatus": 200
                   }
                 ]
               }
             ],
-            "rnk6": 5.64,
-            "rnk1": 12.04,
+            "rnk6": 6.9,
+            "rnk1": 8.43,
             "name": "발레로 에너지"
+          },
+          {
+            "ticker": "MPC",
+            "role": "설비 가동률과 자회사 MPLX 지분이 강점인 대형 정유사",
+            "why": [
+              {
+                "id": "l2a",
+                "statement": "CNBC는 마라톤 페트롤리엄이 최대 가동률과 중류부문 자회사 MPLX 지분 64%의 재무 완충력을 함께 갖췄다고 짚었다.",
+                "evidence_level": "sourced",
+                "sources": [
+                  {
+                    "title": "What's next for oil refiners after an unprecedented run to all-time highs",
+                    "publisher": "CNBC",
+                    "url": "https://www.cnbc.com/2026/09/14/whats-next-for-oil-refiners-after-an-unprecedented-run-to-all-time-highs.html",
+                    "date": "2026-09-14",
+                    "quote": "Marathon Petroleum combines maximum asset utilization with the financial cushion of a 64% ownership stake in its midstream master limited partnership, MPLX.",
+                    "verified": "ok",
+                    "httpStatus": 200
+                  }
+                ]
+              }
+            ],
+            "rnk6": 7.26,
+            "rnk1": 38.1,
+            "name": "매러선 페트롤리엄"
+          },
+          {
+            "ticker": "PSX",
+            "role": "화학·마케팅·중류 물류까지 갖춘 사업 다각화 정유사",
+            "why": [
+              {
+                "id": "l3a",
+                "statement": "CNBC는 필립스 66이 화학, 마케팅, 중류 물류에 큰 사업 기반을 가졌다고 평가했다.",
+                "evidence_level": "sourced",
+                "sources": [
+                  {
+                    "title": "What's next for oil refiners after an unprecedented run to all-time highs",
+                    "publisher": "CNBC",
+                    "url": "https://www.cnbc.com/2026/09/14/whats-next-for-oil-refiners-after-an-unprecedented-run-to-all-time-highs.html",
+                    "date": "2026-09-14",
+                    "quote": "Phillips 66 possesses a large footprint in chemicals, marketing and midstream logistics.",
+                    "verified": "ok",
+                    "httpStatus": 200
+                  }
+                ]
+              }
+            ],
+            "rnk6": 5.18,
+            "rnk1": 16.01,
+            "name": "필립스 66"
           }
         ],
         "risks": [
           {
             "id": "r1",
-            "statement": "11월 말 CNBC는 그동안 급등한 정제마진이 최근 좁아지기 시작했다고 전했습니다. 마진이 계속 줄면 실적 기대가 꺾일 수 있습니다.",
+            "statement": "11월 하순 들어 정제마진이 좁혀지기 시작했고, 이것이 정유주 매도로 이어졌다.",
             "evidence_level": "sourced",
             "sources": [
               {
@@ -3823,7 +3905,7 @@ window.TEAM5_DATA = {
                 "publisher": "CNBC",
                 "url": "https://www.cnbc.com/2026/11/23/refinery-stocks-crack-spreads.html",
                 "date": "2026-11-23",
-                "quote": "in the last week or so, however, something big has changed: many of those spreads have started to tighten.",
+                "quote": "This seismic drop in spreads is causing a selloff in the aforementioned refinery companies.",
                 "verified": "ok",
                 "httpStatus": 200
               }
@@ -3831,28 +3913,26 @@ window.TEAM5_DATA = {
           },
           {
             "id": "r2",
-            "statement": "신한투자증권은 수요 둔화 우려가 있다고 짚었습니다. 수요가 꺾이면 마진 지지 논리가 약해질 수 있습니다.",
+            "statement": "디젤·항공유 가격이 오래 높으면 운송·항공 수요가 줄어 기록적 정제마진이 스스로 되돌려질 수 있다.",
             "evidence_level": "sourced",
             "sources": [
               {
-                "title": "[발레로 에너지 (NYS:VLO)] 한 단계 높아진 정제마진",
-                "publisher": "신한투자증권(연합인포맥스)",
-                "url": "https://rreport.einfomax.co.kr/report/eqmgmxlmmzkzimigcgxeggx.pdf",
-                "date": "2026-10-26",
-                "quote": "수요 둔화 우려에도 제한적인 신 규 증설과 재고 재축적 수요가 정제마진 하단을 지지할 전망",
+                "title": "What's next for oil refiners after an unprecedented run to all-time highs",
+                "publisher": "CNBC",
+                "url": "https://www.cnbc.com/2026/09/14/whats-next-for-oil-refiners-after-an-unprecedented-run-to-all-time-highs.html",
+                "date": "2026-09-14",
+                "quote": "When diesel and jet fuel prices remain elevated for too long, commercial trucking, industrial shipping, and aviation sectors begin to scale back, cooling demand.",
                 "verified": "ok",
                 "httpStatus": 200
               }
             ]
           }
         ],
-        "sourceGap": "증권사 리포트는 발레로 에너지 1건뿐이고, 필립스 66·매러선 등 다른 종목은 본문 근거가 부족해 주도주에서 제외했다.",
+        "sourceGap": "증권사 리포트는 발레로 1건뿐이며 나머지 종목은 CNBC 기사 중심이다. 11월 이후 마진 흐름을 보여 주는 최신 리포트는 없다.",
         "factcheck": {
-          "verdict": "partial",
-          "removed": [
-            "l1a"
-          ],
-          "reason": "l1a 클레임에서 정유 사업 정제마진 $39.2/배럴 수치가 제공된 신한투자증권 보고서 인용문에 나타나지 않음. EPS 부분($23.96, 2분기 연속 사상 최대)은 인용문에 있으나, 마진 수치는 검증 불가. 의심스러우면 제거 원칙에 따라 전체 클레임 제거."
+          "verdict": "pass",
+          "removed": [],
+          "reason": "모든 claim의 주요 숫자(39.2달러/배럴, 23.96달러 EPS, 64% MPLX 지분, 2분기 연속 사상 최대)와 날짜(2026-10-26, 2026-11-23, 2026-09-14)가 출처에 명시됨. 모든 출처가 6개월 이내. 주도주 근거 3건(VLO l1a/l1b, MPC l2a, PSX l3a) 모두 해당 회사를 직접 다루며, 회사의 실제 경쟁력·실적 근거임. 정제마진 축소 위험도 최근(11-23) 출처로 근거 있음."
         },
         "evidenceCount": 32
       }

@@ -1,0 +1,514 @@
+{
+ "ticker": "WHLRL",
+ "date": "2026-12-30",
+ "session": "2026-12-29",
+ "source": "list",
+ "plan": {
+  "ticker": "WHLRL",
+  "name": "Wheeler Real Estate Investment Trust, Inc.",
+  "sector": "N/A",
+  "industry": "N/A",
+  "price": 139.99000549316406,
+  "grade": "—",
+  "state": "none",
+  "pivot": null,
+  "stop": null,
+  "distToPivotPct": null,
+  "distToPivotAdr": null,
+  "riskPerSharePct": null,
+  "adrPct": 6.77,
+  "extensionAdr": null,
+  "breakDate": null,
+  "metrics": null,
+  "reasons": null,
+  "earnings": null
+ },
+ "site": {
+  "rs": {
+   "m1": {
+    "v": 0.5091915513270333,
+    "pct": 99.6844003606853
+   },
+   "m3": {
+    "v": 0,
+    "pct": 30.973850315599638
+   },
+   "m6": {
+    "v": 0,
+    "pct": 39.49504057709648
+   }
+  },
+  "ret1m": 53.62,
+  "ret3m": null,
+  "ret6m": null,
+  "marketCap": "N/A",
+  "volx": 1.01,
+  "volSurgeWk": 1.67,
+  "high52": 90.32,
+  "newHigh52": false,
+  "adr": 6.77,
+  "div50": null,
+  "div200": null,
+  "targetStatus": false,
+  "saleCy": null,
+  "saleNy": null,
+  "epsCy": null,
+  "epsNy": null,
+  "cyTrend": null,
+  "nyTrend": null,
+  "est": {
+   "cyCur": null,
+   "cy30": null,
+   "nyCur": null,
+   "ny30": null
+  },
+  "fs": null,
+  "qualifiedBy": [],
+  "top2Since": {
+   "m1": "2026-12-29",
+   "m3": null,
+   "m6": null
+  },
+  "top2Streak": {
+   "m1": 1,
+   "m3": 0,
+   "m6": 0
+  }
+ },
+ "eye": null,
+ "detail": {
+  "fetchedAt": "2026-12-30",
+  "nameKo": null,
+  "nameEn": null,
+  "financials": {
+   "profitLabel": "영업이익",
+   "marginLabel": "영업이익률",
+   "unit": "USD",
+   "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001527541&type=10-Q",
+   "quarters": [
+    {
+     "periodEnd": "2026-09-30",
+     "derived": false,
+     "revenue": 422000,
+     "profit": 7929000,
+     "netIncome": -6975000,
+     "margin": 1878.9,
+     "yoy": {
+      "revenue": 267,
+      "profit": 44.3,
+      "netIncome": -160.5,
+      "priorEnd": "2025-09-30"
+     }
+    },
+    {
+     "periodEnd": "2026-06-30",
+     "derived": false,
+     "revenue": 452000,
+     "profit": 10508000,
+     "netIncome": 8639000,
+     "margin": 2324.8,
+     "yoy": {
+      "revenue": 1.6,
+      "profit": -29.7,
+      "netIncome": 453,
+      "priorEnd": "2025-06-30"
+     }
+    },
+    {
+     "periodEnd": "2026-03-31",
+     "derived": false,
+     "revenue": 129000,
+     "profit": 10187000,
+     "netIncome": -2397000,
+     "margin": 7896.9,
+     "yoy": {
+      "revenue": -25.4,
+      "profit": -16.1,
+      "netIncome": -570.9,
+      "priorEnd": "2025-03-31"
+     }
+    },
+    {
+     "periodEnd": "2025-12-31",
+     "derived": true,
+     "revenue": 1018000,
+     "profit": 10633000,
+     "netIncome": -9574163,
+     "margin": 1044.5,
+     "yoy": {
+      "revenue": -8.3,
+      "profit": 129.3,
+      "netIncome": -120.3,
+      "priorEnd": "2024-12-31"
+     }
+    }
+   ]
+  },
+  "news": {
+   "items": []
+  },
+  "filings": [
+   {
+    "form": "8-K",
+    "filingDate": "2026-12-23",
+    "itemsKo": [
+     "3.03",
+     "5.03",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000509/whlr-20261223.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-12-15",
+    "itemsKo": [
+     "중요 계약 체결",
+     "2.03",
+     "3.02"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000501/whlr-20261214.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-12-14",
+    "itemsKo": [
+     "3.02"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000493/whlr-20261208.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-12-08",
+    "itemsKo": [
+     "3.02",
+     "기타 중요사건"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000485/whlr-20261202.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-12-07",
+    "itemsKo": [
+     "주주총회 표결"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000477/whlr-20261204.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-11-24",
+    "itemsKo": [
+     "3.03",
+     "5.03",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000469/whlr-20261124.htm"
+   }
+  ],
+  "krReports": {
+   "total": 0,
+   "reports": []
+  }
+ },
+ "detailNote": null,
+ "reportPdfs": [],
+ "cnbc": [],
+ "kis": {
+  "ticker": "WHLRL",
+  "fetchedAt": "2026-12-30",
+  "source": "한국투자증권 Open API",
+  "per": 0,
+  "pbr": 0,
+  "eps": 0,
+  "bps": 0,
+  "shares": 1200000,
+  "marketCapM": 165,
+  "high52": 154.99,
+  "high52Date": "2026-12-10",
+  "low52": 79.08,
+  "low52Date": "2026-06-25",
+  "last": 137.67,
+  "prevClose": 139.6,
+  "nameKo": "휠러 리얼 에스테이트 인베스트 선순위채권(2023-12-31 7.000%)",
+  "nameEn": "WHEELER REAL ESTATE INVT TR INC 7.00% SENIOR NOTES 31/12/203",
+  "listedOn": "2021-08-16",
+  "exchange": "나스닥",
+  "listedShares": 1200000
+ },
+ "estimates": {
+  "ticker": "WHLRL",
+  "url": "https://finance.yahoo.com/quote/WHLRL/analysis/",
+  "fetchedAt": "2026-12-30",
+  "source": "Yahoo Finance",
+  "periods": [
+   {
+    "period": "0q",
+    "endDate": null,
+    "eps": null,
+    "epsLow": null,
+    "epsHigh": null,
+    "epsYearAgo": null,
+    "epsAnalysts": null,
+    "epsGrowth": null,
+    "epsCur": null,
+    "rev": 0,
+    "revAnalysts": 0,
+    "revYearAgo": null,
+    "revGrowth": null,
+    "revCur": null
+   },
+   {
+    "period": "+1q",
+    "endDate": null,
+    "eps": null,
+    "epsLow": null,
+    "epsHigh": null,
+    "epsYearAgo": null,
+    "epsAnalysts": null,
+    "epsGrowth": null,
+    "epsCur": null,
+    "rev": 0,
+    "revAnalysts": 0,
+    "revYearAgo": null,
+    "revGrowth": null,
+    "revCur": null
+   },
+   {
+    "period": "0y",
+    "endDate": null,
+    "eps": null,
+    "epsLow": null,
+    "epsHigh": null,
+    "epsYearAgo": null,
+    "epsAnalysts": null,
+    "epsGrowth": null,
+    "epsCur": null,
+    "rev": 0,
+    "revAnalysts": 0,
+    "revYearAgo": null,
+    "revGrowth": null,
+    "revCur": null
+   },
+   {
+    "period": "+1y",
+    "endDate": null,
+    "eps": null,
+    "epsLow": null,
+    "epsHigh": null,
+    "epsYearAgo": null,
+    "epsAnalysts": null,
+    "epsGrowth": null,
+    "epsCur": null,
+    "rev": 0,
+    "revAnalysts": 0,
+    "revYearAgo": null,
+    "revGrowth": null,
+    "revCur": null
+   }
+  ],
+  "changes": [
+   {
+    "period": "0q",
+    "endDate": null,
+    "cur": null,
+    "now": null,
+    "d7": null,
+    "d30": null,
+    "d90": null,
+    "ago90": null,
+    "up7": null,
+    "up30": null,
+    "down7": null,
+    "down30": null
+   },
+   {
+    "period": "+1q",
+    "endDate": null,
+    "cur": null,
+    "now": null,
+    "d7": null,
+    "d30": null,
+    "d90": null,
+    "ago90": null,
+    "up7": null,
+    "up30": null,
+    "down7": null,
+    "down30": null
+   },
+   {
+    "period": "0y",
+    "endDate": null,
+    "cur": null,
+    "now": null,
+    "d7": null,
+    "d30": null,
+    "d90": null,
+    "ago90": null,
+    "up7": null,
+    "up30": null,
+    "down7": null,
+    "down30": null
+   },
+   {
+    "period": "+1y",
+    "endDate": null,
+    "cur": null,
+    "now": null,
+    "d7": null,
+    "d30": null,
+    "d90": null,
+    "ago90": null,
+    "up7": null,
+    "up30": null,
+    "down7": null,
+    "down30": null
+   }
+  ],
+  "surprises": [],
+  "beats": 0,
+  "ratings": {
+   "upgrades": 0,
+   "downgrades": 0,
+   "initiations": 0,
+   "ptRaised": 0,
+   "ptLowered": 0,
+   "total": 0,
+   "recent": []
+  },
+  "nextEarnings": null
+ },
+ "chart": {
+  "lastBar": "2026-12-29",
+  "numbers": {
+   "price": 139.99,
+   "ma20": 125.32,
+   "ma50": null,
+   "ma150": null,
+   "distMA50": null,
+   "periodHigh": 154.99,
+   "pullbackFromHigh": -9.68,
+   "volRatio20": 0.94,
+   "dryUpRatio": 0.64
+  },
+  "last10": [
+   {
+    "d": "2026-12-15",
+    "o": 144.99,
+    "h": 144.99,
+    "l": 144,
+    "c": 144.42,
+    "v": 721,
+    "clsPos": 42,
+    "gapPct": -3.01
+   },
+   {
+    "d": "2026-12-16",
+    "o": 144.99,
+    "h": 145,
+    "l": 144.42,
+    "c": 144.42,
+    "v": 712,
+    "clsPos": 0,
+    "gapPct": 0.39
+   },
+   {
+    "d": "2026-12-17",
+    "o": 139.49,
+    "h": 146.99,
+    "l": 136.95,
+    "c": 146.99,
+    "v": 1606,
+    "clsPos": 100,
+    "gapPct": -3.41
+   },
+   {
+    "d": "2026-12-18",
+    "o": 139.5,
+    "h": 146,
+    "l": 137.44,
+    "c": 146,
+    "v": 929,
+    "clsPos": 100,
+    "gapPct": -5.1
+   },
+   {
+    "d": "2026-12-21",
+    "o": 142.99,
+    "h": 143.99,
+    "l": 140.93,
+    "c": 143.99,
+    "v": 852,
+    "clsPos": 100,
+    "gapPct": -2.06
+   },
+   {
+    "d": "2026-12-22",
+    "o": 138.99,
+    "h": 142.99,
+    "l": 134.46,
+    "c": 142.99,
+    "v": 820,
+    "clsPos": 100,
+    "gapPct": -3.47
+   },
+   {
+    "d": "2026-12-23",
+    "o": 138.9,
+    "h": 143.99,
+    "l": 136.26,
+    "c": 143.99,
+    "v": 915,
+    "clsPos": 100,
+    "gapPct": -2.86
+   },
+   {
+    "d": "2026-12-24",
+    "o": 137.49,
+    "h": 137.49,
+    "l": 133.97,
+    "c": 133.97,
+    "v": 722,
+    "clsPos": 0,
+    "gapPct": -4.51
+   },
+   {
+    "d": "2026-12-28",
+    "o": 131.49,
+    "h": 139.6,
+    "l": 129.19,
+    "c": 139.6,
+    "v": 1203,
+    "clsPos": 100,
+    "gapPct": -1.85
+   },
+   {
+    "d": "2026-12-29",
+    "o": 136.9,
+    "h": 139.99,
+    "l": 136.9,
+    "c": 139.99,
+    "v": 1505,
+    "clsPos": 100,
+    "gapPct": -1.93
+   }
+  ],
+  "png3m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/WHLRL-3m.png",
+  "png6m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/WHLRL-6m.png"
+ },
+ "market": {
+  "verdict": "green",
+  "ko": "🟢 10일선이 20일선 위, 둘 다 오르는 중 (넘은 지 2일째) — 사도 되지만 골라서",
+  "finraKo": "🟢 빚내서 산 주식(마진부채)이 1년 전보다 +12.1% — 정상 범위",
+  "finraLevel": "normal"
+ },
+ "nDeep": {
+  "nVerdict": "미충족",
+  "headline": "새로 생긴 것이 없다 — 기존 점포 재임대와 점포 매각·부채 축소가 전부",
+  "researchedOn": "2026-12-11"
+ }
+}

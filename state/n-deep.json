@@ -185385,7 +185385,1067 @@
         "epsCy": 38.06,
         "epsNy": 5.64
       }
+    },
+    "INSW": {
+      "ticker": "INSW",
+      "headline": "호르무즈 해협 봉쇄가 만든 운임 급등이 사상 최대 이익을 끌고 있다 — 지속성은 회사도 부정",
+      "nVerdict": "충족",
+      "drivers": [
+        {
+          "what": "중동 전쟁과 호르무즈 해협 통항 차질로 원유·석유제품 운송 항로가 바뀌고 현물 운임이 역사적 고점까지 오른 업계 조건 변화",
+          "kind": "industry",
+          "stage": "이익 기여 중",
+          "since": "2026-02",
+          "basis": [
+            {
+              "id": "d1-b1",
+              "statement": "회사는 2026년 2월 말 중동 전쟁과 홍해·아덴만·아라비아만·호르무즈 해협에서의 선박 나포·공격이 공급 차질과 항로 변화, 현물 용선료의 큰 변동을 불러왔다고 공시에 직접 적었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "10-Q 경영진 설명 (2026-11-05)",
+                  "publisher": "인터내셔널 시웨이스 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1679049/000110465926123078/insw-20260930x10q.htm",
+                  "date": "2026-11-05",
+                  "quote": "The outbreak of war in the Middle East between Iran and the U.S. and Israel in late February 2026, and the seizures and attacks on vessels travelling through the Red Sea, the Gulf of Aden, the Arabian Gulf, and the Strait of Hormuz, have caused supply disruptions and changes in trading patterns in the oil and gas markets and significant volatility in energy prices and spot charter hire rates.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1-b2",
+              "statement": "3분기에도 탱커 운임은 2분기의 강세 흐름을 전 선종에서 이어갔다고 회사가 적었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "10-Q 경영진 설명 (2026-11-05)",
+                  "publisher": "인터내셔널 시웨이스 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1679049/000110465926123078/insw-20260930x10q.htm",
+                  "date": "2026-11-05",
+                  "quote": "Tanker rates continued the strong trend from the second quarter across the board. When and as conditions normalize, while it is unlikely these rates are sustainable, we would expect tanker markets to benefit from the rebalancing of trade flows and the replenishment of inventories.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "revenueImpact": [
+            {
+              "id": "d1-r1",
+              "statement": "3분기 매출은 4.83억 달러로 1년 전 같은 분기 1.96억 달러에서 두 배 넘게 늘었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "3분기 실적 보도자료 (2026-11-05)",
+                  "publisher": "인터내셔널 시웨이스 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1679049/000110465926123058/tm2629068d1_ex99-1.htm",
+                  "date": "2026-11-05",
+                  "quote": "Shipping revenues for the third quarter were $483 million, compared to $196 million for the third quarter of 2025. Consolidated TCE revenues (1) for the third quarter were $443 million, compared to $192 million for the third quarter of 2025.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1-r2",
+              "statement": "원유 탱커 부문의 3분기 TCE 매출(운송 매출에서 항해비용을 뺀 회사 기준 매출)은 1년 전보다 245% 늘었고, 회사는 증가분이 사실상 전부 운임 상승에서 왔다고 설명한다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "10-Q 경영진 설명 (2026-11-05)",
+                  "publisher": "인터내셔널 시웨이스 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1679049/000110465926123078/insw-20260930x10q.htm",
+                  "date": "2026-11-05",
+                  "quote": "During the third quarter of 2026, TCE revenues for the Crude Tankers segment increased by $228.2 million, or 245%, to $321.1 million from $93.0 million in the third quarter of 2025. Such increase principally resulted from an aggregate rates-based increase in the VLCC, Suezmax and Aframax sectors of $228.1 million which reflected the very strong rate environment during the current quarter as described in the “Operations and Oil Tanker Markets” section above, as well as significantly higher profit-sharing results recognized under the VLCC time charters.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "profitImpact": [
+            {
+              "id": "d1-p1",
+              "statement": "3분기 순이익은 3.44억 달러로 1년 전 0.71억 달러에서 늘었고, 회사는 그 원인을 선대 전체 현물 수익이 하루 평균 약 38,300달러 늘고 정기용선 이익배분이 약 7,500만 달러 늘었기 때문이라고 못 박았다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "3분기 실적 보도자료 (2026-11-05)",
+                  "publisher": "인터내셔널 시웨이스 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1679049/000110465926123058/tm2629068d1_ex99-1.htm",
+                  "date": "2026-11-05",
+                  "quote": "Net income for the third quarter of 2026 was $344 million, or $6.90 per diluted share, compared to net income of $71 million, or $1.42 per diluted share, for the third quarter of 2025. The increase was primarily driven by higher TCE revenues (1) from spot earnings that increased an average of approximately $38,300 per day across the fleet and higher profit-sharing results on applicable time charters by approximately $75 million.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1-p2",
+              "statement": "일회성을 뺀 회사 기준 이익인 조정 순이익은 3분기 2.91억 달러, 조정 EBITDA(이자·세금·감가상각 전 이익)는 3.45억 달러였다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "3분기 실적 보도자료 (2026-11-05)",
+                  "publisher": "인터내셔널 시웨이스 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1679049/000110465926123058/tm2629068d1_ex99-1.htm",
+                  "date": "2026-11-05",
+                  "quote": "Near-record adjusted net income (1) of $291 million, or $5.84 per diluted share, and adjusted EBITDA (1) of $345 million.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "expectedGrowth": [
+            {
+              "id": "d1-e1",
+              "statement": "회사는 분기 실적 전망을 숫자로 주지 않고, 상황이 정상화되면 지금 운임이 유지되기는 어렵지만 교역 흐름 재편과 재고 재축적이 탱커 시장에 도움이 될 것으로 본다고만 적었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "10-Q 경영진 설명 (2026-11-05)",
+                  "publisher": "인터내셔널 시웨이스 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1679049/000110465926123078/insw-20260930x10q.htm",
+                  "date": "2026-11-05",
+                  "quote": "Tanker rates continued the strong trend from the second quarter across the board. When and as conditions normalize, while it is unlikely these rates are sustainable, we would expect tanker markets to benefit from the rebalancing of trade flows and the replenishment of inventories.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "counter": [
+            {
+              "id": "d1-c1",
+              "statement": "회사 스스로 운임이 지금의 역사적 고점 수준에 머물지는 않을 것이라고 공시에 적었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "10-Q 경영진 설명 (2026-11-05)",
+                  "publisher": "인터내셔널 시웨이스 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1679049/000110465926123078/insw-20260930x10q.htm",
+                  "date": "2026-11-05",
+                  "quote": "Also, while charter rates for crude tankers and product carriers have increased significantly and remain historically high following the extended disruption to shipping in the Middle East areas noted above, it is unlikely that the charter rates will remain at these historically high levels.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1-c2",
+              "statement": "공급 쪽에서는 탱커 발주잔량이 1년 새 8,100만 재화중량톤 늘었고, 그중 VLCC 증가분만 5,760만 재화중량톤이다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "10-Q 경영진 설명 (2026-11-05)",
+                  "publisher": "인터내셔널 시웨이스 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1679049/000110465926123078/insw-20260930x10q.htm",
+                  "date": "2026-11-05",
+                  "quote": "Year-over-year, the total tanker orderbook increased by 81.0 million dwt, with increases in VLCC, Suezmaxes, Aframaxes, LR1s and MRs of 57.6 million dwt, 12.3 million dwt, 7.3 million dwt, 0.1 million dwt and 3.7 million dwt, respectively.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1-c3",
+              "statement": "근거 없음(출처에 없는 숫자라 제거됨)",
+              "evidence_level": "no_source",
+              "sources": [
+                {
+                  "title": "10-Q 경영진 설명 (2026-11-05)",
+                  "publisher": "인터내셔널 시웨이스 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1679049/000110465926123078/insw-20260930x10q.htm",
+                  "date": "2026-11-05",
+                  "quote": "The International Energy Agency (“IEA”) estimates global oil consumption for the third quarter of 2026 at 102.4 million barrels per day (“b/d”), down 3.4% from the same quarter in 2025.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ],
+              "statementOriginal": "수요 쪽은 오히려 줄어, 3분기 세계 석유 소비는 하루 1억 240만 배럴로 1년 전보다 3.4% 감소했다.",
+              "stripped": true
+            }
+          ]
+        },
+        {
+          "what": "Tankers International 단독 인수와 신설 Suezmax 풀(TISL) — 다른 선주의 배를 대신 운용해 주고 수수료를 받는 새 매출원",
+          "kind": "service",
+          "stage": "매출 발생 중",
+          "since": "2026-01",
+          "basis": [
+            {
+              "id": "d3-b1",
+              "statement": "2026년 1월 27일 현대식 VLCC 선복의 상업 운용을 맡아 온 Tankers International 의 지분 전부를 사들였고, 이 회사가 Suezmax 급으로 운용을 넓히려 만든 새 풀이 3월부터 영업을 시작했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "2분기 실적 보도자료 (2026-08-10)",
+                  "publisher": "인터내셔널 시웨이스 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1679049/000110465926093033/tm2622617d1_ex99-1.htm",
+                  "date": "2026-08-10",
+                  "quote": "On January 27, 2026, the Company acquired sole ownership of Tankers International, a leading shipping pool founded in 2000, providing commercial management of modern VLCC tonnage. Tankers International has formed a new pool to expand its commercial management into the Suezmax class, which commenced operations in March.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "revenueImpact": [
+            {
+              "id": "d3-r1",
+              "statement": "VLCC·Suezmax 풀에 참여하는 선주들에게 상업 운용 서비스를 해 주고 받은 수수료가 3분기 220만 달러, 1~9월 660만 달러로 잡혔다 — 1년 전에는 없던 매출 항목이다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "10-Q 경영진 설명 (2026-11-05)",
+                  "publisher": "인터내셔널 시웨이스 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1679049/000110465926123078/insw-20260930x10q.htm",
+                  "date": "2026-11-05",
+                  "quote": "Other operating revenues totaling $2.2 million and $6.6 million during the three and nine months ended September 30, 2026, respectively, represent fees earned by the Company’s wholly owned subsidiaries – Tankers (UK) Agencies Limited (“TUKA”) and Tankers (UK) Suezmax Agencies Limited (“TUKSA”) for commercial management services rendered to vessel owners participating in the VLCC and Suezmax tanker pools operated by Tankers International Limited (“TIL”) and TISL, respectively.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "profitImpact": [
+            {
+              "id": "d3-p1",
+              "statement": "이 사업의 비용 310만 달러가 3분기 판매·관리비(SG&A) 증가의 첫째 이유였고, 회사는 그 비용이 풀에서 받는 운용 수수료로 사실상 회수된다고 설명한다 — 이익 기여는 거의 중립이다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "10-Q 경영진 설명 (2026-11-05)",
+                  "publisher": "인터내셔널 시웨이스 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1679049/000110465926123078/insw-20260930x10q.htm",
+                  "date": "2026-11-05",
+                  "quote": "The primary drivers for the quarter-over-quarter increase were (i) the consolidation of the operating expenses of TUKA and TUKSA aggregating $3.1 million, (ii) a $2.5 million increase in legal and consulting fees, (iii) a $1.5 million increase in compensation and benefits costs (excluding any amounts relating to TUKA and TUKSA employees), (iv) a $0.5 million increase in recurring operational costs associated with the Company’s subsidiaries being domiciled in Bermuda beginning in the fourth quarter of 2025, and (v) $0.2 million in post-acquisition costs incurred in connection with the integration of TUKA. The costs incurred by TUKA and TUKSA are substantially recovered by the Company through pool management fees charged to TIL and TISL, as discussed in the “Other Operating Revenues” section above.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "expectedGrowth": [],
+          "counter": [
+            {
+              "id": "d3-c1",
+              "statement": "새 Suezmax 풀을 연결 회계에 넣으면서 제3자 선박의 용선료 부담이 3분기에 1,410만 달러 늘어, 영업이익 증가분을 일부 깎아먹었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "10-Q 경영진 설명 (2026-11-05)",
+                  "publisher": "인터내셔널 시웨이스 (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1679049/000110465926123078/insw-20260930x10q.htm",
+                  "date": "2026-11-05",
+                  "quote": "During the third quarter of 2026, income from vessel operations increased by $272.6 million to $351.3 million from $78.7 million in the third quarter of 2025. Such increase resulted principally from significantly higher TCE revenues and $39.2 million in incremental gains on vessel sales recognized in the current quarter, partially offset by a $14.1 million increase in charter hire expense principally related to third party participant vessels in TISL, the Suezmax tankers pool formed in March 2026",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "growthLink": "코드 33을 보면 매출 증가율은 1년 전 대비 77.5% → 138.8% → 146%로 세 분기 연속 빨라졌고, 회사는 그 원인을 운임 한 가지로 설명한다 — 3분기 원유 탱커 부문 TCE 매출이 245% 늘었는데 증가분이 거의 전부 운임 상승분이라고 썼다. 반면 순이익률은 87.9% → 63.1% → 71.2%로 들쭉날쭉한데, 분기마다 섞이는 선박 매각 차익의 크기가 달라서다 — 3분기 영업이익 증가분에도 매각 차익 증가분 3,920만 달러가 들어 있다. 정리하면 매출 가속은 업계 조건 변화(운임)가 만들었고, 이익률 흐름은 자산 매각 타이밍이 흔들고 있다.",
+      "quality": {
+        "newProduct": [
+          {
+            "id": "q1-1",
+            "statement": "가장 중요한 새로움은 회사가 만든 제품이 아니라 업계 조건 변화다 — 중동 전쟁과 호르무즈 해협 통항 차질이 항로를 바꾸고 현물 운임을 밀어 올렸다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "10-Q 경영진 설명 (2026-11-05)",
+                "publisher": "인터내셔널 시웨이스 (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1679049/000110465926123078/insw-20260930x10q.htm",
+                "date": "2026-11-05",
+                "quote": "The outbreak of war in the Middle East between Iran and the U.S. and Israel in late February 2026, and the seizures and attacks on vessels travelling through the Red Sea, the Gulf of Aden, the Arabian Gulf, and the Strait of Hormuz, have caused supply disruptions and changes in trading patterns in the oil and gas markets and significant volatility in energy prices and spot charter hire rates.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "q1-2",
+            "statement": "근거 없음(출처에 없는 숫자라 제거됨)",
+            "evidence_level": "no_source",
+            "sources": [
+              {
+                "title": "3분기 실적 보도자료 (2026-11-05)",
+                "publisher": "인터내셔널 시웨이스 (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1679049/000110465926123058/tm2629068d1_ex99-1.htm",
+                "date": "2026-11-05",
+                "quote": "During the third quarter, the Company took delivery of Seaways Magellan and Seaways Delgada , completing its six-vessel LR1 newbuilding program at an aggregate contract price of approximately $359 million.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ],
+            "statementOriginal": "회사가 직접 만든 새로움은 이중연료 대응 신조선으로의 선대 교체인데, 3분기에 LR1 6척 프로그램을 마쳤다.",
+            "stripped": true
+          }
+        ],
+        "marketShare": [
+          {
+            "id": "q2-1",
+            "statement": "점유율 수치는 공시에 없고, 9월 말 선대가 69척(보유 62척·용선 7척)이라는 규모만 밝힌다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "3분기 실적 보도자료 (2026-11-05)",
+                "publisher": "인터내셔널 시웨이스 (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1679049/000110465926123058/tm2629068d1_ex99-1.htm",
+                "date": "2026-11-05",
+                "quote": "As of September 30, 2026 INSW s fleet totaled 69 vessels, of which 62 were owned and 7 were chartered in.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "q2-2",
+            "statement": "사업 구성은 원유 쪽으로 더 쏠려, 3분기 TCE 매출의 73%가 원유 탱커 부문에서 나왔다(1년 전 48%).",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "10-Q 경영진 설명 (2026-11-05)",
+                "publisher": "인터내셔널 시웨이스 (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1679049/000110465926123078/insw-20260930x10q.htm",
+                "date": "2026-11-05",
+                "quote": "For the three and nine months ended September 30, 2026 we derived 73% and 64%, respectively, of our time charter equivalent (“TCE”) revenues from our Crude Tankers segment compared with 48% and 49% for the three and nine months ended September 30, 2025, respectively.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "marketStructure": [
+          {
+            "id": "q3-1",
+            "statement": "소수 기업이 지배하는 구조가 아니다 — 회사는 운임이 유가와 수요, 운송 거리, 그때 쓸 수 있는 배의 수 같은 시장의 힘으로 정해진다고 설명한다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "10-Q 경영진 설명 (2026-11-05)",
+                "publisher": "인터내셔널 시웨이스 (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1679049/000110465926123078/insw-20260930x10q.htm",
+                "date": "2026-11-05",
+                "quote": "Rates for the transportation of crude oil and refined petroleum products from which the Company earns a substantial majority of its revenues are determined by market forces such as the supply and demand for oil, the distance that cargoes must be transported, and the",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "q3-2",
+            "statement": "회사는 자기 산업이 매우 주기적이고 수요가 따라오지 않는 선복 증가가 위험이라고 위험 요인 맨 앞에 적었다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "10-Q 경영진 설명 (2026-11-05)",
+                "publisher": "인터내셔널 시웨이스 (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1679049/000110465926123078/insw-20260930x10q.htm",
+                "date": "2026-11-05",
+                "quote": "● | the highly cyclical nature of INSW’s industry; | ",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "salesMargin": [
+          {
+            "id": "q4-1",
+            "statement": "현물과 장기 용선의 비중 조절이 매출 전략의 핵심이고, 3분기 TCE 매출의 약 75%가 현물에서 나왔다(1년 전 81%).",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "10-Q 경영진 설명 (2026-11-05)",
+                "publisher": "인터내셔널 시웨이스 (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1679049/000110465926123078/insw-20260930x10q.htm",
+                "date": "2026-11-05",
+                "quote": "We derived approximately 75% and 79% of our total TCE revenues in the spot market for the three and nine months ended September 30, 2026, respectively, compared with 81% for both the three and nine months ended September 30, 2025.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "q4-2",
+            "statement": "운임이 높은 동안 장기 계약을 늘려, 3분기에 평균 3년짜리 정기용선 두 건을 새로 맺었다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "3분기 실적 보도자료 (2026-11-05)",
+                "publisher": "인터내셔널 시웨이스 (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1679049/000110465926123058/tm2629068d1_ex99-1.htm",
+                "date": "2026-11-05",
+                "quote": "During the third quarter, the Company entered into two time charter agreements with an average duration of three years.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "costProductivity": [
+          {
+            "id": "q5-1",
+            "statement": "경영진은 재무구조를 다지고 현금 손익분기 수준을 낮추며 상업 운용 조직을 넓혀 왔다고 설명한다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "2분기 실적 보도자료 (2026-08-10)",
+                "publisher": "인터내셔널 시웨이스 (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1679049/000110465926093033/tm2622617d1_ex99-1.htm",
+                "date": "2026-08-10",
+                "quote": "We've positioned Seaways to maximize cash generation across market cycles by strengthening our balance sheet, lowering our cash break-even levels, maintaining a balanced fleet across crude and product tankers, and expanding our commercial platform.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "q5-2",
+            "statement": "노후선 매각으로 1~9월 선박 운영비가 1,350만 달러 줄었다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "10-Q 경영진 설명 (2026-11-05)",
+                "publisher": "인터내셔널 시웨이스 (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1679049/000110465926123078/insw-20260930x10q.htm",
+                "date": "2026-11-05",
+                "quote": "Vessel expenses decreased by $13.5 million to $98.5 million in the first nine months of 2026 from $112.0 million in the first nine months of 2025. Such decrease was principally attributable to the net sales in our MR fleet referenced above, partially offset by the net additions in the LR1 fleet.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ]
+      },
+      "narrative": "지금 이익을 끌고 있는 새로운 것은 회사가 만든 제품이 아니라 업계 조건의 변화다. 2026년 2월 말 중동에서 전쟁이 터지고 홍해·아덴만·아라비아만·호르무즈 해협을 지나는 선박이 나포·공격당하면서 원유와 석유제품의 운송 항로가 바뀌었고, 현물 운임이 역사적 고점까지 올랐다. 그 결과 3분기 매출은 4.83억 달러로 1년 전 1.96억 달러의 두 배를 넘었고, 순이익은 3.44억 달러로 1년 전 0.71억 달러에서 뛰었다. 회사는 이익이 늘어난 이유를 선대 전체 현물 수익이 하루 평균 약 38,300달러 늘고 정기용선의 이익배분이 약 7,500만 달러 늘었기 때문이라고 못 박았다. 원유 탱커 부문만 보면 TCE 매출이 245% 늘었는데, 증가분은 사실상 전부 운임 상승분이다. 두 번째 동력은 선대 교체다 — 한국에서 지은 이중연료 대응 LR1 6척을 2025년 9월부터 2026년 9월까지 받았고, 그 덕에 3분기 LR1 부문에서 운항일수 효과로 860만 달러가 더 들어왔다. 11월에는 신조 VLCC 4척을 보유한 Bruton Limited 를 주식 약 300만 주와 현금으로 인수했는데, 이미 떠 있는 1척은 2027년 4월까지 하루 95,000달러, 11월 인도분은 12개월간 하루 107,000달러로 계약돼 있다. 세 번째는 Tankers International 단독 인수로 생긴 풀 상업 운용 수수료라는 새 매출인데, 3분기 220만 달러로 아직 작고 관련 비용이 수수료로 거의 상쇄된다. 기대 성장률은 회사가 숫자로 주지 않았고, 대신 운임이 지금의 역사적 고점에 머물지는 않을 것이라고 공시에 그대로 적었다. 꺾을 수 있는 것도 같은 문서에 있다 — 탱커 발주잔량이 1년 새 8,100만 재화중량톤 늘었고, 3분기 세계 석유 소비는 1년 전보다 3.4% 줄었다.",
+      "watch": [
+        "4분기와 2027년 1분기 현물 운임이 3분기 수준에서 얼마나 내려오는지 — 회사 스스로 지금 수준이 유지되기 어렵다고 적었으므로, 운임이 꺾이면 매출 가속도 함께 멈춘다",
+        "Bruton 의 VLCC 인도(2026년 11월, 2027년 8~10월)가 일정대로 되는지, 하루 95,000달러·107,000달러 계약이 끝난 뒤 어떤 요율로 재계약되는지",
+        "선박 매각 차익을 뺀 조정 순이익(3분기 2.91억 달러)이 계속 늘어나는지 — 매각 차익 없이도 이익이 남는지가 질의 시험대다",
+        "호르무즈 해협 통항이 정상화될 때 중국 원유 수입이 회복되는지 — 1~9월 평균이 1년 전보다 15.3% 줄어 있어, 회복되면 물동량이, 안 되면 운임이 받쳐 준다"
+      ],
+      "sourceGap": "실적 발표 콜 원고와 국내 증권사 리포트를 받지 못했고, 회사가 분기·연간 실적 가이던스를 내놓지 않아 제3자 전망은 원문으로 확인하지 못했다",
+      "factcheck": {
+        "verdict": "pass",
+        "removed": [],
+        "reasons": []
+      },
+      "status": "done",
+      "v": 2,
+      "researchedOn": "2026-12-30",
+      "asOf": "2026-11-05",
+      "why": "신규",
+      "docs": [
+        {
+          "label": "실적 보도자료 (2026-11-05)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1679049/000110465926123058/tm2629068d1_ex99-1.htm",
+          "filingDate": "2026-11-05"
+        },
+        {
+          "label": "실적 보도자료 (2026-08-10)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1679049/000110465926093033/tm2622617d1_ex99-1.htm",
+          "filingDate": "2026-08-10"
+        },
+        {
+          "label": "10-Q 경영진 설명 (2026-11-05)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1679049/000110465926123078/insw-20260930x10q.htm",
+          "filingDate": "2026-11-05"
+        }
+      ],
+      "code33": {
+        "rows": [
+          {
+            "periodEnd": "2026-09-30",
+            "revenueYoy": 146,
+            "netIncomeYoy": 388,
+            "netMargin": 71.2
+          },
+          {
+            "periodEnd": "2026-06-30",
+            "revenueYoy": 138.8,
+            "netIncomeYoy": 378.4,
+            "netMargin": 63.1
+          },
+          {
+            "periodEnd": "2026-03-31",
+            "revenueYoy": 77.5,
+            "netIncomeYoy": 477.3,
+            "netMargin": 87.9
+          }
+        ],
+        "rising": {
+          "revenue": true,
+          "netIncome": false,
+          "netMargin": false
+        },
+        "all": false
+      },
+      "quarters": [
+        {
+          "periodEnd": "2026-09-30",
+          "revenue": 483202000,
+          "netIncome": 344238000,
+          "yoy": {
+            "revenue": 146,
+            "profit": 346.5,
+            "netIncome": 388,
+            "priorEnd": "2025-09-30"
+          }
+        },
+        {
+          "periodEnd": "2026-06-30",
+          "revenue": 467287000,
+          "netIncome": 294925000,
+          "yoy": {
+            "revenue": 138.8,
+            "profit": 334.4,
+            "netIncome": 378.4,
+            "priorEnd": "2025-06-30"
+          }
+        },
+        {
+          "periodEnd": "2026-03-31",
+          "revenue": 325476000,
+          "netIncome": 286143000,
+          "yoy": {
+            "revenue": 77.5,
+            "profit": 387.7,
+            "netIncome": 477.3,
+            "priorEnd": "2025-03-31"
+          }
+        },
+        {
+          "periodEnd": "2025-12-31",
+          "revenue": 267879000,
+          "netIncome": 127503000,
+          "yoy": {
+            "revenue": 37.6,
+            "profit": 206.7,
+            "netIncome": 256,
+            "priorEnd": "2024-12-31"
+          }
+        }
+      ],
+      "consensus": {
+        "saleCy": 151.29,
+        "saleNy": -27.8,
+        "epsCy": 409.24,
+        "epsNy": -58.48
+      }
+    },
+    "NMM": {
+      "ticker": "NMM",
+      "headline": "운임 급등이 이익을 3배로 만들었고, 50억 달러 장기용선 잔고가 뒤를 받친다",
+      "nVerdict": "충족",
+      "drivers": [
+        {
+          "what": "운임 급등 — 지정학 갈등으로 항로가 길어지면서 벌크·탱커 용선료(TCE, 선박 하루당 용선료 환산 단가)가 뛴 업계 조건 변화",
+          "kind": "industry",
+          "stage": "이익 기여 중",
+          "since": "2026",
+          "basis": [
+            {
+              "id": "d1b1",
+              "statement": "회사는 3분기 매출이 1년 전보다 24.5% 늘어 4.32억 달러가 된 주된 이유를 운임(TCE) 상승이라고 직접 밝혔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "Navios Partners 2026년 3분기 실적 보도자료 (2026-11-04)",
+                  "publisher": "Navios Maritime Partners L.P.",
+                  "url": "https://finviz.com/news/415286/navios-maritime-partners-lp-reports-financial-results-for-the-third-quarter-and-nine-months-ended-september-30-2026",
+                  "date": "2026-11-04",
+                  "quote": "Time charter and voyage revenues for the three month period ended September 30, 2026 increased by $85.1 million, or 24.5%, to $432.0 million, as compared to $346.9 million for the same period in 2025. The increase in revenue was mainly attributable to the increase in the Time Charter Equivalent (\"TCE\") rate.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1b2",
+              "statement": "선대 전체 평균 운임은 하루 30,371달러로 1년 전 24,167달러보다 25.7% 올랐다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "Navios Partners 2026년 3분기 6-K 경영진 설명",
+                  "publisher": "Navios Maritime Partners L.P. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/0001415921/000119312526467061/nmm_6-k_q3_2026.htm",
+                  "date": "2026-11-18",
+                  "quote": "The TCE rate increased by 25.7% to $30,371 per day, as compared to $24,167 per day for the same period in 2025.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1b3",
+              "statement": "업계에서는 중동 분쟁으로 배가 더 멀리 돌아가면서 톤마일(화물량×운항거리)이 늘어난 것을 운임 강세의 원인으로 본다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "Shipping stocks hit decade highs as Hormuz disruption grinds on",
+                  "publisher": "CNBC",
+                  "url": "https://www.cnbc.com/2026/09/03/shipping-hormuz-tankers-earnings-freight-rates-iran-trump-crude-china-stocks.html",
+                  "date": "2026-09-03",
+                  "quote": "Shipping now has to go further, and tonne-miles have increased",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "revenueImpact": [
+            {
+              "id": "d1r1",
+              "statement": "벌크선 운임은 하루 25,708달러로 1년 전 17,976달러에서, 탱커 운임은 36,183달러로 26,238달러에서 올랐다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "Navios Partners 2026년 3분기 실적 보도자료 (2026-11-04)",
+                  "publisher": "Navios Maritime Partners L.P.",
+                  "url": "https://finviz.com/news/415286/navios-maritime-partners-lp-reports-financial-results-for-the-third-quarter-and-nine-months-ended-september-30-2026",
+                  "date": "2026-11-04",
+                  "quote": "TCE rate Dry Bulk (per day) $25,708 $17,976 TCE rate Tankers (per day) $36,183 $26,238",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1r2",
+              "statement": "9개월 누계로도 운임은 하루 28,209달러로 1년 전 22,825달러보다 23.6% 올라, 한 분기만의 일이 아니다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "Navios Partners 2026년 3분기 6-K 경영진 설명",
+                  "publisher": "Navios Maritime Partners L.P. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/0001415921/000119312526467061/nmm_6-k_q3_2026.htm",
+                  "date": "2026-11-18",
+                  "quote": "The TCE rate increased by 23.6% to $28,209 per day, as compared to $22,825 per day for the same period in 2025.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "profitImpact": [
+            {
+              "id": "d1p1",
+              "statement": "근거 없음(출처에 없는 숫자라 제거됨)",
+              "evidence_level": "no_source",
+              "sources": [
+                {
+                  "title": "Navios Partners 2026년 3분기 6-K 경영진 설명",
+                  "publisher": "Navios Maritime Partners L.P. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/0001415921/000119312526467061/nmm_6-k_q3_2026.htm",
+                  "date": "2026-11-18",
+                  "quote": "Net income for the three month period ended September 30, 2026 amounted to $185.7 million as compared to $56.3 million for the same period in 2025.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ],
+              "statementOriginal": "3분기 순이익은 1.857억 달러로 1년 전 5,630만 달러의 3배가 넘는다.",
+              "stripped": true
+            },
+            {
+              "id": "d1p2",
+              "statement": "조정 EBITDA(감가상각·이자·세금 전 이익에서 일회성을 뺀 회사 기준 이익)는 7,800만 달러 늘어 2.72억 달러가 됐다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "Navios Partners 2026년 3분기 6-K 경영진 설명",
+                  "publisher": "Navios Maritime Partners L.P. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/0001415921/000119312526467061/nmm_6-k_q3_2026.htm",
+                  "date": "2026-11-18",
+                  "quote": "Adjusted EBITDA increased by $78.0 million to $272.0 million for the three month period ended September 30, 2026, as compared to $194.0 million",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "expectedGrowth": [
+            {
+              "id": "d1e1",
+              "statement": "회사는 2026년 4분기 가용 영업일의 80.2%, 2027년 전체의 56.5%를 이미 용선 계약으로 채웠다고 밝혔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "Navios Partners 2026년 3분기 실적 보도자료 (2026-11-04)",
+                  "publisher": "Navios Maritime Partners L.P.",
+                  "url": "https://finviz.com/news/415286/navios-maritime-partners-lp-reports-financial-results-for-the-third-quarter-and-nine-months-ended-september-30-2026",
+                  "date": "2026-11-04",
+                  "quote": "Navios Partners has fixed 80.2% and 56.5% of its available days for the fourth quarter of 2026 and for all of 2027, respectively.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1e2",
+              "statement": "회사 자신의 전망으로 계약된 매출은 2026년 4분기 3.493억 달러, 2027년 전체 9.689억 달러다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "Navios Partners 2026년 3분기 실적 보도자료 (2026-11-04)",
+                  "publisher": "Navios Maritime Partners L.P.",
+                  "url": "https://finviz.com/news/415286/navios-maritime-partners-lp-reports-financial-results-for-the-third-quarter-and-nine-months-ended-september-30-2026",
+                  "date": "2026-11-04",
+                  "quote": "Navios Partners expects contracted revenue of $349.3 million and $968.9 million for the fourth quarter of 2026 and for all of 2027, respectively.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "counter": [
+            {
+              "id": "d1c1",
+              "statement": "지금 운임의 상당 부분이 공포가 만든 웃돈이어서 호르무즈가 정상으로 보이는 순간 빠르게 꺼질 수 있다는 지적이 있다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "Shipping stocks hit decade highs as Hormuz disruption grinds on",
+                  "publisher": "CNBC",
+                  "url": "https://www.cnbc.com/2026/09/03/shipping-hormuz-tankers-earnings-freight-rates-iran-trump-crude-china-stocks.html",
+                  "date": "2026-09-03",
+                  "quote": "A meaningful chunk of this premium is just fear pricing, and it'll deflate fast the moment Hormuz looks normal again",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1c2",
+              "statement": "회사 스스로도 벌크·컨테이너·탱커 운임의 변동을 위험 요인으로 적어 뒀다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "Navios Partners 2026년 3분기 6-K 경영진 설명",
+                  "publisher": "Navios Maritime Partners L.P. (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/0001415921/000119312526467061/nmm_6-k_q3_2026.htm",
+                  "date": "2026-11-18",
+                  "quote": "fluctuations in charter rates for dry bulk, containerships and tanker vessels",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1c3",
+              "statement": "선복 공급이 2027년부터 2030년까지 늘어날 것으로 보는 전망도 함께 나와 있다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "Shipping stocks hit decade highs as Hormuz disruption grinds on",
+                  "publisher": "CNBC",
+                  "url": "https://www.cnbc.com/2026/09/03/shipping-hormuz-tankers-earnings-freight-rates-iran-trump-crude-china-stocks.html",
+                  "date": "2026-09-03",
+                  "quote": "He sees dry bulk as best-positioned if disruptions persist, with vessel supply likely to grow from 2027 through 2030",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "what": "신조선 7척 매입과 장기용선 동시 체결 — 인도 전에 용선료를 못 박아 2037년까지 계약 매출을 쌓는 방식",
+          "kind": "contract",
+          "stage": "매출 발생 중",
+          "since": "2026-09",
+          "basis": [
+            {
+              "id": "d2b1",
+              "statement": "2026년 9월 회사는 스크러버·육상전원 설비를 갖춘 신조 10,100 TEU 컨테이너선 4척을 총 4.88억 달러에 사기로 했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "Navios Partners 2026년 3분기 실적 보도자료 (2026-11-04)",
+                  "publisher": "Navios Maritime Partners L.P.",
+                  "url": "https://finviz.com/news/415286/navios-maritime-partners-lp-reports-financial-results-for-the-third-quarter-and-nine-months-ended-september-30-2026",
+                  "date": "2026-11-04",
+                  "quote": "In September 2026, Navios Partners agreed to acquire four newbuilding scrubber/shore-power-fitted 10,100 TEU containerships from an unrelated third party for an aggregate purchase price of $488.0 million.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d2b2",
+              "statement": "같은 달 신조 MR2 제품운반선 2척을 총 9,120만 달러에, 10월에는 신조 VLCC(초대형 원유운반선) 1척을 1.24억 달러에 사기로 했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "Navios Partners 2026년 3분기 실적 보도자료 (2026-11-04)",
+                  "publisher": "Navios Maritime Partners L.P.",
+                  "url": "https://finviz.com/news/415286/navios-maritime-partners-lp-reports-financial-results-for-the-third-quarter-and-nine-months-ended-september-30-2026",
+                  "date": "2026-11-04",
+                  "quote": "In September 2026, Navios Partners agreed to acquire two newbuilding scrubber-fitted MR2 product tankers from an unrelated third party for an aggregate purchase price of $91.2 million. In October 2026, Navios Partners agreed to acquire one newbuilding scrubber-fitted VLCC tanker from an unrelated third party for a purchase price of $124.0 million.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "revenueImpact": [
+            {
+              "id": "d2r1",
+              "statement": "그 컨테이너선 4척에는 하루 평균 48,263달러(순액)로 5.6년짜리 용선 계약이 이미 붙어 있다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "Navios Partners 2026년 3분기 실적 보도자료 (2026-11-04)",
+                  "publisher": "Navios Maritime Partners L.P.",
+                  "url": "https://finviz.com/news/415286/navios-maritime-partners-lp-reports-financial-results-for-the-third-quarter-and-nine-months-ended-september-30-2026",
+                  "date": "2026-11-04",
+                  "quote": "The vessels have been chartered-out for a period of 5.6 years at an average rate of $48,263 net per day",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d2r2",
+              "statement": "9월에 인도받은 7,900 TEU 컨테이너선은 약 4년간 하루 42,463달러, MR2 제품운반선은 약 5년간 하루 23,400달러에 용선을 내줬다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "Navios Partners 2026년 3분기 실적 보도자료 (2026-11-04)",
+                  "publisher": "Navios Maritime Partners L.P.",
+                  "url": "https://finviz.com/news/415286/navios-maritime-partners-lp-reports-financial-results-for-the-third-quarter-and-nine-months-ended-september-30-2026",
+                  "date": "2026-11-04",
+                  "quote": "In September 2026, Navios Partners took delivery of a 2026-built methanol-ready MR2 product tanker of 49,998 dwt, which has been chartered-out at a rate of $23,400 net per day for a period of about five years. In September 2026, Navios Partners took delivery of a 2026-built methanol-ready and scrubber-fitted 7,900 TEU containership, which has been chartered-out at a rate of $42,463 net per day for a period of about four years.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d2r3",
+              "statement": "이번 분기에 추가된 장기용선만으로 7.351억 달러의 매출이 더 확보됐다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "Navios Partners 2026년 3분기 실적 보도자료 (2026-11-04)",
+                  "publisher": "Navios Maritime Partners L.P.",
+                  "url": "https://finviz.com/news/415286/navios-maritime-partners-lp-reports-financial-results-for-the-third-quarter-and-nine-months-ended-september-30-2026",
+                  "date": "2026-11-04",
+                  "quote": "Navios Partners has entered into additional long-term charters which are expected to generate revenue of $735.1 million.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "profitImpact": [],
+          "expectedGrowth": [
+            {
+              "id": "d2e1",
+              "statement": "회사는 이 장기용선을 포함해 2037년까지 50억 달러의 계약 매출을 확보했다고 밝혔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "Navios Partners 2026년 3분기 실적 보도자료 (2026-11-04)",
+                  "publisher": "Navios Maritime Partners L.P.",
+                  "url": "https://finviz.com/news/415286/navios-maritime-partners-lp-reports-financial-results-for-the-third-quarter-and-nine-months-ended-september-30-2026",
+                  "date": "2026-11-04",
+                  "quote": "Including the above long-term charters, Navios Partners currently has $5.0 billion contracted revenue through 2037.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "counter": []
+        }
+      ],
+      "growthLink": "코드 33이 보여 주는 것은 완만한 가속이 아니라 급반전이다. 매출 증가율은 2024년 2분기 -1.4%, 2025년 2분기 -4.3%에서 2026년 2분기 +25.2%로, 순이익 증가율은 -9.7%·-31.1%에서 +140.1%로, 순이익률은 29.7%·21.4%에서 40.9%로 뛰었다. 회사가 3분기 매출 증가의 원인으로 든 것은 운임 상승 하나뿐이고, 척수 확대나 물동량 증가는 원인으로 들지 않았다.",
+      "quality": {
+        "newProduct": [
+          {
+            "id": "q1",
+            "statement": "회사는 3분기 매출이 24.5% 늘어 4.32억 달러가 된 주된 원인을 운임 상승으로 설명했다 — 새로 생긴 것은 제품이 아니라 업계 운임 조건이다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Navios Partners 2026년 3분기 실적 보도자료 (2026-11-04)",
+                "publisher": "Navios Maritime Partners L.P.",
+                "url": "https://finviz.com/news/415286/navios-maritime-partners-lp-reports-financial-results-for-the-third-quarter-and-nine-months-ended-september-30-2026",
+                "date": "2026-11-04",
+                "quote": "Time charter and voyage revenues for the three month period ended September 30, 2026 increased by $85.1 million, or 24.5%, to $432.0 million, as compared to $346.9 million for the same period in 2025. The increase in revenue was mainly attributable to the increase in the Time Charter Equivalent (\"TCE\") rate.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "marketShare": [],
+        "marketStructure": [],
+        "salesMargin": [
+          {
+            "id": "q2",
+            "statement": "회사는 새로 받은 배마다 4~5.6년짜리 장기용선을 붙여 하루 용선료를 미리 못 박고 있다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Navios Partners 2026년 3분기 실적 보도자료 (2026-11-04)",
+                "publisher": "Navios Maritime Partners L.P.",
+                "url": "https://finviz.com/news/415286/navios-maritime-partners-lp-reports-financial-results-for-the-third-quarter-and-nine-months-ended-september-30-2026",
+                "date": "2026-11-04",
+                "quote": "The vessels have been chartered-out for a period of 5.6 years at an average rate of $48,263 net per day",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "q3",
+            "statement": "2026년 4분기 가용 영업일의 80.2%, 2027년의 56.5%를 미리 채워 수익을 고정했다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Navios Partners 2026년 3분기 실적 보도자료 (2026-11-04)",
+                "publisher": "Navios Maritime Partners L.P.",
+                "url": "https://finviz.com/news/415286/navios-maritime-partners-lp-reports-financial-results-for-the-third-quarter-and-nine-months-ended-september-30-2026",
+                "date": "2026-11-04",
+                "quote": "Navios Partners has fixed 80.2% and 56.5% of its available days for the fourth quarter of 2026 and for all of 2027, respectively.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "costProductivity": [
+          {
+            "id": "q4",
+            "statement": "근거 없음(출처에 없는 숫자라 제거됨)",
+            "evidence_level": "no_source",
+            "sources": [
+              {
+                "title": "Navios Partners 2026년 3분기 실적 보도자료 (2026-11-04)",
+                "publisher": "Navios Maritime Partners L.P.",
+                "url": "https://finviz.com/news/415286/navios-maritime-partners-lp-reports-financial-results-for-the-third-quarter-and-nine-months-ended-september-30-2026",
+                "date": "2026-11-04",
+                "quote": "In August 2026, Navios Partners agreed to sell one 2009-built capesize vessel of 180,727 dwt with an age of 17 years to an unrelated third party for a gross sale price of $30.8 million. In September 2026, Navios Partners agreed to acquire four newbuilding scrubber/shore-power-fitted 10,100 TEU containerships from an unrelated third party for an aggregate purchase price of $488.0 million.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ],
+            "statementOriginal": "17년 된 2009년 건조 케이프사이즈 1척을 3,080만 달러에 팔고, 그 자리를 스크러버·육상전원 설비를 갖춘 신조선으로 바꾸고 있다.",
+            "stripped": true
+          }
+        ]
+      },
+      "narrative": "이 회사에서 새로 생긴 것은 신제품이 아니라 운임이다. 회사는 3분기 매출이 1년 전보다 24.5% 늘어 4.32억 달러가 된 주된 이유를 용선료(TCE, 선박 하루당 용선료 환산 단가) 상승이라고 못 박았고, 선대 평균 운임은 하루 30,371달러로 1년 전 24,167달러보다 25.7% 올랐다. 부문별로는 벌크선이 하루 17,976달러에서 25,708달러로, 탱커가 26,238달러에서 36,183달러로 올랐다. 운임은 고정비가 거의 그대로인 사업에 거의 그대로 이익으로 내려앉는다 — 3분기 순이익은 5,630만 달러에서 1.857억 달러로, 조정 EBITDA는 7,800만 달러 늘어 2.72억 달러가 됐다. 코드 33으로 보면 매출 증가율이 -4.3%에서 +25.2%로, 순이익률이 21.4%에서 40.9%로 한 해 만에 뒤집힌 급반전이고, 회사가 든 원인은 이 운임 하나다. 두 번째 축은 계약이다 — 9~10월에 신조선 7척(컨테이너선 4척 4.88억 달러, MR2 2척 9,120만 달러, VLCC 1척 1.24억 달러)을 사면서 컨테이너선 4척에는 하루 평균 48,263달러로 5.6년치 용선을 미리 붙였고, 이번 분기 추가 장기용선만 7.351억 달러, 2037년까지 총 계약 매출은 50억 달러다. 회사 전망으로 2026년 4분기 계약 매출은 3.493억 달러, 2027년은 9.689억 달러이고 가용 영업일 기준 각각 80.2%·56.5%가 채워져 있다. 바꿔 말하면 2027년의 절반 가까이는 아직 그때 운임에 맡겨져 있다. 꺾을 수 있는 것은 분명하다 — 업계에서는 지금 운임의 상당 부분이 공포가 만든 웃돈이어서 호르무즈가 정상으로 보이면 빠르게 꺼질 수 있다고 보고, 선복 공급은 2027년부터 2030년까지 늘어날 것으로 본다. 회사 스스로도 운임 변동을 위험 요인으로 적어 뒀다.",
+      "watch": [
+        "4분기 선대 평균 운임이 하루 30,371달러 위를 지키는지 — 꺾이면 이익 급증의 근거가 사라진다",
+        "2027년 가용 영업일 고정 비율이 56.5%에서 더 올라가는지, 새로 묶는 용선료가 지금 수준인지",
+        "2037년까지의 계약 매출 50억 달러가 다음 분기에 더 늘어나는지 (신규 장기용선 추가 여부)",
+        "신조 컨테이너선·탱커가 예정대로 인도되는지, 인도 지연이나 용선 계약 취소가 나오는지",
+        "2027년 1분기로 미뤄 둔 자본 환원(분배금·자사주) 결정이 실제로 상향되는지"
+      ],
+      "sourceGap": "공시 원문 파일 본문이 비어 있어 3분기 실적 보도자료와 6-K 경영진 설명을 웹에서 직접 열어 읽었고, 3분기 실적 발표 콜 원고 전문은 유료·접근 차단으로 보지 못했다. 국내 증권사 리포트는 없었다.",
+      "factcheck": {
+        "verdict": "partial",
+        "removed": [
+          "d2c1"
+        ],
+        "reasons": []
+      },
+      "status": "done",
+      "v": 2,
+      "researchedOn": "2026-12-30",
+      "asOf": null,
+      "why": "신규",
+      "docs": [],
+      "code33": {
+        "rows": [
+          {
+            "periodEnd": "2026-06-30",
+            "revenueYoy": 25.2,
+            "netIncomeYoy": 140.1,
+            "netMargin": 40.9
+          },
+          {
+            "periodEnd": "2025-06-30",
+            "revenueYoy": -4.3,
+            "netIncomeYoy": -31.1,
+            "netMargin": 21.4
+          },
+          {
+            "periodEnd": "2024-06-30",
+            "revenueYoy": -1.4,
+            "netIncomeYoy": -9.7,
+            "netMargin": 29.7
+          }
+        ],
+        "rising": {
+          "revenue": false,
+          "netIncome": false,
+          "netMargin": false
+        },
+        "all": false
+      },
+      "quarters": [
+        {
+          "periodEnd": "2026-06-30",
+          "revenue": 410166000,
+          "netIncome": 167919000,
+          "yoy": {
+            "revenue": 25.2,
+            "profit": null,
+            "netIncome": 140.1,
+            "priorEnd": "2025-06-30"
+          }
+        },
+        {
+          "periodEnd": "2025-06-30",
+          "revenue": 327558000,
+          "netIncome": 69947000,
+          "yoy": {
+            "revenue": -4.3,
+            "profit": null,
+            "netIncome": -31.1,
+            "priorEnd": "2024-06-30"
+          }
+        },
+        {
+          "periodEnd": "2024-06-30",
+          "revenue": 342155000,
+          "netIncome": 101469000,
+          "yoy": {
+            "revenue": -1.4,
+            "profit": null,
+            "netIncome": -9.7,
+            "priorEnd": "2023-06-30"
+          }
+        },
+        {
+          "periodEnd": "2023-06-30",
+          "revenue": 346938000,
+          "netIncome": 112308000,
+          "yoy": {
+            "revenue": 23.6,
+            "profit": null,
+            "netIncome": -5,
+            "priorEnd": "2022-06-30"
+          }
+        }
+      ],
+      "consensus": {
+        "saleCy": 25.64,
+        "saleNy": 5.92,
+        "epsCy": 113.38,
+        "epsNy": 2.84
+      }
     }
   },
-  "updated": "2026-12-29"
+  "updated": "2026-12-30"
 }

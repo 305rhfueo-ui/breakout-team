@@ -1,0 +1,394 @@
+{
+ "ticker": "FROG",
+ "date": "2026-12-30",
+ "session": "2026-12-29",
+ "source": "watch",
+ "plan": {
+  "ticker": "FROG",
+  "name": null,
+  "sector": "Technology",
+  "industry": "Software - Application",
+  "grade": "B",
+  "state": "pre",
+  "asOf": "2026-12-29",
+  "price": 120.58,
+  "pivot": 124.12,
+  "pivotDate": "2026-12-18",
+  "stop": 117.44,
+  "riskPerSharePct": 5.38,
+  "weightPct": 9.3,
+  "weightCapped": false,
+  "distToPivotPct": -2.85,
+  "distToPivotAdr": -0.51,
+  "extensionAdr": 0.6,
+  "chase": false,
+  "adrPct": 5.54,
+  "ma10": 116.55,
+  "dollarVol20M": 315.3,
+  "liquid": true,
+  "reasons": [
+   "선행 상승 +68%",
+   "✗ 베이스 1.6주",
+   "깊이 13.9%",
+   "저점 상승 1회",
+   "진폭 0.6배 · 10일 종가폭 2.1 ADR",
+   "10일선 +0.6 ADR · 20일선 +0.9 ADR",
+   "20일선 기울기 +1.92%"
+  ],
+  "fails": [
+   "baseLen"
+  ],
+  "metrics": {
+   "baseBars": 8,
+   "baseWeeks": 1.6,
+   "depthPct": 13.9,
+   "priorMovePct": 67.8,
+   "higherLows": 1,
+   "contraction": 0.6,
+   "closeRange10Adr": 2.1,
+   "surf10": 0.6,
+   "surf20": 0.92,
+   "slope20": 1.92,
+   "baseLow": 106.91,
+   "lastSwingLow": 114.59
+  },
+  "catalyst": null,
+  "earnings": null,
+  "blocked": null,
+  "shadowBook": null,
+  "watch": true,
+  "score": 57.2
+ },
+ "site": null,
+ "eye": {
+  "score": 8,
+  "reasons": [
+   "최근 2주 가격 흔들림이 그 전 2주의 0.6배로 줄었다",
+   "최근 1주는 더 조용하다(그 전 1주의 0.62배)",
+   "최근 1주 거래량이 한 달 평균의 0.39배로 줄었다(팔 사람이 줄어듦)",
+   "넘어야 할 선 $121.85 바로 아래(-1.04%)",
+   "1년 최고가의 97.15% 자리"
+  ],
+  "resistance": 121.85
+ },
+ "detail": {
+  "fetchedAt": "2026-12-30",
+  "nameKo": "제이프로그",
+  "nameEn": "JFROG LTD",
+  "financials": {
+   "profitLabel": "영업이익",
+   "marginLabel": "영업이익률",
+   "unit": "USD",
+   "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001800667&type=10-Q",
+   "quarters": [
+    {
+     "periodEnd": "2026-09-30",
+     "derived": false,
+     "revenue": 179170000,
+     "profit": -1849000,
+     "netIncome": 6553000,
+     "margin": -1,
+     "yoy": {
+      "revenue": 30.9,
+      "profit": 91.4,
+      "netIncome": 139.9,
+      "priorEnd": "2025-09-30"
+     }
+    },
+    {
+     "periodEnd": "2026-06-30",
+     "derived": false,
+     "revenue": 163772000,
+     "profit": -13249000,
+     "netIncome": -4165000,
+     "margin": -8.1,
+     "yoy": {
+      "revenue": 28.7,
+      "profit": 49,
+      "netIncome": 80.8,
+      "priorEnd": "2025-06-30"
+     }
+    },
+    {
+     "periodEnd": "2026-03-31",
+     "derived": false,
+     "revenue": 153977000,
+     "profit": -12931000,
+     "netIncome": -8267000,
+     "margin": -8.4,
+     "yoy": {
+      "revenue": 25.8,
+      "profit": 43.7,
+      "netIncome": 55.3,
+      "priorEnd": "2025-03-31"
+     }
+    },
+    {
+     "periodEnd": "2025-12-31",
+     "derived": true,
+     "revenue": 145306000,
+     "profit": -21322000,
+     "netIncome": -15210000,
+     "margin": -14.7,
+     "yoy": {
+      "revenue": 25.2,
+      "profit": 16.1,
+      "netIncome": 34.4,
+      "priorEnd": "2024-12-31"
+     }
+    }
+   ]
+  },
+  "news": {
+   "items": [
+    {
+     "title": "Why JFrog Ltd. (FROG) is a Top Momentum Stock for the Long-Term",
+     "url": "https://www.nasdaq.com/articles/why-jfrog-ltd-frog-top-momentum-stock-long-term-1",
+     "date": "2026-12-16",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Here's Why JFrog Ltd. (FROG) is a Strong Momentum Stock",
+     "url": "https://www.nasdaq.com/articles/heres-why-jfrog-ltd-frog-strong-momentum-stock",
+     "date": "2026-11-26",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "JFrog's 2027 Outlook: Strong Enterprise Adoption Signals a Widening Moat",
+     "url": "https://www.nasdaq.com/articles/jfrogs-2027-outlook-strong-enterprise-adoption-signals-widening-moat",
+     "date": "2026-11-25",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "Why JFrog Ltd. (FROG) is a Top Momentum Stock for the Long-Term",
+     "url": "https://www.nasdaq.com/articles/why-jfrog-ltd-frog-top-momentum-stock-long-term-0",
+     "date": "2026-11-10",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "JFrog Ltd. (FROG) Hits Fresh High: Is There Still Room to Run?",
+     "url": "https://www.nasdaq.com/articles/jfrog-ltd-frog-hits-fresh-high-there-still-room-run",
+     "date": "2026-11-10",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "JFrog: 3 Key Takeaways for Long-Term Investors",
+     "url": "https://www.nasdaq.com/articles/jfrog-3-key-takeaways-long-term-investors",
+     "date": "2026-11-07",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "JFrog (FROG) Q3 2026 Earnings Call Transcript",
+     "url": "https://www.nasdaq.com/articles/jfrog-frog-q3-2026-earnings-call-transcript",
+     "date": "2026-11-06",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "What JFrog (FROG) Said on Its Q3 Earnings Call",
+     "url": "https://www.nasdaq.com/articles/what-jfrog-frog-said-its-q3-earnings-call",
+     "date": "2026-11-06",
+     "publisher": "MarketBeat"
+    }
+   ]
+  },
+  "filings": [
+   {
+    "form": "8-K",
+    "filingDate": "2026-11-05",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1800667/000119312526449797/frog-20261105.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-08-06",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1800667/000119312526337998/frog-20260806.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-05-22",
+    "itemsKo": [
+     "주주총회 표결"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1800667/000119312526236917/frog-20260520.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-05-07",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1800667/000119312526211940/frog-20260507.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-02-26",
+    "itemsKo": [
+     "기타 중요사건",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1800667/000119312526073842/frog-20260226.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-02-12",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1800667/000119312526048726/frog-20260212.htm"
+   }
+  ],
+  "krReports": {
+   "total": 0,
+   "reports": []
+  }
+ },
+ "detailNote": null,
+ "reportPdfs": [],
+ "cnbc": null,
+ "kis": null,
+ "estimates": null,
+ "chart": {
+  "lastBar": "2026-12-29",
+  "numbers": {
+   "price": 120.58,
+   "ma20": 114.45,
+   "ma50": 106.44,
+   "ma150": 94.54,
+   "distMA50": 13.28,
+   "periodHigh": 124.12,
+   "pullbackFromHigh": -2.85,
+   "volRatio20": 0.42,
+   "dryUpRatio": 0.39
+  },
+  "last10": [
+   {
+    "d": "2026-12-15",
+    "o": 106,
+    "h": 108.7,
+    "l": 101.6,
+    "c": 106.72,
+    "v": 2375900,
+    "clsPos": 72,
+    "gapPct": 1.65
+   },
+   {
+    "d": "2026-12-16",
+    "o": 109.74,
+    "h": 112.38,
+    "l": 106.91,
+    "c": 111.47,
+    "v": 1573000,
+    "clsPos": 83,
+    "gapPct": 2.83
+   },
+   {
+    "d": "2026-12-17",
+    "o": 115.21,
+    "h": 118.85,
+    "l": 112,
+    "c": 118.43,
+    "v": 2305000,
+    "clsPos": 94,
+    "gapPct": 3.36
+   },
+   {
+    "d": "2026-12-18",
+    "o": 119.93,
+    "h": 124.12,
+    "l": 119.52,
+    "c": 120.49,
+    "v": 4134300,
+    "clsPos": 21,
+    "gapPct": 1.27
+   },
+   {
+    "d": "2026-12-21",
+    "o": 122.89,
+    "h": 123.5,
+    "l": 119.51,
+    "c": 120.8,
+    "v": 2039800,
+    "clsPos": 32,
+    "gapPct": 1.99
+   },
+   {
+    "d": "2026-12-22",
+    "o": 118.35,
+    "h": 120.06,
+    "l": 115.42,
+    "c": 115.78,
+    "v": 1666800,
+    "clsPos": 8,
+    "gapPct": -2.03
+   },
+   {
+    "d": "2026-12-23",
+    "o": 116.07,
+    "h": 117.99,
+    "l": 114.59,
+    "c": 117.45,
+    "v": 1256800,
+    "clsPos": 84,
+    "gapPct": 0.25
+   },
+   {
+    "d": "2026-12-24",
+    "o": 118.25,
+    "h": 119.7,
+    "l": 116.94,
+    "c": 117.46,
+    "v": 544600,
+    "clsPos": 19,
+    "gapPct": 0.68
+   },
+   {
+    "d": "2026-12-28",
+    "o": 117.28,
+    "h": 117.61,
+    "l": 114.71,
+    "c": 116.29,
+    "v": 812800,
+    "clsPos": 54,
+    "gapPct": -0.15
+   },
+   {
+    "d": "2026-12-29",
+    "o": 119.48,
+    "h": 121.53,
+    "l": 117.73,
+    "c": 120.58,
+    "v": 1196972,
+    "clsPos": 75,
+    "gapPct": 2.74
+   }
+  ],
+  "png3m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/FROG-3m.png",
+  "png6m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/FROG-6m.png"
+ },
+ "market": {
+  "verdict": "green",
+  "ko": "🟢 10일선이 20일선 위, 둘 다 오르는 중 (넘은 지 2일째) — 사도 되지만 골라서",
+  "finraKo": "🟢 빚내서 산 주식(마진부채)이 1년 전보다 +12.1% — 정상 범위",
+  "finraLevel": "normal"
+ },
+ "nDeep": {
+  "nVerdict": "충족",
+  "headline": "AI 에이전트가 쏟아내는 산출물을 보관·검증하는 클라우드 구독이 매출 31% 성장을 끌고 있다",
+  "researchedOn": "2026-11-14"
+ }
+}

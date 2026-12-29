@@ -1,0 +1,738 @@
+{
+ "ticker": "FFIV",
+ "date": "2026-12-30",
+ "session": "2026-12-29",
+ "source": "watch",
+ "plan": {
+  "ticker": "FFIV",
+  "name": "F5",
+  "sector": "Technology",
+  "industry": "Software - Infrastructure",
+  "grade": "B",
+  "state": "pre",
+  "asOf": "2026-12-29",
+  "price": 456.97,
+  "pivot": 478.25,
+  "pivotDate": "2026-12-18",
+  "stop": 454.4,
+  "riskPerSharePct": 4.99,
+  "weightPct": 10,
+  "weightCapped": false,
+  "distToPivotPct": -4.45,
+  "distToPivotAdr": -0.85,
+  "extensionAdr": 0.52,
+  "chase": false,
+  "adrPct": 5.22,
+  "ma10": 444.57,
+  "dollarVol20M": 567,
+  "liquid": true,
+  "reasons": [
+   "선행 상승 +60%",
+   "✗ 베이스 1.6주",
+   "깊이 12.8%",
+   "저점 상승 1회",
+   "진폭 0.7배 · 10일 종가폭 1.9 ADR",
+   "10일선 +0.5 ADR · 20일선 +1.8 ADR",
+   "20일선 기울기 +8.4%"
+  ],
+  "fails": [
+   "baseLen"
+  ],
+  "metrics": {
+   "baseBars": 8,
+   "baseWeeks": 1.6,
+   "depthPct": 12.8,
+   "priorMovePct": 59.8,
+   "higherLows": 1,
+   "contraction": 0.7,
+   "closeRange10Adr": 1.9,
+   "surf10": 0.52,
+   "surf20": 1.78,
+   "slope20": 8.4,
+   "baseLow": 417.01,
+   "lastSwingLow": 417.01
+  },
+  "catalyst": null,
+  "earnings": null,
+  "blocked": null,
+  "shadowBook": null,
+  "watch": true,
+  "score": 55.6
+ },
+ "site": {
+  "rs": {
+   "m1": {
+    "v": 0.3635223203867788,
+    "pct": 99.50405770964834
+   },
+   "m3": {
+    "v": 0.10475162055786083,
+    "pct": 50.81154192966637
+   },
+   "m6": {
+    "v": 0.12646758705513517,
+    "pct": 66.77186654643823
+   }
+  },
+  "ret1m": 39.05,
+  "ret3m": 0.65,
+  "ret6m": 6.19,
+  "marketCap": "25.49B",
+  "volx": 0.49,
+  "volSurgeWk": 1,
+  "high52": 94.55,
+  "newHigh52": false,
+  "adr": 5.22,
+  "div50": 20.9,
+  "div200": 19.89,
+  "targetStatus": false,
+  "saleCy": 9.34,
+  "saleNy": 7.71,
+  "epsCy": 0.59,
+  "epsNy": 9.82,
+  "cyTrend": -3.48,
+  "nyTrend": -3.29,
+  "est": {
+   "cyCur": 17.59256,
+   "cy30": 18.22742,
+   "nyCur": 19.31967,
+   "ny30": 19.97686
+  },
+  "fs": {
+   "sale": [
+    10.85,
+    11.02,
+    7.3
+   ],
+   "ni": [
+    9.63,
+    1.53,
+    8.18
+   ],
+   "opm": [
+    24.65,
+    22.05,
+    26.04
+   ],
+   "updated": "2026-09-08 06:19:22"
+  },
+  "qualifiedBy": [
+   "1mo"
+  ],
+  "top2Since": {
+   "m1": "2026-12-07",
+   "m3": null,
+   "m6": null
+  },
+  "top2Streak": {
+   "m1": 17,
+   "m3": 0,
+   "m6": 0
+  }
+ },
+ "eye": {
+  "score": 9,
+  "reasons": [
+   "최근 2주 가격 흔들림이 그 전 2주의 0.7배로 줄었다",
+   "최근 1주는 더 조용하다(그 전 1주의 0.39배)",
+   "최근 1주 거래량이 한 달 평균의 0.38배로 줄었다(팔 사람이 줄어듦)",
+   "넘어야 할 선 $462 바로 아래(-1.09%)",
+   "최근 2주 종가가 2.99% 안에서만 움직였다",
+   "1년 최고가의 94.55% 자리"
+  ],
+  "resistance": 462
+ },
+ "detail": {
+  "fetchedAt": "2026-12-30",
+  "nameKo": "F5",
+  "nameEn": "F5 INC",
+  "financials": {
+   "profitLabel": "영업이익",
+   "marginLabel": "영업이익률",
+   "unit": "USD",
+   "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001048695&type=10-Q",
+   "quarters": [
+    {
+     "periodEnd": "2026-09-30",
+     "derived": true,
+     "revenue": 917427000,
+     "profit": 211743000,
+     "netIncome": 186132000,
+     "margin": 23.1,
+     "yoy": {
+      "revenue": 13.3,
+      "profit": 3,
+      "netIncome": -2.3,
+      "priorEnd": "2025-09-30"
+     }
+    },
+    {
+     "periodEnd": "2026-06-30",
+     "derived": false,
+     "revenue": 865077000,
+     "profit": 213267000,
+     "netIncome": 208208000,
+     "margin": 24.7,
+     "yoy": {
+      "revenue": 10.9,
+      "profit": 8.6,
+      "netIncome": 9.6,
+      "priorEnd": "2025-06-30"
+     }
+    },
+    {
+     "periodEnd": "2026-03-31",
+     "derived": false,
+     "revenue": 811700000,
+     "profit": 179018000,
+     "netIncome": 147755000,
+     "margin": 22.1,
+     "yoy": {
+      "revenue": 11,
+      "profit": 12.7,
+      "netIncome": 1.5,
+      "priorEnd": "2025-03-31"
+     }
+    },
+    {
+     "periodEnd": "2025-12-31",
+     "derived": false,
+     "revenue": 822465000,
+     "profit": 214187000,
+     "netIncome": 180054000,
+     "margin": 26,
+     "yoy": {
+      "revenue": 7.3,
+      "profit": 4.4,
+      "netIncome": 8.2,
+      "priorEnd": "2024-12-31"
+     }
+    }
+   ]
+  },
+  "news": {
+   "items": [
+    {
+     "title": "XYZ vs. FFIV: Which Stock Is the Better Value Option?",
+     "url": "https://www.nasdaq.com/articles/xyz-vs-ffiv-which-stock-better-value-option",
+     "date": "2026-12-24",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "PENG vs. FFIV: Which Stock Is the Better Value Option?",
+     "url": "https://www.nasdaq.com/articles/peng-vs-ffiv-which-stock-better-value-option-0",
+     "date": "2026-12-07",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "F5 (FFIV) Soars 18.1%: Is Further Upside Left in the Stock?",
+     "url": "https://www.nasdaq.com/articles/f5-ffiv-soars-181-further-upside-left-stock",
+     "date": "2026-12-04",
+     "publisher": "Zacks"
+    }
+   ]
+  },
+  "filings": [
+   {
+    "form": "8-K",
+    "filingDate": "2026-12-04",
+    "itemsKo": [
+     "중요 계약 체결",
+     "Reg FD 공시",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1048695/000104869526000080/ffiv-20261203.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-10-27",
+    "itemsKo": [
+     "실적 발표",
+     "기타 중요사건",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1048695/000104869526000074/ffiv-20261023.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-07-27",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1048695/000104869526000063/ffiv-20260727.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-06-23",
+    "itemsKo": [
+     "임원 변동",
+     "Reg FD 공시",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1048695/000104869526000059/ffiv-20260617.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-04-28",
+    "itemsKo": [
+     "임원 변동",
+     "기타 중요사건",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1048695/000104869526000044/ffiv-20260424.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-04-28",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1048695/000104869526000042/ffiv-20260428.htm"
+   }
+  ],
+  "krReports": {
+   "total": 0,
+   "reports": []
+  }
+ },
+ "detailNote": null,
+ "reportPdfs": [],
+ "cnbc": [
+  {
+   "title": "Final Trades: Delta Air Lines, Cisco Systems, F5 Inc and the IBB",
+   "url": "https://www.cnbc.com/video/2026/12/08/final-trades-delta-air-lines-cisco-systems-f5-inc-and-the-ibb.html",
+   "date": "2026-12-08",
+   "publisher": "CNBC",
+   "kind": "video"
+  },
+  {
+   "title": "François Locoh-Donou, F5 CEO: A Fortt Knox Update",
+   "url": "https://www.cnbc.com/video/2026/12/03/franois-locoh-donou-f5-ceo-a-fortt-knox-update.html",
+   "date": "2026-12-03",
+   "publisher": "CNBC",
+   "kind": "video"
+  },
+  {
+   "title": "François Locoh-Donou, F5 CEO: Fortt Knox Earnings",
+   "url": "https://www.cnbc.com/video/2026/10/27/franois-locoh-donou-f5-ceo-fortt-knox-earnings.html",
+   "date": "2026-10-27",
+   "publisher": "CNBC",
+   "kind": "video"
+  }
+ ],
+ "kis": {
+  "ticker": "FFIV",
+  "fetchedAt": "2026-12-29",
+  "source": "한국투자증권 Open API",
+  "per": 35.79,
+  "pbr": 6.36,
+  "eps": 12.52,
+  "bps": 70.5,
+  "shares": 56936100,
+  "marketCapM": 25513,
+  "high52": 483.3,
+  "high52Date": "2026-10-12",
+  "low52": 254.21,
+  "low52Date": "2026-01-02",
+  "last": 448.1,
+  "prevClose": 450.1,
+  "nameKo": "F5",
+  "nameEn": "F5 INC",
+  "listedOn": null,
+  "exchange": "나스닥",
+  "listedShares": 56936100
+ },
+ "estimates": {
+  "ticker": "FFIV",
+  "url": "https://finance.yahoo.com/quote/FFIV/analysis/",
+  "fetchedAt": "2026-12-29",
+  "source": "Yahoo Finance",
+  "periods": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "eps": 4.32,
+    "epsLow": 4.21,
+    "epsHigh": 4.44,
+    "epsYearAgo": 4.45,
+    "epsAnalysts": 12,
+    "epsGrowth": -2.8,
+    "epsCur": "USD",
+    "rev": 888245670,
+    "revAnalysts": 9,
+    "revYearAgo": 822465000,
+    "revGrowth": 8,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "eps": 3.96,
+    "epsLow": 3.72,
+    "epsHigh": 4.23,
+    "epsYearAgo": 3.9,
+    "epsAnalysts": 9,
+    "epsGrowth": 1.6,
+    "epsCur": "USD",
+    "rev": 890825510,
+    "revAnalysts": 7,
+    "revYearAgo": 811700000,
+    "revGrowth": 9.8,
+    "revCur": "USD"
+   },
+   {
+    "period": "0y",
+    "endDate": "2027-09-30",
+    "eps": 17.59,
+    "epsLow": 17.36,
+    "epsHigh": 18.25,
+    "epsYearAgo": 17.49,
+    "epsAnalysts": 9,
+    "epsGrowth": 0.6,
+    "epsCur": "USD",
+    "rev": 3735618690,
+    "revAnalysts": 7,
+    "revYearAgo": 3416669000,
+    "revGrowth": 9.3,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1y",
+    "endDate": "2028-09-30",
+    "eps": 19.32,
+    "epsLow": 18.36,
+    "epsHigh": 20.55,
+    "epsYearAgo": 17.59,
+    "epsAnalysts": 9,
+    "epsGrowth": 9.8,
+    "epsCur": "USD",
+    "rev": 4023480560,
+    "revAnalysts": 8,
+    "revYearAgo": 3735618690,
+    "revGrowth": 7.7,
+    "revCur": "USD"
+   }
+  ],
+  "changes": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "cur": "USD",
+    "now": 4.32,
+    "d7": 0,
+    "d30": 0,
+    "d90": -0.9,
+    "ago90": 4.36,
+    "up7": 3,
+    "up30": 3,
+    "down7": 1,
+    "down30": 1
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "cur": "USD",
+    "now": 3.96,
+    "d7": -2.7,
+    "d30": -2.4,
+    "d90": -5.4,
+    "ago90": 4.19,
+    "up7": 0,
+    "up30": 0,
+    "down7": 1,
+    "down30": 1
+   },
+   {
+    "period": "0y",
+    "endDate": "2027-09-30",
+    "cur": "USD",
+    "now": 17.59,
+    "d7": -3.5,
+    "d30": -3.5,
+    "d90": -2.9,
+    "ago90": 18.12,
+    "up7": 0,
+    "up30": 0,
+    "down7": 1,
+    "down30": 1
+   },
+   {
+    "period": "+1y",
+    "endDate": "2028-09-30",
+    "cur": "USD",
+    "now": 19.32,
+    "d7": -3.8,
+    "d30": -3.3,
+    "d90": -5.3,
+    "ago90": 20.39,
+    "up7": 0,
+    "up30": 0,
+    "down7": 1,
+    "down30": 1
+   }
+  ],
+  "surprises": [
+   {
+    "quarter": "2026-09-30",
+    "actual": 4.42,
+    "estimate": 4.26,
+    "surprisePct": 3.9,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-06-30",
+    "actual": 4.73,
+    "estimate": 4,
+    "surprisePct": 18.3,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-03-31",
+    "actual": 3.9,
+    "estimate": 3.46,
+    "surprisePct": 12.9,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2025-12-31",
+    "actual": 4.45,
+    "estimate": 3.65,
+    "surprisePct": 21.9,
+    "cur": "USD"
+   }
+  ],
+  "beats": 4,
+  "ratings": {
+   "upgrades": 0,
+   "downgrades": 1,
+   "initiations": 0,
+   "ptRaised": 5,
+   "ptLowered": 2,
+   "total": 8,
+   "recent": [
+    {
+     "date": "2026-12-04",
+     "firm": "Piper Sandler",
+     "action": "main",
+     "from": "Neutral",
+     "to": "Neutral",
+     "ptAction": "Lowers",
+     "pt": 441,
+     "ptPrior": 461
+    },
+    {
+     "date": "2026-11-24",
+     "firm": "Evercore ISI Group",
+     "action": "main",
+     "from": "Outperform",
+     "to": "Outperform",
+     "ptAction": "Lowers",
+     "pt": 400,
+     "ptPrior": 500
+    },
+    {
+     "date": "2026-10-28",
+     "firm": "Morgan Stanley",
+     "action": "main",
+     "from": "Equal-Weight",
+     "to": "Equal-Weight",
+     "ptAction": "Raises",
+     "pt": 448,
+     "ptPrior": 415
+    },
+    {
+     "date": "2026-10-28",
+     "firm": "RBC Capital",
+     "action": "main",
+     "from": "Outperform",
+     "to": "Outperform",
+     "ptAction": "Raises",
+     "pt": 540,
+     "ptPrior": 525
+    },
+    {
+     "date": "2026-10-28",
+     "firm": "Barclays",
+     "action": "main",
+     "from": "Equal-Weight",
+     "to": "Equal-Weight",
+     "ptAction": "Raises",
+     "pt": 428,
+     "ptPrior": 397
+    },
+    {
+     "date": "2026-10-28",
+     "firm": "Evercore ISI Group",
+     "action": "main",
+     "from": "Outperform",
+     "to": "Outperform",
+     "ptAction": "Raises",
+     "pt": 500,
+     "ptPrior": 475
+    },
+    {
+     "date": "2026-10-28",
+     "firm": "Piper Sandler",
+     "action": "down",
+     "from": "Overweight",
+     "to": "Neutral",
+     "ptAction": "Maintains",
+     "pt": 461,
+     "ptPrior": 461
+    },
+    {
+     "date": "2026-10-12",
+     "firm": "RBC Capital",
+     "action": "main",
+     "from": "Outperform",
+     "to": "Outperform",
+     "ptAction": "Raises",
+     "pt": 525,
+     "ptPrior": 508
+    }
+   ]
+  },
+  "nextEarnings": {
+   "date": "2027-01-26",
+   "upcoming": true,
+   "estimated": true
+  }
+ },
+ "chart": {
+  "lastBar": "2026-12-29",
+  "numbers": {
+   "price": 456.97,
+   "ma20": 414.43,
+   "ma50": 377.96,
+   "ma150": 401.48,
+   "distMA50": 20.9,
+   "periodHigh": 483.3,
+   "pullbackFromHigh": -5.45,
+   "volRatio20": 0.44,
+   "dryUpRatio": 0.38
+  },
+  "last10": [
+   {
+    "d": "2026-12-15",
+    "o": 397.77,
+    "h": 413.7,
+    "l": 385.71,
+    "c": 410.68,
+    "v": 1297400,
+    "clsPos": 89,
+    "gapPct": 0.9
+   },
+   {
+    "d": "2026-12-16",
+    "o": 419.39,
+    "h": 447.56,
+    "l": 417.01,
+    "c": 436.95,
+    "v": 2258400,
+    "clsPos": 65,
+    "gapPct": 2.12
+   },
+   {
+    "d": "2026-12-17",
+    "o": 441,
+    "h": 448.18,
+    "l": 436.01,
+    "c": 441.85,
+    "v": 1533900,
+    "clsPos": 48,
+    "gapPct": 0.93
+   },
+   {
+    "d": "2026-12-18",
+    "o": 443.92,
+    "h": 478.25,
+    "l": 443.92,
+    "c": 453.9,
+    "v": 3168200,
+    "clsPos": 29,
+    "gapPct": 0.47
+   },
+   {
+    "d": "2026-12-21",
+    "o": 456.28,
+    "h": 461.41,
+    "l": 444.24,
+    "c": 453.54,
+    "v": 988100,
+    "clsPos": 54,
+    "gapPct": 0.52
+   },
+   {
+    "d": "2026-12-22",
+    "o": 453.48,
+    "h": 454.11,
+    "l": 441.8,
+    "c": 444.89,
+    "v": 793700,
+    "clsPos": 25,
+    "gapPct": -0.01
+   },
+   {
+    "d": "2026-12-23",
+    "o": 447.05,
+    "h": 451.5,
+    "l": 443.65,
+    "c": 448.04,
+    "v": 509500,
+    "clsPos": 56,
+    "gapPct": 0.49
+   },
+   {
+    "d": "2026-12-24",
+    "o": 450.65,
+    "h": 454.69,
+    "l": 449.2,
+    "c": 450.1,
+    "v": 275200,
+    "clsPos": 16,
+    "gapPct": 0.58
+   },
+   {
+    "d": "2026-12-28",
+    "o": 449.76,
+    "h": 454,
+    "l": 445.26,
+    "c": 448.74,
+    "v": 439500,
+    "clsPos": 40,
+    "gapPct": -0.08
+   },
+   {
+    "d": "2026-12-29",
+    "o": 450,
+    "h": 462.28,
+    "l": 449.07,
+    "c": 456.97,
+    "v": 603688,
+    "clsPos": 60,
+    "gapPct": 0.28
+   }
+  ],
+  "png3m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/FFIV-3m.png",
+  "png6m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/FFIV-6m.png"
+ },
+ "market": {
+  "verdict": "green",
+  "ko": "🟢 10일선이 20일선 위, 둘 다 오르는 중 (넘은 지 2일째) — 사도 되지만 골라서",
+  "finraKo": "🟢 빚내서 산 주식(마진부채)이 1년 전보다 +12.1% — 정상 범위",
+  "finraLevel": "normal"
+ },
+ "nDeep": {
+  "nVerdict": "충족",
+  "headline": "AI 보안·데이터 전달 수주가 1억 달러를 넘고, 시스템 장비 교체 수요가 지금의 매출 가속을 만든다",
+  "researchedOn": "2026-12-04"
+ }
+}

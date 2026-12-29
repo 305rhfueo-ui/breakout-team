@@ -1,0 +1,708 @@
+{
+ "ticker": "PBF",
+ "date": "2026-12-30",
+ "session": "2026-12-29",
+ "source": "list",
+ "plan": {
+  "ticker": "PBF",
+  "name": "PBF 에너지",
+  "sector": "Energy",
+  "industry": "Oil & Gas Refining & Marketing",
+  "price": 64.79000091552734,
+  "grade": "C",
+  "state": "pre",
+  "pivot": 79.7,
+  "stop": 76.95,
+  "distToPivotPct": -18.71,
+  "distToPivotAdr": -4.41,
+  "riskPerSharePct": 3.45,
+  "adrPct": 4.24,
+  "extensionAdr": 1.8,
+  "breakDate": null,
+  "metrics": {
+   "baseBars": 40,
+   "baseWeeks": 8,
+   "depthPct": 34.6,
+   "priorMovePct": 35.4,
+   "higherLows": 0,
+   "contraction": 1.03,
+   "closeRange10Adr": 4.1,
+   "surf10": 1.8,
+   "surf20": 1.87,
+   "slope20": 1.78,
+   "baseLow": 52.12,
+   "lastSwingLow": 52.12
+  },
+  "reasons": [
+   "선행 상승 +35%",
+   "베이스 8주",
+   "✗ 깊이 34.6%",
+   "✗ 저점 상승 0회",
+   "✗ 진폭 1.03배 · 10일 종가폭 4.1 ADR",
+   "✗ 10일선 +1.8 ADR · 20일선 +1.9 ADR",
+   "20일선 기울기 +1.78%"
+  ],
+  "earnings": null
+ },
+ "site": {
+  "rs": {
+   "m1": {
+    "v": 0.07024009410869209,
+    "pct": 89.67538322813346
+   },
+   "m3": {
+    "v": -0.09589079320657187,
+    "pct": 16.18575293056808
+   },
+   "m6": {
+    "v": 0.2901046031868861,
+    "pct": 85.07664562669072
+   }
+  },
+  "ret1m": 9.72,
+  "ret3m": -19.42,
+  "ret6m": 22.56,
+  "marketCap": "7.43B",
+  "volx": 0.78,
+  "volSurgeWk": 0.98,
+  "high52": 70.4,
+  "newHigh52": false,
+  "adr": 4.24,
+  "div50": -1.5,
+  "div200": 10.46,
+  "targetStatus": false,
+  "saleCy": 44.54,
+  "saleNy": -16.18,
+  "epsCy": -712.24,
+  "epsNy": -41.56,
+  "cyTrend": -6.57,
+  "nyTrend": -15.07,
+  "est": {
+   "cyCur": 25.28545,
+   "cy30": 27.06469,
+   "nyCur": 14.776,
+   "ny30": 17.3975
+  },
+  "fs": null,
+  "qualifiedBy": [],
+  "top2Since": {
+   "m1": null,
+   "m3": null,
+   "m6": null
+  },
+  "top2Streak": {
+   "m1": 0,
+   "m3": 0,
+   "m6": 0
+  }
+ },
+ "eye": null,
+ "detail": {
+  "fetchedAt": "2026-12-30",
+  "nameKo": "PBF 에너지",
+  "nameEn": "PBF ENERGY INC",
+  "financials": {
+   "profitLabel": "영업이익",
+   "marginLabel": "영업이익률",
+   "unit": "USD",
+   "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001534504&type=10-Q",
+   "quarters": [
+    {
+     "periodEnd": "2026-09-30",
+     "derived": false,
+     "revenue": 12132800000,
+     "profit": 2100900000,
+     "netIncome": 1529300000,
+     "margin": 17.3,
+     "yoy": {
+      "revenue": 58.6,
+      "profit": 634.8,
+      "netIncome": 799.1,
+      "priorEnd": "2025-09-30"
+     }
+    },
+    {
+     "periodEnd": "2026-06-30",
+     "derived": false,
+     "revenue": 11678300000,
+     "profit": 1272100000,
+     "netIncome": 906400000,
+     "margin": 10.9,
+     "yoy": {
+      "revenue": 56.2,
+      "profit": 2858.4,
+      "netIncome": 17530.8,
+      "priorEnd": "2025-06-30"
+     }
+    },
+    {
+     "periodEnd": "2026-03-31",
+     "derived": false,
+     "revenue": 7904300000,
+     "profit": 299600000,
+     "netIncome": 198300000,
+     "margin": 3.8,
+     "yoy": {
+      "revenue": 11.9,
+      "profit": 158.6,
+      "netIncome": 149.4,
+      "priorEnd": "2025-03-31"
+     }
+    },
+    {
+     "periodEnd": "2025-12-31",
+     "derived": true,
+     "revenue": 7139500000,
+     "profit": 128000000,
+     "netIncome": 78400000,
+     "margin": 1.8,
+     "yoy": {
+      "revenue": -2.9,
+      "profit": 133.4,
+      "netIncome": 127.1,
+      "priorEnd": "2024-12-31"
+     }
+    }
+   ]
+  },
+  "news": {
+   "items": [
+    {
+     "title": "Here's Why PBF Energy (PBF) is a Strong Value Stock",
+     "url": "https://www.nasdaq.com/articles/heres-why-pbf-energy-pbf-strong-value-stock",
+     "date": "2026-12-29",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Why PBF Energy (PBF) is a Top Growth Stock for the Long-Term",
+     "url": "https://www.nasdaq.com/articles/why-pbf-energy-pbf-top-growth-stock-long-term-0",
+     "date": "2026-12-17",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Delek vs. PBF Energy: Which Refining Stock Is a More Compelling Buy?",
+     "url": "https://www.nasdaq.com/articles/delek-vs-pbf-energy-which-refining-stock-more-compelling-buy",
+     "date": "2026-12-14",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Why PBF Energy (PBF) is a Top Value Stock for the Long-Term",
+     "url": "https://www.nasdaq.com/articles/why-pbf-energy-pbf-top-value-stock-long-term",
+     "date": "2026-12-08",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "PBF Energy (PBF) Loses 25.4% in 4 Weeks, Here's Why a Trend Reversal May be Around the Corner",
+     "url": "https://www.nasdaq.com/articles/pbf-energy-pbf-loses-254-4-weeks-heres-why-trend-reversal-may-be-around-corner",
+     "date": "2026-11-27",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "PBF Energy vs. Phillips 66: Which Refining Stock Holds the Edge?",
+     "url": "https://www.nasdaq.com/articles/pbf-energy-vs-phillips-66-which-refining-stock-holds-edge",
+     "date": "2026-11-27",
+     "publisher": "Zacks"
+    }
+   ]
+  },
+  "filings": [
+   {
+    "form": "8-K",
+    "filingDate": "2026-10-30",
+    "itemsKo": [
+     "임원 변동",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1534504/000153450426000043/pbf-20261027.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-10-29",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1534504/000153450426000039/pbf-20261029.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-10-14",
+    "itemsKo": [
+     "기타 중요사건",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1534504/000153450426000035/pbf-20261014.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-10-01",
+    "itemsKo": [
+     "중요 계약 체결",
+     "2.03",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1534504/000153450426000033/pbf-20260930.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-09-17",
+    "itemsKo": [
+     "중요 계약 체결",
+     "2.03",
+     "3.02",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1534504/000119312526394108/d175053d8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-09-15",
+    "itemsKo": [
+     "기타 중요사건",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1534504/000119312526391405/d175358d8k.htm"
+   }
+  ],
+  "krReports": {
+   "total": 0,
+   "reports": []
+  }
+ },
+ "detailNote": null,
+ "reportPdfs": [],
+ "cnbc": [],
+ "kis": {
+  "ticker": "PBF",
+  "fetchedAt": "2026-12-30",
+  "source": "한국투자증권 Open API",
+  "per": 2.84,
+  "pbr": 0.97,
+  "eps": 22.4,
+  "bps": 65.58,
+  "shares": 121325000,
+  "marketCapM": 7716,
+  "high52": 92.029,
+  "high52Date": "2026-10-14",
+  "low52": 25.0622,
+  "low52Date": "2025-12-31",
+  "last": 63.6,
+  "prevClose": 61.25,
+  "nameKo": "PBF 에너지",
+  "nameEn": "PBF ENERGY INC",
+  "listedOn": null,
+  "exchange": "뉴욕거래소",
+  "listedShares": 121325000
+ },
+ "estimates": {
+  "ticker": "PBF",
+  "url": "https://finance.yahoo.com/quote/PBF/analysis/",
+  "fetchedAt": "2026-12-30",
+  "source": "Yahoo Finance",
+  "periods": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "eps": 7.21,
+    "epsLow": 4.41,
+    "epsHigh": 11.7,
+    "epsYearAgo": 0.49,
+    "epsAnalysts": 13,
+    "epsGrowth": "n/m",
+    "epsCur": "USD",
+    "rev": 10700457520,
+    "revAnalysts": 9,
+    "revYearAgo": 7139500000,
+    "revGrowth": 49.9,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "eps": 3.37,
+    "epsLow": -1.27,
+    "epsHigh": 9,
+    "epsYearAgo": -0.88,
+    "epsAnalysts": 10,
+    "epsGrowth": 482.4,
+    "epsCur": "USD",
+    "rev": 9027613380,
+    "revAnalysts": 5,
+    "revYearAgo": 7904300000,
+    "revGrowth": 14.2,
+    "revCur": "USD"
+   },
+   {
+    "period": "0y",
+    "endDate": "2026-12-31",
+    "eps": 25.37,
+    "epsLow": 22.67,
+    "epsHigh": 29.97,
+    "epsYearAgo": -4.13,
+    "epsAnalysts": 16,
+    "epsGrowth": "n/m",
+    "epsCur": "USD",
+    "rev": 42396794660,
+    "revAnalysts": 10,
+    "revYearAgo": 29332300000,
+    "revGrowth": 44.5,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1y",
+    "endDate": "2027-12-31",
+    "eps": 14.78,
+    "epsLow": 7.04,
+    "epsHigh": 20,
+    "epsYearAgo": 28.96,
+    "epsAnalysts": 5,
+    "epsGrowth": -49,
+    "epsCur": "USD",
+    "rev": 35535552970,
+    "revAnalysts": 11,
+    "revYearAgo": 42396794660,
+    "revGrowth": -16.2,
+    "revCur": "USD"
+   }
+  ],
+  "changes": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "cur": "USD",
+    "now": 7.21,
+    "d7": -0.9,
+    "d30": -14.8,
+    "d90": 50.7,
+    "ago90": 4.79,
+    "up7": 0,
+    "up30": 1,
+    "down7": 1,
+    "down30": 3
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "cur": "USD",
+    "now": 3.37,
+    "d7": -6.3,
+    "d30": -28.4,
+    "d90": 11.1,
+    "ago90": 3.03,
+    "up7": 0,
+    "up30": 1,
+    "down7": 1,
+    "down30": 4
+   },
+   {
+    "period": "0y",
+    "endDate": "2026-12-31",
+    "cur": "USD",
+    "now": 25.37,
+    "d7": -0.2,
+    "d30": -5.7,
+    "d90": 25.9,
+    "ago90": 20.16,
+    "up7": 0,
+    "up30": 0,
+    "down7": 0,
+    "down30": 3
+   },
+   {
+    "period": "+1y",
+    "endDate": "2027-12-31",
+    "cur": "USD",
+    "now": 14.78,
+    "d7": -9,
+    "d30": -15.1,
+    "d90": 19.4,
+    "ago90": 12.38,
+    "up7": 1,
+    "up30": 3,
+    "down7": 0,
+    "down30": 1
+   }
+  ],
+  "surprises": [
+   {
+    "quarter": "2026-09-30",
+    "actual": 12.78,
+    "estimate": 11.11,
+    "surprisePct": 15.1,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-06-30",
+    "actual": 6.22,
+    "estimate": 4.12,
+    "surprisePct": 51.1,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-03-31",
+    "actual": -0.88,
+    "estimate": -0.9,
+    "surprisePct": 1.7,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2025-12-31",
+    "actual": 0.49,
+    "estimate": -0.11,
+    "surprisePct": 550,
+    "cur": "USD"
+   }
+  ],
+  "beats": 4,
+  "ratings": {
+   "upgrades": 1,
+   "downgrades": 0,
+   "initiations": 1,
+   "ptRaised": 7,
+   "ptLowered": 4,
+   "total": 12,
+   "recent": [
+    {
+     "date": "2026-12-16",
+     "firm": "Evercore ISI Group",
+     "action": "main",
+     "from": "In-Line",
+     "to": "In-Line",
+     "ptAction": "Lowers",
+     "pt": 65,
+     "ptPrior": 80
+    },
+    {
+     "date": "2026-12-15",
+     "firm": "JP Morgan",
+     "action": "main",
+     "from": "Neutral",
+     "to": "Neutral",
+     "ptAction": "Lowers",
+     "pt": 63,
+     "ptPrior": 89
+    },
+    {
+     "date": "2026-12-15",
+     "firm": "Morgan Stanley",
+     "action": "main",
+     "from": "Underweight",
+     "to": "Underweight",
+     "ptAction": "Lowers",
+     "pt": 53,
+     "ptPrior": 76
+    },
+    {
+     "date": "2026-12-15",
+     "firm": "RBC Capital",
+     "action": "init",
+     "from": null,
+     "to": "Sector Perform",
+     "ptAction": "Announces",
+     "pt": 75,
+     "ptPrior": null
+    },
+    {
+     "date": "2026-12-02",
+     "firm": "Goldman Sachs",
+     "action": "main",
+     "from": "Neutral",
+     "to": "Neutral",
+     "ptAction": "Lowers",
+     "pt": 67,
+     "ptPrior": 91
+    },
+    {
+     "date": "2026-11-02",
+     "firm": "Freedom Broker",
+     "action": "up",
+     "from": "Sell",
+     "to": "Hold",
+     "ptAction": "Raises",
+     "pt": 63,
+     "ptPrior": 55
+    },
+    {
+     "date": "2026-11-02",
+     "firm": "Piper Sandler",
+     "action": "main",
+     "from": "Neutral",
+     "to": "Neutral",
+     "ptAction": "Raises",
+     "pt": 97,
+     "ptPrior": 94
+    },
+    {
+     "date": "2026-10-22",
+     "firm": "TD Cowen",
+     "action": "main",
+     "from": "Hold",
+     "to": "Hold",
+     "ptAction": "Raises",
+     "pt": 75,
+     "ptPrior": 73
+    },
+    {
+     "date": "2026-10-09",
+     "firm": "Goldman Sachs",
+     "action": "main",
+     "from": "Neutral",
+     "to": "Neutral",
+     "ptAction": "Raises",
+     "pt": 91,
+     "ptPrior": 81
+    },
+    {
+     "date": "2026-10-08",
+     "firm": "Mizuho",
+     "action": "main",
+     "from": "Neutral",
+     "to": "Neutral",
+     "ptAction": "Raises",
+     "pt": 89,
+     "ptPrior": 65
+    }
+   ]
+  },
+  "nextEarnings": {
+   "date": "2027-02-11",
+   "upcoming": true,
+   "estimated": true
+  }
+ },
+ "chart": {
+  "lastBar": "2026-12-29",
+  "numbers": {
+   "price": 64.79,
+   "ma20": 59.66,
+   "ma50": 65.9,
+   "ma150": 64.28,
+   "distMA50": -1.69,
+   "periodHigh": 92.46,
+   "pullbackFromHigh": -29.93,
+   "volRatio20": 0.71,
+   "dryUpRatio": 0.71
+  },
+  "last10": [
+   {
+    "d": "2026-12-15",
+    "o": 53.88,
+    "h": 56,
+    "l": 52.12,
+    "c": 53.65,
+    "v": 2659400,
+    "clsPos": 39,
+    "gapPct": -2.3
+   },
+   {
+    "d": "2026-12-16",
+    "o": 54.07,
+    "h": 55.09,
+    "l": 53.16,
+    "c": 54.74,
+    "v": 2461300,
+    "clsPos": 82,
+    "gapPct": 0.78
+   },
+   {
+    "d": "2026-12-17",
+    "o": 55.13,
+    "h": 58.78,
+    "l": 54.24,
+    "c": 58.51,
+    "v": 2871100,
+    "clsPos": 94,
+    "gapPct": 0.71
+   },
+   {
+    "d": "2026-12-18",
+    "o": 59,
+    "h": 61.79,
+    "l": 58.96,
+    "c": 60.17,
+    "v": 7692200,
+    "clsPos": 43,
+    "gapPct": 0.84
+   },
+   {
+    "d": "2026-12-21",
+    "o": 60.91,
+    "h": 60.91,
+    "l": 59.2,
+    "c": 60.35,
+    "v": 1765900,
+    "clsPos": 67,
+    "gapPct": 1.23
+   },
+   {
+    "d": "2026-12-22",
+    "o": 60.91,
+    "h": 62.21,
+    "l": 60.54,
+    "c": 62.12,
+    "v": 1748600,
+    "clsPos": 95,
+    "gapPct": 0.93
+   },
+   {
+    "d": "2026-12-23",
+    "o": 61.08,
+    "h": 62.38,
+    "l": 60.12,
+    "c": 61.83,
+    "v": 2233500,
+    "clsPos": 76,
+    "gapPct": -1.67
+   },
+   {
+    "d": "2026-12-24",
+    "o": 61.47,
+    "h": 62.35,
+    "l": 60.8,
+    "c": 60.92,
+    "v": 859200,
+    "clsPos": 8,
+    "gapPct": -0.58
+   },
+   {
+    "d": "2026-12-28",
+    "o": 61.67,
+    "h": 62,
+    "l": 60.96,
+    "c": 61.25,
+    "v": 1457900,
+    "clsPos": 28,
+    "gapPct": 1.23
+   },
+   {
+    "d": "2026-12-29",
+    "o": 61.91,
+    "h": 65.06,
+    "l": 61.7,
+    "c": 64.79,
+    "v": 1586073,
+    "clsPos": 92,
+    "gapPct": 1.08
+   }
+  ],
+  "png3m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/PBF-3m.png",
+  "png6m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/PBF-6m.png"
+ },
+ "market": {
+  "verdict": "green",
+  "ko": "🟢 10일선이 20일선 위, 둘 다 오르는 중 (넘은 지 2일째) — 사도 되지만 골라서",
+  "finraKo": "🟢 빚내서 산 주식(마진부채)이 1년 전보다 +12.1% — 정상 범위",
+  "finraLevel": "normal"
+ },
+ "nDeep": {
+  "nVerdict": "충족",
+  "headline": "정제마진 급등과 마르티네즈 정유소 5월 전면 재가동이 이익 급증을 만들고 있다",
+  "researchedOn": "2026-11-07"
+ }
+}
