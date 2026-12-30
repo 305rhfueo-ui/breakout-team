@@ -1,6 +1,28 @@
 window.HISTORY_DATA = {
   "runs": [
     {
+      "date": "2026-12-31",
+      "qqq": "green",
+      "finraYoY": 12.1,
+      "picks": 28,
+      "breakouts": 15,
+      "chartCheck": 44,
+      "plansWatch": 2,
+      "droppedToday": 1,
+      "reentryBlocked": 2,
+      "barsNotice": "warn",
+      "crossCounts": {
+        "persistent": 0,
+        "newEntrants": 8,
+        "midTerm": 7,
+        "fading": 6,
+        "other": 7,
+        "total": 28
+      },
+      "siteCondition": "BAD",
+      "theme": "Software - Infrastructure 9종목(32.1%) · Biotechnology 4종목(14.3%)"
+    },
+    {
       "date": "2026-12-30",
       "qqq": "green",
       "finraYoY": 12.1,
@@ -2376,15 +2398,6 @@ window.HISTORY_DATA = {
       "breakouts": 33,
       "chartCheck": 7,
       "theme": "Technology 30종목(55.6%) · Healthcare 13종목(24.1%) · Software - Infrastructure 8종목(14.8%)"
-    },
-    {
-      "date": "2026-08-09",
-      "qqq": "yellow",
-      "finraYoY": 49,
-      "picks": 55,
-      "breakouts": 28,
-      "chartCheck": 7,
-      "theme": "Technology 29종목(52.7%) · Healthcare 13종목(23.6%) · Semiconductors 7종목(12.7%)"
     }
   ]
 };
