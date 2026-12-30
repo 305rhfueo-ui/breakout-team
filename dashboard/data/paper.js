@@ -1,5 +1,5 @@
 window.PAPER_DATA = {
-  "generated": "2026-12-29T22:34:36.411Z",
+  "generated": "2026-12-30T14:40:27.594Z",
   "rulesVersion": "0.3",
   "slipPct": 0.2,
   "minSample": 30,
@@ -18,7 +18,7 @@ window.PAPER_DATA = {
     "sameDayStopPct": 0,
     "equityPct": -1.04,
     "mdd": 1,
-    "open": 0,
+    "open": 1,
     "openPct": 0,
     "totalPct": -1.04
   },
@@ -77,7 +77,7 @@ window.PAPER_DATA = {
       "avgDays": 0,
       "sameDayStopPct": 0,
       "equityPct": -1.04,
-      "open": 0
+      "open": 1
     },
     "nextOpen": {
       "ko": "다음 날 시가 진입",
@@ -363,7 +363,30 @@ window.PAPER_DATA = {
       "pct": -1.04
     }
   ],
-  "positions": [],
+  "positions": [
+    {
+      "ticker": "OKTA",
+      "book": "main",
+      "grade": "A",
+      "entryDate": "2026-12-30",
+      "entryAt": "0940",
+      "entry": 261.81,
+      "stop": 248,
+      "last": 261.81,
+      "R": 0,
+      "left": 1,
+      "days": 0,
+      "weightPct": 9.5,
+      "partial": false,
+      "stop0": 248,
+      "riskPerSharePct": 5.27,
+      "pct": 0,
+      "mfeR": 0,
+      "maeR": 0,
+      "regime": "green",
+      "entered": "피벗 244.99 위에서 장중 고가 돌파 · 거래량 페이스 2.19× · 10일선 이격 2.44 ADR · 손절 기준 당일 저가 · 베이스 3.6주"
+    }
+  ],
   "trades": [
     {
       "ticker": "ALAB",
@@ -414,6 +437,18 @@ window.PAPER_DATA = {
   ],
   "fills": [
     {
+      "date": "2026-12-30",
+      "at": "0940",
+      "side": "buy",
+      "ticker": "OKTA",
+      "grade": "A",
+      "px": 261.81,
+      "weightPct": 9.5,
+      "frac": 1,
+      "R": null,
+      "why": "피벗 244.99 위에서 장중 고가 돌파 · 거래량 페이스 2.19× · 10일선 이격 2.44 ADR · 손절 기준 당일 저가 · 베이스 3.6주"
+    },
+    {
       "date": "2026-10-07",
       "at": "0930",
       "side": "sell",
@@ -463,14 +498,14 @@ window.PAPER_DATA = {
     }
   ],
   "health": {
-    "at": "2026-12-29T21:00:20.053Z",
-    "atKst": "2026-12-30 06:00 KST",
-    "atEt": "2026-12-29 1600",
-    "phase": "post",
+    "at": "2026-12-30T14:40:20.066Z",
+    "atKst": "2026-12-30 23:40 KST",
+    "atEt": "2026-12-30 0940",
+    "phase": "open",
     "source": "kis",
     "status": "정상",
-    "watch": 10,
-    "checked": 0,
+    "watch": 11,
+    "checked": 11,
     "errors": []
   }
 };

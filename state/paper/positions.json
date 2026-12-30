@@ -21,8 +21,8 @@
       "days": 8,
       "mfe": 5.036284470246733,
       "mae": -0.3918432510885356,
-      "last": 180.67,
-      "lastDate": "2026-12-29",
+      "last": 183.74,
+      "lastDate": "2026-12-30",
       "regime": "yellow",
       "fills": [
         {
@@ -75,7 +75,7 @@
         },
         "score": 45.7
       },
-      "lastBarT": 1798577700000,
+      "lastBarT": 1798641300000,
       "_lastCloseDate": "2026-12-29"
     },
     {
@@ -99,8 +99,8 @@
       "days": 7,
       "mfe": 3.867804187293003,
       "mae": -0.28906131142552854,
-      "last": 180.67,
-      "lastDate": "2026-12-29",
+      "last": 183.74,
+      "lastDate": "2026-12-30",
       "regime": "yellow",
       "fills": [
         {
@@ -153,8 +153,146 @@
         },
         "score": 45.7
       },
-      "lastBarT": 1798577700000,
+      "lastBarT": 1798641300000,
       "_lastCloseDate": "2026-12-29"
+    },
+    {
+      "id": "OKTA-2026-12-30-main",
+      "book": "main",
+      "ticker": "OKTA",
+      "grade": "A",
+      "ruleVersion": "0.3",
+      "entryDate": "2026-12-30",
+      "entryAt": "0940",
+      "entry": 261.81,
+      "stop": 248,
+      "stop0": 248,
+      "risk": 13.81,
+      "riskPerSharePct": 5.27,
+      "weightPct": 9.5,
+      "left": 1,
+      "realR": 0,
+      "realPct": 0,
+      "partial": false,
+      "days": 0,
+      "mfe": 0,
+      "mae": 0,
+      "last": 261.81,
+      "lastDate": "2026-12-30",
+      "regime": "green",
+      "fills": [
+        {
+          "date": "2026-12-30",
+          "at": "0940",
+          "side": "buy",
+          "frac": 1,
+          "px": 261.81,
+          "why": "진입"
+        }
+      ],
+      "ctx": {
+        "orh": 5,
+        "pace": 2.19,
+        "ext": 2.44,
+        "levelIs": "hod",
+        "stopIs": "lod",
+        "at": "0935",
+        "pivot": 244.99,
+        "sector": "Technology",
+        "industry": "Software - Infrastructure",
+        "baseWeeks": 3.6,
+        "depthPct": 22.4,
+        "priorMovePct": 49.2,
+        "catalyst": null,
+        "flow": null,
+        "regime": "green",
+        "source": "kis",
+        "metrics": {
+          "baseBars": 18,
+          "baseWeeks": 3.6,
+          "depthPct": 22.4,
+          "priorMovePct": 49.2,
+          "higherLows": 1,
+          "contraction": 0.53,
+          "closeRange10Adr": 2.3,
+          "surf10": 1.22,
+          "surf20": 1.65,
+          "slope20": 3.11,
+          "baseLow": 190,
+          "lastSwingLow": 191.36
+        },
+        "score": 69
+      },
+      "lastBarT": 1798641300000
+    },
+    {
+      "id": "OKTA-2026-12-30-trail20",
+      "book": "trail20",
+      "ticker": "OKTA",
+      "grade": "A",
+      "ruleVersion": "0.3",
+      "entryDate": "2026-12-30",
+      "entryAt": "0940",
+      "entry": 261.81,
+      "stop": 248,
+      "stop0": 248,
+      "risk": 13.81,
+      "riskPerSharePct": 5.27,
+      "weightPct": 9.5,
+      "left": 1,
+      "realR": 0,
+      "realPct": 0,
+      "partial": false,
+      "days": 0,
+      "mfe": 0,
+      "mae": 0,
+      "last": 261.81,
+      "lastDate": "2026-12-30",
+      "regime": "green",
+      "fills": [
+        {
+          "date": "2026-12-30",
+          "at": "0940",
+          "side": "buy",
+          "frac": 1,
+          "px": 261.81,
+          "why": "진입"
+        }
+      ],
+      "ctx": {
+        "orh": 5,
+        "pace": 2.19,
+        "ext": 2.44,
+        "levelIs": "hod",
+        "stopIs": "lod",
+        "at": "0935",
+        "pivot": 244.99,
+        "sector": "Technology",
+        "industry": "Software - Infrastructure",
+        "baseWeeks": 3.6,
+        "depthPct": 22.4,
+        "priorMovePct": 49.2,
+        "catalyst": null,
+        "flow": null,
+        "regime": "green",
+        "source": "kis",
+        "metrics": {
+          "baseBars": 18,
+          "baseWeeks": 3.6,
+          "depthPct": 22.4,
+          "priorMovePct": 49.2,
+          "higherLows": 1,
+          "contraction": 0.53,
+          "closeRange10Adr": 2.3,
+          "surf10": 1.22,
+          "surf20": 1.65,
+          "slope20": 3.11,
+          "baseLow": 190,
+          "lastSwingLow": 191.36
+        },
+        "score": 69
+      },
+      "lastBarT": 1798641300000
     }
   ]
 }

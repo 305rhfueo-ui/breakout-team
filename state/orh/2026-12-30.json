@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-30",
+  "ticks": 2,
+  "items": {
+    "OKTA": {
+      "ticker": "OKTA",
+      "at": "0935",
+      "fired": true,
+      "grade": "A",
+      "ko": "0935 ET · 장중 고가 256.35 위 종가 261.29 · 거래량 페이스 2.19× · 진입 261.81 · 손절 248(당일 저가) · 리스크 5.28% · 이격 2.44 ADR",
+      "pace": 2.19,
+      "level": 256.35
+    },
+    "FROG": {
+      "ticker": "FROG",
+      "at": "0935",
+      "fired": false,
+      "grade": "B",
+      "ko": "대기 — 기준선 125.15 미돌파 (종가 125) (0935 ET 기준)",
+      "pace": 0.78,
+      "level": 125.15
+    },
+    "QLYS": {
+      "ticker": "QLYS",
+      "at": "0935",
+      "fired": false,
+      "grade": "B",
+      "ko": "대기 — 0935 에 기준선 256.11 을 넘었지만 거래량 페이스 1.28× < 1.5× (0935 ET 기준)",
+      "pace": 1.28,
+      "level": 256.11
+    },
+    "FFIV": {
+      "ticker": "FFIV",
+      "at": "0935",
+      "fired": false,
+      "grade": "B",
+      "ko": "대기 — 기준선 478.25 미돌파 (종가 470.69) (0935 ET 기준)",
+      "pace": 0.74,
+      "level": 478.25
+    },
+    "LSCC": {
+      "ticker": "LSCC",
+      "at": "0935",
+      "fired": false,
+      "grade": "B",
+      "ko": "대기 — 기준선 190.79 미돌파 (종가 183.74) (0935 ET 기준)",
+      "pace": 1.2,
+      "level": 190.79
+    },
+    "TXG": {
+      "ticker": "TXG",
+      "at": "0935",
+      "fired": false,
+      "grade": "B",
+      "ko": "대기 — 기준선 77.66 미돌파 (종가 73.5) (0935 ET 기준)",
+      "pace": 0.78,
+      "level": 77.66
+    },
+    "SLGL": {
+      "ticker": "SLGL",
+      "at": "0935",
+      "fired": false,
+      "grade": "B",
+      "ko": "대기 — 기준선 286.55 미돌파 (종가 258.89) (0935 ET 기준)",
+      "pace": 1.25,
+      "level": 286.55
+    },
+    "ZS": {
+      "ticker": "ZS",
+      "at": "0935",
+      "fired": false,
+      "grade": "A",
+      "ko": "대기 — 기준선 309.58 미돌파 (종가 308.15) (0935 ET 기준)",
+      "pace": 1.66,
+      "level": 309.58
+    },
+    "ORKA": {
+      "ticker": "ORKA",
+      "at": "0935",
+      "fired": false,
+      "grade": "B",
+      "ko": "대기 — 기준선 124.44 미돌파 (종가 117.42) (0935 ET 기준)",
+      "pace": 0.52,
+      "level": 124.44
+    },
+    "FEIM": {
+      "ticker": "FEIM",
+      "at": "0935",
+      "fired": false,
+      "grade": "C",
+      "ko": "대기 — 기준선 107.5 미돌파 (종가 98.84) (0935 ET 기준)",
+      "pace": 0.56,
+      "level": 107.5
+    },
+    "ATEX": {
+      "ticker": "ATEX",
+      "at": "0940",
+      "fired": false,
+      "grade": "C",
+      "ko": "대기 — 오늘 봉 없음",
+      "pace": null,
+      "level": null
+    }
+  }
+}

@@ -1,3 +1,45 @@
 {
-  "items": []
+  "items": [
+    {
+      "ticker": "OKTA",
+      "grade": "A",
+      "forSession": "2026-12-31",
+      "ma10": 223.79,
+      "adrUsd": 15.374500000000001,
+      "dayLow": 248,
+      "ctx": {
+        "orh": 5,
+        "pace": 2.19,
+        "ext": 2.44,
+        "levelIs": "hod",
+        "stopIs": "lod",
+        "at": "0935",
+        "pivot": 244.99,
+        "sector": "Technology",
+        "industry": "Software - Infrastructure",
+        "baseWeeks": 3.6,
+        "depthPct": 22.4,
+        "priorMovePct": 49.2,
+        "catalyst": null,
+        "flow": null,
+        "regime": "green",
+        "source": "kis",
+        "metrics": {
+          "baseBars": 18,
+          "baseWeeks": 3.6,
+          "depthPct": 22.4,
+          "priorMovePct": 49.2,
+          "higherLows": 1,
+          "contraction": 0.53,
+          "closeRange10Adr": 2.3,
+          "surf10": 1.22,
+          "surf20": 1.65,
+          "slope20": 3.11,
+          "baseLow": 190,
+          "lastSwingLow": 191.36
+        },
+        "score": 69
+      }
+    }
+  ]
 }
