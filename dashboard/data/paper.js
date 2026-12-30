@@ -1,5 +1,5 @@
 window.PAPER_DATA = {
-  "generated": "2026-12-30T14:40:27.594Z",
+  "generated": "2026-12-30T20:15:35.763Z",
   "rulesVersion": "0.3",
   "slipPct": 0.2,
   "minSample": 30,
@@ -19,8 +19,8 @@ window.PAPER_DATA = {
     "equityPct": -1.04,
     "mdd": 1,
     "open": 1,
-    "openPct": 0,
-    "totalPct": -1.04
+    "openPct": -0.29,
+    "totalPct": -1.33
   },
   "byGrade": {
     "A": {
@@ -109,7 +109,16 @@ window.PAPER_DATA = {
     },
     "far": {
       "ko": "피벗에서 1~1.5 ADR",
-      "n": 0,
+      "n": 1,
+      "winPct": 0,
+      "avgR": -1.07,
+      "totalR": -1.1,
+      "avgWinR": null,
+      "avgLossR": -1.07,
+      "profitFactor": 0,
+      "avgDays": 0,
+      "sameDayStopPct": 100,
+      "equityPct": -0.53,
       "open": 0
     }
   },
@@ -372,17 +381,17 @@ window.PAPER_DATA = {
       "entryAt": "0940",
       "entry": 261.81,
       "stop": 248,
-      "last": 261.81,
-      "R": 0,
+      "last": 253.69,
+      "R": -0.59,
       "left": 1,
       "days": 0,
       "weightPct": 9.5,
       "partial": false,
       "stop0": 248,
       "riskPerSharePct": 5.27,
-      "pct": 0,
-      "mfeR": 0,
-      "maeR": 0,
+      "pct": -0.29,
+      "mfeR": 0.16,
+      "maeR": -0.67,
       "regime": "green",
       "entered": "피벗 244.99 위에서 장중 고가 돌파 · 거래량 페이스 2.19× · 10일선 이격 2.44 ADR · 손절 기준 당일 저가 · 베이스 3.6주"
     }
@@ -498,14 +507,14 @@ window.PAPER_DATA = {
     }
   ],
   "health": {
-    "at": "2026-12-30T14:40:20.066Z",
-    "atKst": "2026-12-30 23:40 KST",
-    "atEt": "2026-12-30 0940",
+    "at": "2026-12-30T20:15:20.048Z",
+    "atKst": "2026-12-31 05:15 KST",
+    "atEt": "2026-12-30 1515",
     "phase": "open",
     "source": "kis",
     "status": "정상",
     "watch": 11,
-    "checked": 11,
+    "checked": 9,
     "errors": []
   }
 };

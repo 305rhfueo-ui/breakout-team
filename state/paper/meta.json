@@ -325,7 +325,8 @@
     },
     "2026-12-30": {
       "fired": [
-        "OKTA"
+        "OKTA",
+        "ZS"
       ],
       "newMain": 1,
       "nextDone": true

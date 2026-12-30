@@ -40,6 +40,47 @@
         },
         "score": 69
       }
+    },
+    {
+      "ticker": "ZS",
+      "grade": "A",
+      "forSession": "2026-12-31",
+      "ma10": 280.31,
+      "adrUsd": 14.6855,
+      "dayLow": 301.72,
+      "ctx": {
+        "orh": 5,
+        "pace": 2.11,
+        "ext": 2.02,
+        "levelIs": "hod",
+        "stopIs": "lod",
+        "at": "0940",
+        "pivot": 309.58,
+        "sector": "Technology",
+        "industry": "Software - Infrastructure",
+        "baseWeeks": 3.4,
+        "depthPct": 20,
+        "priorMovePct": 92.6,
+        "catalyst": null,
+        "flow": null,
+        "regime": "green",
+        "source": "kis",
+        "metrics": {
+          "baseBars": 17,
+          "baseWeeks": 3.4,
+          "depthPct": 20,
+          "priorMovePct": 92.6,
+          "higherLows": 1,
+          "contraction": 0.6,
+          "closeRange10Adr": 2.4,
+          "surf10": 0.91,
+          "surf20": 1.15,
+          "slope20": 4.76,
+          "baseLow": 247.71,
+          "lastSwingLow": 247.71
+        },
+        "score": 64.9
+      }
     }
   ]
 }
