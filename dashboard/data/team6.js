@@ -4575,8 +4575,8 @@ window.TEAM6_DATA = {
       "entryAt": "0940",
       "entry": 261.81,
       "stop": 248,
-      "last": 253.69,
-      "R": -0.59,
+      "last": 254.05,
+      "R": -0.56,
       "left": 1,
       "days": 0,
       "weightPct": 9.5,
@@ -4625,8 +4625,8 @@ window.TEAM6_DATA = {
     "profitFactor": 0,
     "avgDays": 0,
     "sameDayStopPct": 0,
-    "equityPct": -1.04,
-    "mdd": 1,
+    "equityPct": -1.32,
+    "mdd": 1.3,
     "byGrade": {
       "A": {
         "n": 2,
@@ -4655,28 +4655,28 @@ window.TEAM6_DATA = {
         "equityPct": -1.04
       },
       "nextOpen": {
-        "n": 3,
-        "winPct": 0,
-        "avgR": -1.07,
-        "totalR": -3.2,
-        "avgWinR": null,
+        "n": 4,
+        "winPct": 25,
+        "avgR": -0.12,
+        "totalR": -0.5,
+        "avgWinR": 2.75,
         "avgLossR": -1.07,
-        "profitFactor": 0,
-        "avgDays": 0.7,
-        "sameDayStopPct": 66.7,
-        "equityPct": -1.55
+        "profitFactor": 0.86,
+        "avgDays": 2.5,
+        "sameDayStopPct": 50,
+        "equityPct": -0.87
       },
       "gradeC": {
-        "n": 1,
-        "winPct": 0,
-        "avgR": -1.06,
-        "totalR": -1.1,
-        "avgWinR": null,
+        "n": 2,
+        "winPct": 50,
+        "avgR": 1.21,
+        "totalR": 2.4,
+        "avgWinR": 3.47,
         "avgLossR": -1.06,
-        "profitFactor": 0,
-        "avgDays": 0,
+        "profitFactor": 3.27,
+        "avgDays": 4.5,
         "sameDayStopPct": 0,
-        "equityPct": -0.53
+        "equityPct": 0.34
       },
       "far": {
         "n": 1,
@@ -4693,17 +4693,17 @@ window.TEAM6_DATA = {
     },
     "slipPct": 0.2,
     "open": 1,
-    "totalPct": -1.33
+    "totalPct": -1.32
   },
   "health": {
-    "at": "2026-12-30T20:15:20.048Z",
-    "atKst": "2026-12-31 05:15 KST",
-    "atEt": "2026-12-30 1515",
-    "phase": "open",
+    "at": "2026-12-30T21:00:20.063Z",
+    "atKst": "2026-12-31 06:00 KST",
+    "atEt": "2026-12-30 1600",
+    "phase": "post",
     "source": "kis",
     "status": "정상",
     "watch": 11,
-    "checked": 9,
+    "checked": 0,
     "errors": []
   },
   "deep_coverage": {

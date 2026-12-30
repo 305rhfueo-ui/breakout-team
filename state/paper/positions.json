@@ -1,162 +1,6 @@
 {
   "positions": [
     {
-      "id": "LSCC-2026-12-14-gradeC",
-      "book": "gradeC",
-      "ticker": "LSCC",
-      "grade": "C",
-      "ruleVersion": "0.3",
-      "entryDate": "2026-12-14",
-      "entryAt": "0940",
-      "entry": 156.09,
-      "stop": 156.09,
-      "stop0": 149.2,
-      "risk": 6.89,
-      "riskPerSharePct": 4.41,
-      "weightPct": 5.7,
-      "left": 0.6667,
-      "realR": 1.2048761137880994,
-      "realPct": 0.3031526658773786,
-      "partial": true,
-      "days": 8,
-      "mfe": 5.036284470246733,
-      "mae": -0.3918432510885356,
-      "last": 179.57,
-      "lastDate": "2026-12-30",
-      "regime": "yellow",
-      "fills": [
-        {
-          "date": "2026-12-14",
-          "at": "0940",
-          "side": "buy",
-          "frac": 1,
-          "px": 156.09,
-          "why": "진입"
-        },
-        {
-          "date": "2026-12-17",
-          "at": "close",
-          "side": "sell",
-          "frac": 0.3333,
-          "px": 181,
-          "why": "부분 익절"
-        }
-      ],
-      "ctx": {
-        "orh": 5,
-        "pace": 2.7,
-        "ext": 1.75,
-        "levelIs": "pivot",
-        "stopIs": "lod",
-        "at": "0935",
-        "pivot": 155.74,
-        "sector": "Technology",
-        "industry": "Semiconductors",
-        "baseWeeks": 1.2,
-        "depthPct": 13.3,
-        "priorMovePct": 73.1,
-        "catalyst": null,
-        "flow": null,
-        "regime": "yellow",
-        "source": "kis",
-        "metrics": {
-          "baseBars": 6,
-          "baseWeeks": 1.2,
-          "depthPct": 13.3,
-          "priorMovePct": 73.1,
-          "higherLows": 1,
-          "contraction": 1.37,
-          "closeRange10Adr": 2.9,
-          "surf10": 1.18,
-          "surf20": 2.38,
-          "slope20": 5.79,
-          "baseLow": 135.1,
-          "lastSwingLow": 135.1
-        },
-        "score": 45.7
-      },
-      "lastBarT": 1798661400000,
-      "_lastCloseDate": "2026-12-29"
-    },
-    {
-      "id": "LSCC-2026-12-15-nextOpen",
-      "book": "nextOpen",
-      "ticker": "LSCC",
-      "grade": "C",
-      "ruleVersion": "0.3",
-      "entryDate": "2026-12-15",
-      "entryAt": "0930",
-      "entry": 157.74,
-      "stop": 157.74,
-      "stop0": 149.2,
-      "risk": 8.5449,
-      "riskPerSharePct": 5.42,
-      "weightPct": 4.6,
-      "left": 0.6667,
-      "realR": 1.0523673777340865,
-      "realPct": 0.2622348194979077,
-      "partial": true,
-      "days": 7,
-      "mfe": 3.867804187293003,
-      "mae": -0.28906131142552854,
-      "last": 179.57,
-      "lastDate": "2026-12-30",
-      "regime": "yellow",
-      "fills": [
-        {
-          "date": "2026-12-15",
-          "at": "0930",
-          "side": "buy",
-          "frac": 1,
-          "px": 157.74,
-          "why": "진입"
-        },
-        {
-          "date": "2026-12-18",
-          "at": "close",
-          "side": "sell",
-          "frac": 0.3333,
-          "px": 184.72,
-          "why": "부분 익절"
-        }
-      ],
-      "ctx": {
-        "orh": 5,
-        "pace": 2.7,
-        "ext": 1.75,
-        "levelIs": "pivot",
-        "stopIs": "lod",
-        "at": "0935",
-        "pivot": 155.74,
-        "sector": "Technology",
-        "industry": "Semiconductors",
-        "baseWeeks": 1.2,
-        "depthPct": 13.3,
-        "priorMovePct": 73.1,
-        "catalyst": null,
-        "flow": null,
-        "regime": "yellow",
-        "source": "kis",
-        "metrics": {
-          "baseBars": 6,
-          "baseWeeks": 1.2,
-          "depthPct": 13.3,
-          "priorMovePct": 73.1,
-          "higherLows": 1,
-          "contraction": 1.37,
-          "closeRange10Adr": 2.9,
-          "surf10": 1.18,
-          "surf20": 2.38,
-          "slope20": 5.79,
-          "baseLow": 135.1,
-          "lastSwingLow": 135.1
-        },
-        "score": 45.7
-      },
-      "lastBarT": 1798661400000,
-      "_lastCloseDate": "2026-12-29"
-    },
-    {
       "id": "OKTA-2026-12-30-main",
       "book": "main",
       "ticker": "OKTA",
@@ -177,7 +21,7 @@
       "days": 0,
       "mfe": 0.15857349746560628,
       "mae": -0.6734250543084729,
-      "last": 253.69,
+      "last": 254.05,
       "lastDate": "2026-12-30",
       "regime": "green",
       "fills": [
@@ -223,7 +67,7 @@
         },
         "score": 69
       },
-      "lastBarT": 1798661400000
+      "lastBarT": 1798664100000
     },
     {
       "id": "OKTA-2026-12-30-trail20",
@@ -246,7 +90,7 @@
       "days": 0,
       "mfe": 0.15857349746560628,
       "mae": -0.6734250543084729,
-      "last": 253.69,
+      "last": 254.05,
       "lastDate": "2026-12-30",
       "regime": "green",
       "fills": [
@@ -292,7 +136,7 @@
         },
         "score": 69
       },
-      "lastBarT": 1798661400000
+      "lastBarT": 1798664100000
     }
   ]
 }

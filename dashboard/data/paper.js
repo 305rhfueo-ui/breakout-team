@@ -1,5 +1,5 @@
 window.PAPER_DATA = {
-  "generated": "2026-12-30T20:15:35.763Z",
+  "generated": "2026-12-30T21:00:24.009Z",
   "rulesVersion": "0.3",
   "slipPct": 0.2,
   "minSample": 30,
@@ -16,11 +16,11 @@ window.PAPER_DATA = {
     "profitFactor": 0,
     "avgDays": 0,
     "sameDayStopPct": 0,
-    "equityPct": -1.04,
-    "mdd": 1,
+    "equityPct": -1.32,
+    "mdd": 1.3,
     "open": 1,
-    "openPct": -0.29,
-    "totalPct": -1.33
+    "openPct": -0.28,
+    "totalPct": -1.32
   },
   "byGrade": {
     "A": {
@@ -81,31 +81,31 @@ window.PAPER_DATA = {
     },
     "nextOpen": {
       "ko": "다음 날 시가 진입",
-      "n": 3,
-      "winPct": 0,
-      "avgR": -1.07,
-      "totalR": -3.2,
-      "avgWinR": null,
+      "n": 4,
+      "winPct": 25,
+      "avgR": -0.12,
+      "totalR": -0.5,
+      "avgWinR": 2.75,
       "avgLossR": -1.07,
-      "profitFactor": 0,
-      "avgDays": 0.7,
-      "sameDayStopPct": 66.7,
-      "equityPct": -1.55,
-      "open": 1
+      "profitFactor": 0.86,
+      "avgDays": 2.5,
+      "sameDayStopPct": 50,
+      "equityPct": -0.87,
+      "open": 0
     },
     "gradeC": {
       "ko": "등급 C",
-      "n": 1,
-      "winPct": 0,
-      "avgR": -1.06,
-      "totalR": -1.1,
-      "avgWinR": null,
+      "n": 2,
+      "winPct": 50,
+      "avgR": 1.21,
+      "totalR": 2.4,
+      "avgWinR": 3.47,
       "avgLossR": -1.06,
-      "profitFactor": 0,
-      "avgDays": 0,
+      "profitFactor": 3.27,
+      "avgDays": 4.5,
       "sameDayStopPct": 0,
-      "equityPct": -0.53,
-      "open": 1
+      "equityPct": 0.34,
+      "open": 0
     },
     "far": {
       "ko": "피벗에서 1~1.5 ADR",
@@ -370,6 +370,10 @@ window.PAPER_DATA = {
     {
       "date": "2026-12-29",
       "pct": -1.04
+    },
+    {
+      "date": "2026-12-30",
+      "pct": -1.32
     }
   ],
   "positions": [
@@ -381,15 +385,15 @@ window.PAPER_DATA = {
       "entryAt": "0940",
       "entry": 261.81,
       "stop": 248,
-      "last": 253.69,
-      "R": -0.59,
+      "last": 254.05,
+      "R": -0.56,
       "left": 1,
       "days": 0,
       "weightPct": 9.5,
       "partial": false,
       "stop0": 248,
       "riskPerSharePct": 5.27,
-      "pct": -0.29,
+      "pct": -0.28,
       "mfeR": 0.16,
       "maeR": -0.67,
       "regime": "green",
@@ -507,14 +511,14 @@ window.PAPER_DATA = {
     }
   ],
   "health": {
-    "at": "2026-12-30T20:15:20.048Z",
-    "atKst": "2026-12-31 05:15 KST",
-    "atEt": "2026-12-30 1515",
-    "phase": "open",
+    "at": "2026-12-30T21:00:20.063Z",
+    "atKst": "2026-12-31 06:00 KST",
+    "atEt": "2026-12-30 1600",
+    "phase": "post",
     "source": "kis",
     "status": "정상",
     "watch": 11,
-    "checked": 9,
+    "checked": 0,
     "errors": []
   }
 };
