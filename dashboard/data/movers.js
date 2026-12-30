@@ -1,186 +1,514 @@
 window.MOVERS_DATA = {
-  "updated": "2026-12-29T15:32:37.257Z",
-  "basis": "12/29 10:30 ET 기준",
+  "updated": "2026-12-30T15:33:04.188Z",
+  "basis": "12/30 10:30 ET 기준",
   "exact": true,
-  "amtMinK": 3000,
+  "amtMinK": 10000,
   "themes": [
     {
-      "name": "트럼프 中 AI 칩 법안·희토류 강세",
-      "why": "트럼프 대통령이 중국의 AI 칩 접근을 제한하는 법안을 서명 없이 발효시키겠다고 밝히자 미국 상장 희토류 업체들이 올랐다. 미중 긴장으로 미국 내 희토류 생산 수요가 부각됐다.",
+      "name": "와이오밍 AI 공격발 사이버보안 랠리",
+      "why": "AI를 이용한 공격이 와이오밍주 정부 시스템과 핵심 인프라의 취약성을 드러내고 비상사태가 선포되면서 사이버보안주로 자금이 몰렸다.",
       "members": [
         {
-          "ticker": "CRML",
-          "n": 1
+          "ticker": "OKTA",
+          "n": 3
         },
         {
-          "ticker": "MP",
-          "n": 4
+          "ticker": "RBRK",
+          "n": 0
+        },
+        {
+          "ticker": "TENB",
+          "n": 1
         }
       ]
     }
   ],
-  "groups": [],
+  "groups": [
+    {
+      "industry": "Software - Infrastructure",
+      "ko": "인프라 소프트웨어",
+      "tickers": [
+        "CRWD",
+        "NET",
+        "OKTA",
+        "RBRK",
+        "AKAM",
+        "ZS"
+      ]
+    }
+  ],
   "items": [
     {
-      "ticker": "IONQ",
-      "nameKo": "아이온큐",
-      "nameEn": "IONQ INC",
-      "ratePct": 14.15,
-      "price": 33.755,
-      "amountUsd": 637724236,
-      "industry": null,
-      "industryKo": null,
+      "ticker": "CRWD",
+      "nameKo": "크라우드스트라이크 홀딩스",
+      "nameEn": "CROWDSTRIKE HOLDINGS INC",
+      "ratePct": 5.89,
+      "price": 278.64,
+      "amountUsd": 723368109,
+      "industry": "Software - Infrastructure",
+      "industryKo": "인프라 소프트웨어",
       "story": {
-        "headline": "S&P 미드캡 400 지수 편입일, 시간외 6% 급등",
-        "detail": "양자컴퓨터 업체 아이온큐가 이날 S&P 미드캡 400 지수에 편입될 예정이라는 소식에 시간외 거래에서 약 6% 올랐다. 지수에 편입되면 지수를 따르는 펀드가 의무적으로 주식을 사야 해 수급이 좋아질 수 있다. 이와 별개로 유타주 Notch와의 협력으로 양자컴퓨터 설치 계획이 나왔다는 보도도 있었다. 다만 편입에 따른 수급 효과는 일회성일 수 있어 주의해야 한다.",
-        "quote": "The stock jumped around 6% in extended trading as it's set to join the S&P Midcap 400 index today.",
-        "quoteFrom": 2,
+        "headline": "",
+        "detail": "기사로는 이유를 찾지 못했다",
+        "quote": "",
+        "quoteFrom": -1,
+        "others": [],
+        "refs": []
+      },
+      "news": [
+        {
+          "title": "Datadog Stock's Slowdown Is Smaller Than It Looks",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/datadog-stocks-slowdown-smaller-looks-125512525.html",
+          "date": "2026-12-30",
+          "publisher": "Trefis"
+        },
+        {
+          "title": "Wall Street looks for clues on next rate hike",
+          "url": "https://www.cnbc.com/2026/12/30/briefing-room-fed-reserve-minutes-rates.html",
+          "date": "2026-12-30",
+          "publisher": "CNBC"
+        },
+        {
+          "title": "The year in global markets, in 8 charts",
+          "url": "https://www.cnbc.com/2026/12/29/global-markets-year-in-charts.html",
+          "date": "2026-12-29",
+          "publisher": "CNBC"
+        },
+        {
+          "title": "Tuesday's stock stories: What’s likely to move the market in the next session",
+          "url": "https://www.cnbc.com/2026/12/28/tuesdays-big-stock-stories-whats-likely-to-move-the-market.html",
+          "date": "2026-12-28",
+          "publisher": "CNBC"
+        }
+      ]
+    },
+    {
+      "ticker": "NET",
+      "nameKo": "클라우드플레어",
+      "nameEn": "CLOUDFLARE INC",
+      "ratePct": 6.88,
+      "price": 424.89,
+      "amountUsd": 361177320,
+      "industry": "Software - Infrastructure",
+      "industryKo": "인프라 소프트웨어",
+      "story": {
+        "headline": "",
+        "detail": "기사로는 이유를 찾지 못했다",
+        "quote": "",
+        "quoteFrom": -1,
+        "others": [],
+        "refs": []
+      },
+      "news": [
+        {
+          "title": "Wall Street looks for clues on next rate hike",
+          "url": "https://www.cnbc.com/2026/12/30/briefing-room-fed-reserve-minutes-rates.html",
+          "date": "2026-12-30",
+          "publisher": "CNBC"
+        },
+        {
+          "title": "Cloudflare's Speedup Is Real, The Price Is The Risk",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/cloudflares-speedup-real-price-risk-110021644.html",
+          "date": "2026-12-29",
+          "publisher": "Trefis"
+        },
+        {
+          "title": "Vanguard Mid-Cap ETF's Decade Without Giants Cost $990,000",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/vanguard-mid-cap-etfs-decade-222308089.html",
+          "date": "2026-12-28",
+          "publisher": "Trefis"
+        },
+        {
+          "title": "The Single Most Important Metric For Datadog (DDOG) Stock",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/single-most-important-metric-datadog-162505752.html",
+          "date": "2026-12-28",
+          "publisher": "Trefis"
+        }
+      ]
+    },
+    {
+      "ticker": "OKTA",
+      "nameKo": "옥타",
+      "nameEn": "OKTA INC",
+      "ratePct": 7.4,
+      "price": 260.435,
+      "amountUsd": 326527153,
+      "industry": "Software - Infrastructure",
+      "industryKo": "인프라 소프트웨어",
+      "story": {
+        "headline": "와이오밍 비상사태 선포로 사이버보안주 동반 강세",
+        "detail": "와이오밍주가 이달 비상사태를 선포한 최신 주(州)가 되면서 사이버보안주 랠리가 이어졌고 옥타도 함께 올랐다. 보안 수요에 새로운 촉매(주가를 움직일 재료)가 생겼다는 제목의 기사도 나왔다. 월가 애널리스트 평균 추천(ABR)은 '매수' 수준이다. 다만 해당 평균 추천 지표는 지나치게 낙관적이어서 유효성이 의문시된다는 지적이 함께 있다.",
+        "quote": "The average brokerage recommendation (ABR) for Okta (OKTA) is equivalent to a Buy.",
+        "quoteFrom": 0,
         "others": [],
         "refs": [
-          2,
+          3,
+          1,
           0
         ]
       },
       "news": [
         {
-          "title": "Can Notch's Investment Help IonQ Expand Its Quantum Reach in Utah?",
-          "url": "https://www.nasdaq.com/articles/can-notchs-investment-help-ionq-expand-its-quantum-reach-utah",
-          "date": "2026-12-29",
+          "title": "Is It Worth Investing in Okta (OKTA) Based on Wall Street's Bullish Views?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/worth-investing-okta-okta-based-133004334.html",
+          "date": "2026-12-30",
           "publisher": "Zacks"
         },
         {
-          "title": "IonQ Stock Lands Major Win Before 2027",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/ionq-stock-lands-major-win-150148713.html",
-          "date": "2026-12-29",
+          "title": "Okta Stock Jumps as Cybersecurity Demand Gets a Fresh Catalyst",
+          "url": "https://finance.yahoo.com/technology/ai/articles/okta-stock-jumps-cybersecurity-demand-114246839.html",
+          "date": "2026-12-30",
           "publisher": "GuruFocus.com"
         },
         {
-          "title": "Markets shrug off U.S. strike on Cuba",
-          "url": "https://www.cnbc.com/2026/12/29/cuba-strike-markets-muted-trump.html",
-          "date": "2026-12-29",
+          "title": "Wall Street looks for clues on next rate hike",
+          "url": "https://www.cnbc.com/2026/12/30/briefing-room-fed-reserve-minutes-rates.html",
+          "date": "2026-12-30",
           "publisher": "CNBC"
         },
         {
-          "title": "Down 25% and 50%, Quantum Computing Leaders Quantinuum and IonQ Could Be Worth This Much by Year-End 2027",
-          "url": "https://www.nasdaq.com/articles/down-25-and-50-quantum-computing-leaders-quantinuum-and-ionq-could-be-worth-much-year-end",
-          "date": "2026-12-26",
+          "title": "Why Okta Stock Rallied on Tuesday",
+          "url": "https://www.nasdaq.com/articles/why-okta-stock-rallied-tuesday-0",
+          "date": "2026-12-29",
           "publisher": "The Motley Fool"
         }
       ]
     },
     {
-      "ticker": "USAR",
-      "nameKo": "USA 레어 어스",
-      "nameEn": "USA RARE EARTH INC",
-      "ratePct": 11.09,
-      "price": 7.6594,
-      "amountUsd": 315042527,
-      "industry": null,
-      "industryKo": null,
+      "ticker": "RBRK",
+      "nameKo": "루브릭",
+      "nameEn": "RUBRIK INC",
+      "ratePct": 10.13,
+      "price": 164.56,
+      "amountUsd": 233166051,
+      "industry": "Software - Infrastructure",
+      "industryKo": "인프라 소프트웨어",
       "story": {
-        "headline": "펜타곤 자석 금지·중국 위협설에 희토류주 반등",
-        "detail": "USA 레어 어스는 최근 일주일간 20% 올랐지만 6월 고점보다는 여전히 80% 낮다. 국방부(펜타곤)의 자석 금지 조치와 중국의 위협 보도가 주가를 끌어올렸다. 그러나 두 재료 모두 고객 주문으로 뒷받침되지는 않는다. 공매도(주가 하락에 베팅)와 신규 증자에 따른 희석, 부도 조항 가능성도 부담이다. 오늘 상승을 직접 설명한 기사는 없다.",
-        "quote": "A Pentagon magnet ban and a reported Chinese threat sent a battered rare-earth stock surging, yet no customer order backs either story.",
-        "quoteFrom": 2,
+        "headline": "AI 해킹이 와이오밍을 덮치며 사이버보안주에 자금 쏠림",
+        "detail": "AI를 이용한 공격이 와이오밍주를 강타해 정부 시스템과 핵심 인프라가 얼마나 취약한지 드러났다. 코드·급여·개인정보가 모두 위험에 처하자 이를 해결할 수 있는 기업으로 자금이 몰리는 경향이 있다는 분석이다. 루브릭은 이 소식에 노출된 보안주 중 하나로 거론됐다. 다만 해당 글은 관심 종목 예시일 뿐이다.",
+        "quote": "Cybersecurity just moved from background worry to front-page risk after AI-fueled attacks on Wyoming exposed how fragile government systems and critical infrastructure can be.",
+        "quoteFrom": 0,
         "others": [],
         "refs": [
-          2,
-          1
+          0
         ]
       },
       "news": [
         {
-          "title": "Critical Metals Plummeted 50% in 2026: Multiple Analysts Expect It To Double, With One Predicting It Triples in Price",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/critical-metals-plummeted-50-2026-132707194.html",
-          "date": "2026-12-29",
-          "publisher": "24/7 Wall St."
-        },
-        {
-          "title": "Could Rare Earth Stocks Become the Next Big AI Trade in 2027?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/could-rare-earth-stocks-become-231133206.html",
-          "date": "2026-12-28",
-          "publisher": "BeInCrypto"
-        },
-        {
-          "title": "USA Rare Earth Stock Jumps 20% in a Week and Is Still 80% Below Its June High",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/usa-rare-earth-stock-jumps-162339352.html",
-          "date": "2026-12-28",
-          "publisher": "24/7 Wall St."
-        },
-        {
-          "title": "USA Rare Earth Stock Could Make Investors Richer in 2027. Here’s the One Thing That Has to Go Right.",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/usa-rare-earth-stock-could-162003757.html",
-          "date": "2026-12-28",
-          "publisher": "Motley Fool"
+          "title": "3 Cybersecurity Stocks To Watch After AI Attacks Exposed Critical Infrastructure Risks",
+          "url": "https://finance.yahoo.com/technology/ai/articles/3-cybersecurity-stocks-watch-ai-141033929.html",
+          "date": "2026-12-30",
+          "publisher": "Simply Wall St."
         }
       ]
     },
     {
-      "ticker": "MP",
-      "nameKo": "MP 머티리얼스",
-      "nameEn": "MP MATERIALS CORP",
-      "ratePct": 5.23,
-      "price": 44.29,
-      "amountUsd": 198643573,
+      "ticker": "S",
+      "nameKo": "센티넬원",
+      "nameEn": "SENTINELONE INC",
+      "ratePct": 9.9,
+      "price": 40.2,
+      "amountUsd": 215898602,
       "industry": null,
       "industryKo": null,
       "story": {
-        "headline": "미중 갈등 속 희토류 업종 동반 강세",
-        "detail": "MP 머티리얼스는 이번 주 18.4% 올랐다. 미중 무역 긴장이 커지며 미국 내 희토류 생산 수요가 부각됐기 때문이다. 월요일에는 트럼프 대통령이 중국의 첨단 AI 칩 접근을 제한하는 법안에 서명 없이 법이 되게 하겠다고 밝혀 희토류 업체들이 올랐다. 오늘 상승을 직접 설명한 기사는 없다.",
+        "headline": "",
+        "detail": "기사로는 이유를 찾지 못했다",
         "quote": "",
         "quoteFrom": -1,
         "others": [],
+        "refs": []
+      },
+      "news": [
+        {
+          "title": "Alphabet Stock Slips as FBI Probes Theft of Gemini 4 Code",
+          "url": "https://finance.yahoo.com/technology/ai/articles/alphabet-stock-slips-fbi-probes-114534201.html",
+          "date": "2026-12-30",
+          "publisher": "GuruFocus.com"
+        }
+      ]
+    },
+    {
+      "ticker": "AKAM",
+      "nameKo": "아카마이 테크놀로지",
+      "nameEn": "AKAMAI TECHNOLOGIES",
+      "ratePct": 6.05,
+      "price": 129.38,
+      "amountUsd": 186990973,
+      "industry": "Software - Infrastructure",
+      "industryKo": "인프라 소프트웨어",
+      "story": {
+        "headline": "",
+        "detail": "기사로는 이유를 찾지 못했다",
+        "quote": "",
+        "quoteFrom": -1,
+        "others": [],
+        "refs": []
+      },
+      "news": [
+        {
+          "title": "Cloudflare's Speedup Is Real, The Price Is The Risk",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/cloudflares-speedup-real-price-risk-110021644.html",
+          "date": "2026-12-29",
+          "publisher": "Trefis"
+        }
+      ]
+    },
+    {
+      "ticker": "DDOG",
+      "nameKo": "데이터도그",
+      "nameEn": "DATADOG INC",
+      "ratePct": 6.88,
+      "price": 208.455,
+      "amountUsd": 180953949,
+      "industry": "Software - Application",
+      "industryKo": "응용 소프트웨어",
+      "story": {
+        "headline": "",
+        "detail": "기사로는 이유를 찾지 못했다",
+        "quote": "",
+        "quoteFrom": -1,
+        "others": [],
+        "refs": []
+      },
+      "news": [
+        {
+          "title": "Is Datadog (DDOG) a Buy as Wall Street Analysts Look Optimistic?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/datadog-ddog-buy-wall-street-133003904.html",
+          "date": "2026-12-30",
+          "publisher": "Zacks"
+        },
+        {
+          "title": "ServiceNow, Salesforce, and Datadog: three SaaS stocks to watch in 2027",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/servicenow-salesforce-datadog-three-saas-132056673.html",
+          "date": "2026-12-30",
+          "publisher": "Investing.com"
+        },
+        {
+          "title": "Datadog Stock's Slowdown Is Smaller Than It Looks",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/datadog-stocks-slowdown-smaller-looks-125512525.html",
+          "date": "2026-12-30",
+          "publisher": "Trefis"
+        },
+        {
+          "title": "1 Glorious Growth Stock Down 33% to Buy Hand Over Fist in January",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/1-glorious-growth-stock-down-122502540.html",
+          "date": "2026-12-30",
+          "publisher": "Motley Fool"
+        },
+        {
+          "title": "DDOG Stock Has Rallied 43% — Analyst Says Datadog’s AI Opportunity Faces A New Challenge Heading Into 2027",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/ddog-stock-rallied-43-analyst-075229502.html",
+          "date": "2026-12-30",
+          "publisher": "Stocktwits"
+        },
+        {
+          "title": "The Single Most Important Metric For Datadog (DDOG) Stock",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/single-most-important-metric-datadog-162505752.html",
+          "date": "2026-12-28",
+          "publisher": "Trefis"
+        }
+      ]
+    },
+    {
+      "ticker": "DFLI",
+      "nameKo": "드래건플라이 에너지 홀딩스",
+      "nameEn": "DRAGONFLY ENERGY HOLDINGS CORP",
+      "ratePct": 178.08,
+      "price": 4.06,
+      "amountUsd": 180087800,
+      "industry": null,
+      "industryKo": null,
+      "story": {
+        "headline": "네바다 법원 판결에서 승소, 주가 급등",
+        "detail": "네바다 법원이 드래건플라이 에너지가 제기한 소송에서 상대방인 DIY 인플루언서 윌 프라우즈 측의 소송 기각 신청(anti-SLAPP, 비판 발언 소송 방어 제도)을 받아들이지 않았다. 소송은 배터리 브랜드 Battle Born Batteries에 대한 허위·오해 소지 발언을 문제 삼은 것이다. 법원은 피고가 발언이 사실임을 입증하려 하지 않았다고 밝혔다.",
+        "quote": "Nevada court rejects DIY influencer's bid to dismiss lawsuit over allegedly false and misleading statements about Battle Born Batteries®",
+        "quoteFrom": 0,
+        "others": [],
         "refs": [
-          4,
-          3
+          0
         ]
       },
       "news": [
         {
-          "title": "Critical Metals Plummeted 50% in 2026: Multiple Analysts Expect It To Double, With One Predicting It Triples in Price",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/critical-metals-plummeted-50-2026-132707194.html",
-          "date": "2026-12-29",
-          "publisher": "24/7 Wall St."
+          "title": "Dragonfly Energy Prevails in Key Court Ruling as Will Prowse's Anti-SLAPP Motion Is Denied",
+          "url": "https://finance.yahoo.com/technology/articles/dragonfly-energy-prevails-key-court-123000245.html",
+          "date": "2026-12-30",
+          "publisher": "GlobeNewswire"
+        }
+      ]
+    },
+    {
+      "ticker": "BB",
+      "nameKo": "블랙베리",
+      "nameEn": "BLACKBERRY LTD",
+      "ratePct": 11.74,
+      "price": 14.4699,
+      "amountUsd": 157629028,
+      "industry": null,
+      "industryKo": null,
+      "story": {
+        "headline": "QNX 호조로 올해 반등, CES 엔비디아 AI 기대",
+        "detail": "블랙베리의 2026년 반등은 자동차·로봇용 QNX 소프트웨어 매출 호조가 이끌었고, 캐나다 최고 주식 타이틀이 눈앞이라는 내용이다. 개인투자자들은 CES(소비자 가전 전시회)에서 엔비디아 기반 AI 소식을 기대하고 있다. 다만 오늘 상승을 직접 설명한 기사는 없다.",
+        "quote": "BlackBerry's 2026 comeback, powered by booming QNX automotive and robotics software sales, puts Canada's top stock title within reach.",
+        "quoteFrom": 0,
+        "others": [],
+        "refs": [
+          0
+        ]
+      },
+      "news": [
+        {
+          "title": "BlackBerry Eyes Canada’s Stock Market Crown After 2026 Wall Street Rally — Retail Bets On Nvidia-Powered AI At CES",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/blackberry-eyes-canada-stock-market-060607441.html",
+          "date": "2026-12-30",
+          "publisher": "Stocktwits"
+        }
+      ]
+    },
+    {
+      "ticker": "ZS",
+      "nameKo": "지스케일러",
+      "nameEn": "ZSCALER INC",
+      "ratePct": 5.98,
+      "price": 311.27,
+      "amountUsd": 156768957,
+      "industry": "Software - Infrastructure",
+      "industryKo": "인프라 소프트웨어",
+      "story": {
+        "headline": "",
+        "detail": "기사로는 이유를 찾지 못했다",
+        "quote": "",
+        "quoteFrom": -1,
+        "others": [],
+        "refs": []
+      },
+      "news": [
+        {
+          "title": "Yorkville Ives Backs CrowdStrike Stock for 2027 With $43.9 Billion Deal Pending",
+          "url": "https://finance.yahoo.com/technology/articles/yorkville-ives-backs-crowdstrike-stock-112647432.html",
+          "date": "2026-12-30",
+          "publisher": "GuruFocus.com"
         },
         {
-          "title": "MP Materials Shares Slid Even Though Sales Rose",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/mp-materials-shares-slid-even-042121840.html",
+          "title": "CrowdStrike Stock Is Soaring. Here’s How High It Can Go in 2027.",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/crowdstrike-stock-soaring-high-2027-193905235.html",
+          "date": "2026-12-29",
+          "publisher": "Barchart"
+        },
+        {
+          "title": "3 Software Stocks Riding Rising Demand For AI Compliance Tools",
+          "url": "https://finance.yahoo.com/technology/ai/articles/3-software-stocks-riding-rising-192012097.html",
           "date": "2026-12-29",
           "publisher": "Simply Wall St."
         },
         {
-          "title": "Could Rare Earth Stocks Become the Next Big AI Trade in 2027?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/could-rare-earth-stocks-become-231133206.html",
-          "date": "2026-12-28",
-          "publisher": "BeInCrypto"
-        },
-        {
-          "title": "USA Rare Earth Stock Jumps 20% in a Week and Is Still 80% Below Its June High",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/usa-rare-earth-stock-jumps-162339352.html",
-          "date": "2026-12-28",
+          "title": "CrowdStrike Stock Has Soared 128% in 2026. Here’s Where It Could Be by the End of 2027",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/crowdstrike-stock-soared-128-2026-173319025.html",
+          "date": "2026-12-29",
           "publisher": "24/7 Wall St."
         },
         {
-          "title": "Why MP Materials Stock Soared Nearly 20% This Week",
-          "url": "https://www.nasdaq.com/articles/why-mp-materials-stock-soared-nearly-20-week",
-          "date": "2026-12-26",
-          "publisher": "The Motley Fool"
+          "title": "Cloudflare's Speedup Is Real, The Price Is The Risk",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/cloudflares-speedup-real-price-risk-110021644.html",
+          "date": "2026-12-29",
+          "publisher": "Trefis"
         }
       ]
     },
     {
-      "ticker": "CRML",
-      "nameKo": "크리티컬 메탈스",
-      "nameEn": "CRITICAL METALS CORPORATION",
-      "ratePct": 27.53,
-      "price": 4.4762,
-      "amountUsd": 138492222,
+      "ticker": "NTSK",
+      "nameKo": "넷스코프",
+      "nameEn": "NETSKOPE INC",
+      "ratePct": 5.56,
+      "price": 43.795,
+      "amountUsd": 109767306,
       "industry": null,
       "industryKo": null,
       "story": {
-        "headline": "트럼프 中 칩 법안 수용에 희토류주 급등",
-        "detail": "트럼프 대통령이 중국의 첨단 AI 칩 접근을 제한하는 법안에 서명하지 않고 법이 되게 두겠다고 밝혀 미국 상장 희토류 업체들이 프리마켓에서 올랐다. 크리티컬 메탈스는 그린란드 희토류 광상을 보유했고 애널리스트들은 목표가 상향을 제시한다. 하지만 매출이 없고 계속기업 불확실성(존속 가능성 경고)이 있으며 광산은 생산까지 수년이 걸린다. 올해 주가는 50% 하락했다.",
-        "quote": "Shares of U.S.-listed rare earth miners rose in premarket trading Monday as President Donald Trump said he would let a bill restricting China's access to advanced artificial intelligence chips become law without signing it.",
+        "headline": "로젠블랫, 목표주가 38달러→48달러 상향",
+        "detail": "로젠블랫이 넷스코프 목표주가를 38달러에서 48달러로 올리고 매수 의견을 유지했다. 애널리스트 평균 의견은 비중확대, 평균 목표주가는 36달러로 제시됐다. 목표가 상향이 주가 상승 재료가 된 것으로 보인다. 다만 상향된 목표가도 한 증권사의 의견일 뿐이다.",
+        "quote": "Netskope (NTSK) has an average rating of overweight and mean price target of $36, according to analy",
+        "quoteFrom": 0,
+        "others": [],
+        "refs": [
+          0
+        ]
+      },
+      "news": [
+        {
+          "title": "Rosenblatt Adjusts Price Target on Netskope to $48 From $38, Maintains Buy Rating",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/rosenblatt-adjusts-price-target-netskope-130108936.html",
+          "date": "2026-12-30",
+          "publisher": "MT Newswires"
+        }
+      ]
+    },
+    {
+      "ticker": "SGLY",
+      "nameKo": "싱귤러리티 퓨처 테크놀로지",
+      "nameEn": "COMPOWER LTD",
+      "ratePct": 46.14,
+      "price": 9.0755,
+      "amountUsd": 47486456,
+      "industry": null,
+      "industryKo": null,
+      "story": {
+        "headline": "",
+        "detail": "기사로는 이유를 찾지 못했다",
+        "quote": "",
+        "quoteFrom": -1,
+        "others": [],
+        "refs": []
+      },
+      "news": [
+        {
+          "title": "Top Premarket Gainers",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/top-premarket-gainers-115030150.html",
+          "date": "2026-12-30",
+          "publisher": "MT Newswires"
+        }
+      ]
+    },
+    {
+      "ticker": "AKAN",
+      "nameKo": "어칸다",
+      "nameEn": "AKANDA CORP",
+      "ratePct": 31.25,
+      "price": 1.155,
+      "amountUsd": 44268443,
+      "industry": null,
+      "industryKo": null,
+      "story": {
+        "headline": "",
+        "detail": "기사로는 이유를 찾지 못했다",
+        "quote": "",
+        "quoteFrom": -1,
+        "others": [],
+        "refs": []
+      },
+      "news": [
+        {
+          "title": "Top Premarket Gainers",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/top-premarket-gainers-115030150.html",
+          "date": "2026-12-30",
+          "publisher": "MT Newswires"
+        }
+      ]
+    },
+    {
+      "ticker": "TENB",
+      "nameKo": "테너블 홀딩스",
+      "nameEn": "TENABLE HOLDINGS INC",
+      "ratePct": 6.76,
+      "price": 63.53,
+      "amountUsd": 43431776,
+      "industry": null,
+      "industryKo": null,
+      "story": {
+        "headline": "와이오밍 AI 공격 여파로 보안주 강세, 52주 신고가",
+        "detail": "AI 기반 공격이 와이오밍주 정부 시스템과 핵심 인프라의 취약성을 드러내며 사이버보안이 전면에 부상했고, 테너블은 이 소식에 노출된 종목으로 거론됐다. 주가는 52주 신고가에 올랐다. 다만 신고가 이후에도 상승이 이어질지는 불확실하다.",
+        "quote": "Cybersecurity just moved from background worry to front-page risk after AI-fueled attacks on Wyoming exposed how fragile government systems and critical infrastructure can be.",
         "quoteFrom": 1,
         "others": [],
         "refs": [
@@ -190,350 +518,26 @@ window.MOVERS_DATA = {
       },
       "news": [
         {
-          "title": "Critical Metals Plummeted 50% in 2026: Multiple Analysts Expect It To Double, With One Predicting It Triples in Price",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/critical-metals-plummeted-50-2026-132707194.html",
-          "date": "2026-12-29",
-          "publisher": "24/7 Wall St."
-        },
-        {
-          "title": "Rare earth stocks jump as Trump says he will let China chip bill become law",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/rare-earth-stocks-jump-trump-150850933.html",
-          "date": "2026-12-28",
-          "publisher": "Investing.com"
-        }
-      ]
-    },
-    {
-      "ticker": "RGTI",
-      "nameKo": "리게티 컴퓨팅",
-      "nameEn": "RIGETTI COMPUTING INC",
-      "ratePct": 9.14,
-      "price": 11.165,
-      "amountUsd": 91539312,
-      "industry": null,
-      "industryKo": null,
-      "story": {
-        "headline": "인도에 108큐비트 양자컴퓨터 설치·인수 완료",
-        "detail": "리게티가 인도 벵갈루루 C-DAC에 108큐비트(양자 연산 단위) 양자컴퓨터를 설치하고 고객 인수를 마쳤다고 발표했다. 이 소식에 프리마켓에서 4.1% 올랐다. 전날에는 차익실현과 연말 윈도 드레싱(연말 포트폴리오 정리)으로 5.10% 내린 10.23달러에 마감했다. 아이온큐의 지수 편입 등 양자 업종 분위기도 영향을 줬을 수 있으나 직접 설명한 기사는 없다.",
-        "quote": "",
-        "quoteFrom": -1,
-        "others": [],
-        "refs": [
-          0,
-          4
-        ]
-      },
-      "news": [
-        {
-          "title": "Rigetti stock rises after 108-qubit quantum system installed in India",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/rigetti-stock-rises-108-qubit-145427169.html",
-          "date": "2026-12-29",
-          "publisher": "Investing.com"
-        },
-        {
-          "title": "Rigetti Computing Installs 108-Qubit Quantum Computing System in India",
-          "url": "https://finance.yahoo.com/technology/ai/articles/rigetti-computing-installs-108-qubit-133215993.html",
-          "date": "2026-12-29",
-          "publisher": "MT Newswires"
-        },
-        {
-          "title": "Rigetti Deploys India's Largest Operational Quantum Computer: 108-Qubit System Accepted by C-DAC",
-          "url": "https://finance.yahoo.com/technology/ai/articles/rigetti-deploys-indias-largest-operational-130000049.html",
-          "date": "2026-12-29",
-          "publisher": "GlobeNewswire"
-        },
-        {
-          "title": "Can Notch's Investment Help IonQ Expand Its Quantum Reach in Utah?",
-          "url": "https://finance.yahoo.com/technology/ai/articles/notchs-investment-help-ionq-expand-115300047.html",
-          "date": "2026-12-29",
+          "title": "Tenable Holdings, Inc. (TENB) Hit a 52 Week High, Can the Run Continue?",
+          "url": "https://www.nasdaq.com/articles/tenable-holdings-inc-tenb-hit-52-week-high-can-run-continue",
+          "date": "2026-12-30",
           "publisher": "Zacks"
         },
         {
-          "title": "Why Investors Are Dumping Rigetti Computing (RGTI) Ahead of 2027",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/why-investors-dumping-rigetti-computing-025211908.html",
-          "date": "2026-12-29",
-          "publisher": "Insider Monkey"
-        }
-      ]
-    },
-    {
-      "ticker": "ONDS",
-      "nameKo": "온다스",
-      "nameEn": "ONDAS INC",
-      "ratePct": 5.27,
-      "price": 5.2005,
-      "amountUsd": 86924069,
-      "industry": null,
-      "industryKo": null,
-      "story": {
-        "headline": "1,500만 달러 IRONWAVE 후속 주문 수주",
-        "detail": "온다스가 IRONWAVE 후속 주문 1,500만 달러를 따냈다. 하루 전에는 미 육군의 대드론 사업에서 상한 5억 달러 계약을 얻었다는 보도도 있었다. 다만 한 분석은 위험이 수주가 아니라 주문을 실제 납품하는 데 있다고 짚었다. 방위주 전반의 밸류에이션(기업가치 평가) 하락으로 연초 대비 크게 내린 상태다.",
-        "quote": "",
-        "quoteFrom": -1,
-        "others": [
-          {
-            "n": 4,
-            "line": "온다스의 위험은 수주가 아니라 납품 이행이라는 분석."
-          }
-        ],
-        "refs": [
-          1,
-          2,
-          5
-        ]
-      },
-      "news": [
-        {
-          "title": "AeroVironment Is Down Sharply From Its January High. What Will It Take to Reach $400?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/aerovironment-down-sharply-january-high-150045276.html",
-          "date": "2026-12-29",
-          "publisher": "TIKR"
-        },
-        {
-          "title": "Ondas Awarded $15 Million Ironwave Systems Follow-On Order",
-          "url": "https://finance.yahoo.com/technology/articles/ondas-awarded-15-million-ironwave-134903977.html",
-          "date": "2026-12-29",
-          "publisher": "MT Newswires"
-        },
-        {
-          "title": "Ondas Secures $15 Million Follow-On Order for Combat-Proven IRONWAVE",
-          "url": "https://finance.yahoo.com/technology/articles/ondas-secures-15-million-order-133000548.html",
-          "date": "2026-12-29",
-          "publisher": "ACCESS Newswire"
-        },
-        {
-          "title": "Red Cat's $156.8M Nine-Month Cash Burn: Can Orders Ease Pressure?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/red-cats-156-8m-nine-130200909.html",
-          "date": "2026-12-29",
-          "publisher": "Zacks"
-        },
-        {
-          "title": "Ondas Stock's Risk Is Filling Orders, Not Winning Them",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/ondas-stocks-risk-filling-orders-131026299.html",
-          "date": "2026-12-28",
-          "publisher": "Trefis"
-        },
-        {
-          "title": "Ondas Wins $500M U.S. Army Deal to Expand Counter-Drone Business",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/ondas-wins-500m-u-army-130900096.html",
-          "date": "2026-12-28",
-          "publisher": "Zacks"
-        }
-      ]
-    },
-    {
-      "ticker": "QBTS",
-      "nameKo": "디웨이브 퀀텀",
-      "nameEn": "D-WAVE QUANTUM INC",
-      "ratePct": 6.71,
-      "price": 9.305,
-      "amountUsd": 62974221,
-      "industry": null,
-      "industryKo": null,
-      "story": {
-        "headline": "",
-        "detail": "기사로는 이유를 찾지 못했다",
-        "quote": "",
-        "quoteFrom": -1,
-        "others": [
-          {
-            "n": 0,
-            "line": "LG CNS 협약, 이탈리아 납품, NTT 도코모 두 번째 상용 적용 등 해외 협력을 정리했다."
-          }
-        ],
-        "refs": []
-      },
-      "news": [
-        {
-          "title": "Here's How International Collabs Drive QBTS's Global Expansion in 2026",
-          "url": "https://www.nasdaq.com/articles/heres-how-international-collabs-drive-qbtss-global-expansion-2026",
-          "date": "2026-12-28",
-          "publisher": "Zacks"
-        },
-        {
-          "title": "D Wave Quantum (QBTS) Stock Looks Overvalued Based On Book Value",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/d-wave-quantum-qbts-stock-170645449.html",
-          "date": "2026-12-27",
+          "title": "3 Cybersecurity Stocks To Watch After AI Attacks Exposed Critical Infrastructure Risks",
+          "url": "https://finance.yahoo.com/technology/ai/articles/3-cybersecurity-stocks-watch-ai-141033929.html",
+          "date": "2026-12-30",
           "publisher": "Simply Wall St."
-        },
-        {
-          "title": "Could Investing $5,000 in D-Wave Quantum Help Make You a Millionaire?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/could-investing-5-000-d-160502893.html",
-          "date": "2026-12-26",
-          "publisher": "Motley Fool"
         }
       ]
     },
     {
-      "ticker": "SEED",
-      "nameKo": "오리진 애그리테크",
-      "nameEn": "ORIGIN AGRITECH",
-      "ratePct": 123.14,
-      "price": 0.9055,
-      "amountUsd": 62775524,
-      "industry": null,
-      "industryKo": null,
-      "story": {
-        "headline": "시장가 245% 프리미엄 사모 발행 소식에 폭등",
-        "detail": "오리진 애그리테크가 주당 1.40달러에 210만 주를 사모(특정 투자자 대상) 발행해 294만 달러를 조달한다고 발표했다. 회사는 이 가격이 현재 시장가보다 245% 높다고 밝혔다. 올해 앞서 280만 달러 규모 사모와 같은 가격이며, CEO가 직접 낸 주당 1.20달러보다도 높다. 주가가 두 배 넘게 뛴 만큼 변동성이 매우 크다.",
-        "quote": "",
-        "quoteFrom": -1,
-        "others": [],
-        "refs": [
-          0
-        ]
-      },
-      "news": [
-        {
-          "title": "Origin Agritech Announces US$2.94 Million Private Placement at US$1.40 Per Share, a 245% Premium to the Current Market Price",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/origin-agritech-announces-us-2-133000494.html",
-          "date": "2026-12-29",
-          "publisher": "GlobeNewswire"
-        }
-      ]
-    },
-    {
-      "ticker": "RMSG",
-      "nameKo": "리얼 메신저",
-      "nameEn": "REAL MESSENGER CORP",
-      "ratePct": 113.33,
-      "price": 0.192,
-      "amountUsd": 49930308,
-      "industry": null,
-      "industryKo": null,
-      "story": {
-        "headline": "",
-        "detail": "기사로는 이유를 찾지 못했다",
-        "quote": "",
-        "quoteFrom": -1,
-        "others": [],
-        "refs": []
-      },
-      "news": []
-    },
-    {
-      "ticker": "SGLY",
-      "nameKo": "싱귤러리티 퓨처 테크놀로지",
-      "nameEn": "COMPOWER LTD",
-      "ratePct": 38.5,
-      "price": 7.0499,
-      "amountUsd": 46957396,
-      "industry": null,
-      "industryKo": null,
-      "story": {
-        "headline": "",
-        "detail": "기사로는 이유를 찾지 못했다",
-        "quote": "",
-        "quoteFrom": -1,
-        "others": [],
-        "refs": []
-      },
-      "news": []
-    },
-    {
-      "ticker": "SNTI",
-      "nameKo": "센티 바이오사이언시스 홀딩스",
-      "nameEn": "SENTI BIOSCIENCES HOLDINGS INC",
-      "ratePct": 52.47,
-      "price": 1.7991,
-      "amountUsd": 27696495,
-      "industry": null,
-      "industryKo": null,
-      "story": {
-        "headline": "",
-        "detail": "기사로는 이유를 찾지 못했다",
-        "quote": "",
-        "quoteFrom": -1,
-        "others": [],
-        "refs": []
-      },
-      "news": []
-    },
-    {
-      "ticker": "TXG",
-      "nameKo": "10X 지노믹스",
-      "nameEn": "10X GENOMICS INC",
-      "ratePct": 5.24,
-      "price": 74.5,
-      "amountUsd": 25293644,
-      "industry": "Medical Devices",
-      "industryKo": "의료기기",
-      "story": {
-        "headline": "",
-        "detail": "기사로는 이유를 찾지 못했다",
-        "quote": "",
-        "quoteFrom": -1,
-        "others": [
-          {
-            "n": 0,
-            "line": "1월 11일 JP모건 헬스케어 콘퍼런스 발표 예정을 알렸다."
-          }
-        ],
-        "refs": []
-      },
-      "news": [
-        {
-          "title": "10x Genomics to Present at the 45th Annual J.P. Morgan Healthcare Conference",
-          "url": "https://finance.yahoo.com/healthcare/articles/10x-genomics-present-45th-annual-210500326.html",
-          "date": "2026-12-28",
-          "publisher": "PR Newswire"
-        }
-      ]
-    },
-    {
-      "ticker": "TE",
-      "nameKo": "T1 에너지",
-      "nameEn": "T1 ENERGY INC",
-      "ratePct": 16.27,
-      "price": 0.6383,
-      "amountUsd": 19114714,
-      "industry": null,
-      "industryKo": null,
-      "story": {
-        "headline": "",
-        "detail": "기사로는 이유를 찾지 못했다",
-        "quote": "",
-        "quoteFrom": -1,
-        "others": [],
-        "refs": []
-      },
-      "news": []
-    },
-    {
-      "ticker": "YDDL",
-      "nameKo": "원 앤드 원 그린 테크놀로지스",
-      "nameEn": "ONE & ONE GREEN TECHNOLOGIES INC",
-      "ratePct": 70.63,
-      "price": 1.365,
-      "amountUsd": 15891509,
-      "industry": null,
-      "industryKo": null,
-      "story": {
-        "headline": "2026 매출 7,300만~7,400만 달러 전망, 구리값 덕",
-        "detail": "필리핀 고철 재활용업체 원 앤드 원 그린이 2026년 매출을 7,300만~7,400만 달러로 예상했다. 달러 기준 약 12%, 페소 기준 약 20% 성장이며 구리 판매가격 상승 덕분이다. 다만 금속 회수 라인 가동은 2027년 1분기로 미뤄졌다. 이는 주의할 부분이다.",
-        "quote": "",
-        "quoteFrom": -1,
-        "others": [],
-        "refs": [
-          0
-        ]
-      },
-      "news": [
-        {
-          "title": "One and One Green Technologies Expects 2026 Revenue of $73 Million to $74 Million; Metals Recovery Line Start-Up Moves to First Quarter of 2027",
-          "url": "https://finance.yahoo.com/markets/commodities/articles/one-one-green-technologies-expects-130000429.html",
-          "date": "2026-12-29",
-          "publisher": "GlobeNewswire"
-        }
-      ]
-    },
-    {
-      "ticker": "BDAI",
-      "nameKo": "비던스 AI 시스템즈",
-      "nameEn": "BIDDANCE AI SYSTEMS INC",
-      "ratePct": 19.29,
-      "price": 2.875,
-      "amountUsd": 13853754,
+      "ticker": "SAIL",
+      "nameKo": "세일포인트",
+      "nameEn": "SAILPOINT INC",
+      "ratePct": 5.97,
+      "price": 29.9047,
+      "amountUsd": 31851167,
       "industry": null,
       "industryKo": null,
       "story": {
