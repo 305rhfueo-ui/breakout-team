@@ -1,5 +1,5 @@
 window.HOLDINGS_DATA = {
-  "updated": "2026-12-29T22:10:10.862Z",
+  "updated": "2026-12-30T13:00:06.373Z",
   "source": "trades.json",
   "sourceUrl": "https://305rhfueo-ui.github.io/trading-journal/",
   "holdings": [
@@ -15,7 +15,7 @@ window.HOLDINGS_DATA = {
           "publisher": "The Motley Fool",
           "ko": "팔란티어 시총 5000억 달러, 2027년 1조 달러 가능할까",
           "tone": "neutral",
-          "isNew": true,
+          "isNew": false,
           "headline": "팔란티어 시총 5000억 달러, 2027년 1조 달러 가능할까",
           "easy": "제목과 요약만 확인된 기사로, 팔란티어 시가총액이 5000억 달러에 이르렀고 2027년에 1조 달러까지 갈 수 있을지를 따져 보는 내용으로 보입니다. 요약에는 주가가 매출 대비 약 73배(주가매출비율)로 매우 높은 수준이라는 점이 핵심으로 나옵니다. 구체적인 근거나 결론은 기사에 안 나왔습니다.",
           "whyMatters": "주가가 올라야 이익인 보유자에게 시총 급등은 반가운 일입니다. 다만 매출 대비 평가가 매우 높다는 점은 기대가 이미 크게 반영돼 있다는 뜻일 수 있습니다.",
