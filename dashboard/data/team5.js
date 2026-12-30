@@ -4838,7 +4838,42 @@ window.TEAM5_DATA = {
           "name": "다비타"
         }
       ],
-      "report": null
+      "report": {
+        "status": "done",
+        "researchedOn": "2026-12-31",
+        "carried": false,
+        "headline": "의료기관 업종은 호스피스 업체 케메드의 실적 반등 등으로 업종 순위 10위에 올라 있다.",
+        "summary": "의료기관 업종은 RS 사이트 업종 순위 10위이고 종목은 12개다. 호스피스(임종 돌봄) 서비스 업체 케메드는 3분기 실적이 시장 예상을 웃돌았고, 제프리스가 투자의견을 매수로 올렸다. 다만 이 업종 전체의 상승 원인을 직접 다룬 기사와 증권사 리포트는 부족해, 확인된 근거는 케메드 한 건에 그친다. 다른 종목으로 실적 개선이 이어지는지가 앞으로의 관건이다.",
+        "whyLeading": [
+          {
+            "id": "w1",
+            "statement": "호스피스 업체 케메드가 3분기 실적에서 시장 예상을 웃돌았고, 제프리스가 투자의견을 매수로 올렸다. 실적 회복으로 이익 예측 가능성이 높아졌다는 평가다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "This hospice services stock is outperforming the S&P 500. Jefferies sees more gains ahead",
+                "publisher": "CNBC",
+                "url": "https://www.cnbc.com/2026/10/28/chemed-jefferies-upgrade-buy-price-target.html",
+                "date": "2026-10-28",
+                "quote": "The rating change came after Chemed reported third-quarter results that beat analyst expectations.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "leaders": [],
+        "risks": [],
+        "sourceGap": "증권사 리포트·업종 전체를 다룬 기사가 없어 케메드 CNBC 기사 한 건만으로 작성했고, 다른 종목은 근거 부족으로 제외했다.",
+        "factcheck": {
+          "verdict": "partial",
+          "removed": [
+            "l1a"
+          ],
+          "reason": "l1a의 '메디케어 지급 상한 문제에서 벗어났고'는 제시된 quote 'We expect consolidated earnings to return to healthy, predictable growth...'에서 확인되지 않음. 메디케어 상한 개선은 article 제목에도 언급되지 않아 출처로 뒷받침되지 않음"
+        },
+        "evidenceCount": 32
+      }
     }
   ]
 };

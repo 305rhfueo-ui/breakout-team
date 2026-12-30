@@ -1,0 +1,742 @@
+{
+ "ticker": "AXON",
+ "date": "2026-12-31",
+ "session": "2026-12-30",
+ "source": "list",
+ "plan": {
+  "ticker": "AXON",
+  "name": "액손 엔터프라이즈",
+  "sector": "Industrials",
+  "industry": "Aerospace & Defense",
+  "price": 433.05999755859375,
+  "grade": "C",
+  "state": "pre",
+  "pivot": 458.67,
+  "stop": 437.54,
+  "distToPivotPct": -5.58,
+  "distToPivotAdr": -1.14,
+  "riskPerSharePct": 4.61,
+  "adrPct": 4.88,
+  "extensionAdr": 0.22,
+  "breakDate": null,
+  "metrics": {
+   "baseBars": 8,
+   "baseWeeks": 1.6,
+   "depthPct": 16,
+   "priorMovePct": 58.3,
+   "higherLows": 1,
+   "contraction": 1,
+   "closeRange10Adr": 2.6,
+   "surf10": 0.22,
+   "surf20": 1.29,
+   "slope20": 5.39,
+   "baseLow": 385.06,
+   "lastSwingLow": 385.06
+  },
+  "reasons": [
+   "선행 상승 +58%",
+   "✗ 베이스 1.6주",
+   "깊이 16%",
+   "저점 상승 1회",
+   "✗ 진폭 1배 · 10일 종가폭 2.6 ADR",
+   "10일선 +0.2 ADR · 20일선 +1.3 ADR",
+   "20일선 기울기 +5.39%"
+  ],
+  "earnings": null
+ },
+ "site": {
+  "rs": {
+   "m1": {
+    "v": 0.23106745911283366,
+    "pct": 98.33183047790803
+   },
+   "m3": {
+    "v": 0.16453640707326553,
+    "pct": 63.43552750225429
+   },
+   "m6": {
+    "v": -0.16015835838010078,
+    "pct": 15.464382326420198
+   }
+  },
+  "ret1m": 23.22,
+  "ret3m": 5.16,
+  "ret6m": -23.46,
+  "marketCap": "35.18B",
+  "volx": 0.66,
+  "volSurgeWk": 0.99,
+  "high52": 65.11,
+  "newHigh52": false,
+  "adr": 4.88,
+  "div50": 14.28,
+  "div200": -3.71,
+  "targetStatus": false,
+  "saleCy": 30.57,
+  "saleNy": 26.64,
+  "epsCy": 3.56,
+  "epsNy": 31.07,
+  "cyTrend": -0.22,
+  "nyTrend": -1.56,
+  "est": {
+   "cyCur": 7.09365,
+   "cy30": 7.1093,
+   "nyCur": 9.2976,
+   "ny30": 9.44448
+  },
+  "fs": {
+   "sale": [
+    35.28,
+    33.75,
+    38.53
+   ],
+   "ni": [
+    -18.52,
+    92.44,
+    -97.97
+   ],
+   "opm": [
+    5.17,
+    3.62,
+    -6.29
+   ],
+   "updated": "2026-09-07 06:58:13"
+  },
+  "qualifiedBy": [],
+  "top2Since": {
+   "m1": "2026-12-30",
+   "m3": null,
+   "m6": null
+  },
+  "top2Streak": {
+   "m1": 1,
+   "m3": 0,
+   "m6": 0
+  }
+ },
+ "eye": null,
+ "detail": {
+  "fetchedAt": "2026-12-31",
+  "nameKo": "액손 엔터프라이즈",
+  "nameEn": "AXON ENTERPRISE INC",
+  "financials": {
+   "profitLabel": "영업이익",
+   "marginLabel": "영업이익률",
+   "unit": "USD",
+   "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001069183&type=10-Q",
+   "quarters": [
+    {
+     "periodEnd": "2026-09-30",
+     "derived": false,
+     "revenue": 908554000,
+     "profit": 42080000,
+     "netIncome": 57006000,
+     "margin": 4.6,
+     "yoy": {
+      "revenue": 27.8,
+      "profit": 2076.5,
+      "netIncome": 2707.8,
+      "priorEnd": "2025-09-30"
+     }
+    },
+    {
+     "periodEnd": "2026-06-30",
+     "derived": false,
+     "revenue": 904389000,
+     "profit": 46778000,
+     "netIncome": 29427000,
+     "margin": 5.2,
+     "yoy": {
+      "revenue": 35.3,
+      "profit": 4615.3,
+      "netIncome": -18.5,
+      "priorEnd": "2025-06-30"
+     }
+    },
+    {
+     "periodEnd": "2026-03-31",
+     "derived": false,
+     "revenue": 807345000,
+     "profit": 29243000,
+     "netIncome": 169312000,
+     "margin": 3.6,
+     "yoy": {
+      "revenue": 33.7,
+      "profit": 432.6,
+      "netIncome": 92.4,
+      "priorEnd": "2025-03-31"
+     }
+    },
+    {
+     "periodEnd": "2025-12-31",
+     "derived": true,
+     "revenue": 796724000,
+     "profit": -50118000,
+     "netIncome": 2745000,
+     "margin": -6.3,
+     "yoy": {
+      "revenue": 38.5,
+      "profit": -218.1,
+      "netIncome": -98,
+      "priorEnd": "2024-12-31"
+     }
+    }
+   ]
+  },
+  "news": {
+   "items": [
+    {
+     "title": "Investors Heavily Search Axon Enterprise, Inc (AXON): Here is What You Need to Know",
+     "url": "https://www.nasdaq.com/articles/investors-heavily-search-axon-enterprise-inc-axon-here-what-you-need-know",
+     "date": "2026-12-30",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Axon Enterprise, Inc. Completes Secondary Closing and Tender Offer Settlement for Skydio Investment",
+     "url": "https://www.nasdaq.com/articles/axon-enterprise-inc-completes-secondary-closing-and-tender-offer-settlement-skydio",
+     "date": "2026-12-29",
+     "publisher": "Fintel"
+    },
+    {
+     "title": "Axon vs. Woodward: Which Aerospace & Defense Stock is a Better Pick?",
+     "url": "https://www.nasdaq.com/articles/axon-vs-woodward-which-aerospace-defense-stock-better-pick",
+     "date": "2026-12-29",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Axon Enterprise vs. Monday.com: Which Stock Is a Better Buy for 2027?",
+     "url": "https://www.nasdaq.com/articles/axon-enterprise-vs-mondaycom-which-stock-better-buy-2027",
+     "date": "2026-12-23",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "AXON Gains From Strength in Dedrone Platform: Will the Momentum Last?",
+     "url": "https://www.nasdaq.com/articles/axon-gains-strength-dedrone-platform-will-momentum-last",
+     "date": "2026-12-23",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Arista Networks vs. Axon Enterprise: Which Company Is Enjoying the Better Revenue Trend?",
+     "url": "https://www.nasdaq.com/articles/arista-networks-vs-axon-enterprise-which-company-enjoying-better-revenue-trend",
+     "date": "2026-12-22",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "Adobe vs. Axon Enterprise: Is the Software Publisher or Taser Maker Seeing the Better Revenue Trend?",
+     "url": "https://www.nasdaq.com/articles/adobe-vs-axon-enterprise-software-publisher-or-taser-maker-seeing-better-revenue-trend",
+     "date": "2026-12-21",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "Can Axon Boost Margin Performance Amid Cost Pressures?",
+     "url": "https://www.nasdaq.com/articles/can-axon-boost-margin-performance-amid-cost-pressures",
+     "date": "2026-12-17",
+     "publisher": "Zacks"
+    }
+   ]
+  },
+  "filings": [
+   {
+    "form": "8-K",
+    "filingDate": "2026-12-29",
+    "itemsKo": [
+     "2.01",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1069183/000162828026081411/axon-20261222.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-11-25",
+    "itemsKo": [
+     "임원 변동"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1069183/000162828026075976/axon-20261119.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-11-18",
+    "itemsKo": [
+     "기타 중요사건",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1069183/000162828026074663/axon-20261113.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-11-05",
+    "itemsKo": [
+     "중요 계약 체결",
+     "3.02",
+     "Reg FD 공시",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1069183/000162828026071150/axon-20261105.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-11-05",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1069183/000162828026071086/axon-20261105.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-09-21",
+    "itemsKo": [
+     "중요 계약 체결",
+     "2.03",
+     "Reg FD 공시",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1069183/000119312526395997/d476163d8k.htm"
+   }
+  ],
+  "krReports": {
+   "total": 0,
+   "reports": []
+  }
+ },
+ "detailNote": null,
+ "reportPdfs": [],
+ "cnbc": [
+  {
+   "title": "Flock, Axon dodge Senate hearing after invite from Chair Josh Hawley",
+   "url": "https://www.cnbc.com/2026/09/23/flock-axon-senate-hearing-josh-hawley.html",
+   "date": "2026-09-23",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Stocks making the biggest moves midday: Skyworks, Axon, Dave & Buster's, Revvity",
+   "url": "https://www.cnbc.com/2026/09/15/stocks-making-the-biggest-moves-midday-swks-axon-play-rvty.html",
+   "date": "2026-09-15",
+   "publisher": "CNBC",
+   "kind": "article"
+  }
+ ],
+ "kis": {
+  "ticker": "AXON",
+  "fetchedAt": "2026-12-31",
+  "source": "한국투자증권 Open API",
+  "per": 138.21,
+  "pbr": 9.34,
+  "eps": 3.12,
+  "bps": 46.22,
+  "shares": 81432700,
+  "marketCapM": 35159,
+  "high52": 665.065,
+  "high52Date": "2026-07-07",
+  "low52": 289.685,
+  "low52Date": "2026-11-20",
+  "last": 431.75,
+  "prevClose": 429.63,
+  "nameKo": "액손 엔터프라이즈",
+  "nameEn": "AXON ENTERPRISE INC",
+  "listedOn": "2017-09-06",
+  "exchange": "나스닥",
+  "listedShares": 81432700
+ },
+ "estimates": {
+  "ticker": "AXON",
+  "url": "https://finance.yahoo.com/quote/AXON/analysis/",
+  "fetchedAt": "2026-12-31",
+  "source": "Yahoo Finance",
+  "periods": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "eps": 1.95,
+    "epsLow": 1.57,
+    "epsHigh": 2.41,
+    "epsYearAgo": 2.15,
+    "epsAnalysts": 19,
+    "epsGrowth": -9.2,
+    "epsCur": "USD",
+    "rev": 1004490680,
+    "revAnalysts": 16,
+    "revYearAgo": 796724000,
+    "revGrowth": 26.1,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "eps": 1.97,
+    "epsLow": 1.53,
+    "epsHigh": 2.54,
+    "epsYearAgo": 1.61,
+    "epsAnalysts": 17,
+    "epsGrowth": 22.4,
+    "epsCur": "USD",
+    "rev": 1017425460,
+    "revAnalysts": 13,
+    "revYearAgo": 807345000,
+    "revGrowth": 26,
+    "revCur": "USD"
+   },
+   {
+    "period": "0y",
+    "endDate": "2026-12-31",
+    "eps": 7.09,
+    "epsLow": 6.35,
+    "epsHigh": 7.62,
+    "epsYearAgo": 6.85,
+    "epsAnalysts": 21,
+    "epsGrowth": 3.6,
+    "epsCur": "USD",
+    "rev": 3629231040,
+    "revAnalysts": 19,
+    "revYearAgo": 2779536000,
+    "revGrowth": 30.6,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1y",
+    "endDate": "2027-12-31",
+    "eps": 9.3,
+    "epsLow": 7.81,
+    "epsHigh": 10.96,
+    "epsYearAgo": 7.09,
+    "epsAnalysts": 21,
+    "epsGrowth": 31.1,
+    "epsCur": "USD",
+    "rev": 4595921220,
+    "revAnalysts": 19,
+    "revYearAgo": 3629231040,
+    "revGrowth": 26.6,
+    "revCur": "USD"
+   }
+  ],
+  "changes": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "cur": "USD",
+    "now": 1.95,
+    "d7": 0,
+    "d30": 0.1,
+    "d90": -14.4,
+    "ago90": 2.28,
+    "up7": 2,
+    "up30": 2,
+    "down7": 15,
+    "down30": 15
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "cur": "USD",
+    "now": 1.97,
+    "d7": 0.2,
+    "d30": 2.1,
+    "d90": -10.6,
+    "ago90": 2.2,
+    "up7": 2,
+    "up30": 1,
+    "down7": 13,
+    "down30": 14
+   },
+   {
+    "period": "0y",
+    "endDate": "2026-12-31",
+    "cur": "USD",
+    "now": 7.09,
+    "d7": 0,
+    "d30": -0.2,
+    "d90": -7.5,
+    "ago90": 7.67,
+    "up7": 2,
+    "up30": 2,
+    "down7": 16,
+    "down30": 16
+   },
+   {
+    "period": "+1y",
+    "endDate": "2027-12-31",
+    "cur": "USD",
+    "now": 9.3,
+    "d7": -0.4,
+    "d30": -1.6,
+    "d90": -11.9,
+    "ago90": 10.55,
+    "up7": 1,
+    "up30": 0,
+    "down7": 17,
+    "down30": 18
+   }
+  ],
+  "surprises": [
+   {
+    "quarter": "2026-09-30",
+    "actual": 1.72,
+    "estimate": 1.89,
+    "surprisePct": -8.9,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-06-30",
+    "actual": 1.88,
+    "estimate": 1.84,
+    "surprisePct": 2,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-03-31",
+    "actual": 1.61,
+    "estimate": 1.6,
+    "surprisePct": 0.8,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2025-12-31",
+    "actual": 2.15,
+    "estimate": 1.6,
+    "surprisePct": 34.5,
+    "cur": "USD"
+   }
+  ],
+  "beats": 3,
+  "ratings": {
+   "upgrades": 0,
+   "downgrades": 0,
+   "initiations": 1,
+   "ptRaised": 0,
+   "ptLowered": 8,
+   "total": 9,
+   "recent": [
+    {
+     "date": "2026-12-11",
+     "firm": "Canaccord Genuity",
+     "action": "init",
+     "from": null,
+     "to": "Buy",
+     "ptAction": "Announces",
+     "pt": 490,
+     "ptPrior": null
+    },
+    {
+     "date": "2026-12-11",
+     "firm": "B of A Securities",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Lowers",
+     "pt": 630,
+     "ptPrior": 700
+    },
+    {
+     "date": "2026-11-09",
+     "firm": "Barclays",
+     "action": "main",
+     "from": "Overweight",
+     "to": "Overweight",
+     "ptAction": "Lowers",
+     "pt": 507,
+     "ptPrior": 688
+    },
+    {
+     "date": "2026-11-07",
+     "firm": "JP Morgan",
+     "action": "main",
+     "from": "Overweight",
+     "to": "Overweight",
+     "ptAction": "Lowers",
+     "pt": 610,
+     "ptPrior": 755
+    },
+    {
+     "date": "2026-11-06",
+     "firm": "RBC Capital",
+     "action": "main",
+     "from": "Outperform",
+     "to": "Outperform",
+     "ptAction": "Lowers",
+     "pt": 615,
+     "ptPrior": 735
+    },
+    {
+     "date": "2026-11-06",
+     "firm": "Piper Sandler",
+     "action": "reit",
+     "from": "Overweight",
+     "to": "Overweight",
+     "ptAction": "Lowers",
+     "pt": 540,
+     "ptPrior": 561
+    },
+    {
+     "date": "2026-11-06",
+     "firm": "Needham",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Lowers",
+     "pt": 500,
+     "ptPrior": 750
+    },
+    {
+     "date": "2026-10-26",
+     "firm": "TD Cowen",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Lowers",
+     "pt": 800,
+     "ptPrior": 825
+    },
+    {
+     "date": "2026-10-20",
+     "firm": "Piper Sandler",
+     "action": "main",
+     "from": "Overweight",
+     "to": "Overweight",
+     "ptAction": "Lowers",
+     "pt": 561,
+     "ptPrior": 732
+    }
+   ]
+  },
+  "nextEarnings": {
+   "date": "2027-02-24",
+   "upcoming": true,
+   "estimated": true
+  }
+ },
+ "chart": {
+  "lastBar": "2026-12-30",
+  "numbers": {
+   "price": 433.06,
+   "ma20": 405.87,
+   "ma50": 378.96,
+   "ma150": 463.01,
+   "distMA50": 14.28,
+   "periodHigh": 885.92,
+   "pullbackFromHigh": -51.12,
+   "volRatio20": 0.62,
+   "dryUpRatio": 0.59
+  },
+  "last10": [
+   {
+    "d": "2026-12-16",
+    "o": 388.81,
+    "h": 394.43,
+    "l": 376.48,
+    "c": 391.28,
+    "v": 1148200,
+    "clsPos": 82,
+    "gapPct": -0.8
+   },
+   {
+    "d": "2026-12-17",
+    "o": 389.36,
+    "h": 418.39,
+    "l": 385.06,
+    "c": 414.61,
+    "v": 1736200,
+    "clsPos": 89,
+    "gapPct": -0.49
+   },
+   {
+    "d": "2026-12-18",
+    "o": 421.64,
+    "h": 442.45,
+    "l": 420.22,
+    "c": 440.81,
+    "v": 3297300,
+    "clsPos": 93,
+    "gapPct": 1.7
+   },
+   {
+    "d": "2026-12-21",
+    "o": 444.6,
+    "h": 458.67,
+    "l": 438.69,
+    "c": 445.76,
+    "v": 1415600,
+    "clsPos": 35,
+    "gapPct": 0.86
+   },
+   {
+    "d": "2026-12-22",
+    "o": 443.64,
+    "h": 451.01,
+    "l": 430.9,
+    "c": 431.99,
+    "v": 1118100,
+    "clsPos": 5,
+    "gapPct": -0.48
+   },
+   {
+    "d": "2026-12-23",
+    "o": 430.3,
+    "h": 432.85,
+    "l": 420.23,
+    "c": 423.93,
+    "v": 784400,
+    "clsPos": 29,
+    "gapPct": -0.39
+   },
+   {
+    "d": "2026-12-24",
+    "o": 426.79,
+    "h": 451,
+    "l": 424.5,
+    "c": 440.53,
+    "v": 769800,
+    "clsPos": 60,
+    "gapPct": 0.67
+   },
+   {
+    "d": "2026-12-28",
+    "o": 433.65,
+    "h": 436.95,
+    "l": 424.57,
+    "c": 432,
+    "v": 867900,
+    "clsPos": 60,
+    "gapPct": -1.56
+   },
+   {
+    "d": "2026-12-29",
+    "o": 431.78,
+    "h": 436.46,
+    "l": 423.03,
+    "c": 429.63,
+    "v": 726700,
+    "clsPos": 49,
+    "gapPct": -0.05
+   },
+   {
+    "d": "2026-12-30",
+    "o": 430.38,
+    "h": 441.02,
+    "l": 428.37,
+    "c": 433.06,
+    "v": 840583,
+    "clsPos": 37,
+    "gapPct": 0.17
+   }
+  ],
+  "png3m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/AXON-3m.png",
+  "png6m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/AXON-6m.png"
+ },
+ "market": {
+  "verdict": "green",
+  "ko": "🟢 10일선이 20일선을 넘은 지 3일째, 둘 다 오르는 중 — 새로 사기 가장 좋은 구간",
+  "finraKo": "🟢 빚내서 산 주식(마진부채)이 1년 전보다 +12.1% — 정상 범위",
+  "finraLevel": "normal"
+ },
+ "nDeep": {
+  "nVerdict": "충족",
+  "headline": "대드론 장비와 AI 소프트웨어가 매출을 끌고, 마진은 장비 쪽에서 눌린다",
+  "researchedOn": "2026-11-27"
+ }
+}

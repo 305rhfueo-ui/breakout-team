@@ -1,0 +1,637 @@
+{
+ "ticker": "CRAI",
+ "date": "2026-12-31",
+ "session": "2026-12-30",
+ "source": "list",
+ "plan": {
+  "ticker": "CRAI",
+  "name": "CRA 인터내셔널",
+  "sector": "Industrials",
+  "industry": "Consulting Services",
+  "price": 237.25999450683594,
+  "grade": "B",
+  "state": "pre",
+  "pivot": 241.26,
+  "stop": 235.59,
+  "distToPivotPct": -1.66,
+  "distToPivotAdr": -0.69,
+  "riskPerSharePct": 2.35,
+  "adrPct": 2.39,
+  "extensionAdr": 1,
+  "breakDate": null,
+  "metrics": {
+   "baseBars": 23,
+   "baseWeeks": 4.6,
+   "depthPct": 8.7,
+   "priorMovePct": 53.7,
+   "higherLows": 0,
+   "contraction": 0.99,
+   "closeRange10Adr": 2.2,
+   "surf10": 1,
+   "surf20": 0.8,
+   "slope20": 0.46,
+   "baseLow": 220.16,
+   "lastSwingLow": 220.16
+  },
+  "reasons": [
+   "선행 상승 +54%",
+   "베이스 4.6주",
+   "깊이 8.7%",
+   "✗ 저점 상승 0회",
+   "진폭 0.99배 · 10일 종가폭 2.2 ADR",
+   "10일선 +1 ADR · 20일선 +0.8 ADR",
+   "20일선 기울기 +0.46%"
+  ],
+  "earnings": null
+ },
+ "site": {
+  "rs": {
+   "m1": {
+    "v": 0.01912058381257397,
+    "pct": 73.26420198376915
+   },
+   "m3": {
+    "v": 0.5022728367813656,
+    "pct": 98.42200180342651
+   },
+   "m6": {
+    "v": 0.5607195922608849,
+    "pct": 96.16771866546439
+   }
+  },
+  "ret1m": 2.03,
+  "ret3m": 38.93,
+  "ret6m": 48.63,
+  "marketCap": "1.47B",
+  "volx": 1.38,
+  "volSurgeWk": 1.54,
+  "high52": 98.34,
+  "newHigh52": false,
+  "adr": 2.39,
+  "div50": 9.68,
+  "div200": 36.48,
+  "targetStatus": false,
+  "saleCy": 11.03,
+  "saleNy": 4.77,
+  "epsCy": 4.7,
+  "epsNy": 11.61,
+  "cyTrend": -0.56,
+  "nyTrend": 2.34,
+  "est": {
+   "cyCur": 8.61667,
+   "cy30": 8.665,
+   "nyCur": 9.61667,
+   "ny30": 9.39667
+  },
+  "fs": {
+   "sale": [
+    12.81,
+    10.52,
+    11.63
+   ],
+   "ni": [
+    11.46,
+    -38.1,
+    -11.77
+   ],
+   "opm": [
+    11.17,
+    8.97,
+    10.48
+   ],
+   "updated": "2026-09-07 07:38:03"
+  },
+  "qualifiedBy": [],
+  "top2Since": {
+   "m1": null,
+   "m3": "2026-12-30",
+   "m6": null
+  },
+  "top2Streak": {
+   "m1": 0,
+   "m3": 1,
+   "m6": 0
+  }
+ },
+ "eye": null,
+ "detail": {
+  "fetchedAt": "2026-12-31",
+  "nameKo": "CRA 인터내셔널",
+  "nameEn": "CRA INTERNATIONAL INC",
+  "financials": {
+   "profitLabel": "영업이익",
+   "marginLabel": "영업이익률",
+   "unit": "USD",
+   "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001053706&type=10-Q",
+   "quarters": [
+    {
+     "periodEnd": "2026-10-03",
+     "derived": false,
+     "revenue": 214917000,
+     "profit": 23893000,
+     "netIncome": 13906000,
+     "margin": 11.1,
+     "yoy": {
+      "revenue": 15.6,
+      "profit": 38.8,
+      "netIncome": 21.2,
+      "priorEnd": "2025-09-27"
+     }
+    },
+    {
+     "periodEnd": "2026-07-04",
+     "derived": false,
+     "revenue": 210815000,
+     "profit": 23541000,
+     "netIncome": 13508000,
+     "margin": 11.2,
+     "yoy": {
+      "revenue": 12.8,
+      "profit": 19.3,
+      "netIncome": 11.4,
+      "priorEnd": "2025-06-28"
+     }
+    },
+    {
+     "periodEnd": "2026-04-04",
+     "derived": false,
+     "revenue": 200975000,
+     "profit": 18032000,
+     "netIncome": 11132000,
+     "margin": 9,
+     "yoy": {
+      "revenue": 10.5,
+      "profit": -29.4,
+      "netIncome": -38.2,
+      "priorEnd": "2025-03-29"
+     }
+    },
+    {
+     "periodEnd": "2026-01-03",
+     "derived": true,
+     "revenue": 196963000,
+     "profit": 20638000,
+     "netIncome": 13203000,
+     "margin": 10.5,
+     "yoy": {
+      "revenue": 11.6,
+      "profit": -3.8,
+      "netIncome": -12.2,
+      "priorEnd": "2024-12-28"
+     }
+    }
+   ]
+  },
+  "news": {
+   "items": [
+    {
+     "title": "HCKT or CRAI: Which Is the Better Value Stock Right Now?",
+     "url": "https://www.nasdaq.com/articles/hckt-or-crai-which-better-value-stock-right-now",
+     "date": "2026-12-22",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Why CRA International (CRAI) is a Top Momentum Stock for the Long-Term",
+     "url": "https://www.nasdaq.com/articles/why-cra-international-crai-top-momentum-stock-long-term",
+     "date": "2026-12-10",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Here's Why Investors Should Retain CRAI Stock in Their Portfolios",
+     "url": "https://www.nasdaq.com/articles/heres-why-investors-should-retain-crai-stock-their-portfolios",
+     "date": "2026-12-09",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Why CRA International (CRAI) is a Top Value Stock for the Long-Term",
+     "url": "https://www.nasdaq.com/articles/why-cra-international-crai-top-value-stock-long-term",
+     "date": "2026-12-08",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "CRA International: 3 Key Takeaways for Long-Term Investors",
+     "url": "https://www.nasdaq.com/articles/cra-international-3-key-takeaways-long-term-investors",
+     "date": "2026-12-06",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "CRAI Stock Surges 51% in 6 Months: Here's What Investors Should Know",
+     "url": "https://www.nasdaq.com/articles/crai-stock-surges-51-6-months-heres-what-investors-should-know",
+     "date": "2026-11-24",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Reminder - CRA International (CRAI) Goes Ex-Dividend Soon",
+     "url": "https://www.nasdaq.com/articles/reminder-cra-international-crai-goes-ex-dividend-soon",
+     "date": "2026-11-23",
+     "publisher": "BNK Invest"
+    },
+    {
+     "title": "CRA International (CRAI) is a Top-Ranked Momentum Stock: Should You Buy?",
+     "url": "https://www.nasdaq.com/articles/cra-international-crai-top-ranked-momentum-stock-should-you-buy",
+     "date": "2026-11-23",
+     "publisher": "Zacks"
+    }
+   ]
+  },
+  "filings": [
+   {
+    "form": "8-K",
+    "filingDate": "2026-11-05",
+    "itemsKo": [
+     "실적 발표",
+     "Reg FD 공시",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1053706/000105370626000046/crai-20261105.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-08-06",
+    "itemsKo": [
+     "실적 발표",
+     "Reg FD 공시",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1053706/000105370626000020/crai-20260806.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-07-22",
+    "itemsKo": [
+     "주주총회 표결"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1053706/000110465926085804/tm2621034d1_8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-05-07",
+    "itemsKo": [
+     "실적 발표",
+     "Reg FD 공시",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1053706/000105370626000013/crai-20260507.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-04-02",
+    "itemsKo": [
+     "임원 변동",
+     "Reg FD 공시",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1053706/000110465926039161/tm2610933d1_8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-02-26",
+    "itemsKo": [
+     "실적 발표",
+     "Reg FD 공시",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1053706/000105370626000005/crai-20260225.htm"
+   }
+  ],
+  "krReports": {
+   "total": 0,
+   "reports": []
+  }
+ },
+ "detailNote": null,
+ "reportPdfs": [],
+ "cnbc": [],
+ "kis": {
+  "ticker": "CRAI",
+  "fetchedAt": "2026-12-31",
+  "source": "한국투자증권 Open API",
+  "per": 29.97,
+  "pbr": 7.77,
+  "eps": 7.97,
+  "bps": 30.78,
+  "shares": 6277120,
+  "marketCapM": 1500,
+  "high52": 241.26,
+  "high52Date": "2026-12-04",
+  "low52": 130.8376,
+  "low52Date": "2026-05-13",
+  "last": 238.98,
+  "prevClose": 234.22,
+  "nameKo": "CRA 인터내셔널",
+  "nameEn": "CRA INTERNATIONAL INC",
+  "listedOn": null,
+  "exchange": "나스닥",
+  "listedShares": 6277120
+ },
+ "estimates": {
+  "ticker": "CRAI",
+  "url": "https://finance.yahoo.com/quote/CRAI/analysis/",
+  "fetchedAt": "2026-12-31",
+  "source": "Yahoo Finance",
+  "periods": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "eps": 2.28,
+    "epsLow": 2.17,
+    "epsHigh": 2.48,
+    "epsYearAgo": 2.06,
+    "epsAnalysts": 3,
+    "epsGrowth": 10.7,
+    "epsCur": "USD",
+    "rev": 207765000,
+    "revAnalysts": 3,
+    "revYearAgo": 196963000,
+    "revGrowth": 5.5,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "eps": 2.05,
+    "epsLow": 1.89,
+    "epsHigh": 2.21,
+    "epsYearAgo": 1.99,
+    "epsAnalysts": 2,
+    "epsGrowth": 3,
+    "epsCur": "USD",
+    "rev": 208119000,
+    "revAnalysts": 1,
+    "revYearAgo": 200975000,
+    "revGrowth": 3.6,
+    "revCur": "USD"
+   },
+   {
+    "period": "0y",
+    "endDate": "2026-12-31",
+    "eps": 8.62,
+    "epsLow": 8.51,
+    "epsHigh": 8.82,
+    "epsYearAgo": 8.23,
+    "epsAnalysts": 3,
+    "epsGrowth": 4.7,
+    "epsCur": "USD",
+    "rev": 834469670,
+    "revAnalysts": 3,
+    "revYearAgo": 751583000,
+    "revGrowth": 11,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1y",
+    "endDate": "2027-12-31",
+    "eps": 9.62,
+    "epsLow": 9.57,
+    "epsHigh": 9.69,
+    "epsYearAgo": 8.62,
+    "epsAnalysts": 3,
+    "epsGrowth": 11.6,
+    "epsCur": "USD",
+    "rev": 874284670,
+    "revAnalysts": 3,
+    "revYearAgo": 834469670,
+    "revGrowth": 4.8,
+    "revCur": "USD"
+   }
+  ],
+  "changes": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "cur": "USD",
+    "now": 2.28,
+    "d7": 0,
+    "d30": -1.9,
+    "d90": 1.6,
+    "ago90": 2.24,
+    "up7": 0,
+    "up30": 2,
+    "down7": 0,
+    "down30": 1
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "cur": "USD",
+    "now": 2.05,
+    "d7": 0,
+    "d30": 0,
+    "d90": -6.2,
+    "ago90": 2.19,
+    "up7": 0,
+    "up30": 0,
+    "down7": 1,
+    "down30": 1
+   },
+   {
+    "period": "0y",
+    "endDate": "2026-12-31",
+    "cur": "USD",
+    "now": 8.62,
+    "d7": 0,
+    "d30": -0.6,
+    "d90": 1.7,
+    "ago90": 8.47,
+    "up7": 0,
+    "up30": 2,
+    "down7": 0,
+    "down30": 1
+   },
+   {
+    "period": "+1y",
+    "endDate": "2027-12-31",
+    "cur": "USD",
+    "now": 9.62,
+    "d7": 0,
+    "d30": 2.3,
+    "d90": 0.6,
+    "ago90": 9.56,
+    "up7": 1,
+    "up30": 2,
+    "down7": 0,
+    "down30": 1
+   }
+  ],
+  "surprises": [
+   {
+    "quarter": "2026-09-30",
+    "actual": 2.19,
+    "estimate": 2.07,
+    "surprisePct": 5.6,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-06-30",
+    "actual": 2.16,
+    "estimate": 2.15,
+    "surprisePct": 0.6,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-03-31",
+    "actual": 1.99,
+    "estimate": 2.02,
+    "surprisePct": -1.6,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2025-12-31",
+    "actual": 2.06,
+    "estimate": 2.07,
+    "surprisePct": -0.3,
+    "cur": "USD"
+   }
+  ],
+  "beats": 2,
+  "ratings": {
+   "upgrades": 0,
+   "downgrades": 0,
+   "initiations": 0,
+   "ptRaised": 0,
+   "ptLowered": 0,
+   "total": 0,
+   "recent": []
+  },
+  "nextEarnings": {
+   "date": "2027-02-25",
+   "upcoming": true,
+   "estimated": true
+  }
+ },
+ "chart": {
+  "lastBar": "2026-12-30",
+  "numbers": {
+   "price": 237.26,
+   "ma20": 232.71,
+   "ma50": 216.63,
+   "ma150": 181.47,
+   "distMA50": 9.52,
+   "periodHigh": 241.26,
+   "pullbackFromHigh": -1.66,
+   "volRatio20": 1.35,
+   "dryUpRatio": 0.99
+  },
+  "last10": [
+   {
+    "d": "2026-12-16",
+    "o": 228.01,
+    "h": 229.25,
+    "l": 220.16,
+    "c": 225.01,
+    "v": 73900,
+    "clsPos": 53,
+    "gapPct": -1.25
+   },
+   {
+    "d": "2026-12-17",
+    "o": 221.63,
+    "h": 232.36,
+    "l": 221.63,
+    "c": 230.42,
+    "v": 89500,
+    "clsPos": 82,
+    "gapPct": -1.5
+   },
+   {
+    "d": "2026-12-18",
+    "o": 230.41,
+    "h": 236.29,
+    "l": 229.19,
+    "c": 229.74,
+    "v": 145800,
+    "clsPos": 8,
+    "gapPct": 0
+   },
+   {
+    "d": "2026-12-21",
+    "o": 229.49,
+    "h": 231.92,
+    "l": 228.55,
+    "c": 230.56,
+    "v": 42500,
+    "clsPos": 60,
+    "gapPct": -0.11
+   },
+   {
+    "d": "2026-12-22",
+    "o": 232.06,
+    "h": 234,
+    "l": 231.09,
+    "c": 232.16,
+    "v": 68900,
+    "clsPos": 37,
+    "gapPct": 0.65
+   },
+   {
+    "d": "2026-12-23",
+    "o": 230.81,
+    "h": 233.33,
+    "l": 229.06,
+    "c": 229.06,
+    "v": 68000,
+    "clsPos": 0,
+    "gapPct": -0.58
+   },
+   {
+    "d": "2026-12-24",
+    "o": 231.21,
+    "h": 232.65,
+    "l": 229.13,
+    "c": 232.58,
+    "v": 55400,
+    "clsPos": 98,
+    "gapPct": 0.94
+   },
+   {
+    "d": "2026-12-28",
+    "o": 232.75,
+    "h": 236.55,
+    "l": 232.44,
+    "c": 234.91,
+    "v": 109300,
+    "clsPos": 60,
+    "gapPct": 0.07
+   },
+   {
+    "d": "2026-12-29",
+    "o": 234.91,
+    "h": 235.8,
+    "l": 233.72,
+    "c": 234.22,
+    "v": 78900,
+    "clsPos": 24,
+    "gapPct": 0
+   },
+   {
+    "d": "2026-12-30",
+    "o": 233.6,
+    "h": 240.1,
+    "l": 232.79,
+    "c": 237.26,
+    "v": 117480,
+    "clsPos": 61,
+    "gapPct": -0.26
+   }
+  ],
+  "png3m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/CRAI-3m.png",
+  "png6m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/CRAI-6m.png"
+ },
+ "market": {
+  "verdict": "green",
+  "ko": "🟢 10일선이 20일선을 넘은 지 3일째, 둘 다 오르는 중 — 새로 사기 가장 좋은 구간",
+  "finraKo": "🟢 빚내서 산 주식(마진부채)이 1년 전보다 +12.1% — 정상 범위",
+  "finraLevel": "normal"
+ },
+ "nDeep": {
+  "nVerdict": "부분 충족",
+  "headline": "새 제품이 아니라 2025년부터 영입한 시니어 컨설턴트와 소송·규제 수요가 매출 15.6% 증가를 끌고 있다",
+  "researchedOn": "2026-11-24"
+ }
+}

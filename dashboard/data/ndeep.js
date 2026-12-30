@@ -1,5 +1,5 @@
 window.NDEEP_DATA = {
-  "generated": "2026-12-30",
+  "generated": "2026-12-31",
   "v": 2,
   "items": {
     "MRNA": {
@@ -186445,6 +186445,577 @@ window.NDEEP_DATA = {
         "saleNy": 5.92,
         "epsCy": 113.38,
         "epsNy": 2.84
+      }
+    },
+    "CVLT": {
+      "ticker": "CVLT",
+      "headline": "SaaS 구독 전환이 매출과 마진을 함께 끌어올리는 중, 신제품은 아직 숫자 없음",
+      "nVerdict": "충족",
+      "drivers": [
+        {
+          "what": "Commvault Cloud 구독·SaaS 전환 — 영구 라이선스를 팔던 회사가 기간제 구독과 클라우드 서비스로 매출 구조를 바꾸는 중",
+          "kind": "service",
+          "stage": "이익 기여 중",
+          "since": "",
+          "basis": [
+            {
+              "id": "d1-b1",
+              "statement": "구독 매출이 1년 전보다 21% 늘어 전체 매출의 86%를 차지했고(1년 전 81%), 회사는 매출 13% 증가가 주로 구독 제품 성장 때문이라고 적었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "컴볼트 10-Q 경영진 설명 (2026-10-28)",
+                  "publisher": "Commvault Systems (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1169561/000116956126000035/cvlt-20260930.htm",
+                  "date": "2026-10-28",
+                  "quote": "Total revenues increased $36.2 million, or 13%, for the three months ended September 30, 2026, primarily driven by growth across our subscription offerings, including term-based license, term-based support, and SaaS revenue. Total subscription revenue increased $46.2 million, or 21%, and represented 86% of total revenue compared to 81% in the prior-year period, reflecting continued customer adoption of our subscription-based offerings and the ongoing shift away from perpetual license and support products.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1-b2",
+              "statement": "회사는 SaaS 매출이 1년 전보다 33% 늘어난 이유를 SaaS 사업 확대와 과거·당기에 맺은 계약의 매출 인식으로 설명한다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "컴볼트 10-Q 경영진 설명 (2026-10-28)",
+                  "publisher": "Commvault Systems (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1169561/000116956126000035/cvlt-20260930.htm",
+                  "date": "2026-10-28",
+                  "quote": "SaaS revenue increased 33% year over year, driven by the continued expansion of our SaaS business and the recognition of revenue from SaaS contracts entered into in current and prior periods. Term-based support revenue increased 15% year over year, reflecting the maintenance and related support components of active term-based license contracts.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "revenueImpact": [
+            {
+              "id": "d1-r1",
+              "statement": "9월 분기 구독 매출은 269백만 달러로 1년 전보다 21% 늘었고, 그 안의 SaaS 매출은 106백만 달러로 33% 늘었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "컴볼트 2027 회계연도 2분기 실적 보도자료 (2026-10-27)",
+                  "publisher": "Commvault Systems (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1169561/000116956126000032/q2fy27pressrelease.htm",
+                  "date": "2026-10-27",
+                  "quote": "• Subscription revenue was $269 million, up 21% year over year, inclusive of: \n◦ SaaS revenue of $106 million, up 33% year over year",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1-r2",
+              "statement": "계약 기준 연환산 매출인 구독 ARR 은 1,104백만 달러로 1년 전보다 20% 늘었고, 분기 중 늘어난 금액만 51백만 달러다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "컴볼트 2027 회계연도 2분기 실적 보도자료 (2026-10-27)",
+                  "publisher": "Commvault Systems (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1169561/000116956126000032/q2fy27pressrelease.htm",
+                  "date": "2026-10-27",
+                  "quote": "• Subscription ARR grew to $1,104 million, up 20% year over year \n◦ Constant currency subscription ARR was $1,107 million, with fiscal Q2 net new subscription ARR of $51 million on a constant currency basis using March 31, 2026 spot rates",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1-r3",
+              "statement": "클라우드 부분만 떼어 본 SaaS ARR 은 454.4백만 달러로 1년 전 335.7백만 달러보다 35% 늘었지만, 증가율은 1년 전의 56%보다 낮아졌다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "컴볼트 10-Q 경영진 설명 (2026-10-28)",
+                  "publisher": "Commvault Systems (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1169561/000116956126000035/cvlt-20260930.htm",
+                  "date": "2026-10-28",
+                  "quote": "SaaS ARR | $ | 454.4 | $ | 335.7 | \n% Growth | 35 | % | 56 | %",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "profitImpact": [
+            {
+              "id": "d1-p1",
+              "statement": "SaaS 매출총이익률이 70.0%로 1년 전 63.5%에서 올랐고, 회사는 인프라·제품 최적화와 규모 확대, 대형 클라우드 사업자와의 계약 조건 개선을 이유로 든다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "컴볼트 10-Q 경영진 설명 (2026-10-28)",
+                  "publisher": "Commvault Systems (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1169561/000116956126000035/cvlt-20260930.htm",
+                  "date": "2026-10-28",
+                  "quote": "Cost of SaaS revenue increased $2.6 million for the three months ended September 30, 2026, primarily due to higher infrastructure costs to support growth in our SaaS offerings. SaaS gross margin increased to 70.0% from 63.5% in the prior-year period, reflecting infrastructure and product optimization initiatives, increased scale, and improved economics under strategic agreements with our hyperscale cloud partners. As our SaaS business continues to represent a larger percentage of total revenue, changes in hosting cost, utilization, and operating efficiencies may have a meaningful impact on consolidated gross margin.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1-p2",
+              "statement": "회계 기준 영업이익은 30백만 달러로 영업이익률 9.7%, 일회성과 주식보상을 뺀 회사 기준(비GAAP) 영업이익은 68백만 달러로 21.9%였다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "컴볼트 2027 회계연도 2분기 실적 보도자료 (2026-10-27)",
+                  "publisher": "Commvault Systems (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1169561/000116956126000032/q2fy27pressrelease.htm",
+                  "date": "2026-10-27",
+                  "quote": "• Income from operations (EBIT) was $30 million, an operating margin of 9.7% \n• Non-GAAP EBIT 3 was $68 million, an operating margin of 21.9%",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "expectedGrowth": [
+            {
+              "id": "d1-g1",
+              "statement": "회사 가이던스(회사가 내놓은 전망)는 2027 회계연도 구독 매출 1,127~1,133백만 달러, 구독 ARR 1,205~1,215백만 달러, 회사 기준 영업이익률 21.0~21.5%, 잉여현금흐름 255~265백만 달러다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "컴볼트 2027 회계연도 2분기 실적 보도자료 (2026-10-27)",
+                  "publisher": "Commvault Systems (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1169561/000116956126000032/q2fy27pressrelease.htm",
+                  "date": "2026-10-27",
+                  "quote": "• Subscription revenue is expected to be between $1,127 million and $1,133 million \n• Subscription ARR is expected to be between $1,205 million and $1,215 million \n1 \n• Non-GAAP EBIT margin is expected to be between 21.0% and 21.5% \n• Free cash flow is expected to be between $255 million and $265 million",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1-g2",
+              "statement": "같은 회사 전망에서 다음 분기(2027 회계연도 3분기) 구독 매출은 293~297백만 달러, 회사 기준 영업이익률은 20.5~21.0%로 제시됐다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "컴볼트 2027 회계연도 2분기 실적 보도자료 (2026-10-27)",
+                  "publisher": "Commvault Systems (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1169561/000116956126000032/q2fy27pressrelease.htm",
+                  "date": "2026-10-27",
+                  "quote": "• Subscription revenue is expected to be between $293 million and $297 million \n• Non-GAAP EBIT margin is expected to be between 20.5% and 21.0%",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "counter": [
+            {
+              "id": "d1-c1",
+              "statement": "구독이 커지는 만큼 옛 제품이 줄어, 9월 분기에 영구 라이선스 매출 4.9백만 달러와 영구 지원 매출 7.1백만 달러가 빠졌다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "컴볼트 10-Q 경영진 설명 (2026-10-28)",
+                  "publisher": "Commvault Systems (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1169561/000116956126000035/cvlt-20260930.htm",
+                  "date": "2026-10-28",
+                  "quote": "These increases were partially offset by decreases of $4.9 million in perpetual license revenue and $7.1 million in perpetual support revenue, reflecting the continued transition of our business toward subscription-based offerings.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1-c2",
+              "statement": "회사는 기간제 라이선스 매출이 갱신 시점·계약 기간·계절성에 따라 분기마다 흔들릴 수 있다고 못박았다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "컴볼트 10-Q 경영진 설명 (2026-10-28)",
+                  "publisher": "Commvault Systems (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1169561/000116956126000035/cvlt-20260930.htm",
+                  "date": "2026-10-28",
+                  "quote": "Term-based license revenue increased 13% year over year, led by a 17% increase in revenue from transactions greater than $0.1 million, while revenue from transactions less than $0.1 million remained generally consistent with the prior-year period. Term-based license revenue may fluctuate from period to period based on renewal timing, contract duration, and seasonal purchasing patterns across our global markets.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "what": "신규 제품 — Commvault Active Directory Pre Recover(계정 관리 시스템을 몇 시간이 아니라 몇 분 만에 깨끗하게 복구) 및 Threat Scan 과 Google Threat Intelligence 연동",
+          "kind": "product",
+          "stage": "출시",
+          "since": "2026-10",
+          "basis": [
+            {
+              "id": "d2-b1",
+              "statement": "회사는 계정 복구 시간을 몇 시간에서 몇 분으로 줄이도록 설계한 Active Directory Pre Recover 를 새로 내놨다고 밝혔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "컴볼트 2027 회계연도 2분기 실적 보도자료 (2026-10-27)",
+                  "publisher": "Commvault Systems (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1169561/000116956126000032/q2fy27pressrelease.htm",
+                  "date": "2026-10-27",
+                  "quote": "• Commvault introduced Commvault Active Directory Pre Recover, a new Identity Resilience innovation designed to reduce clean recovery of Active Directory from hours to minutes.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d2-b2",
+              "statement": "같은 분기에 위협 탐지 기능 Threat Scan 을 구글의 위협 정보와 연동하고, 미 연방 인증(FedRAMP High)을 받은 복원 서비스를 관리형 서비스 사업자까지 확대했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "컴볼트 2027 회계연도 2분기 실적 보도자료 (2026-10-27)",
+                  "publisher": "Commvault Systems (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1169561/000116956126000032/q2fy27pressrelease.htm",
+                  "date": "2026-10-27",
+                  "quote": "• Commvault expanded its FedRAMP High Authorized Cyber Resilience Services to managed services providers for protection and recovery of sensitive government data while supporting evolving federal cybersecurity requirements. \n• Commvault integrated Threat Scan with Google Threat Intelligence to help organizations identify clean recovery points faster and accelerate recovery following cyberattacks.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "revenueImpact": [],
+          "profitImpact": [],
+          "expectedGrowth": [],
+          "counter": [
+            {
+              "id": "d2-c1",
+              "statement": "회사 스스로 경쟁 요인과 소프트웨어 제품 개발·판매에 따르는 어려움·지연을 위험으로 적어 두었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "컴볼트 2027 회계연도 2분기 실적 보도자료 (2026-10-27)",
+                  "publisher": "Commvault Systems (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1169561/000116956126000032/q2fy27pressrelease.htm",
+                  "date": "2026-10-27",
+                  "quote": "This press release may contain forward-looking statements, including statements regarding financial projections, which are subject to risks and uncertainties, such as those related to our restructuring plans, competitive factors, difficulties and delays inherent in the development, manufacturing, marketing and sale of software products and related services, general economic conditions, outcome of litigation and others.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "what": "마이크로소프트와 맺은 다년 전략적 파트너십 — 컴볼트의 복원 솔루션을 애저(Azure)에서 기본 제공 서비스로 판매",
+          "kind": "contract",
+          "stage": "발표만",
+          "since": "2026-07",
+          "basis": [
+            {
+              "id": "d3-b1",
+              "statement": "회사는 자사 AI·사이버 복원 솔루션을 마이크로소프트 애저의 기본 제공 서비스로 파는 다년 전략적 파트너십을 발표했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "컴볼트 2027 회계연도 1분기 실적 보도자료 (2026-07-28)",
+                  "publisher": "Commvault Systems (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1169561/000116956126000020/q1fy27pressrelease.htm",
+                  "date": "2026-07-28",
+                  "quote": "• Commvault and Microsoft announced a multi-year strategic partnership to offer Commvault's AI and cyber resilience solutions as a native ISV service on Microsoft Azure, underscoring the importance of AI and resilience for enterprises.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "revenueImpact": [
+            {
+              "id": "d3-r1",
+              "statement": "근거 없음(출처에 없는 숫자라 제거됨)",
+              "evidence_level": "no_source",
+              "sources": [
+                {
+                  "title": "컴볼트 10-Q 경영진 설명 (2026-10-28)",
+                  "publisher": "Commvault Systems (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1169561/000116956126000035/cvlt-20260930.htm",
+                  "date": "2026-10-28",
+                  "quote": "Transactions through third‑party cloud marketplace providers represented approximately 12% of our total revenues for the six months ended September 30, 2026 and less than 10% of our total revenues for the six months ended September 30, 2025.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ],
+              "statementOriginal": "제3자 클라우드 장터를 거친 거래가 9월까지 6개월 매출의 약 12%를 차지해, 1년 전 10% 미만에서 올라왔다.",
+              "stripped": true
+            }
+          ],
+          "profitImpact": [
+            {
+              "id": "d3-p1",
+              "statement": "회사는 SaaS 매출총이익률이 70.0%로 1년 전 63.5%에서 오른 이유 가운데 하나로 대형 클라우드 사업자와의 전략적 계약 조건 개선을 들었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "컴볼트 10-Q 경영진 설명 (2026-10-28)",
+                  "publisher": "Commvault Systems (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1169561/000116956126000035/cvlt-20260930.htm",
+                  "date": "2026-10-28",
+                  "quote": "SaaS gross margin increased to 70.0% from 63.5% in the prior-year period, reflecting infrastructure and product optimization initiatives, increased scale, and improved economics under strategic agreements with our hyperscale cloud partners.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "expectedGrowth": [],
+          "counter": []
+        }
+      ],
+      "growthLink": "코드 33 을 보면 매출 증가율은 13.3% → 11.4% → 13.1% 로 제자리걸음이지만, 순이익률은 4.7% → 6.7% → 9.3% 로 3분기 연속 올랐다. 회사가 직접 밝힌 원인은 이익률 쪽에 붙는다 — SaaS 매출총이익률이 63.5%에서 70.0%로 오르면서(인프라·제품 최적화, 규모 확대, 대형 클라우드 사업자와의 계약 조건 개선) 전체 매출총이익률도 80.1%에서 81.2%로 올라갔고, 판매·관리비는 1% 줄었다. 다만 이익 증가분에는 영업과 무관한 이자수익이 3.1백만 달러에서 8.4백만 달러로 늘어난 몫도 섞여 있어, 순이익률 가속 전부를 신제품이 만들었다고 보기는 어렵다.",
+      "quality": {
+        "newProduct": [
+          {
+            "id": "q1-1",
+            "statement": "회사는 계정 복구 시간을 몇 시간에서 몇 분으로 줄이도록 설계한 Active Directory Pre Recover 를 새로 내놨다고 밝혔다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "컴볼트 2027 회계연도 2분기 실적 보도자료 (2026-10-27)",
+                "publisher": "Commvault Systems (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1169561/000116956126000032/q2fy27pressrelease.htm",
+                "date": "2026-10-27",
+                "quote": "• Commvault introduced Commvault Active Directory Pre Recover, a new Identity Resilience innovation designed to reduce clean recovery of Active Directory from hours to minutes.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "q1-2",
+            "statement": "회사는 데이터 증가와 고도화된 사이버 공격, AI 도입, 하이브리드·멀티 클라우드 확산이 업계 조건을 바꾸고 있다고 설명한다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "컴볼트 10-Q 경영진 설명 (2026-10-28)",
+                "publisher": "Commvault Systems (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1169561/000116956126000035/cvlt-20260930.htm",
+                "date": "2026-10-28",
+                "quote": "Our industry continues to be reshaped by accelerating data growth, increasingly sophisticated cyberattacks, the rapid adoption of artificial intelligence (\"AI\"), and the expansion of hybrid, multi-cloud, cloud-native, and software-as-a-service (\"SaaS\") environments.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "marketShare": [
+          {
+            "id": "q2-2",
+            "statement": "기존 고객이 쓰는 구독 금액은 1년 사이 113%로 늘었지만, 1년 전의 114%보다는 조금 낮아졌다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "컴볼트 10-Q 경영진 설명 (2026-10-28)",
+                "publisher": "Commvault Systems (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1169561/000116956126000035/cvlt-20260930.htm",
+                "date": "2026-10-28",
+                "quote": "Subscription NRR | 113 | % | 114 | %",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "marketStructure": [],
+        "salesMargin": [
+          {
+            "id": "q4-1",
+            "statement": "회사는 가격·패키지를 새로 짜는 전략 작업에 돈을 썼고, 그 비용을 일회성으로 분류해 회사 기준 이익에서 뺐다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "컴볼트 2027 회계연도 2분기 실적 보도자료 (2026-10-27)",
+                "publisher": "Commvault Systems (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1169561/000116956126000032/q2fy27pressrelease.htm",
+                "date": "2026-10-27",
+                "quote": "13. These charges relate to a non-routine business expense incurred during the first quarter of fiscal 2027 associated with strategic pricing and packaging initiatives. Given the non-recurring nature of the matter, these costs have been excluded from non-GAAP results as they are episodic in nature, directly tied to a discrete strategic initiative, and not reflective of ongoing operating performance.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "q4-2",
+            "statement": "판매·마케팅비는 13.3백만 달러, 11% 늘었는데 대부분 인원 증가와 판매 수수료·상여 등 보상 증가분 9.6백만 달러 때문이다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "컴볼트 10-Q 경영진 설명 (2026-10-28)",
+                "publisher": "Commvault Systems (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1169561/000116956126000035/cvlt-20260930.htm",
+                "date": "2026-10-28",
+                "quote": "– Sales and marketing expenses increased $13.3 million, or 11%, primarily driven by a $9.6 million increase in employee compensation and related expenses, including higher sales commissions, bonuses, and payroll taxes associated with increased headcount and higher revenue levels.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "costProductivity": [
+          {
+            "id": "q5-1",
+            "statement": "비용 구조를 다듬으려는 구조조정 계획 두 건이 진행 중이며, 인력 감축·기술 전환·사무실 정리와 일부 국가 사업 철수가 포함되고 대부분의 비용은 9월 말까지 이미 반영됐다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "컴볼트 2027 회계연도 2분기 실적 보도자료 (2026-10-27)",
+                "publisher": "Commvault Systems (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1169561/000116956126000032/q2fy27pressrelease.htm",
+                "date": "2026-10-27",
+                "quote": "8. Restructuring charges relate to two plans designed to optimize our cost structure, enhance organizational agility, align resources with strategic priorities, and reorganize our business technology function. These initiatives include workforce reductions, technology transitions, office lease closures, and the exit of operations in certain jurisdictions. The related charges primarily consist of severance and associated employee termination costs, stock‑based compensation expense resulting from modification events, and office closure and exit charges. As of September 30, 2026, the majority of these costs have been incurred and the remaining activities are anticipated to be completed in fiscal 2027.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "q5-2",
+            "statement": "전체 매출원가는 3.8백만 달러 늘었지만 SaaS 인프라 비용이 늘어난 것이고, 전체 매출총이익률은 80.1%에서 81.2%로 올랐다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "컴볼트 10-Q 경영진 설명 (2026-10-28)",
+                "publisher": "Commvault Systems (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1169561/000116956126000035/cvlt-20260930.htm",
+                "date": "2026-10-28",
+                "quote": "Total cost of revenues increased $3.8 million for the three months ended September 30, 2026, primarily due to increased infrastructure costs associated with the continued expansion of our SaaS offerings. Gross margin increased to 81.2%, from 80.1% in the prior-year period.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ]
+      },
+      "narrative": "컴볼트에서 지금 숫자를 만드는 '새로운 것'은 한 가지다. 영구 라이선스를 팔던 회사가 기간제 구독과 클라우드 서비스로 옮겨 가는 전환이다. 9월 분기 구독 매출은 269백만 달러로 1년 전보다 21% 늘어 전체 매출의 86%를 차지했고(1년 전 81%), 그 안의 SaaS 매출은 106백만 달러로 33% 늘었다. 계약 기준 연환산 매출인 구독 ARR 은 1,104백만 달러로 20% 증가했고, 클라우드 부분만 떼어 본 SaaS ARR 은 454.4백만 달러다. 이익 쪽 효과가 더 분명하다 — SaaS 매출총이익률이 1년 전 63.5%에서 70.0%로 올랐고, 회사는 그 이유로 인프라·제품 최적화와 규모 확대, 대형 클라우드 사업자와의 계약 조건 개선을 들었다. 그 결과 회계 기준 영업이익은 30백만 달러(영업이익률 9.7%), 일회성과 주식보상을 뺀 회사 기준 영업이익은 68백만 달러(21.9%)가 됐다. 회사 가이던스(회사가 내놓은 전망)는 2027 회계연도 구독 매출 1,127~1,133백만 달러와 회사 기준 영업이익률 21.0~21.5%다. 10월에 내놓은 신제품인 Active Directory Pre Recover 와 Threat Scan·구글 위협 정보 연동, 7월에 발표한 마이크로소프트 애저 파트너십은 아직 매출·이익 기여를 숫자로 보여 준 적이 없어 기대로만 남아 있다. 꺾일 수 있는 지점은 세 가지다. 옛 영구 라이선스 매출이 계속 빠지고 있고(9월 분기에 라이선스 4.9백만 달러·지원 7.1백만 달러 감소), 한 파트너가 6개월 매출의 31%를 차지하고 있으며, SaaS 호스팅 비용이 늘면 이익률 개선이 멈플 수 있다고 회사 스스로 적었다.",
+      "watch": [
+        "다음 분기 구독 매출이 회사 전망 293~297백만 달러 안에 들어오는지, SaaS 매출 증가율이 30%대를 지키는지",
+        "SaaS 매출총이익률이 70.0% 위에서 더 오르는지 — 클라우드 인프라 비용이 늘면 이익률 개선이 멈춘다는 점을 회사가 직접 경고했다",
+        "분기 중 늘어난 구독 ARR 이 51백만 달러 수준 위로 유지되는지, 기존 고객 확장률이 113%에서 더 내려가지 않는지",
+        "신제품(Active Directory Pre Recover·Threat Scan)과 마이크로소프트 애저 파트너십이 매출·ARR 기여 숫자로 처음 언급되는지"
+      ],
+      "sourceGap": "실적 발표 콜 원고와 국내 증권사 리포트가 없어 신제품·파트너십의 매출 기여 추정치와 고객 수는 확인하지 못했다.",
+      "factcheck": {
+        "verdict": "partial",
+        "removed": [
+          "d3-c1",
+          "q2-1"
+        ],
+        "reasons": [
+          "d3-c1: statement의 '매출의 약 90%가 간접 유통망을 거친다'는 숫자가 quote에 없음. 출처에는 파트너 A 31%, 파트너 B 12%만 있음",
+          "q2-1: statement의 '최고경영자는 AI 환경에서 점유율을 계속 가져올 위치에 있다고 말했다'는 부분이 quote에 없음. 가트너 15년 연속 리더 사실만 출처에 있음"
+        ],
+        "narrativeFixed": true
+      },
+      "narrativeOriginal": "컴볼트에서 지금 숫자를 만드는 '새로운 것'은 한 가지다. 영구 라이선스를 팔던 회사가 기간제 구독과 클라우드 서비스로 옮겨 가는 전환이다. 9월 분기 구독 매출은 269백만 달러로 1년 전보다 21% 늘어 전체 매출의 86%를 차지했고(1년 전 81%), 그 안의 SaaS 매출은 106백만 달러로 33% 늘었다. 계약 기준 연환산 매출인 구독 ARR 은 1,104백만 달러로 20% 증가했고, 클라우드 부분만 떼어 본 SaaS ARR 은 454.4백만 달러다. 이익 쪽 효과가 더 분명하다 — SaaS 매출총이익률이 1년 전 63.5%에서 70.0%로 올랐고, 회사는 그 이유로 인프라·제품 최적화와 규모 확대, 대형 클라우드 사업자와의 계약 조건 개선을 들었다. 그 결과 회계 기준 영업이익은 30백만 달러(영업이익률 9.7%), 일회성과 주식보상을 뺀 회사 기준 영업이익은 68백만 달러(21.9%)가 됐다. 회사 가이던스(회사가 내놓은 전망)는 2027 회계연도 구독 매출 1,127~1,133백만 달러와 회사 기준 영업이익률 21.0~21.5%다. 10월에 내놓은 신제품인 Active Directory Pre Recover 와 Threat Scan·구글 위협 정보 연동, 7월에 발표한 마이크로소프트 애저 파트너십은 아직 매출·이익 기여를 숫자로 보여 준 적이 없어 기대로만 남아 있다. 꺾일 수 있는 지점은 세 가지다. 옛 영구 라이선스 매출이 계속 빠지고 있고(9월 분기에 라이선스 4.9백만 달러·지원 7.1백만 달러 감소), 매출의 약 90%가 간접 유통망을 거치는데 파트너 한 곳이 31%를 차지하며, SaaS 호스팅 비용이 늘면 이익률 개선이 멈출 수 있다고 회사 스스로 적었다.",
+      "status": "done",
+      "v": 2,
+      "researchedOn": "2026-12-31",
+      "asOf": "2026-10-28",
+      "why": "신규",
+      "docs": [
+        {
+          "label": "실적 보도자료 (2026-10-27)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1169561/000116956126000032/q2fy27pressrelease.htm",
+          "filingDate": "2026-10-27"
+        },
+        {
+          "label": "실적 보도자료 (2026-07-28)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1169561/000116956126000020/q1fy27pressrelease.htm",
+          "filingDate": "2026-07-28"
+        },
+        {
+          "label": "10-Q 경영진 설명 (2026-10-28)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1169561/000116956126000035/cvlt-20260930.htm",
+          "filingDate": "2026-10-28"
+        }
+      ],
+      "code33": {
+        "rows": [
+          {
+            "periodEnd": "2026-09-30",
+            "revenueYoy": 13.1,
+            "netIncomeYoy": 97.6,
+            "netMargin": 9.3
+          },
+          {
+            "periodEnd": "2026-06-30",
+            "revenueYoy": 11.4,
+            "netIncomeYoy": -10,
+            "netMargin": 6.7
+          },
+          {
+            "periodEnd": "2026-03-31",
+            "revenueYoy": 13.3,
+            "netIncomeYoy": -52.7,
+            "netMargin": 4.7
+          }
+        ],
+        "rising": {
+          "revenue": false,
+          "netIncome": true,
+          "netMargin": true
+        },
+        "all": false
+      },
+      "quarters": [
+        {
+          "periodEnd": "2026-09-30",
+          "revenue": 312389000,
+          "netIncome": 29111000,
+          "yoy": {
+            "revenue": 13.1,
+            "profit": 143.2,
+            "netIncome": 97.6,
+            "priorEnd": "2025-09-30"
+          }
+        },
+        {
+          "periodEnd": "2026-06-30",
+          "revenue": 314131000,
+          "netIncome": 21139000,
+          "yoy": {
+            "revenue": 11.4,
+            "profit": 2.5,
+            "netIncome": -10,
+            "priorEnd": "2025-06-30"
+          }
+        },
+        {
+          "periodEnd": "2026-03-31",
+          "revenue": 311692000,
+          "netIncome": 14649000,
+          "yoy": {
+            "revenue": 13.3,
+            "profit": -37.7,
+            "netIncome": -52.7,
+            "priorEnd": "2025-03-31"
+          }
+        },
+        {
+          "periodEnd": "2025-12-31",
+          "revenue": 313832000,
+          "netIncome": 17782000,
+          "yoy": {
+            "revenue": 19.5,
+            "profit": 45.2,
+            "netIncome": 61.3,
+            "priorEnd": "2024-12-31"
+          }
+        }
+      ],
+      "consensus": {
+        "saleCy": 10.44,
+        "saleNy": 11.32,
+        "epsCy": 27.97,
+        "epsNy": 13.42
       }
     }
   }

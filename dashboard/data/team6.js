@@ -68,45 +68,13 @@ window.TEAM6_DATA = {
       "deep": {
         "status": "done",
         "ticker": "LSCC",
-        "company": "래티스 세미컨덕터는 쓰는 사람이 회로를 바꿀 수 있는 저전력 반도체(FPGA)를 만들어 판다. 주 고객은 AI 서버를 돌리는 데이터센터와 산업·임베디드 장비 업체다. 2026년 7월 AMI를 인수하면서 서버의 보안·제어·관리 소프트웨어까지 사업을 넓혔다.",
-        "lead": "실적이 1년 사이 두 배 넘게 뛴 반도체 회사가 12월 한 달 급등한 뒤 고점 바로 아래에서 쉬고 있다. 가장 강한 근거는 3분기 매출 2억 9,100만 달러(1년 전보다 118% 증가)와 그보다 더 높은 4분기 회사 전망치다. 가장 큰 걱정은 AMI 인수에 쓴 9억 2,500만 달러 차입과 474만 주 신주 발행, 그리고 주가가 이미 일부 증권사 목표가를 넘어섰다는 점이다. 횡보가 1.6주로 짧아 아직 자리가 다져지지 않았고, 피벗 190.79달러를 큰 거래량으로 넘지 못한 채 저점 163.30달러가 깨지면 이 그림은 틀어진다.",
-        "newsNarrative": "12월 주가를 민 것은 실적과 양자내성암호(양자컴퓨터로도 못 푸는 암호) 테마 두 가지다. 11월 2일 발표한 3분기 실적에서 매출이 1년 전보다 118% 늘고 4분기 전망도 더 높게 제시됐다. 12월 9일 CNBC 보도에서 도이체방크는 래티스를 보안 강화 흐름의 수혜주로 꼽으며 2023년 4월부터 이 분야를 먼저 짚은 회사라고 평가했다. 12월 17일에는 하루 8.5% 급등해 거래됐고, 증권사 목표가 상향이 12월에만 세 건 이어졌다.",
+        "company": "래티스 세미컨덕터는 쓰임에 맞게 기능을 바꿔 쓰는 소형 반도체(FPGA)를 만드는 회사다. AI 서버 안에서 시스템 제어·보드 관리·보안을 맡는 칩이 주력이고, 데이터센터 고객이 최근 성장 축이다. 2026년 7월 서버 관리 소프트웨어 업체 AMI를 인수해 하드웨어 옆에 소프트웨어를 붙였다.",
+        "lead": "데이터센터 AI 칩 수요 덕에 매출이 분기마다 더 빨리 늘고 있는 종목이다. 가장 강한 근거는 3분기 매출이 1년 전보다 118% 늘었고 회사가 2027년에도 최소 60% 성장을 본다는 점이다. 가장 큰 걱정은 값이다 — 최근 1년 매출의 약 33배에서 거래돼 성장이 한 번 삐끗하면 되돌림이 크다. 횡보가 1.8주로 짧고 현재가가 예비 손절 178.97 바로 위라, 이 선이 종가로 깨지면 지금 그림이 먼저 흔들린다.",
+        "newsNarrative": "12월 주가를 끌어올린 것은 데이터센터 AI 수요와 양자내성 암호 전환이라는 두 갈래 기대다. 11월 2일 발표한 3분기 실적에서 FPGA 매출이 약 90% 늘어 AI 서버 수요가 숫자로 확인됐다. 12월 9일에는 도이체방크가 양자내성 암호(PQC·양자컴퓨터로도 못 깨는 암호) 분야 선발주자라며 매수를 권했다. 다만 12월의 큰 상승일은 시총 20억 달러 이상 반도체 30곳 중 29곳이 함께 오른 날이어서 종목만의 힘으로 보기는 어렵다.",
         "recentNews": [
           {
             "id": "n1",
-            "statement": "3분기 매출이 2억 9,100만 달러로 1년 전보다 118% 늘었고, 비GAAP 주당순이익은 0.72달러로 약 160% 증가했다.",
-            "evidence_level": "sourced",
-            "sources": [
-              {
-                "title": "Lattice Semiconductor Reports Third Quarter 2026 Results (Exhibit 99.1)",
-                "publisher": "SEC EDGAR / Lattice Semiconductor",
-                "url": "https://www.sec.gov/Archives/edgar/data/855658/000143774926034452/ex_1012509.htm",
-                "date": "2026-11-02",
-                "quote": "We delivered record third quarter revenue of $291 million and non-GAAP EPS of $0.72, up 118% and approximately 160% year-over-year, respectively.",
-                "verified": "ok",
-                "httpStatus": 200
-              }
-            ]
-          },
-          {
-            "id": "n2",
-            "statement": "매출 증가의 축은 데이터센터 AI 수요였다 — FPGA 매출이 약 90% 늘었다.",
-            "evidence_level": "sourced",
-            "sources": [
-              {
-                "title": "Lattice Semiconductor Reports Third Quarter 2026 Results (Exhibit 99.1)",
-                "publisher": "SEC EDGAR / Lattice Semiconductor",
-                "url": "https://www.sec.gov/Archives/edgar/data/855658/000143774926034452/ex_1012509.htm",
-                "date": "2026-11-02",
-                "quote": "FPGA revenue grew approximately 90%, fueled by accelerating data center AI demand and continued momentum across Industrial & Embedded applications.",
-                "verified": "ok",
-                "httpStatus": 200
-              }
-            ]
-          },
-          {
-            "id": "n3",
-            "statement": "도이체방크는 12월 9일 래티스를 양자내성암호 분야의 선발주자로 꼽으며 매수의견을 냈다.",
+            "statement": "도이체방크가 래티스를 양자내성 암호 분야의 선발주자로 꼽으며 매수를 권했다 — 암호 교체 수요가 새 매출로 이어진다는 논리다.",
             "evidence_level": "sourced",
             "sources": [
               {
@@ -114,103 +82,129 @@ window.TEAM6_DATA = {
                 "publisher": "CNBC",
                 "url": "https://www.cnbc.com/2026/12/09/buy-this-early-mover-in-post-quantum-security-says-deutsche-bank.html",
                 "date": "2026-12-09",
-                "quote": "LSCC has been an early mover in PQC, first highlighting the opportunity as far back as April 2023,",
+                "quote": "LSCC has been an early mover in PQC, first highlighting the opportunity as far back as April 2023.",
                 "verified": "ok",
                 "httpStatus": 200
               }
             ]
           },
           {
-            "id": "n5",
-            "statement": "7월 27일 AMI 인수를 마무리했다 — 현금 약 10억 달러와 주식 약 520만 주를 치렀다.",
+            "id": "n2",
+            "statement": "11월 2일 3분기 실적을 발표했다 — 이번 12월 상승의 숫자 근거가 이 발표에서 나왔다.",
             "evidence_level": "sourced",
             "sources": [
               {
-                "title": "Lattice Semiconductor Form 8-K (Item 2.01 Completion of Acquisition)",
+                "title": "Form 8-K (2026-11-02) — Results of Operations and Financial Condition",
                 "publisher": "SEC EDGAR",
-                "url": "https://www.sec.gov/Archives/edgar/data/855658/000143774926024519/lscc20260723_8k.htm",
-                "date": "2026-07-27",
-                "quote": "the Company acquired AMI...for total consideration of approximately $1 billion in cash and approximately 5.2 million shares of Lattice common stock.",
+                "url": "https://www.sec.gov/Archives/edgar/data/855658/000143774926034452/lscc20260903_8k.htm",
+                "date": "2026-11-02",
+                "quote": "On November 2, 2026, the Company issued a press release announcing the Company's financial results for the quarter ended October 3, 2026.",
                 "verified": "ok",
                 "httpStatus": 200
               }
             ]
           },
           {
-            "id": "n6",
-            "statement": "12월 17일 주가가 하루 8.5% 올랐다.",
+            "id": "n3",
+            "statement": "12월의 큰 상승일은 반도체 업종이 통째로 오른 날이었다 — 업종 바람이 상승의 상당 부분을 설명한다.",
             "evidence_level": "sourced",
             "sources": [
               {
-                "title": "Lattice (LSCC) Surges 8.5%: Is This an Indication of Further Gains?",
-                "publisher": "Zacks / Nasdaq",
-                "url": "https://www.nasdaq.com/articles/lattice-lscc-surges-85-indication-further-gains",
-                "date": "2026-12-17",
-                "quote": "Lattice (LSCC) Surges 8.5%: Is This an Indication of Further Gains?",
-                "verified": "unverified",
-                "httpStatus": 0
+                "title": "What Sent Lattice Semiconductor Stock Higher?",
+                "publisher": "Trefis",
+                "url": "https://www.trefis.com/stock/lscc/articles/634571/what-sent-lattice-semiconductor-stock-higher/2026-12-14",
+                "date": "2026-12-14",
+                "quote": "The rise came on a strong day for chip stocks: 29 of the 30 other semiconductor companies with a market value of $2 billion or more rose too.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "n4",
+            "statement": "10월 21일 이사회를 8명에서 10명으로 늘리고 사외이사 2명을 새로 선임했다 — 사업 확장에 맞춘 지배구조 보강이다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Form 8-K (2026-10-22) — Election of Directors",
+                "publisher": "SEC EDGAR",
+                "url": "https://www.sec.gov/Archives/edgar/data/855658/000143774926033171/lscc20261021_8k.htm",
+                "date": "2026-10-22",
+                "quote": "On October 21, 2026, the Board of Directors (the \"Board\") of Lattice Semiconductor Corporation (the \"Company\") increased the authorized number of directors on the Board from 8 to 10 and appointed John McCool, age 67, and Raejeanne Skillern, age 56, to the Board, effective October 21, 2026.",
+                "verified": "ok",
+                "httpStatus": 200
               }
             ]
           }
         ],
-        "financialsNarrative": "매출은 네 분기 연속 가팔라지는 중이다. 2026년 1월 종료 분기 1억 4,580만 달러에서 10월 종료 분기 2억 9,100만 달러로 커졌고, 전년비 증가율도 24.2%에서 118.3%로 높아졌다. 회사가 내놓은 4분기 전망은 3억 2,500만~3억 4,500만 달러로 여기서 한 단계 더 올라간다. 다만 영업이익률은 15.3%(4월 분기) → 11.1%(7월 분기) → 8.2%(10월 분기)로 낮아졌다 — 매출이 커지는 속도만큼 이익이 따라오지 못하고 있다.",
+        "financialsNarrative": "매출이 분기를 지날수록 더 빨리 늘고 있다. 3분기 매출은 1년 전보다 118% 증가했고, 데이터센터가 속한 사업부만 보면 132% 늘었다. 다만 이익은 매출만큼 빠르지 않아 일반회계 기준 주당순이익은 0.08달러에 그쳤다. 회사는 4분기 매출을 3억2,500만~3억4,500만 달러로 제시해 성장이 이어진다고 봤다.",
         "financials": {
           "revenueTrend": [
             {
               "id": "r1",
-              "statement": "근거 없음(출처에 없는 숫자라 제거됨)",
-              "evidence_level": "no_source",
+              "statement": "3분기 매출이 1년 전보다 118% 늘었고 증가 속도가 네 분기 연속 빨라졌다 — 성장이 식는 신호는 아직 없다.",
+              "evidence_level": "sourced",
               "sources": [
                 {
-                  "title": "Lattice Semiconductor Reports Third Quarter 2026 Results (Exhibit 99.1)",
-                  "publisher": "SEC EDGAR / Lattice Semiconductor",
-                  "url": "https://www.sec.gov/Archives/edgar/data/855658/000143774926034452/ex_1012509.htm",
-                  "date": "2026-11-02",
-                  "quote": "Revenue for the third quarter of 2026 was $291.0 million",
+                  "title": "What Sent Lattice Semiconductor Stock Higher?",
+                  "publisher": "Trefis",
+                  "url": "https://www.trefis.com/stock/lscc/articles/634571/what-sent-lattice-semiconductor-stock-higher/2026-12-14",
+                  "date": "2026-12-14",
+                  "quote": "Total sales rose 118% in that quarter, and growth has sped up in each of the past four quarters.",
                   "verified": "ok",
                   "httpStatus": 200
                 }
-              ],
-              "statementOriginal": "3분기 매출은 2억 9,100만 달러로 1년 전보다 118.3% 늘었다.",
-              "stripped": true
+              ]
             },
             {
               "id": "r2",
-              "statement": "근거 없음(출처에 없는 숫자라 제거됨)",
-              "evidence_level": "no_source",
+              "statement": "데이터센터가 속한 사업부 매출이 같은 분기에 132% 늘었다 — 성장의 중심이 AI 서버 쪽에 있다.",
+              "evidence_level": "sourced",
               "sources": [
                 {
-                  "title": "Lattice Semiconductor 분기 실적 (SEC companyfacts)",
-                  "publisher": "SEC EDGAR",
-                  "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000855658&type=10-Q",
-                  "date": "2026-10-03",
-                  "quote": "\"periodEnd\": \"2026-10-03\", \"revenue\": 291035000, \"yoy\": { \"revenue\": 118.3 }",
+                  "title": "What Sent Lattice Semiconductor Stock Higher?",
+                  "publisher": "Trefis",
+                  "url": "https://www.trefis.com/stock/lscc/articles/634571/what-sent-lattice-semiconductor-stock-higher/2026-12-14",
+                  "date": "2026-12-14",
+                  "quote": "The company said revenue there rose 132% from a year earlier in the quarter that ended in early October.",
                   "verified": "ok",
                   "httpStatus": 200
                 }
-              ],
-              "statementOriginal": "분기 매출은 1억 4,579만 달러 → 1억 7,090만 달러 → 2억 108만 달러 → 2억 9,104만 달러로 네 분기 연속 늘었다.",
-              "stripped": true
+              ]
             }
           ],
           "profitTrend": [
             {
-              "id": "p2",
-              "statement": "근거 없음(출처에 없는 숫자라 제거됨)",
-              "evidence_level": "no_source",
+              "id": "p1",
+              "statement": "주력인 FPGA 매출이 약 90% 늘었고, 회사는 데이터센터 AI 수요를 그 동력으로 지목했다.",
+              "evidence_level": "sourced",
               "sources": [
                 {
-                  "title": "Lattice Semiconductor 분기 실적 (SEC companyfacts)",
+                  "title": "Lattice Semiconductor Q3 2026 Results Press Release (Exhibit 99.1)",
                   "publisher": "SEC EDGAR",
-                  "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000855658&type=10-Q",
-                  "date": "2026-10-03",
-                  "quote": "\"periodEnd\": \"2026-10-03\", \"profit\": 23968000, \"netIncome\": 11206000, \"margin\": 8.2",
+                  "url": "https://www.sec.gov/Archives/edgar/data/855658/000143774926034452/ex_1012509.htm",
+                  "date": "2026-11-02",
+                  "quote": "FPGA revenue grew approximately 90%, fueled by accelerating data center AI demand and continued momentum across Industrial & Embedded applications.",
                   "verified": "ok",
                   "httpStatus": 200
                 }
-              ],
-              "statementOriginal": "1년 전 적자(2026년 1월 종료 분기 순손실 765만 달러)에서 벗어나 10월 종료 분기 순이익 1,121만 달러를 냈지만, 영업이익률은 8.2%로 두 분기 전 15.3%보다 낮다.",
-              "stripped": true
+              ]
+            },
+            {
+              "id": "p2",
+              "statement": "일회성을 뺀 주당순이익은 0.72달러로 1년 전보다 약 160% 늘었지만, 회계상 주당순이익은 0.08달러에 머물렀다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "Lattice Semiconductor Q3 2026 Results Press Release (Exhibit 99.1)",
+                  "publisher": "SEC EDGAR",
+                  "url": "https://www.sec.gov/Archives/edgar/data/855658/000143774926034452/ex_1012509.htm",
+                  "date": "2026-11-02",
+                  "quote": "GAAP net income per diluted share: $0.08; non-GAAP: $0.72 (up approximately 160% year-over-year)",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
             }
           ],
           "guidance": [
@@ -220,29 +214,29 @@ window.TEAM6_DATA = {
               "evidence_level": "no_source",
               "sources": [
                 {
-                  "title": "Lattice Semiconductor Reports Third Quarter 2026 Results (Exhibit 99.1)",
-                  "publisher": "SEC EDGAR / Lattice Semiconductor",
+                  "title": "Lattice Semiconductor Q3 2026 Results Press Release (Exhibit 99.1)",
+                  "publisher": "SEC EDGAR",
                   "url": "https://www.sec.gov/Archives/edgar/data/855658/000143774926034452/ex_1012509.htm",
                   "date": "2026-11-02",
-                  "quote": "between $325 million and $345 million",
+                  "quote": "Expected revenue between $325–$345 million, with non-GAAP gross margin of \"72.0% plus or minus 1%\" and non-GAAP EPS guidance of \"$0.82 and $0.86 per share\"",
                   "verified": "ok",
                   "httpStatus": 200
                 }
               ],
-              "statementOriginal": "회사는 4분기 매출을 3억 2,500만~3억 4,500만 달러로 제시했다.",
+              "statementOriginal": "4분기 매출 전망은 3억2,500만~3억4,500만 달러, 일회성 제외 주당순이익은 0.82~0.86달러다.",
               "stripped": true
             },
             {
               "id": "g2",
-              "statement": "회사는 AMI 인수가 보안·제어·관리 분야의 기회를 크게 넓힌다고 밝혔다.",
+              "statement": "경영진은 2027년에도 매출이 최소 60% 늘 것으로 본다 — 성장이 1년 더 이어진다는 회사의 전망이다.",
               "evidence_level": "sourced",
               "sources": [
                 {
-                  "title": "Lattice Semiconductor Reports Third Quarter 2026 Results (Exhibit 99.1)",
-                  "publisher": "SEC EDGAR / Lattice Semiconductor",
-                  "url": "https://www.sec.gov/Archives/edgar/data/855658/000143774926034452/ex_1012509.htm",
-                  "date": "2026-11-02",
-                  "quote": "The addition of AMI meaningfully expands our opportunity in security, control and management solutions.",
+                  "title": "What Sent Lattice Semiconductor Stock Higher?",
+                  "publisher": "Trefis",
+                  "url": "https://www.trefis.com/stock/lscc/articles/634571/what-sent-lattice-semiconductor-stock-higher/2026-12-14",
+                  "date": "2026-12-14",
+                  "quote": "Management has said it expects revenue to grow at least 60% in 2027.",
                   "verified": "ok",
                   "httpStatus": 200
                 }
@@ -254,52 +248,34 @@ window.TEAM6_DATA = {
             "claims": [
               {
                 "id": "e1",
-                "statement": "2027년 주당순이익 예상치가 90일 전보다 36.7% 올랐고, 최근 30일 사이 상향한 애널리스트가 11명·하향은 0명이다.",
+                "statement": "도이체방크는 양자내성 암호 전환 수혜를 이유로 매수 의견을 냈다 — 암호 교체 수요를 새 성장 축으로 본다.",
                 "evidence_level": "sourced",
                 "sources": [
                   {
-                    "title": "LSCC Analyst Estimates",
-                    "publisher": "Yahoo Finance",
-                    "url": "https://finance.yahoo.com/quote/LSCC/analysis/",
-                    "date": "2026-12-29",
-                    "quote": "\"period\": \"+1y\", \"endDate\": \"2027-12-31\", \"cur\": \"USD\", \"now\": 4.39, \"d90\": 36.7, \"up30\": 11, \"down30\": 0",
+                    "title": "Buy this 'early mover' in post-quantum security, says Deutsche Bank",
+                    "publisher": "CNBC",
+                    "url": "https://www.cnbc.com/2026/12/09/buy-this-early-mover-in-post-quantum-security-says-deutsche-bank.html",
+                    "date": "2026-12-09",
+                    "quote": "LSCC has been an early mover in PQC, first highlighting the opportunity as far back as April 2023.",
                     "verified": "ok",
                     "httpStatus": 200
                   }
                 ]
-              },
-              {
-                "id": "e2",
-                "statement": "근거 없음(출처에 없는 숫자라 제거됨)",
-                "evidence_level": "no_source",
-                "sources": [
-                  {
-                    "title": "LSCC Analyst Ratings",
-                    "publisher": "Yahoo Finance",
-                    "url": "https://finance.yahoo.com/quote/LSCC/analysis/",
-                    "date": "2026-12-21",
-                    "quote": "\"date\": \"2026-12-21\", \"firm\": \"Stifel\", \"ptAction\": \"Raises\", \"pt\": 210, \"ptPrior\": 175",
-                    "verified": "ok",
-                    "httpStatus": 200
-                  }
-                ],
-                "statementOriginal": "12월에 스티펠이 목표가를 175달러에서 210달러로, 제프리스가 175달러에서 215달러로 올렸다.",
-                "stripped": true
               }
             ]
           }
         },
-        "estimatesNarrative": "애널리스트들은 전망치를 한 방향으로 올리고 있다. 2026년 주당순이익 예상치는 90일 전보다 17.8%, 2027년치는 36.7% 올랐고 최근 30일 하향 조정은 한 건도 없다(모두 미국 달러 기준). 최근 4개 분기 모두 예상치를 넘겼고 특히 3분기는 예상 0.55달러에 실제 0.72달러로 30% 웃돌았는데, 이는 매출이 1년 전보다 118% 늘어난 데서 나온 것이지 일회성 항목 때문이 아니다. 다만 최근 7일·30일 예상치 변화는 0%로, 상향 흐름은 12월 들어 멈춰 있다.",
+        "estimatesNarrative": "애널리스트 14명의 전망치가 한 방향으로만, 위로 움직였다. 올해 주당순이익 추정치는 90일 전 2.13달러에서 2.51달러로, 내년은 3.21달러에서 4.39달러로 올랐고 최근 30일 상향 11명·하향 0명이다. 최근 네 분기 모두 추정치를 웃돌았고 직전 분기는 30% 초과였는데, 그 바탕이 매출 급증이라 일회성으로 보기는 어렵다.",
         "canslim": [
           {
             "item": "C 최근 분기 이익",
             "status": "충족",
-            "evidence": "10월 종료 분기 순이익 1,121만 달러로 전년비 +301.1%, 매출 +118.3% (순이익 기준, 주식 수 변동 미반영)"
+            "evidence": "분기 매출 2억9,100만 달러로 전년비 118.3% 증가, 순이익 전년비 301.1% 증가 (순이익 기준, 주식 수 변동 미반영)"
           },
           {
             "item": "A 연간 이익 성장",
-            "status": "미충족",
-            "evidence": "최근 4분기 중 2026년 1월 종료 분기가 순손실로 전년비 -146.3%, 나머지 3분기는 +334.4%·+564.6%·+301.1%. 3년 추세와 자기자본이익률은 확인 불가 (순이익 기준, 주식 수 변동 미반영)"
+            "status": "확인 불가",
+            "evidence": "최근 4분기 중 3개 분기 순이익이 전년비 증가, 2026년 1월 마감 분기는 적자 · 3년 추세와 자기자본이익률 자료 없음 (순이익 기준, 주식 수 변동 미반영)"
           },
           {
             "item": "N 새로운 것",
@@ -308,13 +284,13 @@ window.TEAM6_DATA = {
           },
           {
             "item": "S 수급",
-            "status": "충족",
-            "evidence": "최근 5일 거래량이 20일 평균의 0.70배로 줄었고 마지막 봉은 0.63배. 시총 25.62B 달러, 유통주식 수는 확인 불가"
+            "status": "미충족",
+            "evidence": "최근 5일 거래량이 20일 평균의 0.72배로 기준 0.7배를 넘음 · 거래대금은 20일 평균의 0.99배 · 유통주식 수 확인 불가"
           },
           {
-            "item": "L 주도주",
+            "item": "L 주도주 여부",
             "status": "충족",
-            "evidence": "상대강도 상위 1개월 99.8%, 3개월 96.8%, 6개월 89.8%"
+            "evidence": "RS 상위 백분위 1개월 99.5 · 3개월 97.5 · 6개월 90.8"
           },
           {
             "item": "I 기관 보유",
@@ -324,21 +300,21 @@ window.TEAM6_DATA = {
           {
             "item": "M 시장 방향",
             "status": "충족",
-            "evidence": "시장 신호등 초록 — 10일선이 20일선 위, 둘 다 상승(넘은 지 2일째). 마진부채는 1년 전보다 +12.1%로 정상 범위"
+            "evidence": "시장 신호등 초록 · 마진부채 전년비 +12.1%로 정상 범위"
           }
         ],
         "risks": [
           {
             "id": "k1",
-            "statement": "AMI 인수 대금을 마련하려 9억 2,500만 달러를 빌렸다 — 이자 부담이 이익을 깎는다.",
+            "statement": "주가가 최근 1년 매출의 약 33배에서 거래된다 — 성장 기대가 이미 값에 들어가 있어 실망에 약하다.",
             "evidence_level": "sourced",
             "sources": [
               {
-                "title": "Lattice Semiconductor Form 8-K (Item 2.03)",
-                "publisher": "SEC EDGAR",
-                "url": "https://www.sec.gov/Archives/edgar/data/855658/000143774926024519/lscc20260723_8k.htm",
-                "date": "2026-07-27",
-                "quote": "The Company borrowed $925.0 million aggregate principal amount of loans under the delayed draw term loan facility pursuant to the Credit Agreement.",
+                "title": "Has The Story Under Lattice Stock Run Out?",
+                "publisher": "Trefis",
+                "url": "https://www.trefis.com/stock/lscc/articles2/637950/has-the-story-under-lattice-stock-run-out/2026-12-23",
+                "date": "2026-12-23",
+                "quote": "The shares trade at about 33 times sales over the past year, against about 3 times for the S&P 500, so investors are paying up front for a lot of growth.",
                 "verified": "ok",
                 "httpStatus": 200
               }
@@ -346,15 +322,47 @@ window.TEAM6_DATA = {
           },
           {
             "id": "k2",
-            "statement": "인수 대가로 474만 1,352주를 새로 발행해 기존 주주 몫이 줄었다(희석).",
+            "statement": "AMI 인수 대금으로 9억2,500만 달러를 빌렸다 — 이자 부담이 이익에 계속 남는다.",
             "evidence_level": "sourced",
             "sources": [
               {
-                "title": "Lattice Semiconductor Form 8-K (Item 3.02)",
+                "title": "Form 8-K (2026-07-27) — Creation of a Direct Financial Obligation",
                 "publisher": "SEC EDGAR",
                 "url": "https://www.sec.gov/Archives/edgar/data/855658/000143774926024519/lscc20260723_8k.htm",
                 "date": "2026-07-27",
-                "quote": "The Company issued 4,741,352 shares of Lattice common stock",
+                "quote": "on July 27, 2026, the Company borrowed $925.0 million aggregate principal amount of loans under the delayed draw term loan facility pursuant to the Credit Agreement.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "k3",
+            "statement": "인수 대가로 4,741,352주를 새로 발행했다 — 기존 주주 몫이 그만큼 줄어드는 희석이다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Form 8-K (2026-07-27) — Unregistered Sales of Equity Securities",
+                "publisher": "SEC EDGAR",
+                "url": "https://www.sec.gov/Archives/edgar/data/855658/000143774926024519/lscc20260723_8k.htm",
+                "date": "2026-07-27",
+                "quote": "on July 27, 2026, the Company issued 4,741,352 shares of Lattice common stock. This issuance and sale were exempt from registration under the Securities Act...pursuant to Section 4(a)(2) of the Securities Act.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "k4",
+            "statement": "하루 변동이 크다 — 11월 20일에는 하루에 약 11% 빠졌다가 12월에 다시 올랐다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Has The Story Under Lattice Stock Run Out?",
+                "publisher": "Trefis",
+                "url": "https://www.trefis.com/stock/lscc/articles2/637950/has-the-story-under-lattice-stock-run-out/2026-12-23",
+                "date": "2026-12-23",
+                "quote": "They still swing hard, falling about 11% on November 20 before jumping again in December.",
                 "verified": "ok",
                 "httpStatus": 200
               }
@@ -362,95 +370,87 @@ window.TEAM6_DATA = {
           }
         ],
         "structuralRisks": [
-          "매출 성장이 데이터센터 AI 수요에 크게 기대고 있어, 서버 투자가 식으면 바로 타격을 받는다.",
-          "인수한 AMI를 기존 반도체 사업에 붙이는 통합 작업이 아직 진행 중이다.",
-          "양자내성암호 수요는 아직 초기 단계라 실제 매출로 언제 얼마나 들어올지 정해지지 않았다."
+          "매출이 데이터센터 AI 서버 쪽에 쏠려 있어 그쪽 투자가 식으면 타격이 크다.",
+          "인수로 생긴 차입금이 남아 있어 실적이 흔들리면 이자 부담이 먼저 드러난다.",
+          "반도체 업종 전체 흐름에 주가가 함께 움직여 개별 호재만으로 버티기 어렵다."
         ],
         "chartCheck": [
           {
             "item": "선행 상승",
             "status": "충족",
-            "evidence": "선행 상승 112%, 최근 1개월 +57.91%"
+            "evidence": "선행 상승 112% · 최근 1개월 수익률 47.63%, 3개월 35.36%"
           },
           {
             "item": "횡보 길이",
             "status": "미충족",
-            "evidence": "베이스 8봉 = 1.6주로 2주에 못 미친다"
+            "evidence": "베이스 9봉, 1.8주 — 기준 2주에 못 미쳐 너무 짧음"
           },
           {
             "item": "저점 높아짐",
             "status": "충족",
-            "evidence": "저점 상승 1회, 진폭 0.83배로 폭이 좁아졌다"
+            "evidence": "저점 상승 1회 · 진폭 0.86배로 좁아짐"
           },
           {
             "item": "깊이",
-            "status": "충족",
-            "evidence": "깊이 14.4% = 2.1 ADR, 선행 상승 112%의 절반에 크게 못 미친다"
+            "status": "확인 불가",
+            "evidence": "근거 숫자를 입력 자료에서 찾지 못해 지웠다"
           },
           {
             "item": "이평선 위",
             "status": "충족",
-            "evidence": "현재가 180.67 > 20일선 159.56 > 50일선 127.38"
+            "evidence": "현재가 179.83 > 20일선 162.46 > 50일선 128.80"
           },
           {
             "item": "거래량 마름",
-            "status": "충족",
-            "evidence": "최근 5일 거래량이 20일 평균의 0.70배"
+            "status": "미충족",
+            "evidence": "최근 5일 거래량이 20일 평균의 0.72배 — 기준 0.7배를 약간 넘음"
           },
           {
             "item": "돌파 거래량",
             "status": "확인 불가",
-            "evidence": "아직 피벗 아래 — 밤에 20일 평균의 2배가 실리는지 본다"
+            "evidence": "아직 피벗 아래 · 마지막 봉 거래량은 20일 평균의 0.89배 — 밤에 2배가 실리는지 본다"
           },
           {
             "item": "피벗 거리",
             "status": "충족",
-            "evidence": "피벗 190.79까지 -5.3% = 0.79 ADR 아래"
+            "evidence": "피벗까지 -5.74%, 하루 변동폭의 0.87배 아래"
           },
           {
             "item": "손절 폭",
             "status": "충족",
-            "evidence": "예비 손절 폭 6.36% ≤ ADR 6.72%"
+            "evidence": "예비 손절 폭 6.2% ≤ 하루 변동폭 6.57%"
           },
           {
             "item": "10일선 이격",
             "status": "충족",
-            "evidence": "10일선 180.17 위 0.04 ADR"
+            "evidence": "10일선 182.43 대비 -0.22배 — 이평선에 붙어 있음"
           },
           {
             "item": "시장",
             "status": "충족",
-            "evidence": "시장 신호등 초록 — 10일선이 20일선 위, 둘 다 상승"
+            "evidence": "시장 신호등 초록 — 10일선이 20일선 위 3일째, 둘 다 상승"
           }
         ],
         "chartObservation": {
-          "base": "12월 급등 뒤 8봉(1.6주)째 옆으로 가고 있다. 베이스 저점은 163.30달러, 고점 대비 깊이는 14.4%로 ADR의 2.1배다. 저점이 한 번 높아졌고 진폭은 직전의 0.83배로 좁아졌다.",
-          "volume": "횡보에 들어서며 거래량이 줄었다. 12월 16~18일에는 683만·613만·785만 주가 실렸으나 12월 21일 이후로는 382만·387만·533만·166만·446만·341만 주로 내려왔다. 최근 5일 평균은 20일 평균의 0.70배, 마지막 봉은 0.63배다.",
-          "position": "현재가 180.67달러는 피벗 190.79달러보다 5.3%(0.79 ADR) 아래다. 예비 손절 178.65달러와는 1.1% 차이로, 손절 폭 6.36%는 ADR 6.72% 안에 들어온다. 10일선 180.17달러 바로 위(0.04 ADR)에 붙어 있다.",
-          "maStack": "가격이 20일선 159.56달러, 50일선 127.38달러, 150일선 128.49달러를 모두 위에 두고 있고 20일선 기울기는 +13.84%다. 다만 50일선과의 거리가 +41.84%로 멀다.",
-          "note": "그림과 숫자가 일치한다. 12월에 100달러대에서 190달러 근처까지 솟은 뒤 상단에서 봉이 겹치는 구간과, 그 구간에서 거래량 막대가 낮아지는 모습이 그대로 보인다."
+          "base": "12월 21일 190.79에서 고점을 찍은 뒤 9거래일, 약 1.8주 횡보했다. 기준인 2주에 못 미쳐 아직 짧은 구간이다.",
+          "volume": "횡보 동안 거래량이 완전히 마르지는 않았다. 최근 5일 거래량이 20일 평균의 0.72배로 기준선 0.7배를 조금 웃돈다. 최근 10봉에서는 12월 18일 784만 주가 가장 많고 12월 24일 166만 주가 가장 적었다.",
+          "position": "현재가 179.83은 피벗 190.79보다 5.74% 아래, 하루 변동폭으로는 0.87배 아래다. 예비 손절 178.97과는 1달러가 채 안 되는 차이로 거의 붙어 있다. 10일선 182.43보다 0.22배 아래라 이평선에서 떠 있지는 않다.",
+          "maStack": "가격은 20일선 162.46과 50일선 128.80 위에 있고, 50일선과는 39.62% 벌어져 있다. 20일선 기울기는 +12.91%로 오르는 중이고 150일선 128.70은 50일선과 거의 겹쳐 있다.",
+          "note": "그림에서도 12월 급등 뒤 9봉 횡보 구간과 12월 24일 거래량 막대가 눈에 띄게 짧아진 모습이 보인다. 그림과 숫자가 일치한다."
         },
         "entryChecklist": [
-          "피벗 190.79달러를 거래량 20일 평균의 2배 이상으로 종가 돌파하는지",
-          "횡보가 1.6주에서 2주 이상으로 길어지는 동안 베이스 저점 163.30달러가 지켜지는지",
-          "종가가 10일선 180.17달러 위에서 유지되는지 — 아래로 내려가면 짧은 횡보가 무너지는 쪽이다",
-          "50일선 127.38달러와의 거리 +41.84%가 좁혀지는지 — 지금은 이미 많이 떠 있다",
-          "야후가 2027년 2월 8일로 추정한 다음 실적 발표 전에 피벗을 넘는지 — 발표를 앞두고 들어가면 결과에 운을 맡기게 된다"
+          "피벗 190.79를 돌파봉 거래량이 20일 평균의 2배 이상인 채로 종가 돌파하는지",
+          "횡보가 2주를 넘겨 이어지면서 저점이 베이스 저점 163.30보다 높아지는지",
+          "최근 5일 거래량이 20일 평균의 0.7배 아래로 더 줄어드는지",
+          "예비 손절 178.97 아래로 종가가 내려가지 않는지 — 현재가가 그 선 바로 위다",
+          "다음 실적 발표일이 확정되기 전에 피벗을 넘는지, 아니면 발표를 지나 보내는지"
         ],
-        "earningsRisk": "확정된 실적 발표 일정 없음(달력 기준). 야후 파이낸스는 다음 발표를 2027년 2월 8일로 추정하고 있어, 당장 몇 주 안에 발표를 맞을 위험은 낮은 편이다.",
-        "confidence": "medium",
+        "earningsRisk": "확정된 실적 발표 일정 없음(달력 기준). 야후 전망치 자료는 다음 발표를 2027년 2월 8일로 추정하며, 날짜가 확정되면 그 전 진입은 발표 위험을 떠안는다.",
+        "confidence": "high",
         "factcheck": {
-          "verdict": "partial",
-          "removed": [
-            "n4",
-            "k3",
-            "p1"
-          ],
-          "reasons": [
-            "n4: AMI 인수의 HW+SW 솔루션 가능성 미명시 - 인용문에 보안 수혜 언급만 있고 AMI 하드웨어·소프트웨어 통합 솔루션은 없음",
-            "k3: 도이체방크 목표가 150달러 미확인 - 인용문에 가격 정보 전무",
-            "p1: GAAP 주당순이익 0.08달러 미확인 - 인용문에 순이익 금액($11.206M)만 있고 주당순이익 계산에 필요한 주식수 미제공"
-          ]
+          "verdict": "pass",
+          "removed": [],
+          "reasons": []
         },
         "newDrivers": [],
         "consensus": {
@@ -461,9 +461,9 @@ window.TEAM6_DATA = {
           "cyTrend": 0,
           "nyTrend": 0.03
         },
-        "researchedOn": "2026-12-30",
-        "session": "2026-12-29",
-        "carried": true
+        "researchedOn": "2026-12-31",
+        "session": "2026-12-30",
+        "carried": false
       }
     },
     {
@@ -520,7 +520,371 @@ window.TEAM6_DATA = {
       "blocked": null,
       "shadowBook": null,
       "watch": true,
-      "score": 52.5
+      "score": 52.5,
+      "deep": {
+        "status": "done",
+        "canslim": [
+          {
+            "item": "C 최근 분기 이익",
+            "status": "충족",
+            "evidence": "9월 말 분기 순이익 전년비 +30.3%, 매출 +80.7% (순이익 기준, 주식 수 변동 미반영)"
+          },
+          {
+            "item": "A 연간 이익 성장",
+            "status": "미충족",
+            "evidence": "최근 4분기 중 2개 분기가 전년비 감소(-15.2%, -2.6%), 3년 추세·ROE 는 자료 없음 (순이익 기준, 주식 수 변동 미반영)"
+          },
+          {
+            "item": "N 새로운 것",
+            "status": "충족",
+            "evidence": "N 심층분석: 충족 · 연금보험·디지털은행이 매출 81% 를 끌었지만, 이익 증가는 세금 효과"
+          },
+          {
+            "item": "S 수급",
+            "status": "충족",
+            "evidence": "최근 5일 거래량이 20일 평균의 0.51배, 12월 18일 상승 마감일은 32만 3,700주. 유통주식 수는 확인 불가"
+          },
+          {
+            "item": "L 주도주",
+            "status": "확인 불가",
+            "evidence": "자료 없음"
+          },
+          {
+            "item": "I 기관 보유",
+            "status": "확인 불가",
+            "evidence": "기관 보유 자료를 받지 않는다"
+          },
+          {
+            "item": "M 시장 방향",
+            "status": "충족",
+            "evidence": "10일선이 20일선을 넘은 지 3일째, 둘 다 상승. 마진부채는 1년 전보다 +12.1% 로 정상 범위"
+          }
+        ],
+        "chartCheck": [
+          {
+            "item": "선행 상승",
+            "status": "충족",
+            "evidence": "선행 상승 73.3%"
+          },
+          {
+            "item": "횡보 길이",
+            "status": "충족",
+            "evidence": "베이스 3주(15봉)"
+          },
+          {
+            "item": "저점 높아짐",
+            "status": "충족",
+            "evidence": "저점 상승 1회, 진폭 0.54배로 좁아짐"
+          },
+          {
+            "item": "깊이",
+            "status": "미충족",
+            "evidence": "깊이 28.1%, 하루 평균 변동폭 9.5% 의 약 3배"
+          },
+          {
+            "item": "이평선 위",
+            "status": "충족",
+            "evidence": "현재가 185.31 > 20일선 180.65 > 50일선 174.12"
+          },
+          {
+            "item": "거래량 마름",
+            "status": "충족",
+            "evidence": "최근 5일 거래량이 20일 평균의 0.51배"
+          },
+          {
+            "item": "돌파 거래량",
+            "status": "확인 불가",
+            "evidence": "아직 피벗 200.35 아래 — 밤에 20일 평균 2배가 실리는지 본다"
+          },
+          {
+            "item": "피벗 거리",
+            "status": "충족",
+            "evidence": "피벗 200.35 보다 7.51% 아래, 하루 변동폭으로 0.79배 아래"
+          },
+          {
+            "item": "손절 폭",
+            "status": "충족",
+            "evidence": "예비 손절 폭 8.78% ≤ 하루 평균 변동폭 9.5%"
+          },
+          {
+            "item": "10일선 이격",
+            "status": "충족",
+            "evidence": "10일선 189.58 대비 0.24 ADR 아래"
+          },
+          {
+            "item": "시장",
+            "status": "충족",
+            "evidence": "시장 신호등 초록"
+          }
+        ],
+        "chartObservation": {
+          "base": "12월 들어 3주(15봉)짜리 횡보 구간이 잡혀 있다. 다만 구간 고점 대비 저점 깊이가 28.1% 로, 하루 평균 변동폭 9.5% 의 약 3배다. 구간 안에서 저점은 1회 높아졌고 가격 진폭은 0.54배로 좁아졌다.",
+          "volume": "거래량은 횡보에 들어서며 뚜렷하게 줄었다. 최근 5일 거래량이 20일 평균의 0.51배다. 최근 10봉에서는 12월 18일 32만 3,700주가 가장 많았고 12월 24일 7만 7,400주가 가장 적었다.",
+          "position": "현재가 185.31달러는 피벗 200.35달러보다 7.51% 아래, 하루 변동폭으로는 0.79배 아래다. 10일선 189.58달러 기준으로는 0.24 ADR 아래에 있다.",
+          "maStack": "가격은 20일선 180.65달러, 50일선 174.12달러, 150일선 163.20달러를 모두 위에 두고 있다. 20일선 기울기는 +2.51% 로 올라가는 중이다.",
+          "note": "3주 구간은 완만한 되돌림이 아니라 급락 뒤 V자 회복 구간이며, 깊이 28.1% 가 그 모양과 맞는다."
+        },
+        "company": "프리덤 홀딩은 카자흐스탄을 기반으로 증권·은행·보험을 함께 운영하는 금융그룹이다. 수익은 대부분 현지 개인 고객의 거래 수수료, 예금·대출 이자, 보험료에서 나온다. 최근 성장은 본업인 증권이 아니라 은행과 보험이 끌고 있고, 2026년에는 카자흐스탄 AI 인프라 사업에도 들어갔다.",
+        "confidence": "medium",
+        "earningsRisk": "확정된 실적 발표 일정 없음(달력 기준). 직전 분기 실적은 2026년 11월 17일에 공개됐다.",
+        "entryChecklist": [
+          "피벗 200.35달러를 거래량 20일 평균의 2배 이상으로 종가 돌파하는지",
+          "SEC 소송의 다음 절차(기각 신청·심리 일정·합의 여부)가 어떻게 잡히는지",
+          "엔비디아 장비 4억 달러 주문이 미국 수출 승인을 실제로 받는지",
+          "다음 분기에 증권 부문 매출 감소(전년비 -5%)가 멈추는지"
+        ],
+        "estimatesNarrative": "전망치 자료 없음.",
+        "financials": {
+          "revenueTrend": [
+            {
+              "id": "r1",
+              "statement": "9월 말 분기 매출이 9억 1,010만 달러로 1년 전보다 81% 늘었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "Freedom Holding Corp. Reports 81% Increase in Quarterly Revenue to $910.1 Million",
+                  "publisher": "FXStreet (press release)",
+                  "url": "https://www.fxstreet.com/press-releases/freedom-holding-corp-reports-81-increase-in-quarterly-revenue-to-9101-million-202611170920",
+                  "date": "2026-11-17",
+                  "quote": "Revenue reached $910.1 million for the quarter, compared with $503.6 million a year earlier, an increase of 81%.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "profitTrend": [
+            {
+              "id": "p1",
+              "statement": "같은 분기 순이익은 4,610만 달러로 29% 늘어, 매출 증가율 81% 에 크게 못 미쳤다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "Freedom Holding Corp. Reports 81% Increase in Quarterly Revenue to $910.1 Million",
+                  "publisher": "FXStreet (press release)",
+                  "url": "https://www.fxstreet.com/press-releases/freedom-holding-corp-reports-81-increase-in-quarterly-revenue-to-9101-million-202611170920",
+                  "date": "2026-11-17",
+                  "quote": "Net income increased 29% to $46.1 million from $35.7 million, while diluted earnings per share rose to $0.76 from $0.58.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "p2",
+              "statement": "이익 흐름은 분기마다 들쭉날쭉해, 직전 6월 말 분기에는 매출이 40% 늘고도 순이익이 15% 줄었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "SEC 분기 실적 (companyfacts)",
+                  "publisher": "SEC EDGAR",
+                  "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000924805&type=10-Q",
+                  "date": "2026-06-30",
+                  "quote": "\"periodEnd\": \"2026-06-30\", \"revenue\": 732527000, \"netIncome\": 31660000, \"yoy\": { \"revenue\": 39.8, \"netIncome\": -15.2 }",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "guidance": [
+            {
+              "id": "g1",
+              "statement": "회사는 첫 GPU 묶음을 2027년에 공개 클라우드로 내놓겠다고 밝혔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "Freedom Holding Corp. Details Planned $400 Million NVIDIA Equipment Order and AI Infrastructure in Kazakhstan",
+                  "publisher": "FinanceFeeds",
+                  "url": "https://financefeeds.com/freedom-holding-corp-details-planned-400-million-nvidia-equipment-order-and-ai-infrastructure-in-kazakhstan/",
+                  "date": "2026-12-24",
+                  "quote": "Freedom Holding plans to make its first GPU cluster available through a public cloud in 2027, subject to applicable regulatory approvals",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "estimateRevisions": {
+            "direction": "unknown",
+            "claims": []
+          }
+        },
+        "financialsNarrative": "매출은 빠르게 늘지만 이익이 그만큼 따라오지 못한다. 9월 말 분기 매출은 9억 1,010만 달러로 1년 전보다 81% 늘었다. 반면 순이익은 4,610만 달러로 29% 느는 데 그쳤고, 직전 6월 분기에는 매출이 40% 늘고도 순이익이 15% 줄었다.",
+        "lead": "SEC 사기 소송이라는 큰 구멍을 안고도 주가가 급락 전 자리까지 되돌아온 종목이다. 분기 매출이 1년 전보다 81% 늘었고 엔비디아 장비 4억 달러 주문 계획까지 나오며 회복이 빨랐다. 가장 큰 걱정은 소송 자체다 — SEC 는 고객에게 갚아야 할 미국 주식이 40억 달러에 이른다고 주장하고 CEO 의 임원 자격 박탈까지 요구했다. 소송에서 회사에 불리한 판단이나 큰 합의 금액이 나오면 지금의 회복 이야기는 무너진다.",
+        "newsNarrative": "최근 두 달은 미국 증권거래위원회(SEC) 소송 하나가 모든 것을 덮었다. 12월 4일 SEC 는 회사와 투르로프 CEO 를 사기 혐의로 제소했고 주가는 그날 27% 빠졌다. 회사는 혐의가 근거 없다며 다투겠다고 밝혔고, 주가는 12월 하순에 급락 전 수준 가까이 되돌아왔다. 그 사이 카자흐스탄 AI 거점을 위한 엔비디아 장비 4억 달러 주문 계획이 공개되며 새 성장 이야기가 붙었다.",
+        "recentNews": [
+          {
+            "id": "n1",
+            "statement": "SEC 가 12월 4일 회사와 CEO 를 사기 혐의로 제소했다 — 해외 자회사 증권 사업을 미국 시장 통로처럼 꾸몄다는 주장이다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Freedom Holding Corp. and Timur Turlov (Litigation Release No. 26699)",
+                "publisher": "U.S. Securities and Exchange Commission",
+                "url": "https://sec.gov/enforcement-litigation/litigation-releases/lr-26699",
+                "date": "2026-12-04",
+                "quote": "Freedom listed non-existent securities on customer brokerage account statements, charged commissions on customer orders, improperly recognized hundreds of millions of dollars in commission revenues.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "n2",
+            "statement": "제소 당일 주가는 27% 떨어졌다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "SEC charges Freedom Holding and CEO Timur Turlov with fraud, says the broker owes customers almost $4B in US shares",
+                "publisher": "StockAnalysis",
+                "url": "https://stockanalysis.com/news/sec-charges-freedom-holding-ceo-turlov-fraud/",
+                "date": "2026-12-05",
+                "quote": "Shares of Freedom were down 27% on Friday, as of 12:56 p.m. ET.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "n3",
+            "statement": "회사와 CEO 는 혐의를 부인하고 소송에서 다투겠다고 밝혔다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Freedom Holding, CEO Turlov Vow To Fight SEC Lawsuit, Reject Allegations",
+                "publisher": "RTTNews (Nasdaq)",
+                "url": "https://www.nasdaq.com/articles/freedom-holding-ceo-turlov-vow-fight-sec-lawsuit-reject-allegations",
+                "date": "2026-12-06",
+                "quote": "Freedom Holding, CEO Turlov Vow To Fight SEC Lawsuit, Reject Allegations",
+                "verified": "unverified",
+                "httpStatus": 0
+              }
+            ]
+          },
+          {
+            "id": "n4",
+            "statement": "12월 24일 카자흐스탄 AI 거점용으로 엔비디아 장비 약 4억 달러어치를 주문하겠다고 밝혔다 — 서버 432대 규모다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Freedom Holding Corp. Details Planned $400 Million NVIDIA Equipment Order and AI Infrastructure in Kazakhstan",
+                "publisher": "FinanceFeeds",
+                "url": "https://financefeeds.com/freedom-holding-corp-details-planned-400-million-nvidia-equipment-order-and-ai-infrastructure-in-kazakhstan/",
+                "date": "2026-12-24",
+                "quote": "432 servers equipped with NVIDIA B300 accelerators based on the Blackwell architecture, with a combined power requirement of 6.5 megawatts (MW)",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "n6",
+            "statement": "제소 닷새 뒤인 12월 9일 내부자 매수가 보고됐다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Wednesday 12/9 Insider Buying Report: AUGO, FRHC",
+                "publisher": "BNK Invest (Nasdaq)",
+                "url": "https://www.nasdaq.com/articles/wednesday-12-9-insider-buying-report-augo-frhc",
+                "date": "2026-12-09",
+                "quote": "Wednesday 12/9 Insider Buying Report: AUGO, FRHC",
+                "verified": "unverified",
+                "httpStatus": 0
+              }
+            ]
+          }
+        ],
+        "risks": [
+          {
+            "id": "k1",
+            "statement": "SEC 는 고객에게 갚아야 할 미국 주식 가치가 2020년 4억 달러에서 2026년 40억 달러로 불었다고 주장한다 — 사실로 인정되면 재무에 큰 부담이다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Freedom Holding Corp. and Timur Turlov (Litigation Release No. 26699)",
+                "publisher": "U.S. Securities and Exchange Commission",
+                "url": "https://sec.gov/enforcement-litigation/litigation-releases/lr-26699",
+                "date": "2026-12-04",
+                "quote": "The value of U.S. shares that Freedom owes brokerage customers has risen from approximately $400 million in 2020 to almost $4 billion in 2026.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "k2",
+            "statement": "SEC 는 창업자 겸 CEO 투르로프의 임원 자격 박탈까지 요구했다 — 받아들여지면 경영 공백이 생긴다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Freedom Holding Corp. and Timur Turlov (Litigation Release No. 26699)",
+                "publisher": "U.S. Securities and Exchange Commission",
+                "url": "https://sec.gov/enforcement-litigation/litigation-releases/lr-26699",
+                "date": "2026-12-04",
+                "quote": "The SEC requested permanent injunctions, disgorgement with interest, civil penalties, and an officer-and-director bar against Turlov.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "k3",
+            "statement": "근거 없음(출처에 없는 숫자라 제거됨)",
+            "evidence_level": "no_source",
+            "sources": [
+              {
+                "title": "Freedom Holding Corp. Form 8-K (2026-10-29)",
+                "publisher": "SEC EDGAR",
+                "url": "https://www.sec.gov/Archives/edgar/data/924805/000092480526000055/frhc-20261029.htm",
+                "date": "2026-10-29",
+                "quote": "To the extent any unpaid coupon on Bonds is convertible into the Shares, the information set forth in Item 1.01 above is incorporated into this Item 3.02 by reference.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ],
+            "statementOriginal": "11억 6,000만 달러 채권의 미지급 이자가 주식으로 바뀔 수 있어 기존 주주 몫이 줄어들 여지가 있다.",
+            "stripped": true
+          },
+          {
+            "id": "k4",
+            "statement": "엔비디아 장비 인도는 미국 수출 승인을 받아야 가능하다 — 승인이 막히면 AI 사업 일정이 밀린다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Freedom Holding Corp. Details Planned $400 Million NVIDIA Equipment Order and AI Infrastructure in Kazakhstan",
+                "publisher": "FinanceFeeds",
+                "url": "https://financefeeds.com/freedom-holding-corp-details-planned-400-million-nvidia-equipment-order-and-ai-infrastructure-in-kazakhstan/",
+                "date": "2026-12-24",
+                "quote": "Delivery is subject to U.S. export approval",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "structuralRisks": [
+          "증권·은행·보험을 모두 하는 규제 산업이라 각국 감독기관의 조사·제재에 늘 노출된다.",
+          "사업과 고객이 카자흐스탄 등 특정 지역에 쏠려 있어 그 나라의 경제·정책 변화에 성적이 좌우된다.",
+          "창업자 한 사람이 경영과 대외 발표를 주도해 그 개인에게 문제가 생기면 회사 전체가 흔들린다."
+        ],
+        "ticker": "FRHC",
+        "factcheck": {
+          "verdict": "partial",
+          "removed": [
+            "n5",
+            "r2"
+          ],
+          "reasons": [],
+          "financialsNarrativeFixed": true
+        },
+        "newDrivers": [],
+        "financialsNarrativeOriginal": "매출은 빠르게 늘지만 이익이 그만큼 따라오지 못한다. 9월 말 분기 매출은 9억 1,010만 달러로 1년 전보다 81% 늘었다. 보험이 133%, 은행이 182% 뛰며 성장을 끌었고 본업인 증권은 5% 줄었다. 반면 순이익은 4,610만 달러로 29% 느는 데 그쳤고, 직전 6월 분기에는 매출이 40% 늘고도 순이익이 15% 줄었다.",
+        "consensus": null,
+        "researchedOn": "2026-12-31",
+        "session": "2026-12-30",
+        "carried": false
+      }
     },
     {
       "ticker": "MOD",
@@ -2148,5 +2512,15 @@ window.TEAM6_DATA = {
     "watch": 11,
     "checked": 0,
     "errors": []
+  },
+  "deep_coverage": {
+    "done": 2,
+    "total": 2,
+    "cap": 16,
+    "pending": 0,
+    "failed": 0,
+    "carried": 0,
+    "ineligible": 0,
+    "note": "전 종목(2) 조사 완료"
   }
 };

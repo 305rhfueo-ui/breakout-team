@@ -1,41 +1,24 @@
 {
  "ticker": "OKTA",
- "date": "2026-12-30",
- "session": "2026-12-29",
- "source": "watch",
+ "date": "2026-12-31",
+ "session": "2026-12-30",
+ "source": "list",
  "plan": {
   "ticker": "OKTA",
   "name": "옥타",
   "sector": "Technology",
   "industry": "Software - Infrastructure",
+  "price": 254.0500030517578,
   "grade": "A",
-  "state": "pre",
-  "asOf": "2026-12-29",
-  "price": 242.5,
+  "state": "post",
   "pivot": 244.99,
-  "pivotDate": "2026-12-03",
   "stop": 229.62,
+  "distToPivotPct": 3.7,
+  "distToPivotAdr": 0.58,
   "riskPerSharePct": 6.28,
-  "weightPct": 8,
-  "weightCapped": false,
-  "distToPivotPct": -1.02,
-  "distToPivotAdr": -0.16,
-  "extensionAdr": 1.22,
-  "chase": false,
-  "adrPct": 6.34,
-  "ma10": 223.79,
-  "dollarVol20M": 783.8,
-  "liquid": true,
-  "reasons": [
-   "선행 상승 +49%",
-   "베이스 3.6주",
-   "깊이 22.4%",
-   "저점 상승 1회",
-   "진폭 0.53배 · 10일 종가폭 2.3 ADR",
-   "10일선 +1.2 ADR · 20일선 +1.6 ADR",
-   "20일선 기울기 +3.11%"
-  ],
-  "fails": [],
+  "adrPct": 6.37,
+  "extensionAdr": 1.58,
+  "breakDate": "2026-12-30",
   "metrics": {
    "baseBars": 18,
    "baseWeeks": 3.6,
@@ -50,39 +33,43 @@
    "baseLow": 190,
    "lastSwingLow": 191.36
   },
-  "catalyst": null,
-  "earnings": null,
-  "blocked": null,
-  "shadowBook": null,
-  "watch": true,
-  "score": 69
+  "reasons": [
+   "선행 상승 +49%",
+   "베이스 3.6주",
+   "깊이 22.4%",
+   "저점 상승 1회",
+   "진폭 0.53배 · 10일 종가폭 2.3 ADR",
+   "10일선 +1.2 ADR · 20일선 +1.6 ADR",
+   "20일선 기울기 +3.11%"
+  ],
+  "earnings": null
  },
  "site": {
   "rs": {
    "m1": {
-    "v": 0.09468094592522092,
-    "pct": 92.56086564472497
+    "v": 0.23040145392380157,
+    "pct": 98.24165915238953
    },
    "m3": {
-    "v": 0.24492474912605947,
-    "pct": 78.85482416591523
+    "v": 0.2767537630386162,
+    "pct": 83.90441839495041
    },
    "m6": {
-    "v": 0.6938033123804768,
-    "pct": 98.06131650135256
+    "v": 0.9070233762040204,
+    "pct": 99.14337240757439
    }
   },
-  "ret1m": 12.16,
-  "ret3m": 14.66,
-  "ret6m": 62.93,
+  "ret1m": 23.16,
+  "ret3m": 16.38,
+  "ret6m": 83.26,
   "marketCap": "40.41B",
-  "volx": 0.83,
-  "volSurgeWk": 1.52,
-  "high52": 98.98,
+  "volx": 1.87,
+  "volSurgeWk": 3.14,
+  "high52": 96.23,
   "newHigh52": false,
-  "adr": 6.34,
-  "div50": 18.46,
-  "div200": 63.15,
+  "adr": 6.37,
+  "div50": 23.33,
+  "div200": 69.91,
   "targetStatus": false,
   "saleCy": 11.14,
   "saleNy": 11.11,
@@ -115,33 +102,23 @@
    "updated": "2026-09-08 08:34:04"
   },
   "qualifiedBy": [
+   "1mo",
    "6mo"
   ],
   "top2Since": {
-   "m1": null,
+   "m1": "2026-12-30",
    "m3": null,
    "m6": "2026-12-29"
   },
   "top2Streak": {
-   "m1": 0,
+   "m1": 1,
    "m3": 0,
-   "m6": 1
+   "m6": 2
   }
  },
- "eye": {
-  "score": 10,
-  "reasons": [
-   "최근 2주 가격 흔들림이 그 전 2주의 0.53배로 줄었다",
-   "최근 1주는 더 조용하다(그 전 1주의 0.65배)",
-   "최근 1주 거래량이 한 달 평균의 0.51배로 줄었다(팔 사람이 줄어듦)",
-   "가격 변동폭이 최근 석 달 중 가장 좁은 수준(0.25, 최저 0.21)",
-   "넘어야 할 선 $244.99 바로 아래(-1.02%)",
-   "1년 최고가의 98.98% 자리"
-  ],
-  "resistance": 244.99
- },
+ "eye": null,
  "detail": {
-  "fetchedAt": "2026-12-30",
+  "fetchedAt": "2026-12-31",
   "nameKo": "옥타",
   "nameEn": "OKTA INC",
   "financials": {
@@ -211,6 +188,12 @@
   "news": {
    "items": [
     {
+     "title": "Is It Worth Investing in Okta (OKTA) Based on Wall Street's Bullish Views?",
+     "url": "https://www.nasdaq.com/articles/it-worth-investing-okta-okta-based-wall-streets-bullish-views",
+     "date": "2026-12-30",
+     "publisher": "Zacks"
+    },
+    {
      "title": "Why Okta Stock Rallied on Tuesday",
      "url": "https://www.nasdaq.com/articles/why-okta-stock-rallied-tuesday-0",
      "date": "2026-12-29",
@@ -233,12 +216,6 @@
      "url": "https://www.nasdaq.com/articles/investors-heavily-search-okta-inc-okta-here-what-you-need-know-0",
      "date": "2026-12-24",
      "publisher": "Zacks"
-    },
-    {
-     "title": "Adobe vs. Okta: Which Stock Is a Better Buy for 2027?",
-     "url": "https://www.nasdaq.com/articles/adobe-vs-okta-which-stock-better-buy-2027",
-     "date": "2026-12-23",
-     "publisher": "The Motley Fool"
     }
    ]
   },
@@ -316,7 +293,7 @@
      "analyst": "김승혁",
      "title": "[옥타 (NAS:OKTA)] AI 에이전트 시대가 여는 기회",
      "summary": "- Okta는 기업용 Identity 보안 플랫폼, 벤더 중립성과 폭넓은 연동 생태계가 강점- 대형 고객 강세와 OIG 중심 신제품 판매 증가로 Q2 호실적 및 cRPO 성장 재가속- AI 에이전트는 초기 대형 계약과 개방형 표준 선점 진행 중, 중장기 성장 동력 기대",
-     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlmxlzgkgmikeggcgxegic.pdf",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlmxlzgkgmikeggcgxegie.pdf",
      "pages": "6"
     }
    ]
@@ -330,11 +307,18 @@
    "analyst": "김승혁",
    "date": "2026-09-17",
    "title": "[옥타 (NAS:OKTA)] AI 에이전트 시대가 여는 기회",
-   "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlmxlzgkgmikeggcgxegic.pdf",
+   "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlmxlzgkgmikeggcgxegie.pdf",
    "pages": "6"
   }
  ],
  "cnbc": [
+  {
+   "title": "Wall Street looks for clues on next rate hike",
+   "url": "https://www.cnbc.com/2026/12/30/briefing-room-fed-reserve-minutes-rates.html",
+   "date": "2026-12-30",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
   {
    "title": "AI cyberattacks are overwhelming the firms meant to stop them",
    "url": "https://www.cnbc.com/2026/12/03/ai-cybersecurity-post-quantum-encryption.html",
@@ -383,31 +367,24 @@
    "date": "2026-12-01",
    "publisher": "CNBC",
    "kind": "video"
-  },
-  {
-   "title": "Todd McKinnon, Okta CEO: A Fortt Knox Update",
-   "url": "https://www.cnbc.com/video/2026/11/20/todd-mckinnon-okta-ceo-a-fortt-knox-update.html",
-   "date": "2026-11-20",
-   "publisher": "CNBC",
-   "kind": "video"
   }
  ],
  "kis": {
   "ticker": "OKTA",
-  "fetchedAt": "2026-12-30",
+  "fetchedAt": "2026-12-31",
   "source": "한국투자증권 Open API",
-  "per": 117.12,
-  "pbr": 6.04,
+  "per": 122.93,
+  "pbr": 6.34,
   "eps": 2.08,
   "bps": 40.35,
   "shares": 167333000,
-  "marketCapM": 40804,
-  "high52": 244.9899,
-  "high52Date": "2026-12-03",
+  "marketCapM": 42831,
+  "high52": 263.9999,
+  "high52Date": "2026-12-30",
   "low52": 62.66,
   "low52Date": "2026-04-10",
-  "last": 243.85,
-  "prevClose": 230.97,
+  "last": 255.96,
+  "prevClose": 242.5,
   "nameKo": "옥타",
   "nameEn": "OKTA INC",
   "listedOn": "2017-04-04",
@@ -417,7 +394,7 @@
  "estimates": {
   "ticker": "OKTA",
   "url": "https://finance.yahoo.com/quote/OKTA/analysis/",
-  "fetchedAt": "2026-12-30",
+  "fetchedAt": "2026-12-31",
   "source": "Yahoo Finance",
   "periods": [
    {
@@ -691,29 +668,19 @@
   }
  },
  "chart": {
-  "lastBar": "2026-12-29",
+  "lastBar": "2026-12-30",
   "numbers": {
-   "price": 242.5,
-   "ma20": 217.2,
-   "ma50": 204.71,
-   "ma150": 172.16,
-   "distMA50": 18.46,
-   "periodHigh": 244.99,
-   "pullbackFromHigh": -1.02,
-   "volRatio20": 0.74,
-   "dryUpRatio": 0.51
+   "price": 254.05,
+   "ma20": 219.59,
+   "ma50": 205.99,
+   "ma150": 173.26,
+   "distMA50": 23.33,
+   "periodHigh": 264,
+   "pullbackFromHigh": -3.77,
+   "volRatio20": 1.61,
+   "dryUpRatio": 0.71
   },
   "last10": [
-   {
-    "d": "2026-12-15",
-    "o": 201.39,
-    "h": 209.77,
-    "l": 194.02,
-    "c": 206.54,
-    "v": 2297200,
-    "clsPos": 79,
-    "gapPct": 2.58
-   },
    {
     "d": "2026-12-16",
     "o": 209.25,
@@ -796,13 +763,23 @@
    },
    {
     "d": "2026-12-29",
-    "o": 233.68,
-    "h": 243.48,
+    "o": 234.64,
+    "h": 243.5,
     "l": 233.2,
     "c": 242.5,
-    "v": 2685375,
+    "v": 2705100,
     "clsPos": 90,
-    "gapPct": 1.17
+    "gapPct": 1.59
+   },
+   {
+    "d": "2026-12-30",
+    "o": 248.07,
+    "h": 264,
+    "l": 247.99,
+    "c": 254.05,
+    "v": 5795449,
+    "clsPos": 38,
+    "gapPct": 2.3
    }
   ],
   "png3m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/OKTA-3m.png",
@@ -810,7 +787,7 @@
  },
  "market": {
   "verdict": "green",
-  "ko": "🟢 10일선이 20일선 위, 둘 다 오르는 중 (넘은 지 2일째) — 사도 되지만 골라서",
+  "ko": "🟢 10일선이 20일선을 넘은 지 3일째, 둘 다 오르는 중 — 새로 사기 가장 좋은 구간",
   "finraKo": "🟢 빚내서 산 주식(마진부채)이 1년 전보다 +12.1% — 정상 범위",
   "finraLevel": "normal"
  },

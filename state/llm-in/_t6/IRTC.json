@@ -1,0 +1,746 @@
+{
+ "ticker": "IRTC",
+ "date": "2026-12-31",
+ "session": "2026-12-30",
+ "source": "list",
+ "plan": {
+  "ticker": "IRTC",
+  "name": "아이리듬 홀딩스",
+  "sector": "Healthcare",
+  "industry": "Medical Devices",
+  "price": 120.16000366210938,
+  "grade": "B",
+  "state": "pre",
+  "pivot": 138.36,
+  "stop": 133.38,
+  "distToPivotPct": -13.15,
+  "distToPivotAdr": -3.17,
+  "riskPerSharePct": 3.6,
+  "adrPct": 4.14,
+  "extensionAdr": 0.17,
+  "breakDate": null,
+  "metrics": {
+   "baseBars": 40,
+   "baseWeeks": 8,
+   "depthPct": 40.1,
+   "priorMovePct": 37.4,
+   "higherLows": 2,
+   "contraction": 0.85,
+   "closeRange10Adr": 1.8,
+   "surf10": 0.17,
+   "surf20": 1.45,
+   "slope20": 5.24,
+   "baseLow": 82.85,
+   "lastSwingLow": 109
+  },
+  "reasons": [
+   "선행 상승 +37%",
+   "베이스 8주",
+   "✗ 깊이 40.1%",
+   "저점 상승 2회",
+   "진폭 0.85배 · 10일 종가폭 1.8 ADR",
+   "10일선 +0.2 ADR · 20일선 +1.4 ADR",
+   "20일선 기울기 +5.24%"
+  ],
+  "earnings": null
+ },
+ "site": {
+  "rs": {
+   "m1": {
+    "v": 0.24142906978363726,
+    "pct": 98.512173128945
+   },
+   "m3": {
+    "v": 0.2144108562493269,
+    "pct": 74.16591523895401
+   },
+   "m6": {
+    "v": 0.10915004181604672,
+    "pct": 63.976555455365194
+   }
+  },
+  "ret1m": 24.26,
+  "ret3m": 10.15,
+  "ret6m": 3.47,
+  "marketCap": "4.06B",
+  "volx": 0.5,
+  "volSurgeWk": 0.76,
+  "high52": 62.78,
+  "newHigh52": false,
+  "adr": 4.14,
+  "div50": 10.05,
+  "div200": 4.8,
+  "targetStatus": false,
+  "saleCy": 19.54,
+  "saleNy": 20.07,
+  "epsCy": -226,
+  "epsNy": 20.39,
+  "cyTrend": 0.99,
+  "nyTrend": 1.68,
+  "est": {
+   "cyCur": 1.29783,
+   "cy30": 1.2851,
+   "nyCur": 1.5625,
+   "ny30": 1.53667
+  },
+  "fs": {
+   "sale": [
+    20.08,
+    25.66,
+    27.12
+   ],
+   "ni": [
+    "적자축소",
+    "적자축소",
+    "흑자전환"
+   ],
+   "opm": [
+    -1.13,
+    -8.12,
+    1.09
+   ],
+   "updated": "2026-09-08 07:00:22"
+  },
+  "qualifiedBy": [
+   "1mo"
+  ],
+  "top2Since": {
+   "m1": "2026-12-30",
+   "m3": null,
+   "m6": null
+  },
+  "top2Streak": {
+   "m1": 1,
+   "m3": 0,
+   "m6": 0
+  }
+ },
+ "eye": null,
+ "detail": {
+  "fetchedAt": "2026-12-31",
+  "nameKo": "아이리듬 홀딩스",
+  "nameEn": "IRHYTHM HOLDINGS INC.",
+  "financials": {
+   "profitLabel": "영업이익",
+   "marginLabel": "영업이익률",
+   "unit": "USD",
+   "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001388658&type=10-Q",
+   "quarters": [
+    {
+     "periodEnd": "2026-09-30",
+     "derived": false,
+     "revenue": 221592000,
+     "profit": -32555000,
+     "netIncome": -29851000,
+     "margin": -14.7,
+     "yoy": {
+      "revenue": 14.9,
+      "profit": -286.2,
+      "netIncome": -472.7,
+      "priorEnd": "2025-09-30"
+     }
+    },
+    {
+     "periodEnd": "2026-06-30",
+     "derived": false,
+     "revenue": 224172000,
+     "profit": -2542000,
+     "netIncome": -381000,
+     "margin": -1.1,
+     "yoy": {
+      "revenue": 20.1,
+      "profit": 86.4,
+      "netIncome": 97.3,
+      "priorEnd": "2025-06-30"
+     }
+    },
+    {
+     "periodEnd": "2026-03-31",
+     "derived": false,
+     "revenue": 199390000,
+     "profit": -16185000,
+     "netIncome": -13933000,
+     "margin": -8.1,
+     "yoy": {
+      "revenue": 25.7,
+      "profit": 50.3,
+      "netIncome": 54.6,
+      "priorEnd": "2025-03-31"
+     }
+    },
+    {
+     "periodEnd": "2025-12-31",
+     "derived": true,
+     "revenue": 208890000,
+     "profit": 2286000,
+     "netIncome": 5130000,
+     "margin": 1.1,
+     "yoy": {
+      "revenue": 27.1,
+      "profit": 156,
+      "netIncome": 591.4,
+      "priorEnd": "2024-12-31"
+     }
+    }
+   ]
+  },
+  "news": {
+   "items": [
+    {
+     "title": "iRhythm Holdings, Inc. Reaches Preliminary Settlement With DOJ",
+     "url": "https://www.nasdaq.com/articles/irhythm-holdings-inc-reaches-preliminary-settlement-doj",
+     "date": "2026-12-22",
+     "publisher": "Fintel"
+    },
+    {
+     "title": "Does IRHYTHM HLDGS (IRTC) Have the Potential to Rally 31.86% as Wall Street Analysts Expect?",
+     "url": "https://www.nasdaq.com/articles/does-irhythm-hldgs-irtc-have-potential-rally-3186-wall-street-analysts-expect",
+     "date": "2026-12-16",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "IRHYTHM HLDGS (IRTC) Upgraded to Buy: Here's Why",
+     "url": "https://www.nasdaq.com/articles/irhythm-hldgs-irtc-upgraded-buy-heres-why",
+     "date": "2026-12-16",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "iRhythm Holdings, Inc. issued an investor presentation as part of the Company’s shareholder engagement program",
+     "url": "https://www.nasdaq.com/articles/irhythm-holdings-inc-issued-investor-presentation-part-companys-shareholder-engagement",
+     "date": "2026-12-07",
+     "publisher": "Fintel"
+    },
+    {
+     "title": "iRhythm Technologies Eyes Primary Care Growth and MCT Gains After VitalConnect Deal",
+     "url": "https://www.nasdaq.com/articles/irhythm-technologies-eyes-primary-care-growth-and-mct-gains-after-vitalconnect-deal",
+     "date": "2026-11-26",
+     "publisher": "MarketBeat"
+    },
+    {
+     "title": "Friday 11/20 Insider Buying Report: IRTC, PLD",
+     "url": "https://www.nasdaq.com/articles/friday-11-20-insider-buying-report-irtc-pld",
+     "date": "2026-11-20",
+     "publisher": "BNK Invest"
+    },
+    {
+     "title": "IRhythm Signs $100 Mln Accelerated Share Buyback Agreement With JPMorgan",
+     "url": "https://www.nasdaq.com/articles/irhythm-signs-100-mln-accelerated-share-buyback-agreement-jpmorgan",
+     "date": "2026-11-18",
+     "publisher": "RTTNews"
+    },
+    {
+     "title": "iRhythm Technologies, Inc. Enters into $100.0 million Accelerated Share Repurchase Agreement",
+     "url": "https://www.nasdaq.com/articles/irhythm-technologies-inc-enters-1000-million-accelerated-share-repurchase-agreement",
+     "date": "2026-11-18",
+     "publisher": "Fintel"
+    }
+   ]
+  },
+  "filings": [
+   {
+    "form": "8-K",
+    "filingDate": "2026-12-21",
+    "itemsKo": [
+     "Reg FD 공시",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1388658/000138865826000106/irtc-20261221.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-12-07",
+    "itemsKo": [
+     "Reg FD 공시",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1388658/000138865826000103/irtc-20261207.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-11-17",
+    "itemsKo": [
+     "Reg FD 공시",
+     "기타 중요사건",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1388658/000138865826000101/irtc-20261117.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-11-13",
+    "itemsKo": [
+     "임원 변동",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1388658/000138865826000096/irtc-20261111.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-11-12",
+    "itemsKo": [
+     "Reg FD 공시",
+     "기타 중요사건",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1388658/000110465926125580/tm2629543d1_8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-11-05",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1388658/000138865826000093/irtc-20261105.htm"
+   }
+  ],
+  "krReports": {
+   "total": 0,
+   "reports": []
+  }
+ },
+ "detailNote": null,
+ "reportPdfs": [],
+ "cnbc": [
+  {
+   "title": "Opening Bell: November 10, 2026",
+   "url": "https://www.cnbc.com/video/2026/11/10/opening-bell-november-10-2026.html",
+   "date": "2026-11-10",
+   "publisher": "CNBC",
+   "kind": "video"
+  }
+ ],
+ "kis": {
+  "ticker": "IRTC",
+  "fetchedAt": "2026-12-31",
+  "source": "한국투자증권 Open API",
+  "per": 102.29,
+  "pbr": 22.51,
+  "eps": 1.17,
+  "bps": 5.34,
+  "shares": 33618100,
+  "marketCapM": 4040,
+  "high52": 191.4,
+  "high52Date": "2026-01-07",
+  "low52": 82.85,
+  "low52Date": "2026-11-10",
+  "last": 120.16,
+  "prevClose": 119.42,
+  "nameKo": "아이리듬 홀딩스",
+  "nameEn": "IRHYTHM HOLDINGS INC.",
+  "listedOn": "2016-10-20",
+  "exchange": "나스닥",
+  "listedShares": 33618100
+ },
+ "estimates": {
+  "ticker": "IRTC",
+  "url": "https://finance.yahoo.com/quote/IRTC/analysis/",
+  "fetchedAt": "2026-12-31",
+  "source": "Yahoo Finance",
+  "periods": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "eps": 0.16,
+    "epsLow": 0.06,
+    "epsHigh": 0.29,
+    "epsYearAgo": 0.29,
+    "epsAnalysts": 11,
+    "epsGrowth": -44.1,
+    "epsCur": "USD",
+    "rev": 247914430,
+    "revAnalysts": 16,
+    "revYearAgo": 208890000,
+    "revGrowth": 18.7,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "eps": -0.12,
+    "epsLow": -0.35,
+    "epsHigh": 0.15,
+    "epsYearAgo": -0.35,
+    "epsAnalysts": 11,
+    "epsGrowth": 64.5,
+    "epsCur": "USD",
+    "rev": 243344920,
+    "revAnalysts": 13,
+    "revYearAgo": 199390000,
+    "revGrowth": 22,
+    "revCur": "USD"
+   },
+   {
+    "period": "0y",
+    "endDate": "2026-12-31",
+    "eps": 1.3,
+    "epsLow": 1.17,
+    "epsHigh": 1.48,
+    "epsYearAgo": -1.03,
+    "epsAnalysts": 11,
+    "epsGrowth": 226,
+    "epsCur": "USD",
+    "rev": 893129810,
+    "revAnalysts": 16,
+    "revYearAgo": 747138000,
+    "revGrowth": 19.5,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1y",
+    "endDate": "2027-12-31",
+    "eps": 1.56,
+    "epsLow": 1.09,
+    "epsHigh": 2.08,
+    "epsYearAgo": 1.3,
+    "epsAnalysts": 12,
+    "epsGrowth": 20.4,
+    "epsCur": "USD",
+    "rev": 1072388940,
+    "revAnalysts": 16,
+    "revYearAgo": 893129810,
+    "revGrowth": 20.1,
+    "revCur": "USD"
+   }
+  ],
+  "changes": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "cur": "USD",
+    "now": 0.16,
+    "d7": 0.1,
+    "d30": 0.6,
+    "d90": -41.1,
+    "ago90": 0.28,
+    "up7": 0,
+    "up30": 0,
+    "down7": 0,
+    "down30": 0
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "cur": "USD",
+    "now": -0.12,
+    "d7": -30.6,
+    "d30": -25.8,
+    "d90": 35.6,
+    "ago90": -0.19,
+    "up7": 0,
+    "up30": 0,
+    "down7": 0,
+    "down30": 0
+   },
+   {
+    "period": "0y",
+    "endDate": "2026-12-31",
+    "cur": "USD",
+    "now": 1.3,
+    "d7": 0.8,
+    "d30": 1,
+    "d90": 125.6,
+    "ago90": 0.58,
+    "up7": 0,
+    "up30": 0,
+    "down7": 0,
+    "down30": 0
+   },
+   {
+    "period": "+1y",
+    "endDate": "2027-12-31",
+    "cur": "USD",
+    "now": 1.56,
+    "d7": 0.3,
+    "d30": 1.7,
+    "d90": 30.9,
+    "ago90": 1.19,
+    "up7": 0,
+    "up30": 0,
+    "down7": 0,
+    "down30": 0
+   }
+  ],
+  "surprises": [
+   {
+    "quarter": "2026-09-30",
+    "actual": 0.82,
+    "estimate": 0.05,
+    "surprisePct": 1662.3,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-06-30",
+    "actual": 0.58,
+    "estimate": 0.04,
+    "surprisePct": 1258,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-03-31",
+    "actual": -0.35,
+    "estimate": -0.64,
+    "surprisePct": 45.3,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2025-12-31",
+    "actual": 0.29,
+    "estimate": 0.06,
+    "surprisePct": 410.6,
+    "cur": "USD"
+   }
+  ],
+  "beats": 4,
+  "ratings": {
+   "upgrades": 0,
+   "downgrades": 1,
+   "initiations": 1,
+   "ptRaised": 3,
+   "ptLowered": 11,
+   "total": 16,
+   "recent": [
+    {
+     "date": "2026-12-18",
+     "firm": "Truist Securities",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Raises",
+     "pt": 155,
+     "ptPrior": 140
+    },
+    {
+     "date": "2026-11-11",
+     "firm": "Stephens & Co.",
+     "action": "main",
+     "from": "Overweight",
+     "to": "Overweight",
+     "ptAction": "Lowers",
+     "pt": 120,
+     "ptPrior": 160
+    },
+    {
+     "date": "2026-11-09",
+     "firm": "Truist Securities",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Lowers",
+     "pt": 140,
+     "ptPrior": 168
+    },
+    {
+     "date": "2026-11-09",
+     "firm": "Freedom Capital Markets",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Lowers",
+     "pt": 159,
+     "ptPrior": 190
+    },
+    {
+     "date": "2026-11-07",
+     "firm": "JP Morgan",
+     "action": "main",
+     "from": "Overweight",
+     "to": "Overweight",
+     "ptAction": "Lowers",
+     "pt": 145,
+     "ptPrior": 175
+    },
+    {
+     "date": "2026-11-06",
+     "firm": "Citigroup",
+     "action": "down",
+     "from": "Buy",
+     "to": "Neutral",
+     "ptAction": "Lowers",
+     "pt": 124,
+     "ptPrior": 157
+    },
+    {
+     "date": "2026-11-06",
+     "firm": "Canaccord Genuity",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Raises",
+     "pt": 206,
+     "ptPrior": 196
+    },
+    {
+     "date": "2026-11-06",
+     "firm": "Wells Fargo",
+     "action": "main",
+     "from": "Overweight",
+     "to": "Overweight",
+     "ptAction": "Lowers",
+     "pt": 135,
+     "ptPrior": 150
+    },
+    {
+     "date": "2026-11-06",
+     "firm": "Evercore ISI Group",
+     "action": "main",
+     "from": "Outperform",
+     "to": "Outperform",
+     "ptAction": "Lowers",
+     "pt": 140,
+     "ptPrior": 150
+    },
+    {
+     "date": "2026-11-06",
+     "firm": "Piper Sandler",
+     "action": "main",
+     "from": "Overweight",
+     "to": "Overweight",
+     "ptAction": "Lowers",
+     "pt": 150,
+     "ptPrior": 160
+    }
+   ]
+  },
+  "nextEarnings": {
+   "date": "2027-02-25",
+   "upcoming": true,
+   "estimated": true
+  }
+ },
+ "chart": {
+  "lastBar": "2026-12-30",
+  "numbers": {
+   "price": 120.16,
+   "ma20": 112.96,
+   "ma50": 109.18,
+   "ma150": 113.19,
+   "distMA50": 10.05,
+   "periodHigh": 212,
+   "pullbackFromHigh": -43.32,
+   "volRatio20": 0.46,
+   "dryUpRatio": 0.52
+  },
+  "last10": [
+   {
+    "d": "2026-12-16",
+    "o": 109,
+    "h": 117.96,
+    "l": 109,
+    "c": 116,
+    "v": 500900,
+    "clsPos": 78,
+    "gapPct": -4.3
+   },
+   {
+    "d": "2026-12-17",
+    "o": 116,
+    "h": 116.25,
+    "l": 113.44,
+    "c": 114.43,
+    "v": 603700,
+    "clsPos": 35,
+    "gapPct": 0
+   },
+   {
+    "d": "2026-12-18",
+    "o": 114.43,
+    "h": 118.43,
+    "l": 113.79,
+    "c": 117.74,
+    "v": 1044300,
+    "clsPos": 85,
+    "gapPct": 0
+   },
+   {
+    "d": "2026-12-21",
+    "o": 117.93,
+    "h": 120.32,
+    "l": 117.46,
+    "c": 118.8,
+    "v": 453100,
+    "clsPos": 47,
+    "gapPct": 0.16
+   },
+   {
+    "d": "2026-12-22",
+    "o": 123,
+    "h": 125,
+    "l": 120.38,
+    "c": 120.68,
+    "v": 554500,
+    "clsPos": 7,
+    "gapPct": 3.54
+   },
+   {
+    "d": "2026-12-23",
+    "o": 121.98,
+    "h": 125.25,
+    "l": 120.08,
+    "c": 121.59,
+    "v": 345500,
+    "clsPos": 29,
+    "gapPct": 1.08
+   },
+   {
+    "d": "2026-12-24",
+    "o": 121.11,
+    "h": 124.22,
+    "l": 119.79,
+    "c": 123.25,
+    "v": 205900,
+    "clsPos": 78,
+    "gapPct": -0.39
+   },
+   {
+    "d": "2026-12-28",
+    "o": 123.4,
+    "h": 123.82,
+    "l": 120.01,
+    "c": 120.82,
+    "v": 358300,
+    "clsPos": 21,
+    "gapPct": 0.12
+   },
+   {
+    "d": "2026-12-29",
+    "o": 120.83,
+    "h": 121.35,
+    "l": 118.94,
+    "c": 119.42,
+    "v": 378600,
+    "clsPos": 20,
+    "gapPct": 0.01
+   },
+   {
+    "d": "2026-12-30",
+    "o": 119.69,
+    "h": 120.52,
+    "l": 118.69,
+    "c": 120.16,
+    "v": 279303,
+    "clsPos": 80,
+    "gapPct": 0.23
+   }
+  ],
+  "png3m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/IRTC-3m.png",
+  "png6m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/IRTC-6m.png"
+ },
+ "market": {
+  "verdict": "green",
+  "ko": "🟢 10일선이 20일선을 넘은 지 3일째, 둘 다 오르는 중 — 새로 사기 가장 좋은 구간",
+  "finraKo": "🟢 빚내서 산 주식(마진부채)이 1년 전보다 +12.1% — 정상 범위",
+  "finraLevel": "normal"
+ },
+ "nDeep": {
+  "nVerdict": "충족",
+  "headline": "Zio monitor 물량이 마진을 끌어올리고, VitalConnect 인수로 MCT 제품을 더했다",
+  "researchedOn": "2026-11-13"
+ }
+}

@@ -1,90 +1,75 @@
 {
  "ticker": "TXG",
- "date": "2026-12-30",
- "session": "2026-12-29",
- "source": "watch",
+ "date": "2026-12-31",
+ "session": "2026-12-30",
+ "source": "list",
  "plan": {
   "ticker": "TXG",
   "name": "10X 지노믹스",
   "sector": "Healthcare",
   "industry": "Medical Devices",
+  "price": 71.94000244140625,
   "grade": "B",
   "state": "pre",
-  "asOf": "2026-12-29",
-  "price": 72.69,
   "pivot": 77.66,
-  "pivotDate": "2026-12-17",
-  "stop": 72.16,
-  "riskPerSharePct": 7.09,
-  "weightPct": 7.1,
-  "weightCapped": false,
-  "distToPivotPct": -6.4,
-  "distToPivotAdr": -0.85,
-  "extensionAdr": 0.47,
-  "chase": false,
-  "adrPct": 7.57,
-  "ma10": 70.1,
-  "dollarVol20M": 145.1,
-  "liquid": true,
-  "reasons": [
-   "선행 상승 +51%",
-   "✗ 베이스 1.6주",
-   "깊이 20.8%",
-   "저점 상승 1회",
-   "진폭 1.11배 · 10일 종가폭 2.2 ADR",
-   "10일선 +0.5 ADR · 20일선 +1.4 ADR",
-   "20일선 기울기 +5.53%"
-  ],
-  "fails": [
-   "baseLen"
-  ],
+  "stop": 72.4,
+  "distToPivotPct": -7.37,
+  "distToPivotAdr": -1.01,
+  "riskPerSharePct": 6.77,
+  "adrPct": 7.31,
+  "extensionAdr": 0.14,
+  "breakDate": null,
   "metrics": {
-   "baseBars": 8,
-   "baseWeeks": 1.6,
+   "baseBars": 9,
+   "baseWeeks": 1.8,
    "depthPct": 20.8,
    "priorMovePct": 51.4,
    "higherLows": 1,
-   "contraction": 1.11,
-   "closeRange10Adr": 2.2,
-   "surf10": 0.47,
-   "surf20": 1.35,
-   "slope20": 5.53,
+   "contraction": 1.16,
+   "closeRange10Adr": 0.8,
+   "surf10": 0.14,
+   "surf20": 1.13,
+   "slope20": 5.79,
    "baseLow": 61.5,
    "lastSwingLow": 67.24
   },
-  "catalyst": null,
-  "earnings": null,
-  "blocked": null,
-  "shadowBook": null,
-  "watch": true,
-  "score": 53.6
+  "reasons": [
+   "선행 상승 +51%",
+   "✗ 베이스 1.8주",
+   "깊이 20.8%",
+   "저점 상승 1회",
+   "진폭 1.16배 · 10일 종가폭 0.8 ADR",
+   "10일선 +0.1 ADR · 20일선 +1.1 ADR",
+   "20일선 기울기 +5.79%"
+  ],
+  "earnings": null
  },
  "site": {
   "rs": {
    "m1": {
-    "v": 0.22178887771214514,
-    "pct": 98.33183047790803
+    "v": 0.2671586945742405,
+    "pct": 98.96302975653742
    },
    "m3": {
-    "v": -0.1242683579295984,
-    "pct": 12.939585211902616
+    "v": -0.151030641944569,
+    "pct": 11.226330027051398
    },
    "m6": {
-    "v": 0.7510799858251674,
-    "pct": 98.60234445446348
+    "v": 0.7580422365616925,
+    "pct": 98.24165915238953
    }
   },
-  "ret1m": 24.88,
-  "ret3m": -22.26,
-  "ret6m": 68.65,
+  "ret1m": 26.83,
+  "ret3m": -26.4,
+  "ret6m": 68.36,
   "marketCap": "9.31B",
-  "volx": 1.06,
-  "volSurgeWk": 1.35,
-  "high52": 70.7,
+  "volx": 0.7,
+  "volSurgeWk": 0.9,
+  "high52": 69.97,
   "newHigh52": false,
-  "adr": 7.57,
-  "div50": 12.48,
-  "div200": 48.55,
+  "adr": 7.31,
+  "div50": 11.25,
+  "div200": 46.19,
   "targetStatus": true,
   "saleCy": -1.82,
   "saleNy": 11.94,
@@ -109,14 +94,14 @@
    "m6": "2026-10-12"
   },
   "top2Streak": {
-   "m1": 1,
+   "m1": 2,
    "m3": 0,
-   "m6": 57
+   "m6": 58
   }
  },
  "eye": null,
  "detail": {
-  "fetchedAt": "2026-12-30",
+  "fetchedAt": "2026-12-31",
   "nameKo": "10X 지노믹스",
   "nameEn": "10X GENOMICS INC",
   "financials": {
@@ -307,20 +292,20 @@
  ],
  "kis": {
   "ticker": "TXG",
-  "fetchedAt": "2026-12-29",
+  "fetchedAt": "2026-12-31",
   "source": "한국투자증권 Open API",
-  "per": 136.24,
-  "pbr": 11.1,
+  "per": 138.07,
+  "pbr": 11.25,
   "eps": 0.52,
   "bps": 6.37,
   "shares": 121455000,
-  "marketCapM": 8593,
+  "marketCapM": 8708,
   "high52": 102.81,
   "high52Date": "2026-10-06",
   "low52": 15.9,
   "low52Date": "2026-03-16",
-  "last": 70.75,
-  "prevClose": 70.82,
+  "last": 71.7,
+  "prevClose": 72.69,
   "nameKo": "10X 지노믹스",
   "nameEn": "10X GENOMICS INC",
   "listedOn": "2019-09-11",
@@ -330,7 +315,7 @@
  "estimates": {
   "ticker": "TXG",
   "url": "https://finance.yahoo.com/quote/TXG/analysis/",
-  "fetchedAt": "2026-12-29",
+  "fetchedAt": "2026-12-31",
   "source": "Yahoo Finance",
   "periods": [
    {
@@ -604,29 +589,19 @@
   }
  },
  "chart": {
-  "lastBar": "2026-12-29",
+  "lastBar": "2026-12-30",
   "numbers": {
-   "price": 72.69,
-   "ma20": 65.23,
-   "ma50": 64.62,
-   "ma150": 57.97,
-   "distMA50": 12.48,
+   "price": 71.94,
+   "ma20": 65.99,
+   "ma50": 64.66,
+   "ma150": 58.28,
+   "distMA50": 11.25,
    "periodHigh": 102.81,
-   "pullbackFromHigh": -29.3,
-   "volRatio20": 0.95,
-   "dryUpRatio": 0.69
+   "pullbackFromHigh": -30.03,
+   "volRatio20": 0.64,
+   "dryUpRatio": 0.65
   },
   "last10": [
-   {
-    "d": "2026-12-15",
-    "o": 61.27,
-    "h": 64.73,
-    "l": 60.44,
-    "c": 61.01,
-    "v": 1665700,
-    "clsPos": 13,
-    "gapPct": 1.52
-   },
    {
     "d": "2026-12-16",
     "o": 62.58,
@@ -709,13 +684,23 @@
    },
    {
     "d": "2026-12-29",
-    "o": 71,
+    "o": 70.95,
     "h": 76.2,
-    "l": 70.84,
+    "l": 70.81,
     "c": 72.69,
-    "v": 2107830,
+    "v": 2108000,
     "clsPos": 35,
-    "gapPct": 0.3
+    "gapPct": 0.23
+   },
+   {
+    "d": "2026-12-30",
+    "o": 72.75,
+    "h": 75.23,
+    "l": 71.04,
+    "c": 71.94,
+    "v": 1375125,
+    "clsPos": 21,
+    "gapPct": 0.08
    }
   ],
   "png3m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/TXG-3m.png",
@@ -723,7 +708,7 @@
  },
  "market": {
   "verdict": "green",
-  "ko": "🟢 10일선이 20일선 위, 둘 다 오르는 중 (넘은 지 2일째) — 사도 되지만 골라서",
+  "ko": "🟢 10일선이 20일선을 넘은 지 3일째, 둘 다 오르는 중 — 새로 사기 가장 좋은 구간",
   "finraKo": "🟢 빚내서 산 주식(마진부채)이 1년 전보다 +12.1% — 정상 범위",
   "finraLevel": "normal"
  },

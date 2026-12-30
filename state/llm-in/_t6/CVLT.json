@@ -1,0 +1,741 @@
+{
+ "ticker": "CVLT",
+ "date": "2026-12-31",
+ "session": "2026-12-30",
+ "source": "list",
+ "plan": {
+  "ticker": "CVLT",
+  "name": "컴볼트 시스템스",
+  "sector": "Technology",
+  "industry": "Software - Application",
+  "price": 198.36000061035156,
+  "grade": "—",
+  "state": "none",
+  "pivot": null,
+  "stop": null,
+  "distToPivotPct": null,
+  "distToPivotAdr": null,
+  "riskPerSharePct": null,
+  "adrPct": 4.11,
+  "extensionAdr": 1.92,
+  "breakDate": null,
+  "metrics": null,
+  "reasons": [
+   "쉬는 구간 없음"
+  ],
+  "earnings": null
+ },
+ "site": {
+  "rs": {
+   "m1": {
+    "v": 0.21322243799823487,
+    "pct": 97.97114517583408
+   },
+   "m3": {
+    "v": 0.40324916711355435,
+    "pct": 95.98737601442741
+   },
+   "m6": {
+    "v": 0.3918413403586428,
+    "pct": 91.2082957619477
+   }
+  },
+  "ret1m": 21.44,
+  "ret3m": 29.03,
+  "ret6m": 31.74,
+  "marketCap": "7.67B",
+  "volx": 1.66,
+  "volSurgeWk": 2.11,
+  "high52": 98.57,
+  "newHigh52": false,
+  "adr": 4.11,
+  "div50": 18.76,
+  "div200": 47.76,
+  "targetStatus": false,
+  "saleCy": 10.44,
+  "saleNy": 11.32,
+  "epsCy": 27.97,
+  "epsNy": 13.42,
+  "cyTrend": 0.11,
+  "nyTrend": 0.33,
+  "est": {
+   "cyCur": 5.56684,
+   "cy30": 5.56053,
+   "nyCur": 6.31368,
+   "ny30": 6.29263
+  },
+  "fs": {
+   "sale": [
+    11.4,
+    13.33,
+    19.5
+   ],
+   "ni": [
+    -10.03,
+    -52.73,
+    61.35
+   ],
+   "opm": [
+    8.19,
+    5.34,
+    6.3
+   ],
+   "updated": "2026-09-08 10:48:39"
+  },
+  "qualifiedBy": [],
+  "top2Since": {
+   "m1": null,
+   "m3": null,
+   "m6": null
+  },
+  "top2Streak": {
+   "m1": 0,
+   "m3": 0,
+   "m6": 0
+  }
+ },
+ "eye": null,
+ "detail": {
+  "fetchedAt": "2026-12-31",
+  "nameKo": "컴볼트 시스템스",
+  "nameEn": "COMMVAULT SYSTEMS INC",
+  "financials": {
+   "profitLabel": "영업이익",
+   "marginLabel": "영업이익률",
+   "unit": "USD",
+   "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001169561&type=10-Q",
+   "quarters": [
+    {
+     "periodEnd": "2026-09-30",
+     "derived": false,
+     "revenue": 312389000,
+     "profit": 30377000,
+     "netIncome": 29111000,
+     "margin": 9.7,
+     "yoy": {
+      "revenue": 13.1,
+      "profit": 143.2,
+      "netIncome": 97.6,
+      "priorEnd": "2025-09-30"
+     }
+    },
+    {
+     "periodEnd": "2026-06-30",
+     "derived": false,
+     "revenue": 314131000,
+     "profit": 25719000,
+     "netIncome": 21139000,
+     "margin": 8.2,
+     "yoy": {
+      "revenue": 11.4,
+      "profit": 2.5,
+      "netIncome": -10,
+      "priorEnd": "2025-06-30"
+     }
+    },
+    {
+     "periodEnd": "2026-03-31",
+     "derived": true,
+     "revenue": 311692000,
+     "profit": 16638000,
+     "netIncome": 14649000,
+     "margin": 5.3,
+     "yoy": {
+      "revenue": 13.3,
+      "profit": -37.7,
+      "netIncome": -52.7,
+      "priorEnd": "2025-03-31"
+     }
+    },
+    {
+     "periodEnd": "2025-12-31",
+     "derived": false,
+     "revenue": 313832000,
+     "profit": 19770000,
+     "netIncome": 17782000,
+     "margin": 6.3,
+     "yoy": {
+      "revenue": 19.5,
+      "profit": 45.2,
+      "netIncome": 61.3,
+      "priorEnd": "2024-12-31"
+     }
+    }
+   ]
+  },
+  "news": {
+   "items": [
+    {
+     "title": "Brokers Suggest Investing in Commvault (CVLT): Read This Before Placing a Bet",
+     "url": "https://www.nasdaq.com/articles/brokers-suggest-investing-commvault-cvlt-read-placing-bet-1",
+     "date": "2026-12-29",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Commvault's 2027 Outlook: SaaS Platform Adoption Drives Scaled Recurring Revenue Growth",
+     "url": "https://www.nasdaq.com/articles/commvaults-2027-outlook-saas-platform-adoption-drives-scaled-recurring-revenue-growth",
+     "date": "2026-12-17",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "Commvault Systems (CVLT) Advances While Market Declines: Some Information for Investors",
+     "url": "https://www.nasdaq.com/articles/commvault-systems-cvlt-advances-while-market-declines-some-information-investors-1",
+     "date": "2026-12-15",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Commvault Systems (CVLT) Stock Sinks As Market Gains: Here's Why",
+     "url": "https://www.nasdaq.com/articles/commvault-systems-cvlt-stock-sinks-market-gains-heres-why",
+     "date": "2026-12-09",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Bull of the Day: Commvault Systems (CVLT)",
+     "url": "https://www.nasdaq.com/articles/bull-day-commvault-systems-cvlt",
+     "date": "2026-12-07",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Commvault (CVLT) Moves 7.5% Higher: Will This Strength Last?",
+     "url": "https://www.nasdaq.com/articles/commvault-cvlt-moves-75-higher-will-strength-last",
+     "date": "2026-12-04",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Commvault (CVLT) Down 5.6% Since Last Earnings Report: Can It Rebound?",
+     "url": "https://www.nasdaq.com/articles/commvault-cvlt-down-56-last-earnings-report-can-it-rebound",
+     "date": "2026-11-26",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "CommVault Systems Bets on Cloud and AI Recovery as CFO Search Continues",
+     "url": "https://www.nasdaq.com/articles/commvault-systems-bets-cloud-and-ai-recovery-cfo-search-continues",
+     "date": "2026-11-26",
+     "publisher": "MarketBeat"
+    }
+   ]
+  },
+  "filings": [
+   {
+    "form": "8-K",
+    "filingDate": "2026-11-13",
+    "itemsKo": [
+     "임원 변동",
+     "Reg FD 공시",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1169561/000116956126000041/cvlt-20261109.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-10-27",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1169561/000116956126000032/cvlt-20261027.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-09-24",
+    "itemsKo": [
+     "임원 변동",
+     "Reg FD 공시",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1169561/000116956126000030/cvlt-20260922.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-08-06",
+    "itemsKo": [
+     "주주총회 표결"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1169561/000116956126000027/cvlt-20260806.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-07-28",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1169561/000116956126000020/cvlt-20260728.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-04-28",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1169561/000116956126000013/cvlt-20260428.htm"
+   }
+  ],
+  "krReports": {
+   "total": 0,
+   "reports": []
+  }
+ },
+ "detailNote": null,
+ "reportPdfs": [],
+ "cnbc": [
+  {
+   "title": "Cramer's lightning round: 'I'm going to say no to Texas Pacific",
+   "url": "https://www.cnbc.com/2026/11/12/cramers-lightning-round-im-going-to-say-no-to-texas-pacific.html",
+   "date": "2026-11-12",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Lightning Round: I'm saying 'no' to Texas Pacific, says Jim Cramer",
+   "url": "https://www.cnbc.com/video/2026/11/12/lightning-round-im-saying-no-to-texas-pacific-says-jim-cramer.html",
+   "date": "2026-11-12",
+   "publisher": "CNBC",
+   "kind": "video"
+  },
+  {
+   "title": "Commvault CEO on AI security, Nvidia, data recovery",
+   "url": "https://www.cnbc.com/video/2026/11/10/commvault-ceo-on-ai-security-nvidia-data-recovery.html",
+   "date": "2026-11-10",
+   "publisher": "CNBC",
+   "kind": "video"
+  },
+  {
+   "title": "Sanjay Mirchandani, Commvault CEO: Fortt Knox Earnings",
+   "url": "https://www.cnbc.com/video/2026/10/27/sanjay-mirchandani-commvault-ceo-fortt-knox-earnings.html",
+   "date": "2026-10-27",
+   "publisher": "CNBC",
+   "kind": "video"
+  }
+ ],
+ "kis": {
+  "ticker": "CVLT",
+  "fetchedAt": "2026-12-31",
+  "source": "한국투자증권 Open API",
+  "per": 103.48,
+  "pbr": 652.14,
+  "eps": 1.93,
+  "bps": 0.31,
+  "shares": 40912600,
+  "marketCapM": 8178,
+  "high52": 202.32,
+  "high52Date": "2026-12-30",
+  "low52": 71.75,
+  "low52Date": "2026-04-09",
+  "last": 199.88,
+  "prevClose": 188.42,
+  "nameKo": "컴볼트 시스템스",
+  "nameEn": "COMMVAULT SYSTEMS INC",
+  "listedOn": null,
+  "exchange": "나스닥",
+  "listedShares": 40912600
+ },
+ "estimates": {
+  "ticker": "CVLT",
+  "url": "https://finance.yahoo.com/quote/CVLT/analysis/",
+  "fetchedAt": "2026-12-31",
+  "source": "Yahoo Finance",
+  "periods": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "eps": 1.4,
+    "epsLow": 1.38,
+    "epsHigh": 1.43,
+    "epsYearAgo": 1.17,
+    "epsAnalysts": 18,
+    "epsGrowth": 19.9,
+    "epsCur": "USD",
+    "rev": 339033200,
+    "revAnalysts": 10,
+    "revYearAgo": 313832000,
+    "revGrowth": 8,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "eps": 1.37,
+    "epsLow": 1.24,
+    "epsHigh": 1.45,
+    "epsYearAgo": 1.28,
+    "epsAnalysts": 18,
+    "epsGrowth": 6.8,
+    "epsCur": "USD",
+    "rev": 340068600,
+    "revAnalysts": 10,
+    "revYearAgo": 311692000,
+    "revGrowth": 9.1,
+    "revCur": "USD"
+   },
+   {
+    "period": "0y",
+    "endDate": "2027-03-31",
+    "eps": 5.57,
+    "epsLow": 5.43,
+    "epsHigh": 5.68,
+    "epsYearAgo": 4.35,
+    "epsAnalysts": 19,
+    "epsGrowth": 28,
+    "epsCur": "USD",
+    "rev": 1307239890,
+    "revAnalysts": 19,
+    "revYearAgo": 1183690000,
+    "revGrowth": 10.4,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1y",
+    "endDate": "2028-03-31",
+    "eps": 6.31,
+    "epsLow": 6.06,
+    "epsHigh": 6.58,
+    "epsYearAgo": 5.57,
+    "epsAnalysts": 19,
+    "epsGrowth": 13.4,
+    "epsCur": "USD",
+    "rev": 1455164680,
+    "revAnalysts": 19,
+    "revYearAgo": 1307239890,
+    "revGrowth": 11.3,
+    "revCur": "USD"
+   }
+  ],
+  "changes": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "cur": "USD",
+    "now": 1.4,
+    "d7": 0,
+    "d30": 0,
+    "d90": 1.6,
+    "ago90": 1.38,
+    "up7": 11,
+    "up30": 12,
+    "down7": 5,
+    "down30": 5
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "cur": "USD",
+    "now": 1.37,
+    "d7": 0,
+    "d30": 0,
+    "d90": -3,
+    "ago90": 1.41,
+    "up7": 3,
+    "up30": 4,
+    "down7": 12,
+    "down30": 11
+   },
+   {
+    "period": "0y",
+    "endDate": "2027-03-31",
+    "cur": "USD",
+    "now": 5.57,
+    "d7": 0,
+    "d30": 0.1,
+    "d90": 2,
+    "ago90": 5.46,
+    "up7": 1,
+    "up30": 2,
+    "down7": 0,
+    "down30": 0
+   },
+   {
+    "period": "+1y",
+    "endDate": "2028-03-31",
+    "cur": "USD",
+    "now": 6.31,
+    "d7": 0,
+    "d30": 0.3,
+    "d90": 1.8,
+    "ago90": 6.2,
+    "up7": 1,
+    "up30": 4,
+    "down7": 0,
+    "down30": 1
+   }
+  ],
+  "surprises": [
+   {
+    "quarter": "2026-09-30",
+    "actual": 1.38,
+    "estimate": 1.24,
+    "surprisePct": 11.5,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-06-30",
+    "actual": 1.42,
+    "estimate": 1.16,
+    "surprisePct": 22.2,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-03-31",
+    "actual": 1.28,
+    "estimate": 1.09,
+    "surprisePct": 17.7,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2025-12-31",
+    "actual": 1.17,
+    "estimate": 0.98,
+    "surprisePct": 19.2,
+    "cur": "USD"
+   }
+  ],
+  "beats": 4,
+  "ratings": {
+   "upgrades": 0,
+   "downgrades": 0,
+   "initiations": 0,
+   "ptRaised": 13,
+   "ptLowered": 0,
+   "total": 16,
+   "recent": [
+    {
+     "date": "2026-11-18",
+     "firm": "DA Davidson",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Maintains",
+     "pt": 210,
+     "ptPrior": 210
+    },
+    {
+     "date": "2026-11-16",
+     "firm": "DA Davidson",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Maintains",
+     "pt": 210,
+     "ptPrior": 210
+    },
+    {
+     "date": "2026-11-16",
+     "firm": "Stephens & Co.",
+     "action": "reit",
+     "from": "Overweight",
+     "to": "Overweight",
+     "ptAction": "Maintains",
+     "pt": 205,
+     "ptPrior": 205
+    },
+    {
+     "date": "2026-10-28",
+     "firm": "DA Davidson",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Raises",
+     "pt": 210,
+     "ptPrior": 185
+    },
+    {
+     "date": "2026-10-28",
+     "firm": "Truist Securities",
+     "action": "reit",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Raises",
+     "pt": 200,
+     "ptPrior": 182
+    },
+    {
+     "date": "2026-10-28",
+     "firm": "Scotiabank",
+     "action": "main",
+     "from": "Sector Perform",
+     "to": "Sector Perform",
+     "ptAction": "Raises",
+     "pt": 180,
+     "ptPrior": 160
+    },
+    {
+     "date": "2026-10-28",
+     "firm": "RBC Capital",
+     "action": "main",
+     "from": "Sector Perform",
+     "to": "Sector Perform",
+     "ptAction": "Raises",
+     "pt": 180,
+     "ptPrior": 160
+    },
+    {
+     "date": "2026-10-28",
+     "firm": "Wells Fargo",
+     "action": "main",
+     "from": "Overweight",
+     "to": "Overweight",
+     "ptAction": "Raises",
+     "pt": 185,
+     "ptPrior": 155
+    },
+    {
+     "date": "2026-10-28",
+     "firm": "Guggenheim",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Raises",
+     "pt": 200,
+     "ptPrior": 175
+    },
+    {
+     "date": "2026-10-28",
+     "firm": "Keybanc",
+     "action": "main",
+     "from": "Overweight",
+     "to": "Overweight",
+     "ptAction": "Raises",
+     "pt": 200,
+     "ptPrior": 175
+    }
+   ]
+  },
+  "nextEarnings": {
+   "date": "2027-01-26",
+   "upcoming": true,
+   "estimated": true
+  }
+ },
+ "chart": {
+  "lastBar": "2026-12-30",
+  "numbers": {
+   "price": 198.36,
+   "ma20": 177.02,
+   "ma50": 167.03,
+   "ma150": 148.21,
+   "distMA50": 18.76,
+   "periodHigh": 201.23,
+   "pullbackFromHigh": -1.43,
+   "volRatio20": 1.49,
+   "dryUpRatio": 0.87
+  },
+  "last10": [
+   {
+    "d": "2026-12-16",
+    "o": 169.68,
+    "h": 173.89,
+    "l": 167.29,
+    "c": 173.18,
+    "v": 749800,
+    "clsPos": 89,
+    "gapPct": 1.5
+   },
+   {
+    "d": "2026-12-17",
+    "o": 174.78,
+    "h": 177.42,
+    "l": 172.37,
+    "c": 172.7,
+    "v": 808200,
+    "clsPos": 7,
+    "gapPct": 0.92
+   },
+   {
+    "d": "2026-12-18",
+    "o": 174.74,
+    "h": 181.4,
+    "l": 174.32,
+    "c": 179.37,
+    "v": 1492800,
+    "clsPos": 71,
+    "gapPct": 1.18
+   },
+   {
+    "d": "2026-12-21",
+    "o": 181.74,
+    "h": 183.05,
+    "l": 177.39,
+    "c": 180.92,
+    "v": 479700,
+    "clsPos": 62,
+    "gapPct": 1.32
+   },
+   {
+    "d": "2026-12-22",
+    "o": 179.8,
+    "h": 182,
+    "l": 178.27,
+    "c": 180,
+    "v": 451300,
+    "clsPos": 46,
+    "gapPct": -0.62
+   },
+   {
+    "d": "2026-12-23",
+    "o": 180.28,
+    "h": 184.37,
+    "l": 178.7,
+    "c": 182.06,
+    "v": 503600,
+    "clsPos": 59,
+    "gapPct": 0.16
+   },
+   {
+    "d": "2026-12-24",
+    "o": 182.25,
+    "h": 186.18,
+    "l": 182.25,
+    "c": 184.79,
+    "v": 500900,
+    "clsPos": 65,
+    "gapPct": 0.1
+   },
+   {
+    "d": "2026-12-28",
+    "o": 184.8,
+    "h": 188.29,
+    "l": 184.28,
+    "c": 187.38,
+    "v": 584800,
+    "clsPos": 77,
+    "gapPct": 0.01
+   },
+   {
+    "d": "2026-12-29",
+    "o": 187.21,
+    "h": 189.16,
+    "l": 186,
+    "c": 188.42,
+    "v": 494200,
+    "clsPos": 77,
+    "gapPct": -0.09
+   },
+   {
+    "d": "2026-12-30",
+    "o": 191.45,
+    "h": 201.23,
+    "l": 190,
+    "c": 198.36,
+    "v": 1071194,
+    "clsPos": 74,
+    "gapPct": 1.61
+   }
+  ],
+  "png3m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/CVLT-3m.png",
+  "png6m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/CVLT-6m.png"
+ },
+ "market": {
+  "verdict": "green",
+  "ko": "🟢 10일선이 20일선을 넘은 지 3일째, 둘 다 오르는 중 — 새로 사기 가장 좋은 구간",
+  "finraKo": "🟢 빚내서 산 주식(마진부채)이 1년 전보다 +12.1% — 정상 범위",
+  "finraLevel": "normal"
+ },
+ "nDeep": null
+}

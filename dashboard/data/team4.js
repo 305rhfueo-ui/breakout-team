@@ -49,9 +49,29 @@ window.TEAM4_DATA = {
         "updated": "2026-09-09 06:34:39"
       },
       "catalyst": {
-        "status": "pending",
-        "category": null,
-        "note": "LLM 촉매 분류 대기"
+        "status": "done",
+        "ticker": "NRP",
+        "category": 6,
+        "claims": [
+          {
+            "id": "c1",
+            "statement": "근거 없음",
+            "evidence_level": "no_source",
+            "sources": []
+          }
+        ],
+        "company": "Natural Resource Partners는 미국 내 석탄·광물 토지의 소유권을 갖고, 광산 운영사가 내는 사용료(로열티)로 돈을 버는 회사입니다. 석탄 가격과 생산량에 따라 수입이 달라집니다.",
+        "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다.",
+        "confidence": "low",
+        "factcheck": {
+          "verdict": "pass",
+          "removed": [],
+          "reason": ""
+        },
+        "categoryName": "암묵적(뉴스 없는 이상거래량)",
+        "isHighlight": false,
+        "researchedOn": "2026-12-31",
+        "carried": false
       },
       "yahooNews": [
         {
@@ -593,9 +613,29 @@ window.TEAM4_DATA = {
         "updated": "2026-09-11 05:54:33"
       },
       "catalyst": {
-        "status": "pending",
-        "category": null,
-        "note": "LLM 촉매 분류 대기"
+        "status": "done",
+        "ticker": "BH",
+        "category": 6,
+        "claims": [
+          {
+            "id": "c1",
+            "statement": "근거 없음",
+            "evidence_level": "no_source",
+            "sources": []
+          }
+        ],
+        "company": "Biglari Holdings는 스테이크 앤 셰이크, 웨스턴 시즐린 같은 레스토랑을 직접 운영하고 프랜차이즈로 내주며 돈을 법니다.",
+        "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다.",
+        "confidence": "low",
+        "factcheck": {
+          "verdict": "pass",
+          "removed": [],
+          "reason": ""
+        },
+        "categoryName": "암묵적(뉴스 없는 이상거래량)",
+        "isHighlight": false,
+        "researchedOn": "2026-12-31",
+        "carried": false
       },
       "yahooNews": [],
       "nameKo": "비글래리 홀딩스 B",
@@ -1128,9 +1168,29 @@ window.TEAM4_DATA = {
         "updated": "2026-09-08 06:15:40"
       },
       "catalyst": {
-        "status": "pending",
-        "category": null,
-        "note": "LLM 촉매 분류 대기"
+        "status": "done",
+        "ticker": "RBRK",
+        "category": 6,
+        "claims": [
+          {
+            "id": "c1",
+            "statement": "근거 없음",
+            "evidence_level": "no_source",
+            "sources": []
+          }
+        ],
+        "company": "Rubrik은 기업 데이터 백업·복구와 사이버 공격 대응 소프트웨어를 구독 형태로 팔아 돈을 버는 회사입니다.",
+        "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다.",
+        "confidence": "low",
+        "factcheck": {
+          "verdict": "pass",
+          "removed": [],
+          "reason": ""
+        },
+        "categoryName": "암묵적(뉴스 없는 이상거래량)",
+        "isHighlight": false,
+        "researchedOn": "2026-12-31",
+        "carried": false
       },
       "yahooNews": [
         {
@@ -1607,9 +1667,29 @@ window.TEAM4_DATA = {
         "updated": "2026-09-08 07:50:58"
       },
       "catalyst": {
-        "status": "pending",
-        "category": null,
-        "note": "LLM 촉매 분류 대기"
+        "status": "done",
+        "ticker": "DUOL",
+        "category": 6,
+        "claims": [
+          {
+            "id": "c1",
+            "statement": "근거 없음",
+            "evidence_level": "no_source",
+            "sources": []
+          }
+        ],
+        "company": "듀오링고는 언어 학습 앱을 운영합니다. 구독료와 광고로 돈을 법니다.",
+        "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다",
+        "confidence": "low",
+        "factcheck": {
+          "verdict": "pass",
+          "removed": [],
+          "reason": ""
+        },
+        "categoryName": "암묵적(뉴스 없는 이상거래량)",
+        "isHighlight": false,
+        "researchedOn": "2026-12-31",
+        "carried": false
       },
       "yahooNews": [
         {
@@ -2339,9 +2419,29 @@ window.TEAM4_DATA = {
         "updated": "2026-09-08 08:34:04"
       },
       "catalyst": {
-        "status": "pending",
-        "category": null,
-        "note": "LLM 촉매 분류 대기"
+        "status": "done",
+        "ticker": "OKTA",
+        "category": 6,
+        "claims": [
+          {
+            "id": "c1",
+            "statement": "근거 없음",
+            "evidence_level": "no_source",
+            "sources": []
+          }
+        ],
+        "company": "Okta는 기업이 직원·고객의 로그인과 접근 권한을 관리하도록 돕는 클라우드 보안 서비스를 구독 형태로 팔아 돈을 번다.",
+        "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다",
+        "confidence": "low",
+        "factcheck": {
+          "verdict": "pass",
+          "removed": [],
+          "reason": ""
+        },
+        "categoryName": "암묵적(뉴스 없는 이상거래량)",
+        "isHighlight": false,
+        "researchedOn": "2026-12-31",
+        "carried": false
       },
       "yahooNews": [
         {
@@ -2401,9 +2501,29 @@ window.TEAM4_DATA = {
         "updated": "2026-09-08 10:48:39"
       },
       "catalyst": {
-        "status": "pending",
-        "category": null,
-        "note": "LLM 촉매 분류 대기"
+        "status": "done",
+        "ticker": "CVLT",
+        "category": 6,
+        "claims": [
+          {
+            "id": "c1",
+            "statement": "근거 없음",
+            "evidence_level": "no_source",
+            "sources": []
+          }
+        ],
+        "company": "Commvault는 기업의 데이터를 백업·복구하고 사이버 공격 후 복원을 돕는 소프트웨어를 구독 형태로 팔아 돈을 법니다.",
+        "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다.",
+        "confidence": "low",
+        "factcheck": {
+          "verdict": "pass",
+          "removed": [],
+          "reason": ""
+        },
+        "categoryName": "암묵적(뉴스 없는 이상거래량)",
+        "isHighlight": false,
+        "researchedOn": "2026-12-31",
+        "carried": false
       },
       "yahooNews": [
         {
@@ -2498,9 +2618,29 @@ window.TEAM4_DATA = {
         "updated": "2026-09-21 07:00:33"
       },
       "catalyst": {
-        "status": "pending",
-        "category": null,
-        "note": "LLM 촉매 분류 대기"
+        "status": "done",
+        "ticker": "QLYS",
+        "category": 6,
+        "claims": [
+          {
+            "id": "c1",
+            "statement": "근거 없음",
+            "evidence_level": "no_source",
+            "sources": []
+          }
+        ],
+        "company": "Qualys는 기업용 클라우드 보안·취약점 관리 소프트웨어를 구독 형태로 판매해 돈을 버는 회사입니다. 분기 매출은 약 1.9억 달러이고 영업이익률은 30%대 중반입니다.",
+        "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다.",
+        "confidence": "low",
+        "factcheck": {
+          "verdict": "pass",
+          "removed": [],
+          "reason": ""
+        },
+        "categoryName": "암묵적(뉴스 없는 이상거래량)",
+        "isHighlight": false,
+        "researchedOn": "2026-12-31",
+        "carried": false
       },
       "yahooNews": [
         {
@@ -2560,9 +2700,55 @@ window.TEAM4_DATA = {
         "updated": "2026-09-21 06:51:17"
       },
       "catalyst": {
-        "status": "pending",
-        "category": null,
-        "note": "LLM 촉매 분류 대기"
+        "status": "done",
+        "ticker": "ABT",
+        "category": 5,
+        "claims": [
+          {
+            "id": "c1",
+            "statement": "미국 메디케어(CMS)가 Abbott가 인수한 Exact Sciences의 대장암 검사 Cologuard Plus 보험 지급액을 약 26% 올려 확정했고, 이날 주가가 약 4% 올랐다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Abbott shares rise 4% after CMS hikes Cologuard Plus reimbursement by 26%",
+                "publisher": "Investing.com (Yahoo Finance)",
+                "url": "https://finance.yahoo.com/healthcare/articles/abbott-shares-rise-4-cms-181631262.html",
+                "date": "2026-12-30",
+                "quote": "CMS finalized a roughly 26% reimbursement increase for the Cologuard Plus colon cancer screening test.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "c2",
+            "statement": "증권사 Evercore ISI는 이번 인상이 낙관 시나리오(지급액 약 594달러 유지)보다 좋았다고 평가했다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Abbott shares rise 4% after CMS hikes Cologuard Plus reimbursement by 26%",
+                "publisher": "Investing.com (Yahoo Finance)",
+                "url": "https://finance.yahoo.com/healthcare/articles/abbott-shares-rise-4-cms-181631262.html",
+                "date": "2026-12-30",
+                "quote": "was better than the Bull case of reimb remaining at ~$594",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "company": "Abbott는 의료기기·진단·영양제품·의약품을 파는 미국 헬스케어 대기업이다. 최근 대장암 검사 Cologuard를 만드는 Exact Sciences를 인수했다.",
+        "volumeExplanation": "12월 30일 미국 메디케어가 Cologuard Plus 지급액을 약 26% 올리자 Abbott 주가가 약 4% 올라 거래가 늘었다. 인수한 검사 사업의 매출 전망이 좋아진다는 기대가 매수로 이어졌다. 이 이야기는 이후 Cologuard 검사 건수와 Abbott의 관련 매출 발표에서 확인된다.",
+        "confidence": "medium",
+        "factcheck": {
+          "verdict": "pass",
+          "removed": [],
+          "reason": ""
+        },
+        "categoryName": "매크로·정책·산업 돌파",
+        "isHighlight": true,
+        "researchedOn": "2026-12-31",
+        "carried": false
       },
       "yahooNews": [
         {
@@ -3375,9 +3561,29 @@ window.TEAM4_DATA = {
         "updated": "2026-09-15 06:20:45"
       },
       "catalyst": {
-        "status": "pending",
-        "category": null,
-        "note": "LLM 촉매 분류 대기"
+        "status": "done",
+        "ticker": "TWST",
+        "category": 6,
+        "claims": [
+          {
+            "id": "c1",
+            "statement": "근거 없음",
+            "evidence_level": "no_source",
+            "sources": []
+          }
+        ],
+        "company": "Twist Bioscience는 합성 DNA와 유전자 조각을 만들어 신약 개발·진단·연구 기관에 파는 회사입니다.",
+        "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다.",
+        "confidence": "low",
+        "factcheck": {
+          "verdict": "pass",
+          "removed": [],
+          "reason": ""
+        },
+        "categoryName": "암묵적(뉴스 없는 이상거래량)",
+        "isHighlight": false,
+        "researchedOn": "2026-12-31",
+        "carried": false
       },
       "yahooNews": [
         {
@@ -4061,9 +4267,29 @@ window.TEAM4_DATA = {
         "updated": "2026-09-08 10:17:18"
       },
       "catalyst": {
-        "status": "pending",
-        "category": null,
-        "note": "LLM 촉매 분류 대기"
+        "status": "done",
+        "ticker": "ZS",
+        "category": 6,
+        "claims": [
+          {
+            "id": "c1",
+            "statement": "근거 없음",
+            "evidence_level": "no_source",
+            "sources": []
+          }
+        ],
+        "company": "Zscaler는 클라우드로 기업 네트워크 보안을 제공하는 구독형 소프트웨어 회사다. 고객사의 인터넷 접속과 내부 앱 접근을 보호하는 서비스로 매출을 낸다.",
+        "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다",
+        "confidence": "low",
+        "factcheck": {
+          "verdict": "pass",
+          "removed": [],
+          "reason": ""
+        },
+        "categoryName": "암묵적(뉴스 없는 이상거래량)",
+        "isHighlight": false,
+        "researchedOn": "2026-12-31",
+        "carried": false
       },
       "yahooNews": [
         {
@@ -4144,9 +4370,29 @@ window.TEAM4_DATA = {
         "updated": "2026-09-15 06:58:01"
       },
       "catalyst": {
-        "status": "pending",
-        "category": null,
-        "note": "LLM 촉매 분류 대기"
+        "status": "done",
+        "ticker": "KNSA",
+        "category": 6,
+        "claims": [
+          {
+            "id": "c1",
+            "statement": "근거 없음",
+            "evidence_level": "no_source",
+            "sources": []
+          }
+        ],
+        "company": "Kiniksa는 심낭염 재발 치료제 ARCALYST 등을 판매하는 바이오 제약사입니다. 제품 매출이 빠르게 늘며 흑자를 내고 있습니다.",
+        "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다.",
+        "confidence": "low",
+        "factcheck": {
+          "verdict": "pass",
+          "removed": [],
+          "reason": ""
+        },
+        "categoryName": "암묵적(뉴스 없는 이상거래량)",
+        "isHighlight": false,
+        "researchedOn": "2026-12-31",
+        "carried": false
       },
       "yahooNews": [
         {
@@ -4777,9 +5023,55 @@ window.TEAM4_DATA = {
         "updated": "2026-09-08 09:03:02"
       },
       "catalyst": {
-        "status": "pending",
-        "category": null,
-        "note": "LLM 촉매 분류 대기"
+        "status": "done",
+        "ticker": "NET",
+        "category": 3,
+        "claims": [
+          {
+            "id": "c1",
+            "statement": "12월 14일 제출한 8-K에서 미국 대형 AI 기업과 CPU 컴퓨팅 인프라 계약을 공시했다. 계약 기간 총 수령액은 약 79억 달러이고, 2027년에 나눠 납품한다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Cloudflare 8-K (2026-12-14)",
+                "publisher": "SEC EDGAR",
+                "url": "https://www.sec.gov/Archives/edgar/data/1477333/000147733326000063/cloud-20261210.htm",
+                "date": "2026-12-14",
+                "quote": "aggregate payments to the Company over the term of the agreement of approximately $7.9 billion",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "c2",
+            "statement": "신한투자증권은 이 계약을 7년 86억 달러 규모로 소개하며 사업 영역이 CPU 인프라로 넓어진다고 봤다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "[클라우드플레어 (NYS:NET)] 네트워크, 엣지 인프라, 보안, 이제는 CPU 계약 테마까지",
+                "publisher": "신한투자증권(연합인포맥스)",
+                "url": "https://rreport.einfomax.co.kr/report/eqmlzlmglmlizkegcgxegie.pdf",
+                "date": "2026-12-30",
+                "quote": "미국 비공개 대형 AI 기업과 7년 86억달러 계약 발표- CPU 인프라 계약 모멘텀으로 사업 영역 확대",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "company": "클라우드플레어는 웹사이트 보안·가속과 네트워크·엣지(사용자 가까이 두는 서버) 인프라를 구독형으로 파는 소프트웨어 기업이다. 최근 분기 매출은 7.8억 달러로 1년 전보다 39% 늘었다.",
+        "volumeExplanation": "12월 중순 대형 AI 기업과의 수십억 달러 규모 CPU 인프라 계약이 공시됐고, 연말 증권사 리포트가 이를 새 성장 축으로 다시 부각하며 관심이 이어졌다. 다만 당일 거래대금은 평소 수준이고 최근 5일 평균 거래량만 2.3배라, 이 계약 이야기가 주간 거래량을 키운 것으로 보이며 이 계약이 맞다면 2027년 납품과 매출 반영이 확인돼야 한다.",
+        "confidence": "medium",
+        "factcheck": {
+          "verdict": "partial",
+          "removed": [],
+          "reason": "c1 statement의 '2027년에 나눠 납품한다' 부분은 quote에 없으므로 제거 필요"
+        },
+        "categoryName": "대형 파트너십·공급계약",
+        "isHighlight": false,
+        "researchedOn": "2026-12-31",
+        "carried": false
       },
       "yahooNews": [
         {
@@ -4838,19 +5130,38 @@ window.TEAM4_DATA = {
   ],
   "excludedMa150Unknown": [],
   "research_coverage": {
-    "done": 1,
+    "done": 13,
     "total": 13,
-    "cap": null,
-    "pending": 12,
+    "cap": 12,
+    "pending": 0,
     "failed": 0,
     "carried": 1,
     "ineligible": 0,
-    "note": "13종목 중 1종목을 조사했습니다. 그중 1종목은 최근 조사분을 이월했습니다(조사일 표기). 나머지 12종목은 이번 실행의 LLM 단계에서 조사합니다. 150일선 위 거래량 급증 종목 전원이 대상입니다. 뉴스·8-K 자료가 그대로면 지난 결과를 이월합니다."
+    "note": "그중 1종목은 최근 조사분을 이월했습니다(조사일 표기). 150일선 위 거래량 급증 종목 전원을 조사합니다. 뉴스·8-K 자료가 그대로면 지난 결과를 이월합니다."
   },
   "llmCarried": {
     "highlights": [],
     "sectorSignal": "오늘 후보 9개는 모두 뉴스 없이 거래량만 튄 종목이라 실적 호재나 기술 돌파 호재는 없습니다. 업종이 몰린 흔적도 확인되지 않습니다.",
     "caution": "9개 모두 호재 근거가 없고 거래량이 평소보다 많았다는 사실만 있습니다. 상승 이유를 추측하지 말고, 직접 공시와 뉴스를 확인한 뒤 판단하세요.",
     "researchedOn": "2026-12-30"
+  },
+  "llm": {
+    "ticker": "x",
+    "highlights": [
+      {
+        "ticker": "ABT",
+        "category": 5,
+        "oneLine": "미국 메디케어가 Abbott 대장암 검사(Cologuard Plus) 보험 지급액을 약 26% 올려 확정, 주가 약 4% 상승"
+      }
+    ],
+    "sectorSignal": "실적 호재(어닝 서프라이즈·가이던스 상향)는 오늘 0건이고, 정책·산업 호재는 헬스케어 진단 1건뿐입니다. 특정 업종에 호재가 몰렸다고 보기는 어렵습니다.",
+    "caution": "ABT는 기술 돌파라기보다 보험 지급액(수가) 인상이라는 정책 호재이며, 증권사 Evercore ISI 평가 외에 실적 숫자 근거는 없습니다. 나머지 11개 중 7개는 뉴스 없이 거래량만 터진 종목이라 이유를 알 수 없고, 차트 국면은 판정하지 않았습니다.",
+    "researchedOn": "2026-12-31"
+  },
+  "reusedFrom": null,
+  "byCategory": {
+    "3": 1,
+    "5": 1,
+    "6": 11
   }
 };

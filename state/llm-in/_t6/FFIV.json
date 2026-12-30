@@ -1,90 +1,56 @@
 {
  "ticker": "FFIV",
- "date": "2026-12-30",
- "session": "2026-12-29",
- "source": "watch",
+ "date": "2026-12-31",
+ "session": "2026-12-30",
+ "source": "list",
  "plan": {
   "ticker": "FFIV",
   "name": "F5",
   "sector": "Technology",
   "industry": "Software - Infrastructure",
-  "grade": "B",
-  "state": "pre",
-  "asOf": "2026-12-29",
-  "price": 456.97,
-  "pivot": 478.25,
-  "pivotDate": "2026-12-18",
-  "stop": 454.4,
-  "riskPerSharePct": 4.99,
-  "weightPct": 10,
-  "weightCapped": false,
-  "distToPivotPct": -4.45,
-  "distToPivotAdr": -0.85,
-  "extensionAdr": 0.52,
-  "chase": false,
-  "adrPct": 5.22,
-  "ma10": 444.57,
-  "dollarVol20M": 567,
-  "liquid": true,
+  "price": 465.82000732421875,
+  "grade": "—",
+  "state": "none",
+  "pivot": null,
+  "stop": null,
+  "distToPivotPct": null,
+  "distToPivotAdr": null,
+  "riskPerSharePct": null,
+  "adrPct": 5.27,
+  "extensionAdr": 0.64,
+  "breakDate": null,
+  "metrics": null,
   "reasons": [
-   "선행 상승 +60%",
-   "✗ 베이스 1.6주",
-   "깊이 12.8%",
-   "저점 상승 1회",
-   "진폭 0.7배 · 10일 종가폭 1.9 ADR",
-   "10일선 +0.5 ADR · 20일선 +1.8 ADR",
-   "20일선 기울기 +8.4%"
+   "쉬는 구간 없음"
   ],
-  "fails": [
-   "baseLen"
-  ],
-  "metrics": {
-   "baseBars": 8,
-   "baseWeeks": 1.6,
-   "depthPct": 12.8,
-   "priorMovePct": 59.8,
-   "higherLows": 1,
-   "contraction": 0.7,
-   "closeRange10Adr": 1.9,
-   "surf10": 0.52,
-   "surf20": 1.78,
-   "slope20": 8.4,
-   "baseLow": 417.01,
-   "lastSwingLow": 417.01
-  },
-  "catalyst": null,
-  "earnings": null,
-  "blocked": null,
-  "shadowBook": null,
-  "watch": true,
-  "score": 55.6
+  "earnings": null
  },
  "site": {
   "rs": {
    "m1": {
-    "v": 0.3635223203867788,
-    "pct": 99.50405770964834
+    "v": 0.39646467432840354,
+    "pct": 99.41388638412985
    },
    "m3": {
-    "v": 0.10475162055786083,
-    "pct": 50.81154192966637
+    "v": 0.12883359133608083,
+    "pct": 54.8692515779982
    },
    "m6": {
-    "v": 0.12646758705513517,
-    "pct": 66.77186654643823
+    "v": 0.1567681632895368,
+    "pct": 69.92786293958521
    }
   },
-  "ret1m": 39.05,
-  "ret3m": 0.65,
-  "ret6m": 6.19,
+  "ret1m": 39.76,
+  "ret3m": 1.59,
+  "ret6m": 8.23,
   "marketCap": "25.49B",
-  "volx": 0.49,
-  "volSurgeWk": 1,
-  "high52": 94.55,
+  "volx": 0.64,
+  "volSurgeWk": 1.51,
+  "high52": 96.38,
   "newHigh52": false,
-  "adr": 5.22,
-  "div50": 20.9,
-  "div200": 19.89,
+  "adr": 5.27,
+  "div50": 23.15,
+  "div200": 21.92,
   "targetStatus": false,
   "saleCy": 9.34,
   "saleNy": 7.71,
@@ -125,7 +91,7 @@
    "m6": null
   },
   "top2Streak": {
-   "m1": 17,
+   "m1": 18,
    "m3": 0,
    "m6": 0
   }
@@ -133,17 +99,17 @@
  "eye": {
   "score": 9,
   "reasons": [
-   "최근 2주 가격 흔들림이 그 전 2주의 0.7배로 줄었다",
-   "최근 1주는 더 조용하다(그 전 1주의 0.39배)",
+   "최근 2주 가격 흔들림이 그 전 2주의 0.6배로 줄었다",
+   "최근 1주는 더 조용하다(그 전 1주의 0.49배)",
    "최근 1주 거래량이 한 달 평균의 0.38배로 줄었다(팔 사람이 줄어듦)",
-   "넘어야 할 선 $462 바로 아래(-1.09%)",
-   "최근 2주 종가가 2.99% 안에서만 움직였다",
-   "1년 최고가의 94.55% 자리"
+   "넘어야 할 선 $472.03 바로 아래(-1.32%)",
+   "최근 2주 종가가 1.81% 안에서만 움직였다",
+   "1년 최고가의 96.38% 자리"
   ],
-  "resistance": 462
+  "resistance": 472.03
  },
  "detail": {
-  "fetchedAt": "2026-12-30",
+  "fetchedAt": "2026-12-31",
   "nameKo": "F5",
   "nameEn": "F5 INC",
   "financials": {
@@ -330,20 +296,20 @@
  ],
  "kis": {
   "ticker": "FFIV",
-  "fetchedAt": "2026-12-29",
+  "fetchedAt": "2026-12-31",
   "source": "한국투자증권 Open API",
-  "per": 35.79,
-  "pbr": 6.36,
+  "per": 37.77,
+  "pbr": 6.71,
   "eps": 12.52,
   "bps": 70.5,
   "shares": 56936100,
-  "marketCapM": 25513,
+  "marketCapM": 26925,
   "high52": 483.3,
   "high52Date": "2026-10-12",
   "low52": 254.21,
   "low52Date": "2026-01-02",
-  "last": 448.1,
-  "prevClose": 450.1,
+  "last": 472.8969,
+  "prevClose": 456.97,
   "nameKo": "F5",
   "nameEn": "F5 INC",
   "listedOn": null,
@@ -353,7 +319,7 @@
  "estimates": {
   "ticker": "FFIV",
   "url": "https://finance.yahoo.com/quote/FFIV/analysis/",
-  "fetchedAt": "2026-12-29",
+  "fetchedAt": "2026-12-31",
   "source": "Yahoo Finance",
   "periods": [
    {
@@ -607,29 +573,19 @@
   }
  },
  "chart": {
-  "lastBar": "2026-12-29",
+  "lastBar": "2026-12-30",
   "numbers": {
-   "price": 456.97,
-   "ma20": 414.43,
-   "ma50": 377.96,
-   "ma150": 401.48,
-   "distMA50": 20.9,
+   "price": 465.82,
+   "ma20": 421.06,
+   "ma50": 378.26,
+   "ma150": 402,
+   "distMA50": 23.15,
    "periodHigh": 483.3,
-   "pullbackFromHigh": -5.45,
-   "volRatio20": 0.44,
+   "pullbackFromHigh": -3.62,
+   "volRatio20": 0.57,
    "dryUpRatio": 0.38
   },
   "last10": [
-   {
-    "d": "2026-12-15",
-    "o": 397.77,
-    "h": 413.7,
-    "l": 385.71,
-    "c": 410.68,
-    "v": 1297400,
-    "clsPos": 89,
-    "gapPct": 0.9
-   },
    {
     "d": "2026-12-16",
     "o": 419.39,
@@ -713,12 +669,22 @@
    {
     "d": "2026-12-29",
     "o": 450,
-    "h": 462.28,
+    "h": 462.42,
     "l": 449.07,
     "c": 456.97,
-    "v": 603688,
-    "clsPos": 60,
+    "v": 604000,
+    "clsPos": 59,
     "gapPct": 0.28
+   },
+   {
+    "d": "2026-12-30",
+    "o": 465.01,
+    "h": 480.14,
+    "l": 463.65,
+    "c": 465.82,
+    "v": 790622,
+    "clsPos": 13,
+    "gapPct": 1.76
    }
   ],
   "png3m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/FFIV-3m.png",
@@ -726,7 +692,7 @@
  },
  "market": {
   "verdict": "green",
-  "ko": "🟢 10일선이 20일선 위, 둘 다 오르는 중 (넘은 지 2일째) — 사도 되지만 골라서",
+  "ko": "🟢 10일선이 20일선을 넘은 지 3일째, 둘 다 오르는 중 — 새로 사기 가장 좋은 구간",
   "finraKo": "🟢 빚내서 산 주식(마진부채)이 1년 전보다 +12.1% — 정상 범위",
   "finraLevel": "normal"
  },

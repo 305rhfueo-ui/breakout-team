@@ -519,8 +519,391 @@ window.TEAM1_DATA = {
     "note": ""
   },
   "news": {
-    "llm": false,
-    "digest": [],
-    "note": "LLM 뉴스 리서치 미실행 — start breakout 으로 실행하세요"
+    "llm": true,
+    "date": "2026-12-31",
+    "team": 1,
+    "digest": [
+      {
+        "headline": "연준, 2027년에도 금리를 더 올리겠다고 밝혔다",
+        "easy": "12월 8~9일 회의록에서 연준 위원 거의 전원이 기준금리를 더 올려야 한다고 봤다. 물가가 2% 목표로 더 내려가지 못하고 멈춰 섰기 때문이다. 일부 위원은 통상 0.25%포인트 대신 0.5%포인트씩 올리는 방안까지 꺼냈다. 2027년에 최소 두 번 더 올리는 그림이 회의록에 담겼다.",
+        "whyMatters": "빚이 많고 이익이 먼 미래에 몰린 기술·소프트웨어와 리츠(부동산 임대 수익을 나눠 주는 회사)가 먼저 눌린다. 반대로 은행·보험 같은 금융 업종은 예금과 대출의 금리 차가 넓어져 상대적으로 낫다.",
+        "impact": "down",
+        "sources": [
+          {
+            "title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
+            "publisher": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
+            "date": "2026-12-30",
+            "quote": "Federal Reserve officials at their last meeting voiced concern over the persistence of inflation and indicated additional interest rate hikes will be needed, with some suggesting more aggressive action could be necessary, according to minutes released Wednesday.",
+            "verified": "ok",
+            "httpStatus": 200
+          },
+          {
+            "title": "Fed officials backed more aggressive rate hikes in 2027 after inflation fight 'stalled'",
+            "publisher": "MarketWatch",
+            "url": "https://www.marketwatch.com/story/how-far-is-the-fed-willing-to-go-to-smother-inflation-meeting-minutes-may-offer-more-clues-about-the-december-vote-and-the-next-one-494a11a5?mod=mw_rss_topstories",
+            "date": "2026-12-30",
+            "quote": "Fed officials backed more aggressive rate hikes in 2027 after inflation fight 'stalled'",
+            "verified": "unverified",
+            "httpStatus": 401
+          }
+        ]
+      },
+      {
+        "headline": "10년 국채 금리가 25년 만에 5% 위에서 한 해를 마친다",
+        "easy": "미국 10년 만기 국채 금리가 2001년 이후 처음으로 5%를 넘긴 채 연말을 맞는다. 연준이 금리를 더 올릴 거라는 전망에 채권을 파는 쪽이 많아졌기 때문이다. 가장 안전한 국채에서 5%가 나오면 주식에 요구하는 수익률도 같이 올라간다. 미래 이익을 현재 가치로 바꿀 때 깎이는 폭이 커져 성장주가 불리해진다.",
+        "whyMatters": "이익이 몇 년 뒤에 몰린 소프트웨어·바이오에 불리하고, 배당을 보고 사는 유틸리티(전기·가스)와 리츠도 국채와 직접 비교당해 밀린다. 금리를 받아 먹는 은행 쪽은 반대로 버틸 여지가 있다.",
+        "impact": "down",
+        "sources": [
+          {
+            "title": "The 10-year Treasury yield is on track to finish the year above 5% for the first time since 2001. Here's how stocks have typically performed.",
+            "publisher": "MarketWatch",
+            "url": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-on-track-to-finish-the-year-above-5-for-the-first-time-since-2001-heres-how-stocks-have-typically-performed-827c3ae4?mod=mw_rss_topstories",
+            "date": "2026-12-30",
+            "quote": "The 10-year Treasury yield is on track to finish the year above 5% for the first time since 2001. Here's how stocks have typically performed.",
+            "verified": "unverified",
+            "httpStatus": 401
+          }
+        ]
+      },
+      {
+        "headline": "법원이 개별 종목 무기한 선물 거래를 멈춰 세웠다",
+        "easy": "연방 법원이 Kalshi 와 Binomial 에서 개별 종목 무기한 선물(만기가 없는 고배율 파생상품) 거래를 중단하라고 명령했다. CME Group 과 Cboe 가 작년 11월 CFTC 의 승인에 이의를 제기한 결과다. 올해 가장 뜨거웠던 거래 하나가 그대로 막힌 셈이다. 판결 직후 Hyperliquid 의 토큰 HYPE 는 7%, 관련 주식은 8.5% 내렸다.",
+        "whyMatters": "경쟁 상품이 막힌 CME Group·Cboe Global Markets 같은 기존 거래소에는 좋고, Coinbase 와 Kalshi 쪽에 걸린 암호자산 관련 종목에는 나쁘다. 거래소 업종 안에서 돈이 옮겨 가는 사건이다.",
+        "impact": "neutral",
+        "sources": [
+          {
+            "title": "Bombshell court ruling takes down one of crypto's hottest trades",
+            "publisher": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/30/bombshell-court-ruling-takes-down-one-of-cryptos-hottest-trades.html",
+            "date": "2026-12-30",
+            "quote": "The biggest market-structure story in the derivatives world got a big year-end jolt Tuesday, when a Federal judge ordered a halt to single-stock perpetuals trading on Kalshi, Coinbase and Kraken-backed exchange Binomial.",
+            "verified": "ok",
+            "httpStatus": 200
+          }
+        ]
+      },
+      {
+        "headline": "구글이 제미나이 코드 도난을 중대 사고로 공시했다",
+        "easy": "알파벳이 크리스마스 연휴에 제미나이 4 모델 두 개의 코드가 테스트용 클라우드 환경에서 빠져나갔다고 SEC 에 8-K 로 알렸다. 투자 판단에 영향을 주는 중대 사고로 분류했지만 왜 중대한지는 설명하지 않았다. 제품은 정상이고 고객 데이터는 건드려지지 않았다는 게 회사 설명이다. 학습 결과가 담긴 숫자인 모델 가중치까지 넘어갔는지는 공시에 없다.",
+        "whyMatters": "알파벳의 AI 기술 우위가 흔들릴 수 있다는 점에서 기술 업종 심리에 부담이고, 보안 소프트웨어 업종에는 수요가 늘어날 근거가 된다. 다만 손실 규모는 회사가 아직 밝히지 않았다.",
+        "impact": "down",
+        "sources": [
+          {
+            "title": "Google says the Gemini hack was material. It hasn't said why",
+            "publisher": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html",
+            "date": "2026-12-30",
+            "quote": "With the breakneck pace of artificial intelligence advancements, cybersecurity incidents have become a daily occurrence.",
+            "verified": "ok",
+            "httpStatus": 200
+          },
+          {
+            "title": "Google says cutting-edge AI code stolen in Christmas hack",
+            "publisher": "BBC Business",
+            "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+            "date": "2026-12-30",
+            "quote": "Google says cutting-edge AI code stolen in Christmas hack",
+            "verified": "ok",
+            "httpStatus": 200
+          }
+        ]
+      },
+      {
+        "headline": "팔란티어의 국방부 AI 매출이 2027년 두 배가 된다는 전망이 나왔다",
+        "easy": "Palantir 가 미 국방 분야와의 계약 관계를 더 깊게 가져갔다는 분석이 나왔다. 한 애널리스트는 이를 근거로 국방부 쪽 AI 매출이 2027년에 두 배로 늘어날 것으로 봤다. 정부 예산이 AI 쪽으로 옮겨 가면 그 돈은 소프트웨어 회사로 들어간다. 다만 이 숫자는 애널리스트 전망이지 회사가 내놓은 수치가 아니다.",
+        "whyMatters": "정부를 상대로 AI 소프트웨어를 파는 Palantir 와 방위산업 업종에 좋은 소식이다. 금리가 오르는 국면에서도 정부 예산으로 매출이 잡히는 쪽은 상대적으로 덜 흔들린다.",
+        "impact": "up",
+        "sources": [
+          {
+            "title": "Palantir deepens U.S. defense ties, with Pentagon AI revenue set to double in 2027, analyst says",
+            "publisher": "MarketWatch",
+            "url": "https://www.marketwatch.com/story/palantir-deepens-u-s-defense-ties-with-pentagon-ai-revenue-set-to-double-in-2027-analyst-says-dafd1550?mod=mw_rss_topstories",
+            "date": "2026-12-30",
+            "quote": "Palantir deepens U.S. defense ties, with Pentagon AI revenue set to double in 2027, analyst says",
+            "verified": "unverified",
+            "httpStatus": 401
+          }
+        ]
+      },
+      {
+        "headline": "미국 외식업 파산이 사상 최대를 기록했다",
+        "easy": "2026년 12월 16일까지 최소 790곳의 식당이 파산 보호를 신청해 역대 가장 많았다. 2025년 656곳보다 20% 늘어난 숫자다. 손님이 덜 오는데 인건비·식재료비·임차료에 이자 부담까지 같이 올랐기 때문이다. 코로나 때 싸게 빌린 돈을 높아진 금리로 갈아타지 못한 곳이 많았다.",
+        "whyMatters": "외식 체인과 식자재 유통 업종에 직접 나쁘고, 상업용 부동산을 빌려주는 리츠에도 공실 부담으로 번진다. 반대로 집에서 해 먹는 수요가 늘어 식품·대형 할인점 쪽은 덜 다친다.",
+        "impact": "down",
+        "sources": [
+          {
+            "title": "Restaurant bankruptcies hit record high in 2026",
+            "publisher": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/30/restaurant-bankruptcies-2026.html",
+            "date": "2026-12-30",
+            "quote": "Restaurant bankruptcies hit a record high in 2026, as consumers dine out less frequently and borrowing costs rise.",
+            "verified": "ok",
+            "httpStatus": 200
+          }
+        ]
+      }
+    ],
+    "easySummary": [
+      "연준 회의록이 2027년에도 금리를 더 올린다고 못 박았고, 0.5%포인트 인상까지 거론됐다.",
+      "10년 국채 금리가 2001년 이후 처음으로 5% 위에서 한 해를 마친다.",
+      "지수 신호는 초록불이지만 QQQ 가 10일선 아래에서 마감해 확인이 더 필요하다."
+    ],
+    "marketNarrative": "새로 사기 좋은 구간이라는 신호는 켜져 있지만, 오늘은 한 발 물러서서 확인할 자리다. 10일선이 20일선을 넘어선 지 3일째인데 QQQ 는 종가 669.63 으로 그 10일선 아래에서 마감해 신호와 가격이 어긋나 있다. 오늘 뉴스는 둘 다 돈값이 더 비싸지는 쪽이다 — 연준은 금리를 더 올리겠다고 했고 10년 국채 금리는 5%를 넘겼다. 빚내서 산 주식인 마진부채가 1년 전보다 +12.1% 로 아직 정상 범위인 점은 급락 위험을 낮추는 요소다. 이번 주는 1월 26~27일 연준 회의를 앞두고 금리 전망이 어느 쪽으로 기우는지, 그리고 QQQ 가 10일선 위로 다시 올라서는지를 보면 된다.",
+    "keyRisks": [
+      "금리 인상 재개: 연준이 2027년에 두 번 더 올리고 한 번에 0.5%포인트도 검토한다. 이익이 먼 미래에 몰린 성장주의 가치가 가장 먼저 깎인다.",
+      "국채와의 경쟁: 가장 안전한 국채에서 5%가 나오면 주식으로 갈 돈이 줄어든다. 배당을 보고 사는 유틸리티·리츠가 직접 비교당한다.",
+      "신호와 가격의 엇갈림: 초록불은 10일선과 20일선의 관계에서 나오는데 지수는 그 선 아래에서 끝났다. 며칠 안에 신호가 뒤집힐 수 있다.",
+      "소비 둔화: 외식업 파산이 사상 최대로, 소비자가 지갑을 닫고 있다는 신호다. 경기 민감 소비재의 실적 전망이 더 낮아질 수 있다."
+    ],
+    "candidateCount": 22,
+    "verified": {
+      "checked": 153,
+      "ok": 170,
+      "unverified": 87,
+      "dead": 0,
+      "stripped": 19,
+      "removed": [],
+      "numberCut": 37,
+      "numberCuts": [
+        {
+          "sentence": "성장률은 매출 10%대 초반에 머문다.",
+          "missing": [
+            "10"
+          ]
+        },
+        {
+          "sentence": "2026년 8~10월 분기 영업이익이 1억300만 달러로 1년 전보다 약 3.5배 늘었다.",
+          "missing": [
+            "3.5"
+          ]
+        },
+        {
+          "sentence": "주가가 저점보다 80% 넘게 올라 증권사 평균 목표가 근처까지 왔고, 인터넷 가입자는 여전히 줄며 부채도 1,086억 달러에 이른다.",
+          "missing": [
+            "80"
+          ]
+        },
+        {
+          "sentence": "3월 분기 33.5%, 6월 분기 35.9%에서 성장 속도가 더 빨라졌다.",
+          "missing": [
+            "33.5",
+            "35.9"
+          ]
+        },
+        {
+          "sentence": "9월 분기 영업손실이 6,793만 달러(영업이익률 -8.7%)이고, 주가수익비율(PER)은 약 623배로 기대가 이미 크게 반영돼 있다.",
+          "missing": [
+            "623"
+          ]
+        },
+        {
+          "sentence": "올해 주당순이익 예상치는 30일 전 1.35달러에서 1.41달러로, 내년은 1.86달러에서 1.94달러로 각각 약 4% 올랐다.",
+          "missing": [
+            "4"
+          ]
+        },
+        {
+          "sentence": "주가수익비율 67배로 기대가 크게 반영돼 있다.",
+          "missing": [
+            "67"
+          ]
+        },
+        {
+          "sentence": "12월 14일 인수 임박 보도 뒤 12월 15일 공식 발표가 나왔고, 52주 고점(129달러)도 12월 14일에 찍었다.",
+          "missing": [
+            "129"
+          ]
+        },
+        {
+          "sentence": "3분기 제품 매출은 9,213만 달러로 1년 전보다 79.6% 늘었다.",
+          "missing": [
+            "79.6"
+          ]
+        },
+        {
+          "sentence": "최근 가격 127.94달러는 52주 고점 129달러 바로 아래다.",
+          "missing": [
+            "127.94",
+            "129"
+          ]
+        },
+        {
+          "sentence": "4월 분기의 영업이익 감소(-29.4%)에서 반등한 모습이다.",
+          "missing": [
+            "29.4"
+          ]
+        },
+        {
+          "sentence": "매출 증가율도 분기마다 5~6% 수준에 머문다.",
+          "missing": [
+            "5",
+            "6"
+          ]
+        },
+        {
+          "sentence": "인수 대금이 현금이라 주가가 175달러 근처에 고정되는 구조다.",
+          "missing": [
+            "175"
+          ]
+        },
+        {
+          "sentence": "주당순이익 0.02달러에 주가수익비율이 7,000배를 넘는다.",
+          "missing": [
+            "7,000"
+          ]
+        },
+        {
+          "sentence": "이익이 가격을 받쳐 주지 못하며 거래가 얇아 하루 10% 안팎 급락도 나온다.",
+          "missing": [
+            "10"
+          ]
+        },
+        {
+          "sentence": "2026년 9월 분기 매출이 5억 960만 달러로 1년 전보다 321.5% 늘었다.",
+          "missing": [
+            "321.5"
+          ]
+        },
+        {
+          "sentence": "3월 분기 -580만 달러에서 6월 3,520만 달러, 9월 1억 1,850만 달러로 늘었고 영업이익률은 23.3%가 됐다.",
+          "missing": [
+            "580만 달러",
+            "3,520만 달러"
+          ]
+        },
+        {
+          "sentence": "영업이익은 늘었지만 9월 분기 순손실이 580만 달러로 남아 있고, 주당 손실은 0.74달러다.",
+          "missing": [
+            "580만 달러"
+          ]
+        },
+        {
+          "sentence": "영업이익률은 7.2%로 6월 분기(6.5%)보다 올랐다.",
+          "missing": [
+            "6.5"
+          ]
+        },
+        {
+          "sentence": "주가가 52주 고점(191.35달러) 바로 아래이고 1년 평균보다 33.8% 높다.",
+          "missing": [
+            "33.8"
+          ]
+        },
+        {
+          "sentence": "3개월 새 42% 올라 기대가 이미 상당 부분 반영됐을 수 있다.",
+          "missing": [
+            "42"
+          ]
+        },
+        {
+          "sentence": "올해 1분기 8%, 2분기 13.2%, 3분기 20.7%로 속도가 붙었다.",
+          "missing": [
+            "20.7"
+          ]
+        },
+        {
+          "sentence": "4분기 매출 전망은 3억2,500만~3억4,500만 달러, 일회성 제외 주당순이익은 0.82~0.86달러다.",
+          "missing": [
+            "2,500만"
+          ]
+        },
+        {
+          "sentence": "11억 6,000만 달러 채권의 미지급 이자가 주식으로 바뀔 수 있어 기존 주주 몫이 줄어들 여지가 있다.",
+          "missing": [
+            "11억 6,000만 달러"
+          ]
+        },
+        {
+          "sentence": "10월 실적 뒤 증권사들이 목표주가를 올렸다(DA Davidson 185→210달러, Truist 182→200달러).",
+          "missing": [
+            "182",
+            "200"
+          ]
+        },
+        {
+          "sentence": "2026년 9월 분기 매출 9억 855만 달러, 전년 동기보다 27.8% 증가(6월 분기 35.3%, 3월 분기 33.7%).",
+          "missing": [
+            "35.3",
+            "33.7"
+          ]
+        },
+        {
+          "sentence": "증권사 목표주가 인하가 최근 8건 이어졌다(예: Needham 750→500달러, Barclays 688→507달러).",
+          "missing": [
+            "8"
+          ]
+        },
+        {
+          "sentence": "증가율은 27.1%→25.7%→20.1%→14.9%로 둔화.",
+          "missing": [
+            "27.1",
+            "25.7",
+            "20.1"
+          ]
+        },
+        {
+          "sentence": "단기 EPS 추정도 30일간 4.4% 내려갔다.",
+          "missing": [
+            "4.4"
+          ]
+        },
+        {
+          "sentence": "합병 계약 체결이 8-K 로 공시됐다.",
+          "missing": [
+            "8"
+          ]
+        },
+        {
+          "sentence": "3분기 영업적자 3,927만 달러, 1년 전보다 25.4% 축소(적자 지속).",
+          "missing": [
+            "3,927만 달러",
+            "25.4"
+          ]
+        },
+        {
+          "sentence": "인수 발표 뒤 증권사 9곳이 투자의견을 낮췄고 상향은 없다.",
+          "missing": [
+            "9"
+          ]
+        },
+        {
+          "sentence": "인수 직후 증권사 9곳이 투자의견을 낮췄다.",
+          "missing": [
+            "9"
+          ]
+        },
+        {
+          "sentence": "올해(2027년 3월 결산) EPS 전망은 최근 30일 애널리스트 12명이 올리고 1명이 내렸으나, 다음 분기 전망은 8~9명이 내렸다.",
+          "missing": [
+            "8"
+          ]
+        },
+        {
+          "sentence": "차터가 인터넷 성장을 되살리려고 20억 달러 규모 비용 절감을 목표로 삼았다는 보도(2026-12-08).",
+          "missing": [
+            "12",
+            "08"
+          ]
+        },
+        {
+          "sentence": "레이커스 중계 계약을 두고 차터와 구단이 공개 서한으로 충돌했다(2026-12-14~15).",
+          "missing": [
+            "12",
+            "14",
+            "15"
+          ]
+        },
+        {
+          "sentence": "장기 투자자를 위한 차터 점검 기사가 나왔다(2026-11-12).",
+          "missing": [
+            "11",
+            "12"
+          ]
+        }
+      ]
+    },
+    "reusedFrom": null,
+    "researchedOn": "2026-12-31"
   }
 };

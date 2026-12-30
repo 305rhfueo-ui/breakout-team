@@ -1,0 +1,760 @@
+{
+ "ticker": "HNGE",
+ "date": "2026-12-31",
+ "session": "2026-12-30",
+ "source": "list",
+ "plan": {
+  "ticker": "HNGE",
+  "name": "힌지 헬스",
+  "sector": "Healthcare",
+  "industry": "Health Information Services",
+  "price": 132.32000732421875,
+  "grade": "C",
+  "state": "post",
+  "pivot": 126.4,
+  "stop": 120.75,
+  "distToPivotPct": 4.68,
+  "distToPivotAdr": 1.29,
+  "riskPerSharePct": 4.47,
+  "adrPct": 3.62,
+  "extensionAdr": 0.42,
+  "breakDate": "2026-12-17",
+  "metrics": {
+   "baseBars": 35,
+   "baseWeeks": 7,
+   "depthPct": 18.5,
+   "priorMovePct": 68.1,
+   "higherLows": 0,
+   "contraction": 0.72,
+   "closeRange10Adr": 1.3,
+   "surf10": 0.47,
+   "surf20": 1.24,
+   "slope20": -0.05,
+   "baseLow": 103.07,
+   "lastSwingLow": 103.07
+  },
+  "reasons": [
+   "선행 상승 +68%",
+   "베이스 7주",
+   "깊이 18.5%",
+   "✗ 저점 상승 0회",
+   "진폭 0.72배 · 10일 종가폭 1.3 ADR",
+   "10일선 +0.5 ADR · 20일선 +1.2 ADR",
+   "✗ 20일선 기울기 -0.05%"
+  ],
+  "earnings": null
+ },
+ "site": {
+  "rs": {
+   "m1": {
+    "v": 0.21959989364302518,
+    "pct": 98.15148782687105
+   },
+   "m3": {
+    "v": 0.45833412031694,
+    "pct": 97.3399458972047
+   },
+   "m6": {
+    "v": 0.5645376185800698,
+    "pct": 96.34806131650136
+   }
+  },
+  "ret1m": 22.08,
+  "ret3m": 34.54,
+  "ret6m": 49.01,
+  "marketCap": "10.63B",
+  "volx": 0.56,
+  "volSurgeWk": 0.87,
+  "high52": 98.77,
+  "newHigh52": false,
+  "adr": 3.62,
+  "div50": 11.9,
+  "div200": 58.91,
+  "targetStatus": false,
+  "saleCy": 49.58,
+  "saleNy": 27.12,
+  "epsCy": -1.54,
+  "epsNy": 26.82,
+  "cyTrend": 0.28,
+  "nyTrend": 0.48,
+  "est": {
+   "cyCur": 2.57964,
+   "cy30": 2.5725,
+   "nyCur": 3.27143,
+   "ny30": 3.25571
+  },
+  "fs": {
+   "sale": [
+    53,
+    47.23,
+    null
+   ],
+   "ni": [
+    "흑자전환",
+    -71.96,
+    null
+   ],
+   "opm": [
+    19,
+    17.59,
+    15.96
+   ],
+   "updated": "2026-09-16 06:40:20"
+  },
+  "qualifiedBy": [],
+  "top2Since": {
+   "m1": "2026-12-30",
+   "m3": null,
+   "m6": null
+  },
+  "top2Streak": {
+   "m1": 1,
+   "m3": 0,
+   "m6": 0
+  }
+ },
+ "eye": null,
+ "detail": {
+  "fetchedAt": "2026-12-31",
+  "nameKo": "힌지 헬스",
+  "nameEn": "HINGE HEALTH INC",
+  "financials": {
+   "profitLabel": "영업이익",
+   "marginLabel": "영업이익률",
+   "unit": "USD",
+   "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001673743&type=10-Q",
+   "quarters": [
+    {
+     "periodEnd": "2026-09-30",
+     "derived": false,
+     "revenue": 234970000,
+     "profit": 50325000,
+     "netIncome": 57398000,
+     "margin": 21.4,
+     "yoy": {
+      "revenue": 52.4,
+      "profit": 925.9,
+      "netIncome": 3212.7,
+      "priorEnd": "2025-09-30"
+     }
+    },
+    {
+     "periodEnd": "2026-06-30",
+     "derived": false,
+     "revenue": 212817000,
+     "profit": 40440000,
+     "netIncome": 43690000,
+     "margin": 19,
+     "yoy": {
+      "revenue": 53,
+      "profit": 107,
+      "netIncome": 107.6,
+      "priorEnd": "2025-06-30"
+     }
+    },
+    {
+     "periodEnd": "2026-03-31",
+     "derived": false,
+     "revenue": 182307000,
+     "profit": 32069000,
+     "netIncome": 35128000,
+     "margin": 17.6,
+     "yoy": {
+      "revenue": 47.2,
+      "profit": 144.1,
+      "netIncome": 105,
+      "priorEnd": "2025-03-31"
+     }
+    },
+    {
+     "periodEnd": "2025-12-31",
+     "derived": true,
+     "revenue": 170726000,
+     "profit": 27256000,
+     "netIncome": 32095000,
+     "margin": 16,
+     "yoy": {
+      "revenue": 45.6,
+      "profit": 30.3,
+      "netIncome": 18.4,
+      "priorEnd": "2024-12-31"
+     }
+    }
+   ]
+  },
+  "news": {
+   "items": [
+    {
+     "title": "HNGE's SMB Push Adds a Higher-Margin Growth Channel Beyond Enterprise",
+     "url": "https://www.nasdaq.com/articles/hnges-smb-push-adds-higher-margin-growth-channel-beyond-enterprise",
+     "date": "2026-12-23",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Hinge Health vs. Teladoc: Which Digital Health Stock is the Better Buy?",
+     "url": "https://www.nasdaq.com/articles/hinge-health-vs-teladoc-which-digital-health-stock-better-buy",
+     "date": "2026-12-22",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "The Zacks Analyst Blog Highlights Hinge Health, Privia Health and BrightSpring Health Services",
+     "url": "https://www.nasdaq.com/articles/zacks-analyst-blog-highlights-hinge-health-privia-health-and-brightspring-health-services",
+     "date": "2026-12-22",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Hinge Health Builds AI-Powered GI Care to Broaden Its Digital Platform",
+     "url": "https://www.nasdaq.com/articles/hinge-health-builds-ai-powered-gi-care-broaden-its-digital-platform",
+     "date": "2026-12-15",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Hinge Health's Strong Q3 Performance Prompts 2026 Revenue Outlook Hike",
+     "url": "https://www.nasdaq.com/articles/hinge-healths-strong-q3-performance-prompts-2026-revenue-outlook-hike",
+     "date": "2026-12-11",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Hinge: 3 Key Takeaways for Long-Term Investors",
+     "url": "https://www.nasdaq.com/articles/hinge-3-key-takeaways-long-term-investors",
+     "date": "2026-12-10",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "Hinge Health Stock Surges 159% YTD: Is It the Right Time to Buy?",
+     "url": "https://www.nasdaq.com/articles/hinge-health-stock-surges-159-ytd-it-right-time-buy",
+     "date": "2026-12-10",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Why Is Hinge Health Inc. (HNGE) Down 7.2% Since Last Earnings Report?",
+     "url": "https://www.nasdaq.com/articles/why-hinge-health-inc-hnge-down-72-last-earnings-report",
+     "date": "2026-12-02",
+     "publisher": "Zacks"
+    }
+   ]
+  },
+  "filings": [
+   {
+    "form": "8-K",
+    "filingDate": "2026-11-02",
+    "itemsKo": [
+     "실적 발표",
+     "임원 변동",
+     "Reg FD 공시",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1673743/000162828026068872/hnge-20261029.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-08-21",
+    "itemsKo": [
+     "중요 계약 체결",
+     "2.03"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1673743/000162828026058439/hnge-20260818.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-08-04",
+    "itemsKo": [
+     "실적 발표",
+     "Reg FD 공시",
+     "기타 중요사건",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1673743/000162828026052558/hnge-20260729.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-06-09",
+    "itemsKo": [
+     "Reg FD 공시",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1673743/000162828026041886/hnge-20260609.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-06-04",
+    "itemsKo": [
+     "주주총회 표결"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1673743/000162828026040802/hnge-20260603.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-05-05",
+    "itemsKo": [
+     "실적 발표",
+     "Reg FD 공시",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1673743/000162828026030499/hnge-20260505.htm"
+   }
+  ],
+  "krReports": {
+   "total": 0,
+   "reports": []
+  }
+ },
+ "detailNote": null,
+ "reportPdfs": [],
+ "cnbc": [
+  {
+   "title": "Cramer's lightning round: Buy Energy Transfer",
+   "url": "https://www.cnbc.com/2026/09/14/cramers-lightning-round-buy-energy-transfer.html",
+   "date": "2026-09-14",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Jim Cramer says investors are too focused on AI stocks. Here’s where he says to look instead",
+   "url": "https://www.cnbc.com/2026/09/08/jim-cramer-investors-focused-ai-stocks.html",
+   "date": "2026-09-08",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Hinge Health CEO Daniel Perez goes one-on-one with JIm Cramer",
+   "url": "https://www.cnbc.com/investingclub/video/2026/11/02/hinge-health-ceo-daniel-perez-goes-one-on-one-with-jim-cramer.html",
+   "date": "2026-11-02",
+   "publisher": "CNBC",
+   "kind": "video"
+  }
+ ],
+ "kis": {
+  "ticker": "HNGE",
+  "fetchedAt": "2026-12-30",
+  "source": "한국투자증권 Open API",
+  "per": 66.71,
+  "pbr": 35.93,
+  "eps": 1.99,
+  "bps": 3.69,
+  "shares": 68485050,
+  "marketCapM": 9071,
+  "high52": 133.97,
+  "high52Date": "2026-12-24",
+  "low52": 30.08,
+  "low52Date": "2026-02-09",
+  "last": 132.45,
+  "prevClose": 130.76,
+  "nameKo": "힌지 헬스",
+  "nameEn": "HINGE HEALTH INC",
+  "listedOn": "2025-05-22",
+  "exchange": "뉴욕거래소",
+  "listedShares": 68485050
+ },
+ "estimates": {
+  "ticker": "HNGE",
+  "url": "https://finance.yahoo.com/quote/HNGE/analysis/",
+  "fetchedAt": "2026-12-30",
+  "source": "Yahoo Finance",
+  "periods": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "eps": 0.74,
+    "epsLow": 0.65,
+    "epsHigh": 0.78,
+    "epsYearAgo": 0.49,
+    "epsAnalysts": 14,
+    "epsGrowth": 50.4,
+    "epsCur": "USD",
+    "rev": 249872930,
+    "revAnalysts": 15,
+    "revYearAgo": 170726000,
+    "revGrowth": 46.4,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "eps": 0.65,
+    "epsLow": 0.54,
+    "epsHigh": 0.72,
+    "epsYearAgo": 0.45,
+    "epsAnalysts": 12,
+    "epsGrowth": 44.2,
+    "epsCur": "USD",
+    "rev": 248911620,
+    "revAnalysts": 13,
+    "revYearAgo": 182307000,
+    "revGrowth": 36.5,
+    "revCur": "USD"
+   },
+   {
+    "period": "0y",
+    "endDate": "2026-12-31",
+    "eps": 2.58,
+    "epsLow": 2.3,
+    "epsHigh": 3.5,
+    "epsYearAgo": 2.62,
+    "epsAnalysts": 14,
+    "epsGrowth": -1.5,
+    "epsCur": "USD",
+    "rev": 879295780,
+    "revAnalysts": 16,
+    "revYearAgo": 587860000,
+    "revGrowth": 49.6,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1y",
+    "endDate": "2027-12-31",
+    "eps": 3.27,
+    "epsLow": 2.7,
+    "epsHigh": 4.89,
+    "epsYearAgo": 2.58,
+    "epsAnalysts": 14,
+    "epsGrowth": 26.8,
+    "epsCur": "USD",
+    "rev": 1117787080,
+    "revAnalysts": 16,
+    "revYearAgo": 879295780,
+    "revGrowth": 27.1,
+    "revCur": "USD"
+   }
+  ],
+  "changes": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "cur": "USD",
+    "now": 0.74,
+    "d7": 0,
+    "d30": 0.3,
+    "d90": 10.4,
+    "ago90": 0.67,
+    "up7": 1,
+    "up30": 10,
+    "down7": 0,
+    "down30": 1
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "cur": "USD",
+    "now": 0.65,
+    "d7": 0,
+    "d30": 0.6,
+    "d90": 6.7,
+    "ago90": 0.61,
+    "up7": 1,
+    "up30": 7,
+    "down7": 0,
+    "down30": 2
+   },
+   {
+    "period": "0y",
+    "endDate": "2026-12-31",
+    "cur": "USD",
+    "now": 2.58,
+    "d7": 0,
+    "d30": 0.3,
+    "d90": 7.4,
+    "ago90": 2.4,
+    "up7": 1,
+    "up30": 12,
+    "down7": 0,
+    "down30": 1
+   },
+   {
+    "period": "+1y",
+    "endDate": "2027-12-31",
+    "cur": "USD",
+    "now": 3.27,
+    "d7": 0,
+    "d30": 0.5,
+    "d90": 7,
+    "ago90": 3.06,
+    "up7": 1,
+    "up30": 11,
+    "down7": 0,
+    "down30": 1
+   }
+  ],
+  "surprises": [
+   {
+    "quarter": "2026-09-30",
+    "actual": 0.71,
+    "estimate": 0.6,
+    "surprisePct": 19,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-06-30",
+    "actual": 0.59,
+    "estimate": 0.62,
+    "surprisePct": -4.1,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-03-31",
+    "actual": 0.45,
+    "estimate": 0.4,
+    "surprisePct": 13.3,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2025-12-31",
+    "actual": 0.49,
+    "estimate": 0.43,
+    "surprisePct": 15.2,
+    "cur": "USD"
+   }
+  ],
+  "beats": 3,
+  "ratings": {
+   "upgrades": 0,
+   "downgrades": 0,
+   "initiations": 0,
+   "ptRaised": 13,
+   "ptLowered": 0,
+   "total": 14,
+   "recent": [
+    {
+     "date": "2026-12-18",
+     "firm": "Canaccord Genuity",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Raises",
+     "pt": 144,
+     "ptPrior": 134
+    },
+    {
+     "date": "2026-11-23",
+     "firm": "Citizens",
+     "action": "reit",
+     "from": "Market Outperform",
+     "to": "Market Outperform",
+     "ptAction": "Maintains",
+     "pt": 140,
+     "ptPrior": 140
+    },
+    {
+     "date": "2026-11-03",
+     "firm": "Freedom Capital Markets",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Raises",
+     "pt": 135,
+     "ptPrior": 103
+    },
+    {
+     "date": "2026-11-03",
+     "firm": "Morgan Stanley",
+     "action": "main",
+     "from": "Overweight",
+     "to": "Overweight",
+     "ptAction": "Raises",
+     "pt": 131,
+     "ptPrior": 117
+    },
+    {
+     "date": "2026-11-03",
+     "firm": "Truist Securities",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Raises",
+     "pt": 145,
+     "ptPrior": 112
+    },
+    {
+     "date": "2026-11-03",
+     "firm": "Wells Fargo",
+     "action": "main",
+     "from": "Overweight",
+     "to": "Overweight",
+     "ptAction": "Raises",
+     "pt": 132,
+     "ptPrior": 103
+    },
+    {
+     "date": "2026-11-03",
+     "firm": "RBC Capital",
+     "action": "main",
+     "from": "Outperform",
+     "to": "Outperform",
+     "ptAction": "Raises",
+     "pt": 135,
+     "ptPrior": 110
+    },
+    {
+     "date": "2026-11-03",
+     "firm": "Evercore ISI Group",
+     "action": "main",
+     "from": "Outperform",
+     "to": "Outperform",
+     "ptAction": "Raises",
+     "pt": 150,
+     "ptPrior": 125
+    },
+    {
+     "date": "2026-11-03",
+     "firm": "Canaccord Genuity",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Raises",
+     "pt": 134,
+     "ptPrior": 105
+    },
+    {
+     "date": "2026-11-03",
+     "firm": "Stifel",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Raises",
+     "pt": 135,
+     "ptPrior": 130
+    }
+   ]
+  },
+  "nextEarnings": {
+   "date": "2027-02-09",
+   "upcoming": true,
+   "estimated": true
+  }
+ },
+ "chart": {
+  "lastBar": "2026-12-30",
+  "numbers": {
+   "price": 132.32,
+   "ma20": 124.51,
+   "ma50": 118.25,
+   "ma150": 95.81,
+   "distMA50": 11.9,
+   "periodHigh": 133.97,
+   "pullbackFromHigh": -1.23,
+   "volRatio20": 0.52,
+   "dryUpRatio": 0.6
+  },
+  "last10": [
+   {
+    "d": "2026-12-16",
+    "o": 119.93,
+    "h": 125.4,
+    "l": 119.93,
+    "c": 121.73,
+    "v": 2031300,
+    "clsPos": 33,
+    "gapPct": 0.2
+   },
+   {
+    "d": "2026-12-17",
+    "o": 123.24,
+    "h": 128.81,
+    "l": 123.24,
+    "c": 127.9,
+    "v": 1298600,
+    "clsPos": 84,
+    "gapPct": 1.24
+   },
+   {
+    "d": "2026-12-18",
+    "o": 127.11,
+    "h": 132.05,
+    "l": 127.11,
+    "c": 131.15,
+    "v": 3191800,
+    "clsPos": 82,
+    "gapPct": -0.62
+   },
+   {
+    "d": "2026-12-21",
+    "o": 131.5,
+    "h": 133.51,
+    "l": 130.46,
+    "c": 133.05,
+    "v": 1116200,
+    "clsPos": 85,
+    "gapPct": 0.27
+   },
+   {
+    "d": "2026-12-22",
+    "o": 133,
+    "h": 133.8,
+    "l": 130.25,
+    "c": 131.51,
+    "v": 711800,
+    "clsPos": 35,
+    "gapPct": -0.04
+   },
+   {
+    "d": "2026-12-23",
+    "o": 131.65,
+    "h": 132.65,
+    "l": 129.11,
+    "c": 131.14,
+    "v": 806900,
+    "clsPos": 57,
+    "gapPct": 0.11
+   },
+   {
+    "d": "2026-12-24",
+    "o": 132.45,
+    "h": 133.97,
+    "l": 130.77,
+    "c": 131.26,
+    "v": 323300,
+    "clsPos": 15,
+    "gapPct": 1
+   },
+   {
+    "d": "2026-12-28",
+    "o": 131.11,
+    "h": 132.17,
+    "l": 130,
+    "c": 130.76,
+    "v": 618800,
+    "clsPos": 35,
+    "gapPct": -0.11
+   },
+   {
+    "d": "2026-12-29",
+    "o": 130.43,
+    "h": 132.43,
+    "l": 130.16,
+    "c": 132.27,
+    "v": 1682900,
+    "clsPos": 93,
+    "gapPct": -0.25
+   },
+   {
+    "d": "2026-12-30",
+    "o": 132.75,
+    "h": 133.97,
+    "l": 130.14,
+    "c": 132.32,
+    "v": 721743,
+    "clsPos": 57,
+    "gapPct": 0.36
+   }
+  ],
+  "png3m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/HNGE-3m.png",
+  "png6m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/HNGE-6m.png"
+ },
+ "market": {
+  "verdict": "green",
+  "ko": "🟢 10일선이 20일선을 넘은 지 3일째, 둘 다 오르는 중 — 새로 사기 가장 좋은 구간",
+  "finraKo": "🟢 빚내서 산 주식(마진부채)이 1년 전보다 +12.1% — 정상 범위",
+  "finraLevel": "normal"
+ },
+ "nDeep": {
+  "nVerdict": "충족",
+  "headline": "편두통·소화기로 넓힌 질환 확장과 AI 자동화 케어 모델이 성장과 마진을 함께 끌고 있다",
+  "researchedOn": "2026-11-24"
+ }
+}

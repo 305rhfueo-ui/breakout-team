@@ -1,0 +1,223 @@
+{
+ "ticker": "ABT",
+ "news": [
+  {
+   "title": "Is Abbott (ABT) a Buy as Wall Street Analysts Look Optimistic?",
+   "url": "https://www.nasdaq.com/articles/abbott-abt-buy-wall-street-analysts-look-optimistic",
+   "date": "2026-12-30",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "NVST or ABT: Which Is the Better Value Stock Right Now?",
+   "url": "https://www.nasdaq.com/articles/nvst-or-abt-which-better-value-stock-right-now-0",
+   "date": "2026-12-25",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Abbott (ABT) Rises Higher Than Market: Key Facts",
+   "url": "https://www.nasdaq.com/articles/abbott-abt-rises-higher-market-key-facts",
+   "date": "2026-12-24",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Abbott Laboratories (ABT) Is a Trending Stock: Facts to Know Before Betting on It",
+   "url": "https://www.nasdaq.com/articles/abbott-laboratories-abt-trending-stock-facts-know-betting-it",
+   "date": "2026-12-24",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Abbott (ABT) Rises But Trails Market: What Investors Should Know",
+   "url": "https://www.nasdaq.com/articles/abbott-abt-rises-trails-market-what-investors-should-know",
+   "date": "2026-12-16",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Abbott (ABT) Stock Moves -1.93%: What You Should Know",
+   "url": "https://www.nasdaq.com/articles/abbott-abt-stock-moves-193-what-you-should-know",
+   "date": "2026-12-10",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Abbott shares rise 4% after CMS hikes Cologuard Plus reimbursement by 26%",
+   "url": "https://finance.yahoo.com/healthcare/articles/abbott-shares-rise-4-cms-181631262.html",
+   "date": "2026-12-30",
+   "publisher": "Investing.com",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Abbott’s Medicare Reimbursement Hike Surpasses Evercore’s Bull Case – ABT Stock Tracks Best Day In Nearly 2 Months",
+   "url": "https://finance.yahoo.com/healthcare/articles/abbott-medicare-reimbursement-hike-surpasses-174014200.html",
+   "date": "2026-12-30",
+   "publisher": "Stocktwits",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Abbott Rises 4% as Reckitt’s $425 Million Baby Formula Settlement Eases Litigation Fears",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/abbott-rises-4-reckitt-425-152702335.html",
+   "date": "2026-12-30",
+   "publisher": "TIKR",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Is Abbott (ABT) a Buy as Wall Street Analysts Look Optimistic?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/abbott-abt-buy-wall-street-133003321.html",
+   "date": "2026-12-30",
+   "publisher": "Zacks",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Reckitt agrees to pay up to $425 million to settle baby formula claims",
+   "url": "https://finance.yahoo.com/healthcare/articles/reckitt-agrees-pay-425-million-080000763.html",
+   "date": "2026-12-30",
+   "publisher": "Proactive",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Abbott Laboratories (ABT) Recall News Leaves Its Undervalued Narrative Intact",
+   "url": "https://finance.yahoo.com/healthcare/articles/abbott-laboratories-abt-recall-news-160737171.html",
+   "date": "2026-12-29",
+   "publisher": "Simply Wall St.",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Is Abbott Stock About To Rebound?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/abbott-stock-rebound-114024250.html",
+   "date": "2026-12-29",
+   "publisher": "Trefis",
+   "via": "Yahoo"
+  }
+ ],
+ "filings": [
+  {
+   "form": "8-K",
+   "filingDate": "2026-11-16",
+   "reportDate": "2026-11-11",
+   "items": [
+    "5.02"
+   ],
+   "itemsKo": [
+    "임원 변동"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1800/000110465926127273/tm2629582d1_8k.htm",
+   "description": "FORM 8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-10-21",
+   "reportDate": "2026-10-21",
+   "items": [
+    "8.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "기타 중요사건",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1800/000110465926117587/tm2627971d1_8k.htm",
+   "description": "FORM 8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-10-21",
+   "reportDate": "2026-10-21",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1800/000162828026066601/abt-20261021.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-08-20",
+   "reportDate": "2026-08-20",
+   "items": [
+    "7.01",
+    "8.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "Reg FD 공시",
+    "기타 중요사건",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1800/000110465926099247/tm2623675d1_8k.htm",
+   "description": "FORM 8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-07-16",
+   "reportDate": "2026-07-16",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1800/000162828026048377/abt-20260716.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-04-27",
+   "reportDate": "2026-04-24",
+   "items": [
+    "5.02",
+    "5.03",
+    "5.07",
+    "9.01"
+   ],
+   "itemsKo": [
+    "임원 변동",
+    "5.03",
+    "주주총회 표결",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1800/000110465926049434/tm2612318d1_8k.htm",
+   "description": "FORM 8-K"
+  }
+ ],
+ "financials": null,
+ "krReports": null,
+ "site": {
+  "targetStatus": false,
+  "saleCy": 12.44,
+  "saleNy": 7.25,
+  "epsCy": 7.15,
+  "epsNy": 7.49,
+  "cyTrend": 0.01,
+  "nyTrend": 0.02,
+  "newHigh52": false,
+  "bbCenterBrk5d": false,
+  "fs": {
+   "sale": [
+    13.02,
+    7.78,
+    4.42
+   ],
+   "ni": [
+    -47.84,
+    -18.72,
+    -80.76
+   ],
+   "opm": [
+    13.44,
+    12.05,
+    19.64
+   ],
+   "updated": "2026-09-21 06:51:17"
+  }
+ }
+}

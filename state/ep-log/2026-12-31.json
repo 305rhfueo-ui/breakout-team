@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-31",
+  "items": [
+    {
+      "ticker": "NRP",
+      "price": 126.44999694824219,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "BH",
+      "price": 430.1400146484375,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "RBRK",
+      "price": 164.6199951171875,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "DUOL",
+      "price": 171.07000732421875,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "OKTA",
+      "price": 254.0500030517578,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "CVLT",
+      "price": 198.36000061035156,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "QLYS",
+      "price": 256.69000244140625,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "ABT",
+      "price": 111.44000244140625,
+      "category": 5,
+      "confidence": "medium"
+    },
+    {
+      "ticker": "TWST",
+      "price": 120.19999694824219,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "ZS",
+      "price": 304.3900146484375,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "KNSA",
+      "price": 103.72000122070312,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "NET",
+      "price": 417.010009765625,
+      "category": 3,
+      "confidence": "medium"
+    }
+  ]
+}

@@ -1,0 +1,278 @@
+{
+ "ticker": "AXON",
+ "sector": "Industrials",
+ "industry": "Aerospace & Defense",
+ "nameKo": "액손 엔터프라이즈",
+ "site": {
+  "targetStatus": false,
+  "saleCy": 30.57,
+  "saleNy": 26.64,
+  "epsCy": 3.56,
+  "epsNy": 31.07,
+  "est": {
+   "cyCur": 7.09365,
+   "cy30": 7.1093,
+   "nyCur": 9.2976,
+   "ny30": 9.44448
+  },
+  "newHigh52": false,
+  "bbCenterBrk5d": false,
+  "fs": {
+   "sale": [
+    35.28,
+    33.75,
+    38.53
+   ],
+   "ni": [
+    -18.52,
+    92.44,
+    -97.97
+   ],
+   "opm": [
+    5.17,
+    3.62,
+    -6.29
+   ],
+   "updated": "2026-09-07 06:58:13"
+  },
+  "qualifiedBy": [],
+  "top2Since": {
+   "m1": "2026-12-30",
+   "m3": null,
+   "m6": null
+  },
+  "top2Streak": {
+   "m1": 1,
+   "m3": 0,
+   "m6": 0
+  }
+ },
+ "detail": {
+  "fetchedAt": "2026-12-31",
+  "nameKo": "액손 엔터프라이즈",
+  "nameEn": "AXON ENTERPRISE INC",
+  "financials": {
+   "profitLabel": "영업이익",
+   "marginLabel": "영업이익률",
+   "unit": "USD",
+   "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001069183&type=10-Q",
+   "quarters": [
+    {
+     "periodEnd": "2026-09-30",
+     "derived": false,
+     "revenue": 908554000,
+     "profit": 42080000,
+     "netIncome": 57006000,
+     "margin": 4.6,
+     "yoy": {
+      "revenue": 27.8,
+      "profit": 2076.5,
+      "netIncome": 2707.8,
+      "priorEnd": "2025-09-30"
+     }
+    },
+    {
+     "periodEnd": "2026-06-30",
+     "derived": false,
+     "revenue": 904389000,
+     "profit": 46778000,
+     "netIncome": 29427000,
+     "margin": 5.2,
+     "yoy": {
+      "revenue": 35.3,
+      "profit": 4615.3,
+      "netIncome": -18.5,
+      "priorEnd": "2025-06-30"
+     }
+    },
+    {
+     "periodEnd": "2026-03-31",
+     "derived": false,
+     "revenue": 807345000,
+     "profit": 29243000,
+     "netIncome": 169312000,
+     "margin": 3.6,
+     "yoy": {
+      "revenue": 33.7,
+      "profit": 432.6,
+      "netIncome": 92.4,
+      "priorEnd": "2025-03-31"
+     }
+    },
+    {
+     "periodEnd": "2025-12-31",
+     "derived": true,
+     "revenue": 796724000,
+     "profit": -50118000,
+     "netIncome": 2745000,
+     "margin": -6.3,
+     "yoy": {
+      "revenue": 38.5,
+      "profit": -218.1,
+      "netIncome": -98,
+      "priorEnd": "2024-12-31"
+     }
+    }
+   ]
+  },
+  "news": {
+   "items": [
+    {
+     "title": "Investors Heavily Search Axon Enterprise, Inc (AXON): Here is What You Need to Know",
+     "url": "https://www.nasdaq.com/articles/investors-heavily-search-axon-enterprise-inc-axon-here-what-you-need-know",
+     "date": "2026-12-30",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Axon Enterprise, Inc. Completes Secondary Closing and Tender Offer Settlement for Skydio Investment",
+     "url": "https://www.nasdaq.com/articles/axon-enterprise-inc-completes-secondary-closing-and-tender-offer-settlement-skydio",
+     "date": "2026-12-29",
+     "publisher": "Fintel"
+    },
+    {
+     "title": "Axon vs. Woodward: Which Aerospace & Defense Stock is a Better Pick?",
+     "url": "https://www.nasdaq.com/articles/axon-vs-woodward-which-aerospace-defense-stock-better-pick",
+     "date": "2026-12-29",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Axon Enterprise vs. Monday.com: Which Stock Is a Better Buy for 2027?",
+     "url": "https://www.nasdaq.com/articles/axon-enterprise-vs-mondaycom-which-stock-better-buy-2027",
+     "date": "2026-12-23",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "AXON Gains From Strength in Dedrone Platform: Will the Momentum Last?",
+     "url": "https://www.nasdaq.com/articles/axon-gains-strength-dedrone-platform-will-momentum-last",
+     "date": "2026-12-23",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Arista Networks vs. Axon Enterprise: Which Company Is Enjoying the Better Revenue Trend?",
+     "url": "https://www.nasdaq.com/articles/arista-networks-vs-axon-enterprise-which-company-enjoying-better-revenue-trend",
+     "date": "2026-12-22",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "Adobe vs. Axon Enterprise: Is the Software Publisher or Taser Maker Seeing the Better Revenue Trend?",
+     "url": "https://www.nasdaq.com/articles/adobe-vs-axon-enterprise-software-publisher-or-taser-maker-seeing-better-revenue-trend",
+     "date": "2026-12-21",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "Can Axon Boost Margin Performance Amid Cost Pressures?",
+     "url": "https://www.nasdaq.com/articles/can-axon-boost-margin-performance-amid-cost-pressures",
+     "date": "2026-12-17",
+     "publisher": "Zacks"
+    }
+   ]
+  },
+  "filings": [
+   {
+    "form": "8-K",
+    "filingDate": "2026-12-29",
+    "itemsKo": [
+     "2.01",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1069183/000162828026081411/axon-20261222.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-11-25",
+    "itemsKo": [
+     "임원 변동"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1069183/000162828026075976/axon-20261119.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-11-18",
+    "itemsKo": [
+     "기타 중요사건",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1069183/000162828026074663/axon-20261113.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-11-05",
+    "itemsKo": [
+     "중요 계약 체결",
+     "3.02",
+     "Reg FD 공시",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1069183/000162828026071150/axon-20261105.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-11-05",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1069183/000162828026071086/axon-20261105.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-09-21",
+    "itemsKo": [
+     "중요 계약 체결",
+     "2.03",
+     "Reg FD 공시",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1069183/000119312526395997/d476163d8k.htm"
+   }
+  ],
+  "krReports": {
+   "total": 0,
+   "reports": []
+  }
+ },
+ "cnbc": [
+  {
+   "title": "Flock, Axon dodge Senate hearing after invite from Chair Josh Hawley",
+   "url": "https://www.cnbc.com/2026/09/23/flock-axon-senate-hearing-josh-hawley.html",
+   "date": "2026-09-23",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Stocks making the biggest moves midday: Skyworks, Axon, Dave & Buster's, Revvity",
+   "url": "https://www.cnbc.com/2026/09/15/stocks-making-the-biggest-moves-midday-swks-axon-play-rvty.html",
+   "date": "2026-09-15",
+   "publisher": "CNBC",
+   "kind": "article"
+  }
+ ],
+ "kis": {
+  "ticker": "AXON",
+  "fetchedAt": "2026-12-31",
+  "source": "한국투자증권 Open API",
+  "per": 138.21,
+  "pbr": 9.34,
+  "eps": 3.12,
+  "bps": 46.22,
+  "shares": 81432700,
+  "marketCapM": 35159,
+  "high52": 665.065,
+  "high52Date": "2026-07-07",
+  "low52": 289.685,
+  "low52Date": "2026-11-20",
+  "last": 431.75,
+  "prevClose": 429.63,
+  "nameKo": "액손 엔터프라이즈",
+  "nameEn": "AXON ENTERPRISE INC",
+  "listedOn": "2017-09-06",
+  "exchange": "나스닥",
+  "listedShares": 81432700
+ }
+}

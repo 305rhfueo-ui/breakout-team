@@ -1,0 +1,764 @@
+{
+ "ticker": "RYTM",
+ "date": "2026-12-31",
+ "session": "2026-12-30",
+ "source": "list",
+ "plan": {
+  "ticker": "RYTM",
+  "name": "리듬 파머슈티컬스",
+  "sector": "Healthcare",
+  "industry": "Biotechnology",
+  "price": 127.94000244140625,
+  "grade": "A",
+  "state": "pre",
+  "pivot": 129,
+  "stop": 127.1,
+  "distToPivotPct": -0.82,
+  "distToPivotAdr": -0.55,
+  "riskPerSharePct": 1.47,
+  "adrPct": 1.48,
+  "extensionAdr": 0.06,
+  "breakDate": null,
+  "metrics": {
+   "baseBars": 12,
+   "baseWeeks": 2.4,
+   "depthPct": 5,
+   "priorMovePct": 58.1,
+   "higherLows": 1,
+   "contraction": 0.16,
+   "closeRange10Adr": 0.2,
+   "surf10": 0.06,
+   "surf20": 1.35,
+   "slope20": 1.77,
+   "baseLow": 122.51,
+   "lastSwingLow": 127.52
+  },
+  "reasons": [
+   "선행 상승 +58%",
+   "베이스 2.4주",
+   "깊이 5%",
+   "저점 상승 1회",
+   "진폭 0.16배 · 10일 종가폭 0.2 ADR",
+   "10일선 +0.1 ADR · 20일선 +1.3 ADR",
+   "20일선 기울기 +1.77%"
+  ],
+  "earnings": null
+ },
+ "site": {
+  "rs": {
+   "m1": {
+    "v": 0.07340728054508548,
+    "pct": 89.9458972046889
+   },
+   "m3": {
+    "v": 0.49681819225848295,
+    "pct": 98.24165915238953
+   },
+   "m6": {
+    "v": 0.2547058057108994,
+    "pct": 81.19927862939585
+   }
+  },
+  "ret1m": 7.46,
+  "ret3m": 38.39,
+  "ret6m": 18.03,
+  "marketCap": "8.88B",
+  "volx": 0.32,
+  "volSurgeWk": 0.7,
+  "high52": 99.18,
+  "newHigh52": false,
+  "adr": 1.48,
+  "div50": 12.65,
+  "div200": 26.65,
+  "targetStatus": false,
+  "saleCy": 74.57,
+  "saleNy": 75.79,
+  "epsCy": 71.27,
+  "epsNy": -80.05,
+  "cyTrend": 2.05,
+  "nyTrend": -18.13,
+  "est": {
+   "cyCur": -5.32651,
+   "cy30": -5.21952,
+   "nyCur": -1.06278,
+   "ny30": -1.29821
+  },
+  "fs": {
+   "sale": [
+    46.91,
+    83.81,
+    36.87
+   ],
+   "ni": [
+    "적자확대",
+    "적자확대",
+    "적자확대"
+   ],
+   "opm": [
+    -68.14,
+    -87.11,
+    -82.2
+   ],
+   "updated": "2026-09-08 08:32:42"
+  },
+  "qualifiedBy": [],
+  "top2Since": {
+   "m1": null,
+   "m3": "2026-12-30",
+   "m6": null
+  },
+  "top2Streak": {
+   "m1": 0,
+   "m3": 1,
+   "m6": 0
+  }
+ },
+ "eye": {
+  "score": 11,
+  "reasons": [
+   "최근 2주 가격 흔들림이 그 전 2주의 0.16배로 줄었다",
+   "최근 1주는 더 조용하다(그 전 1주의 0.59배)",
+   "최근 1주 거래량이 한 달 평균의 0.42배로 줄었다(팔 사람이 줄어듦)",
+   "가격 변동폭이 최근 석 달 중 가장 좁은 수준(0.11, 최저 0.09)",
+   "넘어야 할 선 $129 바로 아래(-0.82%)",
+   "최근 2주 종가가 0.12% 안에서만 움직였다",
+   "1년 최고가의 99.18% 자리"
+  ],
+  "resistance": 129
+ },
+ "detail": {
+  "fetchedAt": "2026-12-31",
+  "nameKo": "리듬 파머슈티컬스",
+  "nameEn": "RHYTHM PHARMACEUTICALS INC",
+  "financials": {
+   "profitLabel": "영업이익",
+   "marginLabel": "영업이익률",
+   "unit": "USD",
+   "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001649904&type=10-Q",
+   "quarters": [
+    {
+     "periodEnd": "2026-09-30",
+     "derived": false,
+     "revenue": 92128000,
+     "profit": -39270000,
+     "netIncome": -41369000,
+     "margin": -42.6,
+     "yoy": {
+      "revenue": 79.6,
+      "profit": 25.4,
+      "netIncome": 21.8,
+      "priorEnd": "2025-09-30"
+     }
+    },
+    {
+     "periodEnd": "2026-06-30",
+     "derived": false,
+     "revenue": 71255000,
+     "profit": -48552000,
+     "netIncome": -49298000,
+     "margin": -68.1,
+     "yoy": {
+      "revenue": 46.9,
+      "profit": -7.2,
+      "netIncome": -5.7,
+      "priorEnd": "2025-06-30"
+     }
+    },
+    {
+     "periodEnd": "2026-03-31",
+     "derived": false,
+     "revenue": 60112000,
+     "profit": -52361000,
+     "netIncome": -55639000,
+     "margin": -87.1,
+     "yoy": {
+      "revenue": 83.8,
+      "profit": -11.4,
+      "netIncome": -12.4,
+      "priorEnd": "2025-03-31"
+     }
+    },
+    {
+     "periodEnd": "2025-12-31",
+     "derived": true,
+     "revenue": 57253000,
+     "profit": -47063000,
+     "netIncome": 148837461,
+     "margin": -82.2,
+     "yoy": {
+      "revenue": 36.9,
+      "profit": -14.1,
+      "netIncome": -31.4,
+      "priorEnd": "2024-12-31"
+     }
+    }
+   ]
+  },
+  "news": {
+   "items": [
+    {
+     "title": "Rhythm Pharmaceuticals: 3 Key Takeaways for Long-Term Investors",
+     "url": "https://www.nasdaq.com/articles/rhythm-pharmaceuticals-3-key-takeaways-long-term-investors",
+     "date": "2026-12-19",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "Rhythm Pharmaceuticals, Inc. Entered into an Agreement and Plan of Merger",
+     "url": "https://www.nasdaq.com/articles/rhythm-pharmaceuticals-inc-entered-agreement-and-plan-merger",
+     "date": "2026-12-15",
+     "publisher": "Fintel"
+    },
+    {
+     "title": "AstraZeneca To Acquire Rhythm Pharmaceuticals In $10.1 Billion Rare Disease Deal",
+     "url": "https://www.nasdaq.com/articles/astrazeneca-acquire-rhythm-pharmaceuticals-101-billion-rare-disease-deal",
+     "date": "2026-12-15",
+     "publisher": "RTTNews"
+    },
+    {
+     "title": "AstraZeneca Reportedly Nears $10 Billion Deal For Rhythm Pharmaceuticals",
+     "url": "https://www.nasdaq.com/articles/astrazeneca-reportedly-nears-10-billion-deal-rhythm-pharmaceuticals",
+     "date": "2026-12-14",
+     "publisher": "RTTNews"
+    },
+    {
+     "title": "Rhythm Pharma (RYTM) Q3 2026 Earnings Call Transcript",
+     "url": "https://www.nasdaq.com/articles/rhythm-pharma-rytm-q3-2026-earnings-call-transcript",
+     "date": "2026-11-03",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "Rhythm Pharmaceuticals Q3 Earnings Call Highlights",
+     "url": "https://www.nasdaq.com/articles/rhythm-pharmaceuticals-q3-earnings-call-highlights",
+     "date": "2026-11-03",
+     "publisher": "MarketBeat"
+    },
+    {
+     "title": "Rhythm Pharmaceuticals, Inc. Reports Third Quarter 2026 Net Product Revenue of $92.1 million",
+     "url": "https://www.nasdaq.com/articles/rhythm-pharmaceuticals-inc-reports-third-quarter-2026-net-product-revenue-921-million",
+     "date": "2026-11-03",
+     "publisher": "Fintel"
+    },
+    {
+     "title": "Rhythm Pharmaceuticals, Inc. (RYTM) Reports Q3 Loss, Beats Revenue Estimates",
+     "url": "https://www.nasdaq.com/articles/rhythm-pharmaceuticals-inc-rytm-reports-q3-loss-beats-revenue-estimates",
+     "date": "2026-11-03",
+     "publisher": "Zacks"
+    }
+   ]
+  },
+  "filings": [
+   {
+    "form": "8-K",
+    "filingDate": "2026-12-15",
+    "itemsKo": [
+     "중요 계약 체결",
+     "기타 중요사건",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1649904/000110465926137100/tm2631842d1_8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-11-03",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1649904/000162828026069106/rytm-20261103.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-08-04",
+    "itemsKo": [
+     "실적 발표",
+     "Reg FD 공시",
+     "기타 중요사건",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1649904/000162828026052170/rytm-20260804.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-06-25",
+    "itemsKo": [
+     "주주총회 표결"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1649904/000162828026045569/rytm-20260624.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-06-15",
+    "itemsKo": [
+     "Reg FD 공시",
+     "기타 중요사건",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1649904/000162828026043170/rytm-20260613.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-05-05",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1649904/000162828026030136/rytm-20260505.htm"
+   }
+  ],
+  "krReports": {
+   "total": 0,
+   "reports": []
+  }
+ },
+ "detailNote": null,
+ "reportPdfs": [],
+ "cnbc": [
+  {
+   "title": "Why AstraZeneca just bet $11 billion on a tiny corner of the obesity market",
+   "url": "https://www.cnbc.com/2026/12/16/astrazeneca-deal-obesity-rhythm-glp1.html",
+   "date": "2026-12-16",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "AstraZeneca nears deal to buy Rhythm Pharma that could value the biotech at $10.5B+: Reports",
+   "url": "https://www.cnbc.com/video/2026/12/14/astrazeneca-nears-deal-to-buy-rhythm-pharma-that-could-value-the-biotech-at-10-point-5b-reports.html",
+   "date": "2026-12-14",
+   "publisher": "CNBC",
+   "kind": "video"
+  }
+ ],
+ "kis": {
+  "ticker": "RYTM",
+  "fetchedAt": "2026-12-31",
+  "source": "한국투자증권 Open API",
+  "per": 43.92,
+  "pbr": 100.81,
+  "eps": 2.91,
+  "bps": 1.27,
+  "shares": 69479000,
+  "marketCapM": 8889,
+  "high52": 129,
+  "high52Date": "2026-12-14",
+  "low52": 74.5,
+  "low52Date": "2026-03-30",
+  "last": 127.94,
+  "prevClose": 127.88,
+  "nameKo": "리듬 파머슈티컬스",
+  "nameEn": "RHYTHM PHARMACEUTICALS INC",
+  "listedOn": "2017-10-04",
+  "exchange": "나스닥",
+  "listedShares": 69479000
+ },
+ "estimates": {
+  "ticker": "RYTM",
+  "url": "https://finance.yahoo.com/quote/RYTM/analysis/",
+  "fetchedAt": "2026-12-31",
+  "source": "Yahoo Finance",
+  "periods": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "eps": -3.45,
+    "epsLow": -5.71,
+    "epsHigh": -0.53,
+    "epsYearAgo": -0.73,
+    "epsAnalysts": 12,
+    "epsGrowth": -373,
+    "epsCur": "USD",
+    "rev": 108198380,
+    "revAnalysts": 16,
+    "revYearAgo": 57253000,
+    "revGrowth": 89,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "eps": -0.75,
+    "epsLow": -1.01,
+    "epsHigh": -0.46,
+    "epsYearAgo": -0.83,
+    "epsAnalysts": 5,
+    "epsGrowth": 9.5,
+    "epsCur": "USD",
+    "rev": 114349900,
+    "revAnalysts": 8,
+    "revYearAgo": 60112000,
+    "revGrowth": 90.2,
+    "revCur": "USD"
+   },
+   {
+    "period": "0y",
+    "endDate": "2026-12-31",
+    "eps": -5.33,
+    "epsLow": -7.93,
+    "epsHigh": -1.25,
+    "epsYearAgo": -3.11,
+    "epsAnalysts": 13,
+    "epsGrowth": -71.3,
+    "epsCur": "USD",
+    "rev": 331258630,
+    "revAnalysts": 17,
+    "revYearAgo": 189757000,
+    "revGrowth": 74.6,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1y",
+    "endDate": "2027-12-31",
+    "eps": -1.06,
+    "epsLow": -2.76,
+    "epsHigh": 0.83,
+    "epsYearAgo": -5.33,
+    "epsAnalysts": 10,
+    "epsGrowth": 80.1,
+    "epsCur": "USD",
+    "rev": 582323700,
+    "revAnalysts": 17,
+    "revYearAgo": 331258630,
+    "revGrowth": 75.8,
+    "revCur": "USD"
+   }
+  ],
+  "changes": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "cur": "USD",
+    "now": -3.45,
+    "d7": -7.9,
+    "d30": -7.9,
+    "d90": -359.5,
+    "ago90": -0.75,
+    "up7": 2,
+    "up30": 2,
+    "down7": 8,
+    "down30": 9
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "cur": "USD",
+    "now": -0.75,
+    "d7": -9,
+    "d30": -9,
+    "d90": -0.4,
+    "ago90": -0.75,
+    "up7": 2,
+    "up30": 2,
+    "down7": 0,
+    "down30": 1
+   },
+   {
+    "period": "0y",
+    "endDate": "2026-12-31",
+    "cur": "USD",
+    "now": -5.33,
+    "d7": -2,
+    "d30": -2,
+    "d90": -71.8,
+    "ago90": -3.1,
+    "up7": 2,
+    "up30": 4,
+    "down7": 8,
+    "down30": 8
+   },
+   {
+    "period": "+1y",
+    "endDate": "2027-12-31",
+    "cur": "USD",
+    "now": -1.06,
+    "d7": 18.1,
+    "d30": 18.1,
+    "d90": -73.5,
+    "ago90": -0.61,
+    "up7": 1,
+    "up30": 3,
+    "down7": 7,
+    "down30": 7
+   }
+  ],
+  "surprises": [
+   {
+    "quarter": "2026-09-30",
+    "actual": -0.61,
+    "estimate": -0.71,
+    "surprisePct": 13.9,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-06-30",
+    "actual": -0.73,
+    "estimate": -0.83,
+    "surprisePct": 12.4,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-03-31",
+    "actual": -0.83,
+    "estimate": -0.86,
+    "surprisePct": 3.6,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2025-12-31",
+    "actual": -0.73,
+    "estimate": -0.78,
+    "surprisePct": 6.4,
+    "cur": "USD"
+   }
+  ],
+  "beats": 4,
+  "ratings": {
+   "upgrades": 0,
+   "downgrades": 9,
+   "initiations": 1,
+   "ptRaised": 6,
+   "ptLowered": 7,
+   "total": 20,
+   "recent": [
+    {
+     "date": "2026-12-18",
+     "firm": "RBC Capital",
+     "action": "down",
+     "from": "Outperform",
+     "to": "Sector Perform",
+     "ptAction": "Lowers",
+     "pt": 128,
+     "ptPrior": 159
+    },
+    {
+     "date": "2026-12-16",
+     "firm": "Guggenheim",
+     "action": "down",
+     "from": "Buy",
+     "to": "Neutral",
+     "ptAction": null,
+     "pt": null,
+     "ptPrior": null
+    },
+    {
+     "date": "2026-12-16",
+     "firm": "Wells Fargo",
+     "action": "down",
+     "from": "Overweight",
+     "to": "Equal-Weight",
+     "ptAction": "Lowers",
+     "pt": 128,
+     "ptPrior": 155
+    },
+    {
+     "date": "2026-12-16",
+     "firm": "William Blair",
+     "action": "down",
+     "from": "Outperform",
+     "to": "Market Perform",
+     "ptAction": null,
+     "pt": null,
+     "ptPrior": null
+    },
+    {
+     "date": "2026-12-15",
+     "firm": "Citigroup",
+     "action": "down",
+     "from": "Buy",
+     "to": "Neutral",
+     "ptAction": "Lowers",
+     "pt": 128,
+     "ptPrior": 143
+    },
+    {
+     "date": "2026-12-15",
+     "firm": "Leerink Partners",
+     "action": "down",
+     "from": "Outperform",
+     "to": "Market Perform",
+     "ptAction": null,
+     "pt": null,
+     "ptPrior": null
+    },
+    {
+     "date": "2026-12-15",
+     "firm": "Canaccord Genuity",
+     "action": "down",
+     "from": "Buy",
+     "to": "Hold",
+     "ptAction": "Announces",
+     "pt": 137,
+     "ptPrior": null
+    },
+    {
+     "date": "2026-12-15",
+     "firm": "Needham",
+     "action": "down",
+     "from": "Buy",
+     "to": "Hold",
+     "ptAction": null,
+     "pt": null,
+     "ptPrior": null
+    },
+    {
+     "date": "2026-12-15",
+     "firm": "HC Wainwright & Co.",
+     "action": "down",
+     "from": "Buy",
+     "to": "Neutral",
+     "ptAction": "Maintains",
+     "pt": 140,
+     "ptPrior": 140
+    },
+    {
+     "date": "2026-12-14",
+     "firm": "HC Wainwright & Co.",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Raises",
+     "pt": 140,
+     "ptPrior": 130
+    }
+   ]
+  },
+  "nextEarnings": {
+   "date": "2027-02-25",
+   "upcoming": true,
+   "estimated": true
+  }
+ },
+ "chart": {
+  "lastBar": "2026-12-30",
+  "numbers": {
+   "price": 127.94,
+   "ma20": 125.39,
+   "ma50": 113.57,
+   "ma150": 105.65,
+   "distMA50": 12.65,
+   "periodHigh": 129,
+   "pullbackFromHigh": -0.82,
+   "volRatio20": 0.32,
+   "dryUpRatio": 0.42
+  },
+  "last10": [
+   {
+    "d": "2026-12-16",
+    "o": 127.5,
+    "h": 128.54,
+    "l": 127.5,
+    "c": 128.01,
+    "v": 4942400,
+    "clsPos": 49,
+    "gapPct": -0.06
+   },
+   {
+    "d": "2026-12-17",
+    "o": 128.05,
+    "h": 128.22,
+    "l": 127.74,
+    "c": 127.82,
+    "v": 2060100,
+    "clsPos": 17,
+    "gapPct": 0.03
+   },
+   {
+    "d": "2026-12-18",
+    "o": 128.04,
+    "h": 128.11,
+    "l": 127.41,
+    "c": 127.55,
+    "v": 2345900,
+    "clsPos": 20,
+    "gapPct": 0.17
+   },
+   {
+    "d": "2026-12-21",
+    "o": 127.65,
+    "h": 128.1,
+    "l": 127.65,
+    "c": 127.93,
+    "v": 990600,
+    "clsPos": 62,
+    "gapPct": 0.08
+   },
+   {
+    "d": "2026-12-22",
+    "o": 127.9,
+    "h": 128.26,
+    "l": 127.85,
+    "c": 127.88,
+    "v": 1126300,
+    "clsPos": 7,
+    "gapPct": -0.02
+   },
+   {
+    "d": "2026-12-23",
+    "o": 128.09,
+    "h": 128.2,
+    "l": 127.85,
+    "c": 127.94,
+    "v": 810500,
+    "clsPos": 26,
+    "gapPct": 0.16
+   },
+   {
+    "d": "2026-12-24",
+    "o": 128.1,
+    "h": 128.19,
+    "l": 127.52,
+    "c": 127.55,
+    "v": 1285500,
+    "clsPos": 4,
+    "gapPct": 0.13
+   },
+   {
+    "d": "2026-12-28",
+    "o": 127.9,
+    "h": 128.1,
+    "l": 127.74,
+    "c": 127.8,
+    "v": 1012400,
+    "clsPos": 18,
+    "gapPct": 0.27
+   },
+   {
+    "d": "2026-12-29",
+    "o": 127.9,
+    "h": 128.05,
+    "l": 127.78,
+    "c": 127.88,
+    "v": 1358300,
+    "clsPos": 37,
+    "gapPct": 0.08
+   },
+   {
+    "d": "2026-12-30",
+    "o": 127.97,
+    "h": 128.03,
+    "l": 127.88,
+    "c": 127.94,
+    "v": 780502,
+    "clsPos": 40,
+    "gapPct": 0.07
+   }
+  ],
+  "png3m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/RYTM-3m.png",
+  "png6m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/RYTM-6m.png"
+ },
+ "market": {
+  "verdict": "green",
+  "ko": "🟢 10일선이 20일선을 넘은 지 3일째, 둘 다 오르는 중 — 새로 사기 가장 좋은 구간",
+  "finraKo": "🟢 빚내서 산 주식(마진부채)이 1년 전보다 +12.1% — 정상 범위",
+  "finraLevel": "normal"
+ },
+ "nDeep": {
+  "nVerdict": "충족",
+  "headline": "3월 승인된 후천성 시상하부 비만 적응증이 분기 매출 29% 증가를 끌고 있다",
+  "researchedOn": "2026-11-11"
+ }
+}
