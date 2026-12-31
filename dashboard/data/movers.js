@@ -1,23 +1,23 @@
 window.MOVERS_DATA = {
-  "updated": "2026-12-30T15:33:04.188Z",
-  "basis": "12/30 10:30 ET 기준",
+  "updated": "2026-12-31T15:32:39.858Z",
+  "basis": "12/31 10:30 ET 기준",
   "exact": true,
   "amtMinK": 10000,
   "themes": [
     {
-      "name": "와이오밍 AI 공격발 사이버보안 랠리",
-      "why": "AI를 이용한 공격이 와이오밍주 정부 시스템과 핵심 인프라의 취약성을 드러내고 비상사태가 선포되면서 사이버보안주로 자금이 몰렸다.",
+      "name": "미국 정제 구리 관세 발표",
+      "why": "백악관이 정제 구리에 2027년 1월 1일부터 15% 관세를 발표해 구리 가격이 급등했고, 구리 광산주가 함께 올랐다.",
       "members": [
         {
-          "ticker": "OKTA",
+          "ticker": "FCX",
           "n": 3
         },
         {
-          "ticker": "RBRK",
+          "ticker": "SCCO",
           "n": 0
         },
         {
-          "ticker": "TENB",
+          "ticker": "TECK",
           "n": 1
         }
       ]
@@ -25,242 +25,22 @@ window.MOVERS_DATA = {
   ],
   "groups": [
     {
-      "industry": "Software - Infrastructure",
-      "ko": "인프라 소프트웨어",
+      "industry": "Copper",
+      "ko": "구리",
       "tickers": [
-        "CRWD",
-        "NET",
-        "OKTA",
-        "RBRK",
-        "AKAM",
-        "ZS"
+        "FCX",
+        "SCCO"
       ]
     }
   ],
   "items": [
     {
-      "ticker": "CRWD",
-      "nameKo": "크라우드스트라이크 홀딩스",
-      "nameEn": "CROWDSTRIKE HOLDINGS INC",
-      "ratePct": 5.89,
-      "price": 278.64,
-      "amountUsd": 723368109,
-      "industry": "Software - Infrastructure",
-      "industryKo": "인프라 소프트웨어",
-      "story": {
-        "headline": "",
-        "detail": "기사로는 이유를 찾지 못했다",
-        "quote": "",
-        "quoteFrom": -1,
-        "others": [],
-        "refs": []
-      },
-      "news": [
-        {
-          "title": "Datadog Stock's Slowdown Is Smaller Than It Looks",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/datadog-stocks-slowdown-smaller-looks-125512525.html",
-          "date": "2026-12-30",
-          "publisher": "Trefis"
-        },
-        {
-          "title": "Wall Street looks for clues on next rate hike",
-          "url": "https://www.cnbc.com/2026/12/30/briefing-room-fed-reserve-minutes-rates.html",
-          "date": "2026-12-30",
-          "publisher": "CNBC"
-        },
-        {
-          "title": "The year in global markets, in 8 charts",
-          "url": "https://www.cnbc.com/2026/12/29/global-markets-year-in-charts.html",
-          "date": "2026-12-29",
-          "publisher": "CNBC"
-        },
-        {
-          "title": "Tuesday's stock stories: What’s likely to move the market in the next session",
-          "url": "https://www.cnbc.com/2026/12/28/tuesdays-big-stock-stories-whats-likely-to-move-the-market.html",
-          "date": "2026-12-28",
-          "publisher": "CNBC"
-        }
-      ]
-    },
-    {
-      "ticker": "NET",
-      "nameKo": "클라우드플레어",
-      "nameEn": "CLOUDFLARE INC",
-      "ratePct": 6.88,
-      "price": 424.89,
-      "amountUsd": 361177320,
-      "industry": "Software - Infrastructure",
-      "industryKo": "인프라 소프트웨어",
-      "story": {
-        "headline": "",
-        "detail": "기사로는 이유를 찾지 못했다",
-        "quote": "",
-        "quoteFrom": -1,
-        "others": [],
-        "refs": []
-      },
-      "news": [
-        {
-          "title": "Wall Street looks for clues on next rate hike",
-          "url": "https://www.cnbc.com/2026/12/30/briefing-room-fed-reserve-minutes-rates.html",
-          "date": "2026-12-30",
-          "publisher": "CNBC"
-        },
-        {
-          "title": "Cloudflare's Speedup Is Real, The Price Is The Risk",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/cloudflares-speedup-real-price-risk-110021644.html",
-          "date": "2026-12-29",
-          "publisher": "Trefis"
-        },
-        {
-          "title": "Vanguard Mid-Cap ETF's Decade Without Giants Cost $990,000",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/vanguard-mid-cap-etfs-decade-222308089.html",
-          "date": "2026-12-28",
-          "publisher": "Trefis"
-        },
-        {
-          "title": "The Single Most Important Metric For Datadog (DDOG) Stock",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/single-most-important-metric-datadog-162505752.html",
-          "date": "2026-12-28",
-          "publisher": "Trefis"
-        }
-      ]
-    },
-    {
-      "ticker": "OKTA",
-      "nameKo": "옥타",
-      "nameEn": "OKTA INC",
-      "ratePct": 7.4,
-      "price": 260.435,
-      "amountUsd": 326527153,
-      "industry": "Software - Infrastructure",
-      "industryKo": "인프라 소프트웨어",
-      "story": {
-        "headline": "와이오밍 비상사태 선포로 사이버보안주 동반 강세",
-        "detail": "와이오밍주가 이달 비상사태를 선포한 최신 주(州)가 되면서 사이버보안주 랠리가 이어졌고 옥타도 함께 올랐다. 보안 수요에 새로운 촉매(주가를 움직일 재료)가 생겼다는 제목의 기사도 나왔다. 월가 애널리스트 평균 추천(ABR)은 '매수' 수준이다. 다만 해당 평균 추천 지표는 지나치게 낙관적이어서 유효성이 의문시된다는 지적이 함께 있다.",
-        "quote": "The average brokerage recommendation (ABR) for Okta (OKTA) is equivalent to a Buy.",
-        "quoteFrom": 0,
-        "others": [],
-        "refs": [
-          3,
-          1,
-          0
-        ]
-      },
-      "news": [
-        {
-          "title": "Is It Worth Investing in Okta (OKTA) Based on Wall Street's Bullish Views?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/worth-investing-okta-okta-based-133004334.html",
-          "date": "2026-12-30",
-          "publisher": "Zacks"
-        },
-        {
-          "title": "Okta Stock Jumps as Cybersecurity Demand Gets a Fresh Catalyst",
-          "url": "https://finance.yahoo.com/technology/ai/articles/okta-stock-jumps-cybersecurity-demand-114246839.html",
-          "date": "2026-12-30",
-          "publisher": "GuruFocus.com"
-        },
-        {
-          "title": "Wall Street looks for clues on next rate hike",
-          "url": "https://www.cnbc.com/2026/12/30/briefing-room-fed-reserve-minutes-rates.html",
-          "date": "2026-12-30",
-          "publisher": "CNBC"
-        },
-        {
-          "title": "Why Okta Stock Rallied on Tuesday",
-          "url": "https://www.nasdaq.com/articles/why-okta-stock-rallied-tuesday-0",
-          "date": "2026-12-29",
-          "publisher": "The Motley Fool"
-        }
-      ]
-    },
-    {
-      "ticker": "RBRK",
-      "nameKo": "루브릭",
-      "nameEn": "RUBRIK INC",
-      "ratePct": 10.13,
-      "price": 164.56,
-      "amountUsd": 233166051,
-      "industry": "Software - Infrastructure",
-      "industryKo": "인프라 소프트웨어",
-      "story": {
-        "headline": "AI 해킹이 와이오밍을 덮치며 사이버보안주에 자금 쏠림",
-        "detail": "AI를 이용한 공격이 와이오밍주를 강타해 정부 시스템과 핵심 인프라가 얼마나 취약한지 드러났다. 코드·급여·개인정보가 모두 위험에 처하자 이를 해결할 수 있는 기업으로 자금이 몰리는 경향이 있다는 분석이다. 루브릭은 이 소식에 노출된 보안주 중 하나로 거론됐다. 다만 해당 글은 관심 종목 예시일 뿐이다.",
-        "quote": "Cybersecurity just moved from background worry to front-page risk after AI-fueled attacks on Wyoming exposed how fragile government systems and critical infrastructure can be.",
-        "quoteFrom": 0,
-        "others": [],
-        "refs": [
-          0
-        ]
-      },
-      "news": [
-        {
-          "title": "3 Cybersecurity Stocks To Watch After AI Attacks Exposed Critical Infrastructure Risks",
-          "url": "https://finance.yahoo.com/technology/ai/articles/3-cybersecurity-stocks-watch-ai-141033929.html",
-          "date": "2026-12-30",
-          "publisher": "Simply Wall St."
-        }
-      ]
-    },
-    {
-      "ticker": "S",
-      "nameKo": "센티넬원",
-      "nameEn": "SENTINELONE INC",
-      "ratePct": 9.9,
-      "price": 40.2,
-      "amountUsd": 215898602,
-      "industry": null,
-      "industryKo": null,
-      "story": {
-        "headline": "",
-        "detail": "기사로는 이유를 찾지 못했다",
-        "quote": "",
-        "quoteFrom": -1,
-        "others": [],
-        "refs": []
-      },
-      "news": [
-        {
-          "title": "Alphabet Stock Slips as FBI Probes Theft of Gemini 4 Code",
-          "url": "https://finance.yahoo.com/technology/ai/articles/alphabet-stock-slips-fbi-probes-114534201.html",
-          "date": "2026-12-30",
-          "publisher": "GuruFocus.com"
-        }
-      ]
-    },
-    {
-      "ticker": "AKAM",
-      "nameKo": "아카마이 테크놀로지",
-      "nameEn": "AKAMAI TECHNOLOGIES",
-      "ratePct": 6.05,
-      "price": 129.38,
-      "amountUsd": 186990973,
-      "industry": "Software - Infrastructure",
-      "industryKo": "인프라 소프트웨어",
-      "story": {
-        "headline": "",
-        "detail": "기사로는 이유를 찾지 못했다",
-        "quote": "",
-        "quoteFrom": -1,
-        "others": [],
-        "refs": []
-      },
-      "news": [
-        {
-          "title": "Cloudflare's Speedup Is Real, The Price Is The Risk",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/cloudflares-speedup-real-price-risk-110021644.html",
-          "date": "2026-12-29",
-          "publisher": "Trefis"
-        }
-      ]
-    },
-    {
-      "ticker": "DDOG",
-      "nameKo": "데이터도그",
-      "nameEn": "DATADOG INC",
-      "ratePct": 6.88,
-      "price": 208.455,
-      "amountUsd": 180953949,
+      "ticker": "MSTR",
+      "nameKo": "스트래티지",
+      "nameEn": "STRATEGY INC",
+      "ratePct": 6.22,
+      "price": 66.301,
+      "amountUsd": 678996431,
       "industry": "Software - Application",
       "industryKo": "응용 소프트웨어",
       "story": {
@@ -268,62 +48,131 @@ window.MOVERS_DATA = {
         "detail": "기사로는 이유를 찾지 못했다",
         "quote": "",
         "quoteFrom": -1,
-        "others": [],
+        "others": [
+          {
+            "n": 0,
+            "line": "CEO가 비트코인을 너무 많이 샀다고 밝혔고, 약 59억 달러 규모 부채 상환 부담이 다가온다는 내용(주가에는 부정적 재료)."
+          },
+          {
+            "n": 2,
+            "line": "최근 한 달간 주가가 15% 하락했다는 제목의 기사."
+          }
+        ],
         "refs": []
       },
       "news": [
         {
-          "title": "Is Datadog (DDOG) a Buy as Wall Street Analysts Look Optimistic?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/datadog-ddog-buy-wall-street-133003904.html",
+          "title": "Strategy’s CEO Says It Bought Too Much Bitcoin. Now a $6 Billion Debt Cliff Looms.",
+          "url": "https://finance.yahoo.com/markets/crypto/articles/strategy-ceo-says-bought-too-180550064.html",
           "date": "2026-12-30",
+          "publisher": "Barchart"
+        },
+        {
+          "title": "Bitmine Is Down 63% From Its January High. What Will It Take to Get Back to $34?",
+          "url": "https://finance.yahoo.com/markets/crypto/articles/bitmine-down-63-january-high-152526144.html",
+          "date": "2026-12-30",
+          "publisher": "TIKR"
+        },
+        {
+          "title": "How to Play MicroStrategy Stock as Shares Plunge 15% Over the Past Month",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/play-microstrategy-stock-shares-plunge-103511391.html",
+          "date": "2026-12-30",
+          "publisher": "Barchart"
+        },
+        {
+          "title": "Why Strategy (MSTR) Dipped More Than Broader Market Today",
+          "url": "https://www.nasdaq.com/articles/why-strategy-mstr-dipped-more-broader-market-today",
+          "date": "2026-12-29",
+          "publisher": "Zacks"
+        }
+      ]
+    },
+    {
+      "ticker": "FCX",
+      "nameKo": "프리포트 맥모란",
+      "nameEn": "FREEPORT-MCMORAN INC",
+      "ratePct": 13.79,
+      "price": 56.93,
+      "amountUsd": 526842232,
+      "industry": "Copper",
+      "industryKo": "구리",
+      "story": {
+        "headline": "미국이 정제 구리에 15% 관세 발표, 구리 가격 급등",
+        "detail": "관세로 미국 내 구리 가격이 오르면 구리 생산업체에 유리하다는 기대가 반영됐다. 다만 미국 내 채굴·제련 확대는 수십 년이 걸릴 수 있고, 관세는 제조 비용을 높일 수 있으며 무역 상대국과의 협상으로 국가별 예외가 생길 수도 있다.",
+        "quote": "",
+        "quoteFrom": -1,
+        "others": [],
+        "refs": [
+          3,
+          1
+        ]
+      },
+      "news": [
+        {
+          "title": "Investors Heavily Search Freeport-McMoRan Inc. (FCX): Here is What You Need to Know",
+          "url": "https://www.nasdaq.com/articles/investors-heavily-search-freeport-mcmoran-inc-fcx-here-what-you-need-know-0",
+          "date": "2026-12-31",
           "publisher": "Zacks"
         },
         {
-          "title": "ServiceNow, Salesforce, and Datadog: three SaaS stocks to watch in 2027",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/servicenow-salesforce-datadog-three-saas-132056673.html",
-          "date": "2026-12-30",
-          "publisher": "Investing.com"
+          "title": "Trump’s Tariff Flipped Copper’s Whole Year in One Night",
+          "url": "https://finance.yahoo.com/markets/commodities/articles/trump-tariff-flipped-copper-whole-123728989.html",
+          "date": "2026-12-31",
+          "publisher": "24/7 Wall St."
         },
         {
-          "title": "Datadog Stock's Slowdown Is Smaller Than It Looks",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/datadog-stocks-slowdown-smaller-looks-125512525.html",
-          "date": "2026-12-30",
-          "publisher": "Trefis"
+          "title": "Our top 10 things to watch in the stock market Thursday",
+          "url": "https://www.cnbc.com/investingclub/2026/12/31/our-top-10-things-to-watch-in-the-stock-market-thursday.html",
+          "date": "2026-12-31",
+          "publisher": "CNBC"
         },
         {
-          "title": "1 Glorious Growth Stock Down 33% to Buy Hand Over Fist in January",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/1-glorious-growth-stock-down-122502540.html",
-          "date": "2026-12-30",
-          "publisher": "Motley Fool"
+          "title": "Copper prices surge as Trump puts 15% tariff on refined product",
+          "url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
+          "date": "2026-12-31",
+          "publisher": "CNBC"
         },
         {
-          "title": "DDOG Stock Has Rallied 43% — Analyst Says Datadog’s AI Opportunity Faces A New Challenge Heading Into 2027",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/ddog-stock-rallied-43-analyst-075229502.html",
-          "date": "2026-12-30",
-          "publisher": "Stocktwits"
-        },
-        {
-          "title": "The Single Most Important Metric For Datadog (DDOG) Stock",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/single-most-important-metric-datadog-162505752.html",
-          "date": "2026-12-28",
-          "publisher": "Trefis"
+          "title": "Freeport-McMoRan (FCX) Sees a More Significant Dip Than Broader Market: Some Facts to Know",
+          "url": "https://www.nasdaq.com/articles/freeport-mcmoran-fcx-sees-more-significant-dip-broader-market-some-facts-know-1",
+          "date": "2026-12-29",
+          "publisher": "Zacks"
         }
       ]
+    },
+    {
+      "ticker": "WNW",
+      "nameKo": "메이우 테크놀로지",
+      "nameEn": "MEIWU TECHNOLOGY COMPANY LIMITED",
+      "ratePct": 335.78,
+      "price": 2.65,
+      "amountUsd": 88357930,
+      "industry": null,
+      "industryKo": null,
+      "story": {
+        "headline": "",
+        "detail": "기사로는 이유를 찾지 못했다",
+        "quote": "",
+        "quoteFrom": -1,
+        "others": [],
+        "refs": []
+      },
+      "news": []
     },
     {
       "ticker": "DFLI",
       "nameKo": "드래건플라이 에너지 홀딩스",
       "nameEn": "DRAGONFLY ENERGY HOLDINGS CORP",
-      "ratePct": 178.08,
-      "price": 4.06,
-      "amountUsd": 180087800,
+      "ratePct": 23.44,
+      "price": 4.9376,
+      "amountUsd": 77861716,
       "industry": null,
       "industryKo": null,
       "story": {
-        "headline": "네바다 법원 판결에서 승소, 주가 급등",
-        "detail": "네바다 법원이 드래건플라이 에너지가 제기한 소송에서 상대방인 DIY 인플루언서 윌 프라우즈 측의 소송 기각 신청(anti-SLAPP, 비판 발언 소송 방어 제도)을 받아들이지 않았다. 소송은 배터리 브랜드 Battle Born Batteries에 대한 허위·오해 소지 발언을 문제 삼은 것이다. 법원은 피고가 발언이 사실임을 입증하려 하지 않았다고 밝혔다.",
-        "quote": "Nevada court rejects DIY influencer's bid to dismiss lawsuit over allegedly false and misleading statements about Battle Born Batteries®",
-        "quoteFrom": 0,
+        "headline": "네바다 법원이 드래건플라이 쪽 손을 들어준 판결",
+        "detail": "네바다 법원이 DIY 인플루언서 윌 프라우스의 소송 기각 신청(anti-SLAPP, 비판 발언을 막는 소송을 걸러내는 제도)을 거부했다. 법원은 프라우스 측이 발언이 사실임을 입증하려 하지 않았다고 밝혔다. 회사 자회사 배틀본 배터리에 대한 발언이 거짓이거나 오해 소지가 있다는 반박되지 않은 증거가 있다고도 했다. 소송이 계속 진행되는 단계일 뿐 최종 승소는 아니므로 주의가 필요하다.",
+        "quote": "",
+        "quoteFrom": -1,
         "others": [],
         "refs": [
           0
@@ -339,18 +188,18 @@ window.MOVERS_DATA = {
       ]
     },
     {
-      "ticker": "BB",
-      "nameKo": "블랙베리",
-      "nameEn": "BLACKBERRY LTD",
-      "ratePct": 11.74,
-      "price": 14.4699,
-      "amountUsd": 157629028,
-      "industry": null,
-      "industryKo": null,
+      "ticker": "SCCO",
+      "nameKo": "서던 코퍼",
+      "nameEn": "SOUTHERN COPPER CORPORATION",
+      "ratePct": 6.05,
+      "price": 148.05,
+      "amountUsd": 72372170,
+      "industry": "Copper",
+      "industryKo": "구리",
       "story": {
-        "headline": "QNX 호조로 올해 반등, CES 엔비디아 AI 기대",
-        "detail": "블랙베리의 2026년 반등은 자동차·로봇용 QNX 소프트웨어 매출 호조가 이끌었고, 캐나다 최고 주식 타이틀이 눈앞이라는 내용이다. 개인투자자들은 CES(소비자 가전 전시회)에서 엔비디아 기반 AI 소식을 기대하고 있다. 다만 오늘 상승을 직접 설명한 기사는 없다.",
-        "quote": "BlackBerry's 2026 comeback, powered by booming QNX automotive and robotics software sales, puts Canada's top stock title within reach.",
+        "headline": "미국 정제 구리 관세 발표로 구리 가격 급등",
+        "detail": "백악관이 정제 구리에 2027년 1월 1일부터 15% 관세를 매기고 2028년 1월부터 30%로 올린다고 발표했다. 미국 구리 선물은 11.32% 올라 파운드당 6.097달러를 기록했고, 런던·상하이 구리도 최대 9% 올랐다. 구리 가격 상승이 구리 생산업체 수익에 유리하다는 기대로 관련 광산주가 올랐다. 다만 기사는 미국 구리 가격 프리미엄이 커지며 시장이 갈라질 수 있고 관세는 협상으로 예외가 생길 수 있다고 전한다.",
+        "quote": "Copper prices spiked on Thursday after the White House announced a 15% tariff on refined imports of the metal, in a bid to boost domestic production that analysts say is likely to increase manufacturing costs.",
         "quoteFrom": 0,
         "others": [],
         "refs": [
@@ -359,185 +208,26 @@ window.MOVERS_DATA = {
       },
       "news": [
         {
-          "title": "BlackBerry Eyes Canada’s Stock Market Crown After 2026 Wall Street Rally — Retail Bets On Nvidia-Powered AI At CES",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/blackberry-eyes-canada-stock-market-060607441.html",
-          "date": "2026-12-30",
-          "publisher": "Stocktwits"
-        }
-      ]
-    },
-    {
-      "ticker": "ZS",
-      "nameKo": "지스케일러",
-      "nameEn": "ZSCALER INC",
-      "ratePct": 5.98,
-      "price": 311.27,
-      "amountUsd": 156768957,
-      "industry": "Software - Infrastructure",
-      "industryKo": "인프라 소프트웨어",
-      "story": {
-        "headline": "",
-        "detail": "기사로는 이유를 찾지 못했다",
-        "quote": "",
-        "quoteFrom": -1,
-        "others": [],
-        "refs": []
-      },
-      "news": [
-        {
-          "title": "Yorkville Ives Backs CrowdStrike Stock for 2027 With $43.9 Billion Deal Pending",
-          "url": "https://finance.yahoo.com/technology/articles/yorkville-ives-backs-crowdstrike-stock-112647432.html",
-          "date": "2026-12-30",
-          "publisher": "GuruFocus.com"
+          "title": "Copper prices surge as Trump puts 15% tariff on refined product",
+          "url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
+          "date": "2026-12-31",
+          "publisher": "CNBC"
         },
         {
-          "title": "CrowdStrike Stock Is Soaring. Here’s How High It Can Go in 2027.",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/crowdstrike-stock-soaring-high-2027-193905235.html",
+          "title": "Southern Copper (SCCO) Registers a Bigger Fall Than the Market: Important Facts to Note",
+          "url": "https://www.nasdaq.com/articles/southern-copper-scco-registers-bigger-fall-market-important-facts-note",
           "date": "2026-12-29",
-          "publisher": "Barchart"
-        },
-        {
-          "title": "3 Software Stocks Riding Rising Demand For AI Compliance Tools",
-          "url": "https://finance.yahoo.com/technology/ai/articles/3-software-stocks-riding-rising-192012097.html",
-          "date": "2026-12-29",
-          "publisher": "Simply Wall St."
-        },
-        {
-          "title": "CrowdStrike Stock Has Soared 128% in 2026. Here’s Where It Could Be by the End of 2027",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/crowdstrike-stock-soared-128-2026-173319025.html",
-          "date": "2026-12-29",
-          "publisher": "24/7 Wall St."
-        },
-        {
-          "title": "Cloudflare's Speedup Is Real, The Price Is The Risk",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/cloudflares-speedup-real-price-risk-110021644.html",
-          "date": "2026-12-29",
-          "publisher": "Trefis"
-        }
-      ]
-    },
-    {
-      "ticker": "NTSK",
-      "nameKo": "넷스코프",
-      "nameEn": "NETSKOPE INC",
-      "ratePct": 5.56,
-      "price": 43.795,
-      "amountUsd": 109767306,
-      "industry": null,
-      "industryKo": null,
-      "story": {
-        "headline": "로젠블랫, 목표주가 38달러→48달러 상향",
-        "detail": "로젠블랫이 넷스코프 목표주가를 38달러에서 48달러로 올리고 매수 의견을 유지했다. 애널리스트 평균 의견은 비중확대, 평균 목표주가는 36달러로 제시됐다. 목표가 상향이 주가 상승 재료가 된 것으로 보인다. 다만 상향된 목표가도 한 증권사의 의견일 뿐이다.",
-        "quote": "Netskope (NTSK) has an average rating of overweight and mean price target of $36, according to analy",
-        "quoteFrom": 0,
-        "others": [],
-        "refs": [
-          0
-        ]
-      },
-      "news": [
-        {
-          "title": "Rosenblatt Adjusts Price Target on Netskope to $48 From $38, Maintains Buy Rating",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/rosenblatt-adjusts-price-target-netskope-130108936.html",
-          "date": "2026-12-30",
-          "publisher": "MT Newswires"
-        }
-      ]
-    },
-    {
-      "ticker": "SGLY",
-      "nameKo": "싱귤러리티 퓨처 테크놀로지",
-      "nameEn": "COMPOWER LTD",
-      "ratePct": 46.14,
-      "price": 9.0755,
-      "amountUsd": 47486456,
-      "industry": null,
-      "industryKo": null,
-      "story": {
-        "headline": "",
-        "detail": "기사로는 이유를 찾지 못했다",
-        "quote": "",
-        "quoteFrom": -1,
-        "others": [],
-        "refs": []
-      },
-      "news": [
-        {
-          "title": "Top Premarket Gainers",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/top-premarket-gainers-115030150.html",
-          "date": "2026-12-30",
-          "publisher": "MT Newswires"
-        }
-      ]
-    },
-    {
-      "ticker": "AKAN",
-      "nameKo": "어칸다",
-      "nameEn": "AKANDA CORP",
-      "ratePct": 31.25,
-      "price": 1.155,
-      "amountUsd": 44268443,
-      "industry": null,
-      "industryKo": null,
-      "story": {
-        "headline": "",
-        "detail": "기사로는 이유를 찾지 못했다",
-        "quote": "",
-        "quoteFrom": -1,
-        "others": [],
-        "refs": []
-      },
-      "news": [
-        {
-          "title": "Top Premarket Gainers",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/top-premarket-gainers-115030150.html",
-          "date": "2026-12-30",
-          "publisher": "MT Newswires"
-        }
-      ]
-    },
-    {
-      "ticker": "TENB",
-      "nameKo": "테너블 홀딩스",
-      "nameEn": "TENABLE HOLDINGS INC",
-      "ratePct": 6.76,
-      "price": 63.53,
-      "amountUsd": 43431776,
-      "industry": null,
-      "industryKo": null,
-      "story": {
-        "headline": "와이오밍 AI 공격 여파로 보안주 강세, 52주 신고가",
-        "detail": "AI 기반 공격이 와이오밍주 정부 시스템과 핵심 인프라의 취약성을 드러내며 사이버보안이 전면에 부상했고, 테너블은 이 소식에 노출된 종목으로 거론됐다. 주가는 52주 신고가에 올랐다. 다만 신고가 이후에도 상승이 이어질지는 불확실하다.",
-        "quote": "Cybersecurity just moved from background worry to front-page risk after AI-fueled attacks on Wyoming exposed how fragile government systems and critical infrastructure can be.",
-        "quoteFrom": 1,
-        "others": [],
-        "refs": [
-          1,
-          0
-        ]
-      },
-      "news": [
-        {
-          "title": "Tenable Holdings, Inc. (TENB) Hit a 52 Week High, Can the Run Continue?",
-          "url": "https://www.nasdaq.com/articles/tenable-holdings-inc-tenb-hit-52-week-high-can-run-continue",
-          "date": "2026-12-30",
           "publisher": "Zacks"
-        },
-        {
-          "title": "3 Cybersecurity Stocks To Watch After AI Attacks Exposed Critical Infrastructure Risks",
-          "url": "https://finance.yahoo.com/technology/ai/articles/3-cybersecurity-stocks-watch-ai-141033929.html",
-          "date": "2026-12-30",
-          "publisher": "Simply Wall St."
         }
       ]
     },
     {
-      "ticker": "SAIL",
-      "nameKo": "세일포인트",
-      "nameEn": "SAILPOINT INC",
-      "ratePct": 5.97,
-      "price": 29.9047,
-      "amountUsd": 31851167,
+      "ticker": "VIVK",
+      "nameKo": "비바코어",
+      "nameEn": "VIVAKOR INC",
+      "ratePct": 80.7,
+      "price": 1.0101,
+      "amountUsd": 58393077,
       "industry": null,
       "industryKo": null,
       "story": {
@@ -549,6 +239,286 @@ window.MOVERS_DATA = {
         "refs": []
       },
       "news": []
+    },
+    {
+      "ticker": "APVO",
+      "nameKo": "앱티보 테라퓨틱스",
+      "nameEn": "APTEVO THERAPEUTICS INC",
+      "ratePct": 143.66,
+      "price": 3.399,
+      "amountUsd": 47716698,
+      "industry": null,
+      "industryKo": null,
+      "story": {
+        "headline": "",
+        "detail": "기사로는 이유를 찾지 못했다",
+        "quote": "",
+        "quoteFrom": -1,
+        "others": [],
+        "refs": []
+      },
+      "news": []
+    },
+    {
+      "ticker": "TGB",
+      "nameKo": "트레코르 메탈스",
+      "nameEn": "TREKOR METALS LIMITED",
+      "ratePct": 25.65,
+      "price": 7.275,
+      "amountUsd": 41979871,
+      "industry": null,
+      "industryKo": null,
+      "story": {
+        "headline": "",
+        "detail": "기사로는 이유를 찾지 못했다",
+        "quote": "",
+        "quoteFrom": -1,
+        "others": [],
+        "refs": []
+      },
+      "news": []
+    },
+    {
+      "ticker": "CDE",
+      "nameKo": "쾨르 마이닝",
+      "nameEn": "COEUR MINING INC",
+      "ratePct": 5.94,
+      "price": 11.865,
+      "amountUsd": 32786068,
+      "industry": null,
+      "industryKo": null,
+      "story": {
+        "headline": "",
+        "detail": "기사로는 이유를 찾지 못했다",
+        "quote": "",
+        "quoteFrom": -1,
+        "others": [
+          {
+            "n": 0,
+            "line": "연말 비중 조정 영향으로 이틀 연속 하락해 11.63달러에 마감했고 생산 전망이 약했다는 내용."
+          }
+        ],
+        "refs": []
+      },
+      "news": [
+        {
+          "title": "Why Coeur Mining (CDE) Just Lost Its Shine Ahead of 2027",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/why-coeur-mining-cde-just-024134131.html",
+          "date": "2026-12-30",
+          "publisher": "Insider Monkey"
+        },
+        {
+          "title": "4 unfairly beaten-down stocks that could rebound in 2027",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/4-unfairly-beaten-down-stocks-130912361.html",
+          "date": "2026-12-29",
+          "publisher": "Investing.com"
+        }
+      ]
+    },
+    {
+      "ticker": "PAAS",
+      "nameKo": "팬 아메리칸 실버",
+      "nameEn": "PAN AMERICAN SILVER CORP",
+      "ratePct": 5.43,
+      "price": 33.61,
+      "amountUsd": 32554142,
+      "industry": null,
+      "industryKo": null,
+      "story": {
+        "headline": "",
+        "detail": "기사로는 이유를 찾지 못했다",
+        "quote": "",
+        "quoteFrom": -1,
+        "others": [],
+        "refs": []
+      },
+      "news": [
+        {
+          "title": "Pan American Silver (PAAS) Declines More Than Market: Some Information for Investors",
+          "url": "https://www.nasdaq.com/articles/pan-american-silver-paas-declines-more-market-some-information-investors",
+          "date": "2026-12-29",
+          "publisher": "Zacks"
+        }
+      ]
+    },
+    {
+      "ticker": "HBM",
+      "nameKo": "허드베이 미네랄스",
+      "nameEn": "HUDBAY MINERALS INC",
+      "ratePct": 12.61,
+      "price": 20.36,
+      "amountUsd": 29124736,
+      "industry": null,
+      "industryKo": null,
+      "story": {
+        "headline": "",
+        "detail": "기사로는 이유를 찾지 못했다",
+        "quote": "",
+        "quoteFrom": -1,
+        "others": [],
+        "refs": []
+      },
+      "news": [
+        {
+          "title": "Why HudBay Minerals (HBM) Dipped More Than Broader Market Today",
+          "url": "https://www.nasdaq.com/articles/why-hudbay-minerals-hbm-dipped-more-broader-market-today-0",
+          "date": "2026-12-29",
+          "publisher": "Zacks"
+        },
+        {
+          "title": "Can NEXA Maintain Its Zinc Production Momentum in Upcoming Quarters?",
+          "url": "https://finance.yahoo.com/markets/commodities/articles/nexa-maintain-zinc-production-momentum-134200733.html",
+          "date": "2026-12-29",
+          "publisher": "Zacks"
+        },
+        {
+          "title": "Sell Micron Above $850: Lock In Part of the Run If You Need Income, Otherwise Hold for the Next Cycle",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/sell-micron-above-850-lock-124130882.html",
+          "date": "2026-12-29",
+          "publisher": "24/7 Wall St."
+        }
+      ]
+    },
+    {
+      "ticker": "NAMI",
+      "nameKo": "진신 테크놀로지 홀딩(ADR)",
+      "nameEn": "JINXIN TECHNOLOGY HOLDING COMPANY SPONSORED ADS",
+      "ratePct": 66.47,
+      "price": 0.7719,
+      "amountUsd": 28491392,
+      "industry": null,
+      "industryKo": null,
+      "story": {
+        "headline": "AI 출판 플랫폼 사업 성과 공개",
+        "detail": "진신 테크놀로지가 2026년 9월 출시한 AI 출판 플랫폼 '후이쉐 AI 클라우드'가 3개월 만에 계약 고객 100곳 이상, AI 서비스 적용 도서 5,000권 이상을 확보했다고 밝혔다. 회사는 2027년에 수천만 위안의 추가 매출을 목표로 한다. 이 소식이 주가 급등의 원인이라고 기사가 직접 설명하지는 않는다. 직접 설명한 기사는 없다.",
+        "quote": "Launched in September 2026, the platform has secured more than 100 contracted clients within three months, including multiple leading publishing houses and top-tier content institutions, with over 5,000 books enabled with AI services.",
+        "quoteFrom": 0,
+        "others": [
+          {
+            "n": 1,
+            "line": "2027년 1월 28일 임시 주주총회 개최 공지."
+          }
+        ],
+        "refs": [
+          0
+        ]
+      },
+      "news": [
+        {
+          "title": "Jinxin Technology (NASDAQ: NAMI) Huixue AI Cloud: 100+ Clients, 5,000+ Books in 3 Months; Replicable AI Platform Sparks Global Ed's Second Growth Curve, Targeting 2027 Tens of Millions RMB Incremental Revenue",
+          "url": "https://finance.yahoo.com/technology/ai/articles/jinxin-technology-nasdaq-nami-huixue-133000594.html",
+          "date": "2026-12-29",
+          "publisher": "PR Newswire"
+        },
+        {
+          "title": "Jinxin Technology Holding Company to Hold Extraordinary General Meeting on January 28, 2027",
+          "url": "https://finance.yahoo.com/technology/articles/jinxin-technology-holding-company-hold-140000760.html",
+          "date": "2026-12-28",
+          "publisher": "PR Newswire"
+        }
+      ]
+    },
+    {
+      "ticker": "COPR",
+      "nameKo": "아이다호 코퍼",
+      "nameEn": "IDAHO COPPER CORP",
+      "ratePct": 62.76,
+      "price": 0.9961,
+      "amountUsd": 28356629,
+      "industry": null,
+      "industryKo": null,
+      "story": {
+        "headline": "",
+        "detail": "기사로는 이유를 찾지 못했다",
+        "quote": "",
+        "quoteFrom": -1,
+        "others": [],
+        "refs": []
+      },
+      "news": []
+    },
+    {
+      "ticker": "AG",
+      "nameKo": "퍼스트 머제스틱 실버",
+      "nameEn": "FIRST MAJESTIC SILVER CORP",
+      "ratePct": 5.02,
+      "price": 11.195,
+      "amountUsd": 25976800,
+      "industry": null,
+      "industryKo": null,
+      "story": {
+        "headline": "",
+        "detail": "기사로는 이유를 찾지 못했다",
+        "quote": "",
+        "quoteFrom": -1,
+        "others": [
+          {
+            "n": 0,
+            "line": "퍼스트 머제스틱이 12월 16일 인데버 실버 인수에 합의했다는 내용."
+          }
+        ],
+        "refs": []
+      },
+      "news": [
+        {
+          "title": "Endeavour Silver Is Down 47% From Its January High. What Will It Take to Get Back to $15?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/endeavour-silver-down-47-january-163857676.html",
+          "date": "2026-12-30",
+          "publisher": "TIKR"
+        },
+        {
+          "title": "Hecla Stock Fell With Silver. Will Its Cash Follow?",
+          "url": "https://finance.yahoo.com/markets/commodities/articles/hecla-stock-fell-silver-cash-124517980.html",
+          "date": "2026-12-29",
+          "publisher": "Trefis"
+        }
+      ]
+    },
+    {
+      "ticker": "TECK",
+      "nameKo": "텍 리소시스",
+      "nameEn": "TECK RESOURCES LIMITED",
+      "ratePct": 5.05,
+      "price": 50.77,
+      "amountUsd": 21590298,
+      "industry": "Other Industrial Metals & Mining",
+      "industryKo": "기타 산업금속·광업",
+      "story": {
+        "headline": "미국 정제 구리 관세 발표로 구리 가격 급등",
+        "detail": "백악관이 정제 구리에 2027년 1월 1일부터 15% 관세를 매기고 2028년 1월부터 30%로 올린다고 발표했다. 미국 구리 선물은 11.32% 올라 파운드당 6.097달러가 됐고, 텍 리소시스는 시간외 거래에서 5.8% 올랐다. 구리 판매가 상승 기대가 반영됐다. 다만 관세는 협상으로 예외가 생길 수 있고 미국 내 생산 확대에는 오랜 시간이 걸린다.",
+        "quote": "U.S.-listed copper miners jumped in extended trading, with Freeport-McMoRan up 13.1% and Teck Resources gaining 5.8%.",
+        "quoteFrom": 1,
+        "others": [],
+        "refs": [
+          1
+        ]
+      },
+      "news": [
+        {
+          "title": "Snowline Gold Strengthens Mangement Team with Appointment of VP Business Development and Investor Relations",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/snowline-gold-strengthens-mangement-team-110000734.html",
+          "date": "2026-12-31",
+          "publisher": "GlobeNewswire"
+        },
+        {
+          "title": "Copper prices surge as Trump puts 15% tariff on refined product",
+          "url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
+          "date": "2026-12-31",
+          "publisher": "CNBC"
+        },
+        {
+          "title": "Can NEXA Maintain Its Zinc Production Momentum in Upcoming Quarters?",
+          "url": "https://finance.yahoo.com/markets/commodities/articles/nexa-maintain-zinc-production-momentum-134200733.html",
+          "date": "2026-12-29",
+          "publisher": "Zacks"
+        },
+        {
+          "title": "A $4.8 Billion Fund Bought These 3 Stocks Last Quarter",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/4-8-billion-fund-bought-104103408.html",
+          "date": "2026-12-29",
+          "publisher": "TIKR"
+        }
+      ]
     }
   ]
 };
