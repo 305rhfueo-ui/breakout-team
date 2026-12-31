@@ -1,5 +1,5 @@
 window.HOLDINGS_DATA = {
-  "updated": "2026-12-31T13:00:09.212Z",
+  "updated": "2026-12-31T22:10:10.975Z",
   "source": "trades.json",
   "sourceUrl": "https://305rhfueo-ui.github.io/trading-journal/",
   "holdings": [
@@ -7,6 +7,51 @@ window.HOLDINGS_DATA = {
       "ticker": "PLTR",
       "side": "long",
       "items": [
+        {
+          "type": "news",
+          "title": "Palantir Stock at a Record High: Strong Business, Steep Price",
+          "url": "https://www.nasdaq.com/articles/palantir-stock-record-high-strong-business-steep-price",
+          "date": "2026-12-31",
+          "publisher": "The Motley Fool",
+          "ko": "팔란티어 Maven 연환산 매출이 10억 달러를 넘었다",
+          "tone": "good",
+          "isNew": true,
+          "headline": "팔란티어 Maven 연환산 매출이 10억 달러를 넘었다",
+          "easy": "윌리엄 블레어의 애널리스트가 팔란티어의 Maven 연환산 매출이 10억 달러를 넘었고 내년에는 20억 달러에 이를 가능성이 크다고 봤다. 제목은 주가가 사상 최고가이며 사업은 강하지만 가격이 비싸다고 한다. 본문은 못 읽어 자세한 근거는 기사에 안 나왔다.",
+          "whyMatters": "보유 종목의 주요 사업이 빠르게 커진다는 전망이라 실적 면에서는 우호적이다. 다만 제목이 가격 부담도 언급해, 높아진 주가가 부담일 수 있다.",
+          "quote": null,
+          "read": false
+        },
+        {
+          "type": "news",
+          "title": "Palantir Stock Just Hit a Record High. Here's the Big Software Stock I Think Has an Easier 2027 Ahead.",
+          "url": "https://www.nasdaq.com/articles/palantir-stock-just-hit-record-high-heres-big-software-stock-i-think-has-easier-2027-ahead",
+          "date": "2026-12-31",
+          "publisher": "The Motley Fool",
+          "ko": "팔란티어, 올해 매출 약 91% 성장 궤도에 올랐다",
+          "tone": "good",
+          "isNew": true,
+          "headline": "팔란티어, 올해 매출 약 91% 성장 궤도에 올랐다",
+          "easy": "요약에 따르면 팔란티어는 올해 매출이 약 91% 늘어날 전망이다. 경영진의 당초 전망치는 61% 성장이었다. 주가도 사상 최고가를 기록했다고 한다. 제목에는 다른 대형 소프트웨어 주식이 2027년에 더 수월할 것이라는 필자 의견도 있지만, 본문은 못 읽어 자세한 내용은 기사에 안 나왔다.",
+          "whyMatters": "성장이 회사 초기 전망을 크게 웃돈다는 점은 보유자에게 유리한 소식이다. 다만 기사 제목은 다른 종목을 더 낫게 보는 의견이어서 팔란티어 전망은 엇갈릴 수 있다.",
+          "quote": null,
+          "read": false
+        },
+        {
+          "type": "news",
+          "title": "Is It Worth Investing in Palantir Technologies (PLTR) Based on Wall Street's Bullish Views?",
+          "url": "https://www.nasdaq.com/articles/it-worth-investing-palantir-technologies-pltr-based-wall-streets-bullish-views",
+          "date": "2026-12-31",
+          "publisher": "Zacks",
+          "ko": "월가 평균 추천은 팔란티어 투자에 우호적이다",
+          "tone": "neutral",
+          "isNew": true,
+          "headline": "월가 평균 추천은 팔란티어 투자에 우호적이다",
+          "easy": "요약에 따르면 증권사 평균 추천(ABR)은 팔란티어 투자를 권하는 쪽이다. 하지만 애널리스트 추천은 지나치게 낙관적인 경향이 있어 이 지표의 효과는 논란이 있다고 한다. 본문은 못 읽어 구체적인 수치는 기사에 안 나왔다.",
+          "whyMatters": "월가 시각이 긍정적이라는 참고 자료는 되지만 낙관 편향이 있어 단독 근거로 삼기는 어렵다.",
+          "quote": null,
+          "read": false
+        },
         {
           "type": "news",
           "title": "What Do Palantir's Contract Liabilities Reveal About Future Growth?",
@@ -51,21 +96,6 @@ window.HOLDINGS_DATA = {
           "whyMatters": "주가가 올라야 이익인 보유자에게 시총 급등은 반가운 일입니다. 다만 매출 대비 평가가 매우 높다는 점은 기대가 이미 크게 반영돼 있다는 뜻일 수 있습니다.",
           "quote": null,
           "read": false
-        },
-        {
-          "type": "news",
-          "title": "Palantir Stock Is Up About Twelvefold in 3 Years. Here's What I Think It Will Be Worth in 3 More.",
-          "url": "https://www.nasdaq.com/articles/palantir-stock-about-twelvefold-3-years-heres-what-i-think-it-will-be-worth-3-more",
-          "date": "2026-12-29",
-          "publisher": "The Motley Fool",
-          "ko": null,
-          "tone": null,
-          "isNew": false,
-          "headline": null,
-          "easy": null,
-          "whyMatters": null,
-          "quote": null,
-          "read": false
         }
       ]
     },
@@ -85,21 +115,6 @@ window.HOLDINGS_DATA = {
           "headline": "탈렌 원전 전력 판매 가속이 현금흐름에 도움 될지 짚었다",
           "easy": "제목과 요약만 확인된 기사다. 탈렌의 원전 자산이 AI 때문에 늘어나는 전력 수요에 노출돼 있고, 변동성 큰 도매 전력시장 의존을 줄여 준다는 내용이다. AWS에 원전 전력을 더 빨리 파는 것이 잉여현금흐름(FCF)에 어떤 영향을 줄지가 주제다. 구체적 수치는 기사에 안 나왔다.",
           "whyMatters": "보유 중이라면 장기 계약으로 수익이 안정되는 쪽이어서 우호적인 소재다. 다만 실제 FCF 영향은 이 요약만으로는 알 수 없다.",
-          "quote": null,
-          "read": false
-        },
-        {
-          "type": "news",
-          "title": "Talen: 3 Key Takeaways for Long-Term Investors",
-          "url": "https://www.nasdaq.com/articles/talen-3-key-takeaways-long-term-investors",
-          "date": "2026-12-17",
-          "publisher": "The Motley Fool",
-          "ko": "탈렌은 2029년 주당 조정 FCF 56~60달러를 예상한다",
-          "tone": "good",
-          "isNew": false,
-          "headline": "탈렌은 2029년 주당 조정 FCF 56~60달러를 예상한다",
-          "easy": "제목과 요약만 확인된 기사다. 장기 투자자를 위한 핵심 3가지를 다루며, 탈렌이 2029년 조정 잉여현금흐름을 주당 56~60달러로 예상한다고 한다. 나머지 두 가지 요점은 기사에 안 나왔다.",
-          "whyMatters": "보유자에게는 회사가 장기 현금창출력을 높게 제시했다는 뜻이다. 다만 이는 회사의 전망치이고 보장된 수치는 아니다.",
           "quote": null,
           "read": false
         }
