@@ -1,5 +1,5 @@
 window.HOLDINGS_DATA = {
-  "updated": "2026-12-30T22:10:07.874Z",
+  "updated": "2026-12-31T13:00:09.212Z",
   "source": "trades.json",
   "sourceUrl": "https://305rhfueo-ui.github.io/trading-journal/",
   "holdings": [
@@ -15,7 +15,7 @@ window.HOLDINGS_DATA = {
           "publisher": "Zacks",
           "ko": "팔란티어 계약부채가 늘며 성장 신호를 주는지 분석했다",
           "tone": "neutral",
-          "isNew": true,
+          "isNew": false,
           "headline": "팔란티어 계약부채가 늘며 성장 신호를 주는지 분석했다",
           "easy": "기사 제목과 요약에 따르면 팔란티어의 계약부채(고객에게 미리 받은 대금 등)가 늘고 있다. 한편 기초 잔액에서 나오는 매출이 전체 매출에서 차지하는 비중은 작아졌다. 이것이 향후 성장에 무엇을 뜻하는지는 본문을 읽지 못해 기사에 안 나왔다고 밖에 말할 수 없다.",
           "whyMatters": "계약부채 증가는 보통 앞으로 인식할 매출의 단서로 보지만, 이 기사의 결론은 확인하지 못했다. 보유자는 이후 실적 발표에서 관련 수치를 확인해 볼 만하다.",
@@ -30,7 +30,7 @@ window.HOLDINGS_DATA = {
           "publisher": "The Motley Fool",
           "ko": "팔란티어의 2027년 말 주가를 예측하는 기사가 나왔다",
           "tone": "neutral",
-          "isNew": true,
+          "isNew": false,
           "headline": "팔란티어의 2027년 말 주가를 예측하는 기사가 나왔다",
           "easy": "기사 제목과 요약에 따르면 팔란티어는 미국 상업 부문 호조에 힘입어 빠르게 성장하고 있다. 이를 바탕으로 2027년 말 주가를 예측하는 내용이다. 구체적인 예측 가격과 근거는 본문을 읽지 못해 기사에 안 나왔다.",
           "whyMatters": "개인 매체의 장기 주가 예측은 가정에 따라 달라지는 의견이다. 보유자는 이를 확정된 전망이 아니라 참고 의견으로 보면 된다.",
@@ -64,36 +64,6 @@ window.HOLDINGS_DATA = {
           "headline": null,
           "easy": null,
           "whyMatters": null,
-          "quote": null,
-          "read": false
-        },
-        {
-          "type": "news",
-          "title": "Is Trending Stock Palantir Technologies Inc. (PLTR) a Buy Now?",
-          "url": "https://www.nasdaq.com/articles/trending-stock-palantir-technologies-inc-pltr-buy-now",
-          "date": "2026-12-28",
-          "publisher": "Zacks",
-          "ko": "팔란티어가 Zacks 이용자들이 많이 본 종목에 올랐다",
-          "tone": "neutral",
-          "isNew": false,
-          "headline": "팔란티어가 Zacks 이용자들이 많이 본 종목에 올랐다",
-          "easy": "Zacks.com 이용자들이 최근 가장 많이 본 종목 중 하나로 팔란티어(PLTR)가 꼽혔다. 제공된 내용은 제목과 요약뿐이라 매수 의견의 근거나 전망 내용은 기사에 안 나왔다.",
-          "whyMatters": "관심이 높다는 사실만 확인될 뿐, 주가 방향에 대한 구체적 근거는 확인되지 않아 보유 포지션에 미치는 영향은 중립적이다.",
-          "quote": null,
-          "read": false
-        },
-        {
-          "type": "news",
-          "title": "Prediction: Palo Alto Networks Will Be Worth More Than Palantir by the End of 2027",
-          "url": "https://www.nasdaq.com/articles/prediction-palo-alto-networks-will-be-worth-more-palantir-end-2027",
-          "date": "2026-12-27",
-          "publisher": "The Motley Fool",
-          "ko": "팔로알토가 올해 급등해 팔란티어와 시총 격차를 좁혔다",
-          "tone": "neutral",
-          "isNew": false,
-          "headline": "팔로알토가 올해 급등해 팔란티어와 시총 격차를 좁혔다",
-          "easy": "제목과 요약만 확인했다. 팔로알토 네트웍스가 2026년에 173% 올라 팔란티어와의 시가총액 격차가 약 890억 달러로 줄었다고 한다. 제목은 2027년 말이면 팔로알토가 팔란티어보다 커질 것이라는 예측이다. 근거와 전제는 기사에 안 나왔다.",
-          "whyMatters": "팔란티어 보유자에게는 직접적인 실적 소식이 아니라 경쟁 기업과의 시총 비교 전망이다. 이 예측이 팔란티어 주가에 어떤 영향을 줄지는 기사에 안 나왔다.",
           "quote": null,
           "read": false
         }
