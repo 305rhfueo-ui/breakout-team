@@ -1,5 +1,5 @@
 window.PAPER_DATA = {
-  "generated": "2026-12-31T15:55:25.346Z",
+  "generated": "2026-12-31T16:05:24.569Z",
   "rulesVersion": "0.3",
   "slipPct": 0.2,
   "minSample": 30,
@@ -7,10 +7,10 @@ window.PAPER_DATA = {
   "maxPositionPct": 20,
   "observing": true,
   "stats": {
-    "n": 2,
+    "n": 3,
     "winPct": 0,
     "avgR": -1.04,
-    "totalR": -2.1,
+    "totalR": -3.1,
     "avgWinR": null,
     "avgLossR": -1.04,
     "profitFactor": 0,
@@ -18,66 +18,66 @@ window.PAPER_DATA = {
     "sameDayStopPct": 0,
     "equityPct": -1.32,
     "mdd": 1.3,
-    "open": 1,
-    "openPct": -0.43,
-    "totalPct": -1.47
+    "open": 0,
+    "openPct": 0,
+    "totalPct": -1.56
   },
   "byGrade": {
     "A": {
-      "n": 2,
+      "n": 3,
       "winPct": 0,
       "avgR": -1.04,
-      "totalR": -2.1,
+      "totalR": -3.1,
       "avgWinR": null,
       "avgLossR": -1.04,
       "profitFactor": 0,
       "avgDays": 0,
       "sameDayStopPct": 0,
-      "equityPct": -1.04
+      "equityPct": -1.56
     }
   },
   "byRegime": {
     "green": {
-      "n": 2,
+      "n": 3,
       "winPct": 0,
       "avgR": -1.04,
-      "totalR": -2.1,
+      "totalR": -3.1,
       "avgWinR": null,
       "avgLossR": -1.04,
       "profitFactor": 0,
       "avgDays": 0,
       "sameDayStopPct": 0,
-      "equityPct": -1.04
+      "equityPct": -1.56
     }
   },
   "byWhy": {
     "손절": {
-      "n": 2,
+      "n": 3,
       "winPct": 0,
       "avgR": -1.04,
-      "totalR": -2.1,
+      "totalR": -3.1,
       "avgWinR": null,
       "avgLossR": -1.04,
       "profitFactor": 0,
       "avgDays": 0,
       "sameDayStopPct": 0,
-      "equityPct": -1.04
+      "equityPct": -1.56
     }
   },
   "books": {
     "trail20": {
       "ko": "20일선 트레일",
-      "n": 2,
+      "n": 3,
       "winPct": 0,
       "avgR": -1.04,
-      "totalR": -2.1,
+      "totalR": -3.1,
       "avgWinR": null,
       "avgLossR": -1.04,
       "profitFactor": 0,
       "avgDays": 0,
       "sameDayStopPct": 0,
-      "equityPct": -1.04,
-      "open": 1
+      "equityPct": -1.56,
+      "open": 0
     },
     "nextOpen": {
       "ko": "다음 날 시가 진입",
@@ -376,31 +376,31 @@ window.PAPER_DATA = {
       "pct": -1.32
     }
   ],
-  "positions": [
+  "positions": [],
+  "trades": [
     {
       "ticker": "OKTA",
-      "book": "main",
       "grade": "A",
+      "regime": "green",
+      "ruleVersion": "0.3",
       "entryDate": "2026-12-30",
       "entryAt": "0940",
-      "entry": 261.81,
-      "stop": 248,
-      "last": 249.85,
-      "R": -0.87,
-      "left": 1,
+      "exitDate": "2026-12-31",
+      "exitAt": "1100",
       "days": 0,
-      "weightPct": 9.5,
-      "partial": false,
+      "entry": 261.81,
       "stop0": 248,
+      "exit": 247.5,
       "riskPerSharePct": 5.27,
-      "pct": -0.43,
+      "weightPct": 9.5,
+      "R": -1.04,
+      "pct": -0.52,
       "mfeR": 0.16,
-      "maeR": -0.94,
-      "regime": "green",
+      "maeR": -1.03,
+      "why": "손절",
+      "partial": false,
       "entered": "피벗 244.99 위에서 장중 고가 돌파 · 거래량 페이스 2.19× · 10일선 이격 2.44 ADR · 손절 기준 당일 저가 · 베이스 3.6주"
-    }
-  ],
-  "trades": [
+    },
     {
       "ticker": "ALAB",
       "grade": "A",
@@ -449,6 +449,18 @@ window.PAPER_DATA = {
     }
   ],
   "fills": [
+    {
+      "date": "2026-12-31",
+      "at": "1100",
+      "side": "sell",
+      "ticker": "OKTA",
+      "grade": "A",
+      "px": 247.5,
+      "weightPct": 9.5,
+      "frac": 1,
+      "R": -1.04,
+      "why": "손절"
+    },
     {
       "date": "2026-12-30",
       "at": "0940",
@@ -511,9 +523,9 @@ window.PAPER_DATA = {
     }
   ],
   "health": {
-    "at": "2026-12-31T15:55:20.074Z",
-    "atKst": "2027-01-01 00:55 KST",
-    "atEt": "2026-12-31 1055",
+    "at": "2026-12-31T16:05:20.067Z",
+    "atKst": "2027-01-01 01:05 KST",
+    "atEt": "2026-12-31 1105",
     "phase": "open",
     "source": "kis",
     "status": "정상",

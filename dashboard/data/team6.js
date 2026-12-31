@@ -2272,77 +2272,76 @@ window.TEAM6_DATA = {
   "triggers": [
     {
       "ticker": "ATEX",
-      "at": "1050",
+      "at": "1100",
       "fired": false,
       "grade": "C",
-      "ko": "대기 — 기준선 115.99 미돌파 (종가 103.86) (1050 ET 기준)",
+      "ko": "대기 — 기준선 115.99 미돌파 (종가 104.13) (1100 ET 기준)",
       "pace": 0.31,
       "level": 115.99
     },
     {
       "ticker": "FRHC",
-      "at": "1050",
+      "at": "1100",
       "fired": false,
       "grade": "B",
-      "ko": "대기 — 기준선 200.35 미돌파 (종가 183.44) (1050 ET 기준)",
-      "pace": 0.11,
+      "ko": "대기 — 기준선 200.35 미돌파 (종가 186.42) (1100 ET 기준)",
+      "pace": 0.45,
       "level": 200.35
     },
     {
       "ticker": "LSCC",
-      "at": "1050",
+      "at": "1100",
       "fired": false,
       "grade": "B",
-      "ko": "대기 — 기준선 190.79 미돌파 (종가 175.23) (1050 ET 기준)",
-      "pace": 1,
+      "ko": "대기 — 기준선 190.79 미돌파 (종가 174.72) (1100 ET 기준)",
+      "pace": 0.92,
       "level": 190.79
     },
     {
       "ticker": "MRNA",
-      "at": "1050",
+      "at": "1100",
       "fired": false,
       "grade": "B",
-      "ko": "대기 — 기준선 282.5 미돌파 (종가 255.71) (1050 ET 기준)",
+      "ko": "대기 — 기준선 282.5 미돌파 (종가 255.07) (1100 ET 기준)",
       "pace": 0.33,
       "level": 282.5
     },
     {
       "ticker": "ORKA",
-      "at": "1050",
+      "at": "1100",
       "fired": false,
       "grade": "B",
-      "ko": "대기 — 기준선 124.44 미돌파 (종가 112.17) (1050 ET 기준)",
-      "pace": 0.44,
+      "ko": "대기 — 기준선 124.44 미돌파 (종가 112.24) (1100 ET 기준)",
+      "pace": 0.46,
       "level": 124.44
     },
     {
       "ticker": "TXG",
-      "at": "1050",
+      "at": "1100",
       "fired": false,
       "grade": "B",
-      "ko": "대기 — 기준선 77.66 미돌파 (종가 71.08) (1050 ET 기준)",
-      "pace": 0.4,
+      "ko": "대기 — 기준선 77.66 미돌파 (종가 70.41) (1100 ET 기준)",
+      "pace": 0.51,
       "level": 77.66
     }
   ],
-  "positions": [
+  "positions": [],
+  "trades": [
     {
       "ticker": "OKTA",
-      "book": "main",
       "grade": "A",
       "entryDate": "2026-12-30",
       "entryAt": "0940",
-      "entry": 261.81,
-      "stop": 248,
-      "last": 249.85,
-      "R": -0.87,
-      "left": 1,
+      "exitDate": "2026-12-31",
       "days": 0,
-      "weightPct": 9.5,
-      "partial": false
-    }
-  ],
-  "trades": [
+      "entry": 261.81,
+      "stop0": 248,
+      "exit": 247.5,
+      "R": -1.04,
+      "pct": -0.52,
+      "why": "손절",
+      "ruleVersion": "0.3"
+    },
     {
       "ticker": "ALAB",
       "grade": "A",
@@ -2375,10 +2374,10 @@ window.TEAM6_DATA = {
     }
   ],
   "stats": {
-    "n": 2,
+    "n": 3,
     "winPct": 0,
     "avgR": -1.04,
-    "totalR": -2.1,
+    "totalR": -3.1,
     "avgWinR": null,
     "avgLossR": -1.04,
     "profitFactor": 0,
@@ -2388,30 +2387,30 @@ window.TEAM6_DATA = {
     "mdd": 1.3,
     "byGrade": {
       "A": {
-        "n": 2,
+        "n": 3,
         "winPct": 0,
         "avgR": -1.04,
-        "totalR": -2.1,
+        "totalR": -3.1,
         "avgWinR": null,
         "avgLossR": -1.04,
         "profitFactor": 0,
         "avgDays": 0,
         "sameDayStopPct": 0,
-        "equityPct": -1.04
+        "equityPct": -1.56
       }
     },
     "books": {
       "trail20": {
-        "n": 2,
+        "n": 3,
         "winPct": 0,
         "avgR": -1.04,
-        "totalR": -2.1,
+        "totalR": -3.1,
         "avgWinR": null,
         "avgLossR": -1.04,
         "profitFactor": 0,
         "avgDays": 0,
         "sameDayStopPct": 0,
-        "equityPct": -1.04
+        "equityPct": -1.56
       },
       "nextOpen": {
         "n": 5,
@@ -2451,13 +2450,13 @@ window.TEAM6_DATA = {
       }
     },
     "slipPct": 0.2,
-    "open": 1,
-    "totalPct": -1.47
+    "open": 0,
+    "totalPct": -1.56
   },
   "health": {
-    "at": "2026-12-31T15:55:20.074Z",
-    "atKst": "2027-01-01 00:55 KST",
-    "atEt": "2026-12-31 1055",
+    "at": "2026-12-31T16:05:20.067Z",
+    "atKst": "2027-01-01 01:05 KST",
+    "atEt": "2026-12-31 1105",
     "phase": "open",
     "source": "kis",
     "status": "정상",

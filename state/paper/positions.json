@@ -1,144 +1,6 @@
 {
   "positions": [
     {
-      "id": "OKTA-2026-12-30-main",
-      "book": "main",
-      "ticker": "OKTA",
-      "grade": "A",
-      "ruleVersion": "0.3",
-      "entryDate": "2026-12-30",
-      "entryAt": "0940",
-      "entry": 261.81,
-      "stop": 248,
-      "stop0": 248,
-      "risk": 13.81,
-      "riskPerSharePct": 5.27,
-      "weightPct": 9.5,
-      "left": 1,
-      "realR": 0,
-      "realPct": 0,
-      "partial": false,
-      "days": 0,
-      "mfe": 0.15857349746560628,
-      "mae": -0.9374800868935546,
-      "last": 249.85,
-      "lastDate": "2026-12-31",
-      "regime": "green",
-      "fills": [
-        {
-          "date": "2026-12-30",
-          "at": "0940",
-          "side": "buy",
-          "frac": 1,
-          "px": 261.81,
-          "why": "진입"
-        }
-      ],
-      "ctx": {
-        "orh": 5,
-        "pace": 2.19,
-        "ext": 2.44,
-        "levelIs": "hod",
-        "stopIs": "lod",
-        "at": "0935",
-        "pivot": 244.99,
-        "sector": "Technology",
-        "industry": "Software - Infrastructure",
-        "baseWeeks": 3.6,
-        "depthPct": 22.4,
-        "priorMovePct": 49.2,
-        "catalyst": null,
-        "flow": null,
-        "regime": "green",
-        "source": "kis",
-        "metrics": {
-          "baseBars": 18,
-          "baseWeeks": 3.6,
-          "depthPct": 22.4,
-          "priorMovePct": 49.2,
-          "higherLows": 1,
-          "contraction": 0.53,
-          "closeRange10Adr": 2.3,
-          "surf10": 1.22,
-          "surf20": 1.65,
-          "slope20": 3.11,
-          "baseLow": 190,
-          "lastSwingLow": 191.36
-        },
-        "score": 69
-      },
-      "lastBarT": 1798732200000
-    },
-    {
-      "id": "OKTA-2026-12-30-trail20",
-      "book": "trail20",
-      "ticker": "OKTA",
-      "grade": "A",
-      "ruleVersion": "0.3",
-      "entryDate": "2026-12-30",
-      "entryAt": "0940",
-      "entry": 261.81,
-      "stop": 248,
-      "stop0": 248,
-      "risk": 13.81,
-      "riskPerSharePct": 5.27,
-      "weightPct": 9.5,
-      "left": 1,
-      "realR": 0,
-      "realPct": 0,
-      "partial": false,
-      "days": 0,
-      "mfe": 0.15857349746560628,
-      "mae": -0.9374800868935546,
-      "last": 249.85,
-      "lastDate": "2026-12-31",
-      "regime": "green",
-      "fills": [
-        {
-          "date": "2026-12-30",
-          "at": "0940",
-          "side": "buy",
-          "frac": 1,
-          "px": 261.81,
-          "why": "진입"
-        }
-      ],
-      "ctx": {
-        "orh": 5,
-        "pace": 2.19,
-        "ext": 2.44,
-        "levelIs": "hod",
-        "stopIs": "lod",
-        "at": "0935",
-        "pivot": 244.99,
-        "sector": "Technology",
-        "industry": "Software - Infrastructure",
-        "baseWeeks": 3.6,
-        "depthPct": 22.4,
-        "priorMovePct": 49.2,
-        "catalyst": null,
-        "flow": null,
-        "regime": "green",
-        "source": "kis",
-        "metrics": {
-          "baseBars": 18,
-          "baseWeeks": 3.6,
-          "depthPct": 22.4,
-          "priorMovePct": 49.2,
-          "higherLows": 1,
-          "contraction": 0.53,
-          "closeRange10Adr": 2.3,
-          "surf10": 1.22,
-          "surf20": 1.65,
-          "slope20": 3.11,
-          "baseLow": 190,
-          "lastSwingLow": 191.36
-        },
-        "score": 69
-      },
-      "lastBarT": 1798732200000
-    },
-    {
       "id": "OKTA-2026-12-31-nextOpen",
       "book": "nextOpen",
       "ticker": "OKTA",
@@ -158,8 +20,8 @@
       "partial": false,
       "days": 0,
       "mfe": 0.4936973970054461,
-      "mae": -0.6746972278953597,
-      "last": 249.85,
+      "mae": -0.8442496064938287,
+      "last": 247.86,
       "lastDate": "2026-12-31",
       "regime": "green",
       "fills": [
@@ -205,7 +67,7 @@
         },
         "score": 69
       },
-      "lastBarT": 1798732200000
+      "lastBarT": 1798732800000
     }
   ]
 }
