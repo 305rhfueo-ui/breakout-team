@@ -1,7 +1,7 @@
 {
   "rate": {
     "current": 4.25,
-    "asOf": "2026-12-30",
+    "asOf": "2026-12-31",
     "last": {
       "date": "2026-12-10",
       "from": 4,
@@ -32,10 +32,10 @@
     "value": -0.03
   },
   "curve": {
-    "date": "2026-12-30",
-    "value": 0.6
+    "date": "2026-12-31",
+    "value": 0.75
   },
-  "checkedOn": "2026-12-31",
+  "checkedOn": "2027-01-01",
   "sep": {
     "date": "2026-12-09",
     "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm",
