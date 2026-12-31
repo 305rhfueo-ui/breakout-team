@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-31",
+  "ticks": 17,
+  "items": {
+    "LSCC": {
+      "ticker": "LSCC",
+      "at": "1050",
+      "fired": false,
+      "grade": "B",
+      "ko": "대기 — 기준선 190.79 미돌파 (종가 175.23) (1050 ET 기준)",
+      "pace": 1,
+      "level": 190.79
+    },
+    "FRHC": {
+      "ticker": "FRHC",
+      "at": "1050",
+      "fired": false,
+      "grade": "B",
+      "ko": "대기 — 기준선 200.35 미돌파 (종가 183.44) (1050 ET 기준)",
+      "pace": 0.11,
+      "level": 200.35
+    },
+    "TXG": {
+      "ticker": "TXG",
+      "at": "1050",
+      "fired": false,
+      "grade": "B",
+      "ko": "대기 — 기준선 77.66 미돌파 (종가 71.08) (1050 ET 기준)",
+      "pace": 0.4,
+      "level": 77.66
+    },
+    "MRNA": {
+      "ticker": "MRNA",
+      "at": "1050",
+      "fired": false,
+      "grade": "B",
+      "ko": "대기 — 기준선 282.5 미돌파 (종가 255.71) (1050 ET 기준)",
+      "pace": 0.33,
+      "level": 282.5
+    },
+    "ORKA": {
+      "ticker": "ORKA",
+      "at": "1050",
+      "fired": false,
+      "grade": "B",
+      "ko": "대기 — 기준선 124.44 미돌파 (종가 112.17) (1050 ET 기준)",
+      "pace": 0.44,
+      "level": 124.44
+    },
+    "ATEX": {
+      "ticker": "ATEX",
+      "at": "1050",
+      "fired": false,
+      "grade": "C",
+      "ko": "대기 — 기준선 115.99 미돌파 (종가 103.86) (1050 ET 기준)",
+      "pace": 0.31,
+      "level": 115.99
+    }
+  }
+}

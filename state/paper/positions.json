@@ -20,9 +20,9 @@
       "partial": false,
       "days": 0,
       "mfe": 0.15857349746560628,
-      "mae": -0.6734250543084729,
-      "last": 254.05,
-      "lastDate": "2026-12-30",
+      "mae": -0.9374800868935546,
+      "last": 249.85,
+      "lastDate": "2026-12-31",
       "regime": "green",
       "fills": [
         {
@@ -67,7 +67,7 @@
         },
         "score": 69
       },
-      "lastBarT": 1798664100000
+      "lastBarT": 1798732200000
     },
     {
       "id": "OKTA-2026-12-30-trail20",
@@ -89,9 +89,9 @@
       "partial": false,
       "days": 0,
       "mfe": 0.15857349746560628,
-      "mae": -0.6734250543084729,
-      "last": 254.05,
-      "lastDate": "2026-12-30",
+      "mae": -0.9374800868935546,
+      "last": 249.85,
+      "lastDate": "2026-12-31",
       "regime": "green",
       "fills": [
         {
@@ -136,7 +136,76 @@
         },
         "score": 69
       },
-      "lastBarT": 1798664100000
+      "lastBarT": 1798732200000
+    },
+    {
+      "id": "OKTA-2026-12-31-nextOpen",
+      "book": "nextOpen",
+      "ticker": "OKTA",
+      "grade": "A",
+      "ruleVersion": "0.3",
+      "entryDate": "2026-12-31",
+      "entryAt": "0930",
+      "entry": 254.05,
+      "stop": 246.36,
+      "stop0": 246.36,
+      "risk": 7.6873,
+      "riskPerSharePct": 3.03,
+      "weightPct": 16.5,
+      "left": 1,
+      "realR": 0,
+      "realPct": 0,
+      "partial": false,
+      "days": 0,
+      "mfe": 0.4936973970054461,
+      "mae": -0.6746972278953597,
+      "last": 249.85,
+      "lastDate": "2026-12-31",
+      "regime": "green",
+      "fills": [
+        {
+          "date": "2026-12-31",
+          "at": "0930",
+          "side": "buy",
+          "frac": 1,
+          "px": 254.05,
+          "why": "진입"
+        }
+      ],
+      "ctx": {
+        "orh": 5,
+        "pace": 2.19,
+        "ext": 2.44,
+        "levelIs": "hod",
+        "stopIs": "lod",
+        "at": "0935",
+        "pivot": 244.99,
+        "sector": "Technology",
+        "industry": "Software - Infrastructure",
+        "baseWeeks": 3.6,
+        "depthPct": 22.4,
+        "priorMovePct": 49.2,
+        "catalyst": null,
+        "flow": null,
+        "regime": "green",
+        "source": "kis",
+        "metrics": {
+          "baseBars": 18,
+          "baseWeeks": 3.6,
+          "depthPct": 22.4,
+          "priorMovePct": 49.2,
+          "higherLows": 1,
+          "contraction": 0.53,
+          "closeRange10Adr": 2.3,
+          "surf10": 1.22,
+          "surf20": 1.65,
+          "slope20": 3.11,
+          "baseLow": 190,
+          "lastSwingLow": 191.36
+        },
+        "score": 69
+      },
+      "lastBarT": 1798732200000
     }
   ]
 }

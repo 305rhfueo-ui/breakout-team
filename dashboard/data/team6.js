@@ -2271,102 +2271,57 @@ window.TEAM6_DATA = {
   ],
   "triggers": [
     {
-      "ticker": "OKTA",
-      "at": "0935",
-      "fired": true,
-      "grade": "A",
-      "ko": "0935 ET · 장중 고가 256.35 위 종가 261.29 · 거래량 페이스 2.19× · 진입 261.81 · 손절 248(당일 저가) · 리스크 5.28% · 이격 2.44 ADR",
-      "pace": 2.19,
-      "level": 256.35
-    },
-    {
-      "ticker": "ZS",
-      "at": "0940",
-      "fired": true,
-      "grade": "A",
-      "ko": "0940 ET · 장중 고가 309.9 위 종가 309.91 · 거래량 페이스 2.11× · 진입 310.53 · 손절 301.72(당일 저가) · 리스크 2.84% · 이격 2.02 ADR",
-      "pace": 2.11,
-      "level": 309.9
-    },
-    {
       "ticker": "ATEX",
-      "at": "1125",
+      "at": "1050",
       "fired": false,
       "grade": "C",
-      "ko": "대기 — 진입 창(120분) 종료 — 기준선 115.99 미돌파 (종가 102.95) (1125 ET 기준)",
-      "pace": 0.46,
+      "ko": "대기 — 기준선 115.99 미돌파 (종가 103.86) (1050 ET 기준)",
+      "pace": 0.31,
       "level": 115.99
     },
     {
-      "ticker": "FEIM",
-      "at": "1125",
-      "fired": false,
-      "grade": "C",
-      "ko": "대기 — 진입 창(120분) 종료 — 기준선 107.5 미돌파 (종가 96.7) (1125 ET 기준)",
-      "pace": 0.44,
-      "level": 107.5
-    },
-    {
-      "ticker": "FFIV",
-      "at": "1125",
+      "ticker": "FRHC",
+      "at": "1050",
       "fired": false,
       "grade": "B",
-      "ko": "대기 — 진입 창(120분) 종료 — 1020 에 기준선 478.37 을 넘었지만 거래량 페이스 0.68× < 1.5× (1125 ET 기준)",
-      "pace": 0.64,
-      "level": 480.14
-    },
-    {
-      "ticker": "FROG",
-      "at": "1125",
-      "fired": false,
-      "grade": "B",
-      "ko": "대기 — 진입 창(120분) 종료 — 0940 에 기준선 125.15 을 넘었지만 거래량 페이스 0.93× < 1.5× (1125 ET 기준)",
-      "pace": 0.8,
-      "level": 126.92
+      "ko": "대기 — 기준선 200.35 미돌파 (종가 183.44) (1050 ET 기준)",
+      "pace": 0.11,
+      "level": 200.35
     },
     {
       "ticker": "LSCC",
-      "at": "1125",
+      "at": "1050",
       "fired": false,
       "grade": "B",
-      "ko": "대기 — 진입 창(120분) 종료 — 기준선 190.79 미돌파 (종가 183.64) (1125 ET 기준)",
-      "pace": 0.78,
+      "ko": "대기 — 기준선 190.79 미돌파 (종가 175.23) (1050 ET 기준)",
+      "pace": 1,
       "level": 190.79
     },
     {
-      "ticker": "ORKA",
-      "at": "1125",
+      "ticker": "MRNA",
+      "at": "1050",
       "fired": false,
       "grade": "B",
-      "ko": "대기 — 진입 창(120분) 종료 — 기준선 124.44 미돌파 (종가 110.96) (1125 ET 기준)",
-      "pace": 0.46,
+      "ko": "대기 — 기준선 282.5 미돌파 (종가 255.71) (1050 ET 기준)",
+      "pace": 0.33,
+      "level": 282.5
+    },
+    {
+      "ticker": "ORKA",
+      "at": "1050",
+      "fired": false,
+      "grade": "B",
+      "ko": "대기 — 기준선 124.44 미돌파 (종가 112.17) (1050 ET 기준)",
+      "pace": 0.44,
       "level": 124.44
     },
     {
-      "ticker": "QLYS",
-      "at": "1125",
-      "fired": false,
-      "grade": "B",
-      "ko": "대기 — 진입 창(120분) 종료 — 1050 에 기준선 262.9 을 넘었지만 거래량 페이스 1.27× < 1.5× (1125 ET 기준)",
-      "pace": 1.22,
-      "level": 263.6
-    },
-    {
-      "ticker": "SLGL",
-      "at": "1120",
-      "fired": false,
-      "grade": "B",
-      "ko": "대기 — 진입 창(120분) 종료 — 기준선 286.55 미돌파 (종가 253.96) (1120 ET 기준)",
-      "pace": 0.99,
-      "level": 286.55
-    },
-    {
       "ticker": "TXG",
-      "at": "1125",
+      "at": "1050",
       "fired": false,
       "grade": "B",
-      "ko": "대기 — 진입 창(120분) 종료 — 기준선 77.66 미돌파 (종가 73.73) (1125 ET 기준)",
-      "pace": 0.57,
+      "ko": "대기 — 기준선 77.66 미돌파 (종가 71.08) (1050 ET 기준)",
+      "pace": 0.4,
       "level": 77.66
     }
   ],
@@ -2379,8 +2334,8 @@ window.TEAM6_DATA = {
       "entryAt": "0940",
       "entry": 261.81,
       "stop": 248,
-      "last": 254.05,
-      "R": -0.56,
+      "last": 249.85,
+      "R": -0.87,
       "left": 1,
       "days": 0,
       "weightPct": 9.5,
@@ -2459,16 +2414,16 @@ window.TEAM6_DATA = {
         "equityPct": -1.04
       },
       "nextOpen": {
-        "n": 4,
-        "winPct": 25,
-        "avgR": -0.12,
-        "totalR": -0.5,
+        "n": 5,
+        "winPct": 20,
+        "avgR": -0.31,
+        "totalR": -1.5,
         "avgWinR": 2.75,
         "avgLossR": -1.07,
-        "profitFactor": 0.86,
-        "avgDays": 2.5,
-        "sameDayStopPct": 50,
-        "equityPct": -0.87
+        "profitFactor": 0.64,
+        "avgDays": 2,
+        "sameDayStopPct": 60,
+        "equityPct": -1.39
       },
       "gradeC": {
         "n": 2,
@@ -2497,20 +2452,17 @@ window.TEAM6_DATA = {
     },
     "slipPct": 0.2,
     "open": 1,
-    "totalPct": -1.32,
-    "openPct": -0.28,
-    "observing": true,
-    "minSample": 30
+    "totalPct": -1.47
   },
   "health": {
-    "at": "2026-12-30T21:00:20.063Z",
-    "atKst": "2026-12-31 06:00 KST",
-    "atEt": "2026-12-30 1600",
-    "phase": "post",
+    "at": "2026-12-31T15:55:20.074Z",
+    "atKst": "2027-01-01 00:55 KST",
+    "atEt": "2026-12-31 1055",
+    "phase": "open",
     "source": "kis",
     "status": "정상",
-    "watch": 11,
-    "checked": 0,
+    "watch": 6,
+    "checked": 6,
     "errors": []
   },
   "deep_coverage": {

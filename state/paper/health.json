@@ -1,11 +1,11 @@
 {
-  "at": "2026-12-30T21:00:20.063Z",
-  "atKst": "2026-12-31 06:00 KST",
-  "atEt": "2026-12-30 1600",
-  "phase": "post",
+  "at": "2026-12-31T15:55:20.074Z",
+  "atKst": "2027-01-01 00:55 KST",
+  "atEt": "2026-12-31 1055",
+  "phase": "open",
   "source": "kis",
   "status": "정상",
-  "watch": 11,
-  "checked": 0,
+  "watch": 6,
+  "checked": 6,
   "errors": []
 }

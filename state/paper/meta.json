@@ -330,6 +330,11 @@
       ],
       "newMain": 1,
       "nextDone": true
+    },
+    "2026-12-31": {
+      "fired": [],
+      "newMain": 0,
+      "nextDone": true
     }
   }
 }

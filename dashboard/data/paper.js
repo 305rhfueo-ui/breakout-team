@@ -1,5 +1,5 @@
 window.PAPER_DATA = {
-  "generated": "2026-12-30T22:35:49.205Z",
+  "generated": "2026-12-31T15:55:25.346Z",
   "rulesVersion": "0.3",
   "slipPct": 0.2,
   "minSample": 30,
@@ -19,8 +19,8 @@ window.PAPER_DATA = {
     "equityPct": -1.32,
     "mdd": 1.3,
     "open": 1,
-    "openPct": -0.28,
-    "totalPct": -1.32
+    "openPct": -0.43,
+    "totalPct": -1.47
   },
   "byGrade": {
     "A": {
@@ -81,17 +81,17 @@ window.PAPER_DATA = {
     },
     "nextOpen": {
       "ko": "다음 날 시가 진입",
-      "n": 4,
-      "winPct": 25,
-      "avgR": -0.12,
-      "totalR": -0.5,
+      "n": 5,
+      "winPct": 20,
+      "avgR": -0.31,
+      "totalR": -1.5,
       "avgWinR": 2.75,
       "avgLossR": -1.07,
-      "profitFactor": 0.86,
-      "avgDays": 2.5,
-      "sameDayStopPct": 50,
-      "equityPct": -0.87,
-      "open": 0
+      "profitFactor": 0.64,
+      "avgDays": 2,
+      "sameDayStopPct": 60,
+      "equityPct": -1.39,
+      "open": 1
     },
     "gradeC": {
       "ko": "등급 C",
@@ -385,17 +385,17 @@ window.PAPER_DATA = {
       "entryAt": "0940",
       "entry": 261.81,
       "stop": 248,
-      "last": 254.05,
-      "R": -0.56,
+      "last": 249.85,
+      "R": -0.87,
       "left": 1,
       "days": 0,
       "weightPct": 9.5,
       "partial": false,
       "stop0": 248,
       "riskPerSharePct": 5.27,
-      "pct": -0.28,
+      "pct": -0.43,
       "mfeR": 0.16,
-      "maeR": -0.67,
+      "maeR": -0.94,
       "regime": "green",
       "entered": "피벗 244.99 위에서 장중 고가 돌파 · 거래량 페이스 2.19× · 10일선 이격 2.44 ADR · 손절 기준 당일 저가 · 베이스 3.6주"
     }
@@ -511,14 +511,14 @@ window.PAPER_DATA = {
     }
   ],
   "health": {
-    "at": "2026-12-30T21:00:20.063Z",
-    "atKst": "2026-12-31 06:00 KST",
-    "atEt": "2026-12-30 1600",
-    "phase": "post",
+    "at": "2026-12-31T15:55:20.074Z",
+    "atKst": "2027-01-01 00:55 KST",
+    "atEt": "2026-12-31 1055",
+    "phase": "open",
     "source": "kis",
     "status": "정상",
-    "watch": 11,
-    "checked": 0,
+    "watch": 6,
+    "checked": 6,
     "errors": []
   }
 };

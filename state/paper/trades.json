@@ -1,6 +1,81 @@
 {
   "trades": [
     {
+      "id": "ZS-2026-12-31-nextOpen",
+      "book": "nextOpen",
+      "ticker": "ZS",
+      "grade": "A",
+      "ruleVersion": "0.3",
+      "regime": "green",
+      "entryDate": "2026-12-31",
+      "entryAt": "0930",
+      "exitDate": "2026-12-31",
+      "exitAt": "1050",
+      "days": 0,
+      "entry": 306.61,
+      "stop0": 299.27,
+      "exit": 298.67,
+      "riskPerSharePct": 2.39,
+      "weightPct": 20,
+      "R": -1.08,
+      "pct": -0.52,
+      "mfeR": 0.54,
+      "maeR": -1.01,
+      "why": "당일 손절",
+      "partial": false,
+      "fills": [
+        {
+          "date": "2026-12-31",
+          "at": "0930",
+          "side": "buy",
+          "frac": 1,
+          "px": 306.61,
+          "why": "진입"
+        },
+        {
+          "date": "2026-12-31",
+          "at": "1050",
+          "side": "sell",
+          "frac": 1,
+          "px": 298.67,
+          "why": "당일 손절"
+        }
+      ],
+      "ctx": {
+        "orh": 5,
+        "pace": 2.11,
+        "ext": 2.02,
+        "levelIs": "hod",
+        "stopIs": "lod",
+        "at": "0940",
+        "pivot": 309.58,
+        "sector": "Technology",
+        "industry": "Software - Infrastructure",
+        "baseWeeks": 3.4,
+        "depthPct": 20,
+        "priorMovePct": 92.6,
+        "catalyst": null,
+        "flow": null,
+        "regime": "green",
+        "source": "kis",
+        "metrics": {
+          "baseBars": 17,
+          "baseWeeks": 3.4,
+          "depthPct": 20,
+          "priorMovePct": 92.6,
+          "higherLows": 1,
+          "contraction": 0.6,
+          "closeRange10Adr": 2.4,
+          "surf10": 0.91,
+          "surf20": 1.15,
+          "slope20": 4.76,
+          "baseLow": 247.71,
+          "lastSwingLow": 247.71
+        },
+        "score": 64.9
+      }
+    },
+    {
       "id": "LSCC-2026-12-15-nextOpen",
       "book": "nextOpen",
       "ticker": "LSCC",
