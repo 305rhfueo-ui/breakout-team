@@ -5,30 +5,14 @@ window.BLOG_DATA = {
   "t13": {
     "posts": [],
     "lastScan": {
-      "session": "2026-12-30",
+      "session": "2026-12-31",
       "regime": {
         "verdict": "green",
-        "ko": "🟢 10일선이 20일선을 넘은 지 3일째, 둘 다 오르는 중 — 새로 사기 가장 좋은 구간"
+        "ko": "🟢 10일선이 20일선을 넘은 지 4일째, 둘 다 오르는 중 — 새로 사기 가장 좋은 구간"
       },
-      "snapDate": "2026-12-30",
-      "breakouts": 4,
-      "near": [
-        {
-          "ticker": "OKTA",
-          "miss": [
-            "4-2"
-          ],
-          "breakVol": 1.59
-        },
-        {
-          "ticker": "QLYS",
-          "miss": [
-            "3-3",
-            "4-2"
-          ],
-          "breakVol": 1.54
-        }
-      ]
+      "snapDate": "2026-12-31",
+      "breakouts": 1,
+      "near": []
     },
     "list": [
       {
@@ -112,5 +96,5 @@ window.BLOG_DATA = {
       }
     ]
   },
-  "updated": "2026-12-30T22:57:38.203Z"
+  "updated": "2026-12-31T23:02:27.980Z"
 };
