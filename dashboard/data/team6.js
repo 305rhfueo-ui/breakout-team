@@ -2272,56 +2272,56 @@ window.TEAM6_DATA = {
   "triggers": [
     {
       "ticker": "ATEX",
-      "at": "1100",
+      "at": "1110",
       "fired": false,
       "grade": "C",
-      "ko": "대기 — 기준선 115.99 미돌파 (종가 104.13) (1100 ET 기준)",
+      "ko": "대기 — 기준선 115.99 미돌파 (종가 104.12) (1110 ET 기준)",
       "pace": 0.31,
       "level": 115.99
     },
     {
       "ticker": "FRHC",
-      "at": "1100",
+      "at": "1110",
       "fired": false,
       "grade": "B",
-      "ko": "대기 — 기준선 200.35 미돌파 (종가 186.42) (1100 ET 기준)",
-      "pace": 0.45,
+      "ko": "대기 — 기준선 200.35 미돌파 (종가 185.68) (1110 ET 기준)",
+      "pace": 0.42,
       "level": 200.35
     },
     {
       "ticker": "LSCC",
-      "at": "1100",
+      "at": "1110",
       "fired": false,
       "grade": "B",
-      "ko": "대기 — 기준선 190.79 미돌파 (종가 174.72) (1100 ET 기준)",
-      "pace": 0.92,
+      "ko": "대기 — 기준선 190.79 미돌파 (종가 174.63) (1110 ET 기준)",
+      "pace": 0.9,
       "level": 190.79
     },
     {
       "ticker": "MRNA",
-      "at": "1100",
+      "at": "1110",
       "fired": false,
       "grade": "B",
-      "ko": "대기 — 기준선 282.5 미돌파 (종가 255.07) (1100 ET 기준)",
-      "pace": 0.33,
+      "ko": "대기 — 기준선 282.5 미돌파 (종가 253.72) (1110 ET 기준)",
+      "pace": 0.35,
       "level": 282.5
     },
     {
       "ticker": "ORKA",
-      "at": "1100",
+      "at": "1110",
       "fired": false,
       "grade": "B",
-      "ko": "대기 — 기준선 124.44 미돌파 (종가 112.24) (1100 ET 기준)",
-      "pace": 0.46,
+      "ko": "대기 — 기준선 124.44 미돌파 (종가 112.18) (1110 ET 기준)",
+      "pace": 0.47,
       "level": 124.44
     },
     {
       "ticker": "TXG",
-      "at": "1100",
+      "at": "1110",
       "fired": false,
       "grade": "B",
-      "ko": "대기 — 기준선 77.66 미돌파 (종가 70.41) (1100 ET 기준)",
-      "pace": 0.51,
+      "ko": "대기 — 기준선 77.66 미돌파 (종가 70.17) (1110 ET 기준)",
+      "pace": 0.52,
       "level": 77.66
     }
   ],
@@ -2413,16 +2413,16 @@ window.TEAM6_DATA = {
         "equityPct": -1.56
       },
       "nextOpen": {
-        "n": 5,
-        "winPct": 20,
-        "avgR": -0.31,
-        "totalR": -1.5,
+        "n": 6,
+        "winPct": 16.7,
+        "avgR": -0.43,
+        "totalR": -2.6,
         "avgWinR": 2.75,
         "avgLossR": -1.07,
-        "profitFactor": 0.64,
-        "avgDays": 2,
-        "sameDayStopPct": 60,
-        "equityPct": -1.39
+        "profitFactor": 0.51,
+        "avgDays": 1.7,
+        "sameDayStopPct": 66.7,
+        "equityPct": -1.92
       },
       "gradeC": {
         "n": 2,
@@ -2454,9 +2454,9 @@ window.TEAM6_DATA = {
     "totalPct": -1.56
   },
   "health": {
-    "at": "2026-12-31T16:05:20.067Z",
-    "atKst": "2027-01-01 01:05 KST",
-    "atEt": "2026-12-31 1105",
+    "at": "2026-12-31T16:15:20.044Z",
+    "atKst": "2027-01-01 01:15 KST",
+    "atEt": "2026-12-31 1115",
     "phase": "open",
     "source": "kis",
     "status": "정상",

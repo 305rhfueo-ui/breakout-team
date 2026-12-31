@@ -1,5 +1,5 @@
 window.PAPER_DATA = {
-  "generated": "2026-12-31T16:05:24.569Z",
+  "generated": "2026-12-31T16:15:24.590Z",
   "rulesVersion": "0.3",
   "slipPct": 0.2,
   "minSample": 30,
@@ -81,17 +81,17 @@ window.PAPER_DATA = {
     },
     "nextOpen": {
       "ko": "다음 날 시가 진입",
-      "n": 5,
-      "winPct": 20,
-      "avgR": -0.31,
-      "totalR": -1.5,
+      "n": 6,
+      "winPct": 16.7,
+      "avgR": -0.43,
+      "totalR": -2.6,
       "avgWinR": 2.75,
       "avgLossR": -1.07,
-      "profitFactor": 0.64,
-      "avgDays": 2,
-      "sameDayStopPct": 60,
-      "equityPct": -1.39,
-      "open": 1
+      "profitFactor": 0.51,
+      "avgDays": 1.7,
+      "sameDayStopPct": 66.7,
+      "equityPct": -1.92,
+      "open": 0
     },
     "gradeC": {
       "ko": "등급 C",
@@ -523,9 +523,9 @@ window.PAPER_DATA = {
     }
   ],
   "health": {
-    "at": "2026-12-31T16:05:20.067Z",
-    "atKst": "2027-01-01 01:05 KST",
-    "atEt": "2026-12-31 1105",
+    "at": "2026-12-31T16:15:20.044Z",
+    "atKst": "2027-01-01 01:15 KST",
+    "atEt": "2026-12-31 1115",
     "phase": "open",
     "source": "kis",
     "status": "정상",
