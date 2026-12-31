@@ -1,0 +1,176 @@
+{
+ "ticker": "XOM",
+ "news": [
+  {
+   "title": "Here's Why Exxon Mobil Holdings (XOM) is a Strong Momentum Stock",
+   "url": "https://www.nasdaq.com/articles/heres-why-exxon-mobil-holdings-xom-strong-momentum-stock",
+   "date": "2026-12-30",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Here's Why Exxon Mobil Holdings (XOM) is a Strong Value Stock",
+   "url": "https://www.nasdaq.com/articles/heres-why-exxon-mobil-holdings-xom-strong-value-stock",
+   "date": "2026-12-23",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "ExxonMobil Holdings Corporation (XOM) is Attracting Investor Attention: Here is What You Should Know",
+   "url": "https://www.nasdaq.com/articles/exxonmobil-holdings-corporation-xom-attracting-investor-attention-here-what-you-should-2",
+   "date": "2026-12-23",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Chevron's Inflation Edge Is Smaller Than It Looks",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/chevrons-inflation-edge-smaller-looks-125520595.html",
+   "date": "2026-12-31",
+   "publisher": "Trefis",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Should Chevron (CVX) Stock Watch Its Venezuela Bet More Closely?",
+   "url": "https://finance.yahoo.com/energy/articles/chevron-cvx-stock-watch-venezuela-060820756.html",
+   "date": "2026-12-31",
+   "publisher": "Simply Wall St.",
+   "via": "Yahoo"
+  },
+  {
+   "title": "How Exxon and Chevron Could Rewrite Iraq’s Oil Future",
+   "url": "https://finance.yahoo.com/energy/articles/exxon-chevron-could-rewrite-iraq-000000964.html",
+   "date": "2026-12-31",
+   "publisher": "Oilprice.com",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Exxon Mobil’s (XOM) Guyana Expansion and Permian Growth Are Drawing Hedge Fund Interest",
+   "url": "https://finance.yahoo.com/energy/articles/exxon-mobil-xom-guyana-expansion-202200630.html",
+   "date": "2026-12-30",
+   "publisher": "Insider Monkey",
+   "via": "Yahoo"
+  }
+ ],
+ "filings": [
+  {
+   "form": "8-K",
+   "filingDate": "2026-10-30",
+   "reportDate": "2026-10-30",
+   "items": [
+    "2.02",
+    "7.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "Reg FD 공시"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/2115436/000211543626000018/xom-20261030.htm",
+   "description": "FORM 8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-10-16",
+   "reportDate": "2026-10-16",
+   "items": [
+    "7.01"
+   ],
+   "itemsKo": [
+    "Reg FD 공시"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/2115436/000211543626000013/xom-20261016.htm",
+   "description": "FORM 8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-09-25",
+   "reportDate": "2026-09-25",
+   "items": [
+    "8.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "기타 중요사건",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/2115436/000119312526402986/d15072d8k.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-08-28",
+   "reportDate": "2026-08-28",
+   "items": [
+    "8.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "기타 중요사건",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/2115436/000119312526373026/d82162d8k.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-07-31",
+   "reportDate": "2026-07-31",
+   "items": [
+    "2.02",
+    "7.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "Reg FD 공시"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/2115436/000211543626000006/xom-20260731.htm",
+   "description": "FORM 8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-07-07",
+   "reportDate": "2026-07-07",
+   "items": [
+    "7.01"
+   ],
+   "itemsKo": [
+    "Reg FD 공시"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/2115436/000211543626000003/xom-20260707.htm",
+   "description": "FORM 8-K"
+  }
+ ],
+ "financials": null,
+ "krReports": null,
+ "site": {
+  "targetStatus": false,
+  "saleCy": 31.34,
+  "saleNy": -0.82,
+  "epsCy": 93.03,
+  "epsNy": -9.71,
+  "cyTrend": -1.56,
+  "nyTrend": -2.43,
+  "newHigh52": false,
+  "bbCenterBrk5d": false,
+  "fs": {
+   "sale": [
+    42.34,
+    2.42,
+    -1.34
+   ],
+   "ni": [
+    105.1,
+    -45.77,
+    -14.57
+   ],
+   "opm": [
+    16.74,
+    8.18,
+    9.76
+   ],
+   "updated": "2026-09-09 06:58:24"
+  }
+ }
+}

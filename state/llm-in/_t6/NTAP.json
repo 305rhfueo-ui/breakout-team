@@ -1,0 +1,750 @@
+{
+ "ticker": "NTAP",
+ "date": "2027-01-01",
+ "session": "2026-12-31",
+ "source": "list",
+ "plan": {
+  "ticker": "NTAP",
+  "name": "넷앱",
+  "sector": "Technology",
+  "industry": "Software - Infrastructure",
+  "price": 202.35000610351562,
+  "grade": "—",
+  "state": "none",
+  "pivot": null,
+  "stop": null,
+  "distToPivotPct": null,
+  "distToPivotAdr": null,
+  "riskPerSharePct": null,
+  "adrPct": 3.9,
+  "extensionAdr": 0.21,
+  "breakDate": null,
+  "metrics": null,
+  "reasons": [
+   "쉬는 구간 없음"
+  ],
+  "earnings": null
+ },
+ "site": {
+  "rs": {
+   "m1": {
+    "v": 0.21157725315528306,
+    "pct": 98.512173128945
+   },
+   "m3": {
+    "v": 0.01410072608060621,
+    "pct": 32.687105500450855
+   },
+   "m6": {
+    "v": 0.30371102392251104,
+    "pct": 87.60144274120829
+   }
+  },
+  "ret1m": 20.77,
+  "ret3m": -11.23,
+  "ret6m": 23.72,
+  "marketCap": "39.23B",
+  "volx": 0.64,
+  "volSurgeWk": 1,
+  "high52": 84.01,
+  "newHigh52": false,
+  "adr": 3.9,
+  "div50": 8.62,
+  "div200": 21.55,
+  "targetStatus": true,
+  "saleCy": 31.07,
+  "saleNy": 9.29,
+  "epsCy": 38.89,
+  "epsNy": 11.79,
+  "cyTrend": 13.31,
+  "nyTrend": 12.99,
+  "est": {
+   "cyCur": 11.29138,
+   "cy30": 9.96517,
+   "nyCur": 12.62279,
+   "ny30": 11.17189
+  },
+  "fs": {
+   "sale": [
+    29.89,
+    12.47,
+    4.39
+   ],
+   "ni": [
+    60.94,
+    18.82,
+    11.71
+   ],
+   "opm": [
+    23.9,
+    27.31,
+    25.34
+   ],
+   "updated": "2026-09-08 09:56:03"
+  },
+  "qualifiedBy": [],
+  "top2Since": {
+   "m1": "2026-12-31",
+   "m3": null,
+   "m6": null
+  },
+  "top2Streak": {
+   "m1": 1,
+   "m3": 0,
+   "m6": 0
+  }
+ },
+ "eye": null,
+ "detail": {
+  "fetchedAt": "2027-01-01",
+  "nameKo": "넷앱",
+  "nameEn": "NETAPP INC",
+  "financials": {
+   "profitLabel": "영업이익",
+   "marginLabel": "영업이익률",
+   "unit": "USD",
+   "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001002047&type=10-Q",
+   "quarters": [
+    {
+     "periodEnd": "2026-10-30",
+     "derived": false,
+     "revenue": 2300000000,
+     "profit": 577000000,
+     "netIncome": 453000000,
+     "margin": 25.1,
+     "yoy": {
+      "revenue": 34.9,
+      "profit": 44.6,
+      "netIncome": 48.5,
+      "priorEnd": "2025-10-24"
+     }
+    },
+    {
+     "periodEnd": "2026-07-31",
+     "derived": false,
+     "revenue": 2025000000,
+     "profit": 484000000,
+     "netIncome": 375000000,
+     "margin": 23.9,
+     "yoy": {
+      "revenue": 29.9,
+      "profit": 56.6,
+      "netIncome": 60.9,
+      "priorEnd": "2025-07-25"
+     }
+    },
+    {
+     "periodEnd": "2026-04-24",
+     "derived": true,
+     "revenue": 1948000000,
+     "profit": 532000000,
+     "netIncome": 404000000,
+     "margin": 27.3,
+     "yoy": {
+      "revenue": 12.5,
+      "profit": 52.9,
+      "netIncome": 18.8,
+      "priorEnd": "2025-04-25"
+     }
+    },
+    {
+     "periodEnd": "2026-01-23",
+     "derived": false,
+     "revenue": 1713000000,
+     "profit": 434000000,
+     "netIncome": 334000000,
+     "margin": 25.3,
+     "yoy": {
+      "revenue": 4.4,
+      "profit": 19.9,
+      "netIncome": 11.7,
+      "priorEnd": "2025-01-24"
+     }
+    }
+   ]
+  },
+  "news": {
+   "items": [
+    {
+     "title": "NetApp (NTAP) Up 23% Since Last Earnings Report: Can It Continue?",
+     "url": "https://www.nasdaq.com/articles/netapp-ntap-23-last-earnings-report-can-it-continue",
+     "date": "2026-12-31",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "NetApp, Inc. (NTAP) Is a Trending Stock: Facts to Know Before Betting on It",
+     "url": "https://www.nasdaq.com/articles/netapp-inc-ntap-trending-stock-facts-know-betting-it-0",
+     "date": "2026-12-31",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Everpure vs. NetApp: Which Data Storage Stock is the Better Buy?",
+     "url": "https://www.nasdaq.com/articles/everpure-vs-netapp-which-data-storage-stock-better-buy",
+     "date": "2026-12-29",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "NetApp's $347M Free Cash Flow: Can Strong Growth Sustain Gains?",
+     "url": "https://www.nasdaq.com/articles/netapps-347m-free-cash-flow-can-strong-growth-sustain-gains",
+     "date": "2026-12-29",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Earnings Estimates Rising for NetApp (NTAP): Will It Gain?",
+     "url": "https://www.nasdaq.com/articles/earnings-estimates-rising-netapp-ntap-will-it-gain",
+     "date": "2026-12-22",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "TDC vs. NTAP: Which Stock Should Value Investors Buy Now?",
+     "url": "https://www.nasdaq.com/articles/tdc-vs-ntap-which-stock-should-value-investors-buy-now",
+     "date": "2026-12-22",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Here's How Much You'd Have If You Invested $1000 in NetApp a Decade Ago",
+     "url": "https://www.nasdaq.com/articles/heres-how-much-youd-have-if-you-invested-1000-netapp-decade-ago",
+     "date": "2026-12-22",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "NetApp (NTAP) is a Top-Ranked Momentum Stock: Should You Buy?",
+     "url": "https://www.nasdaq.com/articles/netapp-ntap-top-ranked-momentum-stock-should-you-buy",
+     "date": "2026-12-17",
+     "publisher": "Zacks"
+    }
+   ]
+  },
+  "filings": [
+   {
+    "form": "8-K",
+    "filingDate": "2026-12-01",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1002047/000119312526483686/ntap-20261201.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-09-11",
+    "itemsKo": [
+     "3.03",
+     "5.03",
+     "주주총회 표결"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1002047/000119312526389273/ntap-20260909.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-09-02",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1002047/000100204726000003/ntap-20260902.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-05-28",
+    "itemsKo": [
+     "실적 발표",
+     "기타 중요사건",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1002047/000119312526245196/ntap-20260521.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-02-26",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1002047/000119312526076545/ntap-20260226.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-01-12",
+    "itemsKo": [
+     "임원 변동",
+     "Reg FD 공시",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1002047/000119312526010401/ntap-20260108.htm"
+   }
+  ],
+  "krReports": {
+   "total": 0,
+   "reports": []
+  }
+ },
+ "detailNote": null,
+ "reportPdfs": [],
+ "cnbc": [
+  {
+   "title": "Dell stock plunges 11%, leading data center sell-off as fears mount about 'AI timing'",
+   "url": "https://www.cnbc.com/2026/10/14/dell-stock-barclays-enterprise-ai.html",
+   "date": "2026-10-14",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "NetApp has had a strong 2026. It could get even better, Evercore ISI says",
+   "url": "https://www.cnbc.com/2026/10/07/netapp-has-had-a-strong-2026-it-could-get-better-evercore-isi-says.html",
+   "date": "2026-10-07",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "AI tech creators are responsible for building in the security controls",
+   "url": "https://www.cnbc.com/video/2026/10/06/ai-tech-creators-are-responsible-for-building-in-the-security-controls.html",
+   "date": "2026-10-06",
+   "publisher": "CNBC",
+   "kind": "video"
+  },
+  {
+   "title": "Watch CNBC's full interview with NetApp CEO George Kurian",
+   "url": "https://www.cnbc.com/video/2026/09/03/watch-cnbcs-full-interview-with-netapp-ceo-george-kurian.html",
+   "date": "2026-09-03",
+   "publisher": "CNBC",
+   "kind": "video"
+  },
+  {
+   "title": "NetApp CEO George Kurian: We had a record-setting quarter; we see really good momentum",
+   "url": "https://www.cnbc.com/video/2026/09/03/netapp-ceo-george-kurian-we-had-a-record-setting-quarter-we-see-really-good-momentum.html",
+   "date": "2026-09-03",
+   "publisher": "CNBC",
+   "kind": "video"
+  }
+ ],
+ "kis": {
+  "ticker": "NTAP",
+  "fetchedAt": "2027-01-01",
+  "source": "한국투자증권 Open API",
+  "per": 25.51,
+  "pbr": 23.7,
+  "eps": 7.84,
+  "bps": 8.44,
+  "shares": 195447000,
+  "marketCapM": 39089,
+  "high52": 240.87,
+  "high52Date": "2026-10-13",
+  "low52": 92.7211,
+  "low52Date": "2026-01-20",
+  "last": 200,
+  "prevClose": 206.05,
+  "nameKo": "넷앱",
+  "nameEn": "NETAPP INC",
+  "listedOn": null,
+  "exchange": "나스닥",
+  "listedShares": 195447000
+ },
+ "estimates": {
+  "ticker": "NTAP",
+  "url": "https://finance.yahoo.com/quote/NTAP/analysis/",
+  "fetchedAt": "2027-01-01",
+  "source": "Yahoo Finance",
+  "periods": [
+   {
+    "period": "0q",
+    "endDate": "2027-01-31",
+    "eps": 2.91,
+    "epsLow": 2.85,
+    "epsHigh": 2.98,
+    "epsYearAgo": 2.12,
+    "epsAnalysts": 19,
+    "epsGrowth": 37.3,
+    "epsCur": "USD",
+    "rev": 2328348420,
+    "revAnalysts": 17,
+    "revYearAgo": 1713000000,
+    "revGrowth": 35.9,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-04-30",
+    "eps": 2.96,
+    "epsLow": 2.8,
+    "epsHigh": 3.06,
+    "epsYearAgo": 2.43,
+    "epsAnalysts": 19,
+    "epsGrowth": 21.9,
+    "epsCur": "USD",
+    "rev": 2412874920,
+    "revAnalysts": 16,
+    "revYearAgo": 1948000000,
+    "revGrowth": 23.9,
+    "revCur": "USD"
+   },
+   {
+    "period": "0y",
+    "endDate": "2027-04-30",
+    "eps": 11.29,
+    "epsLow": 11.12,
+    "epsHigh": 11.51,
+    "epsYearAgo": 8.13,
+    "epsAnalysts": 20,
+    "epsGrowth": 38.9,
+    "epsCur": "USD",
+    "rev": 9076941130,
+    "revAnalysts": 18,
+    "revYearAgo": 6925000000,
+    "revGrowth": 31.1,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1y",
+    "endDate": "2028-04-30",
+    "eps": 12.62,
+    "epsLow": 11.65,
+    "epsHigh": 13.81,
+    "epsYearAgo": 11.29,
+    "epsAnalysts": 20,
+    "epsGrowth": 11.8,
+    "epsCur": "USD",
+    "rev": 9919765360,
+    "revAnalysts": 18,
+    "revYearAgo": 9076941130,
+    "revGrowth": 9.3,
+    "revCur": "USD"
+   }
+  ],
+  "changes": [
+   {
+    "period": "0q",
+    "endDate": "2027-01-31",
+    "cur": "USD",
+    "now": 2.91,
+    "d7": 22,
+    "d30": 22.5,
+    "d90": 23.3,
+    "ago90": 2.36,
+    "up7": 16,
+    "up30": 16,
+    "down7": 0,
+    "down30": 0
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-04-30",
+    "cur": "USD",
+    "now": 2.96,
+    "d7": 19.8,
+    "d30": 19.9,
+    "d90": 19.6,
+    "ago90": 2.47,
+    "up7": 16,
+    "up30": 16,
+    "down7": 0,
+    "down30": 0
+   },
+   {
+    "period": "0y",
+    "endDate": "2027-04-30",
+    "cur": "USD",
+    "now": 11.29,
+    "d7": 13.1,
+    "d30": 13.3,
+    "d90": 13.5,
+    "ago90": 9.95,
+    "up7": 16,
+    "up30": 16,
+    "down7": 0,
+    "down30": 0
+   },
+   {
+    "period": "+1y",
+    "endDate": "2028-04-30",
+    "cur": "USD",
+    "now": 12.62,
+    "d7": 13,
+    "d30": 13,
+    "d90": 14.7,
+    "ago90": 11.01,
+    "up7": 17,
+    "up30": 17,
+    "down7": 0,
+    "down30": 0
+   }
+  ],
+  "surprises": [
+   {
+    "quarter": "2026-10-31",
+    "actual": 2.84,
+    "estimate": 2.61,
+    "surprisePct": 8.9,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-07-31",
+    "actual": 2.58,
+    "estimate": 2.12,
+    "surprisePct": 21.5,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-04-30",
+    "actual": 2.43,
+    "estimate": 2.27,
+    "surprisePct": 7.2,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-01-31",
+    "actual": 2.12,
+    "estimate": 2.06,
+    "surprisePct": 2.8,
+    "cur": "USD"
+   }
+  ],
+  "beats": 4,
+  "ratings": {
+   "upgrades": 1,
+   "downgrades": 1,
+   "initiations": 1,
+   "ptRaised": 5,
+   "ptLowered": 3,
+   "total": 11,
+   "recent": [
+    {
+     "date": "2026-12-07",
+     "firm": "UBS",
+     "action": "main",
+     "from": "Neutral",
+     "to": "Neutral",
+     "ptAction": "Raises",
+     "pt": 180,
+     "ptPrior": 171
+    },
+    {
+     "date": "2026-12-02",
+     "firm": "Citigroup",
+     "action": "main",
+     "from": "Neutral",
+     "to": "Neutral",
+     "ptAction": "Raises",
+     "pt": 200,
+     "ptPrior": 190
+    },
+    {
+     "date": "2026-12-02",
+     "firm": "Susquehanna",
+     "action": "main",
+     "from": "Neutral",
+     "to": "Neutral",
+     "ptAction": "Raises",
+     "pt": 205,
+     "ptPrior": 195
+    },
+    {
+     "date": "2026-12-02",
+     "firm": "Barclays",
+     "action": "main",
+     "from": "Equal-Weight",
+     "to": "Equal-Weight",
+     "ptAction": "Lowers",
+     "pt": 180,
+     "ptPrior": 219
+    },
+    {
+     "date": "2026-12-02",
+     "firm": "B of A Securities",
+     "action": "main",
+     "from": "Neutral",
+     "to": "Neutral",
+     "ptAction": "Lowers",
+     "pt": 200,
+     "ptPrior": 220
+    },
+    {
+     "date": "2026-11-30",
+     "firm": "Wedbush",
+     "action": "reit",
+     "from": "Neutral",
+     "to": "Neutral",
+     "ptAction": "Maintains",
+     "pt": 170,
+     "ptPrior": 170
+    },
+    {
+     "date": "2026-11-24",
+     "firm": "Evercore ISI Group",
+     "action": "main",
+     "from": "Outperform",
+     "to": "Outperform",
+     "ptAction": "Lowers",
+     "pt": 250,
+     "ptPrior": 300
+    },
+    {
+     "date": "2026-10-26",
+     "firm": "Guggenheim",
+     "action": "init",
+     "from": null,
+     "to": "Neutral",
+     "ptAction": null,
+     "pt": null,
+     "ptPrior": null
+    },
+    {
+     "date": "2026-10-14",
+     "firm": "Barclays",
+     "action": "down",
+     "from": "Overweight",
+     "to": "Equal-Weight",
+     "ptAction": "Maintains",
+     "pt": 219,
+     "ptPrior": 219
+    },
+    {
+     "date": "2026-10-07",
+     "firm": "Evercore ISI Group",
+     "action": "up",
+     "from": "In-Line",
+     "to": "Outperform",
+     "ptAction": "Raises",
+     "pt": 300,
+     "ptPrior": 210
+    }
+   ]
+  },
+  "nextEarnings": {
+   "date": "2027-03-04",
+   "upcoming": true,
+   "estimated": true
+  }
+ },
+ "chart": {
+  "lastBar": "2026-12-31",
+  "numbers": {
+   "price": 202.35,
+   "ma20": 186.68,
+   "ma50": 186.29,
+   "ma150": 185.68,
+   "distMA50": 8.62,
+   "periodHigh": 240.87,
+   "pullbackFromHigh": -15.99,
+   "volRatio20": 0.59,
+   "dryUpRatio": 0.56
+  },
+  "last10": [
+   {
+    "d": "2026-12-17",
+    "o": 182.32,
+    "h": 192.76,
+    "l": 182.04,
+    "c": 190.74,
+    "v": 2739000,
+    "clsPos": 81,
+    "gapPct": 2.65
+   },
+   {
+    "d": "2026-12-18",
+    "o": 190.74,
+    "h": 198.79,
+    "l": 190.52,
+    "c": 198.07,
+    "v": 3429300,
+    "clsPos": 91,
+    "gapPct": 0
+   },
+   {
+    "d": "2026-12-21",
+    "o": 199.68,
+    "h": 201.07,
+    "l": 196.21,
+    "c": 198.4,
+    "v": 1844200,
+    "clsPos": 45,
+    "gapPct": 0.81
+   },
+   {
+    "d": "2026-12-22",
+    "o": 196.04,
+    "h": 200.75,
+    "l": 194.37,
+    "c": 200.26,
+    "v": 2094500,
+    "clsPos": 92,
+    "gapPct": -1.19
+   },
+   {
+    "d": "2026-12-23",
+    "o": 200.03,
+    "h": 204.58,
+    "l": 200,
+    "c": 202.83,
+    "v": 1281200,
+    "clsPos": 62,
+    "gapPct": -0.11
+   },
+   {
+    "d": "2026-12-24",
+    "o": 202.83,
+    "h": 208,
+    "l": 202.13,
+    "c": 206.18,
+    "v": 687300,
+    "clsPos": 69,
+    "gapPct": 0
+   },
+   {
+    "d": "2026-12-28",
+    "o": 204.92,
+    "h": 206,
+    "l": 199.45,
+    "c": 200.73,
+    "v": 959600,
+    "clsPos": 20,
+    "gapPct": -0.61
+   },
+   {
+    "d": "2026-12-29",
+    "o": 200.85,
+    "h": 202.92,
+    "l": 199.81,
+    "c": 201.59,
+    "v": 950100,
+    "clsPos": 57,
+    "gapPct": 0.06
+   },
+   {
+    "d": "2026-12-30",
+    "o": 202.36,
+    "h": 207.39,
+    "l": 202,
+    "c": 206.05,
+    "v": 1270600,
+    "clsPos": 75,
+    "gapPct": 0.38
+   },
+   {
+    "d": "2026-12-31",
+    "o": 206.05,
+    "h": 206.05,
+    "l": 200.08,
+    "c": 202.35,
+    "v": 1027735,
+    "clsPos": 38,
+    "gapPct": 0
+   }
+  ],
+  "png3m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/NTAP-3m.png",
+  "png6m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/NTAP-6m.png"
+ },
+ "market": {
+  "verdict": "green",
+  "ko": "🟢 10일선이 20일선을 넘은 지 4일째, 둘 다 오르는 중 — 새로 사기 가장 좋은 구간",
+  "finraKo": "🟢 빚내서 산 주식(마진부채)이 1년 전보다 +12.1% — 정상 범위",
+  "finraLevel": "normal"
+ },
+ "nDeep": null
+}

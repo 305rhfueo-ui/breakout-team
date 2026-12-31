@@ -1,5 +1,5 @@
 {
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "lists": [
   {
    "key": "dollar",
@@ -8,175 +8,154 @@
    "count": 3,
    "items": [
     {
-     "ticker": "RBRK",
-     "name": "루브릭",
-     "industry": "Software - Infrastructure",
-     "ret1d": 10.17,
-     "rnk1": 0.14,
-     "rnk3": 2.75,
-     "rnk6": 0.68
+     "ticker": "FCX",
+     "name": "프리포트 맥모란",
+     "industry": "Copper",
+     "ret1d": 12.53,
+     "rnk1": 8.97,
+     "rnk3": 84.63,
+     "rnk6": 53.43
     },
     {
-     "ticker": "CVLT",
-     "name": "컴볼트 시스템스",
-     "industry": "Software - Application",
-     "ret1d": 5.28,
-     "rnk1": 2.03,
+     "ticker": "NRP",
+     "name": "내추럴 리소스 파트너스",
+     "industry": "Thermal Coal",
+     "ret1d": 7.32,
+     "rnk1": 2.75,
      "rnk3": 4.01,
-     "rnk6": 8.79
+     "rnk6": 4.28
     },
     {
-     "ticker": "SENEB",
-     "name": "세네카 푸즈 B",
-     "industry": "Packaged Foods",
-     "ret1d": 5.03,
-     "rnk1": 13.21,
-     "rnk3": 29.62,
-     "rnk6": 34.67
+     "ticker": "SLGL",
+     "name": "솔 젤 테크놀로지스",
+     "industry": "Biotechnology",
+     "ret1d": 7.11,
+     "rnk1": 4.91,
+     "rnk3": 0.05,
+     "rnk6": 0.14
     }
    ],
    "industries": [],
    "lone": [
-    "RBRK",
-    "CVLT",
-    "SENEB"
+    "FCX",
+    "NRP",
+    "SLGL"
    ],
    "news": [
     {
-     "ticker": "RBRK",
-     "date": "2026-12-21",
-     "publisher": "BNK Invest",
-     "title": "RBRK Crosses Above Average Analyst Target",
-     "url": "https://www.nasdaq.com/articles/rbrk-crosses-above-average-analyst-target"
-    },
-    {
-     "ticker": "RBRK",
-     "date": "2026-12-17",
+     "ticker": "FCX",
+     "date": "2026-12-31",
      "publisher": "Zacks",
-     "title": "Rubrik, Inc. (RBRK) is a Top-Ranked Momentum Stock: Should You Buy?",
-     "url": "https://www.nasdaq.com/articles/rubrik-inc-rbrk-top-ranked-momentum-stock-should-you-buy"
+     "title": "Why Freeport-McMoRan (FCX) is a Top Growth Stock for the Long-Term",
+     "url": "https://www.nasdaq.com/articles/why-freeport-mcmoran-fcx-top-growth-stock-long-term"
     },
     {
-     "ticker": "RBRK",
-     "date": "2026-12-04",
-     "publisher": "The Motley Fool",
-     "title": "Cybersecurity Stock Rubrik Has Nearly Quadrupled Since Its IPO. Could It Still Make You a Millionaire?",
-     "url": "https://www.nasdaq.com/articles/cybersecurity-stock-rubrik-has-nearly-quadrupled-its-ipo-could-it-still-make-you"
+     "ticker": "FCX",
+     "date": "2026-12-31",
+     "publisher": "Zacks",
+     "title": "Investors Heavily Search Freeport-McMoRan Inc. (FCX): Here is What You Need to Know",
+     "url": "https://www.nasdaq.com/articles/investors-heavily-search-freeport-mcmoran-inc-fcx-here-what-you-need-know-0"
     },
     {
-     "ticker": "RBRK",
-     "date": "2026-12-03",
-     "publisher": "The Motley Fool",
-     "title": "Rubrik: 3 Key Takeaways for Long-Term Investors",
-     "url": "https://www.nasdaq.com/articles/rubrik-3-key-takeaways-long-term-investors"
-    },
-    {
-     "ticker": "RBRK",
-     "date": "2026-12-01",
-     "publisher": "CNBC",
-     "title": "Tuesday, December 1, 2026: Cramer says own this pharmaceutical stock if you don’t already",
-     "url": "https://www.cnbc.com/investingclub/video/2026/12/01/tuesday-december-1-2026-cramer-says-that-this-consumer-stock-is-the-best.html"
-    },
-    {
-     "ticker": "RBRK",
-     "date": "2026-12-01",
-     "publisher": "CNBC",
-     "title": "Cramer’s Stop Trading: Rubrik, Inc.",
-     "url": "https://www.cnbc.com/video/2026/12/01/crameras-stop-trading-rubrik-inc.html"
-    },
-    {
-     "ticker": "RBRK",
-     "date": "2026-11-30",
-     "publisher": "CNBC",
-     "title": "Rubrik CEO Bipul Sinha goes one-on-one with Jim Cramer",
-     "url": "https://www.cnbc.com/investingclub/video/2026/11/30/rubrik-ceo-bipul-sinha-goes-one-on-one-with-jim-cramer.html"
-    },
-    {
-     "ticker": "CVLT",
+     "ticker": "FCX",
      "date": "2026-12-29",
      "publisher": "Zacks",
-     "title": "Brokers Suggest Investing in Commvault (CVLT): Read This Before Placing a Bet",
-     "url": "https://www.nasdaq.com/articles/brokers-suggest-investing-commvault-cvlt-read-placing-bet-1"
+     "title": "Freeport-McMoRan (FCX) Sees a More Significant Dip Than Broader Market: Some Facts to Know",
+     "url": "https://www.nasdaq.com/articles/freeport-mcmoran-fcx-sees-more-significant-dip-broader-market-some-facts-know-1"
     },
     {
-     "ticker": "CVLT",
-     "date": "2026-12-17",
+     "ticker": "FCX",
+     "date": "2026-12-24",
+     "publisher": "Zacks",
+     "title": "Here's Why Freeport-McMoRan (FCX) is a Strong Value Stock",
+     "url": "https://www.nasdaq.com/articles/heres-why-freeport-mcmoran-fcx-strong-value-stock-0"
+    },
+    {
+     "ticker": "FCX",
+     "date": "2026-12-31",
+     "publisher": "CNBC",
+     "title": "Our top 10 things to watch in the stock market Thursday",
+     "url": "https://www.cnbc.com/investingclub/2026/12/31/our-top-10-things-to-watch-in-the-stock-market-thursday.html"
+    },
+    {
+     "ticker": "FCX",
+     "date": "2026-12-31",
+     "publisher": "CNBC",
+     "title": "Copper prices jump the most since July 2025 after Trump’s 15% tariff",
+     "url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html"
+    },
+    {
+     "ticker": "FCX",
+     "date": "2026-12-31",
+     "publisher": "CNBC",
+     "title": "Stocks making the biggest moves Thursday: Moderna, Freeport-McMoRan, Anthropic & more",
+     "url": "https://www.cnbc.com/2026/12/31/stocks-moving-the-most-today-live-updates.html"
+    },
+    {
+     "ticker": "NRP",
+     "date": "2026-12-29",
      "publisher": "The Motley Fool",
-     "title": "Commvault's 2027 Outlook: SaaS Platform Adoption Drives Scaled Recurring Revenue Growth",
-     "url": "https://www.nasdaq.com/articles/commvaults-2027-outlook-saas-platform-adoption-drives-scaled-recurring-revenue-growth"
+     "title": "3 Earnings Notes From Natural Resource Management",
+     "url": "https://www.nasdaq.com/articles/3-earnings-notes-natural-resource-management"
     },
     {
-     "ticker": "CVLT",
-     "date": "2026-12-15",
+     "ticker": "NRP",
+     "date": "2026-11-08",
+     "publisher": "MarketBeat",
+     "title": "Natural Resource Partners Q3 Earnings Call Highlights",
+     "url": "https://www.nasdaq.com/articles/natural-resource-partners-q3-earnings-call-highlights"
+    },
+    {
+     "ticker": "NRP",
+     "date": "2026-11-06",
      "publisher": "Zacks",
-     "title": "Commvault Systems (CVLT) Advances While Market Declines: Some Information for Investors",
-     "url": "https://www.nasdaq.com/articles/commvault-systems-cvlt-advances-while-market-declines-some-information-investors-1"
+     "title": "NRP Stock Gains Marginally Despite Y/Y Earnings Decline in Q3",
+     "url": "https://www.nasdaq.com/articles/nrp-stock-gains-marginally-despite-y-y-earnings-decline-q3"
     },
     {
-     "ticker": "CVLT",
-     "date": "2026-12-09",
-     "publisher": "Zacks",
-     "title": "Commvault Systems (CVLT) Stock Sinks As Market Gains: Here's Why",
-     "url": "https://www.nasdaq.com/articles/commvault-systems-cvlt-stock-sinks-market-gains-heres-why"
+     "ticker": "NRP",
+     "date": "2026-11-04",
+     "publisher": "The Motley Fool",
+     "title": "Natural Resource (NRP) Q3 2026 Earnings Call Transcript",
+     "url": "https://www.nasdaq.com/articles/natural-resource-nrp-q3-2026-earnings-call-transcript"
     },
     {
-     "ticker": "CVLT",
-     "date": "2026-11-12",
-     "publisher": "CNBC",
-     "title": "Cramer's lightning round: 'I'm going to say no to Texas Pacific",
-     "url": "https://www.cnbc.com/2026/11/12/cramers-lightning-round-im-going-to-say-no-to-texas-pacific.html"
+     "ticker": "SLGL",
+     "date": "2026-12-30",
+     "publisher": "RTTNews",
+     "title": "Sol-Gel (SLGL) Changes Name To Sol-Gel Therapeutics Effective December 31",
+     "url": "https://www.nasdaq.com/articles/sol-gel-slgl-changes-name-sol-gel-therapeutics-effective-december-31"
     },
     {
-     "ticker": "CVLT",
-     "date": "2026-11-12",
-     "publisher": "CNBC",
-     "title": "Lightning Round: I'm saying 'no' to Texas Pacific, says Jim Cramer",
-     "url": "https://www.cnbc.com/video/2026/11/12/lightning-round-im-saying-no-to-texas-pacific-says-jim-cramer.html"
-    },
-    {
-     "ticker": "CVLT",
-     "date": "2026-11-10",
-     "publisher": "CNBC",
-     "title": "Commvault CEO on AI security, Nvidia, data recovery",
-     "url": "https://www.cnbc.com/video/2026/11/10/commvault-ceo-on-ai-security-nvidia-data-recovery.html"
-    },
-    {
-     "ticker": "SENEB",
-     "date": "2026-10-23",
+     "ticker": "SLGL",
+     "date": "2026-12-01",
      "publisher": "Fintel",
-     "title": "Seneca Foods Consensus Price Target Raised by 11.65% to $227.73",
-     "url": "https://www.nasdaq.com/articles/seneca-foods-consensus-price-target-raised-1165-22773"
+     "title": "Sol-Gel Technologies Announces $15 Million in Proceeds from Warrant Exercise on Original Terms",
+     "url": "https://www.nasdaq.com/articles/sol-gel-technologies-announces-15-million-proceeds-warrant-exercise-original-terms"
     },
     {
-     "ticker": "SENEB",
-     "date": "2026-09-03",
-     "publisher": "CNBC",
-     "title": "Cramer's lightning round: Nuvation Bio 'is a pure spec'",
-     "url": "https://www.cnbc.com/2026/09/03/cramers-lightning-round-nuvation-bio-is-a-pure-spec.html"
+     "ticker": "SLGL",
+     "date": "2026-12-01",
+     "publisher": "Zacks",
+     "title": "Recent Price Trend in SolGel Technologies (SLGL) is Your Friend, Here's Why",
+     "url": "https://www.nasdaq.com/articles/recent-price-trend-solgel-technologies-slgl-your-friend-heres-why"
     },
     {
-     "ticker": "SENEB",
-     "date": "2026-09-10",
-     "publisher": "CNBC",
-     "title": "Jim Cramer weighs if it is worth taking a bite out of Seneca Foods",
-     "url": "https://www.cnbc.com/video/2026/09/10/jim-cramer-weighs-if-it-is-worth-taking-a-bite-out-of-seneca-foods.html"
+     "ticker": "SLGL",
+     "date": "2026-11-30",
+     "publisher": "MarketBeat",
+     "title": "Sol-Gel Technologies' Skin Cancer Gel Meets Phase 3 Goal, With FDA Filing Planned in 2027",
+     "url": "https://www.nasdaq.com/articles/sol-gel-technologies-skin-cancer-gel-meets-phase-3-goal-fda-filing-planned-2027"
     }
    ],
    "research": [
     {
-     "ticker": "RBRK",
-     "company": "기업 데이터를 해킹·랜섬웨어(몸값 요구 악성코드)에서 지키고 복구해 주는 보안 소프트웨어 회사. 구독형으로 돈을 벌고, 최근 AI 관련 수요가 늘고 있다.",
+     "ticker": "SLGL",
+     "company": "피부질환 치료제를 개발하는 이스라엘 계열 바이오 기업. 고리인 증후군(피부암이 반복되는 희귀 유전병)용 겔 SGT-610이 핵심 파이프라인이다.",
      "whyRose": [
-      "2026년 8~10월 분기 매출이 4억 6,151만 달러로 1년 전보다 31.8% 늘었다. 영업적자는 5,841만 달러로 1년 전보다 22.6% 줄었다."
-     ]
-    },
-    {
-     "ticker": "SENEB",
-     "company": "미국 중서부 등에서 냉동·통조림 채소와 과일을 만들어 유통업체와 식품 회사에 파는 포장식품 회사. 시가총액은 약 2.9억 달러로 작은 편이다.",
-     "whyRose": [
-      "최근 분기(2026년 9월 26일 마감) 매출이 4억 9,259만 달러로 1년 전보다 7.1% 늘어 외형 성장이 이어졌다.",
-      "직전 분기(6월 27일 마감)는 매출이 36.2%, 순이익이 31.1% 늘어 올해 중반 실적 개선 폭이 컸다.",
-      "증권사 목표주가 평균이 10월 23일 11.65% 올라 227.73달러가 되면서 시장의 눈높이가 올라갔다."
+      "SGT-610 3상 임상이 주요 평가 목표를 달성했다. 새 얼굴 피부암 발생이 53% 감소했다.",
+      "결과 발표 당일 시간외에서 주가가 217% 급등했다. FDA 신청은 2027년에 낸다는 계획이다.",
+      "결과 발표 직후 워런트(정해진 가격에 주식을 살 권리)가 행사돼 1,500만 달러가 들어왔다."
      ]
     }
    ]
@@ -191,212 +170,213 @@
      "ticker": "MOD",
      "name": "모덱서스 솔루션스",
      "industry": "Auto Parts",
-     "ret1d": -0.09,
+     "ret1d": -0.05,
      "rnk1": 0.05,
-     "rnk3": 1.67,
-     "rnk6": 37.29
+     "rnk3": 2.66,
+     "rnk6": 28.18
     },
     {
      "ticker": "RBRK",
      "name": "루브릭",
      "industry": "Software - Infrastructure",
-     "ret1d": 10.17,
+     "ret1d": 2.03,
      "rnk1": 0.14,
-     "rnk3": 2.75,
+     "rnk3": 2.57,
      "rnk6": 0.68
     },
     {
      "ticker": "WHLRL",
      "name": "Wheeler Real Estate Investment Trust, Inc.",
      "industry": "N/A",
-     "ret1d": 1.44,
+     "ret1d": 1.41,
      "rnk1": 0.23,
-     "rnk3": 69.48,
-     "rnk6": 59.02
+     "rnk3": 70.83,
+     "rnk6": 55.95
     },
     {
      "ticker": "FEIM",
      "name": "프리퀀시 일렉트로닉스",
      "industry": "Communication Equipment",
-     "ret1d": -2.23,
+     "ret1d": -1.8,
      "rnk1": 0.32,
-     "rnk3": 21.87,
-     "rnk6": 1.94
+     "rnk3": 26.38,
+     "rnk6": 1.22
     },
     {
      "ticker": "FTNT",
      "name": "포티넷",
      "industry": "Software - Infrastructure",
-     "ret1d": 3.27,
+     "ret1d": -0.54,
      "rnk1": 0.41,
-     "rnk3": 15.92,
-     "rnk6": 6.54
+     "rnk3": 20.6,
+     "rnk6": 6.9
     },
     {
      "ticker": "LSCC",
      "name": "래티스 세미컨덕터",
      "industry": "Semiconductors",
-     "ret1d": -0.46,
+     "ret1d": -2.22,
      "rnk1": 0.5,
-     "rnk3": 2.48,
-     "rnk6": 9.24
+     "rnk3": 3.38,
+     "rnk6": 6.63
     },
     {
      "ticker": "FFIV",
      "name": "F5",
      "industry": "Software - Infrastructure",
-     "ret1d": 1.94,
+     "ret1d": 0.1,
      "rnk1": 0.59,
-     "rnk3": 45.13,
-     "rnk6": 30.07
+     "rnk3": 46.57,
+     "rnk6": 24.84
     },
     {
      "ticker": "CSCO",
      "name": "시스코 시스템즈",
      "industry": "Communication Equipment",
-     "ret1d": 1.8,
+     "ret1d": -2.23,
      "rnk1": 0.68,
-     "rnk3": 8.25,
-     "rnk6": 23.04
-    },
-    {
-     "ticker": "PANW",
-     "name": "팔로 알토 네트웍스",
-     "industry": "Software - Infrastructure",
-     "ret1d": 3,
-     "rnk1": 0.77,
-     "rnk3": 4.19,
-     "rnk6": 2.3
+     "rnk3": 16.73,
+     "rnk6": 22.23
     },
     {
      "ticker": "AKAM",
      "name": "아카마이 테크놀로지",
      "industry": "Software - Infrastructure",
-     "ret1d": 2.72,
+     "ret1d": -2.15,
+     "rnk1": 0.77,
+     "rnk3": 18.62,
+     "rnk6": 44.77
+    },
+    {
+     "ticker": "PANW",
+     "name": "팔로 알토 네트웍스",
+     "industry": "Software - Infrastructure",
+     "ret1d": -1.67,
      "rnk1": 0.86,
-     "rnk3": 16.64,
-     "rnk6": 44.23
+     "rnk3": 6.99,
+     "rnk6": 2.93
     },
     {
      "ticker": "BAH",
      "name": "부즈 알렌 해밀턴 홀딩",
      "industry": "Consulting Services",
-     "ret1d": 2.38,
+     "ret1d": -1.18,
      "rnk1": 0.95,
-     "rnk3": 0.59,
-     "rnk6": 1.04
-    },
-    {
-     "ticker": "TXG",
-     "name": "10X 지노믹스",
-     "industry": "Medical Devices",
-     "ret1d": -1.03,
-     "rnk1": 1.04,
-     "rnk3": 88.77,
-     "rnk6": 1.76
+     "rnk3": 0.41,
+     "rnk6": 1.31
     },
     {
      "ticker": "NET",
      "name": "클라우드플레어",
      "industry": "Software - Infrastructure",
-     "ret1d": 4.9,
+     "ret1d": -1.58,
+     "rnk1": 1.04,
+     "rnk3": 14.65,
+     "rnk6": 3.11
+    },
+    {
+     "ticker": "CVLT",
+     "name": "컴볼트 시스템스",
+     "industry": "Software - Application",
+     "ret1d": 0.89,
      "rnk1": 1.13,
-     "rnk3": 17,
-     "rnk6": 2.84
+     "rnk3": 3.83,
+     "rnk6": 6.36
     },
     {
      "ticker": "AVAV",
      "name": "에어로바이런먼트",
      "industry": "Aerospace & Defense",
-     "ret1d": 0.34,
+     "ret1d": -1.01,
      "rnk1": 1.22,
-     "rnk3": 61.36,
-     "rnk6": 66.41
-    },
-    {
-     "ticker": "SHOP",
-     "name": "쇼피파이",
-     "industry": "Software - Application",
-     "ret1d": -0.69,
-     "rnk1": 1.31,
-     "rnk3": 26.28,
-     "rnk6": 4.55
+     "rnk3": 67.4,
+     "rnk6": 64.61
     },
     {
      "ticker": "P",
      "name": "에버퓨어",
      "industry": "Computer Hardware",
-     "ret1d": 2.6,
-     "rnk1": 1.4,
-     "rnk3": 53.52,
-     "rnk6": 1.31
+     "ret1d": -2.26,
+     "rnk1": 1.31,
+     "rnk3": 60.19,
+     "rnk6": 0.86
     },
     {
      "ticker": "IRTC",
      "name": "아이리듬 홀딩스",
      "industry": "Medical Devices",
-     "ret1d": 0.62,
-     "rnk1": 1.49,
-     "rnk3": 25.83,
-     "rnk6": 36.02
+     "ret1d": 0.42,
+     "rnk1": 1.4,
+     "rnk3": 19.34,
+     "rnk6": 38.91
     },
     {
-     "ticker": "QLYS",
-     "name": "퀄리스",
+     "ticker": "NTAP",
+     "name": "넷앱",
      "industry": "Software - Infrastructure",
-     "ret1d": 3.88,
+     "ret1d": -1.8,
+     "rnk1": 1.49,
+     "rnk3": 67.31,
+     "rnk6": 12.4
+    },
+    {
+     "ticker": "SHOP",
+     "name": "쇼피파이",
+     "industry": "Software - Application",
+     "ret1d": -2.24,
      "rnk1": 1.58,
-     "rnk3": 3.92,
-     "rnk6": 1.85
+     "rnk3": 34.22,
+     "rnk6": 5.28
     },
     {
      "ticker": "AXON",
      "name": "액손 엔터프라이즈",
      "industry": "Aerospace & Defense",
-     "ret1d": 0.8,
+     "ret1d": -2.3,
      "rnk1": 1.67,
-     "rnk3": 36.56,
-     "rnk6": 84.54
+     "rnk3": 43.78,
+     "rnk6": 83.81
+    },
+    {
+     "ticker": "QLYS",
+     "name": "퀄리스",
+     "industry": "Software - Infrastructure",
+     "ret1d": -2.23,
+     "rnk1": 1.76,
+     "rnk3": 5,
+     "rnk6": 1.94
+    },
+    {
+     "ticker": "RMBS",
+     "name": "램버스",
+     "industry": "Semiconductors",
+     "ret1d": 0.39,
+     "rnk1": 1.85,
+     "rnk3": 80.57,
+     "rnk6": 63.8
     },
     {
      "ticker": "OKTA",
      "name": "옥타",
      "industry": "Software - Infrastructure",
-     "ret1d": 4.76,
-     "rnk1": 1.76,
-     "rnk3": 16.1,
-     "rnk6": 0.86
-    },
-    {
-     "ticker": "HNGE",
-     "name": "힌지 헬스",
-     "industry": "Health Information Services",
-     "ret1d": 0.04,
-     "rnk1": 1.85,
-     "rnk3": 2.66,
-     "rnk6": 3.65
-    },
-    {
-     "ticker": "CHTR",
-     "name": "차터 커뮤니케이션스",
-     "industry": "Telecom Services",
-     "ret1d": -2.05,
+     "ret1d": -2,
      "rnk1": 1.94,
-     "rnk3": 0.32,
-     "rnk6": 6
+     "rnk3": 17,
+     "rnk6": 1.04
     }
    ],
    "industries": [
     {
      "industry": "Software - Infrastructure",
-     "count": 8,
+     "count": 9,
      "tickers": [
       "RBRK",
       "FTNT",
       "FFIV",
-      "PANW",
       "AKAM",
+      "PANW",
       "NET",
+      "NTAP",
       "QLYS",
       "OKTA"
      ]
@@ -410,11 +390,19 @@
      ]
     },
     {
-     "industry": "Medical Devices",
+     "industry": "Semiconductors",
      "count": 2,
      "tickers": [
-      "TXG",
-      "IRTC"
+      "LSCC",
+      "RMBS"
+     ]
+    },
+    {
+     "industry": "Software - Application",
+     "count": 2,
+     "tickers": [
+      "CVLT",
+      "SHOP"
      ]
     },
     {
@@ -429,12 +417,9 @@
    "lone": [
     "MOD",
     "WHLRL",
-    "LSCC",
     "BAH",
-    "SHOP",
     "P",
-    "HNGE",
-    "CHTR"
+    "IRTC"
    ],
    "news": [
     {
@@ -474,6 +459,13 @@
     },
     {
      "ticker": "RBRK",
+     "date": "2026-12-31",
+     "publisher": "The Motley Fool",
+     "title": "Why Rubrik Stock Crushed the Market on Wednesday",
+     "url": "https://www.nasdaq.com/articles/why-rubrik-stock-crushed-market-wednesday"
+    },
+    {
+     "ticker": "RBRK",
      "date": "2026-12-21",
      "publisher": "BNK Invest",
      "title": "RBRK Crosses Above Average Analyst Target",
@@ -492,13 +484,6 @@
      "publisher": "The Motley Fool",
      "title": "Cybersecurity Stock Rubrik Has Nearly Quadrupled Since Its IPO. Could It Still Make You a Millionaire?",
      "url": "https://www.nasdaq.com/articles/cybersecurity-stock-rubrik-has-nearly-quadrupled-its-ipo-could-it-still-make-you"
-    },
-    {
-     "ticker": "RBRK",
-     "date": "2026-12-03",
-     "publisher": "The Motley Fool",
-     "title": "Rubrik: 3 Key Takeaways for Long-Term Investors",
-     "url": "https://www.nasdaq.com/articles/rubrik-3-key-takeaways-long-term-investors"
     },
     {
      "ticker": "RBRK",
@@ -656,31 +641,31 @@
     },
     {
      "ticker": "CSCO",
+     "date": "2026-12-31",
+     "publisher": "Zacks",
+     "title": "Brokers Suggest Investing in Cisco (CSCO): Read This Before Placing a Bet",
+     "url": "https://www.nasdaq.com/articles/brokers-suggest-investing-cisco-csco-read-placing-bet"
+    },
+    {
+     "ticker": "CSCO",
+     "date": "2026-12-31",
+     "publisher": "The Motley Fool",
+     "title": "Why Cisco Stock Bumped Higher Today",
+     "url": "https://www.nasdaq.com/articles/why-cisco-stock-bumped-higher-today"
+    },
+    {
+     "ticker": "CSCO",
+     "date": "2026-12-30",
+     "publisher": "Zacks",
+     "title": "Cisco Systems (CSCO) Ascends While Market Falls: Some Facts to Note",
+     "url": "https://www.nasdaq.com/articles/cisco-systems-csco-ascends-while-market-falls-some-facts-note"
+    },
+    {
+     "ticker": "CSCO",
      "date": "2026-12-30",
      "publisher": "The Motley Fool",
      "title": "Cisco Systems Just Hit a New All-Time High. Is the Stock a Buy for 2027?",
      "url": "https://www.nasdaq.com/articles/cisco-systems-just-hit-new-all-time-high-stock-buy-2027"
-    },
-    {
-     "ticker": "CSCO",
-     "date": "2026-12-29",
-     "publisher": "Zacks",
-     "title": "Zacks.com featured highlights include Micron Technology, Cisco Systems and TD SYNNEX",
-     "url": "https://www.nasdaq.com/articles/zackscom-featured-highlights-include-micron-technology-cisco-systems-and-td-synnex"
-    },
-    {
-     "ticker": "CSCO",
-     "date": "2026-12-28",
-     "publisher": "Zacks",
-     "title": "Cisco's Networking Growth Accelerates: Can it Beat ANET & NVDA?",
-     "url": "https://www.nasdaq.com/articles/ciscos-networking-growth-accelerates-can-it-beat-anet-nvda"
-    },
-    {
-     "ticker": "CSCO",
-     "date": "2026-12-28",
-     "publisher": "Zacks",
-     "title": "Cisco Systems (CSCO)'s Technical Outlook is Bright After Key Golden Cross",
-     "url": "https://www.nasdaq.com/articles/cisco-systems-cscos-technical-outlook-bright-after-key-golden-cross"
     },
     {
      "ticker": "CSCO",
@@ -691,59 +676,24 @@
     },
     {
      "ticker": "CSCO",
-     "date": "2026-12-21",
+     "date": "2026-12-31",
      "publisher": "CNBC",
-     "title": "Jim Cramer on what investors should make of the gains in Cisco and Arista Networks",
-     "url": "https://www.cnbc.com/video/2026/12/21/jim-cramer-on-what-investors-should-make-of-the-gains-in-cisco-and-arista-networks.html"
+     "title": "The Investment Committee's year-end report card: Cisco, Taiwan Semi and Meta",
+     "url": "https://www.cnbc.com/video/2026/12/31/the-investment-committees-year-end-report-card-cisco-taiwan-semi-and-meta.html"
     },
     {
      "ticker": "CSCO",
-     "date": "2026-12-21",
+     "date": "2026-12-31",
      "publisher": "CNBC",
-     "title": "Think of Cisco and Arista as Linkedin for chips, says Jim Cramer",
-     "url": "https://www.cnbc.com/video/2026/12/21/think-of-cisco-and-arista-as-linkedin-for-chips-says-jim-cramer.html"
+     "title": "Watch CNBC's full interview with Niles Investment Management's Dan Niles",
+     "url": "https://www.cnbc.com/video/2026/12/31/watch-cnbcs-full-interview-with-niles-investment-managements-dan-niles.html"
     },
     {
-     "ticker": "PANW",
-     "date": "2026-12-30",
-     "publisher": "Zacks",
-     "title": "CRWD vs. PANW: Which Cybersecurity Stock Wins for 2027?",
-     "url": "https://www.nasdaq.com/articles/crwd-vs-panw-which-cybersecurity-stock-wins-2027"
-    },
-    {
-     "ticker": "PANW",
-     "date": "2026-12-29",
-     "publisher": "Zacks",
-     "title": "Palo Alto Networks (PANW) Ascends While Market Falls: Some Facts to Note",
-     "url": "https://www.nasdaq.com/articles/palo-alto-networks-panw-ascends-while-market-falls-some-facts-note"
-    },
-    {
-     "ticker": "PANW",
-     "date": "2026-12-28",
-     "publisher": "Zacks",
-     "title": "Here is What to Know Beyond Why Palo Alto Networks, Inc. (PANW) is a Trending Stock",
-     "url": "https://www.nasdaq.com/articles/here-what-know-beyond-why-palo-alto-networks-inc-panw-trending-stock-0"
-    },
-    {
-     "ticker": "PANW",
-     "date": "2026-12-30",
-     "publisher": "CNBC",
-     "title": "Elon Musk disputes a New York Times article that's pressuring SpaceX stock",
-     "url": "https://www.cnbc.com/investingclub/2026/12/30/elon-musk-disputes-a-new-york-times-article-thats-pressuring-spacex-stock.html"
-    },
-    {
-     "ticker": "PANW",
-     "date": "2026-12-30",
-     "publisher": "CNBC",
-     "title": "Palo Alto hits a record, shrugs off a downgrade — plus, a big win for GE Vernova",
-     "url": "https://www.cnbc.com/investingclub/2026/12/30/palo-alto-hits-a-record-shrugs-off-a-downgrade-plus-a-big-win-for-ge-vernova.html"
-    },
-    {
-     "ticker": "PANW",
-     "date": "2026-12-30",
-     "publisher": "CNBC",
-     "title": "Our top 10 things to watch in the stock market Wednesday",
-     "url": "https://www.cnbc.com/investingclub/2026/12/30/our-top-10-things-to-watch-in-the-stock-market-wednesday.html"
+     "ticker": "AKAM",
+     "date": "2026-12-31",
+     "publisher": "The Motley Fool",
+     "title": "Why Akamai Technologies Stock Was a Winner on Wednesday",
+     "url": "https://www.nasdaq.com/articles/why-akamai-technologies-stock-was-winner-wednesday"
     },
     {
      "ticker": "AKAM",
@@ -768,13 +718,6 @@
     },
     {
      "ticker": "AKAM",
-     "date": "2026-12-08",
-     "publisher": "Zacks",
-     "title": "LYFT or AKAM: Which Is the Better Value Stock Right Now?",
-     "url": "https://www.nasdaq.com/articles/lyft-or-akam-which-better-value-stock-right-now"
-    },
-    {
-     "ticker": "AKAM",
      "date": "2026-11-18",
      "publisher": "CNBC",
      "title": "Cramer's lightning round: Buy Qnity",
@@ -793,6 +736,41 @@
      "publisher": "CNBC",
      "title": "Stocks making big moves midday: Akamai Technologies, Genius Sports, People Inc",
      "url": "https://www.cnbc.com/2026/09/25/stocks-making-the-biggest-moves-midday-akam-geni-ppli.html"
+    },
+    {
+     "ticker": "PANW",
+     "date": "2026-12-30",
+     "publisher": "Zacks",
+     "title": "CRWD vs. PANW: Which Cybersecurity Stock Wins for 2027?",
+     "url": "https://www.nasdaq.com/articles/crwd-vs-panw-which-cybersecurity-stock-wins-2027"
+    },
+    {
+     "ticker": "PANW",
+     "date": "2026-12-29",
+     "publisher": "Zacks",
+     "title": "Palo Alto Networks (PANW) Ascends While Market Falls: Some Facts to Note",
+     "url": "https://www.nasdaq.com/articles/palo-alto-networks-panw-ascends-while-market-falls-some-facts-note"
+    },
+    {
+     "ticker": "PANW",
+     "date": "2026-12-30",
+     "publisher": "CNBC",
+     "title": "Thursday's stock stories: What’s likely to move the market in the next session",
+     "url": "https://www.cnbc.com/2026/12/30/thursdays-big-stock-stories-whats-likely-to-move-the-market.html"
+    },
+    {
+     "ticker": "PANW",
+     "date": "2026-12-30",
+     "publisher": "CNBC",
+     "title": "Elon Musk disputes a New York Times article that's pressuring SpaceX stock",
+     "url": "https://www.cnbc.com/investingclub/2026/12/30/elon-musk-disputes-a-new-york-times-article-thats-pressuring-spacex-stock.html"
+    },
+    {
+     "ticker": "PANW",
+     "date": "2026-12-30",
+     "publisher": "CNBC",
+     "title": "Palo Alto hits a record, shrugs off a downgrade — plus, a big win for GE Vernova",
+     "url": "https://www.cnbc.com/investingclub/2026/12/30/palo-alto-hits-a-record-shrugs-off-a-downgrade-plus-a-big-win-for-ge-vernova.html"
     },
     {
      "ticker": "BAH",
@@ -828,41 +806,6 @@
      "publisher": "CNBC",
      "title": "Booz Allen CEO Horacio Rozanski: AI and quantum raise cyber risk",
      "url": "https://www.cnbc.com/video/2026/12/04/booz-allen-ceo-horacio-rozanski-ai-and-quantum-raise-cyber-risk.html"
-    },
-    {
-     "ticker": "TXG",
-     "date": "2026-11-28",
-     "publisher": "The Motley Fool",
-     "title": "10x Genomics: 3 Key Takeaways for Long-Term Investors",
-     "url": "https://www.nasdaq.com/articles/10x-genomics-3-key-takeaways-long-term-investors"
-    },
-    {
-     "ticker": "TXG",
-     "date": "2026-11-06",
-     "publisher": "Zacks",
-     "title": "TXG Q3 Earnings Call Highlights Atera Launch and Raised Outlook",
-     "url": "https://www.nasdaq.com/articles/txg-q3-earnings-call-highlights-atera-launch-and-raised-outlook"
-    },
-    {
-     "ticker": "TXG",
-     "date": "2026-11-06",
-     "publisher": "MarketBeat",
-     "title": "What 10x Genomics (TXG) Said on Its Q3 Earnings Call",
-     "url": "https://www.nasdaq.com/articles/what-10x-genomics-txg-said-its-q3-earnings-call"
-    },
-    {
-     "ticker": "TXG",
-     "date": "2026-11-06",
-     "publisher": "Fintel",
-     "title": "10x Genomics, Inc. Reports Third Quarter 2026 Financial Results and Raises Full Year Revenue Guidance",
-     "url": "https://www.nasdaq.com/articles/10x-genomics-inc-reports-third-quarter-2026-financial-results-and-raises-full-year-revenue"
-    },
-    {
-     "ticker": "TXG",
-     "date": "2026-10-24",
-     "publisher": "CNBC",
-     "title": "We asked analysts what's behind the massive gains in biotech stocks",
-     "url": "https://www.cnbc.com/video/2026/10/24/we-asked-analysts-whats-behind-the-massive-gains-in-biotech-stocks.html"
     },
     {
      "ticker": "NET",
@@ -914,6 +857,62 @@
      "url": "https://www.cnbc.com/2026/12/14/cloudflare-ceo-ai-will-make-the-internet-safer-but-expect-some-disruption-first.html"
     },
     {
+     "ticker": "CVLT",
+     "date": "2026-12-29",
+     "publisher": "Zacks",
+     "title": "Brokers Suggest Investing in Commvault (CVLT): Read This Before Placing a Bet",
+     "url": "https://www.nasdaq.com/articles/brokers-suggest-investing-commvault-cvlt-read-placing-bet-1"
+    },
+    {
+     "ticker": "CVLT",
+     "date": "2026-12-17",
+     "publisher": "The Motley Fool",
+     "title": "Commvault's 2027 Outlook: SaaS Platform Adoption Drives Scaled Recurring Revenue Growth",
+     "url": "https://www.nasdaq.com/articles/commvaults-2027-outlook-saas-platform-adoption-drives-scaled-recurring-revenue-growth"
+    },
+    {
+     "ticker": "CVLT",
+     "date": "2026-12-15",
+     "publisher": "Zacks",
+     "title": "Commvault Systems (CVLT) Advances While Market Declines: Some Information for Investors",
+     "url": "https://www.nasdaq.com/articles/commvault-systems-cvlt-advances-while-market-declines-some-information-investors-1"
+    },
+    {
+     "ticker": "CVLT",
+     "date": "2026-12-09",
+     "publisher": "Zacks",
+     "title": "Commvault Systems (CVLT) Stock Sinks As Market Gains: Here's Why",
+     "url": "https://www.nasdaq.com/articles/commvault-systems-cvlt-stock-sinks-market-gains-heres-why"
+    },
+    {
+     "ticker": "CVLT",
+     "date": "2026-11-12",
+     "publisher": "CNBC",
+     "title": "Cramer's lightning round: 'I'm going to say no to Texas Pacific",
+     "url": "https://www.cnbc.com/2026/11/12/cramers-lightning-round-im-going-to-say-no-to-texas-pacific.html"
+    },
+    {
+     "ticker": "CVLT",
+     "date": "2026-11-12",
+     "publisher": "CNBC",
+     "title": "Lightning Round: I'm saying 'no' to Texas Pacific, says Jim Cramer",
+     "url": "https://www.cnbc.com/video/2026/11/12/lightning-round-im-saying-no-to-texas-pacific-says-jim-cramer.html"
+    },
+    {
+     "ticker": "CVLT",
+     "date": "2026-11-10",
+     "publisher": "CNBC",
+     "title": "Commvault CEO on AI security, Nvidia, data recovery",
+     "url": "https://www.cnbc.com/video/2026/11/10/commvault-ceo-on-ai-security-nvidia-data-recovery.html"
+    },
+    {
+     "ticker": "AVAV",
+     "date": "2026-12-31",
+     "publisher": "Zacks",
+     "title": "Here's How Much a $1000 Investment in AeroVironment Made 10 Years Ago Would Be Worth Today",
+     "url": "https://www.nasdaq.com/articles/heres-how-much-1000-investment-aerovironment-made-10-years-ago-would-be-worth-today"
+    },
+    {
      "ticker": "AVAV",
      "date": "2026-12-28",
      "publisher": "Zacks",
@@ -936,13 +935,6 @@
     },
     {
      "ticker": "AVAV",
-     "date": "2026-12-18",
-     "publisher": "Zacks",
-     "title": "Can AVAV's P550 Drone Create New Opportunities in the Defense Market?",
-     "url": "https://www.nasdaq.com/articles/can-avavs-p550-drone-create-new-opportunities-defense-market"
-    },
-    {
-     "ticker": "AVAV",
      "date": "2026-12-08",
      "publisher": "CNBC",
      "title": "Stocks making the biggest moves after hours: AeroVironment, Lululemon, Synopsys & more",
@@ -961,55 +953,6 @@
      "publisher": "CNBC",
      "title": "Stocks making the biggest moves premarket: Macy's, Meta, Apple, Novartis, more",
      "url": "https://www.cnbc.com/2026/09/10/stocks-making-the-biggest-moves-premarket-.html"
-    },
-    {
-     "ticker": "SHOP",
-     "date": "2026-12-29",
-     "publisher": "Zacks",
-     "title": "Shopify (SHOP) Increases Despite Market Slip: Here's What You Need to Know",
-     "url": "https://www.nasdaq.com/articles/shopify-shop-increases-despite-market-slip-heres-what-you-need-know"
-    },
-    {
-     "ticker": "SHOP",
-     "date": "2026-12-29",
-     "publisher": "Zacks",
-     "title": "Earnings Growth & Price Strength Make Shopify (SHOP) a Stock to Watch",
-     "url": "https://www.nasdaq.com/articles/earnings-growth-price-strength-make-shopify-shop-stock-watch-1"
-    },
-    {
-     "ticker": "SHOP",
-     "date": "2026-12-28",
-     "publisher": "Zacks",
-     "title": "SPT vs. SHOP: Which Stock Is the Better Value Option?",
-     "url": "https://www.nasdaq.com/articles/spt-vs-shop-which-stock-better-value-option"
-    },
-    {
-     "ticker": "SHOP",
-     "date": "2026-12-28",
-     "publisher": "Zacks",
-     "title": "Shopify Inc. (SHOP) Is a Trending Stock: Facts to Know Before Betting on It",
-     "url": "https://www.nasdaq.com/articles/shopify-inc-shop-trending-stock-facts-know-betting-it-0"
-    },
-    {
-     "ticker": "SHOP",
-     "date": "2026-12-29",
-     "publisher": "CNBC",
-     "title": "These are Wall Street analysts' favorite stocks heading into 2027",
-     "url": "https://www.cnbc.com/2026/12/29/2027-stock-picks-amazon-meta-navan-and-shopify.html"
-    },
-    {
-     "ticker": "SHOP",
-     "date": "2026-12-21",
-     "publisher": "CNBC",
-     "title": "This e-commerce software stock is emerging as an unlikely AI winner",
-     "url": "https://www.cnbc.com/2026/12/21/this-e-commerce-software-stock-is-emerging-as-an-unlikely-ai-winner.html"
-    },
-    {
-     "ticker": "SHOP",
-     "date": "2026-12-15",
-     "publisher": "CNBC",
-     "title": "Shopify's stock is setting up for a big move higher. Here's what the charts say",
-     "url": "https://www.cnbc.com/2026/12/15/shopifys-stock-is-setting-up-for-a-big-move-higher-heres-what-the-charts-say.html"
     },
     {
      "ticker": "P",
@@ -1096,6 +1039,146 @@
      "url": "https://www.cnbc.com/video/2026/11/10/opening-bell-november-10-2026.html"
     },
     {
+     "ticker": "NTAP",
+     "date": "2026-12-31",
+     "publisher": "Zacks",
+     "title": "NetApp (NTAP) Up 23% Since Last Earnings Report: Can It Continue?",
+     "url": "https://www.nasdaq.com/articles/netapp-ntap-23-last-earnings-report-can-it-continue"
+    },
+    {
+     "ticker": "NTAP",
+     "date": "2026-12-31",
+     "publisher": "Zacks",
+     "title": "NetApp, Inc. (NTAP) Is a Trending Stock: Facts to Know Before Betting on It",
+     "url": "https://www.nasdaq.com/articles/netapp-inc-ntap-trending-stock-facts-know-betting-it-0"
+    },
+    {
+     "ticker": "NTAP",
+     "date": "2026-12-29",
+     "publisher": "Zacks",
+     "title": "Everpure vs. NetApp: Which Data Storage Stock is the Better Buy?",
+     "url": "https://www.nasdaq.com/articles/everpure-vs-netapp-which-data-storage-stock-better-buy"
+    },
+    {
+     "ticker": "NTAP",
+     "date": "2026-12-29",
+     "publisher": "Zacks",
+     "title": "NetApp's $347M Free Cash Flow: Can Strong Growth Sustain Gains?",
+     "url": "https://www.nasdaq.com/articles/netapps-347m-free-cash-flow-can-strong-growth-sustain-gains"
+    },
+    {
+     "ticker": "NTAP",
+     "date": "2026-10-14",
+     "publisher": "CNBC",
+     "title": "Dell stock plunges 11%, leading data center sell-off as fears mount about 'AI timing'",
+     "url": "https://www.cnbc.com/2026/10/14/dell-stock-barclays-enterprise-ai.html"
+    },
+    {
+     "ticker": "NTAP",
+     "date": "2026-10-07",
+     "publisher": "CNBC",
+     "title": "NetApp has had a strong 2026. It could get even better, Evercore ISI says",
+     "url": "https://www.cnbc.com/2026/10/07/netapp-has-had-a-strong-2026-it-could-get-better-evercore-isi-says.html"
+    },
+    {
+     "ticker": "NTAP",
+     "date": "2026-10-06",
+     "publisher": "CNBC",
+     "title": "AI tech creators are responsible for building in the security controls",
+     "url": "https://www.cnbc.com/video/2026/10/06/ai-tech-creators-are-responsible-for-building-in-the-security-controls.html"
+    },
+    {
+     "ticker": "SHOP",
+     "date": "2026-12-29",
+     "publisher": "Zacks",
+     "title": "Shopify (SHOP) Increases Despite Market Slip: Here's What You Need to Know",
+     "url": "https://www.nasdaq.com/articles/shopify-shop-increases-despite-market-slip-heres-what-you-need-know"
+    },
+    {
+     "ticker": "SHOP",
+     "date": "2026-12-29",
+     "publisher": "Zacks",
+     "title": "Earnings Growth & Price Strength Make Shopify (SHOP) a Stock to Watch",
+     "url": "https://www.nasdaq.com/articles/earnings-growth-price-strength-make-shopify-shop-stock-watch-1"
+    },
+    {
+     "ticker": "SHOP",
+     "date": "2026-12-28",
+     "publisher": "Zacks",
+     "title": "SPT vs. SHOP: Which Stock Is the Better Value Option?",
+     "url": "https://www.nasdaq.com/articles/spt-vs-shop-which-stock-better-value-option"
+    },
+    {
+     "ticker": "SHOP",
+     "date": "2026-12-28",
+     "publisher": "Zacks",
+     "title": "Shopify Inc. (SHOP) Is a Trending Stock: Facts to Know Before Betting on It",
+     "url": "https://www.nasdaq.com/articles/shopify-inc-shop-trending-stock-facts-know-betting-it-0"
+    },
+    {
+     "ticker": "SHOP",
+     "date": "2026-12-29",
+     "publisher": "CNBC",
+     "title": "These are Wall Street analysts' favorite stocks heading into 2027",
+     "url": "https://www.cnbc.com/2026/12/29/2027-stock-picks-amazon-meta-navan-and-shopify.html"
+    },
+    {
+     "ticker": "SHOP",
+     "date": "2026-12-21",
+     "publisher": "CNBC",
+     "title": "This e-commerce software stock is emerging as an unlikely AI winner",
+     "url": "https://www.cnbc.com/2026/12/21/this-e-commerce-software-stock-is-emerging-as-an-unlikely-ai-winner.html"
+    },
+    {
+     "ticker": "SHOP",
+     "date": "2026-12-15",
+     "publisher": "CNBC",
+     "title": "Shopify's stock is setting up for a big move higher. Here's what the charts say",
+     "url": "https://www.cnbc.com/2026/12/15/shopifys-stock-is-setting-up-for-a-big-move-higher-heres-what-the-charts-say.html"
+    },
+    {
+     "ticker": "AXON",
+     "date": "2026-12-30",
+     "publisher": "The Motley Fool",
+     "title": "Axon Enterprise vs. Docusign: Which Stock Is a Better Buy for 2027?",
+     "url": "https://www.nasdaq.com/articles/axon-enterprise-vs-docusign-which-stock-better-buy-2027"
+    },
+    {
+     "ticker": "AXON",
+     "date": "2026-12-30",
+     "publisher": "Zacks",
+     "title": "Investors Heavily Search Axon Enterprise, Inc (AXON): Here is What You Need to Know",
+     "url": "https://www.nasdaq.com/articles/investors-heavily-search-axon-enterprise-inc-axon-here-what-you-need-know"
+    },
+    {
+     "ticker": "AXON",
+     "date": "2026-12-29",
+     "publisher": "Fintel",
+     "title": "Axon Enterprise, Inc. Completes Secondary Closing and Tender Offer Settlement for Skydio Investment",
+     "url": "https://www.nasdaq.com/articles/axon-enterprise-inc-completes-secondary-closing-and-tender-offer-settlement-skydio"
+    },
+    {
+     "ticker": "AXON",
+     "date": "2026-12-29",
+     "publisher": "Zacks",
+     "title": "Axon vs. Woodward: Which Aerospace & Defense Stock is a Better Pick?",
+     "url": "https://www.nasdaq.com/articles/axon-vs-woodward-which-aerospace-defense-stock-better-pick"
+    },
+    {
+     "ticker": "AXON",
+     "date": "2026-09-23",
+     "publisher": "CNBC",
+     "title": "Flock, Axon dodge Senate hearing after invite from Chair Josh Hawley",
+     "url": "https://www.cnbc.com/2026/09/23/flock-axon-senate-hearing-josh-hawley.html"
+    },
+    {
+     "ticker": "AXON",
+     "date": "2026-09-15",
+     "publisher": "CNBC",
+     "title": "Stocks making the biggest moves midday: Skyworks, Axon, Dave & Buster's, Revvity",
+     "url": "https://www.cnbc.com/2026/09/15/stocks-making-the-biggest-moves-midday-swks-axon-play-rvty.html"
+    },
+    {
      "ticker": "QLYS",
      "date": "2026-12-09",
      "publisher": "Zacks",
@@ -1131,46 +1214,60 @@
      "url": "https://www.cnbc.com/2026/09/14/ai-stocks-slowdown-amodei-altman.html"
     },
     {
-     "ticker": "AXON",
-     "date": "2026-12-30",
+     "ticker": "RMBS",
+     "date": "2026-12-28",
      "publisher": "Zacks",
-     "title": "Investors Heavily Search Axon Enterprise, Inc (AXON): Here is What You Need to Know",
-     "url": "https://www.nasdaq.com/articles/investors-heavily-search-axon-enterprise-inc-axon-here-what-you-need-know"
+     "title": "Can AI Infrastructure Demand Drive More Upside for Rambus Stock in 2027?",
+     "url": "https://www.nasdaq.com/articles/can-ai-infrastructure-demand-drive-more-upside-rambus-stock-2027"
     },
     {
-     "ticker": "AXON",
-     "date": "2026-12-29",
-     "publisher": "Fintel",
-     "title": "Axon Enterprise, Inc. Completes Secondary Closing and Tender Offer Settlement for Skydio Investment",
-     "url": "https://www.nasdaq.com/articles/axon-enterprise-inc-completes-secondary-closing-and-tender-offer-settlement-skydio"
-    },
-    {
-     "ticker": "AXON",
-     "date": "2026-12-29",
+     "ticker": "RMBS",
+     "date": "2026-11-25",
      "publisher": "Zacks",
-     "title": "Axon vs. Woodward: Which Aerospace & Defense Stock is a Better Pick?",
-     "url": "https://www.nasdaq.com/articles/axon-vs-woodward-which-aerospace-defense-stock-better-pick"
+     "title": "Should You Add RMBS to Your Portfolio After a 27.6% Decline in a Year?",
+     "url": "https://www.nasdaq.com/articles/should-you-add-rmbs-your-portfolio-after-276-decline-year"
     },
     {
-     "ticker": "AXON",
-     "date": "2026-12-23",
+     "ticker": "RMBS",
+     "date": "2026-11-10",
+     "publisher": "Zacks",
+     "title": "Rambus (RMBS) Upgraded to Strong Buy: What Does It Mean for the Stock?",
+     "url": "https://www.nasdaq.com/articles/rambus-rmbs-upgraded-strong-buy-what-does-it-mean-stock"
+    },
+    {
+     "ticker": "RMBS",
+     "date": "2026-11-09",
+     "publisher": "Zacks",
+     "title": "Rambus (RMBS) Forms 'Hammer Chart Pattern': Time for Bottom Fishing?",
+     "url": "https://www.nasdaq.com/articles/rambus-rmbs-forms-hammer-chart-pattern-time-bottom-fishing"
+    },
+    {
+     "ticker": "RMBS",
+     "date": "2026-12-07",
+     "publisher": "CNBC",
+     "title": "Rambus to benefit as crypto industry races to update encryption, per Susquehanna",
+     "url": "https://www.cnbc.com/2026/12/07/rambus-to-gain-as-crypto-industry-sweats-encryption-says-susquehanna.html"
+    },
+    {
+     "ticker": "RMBS",
+     "date": "2026-10-07",
+     "publisher": "CNBC",
+     "title": "Lightning Round: L3Harris should not be going down, says Jim Cramer",
+     "url": "https://www.cnbc.com/video/2026/10/07/lightning-round-l3harris-should-not-be-going-down-says-jim-cramer.html"
+    },
+    {
+     "ticker": "OKTA",
+     "date": "2026-12-31",
      "publisher": "The Motley Fool",
-     "title": "Axon Enterprise vs. Monday.com: Which Stock Is a Better Buy for 2027?",
-     "url": "https://www.nasdaq.com/articles/axon-enterprise-vs-mondaycom-which-stock-better-buy-2027"
+     "title": "Okta vs. UiPath: Which Software Infrastructure Stock Is a Better Buy for 2027?",
+     "url": "https://www.nasdaq.com/articles/okta-vs-uipath-which-software-infrastructure-stock-better-buy-2027"
     },
     {
-     "ticker": "AXON",
-     "date": "2026-09-23",
-     "publisher": "CNBC",
-     "title": "Flock, Axon dodge Senate hearing after invite from Chair Josh Hawley",
-     "url": "https://www.cnbc.com/2026/09/23/flock-axon-senate-hearing-josh-hawley.html"
-    },
-    {
-     "ticker": "AXON",
-     "date": "2026-09-15",
-     "publisher": "CNBC",
-     "title": "Stocks making the biggest moves midday: Skyworks, Axon, Dave & Buster's, Revvity",
-     "url": "https://www.cnbc.com/2026/09/15/stocks-making-the-biggest-moves-midday-swks-axon-play-rvty.html"
+     "ticker": "OKTA",
+     "date": "2026-12-31",
+     "publisher": "Zacks",
+     "title": "Why Is Okta (OKTA) Up 20.8% Since Last Earnings Report?",
+     "url": "https://www.nasdaq.com/articles/why-okta-okta-208-last-earnings-report"
     },
     {
      "ticker": "OKTA",
@@ -1185,20 +1282,6 @@
      "publisher": "The Motley Fool",
      "title": "Why Okta Stock Rallied on Tuesday",
      "url": "https://www.nasdaq.com/articles/why-okta-stock-rallied-tuesday-0"
-    },
-    {
-     "ticker": "OKTA",
-     "date": "2026-12-26",
-     "publisher": "The Motley Fool",
-     "title": "Monday.com vs. Okta: Which Tech Platform Is Seeing the Better Revenue Trend?",
-     "url": "https://www.nasdaq.com/articles/mondaycom-vs-okta-which-tech-platform-seeing-better-revenue-trend"
-    },
-    {
-     "ticker": "OKTA",
-     "date": "2026-12-26",
-     "publisher": "The Motley Fool",
-     "title": "Okta vs. Palantir Technologies: Which Infrastructure Software Stock Is a Better Buy for 2027?",
-     "url": "https://www.nasdaq.com/articles/okta-vs-palantir-technologies-which-infrastructure-software-stock-better-buy-2027"
     },
     {
      "ticker": "OKTA",
@@ -1220,90 +1303,6 @@
      "publisher": "CNBC",
      "title": "Okta sinks 8% as Q3 earnings beat but guidance comes in light",
      "url": "https://www.cnbc.com/2026/12/01/okta-okta-earnings-q3-2027-.html"
-    },
-    {
-     "ticker": "HNGE",
-     "date": "2026-12-23",
-     "publisher": "Zacks",
-     "title": "HNGE's SMB Push Adds a Higher-Margin Growth Channel Beyond Enterprise",
-     "url": "https://www.nasdaq.com/articles/hnges-smb-push-adds-higher-margin-growth-channel-beyond-enterprise"
-    },
-    {
-     "ticker": "HNGE",
-     "date": "2026-12-22",
-     "publisher": "Zacks",
-     "title": "Hinge Health vs. Teladoc: Which Digital Health Stock is the Better Buy?",
-     "url": "https://www.nasdaq.com/articles/hinge-health-vs-teladoc-which-digital-health-stock-better-buy"
-    },
-    {
-     "ticker": "HNGE",
-     "date": "2026-12-22",
-     "publisher": "Zacks",
-     "title": "The Zacks Analyst Blog Highlights Hinge Health, Privia Health and BrightSpring Health Services",
-     "url": "https://www.nasdaq.com/articles/zacks-analyst-blog-highlights-hinge-health-privia-health-and-brightspring-health-services"
-    },
-    {
-     "ticker": "HNGE",
-     "date": "2026-12-15",
-     "publisher": "Zacks",
-     "title": "Hinge Health Builds AI-Powered GI Care to Broaden Its Digital Platform",
-     "url": "https://www.nasdaq.com/articles/hinge-health-builds-ai-powered-gi-care-broaden-its-digital-platform"
-    },
-    {
-     "ticker": "HNGE",
-     "date": "2026-09-14",
-     "publisher": "CNBC",
-     "title": "Cramer's lightning round: Buy Energy Transfer",
-     "url": "https://www.cnbc.com/2026/09/14/cramers-lightning-round-buy-energy-transfer.html"
-    },
-    {
-     "ticker": "HNGE",
-     "date": "2026-09-08",
-     "publisher": "CNBC",
-     "title": "Jim Cramer says investors are too focused on AI stocks. Here’s where he says to look instead",
-     "url": "https://www.cnbc.com/2026/09/08/jim-cramer-investors-focused-ai-stocks.html"
-    },
-    {
-     "ticker": "HNGE",
-     "date": "2026-11-02",
-     "publisher": "CNBC",
-     "title": "Hinge Health CEO Daniel Perez goes one-on-one with JIm Cramer",
-     "url": "https://www.cnbc.com/investingclub/video/2026/11/02/hinge-health-ceo-daniel-perez-goes-one-on-one-with-jim-cramer.html"
-    },
-    {
-     "ticker": "CHTR",
-     "date": "2026-12-08",
-     "publisher": "MarketBeat",
-     "title": "Charter Communications Targets $2 Billion in Cuts to Revive Internet Growth",
-     "url": "https://www.nasdaq.com/articles/charter-communications-targets-2-billion-cuts-revive-internet-growth"
-    },
-    {
-     "ticker": "CHTR",
-     "date": "2026-11-12",
-     "publisher": "The Motley Fool",
-     "title": "Charter Communications: 3 Key Takeaways for Long-Term Investors",
-     "url": "https://www.nasdaq.com/articles/charter-communications-3-key-takeaways-long-term-investors"
-    },
-    {
-     "ticker": "CHTR",
-     "date": "2026-12-15",
-     "publisher": "CNBC",
-     "title": "Lakers accuse Charter of possible ‘theft’ in TV deal spat: Read letter",
-     "url": "https://www.cnbc.com/2026/12/15/read-the-lakers-response-to-the-threat-to-cancel-their-tv-contract.html"
-    },
-    {
-     "ticker": "CHTR",
-     "date": "2026-12-14",
-     "publisher": "CNBC",
-     "title": "Read the email threatening to end the Lakers' TV deal",
-     "url": "https://www.cnbc.com/2026/12/14/read-the-email-threatening-to-end-the-lakers-tv-deal.html"
-    },
-    {
-     "ticker": "CHTR",
-     "date": "2026-09-09",
-     "publisher": "CNBC",
-     "title": "Goldman Sachs' Communacopia: AI blowback, broadband and Disney's free tier",
-     "url": "https://www.cnbc.com/2026/09/09/goldman-sachs-communcacopia-technology-conference-ai.html"
     }
    ],
    "research": [
@@ -1358,11 +1357,8 @@
     },
     {
      "ticker": "FFIV",
-     "company": "기업 네트워크에서 앱 트래픽을 관리하고 보안을 지키는 소프트웨어·장비를 파는 회사. 최근에는 AI 보안 제품으로 사업을 넓히고 있다.",
-     "whyRose": [
-      "공시 다음 날 주가가 18.1% 급등했다는 기사가 나왔다.",
-      "직전 분기(9월 마감) 매출은 9억 1,743만 달러로 1년 전보다 13.3% 늘었다."
-     ]
+     "company": "기업 네트워크 트래픽을 관리하고 보안을 지키는 소프트웨어·장비를 파는 회사. 최근 AI 에이전트 보안 기업 인수를 발표했다.",
+     "whyRose": []
     },
     {
      "ticker": "CSCO",
@@ -1374,21 +1370,18 @@
      ]
     },
     {
-     "ticker": "PANW",
-     "company": "기업·정부용 사이버 보안 제품을 구독 방식으로 파는 회사. 방화벽, 클라우드 보안, 보안 운영 소프트웨어를 한데 묶은 플랫폼이 주력이다.",
-     "whyRose": [
-      "11월 18일 발표한 분기 실적이 시장 예상을 넘었다. 매출은 34.5억 달러로 증권사 예상 평균보다 4.2% 많았고, 성장률은 세 분기 연속 높아졌다.",
-      "회사가 올해 전망을 모든 항목에서 올렸다. 차세대 보안의 연간 반복 매출(ARR)이 97.3억 달러로 66% 늘었다는 점이 근거로 꼽힌다.",
-      "AI 시대 보안 수요가 커진다는 해석이 퍼졌다. AI가 만드는 취약점에 대응하려는 수요로 본업이 성장했다는 평가다.",
-      "12월에 AI 보안 스타트업 인수를 잇달아 발표했다. Clutch Security에 이어 Terra Security 인수로 AI 방어·공격 기능을 한 플랫폼에 모으겠다는 계획이다."
-     ]
-    },
-    {
      "ticker": "AKAM",
      "company": "CDN(콘텐츠 전송망)과 보안 서비스로 돈을 버는 인프라 소프트웨어 회사. 최근에는 AI 업체에 컴퓨팅 용량을 빌려주는 클라우드 사업을 키우고 있다.",
      "whyRose": [
       "12월 중순에는 2027년 클라우드 매출을 최대 13억 달러로 보는 전망이 나왔다. AI 수요가 클라우드 성장을 끌고 간다는 이야기다.",
       "11월 연속 계약 공시와 전력 부족으로 AI 주문을 거절할 정도라는 보도가 수요 강세를 뒷받침했다."
+     ]
+    },
+    {
+     "ticker": "PANW",
+     "company": "네트워크·클라우드·AI 보안 플랫폼을 구독 형태로 파는 세계 최대급 사이버보안 회사. 차세대 보안 연간 반복매출(ARR)이 빠르게 늘고 있다.",
+     "whyRose": [
+      "AI 때문에 늘어난 보안 취약점 대응 수요가 본업 성장을 끌었다. 차세대 보안 ARR(연간 반복매출)이 97.3억 달러로 66% 증가했다."
      ]
     },
     {
@@ -1401,11 +1394,20 @@
      ]
     },
     {
-     "ticker": "TXG",
-     "company": "단일 세포·공간 분석용 유전체 분석 장비와 소모품을 연구기관과 제약사에 파는 회사. 장비를 깔아 두고 시약 소모품을 반복 판매하는 구조다.",
+     "ticker": "NET",
+     "company": "전 세계 웹사이트의 보안·속도·네트워크 서비스를 구독 형태로 파는 클라우드 인프라 회사. 최근에는 AI 기업의 서버 연산 수요까지 사업 영역을 넓히고 있다.",
      "whyRose": [
-      "11월 초 3분기 실적에서 연간 매출 전망을 올렸다. 시장 예상보다 매출이 많았고, 적자 폭도 1년 전보다 줄었다.",
-      "신제품 Atera 출시가 실적 설명회의 핵심 화제였다. 신제품이 다음 성장 동력이라는 기대가 주가를 받친 것으로 보인다."
+      "미국 비공개 대형 AI 기업과 7년간 86억 달러 규모 계약을 맺었다. 네트워크·보안 위주였던 사업이 서버 연산(CPU) 인프라까지 넓어진다는 기대가 생겼다.",
+      "가장 최근 분기(9월 말) 매출은 7억 8,251만 달러로 1년 전보다 39.2% 늘었다.",
+      "계약 소식 이후 언론이 올해 70% 넘게 오른 종목으로 주목하며 매수 관심이 이어졌고, 주가는 12월 30일 52주 최고가를 새로 썼다."
+     ]
+    },
+    {
+     "ticker": "CVLT",
+     "company": "기업 데이터를 백업하고 사이버 공격 뒤 복구해 주는 소프트웨어 회사. 구독형 클라우드 플랫폼 비중이 커지며 반복 매출이 늘고 있다.",
+     "whyRose": [
+      "7~9월 분기 영업이익이 3,038만 달러로 1년 전보다 143% 늘었다. 매출도 3억 1,239만 달러로 13% 증가했고 영업이익률은 9.7%로 올랐다.",
+      "12월 중순 매체들은 구독형 플랫폼 도입이 반복 매출 성장을 이끈다고 평가했다. 12월 초에는 하루 7.5% 오르는 등 주가 강세가 이어졌다."
      ]
     },
     {
@@ -1415,6 +1417,23 @@
       "8월 기준 분기 적자였던 영업이익이 10월 분기에 약 715만 달러 흑자로 바뀌었다. 매출도 5억 4,947만 달러로 1년 전보다 16.3% 늘었다.",
       "12월 8일 실적 발표 직후 시간외 급등락 종목으로 꼽혔고, 이후 주 중 주가가 크게 올랐다는 기사가 나왔다.",
       "증권사 투자의견 상향과 사상 최대 수주 잔고 기사가 이어지며 매수세를 부추겼다."
+     ]
+    },
+    {
+     "ticker": "P",
+     "company": "기업용 데이터 저장장치(스토리지)와 관련 소프트웨어를 만드는 회사로, 옛 퓨어스토리지다. 최근에는 대형 클라우드 업체(하이퍼스케일러)에 납품하는 매출이 빠르게 늘고 있다.",
+     "whyRose": [
+      "11월 1일 끝난 분기 매출이 14.6억 달러로 1년 전보다 51.4% 늘었다. 영업이익은 1.5억 달러로 178.3% 늘었고 영업이익률은 10.3%로 올랐다.",
+      "대형 클라우드 업체 두 곳과의 계약이 2028 회계연도 전망의 바탕이라고 CFO가 밝혔다. 이 매출이 성장을 이끈다는 기대가 모였다.",
+      "CEO도 실적 발표 뒤 대형 클라우드 업체 대상 매출이 매우 강하게 늘고 있다고 말했다."
+     ]
+    },
+    {
+     "ticker": "IRTC",
+     "company": "심장 부정맥을 진단하는 웨어러블 심전도 패치 서비스를 운영하는 의료기기 회사. 최근 분기 매출은 2억2천159만 달러로 1년 전보다 14.9% 늘었다.",
+     "whyRose": [
+      "12월 22일 미국 법무부와 잠정 합의했다는 소식이 나왔다. 법적 불확실성이 줄어든 점이 반등의 한 요인으로 보인다.",
+      "12월 16일 투자 분석 사이트가 투자의견을 매수로 올렸다. 이익 전망이 높아졌다는 취지의 평가다."
      ]
     },
     {
@@ -1428,19 +1447,30 @@
      ]
     },
     {
-     "ticker": "P",
-     "company": "기업용 데이터 저장장치(스토리지)와 관련 소프트웨어를 만드는 회사로, 옛 퓨어스토리지다. 최근에는 대형 클라우드 업체(하이퍼스케일러)에 납품하는 매출이 빠르게 늘고 있다.",
+     "ticker": "AXON",
+     "company": "경찰용 전기충격기(테이저)와 바디캠을 만들고, 영상 저장·분석 소프트웨어를 구독으로 파는 회사. 최근에는 드론과 드론 방어 사업으로 넓히고 있다.",
      "whyRose": [
-      "11월 1일 끝난 분기 매출이 14.6억 달러로 1년 전보다 51.4% 늘었다. 영업이익은 1.5억 달러로 178.3% 늘었고 영업이익률은 10.3%로 올랐다.",
-      "대형 클라우드 업체 두 곳과의 계약이 2028 회계연도 전망의 바탕이라고 CFO가 밝혔다. 이 매출이 성장을 이끈다는 기대가 모였다.",
-      "CEO도 실적 발표 뒤 대형 클라우드 업체 대상 매출이 매우 강하게 늘고 있다고 말했다."
+      "드론 방어 플랫폼 Dedrone이 강세라는 분석이 12월 말 나왔고, 성장 동력으로 주목받았습니다.",
+      "12월 29일 Skydio(드론 업체) 투자의 2차 종결과 공개매수 정산을 마쳤다고 공시했습니다."
      ]
     },
     {
-     "ticker": "CHTR",
-     "company": "미국 최대급 케이블 사업자로 인터넷·영상·휴대전화 서비스를 가입자에게 팔아 돈을 번다. 최근 인터넷 가입자 정체로 비용 절감에 나서고 있다.",
+     "ticker": "QLYS",
+     "company": "기업의 보안 취약점을 클라우드로 점검·관리하는 소프트웨어 회사 퀄리스. 구독형 매출이 중심이고 영업이익률이 30%대 중반으로 높다.",
      "whyRose": [
-      "회사가 20억 달러 규모 비용 절감으로 인터넷 성장을 되살리겠다는 계획이 12월 초 보도됐다. 이익 개선 기대가 붙은 것으로 보인다."
+      "9월 분기 매출은 1억 8,805만 달러로 1년 전보다 10.7% 늘었고, 영업이익은 6,629만 달러로 10.6% 늘었다. 영업이익률은 35.3%다.",
+      "11월 9일 실적 발표 이후 주가가 크게 올랐다. 12월 9일 기사는 실적 후 43.5% 상승이라고 전한다.",
+      "연방 정부 인증(FedRAMP류) 획득으로 공공 부문 사업 기반이 단단해졌다는 평가가 나왔다.",
+      "9월에는 AI 관련주가 약세일 때 사이버보안주가 강세를 보였다."
+     ]
+    },
+    {
+     "ticker": "OKTA",
+     "company": "기업용 로그인·신원 보안 소프트웨어를 구독 방식으로 파는 회사. 최근에는 AI 에이전트의 접근 권한을 관리하는 제품을 새 성장 동력으로 내세운다.",
+     "whyRose": [
+      "매출은 8억3,400만 달러로 12.4% 증가했고 영업이익률은 12.4%다. 이익 개선이 주가를 받치는 핵심 근거다.",
+      "증권사는 대형 고객 강세와 신제품 판매 증가로 향후 매출 성장이 다시 빨라질 것으로 봤다. AI 에이전트 관련 대형 계약과 개방형 표준 선점도 중장기 기대 요인으로 꼽혔다.",
+      "12월 29일 주가가 크게 올랐다는 기사가 나왔고, 12월 30일에는 월가의 강세 의견을 다룬 기사가 이어졌다. 최근 두 달 평균보다 가격이 오른 흐름에 매수세가 붙은 것으로 보이나, 구체적 원인은 확인하지 못했다."
      ]
     }
    ]
@@ -1455,8 +1485,8 @@
      "ticker": "SLGL",
      "name": "솔 젤 테크놀로지스",
      "industry": "Biotechnology",
-     "ret1d": -3.21,
-     "rnk1": 67.4,
+     "ret1d": 7.11,
+     "rnk1": 4.91,
      "rnk3": 0.05,
      "rnk6": 0.14
     },
@@ -1464,211 +1494,203 @@
      "ticker": "APP",
      "name": "앱러빈",
      "industry": "Advertising Agencies",
-     "ret1d": 0.24,
-     "rnk1": 3.38,
+     "ret1d": -0.38,
+     "rnk1": 2.39,
      "rnk3": 0.14,
-     "rnk6": 47.57
+     "rnk6": 23.85
     },
     {
      "ticker": "GKOS",
      "name": "글라우코스",
      "industry": "Medical Devices",
-     "ret1d": -0.56,
-     "rnk1": 21.06,
+     "ret1d": -0.46,
+     "rnk1": 16.73,
      "rnk3": 0.23,
-     "rnk6": 1.13
+     "rnk6": 0.95
     },
     {
      "ticker": "CHTR",
      "name": "차터 커뮤니케이션스",
      "industry": "Telecom Services",
-     "ret1d": -2.05,
-     "rnk1": 1.94,
+     "ret1d": -0.86,
+     "rnk1": 2.48,
      "rnk3": 0.32,
-     "rnk6": 6
-    },
-    {
-     "ticker": "MGRT",
-     "name": "메가 포춘",
-     "industry": "Information Technology Services",
-     "ret1d": 1.68,
-     "rnk1": 6.9,
-     "rnk3": 0.41,
-     "rnk6": 0.5
-    },
-    {
-     "ticker": "INSM",
-     "name": "인스메드",
-     "industry": "Biotechnology",
-     "ret1d": 0.04,
-     "rnk1": 38.73,
-     "rnk3": 0.5,
-     "rnk6": 4.1
+     "rnk6": 6.09
     },
     {
      "ticker": "BAH",
      "name": "부즈 알렌 해밀턴 홀딩",
      "industry": "Consulting Services",
-     "ret1d": 2.38,
+     "ret1d": -1.18,
      "rnk1": 0.95,
+     "rnk3": 0.41,
+     "rnk6": 1.31
+    },
+    {
+     "ticker": "INSM",
+     "name": "인스메드",
+     "industry": "Biotechnology",
+     "ret1d": -0.05,
+     "rnk1": 29.62,
+     "rnk3": 0.5,
+     "rnk6": 2.84
+    },
+    {
+     "ticker": "MGRT",
+     "name": "메가 포춘",
+     "industry": "Information Technology Services",
+     "ret1d": -4.2,
+     "rnk1": 5.82,
      "rnk3": 0.59,
-     "rnk6": 1.04
-    },
-    {
-     "ticker": "WING",
-     "name": "윙스톱",
-     "industry": "Restaurants",
-     "ret1d": -0.77,
-     "rnk1": 29.26,
-     "rnk3": 0.68,
-     "rnk6": 32.42
-    },
-    {
-     "ticker": "CHKP",
-     "name": "체크 포인트 소프트웨어 테크놀로지스",
-     "industry": "Software - Infrastructure",
-     "ret1d": 3.28,
-     "rnk1": 2.48,
-     "rnk3": 0.77,
-     "rnk6": 3.74
-    },
-    {
-     "ticker": "ZS",
-     "name": "지스케일러",
-     "industry": "Software - Infrastructure",
-     "ret1d": 3.64,
-     "rnk1": 2.57,
-     "rnk3": 0.86,
-     "rnk6": 0.32
+     "rnk6": 0.5
     },
     {
      "ticker": "RHLD",
      "name": "리절루트 홀딩스 매니지먼트",
      "industry": "Specialty Business Services",
-     "ret1d": -0.48,
-     "rnk1": 6.54,
-     "rnk3": 0.95,
-     "rnk6": 14.29
+     "ret1d": -1.33,
+     "rnk1": 4.73,
+     "rnk3": 0.68,
+     "rnk6": 8.7
     },
     {
      "ticker": "FCN",
      "name": "FTI 컨설팅",
      "industry": "Consulting Services",
-     "ret1d": -0.02,
-     "rnk1": 41.52,
-     "rnk3": 1.04,
-     "rnk6": 9.51
+     "ret1d": -0.4,
+     "rnk1": 49.01,
+     "rnk3": 0.77,
+     "rnk6": 11.14
     },
     {
      "ticker": "EPAM",
      "name": "이팸 시스템스",
      "industry": "Information Technology Services",
-     "ret1d": 0.48,
-     "rnk1": 47.84,
-     "rnk3": 1.13,
+     "ret1d": -0.02,
+     "rnk1": 50.54,
+     "rnk3": 0.86,
      "rnk6": 0.77
     },
     {
-     "ticker": "REGN",
-     "name": "리제네론 파머슈티컬스",
+     "ticker": "CHKP",
+     "name": "체크 포인트 소프트웨어 테크놀로지스",
+     "industry": "Software - Infrastructure",
+     "ret1d": -1.71,
+     "rnk1": 2.03,
+     "rnk3": 0.95,
+     "rnk6": 4.19
+    },
+    {
+     "ticker": "WING",
+     "name": "윙스톱",
+     "industry": "Restaurants",
+     "ret1d": -0.07,
+     "rnk1": 39.99,
+     "rnk3": 1.04,
+     "rnk6": 32.42
+    },
+    {
+     "ticker": "KYMR",
+     "name": "키메라 테라퓨틱스",
      "industry": "Biotechnology",
-     "ret1d": -0.94,
-     "rnk1": 12.94,
+     "ret1d": -0.2,
+     "rnk1": 94.36,
+     "rnk3": 1.13,
+     "rnk6": 5.37
+    },
+    {
+     "ticker": "ZS",
+     "name": "지스케일러",
+     "industry": "Software - Infrastructure",
+     "ret1d": -1.07,
+     "rnk1": 3.47,
      "rnk3": 1.22,
-     "rnk6": 2.66
-    },
-    {
-     "ticker": "CDW",
-     "name": "CDW",
-     "industry": "Information Technology Services",
-     "ret1d": 0.59,
-     "rnk1": 7.62,
-     "rnk3": 1.31,
-     "rnk6": 8.25
-    },
-    {
-     "ticker": "PLMR",
-     "name": "팔로마 홀딩스",
-     "industry": "Insurance - Property & Casualty",
-     "ret1d": 0.54,
-     "rnk1": 8.97,
-     "rnk3": 1.4,
-     "rnk6": 8.43
-    },
-    {
-     "ticker": "UI",
-     "name": "유비퀴티",
-     "industry": "Communication Equipment",
-     "ret1d": 1.19,
-     "rnk1": 2.39,
-     "rnk3": 1.49,
-     "rnk6": 2.75
-    },
-    {
-     "ticker": "CRAI",
-     "name": "CRA 인터내셔널",
-     "industry": "Consulting Services",
-     "ret1d": 1.3,
-     "rnk1": 26.74,
-     "rnk3": 1.58,
-     "rnk6": 3.83
-    },
-    {
-     "ticker": "MOD",
-     "name": "모덱서스 솔루션스",
-     "industry": "Auto Parts",
-     "ret1d": -0.09,
-     "rnk1": 0.05,
-     "rnk3": 1.67,
-     "rnk6": 37.29
+     "rnk6": 0.32
     },
     {
      "ticker": "RYTM",
      "name": "리듬 파머슈티컬스",
      "industry": "Biotechnology",
      "ret1d": 0.05,
-     "rnk1": 10.05,
-     "rnk3": 1.76,
-     "rnk6": 18.8
+     "rnk1": 8.34,
+     "rnk3": 1.31,
+     "rnk6": 15.64
     },
     {
-     "ticker": "KYMR",
-     "name": "키메라 테라퓨틱스",
+     "ticker": "IDXX",
+     "name": "아이덱스 래버러토리스",
+     "industry": "Diagnostics & Research",
+     "ret1d": -0.62,
+     "rnk1": 27.64,
+     "rnk3": 1.4,
+     "rnk6": 10.05
+    },
+    {
+     "ticker": "PLMR",
+     "name": "팔로마 홀딩스",
+     "industry": "Insurance - Property & Casualty",
+     "ret1d": -1.21,
+     "rnk1": 9.78,
+     "rnk3": 1.49,
+     "rnk6": 10.69
+    },
+    {
+     "ticker": "ORKA",
+     "name": "오루카 테라퓨틱스",
      "industry": "Biotechnology",
-     "ret1d": 0.92,
-     "rnk1": 89.59,
-     "rnk3": 1.85,
-     "rnk6": 11.41
+     "ret1d": -1.17,
+     "rnk1": 12.49,
+     "rnk3": 1.58,
+     "rnk6": 7.62
+    },
+    {
+     "ticker": "REGN",
+     "name": "리제네론 파머슈티컬스",
+     "industry": "Biotechnology",
+     "ret1d": -1.11,
+     "rnk1": 17,
+     "rnk3": 1.67,
+     "rnk6": 3.02
     },
     {
      "ticker": "CBOE",
      "name": "CBOE 글로벌 마켓",
      "industry": "Financial Data & Stock Exchanges",
      "ret1d": 0.66,
-     "rnk1": 15.64,
+     "rnk1": 12.4,
+     "rnk3": 1.76,
+     "rnk6": 4.91
+    },
+    {
+     "ticker": "CDW",
+     "name": "CDW",
+     "industry": "Information Technology Services",
+     "ret1d": -1.4,
+     "rnk1": 7.08,
+     "rnk3": 1.85,
+     "rnk6": 8.79
+    },
+    {
+     "ticker": "CRAI",
+     "name": "CRA 인터내셔널",
+     "industry": "Consulting Services",
+     "ret1d": -1.26,
+     "rnk1": 26.92,
      "rnk3": 1.94,
-     "rnk6": 4.64
+     "rnk6": 5
     }
    ],
    "industries": [
     {
      "industry": "Biotechnology",
-     "count": 5,
+     "count": 6,
      "tickers": [
       "SLGL",
       "INSM",
-      "REGN",
+      "KYMR",
       "RYTM",
-      "KYMR"
-     ]
-    },
-    {
-     "industry": "Information Technology Services",
-     "count": 3,
-     "tickers": [
-      "MGRT",
-      "EPAM",
-      "CDW"
+      "ORKA",
+      "REGN"
      ]
     },
     {
@@ -1678,6 +1700,15 @@
       "BAH",
       "FCN",
       "CRAI"
+     ]
+    },
+    {
+     "industry": "Information Technology Services",
+     "count": 3,
+     "tickers": [
+      "MGRT",
+      "EPAM",
+      "CDW"
      ]
     },
     {
@@ -1693,14 +1724,20 @@
     "APP",
     "GKOS",
     "CHTR",
-    "WING",
     "RHLD",
+    "WING",
+    "IDXX",
     "PLMR",
-    "UI",
-    "MOD",
     "CBOE"
    ],
    "news": [
+    {
+     "ticker": "SLGL",
+     "date": "2026-12-30",
+     "publisher": "RTTNews",
+     "title": "Sol-Gel (SLGL) Changes Name To Sol-Gel Therapeutics Effective December 31",
+     "url": "https://www.nasdaq.com/articles/sol-gel-slgl-changes-name-sol-gel-therapeutics-effective-december-31"
+    },
     {
      "ticker": "SLGL",
      "date": "2026-12-01",
@@ -1723,11 +1760,25 @@
      "url": "https://www.nasdaq.com/articles/sol-gel-technologies-skin-cancer-gel-meets-phase-3-goal-fda-filing-planned-2027"
     },
     {
-     "ticker": "SLGL",
-     "date": "2026-11-30",
-     "publisher": "RTTNews",
-     "title": "Sol-Gel (SLGL) Surges 217% In Premarket As Phase 3 Gorlin Trial Meets Primary Endpoint",
-     "url": "https://www.nasdaq.com/articles/sol-gel-slgl-surges-217-premarket-phase-3-gorlin-trial-meets-primary-endpoint"
+     "ticker": "APP",
+     "date": "2026-12-30",
+     "publisher": "Zacks",
+     "title": "Zeta Global vs. AppLovin: Which AI Ad Tech Stock is the Better Buy?",
+     "url": "https://www.nasdaq.com/articles/zeta-global-vs-applovin-which-ai-ad-tech-stock-better-buy"
+    },
+    {
+     "ticker": "APP",
+     "date": "2026-12-30",
+     "publisher": "Zacks",
+     "title": "AppLovin Corporation (APP) Is a Trending Stock: Facts to Know Before Betting on It",
+     "url": "https://www.nasdaq.com/articles/applovin-corporation-app-trending-stock-facts-know-betting-it-0"
+    },
+    {
+     "ticker": "APP",
+     "date": "2026-12-30",
+     "publisher": "The Motley Fool",
+     "title": "AppLovin vs. Snap: Revenue Trends Provide Key Insights for Investors About These Digital Ad Companies",
+     "url": "https://www.nasdaq.com/articles/applovin-vs-snap-revenue-trends-provide-key-insights-investors-about-these-digital-ad"
     },
     {
      "ticker": "APP",
@@ -1735,27 +1786,6 @@
      "publisher": "The Motley Fool",
      "title": "AppLovin vs. Trade Desk: Which Stock Is a Better Buy for 2027?",
      "url": "https://www.nasdaq.com/articles/applovin-vs-trade-desk-which-stock-better-buy-2027"
-    },
-    {
-     "ticker": "APP",
-     "date": "2026-12-29",
-     "publisher": "Zacks",
-     "title": "Why AppLovin (APP) is a Top Growth Stock for the Long-Term",
-     "url": "https://www.nasdaq.com/articles/why-applovin-app-top-growth-stock-long-term-0"
-    },
-    {
-     "ticker": "APP",
-     "date": "2026-12-29",
-     "publisher": "Zacks",
-     "title": "Wall Street Analysts Think AppLovin (APP) Is a Good Investment: Is It?",
-     "url": "https://www.nasdaq.com/articles/wall-street-analysts-think-applovin-app-good-investment-it"
-    },
-    {
-     "ticker": "APP",
-     "date": "2026-12-26",
-     "publisher": "The Motley Fool",
-     "title": "AppLovin vs. Pinterest: What Revenue Trends Over the Past Eight Quarters Tell Investors",
-     "url": "https://www.nasdaq.com/articles/applovin-vs-pinterest-what-revenue-trends-over-past-eight-quarters-tell-investors"
     },
     {
      "ticker": "APP",
@@ -1777,6 +1807,13 @@
      "publisher": "CNBC",
      "title": "Jefferies says this dip is a rare tech buying opportunity. 5 stocks to pick up",
      "url": "https://www.cnbc.com/2026/11/28/jefferies-says-this-dip-is-a-rare-tech-buying-opportunity-5-stocks-to-pick-up-now-.html"
+    },
+    {
+     "ticker": "GKOS",
+     "date": "2026-12-30",
+     "publisher": "Zacks",
+     "title": "Why Glaukos (GKOS) is a Top Momentum Stock for the Long-Term",
+     "url": "https://www.nasdaq.com/articles/why-glaukos-gkos-top-momentum-stock-long-term"
     },
     {
      "ticker": "GKOS",
@@ -1828,25 +1865,39 @@
      "url": "https://www.cnbc.com/2026/09/09/goldman-sachs-communcacopia-technology-conference-ai.html"
     },
     {
-     "ticker": "MGRT",
-     "date": "2026-06-11",
-     "publisher": "BNK Invest",
-     "title": "Oversold Conditions For Mega Fortune Company (MGRT)",
-     "url": "https://www.nasdaq.com/articles/oversold-conditions-mega-fortune-company-mgrt"
+     "ticker": "BAH",
+     "date": "2026-12-29",
+     "publisher": "Zacks",
+     "title": "Is Booz Allen Hamilton (BAH) Stock Outpacing Its Business Services Peers This Year?",
+     "url": "https://www.nasdaq.com/articles/booz-allen-hamilton-bah-stock-outpacing-its-business-services-peers-year"
     },
     {
-     "ticker": "MGRT",
-     "date": "2026-04-09",
-     "publisher": "The Motley Fool",
-     "title": "How Mega Fortune Stock Tripled This Week",
-     "url": "https://www.nasdaq.com/articles/how-mega-fortune-stock-tripled-week"
+     "ticker": "BAH",
+     "date": "2026-12-23",
+     "publisher": "Zacks",
+     "title": "Why Booz Allen Hamilton (BAH) is a Top Momentum Stock for the Long-Term",
+     "url": "https://www.nasdaq.com/articles/why-booz-allen-hamilton-bah-top-momentum-stock-long-term"
     },
     {
-     "ticker": "MGRT",
-     "date": "2025-07-17",
-     "publisher": "Quiver Quantitative",
-     "title": "Mega Fortune Company Limited Completes Initial Public Offering, Raising $15 Million",
-     "url": "https://www.nasdaq.com/articles/mega-fortune-company-limited-completes-initial-public-offering-raising-15-million"
+     "ticker": "BAH",
+     "date": "2026-12-16",
+     "publisher": "Zacks",
+     "title": "Here's Why Booz Allen Hamilton (BAH) is a Strong Value Stock",
+     "url": "https://www.nasdaq.com/articles/heres-why-booz-allen-hamilton-bah-strong-value-stock"
+    },
+    {
+     "ticker": "BAH",
+     "date": "2026-12-15",
+     "publisher": "Zacks",
+     "title": "Booz Allen Hamilton (BAH) Declines More Than Market: Some Information for Investors",
+     "url": "https://www.nasdaq.com/articles/booz-allen-hamilton-bah-declines-more-market-some-information-investors"
+    },
+    {
+     "ticker": "BAH",
+     "date": "2026-12-04",
+     "publisher": "CNBC",
+     "title": "Booz Allen CEO Horacio Rozanski: AI and quantum raise cyber risk",
+     "url": "https://www.cnbc.com/video/2026/12/04/booz-allen-ceo-horacio-rozanski-ai-and-quantum-raise-cyber-risk.html"
     },
     {
      "ticker": "INSM",
@@ -1898,151 +1949,25 @@
      "url": "https://www.cnbc.com/video/2026/11/24/cnbc-markets-now-november-24-2026.html"
     },
     {
-     "ticker": "BAH",
-     "date": "2026-12-29",
-     "publisher": "Zacks",
-     "title": "Is Booz Allen Hamilton (BAH) Stock Outpacing Its Business Services Peers This Year?",
-     "url": "https://www.nasdaq.com/articles/booz-allen-hamilton-bah-stock-outpacing-its-business-services-peers-year"
+     "ticker": "MGRT",
+     "date": "2026-06-11",
+     "publisher": "BNK Invest",
+     "title": "Oversold Conditions For Mega Fortune Company (MGRT)",
+     "url": "https://www.nasdaq.com/articles/oversold-conditions-mega-fortune-company-mgrt"
     },
     {
-     "ticker": "BAH",
-     "date": "2026-12-23",
-     "publisher": "Zacks",
-     "title": "Why Booz Allen Hamilton (BAH) is a Top Momentum Stock for the Long-Term",
-     "url": "https://www.nasdaq.com/articles/why-booz-allen-hamilton-bah-top-momentum-stock-long-term"
-    },
-    {
-     "ticker": "BAH",
-     "date": "2026-12-16",
-     "publisher": "Zacks",
-     "title": "Here's Why Booz Allen Hamilton (BAH) is a Strong Value Stock",
-     "url": "https://www.nasdaq.com/articles/heres-why-booz-allen-hamilton-bah-strong-value-stock"
-    },
-    {
-     "ticker": "BAH",
-     "date": "2026-12-15",
-     "publisher": "Zacks",
-     "title": "Booz Allen Hamilton (BAH) Declines More Than Market: Some Information for Investors",
-     "url": "https://www.nasdaq.com/articles/booz-allen-hamilton-bah-declines-more-market-some-information-investors"
-    },
-    {
-     "ticker": "BAH",
-     "date": "2026-12-04",
-     "publisher": "CNBC",
-     "title": "Booz Allen CEO Horacio Rozanski: AI and quantum raise cyber risk",
-     "url": "https://www.cnbc.com/video/2026/12/04/booz-allen-ceo-horacio-rozanski-ai-and-quantum-raise-cyber-risk.html"
-    },
-    {
-     "ticker": "WING",
-     "date": "2026-12-28",
-     "publisher": "Zacks",
-     "title": "Wingstop (WING) Is Considered a Good Investment by Brokers: Is That True?",
-     "url": "https://www.nasdaq.com/articles/wingstop-wing-considered-good-investment-brokers-true"
-    },
-    {
-     "ticker": "WING",
-     "date": "2026-12-28",
-     "publisher": "Zacks",
-     "title": "Marvell and Wingstop have been highlighted as Zacks Bull and Bear of the Day",
-     "url": "https://www.nasdaq.com/articles/marvell-and-wingstop-have-been-highlighted-zacks-bull-and-bear-day"
-    },
-    {
-     "ticker": "WING",
-     "date": "2026-12-25",
-     "publisher": "Zacks",
-     "title": "Bear of the Day: Wingstop (WING)",
-     "url": "https://www.nasdaq.com/articles/bear-day-wingstop-wing"
-    },
-    {
-     "ticker": "WING",
-     "date": "2026-12-24",
-     "publisher": "Zacks",
-     "title": "Wingstop (WING) Laps the Stock Market: Here's Why",
-     "url": "https://www.nasdaq.com/articles/wingstop-wing-laps-stock-market-heres-why-0"
-    },
-    {
-     "ticker": "WING",
-     "date": "2026-11-11",
-     "publisher": "CNBC",
-     "title": "Off the Charts: Investing opportunities in restaurant stocks",
-     "url": "https://www.cnbc.com/investingclub/video/2026/11/11/off-the-charts-investing-opportunities-in-restaurant-stocks.html"
-    },
-    {
-     "ticker": "CHKP",
-     "date": "2026-12-16",
-     "publisher": "MarketBeat",
-     "title": "Check Point Software Technologies Sees Firewall Growth Returning in Q2 2027",
-     "url": "https://www.nasdaq.com/articles/check-point-software-technologies-sees-firewall-growth-returning-q2-2027"
-    },
-    {
-     "ticker": "CHKP",
-     "date": "2026-12-09",
+     "ticker": "MGRT",
+     "date": "2026-04-09",
      "publisher": "The Motley Fool",
-     "title": "Check Point: 3 Key Takeaways for Long-Term Investors",
-     "url": "https://www.nasdaq.com/articles/check-point-3-key-takeaways-long-term-investors"
+     "title": "How Mega Fortune Stock Tripled This Week",
+     "url": "https://www.nasdaq.com/articles/how-mega-fortune-stock-tripled-week"
     },
     {
-     "ticker": "CHKP",
-     "date": "2026-12-09",
-     "publisher": "Fintel",
-     "title": "Check Point Software Announces the Appointment of Guy Rosen to its Board of Directors",
-     "url": "https://www.nasdaq.com/articles/check-point-software-announces-appointment-guy-rosen-its-board-directors"
-    },
-    {
-     "ticker": "CHKP",
-     "date": "2026-12-02",
-     "publisher": "Zacks",
-     "title": "Why Is Check Point (CHKP) Up 16.1% Since Last Earnings Report?",
-     "url": "https://www.nasdaq.com/articles/why-check-point-chkp-161-last-earnings-report"
-    },
-    {
-     "ticker": "CHKP",
-     "date": "2026-12-14",
-     "publisher": "CNBC",
-     "title": "UK says Russia ‘almost certainly’ behind energy cyberattack",
-     "url": "https://www.cnbc.com/2026/12/14/uk-cyberattack-russia-energy.html"
-    },
-    {
-     "ticker": "ZS",
-     "date": "2026-12-23",
-     "publisher": "Zacks",
-     "title": "Zscaler (ZS) Up 22.1% Since Last Earnings Report: Can It Continue?",
-     "url": "https://www.nasdaq.com/articles/zscaler-zs-221-last-earnings-report-can-it-continue"
-    },
-    {
-     "ticker": "ZS",
-     "date": "2026-12-23",
-     "publisher": "Zacks",
-     "title": "Zscaler, Inc. (ZS) is Attracting Investor Attention: Here is What You Should Know",
-     "url": "https://www.nasdaq.com/articles/zscaler-inc-zs-attracting-investor-attention-here-what-you-should-know-2"
-    },
-    {
-     "ticker": "ZS",
-     "date": "2026-12-22",
-     "publisher": "Zacks",
-     "title": "DELL vs. ZS: Should You Bet on AI Infrastructure or Cybersecurity?",
-     "url": "https://www.nasdaq.com/articles/dell-vs-zs-should-you-bet-ai-infrastructure-or-cybersecurity"
-    },
-    {
-     "ticker": "ZS",
-     "date": "2026-12-21",
-     "publisher": "CNBC",
-     "title": "AI trade in focus as Senate passes bill to tighten chip export controls",
-     "url": "https://www.cnbc.com/2026/12/21/briefing-room-chip-exports-nvidia.html"
-    },
-    {
-     "ticker": "ZS",
-     "date": "2026-12-03",
-     "publisher": "CNBC",
-     "title": "AI cyberattacks are overwhelming the firms meant to stop them",
-     "url": "https://www.cnbc.com/2026/12/03/ai-cybersecurity-post-quantum-encryption.html"
-    },
-    {
-     "ticker": "ZS",
-     "date": "2026-11-23",
-     "publisher": "CNBC",
-     "title": "CrowdStrike CEO defends Zscaler acquisition, calls it a 'winning combination'",
-     "url": "https://www.cnbc.com/2026/11/23/crowdstrike-zscaler-deal-ceo-george-kurtz.html"
+     "ticker": "MGRT",
+     "date": "2025-07-17",
+     "publisher": "Quiver Quantitative",
+     "title": "Mega Fortune Company Limited Completes Initial Public Offering, Raising $15 Million",
+     "url": "https://www.nasdaq.com/articles/mega-fortune-company-limited-completes-initial-public-offering-raising-15-million"
     },
     {
      "ticker": "RHLD",
@@ -2129,6 +2054,258 @@
      "url": "https://www.nasdaq.com/articles/why-epam-epam-top-momentum-stock-long-term"
     },
     {
+     "ticker": "CHKP",
+     "date": "2026-12-16",
+     "publisher": "MarketBeat",
+     "title": "Check Point Software Technologies Sees Firewall Growth Returning in Q2 2027",
+     "url": "https://www.nasdaq.com/articles/check-point-software-technologies-sees-firewall-growth-returning-q2-2027"
+    },
+    {
+     "ticker": "CHKP",
+     "date": "2026-12-09",
+     "publisher": "The Motley Fool",
+     "title": "Check Point: 3 Key Takeaways for Long-Term Investors",
+     "url": "https://www.nasdaq.com/articles/check-point-3-key-takeaways-long-term-investors"
+    },
+    {
+     "ticker": "CHKP",
+     "date": "2026-12-09",
+     "publisher": "Fintel",
+     "title": "Check Point Software Announces the Appointment of Guy Rosen to its Board of Directors",
+     "url": "https://www.nasdaq.com/articles/check-point-software-announces-appointment-guy-rosen-its-board-directors"
+    },
+    {
+     "ticker": "CHKP",
+     "date": "2026-12-02",
+     "publisher": "Zacks",
+     "title": "Why Is Check Point (CHKP) Up 16.1% Since Last Earnings Report?",
+     "url": "https://www.nasdaq.com/articles/why-check-point-chkp-161-last-earnings-report"
+    },
+    {
+     "ticker": "CHKP",
+     "date": "2026-12-14",
+     "publisher": "CNBC",
+     "title": "UK says Russia ‘almost certainly’ behind energy cyberattack",
+     "url": "https://www.cnbc.com/2026/12/14/uk-cyberattack-russia-energy.html"
+    },
+    {
+     "ticker": "WING",
+     "date": "2026-12-28",
+     "publisher": "Zacks",
+     "title": "Wingstop (WING) Is Considered a Good Investment by Brokers: Is That True?",
+     "url": "https://www.nasdaq.com/articles/wingstop-wing-considered-good-investment-brokers-true"
+    },
+    {
+     "ticker": "WING",
+     "date": "2026-12-28",
+     "publisher": "Zacks",
+     "title": "Marvell and Wingstop have been highlighted as Zacks Bull and Bear of the Day",
+     "url": "https://www.nasdaq.com/articles/marvell-and-wingstop-have-been-highlighted-zacks-bull-and-bear-day"
+    },
+    {
+     "ticker": "WING",
+     "date": "2026-12-25",
+     "publisher": "Zacks",
+     "title": "Bear of the Day: Wingstop (WING)",
+     "url": "https://www.nasdaq.com/articles/bear-day-wingstop-wing"
+    },
+    {
+     "ticker": "WING",
+     "date": "2026-12-24",
+     "publisher": "Zacks",
+     "title": "Wingstop (WING) Laps the Stock Market: Here's Why",
+     "url": "https://www.nasdaq.com/articles/wingstop-wing-laps-stock-market-heres-why-0"
+    },
+    {
+     "ticker": "WING",
+     "date": "2026-11-11",
+     "publisher": "CNBC",
+     "title": "Off the Charts: Investing opportunities in restaurant stocks",
+     "url": "https://www.cnbc.com/investingclub/video/2026/11/11/off-the-charts-investing-opportunities-in-restaurant-stocks.html"
+    },
+    {
+     "ticker": "KYMR",
+     "date": "2026-12-03",
+     "publisher": "The Motley Fool",
+     "title": "Kymera: 3 Key Takeaways for Long-Term Investors",
+     "url": "https://www.nasdaq.com/articles/kymera-3-key-takeaways-long-term-investors"
+    },
+    {
+     "ticker": "KYMR",
+     "date": "2026-11-27",
+     "publisher": "MarketBeat",
+     "title": "Kymera Therapeutics’ Oral Eczema Drug Meets Phase 2b Goal, Setting Up Phase 3 Push",
+     "url": "https://www.nasdaq.com/articles/kymera-therapeutics-oral-eczema-drug-meets-phase-2b-goal-setting-phase-3-push"
+    },
+    {
+     "ticker": "KYMR",
+     "date": "2026-11-25",
+     "publisher": "Fintel",
+     "title": "Kymera Therapeutics, Inc. Enters into Underwriting Agreement for Common Stock Offering",
+     "url": "https://www.nasdaq.com/articles/kymera-therapeutics-inc-enters-underwriting-agreement-common-stock-offering"
+    },
+    {
+     "ticker": "KYMR",
+     "date": "2026-11-24",
+     "publisher": "Zacks",
+     "title": "Kymera Shares Soar 30% After Positive Atopic Dermatitis Drug Data",
+     "url": "https://www.nasdaq.com/articles/kymera-shares-soar-30-after-positive-atopic-dermatitis-drug-data"
+    },
+    {
+     "ticker": "KYMR",
+     "date": "2026-11-30",
+     "publisher": "CNBC",
+     "title": "Eczema pill could rival Dupixent, says Kymera Therapeutics CEO Nello Mainolfi",
+     "url": "https://www.cnbc.com/video/2026/11/30/eczema-pill-could-rival-dupixent-says-kymera-therapeutics-ceo-nello-mainolfi.html"
+    },
+    {
+     "ticker": "ZS",
+     "date": "2026-12-23",
+     "publisher": "Zacks",
+     "title": "Zscaler (ZS) Up 22.1% Since Last Earnings Report: Can It Continue?",
+     "url": "https://www.nasdaq.com/articles/zscaler-zs-221-last-earnings-report-can-it-continue"
+    },
+    {
+     "ticker": "ZS",
+     "date": "2026-12-23",
+     "publisher": "Zacks",
+     "title": "Zscaler, Inc. (ZS) is Attracting Investor Attention: Here is What You Should Know",
+     "url": "https://www.nasdaq.com/articles/zscaler-inc-zs-attracting-investor-attention-here-what-you-should-know-2"
+    },
+    {
+     "ticker": "ZS",
+     "date": "2026-12-22",
+     "publisher": "Zacks",
+     "title": "DELL vs. ZS: Should You Bet on AI Infrastructure or Cybersecurity?",
+     "url": "https://www.nasdaq.com/articles/dell-vs-zs-should-you-bet-ai-infrastructure-or-cybersecurity"
+    },
+    {
+     "ticker": "ZS",
+     "date": "2026-12-21",
+     "publisher": "CNBC",
+     "title": "AI trade in focus as Senate passes bill to tighten chip export controls",
+     "url": "https://www.cnbc.com/2026/12/21/briefing-room-chip-exports-nvidia.html"
+    },
+    {
+     "ticker": "ZS",
+     "date": "2026-12-03",
+     "publisher": "CNBC",
+     "title": "AI cyberattacks are overwhelming the firms meant to stop them",
+     "url": "https://www.cnbc.com/2026/12/03/ai-cybersecurity-post-quantum-encryption.html"
+    },
+    {
+     "ticker": "ZS",
+     "date": "2026-11-23",
+     "publisher": "CNBC",
+     "title": "CrowdStrike CEO defends Zscaler acquisition, calls it a 'winning combination'",
+     "url": "https://www.cnbc.com/2026/11/23/crowdstrike-zscaler-deal-ceo-george-kurtz.html"
+    },
+    {
+     "ticker": "RYTM",
+     "date": "2026-12-19",
+     "publisher": "The Motley Fool",
+     "title": "Rhythm Pharmaceuticals: 3 Key Takeaways for Long-Term Investors",
+     "url": "https://www.nasdaq.com/articles/rhythm-pharmaceuticals-3-key-takeaways-long-term-investors"
+    },
+    {
+     "ticker": "RYTM",
+     "date": "2026-12-15",
+     "publisher": "Fintel",
+     "title": "Rhythm Pharmaceuticals, Inc. Entered into an Agreement and Plan of Merger",
+     "url": "https://www.nasdaq.com/articles/rhythm-pharmaceuticals-inc-entered-agreement-and-plan-merger"
+    },
+    {
+     "ticker": "RYTM",
+     "date": "2026-12-15",
+     "publisher": "RTTNews",
+     "title": "AstraZeneca To Acquire Rhythm Pharmaceuticals In $10.1 Billion Rare Disease Deal",
+     "url": "https://www.nasdaq.com/articles/astrazeneca-acquire-rhythm-pharmaceuticals-101-billion-rare-disease-deal"
+    },
+    {
+     "ticker": "RYTM",
+     "date": "2026-12-14",
+     "publisher": "RTTNews",
+     "title": "AstraZeneca Reportedly Nears $10 Billion Deal For Rhythm Pharmaceuticals",
+     "url": "https://www.nasdaq.com/articles/astrazeneca-reportedly-nears-10-billion-deal-rhythm-pharmaceuticals"
+    },
+    {
+     "ticker": "RYTM",
+     "date": "2026-12-16",
+     "publisher": "CNBC",
+     "title": "Why AstraZeneca just bet $11 billion on a tiny corner of the obesity market",
+     "url": "https://www.cnbc.com/2026/12/16/astrazeneca-deal-obesity-rhythm-glp1.html"
+    },
+    {
+     "ticker": "RYTM",
+     "date": "2026-12-14",
+     "publisher": "CNBC",
+     "title": "AstraZeneca nears deal to buy Rhythm Pharma that could value the biotech at $10.5B+: Reports",
+     "url": "https://www.cnbc.com/video/2026/12/14/astrazeneca-nears-deal-to-buy-rhythm-pharma-that-could-value-the-biotech-at-10-point-5b-reports.html"
+    },
+    {
+     "ticker": "IDXX",
+     "date": "2026-12-04",
+     "publisher": "Fintel",
+     "title": "IDEXX Laboratories, Inc. Announces Increase in Share Repurchase Program Authorization",
+     "url": "https://www.nasdaq.com/articles/idexx-laboratories-inc-announces-increase-share-repurchase-program-authorization"
+    },
+    {
+     "ticker": "PLMR",
+     "date": "2026-12-25",
+     "publisher": "BNK Invest",
+     "title": "PLMR Crosses Above Average Analyst Target",
+     "url": "https://www.nasdaq.com/articles/plmr-crosses-above-average-analyst-target"
+    },
+    {
+     "ticker": "PLMR",
+     "date": "2026-12-16",
+     "publisher": "Zacks",
+     "title": "Here's Why Palomar (PLMR) is a Strong Momentum Stock",
+     "url": "https://www.nasdaq.com/articles/heres-why-palomar-plmr-strong-momentum-stock-0"
+    },
+    {
+     "ticker": "PLMR",
+     "date": "2026-12-10",
+     "publisher": "Zacks",
+     "title": "Can PLMR Sustain Underwriting Profitability Amid Rapid Business Expansion?",
+     "url": "https://www.nasdaq.com/articles/can-plmr-sustain-underwriting-profitability-amid-rapid-business-expansion"
+    },
+    {
+     "ticker": "PLMR",
+     "date": "2026-12-04",
+     "publisher": "Zacks",
+     "title": "Why Is Palomar (PLMR) Up 7.9% Since Last Earnings Report?",
+     "url": "https://www.nasdaq.com/articles/why-palomar-plmr-79-last-earnings-report"
+    },
+    {
+     "ticker": "ORKA",
+     "date": "2026-12-31",
+     "publisher": "The Motley Fool",
+     "title": "Why Oruka Therapeutics Stock Wilted on Wednesday",
+     "url": "https://www.nasdaq.com/articles/why-oruka-therapeutics-stock-wilted-wednesday"
+    },
+    {
+     "ticker": "ORKA",
+     "date": "2026-12-16",
+     "publisher": "RTTNews",
+     "title": "Oruka Therapeutics (ORKA) Prices Upsized $800 Mln Public Offering At $100/Shr",
+     "url": "https://www.nasdaq.com/articles/oruka-therapeutics-orka-prices-upsized-800-mln-public-offering-100-shr"
+    },
+    {
+     "ticker": "ORKA",
+     "date": "2026-12-15",
+     "publisher": "RTTNews",
+     "title": "Oruka (ORKA) Unveils $500 Mln Offering After Positive Phase 2a Psoriasis Results",
+     "url": "https://www.nasdaq.com/articles/oruka-orka-unveils-500-mln-offering-after-positive-phase-2a-psoriasis-results"
+    },
+    {
+     "ticker": "ORKA",
+     "date": "2026-12-14",
+     "publisher": "RTTNews",
+     "title": "Oruka Therapeutics (ORKA) Targets Q1 2027 Phase 3 Start After Positive ORKA-001 Results",
+     "url": "https://www.nasdaq.com/articles/oruka-therapeutics-orka-targets-q1-2027-phase-3-start-after-positive-orka-001-results"
+    },
+    {
      "ticker": "REGN",
      "date": "2026-12-22",
      "publisher": "Zacks",
@@ -2178,237 +2355,6 @@
      "url": "https://www.cnbc.com/video/2026/12/01/staff-picks-this-pharmaceutical-play-has-plenty-of-cash-and-a-promising-development-pipeline.html"
     },
     {
-     "ticker": "CDW",
-     "date": "2026-12-29",
-     "publisher": "The Motley Fool",
-     "title": "CDW's Earnings Recap: 3 Things to Remember",
-     "url": "https://www.nasdaq.com/articles/cdws-earnings-recap-3-things-remember"
-    },
-    {
-     "ticker": "CDW",
-     "date": "2026-12-29",
-     "publisher": "Zacks",
-     "title": "CDW's Rising Backlog: Does Order Momentum Signal a Stronger 2027?",
-     "url": "https://www.nasdaq.com/articles/cdws-rising-backlog-does-order-momentum-signal-stronger-2027"
-    },
-    {
-     "ticker": "CDW",
-     "date": "2026-12-25",
-     "publisher": "Zacks",
-     "title": "Here's Why CDW (CDW) is a Strong Value Stock",
-     "url": "https://www.nasdaq.com/articles/heres-why-cdw-cdw-strong-value-stock-1"
-    },
-    {
-     "ticker": "CDW",
-     "date": "2026-12-23",
-     "publisher": "Zacks",
-     "title": "CDW's Gross Margin Pressure: Can Services Growth Turn Things Around?",
-     "url": "https://www.nasdaq.com/articles/cdws-gross-margin-pressure-can-services-growth-turn-things-around"
-    },
-    {
-     "ticker": "CDW",
-     "date": "2026-11-10",
-     "publisher": "CNBC",
-     "title": "Final Trade: BCS, SBUX, GOOGL, CDW",
-     "url": "https://www.cnbc.com/video/2026/11/10/final-trade-bcs-sbux-googl-cdw.html"
-    },
-    {
-     "ticker": "PLMR",
-     "date": "2026-12-25",
-     "publisher": "BNK Invest",
-     "title": "PLMR Crosses Above Average Analyst Target",
-     "url": "https://www.nasdaq.com/articles/plmr-crosses-above-average-analyst-target"
-    },
-    {
-     "ticker": "PLMR",
-     "date": "2026-12-16",
-     "publisher": "Zacks",
-     "title": "Here's Why Palomar (PLMR) is a Strong Momentum Stock",
-     "url": "https://www.nasdaq.com/articles/heres-why-palomar-plmr-strong-momentum-stock-0"
-    },
-    {
-     "ticker": "PLMR",
-     "date": "2026-12-10",
-     "publisher": "Zacks",
-     "title": "Can PLMR Sustain Underwriting Profitability Amid Rapid Business Expansion?",
-     "url": "https://www.nasdaq.com/articles/can-plmr-sustain-underwriting-profitability-amid-rapid-business-expansion"
-    },
-    {
-     "ticker": "PLMR",
-     "date": "2026-12-04",
-     "publisher": "Zacks",
-     "title": "Why Is Palomar (PLMR) Up 7.9% Since Last Earnings Report?",
-     "url": "https://www.nasdaq.com/articles/why-palomar-plmr-79-last-earnings-report"
-    },
-    {
-     "ticker": "UI",
-     "date": "2026-12-15",
-     "publisher": "Zacks",
-     "title": "Zacks Industry Outlook Highlights Ubiquiti, Motorola Solutions and Unusual Machines",
-     "url": "https://www.nasdaq.com/articles/zacks-industry-outlook-highlights-ubiquiti-motorola-solutions-and-unusual-machines"
-    },
-    {
-     "ticker": "UI",
-     "date": "2026-12-05",
-     "publisher": "Fintel",
-     "title": "Ubiquiti Inc. Appoints New Director and Reports Voting Results from Annual Meeting of Stockholders",
-     "url": "https://www.nasdaq.com/articles/ubiquiti-inc-appoints-new-director-and-reports-voting-results-annual-meeting-stockholders"
-    },
-    {
-     "ticker": "UI",
-     "date": "2026-12-01",
-     "publisher": "Zacks",
-     "title": "Ubiquiti (UI) Moves to Strong Buy: Rationale Behind the Upgrade",
-     "url": "https://www.nasdaq.com/articles/ubiquiti-ui-moves-strong-buy-rationale-behind-upgrade"
-    },
-    {
-     "ticker": "UI",
-     "date": "2026-11-30",
-     "publisher": "BNK Invest",
-     "title": "UI Makes Bullish Cross Above Critical Moving Average",
-     "url": "https://www.nasdaq.com/articles/ui-makes-bullish-cross-above-critical-moving-average"
-    },
-    {
-     "ticker": "CRAI",
-     "date": "2026-12-22",
-     "publisher": "Zacks",
-     "title": "HCKT or CRAI: Which Is the Better Value Stock Right Now?",
-     "url": "https://www.nasdaq.com/articles/hckt-or-crai-which-better-value-stock-right-now"
-    },
-    {
-     "ticker": "CRAI",
-     "date": "2026-12-10",
-     "publisher": "Zacks",
-     "title": "Why CRA International (CRAI) is a Top Momentum Stock for the Long-Term",
-     "url": "https://www.nasdaq.com/articles/why-cra-international-crai-top-momentum-stock-long-term"
-    },
-    {
-     "ticker": "CRAI",
-     "date": "2026-12-09",
-     "publisher": "Zacks",
-     "title": "Here's Why Investors Should Retain CRAI Stock in Their Portfolios",
-     "url": "https://www.nasdaq.com/articles/heres-why-investors-should-retain-crai-stock-their-portfolios"
-    },
-    {
-     "ticker": "CRAI",
-     "date": "2026-12-08",
-     "publisher": "Zacks",
-     "title": "Why CRA International (CRAI) is a Top Value Stock for the Long-Term",
-     "url": "https://www.nasdaq.com/articles/why-cra-international-crai-top-value-stock-long-term"
-    },
-    {
-     "ticker": "MOD",
-     "date": "2026-12-25",
-     "publisher": "Zacks",
-     "title": "Investors Heavily Search Modexus Solutions (MOD): Here is What You Need to Know",
-     "url": "https://www.nasdaq.com/articles/investors-heavily-search-modexus-solutions-mod-here-what-you-need-know"
-    },
-    {
-     "ticker": "MOD",
-     "date": "2026-12-24",
-     "publisher": "Zacks",
-     "title": "STRL vs. MOD: Which Stock Is the Better Value Option?",
-     "url": "https://www.nasdaq.com/articles/strl-vs-mod-which-stock-better-value-option"
-    },
-    {
-     "ticker": "MOD",
-     "date": "2026-12-18",
-     "publisher": "Fintel",
-     "title": "Modexus Solutions, Inc. Reports Compensation and Award Actions on December 16, 2026",
-     "url": "https://www.nasdaq.com/articles/modexus-solutions-inc-reports-compensation-and-award-actions-december-16-2026"
-    },
-    {
-     "ticker": "MOD",
-     "date": "2026-12-11",
-     "publisher": "Zacks",
-     "title": "MOD vs. TT: Which Stock Offers the Better AI Cooling Opportunity?",
-     "url": "https://www.nasdaq.com/articles/mod-vs-tt-which-stock-offers-better-ai-cooling-opportunity"
-    },
-    {
-     "ticker": "MOD",
-     "date": "2026-12-09",
-     "publisher": "CNBC",
-     "title": "Cramer's Mad Dash: Modexus Solutions",
-     "url": "https://www.cnbc.com/video/2026/12/09/cramers-mad-dash-modexus-solutions.html"
-    },
-    {
-     "ticker": "RYTM",
-     "date": "2026-12-19",
-     "publisher": "The Motley Fool",
-     "title": "Rhythm Pharmaceuticals: 3 Key Takeaways for Long-Term Investors",
-     "url": "https://www.nasdaq.com/articles/rhythm-pharmaceuticals-3-key-takeaways-long-term-investors"
-    },
-    {
-     "ticker": "RYTM",
-     "date": "2026-12-15",
-     "publisher": "Fintel",
-     "title": "Rhythm Pharmaceuticals, Inc. Entered into an Agreement and Plan of Merger",
-     "url": "https://www.nasdaq.com/articles/rhythm-pharmaceuticals-inc-entered-agreement-and-plan-merger"
-    },
-    {
-     "ticker": "RYTM",
-     "date": "2026-12-15",
-     "publisher": "RTTNews",
-     "title": "AstraZeneca To Acquire Rhythm Pharmaceuticals In $10.1 Billion Rare Disease Deal",
-     "url": "https://www.nasdaq.com/articles/astrazeneca-acquire-rhythm-pharmaceuticals-101-billion-rare-disease-deal"
-    },
-    {
-     "ticker": "RYTM",
-     "date": "2026-12-14",
-     "publisher": "RTTNews",
-     "title": "AstraZeneca Reportedly Nears $10 Billion Deal For Rhythm Pharmaceuticals",
-     "url": "https://www.nasdaq.com/articles/astrazeneca-reportedly-nears-10-billion-deal-rhythm-pharmaceuticals"
-    },
-    {
-     "ticker": "RYTM",
-     "date": "2026-12-16",
-     "publisher": "CNBC",
-     "title": "Why AstraZeneca just bet $11 billion on a tiny corner of the obesity market",
-     "url": "https://www.cnbc.com/2026/12/16/astrazeneca-deal-obesity-rhythm-glp1.html"
-    },
-    {
-     "ticker": "RYTM",
-     "date": "2026-12-14",
-     "publisher": "CNBC",
-     "title": "AstraZeneca nears deal to buy Rhythm Pharma that could value the biotech at $10.5B+: Reports",
-     "url": "https://www.cnbc.com/video/2026/12/14/astrazeneca-nears-deal-to-buy-rhythm-pharma-that-could-value-the-biotech-at-10-point-5b-reports.html"
-    },
-    {
-     "ticker": "KYMR",
-     "date": "2026-12-03",
-     "publisher": "The Motley Fool",
-     "title": "Kymera: 3 Key Takeaways for Long-Term Investors",
-     "url": "https://www.nasdaq.com/articles/kymera-3-key-takeaways-long-term-investors"
-    },
-    {
-     "ticker": "KYMR",
-     "date": "2026-11-27",
-     "publisher": "MarketBeat",
-     "title": "Kymera Therapeutics’ Oral Eczema Drug Meets Phase 2b Goal, Setting Up Phase 3 Push",
-     "url": "https://www.nasdaq.com/articles/kymera-therapeutics-oral-eczema-drug-meets-phase-2b-goal-setting-phase-3-push"
-    },
-    {
-     "ticker": "KYMR",
-     "date": "2026-11-25",
-     "publisher": "Fintel",
-     "title": "Kymera Therapeutics, Inc. Enters into Underwriting Agreement for Common Stock Offering",
-     "url": "https://www.nasdaq.com/articles/kymera-therapeutics-inc-enters-underwriting-agreement-common-stock-offering"
-    },
-    {
-     "ticker": "KYMR",
-     "date": "2026-11-24",
-     "publisher": "Zacks",
-     "title": "Kymera Shares Soar 30% After Positive Atopic Dermatitis Drug Data",
-     "url": "https://www.nasdaq.com/articles/kymera-shares-soar-30-after-positive-atopic-dermatitis-drug-data"
-    },
-    {
-     "ticker": "KYMR",
-     "date": "2026-11-30",
-     "publisher": "CNBC",
-     "title": "Eczema pill could rival Dupixent, says Kymera Therapeutics CEO Nello Mainolfi",
-     "url": "https://www.cnbc.com/video/2026/11/30/eczema-pill-could-rival-dupixent-says-kymera-therapeutics-ceo-nello-mainolfi.html"
-    },
-    {
      "ticker": "CBOE",
      "date": "2026-12-23",
      "publisher": "Zacks",
@@ -2456,6 +2402,69 @@
      "publisher": "CNBC",
      "title": "Cboe to expand options trading hours for major stocks and ETFs",
      "url": "https://www.cnbc.com/2026/10/15/cboe-stock-etf-options-extended-hours.html"
+    },
+    {
+     "ticker": "CDW",
+     "date": "2026-12-29",
+     "publisher": "The Motley Fool",
+     "title": "CDW's Earnings Recap: 3 Things to Remember",
+     "url": "https://www.nasdaq.com/articles/cdws-earnings-recap-3-things-remember"
+    },
+    {
+     "ticker": "CDW",
+     "date": "2026-12-29",
+     "publisher": "Zacks",
+     "title": "CDW's Rising Backlog: Does Order Momentum Signal a Stronger 2027?",
+     "url": "https://www.nasdaq.com/articles/cdws-rising-backlog-does-order-momentum-signal-stronger-2027"
+    },
+    {
+     "ticker": "CDW",
+     "date": "2026-12-25",
+     "publisher": "Zacks",
+     "title": "Here's Why CDW (CDW) is a Strong Value Stock",
+     "url": "https://www.nasdaq.com/articles/heres-why-cdw-cdw-strong-value-stock-1"
+    },
+    {
+     "ticker": "CDW",
+     "date": "2026-12-23",
+     "publisher": "Zacks",
+     "title": "CDW's Gross Margin Pressure: Can Services Growth Turn Things Around?",
+     "url": "https://www.nasdaq.com/articles/cdws-gross-margin-pressure-can-services-growth-turn-things-around"
+    },
+    {
+     "ticker": "CDW",
+     "date": "2026-11-10",
+     "publisher": "CNBC",
+     "title": "Final Trade: BCS, SBUX, GOOGL, CDW",
+     "url": "https://www.cnbc.com/video/2026/11/10/final-trade-bcs-sbux-googl-cdw.html"
+    },
+    {
+     "ticker": "CRAI",
+     "date": "2026-12-22",
+     "publisher": "Zacks",
+     "title": "HCKT or CRAI: Which Is the Better Value Stock Right Now?",
+     "url": "https://www.nasdaq.com/articles/hckt-or-crai-which-better-value-stock-right-now"
+    },
+    {
+     "ticker": "CRAI",
+     "date": "2026-12-10",
+     "publisher": "Zacks",
+     "title": "Why CRA International (CRAI) is a Top Momentum Stock for the Long-Term",
+     "url": "https://www.nasdaq.com/articles/why-cra-international-crai-top-momentum-stock-long-term"
+    },
+    {
+     "ticker": "CRAI",
+     "date": "2026-12-09",
+     "publisher": "Zacks",
+     "title": "Here's Why Investors Should Retain CRAI Stock in Their Portfolios",
+     "url": "https://www.nasdaq.com/articles/heres-why-investors-should-retain-crai-stock-their-portfolios"
+    },
+    {
+     "ticker": "CRAI",
+     "date": "2026-12-08",
+     "publisher": "Zacks",
+     "title": "Why CRA International (CRAI) is a Top Value Stock for the Long-Term",
+     "url": "https://www.nasdaq.com/articles/why-cra-international-crai-top-value-stock-long-term"
     }
    ],
    "research": [
@@ -2470,11 +2479,11 @@
     },
     {
      "ticker": "APP",
-     "company": "모바일 앱·게임에 광고를 연결해 주는 광고 기술 회사로, 광고주에게서 받는 수수료로 돈을 번다. 영업이익률이 분기 기준 78% 안팎으로 매우 높다.",
+     "company": "모바일 앱 광고 플랫폼을 운영하는 회사로, AI로 광고 노출을 최적화해 수수료로 돈을 번다. 영업이익률이 77~78%에 이를 만큼 수익성이 매우 높다.",
      "whyRose": [
-      "3분기 매출이 21.8억 달러로 1년 전보다 55.5% 늘고, 영업이익은 58.4% 증가했다. 영업이익률 78.2%를 지켜 실적이 주가 바닥을 받쳤다.",
-      "12월 16~18일 Criteo를 약 15억 달러 현금으로 인수하겠다고 제안했다. 하나증권은 고객 기반과 커머스 데이터를 얻는 합리적 가격이라고 평가했다.",
-      "11월 초 AI 기술주 급락 뒤 시장이 반등하면서 APP가 반등을 이끈 종목으로 꼽혔다."
+      "올해 7~9월 분기 매출이 21.8억 달러로 1년 전보다 55.5% 늘었고, 영업이익은 58.4% 늘었다. 영업이익률은 78.2%를 유지했다. 실적이 받쳐 주면서 낙폭이 컸던 주가가 반등했다.",
+      "12월 18일 약 15억 달러 전액 현금으로 Criteo 인수를 추진한다고 밝혔다. 하나증권은 고객 기반과 커머스 데이터를 넓히는 합리적인 가격의 인수로 봤다.",
+      "11월 초 나스닥이 조정 구간에 빠진 뒤 AI 관련주가 반등할 때 앱러빈도 주도주로 꼽혔다. 11월 중순에는 올해 거의 반토막 난 주가가 과도하다는 매수 의견도 나왔다."
      ]
     },
     {
@@ -2487,24 +2496,12 @@
     },
     {
      "ticker": "CHTR",
-     "company": "미국 최대급 케이블 사업자로 인터넷·영상·휴대전화 서비스를 가입자에게 팔아 돈을 번다. 최근 인터넷 가입자 정체로 비용 절감에 나서고 있다.",
+     "company": "미국 최대급 케이블 사업자로 인터넷·TV·모바일 요금으로 돈을 번다. 코스(Cox) 인수로 덩치가 커졌지만 인터넷 가입자는 줄고 있다.",
      "whyRose": [
-      "회사가 20억 달러 규모 비용 절감으로 인터넷 성장을 되살리겠다는 계획이 12월 초 보도됐다. 이익 개선 기대가 붙은 것으로 보인다."
-     ]
-    },
-    {
-     "ticker": "MGRT",
-     "company": "정보기술 서비스 업종의 소형 상장사로, 2025년 7월 나스닥에 상장했다. 사업 내용과 실적을 확인할 자료는 찾지 못했다.",
-     "whyRose": [
-      "대주주가 지분 대부분을 쥐어 시장에서 거래되는 주식이 적다. 적은 거래량에도 주가가 크게 움직이기 쉬운 구조다."
-     ]
-    },
-    {
-     "ticker": "INSM",
-     "company": "호흡기 질환 희귀 치료제를 만드는 바이오 회사다. 지난 분기 매출이 5.2억 달러로 1년 전보다 크게 늘었지만 아직 영업적자다.",
-     "whyRose": [
-      "사노피가 주당 175달러에 인스메드를 인수하는 합병 계약을 맺었다. 호흡기 질환 사업을 키우려는 인수이며 약 410억 달러 규모로 보도됐다.",
-      "계약 발표 하루 전부터 인수 관심 보도가 나와 주가가 21% 뛰었다. CNBC는 최근 3년 사이 제약업계 최대 규모 거래라고 전했다."
+      "CEO가 위성 인터넷 스타링크의 영향이 아직 크지 않다고 밝혀 가장 큰 경쟁 우려가 줄었다.",
+      "코스 인수 지역에서 인터넷 가입자 이탈이 절반으로 줄고 모바일 판매가 세 배로 늘어 통합 성과가 확인됐다.",
+      "AT&T가 광섬유 인터넷 가입자당 매출이 다시 줄 것이라고 경고한 날 경쟁 구도 완화 기대로 CHTR과 컴캐스트가 함께 올랐다.",
+      "회사가 20억 달러 규모 비용 절감으로 인터넷 성장 회복을 노린다는 기사가 12월 초 나왔다."
      ]
     },
     {
@@ -2517,34 +2514,25 @@
      ]
     },
     {
-     "ticker": "WING",
-     "company": "치킨 윙 전문 프랜차이즈 윙스톱을 운영하는 회사. 직영보다 가맹점 로열티와 수수료로 돈을 벌고, 매장을 빠르게 늘리는 중이다.",
+     "ticker": "INSM",
+     "company": "호흡기 질환 치료제를 만드는 바이오 회사. 폐 질환 치료제 Brinsupri와 Arikayce를 팔며, 분기 매출이 빠르게 늘고 있다.",
      "whyRose": [
-      "10월 말 발표한 3분기 실적이 매출 1억 8,513만 달러(1년 전보다 5.3% 증가), 영업이익 5,070만 달러(3.5% 증가)로 성장을 유지했다. 바닥을 확인한 뒤 실적 확인이 반등의 계기가 됐다."
+      "인수는 2027년 상반기 완료가 목표다.",
+      "본업도 빠르게 성장 중이다. 2026년 3분기 매출은 5.24억 달러로 1년 전보다 약 268% 늘었다."
      ]
     },
     {
-     "ticker": "CHKP",
-     "company": "기업용 방화벽·네트워크 보안 소프트웨어를 구독과 장비로 파는 이스라엘계 사이버보안 회사. 분기 매출은 약 7억 4,490만 달러다.",
+     "ticker": "MGRT",
+     "company": "홍콩 기반 IT 서비스 회사로 2025년 7월 나스닥에 상장했다. 시가총액은 약 23억 달러지만 이익 규모는 매우 작다.",
      "whyRose": [
-      "11월 실적 발표 뒤 한 달도 안 돼 주가가 16.1% 올랐다.",
-      "회사가 방화벽(제품) 매출이 2027년 2분기에 다시 성장으로 돌아선다고 밝혀, 부진 탈출 시점이 보인다는 기대가 생겼다."
-     ]
-    },
-    {
-     "ticker": "ZS",
-     "company": "기업용 클라우드 보안(인터넷 접속을 안전하게 걸러 주는 서비스)을 구독형으로 파는 회사. 분기 매출이 1년 전보다 20% 넘게 늘고 있다.",
-     "whyRose": [
-      "대금은 전액 주식으로 치른다.",
-      "합병 계약상 지스케일러 보통주 1주는 크라우드스트라이크 클래스A 주식 1.135주로 바뀐다. 그래서 ZS 주가가 인수사 주가에 연동된다.",
-      "같은 날 발표한 분기 실적도 받쳐 줬다. 10월 마감 분기 매출은 9.49억 달러로 1년 전보다 20.5% 늘었다."
+      "상승을 설명하는 실적·공시·증권사 리포트는 확인되지 않는다. 12월 3일 10% 급락도 회사 발표 없이 거래가 얇은 상태에서 나왔다고 한다."
      ]
     },
     {
      "ticker": "RHLD",
-     "company": "컴포시큐어 등 자회사를 관리·운영하며 수수료와 연결 매출로 돈을 버는 지주·관리회사. 2025년 9월 뉴욕거래소에 상장했다.",
+     "company": "CompoSecure 등 투자 대상 기업의 운영·자본 배분·인수합병을 관리해 수수료를 받는 대체자산 운용사다. 관리 대상 기업의 실적이 연결로 잡혀 매출이 크게 늘었다.",
      "whyRose": [
-      "2026년 3분기(9월 끝) 매출이 5억 960만 달러로 1년 전보다 321.5% 늘었다."
+      "영업이익이 분기마다 개선됐다."
      ]
     },
     {
@@ -2565,46 +2553,18 @@
      ]
     },
     {
-     "ticker": "REGN",
-     "company": "항체 기반 신약을 개발·판매하는 미국 바이오 회사로, 사노피와 함께 파는 듀피젠트(염증 치료제)와 안과 치료제 아일리아 HD, 항암제 립타요가 주요 매출원이다.",
+     "ticker": "CHKP",
+     "company": "기업용 방화벽·네트워크 보안 소프트웨어를 구독과 장비로 파는 이스라엘계 사이버보안 회사. 분기 매출은 약 7억 4,490만 달러다.",
      "whyRose": [
-      "12월 22일 희귀 혈액질환(PNH) 치료 후보 임상 3상이 기존 치료제와 효과가 뒤지지 않는다는 목표를 달성했다."
+      "11월 실적 발표 뒤 한 달도 안 돼 주가가 16.1% 올랐다.",
+      "회사가 방화벽(제품) 매출이 2027년 2분기에 다시 성장으로 돌아선다고 밝혀, 부진 탈출 시점이 보인다는 기대가 생겼다."
      ]
     },
     {
-     "ticker": "CDW",
-     "company": "기업에 컴퓨터·네트워크 장비와 소프트웨어, IT 서비스를 판매하고 구축까지 맡아 돈을 버는 IT 유통·솔루션 회사. 최근에는 기업용 AI 도입 지원 도구도 내놓았다.",
+     "ticker": "WING",
+     "company": "치킨 윙 전문 프랜차이즈 윙스톱을 운영하는 회사. 직영보다 가맹점 로열티와 수수료로 돈을 벌고, 매장을 빠르게 늘리는 중이다.",
      "whyRose": [
-      "실적 발표 이후 주가가 계속 올라 한 달여 만에 14.4% 상승했다는 분석이 나왔다.",
-      "기업용 AI 도입을 돕는 새 도구를 내놓아, AI 투자 확대의 수혜 기대가 붙었다.",
-      "주가 상승세가 강해 모멘텀(오르는 힘) 종목으로 분류되며 추가 매수세를 끌었을 가능성이 있다."
-     ]
-    },
-    {
-     "ticker": "PLMR",
-     "company": "팔로마 홀딩스는 캘리포니아 지진·태풍 등 재해 위험을 전문으로 인수하는 손해보험사다. 최근 분기 매출이 1년 전보다 50% 넘게 늘며 빠르게 커지고 있다.",
-     "whyRose": [
-      "실적 기대가 커진 것이 가장 직접적인 상승 이유다.",
-      "9월 분기 매출은 3억8,659만 달러로 1년 전보다 58% 늘었고, 순이익도 27% 늘었다.",
-      "12월 들어 주가가 증권사 목표주가 평균을 넘어섰고, 성장·모멘텀 종목으로 잇따라 소개됐다."
-     ]
-    },
-    {
-     "ticker": "UI",
-     "company": "유비퀴티는 기업·가정용 네트워크 장비(UniFi 제품군)를 만들어 파는 회사다. 영업이익률이 30% 후반대로 높은 편이다.",
-     "whyRose": [
-      "실적 발표 당일 장 시작 전부터 주가가 올랐다. 이익이 늘어난 점이 시장에서 먼저 반영됐다.",
-      "11월 말 기업용 제품 매출 급증과 UniFi 성장세가 주목받았고, 12월 1일에는 투자 분석 사이트 Zacks가 투자의견을 최상위인 '강력 매수'로 올렸다."
-     ]
-    },
-    {
-     "ticker": "MOD",
-     "company": "데이터센터용 냉각 장비(칠러, 공조기 등)를 설계·제조하는 열관리 회사. 분기 매출은 9억 9,440만 달러로 1년 전보다 34.6% 늘었다.",
-     "whyRose": [
-      "삼성이 주당 267.35달러 현금으로 인수하기로 12월 9일 확정 계약을 발표했다. 거래 규모는 약 145억 달러다.",
-      "발표 당일 주가가 급등했다.",
-      "실적도 받쳐 줬다. 9월 분기 매출은 9억 9,440만 달러로 1년 전보다 34.6% 늘었고, 영업이익은 9,780만 달러로 33.1% 늘었다.",
-      "데이터센터 냉각 사업이 커지는 중이었다. 유안타증권은 칠러 생산라인을 2027년 상반기까지 20개로 늘릴 계획이라고 봤다."
+      "10월 말 발표한 3분기 실적이 매출 1억 8,513만 달러(1년 전보다 5.3% 증가), 영업이익 5,070만 달러(3.5% 증가)로 성장을 유지했다. 바닥을 확인한 뒤 실적 확인이 반등의 계기가 됐다."
      ]
     },
     {
@@ -2617,6 +2577,37 @@
      ]
     },
     {
+     "ticker": "ZS",
+     "company": "기업·기관의 인터넷 접속을 클라우드에서 보안 검사하는 사이버보안 소프트웨어 회사. 구독료로 매출을 올리며 아직 영업적자다.",
+     "whyRose": [
+      "같은 날 발표된 분기 실적에서 매출이 9억 4,900만 달러로 1년 전보다 20.5% 늘었다. 영업손실은 3,300만 달러로 적자가 남아 있다."
+     ]
+    },
+    {
+     "ticker": "RYTM",
+     "company": "희귀 유전성 비만 치료제 Imcivree를 파는 바이오 회사. 분기 매출이 빠르게 늘고 있지만 아직 적자다.",
+     "whyRose": [
+      "아스트라제네카가 RYTM 인수에 합의했다. CNBC는 최대 112억 달러 규모라고 전했다.",
+      "영업손실도 1년 전보다 줄었다."
+     ]
+    },
+    {
+     "ticker": "PLMR",
+     "company": "팔로마 홀딩스는 캘리포니아 지진·태풍 등 재해 위험을 전문으로 인수하는 손해보험사다. 최근 분기 매출이 1년 전보다 50% 넘게 늘며 빠르게 커지고 있다.",
+     "whyRose": [
+      "실적 기대가 커진 것이 가장 직접적인 상승 이유다.",
+      "9월 분기 매출은 3억8,659만 달러로 1년 전보다 58% 늘었고, 순이익도 27% 늘었다.",
+      "12월 들어 주가가 증권사 목표주가 평균을 넘어섰고, 성장·모멘텀 종목으로 잇따라 소개됐다."
+     ]
+    },
+    {
+     "ticker": "REGN",
+     "company": "항체 기반 신약을 개발·판매하는 미국 바이오 회사로, 사노피와 함께 파는 듀피젠트(염증 치료제)와 안과 치료제 아일리아 HD, 항암제 립타요가 주요 매출원이다.",
+     "whyRose": [
+      "12월 22일 희귀 혈액질환(PNH) 치료 후보 임상 3상이 기존 치료제와 효과가 뒤지지 않는다는 목표를 달성했다."
+     ]
+    },
+    {
      "ticker": "CBOE",
      "company": "미국 최대 옵션 거래소 중 하나를 운영하는 회사. 옵션·선물 거래 수수료와 시장 데이터 판매로 돈을 번다.",
      "whyRose": [
@@ -2624,6 +2615,23 @@
       "옵션 거래 성장이 예상보다 오래 이어지고 있다. 모건스탠리는 회사 종목 기반 예측시장 사업도 추가 상승 여지로 봤다.",
       "9월 분기 매출은 13.6억 달러로 1년 전보다 19% 늘었다. 영업이익은 5.3억 달러로 44% 늘어 이익이 매출보다 빠르게 커졌다.",
       "토큰화 증권 진출 등 신사업 기대도 더해졌다. 발행사 동의를 전제로 ETF·주식의 블록체인 거래를 모색한다."
+     ]
+    },
+    {
+     "ticker": "CDW",
+     "company": "기업과 공공기관에 컴퓨터·네트워크 장비와 소프트웨어를 판매하고 IT 서비스를 제공하는 회사. 장비 판매가 매출 대부분이다.",
+     "whyRose": [
+      "2026년 9월 분기 매출이 67억 5천만 달러로 1년 전보다 17.7% 늘었다. 6월 분기 증가율 10%보다 높아졌다.",
+      "영업이익도 분기 4억 8,950만 달러로 10.4% 늘었다."
+     ]
+    },
+    {
+     "ticker": "CRAI",
+     "company": "기업 소송·규제·인수합병 등에 경제 분석과 자문을 제공하는 컨설팅 회사. 고객이 내는 자문 수수료가 매출이다.",
+     "whyRose": [
+      "2026년 3분기(10월 3일 마감) 분기 매출이 2.15억 달러로 1년 전보다 15.6% 늘었다. 영업이익은 2,389만 달러로 38.8% 증가했다.",
+      "앞선 분기에도 매출이 12.8% 늘고 영업이익이 19.3% 늘어, 두 분기 연속 이익이 개선됐다.",
+      "증권 분석 매체들이 모멘텀(주가 상승 흐름) 우수 종목으로 잇달아 소개했다. 11월 말과 12월에 관련 기사가 이어졌다."
      ]
     }
    ]
@@ -2638,17 +2646,17 @@
      "ticker": "MRNA",
      "name": "모더나",
      "industry": "Biotechnology",
-     "ret1d": 3.54,
-     "rnk1": 8.34,
-     "rnk3": 4.46,
+     "ret1d": -1.87,
+     "rnk1": 23.58,
+     "rnk3": 2.12,
      "rnk6": 0.05
     },
     {
      "ticker": "SLGL",
      "name": "솔 젤 테크놀로지스",
      "industry": "Biotechnology",
-     "ret1d": -3.21,
-     "rnk1": 67.4,
+     "ret1d": 7.11,
+     "rnk1": 4.91,
      "rnk3": 0.05,
      "rnk6": 0.14
     },
@@ -2656,180 +2664,180 @@
      "ticker": "KOD",
      "name": "코디악 사이언시스",
      "industry": "Biotechnology",
-     "ret1d": -3.32,
-     "rnk1": 80.66,
-     "rnk3": 17.27,
+     "ret1d": 0.84,
+     "rnk1": 77.68,
+     "rnk3": 10.6,
      "rnk6": 0.23
     },
     {
      "ticker": "ZS",
      "name": "지스케일러",
      "industry": "Software - Infrastructure",
-     "ret1d": 3.64,
-     "rnk1": 2.57,
-     "rnk3": 0.86,
+     "ret1d": -1.07,
+     "rnk1": 3.47,
+     "rnk3": 1.22,
      "rnk6": 0.32
     },
     {
      "ticker": "ECO",
      "name": "오케아니스 에코 탱커스",
      "industry": "Marine Shipping",
-     "ret1d": -1.07,
-     "rnk1": 5.82,
-     "rnk3": 15.37,
+     "ret1d": 1.41,
+     "rnk1": 2.84,
+     "rnk3": 8.34,
      "rnk6": 0.41
     },
     {
      "ticker": "MGRT",
      "name": "메가 포춘",
      "industry": "Information Technology Services",
-     "ret1d": 1.68,
-     "rnk1": 6.9,
-     "rnk3": 0.41,
+     "ret1d": -4.2,
+     "rnk1": 5.82,
+     "rnk3": 0.59,
      "rnk6": 0.5
     },
     {
      "ticker": "ANF",
      "name": "애버크롬비 앤드 피치",
      "industry": "Apparel Retail",
-     "ret1d": -2.69,
-     "rnk1": 57.03,
-     "rnk3": 3.56,
+     "ret1d": 0.42,
+     "rnk1": 34.49,
+     "rnk3": 3.2,
      "rnk6": 0.59
     },
     {
      "ticker": "RBRK",
      "name": "루브릭",
      "industry": "Software - Infrastructure",
-     "ret1d": 10.17,
+     "ret1d": 2.03,
      "rnk1": 0.14,
-     "rnk3": 2.75,
+     "rnk3": 2.57,
      "rnk6": 0.68
     },
     {
      "ticker": "EPAM",
      "name": "이팸 시스템스",
      "industry": "Information Technology Services",
-     "ret1d": 0.48,
-     "rnk1": 47.84,
-     "rnk3": 1.13,
+     "ret1d": -0.02,
+     "rnk1": 50.54,
+     "rnk3": 0.86,
      "rnk6": 0.77
-    },
-    {
-     "ticker": "OKTA",
-     "name": "옥타",
-     "industry": "Software - Infrastructure",
-     "ret1d": 4.76,
-     "rnk1": 1.76,
-     "rnk3": 16.1,
-     "rnk6": 0.86
-    },
-    {
-     "ticker": "PAYC",
-     "name": "페이컴 소프트웨어",
-     "industry": "Software - Application",
-     "ret1d": 1.19,
-     "rnk1": 11.32,
-     "rnk3": 21.96,
-     "rnk6": 0.95
-    },
-    {
-     "ticker": "BAH",
-     "name": "부즈 알렌 해밀턴 홀딩",
-     "industry": "Consulting Services",
-     "ret1d": 2.38,
-     "rnk1": 0.95,
-     "rnk3": 0.59,
-     "rnk6": 1.04
-    },
-    {
-     "ticker": "GKOS",
-     "name": "글라우코스",
-     "industry": "Medical Devices",
-     "ret1d": -0.56,
-     "rnk1": 21.06,
-     "rnk3": 0.23,
-     "rnk6": 1.13
-    },
-    {
-     "ticker": "HAE",
-     "name": "헤모네틱스",
-     "industry": "Medical Devices",
-     "ret1d": -1.12,
-     "rnk1": 5.64,
-     "rnk3": 3.83,
-     "rnk6": 1.22
     },
     {
      "ticker": "P",
      "name": "에버퓨어",
      "industry": "Computer Hardware",
-     "ret1d": 2.6,
-     "rnk1": 1.4,
-     "rnk3": 53.52,
-     "rnk6": 1.31
+     "ret1d": -2.26,
+     "rnk1": 1.31,
+     "rnk3": 60.19,
+     "rnk6": 0.86
     },
     {
-     "ticker": "RNG",
-     "name": "링센트럴",
-     "industry": "Software - Application",
-     "ret1d": -0.39,
-     "rnk1": 27.55,
-     "rnk3": 64.61,
-     "rnk6": 1.4
-    },
-    {
-     "ticker": "ACN",
-     "name": "액센추어",
-     "industry": "Information Technology Services",
-     "ret1d": 0.23,
-     "rnk1": 28.81,
-     "rnk3": 11.05,
-     "rnk6": 1.49
-    },
-    {
-     "ticker": "HURN",
-     "name": "휴런 컨설팅 그룹",
-     "industry": "Consulting Services",
-     "ret1d": 0.23,
-     "rnk1": 23.04,
-     "rnk3": 20.96,
-     "rnk6": 1.58
-    },
-    {
-     "ticker": "FET",
-     "name": "포럼 에너지 테크놀로지스",
-     "industry": "Oil & Gas Equipment & Services",
-     "ret1d": -0.74,
-     "rnk1": 7.8,
-     "rnk3": 52.8,
-     "rnk6": 1.67
-    },
-    {
-     "ticker": "TXG",
-     "name": "10X 지노믹스",
+     "ticker": "GKOS",
+     "name": "글라우코스",
      "industry": "Medical Devices",
-     "ret1d": -1.03,
-     "rnk1": 1.04,
-     "rnk3": 88.77,
-     "rnk6": 1.76
+     "ret1d": -0.46,
+     "rnk1": 16.73,
+     "rnk3": 0.23,
+     "rnk6": 0.95
     },
     {
-     "ticker": "QLYS",
-     "name": "퀄리스",
+     "ticker": "OKTA",
+     "name": "옥타",
      "industry": "Software - Infrastructure",
-     "ret1d": 3.88,
-     "rnk1": 1.58,
-     "rnk3": 3.92,
-     "rnk6": 1.85
+     "ret1d": -2,
+     "rnk1": 1.94,
+     "rnk3": 17,
+     "rnk6": 1.04
+    },
+    {
+     "ticker": "HAE",
+     "name": "헤모네틱스",
+     "industry": "Medical Devices",
+     "ret1d": -0.63,
+     "rnk1": 6.72,
+     "rnk3": 3.47,
+     "rnk6": 1.13
     },
     {
      "ticker": "FEIM",
      "name": "프리퀀시 일렉트로닉스",
      "industry": "Communication Equipment",
-     "ret1d": -2.23,
+     "ret1d": -1.8,
      "rnk1": 0.32,
-     "rnk3": 21.87,
+     "rnk3": 26.38,
+     "rnk6": 1.22
+    },
+    {
+     "ticker": "BAH",
+     "name": "부즈 알렌 해밀턴 홀딩",
+     "industry": "Consulting Services",
+     "ret1d": -1.18,
+     "rnk1": 0.95,
+     "rnk3": 0.41,
+     "rnk6": 1.31
+    },
+    {
+     "ticker": "PAYC",
+     "name": "페이컴 소프트웨어",
+     "industry": "Software - Application",
+     "ret1d": -1.06,
+     "rnk1": 20.69,
+     "rnk3": 18.53,
+     "rnk6": 1.4
+    },
+    {
+     "ticker": "RNG",
+     "name": "링센트럴",
+     "industry": "Software - Application",
+     "ret1d": -0.21,
+     "rnk1": 48.83,
+     "rnk3": 59.02,
+     "rnk6": 1.49
+    },
+    {
+     "ticker": "ACN",
+     "name": "액센추어",
+     "industry": "Information Technology Services",
+     "ret1d": 1.21,
+     "rnk1": 33.05,
+     "rnk3": 7.26,
+     "rnk6": 1.58
+    },
+    {
+     "ticker": "TXG",
+     "name": "10X 지노믹스",
+     "industry": "Medical Devices",
+     "ret1d": -1.92,
+     "rnk1": 3.56,
+     "rnk3": 69.93,
+     "rnk6": 1.67
+    },
+    {
+     "ticker": "FET",
+     "name": "포럼 에너지 테크놀로지스",
+     "industry": "Oil & Gas Equipment & Services",
+     "ret1d": -1.12,
+     "rnk1": 7.26,
+     "rnk3": 46.39,
+     "rnk6": 1.76
+    },
+    {
+     "ticker": "DOCU",
+     "name": "도큐사인",
+     "industry": "Software - Application",
+     "ret1d": 0.17,
+     "rnk1": 19.88,
+     "rnk3": 8.16,
+     "rnk6": 1.85
+    },
+    {
+     "ticker": "QLYS",
+     "name": "퀄리스",
+     "industry": "Software - Infrastructure",
+     "ret1d": -2.23,
+     "rnk1": 1.76,
+     "rnk3": 5,
      "rnk6": 1.94
     }
    ],
@@ -2873,18 +2881,11 @@
     },
     {
      "industry": "Software - Application",
-     "count": 2,
+     "count": 3,
      "tickers": [
       "PAYC",
-      "RNG"
-     ]
-    },
-    {
-     "industry": "Consulting Services",
-     "count": 2,
-     "tickers": [
-      "BAH",
-      "HURN"
+      "RNG",
+      "DOCU"
      ]
     }
    ],
@@ -2892,37 +2893,38 @@
     "ECO",
     "ANF",
     "P",
-    "FET",
-    "FEIM"
+    "FEIM",
+    "BAH",
+    "FET"
    ],
    "news": [
     {
      "ticker": "MRNA",
-     "date": "2026-12-28",
+     "date": "2026-12-31",
+     "publisher": "The Motley Fool",
+     "title": "Boom or Bubble? Moderna Stock Has Soared 747% in 2026. Here's What Its Valuation Says Now.",
+     "url": "https://www.nasdaq.com/articles/boom-or-bubble-moderna-stock-has-soared-747-2026-heres-what-its-valuation-says-now"
+    },
+    {
+     "ticker": "MRNA",
+     "date": "2026-12-30",
      "publisher": "Zacks",
-     "title": "Moderna, Recordati Post Positive Results for Rare Metabolic Disorder",
-     "url": "https://www.nasdaq.com/articles/moderna-recordati-post-positive-results-rare-metabolic-disorder"
+     "title": "MRNA Stock Jumps 7%: How Big a Deal Is the Patent Win?",
+     "url": "https://www.nasdaq.com/articles/mrna-stock-jumps-7-how-big-deal-patent-win"
     },
     {
      "ticker": "MRNA",
-     "date": "2026-12-28",
-     "publisher": "The Motley Fool",
-     "title": "Moderna vs. BioNTech: Moderna's Cancer Breakthrough Changes the Equation, but Which Stock Is the Better Buy for 2027?",
-     "url": "https://www.nasdaq.com/articles/moderna-vs-biontech-modernas-cancer-breakthrough-changes-equation-which-stock-better-buy"
+     "date": "2026-12-30",
+     "publisher": "Zacks",
+     "title": "Moderna (MRNA) Just Flashed Golden Cross Signal: Do You Buy?",
+     "url": "https://www.nasdaq.com/articles/moderna-mrna-just-flashed-golden-cross-signal-do-you-buy"
     },
     {
      "ticker": "MRNA",
-     "date": "2026-12-28",
+     "date": "2026-12-30",
      "publisher": "RTTNews",
-     "title": "Moderna (MRNA), Recordati (RICFY) Report Positive Pivotal Data For Propionic Acidemia Therapy",
-     "url": "https://www.nasdaq.com/articles/moderna-mrna-recordati-ricfy-report-positive-pivotal-data-propionic-acidemia-therapy"
-    },
-    {
-     "ticker": "MRNA",
-     "date": "2026-12-24",
-     "publisher": "The Motley Fool",
-     "title": "Moderna CEO Stéphane Bancel Just Announced Great News for Investors",
-     "url": "https://www.nasdaq.com/articles/moderna-ceo-stephane-bancel-just-announced-great-news-investors"
+     "title": "Moderna (MRNA) Secures Favourable Ruling In Patent Dispute; Avoids Potential $1.3 Bln Payment",
+     "url": "https://www.nasdaq.com/articles/moderna-mrna-secures-favourable-ruling-patent-dispute-avoids-potential-13-bln-payment"
     },
     {
      "ticker": "MRNA",
@@ -2940,10 +2942,17 @@
     },
     {
      "ticker": "MRNA",
-     "date": "2026-12-22",
+     "date": "2026-12-31",
      "publisher": "CNBC",
-     "title": "Jim Cramer breaks down the best and worst stocks of 2026",
-     "url": "https://www.cnbc.com/investingclub/video/2026/12/22/jim-cramer-breaks-down-the-best-and-worst-stocks-of-2026.html"
+     "title": "Apollo Global Management's Torsten Slok reveals key AI theme of 2026",
+     "url": "https://www.cnbc.com/video/2026/12/31/apollo-global-managements-torsten-slok-reveals-key-ai-theme-of-2026.html"
+    },
+    {
+     "ticker": "SLGL",
+     "date": "2026-12-30",
+     "publisher": "RTTNews",
+     "title": "Sol-Gel (SLGL) Changes Name To Sol-Gel Therapeutics Effective December 31",
+     "url": "https://www.nasdaq.com/articles/sol-gel-slgl-changes-name-sol-gel-therapeutics-effective-december-31"
     },
     {
      "ticker": "SLGL",
@@ -2965,13 +2974,6 @@
      "publisher": "MarketBeat",
      "title": "Sol-Gel Technologies' Skin Cancer Gel Meets Phase 3 Goal, With FDA Filing Planned in 2027",
      "url": "https://www.nasdaq.com/articles/sol-gel-technologies-skin-cancer-gel-meets-phase-3-goal-fda-filing-planned-2027"
-    },
-    {
-     "ticker": "SLGL",
-     "date": "2026-11-30",
-     "publisher": "RTTNews",
-     "title": "Sol-Gel (SLGL) Surges 217% In Premarket As Phase 3 Gorlin Trial Meets Primary Endpoint",
-     "url": "https://www.nasdaq.com/articles/sol-gel-slgl-surges-217-premarket-phase-3-gorlin-trial-meets-primary-endpoint"
     },
     {
      "ticker": "KOD",
@@ -3157,6 +3159,13 @@
     },
     {
      "ticker": "RBRK",
+     "date": "2026-12-31",
+     "publisher": "The Motley Fool",
+     "title": "Why Rubrik Stock Crushed the Market on Wednesday",
+     "url": "https://www.nasdaq.com/articles/why-rubrik-stock-crushed-market-wednesday"
+    },
+    {
+     "ticker": "RBRK",
      "date": "2026-12-21",
      "publisher": "BNK Invest",
      "title": "RBRK Crosses Above Average Analyst Target",
@@ -3175,13 +3184,6 @@
      "publisher": "The Motley Fool",
      "title": "Cybersecurity Stock Rubrik Has Nearly Quadrupled Since Its IPO. Could It Still Make You a Millionaire?",
      "url": "https://www.nasdaq.com/articles/cybersecurity-stock-rubrik-has-nearly-quadrupled-its-ipo-could-it-still-make-you"
-    },
-    {
-     "ticker": "RBRK",
-     "date": "2026-12-03",
-     "publisher": "The Motley Fool",
-     "title": "Rubrik: 3 Key Takeaways for Long-Term Investors",
-     "url": "https://www.nasdaq.com/articles/rubrik-3-key-takeaways-long-term-investors"
     },
     {
      "ticker": "RBRK",
@@ -3233,167 +3235,6 @@
      "url": "https://www.nasdaq.com/articles/why-epam-epam-top-momentum-stock-long-term"
     },
     {
-     "ticker": "OKTA",
-     "date": "2026-12-30",
-     "publisher": "Zacks",
-     "title": "Is It Worth Investing in Okta (OKTA) Based on Wall Street's Bullish Views?",
-     "url": "https://www.nasdaq.com/articles/it-worth-investing-okta-okta-based-wall-streets-bullish-views"
-    },
-    {
-     "ticker": "OKTA",
-     "date": "2026-12-29",
-     "publisher": "The Motley Fool",
-     "title": "Why Okta Stock Rallied on Tuesday",
-     "url": "https://www.nasdaq.com/articles/why-okta-stock-rallied-tuesday-0"
-    },
-    {
-     "ticker": "OKTA",
-     "date": "2026-12-26",
-     "publisher": "The Motley Fool",
-     "title": "Monday.com vs. Okta: Which Tech Platform Is Seeing the Better Revenue Trend?",
-     "url": "https://www.nasdaq.com/articles/mondaycom-vs-okta-which-tech-platform-seeing-better-revenue-trend"
-    },
-    {
-     "ticker": "OKTA",
-     "date": "2026-12-26",
-     "publisher": "The Motley Fool",
-     "title": "Okta vs. Palantir Technologies: Which Infrastructure Software Stock Is a Better Buy for 2027?",
-     "url": "https://www.nasdaq.com/articles/okta-vs-palantir-technologies-which-infrastructure-software-stock-better-buy-2027"
-    },
-    {
-     "ticker": "OKTA",
-     "date": "2026-12-30",
-     "publisher": "CNBC",
-     "title": "Wall Street looks for clues on next rate hike",
-     "url": "https://www.cnbc.com/2026/12/30/briefing-room-fed-reserve-minutes-rates.html"
-    },
-    {
-     "ticker": "OKTA",
-     "date": "2026-12-03",
-     "publisher": "CNBC",
-     "title": "AI cyberattacks are overwhelming the firms meant to stop them",
-     "url": "https://www.cnbc.com/2026/12/03/ai-cybersecurity-post-quantum-encryption.html"
-    },
-    {
-     "ticker": "OKTA",
-     "date": "2026-12-01",
-     "publisher": "CNBC",
-     "title": "Okta sinks 8% as Q3 earnings beat but guidance comes in light",
-     "url": "https://www.cnbc.com/2026/12/01/okta-okta-earnings-q3-2027-.html"
-    },
-    {
-     "ticker": "PAYC",
-     "date": "2026-12-30",
-     "publisher": "Zacks",
-     "title": "Here's How Much a $1000 Investment in Paycom Software Made 10 Years Ago Would Be Worth Today",
-     "url": "https://www.nasdaq.com/articles/heres-how-much-1000-investment-paycom-software-made-10-years-ago-would-be-worth-today"
-    },
-    {
-     "ticker": "PAYC",
-     "date": "2026-12-11",
-     "publisher": "MarketBeat",
-     "title": "Paycom Software Bets on Payroll Automation, Not AI for AI’s Sake",
-     "url": "https://www.nasdaq.com/articles/paycom-software-bets-payroll-automation-not-ai-ais-sake"
-    },
-    {
-     "ticker": "PAYC",
-     "date": "2026-12-08",
-     "publisher": "Zacks",
-     "title": "Bull of the Day: Paycom Software (PAYC)",
-     "url": "https://www.nasdaq.com/articles/bull-day-paycom-software-payc"
-    },
-    {
-     "ticker": "PAYC",
-     "date": "2026-12-07",
-     "publisher": "Zacks",
-     "title": "Here's How Much You'd Have If You Invested $1000 in Paycom Software a Decade Ago",
-     "url": "https://www.nasdaq.com/articles/heres-how-much-youd-have-if-you-invested-1000-paycom-software-decade-ago"
-    },
-    {
-     "ticker": "BAH",
-     "date": "2026-12-29",
-     "publisher": "Zacks",
-     "title": "Is Booz Allen Hamilton (BAH) Stock Outpacing Its Business Services Peers This Year?",
-     "url": "https://www.nasdaq.com/articles/booz-allen-hamilton-bah-stock-outpacing-its-business-services-peers-year"
-    },
-    {
-     "ticker": "BAH",
-     "date": "2026-12-23",
-     "publisher": "Zacks",
-     "title": "Why Booz Allen Hamilton (BAH) is a Top Momentum Stock for the Long-Term",
-     "url": "https://www.nasdaq.com/articles/why-booz-allen-hamilton-bah-top-momentum-stock-long-term"
-    },
-    {
-     "ticker": "BAH",
-     "date": "2026-12-16",
-     "publisher": "Zacks",
-     "title": "Here's Why Booz Allen Hamilton (BAH) is a Strong Value Stock",
-     "url": "https://www.nasdaq.com/articles/heres-why-booz-allen-hamilton-bah-strong-value-stock"
-    },
-    {
-     "ticker": "BAH",
-     "date": "2026-12-15",
-     "publisher": "Zacks",
-     "title": "Booz Allen Hamilton (BAH) Declines More Than Market: Some Information for Investors",
-     "url": "https://www.nasdaq.com/articles/booz-allen-hamilton-bah-declines-more-market-some-information-investors"
-    },
-    {
-     "ticker": "BAH",
-     "date": "2026-12-04",
-     "publisher": "CNBC",
-     "title": "Booz Allen CEO Horacio Rozanski: AI and quantum raise cyber risk",
-     "url": "https://www.cnbc.com/video/2026/12/04/booz-allen-ceo-horacio-rozanski-ai-and-quantum-raise-cyber-risk.html"
-    },
-    {
-     "ticker": "GKOS",
-     "date": "2026-12-24",
-     "publisher": "Zacks",
-     "title": "What Makes Glaukos (GKOS) a Strong Momentum Stock: Buy Now?",
-     "url": "https://www.nasdaq.com/articles/what-makes-glaukos-gkos-strong-momentum-stock-buy-now"
-    },
-    {
-     "ticker": "GKOS",
-     "date": "2026-12-24",
-     "publisher": "RTTNews",
-     "title": "Show Me The Money: Glaukos Delivers 251% Returns, Has A Billion-Dollar Vision For 2027",
-     "url": "https://www.nasdaq.com/articles/show-me-money-glaukos-delivers-251-returns-has-billion-dollar-vision-2027"
-    },
-    {
-     "ticker": "HAE",
-     "date": "2026-12-23",
-     "publisher": "Zacks",
-     "title": "Haemonetics (HAE) is a Top-Ranked Momentum Stock: Should You Buy?",
-     "url": "https://www.nasdaq.com/articles/haemonetics-hae-top-ranked-momentum-stock-should-you-buy-0"
-    },
-    {
-     "ticker": "HAE",
-     "date": "2026-11-27",
-     "publisher": "Zacks",
-     "title": "Here's Why Haemonetics (HAE) is a Strong Momentum Stock",
-     "url": "https://www.nasdaq.com/articles/heres-why-haemonetics-hae-strong-momentum-stock"
-    },
-    {
-     "ticker": "HAE",
-     "date": "2026-11-18",
-     "publisher": "RTTNews",
-     "title": "Haemonetics Reports First European Use Of Newly CE-Marked VASCADE MVP XL; Stock Down",
-     "url": "https://www.nasdaq.com/articles/haemonetics-reports-first-european-use-newly-ce-marked-vascade-mvp-xl-stock-down"
-    },
-    {
-     "ticker": "HAE",
-     "date": "2026-11-09",
-     "publisher": "Zacks",
-     "title": "International Markets and Haemonetics (HAE): A Deep Dive for Investors",
-     "url": "https://www.nasdaq.com/articles/international-markets-and-haemonetics-hae-deep-dive-investors"
-    },
-    {
-     "ticker": "HAE",
-     "date": "2026-10-08",
-     "publisher": "CNBC",
-     "title": "Stocks making the biggest moves midday: Chipotle, Starbucks, Skydance & more",
-     "url": "https://www.cnbc.com/2026/10/08/stocks-making-the-biggest-moves-midday-cmg-sbux-skyd-mpc.html"
-    },
-    {
      "ticker": "P",
      "date": "2026-12-30",
      "publisher": "Zacks",
@@ -3441,6 +3282,202 @@
      "publisher": "CNBC",
      "title": "We've been picking up market share in the enterprise for 14 years now, says Everpure CEO",
      "url": "https://www.cnbc.com/investingclub/video/2026/10/09/weve-been-picking-up-market-share-in-the-enterprise-for-14-years-now-says-everpure-ceo.html"
+    },
+    {
+     "ticker": "GKOS",
+     "date": "2026-12-30",
+     "publisher": "Zacks",
+     "title": "Why Glaukos (GKOS) is a Top Momentum Stock for the Long-Term",
+     "url": "https://www.nasdaq.com/articles/why-glaukos-gkos-top-momentum-stock-long-term"
+    },
+    {
+     "ticker": "GKOS",
+     "date": "2026-12-24",
+     "publisher": "Zacks",
+     "title": "What Makes Glaukos (GKOS) a Strong Momentum Stock: Buy Now?",
+     "url": "https://www.nasdaq.com/articles/what-makes-glaukos-gkos-strong-momentum-stock-buy-now"
+    },
+    {
+     "ticker": "GKOS",
+     "date": "2026-12-24",
+     "publisher": "RTTNews",
+     "title": "Show Me The Money: Glaukos Delivers 251% Returns, Has A Billion-Dollar Vision For 2027",
+     "url": "https://www.nasdaq.com/articles/show-me-money-glaukos-delivers-251-returns-has-billion-dollar-vision-2027"
+    },
+    {
+     "ticker": "OKTA",
+     "date": "2026-12-31",
+     "publisher": "The Motley Fool",
+     "title": "Okta vs. UiPath: Which Software Infrastructure Stock Is a Better Buy for 2027?",
+     "url": "https://www.nasdaq.com/articles/okta-vs-uipath-which-software-infrastructure-stock-better-buy-2027"
+    },
+    {
+     "ticker": "OKTA",
+     "date": "2026-12-31",
+     "publisher": "Zacks",
+     "title": "Why Is Okta (OKTA) Up 20.8% Since Last Earnings Report?",
+     "url": "https://www.nasdaq.com/articles/why-okta-okta-208-last-earnings-report"
+    },
+    {
+     "ticker": "OKTA",
+     "date": "2026-12-30",
+     "publisher": "Zacks",
+     "title": "Is It Worth Investing in Okta (OKTA) Based on Wall Street's Bullish Views?",
+     "url": "https://www.nasdaq.com/articles/it-worth-investing-okta-okta-based-wall-streets-bullish-views"
+    },
+    {
+     "ticker": "OKTA",
+     "date": "2026-12-29",
+     "publisher": "The Motley Fool",
+     "title": "Why Okta Stock Rallied on Tuesday",
+     "url": "https://www.nasdaq.com/articles/why-okta-stock-rallied-tuesday-0"
+    },
+    {
+     "ticker": "OKTA",
+     "date": "2026-12-30",
+     "publisher": "CNBC",
+     "title": "Wall Street looks for clues on next rate hike",
+     "url": "https://www.cnbc.com/2026/12/30/briefing-room-fed-reserve-minutes-rates.html"
+    },
+    {
+     "ticker": "OKTA",
+     "date": "2026-12-03",
+     "publisher": "CNBC",
+     "title": "AI cyberattacks are overwhelming the firms meant to stop them",
+     "url": "https://www.cnbc.com/2026/12/03/ai-cybersecurity-post-quantum-encryption.html"
+    },
+    {
+     "ticker": "OKTA",
+     "date": "2026-12-01",
+     "publisher": "CNBC",
+     "title": "Okta sinks 8% as Q3 earnings beat but guidance comes in light",
+     "url": "https://www.cnbc.com/2026/12/01/okta-okta-earnings-q3-2027-.html"
+    },
+    {
+     "ticker": "HAE",
+     "date": "2026-12-30",
+     "publisher": "Zacks",
+     "title": "PODD vs. HAE: Which Stock Is the Better Value Option?",
+     "url": "https://www.nasdaq.com/articles/podd-vs-hae-which-stock-better-value-option"
+    },
+    {
+     "ticker": "HAE",
+     "date": "2026-12-23",
+     "publisher": "Zacks",
+     "title": "Haemonetics (HAE) is a Top-Ranked Momentum Stock: Should You Buy?",
+     "url": "https://www.nasdaq.com/articles/haemonetics-hae-top-ranked-momentum-stock-should-you-buy-0"
+    },
+    {
+     "ticker": "HAE",
+     "date": "2026-11-27",
+     "publisher": "Zacks",
+     "title": "Here's Why Haemonetics (HAE) is a Strong Momentum Stock",
+     "url": "https://www.nasdaq.com/articles/heres-why-haemonetics-hae-strong-momentum-stock"
+    },
+    {
+     "ticker": "HAE",
+     "date": "2026-11-18",
+     "publisher": "RTTNews",
+     "title": "Haemonetics Reports First European Use Of Newly CE-Marked VASCADE MVP XL; Stock Down",
+     "url": "https://www.nasdaq.com/articles/haemonetics-reports-first-european-use-newly-ce-marked-vascade-mvp-xl-stock-down"
+    },
+    {
+     "ticker": "HAE",
+     "date": "2026-10-08",
+     "publisher": "CNBC",
+     "title": "Stocks making the biggest moves midday: Chipotle, Starbucks, Skydance & more",
+     "url": "https://www.cnbc.com/2026/10/08/stocks-making-the-biggest-moves-midday-cmg-sbux-skyd-mpc.html"
+    },
+    {
+     "ticker": "FEIM",
+     "date": "2026-12-11",
+     "publisher": "The Motley Fool",
+     "title": "Frequency Electronics: 3 Key Takeaways for Long-Term Investors",
+     "url": "https://www.nasdaq.com/articles/frequency-electronics-3-key-takeaways-long-term-investors"
+    },
+    {
+     "ticker": "FEIM",
+     "date": "2026-12-11",
+     "publisher": "The Motley Fool",
+     "title": "Why Frequency Electronics Stock Soared This Week",
+     "url": "https://www.nasdaq.com/articles/why-frequency-electronics-stock-soared-week"
+    },
+    {
+     "ticker": "FEIM",
+     "date": "2026-12-10",
+     "publisher": "The Motley Fool",
+     "title": "Why Frequency Electronics Stock Jumped 27.5% Today",
+     "url": "https://www.nasdaq.com/articles/why-frequency-electronics-stock-jumped-275-today"
+    },
+    {
+     "ticker": "FEIM",
+     "date": "2026-12-10",
+     "publisher": "The Motley Fool",
+     "title": "Frequency Electronics (FEIM) Q2 2027 Earnings Call Transcript",
+     "url": "https://www.nasdaq.com/articles/frequency-electronics-feim-q2-2027-earnings-call-transcript"
+    },
+    {
+     "ticker": "BAH",
+     "date": "2026-12-29",
+     "publisher": "Zacks",
+     "title": "Is Booz Allen Hamilton (BAH) Stock Outpacing Its Business Services Peers This Year?",
+     "url": "https://www.nasdaq.com/articles/booz-allen-hamilton-bah-stock-outpacing-its-business-services-peers-year"
+    },
+    {
+     "ticker": "BAH",
+     "date": "2026-12-23",
+     "publisher": "Zacks",
+     "title": "Why Booz Allen Hamilton (BAH) is a Top Momentum Stock for the Long-Term",
+     "url": "https://www.nasdaq.com/articles/why-booz-allen-hamilton-bah-top-momentum-stock-long-term"
+    },
+    {
+     "ticker": "BAH",
+     "date": "2026-12-16",
+     "publisher": "Zacks",
+     "title": "Here's Why Booz Allen Hamilton (BAH) is a Strong Value Stock",
+     "url": "https://www.nasdaq.com/articles/heres-why-booz-allen-hamilton-bah-strong-value-stock"
+    },
+    {
+     "ticker": "BAH",
+     "date": "2026-12-15",
+     "publisher": "Zacks",
+     "title": "Booz Allen Hamilton (BAH) Declines More Than Market: Some Information for Investors",
+     "url": "https://www.nasdaq.com/articles/booz-allen-hamilton-bah-declines-more-market-some-information-investors"
+    },
+    {
+     "ticker": "BAH",
+     "date": "2026-12-04",
+     "publisher": "CNBC",
+     "title": "Booz Allen CEO Horacio Rozanski: AI and quantum raise cyber risk",
+     "url": "https://www.cnbc.com/video/2026/12/04/booz-allen-ceo-horacio-rozanski-ai-and-quantum-raise-cyber-risk.html"
+    },
+    {
+     "ticker": "PAYC",
+     "date": "2026-12-30",
+     "publisher": "Zacks",
+     "title": "Here's How Much a $1000 Investment in Paycom Software Made 10 Years Ago Would Be Worth Today",
+     "url": "https://www.nasdaq.com/articles/heres-how-much-1000-investment-paycom-software-made-10-years-ago-would-be-worth-today"
+    },
+    {
+     "ticker": "PAYC",
+     "date": "2026-12-11",
+     "publisher": "MarketBeat",
+     "title": "Paycom Software Bets on Payroll Automation, Not AI for AI’s Sake",
+     "url": "https://www.nasdaq.com/articles/paycom-software-bets-payroll-automation-not-ai-ais-sake"
+    },
+    {
+     "ticker": "PAYC",
+     "date": "2026-12-08",
+     "publisher": "Zacks",
+     "title": "Bull of the Day: Paycom Software (PAYC)",
+     "url": "https://www.nasdaq.com/articles/bull-day-paycom-software-payc"
+    },
+    {
+     "ticker": "PAYC",
+     "date": "2026-12-07",
+     "publisher": "Zacks",
+     "title": "Here's How Much You'd Have If You Invested $1000 in Paycom Software a Decade Ago",
+     "url": "https://www.nasdaq.com/articles/heres-how-much-youd-have-if-you-invested-1000-paycom-software-decade-ago"
     },
     {
      "ticker": "RNG",
@@ -3534,55 +3571,6 @@
      "url": "https://www.cnbc.com/2026/10/01/accenture-rallies-more-than-20percent-after-earnings-beat-heads-for-best-day-ever.html"
     },
     {
-     "ticker": "HURN",
-     "date": "2026-11-16",
-     "publisher": "The Motley Fool",
-     "title": "Huron: 3 Key Takeaways for Long-Term Investors",
-     "url": "https://www.nasdaq.com/articles/huron-3-key-takeaways-long-term-investors"
-    },
-    {
-     "ticker": "HURN",
-     "date": "2026-11-05",
-     "publisher": "Zacks",
-     "title": "3 Reasons Why Growth Investors Shouldn't Overlook Huron Consulting (HURN)",
-     "url": "https://www.nasdaq.com/articles/3-reasons-why-growth-investors-shouldnt-overlook-huron-consulting-hurn"
-    },
-    {
-     "ticker": "HURN",
-     "date": "2026-11-05",
-     "publisher": "Zacks",
-     "title": "Wall Street Analysts See a 25.42% Upside in Huron Consulting (HURN): Can the Stock Really Move This High?",
-     "url": "https://www.nasdaq.com/articles/wall-street-analysts-see-2542-upside-huron-consulting-hurn-can-stock-really-move-high"
-    },
-    {
-     "ticker": "HURN",
-     "date": "2026-11-05",
-     "publisher": "Zacks",
-     "title": "Are Business Services Stocks Lagging  Huron Consulting Group (HURN) This Year?",
-     "url": "https://www.nasdaq.com/articles/are-business-services-stocks-lagging-huron-consulting-group-hurn-year"
-    },
-    {
-     "ticker": "FET",
-     "date": "2026-12-22",
-     "publisher": "Zacks",
-     "title": "Forum Energy (FET) is on the Move, Here's Why the Trend Could be Sustainable",
-     "url": "https://www.nasdaq.com/articles/forum-energy-fet-move-heres-why-trend-could-be-sustainable"
-    },
-    {
-     "ticker": "FET",
-     "date": "2026-12-08",
-     "publisher": "Zacks",
-     "title": "Is Forum Energy Technologies (FET) Stock Outpacing Its Oils-Energy Peers This Year?",
-     "url": "https://www.nasdaq.com/articles/forum-energy-technologies-fet-stock-outpacing-its-oils-energy-peers-year-0"
-    },
-    {
-     "ticker": "FET",
-     "date": "2026-11-25",
-     "publisher": "MarketBeat",
-     "title": "Forum Energy Technologies Sees Path to $1.6 Billion in Revenue by 2030",
-     "url": "https://www.nasdaq.com/articles/forum-energy-technologies-sees-path-16-billion-revenue-2030"
-    },
-    {
      "ticker": "TXG",
      "date": "2026-11-28",
      "publisher": "The Motley Fool",
@@ -3618,6 +3606,76 @@
      "url": "https://www.cnbc.com/video/2026/10/24/we-asked-analysts-whats-behind-the-massive-gains-in-biotech-stocks.html"
     },
     {
+     "ticker": "FET",
+     "date": "2026-12-29",
+     "publisher": "Zacks",
+     "title": "Zacks.com featured highlights include Atlanticus, Forum Energy Technologies and Park-Ohio",
+     "url": "https://www.nasdaq.com/articles/zackscom-featured-highlights-include-atlanticus-forum-energy-technologies-and-park-ohio"
+    },
+    {
+     "ticker": "FET",
+     "date": "2026-12-22",
+     "publisher": "Zacks",
+     "title": "Forum Energy (FET) is on the Move, Here's Why the Trend Could be Sustainable",
+     "url": "https://www.nasdaq.com/articles/forum-energy-fet-move-heres-why-trend-could-be-sustainable"
+    },
+    {
+     "ticker": "FET",
+     "date": "2026-12-08",
+     "publisher": "Zacks",
+     "title": "Is Forum Energy Technologies (FET) Stock Outpacing Its Oils-Energy Peers This Year?",
+     "url": "https://www.nasdaq.com/articles/forum-energy-technologies-fet-stock-outpacing-its-oils-energy-peers-year-0"
+    },
+    {
+     "ticker": "DOCU",
+     "date": "2026-12-30",
+     "publisher": "The Motley Fool",
+     "title": "Axon Enterprise vs. Docusign: Which Stock Is a Better Buy for 2027?",
+     "url": "https://www.nasdaq.com/articles/axon-enterprise-vs-docusign-which-stock-better-buy-2027"
+    },
+    {
+     "ticker": "DOCU",
+     "date": "2026-12-30",
+     "publisher": "Zacks",
+     "title": "DocuSign (DOCU) is a Top-Ranked Growth Stock: Should You Buy?",
+     "url": "https://www.nasdaq.com/articles/docusign-docu-top-ranked-growth-stock-should-you-buy"
+    },
+    {
+     "ticker": "DOCU",
+     "date": "2026-12-23",
+     "publisher": "The Motley Fool",
+     "title": "Docusign vs. Synopsys: Which Tech Stock Is a Better Buy for 2027?",
+     "url": "https://www.nasdaq.com/articles/docusign-vs-synopsys-which-tech-stock-better-buy-2027"
+    },
+    {
+     "ticker": "DOCU",
+     "date": "2026-12-22",
+     "publisher": "The Motley Fool",
+     "title": "Datadog vs. Docusign: Which Tech Company Is Having a Better Revenue Trend?",
+     "url": "https://www.nasdaq.com/articles/datadog-vs-docusign-which-tech-company-having-better-revenue-trend"
+    },
+    {
+     "ticker": "DOCU",
+     "date": "2026-09-04",
+     "publisher": "CNBC",
+     "title": "Stocks making the biggest moves premarket: AMC, Lululemon, Adobe",
+     "url": "https://www.cnbc.com/2026/09/04/stocks-making-the-biggest-moves-premarket-.html"
+    },
+    {
+     "ticker": "DOCU",
+     "date": "2026-09-03",
+     "publisher": "CNBC",
+     "title": "Stocks making the biggest moves after hours: Lululemon, Zscaler & more",
+     "url": "https://www.cnbc.com/2026/09/03/stocks-making-the-biggest-moves-after-hours-lulu-zs-gwre.html"
+    },
+    {
+     "ticker": "DOCU",
+     "date": "2026-12-04",
+     "publisher": "CNBC",
+     "title": "Allan Thygesen, Docusign CEO: Fortt Knox Earnings",
+     "url": "https://www.cnbc.com/video/2026/12/04/allan-thygesen-docusign-ceo-fortt-knox-earnings.html"
+    },
+    {
      "ticker": "QLYS",
      "date": "2026-12-09",
      "publisher": "Zacks",
@@ -3651,34 +3709,6 @@
      "publisher": "CNBC",
      "title": "AI stocks sink while cybersecurity shares rally on slowdown fears",
      "url": "https://www.cnbc.com/2026/09/14/ai-stocks-slowdown-amodei-altman.html"
-    },
-    {
-     "ticker": "FEIM",
-     "date": "2026-12-11",
-     "publisher": "The Motley Fool",
-     "title": "Frequency Electronics: 3 Key Takeaways for Long-Term Investors",
-     "url": "https://www.nasdaq.com/articles/frequency-electronics-3-key-takeaways-long-term-investors"
-    },
-    {
-     "ticker": "FEIM",
-     "date": "2026-12-11",
-     "publisher": "The Motley Fool",
-     "title": "Why Frequency Electronics Stock Soared This Week",
-     "url": "https://www.nasdaq.com/articles/why-frequency-electronics-stock-soared-week"
-    },
-    {
-     "ticker": "FEIM",
-     "date": "2026-12-10",
-     "publisher": "The Motley Fool",
-     "title": "Why Frequency Electronics Stock Jumped 27.5% Today",
-     "url": "https://www.nasdaq.com/articles/why-frequency-electronics-stock-jumped-275-today"
-    },
-    {
-     "ticker": "FEIM",
-     "date": "2026-12-10",
-     "publisher": "The Motley Fool",
-     "title": "Frequency Electronics (FEIM) Q2 2027 Earnings Call Transcript",
-     "url": "https://www.nasdaq.com/articles/frequency-electronics-feim-q2-2027-earnings-call-transcript"
     }
    ],
    "research": [
@@ -3709,11 +3739,9 @@
     },
     {
      "ticker": "ZS",
-     "company": "기업용 클라우드 보안(인터넷 접속을 안전하게 걸러 주는 서비스)을 구독형으로 파는 회사. 분기 매출이 1년 전보다 20% 넘게 늘고 있다.",
+     "company": "기업·기관의 인터넷 접속을 클라우드에서 보안 검사하는 사이버보안 소프트웨어 회사. 구독료로 매출을 올리며 아직 영업적자다.",
      "whyRose": [
-      "대금은 전액 주식으로 치른다.",
-      "합병 계약상 지스케일러 보통주 1주는 크라우드스트라이크 클래스A 주식 1.135주로 바뀐다. 그래서 ZS 주가가 인수사 주가에 연동된다.",
-      "같은 날 발표한 분기 실적도 받쳐 줬다. 10월 마감 분기 매출은 9.49억 달러로 1년 전보다 20.5% 늘었다."
+      "같은 날 발표된 분기 실적에서 매출이 9억 4,900만 달러로 1년 전보다 20.5% 늘었다. 영업손실은 3,300만 달러로 적자가 남아 있다."
      ]
     },
     {
@@ -3726,9 +3754,9 @@
     },
     {
      "ticker": "MGRT",
-     "company": "정보기술 서비스 업종의 소형 상장사로, 2025년 7월 나스닥에 상장했다. 사업 내용과 실적을 확인할 자료는 찾지 못했다.",
+     "company": "홍콩 기반 IT 서비스 회사로 2025년 7월 나스닥에 상장했다. 시가총액은 약 23억 달러지만 이익 규모는 매우 작다.",
      "whyRose": [
-      "대주주가 지분 대부분을 쥐어 시장에서 거래되는 주식이 적다. 적은 거래량에도 주가가 크게 움직이기 쉬운 구조다."
+      "상승을 설명하는 실적·공시·증권사 리포트는 확인되지 않는다. 12월 3일 10% 급락도 회사 발표 없이 거래가 얇은 상태에서 나왔다고 한다."
      ]
     },
     {
@@ -3756,12 +3784,44 @@
      ]
     },
     {
-     "ticker": "PAYC",
-     "company": "기업용 급여·인사 관리 소프트웨어를 구독 형태로 파는 회사. 급여 처리를 자동화하는 것이 핵심 상품이다.",
+     "ticker": "P",
+     "company": "기업용 데이터 저장장치(스토리지)와 관련 소프트웨어를 만드는 회사로, 옛 퓨어스토리지다. 최근에는 대형 클라우드 업체(하이퍼스케일러)에 납품하는 매출이 빠르게 늘고 있다.",
      "whyRose": [
-      "2026년 3분기 영업이익이 1억 9,580만 달러로 1년 전보다 73.9% 늘었고, 영업이익률은 36%까지 올랐다.",
-      "분기 매출은 5억 4,380만 달러로 1년 전보다 10.2% 늘었다. 두 자릿수 성장이 이어지고 있다.",
-      "급여 자동화에 집중하는 전략이 시장에서 긍정적으로 소개되고 있다."
+      "11월 1일 끝난 분기 매출이 14.6억 달러로 1년 전보다 51.4% 늘었다. 영업이익은 1.5억 달러로 178.3% 늘었고 영업이익률은 10.3%로 올랐다.",
+      "대형 클라우드 업체 두 곳과의 계약이 2028 회계연도 전망의 바탕이라고 CFO가 밝혔다. 이 매출이 성장을 이끈다는 기대가 모였다.",
+      "CEO도 실적 발표 뒤 대형 클라우드 업체 대상 매출이 매우 강하게 늘고 있다고 말했다."
+     ]
+    },
+    {
+     "ticker": "GKOS",
+     "company": "녹내장 수술용 의료기기와 각막 치료제를 만드는 회사. 최근 신제품 판매가 늘면서 매출이 빠르게 커지고 있다.",
+     "whyRose": [
+      "9월 분기 매출이 2억 1,103만 달러로 1년 전보다 58% 늘었다.",
+      "같은 분기에 영업이익이 83만 달러 흑자로 돌아섰다."
+     ]
+    },
+    {
+     "ticker": "OKTA",
+     "company": "기업용 로그인·신원 보안 소프트웨어를 구독 방식으로 파는 회사. 최근에는 AI 에이전트의 접근 권한을 관리하는 제품을 새 성장 동력으로 내세운다.",
+     "whyRose": [
+      "매출은 8억3,400만 달러로 12.4% 증가했고 영업이익률은 12.4%다. 이익 개선이 주가를 받치는 핵심 근거다.",
+      "증권사는 대형 고객 강세와 신제품 판매 증가로 향후 매출 성장이 다시 빨라질 것으로 봤다. AI 에이전트 관련 대형 계약과 개방형 표준 선점도 중장기 기대 요인으로 꼽혔다.",
+      "12월 29일 주가가 크게 올랐다는 기사가 나왔고, 12월 30일에는 월가의 강세 의견을 다룬 기사가 이어졌다. 최근 두 달 평균보다 가격이 오른 흐름에 매수세가 붙은 것으로 보이나, 구체적 원인은 확인하지 못했다."
+     ]
+    },
+    {
+     "ticker": "HAE",
+     "company": "혈액·혈장 채취 장비와 소모품, 수술 후 혈관 지혈 기기(VASCADE)를 만드는 의료기기 회사. 병원·혈장센터에 장비를 깔고 소모품을 계속 파는 구조로 돈을 번다.",
+     "whyRose": [
+      "이익이 매출보다 빨리 늘었다. 9월 분기 영업이익은 7,512만 달러로 1년 전보다 28.4% 증가했고, 영업이익률은 21%였다."
+     ]
+    },
+    {
+     "ticker": "FEIM",
+     "company": "위성·방산 장비에 들어가는 정밀 시계와 주파수 제어 부품을 만드는 회사. 최근 두 분기 연속 매출이 크게 늘며 흑자로 돌아섰다.",
+     "whyRose": [
+      "12월 10일 실적 발표 다음 날 주가가 27.5% 급등했다. 이 실적이 상승의 직접 계기였다.",
+      "회사가 새 CFO를 임명하면서 2029 회계연도 재무 목표를 재확인해, 중장기 성장 계획이 유지된다는 신호를 줬다."
      ]
     },
     {
@@ -3774,37 +3834,20 @@
      ]
     },
     {
-     "ticker": "GKOS",
-     "company": "녹내장 수술용 의료기기와 각막 치료제를 만드는 회사. 최근 신제품 판매가 늘면서 매출이 빠르게 커지고 있다.",
+     "ticker": "PAYC",
+     "company": "기업용 급여·인사 관리 소프트웨어를 구독 형태로 파는 회사. 급여 처리를 자동화하는 것이 핵심 상품이다.",
      "whyRose": [
-      "9월 분기 매출이 2억 1,103만 달러로 1년 전보다 58% 늘었다.",
-      "같은 분기에 영업이익이 83만 달러 흑자로 돌아섰다."
-     ]
-    },
-    {
-     "ticker": "HAE",
-     "company": "혈액·혈장 채취 장비와 소모품, 수술 후 혈관 지혈 기기(VASCADE)를 만드는 의료기기 회사. 병원·혈장센터에 장비를 깔고 소모품을 계속 파는 구조로 돈을 번다.",
-     "whyRose": [
-      "이익이 매출보다 빨리 늘었다. 9월 분기 영업이익은 7,512만 달러로 1년 전보다 28.4% 증가했고, 영업이익률은 21%였다."
-     ]
-    },
-    {
-     "ticker": "P",
-     "company": "기업용 데이터 저장장치(스토리지)와 관련 소프트웨어를 만드는 회사로, 옛 퓨어스토리지다. 최근에는 대형 클라우드 업체(하이퍼스케일러)에 납품하는 매출이 빠르게 늘고 있다.",
-     "whyRose": [
-      "11월 1일 끝난 분기 매출이 14.6억 달러로 1년 전보다 51.4% 늘었다. 영업이익은 1.5억 달러로 178.3% 늘었고 영업이익률은 10.3%로 올랐다.",
-      "대형 클라우드 업체 두 곳과의 계약이 2028 회계연도 전망의 바탕이라고 CFO가 밝혔다. 이 매출이 성장을 이끈다는 기대가 모였다.",
-      "CEO도 실적 발표 뒤 대형 클라우드 업체 대상 매출이 매우 강하게 늘고 있다고 말했다."
+      "2026년 3분기 영업이익이 1억 9,580만 달러로 1년 전보다 73.9% 늘었고, 영업이익률은 36%까지 올랐다.",
+      "분기 매출은 5억 4,380만 달러로 1년 전보다 10.2% 늘었다. 두 자릿수 성장이 이어지고 있다.",
+      "급여 자동화에 집중하는 전략이 시장에서 긍정적으로 소개되고 있다."
      ]
     },
     {
      "ticker": "RNG",
-     "company": "클라우드 전화·화상회의·고객센터 소프트웨어를 구독으로 파는 회사. 최근에는 AI 기능 유료 매출이 빠르게 늘고 있다.",
+     "company": "기업용 클라우드 전화·화상회의·고객센터 소프트웨어를 구독형으로 파는 회사. 최근에는 AI 기능 유료 판매를 키우고 있다.",
      "whyRose": [
-      "2026년 9월 분기 영업이익이 5,389만 달러로 1년 전보다 74.9% 늘었다. 매출 증가율은 5.9%지만 이익이 매출보다 훨씬 빨리 늘며 수익성이 개선됐다.",
-      "AI 기능 유료 연간 반복매출이 두 배로 늘었다는 보도가 나왔고, 마진도 유지됐다. AI가 새 성장 동력이 될 수 있다는 기대가 붙었다.",
-      "증권사 목표주가 평균이 69% 올랐다. 실적 발표 뒤 시장의 눈높이가 크게 높아진 것을 보여 준다.",
-      "주가는 2월 저점 23.97달러에서 10월 23일 고점 97.97달러까지 올랐다. 이익 대비 주가(PER)는 8.85배로 낮은 편이라 저평가 매력이 부각됐다."
+      "2026년 9월 말로 끝난 분기에 영업이익이 1년 전보다 74.9% 늘어 5,389만 달러가 됐다. 매출은 6억 7,604만 달러로 5.9% 증가해, 비용 관리로 이익이 매출보다 훨씬 빨리 커졌다.",
+      "유료 AI 제품의 연간 반복매출(ARR)이 두 배가 됐다는 보도가 나왔다. 기존 통신 사업 수요도 유지돼, AI가 새 성장 동력이라는 기대가 붙었다."
      ]
     },
     {
@@ -3812,21 +3855,6 @@
      "company": "전 세계 기업에 컨설팅·IT 서비스·아웃소싱을 제공하는 회사. 최근에는 기업의 AI 도입을 도와주는 사업이 성장 동력으로 꼽힌다.",
      "whyRose": [
       "최근 분기(2026년 8월 마감) 영업이익은 28.6억 달러로 1년 전보다 39.7% 늘었고 매출은 6.2% 늘었다. 이익이 매출보다 빨리 불어났다."
-     ]
-    },
-    {
-     "ticker": "HURN",
-     "company": "병원·대학·기업을 상대로 경영 컨설팅과 디지털·데이터 자문을 해서 돈을 버는 회사. 의료와 교육 분야 매출 비중이 크다.",
-     "whyRose": []
-    },
-    {
-     "ticker": "FET",
-     "company": "석유·가스 시추·생산 현장에 쓰는 장비와 소모품을 만들어 파는 회사. 최근에는 전력·데이터센터 쪽 사업으로 매출 확대를 노린다.",
-     "whyRose": [
-      "2026년 3분기 매출은 2.37억 달러로 1년 전보다 20.7% 늘었다. 영업이익은 2,000만 달러로 426.9% 늘어 이익 개선 폭이 컸다.",
-      "매출 증가율이 분기마다 올라갔다. 1분기 8%, 2분기 13.2%, 3분기 20.7%로 성장세가 빨라졌다.",
-      "회사가 2030년까지 매출 16억 달러에 이를 경로를 제시했다는 기사가 11월 말 나왔다. 장기 성장 기대가 커진 계기다.",
-      "11월 23일 Zacks가 투자의견을 최상위 등급(Strong Buy)으로 올렸다. 이익 예상치가 오르고 있다는 신호로 읽힌다."
      ]
     },
     {
@@ -3838,11 +3866,22 @@
      ]
     },
     {
-     "ticker": "FEIM",
-     "company": "위성·방산 장비에 들어가는 정밀 시계와 주파수 제어 부품을 만드는 회사. 최근 두 분기 연속 매출이 크게 늘며 흑자로 돌아섰다.",
+     "ticker": "FET",
+     "company": "유전 서비스용 장비와 소모품을 만드는 회사다. 최근에는 전력·에너지 설비 수요 쪽으로 사업을 넓히고 있다.",
      "whyRose": [
-      "12월 10일 실적 발표 다음 날 주가가 27.5% 급등했다. 이 실적이 상승의 직접 계기였다.",
-      "회사가 새 CFO를 임명하면서 2029 회계연도 재무 목표를 재확인해, 중장기 성장 계획이 유지된다는 신호를 줬다."
+      "올해 3분기 매출은 2억 3,681만 달러로 1년 전보다 20.7% 늘었다. 영업이익은 1,996만 달러로 426.9% 증가했다.",
+      "매출 증가율이 분기마다 커지고 있다.",
+      "회사가 2030년까지 매출 16억 달러에 이를 길을 본다고 밝혔다는 보도가 11월 말에 나왔다."
+     ]
+    },
+    {
+     "ticker": "QLYS",
+     "company": "기업의 보안 취약점을 클라우드로 점검·관리하는 소프트웨어 회사 퀄리스. 구독형 매출이 중심이고 영업이익률이 30%대 중반으로 높다.",
+     "whyRose": [
+      "9월 분기 매출은 1억 8,805만 달러로 1년 전보다 10.7% 늘었고, 영업이익은 6,629만 달러로 10.6% 늘었다. 영업이익률은 35.3%다.",
+      "11월 9일 실적 발표 이후 주가가 크게 올랐다. 12월 9일 기사는 실적 후 43.5% 상승이라고 전한다.",
+      "연방 정부 인증(FedRAMP류) 획득으로 공공 부문 사업 기반이 단단해졌다는 평가가 나왔다.",
+      "9월에는 AI 관련주가 약세일 때 사이버보안주가 강세를 보였다."
      ]
     }
    ]
@@ -3857,10 +3896,10 @@
      "ticker": "BAH",
      "name": "부즈 알렌 해밀턴 홀딩",
      "industry": "Consulting Services",
-     "ret1d": 2.38,
+     "ret1d": -1.18,
      "rnk1": 0.95,
-     "rnk3": 0.59,
-     "rnk6": 1.04
+     "rnk3": 0.41,
+     "rnk6": 1.31
     }
    ],
    "industries": [],

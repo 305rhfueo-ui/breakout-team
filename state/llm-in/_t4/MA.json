@@ -1,0 +1,192 @@
+{
+ "ticker": "MA",
+ "news": [
+  {
+   "title": "WEX vs. MA: Which Stock Is the Better Value Option?",
+   "url": "https://www.nasdaq.com/articles/wex-vs-ma-which-stock-better-value-option",
+   "date": "2026-12-30",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "MasterCard (MA) Surpasses Market Returns: Some Facts Worth Knowing",
+   "url": "https://www.nasdaq.com/articles/mastercard-ma-surpasses-market-returns-some-facts-worth-knowing-0",
+   "date": "2026-12-24",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Why the Market Dipped But MasterCard (MA) Gained Today",
+   "url": "https://www.nasdaq.com/articles/why-market-dipped-mastercard-ma-gained-today",
+   "date": "2026-12-22",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "How The US Economy Looks Heading Into 2027: AI Boom Aids Markets, While Rate Jitters And War Risks Persist",
+   "url": "https://finance.yahoo.com/economy/articles/us-economy-looks-heading-2027-161641581.html",
+   "date": "2026-12-31",
+   "publisher": "Stocktwits",
+   "via": "Yahoo"
+  },
+  {
+   "title": "‘You may qualify’: Who can claim part of Visa and Mastercard’s $167.5 million ATM fee settlement",
+   "url": "https://finance.yahoo.com/markets/currencies/articles/may-qualify-claim-part-visa-145523737.html",
+   "date": "2026-12-31",
+   "publisher": "Fortune",
+   "via": "Yahoo"
+  },
+  {
+   "title": "These 2 Payment Giants Yield Less Than 1% but Have More Than Doubled Their Quarterly Dividends in 5 Years",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/2-payment-giants-yield-less-131738796.html",
+   "date": "2026-12-31",
+   "publisher": "24/7 Wall St.",
+   "via": "Yahoo"
+  },
+  {
+   "title": "What Is Putting Mastercard (MA) Back In The Spotlight?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/putting-mastercard-ma-back-spotlight-220708160.html",
+   "date": "2026-12-30",
+   "publisher": "Simply Wall St.",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Mastercard (MA) Is Betting on AI-Powered Payments. Hedge Funds Are Taking Notice",
+   "url": "https://finance.yahoo.com/technology/ai/articles/mastercard-ma-betting-ai-powered-202317401.html",
+   "date": "2026-12-30",
+   "publisher": "Insider Monkey",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Mastercard (MA) Sets a $1 Quarterly Dividend for February 2027, Up From 87 Cents",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/mastercard-ma-sets-1-quarterly-193425719.html",
+   "date": "2026-12-30",
+   "publisher": "Insider Monkey",
+   "via": "Yahoo"
+  }
+ ],
+ "filings": [
+  {
+   "form": "8-K",
+   "filingDate": "2026-10-29",
+   "reportDate": "2026-10-29",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1141391/000114139126000122/ma-20261029.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-07-30",
+   "reportDate": "2026-07-30",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1141391/000114139126000081/ma-20260730.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-06-17",
+   "reportDate": "2026-06-16",
+   "items": [
+    "5.07"
+   ],
+   "itemsKo": [
+    "주주총회 표결"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1141391/000114139126000041/ma-20260616.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-06-08",
+   "reportDate": "2026-06-04",
+   "items": [
+    "8.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "기타 중요사건",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1141391/000119312526261669/d128075d8k.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-06-02",
+   "reportDate": "2026-05-29",
+   "items": [
+    "5.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "임원 변동",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1141391/000114139126000037/ma-20260529.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-05-07",
+   "reportDate": "2026-05-05",
+   "items": [
+    "5.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "임원 변동",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1141391/000114139126000034/ma-20260505.htm",
+   "description": "8-K"
+  }
+ ],
+ "financials": null,
+ "krReports": null,
+ "site": {
+  "targetStatus": false,
+  "saleCy": 13.97,
+  "saleNy": 12.55,
+  "epsCy": 17.8,
+  "epsNy": 15.7,
+  "cyTrend": -0.09,
+  "nyTrend": 0.1,
+  "newHigh52": false,
+  "bbCenterBrk5d": false,
+  "fs": {
+   "sale": [
+    14.07,
+    15.83,
+    17.59
+   ],
+   "ni": [
+    18.56,
+    18.35,
+    21.48
+   ],
+   "opm": [
+    60.22,
+    58.43,
+    55.76
+   ],
+   "updated": "2026-09-20 06:07:29"
+  }
+ }
+}

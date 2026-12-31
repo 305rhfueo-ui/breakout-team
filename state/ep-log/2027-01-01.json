@@ -1,0 +1,119 @@
+{
+  "date": "2027-01-01",
+  "items": [
+    {
+      "ticker": "NRP",
+      "price": 135.6999969482422,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "OMC",
+      "price": 89.81999969482422,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "RBRK",
+      "price": 167.97000122070312,
+      "category": 6,
+      "confidence": "medium"
+    },
+    {
+      "ticker": "LYV",
+      "price": 186.72999572753906,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "CVX",
+      "price": 215.8699951171875,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "XOM",
+      "price": 163.72999572753906,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "TRGP",
+      "price": 311.30999755859375,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "OKE",
+      "price": 92.9800033569336,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "TKO",
+      "price": 220.1199951171875,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "GVA",
+      "price": 131.52000427246094,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "MA",
+      "price": 663.5999755859375,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "BMI",
+      "price": 156.92999267578125,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "CHTR",
+      "price": 177.66000366210938,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "V",
+      "price": 434.239990234375,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "MRSH",
+      "price": 211.6699981689453,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "EOG",
+      "price": 149.1999969482422,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "COP",
+      "price": 139.4199981689453,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "SKY",
+      "price": 89.0999984741211,
+      "category": 6,
+      "confidence": "low"
+    },
+    {
+      "ticker": "LNTH",
+      "price": 102.3499984741211,
+      "category": 6,
+      "confidence": "low"
+    }
+  ]
+}

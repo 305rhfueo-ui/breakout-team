@@ -1,0 +1,857 @@
+{
+ "ticker": "FCX",
+ "date": "2027-01-01",
+ "session": "2026-12-31",
+ "source": "list",
+ "plan": {
+  "ticker": "FCX",
+  "name": "프리포트 맥모란",
+  "sector": "Basic Materials",
+  "industry": "Copper",
+  "price": 56.29999923706055,
+  "grade": "C",
+  "state": "pre",
+  "pivot": 64.09,
+  "stop": 62.39,
+  "distToPivotPct": -12.15,
+  "distToPivotAdr": -4.03,
+  "riskPerSharePct": 2.65,
+  "adrPct": 3.01,
+  "extensionAdr": 2.83,
+  "breakDate": null,
+  "metrics": {
+   "baseBars": 40,
+   "baseWeeks": 8,
+   "depthPct": 29.2,
+   "priorMovePct": 4.7,
+   "higherLows": 1,
+   "contraction": 0.72,
+   "closeRange10Adr": 3.7,
+   "surf10": 2.83,
+   "surf20": 2.85,
+   "slope20": 0.41,
+   "baseLow": 45.39,
+   "lastSwingLow": 47.1
+  },
+  "reasons": [
+   "✗ 선행 상승 +5%",
+   "베이스 8주",
+   "✗ 깊이 29.2%",
+   "저점 상승 1회",
+   "진폭 0.72배 · 10일 종가폭 3.7 ADR",
+   "✗ 10일선 +2.8 ADR · 20일선 +2.9 ADR",
+   "20일선 기울기 +0.41%"
+  ],
+  "earnings": null
+ },
+ "site": {
+  "rs": {
+   "m1": {
+    "v": 0.06434139113404268,
+    "pct": 91.02795311091073
+   },
+   "m3": {
+    "v": -0.09606411871638126,
+    "pct": 15.374211000901713
+   },
+   "m6": {
+    "v": 0.009671590807560256,
+    "pct": 46.573489630297566
+   }
+  },
+  "ret1m": 6.05,
+  "ret3m": -22.24,
+  "ret6m": -5.69,
+  "marketCap": "72.85B",
+  "volx": 3.45,
+  "volSurgeWk": 6.15,
+  "high52": 70.32,
+  "newHigh52": false,
+  "adr": 3.01,
+  "div50": 1.5,
+  "div200": -10.86,
+  "targetStatus": false,
+  "saleCy": 15.35,
+  "saleNy": 20.23,
+  "epsCy": 75.51,
+  "epsNy": 30.86,
+  "cyTrend": -1.14,
+  "nyTrend": -3.72,
+  "est": {
+   "cyCur": 3.10658,
+   "cy30": 3.14229,
+   "nyCur": 4.06523,
+   "ny30": 4.22236
+  },
+  "fs": {
+   "sale": [
+    -7.29,
+    8.83,
+    -1.52
+   ],
+   "ni": [
+    27.46,
+    150.28,
+    48.18
+   ],
+   "opm": [
+    28.5,
+    34.28,
+    14.4
+   ],
+   "updated": "2026-09-08 10:11:53"
+  },
+  "qualifiedBy": [],
+  "top2Since": {
+   "m1": null,
+   "m3": null,
+   "m6": null
+  },
+  "top2Streak": {
+   "m1": 0,
+   "m3": 0,
+   "m6": 0
+  }
+ },
+ "eye": null,
+ "detail": {
+  "fetchedAt": "2027-01-01",
+  "nameKo": "프리포트 맥모란",
+  "nameEn": "FREEPORT-MCMORAN INC",
+  "financials": {
+   "profitLabel": "영업이익",
+   "marginLabel": "영업이익률",
+   "unit": "USD",
+   "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000831259&type=10-Q",
+   "quarters": [
+    {
+     "periodEnd": "2026-09-30",
+     "derived": false,
+     "revenue": 7425000000,
+     "profit": 2353000000,
+     "netIncome": 1174000000,
+     "margin": 31.7,
+     "yoy": {
+      "revenue": 8.9,
+      "profit": 19.3,
+      "netIncome": 74.2,
+      "priorEnd": "2025-09-30"
+     }
+    },
+    {
+     "periodEnd": "2026-06-30",
+     "derived": false,
+     "revenue": 6917000000,
+     "profit": 2003000000,
+     "netIncome": 984000000,
+     "margin": 29,
+     "yoy": {
+      "revenue": -8.1,
+      "profit": -17.6,
+      "netIncome": 27.5,
+      "priorEnd": "2025-06-30"
+     }
+    },
+    {
+     "periodEnd": "2026-03-31",
+     "derived": false,
+     "revenue": 6254000000,
+     "profit": 2137000000,
+     "netIncome": null,
+     "margin": 34.2,
+     "yoy": {
+      "revenue": 12.2,
+      "profit": 64,
+      "netIncome": null,
+      "priorEnd": "2025-03-31"
+     }
+    },
+    {
+     "periodEnd": "2025-12-31",
+     "derived": true,
+     "revenue": 5267000000,
+     "profit": 811000000,
+     "netIncome": 406000000,
+     "margin": 15.4,
+     "yoy": {
+      "revenue": -10.4,
+      "profit": -34.8,
+      "netIncome": null,
+      "priorEnd": "2024-12-31"
+     }
+    }
+   ]
+  },
+  "news": {
+   "items": [
+    {
+     "title": "Why Freeport-McMoRan (FCX) is a Top Growth Stock for the Long-Term",
+     "url": "https://www.nasdaq.com/articles/why-freeport-mcmoran-fcx-top-growth-stock-long-term",
+     "date": "2026-12-31",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Investors Heavily Search Freeport-McMoRan Inc. (FCX): Here is What You Need to Know",
+     "url": "https://www.nasdaq.com/articles/investors-heavily-search-freeport-mcmoran-inc-fcx-here-what-you-need-know-0",
+     "date": "2026-12-31",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Freeport-McMoRan (FCX) Sees a More Significant Dip Than Broader Market: Some Facts to Know",
+     "url": "https://www.nasdaq.com/articles/freeport-mcmoran-fcx-sees-more-significant-dip-broader-market-some-facts-know-1",
+     "date": "2026-12-29",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Here's Why Freeport-McMoRan (FCX) is a Strong Value Stock",
+     "url": "https://www.nasdaq.com/articles/heres-why-freeport-mcmoran-fcx-strong-value-stock-0",
+     "date": "2026-12-24",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Freeport-McMoRan (FCX) Falls More Steeply Than Broader Market: What Investors Need to Know",
+     "url": "https://www.nasdaq.com/articles/freeport-mcmoran-fcx-falls-more-steeply-broader-market-what-investors-need-know-0",
+     "date": "2026-12-22",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "FCX vs. SCCO: Which Copper Mining Giant Is a Better Pick Now?",
+     "url": "https://www.nasdaq.com/articles/fcx-vs-scco-which-copper-mining-giant-better-pick-now",
+     "date": "2026-12-17",
+     "publisher": "Zacks"
+    }
+   ]
+  },
+  "filings": [
+   {
+    "form": "8-K",
+    "filingDate": "2026-11-24",
+    "itemsKo": [
+     "기타 중요사건"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/831259/000083125926000055/fcx-20261124.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-11-18",
+    "itemsKo": [
+     "기타 중요사건"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/831259/000083125926000053/fcx-20261117.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-11-16",
+    "itemsKo": [
+     "기타 중요사건"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/831259/000119312526462249/d161102d8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-11-04",
+    "itemsKo": [
+     "기타 중요사건",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/831259/000083125926000048/fcx-20261104.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-10-27",
+    "itemsKo": [
+     "실적 발표",
+     "Reg FD 공시",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/831259/000083125926000045/fcx-20261027.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-10-02",
+    "itemsKo": [
+     "실적 발표",
+     "Reg FD 공시",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/831259/000083125926000043/fcx-20261002.htm"
+   }
+  ],
+  "krReports": {
+   "total": 7,
+   "reports": [
+    {
+     "date": "2026-10-27",
+     "broker": "대신증권",
+     "analyst": "조재운",
+     "title": "[프리포트 맥모란 (NYS:FCX)] [26Q3 Review] 그라스버그 증산 경로 복원, 자본지출은 재상향, 투자의견 매수 상향",
+     "summary": "- 조정 EPS 0.88달러, 집계 추정치 8.6% 상회- 영업현금흐름 가이던스 85억 달러로 첫 상향 반전- 2027 캐펙스 52억 달러 재증액이 상방 상쇄",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmieklklcekelggcgqcece.pdf",
+     "pages": "7"
+    },
+    {
+     "date": "2026-10-19",
+     "broker": "대신증권",
+     "analyst": "조재운",
+     "title": "[프리포트 맥모란 (NYS:FCX)] [26Q3 Preview] 연간 영업현금흐름 83억 달러 가이던스 유지 여부, 투자의견 중립 유지",
+     "summary": "- 구리 가격은 우호적이지만 금 판매 부진과 비용 부담으로 3분기 실적은 마진 확인이 핵심- Grasberg 유휴설비 비용 감소와 연간 영업현금흐름 83억달러 가이던스 유지 여부에 주목- 목표가 상향과 상방 기대가 선반영돼 실적이 예상보다 좋아도 주가 반응은 제한될 가능성",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmgilkcmggxzkzgcgqcece.pdf",
+     "pages": "5"
+    },
+    {
+     "date": "2026-08-12",
+     "broker": "대신증권",
+     "analyst": "조재운",
+     "title": "[프리포트 맥모란 (NYS:FCX)] [Issue & News] 인도네시아 Gresik 제련소 가동 중단 - Grasberg 생산은 무관하나 판매전망에 변수 부상",
+     "summary": "- 그레식 제련소 8일부터 노 수리로 가동 중단- 그라스버그 광산 생산엔 영향 없다고 회사 확인- 3분기 판매전망 영향은 회사도 평가 중",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlxzckilzxeiilgcgqcece.pdf",
+     "pages": "5"
+    },
+    {
+     "date": "2026-07-27",
+     "broker": "키움증권",
+     "analyst": "이종형",
+     "title": "[프리포트 맥모란 (NYS:FCX)] 2분기 실적호조에도 하반기 우려에 주가는 하락",
+     "summary": "- 미국 최대 구리 생산업체, 미국 정제 구리 생산의 약 70% 차지- 2Q26 구리 실현가격 6.17달러/lb(YoY +36%)로 판매량 감소(YoY -30%) 상쇄- 그라스버그 정상화 순항 중, 하반기 물량 회복이 관건",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlzczqmieimmxxgcgqcece.pdf",
+     "pages": "4"
+    },
+    {
+     "date": "2026-07-23",
+     "broker": "대신증권",
+     "analyst": "조재운",
+     "title": "[프리포트 맥모란 (NYS:FCX)] [26Q2 Review] 구리값·Grasberg 쌍끌이, 중립 유지",
+     "summary": "- 조정 EPS $0.74, 컨센 25% 상회. 3분기 연속 가속- 비용 $1.90/lb 첫 하향 반전, OCF $8.3B 재하향- GBC 정상화 진행 중, 232 관세·허가 촉매 대기",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlzeekgmlzxxgkgcgqcece.pdf",
+     "pages": "7"
+    },
+    {
+     "date": "2026-04-06",
+     "broker": "신한투자증권",
+     "analyst": "박광래, 한승훈",
+     "title": "[프리포트 맥모란 (NYS:FCX)] 지금 다시 봐야하는 이유는?",
+     "summary": "- 상반기 실적 부진, 지정학적 불안, Grasberg 복구 비용 등과 관련한 리스크 가 주가에 상당 부분 반영된 상태. 1) Grasberg의 2분기 재가동 여부, 2) 하 반기 판매량 회복, 3) Leach Initiative의 생산량, 4) 미국의 핵심광물 관련 정 책 변화가 회사의 판매와 가격 결정력에 미칠 영향에 대한 모니터링 필요- Grasberg 광산은 올해 실적 회복의 핵심 엔진. 2025년 발생한 사고의 복구 작업이 진행 중이며, 2026년 2분기부터 단계적 재가동 예정. 1분기 판매량 은 일시적 저점(구리 6.4억 파운드)을 기록할 전망- Leach Initiative는 폐석 및 저품위 재고에서 구리를 추출하는 기술로, 2026 년 3억파운드 생산이 목표. 대규모 신규 광산 개발 대비 적은 자본으로 생 산성을 높이는 핵심 전략임",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqqzkiiezzmmgecgcgqcece.pdf",
+     "pages": "8"
+    },
+    {
+     "date": "2026-01-27",
+     "broker": "키움증권",
+     "analyst": "이종형",
+     "title": "[프리포트 맥모란 (NYS:FCX)] 사상 최고치 경신한 구리가격의 최대 수혜주",
+     "summary": "- 세계 최대 구리 생산 업체, 전세계 8.5% 구리 생산- 구리가격 25년 연간 44% 상승, 26년에도 구리 수요 증가로 가격 강세 지속 전망- 매출의 75% 이상이 구리에서 발생. 구리 가격 상승의 최대 수혜주",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqxmzzxcgckmlkmgcgqcece.pdf",
+     "pages": "6"
+    }
+   ]
+  }
+ },
+ "detailNote": null,
+ "reportPdfs": [
+  {
+   "file": "FCX-report1.pdf",
+   "broker": "대신증권",
+   "analyst": "조재운",
+   "date": "2026-10-27",
+   "title": "[프리포트 맥모란 (NYS:FCX)] [26Q3 Review] 그라스버그 증산 경로 복원, 자본지출은 재상향, 투자의견 매수 상향",
+   "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmieklklcekelggcgqcece.pdf",
+   "pages": "7"
+  },
+  {
+   "file": "FCX-report2.pdf",
+   "broker": "대신증권",
+   "analyst": "조재운",
+   "date": "2026-10-19",
+   "title": "[프리포트 맥모란 (NYS:FCX)] [26Q3 Preview] 연간 영업현금흐름 83억 달러 가이던스 유지 여부, 투자의견 중립 유지",
+   "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmgilkcmggxzkzgcgqcece.pdf",
+   "pages": "5"
+  }
+ ],
+ "cnbc": [
+  {
+   "title": "Our top 10 things to watch in the stock market Thursday",
+   "url": "https://www.cnbc.com/investingclub/2026/12/31/our-top-10-things-to-watch-in-the-stock-market-thursday.html",
+   "date": "2026-12-31",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Copper prices jump the most since July 2025 after Trump’s 15% tariff",
+   "url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
+   "date": "2026-12-31",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Stocks making the biggest moves Thursday: Moderna, Freeport-McMoRan, Anthropic & more",
+   "url": "https://www.cnbc.com/2026/12/31/stocks-moving-the-most-today-live-updates.html",
+   "date": "2026-12-31",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Stocks end 2026 on 4-day losing streak, cutting S&P 500's gain for the year to 6%",
+   "url": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html",
+   "date": "2026-12-30",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Copper surges as White House imposes 15% tariff",
+   "url": "https://www.cnbc.com/video/2026/12/31/copper-surges-as-white-house-imposes-15-percent-tariff.html",
+   "date": "2026-12-31",
+   "publisher": "CNBC",
+   "kind": "video"
+  },
+  {
+   "title": "Real Macro CEO Jeff Currie's 2027 commodities outlook",
+   "url": "https://www.cnbc.com/video/2026/12/31/real-macro-ceo-jeff-curries-2027-commodities-outlook.html",
+   "date": "2026-12-31",
+   "publisher": "CNBC",
+   "kind": "video"
+  },
+  {
+   "title": "Watch Real Macro CEO Jeff Currie's full interview",
+   "url": "https://www.cnbc.com/video/2026/12/31/watch-real-macro-ceo-jeff-curries-full-interview.html",
+   "date": "2026-12-31",
+   "publisher": "CNBC",
+   "kind": "video"
+  },
+  {
+   "title": "News Update – Late Morning",
+   "url": "https://www.cnbc.com/video/2026/12/31/the-late-morning-rundown-december-30-2026.html",
+   "date": "2026-12-31",
+   "publisher": "CNBC",
+   "kind": "video"
+  }
+ ],
+ "kis": {
+  "ticker": "FCX",
+  "fetchedAt": "2027-01-01",
+  "source": "한국투자증권 Open API",
+  "per": 23.73,
+  "pbr": 3.85,
+  "eps": 2.37,
+  "bps": 14.62,
+  "shares": 1434940000,
+  "marketCapM": 80744,
+  "high52": 80.0671,
+  "high52Date": "2026-08-26",
+  "low52": 45.385,
+  "low52Date": "2026-11-25",
+  "last": 56.27,
+  "prevClose": 50.03,
+  "nameKo": "프리포트 맥모란",
+  "nameEn": "FREEPORT-MCMORAN INC",
+  "listedOn": null,
+  "exchange": "뉴욕거래소",
+  "listedShares": 1434940000
+ },
+ "estimates": {
+  "ticker": "FCX",
+  "url": "https://finance.yahoo.com/quote/FCX/analysis/",
+  "fetchedAt": "2027-01-01",
+  "source": "Yahoo Finance",
+  "periods": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "eps": 0.97,
+    "epsLow": 0.69,
+    "epsHigh": 1.34,
+    "epsYearAgo": 0.47,
+    "epsAnalysts": 11,
+    "epsGrowth": 107,
+    "epsCur": "USD",
+    "rev": 8948347000,
+    "revAnalysts": 8,
+    "revYearAgo": 5633000000,
+    "revGrowth": 58.9,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "eps": 0.93,
+    "epsLow": 0.68,
+    "epsHigh": 1.1,
+    "epsYearAgo": 0.57,
+    "epsAnalysts": 8,
+    "epsGrowth": 62.9,
+    "epsCur": "USD",
+    "rev": 8768031300,
+    "revAnalysts": 5,
+    "revYearAgo": 6234000000,
+    "revGrowth": 40.7,
+    "revCur": "USD"
+   },
+   {
+    "period": "0y",
+    "endDate": "2026-12-31",
+    "eps": 3.11,
+    "epsLow": 2.57,
+    "epsHigh": 3.54,
+    "epsYearAgo": 1.77,
+    "epsAnalysts": 14,
+    "epsGrowth": 75.5,
+    "epsCur": "USD",
+    "rev": 29893377970,
+    "revAnalysts": 16,
+    "revYearAgo": 25915000000,
+    "revGrowth": 15.4,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1y",
+    "endDate": "2027-12-31",
+    "eps": 4.07,
+    "epsLow": 2.53,
+    "epsHigh": 5,
+    "epsYearAgo": 3.11,
+    "epsAnalysts": 16,
+    "epsGrowth": 30.9,
+    "epsCur": "USD",
+    "rev": 35941718200,
+    "revAnalysts": 15,
+    "revYearAgo": 29893377970,
+    "revGrowth": 20.2,
+    "revCur": "USD"
+   }
+  ],
+  "changes": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "cur": "USD",
+    "now": 0.97,
+    "d7": -7,
+    "d30": -4.2,
+    "d90": -6.6,
+    "ago90": 1.04,
+    "up7": 1,
+    "up30": 5,
+    "down7": 0,
+    "down30": 4
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "cur": "USD",
+    "now": 0.93,
+    "d7": -6.9,
+    "d30": -0.4,
+    "d90": 6.5,
+    "ago90": 0.87,
+    "up7": 2,
+    "up30": 5,
+    "down7": 3,
+    "down30": 1
+   },
+   {
+    "period": "0y",
+    "endDate": "2026-12-31",
+    "cur": "USD",
+    "now": 3.11,
+    "d7": -1.4,
+    "d30": -1.1,
+    "d90": 2,
+    "ago90": 3.05,
+    "up7": 1,
+    "up30": 5,
+    "down7": 0,
+    "down30": 7
+   },
+   {
+    "period": "+1y",
+    "endDate": "2027-12-31",
+    "cur": "USD",
+    "now": 4.07,
+    "d7": -3,
+    "d30": -3.7,
+    "d90": -1.9,
+    "ago90": 4.14,
+    "up7": 0,
+    "up30": 7,
+    "down7": 2,
+    "down30": 8
+   }
+  ],
+  "surprises": [
+   {
+    "quarter": "2026-09-30",
+    "actual": 0.88,
+    "estimate": 0.83,
+    "surprisePct": 5.9,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-06-30",
+    "actual": 0.74,
+    "estimate": 0.62,
+    "surprisePct": 18.7,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-03-31",
+    "actual": 0.57,
+    "estimate": 0.47,
+    "surprisePct": 22,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2025-12-31",
+    "actual": 0.47,
+    "estimate": 0.32,
+    "surprisePct": 46.7,
+    "cur": "USD"
+   }
+  ],
+  "beats": 4,
+  "ratings": {
+   "upgrades": 1,
+   "downgrades": 1,
+   "initiations": 0,
+   "ptRaised": 7,
+   "ptLowered": 9,
+   "total": 16,
+   "recent": [
+    {
+     "date": "2026-12-14",
+     "firm": "Wells Fargo",
+     "action": "down",
+     "from": "Overweight",
+     "to": "Equal-Weight",
+     "ptAction": "Lowers",
+     "pt": 50,
+     "ptPrior": 79
+    },
+    {
+     "date": "2026-12-11",
+     "firm": "Jefferies",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Lowers",
+     "pt": 75,
+     "ptPrior": 90
+    },
+    {
+     "date": "2026-12-11",
+     "firm": "UBS",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Lowers",
+     "pt": 75,
+     "ptPrior": 85
+    },
+    {
+     "date": "2026-12-10",
+     "firm": "Morgan Stanley",
+     "action": "up",
+     "from": "Equal-Weight",
+     "to": "Overweight",
+     "ptAction": "Lowers",
+     "pt": 70,
+     "ptPrior": 75
+    },
+    {
+     "date": "2026-11-02",
+     "firm": "Freedom Broker",
+     "action": "main",
+     "from": "Hold",
+     "to": "Hold",
+     "ptAction": "Lowers",
+     "pt": 68,
+     "ptPrior": 75
+    },
+    {
+     "date": "2026-10-28",
+     "firm": "UBS",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Lowers",
+     "pt": 85,
+     "ptPrior": 88
+    },
+    {
+     "date": "2026-10-28",
+     "firm": "JP Morgan",
+     "action": "main",
+     "from": "Overweight",
+     "to": "Overweight",
+     "ptAction": "Lowers",
+     "pt": 90,
+     "ptPrior": 92
+    },
+    {
+     "date": "2026-10-28",
+     "firm": "Scotiabank",
+     "action": "main",
+     "from": "Sector Outperform",
+     "to": "Sector Outperform",
+     "ptAction": "Lowers",
+     "pt": 78,
+     "ptPrior": 80
+    },
+    {
+     "date": "2026-10-28",
+     "firm": "Wells Fargo",
+     "action": "main",
+     "from": "Overweight",
+     "to": "Overweight",
+     "ptAction": "Lowers",
+     "pt": 79,
+     "ptPrior": 87
+    },
+    {
+     "date": "2026-10-19",
+     "firm": "Barclays",
+     "action": "main",
+     "from": "Overweight",
+     "to": "Overweight",
+     "ptAction": "Raises",
+     "pt": 84,
+     "ptPrior": 83
+    }
+   ]
+  },
+  "nextEarnings": {
+   "date": "2027-01-21",
+   "upcoming": true,
+   "estimated": true
+  }
+ },
+ "chart": {
+  "lastBar": "2026-12-31",
+  "numbers": {
+   "price": 56.3,
+   "ma20": 51.46,
+   "ma50": 55.47,
+   "ma150": 63.89,
+   "distMA50": 1.5,
+   "periodHigh": 80.24,
+   "pullbackFromHigh": -29.84,
+   "volRatio20": 3.18,
+   "dryUpRatio": 1.02
+  },
+  "last10": [
+   {
+    "d": "2026-12-17",
+    "o": 50.25,
+    "h": 50.54,
+    "l": 49.37,
+    "c": 50.49,
+    "v": 13036200,
+    "clsPos": 96,
+    "gapPct": 4.45
+   },
+   {
+    "d": "2026-12-18",
+    "o": 49.53,
+    "h": 51.04,
+    "l": 49.51,
+    "c": 50.89,
+    "v": 19628000,
+    "clsPos": 90,
+    "gapPct": -1.9
+   },
+   {
+    "d": "2026-12-21",
+    "o": 50.57,
+    "h": 51.56,
+    "l": 50.36,
+    "c": 51.53,
+    "v": 10438000,
+    "clsPos": 97,
+    "gapPct": -0.63
+   },
+   {
+    "d": "2026-12-22",
+    "o": 50.44,
+    "h": 51.65,
+    "l": 50.21,
+    "c": 50.8,
+    "v": 12280400,
+    "clsPos": 41,
+    "gapPct": -2.12
+   },
+   {
+    "d": "2026-12-23",
+    "o": 50.61,
+    "h": 51.53,
+    "l": 50.4,
+    "c": 51.53,
+    "v": 9061500,
+    "clsPos": 100,
+    "gapPct": -0.37
+   },
+   {
+    "d": "2026-12-24",
+    "o": 51.77,
+    "h": 51.99,
+    "l": 51.09,
+    "c": 51.18,
+    "v": 3513600,
+    "clsPos": 10,
+    "gapPct": 0.47
+   },
+   {
+    "d": "2026-12-28",
+    "o": 50.45,
+    "h": 51.47,
+    "l": 50.27,
+    "c": 51.47,
+    "v": 7409800,
+    "clsPos": 100,
+    "gapPct": -1.43
+   },
+   {
+    "d": "2026-12-29",
+    "o": 51.35,
+    "h": 51.62,
+    "l": 50.76,
+    "c": 50.77,
+    "v": 6910300,
+    "clsPos": 1,
+    "gapPct": -0.23
+   },
+   {
+    "d": "2026-12-30",
+    "o": 51.13,
+    "h": 51.31,
+    "l": 49.9,
+    "c": 50.03,
+    "v": 7627900,
+    "clsPos": 9,
+    "gapPct": 0.71
+   },
+   {
+    "d": "2026-12-31",
+    "o": 55.8,
+    "h": 57.5,
+    "l": 55.5,
+    "c": 56.3,
+    "v": 42490246,
+    "clsPos": 40,
+    "gapPct": 11.53
+   }
+  ],
+  "png3m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/FCX-3m.png",
+  "png6m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/FCX-6m.png"
+ },
+ "market": {
+  "verdict": "green",
+  "ko": "🟢 10일선이 20일선을 넘은 지 4일째, 둘 다 오르는 중 — 새로 사기 가장 좋은 구간",
+  "finraKo": "🟢 빚내서 산 주식(마진부채)이 1년 전보다 +12.1% — 정상 범위",
+  "finraLevel": "normal"
+ },
+ "nDeep": null
+}

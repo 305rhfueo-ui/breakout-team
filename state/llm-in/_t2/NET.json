@@ -44,13 +44,13 @@
    "m6": null
   },
   "top2Streak": {
-   "m1": 1,
+   "m1": 2,
    "m3": 0,
    "m6": 0
   }
  },
  "detail": {
-  "fetchedAt": "2026-12-31",
+  "fetchedAt": "2027-01-01",
   "nameKo": "클라우드플레어",
   "nameEn": "CLOUDFLARE INC",
   "financials": {
@@ -225,7 +225,7 @@
      "analyst": "심지현",
      "title": "[클라우드플레어 (NYS:NET)] 네트워크, 엣지 인프라, 보안, 이제는 CPU 계약 테마까지",
      "summary": "- 미국 비공개 대형 AI 기업과 7년 86억달러 계약 발표- CPU 인프라 계약 모멘텀으로 사업 영역 확대- 양자내성암호 전환 가속에 따른 보안 수요 관심 증폭",
-     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmlzlmglmlizkegcgxegie.pdf",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmlzlmglmlizkegcgqcece.pdf",
      "pages": "1"
     }
    ]
@@ -277,20 +277,20 @@
  ],
  "kis": {
   "ticker": "NET",
-  "fetchedAt": "2026-12-31",
+  "fetchedAt": "2027-01-01",
   "source": "한국투자증권 Open API",
-  "per": 623.36,
-  "pbr": 102.83,
+  "per": 608.38,
+  "pbr": 100.36,
   "eps": 0.67,
   "bps": 4.09,
   "shares": 322619000,
-  "marketCapM": 135648,
+  "marketCapM": 132387,
   "high52": 428.15,
   "high52Date": "2026-12-30",
   "low52": 158.83,
   "low52Date": "2026-02-23",
-  "last": 420.4579,
-  "prevClose": 397.54,
+  "last": 410.35,
+  "prevClose": 417.01,
   "nameKo": "클라우드플레어",
   "nameEn": "CLOUDFLARE INC",
   "listedOn": "2019-09-12",

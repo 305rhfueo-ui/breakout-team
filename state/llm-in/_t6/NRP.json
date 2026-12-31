@@ -1,0 +1,603 @@
+{
+ "ticker": "NRP",
+ "date": "2027-01-01",
+ "session": "2026-12-31",
+ "source": "list",
+ "plan": {
+  "ticker": "NRP",
+  "name": "내추럴 리소스 파트너스",
+  "sector": "Energy",
+  "industry": "Thermal Coal",
+  "price": 135.6999969482422,
+  "grade": "—",
+  "state": "none",
+  "pivot": null,
+  "stop": null,
+  "distToPivotPct": null,
+  "distToPivotAdr": null,
+  "riskPerSharePct": null,
+  "adrPct": 2.76,
+  "extensionAdr": 3.54,
+  "breakDate": null,
+  "metrics": null,
+  "reasons": [
+   "쉬는 구간 없음"
+  ],
+  "earnings": null
+ },
+ "site": {
+  "rs": {
+   "m1": {
+    "v": 0.16493040818990432,
+    "pct": 97.2497745716862
+   },
+   "m3": {
+    "v": 0.40760156963652,
+    "pct": 95.98737601442741
+   },
+   "m6": {
+    "v": 0.4921259301486545,
+    "pct": 95.71686203787195
+   }
+  },
+  "ret1m": 16.11,
+  "ret3m": 28.13,
+  "ret6m": 42.56,
+  "marketCap": "1.60B",
+  "volx": 4.17,
+  "volSurgeWk": 3.62,
+  "high52": 97.37,
+  "newHigh52": false,
+  "adr": 2.76,
+  "div50": 17.21,
+  "div200": 27.34,
+  "targetStatus": false,
+  "saleCy": null,
+  "saleNy": null,
+  "epsCy": null,
+  "epsNy": null,
+  "cyTrend": null,
+  "nyTrend": null,
+  "est": {
+   "cyCur": null,
+   "cy30": null,
+   "nyCur": null,
+   "ny30": null
+  },
+  "fs": {
+   "sale": [
+    -3.97,
+    -34.99,
+    -28.93
+   ],
+   "ni": [
+    -26.41,
+    -51.26,
+    -27.53
+   ],
+   "opm": [
+    54.52,
+    52.33,
+    68.84
+   ],
+   "updated": "2026-09-09 06:34:39"
+  },
+  "qualifiedBy": [],
+  "top2Since": {
+   "m1": null,
+   "m3": null,
+   "m6": null
+  },
+  "top2Streak": {
+   "m1": 0,
+   "m3": 0,
+   "m6": 0
+  }
+ },
+ "eye": null,
+ "detail": {
+  "fetchedAt": "2027-01-01",
+  "nameKo": "내추럴 리소스 파트너스",
+  "nameEn": "NATURAL RESOURCE PARTNERS LP",
+  "financials": {
+   "profitLabel": "영업이익",
+   "marginLabel": "영업이익률",
+   "unit": "USD",
+   "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001171486&type=10-Q",
+   "quarters": [
+    {
+     "periodEnd": "2025-03-31",
+     "derived": false,
+     "revenue": 51260000,
+     "profit": 42921000,
+     "netIncome": 40253000,
+     "margin": 83.7,
+     "yoy": {
+      "revenue": -21.8,
+      "profit": -28.1,
+      "netIncome": -28.4,
+      "priorEnd": "2024-03-31"
+     }
+    },
+    {
+     "periodEnd": "2024-12-31",
+     "derived": true,
+     "revenue": 61781000,
+     "profit": 46296000,
+     "netIncome": 42772000,
+     "margin": 74.9,
+     "yoy": {
+      "revenue": -15.3,
+      "profit": -32.8,
+      "netIncome": -34.2,
+      "priorEnd": "2023-12-31"
+     }
+    },
+    {
+     "periodEnd": "2024-09-30",
+     "derived": false,
+     "revenue": 50405000,
+     "profit": 42789000,
+     "netIncome": 38595000,
+     "margin": 84.9,
+     "yoy": {
+      "revenue": -26.5,
+      "profit": -36.8,
+      "netIncome": -39.5,
+      "priorEnd": "2023-09-30"
+     }
+    },
+    {
+     "periodEnd": "2024-06-30",
+     "derived": false,
+     "revenue": 54591000,
+     "profit": 50413000,
+     "netIncome": 46064000,
+     "margin": 92.3,
+     "yoy": {
+      "revenue": -10.5,
+      "profit": -31.7,
+      "netIncome": -34.5,
+      "priorEnd": "2023-06-30"
+     }
+    }
+   ]
+  },
+  "news": {
+   "items": [
+    {
+     "title": "3 Earnings Notes From Natural Resource Management",
+     "url": "https://www.nasdaq.com/articles/3-earnings-notes-natural-resource-management",
+     "date": "2026-12-29",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "Natural Resource Partners Q3 Earnings Call Highlights",
+     "url": "https://www.nasdaq.com/articles/natural-resource-partners-q3-earnings-call-highlights",
+     "date": "2026-11-08",
+     "publisher": "MarketBeat"
+    },
+    {
+     "title": "NRP Stock Gains Marginally Despite Y/Y Earnings Decline in Q3",
+     "url": "https://www.nasdaq.com/articles/nrp-stock-gains-marginally-despite-y-y-earnings-decline-q3",
+     "date": "2026-11-06",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Natural Resource (NRP) Q3 2026 Earnings Call Transcript",
+     "url": "https://www.nasdaq.com/articles/natural-resource-nrp-q3-2026-earnings-call-transcript",
+     "date": "2026-11-04",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "Natural Resource Partners L.P. Reports Third Quarter 2026 Results and Declares Third Quarter 2026 Distribution of $2.34 per Common Unit",
+     "url": "https://www.nasdaq.com/articles/natural-resource-partners-lp-reports-third-quarter-2026-results-and-declares-third-quarter",
+     "date": "2026-11-04",
+     "publisher": "Fintel"
+    },
+    {
+     "title": "NRP Gains 16.9% in a Year: Should Investors Buy the Stock Now?",
+     "url": "https://www.nasdaq.com/articles/nrp-gains-169-year-should-investors-buy-stock-now",
+     "date": "2026-10-28",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Natural Resource Partners Breaks Above 200-Day Moving Average - Bullish for NRP",
+     "url": "https://www.nasdaq.com/articles/natural-resource-partners-breaks-above-200-day-moving-average-bullish-nrp",
+     "date": "2026-09-28",
+     "publisher": "BNK Invest"
+    },
+    {
+     "title": "Natural Resource Partners Q2 Earnings Fall Y/Y on Soda Ash Weakness",
+     "url": "https://www.nasdaq.com/articles/natural-resource-partners-q2-earnings-fall-y-y-soda-ash-weakness",
+     "date": "2026-08-13",
+     "publisher": "Zacks"
+    }
+   ]
+  },
+  "filings": [
+   {
+    "form": "8-K",
+    "filingDate": "2026-11-04",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1171486/000143774926034767/nrp20260813_8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-08-05",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1171486/000143774926025784/nrp20260512_8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-05-06",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1171486/000143774926015012/nrp20260302_8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-02-27",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1171486/000143774926005980/nrp20251112_8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2025-11-04",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1171486/000143774925032873/nrp20250819_8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2025-08-06",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1171486/000143774925024952/nrp20250515_8k.htm"
+   }
+  ],
+  "krReports": {
+   "total": 0,
+   "reports": []
+  }
+ },
+ "detailNote": null,
+ "reportPdfs": [],
+ "cnbc": [],
+ "kis": {
+  "ticker": "NRP",
+  "fetchedAt": "2026-12-31",
+  "source": "한국투자증권 Open API",
+  "per": 16.64,
+  "pbr": 2.52,
+  "eps": 7.51,
+  "bps": 49.6,
+  "shares": 13250400,
+  "marketCapM": 1656,
+  "high52": 131.74,
+  "high52Date": "2026-12-30",
+  "low52": 92.9871,
+  "low52Date": "2026-07-20",
+  "last": 125,
+  "prevClose": 123.29,
+  "nameKo": "내추럴 리소스 파트너스",
+  "nameEn": "NATURAL RESOURCE PARTNERS LP",
+  "listedOn": null,
+  "exchange": "뉴욕거래소",
+  "listedShares": 13250400
+ },
+ "estimates": {
+  "ticker": "NRP",
+  "url": "https://finance.yahoo.com/quote/NRP/analysis/",
+  "fetchedAt": "2027-01-01",
+  "source": "Yahoo Finance",
+  "periods": [
+   {
+    "period": "0q",
+    "endDate": "2020-12-31",
+    "eps": null,
+    "epsLow": null,
+    "epsHigh": null,
+    "epsYearAgo": null,
+    "epsAnalysts": null,
+    "epsGrowth": null,
+    "epsCur": null,
+    "rev": 0,
+    "revAnalysts": 0,
+    "revYearAgo": null,
+    "revGrowth": null,
+    "revCur": null
+   },
+   {
+    "period": "+1q",
+    "endDate": null,
+    "eps": null,
+    "epsLow": null,
+    "epsHigh": null,
+    "epsYearAgo": null,
+    "epsAnalysts": null,
+    "epsGrowth": null,
+    "epsCur": null,
+    "rev": 0,
+    "revAnalysts": 0,
+    "revYearAgo": null,
+    "revGrowth": null,
+    "revCur": null
+   },
+   {
+    "period": "0y",
+    "endDate": "2020-12-31",
+    "eps": null,
+    "epsLow": null,
+    "epsHigh": null,
+    "epsYearAgo": null,
+    "epsAnalysts": null,
+    "epsGrowth": null,
+    "epsCur": null,
+    "rev": 0,
+    "revAnalysts": 0,
+    "revYearAgo": null,
+    "revGrowth": null,
+    "revCur": null
+   },
+   {
+    "period": "+1y",
+    "endDate": null,
+    "eps": null,
+    "epsLow": null,
+    "epsHigh": null,
+    "epsYearAgo": null,
+    "epsAnalysts": null,
+    "epsGrowth": null,
+    "epsCur": null,
+    "rev": 0,
+    "revAnalysts": 0,
+    "revYearAgo": null,
+    "revGrowth": null,
+    "revCur": null
+   }
+  ],
+  "changes": [
+   {
+    "period": "0q",
+    "endDate": "2020-12-31",
+    "cur": null,
+    "now": null,
+    "d7": null,
+    "d30": null,
+    "d90": null,
+    "ago90": null,
+    "up7": null,
+    "up30": null,
+    "down7": null,
+    "down30": null
+   },
+   {
+    "period": "+1q",
+    "endDate": null,
+    "cur": null,
+    "now": null,
+    "d7": null,
+    "d30": null,
+    "d90": null,
+    "ago90": null,
+    "up7": null,
+    "up30": null,
+    "down7": null,
+    "down30": null
+   },
+   {
+    "period": "0y",
+    "endDate": "2020-12-31",
+    "cur": null,
+    "now": null,
+    "d7": null,
+    "d30": null,
+    "d90": null,
+    "ago90": null,
+    "up7": null,
+    "up30": null,
+    "down7": null,
+    "down30": null
+   },
+   {
+    "period": "+1y",
+    "endDate": null,
+    "cur": null,
+    "now": null,
+    "d7": null,
+    "d30": null,
+    "d90": null,
+    "ago90": null,
+    "up7": null,
+    "up30": null,
+    "down7": null,
+    "down30": null
+   }
+  ],
+  "surprises": [
+   {
+    "quarter": "2020-09-30",
+    "actual": 0.58,
+    "estimate": 0.3,
+    "surprisePct": 94.7,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2020-06-30",
+    "actual": 0.15,
+    "estimate": 0.25,
+    "surprisePct": -40.3,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2020-03-31",
+    "actual": 0.52,
+    "estimate": 1.6,
+    "surprisePct": -67.5,
+    "cur": "USD"
+   }
+  ],
+  "beats": 1,
+  "ratings": {
+   "upgrades": 0,
+   "downgrades": 0,
+   "initiations": 0,
+   "ptRaised": 0,
+   "ptLowered": 0,
+   "total": 0,
+   "recent": []
+  },
+  "nextEarnings": {
+   "date": "2027-02-25",
+   "upcoming": true,
+   "estimated": true
+  }
+ },
+ "chart": {
+  "lastBar": "2026-12-31",
+  "numbers": {
+   "price": 135.7,
+   "ma20": 119.79,
+   "ma50": 118.53,
+   "ma150": 109.56,
+   "distMA50": 14.48,
+   "periodHigh": 139.38,
+   "pullbackFromHigh": -2.64,
+   "volRatio20": 3.75,
+   "dryUpRatio": 1.49
+  },
+  "last10": [
+   {
+    "d": "2026-12-17",
+    "o": 115.46,
+    "h": 117.73,
+    "l": 115.46,
+    "c": 117.12,
+    "v": 22700,
+    "clsPos": 73,
+    "gapPct": 0.23
+   },
+   {
+    "d": "2026-12-18",
+    "o": 117.18,
+    "h": 124.13,
+    "l": 116.5,
+    "c": 117.87,
+    "v": 94600,
+    "clsPos": 18,
+    "gapPct": 0.05
+   },
+   {
+    "d": "2026-12-21",
+    "o": 120.01,
+    "h": 120.55,
+    "l": 118.18,
+    "c": 118.98,
+    "v": 21400,
+    "clsPos": 34,
+    "gapPct": 1.82
+   },
+   {
+    "d": "2026-12-22",
+    "o": 119,
+    "h": 120.58,
+    "l": 118.68,
+    "c": 120.58,
+    "v": 29400,
+    "clsPos": 100,
+    "gapPct": 0.02
+   },
+   {
+    "d": "2026-12-23",
+    "o": 120.6,
+    "h": 124.13,
+    "l": 119,
+    "c": 122.25,
+    "v": 40900,
+    "clsPos": 63,
+    "gapPct": 0.02
+   },
+   {
+    "d": "2026-12-24",
+    "o": 121.5,
+    "h": 121.5,
+    "l": 119.69,
+    "c": 121.25,
+    "v": 13000,
+    "clsPos": 86,
+    "gapPct": -0.61
+   },
+   {
+    "d": "2026-12-28",
+    "o": 120.53,
+    "h": 122.41,
+    "l": 120.01,
+    "c": 121.11,
+    "v": 7800,
+    "clsPos": 46,
+    "gapPct": -0.59
+   },
+   {
+    "d": "2026-12-29",
+    "o": 120.23,
+    "h": 124.1,
+    "l": 120.23,
+    "c": 123.29,
+    "v": 25100,
+    "clsPos": 79,
+    "gapPct": -0.73
+   },
+   {
+    "d": "2026-12-30",
+    "o": 122.45,
+    "h": 127.85,
+    "l": 122.23,
+    "c": 126.45,
+    "v": 57900,
+    "clsPos": 75,
+    "gapPct": -0.68
+   },
+   {
+    "d": "2026-12-31",
+    "o": 126.4,
+    "h": 139.38,
+    "l": 126,
+    "c": 135.7,
+    "v": 104858,
+    "clsPos": 72,
+    "gapPct": -0.04
+   }
+  ],
+  "png3m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/NRP-3m.png",
+  "png6m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/NRP-6m.png"
+ },
+ "market": {
+  "verdict": "green",
+  "ko": "🟢 10일선이 20일선을 넘은 지 4일째, 둘 다 오르는 중 — 새로 사기 가장 좋은 구간",
+  "finraKo": "🟢 빚내서 산 주식(마진부채)이 1년 전보다 +12.1% — 정상 범위",
+  "finraLevel": "normal"
+ },
+ "nDeep": null
+}

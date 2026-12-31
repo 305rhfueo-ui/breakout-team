@@ -1,0 +1,756 @@
+{
+ "ticker": "ANF",
+ "date": "2027-01-01",
+ "session": "2026-12-31",
+ "source": "list",
+ "plan": {
+  "ticker": "ANF",
+  "name": "애버크롬비 앤드 피치",
+  "sector": "Consumer Cyclical",
+  "industry": "Apparel Retail",
+  "price": 185.13999938964844,
+  "grade": "—",
+  "state": "none",
+  "pivot": null,
+  "stop": null,
+  "distToPivotPct": null,
+  "distToPivotAdr": null,
+  "riskPerSharePct": null,
+  "adrPct": 4.08,
+  "extensionAdr": 0.03,
+  "breakDate": null,
+  "metrics": null,
+  "reasons": [
+   "쉬는 구간 없음"
+  ],
+  "earnings": null
+ },
+ "site": {
+  "rs": {
+   "m1": {
+    "v": -0.006650528119824642,
+    "pct": 65.50946798917944
+   },
+   "m3": {
+    "v": 0.43577875541040884,
+    "pct": 96.79891794409377
+   },
+   "m6": {
+    "v": 1.087958047152084,
+    "pct": 99.41388638412985
+   }
+  },
+  "ret1m": -1.05,
+  "ret3m": 30.94,
+  "ret6m": 102.14,
+  "marketCap": "8.05B",
+  "volx": 0.55,
+  "volSurgeWk": 0.53,
+  "high52": 93.74,
+  "newHigh52": false,
+  "adr": 4.08,
+  "div50": 9.64,
+  "div200": 53.62,
+  "targetStatus": false,
+  "saleCy": 6.49,
+  "saleNy": 5.13,
+  "epsCy": 33.32,
+  "epsNy": -1.08,
+  "cyTrend": 3.59,
+  "nyTrend": 3.04,
+  "est": {
+   "cyCur": 13.94507,
+   "cy30": 13.46156,
+   "nyCur": 13.79388,
+   "ny30": 13.38714
+  },
+  "fs": {
+   "sale": [
+    4.81,
+    1.5,
+    5.36
+   ],
+   "ni": [
+    29.94,
+    -16.51,
+    -8.06
+   ],
+   "opm": [
+    19.95,
+    7.97,
+    14.13
+   ],
+   "updated": "2026-09-08 09:20:51"
+  },
+  "qualifiedBy": [
+   "6mo"
+  ],
+  "top2Since": {
+   "m1": null,
+   "m3": null,
+   "m6": "2026-10-26"
+  },
+  "top2Streak": {
+   "m1": 0,
+   "m3": 0,
+   "m6": 49
+  }
+ },
+ "eye": null,
+ "detail": {
+  "fetchedAt": "2026-12-31",
+  "nameKo": "애버크롬비 앤드 피치",
+  "nameEn": "ABERCROMBIE & FITCH CO",
+  "financials": {
+   "profitLabel": "영업이익",
+   "marginLabel": "영업이익률",
+   "unit": "USD",
+   "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001018840&type=10-Q",
+   "quarters": [
+    {
+     "periodEnd": "2026-10-31",
+     "derived": false,
+     "revenue": 1435441000,
+     "profit": 223174000,
+     "netIncome": 164355000,
+     "margin": 15.5,
+     "yoy": {
+      "revenue": 11.2,
+      "profit": 44,
+      "netIncome": 45.5,
+      "priorEnd": "2025-11-01"
+     }
+    },
+    {
+     "periodEnd": "2026-08-01",
+     "derived": false,
+     "revenue": 1266689000,
+     "profit": 252700000,
+     "netIncome": 183720000,
+     "margin": 19.9,
+     "yoy": {
+      "revenue": 4.8,
+      "profit": 22.3,
+      "netIncome": 29.9,
+      "priorEnd": "2025-08-02"
+     }
+    },
+    {
+     "periodEnd": "2026-05-02",
+     "derived": false,
+     "revenue": 1113821000,
+     "profit": 88797000,
+     "netIncome": 67134000,
+     "margin": 8,
+     "yoy": {
+      "revenue": 1.5,
+      "profit": -12.5,
+      "netIncome": -16.5,
+      "priorEnd": "2025-05-03"
+     }
+    },
+    {
+     "periodEnd": "2026-01-31",
+     "derived": true,
+     "revenue": 1669802000,
+     "profit": 235931000,
+     "netIncome": 172130000,
+     "margin": 14.1,
+     "yoy": {
+      "revenue": 5.4,
+      "profit": -7.9,
+      "netIncome": -2.9,
+      "priorEnd": "2025-02-01"
+     }
+    }
+   ]
+  },
+  "news": {
+   "items": [
+    {
+     "title": "Abercrombie & Fitch Company (ANF) is Attracting Investor Attention: Here is What You Should Know",
+     "url": "https://www.nasdaq.com/articles/abercrombie-fitch-company-anf-attracting-investor-attention-here-what-you-should-know-2",
+     "date": "2026-12-30",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Abercrombie & Fitch Company (ANF) Hit a 52 Week High, Can the Run Continue?",
+     "url": "https://www.nasdaq.com/articles/abercrombie-fitch-company-anf-hit-52-week-high-can-run-continue-0",
+     "date": "2026-12-29",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Abercrombie (ANF) Up 6.5% Since Last Earnings Report: Can It Continue?",
+     "url": "https://www.nasdaq.com/articles/abercrombie-anf-65-last-earnings-report-can-it-continue",
+     "date": "2026-12-24",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Abercrombie & Fitch (ANF) Just Flashed Golden Cross Signal: Do You Buy?",
+     "url": "https://www.nasdaq.com/articles/abercrombie-fitch-anf-just-flashed-golden-cross-signal-do-you-buy",
+     "date": "2026-12-23",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Abercrombie & Fitch Company (ANF) is Attracting Investor Attention: Here is What You Should Know",
+     "url": "https://www.nasdaq.com/articles/abercrombie-fitch-company-anf-attracting-investor-attention-here-what-you-should-know-1",
+     "date": "2026-12-17",
+     "publisher": "Zacks"
+    }
+   ]
+  },
+  "filings": [
+   {
+    "form": "8-K",
+    "filingDate": "2026-11-24",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1018840/000101884026000052/anf-20261124.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-08-26",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1018840/000101884026000041/anf-20260826.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-08-20",
+    "itemsKo": [
+     "임원 변동",
+     "Reg FD 공시",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1018840/000101884026000039/anf-20260818.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-06-04",
+    "itemsKo": [
+     "주주총회 표결"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1018840/000101884026000034/anf-20260603.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-05-27",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1018840/000101884026000029/anf-20260527.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-03-04",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1018840/000101884026000006/anf-20260304.htm"
+   }
+  ],
+  "krReports": {
+   "total": 0,
+   "reports": []
+  }
+ },
+ "detailNote": null,
+ "reportPdfs": [],
+ "cnbc": [
+  {
+   "title": "Jim Cramer's top 10 things to watch in the stock market Monday",
+   "url": "https://www.cnbc.com/investingclub/2026/11/30/jim-cramers-top-10-things-to-watch-in-the-stock-market-monday.html",
+   "date": "2026-11-30",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Cramer sizes up 6 retail stocks after earnings — names his 2 favorites",
+   "url": "https://www.cnbc.com/2026/11/24/jim-cramer-retail-stocks-earnings.html",
+   "date": "2026-11-24",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Wednesday's biggest analyst calls: Nvidia, Tesla, Dell, Affirm, Teva, Robinhood",
+   "url": "https://www.cnbc.com/2026/09/09/wednesday-big-analyst-calls-include-nvidia-tesla-dell-first-solar.html",
+   "date": "2026-09-09",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Consumers are looking for the right time to buy, says Mastercard's Michelle Meyer",
+   "url": "https://www.cnbc.com/video/2026/11/30/consumers-are-looking-for-the-right-time-to-buy-says-mastercards-michelle-meyer.html",
+   "date": "2026-11-30",
+   "publisher": "CNBC",
+   "kind": "video"
+  },
+  {
+   "title": "Black Friday discounts are real but rarer, says SW Retail Advisors' Stacey Widlitz",
+   "url": "https://www.cnbc.com/video/2026/11/27/black-friday-discounts-are-real-but-rarer-says-sw-retail-advisors-stacey-widlitz.html",
+   "date": "2026-11-27",
+   "publisher": "CNBC",
+   "kind": "video"
+  },
+  {
+   "title": "Jim Cramer talks what led retail stocks higher Tuesday",
+   "url": "https://www.cnbc.com/video/2026/11/24/jim-cramer-talks-what-led-retail-stocks-higher-tuesday.html",
+   "date": "2026-11-24",
+   "publisher": "CNBC",
+   "kind": "video"
+  },
+  {
+   "title": "I don't think Abercrombie's stock is done going higher, says Jim Cramer",
+   "url": "https://www.cnbc.com/video/2026/11/24/i-dont-think-abercrombies-stock-is-done-going-higher-says-jim-cramer.html",
+   "date": "2026-11-24",
+   "publisher": "CNBC",
+   "kind": "video"
+  },
+  {
+   "title": "TD Cowen's Jonna Kim talks what is behind the rebound in retail names",
+   "url": "https://www.cnbc.com/video/2026/11/24/td-cowens-jonna-kim-talks-what-is-behind-the-rebound-in-retail-names.html",
+   "date": "2026-11-24",
+   "publisher": "CNBC",
+   "kind": "video"
+  }
+ ],
+ "kis": {
+  "ticker": "ANF",
+  "fetchedAt": "2027-01-01",
+  "source": "한국투자증권 Open API",
+  "per": 14.1,
+  "pbr": 5.41,
+  "eps": 13.14,
+  "bps": 34.27,
+  "shares": 41719900,
+  "marketCapM": 7730,
+  "high52": 197.505,
+  "high52Date": "2026-12-28",
+  "low52": 69.68,
+  "low52Date": "2026-05-20",
+  "last": 185.28,
+  "prevClose": 184.36,
+  "nameKo": "애버크롬비 앤드 피치",
+  "nameEn": "ABERCROMBIE & FITCH CO",
+  "listedOn": null,
+  "exchange": "뉴욕거래소",
+  "listedShares": 41719900
+ },
+ "estimates": {
+  "ticker": "ANF",
+  "url": "https://finance.yahoo.com/quote/ANF/analysis/",
+  "fetchedAt": "2027-01-01",
+  "source": "Yahoo Finance",
+  "periods": [
+   {
+    "period": "0q",
+    "endDate": "2027-01-31",
+    "eps": 4.66,
+    "epsLow": 4.56,
+    "epsHigh": 4.78,
+    "epsYearAgo": 3.68,
+    "epsAnalysts": 5,
+    "epsGrowth": 26.5,
+    "epsCur": "USD",
+    "rev": 1794856040,
+    "revAnalysts": 9,
+    "revYearAgo": 1669802000,
+    "revGrowth": 7.5,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-04-30",
+    "eps": 1.74,
+    "epsLow": 1.67,
+    "epsHigh": 1.78,
+    "epsYearAgo": 1.47,
+    "epsAnalysts": 4,
+    "epsGrowth": 18.2,
+    "epsCur": "USD",
+    "rev": 1180764830,
+    "revAnalysts": 6,
+    "revYearAgo": 1113821000,
+    "revGrowth": 6,
+    "revCur": "USD"
+   },
+   {
+    "period": "0y",
+    "endDate": "2027-01-31",
+    "eps": 13.95,
+    "epsLow": 13.8,
+    "epsHigh": 14.1,
+    "epsYearAgo": 10.46,
+    "epsAnalysts": 7,
+    "epsGrowth": 33.3,
+    "epsCur": "USD",
+    "rev": 5608029230,
+    "revAnalysts": 11,
+    "revYearAgo": 5266292000,
+    "revGrowth": 6.5,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1y",
+    "endDate": "2028-01-31",
+    "eps": 13.79,
+    "epsLow": 13.1,
+    "epsHigh": 14.51,
+    "epsYearAgo": 13.95,
+    "epsAnalysts": 7,
+    "epsGrowth": -1.1,
+    "epsCur": "USD",
+    "rev": 5895504680,
+    "revAnalysts": 10,
+    "revYearAgo": 5608029230,
+    "revGrowth": 5.1,
+    "revCur": "USD"
+   }
+  ],
+  "changes": [
+   {
+    "period": "0q",
+    "endDate": "2027-01-31",
+    "cur": "USD",
+    "now": 4.66,
+    "d7": 0,
+    "d30": -5.5,
+    "d90": -4.8,
+    "ago90": 4.89,
+    "up7": 0,
+    "up30": 0,
+    "down7": 5,
+    "down30": 5
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-04-30",
+    "cur": "USD",
+    "now": 1.74,
+    "d7": 0,
+    "d30": -0.9,
+    "d90": 3.4,
+    "ago90": 1.68,
+    "up7": 2,
+    "up30": 2,
+    "down7": 1,
+    "down30": 1
+   },
+   {
+    "period": "0y",
+    "endDate": "2027-01-31",
+    "cur": "USD",
+    "now": 13.95,
+    "d7": 0,
+    "d30": -0.1,
+    "d90": 3,
+    "ago90": 13.54,
+    "up7": 1,
+    "up30": 7,
+    "down7": 0,
+    "down30": 0
+   },
+   {
+    "period": "+1y",
+    "endDate": "2028-01-31",
+    "cur": "USD",
+    "now": 13.79,
+    "d7": 0,
+    "d30": 1.2,
+    "d90": 4.7,
+    "ago90": 13.18,
+    "up7": 2,
+    "up30": 7,
+    "down7": 0,
+    "down30": 0
+   }
+  ],
+  "surprises": [
+   {
+    "quarter": "2026-10-31",
+    "actual": 3.82,
+    "estimate": 3.15,
+    "surprisePct": 21.4,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-07-31",
+    "actual": 4.17,
+    "estimate": 1.97,
+    "surprisePct": 111.9,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-04-30",
+    "actual": 1.47,
+    "estimate": 1.27,
+    "surprisePct": 15.7,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-01-31",
+    "actual": 3.68,
+    "estimate": 3.57,
+    "surprisePct": 3.1,
+    "cur": "USD"
+   }
+  ],
+  "beats": 4,
+  "ratings": {
+   "upgrades": 0,
+   "downgrades": 2,
+   "initiations": 1,
+   "ptRaised": 8,
+   "ptLowered": 0,
+   "total": 10,
+   "recent": [
+    {
+     "date": "2026-11-30",
+     "firm": "Jefferies",
+     "action": "down",
+     "from": "Buy",
+     "to": "Hold",
+     "ptAction": "Raises",
+     "pt": 185,
+     "ptPrior": 175
+    },
+    {
+     "date": "2026-11-27",
+     "firm": "Morgan Stanley",
+     "action": "main",
+     "from": "Equal-Weight",
+     "to": "Equal-Weight",
+     "ptAction": "Raises",
+     "pt": 165,
+     "ptPrior": 150
+    },
+    {
+     "date": "2026-11-25",
+     "firm": "UBS",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Raises",
+     "pt": 220,
+     "ptPrior": 200
+    },
+    {
+     "date": "2026-11-25",
+     "firm": "JP Morgan",
+     "action": "main",
+     "from": "Neutral",
+     "to": "Neutral",
+     "ptAction": "Raises",
+     "pt": 191,
+     "ptPrior": 161
+    },
+    {
+     "date": "2026-11-25",
+     "firm": "BMO Capital",
+     "action": "down",
+     "from": "Outperform",
+     "to": "Market Perform",
+     "ptAction": "Raises",
+     "pt": 180,
+     "ptPrior": 170
+    },
+    {
+     "date": "2026-11-24",
+     "firm": "BTIG",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Raises",
+     "pt": 205,
+     "ptPrior": 175
+    },
+    {
+     "date": "2026-11-24",
+     "firm": "Needham",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Raises",
+     "pt": 190,
+     "ptPrior": 165
+    },
+    {
+     "date": "2026-11-11",
+     "firm": "UBS",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Raises",
+     "pt": 200,
+     "ptPrior": 185
+    },
+    {
+     "date": "2026-10-22",
+     "firm": "Wolfe Research",
+     "action": "init",
+     "from": null,
+     "to": "Outperform",
+     "ptAction": "Announces",
+     "pt": 181,
+     "ptPrior": null
+    },
+    {
+     "date": "2026-10-07",
+     "firm": "BTIG",
+     "action": "reit",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Maintains",
+     "pt": 175,
+     "ptPrior": 175
+    }
+   ]
+  },
+  "nextEarnings": {
+   "date": "2027-03-03",
+   "upcoming": true,
+   "estimated": true
+  }
+ },
+ "chart": {
+  "lastBar": "2026-12-31",
+  "numbers": {
+   "price": 185.14,
+   "ma20": 182.06,
+   "ma50": 168.87,
+   "ma150": 132.12,
+   "distMA50": 9.64,
+   "periodHigh": 197.51,
+   "pullbackFromHigh": -6.26,
+   "volRatio20": 0.54,
+   "dryUpRatio": 0.88
+  },
+  "last10": [
+   {
+    "d": "2026-12-17",
+    "o": 181.47,
+    "h": 184.94,
+    "l": 179.05,
+    "c": 182.29,
+    "v": 954600,
+    "clsPos": 55,
+    "gapPct": -0.17
+   },
+   {
+    "d": "2026-12-18",
+    "o": 180.59,
+    "h": 182.09,
+    "l": 177.69,
+    "c": 178.99,
+    "v": 1985700,
+    "clsPos": 30,
+    "gapPct": -0.93
+   },
+   {
+    "d": "2026-12-21",
+    "o": 181,
+    "h": 184.6,
+    "l": 177.08,
+    "c": 179.52,
+    "v": 1220800,
+    "clsPos": 32,
+    "gapPct": 1.12
+   },
+   {
+    "d": "2026-12-22",
+    "o": 180.83,
+    "h": 183.55,
+    "l": 177.75,
+    "c": 181.37,
+    "v": 1133200,
+    "clsPos": 62,
+    "gapPct": 0.73
+   },
+   {
+    "d": "2026-12-23",
+    "o": 183.41,
+    "h": 188.8,
+    "l": 181.71,
+    "c": 188.43,
+    "v": 1360800,
+    "clsPos": 95,
+    "gapPct": 1.12
+   },
+   {
+    "d": "2026-12-24",
+    "o": 191.52,
+    "h": 194,
+    "l": 185.11,
+    "c": 186.39,
+    "v": 779400,
+    "clsPos": 14,
+    "gapPct": 1.64
+   },
+   {
+    "d": "2026-12-28",
+    "o": 188.99,
+    "h": 197.51,
+    "l": 188.59,
+    "c": 193.04,
+    "v": 1763000,
+    "clsPos": 50,
+    "gapPct": 1.39
+   },
+   {
+    "d": "2026-12-29",
+    "o": 192.82,
+    "h": 193.96,
+    "l": 188.74,
+    "c": 189.46,
+    "v": 872600,
+    "clsPos": 14,
+    "gapPct": -0.11
+   },
+   {
+    "d": "2026-12-30",
+    "o": 189.08,
+    "h": 190.1,
+    "l": 183.12,
+    "c": 184.36,
+    "v": 767000,
+    "clsPos": 18,
+    "gapPct": -0.2
+   },
+   {
+    "d": "2026-12-31",
+    "o": 183.8,
+    "h": 186.98,
+    "l": 182.21,
+    "c": 185.14,
+    "v": 589970,
+    "clsPos": 61,
+    "gapPct": -0.3
+   }
+  ],
+  "png3m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/ANF-3m.png",
+  "png6m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/ANF-6m.png"
+ },
+ "market": {
+  "verdict": "green",
+  "ko": "🟢 10일선이 20일선을 넘은 지 4일째, 둘 다 오르는 중 — 새로 사기 가장 좋은 구간",
+  "finraKo": "🟢 빚내서 산 주식(마진부채)이 1년 전보다 +12.1% — 정상 범위",
+  "finraLevel": "normal"
+ },
+ "nDeep": {
+  "nVerdict": "부분 충족",
+  "headline": "제3자 채널·신규 출점이 매출 가속을 더했지만, 이익 급증의 상당 부분은 일회성 관세 환급",
+  "researchedOn": "2026-12-15"
+ }
+}

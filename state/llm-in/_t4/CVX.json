@@ -1,0 +1,171 @@
+{
+ "ticker": "CVX",
+ "news": [
+  {
+   "title": "Here's Why Chevron (CVX) is a Strong Value Stock",
+   "url": "https://www.nasdaq.com/articles/heres-why-chevron-cvx-strong-value-stock-1",
+   "date": "2026-12-30",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Chevron's Inflation Edge Is Smaller Than It Looks",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/chevrons-inflation-edge-smaller-looks-125520595.html",
+   "date": "2026-12-31",
+   "publisher": "Trefis",
+   "via": "Yahoo"
+  },
+  {
+   "title": "5 Energy Stocks That Stood Out With Dividend Hikes in 2026",
+   "url": "https://finance.yahoo.com/energy/articles/5-energy-stocks-stood-dividend-122300737.html",
+   "date": "2026-12-31",
+   "publisher": "Zacks",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Should Chevron (CVX) Stock Watch Its Venezuela Bet More Closely?",
+   "url": "https://finance.yahoo.com/energy/articles/chevron-cvx-stock-watch-venezuela-060820756.html",
+   "date": "2026-12-31",
+   "publisher": "Simply Wall St.",
+   "via": "Yahoo"
+  },
+  {
+   "title": "How Exxon and Chevron Could Rewrite Iraq’s Oil Future",
+   "url": "https://finance.yahoo.com/energy/articles/exxon-chevron-could-rewrite-iraq-000000964.html",
+   "date": "2026-12-31",
+   "publisher": "Oilprice.com",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Company-Specific Catalysts Drive Chevron Corp. (CVX) Outperformance",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/company-specific-catalysts-drive-chevron-161847616.html",
+   "date": "2026-12-30",
+   "publisher": "Insider Monkey",
+   "via": "Yahoo"
+  }
+ ],
+ "filings": [
+  {
+   "form": "8-K",
+   "filingDate": "2026-10-30",
+   "reportDate": "2026-10-30",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/93410/000009341026000196/cvx-20261030.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-10-06",
+   "reportDate": "2026-10-06",
+   "items": [
+    "7.01",
+    "8.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "Reg FD 공시",
+    "기타 중요사건",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/93410/000009341026000192/cvx-20261006.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-10-05",
+   "reportDate": "2026-09-30",
+   "items": [
+    "5.02"
+   ],
+   "itemsKo": [
+    "임원 변동"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/93410/000009341026000188/cvx-20260930.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-07-31",
+   "reportDate": "2026-07-31",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/93410/000009341026000162/cvx-20260731.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-05-29",
+   "reportDate": "2026-05-27",
+   "items": [
+    "5.07"
+   ],
+   "itemsKo": [
+    "주주총회 표결"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/93410/000009341026000125/cvx-20260527.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-05-29",
+   "reportDate": "2026-05-27",
+   "items": [
+    "5.02"
+   ],
+   "itemsKo": [
+    "임원 변동"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/93410/000009341026000123/cvx-20260527.htm",
+   "description": "8-K"
+  }
+ ],
+ "financials": null,
+ "krReports": null,
+ "site": {
+  "targetStatus": false,
+  "saleCy": 31.95,
+  "saleNy": -5.23,
+  "epsCy": 150.59,
+  "epsNy": -11.03,
+  "cyTrend": -0.37,
+  "nyTrend": -1.62,
+  "newHigh52": false,
+  "bbCenterBrk5d": false,
+  "fs": {
+   "sale": [
+    56.3,
+    2.09,
+    -10.25
+   ],
+   "ni": [
+    384.82,
+    -36.86,
+    -14.48
+   ],
+   "opm": [
+    23.82,
+    8.12,
+    9.81
+   ],
+   "updated": "2026-09-20 06:02:25"
+  }
+ }
+}

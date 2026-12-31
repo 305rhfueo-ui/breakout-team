@@ -187016,7 +187016,1613 @@
         "epsCy": 27.97,
         "epsNy": 13.42
       }
+    },
+    "FCX": {
+      "drivers": [
+        {
+          "what": "혁신 침출(leach) 사업 — 폐석·저품위 광석 더미에 새 첨가제와 데이터 분석을 적용해 추가 구리를 뽑아내는 기술",
+          "kind": "product",
+          "stage": "매출 발생 중",
+          "since": "",
+          "basis": [
+            {
+              "id": "d1b1",
+              "statement": "회사는 미국·남미 광산의 침출 공정에 새로운 응용기술과 데이터 분석을 넣는 사업을 진행 중이며, 여기서 나온 추가 구리 생산이 2026년 3분기 5,500만 파운드였다고 10-Q 경영진 설명에 적었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "프리포트 맥모란 10-Q 경영진 설명 (2026-11-06)",
+                  "publisher": "Freeport-McMoRan (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/831259/000083125926000051/fcx-20260930.htm",
+                  "date": "2026-11-06",
+                  "quote": "We are incorporating new applications, technologies and data analytics into our leaching processes across our U.S. and South America operations to strengthen long-term cost competitiveness and unlock significant value. Incremental copper production from these initiatives totaled 55 million pounds in third-quarter 2026 and 156 million pounds for the first nine months of 2026.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1b2",
+              "statement": "근거 없음(출처에 없는 숫자라 제거됨)",
+              "evidence_level": "no_source",
+              "sources": [
+                {
+                  "title": "프리포트 맥모란 10-Q 경영진 설명 (2026-11-06)",
+                  "publisher": "Freeport-McMoRan (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/831259/000083125926000051/fcx-20260930.htm",
+                  "date": "2026-11-06",
+                  "quote": "We are continuing to deploy large-scale testing of an internally developed additive product at our Morenci operations, where early results have been encouraging. In addition, we have developed two customized additives that are being manufactured and are expected to be deployed at multiple stockpiles in the first half of 2027. Laboratory testing of these newly developed additives has demonstrated significant improvements in copper recoveries.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ],
+              "statementOriginal": "내부 개발 첨가제는 Morenci 광산에서 대규모 시험 중이고, 새로 만든 맞춤형 첨가제 2종은 2027년 상반기에 여러 더미에 투입될 예정이다.",
+              "stripped": true
+            }
+          ],
+          "revenueImpact": [
+            {
+              "id": "d1r1",
+              "statement": "근거 없음(출처에 없는 숫자라 제거됨)",
+              "evidence_level": "no_source",
+              "sources": [
+                {
+                  "title": "프리포트 맥모란 10-Q 경영진 설명 (2026-11-06)",
+                  "publisher": "Freeport-McMoRan (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/831259/000083125926000051/fcx-20260930.htm",
+                  "date": "2026-11-06",
+                  "quote": "Incremental copper production from these initiatives totaled 55 million pounds in third-quarter 2026 and 156 million pounds for the first nine months of 2026.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ],
+              "statementOriginal": "이 사업에서 나온 추가 구리 생산량은 2026년 1~9월 누계 1억 5,600만 파운드다.",
+              "stripped": true
+            },
+            {
+              "id": "d1r2",
+              "statement": "근거 없음(출처에 없는 숫자라 제거됨)",
+              "evidence_level": "no_source",
+              "sources": [
+                {
+                  "title": "프리포트 맥모란 10-Q 경영진 설명 (2026-11-06)",
+                  "publisher": "Freeport-McMoRan (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/831259/000083125926000051/fcx-20260930.htm",
+                  "date": "2026-11-06",
+                  "quote": "Leach ore placed in stockpiles (metric tons per day) | 774,700 | 609,200 | 785,500 | 604,800 | \nAverage copper ore grade (%) | 0.20 | 0.21 | 0.20 | 0.21 | \nCopper production (millions of recoverable pounds) | 221 | 213 | 640 | 607 | ",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ],
+              "statementOriginal": "미국 광산의 침출 생산은 2026년 3분기 2억 2,100만 파운드로 1년 전 2억 1,300만 파운드보다 늘었고, 더미에 쌓은 침출용 광석도 하루 77만 4,700톤으로 60만 9,200톤에서 증가했다.",
+              "stripped": true
+            }
+          ],
+          "profitImpact": [
+            {
+              "id": "d1p1",
+              "statement": "회사는 이 사업이 평균 단위 현금원가를 낮출 가능성이 있다고만 밝혔고, 이익 기여액을 따로 떼어 제시하지는 않았다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "프리포트 맥모란 실적 보도자료 (2026-10-27)",
+                  "publisher": "Freeport-McMoRan (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/831259/000083125926000045/a3q2026exhibit991.htm",
+                  "date": "2026-10-27",
+                  "quote": "Success with these initiatives has the potential to contribute to additions in recoverable copper in leach stockpiles and favorably impact average unit net cash costs.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "expectedGrowth": [
+            {
+              "id": "d1e1",
+              "statement": "근거 없음(출처에 없는 숫자라 제거됨)",
+              "evidence_level": "no_source",
+              "sources": [
+                {
+                  "title": "프리포트 맥모란 10-Q 경영진 설명 (2026-11-06)",
+                  "publisher": "Freeport-McMoRan (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/831259/000083125926000051/fcx-20260930.htm",
+                  "date": "2026-11-06",
+                  "quote": "These initiatives are expected to increase annual production from the current run rate of approximately 220 million pounds of copper to 300 million pounds in 2027, with potential for further significant increases in recoverable metal in future years.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ],
+              "statementOriginal": "회사 전망(가이던스)으로는 이 사업의 연간 구리 생산이 지금의 약 2억 2,000만 파운드 수준에서 2027년 3억 파운드로 늘어난다.",
+              "stripped": true
+            }
+          ],
+          "counter": [
+            {
+              "id": "d1c1",
+              "statement": "증산을 끌어올릴 새 첨가제는 아직 시험·제조 단계여서, 2027년 상반기 투입 일정이 밀리면 회사가 말한 생산 목표도 뒤로 밀린다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "프리포트 맥모란 10-Q 경영진 설명 (2026-11-06)",
+                  "publisher": "Freeport-McMoRan (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/831259/000083125926000051/fcx-20260930.htm",
+                  "date": "2026-11-06",
+                  "quote": "In addition, we have developed two customized additives that are being manufactured and are expected to be deployed at multiple stockpiles in the first half of 2027. Laboratory testing of these newly developed additives has demonstrated significant improvements in copper recoveries.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "what": "인도네시아 PTFI 의 정제 일관 생산 체제 — 자체 제련소·귀금속 정련소를 갖춰 정광이 아니라 정제 구리·금으로 파는 구조, 제련소는 2026년 8월 말 재가동",
+          "kind": "product",
+          "stage": "매출 발생 중",
+          "since": "2025",
+          "basis": [
+            {
+              "id": "d2b1",
+              "statement": "하공정 설비를 완성하면서 PTFI 는 정제 구리·금·은을 직접 만들어 파는 일관 생산자가 됐다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "프리포트 맥모란 실적 보도자료 (2026-10-27)",
+                  "publisher": "Freeport-McMoRan (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/831259/000083125926000045/a3q2026exhibit991.htm",
+                  "date": "2026-10-27",
+                  "quote": "With the completion of its downstream processing facilities, PTFI is a fully integrated producer of refined copper, gold and silver.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d2b2",
+              "statement": "2025년 9월 사고로 멈췄던 PTFI 제련소는 2026년 8월 말 다시 가동에 들어갔고 증산은 예상대로 진행 중이다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "프리포트 맥모란 실적 보도자료 (2026-10-27)",
+                  "publisher": "Freeport-McMoRan (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/831259/000083125926000045/a3q2026exhibit991.htm",
+                  "date": "2026-10-27",
+                  "quote": "PT Smelting resumed operations in late 2025 and PTFI’s smelter successfully re-commenced operations in late August 2026. Ramp-up activities are proceeding in line with expectations.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "revenueImpact": [
+            {
+              "id": "d2r1",
+              "statement": "매출에서 빼는 제련수수료가 2026년 1~9월 1,700만 달러로 1년 전 4,500만 달러에서 줄었고, 회사는 그 이유로 PTFI 가 정제 일관 생산자로 바뀌며 제련수수료 노출이 줄어든 점을 들었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "프리포트 맥모란 10-Q 경영진 설명 (2026-11-06)",
+                  "publisher": "Freeport-McMoRan (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/831259/000083125926000051/fcx-20260930.htm",
+                  "date": "2026-11-06",
+                  "quote": "Treatment charges totaled $6 million in third-quarter 2026, $2 million in third-quarter 2025, $17 million for the first nine months of 2026 and $45 million for the first nine months of 2025. The reduction in treatment charges for the first nine months of 2026, compared with the first nine months of 2025, reflects lower rates in 2026 as a result of favorable market conditions and our reduced exposure to treatment charges following PTFI’s transition to a fully integrated producer of refined copper, gold and silver.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d2r2",
+              "statement": "정광 수출면허가 2025년 9월 끝나기 전까지 PTFI 는 구리 정광 수출에 7.5% 수출관세를 물었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "프리포트 맥모란 10-Q 경영진 설명 (2026-11-06)",
+                  "publisher": "Freeport-McMoRan (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/831259/000083125926000051/fcx-20260930.htm",
+                  "date": "2026-11-06",
+                  "quote": "Export Duties. Prior to the expiration of its export license in September 2025, PTFI was assessed export duties on copper concentrate sales at a rate of 7.5%.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "profitImpact": [
+            {
+              "id": "d2p1",
+              "statement": "인도네시아 부문 실적에는 PTFI 제련소 개발에 따른 법인세 혜택이 들어 있다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "프리포트 맥모란 10-Q 경영진 설명 (2026-11-06)",
+                  "publisher": "Freeport-McMoRan (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/831259/000083125926000051/fcx-20260930.htm",
+                  "date": "2026-11-06",
+                  "quote": "d. Includes income tax benefits associated with PTFI’s smelter development. Refer to Note 3 and “Consolidated Results – Income Taxes” for further discussion.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d2p2",
+              "statement": "반대로 광산 증산이 끝날 때까지 PTFI 생산원가 일부는 재고에 못 담는 유휴설비 비용으로 처리되며, 2026년 3분기에만 2억 4,400만 달러가 발생했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "프리포트 맥모란 10-Q 경영진 설명 (2026-11-06)",
+                  "publisher": "Freeport-McMoRan (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/831259/000083125926000051/fcx-20260930.htm",
+                  "date": "2026-11-06",
+                  "quote": "Idle facility, direct recovery and restoration costs totaled $244 million ($0.33 per pound of copper) in third-quarter 2026, $171 million ($0.18 per pound of copper) in third-quarter 2025, $934 million ($0.44 per pound of copper) for the first nine months of 2026 and $171 million ($0.06 per pound of copper) for the first nine months of 2025, which were excluded from consolidated net cash costs.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "expectedGrowth": [
+            {
+              "id": "d2e1",
+              "statement": "회사 전망으로 Grasberg 광산 처리량은 2026년 3분기 가동률 약 67%에서 2027년 중반 80%, 2027년 말 거의 전부로 올라간다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "프리포트 맥모란 10-Q 경영진 설명 (2026-11-06)",
+                  "publisher": "Freeport-McMoRan (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/831259/000083125926000051/fcx-20260930.htm",
+                  "date": "2026-11-06",
+                  "quote": "In third-quarter 2026, mill throughput averaged 141 thousand metric tons of ore per day (approximately 67% of capacity), including 70 thousand metric tons of ore per day from the Grasberg Block Cave underground mine. PTFI continues to expect to reach 80% of capacity in mid-2027 and approach full capacity by year-end 2027.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d2e2",
+              "statement": "대신증권은 2026년 3분기 실적을 보고 연간 영업현금흐름 가이던스가 85억 달러로 처음 상향 반전했다고 적으면서, 2027년 자본지출 52억 달러 재증액이 상방을 상쇄한다고 봤다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "[프리포트 맥모란 (NYS:FCX)] [26Q3 Review] 그라스버그 증산 경로 복원, 자본지출은 재상향, 투자의견 매수 상향",
+                  "publisher": "대신증권 (조재운)",
+                  "url": "https://rreport.einfomax.co.kr/report/eqmieklklcekelggcgqcece.pdf",
+                  "date": "2026-10-27",
+                  "quote": "- 조정 EPS 0.88달러, 집계 추정치 8.6% 상회- 영업현금흐름 가이던스 85억 달러로 첫 상향 반전- 2027 캐펙스 52억 달러 재증액이 상방 상쇄",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "counter": [
+            {
+              "id": "d2c1",
+              "statement": "인도네시아 정부가 정제 금 수출 절차를 어떻게 정하느냐가 변수로, 현행 규정의 10% 수출관세가 PTFI 의 특별광업허가 조건과 충돌하는 상태다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "프리포트 맥모란 10-Q 경영진 설명 (2026-11-06)",
+                  "publisher": "Freeport-McMoRan (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/831259/000083125926000051/fcx-20260930.htm",
+                  "date": "2026-11-06",
+                  "quote": "With the projected significant increase in gold sales in fourth-quarter 2026, PTFI may sell gold in the export market to the extent not required by the domestic market. PTFI is seeking clarity from the Indonesia government on administrative procedures for PTFI’s refined gold exports since current regulations (specifying a 10% export duty) conflict with the terms in PTFI’s special mining business license (IUPK) (which do not require the payment of duties on refined gold exports).",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "what": "미국의 정제 구리 15% 관세 — 2027년 1월 1일부터 캐소드·선재 등 정제 구리 수입에 관세가 붙고 2028년 30%로 오른다",
+          "kind": "industry",
+          "stage": "발표만",
+          "since": "2026-12",
+          "basis": [
+            {
+              "id": "d3b1",
+              "statement": "미국 대통령은 캐소드·선재 같은 정제 구리에 매기는 관세를 1월 1일부터 적용하고 2028년 1월 1일 30%로 두 배 올린다고 밝혔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "Copper prices jump the most since July 2025 after Trump’s 15% tariff",
+                  "publisher": "CNBC",
+                  "url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
+                  "date": "2026-12-31",
+                  "quote": "President Donald Trump said the duties on refined copper such as cathodes and wire rods, which are used to make products ranging from electrical wiring and power cables to plumbing pipes and cars, would apply from Jan. 1 and double to 30% from Jan. 1, 2028.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d3b2",
+              "statement": "회사는 10-Q 경영진 설명 시점만 해도 정제 구리는 관세에서 빠져 있고 15% 부과 여부는 검토 중이라고 적었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "프리포트 맥모란 10-Q 경영진 설명 (2026-11-06)",
+                  "publisher": "Freeport-McMoRan (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/831259/000083125926000051/fcx-20260930.htm",
+                  "date": "2026-11-06",
+                  "quote": "However, refined copper, including cathodes, concentrates and scrap, was exempted from the tariff, and the U.S. government indicated it would reassess the potential for a refined copper tariff of 15% beginning in January 2027 and rising to 30% in 2028. The evaluation remains open.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "revenueImpact": [
+            {
+              "id": "d3r1",
+              "statement": "회사는 미국 정제 구리 생산의 약 70%를 공급하고 미국 광산 구리를 1~9월 기준 75% 로드·24% 캐소드로 팔며 대부분 국내에서 판매한다고 밝혔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "프리포트 맥모란 10-Q 경영진 설명 (2026-11-06)",
+                  "publisher": "Freeport-McMoRan (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/831259/000083125926000051/fcx-20260930.htm",
+                  "date": "2026-11-06",
+                  "quote": "We are the leading copper supplier in the U.S., providing approximately 70% of total U.S. refined copper production through our integrated domestic mining and processing facilities, most of which is sold domestically. For the nine months ended September 30, 2026, copper from our U.S. mining operations was sold 75% as rod, 24% as cathode and 1% in concentrate.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "profitImpact": [],
+          "expectedGrowth": [],
+          "counter": [
+            {
+              "id": "d3c1",
+              "statement": "회사 스스로 관세·수출입 규제는 예측하기 어렵고 실적과 주가에 큰 변동을 일으켜 왔다고 적었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "프리포트 맥모란 10-Q 경영진 설명 (2026-11-06)",
+                  "publisher": "Freeport-McMoRan (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/831259/000083125926000051/fcx-20260930.htm",
+                  "date": "2026-11-06",
+                  "quote": "Government actions related to tariffs and other controls on imports and exports or trade agreements or policies of the U.S. and other countries are difficult to predict and have caused, and may in the future cause, significant volatility in our financial performance and in the trading prices of our common stock.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d3c2",
+              "statement": "미국에서 생산한 캐소드·정광의 25%를 2027년에 국내로 팔라는 요건도 함께 나왔는데, 회사는 일관 생산 구조라 부정적 영향은 없을 것으로 본다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "프리포트 맥모란 10-Q 경영진 설명 (2026-11-06)",
+                  "publisher": "Freeport-McMoRan (SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/831259/000083125926000051/fcx-20260930.htm",
+                  "date": "2026-11-06",
+                  "quote": "Additionally, the U.S. Secretary of Commerce was directed to impose requirements that 25% of copper cathode and concentrate produced in the U.S. be sold domestically in 2027, potentially increasing to 30% in 2028 and 40% in 2029. Because of our integrated operations, these requirements are not expected to negatively impact our business.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "counter": "[{\"id\":\"c1\",\"statement\":\"회사는 2026년 이익이 늘어난 주된 이유로 구리·몰리브데넘 평균 실현가격 상승과 인도네시아 부문의 법인세·비지배지분 감소를 들었다 — 새 제품이 아니라 가격이 끌었다는 뜻이다.\",\"evidence_level\":\"sourced\",\"sources\":[{\"title\":\"프리포트 맥모란 10-Q 경영진 설명 (2026-11-06)\",\"publisher\":\"Freeport-McMoRan (SEC 공시)\",\"url\":\"https://www.sec.gov/Archives/edgar/data/831259/000083125926000051/fcx-20260930.htm\",\"date\":\"2026-11-06\",\"quote\":\"Higher net income attributable to common stock in the 2026 periods, compared to the 2025 periods, primarily reflects higher average realized copper and molybdenum prices, combined with the impact of lower income taxes and noncontrolling interests from our Indonesia operations.\"}]},{\"id\":\"c2\",\"statement\":\"판매량은 아직 역성장이어서 2026년 3분기 구리 판매는 1년 전 10억 파운드보다 적었고, 회사는 Grasberg 증산 중의 낮은 가동률과 선적 시점을 이유로 들었다.\",\"evidence_level\":\"sourced\",\"sources\":[{\"title\":\"프리포트 맥모란 실적 보도자료 (2026-10-27)\",\"publisher\":\"Freeport-McMoRan (SEC 공시)\",\"url\":\"https://www.sec.gov/Archives/edgar/data/831259/000083125926000045/a3q2026exhibit991.htm\",\"date\":\"2026-10-27\",\"quote\":\"As expected, third-quarter 2026 sales were below third-quarter 2025 sales of 1.0 billion pounds, primarily reflecting lower operating rates at PTFI during the ramp-up of the Grasberg Block Cave underground mine and timing of shipments.\"}]},{\"id\":\"c3\",\"statement\":\"증산 기간 동안 쌓이는 유휴설비·복구 비용은 2026년 한 해 12억 달러로 예상되며, 이 가운데 약 2.5억 달러가 4분기 몫이다.\",\"evidence_level\":\"sourced\",\"sources\":[{\"title\":\"프리포트 맥모란 10-Q 경영진 설명 (2026-11-06)\",\"publisher\":\"Freeport-McMoRan (SEC 공시)\",\"url\":\"https://www.sec.gov/Archives/edgar/data/831259/000083125926000051/fcx-20260930.htm\",\"date\":\"2026-11-06\",\"quote\":\"Idle facility and restoration costs are expected to total $1.2 billion for the year 2026 (including approximately $250 million in fourth-quarter 2026).\"}]},{\"id\":\"c4\",\"statement\":\"3분기 단위 현금원가는 파운드당 2.07달러로 1년 전 1.40달러보다 올랐고, 회사는 PTFI 물량 감소와 에너지·소모품 비용 상승을 이유로 들었다.\",\"evidence_level\":\"sourced\",\"sources\":[{\"title\":\"프리포트 맥모란 실적 보도자료 (2026-10-27)\",\"publisher\":\"Freeport-McMoRan (SEC 공시)\",\"url\":\"https://www.sec.gov/Archives/edgar/data/831259/000083125926000045/a3q2026exhibit991.htm\",\"date\":\"2026-10-27\",\"quote\":\"Third-quarter 2026 average unit net cash costs were higher than third-quarter 2025 average unit net cash costs of $1.40 per pound of copper, primarily reflecting the impact of lower copper and gold volumes at PTFI and higher production costs, including for energy and other consumables.\"}]}]",
+      "growthLink": "코드 33 을 보면 1년 전 대비 분기 매출 증가율은 12.2% → −8.1% → 8.9% 로 들쭉날쭉한 반면, 순이익 증가율은 27.5% → 74.2%, 순이익률은 14.2% → 15.8% 로 최근 두 분기 올라갔다. 회사가 직접 밝힌 이 이익 가속의 원인은 구리·몰리브데넘 평균 실현가격 상승과 인도네시아 부문의 법인세·비지배지분 감소이며, 미국 구리 광산 영업이익이 1~9월에 두 배 넘게 늘어난 것도 가격 덕이라고 적었다. 새 동력인 침출 사업과 인도네시아 정제 일관화가 이 가속에서 얼마를 차지하는지는 회사가 숫자로 떼어 밝히지 않았다 — 연결 근거는 거기까지다.",
+      "headline": "새 침출 기술과 인도네시아 정제 일관화는 실재하지만, 지금 이익은 구리 가격이 끌고 있다",
+      "nVerdict": "부분 충족",
+      "narrative": "새로운 것은 세 가지다. 첫째, 폐석·저품위 광석 더미에 새 첨가제와 데이터 분석을 적용하는 혁신 침출 사업이 2026년 3분기에 추가 구리 5,500만 파운드, 1~9월 누계 1억 5,600만 파운드를 보탰다. 둘째, 인도네시아 PTFI 가 자체 제련소·정련소를 완성해 정광이 아니라 정제 구리·금으로 파는 일관 생산자가 됐고, 제련소는 2026년 8월 말 다시 돌기 시작했다. 셋째, 업계 조건이 바뀌어 2027년 1월 1일부터 미국이 정제 구리 수입에 15% 관세를 매기고 2028년 30%로 올린다. 매출 쪽 숫자는 아직 작다 — 침출은 생산량만 공개돼 있고, 정제 일관화 효과는 매출에서 빼는 제련수수료가 1~9월 4,500만 달러에서 1,700만 달러로 줄어든 정도로 확인된다. 이익 쪽은 회사가 침출이 단위 현금원가를 낮출 \"가능성\"만 언급했을 뿐 기여액을 떼어 밝히지 않았고, 오히려 증산 기간 유휴설비·복구 비용이 2026년 12억 달러로 예상돼 당장은 이익을 깎는다. 기대 성장률은 회사 전망 기준으로 침출 연간 생산 2억 2,000만 파운드 → 2027년 3억 파운드, Grasberg 가동률 2026년 3분기 약 67% → 2027년 중반 80% → 2027년 말 거의 전부이고, 대신증권은 연간 영업현금흐름 가이던스가 85억 달러로 처음 상향 반전했다고 봤다. 2026년 11월 이사회가 승인한 45억 달러 규모 Bagdad 확장은 연 구리 2억 2,500만 파운드를 더하지만 첫 생산 목표가 2030년 중반이라 지금 매출과는 무관하다. 꺾일 수 있는 지점은 분명하다 — 회사 스스로 이익 개선의 주된 이유를 가격 상승으로 적었고, 판매량은 여전히 1년 전보다 적으며, 관세 정책은 예측이 어렵다고 공시에 썼다.",
+      "quality": {
+        "newProduct": [
+          {
+            "id": "q1a",
+            "statement": "회사가 새로 내놓은 것은 제품이 아니라 공정 기술로, 침출 공정에 새 응용기술·데이터 분석을 넣어 2026년 3분기 추가 구리 5,500만 파운드를 뽑았다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "프리포트 맥모란 10-Q 경영진 설명 (2026-11-06)",
+                "publisher": "Freeport-McMoRan (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/831259/000083125926000051/fcx-20260930.htm",
+                "date": "2026-11-06",
+                "quote": "We are incorporating new applications, technologies and data analytics into our leaching processes across our U.S. and South America operations to strengthen long-term cost competitiveness and unlock significant value. Incremental copper production from these initiatives totaled 55 million pounds in third-quarter 2026 and 156 million pounds for the first nine months of 2026.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "q1b",
+            "statement": "근거 없음(출처에 없는 숫자라 제거됨)",
+            "evidence_level": "no_source",
+            "sources": [
+              {
+                "title": "프리포트 맥모란 10-Q 경영진 설명 (2026-11-06)",
+                "publisher": "Freeport-McMoRan (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/831259/000083125926000051/fcx-20260930.htm",
+                "date": "2026-11-06",
+                "quote": "In November 2026, our Board approved an expansion and modernization program at our Bagdad copper and molybdenum operation in northwest Arizona. Future incremental capital costs for a new concentrator, mining equipment and expanded infrastructure are expected to approximate $4.5 billion. ... When it reaches full operating rates, the project is expected to increase Bagdad’s annual copper production to over 400 million pounds of copper (an increase of approximately 225 million pounds per year) and annual molybdenum production to over 20 million pounds (an increase of approximately 12 million pounds per year).",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ],
+            "statementOriginal": "2026년 11월 이사회가 승인한 45억 달러 규모 Bagdad 확장은 완전 가동 시 연간 구리 생산을 4억 파운드 넘게(약 2억 2,500만 파운드 증가), 몰리브데넘을 2,000만 파운드 넘게(약 1,200만 파운드 증가) 늘린다.",
+            "stripped": true
+          }
+        ],
+        "marketShare": [
+          {
+            "id": "q2a",
+            "statement": "회사는 미국 정제 구리 생산의 약 70%를 공급하는 최대 공급자라고 밝혔다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "프리포트 맥모란 10-Q 경영진 설명 (2026-11-06)",
+                "publisher": "Freeport-McMoRan (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/831259/000083125926000051/fcx-20260930.htm",
+                "date": "2026-11-06",
+                "quote": "We are the leading copper supplier in the U.S., providing approximately 70% of total U.S. refined copper production through our integrated domestic mining and processing facilities, most of which is sold domestically.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "q2b",
+            "statement": "근거 없음(출처에 없는 숫자라 제거됨)",
+            "evidence_level": "no_source",
+            "sources": [
+              {
+                "title": "프리포트 맥모란 실적 보도자료 (2026-10-27)",
+                "publisher": "Freeport-McMoRan (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/831259/000083125926000045/a3q2026exhibit991.htm",
+                "date": "2026-10-27",
+                "quote": "FCX’s consolidated copper sales volumes from its U.S. copper mines of 333 million pounds in third-quarter 2026 were slightly lower than third-quarter 2025 copper sales volumes of 339 million pounds.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ],
+            "statementOriginal": "다만 점유율을 늘렸다는 근거는 없고, 2026년 3분기 미국 광산 구리 판매는 3억 3,300만 파운드로 1년 전 3억 3,900만 파운드보다 소폭 줄었다.",
+            "stripped": true
+          }
+        ],
+        "marketStructure": [
+          {
+            "id": "q3a",
+            "statement": "신규 대형 광산은 진입 문턱이 높아, 칠레 El Abra 확장만 해도 자본비가 약 75억 달러로 추정되고 환경영향평가 등 인허가를 거쳐야 한다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "프리포트 맥모란 실적 보도자료 (2026-10-27)",
+                "publisher": "Freeport-McMoRan (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/831259/000083125926000045/a3q2026exhibit991.htm",
+                "date": "2026-10-27",
+                "quote": "Preliminary estimates, which remain under review, indicate project capital costs of approximately $7.5 billion (based on estimates prepared in 2024) with project economics supported using an incentive copper price of less than $4.00 per pound.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "q3b",
+            "statement": "회사가 가진 Grasberg 지하 광산은 정상 가동 시 연 구리 17억 파운드·금 130만 온스를 내는 세계 최저원가권 광산군이라고 밝혔다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "프리포트 맥모란 실적 보도자료 (2026-10-27)",
+                "publisher": "Freeport-McMoRan (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/831259/000083125926000045/a3q2026exhibit991.htm",
+                "date": "2026-10-27",
+                "quote": "At normal operating rates, PTFI’s underground operations produce approximately 1.7 billion pounds of copper and 1.3 million ounces of gold per year and are among the lowest-cost copper mining operations in the world.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "salesMargin": [
+          {
+            "id": "q4a",
+            "statement": "최고경영자는 Grasberg 물량을 늘리고 기존 자산에서 생산을 확대해 마진·현금흐름·이익을 키우는 데 집중하고 있다고 말했다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "프리포트 맥모란 실적 보도자료 (2026-10-27)",
+                "publisher": "Freeport-McMoRan (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/831259/000083125926000045/a3q2026exhibit991.htm",
+                "date": "2026-10-27",
+                "quote": "We remain focused on operational excellence, delivering growing volumes at Grasberg safely and sustainably and expanding production from our existing asset base to increase margins, cash flow and earnings.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "costProductivity": [
+          {
+            "id": "q5a",
+            "statement": "회사는 자동화와 분석 도구를 운영에 넣어 효율을 높이고 현재 사업과 개발 과제의 비용·자본 부담을 줄이는 것을 목표로 한다고 밝혔다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "프리포트 맥모란 10-Q 경영진 설명 (2026-11-06)",
+                "publisher": "Freeport-McMoRan (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/831259/000083125926000051/fcx-20260930.htm",
+                "date": "2026-11-06",
+                "quote": "In addition to our innovative leaching initiatives, we are pursuing opportunities to leverage new technologies and analytic tools in automation and operating practices with a goal of improving operating efficiencies and reducing costs and capital intensity of our current operations and future development projects.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "q5b",
+            "statement": "Bagdad 확장에는 완전 자율주행 운반차량대와 현대화 기술이 함께 들어가 장기 원가 경쟁력을 개선할 것으로 회사는 기대한다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "프리포트 맥모란 10-Q 경영진 설명 (2026-11-06)",
+                "publisher": "Freeport-McMoRan (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/831259/000083125926000051/fcx-20260930.htm",
+                "date": "2026-11-06",
+                "quote": "We expect the expansion, along with Bagdad’s fully autonomous haulage fleet and other modern technologies, to improve Bagdad’s long-term cost position and performance.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ]
+      },
+      "sourceGap": "실적 발표 콜 원고를 읽지 못했고, 국내 증권사 리포트 원문 PDF 2건은 이 환경에 PDF 변환 도구가 없어 열지 못해 요약만 인용했다.",
+      "ticker": "FCX",
+      "watch": [
+        "침출 사업의 분기 추가 구리 생산량이 2027년 연 3억 파운드 경로에 올라섰는지 — 2026년 3분기 5,500만 파운드보다 늘어야 맞는 그림이다",
+        "Grasberg 가동률이 2027년 중반 80% 경로를 지키는지, 그리고 Production Block 1S 재가동과 운반 설비 개선이 일정대로 끝나는지",
+        "유휴설비·복구 비용(2026년 12억 달러 예상)이 2027년에 줄어드는지 — 줄지 않으면 증산이 이익으로 넘어오지 않는다",
+        "1월 1일 발효된 정제 구리 15% 관세가 미국 실현가격에 붙는지 — 3분기 미국 실현가격은 파운드당 6.55달러였다",
+        "판매량이 가격 없이도 늘어나는지 — 4분기 구리 판매 8억 7,500만 파운드 계획을 채우는지"
+      ],
+      "factcheck": {
+        "verdict": "pass",
+        "removed": [],
+        "reasons": []
+      },
+      "status": "done",
+      "v": 2,
+      "researchedOn": "2027-01-01",
+      "asOf": "2026-11-06",
+      "why": "신규",
+      "docs": [
+        {
+          "label": "실적 보도자료 (2026-10-27)",
+          "url": "https://www.sec.gov/Archives/edgar/data/831259/000083125926000045/a3q2026exhibit991.htm",
+          "filingDate": "2026-10-27"
+        },
+        {
+          "label": "실적 보도자료 (2026-10-02)",
+          "url": "https://www.sec.gov/Archives/edgar/data/831259/000083125926000043/fcx_261002.htm",
+          "filingDate": "2026-10-02"
+        },
+        {
+          "label": "10-Q 경영진 설명 (2026-11-06)",
+          "url": "https://www.sec.gov/Archives/edgar/data/831259/000083125926000051/fcx-20260930.htm",
+          "filingDate": "2026-11-06"
+        }
+      ],
+      "code33": {
+        "rows": [
+          {
+            "periodEnd": "2026-09-30",
+            "revenueYoy": 8.9,
+            "netIncomeYoy": 74.2,
+            "netMargin": 15.8
+          },
+          {
+            "periodEnd": "2026-06-30",
+            "revenueYoy": -8.1,
+            "netIncomeYoy": 27.5,
+            "netMargin": 14.2
+          },
+          {
+            "periodEnd": "2026-03-31",
+            "revenueYoy": 12.2,
+            "netIncomeYoy": null,
+            "netMargin": null
+          }
+        ],
+        "rising": {
+          "revenue": false,
+          "netIncome": null,
+          "netMargin": null
+        },
+        "all": false
+      },
+      "quarters": [
+        {
+          "periodEnd": "2026-09-30",
+          "revenue": 7425000000,
+          "netIncome": 1174000000,
+          "yoy": {
+            "revenue": 8.9,
+            "profit": 19.3,
+            "netIncome": 74.2,
+            "priorEnd": "2025-09-30"
+          }
+        },
+        {
+          "periodEnd": "2026-06-30",
+          "revenue": 6917000000,
+          "netIncome": 984000000,
+          "yoy": {
+            "revenue": -8.1,
+            "profit": -17.6,
+            "netIncome": 27.5,
+            "priorEnd": "2025-06-30"
+          }
+        },
+        {
+          "periodEnd": "2026-03-31",
+          "revenue": 6254000000,
+          "netIncome": null,
+          "yoy": {
+            "revenue": 12.2,
+            "profit": 64,
+            "netIncome": null,
+            "priorEnd": "2025-03-31"
+          }
+        },
+        {
+          "periodEnd": "2025-12-31",
+          "revenue": 5267000000,
+          "netIncome": 406000000,
+          "yoy": {
+            "revenue": -10.4,
+            "profit": -34.8,
+            "netIncome": null,
+            "priorEnd": "2024-12-31"
+          }
+        }
+      ],
+      "consensus": {
+        "saleCy": 15.35,
+        "saleNy": 20.23,
+        "epsCy": 75.51,
+        "epsNy": 30.86
+      }
+    },
+    "NRP": {
+      "ticker": "NRP",
+      "headline": "회사가 밝힌 새 성장 동력은 없다 — 분배금 증액은 부채를 다 갚은 결과",
+      "nVerdict": "미충족",
+      "drivers": [],
+      "growthLink": "코드 33 의 세 줄 가운데 매출 증가율과 순이익률은 오르지 않고, 최근 3분기 매출과 순이익은 모두 1년 전보다 줄었다. 회사는 그 원인을 새 제품의 부재가 아니라 소다회 판매가격 하락과 발전용 석탄 매출·최소보장료 감소로 설명하고, 늘어난 부분도 기존 광산 자산의 물량·가격 변동으로 돌린다. 즉 숫자를 움직이는 것은 상품 가격 사이클이지 새로 생긴 제품·계약이 아니다 — 가속을 만든 동력을 공시에서 찾을 수 없다.",
+      "quality": {
+        "newProduct": [
+          {
+            "id": "np1",
+            "statement": "회사는 탄소 포집과 재생에너지로 가치를 만들 기회를 계속 찾고 있지만 보고할 만한 중요한 진전은 없다고 직접 적었다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "내추럴 리소스 파트너스 10-Q 경영진 설명",
+                "publisher": "Natural Resource Partners L.P. (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1171486/000143774926034832/nrp20260930_10q.htm",
+                "date": "2026-11-04",
+                "quote": "We continue to explore opportunities to create value through carbon sequestration and renewable energy production across our vast portfolio of mineral and surface assets but have no material developments to report on our carbon neutral initiatives.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "np2",
+            "statement": "업계 쪽 긍정적 변화도 없다 — 회사는 제철용 석탄 가격 압력이 이어지고 발전용 석탄 가격은 눌려 있으며 2027년에도 의미 있는 가격 변화를 예상하지 않는다고 밝혔다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "내추럴 리소스 파트너스 10-Q 경영진 설명",
+                "publisher": "Natural Resource Partners L.P. (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1171486/000143774926034832/nrp20260930_10q.htm",
+                "date": "2026-11-04",
+                "quote": "Metallurgical coal pricing improved in the third quarter of 2026, however, we expect continued pressure on pricing as soft global demand for steel persists. Thermal coal prices remain muted due to low natural gas prices and ample coal stockpiles at power plants. We do not expect any meaningful change to pricing in 2027.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "marketShare": [],
+        "marketStructure": [
+          {
+            "id": "ms1",
+            "statement": "미네랄 권리 부문은 미국 전역에 약 1,300만 에이커의 광물 권익과 지하권을 보유해, 같은 규모를 새로 모으기는 어려운 자산 구조다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "내추럴 리소스 파트너스 10-Q 경영진 설명",
+                "publisher": "Natural Resource Partners L.P. (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1171486/000143774926034832/nrp20260930_10q.htm",
+                "date": "2026-11-04",
+                "quote": "Mineral Rights —consists of approximately 13 million acres of mineral interests and other subsurface rights across the United States. If combined in a single tract, our ownership would cover roughly 20,000 square miles. Our assets provide critical inputs for the manufacturing of steel, electricity and building materials as well as opportunities for carbon sequestration and renewable energy.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "salesMargin": [
+          {
+            "id": "sm1",
+            "statement": "매출을 늘리기 위한 신규 사업 대신, 회사는 2026년 1분기에 기존 소다회 지분 투자에 3,900만 달러를 추가로 넣었다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "내추럴 리소스 파트너스 3분기 실적 보도자료 (2026-11-04)",
+                "publisher": "Natural Resource Partners L.P. (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1171486/000143774926034767/ex_1005011.htm",
+                "date": "2026-11-04",
+                "quote": "\"NRP generated $45 million of free cash flow in the third quarter of 2026 and $166 million of free cash flow over the last twelve months before accounting for the $39 million investment we made in our soda ash business in the first quarter of 2026,\" said Craig Nunez, NRP's president and chief operating officer.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "costProductivity": [
+          {
+            "id": "cp1",
+            "statement": "3분기에 신용대출 잔액 1,310만 달러를 전액 갚았고 2026년 12월 만기 부채 1,430만 달러만 남았다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "내추럴 리소스 파트너스 3분기 실적 보도자료 (2026-11-04)",
+                "publisher": "Natural Resource Partners L.P. (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1171486/000143774926034767/ex_1005011.htm",
+                "date": "2026-11-04",
+                "quote": "• Fully repaid remaining $13.1 million balance on credit facility in the third quarter of 2026; $14.3 million of debt remaining, maturing in December 2026",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "cp2",
+            "statement": "부채가 줄면서 3분기 순이자비용이 1년 전보다 120만 달러 감소했다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "내추럴 리소스 파트너스 10-Q 경영진 설명",
+                "publisher": "Natural Resource Partners L.P. (SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1171486/000143774926034832/nrp20260930_10q.htm",
+                "date": "2026-11-04",
+                "quote": "Interest expense, net, decreased $1.2 million due to less debt outstanding during the three months ended September 30, 2026 as compared to the prior year quarter.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ]
+      },
+      "narrative": "NRP 는 미국 전역에 약 1,300만 에이커의 광물 권익을 갖고 광산 운영사로부터 사용료(로열티)를 받는 회사다. 실적 보도자료와 10-Q 경영진 설명을 끝까지 읽었지만, 지금의 실적을 만든 새 제품·새 서비스·새 대형 계약·새 경영진은 나오지 않는다. 오랫동안 성장 후보로 거론된 탄소 포집과 재생에너지에 대해 회사는 기회를 계속 찾고 있을 뿐 보고할 중요한 진전이 없다고 못 박았다. 매출 쪽에서 회사가 든 원인은 전부 가격과 물량이다 — 소다회 판매가격 하락, 발전용 석탄 물량 감소, 일부 제철용 석탄 광구의 가격·물량 증가다. 이익 쪽에서 실제로 좋아진 항목은 금융비용뿐으로, 3분기에 신용대출 잔액 1,310만 달러를 모두 갚으면서 순이자비용이 1년 전보다 120만 달러 줄었다. 분배금이 크게 늘어난 것도 사업이 커져서가 아니라 빚을 다 갚아 쓸 수 있는 현금이 생겼기 때문이다. 새 사업에 들어간 돈이라고는 2026년 1분기 기존 소다회 지분에 넣은 3,900만 달러가 전부이며, 그 사업은 중국 증설로 가격이 눌려 분배금이 끊긴 상태다. 회사 스스로 2027년에도 가격에 의미 있는 변화를 예상하지 않는다고 적었으므로 기대 성장률을 뒷받침할 전망도 없다. 결론적으로 N 은 미충족이며, 주가가 움직였다면 새로운 성장 동력이 아니라 부채 상환과 분배금 증액이라는 자본 배분 변화에 대한 반응으로 봐야 한다.",
+      "watch": [
+        "탄소 포집·재생에너지에서 '중요한 진전 없음'이라는 문구가 처음으로 바뀌고 계약 상대방·면적·계약금이 적히는지",
+        "발전용 석탄 수요가 실제 로열티 물량·가격으로 잡히는지 — 회사가 2027년 가격 전망을 올리면 그림이 바뀐다",
+        "Sisecam Wyoming 소다회 분배금이 재개되는지 — 재개되면 끊겼던 현금 유입이 돌아온다",
+        "4분기 보도자료에서 발전용 광구의 감모상각률 상향이 이어져 순이익을 더 깎는지"
+      ],
+      "sourceGap": "3분기 실적 발표 콜 원고 원문을 열지 못해(접속 시간 초과) 발전용 석탄의 데이터센터 수요에 관한 경영진 발언은 원문으로 확인하지 못했다. 국내 증권사 리포트와 컨센서스 추정치는 자료에 없었다.",
+      "factcheck": {
+        "verdict": "pass",
+        "removed": [],
+        "reasons": []
+      },
+      "status": "done",
+      "v": 2,
+      "researchedOn": "2027-01-01",
+      "asOf": "2026-11-04",
+      "why": "신규",
+      "docs": [
+        {
+          "label": "실적 보도자료 (2026-11-04)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1171486/000143774926034767/ex_1005011.htm",
+          "filingDate": "2026-11-04"
+        },
+        {
+          "label": "실적 보도자료 (2026-08-05)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1171486/000143774926025784/ex_961869.htm",
+          "filingDate": "2026-08-05"
+        },
+        {
+          "label": "10-Q 경영진 설명 (2026-11-04)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1171486/000143774926034832/nrp20260930_10q.htm",
+          "filingDate": "2026-11-04"
+        }
+      ],
+      "code33": {
+        "rows": [
+          {
+            "periodEnd": "2025-03-31",
+            "revenueYoy": -21.8,
+            "netIncomeYoy": -28.4,
+            "netMargin": 78.5
+          },
+          {
+            "periodEnd": "2024-12-31",
+            "revenueYoy": -15.3,
+            "netIncomeYoy": -34.2,
+            "netMargin": 69.2
+          },
+          {
+            "periodEnd": "2024-09-30",
+            "revenueYoy": -26.5,
+            "netIncomeYoy": -39.5,
+            "netMargin": 76.6
+          }
+        ],
+        "rising": {
+          "revenue": false,
+          "netIncome": true,
+          "netMargin": false
+        },
+        "all": false
+      },
+      "quarters": [
+        {
+          "periodEnd": "2025-03-31",
+          "revenue": 51260000,
+          "netIncome": 40253000,
+          "yoy": {
+            "revenue": -21.8,
+            "profit": -28.1,
+            "netIncome": -28.4,
+            "priorEnd": "2024-03-31"
+          }
+        },
+        {
+          "periodEnd": "2024-12-31",
+          "revenue": 61781000,
+          "netIncome": 42772000,
+          "yoy": {
+            "revenue": -15.3,
+            "profit": -32.8,
+            "netIncome": -34.2,
+            "priorEnd": "2023-12-31"
+          }
+        },
+        {
+          "periodEnd": "2024-09-30",
+          "revenue": 50405000,
+          "netIncome": 38595000,
+          "yoy": {
+            "revenue": -26.5,
+            "profit": -36.8,
+            "netIncome": -39.5,
+            "priorEnd": "2023-09-30"
+          }
+        },
+        {
+          "periodEnd": "2024-06-30",
+          "revenue": 54591000,
+          "netIncome": 46064000,
+          "yoy": {
+            "revenue": -10.5,
+            "profit": -31.7,
+            "netIncome": -34.5,
+            "priorEnd": "2023-06-30"
+          }
+        }
+      ],
+      "consensus": {
+        "saleCy": null,
+        "saleNy": null,
+        "epsCy": null,
+        "epsNy": null
+      }
+    },
+    "NTAP": {
+      "ticker": "NTAP",
+      "headline": "AI 재플랫폼 수요로 올플래시 매출 45% 증가, 다만 제품 마진은 하락",
+      "nVerdict": "충족",
+      "drivers": [
+        {
+          "what": "올플래시 저장장치 — ONTAP 소프트웨어에 AI Data Engine·AFX 를 얹은 데이터 플랫폼으로, 고객이 AI 를 쓰려고 인프라를 갈아엎으면서 매출이 가속 중이다",
+          "kind": "product",
+          "stage": "이익 기여 중",
+          "since": "2026",
+          "basis": [
+            {
+              "id": "d1b1",
+              "statement": "회사는 고객이 AI 시대에 맞춰 인프라를 다시 짜면서 넷앱을 찾고 있고, 그 덕에 신규 고객·다년 계약·새 워크로드로 매출 성장이 가속됐다고 밝혔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "넷앱 2027 회계연도 2분기 실적 보도자료 (2026-12-01)",
+                  "publisher": "넷앱(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1002047/000119312526483686/ntap-ex99_1.htm",
+                  "date": "2026-12-01",
+                  "quote": "\"Q2 was another record-setting quarter for NetApp, with all-time highs for revenue, gross profit 1 , operating income 1 , and EPS 1 . Broad-based demand across industries and geographies drove accelerating revenue growth, highlighted by new customer wins, multi-year agreements, and expansion into new workloads,\" said George Kurian, Chief Executive Officer. \"As customers re-platform for the AI era, they are turning to NetApp to modernize their infrastructure and put their data to work for AI.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1b2",
+              "statement": "회사가 설명하는 플랫폼의 새 구성 요소는 ONTAP 위에 올린 AI Data Engine 과 AFX 다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "넷앱 2027 회계연도 1분기 실적 보도자료 (2026-09-02)",
+                  "publisher": "넷앱(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1002047/000100204726000003/ntap-ex99_1.htm",
+                  "date": "2026-09-02",
+                  "quote": "At the heart of that infrastructure is the NetApp data platform – the unified, enterprise-grade, intelligent foundation that connects, protects, and activates data across every cloud, workload, and environment. Built on the proven power of NetApp ONTAP, our leading data management software and OS, and enhanced by automation through the AI Data Engine and AFX, it delivers observability, resilience, and intelligence at scale.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "revenueImpact": [
+            {
+              "id": "d1r1",
+              "statement": "2027 회계연도 2분기 올플래시 저장장치 매출은 14.8억 달러로 1년 전보다 45% 늘어 분기 최대였다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "넷앱 2027 회계연도 2분기 실적 보도자료 (2026-12-01)",
+                  "publisher": "넷앱(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1002047/000119312526483686/ntap-ex99_1.htm",
+                  "date": "2026-12-01",
+                  "quote": "• Record all-flash array net revenues of $1.48 billion for the second quarter of fiscal year 2027, an increase of 45% year-over-year",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1r2",
+              "statement": "직전 분기인 2027 회계연도 1분기에도 올플래시 매출이 13억 달러로 1년 전보다 47% 늘어, 한 분기로 끝난 일이 아니다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "넷앱 2027 회계연도 1분기 실적 보도자료 (2026-09-02)",
+                  "publisher": "넷앱(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1002047/000100204726000003/ntap-ex99_1.htm",
+                  "date": "2026-09-02",
+                  "quote": "• Record all-flash array net revenue of $1.3 billion for the first quarter of fiscal year 2027, an increase of 47% year-over-year",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1r3",
+              "statement": "전사 매출은 2분기에 23억 달러로 1년 전보다 35% 늘었고, 청구액(빌링 — 그 기간에 실제로 청구서를 끊은 금액)은 22.9억 달러로 39% 늘어 매출보다 더 빨리 증가했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "넷앱 2027 회계연도 2분기 실적 보도자료 (2026-12-01)",
+                  "publisher": "넷앱(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1002047/000119312526483686/ntap-ex99_1.htm",
+                  "date": "2026-12-01",
+                  "quote": "Delivers record quarterly net revenues of $2.30 billion, an increase of 35% year-over-year; … • Record billings of $2.29 billion for the second quarter of fiscal year 2027, an increase of 39% year-over-year",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "profitImpact": [
+            {
+              "id": "d1p1",
+              "statement": "2분기 GAAP(회계 기준) 영업이익은 5.77억 달러, 일회성을 뺀 회사 기준 영업이익은 7.14억 달러로 둘 다 분기 최대였다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "넷앱 2027 회계연도 2분기 실적 보도자료 (2026-12-01)",
+                  "publisher": "넷앱(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1002047/000119312526483686/ntap-ex99_1.htm",
+                  "date": "2026-12-01",
+                  "quote": "• Record GAAP operating income of $577 million for the second quarter; record non-GAAP operating income of $714 million",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1p2",
+              "statement": "2분기 GAAP 영업이익률은 25.1%, 회사 기준 영업이익률은 31.0% 였고 주당순이익은 각각 2.27달러·2.84달러였다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "넷앱 2027 회계연도 2분기 실적 보도자료 (2026-12-01)",
+                  "publisher": "넷앱(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1002047/000119312526483686/ntap-ex99_1.htm",
+                  "date": "2026-12-01",
+                  "quote": "• Second quarter GAAP operating margin of 25.1%; non-GAAP operating margin of 31.0% … • Second quarter GAAP earnings per share of $2.27; record non-GAAP earnings per share of $2.84",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "expectedGrowth": [
+            {
+              "id": "d1e1",
+              "statement": "회사 가이던스(회사가 내놓은 전망)는 2027 회계연도 연간 매출 89.25억~91.75억 달러, 회사 기준 주당순이익 11.10~11.40달러다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "넷앱 2027 회계연도 2분기 실적 보도자료 (2026-12-01)",
+                  "publisher": "넷앱(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1002047/000119312526483686/ntap-ex99_1.htm",
+                  "date": "2026-12-01",
+                  "quote": "The Company provided the following financial guidance for the full fiscal year 2027: Net revenues are expected to be in the range of: $8.925 billion - $9.175 billion … Earnings per share is expected to be in the range of: $8.70 - $9.00 | | $11.10 - $11.40",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1e2",
+              "statement": "석 달 전 1분기 발표 때 제시한 연간 매출 전망 79.75억~82.25억 달러를 2분기 발표에서 89.25억~91.75억 달러로 올렸다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "넷앱 2027 회계연도 1분기 실적 보도자료 (2026-09-02)",
+                  "publisher": "넷앱(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1002047/000100204726000003/ntap-ex99_1.htm",
+                  "date": "2026-09-02",
+                  "quote": "The Company provided the following financial guidance for the full fiscal year 2027: Net revenues are expected to be in the range of: $7.975 billion - $8.225 billion",
+                  "verified": "ok",
+                  "httpStatus": 200
+                },
+                {
+                  "title": "넷앱 2027 회계연도 2분기 실적 보도자료 (2026-12-01)",
+                  "publisher": "넷앱(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1002047/000119312526483686/ntap-ex99_1.htm",
+                  "date": "2026-12-01",
+                  "quote": "The Company provided the following financial guidance for the full fiscal year 2027: Net revenues are expected to be in the range of: $8.925 billion - $9.175 billion",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1e3",
+              "statement": "회사가 제시한 다음 분기(3분기) 매출 전망은 22.50억~24.00억 달러, 회사 기준 주당순이익은 2.85~2.95달러다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "넷앱 2027 회계연도 2분기 실적 보도자료 (2026-12-01)",
+                  "publisher": "넷앱(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1002047/000119312526483686/ntap-ex99_1.htm",
+                  "date": "2026-12-01",
+                  "quote": "The Company provided the following financial guidance for the third quarter of fiscal year 2027: Net revenues are expected to be in the range of: $2.250 billion - $2.400 billion … Earnings per share is expected to be in the range of: $2.29 - $2.39 | | $2.85 - $2.95",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "counter": [
+            {
+              "id": "d1c1",
+              "statement": "제품 부문 매출총이익률이 52.7% 로 1년 전 59.5% 보다 낮아졌고, 하이브리드 클라우드 부문도 64.6% 로 71.4% 에서 떨어졌다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "넷앱 2027 회계연도 2분기 실적 보도자료 (2026-12-01)",
+                  "publisher": "넷앱(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1002047/000119312526483686/ntap-ex99_1.htm",
+                  "date": "2026-12-01",
+                  "quote": "Gross Margin by Segment | Q2 FY27 | Q2 FY26 | Product | 52.7 % | 59.5 % … Hybrid Cloud Segment Gross Margin | 64.6 % | 71.4 %",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1c2",
+              "statement": "회사 기준 연간 매출총이익률 전망을 1분기 때의 68.1~69.1% 에서 2분기 발표에서 66.7~67.7% 로 낮췄다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "넷앱 2027 회계연도 1분기 실적 보도자료 (2026-09-02)",
+                  "publisher": "넷앱(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1002047/000100204726000003/ntap-ex99_1.htm",
+                  "date": "2026-09-02",
+                  "quote": "Consolidated gross margins are expected to be in the range of: 67.1% - 68.1% | | 68.1% - 69.1%",
+                  "verified": "ok",
+                  "httpStatus": 200
+                },
+                {
+                  "title": "넷앱 2027 회계연도 2분기 실적 보도자료 (2026-12-01)",
+                  "publisher": "넷앱(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1002047/000119312526483686/ntap-ex99_1.htm",
+                  "date": "2026-12-01",
+                  "quote": "Consolidated gross margins are expected to be in the range of: 65.7% - 66.7% | | 66.7% - 67.7%",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d1c3",
+              "statement": "회사 스스로 공시에 부품 원가 관리와 공급망 차질, 고객의 기술 투자 축소를 실적이 전망과 달라질 수 있는 이유로 적어 두었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "넷앱 2027 회계연도 2분기 실적 보도자료 (2026-12-01)",
+                  "publisher": "넷앱(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1002047/000119312526483686/ntap-ex99_1.htm",
+                  "date": "2026-12-01",
+                  "quote": "the impact of supply chain disruptions on our business operations, financial performance and results of operations; changes and related uncertainty in U.S. government spending or policy, including due to prolonged federal government shutdowns; changes in overall technology spending by our customers; revenue seasonality; changes in laws or regulations, including those relating to privacy, data protection and information security; the timing of orders and their fulfillment; and our ability to manage our gross profit margins, including managing component costs.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "what": "NetApp Novus — GPU 를 대규모로 돌리는 AI 인프라 사업자를 겨냥해 내놓은 신제품으로, 하나의 저장 공간에서 초당 100테라바이트 넘는 읽기 성능을 목표로 설계했다",
+          "kind": "product",
+          "stage": "발표만",
+          "since": "2026-12",
+          "basis": [
+            {
+              "id": "d2b1",
+              "statement": "회사는 대규모 GPU 환경을 운영하는 AI 인프라 사업자용으로 NetApp Novus 를 발표했고, 하나의 네임스페이스에서 초당 100테라바이트가 넘는 순차 읽기 성능을 넘도록 설계했다고 밝혔다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "넷앱 2027 회계연도 2분기 실적 보도자료 (2026-12-01)",
+                  "publisher": "넷앱(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1002047/000119312526483686/ntap-ex99_1.htm",
+                  "date": "2026-12-01",
+                  "quote": "• NetApp announced NetApp Novus, designed for AI infrastructure providers operating large GPU environments and architected to exceed 100 TB/s of sequential read throughput in a single namespace for AI workloads.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d2b2",
+              "statement": "CEO 는 INSIGHT 에서 선보인 혁신, 그중 NetApp Novus 가 회사가 공략할 수 있는 시장 규모를 크게 넓힌다고 말했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "넷앱 2027 회계연도 2분기 실적 보도자료 (2026-12-01)",
+                  "publisher": "넷앱(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1002047/000119312526483686/ntap-ex99_1.htm",
+                  "date": "2026-12-01",
+                  "quote": "The innovations we introduced at INSIGHT, including NetApp Novus, significantly expand our addressable market. We are again materially raising our full-year outlook as we invest to capture the long runway of growth ahead.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "revenueImpact": [],
+          "profitImpact": [],
+          "expectedGrowth": [],
+          "counter": [
+            {
+              "id": "d2c1",
+              "statement": "회사는 신제품이 시장에 받아들여질지, 업계·기술 변화 속도를 따라갈 수 있을지를 전망이 빗나갈 수 있는 이유로 함께 적었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "넷앱 2027 회계연도 2분기 실적 보도자료 (2026-12-01)",
+                  "publisher": "넷앱(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1002047/000119312526483686/ntap-ex99_1.htm",
+                  "date": "2026-12-01",
+                  "quote": "Actual results may differ materially from these statements for a variety of reasons, including, without limitation, our ability to keep pace with the rapid industry, technological and market trends and changes in the markets in which we operate; our ability to execute our evolved cloud strategy and introduce and gain market acceptance for our products and services;",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "what": "대형 클라우드 안에 직접 들어간 퍼블릭 클라우드 서비스 — Azure·구글 클라우드에 이어 오라클 클라우드용 완전관리형 저장 서비스를 새로 추가했다",
+          "kind": "service",
+          "stage": "매출 발생 중",
+          "since": "2026",
+          "basis": [
+            {
+              "id": "d3b1",
+              "statement": "넷앱과 오라클은 오라클 클라우드 인프라에 넷앱 저장장치를 기본으로 제공하는 완전관리형 서비스를 새로 내놓는다고 발표했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "넷앱 2027 회계연도 2분기 실적 보도자료 (2026-12-01)",
+                  "publisher": "넷앱(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1002047/000119312526483686/ntap-ex99_1.htm",
+                  "date": "2026-12-01",
+                  "quote": "• NetApp and Oracle announced a new fully managed storage service that brings enterprise-grade NetApp storage natively to Oracle Cloud Infrastructure.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d3b2",
+              "statement": "회사는 세계 최대 클라우드들 안에 기본으로 들어가 있는 유일한 기업용 저장 플랫폼이라고 설명한다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "넷앱 2027 회계연도 2분기 실적 보도자료 (2026-12-01)",
+                  "publisher": "넷앱(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1002047/000119312526483686/ntap-ex99_1.htm",
+                  "date": "2026-12-01",
+                  "quote": "As the only enterprise storage platform natively embedded in the world’s largest clouds, it gives organizations the freedom to run any workload anywhere with consistent performance, governance, and protection.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "revenueImpact": [
+            {
+              "id": "d3r1",
+              "statement": "2027 회계연도 2분기 퍼블릭 클라우드 매출은 2.04억 달러로 1년 전보다 19% 늘었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "넷앱 2027 회계연도 2분기 실적 보도자료 (2026-12-01)",
+                  "publisher": "넷앱(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1002047/000119312526483686/ntap-ex99_1.htm",
+                  "date": "2026-12-01",
+                  "quote": "• Public Cloud net revenue of $204 million for the second quarter of fiscal year 2027, an increase of 19% year-over-year",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "d3r2",
+              "statement": "직전 분기인 1분기 퍼블릭 클라우드 매출은 2.06억 달러로 1년 전보다 28% 늘어 증가율이 더 높았다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "넷앱 2027 회계연도 1분기 실적 보도자료 (2026-09-02)",
+                  "publisher": "넷앱(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1002047/000100204726000003/ntap-ex99_1.htm",
+                  "date": "2026-09-02",
+                  "quote": "• Record Public Cloud net revenue of $206 million for the first quarter of fiscal year 2027, an increase of 28% year-over-year",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "profitImpact": [
+            {
+              "id": "d3p1",
+              "statement": "퍼블릭 클라우드 부문 매출총이익률은 86.3% 로 1년 전 83.0% 보다 올라, 64.6% 인 하이브리드 클라우드 부문보다 훨씬 높다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "넷앱 2027 회계연도 2분기 실적 보도자료 (2026-12-01)",
+                  "publisher": "넷앱(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1002047/000119312526483686/ntap-ex99_1.htm",
+                  "date": "2026-12-01",
+                  "quote": "Public Cloud Segment Gross Margin | 86.3 % | 83.0 % … Hybrid Cloud Segment Gross Margin | 64.6 % | 71.4 %",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "expectedGrowth": [],
+          "counter": [
+            {
+              "id": "d3c1",
+              "statement": "퍼블릭 클라우드 매출은 1분기 2.06억 달러에서 2분기 2.04억 달러로 줄었고 증가율도 28% 에서 19% 로 낮아졌다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "넷앱 2027 회계연도 1분기 실적 보도자료 (2026-09-02)",
+                  "publisher": "넷앱(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1002047/000100204726000003/ntap-ex99_1.htm",
+                  "date": "2026-09-02",
+                  "quote": "• Record Public Cloud net revenue of $206 million for the first quarter of fiscal year 2027, an increase of 28% year-over-year",
+                  "verified": "ok",
+                  "httpStatus": 200
+                },
+                {
+                  "title": "넷앱 2027 회계연도 2분기 실적 보도자료 (2026-12-01)",
+                  "publisher": "넷앱(SEC 공시)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1002047/000119312526483686/ntap-ex99_1.htm",
+                  "date": "2026-12-01",
+                  "quote": "• Public Cloud net revenue of $204 million for the second quarter of fiscal year 2027, an increase of 19% year-over-year",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "growthLink": "코드 33 으로 보면 최근 3분기 매출 증가율은 계단식으로 높아졌지만 순이익 증가율과 순이익률은 한 줄로 오르지 않았다. 매출 가속의 원인은 회사가 직접 밝혔다 — 고객이 AI 를 쓰려고 인프라를 다시 짜면서 신규 고객·다년 계약·새 워크로드가 붙었고, 그 결과가 올플래시 매출 14.8억 달러, 1년 전보다 45% 증가다. 반대로 이익률이 같이 오르지 못한 이유도 같은 자료에 있다. 제품 부문 매출총이익률이 52.7% 로 1년 전 59.5% 에서 내려가, 매출이 35% 늘어나는 동안 이익은 그만큼 따라붙지 못했다.",
+      "quality": {
+        "newProduct": [
+          {
+            "id": "q1",
+            "statement": "GPU 를 대규모로 운영하는 AI 인프라 사업자를 겨냥한 신제품 NetApp Novus 를 발표했다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "넷앱 2027 회계연도 2분기 실적 보도자료 (2026-12-01)",
+                "publisher": "넷앱(SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1002047/000119312526483686/ntap-ex99_1.htm",
+                "date": "2026-12-01",
+                "quote": "• NetApp announced NetApp Novus, designed for AI infrastructure providers operating large GPU environments and architected to exceed 100 TB/s of sequential read throughput in a single namespace for AI workloads.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "q2",
+            "statement": "기존 AI Data Engine 의 기능을 넷앱 장비뿐 아니라 타사 저장장치까지 훑어 데이터 위치를 찾아내는 데까지 넓혔다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "넷앱 2027 회계연도 2분기 실적 보도자료 (2026-12-01)",
+                "publisher": "넷앱(SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1002047/000119312526483686/ntap-ex99_1.htm",
+                "date": "2026-12-01",
+                "quote": "• NetApp expanded the capabilities of the NetApp AI Data Engine to include metadata discovery across the full enterprise data estate, including NetApp ONTAP TM Software, StorageGRID TM object storage and non-NetApp storage.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "marketShare": [
+          {
+            "id": "q3",
+            "statement": "회사는 여러 산업·지역에 걸친 수요가 매출 성장을 가속시켰고 그 안에 신규 고객 확보가 있었다고 밝혔다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "넷앱 2027 회계연도 2분기 실적 보도자료 (2026-12-01)",
+                "publisher": "넷앱(SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1002047/000119312526483686/ntap-ex99_1.htm",
+                "date": "2026-12-01",
+                "quote": "Broad-based demand across industries and geographies drove accelerating revenue growth, highlighted by new customer wins, multi-year agreements, and expansion into new workloads,",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "q4",
+            "statement": "가트너의 2026년 기업용 저장 플랫폼 매직 쿼드런트에서 리더로 선정됐고, 하이브리드 클라우드 저장과 하이브리드 플랫폼 서비스 용도에서 가장 높은 점수를 받았다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "넷앱 2027 회계연도 2분기 실적 보도자료 (2026-12-01)",
+                "publisher": "넷앱(SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1002047/000119312526483686/ntap-ex99_1.htm",
+                "date": "2026-12-01",
+                "quote": "• NetApp Named a Leader in the 2026 Gartner® Magic Quadrant for Enterprise Storage Platforms 2 receiving its highest Use Case scores for Hybrid Cloud Storage and Hybrid Platform Services.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "marketStructure": [
+          {
+            "id": "q5",
+            "statement": "회사는 세계 최대 클라우드들 안에 기본 탑재된 유일한 기업용 저장 플랫폼이라고 주장한다 — 사실이면 경쟁사가 쉽게 따라오기 어려운 자리다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "넷앱 2027 회계연도 2분기 실적 보도자료 (2026-12-01)",
+                "publisher": "넷앱(SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1002047/000119312526483686/ntap-ex99_1.htm",
+                "date": "2026-12-01",
+                "quote": "As the only enterprise storage platform natively embedded in the world’s largest clouds, it gives organizations the freedom to run any workload anywhere with consistent performance, governance, and protection.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "salesMargin": [
+          {
+            "id": "q6",
+            "statement": "플래시와 하드디스크를 한 서비스 안에 섞어 파는 Keystone Standard Hybrid 를 내놔, 구독형으로 팔 수 있는 가격대를 넓혔다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "넷앱 2027 회계연도 2분기 실적 보도자료 (2026-12-01)",
+                "publisher": "넷앱(SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1002047/000119312526483686/ntap-ex99_1.htm",
+                "date": "2026-12-01",
+                "quote": "• NetApp announced NetApp Keystone Standard Hybrid, combining flash and HDD media within the Keystone Storage-as-a-Service model.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "q7",
+            "statement": "파트너 생태계를 맡을 임원으로 Alvaro Celis 를 새로 선임해 파트너 보상 제도를 손보고 성장을 끌게 했다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "넷앱 2027 회계연도 1분기 실적 보도자료 (2026-09-02)",
+                "publisher": "넷앱(SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1002047/000100204726000003/ntap-ex99_1.htm",
+                "date": "2026-09-02",
+                "quote": "• NetApp appointed Alvaro Celis as Chief Partner and Ecosystem Officer to lead partner ecosystems, modernize incentive programs, improve partner satisfaction, and drive growth.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ],
+        "costProductivity": [
+          {
+            "id": "q8",
+            "statement": "데이터가 만들어지고 저장되는 곳에서 바로 연산하게 해 인프라 효율을 높이겠다며 DataPelago 를 인수했다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "넷앱 2027 회계연도 1분기 실적 보도자료 (2026-09-02)",
+                "publisher": "넷앱(SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1002047/000100204726000003/ntap-ex99_1.htm",
+                "date": "2026-09-02",
+                "quote": "• NetApp announced its acquisition of DataPelago, Inc., to further enable computing where data is created and stored, accelerating demanding workloads while improving infrastructure efficiency at scale.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "q9",
+            "statement": "운영 자동화와 장비 일괄 관리, 대화형 관리 기능을 넣은 NetApp Console 로 관리 인력을 줄이려 하고 있다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "넷앱 2027 회계연도 2분기 실적 보도자료 (2026-12-01)",
+                "publisher": "넷앱(SEC 공시)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1002047/000119312526483686/ntap-ex99_1.htm",
+                "date": "2026-12-01",
+                "quote": "• NetApp introduced enhancements to NetApp Console with Autonomous Operations, Fleet Management, and AIChatOps Interface to deliver outcomes at scale through one secure, autonomous operations control plane.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          }
+        ]
+      },
+      "narrative": "새로운 것은 하나로 모인다 — 고객이 AI 를 쓰려고 저장 인프라를 통째로 갈아엎고 있고, 넷앱은 ONTAP 위에 AI Data Engine 과 AFX 를 얹은 데이터 플랫폼으로 그 물량을 받고 있다. 매출로는 분명하게 보인다. 2027 회계연도 2분기 올플래시 저장장치 매출이 14.8억 달러로 1년 전보다 45% 늘며 분기 최대였고, 직전 1분기에도 13억 달러로 47% 늘어 한 분기짜리 일이 아니다. 전사 매출은 23억 달러로 35% 증가했고, 그 기간에 실제로 끊은 청구서 금액은 22.9억 달러로 39% 늘어 매출보다 더 빨리 증가했다. 이익도 따라왔다 — GAAP 영업이익 5.77억 달러, 영업이익률 25.1% 로 둘 다 분기 최대다. 다만 질에는 금이 있다. 제품 부문 매출총이익률이 52.7% 로 1년 전 59.5% 에서 내려갔고 하이브리드 클라우드 부문도 64.6% 로 71.4% 에서 떨어져, 매출이 35% 느는 동안 이익률은 뒷걸음쳤다. 회사 전망은 공격적이다. 1분기 때 79.75억~82.25억 달러였던 연간 매출 가이던스를 89.25억~91.75억 달러로 올렸지만, 같은 발표에서 연간 매출총이익률 전망은 68.1~69.1% 에서 66.7~67.7% 로 내렸다. 2분기에 발표한 NetApp Novus 는 GPU 를 대규모로 돌리는 AI 인프라 사업자용으로, 아직 매출 근거가 없는 '발표만' 단계다. 이 그림을 꺾을 수 있는 것은 부품 원가다 — 회사 스스로 매출총이익률 관리와 부품 원가를 실적이 전망과 달라질 수 있는 이유로 적어 두었다.",
+      "watch": [
+        "제품 부문 매출총이익률이 52.7% 에서 더 떨어지는지, 멈추는지 — 플래시 원가 부담이 일시적이었는지를 가르는 숫자다",
+        "올플래시 매출 증가율이 45% 수준을 유지하는지 — 20%대로 내려오면 AI 재플랫폼 수요의 초반 효과가 끝난 것이다",
+        "퍼블릭 클라우드 매출이 2.04억 달러에서 다시 늘어나는지 — 오라클 클라우드 신규 서비스가 숫자로 나타나야 한다",
+        "NetApp Novus 가 매출·수주 숫자나 고객 이름과 함께 언급되는지 — 안 나오면 계속 '발표만' 단계다"
+      ],
+      "sourceGap": "10-Q 경영진 설명(MD&A)은 목차 한 줄만 들어와 매출 증가 원인에 대한 회사의 직접 설명(\"primarily driven by …\")을 읽지 못했고, 실적 발표 콜 원고와 국내 증권사 리포트는 없었다.",
+      "factcheck": {
+        "verdict": "pass",
+        "removed": [],
+        "reasons": []
+      },
+      "status": "done",
+      "v": 2,
+      "researchedOn": "2027-01-01",
+      "asOf": "2026-12-01",
+      "why": "신규",
+      "docs": [
+        {
+          "label": "실적 보도자료 (2026-12-01)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1002047/000119312526483686/ntap-ex99_1.htm",
+          "filingDate": "2026-12-01"
+        },
+        {
+          "label": "실적 보도자료 (2026-09-02)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1002047/000100204726000003/ntap-ex99_1.htm",
+          "filingDate": "2026-09-02"
+        },
+        {
+          "label": "10-Q 경영진 설명 (2026-12-01)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1002047/000119312526483827/ntap-20261030.htm",
+          "filingDate": "2026-12-01"
+        }
+      ],
+      "code33": {
+        "rows": [
+          {
+            "periodEnd": "2026-10-30",
+            "revenueYoy": 34.9,
+            "netIncomeYoy": 48.5,
+            "netMargin": 19.7
+          },
+          {
+            "periodEnd": "2026-07-31",
+            "revenueYoy": 29.9,
+            "netIncomeYoy": 60.9,
+            "netMargin": 18.5
+          },
+          {
+            "periodEnd": "2026-04-24",
+            "revenueYoy": 12.5,
+            "netIncomeYoy": 18.8,
+            "netMargin": 20.7
+          }
+        ],
+        "rising": {
+          "revenue": true,
+          "netIncome": false,
+          "netMargin": false
+        },
+        "all": false
+      },
+      "quarters": [
+        {
+          "periodEnd": "2026-10-30",
+          "revenue": 2300000000,
+          "netIncome": 453000000,
+          "yoy": {
+            "revenue": 34.9,
+            "profit": 44.6,
+            "netIncome": 48.5,
+            "priorEnd": "2025-10-24"
+          }
+        },
+        {
+          "periodEnd": "2026-07-31",
+          "revenue": 2025000000,
+          "netIncome": 375000000,
+          "yoy": {
+            "revenue": 29.9,
+            "profit": 56.6,
+            "netIncome": 60.9,
+            "priorEnd": "2025-07-25"
+          }
+        },
+        {
+          "periodEnd": "2026-04-24",
+          "revenue": 1948000000,
+          "netIncome": 404000000,
+          "yoy": {
+            "revenue": 12.5,
+            "profit": 52.9,
+            "netIncome": 18.8,
+            "priorEnd": "2025-04-25"
+          }
+        },
+        {
+          "periodEnd": "2026-01-23",
+          "revenue": 1713000000,
+          "netIncome": 334000000,
+          "yoy": {
+            "revenue": 4.4,
+            "profit": 19.9,
+            "netIncome": 11.7,
+            "priorEnd": "2025-01-24"
+          }
+        }
+      ],
+      "consensus": {
+        "saleCy": 31.07,
+        "saleNy": 9.29,
+        "epsCy": 38.89,
+        "epsNy": 11.79
+      }
     }
   },
-  "updated": "2026-12-31"
+  "updated": "2027-01-01"
 }

@@ -2,6 +2,12 @@
  "ticker": "RBRK",
  "news": [
   {
+   "title": "Why Rubrik Stock Crushed the Market on Wednesday",
+   "url": "https://www.nasdaq.com/articles/why-rubrik-stock-crushed-market-wednesday",
+   "date": "2026-12-31",
+   "publisher": "The Motley Fool"
+  },
+  {
    "title": "RBRK Crosses Above Average Analyst Target",
    "url": "https://www.nasdaq.com/articles/rbrk-crosses-above-average-analyst-target",
    "date": "2026-12-21",
@@ -38,36 +44,24 @@
    "publisher": "MarketBeat"
   },
   {
-   "title": "Rubrik (RBRK) Q3 2027 Earnings Call Transcript",
-   "url": "https://www.nasdaq.com/articles/rubrik-rbrk-q3-2027-earnings-call-transcript",
-   "date": "2026-12-01",
-   "publisher": "The Motley Fool"
-  },
-  {
-   "title": "Rubrik Q3 Earnings Call Highlights Higher Outlook and AI Demand",
-   "url": "https://www.nasdaq.com/articles/rubrik-q3-earnings-call-highlights-higher-outlook-and-ai-demand",
-   "date": "2026-12-01",
-   "publisher": "Zacks"
-  },
-  {
-   "title": "3 Cybersecurity Stocks To Watch After AI Attacks Exposed Critical Infrastructure Risks",
-   "url": "https://finance.yahoo.com/technology/ai/articles/3-cybersecurity-stocks-watch-ai-141033929.html",
-   "date": "2026-12-30",
-   "publisher": "Simply Wall St.",
-   "via": "Yahoo"
-  },
-  {
-   "title": "Why Wedbush Has Named Palo Alto as a Top Pick for 2027",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/why-wedbush-named-palo-alto-170754802.html",
-   "date": "2026-12-21",
-   "publisher": "Barchart",
-   "via": "Yahoo"
-  },
-  {
-   "title": "What Would Slower Growth Do To Rubrik Stock?",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/slower-growth-rubrik-stock-170005685.html",
-   "date": "2026-12-21",
+   "title": "Can AvePoint Stock Keep Surging Before Margins Catch Up?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/avepoint-stock-keep-surging-margins-132019818.html",
+   "date": "2026-12-31",
    "publisher": "Trefis",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Why Are Investors Rushing Into Rubrik (RBRK) Ahead of 2027?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/why-investors-rushing-rubrik-rbrk-035124856.html",
+   "date": "2026-12-31",
+   "publisher": "Insider Monkey",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Why Rubrik Stock Crushed the Market on Wednesday",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/why-rubrik-stock-crushed-market-003705415.html",
+   "date": "2026-12-31",
+   "publisher": "Motley Fool",
    "via": "Yahoo"
   }
  ],

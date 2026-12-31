@@ -1,90 +1,75 @@
 {
  "ticker": "LSCC",
- "date": "2026-12-31",
- "session": "2026-12-30",
- "source": "watch",
+ "date": "2027-01-01",
+ "session": "2026-12-31",
+ "source": "list",
  "plan": {
   "ticker": "LSCC",
   "name": "래티스 세미컨덕터",
   "sector": "Technology",
   "industry": "Semiconductors",
-  "grade": "B",
+  "price": 175.83999633789062,
+  "grade": "A",
   "state": "pre",
-  "asOf": "2026-12-30",
-  "price": 179.83,
   "pivot": 190.79,
-  "pivotDate": "2026-12-21",
-  "stop": 178.97,
-  "riskPerSharePct": 6.2,
-  "weightPct": 8.1,
-  "weightCapped": false,
-  "distToPivotPct": -5.74,
-  "distToPivotAdr": -0.87,
-  "extensionAdr": -0.22,
-  "chase": false,
-  "adrPct": 6.57,
-  "ma10": 182.43,
-  "dollarVol20M": 877.2,
-  "liquid": true,
-  "reasons": [
-   "선행 상승 +112%",
-   "✗ 베이스 1.8주",
-   "깊이 14.4%",
-   "저점 상승 1회",
-   "진폭 0.86배 · 10일 종가폭 1.7 ADR",
-   "10일선 -0.2 ADR · 20일선 +1.5 ADR",
-   "20일선 기울기 +12.91%"
-  ],
-  "fails": [
-   "baseLen"
-  ],
+  "stop": 179.39,
+  "distToPivotPct": -7.84,
+  "distToPivotAdr": -1.21,
+  "riskPerSharePct": 5.98,
+  "adrPct": 6.48,
+  "extensionAdr": -0.62,
+  "breakDate": null,
   "metrics": {
-   "baseBars": 9,
-   "baseWeeks": 1.8,
+   "baseBars": 10,
+   "baseWeeks": 2,
    "depthPct": 14.4,
    "priorMovePct": 112,
    "higherLows": 1,
-   "contraction": 0.86,
-   "closeRange10Adr": 1.7,
-   "surf10": -0.22,
-   "surf20": 1.47,
-   "slope20": 12.91,
+   "contraction": 0.81,
+   "closeRange10Adr": 1.2,
+   "surf10": -0.62,
+   "surf20": 0.94,
+   "slope20": 11.54,
    "baseLow": 163.3,
    "lastSwingLow": 163.3
   },
-  "catalyst": null,
-  "earnings": null,
-  "blocked": null,
-  "shadowBook": null,
-  "watch": true,
-  "score": 54.3
+  "reasons": [
+   "선행 상승 +112%",
+   "베이스 2주",
+   "깊이 14.4%",
+   "저점 상승 1회",
+   "진폭 0.81배 · 10일 종가폭 1.2 ADR",
+   "10일선 -0.6 ADR · 20일선 +0.9 ADR",
+   "20일선 기울기 +11.54%"
+  ],
+  "earnings": null
  },
  "site": {
   "rs": {
    "m1": {
-    "v": 0.4751386128211244,
+    "v": 0.44613525392525216,
     "pct": 99.50405770964834
    },
    "m3": {
-    "v": 0.46656680735901895,
-    "pct": 97.52028854824167
+    "v": 0.4340031556659929,
+    "pct": 96.61857529305681
    },
    "m6": {
-    "v": 0.3828729820612293,
-    "pct": 90.75743913435528
+    "v": 0.41151763387306434,
+    "pct": 93.37240757439135
    }
   },
-  "ret1m": 47.63,
-  "ret3m": 35.36,
-  "ret6m": 30.84,
+  "ret1m": 44.23,
+  "ret3m": 30.77,
+  "ret6m": 34.5,
   "marketCap": "25.62B",
-  "volx": 0.99,
-  "volSurgeWk": 1.29,
-  "high52": 94.26,
+  "volx": 0.75,
+  "volSurgeWk": 0.97,
+  "high52": 92.16,
   "newHigh52": false,
-  "adr": 6.57,
-  "div50": 39.62,
-  "div200": 43.95,
+  "adr": 6.48,
+  "div50": 35.09,
+  "div200": 40.28,
   "targetStatus": false,
   "saleCy": 90.76,
   "saleNy": 61.62,
@@ -125,14 +110,14 @@
    "m6": null
   },
   "top2Streak": {
-   "m1": 14,
+   "m1": 15,
    "m3": 0,
    "m6": 0
   }
  },
  "eye": null,
  "detail": {
-  "fetchedAt": "2026-12-31",
+  "fetchedAt": "2027-01-01",
   "nameKo": "래티스 세미컨덕터",
   "nameEn": "LATTICE SEMICONDUCTOR",
   "financials": {
@@ -308,20 +293,20 @@
  ],
  "kis": {
   "ticker": "LSCC",
-  "fetchedAt": "2026-12-31",
+  "fetchedAt": "2027-01-01",
   "source": "한국투자증권 Open API",
-  "per": 569.9,
-  "pbr": 18.09,
+  "per": 554.52,
+  "pbr": 17.61,
   "eps": 0.32,
   "bps": 9.97,
   "shares": 142226000,
-  "marketCapM": 25662,
+  "marketCapM": 24969,
   "high52": 190.79,
   "high52Date": "2026-12-21",
   "low52": 73.43,
   "low52Date": "2025-12-31",
-  "last": 180.43,
-  "prevClose": 180.67,
+  "last": 175.56,
+  "prevClose": 179.83,
   "nameKo": "래티스 세미컨덕터",
   "nameEn": "LATTICE SEMICONDUCTOR",
   "listedOn": null,
@@ -331,7 +316,7 @@
  "estimates": {
   "ticker": "LSCC",
   "url": "https://finance.yahoo.com/quote/LSCC/analysis/",
-  "fetchedAt": "2026-12-31",
+  "fetchedAt": "2027-01-01",
   "source": "Yahoo Finance",
   "periods": [
    {
@@ -595,29 +580,19 @@
   }
  },
  "chart": {
-  "lastBar": "2026-12-30",
+  "lastBar": "2026-12-31",
   "numbers": {
-   "price": 179.83,
-   "ma20": 162.46,
-   "ma50": 128.8,
-   "ma150": 128.7,
-   "distMA50": 39.62,
+   "price": 175.84,
+   "ma20": 165.15,
+   "ma50": 130.17,
+   "ma150": 128.89,
+   "distMA50": 35.09,
    "periodHigh": 190.79,
-   "pullbackFromHigh": -5.74,
-   "volRatio20": 0.89,
-   "dryUpRatio": 0.72
+   "pullbackFromHigh": -7.84,
+   "volRatio20": 0.69,
+   "dryUpRatio": 0.66
   },
   "last10": [
-   {
-    "d": "2026-12-16",
-    "o": 164.44,
-    "h": 173.06,
-    "l": 163.3,
-    "c": 170.5,
-    "v": 6828600,
-    "clsPos": 74,
-    "gapPct": 4.61
-   },
    {
     "d": "2026-12-17",
     "o": 175.83,
@@ -704,9 +679,19 @@
     "h": 186.49,
     "l": 178.92,
     "c": 179.83,
-    "v": 4847882,
+    "v": 4849300,
     "clsPos": 12,
     "gapPct": 1.19
+   },
+   {
+    "d": "2026-12-31",
+    "o": 177.62,
+    "h": 178.05,
+    "l": 171.13,
+    "c": 175.84,
+    "v": 3806753,
+    "clsPos": 68,
+    "gapPct": -1.23
    }
   ],
   "png3m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/LSCC-3m.png",
@@ -714,7 +699,7 @@
  },
  "market": {
   "verdict": "green",
-  "ko": "🟢 10일선이 20일선을 넘은 지 3일째, 둘 다 오르는 중 — 새로 사기 가장 좋은 구간",
+  "ko": "🟢 10일선이 20일선을 넘은 지 4일째, 둘 다 오르는 중 — 새로 사기 가장 좋은 구간",
   "finraKo": "🟢 빚내서 산 주식(마진부채)이 1년 전보다 +12.1% — 정상 범위",
   "finraLevel": "normal"
  },

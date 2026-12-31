@@ -1,0 +1,187 @@
+{
+ "ticker": "TRGP",
+ "news": [
+  {
+   "title": "Why Targa Resources, Inc. (TRGP) is a Top Growth Stock for the Long-Term",
+   "url": "https://www.nasdaq.com/articles/why-targa-resources-inc-trgp-top-growth-stock-long-term",
+   "date": "2026-12-04",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Why Targa Resources, Inc. (TRGP) is a Top Momentum Stock for the Long-Term",
+   "url": "https://www.nasdaq.com/articles/why-targa-resources-inc-trgp-top-momentum-stock-long-term",
+   "date": "2026-12-02",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "What Targa Resources (TRGP) Said on Its Q3 Earnings Call",
+   "url": "https://www.nasdaq.com/articles/what-targa-resources-trgp-said-its-q3-earnings-call",
+   "date": "2026-11-08",
+   "publisher": "MarketBeat"
+  },
+  {
+   "title": "Targa Resources (TRGP) Reports Q3 Earnings: What Key Metrics Have to Say",
+   "url": "https://www.nasdaq.com/articles/targa-resources-trgp-reports-q3-earnings-what-key-metrics-have-say",
+   "date": "2026-11-05",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Is Targa Resources (TRGP) Fully Priced After The Kinetik Deal?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/targa-resources-trgp-fully-priced-070547983.html",
+   "date": "2026-12-29",
+   "publisher": "Simply Wall St.",
+   "via": "Yahoo"
+  },
+  {
+   "title": "100 Shares of Targa Resources (TRGP) Paid $10 a Quarter. Now They Pay $125",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/100-shares-targa-resources-trgp-001543080.html",
+   "date": "2026-12-23",
+   "publisher": "Insider Monkey",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Targa Resources Raises Revolving Credit Agreement Commitments to $4 Billion; Signs New $7 Billion Term Loan Facility",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/targa-resources-raises-revolving-credit-122144359.html",
+   "date": "2026-12-21",
+   "publisher": "MT Newswires",
+   "via": "Yahoo"
+  }
+ ],
+ "filings": [
+  {
+   "form": "8-K",
+   "filingDate": "2026-12-21",
+   "reportDate": "2026-12-17",
+   "items": [
+    "1.01",
+    "2.03",
+    "9.01"
+   ],
+   "itemsKo": [
+    "중요 계약 체결",
+    "2.03",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1389170/000119312526503758/d160598d8k.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-11-30",
+   "reportDate": "2026-11-29",
+   "items": [
+    "1.01",
+    "7.01",
+    "8.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "중요 계약 체결",
+    "Reg FD 공시",
+    "기타 중요사건",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1389170/000119312526481017/d77030d8k.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-11-05",
+   "reportDate": "2026-11-05",
+   "items": [
+    "2.02",
+    "7.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "Reg FD 공시",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1389170/000119312526448401/trgp-20261105.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-08-25",
+   "reportDate": "2026-08-19",
+   "items": [
+    "5.02"
+   ],
+   "itemsKo": [
+    "임원 변동"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1389170/000119312526364099/d135085d8k.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-08-06",
+   "reportDate": "2026-08-06",
+   "items": [
+    "2.02",
+    "7.01",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "Reg FD 공시",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1389170/000119312526336525/trgp-20260806.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-07-17",
+   "reportDate": "2026-07-16",
+   "items": [
+    "5.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "임원 변동",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1389170/000119312526306591/d125510d8k.htm",
+   "description": "8-K"
+  }
+ ],
+ "financials": null,
+ "krReports": null,
+ "site": {
+  "targetStatus": false,
+  "saleCy": 14.33,
+  "saleNy": 26.27,
+  "epsCy": 30.96,
+  "epsNy": 1.26,
+  "cyTrend": 0.77,
+  "nyTrend": -1.55,
+  "newHigh52": false,
+  "bbCenterBrk5d": false,
+  "fs": {
+   "sale": [
+    4.23,
+    -10.23,
+    -7.94
+   ],
+   "ni": [
+    21.68,
+    139.99,
+    73.51
+   ],
+   "opm": [
+    27.8,
+    20.68,
+    22.62
+   ],
+   "updated": "2026-09-08 10:27:09"
+  }
+ }
+}

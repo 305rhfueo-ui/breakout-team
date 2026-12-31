@@ -1,0 +1,176 @@
+{
+ "ticker": "COP",
+ "news": [
+  {
+   "title": "ConocoPhillips (COP) Gains As Market Dips: What You Should Know",
+   "url": "https://www.nasdaq.com/articles/conocophillips-cop-gains-market-dips-what-you-should-know",
+   "date": "2026-12-29",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Why ConocoPhillips (COP) is a Top Growth Stock for the Long-Term",
+   "url": "https://www.nasdaq.com/articles/why-conocophillips-cop-top-growth-stock-long-term",
+   "date": "2026-12-29",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "DVN vs. COP: Which Oil Stock Has More Potential for Long-Term Growth?",
+   "url": "https://www.nasdaq.com/articles/dvn-vs-cop-which-oil-stock-has-more-potential-long-term-growth",
+   "date": "2026-12-28",
+   "publisher": "Zacks"
+  },
+  {
+   "title": "Market Chatter: BP, ConocoPhillips to Rejoin Western US Oil Lobbying Group",
+   "url": "https://finance.yahoo.com/energy/articles/market-chatter-bp-conocophillips-rejoin-155923893.html",
+   "date": "2026-12-31",
+   "publisher": "MT Newswires",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Conocophillips Insider Sold Shares Worth $3,222,549, According to a Recent SEC Filing",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/conocophillips-insider-sold-shares-worth-090540635.html",
+   "date": "2026-12-31",
+   "publisher": "MT Newswires",
+   "via": "Yahoo"
+  },
+  {
+   "title": "ConocoPhillips (COP) Stock Looks Cheap As Its 116% Five Year Run Continues",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/conocophillips-cop-stock-looks-cheap-151044218.html",
+   "date": "2026-12-30",
+   "publisher": "Simply Wall St.",
+   "via": "Yahoo"
+  },
+  {
+   "title": "Crude Oil Prices Today: What’s Driving WTI and What Investors Should Watch Next",
+   "url": "https://finance.yahoo.com/markets/commodities/articles/crude-oil-prices-today-driving-145459878.html",
+   "date": "2026-12-30",
+   "publisher": "24/7 Wall St.",
+   "via": "Yahoo"
+  }
+ ],
+ "filings": [
+  {
+   "form": "8-K",
+   "filingDate": "2026-11-05",
+   "reportDate": "2026-11-05",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1163165/000116316526000043/cop-20261105.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-08-11",
+   "reportDate": "2026-08-06",
+   "items": [
+    "5.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "임원 변동",
+    "재무제표·첨부"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1163165/000110465926094062/tm2622739d1_8k.htm",
+   "description": "FORM 8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-08-06",
+   "reportDate": "2026-08-06",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1163165/000116316526000030/cop-20260806.htm",
+   "description": "8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-06-23",
+   "reportDate": "2026-06-23",
+   "items": [
+    "5.02"
+   ],
+   "itemsKo": [
+    "임원 변동"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1163165/000110465926076836/tm2618585d1_8k.htm",
+   "description": "FORM 8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-05-14",
+   "reportDate": "2026-05-12",
+   "items": [
+    "5.07"
+   ],
+   "itemsKo": [
+    "주주총회 표결"
+   ],
+   "isEarnings": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1163165/000110465926061130/tm2614551d1_8k.htm",
+   "description": "FORM 8-K"
+  },
+  {
+   "form": "8-K",
+   "filingDate": "2026-04-30",
+   "reportDate": "2026-04-30",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "itemsKo": [
+    "실적 발표",
+    "재무제표·첨부"
+   ],
+   "isEarnings": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1163165/000116316526000016/cop-20260430.htm",
+   "description": "8-K"
+  }
+ ],
+ "financials": null,
+ "krReports": null,
+ "site": {
+  "targetStatus": false,
+  "saleCy": 22.93,
+  "saleNy": -7.47,
+  "epsCy": 93.48,
+  "epsNy": -7.1,
+  "cyTrend": -0.35,
+  "nyTrend": -3.71,
+  "newHigh52": false,
+  "bbCenterBrk5d": false,
+  "fs": {
+   "sale": [
+    32.44,
+    -6.12,
+    -3.75
+   ],
+   "ni": [
+    99.49,
+    -23.35,
+    -37.58
+   ],
+   "opm": [
+    32.47,
+    22.79,
+    17.8
+   ],
+   "updated": "2026-09-07 07:14:15"
+  }
+ }
+}

@@ -60,7 +60,7 @@ window.TEAM4_DATA = {
             "sources": []
           }
         ],
-        "company": "Natural Resource Partners는 미국 내 석탄·광물 토지의 소유권을 갖고, 광산 운영사가 내는 사용료(로열티)로 돈을 버는 회사입니다. 석탄 가격과 생산량에 따라 수입이 달라집니다.",
+        "company": "NRP는 미국 석탄·소다회 등 광물 자원의 소유권을 갖고 사용료를 받아 돈을 버는 회사입니다. 직접 채굴하지 않고 임대 수수료가 수익이라 영업이익률이 높습니다.",
         "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다.",
         "confidence": "low",
         "factcheck": {
@@ -70,8 +70,8 @@ window.TEAM4_DATA = {
         },
         "categoryName": "암묵적(뉴스 없는 이상거래량)",
         "isHighlight": false,
-        "researchedOn": "2026-12-31",
-        "carried": true
+        "researchedOn": "2027-01-01",
+        "carried": false
       },
       "yahooNews": [
         {
@@ -124,9 +124,29 @@ window.TEAM4_DATA = {
         "updated": "2026-09-08 06:47:45"
       },
       "catalyst": {
-        "status": "pending",
-        "category": null,
-        "note": "LLM 촉매 분류 대기"
+        "status": "done",
+        "ticker": "OMC",
+        "category": 6,
+        "claims": [
+          {
+            "id": "c1",
+            "statement": "근거 없음",
+            "evidence_level": "no_source",
+            "sources": []
+          }
+        ],
+        "company": "Omnicom은 광고·마케팅 대행사 그룹으로, 기업 광고를 기획하고 매체를 대신 사 주면서 수수료와 대행 매출을 번다.",
+        "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다",
+        "confidence": "low",
+        "factcheck": {
+          "verdict": "pass",
+          "removed": [],
+          "reason": ""
+        },
+        "categoryName": "암묵적(뉴스 없는 이상거래량)",
+        "isHighlight": false,
+        "researchedOn": "2027-01-01",
+        "carried": false
       },
       "yahooNews": [
         {
@@ -774,23 +794,41 @@ window.TEAM4_DATA = {
         "claims": [
           {
             "id": "c1",
-            "statement": "근거 없음",
+            "statement": "근거 없음(출처에 없는 숫자라 제거됨)",
             "evidence_level": "no_source",
-            "sources": []
+            "sources": [
+              {
+                "title": "Why Rubrik Stock Crushed the Market on Wednesday",
+                "publisher": "Motley Fool (Yahoo Finance)",
+                "url": "https://finance.yahoo.com/markets/stocks/articles/why-rubrik-stock-crushed-market-003705415.html",
+                "date": "2026-12-31",
+                "quote": "Investors flocked to cybersecurity stocks following two incidents involving high-profile artificial intelligence (AI) developers.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ],
+            "statementOriginal": "12월 31일 AI 개발사 두 곳에서 보안 사고가 알려지며 사이버보안주로 매수세가 몰렸고, Rubrik은 10% 넘게 올라 마감했다.",
+            "stripped": true
           }
         ],
-        "company": "Rubrik은 기업 데이터 백업·복구와 사이버 공격 대응 소프트웨어를 구독 형태로 팔아 돈을 버는 회사입니다.",
-        "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다.",
-        "confidence": "low",
+        "company": "Rubrik은 기업 데이터를 해킹·랜섬웨어에서 보호하고 복구하는 보안 소프트웨어를 구독형으로 판매한다. 분기 매출은 4.6억 달러로 1년 전보다 32% 늘었지만 아직 적자다.",
+        "volumeExplanation": "AI 개발사 보안 사고 소식에 사이버보안주로 자금이 몰렸다.",
+        "confidence": "medium",
         "factcheck": {
-          "verdict": "pass",
-          "removed": [],
-          "reason": ""
+          "verdict": "partial",
+          "removed": [
+            "c2"
+          ],
+          "reason": "c2는 Anthropic이 명시되지 않고 Rubrik 사업 수혜 근거가 없음. c1도 Rubrik의 10% 상승률이 quote에 없음.",
+          "narrativeFixed": true
         },
+        "originalCategory": 5,
+        "corrected": true,
+        "volumeExplanationOriginal": "12월 31일 구글·Anthropic 등 AI 개발사의 보안 사고 소식에 사이버보안주로 자금이 몰리며 Rubrik이 10% 넘게 올랐다. 이 급등이 거래량을 평소의 2배 넘게 키웠다.",
         "categoryName": "암묵적(뉴스 없는 이상거래량)",
         "isHighlight": false,
-        "researchedOn": "2026-12-31",
-        "carried": true
+        "researchedOn": "2027-01-01",
+        "carried": false
       },
       "yahooNews": [
         {
@@ -1510,9 +1548,29 @@ window.TEAM4_DATA = {
         "updated": "2026-09-07 07:05:09"
       },
       "catalyst": {
-        "status": "pending",
-        "category": null,
-        "note": "LLM 촉매 분류 대기"
+        "status": "done",
+        "ticker": "LYV",
+        "category": 6,
+        "claims": [
+          {
+            "id": "c1",
+            "statement": "근거 없음",
+            "evidence_level": "no_source",
+            "sources": []
+          }
+        ],
+        "company": "Live Nation은 콘서트를 기획하고 공연장을 운영하며, 티켓마스터로 티켓을 팔아 돈을 버는 공연 전문 회사입니다.",
+        "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다.",
+        "confidence": "low",
+        "factcheck": {
+          "verdict": "pass",
+          "removed": [],
+          "reason": ""
+        },
+        "categoryName": "암묵적(뉴스 없는 이상거래량)",
+        "isHighlight": false,
+        "researchedOn": "2027-01-01",
+        "carried": false
       },
       "yahooNews": [],
       "nameKo": "라이브 네이션 엔터테인먼트",
@@ -2189,9 +2247,29 @@ window.TEAM4_DATA = {
         "updated": "2026-09-20 06:02:25"
       },
       "catalyst": {
-        "status": "pending",
-        "category": null,
-        "note": "LLM 촉매 분류 대기"
+        "status": "done",
+        "ticker": "CVX",
+        "category": 6,
+        "claims": [
+          {
+            "id": "c1",
+            "statement": "근거 없음",
+            "evidence_level": "no_source",
+            "sources": []
+          }
+        ],
+        "company": "셰브론은 원유·천연가스를 캐내고 정제·판매하는 미국 대형 통합 에너지 기업입니다.",
+        "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다.",
+        "confidence": "low",
+        "factcheck": {
+          "verdict": "pass",
+          "removed": [],
+          "reason": ""
+        },
+        "categoryName": "암묵적(뉴스 없는 이상거래량)",
+        "isHighlight": false,
+        "researchedOn": "2027-01-01",
+        "carried": false
       },
       "yahooNews": [
         {
@@ -2970,9 +3048,29 @@ window.TEAM4_DATA = {
         "updated": "2026-09-09 06:58:24"
       },
       "catalyst": {
-        "status": "pending",
-        "category": null,
-        "note": "LLM 촉매 분류 대기"
+        "status": "done",
+        "ticker": "XOM",
+        "category": 6,
+        "claims": [
+          {
+            "id": "c1",
+            "statement": "근거 없음",
+            "evidence_level": "no_source",
+            "sources": []
+          }
+        ],
+        "company": "엑슨모빌은 원유·천연가스를 캐내고 정제해 석유제품과 화학제품으로 팔아 돈을 버는 세계 최대급 종합 석유회사다.",
+        "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다.",
+        "confidence": "low",
+        "factcheck": {
+          "verdict": "pass",
+          "removed": [],
+          "reason": "Category 6, no_source로 올바르게 분류됨. 근거 없는 거래량 증가. volumeExplanation도 일관됨."
+        },
+        "categoryName": "암묵적(뉴스 없는 이상거래량)",
+        "isHighlight": false,
+        "researchedOn": "2027-01-01",
+        "carried": false
       },
       "yahooNews": [
         {
@@ -3777,9 +3875,29 @@ window.TEAM4_DATA = {
         "updated": "2026-09-08 10:27:09"
       },
       "catalyst": {
-        "status": "pending",
-        "category": null,
-        "note": "LLM 촉매 분류 대기"
+        "status": "done",
+        "ticker": "TRGP",
+        "category": 6,
+        "claims": [
+          {
+            "id": "c1",
+            "statement": "근거 없음",
+            "evidence_level": "no_source",
+            "sources": []
+          }
+        ],
+        "company": "미국 최대급 천연가스 집하·처리·운송 업체(미드스트림)로, 가스와 액화석유가스(NGL)를 처리하고 수송하는 수수료로 돈을 번다.",
+        "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다.",
+        "confidence": "low",
+        "factcheck": {
+          "verdict": "pass",
+          "removed": [],
+          "reason": "Category 6, no_source로 올바르게 분류됨. 근거 없는 거래량 증가. volumeExplanation도 일관됨."
+        },
+        "categoryName": "암묵적(뉴스 없는 이상거래량)",
+        "isHighlight": false,
+        "researchedOn": "2027-01-01",
+        "carried": false
       },
       "yahooNews": [
         {
@@ -4447,9 +4565,29 @@ window.TEAM4_DATA = {
         "updated": "2026-09-08 10:15:55"
       },
       "catalyst": {
-        "status": "pending",
-        "category": null,
-        "note": "LLM 촉매 분류 대기"
+        "status": "done",
+        "ticker": "OKE",
+        "category": 6,
+        "claims": [
+          {
+            "id": "c1",
+            "statement": "근거 없음",
+            "evidence_level": "no_source",
+            "sources": []
+          }
+        ],
+        "company": "ONEOK는 미국 천연가스·NGL(천연가스액) 수집, 처리, 수송 파이프라인을 운영하는 에너지 중간 유통(미드스트림) 회사입니다. 이용료 성격의 수수료로 돈을 버는 배당주로 알려져 있습니다.",
+        "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다.",
+        "confidence": "low",
+        "factcheck": {
+          "verdict": "pass",
+          "removed": [],
+          "reason": "Category 6, no_source로 올바르게 분류됨. 근거 없는 거래량 증가. volumeExplanation도 일관됨."
+        },
+        "categoryName": "암묵적(뉴스 없는 이상거래량)",
+        "isHighlight": false,
+        "researchedOn": "2027-01-01",
+        "carried": false
       },
       "yahooNews": [
         {
@@ -5127,9 +5265,29 @@ window.TEAM4_DATA = {
         "updated": "2026-09-09 07:16:14"
       },
       "catalyst": {
-        "status": "pending",
-        "category": null,
-        "note": "LLM 촉매 분류 대기"
+        "status": "done",
+        "ticker": "TKO",
+        "category": 6,
+        "claims": [
+          {
+            "id": "c1",
+            "statement": "근거 없음",
+            "evidence_level": "no_source",
+            "sources": []
+          }
+        ],
+        "company": "TKO는 UFC와 WWE 같은 격투·프로레슬링 중계권과 이벤트, 입장권, 후원으로 돈을 버는 스포츠·엔터테인먼트 회사다.",
+        "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다.",
+        "confidence": "low",
+        "factcheck": {
+          "verdict": "pass",
+          "removed": [],
+          "reason": "Category 6, no_source로 올바르게 분류됨. 근거 없는 거래량 증가. volumeExplanation도 일관됨."
+        },
+        "categoryName": "암묵적(뉴스 없는 이상거래량)",
+        "isHighlight": false,
+        "researchedOn": "2027-01-01",
+        "carried": false
       },
       "yahooNews": [
         {
@@ -5796,9 +5954,29 @@ window.TEAM4_DATA = {
         "updated": "2026-09-08 07:22:20"
       },
       "catalyst": {
-        "status": "pending",
-        "category": null,
-        "note": "LLM 촉매 분류 대기"
+        "status": "done",
+        "ticker": "GVA",
+        "category": 6,
+        "claims": [
+          {
+            "id": "c1",
+            "statement": "근거 없음",
+            "evidence_level": "no_source",
+            "sources": []
+          }
+        ],
+        "company": "Granite Construction(GVA)은 미국 도로·교량·댐 같은 공공 인프라를 짓고, 건설용 골재와 아스팔트도 만들어 파는 건설사입니다.",
+        "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다",
+        "confidence": "low",
+        "factcheck": {
+          "verdict": "pass",
+          "removed": [],
+          "reason": "Category 6, no_source로 올바르게 분류됨. 근거 없는 거래량 증가. volumeExplanation도 일관됨."
+        },
+        "categoryName": "암묵적(뉴스 없는 이상거래량)",
+        "isHighlight": false,
+        "researchedOn": "2027-01-01",
+        "carried": false
       },
       "yahooNews": [
         {
@@ -6382,9 +6560,29 @@ window.TEAM4_DATA = {
         "updated": "2026-09-20 06:07:29"
       },
       "catalyst": {
-        "status": "pending",
-        "category": null,
-        "note": "LLM 촉매 분류 대기"
+        "status": "done",
+        "ticker": "MA",
+        "category": 6,
+        "claims": [
+          {
+            "id": "c1",
+            "statement": "근거 없음",
+            "evidence_level": "no_source",
+            "sources": []
+          }
+        ],
+        "company": "마스터카드는 전 세계 카드 결제망을 운영하며 결제 건수와 금액에 따라 수수료를 받아 돈을 법니다.",
+        "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다.",
+        "confidence": "low",
+        "factcheck": {
+          "verdict": "pass",
+          "removed": [],
+          "reason": ""
+        },
+        "categoryName": "암묵적(뉴스 없는 이상거래량)",
+        "isHighlight": false,
+        "researchedOn": "2027-01-01",
+        "carried": false
       },
       "yahooNews": [
         {
@@ -7171,9 +7369,29 @@ window.TEAM4_DATA = {
         "updated": "2026-09-08 08:07:22"
       },
       "catalyst": {
-        "status": "pending",
-        "category": null,
-        "note": "LLM 촉매 분류 대기"
+        "status": "done",
+        "ticker": "BMI",
+        "category": 6,
+        "claims": [
+          {
+            "id": "c1",
+            "statement": "근거 없음",
+            "evidence_level": "no_source",
+            "sources": []
+          }
+        ],
+        "company": "Badger Meter는 지자체 상수도용 스마트 수도계량기와 관련 소프트웨어를 팔아 돈을 번다. 매출 대부분이 미국에서 나온다.",
+        "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다.",
+        "confidence": "low",
+        "factcheck": {
+          "verdict": "pass",
+          "removed": [],
+          "reason": ""
+        },
+        "categoryName": "암묵적(뉴스 없는 이상거래량)",
+        "isHighlight": false,
+        "researchedOn": "2027-01-01",
+        "carried": false
       },
       "yahooNews": [
         {
@@ -7848,9 +8066,29 @@ window.TEAM4_DATA = {
         "updated": "2026-09-09 07:17:00"
       },
       "catalyst": {
-        "status": "pending",
-        "category": null,
-        "note": "LLM 촉매 분류 대기"
+        "status": "done",
+        "ticker": "CHTR",
+        "category": 6,
+        "claims": [
+          {
+            "id": "c1",
+            "statement": "근거 없음",
+            "evidence_level": "no_source",
+            "sources": []
+          }
+        ],
+        "company": "미국 2위 케이블 사업자로, 인터넷·TV·모바일 요금으로 돈을 법니다. 최근 콕스 인수 후 통합을 진행 중입니다.",
+        "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다.",
+        "confidence": "low",
+        "factcheck": {
+          "verdict": "pass",
+          "removed": [],
+          "reason": ""
+        },
+        "categoryName": "암묵적(뉴스 없는 이상거래량)",
+        "isHighlight": false,
+        "researchedOn": "2027-01-01",
+        "carried": false
       },
       "yahooNews": [
         {
@@ -7952,9 +8190,33 @@ window.TEAM4_DATA = {
         "updated": "2026-09-09 07:31:47"
       },
       "catalyst": {
-        "status": "pending",
-        "category": null,
-        "note": "LLM 촉매 분류 대기"
+        "status": "done",
+        "ticker": "V",
+        "category": 6,
+        "claims": [
+          {
+            "id": "none",
+            "statement": "근거 없음",
+            "evidence_level": "no_source",
+            "sources": []
+          }
+        ],
+        "company": "Visa는 전 세계 카드 결제망을 운영하며 결제 건수와 금액에 따라 수수료를 받아 돈을 번다. 크로스보더(국경 간) 결제와 부가 서비스도 주요 수익원이다.",
+        "volumeExplanation": "12월 31일 Visa가 스테이블코인 플랫폼을 공개했고, 결제망 우회 우려를 덜 수 있는 소식이라 거래가 다소 늘었을 수 있다. 다만 거래대금은 평소의 1.27배 수준이라 이 소식이 원인이라고 단정하기는 어렵고, 실적·가이던스 변화는 확인되지 않는다. 이 이야기가 맞다면 이후 플랫폼 제휴사 확대나 관련 발표가 이어져야 한다.",
+        "confidence": "low",
+        "factcheck": {
+          "verdict": "partial",
+          "removed": [
+            "c1"
+          ],
+          "reason": "근거 불충분으로 category 조정. 뉴스 사실(12/31 스테이블코인 플랫폼 공개)은 있으나 거래량 증가 원인으로는 약함(1.27배만). Statement의 '우회우려 대응'은 quote에 없음. VolumeExplanation이 이미 '원인이라고 단정하기는 어렵다'고 명시. 실적·가이던스 변화 없음."
+        },
+        "originalCategory": 5,
+        "corrected": true,
+        "categoryName": "암묵적(뉴스 없는 이상거래량)",
+        "isHighlight": false,
+        "researchedOn": "2027-01-01",
+        "carried": false
       },
       "yahooNews": [
         {
@@ -8774,9 +9036,29 @@ window.TEAM4_DATA = {
         "updated": "2026-09-08 07:25:59"
       },
       "catalyst": {
-        "status": "pending",
-        "category": null,
-        "note": "LLM 촉매 분류 대기"
+        "status": "done",
+        "ticker": "MRSH",
+        "category": 6,
+        "claims": [
+          {
+            "id": "c1",
+            "statement": "근거 없음",
+            "evidence_level": "no_source",
+            "sources": []
+          }
+        ],
+        "company": "세계 최대급 보험 중개·컨설팅 회사로, 기업 고객의 보험 가입을 중개하고 위험관리·인사 컨설팅 수수료로 돈을 번다.",
+        "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다.",
+        "confidence": "low",
+        "factcheck": {
+          "verdict": "pass",
+          "removed": [],
+          "reason": ""
+        },
+        "categoryName": "암묵적(뉴스 없는 이상거래량)",
+        "isHighlight": false,
+        "researchedOn": "2027-01-01",
+        "carried": false
       },
       "yahooNews": [
         {
@@ -9488,9 +9770,29 @@ window.TEAM4_DATA = {
         "updated": "2026-09-08 07:51:41"
       },
       "catalyst": {
-        "status": "pending",
-        "category": null,
-        "note": "LLM 촉매 분류 대기"
+        "status": "done",
+        "ticker": "EOG",
+        "category": 6,
+        "claims": [
+          {
+            "id": "c1",
+            "statement": "근거 없음",
+            "evidence_level": "no_source",
+            "sources": []
+          }
+        ],
+        "company": "EOG Resources는 미국 셰일 지역에서 원유와 천연가스를 캐내 팔아 돈을 버는 석유·가스 개발 회사입니다.",
+        "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다",
+        "confidence": "low",
+        "factcheck": {
+          "verdict": "pass",
+          "removed": [],
+          "reason": ""
+        },
+        "categoryName": "암묵적(뉴스 없는 이상거래량)",
+        "isHighlight": false,
+        "researchedOn": "2027-01-01",
+        "carried": false
       },
       "yahooNews": [
         {
@@ -10213,9 +10515,29 @@ window.TEAM4_DATA = {
         "updated": "2026-09-07 07:14:15"
       },
       "catalyst": {
-        "status": "pending",
-        "category": null,
-        "note": "LLM 촉매 분류 대기"
+        "status": "done",
+        "ticker": "COP",
+        "category": 6,
+        "claims": [
+          {
+            "id": "c1",
+            "statement": "근거 없음",
+            "evidence_level": "no_source",
+            "sources": []
+          }
+        ],
+        "company": "ConocoPhillips는 원유와 천연가스를 직접 탐사·생산해 파는 미국 대형 석유회사입니다. 유가와 가스 가격이 매출과 이익을 좌우합니다.",
+        "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다",
+        "confidence": "low",
+        "factcheck": {
+          "verdict": "pass",
+          "removed": [],
+          "reason": ""
+        },
+        "categoryName": "암묵적(뉴스 없는 이상거래량)",
+        "isHighlight": false,
+        "researchedOn": "2027-01-01",
+        "carried": false
       },
       "yahooNews": [
         {
@@ -10993,9 +11315,29 @@ window.TEAM4_DATA = {
         "updated": "2026-09-08 05:59:33"
       },
       "catalyst": {
-        "status": "pending",
-        "category": null,
-        "note": "LLM 촉매 분류 대기"
+        "status": "done",
+        "ticker": "SKY",
+        "category": 6,
+        "claims": [
+          {
+            "id": "c1",
+            "statement": "근거 없음",
+            "evidence_level": "no_source",
+            "sources": []
+          }
+        ],
+        "company": "Champion Homes는 미국에서 조립식·모듈러 주택을 만들어 파는 회사입니다. 주택 건설 업종으로 분류됩니다.",
+        "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다.",
+        "confidence": "low",
+        "factcheck": {
+          "verdict": "pass",
+          "removed": [],
+          "reason": ""
+        },
+        "categoryName": "암묵적(뉴스 없는 이상거래량)",
+        "isHighlight": false,
+        "researchedOn": "2027-01-01",
+        "carried": false
       },
       "yahooNews": [],
       "nameKo": "챔피언 홈스",
@@ -11603,9 +11945,29 @@ window.TEAM4_DATA = {
         "updated": "2026-09-21 06:52:14"
       },
       "catalyst": {
-        "status": "pending",
-        "category": null,
-        "note": "LLM 촉매 분류 대기"
+        "status": "done",
+        "ticker": "LNTH",
+        "category": 6,
+        "claims": [
+          {
+            "id": "c1",
+            "statement": "근거 없음",
+            "evidence_level": "no_source",
+            "sources": []
+          }
+        ],
+        "company": "LNTH는 심장·암 진단에 쓰는 영상검사용 방사성 의약품(PET 조영제 등)을 만들어 파는 회사입니다.",
+        "volumeExplanation": "뚜렷한 뉴스 없이 거래량만 늘었다",
+        "confidence": "low",
+        "factcheck": {
+          "verdict": "pass",
+          "removed": [],
+          "reason": ""
+        },
+        "categoryName": "암묵적(뉴스 없는 이상거래량)",
+        "isHighlight": false,
+        "researchedOn": "2027-01-01",
+        "carried": false
       },
       "yahooNews": [],
       "nameKo": "랜티우스 홀딩스",
@@ -12127,14 +12489,14 @@ window.TEAM4_DATA = {
   ],
   "excludedMa150Unknown": [],
   "research_coverage": {
-    "done": 3,
+    "done": 20,
     "total": 20,
-    "cap": null,
-    "pending": 17,
+    "cap": 19,
+    "pending": 0,
     "failed": 0,
-    "carried": 3,
+    "carried": 1,
     "ineligible": 0,
-    "note": "20종목 중 3종목을 조사했습니다. 그중 3종목은 최근 조사분을 이월했습니다(조사일 표기). 나머지 17종목은 이번 실행의 LLM 단계에서 조사합니다. 150일선 위 거래량 급증 종목 전원이 대상입니다. 뉴스·8-K 자료가 그대로면 지난 결과를 이월합니다."
+    "note": "그중 1종목은 최근 조사분을 이월했습니다(조사일 표기). 150일선 위 거래량 급증 종목 전원을 조사합니다. 뉴스·8-K 자료가 그대로면 지난 결과를 이월합니다."
   },
   "llmCarried": {
     "ticker": "x",
@@ -12148,5 +12510,15 @@ window.TEAM4_DATA = {
     "sectorSignal": "실적 호재(어닝 서프라이즈·가이던스 상향)는 오늘 0건이고, 정책·산업 호재는 헬스케어 진단 1건뿐입니다. 특정 업종에 호재가 몰렸다고 보기는 어렵습니다.",
     "caution": "ABT는 기술 돌파라기보다 보험 지급액(수가) 인상이라는 정책 호재이며, 증권사 Evercore ISI 평가 외에 실적 숫자 근거는 없습니다. 나머지 11개 중 7개는 뉴스 없이 거래량만 터진 종목이라 이유를 알 수 없고, 차트 국면은 판정하지 않았습니다.",
     "researchedOn": "2026-12-31"
+  },
+  "llm": {
+    "highlights": [],
+    "sectorSignal": "오늘 입력된 19건은 모두 '뚜렷한 뉴스 없이 거래량만 튄 종목'이라, 실적 호재나 기술 돌파 호재는 0건입니다. 에너지주(CVX·XOM·EOG·COP·OKE·TRGP)와 결제주(V·MA)가 여럿 보이지만 근거 기사가 없어 업종 호재로 읽을 수 없습니다.",
+    "caution": "오늘은 실적 서프라이즈(예상보다 좋은 실적)나 산업 기술 돌파로 분류된 종목이 없습니다. 뉴스 없는 거래량 급증은 이유를 알 수 없으니 호재로 단정하지 마세요. RBRK의 보안 사고 관련 매수세는 사고 소식에 따른 단기 반응이라 실적·기술 호재와는 다릅니다.",
+    "researchedOn": "2027-01-01"
+  },
+  "reusedFrom": null,
+  "byCategory": {
+    "6": 20
   }
 };

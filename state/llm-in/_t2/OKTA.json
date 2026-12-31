@@ -45,13 +45,13 @@
    "m6": "2026-12-29"
   },
   "top2Streak": {
-   "m1": 1,
+   "m1": 2,
    "m3": 0,
-   "m6": 2
+   "m6": 3
   }
  },
  "detail": {
-  "fetchedAt": "2026-12-31",
+  "fetchedAt": "2027-01-01",
   "nameKo": "옥타",
   "nameEn": "OKTA INC",
   "financials": {
@@ -121,6 +121,18 @@
   "news": {
    "items": [
     {
+     "title": "Okta vs. UiPath: Which Software Infrastructure Stock Is a Better Buy for 2027?",
+     "url": "https://www.nasdaq.com/articles/okta-vs-uipath-which-software-infrastructure-stock-better-buy-2027",
+     "date": "2026-12-31",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "Why Is Okta (OKTA) Up 20.8% Since Last Earnings Report?",
+     "url": "https://www.nasdaq.com/articles/why-okta-okta-208-last-earnings-report",
+     "date": "2026-12-31",
+     "publisher": "Zacks"
+    },
+    {
      "title": "Is It Worth Investing in Okta (OKTA) Based on Wall Street's Bullish Views?",
      "url": "https://www.nasdaq.com/articles/it-worth-investing-okta-okta-based-wall-streets-bullish-views",
      "date": "2026-12-30",
@@ -131,24 +143,6 @@
      "url": "https://www.nasdaq.com/articles/why-okta-stock-rallied-tuesday-0",
      "date": "2026-12-29",
      "publisher": "The Motley Fool"
-    },
-    {
-     "title": "Monday.com vs. Okta: Which Tech Platform Is Seeing the Better Revenue Trend?",
-     "url": "https://www.nasdaq.com/articles/mondaycom-vs-okta-which-tech-platform-seeing-better-revenue-trend",
-     "date": "2026-12-26",
-     "publisher": "The Motley Fool"
-    },
-    {
-     "title": "Okta vs. Palantir Technologies: Which Infrastructure Software Stock Is a Better Buy for 2027?",
-     "url": "https://www.nasdaq.com/articles/okta-vs-palantir-technologies-which-infrastructure-software-stock-better-buy-2027",
-     "date": "2026-12-26",
-     "publisher": "The Motley Fool"
-    },
-    {
-     "title": "Investors Heavily Search Okta, Inc. (OKTA): Here is What You Need to Know",
-     "url": "https://www.nasdaq.com/articles/investors-heavily-search-okta-inc-okta-here-what-you-need-know-0",
-     "date": "2026-12-24",
-     "publisher": "Zacks"
     }
    ]
   },
@@ -226,7 +220,7 @@
      "analyst": "김승혁",
      "title": "[옥타 (NAS:OKTA)] AI 에이전트 시대가 여는 기회",
      "summary": "- Okta는 기업용 Identity 보안 플랫폼, 벤더 중립성과 폭넓은 연동 생태계가 강점- 대형 고객 강세와 OIG 중심 신제품 판매 증가로 Q2 호실적 및 cRPO 성장 재가속- AI 에이전트는 초기 대형 계약과 개방형 표준 선점 진행 중, 중장기 성장 동력 기대",
-     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlmxlzgkgmikeggcgxegie.pdf",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlmxlzgkgmikeggcgqcece.pdf",
      "pages": "6"
     }
    ]
@@ -278,20 +272,20 @@
  ],
  "kis": {
   "ticker": "OKTA",
-  "fetchedAt": "2026-12-31",
+  "fetchedAt": "2027-01-01",
   "source": "한국투자증권 Open API",
-  "per": 122.93,
-  "pbr": 6.34,
+  "per": 119.81,
+  "pbr": 6.18,
   "eps": 2.08,
   "bps": 40.35,
   "shares": 167333000,
-  "marketCapM": 42831,
+  "marketCapM": 41743,
   "high52": 263.9999,
   "high52Date": "2026-12-30",
   "low52": 62.66,
   "low52Date": "2026-04-10",
-  "last": 255.96,
-  "prevClose": 242.5,
+  "last": 249.46,
+  "prevClose": 254.05,
   "nameKo": "옥타",
   "nameEn": "OKTA INC",
   "listedOn": "2017-04-04",
