@@ -519,64 +519,30 @@ window.TEAM1_DATA = {
   },
   "news": {
     "llm": true,
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "team": 1,
     "digest": [
       {
-        "headline": "국제 유가, 이란 공습 검토 보도에 급등했다",
-        "easy": "트럼프 대통령이 이란에 대한 대규모 추가 공습을 검토 중이라는 보도가 나왔다. 그 여파로 12월 31일 브렌트유는 7% 올라 배럴당 90.33달러에 마감했다. 홍해 남부 길목에 후티 반군이 기뢰를 설치했다고 사우디 군이 밝혀 수송 위험까지 겹쳤다. 2026년 한 해로 보면 WTI가 약 41%, 브렌트유가 48% 올라 5년 만에 가장 큰 상승폭이다.",
-        "whyMatters": "원유를 캐고 정제하는 에너지 업종에는 호재지만, 연료비가 곧 원가인 항공·운송과 소비 업종에는 부담이다. 유가가 이 수준에 머물면 물가가 다시 오를 수 있어 기술 성장주에도 불리하게 작용한다.",
+        "headline": "이란 전쟁 확전 우려에 유가가 들썩인다",
+        "easy": "영국이 이란 주재 대사관 직원을 철수시켰다. 트럼프 대통령이 대규모 군사 공격을 저울질하고 있어서다. 중동은 세계 원유 공급의 중심이라, 충돌이 커지면 기름값이 먼저 움직인다. 전문가들은 이 대치가 2027년에도 길게 이어질 것으로 본다.",
+        "whyMatters": "원유를 파는 에너지 업종에는 유리하고, 기름값이 곧 원가인 항공·운송 업종에는 불리하다. 유가가 계속 오르면 물가를 자극해 시장 전체에 부담이 된다.",
         "impact": "down",
         "sources": [
           {
-            "title": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
+            "title": "UK withdraws embassy staff from Iran as Trump weighs major military strikes",
             "publisher": "CNBC",
-            "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
-            "date": "2026-12-31",
-            "quote": "Oil prices jumped on Thursday, after The New York Times reported President Donald Trump was considering a fresh wave of major strikes on Iran.",
+            "url": "https://www.cnbc.com/2027/01/01/iran-war-uk-embassy-trump-strait-hormuz-oil.html",
+            "date": "2027-01-01",
+            "quote": "UK withdraws embassy staff from Iran as Trump weighs major military strikes",
             "verified": "ok",
             "httpStatus": 200
           },
           {
-            "title": "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says",
+            "title": "Will the Iran war end in 2027? Why experts see a prolonged standoff",
             "publisher": "CNBC",
-            "url": "https://www.cnbc.com/2026/12/31/houthi-mine-red-sea-saudi-arabia-iran-war.html",
-            "date": "2026-12-31",
-            "quote": "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says",
-            "verified": "ok",
-            "httpStatus": 200
-          }
-        ]
-      },
-      {
-        "headline": "채권시장이 2027년 앞두고 5% 경고를 보냈다",
-        "easy": "장기 국채 금리가 5%에 다가서며 주식과 경기에 경고 신호를 보내고 있다는 분석이 나왔다. 국채 금리가 오르면 안전한 채권에서 받는 이자가 커져 주식을 들고 있을 이유가 줄어든다. 또 할인율이 오른다는 뜻이어서(미래 이익을 오늘 가치로 바꿀 때 깎는 폭이 커진다) 이익이 먼 미래에 몰린 성장주가 먼저 흔들린다. 금리가 오른 배경은 기사에 나오지 않았다.",
-        "whyMatters": "금리에 민감한 주택건설·부동산과 이익이 먼 미래에 있는 기술 성장주에 불리하다. 반대로 은행 등 금융 업종은 이자 마진 측면에서 상대적으로 덜 불리하다.",
-        "impact": "down",
-        "sources": [
-          {
-            "title": "The bond market is flashing a 5% warning for stocks and the economy ahead of 2027",
-            "publisher": "MarketWatch",
-            "url": "https://www.marketwatch.com/story/the-bond-market-is-flashing-a-5-warning-for-stocks-and-the-economy-ahead-of-2027-5c24b740?mod=mw_rss_topstories",
-            "date": "2026-12-31",
-            "quote": "The bond market is flashing a 5% warning for stocks and the economy ahead of 2027",
-            "verified": "unverified",
-            "httpStatus": 401
-          }
-        ]
-      },
-      {
-        "headline": "구리 수입 관세 15%에 구리값이 뛰었다",
-        "easy": "백악관이 정련 구리 수입에 15% 관세를 1월 1일부터 매긴다고 발표했다. 미국 안에서 구리를 더 생산하게 만들겠다는 취지이고, 2028년 1월에는 30%로 두 배가 된다. 발표 당일 미국 구리 선물은 10%, 런던·상하이 구리는 9% 올랐다. 2025년 기준 미국 정련 구리 소비의 57%가 수입이라 제조 원가가 오를 것이라는 분석이 함께 나왔다.",
-        "whyMatters": "구리를 캐고 제련하는 광산·소재 업종에는 호재로 작용한다. 반대로 전선·전력케이블·배관·자동차처럼 구리를 많이 쓰는 제조업과 건설 업종은 원가 부담이 커진다.",
-        "impact": "neutral",
-        "sources": [
-          {
-            "title": "Copper prices jump the most since July 2025 after Trump's 15% tariff",
-            "publisher": "CNBC",
-            "url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
-            "date": "2026-12-31",
-            "quote": "Copper prices spiked on Thursday after the White House announced a 15% tariff on refined imports of the metal, in a bid to boost domestic production that analysts say is likely to increase manufacturing costs.",
+            "url": "https://www.cnbc.com/2027/01/01/will-the-iran-war-end-in-2027.html",
+            "date": "2027-01-01",
+            "quote": "Will the Iran war end in 2027? Why experts see a prolonged standoff",
             "verified": "ok",
             "httpStatus": 200
           }
@@ -584,30 +550,73 @@ window.TEAM1_DATA = {
       },
       {
         "headline": "캐나다산 자동차 관세가 35%로 올랐다",
-        "easy": "트럼프 대통령이 캐나다산 승용차 관세를 25%에서 35%로 올리는 문서에 서명했다. 앞서 금요일까지 50%를 매기겠다고 공언했던 것보다는 낮은 수준이다. 미국과 캐나다의 무역 갈등은 더 팽팽해지지만, 가장 나쁜 시나리오는 피했다.",
-        "whyMatters": "캐나다에 공장을 둔 완성차와 자동차 부품 업종에는 그대로 비용 부담이다. 다만 예고됐던 50%보다 낮아 관세를 둘러싼 불확실성 자체는 줄었다.",
-        "impact": "neutral",
+        "easy": "트럼프 대통령이 캐나다산 자동차에 매기는 관세를 35%로 인상했다. 무역 갈등을 한 단계 더 끌어올린 조치다. 캐나다 공장에서 만들어 미국에 파는 차는 대당 원가가 그만큼 오른다. 업체는 값을 올리거나 이익을 깎아 부담을 떠안아야 한다.",
+        "whyMatters": "캐나다 생산 비중이 큰 자동차·자동차부품 업종에 직접 비용이 붙고, 미국 안에서 만드는 업체는 상대적으로 덜 맞는다. 관세가 다른 품목으로 번지는지가 제조업 전반의 관건이다.",
+        "impact": "down",
         "sources": [
           {
             "title": "Trump hikes Canada auto tariffs to 35%",
             "publisher": "CNBC",
             "url": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
             "date": "2026-12-31",
-            "quote": "Tariffs on Canadian passenger vehicles will increase to 35% from their current 25% rate, according to a proclamation signed by President Donald Trump on Thursday.",
+            "quote": "Trump hikes Canada auto tariffs to 35%",
+            "verified": "ok",
+            "httpStatus": 200
+          },
+          {
+            "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+            "publisher": "BBC Business",
+            "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+            "date": "2027-01-01",
+            "quote": "Trump raises US auto tariffs on Canada in trade war escalation",
             "verified": "ok",
             "httpStatus": 200
           }
         ]
       },
       {
-        "headline": "트럼프가 중국산 자동차 판매 금지에 서명했다",
-        "easy": "트럼프 대통령이 중국산 자동차의 미국 시장 판매를 금지하는 법안에 서명했다. 이로써 중국 완성차 업체가 미국에 차를 파는 길이 막혔다. 금지의 배경과 적용 범위, 시행 시점은 기사에 나오지 않았다.",
-        "whyMatters": "값싼 중국차와 경쟁할 일이 없어진 미국·일본·한국 완성차 업종에는 유리하다. 중국이 부품·소재 쪽으로 맞대응에 나서는지를 지켜보면 된다.",
-        "impact": "up",
+        "headline": "뉴욕주 AI 안전법이 1월 1일 발효됐다",
+        "easy": "뉴욕주의 RAISE Act가 새해 첫날부터 시행에 들어갔다. OpenAI·Anthropic·Google·Meta 같은 AI 기업이 규제 대상이다. 안전 사고가 나면 당국에 알려야 하는 의무가 핵심이다. 주(州) 단위 규제가 처음 현실이 된 사례라 다른 주로 번질지가 관심사다.",
+        "whyMatters": "AI를 주력으로 내세운 기술·소프트웨어 업종에 준법 비용과 속도 제약이 새로 붙는다. 지금 시장을 끌고 가는 쪽이 기술주라 규제 흐름 자체가 체감이 크다.",
+        "impact": "down",
+        "sources": [
+          {
+            "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
+            "publisher": "CNBC",
+            "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
+            "date": "2027-01-01",
+            "quote": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
+            "verified": "ok",
+            "httpStatus": 200
+          }
+        ]
+      },
+      {
+        "headline": "잘나가던 제약주가 시험대에 오른다",
+        "easy": "지난해 크게 오른 제약주가 올해는 까다로운 해를 맞는다. 비만 치료제(GLP-1) 값이 싸지고, 암 신약 임상 결과가 줄줄이 나오기 때문이다. 여기에 특허 만료로 기존 주력 약의 독점 판매가 끝나는 문제도 겹친다. 같은 제약주 안에서도 결과에 따라 갈릴 수 있다.",
+        "whyMatters": "헬스케어 업종은 지금 주도주의 26%를 차지할 만큼 비중이 커서, 이 업종이 흔들리면 시장 주도권이 바뀐다. 값싼 비만약 경쟁은 기존 강자에게 불리하고 후발·복제약 쪽에는 기회다.",
+        "impact": "neutral",
+        "sources": [
+          {
+            "title": "Booming pharma stocks face a testing year of cheaper GLP-1s, cancer trials, and patent cliffs",
+            "publisher": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/31/pharma-2027-obesity-drugs-cancer.html",
+            "date": "2026-12-31",
+            "quote": "Booming pharma stocks face a testing year of cheaper GLP-1s, cancer trials, and patent cliffs",
+            "verified": "ok",
+            "httpStatus": 200
+          }
+        ]
+      },
+      {
+        "headline": "중국산 자동차의 미국 판매가 금지됐다",
+        "easy": "트럼프 대통령이 중국산 자동차의 미국 시장 판매를 막는 법에 서명했다. 값싼 중국 전기차가 들어오는 길을 제도로 닫은 것이다. 미국에서 파는 완성차 업체는 당분간 가격 경쟁 압박을 덜게 된다. 다만 중국에서 부품을 들여오던 업체에는 공급 부담이 남는다.",
+        "whyMatters": "미국에서 차를 파는 자동차 업종에는 경쟁자가 줄어 유리하고, 중국 부품·배터리 의존도가 높은 업체에는 불리하다. 중국의 맞대응이 나오는지를 같이 봐야 한다.",
+        "impact": "neutral",
         "sources": [
           {
             "title": "Trump signs legislation to ban Chinese cars from US market",
-            "publisher": "BBC",
+            "publisher": "BBC Business",
             "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
             "date": "2026-12-31",
             "quote": "Trump signs legislation to ban Chinese cars from US market",
@@ -616,7 +625,7 @@ window.TEAM1_DATA = {
           },
           {
             "title": "Why has the US banned Chinese cars?",
-            "publisher": "BBC",
+            "publisher": "BBC Business",
             "url": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss",
             "date": "2026-12-31",
             "quote": "Why has the US banned Chinese cars?",
@@ -626,256 +635,177 @@ window.TEAM1_DATA = {
         ]
       },
       {
-        "headline": "엔비디아가 2022년 이후 최악의 한 해를 보냈다",
-        "easy": "엔비디아 주가가 2022년 이후 가장 나쁜 한 해로 2026년을 마감했다. 그런데도 애널리스트들은 2027년에 큰 반등이 올 것으로 보고 있다고 전해졌다. 주가가 부진했던 이유와 반등을 점치는 근거는 기사에 나오지 않았다.",
-        "whyMatters": "반도체 업종의 대표 종목이 한 해 내내 부진했다는 뜻이라 AI 관련 기술주 전반의 심리에 부담이 남아 있다. 반등 기대가 실제 실적으로 확인되는지를 보면 된다.",
-        "impact": "neutral",
+        "headline": "엘니뇨가 운임과 식품값을 밀어 올린다",
+        "easy": "수십 년 만에 가장 강한 엘니뇨가 올해 닥칠 것으로 예보됐다. 날씨가 작황과 뱃길을 동시에 흔들기 때문이다. 그래서 2027년 해상 운임과 식품 가격이 오를 것으로 전망된다. 원재료를 사서 파는 회사는 원가 부담이 커진다.",
+        "whyMatters": "식품·음식료와 생활소비재 업종은 원가가 올라 불리하고, 운임을 받는 해운 업종은 유리하다. 식품값 상승은 물가 지표를 통해 금리 기대에도 영향을 준다.",
+        "impact": "down",
         "sources": [
           {
-            "title": "Nvidia's stock just had its worst year since 2022. Why analysts are betting on a big 2027 comeback.",
-            "publisher": "MarketWatch",
-            "url": "https://www.marketwatch.com/story/nvidias-stock-is-having-its-worst-year-since-2022-why-analysts-are-betting-on-a-big-2027-comeback-74e95c28?mod=mw_rss_topstories",
-            "date": "2026-12-31",
-            "quote": "Nvidia's stock just had its worst year since 2022. Why analysts are betting on a big 2027 comeback.",
-            "verified": "unverified",
-            "httpStatus": 401
+            "title": "The strongest El Niño in decades is set to push up shipping and food prices in 2027",
+            "publisher": "CNBC",
+            "url": "https://www.cnbc.com/2027/01/01/el-nino-shipping-costs-food-prices-2027.html",
+            "date": "2027-01-01",
+            "quote": "The strongest El Niño in decades is set to push up shipping and food prices in 2027",
+            "verified": "ok",
+            "httpStatus": 200
           }
         ]
       }
     ],
-    "marketNarrative": "새로 사도 되는 구간이긴 하지만 한 발 늦게 확인하고 들어갈 때다. 10일선이 20일선을 넘은 지 4일째이고 둘 다 오르는 중이어서 신호등은 초록불인데, 정작 QQQ 종가 662.52는 10일선과 50일선 아래에 있다. 오늘 뉴스는 유가 급등과 구리·자동차 관세처럼 비용을 올리는 쪽에 몰려 있어 물가가 다시 오를 수 있다는 걱정에 무게가 실린다. 빚내서 산 주식(마진부채)은 1년 전보다 12.1% 늘어난 정상 범위라 과열을 걱정할 단계는 아니다. 이번 주에는 유가가 배럴당 90달러대에 머무는지, 장기 국채 금리가 5%에 닿는지 두 가지를 보면 된다.",
+    "marketNarrative": "새로 사기에는 아직 괜찮은 구간이지만, 신호의 힘은 약해지는 중이다. QQQ는 10일선이 20일선 위로 올라선 지 나흘째이고 두 선 모두 오르고 있어 초록불이지만, 정작 종가(662.52)는 10일선과 50일선 아래로 내려와 있다. 빚내서 주식을 산 규모(마진부채)는 1년 전보다 12.1% 늘어 과열이라 부를 수준은 아니다. 오늘 뉴스는 중동 충돌·캐나다 자동차 관세·엘니뇨처럼 원가와 물가를 올리는 쪽이 많아, 지수를 끌어올리기보다 업종을 갈라놓는 재료다. 이번 주에는 지수가 10일선 위로 다시 올라서는지, 그리고 주도주의 44%를 차지하는 기술과 26%인 헬스케어가 자리를 지키는지를 보면 된다.",
     "keyRisks": [
-      "유가 급등: 이란 공습 가능성에 유가가 뛰면 연료비가 원가인 항공·운송과 소비 업종이 먼저 눌린다. 물가 둔화 기대도 함께 흔들린다.",
-      "장기 금리: 국채 금리가 5%에 다가서면 안전한 이자와 비교당하면서 이익이 먼 미래에 몰린 기술 성장주가 불리해진다.",
-      "관세 원가: 구리와 캐나다산 자동차에 연달아 관세가 붙어 제조업·건설 원가가 오른다. 올라간 비용을 판매가에 못 넘기면 이익률이 깎인다.",
-      "지수 위치: 신호등은 초록불인데 QQQ 종가가 10일선과 50일선 아래에 있다. 이 선들을 종가로 되찾는지 확인하고 움직이는 편이 안전하다."
+      "지수가 단기 평균선 아래: 신호는 초록불인데 종가가 10일선·50일선 밑에 있다. 며칠 더 밀리면 10일선이 20일선 아래로 내려와 초록불이 꺼질 수 있다.",
+      "중동 전쟁 장기화: 유가가 오르면 물가를 자극해 금리 인하 기대가 줄어든다. 항공·운송처럼 연료비 비중이 큰 업종이 먼저 눌린다.",
+      "관세 확산: 캐나다 자동차에 이어 다른 품목·국가로 번지면 제조업 전반의 원가가 같이 오른다. 상대국의 맞대응도 변수다.",
+      "대만 해협 긴장: 중국군이 미군 차단을 훈련했다는 보고는 반도체 공급망 위험을 다시 들춘다. 기술주 비중이 큰 시장에는 한 번에 크게 오는 충격이다."
     ],
     "easySummary": [
-      "신호등은 초록불이지만 QQQ 종가가 10일선·50일선 아래라 확인이 먼저다.",
-      "이란 공습 검토 보도로 유가가 급등했고, 구리와 캐나다산 자동차에 관세가 더 붙었다.",
-      "장기 국채 금리 5% 경고와 엔비디아의 부진한 한 해가 기술주 심리를 누르고 있다."
+      "QQQ는 단기 평균선 배열상 아직 초록불이지만, 종가가 그 선들 아래로 내려와 힘이 빠지는 모습이다.",
+      "중동 충돌 확대, 캐나다 자동차 관세 35%, 강한 엘니뇨까지 원가를 올리는 뉴스가 겹쳤다.",
+      "뉴욕주 AI 안전법 발효와 제약주 시험대 소식은 주도 업종인 기술·헬스케어를 직접 건드린다."
     ],
     "candidateCount": 22,
     "verified": {
-      "checked": 178,
-      "ok": 176,
-      "unverified": 122,
+      "checked": 103,
+      "ok": 94,
+      "unverified": 59,
       "dead": 0,
-      "stripped": 15,
+      "stripped": 10,
       "removed": [],
-      "numberCut": 33,
+      "numberCut": 20,
       "numberCuts": [
         {
-          "sentence": "트럼프 대통령이 정제 구리에 15% 관세를 1월 1일부터 매기겠다고 밝혔고, 2028년부터는 30%로 오른다.",
+          "sentence": "앞선 두 분기(33~36%)보다 성장이 빨라졌다.",
           "missing": [
-            "30"
+            "33",
+            "36"
           ]
         },
         {
-          "sentence": "미국 구리 선물이 하루 10% 급등했고 FCX는 12.5% 올랐다.",
-          "missing": [
-            "10"
-          ]
-        },
-        {
-          "sentence": "11월 30일 SGT-610(파티데집 젤)이 고셔 증후군 3상에서 주요 목표를 달성했다.",
-          "missing": [
-            "610"
-          ]
-        },
-        {
-          "sentence": "직전 두 분기도 62%, 42% 증가해 성장이 가팔라지고 있다.",
-          "missing": [
-            "62",
-            "42"
-          ]
-        },
-        {
-          "sentence": "영업이익은 715만 달러 흑자로, 직전 분기 1,087만 달러 적자에서 돌아섰습니다.",
-          "missing": [
-            "1,087만 달러"
-          ]
-        },
-        {
-          "sentence": "최근 네 분기 모두 7~10% 안팎의 꾸준한 성장이다.",
-          "missing": [
-            "7"
-          ]
-        },
-        {
-          "sentence": "매출 증가율이 9%대에 머문다.",
-          "missing": [
-            "9"
-          ]
-        },
-        {
-          "sentence": "회사가 11월 중순 올해 조정 순이익 전망을 2억 8,000만~2억 8,500만 달러로 올렸다.",
-          "missing": [
-            "8,000만"
-          ]
-        },
-        {
-          "sentence": "매출 186.8억 달러가 예상치 180.3억 달러보다 컸고, 주당순이익도 3.29달러로 예상 3.18달러를 넘었습니다.",
-          "missing": [
-            "186.8억 달러",
-            "180.3억 달러",
-            "3.29",
-            "3.18"
-          ]
-        },
-        {
-          "sentence": "주가는 1월 고점 대비 약 17% 낮고, 최근 1개월은 0.6% 하락했습니다.",
-          "missing": [
-            "17",
-            "0.6"
-          ]
-        },
-        {
-          "sentence": "최근 한 달은 올랐지만 3개월 기준으로는 18.5% 내렸고, 현재가 93.5달러는 6월 3일 고점 174.1달러보다 크게 낮다.",
-          "missing": [
-            "18.5"
-          ]
-        },
-        {
-          "sentence": "올해와 내년 주당순이익 예상치가 30일 전보다 각각 약 4% 올랐다.",
-          "missing": [
-            "4"
-          ]
-        },
-        {
-          "sentence": "2026년 3분기 매출이 2.11억 달러로 1년 전보다 58% 늘었고, 영업이익이 80만 달러로 흑자로 돌아섰습니다.",
-          "missing": [
-            "80만 달러"
-          ]
-        },
-        {
-          "sentence": "직전 분기는 영업손실 1,727만 달러였습니다.",
-          "missing": [
-            "1,727만 달러"
-          ]
-        },
-        {
-          "sentence": "연말 언론은 주가가 올해 251% 올랐고 2027년 10억 달러 목표를 제시했다고 전합니다.",
-          "missing": [
-            "10억 달러"
-          ]
-        },
-        {
-          "sentence": "2026년 9월 말 저점(약 95.6달러) 이후 반등이 이어졌고, 10월 상승을 다룬 기사가 잇따랐다.",
-          "missing": [
-            "95.6"
-          ]
-        },
-        {
-          "sentence": "영업이익이 세 분기 연속 1년 전보다 17~21% 늘었다.",
-          "missing": [
-            "17"
-          ]
-        },
-        {
-          "sentence": "12월 31일 AI 개발사 두 곳에서 보안 사고가 알려지며 사이버보안주로 매수세가 몰렸고, Rubrik은 10% 넘게 올라 마감했다.",
-          "missing": [
-            "10"
-          ]
-        },
-        {
-          "sentence": "오루카는 건선 2a상 성공 직후 5억 달러 공모를 냈고, 키메라는 17억5천만 달러 공모를 확정했다.",
-          "missing": [
-            "17억5"
-          ]
-        },
-        {
-          "sentence": "남성 탈모 임상 2건이 연속 성공해 위약 대비 모발 수가 1cm²당 22.0~29.9개 늘었다고 대신증권이 전했다.",
-          "missing": [
-            "1"
-          ]
-        },
-        {
-          "sentence": "10x 지노믹스는 신제품 아테라(Atera) 출시와 함께 연간 전망을 올려 업종 내 성장 기대를 키웠다.",
-          "missing": [
-            "10"
-          ]
-        },
-        {
-          "sentence": "10x 지노믹스는 3분기 실적 발표에서 아테라 출시와 상향된 전망을 내놓았다.",
-          "missing": [
-            "10"
-          ]
-        },
-        {
-          "sentence": "분기 매출 23억 달러, 1년 전보다 34.9% 증가(직전 분기 29.9%)",
-          "missing": [
-            "29.9"
-          ]
-        },
-        {
-          "sentence": "6월 분기는 +20.4%, 3월 분기는 +8.1%였다.",
-          "missing": [
-            "20.4",
-            "8.1"
-          ]
-        },
-        {
-          "sentence": "회사가 자사주 매입 승인 한도를 늘렸다고 2026-12-04 보도됐다.",
-          "missing": [
-            "12",
-            "04"
-          ]
-        },
-        {
-          "sentence": "직전 분기 9.7%, 그 전 14.3%.",
-          "missing": [
-            "9.7",
-            "14.3"
-          ]
-        },
-        {
-          "sentence": "올해 EPS 전망치는 90일 전 14.84달러에서 15.03달러로 1.3% 올랐지만, 이번 분기(2026-12) 전망은 90일 전보다 1.5% 낮아졌다.",
-          "missing": [
-            "12"
-          ]
-        },
-        {
-          "sentence": "2026-12-31부터 사명이 Sol-Gel Therapeutics로 바뀌었다.",
-          "missing": [
-            "12"
-          ]
-        },
-        {
-          "sentence": "직전 분기는 62.2%, 그 전 분기는 42.2% 증가.",
-          "missing": [
-            "42.2"
-          ]
-        },
-        {
-          "sentence": "최근 분기 영업이익 2,400만 달러(영업이익률 8.2%)로 직전 분기 2,200만 달러(11.1%)와 비슷하나 이익률은 낮아졌다.",
-          "missing": [
-            "2,200만 달러",
-            "11.1"
-          ]
-        },
-        {
-          "sentence": "밸류에이션 부담: PER 554배, PBR 17.6배로 높아 기대가 꺾이면 하락 폭이 클 수 있다.",
-          "missing": [
-            "554"
-          ]
-        },
-        {
-          "sentence": "12월 8일 실적 발표 8-K 제출, CNBC가 시간외 주요 변동 종목으로 보도",
+          "sentence": "실적 발표 당일에는 전망이 약해 8% 떨어졌지만 이후 반등해, 발표 뒤 3주 남짓 동안 20.8% 올랐다.",
           "missing": [
             "8"
           ]
         },
         {
-          "sentence": "CFO가 하이퍼스케일러 2곳과의 계약이 2028 회계연도 전망을 받친다고 밝혔다.",
+          "sentence": "분기별 매출 증가율이 6.5%에서 22.9% 사이로 들쭉날쭉해, 3분기의 19% 성장이 계속된다는 보장은 없다.",
           "missing": [
-            "2"
+            "19"
+          ]
+        },
+        {
+          "sentence": "크라우드스트라이크가 약 440억 달러 전액 주식 거래로 ZS를 인수하기로 했다.",
+          "missing": [
+            "440억 달러"
+          ]
+        },
+        {
+          "sentence": "2027년 매출 10억 달러라는 잠정 목표까지 내놓아 성장 기대가 이어졌다.",
+          "missing": [
+            "10억 달러"
+          ]
+        },
+        {
+          "sentence": "영업이익 증가율이 3개 분기 연속 17~21%대였고 이익률이 1분기 8.3%에서 3분기 12.3%로 올랐습니다.",
+          "missing": [
+            "17",
+            "21",
+            "12.3"
+          ]
+        },
+        {
+          "sentence": "주가는 2월 고점(300달러대)에서 크게 내려 9월 25일 저점 95.6달러까지 갔다가 161달러대로 올라왔다.",
+          "missing": [
+            "300"
+          ]
+        },
+        {
+          "sentence": "INSM은 사노피가 주당 175달러에 인수하기로 했다.",
+          "missing": [
+            "175"
+          ]
+        },
+        {
+          "sentence": "RTTNews가 글라우코스의 2027년 10억 달러 매출 목표와 251% 수익률을 다뤘다.",
+          "missing": [
+            "10억 달러"
+          ]
+        },
+        {
+          "sentence": "증가율은 2025년 4분기 12.8%, 2026년 1분기 7.6%, 2분기 4.5%로 계속 낮아졌다.",
+          "missing": [
+            "12.8",
+            "7.6",
+            "4.5"
+          ]
+        },
+        {
+          "sentence": "2026년 4월 한 주 만에 주가가 3배가 됐다는 기사가 나왔다.",
+          "missing": [
+            "3"
+          ]
+        },
+        {
+          "sentence": "사노피가 인스메드를 주당 175달러에 인수하기로 합의했다(2026-11-24).",
+          "missing": [
+            "11",
+            "24"
+          ]
+        },
+        {
+          "sentence": "인수 발표 후 투자의견 하향 13건 vs 상향 0건으로, 주가 상단이 인수가 175달러로 고정됐다는 시각이 우세하다.",
+          "missing": [
+            "175"
+          ]
+        },
+        {
+          "sentence": "올해(2027-07 결산) EPS 추정치가 90일 전 4.91달러에서 4.97달러로 1.3% 올랐고, 최근 30일 상향 26명·하향 3명이다.",
+          "missing": [
+            "07"
+          ]
+        },
+        {
+          "sentence": "유료 AI 제품 도입이 두 배로 늘었고 핵심 수요는 유지됐다는 보도(2026-12-14).",
+          "missing": [
+            "12",
+            "14"
+          ]
+        },
+        {
+          "sentence": "사장 겸 COO 키라 마카곤의 은퇴가 공시됐다(2026-12-11).",
+          "missing": [
+            "12",
+            "11"
+          ]
+        },
+        {
+          "sentence": "유료 AI의 연간 반복 매출(ARR)이 두 배가 되고 마진이 유지됐다(2026-11-22).",
+          "missing": [
+            "11",
+            "22"
+          ]
+        },
+        {
+          "sentence": "이번 분기(2026-12 마감) EPS 전망은 30일간 10명이 내렸고 올린 사람은 없다.",
+          "missing": [
+            "12"
+          ]
+        },
+        {
+          "sentence": "52주 저점 51달러에서 2.6배 수준이다.",
+          "missing": [
+            "2.6"
+          ]
+        },
+        {
+          "sentence": "3분기 실적 발표 8-K 공시(11월 4일).",
+          "missing": [
+            "8"
           ]
         }
       ]
     },
     "reusedFrom": null,
-    "researchedOn": "2027-01-01",
-    "carried": true
+    "researchedOn": "2027-01-02"
   }
 };

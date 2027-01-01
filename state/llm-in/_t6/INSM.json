@@ -1,0 +1,764 @@
+{
+ "ticker": "INSM",
+ "date": "2027-01-02",
+ "session": "2026-12-31",
+ "source": "list",
+ "plan": {
+  "ticker": "INSM",
+  "name": "인스메드",
+  "sector": "Healthcare",
+  "industry": "Biotechnology",
+  "price": 170.25999450683594,
+  "grade": "C",
+  "state": "pre",
+  "pivot": 171.31,
+  "stop": 170.88,
+  "distToPivotPct": -0.61,
+  "distToPivotAdr": -2.44,
+  "riskPerSharePct": 0.25,
+  "adrPct": 0.25,
+  "extensionAdr": 0.18,
+  "breakDate": null,
+  "metrics": {
+   "baseBars": 24,
+   "baseWeeks": 4.8,
+   "depthPct": 1.2,
+   "priorMovePct": 84.9,
+   "higherLows": 0,
+   "contraction": 0.86,
+   "closeRange10Adr": 1.3,
+   "surf10": 0.18,
+   "surf20": -0.03,
+   "slope20": -0.05,
+   "baseLow": 169.25,
+   "lastSwingLow": 169.25
+  },
+  "reasons": [
+   "선행 상승 +85%",
+   "베이스 4.8주",
+   "깊이 1.2%",
+   "✗ 저점 상승 0회",
+   "진폭 0.86배 · 10일 종가폭 1.3 ADR",
+   "✗ 10일선 +0.2 ADR · 20일선 0 ADR",
+   "✗ 20일선 기울기 -0.05%"
+  ],
+  "earnings": null
+ },
+ "site": {
+  "rs": {
+   "m1": {
+    "v": 0.0018850399129665268,
+    "pct": 70.10820559062219
+   },
+   "m3": {
+    "v": 0.7443305158576431,
+    "pct": 99.50405770964834
+   },
+   "m6": {
+    "v": 0.6265729831176846,
+    "pct": 97.15960324616772
+   }
+  },
+  "ret1m": -0.2,
+  "ret3m": 61.8,
+  "ret6m": 56,
+  "marketCap": "37.56B",
+  "volx": 0.38,
+  "volSurgeWk": 0.76,
+  "high52": 91.44,
+  "newHigh52": false,
+  "adr": 0.25,
+  "div50": 18.86,
+  "div200": 35.75,
+  "targetStatus": false,
+  "saleCy": 206.9,
+  "saleNy": 61.77,
+  "epsCy": -74.5,
+  "epsNy": -141.3,
+  "cyTrend": -1.88,
+  "nyTrend": 2.75,
+  "est": {
+   "cyCur": -1.6371,
+   "cy30": -1.66855,
+   "nyCur": 0.67614,
+   "ny30": 0.65806
+  },
+  "fs": {
+   "sale": [
+    296.11,
+    229.62,
+    152.62
+   ],
+   "ni": [
+    "적자축소",
+    "적자축소",
+    "적자확대"
+   ],
+   "opm": [
+    -0.36,
+    -50.11,
+    -121.19
+   ],
+   "updated": "2026-09-08 06:31:01"
+  },
+  "qualifiedBy": [],
+  "top2Since": {
+   "m1": null,
+   "m3": "2026-12-08",
+   "m6": null
+  },
+  "top2Streak": {
+   "m1": 0,
+   "m3": 18,
+   "m6": 0
+  }
+ },
+ "eye": null,
+ "detail": {
+  "fetchedAt": "2027-01-02",
+  "nameKo": "인스메드",
+  "nameEn": "INSMED INC",
+  "financials": {
+   "profitLabel": "영업이익",
+   "marginLabel": "영업이익률",
+   "unit": "USD",
+   "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001104506&type=10-Q",
+   "quarters": [
+    {
+     "periodEnd": "2026-09-30",
+     "derived": false,
+     "revenue": 524428000,
+     "profit": -89369000,
+     "netIncome": -100319000,
+     "margin": -17,
+     "yoy": {
+      "revenue": 268.4,
+      "profit": 75.6,
+      "netIncome": 72.9,
+      "priorEnd": "2025-09-30"
+     }
+    },
+    {
+     "periodEnd": "2026-06-30",
+     "derived": false,
+     "revenue": 425486000,
+     "profit": -1548000,
+     "netIncome": -13242000,
+     "margin": -0.4,
+     "yoy": {
+      "revenue": 296.1,
+      "profit": 99.5,
+      "netIncome": 95.9,
+      "priorEnd": "2025-06-30"
+     }
+    },
+    {
+     "periodEnd": "2026-03-31",
+     "derived": false,
+     "revenue": 305964000,
+     "profit": -153320000,
+     "netIncome": -163563000,
+     "margin": -50.1,
+     "yoy": {
+      "revenue": 229.6,
+      "profit": 38.2,
+      "netIncome": 36.3,
+      "priorEnd": "2025-03-31"
+     }
+    },
+    {
+     "periodEnd": "2025-12-31",
+     "derived": true,
+     "revenue": 263843000,
+     "profit": -319748000,
+     "netIncome": -328485000,
+     "margin": -121.2,
+     "yoy": {
+      "revenue": 152.6,
+      "profit": -38.8,
+      "netIncome": -39.5,
+      "priorEnd": "2024-12-31"
+     }
+    }
+   ]
+  },
+  "news": {
+   "items": [
+    {
+     "title": "Insmed: 3 Key Takeaways for Long-Term Investors",
+     "url": "https://www.nasdaq.com/articles/insmed-3-key-takeaways-long-term-investors",
+     "date": "2026-11-30",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "AGIO Stock Rises 8.4%: Is a Buyout on the Cards Post SNY/INSM Deal?",
+     "url": "https://www.nasdaq.com/articles/agio-stock-rises-84-buyout-cards-post-sny-insm-deal",
+     "date": "2026-11-25",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Insmed Incorporated Enters Merger Agreement to Be Acquired by Sanofi for $175.00 Per Share",
+     "url": "https://www.nasdaq.com/articles/insmed-incorporated-enters-merger-agreement-be-acquired-sanofi-17500-share",
+     "date": "2026-11-24",
+     "publisher": "Fintel"
+    }
+   ]
+  },
+  "filings": [
+   {
+    "form": "8-K",
+    "filingDate": "2026-11-24",
+    "itemsKo": [
+     "중요 계약 체결",
+     "Reg FD 공시",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1104506/000114036126045364/ef20086426_8-k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-10-29",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1104506/000114036126041097/ef20084500_8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-10-20",
+    "itemsKo": [
+     "임원 변동",
+     "Reg FD 공시",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1104506/000114036126040177/ef20084030_8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-10-05",
+    "itemsKo": [
+     "임원 변동",
+     "Reg FD 공시",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1104506/000114036126038529/ef20083216_8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-08-06",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1104506/000114036126031502/ef20079469_8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-07-16",
+    "itemsKo": [
+     "Reg FD 공시",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1104506/000114036126028602/ef20078093_8k.htm"
+   }
+  ],
+  "krReports": {
+   "total": 0,
+   "reports": []
+  }
+ },
+ "detailNote": null,
+ "reportPdfs": [],
+ "cnbc": [
+  {
+   "title": "CCTV Weekly Script 27/11/26",
+   "url": "https://www.cnbc.com/2026/11/27/cctv-weekly-script-271126.html",
+   "date": "2026-11-27",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Sanofi to buy Insmed in pharma’s biggest deal in three years",
+   "url": "https://www.cnbc.com/2026/11/24/insmed-sanofi-deal-stock-pharma.html",
+   "date": "2026-11-24",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "CNBC Markets Now: November 24, 2026",
+   "url": "https://www.cnbc.com/video/2026/11/24/cnbc-markets-now-november-24-2026.html",
+   "date": "2026-11-24",
+   "publisher": "CNBC",
+   "kind": "video"
+  },
+  {
+   "title": "News Update – Market Close",
+   "url": "https://www.cnbc.com/video/2026/11/24/post-market-wrap-november-24-2026.html",
+   "date": "2026-11-24",
+   "publisher": "CNBC",
+   "kind": "video"
+  },
+  {
+   "title": "More Big Pharma deals could be coming in the next year, says Mizuho's Jared Holz",
+   "url": "https://www.cnbc.com/video/2026/11/24/more-big-pharma-deals-could-be-coming-in-the-next-year-says-mizuhos-jared-holz.html",
+   "date": "2026-11-24",
+   "publisher": "CNBC",
+   "kind": "video"
+  },
+  {
+   "title": "News Update – Late Morning",
+   "url": "https://www.cnbc.com/video/2026/11/24/the-late-morning-rundown-november-24-2026.html",
+   "date": "2026-11-24",
+   "publisher": "CNBC",
+   "kind": "video"
+  },
+  {
+   "title": "News Update – Market Open",
+   "url": "https://www.cnbc.com/video/2026/11/24/market-open-november-24-2026.html",
+   "date": "2026-11-24",
+   "publisher": "CNBC",
+   "kind": "video"
+  },
+  {
+   "title": "Final Trade: DEO, ADP, AAPL, INSM",
+   "url": "https://www.cnbc.com/video/2026/11/19/final-trade-deo-adp-aapl-insm.html",
+   "date": "2026-11-19",
+   "publisher": "CNBC",
+   "kind": "video"
+  }
+ ],
+ "kis": {
+  "ticker": "INSM",
+  "fetchedAt": "2027-01-01",
+  "source": "한국투자증권 Open API",
+  "per": 60.46,
+  "pbr": 51.42,
+  "eps": 2.82,
+  "bps": 3.31,
+  "shares": 220458000,
+  "marketCapM": 37535,
+  "high52": 186.19,
+  "high52Date": "2026-01-09",
+  "low52": 90.39,
+  "low52Date": "2026-06-10",
+  "last": 170.26,
+  "prevClose": 170.34,
+  "nameKo": "인스메드",
+  "nameEn": "INSMED INC",
+  "listedOn": null,
+  "exchange": "나스닥",
+  "listedShares": 220458000
+ },
+ "estimates": {
+  "ticker": "INSM",
+  "url": "https://finance.yahoo.com/quote/INSM/analysis/",
+  "fetchedAt": "2027-01-01",
+  "source": "Yahoo Finance",
+  "periods": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "eps": -0.33,
+    "epsLow": -0.89,
+    "epsHigh": -0.02,
+    "epsYearAgo": -1.54,
+    "epsAnalysts": 16,
+    "epsGrowth": 78.7,
+    "epsCur": "USD",
+    "rev": 602817780,
+    "revAnalysts": 19,
+    "revYearAgo": 263843000,
+    "revGrowth": 128.5,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "eps": -0.28,
+    "epsLow": -0.53,
+    "epsHigh": -0.06,
+    "epsYearAgo": -0.76,
+    "epsAnalysts": 6,
+    "epsGrowth": 63.2,
+    "epsCur": "USD",
+    "rev": 625631220,
+    "revAnalysts": 9,
+    "revYearAgo": 305964000,
+    "revGrowth": 104.5,
+    "revCur": "USD"
+   },
+   {
+    "period": "0y",
+    "endDate": "2026-12-31",
+    "eps": -1.64,
+    "epsLow": -2.17,
+    "epsHigh": -0.82,
+    "epsYearAgo": -6.42,
+    "epsAnalysts": 17,
+    "epsGrowth": 74.5,
+    "epsCur": "USD",
+    "rev": 1861138010,
+    "revAnalysts": 21,
+    "revYearAgo": 606423000,
+    "revGrowth": 206.9,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1y",
+    "endDate": "2027-12-31",
+    "eps": 0.68,
+    "epsLow": -0.82,
+    "epsHigh": 2.02,
+    "epsYearAgo": -1.64,
+    "epsAnalysts": 18,
+    "epsGrowth": 141.3,
+    "epsCur": "USD",
+    "rev": 3010841100,
+    "revAnalysts": 21,
+    "revYearAgo": 1861138010,
+    "revGrowth": 61.8,
+    "revCur": "USD"
+   }
+  ],
+  "changes": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "cur": "USD",
+    "now": -0.33,
+    "d7": 0,
+    "d30": 3.9,
+    "d90": -7.8,
+    "ago90": -0.3,
+    "up7": 1,
+    "up30": 4,
+    "down7": 0,
+    "down30": 9
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "cur": "USD",
+    "now": -0.28,
+    "d7": 0,
+    "d30": 0,
+    "d90": -40,
+    "ago90": -0.2,
+    "up7": 2,
+    "up30": 2,
+    "down7": 3,
+    "down30": 3
+   },
+   {
+    "period": "0y",
+    "endDate": "2026-12-31",
+    "cur": "USD",
+    "now": -1.64,
+    "d7": 0,
+    "d30": 1.9,
+    "d90": -6.1,
+    "ago90": -1.54,
+    "up7": 1,
+    "up30": 7,
+    "down7": 0,
+    "down30": 10
+   },
+   {
+    "period": "+1y",
+    "endDate": "2027-12-31",
+    "cur": "USD",
+    "now": 0.68,
+    "d7": 0,
+    "d30": 2.7,
+    "d90": -8.5,
+    "ago90": 0.74,
+    "up7": 1,
+    "up30": 8,
+    "down7": 2,
+    "down30": 9
+   }
+  ],
+  "surprises": [
+   {
+    "quarter": "2026-09-30",
+    "actual": -0.46,
+    "estimate": -0.37,
+    "surprisePct": -23.7,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-06-30",
+    "actual": -0.06,
+    "estimate": -0.68,
+    "surprisePct": 91.2,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-03-31",
+    "actual": -0.76,
+    "estimate": -1,
+    "surprisePct": 23.9,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2025-12-31",
+    "actual": -1.54,
+    "estimate": -1.17,
+    "surprisePct": -31.9,
+    "cur": "USD"
+   }
+  ],
+  "beats": 2,
+  "ratings": {
+   "upgrades": 0,
+   "downgrades": 13,
+   "initiations": 0,
+   "ptRaised": 2,
+   "ptLowered": 9,
+   "total": 17,
+   "recent": [
+    {
+     "date": "2026-12-08",
+     "firm": "Evercore ISI Group",
+     "action": "down",
+     "from": "Outperform",
+     "to": "In-Line",
+     "ptAction": "Raises",
+     "pt": 175,
+     "ptPrior": 170
+    },
+    {
+     "date": "2026-11-25",
+     "firm": "RBC Capital",
+     "action": "down",
+     "from": "Outperform",
+     "to": "Sector Perform",
+     "ptAction": "Lowers",
+     "pt": 175,
+     "ptPrior": 195
+    },
+    {
+     "date": "2026-11-25",
+     "firm": "Raymond James",
+     "action": "down",
+     "from": "Outperform",
+     "to": "Market Perform",
+     "ptAction": null,
+     "pt": null,
+     "ptPrior": null
+    },
+    {
+     "date": "2026-11-25",
+     "firm": "Mizuho",
+     "action": "down",
+     "from": "Outperform",
+     "to": "Neutral",
+     "ptAction": "Raises",
+     "pt": 175,
+     "ptPrior": 158
+    },
+    {
+     "date": "2026-11-25",
+     "firm": "Guggenheim",
+     "action": "down",
+     "from": "Buy",
+     "to": "Neutral",
+     "ptAction": "Lowers",
+     "pt": 175,
+     "ptPrior": 201
+    },
+    {
+     "date": "2026-11-25",
+     "firm": "Morgan Stanley",
+     "action": "down",
+     "from": "Overweight",
+     "to": "Equal-Weight",
+     "ptAction": "Lowers",
+     "pt": 175,
+     "ptPrior": 213
+    },
+    {
+     "date": "2026-11-25",
+     "firm": "UBS",
+     "action": "down",
+     "from": "Buy",
+     "to": "Neutral",
+     "ptAction": "Announces",
+     "pt": 175,
+     "ptPrior": null
+    },
+    {
+     "date": "2026-11-25",
+     "firm": "HC Wainwright & Co.",
+     "action": "down",
+     "from": "Buy",
+     "to": "Neutral",
+     "ptAction": "Lowers",
+     "pt": 175,
+     "ptPrior": 220
+    },
+    {
+     "date": "2026-11-24",
+     "firm": "William Blair",
+     "action": "down",
+     "from": "Outperform",
+     "to": "Market Perform",
+     "ptAction": null,
+     "pt": null,
+     "ptPrior": null
+    },
+    {
+     "date": "2026-11-24",
+     "firm": "Stifel",
+     "action": "down",
+     "from": "Buy",
+     "to": "Hold",
+     "ptAction": "Lowers",
+     "pt": 175,
+     "ptPrior": 195
+    }
+   ]
+  },
+  "nextEarnings": {
+   "date": "2027-02-18",
+   "upcoming": true,
+   "estimated": true
+  }
+ },
+ "chart": {
+  "lastBar": "2026-12-31",
+  "numbers": {
+   "price": 170.26,
+   "ma20": 170.27,
+   "ma50": 143.24,
+   "ma150": 122.15,
+   "distMA50": 18.86,
+   "periodHigh": 212.75,
+   "pullbackFromHigh": -19.97,
+   "volRatio20": 0.38,
+   "dryUpRatio": 0.44
+  },
+  "last10": [
+   {
+    "d": "2026-12-17",
+    "o": 170.06,
+    "h": 170.46,
+    "l": 169.99,
+    "c": 170.3,
+    "v": 3351800,
+    "clsPos": 66,
+    "gapPct": 0.09
+   },
+   {
+    "d": "2026-12-18",
+    "o": 170.37,
+    "h": 170.5,
+    "l": 170.1,
+    "c": 170.4,
+    "v": 4512800,
+    "clsPos": 75,
+    "gapPct": 0.04
+   },
+   {
+    "d": "2026-12-21",
+    "o": 170.1,
+    "h": 170.45,
+    "l": 170.09,
+    "c": 170.12,
+    "v": 3594500,
+    "clsPos": 8,
+    "gapPct": -0.18
+   },
+   {
+    "d": "2026-12-22",
+    "o": 170.25,
+    "h": 170.27,
+    "l": 170,
+    "c": 170.07,
+    "v": 3140500,
+    "clsPos": 26,
+    "gapPct": 0.08
+   },
+   {
+    "d": "2026-12-23",
+    "o": 170.12,
+    "h": 170.21,
+    "l": 169.85,
+    "c": 169.85,
+    "v": 3057100,
+    "clsPos": 0,
+    "gapPct": 0.03
+   },
+   {
+    "d": "2026-12-24",
+    "o": 170.09,
+    "h": 170.34,
+    "l": 169.25,
+    "c": 169.85,
+    "v": 1446800,
+    "clsPos": 55,
+    "gapPct": 0.14
+   },
+   {
+    "d": "2026-12-28",
+    "o": 170.17,
+    "h": 170.36,
+    "l": 170.05,
+    "c": 170.36,
+    "v": 2601100,
+    "clsPos": 100,
+    "gapPct": 0.19
+   },
+   {
+    "d": "2026-12-29",
+    "o": 170.25,
+    "h": 170.4,
+    "l": 170.15,
+    "c": 170.28,
+    "v": 2687500,
+    "clsPos": 52,
+    "gapPct": -0.06
+   },
+   {
+    "d": "2026-12-30",
+    "o": 170.26,
+    "h": 170.4,
+    "l": 170.18,
+    "c": 170.34,
+    "v": 1215700,
+    "clsPos": 73,
+    "gapPct": -0.01
+   },
+   {
+    "d": "2026-12-31",
+    "o": 170.33,
+    "h": 170.4,
+    "l": 170.18,
+    "c": 170.26,
+    "v": 1668400,
+    "clsPos": 36,
+    "gapPct": -0.01
+   }
+  ],
+  "png3m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/INSM-3m.png",
+  "png6m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/INSM-6m.png"
+ },
+ "market": {
+  "verdict": "green",
+  "ko": "🟢 10일선이 20일선을 넘은 지 4일째, 둘 다 오르는 중 — 새로 사기 가장 좋은 구간",
+  "finraKo": "🟢 빚내서 산 주식(마진부채)이 1년 전보다 +12.1% — 정상 범위",
+  "finraLevel": "normal"
+ },
+ "nDeep": {
+  "nVerdict": "충족",
+  "headline": "출시 1년 넘은 BRINSUPRI 하나가 매출 268% 증가를 만들었지만 비용은 더 빨리 늘고 있다",
+  "researchedOn": "2026-11-18"
+ }
+}

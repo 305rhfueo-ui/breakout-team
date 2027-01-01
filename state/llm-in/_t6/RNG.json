@@ -1,0 +1,734 @@
+{
+ "ticker": "RNG",
+ "date": "2027-01-02",
+ "session": "2026-12-31",
+ "source": "list",
+ "plan": {
+  "ticker": "RNG",
+  "name": "링센트럴",
+  "sector": "Technology",
+  "industry": "Software - Application",
+  "price": 71.5999984741211,
+  "grade": "B",
+  "state": "pre",
+  "pivot": 80.33,
+  "stop": 77.63,
+  "distToPivotPct": -10.87,
+  "distToPivotAdr": -2.89,
+  "riskPerSharePct": 3.36,
+  "adrPct": 3.77,
+  "extensionAdr": 0.28,
+  "breakDate": null,
+  "metrics": {
+   "baseBars": 40,
+   "baseWeeks": 8,
+   "depthPct": 18.3,
+   "priorMovePct": 31,
+   "higherLows": 0,
+   "contraction": 0.6,
+   "closeRange10Adr": 1.2,
+   "surf10": 0.28,
+   "surf20": 0.1,
+   "slope20": 0.05,
+   "baseLow": 65.62,
+   "lastSwingLow": 66.61
+  },
+  "reasons": [
+   "선행 상승 +31%",
+   "베이스 8주",
+   "깊이 18.3%",
+   "✗ 저점 상승 0회",
+   "진폭 0.6배 · 10일 종가폭 1.2 ADR",
+   "10일선 +0.3 ADR · 20일선 +0.1 ADR",
+   "20일선 기울기 +0.05%"
+  ],
+  "earnings": null
+ },
+ "site": {
+  "rs": {
+   "m1": {
+    "v": -0.02894646143942899,
+    "pct": 51.17222723174031
+   },
+   "m3": {
+    "v": 0.05465291640634337,
+    "pct": 40.892696122633005
+   },
+   "m6": {
+    "v": 0.7756363735829053,
+    "pct": 98.512173128945
+   }
+  },
+  "ret1m": -3.28,
+  "ret3m": -7.17,
+  "ret6m": 70.91,
+  "marketCap": "6.04B",
+  "volx": 0.54,
+  "volSurgeWk": 0.81,
+  "high52": 73.08,
+  "newHigh52": false,
+  "adr": 3.77,
+  "div50": -3.07,
+  "div200": 24.25,
+  "targetStatus": false,
+  "saleCy": 5.53,
+  "saleNy": 4.82,
+  "epsCy": 17.04,
+  "epsNy": 8.44,
+  "cyTrend": 0,
+  "nyTrend": 0,
+  "est": {
+   "cyCur": 5.10286,
+   "cy30": 5.10286,
+   "nyCur": 5.53338,
+   "ny30": 5.53338
+  },
+  "fs": null,
+  "qualifiedBy": [],
+  "top2Since": {
+   "m1": null,
+   "m3": null,
+   "m6": "2026-11-27"
+  },
+  "top2Streak": {
+   "m1": 0,
+   "m3": 0,
+   "m6": 25
+  }
+ },
+ "eye": null,
+ "detail": {
+  "fetchedAt": "2027-01-01",
+  "nameKo": "링센트럴",
+  "nameEn": "RINGCENTRAL INC",
+  "financials": {
+   "profitLabel": "영업이익",
+   "marginLabel": "영업이익률",
+   "unit": "USD",
+   "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001384905&type=10-Q",
+   "quarters": [
+    {
+     "periodEnd": "2026-09-30",
+     "derived": false,
+     "revenue": 676043000,
+     "profit": 53886000,
+     "netIncome": 569700000,
+     "margin": 8,
+     "yoy": {
+      "revenue": 5.9,
+      "profit": 74.9,
+      "netIncome": 3144.5,
+      "priorEnd": "2025-09-30"
+     }
+    },
+    {
+     "periodEnd": "2026-06-30",
+     "derived": false,
+     "revenue": 657011000,
+     "profit": 50285000,
+     "netIncome": 39115000,
+     "margin": 7.7,
+     "yoy": {
+      "revenue": 5.9,
+      "profit": 36,
+      "netIncome": 196.5,
+      "priorEnd": "2025-06-30"
+     }
+    },
+    {
+     "periodEnd": "2026-03-31",
+     "derived": false,
+     "revenue": 644199000,
+     "profit": 50028000,
+     "netIncome": 30618000,
+     "margin": 7.8,
+     "yoy": {
+      "revenue": 5.3,
+      "profit": 383.8,
+      "netIncome": 396.5,
+      "priorEnd": "2025-03-31"
+     }
+    },
+    {
+     "periodEnd": "2025-12-31",
+     "derived": true,
+     "revenue": 644033000,
+     "profit": 42441000,
+     "netIncome": 22967000,
+     "margin": 6.6,
+     "yoy": {
+      "revenue": 4.8,
+      "profit": 171.4,
+      "netIncome": 419.5,
+      "priorEnd": "2024-12-31"
+     }
+    }
+   ]
+  },
+  "news": {
+   "items": [
+    {
+     "title": "RingCentral Says Paid AI Adoption Doubled as Core Demand Holds Steady",
+     "url": "https://www.nasdaq.com/articles/ringcentral-says-paid-ai-adoption-doubled-core-demand-holds-steady",
+     "date": "2026-12-14",
+     "publisher": "MarketBeat"
+    },
+    {
+     "title": "RingCentral, Inc. Announces Retirement of President and Chief Operating Officer Kira Makagon and Voting Results from Annual Meeting",
+     "url": "https://www.nasdaq.com/articles/ringcentral-inc-announces-retirement-president-and-chief-operating-officer-kira-makagon",
+     "date": "2026-12-11",
+     "publisher": "Fintel"
+    },
+    {
+     "title": "Here's Why RingCentral (RNG) is a Strong Growth Stock",
+     "url": "https://www.nasdaq.com/articles/heres-why-ringcentral-rng-strong-growth-stock-3",
+     "date": "2026-12-02",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Why RingCentral (RNG) is a Top Value Stock for the Long-Term",
+     "url": "https://www.nasdaq.com/articles/why-ringcentral-rng-top-value-stock-long-term",
+     "date": "2026-12-01",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "RingCentral Bets on AI Growth as Paid AI ARR Doubles and Margins Hold Firm",
+     "url": "https://www.nasdaq.com/articles/ringcentral-bets-ai-growth-paid-ai-arr-doubles-and-margins-hold-firm",
+     "date": "2026-11-22",
+     "publisher": "MarketBeat"
+    },
+    {
+     "title": "Here's Why RingCentral (RNG) is a Strong Growth Stock",
+     "url": "https://www.nasdaq.com/articles/heres-why-ringcentral-rng-strong-growth-stock-1",
+     "date": "2026-11-13",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "RingCentral (RNG) is a Top-Ranked Value Stock: Should You Buy?",
+     "url": "https://www.nasdaq.com/articles/ringcentral-rng-top-ranked-value-stock-should-you-buy",
+     "date": "2026-11-11",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Here's Why RingCentral (RNG) is a Strong Momentum Stock",
+     "url": "https://www.nasdaq.com/articles/heres-why-ringcentral-rng-strong-momentum-stock-1",
+     "date": "2026-11-02",
+     "publisher": "Zacks"
+    }
+   ]
+  },
+  "filings": [
+   {
+    "form": "8-K",
+    "filingDate": "2026-12-11",
+    "itemsKo": [
+     "임원 변동",
+     "주주총회 표결"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1384905/000138490526000070/rng-20261207.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-10-22",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1384905/000138490526000058/rng-20261022.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-10-09",
+    "itemsKo": [
+     "5.08",
+     "기타 중요사건",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1384905/000138490526000055/rng-20261008.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-09-28",
+    "itemsKo": [
+     "5.08",
+     "기타 중요사건",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1384905/000138490526000050/rng-20260928.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-07-23",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1384905/000138490526000043/rng-20260723.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-05-07",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1384905/000138490526000033/rng-20260507.htm"
+   }
+  ],
+  "krReports": {
+   "total": 0,
+   "reports": []
+  }
+ },
+ "detailNote": null,
+ "reportPdfs": [],
+ "cnbc": [
+  {
+   "title": "Stocks making the biggest moves after hours: Western Digital, Bloom Energy",
+   "url": "https://www.cnbc.com/2026/10/22/stocks-making-the-biggest-moves-in-after-hours-wdc-be-deck.html",
+   "date": "2026-10-22",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "These stocks reporting next week have a history of earnings beats",
+   "url": "https://www.cnbc.com/2026/10/15/stocks-reporting-next-week-with-history-of-earnings-beats.html",
+   "date": "2026-10-15",
+   "publisher": "CNBC",
+   "kind": "article"
+  }
+ ],
+ "kis": {
+  "ticker": "RNG",
+  "fetchedAt": "2027-01-01",
+  "source": "한국투자증권 Open API",
+  "per": 9.7,
+  "pbr": 0,
+  "eps": 7.5,
+  "bps": 0,
+  "shares": 74700800,
+  "marketCapM": 5435,
+  "high52": 97.9749,
+  "high52Date": "2026-10-23",
+  "low52": 23.9708,
+  "low52Date": "2026-02-03",
+  "last": 72.7575,
+  "prevClose": 71.75,
+  "nameKo": "링센트럴",
+  "nameEn": "RINGCENTRAL INC",
+  "listedOn": null,
+  "exchange": "뉴욕거래소",
+  "listedShares": 74700800
+ },
+ "estimates": {
+  "ticker": "RNG",
+  "url": "https://finance.yahoo.com/quote/RNG/analysis/",
+  "fetchedAt": "2027-01-01",
+  "source": "Yahoo Finance",
+  "periods": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "eps": 1.35,
+    "epsLow": 1.34,
+    "epsHigh": 1.38,
+    "epsYearAgo": 1.18,
+    "epsAnalysts": 15,
+    "epsGrowth": 14.7,
+    "epsCur": "USD",
+    "rev": 676991990,
+    "revAnalysts": 14,
+    "revYearAgo": 644033000,
+    "revGrowth": 5.1,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "eps": 1.3,
+    "epsLow": 1.24,
+    "epsHigh": 1.37,
+    "epsYearAgo": 1.2,
+    "epsAnalysts": 12,
+    "epsGrowth": 8.7,
+    "epsCur": "USD",
+    "rev": 676461910,
+    "revAnalysts": 11,
+    "revYearAgo": 644199000,
+    "revGrowth": 5,
+    "revCur": "USD"
+   },
+   {
+    "period": "0y",
+    "endDate": "2026-12-31",
+    "eps": 5.1,
+    "epsLow": 5.09,
+    "epsHigh": 5.12,
+    "epsYearAgo": 4.36,
+    "epsAnalysts": 14,
+    "epsGrowth": 17,
+    "epsCur": "USD",
+    "rev": 2654215530,
+    "revAnalysts": 15,
+    "revYearAgo": 2515142000,
+    "revGrowth": 5.5,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1y",
+    "endDate": "2027-12-31",
+    "eps": 5.53,
+    "epsLow": 5.27,
+    "epsHigh": 6.03,
+    "epsYearAgo": 5.1,
+    "epsAnalysts": 15,
+    "epsGrowth": 8.4,
+    "epsCur": "USD",
+    "rev": 2782080030,
+    "revAnalysts": 15,
+    "revYearAgo": 2654215530,
+    "revGrowth": 4.8,
+    "revCur": "USD"
+   }
+  ],
+  "changes": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "cur": "USD",
+    "now": 1.35,
+    "d7": 0,
+    "d30": 0,
+    "d90": 0.7,
+    "ago90": 1.34,
+    "up7": 8,
+    "up30": 8,
+    "down7": 5,
+    "down30": 5
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "cur": "USD",
+    "now": 1.3,
+    "d7": 0,
+    "d30": 0,
+    "d90": -0.8,
+    "ago90": 1.31,
+    "up7": 2,
+    "up30": 2,
+    "down7": 6,
+    "down30": 6
+   },
+   {
+    "period": "0y",
+    "endDate": "2026-12-31",
+    "cur": "USD",
+    "now": 5.1,
+    "d7": 0,
+    "d30": 0,
+    "d90": 1.4,
+    "ago90": 5.03,
+    "up7": 13,
+    "up30": 13,
+    "down7": 0,
+    "down30": 0
+   },
+   {
+    "period": "+1y",
+    "endDate": "2027-12-31",
+    "cur": "USD",
+    "now": 5.53,
+    "d7": 0,
+    "d30": 0,
+    "d90": -0.8,
+    "ago90": 5.58,
+    "up7": 3,
+    "up30": 3,
+    "down7": 7,
+    "down30": 7
+   }
+  ],
+  "surprises": [
+   {
+    "quarter": "2026-09-30",
+    "actual": 1.33,
+    "estimate": 1.27,
+    "surprisePct": 4.3,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-06-30",
+    "actual": 1.22,
+    "estimate": 1.17,
+    "surprisePct": 4,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-03-31",
+    "actual": 1.2,
+    "estimate": 1.17,
+    "surprisePct": 2.7,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2025-12-31",
+    "actual": 1.18,
+    "estimate": 1.13,
+    "surprisePct": 4.1,
+    "cur": "USD"
+   }
+  ],
+  "beats": 4,
+  "ratings": {
+   "upgrades": 0,
+   "downgrades": 0,
+   "initiations": 0,
+   "ptRaised": 9,
+   "ptLowered": 1,
+   "total": 10,
+   "recent": [
+    {
+     "date": "2026-12-16",
+     "firm": "Mizuho",
+     "action": "main",
+     "from": "Neutral",
+     "to": "Neutral",
+     "ptAction": "Lowers",
+     "pt": 70,
+     "ptPrior": 85
+    },
+    {
+     "date": "2026-10-26",
+     "firm": "Rosenblatt",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Raises",
+     "pt": 105,
+     "ptPrior": 80
+    },
+    {
+     "date": "2026-10-23",
+     "firm": "Jefferies",
+     "action": "main",
+     "from": "Hold",
+     "to": "Hold",
+     "ptAction": "Raises",
+     "pt": 75,
+     "ptPrior": 40
+    },
+    {
+     "date": "2026-10-23",
+     "firm": "UBS",
+     "action": "main",
+     "from": "Neutral",
+     "to": "Neutral",
+     "ptAction": "Raises",
+     "pt": 105,
+     "ptPrior": 45
+    },
+    {
+     "date": "2026-10-23",
+     "firm": "Oppenheimer",
+     "action": "main",
+     "from": "Outperform",
+     "to": "Outperform",
+     "ptAction": "Raises",
+     "pt": 110,
+     "ptPrior": 85
+    },
+    {
+     "date": "2026-10-23",
+     "firm": "Piper Sandler",
+     "action": "main",
+     "from": "Neutral",
+     "to": "Neutral",
+     "ptAction": "Raises",
+     "pt": 94,
+     "ptPrior": 43
+    },
+    {
+     "date": "2026-10-23",
+     "firm": "Evercore ISI Group",
+     "action": "main",
+     "from": "In-Line",
+     "to": "In-Line",
+     "ptAction": "Raises",
+     "pt": 90,
+     "ptPrior": 38
+    },
+    {
+     "date": "2026-10-23",
+     "firm": "Wells Fargo",
+     "action": "main",
+     "from": "Equal-Weight",
+     "to": "Equal-Weight",
+     "ptAction": "Raises",
+     "pt": 85,
+     "ptPrior": 65
+    },
+    {
+     "date": "2026-10-23",
+     "firm": "Morgan Stanley",
+     "action": "main",
+     "from": "Equal-Weight",
+     "to": "Equal-Weight",
+     "ptAction": "Raises",
+     "pt": 91,
+     "ptPrior": 41
+    },
+    {
+     "date": "2026-10-23",
+     "firm": "Needham",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Raises",
+     "pt": 110,
+     "ptPrior": 85
+    }
+   ]
+  },
+  "nextEarnings": {
+   "date": "2027-02-18",
+   "upcoming": true,
+   "estimated": true
+  }
+ },
+ "chart": {
+  "lastBar": "2026-12-31",
+  "numbers": {
+   "price": 71.6,
+   "ma20": 71.33,
+   "ma50": 73.9,
+   "ma150": 63.63,
+   "distMA50": -3.11,
+   "periodHigh": 98.14,
+   "pullbackFromHigh": -27.04,
+   "volRatio20": 0.54,
+   "dryUpRatio": 0.65
+  },
+  "last10": [
+   {
+    "d": "2026-12-17",
+    "o": 69.18,
+    "h": 69.26,
+    "l": 67.9,
+    "c": 68.88,
+    "v": 810300,
+    "clsPos": 72,
+    "gapPct": 1.16
+   },
+   {
+    "d": "2026-12-18",
+    "o": 69.06,
+    "h": 70.5,
+    "l": 68.25,
+    "c": 69.73,
+    "v": 1797900,
+    "clsPos": 66,
+    "gapPct": 0.26
+   },
+   {
+    "d": "2026-12-21",
+    "o": 69.73,
+    "h": 71.07,
+    "l": 68.71,
+    "c": 69.93,
+    "v": 944100,
+    "clsPos": 52,
+    "gapPct": 0
+   },
+   {
+    "d": "2026-12-22",
+    "o": 69.8,
+    "h": 71.69,
+    "l": 68.92,
+    "c": 71.67,
+    "v": 961900,
+    "clsPos": 99,
+    "gapPct": -0.19
+   },
+   {
+    "d": "2026-12-23",
+    "o": 72,
+    "h": 72.9,
+    "l": 70.44,
+    "c": 70.84,
+    "v": 692900,
+    "clsPos": 16,
+    "gapPct": 0.46
+   },
+   {
+    "d": "2026-12-24",
+    "o": 71.11,
+    "h": 72.04,
+    "l": 70.88,
+    "c": 71.42,
+    "v": 250300,
+    "clsPos": 47,
+    "gapPct": 0.38
+   },
+   {
+    "d": "2026-12-28",
+    "o": 71.3,
+    "h": 71.57,
+    "l": 70.14,
+    "c": 70.64,
+    "v": 700200,
+    "clsPos": 35,
+    "gapPct": -0.17
+   },
+   {
+    "d": "2026-12-29",
+    "o": 70.77,
+    "h": 72.15,
+    "l": 70.08,
+    "c": 72.03,
+    "v": 872600,
+    "clsPos": 94,
+    "gapPct": 0.18
+   },
+   {
+    "d": "2026-12-30",
+    "o": 72.54,
+    "h": 73.36,
+    "l": 70.91,
+    "c": 71.75,
+    "v": 1107600,
+    "clsPos": 34,
+    "gapPct": 0.71
+   },
+   {
+    "d": "2026-12-31",
+    "o": 71.61,
+    "h": 71.61,
+    "l": 69.92,
+    "c": 71.6,
+    "v": 584200,
+    "clsPos": 99,
+    "gapPct": -0.2
+   }
+  ],
+  "png3m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/RNG-3m.png",
+  "png6m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/RNG-6m.png"
+ },
+ "market": {
+  "verdict": "green",
+  "ko": "🟢 10일선이 20일선을 넘은 지 4일째, 둘 다 오르는 중 — 새로 사기 가장 좋은 구간",
+  "finraKo": "🟢 빚내서 산 주식(마진부채)이 1년 전보다 +12.1% — 정상 범위",
+  "finraLevel": "normal"
+ },
+ "nDeep": {
+  "nVerdict": "충족",
+  "headline": "유료 AI 제품 고객의 ARR 비중 15% 접근 — 1년 만에 두 배, 매출·마진 동시 개선",
+  "researchedOn": "2026-11-07"
+ }
+}

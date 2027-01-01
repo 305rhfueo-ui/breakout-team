@@ -1,6 +1,14 @@
 {
  "ticker": "LNTH",
- "news": [],
+ "news": [
+  {
+   "title": "Your GE HealthCare Gain Has To Come From Sales",
+   "url": "https://finance.yahoo.com/healthcare/articles/ge-healthcare-gain-come-sales-114543607.html",
+   "date": "2026-12-31",
+   "publisher": "Trefis",
+   "via": "Yahoo"
+  }
+ ],
  "filings": [
   {
    "form": "8-K",

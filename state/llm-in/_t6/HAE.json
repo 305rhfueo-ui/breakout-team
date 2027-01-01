@@ -1,0 +1,741 @@
+{
+ "ticker": "HAE",
+ "date": "2027-01-02",
+ "session": "2026-12-31",
+ "source": "list",
+ "plan": {
+  "ticker": "HAE",
+  "name": "헤모네틱스",
+  "sector": "Healthcare",
+  "industry": "Medical Devices",
+  "price": 134.6300048828125,
+  "grade": "A",
+  "state": "post",
+  "pivot": 132,
+  "stop": 128.46,
+  "distToPivotPct": 1.99,
+  "distToPivotAdr": 0.88,
+  "riskPerSharePct": 2.68,
+  "adrPct": 2.27,
+  "extensionAdr": 0.03,
+  "breakDate": "2026-12-17",
+  "metrics": {
+   "baseBars": 29,
+   "baseWeeks": 5.8,
+   "depthPct": 11.6,
+   "priorMovePct": 53.3,
+   "higherLows": 2,
+   "contraction": 0.88,
+   "closeRange10Adr": 2.3,
+   "surf10": 1.21,
+   "surf20": 1.99,
+   "slope20": 1.13,
+   "baseLow": 116.68,
+   "lastSwingLow": 122.37
+  },
+  "reasons": [
+   "선행 상승 +53%",
+   "베이스 5.8주",
+   "깊이 11.6%",
+   "저점 상승 2회",
+   "진폭 0.88배 · 10일 종가폭 2.3 ADR",
+   "10일선 +1.2 ADR · 20일선 +2 ADR",
+   "20일선 기울기 +1.13%"
+  ],
+  "earnings": null
+ },
+ "site": {
+  "rs": {
+   "m1": {
+    "v": 0.0833360882931931,
+    "pct": 93.28223624887286
+   },
+   "m3": {
+    "v": 0.42687268375187715,
+    "pct": 96.52840396753832
+   },
+   "m6": {
+    "v": 0.8175013475073899,
+    "pct": 98.87285843101894
+   }
+  },
+  "ret1m": 7.95,
+  "ret3m": 30.05,
+  "ret6m": 75.09,
+  "marketCap": "6.13B",
+  "volx": 0.87,
+  "volSurgeWk": 0.9,
+  "high52": 97.88,
+  "newHigh52": false,
+  "adr": 2.27,
+  "div50": 7.95,
+  "div200": 46.8,
+  "targetStatus": false,
+  "saleCy": 8.22,
+  "saleNy": 10.79,
+  "epsCy": 7.82,
+  "epsNy": 17.16,
+  "cyTrend": 0.07,
+  "nyTrend": -0.03,
+  "est": {
+   "cyCur": 5.34792,
+   "cy30": 5.34423,
+   "nyCur": 6.26585,
+   "ny30": 6.26794
+  },
+  "fs": {
+   "sale": [
+    5.6,
+    4.76,
+    -2.75
+   ],
+   "ni": [
+    -3,
+    -134.75,
+    19.33
+   ],
+   "opm": [
+    16.93,
+    -6.65,
+    19.88
+   ],
+   "updated": "2026-09-08 07:52:36"
+  },
+  "qualifiedBy": [],
+  "top2Since": {
+   "m1": null,
+   "m3": null,
+   "m6": "2026-12-16"
+  },
+  "top2Streak": {
+   "m1": 0,
+   "m3": 0,
+   "m6": 12
+  }
+ },
+ "eye": null,
+ "detail": {
+  "fetchedAt": "2027-01-01",
+  "nameKo": "헤모네틱스",
+  "nameEn": "HAEMONETICS CORP",
+  "financials": {
+   "profitLabel": "영업이익",
+   "marginLabel": "영업이익률",
+   "unit": "USD",
+   "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000313143&type=10-Q",
+   "quarters": [
+    {
+     "periodEnd": "2026-09-26",
+     "derived": false,
+     "revenue": 357759000,
+     "profit": 75120000,
+     "netIncome": 46305000,
+     "margin": 21,
+     "yoy": {
+      "revenue": 9.3,
+      "profit": 28.4,
+      "netIncome": 19.7,
+      "priorEnd": "2025-09-27"
+     }
+    },
+    {
+     "periodEnd": "2026-06-27",
+     "derived": false,
+     "revenue": 339380000,
+     "profit": 57458000,
+     "netIncome": 33010000,
+     "margin": 16.9,
+     "yoy": {
+      "revenue": 5.6,
+      "profit": 6.7,
+      "netIncome": -3,
+      "priorEnd": "2025-06-28"
+     }
+    },
+    {
+     "periodEnd": "2026-03-28",
+     "derived": true,
+     "revenue": 346351000,
+     "profit": -23025000,
+     "netIncome": -117357692,
+     "margin": -6.6,
+     "yoy": {
+      "revenue": 4.8,
+      "profit": -132.3,
+      "netIncome": -7.1,
+      "priorEnd": "2025-03-29"
+     }
+    },
+    {
+     "periodEnd": "2025-12-27",
+     "derived": false,
+     "revenue": 338967000,
+     "profit": 67396000,
+     "netIncome": 44740000,
+     "margin": 19.9,
+     "yoy": {
+      "revenue": -2.7,
+      "profit": 14.2,
+      "netIncome": 19.3,
+      "priorEnd": "2024-12-28"
+     }
+    }
+   ]
+  },
+  "news": {
+   "items": [
+    {
+     "title": "PODD vs. HAE: Which Stock Is the Better Value Option?",
+     "url": "https://www.nasdaq.com/articles/podd-vs-hae-which-stock-better-value-option",
+     "date": "2026-12-30",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Haemonetics (HAE) is a Top-Ranked Momentum Stock: Should You Buy?",
+     "url": "https://www.nasdaq.com/articles/haemonetics-hae-top-ranked-momentum-stock-should-you-buy-0",
+     "date": "2026-12-23",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Here's Why Haemonetics (HAE) is a Strong Momentum Stock",
+     "url": "https://www.nasdaq.com/articles/heres-why-haemonetics-hae-strong-momentum-stock",
+     "date": "2026-11-27",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Haemonetics Reports First European Use Of Newly CE-Marked VASCADE MVP XL; Stock Down",
+     "url": "https://www.nasdaq.com/articles/haemonetics-reports-first-european-use-newly-ce-marked-vascade-mvp-xl-stock-down",
+     "date": "2026-11-18",
+     "publisher": "RTTNews"
+    },
+    {
+     "title": "International Markets and Haemonetics (HAE): A Deep Dive for Investors",
+     "url": "https://www.nasdaq.com/articles/international-markets-and-haemonetics-hae-deep-dive-investors",
+     "date": "2026-11-09",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Haemonetics Q2 Earnings Call Highlights",
+     "url": "https://www.nasdaq.com/articles/haemonetics-q2-earnings-call-highlights",
+     "date": "2026-11-07",
+     "publisher": "MarketBeat"
+    },
+    {
+     "title": "Haemonetics (HAE) Q2 2027 Earnings Call Transcript",
+     "url": "https://www.nasdaq.com/articles/haemonetics-hae-q2-2027-earnings-call-transcript",
+     "date": "2026-11-05",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "Haemonetics Reports Q2 Fiscal 2027 Results; Raises Full-Year Revenue And Organic Growth Outlook",
+     "url": "https://www.nasdaq.com/articles/haemonetics-reports-q2-fiscal-2027-results-raises-full-year-revenue-and-organic-growth",
+     "date": "2026-11-05",
+     "publisher": "RTTNews"
+    }
+   ]
+  },
+  "filings": [
+   {
+    "form": "8-K",
+    "filingDate": "2026-11-05",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/313143/000031314326000150/hae-20261105.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-10-08",
+    "itemsKo": [
+     "Reg FD 공시"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/313143/000031314326000138/hae-20261008.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-08-18",
+    "itemsKo": [
+     "Reg FD 공시"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/313143/000031314326000135/hae-20260818.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-08-06",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/313143/000031314326000118/hae-20260806.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-07-28",
+    "itemsKo": [
+     "임원 변동",
+     "주주총회 표결",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/313143/000031314326000095/hae-20260724.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-06-05",
+    "itemsKo": [
+     "Reg FD 공시",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/313143/000031314326000057/hae-20260605.htm"
+   }
+  ],
+  "krReports": {
+   "total": 0,
+   "reports": []
+  }
+ },
+ "detailNote": null,
+ "reportPdfs": [],
+ "cnbc": [
+  {
+   "title": "Stocks making the biggest moves midday: Chipotle, Starbucks, Skydance & more",
+   "url": "https://www.cnbc.com/2026/10/08/stocks-making-the-biggest-moves-midday-cmg-sbux-skyd-mpc.html",
+   "date": "2026-10-08",
+   "publisher": "CNBC",
+   "kind": "article"
+  }
+ ],
+ "kis": {
+  "ticker": "HAE",
+  "fetchedAt": "2027-01-01",
+  "source": "한국투자증권 Open API",
+  "per": 60.23,
+  "pbr": 6.82,
+  "eps": 2.24,
+  "bps": 19.74,
+  "shares": 45537500,
+  "marketCapM": 6131,
+  "high52": 137.54,
+  "high52Date": "2026-12-30",
+  "low52": 51,
+  "low52Date": "2026-05-08",
+  "last": 134.63,
+  "prevClose": 135.49,
+  "nameKo": "헤모네틱스",
+  "nameEn": "HAEMONETICS CORP",
+  "listedOn": null,
+  "exchange": "뉴욕거래소",
+  "listedShares": 45537500
+ },
+ "estimates": {
+  "ticker": "HAE",
+  "url": "https://finance.yahoo.com/quote/HAE/analysis/",
+  "fetchedAt": "2027-01-01",
+  "source": "Yahoo Finance",
+  "periods": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "eps": 1.25,
+    "epsLow": 1.14,
+    "epsHigh": 1.35,
+    "epsYearAgo": 1.31,
+    "epsAnalysts": 12,
+    "epsGrowth": -4.3,
+    "epsCur": "USD",
+    "rev": 356857950,
+    "revAnalysts": 12,
+    "revYearAgo": 338967000,
+    "revGrowth": 5.3,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "eps": 1.59,
+    "epsLow": 1.49,
+    "epsHigh": 1.66,
+    "epsYearAgo": 1.29,
+    "epsAnalysts": 12,
+    "epsGrowth": 23.1,
+    "epsCur": "USD",
+    "rev": 387810870,
+    "revAnalysts": 12,
+    "revYearAgo": 346351000,
+    "revGrowth": 12,
+    "revCur": "USD"
+   },
+   {
+    "period": "0y",
+    "endDate": "2027-03-31",
+    "eps": 5.35,
+    "epsLow": 5.29,
+    "epsHigh": 5.42,
+    "epsYearAgo": 4.96,
+    "epsAnalysts": 12,
+    "epsGrowth": 7.8,
+    "epsCur": "USD",
+    "rev": 1443645780,
+    "revAnalysts": 12,
+    "revYearAgo": 1334027000,
+    "revGrowth": 8.2,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1y",
+    "endDate": "2028-03-31",
+    "eps": 6.27,
+    "epsLow": 5.59,
+    "epsHigh": 6.94,
+    "epsYearAgo": 5.35,
+    "epsAnalysts": 12,
+    "epsGrowth": 17.2,
+    "epsCur": "USD",
+    "rev": 1599476560,
+    "revAnalysts": 12,
+    "revYearAgo": 1443645780,
+    "revGrowth": 10.8,
+    "revCur": "USD"
+   }
+  ],
+  "changes": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "cur": "USD",
+    "now": 1.25,
+    "d7": 0.4,
+    "d30": -0.5,
+    "d90": -8.3,
+    "ago90": 1.37,
+    "up7": 0,
+    "up30": 0,
+    "down7": 1,
+    "down30": 10
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "cur": "USD",
+    "now": 1.59,
+    "d7": -0.1,
+    "d30": -0.1,
+    "d90": 5.7,
+    "ago90": 1.5,
+    "up7": 1,
+    "up30": 8,
+    "down7": 0,
+    "down30": 1
+   },
+   {
+    "period": "0y",
+    "endDate": "2027-03-31",
+    "cur": "USD",
+    "now": 5.35,
+    "d7": 0.1,
+    "d30": 0.1,
+    "d90": 0.7,
+    "ago90": 5.31,
+    "up7": 1,
+    "up30": 7,
+    "down7": 0,
+    "down30": 3
+   },
+   {
+    "period": "+1y",
+    "endDate": "2028-03-31",
+    "cur": "USD",
+    "now": 6.27,
+    "d7": 0,
+    "d30": 0,
+    "d90": 8.5,
+    "ago90": 5.78,
+    "up7": 1,
+    "up30": 9,
+    "down7": 0,
+    "down30": 2
+   }
+  ],
+  "surprises": [
+   {
+    "quarter": "2026-09-30",
+    "actual": 1.35,
+    "estimate": 1.29,
+    "surprisePct": 4.6,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-06-30",
+    "actual": 1.14,
+    "estimate": 1.08,
+    "surprisePct": 5.9,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-03-31",
+    "actual": 1.29,
+    "estimate": 1.27,
+    "surprisePct": 1.4,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2025-12-31",
+    "actual": 1.31,
+    "estimate": 1.25,
+    "surprisePct": 4.8,
+    "cur": "USD"
+   }
+  ],
+  "beats": 4,
+  "ratings": {
+   "upgrades": 1,
+   "downgrades": 0,
+   "initiations": 1,
+   "ptRaised": 9,
+   "ptLowered": 0,
+   "total": 10,
+   "recent": [
+    {
+     "date": "2026-12-22",
+     "firm": "Mizuho",
+     "action": "main",
+     "from": "Outperform",
+     "to": "Outperform",
+     "ptAction": "Raises",
+     "pt": 185,
+     "ptPrior": 165
+    },
+    {
+     "date": "2026-12-17",
+     "firm": "JP Morgan",
+     "action": "up",
+     "from": "Neutral",
+     "to": "Overweight",
+     "ptAction": "Raises",
+     "pt": 145,
+     "ptPrior": 125
+    },
+    {
+     "date": "2026-11-16",
+     "firm": "Citizens",
+     "action": "main",
+     "from": "Market Outperform",
+     "to": "Market Outperform",
+     "ptAction": "Raises",
+     "pt": 144,
+     "ptPrior": 115
+    },
+    {
+     "date": "2026-11-13",
+     "firm": "Jefferies",
+     "action": "init",
+     "from": null,
+     "to": "Buy",
+     "ptAction": "Announces",
+     "pt": 150,
+     "ptPrior": null
+    },
+    {
+     "date": "2026-11-06",
+     "firm": "Citigroup",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Raises",
+     "pt": 149,
+     "ptPrior": 123
+    },
+    {
+     "date": "2026-11-06",
+     "firm": "Barrington Research",
+     "action": "main",
+     "from": "Outperform",
+     "to": "Outperform",
+     "ptAction": "Raises",
+     "pt": 145,
+     "ptPrior": 140
+    },
+    {
+     "date": "2026-11-05",
+     "firm": "BTIG",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Raises",
+     "pt": 142,
+     "ptPrior": 130
+    },
+    {
+     "date": "2026-10-09",
+     "firm": "Barrington Research",
+     "action": "main",
+     "from": "Outperform",
+     "to": "Outperform",
+     "ptAction": "Raises",
+     "pt": 140,
+     "ptPrior": 118
+    },
+    {
+     "date": "2026-10-09",
+     "firm": "Mizuho",
+     "action": "main",
+     "from": "Outperform",
+     "to": "Outperform",
+     "ptAction": "Raises",
+     "pt": 140,
+     "ptPrior": 95
+    },
+    {
+     "date": "2026-10-08",
+     "firm": "BTIG",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Raises",
+     "pt": 130,
+     "ptPrior": 110
+    }
+   ]
+  },
+  "nextEarnings": {
+   "date": "2027-02-04",
+   "upcoming": true,
+   "estimated": true
+  }
+ },
+ "chart": {
+  "lastBar": "2026-12-31",
+  "numbers": {
+   "price": 134.63,
+   "ma20": 130.66,
+   "ma50": 124.71,
+   "ma150": 102.74,
+   "distMA50": 7.95,
+   "periodHigh": 137.54,
+   "pullbackFromHigh": -2.12,
+   "volRatio20": 0.84,
+   "dryUpRatio": 0.92
+  },
+  "last10": [
+   {
+    "d": "2026-12-17",
+    "o": 133.23,
+    "h": 134.48,
+    "l": 130.79,
+    "c": 133.67,
+    "v": 746400,
+    "clsPos": 78,
+    "gapPct": 1.65
+   },
+   {
+    "d": "2026-12-18",
+    "o": 133.75,
+    "h": 134.94,
+    "l": 132.06,
+    "c": 133.04,
+    "v": 1105900,
+    "clsPos": 34,
+    "gapPct": 0.06
+   },
+   {
+    "d": "2026-12-21",
+    "o": 133.26,
+    "h": 134.99,
+    "l": 132,
+    "c": 134.36,
+    "v": 478800,
+    "clsPos": 79,
+    "gapPct": 0.17
+   },
+   {
+    "d": "2026-12-22",
+    "o": 135.4,
+    "h": 135.52,
+    "l": 133.14,
+    "c": 133.54,
+    "v": 435400,
+    "clsPos": 17,
+    "gapPct": 0.77
+   },
+   {
+    "d": "2026-12-23",
+    "o": 134.65,
+    "h": 136.35,
+    "l": 133.82,
+    "c": 133.9,
+    "v": 502100,
+    "clsPos": 3,
+    "gapPct": 0.83
+   },
+   {
+    "d": "2026-12-24",
+    "o": 134.5,
+    "h": 135.68,
+    "l": 134,
+    "c": 134.65,
+    "v": 221400,
+    "clsPos": 39,
+    "gapPct": 0.45
+   },
+   {
+    "d": "2026-12-28",
+    "o": 133.24,
+    "h": 135.94,
+    "l": 133.24,
+    "c": 134.94,
+    "v": 635900,
+    "clsPos": 63,
+    "gapPct": -1.05
+   },
+   {
+    "d": "2026-12-29",
+    "o": 134.89,
+    "h": 137.19,
+    "l": 133.43,
+    "c": 137.03,
+    "v": 524400,
+    "clsPos": 96,
+    "gapPct": -0.04
+   },
+   {
+    "d": "2026-12-30",
+    "o": 137,
+    "h": 137.54,
+    "l": 134.24,
+    "c": 135.49,
+    "v": 698900,
+    "clsPos": 38,
+    "gapPct": -0.02
+   },
+   {
+    "d": "2026-12-31",
+    "o": 134.97,
+    "h": 135.48,
+    "l": 133.81,
+    "c": 134.63,
+    "v": 466800,
+    "clsPos": 49,
+    "gapPct": -0.38
+   }
+  ],
+  "png3m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/HAE-3m.png",
+  "png6m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/HAE-6m.png"
+ },
+ "market": {
+  "verdict": "green",
+  "ko": "🟢 10일선이 20일선을 넘은 지 4일째, 둘 다 오르는 중 — 새로 사기 가장 좋은 구간",
+  "finraKo": "🟢 빚내서 산 주식(마진부채)이 1년 전보다 +12.1% — 정상 범위",
+  "finraLevel": "normal"
+ },
+ "nDeep": {
+  "nVerdict": "부분 충족",
+  "headline": "CSL 미국 전 센터 전환 계약과 PerQseal Elite 미국 승인 — 아직 매출로 분리되지 않은 초기",
+  "researchedOn": "2026-11-07"
+ }
+}

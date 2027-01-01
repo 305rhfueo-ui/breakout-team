@@ -50,7 +50,7 @@
   }
  },
  "detail": {
-  "fetchedAt": "2027-01-01",
+  "fetchedAt": "2027-01-02",
   "nameKo": "클라우드플레어",
   "nameEn": "CLOUDFLARE INC",
   "financials": {
@@ -119,6 +119,12 @@
   },
   "news": {
    "items": [
+    {
+     "title": "Cloudflare (NET) Falls More Steeply Than Broader Market: What Investors Need to Know",
+     "url": "https://www.nasdaq.com/articles/cloudflare-net-falls-more-steeply-broader-market-what-investors-need-know",
+     "date": "2026-12-31",
+     "publisher": "Zacks"
+    },
     {
      "title": "Cloudflare, Inc. (NET) is Attracting Investor Attention: Here is What You Should Know",
      "url": "https://www.nasdaq.com/articles/cloudflare-inc-net-attracting-investor-attention-here-what-you-should-know-0",
@@ -225,7 +231,7 @@
      "analyst": "심지현",
      "title": "[클라우드플레어 (NYS:NET)] 네트워크, 엣지 인프라, 보안, 이제는 CPU 계약 테마까지",
      "summary": "- 미국 비공개 대형 AI 기업과 7년 86억달러 계약 발표- CPU 인프라 계약 모멘텀으로 사업 영역 확대- 양자내성암호 전환 가속에 따른 보안 수요 관심 증폭",
-     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmlzlmglmlizkegcgqcece.pdf",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmlzlmglmlizkegcgqcecg.pdf",
      "pages": "1"
     }
    ]

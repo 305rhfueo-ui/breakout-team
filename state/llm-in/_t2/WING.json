@@ -50,7 +50,7 @@
   }
  },
  "detail": {
-  "fetchedAt": "2026-12-31",
+  "fetchedAt": "2027-01-02",
   "nameKo": "윙스톱",
   "nameEn": "WINGSTOP INC",
   "financials": {
@@ -120,6 +120,12 @@
   "news": {
    "items": [
     {
+     "title": "Is Wingstop Stock a Buy Right Now?",
+     "url": "https://www.nasdaq.com/articles/wingstop-stock-buy-right-now",
+     "date": "2026-12-31",
+     "publisher": "The Motley Fool"
+    },
+    {
      "title": "Wingstop (WING) Is Considered a Good Investment by Brokers: Is That True?",
      "url": "https://www.nasdaq.com/articles/wingstop-wing-considered-good-investment-brokers-true",
      "date": "2026-12-28",
@@ -160,12 +166,6 @@
      "url": "https://www.nasdaq.com/articles/here-what-know-beyond-why-wingstop-inc-wing-trending-stock",
      "date": "2026-11-05",
      "publisher": "Zacks"
-    },
-    {
-     "title": "Why Wingstop Stock Keeps Going Up",
-     "url": "https://www.nasdaq.com/articles/why-wingstop-stock-keeps-going",
-     "date": "2026-11-02",
-     "publisher": "The Motley Fool"
     }
    ]
   },
@@ -239,7 +239,7 @@
      "analyst": "장문영",
      "title": "[윙스톱 (NAS:WING)] 수요 회복 점검 필요",
      "summary": "- 1Q 소비자 지출 둔화가 지속되며 동일매장매출(SSS) 성장률은 YoY 8.7% 감소, 수요 약화가 뚜렷하게 나타난 구간- 다만, 공격적인 출점이 이를 상쇄하며 외형 성장 유지. 이번 분기 97개 매장이 순증된 가운데, 매출액은 YoY 7.4% 증가한 $1억 8,370만을 기록- 단기적으로 주가의 유의미한 반등보다 박스권 흐름 이어질 가능성 우세. SSSG 회복 여부가 확인되는 시점까지는 관망 전략이 유효하다고 판단",
-     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqqqzcqxmmegzzmgcgxegie.pdf",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqqqzcqxmmegzzmgcgqcecg.pdf",
      "pages": "4"
     },
     {
@@ -248,7 +248,7 @@
      "analyst": "장문영",
      "title": "[윙스톱 (NAS:WING)] 확장의 시간",
      "summary": "- 4Q 회계상 매출은 $1.76억으로 컨센서스를 하회했으며, 동일매장매출은 전년 대비 5.8% 감소해 부진함 지속되는 모습- 출점 중심 성장과 디지털 인프라 확대를 통한 실적 개선 가능성을 감안할 때 구조적 성장 스토리는 유효한 상황- 이에 따라 단기 밸류 부담은 상당 부분 완화된 반면, 중장기적 재평가 가능성은 여전히 존재",
-     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqqezkilqmqemgkgcgxegie.pdf",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqqezkilqmqemgkgcgqcecg.pdf",
      "pages": "4"
     }
    ]

@@ -2,6 +2,12 @@
  "ticker": "TRGP",
  "news": [
   {
+   "title": "Here's Why Targa Resources, Inc. (TRGP) is a Strong Growth Stock",
+   "url": "https://www.nasdaq.com/articles/heres-why-targa-resources-inc-trgp-strong-growth-stock",
+   "date": "2027-01-01",
+   "publisher": "Zacks"
+  },
+  {
    "title": "Why Targa Resources, Inc. (TRGP) is a Top Growth Stock for the Long-Term",
    "url": "https://www.nasdaq.com/articles/why-targa-resources-inc-trgp-top-growth-stock-long-term",
    "date": "2026-12-04",
@@ -18,12 +24,6 @@
    "url": "https://www.nasdaq.com/articles/what-targa-resources-trgp-said-its-q3-earnings-call",
    "date": "2026-11-08",
    "publisher": "MarketBeat"
-  },
-  {
-   "title": "Targa Resources (TRGP) Reports Q3 Earnings: What Key Metrics Have to Say",
-   "url": "https://www.nasdaq.com/articles/targa-resources-trgp-reports-q3-earnings-what-key-metrics-have-say",
-   "date": "2026-11-05",
-   "publisher": "Zacks"
   },
   {
    "title": "Is Targa Resources (TRGP) Fully Priced After The Kinetik Deal?",
@@ -158,7 +158,7 @@
  "site": {
   "targetStatus": false,
   "saleCy": 14.33,
-  "saleNy": 26.27,
+  "saleNy": 21,
   "epsCy": 30.96,
   "epsNy": 1.26,
   "cyTrend": 0.77,

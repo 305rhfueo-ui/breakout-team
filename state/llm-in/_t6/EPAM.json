@@ -1,0 +1,749 @@
+{
+ "ticker": "EPAM",
+ "date": "2027-01-02",
+ "session": "2026-12-31",
+ "source": "list",
+ "plan": {
+  "ticker": "EPAM",
+  "name": "이팸 시스템스",
+  "sector": "Technology",
+  "industry": "Information Technology Services",
+  "price": 159.6199951171875,
+  "grade": "C",
+  "state": "pre",
+  "pivot": 172.66,
+  "stop": 168.38,
+  "distToPivotPct": -7.55,
+  "distToPivotAdr": -2.82,
+  "riskPerSharePct": 2.48,
+  "adrPct": 2.68,
+  "extensionAdr": 0.75,
+  "breakDate": null,
+  "metrics": {
+   "baseBars": 24,
+   "baseWeeks": 4.8,
+   "depthPct": 16.9,
+   "priorMovePct": 65.5,
+   "higherLows": 0,
+   "contraction": 0.55,
+   "closeRange10Adr": 2.4,
+   "surf10": 0.75,
+   "surf20": 0.57,
+   "slope20": -0.91,
+   "baseLow": 143.47,
+   "lastSwingLow": 143.47
+  },
+  "reasons": [
+   "선행 상승 +65%",
+   "베이스 4.8주",
+   "깊이 16.9%",
+   "✗ 저점 상승 0회",
+   "진폭 0.55배 · 10일 종가폭 2.4 ADR",
+   "10일선 +0.7 ADR · 20일선 +0.6 ADR",
+   "✗ 20일선 기울기 -0.91%"
+  ],
+  "earnings": null
+ },
+ "site": {
+  "rs": {
+   "m1": {
+    "v": -0.03194196740790835,
+    "pct": 49.368800721370604
+   },
+   "m3": {
+    "v": 0.5866016072763092,
+    "pct": 99.14337240757439
+   },
+   "m6": {
+    "v": 0.9144398209245598,
+    "pct": 99.23354373309287
+   }
+  },
+  "ret1m": -3.58,
+  "ret3m": 46.03,
+  "ret6m": 84.79,
+  "marketCap": "8.14B",
+  "volx": 0.63,
+  "volSurgeWk": 1.23,
+  "high52": 71.73,
+  "newHigh52": false,
+  "adr": 2.68,
+  "div50": 3.59,
+  "div200": 33.88,
+  "targetStatus": false,
+  "saleCy": 3.66,
+  "saleNy": 3.23,
+  "epsCy": 15.5,
+  "epsNy": 7.75,
+  "cyTrend": 0.01,
+  "nyTrend": -0.04,
+  "est": {
+   "cyCur": 13.28266,
+   "cy30": 13.28161,
+   "nyCur": 14.31197,
+   "ny30": 14.31828
+  },
+  "fs": {
+   "sale": [
+    4.53,
+    7.56,
+    12.75
+   ],
+   "ni": [
+    16.99,
+    12.3,
+    5.86
+   ],
+   "opm": [
+    10.76,
+    8.34,
+    10.6
+   ],
+   "updated": "2026-09-08 06:03:53"
+  },
+  "qualifiedBy": [],
+  "top2Since": {
+   "m1": null,
+   "m3": "2026-12-29",
+   "m6": "2026-12-08"
+  },
+  "top2Streak": {
+   "m1": 0,
+   "m3": 3,
+   "m6": 18
+  }
+ },
+ "eye": {
+  "score": 10,
+  "reasons": [
+   "최근 2주 가격 흔들림이 그 전 2주의 0.55배로 줄었다",
+   "최근 1주는 더 조용하다(그 전 1주의 0.69배)",
+   "최근 1주 거래량이 한 달 평균의 0.46배로 줄었다(팔 사람이 줄어듦)",
+   "가격 변동폭이 최근 석 달 중 가장 좁은 수준(0.14, 최저 0.11)",
+   "넘어야 할 선 $165.27 바로 아래(-3.42%)",
+   "최근 2주 종가가 2% 안에서만 움직였다"
+  ],
+  "resistance": 165.27
+ },
+ "detail": {
+  "fetchedAt": "2027-01-02",
+  "nameKo": "이팸 시스템스",
+  "nameEn": "EPAM SYS INC",
+  "financials": {
+   "profitLabel": "영업이익",
+   "marginLabel": "영업이익률",
+   "unit": "USD",
+   "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001352010&type=10-Q",
+   "quarters": [
+    {
+     "periodEnd": "2026-09-30",
+     "derived": false,
+     "revenue": 1426430000,
+     "profit": 175928000,
+     "netIncome": 130311000,
+     "margin": 12.3,
+     "yoy": {
+      "revenue": 2.3,
+      "profit": 21.4,
+      "netIncome": 22,
+      "priorEnd": "2025-09-30"
+     }
+    },
+    {
+     "periodEnd": "2026-06-30",
+     "derived": false,
+     "revenue": 1414767000,
+     "profit": 152222000,
+     "netIncome": 102979000,
+     "margin": 10.8,
+     "yoy": {
+      "revenue": 4.5,
+      "profit": 20.4,
+      "netIncome": 17,
+      "priorEnd": "2025-06-30"
+     }
+    },
+    {
+     "periodEnd": "2026-03-31",
+     "derived": false,
+     "revenue": 1400061000,
+     "profit": 116768000,
+     "netIncome": 82521000,
+     "margin": 8.3,
+     "yoy": {
+      "revenue": 7.6,
+      "profit": 17.6,
+      "netIncome": 12.3,
+      "priorEnd": "2025-03-31"
+     }
+    },
+    {
+     "periodEnd": "2025-12-31",
+     "derived": true,
+     "revenue": 1407548000,
+     "profit": 149254000,
+     "netIncome": 109354000,
+     "margin": 10.6,
+     "yoy": {
+      "revenue": 12.8,
+      "profit": 9.3,
+      "netIncome": 5.9,
+      "priorEnd": "2024-12-31"
+     }
+    }
+   ]
+  },
+  "news": {
+   "items": [
+    {
+     "title": "Here's Why Epam (EPAM) is a Strong Value Stock",
+     "url": "https://www.nasdaq.com/articles/heres-why-epam-epam-strong-value-stock",
+     "date": "2026-12-25",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Here's Why Epam (EPAM) is a Strong Growth Stock",
+     "url": "https://www.nasdaq.com/articles/heres-why-epam-epam-strong-growth-stock-0",
+     "date": "2026-12-22",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "EPAM Announces Principal Founder Arkadiy Dobkin to Step Down from the Board After more than 33 Years with the Company Chandra McMahon to become Board Chair on January 1, 2027",
+     "url": "https://www.nasdaq.com/articles/epam-announces-principal-founder-arkadiy-dobkin-step-down-board-after-more-33-years",
+     "date": "2026-12-08",
+     "publisher": "Fintel"
+    },
+    {
+     "title": "Why Epam (EPAM) is a Top Momentum Stock for the Long-Term",
+     "url": "https://www.nasdaq.com/articles/why-epam-epam-top-momentum-stock-long-term",
+     "date": "2026-12-02",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Here's Why Epam (EPAM) is a Strong Value Stock",
+     "url": "https://www.nasdaq.com/articles/heres-why-epam-epam-strong-value-stock-2",
+     "date": "2026-11-27",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Epam (EPAM) Just Flashed Golden Cross Signal: Do You Buy?",
+     "url": "https://www.nasdaq.com/articles/epam-epam-just-flashed-golden-cross-signal-do-you-buy",
+     "date": "2026-11-23",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Here's Why Epam (EPAM) is a Strong Momentum Stock",
+     "url": "https://www.nasdaq.com/articles/heres-why-epam-epam-strong-momentum-stock",
+     "date": "2026-11-16",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Why Epam (EPAM) is a Top Value Stock for the Long-Term",
+     "url": "https://www.nasdaq.com/articles/why-epam-epam-top-value-stock-long-term",
+     "date": "2026-11-11",
+     "publisher": "Zacks"
+    }
+   ]
+  },
+  "filings": [
+   {
+    "form": "8-K",
+    "filingDate": "2026-12-08",
+    "itemsKo": [
+     "임원 변동",
+     "Reg FD 공시",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1352010/000135201026000060/epam-20261202.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-11-10",
+    "itemsKo": [
+     "중요 계약 체결",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1352010/000135201026000057/epam-20261109.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-11-05",
+    "itemsKo": [
+     "실적 발표",
+     "기타 중요사건",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1352010/000135201026000048/epam-20261104.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-08-06",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1352010/000135201026000043/epam-20260806.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-05-26",
+    "itemsKo": [
+     "임원 변동",
+     "5.03",
+     "주주총회 표결",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1352010/000135201026000034/epam-20260521.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-05-07",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1352010/000135201026000026/epam-20260507.htm"
+   }
+  ],
+  "krReports": {
+   "total": 0,
+   "reports": []
+  }
+ },
+ "detailNote": null,
+ "reportPdfs": [],
+ "cnbc": [],
+ "kis": {
+  "ticker": "EPAM",
+  "fetchedAt": "2027-01-01",
+  "source": "한국투자증권 Open API",
+  "per": 19.87,
+  "pbr": 2.25,
+  "eps": 8,
+  "bps": 70.64,
+  "shares": 51023300,
+  "marketCapM": 8113,
+  "high52": 222.53,
+  "high52Date": "2026-01-15",
+  "low52": 73.055,
+  "low52Date": "2026-06-22",
+  "last": 159,
+  "prevClose": 159.65,
+  "nameKo": "이팸 시스템스",
+  "nameEn": "EPAM SYS INC",
+  "listedOn": null,
+  "exchange": "뉴욕거래소",
+  "listedShares": 51023300
+ },
+ "estimates": {
+  "ticker": "EPAM",
+  "url": "https://finance.yahoo.com/quote/EPAM/analysis/",
+  "fetchedAt": "2027-01-01",
+  "source": "Yahoo Finance",
+  "periods": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "eps": 3.54,
+    "epsLow": 3.49,
+    "epsHigh": 3.6,
+    "epsYearAgo": 3.26,
+    "epsAnalysts": 16,
+    "epsGrowth": 8.6,
+    "epsCur": "USD",
+    "rev": 1415087460,
+    "revAnalysts": 14,
+    "revYearAgo": 1407548000,
+    "revGrowth": 0.5,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "eps": 3.13,
+    "epsLow": 2.89,
+    "epsHigh": 3.44,
+    "epsYearAgo": 2.86,
+    "epsAnalysts": 14,
+    "epsGrowth": 9.3,
+    "epsCur": "USD",
+    "rev": 1422780160,
+    "revAnalysts": 13,
+    "revYearAgo": 1400061000,
+    "revGrowth": 1.6,
+    "revCur": "USD"
+   },
+   {
+    "period": "0y",
+    "endDate": "2026-12-31",
+    "eps": 13.28,
+    "epsLow": 13.23,
+    "epsHigh": 13.33,
+    "epsYearAgo": 11.5,
+    "epsAnalysts": 19,
+    "epsGrowth": 15.5,
+    "epsCur": "USD",
+    "rev": 5656743850,
+    "revAnalysts": 19,
+    "revYearAgo": 5457056000,
+    "revGrowth": 3.7,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1y",
+    "endDate": "2027-12-31",
+    "eps": 14.31,
+    "epsLow": 12.4,
+    "epsHigh": 15.2,
+    "epsYearAgo": 13.28,
+    "epsAnalysts": 19,
+    "epsGrowth": 7.8,
+    "epsCur": "USD",
+    "rev": 5839386860,
+    "revAnalysts": 19,
+    "revYearAgo": 5656743850,
+    "revGrowth": 3.2,
+    "revCur": "USD"
+   }
+  ],
+  "changes": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "cur": "USD",
+    "now": 3.54,
+    "d7": 0,
+    "d30": 0,
+    "d90": 0.8,
+    "ago90": 3.51,
+    "up7": 13,
+    "up30": 14,
+    "down7": 3,
+    "down30": 3
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "cur": "USD",
+    "now": 3.13,
+    "d7": -0.1,
+    "d30": -0.7,
+    "d90": 0.8,
+    "ago90": 3.1,
+    "up7": 8,
+    "up30": 8,
+    "down7": 5,
+    "down30": 5
+   },
+   {
+    "period": "0y",
+    "endDate": "2026-12-31",
+    "cur": "USD",
+    "now": 13.28,
+    "d7": 0,
+    "d30": 0,
+    "d90": 1,
+    "ago90": 13.15,
+    "up7": 18,
+    "up30": 18,
+    "down7": 1,
+    "down30": 1
+   },
+   {
+    "period": "+1y",
+    "endDate": "2027-12-31",
+    "cur": "USD",
+    "now": 14.31,
+    "d7": -0.1,
+    "d30": 0,
+    "d90": 1.8,
+    "ago90": 14.06,
+    "up7": 14,
+    "up30": 14,
+    "down7": 4,
+    "down30": 5
+   }
+  ],
+  "surprises": [
+   {
+    "quarter": "2026-09-30",
+    "actual": 3.51,
+    "estimate": 3.41,
+    "surprisePct": 3.1,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-06-30",
+    "actual": 3.38,
+    "estimate": 3.14,
+    "surprisePct": 7.6,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-03-31",
+    "actual": 2.86,
+    "estimate": 2.75,
+    "surprisePct": 3.8,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2025-12-31",
+    "actual": 3.26,
+    "estimate": 3.16,
+    "surprisePct": 3.2,
+    "cur": "USD"
+   }
+  ],
+  "beats": 4,
+  "ratings": {
+   "upgrades": 0,
+   "downgrades": 0,
+   "initiations": 0,
+   "ptRaised": 12,
+   "ptLowered": 1,
+   "total": 13,
+   "recent": [
+    {
+     "date": "2026-12-23",
+     "firm": "TD Cowen",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Lowers",
+     "pt": 188,
+     "ptPrior": 190
+    },
+    {
+     "date": "2026-12-03",
+     "firm": "Wells Fargo",
+     "action": "main",
+     "from": "Overweight",
+     "to": "Overweight",
+     "ptAction": "Raises",
+     "pt": 192,
+     "ptPrior": 176
+    },
+    {
+     "date": "2026-11-11",
+     "firm": "Citigroup",
+     "action": "main",
+     "from": "Neutral",
+     "to": "Neutral",
+     "ptAction": "Raises",
+     "pt": 172,
+     "ptPrior": 140
+    },
+    {
+     "date": "2026-11-06",
+     "firm": "Truist Securities",
+     "action": "main",
+     "from": "Hold",
+     "to": "Hold",
+     "ptAction": "Raises",
+     "pt": 150,
+     "ptPrior": 110
+    },
+    {
+     "date": "2026-11-06",
+     "firm": "Wedbush",
+     "action": "main",
+     "from": "Neutral",
+     "to": "Neutral",
+     "ptAction": "Raises",
+     "pt": 160,
+     "ptPrior": 99
+    },
+    {
+     "date": "2026-11-06",
+     "firm": "Guggenheim",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Raises",
+     "pt": 190,
+     "ptPrior": 160
+    },
+    {
+     "date": "2026-11-06",
+     "firm": "Wells Fargo",
+     "action": "main",
+     "from": "Overweight",
+     "to": "Overweight",
+     "ptAction": "Raises",
+     "pt": 176,
+     "ptPrior": 156
+    },
+    {
+     "date": "2026-11-06",
+     "firm": "Susquehanna",
+     "action": "main",
+     "from": "Positive",
+     "to": "Positive",
+     "ptAction": "Raises",
+     "pt": 190,
+     "ptPrior": 146
+    },
+    {
+     "date": "2026-11-05",
+     "firm": "Needham",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Raises",
+     "pt": 200,
+     "ptPrior": 120
+    },
+    {
+     "date": "2026-11-04",
+     "firm": "Morgan Stanley",
+     "action": "main",
+     "from": "Equal-Weight",
+     "to": "Equal-Weight",
+     "ptAction": "Raises",
+     "pt": 140,
+     "ptPrior": 97
+    }
+   ]
+  },
+  "nextEarnings": {
+   "date": "2027-02-18",
+   "upcoming": true,
+   "estimated": true
+  }
+ },
+ "chart": {
+  "lastBar": "2026-12-31",
+  "numbers": {
+   "price": 159.62,
+   "ma20": 157.18,
+   "ma50": 154.08,
+   "ma150": 119.47,
+   "distMA50": 3.59,
+   "periodHigh": 269,
+   "pullbackFromHigh": -40.66,
+   "volRatio20": 0.62,
+   "dryUpRatio": 0.46
+  },
+  "last10": [
+   {
+    "d": "2026-12-17",
+    "o": 146.94,
+    "h": 149.32,
+    "l": 145.59,
+    "c": 149.23,
+    "v": 925300,
+    "clsPos": 98,
+    "gapPct": 0.47
+   },
+   {
+    "d": "2026-12-18",
+    "o": 150.14,
+    "h": 154.72,
+    "l": 150.14,
+    "c": 153.62,
+    "v": 1815100,
+    "clsPos": 76,
+    "gapPct": 0.61
+   },
+   {
+    "d": "2026-12-21",
+    "o": 154.62,
+    "h": 157.33,
+    "l": 153.29,
+    "c": 156.07,
+    "v": 869900,
+    "clsPos": 69,
+    "gapPct": 0.65
+   },
+   {
+    "d": "2026-12-22",
+    "o": 156.64,
+    "h": 157.51,
+    "l": 154.52,
+    "c": 157.21,
+    "v": 1084200,
+    "clsPos": 90,
+    "gapPct": 0.37
+   },
+   {
+    "d": "2026-12-23",
+    "o": 155.97,
+    "h": 157.39,
+    "l": 155.25,
+    "c": 155.83,
+    "v": 739500,
+    "clsPos": 27,
+    "gapPct": -0.79
+   },
+   {
+    "d": "2026-12-24",
+    "o": 156.99,
+    "h": 157.65,
+    "l": 155.39,
+    "c": 156.64,
+    "v": 161800,
+    "clsPos": 55,
+    "gapPct": 0.74
+   },
+   {
+    "d": "2026-12-28",
+    "o": 156.25,
+    "h": 160,
+    "l": 156.18,
+    "c": 157.47,
+    "v": 537100,
+    "clsPos": 34,
+    "gapPct": -0.25
+   },
+   {
+    "d": "2026-12-29",
+    "o": 157.68,
+    "h": 159.23,
+    "l": 157.12,
+    "c": 158.88,
+    "v": 382800,
+    "clsPos": 83,
+    "gapPct": 0.13
+   },
+   {
+    "d": "2026-12-30",
+    "o": 158.71,
+    "h": 160.8,
+    "l": 158.71,
+    "c": 159.65,
+    "v": 446200,
+    "clsPos": 45,
+    "gapPct": -0.11
+   },
+   {
+    "d": "2026-12-31",
+    "o": 159,
+    "h": 160.25,
+    "l": 158.52,
+    "c": 159.62,
+    "v": 558000,
+    "clsPos": 64,
+    "gapPct": -0.41
+   }
+  ],
+  "png3m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/EPAM-3m.png",
+  "png6m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/EPAM-6m.png"
+ },
+ "market": {
+  "verdict": "green",
+  "ko": "🟢 10일선이 20일선을 넘은 지 4일째, 둘 다 오르는 중 — 새로 사기 가장 좋은 구간",
+  "finraKo": "🟢 빚내서 산 주식(마진부채)이 1년 전보다 +12.1% — 정상 범위",
+  "finraLevel": "normal"
+ },
+ "nDeep": {
+  "nVerdict": "부분 충족",
+  "headline": "새 Frontier AI 서비스는 아직 매출 숫자 없음 — 지금 성장은 금융·제약 대형 고객과 비용 절감",
+  "researchedOn": "2026-11-07"
+ }
+}

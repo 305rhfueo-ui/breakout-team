@@ -51,7 +51,7 @@
   }
  },
  "detail": {
-  "fetchedAt": "2027-01-01",
+  "fetchedAt": "2027-01-02",
   "nameKo": "옥타",
   "nameEn": "OKTA INC",
   "financials": {
@@ -121,6 +121,12 @@
   "news": {
    "items": [
     {
+     "title": "Fastly vs. Okta: Here's What Revenue Trends Tell Investors About These Growth Stocks",
+     "url": "https://www.nasdaq.com/articles/fastly-vs-okta-heres-what-revenue-trends-tell-investors-about-these-growth-stocks",
+     "date": "2027-01-01",
+     "publisher": "The Motley Fool"
+    },
+    {
      "title": "Okta vs. UiPath: Which Software Infrastructure Stock Is a Better Buy for 2027?",
      "url": "https://www.nasdaq.com/articles/okta-vs-uipath-which-software-infrastructure-stock-better-buy-2027",
      "date": "2026-12-31",
@@ -137,12 +143,6 @@
      "url": "https://www.nasdaq.com/articles/it-worth-investing-okta-okta-based-wall-streets-bullish-views",
      "date": "2026-12-30",
      "publisher": "Zacks"
-    },
-    {
-     "title": "Why Okta Stock Rallied on Tuesday",
-     "url": "https://www.nasdaq.com/articles/why-okta-stock-rallied-tuesday-0",
-     "date": "2026-12-29",
-     "publisher": "The Motley Fool"
     }
    ]
   },
@@ -220,7 +220,7 @@
      "analyst": "김승혁",
      "title": "[옥타 (NAS:OKTA)] AI 에이전트 시대가 여는 기회",
      "summary": "- Okta는 기업용 Identity 보안 플랫폼, 벤더 중립성과 폭넓은 연동 생태계가 강점- 대형 고객 강세와 OIG 중심 신제품 판매 증가로 Q2 호실적 및 cRPO 성장 재가속- AI 에이전트는 초기 대형 계약과 개방형 표준 선점 진행 중, 중장기 성장 동력 기대",
-     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlmxlzgkgmikeggcgqcece.pdf",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlmxlzgkgmikeggcgqcecg.pdf",
      "pages": "6"
     }
    ]

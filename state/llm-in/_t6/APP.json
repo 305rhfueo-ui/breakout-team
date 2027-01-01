@@ -1,0 +1,822 @@
+{
+ "ticker": "APP",
+ "date": "2027-01-02",
+ "session": "2026-12-31",
+ "source": "list",
+ "plan": {
+  "ticker": "APP",
+  "name": "앱러빈",
+  "sector": "Communication Services",
+  "industry": "Advertising Agencies",
+  "price": 493.24,
+  "grade": "—",
+  "state": "none",
+  "pivot": null,
+  "stop": null,
+  "distToPivotPct": null,
+  "distToPivotAdr": null,
+  "riskPerSharePct": null,
+  "adrPct": 5.2,
+  "extensionAdr": 0.05,
+  "breakDate": null,
+  "metrics": null,
+  "reasons": [
+   "쉬는 구간 없음"
+  ],
+  "earnings": null
+ },
+ "site": {
+  "rs": {
+   "m1": {
+    "v": 0.17166936037454852,
+    "pct": 97.61045987376015
+   },
+   "m3": {
+    "v": 0.8956314000135926,
+    "pct": 99.86474301172227
+   },
+   "m6": {
+    "v": 0.18034405552569982,
+    "pct": 76.14968440036068
+   }
+  },
+  "ret1m": 16.78,
+  "ret3m": 76.93,
+  "ret6m": 11.38,
+  "marketCap": "163.42B",
+  "volx": 0.61,
+  "volSurgeWk": 1.04,
+  "high52": 72.16,
+  "newHigh52": false,
+  "adr": 5.2,
+  "div50": 26.75,
+  "div200": 21.81,
+  "targetStatus": false,
+  "saleCy": 52.18,
+  "saleNy": 26.51,
+  "epsCy": 67.2,
+  "epsNy": 27.81,
+  "cyTrend": 0.25,
+  "nyTrend": 0.53,
+  "est": {
+   "cyCur": 16.30225,
+   "cy30": 16.2623,
+   "nyCur": 20.83553,
+   "ny30": 20.72582
+  },
+  "fs": {
+   "sale": [
+    52.82,
+    58.97,
+    167.52
+   ],
+   "ni": [
+    54.54,
+    109.16,
+    83.51
+   ],
+   "opm": [
+    77.68,
+    78.15,
+    76.92
+   ],
+   "updated": "2026-09-08 07:49:38"
+  },
+  "qualifiedBy": [
+   "3mo"
+  ],
+  "top2Since": {
+   "m1": null,
+   "m3": "2026-12-11",
+   "m6": null
+  },
+  "top2Streak": {
+   "m1": 0,
+   "m3": 15,
+   "m6": 0
+  }
+ },
+ "eye": null,
+ "detail": {
+  "fetchedAt": "2027-01-01",
+  "nameKo": "앱러빈",
+  "nameEn": "APPLOVIN CORP",
+  "financials": {
+   "profitLabel": "영업이익",
+   "marginLabel": "영업이익률",
+   "unit": "USD",
+   "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001751008&type=10-Q",
+   "quarters": [
+    {
+     "periodEnd": "2026-09-30",
+     "derived": false,
+     "revenue": 2184815000,
+     "profit": 1708968000,
+     "netIncome": 1438902000,
+     "margin": 78.2,
+     "yoy": {
+      "revenue": 55.5,
+      "profit": 58.4,
+      "netIncome": 72.2,
+      "priorEnd": "2025-09-30"
+     }
+    },
+    {
+     "periodEnd": "2026-06-30",
+     "derived": false,
+     "revenue": 1923686000,
+     "profit": 1494277000,
+     "netIncome": 1266538000,
+     "margin": 77.7,
+     "yoy": {
+      "revenue": 52.8,
+      "profit": 56,
+      "netIncome": 54.5,
+      "priorEnd": "2025-06-30"
+     }
+    },
+    {
+     "periodEnd": "2026-03-31",
+     "derived": false,
+     "revenue": 1842449000,
+     "profit": 1439933000,
+     "netIncome": 1205613000,
+     "margin": 78.2,
+     "yoy": {
+      "revenue": 59,
+      "profit": 71.4,
+      "netIncome": 109.2,
+      "priorEnd": "2025-03-31"
+     }
+    },
+    {
+     "periodEnd": "2025-12-31",
+     "derived": true,
+     "revenue": 1657944000,
+     "profit": 1275243000,
+     "netIncome": 1102505000,
+     "margin": 76.9,
+     "yoy": {
+      "revenue": 65.9,
+      "profit": 103,
+      "netIncome": 83.9,
+      "priorEnd": "2024-12-31"
+     }
+    }
+   ]
+  },
+  "news": {
+   "items": [
+    {
+     "title": "Zeta Global vs. AppLovin: Which AI Ad Tech Stock is the Better Buy?",
+     "url": "https://www.nasdaq.com/articles/zeta-global-vs-applovin-which-ai-ad-tech-stock-better-buy",
+     "date": "2026-12-30",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "AppLovin Corporation (APP) Is a Trending Stock: Facts to Know Before Betting on It",
+     "url": "https://www.nasdaq.com/articles/applovin-corporation-app-trending-stock-facts-know-betting-it-0",
+     "date": "2026-12-30",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "AppLovin vs. Snap: Revenue Trends Provide Key Insights for Investors About These Digital Ad Companies",
+     "url": "https://www.nasdaq.com/articles/applovin-vs-snap-revenue-trends-provide-key-insights-investors-about-these-digital-ad",
+     "date": "2026-12-30",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "AppLovin vs. Trade Desk: Which Stock Is a Better Buy for 2027?",
+     "url": "https://www.nasdaq.com/articles/applovin-vs-trade-desk-which-stock-better-buy-2027",
+     "date": "2026-12-29",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "Why AppLovin (APP) is a Top Growth Stock for the Long-Term",
+     "url": "https://www.nasdaq.com/articles/why-applovin-app-top-growth-stock-long-term-0",
+     "date": "2026-12-29",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Wall Street Analysts Think AppLovin (APP) Is a Good Investment: Is It?",
+     "url": "https://www.nasdaq.com/articles/wall-street-analysts-think-applovin-app-good-investment-it",
+     "date": "2026-12-29",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "AppLovin vs. Pinterest: What Revenue Trends Over the Past Eight Quarters Tell Investors",
+     "url": "https://www.nasdaq.com/articles/applovin-vs-pinterest-what-revenue-trends-over-past-eight-quarters-tell-investors",
+     "date": "2026-12-26",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "AppLovin (APP) Outpaces Stock Market Gains: What You Should Know",
+     "url": "https://www.nasdaq.com/articles/applovin-app-outpaces-stock-market-gains-what-you-should-know",
+     "date": "2026-12-24",
+     "publisher": "Zacks"
+    }
+   ]
+  },
+  "filings": [
+   {
+    "form": "8-K",
+    "filingDate": "2026-12-18",
+    "itemsKo": [
+     "기타 중요사건",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1751008/000175100826000082/app-20261218.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-12-16",
+    "itemsKo": [
+     "중요 계약 체결",
+     "Reg FD 공시",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1751008/000119312526498548/d175026d8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-11-04",
+    "itemsKo": [
+     "실적 발표",
+     "주주총회 표결",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1751008/000175100826000068/app-20261029.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-08-05",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1751008/000175100826000057/app-20260805.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-06-05",
+    "itemsKo": [
+     "주주총회 표결"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1751008/000175100826000050/app-20260603.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-05-06",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1751008/000175100826000042/app-20260506.htm"
+   }
+  ],
+  "krReports": {
+   "total": 3,
+   "reports": [
+    {
+     "date": "2026-12-18",
+     "broker": "하나증권",
+     "analyst": "장치영",
+     "title": "[앱러빈 (NAS:APP)] [Wedbush X HANA] Criteo 인수 추진, 합리적인 가격으로 고객 기반 확대",
+     "summary": "- AppLovin, Criteo를 주당 27.50달러 총 약 15억 달러 전액 현금 인수 제안, 실질 인수금액 약 12억 달러- 고객 기반·커머스 데이터 확보 목적, 2027년 예상 조정 EBITDA 대비 약 3.7배로 적정 범위, 완료 시점 2027년 중반 예상- 인수 후 수익성 부담은 일시적, 비용 절감으로 조정 EBITDA 마진 84% 수준 회복 전망",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmqzqclllzqzllgcgqcece.pdf",
+     "pages": "5"
+    },
+    {
+     "date": "2026-02-12",
+     "broker": "한화증권",
+     "analyst": "임해인",
+     "title": "[앱러빈 (NAS:APP)] 경쟁사 진입은 구조적 수혜, AI 발전은 성장 동력",
+     "summary": "- 앱러빈의 FY 4Q25 매출액은 16.6억 달러(YoY +20.8%), EPS는 3.24 달러(YoY +87.3%)를 기록해 컨센서스를 각각 3.2%, 9.8% 상회했다. 매출총이익률은 88.9%(YoY +12.2%p), 영업이익률은 76.9%(YoY +32.6%p)였다.- 앱러빈은 연말 쇼핑 시즌 광고 수요로 인해 1분기가 4분기보다 약세인 계절성이 있으며 1분기 영업일수가 더 적음에도 불구하고, FY 1Q26 매출액 가이던스를 중간값 기준 17.6억 달러(YoY +18.6%, QoQ +6.2%, vs. 컨센서스 17억 달러)로 제시했다.- 조정 EBITDA는 14.8억 달러(YoY +47.3%, vs. 컨센서스 14억 달러), 조정 EBITDA 마진은 최 고치였던 4분기 수준(84%)을 유지할 것으로 예상했다",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqqcllkqleeicqxgcgqcece.pdf",
+     "pages": "5"
+    },
+    {
+     "date": "2026-02-12",
+     "broker": "SK증권",
+     "analyst": "박제민",
+     "title": "[앱러빈 (NAS:APP)] 잘 해낼테지만, 증명은 필요",
+     "summary": "- Signal: 산업 우려, 경쟁 진입 등으로 2026년 주가 급락- Key: Rule of 40상 120점 이상, 여전히 강한 Moat- Step: 그러나 Meta 시장 진입 우려 해소에는 시간 필요",
+     "pdfUrl": "https://rreport.einfomax.co.kr/report/eqqclxmqixzcmxzgcgqcece.pdf",
+     "pages": "2"
+    }
+   ]
+  }
+ },
+ "detailNote": null,
+ "reportPdfs": [
+  {
+   "file": "APP-report1.pdf",
+   "broker": "하나증권",
+   "analyst": "장치영",
+   "date": "2026-12-18",
+   "title": "[앱러빈 (NAS:APP)] [Wedbush X HANA] Criteo 인수 추진, 합리적인 가격으로 고객 기반 확대",
+   "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmqzqclllzqzllgcgqcece.pdf",
+   "pages": "5"
+  },
+  {
+   "file": "APP-report2.pdf",
+   "broker": "한화증권",
+   "analyst": "임해인",
+   "date": "2026-02-12",
+   "title": "[앱러빈 (NAS:APP)] 경쟁사 진입은 구조적 수혜, AI 발전은 성장 동력",
+   "pdfUrl": "https://rreport.einfomax.co.kr/report/eqqcllkqleeicqxgcgqcece.pdf",
+   "pages": "5"
+  }
+ ],
+ "cnbc": [
+  {
+   "title": "Wednesday's biggest analyst calls: Nvidia, Apple, Anthropic, SpaceX, GM & more",
+   "url": "https://www.cnbc.com/2026/12/16/wall-street-stocks-by-analyst-calls-like-nvidia.html",
+   "date": "2026-12-16",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Tuesday's big analyst calls: SpaceX, Tesla, Anthropic, Meta, Teva, Palantir & more",
+   "url": "https://www.cnbc.com/2026/12/01/biggest-analyst-calls-tuesday-from-stocks-like-spacex.html",
+   "date": "2026-12-01",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Jefferies says this dip is a rare tech buying opportunity. 5 stocks to pick up",
+   "url": "https://www.cnbc.com/2026/11/28/jefferies-says-this-dip-is-a-rare-tech-buying-opportunity-5-stocks-to-pick-up-now-.html",
+   "date": "2026-11-28",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "This tech stock has been nearly cut in half this year. I think Wall Street is getting it wrong",
+   "url": "https://www.cnbc.com/2026/11/19/applovin-app-paul-meeks-buying.html",
+   "date": "2026-11-19",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Stocks making the biggest moves midday: Micron, Tesla, Tripadvisor, AppLovin",
+   "url": "https://www.cnbc.com/2026/11/05/stocks-making-the-biggest-moves-midday-mu-tsla-trip-app-nvda.html",
+   "date": "2026-11-05",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Dow drops 1,800 points; Nasdaq tumbles into correction territory on AI tech wreck",
+   "url": "https://www.cnbc.com/2026/11/04/stock-market-today-live-updates.html",
+   "date": "2026-11-04",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Lightning Round: My only problem with AppLovin is it is expensive, say Jim Cramer",
+   "url": "https://www.cnbc.com/video/2026/12/02/lightning-round-my-only-problem-with-applovin-is-it-is-expensive-say-jim-cramer.html",
+   "date": "2026-12-02",
+   "publisher": "CNBC",
+   "kind": "video"
+  },
+  {
+   "title": "November was a rough one for stocks, says Jim Cramer",
+   "url": "https://www.cnbc.com/investingclub/video/2026/11/30/november-was-a-rough-one-for-stocks-says-jim-cramer.html",
+   "date": "2026-11-30",
+   "publisher": "CNBC",
+   "kind": "video"
+  }
+ ],
+ "kis": {
+  "ticker": "APP",
+  "fetchedAt": "2027-01-01",
+  "source": "한국투자증권 Open API",
+  "per": 33.22,
+  "pbr": 49.57,
+  "eps": 14.86,
+  "bps": 9.96,
+  "shares": 301258000,
+  "marketCapM": 148677,
+  "high52": 699.73,
+  "high52Date": "2025-12-30",
+  "low52": 225.1901,
+  "low52Date": "2026-10-30",
+  "last": 493.52,
+  "prevClose": 495.14,
+  "nameKo": "앱러빈",
+  "nameEn": "APPLOVIN CORP",
+  "listedOn": "2021-04-14",
+  "exchange": "나스닥",
+  "listedShares": 301258000
+ },
+ "estimates": {
+  "ticker": "APP",
+  "url": "https://finance.yahoo.com/quote/APP/analysis/",
+  "fetchedAt": "2027-01-01",
+  "source": "Yahoo Finance",
+  "periods": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "eps": 4.73,
+    "epsLow": 4.47,
+    "epsHigh": 5.25,
+    "epsYearAgo": 3.24,
+    "epsAnalysts": 21,
+    "epsGrowth": 45.9,
+    "epsCur": "USD",
+    "rev": 2391189960,
+    "revAnalysts": 25,
+    "revYearAgo": 1657944000,
+    "revGrowth": 44.2,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "eps": 4.76,
+    "epsLow": 4.14,
+    "epsHigh": 5.23,
+    "epsYearAgo": 3.56,
+    "epsAnalysts": 18,
+    "epsGrowth": 33.6,
+    "epsCur": "USD",
+    "rev": 2425793250,
+    "revAnalysts": 21,
+    "revYearAgo": 1842449000,
+    "revGrowth": 31.7,
+    "revCur": "USD"
+   },
+   {
+    "period": "0y",
+    "endDate": "2026-12-31",
+    "eps": 16.3,
+    "epsLow": 15.61,
+    "epsHigh": 16.86,
+    "epsYearAgo": 9.75,
+    "epsAnalysts": 30,
+    "epsGrowth": 67.2,
+    "epsCur": "USD",
+    "rev": 8340639820,
+    "revAnalysts": 34,
+    "revYearAgo": 5480717000,
+    "revGrowth": 52.2,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1y",
+    "endDate": "2027-12-31",
+    "eps": 20.84,
+    "epsLow": 17.53,
+    "epsHigh": 23.11,
+    "epsYearAgo": 16.3,
+    "epsAnalysts": 31,
+    "epsGrowth": 27.8,
+    "epsCur": "USD",
+    "rev": 10551642170,
+    "revAnalysts": 35,
+    "revYearAgo": 8340639820,
+    "revGrowth": 26.5,
+    "revCur": "USD"
+   }
+  ],
+  "changes": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "cur": "USD",
+    "now": 4.73,
+    "d7": 0,
+    "d30": -0.3,
+    "d90": 5.5,
+    "ago90": 4.48,
+    "up7": 1,
+    "up30": 16,
+    "down7": 0,
+    "down30": 1
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "cur": "USD",
+    "now": 4.76,
+    "d7": 0,
+    "d30": 0.4,
+    "d90": 2,
+    "ago90": 4.66,
+    "up7": 6,
+    "up30": 4,
+    "down7": 2,
+    "down30": 4
+   },
+   {
+    "period": "0y",
+    "endDate": "2026-12-31",
+    "cur": "USD",
+    "now": 16.3,
+    "d7": 0,
+    "d30": 0.2,
+    "d90": 4.1,
+    "ago90": 15.67,
+    "up7": 1,
+    "up30": 23,
+    "down7": 0,
+    "down30": 0
+   },
+   {
+    "period": "+1y",
+    "endDate": "2027-12-31",
+    "cur": "USD",
+    "now": 20.84,
+    "d7": 0,
+    "d30": 0.5,
+    "d90": 4.1,
+    "ago90": 20.02,
+    "up7": 1,
+    "up30": 18,
+    "down7": 0,
+    "down30": 5
+   }
+  ],
+  "surprises": [
+   {
+    "quarter": "2026-09-30",
+    "actual": 4.3,
+    "estimate": 4.03,
+    "surprisePct": 6.7,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-06-30",
+    "actual": 3.76,
+    "estimate": 3.74,
+    "surprisePct": 0.4,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-03-31",
+    "actual": 3.56,
+    "estimate": 3.44,
+    "surprisePct": 3.4,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2025-12-31",
+    "actual": 3.24,
+    "estimate": 2.94,
+    "surprisePct": 10.1,
+    "cur": "USD"
+   }
+  ],
+  "beats": 4,
+  "ratings": {
+   "upgrades": 1,
+   "downgrades": 0,
+   "initiations": 3,
+   "ptRaised": 16,
+   "ptLowered": 9,
+   "total": 32,
+   "recent": [
+    {
+     "date": "2026-12-18",
+     "firm": "Evercore ISI Group",
+     "action": "main",
+     "from": "Outperform",
+     "to": "Outperform",
+     "ptAction": "Raises",
+     "pt": 600,
+     "ptPrior": 540
+    },
+    {
+     "date": "2026-12-17",
+     "firm": "Needham",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Raises",
+     "pt": 550,
+     "ptPrior": 475
+    },
+    {
+     "date": "2026-12-16",
+     "firm": "Mizuho",
+     "action": "init",
+     "from": null,
+     "to": "Outperform",
+     "ptAction": "Announces",
+     "pt": 550,
+     "ptPrior": null
+    },
+    {
+     "date": "2026-12-15",
+     "firm": "BTIG",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Raises",
+     "pt": 550,
+     "ptPrior": 450
+    },
+    {
+     "date": "2026-12-14",
+     "firm": "Jefferies",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Raises",
+     "pt": 600,
+     "ptPrior": 500
+    },
+    {
+     "date": "2026-12-11",
+     "firm": "JP Morgan",
+     "action": "up",
+     "from": "Neutral",
+     "to": "Overweight",
+     "ptAction": "Raises",
+     "pt": 525,
+     "ptPrior": 400
+    },
+    {
+     "date": "2026-12-10",
+     "firm": "Wedbush",
+     "action": "reit",
+     "from": "Outperform",
+     "to": "Outperform",
+     "ptAction": "Maintains",
+     "pt": 600,
+     "ptPrior": 600
+    },
+    {
+     "date": "2026-12-08",
+     "firm": "Stifel",
+     "action": "init",
+     "from": null,
+     "to": "Buy",
+     "ptAction": "Announces",
+     "pt": 550,
+     "ptPrior": null
+    },
+    {
+     "date": "2026-12-01",
+     "firm": "Susquehanna",
+     "action": "init",
+     "from": null,
+     "to": "Positive",
+     "ptAction": "Announces",
+     "pt": 550,
+     "ptPrior": null
+    },
+    {
+     "date": "2026-11-24",
+     "firm": "BTIG",
+     "action": "reit",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Maintains",
+     "pt": 450,
+     "ptPrior": 450
+    }
+   ]
+  },
+  "nextEarnings": {
+   "date": "2027-02-10",
+   "upcoming": true,
+   "estimated": true
+  }
+ },
+ "chart": {
+  "lastBar": "2026-12-31",
+  "numbers": {
+   "price": 493.24,
+   "ma20": 458.32,
+   "ma50": 389.14,
+   "ma150": 388.41,
+   "distMA50": 26.75,
+   "periodHigh": 745.61,
+   "pullbackFromHigh": -33.85,
+   "volRatio20": 0.56,
+   "dryUpRatio": 0.49
+  },
+  "last10": [
+   {
+    "d": "2026-12-17",
+    "o": 456.54,
+    "h": 458.3,
+    "l": 434.26,
+    "c": 450.08,
+    "v": 4198700,
+    "clsPos": 66,
+    "gapPct": 1.86
+   },
+   {
+    "d": "2026-12-18",
+    "o": 452.25,
+    "h": 496.56,
+    "l": 447.16,
+    "c": 491.71,
+    "v": 13330100,
+    "clsPos": 90,
+    "gapPct": 0.48
+   },
+   {
+    "d": "2026-12-21",
+    "o": 497.81,
+    "h": 502.3,
+    "l": 490.29,
+    "c": 496.16,
+    "v": 4928800,
+    "clsPos": 49,
+    "gapPct": 1.24
+   },
+   {
+    "d": "2026-12-22",
+    "o": 497,
+    "h": 503.66,
+    "l": 489.8,
+    "c": 497.6,
+    "v": 4748600,
+    "clsPos": 56,
+    "gapPct": 0.17
+   },
+   {
+    "d": "2026-12-23",
+    "o": 497.49,
+    "h": 501,
+    "l": 488.76,
+    "c": 496.49,
+    "v": 3941000,
+    "clsPos": 63,
+    "gapPct": -0.02
+   },
+   {
+    "d": "2026-12-24",
+    "o": 501.17,
+    "h": 509.68,
+    "l": 496.9,
+    "c": 505.65,
+    "v": 2168200,
+    "clsPos": 68,
+    "gapPct": 0.94
+   },
+   {
+    "d": "2026-12-28",
+    "o": 500.34,
+    "h": 503.29,
+    "l": 492.98,
+    "c": 499.06,
+    "v": 2316000,
+    "clsPos": 59,
+    "gapPct": -1.05
+   },
+   {
+    "d": "2026-12-29",
+    "o": 494.93,
+    "h": 497.26,
+    "l": 491.5,
+    "c": 493.94,
+    "v": 2858600,
+    "clsPos": 42,
+    "gapPct": -0.83
+   },
+   {
+    "d": "2026-12-30",
+    "o": 493.9,
+    "h": 506.61,
+    "l": 491.56,
+    "c": 495.14,
+    "v": 2597700,
+    "clsPos": 24,
+    "gapPct": -0.01
+   },
+   {
+    "d": "2026-12-31",
+    "o": 489.83,
+    "h": 495.57,
+    "l": 481.49,
+    "c": 493.24,
+    "v": 2894500,
+    "clsPos": 83,
+    "gapPct": -1.07
+   }
+  ],
+  "png3m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/APP-3m.png",
+  "png6m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/APP-6m.png"
+ },
+ "market": {
+  "verdict": "green",
+  "ko": "🟢 10일선이 20일선을 넘은 지 4일째, 둘 다 오르는 중 — 새로 사기 가장 좋은 구간",
+  "finraKo": "🟢 빚내서 산 주식(마진부채)이 1년 전보다 +12.1% — 정상 범위",
+  "finraLevel": "normal"
+ },
+ "nDeep": {
+  "nVerdict": "충족",
+  "headline": "설치 1건당 단가를 55% 끌어올린 Axon 광고 엔진이 성장을 만들고 있다",
+  "researchedOn": "2026-11-07"
+ }
+}

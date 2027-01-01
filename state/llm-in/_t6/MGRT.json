@@ -1,0 +1,426 @@
+{
+ "ticker": "MGRT",
+ "date": "2027-01-02",
+ "session": "2026-12-31",
+ "source": "list",
+ "plan": {
+  "ticker": "MGRT",
+  "name": "메가 포춘",
+  "sector": "Technology",
+  "industry": "Information Technology Services",
+  "price": 164.77999877929688,
+  "grade": "—",
+  "state": "none",
+  "pivot": null,
+  "stop": null,
+  "distToPivotPct": null,
+  "distToPivotAdr": null,
+  "riskPerSharePct": null,
+  "adrPct": 9.2,
+  "extensionAdr": -0.11,
+  "breakDate": null,
+  "metrics": null,
+  "reasons": [
+   "쉬는 구간 없음"
+  ],
+  "earnings": null
+ },
+ "site": {
+  "rs": {
+   "m1": {
+    "v": 0.09513634388142371,
+    "pct": 94.18394950405771
+   },
+   "m3": {
+    "v": 0.6520916855180803,
+    "pct": 99.41388638412985
+   },
+   "m6": {
+    "v": 1.1119903876570505,
+    "pct": 99.50405770964834
+   }
+  },
+  "ret1m": 9.13,
+  "ret3m": 52.57,
+  "ret6m": 104.54,
+  "marketCap": "2.27B",
+  "volx": 0.54,
+  "volSurgeWk": 0.88,
+  "high52": 91.21,
+  "newHigh52": false,
+  "adr": 9.2,
+  "div50": 19.16,
+  "div200": 59.2,
+  "targetStatus": false,
+  "saleCy": null,
+  "saleNy": null,
+  "epsCy": null,
+  "epsNy": null,
+  "cyTrend": null,
+  "nyTrend": null,
+  "est": {
+   "cyCur": null,
+   "cy30": null,
+   "nyCur": null,
+   "ny30": null
+  },
+  "fs": {
+   "sale": [
+    null,
+    null,
+    null
+   ],
+   "ni": [
+    null,
+    null,
+    null
+   ],
+   "opm": null,
+   "updated": "2026-09-21 06:00:32"
+  },
+  "qualifiedBy": [
+   "3mo",
+   "6mo"
+  ],
+  "top2Since": {
+   "m1": null,
+   "m3": "2026-12-21",
+   "m6": "2026-11-18"
+  },
+  "top2Streak": {
+   "m1": 0,
+   "m3": 9,
+   "m6": 32
+  }
+ },
+ "eye": null,
+ "detail": {
+  "fetchedAt": "2027-01-02",
+  "nameKo": "메가 포춘",
+  "nameEn": "MEGA FORTUNE COMPANY LIMITED",
+  "financialsError": "매출 태그 없음",
+  "news": {
+   "items": [
+    {
+     "title": "Oversold Conditions For Mega Fortune Company (MGRT)",
+     "url": "https://www.nasdaq.com/articles/oversold-conditions-mega-fortune-company-mgrt",
+     "date": "2026-06-11",
+     "publisher": "BNK Invest"
+    },
+    {
+     "title": "How Mega Fortune Stock Tripled This Week",
+     "url": "https://www.nasdaq.com/articles/how-mega-fortune-stock-tripled-week",
+     "date": "2026-04-09",
+     "publisher": "The Motley Fool"
+    },
+    {
+     "title": "Mega Fortune Company Limited Completes Initial Public Offering, Raising $15 Million",
+     "url": "https://www.nasdaq.com/articles/mega-fortune-company-limited-completes-initial-public-offering-raising-15-million",
+     "date": "2025-07-17",
+     "publisher": "Quiver Quantitative"
+    }
+   ]
+  },
+  "filings": [],
+  "krReports": {
+   "total": 0,
+   "reports": []
+  }
+ },
+ "detailNote": null,
+ "reportPdfs": [],
+ "cnbc": [],
+ "kis": {
+  "ticker": "MGRT",
+  "fetchedAt": "2027-01-01",
+  "source": "한국투자증권 Open API",
+  "per": 6952.74,
+  "pbr": 1472.56,
+  "eps": 0.02,
+  "bps": 0.11,
+  "shares": 13750000,
+  "marketCapM": 2266,
+  "high52": 180.655,
+  "high52Date": "2026-12-29",
+  "low52": 4.8001,
+  "low52Date": "2026-02-10",
+  "last": 164.78,
+  "prevClose": 172,
+  "nameKo": "메가 포춘",
+  "nameEn": "MEGA FORTUNE COMPANY LIMITED",
+  "listedOn": "2025-07-16",
+  "exchange": "나스닥",
+  "listedShares": 13750000
+ },
+ "estimates": {
+  "ticker": "MGRT",
+  "url": "https://finance.yahoo.com/quote/MGRT/analysis/",
+  "fetchedAt": "2027-01-01",
+  "source": "Yahoo Finance",
+  "periods": [
+   {
+    "period": "0q",
+    "endDate": null,
+    "eps": null,
+    "epsLow": null,
+    "epsHigh": null,
+    "epsYearAgo": null,
+    "epsAnalysts": null,
+    "epsGrowth": null,
+    "epsCur": null,
+    "rev": 0,
+    "revAnalysts": 0,
+    "revYearAgo": null,
+    "revGrowth": null,
+    "revCur": null
+   },
+   {
+    "period": "+1q",
+    "endDate": null,
+    "eps": null,
+    "epsLow": null,
+    "epsHigh": null,
+    "epsYearAgo": null,
+    "epsAnalysts": null,
+    "epsGrowth": null,
+    "epsCur": null,
+    "rev": 0,
+    "revAnalysts": 0,
+    "revYearAgo": null,
+    "revGrowth": null,
+    "revCur": null
+   },
+   {
+    "period": "0y",
+    "endDate": null,
+    "eps": null,
+    "epsLow": null,
+    "epsHigh": null,
+    "epsYearAgo": null,
+    "epsAnalysts": null,
+    "epsGrowth": null,
+    "epsCur": null,
+    "rev": 0,
+    "revAnalysts": 0,
+    "revYearAgo": null,
+    "revGrowth": null,
+    "revCur": null
+   },
+   {
+    "period": "+1y",
+    "endDate": null,
+    "eps": null,
+    "epsLow": null,
+    "epsHigh": null,
+    "epsYearAgo": null,
+    "epsAnalysts": null,
+    "epsGrowth": null,
+    "epsCur": null,
+    "rev": 0,
+    "revAnalysts": 0,
+    "revYearAgo": null,
+    "revGrowth": null,
+    "revCur": null
+   }
+  ],
+  "changes": [
+   {
+    "period": "0q",
+    "endDate": null,
+    "cur": null,
+    "now": null,
+    "d7": null,
+    "d30": null,
+    "d90": null,
+    "ago90": null,
+    "up7": null,
+    "up30": null,
+    "down7": null,
+    "down30": null
+   },
+   {
+    "period": "+1q",
+    "endDate": null,
+    "cur": null,
+    "now": null,
+    "d7": null,
+    "d30": null,
+    "d90": null,
+    "ago90": null,
+    "up7": null,
+    "up30": null,
+    "down7": null,
+    "down30": null
+   },
+   {
+    "period": "0y",
+    "endDate": null,
+    "cur": null,
+    "now": null,
+    "d7": null,
+    "d30": null,
+    "d90": null,
+    "ago90": null,
+    "up7": null,
+    "up30": null,
+    "down7": null,
+    "down30": null
+   },
+   {
+    "period": "+1y",
+    "endDate": null,
+    "cur": null,
+    "now": null,
+    "d7": null,
+    "d30": null,
+    "d90": null,
+    "ago90": null,
+    "up7": null,
+    "up30": null,
+    "down7": null,
+    "down30": null
+   }
+  ],
+  "surprises": [],
+  "beats": 0,
+  "ratings": {
+   "upgrades": 0,
+   "downgrades": 0,
+   "initiations": 0,
+   "ptRaised": 0,
+   "ptLowered": 0,
+   "total": 0,
+   "recent": []
+  },
+  "nextEarnings": null
+ },
+ "chart": {
+  "lastBar": "2026-12-31",
+  "numbers": {
+   "price": 164.78,
+   "ma20": 155.5,
+   "ma50": 138.28,
+   "ma150": 109.49,
+   "distMA50": 19.16,
+   "periodHigh": 180.65,
+   "pullbackFromHigh": -8.79,
+   "volRatio20": 0.53,
+   "dryUpRatio": 0.53
+  },
+  "last10": [
+   {
+    "d": "2026-12-17",
+    "o": 150,
+    "h": 171.46,
+    "l": 143,
+    "c": 158,
+    "v": 39700,
+    "clsPos": 53,
+    "gapPct": -0.98
+   },
+   {
+    "d": "2026-12-18",
+    "o": 164.32,
+    "h": 176.7,
+    "l": 150.55,
+    "c": 159.89,
+    "v": 59300,
+    "clsPos": 36,
+    "gapPct": 4
+   },
+   {
+    "d": "2026-12-21",
+    "o": 167,
+    "h": 175.88,
+    "l": 166.25,
+    "c": 168.92,
+    "v": 33900,
+    "clsPos": 28,
+    "gapPct": 4.45
+   },
+   {
+    "d": "2026-12-22",
+    "o": 174.87,
+    "h": 179.92,
+    "l": 168,
+    "c": 173.1,
+    "v": 59500,
+    "clsPos": 43,
+    "gapPct": 3.52
+   },
+   {
+    "d": "2026-12-23",
+    "o": 170.48,
+    "h": 172.6,
+    "l": 161,
+    "c": 171.25,
+    "v": 14900,
+    "clsPos": 88,
+    "gapPct": -1.51
+   },
+   {
+    "d": "2026-12-24",
+    "o": 173.34,
+    "h": 173.7,
+    "l": 166.19,
+    "c": 166.19,
+    "v": 4500,
+    "clsPos": 0,
+    "gapPct": 1.22
+   },
+   {
+    "d": "2026-12-28",
+    "o": 166.05,
+    "h": 166.05,
+    "l": 161.43,
+    "c": 161.43,
+    "v": 2900,
+    "clsPos": 0,
+    "gapPct": -0.08
+   },
+   {
+    "d": "2026-12-29",
+    "o": 169.47,
+    "h": 180.65,
+    "l": 163.7,
+    "c": 169.15,
+    "v": 11900,
+    "clsPos": 32,
+    "gapPct": 4.98
+   },
+   {
+    "d": "2026-12-30",
+    "o": 172.01,
+    "h": 176.48,
+    "l": 166.5,
+    "c": 172,
+    "v": 17600,
+    "clsPos": 55,
+    "gapPct": 1.69
+   },
+   {
+    "d": "2026-12-31",
+    "o": 164.3,
+    "h": 164.78,
+    "l": 158.67,
+    "c": 164.78,
+    "v": 9100,
+    "clsPos": 100,
+    "gapPct": -4.48
+   }
+  ],
+  "png3m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/MGRT-3m.png",
+  "png6m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/MGRT-6m.png"
+ },
+ "market": {
+  "verdict": "green",
+  "ko": "🟢 10일선이 20일선을 넘은 지 4일째, 둘 다 오르는 중 — 새로 사기 가장 좋은 구간",
+  "finraKo": "🟢 빚내서 산 주식(마진부채)이 1년 전보다 +12.1% — 정상 범위",
+  "finraLevel": "normal"
+ },
+ "nDeep": {
+  "nVerdict": "미충족",
+  "headline": "2025 회계연도 3배 성장은 프로젝트성 신규 수주였고, 올해 상반기 매출은 90% 사라졌다",
+  "researchedOn": "2026-11-18"
+ }
+}

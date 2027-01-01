@@ -1,0 +1,696 @@
+{
+ "ticker": "GKOS",
+ "date": "2027-01-02",
+ "session": "2026-12-31",
+ "source": "list",
+ "plan": {
+  "ticker": "GKOS",
+  "name": "글라우코스",
+  "sector": "Healthcare",
+  "industry": "Medical Devices",
+  "price": 273.17999267578125,
+  "grade": "—",
+  "state": "none",
+  "pivot": null,
+  "stop": null,
+  "distToPivotPct": null,
+  "distToPivotAdr": null,
+  "riskPerSharePct": null,
+  "adrPct": 3.49,
+  "extensionAdr": -0.09,
+  "breakDate": null,
+  "metrics": null,
+  "reasons": [
+   "쉬는 구간 없음"
+  ],
+  "earnings": null
+ },
+ "site": {
+  "rs": {
+   "m1": {
+    "v": 0.033153492630231735,
+    "pct": 83.273219116321
+   },
+   "m3": {
+    "v": 0.8169258608815043,
+    "pct": 99.77457168620379
+   },
+   "m6": {
+    "v": 0.8553220530538053,
+    "pct": 99.0532010820559
+   }
+  },
+  "ret1m": 2.93,
+  "ret3m": 69.06,
+  "ret6m": 78.88,
+  "marketCap": "16.17B",
+  "volx": 0.44,
+  "volSurgeWk": 1.05,
+  "high52": 97.01,
+  "newHigh52": false,
+  "adr": 3.49,
+  "div50": 10.98,
+  "div200": 59.6,
+  "targetStatus": false,
+  "saleCy": 53.82,
+  "saleNy": 28.56,
+  "epsCy": -171.48,
+  "epsNy": 119.07,
+  "cyTrend": 0.71,
+  "nyTrend": 0.66,
+  "est": {
+   "cyCur": 0.64331,
+   "cy30": 0.63878,
+   "nyCur": 1.40928,
+   "ny30": 1.40004
+  },
+  "fs": {
+   "sale": [
+    49.54,
+    41.16,
+    35.66
+   ],
+   "ni": [
+    "적자축소",
+    "적자확대",
+    "적자확대"
+   ],
+   "opm": [
+    -9.3,
+    -13.19,
+    -97.73
+   ],
+   "updated": "2026-09-08 09:34:38"
+  },
+  "qualifiedBy": [],
+  "top2Since": {
+   "m1": null,
+   "m3": "2026-11-11",
+   "m6": "2026-11-12"
+  },
+  "top2Streak": {
+   "m1": 0,
+   "m3": 37,
+   "m6": 36
+  }
+ },
+ "eye": {
+  "score": 9,
+  "reasons": [
+   "최근 2주 가격 흔들림이 그 전 2주의 0.56배로 줄었다",
+   "최근 1주는 더 조용하다(그 전 1주의 0.59배)",
+   "최근 1주 거래량이 한 달 평균의 0.37배로 줄었다(팔 사람이 줄어듦)",
+   "넘어야 할 선 $276.33 바로 아래(-1.14%)",
+   "최근 2주 종가가 1.99% 안에서만 움직였다",
+   "1년 최고가의 97.01% 자리"
+  ],
+  "resistance": 276.33
+ },
+ "detail": {
+  "fetchedAt": "2027-01-01",
+  "nameKo": "글라우코스",
+  "nameEn": "GLAUKOS CORPORATION",
+  "financials": {
+   "profitLabel": "영업이익",
+   "marginLabel": "영업이익률",
+   "unit": "USD",
+   "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001192448&type=10-Q",
+   "quarters": [
+    {
+     "periodEnd": "2026-09-30",
+     "derived": false,
+     "revenue": 211030000,
+     "profit": 828000,
+     "netIncome": 2018000,
+     "margin": 0.4,
+     "yoy": {
+      "revenue": 58,
+      "profit": 105.1,
+      "netIncome": 112.4,
+      "priorEnd": "2025-09-30"
+     }
+    },
+    {
+     "periodEnd": "2026-06-30",
+     "derived": false,
+     "revenue": 185610000,
+     "profit": -17267000,
+     "netIncome": -18377000,
+     "margin": -9.3,
+     "yoy": {
+      "revenue": 49.5,
+      "profit": 23.9,
+      "netIncome": 6.5,
+      "priorEnd": "2025-06-30"
+     }
+    },
+    {
+     "periodEnd": "2026-03-31",
+     "derived": false,
+     "revenue": 150571000,
+     "profit": -19856000,
+     "netIncome": -19783000,
+     "margin": -13.2,
+     "yoy": {
+      "revenue": 41.2,
+      "profit": 4,
+      "netIncome": -9,
+      "priorEnd": "2025-03-31"
+     }
+    },
+    {
+     "periodEnd": "2025-12-31",
+     "derived": true,
+     "revenue": 143121000,
+     "profit": -139868000,
+     "netIncome": -133657000,
+     "margin": -97.7,
+     "yoy": {
+      "revenue": 35.7,
+      "profit": -387.9,
+      "netIncome": -298,
+      "priorEnd": "2024-12-31"
+     }
+    }
+   ]
+  },
+  "news": {
+   "items": [
+    {
+     "title": "Why Glaukos (GKOS) is a Top Momentum Stock for the Long-Term",
+     "url": "https://www.nasdaq.com/articles/why-glaukos-gkos-top-momentum-stock-long-term",
+     "date": "2026-12-30",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "What Makes Glaukos (GKOS) a Strong Momentum Stock: Buy Now?",
+     "url": "https://www.nasdaq.com/articles/what-makes-glaukos-gkos-strong-momentum-stock-buy-now",
+     "date": "2026-12-24",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Show Me The Money: Glaukos Delivers 251% Returns, Has A Billion-Dollar Vision For 2027",
+     "url": "https://www.nasdaq.com/articles/show-me-money-glaukos-delivers-251-returns-has-billion-dollar-vision-2027",
+     "date": "2026-12-24",
+     "publisher": "RTTNews"
+    }
+   ]
+  },
+  "filings": [
+   {
+    "form": "8-K",
+    "filingDate": "2026-12-10",
+    "itemsKo": [
+     "Reg FD 공시"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1192448/000119312526492970/gkos-20261210.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-11-06",
+    "itemsKo": [
+     "Reg FD 공시",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1192448/000119312526450710/gkos-20261106.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-10-28",
+    "itemsKo": [
+     "실적 발표",
+     "Reg FD 공시",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1192448/000119312526436147/gkos-20261028.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-08-03",
+    "itemsKo": [
+     "Reg FD 공시",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1192448/000119244826000002/gkos-20260729.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-07-29",
+    "itemsKo": [
+     "실적 발표",
+     "Reg FD 공시",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1192448/000119312526323729/gkos-20260729.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-06-03",
+    "itemsKo": [
+     "주주총회 표결"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1192448/000119312526255758/gkos-20260528.htm"
+   }
+  ],
+  "krReports": {
+   "total": 0,
+   "reports": []
+  }
+ },
+ "detailNote": null,
+ "reportPdfs": [],
+ "cnbc": [],
+ "kis": {
+  "ticker": "GKOS",
+  "fetchedAt": "2027-01-01",
+  "source": "한국투자증권 Open API",
+  "per": 91.19,
+  "pbr": 22.15,
+  "eps": 2.94,
+  "bps": 12.12,
+  "shares": 59196900,
+  "marketCapM": 15897,
+  "high52": 281.595,
+  "high52Date": "2026-12-24",
+  "low52": 93.96,
+  "low52Date": "2026-01-14",
+  "last": 268.54,
+  "prevClose": 274.43,
+  "nameKo": "글라우코스",
+  "nameEn": "GLAUKOS CORPORATION",
+  "listedOn": null,
+  "exchange": "뉴욕거래소",
+  "listedShares": 59196900
+ },
+ "estimates": {
+  "ticker": "GKOS",
+  "url": "https://finance.yahoo.com/quote/GKOS/analysis/",
+  "fetchedAt": "2027-01-01",
+  "source": "Yahoo Finance",
+  "periods": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "eps": 0.47,
+    "epsLow": 0.07,
+    "epsHigh": 0.66,
+    "epsYearAgo": -0.28,
+    "epsAnalysts": 13,
+    "epsGrowth": 269.3,
+    "epsCur": "USD",
+    "rev": 233330570,
+    "revAnalysts": 14,
+    "revYearAgo": 143121000,
+    "revGrowth": 63,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "eps": 0.22,
+    "epsLow": -0.06,
+    "epsHigh": 0.7,
+    "epsYearAgo": -0.18,
+    "epsAnalysts": 11,
+    "epsGrowth": 221.5,
+    "epsCur": "USD",
+    "rev": 223167520,
+    "revAnalysts": 9,
+    "revYearAgo": 150571000,
+    "revGrowth": 48.2,
+    "revCur": "USD"
+   },
+   {
+    "period": "0y",
+    "endDate": "2026-12-31",
+    "eps": 0.64,
+    "epsLow": 0.21,
+    "epsHigh": 0.85,
+    "epsYearAgo": -0.9,
+    "epsAnalysts": 13,
+    "epsGrowth": 171.5,
+    "epsCur": "USD",
+    "rev": 780536190,
+    "revAnalysts": 14,
+    "revYearAgo": 507442000,
+    "revGrowth": 53.8,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1y",
+    "endDate": "2027-12-31",
+    "eps": 1.41,
+    "epsLow": 0.53,
+    "epsHigh": 2.8,
+    "epsYearAgo": 0.64,
+    "epsAnalysts": 13,
+    "epsGrowth": 119.1,
+    "epsCur": "USD",
+    "rev": 1003445060,
+    "revAnalysts": 14,
+    "revYearAgo": 780536190,
+    "revGrowth": 28.6,
+    "revCur": "USD"
+   }
+  ],
+  "changes": [
+   {
+    "period": "0q",
+    "endDate": "2026-12-31",
+    "cur": "USD",
+    "now": 0.47,
+    "d7": 0,
+    "d30": 0.9,
+    "d90": 335.6,
+    "ago90": 0.11,
+    "up7": 8,
+    "up30": 8,
+    "down7": 0,
+    "down30": 0
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-03-31",
+    "cur": "USD",
+    "now": 0.22,
+    "d7": -3.5,
+    "d30": 3.3,
+    "d90": 831.5,
+    "ago90": 0.02,
+    "up7": 1,
+    "up30": 7,
+    "down7": 0,
+    "down30": 0
+   },
+   {
+    "period": "0y",
+    "endDate": "2026-12-31",
+    "cur": "USD",
+    "now": 0.64,
+    "d7": 0,
+    "d30": 0.7,
+    "d90": 321.4,
+    "ago90": -0.29,
+    "up7": 9,
+    "up30": 9,
+    "down7": 0,
+    "down30": 0
+   },
+   {
+    "period": "+1y",
+    "endDate": "2027-12-31",
+    "cur": "USD",
+    "now": 1.41,
+    "d7": 0.6,
+    "d30": 0.7,
+    "d90": 178.6,
+    "ago90": 0.51,
+    "up7": 1,
+    "up30": 13,
+    "down7": 0,
+    "down30": 0
+   }
+  ],
+  "surprises": [
+   {
+    "quarter": "2026-09-30",
+    "actual": 0.47,
+    "estimate": -0.09,
+    "surprisePct": 618.7,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-06-30",
+    "actual": -0.14,
+    "estimate": -0.21,
+    "surprisePct": 33.5,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-03-31",
+    "actual": -0.18,
+    "estimate": -0.28,
+    "surprisePct": 35.9,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2025-12-31",
+    "actual": -0.28,
+    "estimate": -0.2,
+    "surprisePct": -43.2,
+    "cur": "USD"
+   }
+  ],
+  "beats": 3,
+  "ratings": {
+   "upgrades": 0,
+   "downgrades": 0,
+   "initiations": 0,
+   "ptRaised": 22,
+   "ptLowered": 0,
+   "total": 23,
+   "recent": [
+    {
+     "date": "2026-12-22",
+     "firm": "Mizuho",
+     "action": "main",
+     "from": "Outperform",
+     "to": "Outperform",
+     "ptAction": "Raises",
+     "pt": 285,
+     "ptPrior": 225
+    },
+    {
+     "date": "2026-12-22",
+     "firm": "Stifel",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Raises",
+     "pt": 300,
+     "ptPrior": 280
+    },
+    {
+     "date": "2026-12-16",
+     "firm": "BTIG",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Raises",
+     "pt": 288,
+     "ptPrior": 252
+    },
+    {
+     "date": "2026-12-15",
+     "firm": "Jefferies",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Raises",
+     "pt": 310,
+     "ptPrior": 250
+    },
+    {
+     "date": "2026-12-14",
+     "firm": "JP Morgan",
+     "action": "main",
+     "from": "Overweight",
+     "to": "Overweight",
+     "ptAction": "Raises",
+     "pt": 280,
+     "ptPrior": 240
+    },
+    {
+     "date": "2026-12-11",
+     "firm": "HC Wainwright & Co.",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Raises",
+     "pt": 280,
+     "ptPrior": 248
+    },
+    {
+     "date": "2026-12-11",
+     "firm": "Truist Securities",
+     "action": "reit",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Raises",
+     "pt": 322,
+     "ptPrior": 255
+    },
+    {
+     "date": "2026-12-11",
+     "firm": "Wells Fargo",
+     "action": "main",
+     "from": "Overweight",
+     "to": "Overweight",
+     "ptAction": "Raises",
+     "pt": 300,
+     "ptPrior": 226
+    },
+    {
+     "date": "2026-12-10",
+     "firm": "BTIG",
+     "action": "reit",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Maintains",
+     "pt": 252,
+     "ptPrior": 252
+    },
+    {
+     "date": "2026-12-09",
+     "firm": "Citigroup",
+     "action": "main",
+     "from": "Buy",
+     "to": "Buy",
+     "ptAction": "Raises",
+     "pt": 313,
+     "ptPrior": 247
+    }
+   ]
+  },
+  "nextEarnings": {
+   "date": "2027-02-16",
+   "upcoming": true,
+   "estimated": true
+  }
+ },
+ "chart": {
+  "lastBar": "2026-12-31",
+  "numbers": {
+   "price": 273.18,
+   "ma20": 267.88,
+   "ma50": 246.16,
+   "ma150": 187.51,
+   "distMA50": 10.98,
+   "periodHigh": 281.6,
+   "pullbackFromHigh": -2.99,
+   "volRatio20": 0.42,
+   "dryUpRatio": 0.37
+  },
+  "last10": [
+   {
+    "d": "2026-12-17",
+    "o": 271,
+    "h": 275.05,
+    "l": 260.13,
+    "c": 262.2,
+    "v": 1431900,
+    "clsPos": 14,
+    "gapPct": 1.19
+   },
+   {
+    "d": "2026-12-18",
+    "o": 262.54,
+    "h": 267.72,
+    "l": 260,
+    "c": 267.19,
+    "v": 1123200,
+    "clsPos": 93,
+    "gapPct": 0.13
+   },
+   {
+    "d": "2026-12-21",
+    "o": 267.35,
+    "h": 275.7,
+    "l": 267.35,
+    "c": 275,
+    "v": 968700,
+    "clsPos": 92,
+    "gapPct": 0.06
+   },
+   {
+    "d": "2026-12-22",
+    "o": 277.48,
+    "h": 278.05,
+    "l": 273.18,
+    "c": 274.96,
+    "v": 678500,
+    "clsPos": 37,
+    "gapPct": 0.9
+   },
+   {
+    "d": "2026-12-23",
+    "o": 275.47,
+    "h": 279.67,
+    "l": 274.74,
+    "c": 279.45,
+    "v": 748600,
+    "clsPos": 96,
+    "gapPct": 0.19
+   },
+   {
+    "d": "2026-12-24",
+    "o": 279.45,
+    "h": 281.6,
+    "l": 277.62,
+    "c": 279.22,
+    "v": 282000,
+    "clsPos": 40,
+    "gapPct": 0
+   },
+   {
+    "d": "2026-12-28",
+    "o": 279,
+    "h": 280.82,
+    "l": 276.7,
+    "c": 278.36,
+    "v": 395800,
+    "clsPos": 40,
+    "gapPct": -0.08
+   },
+   {
+    "d": "2026-12-29",
+    "o": 277.77,
+    "h": 278.69,
+    "l": 275.22,
+    "c": 275.97,
+    "v": 527800,
+    "clsPos": 22,
+    "gapPct": -0.21
+   },
+   {
+    "d": "2026-12-30",
+    "o": 276.35,
+    "h": 278.29,
+    "l": 271.21,
+    "c": 274.43,
+    "v": 599800,
+    "clsPos": 45,
+    "gapPct": 0.14
+   },
+   {
+    "d": "2026-12-31",
+    "o": 273.31,
+    "h": 274.99,
+    "l": 269.57,
+    "c": 273.18,
+    "v": 535800,
+    "clsPos": 67,
+    "gapPct": -0.41
+   }
+  ],
+  "png3m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/GKOS-3m.png",
+  "png6m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/GKOS-6m.png"
+ },
+ "market": {
+  "verdict": "green",
+  "ko": "🟢 10일선이 20일선을 넘은 지 4일째, 둘 다 오르는 중 — 새로 사기 가장 좋은 구간",
+  "finraKo": "🟢 빚내서 산 주식(마진부채)이 1년 전보다 +12.1% — 정상 범위",
+  "finraLevel": "normal"
+ },
+ "nDeep": {
+  "nVerdict": "충족",
+  "headline": "iDose TR·Epioxa 두 신약이 매출 58% 증가와 분기 흑자 전환을 만들었다",
+  "researchedOn": "2026-11-07"
+ }
+}

@@ -1,0 +1,756 @@
+{
+ "ticker": "ZS",
+ "date": "2027-01-02",
+ "session": "2026-12-31",
+ "source": "list",
+ "plan": {
+  "ticker": "ZS",
+  "name": "지스케일러",
+  "sector": "Technology",
+  "industry": "Software - Infrastructure",
+  "price": 301.12,
+  "grade": "—",
+  "state": "none",
+  "pivot": null,
+  "stop": null,
+  "distToPivotPct": null,
+  "distToPivotAdr": null,
+  "riskPerSharePct": null,
+  "adrPct": 4.85,
+  "extensionAdr": 0.84,
+  "breakDate": null,
+  "metrics": null,
+  "reasons": [
+   "쉬는 구간 없음"
+  ],
+  "earnings": null
+ },
+ "site": {
+  "rs": {
+   "m1": {
+    "v": 0.14043728430221797,
+    "pct": 96.52840396753832
+   },
+   "m3": {
+    "v": 0.545055314148462,
+    "pct": 98.78268710550046
+   },
+   "m6": {
+    "v": 1.1898130850671371,
+    "pct": 99.6844003606853
+   }
+  },
+  "ret1m": 13.66,
+  "ret3m": 41.87,
+  "ret6m": 112.33,
+  "marketCap": "49.42B",
+  "volx": 0.86,
+  "volSurgeWk": 1.62,
+  "high52": 96.04,
+  "newHigh52": false,
+  "adr": 4.85,
+  "div50": 21.99,
+  "div200": 65.74,
+  "targetStatus": false,
+  "saleCy": 17.71,
+  "saleNy": 16.45,
+  "epsCy": 18.12,
+  "epsNy": 14.41,
+  "cyTrend": 1.33,
+  "nyTrend": 1.02,
+  "est": {
+   "cyCur": 4.97295,
+   "cy30": 4.90761,
+   "nyCur": 5.6897,
+   "ny30": 5.63236
+  },
+  "fs": {
+   "sale": [
+    24.88,
+    25.43,
+    25.91
+   ],
+   "ni": [
+    "적자축소",
+    "적자확대",
+    "적자확대"
+   ],
+   "opm": [
+    -1.72,
+    -3.49,
+    -6.35
+   ],
+   "updated": "2026-09-08 10:17:18"
+  },
+  "qualifiedBy": [
+   "3mo",
+   "6mo"
+  ],
+  "top2Since": {
+   "m1": null,
+   "m3": "2026-12-21",
+   "m6": "2026-11-23"
+  },
+  "top2Streak": {
+   "m1": 0,
+   "m3": 9,
+   "m6": 29
+  }
+ },
+ "eye": {
+  "score": 9,
+  "reasons": [
+   "최근 2주 가격 흔들림이 그 전 2주의 0.6배로 줄었다",
+   "최근 1주 거래량이 한 달 평균의 0.57배로 줄었다(팔 사람이 줄어듦)",
+   "가격 변동폭이 최근 석 달 중 가장 좁은 수준(0.23, 최저 0.21)",
+   "넘어야 할 선 $306.77 바로 아래(-1.84%)",
+   "1년 최고가의 96.04% 자리"
+  ],
+  "resistance": 306.77
+ },
+ "detail": {
+  "fetchedAt": "2027-01-01",
+  "nameKo": "지스케일러",
+  "nameEn": "ZSCALER INC",
+  "financials": {
+   "profitLabel": "영업이익",
+   "marginLabel": "영업이익률",
+   "unit": "USD",
+   "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001713683&type=10-Q",
+   "quarters": [
+    {
+     "periodEnd": "2026-10-31",
+     "derived": false,
+     "revenue": 949326000,
+     "profit": -33242000,
+     "netIncome": -27435000,
+     "margin": -3.5,
+     "yoy": {
+      "revenue": 20.5,
+      "profit": 8.6,
+      "netIncome": -136.2,
+      "priorEnd": "2025-10-31"
+     }
+    },
+    {
+     "periodEnd": "2026-07-31",
+     "derived": true,
+     "revenue": 898185000,
+     "profit": -15492000,
+     "netIncome": -3369000,
+     "margin": -1.7,
+     "yoy": {
+      "revenue": 24.9,
+      "profit": 52,
+      "netIncome": 80.8,
+      "priorEnd": "2025-07-31"
+     }
+    },
+    {
+     "periodEnd": "2026-04-30",
+     "derived": false,
+     "revenue": 850475000,
+     "profit": -29640000,
+     "netIncome": -13883000,
+     "margin": -3.5,
+     "yoy": {
+      "revenue": 25.4,
+      "profit": -16.6,
+      "netIncome": -236.6,
+      "priorEnd": "2025-04-30"
+     }
+    },
+    {
+     "periodEnd": "2026-01-31",
+     "derived": false,
+     "revenue": 815751000,
+     "profit": -51773000,
+     "netIncome": -34312000,
+     "margin": -6.3,
+     "yoy": {
+      "revenue": 25.9,
+      "profit": -29,
+      "netIncome": -344.2,
+      "priorEnd": "2025-01-31"
+     }
+    }
+   ]
+  },
+  "news": {
+   "items": [
+    {
+     "title": "Zscaler (ZS) Up 22.1% Since Last Earnings Report: Can It Continue?",
+     "url": "https://www.nasdaq.com/articles/zscaler-zs-221-last-earnings-report-can-it-continue",
+     "date": "2026-12-23",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Zscaler, Inc. (ZS) is Attracting Investor Attention: Here is What You Should Know",
+     "url": "https://www.nasdaq.com/articles/zscaler-inc-zs-attracting-investor-attention-here-what-you-should-know-2",
+     "date": "2026-12-23",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "DELL vs. ZS: Should You Bet on AI Infrastructure or Cybersecurity?",
+     "url": "https://www.nasdaq.com/articles/dell-vs-zs-should-you-bet-ai-infrastructure-or-cybersecurity",
+     "date": "2026-12-22",
+     "publisher": "Zacks"
+    }
+   ]
+  },
+  "filings": [
+   {
+    "form": "8-K",
+    "filingDate": "2026-11-23",
+    "itemsKo": [
+     "중요 계약 체결",
+     "Reg FD 공시",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1713683/000119312526471211/d115803d8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-11-23",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1713683/000119312526470942/d255961d8k.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-10-06",
+    "itemsKo": [
+     "Reg FD 공시",
+     "재무제표·첨부"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1713683/000171368326000200/zs-20261006.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-09-24",
+    "itemsKo": [
+     "임원 변동"
+    ],
+    "isEarnings": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/1713683/000171368326000193/zs-20260924.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-09-03",
+    "itemsKo": [
+     "실적 발표",
+     "2.05",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1713683/000171368326000156/zs-20260901.htm"
+   },
+   {
+    "form": "8-K",
+    "filingDate": "2026-05-26",
+    "itemsKo": [
+     "실적 발표",
+     "재무제표·첨부"
+    ],
+    "isEarnings": true,
+    "url": "https://www.sec.gov/Archives/edgar/data/1713683/000171368326000095/zs-20260526.htm"
+   }
+  ],
+  "krReports": {
+   "total": 0,
+   "reports": []
+  }
+ },
+ "detailNote": null,
+ "reportPdfs": [],
+ "cnbc": [
+  {
+   "title": "AI trade in focus as Senate passes bill to tighten chip export controls",
+   "url": "https://www.cnbc.com/2026/12/21/briefing-room-chip-exports-nvidia.html",
+   "date": "2026-12-21",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "AI cyberattacks are overwhelming the firms meant to stop them",
+   "url": "https://www.cnbc.com/2026/12/03/ai-cybersecurity-post-quantum-encryption.html",
+   "date": "2026-12-03",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "CrowdStrike CEO defends Zscaler acquisition, calls it a 'winning combination'",
+   "url": "https://www.cnbc.com/2026/11/23/crowdstrike-zscaler-deal-ceo-george-kurtz.html",
+   "date": "2026-11-23",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "Investors are missing the bigger picture in CrowdStrike's deal to buy Zscaler",
+   "url": "https://www.cnbc.com/investingclub/2026/11/23/crowdstrikes-zscaler-deal-investors-are-missing-the-bigger-picture.html",
+   "date": "2026-11-23",
+   "publisher": "CNBC",
+   "kind": "article"
+  },
+  {
+   "title": "CEOs of CrowdStrike and Zscaler talk blockbuster deal with Jim Cramer",
+   "url": "https://www.cnbc.com/investingclub/video/2026/11/23/ceos-of-crowdstrike-and-zscaler-talk-blockbuster-deal-with-jim-cramer.html",
+   "date": "2026-11-23",
+   "publisher": "CNBC",
+   "kind": "video"
+  },
+  {
+   "title": "CrowdStrike CEO on deal to buy Zscaler",
+   "url": "https://www.cnbc.com/video/2026/11/23/crowdstrike-ceo-on-deal-to-buy-zscaler.html",
+   "date": "2026-11-23",
+   "publisher": "CNBC",
+   "kind": "video"
+  },
+  {
+   "title": "CrowdStrike CEO George Kurtz goes one-on-one with Jim Cramer",
+   "url": "https://www.cnbc.com/video/2026/11/23/crowdstrike-ceo-george-kurtz-goes-one-on-one-with-jim-cramer.html",
+   "date": "2026-11-23",
+   "publisher": "CNBC",
+   "kind": "video"
+  },
+  {
+   "title": "News Update – Market Close",
+   "url": "https://www.cnbc.com/video/2026/11/23/post-market-wrap-november-23-2026.html",
+   "date": "2026-11-23",
+   "publisher": "CNBC",
+   "kind": "video"
+  }
+ ],
+ "kis": {
+  "ticker": "ZS",
+  "fetchedAt": "2027-01-01",
+  "source": "한국투자증권 Open API",
+  "per": 615.26,
+  "pbr": 17.72,
+  "eps": 0.49,
+  "bps": 17.02,
+  "shares": 164129000,
+  "marketCapM": 49501,
+  "high52": 313.54,
+  "high52Date": "2026-12-30",
+  "low52": 114.625,
+  "low52Date": "2026-04-10",
+  "last": 301.6,
+  "prevClose": 304.39,
+  "nameKo": "지스케일러",
+  "nameEn": "ZSCALER INC",
+  "listedOn": "2018-03-15",
+  "exchange": "나스닥",
+  "listedShares": 164129000
+ },
+ "estimates": {
+  "ticker": "ZS",
+  "url": "https://finance.yahoo.com/quote/ZS/analysis/",
+  "fetchedAt": "2027-01-01",
+  "source": "Yahoo Finance",
+  "periods": [
+   {
+    "period": "0q",
+    "endDate": "2027-01-31",
+    "eps": 1.2,
+    "epsLow": 1.09,
+    "epsHigh": 1.33,
+    "epsYearAgo": 1.01,
+    "epsAnalysts": 37,
+    "epsGrowth": 18.7,
+    "epsCur": "USD",
+    "rev": 961917800,
+    "revAnalysts": 38,
+    "revYearAgo": 815751000,
+    "revGrowth": 17.9,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-04-30",
+    "eps": 1.24,
+    "epsLow": 1.1,
+    "epsHigh": 1.36,
+    "epsYearAgo": 1.08,
+    "epsAnalysts": 37,
+    "epsGrowth": 14.8,
+    "epsCur": "USD",
+    "rev": 995872630,
+    "revAnalysts": 38,
+    "revYearAgo": 850475000,
+    "revGrowth": 17.1,
+    "revCur": "USD"
+   },
+   {
+    "period": "0y",
+    "endDate": "2027-07-31",
+    "eps": 4.97,
+    "epsLow": 4.57,
+    "epsHigh": 5.41,
+    "epsYearAgo": 4.21,
+    "epsAnalysts": 42,
+    "epsGrowth": 18.1,
+    "epsCur": "USD",
+    "rev": 3946134630,
+    "revAnalysts": 44,
+    "revYearAgo": 3352523000,
+    "revGrowth": 17.7,
+    "revCur": "USD"
+   },
+   {
+    "period": "+1y",
+    "endDate": "2028-07-31",
+    "eps": 5.69,
+    "epsLow": 4.68,
+    "epsHigh": 6.74,
+    "epsYearAgo": 4.97,
+    "epsAnalysts": 41,
+    "epsGrowth": 14.4,
+    "epsCur": "USD",
+    "rev": 4595103600,
+    "revAnalysts": 42,
+    "revYearAgo": 3946134630,
+    "revGrowth": 16.5,
+    "revCur": "USD"
+   }
+  ],
+  "changes": [
+   {
+    "period": "0q",
+    "endDate": "2027-01-31",
+    "cur": "USD",
+    "now": 1.2,
+    "d7": 0,
+    "d30": 1.2,
+    "d90": 1.2,
+    "ago90": 1.18,
+    "up7": 4,
+    "up30": 22,
+    "down7": 1,
+    "down30": 2
+   },
+   {
+    "period": "+1q",
+    "endDate": "2027-04-30",
+    "cur": "USD",
+    "now": 1.24,
+    "d7": 0,
+    "d30": 0.5,
+    "d90": 0.5,
+    "ago90": 1.23,
+    "up7": 2,
+    "up30": 17,
+    "down7": 3,
+    "down30": 7
+   },
+   {
+    "period": "0y",
+    "endDate": "2027-07-31",
+    "cur": "USD",
+    "now": 4.97,
+    "d7": 0.1,
+    "d30": 1.3,
+    "d90": 1.3,
+    "ago90": 4.91,
+    "up7": 4,
+    "up30": 26,
+    "down7": 0,
+    "down30": 3
+   },
+   {
+    "period": "+1y",
+    "endDate": "2028-07-31",
+    "cur": "USD",
+    "now": 5.69,
+    "d7": 0,
+    "d30": 1,
+    "d90": 1.6,
+    "ago90": 5.6,
+    "up7": 3,
+    "up30": 24,
+    "down7": 2,
+    "down30": 4
+   }
+  ],
+  "surprises": [
+   {
+    "quarter": "2026-10-31",
+    "actual": 1.23,
+    "estimate": 1.16,
+    "surprisePct": 5.9,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-07-31",
+    "actual": 1.19,
+    "estimate": 1.09,
+    "surprisePct": 9.2,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-04-30",
+    "actual": 1.08,
+    "estimate": 1.01,
+    "surprisePct": 7.1,
+    "cur": "USD"
+   },
+   {
+    "quarter": "2026-01-31",
+    "actual": 1.01,
+    "estimate": 0.9,
+    "surprisePct": 12.6,
+    "cur": "USD"
+   }
+  ],
+  "beats": 4,
+  "ratings": {
+   "upgrades": 1,
+   "downgrades": 10,
+   "initiations": 2,
+   "ptRaised": 41,
+   "ptLowered": 3,
+   "total": 55,
+   "recent": [
+    {
+     "date": "2026-12-18",
+     "firm": "Wells Fargo",
+     "action": "main",
+     "from": "Overweight",
+     "to": "Overweight",
+     "ptAction": "Raises",
+     "pt": 315,
+     "ptPrior": 260
+    },
+    {
+     "date": "2026-12-11",
+     "firm": "Jefferies",
+     "action": "main",
+     "from": "Hold",
+     "to": "Hold",
+     "ptAction": "Raises",
+     "pt": 285,
+     "ptPrior": 260
+    },
+    {
+     "date": "2026-12-08",
+     "firm": "Wedbush",
+     "action": "main",
+     "from": "Neutral",
+     "to": "Neutral",
+     "ptAction": "Raises",
+     "pt": 285,
+     "ptPrior": 260
+    },
+    {
+     "date": "2026-12-07",
+     "firm": "Mizuho",
+     "action": "main",
+     "from": "Outperform",
+     "to": "Outperform",
+     "ptAction": "Raises",
+     "pt": 310,
+     "ptPrior": 265
+    },
+    {
+     "date": "2026-12-04",
+     "firm": "Baird",
+     "action": "down",
+     "from": "Outperform",
+     "to": "Neutral",
+     "ptAction": "Announces",
+     "pt": 285,
+     "ptPrior": null
+    },
+    {
+     "date": "2026-12-01",
+     "firm": "Citizens",
+     "action": "down",
+     "from": "Market Outperform",
+     "to": "Market Perform",
+     "ptAction": null,
+     "pt": null,
+     "ptPrior": null
+    },
+    {
+     "date": "2026-11-27",
+     "firm": "B. Riley Securities",
+     "action": "down",
+     "from": "Buy",
+     "to": "Neutral",
+     "ptAction": "Lowers",
+     "pt": 245,
+     "ptPrior": 260
+    },
+    {
+     "date": "2026-11-24",
+     "firm": "Mizuho",
+     "action": "main",
+     "from": "Outperform",
+     "to": "Outperform",
+     "ptAction": "Raises",
+     "pt": 265,
+     "ptPrior": 235
+    },
+    {
+     "date": "2026-11-24",
+     "firm": "Amerx",
+     "action": "down",
+     "from": "Buy",
+     "to": "Hold",
+     "ptAction": null,
+     "pt": null,
+     "ptPrior": null
+    },
+    {
+     "date": "2026-11-24",
+     "firm": "Stifel",
+     "action": "down",
+     "from": "Buy",
+     "to": "Hold",
+     "ptAction": "Raises",
+     "pt": 260,
+     "ptPrior": 235
+    }
+   ]
+  },
+  "nextEarnings": {
+   "date": "2027-02-25",
+   "upcoming": true,
+   "estimated": true
+  }
+ },
+ "chart": {
+  "lastBar": "2026-12-31",
+  "numbers": {
+   "price": 301.12,
+   "ma20": 280.93,
+   "ma50": 246.84,
+   "ma150": 194.28,
+   "distMA50": 21.99,
+   "periodHigh": 336.99,
+   "pullbackFromHigh": -10.64,
+   "volRatio20": 0.81,
+   "dryUpRatio": 0.57
+  },
+  "last10": [
+   {
+    "d": "2026-12-17",
+    "o": 267.01,
+    "h": 270.63,
+    "l": 262,
+    "c": 268.91,
+    "v": 1639100,
+    "clsPos": 80,
+    "gapPct": 1.85
+   },
+   {
+    "d": "2026-12-18",
+    "o": 276.26,
+    "h": 293.5,
+    "l": 275.01,
+    "c": 284.45,
+    "v": 3764500,
+    "clsPos": 51,
+    "gapPct": 2.73
+   },
+   {
+    "d": "2026-12-21",
+    "o": 287.34,
+    "h": 290.28,
+    "l": 279.37,
+    "c": 286.19,
+    "v": 1422100,
+    "clsPos": 63,
+    "gapPct": 1.02
+   },
+   {
+    "d": "2026-12-22",
+    "o": 282.78,
+    "h": 286.76,
+    "l": 279.58,
+    "c": 282.74,
+    "v": 1198300,
+    "clsPos": 44,
+    "gapPct": -1.19
+   },
+   {
+    "d": "2026-12-23",
+    "o": 283.27,
+    "h": 288.13,
+    "l": 280.91,
+    "c": 287.24,
+    "v": 880900,
+    "clsPos": 88,
+    "gapPct": 0.19
+   },
+   {
+    "d": "2026-12-24",
+    "o": 288.89,
+    "h": 293.87,
+    "l": 288.24,
+    "c": 289.42,
+    "v": 559800,
+    "clsPos": 21,
+    "gapPct": 0.57
+   },
+   {
+    "d": "2026-12-28",
+    "o": 287.9,
+    "h": 290.24,
+    "l": 282.86,
+    "c": 289.85,
+    "v": 670300,
+    "clsPos": 95,
+    "gapPct": -0.53
+   },
+   {
+    "d": "2026-12-29",
+    "o": 294.28,
+    "h": 298.18,
+    "l": 290.77,
+    "c": 293.71,
+    "v": 952500,
+    "clsPos": 40,
+    "gapPct": 1.53
+   },
+   {
+    "d": "2026-12-30",
+    "o": 302.62,
+    "h": 313.54,
+    "l": 301.57,
+    "c": 304.39,
+    "v": 1998100,
+    "clsPos": 24,
+    "gapPct": 3.03
+   },
+   {
+    "d": "2026-12-31",
+    "o": 305.51,
+    "h": 310.58,
+    "l": 296.31,
+    "c": 301.12,
+    "v": 1636200,
+    "clsPos": 34,
+    "gapPct": 0.37
+   }
+  ],
+  "png3m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/ZS-3m.png",
+  "png6m": "/Users/leetheman/AI/breakout-team/state/llm-in/_t6/ZS-6m.png"
+ },
+ "market": {
+  "verdict": "green",
+  "ko": "🟢 10일선이 20일선을 넘은 지 4일째, 둘 다 오르는 중 — 새로 사기 가장 좋은 구간",
+  "finraKo": "🟢 빚내서 산 주식(마진부채)이 1년 전보다 +12.1% — 정상 범위",
+  "finraLevel": "normal"
+ },
+ "nDeep": {
+  "nVerdict": "충족",
+  "headline": "AI 보안 신제품과 Z-Flex 가 매출을 끌지만, 성장률은 20%대로 내려왔다",
+  "researchedOn": "2026-12-15"
+ }
+}
