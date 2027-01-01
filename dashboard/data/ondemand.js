@@ -1,6 +1,1241 @@
 window.ONDEMAND_DATA = {
   "items": [
     {
+      "ticker": "CVLT",
+      "nameKo": "컴볼트 시스템스",
+      "sector": "Technology",
+      "industry": "Software - Application",
+      "industryRank": {
+        "frank": 5,
+        "frank25dChg": 11,
+        "headline": "AI 에이전트가 소프트웨어 사용량과 주문을 실제로 늘리면서 응용 소프트웨어가 업종 순위 5위로 올라섰다.",
+        "asOf": "2027-01-01"
+      },
+      "requestedOn": "2027-01-01",
+      "session": "2026-12-31",
+      "at": "2027-01-01T05:00:04.396Z",
+      "verdict": "조건부",
+      "verdictLine": "실적과 신제품은 받쳐 주지만 쉬는 구간이 없어 넘으면 사는 선 자체가 없다 — 지금은 기준 미달이다.",
+      "basis": [
+        {
+          "point": "3개월 최대상승 50% 로 기준 30% 를 넘는 선행 상승이 있었다.",
+          "side": "for",
+          "checkRef": "차트:선행 상승"
+        },
+        {
+          "point": "구독 매출이 2.69억 달러로 21% 늘어 반복 매출이 커지는 중이다.",
+          "side": "for",
+          "checkRef": "n1"
+        },
+        {
+          "point": "쉬는 구간(베이스)이 없어 피벗·예비 손절·돌파 거래량을 모두 확인할 수 없다.",
+          "side": "against",
+          "checkRef": "차트:횡보 길이"
+        },
+        {
+          "point": "최근 4분기 중 두 분기는 순이익이 1년 전보다 줄어 이익 성장이 연속되지 않는다.",
+          "side": "against",
+          "checkRef": "CANSLIM:A"
+        }
+      ],
+      "conditions": [
+        "2주에서 8주 사이 쉬는 구간이 만들어져 넘으면 사는 선(피벗)이 정해질 것",
+        "그 구간에서 최근 5일 거래량이 20일 평균의 0.7배 이하로 줄어들 것 (지금 0.99배)",
+        "피벗을 넘는 날 거래량이 20일 평균의 2배 이상 실릴 것",
+        "실적 발표(야후 추정 2027년 1월 26일)가 코앞이 아닐 것"
+      ],
+      "invalidation": "예비 손절 값은 쉬는 구간이 없어 정해지지 않았다. 종가가 50일선 167.91 아래로 내려오거나 회사가 제시한 구독 연간반복매출 12.05~12.15억 달러를 밑돌면 이 판단은 틀린 것이다.",
+      "dataLimits": "기관 보유 자료 없음, 국내 증권사 리포트 0건·리포트 원문 PDF 0건이라 제품별 매출 전망을 확인하지 못했고, 쉬는 구간 지표가 없어 차트 11개 항목 중 5개는 판정 자체가 불가능했다.",
+      "verdictAdjusted": [
+        "근거 1개 삭제 — 가리키는 체크표·출처와 맞지 않음"
+      ],
+      "verdictOriginal": null,
+      "gates": {
+        "blocked": true,
+        "reasons": [
+          {
+            "key": "no_base",
+            "ko": "쉬는 구간(베이스)이 없어 넘으면 사는 선(피벗)이 없다"
+          }
+        ],
+        "asOf": {
+          "bar": "2026-12-31",
+          "market": "2026-12-31"
+        }
+      },
+      "setup": {
+        "state": "none",
+        "grade": null,
+        "pivot": null,
+        "stop": null,
+        "distToPivotPct": null,
+        "distToPivotAdr": null,
+        "riskPerSharePct": null,
+        "extensionAdr": 1.77,
+        "adrPct": 4.14,
+        "breakDate": null,
+        "chase": false,
+        "metrics": null,
+        "reasons": [
+          "쉬는 구간 없음"
+        ],
+        "earnings": null
+      },
+      "checks": {
+        "qm": [
+          {
+            "item": "선행 상승",
+            "status": "충족",
+            "evidence": "3개월 최대상승 50% · 기준 30%↑"
+          },
+          {
+            "item": "횡보 길이",
+            "status": "확인 불가",
+            "evidence": "쉬는 구간(베이스)이 없다"
+          },
+          {
+            "item": "저점 높아짐",
+            "status": "확인 불가",
+            "evidence": "쉬는 구간(베이스)이 없다"
+          },
+          {
+            "item": "깊이",
+            "status": "확인 불가",
+            "evidence": "쉬는 구간(베이스)이 없다"
+          },
+          {
+            "item": "이평선 위",
+            "status": "충족",
+            "evidence": "종가 200.12 · 20일선 178.91 · 50일선 167.91"
+          },
+          {
+            "item": "거래량 마름",
+            "status": "미충족",
+            "evidence": "최근 5일 거래량 = 20일 평균의 0.99배 (보통) · 기준 0.7 이하"
+          },
+          {
+            "item": "돌파 거래량",
+            "status": "확인 불가",
+            "evidence": "쉬는 구간(베이스)이 없다"
+          },
+          {
+            "item": "피벗 거리",
+            "status": "확인 불가",
+            "evidence": "쉬는 구간(베이스)이 없다"
+          },
+          {
+            "item": "손절 폭",
+            "status": "확인 불가",
+            "evidence": "쉬는 구간(베이스)이 없다"
+          },
+          {
+            "item": "10일선 이격",
+            "status": "충족",
+            "evidence": "10일선 위 1.8 ADR · 기준 2 ADR 이하"
+          },
+          {
+            "item": "시장",
+            "status": "충족",
+            "evidence": "한별 판정 초록"
+          }
+        ],
+        "canslim": [
+          {
+            "item": "C 최근 분기 이익",
+            "status": "미충족",
+            "evidence": "최근 분기 순이익 전년비 -10% · 기준 +25% (순이익 기준, 주식 수 변동 미반영)"
+          },
+          {
+            "item": "A 연간 이익 성장",
+            "status": "미충족",
+            "evidence": "사이트 최근 3분기 순이익 -10%/-53%/61% — 모두 늘었으면 최근 1년 성장(부분 충족). 3년 추세·ROE 는 확인 불가"
+          },
+          {
+            "item": "N 신제품·신서비스",
+            "status": "확인 불가",
+            "evidence": "N 분석 대기 — N 심층분석이 회사 공시 원문(실적 보도자료·10-Q 경영진 설명)으로 신제품·신서비스와 그 매출·이익 영향을 조사한다 · 참고: 52주 고점의 99%"
+          },
+          {
+            "item": "S 수급",
+            "status": "미충족",
+            "evidence": "최근 5일 거래량 0.99배(20일 평균 대비) · 오늘 거래대금 1.57배(상승일) · 상장주식 41M주(한국투자증권) · 유통주식은 확인 불가"
+          },
+          {
+            "item": "L 주도주",
+            "status": "충족",
+            "evidence": "상대강도 상위 1M 1.13% · 3M 3.83% · 6M 6.36% · 기준 상위 20%"
+          },
+          {
+            "item": "I 기관 보유",
+            "status": "확인 불가",
+            "evidence": "기관 보유 자료를 받지 않는다"
+          },
+          {
+            "item": "M 시장 방향",
+            "status": "충족",
+            "evidence": "한별 판정 초록"
+          }
+        ]
+      },
+      "kis": {
+        "ticker": "CVLT",
+        "fetchedAt": "2027-01-01",
+        "source": "한국투자증권 Open API",
+        "per": 103.6,
+        "pbr": 652.92,
+        "eps": 1.93,
+        "bps": 0.31,
+        "shares": 40912600,
+        "marketCapM": 8187,
+        "high52": 203.15,
+        "high52Date": "2026-12-31",
+        "low52": 71.75,
+        "low52Date": "2026-04-09",
+        "last": 200.12,
+        "prevClose": 198.36,
+        "nameKo": "컴볼트 시스템스",
+        "nameEn": "COMMVAULT SYSTEMS INC",
+        "listedOn": null,
+        "exchange": "나스닥",
+        "listedShares": 40912600
+      },
+      "estimates": {
+        "ticker": "CVLT",
+        "url": "https://finance.yahoo.com/quote/CVLT/analysis/",
+        "fetchedAt": "2027-01-01",
+        "source": "Yahoo Finance",
+        "periods": [
+          {
+            "period": "0q",
+            "endDate": "2026-12-31",
+            "eps": 1.4,
+            "epsLow": 1.38,
+            "epsHigh": 1.43,
+            "epsYearAgo": 1.17,
+            "epsAnalysts": 18,
+            "epsGrowth": 19.9,
+            "epsCur": "USD",
+            "rev": 339033200,
+            "revAnalysts": 10,
+            "revYearAgo": 313832000,
+            "revGrowth": 8,
+            "revCur": "USD"
+          },
+          {
+            "period": "+1q",
+            "endDate": "2027-03-31",
+            "eps": 1.37,
+            "epsLow": 1.24,
+            "epsHigh": 1.45,
+            "epsYearAgo": 1.28,
+            "epsAnalysts": 18,
+            "epsGrowth": 6.8,
+            "epsCur": "USD",
+            "rev": 340068600,
+            "revAnalysts": 10,
+            "revYearAgo": 311692000,
+            "revGrowth": 9.1,
+            "revCur": "USD"
+          },
+          {
+            "period": "0y",
+            "endDate": "2027-03-31",
+            "eps": 5.57,
+            "epsLow": 5.43,
+            "epsHigh": 5.68,
+            "epsYearAgo": 4.35,
+            "epsAnalysts": 19,
+            "epsGrowth": 28,
+            "epsCur": "USD",
+            "rev": 1307239890,
+            "revAnalysts": 19,
+            "revYearAgo": 1183690000,
+            "revGrowth": 10.4,
+            "revCur": "USD"
+          },
+          {
+            "period": "+1y",
+            "endDate": "2028-03-31",
+            "eps": 6.31,
+            "epsLow": 6.06,
+            "epsHigh": 6.58,
+            "epsYearAgo": 5.57,
+            "epsAnalysts": 19,
+            "epsGrowth": 13.4,
+            "epsCur": "USD",
+            "rev": 1455164680,
+            "revAnalysts": 19,
+            "revYearAgo": 1307239890,
+            "revGrowth": 11.3,
+            "revCur": "USD"
+          }
+        ],
+        "changes": [
+          {
+            "period": "0q",
+            "endDate": "2026-12-31",
+            "cur": "USD",
+            "now": 1.4,
+            "d7": 0,
+            "d30": 0,
+            "d90": 1.6,
+            "ago90": 1.38,
+            "up7": 11,
+            "up30": 12,
+            "down7": 5,
+            "down30": 5
+          },
+          {
+            "period": "+1q",
+            "endDate": "2027-03-31",
+            "cur": "USD",
+            "now": 1.37,
+            "d7": 0,
+            "d30": 0,
+            "d90": -3,
+            "ago90": 1.41,
+            "up7": 3,
+            "up30": 4,
+            "down7": 12,
+            "down30": 11
+          },
+          {
+            "period": "0y",
+            "endDate": "2027-03-31",
+            "cur": "USD",
+            "now": 5.57,
+            "d7": 0,
+            "d30": 0.1,
+            "d90": 2,
+            "ago90": 5.46,
+            "up7": 1,
+            "up30": 2,
+            "down7": 0,
+            "down30": 0
+          },
+          {
+            "period": "+1y",
+            "endDate": "2028-03-31",
+            "cur": "USD",
+            "now": 6.31,
+            "d7": 0,
+            "d30": 0.3,
+            "d90": 1.8,
+            "ago90": 6.2,
+            "up7": 1,
+            "up30": 4,
+            "down7": 0,
+            "down30": 1
+          }
+        ],
+        "surprises": [
+          {
+            "quarter": "2026-09-30",
+            "actual": 1.38,
+            "estimate": 1.24,
+            "surprisePct": 11.5,
+            "cur": "USD"
+          },
+          {
+            "quarter": "2026-06-30",
+            "actual": 1.42,
+            "estimate": 1.16,
+            "surprisePct": 22.2,
+            "cur": "USD"
+          },
+          {
+            "quarter": "2026-03-31",
+            "actual": 1.28,
+            "estimate": 1.09,
+            "surprisePct": 17.7,
+            "cur": "USD"
+          },
+          {
+            "quarter": "2025-12-31",
+            "actual": 1.17,
+            "estimate": 0.98,
+            "surprisePct": 19.2,
+            "cur": "USD"
+          }
+        ],
+        "beats": 4,
+        "ratings": {
+          "upgrades": 0,
+          "downgrades": 0,
+          "initiations": 0,
+          "ptRaised": 13,
+          "ptLowered": 0,
+          "total": 16,
+          "recent": [
+            {
+              "date": "2026-11-18",
+              "firm": "DA Davidson",
+              "action": "main",
+              "from": "Buy",
+              "to": "Buy",
+              "ptAction": "Maintains",
+              "pt": 210,
+              "ptPrior": 210
+            },
+            {
+              "date": "2026-11-16",
+              "firm": "DA Davidson",
+              "action": "main",
+              "from": "Buy",
+              "to": "Buy",
+              "ptAction": "Maintains",
+              "pt": 210,
+              "ptPrior": 210
+            },
+            {
+              "date": "2026-11-16",
+              "firm": "Stephens & Co.",
+              "action": "reit",
+              "from": "Overweight",
+              "to": "Overweight",
+              "ptAction": "Maintains",
+              "pt": 205,
+              "ptPrior": 205
+            },
+            {
+              "date": "2026-10-28",
+              "firm": "DA Davidson",
+              "action": "main",
+              "from": "Buy",
+              "to": "Buy",
+              "ptAction": "Raises",
+              "pt": 210,
+              "ptPrior": 185
+            },
+            {
+              "date": "2026-10-28",
+              "firm": "Truist Securities",
+              "action": "reit",
+              "from": "Buy",
+              "to": "Buy",
+              "ptAction": "Raises",
+              "pt": 200,
+              "ptPrior": 182
+            },
+            {
+              "date": "2026-10-28",
+              "firm": "Scotiabank",
+              "action": "main",
+              "from": "Sector Perform",
+              "to": "Sector Perform",
+              "ptAction": "Raises",
+              "pt": 180,
+              "ptPrior": 160
+            },
+            {
+              "date": "2026-10-28",
+              "firm": "RBC Capital",
+              "action": "main",
+              "from": "Sector Perform",
+              "to": "Sector Perform",
+              "ptAction": "Raises",
+              "pt": 180,
+              "ptPrior": 160
+            },
+            {
+              "date": "2026-10-28",
+              "firm": "Wells Fargo",
+              "action": "main",
+              "from": "Overweight",
+              "to": "Overweight",
+              "ptAction": "Raises",
+              "pt": 185,
+              "ptPrior": 155
+            },
+            {
+              "date": "2026-10-28",
+              "firm": "Guggenheim",
+              "action": "main",
+              "from": "Buy",
+              "to": "Buy",
+              "ptAction": "Raises",
+              "pt": 200,
+              "ptPrior": 175
+            },
+            {
+              "date": "2026-10-28",
+              "firm": "Keybanc",
+              "action": "main",
+              "from": "Overweight",
+              "to": "Overweight",
+              "ptAction": "Raises",
+              "pt": 200,
+              "ptPrior": 175
+            }
+          ]
+        },
+        "nextEarnings": {
+          "date": "2027-01-26",
+          "upcoming": true,
+          "estimated": true
+        }
+      },
+      "cnbc": [
+        {
+          "title": "Cramer's lightning round: 'I'm going to say no to Texas Pacific",
+          "url": "https://www.cnbc.com/2026/11/12/cramers-lightning-round-im-going-to-say-no-to-texas-pacific.html",
+          "date": "2026-11-12",
+          "publisher": "CNBC",
+          "kind": "article"
+        },
+        {
+          "title": "Lightning Round: I'm saying 'no' to Texas Pacific, says Jim Cramer",
+          "url": "https://www.cnbc.com/video/2026/11/12/lightning-round-im-saying-no-to-texas-pacific-says-jim-cramer.html",
+          "date": "2026-11-12",
+          "publisher": "CNBC",
+          "kind": "video"
+        },
+        {
+          "title": "Commvault CEO on AI security, Nvidia, data recovery",
+          "url": "https://www.cnbc.com/video/2026/11/10/commvault-ceo-on-ai-security-nvidia-data-recovery.html",
+          "date": "2026-11-10",
+          "publisher": "CNBC",
+          "kind": "video"
+        },
+        {
+          "title": "Sanjay Mirchandani, Commvault CEO: Fortt Knox Earnings",
+          "url": "https://www.cnbc.com/video/2026/10/27/sanjay-mirchandani-commvault-ceo-fortt-knox-earnings.html",
+          "date": "2026-10-27",
+          "publisher": "CNBC",
+          "kind": "video"
+        }
+      ],
+      "detail": {
+        "fetchedAt": "2027-01-01",
+        "nameKo": "컴볼트 시스템스",
+        "nameEn": "COMMVAULT SYSTEMS INC",
+        "financials": {
+          "profitLabel": "영업이익",
+          "marginLabel": "영업이익률",
+          "unit": "USD",
+          "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001169561&type=10-Q",
+          "quarters": [
+            {
+              "periodEnd": "2026-09-30",
+              "derived": false,
+              "revenue": 312389000,
+              "profit": 30377000,
+              "netIncome": 29111000,
+              "margin": 9.7,
+              "yoy": {
+                "revenue": 13.1,
+                "profit": 143.2,
+                "netIncome": 97.6,
+                "priorEnd": "2025-09-30"
+              }
+            },
+            {
+              "periodEnd": "2026-06-30",
+              "derived": false,
+              "revenue": 314131000,
+              "profit": 25719000,
+              "netIncome": 21139000,
+              "margin": 8.2,
+              "yoy": {
+                "revenue": 11.4,
+                "profit": 2.5,
+                "netIncome": -10,
+                "priorEnd": "2025-06-30"
+              }
+            },
+            {
+              "periodEnd": "2026-03-31",
+              "derived": true,
+              "revenue": 311692000,
+              "profit": 16638000,
+              "netIncome": 14649000,
+              "margin": 5.3,
+              "yoy": {
+                "revenue": 13.3,
+                "profit": -37.7,
+                "netIncome": -52.7,
+                "priorEnd": "2025-03-31"
+              }
+            },
+            {
+              "periodEnd": "2025-12-31",
+              "derived": false,
+              "revenue": 313832000,
+              "profit": 19770000,
+              "netIncome": 17782000,
+              "margin": 6.3,
+              "yoy": {
+                "revenue": 19.5,
+                "profit": 45.2,
+                "netIncome": 61.3,
+                "priorEnd": "2024-12-31"
+              }
+            }
+          ]
+        },
+        "news": {
+          "items": [
+            {
+              "title": "Brokers Suggest Investing in Commvault (CVLT): Read This Before Placing a Bet",
+              "url": "https://www.nasdaq.com/articles/brokers-suggest-investing-commvault-cvlt-read-placing-bet-1",
+              "date": "2026-12-29",
+              "publisher": "Zacks"
+            },
+            {
+              "title": "Commvault's 2027 Outlook: SaaS Platform Adoption Drives Scaled Recurring Revenue Growth",
+              "url": "https://www.nasdaq.com/articles/commvaults-2027-outlook-saas-platform-adoption-drives-scaled-recurring-revenue-growth",
+              "date": "2026-12-17",
+              "publisher": "The Motley Fool"
+            },
+            {
+              "title": "Commvault Systems (CVLT) Advances While Market Declines: Some Information for Investors",
+              "url": "https://www.nasdaq.com/articles/commvault-systems-cvlt-advances-while-market-declines-some-information-investors-1",
+              "date": "2026-12-15",
+              "publisher": "Zacks"
+            },
+            {
+              "title": "Commvault Systems (CVLT) Stock Sinks As Market Gains: Here's Why",
+              "url": "https://www.nasdaq.com/articles/commvault-systems-cvlt-stock-sinks-market-gains-heres-why",
+              "date": "2026-12-09",
+              "publisher": "Zacks"
+            },
+            {
+              "title": "Bull of the Day: Commvault Systems (CVLT)",
+              "url": "https://www.nasdaq.com/articles/bull-day-commvault-systems-cvlt",
+              "date": "2026-12-07",
+              "publisher": "Zacks"
+            },
+            {
+              "title": "Commvault (CVLT) Moves 7.5% Higher: Will This Strength Last?",
+              "url": "https://www.nasdaq.com/articles/commvault-cvlt-moves-75-higher-will-strength-last",
+              "date": "2026-12-04",
+              "publisher": "Zacks"
+            },
+            {
+              "title": "Commvault (CVLT) Down 5.6% Since Last Earnings Report: Can It Rebound?",
+              "url": "https://www.nasdaq.com/articles/commvault-cvlt-down-56-last-earnings-report-can-it-rebound",
+              "date": "2026-11-26",
+              "publisher": "Zacks"
+            },
+            {
+              "title": "CommVault Systems Bets on Cloud and AI Recovery as CFO Search Continues",
+              "url": "https://www.nasdaq.com/articles/commvault-systems-bets-cloud-and-ai-recovery-cfo-search-continues",
+              "date": "2026-11-26",
+              "publisher": "MarketBeat"
+            }
+          ]
+        },
+        "filings": [
+          {
+            "form": "8-K",
+            "filingDate": "2026-11-13",
+            "itemsKo": [
+              "임원 변동",
+              "Reg FD 공시",
+              "재무제표·첨부"
+            ],
+            "isEarnings": false,
+            "url": "https://www.sec.gov/Archives/edgar/data/1169561/000116956126000041/cvlt-20261109.htm"
+          },
+          {
+            "form": "8-K",
+            "filingDate": "2026-10-27",
+            "itemsKo": [
+              "실적 발표",
+              "재무제표·첨부"
+            ],
+            "isEarnings": true,
+            "url": "https://www.sec.gov/Archives/edgar/data/1169561/000116956126000032/cvlt-20261027.htm"
+          },
+          {
+            "form": "8-K",
+            "filingDate": "2026-09-24",
+            "itemsKo": [
+              "임원 변동",
+              "Reg FD 공시",
+              "재무제표·첨부"
+            ],
+            "isEarnings": false,
+            "url": "https://www.sec.gov/Archives/edgar/data/1169561/000116956126000030/cvlt-20260922.htm"
+          },
+          {
+            "form": "8-K",
+            "filingDate": "2026-08-06",
+            "itemsKo": [
+              "주주총회 표결"
+            ],
+            "isEarnings": false,
+            "url": "https://www.sec.gov/Archives/edgar/data/1169561/000116956126000027/cvlt-20260806.htm"
+          },
+          {
+            "form": "8-K",
+            "filingDate": "2026-07-28",
+            "itemsKo": [
+              "실적 발표",
+              "재무제표·첨부"
+            ],
+            "isEarnings": true,
+            "url": "https://www.sec.gov/Archives/edgar/data/1169561/000116956126000020/cvlt-20260728.htm"
+          },
+          {
+            "form": "8-K",
+            "filingDate": "2026-04-28",
+            "itemsKo": [
+              "실적 발표",
+              "재무제표·첨부"
+            ],
+            "isEarnings": true,
+            "url": "https://www.sec.gov/Archives/edgar/data/1169561/000116956126000013/cvlt-20260428.htm"
+          }
+        ],
+        "krReports": {
+          "total": 0,
+          "reports": []
+        }
+      },
+      "rank": {
+        "m1": 1.13,
+        "m3": 3.83,
+        "m6": 6.36
+      },
+      "yahooNews": [
+        {
+          "title": "3 Cybersecurity Stocks To Watch After AI Attacks Exposed Critical Infrastructure Risks",
+          "url": "https://finance.yahoo.com/technology/ai/articles/3-cybersecurity-stocks-watch-ai-141033929.html",
+          "date": "2026-12-30",
+          "publisher": "Simply Wall St.",
+          "via": "Yahoo"
+        },
+        {
+          "title": "Is Buying Commvault Stock Near A High A Mistake?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/buying-commvault-stock-near-high-205503375.html",
+          "date": "2026-12-23",
+          "publisher": "Trefis",
+          "via": "Yahoo"
+        },
+        {
+          "title": "What Would Slower Growth Do To Rubrik Stock?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/slower-growth-rubrik-stock-170005685.html",
+          "date": "2026-12-21",
+          "publisher": "Trefis",
+          "via": "Yahoo"
+        }
+      ],
+      "teamView": {
+        "seojun": null,
+        "doyun": {
+          "lists": [
+            "RS(1MO)"
+          ],
+          "lead": "컴볼트는 최근 분기 이익이 크게 늘고 구독형 플랫폼 확대 기대가 붙었다. 7~9월 분기 영업이익이 1년 전보다 143% 늘었고 12월 들어 증권 매체의 긍정 평가가 이어졌다. 다음 실적에서 매출 증가세와 이익률 개선이 이어지는지가 이야기의 성패를 가른다.",
+          "researchedOn": "2026-12-31"
+        },
+        "jaemin": null,
+        "holding": null
+      },
+      "market": {
+        "verdict": "green",
+        "ko": "🟢 10일선이 20일선을 넘은 지 4일째, 둘 다 오르는 중 — 새로 사기 가장 좋은 구간",
+        "finra": "normal",
+        "finraKo": "🟢 빚내서 산 주식(마진부채)이 1년 전보다 +12.1% — 정상 범위"
+      },
+      "verified": {
+        "checked": 6,
+        "ok": 16,
+        "unverified": 2,
+        "dead": 0,
+        "stripped": 0
+      },
+      "numberCut": 0,
+      "deep": {
+        "status": "done",
+        "ticker": "CVLT",
+        "company": "컴볼트는 기업의 데이터를 백업하고 사이버 공격이나 장애 뒤 되살려 주는 소프트웨어를 판다. 주 고객은 대기업과 공공기관이고, 매출의 대부분은 쓰는 만큼 내는 구독 계약에서 나온다. 최근 성장 축은 클라우드에서 바로 쓰는 SaaS 형태의 복구 서비스와 AI 에이전트 복구다.",
+        "lead": "지금 CVLT 는 실적과 신제품 쪽은 강한데, 차트 쪽은 매수 규칙이 요구하는 쉬는 구간이 없다. 가장 강한 근거는 7~9월 분기 구독 매출이 1년 전보다 21% 늘고 구독 연간반복매출이 20% 늘었다는 점이다. 가장 큰 걱정은 12월 31일 종가가 52주 고점 바로 아래까지 쉬지 않고 올라 넘으면 사는 선(피벗)을 잡을 수 없다는 것이다.",
+        "newsNarrative": "10월 27일 2분기 실적에서 구독 매출이 1년 전보다 21% 늘면서 증권사 목표주가가 줄줄이 올라갔다. 11월 10일 자체 행사에서는 AI 에이전트가 잘못 건드린 것을 되돌리는 신제품을 내놓아 성장 이야기가 한 단계 붙었다. 12월 들어서는 엔비디아 협업 공개가 이어지며 주가가 52주 고점까지 올라왔다.",
+        "recentNews": [
+          {
+            "id": "n1",
+            "statement": "2026년 7~9월 분기 구독 매출이 2.69억 달러로 1년 전보다 21% 늘었다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Commvault Announces Second Quarter Fiscal 2027 Financial Results (Exhibit 99.1)",
+                "publisher": "SEC EDGAR (Commvault Systems)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1169561/000116956126000032/q2fy27pressrelease.htm",
+                "date": "2026-10-27",
+                "quote": "Subscription revenue was $269 million, up 21% year over year.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "n2",
+            "statement": "같은 분기 구독 연간반복매출은 11.04억 달러로 20% 늘어, 해마다 꼬박꼬박 들어오는 매출이 커졌다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Commvault Announces Second Quarter Fiscal 2027 Financial Results (Exhibit 99.1)",
+                "publisher": "SEC EDGAR (Commvault Systems)",
+                "url": "https://www.sec.gov/Archives/edgar/data/1169561/000116956126000032/q2fy27pressrelease.htm",
+                "date": "2026-10-27",
+                "quote": "Subscription ARR grew to $1,104 million, up 20% year over year",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "n4",
+            "statement": "11월 10일 자체 행사에서 업무 시스템을 통째로 되살리는 Recovery Studio 와 AI 에이전트 복구 기능을 공개했고, 12월부터 일부 고객에게 먼저 연다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Commvault unveils Recovery Studio, AgentRecover update and joint work with three partners",
+                "publisher": "SiliconANGLE",
+                "url": "https://siliconangle.com/2026/11/10/commvault-unveils-recovery-studio-agentrecover-update-and-joint-work-with-three-partners/",
+                "date": "2026-11-10",
+                "quote": "Recovery Studio, AgentRecover's Amazon Bedrock AgentCore support and the Databricks integration are all due to enter early access in December",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "n5",
+            "statement": "12월에는 엔비디아와 함께 회사가 보관 중인 데이터를 AI 에 바로 쓰게 하는 설계를 내놨고, 정식 제공은 2027년이다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Commvault to Help Enterprises Put More Data to Work Safely for AI with Nvidia",
+                "publisher": "StorageNewsletter",
+                "url": "https://www.storagenewsletter.com/2026/12/07/commvault-to-help-enterprises-put-more-data-to-work-safely-for-ai-with-nvidia/",
+                "date": "2026-12-07",
+                "quote": "The reference design for SaaS and software is targeted for early release in December 2026 and availability in 2027.",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "n6",
+            "statement": "실적 발표 뒤 한 달 동안은 주가가 오히려 내렸다는 증권 매체 기사가 11월 말에 나왔다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Commvault (CVLT) Down 5.6% Since Last Earnings Report: Can It Rebound?",
+                "publisher": "Zacks (Nasdaq)",
+                "url": "https://www.nasdaq.com/articles/commvault-cvlt-down-56-last-earnings-report-can-it-rebound",
+                "date": "2026-11-26",
+                "quote": "Commvault (CVLT) Down 5.6% Since Last Earnings Report: Can It Rebound?",
+                "verified": "unverified",
+                "httpStatus": 0
+              }
+            ]
+          }
+        ],
+        "financialsNarrative": "매출은 구독으로 바뀌면서 꾸준히 커지고 있고, 7~9월 분기 매출은 3.12억 달러로 1년 전보다 13.1% 늘었다. 그중 클라우드에서 바로 쓰는 SaaS 매출이 1.06억 달러로 33% 늘어 전체보다 빠르게 컸다. 이익은 들쭉날쭉해서, 같은 분기 영업이익은 3,038만 달러로 143.2% 늘었지만 그 앞 두 분기에는 순이익이 1년 전보다 줄었다. 회사는 이번 회계연도 구독 연간반복매출을 12.05~12.15억 달러로 제시해 두 자릿수 성장을 이어가겠다고 했다.",
+        "financials": {
+          "revenueTrend": [
+            {
+              "id": "f1",
+              "statement": "7~9월 분기 매출은 3.12억 달러로 1년 전보다 13.1% 늘었다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "컴볼트 분기 실적 (SEC 10-Q 기준 분기표)",
+                  "publisher": "SEC EDGAR",
+                  "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001169561&type=10-Q",
+                  "date": "2026-09-30",
+                  "quote": "periodEnd 2026-09-30 · revenue 312389000 · yoy.revenue 13.1",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "f2",
+              "statement": "같은 분기 SaaS 매출은 1.06억 달러로 33% 늘어 전체 매출보다 빠르게 커졌다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "Commvault Announces Second Quarter Fiscal 2027 Financial Results (Exhibit 99.1)",
+                  "publisher": "SEC EDGAR (Commvault Systems)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1169561/000116956126000032/q2fy27pressrelease.htm",
+                  "date": "2026-10-27",
+                  "quote": "SaaS revenue of $106 million, up 33% year over year.",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "profitTrend": [
+            {
+              "id": "f3",
+              "statement": "7~9월 분기 영업이익은 3,038만 달러로 1년 전보다 143.2% 늘었고, 영업이익률은 9.7%였다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "컴볼트 분기 실적 (SEC 10-Q 기준 분기표)",
+                  "publisher": "SEC EDGAR",
+                  "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001169561&type=10-Q",
+                  "date": "2026-09-30",
+                  "quote": "periodEnd 2026-09-30 · profit 30377000 · margin 9.7 · yoy.profit 143.2",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "f4",
+              "statement": "다만 4~6월과 1~3월 분기에는 순이익이 1년 전보다 각각 10%, 52.7% 줄어 이익 흐름이 고르지 않다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "컴볼트 분기 실적 (SEC 10-Q 기준 분기표)",
+                  "publisher": "SEC EDGAR",
+                  "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001169561&type=10-Q",
+                  "date": "2026-06-30",
+                  "quote": "periodEnd 2026-06-30 · yoy.netIncome -10 / periodEnd 2026-03-31 · yoy.netIncome -52.7",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "guidance": [
+            {
+              "id": "f5",
+              "statement": "회사는 이번 회계연도 구독 연간반복매출을 12.05~12.15억 달러, 잉여현금흐름을 2.55~2.65억 달러로 제시했다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "Commvault Announces Second Quarter Fiscal 2027 Financial Results (Exhibit 99.1)",
+                  "publisher": "SEC EDGAR (Commvault Systems)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1169561/000116956126000032/q2fy27pressrelease.htm",
+                  "date": "2026-10-27",
+                  "quote": "Full-Year Subscription ARR: Between $1,205 million and $1,215 million; Full-Year Free Cash Flow: Between $255 million and $265 million",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            },
+            {
+              "id": "f6",
+              "statement": "이번 분기 구독 매출 전망은 2.93~2.97억 달러, 연간 비GAAP 영업이익률 전망은 21.0~21.5%다.",
+              "evidence_level": "sourced",
+              "sources": [
+                {
+                  "title": "Commvault Announces Second Quarter Fiscal 2027 Financial Results (Exhibit 99.1)",
+                  "publisher": "SEC EDGAR (Commvault Systems)",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1169561/000116956126000032/q2fy27pressrelease.htm",
+                  "date": "2026-10-27",
+                  "quote": "Q3 Subscription Revenue: Between $293 million and $297 million; Full-Year Non-GAAP EBIT Margin: Between 21.0% and 21.5%",
+                  "verified": "ok",
+                  "httpStatus": 200
+                }
+              ]
+            }
+          ],
+          "estimateRevisions": {
+            "direction": "mixed",
+            "claims": [
+              {
+                "id": "f7",
+                "statement": "올해 연간 주당순이익 추정은 90일 새 2% 올랐지만, 다음 분기 추정은 같은 기간 3% 내려 방향이 갈렸다.",
+                "evidence_level": "sourced",
+                "sources": [
+                  {
+                    "title": "CVLT 애널리스트 전망치",
+                    "publisher": "Yahoo Finance",
+                    "url": "https://finance.yahoo.com/quote/CVLT/analysis/",
+                    "date": "2027-01-01",
+                    "quote": "period 0y · now 5.57 · d90 2 / period +1q · now 1.37 · d90 -3 · up30 4 · down30 11",
+                    "verified": "ok",
+                    "httpStatus": 200
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "estimatesNarrative": "애널리스트들은 올해(2027년 3월 결산) 주당순이익 추정을 90일 새 2% 올렸고, 최근 30일 상향 2명·하향 0명으로 위를 보고 있다. 반대로 2027년 1~3월 분기 추정은 90일 새 3% 내렸고 최근 30일 하향 11명·상향 4명이라, 연간은 올리면서 당장의 분기는 낮춰 잡는 모양새다. 최근 4개 분기는 모두 예상을 11.5~22.2% 웃돌았고, 그 힘은 구독 매출이 21% 늘어난 데서 왔다.",
+        "newDrivers": [
+          {
+            "what": "Recovery Studio·AgentRecover — 장애나 사이버 공격 뒤 업무 시스템을 통째로 다시 세우고, AI 에이전트가 잘못 건드린 것을 되돌리는 신제품",
+            "kind": "product",
+            "stage": "발표만",
+            "since": "2026-11",
+            "basis": [
+              {
+                "id": "d1",
+                "statement": "11월 10일 자체 행사에서 공개했고, 12월부터 일부 고객에게 먼저 연다.",
+                "evidence_level": "sourced",
+                "sources": [
+                  {
+                    "title": "Commvault unveils Recovery Studio, AgentRecover update and joint work with three partners",
+                    "publisher": "SiliconANGLE",
+                    "url": "https://siliconangle.com/2026/11/10/commvault-unveils-recovery-studio-agentrecover-update-and-joint-work-with-three-partners/",
+                    "date": "2026-11-10",
+                    "quote": "Recovery Studio, AgentRecover's Amazon Bedrock AgentCore support and the Databricks integration are all due to enter early access in December",
+                    "verified": "ok",
+                    "httpStatus": 200
+                  }
+                ]
+              },
+              {
+                "id": "d2",
+                "statement": "값은 복구 대상으로 설정한 데이터 양에 따라 매겨, 고객이 맡기는 데이터가 늘면 받는 돈도 늘어나는 구조다.",
+                "evidence_level": "sourced",
+                "sources": [
+                  {
+                    "title": "Commvault unveils Recovery Studio, AgentRecover update and joint work with three partners",
+                    "publisher": "SiliconANGLE",
+                    "url": "https://siliconangle.com/2026/11/10/commvault-unveils-recovery-studio-agentrecover-update-and-joint-work-with-three-partners/",
+                    "date": "2026-11-10",
+                    "quote": "priced on the amount of data configured for orchestrated recovery",
+                    "verified": "ok",
+                    "httpStatus": 200
+                  }
+                ]
+              }
+            ],
+            "revenueImpact": [],
+            "profitImpact": [],
+            "expectedGrowth": [],
+            "counter": []
+          },
+          {
+            "what": "엔비디아 협업 설계 — 회사가 보관 중인 기업 데이터를 권한을 지킨 채 AI 와 에이전트가 바로 쓰게 하는 구성",
+            "kind": "product",
+            "stage": "발표만",
+            "since": "2026-12",
+            "basis": [
+              {
+                "id": "d4",
+                "statement": "12월에 공개했고 정식 제공은 2027년으로 잡혀 있다.",
+                "evidence_level": "sourced",
+                "sources": [
+                  {
+                    "title": "Commvault to Help Enterprises Put More Data to Work Safely for AI with Nvidia",
+                    "publisher": "StorageNewsletter",
+                    "url": "https://www.storagenewsletter.com/2026/12/07/commvault-to-help-enterprises-put-more-data-to-work-safely-for-ai-with-nvidia/",
+                    "date": "2026-12-07",
+                    "quote": "The reference design for SaaS and software is targeted for early release in December 2026 and availability in 2027.",
+                    "verified": "ok",
+                    "httpStatus": 200
+                  }
+                ]
+              }
+            ],
+            "revenueImpact": [],
+            "profitImpact": [],
+            "expectedGrowth": [],
+            "counter": []
+          }
+        ],
+        "nNarrative": "새로운 것은 분명히 있다. 11월 10일 행사에서 업무 시스템을 통째로 되살리는 Recovery Studio 와, AI 에이전트가 잘못 건드린 작업을 되돌리는 기능을 내놓았다. 12월에는 엔비디아와 함께 보관 중인 데이터를 AI 가 바로 쓰게 하는 설계까지 붙였다. 값을 복구 대상 데이터 양으로 매기는 구조라 고객이 맡기는 데이터가 늘면 매출도 따라 늘 수 있다. 다음 실적에서 구독 연간반복매출이 회사가 말한 12.05~12.15억 달러 쪽으로 가는지가 확인 지점이다.",
+        "nVerdict": "부분 충족",
+        "canslim": [
+          {
+            "item": "C 최근 분기 이익",
+            "status": "충족",
+            "evidence": "7~9월 분기 순이익 전년비 +97.6% · 매출 +13.1% · 기준 +25% (순이익 기준, 주식 수 변동 미반영)"
+          },
+          {
+            "item": "A 연간 이익 성장",
+            "status": "미충족",
+            "evidence": "최근 4분기 순이익 전년비 +97.6%·-10%·-52.7%·+61.3% — 두 분기가 감소다. 3년 추세·ROE 는 확인 불가 (순이익 기준, 주식 수 변동 미반영)"
+          },
+          {
+            "item": "N 신제품·신서비스",
+            "status": "미충족",
+            "evidence": "원래 판정은 부분 충족 — Recovery Studio·AgentRecover·엔비디아 협업은 확인되나 매출·이익 영향 숫자가 없다"
+          },
+          {
+            "item": "S 수급",
+            "status": "미충족",
+            "evidence": "최근 5일 거래량 20일 평균의 0.99배 · 기준 0.7 이하 · 오늘 거래대금 1.57배 · 상장주식 41M주 · 유통주식은 확인 불가"
+          },
+          {
+            "item": "L 주도주",
+            "status": "충족",
+            "evidence": "상대강도 상위 1개월 1.13% · 3개월 3.83% · 6개월 6.36% · 기준 상위 20%"
+          },
+          {
+            "item": "I 기관 보유",
+            "status": "확인 불가",
+            "evidence": "기관 보유 자료를 받지 않는다"
+          },
+          {
+            "item": "M 시장 방향",
+            "status": "충족",
+            "evidence": "한별 판정 초록 · 마진부채 1년 전보다 +12.1% 로 정상 범위"
+          }
+        ],
+        "risks": [
+          {
+            "id": "r2",
+            "statement": "2027년 1~3월 분기 주당순이익 추정은 최근 30일 하향 11명·상향 4명으로 내려가는 쪽이 많다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "CVLT 애널리스트 전망치",
+                "publisher": "Yahoo Finance",
+                "url": "https://finance.yahoo.com/quote/CVLT/analysis/",
+                "date": "2027-01-01",
+                "quote": "period +1q · now 1.37 · d90 -3 · up30 4 · down30 11",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "r3",
+            "statement": "이익이 분기마다 크게 흔들려, 한 분기 호실적이 다음 분기로 이어진다는 보장이 없다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "컴볼트 분기 실적 (SEC 10-Q 기준 분기표)",
+                "publisher": "SEC EDGAR",
+                "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001169561&type=10-Q",
+                "date": "2026-06-30",
+                "quote": "periodEnd 2026-06-30 · yoy.netIncome -10 / periodEnd 2026-03-31 · yoy.netIncome -52.7",
+                "verified": "ok",
+                "httpStatus": 200
+              }
+            ]
+          },
+          {
+            "id": "r4",
+            "statement": "지난 실적 발표 뒤 한 달 동안은 주가가 내렸던 전례가 있다.",
+            "evidence_level": "sourced",
+            "sources": [
+              {
+                "title": "Commvault (CVLT) Down 5.6% Since Last Earnings Report: Can It Rebound?",
+                "publisher": "Zacks (Nasdaq)",
+                "url": "https://www.nasdaq.com/articles/commvault-cvlt-down-56-last-earnings-report-can-it-rebound",
+                "date": "2026-11-26",
+                "quote": "Commvault (CVLT) Down 5.6% Since Last Earnings Report: Can It Rebound?",
+                "verified": "unverified",
+                "httpStatus": 0
+              }
+            ]
+          }
+        ],
+        "structuralRisks": [
+          "매출의 대부분이 구독 계약이어서 갱신과 신규 계약 시점에 따라 실적이 좌우된다.",
+          "신제품이 모두 AI 에이전트 수요를 전제로 해, 기업의 AI 투자 속도가 늦어지면 같이 늦어진다."
+        ],
+        "chartCheck": [
+          {
+            "item": "선행 상승",
+            "status": "충족",
+            "evidence": "3개월 최대상승 50% · 기준 30%↑"
+          },
+          {
+            "item": "횡보 길이",
+            "status": "확인 불가",
+            "evidence": "쉬는 구간(베이스)이 없다"
+          },
+          {
+            "item": "저점 높아짐",
+            "status": "확인 불가",
+            "evidence": "쉬는 구간(베이스)이 없다"
+          },
+          {
+            "item": "깊이",
+            "status": "확인 불가",
+            "evidence": "쉬는 구간(베이스)이 없다"
+          },
+          {
+            "item": "이평선 위",
+            "status": "충족",
+            "evidence": "종가 200.12 · 20일선 178.91 · 50일선 167.91"
+          },
+          {
+            "item": "거래량 마름",
+            "status": "미충족",
+            "evidence": "최근 5일 거래량 = 20일 평균의 0.99배 · 기준 0.7 이하"
+          },
+          {
+            "item": "돌파 거래량",
+            "status": "확인 불가",
+            "evidence": "쉬는 구간(베이스)이 없다 · 밤에 20일 평균 2배가 실리는지 본다"
+          },
+          {
+            "item": "피벗 거리",
+            "status": "확인 불가",
+            "evidence": "쉬는 구간(베이스)이 없어 넘으면 사는 선이 없다"
+          },
+          {
+            "item": "손절 폭",
+            "status": "확인 불가",
+            "evidence": "쉬는 구간(베이스)이 없어 예비 손절이 없다"
+          },
+          {
+            "item": "10일선 이격",
+            "status": "충족",
+            "evidence": "10일선 위 1.8 ADR · 기준 2 ADR 이하"
+          },
+          {
+            "item": "시장",
+            "status": "충족",
+            "evidence": "한별 판정 초록"
+          }
+        ],
+        "chartObservation": {
+          "base": "쉬는 구간(베이스)이 잡히지 않아 베이스 길이·저점·깊이 수치가 모두 없다. 최근 10거래일 종가는 12월 17일 172.70 에서 12월 31일 200.12 까지 쉬지 않고 올라왔다. 12월 31일 고가 203.15 가 52주 고점이고, 종가는 그보다 1.49% 아래다.",
+          "volume": "최근 5일 거래량은 20일 평균의 0.99배로 줄지 않았다. 12월 21일부터 29일까지는 45만~58만 주로 한산했는데, 12월 30일 1,071,600 주, 31일 1,053,254 주로 두 배 가까이 늘었다. 마지막 봉 거래량은 20일 평균의 1.41배다.",
+          "position": "넘으면 사는 선(피벗)과 예비 손절이 모두 정해지지 않았다. 현재가 200.12 는 50일선 167.91 보다 19.18% 위에 있다. 10일선 기준으로는 1.8 ADR 위이고, 하루 평균 변동폭(ADR)은 4.14% 다.",
+          "maStack": "종가 200.12 가 20일선 178.91, 50일선 167.91, 150일선 148.80 위에 차례로 있다. 세 선 모두 오른쪽으로 올라가는 모양이다.",
+          "note": "그림과 숫자가 일치한다 — 12월 내내 옆으로 누운 구간이 보이지 않고, 마지막 이틀 거래량 막대만 뚜렷이 길다."
+        },
+        "entryChecklist": [
+          "2주에서 8주 사이 옆으로 쉬는 구간이 만들어져 넘으면 사는 선(피벗)이 정해지는지",
+          "그 구간에서 최근 5일 거래량이 20일 평균의 0.7배 이하로 줄어드는지 (지금은 0.99배)",
+          "피벗을 넘는 날 거래량이 20일 평균의 2배 이상 실리는지",
+          "50일선 167.91 과의 간격 19.18% 가 좁혀지는지",
+          "야후 전망치가 추정일로 적은 2027년 1월 26일 실적 발표가 확정되는지, 그 전인지 후인지"
+        ],
+        "earningsRisk": "확정된 실적 발표 일정 없음(달력 기준). 다만 야후 전망치 화면은 2027년 1월 26일을 추정일로 적고 있어, 4주 안에 발표가 끼어들 수 있다.",
+        "confidence": "medium",
+        "factcheck": {
+          "verdict": "partial",
+          "removed": [
+            "n3",
+            "r1",
+            "d3"
+          ],
+          "reasons": [
+            "n3: statement의 두 번째 부분(Daniel Abrahamsen 임시 체제)이 quote에 없음",
+            "r1: 근거 없는 리스크 주장 - '전망 관리와 소통이 흔들릴 수 있다'는 quote에 없음",
+            "d3: 근거 없는 가정 - '일정이 밀리면'이라는 내용이 quote에 없음"
+          ],
+          "leadFixed": true,
+          "newsNarrativeFixed": true,
+          "nNarrativeFixed": true
+        },
+        "leadOriginal": "지금 CVLT 는 실적과 신제품 쪽은 강한데, 차트 쪽은 매수 규칙이 요구하는 쉬는 구간이 없다. 가장 강한 근거는 7~9월 분기 구독 매출이 1년 전보다 21% 늘고 구독 연간반복매출이 20% 늘었다는 점이다. 가장 큰 걱정은 12월 31일 종가가 52주 고점 바로 아래까지 쉬지 않고 올라 넘으면 사는 선(피벗)을 잡을 수 없다는 것이다. 12월 1일부터 임시 체제로 들어간 재무 책임자 자리가 오래 비거나 다음 분기 전망이 내려가면 이 그림이 깨진다.",
+        "newsNarrativeOriginal": "10월 27일 2분기 실적에서 구독 매출이 1년 전보다 21% 늘면서 증권사 목표주가가 줄줄이 올라갔다. 11월 10일 자체 행사에서는 AI 에이전트가 잘못 건드린 것을 되돌리는 신제품을 내놓아 성장 이야기가 한 단계 붙었다. 다만 같은 달 13일 공시로 재무 책임자가 11월 30일 사임하고 12월 1일부터 임시 체제로 바뀐 사실이 드러났다. 12월 들어서는 엔비디아 협업 공개가 이어지며 주가가 52주 고점까지 올라왔다.",
+        "nNarrativeOriginal": "새로운 것은 분명히 있다. 11월 10일 행사에서 업무 시스템을 통째로 되살리는 Recovery Studio 와, AI 에이전트가 잘못 건드린 작업을 되돌리는 기능을 내놓았다. 12월에는 엔비디아와 함께 보관 중인 데이터를 AI 가 바로 쓰게 하는 설계까지 붙였다. 값을 복구 대상 데이터 양으로 매기는 구조라 고객이 맡기는 데이터가 늘면 매출도 따라 늘 수 있다. 다만 둘 다 아직 일부 고객에게만 여는 단계여서, 이 제품들이 얼마를 벌어 이익률을 어떻게 바꾸는지 보여 주는 숫자는 아직 없다. 다음 실적에서 구독 연간반복매출이 회사가 말한 12.05~12.15억 달러 쪽으로 가는지가 확인 지점이다.",
+        "consensus": {
+          "saleCy": 10.44,
+          "saleNy": 11.32,
+          "epsCy": 27.97,
+          "epsNy": 13.42,
+          "cyTrend": 0.11,
+          "nyTrend": 0.33
+        },
+        "researchedOn": "2027-01-01",
+        "session": "2026-12-31",
+        "carried": false,
+        "source": "ondemand"
+      }
+    },
+    {
       "ticker": "TLN",
       "nameKo": "탈런 에너지",
       "sector": "Utilities",
@@ -20080,5 +21315,5 @@ window.ONDEMAND_DATA = {
       }
     }
   ],
-  "updated": "2026-12-19T06:45:06.839Z"
+  "updated": "2027-01-01T05:00:04.405Z"
 };
