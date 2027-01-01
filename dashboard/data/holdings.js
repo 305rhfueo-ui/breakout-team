@@ -1,5 +1,5 @@
 window.HOLDINGS_DATA = {
-  "updated": "2026-12-31T22:10:10.975Z",
+  "updated": "2027-01-01T13:00:10.225Z",
   "source": "trades.json",
   "sourceUrl": "https://305rhfueo-ui.github.io/trading-journal/",
   "holdings": [
@@ -15,7 +15,7 @@ window.HOLDINGS_DATA = {
           "publisher": "The Motley Fool",
           "ko": "팔란티어 Maven 연환산 매출이 10억 달러를 넘었다",
           "tone": "good",
-          "isNew": true,
+          "isNew": false,
           "headline": "팔란티어 Maven 연환산 매출이 10억 달러를 넘었다",
           "easy": "윌리엄 블레어의 애널리스트가 팔란티어의 Maven 연환산 매출이 10억 달러를 넘었고 내년에는 20억 달러에 이를 가능성이 크다고 봤다. 제목은 주가가 사상 최고가이며 사업은 강하지만 가격이 비싸다고 한다. 본문은 못 읽어 자세한 근거는 기사에 안 나왔다.",
           "whyMatters": "보유 종목의 주요 사업이 빠르게 커진다는 전망이라 실적 면에서는 우호적이다. 다만 제목이 가격 부담도 언급해, 높아진 주가가 부담일 수 있다.",
@@ -30,7 +30,7 @@ window.HOLDINGS_DATA = {
           "publisher": "The Motley Fool",
           "ko": "팔란티어, 올해 매출 약 91% 성장 궤도에 올랐다",
           "tone": "good",
-          "isNew": true,
+          "isNew": false,
           "headline": "팔란티어, 올해 매출 약 91% 성장 궤도에 올랐다",
           "easy": "요약에 따르면 팔란티어는 올해 매출이 약 91% 늘어날 전망이다. 경영진의 당초 전망치는 61% 성장이었다. 주가도 사상 최고가를 기록했다고 한다. 제목에는 다른 대형 소프트웨어 주식이 2027년에 더 수월할 것이라는 필자 의견도 있지만, 본문은 못 읽어 자세한 내용은 기사에 안 나왔다.",
           "whyMatters": "성장이 회사 초기 전망을 크게 웃돈다는 점은 보유자에게 유리한 소식이다. 다만 기사 제목은 다른 종목을 더 낫게 보는 의견이어서 팔란티어 전망은 엇갈릴 수 있다.",
@@ -45,7 +45,7 @@ window.HOLDINGS_DATA = {
           "publisher": "Zacks",
           "ko": "월가 평균 추천은 팔란티어 투자에 우호적이다",
           "tone": "neutral",
-          "isNew": true,
+          "isNew": false,
           "headline": "월가 평균 추천은 팔란티어 투자에 우호적이다",
           "easy": "요약에 따르면 증권사 평균 추천(ABR)은 팔란티어 투자를 권하는 쪽이다. 하지만 애널리스트 추천은 지나치게 낙관적인 경향이 있어 이 지표의 효과는 논란이 있다고 한다. 본문은 못 읽어 구체적인 수치는 기사에 안 나왔다.",
           "whyMatters": "월가 시각이 긍정적이라는 참고 자료는 되지만 낙관 편향이 있어 단독 근거로 삼기는 어렵다.",
