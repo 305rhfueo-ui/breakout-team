@@ -1,5 +1,5 @@
 window.HOLDINGS_DATA = {
-  "updated": "2027-01-01T13:00:10.225Z",
+  "updated": "2027-01-01T22:10:09.219Z",
   "source": "trades.json",
   "sourceUrl": "https://305rhfueo-ui.github.io/trading-journal/",
   "holdings": [
@@ -102,23 +102,7 @@ window.HOLDINGS_DATA = {
     {
       "ticker": "TLN",
       "side": "long",
-      "items": [
-        {
-          "type": "news",
-          "title": "Will Faster Nuclear Power Sales to AWS Boost Talen Energy's FCF?",
-          "url": "https://www.nasdaq.com/articles/will-faster-nuclear-power-sales-aws-boost-talen-energys-fcf",
-          "date": "2026-12-18",
-          "publisher": "Zacks",
-          "ko": "탈렌 원전 전력 판매 가속이 현금흐름에 도움 될지 짚었다",
-          "tone": "good",
-          "isNew": false,
-          "headline": "탈렌 원전 전력 판매 가속이 현금흐름에 도움 될지 짚었다",
-          "easy": "제목과 요약만 확인된 기사다. 탈렌의 원전 자산이 AI 때문에 늘어나는 전력 수요에 노출돼 있고, 변동성 큰 도매 전력시장 의존을 줄여 준다는 내용이다. AWS에 원전 전력을 더 빨리 파는 것이 잉여현금흐름(FCF)에 어떤 영향을 줄지가 주제다. 구체적 수치는 기사에 안 나왔다.",
-          "whyMatters": "보유 중이라면 장기 계약으로 수익이 안정되는 쪽이어서 우호적인 소재다. 다만 실제 FCF 영향은 이 요약만으로는 알 수 없다.",
-          "quote": null,
-          "read": false
-        }
-      ]
+      "items": []
     }
   ]
 };
