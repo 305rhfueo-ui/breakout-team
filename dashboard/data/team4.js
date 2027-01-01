@@ -1,5 +1,5 @@
 window.TEAM4_DATA = {
-  "generated": "2027-01-01",
+  "generated": "2027-01-02",
   "filter": {
     "volXMin": 2,
     "volSurgeWkMin": 2,
@@ -13,14 +13,14 @@ window.TEAM4_DATA = {
       "sector": "Energy",
       "industry": "Thermal Coal",
       "price": 135.6999969482422,
-      "marketCap": "1.60B",
+      "marketCap": "1.80B",
       "volx": 4.17,
-      "volSurgeWk": 3.62,
+      "volSurgeWk": 3.63,
       "aboveMa150": true,
       "brk60d": true,
-      "clsPos": 72.55,
-      "high52": 97.37,
-      "adr": 2.76,
+      "clsPos": 73.29,
+      "high52": 97.36,
+      "adr": 2.78,
       "targetStatus": false,
       "saleCy": null,
       "saleNy": null,
@@ -71,7 +71,7 @@ window.TEAM4_DATA = {
         "categoryName": "암묵적(뉴스 없는 이상거래량)",
         "isHighlight": false,
         "researchedOn": "2027-01-01",
-        "carried": false
+        "carried": true
       },
       "yahooNews": [
         {
@@ -88,12 +88,12 @@ window.TEAM4_DATA = {
       "sector": "Communication Services",
       "industry": "Advertising Agencies",
       "price": 89.81999969482422,
-      "marketCap": "24.72B",
+      "marketCap": "24.51B",
       "volx": 2.53,
       "volSurgeWk": 4.46,
       "aboveMa150": true,
       "brk60d": false,
-      "clsPos": 12.99,
+      "clsPos": 12.95,
       "high52": 93.86,
       "adr": 2.05,
       "targetStatus": false,
@@ -146,7 +146,7 @@ window.TEAM4_DATA = {
         "categoryName": "암묵적(뉴스 없는 이상거래량)",
         "isHighlight": false,
         "researchedOn": "2027-01-01",
-        "carried": false
+        "carried": true
       },
       "yahooNews": [
         {
@@ -160,7 +160,7 @@ window.TEAM4_DATA = {
       "nameKo": "옴니콤 그룹",
       "nameEn": "OMNICOM GROUP INC",
       "detail": {
-        "fetchedAt": "2027-01-01",
+        "fetchedAt": "2027-01-02",
         "nameKo": "옴니콤 그룹",
         "nameEn": "OMNICOM GROUP INC",
         "financials": {
@@ -731,7 +731,7 @@ window.TEAM4_DATA = {
           {
             "item": "L 주도주",
             "status": "충족",
-            "evidence": "상대강도 상위 1M 43.87% · 3M 8.52% · 6M 24.57% · 기준 상위 20%"
+            "evidence": "상대강도 상위 1M 43.87% · 3M 8.52% · 6M 24.66% · 기준 상위 20%"
           },
           {
             "item": "I 기관 보유",
@@ -752,9 +752,9 @@ window.TEAM4_DATA = {
       "sector": "Technology",
       "industry": "Software - Infrastructure",
       "price": 167.97000122070312,
-      "marketCap": "30.06B",
-      "volx": 2.22,
-      "volSurgeWk": 2.11,
+      "marketCap": "35.13B",
+      "volx": 2.25,
+      "volSurgeWk": 2.14,
       "aboveMa150": true,
       "brk60d": true,
       "clsPos": 62.78,
@@ -828,7 +828,7 @@ window.TEAM4_DATA = {
         "categoryName": "암묵적(뉴스 없는 이상거래량)",
         "isHighlight": false,
         "researchedOn": "2027-01-01",
-        "carried": false
+        "carried": true
       },
       "yahooNews": [
         {
@@ -859,7 +859,7 @@ window.TEAM4_DATA = {
       "sector": "Healthcare",
       "industry": "Drug Manufacturers - Specialty & Generic",
       "price": 99.6500015258789,
-      "marketCap": "8.17B",
+      "marketCap": "7.83B",
       "volx": 2.02,
       "volSurgeWk": 4.51,
       "aboveMa150": true,
@@ -931,7 +931,7 @@ window.TEAM4_DATA = {
       "nameKo": "키닉사 파머슈티컬스 인터내셔널",
       "nameEn": "KINIKSA PHARMACEUTICALS INTERNATION",
       "detail": {
-        "fetchedAt": "2027-01-01",
+        "fetchedAt": "2027-01-02",
         "nameKo": "키닉사 파머슈티컬스 인터내셔널",
         "nameEn": "KINIKSA PHARMACEUTICALS INTERNATION",
         "financials": {
@@ -1491,7 +1491,7 @@ window.TEAM4_DATA = {
           {
             "item": "L 주도주",
             "status": "충족",
-            "evidence": "상대강도 상위 1M 56.31% · 3M 3.74% · 6M 2.03% · 기준 상위 20%"
+            "evidence": "상대강도 상위 1M 56.58% · 3M 3.74% · 6M 2.03% · 기준 상위 20%"
           },
           {
             "item": "I 기관 보유",
@@ -1512,9 +1512,9 @@ window.TEAM4_DATA = {
       "sector": "Communication Services",
       "industry": "Entertainment",
       "price": 186.72999572753906,
-      "marketCap": "46.04B",
-      "volx": 1.87,
-      "volSurgeWk": 3.29,
+      "marketCap": "44.01B",
+      "volx": 1.88,
+      "volSurgeWk": 3.31,
       "aboveMa150": true,
       "brk60d": false,
       "clsPos": 4.33,
@@ -1570,13 +1570,28 @@ window.TEAM4_DATA = {
         "categoryName": "암묵적(뉴스 없는 이상거래량)",
         "isHighlight": false,
         "researchedOn": "2027-01-01",
-        "carried": false
+        "carried": true
       },
-      "yahooNews": [],
+      "yahooNews": [
+        {
+          "title": "Can You Live Off Disney Stock In Retirement?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/live-off-disney-stock-retirement-155006213.html",
+          "date": "2026-12-28",
+          "publisher": "Trefis",
+          "via": "Yahoo"
+        },
+        {
+          "title": "Is Live Nation Entertainment Stock Outperforming the S&P 500?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/live-nation-entertainment-stock-outperforming-140021390.html",
+          "date": "2026-12-21",
+          "publisher": "Barchart",
+          "via": "Yahoo"
+        }
+      ],
       "nameKo": "라이브 네이션 엔터테인먼트",
       "nameEn": "LIVE NATION ENTERTAINMENT INC",
       "detail": {
-        "fetchedAt": "2027-01-01",
+        "fetchedAt": "2027-01-02",
         "nameKo": "라이브 네이션 엔터테인먼트",
         "nameEn": "LIVE NATION ENTERTAINMENT INC",
         "financials": {
@@ -1762,7 +1777,7 @@ window.TEAM4_DATA = {
               "analyst": "임수진",
               "title": "[라이브 네이션 엔터테인먼트 (NYS:LYV)] 견조한 공연 수요, 공연장 투자로 성장 기반 확대",
               "summary": "- 3Q26 Review: 해외 관객과 선판매 호조가 이끈 실적 성장- 북미 및 해외 고른 성장으로 3분기 실적 시장 기대치 상회- 중장기 이익 기반 확대를 위한 대규모 공연장 투자 사이클 시작, 회수 속도가 관건",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmkkiqlikqqmlzgcgqcece.pdf",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmkkiqlikqqmlzgcgqcecg.pdf",
               "pages": "6"
             },
             {
@@ -1771,7 +1786,7 @@ window.TEAM4_DATA = {
               "analyst": "황지원",
               "title": "[라이브 네이션 엔터테인먼트 (NYS:LYV)] 공연 업황 호조로 하반기 실적 기대감 유효",
               "summary": "- 라이브네이션은 세계 최대 라이브 엔터테인먼트 기업으로, 공연 기획·공연장 운영, 티켓 판매 플랫폼(Ticketmaster) 운영, 스폰서십 사업을 영위한다- 2026년 1분기 매출액은 38억달러(+12% YoY), 일회성 비용을 제거한 조정 영업이익은 3.7억달러(+9%)로 견조한 실적을 기록했다.- 오는 7월 31일(한국시간) 2분기 실적 발표를 앞두고 있으며, 컨센서스(Bloomberg)는 매출액 75억 달러, 조정 영업이익 7.9억 달러로 형성돼 있다",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlkqxcicemegmkgcgqcece.pdf",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlkqxcicemegmkgcgqcecg.pdf",
               "pages": "4"
             },
             {
@@ -1780,7 +1795,7 @@ window.TEAM4_DATA = {
               "analyst": "임수진",
               "title": "[라이브 네이션 엔터테인먼트 (NYS:LYV)] 독점 금지법 패소, 단기적 영향은 제한적",
               "summary": "- 독점금지법 패소로 최대 21억 달러 배상 및 강제 분할 리스크 가시화- 2026년 호실적이 예상되며, 항소 기간 소요로 단기 재무 충격은 제한적일 전망- BTS, 해리 스타일스, 브루노 마스 등 최정상급 아티스트들의 2026 년 월드 투어 라인업 확대로 역대 최대 실적 경신이 확실시되며, 수요 비탄력성과 부대 매출 증가는 법적 비용 리스크를 상쇄하는 동력임- 연방 소송 특성상 항소 시 최종 판결까지 항소법원과 대법원을 거쳐 최소 3~5 년 이상의 시간이 소요될 것으로 예상",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqqxxilxkmlzcxcgcgqcece.pdf",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqqxxilxkmlzcxcgcgqcecg.pdf",
               "pages": "3"
             },
             {
@@ -1789,7 +1804,7 @@ window.TEAM4_DATA = {
               "analyst": "임수진",
               "title": "[라이브 네이션 엔터테인먼트 (NYS:LYV)] 규제리스크 해소 및 2026년 외형 성장에 집중",
               "summary": "- FY25 매출 252억달러 최대 실적 달성, 공연장, 티켓 수익 모두 성장세- 우려하던 반독점 소송은 잠정 합의로 리스크 해소 국면에 진입- 2026년 공연장 예약률 80% 돌파, 신규 베뉴 확대로 성장세 확대될 것",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqqigxmkcxqeiqigcgqcece.pdf",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqqigxmkcxqeiqigcgqcecg.pdf",
               "pages": "4"
             }
           ]
@@ -2185,7 +2200,7 @@ window.TEAM4_DATA = {
           {
             "item": "S 수급",
             "status": "미충족",
-            "evidence": "최근 5일 거래량 0.84배(20일 평균 대비) · 오늘 거래대금 1.87배 · 상장주식 236M주(한국투자증권) · 유통주식은 확인 불가"
+            "evidence": "최근 5일 거래량 0.84배(20일 평균 대비) · 오늘 거래대금 1.88배 · 상장주식 236M주(한국투자증권) · 유통주식은 확인 불가"
           },
           {
             "item": "L 주도주",
@@ -2210,8 +2225,8 @@ window.TEAM4_DATA = {
       "ticker": "CVX",
       "sector": "Energy",
       "industry": "Oil & Gas Integrated",
-      "price": 215.8699951171875,
-      "marketCap": "416.03B",
+      "price": 215.87,
+      "marketCap": "421.22B",
       "volx": 1.68,
       "volSurgeWk": 2.63,
       "aboveMa150": true,
@@ -2269,7 +2284,7 @@ window.TEAM4_DATA = {
         "categoryName": "암묵적(뉴스 없는 이상거래량)",
         "isHighlight": false,
         "researchedOn": "2027-01-01",
-        "carried": false
+        "carried": true
       },
       "yahooNews": [
         {
@@ -2311,7 +2326,7 @@ window.TEAM4_DATA = {
       "nameKo": "셰브론",
       "nameEn": "CHEVRON CORPORATION",
       "detail": {
-        "fetchedAt": "2027-01-01",
+        "fetchedAt": "2027-01-02",
         "nameKo": "셰브론",
         "nameEn": "CHEVRON CORPORATION",
         "financials": {
@@ -2380,6 +2395,12 @@ window.TEAM4_DATA = {
         },
         "news": {
           "items": [
+            {
+              "title": "Chevron (CVX) Gains As Market Dips: What You Should Know",
+              "url": "https://www.nasdaq.com/articles/chevron-cvx-gains-market-dips-what-you-should-know",
+              "date": "2026-12-31",
+              "publisher": "Zacks"
+            },
             {
               "title": "Here's Why Chevron (CVX) is a Strong Value Stock",
               "url": "https://www.nasdaq.com/articles/heres-why-chevron-cvx-strong-value-stock-1",
@@ -2457,7 +2478,7 @@ window.TEAM4_DATA = {
               "analyst": "조재운",
               "title": "[셰브론 (NYS:CVX)] [Issue & News] 멕시코만 심해 조광권 70개 보유 비콘을 약 50억 달러에 인수 추진 - 유기적 증산 대신 인수로 확대",
               "summary": "- 셰브론, 비콘 오프쇼어 에너지 인수 협상 선두 (FT 보도, 약 50억 달러)- 멕시코만 하루 30만 배럴 생산 목표와 연결된 심해 자산 확장- 거래 미확정, 조달 방식·부채 영향이 다음 관전포인트",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmklqzxmlelzmegcgqcece.pdf",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmklqzxmlelzmegcgqcecg.pdf",
               "pages": "4"
             },
             {
@@ -2466,7 +2487,7 @@ window.TEAM4_DATA = {
               "analyst": "조재운",
               "title": "[셰브론 (NYS:CVX)] [26Q3 Preview] 유가 하락 영향을 비용 절감이 얼마나 상쇄하는지 관건, 투자의견 중립 유지",
               "summary": "- 이번 실적은 유가 하락과 타이밍 효과 소멸 속에서도 이익 체력이 유지되는지가 핵심- 구조적 비용절감과 재무구조 개선은 긍정적이지만 생산 차질과 정제품 수요 약화는 부담- 분기 숫자보다 생산 가이던스와 중기 포트폴리오 설명이 중요하며 투자의견 중립 유지",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmgzkicllzzggmgcgqcece.pdf",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmgzkicllzzggmgcgqcecg.pdf",
               "pages": "5"
             },
             {
@@ -2475,7 +2496,7 @@ window.TEAM4_DATA = {
               "analyst": "조재운",
               "title": "[셰브론 (NYS:CVX)] [Issue & News] 헤스 미드스트림·DJ 베이슨 지분 매각 - 벡큰 원가 절감과 대차대조표 경량화",
               "summary": "- 헤스 미드스트림·DJ 베이슨 지분 2억 달러에 매각, 연내 종결- 부채 37억 달러 디컨솔리데이션, 일회성 손실 30억~40억 달러- 벡큰 미드스트림 비용 약 50% 절감, ROCE 0.5%p 개선",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmeiglkmcmxlqigcgqcece.pdf",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmeiglkmcmxlqigcgqcecg.pdf",
               "pages": "5"
             },
             {
@@ -2484,7 +2505,7 @@ window.TEAM4_DATA = {
               "analyst": "조재운",
               "title": "[셰브론 (NYS:CVX)] [Issue & News] 베네수엘라 합작사 조건 갱신, 5년간 70억 달러 투자 - 상류 확장과 지정학 리스크의 재부상",
               "summary": "- 베네수엘라 JV 갱신, 5년간 70억 달러 투자 확정- 오리노코벨트 카라보보 광구 개발권 신규 확보- 3분기 감산 리스크와 별개, 인허가·지정학 변수 주시",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqllilmglccxeekgcgqcece.pdf",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqllilmglccxeekgcgqcecg.pdf",
               "pages": "5"
             },
             {
@@ -2493,7 +2514,7 @@ window.TEAM4_DATA = {
               "analyst": "조재운",
               "title": "[셰브론 (NYS:CVX)] [Issue & News] 베네수엘라 합작사 신규 오일 프레임워크 이관 협상 마무리 단계 - 상류 자원 접근 확대와 지정학 리스크의 병존",
               "summary": "- 베네수엘라 JV, 신규 오일 프레임워크 이관 협상 막바지- 이라크 유전 합의와 같은 결의 상류 자원 확대 전략- 세부 조건·타결 시점 미공개, 실적 영향 판단 일러",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqllgeeeqkekkiigcgqcece.pdf",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqllgeeeqkekkiigcgqcecg.pdf",
               "pages": "5"
             },
             {
@@ -2502,7 +2523,7 @@ window.TEAM4_DATA = {
               "analyst": "조재운",
               "title": "[셰브론 (NYS:CVX)] [26Q2 Review] 유가가 만든 6년 만의 최대 이익, 투자의견 중립 유지",
               "summary": "- 조정 EPS $6.06, 컨센 $5.56 대비 9% 상회- 브렌트 $104·타이밍 $1.4B가 반등의 축- 부채 $8.4B 감축, ROCE 21.4%로 반전",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlzqmqklmmkqlzgcgqcece.pdf",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlzqmqklmmkqlzgcgqcecg.pdf",
               "pages": "7"
             },
             {
@@ -2511,7 +2532,7 @@ window.TEAM4_DATA = {
               "analyst": "노우호",
               "title": "[셰브론 (NYS:CVX)] Ao Oil Giant Again?",
               "summary": "- 2026년 1월 미국 트럼프 행정부는 베네수엘라 석유 재건 사업을 전격 결정 및 관련 기업들에 투자 독려 중- 베네수엘라 PDVSA와 합작으로 베네수엘라 석유 사업 진행(24만배럴/일 생산 중), 원유 생산량 최대 50% 이상 증대 가능- 26.1월 미국 트럼프 행정부의 의사결정(Chevron의 베네수엘라 생산/수출 운영권 확대)에 맞춰 Chevron은 걸프만행 원유 탱커 출항 등 베네수엘라 석유 재건에 적극적 행보 시현 중",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqxmckcmcmeigekgcgqcece.pdf",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqxmckcmcmeigekgcgqcecg.pdf",
               "pages": "1"
             }
           ]
@@ -2939,7 +2960,7 @@ window.TEAM4_DATA = {
           {
             "item": "거래량 마름",
             "status": "미충족",
-            "evidence": "최근 5일 거래량 = 20일 평균의 0.8배 (보통) · 기준 0.7 이하"
+            "evidence": "최근 5일 거래량 = 20일 평균의 0.81배 (보통) · 기준 0.7 이하"
           },
           {
             "item": "돌파 거래량",
@@ -2986,12 +3007,12 @@ window.TEAM4_DATA = {
           {
             "item": "S 수급",
             "status": "미충족",
-            "evidence": "최근 5일 거래량 0.8배(20일 평균 대비) · 오늘 거래대금 1.68배(상승일) · 상장주식 1965M주(한국투자증권) · 유통주식은 확인 불가"
+            "evidence": "최근 5일 거래량 0.81배(20일 평균 대비) · 오늘 거래대금 1.68배(상승일) · 상장주식 1965M주(한국투자증권) · 유통주식은 확인 불가"
           },
           {
             "item": "L 주도주",
             "status": "충족",
-            "evidence": "상대강도 상위 1M 27.91% · 3M 33.77% · 6M 14.47% · 기준 상위 20%"
+            "evidence": "상대강도 상위 1M 28.18% · 3M 33.86% · 6M 14.47% · 기준 상위 20%"
           },
           {
             "item": "I 기관 보유",
@@ -3012,9 +3033,9 @@ window.TEAM4_DATA = {
       "sector": "Energy",
       "industry": "Oil & Gas Integrated",
       "price": 163.72999572753906,
-      "marketCap": "658.39B",
-      "volx": 1.67,
-      "volSurgeWk": 2.44,
+      "marketCap": "667.89B",
+      "volx": 1.68,
+      "volSurgeWk": 2.46,
       "aboveMa150": true,
       "brk60d": false,
       "clsPos": 100,
@@ -3023,10 +3044,10 @@ window.TEAM4_DATA = {
       "targetStatus": false,
       "saleCy": 31.34,
       "saleNy": -0.82,
-      "epsCy": 93.03,
-      "epsNy": -9.71,
-      "cyTrend": -1.56,
-      "nyTrend": -2.43,
+      "epsCy": 92.53,
+      "epsNy": -9.52,
+      "cyTrend": -1.62,
+      "nyTrend": -1.38,
       "newHigh52": false,
       "bbCenterBrk5d": false,
       "fs": {
@@ -3070,7 +3091,7 @@ window.TEAM4_DATA = {
         "categoryName": "암묵적(뉴스 없는 이상거래량)",
         "isHighlight": false,
         "researchedOn": "2027-01-01",
-        "carried": false
+        "carried": true
       },
       "yahooNews": [
         {
@@ -3105,7 +3126,7 @@ window.TEAM4_DATA = {
       "nameKo": "엑슨 모빌 홀딩스",
       "nameEn": "EXXONMOBIL HOLDINGS CORPORATION",
       "detail": {
-        "fetchedAt": "2027-01-01",
+        "fetchedAt": "2027-01-02",
         "nameKo": "엑슨 모빌 홀딩스",
         "nameEn": "EXXONMOBIL HOLDINGS CORPORATION",
         "financials": {
@@ -3175,6 +3196,12 @@ window.TEAM4_DATA = {
         "news": {
           "items": [
             {
+              "title": "Why the Market Dipped But Exxon Mobil Holdings (XOM) Gained Today",
+              "url": "https://www.nasdaq.com/articles/why-market-dipped-exxon-mobil-holdings-xom-gained-today",
+              "date": "2026-12-31",
+              "publisher": "Zacks"
+            },
+            {
               "title": "Here's Why Exxon Mobil Holdings (XOM) is a Strong Momentum Stock",
               "url": "https://www.nasdaq.com/articles/heres-why-exxon-mobil-holdings-xom-strong-momentum-stock",
               "date": "2026-12-30",
@@ -3195,12 +3222,6 @@ window.TEAM4_DATA = {
             {
               "title": "Here's Why Exxon Mobil Holdings (XOM) is a Strong Value Stock",
               "url": "https://www.nasdaq.com/articles/heres-why-exxon-mobil-holdings-xom-strong-value-stock",
-              "date": "2026-12-23",
-              "publisher": "Zacks"
-            },
-            {
-              "title": "ExxonMobil Holdings Corporation (XOM) is Attracting Investor Attention: Here is What You Should Know",
-              "url": "https://www.nasdaq.com/articles/exxonmobil-holdings-corporation-xom-attracting-investor-attention-here-what-you-should-2",
               "date": "2026-12-23",
               "publisher": "Zacks"
             }
@@ -3275,7 +3296,7 @@ window.TEAM4_DATA = {
               "analyst": "조재운",
               "title": "[엑슨 모빌 홀딩스 (NYS:XOM)] 2027년 업스트림 생산 목표 하루 500만 배럴 제시 - 호르무즈 해협 완전 개방 전제로 재조정 가능성",
               "summary": "- 2027년 업스트림 생산 목표 하루 500만 배럴로 상향, 2030년 중장기 목표는 유지- 가이던스는 호르무즈 해협 완전 개방 전제, 중동 정세 불안 시 재조정 가능성- 가이아나 FPSO 6기·100만 배럴 이미 가시권, 주가 영향 제한적 전망",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmxgccxkzxcmxxgcgqcece.pdf",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmxgccxkzxcmxxgcgqcecg.pdf",
               "pages": "4"
             },
             {
@@ -3284,7 +3305,7 @@ window.TEAM4_DATA = {
               "analyst": "신승윤",
               "title": "[엑슨 모빌 홀딩스 (NYS:XOM)] Earnings Flash",
               "summary": "- 매출액 1,113.6억 달러(YoY +32.7%), 조정 EPS 4.23달러(YoY +125%)로 각각 예상치 7.4%, 2.5% 상회, 영업이익 214.2억 달러(YoY +171.1%)로 예상치 11.8% 하회- 3Q26 주주환원 규모 94억 달러(배당 약 43억 달러, 자사주 매입 51억 달러). 연초 이후 누적 주주환원액 280억 달러- 정유 수급 불균형 장기화 전망에 따라 정제마진 강세 기대 지속되며 2.2% 상승(vs. S&P500-1.8%)",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmizmmicxmxqxzgcgqcece.pdf",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmizmmicxmxqxzgcgqcecg.pdf",
               "pages": "1"
             },
             {
@@ -3293,7 +3314,7 @@ window.TEAM4_DATA = {
               "analyst": "조재운",
               "title": "[엑슨 모빌 홀딩스 (NYS:XOM)] [26Q3 Preview] 조정 주당순이익 2.60~3.30 달러 중 착지 지점, 투자의견 중립 유지",
               "summary": "- 이번 실적은 업스트림 약세를 정제 개선이 얼마나 메우는지와 타이밍 효과 흡수 정도가 핵심- 중동 생산 차질과 Joliet 가동 이상으로 직전 분기 이익 일부 반납 가능성이 있어 EPS 2.60~3.30달러 범위에 주목- 목표가 상향에도 밸류에이션 프리미엄과 이익 우하향 전망이 남아 투자의견 중립 유지",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmgzkicgcqkkligcgqcece.pdf",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmgzkicgcqkkligcgqcecg.pdf",
               "pages": "5"
             },
             {
@@ -3302,7 +3323,7 @@ window.TEAM4_DATA = {
               "analyst": "조재운",
               "title": "[엑슨 모빌 홀딩스 (NYS:XOM)] [Issue & News] 업스트림 가격 요인만 약 10억 달러 순부담 - 2분기 조정이익 146.8억 달러 대비 폭은 제한적",
               "summary": "- 3분기 업스트림 가격영향: 가스 +3억 달러, 액체 -13억 달러- 순가격효과 약 -10억 달러, 유가 되돌림 우려 실현 확인- 생산차질 가이던스 충족 여부는 3분기 실적서 확인 필요",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmgililcxllzxggcgqcece.pdf",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmgililcxllzxggcgqcecg.pdf",
               "pages": "5"
             },
             {
@@ -3311,7 +3332,7 @@ window.TEAM4_DATA = {
               "analyst": "조재운",
               "title": "[엑슨 모빌 홀딩스 (NYS:XOM)] [3Q26 Preview] 중동 자산 생산 일산 75만 배럴 감소, 실적 반영 폭 확인, 투자의견 중립 유지",
               "summary": "- 이익 레벨 점프 직후, 회사가 스스로 예고한 하방을 확인하는 분기- 물량 손실과 가격 되돌림이 동시에 걸린 실적 눈높이- 화학과 퍼미안이 하방을 얼마나 받쳐주는지가 두 번째 축- 발표 전후 뉴스플로우가 실적만큼 주가를 움직일 수 있음",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmemiqzkzggqmmgcgqcece.pdf",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmemiqzkzggqmmgcgqcecg.pdf",
               "pages": "5"
             },
             {
@@ -3320,7 +3341,7 @@ window.TEAM4_DATA = {
               "analyst": "조재운",
               "title": "[엑슨 모빌 홀딩스 (NYS:XOM)] [Issue & News] 카샤간 50억 달러 분쟁 합의안 거부 - 카자흐 신규 합작 전제였던 분쟁 종결 지연 우려",
               "summary": "- 엑손모빌, 카샤간 50억달러 분쟁 합의안 거부(블룸버그)- 800억달러 카자흐 합작, 분쟁 종결 전제로 추진돼왔음- 중동 생산차질과 겹쳐 지역 리스크 중첩 우려",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmeqxgimkqkezggcgqcece.pdf",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmeqxgimkqkezggcgqcecg.pdf",
               "pages": "5"
             },
             {
@@ -3329,7 +3350,7 @@ window.TEAM4_DATA = {
               "analyst": "조재운",
               "title": "[엑슨 모빌 (NYS:XOM)] [Issue & News] 졸리엣 정유공장 침수로 가동 중단 장기화 - 중동발 차질에 이어 다운스트림 리스크 재부각",
               "summary": "- 졸리엣 정유공장(27만5000b/d) 침수로 나흘째 가동 중단- 정전 후 안전플레어 작동, 불어난 강물이 펌프 덮쳐 복구 지연- 중동발 차질 예고와 겹쳐 다운스트림 리스크 재부각",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlmxlxkmxxlcixgcgqcece.pdf",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlmxlxkmxxlcixgcgqcecg.pdf",
               "pages": "5"
             },
             {
@@ -3338,7 +3359,7 @@ window.TEAM4_DATA = {
               "analyst": "조재운",
               "title": "[엑슨 모빌 (NYS:XOM)] [Issue & News] 토탈에너지스, 파푸아 LNG 운영권 엑손모빌에 이전 - 상류 성장 포트폴리오 확대",
               "summary": "- 토탈에너지스, 파푸아 LNG 운영권 엑손모빌로 이전- 엑손 지분율·투자규모 미공개, 재무영향 불확실- 3분기 중동 생산 차질 속 장기 자산 확대 신호",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlllezkxziizixgcgqcece.pdf",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlllezkxziizixgcgqcecg.pdf",
               "pages": "5"
             }
           ]
@@ -3721,7 +3742,7 @@ window.TEAM4_DATA = {
           "contraction": 0.73,
           "closeRange10Adr": 5.7,
           "surf10": 2.08,
-          "surf20": 2.46,
+          "surf20": 2.45,
           "slope20": 0.16,
           "baseLow": 145.68,
           "lastSwingLow": 145.68
@@ -3813,12 +3834,12 @@ window.TEAM4_DATA = {
           {
             "item": "S 수급",
             "status": "미충족",
-            "evidence": "최근 5일 거래량 0.85배(20일 평균 대비) · 오늘 거래대금 1.67배(상승일) · 상장주식 4079M주(한국투자증권) · 유통주식은 확인 불가"
+            "evidence": "최근 5일 거래량 0.85배(20일 평균 대비) · 오늘 거래대금 1.68배(상승일) · 상장주식 4079M주(한국투자증권) · 유통주식은 확인 불가"
           },
           {
             "item": "L 주도주",
             "status": "미충족",
-            "evidence": "상대강도 상위 1M 25.47% · 3M 45.31% · 6M 20.24% · 기준 상위 20%"
+            "evidence": "상대강도 상위 1M 25.65% · 3M 45.31% · 6M 20.24% · 기준 상위 20%"
           },
           {
             "item": "I 기관 보유",
@@ -3838,8 +3859,8 @@ window.TEAM4_DATA = {
       "ticker": "TRGP",
       "sector": "Energy",
       "industry": "Oil & Gas Midstream",
-      "price": 311.30999755859375,
-      "marketCap": "67.69B",
+      "price": 311.31,
+      "marketCap": "66.76B",
       "volx": 1.65,
       "volSurgeWk": 2.65,
       "aboveMa150": true,
@@ -3849,7 +3870,7 @@ window.TEAM4_DATA = {
       "adr": 2.35,
       "targetStatus": false,
       "saleCy": 14.33,
-      "saleNy": 26.27,
+      "saleNy": 21,
       "epsCy": 30.96,
       "epsNy": 1.26,
       "cyTrend": 0.77,
@@ -3897,7 +3918,7 @@ window.TEAM4_DATA = {
         "categoryName": "암묵적(뉴스 없는 이상거래량)",
         "isHighlight": false,
         "researchedOn": "2027-01-01",
-        "carried": false
+        "carried": true
       },
       "yahooNews": [
         {
@@ -3925,7 +3946,7 @@ window.TEAM4_DATA = {
       "nameKo": "타르가 리소시스",
       "nameEn": "TARGA RESOURCES CORPORATION",
       "detail": {
-        "fetchedAt": "2027-01-01",
+        "fetchedAt": "2027-01-02",
         "nameKo": "타르가 리소시스",
         "nameEn": "TARGA RESOURCES CORPORATION",
         "financials": {
@@ -3995,6 +4016,12 @@ window.TEAM4_DATA = {
         "news": {
           "items": [
             {
+              "title": "Here's Why Targa Resources, Inc. (TRGP) is a Strong Growth Stock",
+              "url": "https://www.nasdaq.com/articles/heres-why-targa-resources-inc-trgp-strong-growth-stock",
+              "date": "2027-01-01",
+              "publisher": "Zacks"
+            },
+            {
               "title": "Why Speedway Project Is Central to Targa Resources' Long-Term Growth",
               "url": "https://www.nasdaq.com/articles/why-speedway-project-central-targa-resources-long-term-growth",
               "date": "2026-12-29",
@@ -4035,12 +4062,6 @@ window.TEAM4_DATA = {
               "url": "https://www.nasdaq.com/articles/targa-resources-corp-acquire-kinetik-holdings-inc-transaction-valued-approximately-133",
               "date": "2026-11-30",
               "publisher": "Fintel"
-            },
-            {
-              "title": "Targa Resources Strikes $13.3 Billion Kinetik Deal to Expand Permian Reach",
-              "url": "https://www.nasdaq.com/articles/targa-resources-strikes-133-billion-kinetik-deal-expand-permian-reach",
-              "date": "2026-11-30",
-              "publisher": "MarketBeat"
             }
           ]
         },
@@ -4508,7 +4529,7 @@ window.TEAM4_DATA = {
           {
             "item": "L 주도주",
             "status": "미충족",
-            "evidence": "상대강도 상위 1M 22.41% · 3M 24.48% · 6M 23.13% · 기준 상위 20%"
+            "evidence": "상대강도 상위 1M 22.59% · 3M 24.57% · 6M 23.22% · 기준 상위 20%"
           },
           {
             "item": "I 기관 보유",
@@ -4529,12 +4550,12 @@ window.TEAM4_DATA = {
       "sector": "Energy",
       "industry": "Oil & Gas Midstream",
       "price": 92.9800033569336,
-      "marketCap": "59.62B",
+      "marketCap": "58.62B",
       "volx": 1.6,
       "volSurgeWk": 2.86,
       "aboveMa150": true,
       "brk60d": false,
-      "clsPos": 12.26,
+      "clsPos": 11.93,
       "high52": 94.16,
       "adr": 2.25,
       "targetStatus": false,
@@ -4587,7 +4608,7 @@ window.TEAM4_DATA = {
         "categoryName": "암묵적(뉴스 없는 이상거래량)",
         "isHighlight": false,
         "researchedOn": "2027-01-01",
-        "carried": false
+        "carried": true
       },
       "yahooNews": [
         {
@@ -4643,7 +4664,7 @@ window.TEAM4_DATA = {
       "nameKo": "원오크",
       "nameEn": "ONEOK INC",
       "detail": {
-        "fetchedAt": "2027-01-01",
+        "fetchedAt": "2027-01-02",
         "nameKo": "원오크",
         "nameEn": "ONEOK INC",
         "financials": {
@@ -4713,6 +4734,18 @@ window.TEAM4_DATA = {
         "news": {
           "items": [
             {
+              "title": "Here's Why Oneok Inc. (OKE) is a Strong Momentum Stock",
+              "url": "https://www.nasdaq.com/articles/heres-why-oneok-inc-oke-strong-momentum-stock",
+              "date": "2027-01-01",
+              "publisher": "Zacks"
+            },
+            {
+              "title": "Oneok Inc. (OKE) Dips More Than Broader Market: What You Should Know",
+              "url": "https://www.nasdaq.com/articles/oneok-inc-oke-dips-more-broader-market-what-you-should-know",
+              "date": "2026-12-31",
+              "publisher": "Zacks"
+            },
+            {
               "title": "ONEOK Takes Over #205 Spot From CRH",
               "url": "https://www.nasdaq.com/articles/oneok-takes-over-205-spot-crh",
               "date": "2026-12-28",
@@ -4747,18 +4780,6 @@ window.TEAM4_DATA = {
               "url": "https://www.nasdaq.com/articles/why-oneok-inc-oke-top-value-stock-long-term",
               "date": "2026-11-23",
               "publisher": "Zacks"
-            },
-            {
-              "title": "ONEOK: 3 Key Takeaways for Long-Term Investors",
-              "url": "https://www.nasdaq.com/articles/oneok-3-key-takeaways-long-term-investors",
-              "date": "2026-11-20",
-              "publisher": "The Motley Fool"
-            },
-            {
-              "title": "ONEOK Breaks Above 200-Day Moving Average - Bullish for OKE",
-              "url": "https://www.nasdaq.com/articles/oneok-breaks-above-200-day-moving-average-bullish-oke",
-              "date": "2026-11-12",
-              "publisher": "BNK Invest"
             }
           ]
         },
@@ -5208,7 +5229,7 @@ window.TEAM4_DATA = {
           {
             "item": "L 주도주",
             "status": "미충족",
-            "evidence": "상대강도 상위 1M 20.51% · 3M 32.78% · 6M 35.57% · 기준 상위 20%"
+            "evidence": "상대강도 상위 1M 20.69% · 3M 32.78% · 6M 35.57% · 기준 상위 20%"
           },
           {
             "item": "I 기관 보유",
@@ -5229,7 +5250,7 @@ window.TEAM4_DATA = {
       "sector": "Communication Services",
       "industry": "Entertainment",
       "price": 220.1199951171875,
-      "marketCap": "16.33B",
+      "marketCap": "15.95B",
       "volx": 1.54,
       "volSurgeWk": 2.4,
       "aboveMa150": true,
@@ -5287,7 +5308,7 @@ window.TEAM4_DATA = {
         "categoryName": "암묵적(뉴스 없는 이상거래량)",
         "isHighlight": false,
         "researchedOn": "2027-01-01",
-        "carried": false
+        "carried": true
       },
       "yahooNews": [
         {
@@ -5329,7 +5350,7 @@ window.TEAM4_DATA = {
       "nameKo": "TKO 그룹 홀딩스",
       "nameEn": "TKO GROUP HLDGS INC",
       "detail": {
-        "fetchedAt": "2027-01-01",
+        "fetchedAt": "2027-01-02",
         "nameKo": "TKO 그룹 홀딩스",
         "nameEn": "TKO GROUP HLDGS INC",
         "financials": {
@@ -5918,13 +5939,13 @@ window.TEAM4_DATA = {
       "sector": "Industrials",
       "industry": "Engineering & Construction",
       "price": 131.52000427246094,
-      "marketCap": "6.01B",
-      "volx": 1.43,
+      "marketCap": "5.80B",
+      "volx": 1.44,
       "volSurgeWk": 2.03,
       "aboveMa150": true,
       "brk60d": false,
       "clsPos": 37.65,
-      "high52": 81.3,
+      "high52": 81.38,
       "adr": 2.53,
       "targetStatus": false,
       "saleCy": 24,
@@ -5976,7 +5997,7 @@ window.TEAM4_DATA = {
         "categoryName": "암묵적(뉴스 없는 이상거래량)",
         "isHighlight": false,
         "researchedOn": "2027-01-01",
-        "carried": false
+        "carried": true
       },
       "yahooNews": [
         {
@@ -5990,7 +6011,7 @@ window.TEAM4_DATA = {
       "nameKo": "그래닛 컨스트럭션",
       "nameEn": "GRANITE CONSTRUCTION",
       "detail": {
-        "fetchedAt": "2027-01-01",
+        "fetchedAt": "2027-01-02",
         "nameKo": "그래닛 컨스트럭션",
         "nameEn": "GRANITE CONSTRUCTION",
         "financials": {
@@ -6498,12 +6519,12 @@ window.TEAM4_DATA = {
           {
             "item": "S 수급",
             "status": "미충족",
-            "evidence": "최근 5일 거래량 0.88배(20일 평균 대비) · 오늘 거래대금 1.43배 · 상장주식 44M주(한국투자증권) · 유통주식은 확인 불가"
+            "evidence": "최근 5일 거래량 0.88배(20일 평균 대비) · 오늘 거래대금 1.44배 · 상장주식 44M주(한국투자증권) · 유통주식은 확인 불가"
           },
           {
             "item": "L 주도주",
             "status": "미충족",
-            "evidence": "상대강도 상위 1M 29.8% · 3M 25.92% · 6M 24.66% · 기준 상위 20%"
+            "evidence": "상대강도 상위 1M 29.44% · 3M 25.56% · 6M 24.57% · 기준 상위 20%"
           },
           {
             "item": "I 기관 보유",
@@ -6523,8 +6544,8 @@ window.TEAM4_DATA = {
       "ticker": "MA",
       "sector": "Financial Services",
       "industry": "Credit Services",
-      "price": 663.5999755859375,
-      "marketCap": "594.15B",
+      "price": 663.6,
+      "marketCap": "578.11B",
       "volx": 1.38,
       "volSurgeWk": 2.3,
       "aboveMa150": true,
@@ -6582,7 +6603,7 @@ window.TEAM4_DATA = {
         "categoryName": "암묵적(뉴스 없는 이상거래량)",
         "isHighlight": false,
         "researchedOn": "2027-01-01",
-        "carried": false
+        "carried": true
       },
       "yahooNews": [
         {
@@ -6631,7 +6652,7 @@ window.TEAM4_DATA = {
       "nameKo": "마스타카드",
       "nameEn": "MASTERCARD INCORPORATED",
       "detail": {
-        "fetchedAt": "2027-01-01",
+        "fetchedAt": "2027-01-02",
         "nameKo": "마스타카드",
         "nameEn": "MASTERCARD INCORPORATED",
         "financials": {
@@ -6701,6 +6722,12 @@ window.TEAM4_DATA = {
         "news": {
           "items": [
             {
+              "title": "MasterCard (MA) Suffers a Larger Drop Than the General Market: Key Insights",
+              "url": "https://www.nasdaq.com/articles/mastercard-ma-suffers-larger-drop-general-market-key-insights",
+              "date": "2026-12-31",
+              "publisher": "Zacks"
+            },
+            {
               "title": "Interactive Brokers vs. Mastercard: Which Financial Firm Has the Stronger Revenue Trend?",
               "url": "https://www.nasdaq.com/articles/interactive-brokers-vs-mastercard-which-financial-firm-has-stronger-revenue-trend",
               "date": "2026-12-30",
@@ -6729,18 +6756,6 @@ window.TEAM4_DATA = {
               "url": "https://www.nasdaq.com/articles/why-market-dipped-mastercard-ma-gained-today",
               "date": "2026-12-22",
               "publisher": "Zacks"
-            },
-            {
-              "title": "Better Payments Stock for 2027: Visa or Mastercard?",
-              "url": "https://www.nasdaq.com/articles/better-payments-stock-2027-visa-or-mastercard",
-              "date": "2026-12-20",
-              "publisher": "The Motley Fool"
-            },
-            {
-              "title": "American Express vs. Mastercard: Which Stock Is a Better Buy for 2027?",
-              "url": "https://www.nasdaq.com/articles/american-express-vs-mastercard-which-stock-better-buy-2027",
-              "date": "2026-12-18",
-              "publisher": "The Motley Fool"
             }
           ]
         },
@@ -6814,7 +6829,7 @@ window.TEAM4_DATA = {
               "analyst": "조재운",
               "title": "[마스타카드 (NYS:MA)] [26Q3 Review] 고정환율 순매출 14% 증가, 직전 12%대 상회, 투자의견 적극 매수 상향",
               "summary": "- 고정환율 순매출 14%, 두 분기 만에 가속- VAS 19%·네트워크 11% 동반 반등, 마진 60.5%- 자사주 매입 49억→30억 달러로 축소",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmiieqekkiimkxgcgqcece.pdf",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmiieqekkiimkxgcgqcecg.pdf",
               "pages": "7"
             },
             {
@@ -6823,7 +6838,7 @@ window.TEAM4_DATA = {
               "analyst": "조재운",
               "title": "[마스타카드 (NYS:MA)] [26Q3 Preview] 크로스보더 지속 여부와 부가가치 서비스 성장률 관건, 투자의견 매수 유지",
               "summary": "- 10월 29일, 시장은 '바닥 확인'이 '재가속'으로 넘어가는지를 본다- 크로스보더 12%가 이벤트 효과였는지가 첫 번째 시험대- 부가가치 서비스가 18%에서 어느 쪽으로 움직이는지가 밸류에이션을 가른다",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmgkxcqqcqeexqgcgqcece.pdf",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmgkxcqqcqeexqgcgqcecg.pdf",
               "pages": "6"
             },
             {
@@ -6832,7 +6847,7 @@ window.TEAM4_DATA = {
               "analyst": "조재운",
               "title": "[마스타카드 (NYS:MA)] [26Q2 Review] 자체 전망 상회, 매수 유지",
               "summary": "- CN 12%로 자체 Q2 가이던스 10% 상회- FY26 전망 상향, 다만 통화중립 기준 불명- 콜 톤 6분기 만에 처음 more_bullish 전환",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlzkxclclxxkkkgcgqcece.pdf",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlzkxclclxxkkkgcgqcecg.pdf",
               "pages": "7"
             }
           ]
@@ -7312,7 +7327,7 @@ window.TEAM4_DATA = {
           {
             "item": "L 주도주",
             "status": "충족",
-            "evidence": "상대강도 상위 1M 35.39% · 3M 12.67% · 6M 12.49% · 기준 상위 20%"
+            "evidence": "상대강도 상위 1M 35.48% · 3M 12.67% · 6M 12.49% · 기준 상위 20%"
           },
           {
             "item": "I 기관 보유",
@@ -7333,14 +7348,14 @@ window.TEAM4_DATA = {
       "sector": "Technology",
       "industry": "Scientific & Technical Instruments",
       "price": 156.92999267578125,
-      "marketCap": "4.62B",
+      "marketCap": "4.55B",
       "volx": 1.34,
       "volSurgeWk": 2.69,
       "aboveMa150": true,
       "brk60d": false,
-      "clsPos": 64.47,
+      "clsPos": 65.48,
       "high52": 87.13,
-      "adr": 2.91,
+      "adr": 2.92,
       "targetStatus": false,
       "saleCy": -1.54,
       "saleNy": 8.1,
@@ -7391,7 +7406,7 @@ window.TEAM4_DATA = {
         "categoryName": "암묵적(뉴스 없는 이상거래량)",
         "isHighlight": false,
         "researchedOn": "2027-01-01",
-        "carried": false
+        "carried": true
       },
       "yahooNews": [
         {
@@ -7412,7 +7427,7 @@ window.TEAM4_DATA = {
       "nameKo": "배저 미터",
       "nameEn": "BADGER METER INC",
       "detail": {
-        "fetchedAt": "2027-01-01",
+        "fetchedAt": "2027-01-02",
         "nameKo": "배저 미터",
         "nameEn": "BADGER METER INC",
         "financials": {
@@ -7482,6 +7497,12 @@ window.TEAM4_DATA = {
         "news": {
           "items": [
             {
+              "title": "Badger Meter (BMI) Registers a Bigger Fall Than the Market: Important Facts to Note",
+              "url": "https://www.nasdaq.com/articles/badger-meter-bmi-registers-bigger-fall-market-important-facts-note",
+              "date": "2026-12-31",
+              "publisher": "Zacks"
+            },
+            {
               "title": "Why Badger Meter (BMI) Dipped More Than Broader Market Today",
               "url": "https://www.nasdaq.com/articles/why-badger-meter-bmi-dipped-more-broader-market-today",
               "date": "2026-12-22",
@@ -7521,12 +7542,6 @@ window.TEAM4_DATA = {
               "title": "Here's How Much a $1000 Investment in Badger Meter Made 10 Years Ago Would Be Worth Today",
               "url": "https://www.nasdaq.com/articles/heres-how-much-1000-investment-badger-meter-made-10-years-ago-would-be-worth-today",
               "date": "2026-11-11",
-              "publisher": "Zacks"
-            },
-            {
-              "title": "Badger Meter, Inc. (BMI) is Attracting Investor Attention: Here is What You Should Know",
-              "url": "https://www.nasdaq.com/articles/badger-meter-inc-bmi-attracting-investor-attention-here-what-you-should-know",
-              "date": "2026-11-05",
               "publisher": "Zacks"
             }
           ]
@@ -7896,11 +7911,11 @@ window.TEAM4_DATA = {
         "grade": "C",
         "asOf": "2026-12-31",
         "pivot": 171.29,
-        "stop": 166.72,
-        "adrPct": 2.91,
+        "stop": 166.7,
+        "adrPct": 2.92,
         "distToPivotPct": -8.38,
-        "distToPivotAdr": -2.88,
-        "riskPerSharePct": 2.67,
+        "distToPivotAdr": -2.87,
+        "riskPerSharePct": 2.68,
         "extensionAdr": -0.25,
         "breakDate": null,
         "metrics": {
@@ -7909,7 +7924,7 @@ window.TEAM4_DATA = {
           "depthPct": 12.5,
           "priorMovePct": 40.4,
           "higherLows": 1,
-          "contraction": 0.7,
+          "contraction": 0.71,
           "closeRange10Adr": 1.2,
           "surf10": -0.25,
           "surf20": -0.44,
@@ -7922,8 +7937,8 @@ window.TEAM4_DATA = {
           "베이스 5.2주",
           "깊이 12.5%",
           "저점 상승 1회",
-          "진폭 0.7배 · 10일 종가폭 1.2 ADR",
-          "✗ 10일선 -0.3 ADR · 20일선 -0.4 ADR",
+          "진폭 0.71배 · 10일 종가폭 1.2 ADR",
+          "✗ 10일선 -0.2 ADR · 20일선 -0.4 ADR",
           "✗ 20일선 기울기 -1.2%"
         ]
       },
@@ -7942,12 +7957,12 @@ window.TEAM4_DATA = {
           {
             "item": "저점 높아짐",
             "status": "충족",
-            "evidence": "저점 상승 1회 · 진폭 0.7배(1 미만이면 좁아짐)"
+            "evidence": "저점 상승 1회 · 진폭 0.71배(1 미만이면 좁아짐)"
           },
           {
             "item": "깊이",
             "status": "충족",
-            "evidence": "베이스 깊이 12.5% · ADR 2.91%의 4.3배 · 선행 상승의 절반 20%"
+            "evidence": "베이스 깊이 12.5% · ADR 2.92%의 4.3배 · 선행 상승의 절반 20%"
           },
           {
             "item": "이평선 위",
@@ -7967,12 +7982,12 @@ window.TEAM4_DATA = {
           {
             "item": "피벗 거리",
             "status": "미충족",
-            "evidence": "피벗 171.29까지 -8.38% (-2.88 ADR) · 기준 1 ADR 이내"
+            "evidence": "피벗 171.29까지 -8.38% (-2.87 ADR) · 기준 1 ADR 이내"
           },
           {
             "item": "손절 폭",
             "status": "충족",
-            "evidence": "예비 손절 폭 2.67% · ADR 2.91%"
+            "evidence": "예비 손절 폭 2.68% · ADR 2.92%"
           },
           {
             "item": "10일선 이격",
@@ -8009,7 +8024,7 @@ window.TEAM4_DATA = {
           {
             "item": "L 주도주",
             "status": "충족",
-            "evidence": "상대강도 상위 1M 52.71% · 3M 4.28% · 6M 22.68% · 기준 상위 20%"
+            "evidence": "상대강도 상위 1M 52.8% · 3M 4.28% · 6M 22.68% · 기준 상위 20%"
           },
           {
             "item": "I 기관 보유",
@@ -8030,7 +8045,7 @@ window.TEAM4_DATA = {
       "sector": "Communication Services",
       "industry": "Telecom Services",
       "price": 177.66000366210938,
-      "marketCap": "21.23B",
+      "marketCap": "20.33B",
       "volx": 1.34,
       "volSurgeWk": 2.55,
       "aboveMa150": true,
@@ -8088,7 +8103,7 @@ window.TEAM4_DATA = {
         "categoryName": "암묵적(뉴스 없는 이상거래량)",
         "isHighlight": false,
         "researchedOn": "2027-01-01",
-        "carried": false
+        "carried": true
       },
       "yahooNews": [
         {
@@ -8153,8 +8168,8 @@ window.TEAM4_DATA = {
       "ticker": "V",
       "sector": "Financial Services",
       "industry": "Credit Services",
-      "price": 434.239990234375,
-      "marketCap": "833.49B",
+      "price": 434.24,
+      "marketCap": "809.55B",
       "volx": 1.27,
       "volSurgeWk": 2.17,
       "aboveMa150": true,
@@ -8216,7 +8231,7 @@ window.TEAM4_DATA = {
         "categoryName": "암묵적(뉴스 없는 이상거래량)",
         "isHighlight": false,
         "researchedOn": "2027-01-01",
-        "carried": false
+        "carried": true
       },
       "yahooNews": [
         {
@@ -8265,7 +8280,7 @@ window.TEAM4_DATA = {
       "nameKo": "비자",
       "nameEn": "VISA INC",
       "detail": {
-        "fetchedAt": "2027-01-01",
+        "fetchedAt": "2027-01-02",
         "nameKo": "비자",
         "nameEn": "VISA INC",
         "financials": {
@@ -8335,6 +8350,18 @@ window.TEAM4_DATA = {
         "news": {
           "items": [
             {
+              "title": "Visa Stock Has Soared 27% This Year. Is There More Room to Run in 2027?",
+              "url": "https://www.nasdaq.com/articles/visa-stock-has-soared-27-year-there-more-room-run-2027",
+              "date": "2027-01-01",
+              "publisher": "The Motley Fool"
+            },
+            {
+              "title": "Visa (V) Declines More Than Market: Some Information for Investors",
+              "url": "https://www.nasdaq.com/articles/visa-v-declines-more-market-some-information-investors",
+              "date": "2026-12-31",
+              "publisher": "Zacks"
+            },
+            {
               "title": "Where Visa Stock Could Trade by 2030 if Earnings Keep Compounding",
               "url": "https://www.nasdaq.com/articles/where-visa-stock-could-trade-2030-if-earnings-keep-compounding",
               "date": "2026-12-31",
@@ -8357,12 +8384,6 @@ window.TEAM4_DATA = {
               "url": "https://www.nasdaq.com/articles/dow-analyst-moves-visa",
               "date": "2026-12-30",
               "publisher": "BNK Invest"
-            },
-            {
-              "title": "S&P Global vs. Visa: Which Financial Stock Is a Better Buy for 2027?",
-              "url": "https://www.nasdaq.com/articles/sp-global-vs-visa-which-financial-stock-better-buy-2027",
-              "date": "2026-12-26",
-              "publisher": "The Motley Fool"
             }
           ]
         },
@@ -8436,7 +8457,7 @@ window.TEAM4_DATA = {
               "analyst": "조재운",
               "title": "[비자 (NYS:V)] [26Q4 Review] 매출 컨센서스 상회 폭 축소, 고객 인센티브 확대, 투자의견 매수 하향",
               "summary": "- 순매출 121억 달러·조정 EPS 3.48달러, 13%·17% 성장- IBES 대비 비트 폭 EPS +1.2%로 압축- NTM PER 26.6배, 5년 평균 상회로 할인 소멸",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmigigxclgkkmlgcgqcece.pdf",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmigigxclgkkmlgcgqcecg.pdf",
               "pages": "7"
             },
             {
@@ -8445,7 +8466,7 @@ window.TEAM4_DATA = {
               "analyst": "조재운",
               "title": "[비자 (NYS:V)] [Issue & News] 약 25억 달러 규모 피어블록스 인수 협상 진행 - 카드 결제망 외부의 자금이체 인프라 확보 시도",
               "summary": "- 비자, 피어블록스 약 25억달러 인수 협상 중(악시오스)- VAS 34%성장 월드컵 의존 리스크, 신성장축 모색- 자사주 여력 충분하나 규제·통합 리스크 주시",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmgqekzzqilmxegcgqcece.pdf",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmgqekzzqilmxegcgqcecg.pdf",
               "pages": "5"
             },
             {
@@ -8454,7 +8475,7 @@ window.TEAM4_DATA = {
               "analyst": "조재운",
               "title": "[비자 (NYS:V)] [26Q4 Preview] FY27 첫 가이던스와 부가가치 서비스 성장률 관건, 투자의견 적극 매수 유지",
               "summary": "- 10월 28일 발표의 무게는 FY27 첫 전망에 쏠려 있음- 열두 분기 넘게 이어진 상회 흐름이 이번에도 유지될지가 첫 관문- 월드컵이 밀어올린 부가서비스 성장률의 착지점이 진짜 변수",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmgilimmgmzixegcgqcece.pdf",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmgilimmgmzixegcgqcecg.pdf",
               "pages": "5"
             },
             {
@@ -8463,7 +8484,7 @@ window.TEAM4_DATA = {
               "analyst": "조재운",
               "title": "[비자 (NYS:V)] [Issue & News] 중국 내 카드 결제 청산 사업 준비 승인 - 유니온페이가 독점한 시장에 진입하는 첫 공식 절차",
               "summary": "- 중국 내 은행카드 클리어링 사업 준비 승인 획득- 실제 영업까지 추가 인허가·시스템 구축 남아- 단기 실적 영향 제한적, 중장기 신규 성장축 가능성",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmemgzckmxglxlgcgqcece.pdf",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmemgzckmxglxlgcgqcecg.pdf",
               "pages": "5"
             },
             {
@@ -8472,7 +8493,7 @@ window.TEAM4_DATA = {
               "analyst": "조재운",
               "title": "[비자 (NYS:V)] [Issue & News] 바이오캐치 24억 달러 현금 인수 - VAS 사기방지 역량 확장",
               "summary": "- 비자, 바이오캐치 24억달러 현금 인수 발표- VAS 성장축(상수달러+34%) M&A로 확장 행보- 재무 부담 제한적, 실적 기여 세부는 미공시",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlzlcczmzxzczkgcgqcece.pdf",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlzlcczmzxzczkgcgqcecg.pdf",
               "pages": "5"
             },
             {
@@ -8481,7 +8502,7 @@ window.TEAM4_DATA = {
               "analyst": "조재운",
               "title": "[비자 (NYS:V)] [Issue & News] 전 직원 7% 감원 발표 - 기술·제품팀 집중 감축이 남기는 VAS 성장 의구심",
               "summary": "- 전 직원 7%(약 2,600명) 감원, 기술·제품팀 집중 대상- 성장 둔화 예고 구간서 이익률 방어·FCF 개선 목적으로 해석- 실적 당일 발표, VAS 성장 실행력 영향 여부가 관건",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlzglgzmqecqiegcgqcece.pdf",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlzglgzmqecqiegcgqcecg.pdf",
               "pages": "5"
             },
             {
@@ -8490,7 +8511,7 @@ window.TEAM4_DATA = {
               "analyst": "조재운",
               "title": "[비자 (NYS:V)] [27Q3 Review] 매출·이익 동반 비트, 구조조정이 열쇠",
               "summary": "- 매출 $11.6B(+14%), EPS $3.32로 컨센 동반 비트- 7% 인력감축 동시 발표, 중기 마진 개선 촉매 기대- 국제거래 매출 +6%, FX변동성 축소에 따른 약점 부각",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlzglgzmiqzllkgcgqcece.pdf",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlzglgzmiqzllkgcgqcecg.pdf",
               "pages": "7"
             },
             {
@@ -8499,7 +8520,7 @@ window.TEAM4_DATA = {
               "analyst": "조재운",
               "title": "[비자 (NYS:V)] [26Q3 Preview] FIFA 월드컵 첫 성적표, 둔화 예고 속 서프라이즈는 가능할까",
               "summary": "- 경영진이 미리 낮춘 눈높이, 그래서 더 중요- 시장 눈높이는 '완만한 둔화'에 맞춰져 있음- VAS 성장률이 비자 밸류에이션의 방향을 정한다- 인센티브 역풍과 영업비용 증가, 마진 압박의 크기가 관건",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlzeekigggqekzgcgqcece.pdf",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlzeekigggqekzgcgqcecg.pdf",
               "pages": "5"
             }
           ]
@@ -8979,7 +9000,7 @@ window.TEAM4_DATA = {
           {
             "item": "L 주도주",
             "status": "충족",
-            "evidence": "상대강도 상위 1M 26.47% · 3M 12.31% · 6M 13.66% · 기준 상위 20%"
+            "evidence": "상대강도 상위 1M 26.65% · 3M 12.31% · 6M 13.66% · 기준 상위 20%"
           },
           {
             "item": "I 기관 보유",
@@ -9000,21 +9021,21 @@ window.TEAM4_DATA = {
       "sector": "Financial Services",
       "industry": "Insurance Brokers",
       "price": 211.6699981689453,
-      "marketCap": "102.11B",
+      "marketCap": "100.65B",
       "volx": 1.19,
       "volSurgeWk": 2.49,
       "aboveMa150": true,
       "brk60d": false,
-      "clsPos": 22.22,
+      "clsPos": 22.16,
       "high52": 96.26,
       "adr": 1.72,
       "targetStatus": false,
       "saleCy": 6.59,
       "saleNy": 4.87,
-      "epsCy": 7.59,
-      "epsNy": 9.3,
-      "cyTrend": 0.03,
-      "nyTrend": -0.03,
+      "epsCy": 7.58,
+      "epsNy": 9.29,
+      "cyTrend": 0.02,
+      "nyTrend": -0.05,
       "newHigh52": false,
       "bbCenterBrk5d": false,
       "fs": {
@@ -9058,7 +9079,7 @@ window.TEAM4_DATA = {
         "categoryName": "암묵적(뉴스 없는 이상거래량)",
         "isHighlight": false,
         "researchedOn": "2027-01-01",
-        "carried": false
+        "carried": true
       },
       "yahooNews": [
         {
@@ -9114,7 +9135,7 @@ window.TEAM4_DATA = {
       "nameKo": "MARSH & MCLENNAN COMPANIES INC",
       "nameEn": "MARSH & MCLENNAN COMPANIES INC",
       "detail": {
-        "fetchedAt": "2027-01-01",
+        "fetchedAt": "2027-01-02",
         "nameKo": "MARSH & MCLENNAN COMPANIES INC",
         "nameEn": "MARSH & MCLENNAN COMPANIES INC",
         "financials": {
@@ -9713,7 +9734,7 @@ window.TEAM4_DATA = {
           {
             "item": "L 주도주",
             "status": "충족",
-            "evidence": "상대강도 상위 1M 35.48% · 3M 6.36% · 6M 17.45% · 기준 상위 20%"
+            "evidence": "상대강도 상위 1M 35.57% · 3M 6.36% · 6M 17.45% · 기준 상위 20%"
           },
           {
             "item": "I 기관 보유",
@@ -9734,12 +9755,12 @@ window.TEAM4_DATA = {
       "sector": "Energy",
       "industry": "Oil & Gas E&P",
       "price": 149.1999969482422,
-      "marketCap": "76.94B",
+      "marketCap": "77.36B",
       "volx": 1.19,
       "volSurgeWk": 2,
       "aboveMa150": true,
       "brk60d": false,
-      "clsPos": 9.79,
+      "clsPos": 9.62,
       "high52": 89.92,
       "adr": 1.79,
       "targetStatus": false,
@@ -9747,8 +9768,8 @@ window.TEAM4_DATA = {
       "saleNy": -11.95,
       "epsCy": 85.28,
       "epsNy": -11.92,
-      "cyTrend": 0.53,
-      "nyTrend": -2.39,
+      "cyTrend": 0.08,
+      "nyTrend": -2.6,
       "newHigh52": false,
       "bbCenterBrk5d": false,
       "fs": {
@@ -9792,7 +9813,7 @@ window.TEAM4_DATA = {
         "categoryName": "암묵적(뉴스 없는 이상거래량)",
         "isHighlight": false,
         "researchedOn": "2027-01-01",
-        "carried": false
+        "carried": true
       },
       "yahooNews": [
         {
@@ -9841,7 +9862,7 @@ window.TEAM4_DATA = {
       "nameKo": "EOG 리소시스",
       "nameEn": "EOG RESOURCES INC",
       "detail": {
-        "fetchedAt": "2027-01-01",
+        "fetchedAt": "2027-01-02",
         "nameKo": "EOG 리소시스",
         "nameEn": "EOG RESOURCES INC",
         "financials": {
@@ -10479,12 +10500,12 @@ window.TEAM4_DATA = {
       "sector": "Energy",
       "industry": "Oil & Gas E&P",
       "price": 139.4199981689453,
-      "marketCap": "162.72B",
-      "volx": 1.17,
-      "volSurgeWk": 2.04,
+      "marketCap": "164.84B",
+      "volx": 1.19,
+      "volSurgeWk": 2.06,
       "aboveMa150": true,
       "brk60d": false,
-      "clsPos": 50,
+      "clsPos": 49.02,
       "high52": 90.96,
       "adr": 1.83,
       "targetStatus": false,
@@ -10537,7 +10558,7 @@ window.TEAM4_DATA = {
         "categoryName": "암묵적(뉴스 없는 이상거래량)",
         "isHighlight": false,
         "researchedOn": "2027-01-01",
-        "carried": false
+        "carried": true
       },
       "yahooNews": [
         {
@@ -10572,7 +10593,7 @@ window.TEAM4_DATA = {
       "nameKo": "코노코필립스",
       "nameEn": "CONOCOPHILLIPS",
       "detail": {
-        "fetchedAt": "2027-01-01",
+        "fetchedAt": "2027-01-02",
         "nameKo": "코노코필립스",
         "nameEn": "CONOCOPHILLIPS",
         "financials": {
@@ -10742,7 +10763,7 @@ window.TEAM4_DATA = {
               "analyst": "조재운",
               "title": "[코노코필립스 (NYS:COP)] [26Q3 Preview] 실현단가 되돌림 폭과 45% 환원 유지 여부가 관건, 투자의견 매수 유지",
               "summary": "- 3분기 실적은 2분기 가격 효과가 얼마나 되돌아섰는지와 주당순이익 2.36달러 컨센서스 달성 여부가 핵심- 신임 경영진 첫 콜에서 45% 환원 방침과 2029년 잉여현금흐름 70억 달러 목표 유지 여부 확인 필요- 포트폴리오 확장에 따른 자본지출 부담을 점검하며 실적 상회 시 가격 되돌림이 예상보다 완만했다는 신호로 해석 가능",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmiczlmxgkmmekgcgqcece.pdf",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqmiczlmxgkmmekgcgqcecg.pdf",
               "pages": "5"
             },
             {
@@ -10751,7 +10772,7 @@ window.TEAM4_DATA = {
               "analyst": "조재운",
               "title": "[코노코필립스 (NYS:COP)] [Issue & News] 랜스 14년 만에 퇴임, 오브라이언 9월 CEO 취임 - 70억 달러 FCF 공약과 윌로우 프로젝트 완주가 첫 과제",
               "summary": "- 오브라이언 9월1일 CEO 취임, 랜스는 의장으로 이동- 70억달러 FCF 목표 75%가 윌로우 프로젝트에 좌우- 최근 3년 엑슨·셰브런 대비 주가 열위 지속",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlximqckeqmiizgcgqcece.pdf",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlximqckeqmiizgcgqcecg.pdf",
               "pages": "5"
             },
             {
@@ -10760,7 +10781,7 @@ window.TEAM4_DATA = {
               "analyst": "조재운",
               "title": "[코노코필립스 (NYS:COP)] [Issue & News] CEO 라이언 랜스 은퇴, CFO 앤디 오브라이언 승진 확정 - 확장 전략 연속성의 첫 시험대",
               "summary": "- CEO 라이언 랜스 은퇴, CFO 앤디 오브라이언이 후임 승진- 내부 승진으로 손익분기 유가·환원 전략 연속성 시사- 신임 CFO 인선 등 세부 일정은 입력에 없어 확인 필요",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlxiekckekmilegcgqcece.pdf",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlxiekckekmilegcgqcecg.pdf",
               "pages": "5"
             },
             {
@@ -10769,7 +10790,7 @@ window.TEAM4_DATA = {
               "analyst": "조재운",
               "title": "[코노코필립스 (NYS:COP)] [26Q2 Review] 유가가 만든 최고 실적, 그 다음이 관건, 투자의견 매수 상향",
               "summary": "- 조정 EPS $3.24, 추적 구간 최고·컨센 12% 상회- 자사주 2배 $20억, CFO 45% 환원 궤도 유지- 랜스 CEO 퇴임, 오브라이언 신임 CEO 선임",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlxczmkxigmkiigcgqcece.pdf",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlxczmkxigmkiigcgqcecg.pdf",
               "pages": "7"
             },
             {
@@ -10778,7 +10799,7 @@ window.TEAM4_DATA = {
               "analyst": "조재운",
               "title": "[코노코필립스 (NYS:COP)] [2Q26 Preview] 카타르 빈자리와 유가 약세, 마진 반등은 진짜였나",
               "summary": "- 코노코필립스 2Q26 실적 8/6 발표 예정, 카타르 생산 이탈과 유가 약세 두 역풍 겹치며 1분기 마진 반등 지속 여부가 핵심- 키르쿠크 유전 지분 42% 인수 발표했으나 Marathon Oil 이후 ROE·ROIC 계속 하락 중, 자본 배분 우선순위 설명이 관건- 스탠스 중립 유지, 마진 반등과 밸류에이션 부담 완화는 긍정적이나 자본 효율성 하락과 지정학적 생산 차질 해소 전 적극 매수 근거 부족",
-              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlzemkzqizqxgzgcgqcece.pdf",
+              "pdfUrl": "https://rreport.einfomax.co.kr/report/eqlzemkzqizqxgzgcgqcecg.pdf",
               "pages": "5"
             }
           ]
@@ -11161,7 +11182,7 @@ window.TEAM4_DATA = {
           "contraction": 0.76,
           "closeRange10Adr": 4.9,
           "surf10": 1.69,
-          "surf20": 2.32,
+          "surf20": 2.31,
           "slope20": 0.01,
           "baseLow": 122,
           "lastSwingLow": 122
@@ -11253,12 +11274,12 @@ window.TEAM4_DATA = {
           {
             "item": "S 수급",
             "status": "충족",
-            "evidence": "최근 5일 거래량 0.65배(20일 평균 대비) · 오늘 거래대금 1.17배(상승일) · 상장주식 1182M주(한국투자증권) · 유통주식은 확인 불가"
+            "evidence": "최근 5일 거래량 0.65배(20일 평균 대비) · 오늘 거래대금 1.19배(상승일) · 상장주식 1182M주(한국투자증권) · 유통주식은 확인 불가"
           },
           {
             "item": "L 주도주",
             "status": "충족",
-            "evidence": "상대강도 상위 1M 34.04% · 3M 26.56% · 6M 11.77% · 기준 상위 20%"
+            "evidence": "상대강도 상위 1M 34.13% · 3M 26.56% · 6M 11.77% · 기준 상위 20%"
           },
           {
             "item": "I 기관 보유",
@@ -11279,12 +11300,12 @@ window.TEAM4_DATA = {
       "sector": "Consumer Cyclical",
       "industry": "Residential Construction",
       "price": 89.0999984741211,
-      "marketCap": "5.06B",
+      "marketCap": "4.79B",
       "volx": 1.02,
       "volSurgeWk": 2.32,
       "aboveMa150": true,
       "brk60d": false,
-      "clsPos": 26.87,
+      "clsPos": 26.82,
       "high52": 88.31,
       "adr": 2.91,
       "targetStatus": false,
@@ -11337,13 +11358,13 @@ window.TEAM4_DATA = {
         "categoryName": "암묵적(뉴스 없는 이상거래량)",
         "isHighlight": false,
         "researchedOn": "2027-01-01",
-        "carried": false
+        "carried": true
       },
       "yahooNews": [],
       "nameKo": "챔피언 홈스",
       "nameEn": "CHAMPION HOMES INC",
       "detail": {
-        "fetchedAt": "2027-01-01",
+        "fetchedAt": "2027-01-02",
         "nameKo": "챔피언 홈스",
         "nameEn": "CHAMPION HOMES INC",
         "financials": {
@@ -11888,7 +11909,7 @@ window.TEAM4_DATA = {
           {
             "item": "L 주도주",
             "status": "미충족",
-            "evidence": "상대강도 상위 1M 75.25% · 3M 36.47% · 6M 24.12% · 기준 상위 20%"
+            "evidence": "상대강도 상위 1M 75.34% · 3M 36.47% · 6M 24.12% · 기준 상위 20%"
           },
           {
             "item": "I 기관 보유",
@@ -11909,7 +11930,7 @@ window.TEAM4_DATA = {
       "sector": "Healthcare",
       "industry": "Drug Manufacturers - Specialty & Generic",
       "price": 102.3499984741211,
-      "marketCap": "6.70B",
+      "marketCap": "6.69B",
       "volx": 0.97,
       "volSurgeWk": 2.38,
       "aboveMa150": true,
@@ -11967,13 +11988,21 @@ window.TEAM4_DATA = {
         "categoryName": "암묵적(뉴스 없는 이상거래량)",
         "isHighlight": false,
         "researchedOn": "2027-01-01",
-        "carried": false
+        "carried": true
       },
-      "yahooNews": [],
+      "yahooNews": [
+        {
+          "title": "Your GE HealthCare Gain Has To Come From Sales",
+          "url": "https://finance.yahoo.com/healthcare/articles/ge-healthcare-gain-come-sales-114543607.html",
+          "date": "2026-12-31",
+          "publisher": "Trefis",
+          "via": "Yahoo"
+        }
+      ],
       "nameKo": "랜티우스 홀딩스",
       "nameEn": "LANTHEUS HOLDINGS INC",
       "detail": {
-        "fetchedAt": "2027-01-01",
+        "fetchedAt": "2027-01-02",
         "nameKo": "랜티우스 홀딩스",
         "nameEn": "LANTHEUS HOLDINGS INC",
         "financials": {
@@ -12433,7 +12462,7 @@ window.TEAM4_DATA = {
           {
             "item": "L 주도주",
             "status": "미충족",
-            "evidence": "상대강도 상위 1M 24.66% · 3M 39.9% · 6M 47.02% · 기준 상위 20%"
+            "evidence": "상대강도 상위 1M 24.84% · 3M 39.99% · 6M 47.02% · 기준 상위 20%"
           },
           {
             "item": "I 기관 보유",
@@ -12491,34 +12520,17 @@ window.TEAM4_DATA = {
   "research_coverage": {
     "done": 20,
     "total": 20,
-    "cap": 19,
+    "cap": null,
     "pending": 0,
     "failed": 0,
-    "carried": 1,
+    "carried": 20,
     "ineligible": 0,
-    "note": "그중 1종목은 최근 조사분을 이월했습니다(조사일 표기). 150일선 위 거래량 급증 종목 전원을 조사합니다. 뉴스·8-K 자료가 그대로면 지난 결과를 이월합니다."
+    "note": "그중 20종목은 최근 조사분을 이월했습니다(조사일 표기). 150일선 위 거래량 급증 종목 전원이 대상입니다. 뉴스·8-K 자료가 그대로면 지난 결과를 이월합니다."
   },
   "llmCarried": {
-    "ticker": "x",
-    "highlights": [
-      {
-        "ticker": "ABT",
-        "category": 5,
-        "oneLine": "미국 메디케어가 Abbott 대장암 검사(Cologuard Plus) 보험 지급액을 약 26% 올려 확정, 주가 약 4% 상승"
-      }
-    ],
-    "sectorSignal": "실적 호재(어닝 서프라이즈·가이던스 상향)는 오늘 0건이고, 정책·산업 호재는 헬스케어 진단 1건뿐입니다. 특정 업종에 호재가 몰렸다고 보기는 어렵습니다.",
-    "caution": "ABT는 기술 돌파라기보다 보험 지급액(수가) 인상이라는 정책 호재이며, 증권사 Evercore ISI 평가 외에 실적 숫자 근거는 없습니다. 나머지 11개 중 7개는 뉴스 없이 거래량만 터진 종목이라 이유를 알 수 없고, 차트 국면은 판정하지 않았습니다.",
-    "researchedOn": "2026-12-31"
-  },
-  "llm": {
     "highlights": [],
     "sectorSignal": "오늘 입력된 19건은 모두 '뚜렷한 뉴스 없이 거래량만 튄 종목'이라, 실적 호재나 기술 돌파 호재는 0건입니다. 에너지주(CVX·XOM·EOG·COP·OKE·TRGP)와 결제주(V·MA)가 여럿 보이지만 근거 기사가 없어 업종 호재로 읽을 수 없습니다.",
     "caution": "오늘은 실적 서프라이즈(예상보다 좋은 실적)나 산업 기술 돌파로 분류된 종목이 없습니다. 뉴스 없는 거래량 급증은 이유를 알 수 없으니 호재로 단정하지 마세요. RBRK의 보안 사고 관련 매수세는 사고 소식에 따른 단기 반응이라 실적·기술 호재와는 다릅니다.",
     "researchedOn": "2027-01-01"
-  },
-  "reusedFrom": null,
-  "byCategory": {
-    "6": 20
   }
 };
