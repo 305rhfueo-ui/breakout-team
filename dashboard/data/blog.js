@@ -10,7 +10,7 @@ window.BLOG_DATA = {
         "verdict": "green",
         "ko": "🟢 10일선이 20일선을 넘은 지 4일째, 둘 다 오르는 중 — 새로 사기 가장 좋은 구간"
       },
-      "snapDate": "2026-12-31",
+      "snapDate": "2027-01-01",
       "breakouts": 1,
       "near": []
     },
@@ -96,5 +96,5 @@ window.BLOG_DATA = {
       }
     ]
   },
-  "updated": "2026-12-31T23:02:27.980Z"
+  "updated": "2027-01-01T22:28:17.951Z"
 };
