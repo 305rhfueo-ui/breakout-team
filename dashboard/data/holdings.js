@@ -1,5 +1,5 @@
 window.HOLDINGS_DATA = {
-  "updated": "2027-01-01T22:10:09.219Z",
+  "updated": "2027-01-02T13:00:13.415Z",
   "source": "trades.json",
   "sourceUrl": "https://305rhfueo-ui.github.io/trading-journal/",
   "holdings": [
@@ -7,6 +7,21 @@ window.HOLDINGS_DATA = {
       "ticker": "PLTR",
       "side": "long",
       "items": [
+        {
+          "type": "news",
+          "title": "Prediction: $1,000 Invested in Palantir Will Be Worth This Much By The End of 2027",
+          "url": "https://www.nasdaq.com/articles/prediction-1000-invested-palantir-will-be-worth-much-end-2027",
+          "date": "2027-01-02",
+          "publisher": "The Motley Fool",
+          "ko": "팔란티어 1,000달러가 2027년 말 얼마일지 예측하는 기사",
+          "tone": "neutral",
+          "isNew": true,
+          "headline": "팔란티어 1,000달러가 2027년 말 얼마일지 예측하는 기사",
+          "easy": "팔란티어에 1,000달러를 투자하면 2027년 말에 얼마가 될지 예상하는 전망 기사입니다. 기사 요약에는 팔란티어가 빠르게 성장하고 있다는 내용만 나왔습니다. 본문은 확인하지 못해 구체적인 근거나 예상 금액은 알 수 없습니다.",
+          "whyMatters": "보유 중이라면 낙관적 전망 기사일 수 있지만, 제목과 요약만으로는 근거가 없어 참고용으로만 보는 것이 좋습니다.",
+          "quote": null,
+          "read": false
+        },
         {
           "type": "news",
           "title": "Palantir Stock at a Record High: Strong Business, Steep Price",
